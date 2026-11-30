@@ -37,6 +37,7 @@ def core_control(obj,fixed_gap=None):
         # h(0)-h(pi/2)=2 sum of the odd-indexed support coefficients.
         # This makes the new control reduce to precisely the seed's old true-gap gauge at lambda=0.
         raw=float(q-np.sum(a[1::2]))
+        if raw<0.:raise FloatingPointError("The raw support trial left the source nonnegative-amplitude domain")
         c=factory(raw,a,base_mode)
         physical=c._phase_fields
         def covariant(t):

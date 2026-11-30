@@ -47,6 +47,7 @@ def physical_transfer(cls,port,obj,seed,lam):
     if not np.all(np.diff(x)>0) or abs(s-ss).max()>3e-12:
         raise ValueError("The physical source meridian failed inversion in the new numerical chart")
     oldobj=model(cls,port,meta["requested_q"],m,meta["fixed"],meta["reference_peak"],meta["turn_caps"])
+    oldobj.pscale=sc.copy();oldobj._core_key=None
     broad.install(lam,0.,meta["turn_caps"],fixed_gap=meta.get("frozen_core_gap"))(oldobj)
     old0=oldobj.initial(pold);oldf=oldobj.flow(pold[0]);ratio=oldobj.q/obj.q
     # The installed common true lift has the target strength. Restore the original independent core/cache.

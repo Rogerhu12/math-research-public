@@ -36,6 +36,7 @@ def native(source,seed,lam,angle=None,turn_caps=None,core_controls=None):
     turn_profile.Turns=PhysicalAngle
     _,cls=setup(source);port,_=disk_port(broad.DISK)
     obj=model(cls,port,meta["requested_q"],meta["modes"],False,meta["reference_peak"],controls)
+    obj.pscale=sc.copy();obj._core_key=None
     broad.install(lam,min(1.,2*lam),controls)(obj)
     boundary=Boundary(obj,res["cap_angular_modes"],res["cap_radial_degree"],allow_design=True,disk=broad.DISK)
     boundary.cap.initialize(seed/"cap-field.npz")

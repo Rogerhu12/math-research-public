@@ -28,9 +28,11 @@ def more_modes(number):
 def run(a):
     design=read(a.freeze);r=read(a.restart)
     if (not design["solver_success"] or design["true_inlet_lift"]!=1. or design["cap_metric_sha256"]!=broad.DISK.sha256
-        or not r["solver_success"] or r["protection_homotopy"]!=design["protection_homotopy"]):
+        or not r["solver_success"] or r["protection_homotopy"]<design["protection_homotopy"]):
         raise ValueError("A full-lift accepted shoulder and disk at the same protection parameter are required")
-    lam=design["protection_homotopy"]
+    lam=getattr(a,"target_lambda",None)
+    lam=r["protection_homotopy"] if lam is None else float(lam)
+    if not r["protection_homotopy"]<=lam<=1.:raise ValueError("Target protection must progress on the original metric")
     if lam!=1 and not a.interior_test:raise ValueError("Only exact full protection may enter a completion refinement")
     g=design["intermediate_cone_angle"];eta=design["support_gap_lambda_derivative"];width=design.get("broad_outer_transition",.65)
     gap=design.get("physical_gap_control",design["axis_support_gap"])
@@ -47,17 +49,31 @@ def run(a):
         use_local(design["complement_core_anchor"])
     class ActualTurns(PlateauTurns):intermediate_angle=g
     a.q=design["requested_q"];a.lam=lam;a.previous=None;a.variant="r052"
-    warm.install(a)
+    if getattr(a,"direction",None) is not None:
+        from frozen_protection import install_predictor
+        install_predictor(a)
+    else:warm.install(a)
+    if getattr(a,"polish",False):
+        from physical_newton_warm import install as use_polish
+        use_polish(a)
     def target(q,lam):return gap
+    def core_at(v,mu,controls):
+        attach=broad.install(v,mu,controls,fixed_gap=gap)
+        def install(obj):
+            if getattr(a,"balanced",False):
+                j=np.arange(2,obj.M+1);obj.pscale=obj.q/(4*j*j-1.)
+                obj._core_key=None
+            attach(obj)
+        return install
     step(a,disk=broad.DISK,port_provider=partial(more_modes,max(a.modes,r["modes"])),profile=ActualTurns,
          control=tuple(design["turn_caps"]),profile_source=broad.PROFILE,
-         core_builder=partial(broad.install,fixed_gap=gap),gap_target=target,keep_reference=True)
+         core_builder=core_at,gap_target=target,keep_reference=True)
     row=read(a.out)
     if (row["fixed"] is not True or row["support_gap_q_derivative"]!=0. or row["frozen_core_gap"]!=gap
         or row["peak"]!=design["peak"] or abs(row["axis_support_gap"]-gap)>2e-11):
         raise ValueError("The complete prescribed physical gap refinement failed its readback")
     row.update(frozen_gap_design_field_sha256=design["raw_sha256"],frozen_gap_entry_sha256=digest(__file__),
-               full_protection_refinement=(lam==1.))
+               full_protection_refinement=(lam==1.),parameter_normalization=("physical-curvature" if getattr(a,"balanced",False) else "native"))
     write(a.out/"summary.json",row)
     print(json.dumps(dict(fixed_gap_return=True,lambda_core=lam,physical_constant_target=gap,
                           actual_gap=row["axis_support_gap"],solved_inner_parameter=row["actual_primary"],
