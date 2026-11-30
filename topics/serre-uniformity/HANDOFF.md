@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：4d1ab6a6825f60fe6a565a39e3def072ac3ecded**（2026-11-30 21:28:24 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：aa9d85f126aea239f64d6e6a5891d2c53fbf99f7**（2026-11-30 21:33:04 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，21:27:55原生pwd复查仍报无可用环境；21:28:03到期的真实小时pull因此无法执行，恢复即补；本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-full-CM-Eichler-identification.md)、[完整open前态](open-archive-2026-11-30-before-full-CM-Eichler-identification.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-complete-static-reference.md)、[完整open前态](open-archive-2026-11-30-before-complete-static-reference.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -51,9 +51,11 @@ R1565–70原三二边/母下降、Gauss全P′、K″非齐次及全部r₀/P2/
 
 ### O4：实际两投影、全共链及整格
 
-[R1597](results/R1597-original-complete-CM-static-unit-and-first-p-kernel-correction.md)原完整静态σ=(1+x²/3)^(−6maξ)相对端点近似多+2aξx^(p+1)；N=m的f₂有唯一i=m−3槽，full差−96、UV差−48aξc_m𝔞^L。S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L，原纯核改为S₀u_m+S₂v_m，并同批更正R1576.19–20。全部log/Moore余项及ram2/3/6已付；参考首p、两接口和whole FP仍未定。
+[R1602](results/R1602-original-complete-static-reference-and-CM-first-p-difference.md)同一支持节点的两接口先在原相对复形合并，完整VN与未改β给真静态参考；全Weil有限étale迹以2e个CM零/e个节点锁−2Z_CM。actual二p全极界和Cartier支付余项，实际根微分给κ_CM−b₀=3q₂/2−3q₃/4−11/4。整首系数及R1597修正S₂同代，完整式26–27消全部参考常数；保actual B_m/高Γ，full→UV仅除二。该节点接口已付，全部支持权/analytic/ordinary及whole I/pI仍待总收缩。
 
-[R1595](results/R1595-original-complete-analytic-high-source-and-p-power-return.md)原ordinary analytic完整收缩补齐h=p与p+j（1≤j≤m+1）：前者为−8pR_mθᵖλ₁ᵖΓ_(m+1)/5，后者为同T的完整高jet卷积，不能套跨p阶乘消失。2p由实际normal正合消，所有更高h直接从整FP的至多一个p分母截止。CM analytic只保j≡1mod3；static/常数帧/主化/twister/另一接口及whole I/pI仍待。
+R1597已更正完整静态σ的+2aξx^(p+1)遗漏：S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L；R1576.19–20同步改为S₀u+S₂v。全部ram2/3/6及零系数保原文/前态；参考值由R1602接续。
+
+R1595完整analytic的p与全部p+j高源及整数FP高尾截止已付，CM仅保j≡1mod3。原高Γ、真实尺度及2p正合消失保原文/前态，须和R1602静态项在whole I/pI总收缩。
 
 R1584/86原E-exact参考、二p极界、全Weil Cartier落V₃且E_m杀、精细H_N/Ξ已付；FP真首子项为pH_N只读模p，R1584§5尺度已更正。全部允许变化、共同参考及高源边界保原文/前态。
 
@@ -73,4 +75,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，R1599已将原P3双向化为同一球谐theta的完整有限原函数，继续指定χ与全部前缀/P2失配，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删；R1597已更正actual静态两核，参考首p继续求值。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
+O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，R1599已将原P3双向化为同一球谐theta的完整有限原函数，继续指定χ与全部前缀/P2失配，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删；R1597修正静态两核与R1602完整参考已付，继续全部支持权/ordinary/analytic及同一whole V_M/I总收缩。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。

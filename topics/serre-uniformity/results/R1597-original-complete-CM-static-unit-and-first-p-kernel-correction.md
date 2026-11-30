@@ -6,6 +6,8 @@
 
 本稿不以一个节点的非零修正断言完整 fixed-$P$ 类非零，也不删去未知的 actual reference、两接口、twister、whole-MW 或 $I/pI$。
 
+**后继。** [R1602](R1602-original-complete-static-reference-and-CM-first-p-difference.md) 已在同一原支持节点合并两个合法相对接口并求出完整 actual reference 的首 $p$ 值，给同参考消元式 (26–27)。本篇的 $S_0,S_2$ 更正与所有范围保持；其它节点、analytic/ordinary 总和及 whole $I/pI$ 尚未关闭。
+
 ## 1. 必须使用的完整原单位
 
 沿 R1208.13–17a 的同一个实际 $e_D/e_I$ 方向，保持

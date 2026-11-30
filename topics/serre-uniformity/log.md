@@ -652,3 +652,11 @@
 - 21:27:55 UTC调用原生pwd仍明确返回“No usable execution environment is available”；不是认证、分支或数学任务停止。
 - 最后真实pull为20:28:03的81a092f157b0d7ea8660a8447a9eaf32d6be673f；本小时到期pull无法执行，环境恢复立即补做并查两README差异，API检查不记作pull。
 - R1604已非force推514f19054b910f0d649734b7f6910b8d5b7e799a；继续根规8仅小文本更新和实际论证，R1602完整static reference逐项核对中，O0–O6全OPEN。 API父头再检4d1ab6a6825f60fe6a565a39e3def072ac3ecded / 2026-11-30 21:28:24 UTC，两README及本题无变化，按新tree保全非force更新。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1602 完整静态参考首p及同参考消元
+
+- 原两接口在同一合法相对覆盖合并，VN垂直幂与target ε严格相消；该支持节点完整static已含first-p frame和全部Weil常数。
+- 实际N=m二p极界K′=(5p²−3)/2与全Cartier角杀余项；原restricted有限étale图的全迹以2e个CM零/e个节点锁−2Z_CM。
+- 真CM根微分及原最高矩给κ_CM−b₀=3q₂/2−3q₃/4−11/4；完整整首系数及R1597修正S₂同代消b₀，式26–27保actual B_m及高Γ，full→UV只除二。
+- root亲读R1442/46/R1566并全核所有根导数、整数进位、轨计数和尺度；R1597加后继说明，H/open前态存档，无数学程序，whole I/pI及O0–O6仍OPEN。
+- 21:27:55原生环境仍不可用，本小时真实pull受阻已推5358c10700eac6a8b580470e91d75c757268c615记录；最后真实pull20:28:03，恢复即补。继续根规8小文本逐次查两README。 API父头再检aa9d85f126aea239f64d6e6a5891d2c53fbf99f7 / 2026-11-30 21:33:04 UTC，两README及本题无变化，按新tree保全非force更新。

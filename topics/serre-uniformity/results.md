@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原完整静态参考与CM首p差的全消元**：[R1602](results/R1602-original-complete-static-reference-and-CM-first-p-difference.md)同一支持节点的两接口先在原相对复形合并，完整VN与未改β给真静态参考；全Weil有限étale迹以2e个CM零/e个节点锁−2Z_CM。actual二p全极界和Cartier支付余项，实际根微分给κ_CM−b₀=3q₂/2−3q₃/4−11/4。整首系数及R1597修正S₂同代，完整式26–27消全部参考常数；保actual B_m/高Γ，full→UV仅除二。该节点接口已付，全部支持权/analytic/ordinary及whole I/pI仍待总收缩。
+
 - **原四条CM直线与全去坏位Eichler原函数的字面识别**：[R1604](results/R1604-original-four-CM-lines-full-Eichler-primitive-and-literal-TA.md)第二坏p的齐次多项式全分成四条CM线，原2/λ标记整格给固定源G的二次Eichler原函数；全p整化必须保+J₂(R^(p²))/p。全节点Wronskian和单位双对角把真实N_w字面锁T_A(1−B)，尺度全消得J₂^[p]=T_A(1−B)/(sP)。原P3双向等价9ℒN_r=−χP且χ=−m₁；完整偏置/P2仍未排。
 
 - **四裸EDS全部整指标与固定倍数的完幂有限性**：[R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。

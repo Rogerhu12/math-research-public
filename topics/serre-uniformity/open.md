@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-full-CM-Eichler-identification.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-complete-static-reference.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -134,9 +134,11 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-[R1597](results/R1597-original-complete-CM-static-unit-and-first-p-kernel-correction.md)原完整静态σ=(1+x²/3)^(−6maξ)相对端点近似多+2aξx^(p+1)；N=m的f₂有唯一i=m−3槽，full差−96、UV差−48aξc_m𝔞^L。S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L，原纯核改为S₀u_m+S₂v_m，并同批更正R1576.19–20。全部log/Moore余项及ram2/3/6已付；参考首p、两接口和whole FP仍未定。
+[R1602](results/R1602-original-complete-static-reference-and-CM-first-p-difference.md)同一支持节点的两接口先在原相对复形合并，完整VN与未改β给真静态参考；全Weil有限étale迹以2e个CM零/e个节点锁−2Z_CM。actual二p全极界和Cartier支付余项，实际根微分给κ_CM−b₀=3q₂/2−3q₃/4−11/4。整首系数及R1597修正S₂同代，完整式26–27消全部参考常数；保actual B_m/高Γ，full→UV仅除二。该节点接口已付，全部支持权/analytic/ordinary及whole I/pI仍待总收缩。
 
-[R1595](results/R1595-original-complete-analytic-high-source-and-p-power-return.md)原ordinary analytic完整收缩补齐h=p与p+j（1≤j≤m+1）：前者为−8pR_mθᵖλ₁ᵖΓ_(m+1)/5，后者为同T的完整高jet卷积，不能套跨p阶乘消失。2p由实际normal正合消，所有更高h直接从整FP的至多一个p分母截止。CM analytic只保j≡1mod3；static/常数帧/主化/twister/另一接口及whole I/pI仍待。
+R1597已更正完整静态σ的+2aξx^(p+1)遗漏：S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L；R1576.19–20同步改为S₀u+S₂v。全部ram2/3/6及零系数保原文/前态；参考值由R1602接续。
+
+R1595完整analytic的p与全部p+j高源及整数FP高尾截止已付，CM仅保j≡1mod3。原高Γ、真实尺度及2p正合消失保原文/前态，须和R1602静态项在whole I/pI总收缩。
 
 [R1586](results/R1586-original-E-exact-normal-reference-and-fixed-P-p-power-scale.md)原actual E-exact参考由raw对偶点控制完整二p极，Cartier仍落V₃并被E_m全杀。精细H_N给RX=32a*/5、两核15/8及全Ξ/κΔ/old/top，但FP.10的真首ψᵖ子项是pH_N，只读γ_N RX模p；R1584§5已明确改作精细reader。原p+j高源/CM/static/两接口及whole I/pI仍须总收缩。
 
