@@ -50,3 +50,10 @@
 - 原line的tail/node/centre两个接口同时运输；节点整微分全系数给Lj−e vp(j)，仅该实际unit当前读数可截二次log。未删完整Ω/PS/CM补偿，继续总Picard类。
 - 03:11:13终端复试仍无环境；当时API main3bd818cd较bed79616的20提交/37文件均无课题或两README变化，不称pull。近期有界检索仍命中已登记LSV/Jaswal等范围，不重登记为新数学。H前态留存，全部OPEN。
 - 本push规则：2026-11-30 03:28:03 UTC预写读取main 7e2787866a43ec6bdeeb85bd3d0575854446b404；本次依次比较82提交/217文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1447 原CM主部双标量化
+
+- 根在R1229/44/73与R1425同一原曲线上推完整主部：Serre行−m/(3A1)、三CM两角色1/3、真实F幂及全部SS/∞；仅SS简单u⁻¹的全局匹配函数须H(b)/u且degH≤2、b³−1|H，故单射。
+- 负角SS零精确给q|P−、R的前k系数固定；未删常数项给ρ/σ一条仿射约束。S的原Gauss三项递推证明该约束非退化。正角同余与λ≠0的逆向恢复齐全，不把必要式或条件数当矛盾。
+- 勘误R1446§7：w可逆为tail侧，centre仍先运输原相对平凡化，不在centre硬取I-log；不改全annulus估值/两frame式。H前态保留；无数学程序，不重跑原三个有限probe。R1446已推f57dc155；继续原两标量同余、O1真实第四Wronskian、O2同Z跨两CM标记和完整Ω，全部OPEN。
+- 本push规则：2026-11-30 03:31:38 UTC预写读取main a0212deb5feecf8d63cd42eec6d41d0f0e065ad7；本次依次比较10提交/33文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

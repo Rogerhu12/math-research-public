@@ -93,6 +93,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1447](results/R1447-original-CM-principal-parts-two-scalar-Cartier-image-test.md)把f在原G=Γ∩imQ上恒零严格等价为双标量同余：X=1−B、q=Q(1−X)、w=−⅓∫₀ˣt^(2k)q²，R=[B⁻¹q⁻³]_<k+ρX^k+σX^(k+1)满足原常数补偿，再[B^(2k)qR]_≤2k≡λX^(2k)w^p modBq，λ≠0。三CM相位1/3、全部SS含b0及∞保真；SS简单u⁻¹主部单射已证。S=B⁻¹/³q的Gauss递推付s_k/s_(k−1)不双零，ρ/σ只一自由。完整X→X^p保；同余无解、whole-MW/I/pI及低digits仍待，未据方程数排除。
+
 [R1446](results/R1446-original-normalizer-eigen-CM-frame-and-two-level-terms.md)在原full环以真实Ñ、χ有限平均得V_N=V_H U_N，U_N∈1+m^e且V_N严格χ型；同一Weil c1的det角色给全分支不变量X_N=(varpi^(p−1)V_N/c1)^6，原μ3/γ1各支同搬。实际tail/node两个line接口已写，源raw换基δ=−S+uz^(p−1)S modm^(3e+1)，静态κ_g/χ_g首p及二次项全保。节点res界Lj−e vp(j)使j≥3和m^3e误差超fixedP窗；只付此完整unit的有限输入，Ω/centre/SS总类及E_m/pure区分继续。
 
 [R1442](results/R1442-original-integral-CM-branches-tail-node-line-frame.md)在原full正则环由真CM评价核付u=ε_u D_H的全部p(p−1)条精确Teich线；标准κ1及HS整截断再付−u/D_H=1+δ_u、δ_u∈m^((p−1)e)，仅此源单位的全部node log超出原窗口。实际两CM支V_H=y²−[−3]x²、horizontal ram3/node ram6及零多度twister给e_D=(ηV_H)^(-6maξ)、e_N=x^(-12maξ)、e_D/e_N=(η(v²−[−3]))^(-6maξ)，另一接口仍x^(-12maξ)G(b_lift)²。首p Teich差及node单位保；真实level作用/中心/靶/Ω完整共链仍待，不以affine平均或换frame删它们。
