@@ -153,9 +153,9 @@ def candidates(S,chain,data,merit,basis,rad,rules,guard,checkpoint):
                 if balance is not None and np.max(abs(trial-z))>1.e-10:
                     warm_sent=True
                     c=modes.coefficients(trial);model=[MetricRows(d,chart,modes) for d in diffs]
-                    initial=[m.read(np.zeros_like(trial),1,False)[0] for m in model]
+                    baseline_gram=[m.read(np.zeros_like(trial),1,False)[0] for m in model]
                     measurement=[m.read(trial,1,False)[0] for m in model]
-                    info=dict(rows_at_zero=initial,chosen_actual_gram=measurement,chosen_actual_physics=[],
+                    info=dict(rows_at_zero=baseline_gram,chosen_actual_gram=measurement,chosen_actual_physics=[],
                         offer_only=True,ring_position_balance=balance,preconditioning_only=True,
                         physical_phase_gates='independently replayed next',continuous_certificate=False)
                     yield (field,c,rq,aq,bank,fields,ix,diffs,(modes,trial)),dict(common,method='finite ring-position balance',

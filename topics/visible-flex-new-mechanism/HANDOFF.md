@@ -24,11 +24,11 @@
 
 ## 当前真实计算与继续方向
 
-**R935旧完整物质转向新0.1D输入**。原5c34bc481cb0e49d647619d1a2c44b82974a53a7c1f94f913509ceef1daa0f04宽肩及两固定盘：R926原隆起主半径<.21而D/10≥.235，保该静片的R935/R937任何完整形均排。短turn解析g另有闭圈法向/总曲率障碍；原96片binary表由run46393786757/job141762518455于09:47:23自然11/11全真，完整弧长<.421、|D_s|<.01、K>0及法向/总曲率矛盾均已证，原5c34完整输入排除已闭合。见results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md。
+**R935：18/25长turn、浅帽的真实新固定g**。原R926固定隆起主半径<.21而D/10≥.235；原5c34的96片binary短turn已由run46393786757/job141762518455自然11/11全真证明排除，详见固定帽/短turnresults，不重算。旧G43与F42实际输出、费用和谱系保notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md，不把旧.03D门转授新资格。
 
-旧门G run46383179583/job141726926107自然1XYZ，C42→G43=41空间+2登记，官档15362921799/112725B/SHAc6ed4cea…，末scene04df838b9a5b78a74635fc40fed6a827f30b39ca70a96500890961a9bc405818。三η .576584/.576584/.575033，旧κτ1.03435/1.03548/1.02504且球负，未过；1599135新/3125001412672ns。F run46384063836自然5完整试/0接受，仍C42，档15363997204/54796B/SHA0d4746ae…；1632280新/3332064337368ns。两枝不合并，完整旧数据见notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md。
+新完整g身份65f8d5855a2c9e46e74911412c1c4fc540ebf95dcc1837c794c5b57a099ae75d，18/25转弯+正中央钟+h1/1024浅帽。run46396335946/job141771174811实际选零种而非.20G43残形，0完整角增益试/0接受；13149新/34764987334ns，官档15367046063/19656B/SHAfc441bfe…；三η .966326/.966377/.966370，κτ5.27443/5.48106/5.55831，球负、宏动.7713<.9728，UnboundLocalError已定位并修正。完整结果与两内向球D下界/实K上界见notes/2026-11-30-r935-first-long-shoulder-and-the-two-sided-diameter-budget.md。
 
-新完整输入采用18/25长turn、正中央高度钟和h=1/1024两浅静盘，完整新g另立身份，G43只用零或.2幅的物理差作为试种。真实闭圈Cauchy的角向增益、两侧法向分支和常平移同次求，全部相位/历史云、整F0采样直径、两序球、主曲率和整像位移联立；两训练网及第三独立网，目标τ=.1D。公开工作流visible-r935-long-turn-shallow-caps-one-tenth.yml已提交启动，另同次求新g整径|K|/必要直径界；未返回不预报过关，有限直径不授连续D。完整定义见results/R935-a-longer-turn-and-two-shallow-grips-for-one-tenth-diameter-reach.md。
+同g后继H2恢复这份真实零种选态，另试五种完整宽肩横移/收径/凹入/升高并联立全角Cauchy增益、两训练网及独立网、全部历史相位物理云、完整采样D和.1D两号两序球。新方向的7倍曲率仅允许恢复提案，不改变验收1倍阈值；不重试已否决.20G43，不重算同g的已付有向K界。工作流visible-r935-long-turn-shallow-caps-one-tenth.yml已提交继续，未预报返回。
 
 **R940：真正新大圆角整闭壳及固定g**。原R937两旧.03D分支仅保历史物理44/43，不续已排的旧完整输入。新R940以凸支持曲面+.36平行体、微小负K腰带、两端真柱面折翼和共享浅帽给完整C²球面族；完整证明全时reach≥.335、D<3.31、未配准δhold>1.09、固定H及严格δE>0。新冻结g用轴高1.05的中心超椭圆及明确正径钟接两真硬口，当前物理种子尚未等距，三Gram与同g加密仍须真正解出。正文results/R940-a-large-rounded-closed-shell-at-one-tenth-of-its-diameter.md；新首包工作流visible-r940-large-fillet-actual-spatial-and-metric-first-steps.yml已提交启动：198完整Cartesian空间列、正径钟/角剪、三网格及13相两序球，每步还需连续全壳reach/宏观/握持解析预算；科学独占调用/纳秒逐类记录。未返回前不预报。R937点上任意正度量/二形构造、闭圈路径和原g一阶框保原证明范围；有限点不授全域。旧主44与独立43的实际末态、登记、官档及费用分别保原notes/log，不混谱系。
 

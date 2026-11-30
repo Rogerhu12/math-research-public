@@ -450,7 +450,7 @@
         "chain_count": 5,
         "center_separation": 0.08,
         "single_band_width": 0.19,
-        "maximum_target_curvature_ratio": 3.2,
+        "maximum_target_curvature_ratio": 7,
         "cartesian_inner_steps": 5,
         "curvature_target": 0.992,
         "roundoff_tolerance": 0.00001,
@@ -901,7 +901,7 @@
         "chain_count": 7,
         "center_separation": 0.055,
         "single_band_width": 0.19,
-        "maximum_target_curvature_ratio": 3.2,
+        "maximum_target_curvature_ratio": 7,
         "cartesian_inner_steps": 7,
         "curvature_target": 0.992,
         "roundoff_tolerance": 0.00001,
@@ -1133,8 +1133,7 @@
   "predecessor_route": "actual calibrated C42",
   "final_verification_reserve": 450,
   "warm_amplitudes": [
-    0,
-    0.2
+    0
   ],
   "revised_active_angles": [
     5.579055246424889,
@@ -1151,5 +1150,55 @@
     "sha256": "c6ed4ceacac8b0ad17d5f37b5faf9a14acd882b78b7912d8cda261d62e6c7e45",
     "scene": "04df838b9a5b78a74635fc40fed6a827f30b39ca70a96500890961a9bc405818",
     "accepted": 1
-  }
+  },
+  "resume_first_new_shoulder": {
+    "run": 46396335946,
+    "job": 141771174811,
+    "artifact": 15367046063,
+    "size": 19656,
+    "sha256": "fc441bfeba5e68113e867afc0b8bbc9041a45ca47de8c1ec8749bc531a957a7e",
+    "scene": "da31e4984c6864d7e942e3ad8b3373f4d1a4d1c567858152698805d823a730fb",
+    "accepted": 0,
+    "source_amplitude": 0,
+    "charged_calls": 13149,
+    "charged_scientific_ns": 34764987334
+  },
+  "broad_seed_search": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0.28,
+      0.16,
+      0.12,
+      0.1
+    ],
+    [
+      0.42,
+      0.23,
+      0.18,
+      0.14
+    ],
+    [
+      0.54,
+      0.27,
+      0.2,
+      0.16
+    ],
+    [
+      0.48,
+      0.3,
+      0.08,
+      0.2
+    ],
+    [
+      0.36,
+      0.32,
+      0.25,
+      0.19
+    ]
+  ]
 }

@@ -7,6 +7,7 @@ import time
 import numpy as np
 from r885_complete_named_scientific_operands import put
 from r935_long_shoulder_and_shallow_cap_material_for_reach_one_tenth import Material,Initial,A,B
+from r935_broad_shoulder_displacements_on_the_fixed_long_metric import BroadSeed
 from r935_shallow_shell_full_diameter_and_both_ordered_ball_gates import observe,collect,snapshot,GRIP,RATIO
 from r935_continue_the_actual_broad_shoulder_with_full_latitude_motion import restore,boundary_and_sections
 from r935_continue_the_broad_shoulder_with_curvature_and_image_restoration import pose_history
@@ -122,6 +123,30 @@ def run(cfg,args):
                assembled_phase_zero_diameter='all vertices and both disk triangulations',reach_ratio=RATIO,
                former_material=old.tag(),geometry_warm_source=scene(donor),starting_seeds=[],initial_scene=scene(S),parents=parents,operators=[],trials=[],accepted=[],
                levels=[],continuous=False,whole_qualification=False,other_timer={})
+    earlier=cfg.get('resume_first_new_shoulder')
+    if earlier:
+        import hashlib
+        from zipfile import ZipFile
+        archive=Path(args.prior_new).read_bytes()
+        if len(archive)!=earlier['size'] or hashlib.sha256(archive).hexdigest()!=earlier['sha256']:
+            raise ValueError('wrong whole first long-shoulder artifact')
+        with ZipFile(args.prior_new) as z:
+            match=[n for n in z.namelist() if n.rsplit('/',1)[-1]=='summary.json']
+            if len(match)!=1:raise ValueError('missing first new-shoulder scientific summary')
+            saved=json.loads(z.read(match[0]))
+        if (saved['material']!=F.tag() or saved['initial_scene']!=earlier['scene']
+            or saved['chosen_source_amplitude']!=earlier['source_amplitude']
+            or len(saved['accepted'])!=earlier['accepted'] or earlier['accepted']!=0
+            or sum(saved['calls'].values())!=earlier['charged_calls']
+            or sum(saved['costs'].values())!=earlier['charged_scientific_ns']):
+            raise ValueError('first new-shoulder scene or accounting differs')
+        S=Initial(F,donor,saved['chosen_source_amplitude']);chain=[S]
+        if scene(S)!=saved['initial_scene']:raise ValueError('restored starting long-shoulder shape differs')
+        state.update(initial_scene=scene(S),starting_seeds=saved['starting_seeds'],
+                     chosen_source_amplitude=saved['chosen_source_amplitude'],actual_prior=earlier,
+                     paid_terminal=saved['reserved_terminal_verification'])
+        print('RECOVERED_NEW_MATERIAL_WARM_TRIALS',scene(S),[v['amount'] for v in saved['starting_seeds']],
+              saved['status'],earlier['charged_calls'],earlier['charged_scientific_ns'],flush=True)
     def save():put(out/'summary.json',json_ready(state))
     def metered(tag,fn,*args):
         before=time.perf_counter_ns();covered=sum(book.work.values())
@@ -153,7 +178,7 @@ def run(cfg,args):
             ph=sorted(set(z for z in ph if 0.<=z<=np.pi))
             hold=np.linspace(0.,np.pi,2*lv['phases']+1).tolist()
             current_verification=(level,nets,ph,hold,basis,rad,angle)
-            if level==0:
+            if level==0 and not cfg.get('resume_first_new_shoulder'):
                 ranking=[]
                 for amplitude in cfg['warm_amplitudes']:
                     Y=Initial(F,donor,amplitude)
@@ -172,6 +197,29 @@ def run(cfg,args):
                 _,amount,S=min(ranking,key=lambda q:q[:2]);chain=[S]
                 state['initial_scene']=scene(S);state['chosen_source_amplitude']=amount;save()
                 print('NEW_LONG_RETURN_MATERIAL_AND_ACTUAL_SEED',F.tag(),F.desc,amount,scene(S),flush=True)
+            if level==0 and cfg.get('broad_seed_search'):
+                base=S;ranking=[]
+                state['broad_trials']=[]
+                for parameters in cfg['broad_seed_search']:
+                    proposed=bool(any(parameters))
+                    Y=BroadSeed(base,parameters) if proposed else base
+                    try:
+                        _,m=observe(Y,nets[:2],ph)
+                        val=compact(m);geo=m['physical']
+                        bad=max(val['max_violation'])+max(v['max_seam'] for v in geo)
+                        macro=max((w['hold_required']-w['whole_body_hold_lower'])/w['hold_required'] for w in geo)
+                        objective=bad+.30*max(val['eta'])+2*max(0.,macro)
+                        row=dict(parameters=parameters,scene=scene(Y),objective=objective,**val)
+                        state['broad_trials'].append(row);save()
+                        print('FULL_BROAD_PHYSICAL_TRIAL',parameters,val,objective,flush=True)
+                        if not any(w['unidentified_vertex_coincidences'] for w in geo):
+                            ranking.append((objective,parameters,Y,row))
+                    except FAIL as exc:
+                        state['broad_trials'].append(dict(parameters=parameters,error=str(exc)));save()
+                if not ranking:raise ValueError('all new broad shape measurements failed')
+                cost,parameters,S,row=min(ranking,key=lambda r:(r[0],r[1]))
+                state['selected_broad_shape']=row;state['complete_base_scene']=scene(S);chain=[S];save()
+                print('SELECTED_BROAD_PHYSICAL_CENTER',parameters,scene(S),cost,flush=True)
             for it in range(lv['iterations']):
                 full_data,base,gates,old_clouds=collect(S,chain,nets[:2],ph)
                 art=full_data;merit=base
@@ -276,4 +324,5 @@ if __name__=='__main__':
         cli.add_argument('--'+k,required=True,type=Path)
     cli.add_argument('--coordinates',type=Path)
     cli.add_argument('--bands',type=Path)
+    cli.add_argument('--prior-new',type=Path)
     args=cli.parse_args();run(json.loads(args.config.read_bytes()),args)
