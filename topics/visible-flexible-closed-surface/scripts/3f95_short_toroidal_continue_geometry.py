@@ -37,6 +37,15 @@ def main():
         raise ValueError("The requested angular resolution is below the actual predecessor")
     signal("exact_original_geometric_frontier", **old)
     args.out.mkdir(parents=True, exist_ok=True)
+    if (args.out / "final.json").exists():
+        previous_output = outputs.read(args.out / "identity.json")
+        retained = outputs.cover(args.out)
+        if (previous_output.get("prior_geometry_sha256") != old["receipt"]
+                or retained["field"] != old["field"] or retained["packet"] != old["packet"]
+                or previous_output["angles"] != args.angular):
+            raise ValueError("Output directory already belongs to a different physical continuation")
+        signal("existing_complete_or_remaining_geometric_frontier", **retained)
+        sys.exit(0 if retained["whole"] else 1)
     cmd = ["node", f"--max-old-space-size={args.heap_mb}", str(HERE / "3f95_short_toroidal_composite_directed.cjs"),
            str(args.manifest), str(args.fitted96), str(args.position), str(args.out), "geometry", str(args.levels),
            str(2*old["finest"]), str(args.angular), str(original["goal"]), str(args.angular),
