@@ -1,8 +1,8 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30T07:49:00Z",
+  "requested": "2026-11-30T07:52:00Z",
   "science": "390f4209585c336148be34c07b7e8e2767e94aa7",
-  "workflow": "b5f808d065bc005ff7821c892bf269bbb4adabd6",
+  "workflow": "7741481550e78e77fdc7903ae1770d53cd105f2c",
   "parent_job": 141699404590,
-  "purpose": "Authenticate the complete f09b input and all eight f7 physical groups. Restore only the three accepted initial slopes and five compact selected controls. Try up to 26 new physical spacetime steps, exchanging active rows at the true trial against the original three and an additional dense phase/material grid. All runner-only coefficient arrays remain temporary."
+  "purpose": "Resume the same original eight f7 groups and 26 physical spacetime exchange steps. Previous run46376629238 passed its new directional fixture, then GitHub CLI refused original log terminal escape sequences before any physical generation. Use the previously tested authenticated curl job-log path for the same log bytes. All numerical and physical source identities remain frozen."
 }
