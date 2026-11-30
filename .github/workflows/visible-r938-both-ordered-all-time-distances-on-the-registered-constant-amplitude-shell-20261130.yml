@@ -1,0 +1,84 @@
+name: R938 two ordered adaptive all-time PL bounds on both registered grids
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-both-ordered-all-time-distances-on-the-registered-constant-amplitude-shell-20261130.json'
+  workflow_dispatch:
+    inputs:
+      original_seed:
+        description: Select the initial constant-amplitude orbit instead of the default retained proposal
+        required: false
+        default: false
+        type: boolean
+      retained_artifact_id:
+        description: Optional official artifact with both actual retained meshes of the constant-positive 90-column solver
+        required: false
+        type: string
+      retained_artifact_sha256:
+        description: SHA256 of the explicitly selected complete official artifact
+        required: false
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  two-orders:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r893_complete_directed_vertices_and_opposite_triangles.py
+            /topics/visible-flex-new-mechanism/scripts/r851_native_paid_book.py
+            /topics/visible-flex-new-mechanism/results/R938-both-ordered-all-time-distances-on-the-registered-rotating-PL-shell.md
+            /topics/visible-flex-new-mechanism/scripts/r938_adaptive_two_directed_distances_of_the_complete_rotating_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_the_two_ordered_adaptive_complete_orbits.py
+            /topics/visible-flex-new-mechanism/computations/request-r938-both-ordered-all-time-distances-on-the-registered-constant-amplitude-shell-20261130.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the two scientific runtime dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive a selected measured pair of material meshes and bound both ordered distances
+        env:
+          ORIGINAL_SEED: ${{ inputs.original_seed }}
+          SELECTED_ID: ${{ inputs.retained_artifact_id }}
+          SELECTED_SHA: ${{ inputs.retained_artifact_sha256 }}
+        run: |
+          artifact=15348331150
+          digest=1fc8bc34b684e51374fca35034627101746f7d1d7929a24916a302331f23a12a
+          mode=retained
+          if [[ "$ORIGINAL_SEED" == true ]]; then
+            artifact=15346683223
+            digest=795c5021760659df951d400b9a45c816979e8a70aca2ed88ca1ad65ca447a418
+            mode=initial
+          fi
+          if [[ -n "$SELECTED_ID" || -n "$SELECTED_SHA" ]]; then
+            [[ "$SELECTED_ID" =~ ^[0-9]+$ && "$SELECTED_SHA" =~ ^[0-9a-f]{64}$ ]]
+            artifact="$SELECTED_ID"
+            digest="$SELECTED_SHA"
+            mode=retained
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip" > selected-orbit.zip
+          python topics/visible-flex-new-mechanism/scripts/r938_measure_the_two_ordered_adaptive_complete_orbits.py --config topics/visible-flex-new-mechanism/computations/request-r938-both-ordered-all-time-distances-on-the-registered-constant-amplitude-shell-20261130.json --archive selected-orbit.zip --sha256 "$digest" --mode "$mode" --out r938-all-time-bidirectional-pl
+      - name: Preserve the complete material and yaw partitions and the attained ordered witnesses
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r938-both-ordered-orbit-covers-${{ github.run_id }}
+          path: r938-all-time-bidirectional-pl/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,31 @@
+{
+  "schema": "R938-two-ordered-all-yaw-triangular-image-certificate-v1",
+  "fixed_material": "R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1",
+  "first_orbit": {
+    "run": 46352953237,
+    "artifact": 15346683223,
+    "bytes": 569590,
+    "sha256": "795c5021760659df951d400b9a45c816979e8a70aca2ed88ca1ad65ca447a418"
+  },
+  "ratio_threshold": "3/10",
+  "initial_yaw_subdivisions_per_quadrant": 4,
+  "source_depth": 5,
+  "yaw_doublings": 4,
+  "extra_cells_per_root_yaw": 12000,
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r893_complete_directed_vertices_and_opposite_triangles.py": "fe7107dcfb996eb89e1b057ac95302418dd2994641d0e9b7a60fb94359d1ca2d",
+    "topics/visible-flex-new-mechanism/scripts/r851_native_paid_book.py": "8cd718254a14270915548be19895f8fb3fa1f650fa4f1cd0d651bf717bb0f5e9",
+    "topics/visible-flex-new-mechanism/results/R938-both-ordered-all-time-distances-on-the-registered-rotating-PL-shell.md": "0259f892f8b6b3c6cdf3de992d2dab2e6bc2d6424664e89a788cf21949897f86",
+    "topics/visible-flex-new-mechanism/scripts/r938_adaptive_two_directed_distances_of_the_complete_rotating_shell.py": "c14295af2700724c6704dafdf6eb754f74f7fe59e81203bbf3c4e3901f012d69",
+    "topics/visible-flex-new-mechanism/scripts/r938_measure_the_two_ordered_adaptive_complete_orbits.py": "629ed6b75d9c770cdab75a6ddaf458af5d6049c7468ddffd35fadbdddf4023ad"
+  },
+  "default_retained": {
+    "run": 46354404901,
+    "job_id": 141635025286,
+    "head": "c15474004f9e7d9e3613989168ece170f9ec2122",
+    "artifact": 15348331150,
+    "bytes": 10026156,
+    "sha256": "1fc8bc34b684e51374fca35034627101746f7d1d7929a24916a302331f23a12a",
+    "q": "32ce6a1a4c6252799bff52ba96805f241e87e8f78475909399ffaad94faa8e1d"
+  }
+}
