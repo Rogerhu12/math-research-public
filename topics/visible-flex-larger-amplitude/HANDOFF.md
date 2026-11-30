@@ -172,7 +172,6 @@ root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clon
 
 - **R1210。** R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带上不可exact延拓，允许下帽/整空间壁自由；同任正reach下连误差→0序列亦排。用实际g_j最短路的空间曲率界先取uniform极限，再二差得C¹,¹，不假定g_j导数受控；非量化正floor不冒1ppm。关键帽小开片在握区外，继续释放帽或换真实g。
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull d76dad7fc02c412fb9704fb02c474ba724800b8d
-<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull e5e74b8f74a0c84719864f332651fa97376b26c9
 
 - **153完整新运行入口。** 六新文件全刊触发，真实run/PID须看原note；17项完整科学闭包直接复用152的19568B原参数，g/几何/种子/全18训练9冻结9refit/207相21网及线性预算逐值不变。只在三角化前统一64eps尺度物质别名，所有不同保留侧角/共rim和原collision/全signed pair守卫仍在；报实际mesh历史整身份与真实碰撞两标签。准备和采样修复不冒数值或连续管。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 8c3aede8c58910abd34bb45ebedf842cf95bd803
@@ -180,3 +179,4 @@ root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clon
 <!--run153-r1193-whole-fixed-metric-signed-sheets-->153 [实测](notes/run153-r1193-whole-fixed-metric-signed-sheets-46484021258-1.json) 双README真pull 7f8ec9ac8fae915b00da944481df487bfe92d153
 <!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 9d3c4e1564dc3b47c650a0bf70d20caeaa69b4e6
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 2b81c59475d53980ee2eb4b1fa94d43db8267950
+<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 0f5a67324b29e33e2bb6814534c91e04416e95a6
