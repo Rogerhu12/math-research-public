@@ -175,8 +175,11 @@ def guarded_trial(models,x,jets,old,guard,guard_jets,d,refine_wall=False):
         return (max(q["gram"] for q in new),alpha,y,new,g),"accepted",g["K"]
     points=quad.line_candidates(lines,old_peak)
     if refine_wall:
+        scores={}
         def rank(a):
-            return max(float(fixed.op(c+a*(v+a*q)).max())/p for (c,v,q),p in zip(lines,old_peak,strict=True))
+            if a not in scores:
+                scores[a]=max(float(fixed.op(c+a*(v+a*q)).max())/p for (c,v,q),p in zip(lines,old_peak,strict=True))
+            return scores[a]
         for a in (1.125,1.25,1.5,2.):
             if rank(a)<1.-quad.GAIN:points.append(a)
         points=sorted(set(points),key=rank)
@@ -188,7 +191,10 @@ def guarded_trial(models,x,jets,old,guard,guard_jets,d,refine_wall=False):
             continue
         if not refine_wall:return trial
         better=[v for v in rejected if v[0]>alpha and rank(v[0])<rank(alpha)]
-        if not better:return trial
+        if not better:
+            source.emit("actual_nine_grid_feasible_line",selected=alpha,unit_relative_peak=rank(1.),
+                        selected_relative_peak=rank(alpha),earlier_shape_rejections=rejected)
+            return trial
         right,why,curvature=min(better,key=lambda v:v[0]);left=alpha
         best=trial;best_score=rank(alpha);trace=[]
         # A sign-preserving bracket produces actual intermediate candidates.
