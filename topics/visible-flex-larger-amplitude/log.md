@@ -383,3 +383,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 唯一原峰先得真严格margin，再真实非平Cauchy圈以全GC和frame/position求统一正宽，同一闭场全角导速度归一及log-cutoff两jet接回。全II<1.07与全近/远signed chord付reach≥.89、宏幅/握/含反射δE。仅两开环精确；全峰改善未量化，+1.02实站>.38。原109未入main，此条实际独立重刊。
 
 本条公共Actions真实CLI pull于2026-11-30T11:12:30.954259+00:00至5f17c62e771d1cf1564b5c2b44c1e0212d073ae4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1156 — Astra-larger-e4e2a2bf-20261126
+
+根作者完成实际固定仿射初g的全环推导：a=0时c b_s−2b c_s−kc²+4kK=K_y，而真实比值(1.10,1.17)、√−K∈(.000111,.000115)使原c恒零带不兼容任何C³精确续接。显式c_s=(4kK−K_y)/(2√−K)与Gauss平方根只改微小II值，simple zeros光滑除法给全第一横jet；实际四阶位置多项式逐项核三Gram至y³，误差O(y⁴)。不升格一般C²、不继承SE3、不称全相出生或全肩。
+
+本条公共Actions真实CLI pull于2026-11-30T11:12:39.748765+00:00至179fa5292797f7ad9280583e94f8d9b313753291后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

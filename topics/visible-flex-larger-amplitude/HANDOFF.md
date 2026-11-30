@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T11:12:30.954259+00:00在公共Actions临时partial sparse clone真实git pull --rebase至5f17c62e771d1cf1564b5c2b44c1e0212d073ae4；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T11:12:39.748765+00:00在公共Actions临时partial sparse clone真实git pull --rebase至179fa5292797f7ad9280583e94f8d9b313753291；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -71,3 +71,5 @@ root于2026-11-30T11:12:30.954259+00:00在公共Actions临时partial sparse clon
 <!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull d4fa2ac506cfa5a6d0a084831a84adc75bab3fe3
 
 - **R1158。** 同R1152初g在ζ=0/−1.02两完整非平面Cauchy圈上解真GC，统一正宽开环三Gram精确；真闭场全峰严格低于R1155原p₀，全相reach≥.89及宏幅/握/δE。正宽/下降未量化，+1.02余站仍>.38，继续整段回接。
+
+- **R1156。** 真实R1151整仿射环上(K_y−4kK)/K∈(1.10,1.17)，故原R1154过零带b=√−K/c=0不满足C³精确延拓首横GC。有限simple zeros可小修c_s并完整一阶II jet；真实局部位置多项式三Gram=原g+O(y⁴)，非周期全返、全相出生或C²一般障碍。
