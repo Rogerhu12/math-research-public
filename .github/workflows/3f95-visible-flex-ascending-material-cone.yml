@@ -258,11 +258,12 @@ jobs:
           chart=json.loads(out.with_suffix(".json").read_bytes())
           if chart["chart_sha"]!=sha(out) or chart["physical"]!=row["field"]:raise ValueError("The selected physical chart changed")
           if not chart["steps"]:
-              print(json.dumps(dict(stage="no_new_material_chart",physical=row["field"],source=sha(s/"3f95_r262_ascending_angular_chart.py"))));sys.exit(0)
+              print(json.dumps(dict(stage="no_new_material_chart",physical=row["field"],source=sha(s/"3f95_r262_ascending_angular_chart.py"))))
           cmd=[sys.executable,"-u",s/"3f95_r262_ascending_angular_certificate.py","--manifest",r/"g07fine/manifest.json",
                "--field",field,"--base",base,"--physical-receipt",certificate,"--receipt-sha",receipt,
                "--chart",out,"--chart-sha",chart["chart_sha"],"--frame",r/"crown-frame-4096.json",
                "--reference-frame",r/"crown-frame-181.json","--max-depth",14,"--out",r/"angular-whole.json"]
+          if not chart["steps"]:cmd.append("--points-only")
           for v in row["observations"]+row["tail_observations"]+[row["dense_latitudes"]]:
               cmd.extend(["--parent-probe-t",v["gram_at"][0]])
           run(cmd)
