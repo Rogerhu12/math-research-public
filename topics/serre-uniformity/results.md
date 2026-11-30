@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原四Cartier行的共同短读数与两真分支余式（已证明）**：[R1489](results/R1489-original-four-Cartier-rows-common-coefficient-and-branch-remainders.md)原P2、∞及T1/Tzᵃ四行全化为同一β=[zᵃ](1−z)^(−a)读数；F₋=QC和F₊=z^(−a)(F₋−QC_<a)均低次，后者准确保原2a高截断。它们恰为同一B_geo的两指定余式，未丢QL补。两k槽用有限Vandermonde严证为unit，以g_k无条件消∞行，余下三行保仿射输入和Λ≠0，给包含所有降秩的双向判据。一般三行列式非零仍待。
+
 - **原物理形式群的整严格典型化与真实同源行（已证明）**：[R1488](results/R1488-original-physical-formal-log-Cartier-typification-and-isogeny-jets.md)实际T=−x/y给log系数H_n/n；真实Cartier曲线的Möbius投影构造整严格κ及整逆，保持全部p幂log槽。v₁=H_p、v₂=(H_{p²}−H_p^(p+1))/p，SS上v₂单位而未归一。径向模p²的κ/S、κ′有有限整reader；每条actual同源的首两行保source/target/物理λ，真循环核norm附完整非恒定U_q。Honda scaling、高v_i、原Ω/node/old收缩仍待，不把局部unit转给主行。
 
 - **原物理周期的整连接与真实首p源（已证明）**：[R1484](results/R1484-original-physical-elliptic-Gauss-Manin-and-first-p-period-source.md)同一E_u/E_b的字面方程、物理微分、两exact primitive及整GM全付；节点周期尺度为1/(2√3)。literal H_p模p恰原f，P H_p/p最高系数−4h_d为真单位。固定u↦u^p的首p周期余项B保完整Frob微分列，并由Dwork两dash周期的p²截断给有限有理式，全部SS的p阶分母及z=0边界仍保。此lift不冒充actual Honda商，源单位不代u_N/Ω收缩。
