@@ -323,3 +323,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：全有限模共同Galois子群及迹筛已证明**：FL projective惯性阶区分E[p]与所有theta大像；Goursat及真正p-kernel上的Schur–Zassenhaus给共同p′补H，保所有小像、标记与q非半单格。实际δ的SL₂矩阵单位和H平均保首腿MW线并使原m_n按χ_-变换；裸Fr迹零，43-twisted迹仅余F_+=Q√43pd实二面体的λ−λ^τ。MW非零不代Gysin非零，物理双腿匹配另付。 [完整证明](results/R1082-full-finite-galois-subgroup-and-trace-filter.md)。
+
+
+**R1082：属类平均和两原primitive根返回已证明**：全有限局部型将剩余λ/λ0限制到Cl⁺(Q√43pd)^；同δ的实际a0A²素数平均仅留V0χI。全primitive twist/Poincaré使错根块∈O·N_C，正确根R×，uD=u0D−u1N保完整carry；原S0及regular-q逆否使bad下完整算术加权和为零。r只需固定兼容χd(r)=1，zero-U与single-U局部det不可混用。仍缺该整和非零。 [完整证明](results/R1082-genus-average-and-primitive-ray-roots.md)。
