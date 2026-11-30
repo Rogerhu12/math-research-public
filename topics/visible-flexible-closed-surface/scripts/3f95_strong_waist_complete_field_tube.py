@@ -20,33 +20,44 @@ def wide(z,r):
 def mag(a):return I(np.maximum(-a.l,a.h))
 def dotV(a,b):return sum((v*w for v,w in zip(a,b,strict=True)),zero)
 def temporal(c,a,b):
-    # c is a Legendre series of degree three on normalized [0,1].
-    def at(s,der):
-        w=2*s-1
-        return ([Q(1),w,(3*w*w-1)/2,(5*w**3-3*w)/2] if not der else
-                [Q(0),Q(2),6*w,15*w*w-3])
-    def table(s,d):return sum((c[i]*rat(p) for i,p in enumerate(at(s,d))),zero)
-    A=table(a,0);E=table(b,0);W=rat((b-a)/3)
-    four=[A,A+W*table(a,1),E-W*table(b,1),E]
-    return I(np.minimum.reduce([v.l for v in four]),np.maximum.reduce([v.h for v in four]))
+    # Shifted Legendre polynomials on a rational subinterval, evaluated
+    # symbolically in unit coordinates. Convert powers to Bernstein controls.
+    degree=c.l.shape[0]-1
+    w0=2*a-1;w1=2*(b-a)
+    polys=[[Q(1)]]
+    if degree:polys.append([w0,w1])
+    for k in range(1,degree):
+        prev=polys[-2];cur=polys[-1];p=[Q(0)]*(k+2)
+        for j,v in enumerate(cur):
+            p[j]+=(2*k+1)*w0*v;p[j+1]+=(2*k+1)*w1*v
+        for j,v in enumerate(prev):p[j]-=k*v
+        polys.append([v/(k+1) for v in p])
+    values=[]
+    for i in range(degree+1):
+        row=zero
+        for k,coeff in enumerate(polys):
+            w=sum(v*Q(comb(i,j),comb(degree,j)) for j,v in enumerate(coeff[:i+1]))
+            if w:row=row+rat(w)*c[k]
+        values.append(row)
+    return I(np.minimum.reduce([v.l for v in values]),np.maximum.reduce([v.h for v in values]))
 def turn(x,y,co,si):return [x*co+y*si,y*co-x*si]
-def static_angles(n,h0,h1):
+def static_angles(n,h0,h1,modes):
     # Midpoints are exact rational turns; endpoint spread uses |sin'|,|cos'|<=1.
     mid=(h0+h1)/12
     half=rat(Q(1,2*n)+(h1-h0)/12)*2*S.D.PI
-    x=D.ang_grid(n,9)
+    M=max(3,modes);x=D.ang_grid(n,M)
     def exact(k):
         c=D.trig(mid,k);s=D.trig(mid,k,False)
-        a=x[k]*c-x[9+k]*s;b=x[9+k]*c+x[k]*s
+        a=x[k]*c-x[M+k]*s;b=x[M+k]*c+x[k]*s
         return wide(a,k*half),wide(b,k*half)
-    cs,sn=zip(*(exact(k) for k in range(1,10)))
+    cs,sn=zip(*(exact(k) for k in range(1,modes+1)))
     angles=[I(np.ones(n)),*cs,*sn]
     dtheta=rat(Q(3,n))*S.D.PI
-    return angles,wide(x[3],dtheta),wide(x[12],dtheta)
+    return angles,wide(x[3],dtheta),wide(x[M+3],dtheta)
 def deriv_controls(c):
-    raw=I(c);out=[raw]
+    n=c.shape[1];raw=I(c);out=[raw]
     for i in range(3):
-        raw=24*(raw[:,np.arange(1,25)%24]-raw);out.append(raw)
+        raw=n*(raw[:,np.arange(1,n+1)%n]-raw);out.append(raw)
     return out
 def basis_values(q,n,p):
     if q==1:q=Q(0)
@@ -57,18 +68,19 @@ def basis_values(q,n,p):
             s=(t+p-j)/(p+1-d);z[j]=[(1-s)*a+s*b for a,b in zip(z[j-1],z[j])]
     return [(span+j)%n for j in range(p+1)],z[-1]
 def angular(z,ab,b):
-    N=len(ab[0].l);s=I(np.zeros((24,N,3)))
+    N=len(ab[0].l);m=(len(ab)-1)//2;s=I(np.zeros((z.l.shape[0],N,3)))
     if not b:s=s+z[:,0:1,:]
-    for k in range(1,10):
-        xx,yy=z[:,k:k+1,:],z[:,9+k:10+k,:]
+    for k in range(1,m+1):
+        xx,yy=z[:,k:k+1,:],z[:,m+k:m+k+1,:]
         if b==1:xx,yy=k*yy,-k*xx
         if b==2:xx,yy=-k*k*xx,-k*k*yy
-        s=s+xx*ab[k][None,:,None]+yy*ab[9+k][None,:,None]
+        s=s+xx*ab[k][None,:,None]+yy*ab[m+k][None,:,None]
     return s
 class Block:
     def __init__(self,raw,h0,h1,n,bins):
-        self.bins=bins;ab,self.c,self.s=static_angles(n,h0,h1)
-        self.z={};self.cache={};self.cos=ab[1];self.sin=ab[10]
+        self.bins=bins;self.spans=raw[0].l.shape[1];m=(raw[0].l.shape[2]-1)//2
+        ab,self.c,self.s=static_angles(n,h0,h1,m)
+        self.z={};self.cache={};self.cos=ab[1];self.sin=ab[m+1]
         for d in range(4):
             z=temporal(raw[d],h0,h1)
             for b in range(min(2,3-d)+1):self.z[d,b]=angular(z,ab,b)
@@ -79,7 +91,7 @@ class Block:
             tag=(int(j),a,b)
             if tag not in self.cache:
                 if len(self.cache)>=128:self.cache.clear()
-                q=Q(int(j),self.bins);ids,ws=basis_values(q,24,5-a);T=self.z[a,b]
+                q=Q(int(j),self.bins);ids,ws=basis_values(q,self.spans,5-a);T=self.z[a,b]
                 self.cache[tag]=sum((rat(w)*T[i] for i,w in zip(ids,ws,strict=True)),zero)
             rows.append(self.cache[tag])
         center=D.stack(rows)
@@ -88,8 +100,8 @@ class Block:
         for l,h in zip(qs.l,qs.h,strict=True):
             lo=min(l,float(mid[len(lip)])/self.bins);hi=max(h,float(mid[len(lip)])/self.bins)
             # Add a full adjacent knot on both sides to absorb floor rounding and wrap.
-            k0=int(np.floor(24*lo))-1;k1=int(np.ceil(24*hi))+1
-            ids=np.arange(k0,k1+5-a,dtype=int)%24
+            k0=int(np.floor(self.spans*lo))-1;k1=int(np.ceil(self.spans*hi))+1
+            ids=np.arange(k0,k1+5-a,dtype=int)%self.spans
             lip.append(np.max(D.absmax(self.z[a+1,b][ids]),axis=0))
         return wide(center,err[:,None,None]*I(np.stack(lip)))
     def correction(self,qs,q1,q2):
@@ -159,7 +171,7 @@ def pay(P,delta,j,kind,sub,cb,sb):
     degree=np.all(core&(hom[0].l>0),axis=1)
     return [np.minimum(*kk).min(axis=1),supp.l.min(axis=1),off.h.max(axis=1),rho.l.min(axis=1),degree]
 def run(field,nr,na,nt,hfirst,hend,expect,jlist,prior=None,out=None):
-    with np.load(field,allow_pickle=False) as z:c=z['c'].reshape(4,24,19,3)
+    c,spans,modes,degree=D.read_field(field)
     key=hashlib.sha256(np.asarray(c,dtype='<f8').tobytes()).hexdigest()
     if key!=expect:raise ValueError(('field',key,expect))
     cuts=sorted({Q(i,nr) for i in range(nr+1)}|{Q(1,6),Q(7,120),Q(13,120),S.d,Q(1,10),Q(1,4),Q(1,2),Q(3,4),Q(21,100),Q(706,1000),Q(906,1000)})
@@ -240,7 +252,7 @@ def run(field,nr,na,nt,hfirst,hend,expect,jlist,prior=None,out=None):
     if out:
         Path(out).write_text(json.dumps(dict(key=key,degree_checked=True,nr=nr,nt=nt,na=na,charts=jlist,hfirst=hfirst,hend=hend,
                     deferred=unpaid,paid_volume=str(paid_volume),accepted_bounds=global0)))
-    print(json.dumps(dict(field=key,charts=jlist,time_slabs=[hfirst,hend,nt],angular=na,radial=nr,
+    print(json.dumps(dict(field=key,space=[spans,modes,degree],charts=jlist,time_slabs=[hfirst,hend,nt],angular=na,radial=nr,
              radial_time_tiles=ncell,unresolved=bad,worst=worst.tolist(),firstbad=firstbad,
              all_time=hfirst==0 and hend==nt and jlist==list(range(6)) and bad==0)),flush=True)
     return bad
