@@ -4,8 +4,8 @@ const K=require('./3f95_short_toroidal_arch_bounds.cjs'),P=require('./3f95_short
 const F=require('./3f95_short_toroidal_fitted_bounds.cjs'),C=require('./3f95_short_toroidal_correlated_gram.cjs');
 const R=require('./3f95_short_toroidal_curvature_residual.cjs'),N=require('./3f95_short_toroidal_donor_jets.cjs'),A=require('./3f95_short_toroidal_composite_jets.cjs');
 const shared=require('./3f95_short_toroidal_shared_row.cjs');
-const [mp,fp,cp,work,mode='pilot',nl='5',nr='320',na='512',goalText='.001',capText='16384']=process.argv.slice(2);
-if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|cachecheck|pilot|geometry|metric|both [levels radial angular gram-limit max-angular]');
+const [mp,fp,cp,work,mode='pilot',nl='5',nr='320',na='512',goalText='.001',capText='16384',priorWork,priorSHA]=process.argv.slice(2);
+if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|cachecheck|pilot|geometry|metric|both [levels radial angular gram-limit max-angular [prior-work prior-final-sha256]]');
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex'),read=p=>fs.readFileSync(p);
 const mb=read(mp),fb=read(fp),cb=read(cp),man=JSON.parse(mb),base=JSON.parse(fb),full=JSON.parse(cb),bytes=read(path.join(path.dirname(mp),man.payload_file));
 const binary=x=>{const b=Buffer.alloc(x.length*8);x.forEach((v,j)=>b.writeDoubleLE(v,8*j));return b};
@@ -28,6 +28,27 @@ const passes=b=>b.every(Number.isFinite)&&b[0]>.015&&b[1]>.115&&b[2]>.348&&b[3]>
 const identity={field:full.actual,coefficient:full.final_coefficient,target:full.target,donor:full.donor,base:hash(fb),packet:hash(cb),native:full.native,local:full.local,
  charts:full.chart.map(x=>x.field),source:hash(read(__filename)),modules:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','curvature_residual','donor_jets','composite_jets','shared_row'].map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),
  mode,start,angles,goal,cap};
+let prior=null;
+if(priorWork||priorSHA){
+ if(mode!=='geometry'||!priorWork||!/^[a-f0-9]{64}$/.test(priorSHA)||path.resolve(priorWork)===path.resolve(work))
+  throw Error('Geometry-only continuation requires a separate original receipt and output');
+ const pb=read(path.join(priorWork,'final.json'));if(hash(pb)!==priorSHA)throw Error('Incorrect original coverage receipt');
+ prior=JSON.parse(pb);
+ const pi=prior.identity,keys=['field','coefficient','target','donor','base','packet','native','local','charts'];
+ if(!['both','geometry'].includes(pi.mode)||keys.some(k=>JSON.stringify(identity[k])!==JSON.stringify(pi[k]))||
+    identity.modules.slice(0,7).some((v,j)=>v!==pi.modules[j])||
+    prior.oracle.actual!==identity.field||prior.oracle.target!==identity.target||prior.oracle.material_sites!==15||
+    prior.oracle.coordinates!==270||prior.oracle.miss>5e-10||prior.oracle.target_miss>5e-10)
+  throw Error('Previous proof and present physical two-jet evaluator differ');
+ const pp=prior.remaining_children;
+ if(!Number.isSafeInteger(prior.finest)||prior.finest<32||start!==2*prior.finest||angles<(prior.history.at(-1)?.nu??pi.angles)||
+    !Array.isArray(pp)||pp.length%2||pp.some((v,j)=>!Number.isSafeInteger(v)||v<0||v>=start||(j&&v<=pp[j-1])||(j%2?v!==pp[j-1]+1:v%2))||
+    !Number.isSafeInteger(prior.units)||prior.units+pp.length/2!==prior.finest||prior.whole!==(pp.length===0)||
+    !Number.isSafeInteger(prior.cells)||prior.cells<0||
+    (prior.units>0&&(!prior.geometry_bounds||!passes(names.map(k=>prior.geometry_bounds[k])))))
+  throw Error('Original actual geometry partition is incomplete');
+ identity.prior_geometry_sha256=priorSHA;
+}
 fs.mkdirSync(work,{recursive:true});const meta=path.join(work,'identity.json'),id=JSON.stringify(identity);
 if(fs.existsSync(meta)){if(read(meta).toString().trim()!==id)throw Error('Wrong cached physical identity')}else fs.writeFileSync(meta,id+'\n');
 function oracle(){
@@ -48,14 +69,14 @@ function oracle(){
  console.log(JSON.stringify(out));if(seen!==15||miss>5e-10||tmiss>5e-10)throw Error('Independent actual full physical evaluator disagrees');
  return out;
 }
-const chk=oracle();if(mode==='oracle')process.exit(0);
+const chk=prior?prior.oracle:oracle();if(mode==='oracle')process.exit(0);
 if(mode==='cachecheck'){
  const nt=1280,nu=1024,rows=[3,94,615];
  const result=shared.compare(K,C,base,make,nt,nu,rows,R.sylvester);
  console.log(JSON.stringify({stage:'same_actual_composite_full_row_bit_check',actual:full.actual,target:full.target,nt,nu,rows:result}));
  process.exit(0);
 }
-let pending=mode==='pilot'?[0,.025,.075,.142,.166,.207,.24,.38,.483,.78,.96].map(x=>Math.floor(x*start)):Array.from({length:start},(_,i)=>i);
+let pending=prior?[...prior.remaining_children]:mode==='pilot'?[0,.025,.075,.142,.166,.207,.24,.38,.483,.78,.96].map(x=>Math.floor(x*start)):Array.from({length:start},(_,i)=>i);
 pending=[...new Set(pending)];let good=[],history=[],lower=0,lowerCell=null;
 const geom=mode!=='metric',metric=mode!=='geometry',last=mode==='pilot'?1:levels;
 for(let lev=0;lev<last&&pending.length;lev++){
@@ -79,10 +100,23 @@ for(let lev=0;lev<last&&pending.length;lev++){
   upper:metric?Math.max(...rows.map(x=>x.upper)):null,geometry_unpaid:geom?rows.filter(x=>!x.bounds||!passes(x.bounds)).length:null});
  console.log(JSON.stringify({stage:'true_composite_directed_level',...history.at(-1)}));pending=no.flatMap(x=>[2*x.i,2*x.i+1]);
 }
-const finest=history.at(-1).nt,units=good.reduce((v,q)=>v+finest/q.nt,0),whole=mode!=='pilot'&&units===finest;
+const finest=history.at(-1)?.nt??prior?.finest;
+if(!Number.isSafeInteger(finest))throw Error('Missing final physical partition');
+const inheritedUnits=prior?prior.units*(finest/prior.finest):0;
+const units=good.reduce((v,q)=>v+finest/q.nt,inheritedUnits),whole=mode!=='pilot'&&units===finest;
+const inheritedBounds=prior?.geometry_bounds?names.map(k=>prior.geometry_bounds[k]):init();
+const totalBounds=good.reduce((acc,q)=>q.bounds?outer(acc,q.bounds):acc,inheritedBounds);
 if(mode!=='pilot'&&(units+pending.length/2!==finest||whole!==!pending.length))throw Error('Incomplete radial partition check');
-const out={identity,oracle:chk,history,whole,finest,units,cells:good.reduce((v,q)=>v+q.nu,0),remaining_children:pending,geometry_bounds:geom&&good.length?Object.fromEntries(names.map((k,i)=>[k,good.reduce((s,v)=>outer(s,v.bounds),init())[i]])):null,
+const out={identity,oracle:chk,history,whole,finest,units,cells:good.reduce((v,q)=>v+q.nu,prior?.cells??0),remaining_children:pending,geometry_bounds:geom&&units>0?Object.fromEntries(names.map((k,i)=>[k,totalBounds[i]])):null,
  paid_gram_upper:metric&&good.length?Math.max(...good.map(q=>q.upper)):null,point_lower:metric?lower:null,point_cell:lowerCell};
+if(prior){
+ out.prior_geometry_work=path.relative(path.resolve(work),path.resolve(priorWork));
+ out.prior_geometry_receipt=priorSHA;
+ console.log(JSON.stringify({stage:'retained_original_physical_geometry',field:identity.field,target:identity.target,
+  original_finest:prior.finest,original_paid_units:prior.units,original_paid_cells:prior.cells,
+  original_remaining_leaves:prior.remaining_children.length/2,new_geometric_cells:out.cells-prior.cells,
+  original_receipt:priorSHA}));
+}
 const result=JSON.stringify(out)+'\n';fs.writeFileSync(path.join(work,'final.json'),result);console.log(JSON.stringify({stage:'actual_composite_directed_cover',actual:full.actual,target:full.target,mode,whole,finest,units,
  cells:out.cells,remaining_children:pending.length,geometry_bounds:out.geometry_bounds,paid_gram_upper:out.paid_gram_upper,point_lower:out.point_lower,receipt:hash(result)}));
 if(!whole&&mode!=='pilot')process.exitCode=1;
