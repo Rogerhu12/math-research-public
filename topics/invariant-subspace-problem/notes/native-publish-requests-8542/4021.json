@@ -1,0 +1,32 @@
+{
+  "number": 4021,
+  "message": "ISP 4021: return all three true polars and all twenty-seven original coefficients in one theta",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-full-theta-polars-4021-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-full-theta-polars-4021-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016整t0闭/t付/Δ入I，4020整v=p/Δ0闭/v−p一般付；4021真三polar/权/全27同θ普通回填，4011位置≤16/η付，3971尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧4008整f*0六行/全E8伴随闭，4011整η两行位置商≤16、4012真D/Fi/γ付η。现[4021三完整polar、权与全27同θ原回填](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md)给所有vi/ai/P/N/六mean、真M/γD/δ与尺度；Cpol=J(t4+ηt5)/L²，B/A真实三邻Lagrange及原Fi/矩误差完整；Tpoly整单位，δ原分子/分母度≤7/8。Uθ统一控制原值分母CP9/CH11（不包括未核全部乘子分母）；全部位置根/排序/θ未知头保，未称核心空，3971尾冻。真D最高五值、c2/c3单位、四无尺度θ值、全27二次尺度及P15系数单位/≤960纯稿均根全文核待逐条推。单HB0真实x0上4013q0/4014f0闭，可用q/f（HC对称）；Λ新未刊稿27651的F3三次系数根审发现误算，相关mod尾/Λ付款暂停更正，旧已刊无影响。x0/HB整图、无活动余根/外部H重根/双差七值及其它分拆仍开，普通ISP未完成。"
+    ]
+  ],
+  "indexEntry": "- **纯完整回填／同 theta 的三真实 polar、权与全部二十七原系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md)。显示全部真实M/Fi/矩与E*误差、delta尺度和同点全27；旧单位Utheta控制原值分母CP9/CH11，实际乘子分母另逐项查。全部位置/排序及未知头保留，无新数学执行或空性结论。",
+  "logLines": [
+    "4021纯稿b4954d04e2df89114e9d7e68d28e647fc5cbd0a8/14329B/504拆行/SHA256430857fd37a80490b5231bda2affa217e88afbf8eb7e546ba306cc870a000c5a已根全文静读逐式手核；0程序/导入/试算，不以新增执行作门。",
+    "完整RA/RB/RC、所有vi与ai、sumqi=L²及三真实polar按Lagrange返回；Cpol的EH/Esci，B的g1、A的g3误差全保。真正M包含D列和实际尺度，全16P/11N/6mean、EA/CP/CH两向来源完整。",
+    "原Fi与n/d/R、Nw完整误差给同一δsc，Tpoly整单位但不付其最高头；δ分子度≤7/分母≤8。统一Uθ的幂界仅对原值（CP9/CH11），普通expanded乘子仍须核actualDEN，未宣称所有乘子由Uθ^11控制。",
+    "4016/4020整t0及v=p原排除已完成，一般3+2仍开。本稿全位置根/排序/θ保留，接已根审D高jet等纯后继；单HB新未刊27651误算已拦并更正，禁止暂用其Λ付款，所有旧冻结尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md",
+      "blob": "b4954d04e2df89114e9d7e68d28e647fc5cbd0a8",
+      "sha256": "430857fd37a80490b5231bda2affa217e88afbf8eb7e546ba306cc870a000c5a"
+    }
+  ]
+}

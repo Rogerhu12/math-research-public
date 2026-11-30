@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯完整回填／同 theta 的三真实 polar、权与全部二十七原系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md)。显示全部真实M/Fi/矩与E*误差、delta尺度和同点全27；旧单位Utheta控制原值分母CP9/CH11，实际乘子分母另逐项查。全部位置/排序及未知头保留，无新数学执行或空性结论。
+
 - **实际普通排除／整个 v=p、Delta=0 原面及一般 v−p 单位** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md)；[实际13记录与执行回执](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-metadata.json)。0.113919896秒、exit0，七源gcd为一次且唯一Sx目标整除，NUM/Rat/Quad全15原回乘；保V*0厚度。与4016原Delta关系合成，一般v−p真可逆，P2平方头付款；一般3+2仍开。
 
 - **唯一新目标登记／整个 v=p、Delta=0 的全十五原值及七个单 x 来源** — [完整输入](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md)；[冻结源码](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542.py)。两纯前置4017/18先已发表；全部631/376行根静审，保自由t²=V*与真实T1平方，六已付支持、固定七序和唯一Sx^deg(g)；需完整NUM/Rat/Quad十五标签普通回乘。120秒/1GiB/135，登记时0预执行，未预报空性。
