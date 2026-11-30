@@ -33,3 +33,5 @@ R1224固定保护腰和整端≤.13位移迫两颈支撑法向面积≥.192；�
 **R1225真实全长桥已刊。** L=1.25的非线性Dirichlet ODE在完整周期有真全幅解，真空间frame与Cartesian积分严格给全qw/qq/ww；两口法角时钟q0=u+J/f→q1=u，实际位置/二jet周期均付，但两口非平，不能直接接旧圆帽。每真实高度的全延拓凸曲线证明整带嵌入，真chord给材料>.992、全角直径<4.60，全部曲率分区给局部半径>.47。该角滑移的整带像不变；不同脚normal-product和实际闭帽未解，焦距不代全管。新对称更长输入和实际帽BVP独立继续，不改活156原场/g/预算。
 
 **R1226厚环带全管和真弯曲已刊。** 独立L3，两端对称clock，非线性Dirichlet唯一解随幅参实解析；真实Cartesian全三Gram对同一固定平g exact。完整补偿内法心圈有正速与共同支持平面，凸核投影证明全部不同材料双符号法向积r=.467，不只focal。D全角<4.64；一次选足够小固定η的实际movie同时给环带材料>.2D及环带δE>0，非把η送零精化。真实A反向w、quarter deck配两口所有world二jet，只剩一个真实同g帽BVP；闭面seam不再是拓扑边界，必须另付闭图像证，且帽加入后全D/全reach须重付。完整公开原科学run46524890123/source f01fb0cf7e8529deede1ad98a8b7b027a7d7ddc3实际完成1000区间/2000精确有理不等式且全正；全682419B原表留原artifact，小原result4468B逐字入notes，完整源参及原稿在原公开controlcommit可复算。此证明不改变156预算/场/g，也未完成闭题。exact_cap_closure继续真帽GC，math_resume另研究真实torus内回程，均不把纯粘边或C¹,¹凸包冒闭g。
+
+**R1227固定Bishop闭截面已排。** 真Bishop frame与周期原点先付，完整profile的g=dv²+H²du²；全period Killing积分迫截面向速度常数，与R1226真实材料flow非恒矛盾。此类静态管不能继续当候选；允许曲壁真实随相变动的回程及非凸一帽GC仍开放，不外推数值ppm。原156科学继续、首PID/g/数值未观察；独立原日志HEAD仅得Azure404/无size，未作任何GET，不以此推失败或启动状态。未来行政续工的topic-size优化只准备，不改变活跃原source/参数/预算。

@@ -23,3 +23,5 @@
 - [R1225：完整宽度的精确嵌入空间环带](R1225-a-full-width-embedded-flat-space-annulus-transfers-the-ellipse-material-clock-to-the-circle-clock.md) — 真3Gram/真周期两非平口/宏材料幅；闭帽与全tube仍开放。
 
 - [R1226：同一厚环带的真实有限弯曲与全法向积](R1226-a-finite-bending-of-one-thick-flat-space-annulus-with-congruent-nonplanar-exits.md) — 完整公开1000×2有理证书全正；D<4.64、r=.467、两商位移、真实两口互配，一帽仍待解。
+
+- [R1227：固定Bishop全闭截面的材料流障碍](R1227-a-closed-fixed-bishop-plane-profile-cannot-carry-the-R1226-material-slide.md) — 真周期Killing积分；动态空间闭连接仍开放。
