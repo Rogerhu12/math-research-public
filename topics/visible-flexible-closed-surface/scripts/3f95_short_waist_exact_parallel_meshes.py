@@ -7,7 +7,7 @@ def module(name):
     sp=importlib.util.spec_from_file_location(name,Path(__file__).with_name(name+'.py'));m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m);return m
 R=module('3f95_short_waist_parallel_metric_refinement')
 S=module('3f95_short_waist_sixfold_parallel_refinement')
-E=module('3f95_short_waist_mesh_embedding')
+embedding=module('3f95_short_waist_mesh_embedding')
 def main():
     opt=argparse.ArgumentParser();opt.add_argument('packet',type=Path);opt.add_argument('out',type=Path)
     opt.add_argument('--rad',type=int,default=14);opt.add_argument('--nu',type=int,default=36)
@@ -65,7 +65,7 @@ def main():
     for row in rows:
         path=area/row["file"]
         if path.stat().st_size>=5_000_000:raise ArithmeticError("mesh exceeds five decimal megabytes")
-        row["decimal_embedding"]=E.verify(path)
+        row["decimal_embedding"]=embedding.verify(path)
     record=dict(field=R.sha(c),packet=hashlib.sha256(o.packet.read_bytes()).hexdigest(),meshes=rows)
     print(json.dumps(record),flush=True);(area/'mesh-check.json').write_text(json.dumps(record,indent=2)+'\n')
 if __name__=='__main__':main()
