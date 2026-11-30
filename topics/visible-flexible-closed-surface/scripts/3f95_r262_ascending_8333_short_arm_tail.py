@@ -33,7 +33,7 @@ def run(o):
         nonlocal total,minimum
         l,h=Q(t,2**depth),Q(1,2**depth)
         jets=c.physical(reg,w,right,gamma,df,phase,nu,l,h)
-        k=c.G.raw_measure(jets,float(np.nextafter(9.41,-np.inf)))["raw_K_Sylvester_min"]
+        k=c.G.raw_measure(jets,float(np.nextafter(o.curvature,-np.inf)))["raw_K_Sylvester_min"]
         if k>0 or depth>=14:
             total+=nu;minimum=min(minimum,k)
             rows.append([t,depth,k])
@@ -47,14 +47,15 @@ def run(o):
     result=dict(source=F.sha(Path(__file__)),physical=FIELD,coefficient=COEF,base=BASE,metric=observer,
                 original_full_receipt=PARENT_RECEIPT,original_full_partition=[64,1424,5832704],
                 angular_halfsector=nu,original_R358_span=span,frame=F.sha(o.frame),actual_root_spans=[62,63],
-                actual_spline_authentication=authentication,threshold=9.41,minimum_sylvester=float(minimum),
+                actual_spline_authentication=authentication,threshold=o.curvature,minimum_sylvester=float(minimum),
                 cells=total,leaves=len(rows),depth14_units=units,failed=sum(k<=0 for _,_,k in rows),
                 proves_original_stricter_curvature=False)
     o.out.write_text(json.dumps(result,allow_nan=False)+"\n")
-    print(json.dumps(dict(stage="separate_8333_two_terminal_spans_real_curvature",**result,receipt=F.sha(o.out)),flush=True)
+    print(json.dumps(dict(stage="separate_8333_two_terminal_spans_real_curvature",**result,receipt=F.sha(o.out))),flush=True)
     if result["failed"]:raise ArithmeticError("The separate wider curvature budget has unresolved physical cells")
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
     for n in ("manifest","frame","field","base","out"):ap.add_argument("--"+n,type=Path,required=True)
+    ap.add_argument("--curvature",type=float,choices=(9.34,9.41),default=9.41)
     run(ap.parse_args())
