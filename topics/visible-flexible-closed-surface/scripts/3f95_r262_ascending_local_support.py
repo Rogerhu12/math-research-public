@@ -69,8 +69,9 @@ def covering_supports(spans,observations):
 
 
 
-def interior_supports(fixed,models,jets,observations,spans):
+def interior_supports(fixed,models,jets,observations,spans,end=RIGHT):
     """Cover every near-maximal radial sample by several genuine quintic controls."""
+    if end not in (RIGHT,Fraction(1)):raise ValueError("Unknown outer support in the physical position space")
     if spans not in (32,64):raise ValueError("Expected uniform 32- or 64-span controls")
     width=10 if spans==32 else 12
     sites=[]
@@ -82,24 +83,35 @@ def interior_supports(fixed,models,jets,observations,spans):
         R=model["ops"][0][0]
         for j in np.flatnonzero(by_radius>=.997*by_radius.max()):
             t=model["t"][j]
-            if t>=float(RIGHT):
+            if t>=float(end):
                 protected_near.append((index,float(t),float(by_radius[j])))
                 continue
             sites.append((index,float(t),R[j]))
-    meta=dict(near_peak_fraction=.997,near_peak_rows=len(sites),
+    meta=dict(actual_support_end=str(end),near_peak_fraction=.997,near_peak_rows=len(sites),
               protected_near_peaks=protected_near,criterion="three basis values >=1/32 and total basis mass >=0.75")
-    if not sites or any(q["gram_at"][0]>=float(RIGHT) for q in observations):
+    if not sites or any(q["gram_at"][0]>=float(end) for q in observations):
         return [],dict(meta,reason="An observer maximum is fixed outside the active radial support")
     positions=np.array([t for _,t,_ in sites])
     basis=np.asarray([v for _,_,v in sites])
+    opened=end==1
+    available=basis!=0
+    if opened:
+        meta["criterion"]="all available clamped physical control values at each movable near-peak radius"
+        immobile=[float(t) for t,row in zip(positions,available,strict=True) if not np.any(row)]
+        if immobile:return [],dict(meta,unmovable_clamped_radii=immobile)
     options=[]
-    for start in range(spans*15//16-width+1):
+    for start in range(int(spans*end)-width+1):
         left,right=Fraction(start,spans),Fraction(start+width,spans)
         rows=support_rows(fixed,spans,left,right)
         controls=basis[:,rows]
         substantial=(controls>=1/32).sum(axis=1)
         mass=controls.sum(axis=1)
-        good=(substantial>=3)&(mass>=.75)
+        if opened:
+            included=np.zeros(basis.shape[1],dtype=bool)
+            included[rows]=True
+            good=~np.any(available[:,~included],axis=1)
+        else:
+            good=(substantial>=3)&(mass>=.75)
         if not good.any():continue
         mask=sum(1<<int(j) for j in np.flatnonzero(good))
         options.append((left,right,mask))
@@ -147,7 +159,14 @@ def interior_supports(fixed,models,jets,observations,spans):
     controls=basis[:,rows]
     counts=(controls>=1/32).sum(axis=1)
     total=controls.sum(axis=1)
-    if min(counts)<3 or min(total)<.75 or max(b for _,b in windows)>RIGHT:
+    if opened:
+        missing=np.ones(basis.shape[1],dtype=bool)
+        missing[rows]=False
+        inadequate=bool(np.any(available[:,missing]))
+        meta["minimum_available_controls"]=int(np.min(available.sum(axis=1)))
+    else:
+        inadequate=min(counts)<3 or min(total)<.75
+    if inadequate or max(b for _,b in windows)>end:
         raise ArithmeticError("A selected window does not preserve the required physical leverage")
     meta.update(min_substantial_controls=int(min(counts)),minimum_retained_mass=float(min(total)),
                 near_peak_range=[float(min(positions)),float(max(positions))],
