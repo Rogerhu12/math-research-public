@@ -259,3 +259,5 @@
 - [R200：完整192试探及新物理Schur中心](results/R200-complete-192-mode-mixed-trial-and-physical-Schur-centre.md)：865阵/296962048B全收，原128输入共根无重置；新W>.000016724476、S>.00013580074699，完整原端腰费用<1.131960e−16/1.146100e−35。新129–192反馈及旧D差保留；全双侧体源/∞待。
 
 - [R199：真实物理小cutoff的全负scalar接收](results/R199-lower-physical-cutoffs-in-the-negative-scalar-receiver.md)：pre-J支撑≥12/24/40/64的WPL费4.451603/4.083652/4.030121/4.028063；完整weighted Neumann、physical低漏回与独立mean流保留。天然频率不能替代物理支撑。
+
+- [R202：真非线性正支四物理cut系数](results/R202-actual-four-nonlinear-selected-positive-cut-adjoint-observations.md)：原4656格全adjoint/源/δ/mean/∞已收；前四模完整双边A0<5.82411e−10，首模已知接收余项主导，不能授旧cut门；同R195支可消费，剩余body另付。

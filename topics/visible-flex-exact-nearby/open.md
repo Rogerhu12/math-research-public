@@ -156,16 +156,16 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-30 当前实际接续
 
-会话Astra-exact-e4c2051d-20261130，QUEUE进行中。[本次全部逐字open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/11db54de11d6b7b3eda29fa2363c2945fd1c2101/topics/visible-flex-exact-nearby/open.md)保全部旧域、公式、单位、mean/ports/失败/unknown和未付义务；1–8不改，旧成功科学不重算。
+会话Astra-exact-e4c2051d-20261130，QUEUE进行中。[压缩前完整逐字open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/58ccb43cb32d45c8829b31ecc3547a7e723c518c/topics/visible-flex-exact-nearby/open.md)保全部域/公式/units/mean/ports/失败/unknown及未付义务；§1–8逐字不改，旧成功科学禁重。
 
-POSALL全正/独立mean/96even/∞stable/Robin/准入选高、ROOTCHARTS及RAW96 wholehigh真换行已付；R164/R162自然DtN coercive onto/逆61375及纯F WPL152.406970已付。**Cphys≤5.5和全high反馈96物理腰Schur未付。**R154五真负根消元不付正图；R155真128 trial finite W>.0000168085/S>.00013648315，完整四块3e−6/8e−6后验待。R169两普通负particular五腰/双mean0/负body已付，正约束未合。
+POSALL全正/mean/96even/∞stable/真Robin/准入选高、ROOTCHARTS/RAW96已付。R164/R162自然DtN onto/逆61375与纯F WPL152.406970已付。**Cphys≤5.5与全high反馈96物理腰Schur仍待。**R154真五负根/R169负particular不付正约束。
 
-R175两末端全收：正unscaled<3.63e−14；负旧trial source lower>.002286360、joint upper.000232630819，非奇异。R183同隐式a/H*原root128 trial正33/负32格全收，原两组unscaled upper .689528/2.184137，128列129+源lower>.01391895/.00460967；源下界不当matrix误差下界。真cut八点Lebesgue<1.444475/T<14.387522。R191负N192全33格接收已成，加旧正末15/端及signed差四块各<6.64e−8，仅旧3040起值局部；新全192 producer46383399073/1完整success；R200全865阵/waist/原端已收，新W>.000016724476/S>.00013580074699、129–192反馈保；新真root32后验running，中段/∞仍待。R179全96⊕∞齐次选高<2^-31223140/腰<2^-31223168已付；全体源/∞反馈仍待。
+R175旧双末端已收；R183旧128共真root正33/负32虽全收，两组upper .689528/2.184137且129+源lower非matrix误差lower。R191旧3040 anchor起N192负33格局部四块<6.64e−8。R200完整192 producer46383399073/1、reader46387338519/1全865阵/waist/原端收，新W>.000016724476/S>.00013580074699；129–192反馈、旧D差upper .000161341310317保。新共真root32后验running，全中段/∞待。R179全96⊕∞齐次height<2^-31223140/腰<2^-31223168只免选高列。
 
-R151/R159真实(1−t)残差支与两pin局部族已成，R178去旧端A3退出。R185消末端退出；R195在同原s=0支扩cap并保同实际94步/Nash、全频hybrid cut自动<7.82e−8/高窗有余，真Z<5.70e−10；仅body≤8e−4退出，t1未付。原s>0桥不自动继承新g_b源界。R184真Newton trial三强值小、Jerr<1.906340e−9/Eerr<3.812679e−9，真强下界0，不能代实际支通过。R186物理trial γ<6.123536732e−12/Z<2.532988730e−13全收，真tangent四区间含0；新真实cap源<4.570438e−14|1−t|，连未知linear/quad/mean/真实outer已用于R185。R189全非线性误差E<4.966e−9t、真总弱root<1.604e−8t；新四adjoint已success待全收；全径向双端mean首次发，非均值body仍待。
+R151/R159真实(1−t)支/两pin局部族，R178去旧端A3门；R185消末端退出，R195保原94步/Nash选择扩cap付全频hybrid cut<7.82e−8/高窗/真Z<5.70e−10。仅原s=0剩body≤8e−4退出，t1未付，s>0不自动继承。R184/R186三强小值仅trial，真tangent区间含0。R189实际误差E<4.966e−9t/总弱root<1.604e−8t；R202四真cut双sign A0<5.82411e−10未授旧门。新全r双端mean与1–12低波三组首发，body余高另付。
 
-ASQ28原完整whole1.1994e259/false保。R188原两high全部Laurent leakage分账，真实right和∞共<2.633882607，finite须另付。R177 unitdisk46375852718/1全收，finite77.317404711/whole86.284148259 false；R187/R188换费45.302240630仍false，继续新joint有限接收。R182≥896费4.028027/R187余项8.553825，R199真physical≥12/24/40/64费4.451603/4.083652/4.030121/4.028063只用于对应preJ源，完整mean/positive/nonlocal及matched Schur仍另付。
+ASQ28原whole1.1994e259/false保；R177unitdisk全收finite77.317404711/whole86.284148259 false，R187/R188换费45.302240630仍false。R188两high+∞<2.633882607；R187任意preJ8.553825，R199真physical≥12/24/40/64费4.451603/4.083652/4.030121/4.028063。新fixed-lag正交接收在审；完整mean/positive/nonlocal/∞反馈不混费。
 
-平极路线R152形式mean、R153三阶metric设计、R157principal真四周期、R160整圈subprincipal、R163真c1=0已付。R167/R173 d4真全频非线性极帽及物理cubic极端，R176任意小Hs单incoming真全mixed上半球/固定metric/两mean/C²嵌入已付。R180真两polar holonomy已消两bank匹配后剩余腰mean；非零bank、静开片和有限可见族仍待。R172只证d4静参考D<4.24/reach≥.185。R181精确radial gauge排除q和预补k作为两个独立主散射分支控制，原分尾阶三阶设计仍有效。R190真on-shell无1/K通量给单图|a|=(Φ′)^2，不授Maslov或多图全逆。其他RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
+平极R152/R153/R157/R160/R163已付形式/三阶/四周期/主下阶；R167/R173真非线性极帽，R176任意小Hs单incoming真mixed半球/固定metric/mean/C²；R180只在两bank先匹配后消剩余腰mean。R172仅d4静参考reach；R181q与预补k主散射重复，R190真flux给单图|a|=(Φ′)^2，不授多图逆。多绕/镜像有限cap/径向cells在核，非零bank+共同静开片+有限可见振幅仍待。
 
-PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus；OPENSHAPE共值未必0；HOLONOMYBRIDGE仅一scalar。§1–8与本次完整前open的全部源/mean/ports/ν/选高/第四Robin/Schur/世界匹配及最终README义务逐项保留，必须同解。held和含反射δE为像集Hausdorff，纯刚体相移δE=0；继续真正闭合。
+PLANARPHASE/COLLAR/FIXEDMETRIC仅annulus，OPENSHAPE共值未必0/HOLONOMYBRIDGE仅scalar；RULED/FLATRIMS/CAPINVERSE/COLLISION未有共同闭面。所有ν/选高/第四Robin/Schur/mean/世界frame/period/双cap及最终一次冻结必须同解。held与含反射δE为像集Hausdorff，纯刚体相移δE=0；未达README，持续真正闭合。
