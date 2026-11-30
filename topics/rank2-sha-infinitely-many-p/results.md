@@ -446,3 +446,6 @@
 
 
 **R1082：指定tame与p第一野角的真实双野CM伙伴中心非零**：密度一研究p由Mikawa取q≡−1(28p)、q≪p^1.94且p||q+1；某实际j≠0使L(ψη_pν_(p,i)μ_q^j,1)≠0。两惰处根号−、全level Np⁴q²、原残余不变；完整两wild Fourier和真实modp²/带1/p的modp线付均值，CRT Galois固定η、ν；没有p整单位或规定q野比。 [完整证明](results/R1082-canonical-double-wild-cm-nonvanishing.md)。
+
+
+**R1082：原伴随完整值等于真实conductor-p循环商的norm框全迹**：全部H≤E[p]的y_H=Norm_φH(s)为整参数，φ_H*ω_H=−ρ_Hω且ρ_H^(p+1)=p精确；全原标记norm U_H给C_p/s1^(p−1)=−Tr F_H(O)/(p²−1)=−c0/(p−1)。这保p+1所有marked商及原CW全和；bad迫同一c0∈p⁴，尚需上界。 [完整证明](results/R1082-actual-cyclic-quotient-norm-trace.md)。

@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库partial clone blob:none/单main/depth1024/cone+sparse-index；后续pull不截短历史。目录/dev/shm/rank2-public-worktree-20261129-2352、rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public及math-research是链接。00:10后执行端失效，00:12根实测No usable execution environment；每条发表前真实两pull尝试均同样失败，不计成功。仅依根8暂API备份，恢复立即真实pull两库、核README差异；checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 e366244ff92a3add2a4203164fead9b0f3b6e423；私库 854ec76f4de113eedb6d4b5c0bc71866342bb693；2026-11-30 06:49:06 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 06:49:05 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 aac2432a1254a364e8ec7f26bc3ab0744f82e0c5；私库 87e45d1d3553c8fd4b58b02043ccdb75ff839405；2026-11-30 06:49:49 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 06:49:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前主攻：固定E137同一原整量
 
@@ -26,7 +26,7 @@ E:y²=x³−137²x。rank≥2及原所有strict/FS由[双惰第二除法](result
 [原整指标](results/R1082-original-cm-companion-integral-index.md)：T1=T0〈barψ/ψ〉，同Robert单位(5)平滑20；JLK非等变5.2/6.1及Kato15.9/15.9.1全Euler，v_p z1=length H²(T1)，modp维数与原T0同且≥s−1。global index≤2可排bad；尚缺无穷p上界。Γ_n范数的jn由非平凡共轭费支付，无无限p整除。
 [完整CW](results/R1082-full-companion-cw-integral-bound.md)：真−T_t Miller/Robert、LT π=−p、τ^p全投影给L(barψη⁻¹,1)/Ω=固定p⁻¹单位·C_p。实际J^(s−1)global lift的leading均有限；外系数σ在同GK_S上半线性、Cartier及SV8.8再付p，C_p/s1^(p−1)∈p^s。故v_p L/Ω≥s−1+1/(p+1)，bad≥3+1/(p+1)。只许同一完整量的上界，不用单Taylor项代全和。
 
-**新工作未发表**：a2fdc082真p+1 cyclic商的det-norm参数，a_H=−ρ_H、ρ_H^(p+1)=p，完整C/t=−(p²−1)^−1Tr F_H(O)=−c0/(p−1)。原bad⇒c0∈p⁴；正在求此同marked/同frame c0的上界。geometry另核固定E/L_η积分杯、primitive local lattice及residual finite-line比较，不预认已证。[双wild中心非零](results/R1082-canonical-double-wild-cm-nonvanishing.md)：Mikawa q≡−1(28p)、q≪p^1.94给p||q+1；原tame η及p野ν_(p,i)均固定，某真q野比使level Np⁴q²中心非零。完整两wild Fourier/R=p√q、modp²及带1/p的modp线保留，未得原整非零。
+[真循环商norm全迹](results/R1082-actual-cyclic-quotient-norm-trace.md)：y_H=Norm_φ(s)是整quotient参数，a_H=−ρ_H、ρ_H^(p+1)=p全精度；原标记norm函数给完整C/t=−(p²−1)^−1Tr_B/Φ F_H(O)=−c0/(p−1)。所有p+1真实商/全部标记保留，End(E/H)=Z+pZ[i]。bad⇒c0∈p⁴；当前求这同frame c0上界。geometry另核固定E/L_η积分杯、primitive local lattice及residual finite-line比较，不预认已证。[双wild中心非零](results/R1082-canonical-double-wild-cm-nonvanishing.md)：Mikawa q≡−1(28p)、q≪p^1.94给p||q+1；原tame η及p野ν_(p,i)均固定，某真q野比使level Np⁴q²中心非零。完整两wild Fourier/R=p√q、modp²及带1/p的modp线保留，未得原整非零。
 
 ## 固定theta与已封旧路
 
