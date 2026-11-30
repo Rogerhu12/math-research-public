@@ -551,3 +551,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：E57原包真自反及完整第二物理窗已证明**：3、19的两个j符号抵消、7真δ线给Θ#=Θ=(g+g⁻¹−2)Ξ，原首矩无条件零；bad Θ²∈I⁶遂给原次矩v≥ceil(b/2)，加强此前2b/5界。真2三邻Hecke给第二窗乘子−1+[r]+[r]⁻¹，aug1且保两q轴。3/19传输的20通道全有非零局部系数，16个order20全可存正号，不能只保四个quartic。未证明原次矩非零。 [完整证明](../results/R1081-e57-exact-symmetry-and-second-physical-window.md)。
+
+
+**R1082：两真单射线的反圆逐点下降及二阶负号已证明**：在给定真实整参数化下，δχq=−(s₊+s₋)与Weil框共同平方根相抵，使每个Poincaré点被对角C_p固定，无p次迹成本；完整双框给−½ΣW(i−j)Yij。两389反箭和真c转置给s↦δ389−s，总负号，故首导正而二阶模低项负。K−7有389水平标，但仍需原whole Gysin/tripod单位比较及完整非零。 [完整证明](../results/R1082-split-single-ray-anticyclotomic-descent-and-odd-second-readout.md)。

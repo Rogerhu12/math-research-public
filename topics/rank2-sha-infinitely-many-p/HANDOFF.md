@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 8a242842a5d63d4e6baf50f91751ba859189053c；私库 36ee679eef7d7b8ec261dcd90266b509c34c26d0；2026-11-30 03:09:45 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 20c84dc60e20ea764e1860ae6cbab888b1bf1ac0；私库 5ebc4574b490a0bfcce36ec31e8dcdd1b480bac3；2026-11-30 03:14:29 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 03:09:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 03:14:17 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -50,3 +50,7 @@ zero/even-U det=qᵃ389r用正号c；single用旧c11且属号χF(389)=−。全p
 
 Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20，Chen已独立付固定量，勿原样跑。v22 run46267290603/job141360000052超时，2255商链306边界B160/306未过终门，勿原样跑。新数学执行前扫全账户jobs，输出不入git。
 执行端恢复即实际两pull、只读README差异并遵新规。三代理继续原完整非零，根逐篇审后独立发表；不等回复不收尾。
+
+
+### 新常权双射线入口
+[真反圆下降/二阶负号](results/R1082-split-single-ray-anticyclotomic-descent-and-odd-second-readout.md)已核：共同Weil框以δχq=−(s₊+s₋)消对角C_p，逐点落真K[q]、不除p；全W(i−j)双框系数−1/2。相反389箭与conjugate-transpose给c: s↦δ389−s、总负号；首导正、二阶模低项负。K−7可用389 horizontal，但原whole Gysin/period单位及非零仍须各付，不能由单腿LLZ或rank1参考代。几何正追真Hilbert90及Fr_r=σ的p²完整图测试。
