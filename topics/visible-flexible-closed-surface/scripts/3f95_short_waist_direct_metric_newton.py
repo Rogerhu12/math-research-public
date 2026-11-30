@@ -62,21 +62,24 @@ class Physical:
         return H,grad,cost
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--equator-c2',action='store_true');p.add_argument('--warm',type=Path,required=True);p.add_argument('--reference',type=Path)
+    p=argparse.ArgumentParser();p.add_argument('--seam-observer',action='store_true');p.add_argument('--equator-c2',action='store_true');p.add_argument('--warm',type=Path,required=True);p.add_argument('--reference',type=Path)
     p.add_argument('--spans',type=int,default=64);p.add_argument('--degree',type=int,default=19);p.add_argument('--sample',type=int,default=84)
     p.add_argument('--angles',type=int,default=120);p.add_argument('--steps',type=int,default=16);p.add_argument('--out',type=Path,required=True);o=p.parse_args()
     model=A.O.Outer();s=Eq.space(A,model,o.spans,np.arange(1,o.degree+1),3 if o.equator_c2 else 1);basis=Physical(s);c=Eq.load(o.warm,s)
     ref=Eq.load(o.reference,s) if o.reference else None
     if np.max(abs(D.Active(s).sym(c)-c))>3e-13:raise ValueError('warm must be an actual reflection and threefold field')
     tr=A.Grid(s,o.sample,o.angles,.327);ck=A.Grid(s,o.sample+13,o.angles+18,.688);third=A.Grid(s,o.sample+21,o.angles+30,.171)
-    meshes=(tr,ck,third)
+    meshes=[tr,ck,third]
+    if o.seam_observer:
+        J2=mod('3f95_short_waist_exact_numeric_jets');meshes.append(A.Grid(s,o.sample+5,o.angles+24,0.))
+        for g in meshes:J2.replace(g)
     def observe(g,c):
         D.install(g,c if ref is None else ref);return g.evaluate(c)
     def packed(g,c):
         D.install(g,c if ref is None else ref);return g.evaluate(c,True)[1]
     start=[observe(g,c) for g in meshes];hist=[];o.out.mkdir(parents=True,exist_ok=True)
     for it in range(o.steps):
-        old=[observe(g,c) for g in meshes];cur=max(r['peak'] for r in old);winner=None
+        old=[observe(g,c) for g in meshes];cur=max(r['peak'] for r in old);winner=None;rejected={'geometry':0,'metric':0,'images':0};best_free=None
         for weight in (20.,120.,4.):
             H,grad,cost=basis.linear(tr,c,ref,weight)
             if it==0 and weight==20.:
@@ -97,15 +100,19 @@ def main():
                 dx=basis.pack((f/d).reshape(s.nr,basis.n))
                 for a in (1.,.7,.45,.27,.15,.08,.04,.02,.01,.004):
                     y=c+a*dx;v=[observe(g,y) for g in meshes]
-                    if max(r['K'] for r in v)>2.685 or not all(r['peak']<b['peak'] for r,b in zip(v,old)):continue
+                    kmax=max(r['K'] for r in v);pmax=max(r['peak'] for r in v)
+                    if best_free is None or pmax<best_free['peak']:best_free=dict(peak=pmax,K=kmax,rows=v,damping=damp,scale=a)
+                    if kmax>(2.695 if o.seam_observer else 2.685):rejected['geometry']+=1;continue
+                    if not all(r['peak']<b['peak'] for r,b in zip(v,old)):rejected['metric']+=1;continue
                     peak=max(r['peak'] for r in v)
                     if winner is None or peak<winner[0]:
                         hold=ck.compare(y)
-                        if hold['held_sample']<.19 or hold['D_sample']>3.695:continue
+                        if hold['held_sample']<.19 or hold['D_sample']>(3.698 if o.seam_observer else 3.695):rejected['images']+=1;continue
                         winner=(peak,y,{'scale':a,'damping':damp,'weight':weight,'rows':v,'images':hold})
                 if winner and winner[0]<.8*cur:break
             if winner:break
-        if winner is None:break
+        if winner is None:
+            print('stopped honest physical trials',it,dict(rejected=rejected,best_free=best_free),flush=True);break
         _,c,row=winner;hist.append(row)
         print('actual direct Newton',it+1,row,flush=True)
     np.savez(o.out/'field.npz',c=c,spans=o.spans,ks=s.ks,eps=model.eps,roots=model.bs,equator_multiplicity=s.equator_mult)
