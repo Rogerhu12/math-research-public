@@ -1,0 +1,52 @@
+name: 3f95 exact normal blocks and complete curvature spacetime
+on:
+  push:
+    paths:
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-block-curvature-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-root-block-curvature-spacetime
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      ROOT_LINEAR_SOLVER: exact-blocks
+      ROOT_COARSE_STEPS: '8'
+      ROOT_COARSE_ITERATIONS: '1800'
+      ROOT_FINE_STEPS: '6'
+      ROOT_FINE_ITERATIONS: '2400'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+      PUBLIC_WRITE_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          sparse-checkout-cone-mode: true
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.16'
+          cache: ''
+      - name: Frozen scientific source and numerical libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
+          "$RUNNER_TEMP/numerics/bin/python" -c 'import sys,numpy,scipy,mpmath; print(sys.version,numpy.__version__,scipy.__version__,mpmath.__version__)'
+          sha256sum "$RUNNER_TEMP/science/3f95_root_complete_spacetime_curvature_contacts.py" "$RUNNER_TEMP/science/3f95_root_rolled_curvature_spacetime.py" "$RUNNER_TEMP/science/3f95_strong_waist_spacetime_parent_choice.py" "$RUNNER_TEMP/science/3f95_r262_waist_rolled_continuation.py" "$RUNNER_TEMP/science/3f95_short_waist_rolled_two_bands.py" "$RUNNER_TEMP/science/3f95_short_waist_rolled_peak_exchange.py"
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_complete_spacetime_curvature_contacts.py" "$RUNNER_TEMP/science/3f95_root_rolled_curvature_spacetime.py" "$RUNNER_TEMP/science/3f95_root_rolled_curvature_run.py" "$RUNNER_TEMP/science/3f95_strong_waist_spacetime_parent_choice.py"
+      - name: Actual parent reconstruction and both complete curvature spaces
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_root_rolled_curvature_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/actual-block-curvature"
