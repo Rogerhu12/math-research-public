@@ -313,3 +313,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：整个非平凡惯性点格与原全部旧标 Euler 面的真实有限深匹配（2026-11-30）
 
 在 U=K[R]·C_q0,D 中保留完整旧 ring-class 域，M♯={a:N_I a∈M_K} 是真饱和，包含全部 q0 惯性非平凡成分及基域点。其正号局部深度至少 A−D。对每个原标签，完整新 Heegner 点的真 trace B_g 满足 N_I B_g=a_q0 gP_R；任何 p^cW 落在 M♯ 与全部 B_g 的整和中，正局部深度至少 A−D−c。用同一个真实余域 Frobenius 及固定 U 的矩阵共轭抽取正分量，证明冻结 b≤A−D−c 层全部这些点的除法仍允许 X 的满自然平移，不假设该点和饱和。恢复裸 gP_R 所需除 a_q0 的成本超出此预算，完整变量 Heegner 源的因式分解尚未得到。 [完整证明](results/R1084-complete-inertia-point-lattice-and-actual-old-euler-face.md)。
+
+### R1082：真实 proper p³ Jacobian 中每个正号伴随的本原 Heegner 类（2026-11-30）
+
+通过自由 Γ 的非 Eisenstein exact cohomology、真实两端行列迹核的饱和与 proper 边界，得到真正 J0(Np³) 的 M≅R²，而非只用局部有限群维数。每个 M[t]=G_t(N)M 是完整 proper 整格中的饱和特征格，模 λ0 的底等于两个 middle 旧 E[p] 的和；对偶给真实 Tate 商。对 E1 残余的 f′_t 与固定 k′=Q√−959，完整 ideal-class trace 在该商中模 λ0 恰为单位乘 2P_old，因此本原。Gross–Zagier 连同已付的完整非零参考周期，使 f_tχ−7=f′_tχ−959 的共同负扭曲具有非零中心导数。此处没有比较两个极化，也没有给原固定 E137 的 Selmer 上界。 [完整证明](results/R1082-proper-three-edge-heegner-primitivity-and-common-negative-twist.md)。

@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 bc347e2760b33c657c8ef0f9899c562c14d4c1c0；私库 d426021394b16d86dd72ba5052778d0f3067c406；2026-11-30 15:25:01 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 15:25:00 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 96a2260ca982ff79efee08dca79352a32e5a6c63；私库 6506c89fa7a35c233d81a7baef446d940dac8150；2026-11-30 15:30:01 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 15:30:00 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原完整周期与真实D4源
@@ -33,7 +33,7 @@ E:y²=x³−137²x、rank≥2，原p11mod56。原CW同物理位v(Cnorm)=2vλt；
 原L=Q√−2的指定scalar/full137 Gauss范畴，不能扩未收缩coarse frame。原far反射给bad下B=D_forward；真双端Teich修正Z精确trace0/Atkin+且B=T_L,3(PZ)，函数非零不代周期非零。真实K_t两物理轨±1，λ0=ζ+ζ⁻¹−2，每P_t(L)/λ0≡−tB；固定L0=Q√−274全期unit已核2/137/15i+7j/Tunnell24/8及2/2。
 
 [全整双支R](results/R1082-integral-two-branch-algebra-and-primitive-complete-period-dual.md)：N真实自伴，new格R自由1，R=O[X]/(FsFn)，两Eisenstein支沿O′/p粘、conductor pO′²。L0周期生成全dual；原比H_L∈R，h0=0、h1=B/u0 modp。独立首位非零仍欠。
-待根核/发表：9e93275真正J0(32p³) proper H¹、M[t]底=两middle旧E1，k′=√−959全Heegner本原；be29ca真限制极化p²、137实际twist与GZ期比；0e7d089真有限Koly层及p|level local条件，拟bad⇒B0。均未当主定理。
+[真proper p³ Heegner本原](results/R1082-proper-three-edge-heegner-primitivity-and-common-negative-twist.md)自由Γ/非Eis H⁰/H²及free行列核给真proper H¹ exact换底；M≅R²，M[t]=G_t(N)M饱和，残底为两middle旧E[p]。对f′=πtχ−1096、k′=√−959，完整Pic迹残为2P_old unit；真实Kummer本原与GZ给共负fχ−7=f′χ−959的L′非零。未断言极化或原上界。be29ca极化p²/137twist/GZ比根审中：Dogra Prop8明限odd level，偶32层的rank-one上界须补原证。0e7d089有限Koly及p|level local待核，拟bad⇒B0。
 
 ## E389：全格、真实匹配和严格一层
 
