@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **纯证明／e2两端全一般trace有限、Artin厚度及正确尺度基域界** — [R150-appendix-unit211-original-R-zero-infinity-full-trace-finiteness-and-fixed-scale-entire-length-bound.md](results/R150-appendix-unit211-original-R-zero-infinity-full-trace-finiteness-and-fixed-scale-entire-length-bound.md)：原u消整个q活动列却u(KZ)=g(Z)unit，q六系数满射四元活动代数；真12最高P余系数的最高三次Fν³−cν³KZ³迫ν=0。残域三一般原组合给Koszul长≤27；先度7分次Nakayama付84生成元，再局部Nakayama保全部位置厚度，QQ核心≤1080。A首一3、B首一2、σ首一3给全标记规范QQ≤19440；κ恢复是Q[κ,κ⁻¹]上有限模/任意残域纤维≤19440，非有理κ不误称QQ维数。最终1ab6011e/14303B/SHA cfa016ad，0程序，未排空e2。
+
 - **FIRST登记／ξ0缺图两个完整QQ[D]曲线、十七原标签与原参数差商** — [2026-11-30-unit-four-unique-two-pair-xi-zero-missing-chart-two-entire-curves-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-missing-chart-two-entire-curves-first-8542-input.md)及[完整源码](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-missing-chart-two-entire-curves-first-8542.py)：精确t=2/D和ρ两CRT分量按固定次序；每曲线先全G/4mean/完整P/N/全四元权16基余商/7低值/17原投影，再全7固定Euclid，目标1否则16实际单位分子字面积^deg(g)。实际原DEN及完整t/ρ差商保 branch-zero表达，分量分子只在分量付款；若两返再纯CRT/旧开图有限幂合回。源cd4aa534/50128B/SHAf1edf985，输入1c1e98ac/11677B/SHA5fbc1bcf，0预跑，无旧C26再生。
 
 - **FIRST登记／一般u0/c0整个首一4×2、十二源九十六普通列与固定S⁸** — [r150_three_neighbor_u_c_zero_whole_eight_dimensional_support_eight_first_8542-input.md](notes/r150_three_neighbor_u_c_zero_whole_eight_dimensional_support_eight_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_c_zero_whole_eight_dimensional_support_eight_first_8542.py)：原D组合先唯一恢复z0，真实PD/24和−Ew/(12z0)各用index2/6完整12标签；全四点/同m/12NUM-DEN先成，全96列逐项实际乘回后构造同七真支持S⁸。单次全96固定QQ(β)扫描、清实际β解分母与全部原DEN，以有限普通DAG返全12；未知参数头全保。源159427ee/40951B/SHA677d5dd1，输入3f6f6334/16037B/SHAf16bdd3d，0预跑。
