@@ -30,7 +30,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 共享弦/径向中心界及凸方向沿索引；原偏心.45/.85侵硬片及厚壳大滑标η>.998已证，不重扫坏种。
 
-[中轴直立种](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)的连续宏界仅属原种。[实际24共设计+20同g至44](results/R935-the-upright-annulus-on-its-frozen-metric-and-a-long-shared-chord-violation.md)，新g SHA2b9680a6891c6480fb38e79d2fed9c4d8d9ad25222c6f0d32acec857947d41cf，run46529156942/官档15430703758，551/202897388051ns。独η.77212055/κτ6.25722/球−.26545652；有限材料比.331742，但真硬下/保守全D仅.06443。实弦.51240→1.62626、必要短腿1.03067；0全门。下一真正低κ整径种改几何/新g，保全横曲率/近回折伙伴，不继承种的达标宏界。
+[中轴直立种](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)的连续宏界仅属原种。[实际24共设计+20同g至44](results/R935-the-upright-annulus-on-its-frozen-metric-and-a-long-shared-chord-violation.md)，新g SHA2b9680a6891c6480fb38e79d2fed9c4d8d9ad25222c6f0d32acec857947d41cf，run46529156942/官档15430703758，551/202897388051ns。独η.77212055/κτ6.25722/球−.26545652；有限材料比.331742，但真硬下/保守全D仅.06443。实弦.51240→1.62626、必要短腿1.03067；0全门。[真正低κ整径/三维把手](results/R935-rounded-meridians-and-a-radial-budget-for-a-tilted-disk.md)另a=.832/b2/ρ=.505/h1.60，完整裸种D<5.02/材料>1.51/δE>0且逐径κ≤1/.505；共同竖带真法球却迫reach<.12（需≥.4），不冒全reach。七源保该五角/49径标签，三维双转柄放开中段，径长预算共选新g后真实全XYZ；裸种负结论不冻新g/修形。
 
 ## R940B：同g*的真闭球H步与完整材料配准
 
