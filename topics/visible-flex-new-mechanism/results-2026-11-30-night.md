@@ -7,3 +7,5 @@
 - [单法力全文新增：迹和真切向Laplace力控制全部三Gram](results/R940C-a-scalar-normal-force-for-the-full-physical-position-on-the-fixed-material-sphere.md)：全点卷积、3π/8与p>2显Beta常数、同一真实二迹的全二次更新。
 
   同稿公式(4)另覆盖任意已知材料球图和非共形目标tensor，以真实div/trace差替代未求的共形规。
+
+- [B完整材料球登记在真实帽反解修复后的返回](notes/2026-11-30-r940b11-complete-whole-sphere-registration-after-the-physical-meridian-inverse-repair.md)：两真支0+0、176独网与真实费用；五源直接全闭位置/材料Jac。

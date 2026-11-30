@@ -32,11 +32,11 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [中轴直立种](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)的连续宏界仅属原种。[实际24共设计+20同g至44](results/R935-the-upright-annulus-on-its-frozen-metric-and-a-long-shared-chord-violation.md)，新g SHA2b9680a6891c6480fb38e79d2fed9c4d8d9ad25222c6f0d32acec857947d41cf，run46529156942/官档15430703758，551/202897388051ns。独η.77212055/κτ6.25722/球−.26545652；有限材料比.331742，但真硬下/保守全D仅.06443。实弦.51240→1.62626、必要短腿1.03067；0全门。[真正低κ整径/三维把手](results/R935-rounded-meridians-and-a-radial-budget-for-a-tilted-disk.md)另a=.832/b2/ρ=.505/h1.60，完整裸种D<5.02/材料>1.51/δE>0且逐径κ≤1/.505；共同竖带真法球却迫reach<.12（需≥.4），不冒全reach。七源保该五角/49径标签，三维双转柄放开中段，径长预算共选新g后真实全XYZ；裸种负结论不冻新g/修形。
 
-## R940B：同g*的真闭球H步与完整材料配准
+## R940B：同固定B11初g的两个独立真路径
 
-原B/真F0 g*相移支、四段1+1、两个非交换proposal和锚0+0全部实史/费用沿open。闭球H run46525836522已[支0零增、支1真1空间](notes/2026-11-30-r940b11-one-closed-mean-field-update-on-the-second-physical-path.md)，官档15429228058/297698458178ns。支1实际#5三网η.04603/.05113/.04899，κτ.9827/.9682/.9575、序球约3.9e−15，材料下.27187/.27276/.27567（长度，采D10.24291），0全门；两套9真帧与H系数保留。
+原四段/非交换/锚史及闭球H真支0零增、支1单步沿open/notes。完整H/位置与全材料居中证明沿[夜间索引](results-2026-11-30-night.md)及前册。[帽反解修复后真0+0](notes/2026-11-30-r940b11-complete-whole-sphere-registration-after-the-physical-meridian-inverse-repair.md)run46531047982/官档15433173809/1199133239219ns，保origin_0/accepted_1各原系数。新独176×13 η.03209096/.04604716、κτ.95513/.96769、球约3.69e−15；材料下长度.0424514/.271606、采上.042498/.278706、Dsample10.24291391，非达标幅。两先前实中断费/实态分别记，未重付。
 
-[全闭球材料共形流/面积居中](results/R940B11-whole-sphere-material-registration-by-conformal-transport-and-area-centering.md)及原单H完整位置证明沿索引。材料登记两次实中断：cos漏二迹run46527651207/92700950170ns已修；cap反径run46528749066/512761625056ns，0新接受/官档15430784108。3差异用真前向单调夹区+Newton/必要二分，保原1e−10残差，恢复已付基线/粗候选；逐案失败留具体标签并继续其余。
+5源绑定这两真实路径与原B11初体：全闭边有残差LS/有号polar/位置Jac，真材料两端导、104原坏对及176原/登记伙伴、两O3同实体方向；四网后独192，并用原Bézier核检查存储二进端六迹的有限raw关键点段。有限raw不冒连续全族，全g/reach/幅仍开。
 
 ## R940C：同原g的C24与全球法力续算
 
