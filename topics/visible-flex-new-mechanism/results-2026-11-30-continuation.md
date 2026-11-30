@@ -143,3 +143,7 @@
 ### R937 双试场误差的非负积分
 
 [同一正文](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)新增全域常数λ的单一残差平方，严格同时上界Dirichlet和角试场能隙；为直接有向积分提供可用公式，未冒全域数值完成。
+
+### R938 两桥共同投影下的跨片法球
+
+[完整比较公式](results/R938-ordered-normal-balls-along-common-projected-chords-of-the-two-bridges.md)给凸投影整盘上任意跨片点对的实际C²路径、四种有号球积分、端点相关的L01充分界和真高度变分。有限右圈凸性另核；公式未自动授全点对通过。
