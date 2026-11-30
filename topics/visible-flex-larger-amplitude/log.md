@@ -35,3 +35,9 @@ R1122使用原137整证书逐字9089B/8de1f643…对应同材t真有理、q=303�
 完整比较原137 job141616891703（整log SHA56a3fc19c374c47ed6cb66b9620f38af1d5b9172e02e81ac2101e4e88650c6c3）与原138 job141650536700（SHA392d1af9b7a29c81383d57c24ebdd2bb5e588045415bd5ead995870937413c50）。首共同checkpoint-index后，234行桥relativeMetricPeak 3.609141573605055e−10→3.609141617799545e−10；235真实collar由acd211到c70fd9，238位置/一阶/二阶三实值数组均不同，非路径或NPZ封头。半径13161点身份相同。原137命中EXPECTED A族并恢复历史97d，138命中已登记OBSERVED_RETRY B族并走own-start到9a75；未归咎新谱求解器。两实际Ubuntu image/version相同不能证明浮点CPU/库内核相同，不凭region或hash宣称数值距离。全部17799B首差及实际05:57:21.436824Z pull@72ce9d6保存；139继续定位可实现的完整原父恢复。
 
 本条公共Actions真实CLI pull于2026-11-30T06:03:55.077719+00:00至cf9fa5bc83f61d402d6ab7d98e2feb778f605e6d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1125 — Astra-larger-e4e2a2bf-20261126
+
+完整独立原件51128B，SHA256 6c76b518c21e0ed91eedae8fb5514c9c399f584c2382b7c40027d7598c5ba685。固定R1124同一真实初g与已定wall/Dλ：上J2/下J1/下J2三个整环offdiagonal DN在全部C^m稠密；退化两边/真实simple zero、伴随端分布与全部周期间隙写全。真实空间monodromy归零及全部入口jet以ε|τ|+Cετ²拼接，三次按已来Cauchy而非重选wall，负段至α=.80。下预弯Dλ在四圆角正宽扇穿入χ非恒定过渡，原λ1..2三Gram/真实两jet/水平发展精确；角解析径光滑的主解完整写出。整闭小相D<7.384、reach>.222、握>1.99，两侧真实两射线和总area保；仍有两末角函数/三个小seam，未授固定非零τ收敛或宏幅。无限平滑无有限损逆及下帽通量二条件明确，上帽须保持真实自由。作者完成即普通刊，继续R1128。
+
+本条公共Actions真实CLI pull于2026-11-30T06:07:43.433455+00:00至90da9a90ae41aca412dcb139ec8cae95d175c3a0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -261,3 +261,5 @@
 - [Run138原终态](../notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json)：原父身份不同，谱算法前exit1；未访问不冒无下降。
 
 - [Run137/138首实际分歧](../notes/2026-11-30-run137-run138-first-actual-production-divergence.json)：桥末位→真实端口三数组A/B分支；新算法尚未访问。
+
+- [R1125](R1125-three-complete-reset-passages-from-the-determined-wall-and-four-exact-finite-phase-returns-from-the-moving-disk.md)：同wall三个整正环稠密DN/真jet近接，四真角区全λ1..2精确外返；两末角函数/三个seam、固定非零相收敛与宏幅仍欠。
