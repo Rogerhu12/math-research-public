@@ -130,7 +130,7 @@ def run():
             cols=original_columns(p,shape,inv)
             if opt.coupled_strain:cols+=coupled(peak,p,shape)
             if opt.full_metric_lsmr:
-                full=module("3f95_short_toroidal_full_metric_lsmr")
+                full=module("3f95_short_toroidal_inlet_minimax" if os.environ.get("ASTRA_TORUS_INLET_MINIMAX")=="1" else "3f95_short_toroidal_full_metric_lsmr")
                 actual,audits=full.directions(peak,p,shape)
                 peak.emit("actual_full_space_nonlinear_metric_proposals",parent=p.result["selected_field"],
                           target=p.frozen.identity,source=peak.A.sha(Path(full.__file__)),
