@@ -34,7 +34,7 @@
 
 [新半径1/2整布局](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)固定15/4活动g、rim1.37、Zt−1.30和S=.4。首51方向四工作接受后，[246空间方向的实际四步](notes/2026-11-30-r938-four-local-shell-steps-with-all-hull-face-supports.md)仍0全网资格，细η12.58112、κτ114.13675、最低Gram .00029160；最高采样z.304419低于硬内球要求.398009。每网凸包支撑只作修形残差。两次实际计数分别保留，继续用真实单位切场/端点矩修复切向塌缩和支撑。
 
-[高瓣全光滑宏观正结论](results/R938-a-certified-smooth-held-displacement-on-the-half-disk-world.md)已经公开有向核严格证明δhold>6/5>.3D，且同一完整种子C²闭嵌入、D<4、有固定H；0未解。其早标u=.16强制大Gram缺陷，reach也未证明，不能据此关闭同g任务。[两段真实单位切矩与中间高圈](results/R938-two-unit-speed-meridional-bridges-through-a-middle-angular-lobe.md)已刊并提交57实参完整求解。两段长度63/40与87/40、共同中圈/真切(.6e_r−.8e_z)，每扰动重求两真三维根；53角和各36径胞生成同一公共C²位置场，全部三Gram及整壳几何、完整π/2对面宏观实际重测。连续径E正构造不授剩余Gram、浸入、reach或宏观。
+[高瓣全光滑宏观正结论](results/R938-a-certified-smooth-held-displacement-on-the-half-disk-world.md)已经公开有向核严格证明δhold>6/5>.3D，且同一完整种子C²闭嵌入、D<4、有固定H；0未解。其早标u=.16强制大Gram缺陷，reach也未证明，不能据此关闭同g任务。[两段真实单位切矩与中间高圈](results/R938-two-unit-speed-meridional-bridges-through-a-middle-angular-lobe.md)的[57实参真实三步](notes/2026-11-30-r938-three-closed-endpoint-moment-steps-on-the-middle-lobe.md)细径/混/角为.0390314/1.94266/3.89762，η4.62611、κτ5.21133、宏动比.261164，0全门。[同g全圈数据与空白球](results/R938-registered-middle-data-and-the-empty-witness-ball.md)已接其真实末态的69列，展宽冠顶并分别改变左右弯平面，以同一正角钟和投影/Frenet切向修圈F/G及真实两端矩。每次真实全网同时读三Gram、曲率、双序法球及同一宏观见证的内/外目标中心，不把圈上局部条件或有限目标直径授全壳结论。
 
 ### 其他已启动与保留输入
 
