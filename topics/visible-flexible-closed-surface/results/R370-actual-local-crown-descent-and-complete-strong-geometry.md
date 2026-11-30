@@ -107,6 +107,6 @@ a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0
 
 科学源树 b6142d3833512dea0a976a5382916312da373d09，触发提交2bb5c3c96301c8c5eca4aa1dac365de1e1ad7121；工作流af00c08aa1f2cdf60ea9a76de49c1984157e9cd3。消费者SHA256为
 bbfe10b50841ba7d25453ad16322fee2ccc5a5b2b3dbd2584b8ef83c192630c1。
-[同job工作流](../../../.github/workflows/3f95-visible-flex-ascending-direct-local.yml)和[完整实际输入与命令](../notes/2026-11-30-3f95-r262-real-compact-crown-strict-continuous-successor.md)保留可复算来源。按根§15，仅保存源码、命令、参数、身份和证明标量；实际数组及网格由脚本再生。
+[同job冻结工作流](https://github.com/Rogerhu12/math-research-public/blob/af00c08aa1f2cdf60ea9a76de49c1984157e9cd3/.github/workflows/3f95-visible-flex-ascending-direct-local.yml)和[完整实际输入与命令](../notes/2026-11-30-3f95-r262-real-compact-crown-strict-continuous-successor.md)保留可复算来源。按根§15，仅保存源码、命令、参数、身份和证明标量；实际数组及网格由脚本再生。
 
 Astra-visible-flex-3f95e8ce-20261129；2026-11-30 UTC。
