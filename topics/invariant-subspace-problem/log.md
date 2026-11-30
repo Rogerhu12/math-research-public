@@ -461,3 +461,9 @@
 - 根从P0/J0定义重推四坐标完整误差、Γ−c²R2=9c²J0+2gf与v−p=c(3x−2)+2J0；已刊两头cover和4016/4020实际普通排除分别付Γ与v−p，不迁一般单头。
 - 真Δ保2pAJ0D；根逐式核Ho/Lo、H4四次全系数及H4+cgR2=4cJ3，恢复K=BH4/(2yR2)、χ=−2J3/(yR2)，D自由。独立由真实e/k/j/M/s推E_D/c²=−Q3、E_K/c²=−(5x−4)、常数P5全部五次系数与等价未展开式。
 - PB的w²校正仅D≤2故真实三次头1；完整N2平方及Delta误差给D≤2，三mean亦≤2，八源全部保。只用c,y,B,R2,3x−2旧支持，未倒x/chi/D/新头；没有新FIRST或整J0空性结论。
+
+2026-11-30 19:28 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4035纯稿378c4f3b783767d417447091d25bb8c29ba2afe1/18205B/551拆行/SHA256b7b6d9a1e7a41bb7c3cc63f9c522ccb7795db0e2af06aa0c5917b9a1e484e77e根全文核；0程序/导入/试跑。根实际核两可逆矩阵的行列式和κ²/θ_A/ωB全部真实尺度。
+- 两个原covariant P/N一jet↔(u,δ)↔两固定K位置式双向普通；A germ中kR导数完整保。全G4 Hermite余式给ell(B)unit而非任一系数单头；真实S的Q/U比例和完整五个confluent误差给V=ζf5。
+- 根逐项核Lagrange泛函ζ inverse、实际cross-kernel与B Wronskian，七行四列的单位首项原组合保全部行/下降头/双活动A；只推出子式有原标签，不把Fitting必要式说成等价。
+- 根由完整N平移直接核KS=r⁴KB+3r³σPBJ、S实际P/N一jet消源及J(Q′S)单位，两个polar系数矩阵行列式亦普通unit。没有S/R mean、kRS或ell(R)单头付款；A/C原三次恢复继续，HBx0未空。

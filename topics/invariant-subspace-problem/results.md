@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通位置接口／两个真实 B 一 jet 与 marked S 五次极式** — [R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md](results/R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md)。同固定K的两个可逆原矩阵给两位置式，完整G4/f5 Hermite回返及Lagrange证书支付zeta；七行四列保真实原组合，S处仅用完整P/N一jet支付两个真实极式基。未称有限或空，0数学执行。
+
 - **纯普通恢复／整个 J0 边界与首一 PB 三次** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)。P0/J0/Delta全差保真实D自由，K和chi仅依x，P2恢复仿射V；只除c,y,B,R2,3x−2，PB对D真首一三次，N2/mean度≤2。保x/chi/D等零面与自由二次，未称J0空，0数学执行。
 
 - **纯原恢复／Gamma 非零的三参数模型与两个低次真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md)。不反x的x/gamma/D完整恢复保全部P0/Delta/奇偶/P2差；真实PB/NB/EB组合对K线性且带准确f/P1误差，完整N2平方系数保cDelta/(pA)并给D度≤3。未付新头、未称空，0数学执行。
