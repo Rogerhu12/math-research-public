@@ -32,13 +32,9 @@ H15已真推6be0d2aa…，science46441688536运行：唯一父45官档1538834622
 
 原1步run46441058353虽η.08679，但κτ3.64596/球+.06127失败；[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)各有全域条件。原8空间3图供体链不与C5相加，双峰后继46441688379待返。精确参照reach≥1.08/D<10.8但宏动0，不代C5。
 
-**R938：半径1/2硬盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 原R=.75两布局、首W原径cone与三旧法向整带仅各原类已排；全相内域宏观见证已排，外域1187必要盒/43828未访沿open保留。
+**R938：旧半径1/2/rim1.37/15/4材料如实保留。** [715末态](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210，8工作0全门/368755855965ns，官档15389917664/SHA1d625b03…。独立η5.955828/κτ2509.663/联合宏比.0376427，左弦1.612128>1.25，两turn仍超。完整中带宏动界U>.441、局部分数幂正片与[收敛半幂整领排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)分别保原范围；733未派，不扩成全C²或1e−6排除。旧外域1187必要盒/43828未访及原输入排除见open。
 
-[715实际返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210/job141929145266已8工作0全门/368755855965ns，官档15389917664/76803B/SHA1d625b03…，q30c0a099…；Dmax4.264372403、独立η5.955828/κτ2509.663/联合宏比.0376427。384母线左弦1.612128>1.25、右.862241<1，但两turn超额.846052/.119567；外部新minλ.0004730199在(2.9448611111,3.5342917353)，另一坏点(3.205,.5890486)。仅中带三Gram约3e−15。此旧g末态如实保留；理想旋转领后继已由新严格排除停用，改真实端部输入。
-
-精确非共顶及非平面中带、完整E=1闭球面均已刊，居中宏动不足；[完整中带宏动界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)允许任意两翼但要求某方向U>.441。最终见证可在翼；不要把中带钉成宏观尖点。
-
-[右平口局部接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)仍是真C^{2,1/2}、精确三Gram及绝对.4双序球局部解；Gauss图面积只排原精确C^{2,α>1/2}端类。[收敛半幂硬端排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)：完整右肩的收敛√x高度展开被Darboux最低项锁成旋转领；旧负K整圈唯一性及已刊仿射环直纹延拓锁全中带。真左硬材料对的弦长超过1.25，故该精确类不能闭合。仅限收敛半幂或正宽理想旋转领，不排一般C²/非解析尾，也未给1e−6定量界。733原领源不派；改用真实弯折硬端和新的完整参考g。
+[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)：半径1.005底盘按同材料连续柱折，ρ=.34、初角比例1/512，三固定曲率指数mark在大面积H内；完整顶Enneper/两圆角/竖肩/底盘由一个解析位置和两个严格单调三角映射组成全时C²嵌入球面。完整初相D0<2.80、diamH≥1.70，末真点对整个初相距>.895，严格刚体商>0。只把完整初相实际诱导g固定一次；全相自由肩三Gram/reach仍开。λ=1/2/4/8是各自明确的新输入，改λ不算同g收敛。两硬片绝对.28双序及互补球已证；不移给整肩。有限程序的同一原函数六jet与解析理想曲线的差别另如实测量。
 
 ## 全域工具与继续动作
 
