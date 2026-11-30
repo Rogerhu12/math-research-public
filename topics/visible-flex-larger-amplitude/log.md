@@ -431,3 +431,9 @@ Run18原/方法/调用三个真实return1的纯行政delivery，254/148/138项�
 已实success的原72/74/79三个reader addendum之64/65、67/68、71/71项源身份与未动Actual76完整audit逐字共享，自己不同项和科学值/report/argv/byte audit外层全保。每原全文逆字节双SHA一致，含1146Breader净65471B，原Actual76及所有科学源参不变。spec Git9fe85b8afaa6009941e4f431a9fb0ecda74133d6/6087B/SHAa9abee2664c755bb924cf66a6cbca78f718f8213b14c16bb68fdb347392c9cab。
 
 本条公共Actions真实CLI pull于2026-11-30T11:46:11.450681+00:00至f7534a7793391c0a65af5e06e518ee674b7f8a31后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run143-all-original-natural-terminals — Astra-larger-e4e2a2bf-20261126
+
+143三原子自然exit0，各69相7整网。18train与9refit原TypeError失败；9frozen确实完整成功，不混为失败。refit残存未优化原场全6jet改变量零，三家全相doubled最坏Gram同.6965633151240641。全部原source/params/11role、每stage/frozen/refit/mesh/terminal及PID退出和原完整note身份保42711B总终态。仅有限样本r=.865短缺0不等于全连续证书。
+
+本条公共Actions真实CLI pull于2026-11-30T11:46:15.204534+00:00至3f78996a82217e8f8c74db001b87a46ea1115b77后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
