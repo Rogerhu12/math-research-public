@@ -336,3 +336,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：完整 137 winding 的 136 个固定 tame 群字与精确 cusp correction（2026-11-30）
 
 在真实 centered Γc（b≡0 modp、c≡0 modp²），每个原 pa/137 路径由 T^kγβL^n 给出，其中 γβ 为固定136个 Γ0(32)矩阵。适当真 parabolic normalization 后，完整值是 Σχ(β){C(γβ)(xβ)+v∞(xβ)−v∞(x0)}，xβ=x0T^(−β/137)。后项的完整二次矩精确含固定非零−274L(−1,χ137)，但其系数与全部 C(γβ) 仍属于同一个 actual localized 类，不能仅凭该固定因子宣布原值非零。 [完整证明](results/R1082-fixed-tame-group-words-for-the-complete-137-winding.md)。
+
+### R1082：一个真正惯性元素给完整矩形的三次 Hecke 投影与显式原 cocycle（2026-11-30）
+
+在 p≡11 mod168 子射线，实际 p′ 惯性元 J 的六个非普通特征值为 ζ12^±1、ζ12^±3、ζ12^±5，普通与 boundary 为1。GLS e=f=1 权公式和真实 X0(32p) 中央 grade 说明 ±1 两值只属于 E1 系统。J 在整个有限像半单，Chebotarev 与真 Eichler–Shimura 恒等式给一个 Tℓ，其三次多项式是完整 m 投影，包含 extensions。自由 Γ 的真实原 cocycle 在各生成元取 r²k²b/4，N²精确送到旧 b；经该投影及双正得到原 winding 判据的实际 lift。未将投影或某个值的存在当作非零。 [完整证明](results/R1082-actual-inertia-projector-and-an-original-winding-cochain.md)。
