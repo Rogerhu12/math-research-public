@@ -275,6 +275,10 @@ def actual_geometry(q,N=512,radial=2):
         L,M,Z=dot(normal,Xss),dot(normal,Xsp),dot(normal,Xpp)
         den=E*G-F0*F0;tr=(L*G+Z*E-2*M*F0)/den;det=(L*Z-M*M)/den
         K=(abs(tr)+np.sqrt(np.maximum(0,tr*tr-4*det)))/2
+        if float(K.max())>answer["curvature"]:
+            ik=np.unravel_index(np.argmax(K),K.shape)
+            answer["curvature_s"]=float(ss[ik[0]])
+            answer["curvature_psi"]=float(2*np.pi*ik[1]/N)
         answer["metric"]=max(answer["metric"],float(op.max()))
         answer["curvature"]=max(answer["curvature"],float(K.max()))
         answer["radius"]=max(answer["radius"],float(np.linalg.norm(X,axis=2).max()))
@@ -323,7 +327,8 @@ def main():
         accepted=False;trialcost=None;step=1.
         for back in range(12):
             nr=rr.residual(q.c+step*delta);trialcost=float(np.dot(nr,nr)/2)
-            if np.isfinite(trialcost)and trialcost<cost:
+            admissible=not hasattr(rr,"admissible")or rr.admissible(q.c+step*delta)
+            if np.isfinite(trialcost)and trialcost<cost and admissible:
                 q.c+=step*delta;accepted=True;break
             step*=.5
         stat=rr.stats(q.c)

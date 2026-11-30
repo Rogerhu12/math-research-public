@@ -1,0 +1,102 @@
+name: Held10 actual metric and curvature on the exact-circle candidate
+# Explicit new unsolved exact-circle reference, same physical metric, complete native cap boundary.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-exact-reference-curvature.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-exact-reference-curvature
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the original pinned native sources
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          files=[]
+          for p in (scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                    scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json'):
+              files.extend(json.loads(p.read_text())['files'])
+          for rev in sorted({r['revision'] for r in files}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
+          for r in files:
+              p=dest/r['target']
+              data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',r['revision']+':'+r['path']])
+              if len(data)!=r['bytes'] or hashlib.sha256(data).hexdigest()!=r['sha256']:
+                  raise ValueError('Different source: '+r['target'])
+              p.parent.mkdir(parents=True,exist_ok=True)
+              if not p.exists():p.write_bytes(data)
+          PY
+      - name: Recover the exact same accepted native parent
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15390440144
+          run-id: 46438215915
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/joint
+      - name: Recover the entire already constructed exact-circle candidate
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15390461633
+          run-id: 46442819693
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/candidate
+      - name: Solve all original metric entries and true curvature inequalities
+        run: |
+          python - <<'PY'
+          import os,subprocess,sys
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          packet,=(root/'joint').rglob('summary.json')
+          refs=list((root/'candidate').rglob('reference-guess.json'))
+          if len(refs)!=1:raise ValueError(('reference count',len(refs)))
+          source=refs[0].parent
+          src=Path(os.environ['TOPIC'])/'scripts/resume_605683e0/protected_prefix/direct_efg_geometry.py'
+          subprocess.run([sys.executable,'-u',str(src),
+             '--source',str(root/'turn-native/bundle/topics/visible-flexible-closed-surface'),
+             '--packet',str(packet.parent),
+             '--tensor',str(source/'protected-tensor.npz'),
+             '--provenance',str(source/'provenance.json'),
+             '--capstate',str(packet.parent/'cap-field.npz'),
+             '--basis',str(source/'cartesian-cap-basis.npz'),
+             '--frequency','63','--spans','80','--angular','512','--gauss','5',
+             '--iterations','20','--lsmr','300',
+             '--soft-curvature','3.1','--hard-curvature','3.22',
+             '--out',str(root/'curvature-exact-efg')],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: direct-exact-circle-with-curvature-${{ github.run_id }}
+          path: ${{ runner.temp }}/curvature-exact-efg
+          if-no-files-found: warn
+          retention-days: 90
