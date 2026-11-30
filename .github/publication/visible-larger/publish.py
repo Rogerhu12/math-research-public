@@ -1529,7 +1529,7 @@ def main():
             paths.add(path_ok(item["three_zero_reference_guard"]["receipt_path"]))
         if "remaining_zero_reference_guard" in item:
             paths.add(path_ok(item["remaining_zero_reference_guard"]["receipt_path"]))
-        if "guide_row_columns" in item:
+        if "guide_row_columns" in item and not item["guide_row_columns"].get("receipt_in_original_job_log_only",False):
             paths.add(path_ok(item["guide_row_columns"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
