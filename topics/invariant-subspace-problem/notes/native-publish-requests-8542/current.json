@@ -1,35 +1,46 @@
 {
-  "number": 3894,
-  "message": "ISP 3894: recover the full general nonzero-weight-sum matrix and monic D-node source",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-general-nonzero-n-original-model-3894-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-general-nonzero-n-original-model-3894-8542.md",
+  "number": 3895,
+  "message": "ISP 3895: register unique fixed-K quadruple-ruling full-position first input",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-unit211-K16-first-3895-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-unit211-K16-first-3895-8542.md",
   "hLines": [
     [
-      "- **执行环境：**",
-      "- **执行环境：** 01:01 UTC终端不可用；本会话runner真实部分克隆/pull及逐条原生push，拒推即rebase再推；已成数学不重跑。"
-    ],
-    [
       "- 外均值5",
-      "- 外均值5余211/1⁴；n0及D³4全闭/2+2共轭与unit211结果保索引。新[一般n原矩阵](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：全X及第四点，Nw/ED普通消λ/h，原PD首一z二次；三mean/同m五节点全真源保u及µ/Q/κ零面。续一般余式、固定+图全六源及e4位置首次。"
+      "- 外均值5余211/1⁴；一般n原模型/n0与D³4全闭/2+2共轭保索引。已登记[四重ruling全16位置FIRST](notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md)：固定K余子式判别式与h全32列/唯一1，Ξ/qR返原h′、五系数图普通回代；120s/1GiB/135，待唯一实测。续全六源和一般余式。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；n0与D³4全闭、2+2两图原共轭及unit211限制保索引。新[一般n完整原矩阵与首一z源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：只除已付n/z/R，Nw/ED消λ/h全误差；真PD首一二次保判别式，ND系数uΔ未反u，全部三mean及同m五节点由完整4点矩阵回填。µ/Q/κ/α/β/u零面与全部物理11H/16highest仍保。继续原剩余式，另两组全新输入只按其冻结范围首次。"
+      "1. rankH4余211/1⁴；一般n完整原源、已闭n0/D³4及2+2原共轭保索引。已登记[unit211四重ruling全16位置首次](notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md)：h与新固定K四余子式向量之判别式，先齐备全32列再唯一目标1；全Ξ重数/qR普通返h′，五活动系数图Cramer/六次差商回原。120s/1GiB/135，尚无实测结论；三其它接触层与Q(E)非零保。续全六源/一般n余式。"
     ]
   ],
-  "indexEntry": "- **全原同源模型／一般 n≠0 三邻矩阵与首一 D 节点二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：9f140b4d/13473B/SHA8cf33b04，0数学。完整X六项/真实第四点，原Nw与ED线性恢复λ/h且给普通误差；Phi_z=2PD/(nR)真首一，ND保uΔ头。全部三mean从trace-H准确返行平方，同m五节点及4m³关系全保；原µ/Q/κ/α/β/u/判别式零面未删，必要模型不替代11H/16highest或原位置。",
+  "indexEntry": "- **全新首次预登记／unit211四重ruling固定K全16位置与32列唯一1** — [2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md](notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md)：source1bc941/20522B/SHAf57a1c3f，input786679/14906B/SHA9436ce9f。固定原K及五系数图Cramer、六次判别式普通DAG；h/D两种子乘完整16基，保Ξ全部根/重数，唯一QQ目标1须字面返Ξ/qR/h/D再返Ξ/h/h′/D。120s/1GiB/135，首次前0数学；原未执行稿只改计时/输出，未知目标不预报。",
   "logLines": [
-    "9f140b4d全文核读：三点代数与原权形式，X全部六项及第四点，Nw中的−zdR和ED中的2dαλ逐项保；只用已付n/z/R恢复λ/h，普通差商明确返两个原误差。",
-    "原PD展开核得Phi_z=2PD/(nR)，不反常数项/判别式；ND保uΔ η头不除u。三个mean用实际trace(M_b A²)与H反演，完整四点N/P回到同m五项及4m³+Nv，未付零面全部保。",
-    "终端再次不可用，沿既有本会话native publisher支线作真实部分pull/规则核对/原生push；更新该workflow逐条返回bounded metadata，供后续已登记首次。模型0数学，不把必要源称空性。"
+    "完整静态核读1bc941与786679；旧a46稿0执行，新版仅时钟前移并把全部computed payload改profile/hash/count，真算法/固定32列/唯一1目标不变，导入定义全部计同一120s，1GiB/外135。",
+    "新物理来源a_R^4 O(1)入真实W4，g=a_A²a_Ba_C带完整value germ；全五图Cramer与degree6差商给g_j^6 D原组合，rank降落/无穷远均保。qR=J h′+Xi Qdiff字面普通返，终端须两次完整普通检查。",
+    "source/input与调用身份先实际原生推main，再唯一执行；资源失败未返尾冻结，已知实现错误依根规独立登记。输出只有状态/次数/秩/项数/SHA，不上传系数；本篇不是四重层已闭结论。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md",
-      "blob": "9f140b4d7024cff5cbe2fd2f08569e60eef5567f",
-      "sha256": "8cf33b04b8cabc177470c526ed072e61724826d8042425bb9e116ce9fd1c9167"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542.py",
+      "blob": "1bc9419bf52524896a3c3fa049b8f8d3543e737b",
+      "sha256": "f57a1c3f7deb664dafed0344cd6ed2605fc9792ad2ee8d51f1ad45d4b92a9da1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md",
+      "blob": "7866797012340a3d4e30c8fec981c189db2e1419",
+      "sha256": "9436ce9f6700122803fff99e9c5cd8bae44ad10cad929f71ae79617bea70e8cb"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit211-four-contact-K16-first-request-8542.json",
+      "content": "{\n  \"stem\": \"2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542\",\n  \"invocation\": \"ISP-8542-20261130-unit211-four-contact-K16-3895-first\",\n  \"sourceSha256\": \"f57a1c3f7deb664dafed0344cd6ed2605fc9792ad2ee8d51f1ad45d4b92a9da1\",\n  \"inputSha256\": \"9436ce9f6700122803fff99e9c5cd8bae44ad10cad929f71ae79617bea70e8cb\",\n  \"sourceBlob\": \"1bc9419bf52524896a3c3fa049b8f8d3543e737b\",\n  \"inputBlob\": \"7866797012340a3d4e30c8fec981c189db2e1419\",\n  \"sourceBytes\": 20522,\n  \"inputBytes\": 14906,\n  \"sourceMathematicalRunsBeforeRegistration\": 0,\n  \"wallLimitSeconds\": 120,\n  \"addressSpaceLimitBytes\": 1073741824,\n  \"outerWallLimitSeconds\": 135,\n  \"sourceScope\": \"exact original quadruple ruling; full 16-dimensional QQ environment and all 32 columns before one fixed target 1\",\n  \"payloadsPersisted\": false\n}\n"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542",
+    "invocation": "ISP-8542-20261130-unit211-four-contact-K16-3895-first",
+    "sourceSha256": "f57a1c3f7deb664dafed0344cd6ed2605fc9792ad2ee8d51f1ad45d4b92a9da1",
+    "inputSha256": "9436ce9f6700122803fff99e9c5cd8bae44ad10cad929f71ae79617bea70e8cb"
+  }
 }
