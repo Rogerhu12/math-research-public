@@ -13,7 +13,7 @@
 | 全桥96→192 | 46337706569 / 141581772703 | workflow fcff02d1、trigger aee50588，科学源9325f056。02:26根/strong核仍production step11，尚无实际新接受数；后续同runner整Gram与真父比较。 |
 | 环面marked | 46332602510 / 141565628402 | 41ece旧树重生、3c3429ea新方向2×12；实际组合/oracle过，step21自身完整域继续。未猜接受数、身份或误差。 |
 | 上行64加法空间 | 46338101900 / 141583044503 | workflow51c6cbbe、科学源e70e78c0；保持真实c4b3为底座，另加64跨零起点，1200真deBoor核及全四网、自己连续证。 |
-| 环面新全七网 | 构建独立workflow，尚未触发 | 旧41ece实际9085父；新0bbb386e及前驱的full-matched+marked+coupled-strain，4–8轮×16步；先短fixture，真父点→新场目标门→完整证和仅未决几何续证。 |
+| 环面全七网 | 46341709794 / 141594667036 | workflow84a5fbb7、triggerc168bc5a，冻结0bbb386e。旧41ece逐SHA恢复9085；新6×16全七网+marked+coupled，真父点→子目标→完整域及未决几何续证。 |
 
 原环面peak46327994683与上行旧二次46325336489均已终局，见下。新任务不等待旧长证才准备下一真实位置。
 
@@ -61,7 +61,7 @@ R342 CI46258228511已逐字重生原R262四场/三4471284B STL；原5778全Gram<
 
 R366零样条三3280684B STL已实际交付，非R262/后继/最终；原R338三帧亦有记录。路径和全部SHA见归档H。
 
-执行器根01:50、代理02:14实调仍不能建进程。/tmp/visible-3f95-clones未推b5ae9680小文本已补远端；恢复先保留稿/比远端/rebase，不能盲推旧H。/workspace/scratch/3f95e8cefdcd有源/场/检查点。终端可用就git push，非快进立刻literal pull --rebase再推到成功；断线按根§8仅小文本API，409重读重施不冒rebase。
+执行器根02:34、代理02:14实调仍不能建进程。/tmp/visible-3f95-clones未推b5ae9680小文本已补远端；恢复先保留稿/比远端/rebase，不能盲推旧H。/workspace/scratch/3f95e8cefdcd有源/场/检查点。终端可用就git push，非快进立刻literal pull --rebase再推到成功；断线按根§8仅小文本API，409重读重施不冒rebase。
 
 ## 6. 规则与下次实际pull
 
