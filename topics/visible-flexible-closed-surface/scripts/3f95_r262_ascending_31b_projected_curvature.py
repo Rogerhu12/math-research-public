@@ -76,14 +76,30 @@ def point_witness(forms):
     return [float(lb[j]),j,float(p[j]).hex(),float(q[j]).hex()]
 
 
+BD_FIELD="bd7fd51af7caca0d200215ebaa35d7901a0111182230f1999fe451667d340b5e"
+BD_COEF="d641deff9ed1e0d54106ba25b221b722b98a8aee4e150b8ec4cc32eff2580aff"
+BD_OLD="5a4397261afc2fe178e88d49351859e86e62e707ab087df07c5381cc0c74db4f"
+
+
 def main(o):
+    literal=F.sha(o.field)
+    if literal==BD_FIELD:
+        field,coef0,parent,previous=BD_FIELD,BD_COEF,FIELD,BD_OLD
+        roots={57:39,61:4,62:77,63:26}
+        expected_leaves=1029;label="bd7f"
+    elif literal==FIELD:
+        field,coef0,parent,previous=FIELD,COEF,PARENT,OLD
+        roots=COUNTS
+        expected_leaves=2250;label="31b3"
+    else:
+        raise ValueError("No published coverage parameters for this physical field")
     prior=json.loads(o.original.read_bytes())
-    if (F.sha(o.original)!=OLD or F.sha(o.field)!=FIELD or F.sha(o.base)!=old.BASE or prior["field"]!=FIELD
-        or prior["source"]!=F.sha(Path(c.__file__)) or prior["coefficient"]!=COEF
-        or prior["nested_parent"]["field"]!=PARENT or prior["additive_position"]["field"]!=old.BASE):
+    if (F.sha(o.original)!=previous or literal!=field or F.sha(o.base)!=old.BASE or prior["field"]!=field
+        or prior["source"]!=F.sha(Path(c.__file__)) or prior["coefficient"]!=coef0
+        or prior["nested_parent"]["field"]!=parent or prior["additive_position"]["field"]!=old.BASE):
         raise ValueError("Unregistered previous proof or literal physical coefficient group")
     tot=prior["summary"]
-    if (tot["geometry_failed"]!=sum(COUNTS.values()) or tot["metric_failed"] or tot["leaves"]!=2250
+    if (tot["geometry_failed"]!=sum(roots.values()) or tot["metric_failed"] or tot["leaves"]!=expected_leaves
         or not (tot["W"]>.115001 and tot["rho"]>.415001 and tot["z"]>.348001 and tot["area"]>0
                 and tot["norm"]<1.879499 and tot["mixed"]<3.758999 and tot["gram"]<prior["nested_parent"]["witness"])):
         raise ValueError("Different original full-domain pass and failure partition")
@@ -92,10 +108,10 @@ def main(o):
     for line in o.log.read_text().splitlines():
         if '"stage": "directed_crown_child_segment"' in line:
             z=json.loads(line[line.index("{"):]);scan.append((z["segment"],z["failures"]))
-    if [i for i,_ in scan]!=list(range(64)) or [v for _,v in scan]!=np.cumsum([COUNTS.get(i,0) for i in range(64)]).tolist():
+    if [i for i,_ in scan]!=list(range(64)) or [v for _,v in scan]!=np.cumsum([roots.get(i,0) for i in range(64)]).tolist():
         raise ValueError("Old unclosed roots differ from their contiguous-segment output")
     x,shape,coef,target,_=c.field_data(o.field)
-    if tuple(shape)!=(64,16) or coef!=COEF or target!=prior["observer_target"]:raise ValueError("Different coefficient semantics")
+    if tuple(shape)!=(64,16) or coef!=coef0 or target!=prior["observer_target"]:raise ValueError("Different coefficient semantics")
     native,_,span=c.base.coefficients(o.manifest);poly=c.exact_radial_tables(native)
     sp,auth=c.complete_spline_tables(o.field,x,shape,o.base)
     if span!=344 or json.loads(json.dumps(auth))!=prior["additive_position"]:raise ValueError("Different true full position")
@@ -129,23 +145,23 @@ def main(o):
             leaves.append((j,depth,margin,"open"));return
         a0,a1=c.split(a);b0,b1=c.split(b)
         visit(j*2,depth+1,a0,b0);visit(j*2+1,depth+1,a1,b1)
-    for i in COUNTS:
+    for i in roots:
         visit(i,6,old.select(poly,i,6),sp[i])
-        print(json.dumps(dict(stage="actual_31b3_projected_curvature_root",root=i,
+        print(json.dumps(dict(stage="actual_"+label+"_projected_curvature_root",root=i,
               global_witness=worst,root_witness=sample.get(i),leaves=len(leaves),
               closed=sum(z[3]=="paid" for z in leaves))),flush=True)
-    for root in COUNTS:
+    for root in roots:
         bounds=sorted((j<<(o.depth-d),(j+1)<<(o.depth-d)) for j,d,k,state in leaves if j//(1<<(d-6))==root)
         if (bounds[0][0]!=root<<(o.depth-6) or bounds[-1][1]!=(root+1)<<(o.depth-6)
             or any(a[1]!=b[0] for a,b in zip(bounds,bounds[1:]))):
-            raise ArithmeticError("The five replacement intervals are incomplete")
+            raise ArithmeticError("The replacement intervals are incomplete")
     counts={state:sum(a[3]==state for a in leaves) for state in ("paid","over-budget","open")}
-    result=dict(original=OLD,field=FIELD,base=old.BASE,coefficient=COEF,target=target,original_pending=COUNTS,
+    result=dict(original=previous,field=field,base=old.BASE,coefficient=coef0,target=target,original_pending=roots,
                 nu=nu,source=F.sha(Path(__file__)),physical_kernel=F.sha(Path(c.__file__)),frame=F.sha(o.frame),
                 coverage=counts,leaves=len(leaves),closed_cell_boxes=nu*counts["paid"],true_lower=worst,
                 root_lower=sample,minimum_margin=min(z[2] for z in leaves),original_whole_paid=counts["paid"]==len(leaves))
     o.out.write_text(json.dumps(result,allow_nan=False)+"\n")
-    print(json.dumps(dict(stage="whole_31b3_projected_physical_curvature",**result,receipt=F.sha(o.out))),flush=True)
+    print(json.dumps(dict(stage="whole_"+label+"_projected_physical_curvature",**result,receipt=F.sha(o.out))),flush=True)
 
 
 if __name__=="__main__":
