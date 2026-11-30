@@ -111,6 +111,9 @@ R1285五域同一有理扭F真辛F[2p]≅A_d[2p]，Δ_F=−d³B^(2p)、N_F=d²ra
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[原首共振/Cartier像固定检验](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)已提交公开Actions请求：仅p59/71/83，用原R1425行和R1244含全B→B^p的余核核Γ∩imQ；尚无结果，不重跑旧paired/CM窗。不保存数组/artifact，run/job/digest待记。
+
+
 [raw Cartier/节点札记](notes/2026-11-30-original-raw-Cartier-coefficient-and-node-residue-bound.md)在原R_full先由finite-flat唯一degree<p代表和Q=0的整个scheme得a♯∈yR_full。跨Weil支γ1/ĉ0共同为κIg，齐次初始形在C=c0不恒零把径向精度提升成a♯/y−κIg∈m^N，N=(p−1)(p²−1)。真实node zw=varpi^t仅需m→(z,w,varpi)，全部整dualizing系数保留；第j项留数阶≥Nj/2−e v_p(j)>Mraw=2(m²+2e0+1)，e0=m(p+1)=e/2。因此这个规范比值不进入原fixed-P的完整下一p窗口；Poincaré off-kernel代表/一般Ω及pλ差仍未被删除。
 
 [固定P下一p完整读取](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)：同一P=(p−1)D0的g^p在M′=a+2e₀+1落立方零理想，二项log给全cochain；先取H¹、dE再除p，权交W读模p²。Bp完整整数五项和两精确截断、不同p提升差p·dE[h]均已付。真Zp平均/norm参数给v=−T♯(Q)^(p−1)、vw=p及完整节点形状；原affine u′=ε(c_sψ♯+p d_s(ψ♯)^(p+2))modp²ε，固定旧c时另有p c0ψ♯。两个标量、原Ω/b-map与整个p²曲线及CM/node运输未求，不得删掉；旧RC primitive和regular收缩的两个p亏项已明列。原Γ∩imQ、I/pI共同根和低位仍开。

@@ -3,39 +3,33 @@
     "root": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444",
     "topic": "6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5"
   },
-  "rules_last_read_commit": "0e5c72db168fdb0298271d404a792825ea500623",
-  "execution_attempt": "New actual whole-MW paired Cartier/complete period/CM flag criterion from R1233, fixed 59,71,83. Does not call or repeat old cross-Gram, SS-log, jet or WZ computations.",
+  "rules_last_read_commit": "05c3ee5f2b3f50dfcec46286854b78c04390b7b3",
+  "execution_attempt": "NEW R1425 critical row restricted to the original Gamma intersect im actual Cartier, fixed 59,71,83; no old paired-orbit, CM-jet, cross-Gram or window rerun.",
   "computations": [
     {
-      "name": "new-actual-whole-MW-paired-Cartier-period-CM-criterion",
-      "script": "r1233_actual_whole_mw_cm_flag_probe.py",
-      "script_sha256": "54f0ddfe59be5caf43a0bea243854486b6bc36c52e774f88da99af6975f213c2",
+      "name": "original-critical-Gamma-Cartier-image",
+      "script": "original_critical_gamma_cartier_image_probe.py",
+      "script_sha256": "30f133e4aed1e21e9625a6bb67716c4ba1927a92237c206081422777e6fdfd85",
       "arguments": [],
       "wrapper_timeout_seconds": 120
     }
   ],
-  "source_sha256": {
-    "scripts/r1223_actual_cm_cross_gram_probe.py": "bbe1f1ebd43018eddf7175628990d812002c41c52c919078c7ac2e885d926ca0"
-  },
+  "source_sha256": {},
   "mathematical_sources": [
-    "results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md",
-    "results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md",
-    "results/R1224-original-pure-model-complete-MW-annihilation.md",
+    "results/R1425-original-critical-period-independent-on-complete-contact-kernel.md",
+    "results/R1244-original-CM-Frobenius-kernel-and-Cartier-cokernel-source.md",
     "results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md",
     "results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md",
-    "notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-method.md"
+    "notes/2026-11-30-original-critical-Cartier-image-probe-method.md"
   ],
   "mathematical_source_file_hashes": {
-    "results/R1220-original-pure-BT-polarization-and-integral-Lie-Frobenius-form.md": "2871ebf8b9ca23e1733145e555f98ce66d30f18729c00a5d38357349174a0c0a",
-    "results/R1223-original-high-PS-first-PD-and-explicit-pure-Lie-operator.md": "9bf7f3517bf49c613b239b5f7560e7cac1cfb7839700b7f8dc63bffd6be2f989",
-    "results/R1224-original-pure-model-complete-MW-annihilation.md": "49bec0004cf7698cc7bbc935fb659f6a1ef7b435648a8707c9ea2a1478b00940",
-    "results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md": "b76dc82f613e0e48fe343332378072a4da33f1636c2b47567352b5d61884a2c3",
-    "results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md": "4859b1248d813cc48826422fd2e5bbe67cdf5ef4bef978a61f1325705ebca91c",
-    "notes/2026-11-28-actual-whole-MW-paired-CM-criterion-probe-method.md": "0bfc07c93e5bbddb11492cdd4e38d8129be26db5a3abe64efe87d17da1ade0c1"
+    "R1425": "503fdd8e4158735fc0f71d0a7c6949699b35ef01e022d871f4ad992853cecaba",
+    "R1244": "6d1612d193518e5e3e6ddd336ae6888e359ac6f7ace7729a01fb0fe4bb93e2ef",
+    "method": "f26150d5d71ef7f4f96c25d247307b8d4897d1841e4a8a7a8f5ea47b7f1ccda9"
   },
-  "source_hash_scope": "Workflow checks new script, imported helper and both READMEs. Mathematical MD hashes are metadata pins only; existing checkout does not include those new result files.",
-  "runtime": "Standard CPython, exact Fp and Fp2, fixed 110 seconds; public Actions only; no files or network.",
-  "acceptance": "All original matrix and independent period checks pass. Any whole CM jet rank and either target-column outcome are valid. No rank or nonvanishing assumed.",
-  "storage": "No raw arrays, artifacts, Releases. Only script/method/request/source pins, run/job and five-line stdout digest.",
-  "mathematical_boundary": "Finite evidence only; no all-prime unit, general whole-disc exclusion or Serre completion."
+  "source_hash_scope": "Workflow checks new standalone script and both READMEs. Mathematical MD hashes are metadata pins; this existing checkout does not include these result files.",
+  "runtime": "Standard CPython, exact Fp polynomial algebra, fixed 110 seconds; public Actions only; no files or network.",
+  "acceptance": "Two readings of the new critical row agree. All ranks and proportionality/zero outcomes accepted; no restricted nonvanishing assumed.",
+  "storage": "No raw arrays, artifacts or Releases; script, method, request, run/job and stdout SHA-256 only.",
+  "mathematical_boundary": "Finite evidence only; no whole-MW, I/pI, complete disk or Serre completion."
 }

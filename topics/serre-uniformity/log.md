@@ -534,3 +534,10 @@
 - A/B/C的三个中段起点及加p移列、d末列、w³号、齐次回代、N像=末坐标零和t*循环逐项核。准确读取原e/K4，不把全块可逆、循环性或Gram非退化当两低项非零。
 - pointed PF已推5222d49805028d8c0c4a0e8563eaff19ef98cf61；其全Ω/fixedP接口另由global继续。O1续同一矩阵的原两低pairing，O2续十二虚单位，root续原Γ∩imQ。全部仍OPEN，全文纸证。
 - 本push规则：2026-11-30 01:40:48 UTC预写读取main 05c3ee5f2b3f50dfcec46286854b78c04390b7b3；本次依次比较24提交/81文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：原Γ∩Cartier像的新有限检验请求
+
+- 已备自包含脚本/方法/固定59,71,83请求；R1425新临界行两路读，R1244全Frob余核以有限商环留数读，包含b0。接受比例/零支；不重跑旧paired/CM/Gram窗口，不在本地/V8执行数学。
+- 复用现成serre-current-exact-research workflow，不改共享文件；只保源/参数/hash及待收run/job/摘要，零raw/artifact。尚无结果，继续纸证及真实whole-MW/I/pI。
+- 本push规则：2026-11-30 01:49:20 UTC预写读取main b6988a6db0ded81664bc507bbd19b57effaaeebc；本次依次比较37提交/61文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
