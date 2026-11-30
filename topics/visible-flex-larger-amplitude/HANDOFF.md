@@ -117,8 +117,8 @@ root于2026-11-30T14:54:33.344763+00:00在公共Actions临时partial sparse clon
 - **R1188。** R1186每全经线真余长>.93t²，以全角周期根/正Jacobian/材料逆长使径行逐点exact，双帽开领全二jet；像完全相同故同.94管/held1.92。实际面积仍短>7.3t²，任意标号Gram>.055t²；R1190直接换实体，不能靠label成全g。
 
 - **R1187/150完整入口。** 同148冻结初始源、每家实际g固定，全部真实行时间主块右变换/原物理阻尼保持原LS问题，Krylov128–256；全18训练/9冻结/9refit、207相/21mesh及原几何线搜不减。新完整source/参/request/controls已刊，待实际run/PID；源码等价非收敛。
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull bf6b4534c3f7a56f1f5583f221670fe300137fe3
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 40654bb2cf8c3119880e45f83938dedd9488fdb6
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 18414fd7d32b2b881b8eb20dd08d0f0e2cb4f41c
 
 - **R1183。** 同R1165 g、两真µ2e−5活动帽及非刚全turn，Q>.98给全宽周期抛物续接，G/M两行和全period/六jet精确，整嵌入/held>1.9997/握≥2/δE付；.1D管未证。指定高度终浅环有δE<−.08E，不能靠精积分消末径差；R1189换真实角变高度。
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 0d765ec8688fb341f674cd39c65351733ad73157
