@@ -45,6 +45,7 @@ def centered(w,m,ref,t0,t1,ds,du):
 
 
 def main(o):
+    print(json.dumps(dict(stage="nonzero_true_angular_chart_fixture",**maps.fixture(c))),flush=True)
     if F.sha(o.physical_receipt)!=o.receipt_sha:raise ValueError("Different literal physical proof")
     prior=json.loads(o.physical_receipt.read_bytes())
     if (prior["source"]!=F.sha(Path(c.__file__)) or prior["kernel"]!=F.sha(Path(base.__file__))
