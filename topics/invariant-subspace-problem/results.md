@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **完整参数覆盖／唯一2+2原conic的两图与有理恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-original-conic-two-chart-rational-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-original-conic-two-chart-rational-model.md)：冻结纯稿fa1c7e35/8219B/SHA1cebde75，0数学。v±差4/D普通覆盖、Q=vE全误差、sunit；F0完整double及σ单位换元；F补图精确(D,s)恢复与全重叠Möbius。刊入时仅加历史状态说明：3885已实际全闭F0，因此两图覆盖当前剩余原图。未知原单位实际像/全物理方程保持。
+
 - **整支排空／n=0、κ=0 的两个完整原必要覆盖互素** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-entire-branch-coprime-ordinary-covers.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-entire-branch-coprime-ordinary-covers.md)：74521204/12331B/SHA06bc72b9，纯证0执行。旧必要C41=f2³f35及新已返六域必要g25同原(r,t)，三因子QQ不可约次数2/35/25；互素严格付固定66阶Sylvester矩阵非零det，adj第一列与两份完整ordinary来源合成返1。两次未返资源尾照旧冻结，不将25域gcd冒充ordinary；一般三邻和ISP仍开。
 
 - **准确实测／C65 前六整域与原重数全部完成，末25域尾冻结；纯必要C25** — [2026-11-30-kappa-C65-six-whole-fields-first-timeout-and-necessary-C25-8542.md](notes/2026-11-30-kappa-C65-six-whole-fields-first-timeout-and-necessary-C25-8542.md)：run46328985629/job141554199984，120.091334918秒/−14/RSS260052；447条元数据返出。前6闭积F40及Ucol^13*S^10在60.983178646秒完成；末QQ25仅gcd1(75.570838秒)，未ordinary/模数/厚化/最终返回。完整已成身份纯组合给25次不可约必要覆盖；不是整κ排空，不重跑尾。

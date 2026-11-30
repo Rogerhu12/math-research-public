@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-kappa-zero-coprime-3887-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-two-pair-conic-two-charts-3888-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；旧闭面/未付头/冻尾保索引。新[n0κ0整支普通排空](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-entire-branch-coprime-ordinary-covers.md)：同原更正(r,t)下，旧完整必要C41=f2³f35（QQ不可约2/35）与新前6C65整域普通合成给不可约g25；互素由次数严格证，固定66阶adj代两份全部原来源返回已付单位。0新数学，旧35/新25计算尾仍冻结，不称末域程序成功。D³4亦整闭/σunit；续一般三邻其余图、唯一2+2真conic/六同点值、unit211外部单位值根。
+1. rankH4余211/1⁴；n0κ0与D³4整闭见索引，所有失败尾保归档。新[完整conic两图](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-original-conic-two-chart-rational-model.md)：v±=t∓2/D差4/D给真覆盖，Q=vE与s付款普通双向；F0保D(s−1/D)²及σ。现已付F=D³−4，所以两图都可除C=Ds²−2s+D²/4，精确t/ρ/η/σ恢复；重叠Möbius只用真实开图单位，不漏零头。续六同点节点标量与完整尺度，一般三邻其余图及unit211外部单位值根。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
