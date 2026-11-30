@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：94b515a0fba86ecf6794577086114e6cf68342f9**（2026-11-30 03:46:24 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：daa462df91cff87ef9df4f6f5e208cae45d400e8**（2026-11-30 03:47:14 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -19,6 +19,8 @@ R1003–1447的完整公式/source/run/hash及零支沿[本轮前态](handoff-ar
 R1443原固定偶r、高s=p−r的A三点包与圆分线均全球非零，全部Robert导子下降与固定α单位已付；真实Tate全层消去给F=b_s A同一全局标量，允许b_s=0。固定m权rank3m不推广增长m；生成不代指定局部非零。R1441整B=D^p/p、B^p=D、B_F−B_A=κD及高Norm/Γ/全六位迹沿前态；κ≠0 iff τ≠0。R1445固定α准周期斜率L_d∈Q、b₀(A)=L_d、b₀(F)=L_d+κC_A，Frey自配对与H_A=0⇒H_F=0已付；C6解释最高κ^(2r)恒消，不把次数界代排根。R1437/39单挠/十二点全临界类型和原Γ零支仍保。
 
 ## O1：原两个指定系数
+
+[R1450](results/R1450-original-fourth-jet-marked-double-probe-Wronskian-square.md)把R1449同一K₄送回原Y²=X³+4、Z²=X³+16三次商：完整G₁去选定∞+的p极，W♯=G₁F₂,⊥−H⊥在该点全部三支正则且常数零。X^p加权迹精确只取大支，K₄=−s₄(−1/16)^N Res∞+ R^(−p)Tr(X^pW♯²)ω₁/8；分歧一、γ³=−16及原尺度全保。真实两探针整除后给E_M=3(2sE_H′+E_H)/2，P₀=R³E_H，迹平方=(G₁D₁P₀−P₀)²；两安全二项式系数(5)完整等于原留数，不据秩一/邻格单位排零。
 
 [R1449](results/R1449-original-two-jets-binomial-tail-and-cubic-branch-primitives.md)用原斜Pearson边界付C1头格与自相关平方矩，首e精确等价于短二项式方和27/32。完整滑窗D_j的Jacobi生成式及两端±k补偿，将e0时同一g锁为真实第三分支c与原椭圆对数F₀的两次短原函数。原K₄=s₄ Res₀ x^(−p)W²dx/y₁，dT₁=dx/y₁、dW=2T₁dx/y₂，y₁²=1−x⁶/4、y₂²=1−x⁶，s₄全原尺度为单位；所有积分分母至目标槽可逆。e0下邻格G₁和g(0)非零，但不代该平方留数；Ward高接触与旧Padé同源，不当独立障碍。
 
@@ -44,4 +46,4 @@ R1442原CM整因子、全部Teich线、raw源unit界及horizontal ram3/node ram6
 
 O2/O3原Gaussian全部mask、五域辛模2pg与CM carry沿open及前态；h3十六域全8788/run46212590954已付，h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377只排有界系数关系。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不据摘要重造；O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019及所有未定零支永久保；JKP/Zhang错误立方CM排支已撤，不恢复。
 
-R1447/48已推d41f57ef/94b515a0。root续双标量Frobenius同余；O1续原两删行/第四Wronskian及完整全域Cartier；O2续真实六层标记、r2反向行和同Z单位；global续connected-line索引下原Ω整共链。R1450为O1已给完整稿，R1451全域Cartier、R1452六层输入正在推进。全部OPEN，不等阶段回复。
+R1447/48/49已推d41f57ef/94b515a0/7c7e0beb。root续双标量Frobenius同余；O1续原两删行/第四Wronskian及完整全域Cartier；O2续真实六层标记、r2反向行和同Z单位；global续connected-line索引下原Ω整共链。R1450全局桥已付，R1451全域Cartier、R1452六层输入正在推进。全部OPEN，不等阶段回复。

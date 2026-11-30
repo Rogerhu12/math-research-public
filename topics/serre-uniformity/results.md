@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原第四读数的完整双探针 Wronskian 平方（已证明等价读取）**：[R1450](results/R1450-original-fourth-jet-marked-double-probe-Wronskian-square.md)把R1449同一K₄送回原Y²=X³+4、Z²=X³+16三次商：完整G₁去选定∞+的p极，W♯=G₁F₂,⊥−H⊥在该点全部三支正则且常数零。X^p加权迹精确只取大支，K₄=−s₄(−1/16)^N Res∞+ R^(−p)Tr(X^pW♯²)ω₁/8；分歧一、γ³=−16及原尺度全保。真实两探针整除后给E_M=3(2sE_H′+E_H)/2，P₀=R³E_H，迹平方=(G₁D₁P₀−P₀)²；两安全二项式系数(5)完整等于原留数，不据秩一/邻格单位排零。
+
 - **原两删行的完整平方矩与真实三次分支原函数（已证明等价读取）**：[R1449](results/R1449-original-two-jets-binomial-tail-and-cubic-branch-primitives.md)用原斜Pearson边界付C1头格与自相关平方矩，首e精确等价于短二项式方和27/32。完整滑窗D_j的Jacobi生成式及两端±k补偿，将e0时同一g锁为真实第三分支c与原椭圆对数F₀的两次短原函数。原K₄=s₄ Res₀ x^(−p)W²dx/y₁，dT₁=dx/y₁、dW=2T₁dx/y₂，y₁²=1−x⁶/4、y₂²=1−x⁶，s₄全原尺度为单位；所有积分分母至目标槽可逆。e0下邻格G₁和g(0)非零，但不代该平方留数；Ward高接触与旧Padé同源，不当独立障碍。
 
 - **同一原尖的三原像、完整去极范数及反向临界行（已证明必要式）**：[R1448](results/R1448-original-connected-three-preimage-norms-at-the-same-Tate-cusp.md)在同一原Z位以三同源图锁唯一p挠原像Q_c=V_u+D和真实Frey连通二标记c；j(F)t(D)^6给[t(D)]=[2/p]。先在特征零去极再作µ3平均，付非连通M_(p−2;jk)=M_(p−3;jk)=0和完整两行3M_(p−2;cj)=−2H₁+8n[2]、3M_(p−3;cj)=−2H₂−8nH₁+8n²[2]。原权3反向六位临界det已付，权2此证明仍缺号。固定Mordell H₁/H₂由满导子p的Robert指数生成非零，H₂=ρ_p C_−2且ρ_p≠0；同尖h=3nν给实际跨行(QM.5)，所有全球比例/本位零与τ0保留。
