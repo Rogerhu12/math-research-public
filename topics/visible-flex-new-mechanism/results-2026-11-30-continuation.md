@@ -275,3 +275,7 @@
 ### R938：覆盖全部相差的硬片空球位置
 
 [完整证明](results/R938-phase-uniform-macroscopic-empty-ball-locations-for-the-hard-pieces.md)将每相直径差、固定肩曲率、源内球、目标异号球及真实旋转轨道弦联为Wxyz/D0的两支必要域；定向4D首核同时入库，尚无科学返回。严格通过的选定硬条件不等于完成曲面，只有两支全域排尽才可排该硬布局。
+
+### R940B：原S种形任意登记仍有正度量误差
+
+[完整证明](results/R940B-the-negative-curvature-ball-excludes-every-registration-of-the-initial-S-bend.md)用真负曲率内在球、无cut论证和目标可达球面积比较得到η>1/5000，适用于保固定盘的所有重新登记，仅排初始物理S；已接受的不同空间形状需另行判断。
