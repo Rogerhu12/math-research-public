@@ -113,3 +113,5 @@
 - [R1029 A true oblique obstruction to the slipped small shoulder and a new closed metric passing all prescribed two-point tests](R1029-a-real-oblique-obstruction-and-a-new-wavy-closed-metric-passing-every-prescribed-pair.md)：已证明其正文范围，非全任务完成。
 
 - [R1030 Closed spherical transport and uniform Cartesian coefficients for both finite cap disks](R1030-closed-spherical-transport-and-uniform-finite-cap-coefficients.md)：已证明其正文范围，非全任务完成。
+
+- [R1032 A genuine three-dimensional globally short closed embedding with a full moving outside, a fixed grip and two exact incoming sleeves](R1032-a-real-three-dimensional-globally-short-closed-embedding-with-both-curved-inlets.md)：已证明其正文范围，非全任务完成。
