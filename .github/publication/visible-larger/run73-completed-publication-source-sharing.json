@@ -1,0 +1,143 @@
+{
+  "schema": "completed-run73-publication-copy-six-whole-original-input-members-v1",
+  "basis": "7a34a3ebe369fa05ae74492316f219a3e165185f",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run73-complete-multiaxis-middle-and-true-cap-chords-delivery.json",
+        "name": "run73-complete-multiaxis-middle-and-true-cap-chords-delivery.json",
+        "bytes": 76018,
+        "git_blob_sha": "8aeffaf0fcc8e67fc6d5a70b7f5a0e179f75449b",
+        "sha256": "12c37716ccc9a6adba4039ff98eb926a4359ce1f36192102d1a538f029ac24b8"
+      },
+      "new_note": {
+        "role": "concluded Run73 publication copy with six exact fields of its unmodified trigger inputs",
+        "path": "topics/visible-flex-larger-amplitude/computations/run73-complete-multiaxis-middle-and-true-cap-chords-delivery.json",
+        "name": "run73-complete-multiaxis-middle-and-true-cap-chords-delivery.json",
+        "bytes": 30909,
+        "sha256": "7b27362d861704d6ba1f566bfb0aaec6a3a1c1210b0f478c83afead3bf68f29e",
+        "git_blob_sha": "c65e74d9b24733c33697edb3722219864e96cec9"
+      },
+      "canonical_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run73-multiaxis-middle-true-cap-chords-request.json",
+          "name": "run73-multiaxis-middle-true-cap-chords-request.json",
+          "bytes": 85775,
+          "git_blob_sha": "7640859977981073f3cf464a68574833d8bad103",
+          "sha256": "227a73ca9fc7bc51e7cc679414463c9bc53b5f6cf316a4e8e528e31235af8f28"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run73-multiaxis-middle-true-cap-chords-design-v1.json",
+          "name": "run73-multiaxis-middle-true-cap-chords-design-v1.json",
+          "bytes": 37989,
+          "git_blob_sha": "44391278650d4f85dee69b59b5f6d560b10634a3",
+          "sha256": "678bb98cb653474de06dcbd8641e3ef04372971d5e1b7c84ad34314ad6ea87cb"
+        }
+      ],
+      "canonical_trigger": "740bde7c5158c71aee21584acf5e6afff92fd770",
+      "verified_original_members": [
+        [
+          [
+            "entire_budget"
+          ],
+          1,
+          []
+        ],
+        [
+          [
+            "immutable_controls"
+          ],
+          0,
+          [
+            "control_only"
+          ]
+        ],
+        [
+          [
+            "direct_input_lineage"
+          ],
+          0,
+          [
+            "direct_input_lineage"
+          ]
+        ],
+        [
+          [
+            "original_arguments"
+          ],
+          0,
+          [
+            "original_arguments"
+          ]
+        ],
+        [
+          [
+            "scientific_protocol"
+          ],
+          0,
+          [
+            "scientific_protocol"
+          ]
+        ],
+        [
+          [
+            "output_publication_contract"
+          ],
+          0,
+          [
+            "output_contract"
+          ]
+        ]
+      ],
+      "full_lexical_inverse_report_bytes": 76018,
+      "original_note_inverse_sha256": "12c37716ccc9a6adba4039ff98eb926a4359ce1f36192102d1a538f029ac24b8",
+      "bytes_saved": 45109
+    }
+  ],
+  "existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_audit_source_fields.mjs",
+    "name": "restore_completed_audit_source_fields.mjs",
+    "bytes": 2005,
+    "git_blob_sha": "0c15d36a8c63052022732c66ff59e188c04229b2",
+    "sha256": "f62b15fbd24c70a416a538e7c72ad45960326e6ccf0ff464ed9f107ddca09fbb"
+  },
+  "net_topic_if_all": 45109,
+  "scope": "Only the concluded administrative publication copy for the independently launched corrected Run73. Neither original design, original request, original scientific inputs, prepared_predecessors, previous_launched_guide_revision, actual field, run note, cancellation or unknown child state changes. All four corrected scientific exits and later work remain unknown. The corrected launch and its first publication are historical facts, separately from the fragmentary science.",
+  "role_evidence": {
+    "launch_workflow": {
+      "git_blob_sha": "0096de8694386ae7a6d0178d77b45a132e3c2397",
+      "binding": "The actual sparse workflow explicitly checks out its scientific/control paths and passes --request to the observer. The delivery catalog is absent from sparse paths."
+    },
+    "frozen_supervisor": {
+      "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e",
+      "code": "The full-publish supervisor gets script and parameters from frozen/request.scientific_inputs, passes only roles in scientific_path_arguments, and calls freeze_source on the entire request.scientific_inputs. None selects the delivery."
+    },
+    "actual_child": {
+      "git_blob_sha": "e9e869db8d9ea562c71e5d16815f5213a434203e",
+      "binding": "Reads --params actual design. The full original design and request continue at their normal paths and at their trigger commit."
+    },
+    "current_named_path_references": "The request uses this path only in two prepared_predecessors.original_delivery_manifest and one previous_launched_guide_revision.original_delivery_manifest. All three name other Git objects and are retained verbatim. The two descriptive release notes link older full publication objects. The code search at this basis returned those three files. This is corroboration of the traced entry and path roles, not a claim about arbitrary future dynamic access.",
+    "history": {
+      "first": {
+        "run": 46210785423,
+        "attempt": 1,
+        "job": 141183793440,
+        "original_receipt_git": "dd09d8703aa0f7424ebb011f7570db41339664c6"
+      },
+      "corrected": {
+        "run": 46212994496,
+        "attempt": 1,
+        "job": 141190654608,
+        "host_conclusion": "cancelled",
+        "host_completed": "2026-11-29T07:55:17Z",
+        "scientific_child_exit_codes_known": 0,
+        "terminal_note": {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run73-corrected-four-family-cancellation-and-actual-coarse-returns.json",
+          "bytes": 4910,
+          "git_blob_sha": "5e0b6aa6e51ec2bcf393b83c2f20191795792f77",
+          "sha256": "6d3f1f65716c41b6d5346d025dc0d82ac074adbd4b59a786ec40ce0f0d85f7e3"
+        }
+      }
+    }
+  }
+}

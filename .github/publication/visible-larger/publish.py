@@ -1404,6 +1404,9 @@ def guard_remaining_zero_reference_formats(repo,item,head,when):
 
 
 def install(repo,item,head,when):
+    if 'verify_ended_format_catalogs' in item:
+        from ended_format_catalogs import verify
+        verify(repo,item,head,sys.modules[__name__])
     retired={}
     if "retire_completed_administrative_outputs" in item:
         from retire_completed_admin import check

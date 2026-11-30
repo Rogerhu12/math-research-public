@@ -1,0 +1,544 @@
+{
+  "schema": "five-ended-publication-role-inventories-v1",
+  "basis": "bfb86e96f816f2a885a5365c3ac886edb70f06a8",
+  "existing_reader": {
+    "role": "whole concluded publication recovery from the independently tracked original worker request",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_publication_request_closure.mjs",
+    "name": "restore_closed_publication_request_closure.mjs",
+    "bytes": 1704,
+    "sha256": "9f675f859571462463ffc9690130cdc6b3000d9837c7c5f051941257119f1c79",
+    "git_blob_sha": "392732cb3b9f988ef828f37b37dc324ddb3cea08"
+  },
+  "rows": [
+    {
+      "run": 134,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-delivery.json",
+        "name": "run134-positive-clamped-mast-spheres-delivery.json",
+        "bytes": 13291,
+        "git_blob_sha": "03b76b761ccf9b6136b747488671b0823df11b21",
+        "sha256": "b901c1dbbfc69b2bf7abb807546fde210dfc65ffcaf12336d95f9313cc5bbe83"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-delivery.json",
+        "name": "run134-positive-clamped-mast-spheres-delivery.json",
+        "bytes": 1660,
+        "sha256": "69c80936a7fc3489b69efab78d6fd7d849fa3b9c1e4cf8d1074a6f625c421f24",
+        "git_blob_sha": "03d5f5576b3bcbd406ea85e998c9c17db774cb26"
+      },
+      "canonical_request": {
+        "role": "complete Run134 independent positive physical mast family request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-request.json",
+        "name": "run134-positive-clamped-mast-spheres-request.json",
+        "bytes": 17770,
+        "sha256": "5edbc40906120e64c3cb16ac54b6da927ac92771a433697ca2b943f00cb6be00",
+        "git_blob_sha": "333f05e1985365336a37a782e8c3f347b7d1b7ec"
+      },
+      "official_host": {
+        "run": 46332716721,
+        "attempt": 1,
+        "source": "ac6e6c89e7f44c7d0429468585cc23075aae4859",
+        "host_status": "completed",
+        "host_conclusion": "cancelled",
+        "jobs": [
+          [
+            141565997838,
+            "completed",
+            "cancelled",
+            "2026-11-30T07:10:09Z"
+          ],
+          [
+            141565998136,
+            "completed",
+            "cancelled",
+            "2026-11-30T07:10:09Z"
+          ],
+          [
+            141565998203,
+            "completed",
+            "cancelled",
+            "2026-11-30T07:10:10Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "2c72959c3ecb41f6f0c54462d410676364aefc75",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run134-positive-clamped-mast-spheres-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run134_positive_clamped_mast.py",
+            "76344aa7bc0ea459e3549d26e30baad30a03613b"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 13291,
+      "complete_inverse_sha256": "b901c1dbbfc69b2bf7abb807546fde210dfc65ffcaf12336d95f9313cc5bbe83",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ],
+        [
+          "original_budget",
+          "original_budget",
+          "verbatim"
+        ]
+      ],
+      "bytes_saved": 11631
+    },
+    {
+      "run": 135,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "name": "run135-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "bytes": 9951,
+        "git_blob_sha": "74d43a93ade5b30fed2a84df8ce7c812dd310152",
+        "sha256": "b0af214fcd2b673128992cfcb089ff536a4a3d48f8e0be7b843b08dd9735dbb3"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "name": "run135-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "bytes": 3134,
+        "sha256": "606e3357441d8cfcbcb34dc924998cfe25cf2a8e3399b3d930f1e639ef939398",
+        "git_blob_sha": "4ca11a7e6a8860f218883c3c45cabc418f65fe3e"
+      },
+      "canonical_request": {
+        "role": "full original four-family numerical work with corrected jet integer arithmetic",
+        "path": "topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json",
+        "name": "run135-concave-grip-and-cartesian-closed-torus-request.json",
+        "bytes": 13894,
+        "sha256": "d571945d9e5c3b10128e77307003532df827a1fd18f61c1ba56c2827a31016c2",
+        "git_blob_sha": "ca87dbc60ca58bdd20e0e64b0b4478bc904cd88f"
+      },
+      "official_host": {
+        "run": 46329533400,
+        "attempt": 1,
+        "source": "0ca5c403d98700b40eeef42a046103faa2b235f3",
+        "host_status": "completed",
+        "host_conclusion": "success",
+        "jobs": [
+          [
+            141555897316,
+            "completed",
+            "success",
+            "2026-11-30T02:45:06Z"
+          ],
+          [
+            141555897590,
+            "completed",
+            "success",
+            "2026-11-30T03:34:15Z"
+          ],
+          [
+            141555897651,
+            "completed",
+            "success",
+            "2026-11-30T03:04:10Z"
+          ],
+          [
+            141555897702,
+            "completed",
+            "success",
+            "2026-11-30T06:21:26Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "a794ca6c9ebca41286fe2ab2f62406dcb6ede760",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 9951,
+      "complete_inverse_sha256": "b0af214fcd2b673128992cfcb089ff536a4a3d48f8e0be7b843b08dd9735dbb3",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ],
+        [
+          "original_budget",
+          "original_budget",
+          "verbatim"
+        ]
+      ],
+      "bytes_saved": 6817
+    },
+    {
+      "run": 136,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-delivery.json",
+        "name": "run136-rigid-sleeve-chord-mast-spheres-delivery.json",
+        "bytes": 14765,
+        "git_blob_sha": "c22ba52177b8bca0e8cf45e97e80878d80753c31",
+        "sha256": "b532ff2e07340290a6fa5311a007fa388898949d31949a8fb94796203325a75c"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-delivery.json",
+        "name": "run136-rigid-sleeve-chord-mast-spheres-delivery.json",
+        "bytes": 1655,
+        "sha256": "19c4ef65d8b7adf5c0682b71ff3b8d8b90cfb6ef09e47626ef395c6657e30db6",
+        "git_blob_sha": "f6ff8c519b2ef69aad9cec5be1d3e68f05be9a1e"
+      },
+      "canonical_request": {
+        "role": "complete Run136 rigid sleeve and chord mast family request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-request.json",
+        "name": "run136-rigid-sleeve-chord-mast-spheres-request.json",
+        "bytes": 19526,
+        "sha256": "db64aeb0b3e7ff0b8630d36d406729460f8ea840d0e35b8ace85f1d9416217a6",
+        "git_blob_sha": "c7e0b13c76e958b5257f7df5c526c74941cb8818"
+      },
+      "official_host": {
+        "run": 46337214243,
+        "attempt": 1,
+        "source": "a046a6001617309c6bccd5bc87c12b48ae7e0d81",
+        "host_status": "completed",
+        "host_conclusion": "cancelled",
+        "jobs": [
+          [
+            141580209894,
+            "completed",
+            "cancelled",
+            "2026-11-30T07:55:10Z"
+          ],
+          [
+            141580210145,
+            "completed",
+            "cancelled",
+            "2026-11-30T07:55:11Z"
+          ],
+          [
+            141580210211,
+            "completed",
+            "cancelled",
+            "2026-11-30T07:55:11Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "1f738ab9904a1d23a59cd99fb7a0cd248feec1da",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run136-rigid-sleeve-chord-mast-spheres-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run136_rigid_sleeve_chord_mast.py",
+            "a2be92526619b248a3a2ad1b5f415ba4bcfdb367"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 14765,
+      "complete_inverse_sha256": "b532ff2e07340290a6fa5311a007fa388898949d31949a8fb94796203325a75c",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ],
+        [
+          "original_budget",
+          "original_budget",
+          "verbatim"
+        ]
+      ],
+      "bytes_saved": 13110
+    },
+    {
+      "run": 145,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json",
+        "name": "run145-r1152-moving-parallel-callback-repair-complete-delivery.json",
+        "bytes": 12902,
+        "git_blob_sha": "36bdbdfd9b8c3c1de8378ee20856e1f5d4cfc143",
+        "sha256": "5cd084117f6b9e98269b1d0898de927c66c944e86115f30d50374a81b02390a2"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json",
+        "name": "run145-r1152-moving-parallel-callback-repair-complete-delivery.json",
+        "bytes": 4376,
+        "sha256": "19c5988a8f6c9a7ff093e2dc862164d921b7542778cc67b29433d2273029de9c",
+        "git_blob_sha": "08d7d1e2f4ba28a73cc037136ee71d00fde32fe0"
+      },
+      "canonical_request": {
+        "role": "complete Run145 repaired R1152 scientific trigger",
+        "path": "topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json",
+        "name": "run145-r1152-moving-parallel-callback-repair-request.json",
+        "bytes": 21123,
+        "sha256": "7ec937e436e4a46bed91f9febee3ee7eefb305e0be65a136096cdcb0a5bfb402",
+        "git_blob_sha": "b6a70a00b2520bacf345bddaa3ffe49f47173cc3"
+      },
+      "official_host": {
+        "run": 46402887409,
+        "attempt": 1,
+        "source": "4a6b902be0435d828ebd3b4034ddeda1a48f6693",
+        "host_status": "completed",
+        "host_conclusion": "success",
+        "jobs": [
+          [
+            141793635164,
+            "completed",
+            "success",
+            "2026-11-30T11:12:18Z"
+          ],
+          [
+            141793635476,
+            "completed",
+            "success",
+            "2026-11-30T11:24:08Z"
+          ],
+          [
+            141793635548,
+            "completed",
+            "success",
+            "2026-11-30T11:20:25Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "035485d4464b01fdd4d3489e1869aa3e0728fcd9",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run145-r1152-moving-parallel-callback-repair-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run145_r1152_moving_parallel.py",
+            "5ea23b95e1c3207f556b41c51195104b8f1eda47"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 12902,
+      "complete_inverse_sha256": "5cd084117f6b9e98269b1d0898de927c66c944e86115f30d50374a81b02390a2",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ]
+      ],
+      "bytes_saved": 8526
+    },
+    {
+      "run": 146,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-complete-delivery.json",
+        "name": "run146-r1155-neutral-rail-complete-delivery.json",
+        "bytes": 14612,
+        "git_blob_sha": "955c12e1cc9ad1e759a6ceafc9dc47ef4353d116",
+        "sha256": "4712b8f0e8e30710b77dc84d6b643f19ea7c24b9064ecc7c57df0aaac0e98f88"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-complete-delivery.json",
+        "name": "run146-r1155-neutral-rail-complete-delivery.json",
+        "bytes": 4881,
+        "sha256": "e2d9f515c35609b091c0ddbf05beb91199106f66ce90eda1d04f333bd26de95d",
+        "git_blob_sha": "af91c68b4dc74b77b3b3aa902f8be5f0d72df787"
+      },
+      "canonical_request": {
+        "role": "request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json",
+        "name": "run146-r1155-neutral-rail-request.json",
+        "bytes": 18298,
+        "sha256": "ae98f63f60f775e1ddec9cd683d3e01e0bcd25ee320e69c7f9436545f5758060",
+        "git_blob_sha": "be6a88fc9e9707a0aa5be804104a1eb06e298969"
+      },
+      "official_host": {
+        "run": 46414563513,
+        "attempt": 1,
+        "source": "10ecbad76a9e29bce0039d08d772eb194cc70ed8",
+        "host_status": "completed",
+        "host_conclusion": "success",
+        "jobs": [
+          [
+            141833825294,
+            "completed",
+            "success",
+            "2026-11-30T13:11:14Z"
+          ],
+          [
+            141833825709,
+            "completed",
+            "success",
+            "2026-11-30T12:58:40Z"
+          ],
+          [
+            141833825975,
+            "completed",
+            "success",
+            "2026-11-30T13:38:10Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "24d6aa48719f8705d0ad4471130d16b04c584756",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run146-r1155-neutral-rail-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run146_r1155_neutral_rail.py",
+            "cba6935dd8ba48dbc483892a187a002df639d5b7"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 14612,
+      "complete_inverse_sha256": "4712b8f0e8e30710b77dc84d6b643f19ea7c24b9064ecc7c57df0aaac0e98f88",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ],
+        [
+          "original_budget",
+          "original_budget",
+          "verbatim"
+        ]
+      ],
+      "bytes_saved": 9731
+    }
+  ],
+  "net_topic_if_all": 49815,
+  "scope": "The 134,135,136,145,146 artifacts are completed administrative publications. Only their request-supplied finite role arrays / duplicated budgets are represented differently. The existing recorded request, every mathematical source, configuration, exact closure value, actual return/child-status and explicit unknown remain as before. Original Run134 and136 host cancellations are not evidence of original scientific exits. Full immutable original input documents and the previous whole administrative tables have been matched separately. There were no whole publication-path entries within the original and still-live 148/150/151 scientific_inputs/control_only. These workers use the frozen request to select their executable and parameter paths. Nothing from 137/139/140/141 or the historical 143 and 147 delivery references is replaced.",
+  "reader_dependency": "Use after three-ended-142-144-149 publication adds this unchanged reader. If submitted independently first, include this 1704-byte reader and subtract its size from this figure."
+}

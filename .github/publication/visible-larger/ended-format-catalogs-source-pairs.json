@@ -1,0 +1,335 @@
+{
+  "schema": "completed-formatting-catalogs-from-independent-source-and-published-JSON-v2",
+  "basis": "1560eff2f9234bc0be825d06e0212d33748bd690",
+  "old_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/restore_ended_format_catalogs.mjs",
+    "name": "restore_ended_format_catalogs.mjs",
+    "bytes": 3324,
+    "sha256": "61922d2016fc876af364b14e381505b4a0e88de286df21e26a54754300a9b575",
+    "git_blob_sha": "b33c20924f24f6930ab233e06a0a489602a8f03f"
+  },
+  "new_reader": {
+    "role": "backwards-compatible complete historical formatting catalog restorer",
+    "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/restore_ended_format_catalogs.mjs",
+    "name": "restore_ended_format_catalogs.mjs",
+    "bytes": 6474,
+    "sha256": "d31a8fd94f286e56ddd74a0dba9861f912f3e1a860576ebb56717cebdaf4d4da",
+    "git_blob_sha": "810bd8f8d90833d35702300823d1d2b8475e20fb"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-archival-metadata-json-lexical-format-delivery.json",
+        "name": "complete-archival-metadata-json-lexical-format-delivery.json",
+        "bytes": 18969,
+        "sha256": "7c1f4da4d844d1e03da44fce1bc9bd4d8b215617716a8422aa6d22fd56dac80d",
+        "git_blob_sha": "bea061a4c894d5315a2f76d63d0f5a527a036563"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-archival-metadata-json-lexical-format-delivery.json",
+        "name": "complete-archival-metadata-json-lexical-format-delivery.json",
+        "bytes": 10820,
+        "sha256": "065a48275c0775f6094f3b5b79945d4ed7da6d41390f78eb0f26db961cb21b0f",
+        "git_blob_sha": "88a8bd35d6662f55fed99351a90092a6cd688519"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 30602,
+        "sha256": "335befc99109fc7e78dada5b0380869fe63f8535537302618ddca0018aa21c55",
+        "git_blob_sha": "46c24962427f690606a49c6a90daaf7b8bc77993"
+      },
+      "verified_tree_pairs": 44,
+      "bytes_saved": 8149
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-delivery-json-lexical-format-delivery.json",
+        "name": "complete-delivery-json-lexical-format-delivery.json",
+        "bytes": 30383,
+        "sha256": "fc187a41b57f58eb87beb765e79407aa7d03b0146dad6784cc32f4ad7b99c71f",
+        "git_blob_sha": "8546c1478d86da362be150e694b472c9ef1a5860"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-delivery-json-lexical-format-delivery.json",
+        "name": "complete-delivery-json-lexical-format-delivery.json",
+        "bytes": 15066,
+        "sha256": "80fb84b84c1d4c88f1ab9853a1f1cdaf14448b1ea995471bad2dea8123af66e1",
+        "git_blob_sha": "d5eb03832cb97a7192f8761da055c95f64baf19b"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 51078,
+        "sha256": "7da26c04b8f36b6d8e8b6898597e94573be86e479c78b307741e0e38b1419bfc",
+        "git_blob_sha": "1ca1a83157314e4019f34ee8e1d220c4520407bc"
+      },
+      "verified_tree_pairs": 81,
+      "bytes_saved": 15317
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-ready-json-lexical-format-delivery.json",
+        "name": "complete-ready-json-lexical-format-delivery.json",
+        "bytes": 49052,
+        "sha256": "afeebdc9c5a8bc6524e2b9cebe0b183fe10efc63bcb964e7d0683a0fb6c800e1",
+        "git_blob_sha": "c0798bf5efc79ced64ffb02d6bf80eb8c98999fa"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-ready-json-lexical-format-delivery.json",
+        "name": "complete-ready-json-lexical-format-delivery.json",
+        "bytes": 28602,
+        "sha256": "fb9ea242a631339e1feb2e2ee0b8524003a647c4fda9e6a188cfa90c8db6273d",
+        "git_blob_sha": "26e1c332f22eba32de4b63440250cbdb83dfb494"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 75232,
+        "sha256": "7c0dfefc94eb0e37be3dff121c9050138c162da2e0adacc2938f588757792a6c",
+        "git_blob_sha": "c6d502d93a203dbab8181aeeac6c7b92d673188c"
+      },
+      "verified_tree_pairs": 104,
+      "bytes_saved": 20450
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-retention-json-lexical-format-delivery.json",
+        "name": "complete-retention-json-lexical-format-delivery.json",
+        "bytes": 19860,
+        "sha256": "38d065e7dce4fa6e69920a36f4ae22051cc5a66e8ad6f4d69084a7e0e1ff30c3",
+        "git_blob_sha": "f71f23fce29db7ee8877e84fe6b11acf83d18dfb"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-retention-json-lexical-format-delivery.json",
+        "name": "complete-retention-json-lexical-format-delivery.json",
+        "bytes": 3410,
+        "sha256": "b605a4edda4249f3d64e90146a33620899151236adc2321d303c43b9e538cb32",
+        "git_blob_sha": "e80f83aa882e2d37eda263dbb402f3163648f1ea"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 41637,
+        "sha256": "bf5c3284f3792651fd3366daafa14b97e3c8eb53b25ebf13e116569e945d5a4e",
+        "git_blob_sha": "bd90edae0a1e7c1878fafeee7cf98f749e58e057"
+      },
+      "verified_tree_pairs": 87,
+      "bytes_saved": 16450
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-notes-complete-json-lexical-format-delivery.json",
+        "name": "historical-notes-complete-json-lexical-format-delivery.json",
+        "bytes": 23469,
+        "sha256": "6e89145cc894d65e93c68c59008a8d8ae2a276be79ed2ad4b9ba1da233f29190",
+        "git_blob_sha": "dbda8b4c629a91bce3962c2b3a86c41ffe39ba5b"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-notes-complete-json-lexical-format-delivery.json",
+        "name": "historical-notes-complete-json-lexical-format-delivery.json",
+        "bytes": 5568,
+        "sha256": "afaf4a280bea1223958e092a758df13eb00854291a595eb255aadfb833abc8a2",
+        "git_blob_sha": "60f587c632f5762d665b4848401cea88f031a3da"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 46910,
+        "sha256": "c5d84c3a7cb87958f577c4565578f94f65ea8999af64b2ce88cc632661ec247b",
+        "git_blob_sha": "ef7ab826dad7d588a876d78e7fc3f10ffe407e2a"
+      },
+      "verified_tree_pairs": 96,
+      "bytes_saved": 17901
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-numerical-results-json-lexical-format-delivery.json",
+        "name": "historical-numerical-results-json-lexical-format-delivery.json",
+        "bytes": 46123,
+        "sha256": "1860755bf7cd47c5309c506c3f0b7718fa1a508d5b6f19ba6d73cd259f2caf6e",
+        "git_blob_sha": "a5ac0a471ca1f5ff4a278efdece8a1583dd33bf1"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-numerical-results-json-lexical-format-delivery.json",
+        "name": "historical-numerical-results-json-lexical-format-delivery.json",
+        "bytes": 15989,
+        "sha256": "a7046dbee08f1f1c065ca48af71950beb0964444782e186085c6e5f08ca7c5d0",
+        "git_blob_sha": "9d44c5968ac22b4e80a7fa2a962d73afacac995d"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 87772,
+        "sha256": "27e9d384f9cdc7baec2cd6bcb06a1d5c6c9ea6f03c75ef59b163f4fb95fe0438",
+        "git_blob_sha": "8a4ca86fffe0caea74f203ff931ea8f9cfb18f93"
+      },
+      "verified_tree_pairs": 165,
+      "bytes_saved": 30134
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-reader-receipts-json-lexical-format-delivery.json",
+        "name": "historical-reader-receipts-json-lexical-format-delivery.json",
+        "bytes": 10620,
+        "sha256": "8d7e0fde63eb47b2c3a0256b3194a4d9a5f47fefaf9ce97b58f5dd2e88d9fcc9",
+        "git_blob_sha": "d000ef006d66d12772bc0d406f71d72e3f5ad44d"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-reader-receipts-json-lexical-format-delivery.json",
+        "name": "historical-reader-receipts-json-lexical-format-delivery.json",
+        "bytes": 5008,
+        "sha256": "3b5e338f2e69723a39c9bc37e1fde0ef10a3f34220eb685a7c6fb4ce85cb62e5",
+        "git_blob_sha": "96a81531c6b9e1d418e18460c5542d15f65cf953"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 18805,
+        "sha256": "10dab8fbd40498e6aef9a6df753d6a504f382dc3c0bf682c5f2622a93c11fc3a",
+        "git_blob_sha": "e6e9a0a07a9f69c6622ab290e87952f902ae4356"
+      },
+      "verified_tree_pairs": 32,
+      "bytes_saved": 5612
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-report-readback-json-lexical-format-delivery.json",
+        "name": "historical-report-readback-json-lexical-format-delivery.json",
+        "bytes": 44623,
+        "sha256": "17413ca5c891849deec58afa747a91b7ba6f5e857d5c7ae30fb2137bd27373fc",
+        "git_blob_sha": "bdcb765934850769ef0e51cdd57ad11fed71637d"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-report-readback-json-lexical-format-delivery.json",
+        "name": "historical-report-readback-json-lexical-format-delivery.json",
+        "bytes": 19811,
+        "sha256": "55c0d2de9f9b6680a3b1a73c40ebcaa4877630a6d72eb8da69dc69fc0120a7a0",
+        "git_blob_sha": "78e83f1669034e9a4c6c931a10b85f9accd63232"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 82563,
+        "sha256": "e77af5874cffbb9d7cbcc2463405eb041b7607b7d001b83d3bb0700c54c3cb9c",
+        "git_blob_sha": "db39b9056fa55821fa46fcee00565914415c1f07"
+      },
+      "verified_tree_pairs": 140,
+      "bytes_saved": 24812
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-returned-source-metadata-json-lexical-format-map.json",
+        "name": "historical-returned-source-metadata-json-lexical-format-map.json",
+        "bytes": 5651,
+        "sha256": "4598f0405363cd3cf6a8642eedcf28abdc41dc383e414aa4a68ba2028b2966ae",
+        "git_blob_sha": "7aea190c39cac8bd75adf6cfbeac826ead54eb1d"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-returned-source-metadata-json-lexical-format-map.json",
+        "name": "historical-returned-source-metadata-json-lexical-format-map.json",
+        "bytes": 3529,
+        "sha256": "df62aa7a50e62ef43423cff0a556f912fcd4b45aab8f08b251e42d7a3e39b920",
+        "git_blob_sha": "d861685ac0d1383b21428a3eea95c8ab1d4fc2ac"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 8662,
+        "sha256": "f72c6fe8898e9310ddeea9c841e76a45e978c5ad5b63d3955e07d9c626230066",
+        "git_blob_sha": "9f0618e799031b45bad93effd057fab6e1d3b038"
+      },
+      "verified_tree_pairs": 13,
+      "bytes_saved": 2122
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-source-plans-json-lexical-format-delivery.json",
+        "name": "historical-source-plans-json-lexical-format-delivery.json",
+        "bytes": 17002,
+        "sha256": "820a485fa3ac2633013f6a83ed1396aa16baed9b3627b990878d92af8e6df0e5",
+        "git_blob_sha": "06ce6902da2010e848c5562be5e5eb2fecc5ee18"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-source-plans-json-lexical-format-delivery.json",
+        "name": "historical-source-plans-json-lexical-format-delivery.json",
+        "bytes": 7843,
+        "sha256": "4b4097153b5a9c816edbde62d02059a6d002c6e61b66b039802095d456cee9d7",
+        "git_blob_sha": "25185a6488ad9193e788ad7b2ef389119fedc043"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 30610,
+        "sha256": "c8870a0cd68852d91078005b128893310fc7eb190e5ed0a62d6d5bcbf3562b0c",
+        "git_blob_sha": "d96dc44ecf1b3619f96e5368c08ddc20a49ca97b"
+      },
+      "verified_tree_pairs": 50,
+      "bytes_saved": 9159
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-source-receipts-json-lexical-format-map.json",
+        "name": "historical-source-receipts-json-lexical-format-map.json",
+        "bytes": 7326,
+        "sha256": "1f45c226a8dc542b0cc3a8afeee9b227baa77b13d6316e80389d1676a71988f4",
+        "git_blob_sha": "cf27661ceea0a54a88da1e528914952131975b76"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-source-receipts-json-lexical-format-map.json",
+        "name": "historical-source-receipts-json-lexical-format-map.json",
+        "bytes": 3420,
+        "sha256": "43d0345862d720f4b61e72519f987f11ab1645c34378d79887b4dc6b7bd80717",
+        "git_blob_sha": "3ecfdd8a14fe356eed81012b49b5eb46354bae76"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 12721,
+        "sha256": "ae0c68059975fe533987a761c295661a3573ec27ad78618d28a443b30d66db45",
+        "git_blob_sha": "67488187b09e47fd605352ba788bddced8e09fcf"
+      },
+      "verified_tree_pairs": 22,
+      "bytes_saved": 3906
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 15713,
+        "sha256": "3c27f219cdb9b15c27c6f34eb5c616775703e5cea8cced9af66b3fe15ff3e274",
+        "git_blob_sha": "a65640a372d6bb02d972dacc157d86faf3282c65"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 14935,
+        "sha256": "8120e22d8bf57ed5809d62f66b779c286b3a3d330da9306ad9b09b0fb9c701aa",
+        "git_blob_sha": "a954764fb70cf46b6943ed9a40e7e6c1e485efde"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 16634,
+        "sha256": "d278f6802dcf89203c21221f5262d5c05058aa1721a7c56f43db444cad4e513d",
+        "git_blob_sha": "47d0c6bec9719b0adb310904ae9a3ac1f02976bb"
+      },
+      "verified_tree_pairs": 6,
+      "bytes_saved": 778
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 13202,
+        "sha256": "eaaf13890d4c8dcde4420df340c70358d88ffee5b20236802a68e4752bc838d3",
+        "git_blob_sha": "f64eda53abdc8fd4c864251941d3bf5ff56328ec"
+      },
+      "new_note": {
+        "role": "ended administrative catalog backed by the two immutable original JSON source objects",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 12755,
+        "sha256": "f2be35a0d15ccde75bf509c2566496656226b7ff6c4098002bb4c243089fd506",
+        "git_blob_sha": "b6f85840f641891a52d3da7a9f72be604475e5f8"
+      },
+      "original_pre_format_catalog": {
+        "bytes": 13596,
+        "sha256": "9ff9f73a0689fd3cfa0adfdab495b5fa2343caeeca605f678d2b0dda5f716b58",
+        "git_blob_sha": "863ba70bf82a9c1a7a062803e41f76cf58ba0437"
+      },
+      "verified_tree_pairs": 4,
+      "bytes_saved": 447
+    }
+  ],
+  "net_topic_if_all": 152087,
+  "scope": "Thirteen completed November 28 administrative formatting catalogs whose first representation was published in batch 108. All source row order, roles, fields and extra values survive. The independent historical preformat and published JSON objects are named by both immutable trees; neither those objects nor their current paths, scientific inputs, source, parameters, receipts, raw outputs, parent states or pending jobs are changed. All 844 pairs are whole UTF-8 JSON files under 100000 bytes on both sides. The six existing formatters already use historicalFormatBytes. The backwards-compatible reader also accepts all older formats. Default output is the complete first archival manifest, --intermediate returns the exact batch-108 representation, checked by the new reader during its default reconstruction. Thirteen precise administrative output checks covered by the separate read-only original-source receipt."
+}

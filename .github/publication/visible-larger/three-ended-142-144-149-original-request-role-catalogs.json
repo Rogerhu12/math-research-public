@@ -1,0 +1,308 @@
+{
+  "schema": "three-ended-publication-role-catalogs-from-original-request-v1",
+  "basis": "bfb86e96f816f2a885a5365c3ac886edb70f06a8",
+  "reader": {
+    "role": "whole concluded publication recovery from the independently tracked original worker request",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_publication_request_closure.mjs",
+    "name": "restore_closed_publication_request_closure.mjs",
+    "bytes": 1704,
+    "sha256": "9f675f859571462463ffc9690130cdc6b3000d9837c7c5f051941257119f1c79",
+    "git_blob_sha": "392732cb3b9f988ef828f37b37dc324ddb3cea08"
+  },
+  "rows": [
+    {
+      "run": 142,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-delivery.json",
+        "name": "run142-thick-dwell-spatial-spheres-delivery.json",
+        "bytes": 11463,
+        "git_blob_sha": "5416c0f7a866fed41d994b3e5ce2fe7d2455ce11",
+        "sha256": "6e9afcf6ed974b0aed37126cb35f981a43ea09f9dd1db9521250e50c33ac3f13"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-delivery.json",
+        "name": "run142-thick-dwell-spatial-spheres-delivery.json",
+        "bytes": 5151,
+        "sha256": "f4c202b9d5fc65e7800576714663d0ba2f1cdeb38aa9046a9097b68c59d78d7b",
+        "git_blob_sha": "8f7ee9e4a61722d9c56ddeb21a51a8d99910a2ba"
+      },
+      "canonical_request": {
+        "role": "original full Run142 physical request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+        "name": "run142-thick-dwell-spatial-spheres-request.json",
+        "bytes": 11886,
+        "sha256": "559942e1f900ebdd9a14aa7901bbd3e07ef0fd6ed54601c6421f152b73cc5505",
+        "git_blob_sha": "d630d602185e0f282f0d9a6cb2667e6139dd0050"
+      },
+      "official_host": {
+        "run": 46397415599,
+        "attempt": 1,
+        "source": "735be5e0f282b9c422b814938237eea3eeeccd75",
+        "host_status": "completed",
+        "host_conclusion": "success",
+        "jobs": [
+          [
+            141774855394,
+            "completed",
+            "success",
+            "2026-11-30T10:21:02Z"
+          ],
+          [
+            141774855713,
+            "completed",
+            "success",
+            "2026-11-30T10:24:08Z"
+          ],
+          [
+            141774855730,
+            "completed",
+            "success",
+            "2026-11-30T10:21:28Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "2a61ced3fc7a5824ded1242794153d5c6b3c9b87",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run142-thick-dwell-spatial-spheres-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+            "fa76af9f66dd1db800ee3f86f34165adb23a0c66"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 11463,
+      "complete_inverse_sha256": "6e9afcf6ed974b0aed37126cb35f981a43ea09f9dd1db9521250e50c33ac3f13",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ]
+      ],
+      "bytes_saved": 6312
+    },
+    {
+      "run": 144,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-delivery.json",
+        "name": "run144-thick-dwell-spatial-spheres-delivery.json",
+        "bytes": 12865,
+        "git_blob_sha": "693ee7051bb38ae0a6b82776fddd4d0aa46972cd",
+        "sha256": "73e8d0b0109f679fb65d93a17b7110d9fc2e6c16ef6feb45317fbcc0cc857250"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-delivery.json",
+        "name": "run144-thick-dwell-spatial-spheres-delivery.json",
+        "bytes": 6553,
+        "sha256": "1cb516badcd7eec48b9d33bda9754128abf4173bdf9b799d0c506d5060be6bc6",
+        "git_blob_sha": "d3610af4b6b42b7c32f9033caaee015e90c47258"
+      },
+      "canonical_request": {
+        "role": "full public Run144 request repairing the Run142 scan return contract",
+        "path": "topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json",
+        "name": "run144-thick-dwell-spatial-spheres-request.json",
+        "bytes": 12874,
+        "sha256": "03561bbac48c5c91470e26d85bfa08a05a00e0109eb55822debb0458ad9f5d03",
+        "git_blob_sha": "5171acbb3c2504fcff0098bcd452715501ca7f69"
+      },
+      "official_host": {
+        "run": 46402860968,
+        "attempt": 1,
+        "source": "d548bc172f0c322adc9f49edb280539dcb1ad66c",
+        "host_status": "completed",
+        "host_conclusion": "success",
+        "jobs": [
+          [
+            141793545107,
+            "completed",
+            "success",
+            "2026-11-30T11:11:54Z"
+          ],
+          [
+            141793545630,
+            "completed",
+            "success",
+            "2026-11-30T11:15:07Z"
+          ],
+          [
+            141793545683,
+            "completed",
+            "success",
+            "2026-11-30T11:11:50Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "c0ed50b1a24336a907cb97201223972f17d7c0eb",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py",
+            "4f518a9165e6252353b6f53b131b8f790c12fec2"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 12865,
+      "complete_inverse_sha256": "73e8d0b0109f679fb65d93a17b7110d9fc2e6c16ef6feb45317fbcc0cc857250",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ]
+      ],
+      "bytes_saved": 6312
+    },
+    {
+      "run": 149,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-complete-delivery.json",
+        "name": "run149-r1180-full-signed-tube-interval-complete-delivery.json",
+        "bytes": 10395,
+        "git_blob_sha": "7c7da070bb899106993754f6b768fd39b4a4433e",
+        "sha256": "3495bb08d53e8face287c299f4ee8d7835611bffc8b734ba58981ee34406e4c2"
+      },
+      "new_note": {
+        "role": "concluded publication inventory from its actual independent triggering request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-complete-delivery.json",
+        "name": "run149-r1180-full-signed-tube-interval-complete-delivery.json",
+        "bytes": 3444,
+        "sha256": "40966e8286038070978364d3cd20160b0135d99e047822ee06bd5ee72197b188",
+        "git_blob_sha": "399621c336361342f5d3683947efc39fa92d4701"
+      },
+      "canonical_request": {
+        "role": "request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json",
+        "name": "run149-r1180-full-signed-tube-interval-request.json",
+        "bytes": 12344,
+        "sha256": "e100ee9681c8eb805cca08c7134070fd1325154d9f4917bd757d0defedb30347",
+        "git_blob_sha": "15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e"
+      },
+      "official_host": {
+        "run": 46433859874,
+        "attempt": 1,
+        "source": "b80e2c29443822473e94215554e77ec3b0b3c6b2",
+        "host_status": "completed",
+        "host_conclusion": "success",
+        "jobs": [
+          [
+            141900473622,
+            "completed",
+            "success",
+            "2026-11-30T14:01:10Z"
+          ]
+        ]
+      },
+      "scientific_exit_scope": "No new exit inference from host. The original scientific notes, rows and actual/unknown fields remain whole and independent.",
+      "ordinary_worker_entry": {
+        "actual_workflow": "151a52bf320340340c4521698deaf8d63c762a61",
+        "workflow_request_lines": [
+          "- 'topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json'",
+          "/topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json",
+          "--request topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json"
+        ],
+        "frozen_source_consumers": [
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+            "67d3e096ab4a6417860d8aa1a413984002bc4523"
+          ]
+        ]
+      },
+      "current_run_inputs_and_controls": [
+        {
+          "request": "run148-r1165-full-cartesian-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run150-r1165-temporal-block-request.json",
+          "listed_actual_source_or_control": false
+        },
+        {
+          "request": "run151-r1165-geometry-bundle-request.json",
+          "listed_actual_source_or_control": false
+        }
+      ],
+      "complete_inverse_bytes": 10395,
+      "complete_inverse_sha256": "3495bb08d53e8face287c299f4ee8d7835611bffc8b734ba58981ee34406e4c2",
+      "members": [
+        [
+          "exact_executable_scientific_closure",
+          "scientific_inputs",
+          "ordered roles"
+        ],
+        [
+          "exact_common_controls",
+          "control_only",
+          "ordered roles"
+        ],
+        [
+          "original_budget",
+          "original_budget",
+          "verbatim"
+        ]
+      ],
+      "bytes_saved": 6951
+    }
+  ],
+  "net_topic_if_all": 17871,
+  "scope": "Only the three completed dispatch catalogs, never their requests, parameters, scripts, actual worker/host reports, failed stages, complete arrays or preparation histories. Entry controls select executable roles, numerical parameters and CLI arguments from the independently tracked original request. Run142/144/149 original trigger, all source identities and each previous administrative document recover in full. 142/144 differing original_budget wording remains literal. 149 original_budget was byte-for-byte identical to its own request. The separate Run149 scientific interval return, including every scope/unknown, is untouched. No other current administrative conversion is a canonical source."
+}
