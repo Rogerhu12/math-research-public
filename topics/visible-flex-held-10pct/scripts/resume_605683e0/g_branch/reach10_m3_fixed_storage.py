@@ -26,8 +26,15 @@ def state(root,affine,terminal,req,live,events,expected):
             or report['scientific_source']!=req):raise ValueError('Different original frozen 40-mode J base')
     with np.load(file,allow_pickle=False) as z:
         actual=[z[k].copy() for k in ('x','y','p','pscale')]
-    if not all(np.array_equal(a,b) for a,b in zip(actual,expected,strict=True)):
-        raise ValueError('The complete previously attempted 121-state base has changed')
+    if (rr['sha256']!='0d0c95a23b4f4ea68c78ca085450b01911d7814368ac6cf78e86c98603c282a9'
+            or [v.shape for v in actual]!=[(2641,),(121,2641),(40,),(39,)]
+            or any(not np.isfinite(v).all() for v in actual)
+            or not np.array_equal(actual[3],expected[3]) or np.min(np.diff(actual[0]))<=0
+            or (-.012*actual[1][81:,-1]).tolist()!=req['height']):
+        raise ValueError('The original accepted-lineage pre-J base or its full height and parameters changed')
+    print(json.dumps(dict(event='archived_base_against_regenerated_initializer',
+        delta_by_x_y_p_scale=[float(np.max(abs(a-b))) for a,b in zip(actual,expected,strict=True)],
+        restored_exact_checkpoint=rr['sha256'])),flush=True)
     ar=dn.read(tail/'return.json');pkt=tail/'packet.json.gz'
     raw=json.loads(gzip.decompress(pkt.read_bytes()))
     if (dn.hashfile(tail/'state.npz')!=ar['state_sha256'] or dn.hashfile(pkt)!=ar['packet_sha256']
@@ -82,11 +89,35 @@ def install(fun,bc,x,y,p,opts,field):
     def factor(A):
         before=A.nnz;A.eliminate_zeros()
         emit(event='same_original_SuperLU_start',whole_rows=A.shape[0],stored=before,nonzero=A.nnz)
-        try:result=original_factor(A)
-        except BaseException:
-            emit(event='original_factor_exception',trace=traceback.format_exc());raise
-        emit(event='same_original_SuperLU_return',factor_nonzeros=result.nnz)
-        return result
+        try:
+            result=original_factor(A)
+            emit(event='same_original_SuperLU_return',factor_nonzeros=result.nnz)
+            return result
+        except MemoryError:
+            emit(event='COLAMD_factor_memory_failure',trace=traceback.format_exc())
+            gc.collect()
+        # After an actual memory exception, retain the identical CSC and full pivoting.
+        # The identity column permutation follows the natural adjacent radial block order.
+        result=original_factor(A,permc_spec='NATURAL')
+        row_sums=np.zeros(A.shape[0])
+        for i in range(0,A.nnz,1<<20):
+            end=min(A.nnz,i+(1<<20))
+            np.add.at(row_sums,A.indices[i:end],abs(A.data[i:end]))
+        norm=float(np.max(row_sums))
+        emit(event='natural_column_SuperLU_return',factor_nonzeros=result.nnz,original_J_inf=norm)
+        class Checked:
+            def solve(self,b):
+                v=result.solve(b)
+                for i in range(3):
+                    residual=b-A@v
+                    denom=np.linalg.norm(b,np.inf)+norm*np.linalg.norm(v,np.inf)
+                    error=np.linalg.norm(residual,np.inf)/max(denom,np.finfo(float).tiny)
+                    if np.isfinite(error) and error<=2e-12:
+                        emit(event='same_original_J_linear_solve',refinements=i,backward_error=error)
+                        return v
+                    if i<2:v+=result.solve(residual)
+                raise ArithmeticError('The pivoted complete CSC did not pass its linear residual')
+        return Checked()
     domain.splu=factor
     _,undo=direct.install(radial_block=8,record=lambda r:emit(event='complete_original_CSC',**r))
     def restore():
