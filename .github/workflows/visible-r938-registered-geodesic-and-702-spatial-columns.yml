@@ -1,0 +1,75 @@
+name: R938 geodesic acceleration and 702 physical shell columns
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-registered-geodesic-moments-and-702-real-shell-columns-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole-physical-spline-steps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-registered-geodesic-moments-and-702-real-shell-columns-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py
+            /topics/visible-flex-new-mechanism/scripts/r938_marked_half_disk_mesh_and_the_interior_ball_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_mesh_spatial_steps_with_interior_and_exterior_ball_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r938_embedded_half_disk_overhang_and_51_physical_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resume_the_half_disk_with_actual_hull_faces_and_local_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_unit_tangent_bridges_through_a_middle_angular_lobe.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_both_middle_lobe_endpoint_moments_on_the_whole_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_normalized_middle_curve_and_two_independent_meridian_bending_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_macro_ball_and_registered_middle_curve_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_geodesic_acceleration_and_sparse_physical_meridian_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r938_step_all_local_cartesian_two_jets_and_ordered_shell_moments.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the completed 69-coordinate source and the new spatial basis
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/runs/46413756297 > "$RUNNER_TEMP/r938-real-middle-parent.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15374773937 > "$RUNNER_TEMP/r938-real-middle-artifact.json"
+          python - <<'PY'
+          from pathlib import Path
+          import os,hashlib,json
+          f=Path('topics/visible-flex-new-mechanism/computations/request-r938-registered-geodesic-moments-and-702-real-shell-columns-20261130.json');s=json.loads(f.read_bytes())
+          assert hashlib.sha256(f.read_bytes()).hexdigest()=='0f340622fa5b2ec67fa54d5208d885c9458e890625d685aa68325220138fe204'
+          for k,v in s['source_sha256'].items():assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+          root=Path(os.environ['RUNNER_TEMP'])
+          r=json.loads((root/'r938-real-middle-parent.json').read_bytes());a=json.loads((root/'r938-real-middle-artifact.json').read_bytes())
+          assert r['id']==s['parent_run']==a['workflow_run']['id'] and r['head_sha']==s['parent_head'] and r['conclusion']=='success'
+          assert a['id']==s['parent_artifact'] and a['size_in_bytes']==23057 and a['digest']==s['parent_artifact_digest']
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46413756297
+          name: r938-registered-middle-and-two-whole-witness-orders-46413756297
+          path: actual-parent
+      - name: Assemble the physical two-jet Jacobian and evaluate three complete meshes
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_step_all_local_cartesian_two_jets_and_ordered_shell_moments.py' 'topics/visible-flex-new-mechanism/computations/request-r938-registered-geodesic-moments-and-702-real-shell-columns-20261130.json' actual-parent/state.json registered-body
+      - name: Keep attained shapes, geodesic observations and whole-shell outcomes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-geodesic-and-702-spatial-columns-${{ github.run_id }}
+          path: registered-body/
+          if-no-files-found: warn

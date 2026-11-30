@@ -470,3 +470,9 @@ R940B真42维末态run46412880647为4空间+3图、42464247349ns，四η .353271
 ## 2026-11-30 12:13:35 UTC｜R940B同场曲率坏点、方法名冲突与真实部分续收
 
 [实际记录](notes/2026-11-30-r940b-canonical-curvature-and-resumed-spine-reversal.md)：run46415845875/job141838207909真实花费22011298795ns，完整位置导确认κτ2.234912/球违6.32690e−5/103角η.358975；0最终接受。Broad.angle被父类self.angle角网数组遮蔽，新宽度首调用TypeError。mapae7d7879ad51cd2eea6e36e8604ab4a9e31c2545将方法改spine_angle，入口恢复官方15376054961的已付基形和完成窄宽partition，未完者才补；旧费用独立保留。无需额外重跑旧已付数据；新未算宽度将实际自动计算。
+
+## 2026-11-30 12:16:59 UTC｜R938真实69四步与全径702空间方向
+
+[实际69返回](notes/2026-11-30-r938-four-registered-middle-steps-and-the-actual-target-ball-allowance.md)：run46413756297/job141831074183自然4工作/0全门，17候选/404扰动/2域失败，53628796043ns；所选切向retained，原g不变。新的[完整测地/六向端矩条件](results/R938-geodesic-acceleration-and-six-signed-end-moments-on-the-closed-shell.md)只以C²真两jet推导，固定法向的L∞球像可由全支持方向精确表征，但不自动实现周期曲面。
+
+源码mapff0d1b3f4b8cc943a6652d707030bc8376320611仅实际note数学排版更正；702真位置列(18径×13角×3XYZ)保两硬端两迹，原两网既有母态结果直接恢复，新增实际两jet/球/宏观/六矩对偶以及第三23×40完整观测。每次新Jacobian、LP、试步、失败均公共任务实计费；8次拟议步不预报接受，有限梯形支撑只属离散模型。

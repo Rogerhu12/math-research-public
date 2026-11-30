@@ -267,3 +267,7 @@
 ### R940B：七速度的真实三Gram锥与无除法Gauss加速度
 
 [完整公式](results/R940B-seven-rigid-ring-velocities-and-the-Gaussian-acceleration-system.md)把非平整圈的三Gram表示为3平移/3旋转/1扭钟速度，并用共同位置场的SE3指数积分给C²整姿态。完整Gauss方程对六加速度线性且不除角第二基本形式；有限可行不授全壳。[此前四步](notes/2026-11-30-r940b-four-hoop-updates-and-the-missed-curvature-peak.md)的漏峰据实保留。
+
+### R938：全径的测地加速度与同一法向的六个有号端点矩
+
+[完整论证](results/R938-geodesic-acceleration-and-six-signed-end-moments-on-the-closed-shell.md)给两切向加速度、三Gram径漂移及两三维积分矩；固定连续法向的全部支持不等式精确描述可达矩域，不能代替周期曲面存在。702个同g真空间列接[69真实四步](notes/2026-11-30-r938-four-registered-middle-steps-and-the-actual-target-ball-allowance.md)继续完整壳求解。
