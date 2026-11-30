@@ -339,6 +339,7 @@ def go(o):
     print(json.dumps(dict(stage="ascending_parent_directed_lower",witness=witness,working_goal=effective)),flush=True)
     cv=exact_radial_tables(raw);sv,additive=complete_spline_tables(o.field,x,shape,getattr(o,"additive_base_field",None))
     prior=None
+    comparisons=[]
     if o.parent_field:
         parent_x,p_shape,pc,_,_=field_data(o.parent_field)
         parent_sha=F.sha(o.parent_field)
@@ -362,6 +363,24 @@ def go(o):
             value=relative(pt,target,lower=True)
             measured.append(dict(t_hex=float(q).hex(),lower=value))
             lower=max(lower,value)
+        for q in dict.fromkeys(getattr(o,"compare_latitude",None) or []):
+            if not 0<=q<=1:raise ValueError("A marked outer latitude is outside the material annulus")
+            t=Q(q)
+            field=evaluate_control(cv,t)
+            pi=min(int(t*p_shape[0]),p_shape[0]-1);ci=min(int(t*shape[0]),shape[0]-1)
+            parent_slice=evaluate_control(pp[pi],t*p_shape[0]-pi)
+            child_slice=evaluate_control(sv[ci],t*shape[0]-ci)
+            target=base.metric_boxes(base.physical(ref,right,t,Q(0)),refs,t,Q(0))
+            pp0=physical(field,parent_slice,right,cg,df,phase,nu,t,Q(0),True)
+            cp0=physical(field,child_slice,right,cg,df,phase,nu,t,Q(0),True)
+            difference=[F.sub(c,p) for c,p in zip(cp0[0,0],pp0[0,0],strict=True)]
+            moved=float(np.max(I.iroot(I.normsq(difference))[0]))
+            pa=physical(field,parent_slice,right,gamma,df,phase,nu,t,Q(0))
+            ca=physical(field,child_slice,right,gamma,df,phase,nu,t,Q(0))
+            comparisons.append(dict(t_hex=float(q).hex(),same_angle_position_displacement_lower=moved,
+                                    parent_lower=relative(pp0,target,True),child_lower=relative(cp0,target,True),
+                                    whole_parent_circle_upper=relative(pa,target),whole_child_circle_upper=relative(ca,target)))
+        if comparisons:print(json.dumps(dict(stage="directed_same_material_latitudes",parent=parent_sha,child=F.sha(o.field),circles=comparisons)),flush=True)
         prior=dict(field=parent_sha,coefficient=pc,space=p_shape,witness=lower,
                    directed_point_witnesses=measured)
         if o.require_parent_decrease:effective=min(effective,math.nextafter(lower,-math.inf))
@@ -412,7 +431,7 @@ def go(o):
         print(json.dumps(dict(stage="directed_crown_child_segment",segment=t,leaves=totals["leaves"],failures=totals["failed"],peak=totals["gram"])),flush=True)
     out=dict(source=F.sha(Path(__file__)),kernel=F.sha(Path(base.__file__)),historical_numerical_parent=PARENT,observer_target=observer,historical_coefficients_and_target=historical,coefficient=coeff,field=F.sha(o.field),
              numerical_archive_equal=F.sha(o.field)==ARCHIVE,halfsector_angular=nu,source_span=idx,frame=F.sha(o.frame),
-             parent_lower=bare_witness,actual_space=shape,additive_position=additive,nested_parent=prior,reference_frame=F.sha(o.reference_frame) if o.reference_frame else None,
+             parent_lower=bare_witness,actual_space=shape,additive_position=additive,nested_parent=prior,marked_latitudes=comparisons,reference_frame=F.sha(o.reference_frame) if o.reference_frame else None,
              correlated_source=F.sha(Path(correlated.__file__)) if correlated else None,correlated_usage=usage,goal=effective,failed_examples=first,summary=totals,
              strict_against_actual_nested_parent=(not totals["failed"] and totals["gram"]<prior["witness"]) if prior is not None else None,
              strict_same_target_decrease=(not totals["failed"] and totals["gram"]<witness))
@@ -431,12 +450,13 @@ if __name__=="__main__":
     p.add_argument("--parent-field",type=Path)
     p.add_argument("--expected-parent-field");p.add_argument("--expected-parent-coefficient")
     p.add_argument("--parent-probe-t",type=float,action="append",help="Add a true physical radial point for the independently directed parent lower bound")
+    p.add_argument("--compare-latitude",type=float,action="append",help="Enclose both complete circles and a same-material displacement at a prescribed radial coordinate")
     p.add_argument("--expected-field");p.add_argument("--expected-coefficient")
     p.add_argument("--require-parent-decrease",action="store_true")
     opts=p.parse_args()
     if opts.require_parent_decrease and not opts.parent_field:p.error("A real parent archive is required")
     if bool(opts.expected_parent_field)!=bool(opts.expected_parent_coefficient):
         p.error("Specify both parent archive and coefficient SHA values")
-    if (opts.expected_parent_field or opts.parent_probe_t) and not opts.parent_field:
+    if (opts.expected_parent_field or opts.parent_probe_t or opts.compare_latitude) and not opts.parent_field:
         p.error("Parent checks and point witnesses require the physical archive")
     go(opts)
