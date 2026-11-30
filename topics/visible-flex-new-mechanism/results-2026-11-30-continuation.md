@@ -541,3 +541,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R938完整初相共同球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已补实际624严格正控制run46483520697及精确gap：finite初D0<2.682正式证成，目标.2682。
 
 [R940C：两材料速度与真实空间步](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)：Lie_h、原物理双曲率、完整有限应力和全盘正图；仍须新实体全门。
+
+[R938：全角全时原径速度](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)：原F0、真两硬圈与C²二jet，精确g_ss；横Gram/秩/曲率/嵌入仍开。
