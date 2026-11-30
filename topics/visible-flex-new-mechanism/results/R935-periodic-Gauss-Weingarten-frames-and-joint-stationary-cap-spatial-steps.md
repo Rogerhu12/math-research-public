@@ -1,0 +1,29 @@
+# Periodic physical frames, common three-dimensional displacements and movable stationary grips
+
+The reference is the 800ba02b retimed metric $g=m^2dy^2+D^2dp^2$. The measured starting surface is the 45-change Cartesian branch. The independent 47-change cap branch supplies one actual twelve-parameter pose proposal on this starting surface. Its three changes are not added to the 45. Both cap poses are constant for the full physical phase of each candidate. Between candidates their common yaw and opposite axial lifts can vary. The broader test interval for the axial lift is $[-0.62,0.85]$, and the original six smooth cap motion profiles remain available for the joint optimization. This is a finite search interval, not an upper bound on the placements permitted by the problem.
+
+## Common definite sheets and periodic transport
+
+Use the oriented orthonormal frame $e_1=X_y/m$, $e_2=X_p/D$, $n=e_1\times e_2$ of an exact immersion. Write $Q$ with those three vectors as rows. If $S$ is the second fundamental form in this frame and $[v]_\times$ takes cross product with $v$, the two Gauss–Weingarten equations have the form $Q_y=[v]_\times Q$ and $Q_p=[w]_\times Q$, where
+$$v=(-mS_{12},mS_{11},0),\qquad w=(-DS_{22},DS_{12},-D_y/m).$$
+For instance their first rows give $\partial_y e_1=mS_{11}n$ and $\partial_p e_1=(D_y/m)e_2+DS_{12}n$. Both angular and radial edges therefore transport the same normal as the two tangent vectors. Along a connected region with $K_g>0$, the two eigenvalues of $S$ have the same sign and continuity fixes that sign throughout the region. The code retains both assignments in the quartic eigenvalue fit and compares the two common definite signs by their component costs. Measured semidefinite hard end data select a sign when they distinguish one. Finite sign groups remain observations on the mesh.
+
+The periodic rectangular graph uses proper rotations $R_e$ obtained by exponentiating the midpoint connection on each edge. Positive edge weights $w_e$ define $\sum_e w_e\|Q_j-R_eQ_i\|_F^2$. Prescribe both rim frames and add positive vertex penalties for movement from the measured tangent polar frames. Updating independent colors by the nearest proper rotation minimizes each selected block exactly. The midpoint rule, the chosen curvatures, and the edge transports themselves are finite models.
+
+For an oriented edge path with product $P$, orthogonal invariance and weighted Cauchy–Schwarz give
+$$\|Q_{\rm end}-P Q_{\rm begin}\|_F^2
+\le \left(\sum_{e\in\mathrm{path}}1/w_e\right)
+    \left(\sum_{e\in\mathrm{path}}w_e\|Q_j-R_eQ_i\|_F^2\right).$$
+Apply this separately to every periodic angular ring and to every path at fixed angular label between the two rims. Rings use angular edges and radial paths use radial edges, so those lower bounds add. The four edges around each cell give a further bound on their total error; half the sum over all cells is a bound on the same entire graph. Take the larger of this bound and the combined ring/radial bound. This avoids counting any edge twice within a bound. A large measured lower bound diagnoses the actual selected connection. It is not a continuous obstruction to other choices of curvature field.
+
+## Common spatial field and complete moving–stationary pairs
+
+The synchronized frames furnish two tangent and three covariant Hessian targets for an actual periodic cubic spline with three independent Cartesian components. A second proposal fits the same targets together with all six polarizations of the scalar Darboux equation. In the original $g$-orthonormal basis, $T$ is the normalized first derivative and $H$ the covariant second derivative. The residual is
+$$C=K_g(T^T T-I_3)+\operatorname{sym}(H_{11}H_{22}^T)-H_{12}H_{12}^T.$$
+Its Fréchet derivative uses the actual two derivatives of the same spatial spline. A signed comparison precedes use of this extra direction. Nonzero $C$ is a diagnostic for a finite candidate; an approximately isometric candidate need not satisfy a bound on $C$ depending on Gram error alone. A finite sufficient signed mixture excluding a fixed displacement plane would require directed enclosures of the actual matrices. The solver tries full three-dimensional fields regardless of these finite diagnostics.
+
+The finite update can combine both independent fields and the cap rates in one step. Let $R_a(y)$ be the current rotation of the cap-pose profile, $t_a(y)$ its axial translation, and $Z$ the Cartesian proposal in the observed phase-zero frame. Adding $R_a^{-1} Z$ to the underlying shell and then applying the new cap pose $b$ gives exactly
+$$X_{\rm new}=R_b X_{\rm inner}+t_b+R_bR_a^{-1}Z.$$
+In particular, at $b=a$ the actual difference is $Z$. Differentiating this expression at $Z=0$ gives the original full cap columns and the observed-frame Cartesian field, including its mixed jet. The complete nonlinear trial includes the finite cross-rotation $R_bR_a^{-1}$. Original material phases and the reflected lower surface follow the same construction. All Cartesian displacement jets through order two vanish at both boundaries of their support. Each cap remains fixed for all times of its individual candidate.
+
+Centered signed spatial and pose variations on the complete physical mesh can test these columns at three phases and at different source points, including both caps. Each full trial recomputes the diameter of its initial shell, the physical reach requirement $0.1D_0$, finite bidirectional image distances, both orders and signs of the rolling-ball constraints, and all registered metrics. The condition for continued optimization is a decrease on two independently placed working grids while preserving the stated mesh registration, topology and grip tests. The third grid is used solely for reporting. It supplies no continuous proof of the six demands and the saved coefficients describe actual physical trial surfaces.

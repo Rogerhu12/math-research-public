@@ -118,8 +118,7 @@ def extend(R,C,F,D,tests,eta,rstar):
 
 
 
-def evaluate(S,g,phases,screen,gradient):
-    mesh_type=Mesh
+def evaluate(S,g,phases,screen,gradient,*,mesh_type=Mesh):
     if phases[0]!=0 or phases[-1]!=np.pi:raise ValueError('both end phases must be measured')
     all_clouds=[mesh_type(S,g,b) for b in phases];c0=all_clouds[0];cp=all_clouds[-1]
     ref=extent(c0,gradient);D,ends,dD=ref
@@ -133,7 +132,7 @@ def evaluate(S,g,phases,screen,gradient):
         if np.min(radii)<=0:raise ArithmeticError('nonpositive whole waist curvature radius')
         values=.1*D/radii-1.
         ids=np.argsort(values)[-max(1,screen['active_per_group']):][::-1]
-        slopes=np.zeros((len(ids),S.basis.count))
+        slopes=np.zeros((len(ids),len(dD)))
         if gradient:
             slopes+=.1*dD[None]/radii[ids,None]
             offset=.1*D/radii[ids,None]**2

@@ -381,3 +381,7 @@
 
 
 独立倾圈首轮run46437880379/job141914650084在首全壳观察即因二进制端点越界返非有限数，0选择/0接受/419527652ns；官档15388086615/1156B/SHAd260a1be…。[实记与同端多项式续算](notes/R940C-independent-tilt-first-endpoint-failure-and-the-same-polynomial-continuation.md)只允许32ulp内原标签上同多项式六迹，不钳位/改g。2f092197修复本次提交；独立从0重启，原8步体不混入。
+
+### R935周期框及三维/静帽共同变化
+
+[完整方程与有限恢复](results/R935-periodic-Gauss-Weingarten-frames-and-joint-stationary-cap-spatial-steps.md)：同正曲率分支符号、两种图能量下界、共同三个Cartesian分量及真帽有限交叉旋转。图量只诊断所选连接。H15本次提交：用真45和独立47帽参数，两个共同全三维场、12真帽列与全周期框/极化Darboux联合，帽升试域[−.62,.85]不作数学限制。旧/新物理峰、53×61新网、全半转双序球/整像同候选再测。
