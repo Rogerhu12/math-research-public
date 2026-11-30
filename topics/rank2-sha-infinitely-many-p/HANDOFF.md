@@ -10,8 +10,8 @@
 [此前9953B完整H逐字归档](HANDOFF-before-original-fixed-k-packet-20261130.md)，含9754/9780B及此前全部逐字链、原输入与旧门。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
 
 最近成功实际pull --rebase：
-- 公开2026-11-30 18:12:40 UTC，main 1ca1e612eee73e21441b9544fbf6eb92c13fd16f。
-- 私库2026-11-30 18:12:47 UTC，main 688080d166dbdceb82787e2874db7e9f76621500。
+- 公开2026-11-30 18:15:49 UTC，main c8ec5290f48687cf20436593aa63375e67b06d94。
+- 私库2026-11-30 18:15:53 UTC，main de90d1d0294d5bd2216545085e213e1e76fe367d。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 17:56恢复后重建两库blob:none/单main/depth1024/cone+sparse-index，现/dev/shm/rank2-{public,private}-worktree-20261130-1757；之后不截浅历史。
 故障期最后API读取（非pull）：公开 8f56986089e700b49118dc10cf5713a2820e8121；私库 5bbebfade18e099bd1d6b644d01be6258b75f87a；2026-11-30 17:55:39 UTC；四README blob未变、QUEUE保持。
@@ -37,4 +37,4 @@
 [两原Sha方向](results/R1084-two-original-sha-directions-and-all-intermediate-fields.md)：X1,X2为正TateSha原饱和平面，同一两轴U/K=(Z/p^m)²的全usual核恰〈ξ1,ξ2〉、全WC核杀p^m；F=U^H杀的平面嵌(G/H)^∨，大小≤[F:K]，保实嵌Q下降。
 [双真axis/全循环成本](results/R1084-both-original-axis-fields-and-the-exact-total-cyclic-cost.md)：R0/R1/R三顶皆noncore，Wsmall=Rv+res〈X2,Z〉冻结，真P/Q校准使所有探测共享norm基点可整除；每循环阶d的NM_C=dM_K，全WC核阶d。m1所有核恰usual线，partial高层不能只凭阶认同。
 [第一chart全低根](results/R1084-all-partial-characters-on-the-first-original-affine-chart.md)：全a单位、b任意同C的整个WC核恰〈aξ1−bξ2〉且usual；原Ai full finite usual冻结，split坐标整retract，原(s^(p^(i−1))−1)TrP_(R0S)经全D_S给usual、乘π成点，真monic Φ逐根预算完成下降。反向partial chart仍缺后造R1点在先选R0的深局部控制。
-[原完整积分轨](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)：保全部Artin整数及wrap/face，真F系数给A_B/(Z/p^B)N_G的split整注入；两个原secondary正是双socle。单系数w仅有限cohom，xyw由真当地usual及整p n² projector成为U真点；原mixed格精确index n，唯一新增为U_sU_t z/n，U_s=(N_s−n)/x。该真格与bad相容，不凭维数称矛盾。原第一轴全Fourier可进一步给xw真点及一侧完整格，待根审；反向纯轴仍欠。主目标未完成，继续，不等回复。
+[原完整积分轨](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)：保全部Artin整数及wrap/face，真F系数给A_B/(Z/p^B)N_G的split整注入；两个原secondary正是双socle。单系数w仅有限cohom，xyw由真当地usual及整p n² projector成为U真点；原mixed格精确index n，唯一新增为U_sU_t z/n，U_s=(N_s−n)/x。该真格与bad相容，不凭维数称矛盾。[原一侧完整格](results/R1084-the-original-one-sided-integrated-axis-and-full-point-lattice.md)：所有真低根全Fourier反演付m，N_t w_L在C0为点至任意预定深度；R1全部singular经n降层消，xw由整isogeny成为U点。ker N_s的n(n−1)维全格恰Zp[G]z+Zp·((N_s−n)/x)N_t z/n，唯一index n。反向N_s w的真R1纯轴仍欠。主目标未完成，继续，不等回复。

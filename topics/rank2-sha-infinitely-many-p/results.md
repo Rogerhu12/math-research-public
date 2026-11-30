@@ -444,3 +444,5 @@ R1082：在原K=√−33轴，19/p的完整split Fourier迹=Σε(−j1j2)1_Hom(L
 R1082：原−411六proper类及137种数分成两组三边p水平CM环，保全部type-I/2型/两取向/真实质量；Ad cocycle的tr(c(γ)γ)/(λ+−λ−)精确读原环。Tunnell a411=4付两半同一固定单位，原K_*非零恰S+/S−≢1 modp²。T3/7全垂支差仅单位倍原差；仍未证相对首位非零。 [完整证明](results/R1082-two-original-length-three-cm-cycles-at137.md)。
 
 R1084（已证明）：原全Artin积分F保每个wrap/face，真实系数轨A_B/(Z/p^B)N_G整split注入M_L/p^B，两个原secondary给双socle。单系数只下降有限cohom；xyw经全部usual局部条件、真实p n²整isogeny及饱和成为U点。整个mixed MW格恰原轨加U_sU_t z/n，唯一非单位Smith因子为n；与bad输入相容，原全Sha门未闭。 [完整证明](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)。
+
+R1084（已证明）：同一原F(s,1)在所有真低根的整个Fourier值为C0点，逆变换只付m，故N_t w_L至任意预定精度在C0。R1当地n·singular消失可真降层，xw为usual并经整isogeny成U点。整个ker N_s格的唯一Smith缺口为n，显式新增((N_s−n)/x)N_t z/n；反向原纯轴未付。 [完整证明](results/R1084-the-original-one-sided-integrated-axis-and-full-point-lattice.md)。

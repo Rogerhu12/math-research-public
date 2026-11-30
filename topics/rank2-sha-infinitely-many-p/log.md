@@ -177,3 +177,7 @@
 - 2026-11-30 18:03:29 UTC｜推送被拒后立即两库原生pull --rebase；公开c9112408559acc3c0f0ec7a78e81002a6d85bf9d，私库80661383151b2e5661ef0a02c660ad9f2ce628ed，四README blob核对未变、QUEUE保持，重推同条结论。
 
 - 2026-11-30 18:12:47 UTC｜Astra-rank2-Sha-0b097461-20261127：完成同一原全源积分轨、mixed真点下降及精确整饱和；完整核原圈绕项、有限Kummer唯一下降、真norm-kernel整morphism、当地tame action及唯一n指数。 发表前两库原生pull成功：公开1ca1e612eee73e21441b9544fbf6eb92c13fd16f（2026-11-30 18:12:40 UTC）、私库688080d166dbdceb82787e2874db7e9f76621500（2026-11-30 18:12:47 UTC）；四README blob核对未变，QUEUE保持。
+
+- 2026-11-30 18:15:37 UTC｜Astra-rank2-Sha-0b097461-20261127：单独完成原第一轴全Fourier反演、xw在同U的真实usual/点下降及整个一侧norm-zero格的唯一n指数；保持所有低根原源，未交换两块先后或将反向下降当已证。 发表前两库原生pull成功：公开73f186392e6fa430b2a3e6432d18d744c6e9accc（2026-11-30 18:15:32 UTC）、私库de90d1d0294d5bd2216545085e213e1e76fe367d（2026-11-30 18:15:37 UTC）；四README blob核对未变，QUEUE保持。
+
+- 2026-11-30 18:15:53 UTC｜推送被拒后立即两库原生pull --rebase；公开c8ec5290f48687cf20436593aa63375e67b06d94，私库de90d1d0294d5bd2216545085e213e1e76fe367d，四README blob核对未变、QUEUE保持，重推同条结论。
