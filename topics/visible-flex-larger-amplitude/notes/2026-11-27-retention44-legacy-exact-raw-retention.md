@@ -19,24 +19,8 @@ No source, proof, full parameter body, real conclusion, parent state, actual res
 
 Every basename in this table has the topic-relative prefix `notes/`. The ledger preserves the full repository path, fixed restore commit, Git blob, bytes, existing whole SHA and its evidence, exact original resource and recipe group.
 
-| # | Complete basename | Bytes | Git blob |
-|---:|---|---:|---|
-| 1 | `2026-11-12-tail-outer-cell0-remaining-segment-bounds-r1.json` | 336,172 | `8dc83a00466521b9a6546c8e046b3b6c95411b10` |
-| 2 | `2026-11-12-tail-outer-cell0-seg1-substage-span2-centeredJ-r1.json` | 213,616 | `7d2cb9c249097eb1d9b3965f36825760193b4b2f` |
-| 3 | `2026-11-12-tail-outer-cell0-seg3-span2-centeredJ-r3.json` | 213,888 | `2568a194122d1a97ff241979e35512cc5a94db87` |
-| 4 | `2026-11-12-tail-outer-cell0-seg5-span2-centeredJ-r2.json` | 213,391 | `6b0fe9c2b28f9d8205de4bf782688f092697364f` |
-| 5 | `2026-11-12-tail-outer-cell0-seg5-span2-finiteJ-r1.json` | 211,075 | `8c57ebd548ad5ac23ba72f5963629b0c3c9e6b72` |
-| 6 | `2026-11-12-tail-outer-cell0-seg7-span2-centeredJ-r1.json` | 213,530 | `7eb24245ac366765b6ce9ce498ef686a87b202ab` |
-| 7 | `2026-11-12-tail-outer-cell0-seg7-span2-centeredJ-r2.json` | 213,663 | `b80d1c2990255084d3b747966d863a555e5bc0d0` |
-| 8 | `2026-11-12-tail-outer-cell0-segment-nodes-r1.json` | 406,599 | `ca19e664570e6198d9e41b567caa9bf2c5d41153` |
-| 9 | `2026-11-13-exact-resume-outer7-signed-low46-primary.json` | 215,743 | `39af77289840b76371fe3b0f9ae47d62d7e25197` |
-| 10 | `2026-11-13-exact-resume-outer8-signed-low46-primary.json` | 217,285 | `8920d6238e080216e8622461331ad98787955345` |
-| 11 | `2026-11-13-exact-resume-outer9-signed-low46-primary.json` | 215,227 | `618db1784f96cc6da381b83cba3125c3127ff447` |
-| 12 | `2026-11-13-exact-resume-outer9to0-complete-frame-primary.json` | 297,548 | `26dd4b42d7934d88dd844320864897c1a1ca794e` |
-| 13 | `2026-11-13-exact-resume-outer9to7-r148-update-cell7.json` | 309,080 | `a09441e8c5d2c23d51e7f6c16acac873d2c56edd` |
-| 14 | `2026-11-13-exact-resume-outer9to7-r148-update-cell8.json` | 312,754 | `76b9ccf8c123326e4c51c9d39997dc05f1bc6544` |
-| 15 | `2026-11-13-exact-resume-outer9to7-r148-update-cell9.json` | 312,571 | `585fecf66e8c2396d7a3335d5393c919e662de87` |
-| 16 | `2026-11-13-inner-cells15to24-point-source-r1.json` | 457,460 | `8fe659f86eb779aa0b9c93e0e024f477af368a06` |
+<!-- ended-admin-table 0 -->
+完整 16 项行政身份表与[原账本](../computations/resume-20261127-retention44-legacy-exact-raw-retention.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 Fifteen of the sixteen whole SHA256 values are available in already published small manifests, complete stream checks, R77 readouts or the preceding retention registry. They are copied with their exact source record, and were **not recomputed from the raw candidates** in this review.
 
@@ -175,3 +159,5 @@ Root can apply the exact ordinary `delete_entries` list together with these comp
 The gross removal is **4,359,602 bytes**. The complete preservation payload is this note plus the 94,858-byte ledger and 77,370-byte registry. The final delivery gives the note's exact byte count and the resulting net recovery, which exceeds **4,000,000 bytes**. This headroom supports complete scientific source and parameter packages; it does not come from reducing a model, mode count, angle coverage, stage count or numerical budget.
 
 The deletion is an ordinary current-tree change. The fixed commits, original blobs, complete sources, full parameter records, actual conclusions and consumer responsibility remain.
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/resume-20261127-retention44-legacy-exact-raw-retention.json","bytes":79553,"sha256":"3590e487bd354ef1bdc0b05854bc98de7bc5ece46c8d6b67ab809b0a34ea75df","git_blob_sha":"31e2027f6d6f4d080b6919c478865bdfe6423b3d"}],"original":{"bytes":23305,"sha256":"1bd641223eb5c154b79956428ed7666026e6a3bb691853025437f5c88220d0b7","git_blob_sha":"b9b7e6f09fbfdff3bb111cf2b86a04c88551ef6b"},"tables":[{"groups":[[0,"candidates"]],"header":"| # | Complete basename | Bytes | Git blob |\n|---:|---|---:|---|\n","row":"| {$n} | `{path:base}` | {bytes:commas} | `{git_blob_sha}` |\n"}]} -->
