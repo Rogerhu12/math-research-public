@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原第32槽的有限Euler逆与完整截尾**：[R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
+
 - **原半点单位的显式立方与九次圆分方向**：[R1588](results/R1588-original-fixed-halfpoint-cube-roots-and-marked-ninth-cyclotomic-direction.md)原U₁/U₂给显式整立方根，U₀在D₃深1/2故唯一非零立方线。原Li类变为−zi加a₀U₀；原a₀有三处首位读取，允许零。固定Δ_R类准确为ζ，域为H(μ₉)；交比与真Weil方向独锁−αs=1，所有实际Z位的Frob为(ℓ^f−1)/3。全负k1时同一原zi当地满二维，未排所有支。
 
 - **原模九全部三个Miller商与同步立方检测**：[R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。

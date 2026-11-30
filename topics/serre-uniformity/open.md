@@ -48,6 +48,8 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 ## O1：原两jet及真实p进位
 
+[R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
+
 [R1583](results/R1583-original-two-cusp-equivalence-complete-dyadic-law-and-slot-32.md)原三条Tate边的真相位/尺度给整个母下降的双向二进恒等式，两不同嵌入的三次扩张证明充分性；全部f₂ₙ/f₄ₙ及母反取、24(p+3)检验窗均保。f₈为旧尖同一行；f₃₂−448f₂去两尖后为固定非零次数≤8核的完整r₀和，未证明该和普遍非零。
 
 [R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
