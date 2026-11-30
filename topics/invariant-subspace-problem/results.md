@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **全单位311／节点分离与一参数首一三次再二次的完整六维环境** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-node-separation-and-one-parameter-six-dimensional-environment.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-node-separation-and-one-parameter-six-dimensional-environment.md)。完整两个N/P/D0误差排节点重合和η1/2/3头，保整二次厚度及CRT；实际U=(BC)^−1与Z=B^−1给全六项初始代数，支持局部化与原全部来源续，数学0。
+
 - **unit211整Φ0／原B节点支付真实rest总均值与二次因子** — [R150-appendix-unit211-marked-cubic-entire-zero-original-B-node-rest-total-mean-and-quadratic-factor-units.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-B-node-rest-total-mean-and-quadratic-factor-units.md)。真实dual kernel不借g生成性，完整PB/NB/JB/EB及UB−2m组合显式返1；付Λcirc、Hg和同Jgeom位置头，伴随p²l关系保全，三mean原加权二次式续，数学0。
 
 - **整κjet／整个D多项式K0的原双向倒坐标二次与四维纤维** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-polynomial-K-zero-original-reciprocal-quadratic-and-four-fiber-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-polynomial-K-zero-original-reciprocal-quadratic-and-four-fiber-model.md)。全一次头可逆变化与L的单位常数二次普通付tK/r，真首一倒坐标和原PD给固定Artin纤维≤4LC；保H∞0/双根、全定义误差及原Eκ/八值/同K，非排空或全基自由，数学0。

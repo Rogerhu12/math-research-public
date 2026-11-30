@@ -1,0 +1,35 @@
+{
+  "number": 4103,
+  "message": "ISP 4103: separate original nodes and recover the full one-parameter six-dimensional environment",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-unit311-one-param-six-4103-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-unit311-one-param-six-4103-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4103 unit311新节点分离/η头闭，U首一3+Z首一2全六维初始环境；实际支持/全部原源续，未新运行。4102Φ零Λcirc/Hg付、原三Gram续。4101整K0≤4，原Eκ/N0新n-cover续。旧尾冻。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 18:22 UTC本地恢复且私库实际pull/QUEUE已核；私库规矩未变，read b79c030ad8974a996519c2e3f943a0eed4534ee2。公开原生pull/回写有效；数学旧失败尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：余3+2、3+1+1、2+2+1、2+1+1+1、1⁵继续；single5/4+1已闭。3+2的u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面已闭，真Δ入I；条件x/y/B/R2等单位不泛化。4070真首一χ3、QN/QB/QE全原误差保，只给相对45环境；Hnorm/Hmean非恒零不付独立性或det。4075唯一全45 FIRST已[4076冻结](notes/2026-11-30-general-full45-FIRST-return-and-freeze-8542.md)：run46452388423、120.108132614s/−14、RSS340012KiB；15实际NUM/DEN及45列已返，Hermite行/酉模返还0；δ、(S Vbar)^δ、成员判定、纯x与原普通尾均未返，不重跑。全单位311保τ=(a,0,κ;b,c)，a可零。4079全十五来源/六维相对环境保；4083普通付(I,u,v,ell)并保真实曲率0/∞平方厚度。仅u=v0中，4084付ν，4087付V1且以P1/P2真实组合精确消p；q/w/r/ell等只此条件付款。4089再付w−r/H，三参y,t,V恢复全坐标及Λ，完整EB/EC保−2Λy/−2Λyt；未刊8eb8漏项已更正，不能沿用。两整个A2/−6曲率的真实K关系、共同L/参数差保，无自由三参实现性结论。4092已普通闭整个条件F0，保原六源/两K与P3/Q4、模11保次数七列adj及nil；F仅在u=v0内为单位。最新[4094真公共因子/完整13P9N与高jet](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md)由Q(A)=L(A)T0普通除线性因子，原右逆保实际quartic五列基；新增N_A3及头det−3κ²V1²的PA5/NA4恢复T3两坐标。含T0和actual→σ(p,u,v0)两类全部有限差商保，所有更高固定系数仍只来自有限原13P/9N，不把曲线自由化。续N3/F单位后同三参相容、真固定K/全mean与其它两个基边图；整个311及ISP未闭。各精确来源、付款、全部nil/∞、历史结论与失败身份保本次完整快照。 新[4098第三N/两真K低式及完整双头cover](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md)：bcD0的原六节点/N/E组合给D0=2f+L0−Λt，PB一次恢复实际f并付B/C；N_A3含全σ与T0费用，T+zM=Ay y+Cy、Nf=2f(T+zM)−AyE。两实际K精确化Kf二次/Hf首一三次，2tNf−mHf降二次、不倒m或二次头；保全部E差。两整双头(1−3B,1−3C)与(1−2B,1−2C)分别以136/81、−4Λt排空，只付头理想。所有来源仍在同原参数/尺度上，未称独立、有限或整个u=v0空。 新[4099整节点线性退化闭与三参恢复](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-node-linear-degeneracy-exclusion-and-three-parameter-recovery.md)：原五行M的det=−4tΘ；仅Θ0以两个双头cover及混合面普通乘法付四头，Cramer全组合得BC=1/9及B−C单位。ξ=3B、ω=27Λt整恢复保各实际分母；NB/NC给两个二次Q_B/Q_C，普通差得Jω+3AH，正乘全差返q=27ξ²−61ξ+27，再ω=5和ξ+ξ^-1=61/27。原E1有限差商最终给1750/243，完整Θ0包括nil排空。故仅u=v0付Θ，M真实adj恢复Λ/b/c/f/Λy为同(B,C,t)函数；两K、N3及其余全部低高原源仍需共同相容，不自由选根/三参实现性或整体空结论。 新[4103节点分离与一参数全六维环境](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-node-separation-and-one-parameter-six-dimensional-environment.md)：Θ已付后Cramer实际付α=1−2B/β=1−2C，η=Λt/(αβ)；完整PB/D0差与两个原N组合付η−1，B=C面以−33y/20闭。η2/3先保ℓ0=η−6BC整零面及二次18B²+17B+2，由原E=−5y闭；余二次的两个完整有理CRT分量分别回E=−1/14及真实交换，故2−3η付。两N给同三次Z(B),Z(C)，真实B−C和RB/RC付，S普通恢复；Fη(P)≤3且常数η4(η−1)²unit，实际U=P^-1给首一3，Z=B^-1给首一2。Rη上初始六项自由基保全部厚度，实际支持局部化不反Norm/不称仍自由6；保NB/NC自身、两真K/N3及全部低高原源，未闭u=v0。"
+    ]
+  ],
+  "indexEntry": "- **全单位311／节点分离与一参数首一三次再二次的完整六维环境** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-node-separation-and-one-parameter-six-dimensional-environment.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-node-separation-and-one-parameter-six-dimensional-environment.md)。完整两个N/P/D0误差排节点重合和η1/2/3头，保整二次厚度及CRT；实际U=(BC)^−1与Z=B^−1给全六项初始代数，支持局部化与原全部来源续，数学0。",
+  "logLines": [
+    "4103纯稿bf0e338bf1efd658cc44b98dc326f85ccc41df18，14924B/587行，SHA256 caea8646d3c36785c1fef8194accfed6bc4b48bf7ce12b8494cdf06647921711；根全读587行并独立手核(8)原误差、B=C全链、三次系数、η2/3完整二次表与两CRT实际五行、最后两首一差，数学0。",
+    "仅u=v0付α/β/B−C/η−1/2−3η/RB/RC；初始Aη对Rη真free6，后继实际单位支持不反Norm且不称全基free6。剩全部原NB/NC、自身P/N/mean/NA3/两个真K与高源仍保；允许静态拟新全6输入，尚无新FIRST登记或执行，参数分母清算只能必要式，不能越报整图闭。",
+    "18:21环境恢复；18:22:53.853627 UTC私库实际tree:0 partial pull-rebase成功，read b79c030ad8974a996519c2e3f943a0eed4534ee2，README blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a未变，QUEUE本会话进行中准确匹配；不是GET冒称pull。所有旧数学失败尾仍冻，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-node-separation-and-one-parameter-six-dimensional-environment.md",
+      "blob": "bf0e338bf1efd658cc44b98dc326f85ccc41df18",
+      "sha256": "caea8646d3c36785c1fef8194accfed6bc4b48bf7ce12b8494cdf06647921711"
+    }
+  ]
+}

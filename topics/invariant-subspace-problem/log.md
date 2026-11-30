@@ -374,3 +374,8 @@
 - 4102纯稿8bfd42686d6fdc9b8e7b9830ab40e42fcf1e24b5，10479B/339行，SHA256 521034e2519f80dd6f2836c0410b6c3b8746cef73313a44172baf9fd6bc95aa0；根全读339行，独立从实际rest kernel与完整N(g)重推Lambda H/Rg/Q/JB身份、ordinary1、伴随三次及全迹mean组合，数学0。
 - 新支付仅Λcirc/Hg与4100实际Jgeom线性头𝓛，不付Λcirc−2ux、p/l/s或二次其它头；原UB−2m/FPB/FNB/EB/JB及三矩/对角费均显示返回。仍保全部三mean、N十一系数、原P/K/A²与无穷远运输。
 - 去重：根全文读旧96ae0df9(321行)和9b234cfd(415行)，确认同general-trace且a可0、原2A+B+C+Z的p/q几何零面已闭；不重跑/重新登记，不把旧几何结论改称已有显示ordinary乘子。4101推送NFF后原生立即pull-rebase且两README未变，第二次成功；ISP未完成。
+
+2026-12-01 02:26 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4103纯稿bf0e338bf1efd658cc44b98dc326f85ccc41df18，14924B/587行，SHA256 caea8646d3c36785c1fef8194accfed6bc4b48bf7ce12b8494cdf06647921711；根全读587行并独立手核(8)原误差、B=C全链、三次系数、η2/3完整二次表与两CRT实际五行、最后两首一差，数学0。
+- 仅u=v0付α/β/B−C/η−1/2−3η/RB/RC；初始Aη对Rη真free6，后继实际单位支持不反Norm且不称全基free6。剩全部原NB/NC、自身P/N/mean/NA3/两个真K与高源仍保；允许静态拟新全6输入，尚无新FIRST登记或执行，参数分母清算只能必要式，不能越报整图闭。
+- 18:21环境恢复；18:22:53.853627 UTC私库实际tree:0 partial pull-rebase成功，read b79c030ad8974a996519c2e3f943a0eed4534ee2，README blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a未变，QUEUE本会话进行中准确匹配；不是GET冒称pull。所有旧数学失败尾仍冻，ISP未完成。
