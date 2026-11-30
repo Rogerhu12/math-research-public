@@ -1,0 +1,32 @@
+{
+  "number": 4023,
+  "message": "ISP 4023: return the true D highest three P jets and two original H jets",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-true-D-highest-jets-4023-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-true-D-highest-jets-4023-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4021全27同θ，4023真D最高3P/2H原值；4022 HBx0 Λ付/真切向；3971尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭、4011整η位置≤16/4012η付、4021同θ三polar/全27/六mean原回填后，[4023真D最高三P与两H来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md)由实际Kbar55/Kbar54自极给deg fD≤3；P15/P14为真θ多项式度≤10，P13保δsc*c3*方差头，H10/H9真N对M线性且半极化因子全保。全部ε0²/ε0³与εm误差、真实D符号、Sym15/Sym10返回保；尚未付c3/方差头或任何N一次头，未用五值替完整27。后续Dpolar c2/c3、四无δθ值、全27二次D尺度及P15≤960纯稿已根审待逐条推。单HBx0 4013q/4014f/4022Λ付，真τ(gB gB′)=0已成；x0/HB整图、真B二jet/固定K位置、无活动余根/外部H重根/双差七值及其它分拆继续，3971等旧尾冻，普通ISP未完成。"
+    ]
+  ],
+  "indexEntry": "- **纯真实高阶原值／D 自极下的三个 P jet 与两个 H jet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md)。真实D polar至多三次，完整P15/P14同θ度≤10；P13/H10/H9保实际D尺度、全部未知头和epsilon0/epsilon_m误差。五个必要来源未替代完整27，0数学执行。",
+  "logLines": [
+    "4023纯稿df10df743b08b711d622238cf963dc732bc32386/9283B/336拆行/SHA256c04c570937347d07dbd18fb32941cb9594344a20fc508374a8b9182addea4365已根全文核所有系数/尺度；0程序/导入/试跑。",
+    "真实Kbar55=Kbar54=0给deg fD≤3，非把任意D低项删去。原P15/P14的8J²L6与8J²L6/3因子、theta≤10和原ε0³/3ε0²r4完整；P13保c3及真实方差头HD=J A5²−L²B10。",
+    "原N对实际M线性，H10的2λ³、H9的4λ³半极化正确，εm与ε0²/ε0r4全保；δ恢复按真Nw误差回返，不反HD/c3/n1/m1未知头，真实Sym15/10旧帧源完整。",
+    "五条是完整27中的准确必要来源，尚不排空三邻分歧图；后继实际Dpolar头付款等已有已审纯稿逐条发表，HBx0真B切向后继和一般3+2 Γ/J原图继续，旧资源尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md",
+      "blob": "df10df743b08b711d622238cf963dc732bc32386",
+      "sha256": "c04c570937347d07dbd18fb32941cb9594344a20fc508374a8b9182addea4365"
+    }
+  ]
+}

@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯真实高阶原值／D 自极下的三个 P jet 与两个 H jet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md)。真实D polar至多三次，完整P15/P14同θ度≤10；P13/H10/H9保实际D尺度、全部未知头和epsilon0/epsilon_m误差。五个必要来源未替代完整27，0数学执行。
+
 - **纯普通付款／HB0、零均值整图的原梯度头 Lambda 与真实 B 切向** — [R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md](results/R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md)。三mean乘积保全部厚度；完整S3/2迹与真C节点经准确F、模5三重商单位和固定22列adj排整Lambda0；实际P/N一阶jets给tau(gB gBprime)=0。未刊错误尾保历史而不采用，完整HBx0仍未闭。
 
 - **纯完整回填／同 theta 的三真实 polar、权与全部二十七原系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md)。显示全部真实M/Fi/矩与E*误差、delta尺度和同点全27；旧单位Utheta控制原值分母CP9/CH11，实际乘子分母另逐项查。全部位置/排序及未知头保留，无新数学执行或空性结论。
