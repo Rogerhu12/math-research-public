@@ -480,3 +480,9 @@
 - 4122 canonicalddf8a2e45b98d9f50355871a5d71f3aab155d73e，6638B/224行，SHA256964f31bd3cb079b4bb8321381679ae0373aa7111197d1dd05aa1d4edae647cf5。根全文独立手核M的完整展开、两低源12/13、实际JB行14、vu与C*的15/16、两次乘法17/18以及最终ordinary单位20；数学0。
 - 最终分母仅旧b/R/ω及非零有理常数，K/L/u*未反；全图1−2c付款不由HB/HC换字母或旧UC0厚面迁来，亦不依赖4118或4120。beafd既刊M原标签逐字点核，无来源替换；全部原K/A²/位置/P/N/mean继续保。
 - 4121实际push a7e891c168d05d267ea8774fe40026b8dff0fd66；该次真pull/read 92f264e6790cd7a5855de1d035fd1d23f334476b，两README未变。K0首执前静态列表快照已修为2dff985d8874c4bbd8ea2e33a64049e2d607473c/input087a8c602f453d04a42c140f24d20fa8646ad114，源仅两处+12字符，未登记/执行旧稿；root当前全文静审，单边w单位和独立四邻2+2原条件纯读继续。
+
+2026-12-01 04:52 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4123最终静态包source15e522488a27eeaf5ac08e626a836bd2bb91e0b1、51245B/1206行/SHA2567f2b9d3908ac29b2bae366a3495a4590cf782322230b8bf55eba0e970cceafd6；inputa00fdb8ed08d11711f86abd7b1843acdebc39fb0、25957B/652行/SHA25683e66e5d6c0a327a09480f7c5c472ed9b8099c4adf19490838fb91d0a2eba3ec。root全文源/输入核完原八/十源、权正乘/全部支持、全32、完整PID两向、δ0、真右乘、Strue桥及17 actual DEN。独立作者PID/DAG定点静审通过；0数学运行/import/AST/pilot。
+- 首次前静修确切两处list快照防旧Sδ规则被后续coord标签污染；再将clear_dag递归改40行显式栈，左→右→父和三类普通返回不变。root核替换函数及原前/后缀逐字相同、input§12前逐字相同；这两项发生于未登记未执行稿，不是旧失败尾换算法。最终无阻断。
+- 唯一invocation ISP-8542-20261130-Kzero-wholeQQn-eight-full32-PID-Sdelta-4123-first；原生publisher先真pull/rebase核root/topic README并推完整main登记，数学pin即该真实主提交；再独立真pull核规则，既有registered-first driver只从该pin取本stem源/input并验SHA。runtime Python3.12.14、python-flint0.9.0、PYTHONPATH=$RUNNER_TEMP/isp-first-deps，环境四线程数1；从源首START含全部import/生成/计算共120s/1GiB、外135s。没有追加目标/较低幂/特化/字段或旧RK计算，未返阶段冻结，结果只按实receipt写。
+- 4122实际push a0f6a1fc4f5571fe1f7b511ed63e96c7c4829d28；2026-11-30T20:47:09.329929+00:00真pull/read a7e891c168d05d267ea8774fe40026b8dff0fd66，两README未变。单边新两参稿审至270并提出单个数学显示定界符修正，尚未登记该结论；真正ISP及其余open支继续。
