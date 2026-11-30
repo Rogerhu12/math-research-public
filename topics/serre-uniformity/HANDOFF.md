@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e**（2026-11-30 17:29:59 UTC；本地实际pull --rebase及完整两README diff检查已完成，无变化）。filter=blob:none；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull只读两README差异并立刻遵守，至少每小时。
+**公开两README已读提交：e42b072a5690b97ddef60d42ce35f0dc44479b80**（2026-11-30 17:37:58 UTC；远端完整compare无两README/本题变化，未冒称实际pull）。最后真实pull为bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e，2026-11-30 17:29:59 UTC，本地部分clone/rebase记录已CLI推5983e86b0330d5376e8525a7e54f77b1fb327339。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；每次pull只读差异并立即遵守，至少每小时。
 
-执行环境：本地终端已恢复；旧cwd缺失，显式/tmp与/bin/bash成功，已在/workspace/scratch/24b8836b87e3/math-research-public重建部分克隆。恢复CLI提交/pull --rebase/push，非快进立即重基重推，绝不force；root独占main、代理给blob。PAT仅CLI不落文件。数学只公开Actions；本地仅文本/git/metadata。H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
+执行环境：17:36 UTC执行环境再次unavailable，apply_patch报exec-server transport closed，显式/tmp终端亦无可用环境；R1565本地修改未提交。按根8恢复GitHub集成仅小文本、期望HEAD/非force，拒绝即读新HEAD重基；保全原提交。恢复即CLI部分pull/push。root独占main、代理给blob，PAT仅CLI不落文件；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-native-terminal-recovery.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-two-isogeny-mother.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -18,23 +18,11 @@
 
 [R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)原Q_adj全坏位尺度、正ℓ的F^(2S_M)与modp²标量检测保；两真CM迹差和p²(dB²−3b²)、ρ≠0的固定Q±读数均保，无小正位、ρ0和等深抵消未排。
 
-R1548/50真η_i、四共轭2p式及det=Z^p整基、m−最短均保；所有(r,6)=1原割线F(u,v)=B_r²无S因子，r=p同c^(2p)单位±1，BD同j/±24扭与F(1,0)=1未排四d。
-
-
-
-R1540/43同一F、两χ_M/χ_K方向及全部原邻支撑保留；匹配全局和只读d_Z=(Z²−1)/p，d_Z0不代逐项0，ρ0与未分裂存在性仍开。
-
-R1531/34/36同Z定向η、两真半点深度、Norm全矩/碰撞及两域射线尺度在open与前态；负角部0、正高矩、q_p(2)=ρ0、c₀1/τ₂0/调节子零与剩余次数均保，高度不排s≥3。
-
-
-
-R1529同Z的定向本原b²−dpc²=4sign(Z modp)Z及两实二次反射射线全保，所有方向用同尖h_w/ε₀,S连接；τ0/Pell零的整Z关系仍未证不相容。
-
-R1522/24/26的Std反射、全6p Robert、C₂非零线与变化半Norm三线均保真实Γ/κ/同Z方向；D0、Pell零、两独立线全裂、b_M0、c1及调节子零均未排。R1518原三原像同两迹不反除D，不称已付至少一处不裂。
-
-R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度和全部ρ/Jnat/Jtw/τ/c零支保留；全局生成不代指定ℓ不分裂，一般D/U和n/B无界，四M_d不代全部E。
+R1529–R1553的同Z定向主元、两实二次射线、真四次Ξ/四共轭2p式/行列式Z^p整格、两半点与真实割线全保于open及完整前态。所有(r,6)=1的原F(u,v)=B_r²无S因子、r=p同c^(2p)单位±1；F(1,0)=1和BD同j/±24扭不排四d。真Γ/κ、坏位和两CM方向不改；d_Z0不代逐项0，正位不存在、ρ0、τ0/Pell零、c1/调节子零、全p进零仍未排，固定四M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1565](results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md)同一Y₀′=P²的真theta经三个实际二核给全两臂式；第二类移权锁唯一2β²ρ·bsP补项。原D_M必降到g₀=k/2维母空间，真实j287496行及j54000处两导数与P2构成同一两未知的四行。B0/B1和母端值全保，尚未证全p秩失配。
 
 [R1564](results/R1564-original-bad-p-Cartier-and-nonzero-inert-Hecke-prime-below-p.md)全D块真U_p=d^(p−1)𝓑(D)η⁸s，分次保Ha_mod；𝓑为原P加权Beta/全XP矩，含B1。属一dJ预算先给ℓ≤3p+2；全ℓ<p为零等价唯一显式Jacobi–Padé线，但该线f14/f2=50而实际split T7要求20，差30单位，故真有inert良ℓ<p使cℓ≠0。原P2/两S比例仍未排。
 
@@ -42,17 +30,11 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 [R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真Tate Hasse/属4盖/Véluμ给全标记T3=Tr(v^−aF(Bσ))，全函数域与S交换、转置无乘子；Klein Λ3及两S全迹保附加CM、z0高极/z∞，不推非零。
 
-
-
 R1557/59原S_j=(L_j/6)(Cη_j/ω)(O)、固定C_j/G和全CM p次补、Tr(GC_j)=γ₀d_j/L_j均保；六外点逐点ML清极。原EF首−1给全内24升点在L[p+1]；真dlog m_P=κ_P+G(P)^pω/γ₀及C³η=Cη保全SS/B1/O常数，单端单位不排两和。
 
 R1554/56原W=C_pH_p含全p次补，指定两p²槽保r_e^(p²)/59940；η²导子4λ与全部Norm p四元邻居保−1/(72r)和β̄′²/β′耦合，仅二进标记rank2。十二cusps、固定两外函数与原指定非零边界均保。
 
-
-
 R1551/52固定G/Φ、十二cusps与完整短p²窗、D^p=D/S²、全P3和J末W0保持；B0/B1/绝对Frob根及Tate反射不省，母theta不代指定非零。
-
-
 
 R1549物理Ψ/GM/真V两图和Baker尺度给Kβ∈Fp×、SS[p]首−1；原modp² lift不变。
 
@@ -72,13 +54,7 @@ R1512/13/17/19全BP、P3带/正反Frob矩、同μ及Miller/O补偿皆保；P_bT_
 
 R1542/46 actual ordinary模p²单射、字面H/Teich/weight2p+2 Hecke与非CM SS完整2阶/简单PP保持；actual H0、normal2/1及Weil/pure格全保，whole只改V_M。
 
-
-
 R1538同σ靶/完整m层的真ν与Cσ=−η_JT保持；R1528 bounded深窗/pointed H_Q/三负槽保，R1520原DI与完整CM源真抵消，母类unit不关闭P3/whole/I。
-
-
-
-
 
 R1516 actual两branch及完整η列modp²已经Artin–Hasse、全Vélu核/O主部和base局部primitive锁定；须保−p a_s u^(−p−1)du。R1511实际CM H/p、b₁、Λ₀与两分量主部锁首高共振，不换Teich。R1491/98/1506的Tate residue、六次frame、Miller/靶ν及整Eisenstein差保持。
 
@@ -94,4 +70,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1564已证真有inert良ℓ<p非零，坏p全Beta矩及所有端点保；O1 R1565将三个真实二同源与母正块/原M双臂相接，继续P2低前缀和指定两S行，不把任一cℓ单位替代目标。R1563已读实际old u_N；global继续原F_a的全SS/CM/∞总配对，O2并行同actual参考κ₀−b₀的有限群求值。原同Z共轭范数目标、全负/ρ0/c1/调节子零仍保。每小时实际rules-sync pull，O0–O6全OPEN。
+R1565已将原全P3接入同一三条二同源母式及两个固定CM标记；继续原两参数四行的统一不相容及全部S_j的三次迹，不以有限秩探针代证明。R1566同参考κ₀−b₀已得完整纸面闭式，待独立登记；global继续带两临界高源的实际SS/CM/∞总配对与I/pI。O2继续同Z在共轭二次域的真范数输入，全负/ρ0/c1/调节子零保留。每小时至少真实pull并读两README差异，O0–O6全OPEN。

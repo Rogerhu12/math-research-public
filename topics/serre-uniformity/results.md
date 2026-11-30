@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1565 三条实际二同源、无权母式及原正Miller三次下降（已证明）**：[R1565](results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md)同一Y₀′=P²的真theta经三个实际二核给全两臂式；第二类移权锁唯一2β²ρ·bsP补项。原D_M必降到g₀=k/2维母空间，真实j287496行及j54000处两导数与P2构成同一两未知的四行。B0/B1和母端值全保，尚未证全p秩失配。
+
 - **R1564 原坏p完整Cartier与小于p的真实非零惰性补项（已证明）**：[R1564](results/R1564-original-bad-p-Cartier-and-nonzero-inert-Hecke-prime-below-p.md)全D块真U_p=d^(p−1)𝓑(D)η⁸s，分次保Ha_mod；𝓑为原P加权Beta/全XP矩，含B1。属一dJ预算先给ℓ≤3p+2；全ℓ<p为零等价唯一显式Jacobi–Padé线，但该线f14/f2=50而实际split T7要求20，差30单位，故真有inert良ℓ<p使cℓ≠0。原P2/两S比例仍未排。
 
 - **R1563 原普通分子的整old槽及固定P首p补偿（已证明）**：[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
