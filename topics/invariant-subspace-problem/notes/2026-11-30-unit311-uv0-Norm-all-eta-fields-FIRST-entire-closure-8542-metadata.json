@@ -1,0 +1,2949 @@
+{
+  "kind": "ISP-4117-actual-unique-FIRST-complete-result-metadata",
+  "session": "Astra-ISP-8542378f-20261127",
+  "date": "2026-11-30",
+  "registrationCommit": "d75c678a29db0e020711b80574b1f0e16a4fcf87",
+  "actions": {
+    "runId": 46504228149,
+    "jobId": 142150038475,
+    "attempt": 1,
+    "url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46504228149"
+  },
+  "source": {
+    "blob": "c1a5187d9f1094bccc29004c81160f019002ef4a",
+    "sha256": "3d3b7b4622966e1ac95d2aa949e8e0c02ee8936105295f5f850198e390da0d33",
+    "bytes": 84493,
+    "lines": 2045
+  },
+  "input": {
+    "blob": "0bc430ffc4630419abb429ea315a86cf4d275a1b",
+    "sha256": "69d8224c4fb9203885880652bd18e0cdf1e6c2a520248657cdc864d13fb1180b",
+    "bytes": 38905,
+    "lines": 903
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261130-unit311-uv0-common-N2-Norm-all-eta-fields-4116-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "d75c678a29db0e020711b80574b1f0e16a4fcf87",
+    "sourceSha256": "3d3b7b4622966e1ac95d2aa949e8e0c02ee8936105295f5f850198e390da0d33",
+    "sourceBytes": 84493,
+    "inputSha256": "69d8224c4fb9203885880652bd18e0cdf1e6c2a520248657cdc864d13fb1180b",
+    "inputBytes": 38905,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-30T20:16:15.012579+00:00",
+    "endUTC": "2026-11-30T20:16:47.307648+00:00",
+    "elapsedSeconds": 32.294799701,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 270428,
+    "stdoutBytes": 195186,
+    "stdoutSha256": "f96210b9500f339d5239ab080ee9bdeca244c1c722eaeb045a3866500c22ecf3",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPulls": [
+    {
+      "actual_pull": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "kind": "actual-actions-publication-git-pull-rebase",
+        "before": "fc93fdac208a5d58a6372848ebce5f0fb5f99590",
+        "after": "fc93fdac208a5d58a6372848ebce5f0fb5f99590",
+        "afterLocalHead": "fc93fdac208a5d58a6372848ebce5f0fb5f99590",
+        "utc": "2026-11-30T20:16:02.392309+00:00",
+        "rules": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+        },
+        "rulesUnchanged": true,
+        "partialCloneFilter": "blob:none",
+        "actionsRunId": "46504228149",
+        "actionsRunAttempt": "1",
+        "publisherPin": "5d40cf627981bb1586151f84078359fb83590305"
+      }
+    },
+    {
+      "kind": "actual-actions-git-pull-rebase-rules-read",
+      "after": "d75c678a29db0e020711b80574b1f0e16a4fcf87",
+      "utc": "2026-11-30T20:16:14.799022+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true
+    }
+  ],
+  "norm": {
+    "determinant": {
+      "denominator": {
+        "degrees": [
+          48,
+          0,
+          0
+        ],
+        "sha256": "2b2b46ca2bcd7c5ad51faca44dc2504f8de0905cbcfc15d65434947747b57bcf",
+        "terms": 21,
+        "totalDegree": 48
+      },
+      "numerator": {
+        "degrees": [
+          74,
+          0,
+          0
+        ],
+        "sha256": "2f20ea1f64ec01e631067d049ba16b22824a1210c250dabcfc022c9bda7eec5f",
+        "terms": 75,
+        "totalDegree": 74
+      }
+    },
+    "adjugateColumn": [
+      {
+        "denominator": {
+          "degrees": [
+            46,
+            0,
+            0
+          ],
+          "sha256": "09dad3f504bd14138f9eb2c546fd2630b755d5084a81e36cbf5d161df5d14cdc",
+          "terms": 21,
+          "totalDegree": 46
+        },
+        "numerator": {
+          "degrees": [
+            70,
+            0,
+            0
+          ],
+          "sha256": "b5616c652fee5758d8ae2f60679dab98bef0343e9a604e0bceff96cf11480ac2",
+          "terms": 71,
+          "totalDegree": 70
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            43,
+            0,
+            0
+          ],
+          "sha256": "76e70e62c8797af215224bc135a31a43593ee63c959217a4e55cfda4c49c182a",
+          "terms": 20,
+          "totalDegree": 43
+        },
+        "numerator": {
+          "degrees": [
+            67,
+            0,
+            0
+          ],
+          "sha256": "3d613a75e165bba4050238d9177d91d25c6b3e57c8bc47521d703f5e7bd68998",
+          "terms": 68,
+          "totalDegree": 67
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            42,
+            0,
+            0
+          ],
+          "sha256": "311d372e5e0d942920d321af116d9330aeaa5f666e32feda85b344c57a8d444e",
+          "terms": 19,
+          "totalDegree": 42
+        },
+        "numerator": {
+          "degrees": [
+            66,
+            0,
+            0
+          ],
+          "sha256": "cbeebd202f37a073736154a23a93f0c48491433bbaf67a7d64c58be8d7e30f54",
+          "terms": 67,
+          "totalDegree": 66
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            44,
+            0,
+            0
+          ],
+          "sha256": "5d4717781e35d1b1aa216ef56f08e17fd4f5e3a1a5a631fee9f988be5a1e538b",
+          "terms": 21,
+          "totalDegree": 44
+        },
+        "numerator": {
+          "degrees": [
+            68,
+            0,
+            0
+          ],
+          "sha256": "3205f72eeedf49e900f47f2c91f63169576bed6c57f1df1cf296f5b202757320",
+          "terms": 69,
+          "totalDegree": 68
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            41,
+            0,
+            0
+          ],
+          "sha256": "0309f5e5e1bf717c16d0da26a81622623ed6e99ca01b3a6bb844f8efbe2f4fd3",
+          "terms": 20,
+          "totalDegree": 41
+        },
+        "numerator": {
+          "degrees": [
+            65,
+            0,
+            0
+          ],
+          "sha256": "911b6e78b8a31c4e7195ccd992ae9780fc25543738c811595b7f9f14b1edc58c",
+          "terms": 66,
+          "totalDegree": 65
+        }
+      },
+      {
+        "denominator": {
+          "degrees": [
+            40,
+            0,
+            0
+          ],
+          "sha256": "60cbb3718af244f30798d138604b1408119cc446362694405fda1c7f577cad94",
+          "terms": 19,
+          "totalDegree": 40
+        },
+        "numerator": {
+          "degrees": [
+            64,
+            0,
+            0
+          ],
+          "sha256": "ec73caeaed870a44081e8d8a4165aabe7bd52377229cf7257cf76c8b5aa589a3",
+          "terms": 65,
+          "totalDegree": 64
+        }
+      }
+    ],
+    "finiteLaplaceMinorCount": 64,
+    "exactSixAdjugateRows": 6,
+    "actualEtaClear": {
+      "degrees": [
+        48,
+        0,
+        0
+      ],
+      "sha256": "78e35c4cb867d94a22b26463b0214119add82a2f02293baef5802a1d83f2b0bf",
+      "terms": 19,
+      "totalDegree": 48
+    },
+    "actualPaidNormFactors": {
+      "degrees": [
+        8,
+        0,
+        0
+      ],
+      "sha256": "7630b3a78d6689692da35af8d86c94089c97bbb6a7750576b9a9d663b7d22e0f",
+      "terms": 9,
+      "totalDegree": 8
+    },
+    "completeNecessaryNormPolynomial": {
+      "degrees": [
+        66,
+        0,
+        0
+      ],
+      "sha256": "789a677b2565677fef3b0b2c1e490046576adeadac70a6600c36a503a550ce25",
+      "terms": 67,
+      "totalDegree": 66
+    },
+    "actualNormUnit": {
+      "degrees": [
+        62,
+        3,
+        7
+      ],
+      "sha256": "f0062a1955a27e2280d3f256fe595509d39baa8275936e76423f577d9e79eb92",
+      "terms": 360,
+      "totalDegree": 69
+    },
+    "ordinaryRule": 1,
+    "allTwentyRawTagProfiles": [
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          130,
+          10,
+          10
+        ],
+        "sha256": "f85f635d7cff34babc989a792ad23c05f5f3eeac3c951f2aab86b0c6238d67b4",
+        "terms": 5242,
+        "totalDegree": 147
+      },
+      {
+        "degrees": [
+          130,
+          16,
+          13
+        ],
+        "sha256": "ed35b516f5f9ad35b0c9c0fc76229a96e95e4ae9f5f0af1ed635eac03972c55f",
+        "terms": 10593,
+        "totalDegree": 151
+      },
+      {
+        "degrees": [
+          130,
+          16,
+          10
+        ],
+        "sha256": "4cb2ebf8405c925aeef2d3be146f7fd56c29a6a46507a1a6611798465a91bad6",
+        "terms": 12013,
+        "totalDegree": 151
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      },
+      {
+        "degrees": [
+          -1,
+          -1,
+          -1
+        ],
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "terms": 0,
+        "totalDegree": -1
+      }
+    ]
+  },
+  "factorization": {
+    "completeNormCover": {
+      "degree": 66,
+      "sha256": "580a2cca24ca2a0541d78857828cb0855569a2ce5182a5f0e1c2863801633e70",
+      "terms": 67
+    },
+    "content": "1",
+    "factorCount": 9,
+    "factors": [
+      {
+        "degree": 1,
+        "index": 0,
+        "originalMultiplicity": 4,
+        "sha256": "8d1111317f49bdd6dab0667c1b136240311b9b628bfcde852e1e7fd96694f2fd",
+        "terms": 2
+      },
+      {
+        "degree": 1,
+        "index": 1,
+        "originalMultiplicity": 2,
+        "sha256": "afe57ec9eb42100d548228a3c707094d15d6520472995b3021647f2de11ca909",
+        "terms": 2
+      },
+      {
+        "degree": 1,
+        "index": 2,
+        "originalMultiplicity": 4,
+        "sha256": "f0c3bb62827d277c8c7e16fd638a3c423a44dc390239a80fc4679bf9e118ada4",
+        "terms": 2
+      },
+      {
+        "degree": 1,
+        "index": 3,
+        "originalMultiplicity": 4,
+        "sha256": "9cbc57f7696e4c6805fbf1db7a9398b6e07035d42ca06a290b074c23d3006d9b",
+        "terms": 2
+      },
+      {
+        "degree": 2,
+        "index": 4,
+        "originalMultiplicity": 4,
+        "sha256": "3de8b22bc8f8667994cc205be4a0b9fdafe140cf6d10a8c056cadb0a87aac24a",
+        "terms": 3
+      },
+      {
+        "degree": 2,
+        "index": 5,
+        "originalMultiplicity": 2,
+        "sha256": "66b04af4e098de7da843ae58b37909fc7a0a9c38abba349679d4cc20557f3d9b",
+        "terms": 3
+      },
+      {
+        "degree": 3,
+        "index": 6,
+        "originalMultiplicity": 2,
+        "sha256": "a92e4a567027b256fe29ae7eba0ba40a7c5b68e84ae961afa71f58e47ef44c67",
+        "terms": 4
+      },
+      {
+        "degree": 3,
+        "index": 7,
+        "originalMultiplicity": 4,
+        "sha256": "90c7a49764d422079cc06caed7b324576247c81d31bba27d662fe26fddca08ad",
+        "terms": 3
+      },
+      {
+        "degree": 11,
+        "index": 8,
+        "originalMultiplicity": 2,
+        "sha256": "749791e5bea74a7d7a8de7724de5e03a1dc0a3b69753e41c39568a19d7adb6bb",
+        "terms": 12
+      }
+    ],
+    "coefficientExport": {
+      "completeTableExported": true,
+      "payloadBytes": 2738,
+      "table": {
+        "allFactors": [
+          {
+            "coefficientsAscending": [
+              "-1/2",
+              "1"
+            ],
+            "index": 0,
+            "multiplicity": 4
+          },
+          {
+            "coefficientsAscending": [
+              "-2",
+              "1"
+            ],
+            "index": 1,
+            "multiplicity": 2
+          },
+          {
+            "coefficientsAscending": [
+              "1",
+              "1"
+            ],
+            "index": 2,
+            "multiplicity": 4
+          },
+          {
+            "coefficientsAscending": [
+              "2/3",
+              "1"
+            ],
+            "index": 3,
+            "multiplicity": 4
+          },
+          {
+            "coefficientsAscending": [
+              "-1/2",
+              "-1/6",
+              "1"
+            ],
+            "index": 4,
+            "multiplicity": 4
+          },
+          {
+            "coefficientsAscending": [
+              "-1/3",
+              "1/3",
+              "1"
+            ],
+            "index": 5,
+            "multiplicity": 2
+          },
+          {
+            "coefficientsAscending": [
+              "-1",
+              "1/2",
+              "1/2",
+              "1"
+            ],
+            "index": 6,
+            "multiplicity": 2
+          },
+          {
+            "coefficientsAscending": [
+              "-1/9",
+              "1/9",
+              "0",
+              "1"
+            ],
+            "index": 7,
+            "multiplicity": 4
+          },
+          {
+            "coefficientsAscending": [
+              "1/81",
+              "-8/81",
+              "4/9",
+              "-101/81",
+              "251/81",
+              "-361/81",
+              "175/81",
+              "-125/27",
+              "166/81",
+              "-11/9",
+              "-13/9",
+              "1"
+            ],
+            "index": 8,
+            "multiplicity": 2
+          }
+        ],
+        "completeNecessaryNormPolynomial": [
+          "1/125524238436",
+          "-31/188286357654",
+          "565/376572715308",
+          "-52165/6778308875544",
+          "1899155/81339706506528",
+          "-3033143/81339706506528",
+          "-28259/2008387814976",
+          "109903967/325358826026112",
+          "-384355351/289207845356544",
+          "766042763/325358826026112",
+          "-21738593/144603922678272",
+          "-1375585219/325358826026112",
+          "38980781201/2602870608208896",
+          "-38872976291/433811768034816",
+          "45874170631/433811768034816",
+          "10667779061/36150980669568",
+          "59923451911/433811768034816",
+          "-103734677369/325358826026112",
+          "-2474071712851/289207845356544",
+          "-1015208620697/433811768034816",
+          "41464624594609/867623536069632",
+          "6954798864797/81339706506528",
+          "-87939048441869/867623536069632",
+          "-121639751952025/162679413013056",
+          "-574425402429995/1301435304104448",
+          "3960986925596977/1301435304104448",
+          "1634679674832011/289207845356544",
+          "-2977193428624615/650717652052224",
+          "-12238430522149675/433811768034816",
+          "-22829857414853123/1301435304104448",
+          "196903878115182283/2602870608208896",
+          "178324941863213/1338925209984",
+          "-7720525653463177/108452942008704",
+          "-15218216913829627/36150980669568",
+          "-2928000788886559/12050326889856",
+          "479372150807745787/650717652052224",
+          "326315543640730009/289207845356544",
+          "-104874395577441079/216905884017408",
+          "-1958559825019002571/867623536069632",
+          "-1128493210657592801/1301435304104448",
+          "3334470313737893317/1301435304104448",
+          "213416071426477939/81339706506528",
+          "-3959392046182671245/2602870608208896",
+          "-710581675430310475/216905884017408",
+          "4844248015307543/18075490334784",
+          "67470063480280619/24100653779712",
+          "1160842701390017/16067102519808",
+          "-583419491693071/223154201664",
+          "-428603379295721/1785233613312",
+          "1604687588600357/595077871104",
+          "373314692591221/396718580736",
+          "-128835864725773/66119763456",
+          "-54909504972325/44079842304",
+          "1109070018319/1224440064",
+          "3909180559703/4897760256",
+          "-421109813113/816293376",
+          "-242566754771/544195584",
+          "16832545447/45349632",
+          "5343200813/15116544",
+          "-2236139/17496",
+          "-44025523/209952",
+          "22153/17496",
+          "412279/5832",
+          "3937/486",
+          "-4151/324",
+          "-11/9",
+          "1"
+        ],
+        "factorContent": "1"
+      }
+    },
+    "completeProductReturned": true,
+    "noPrescribedDegreeOrEqualityWithOldC11": true
+  },
+  "fieldResults": [
+    {
+      "fieldIndex": 0,
+      "component": "A=2",
+      "originalMultiplicity": 4,
+      "rank": 4,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "30fd0a443ddb0535a8cc45fc9a641167fdc2c95c5469eba37638488509f1b005",
+      "baseOrdinaryRule": 716,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        942,
+        943,
+        944,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 941,
+      "thickRule": 717,
+      "completeProductRule": 718,
+      "accumulatedSupportExponent": 24,
+      "closedProduct": {
+        "degree": 4,
+        "sha256": "0fae9e8cfa8b3ead68c33c21c68529a227456965a92e44cb5a925b8e4b10da27",
+        "terms": 5
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 0,
+      "component": "A=-6",
+      "originalMultiplicity": 4,
+      "rank": 4,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "30fd0a443ddb0535a8cc45fc9a641167fdc2c95c5469eba37638488509f1b005",
+      "baseOrdinaryRule": 720,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        942,
+        943,
+        944,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 941,
+      "thickRule": 721,
+      "completeProductRule": 722,
+      "accumulatedSupportExponent": 24,
+      "closedProduct": {
+        "degree": 4,
+        "sha256": "0fae9e8cfa8b3ead68c33c21c68529a227456965a92e44cb5a925b8e4b10da27",
+        "terms": 5
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 1,
+      "component": "A=2",
+      "originalMultiplicity": 2,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "13e2255d73327cf178851201400c5d086c61b069bd8e13a308a99b4acee7cc94",
+      "baseOrdinaryRule": 1388,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1778,
+        1779,
+        1780,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 1777,
+      "thickRule": 1389,
+      "completeProductRule": 1390,
+      "accumulatedSupportExponent": 36,
+      "closedProduct": {
+        "degree": 6,
+        "sha256": "bd38e89275da8804454d13bff486f2d5515fdd833a23f1545b0bb32900a44aeb",
+        "terms": 7
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 1,
+      "component": "A=-6",
+      "originalMultiplicity": 2,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "13e2255d73327cf178851201400c5d086c61b069bd8e13a308a99b4acee7cc94",
+      "baseOrdinaryRule": 1392,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1778,
+        1779,
+        1780,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 1777,
+      "thickRule": 1393,
+      "completeProductRule": 1394,
+      "accumulatedSupportExponent": 36,
+      "closedProduct": {
+        "degree": 6,
+        "sha256": "bd38e89275da8804454d13bff486f2d5515fdd833a23f1545b0bb32900a44aeb",
+        "terms": 7
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 2,
+      "component": "A=2",
+      "originalMultiplicity": 4,
+      "rank": 4,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "9ee0595c45c2fa5446e1f82687e49f0734c5e80d245a34eff5726568c6b6154c",
+      "baseOrdinaryRule": 2048,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2603,
+        2604,
+        2605,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 2602,
+      "thickRule": 2049,
+      "completeProductRule": 2050,
+      "accumulatedSupportExponent": 60,
+      "closedProduct": {
+        "degree": 10,
+        "sha256": "5be2579e6032c3d4337b0a8ddd53b3381cdf59386851701c2117fdd48c36e675",
+        "terms": 11
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 2,
+      "component": "A=-6",
+      "originalMultiplicity": 4,
+      "rank": 4,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "9ee0595c45c2fa5446e1f82687e49f0734c5e80d245a34eff5726568c6b6154c",
+      "baseOrdinaryRule": 2052,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2603,
+        2604,
+        2605,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 2602,
+      "thickRule": 2053,
+      "completeProductRule": 2054,
+      "accumulatedSupportExponent": 60,
+      "closedProduct": {
+        "degree": 10,
+        "sha256": "5be2579e6032c3d4337b0a8ddd53b3381cdf59386851701c2117fdd48c36e675",
+        "terms": 11
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 3,
+      "component": "A=2",
+      "originalMultiplicity": 4,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        48,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "c2227d29f5b964ef3f674ddf3cca467bde0792f503aa63de2ca279dd46ccddaf",
+      "baseOrdinaryRule": 2712,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3439,
+        3440,
+        3441,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 3438,
+      "thickRule": 2713,
+      "completeProductRule": 2714,
+      "accumulatedSupportExponent": 84,
+      "closedProduct": {
+        "degree": 14,
+        "sha256": "b0bd9259d607ac8b3cd7c2580d49fdc9c16b3140af55f8f18aa96e12ba995ea1",
+        "terms": 15
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 3,
+      "component": "A=-6",
+      "originalMultiplicity": 4,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        48,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "c2227d29f5b964ef3f674ddf3cca467bde0792f503aa63de2ca279dd46ccddaf",
+      "baseOrdinaryRule": 2716,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3439,
+        3440,
+        3441,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 3438,
+      "thickRule": 2717,
+      "completeProductRule": 2718,
+      "accumulatedSupportExponent": 84,
+      "closedProduct": {
+        "degree": 14,
+        "sha256": "b0bd9259d607ac8b3cd7c2580d49fdc9c16b3140af55f8f18aa96e12ba995ea1",
+        "terms": 15
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 4,
+      "component": "A=2",
+      "originalMultiplicity": 4,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "daffb055e8058bca4c8ac4282a02ae8a391857fcbd433e97d815f83f7af8d6cd",
+      "baseOrdinaryRule": 3378,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4277,
+        4278,
+        4279,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 4276,
+      "thickRule": 3379,
+      "completeProductRule": 3380,
+      "accumulatedSupportExponent": 108,
+      "closedProduct": {
+        "degree": 22,
+        "sha256": "8753a76af4dfbb7aba4729ca5ccf97dad74473f94afdede186ec091a9b5ef4d3",
+        "terms": 22
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 4,
+      "component": "A=-6",
+      "originalMultiplicity": 4,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "daffb055e8058bca4c8ac4282a02ae8a391857fcbd433e97d815f83f7af8d6cd",
+      "baseOrdinaryRule": 3382,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4277,
+        4278,
+        4279,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 4276,
+      "thickRule": 3383,
+      "completeProductRule": 3384,
+      "accumulatedSupportExponent": 108,
+      "closedProduct": {
+        "degree": 22,
+        "sha256": "8753a76af4dfbb7aba4729ca5ccf97dad74473f94afdede186ec091a9b5ef4d3",
+        "terms": 22
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 5,
+      "component": "A=2",
+      "originalMultiplicity": 2,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "05cfeb6fa1a169ec9d888b52f355f76085101984ab3620451db4ebfe0cb48585",
+      "baseOrdinaryRule": 4043,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5112,
+        5113,
+        5114,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 5111,
+      "thickRule": 4044,
+      "completeProductRule": 4045,
+      "accumulatedSupportExponent": 120,
+      "closedProduct": {
+        "degree": 26,
+        "sha256": "4c9064028d2ef49af2908c8447239e32ff408bb69bb5c476bacee6f8f4fb9d6e",
+        "terms": 27
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 5,
+      "component": "A=-6",
+      "originalMultiplicity": 2,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "05cfeb6fa1a169ec9d888b52f355f76085101984ab3620451db4ebfe0cb48585",
+      "baseOrdinaryRule": 4047,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5112,
+        5113,
+        5114,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 5111,
+      "thickRule": 4048,
+      "completeProductRule": 4049,
+      "accumulatedSupportExponent": 120,
+      "closedProduct": {
+        "degree": 26,
+        "sha256": "4c9064028d2ef49af2908c8447239e32ff408bb69bb5c476bacee6f8f4fb9d6e",
+        "terms": 27
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 6,
+      "component": "A=2",
+      "originalMultiplicity": 2,
+      "rank": 6,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        66,
+        45,
+        46,
+        69
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "3f50c6ea4be8e1a8a320ecaa5a4d9a6804eec03a5540495c8b26a0fe1226b3d7",
+      "baseOrdinaryRule": 4696,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5928,
+        5929,
+        5930,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 5927,
+      "thickRule": 4697,
+      "completeProductRule": 4698,
+      "accumulatedSupportExponent": 132,
+      "closedProduct": {
+        "degree": 32,
+        "sha256": "2e4116c60cd9d35c85adfe86f4eab13086094381a0c0f7a3ac50aab95c95ed6c",
+        "terms": 33
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 6,
+      "component": "A=-6",
+      "originalMultiplicity": 2,
+      "rank": 6,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        66,
+        45,
+        46,
+        69
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "3f50c6ea4be8e1a8a320ecaa5a4d9a6804eec03a5540495c8b26a0fe1226b3d7",
+      "baseOrdinaryRule": 4700,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5928,
+        5929,
+        5930,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 5927,
+      "thickRule": 4701,
+      "completeProductRule": 4702,
+      "accumulatedSupportExponent": 132,
+      "closedProduct": {
+        "degree": 32,
+        "sha256": "2e4116c60cd9d35c85adfe86f4eab13086094381a0c0f7a3ac50aab95c95ed6c",
+        "terms": 33
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 7,
+      "component": "A=2",
+      "originalMultiplicity": 4,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "002f2d4093ab7a7a46d464aea4b2d39e6b132cd0aa3819eb113d8fee1cb1fcf7",
+      "baseOrdinaryRule": 5355,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6748,
+        6749,
+        6750,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 6747,
+      "thickRule": 5356,
+      "completeProductRule": 5357,
+      "accumulatedSupportExponent": 156,
+      "closedProduct": {
+        "degree": 44,
+        "sha256": "b53e5c92c468f7ebc50586a3f6dccb522ec66c2d85217e49c82180efeb342036",
+        "terms": 45
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 7,
+      "component": "A=-6",
+      "originalMultiplicity": 4,
+      "rank": 5,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "002f2d4093ab7a7a46d464aea4b2d39e6b132cd0aa3819eb113d8fee1cb1fcf7",
+      "baseOrdinaryRule": 5359,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6748,
+        6749,
+        6750,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 6747,
+      "thickRule": 5360,
+      "completeProductRule": 5361,
+      "accumulatedSupportExponent": 156,
+      "closedProduct": {
+        "degree": 44,
+        "sha256": "b53e5c92c468f7ebc50586a3f6dccb522ec66c2d85217e49c82180efeb342036",
+        "terms": 45
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 8,
+      "component": "A=2",
+      "originalMultiplicity": 2,
+      "rank": 6,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        48,
+        45,
+        46,
+        54
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46,
+        48,
+        54
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "604ec07379e18d9ae10a8fd01082d215f427755b174d6bc49fb86a09dd54b2e2",
+      "baseOrdinaryRule": 6027,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7589,
+        7590,
+        7591,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 7588,
+      "thickRule": 6028,
+      "completeProductRule": 6029,
+      "accumulatedSupportExponent": 168,
+      "closedProduct": {
+        "degree": 66,
+        "sha256": "580a2cca24ca2a0541d78857828cb0855569a2ce5182a5f0e1c2863801633e70",
+        "terms": 67
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    },
+    {
+      "fieldIndex": 8,
+      "component": "A=-6",
+      "originalMultiplicity": 2,
+      "rank": 6,
+      "columnsScanned": 120,
+      "pivotColumns": [
+        42,
+        43,
+        48,
+        45,
+        46,
+        54
+      ],
+      "nonzeroSolutionColumns": [
+        42,
+        43,
+        45,
+        46,
+        48,
+        54
+      ],
+      "literalTargetExponent": 6,
+      "member": true,
+      "residualProfile": "d4eeb548761407756be3b217fc252687dee35330091d5cf55d8140555fcd2c99",
+      "residualCoordinateTermCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targetNormalProfile": "604ec07379e18d9ae10a8fd01082d215f427755b174d6bc49fb86a09dd54b2e2",
+      "baseOrdinaryRule": 6031,
+      "actualEtaDenominator": {
+        "degrees": [
+          6,
+          0,
+          0
+        ],
+        "sha256": "3f65272d16930a93e58d07c875990ab23e1cbfb3e2478544fb6da00f2a95677f",
+        "terms": 4,
+        "totalDegree": 6
+      },
+      "actualBaseUnit": {
+        "degrees": [
+          12,
+          3,
+          7
+        ],
+        "sha256": "169226430c832246ebb5bdfc3e939a8af1bc1b86a1df1acf475c4b7f72eac920",
+        "terms": 84,
+        "totalDegree": 19
+      },
+      "allTwentyRawTagNodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7589,
+        7590,
+        7591,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phiCofactorNode": 7588,
+      "thickRule": 6032,
+      "completeProductRule": 6033,
+      "accumulatedSupportExponent": 168,
+      "closedProduct": {
+        "degree": 66,
+        "sha256": "580a2cca24ca2a0541d78857828cb0855569a2ce5182a5f0e1c2863801633e70",
+        "terms": 67
+      },
+      "retainedOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      }
+    }
+  ],
+  "final": {
+    "result": "ENTIRE_U_V_ZERO_ORIGINAL_311_FACE_ORDINARY_CLOSED",
+    "fullQQFactorCount": 9,
+    "components": [
+      {
+        "Fopen": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "name": "A=2",
+        "ordinaryRule": 6034,
+        "supportExponent": 168,
+        "wholeComponentClosed": true
+      },
+      {
+        "Fopen": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "name": "A=-6",
+        "ordinaryRule": 6035,
+        "supportExponent": 168,
+        "wholeComponentClosed": true
+      }
+    ],
+    "jointNecessaryCover": {
+      "degree": 0,
+      "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+      "terms": 1
+    },
+    "finalOriginalRecoveryRule": 6036,
+    "finitePolynomialDAG": {
+      "fullPolynomialLeaves": 4423,
+      "nodes": 7622,
+      "rules": 6037,
+      "sha256": "27277fcf247b367a073a3fa6ad112b709fa78d71f9d7dd94de709f6bd79b9ac4"
+    },
+    "completeRuntimeValueCounts": {
+      "actualDAGDenominatorReturns": 3366,
+      "actualInputModulusCofactors": 936,
+      "actualLocalExpandedNormalReturns": 2592,
+      "completeProductReturns": 18,
+      "fieldCertificates": 2592,
+      "full120ScanRecords": 18,
+      "normMinorRecords": 64,
+      "ordinaryBases": 18,
+      "originalMultiplicityReturns": 18,
+      "pureEtaPaidDenominatorReturns": 423,
+      "wholeFieldInverseBezoutRecords": 72
+    },
+    "statistics": {
+      "actualEtaDenominatorReturns": 3366,
+      "actualNumDenReturns": 40,
+      "completeColumnReturns": 0,
+      "componentFinalReturns": 2,
+      "exactBivariateProducts": 1439487,
+      "fieldAccumulatedReturns": 18,
+      "fieldBaseReturns": 18,
+      "fieldColumns": 2160,
+      "fieldDivisions": 184,
+      "fieldInputModulusReturns": 936,
+      "fieldInverses": 72,
+      "fieldMonicReturns": 1062,
+      "fieldProductReturns": 225,
+      "fieldScans": 2160,
+      "fieldThickReturns": 18,
+      "finiteProducts": 0,
+      "fixedTargetReturns": 0,
+      "modelSourceReturns": 8,
+      "monicDivisionReturns": 6,
+      "normAdjugateRows": 6,
+      "normMatrixColumns": 6,
+      "normMinorReturns": 64,
+      "normNecessaryCoverReturns": 1,
+      "normOrdinaryRawReturns": 20,
+      "ordinaryRawDAGReturns": 0,
+      "originalRawValuesFormed": 40,
+      "paidDenominatorReturns": 58,
+      "paidFactorDivisions": 319,
+      "physicalDefinitionReturns": 73,
+      "pivotBasisReturns": 0,
+      "wholeColumnScans": 0,
+      "wholeQQFactorProducts": 1
+    },
+    "seconds": 31.858005946,
+    "recoveryProofLayerIsSeparateFromNormalizedMachineReturns": true,
+    "oldGenericEtaS6TargetWasNeverInvoked": true
+  },
+  "stageChronology": [
+    {
+      "stage": "START",
+      "seconds": 0.014764904999999828
+    },
+    {
+      "stage": "ALL_PAID_SOURCE_LEVEL_RECOVERY_DENOMINATORS_RETURNED",
+      "seconds": 0.07177372599999998
+    },
+    {
+      "stage": "COMPLETE_TWENTY_TRUE_ORIGINAL_VALUES_AND_ACTUAL_DEN_FORMED",
+      "seconds": 0.12387247000000201,
+      "component": "A=2"
+    },
+    {
+      "stage": "COMPLETE_TWENTY_TRUE_ORIGINAL_VALUES_AND_ACTUAL_DEN_FORMED",
+      "seconds": 0.13254041800000138,
+      "component": "A=-6"
+    },
+    {
+      "stage": "BOTH_WHOLE_CURVATURE_COMPONENTS_ALL_FORTY_ORIGINAL_VALUES_READY",
+      "seconds": 0.1326664120000025
+    },
+    {
+      "stage": "BOTH_MONIC_MODEL_RELATIONS_RETURNED_TO_ALL_TWENTY_REAL_NUM_LABELS",
+      "seconds": 0.15012201000000047
+    },
+    {
+      "stage": "COMMON_N2_WHOLE_SIX_MULTIPLICATION_MATRIX_FORMED",
+      "seconds": 0.43285320600000077
+    },
+    {
+      "stage": "NEW_COMMON_N2_NORM_ADJ_ALL_MODEL_DEN_RAW_ORDINARY_COVER_RETURNED",
+      "seconds": 1.1415641250000022
+    },
+    {
+      "stage": "ENTIRE_NORM_QQ_FACTORIZATION_ALL_FACTORS_ORIGINAL_MULTIPLICITIES_RETURNED",
+      "seconds": 1.1435065530000017
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 1.2539111940000005,
+      "fieldIndex": 0
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 3.4375424740000042,
+      "fieldIndex": 0
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 3.621628242,
+      "fieldIndex": 0,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 3.6862886099999983,
+      "fieldIndex": 0,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 3.687040029000002,
+      "fieldIndex": 0,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 3.7080375930000002,
+      "fieldIndex": 0,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 3.7207730760000004,
+      "fieldIndex": 0,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 3.7214399180000015,
+      "fieldIndex": 0,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 3.8377742620000035,
+      "fieldIndex": 1
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 6.208773270999998,
+      "fieldIndex": 1
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 6.403974355999999,
+      "fieldIndex": 1,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 6.474459150999998,
+      "fieldIndex": 1,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 6.475417306000004,
+      "fieldIndex": 1,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 6.504582116999998,
+      "fieldIndex": 1,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 6.522788713000004,
+      "fieldIndex": 1,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 6.523620221999998,
+      "fieldIndex": 1,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 6.639541860999998,
+      "fieldIndex": 2
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 8.950828676,
+      "fieldIndex": 2
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 9.133007073999998,
+      "fieldIndex": 2,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 9.203362538,
+      "fieldIndex": 2,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 9.204360107,
+      "fieldIndex": 2,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 9.226505992,
+      "fieldIndex": 2,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 9.248052511000004,
+      "fieldIndex": 2,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 9.248823156,
+      "fieldIndex": 2,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 9.367612137000002,
+      "fieldIndex": 3
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 11.859849523999998,
+      "fieldIndex": 3
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 12.053444692,
+      "fieldIndex": 3,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 12.134558509000001,
+      "fieldIndex": 3,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 12.135682863,
+      "fieldIndex": 3,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 12.159335997,
+      "fieldIndex": 3,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 12.187091142,
+      "fieldIndex": 3,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 12.188004573,
+      "fieldIndex": 3,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 12.310673195,
+      "fieldIndex": 4
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 14.950034704000004,
+      "fieldIndex": 4
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 15.172353381,
+      "fieldIndex": 4,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 15.269276539000003,
+      "fieldIndex": 4,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 15.270583584,
+      "fieldIndex": 4,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 15.305077271999998,
+      "fieldIndex": 4,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 15.341693294000002,
+      "fieldIndex": 4,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 15.342773246,
+      "fieldIndex": 4,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 15.461842770000004,
+      "fieldIndex": 5
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 18.110502491,
+      "fieldIndex": 5
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 18.340597633999998,
+      "fieldIndex": 5,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 18.440848571000004,
+      "fieldIndex": 5,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 18.442284664,
+      "fieldIndex": 5,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 18.473383156000004,
+      "fieldIndex": 5,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 18.511733103000005,
+      "fieldIndex": 5,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 18.512806476999998,
+      "fieldIndex": 5,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 18.631573375000002,
+      "fieldIndex": 6
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 21.329497146999998,
+      "fieldIndex": 6
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 21.640007645000004,
+      "fieldIndex": 6,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 21.738096879000004,
+      "fieldIndex": 6,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 21.739632332,
+      "fieldIndex": 6,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 21.780365089,
+      "fieldIndex": 6,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 21.822468432,
+      "fieldIndex": 6,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 21.823681093000005,
+      "fieldIndex": 6,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 21.953177402999998,
+      "fieldIndex": 7
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 24.793963948,
+      "fieldIndex": 7
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 25.040906858,
+      "fieldIndex": 7,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 25.164822531,
+      "fieldIndex": 7,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 25.166646863000004,
+      "fieldIndex": 7,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 25.202794179999998,
+      "fieldIndex": 7,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 25.254631293000003,
+      "fieldIndex": 7,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 25.256034059,
+      "fieldIndex": 7,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_ALL_FORTY_NUM_DEN_AND_ALL_SUPPORT_MODEL_MODULUS_COFACTORS_RETURNED",
+      "seconds": 25.373765681000002,
+      "fieldIndex": 8
+    },
+    {
+      "stage": "FIELD_BOTH_COMPONENTS_ALL_240_ORDINARY_COLUMNS_RETURNED_BEFORE_TARGETS",
+      "seconds": 30.757407451,
+      "fieldIndex": 8
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 31.393298110000003,
+      "fieldIndex": 8,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 31.607241863,
+      "fieldIndex": 8,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 31.609180689,
+      "fieldIndex": 8,
+      "component": "A=2"
+    },
+    {
+      "stage": "FIELD_COMPONENT_COMPLETE_120_SCAN_AND_UNIQUE_S6_TARGET_RETURNED",
+      "seconds": 31.714871695,
+      "fieldIndex": 8,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ALL_TWENTY_ACTUAL_DEN_RAW_ORDINARY_BASE_RETURNED",
+      "seconds": 31.798858255,
+      "fieldIndex": 8,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FIELD_COMPONENT_ORIGINAL_MULTIPLICITY_AND_COMPLETE_PRODUCT_RETURNED",
+      "seconds": 31.800584414,
+      "fieldIndex": 8,
+      "component": "A=-6"
+    },
+    {
+      "stage": "COMPONENT_FINAL_NEW_NORM_ALL_FIELDS_ORIGINAL_MULTIPLICITIES_ORDINARY_RETURN",
+      "seconds": 31.80832384,
+      "component": "A=2"
+    },
+    {
+      "stage": "COMPONENT_FINAL_NEW_NORM_ALL_FIELDS_ORIGINAL_MULTIPLICITIES_ORDINARY_RETURN",
+      "seconds": 31.815740681999998,
+      "component": "A=-6"
+    },
+    {
+      "stage": "FINAL_NEW_NORM_ALL_ETA_FIELDS_BOTH_CURVATURES_FULL_ORIGINAL_RETURN",
+      "seconds": 31.858005946
+    }
+  ],
+  "staticReview": {
+    "sourceBlob": "c1a5187d9f1094bccc29004c81160f019002ef4a",
+    "sourceSHA256": "3d3b7b4622966e1ac95d2aa949e8e0c02ee8936105295f5f850198e390da0d33",
+    "sourceBytes": 84493,
+    "sourceLines": 2045,
+    "inputBlob": "0bc430ffc4630419abb429ea315a86cf4d275a1b",
+    "inputSHA256": "69d8224c4fb9203885880652bd18e0cdf1e6c2a520248657cdc864d13fb1180b",
+    "inputBytes": 38905,
+    "inputLines": 903,
+    "allSourceAndInputRead": true,
+    "newLaplaceAdjSixRowsAndOrdinaryNormChecked": true,
+    "wholePhiFieldsAnd104Inputs240ColumnsChecked": true,
+    "all120ScansAndSingleS6PerComponentChecked": true,
+    "actualPhiModelDENAndDAGReturnsChecked": true,
+    "originalMultiplicityClosedProductAndNormTerminalChecked": true,
+    "firstShared120s1GiBOuter135": true,
+    "oldGenericS6EntryAbsent": true,
+    "mathExecution": 0,
+    "rootMetadataHashesConfirmed": true,
+    "APIReferenceBlob": "755084002d7cde8baa12e652c74f4507baec361c",
+    "APIReferenceLines": "1079–1093",
+    "previousSourceBlob": "92f826b425e5e345e899a01ac202fa646d86b2ab",
+    "previousInputBlob": "b3a1d4c221aeb1789c1888056349c6c0a68dacaf",
+    "preFirstTypeWrapperOnlyChecked": true,
+    "independentReview": {
+      "agent": "r150_open_geometry",
+      "newSourceLines": "995–2045",
+      "targetedSourceLines": [
+        "480–538",
+        "571–646",
+        "662–994"
+      ],
+      "inputLines": "377–827 (§7–11)",
+      "mathExecution": 0,
+      "noBlockingIssue": true
+    }
+  },
+  "scope": {
+    "ordinaryConclusion": "1 belongs to I_311 + (u,v), on the exact current original all-unit rank-H5 3+1+1 graph",
+    "bothOriginalCurvaturesRetained": true,
+    "allFactorMultiplicitiesRetained": true,
+    "rawPolynomialLeavesRetainedInRuntime": true,
+    "globallyExpandedHighPowerMultipliersClaimed": false,
+    "noUnreturnedRegisteredStage": true,
+    "entire311OrISPClaimedComplete": false,
+    "metadataOnlyNoNewMathematicalExecution": true
+  }
+}
