@@ -52,6 +52,10 @@ C19官档15411233184；两个零增后继/全部旧有序肩峰沿open，五源�
 
 [新厚转带闭族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)另选固定初g，L=.78/r=.212/R=.105/σ=2⁻³⁰/a0=.03，同族严格D<.993、全时reach≥.102、δmat>.313、δE>.10；母形应变>1.1，尚须完整同g修形，未完成。
 
+[完整中央开带等距反标](results/R938-a-full-isometric-material-band-on-the-turned-strip.md)保持该厚母族全像/reach，同固定初g上|y|≤.008全时三Gram精确、δmat>.383；仅弯.03→.10仍有δE>0。肩/侧/时变y的全g尚待实际XYZ修，不当完成。
+
+厚条完整强弯6源仅派direct_strong：同一新初g、71标量窗×XYZ、真全时双工网/独网/全序球/双O3。窄领大材料相位的.07受限修形已由短内蕴弦矛盾停派，开带定理本身保留；新全侧方案须处理穿侧壳短路，不能只扩大截止。
+
 ## 持续工作
 
 尚无合格闭族；全3Gram/两谱/全序两号球/真实初D/两手性材料幅/独立δE须同一全时实体，有限样本非连续证明。继续逐结论CLI推送及每pull规则检查，QUEUE进行中。
