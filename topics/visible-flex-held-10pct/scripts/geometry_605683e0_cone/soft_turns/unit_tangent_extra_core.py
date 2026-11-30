@@ -55,12 +55,15 @@ def main(a):
     # The selection metric is the full material H1 norm of the true tangent phase.
     K=np.vstack((Dt/np.sqrt(Nu),Dk/np.sqrt(Nu),1e-7*np.diag(sp)))
     Zp=np.vstack((Vp,np.eye(ex)));S=K@Zp;low=np.r_[base[-m:],np.zeros(ex)]
-    h=np.linalg.lstsq(S,-K@low,rcond=5e-14)[0]
+    U,singular,vt=np.linalg.svd(S,full_matrices=False)
+    if singular[-1]<1e-14*singular[0]:raise ArithmeticError("Unresolved physical kernel singular values "+repr(singular))
+    h=vt.T@(-(U.T@(K@low))/singular)
     d=np.r_[base+null@h,h]
-    A=S.T@K
+    # Use the left singular vectors directly. S.T@K would square the conditioning
+    # before selecting the very same physical H1 chart.
+    A=U.T@K
     Q,_=np.linalg.qr(A.T);anchor=Q.T
-    if np.max(abs(anchor@d[-L:]))>2e-7 or abs(J[:-ex]@d+F0).max()>2e-8:
-        raise ArithmeticError("True physical least-norm direction failed its gauge")
+    first_gauge=float(abs(anchor@d[-L:]).max());first_res=float(abs(J[:-ex]@d+F0).max())
     def bc2(ya,yb,P):return np.r_[bc(ya,yb,P)[:-ex],anchor@(P-p)]
     def bj2(ya,yb,P):
         ba,bb,cp=bj(ya,yb,P);cp[-ex:]=anchor
@@ -68,7 +71,13 @@ def main(a):
     next_data=assemble(bc2,bj2);F2,J2=next_data(y,p,True)
     dz=splu(J2).solve(-F2)
     dj=float(abs(dz-d).max()/max(1.,abs(d).max()))
-    if dj>3e-5:raise ArithmeticError("Transverse chart and full sparse BVP disagree")
+    original_check=float(abs(J2@dz+F2).max());final_gauge=float(abs(anchor@dz[-L:]).max())
+    details=dict(kernel_singular_values=singular.tolist(),original_linear_residual=original_check,final_gauge=final_gauge,
+                 reduced_gauge=first_gauge,reduced_native_residual=first_res,full_to_reduced=dj)
+    print(json.dumps({"actual_orthogonal_chart":details}),flush=True)
+    write(a.out/"orthogonal-chart.json",details)
+    if dj>3e-5 or original_check>2e-8 or final_gauge>2e-7:raise ArithmeticError("Transverse chart or native solve disagrees "+repr(details))
+    d=dz
     rng=np.random.default_rng(60568318);dp=rng.normal(size=L);dy=np.zeros_like(y)
     dp[:m]=0.;dd=np.r_[dy.ravel(order="F"),dp];Jd=J2@dd;fd=[]
     for h0 in (3e-7,1e-7):

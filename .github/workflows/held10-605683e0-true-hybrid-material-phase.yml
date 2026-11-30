@@ -99,7 +99,7 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/rings
-      - name: Verify the entire implicit Jacobian and solve the unforced physical BVP
+      - name: Verify the orthogonal physical H1 chart and solve the unforced whole BVP
         uses: actions/github-script@v8
         with:
           script: |
