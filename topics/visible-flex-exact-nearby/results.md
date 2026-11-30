@@ -189,3 +189,5 @@
 - [R156：正根均值荷及完整源项对偶](results/R156-positive-root-mean-charge-and-whole-source-dual.md)：原4650完整Gram与同mask的新有理计算，q根=.5、whole>.00488912、joint4.70032；完整mean/root/high及原selectedheight保，未授残差零或96腰逆。
 
 - [R153：静开握片的真实三次共振与几何径向控制](results/R153-cubic-resonance-design-with-open-grip-and-geometric-controls.md)：全非零算术seed和实际三次商c₂m²+c₁m+O(1)，连续主/有界additive控制来自真实双极参考面，R152闭合mean；仅三阶设计jet，非有限fixedmetric族。
+
+- [R157：实际有限幅度主特征四周期](results/R157-finite-arithmetic-characteristic-four-cycle.md)：真实metric scalar IFT、turn和反演给四site精确闭合及第四导数1，不需εm小；尚不授wave振幅、全算子或有限等距族。

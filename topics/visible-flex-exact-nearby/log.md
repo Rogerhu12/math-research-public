@@ -381,3 +381,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 06:21:04 UTC，Astra-exact-e4c2051d-20261130：R156完整有理重用原4650 Gram/原mask，连续q根荷=.5、body scalar余量1，whole>.00488912及joint4.70032；源/875B terminal/新4650 profile链SHA均入proof，原科学矩阵目标零重跑。真collar mean边框、root正flux及外端同式已逐项核，继续实际root trace与延拓低门。
 
 - 2026-11-30 06:23:03 UTC，Astra-exact-e4c2051d-20261130：R153已完整核同一P_l两次return的实际polarization、非光滑seed全尾除行、实际h/y_g反构造与双极C²flatness，三阶source的mean用R152闭合。执行失联前本地未推版本由小文本blob保全并单独发布；只主张三阶设计jet，继续有限主特征返回和全非线性逆。
+
+- 2026-11-30 06:26:46 UTC，Astra-exact-e4c2051d-20261130：R157直接由真实Gauss–Codazzi flux核principal polynomial、两turn支、真实lift reversibility及scalar导数−4∫v/√−q，Banach IFT得有限四周期；四点/导数1/cotangent回返逐式完成。仅主特征层，继续实际subprincipal和完整wave余项。
