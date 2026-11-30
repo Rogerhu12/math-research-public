@@ -39,7 +39,14 @@ def main():
     space = dict(continuation.__dict__)
     exec(compile(source.replace(patch, 'return env["Field"]'), __file__, "exec"), space)
     field = space["actual_field"](None)
-    if not callable(field.original_jets) or not callable(gram.bounds):
+    observer_source = inspect.getsource(continuation.prod.independent_observer)
+    end = 'return env["Observer"](F)'
+    if observer_source.count(end) != 1:
+        raise ArithmeticError("The physical observer construction has changed")
+    space = dict(continuation.prod.__dict__)
+    exec(compile(observer_source.replace(end, 'return env["Observer"]'), __file__, "exec"), space)
+    observer = space["independent_observer"](None)
+    if not callable(field.original_jets) or not callable(observer.covectors) or not callable(gram.bounds):
         raise ArithmeticError("Physical field or continuous consumer unavailable")
     guards = load("3f95_strong_99958_signed_guard_fixture").fixture(continuation)
     green = continuation.green.fixture(continuation)

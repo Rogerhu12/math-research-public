@@ -30,6 +30,14 @@ prod=read.prod
 marked_fix=prod.load("3f95_strong_99958_marked_generator", "b2291dae53bab8519015c6076b7f966bbfe1fde37adfef941d5bab0cdda33934")
 marked_fix.install(prod.step)
 legacy=prod.legacy
+# inspect.getsource(class) consults sys.modules. The historical scientific
+# loader constructed this module without registering it. Bind its verified
+# source before assembling either the physical Field or its Observer.
+if (Path(legacy.__file__).resolve()!=ROOT/"3f95_strong_99958_fixed_chart_step.py"
+        or prod.digest(Path(legacy.__file__))!=prod.canon.HIST
+        or legacy.Field.__module__!=legacy.__name__ or legacy.Observer.__module__!=legacy.__name__):
+    raise ValueError("Unexpected historical Field or Observer class source")
+sys.modules[legacy.__name__]=legacy
 ring=module("3f95_strong_99958_ring_centers")
 nest=module("3f95_strong_99958_exact_nesting")
 kernel=prod.load("3f95_strong_99958_sobolev_exchange","d73536eca14d37fc568f3fd13a71840427b1598a6875babb66af00386b9a455d")
