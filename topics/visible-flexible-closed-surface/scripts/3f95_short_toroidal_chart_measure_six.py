@@ -10,6 +10,7 @@ X=importlib.util.module_from_spec(sp);sp.loader.exec_module(X);A,B,D=X.A,X.B,X.D
 def main():
  ap=argparse.ArgumentParser(description=__doc__)
  for k in ('archive','manifest','data','out','position','searched'):ap.add_argument('--'+k,type=Path,required=True)
+ ap.add_argument('--signed-energy-audit',type=Path)
  o=ap.parse_args();o.kind='pairs';o.out.mkdir(exist_ok=False)
  p=X.init(o);spdir=o.archive/'spectral-pairs'
  s=json.loads((spdir/'actual-torus-spectral-96.json').read_text())
@@ -51,6 +52,14 @@ def main():
   if abs(st[0.][0]-before[idx]['gram'])>3e-12:raise ArithmeticError(('Changed actual matched parent',name,st[0.],before[idx]))
   print(json.dumps(dict(stage='six_grid_actual_nonlinear_check',grid=name,old=st[0.][0],full=st[1.][0],K=st[1.][2],violation=st[1.][1])),flush=True)
  eligible=[a for a in alphas if a and np.all(np.abs(measured[a])<bound) and all(x['gram']<y['gram'] and x['violation']==0 for x,y in zip(rows[a],rows[0.]))]
+ extra=None
+ if o.signed_energy_audit:
+  extra=json.loads(o.signed_energy_audit.read_bytes());tab=extra['trials'];cap=float(extra['physical_bound'])
+  if (extra['target']!=p.frozen.identity or extra['parent']!=p.result['selected_field'] or extra['candidate']!=possha or
+      extra['candidate_coefficient']!=D.arrsha(co) or cap!=max(1e-6,float(extra['baseline'])) or
+      set(tab)!={str(v) for v in alphas} or float(tab['0.0']['full_matrix_obstruction'])!=float(extra['baseline'])):
+   raise ValueError('The nonlinear two-rim energy audit belongs to another actual position')
+  eligible=[v for v in eligible if tab[str(v)]['admissible'] and float(tab[str(v)]['full_matrix_obstruction'])<cap]
  a=min(eligible,key=lambda k:max(x['gram'] for x in rows[k])) if eligible else 0.;c=a*co
  np.savez(o.out/'selected.npz',c=c,shape=c.shape,target=p.frozen.identity,parent=p.result['selected_field'],position=possha,coef=D.arrsha(c))
  sc=dict(source=A.sha(Path(__file__)),parent=p.result['selected_field'],input=possha,train_result=A.sha(o.searched),target=p.frozen.identity,
@@ -59,6 +68,10 @@ def main():
   numerical_quadrature=[257,145],before=baseline.tolist(),accept_abs_below=bound.tolist(),
   by_factor={str(v):measured[v].tolist() for v in alphas},selected=measured[a].tolist(),
   checked_position_coefficient=D.arrsha(c),strict_with_floor=bool(a and np.all(np.abs(measured[a])<bound)))
+ if extra is not None:
+  sc['final_marked_energies']=dict(receipt=A.sha(o.signed_energy_audit),baseline=extra['baseline'],bound=cap,
+   selected=tab[str(a)]['full_matrix_obstruction'],checked_position_coefficient=D.arrsha(c),
+   resolution=extra['resolution'],modes=extra['modes'],passed=bool(a and tab[str(a)]['admissible'] and tab[str(a)]['full_matrix_obstruction']<cap))
  f=o.out/'result.json';f.write_bytes(B.canonical(sc)+b'\n')
  print(json.dumps(dict(stage='genuine_complete_torus_fixed_goal_comparison',receipt=A.sha(f),**sc)),flush=True)
 if __name__=='__main__':main()
