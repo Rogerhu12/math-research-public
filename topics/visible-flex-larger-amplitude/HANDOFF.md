@@ -172,7 +172,6 @@ root于2026-11-30T18:43:39.191265+00:00在公共Actions临时partial sparse clon
 
 - **153完整实际运行。** source8c3aede8c58910abd34bb45ebedf842cf95bd803/run46484021258；cap/joint/signed真PID3884/2564/2729。cap18:39:32原27873B/Gitb7c51f1d50d893917a38d5ebf8c99f3a0d53c0d0：stage00五步四接受，doubled g=.0025020124924792298/II7.122148925937901；实际末网22347顶点/euler2/单连通且边关联方向0错。完整原152参数/g/源/预算共享，首阶段越过collision不冒ppm/全管，原后缀继续。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 037422276d5a7479bceee636265a900f7bf7afdc
-<!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull 7e16622fb080b258409b283a64c0b789972807e1
 
 - **R1209。** 整.625纵区间的两窗非线性真实两rim射击，两个单位速度/两帽开领六jet与整经线返回准确；真实空间mixed可响应，仍欠全mixed与纵向封口/宏tube，继续自由帽。
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull ec40eab04c02777887e5fc9ec3fe34cbe89063c6
@@ -182,3 +181,4 @@ root于2026-11-30T18:43:39.191265+00:00在公共Actions临时partial sparse clon
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull f39a9fe97b030a573fdf58086d7517ebe3816288
 <!--run153-r1193-whole-fixed-metric-signed-sheets-->153 [实测](notes/run153-r1193-whole-fixed-metric-signed-sheets-46484021258-1.json) 双README真pull 1a23f98f59596a22449a7dfeda5bf1638c31641a
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull b6663a836ca944bc77897dc8265007b5348830c0
+<!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull bb8c1dd71b74544ceafb37eb2bddbbf6db490494
