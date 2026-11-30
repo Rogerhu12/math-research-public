@@ -1,58 +1,51 @@
-# 交接：全XYZ及相对壳位姿继续；真正同g收敛尚未完成
+# 交接：完整同g求解继续；全XYZ与真实相对壳位姿已开放
 
-**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。不得停在阶段报告。R407/R408的全闭有限1ppm定理成立；R409证明保镜像端与厚度的这条限制类不能误差趋零。必须真实释放端态/位姿、或换精确可弯输入继续，不能用旧四层宣告第5条完成。
+**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。用户要求达到全部README标准前持续做；不能在阶段报告结束。私QUEUE已是本会话/2026-11-29进行中，简介3%→10%由974eda63cb1b5c3621548a8488e5e63f6f969dbc成功核实。
 
-完整标准：闭连通C²、C²连续全时嵌入；真实有内H本身diam/D≥.2且固定；全像held/D≥.05、含反射δE>0；全时reach/D≥.1；单一完整g的全部归一E/F/G全时空≤1e−6并同题真实加密到有根据的容差；多真STL各<5MB。完成基础后继续强比例。不用细线凑H、不借固有小缺陷或重设宽松容差。
+完整标准：闭连通C²、全时C²连续嵌入；真实有内H本身diam/D≥.2且逐点固定；全像held/D≥.05、含反射δE>0；全时reach/D≥.1；单一完整g全部归一E/F/G≤1e−6并同题真实加密到有根据的求解容差；多真STL各<5MB。有限原生小缺陷不能充条5，完成后继续更强比例。
 
-前全部身份/命令/失败首先保留在[三网位姿前完整交接](notes/2026-11-30-3f95-handoff-before-three-grid-pose.md)，更早见[释放端态前交接](notes/2026-11-30-3f95-handoff-before-unrestricted-ends.md)、[至R404](notes/2026-11-30-3f95-handoff-through-r404.md)及前链，不重做已登记结论。私QUEUE本会话/2026-11-29进行中早已发布；简介3%→10%已在执行器断开后按§8由974eda63cb1b5c3621548a8488e5e63f6f969dbc成功保存并逐行核实。
+完整早期身份/命令在[本轮前交接](notes/2026-11-30-3f95-handoff-before-cooriented-polynomial.md)、[三网前](notes/2026-11-30-3f95-handoff-before-three-grid-pose.md)、[释放端态前](notes/2026-11-30-3f95-handoff-before-unrestricted-ends.md)及前链；不重做已登记结论。
 
-## 1. 已证四个同69d全时实体
+## 1. 当前正在真实计算的完整输入
 
-[R407](results/R407-unequal-packets-whole-one-part-per-million.md)原生69d46e4e2fed01107898f8d8c40547b06c911d81c83733b61d30fd2e83f97b41：θ=.0406、w=.0097、正四复幅(1,−i,.673i,−.673)、a平段.111/外端.420，新静壳顶(±.425,±.04),(0,.699)。真实H为|x|≤.1109999、y∈[.00465,.00505]。完整g是此原生48准确相位平均，静部原第一形式，后继不得重求均值。
+**根run46459172755/job141990352016进行中。** 新真实父为strong的有限振幅多项式闭翼，源3f95_strong_unequal_packet_cooriented_polynomial.cjs@6d7145d51415363c6152629fad8f4ce5e964e25c，SHA1483a7b2c312b24854e846fbcf36cbf5b2d9f8644370487901ae381a0ed9f0ff；degree4/order5，六jet由此实际位置解析求导，不能混此前5c9d有限差分实体。其父依赖first_moment SHA4973f98798a7c269d8697cd0e30d32a3aa7915dfbf43205a737113eb65fcd2c2。原69d准确48相完整g未改。
 
-[R408](results/R408-four-actual-packet-positions-three-strict-global-refinements.md)真实嵌套增量全链（下列乘1e−7）：
+新父完整95×845×17观察：444278个K_g>1e−9材料点×相均保持预选符号，完整峰约6.0652e−6、K样点8.94068、support样点.1123233。**12个开斜段只用11个符号标签，不是11个连通片。** 这是观察，不冒全域或准确等距。保原(n,b)时有172点的Gauss纵曲率要求超9.033，且taper内握持纬带的负K不能一直锁Pyy=0；根完整XYZ可改这些量。strong另取floor=.008的新实体消掉样点超曲率，未偷换当前父。
 
-| 实际实体 | 自己真点L | 自己全域U |
-| --- | ---: | ---: |
-| 原生69d | 9.65245856 | 9.94201521 |
-| 加d133 | 9.50391763 | 9.64840477 |
-| 再加cd1e | 8.83534899 | 9.39982378 |
-| 再加34a2 | 7.76979618 | 8.46478181 |
+根源3f95_root_cooriented_free_grip_pose.py@ea7c80e302394672c3a3b827d7b63db6ac535a8c，配cooriented_multigrid_pricing；workflow2b0af52c6c6897ea2fb93f91a6da84354d3d0df2。两张全跨网fit，6请求步/24交换轮，第三独立网；当前尚未读到接受日志，不报假步数。真实H外所有signed x/y、XYZ、常/cos/sin时槽开放；x结含全部原taper/七次样条结，横网含512新曲线单元中点。只锁真正H，不锁其外延纬带。
 
-三子分别6、8、3真实接受，顺序叠加，不能单独使用后增量。各自新法管均付；末K<8.962818、r=.1107、D<1.106547761、reach/D>.1000408694、held/D>.0501374244、H/D>.2006237850、端体积差>1.5550941e−6。[独立体积/网格说明](notes/2026-11-30-3f95-short-unequal-metric-mesh-volume-audit.md)另给δE/D>2.0423e−8，含反射。
+另有共平移hkT：整个H上恒T、全外界两jet为零；最终先减T，再按本父真实握心/−θcos t注册。壳相对H因此真实移动，R411指定端弦不再硬夹。T窗扩至全横宽，C0控制门5e−4，曲率实际观察门9.025；这些不冒全域法管。新真实远底点(.0,.70960,−2h)给held线性下界，接下来也纳入实际接受条件。
 
-实际字段在持久workspace的checkpoints/unequal-9-12-4/peak-06.npz（d133c2a7753945b47078cb54aee998cb0ac0f8022ebf8dcb82679f49c231f7c0）、unequal-13-18-6/peak-08.npz（cd1e6541ba3004f9b7f4f2884008b160e31d0b089acd8738bfec5a618634a068）、unequal-decoupled-11-15-6/phase-03.npz（34a265c54e87023873702caa88b617464c38b6baf35cd0679007d3196e9e6585）。
+short独立以同新多项式父的真系数作准确G+双矩闭合、真实X/角控制；不用旧FD导数。首350全步E约6.05→5.28e−6但曲率9.0717，半步K9.0028；旧保守held门拒，未报接受。最新受保护角和真实远点守卫运行继续。前R412双矩991df8三个真步、第4网9.45381e−7的身份和失败均在[实际观测稿](notes/2026-11-30-3f95-short-nonreflected-longitudinal-turning-observations.md)。
 
-原生R407的三STL已交付ZIP 3c040620e916b866bf9acf9824de3dade332cc81985c95e41710a67a319fe1e1。末34a2三STL在/tmp/3f95-unequal-34a2-frames，各3964284B，SHA26dc413c/21f56f08/effc9b0b，完整SHA见R408；正式H内65顶点同字，较大平握片201共注册顶点，不混数。此末ZIP尚未交付，环境恢复后补。原phase_newton/local_gram/mesh_frames三个精确源仍在strong-dev持久盘待恢复上传，不能以重写版冒原SHA。
+## 2. 已付有限族和纠正后的完整直径
 
-## 2. 新限制与真正继续的自由度
+[R407](results/R407-unequal-packets-whole-one-part-per-million.md)/[R408](results/R408-four-actual-packet-positions-three-strict-global-refinements.md)四个同69d实体的全域U依次9.94201521、9.64840477、9.39982378、8.46478181（×1e−7），三子U均低于直接父真实点L。全g是原69d46e4e2fed01107898f8d8c40547b06c911d81c83733b61d30fd2e83f97b41的48准确相位平均，后继不可重新取均值。
 
-[R409](results/R409-elliptic-patch-and-stable-reflected-end-obstruction.md)实证原48g在(63/250,6/625)的K∈[.0203052957,.0306487640]。R^144原相六jet有向核45430183，24格stdout2e840860。C²精确路径不能在该椭圆盘翻转II定号；对近似族，固定弦高、reach给法向Lipschitz、二维余子式弱连续及局部CDLS Cor1.9排除保反射端且误差趋零。闭球的固定面积与reach/D≥.1自动给统一绝对reach。没有有效数值地板，不否定四个有限1ppm实体，不排其它端态。
+**原五边形直径漏矩形对角已直接修正。** 旧2A不能替代sqrt(.85²+.08²)。新有向4096胞联合quarter/水平界给同实际四实体D≤1.105771121681388553777456，完整正文更正8b32259d/d53aa814，源4d7727f2、SHA dc0074b4988b6cbeeefa2c5f5c602889fe802238da05cb207491ad4e9f53a450。根已全文读差异和消费者并驻V8实际重跑。原reach.1107及held>.05547945保留，故reach/D>.10011113、held/D>.05017263、H/D>.20076469；旧计算回执只留身份，其直径论证已替换。新父必须用自己的端握心计held，不借原位值。
 
-[R411](results/R411-quantitative-fixed-grip-shell-pose-chord-obstruction.md)进一步在原H点(.110999,.005)与壳点(.420,.005)给固定相对位姿的完整Gram地板≥1.05975107557e−8；与reach、时间反射无关。仅加原XY偶/Z奇频率无用，单开时间而硬夹外壳也不够。
+原生R407三STL已交付ZIP 3c040620e916b866bf9acf9824de3dade332cc81985c95e41710a67a319fe1e1。R408末34a2三STL各3964284B，正式H内65顶点逐字同，较大平握片201点；ZIP仍待环境恢复交付。三真实字段顺次在workspace/checkpoints/unequal-9-12-4/peak-06.npz（d133c2a7）、unequal-13-18-6/peak-08.npz（cd1e6541）、unequal-decoupled-11-15-6/phase-03.npz（34a265c5），不能单独用末增量；全SHA见前H/R408。
 
-[R412](results/R412-exact-transverse-nonreflected-packet-sphere.md)是原48g上的新真闭族：全G准确，中央/静壳完整g准确，自己K<9.025、r=.1107、D<1.106531406及真实H/held/δE全付。由真实握心与−βcore(t)cos t注册。(.252,.0096)全时IIyy<0，但(.252,.009594)仍K_g>.01511且两端II异号，未排全部椭圆障碍，更未证全E/F或收敛。根完整读正式、原法管证明与新邻点附段后已登记。源ff1b3050的SHA3e2bd12f和依赖52cd4853在独稿给全值。
+R408原源码phase_newton（72a1946b）、mesh_frames（983b5717）、local_gram（882a52dc）仍在strong-dev持久盘待恢复后正常上传；其它七个数学消费者均已精确保全。不要拿重写版冒原SHA。
 
-根真正释放完整XYZ、所有cos/sin/常时间槽及原壳相对H平移。共同紧支hkT在整个H恒T，最终先减T再按真实握片注册，故H逐点固定、外壳实际相对移动，原g不变。run46451245400/job141962057324实际只接受1场e29eab65c471e9aec2cc10bb8aea56fb85ef855ae65673525ae5524fb309e611；两fit峰降到9.62743036e−7，但独立第三网从9.65250905e−7升到9.68395427e−7，在(−.3276,.0005623188405797092,π)。不能登记全域下降；第二请求步0接受。源6cbb6f8d与全身份/真双pull见[实际首轮](notes/2026-11-30-3f95-root-full-cartesian-pose-first-actual.md)。
+## 3. 已证明的限制、准确新片及已做数值
 
-后续源3f95_root_unequal_free_grip_pose.py@4f751ce34136b418e04cbda67d2a48b1b1ebd2da明确用三个全跨网共同fit，所有fit网都生成真实梯度列；24轮交换、4请求步，第四网独立观察。run46454703512/job141974373142实际求解已结束，第四网观察中；接受数待日志核实。保持原ff1实际底与原69d目标；新位置逐件重付连续证。旧staged f547仅初始化、旧全网137及unrestricted6ff未接受等完整事实保前交接。
+[R409](results/R409-elliptic-patch-and-stable-reflected-end-obstruction.md)原48g真实正K盘与reach紧性排保反射端的误差趋零；[R411](results/R411-quantitative-fixed-grip-shell-pose-chord-obstruction.md)给固定H–壳相对弦误差≥1.05975107557e−8。两者只排指定限制类。单开时间而保原相对壳位姿不够；任意新输入不能因此称不存在。
 
-strong继续全部正K半包一起定号的实际闭矩角场，当前49振幅×65相根已成，仍须付真II及整度量。short沿精确G的真实X+角自由、全宽两个闭合矩推进；旧175X四网0步、此前三拟合接受但独立网升峰均如实保留。recovery同一个中央准确场已同时解除R411指定弦、使非握三包全时|v|>.0880486并给24条原g准确C²外肩；全相位|IIyy|>.7860207，[R413](results/R413-exact-released-strip-and-quantitative-shoulders.md)已付24肩宽3e−6，未贯通整翼。详[同场弦释放及CK片](notes/2026-11-30-3f95-r262-exact-release-of-unequal-grip-shell-chord.md)和相邻原CK稿。所有这些仍服务完整问题。
+[R412](results/R412-exact-transverse-nonreflected-packet-sphere.md)的G、中央完整g和自身全法管已付，但(.252,.009594)仍端曲率反号。根新三fit源4f751ce3在该父实际4步至1ad706f1bfa7356022114dff5d91483e00793a312da147075257d8f7aee68dd1，前三网末9.50556005e−7，第四9.56150196e−7；第3次在第四网有反弹，不称逐步全域下降。完整真SHA/命令在[根实际首轮及四后继](notes/2026-11-30-3f95-root-full-cartesian-pose-first-actual.md)。不以这一小幅有限改善冒准确收敛，主解已转全支新父。
 
-## 3. 其它固定问题与原R262
+[R413](results/R413-exact-released-strip-and-quantitative-shoulders.md)同原g确切中央八包、两真矩根、原标记弦正裕和24条准确C²肩，定量宽3e−6、K<8.785728已付；根已完整读及实跑有理核。旧第一包原cos端边口仍阻全翼。recovery另造**不同**同g中央，33量化模板、真竖矩和凸横根使所有12斜段全时定号、整握持纬线弦松弛>2.17055e−9；两口各372准确肩宽2e−6、K<8.997623，见[新同场744肩](notes/2026-11-30-3f95-r262-cooriented-exact-marked-strip-and-744-shoulders.md)。其新整.309翼准确G/闭合源0ef5ef63已保存，E/F及全法管仍待，不混局部准确肩与整个翼。
 
-[R405](results/R405-twelve-angular-harmonics-and-same-metric-descent.md)同R394完整初g，675实控a78af728经12步，U .07739998703<直接父L .07823363220；110060352度量+373440几何闭胞0未决，r.273/D<2.71823014、held/H/δE≥.01744299836齐全。原675控制与12轨迹已独立逐位重放。后续经向材料χ保持同g(S,A)，本机任务中断，记录无假接受。
+R405同原R394 g的675控a78af728全U .07739998703及自身厚度/held/H/δE已付；R406独立04b6→db3b全U4.82880577e−5；R410独立796a→1547全U3.53060747e−5，各自完整新几何均登记，仍未容差。其它分支身份/失败全留前交接。
 
-[R406](results/R406-closed-waist-04b6-refinement.md)独立CPU04b6全g→db3b子全U4.82880576847e−5<父L4.82943074107e−5，自己r.370/D<3.690204及全强几何。六/七时谐波各守完整初g，不混有限网与连续峰。[R410](results/R410-fixed-796a-waist-strict-refinement.md)已登记796a/43e52→14+16真步1547，完整U3.53060747029e−5<父L3.53157188758e−5及自身全几何。R397六包root全H Green v2实际6步cf2a5f7d仅有限两网4.45695e−6，自己完整证未付；R401/R404等幅八包是另外2b4f全g，身份保前链。
+## 4. 用户指定原R262、保存和同步
 
-用户指定原R262：24raw、13185query、G6规范9e52284f/G12规范568d2e7d已恢复，77MB原输入在r262-cold-rundata/actual-verified-query-inputs。第三真场33423774保存；第四107456维原方向6e675a86已31+31全部解、J/Jᵀ通过，正规残差1.14030950344e−10、下降斜率−5.93134813398e−23。α1候选归档1de54c41保存；执行器断前原非线性212/244批，不能冒已接受。根/agent不重求大方向，恢复由原detached checkpoint接最后观察，最终自己全证与三STL仍必须实际完成交付。原R262不满足新10%门，恢复与本题主线分开。
+原R262复原不能漏：24raw、13185query、G6规范9e52284f/G12规范568d2e7d已恢复，77MB输入在r262-cold-rundata/actual-verified-query-inputs。第三真场33423774；第四107456维方向6e675a86已31+31解完，J/Jᵀ通过，正规残差1.14030950344e−10、斜率−5.93134813398e−23。α1候选归档1de54c41保存，执行器断前原非线性212/244批，尚不能称接受。恢复从持久checkpoint接最后观察，不重求大方向；之后自身全证与三STL实际交付。原R262未达新10%门，恢复义务与主线同时继续。
 
-## 4. 保存与规则
+workspace=/workspace/scratch/3f95e8cefdcd，正常clones=/tmp/visible-3f95-clones/{public,private}；/tmp可能丢，真实源和大输入在workspace。当前执行器实际No usable execution environment，只按根§8保存小文本API，当前数学计算在真实Actions或有理V8。§15禁数组、全证书、mesh进Git/Release/Actions artifact/cache，仅源、有限控制、参数、run与SHA。H<10KB、md<100KB、topic<200MB。保全eca/391种子末换行区别；新代理遵§16，不添独审/审批门。
 
-workspace=/workspace/scratch/3f95e8cefdcd；正常partial/cone/sparse-index clones=/tmp/visible-3f95-clones/{public,private}。/tmp会丢，工作源/字段留workspace，保全原种子eca与391的末换行身份。当前执行器明确unavailable，exec实际报transport disconnected/recovery timed out，后报No usable execution environment；只按根§8用API小文本，不传数组/证书/mesh。
+恢复立即两仓literal pull --rebase，检查3README差异；认证Git可用一律正常Git，每次推前实际pull，非FF立即pull--rebase重推直到成功，不force。私本地重复QUEUE候选由正常rebase处理。当前API每文件SHA比较并在409后重新读/合并再推，不能覆盖他人。
 
-恢复即两仓实际pull --rebase，读三README差异，私未推的重复3%→10%候选由正常rebase处理；有终端认证一律Git正常push。非快进真实pull重试至成功，不强推。每条结论已单独保存后继续；H<10KB、md<100KB、topic<200MB，§15不把可重算数据放Git/Release/Actions artifacts/cache，只源、有限控制、run和真SHA。用户不要审批停顿，不添独审门。
+最新根直接读的双partial/sparse clone+literal pull：本地公14:43:53 UTC 6f1a634914c28a7a95ebcf71701ba380e190f2b9、私14:43:15 UTC ea22f56e73bdec12eef90c63759cd38bda31b997。**Actions15:49:26 UTC真双pull**：公e8ba367667bfaef83a8bb68ff02b60073924592a、私87c2deeee2131a7c45447e3e6fcb388a277ab81c，3规则实检不变。新run46459172755也已真实双pull/规则步骤success，确切HEAD待完结日志，不能冒API同步。旧已读HEAD在[正常账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)、[故障API账](notes/2026-11-30-3f95-api-fallback-read-heads.md)，至少每小时真pull并读变更。
 
-最新根直接读的双partial/sparse clone+literal pull：本地主机最后公14:43:53 UTC 6f1a634914c28a7a95ebcf71701ba380e190f2b9、私14:43:15 UTC ea22f56e73bdec12eef90c63759cd38bda31b997；公正常Git最后推09b0bcf3d。**Actions真实双pull于15:31:22 UTC成功**：公2daa671f07aac7eb3914e290543aaecdba2e4367、私26eadfb289b3b670c6b041d4719c5da969f7a6d0，三README实检不变；证据run46451245400，非API替代。下一实际双拉不晚于16:31 UTC，当前新job也先真拉两仓。后续API读账与原正常账见[正常拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)、[故障API账](notes/2026-11-30-3f95-api-fallback-read-heads.md)。
-
-规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。变则只读差异立即遵循。新代理遵§16。继续实际任务。
+规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。若变只读差异立即照办。继续实际任务。
