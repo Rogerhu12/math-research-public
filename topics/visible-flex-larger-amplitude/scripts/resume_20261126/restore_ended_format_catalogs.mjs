@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /** Restore the original entire historical formatting manifest from the two fixed
- * Git tree listings and the recorded SHA-256 values. No scientific payload is read.
+ * Git tree listings. Version 2 reads each indicated small UTF-8 JSON source at its
+ * two immutable commits to reproduce its independently recorded SHA-256 values.
  * node restore_ended_format_catalogs.mjs FORMAT-MANIFEST > ORIGINAL-MANIFEST
  */
 import {readFile} from 'node:fs/promises';
@@ -10,7 +11,8 @@ const topic = 'topics/visible-flex-larger-amplitude/';
 const repository = 'Rogerhu12/math-research-public';
 
 async function treeMetadata(oid) {
-  const response = await fetch('https://api.github.com/repos/' + repository + '/git/trees/' + oid + '?recursive=1');
+  const headers = process.env.GITHUB_TOKEN ? {Authorization: 'Bearer ' + process.env.GITHUB_TOKEN} : {};
+  const response = await fetch('https://api.github.com/repos/' + repository + '/git/trees/' + oid + '?recursive=1', {headers});
   if (!response.ok) throw Error('Git tree metadata unavailable: ' + oid + ' (' + response.status + ')');
   const tree = await response.json();
   if (tree.sha !== oid || tree.truncated) throw Error('Incomplete immutable Git tree: ' + oid);
@@ -38,20 +40,76 @@ function expandCatalog(catalog, before, after) {
   return {...catalog, complete_file_map: rows};
 }
 
-export async function historicalFormatBytes(bytes) {
+const mapV1 = 'historical-format-file-map-from-original-and-published-Git-trees-v1';
+const mapV2 = 'historical-format-map-using-original-and-formatted-json-blobs-v2';
+
+function checkWhole(raw, identity) {
+  const sha = createHash('sha256').update(raw).digest('hex');
+  const git = createHash('sha1').update('blob ' + raw.length + '\0').update(raw).digest('hex');
+  if (identity.bytes !== raw.length || identity.sha256 !== sha || identity.git_blob_sha !== git)
+    throw Error('Whole administrative catalog differs from its recorded identity');
+}
+
+async function sourceHash(commit, path, entry) {
+  if (!entry || entry.size >= 100000 || !path.endsWith('.json'))
+    throw Error('Historical source is outside the specified small JSON scope: ' + path);
+  const url = 'https://raw.githubusercontent.com/' + repository + '/' + commit + '/' + path.split('/').map(encodeURIComponent).join('/');
+  let failure;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const response = await fetch(url);
+      if (!response.ok) throw Error('HTTP ' + response.status + ' reading ' + path);
+      const bytes = Buffer.from(await response.arrayBuffer());
+      if (bytes.length !== entry.size || createHash('sha1').update('blob ' + bytes.length + '\0').update(bytes).digest('hex') !== entry.sha)
+        throw Error('Historical source differs from its fixed tree: ' + path);
+      new TextDecoder('utf-8', {fatal: true}).decode(bytes);
+      return createHash('sha256').update(bytes).digest('hex');
+    } catch (error) {
+      failure = error;
+      if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 1000 * (attempt + 1)));
+    }
+  }
+  throw failure;
+}
+
+async function restoreV1(catalog, before, after) {
+  const m = catalog.complete_file_map;
+  const {source_directories, previous_complete_catalog, ...fields} = m;
+  const directories = source_directories.map(relative => {
+    const directory = topic + relative + '/';
+    return Array.from(before.keys()).filter(path => path.startsWith(directory) && !path.slice(directory.length).includes('/'))
+      .sort((a, b) => Buffer.compare(Buffer.from(a), Buffer.from(b)));
+  });
+  const rows = [];
+  for (let start = 0; start < m.rows.length; start += 8) {
+    rows.push(...await Promise.all(m.rows.slice(start, start + 8).map(async ([address, ...extra]) => {
+      const [directory, index] = Array.isArray(address) ? address : [0, address];
+      const path = directories[directory][index];
+      if (!path || !path.startsWith(m.path_prefix)) throw Error('Invalid historical path ordinal');
+      const pair = await Promise.all([sourceHash(catalog.preformat_fixed_commit, path, before.get(path)),
+                                    sourceHash(m.published_commit, path, after.get(path))]);
+      return [path.slice(m.path_prefix.length), ...pair, ...extra];
+    })));
+  }
+  const original = {...catalog, complete_file_map:{...fields, schema:mapV1, rows}};
+  checkWhole(Buffer.from(JSON.stringify(original) + '\n'), previous_complete_catalog);
+  return original;
+}
+
+export async function historicalFormatBytes(bytes, intermediate = false) {
   const catalog = JSON.parse(bytes.toString('utf8'));
   const map = catalog.complete_file_map;
-  if (map?.schema !== 'historical-format-file-map-from-original-and-published-Git-trees-v1') return bytes;
+  if (![mapV1, mapV2].includes(map?.schema)) return bytes;
   const [before, after] = await Promise.all([treeMetadata(map.original_topic_tree), treeMetadata(map.published_topic_tree)]);
-  const original = Buffer.from(JSON.stringify(expandCatalog(catalog, before, after)) + '\n');
-  const digest = createHash('sha256').update(original).digest('hex');
-  const blob = createHash('sha1').update('blob ' + original.length + '\0').update(original).digest('hex');
-  if (original.length !== map.original_catalog.bytes || digest !== map.original_catalog.sha256 ||
-      blob !== map.original_catalog.git_blob_sha) throw Error('Whole original formatting manifest identity differs');
+  const first = map.schema === mapV2 ? await restoreV1(catalog, before, after) : catalog;
+  if (intermediate) return Buffer.from(JSON.stringify(first) + '\n');
+  const original = Buffer.from(JSON.stringify(expandCatalog(first, before, after)) + '\n');
+  checkWhole(original, map.original_catalog);
   return original;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  if (process.argv.length !== 3) throw Error('Supply one historical formatting manifest');
-  process.stdout.write(await historicalFormatBytes(await readFile(process.argv[2])));
+  if (process.argv.length !== 3 && !(process.argv.length === 4 && process.argv[3] === '--intermediate'))
+    throw Error('Supply one historical formatting manifest and optionally --intermediate');
+  process.stdout.write(await historicalFormatBytes(await readFile(process.argv[2]), process.argv[3] === '--intermediate'));
 }
