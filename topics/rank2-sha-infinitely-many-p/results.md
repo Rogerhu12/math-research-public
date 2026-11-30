@@ -356,3 +356,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1084：同一旧完整 Heegner 点的首个存活 Artin 项恰为 r+1 次（2026-11-30）
 
 在旧 fullsupport C/K、N=p^j>r+2 上，真实末q导数η_q在C除q处usual；任意群环t下，tB_R的有限Kummer为零使tη_q属于整个usual Sel。完整V_rη_q为独立于radical Y的base线，而x²usual入compact regular格，故B_R的x阶只可能r+1或r+2；原split389取向给cB_R=−s^bB_R，r偶排后一项。足够深的同一原圈给全精度V_(r+1)B_R=单位·resY_a；当φ(p^j)>r+1，原faithful Heegner点ϖ价恰r+1，真实MW秩1。允许mixed Y=b_XP−b_PX，但此时不借用P型的wholeWC非cap。 [完整证明](results/R1084-exact-first-surviving-full-artin-coefficient-of-the-old-point.md)。
+
+### R1084：同一完整旧环类源的两个逐圈二阶点共用一个单位（2026-11-30）
+
+两个指定mixed中心规范为Bχ(P,Z)=a₁、Bχ(X,Z)=a₂。对完整原圈的真实点H_i=Σ_g binom(t_i,2)∏_{j≠i}t_j·gP_R，所有缺坐标项由完整Euler面消去；旧D₀的Kummer为零，故高一阶矩等于Σa_i H_i。每个全单位方向的已证原矩落在a₂P−a₁X线内；在同一H¹(L,E[p^b])用1,2,3整插值，得到h₁=−λresX_b、h₂=λresP_b、其余h_i=0，λ为同一单位。原H₁使X_b在L成为点Kummer；这既不证明H₁下降K，也不与另一P-radical域的非cap结论混用。 [完整证明](results/R1084-individual-full-circle-secondary-heegner-points.md)。
