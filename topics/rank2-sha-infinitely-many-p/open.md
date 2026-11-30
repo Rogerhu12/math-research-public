@@ -193,3 +193,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：中间尖点的 θ-cycle 与原残系统排权（2026-11-30）
 
 坏假设下真实中间根若非零，半权 θ-cycle 强迫其导数 filtration 为 p/2+3；整 Shimura 给固定 tame level 的 weight p+5 残系统。CM Clifford 比较保留全部 tame 角色，Gross 的全权普通局部定理排除 a_p≠0，再以 Katz 精确 filtration 2p+4 得矛盾。因此完整原中间常数、线性和二次旗矩合项为零；其真实系数域使远端 Hasse 下界提高至 Ha^(p+2)。尚未证明原 CM 周期非零。 [完整证明](results/R1082-middle-cusp-theta-cycle-and-actual-weight-exclusion.md)。
+
+### R1082：原远端完整级数的 U_p 消失（2026-11-30）
+
+对每个 p 整除指标，真实非零 nilpotent 纤维的全 p 条线消掉所有二次 lift 扰动，保留原框架常数 K(w,l)。完整 Iwahori Hecke 投影归到两条真实旧线；p∥b 的反边双射及 p²∣b 的本原逆步分别给全旧消失。因此原远端首格完整满足 U_p B=0，未删任何 137、tame、稳定子或框架项。此条件连同现有 filtration 界仍不证明原全周期非零。 [完整证明](results/R1082-full-opposite-cusp-up-zero-with-original-incidence.md)。
