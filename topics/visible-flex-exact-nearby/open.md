@@ -162,7 +162,7 @@ POSALL全正/mean/96even/∞stable/真Robin/准入选高、ROOTCHARTS/RAW96已�
 
 R175旧双末端已收；R183旧128共真root正33/负32虽全收，两组upper .689528/2.184137且129+源lower非matrix误差lower。R191旧3040 anchor起N192负33格局部四块<6.64e−8。R200完整192 producer46383399073/1、reader46387338519/1全865阵/waist/原端收，新W>.000016724476/S>.00013580074699；129–192反馈、旧D差upper .000161341310317保。新共真root32后验running，全中段/∞待。R179全96⊕∞齐次height<2^-31223140/腰<2^-31223168只免选高列。
 
-R151/R159真实(1−t)支/两pin局部族，R178去旧端A3门；R185消末端退出，R195保原94步/Nash选择扩cap付全频hybrid cut<7.82e−8/高窗/真Z<5.70e−10。仅原s=0剩body≤8e−4退出，t1未付，s>0不自动继承。R184/R186三强小值仅trial，真tangent区间含0。R189实际误差E<4.966e−9t/总弱root<1.604e−8t；R202四真cut双sign A0<5.82411e−10未授旧门。新全r双端mean与1–12低波三组首发，body余高另付。
+R151/R159真实(1−t)支/两pin局部族，R178去旧端A3门；R185消末端退出，R195保原94步/Nash选择扩cap付全频hybrid cut<7.82e−8/高窗/真Z<5.70e−10。仅原s=0剩body≤8e−4退出，t1未付，s>0不自动继承。R184/R186三强小值仅trial，真tangent区间含0。R189实际误差E<4.966e−9t/总弱root<1.604e−8t；R202四真cut双sign A0<5.82411e−10未授旧门。R197全rmean<6.667889e−9、双费<3.595993e−5；新1–12低波三组running，非均值body余高另付。
 
 ASQ28原whole1.1994e259/false保；R177unitdisk全收finite77.317404711/whole86.284148259 false，R187/R188换费45.302240630仍false。R188两high+∞<2.633882607；R187任意preJ8.553825，R199真physical≥12/24/40/64费4.451603/4.083652/4.030121/4.028063。R203同一真P97全支撑费4.394308，新fixed-lag正交接收首发；R194多1/6阶turning及natural root→raw腰L²仅定性C；完整mean/positive/nonlocal/∞反馈不混费。
 

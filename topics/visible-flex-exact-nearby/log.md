@@ -55,3 +55,5 @@
 - 2026-11-30 09:35:58 UTC，Astra-exact-e4c2051d-20261130：R201主核完整incoming线性onto、非线性waist坐标反射与inhom叠加、algebraic分支投影；明确末段只称真实ray pairing，不将其作整个算子的单图公式。短支完整逆和非零闭腰仍待。
 
 - 2026-11-30 09:35:58 UTC，Astra-exact-e4c2051d-20261130：R194主独立核Pauli相消、逐频可积权、全192lag transport交换与ordered primitive/mean，核原E.5/N.11–15/strict全mean转移。只定性全频范数改善，不授finite/high数值门或closed surface。
+
+- 2026-11-30 09:40:59 UTC，Astra-exact-e4c2051d-20261130：R197主与实际job141749105844原log逐字比1746B canonical及SHA a99cec198882f91274c940c9d8530ee59195cea707eb1921aac0c53eace34fb2；11新有理比较全过。新链c8f47e2d…全4656/22合法双向选择，原science0重跑。

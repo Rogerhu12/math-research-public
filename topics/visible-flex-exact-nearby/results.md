@@ -275,3 +275,5 @@
 - [R201：真反射值域与两径向分支的完整因式](results/R201-exact-reflected-range-and-radial-branch-factorization.md)：在同真实线性cap/极端上证明RUR=U⁻¹和s=(I+UR)s_o，保mean及长支；给实际两bank方程值域身份，不授控制逆。
 
 - [R194：全真实负转折的分数阶增益](results/R194-fractional-negative-turning-layer-gain.md)：G=I+bσy精确消外层logΛ项，逐频θ与全drift/primitive/mean保；root H^-5/6⊕H^-7/6、任意插入H^-5/6⊕H^-1，数值常数另付。
+
+- [R197：全正体真实独立均值](results/R197-actual-independent-moving-mean-throughout-the-positive-body.md)：4656格两端真mean、非线性全未知field、连续径向sup全收；全mean<6.667889e−9、mean双重支出<3.595993e−5，未消非均值body门。
