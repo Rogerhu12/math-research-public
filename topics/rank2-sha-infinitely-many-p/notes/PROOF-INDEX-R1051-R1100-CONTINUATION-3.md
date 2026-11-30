@@ -58,3 +58,6 @@
 
 
 **R1084：原Hasse真边的完整两入射矩阵及首推后除p给指定差向量单位**：保B=q(q−1)，A1=Bu q^(−w/2)(1−q^w)/(pw)、A1+qA0=B q^(−w/2)b m_q；(A1−A0)/(pBu)=−ε(t²+v²) modp，允许q可使其与原G_q分量同为单位。全目标推送的边差/p生成e_i−e_j；源τ_i模p却嵌入完整置换模，边差自身非p除。原mixed物理分母与此目标除法的识别尚缺。 [完整证明](../results/R1084-signed-two-edge-push-original-hasse.md)。
+
+
+**R1082：同一指定CM伴随的−7负扭导数相对密度一非零，并给真实原Heegner分量**：完整Mellin核2E1/除logp、所有线与faithful Möbius平均给正轴极限2(1+1/7)(1−1/137)L(1,χ_−4)；在inert且split−7的原p子集中保持密度一。Gross–Zagier用于真实Np²与同一理想(2^5,137²,p²)，经有理MW向量的系数Galois作用返回指定g。负扭解析order1与点非零已付，指定λ的本原性/指数上界未付。 [完整证明](../results/R1082-distinguished-cm-negative-derivative-heegner.md)。

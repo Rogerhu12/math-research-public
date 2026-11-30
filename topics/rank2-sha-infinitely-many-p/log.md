@@ -61,3 +61,6 @@
 
 - 2026-11-30 08:06:41 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表真实两入射矩阵/全frame质量和首推后除p。根手核D_i^h=q^(−h/2)ψ_i*的反边归一、A1的q+1与Eisenstein双和、A1+qA0的同一G_q、t/v符号以及B单位；核PGL置换模socle/绝对简单augmentation与H¹Gk0，得源边差非p除。采用holomorphic weight-k源直接证明，删除不必要的全旗regular扩张断言；保全部原算术接口为欠项。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开ca62224a14ddc716c9724e9a185d7796fa2549a0、私库7b0130fe593a19ce4be56bed537458323d2d1834，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 08:06:39 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 08:12:30 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表指定伴随负扭导数密度一非零和真实Heegner点。根手核Fricke负号Mellin导数2E1、49Np²及7局部Euler、轴两删除因子、真实原线lattice/radial cancellation、faithful d整除筛与BT大d平均、固定split子射线密度；亲读GZ原§3/§5/Th6.3，核理想指数和同一有理P的scalar Galois返回而不对导数假设代数性。原λ整指数仍未付。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开8db3cbc3612dd5f3bb91251a0aebccaa404daaf6、私库fe59d333bba8cc228ad6615c717727f75869ace1，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 08:12:29 UTC；执行端均不可用，未执行成功。
