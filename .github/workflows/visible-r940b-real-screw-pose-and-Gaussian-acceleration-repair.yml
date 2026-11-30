@@ -44,9 +44,19 @@ jobs:
           curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15375467305/zip" -o "$p/parent.zip"
           echo '4979c21d106d3be827e8b4f37ec448ec5d5f620b435f13ef3f99f18c6fef522f  parent.zip' | (cd "$p" && sha256sum -c -)
           unzip -q "$p/parent.zip" -d "$p"
+      - name: Recover already computed canonical evidence and completed narrow-width trials
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-completed-prefix"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15376054961/zip" -o "$p/partial.zip"
+          echo '6dd89bd78cb64e0cb7695a34d3df2d4abc318583e095a1c8d903cf5d77566f14  partial.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/partial.zip" -d "$p"
       - name: Solve for spatial screw rates and restore the measured curvature and ball gates
         run: >-
-          python topics/visible-flex-new-mechanism/scripts/r940b_same_finite_hoops_true_screw_and_principal_curvature_repair.py "$RUNNER_TEMP/r940b-parent-hoops" "$RUNNER_TEMP/r940b-screw"
+          python topics/visible-flex-new-mechanism/scripts/r940b_same_finite_hoops_true_screw_and_principal_curvature_repair.py "$RUNNER_TEMP/r940b-parent-hoops" "$RUNNER_TEMP/r940b-screw" --resume "$RUNNER_TEMP/r940b-completed-prefix"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

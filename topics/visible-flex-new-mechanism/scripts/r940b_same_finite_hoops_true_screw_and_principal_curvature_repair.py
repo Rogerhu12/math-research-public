@@ -149,7 +149,7 @@ def actual_jet_usable(records):
                for d in ([1.,0.],[0.,1.],[.6,-.8]))
 
 
-def main(parentdir,out):
+def main(parentdir,out,resume=None):
     out.mkdir(parents=True,exist_ok=True)
     npz=next(parentdir.rglob('r940b-normalized-latitude-current.npz'))
     parent=json.loads(npz.with_name('summary.json').read_text())
@@ -179,14 +179,40 @@ def main(parentdir,out):
             2*np.pi*(np.arange(43)+.19)/43,indexing='ij')
         model=[('tube',t.ravel(),p.ravel(),base.target(t.ravel())),extra]
         base_surface=Surface(q,coeff,active_width)
-        before=assess(base_surface,allgroups);before_geo=geometry(base_surface,before)
-        state['canonical_parent']=dict(rows=before,geometry=before_geo,jets=jet_check(base_surface))
+        if resume is not None:
+            source=next(resume.rglob('r940b-canonical-hoops-and-screw.npz'))
+            prev=json.loads(source.with_name('summary.json').read_text())
+            with np.load(source,allow_pickle=False) as partial:
+                if not np.array_equal(partial['q'],q) or not np.array_equal(partial['projection_center_and_shape'],coeff):
+                    raise ValueError('different partial parent controls')
+            if (prev['material']!=base.MATERIAL or prev['run_parent']!=PARENT_RUN or prev['complete']
+                or prev['error']!="TypeError: 'numpy.ndarray' object is not callable"
+                or prev['canonical_order']!=ORDER or prev['canonical_radial_count']!=RADIAL_COUNT):
+                raise ValueError('wrong first scientific return')
+            state['canonical_parent']=prev['canonical_parent']
+            before=state['canonical_parent']['rows'];before_geo=state['canonical_parent']['geometry']
+            state['restored_cost']=dict(run=46415845875,artifact=15376054961,
+                exclusive_scientific_ns=prev['exclusive_scientific_ns'],scientific_costs=prev['scientific_costs'])
+            state['trials']=[r for r in prev['trials'] if r['width']==base.DELTA and 'Gaussian_acceleration' in r]
+        else:
+            before=assess(base_surface,allgroups);before_geo=geometry(base_surface,before)
+            state['canonical_parent']=dict(rows=before,geometry=before_geo,jets=jet_check(base_surface))
         save()
         threshold=max(r['eta'] for r in before[:-1])
         choices=[]
+        for prior_record in state['trials']:
+            for row in prior_record['offers']:
+                if 'position_jet_check' not in row or not actual_jet_usable(row['position_jet_check']):continue
+                geo=row['enlarged_geometry'];rows=row['complete_grids']
+                peak=max(z['eta'] for z in rows[:-1])
+                restore=not before_geo['passed'] and peak<=threshold+.012
+                improved=peak<threshold-5e-7 and all(r['eta']<=z['eta']+.001 for r,z in zip(rows[:-1],before[:-1],strict=True))
+                if geo['passed'] and (restore or improved):choices.append((peak,prior_record['width'],
+                    np.array(prior_record['cuts']),np.array(row['control']),row['name'],rows,geo,restore,improved))
         for width in (base.DELTA,.025,.06,.12):
             surface=base_surface if width==base.DELTA else Surface(q,coeff,width)
             for part,cuts in enumerate(([0.,base.L],[0.,.32*base.L,.72*base.L,base.L])):
+                if resume is not None and any(r['width']==width and r['cuts']==list(cuts) for r in state['trials'] if isinstance(r['cuts'],list)):continue
                 cuts=np.asarray(cuts);record=dict(width=width,cuts=cuts,offers=[])
                 state['trials'].append(record)
                 try:
@@ -245,4 +271,5 @@ def main(parentdir,out):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('parent',type=Path);parser.add_argument('out',type=Path)
-    args=parser.parse_args();main(args.parent,args.out)
+    parser.add_argument('--resume',type=Path)
+    args=parser.parse_args();main(args.parent,args.out,args.resume)
