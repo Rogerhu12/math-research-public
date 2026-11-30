@@ -124,6 +124,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
+
 [R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
 
 [R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)正PP商给唯一actual Ω*∈P+/p²，νΩ*=T̃_e+pR̃_PP；真实正则模使e*=ue,u∈1+pAev，全部N≤12p实际核重构P/p²并读负regular商。whole同步Φ*/ϑ*/x/y，逐r原行不变、I*=I且z*j−zj∈pI，不借I/pI→R/p；裸T1仍按固定参考，原末列非包含未付。

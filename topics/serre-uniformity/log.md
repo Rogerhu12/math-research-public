@@ -312,3 +312,11 @@
 - 原j287496行及j54000处两导数与P2同两未知；root逐式纸核全部尺度/端点/截断，尚无全p失配，继续全部S_j。
 - 17:36 UTC终端再次unavailable、patch transport closed，本地修改未提交；按根8仅集成小文本，恢复后CLI；未运行本地数学。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:37:58 UTC读e42b072a5690b97ddef60d42ce35f0dc44479b80，完整compare无两README/本题变化；非force拒绝即读新HEAD重基。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1566固定实际参考的完整闭式
+
+- 原未改β与old两端同一参考，完整双类型权的每个N陪集差先可除p；明写E_m=(eV+eP)e_N。
+- 权全化Fp偶多项式并消去低矩，只余真实Cartan最高矩；两反向有理端项与动态常数完整相消。
+- 两条静态二项式p进位解析为3q₂−3q₃/4−7/8−1/(4b²)，b为指定非零二项式；非零性不冒称。
+- root核全S₀/S_h、p²整数3与两调和同余；继续临界源、CM及原I/pI，不停于闭式。
+- 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:39:53 UTC读1d6657ab970774c3a55086f0ae7b0ace0ae6fbbb，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
