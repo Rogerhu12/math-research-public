@@ -143,3 +143,5 @@
 - [R1048. Angular Gauss–Codazzi fluxes and a true normal extension of the relocated cap across each elliptic shoulder lip](R1048-angular-Gauss-Codazzi-fluxes-and-the-true-nonlinear-cap-normal-extension.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1049. One closed field fixes the whole nonround inside and has both angle-containing Gram entries exactly everywhere](R1049-a-complete-embedded-torus-with-both-angular-Gram-entries-exact-and-a-circular-scalar-obstruction.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1051. Lifting the actual nonconstant cap across one whole radial width by a moving rigid tangent frame](R1051-the-short-parallel-rim-pays-a-nonconstant-prescribed-cap-on-the-entire-radial-width.md)：已证明正文明确范围，非课题全标准完成。

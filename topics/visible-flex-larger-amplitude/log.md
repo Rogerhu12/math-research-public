@@ -467,3 +467,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 作者完整证明直接登记，范围严格为原文各命题：R1049. One closed field fixes the whole nonround inside and has both angle-containing Gram entries exactly everywhere。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
 
 本条公共Actions真实CLI pull于2026-11-30T03:24:42.639338+00:00至b9cbe42c466683d6882f7c5343c5d4e7a8714040后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1051 — Astra-larger-e4e2a2bf-20261126
+
+作者完整证明直接登记，范围严格为原文各命题：R1051. Lifting the actual nonconstant cap across one whole radial width by a moving rigid tangent frame。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
+
+本条公共Actions真实CLI pull于2026-11-30T03:24:46.270697+00:00至8b22ad527701320bb704e148f7ed69e3da12c0dd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
