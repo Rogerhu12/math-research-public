@@ -28,7 +28,7 @@ def install(scripts):
     code=once(code,"'./78718-tail-tangent-split.mjs'","'./"+PREFIX+"all-split.mjs'")
     start=code.index("if(cfg.initialCheckpoint){");end=code.index("const D=[];",start)
     code=code[:start]+"""import assert from 'node:assert/strict';
-assert.equal(dn.tail.cells.length,1152);assert.equal(dn.tail.rawNode.length,73);
+assert.equal(dn.tail.cells.length,1152);assert.deepEqual(dn.tail.rawNode,[0,144,288,432,576,720,864,1008,1152]);
 let pending=null,previousNorm=null,previousH=null;
 if(cfg.initialCheckpoint){
  const bytes=fs.readFileSync(cfg.initialCheckpoint),v=JSON.parse(zlib.gunzipSync(bytes));
@@ -116,7 +116,7 @@ def main():
             accepted=bool(r.get("converged"))
             if accepted:
                 if not(0<=r["residual"]<1e-9 and max(r["blocks"].values())==r["residual"] and r["minA"]>0 and r["minD"]>0
-                        and cp["cutHeight"]==req["height"] and len(cp["states"])==1153 and len(cp["rawNode"])==73
+                        and cp["cutHeight"]==req["height"] and len(cp["states"])==1153 and cp["rawNode"]==list(range(0,1153,144))
                         and all(len(z)==48 and all(map(math.isfinite,z)) for z in cp["states"]) and cp["rawStates"]==[cp["states"][i] for i in cp["rawNode"]]):
                     raise ValueError("Incomplete original finite boundary acceptance")
                 if scale==1. and not (r["audit"] and len(r["heightJetJacobian"])==74*24):
@@ -125,7 +125,7 @@ def main():
             record=dict(config=cfg,request=req,response=r,worker_sha256=digest(worker))
             file.write_bytes(gzip.compress((json.dumps(record,separators=(",",":"),allow_nan=False)+"\n").encode(),mtime=0))
             row=dict(event="new_cone_full_span_return",call=call,accepted=accepted,scale=scale,source_scale=last,
-                     rows=1153*48,physical_spans=1152,raw_nodes=73,norm=r.get("residual"),blocks=r.get("blocks"),
+                     rows=1153*48,physical_spans=1152,raw_nodes=9,norm=r.get("residual"),blocks=r.get("blocks"),
                      minA=r.get("minA"),minD=r.get("minD"),failed=r.get("failed"),file=file.name,sha256=digest(file))
             with (work/"returns.jsonl").open("a") as log:log.write(json.dumps(row)+"\n")
             print(json.dumps(row),flush=True)
