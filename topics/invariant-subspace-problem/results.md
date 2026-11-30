@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／全十五真原式完整返回、C40必要覆盖与全nil核心≤120** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-full-fifteen-fixed-seven-ordinary-forty-cover-and-full-nil-core-120.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-full-fifteen-fixed-seven-ordinary-forty-cover-and-full-nil-core-120.md)。唯一FIRST全14阶段已返；实际普通清m分母保未知全部重数，再接FN系数共同unit得长度界。未导出C40系数/因式，不计位置与未规范尺度。
+
 - **unit311／整单基边零全十五真源、固定七源唯一 FIRST 登记** — [r150-311-one-base-edge-zero-two-parameter-full15-fixed7-first-8542-input.md](notes/r150-311-one-base-edge-zero-two-parameter-full15-fixed7-first-8542-input.md)。全实际NUM/DEN及原恢复费用、固定QQ(m)[d]标签链、唯一S^deggcd、未知m全厚度正清；结果待实际回执。
 
 - **unit211／真Z余因子与整个实际位置核心有限** — [R150-appendix-unit211-marked-cubic-entire-zero-original-Z-cofactor-unique-residual-quadratic-and-finite-fixed-K-position-core.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-Z-cofactor-unique-residual-quadratic-and-finite-fixed-K-position-core.md)。一般HB原ruling、Hermite余式、完整二次Norm及两R图普通回返；不倒未首一三次头，保全部nil。有限性只计真实位置，非全权尺度或整Φ0排空。
