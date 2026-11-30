@@ -1,4 +1,4 @@
-name: Held10 new low-curvature q20 full graph and actual zero-field DN
+name: Held10 true two-turn cut and independent unedited low-curvature tails
 on:
   push:
     branches: [main]
@@ -10,17 +10,19 @@ permissions:
 concurrency:
   group: held10-605683e0-q20-new-metric
   cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
+  RULES_READ: 7024468d3fe9b6be92f00f9b4bf8bf5fb412b12f
+  PYTHONUNBUFFERED: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
 
 jobs:
-  low-curvature-tail:
+  true-cut:
     runs-on: ubuntu-24.04
     timeout-minutes: 59
-    env:
-      TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 622cee868927321d00f0f52695c39ee93038c0ad
-      PYTHONDONTWRITEBYTECODE: '1'
-      PYTHONUNBUFFERED: '1'
-      OPENBLAS_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,91 +33,128 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Use the Actions native Node runtime
-        uses: actions/github-script@v8
+      - uses: actions/github-script@v8
         with:
           script: |
             require('node:fs').appendFileSync(process.env.GITHUB_PATH,require('node:path').dirname(process.execPath)+'\n');
-      - name: Read the current rules and recover the original 65 immutable native sources
+      - name: Recover immutable native solver source and read the current rules
         run: |
-          set -euo pipefail
-          node --version
-          python -m pip install numpy==2.3.5
+          python -m pip install numpy==2.3.5 mpmath==1.3.0
+          python "$DIR/new_metric_restore.py"
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15368114681'
+          run-id: 46400304101
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/restore-cut
+      - name: Locate the actual source Cartesian ring
+        run: |
           python - <<'PY'
-          import json,os,subprocess
+          import os
           from pathlib import Path
-          manifest=Path(os.environ['TOPIC'])/'scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json'
-          rows=json.loads(manifest.read_text())['files']
-          assert len(rows)==65
-          for rev in sorted({q['revision'] for q in rows}|{os.environ['RULES_READ']}):
-              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          t=Path(os.environ['RUNNER_TEMP'])
+          p,=(t/'restore-cut').rglob('cut-cartesian.npz')
+          (t/'cut-packet').symlink_to(p.parent,target_is_directory=True)
           PY
-          rules="$RUNNER_TEMP/reach-q20-rules"
-          git worktree add --detach --no-checkout "$rules" HEAD
-          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
-          git -C "$rules" checkout --detach HEAD
-          git -C "$rules" pull --rebase origin main
-          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
-          git -C "$rules" rev-parse HEAD > "$RUNNER_TEMP/reach-q20-rules-heads.txt"
-          python "$TOPIC/scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py" --repo "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/low-curvature-native"
-      - name: Recreate all 24 physical transfer columns and evaluate the requested pure height direction
-        timeout-minutes: 12
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15369313358'
+          run-id: 46399938065
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/restore-graph
+      - name: Bind the previously verified complete graph
         run: |
-          set -euo pipefail
-          src="$RUNNER_TEMP/low-curvature-native/bundle/topics/visible-flexible-closed-surface"
-          dst="$RUNNER_TEMP/low-curvature-result"
-          dir="$TOPIC/scripts/resume_605683e0/q20"
-          python "$dir/new_metric_dn.py" --task graph --source-topic "$src" --work "$dst"
-          python "$dir/new_metric_leading.py" "$dst/graph" "$dst/pure-h1" --m2=-.0015
-      - name: Preserve physical graph, radial coordinates, signed slopes and first variation
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])
+          p,=(t/'restore-graph').rglob('linear-port.json')
+          dest=t/'cut-native-results'
+          dest.mkdir()
+          (dest/'graph').symlink_to(p.parent,target_is_directory=True)
+          PY
+      - name: Evaluate all 24 measured height coefficients on the original new metric
+        run: |
+          python "$DIR/new_metric_candidates.py" --original --source-topic "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --work "$RUNNER_TEMP/cut-native-results" --port "$RUNNER_TEMP/cut-packet"
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20-sdk" @actions/artifact@2.3.2
+      - name: Continue the measured full 24-mode height with its original far condition
+        timeout-minutes: 48
+        run: node "$DIR/new_metric_live.cjs"
+      - name: Preserve every completed evaluation and latest full native state
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-new-q20-graph-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-new-q20-true-cut-final-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 7
           if-no-files-found: warn
           path: |
-            ${{ runner.temp }}/low-curvature-result/graph
-            ${{ runner.temp }}/low-curvature-result/pure-h1
-            ${{ runner.temp }}/reach-q20-rules-heads.txt
-      - name: Solve the untouched zero input and evaluate all 55344 equations and the native 74 by 24 DN
-        timeout-minutes: 20
+            ${{ runner.temp }}/cut-native-results/actual-14125
+            ${{ runner.temp }}/cut-native-results/direction.json
+            ${{ runner.temp }}/new-tail-rules.txt
+
+      - name: Read the final project rules
+        if: always()
+        run: python "$DIR/new_metric_restore.py"
+
+  unedited-cuffs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        cuff: ['0.05', '0.08']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            require('node:fs').appendFileSync(process.env.GITHUB_PATH,require('node:path').dirname(process.execPath)+'\n');
+      - name: Recover immutable native solver source and read the current rules
         run: |
-          set -euo pipefail
-          src="$RUNNER_TEMP/low-curvature-native/bundle/topics/visible-flexible-closed-surface"
-          python "$TOPIC/scripts/resume_605683e0/q20/new_metric_dn.py" --task zero-dn --source-topic "$src" --work "$RUNNER_TEMP/low-curvature-result"
-      - name: Preserve zero-field F, J, all states and actual DN before the metric audit
+          python -m pip install numpy==2.3.5 mpmath==1.3.0
+          python "$DIR/new_metric_restore.py"
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15368114681'
+          run-id: 46400304101
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/restore-cut
+      - name: Locate the actual source Cartesian ring
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])
+          p,=(t/'restore-cut').rglob('cut-cartesian.npz')
+          (t/'cut-packet').symlink_to(p.parent,target_is_directory=True)
+          PY
+      - name: Compute an independent fixed unedited physical graph and true meridian budget
+        env:
+          CUFF: ${{ matrix.cuff }}
+        run: |
+          python "$DIR/new_metric_candidates.py" --cuff "$CUFF" --source-topic "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --work "$RUNNER_TEMP/unedited" --port "$RUNNER_TEMP/cut-packet"
+      - name: Preserve new input, full 24 graphs and true integral bounds
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-new-q20-zero-DN-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-new-q20-cuff-${{ matrix.cuff }}-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 7
           if-no-files-found: warn
           path: |
-            ${{ runner.temp }}/low-curvature-result/zero-dn
-      - name: Apply the original 32-step physical metric audit to the stored zero field
-        timeout-minutes: 21
-        run: |
-          set -euo pipefail
-          src="$RUNNER_TEMP/low-curvature-native/bundle/topics/visible-flexible-closed-surface"
-          python "$TOPIC/scripts/resume_605683e0/q20/new_metric_dn.py" --task zero-audit --source-topic "$src" --work "$RUNNER_TEMP/low-curvature-result"
-      - name: Recheck the current project rules
+            ${{ runner.temp }}/unedited
+            ${{ runner.temp }}/new-tail-rules.txt
+
+      - name: Read the final project rules
         if: always()
-        run: |
-          set -euo pipefail
-          rules="$RUNNER_TEMP/reach-q20-rules"
-          git -C "$rules" pull --rebase origin main
-          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
-          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/reach-q20-rules-heads.txt"
-      - name: Preserve metric, curvature, roots, holonomy and final rules
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: held10-new-q20-zero-audit-${{ github.run_id }}-${{ github.run_attempt }}
-          retention-days: 7
-          if-no-files-found: warn
-          path: |
-            ${{ runner.temp }}/low-curvature-result/zero-audit
-            ${{ runner.temp }}/reach-q20-rules-heads.txt
+        run: python "$DIR/new_metric_restore.py"
