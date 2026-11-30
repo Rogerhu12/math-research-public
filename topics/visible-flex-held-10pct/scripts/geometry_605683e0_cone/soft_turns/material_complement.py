@@ -18,7 +18,7 @@ from regular_joint import solve_step
 from solve import HERE,digest
 
 
-def tent(theta,L,U,eta=.06):
+def tent(theta,L,U,eta=.06,order=2):
     """Odd material-angle shift, smooth on the whole sector and zero in the protected arc."""
     u=np.asarray(theta,float);upper=u>L
     x=np.where(upper,2*L-u,u)/U
@@ -27,6 +27,19 @@ def tent(theta,L,U,eta=.06):
     v,p,d,dd=[np.zeros_like(x) for _ in range(4)]
     if not 0<eta<.25:raise ValueError("Invalid material transition width")
     def poly(z):
+        if order!=2:
+            if order not in (4,6,8):raise ValueError("Unspecified smoothstep polynomial")
+            # S'_n(x)=C x^n(1-x)^n, with S(0)=0,S(1)=1; its primitive is anchored at zero.
+            z=np.asarray(z);x=np.minimum(z,1-z);right=z>.5
+            C=math.factorial(2*order+1)/math.factorial(order)**2
+            value=np.zeros_like(x);integral=np.zeros_like(x)
+            for j in range(order+1):
+                n=order+j+1;coef=C*(-1)**j*math.comb(order,j)/n
+                value+=coef*x**n;integral+=coef*x**(n+1)/(n+1)
+            first=C*(x*(1-x))**order
+            second=C*order*(x*(1-x))**(order-1)*(1-2*x)
+            return (np.where(right,1-value,value),np.where(right,z-.5+integral,integral),
+                    first,np.where(right,-second,second))
         return (z**3*(10-15*z+6*z*z), z**4*(2.5-3*z+z*z),
                 30*z*z*(1-z)**2,60*z*(1-z)*(1-2*z))
     lo=(s>=0)&(s<eta)
@@ -44,13 +57,14 @@ def tent(theta,L,U,eta=.06):
 
 def compensate(c,target,eta=.06,target_lambda_derivative=None,target_primary_derivative=2.):
     L=c.halfperiod;U=L-c.halfwidth
+    order=getattr(c,"material_tent_order",2)
     old=c._phase_fields
     breaks=U*np.array([0.,eta,.5-eta,.5,.5+eta,1.-eta,1.])
     grid=np.unique(np.r_[np.linspace(0,L,97),breaks,U-c.transition,U,L,getattr(c,"additional_gap_breaks",())])
     gx,gw=np.polynomial.legendre.leggauss(12)
     x=((grid[1:,None]+grid[:-1,None])+(grid[1:,None]-grid[:-1,None])*gx)/2
     q=((grid[1:,None]-grid[:-1,None])*gw/2).ravel()
-    x=x.ravel();base=old(x);phi=base["phi"];psi=tent(x,L,U,eta)[0]
+    x=x.ravel();base=old(x);phi=base["phi"];psi=tent(x,L,U,eta,order)[0]
     c0=0.
     for i in range(16):
         f=phi+c0*psi;sn,co=np.sin(f),np.cos(f)
@@ -62,7 +76,7 @@ def compensate(c,target,eta=.06,target_lambda_derivative=None,target_primary_der
     else:raise FloatingPointError("Gap normalization failed at the actual material angle")
     control=(np.r_[float(target_primary_derivative),np.zeros(c._p-1)]-base["phi_p"]@(q*(sn+co)))/J
     def phase(t):
-        p=old(t);v,dp,d2,d3=tent(t,L,U,eta)
+        p=old(t);v,dp,d2,d3=tent(t,L,U,eta,order)
         p["phi"]+=c0*v;p["phi_p"]+=control[:,None]*v
         p["kappa"]+=c0*dp;p["kappa_p"]+=control[:,None]*dp
         p["kappa_u"]+=c0*d2;p["kappa_uu"]+=c0*d3
@@ -71,7 +85,7 @@ def compensate(c,target,eta=.06,target_lambda_derivative=None,target_primary_der
     first_bound,_=c._bound_provider(c.original)
     k0lo,k0hi=1/c.original.rho_upper,1/c.original.rho_lower
     first_bound+=c.homotopy*(630/(256*c.transition))*max(abs(k0lo-c.k+c.beta),abs(k0hi-c.k+c.beta))
-    first_bound+=abs(c0)*1.875/(eta*U)
+    first_bound+=abs(c0)*(math.factorial(2*order+1)/math.factorial(order)**2/4**order)/(eta*U)
     for N in (512,1024,2048,4096,8192,16384):
         kap=phase(np.arange(N)*c.period/N)["kappa"]
         slack=first_bound*c.period/(2*N)+1e-12
