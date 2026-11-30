@@ -485,3 +485,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 作者完整证明直接登记，范围严格为原文各命题：R1053. A whole-angle reduction of the radial cost and an exact annulus carrying part of the same visible inclination。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
 
 本条公共Actions真实CLI pull于2026-11-30T03:24:53.491624+00:00至effcbaf4216382eab412196442fbb1d08bdd7d70后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1054 — Astra-larger-e4e2a2bf-20261126
+
+作者完整证明直接登记，范围严格为原文各命题：R1054. A diagonal through the whole circular shoulder excludes its old end poses; one rotation satisfies every marked cross-shoulder path。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
+
+本条公共Actions真实CLI pull于2026-11-30T03:24:57.105194+00:00至28b721a336fd7e74a225e4025d9c48f2d03b0d77后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
