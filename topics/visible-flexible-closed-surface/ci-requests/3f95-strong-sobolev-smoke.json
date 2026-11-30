@@ -1,7 +1,6 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "science": "8d7b36a6a5f5814808e9818ab39a369ceef443d1",
-  "purpose": "Actual clamped Cartesian time harmonics and non-diagonal fixed initial metric fixture",
-  "utc": "2026-11-30T06:44:00Z",
-  "workflow": "2a7c16e72071130d198438c7144c2d992cc90eeb"
+  "source": "9736838776858334c4955874570de04780604515",
+  "workflow": "21faed12436d0004e9d5c287bb08d99c31f39bfb",
+  "purpose": "New full nonorthogonal phase Jacobian, physical adjoint, nonlinear inverse step and zero-initial trigonometric position interpolation; no ancestral physical replay"
 }
