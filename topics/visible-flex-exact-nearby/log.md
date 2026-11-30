@@ -401,3 +401,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 07:07:27 UTC，Astra-exact-e4c2051d-20261130：R168完整984B终态和原carrier双身份已核，按实际charged分布付J(g_b)，与128同质列源严格区分。课题外新增.github/workflows/visible-exact-r159-selected-feedback-flux.yml，首次只读原carrier算真实R159分支的双向signed flux、5局部窗及真端/切口raw范数，未预授数值或更强低门。
 
 - 2026-11-30 07:10:51 UTC，Astra-exact-e4c2051d-20261130：课题外新增.github/workflows/visible-exact-r150-cayley-true-root-volume.yml；同一真实隐式根用L0有理校正匹配左右全部128列，首正33/负32格逐原物理cell后验并付统一cut Lagrange费。依根15普通提交删四份旧可重算pilot row JSON共676837B，原run/源/参数/两种SHA及不可变历史恢复清单保全，零旧科学重跑。
+
+- 2026-11-30 07:11:52 UTC，Astra-exact-e4c2051d-20261130：R163核真实高槽、两symbol级和Γ比精确归一，反射消c1的两项，内部光滑二次控制配H1 moments且v0=0；保三阶与有限族界线。H/open活跃摘要压缩，父提交逐字状态和所有递归义务保留，继续有限全返回闭合。

@@ -156,14 +156,13 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-30 当前实际接续
 
-Astra-exact-e4c2051d-20261130，QUEUE进行中。1–8保留；[R152后完整open](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/open.md)及全部递归历史保全部原球/域/单位/mean/ports/失败/unknown。新proof与接收身份见results.md、HANDOFF；旧成功科学目标不重做。
+[压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/4cb34501e48218a65f0844d33079b6e22c31ac8e/topics/visible-flex-exact-nearby/open.md)；此段只更新入口，不撤任何条件。
+Astra-exact-e4c2051d-20261130；QUEUE进行中。1–8及本次压缩前完整open见下列不可变父提交；全部原球/域/单位/mean/ports、旧失败/unknown和递归历史继续有效，旧成功科学不重算。
 
-POSALL全部正频/独立mean/96even/∞stable/真Robin/准入selectedheight已逆；ROOTCHARTS全根图、RAW96保wholehigh真换行已成。R164新真全root能量H−1/6→H1/6图已全射/coercive，R162实际低迹后全逆<61375/coercive>1.6293e−5，全部mean/端/height在同完成中保留；纯F真实WPL增益152.406970、joint308.512194。ASQ16全高除数例外[]，但**Cphys≤5.5及含全部high反馈的96×96物理腰Schur仍未付**。ASQ28已全收而whole上界1.1994e259、below5.5=false；非奇异性。TC旧预算失败保。R154真FIVENEG五根列及∞误差已收，PN>.6707159、图范数<.072028，只支付五自由列消元，原正selected约束仍在。R155全128 signed trial及finite Schur已严格核，S>.00013648315、原标度bS>.00010034912；四块各≤8e−6是尚待支付的有效误差门，真实volume/Robin/mean/全部>128反馈均保；R158已将整次selectedheight纠正cut归到同trial的T/F/B，R161实收D<3.786e−13、mean<1.453e−17且指定cut插值T<9.960383；真正全体F及>128反馈仍待，末端双侧新后验已启动。
+POSALL原全正频/独立mean/96even/∞stable/真Robin及准入selectedheight已逆，ROOTCHARTS和RAW96保wholehigh真换行。R164/R162付完整自然H−1/6→H1/6正图coercive onto、逆<61375及纯F的WPL152.406970。**Cphys≤5.5、全部high反馈的96×96物理腰Schur未付**；ASQ28既成whole1.1994e259/false不称奇异。R154仅付真五自由负根消元，正selected约束仍在。R155完整128 trial finite Schur S>.00013648315，四块各≤3e−6或8e−6仍须实际后验；R158付selectedheight整次回授，R161实端D/mean/B和指定T，统一七次Lagrange的F/T及>128反馈继续。新真根双侧全128后验已发布，未填门。
 
-PLANARPHASE/COLLAR/FIXEDMETRIC真平腰与同κ̄内annulus已成；OPENSHAPE只授有限实际端口共值，公共偏差未指定0，外body/caps未接。HOLONOMYBRIDGE仅消一mean余维。原ROOTGRAPH/WAISTCOER/SIGNEDWAIST/SEVENWEAK全源及端口保。
+R151/R159真(1−t)残差支，g_b≠0；三低门为charged体预算8e−4、端A³9e−10、cutγA0≤1e−9/128，高cut/导数紧性自动付。R168实付J(g_b)≤1.149889912e−8，固定height线性WPL<3.958e−7；真实支t=1仍须以同全even/mean/Robin/height的实际强Newton方向支付三门。所有旧bridge false保。PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus；OPENSHAPE端口共值未知是否0，外域未接；HOLONOMYBRIDGE仅消一scalar余维。
 
-PCONT真正侧残差(1−t)局部族与cut8196准入已成，g_b严格非零；R151/R159把全段停止原因收至三实际低门：charged体预算8e−4、端A³≤9e−10、真cutγA0≤1e−9/128；全两pin桥入域且给共同真实(s,t)ε邻域，高cut及高导逃逸已排除。仍须证明直到t=1不碰界。PRIMITIVE cellbubble入旧状态球而余L2严格正，两segment桥旧球false保；R156同全4650原Gram新正meancharge给whole>.00488912、joint4.70032并直接付自由根mean；R162/R168已实付新根迹与actual J(g_b)≤1.149889912e−8，特定普通线性修正WPL<3.958e−7。继续真实branch双向flux与三低门，不把trial或固定height particular当解。
+独立闭平极路线R152形式mean、R153真三阶metric设计、R157有限主特征四周期、R160 subprincipal实增益已付。R163真三次线性频率项c1=0，smooth内部principal+H1 compact moment修正、v0=0并保turn邻域不变。完整finite closed fixedmetric族、全返回逆、≥.05D held和全族reach仍待；三阶设计metric不能冒充沿族fixedmetric。RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
 
-独立平极闭球：R152给每个已解nonzero阶的真正holonomy均值闭合；R153给静开片全非零算术seed、完整三次商及真实compact径向metric逆构造；仅三阶设计jet，有限非线性族及held/reach仍待。R157已付有限主特征四周期及导数/covariable=1，R160进一步付smooth反射trial整圈subprincipal实增益1，真正cap/Airy/Maslov/全部余项及完整inverse仍待。一次设计metric与沿族固定metric须区分；原RULED/FLATRIMS/CAPINVERSE/COLLISION尚无共同闭面。
-
-最终须原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/两regularcaps，以及README全部fixedmetric闭嵌入held/reach同解。继续支付这些实际缺口，不以局部族、形式阶、有限共值或阶段报告收尾。
+最终原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/双regularcaps及README全部定量几何条件须同解。继续实际缺口，不以阶段结果收尾。

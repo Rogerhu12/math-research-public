@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e4c2051d-20261130；更新2026-11-30 07:10:51 UTC。
+会话Astra-exact-e4c2051d-20261130；更新2026-11-30 07:11:52 UTC。
 **未达README完成标准；继续真正闭合，不等用户回复。**
 
 ## 已读规则、授权及完整历史
 
-公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查0165674fafeed8d56ef2886531c47bbaa6025651，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
+公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查4cb34501e48218a65f0844d33079b6e22c31ac8e，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
 私库终端根核至7a07832a48d7e75ace2736e62503a247d5454519，06:39 UTC API核e43d24327fac3340f1811c6a63b1a4831275bb51根无变；QUEUE认领提交55170193ecd37366867d3c54dd0566f38c55d5ff，本会话/2026-11-30进行中。子代理显式gpt-6.2-astra/ultra。令牌仅临时CLI，未入文件。
 [接手前全部H/open/log及递归历史](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)与[R152后的完整H](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧球/域/单位/mean/ports/SHA、失败/lost/unknown及未付义务。此摘要不撤任何原条件。旧成功科学目标不重跑；宽界false不称奇异。0756a实数topic199911972B，本次普通提交删4份旧生成JSON共676837B，历史/SHA256/恢复见notes/2026-11-30-four-generated-pilot-summaries-history.md；上限200000000B；H<10000B/open<30000B/MD<100000B，只入源/参数/run/SHA，不入可重算输出。
 
@@ -42,14 +42,9 @@ R168 source46369130852/1 job141681655720全4656×4650真success：J(g_b)≤1.149
 
 ## 独立有限模板路线
 
-RULED/FLATRIMS真body及两flat移动rims、period已成，holonomy非零未能平盘封口；CAPINVERSE正则帽全高N已逆，mixed和3低N共缝待。
-SMOOTHFINITE仅有限linear谱；COLLISION真非线性平腰/staticdiamond/简单波仍两边界。PELLCLOSED真smooth闭球只无穷小；FLATPOLECLOSED真C²平极闭球有静开片全无穷小模。SECONDORDER仅闭二jet；CONTINUOUSMOMENT/AIRYRADIAL全连续主/有界additive控制付c₂m²+c₁m+O(1)全行；PDORETURN同一opposite-parity双return二阶。
-R152：已解nonzeroharmonic且双极shape正则时，极限holonomy=I迫每形式阶腰mean0；非级数收敛。
-R153：静开片且全部算术seed非零，真正三次商c₂m²+c₁m+O(1)、实际compact径向控制与双极metric逆构造付三阶。仅三阶设计jet，metric可在ε²设计；非固定g的finite族或held/reach。
-
-R157：一真实scalar径向metric系数使有限shape的主特征四返恰闭，四点导数=1及covariable返回，奇longitude换元固定四arithmeticsites；波振幅/全余项/finite解尚待。
-
-R160：同smooth trial真正scalar线性化的半密度subprincipal在R157四返轨积分零，实增益1；真纬反射/corner flux均保。未付Airy/Maslov、完整cap FIO及余项。
+RULED/FLATRIMS仍未封口；CAPINVERSE仅正帽全高，mixed/低N共缝待；SMOOTHFINITE/PELLCLOSED/FLATPOLECLOSED分别只有限谱或闭球无穷小，COLLISION仍有两边界。全部旧scope见不可变前H。
+R152：已解nonzero形式阶及双极regular shape迫waist mean0，不授收敛。R153：真静开片全非零算术seed、完整三次商和compact径向metric逆构造已付，仅三阶设计jet；metric可在ε²设计，非沿族fixedmetric。
+R157真实有限principal四返恰闭、导数/共变量=1；R160该smooth反射trial整圈subprincipal实增益1。R163完整实际三次商c1=0，光滑内部二次主控+compact H1 moment控制且v0=0，turn邻域严格不变；仍仅三阶。全cap/Airy/Maslov/余项与finite global fixedmetric、held/reach必须另付。
 
 ## 继续的联合义务与工作文件
 
