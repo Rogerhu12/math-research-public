@@ -50,6 +50,8 @@
 
 ## 新增结论
 
+- **完整实际排除／三邻u0共同mean头h=4nβ−c的整零面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-common-mean-head-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-common-mean-head-zero-ordinary-exclusion.md)及[实际元数据](notes/2026-11-30-u-h-zero-C52-whole-fields-first-actual-8542-metadata.json)：run46357273915/job141644188264/1，6.628263263s/0/RSS63084。C52全6域次数1,1,1,1,1,17、原重数7,4,18,3,3,1；各完整12原NUM/DEN/phi实际普通返回，目标为Uall乘f²、y−1、f³、f−Y、y、1。原幂及全积240DAG/36步骤，Cret=1，整h0闭并付h全局unit；不外推一般u0或ISP。
+
 - **新FIRST登记／三邻c0 C22全部QQ因子域与整个八维厚度** — [输入](notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md)、[源码](notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542.py)：源64680B/SHAfc6af665，输入14424B/SHA18d4a685；root已全静读，数学0次。120s/1GiB内自含已成C22必要参数，再完整分解保原重数；每域全12/96原列、首一alpha4×b2、唯一S8和实际模数/分母回返，全部原误差及未解因子幂保，不预报成功。
 
 - **纯原式推进／全单位4+1真N1线性与EB旧单位头首一三次** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)：同七源恢复后𝓝=[A²/x+(5−g)z]w+K2z²−K0z，完整六系数逐式返回；线性头零普通给J3=49x³−42x²+28x−10，并只在此面付5−g、恢复z。EB最高w³系数(2x−1)/z是旧unit，全部三次可首一；保全部根/其它原条件/尺度与原误差，不把新头当unit，不称空。纯证明0程序。
