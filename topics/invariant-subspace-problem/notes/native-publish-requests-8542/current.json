@@ -1,35 +1,32 @@
 {
-  "number": 3963,
-  "message": "ISP 3963: return the whole fifteen original sources necessary C37 ordinary cover",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-fifteen-necessary-C37-3963-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-fifteen-necessary-C37-3963-8542.md",
+  "number": 3964,
+  "message": "ISP 3964: give exact original Gram Schur block and ordinary three head unit cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-Schur-three-head-3964-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-Schur-three-head-3964-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭。[3963一般4+1必要C37](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-all-fifteen-original-necessary-C37-ordinary-cover.md)全15/固定S5/actualDEN普通已返，未知x全保；全QQ因子新FIRST静备。3962 u0首一α5/20元已刊，free7/14新纯稿待核；一般R与双差七值继续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭，3963一般4+1必要C37全因子FIRST静备。[3964真Schur三头](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)实际六jet determinant给普通单位理想，0程序、不付单头。3962 u0 α5/20元已刊，free7/14已核待刊；一般R继续。"
     ]
   ],
   "openLines": [
     [
       "2. rankH5",
-      "2. rankH5：single5、4+1 q0/p0及3959整个Hline0已闭，同图Hline全局unit。[3963全十五原来源必要C37普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-all-fifteen-original-necessary-C37-ordinary-cover.md)由3960唯一0.3648954s/0完整返回：EB→E2 gcd5→1，全部15扫描/固定S5/actualDEN清算；Dx95=旧paid58×C37，C37度37/38项SHA cfaba8015d0a1caf4cc6f4fa6def252c9ed1ac257cfa8906905bce3d2dd35bab，全部未知x零纤维/原重数保。七源/N1误差与3959普通幂差拼合给同图必要C，不称排空。全C37全部QQ因子/重数的新FIRST静备；特殊x EB可能零，固定支持界须核全原最大z8。真实Schur三头完整纯稿已核待刊，不改单头unit；其它分拆/ISP继续。"
+      "2. rankH5：single5、4+1 q0/p0及3959 Hline0已闭，同图Hline全局unit；3963全15原来源普通返必要C37，所有未知x/重数保，全QQ因子新FIRST静备。[3964真实Gram Schur三头普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)以旧z主块det2z³作同点合同，块[[ℓG,zjG],[zjG,2z²kG]]；真第4jet补6列detΔ6=(detÛ)²u^-6detK为旧unit，显示完整三乘子付(ℓG,jG,kG)=(1)，不付任一头或detG。jG=kG0条件z†/w†误差也完整，仍未排空；不改3960固定源或重跑。新wholeC37保全部原分子最大z8/actualDEN/模数余商；其它分拆和ISP继续。"
     ]
   ],
-  "indexEntry": "- **完整实际普通返回／一般4+1全十五来源的必要C37覆盖** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-all-fifteen-original-necessary-C37-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-all-fifteen-original-necessary-C37-ordinary-cover.md)：3960唯一0.3648954s/0/RSS42224已成全15真值/actualDEN、固定源序EB/E2使gcd5→1并扫描余源、字面S5及全部普通回代。Dx度95/66项=旧paid58×C37度37/38项，非零普通标签EB/E2但15标签全保；C37未factor/未反演、7x−4等未知x纤维全部留。七源/N1有限差与3959头零整闭作普通幂差拼合，得到同图全局必要C37，未排空整4+1。全source/input/53621B boundedmetadata齐全，0复跑。",
+  "indexEntry": "- **完整纯物理来源／全单位4+1真Gram的Schur三头普通单位理想** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)：规范列Yi=λiXi、K'=K/u无sqrt，真实3×3主块det2z³及逆只用旧z；实际合同给[[ℓG,zjG],[zjG,2z²kG]]与detG=2z5(2ℓGkG−jG²)。原第4jet补真正5A+B六列，Δ6=(detÛ)²u^-6detK原unit，显示三个完整普通乘子给(ℓG,jG,kG)=(1)，非约化基仍成立。只是已刊物理四阶子式覆盖的准确新三参数公式；不倒单头/Gramdet，不排空。jG=kG0的z†/w†差式全保，0程序。",
   "logLines": [
-    "3963结果稿38c2e24b/13556B/318行依据3960唯一实际run46361249643/job141656667400/1；0.3648954s/0/RSS42224，source/input均登记前全文静读，写作0数学执行。",
-    "全15 actualNUM/DEN先成.087039；固定EB gcd5→E2 gcd1.247906后全扫描，S5原普通回返.336388。Dx95/66项=paid58/29项×必要C37/38项；所有未知x及重数保。",
-    "普通证书SHA667b436e2a11a252321433c4a77aeb89a0c3a936cf7dbeec05b7972faad842c0；非零原乘子EB/E2并全15零标签，actualDEN/七源与N1恢复误差/单位尺度完整返。",
-    "3959头零整闭只支付Hline，普通有限幂差把必要C37接回同4+1；不移7x−4/J3/z*。下一完整C37全QQ因子/原重数新目标静备，特殊EB降头不沿用泛域5次界；普通ISP未完。"
+    "3964纯稿05c3a9b1/10078B全文静读；root手核B逆、Schur全部三条目、剪切后2×2块、实际6jet determinant普通乘子及jG/kG双零恢复；0数学执行。",
+    "真实主块det2z³只旧unit；Yi=λiXi与K/u无sqrt，第4jet补实际5A+B六列全confluent Vandermonde旧unit给Δ6，不是假补向量或单点rank推断。",
+    "显示1=三头普通组合，准确只付(ℓG,jG,kG)=(1)，不付任一单头或2ℓGkG−jG²。新内容为既刊四阶子式条件的真实三参数公式和全部分母/乘子。",
+    "条件jG=kG0有z−z†/w−w†完整误差，仅条件付ℓG，未排空；不更改既定15源。3963必要C37全部QQ因子新FIRST静备；free7/14纯稿已核待独立刊。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-all-fifteen-original-necessary-C37-ordinary-cover.md",
-      "blob": "38c2e24b3fe4b9b00431d4808cb3b754c051560b"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-four-plus-one-Hline-nonzero-fifteen-C37-first-actual-8542-metadata.json",
-      "blob": "6d1ac9a243d06d5c617496ce40d4ca194c91fae5"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md",
+      "blob": "05c3a9b1e586668d41f88d93e1ca403dd9bf175a",
+      "sha256": "4cbcaf32a9c7f2eff775dfb24ddeb4f3319d0233e1dbd1c8c28d7df4448c7559"
     }
   ]
 }
