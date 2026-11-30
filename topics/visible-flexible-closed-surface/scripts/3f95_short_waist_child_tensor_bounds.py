@@ -51,7 +51,7 @@ class Arc:
                 # The composite midpoint error uses the actual third positional derivatives.
                 w=(2-v.square()).sqrt();y=v*w;yv=2*(1-v.square())/w
                 yvv=-4*v/w+2*v*(1-v.square())/S.powi(w,3)
-                yvvv=-4/w-4*v.square()/S.powi(w,3)+2*(1-3*v.square())/S.powi(w,3)+6*v.square()*(1-v.square())/S.powi(w,5)
+                yvvv=I(-4)/w-4*v.square()/S.powi(w,3)+2*(1-3*v.square())/S.powi(w,3)+6*v.square()*(1-v.square())/S.powi(w,5)
                 b=box(S.F.lo,S.F.hi)
                 r3=(rat(S.a)+6*b*S.powi(y,5))*yvvv+90*b*S.powi(y,4)*yv*yvv+120*b*S.powi(y,3)*S.powi(yv,3)
                 x=v/rat(S.d)
