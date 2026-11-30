@@ -167,3 +167,5 @@
 - [R1064. Continuous ordered normal balls on the complete marked outer body of Run125 and explicit parts of its moving spatial product](R1064-continuous-ordered-normal-balls-on-the-complete-marked-outer-body-and-cross-regions.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1065. Two joined collars and an exact lower-plate test for the Run125 terminal annulus](R1065-two-joined-collars-and-an-exact-lower-plate-test-for-the-actual-terminal-annulus.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1066. Exact all-time tests for the complete roof and rounded wall against a point of the Run125 moving annulus](R1066-the-entire-roof-and-rounded-wall-admit-exact-all-time-ordered-ball-tests.md)：已证明正文明确范围，非课题全标准完成。
