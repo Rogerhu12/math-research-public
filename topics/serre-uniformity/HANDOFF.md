@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：da7ad350a74ecf6971825491ebd92b0c8b52a83d**（2026-11-30 20:54:28 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：153f88141451941d35f3e05a048833d4a316258d**（2026-11-30 21:01:30 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-varying-modulus-short-interval-sieve.md)、[完整open前态](open-archive-2026-11-30-before-varying-modulus-short-interval-sieve.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-marked-bad-prime-involution.md)、[完整open前态](open-archive-2026-11-30-before-marked-bad-prime-involution.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -36,9 +36,11 @@ R1529–1558的原Z主元、两实二次射线、真Ξ与两CM迹差均沿open/�
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1596](results/R1596-original-discriminant-two-order-bad-prime-involution-and-endpoint-characters.md)原Nx+2Ny标记精确升至判别式二整阶；真规范左右邻居同时保模4/λ与全部短行。坏p原V_F=D·P_F，P_F在整个范数圆取值为带权对合，平方逐点−Na；R₁的p+1圆点全恰单零。原完整权和的两端分别投到良奇Hecke的自/反自伴角色，T₃²=T₉−9I，三分母轨与角度权不删；指定常数P_F(0)及全P2仍未排零。
+
 [R1593](results/R1593-original-P2-full-tail-and-marked-finite-derivative-recurrence.md)原P2的全高尾由W有限导数截断精确折成全部标记S(d_j)的一条和，保β1及两个端项；R1502的Δ₂=−185/8064消去实际χ，得到指定式(4)。同一C=WH的三阶递推和共振边界证明相邻系数不共零，但目标(17C_k+72C_(k−1))/168及全和的失配仍未证。
 
-[R1589](results/R1589-original-full-Euler-Bezout-kernel-and-unique-bias-interpolation.md)全Euler核准确为X^(a−1)/(6P₀)·(G(B)A(z)−A(B)G(z))/(B−z)，A=XP；唯一(m,k)缺格及B=z/β1全核。原D在XP全部节点给真正非退化谱逆；μ_r(v)=L(v)F_r(v)，固定r₀/r₁后F_r=F_D^int+(v+31/144)v下乘k/a!。原P3是D=χD_*的全前缀，P2另取v=a…a+N一条加权和，未证一般失配。
+R1589已付原全Euler/Bézout核及真实XP全节点谱逆，唯一缺格与β1保；固定前缀的唯一插值及P2高段全式见原文/前态，χ≠0的失配仍开。
 
 R1587完整十个Euler逆和截尾J/E已付，原第32槽指定残差仍未证非零；全式及所有边界见原文与逐字前态。
 
@@ -46,7 +48,7 @@ R1583整个母下降等价于原真相位二进式；全部f₂ₙ/f₄ₙ及24(
 
 R1580固定h=η⁸(3τ)的真Weston/Rouquier切向锁全部奇好Hecke空间为D_*一维，充分窗口12(p+2)；保固定有限坏p、完整原r₀/P2，未证偏置不在线上。
 
-R1575/77两尖先唯一决定u₁/u₂（p∤7019）；全r₀/B1与三真CM读数及四阶母源/三支相容均保open/原文，尚无指定偏置失配。
+R1575/77两尖唯一u₁/u₂、三CM读数和四阶母源保原文/前态；p∤7019及r₀/B1等原范围不撤，偏置失配未证。
 
 
 R1565–70原三二边/母下降、Gauss全P′、K″非齐次及全部r₀/P2/P3保留。九素四行run46476907465/job142053401048与全部source/hash详open/原文，DONE不扩扫，p71须K″。固定前缀、Bᵖcarry、母端/十二尖和全modp²升不删；全矩满秩不代偏置失配。
@@ -75,4 +77,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，继续同一固定母的3p/9p两端和良3四邻居，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
+O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，由R1596继续同一母的带权对合/两端角色和实际低槽，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。

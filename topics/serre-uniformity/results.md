@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全标记的坏素数带权对合与两端角色**：[R1596](results/R1596-original-discriminant-two-order-bad-prime-involution-and-endpoint-characters.md)原Nx+2Ny标记精确升至判别式二整阶；真规范左右邻居同时保模4/λ与全部短行。坏p原V_F=D·P_F，P_F在整个范数圆取值为带权对合，平方逐点−Na；R₁的p+1圆点全恰单零。原完整权和的两端分别投到良奇Hecke的自/反自伴角色，T₃²=T₉−9I，三分母轨与角度权不删；指定常数P_F(0)及全P2仍未排零。
+
 - **原四列全部指标的短区间多对数筛界**：[R1594](results/R1594-original-varying-prime-modulus-and-polylogarithmic-short-interval-sieve.md)四固定列的同指标完幂在任意长H区间仅O((log2H)^(500/167+ε))个，对p=3ᵏt−1一致。更一般所有正指标n=t或3ᵏt−1、各自证人p>(log2H)^(500/167+δ)也有同计数界：固定坏位只删常数，真fine6/降层付复合指标，q=p各失一标签并在差积中控制。采用已登记固定进程θ=.667，保所有有限阈值；稀疏不代有限/排空。
 
 - **原完整解析源的高卷积与p次返回**：[R1595](results/R1595-original-complete-analytic-high-source-and-p-power-return.md)原ordinary analytic完整收缩补齐h=p与p+j（1≤j≤m+1）：前者为−8pR_mθᵖλ₁ᵖΓ_(m+1)/5，后者为同T的完整高jet卷积，不能套跨p阶乘消失。2p由实际normal正合消，所有更高h直接从整FP的至多一个p分母截止。CM analytic只保j≡1mod3；static/常数帧/主化/twister/另一接口及whole I/pI仍待。

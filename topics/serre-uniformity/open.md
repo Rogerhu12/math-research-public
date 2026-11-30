@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-varying-modulus-short-interval-sieve.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-marked-bad-prime-involution.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -50,9 +50,11 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 ## O1：原两jet及真实p进位
 
+[R1596](results/R1596-original-discriminant-two-order-bad-prime-involution-and-endpoint-characters.md)原Nx+2Ny标记精确升至判别式二整阶；真规范左右邻居同时保模4/λ与全部短行。坏p原V_F=D·P_F，P_F在整个范数圆取值为带权对合，平方逐点−Na；R₁的p+1圆点全恰单零。原完整权和的两端分别投到良奇Hecke的自/反自伴角色，T₃²=T₉−9I，三分母轨与角度权不删；指定常数P_F(0)及全P2仍未排零。
+
 [R1593](results/R1593-original-P2-full-tail-and-marked-finite-derivative-recurrence.md)原P2的全高尾由W有限导数截断精确折成全部标记S(d_j)的一条和，保β1及两个端项；R1502的Δ₂=−185/8064消去实际χ，得到指定式(4)。同一C=WH的三阶递推和共振边界证明相邻系数不共零，但目标(17C_k+72C_(k−1))/168及全和的失配仍未证。
 
-[R1589](results/R1589-original-full-Euler-Bezout-kernel-and-unique-bias-interpolation.md)全Euler核准确为X^(a−1)/(6P₀)·(G(B)A(z)−A(B)G(z))/(B−z)，A=XP；唯一(m,k)缺格及B=z/β1全核。原D在XP全部节点给真正非退化谱逆；μ_r(v)=L(v)F_r(v)，固定r₀/r₁后F_r=F_D^int+(v+31/144)v下乘k/a!。原P3是D=χD_*的全前缀，P2另取v=a…a+N一条加权和，未证一般失配。
+R1589原全Euler/Bézout核与XP全节点谱逆已付，固定前缀准确插值和P2高段均保；所有缺格/端点及31/144偏置见原文/逐字前态，χ≠0的全前缀失配仍开。
 
 [R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
 
@@ -84,7 +86,7 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 [R1557](results/R1557-original-two-elliptic-Cartier-tests-and-complete-six-point-pole-clearing.md)原S_j=(L_j/6)(C_L(C_jSα)/ω)(O)，两固定C_j与G的全CM p次补锁相；Tr_h/B(GC_j)=γ₀d_j/L_j含全部常数及三进位。h=−1六点以逐点ML精确项全清，余全SS/B1六三挠端决定Cartier；单端单位不排原两和抵消。
 
-[R1556](results/R1556-original-two-CM-characters-and-complete-quaternion-neighbor-readout.md)母η²在同K的真导子4λ、level144权一角色锁定；O_K+O_Kj,j²=−2的6(p+1)范数p元给全部p+1像线及i<p唯一整邻居分解。原AI_G全部pi槽保−1/(72r)、mod4/λ角色及β̄′²/β′耦合；仅二进标记投影rank2，不把完整算子降秩，原两指定S行仍待排。
+R1556原权一导子4λ、level144角色及完整O_K+O_Kj邻居读取已付；高β̄′²/β′耦合不删。R1596沿同一标记升整阶并保存全角度权，未由局部投影rank2推整算子降秩。
 
 R1478/R1500/R1502的原全正块仍保固定前缀、原有限截断、整除、P2、附加无穷标记、全部BP节点及Λ≠0。偏置T₀≠0已付，原S₂非零与14985S₃=30914S₂仅锁唯一Λ；完整S₂T₀+A₁u₂Δ₂T₁=0仍须排，不能用任意母矩替指定列。
 
