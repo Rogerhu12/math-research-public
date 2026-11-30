@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：a1ce6af073bc5d7079f74968531e84b49bff218d**（2026-11-30 20:42:04 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：a0f6a1fc4f5571fe1f7b511ed63e96c7c4829d28**（2026-11-30 20:49:00 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-exact-reference-and-FP-scale.md)、[完整open前态](open-archive-2026-11-30-before-deeper-three-adic-witnesses.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-full-P2-tail.md)、[完整open前态](open-archive-2026-11-30-before-deeper-three-adic-witnesses.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -34,9 +34,11 @@ R1529–1558的原Z主元、两实二次射线、真Ξ与两CM迹差均沿open/�
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1593](results/R1593-original-P2-full-tail-and-marked-finite-derivative-recurrence.md)原P2的全高尾由W有限导数截断精确折成全部标记S(d_j)的一条和，保β1及两个端项；R1502的Δ₂=−185/8064消去实际χ，得到指定式(4)。同一C=WH的三阶递推和共振边界证明相邻系数不共零，但目标(17C_k+72C_(k−1))/168及全和的失配仍未证。
+
 [R1589](results/R1589-original-full-Euler-Bezout-kernel-and-unique-bias-interpolation.md)全Euler核准确为X^(a−1)/(6P₀)·(G(B)A(z)−A(B)G(z))/(B−z)，A=XP；唯一(m,k)缺格及B=z/β1全核。原D在XP全部节点给真正非退化谱逆；μ_r(v)=L(v)F_r(v)，固定r₀/r₁后F_r=F_D^int+(v+31/144)v下乘k/a!。原P3是D=χD_*的全前缀，P2另取v=a…a+N一条加权和，未证一般失配。
 
-[R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
+R1587完整十个Euler逆和截尾J/E已付，原第32槽指定残差仍未证非零；全式及所有边界见原文与逐字前态。
 
 R1583整个母下降等价于原真相位二进式；全部f₂ₙ/f₄ₙ及24(p+3)窗见原文。f₈是旧尖，f₃₂−448f₂固定非零核尚不代实际和非零。
 
@@ -55,9 +57,7 @@ R1584实际pure二p变化的全Cartier不变性：全Weil降V₃，l1高因子�
 
 [R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。
 
-[R1573](results/R1573-original-both-deck-meromorphic-RC-and-actual-CM-critical-source.md)正T₁=bR须保R在B0的简单极；原λ₀和同有理J给全SS→CM，含kA。真good-frame N=p比例及全ram6锁CM临界−m²c_mνℓ_(n+1)e₋₁/A₁，故两deck同一SS_RC+CM_an为−16c_mνe_n/A₁−9c_mνℓe₋₁/(4A₁)。SS两critical差/static/FP与I仍保。
-
-[R1571](results/R1571-original-meromorphic-RC-complete-SS-contraction-and-CM-finite-part.md)原T₁负deck双极来源用同一J_S及E₀原函数全局移到CM；全SS权/两个ram3保，∞由真次数界无留数。Σ_RC=A₁⁻² CT𝒞_m(K₁,Ê_S)允许CM t⁻¹，新增4mc_mνℓ_(n+1)e₋₁/A₁；actual critical另留9(λ_(m+2)e₋₂−λ_(m+1)e₋₁/2)。全FP/p、static和I仍未结算。
+R1571/73原T₁真极、同一J、SS→CM及两deck/全ram临界已付；完整SS_RC、CM_an、两个critical、static和whole FP/p仍须共收缩。全部原尺度与余项逐字保前态/原文。
 
 R1566/67固定未改β参考的κ₀−b₀及两actual临界mΓpR_m、2Γp−1R_m，保e₋₂/e₋₁、低h的p²与高h的p、全harmonic/高Γ。R1555/60/63锁actual整normal/reference、Ω*、全同运和I*=I；一般SS字面pH0、γ下一位、未改β与全old/top不删。R1491–1555的σ靶/ν/Cσ、两base、Vélu/O、CM H/p及靶首p均保，R1520真DI/CM抵消不能关门。I=(x₀,y)，须在I/pI证z₁∉其它行+pI；全λ、低digits/inactive/socle及偶Hecke保。R1423只pureβ/R1438只单Q，CM ram3/node6/full12ma、V_N=V_HU_N和全部FP/p分母不可省。完整式/来源见open、原文及逐字前态。
 
@@ -71,4 +71,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已独核待推，下一步同一固定母的3p/9p两端和良3四邻居，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p+j高源全段待核，CM/static/两接口及I/pI不删。O2由R1592转随规模增长的真实辅助位；R1594较大筛待核Fouvry固定进程原文，只能稀疏不冒称排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
+O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，继续同一固定母的3p/9p两端和良3四邻居，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p+j高源全段待核，CM/static/两接口及I/pI不删。O2由R1592转随规模增长的真实辅助位；R1594较大筛待核Fouvry固定进程原文，只能稀疏不冒称排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
