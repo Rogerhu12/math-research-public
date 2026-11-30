@@ -49,3 +49,6 @@
 
 - 2026-11-30 07:52:11 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表统一全部inert Frobenius的原标记germ与完整critical EK Taylor式。根复核σi=−i下重标cσ bart、ε与共轭的关系、两无穷点各1/4的Riemann bilinear符号、f/barf相位、Gaussian Mellin/Poisson逐纯holomorphic导数与续到s1、四单位奇偶抵消、V/U逆参首p+1整jet和Cartier换参。明确固定complex值并不单独控制完整p-adic补偿和。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开9510bc4b5395947ba040baae9ce52d1e5fabef1e、私库c7f2cbb6d0874e4a6a065c870808bc509b3c1cf6，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 07:52:08 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 07:55:03 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原Cayley单系数与换参整窗。根逐formal residue核Z变换、Wronskian后两两telescoping及零常数；手核2p block的1/32和3/32、Hasse尾越过p/2p/3p/4p的整估价、W/Z的p/64、Gauss逆参估价、对角三个临界系数和所有非对角binomial的n+1消去及p阶。未使用中心原函数在外盘的任何未经证明延拓。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开d8490b0b73503ee7e8a9b4053e9e7123b5bd2bad、私库0c114e91737a8011f6d64ae7edebc7e5a0979dcd，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 07:55:01 UTC；执行端均不可用，未执行成功。

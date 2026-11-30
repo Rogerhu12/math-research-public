@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 9510bc4b5395947ba040baae9ce52d1e5fabef1e；私库 c7f2cbb6d0874e4a6a065c870808bc509b3c1cf6；2026-11-30 07:52:11 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 07:52:08 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 d8490b0b73503ee7e8a9b4053e9e7123b5bd2bad；私库 0c114e91737a8011f6d64ae7edebc7e5a0979dcd；2026-11-30 07:55:03 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 07:55:01 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 主攻一：固定E137的同一完整c0
 
@@ -30,7 +30,7 @@ E:y²=x³−137²x，rank≥2已证明。双惰strict/FS、K−7的SS/ordinary�
 
 [原Jacobi/二边](results/R1082-marked-global-jacobi-coordinate.md)：u=h0(−x/y)、u(T4)=1、v_H=Norm_Hu；h(E/H,ωV)=h0Δ_H，δ_H=−ρ_H e_H，e_H首ρ²为显式单位。真(1+i)箭给c_H⁴=λ_H²−4、λ′c_H²=−2λ_H；λ_H是真uniformizer。[全环类norm](results/R1082-marked-ring-class-norm-unit.md)：b_H=Δ_H²生成deg=(p+1)/2环类域，N(b_H)=−p；所有ℓ≠p处单位，J_H=b_H^((p+1)/2)/p是全局单位且J_H−1是当地uniformizer。
 
-[三个原球迹](results/R1082-three-spherical-hecke-original-trace.md)：全f标记weight1 F与原h给Σ_H S_Hδ_H^n=p h0^(−pn)T_p(Fh^n)(E)。J=δ^(p+1)/p、J^p−1∈p m；原Cnorm modp⁴恰n=p,p²+2p,2p²+3p三项确定组合。尾项由全trace多付p，Weil分量保留；单项非零不够。[固定PF及原角色留数](results/R1082-fixed-jacobi-picard-fuchs-weighted-residue.md)：同Cλ的(4−λ²)∇²−2λ∇−1/4给固定U/V；原Frob全标量Fθ=b_pω、Fω=−pθ/b_p，故U(λ_H)=0、Δ_H=b_pV(λ_H)。Newton首盘恰m=p+1原根；D_p(λ_H)=λ_H/ρ_H保Teich全角，c0=4h0b_p/m·ΣRes Rσ D_p/[λ(4−λ²)U]。真实σ标记最初分有限族，原点先保。[三个PF短区间](results/R1082-three-picard-fuchs-ranges-original-trace.md)逐标证明Rσ(0)=σ(4fL(barψ,1)/(h0Ω))=0；外环带vλ=1/[5(p+1)]与全尾估值给Cnorm modp⁴仅三个截止p+1、2p+2、3p+3的确定组合。首B/B0 modp是真Hasse H/(H′(0)λ)，第一格已可由rank2消；后二格及第一格的两次Witt提升仍待控制。[统一标记Cayley系数](results/R1082-fixed-marked-cayley-critical-coefficients.md)：逐torsion重标给所有inert p的Rσ=ε(cσ)^−1 R+。固定z=V/U、G=UR+；ΩJ=h0Ω、B=−π/(2ΩJ)，偶n的g_n=(4f/ΩJ)(−fB/(barfΩJ))^n L(barψ^(2n+1),n+1)，奇n为0。首Cartier窗为g_(p+1)/4 modp，仅原第一格，不能以单个临界值代全组合。
+[三个原球迹](results/R1082-three-spherical-hecke-original-trace.md)：全f标记weight1 F与原h给Σ_H S_Hδ_H^n=p h0^(−pn)T_p(Fh^n)(E)。J=δ^(p+1)/p、J^p−1∈p m；原Cnorm modp⁴恰n=p,p²+2p,2p²+3p三项确定组合。尾项由全trace多付p，Weil分量保留；单项非零不够。[固定PF及原角色留数](results/R1082-fixed-jacobi-picard-fuchs-weighted-residue.md)：同Cλ的(4−λ²)∇²−2λ∇−1/4给固定U/V；原Frob全标量Fθ=b_pω、Fω=−pθ/b_p，故U(λ_H)=0、Δ_H=b_pV(λ_H)。Newton首盘恰m=p+1原根；D_p(λ_H)=λ_H/ρ_H保Teich全角，c0=4h0b_p/m·ΣRes Rσ D_p/[λ(4−λ²)U]。真实σ标记最初分有限族，原点先保。[三个PF短区间](results/R1082-three-picard-fuchs-ranges-original-trace.md)逐标证明Rσ(0)=σ(4fL(barψ,1)/(h0Ω))=0；外环带vλ=1/[5(p+1)]与全尾估值给Cnorm modp⁴仅三个截止p+1、2p+2、3p+3的确定组合。首B/B0 modp是真Hasse H/(H′(0)λ)，第一格已可由rank2消；后二格及第一格的两次Witt提升仍待控制。[统一标记Cayley系数](results/R1082-fixed-marked-cayley-critical-coefficients.md)：逐torsion重标给所有inert p的Rσ=ε(cσ)^−1 R+。固定z=V/U、G=UR+；ΩJ=h0Ω、B=−π/(2ΩJ)，偶n的g_n=(4f/ΩJ)(−fB/(barfΩJ))^n L(barψ^(2n+1),n+1)，奇n为0。首Cartier窗为g_(p+1)/4 modp，仅原第一格，不能以单个临界值代全组合。[单一Cayley原函数](results/R1082-one-cayley-primitive-original-trace.md)：Z=λ(B/(B0A))^(1/m)、W=V/A、I′=G，三窗telescoping给Cnorm≡−h0b_pd0(3m+1)(p/B0)³[Z^(3m+1)]I(W/(1+B0 Z^m/p))/(p²−1) modp⁴。完整≤3m换参W/Z≡1 modp，但二阶=p/64 modp²；g_n≥−floor((n−2)/m)。已列所有一次/二次Witt补偿，仍须证明其完整和的跨p上界。
 
 ## 主攻二：E389原mixed读数与Igusa/Hecke
 

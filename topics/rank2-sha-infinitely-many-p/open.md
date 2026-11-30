@@ -521,3 +521,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：全部inert p的同一固定标记germ及其精确临界Hecke Taylor系数**：实际σ通过cσ作用于全f-torsion，原Rσ=ε(cσ)^−1R+；z=V/U、G=UR+的全部偶次系数为(4f/ΩJ)(−fB/(barfΩJ))^n L(barψ^(2n+1),n+1)，B=−π/(2ΩJ)，奇次为0。正规化续和、周期Legendre符号及p整jets均逐项支付。g_(p+1)/4识别首Cartier窗，仍未支付原三窗合成量的无穷p上界。 [完整证明](results/R1082-fixed-marked-cayley-critical-coefficients.md)。
+
+
+**R1082：原三个短窗精确合为同一Cayley原函数的一个系数，保完整换参误差**：Z=λ(B/(B0A))^(1/(p+1))、W=V/A、I′=G，Cnorm modp⁴是−h0b_pd0(3m+1)(p/B0)³[Z^(3m+1)]I(W/(1+B0Z^m/p))/(p²−1)。W/Z≡1 modp至3m，真实二阶p/64不可无证删除；Gauss scaling给v(g_n)≥−floor((n−2)/m)，确定全部可存活的一次、二次补偿。尚未证明完整读数的∞p上界。 [完整证明](results/R1082-one-cayley-primitive-original-trace.md)。
