@@ -1,4 +1,4 @@
-name: Held10 strictly enclose the complete fixed physical background of the matched microscopic disk
+name: Held10 retain the finite Cartesian tensor of the entire inner microscopic cap from its actual field
 on:
   push:
     branches: [main]
@@ -8,65 +8,69 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-fixed-microbackground-continuous
+  group: held10-605683e0-m3-full-central-tensor-current
   cancel-in-progress: false
-env:
-  TOPIC: topics/visible-flex-held-10pct
-  DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 23aecb9b48c89c5170038564dac78e4481fc1edb
-  PYTHONUNBUFFERED: '1'
-  PYTHONDONTWRITEBYTECODE: '1'
-  OPENBLAS_NUM_THREADS: '1'
-  OMP_NUM_THREADS: '1'
-
 jobs:
-  joint-disk:
+  continuous-cap:
     runs-on: ubuntu-24.04
-    timeout-minutes: 59
+    timeout-minutes: 175
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v4
         with:
-          filter: blob:none
-          sparse-checkout: topics/visible-flex-held-10pct
           fetch-depth: 1
+          filter: blob:none
           persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/github-script@v8
-        with:
-          script: |
-            require('node:fs').appendFileSync(process.env.GITHUB_PATH,require('node:path').dirname(process.execPath)+'\n');
-      - name: Recover immutable native solver source and read the current rules
-        run: |
-          python -m pip install numpy==2.3.5 mpmath==1.3.0 scipy==1.16.3
-          python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15370360401'
-          run-id: 46401039531
           github-token: ${{ github.token }}
+          artifact-ids: '15384649149'
+          run-id: 46431517143
           merge-multiple: true
-          path: ${{ runner.temp }}/template
+          path: ${{ runner.temp }}/actual
       - uses: actions/download-artifact@v4
         with:
+          github-token: ${{ github.token }}
+          artifact-ids: '15384672465'
+          run-id: 46428897010
+          merge-multiple: true
+          path: ${{ runner.temp }}/annulus
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          artifact-ids: '15375295329'
+          run-id: 46410833304
+          merge-multiple: true
+          path: ${{ runner.temp }}/disk
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
           artifact-ids: '15378311454'
           run-id: 46417969421
-          github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/design
-      - name: Certify the true radial normalization and ordinary Hessian of the complete rotational background
+      - name: Store stable Cartesian corrections and all scalar-height jets bound to the real outer collar
         run: |
+          python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
           python - <<'PY'
           import os,subprocess,sys
           from pathlib import Path
           t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
-          f,=(t/"template").rglob("config.json");g,=(t/"design").rglob("microtail-linear-design.json")
-          subprocess.run([sys.executable,d/"threefold_micro_background_proof.py","--source",t/"new-tail-native/bundle/topics/visible-flexible-closed-surface","--config",f,"--design",g,"--out",t/"fixed-microbackground"],check=True)
+          one=lambda n:next((t/"actual").rglob(n))
+          subprocess.run([sys.executable,d/"threefold_micro_tensor_source.py","--annulus",t/"annulus","--disk",t/"disk","--design",t/"design","--raw",one("all-physical-nodes.json.gz"),"--background",one("material-background.json.gz"),"--collar",one("outer-collar-jets-768.npz"),"--out",t/"central-cartesian"],check=True)
           PY
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-strict-actual-microbackground-${{ github.run_id }}
-          path: ${{ runner.temp }}/fixed-microbackground/*.json
+          name: held10-central-cartesian-full-microscopic-tensor-${{ github.run_id }}
+          path: ${{ runner.temp }}/central-cartesian
           retention-days: 10

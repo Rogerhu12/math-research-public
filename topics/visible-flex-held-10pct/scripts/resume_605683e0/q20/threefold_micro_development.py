@@ -73,7 +73,7 @@ def scalar_fields(src):
     return SimpleNamespace(ann=A,annmesh=r,innermesh=r_native,scalar=coeff,mean=means,geo=geo,
                           af=digest(af),connector=digest(dfile),source_H=H,seam=seam,lo=lo,cuff=cuff)
 
-def develop(c,angles,res,out):
+def develop(c,angles,res,out,*,capture=None):
     data=np.asarray(c.geo["rows"]);z=data[np.argsort(data[:,0],kind="stable")]
     _,idx=np.unique(z[:,0],return_index=True);z=z[idx]
     ri=c.ann.ri;wmask=(z[:,0]<ri)&(z[:,0]>c.cuff)
@@ -111,6 +111,7 @@ def develop(c,angles,res,out):
             e=np.exp(1j*phi);v=(g/(speed+1))*e+np.expm1(1j*phi)
             drspeed=(w[:,None]*wp[:,None]-fr*frr)/speed
             matrices[0,:,sl]=integ(v,rad);matrices[1,:,sl]=v;matrices[2,:,sl]=(drspeed+1j*speed*phir)*e
+        if capture is not None:return capture(rad,matrices)
         phase=np.exp(1j*th)
         stack=lambda u,v:np.stack([u.real,u.imag,v],axis=-1)
         dot=lambda a,b:np.einsum("ijk,ijk->ij",a,b)
