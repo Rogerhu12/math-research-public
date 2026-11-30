@@ -6,7 +6,7 @@ import math
 
 SCRIPTS=Path(__file__).resolve().parents[2]
 sys.path[:0]=[str(SCRIPTS/"resume_605683e0/regular_prefix"),
-              str(SCRIPTS/"geometry_605683e0_cone/soft_turns")]
+              str(SCRIPTS/"geometry_605683e0_cone/soft_turns"),str(SCRIPTS)]
 import true_profile as reference
 from true_profile import v,iv,low,high,bound,union,primitive,integral_coefficients
 from regular_cap_factory import FIXED_R052_W030 as DISK
