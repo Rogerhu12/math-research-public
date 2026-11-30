@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原三同源的短二项式原函数与五节点完整判据（已证明必要子系统）**：[R1527](results/R1527-original-three-isogeny-short-binomial-square-and-five-marked-nodes.md)原三对应Hasse平方精确为J₀Σbinom(n,h)²s²ʰ；同一D的Laurent支撑两边均短于p，真实端D(−1)=0锁唯一常数。完整p槽化为短正部的三个读数，η±确由Frob对换。原固定前缀/P2与五个P3节点给含χ≠0的精确商空间判据；三阶子式非零足以排原门，未证全p必非零。
+
 - **原变化半Norm权的两种二次反射及全部分母读数（已证明双向零支）**：[R1526](results/R1526-original-half-norm-three-line-packet-and-quadratic-reflections.md)变化权t=(p+1)/2的真三线包属于εωᵗ；两个反射分别读−3dp虚二次与3p实二次域，固定A包非零 iff p∤基本单位系数y_p。圆分生成元首项g(ε)h(−3dp)/t!为unit；实际整窗给k_F/k_A的τ0比例。每个同Z位真Tate读数为8σν⁻ᵗC₂；保Pell零支及两独立线同时全裂，未证与原Z矛盾。
 
 - **原物理三同源的全迹、P2伴随与真实分歧p槽（已证明必要式）**：[R1525](results/R1525-original-physical-three-isogeny-traces-and-ramified-p-slots.md)同一物理三同源的四次迹F为degree2p−1整多项式，全部Hasse权与Fricke相位保真。B1的p槽保不分歧/三分歧两臂及9/128真CM常数；原M同迹给全P3节点，伴随迹运输P2有界primitive。三个有理原节点共χ消W(β±)得式(8)，未证一般不相容。
