@@ -1,4 +1,4 @@
-name: 3f95 continue the proven crown using its full position Jacobian
+name: 3f95 enclose the four curvature spans of the full-position crown
 on:
   push:
     branches: [main]
@@ -220,10 +220,39 @@ jobs:
               p["history"][4]["field"]!=req["guarded_parent"] or p["history"][4]["coefficient"]!=req["guarded_coefficient"] or
               any(q["guard"]["K"]>p["prescribed_curvature_cap"] or q["guard"]["violation"] for q in p["history"])):
               raise ValueError("Different curvature-repaired parent or angular guard")
+          if req.get("close_known_bd7f"):
+              scalar=s.parent/"notes/2026-11-30-3f95-r262-bd7f-four-sparse-position-controls.json"
+              if hashlib.sha256(scalar.read_bytes()).hexdigest()!="a9a42d8d6ebc6b03314156deaac0372a1ba4fe19821728e1e9c5a04e442743a5":raise ValueError("Changed the stored physical controls")
+              controls=json.loads(scalar.read_bytes())
+              if req["steps"]!=4 or p["new_steps"]!=4 or len(p["history"])!=61 or len(controls["controls"])!=4:raise ValueError("Different selected physical chain")
+              for a,b in zip(p["history"][-4:],controls["controls"],strict=True):
+                  if any(a[k]!=v for k,v in b.items()):raise ValueError(("Changed physical update",b["step"]))
+              if p["prescribed_curvature_cap"]!=8.66 or p["base"]!=controls["base"] or last["target"]!=controls["target"]:raise ValueError("Wrong known physical parent")
+              job="141738646792";receipt="5a4397261afc2fe178e88d49351859e86e62e707ab087df07c5381cc0c74db4f"
+              log=r/"bd7f-original-complete.log";proof=r/"bd7f-original-complete.json"
+              subprocess.run(["curl","--fail","--silent","--show-error","--location","--retry","2","--config","-",
+                              "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/"+job+"/logs","--output",str(log)],
+                              input='header = "Authorization: Bearer '+os.environ["READ_JOB_TOKEN"]+'"\n',text=True,check=True)
+              lines=[]
+              for line in log.read_text().splitlines():
+                  if receipt not in line or '"strict_same_target_decrease"' not in line:continue
+                  obj=json.loads(line[line.index("{"):]);got=obj.pop("receipt",None);data=json.dumps(obj,allow_nan=False)+"\n"
+                  if got==receipt and hashlib.sha256(data.encode()).hexdigest()==receipt:lines.append(data)
+              if len(lines)!=1:raise ValueError("Wrong original bd7f continuous proof output")
+              proof.write_text(lines[0]);queries=r/"bd7f-8192-queries.json";frame=r/"bd7f-8192-frame.json"
+              queries.write_text(json.dumps([{"pi":[2*j+1,6*8192]} for j in range(8192)]))
+              subprocess.run(["node",s/"3f95_r262_r351_point_frame.cjs",queries,frame],check=True)
+              dest=r/"bd7f-four-roots.json"
+              subprocess.run([sys.executable,"-u",s/"3f95_r262_ascending_31b_projected_curvature.py","--manifest",r/"g07fine/manifest.json",
+                  "--frame",frame,"--original",proof,"--log",log,"--field",r/"guarded64"/last["path"],"--base",p["base_path"],"--out",dest,"--depth","17"],check=True)
+              closed=json.loads(dest.read_bytes());print(json.dumps(dict(stage="actual_bd7f_new_curvature_result",field=last["field"],
+                  all_four=closed["original_whole_paid"],states=closed["coverage"],receipt=hashlib.sha256(dest.read_bytes()).hexdigest())),flush=True)
+              with open(os.environ["GITHUB_ENV"],"a") as env:env.write("BD7F_ALREADY_MEASURED=1\n")
           print(json.dumps(dict(stage="verified_released_dense_curvature_chain",chosen=last["field"],coefficient=last["coefficient"],
                           further_steps=p["new_steps"],replayed_guarded=p["replayed_guarded_steps"],guard=last["guard"],base=p["base"],from_archive=p["replayed_parent"])),flush=True)
           PY
       - name: Cover the entire physical child and compare the old and new marked outer latitudes
+        if: env.BD7F_ALREADY_MEASURED != '1'
         shell: bash
         run: |
           set -euo pipefail
