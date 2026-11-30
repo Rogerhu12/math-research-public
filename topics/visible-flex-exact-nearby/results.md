@@ -181,3 +181,5 @@
 - [R151：原正侧残差段直到三个明确低门的真实连续分支](results/R151-positive-residual-continuation-to-three-explicit-low-gates.md)：全t高cut解析/H8193自动准入，去掉全体A³和高导爆炸障碍；要么t=1，要么新低体范数、原terminal A³或真实低cut之一碰界，实际选择仍待。
 
 - [R152：任意已解非零谐波且极端正则的形式阶自动腰均值闭合](results/R152-pole-regular-holonomy-forces-the-waist-mean-at-every-order.md)：真双极holonomy与纬反射迫waist mean逐阶为零；适用于有界shape/真实径向设计，不授形式级数收敛或有限族。
+
+- [R154：五个真实负根列及稳定腰部消元](results/R154-five-actual-negative-root-columns-and-elimination.md)：原3073格、whole193×5与无限误差全收；PN最小奇异>.6707159、graph<.072028，原正selected约束和其余全系统仍在。
