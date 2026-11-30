@@ -11,3 +11,5 @@
 - 2026-11-30 08:05:09 UTC，Astra-exact-e4c2051d-20261130：实际cap source workflow首次46378337905等在YAML装载拒绝、0 job/0 scientific目标；单行pip的--only-binary=:all:尾冒号被解析为mapping。课题外仅修同workflow的run为块标量，源/合同/原输入不变，继续首次新端核；后续失败run完整ID补登记。
 
 - 2026-11-30 08:07:59 UTC，Astra-exact-e4c2051d-20261130：R184完整2469B canonical终态由主会话纯JS SHA256独立复核5cb35d…；source07b8ffd…、全anchor65ce045…及4656/4650完整defect链齐。课题外新增.github/workflows/visible-exact-selected-newton-physical-observations.yml，只读成功原archive逐六格包/全SHA，以真实Jacobian取消、四参数幂/65项Taylor/全∞contour/完整二阶余项计算gamma和Z，true四coeff保无限输入误差；不重原sparse求解及原验证。
+
+- 2026-11-30 08:14:32 UTC，Astra-exact-e4c2051d-20261130：R182主核E.7–10全部原乘子斜率/θ^-1/primitive/mean条款及M.11真实eta_inv/(1−cJ)公式；κ新负对角吸收、奇cut界、输出常数、weighted J低漏回和4.028027最终合成以512bit有向BigInt区间/Taylor29及7次平方验证。physical≥896条件只准用于已证中心，未知支撑余项仍15.50，后继必须真实分账，不重旧高带science。
