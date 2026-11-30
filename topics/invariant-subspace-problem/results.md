@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／真Z余因子与整个实际位置核心有限** — [R150-appendix-unit211-marked-cubic-entire-zero-original-Z-cofactor-unique-residual-quadratic-and-finite-fixed-K-position-core.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-Z-cofactor-unique-residual-quadratic-and-finite-fixed-K-position-core.md)。一般HB原ruling、Hermite余式、完整二次Norm及两R图普通回返；不倒未首一三次头，保全部nil。有限性只计真实位置，非全权尺度或整Φ0排空。
+
 - **unit311／非零纯m覆盖与全nil规范核心≤132** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-nonzero-parameter-cover-and-full-nil-core-132.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-nonzero-parameter-cover-and-full-nil-core-132.md)。全7×7伴随普通返回、完整模7Bézout非零证、系数共同unit和Artin有限生成保全部厚度；界只计规范两参/trace/Gram，不计物理位置与w尺度。纯手证明。
 
 - **unit311／单基边真两参数Gram、八恢复差与七原余源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-two-parameter-actual-Gram-recovery-and-original-compatibilities.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-two-parameter-actual-Gram-recovery-and-original-compatibilities.md)。PB/EB恢复实际S,b；同一ξ运输保全十五源；NB/P2给完整三次/四次相容，PC/EC普通付m+1，未知头和物理位置均保。纯手证明。
