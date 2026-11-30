@@ -29,6 +29,7 @@ def main():
         return out+marked.directions()
     def constrained(grids,c,dirs,obs,base,inv,bounds):
         G,rhs=walls(grids,c,dirs,obs,base,inv,bounds)
+        if os.environ.get("ASTRA_TORUS_MEASURE_POLICY")=="observe":return G,rhs
         m=cache["input"]
         # This is the actual Jacobian at the full archived parent. The next
         # outer physical stage replaces it. Every scaling below uses the
