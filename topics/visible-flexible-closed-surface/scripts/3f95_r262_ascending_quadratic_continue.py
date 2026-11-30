@@ -86,6 +86,8 @@ def current_data(models,x):
     jets = [fixed.physical(m,x) for m in models]
     obs = [fixed.observation(m,j) for m,j in zip(models,jets)]
     packs = [nested.actual_sites(m,j) for m,j in zip(models,jets)]
+    for model,(rows,_) in zip(models,packs,strict=True):
+        model["active_Gram_count"]=len(rows)
     return jets,obs,np.concatenate([q for q,_ in packs]),np.concatenate([j for _,j in packs])
 
 
@@ -276,7 +278,7 @@ def main():
     src.add_argument("--replay-recorded",action="store_true",help="Solve only the 15 selected directions and verify each actual archive")
     p.add_argument("--current-line",action="store_true",help="Follow the actual current accepted input with its own four-grid geometry gates and identities")
     p.add_argument("--steps",type=int,default=10)
-    p.add_argument("--candidate-directions",choices=("full","local","tracked-local","both"),default="full")
+    p.add_argument("--candidate-directions",choices=("full","local","tracked-local","covered-local","both"),default="full")
     o=p.parse_args()
     if o.steps<1:p.error("At least one physical continuation step is required")
     o.out.mkdir(parents=True,exist_ok=False)
@@ -300,7 +302,8 @@ def main():
             raise ArithmeticError("The direct nested physical transfer changed the accepted geometry or observer")
         support=compact.tracked_support(32,checked)
         rows=compact.support_rows(fixed,32,*support)
-        if len(rows)!=5 or any(not compact.check_radial_zeros(m,rows,*support) for m in models):
+        if (len(rows)!=5 or support[1]>compact.RIGHT or
+            any(not compact.check_radial_zeros(m,rows,*support) for m in models)):
             raise ArithmeticError("The initial 250-column physical support changed")
         start=o.out/"direct-8-to-32.npz"
         snapshot(start,x,(32,16),meta)
@@ -343,10 +346,12 @@ def main():
             extras,gate=curvature.directions(fixed,models,x,obs,raw,jac,validated)
             if gate:validated=True
             dirs.extend(extras)
-        if o.candidate_directions in ("local","tracked-local","both"):
+        if o.candidate_directions in ("local","tracked-local","covered-local","both"):
             compact=fixed.load("3f95_r262_ascending_local_support")
-            local,bounds=compact.directions(fixed,curvature,models,jets,obs,raw,jac,x,
-                                            tracked=o.candidate_directions=="tracked-local")
+            tracked=o.candidate_directions in ("tracked-local","covered-local")
+            if o.candidate_directions=="covered-local" and not (o.direct_nesting and step==1):
+                tracked="cover"
+            local,bounds=compact.directions(fixed,curvature,models,jets,obs,raw,jac,x,tracked=tracked)
             source.emit("physical_compact_radial_displacements",step=step,parent=parent,**bounds)
             dirs.extend(local)
         choices=[]
