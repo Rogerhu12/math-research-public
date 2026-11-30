@@ -21,6 +21,7 @@ GRAPH="add009831fb96c3f388a755eaf3c00f60c3330b3dd5cccf5f5d84b3c6e4944f1"
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("original","design","work"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--annulus",type=Path)
     a=p.parse_args();work=a.work.resolve();events=work/"events";events.mkdir()
     graph=original.unique(a.original,"linear-graph.json");port=graph.parent/"solver-port.json";cfgfile=graph.parent/"config.json"
     if tuple(map(original.hashfile,(graph,port,cfgfile)))!=(GRAPH,PORT,CONFIG):raise ValueError("Wrong full M3 physical template")
@@ -29,6 +30,13 @@ def main():
     h=d["h"];gamma=d["vertical_over_h_squared"];native=work/"native-source";chord=work/"chord-source"
     physical_cut=d["r_inner"];cut_w=d["scaled_template_cut_w"]
     H=[r["linearized_U_from_actual_interior_H"]*physical_cut*cut_w for r in d["rows"]]
+    origin="Linear connector propagation of all actual inner height components from r=.003"
+    if a.annulus:
+        report=original.read(original.unique(a.annulus,"annulus-return.json"))
+        assert report["connector_sha256"]==original.hashfile(designfile) and report["stages"][-1]["accepted"]
+        annfile=original.unique(a.annulus,"annulus-2.npz");assert original.hashfile(annfile)==report["stages"][-1]["field_sha256"]
+        with original.np.load(annfile) as state:H=state["inner_H"].tolist()
+        origin="Accepted original nonlinear outer annulus on this fixed physical metric: "+original.hashfile(annfile)
     assert len(H)==24 and 0<H[0]<1e-13 and all(math.isfinite(x) for x in H)
     original.instrument(chord/"scripts")
     worker=chord/"scripts/950f-tail-stage-port-v3.mjs"
@@ -50,7 +58,7 @@ def main():
     source=work/"actual-binding.json"
     original.dump(source,dict(template_config=CONFIG,template_port=PORT,template_graph=GRAPH,covariance="mu'=gamma*h^8*mu",
          source_true_regular_field=d["actual_regular_field"],fixed_connector=original.hashfile(designfile),
-         input_H=H,input_origin="Linear connector propagation of all actual inner height components from r=.003",
+         input_H=H,input_origin=origin,
          new_micro_radius=physical_cut,new_cut_w=cut_w,h=h,gamma=gamma,complete_annular_join=False))
     env=dict(os.environ,VISIBLE_FLEX_SOURCE_ROOT=str(root),CLOSING_TAIL_CACHE=str(root/"topics/large-amplitude-twist-flex/scripts"),
         VISIBLE_FLEX_NATIVE_MANIFEST=str(manifest),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=original.hashfile(manifest),
@@ -79,7 +87,7 @@ def main():
         packet=dict(config=cfg,request=req,response=response,source=original.read(source))
         checkpoint=folder/"packet.json.gz";checkpoint.write_bytes(gzip.compress(json.dumps(packet,separators=(",",":"),allow_nan=False).encode(),mtime=0))
         accepted=response.get("converged") is True
-        ret=dict(accepted=accepted,residual=response.get("residual"),blocks=response.get("blocks"),error=response.get("error"),
+        ret=dict(accepted=accepted,residual=response.get("residual"),blocks=response.get("blocks"),error=response.get("failed",response.get("error")),last_iteration=response.get("lastIteration"),
                  min_A=response.get("minA"),min_D=response.get("minD"),audit=response.get("audit"),history=response.get("history"),
                  packet_sha256=original.hashfile(checkpoint),finite_full_DN=False,full_outer_annulus_coupled=False)
         if accepted:

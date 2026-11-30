@@ -76,6 +76,7 @@ class Connector:
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("template","disk","out"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--outer",type=float,default=.003);p.add_argument("--field",type=Path)
     a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
     port,=a.template.rglob("solver-port.json");cfg,=a.template.rglob("config.json")
     assert digest(port)==TEMPLATE_PORT and digest(cfg)==TEMPLATE_CONFIG
@@ -85,13 +86,21 @@ def main():
     interior=a.disk/"interior-port-jets.npz";assert digest(interior)==actual["interior_ports_sha256"]
     with np.load(interior) as z:radii=z["r"];interior_H=z["H"];orders=z["all_orders"]
     assert np.array_equal(orders[:25],np.arange(25)*3)
-    connector=Connector();ro=float(connector.ro);ri=float(connector.ro*connector.alpha)
-    ix,=np.flatnonzero(radii==ro)
+    connector=Connector(ro=f(a.outer));ro=float(connector.ro);ri=float(connector.ro*connector.alpha)
+    at=np.flatnonzero(radii==ro)
+    if len(at)==1:
+        local=interior_H[at[0]]
+    else:
+        from threefold_regular_cap import ThreefoldGrid,radial
+        if a.field is None or digest(a.field)!=actual["field_sha256"]:raise ValueError("Actual full field needed at this new fixed radius")
+        with np.load(a.field) as data:b,H=data["b"].copy(),data["H"].copy()
+        g=ThreefoldGrid(np.asarray([(ro/float(R))**2]),np.ones(1),36,30,768)
+        local=radial(g,b,H)[0][0]
     rows=[]
     for i,(m,D) in enumerate(zip(old["modes"],old["linearSlope"])):
         sign,log_gain,Dnew=connector.ray(m,D,float(R))
         si,lg,Di=connector.ray(m,D,ro)
-        h0=float(interior_H[ix,i+1]);hc=actual["accepted_H"][i]
+        h0=float(local[i+1]);hc=actual["accepted_H"][i]
         wi=float(connector.h*connector.vertical_factor*W);u1=hc*sign*math.exp(-log_gain)/(ri*wi)
         u2=h0*si*math.exp(-lg)/(ri*wi)
         rows.append(dict(m=m,old_stable_D=D,new_linear_cut_D=Dnew,micro_at_ro_D=Di,

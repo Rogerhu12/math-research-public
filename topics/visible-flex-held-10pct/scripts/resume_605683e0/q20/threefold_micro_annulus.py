@@ -10,12 +10,12 @@ from scipy.integrate import solve_bvp
 
 from regular_cap_darboux import digest,write
 from threefold_regular_cap import ThreefoldGrid,profile,radial,R,W
-from threefold_micro_connector import Connector,bernstein
+from threefold_micro_connector import Connector,bernstein,f as exact_float
 
 class Annulus:
     def __init__(self,design,source_state,physical_H,inner_packet=None,angles=384):
         self.M=24;M=self.M;self.n=angles
-        self.connector=Connector();self.ri=design["r_inner"];self.wi=design["scaled_template_cut_w"]
+        self.connector=Connector(ro=exact_float(design["r_outer"]));self.ri=design["r_inner"];self.wi=design["scaled_template_cut_w"]
         self.H=np.asarray(physical_H);self.ms=3*np.arange(M+1)
         th=2*np.pi*np.arange(angles)/angles
         self.co=np.cos(np.outer(self.ms,th));self.si=np.sin(np.outer(self.ms,th))
@@ -105,10 +105,34 @@ class Annulus:
                     inner_H=H.tolist(),inner_slope=slope.tolist(),outer_slope=(W*sol.y[M:,-1]).tolist(),
                     bc=float(abs(self.bc(sol.y[:,0],sol.y[:,-1])).max()))
 
+class RadialUnits:
+    """Invertible nodewise re-scaling r/R; solve the same annulus at every refinement."""
+    def __init__(self,base):
+        self.base=base;self.lo=base.ri/R
+    def units(self,t):return self.lo*np.exp(t)
+    def rhs(self,t,y):
+        s=self.units(t);return self.base.rhs(t,s*y)/s-y
+    def jac(self,t,y):
+        s=self.units(t)
+        return self.base.jac(t,s*y)-np.eye(y.shape[0])[:,:,None]
+    def bc(self,lo,hi):
+        raw=self.base.bc(lo*self.lo,hi);return raw/np.r_[np.ones(24),np.full(25,self.lo)]
+    def bc_jac(self,lo,hi):
+        a,b=self.base.bc_jac(lo*self.lo,hi);d=np.r_[np.ones(24),np.full(25,self.lo)][:,None]
+        return a*self.lo/d,b/d
+    def physical(self,sol):
+        from types import SimpleNamespace
+        def evaluate(t,order=0):
+            s=self.units(t)
+            if order==0:return s*sol.sol(t)
+            if order==1:return s*(sol.sol(t,1)+sol.sol(t))
+            raise ValueError("Physical audit uses only values and first derivatives")
+        return SimpleNamespace(x=sol.x,y=evaluate(sol.x),sol=evaluate)
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("design","disk","out"):p.add_argument("--"+k,type=Path,required=True)
-    p.add_argument("--packet",type=Path);p.add_argument("--restart",type=Path);a=p.parse_args()
+    p.add_argument("--packet",type=Path);p.add_argument("--restart",type=Path);p.add_argument("--radial-normalization",action="store_true");a=p.parse_args()
     designfile,=a.design.rglob("microtail-linear-design.json");state,=a.disk.rglob("state.npz");d=json.loads(designfile.read_text())
     assert digest(state)==d["actual_regular_field"]=="dda92f5fe2e040a8b315e19b67edb8f1c06408f13eb6e89a1e15c0b2665df22e"
     H=[r["actual_cut_H"] for r in d["rows"]]
@@ -117,12 +141,16 @@ def main():
     t=np.unique(np.r_[0.,np.linspace(0,tip,161),breakpoints,tip]);Y=ann.initialize(t)
     if a.restart:
         with np.load(a.restart) as prev:t,Y=prev["t"],prev["states"]
+    if a.radial_normalization and a.restart:raise ValueError("Read the radial chart stored with a restart before enabling this mode")
+    fixed=RadialUnits(ann) if a.radial_normalization else ann
+    if a.radial_normalization:Y=Y/fixed.units(t)
     a.out.mkdir(exist_ok=True,parents=True);reports=[]
     for stage,tol in enumerate([1e-8,1e-10],1):
-        sol=solve_bvp(ann.rhs,ann.bc,t,Y,fun_jac=ann.jac,bc_jac=ann.bc_jac,tol=tol,bc_tol=1e-12,max_nodes=3200,verbose=1)
+        sol=solve_bvp(fixed.rhs,fixed.bc,t,Y,fun_jac=fixed.jac,bc_jac=fixed.bc_jac,tol=tol,bc_tol=1e-12,max_nodes=3200,verbose=1)
         f=a.out/("annulus-"+str(stage)+".npz")
-        np.savez_compressed(f,t=sol.x,states=sol.y,coeff=sol.sol.c,outer_H=H,inner_H=ann.ri*ann.wi*sol.y[:ann.M,0])
-        check=Annulus(d,state,H,a.packet,angles=768);audit=check.audit(sol)
+        real=fixed.physical(sol) if a.radial_normalization else sol
+        np.savez_compressed(f,t=sol.x,states=real.y,coeff=sol.sol.c,radial_units=a.radial_normalization,r_inner=ann.ri,outer_H=H,inner_H=ann.ri*ann.wi*real.y[:ann.M,0])
+        check=Annulus(d,state,H,a.packet,angles=768);audit=check.audit(real)
         row=dict(accepted=bool(sol.success),solver_message=sol.message,requested_tolerance=tol,nodes=len(sol.x),
                  iterations=sol.niter,max_rms=float(sol.rms_residuals.max()),field_sha256=digest(f),audit=audit)
         reports.append(row);write(a.out/"annulus-return.json",dict(connector_sha256=digest(designfile),stages=reports,
