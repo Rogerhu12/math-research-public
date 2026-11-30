@@ -1,0 +1,124 @@
+{
+  "scope": "Q20 continuous circle and a common one-sided physical collar at all amplitudes. Exact rational/directed assertions; displayed numbers rounded.",
+  "original_trace_sha256": "ea0b6c1f98184b6f3d6b24bc0471b3fa92e7ff356659fc37e01347888d8f05fc",
+  "full_worker_summary_sha256": "f0daead26efb94eb7b6da739cbe5e24ce58adca393d9872a833f1e57754010ae",
+  "radius_range": [
+    0.3,
+    0.30000000000000004
+  ],
+  "slope_range": [
+    0.08,
+    0.08000000000000027
+  ],
+  "exact_hull": {
+    "radius": [
+      "5404319552844595/18014398509481984",
+      "1351079888211149/4503599627370496"
+    ],
+    "w": [
+      "108890357414700308308279874378165827665/1361129467683753853853498429727072845824",
+      "2882303761517127/36028797018963968"
+    ]
+  },
+  "exact_source_controls": {
+    "rCut": "5404319552844595/18014398509481984",
+    "wCut": "5764607523034235/72057594037927936",
+    "capMode": "cut-preserving"
+  },
+  "rows": {
+    "worker": {
+      "Kosc": 0.4298926559360288,
+      "P": 0.23503048737718968,
+      "Pt": 0.5779567712997699,
+      "Aosc": 0.1519355730182207,
+      "radial_theta": 0.08578317090985181,
+      "quadratic_coeff": [
+        -0.031925451278808095,
+        -0.03192545127880728
+      ],
+      "remainder": 0.007493841544876291,
+      "minus_upper": -0.04125615845512371,
+      "plus_lower": 0.01183070717631561,
+      "A_min": 0.7980644269817793,
+      "D_min": 0.9920276791372663,
+      "omega_min": 0.9905832694753076,
+      "omega_max": 1.0095080588869465,
+      "horizontal_radius_min": 0.29712191291089035,
+      "principal_angular_lower": 0.2112988181528268,
+      "principal_angular_upper": 0.32077662391470674,
+      "mixed_abs": 0.3500167143750498,
+      "meridian_abs": 2.325932892753305,
+      "curvature_operator_upper": 2.675949607128355,
+      "K_range": [
+        -0.49146687134155903,
+        -0.49146687134155553
+      ],
+      "strip_P": 0.33431982514395875,
+      "strip_Pt": 0.9645051799972504,
+      "strip_K": 0.6439531954828432,
+      "strip_D_distance_to_1": 0.01161642995707936,
+      "strip_S_abs_lower": 0.9992846736289006,
+      "strip_normalized_turning_abs_upper": 315.01155123404584,
+      "quadrature_error_upper": 8.97886296934536e-19,
+      "continuous_normalized_mean_endpoint_boxes": [
+        [
+          -1.8039570962817958e-13,
+          -1.7483616420903337e-13
+        ],
+        [
+          2.0682683293637068e-13,
+          2.1238637835551906e-13
+        ]
+      ],
+      "material_displacement_per_t_lower": 0.0024655203592330232,
+      "unmarked_cut_hausdorff_per_t_lower": 0.0024654312595322856
+    },
+    "signed_prefix": {
+      "Kosc": 0.4298926559360288,
+      "P": 0.23503048737719046,
+      "Pt": 0.5779567712998206,
+      "Aosc": 0.1519355730182382,
+      "radial_theta": 0.08578317090985181,
+      "quadratic_coeff": [
+        -0.03192545127880809,
+        -0.031925451278807276
+      ],
+      "remainder": 0.007493841544876624,
+      "minus_upper": -0.04125615845512338,
+      "plus_lower": 0.011830707176315286,
+      "A_min": 0.7980644269817618,
+      "D_min": 0.9920276791372663,
+      "omega_min": 0.9905832694753072,
+      "omega_max": 1.009508058886947,
+      "horizontal_radius_min": 0.2971219129108902,
+      "principal_angular_lower": 0.21129881815282217,
+      "principal_angular_upper": 0.3207766239147114,
+      "mixed_abs": 0.35001671437504994,
+      "meridian_abs": 2.325932892753356,
+      "curvature_operator_upper": 2.675949607128406,
+      "K_range": [
+        -0.49146687134155903,
+        -0.49146687134155553
+      ],
+      "strip_P": 0.33431982514459335,
+      "strip_Pt": 0.9645051800268482,
+      "strip_K": 0.6439531954828432,
+      "strip_D_distance_to_1": 0.011616429957082092,
+      "strip_S_abs_lower": 0.9992846736288978,
+      "strip_normalized_turning_abs_upper": 315.01155123409507,
+      "quadrature_error_upper": 8.978862969346763e-19,
+      "continuous_normalized_mean_endpoint_boxes": [
+        [
+          -1.8038652494133439e-13,
+          -1.7482697952218817e-13
+        ],
+        [
+          2.0683601762321588e-13,
+          2.1239556304236426e-13
+        ]
+      ],
+      "material_displacement_per_t_lower": 0.002465520359233026,
+      "unmarked_cut_hausdorff_per_t_lower": 0.0024654312595322877
+    }
+  }
+}
