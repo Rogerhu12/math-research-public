@@ -1,0 +1,106 @@
+name: R940C24 whole-sphere bipolar Green radius and true spatial angular motion
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_bipolar_green_fields_and_single_pole_regular_cartesian_positions.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_whole_material_green_radius_family_on_the_actual_spatial_return.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_continue_the_returned_full_spatial_body_with_a_bipolar_sphere_map_and_genuine_radial_changes.py'
+      - '.github/workflows/visible-r940c-whole-sphere-bipolar-radius-and-physical-angular-motion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the actual nine-update C body and its four accumulated physical fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-nine-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15394913910/zip" -o "$p/parent.zip"
+          echo '3c259cbfe03c171346517feda46f847854a0284ee1fa0a9c405c9437cea2267b  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Restore the complete four additional accepted spatial arrays and their active physical points
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-thirteen-update-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15399491928/zip" -o "$p/child.zip"
+          echo '6b1c4e674da793ba129c3af19e0a8d838a8e6ff260fc8575c8745fc64a96d95c  child.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/child.zip" -d "$p"
+      - name: Read the actual spherical screw and full material-chart scientific state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-latest-spherical"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15408196371/zip" -o "$p/latest.zip"
+          echo '36b024e7bfb9bd1880c103de9b82f5cf90b681ac80908ff3aebee8cd56985ffc  latest.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/latest.zip" -d "$p"
+      - name: Restore the three real Dirichlet disk spatial updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-harmonic-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15411233184/zip" -o "$p/disk.zip"
+          echo '770607626b6838a8c6bdf60da287b82f248432fdde207970eaa7519fd8441a8e  disk.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/disk.zip" -d "$p"
+      - name: Restore the accepted two-update physical shoulder field and new diameter material labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-twentyone-source"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15424335788/zip" -o "$p/parent.zip"
+          echo 'dd4f27e0b2c514651321fedaa53ebc984bb11ca6bea19ead53e3a27f187d7804  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Receive the natural three-step whole-space boost state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-current-three-boosts"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15427582207/zip" -o "$p/parent.zip"
+          echo '9782c3455774f3735c693ce5d380092e72cf6bffe519a10360537460c74a9509  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Solve the full closed-sphere bipolar equation and evaluate every actual physical candidate
+        timeout-minutes: 108
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940c_continue_the_returned_full_spatial_body_with_a_bipolar_sphere_map_and_genuine_radial_changes.py "$RUNNER_TEMP/r940c-nine-update-source" "$RUNNER_TEMP/r940c-thirteen-update-source" "$RUNNER_TEMP/r940c-latest-spherical" "$RUNNER_TEMP/r940c-harmonic-source" "$RUNNER_TEMP/r940c-twentyone-source" "$RUNNER_TEMP/r940c-current-three-boosts" "$RUNNER_TEMP/r940c-green-and-closed-sphere-position"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940c-green-and-closed-sphere-position
+          path: ${{ runner.temp }}/r940c-green-and-closed-sphere-position
+          if-no-files-found: warn
+          retention-days: 7

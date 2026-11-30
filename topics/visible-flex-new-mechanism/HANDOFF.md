@@ -35,10 +35,11 @@ H29真57官档15424721248（52+5/10），独η.44114524/κτ1.169427/球−.0055
 
 B锚首run46521051396在三marker人为条件停，0新、47255416893ns，官档15426413966；两源已改真实两点段长证，退化SVD合法；原完整8段未存，必要重建另记新费。
 
-## R940C：固定C的完整19体
+## R940C：同原g的真正24体
 
-C19官档15411233184；两个零增后继/全部旧有序肩峰沿open，五源已[真加2至C21](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：run46512837023，官档15424335788；136角η.123608276/κτ1.064076/球侵3.602e−5，有限材料比.05235779。旧D两真实标签已恢复并随位移更新；[全ambient有限变形](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)三源接C21真q，正ℓ的timelike lift全R3可逆，三网含136新坏点及旧D对、152新独网；真实双端/全六迹重测。有限D不代连续D，旧已知端点必须保留。
-[完整位置盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)的精确细化不授收敛，真实时空场已允许上盘/全XYZ和δF0。独C10不合步。
+C19/C21实际历史和所有旧肩峰/有序球沿open/原notes，独C10不合步。Lorentz环境三源已[真加3至C24](notes/2026-11-30-r940c-actual-three-finite-spatial-boosts-and-the-held-out-rolling-pair.md)：run46516958610/官档15427582207，1551199791895ns；152角19时独η.12358723/κτ1.09096549/负球亏6.2104e−5，材料下/上.51841809/.52628721、有限D9.81856970。旧D端标签随真实F0移动，新负球upper(.52,4.9186612191)→(.526,4.9283244737)必须保留。
+
+Green四源读取完整三层真boost，半径与两个球角都由同一新全XYZ位置微分，含原两极/上盘；保64/120/136/152和新坏标签/各D真端，新独168×21，正椭圆条件/球角J/真实全部g/曲率/球/双O3同时实读。单求积体积/质心/体矩谱只作有限δE指标；完整reach/δE和机器精度全g未成。相关Green/ambient/完整位置盘证明沿结果索引，不继承理想结论到有限图。
 
 ## R938：原λ4两U、弱初g和完整新输入
 
@@ -57,6 +58,8 @@ C19官档15411233184；两个零增后继/全部旧有序肩峰沿open，五源�
 厚条完整强弯6源仅派direct_strong：同一新初g、71标量窗×XYZ、真全时双工网/独网/全序球/双O3。窄领大材料相位的.07受限修形已由短内蕴弦矛盾停派，开带定理本身保留；新全侧方案须处理穿侧壳短路，不能只扩大截止。
 
 [整转平移的新初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)：L1/r.14/R.07/位移.27，完整同身新紧界D0<.600、母全时reach≥.066、δmat>.205/δE>.043；真两帽、双面和所有纵径精确，剩两侧显式f dh剪切须全XYZ解。不合原.03初g。七源真解5种纵钟后88个全XYZ窗+20真实滑移响应，全部帽/面/侧可动；原g各横环闭测地，精确τ=.066迫径<.185；新D界使后继τ=.0600充分，当前已启.066自然完成不复算。横环行仅精确形方向，非C⁰近g排除。
+
+[闭球两极Green消角](results/R940C-a-bipolar-Green-function-for-the-two-spatial-directions-of-a-closed-material-sphere.md)给正R/残度量k下全共形球图、真Gram残差及同LU径变分；离散实现仍需实际六迹，不承连续资格。
 
 ## 持续工作
 
