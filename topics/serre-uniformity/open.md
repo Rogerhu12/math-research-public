@@ -84,6 +84,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1467](results/R1467-original-actual-normalizer-reference-and-one-p-lattice-extension.md)在原fixed-P_lev真参数A=α、B=β−pD_αβ上，以全部Borel低权除p格及完整N平均构造Ω_ref，UΩ_ref=pΩ_ref modp²；系数1仅对此规定参考。实际Ω先作全node/Weil运输再相减，首p核恰old/top两维，未加权行读u_N+9v_N/4。未改商根β的参考补偿另为+h·old。u_N、v_N、参考首p常数及整个fixed-P共链仍待，不以亚纯参考冒充实际Hodge整lift。
+
 [R1459](results/R1459-original-connected-source-first-p-contraction-and-pure-omega-compensation.md)在PF固定Q改元保全raw Jacobian/共轭level后，真实低Teich矩与Honda carry的完整普通源收缩为R_src=(1−A_N)R_old，A_N=Σ₀^⌊(N−1)/2⌋binom(m,l)binom(m,l+1)，A₀0。纯p e_Vm e_N自伴，连同Weil分支的N轨规模e=p²−1为单位，迫实际首p修正Res(S̄_h Ξ̄_N)=γ_N A_N R_old；A₁=A₂=−1/2、A₃=A₄=−11/16。物理γ/常Moore参考/真正Ω未混，未计算未加权Res(B^dh Ξ)、全fixed-P log或whole-MW/I/pI。
 
 [R1456](results/R1456-original-connected-line-low-moment-integral-lattice.md)在Mercuri–Schoof真实Borel模型构造原L₀⊂L=O[G]e₀⊂p⁻¹L₀，Weyl全轨给pL/pL₀=P_≤r/常数，恰低tame线1…r扩张一个p⁻¹。真实组成列η子/W_*商及e₀→X^rY^r锁尺度，精确M_j=p(p−1)a_(p−1−j)。原低偶2≤j≤r=m−1得M_j/p modp=b_m3^((r−j)/2)binom(r,(r−j)/2)/binom(r,j)单位；全部更高偶矩val0、低偶val1、零次/奇矩严格零。只求同一connected-line行，真实Teich carry、Ω/CM/两接口及完整收缩仍保。

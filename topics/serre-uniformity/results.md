@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原actual-N参考、一次p延格与剩余两维核（已证明）**：[R1467](results/R1467-original-actual-normalizer-reference-and-one-p-lattice-extension.md)在原fixed-P_lev真参数A=α、B=β−pD_αβ上，以全部Borel低权除p格及完整N平均构造Ω_ref，UΩ_ref=pΩ_ref modp²；系数1仅对此规定参考。实际Ω先作全node/Weil运输再相减，首p核恰old/top两维，未加权行读u_N+9v_N/4。未改商根β的参考补偿另为+h·old。u_N、v_N、参考首p常数及整个fixed-P共链仍待，不以亚纯参考冒充实际Hodge整lift。
+
 - **原有向除点因子与混合Weil返回（已证明）**：[R1470](results/R1470-original-oriented-division-factors-and-mixed-Weil-commutators.md)在同一E=Dk的真[p]Q=P及p²挠点域M中定义全局有向Z_v。G=K_P⊕K_T，混合Weil交换子按v加性单射，故有向族模底域像恰维2；Z_v+Z_−v准确返回原u_v，不能据有向非零排原偶零。原a⁻²/a⁻²p限制仍单射。每个同Z位的真Frob为(by,y)，非盲y≠0时全部有向类在M上方同时split；y0保实际p²挠值及碰撞−[p]，不把整张图当局部分解群。
 
 - **原有向一次平移与两个奇权本位（已证明）**：[R1469](results/R1469-original-oriented-linear-translation-and-odd-local-layers.md)原F_v²/F_N/F_v²p的奇平移部严格只经H/H♮：L₂(b)=2bH、L_N(b)=bH♮+b^pH、L₂p(b)=2b^pH♮，且T_bH−H=2b[Ψ/cp]。四个除子p倍组合经Pic[p]的a/a^p角色与几何反转杀常数而全零；不是全偶关系核平移稳定。原DP.1付H(P+V)=H(P)全球相等，所有同Z位全split。真两首层为(e−2,1)/(e−2p,p)，实际系数−2eB^(p−1)∂^(p−4)X(P)、+2eB^(p−2)∂^(p−3)X(P)，总深e−1/e−p；任一非零给全球真维2奇平面。两系数同零和全平面零仍保。

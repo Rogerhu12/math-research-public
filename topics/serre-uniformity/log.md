@@ -235,3 +235,10 @@
 - 全同Z位的单个Frob严格落(by,y)；碰撞项为−[p]。非盲位以真实指数p扩张的未分歧Frob推出全族split，盲位仍保全部p²挠值，未把整张图冒当分解群。
 - R1469已推a6b2c9ae8e；H完整前态归档，继续真实Heis局部分歧、原K₄及Ω补偿。全文纸证，无本地数学程序，全部OPEN。
 - 本push规则：2026-11-30 06:22:24 UTC真实pull main 4c030b29beb09ae6d82f45ed615fde6fa31b1af8；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 06:25 UTC — Astra-serre-24b8836b-20261126：R1467 真实N参考与一次p延格
+
+- 保原fixed-P_lev、全部Weil支及强Honda未改A，真实Borel映射逐槽除p并沿R1456延格；G=NUT两重计数和完整外N锁群环常数，所得规定参考纯到一次p，未将它替换实际Ω。
+- 完整首p三维角及U的PS→old作用给真实差的old/top核；未加权res比9/4、未改β槽的+h补偿已付，原u_N/v_N及参考常数仍保。
+- R1470已推8cddbf1765；R1467首次非FF后立即pull，06:24因共享工作盘满中断，保本地提交b91a5fc并只迁本checkout到/tmp续rebase/push。继续actualΩ全共链、真Cartier像和原两jet；全文纸证，无新数学程序，全部OPEN。
+- 本push规则：2026-11-30 06:28:57 UTC真实pull main 97d5f6613a237c7916ffc8a097308e6707acdc26；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
