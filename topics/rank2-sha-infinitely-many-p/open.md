@@ -417,3 +417,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：固定研究方向的原杯读数可由真实 Miller 函数与两个循环范数方程表示（2026-11-30）
 
 对原strict真实点P，H=KLQ(E[p])上的两Miller值给原Kummer坐标X_j，原Kato z2给既定Y_i。各(X_j,Y_i)的所有局部Brauer类为零，故存在实际Nη_ij=Y_i。保留整进位的显式中心K_ij满足dK_ij=y_i∪x_j；其差给原有序Weil杯的primitive。p′转移在与旧primitive之差余圈上进行，再用Cl_L[p]=0和负S-unit唯一消去全部新增及固定valuation。实际局部点R_p=P/p确定Miller根，最终负单位恰为原b(P)。公式没有证明其log/√−627p模p非零。 [完整证明](results/R1082-actual-miller-functions-and-norms-for-the-study-prime-return.md)。
+
+### R1082：原完整尖点判据等价于两个指定路径分点的绝对 Weil 配对（2026-11-30）
+
+原完整矩形给V=N^(p−3)=Σ_ab((ab)²/4−3ab/4+7/24)τ_ab，未删一次与常数项。原X₀(32p³)上C=[∞]−[0]的p阶恰p²，由显式eta商和Yoo必要整指数证明；沿原geodesic唯一指定的D₀满足pD₀=C。全部136原路径给Dχ∈Jac[p]。同一有限Galois图像的实际J及原三次投影，将B_(p−4)≠0精确改写为e_p(Dχ,P(J+J⁻¹)V(JD₀−J⁻¹D₀))≠1。证明使用全主极化与原M/Q的j=N·unit，无受限极化的逆；C阶本身不决定这个指定值。 [完整证明](results/R1082-absolute-weil-pairing-of-the-original-marked-cusp-paths.md)。
