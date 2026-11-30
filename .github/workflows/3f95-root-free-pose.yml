@@ -27,9 +27,9 @@ jobs:
           git -C public checkout main
           git -C public pull --rebase origin main
           git -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
-          git -C private sparse-checkout init --cone --sparse-index
-          git -C private sparse-checkout set
-          git -C private checkout main
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' sparse-checkout init --cone --sparse-index
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' sparse-checkout set
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' checkout main
           git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' pull --rebase origin main
           test "$(git -C public rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git -C public rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 612306433cb794ac70a51af85982b308e990c43a
@@ -38,6 +38,10 @@ jobs:
           git -C public rev-parse HEAD
           git -C private rev-parse HEAD
           git -C public show --stat --oneline HEAD
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: ''
       - name: Fixed numerical runtime and actual input identities
         shell: bash
         run: |
