@@ -30,7 +30,7 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 [H20真43实返](notes/2026-11-30-r935-registered-waist-heat-and-spatial-shoulder-return.md) run46468963129/job142025291802为0/6，11801新/2853093810264ns；官档15406627402/1836724B/SHAba434ebb…。独η.93882649/κτ2.488987/球−.0494554/D3.1295652/宏.8126027。H22直接恢复此43两场/帽姿，以真实六迹支撑矩、自由高度和周长单根构造全新两翼；有理平方界保拟合径结点全角正钟，首谐真注册，两网及末36×43/七相全壳实检。与独立48分开。
 
-[全肩支持演化](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)保完整中心/真帽及不除b的三Gram响应；平面纬圈守恒只限原类。[非平面h,z周长根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)给全六迹构造，整周/端迹仍须满足。
+[支持演化](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)/[自由高度周长根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)保原完整端迹，整周兼容仍开。[H23原腰Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)两正lift/倾转给真P积分、∫cN偏量与整角接帽；另证原非圆腰首阶解析精确g正宽初领、首项修正及任意幅保自旋球扭，不授全肩。实际六源复用真48已付独网/峰/伙伴，两工作网完整折翼及自身XYZ修复，不和43或H21修复相加。
 
 **R940B：原g，真9空间3图。** [旧部分账](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)不补未知费；[联合7零步](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)8实试全失宏动，.37料提案未定g、拒绝系数未存。[两袖片真步](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md) run46480009836/job142064457367为+2至9，158821076306ns；官档15406483707/4245013B/SHA3f6d3eec…。独119×269 η.2526861320，峰(.6610169492,.6856379982)，D10.242891829/κτ.874831225/球−1.66537e−9/宏3.17547935，有限过而连续未过。[实际纬圈袖](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)保原g/帽/静集。后继直接重建两组实存袖，10/14邻条SO(3)/位置/相位整圈接合及新峰角窗，与宏动/内球/三Gram同解，末127×281；不把换材料或纯图算空间步。
 

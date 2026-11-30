@@ -533,3 +533,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R940C：两个真实坐标步与一次球扭](notes/R940C-two-spatial-coordinate-updates-and-one-spherical-twist-on-the-thirteen-update-surface.md)：真实C16，独网η.1219138，κτ1.050295仍未过。
 
 [R938：更早下盘铰链及两条真长度经线](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)：同F0的新硬端全时分离；各对径可行而完整二维肩继续真解。
+
+[R935：真实非圆腰的Gauss运输、精确初领和有限球扭](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)：完整空间积分和真实接帽偏量明确；沿真48直接试整两翼，未授全肩成功。
