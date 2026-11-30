@@ -206,6 +206,30 @@ def relative(jets,target,lower=False):
             ans=max(ans,float(np.max(np.maximum(v[0],-v[1]))))
     return ans
 
+def material_circle_spread(jets):
+    """Pointwise lower bound for any angle-independent re-marking of this latitude.
+
+    All angle-independent native chart Jacobians transform a fixed material
+    metric into one common positive matrix on this circle. For a true fixed
+    native vector d each strain d^T I(u)d must lie between (1±eps) times the
+    same number. Two genuine angles give eps >= (H-L)/(H+L).
+    """
+    V,U=jets[1,0],jets[0,1]
+    winner=dict(lower=0.,direction=None,high_index=None,low_index=None)
+    for p,q in [(0,1),(1,0)]+[(a,b) for a in (1,3,7) for b in range(-10,11) if b]:
+        strain=I.normsq([F.add(F.mul(F.pt(float(p)),v),F.mul(F.pt(float(q)),u))
+                         for v,u in zip(V,U,strict=True)])
+        high=int(np.argmax(strain[0]));low=int(np.argmin(strain[1]))
+        H=float(strain[0][high]);L0=float(strain[1][low])
+        if H<=L0 or L0<=0:continue
+        hr,lr=F.pt(H),F.pt(L0)
+        bound=float(F.div(F.sub(hr,lr),F.add(hr,lr))[0])
+        if bound>winner["lower"]:
+            winner=dict(lower=bound,direction=[p,q],high_index=high,low_index=low,
+                        directed_high_point=H,directed_low_point=L0)
+    return winner
+
+
 def field_data(path):
     with np.load(path,allow_pickle=False) as z:
         x=z["x"].copy();md=json.loads(str(z["modal"]));shape=tuple(map(int,z["space"]))
@@ -377,9 +401,22 @@ def go(o):
             moved=float(np.max(I.iroot(I.normsq(difference))[0]))
             pa=physical(field,parent_slice,right,gamma,df,phase,nu,t,Q(0))
             ca=physical(field,child_slice,right,gamma,df,phase,nu,t,Q(0))
+            pu,cu=relative(pa,target),relative(ca,target)
+            coarse=(pu,cu)
+            # At each displayed interior circle the exact target is the
+            # 181-angle mean. Only the angular part of the certified MVT is used.
+            if correlated and t*L>=Q(".0002") and (1-t)*L>=Q(".0002"):
+                reference=base.physical(ref,right,t,Q(0))
+                half_angle=F.ivbox(iv.pi/(6*nu))[1]
+                pu=min(pu,correlated.centered(kernel,pa,pp0,reference,target,target,0.,half_angle))
+                cu=min(cu,correlated.centered(kernel,ca,cp0,reference,target,target,0.,half_angle))
+            pl,cl=relative(pp0,target,True),relative(cp0,target,True)
             comparisons.append(dict(t_hex=float(q).hex(),same_angle_position_displacement_lower=moved,
-                                    parent_lower=relative(pp0,target,True),child_lower=relative(cp0,target,True),
-                                    whole_parent_circle_upper=relative(pa,target),whole_child_circle_upper=relative(ca,target)))
+                                    parent_lower=pl,child_lower=cl,raw_circle_uppers=coarse,
+                                    whole_parent_circle_upper=pu,whole_child_circle_upper=cu,
+                                    strict_circle_decrease=cu<pl,
+                                    parent_angle_independent_chart_floor=material_circle_spread(pp0),
+                                    child_angle_independent_chart_floor=material_circle_spread(cp0)))
         if comparisons:print(json.dumps(dict(stage="directed_same_material_latitudes",parent=parent_sha,child=F.sha(o.field),circles=comparisons)),flush=True)
         prior=dict(field=parent_sha,coefficient=pc,space=p_shape,witness=lower,
                    directed_point_witnesses=measured)
