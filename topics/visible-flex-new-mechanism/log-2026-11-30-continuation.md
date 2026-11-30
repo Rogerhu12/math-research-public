@@ -143,3 +143,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 新首桥完整构造见results/R938-vertical-length-normalization-and-a-regular-entire-first-bridge.md：改变水平纬线像，若全径Jensen圈长余量严格正，以唯一正高度根和正弧长角钟使全桥角Gram精确等于原D²，并保真两硬端六迹及水平嵌入。其全径capacity公开任务现启动，尚无返回，不声称该充分余量已付；其他两Gram、整壳reach/宏观仍须实际求解。原1/47仅零水平控原场；跨片双序球积分界及PL至光滑债均保原范围。
 
 新增定理包含硬领恒定混合、正水平Jacobian、圈长上界、唯一高度根、全域正角反标及六迹兼容的完整证明。公开Actions对原固定D(x)和明确(h,n,epsilon)改变水平输入做全径外向区间覆盖，严格负Jensen余量只是否定这个充分测试，不能当成原图或新族排除；本提交无新数值结果。源码/工作流随同提交，原已证锥与边界不重跑。
+
+## 2026-11-30 09:22 UTC｜R937真44新径图与240空间曲率约束
+
+见[notes/2026-11-30-r937-another-radial-registration-on-the-actual-44-step-shell.md](notes/2026-11-30-r937-another-radial-registration-on-the-actual-44-step-shell.md)。run46383333525/job141727444701自然完成，科学步08:38:27–09:10:34 UTC，官档15361697340/21520B/SHA05e7c021debf70e5dc4c1853c4aa8f7ba7fa8ce38c4382431e4d792bb0635393。1登记/0空间，物理仍44；双密网η降至.63339144/.63349253，峰转t=.408125。没有未记录的空间接受。后继直接读取真实图及q成员，不猜登记增益；保原g、双材料全域逆图、实际目标框外向点域余项、240真实XYZ四角曲率与原整壳门，公开Actions继续。

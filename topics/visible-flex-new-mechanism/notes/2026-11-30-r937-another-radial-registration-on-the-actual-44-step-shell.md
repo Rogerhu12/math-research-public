@@ -1,0 +1,9 @@
+# R937. One more radial registration of the 44-step shell
+
+**Numerical evidence.** Public run [46383333525](https://github.com/Rogerhu12/math-research-public/actions/runs/46383333525), job 141727444701, used commit `dbf7a9cd63e02a0a89641f9793188ccd0fe0c89c`. The scientific step ran from 08:38:27 to 09:10:34 UTC on 2026-11-30. The complete 21,520-byte artifact 15361697340 has SHA-256 `05e7c021debf70e5dc4c1853c4aa8f7ba7fa8ce38c4382431e4d792bb0635393`.
+
+The run accepted one change of radial material coordinates on the incoming 44-step physical surface. The original eight-angle metric and its hard open collars were used in all five evaluations. The two fixed-latitude peak relative errors fell from 0.65244134 and 0.65322740 to 0.63339144 and 0.63349253. Both new maxima occur at $t=0.408125$, at angular labels 1.72394897 and 1.75670976 radians. Their least principal ratios are 0.36660856 and 0.36650747. The three other mesh maxima are 0.62834624, 0.62945551 and 0.62922657. The working registration is the actual `current-material-map.json` member of the official artifact, including the radial knots, endpoints and full coefficient array. The initial map and the accepted one are distinguished by their complete five-rule readbacks in `summary.json`.
+
+Both finite normal shootings reached $t=0.11868359375$ with positive computed Jacobi widths. On the 49-ray rule the squared Jacobi width at the former $t=0.051875$ peak ranges from 0.99942863 to 1.00040710 relative to the target. The maximum speed-squared error of that shooting was 0.02875774. This is a finite calculation.
+
+The 240 Cartesian columns supplied no accepted physical step. For example, the trust-0.035, line-0.125 simultaneous strain and geometry trial exceeded the first shell curvature allowance by 9.09185 and a separate ordered-ball allowance by 0.002612. The physical lineage stays at 44. Whole-domain metric convergence, reach and the complete flex remain open.
