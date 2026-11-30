@@ -24,7 +24,7 @@ jobs:
       - name: Read fixed physical and interval sources
         uses: actions/checkout@v4
         with:
-          ref: 167a04c6bd6c92ccc3443cbb95056ecff0dc207a
+          ref: af48bfd3988813b63b629961f686ec99e23a58b0
           fetch-depth: 1
           sparse-checkout-cone-mode: false
           sparse-checkout: /topics/visible-flexible-closed-surface/scripts/
@@ -41,5 +41,5 @@ jobs:
         run: |
           set -euo pipefail
           file=topics/visible-flexible-closed-surface/scripts/3f95_r262_waist_twofold_large_ci.py
-          echo 'bebaff0ef6c3932512f689a35daf285233d92d35a31f1c4c5fd0a28b279d7fbd  '"$file" | sha256sum --check
+          echo '1d25e89646dcd09063c5420381ddb20944004179b663ab8e4b1157506f8f2be5  '"$file" | sha256sum --check
           python -u "$file"
