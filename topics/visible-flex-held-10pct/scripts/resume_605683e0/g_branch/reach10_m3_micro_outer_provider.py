@@ -34,7 +34,22 @@ def setup(a,work,events,old_port,initial_H):
     packet=dn.unique(a.native,'packet.json.gz')
     anchor_dn=dn.unique(a.matched,'full-outer-dn.npz')
     first_check=dn.unique(a.matched,'actual-interface.json')
-    backend=MicroAnnularDN(a.design,a.disk,ann,packet,NativeMicroShooting(a.original,a.prepared),work/'physical')
+    native_solver=NativeMicroShooting(a.original,a.prepared)
+    def save_and_solve(design_root,annular_root,previous,destination):
+        # This full converged annulus precedes the expensive microscopic solve.
+        # Retain it immediately, even when a microscopic trial rejects all line steps.
+        name=destination.parent.name+'-'+destination.name+'-annulus'
+        out=events/name;out.mkdir()
+        for f in (annular_root/'annulus-2.npz',annular_root/'annulus-return.json'):
+            (out/f.name).hardlink_to(f)
+        ar=dn.read(annular_root/'annulus-return.json')
+        if dn.hashfile(out/'annulus-2.npz')!=ar['stages'][-1]['field_sha256']:
+            raise ValueError('The accepted original annular field changed before native evaluation')
+        dn.dump(out/'return.json',dict(whole_annulus=ar['stages'][-1]['field_sha256'],
+            actual_outer_H=ar['requested_outer_height'],previous_native=dn.hashfile(previous)))
+        dn.publish(out)
+        return native_solver(design_root,annular_root,previous,destination)
+    backend=MicroAnnularDN(a.design,a.disk,ann,packet,save_and_solve,work/'physical')
     def pack(H,annulus,native,full_DN,interface):
         h=np.array(H);f=annulus/'annulus-2.npz'
         ar=dn.read(annulus/'annulus-return.json');sr=ar['stages'][-1]

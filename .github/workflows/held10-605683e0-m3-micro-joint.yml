@@ -54,7 +54,7 @@ jobs:
         with:
           script: |
             const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
-            for(const [id,run,folder] of [[15373699727,46410833304,'actual-joint'],[15375295329,46410833304,'actual-disk'],[15378311454,46417969421,'micro-design'],[15378598003,46421310790,'micro-annulus'],[15370360401,46401039531,'micro-original'],[15379784948,46423239418,'micro-native'],[15380966184,46423239418,'micro-matched'],[15381205764,46423239418,'micro-check']]){
+            for(const [id,run,folder] of [[15373699727,46410833304,'actual-joint'],[15375295329,46410833304,'actual-disk'],[15378311454,46417969421,'micro-design'],[15378598003,46421310790,'micro-annulus'],[15370360401,46401039531,'micro-original'],[15379784948,46423239418,'micro-native'],[15380966184,46423239418,'micro-matched'],[15381205764,46423239418,'micro-check'],[15384780056,46425894365,'micro-prior-terminal'],[15380892181,46425894365,'micro-prior-affine']]){
               const key={...context.repo,artifact_id:id};
               const {data:meta}=await github.rest.actions.getArtifact(key);
               if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
@@ -94,7 +94,7 @@ jobs:
           for old in (full,full.parent/'return.json',only(tmp/'micro-check','actual-interface.json')):
               (combined/old.name).hardlink_to(old)
           PY
-      - name: Read the literal 1806-node outer height then solve the 97 original conditions with both complete operators
+      - name: Restore the accepted 661-node prefix and evaluate its complete microscopic physical candidate without a predictor
         uses: actions/github-script@v8
         with:
           script: |
@@ -104,7 +104,7 @@ jobs:
             const client=new(require(path.join(tmp,'resume-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
             const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
             const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/g_branch/reach10_m3_micro_outer.py');
-            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--joint',path.join(tmp,'actual-joint'),'--disk',path.join(tmp,'actual-disk'),'--physics',path.join(tmp,'pure3-source'),'--work',work,'--design',path.join(tmp,'micro-design'),'--annulus',path.join(tmp,'micro-annulus'),'--native',path.join(tmp,'micro-native'),'--original',path.join(tmp,'micro-original'),'--matched',path.join(tmp,'combined-dn'),'--prepared',path.join(tmp,'micro-prepared')],{env,detached:true,stdio:['ignore','pipe','inherit']});
+            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--joint',path.join(tmp,'actual-joint'),'--disk',path.join(tmp,'actual-disk'),'--physics',path.join(tmp,'pure3-source'),'--work',work,'--design',path.join(tmp,'micro-design'),'--annulus',path.join(tmp,'micro-annulus'),'--native',path.join(tmp,'micro-native'),'--original',path.join(tmp,'micro-original'),'--matched',path.join(tmp,'combined-dn'),'--prepared',path.join(tmp,'micro-prepared'),'--resume',path.join(tmp,'micro-prior-terminal'),'--center',path.join(tmp,'micro-prior-affine')],{env,detached:true,stdio:['ignore','pipe','inherit']});
             const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
             let ruleError=false;
             const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});

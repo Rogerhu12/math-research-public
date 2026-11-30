@@ -60,6 +60,36 @@ def main(a):
     first=events/'initializer';first.mkdir();(first/state.name).hardlink_to(state)
     for f in (frozenfile,linear,config):(first/f.name).hardlink_to(f)
     dn.dump(first/'return.json',lineage);dn.publish(first)
+    replay=None
+    if a.resume:
+        from types import SimpleNamespace
+        archived=dn.unique(a.resume,'run.json').parent
+        archive_log=dn.read(archived/'run.json');ret=dn.read(archived/'inner-00.json')
+        original_raw=archived/'inner-00.npz'
+        old_center=dn.unique(a.center,'packet.json.gz')
+        if (dn.hashfile(original_raw)!='9af30713e5944c2034d7912458c99afa07a1c8d71bdc237be1459b23d2bb1756'
+                or ret['sha256']!=dn.hashfile(original_raw) or not ret['success'] or ret['status']!=0
+                or ret['rms']!=1.9894541305184607e-7 or archive_log['physical_profile']!=frozen
+                or archive_log['physical_tail_parameters']!=port['parameters']
+                or archive_log['physical_tail_cut']!=wrapped['cut'] or archive_log['core_settings']!=old['core_settings']
+                or archive_log['angular_chart']!=old['angular_chart'] or archive_log['gates']!=old['gates']):
+            raise ValueError('Different original 661-node physical inner solve')
+        def restore(args):
+            current=field/'tail_0001.json.gz'
+            if json.loads(gzip.decompress(current.read_bytes()))!=json.loads(gzip.decompress(old_center.read_bytes())):
+                raise ValueError('The complete previous outer H, both physical jets or its derivative changed')
+            with np.load(original_raw,allow_pickle=False) as v:
+                xx,yy,pp,scale0,c,kn,rr=[v[k].copy() for k in ('x','y','p','pscale','cubic_c','cubic_x','rms')]
+            if (not np.array_equal(xx,args[2]) or not np.array_equal(scale0,scale)
+                    or (-.012*yy[49:,-1]).tolist()!=ret['candidate_H'] or yy.shape!=(73,661)
+                    or pp.shape!=(24,) or not np.isfinite(yy).all()):
+                raise ValueError('Wrong true inner or physical cut')
+            tag=events/'actual-inner-00-recovered';tag.mkdir()
+            (tag/original_raw.name).hardlink_to(original_raw);(tag/'return.json').hardlink_to(archived/'inner-00.json')
+            dn.publish(tag)
+            return SimpleNamespace(x=xx,y=yy,p=pp,sol=PPoly.construct_fast(c,kn,extrapolate=False,axis=1),
+                rms_residuals=rr,success=True,status=0,message=ret['message'])
+        replay=restore
     original=resource.previous.load_module
     def load(name,path):
         if Path(path).name!='portable_prefix_continue.py':return original(name,path)
@@ -70,6 +100,10 @@ def main(a):
             return result
         obj.module=physical;first_bvp=obj.solve_bvp
         def solve(*args,**kwargs):
+            nonlocal replay
+            if replay is not None:
+                apply=replay;replay=None
+                return apply(args)
             import f6curve_domain_newton as domain
             _,undo=accepted_steps.install(domain,field,scale,{str(state):dn.hashfile(state),str(config):dn.hashfile(config)})
             try:return first_bvp(*args,**kwargs)
@@ -125,4 +159,6 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     for k in ('joint','disk','design','annulus','native','matched','original','prepared','physics','work'):
         parser.add_argument('--'+k,type=Path,required=True)
+    parser.add_argument('--resume',type=Path)
+    parser.add_argument('--center',type=Path)
     main(parser.parse_args())
