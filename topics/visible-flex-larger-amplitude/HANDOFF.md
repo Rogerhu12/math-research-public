@@ -117,6 +117,6 @@ root于2026-11-30T14:43:29.307828+00:00在公共Actions临时partial sparse clon
 - **R1188。** R1186每全经线真余长>.93t²，以全角周期根/正Jacobian/材料逆长使径行逐点exact，双帽开领全二jet；像完全相同故同.94管/held1.92。实际面积仍短>7.3t²，任意标号Gram>.055t²；R1190直接换实体，不能靠label成全g。
 
 - **R1187/150已备科学源。** 实际每残差行（法弦先合双端）组成每空间模式/分量的全时间JᵀJ主块；Cholesky右变换并显式物理阻尼保持原子问题/全部交叉耦合。Krylov增128–256、原非线性/几何线搜及18/9/9/207/21全保。完整逆/driver/参已刊，未冒实际启动或收敛；同冻结初始源，每家自身target固定。
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 6c517a425e5b59670865a7c93099754032d39b0a
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 9c45899780e9bf205bef6346b3a1f60e6ae2a851
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull bf6b4534c3f7a56f1f5583f221670fe300137fe3
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 40654bb2cf8c3119880e45f83938dedd9488fdb6
