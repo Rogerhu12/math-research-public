@@ -36,7 +36,7 @@ H29真57官档15424721248（52+5/10），独η.44114524/κτ1.169427/球−.0055
 
 原B/真F0 g*相移支、四段1+1、两个非交换proposal和锚0+0全部实史/费用沿open。闭球H run46525836522已[支0零增、支1真1空间](notes/2026-11-30-r940b11-one-closed-mean-field-update-on-the-second-physical-path.md)，官档15429228058/297698458178ns。支1实际#5三网η.04603/.05113/.04899，κτ.9827/.9682/.9575、序球约3.9e−15，材料下.27187/.27276/.27567（长度，采D10.24291），0全门；两套9真帧与H系数保留。
 
-[全闭球材料共形流/面积居中](results/R940B11-whole-sphere-material-registration-by-conformal-transport-and-area-centering.md)及原单H完整位置证明沿索引。五科学源直接接origin_0/真实accepted_1，全部真实h各相两极Green+面积三boost居中/三旋转、8轴正图和全XYZ联动，保原104坏对；不重扫旧H候选，有限标幅/几何不授连续证。
+[全闭球材料共形流/面积居中](results/R940B11-whole-sphere-material-registration-by-conformal-transport-and-area-centering.md)及原单H完整位置证明沿索引。原五源run46527651207在首cos二迹漏参中断，0新proposal；已付92700950170ns/官档15430861287，真六迹identity已保存。三差异补−cos、精确零跳过并恢复已付identity，接origin_0/accepted_1的全h居中/三旋转/8轴正图及全XYZ，保原104坏对；不重扫旧H候选。
 
 ## R940C：同原g的真正24体
 

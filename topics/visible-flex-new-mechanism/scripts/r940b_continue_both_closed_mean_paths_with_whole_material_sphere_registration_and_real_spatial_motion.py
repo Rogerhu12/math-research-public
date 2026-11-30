@@ -26,7 +26,7 @@ def peak_ids(g,branches):
 def flat(r):return {k:v for k,v in r.items() if k!='phases'}
 
 
-def main(donor,returned,out):
+def main(donor,returned,partial,out):
     out.mkdir(parents=True,exist_ok=True);arr={}
     st=dict(parent=46525836522,fixed_metric=ID,branches=[],complete=False,all_time_same_metric=False,continuous_reach_verified=False,
             material_threshold_verified=False,strict_delta_E=False)
@@ -35,6 +35,10 @@ def main(donor,returned,out):
         q=out/'summary.tmp';q.write_text(json.dumps(st,separators=(',',':'),default=listify,allow_nan=False)+'\n');q.replace(out/'summary.json')
         q=out/'motion.tmp.npz';np.savez_compressed(q,**arr);q.replace(out/'full-material-motion.npz')
     try:
+        previous=json.loads(next(partial.rglob('summary.json')).read_text())
+        if previous['complete'] or previous['parent']!=46525836522 or previous['error']!="TypeError: chain() missing 1 required positional argument: 'dd'" or previous['branches'][0]['full']:
+            raise ValueError('wrong original partial material evaluation')
+        st['retained_partial']=dict(run=46527651207,exclusive_scientific_ns=previous['exclusive_scientific_ns'])
         p=next(returned.rglob('mean-curvature-paths.npz'));old=json.loads(p.with_name('summary.json').read_text())
         if not old['complete'] or old['parent']!=46522027566 or old['fixed_metric']!=ID or len(old['branches'])!=2:
             raise ValueError('wrong closed mean-curvature parent or incomplete physical curves')
@@ -50,10 +54,8 @@ def main(donor,returned,out):
         fit=Atlas(gs[0],f,ids);problem=Coupled(fit,ids,f,sp);canonical=Canonical(w,sp,f)
         # Exact real seams and the true two-axis Cartesian pole derivatives must agree
         # in the zero-map limit of the same physical evaluator used for every new trial.
-        check=ids[np.linspace(0,len(ids)-1,76,dtype=int)]
-        check=np.unique(np.r_[check,np.flatnonzero(((gs[0].material[:,0]==0)&np.isin(gs[0].names,['lower-flat','upper-disk'])))[::29]])
-        q0=np.zeros((fit.B[0].shape[1],3));com=atlas.at(points[0][check],q0)
-        delta=np.max(abs(com-gs[0].Y[check]),axis=(0,2))
+        if abs(D-previous['sampled_D'])>1e-11:raise ArithmeticError('changed physical source diameter')
+        delta=np.asarray(previous['material_jet_identity'])
         st.update(old_D=old['D'],sampled_D=D,material_jet_identity=delta,original_material_partners=old['original_material_partners'],
                   material_axes=axes(),meridian_bands=atlas.bands)
         if not np.all(np.isfinite(delta)) or max(delta[:3])>4e-5 or max(delta[3:])>1e-3:
@@ -126,5 +128,5 @@ def main(donor,returned,out):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    for x in ('donor','source','out'):p.add_argument(x,type=Path)
-    a=p.parse_args();main(a.donor,a.source,a.out)
+    for x in ('donor','source','partial','out'):p.add_argument(x,type=Path)
+    a=p.parse_args();main(a.donor,a.source,a.partial,a.out)
