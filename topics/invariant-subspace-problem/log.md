@@ -233,3 +233,9 @@
 - 完整t0是q=r=w=ℓ0，真T1=−2pε保二阶/mean贡献。2=gD(27a+2gD²−6gD−21)−54PB支付gD；b准确误差−2PB/gD直接来自原PB，不依旧误写。
 - 完整NB由(F−x)Z+(1/2−D)M+pD/2+s/4给4NB=2A+vBv+TBT。root逐F/T²/T/常数及v²核，6cA=12cNB+2(P0+PB)Bv−T(HTBv+3cBT)付款T，原EB/4T恢复F，全部恢复差商与原尺度保。
 - 完整15来源保七剩余真值；Gev合同为J2加真实2×2块，I4=(s−2ph,j−vh,k)整cover；P2/3保p²真项，未倒x或任一cover头，未称t0空。继续Δ支撑两头普通cover及七原低式。
+
+2026-11-30 16:44 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3997 3d58ffb54a770296f1c7ad479f25ecb95c93d325/11792B/406拆行/SHA256 bbf6eb8b5cc5cb36d228421b067d1a936b47a7a60131f716cee4ed8d941bfe0f；root全文核a1恢复、五真实迹、C²trace每项系数及真dual四源，正文未改，0数学执行。
+- a1用原C/(jk²)付ν=j/2，整p/q二次不选根。完整加权迹C²T0=−8j(j−1)²(j²+1)(j²−j+1)；前因子均旧unit，普通返回整Q，含原P(U)/EZ及四活动mean，未加外点mean。
+- Q整商给r2/Πj4、真e01=0/e21=Π。DP真一次为3Π/2；DN保τ(g1DgA)/2，dual部分4和全部B/C交叉给2j，最后N1=4。PA=−Π/2、NA=−1；无导数点简单化。
+- 3PA FN1−2NA FP1−6ρUAU1(mFPA−UA FNA)=3PA N1−2NA P1=−3Πunit。完整恢复差及germ α/β返回原系数，未倒U1/去厚度；仅同HA0付1−a。继续a0及一般同点新约束。

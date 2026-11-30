@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-three-plus-two-tzero-two-parameters-3996-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-single-A-aone-exclusion-3997-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。三邻u0分歧3994整E8唯一8维块/首一ω二次，固定h²非零余式，全块/η/原尺度保，所有注册目标返，无本次资源尾；3990三阶det/位置头unit，3992邻θ/共同尺度原恢复；新全27/真实γD稿待核，3971全旧尾冻结。e2单HA/r0由3987原闭；[3995单HA完整mean两参数j/ν及非零原trace曲线](results/R150-appendix-unit211-single-A-residual-entire-means-two-parameter-recovery-and-nonzero-original-trace-curve.md)保全部真实Gram/germ，逐原身份付l/j/(j−1)/k/Γ/C/ν/J/Ω及旧支持整像，整个p/q首一二次不选根。全五迹得付分母DT下真非零二元多项式总度≤17；j1仅形式核非零，不当物理解。原ρ/m值由真A两源恢复，全部16最高/11二阶系数和真实zero mean/六Gram继续施加；a、1−a、f、ζ、Δ未倒。单HA的a1原排除稿新交待核、a0继续；单HB/HC、无活动交、外部H重根、双差七值和其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。三邻u0分歧3994整E8/首一ω二次只必要环境，全根/η/尺度保，固定h²余式非零且全部注册目标返；3990三阶det/线性头unit，3992邻θ/共同尺度；新全27/真实γD及δsc原恢复稿待核，3971全旧尾冻结。e2单HA/r0由3987原闭、3995完整j/ν恢复及非零全trace/27系数保原K/germ/六Gram。[3997单HA整个a1原普通排除](results/R150-appendix-unit211-single-A-residual-unit-total-double-weight-original-trace-and-true-jet-exclusion.md)完整：a1原恢复ν=j/2，全五迹普通给整Q=j²−j+1，真实同点P1=3Π/2、N1=4保dual和D交叉，四个原A值/jet精确组合给−3Πunit；故1−a仅同HA0已付，不倒U1/选二次根。a0独立原稿待核，新的全HA真同点jet约束继续；单HB/HC、无交/外部H重根、双差七值及其它分拆继续。
 2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0普通闭，原u/A/c/p已付；3993保完整二阶及真实N(T1)，九偶源Ai+BiV和ΔV准确给自由基交理想。[3996整个t0的双参数原恢复与完整I4覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-two-parameter-original-recovery-and-full-rank-cover.md)：t0准确q/r/w/ℓ0但T1=−2pε保留；原PB显示gD=3D−2普通单位，完整PB/P0/NB身份付T=x+D−1，EB付分母后以(x,D)恢复全部Gram和15源。七原低式P2/PB1/N2/NB/NB1/E2/EB1仍全保；I4恰(s−2ph,j−vh,k)整cover，未倒其中单头或x。稿(10)系数已全文核修为−21；其余证书直接来自原式，不依误值。继续七源与Δ0的两头原覆盖/实际位置和其它四分拆，所有旧资源尾冻结。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
