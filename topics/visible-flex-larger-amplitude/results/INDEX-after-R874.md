@@ -121,3 +121,5 @@
 - [R1035 A longer axial shoulder and a shorter planar section separate both caps from every prescribed island](R1035-longer-axial-shoulders-and-shorter-sections-separate-all-locked-islands-from-both-caps.md)：已证明其正文范围，非全任务完成。
 
 - [R1039 The prescribed ends of the R1035 shoulders force the whole terminal image past the held-distance threshold](R1039-true-rim-data-and-normal-rotation-force-held-distance-on-arbitrary-free-shoulders.md)：已证明其正文范围，非全任务完成。
+
+- [R1040 A necessary normal shape change at the true grip and the cost of holding both planar lips rigid](R1040-a-forced-normal-grip-jet-and-the-cost-of-two-rigid-planar-lips.md)：已证明其正文范围，非全任务完成。
