@@ -621,3 +621,7 @@
 ### R938：原R924材料在题目相对reach下的全部精确C²实现均排除
 
 [两个曲率积分的弱Codazzi传输证明](results/R938-two-transported-curvature-integrals-exclude-an-exact-R924-bridge-at-the-required-reach.md)从真正硬平圈直径给τ>.0791；两Enneper扇初积分反号且模>.83，前1/64材料弧长最多改变<.81，但原完整D及短真领拼接在该处已K>0，整圈a须同号，矛盾。证明核对原R910硬世界、R917五次和R924真实开领，适用于任意精确C²空间实现，不限角谱或对称；没有有限1e−6误差排除。停止原g精确续搜，已有三矩正密度/真角逆实体转接保两端数据的新双桥材料。
+
+### R938：两座曲率缓冲桥与完整新固定材料
+
+[旧第二桥的独立排除及新双桥完整构造](results/R938-two-curvature-buffers-and-the-fixed-material-on-all-three-shoulders.md)同时保原硬端半径/姿态/二jet/正钟和两原弧长，以两精确矩固定全部新D，正K带远离两个硬端，给正半径及|K|必要界；第三R902完整翼单独保其真实几何，未授新全壳解。7件真正空间/目标/参数入口把新D及两导送入全部实际源与复用key，首/二桥18中心自由列与原余翼共同求解。[旧两run实际返回](notes/2026-11-30-r938-characteristic-and-three-angular-moment-shell-returns.md)保2846/7895新费和0整壳接受，两个代码错误修进新g，不为已排g重开精确搜索。
