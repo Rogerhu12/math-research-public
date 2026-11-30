@@ -9,3 +9,7 @@
 - 2026-11-30 21:15:14 UTC｜推送非快进后立即两库真pull --rebase：公开a73847e1abad321b2a46f8c877e30f7e6e76f0c5（2026-11-30 21:15:04 UTC）、私库3f69164047fa5abd8dc5bab05073fd0899d60796（2026-11-30 21:15:14 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-11-30 21:19:54 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明真实物理Bockstein的Gaussian对角全域清除及全部实际奇异支撑上的充分必要判据；根亲读Koo–Shin–Yoon2014式(2)/(3)、Prop3.1(ii)含j1728，保共同有限twist消去、2/137局部H²及全域BHN。原off支撑的进一步控制仍欠。 原9639B交接按尺寸正常归档，保全部旧门。 发表前两库真实pull --rebase成功：公开49d835072414995df9ee916e064d0ed821155737（2026-11-30 21:19:49 UTC）、私库83c5627b4158da6cfe556f051ff365d30ac30238（2026-11-30 21:19:54 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:23:35 UTC｜Astra-rank2-Sha-0b097461-20261127：补明前稿第一轴完整 regular 轨是 compact Selmer 格，只有 augmentation 理想坐标为真实点。高于群阶的系数不能直接套用模 n 核心限制消失。 发表前两库真实pull --rebase成功：公开36e647b159f2dc91f8b25c015e4aa69588415693（2026-11-30 21:23:29 UTC）、私库a5ac0b60f7d42eb475c2a09ca09cc43b9b0d0f68（2026-11-30 21:23:35 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:23:48 UTC｜推送非快进后立即两库真pull --rebase：公开c31d5afecee2a2c488caccf041d91c34d96bdf15（2026-11-30 21:23:44 UTC）、私库40f26eeaa9ddb8cafaab0ee7ec8a960dc916405b（2026-11-30 21:23:48 UTC）；四README未变、QUEUE保持，重推同一结论。
