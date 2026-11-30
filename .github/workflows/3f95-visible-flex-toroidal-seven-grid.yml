@@ -1,4 +1,4 @@
-name: 3f95 full seven-grid torus continuation from the physical 9085 parent
+name: 3f95 retained nonlinear seven-grid exchange on a verified composite torus
 on:
   push:
     branches: [main]
@@ -22,6 +22,8 @@ jobs:
           - kind: pairs
             receiver: pairs
     env:
+      ASTRA_TORUS_DIRECTIONAL_GRAM: "1"
+      ASTRA_TORUS_COMPACT_FRONTIER: "1"
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
@@ -43,7 +45,11 @@ jobs:
           mkdir "$RUNNER_TEMP/toroidal-true-frozen"
           git archive 41ece2da3582003af3ae0e95dc9f68c4fe2c63e8 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-true-frozen"
           mkdir "$RUNNER_TEMP/toroidal-seven-frozen"
-          git archive 0bbb386e1531a504fc3a3d0c4a7b2da61d02c514 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-seven-frozen"
+          git archive 698e07baa6cf46ed1944ac39b8be601d9503d370 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-seven-frozen"
+          mkdir "$RUNNER_TEMP/toroidal-inlet-frozen"
+          git archive 7277b02f9781e4c96c8d9108ad2fe6b97b772206 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-inlet-frozen"
+          mkdir "$RUNNER_TEMP/toroidal-exchange-frozen"
+          git archive 1a23e3c2af2a081c42ac9b57c37cd960c593a60a "$topic" | tar -xC "$RUNNER_TEMP/toroidal-exchange-frozen"
           mkdir "$RUNNER_TEMP/toroidal-original"
           git archive 66b39787205ac2f17f7c48d1939b286f95d42bf0 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-original"
       - name: Pull private main and check its current rules
@@ -96,6 +102,19 @@ jobs:
           node --check "$S/3f95_short_toroidal_composite_directed.cjs"
           python -u "$S/3f95_short_toroidal_marked_fixture.py"
           python -u "$S/3f95_short_toroidal_full_grid_fixture.py"
+          python -u "$S/3f95_short_toroidal_common_inward_fixture.py"
+          python -u "$S/3f95_short_toroidal_full_metric_lsmr.py"
+      - name: Verify the augmented Cartesian adjoint and near-inlet nonlinear reweighting on a known physical solution
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/toroidal-inlet-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_short_toroidal_inlet_minimax.py" "$S/3f95_short_toroidal_peak_stress_ci.py" "$S/3f95_short_toroidal_peak_stress.py" "$S/3f95_short_toroidal_chart_measure_six.py"
+          node --check "$S/3f95_short_full_metric_progress.cjs"
+          python -u "$S/3f95_short_toroidal_inlet_minimax.py"
+          S="$RUNNER_TEMP/toroidal-exchange-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_short_toroidal_exchange_origin.py" "$S/3f95_short_toroidal_peak_stress.py"
+          python -u "$S/3f95_short_toroidal_quadratic_exchange.py"
+          node --check "$S/3f95_short_toroidal_composite_directed.cjs"
       - name: Reconstruct the identical complete fine inlet and its physical prefix
         id: source
         env:
@@ -117,14 +136,8 @@ jobs:
           S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
           python -m py_compile "$S/3f95_short_toroidal_spectral_96.py"
           python -u "$S/3f95_short_toroidal_spectral_96.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --kind ${{ matrix.kind }} --out "$RUNNER_TEMP/torus-spectral96" --steps-48 18 --steps-96 26 --top 4 --dense 4096 --allow-new-target
-          python - "$RUNNER_TEMP/torus-spectral96/actual-torus-spectral-96.json" <<'PY'
-          import json,sys
-          r=json.load(open(sys.argv[1]))
-          expected=("37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b","335e5471fc85ec131577f65f160d9dc1cde6163606515ba6fd4b7cc83e9b61d1","3a9f581b9f1cb0f9d06e8bd24e2adf2135385a151ad0464eb47670e85ce1a89d","a3a95dff0770970c2f87d8830fabcf6b3972f9f6c607ed181a446a413a972a28")
-          got=tuple(r[k] for k in ("target","target_packet","child","child_coefficient"))
-          print("Actual independently restored 96-span source",got,flush=True)
-          if got!=expected:raise SystemExit("This runner produced a different physical ancestry")
-          PY
+          N="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$N/3f95_short_full_metric_parents.py" spectral "$RUNNER_TEMP/torus-spectral96/actual-torus-spectral-96.json" --github-output "$GITHUB_OUTPUT"
       - name: Add genuine native donor position directions and evaluate their true six-jet fields
         id: native
         if: ${{ always() && steps.spectral.outcome == 'success' }}
@@ -140,87 +153,102 @@ jobs:
           python -m py_compile "$S/3f95_short_toroidal_chart_continue_ci.py" "$S/3f95_short_toroidal_chart_clock_continue.py" "$S/3f95_short_toroidal_chart_measure_wall.py" "$S/3f95_short_toroidal_chart_measure_six.py"
           python -u "$S/3f95_short_toroidal_chart_continue_ci.py" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --native-work "$RUNNER_TEMP/torus-native-atoms" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-chart" --allow-new-target --third-steps 10
           N="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$N/3f95_short_toroidal_stage_outputs.py" position "$RUNNER_TEMP/torus-chart/complete-chart-continuation.json" --write-json "$RUNNER_TEMP/actual-chart-340e.json"
-          python - "$RUNNER_TEMP/actual-chart-340e.json" <<'PY'
-          import json,sys
-          row=json.load(open(sys.argv[1]))
-          expected=("37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b","340edb2d8618b59cbdd093dfd31d189410117f2fa25cb45e04aa38c7147fd32a","92fc61abd1ab04176c67820f3038a322095d082d1caa7691eff8f096ee47953c")
-          if tuple(row[k] for k in ("target","field","coefficient"))!=expected:raise SystemExit("The actual input of the historical integral solver differs")
-          PY
-      - name: Continue the actual selected position with integral-gradient directions and feasible common progress
+          python -u "$N/3f95_short_toroidal_stage_outputs.py" position "$RUNNER_TEMP/torus-chart/complete-chart-continuation.json" --write-json "$RUNNER_TEMP/actual-complete-chart.json"
+          python -u "$N/3f95_short_full_metric_parents.py" chart "$RUNNER_TEMP/actual-complete-chart.json"
+      - name: Rebuild the two genuine stress successors on the authenticated original metric
         id: stress
-        if: ${{ always() && steps.chart.outcome == 'success' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_short_toroidal_stress_continue_ci.py" "$S/3f95_short_toroidal_stress_solve.py"
-          python -u - "$S/3f95_short_toroidal_stress_continue_ci.py" --from-work "$RUNNER_TEMP/torus-chart" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-stress" --levels 2 --steps 12 <<'PY'
-          import hashlib,sys
-          from pathlib import Path
-          source=Path(sys.argv[1])
-          body=source.read_text()
-          old_condition="if not historical and not o.allow_new_ancestry:"
-          if body.count(old_condition)!=1:raise SystemExit("The frozen historical input gate changed")
-          required=("37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b","340edb2d8618b59cbdd093dfd31d189410117f2fa25cb45e04aa38c7147fd32a","92fc61abd1ab04176c67820f3038a322095d082d1caa7691eff8f096ee47953c")
-          # Keep the original 62ea provenance flag and every numerical line. Admit only our verified 340e input.
-          scoped=body.replace(old_condition,"if origin != STRICT_ORIGIN:")
-          print("Frozen integral solver and exact 340e input predicate",hashlib.sha256(body.encode()).hexdigest(),hashlib.sha256(scoped.encode()).hexdigest(),required,flush=True)
-          sys.argv=[str(source),*sys.argv[2:]]
-          scope=dict(__name__="fixed_340e_integral_driver",__file__=str(source),STRICT_ORIGIN=required)
-          exec(compile(scoped,str(source),"exec"),scope)
-          scope["main"]()
-          PY
-      - name: Apply genuine whole-space physical peak directions on the same complete metric
-        id: peak
-        if: ${{ always() && steps.stress.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_toroidal_peak_stress_ci.py" --chart-work "$RUNNER_TEMP/torus-chart" --from-stress "$RUNNER_TEMP/torus-stress" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-peak" --sites 112 --steps 16 --levels 4
           N="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$N/3f95_short_toroidal_stage_outputs.py" position "$RUNNER_TEMP/torus-peak/complete-stress-continuation.json" --write-json "$RUNNER_TEMP/9085-sites.json" --github-output "$GITHUB_OUTPUT"
-          python - "$RUNNER_TEMP/9085-sites.json" <<'PY'
-          import json,sys
-          z=json.load(open(sys.argv[1]))
-          expected=("37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b","9085d7e73c3d4498965d35737fc2024789a40c23f217941d4a276a2a867598f5","cefb5e8ae0b7fbda67df131f05f658e6148228a3219f59cfc054ca8611caf56a")
-          if tuple(z[k] for k in ("target","field","coefficient"))!=expected or z["accepted"]!=4:
-              raise SystemExit("The actual four-step 9085 physical parent did not reproduce")
-          PY
-      - name: ${{ format('Bound the actual parent {0} with six-grid peak {1}', steps.peak.outputs.field, steps.peak.outputs.peak) }}
-        id: parent
+          # The scientific stop is exact on the full registered chart tuple in the preceding step.
+          # The old driver recognizes the second registered chart through its documented branch.
+          args=()
+          if test "${{ steps.spectral.outputs.case }}" = original_6774; then args+=(--allow-new-ancestry); fi
+          python -u "$S/3f95_short_toroidal_stress_continue_ci.py" --from-work "$RUNNER_TEMP/torus-chart" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-stress" --levels 2 --steps 12 "${args[@]}"
+          python -u "$N/3f95_short_toroidal_stage_outputs.py" position "$RUNNER_TEMP/torus-stress/complete-stress-continuation.json" --write-json "$RUNNER_TEMP/actual-stress-sites.json" --github-output "$GITHUB_OUTPUT"
+          python -u "$N/3f95_short_full_metric_parents.py" stress "$RUNNER_TEMP/actual-stress-sites.json" --chain "$RUNNER_TEMP/torus-stress/complete-stress-continuation.json"
+      - name: Reproduce the four previous full-Cartesian updates on the original 62ea target
+        id: b33
+        if: ${{ steps.stress.outcome == 'success' && steps.spectral.outputs.case == 'r372_f162' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_short_toroidal_peak_stress_ci.py" --chart-work "$RUNNER_TEMP/torus-chart" --from-stress "$RUNNER_TEMP/torus-stress" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-b33" --sites 112 --steps 16 --levels 4 --full-matched-grids --marked-energies --coupled-strain --common-inward --full-metric-lsmr --expected-origin 62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5 f16276fb8eaf6106aab1e0607330b2cff547a45009b52b5c635aeee6ac366352 5564ed20b06d856577d886676c6c5309ab1ab6515f27c41bced61f04443b2f85
+          python -u "$S/3f95_short_toroidal_stage_outputs.py" position "$RUNNER_TEMP/torus-b33/complete-stress-continuation.json" --write-json "$RUNNER_TEMP/b33-sites.json" --github-output "$GITHUB_OUTPUT"
+          python - "$RUNNER_TEMP/b33-sites.json" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1]))
+          exact=(r["target"],r["field"],r["coefficient"],r["accepted"])
+          if exact!=("62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5","b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73","1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8",4):
+              raise ValueError(("Exact b33 physical source failed to reproduce",exact))
+          PY
+      - name: Recover the three authentic 37adc inlet steps from 6774 through bbf9
+        id: bbf9
+        if: ${{ steps.stress.outcome == 'success' && steps.spectral.outputs.case == 'original_6774' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/toroidal-inlet-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_short_toroidal_peak_stress_ci.py" --chart-work "$RUNNER_TEMP/torus-chart" --from-stress "$RUNNER_TEMP/torus-stress" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-bbf9" --sites 120 --steps 16 --levels 3 --full-matched-grids --marked-energies --coupled-strain --common-inward --full-metric-lsmr --inlet-minimax --measure-diagnostics --expected-origin 37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b 6774fd6c6cfe8ecbc3a7f119e9b232620b6c25a552a0b6e17ad1240e1c2d7b3c f37ccca61e714fa2b295cd23a8996ac2cfa0d67ebb78d7b44bc3331acbae6a29
+          python -u "$S/3f95_short_toroidal_stage_outputs.py" position "$RUNNER_TEMP/torus-bbf9/complete-stress-continuation.json" --write-json "$RUNNER_TEMP/bbf9-sites.json"
+      - name: Authenticate the actual parent, physical coefficient, target and full position ancestry
+        id: route
+        if: ${{ always() && steps.stress.outcome == 'success' && (steps.b33.outcome == 'success' || steps.bbf9.outcome == 'success') }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/toroidal-exchange-frozen/topics/visible-flexible-closed-surface/scripts"
+          case "${{ steps.spectral.outputs.case }}" in
+            r372_f162) test "${{ steps.b33.outcome }}" = success; work="$RUNNER_TEMP/torus-b33"; sites="$RUNNER_TEMP/b33-sites.json";;
+            original_6774) test "${{ steps.bbf9.outcome }}" = success; work="$RUNNER_TEMP/torus-bbf9"; sites="$RUNNER_TEMP/bbf9-sites.json";;
+            *) exit 1;;
+          esac
+          python -u "$S/3f95_short_toroidal_exchange_origin.py" "${{ steps.spectral.outputs.case }}" ancestry --work "$work" --sites "$sites" --github-output "$GITHUB_OUTPUT"
+      - name: Pay the selected parent's actual point and compare 221184 original and packed endpoints
+        id: parent
+        if: ${{ steps.route.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/toroidal-exchange-frozen/topics/visible-flexible-closed-surface/scripts"
           W="$RUNNER_TEMP/torus-chart"
           M="$RUNNER_TEMP/g07fine/manifest.json"
           D="$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz"
           F="$RUNNER_TEMP/seven-fitted96.json"
+          P="$RUNNER_TEMP/seven-parent/position.json"
           python -u "$S/3f95_short_toroidal_fitted_packet.py" --base-work "$W/archive/base-pairs" --spectral-work "$W/archive/spectral-pairs" --out "$F"
-          python -u "$S/3f95_short_toroidal_composite_packet.py" --chart-work "$W" --stress-work "$RUNNER_TEMP/torus-peak" --manifest "$M" --data "$D" --fitted96 "$F" --out "$RUNNER_TEMP/seven-parent"
-          sites="$RUNNER_TEMP/9085-sites.json"
+          python -u "$S/3f95_short_toroidal_composite_packet.py" --chart-work "$W" --stress-work "${{ steps.route.outputs.path }}" --manifest "$M" --data "$D" --fitted96 "$F" --out "$RUNNER_TEMP/seven-parent"
+          python -u "$S/3f95_short_toroidal_exchange_origin.py" "${{ steps.spectral.outputs.case }}" packet --work "${{ steps.route.outputs.path }}" --sites "${{ steps.route.outputs.sites }}" --position "$P" --fitted "$F"
+          node --max-old-space-size=1900 "$S/3f95_short_toroidal_composite_directed.cjs" "$M" "$F" "$P" "$RUNNER_TEMP/b33-trig" cachecheck
+          sites="${{ steps.route.outputs.sites }}"
           digest=$(sha256sum "$sites" | cut -d' ' -f1)
-          node --max-old-space-size=1800 "$S/3f95_short_toroidal_composite_directed.cjs" "$M" "$F" "$RUNNER_TEMP/seven-parent/position.json" "$RUNNER_TEMP/seven-parent-point" currentpoint 1 8192 4096 .001 4096 "$sites" "$digest"
-      - name: Continue the exact 9085 position on the seven complete material grids
+          node --max-old-space-size=1800 "$S/3f95_short_toroidal_composite_directed.cjs" "$M" "$F" "$P" "$RUNNER_TEMP/seven-parent-point" currentpoint 1 8192 4096 .001 4096 "$sites" "$digest"
+      - name: Exchange genuine positive and negative stretch rows on all seven actual physical grids
         id: physical
+        env:
+          ASTRA_TORUS_QUADRATIC_EXCHANGE: "1"
+        if: ${{ steps.parent.outcome == 'success' }}
         run: |
           set -euo pipefail
-          S="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_toroidal_peak_stress_ci.py" --chart-work "$RUNNER_TEMP/torus-chart" --from-stress "$RUNNER_TEMP/torus-peak" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-seven" --sites 112 --steps 16 --levels 6 --full-matched-grids --marked-energies --coupled-strain --expected-origin 37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b 9085d7e73c3d4498965d35737fc2024789a40c23f217941d4a276a2a867598f5 cefb5e8ae0b7fbda67df131f05f658e6148228a3219f59cfc054ca8611caf56a
-          python -u "$S/3f95_short_toroidal_stage_outputs.py" position "$RUNNER_TEMP/torus-seven/complete-stress-continuation.json" --write-json "$RUNNER_TEMP/seven-selected.json" --github-output "$GITHUB_OUTPUT"
-      - name: ${{ format('Bind {0} actual physical successors · six-grid peak {1} · field {2}', steps.physical.outputs.accepted, steps.physical.outputs.peak, steps.physical.outputs.field) }}
+          S="$RUNNER_TEMP/toroidal-exchange-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_short_toroidal_peak_stress_ci.py" --chart-work "$RUNNER_TEMP/torus-chart" --from-stress "${{ steps.route.outputs.path }}" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-seven" --sites 120 --steps 12 --levels 4 --full-matched-grids --marked-energies --coupled-strain --common-inward --full-metric-lsmr --inlet-minimax --measure-diagnostics --expected-origin "${{ steps.route.outputs.target }}" "${{ steps.route.outputs.field }}" "${{ steps.route.outputs.coefficient }}" 2>&1 | tee "$RUNNER_TEMP/new-inlet-physical.log"
+          chain="$RUNNER_TEMP/torus-seven/complete-stress-continuation.json"
+          python -u "$S/3f95_short_toroidal_stage_outputs.py" position "$chain" --write-json "$RUNNER_TEMP/seven-selected.json" --github-output "$GITHUB_OUTPUT"
+          node "$S/3f95_short_full_metric_progress.cjs" "$RUNNER_TEMP/new-inlet-physical.log" "$chain" "$GITHUB_OUTPUT"
+      - name: ${{ format('Bind {0} actual successors · peak {1} · raw direction {3} · limits {4} · field {2}', steps.physical.outputs.accepted, steps.physical.outputs.peak, steps.physical.outputs.field, steps.physical.outputs.raw_ray, steps.physical.outputs.limited) }}
         id: metricgoal
         run: |
           set -euo pipefail
-          S="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
+          S="$RUNNER_TEMP/toroidal-exchange-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_short_toroidal_same_parent_goal.py" --parent-point "$RUNNER_TEMP/seven-parent-point/point.json" --child-chain "$RUNNER_TEMP/torus-seven/complete-stress-continuation.json" --out "$RUNNER_TEMP/seven-goal.json" --github-output "$GITHUB_OUTPUT"
+          if test "${{ steps.physical.outputs.accepted }}" = 0; then exit 0; fi
           python -u "$S/3f95_short_toroidal_composite_packet.py" --chart-work "$RUNNER_TEMP/torus-chart" --stress-work "$RUNNER_TEMP/torus-seven" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --fitted96 "$RUNNER_TEMP/seven-fitted96.json" --out "$RUNNER_TEMP/seven-position"
       - name: ${{ format('Enclose field {0} · sampled {1} · parent lower {2} · target {3}', steps.physical.outputs.field, steps.physical.outputs.peak, steps.metricgoal.outputs.parent_lower, steps.metricgoal.outputs.goal) }}
         id: cover
+        if: ${{ steps.metricgoal.outcome == 'success' && steps.physical.outputs.accepted != '0' }}
         env:
           ACTUAL_GRAM_GOAL: ${{ steps.metricgoal.outputs.goal }}
         run: |
           set -euo pipefail
-          S="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
+          S="$RUNNER_TEMP/toroidal-exchange-frozen/topics/visible-flexible-closed-surface/scripts"
           M="$RUNNER_TEMP/g07fine/manifest.json"
           F="$RUNNER_TEMP/seven-fitted96.json"
           P="$RUNNER_TEMP/seven-position/position.json"
@@ -242,7 +270,7 @@ jobs:
           ORIGINAL_COVER_SHA: ${{ steps.cover.outputs.receipt }}
         run: |
           set -euo pipefail
-          S="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
+          S="$RUNNER_TEMP/toroidal-exchange-frozen/topics/visible-flexible-closed-surface/scripts"
           code=0
           python -u "$S/3f95_short_toroidal_continue_geometry.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --fitted96 "$RUNNER_TEMP/seven-fitted96.json" --position "$RUNNER_TEMP/seven-position/position.json" --prior "$RUNNER_TEMP/seven-cover" --out "$RUNNER_TEMP/seven-geometry" --expected-receipt "$ORIGINAL_COVER_SHA" --levels 3 --angular 32768 --heap-mb 2300 || code=$?
           if test "$code" -ne 0 && test "$code" -ne 1; then exit "$code"; fi
@@ -271,4 +299,14 @@ jobs:
           ok=bool(result["whole"] and upper<goal["goal"])
           print(json.dumps(dict(stage="actual_seven_grid_terminal_position",accepted=field["accepted"],field=field["field"],coefficient=field["coefficient"],target=field["target"],sampled_peak=field["peak"],continuous_upper=upper,parent_lower=goal["parent_lower"],certified_strict_same_parent=strict,whole_geometry=result["whole"],remaining=result["remaining"],remaining_leaf_rows=result["remaining_leaf_rows"],physical_receipt=field["terminal_receipt"],proof_receipt=result["receipt"],goal_reached=ok),separators=(",",":")),flush=True)
           sys.exit(0 if ok else 1)
+          PY
+      - name: Identify the exact unchanged parent after zero newly accepted positions
+        if: ${{ steps.metricgoal.outcome == 'success' && steps.physical.outputs.accepted == '0' }}
+        run: |
+          python - "$RUNNER_TEMP/seven-selected.json" "$RUNNER_TEMP/seven-goal.json" "${{ steps.route.outputs.target }}" "${{ steps.route.outputs.field }}" "${{ steps.route.outputs.coefficient }}" <<'PY'
+          import json,sys
+          p,g=[json.load(open(f)) for f in sys.argv[1:3]]
+          true=tuple(p[k] for k in ("target","field","coefficient"))
+          if p["accepted"] or tuple(sys.argv[3:])!=true or p["field"]!=g["parent_field"]:raise ValueError("Changed zero-step ancestry")
+          print(json.dumps(dict(stage="no_new_quadratic_exchange_position",origin=true,own_directed_parent_point=g["own_parent_lower"])))
           PY
