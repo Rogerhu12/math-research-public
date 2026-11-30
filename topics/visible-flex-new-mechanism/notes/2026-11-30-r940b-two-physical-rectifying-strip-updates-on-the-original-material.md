@@ -1,0 +1,9 @@
+# R940B. Two physical rectifying-strip updates on the original material
+
+[Public run 46480009836](https://github.com/Rogerhu12/math-research-public/actions/runs/46480009836), job 142064457367, restored the seven-update B body. Each of its two rounds accepted one spatial combination of twelve measured, compactly sewn donor strips. The first combination used six positive weights. The second used signed weights. The retained history is now nine spatial changes and three material registrations. This run added zero material registrations and used the original B target on all five pieces.
+
+The maximum on the eight comparison rules was $0.253673347681316$ after the first change and $0.25284416992395764$ after the second. On the new $119\times269$ rule, 43,309 sites gave relative metric error $0.2526861320039201$ and RMS $0.19333368390738498$. Its maximum occurred on the tube at $(0.6610169491525424,0.6856379981670988)$. The largest principal curvature on this rule was $0.8423196286487491$, at upper-shoulder coordinates $(0.5,5.26372097291505)$.
+
+The enlarged finite geometry evaluation returned $D=10.24289182926164$, $\tau=1.0242891829261642$, $\max\tau|\kappa|=0.8748312254569691$, signed ball defect $-1.6653698420299179\times10^{-9}$, directed separation $3.175479349888575$ and opposite inside-center margin $0.17364276029152848$. It passed its finite checks. The continuous reach and fixed-material conditions remain open.
+
+The [official archive](https://github.com/Rogerhu12/math-research-public/actions/runs/46480009836/artifacts/15406483707) contains the actual donors' periodic position, generator, torsion-ratio and arc-clock polynomials, the material radial clock, orientation and both accepted coefficient vectors. It is 4,245,013 bytes with SHA-256 `3f6d3eec3bbf9f037951894f61cc97dbce405a8254fc4995a78522c4f9c573bf`. The two rounds and their new observations used 158,821,076,306 ns of exclusive scientific processing.

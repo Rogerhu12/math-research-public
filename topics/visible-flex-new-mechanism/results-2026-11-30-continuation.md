@@ -525,3 +525,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R935：首次48独网与有限回放配置](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)：如实记0提案配置失败与新费用，修复后复用真实48已付读数。
 
 [R938：固定初相的完整共同包围球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)：数学 D0<2.682、固定目标.2682；实际binary相关控制单列新公开计算。
+
+[R940B：原材料两次真实可展袖更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md)：累计9空间3图；新邻条接合直接沿实存九步。
