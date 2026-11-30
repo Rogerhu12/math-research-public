@@ -383,3 +383,6 @@
 
 
 **R1081：固定E137的原BDP平方根阶数及前三矩**：真实CW signed Heegner KS用CM normalizer/中央−I核Howard假设；Euler-system反向包含配CW6.8和CHKL1.5(ii)得ord B≥max(s+,s−)−1，不使用平方自由主猜想等号或负twist秩。坏通常Sha迫原0..2阶系数零，实际CH测度为完整单Pic、全tame的x⁻¹权三矩。无穷非零仍缺。 [完整证明](results/R1081-cm137-original-bdp-three-coefficients.md)。
+
+
+**R1082：同一固定Taylor序列精确识别原BDP中心阶**：原三项整depletion、全驯方向及x⁻¹/κ给物理Mellin。n_j=(p−1)p^j处v(n_j!a_nj)最终等于d(j+1)+常数；d≥3等价所有j的三倍赋值界，也强迫全p−1倍指标的相应界。恒零测度单列处理；不把无限测试称有限测试，未证无穷p失败。 [完整证明](results/R1082-fixed-taylor-original-bdp-mellin.md)。

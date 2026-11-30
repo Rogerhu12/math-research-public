@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核新规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异，读点记H。根8只在执行端真故障时许可API小文本备份，API不计pull。根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户。根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前H逐字归档](HANDOFF-before-cm137-original-bdp-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记结论。
+[此前H逐字归档](HANDOFF-before-fixed-taylor-mellin-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记结论。
 
 最新成功实际pull --rebase：
 - 公开2026-11-30 00:10:03 UTC，main bd3e71950e37601726c599fcda9333932ae2d28e。
@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 7d8bb19dbf20698167b0a127fbf9a309040ab497；私库 87e8ddbcbbcf4428b7f03a08eb3f6f26c3775abb；2026-11-30 05:18:42 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 09265d33437f1adbd1a501e5469a7ab5f0997686；私库 c181b8c8ee71192c63791964629861cbf6c8bbb9；2026-11-30 05:28:32 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 05:18:41 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 05:28:31 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -41,9 +41,8 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 ### R1081新增：CM−7四次属支
 [四次属/固定点](results/R1081-cm7-quartic-genus-deformation-fixed-point-reader.md)：E=A10、B=A5rank0；全16译两2核norm给128fV(O)，真D8/第二域−14。DLR reader=±½log局部norm；固定nP给非根单位r、所有大候选p reader非零，固定二阶germ亦非零。principal idele的有限支撑返回不能删；此reader仍未识别为原BF低阶系数。
 
-### R1082新增：研究p²本身的单位starter
-[真p²单位面](results/R1082-classical-study-prime-squared-unit-starter.md)：同固定K−7，p为E389超奇异，conductor p²全p(p−χ)树、每中点唯一反边给N_C P_np²=−(p−χ)P_n，包含全部驯H；不把p在旧tester环层的Artin当平凡。starter=p处测试strict0，wild R₂局部仍零复形，原bad迫完整P∈X²kerN。当地Cp全分歧break1，SS高度2log在e=p合法；[深四与split两矩](results/R1082-classical-wild-depth-four-split-two-moments.md)：A=kerTr(mL)自由O_F[ζp]一维，A⊂m²、XA=A∩m³、X²A=A∩m⁴。split p的完整p−1 ST轨用B=G0+p⁻¹G2(x^{p²}−1)真整depletion及零质量测度；原bad等价当地两整除p²|D^{p−2}g0、p³|(D^{2p−3}−2D^{p−2})g0。无限失败仍缺，φ′单位不能替两矩。[惰p两系数](results/R1082-classical-inert-quasi-canonical-two-coefficients.md)：Gross真level2全p(p+1)轨，endpoint389旗不丢，真tame线性u、z=t^{p+1}为Cp uniformizer；全logP modm⁴=g_p z+g_{2p+1}z²/2+g_{3p+2}z³/3，高分母尾已估。首格由N=0自动消，后二系数modp同时零恰当地X²；∞非零仍缺。
-
+### R1082新增：研究p²与当地两矩
+[真p²单位面](results/R1082-classical-study-prime-squared-unit-starter.md)：全p(p−χ)树及唯一反边给N_C P_np²=−(p−χ)P_n，旧Artin不删。[深四/split两矩](results/R1082-classical-wild-depth-four-split-two-moments.md)：A=kerTr自由O[ζp]一维，XA=A∩m³、X²A=A∩m⁴；split完整p−1 ST轨真整depletion/质量0给两矩。[惰p两系数](results/R1082-classical-inert-quasi-canonical-two-coefficients.md)：Gross全p(p+1)轨、z=t^{p+1}，全log modm⁴首格norm杀、后二格恰当地X²。尾分母及N旗已付；φ′单位不代原矩，∞失败仍缺。
 
 ### R1081新增：E137真第二除法
 [双惰性原整格](results/R1081-cm137-double-inert-integral-second-division.md)：固定E:y²=x³−137²x，两显式点的2-descent给rank≥2；K−7 class1、2和137 split、root+，GZ/Kolyvagin使P1可固定杀。p3mod4，tester t同时惰K及CMi、F_t=c_E modp而F_t²=−t，完整(t+1)/p迹给真FS；normalizer不可约+中央−I给joint Chebotarev。bad通常Sha⇒正strict d≥3，原旧b_tu,b_t、混b_qt,b_q皆零。D°=D−(p−1)N/2、J=DD°/p真整；A_t=D_tP_qt−ℓ_qR_t修旧面，X_tM_t=D°P_qt，JP=DM0，第二FS杀负b2，故原p²点P∈X²kerN。不需负扭曲Sel维数。split/惰局部读者沿本曲线N旗适用；无穷非消仍缺。
@@ -59,3 +58,7 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 
 ### R1081新增：E137原BDP阶
 [原前三矩](results/R1081-cm137-original-bdp-three-coefficients.md)：p惰i分−7，CW全signed Heegner KS、Howard H0–5由CM normalizer及中央(−I,1)验证，非squarefree level不偷用GL₂满像。CW6.8及6.12–15反向包含给char X_rel,str ⊃(B²)；CHKL1.5(ii)原usual紧Sel ranks给ord B≥max(s+,s−)−1。bad⇒s+≥4⇒原BDP0,1,2全零。CH真单Pic测度含全tame、x⁻¹及κ=1/√−7框；∞非零仍缺。无需负twist有限或主猜想等号。
+
+
+### R1082新增：原Mellin固定序列
+[精确增长率](results/R1082-fixed-taylor-original-bdp-mellin.md)：split K−7，真整B=G0−apG1(t^p)/p+G2(t^p²)/p，D B=cφ f♭；CH原x⁻¹恰抵D，κ只给单位/群平移。W=λlogt且λunit；n_j=(p−1)p^j，v(n_j!a_nj)=ord(A)(j+1)+常数最终精确，恒零则比率∞。ord A≥3 iff所有j赋值≥3(j+1)；所有n>0,p−1|n亦有3(1+vp n)界。无穷违例仍未付。

@@ -212,3 +212,6 @@
 
 - 2026-11-30 05:18:42 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表E137原BDP前三矩。根读CW6.2/6.8及6.12–15/A.4–A.5、Howard H0–5/1.6.1、CHKL1.5(ii)及CH3.7/3.8，核反向ideal包含、CM residual/central−I替代GL₂满像、signed propagation、通常全Selmer双符号及原x⁻¹/tame标记。删去不需要的E959数值断言；未证原前三矩无穷非零。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开7d8bb19dbf20698167b0a127fbf9a309040ab497、私库87e8ddbcbbcf4428b7f03a08eb3f6f26c3775abb，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:18:41 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:28:32 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表固定Taylor序列到原BDP中心Mellin的精确增长率。根核Katz2.1/3.7.2、CH3.7/3.8、真实三项depletion的整性及完整单位支，删去非必要tame-twist generic nonvanishing旁论；全阶n的误差≥n−1及j增长比较逐项检查。H逐字归档并压缩已付p²当地读者。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开09265d33437f1adbd1a501e5469a7ab5f0997686、私库c181b8c8ee71192c63791964629861cbf6c8bbb9，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:28:31 UTC；执行端均不可用，未执行成功。
