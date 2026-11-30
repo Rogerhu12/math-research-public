@@ -257,3 +257,27 @@ This positive necessary check coexists with the [complete two-interior-ball diam
 新完整输入已提交：硬Enneper盘半径1/2、rim1.37、Zt=−1.30、S=.4、静赤道加深1/32、活动真长度15/4；g身份R938-half-radius-disk-and-new-wider-wall-with-three-halves-middle-v1。完整results证明全部硬片互补球、硬内球并直径<3.68、真实回折种子及其与硬内球并D<4，活动|K|<4.7。visible-r938-half-disk-overhang-with-both-center-budgets.yml运行51真空间方向、两网四相，每trial同g三Gram/整曲率/两序球/互补球/初态全D及内球–内球、内球–全顶点直径和整像宏动；无旧q继承，尚无返回，不把硬片正结论当整壳reach。
 
 源码/请求六件完整map Git blob e18dad12c0b86de885ce91def5b57c309470de73；请求SHA256 4484bf03cbdb25c72a3cc2c857db0dba925ea5b647ffec0427321b69ed923050。每次实际调用、两网试步与独占时间由工作流原生计数；未返回不预报接受或费用。正文13dd9af2b2a5f51c5889d528e69a0c29ab084917。
+
+## 2026-11-30｜R935 七步真实返回与弱C² Codazzi完整约束
+
+# Seven actual whole-bridge spatial steps and the next fixed-target constraints
+
+Public [run 46400369820](https://github.com/Rogerhu12/math-research-public/actions/runs/46400369820) completed on 2026-11-30 at 10:30:27 UTC at commit `af87d151339dd38080ae4a4bee62b78b3b0683a9`. Job `141784967638` made 72 finite spatial trials and accepted seven across the original internal shoulder join. The new book has 2,037 calls and 72,880,152,988 exclusive scientific nanoseconds. Official artifact `15369403786` has 883,939 bytes and SHA-256 `84eedf559e6a8fddadcb9954e9e04dc72b01ae5a9eb8c4a6692aff550c52c882`.
+
+| Terminal observation | Training 1 | Training 2 | Independent |
+|---|---:|---:|---:|
+| Relative Gram error | .93692745 | .93689115 | .93698306 |
+| Peak curvature times $0.1d_0$ | 2.744277 | 3.258030 | 2.706790 |
+| Signed squared normal-ball clearance | −.0455361 | −.0518139 | −.0566745 |
+| Sampled half-turn displacement lower bound | .742957 | .750146 | .748747 |
+| Sampled initial diameter $d_0$ | 3.182020 | 3.183334 | 3.184123 |
+
+The seven updates reduced curvature and metric defects, while every grid still violates the target tolerances. The half-turn lower bounds are below $0.30d_0$. The largest seam difference was approximately $2.27\times10^{-13}$, and the retained meshes had zero unidentified coincident vertices. These are finite observations.
+
+A prepared continuation, which has **not** been launched, would restore the actual 37 spatial controls from the official result and check their recorded scene hash, target, independent replay and accounting. The same target retains SHA-256 `65f8d5855a2c9e46e74911412c1c4fc540ebf95dcc1837c794c5b57a099ae75d`. In that prepared continuation the old independent grid would become one of two selection grids, and a new unused grid provides a separate measurement. Every finite trial still recomputes the full body diameter, three Gram components, two-sided rolling balls and half-turn triangle separation. The added rows measure the fixed vector Laplacian, its two actual tangential projections and nonconstant weak curvature-measure tests at target relative error $10^{-6}$. Two signed independent material perturbations check the component derivatives. The theorem concerns the whole fields. The computed integral and supremum values retain their finite-grid status.
+
+
+The [weak Codazzi bound](../results/R935-a-weak-Codazzi-reach-bound-out-of-a-cylindrical-waist.md) now tests a complete obstruction for this exact fixed target with the prescribed open waist. Its rational application is being run publicly. No fourth-run acceptance or derivative check is claimed; subsequent optimization changes the radial target if the obstruction is certified. The same generic vector-Laplacian and finite-tolerance measure formulas remain available for a new complete material.
+
+
+完整定理d0021c7bd530c73b209fdeff0ed0d73e8da2a33a已读，并实际读R875质量坐标38e8b715e449786061f62124781b67b70150f5fc依赖。实际首胞应用的分数核增加exclusive_science_ns计时，源blob 6c9c35db5c185b609002897634bec9f0f4e10af3；尚未返回，未宣称具体常数全过。新中央真材料继续准备。
