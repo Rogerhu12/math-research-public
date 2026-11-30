@@ -231,3 +231,5 @@
 - [R179：完整混合根空间的真实选高收费](results/R179-actual-selected-height-of-the-entire-homogeneous-mixed-root-space.md)：原96⊕ℓ² stable输入同真实mean/Robin，根flux与全cut直接付height<2^-31223140及腰回返<2^-31223168；不依赖未收trial T/F，完整高Schur仍另付。
 
 - [R180：两真实极帽holonomy强制腰部均值匹配](results/R180-actual-waist-mean-from-two-regular-polar-holonomies.md)：非零N及有向M匹配后仅余常数cJ，完整段Duhamel与固定矩阵坐标严格单调迫c0；同腰K再给完整tensor。仅消一个mean，非零bank与最终族仍待。
+
+- [R184：实际全even选高Newton试探与完整charged误差](results/R184-actual-full-even-selected-newton-trial-and-whole-charged-defect.md)：46375549267/1科学及独立收据success，三个trial强值均小，真J缺陷<1.906340e−9/完整energy误差<3.812679e−9；真强下界均0，不以trial授门或t1。

@@ -162,7 +162,7 @@ POSALL全正/独立mean/96even/∞stable/Robin/准入选高、ROOTCHARTS及RAW96
 
 R175双末端全收：正体/端unscaled<3.622183e−14/1.134310e−16；负旧插值source lower>.002286360，joint上界.000232630819未付门，非算子奇异。新N192 run46375374573/1逐33格保全385×128连续态，真实残差/新signed腰中心待收；真根46371777585/1两job已success，新whole-log receiver接同隐式a/H*全128/统一Lagrange fee，数值待收。R158保一般trial的T/F/B接收；R179已直接付真实全96⊕∞齐次root列的selectedheight<2^-31223140、unscaled腰回返<2^-31223168，不再以该部分未知trial T/F作门，其他径向/∞feedback仍待。
 
-R151/R159真实(1−t)残差支与两pin共同局部族；R178三门body8e−4、真端Z A0≤9e−11、cutγA0 1e−9/128；旧端A3门已去，端even斜率≤2.8e−9足够。R168实J(g_b)≤1.149889912e−8只授特定fixedheight线性费；R171实际支weak根7.38e−8|t|和非零Newton切向、R174两flux已付但强门未付。新真实selected强Newton46375549267/1全4656格、实际端/mean/height与全部频率误差运行，绝不以trial门授真解t1；新s=0 cap forcing端核1347×949只读原源且含未知T角变换，值待收。
+R151/R159真实(1−t)残差支与两pin共同局部族；R178三门body8e−4、真端Z A0≤9e−11、cutγA0 1e−9/128；旧端A3门已去，端even斜率≤2.8e−9足够。R168实J(g_b)≤1.149889912e−8只授特定fixedheight线性费；R171实际支weak根7.38e−8|t|和非零Newton切向、R174两flux已付但强门未付。R184真强Newton46375549267/1全成：trial L2.069765e−6/cutH1 9.690572e−13/端A3 4.337015e−16，Jerr1.906340e−9/真Eerr3.812679e−9；真强下界0、上c2002。新同trial实际physical gamma/Z全∞观察已发，不授真t1；新s=0 cap forcing端核1347×949只读原源且含未知T角变换，值待收。
 
 ASQ28全部成功whole1.1994e259/false保。新R177 unitdisk46375852718/1同全927×4192/8192/2240/2048双向alpha，真15.50preJ gain，旧high仅收完整5192B终态，新finite未收且不预授5.5。所有原∞、nonlocal、mean、positive-return条件保。
 
