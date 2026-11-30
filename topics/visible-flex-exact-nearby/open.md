@@ -160,7 +160,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 POSALL全正/独立mean/96even/∞stable/Robin/准入选高、ROOTCHARTS及RAW96 wholehigh真换行已付；R164/R162自然DtN coercive onto/逆61375及纯F WPL152.406970已付。**Cphys≤5.5和全high反馈96物理腰Schur未付。**R154五真负根消元不付正图；R155真128 trial finite W>.0000168085/S>.00013648315，完整四块3e−6/8e−6后验待。R169两普通负particular五腰/双mean0/负body已付，正约束未合。
 
-R175两末端全收：正unscaled<3.63e−14；负旧trial source lower>.002286360、joint upper.000232630819，非奇异。R183同隐式a/H*原root128 trial正33/负32格全收，原两组unscaled upper .689528/2.184137，128列129+源lower>.01391895/.00460967；源下界不当matrix误差下界。真cut八点Lebesgue<1.444475/T<14.387522。R191负N192全33格接收已成，加旧正末15/端及signed差四块各<6.64e−8，仅旧3040起值局部；新全192 producer46383399073/1完整success；全waist/端只读接收及真root32后验首次发，中段/∞仍待。R179全96⊕∞齐次选高<2^-31223140/腰<2^-31223168已付；全体源/∞反馈仍待。
+R175两末端全收：正unscaled<3.63e−14；负旧trial source lower>.002286360、joint upper.000232630819，非奇异。R183同隐式a/H*原root128 trial正33/负32格全收，原两组unscaled upper .689528/2.184137，128列129+源lower>.01391895/.00460967；源下界不当matrix误差下界。真cut八点Lebesgue<1.444475/T<14.387522。R191负N192全33格接收已成，加旧正末15/端及signed差四块各<6.64e−8，仅旧3040起值局部；新全192 producer46383399073/1完整success；R200全865阵/waist/原端已收，新W>.000016724476/S>.00013580074699、129–192反馈保；新真root32后验running，中段/∞仍待。R179全96⊕∞齐次选高<2^-31223140/腰<2^-31223168已付；全体源/∞反馈仍待。
 
 R151/R159真实(1−t)残差支与两pin局部族已成，R178去旧端A3退出。R185消末端退出；R195在同原s=0支扩cap并保同实际94步/Nash、全频hybrid cut自动<7.82e−8/高窗有余，真Z<5.70e−10；仅body≤8e−4退出，t1未付。原s>0桥不自动继承新g_b源界。R184真Newton trial三强值小、Jerr<1.906340e−9/Eerr<3.812679e−9，真强下界0，不能代实际支通过。R186物理trial γ<6.123536732e−12/Z<2.532988730e−13全收，真tangent四区间含0；新真实cap源<4.570438e−14|1−t|，连未知linear/quad/mean/真实outer已用于R185。R189全非线性误差E<4.966e−9t、真总弱root<1.604e−8t；新四adjoint已success待全收；全径向双端mean首次发，非均值body仍待。
 

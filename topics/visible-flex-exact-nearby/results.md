@@ -255,3 +255,5 @@
 - [R177：完整复圆盘自然频率接收的实际结果](results/R177-complete-unit-disk-natural-reception-and-still-false-local-gate.md)：46375852718/1三target全收，6058B canonical独立重哈；节点幂半径4.554387e−76，但finite77.317404711/whole86.284148259仍false，R187/R188换费后45.302240630仍未过5.5。
 
 - [R195：同一真实正侧支只剩体内退出](results/R195-actual-selected-positive-continuation-to-a-single-body-exit.md)：由原body门自动得全频物理hybrid cut<7.82e−8；扩大完整cap并逐一重付M/O/S/HL、保原94步和同Nash选择，末端Z<5.70e−10。仅s=0；t=1和负匹配未付。
+
+- [R200：完整192试探及新物理Schur中心](results/R200-complete-192-mode-mixed-trial-and-physical-Schur-centre.md)：865阵/296962048B全收，原128输入共根无重置；新W>.000016724476、S>.00013580074699，完整原端腰费用<1.131960e−16/1.146100e−35。新129–192反馈及旧D差保留；全双侧体源/∞待。
