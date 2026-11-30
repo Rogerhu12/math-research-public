@@ -1,4 +1,4 @@
-name: Held10 C2 Fourier-quintic regular disk sharing the actual M3 prefix two-jet
+name: Held10 fixed-width C2 threefold disk sharing the physical prefix rim
 on:
   workflow_dispatch:
   push:
@@ -64,7 +64,7 @@ jobs:
               fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
               console.log(id,run,sha);
             }
-      - name: Build actual C2 disks and audit the relative metric over complete radial cells and angle circles
+      - name: Build fixed-width C2 disks and audit the relative metric over complete radial cells and angle circles
         run: |
           for stride in 4 2 1
           do

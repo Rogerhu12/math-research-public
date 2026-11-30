@@ -96,6 +96,7 @@ def main(a):
     R=np.array(seam['rotation']);shift=np.array(seam['translation'])
     with np.load(sf) as z:
         target=[z['prefix_'+k].copy() for k in ('X','Xr','Xrr')]
+        caprim=[z['disk_'+k].copy() for k in ('X','Xr','Xrr')]
         checks=[z['prefix_'+k].copy() for k in ('Xt','Xrt','Xtt')]
     r=r[::a.stride];X=X[::a.stride];h=r[1]-r[0];n=len(r)
     if r[-1]!=.3 or len(theta)!=768 or len(r)<100:raise ValueError('Incomplete physical polar disk')
@@ -114,10 +115,24 @@ def main(a):
     # Impose the three actual radial boundary functions. The original cut chart is
     # identity through order two. Their trigonometric degrees are at most 3*24+1.
     # Tangential and mixed jets therefore follow by angular differentiation.
-    old=[x[-1].copy() for x in (pos,d1,d2)]
-    for q,v in zip((pos,d1,d2),target):
-        q[-1]=series(v)
-        q[-1,74:]=0
+    radial=(pos,d1,d2)
+    old=[series(v) for v in caprim]
+    trace=[series(v) for v in target]
+    for q,b,t in zip(radial,old,trace):
+        # The directly exported disk endpoint jets replace one-sided finite differences.
+        q[-1]=b
+        t[74:]=0
+    L=.3/16
+    gaps=[(t-b)*L**j for j,(t,b) in enumerate(zip(trace,old))]
+    polys=([0,0,0,10,-15,6],[0,0,0,-4,7,-3],[0,0,0,.5,-1,.5])
+    first=n-1-(n-1)//16
+    if (n-1)%16:raise ValueError('The fixed radial blend must start at a shared knot')
+    u=np.arange(n-first)/((n-1)//16)
+    for order,q in enumerate(radial):
+        for poly,gap in zip(polys,gaps):
+            weights=np.polynomial.polynomial.polyval(u,np.polynomial.polynomial.polyder(poly,order))/L**order
+            q[first:]+=weights[:,None,None]*gap[None,:,:]
+        q[-1]=trace[order]
     for q in (pos,d1,d2):
         q[:,0,:]=q[:,0,:].real
     rim_check=[np.max(np.linalg.norm(values(q[-1],len(theta),order)-t,axis=1))
@@ -127,7 +142,7 @@ def main(a):
     np.savez_compressed(field,r=r,position=pos,first=d1,second=d2)
     rec=dict(source_cap=dn.hashfile(f),source_seam=dn.hashfile(sf),field_sha256=dn.hashfile(field),
         stride=a.stride,angular_degree=160,radial_degree=5,radial_nodes=n,G=seam['G'],delta=seam['delta'],
-        radius=.3,center_second=poleSecond,absolute_rim_tangential_roundoff=[float(x) for x in rim_check],
+        radius=.3,fixed_collar_width=L,center_second=poleSecond,absolute_rim_tangential_roundoff=[float(x) for x in rim_check],
         endpoint_changes=[float(np.max(np.linalg.norm(values(q[-1]-o,768),axis=1))) for q,o in zip((pos,d1,d2),old)],
         metric=result,exact_rim_rule='Use the common original prefix degree-73 X,Xr,Xrr at R; full rim two-jet follows by differentiation.',
         finite=True,complete_closed_surface=False)
