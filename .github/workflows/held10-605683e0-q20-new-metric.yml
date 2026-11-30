@@ -1,4 +1,4 @@
-name: Held10 actual original physical microtail roots and continuous W020 cap metric
+name: Held10 full outer Dirichlet Jacobian on the frozen threefold annulus
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-r3e6-native-leading
+  group: held10-605683e0-q20-threefold-annular-tangent
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 0e07b726e5b7781ccea3a32d4e21f8a9c280503e
+  RULES_READ: 76c08305def7ec9623afd38a231f54b138cea21f
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -43,50 +43,30 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15370360401'
-          run-id: 46401039531
+          artifact-ids: '15375295329'
+          run-id: 46410833304
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/original
+          path: ${{ runner.temp }}/disk
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15378311454,15377807368'
+          artifact-ids: '15378311454,15377807368,15378312591'
           run-id: 46417969421
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/fixed
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15375338469'
-          run-id: 46414295009
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/w020
-      - name: Verify the true nonlinear bounded-root trajectories at the limiting physical stages
+          path: ${{ runner.temp }}/paid
+      - name: Read the complete native Newton step and differentiate the accepted annulus at every node
         run: |
           python - <<'PY'
-          import os,json,subprocess,numpy as np
+          import os,sys,json,gzip,hashlib,subprocess
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);out=t/'new-physical';out.mkdir()
-          dg=json.loads(next((t/'fixed').rglob('microtail-linear-design.json')).read_text())
-          p,=(t/'fixed').rglob('annulus-2.npz');gg,=(t/'original').rglob('linear-graph.json');cfg=gg.parent/'config.json'
-          op=json.loads(cfg.read_text());assert op['steps']==16 and op['quadrature']==512
-          with np.load(p) as data:H=data['inner_H'].tolist()
-          f=out/'input.json';f.write_text(json.dumps(dict(h=dg['h'],gamma=dg['vertical_over_h_squared'],H=H,probeStages=[907,923,924,925,927,928,929,943]),allow_nan=False))
-          cmd=['node','--max-old-space-size=2500',d/'threefold_micro_material.mjs',t/'new-tail-native/bundle/topics/visible-flexible-closed-surface',cfg,gg,f]
-          rep=subprocess.run(cmd,input='{"stop":true}\n',text=True,check=True,capture_output=True)
-          raw=json.loads(rep.stdout);nodes=raw.pop('nodes');assert len(nodes)==1153 and len(raw['probes'])==8
-          np.savez_compressed(out/'all-native-linear-states.npz',t=[q['t'] for q in nodes],r=[q['r'] for q in nodes],w=[q['w'] for q in nodes],U=[q['U'] for q in nodes],P=[q['P'] for q in nodes])
-          (out/'leading.json').write_text(json.dumps(raw,indent=2));print(json.dumps({k:v for k,v in raw.items() if k!='far'}))
-          PY
-      - name: Certify the complete new W020 independent disk against its physical metric
-        run: |
-          python - <<'PY'
-          import os,sys,subprocess
-          from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);f,=(t/'w020').rglob('field-32.npz')
-          subprocess.run([sys.executable,d/'regular_cap_certify.py','--field',f,'--out',t/'new-physical/w020-continuous.json','--config',d/'regular_cap_w020.json','--expected-field-sha','778d227f66d2a44ce84ee15ef2abf79d6975f6dac0a0e82be7858d71b53297dd'],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);p=t/'paid'
+          f,=p.rglob('packet.json.gz');cp=json.loads(gzip.decompress(f.read_bytes()))
+          assert len(cp['checkpoint']['states'])==1153 and all(len(r)==48 for r in cp['checkpoint']['states'])
+          print(json.dumps(dict(actual_native_row=cp['row'],complete_state_sha256=hashlib.sha256(f.read_bytes()).hexdigest())),flush=True)
+          subprocess.run([sys.executable,d/'threefold_annulus_dn.py','--design',p,'--annulus',p,'--disk',t/'disk','--out',t/'annular-dn'],check=True)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-new-microtail-root-diagnostics-and-W020-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/new-physical
+          name: held10-complete-threefold-outer-annular-tangent-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/annular-dn
           retention-days: 7
