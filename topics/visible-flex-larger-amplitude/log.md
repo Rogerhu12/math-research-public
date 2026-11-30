@@ -563,3 +563,9 @@ R1165同初g的较短位移钟d=.50仍有整像held≥2而保全reach/Grip/含�
 只改变11/13三份已结束Git管理记录的透明表表示：384原pack记录/355cover、三次31索引与110已清备份手续全部原字段/精确词法保留，原两个命令exit0及OID整体SHA原字不动。旧before虽99434B仍完整小文本，所有整份实际逆字节Git/SHA已核；不读取任何pack正文/数学数组或修改对象。298真实恢复/父/已登记来源无消费，历史不同格式原固定身份继续保。含reader净省88042B；同条只登记两实际科学活进程及已返有限数值。
 
 本条公共Actions真实CLI pull于2026-11-30T12:40:56.834672+00:00至f1f67827ec1696bc0c1b53513e563f3a0f00ae7d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 six-ended-publication-identity-inventories — Astra-larger-e4e2a2bf-20261126
+
+6份11/12完成出版清单在初次公开导入8ef38046e8b04adc6da1093c0730e1fc8747c2c9存在，其全1203行已与现行逐条核同。新表示只引用固定topic tree6cb3c8e7f7193ce0ca249dc34272c4fc91f56d0e的路径名；原每行旧尺寸（包括异于该tree者）与全部SHA256/顺序/正文完整留存，reader只ls-tree路径/OID、不取listed文件。所有科学结论、真正参数/源/父和pending原状态均原位，完整原当前小note逆字节双hash成立，含reader净省117421B。
+
+本条公共Actions真实CLI pull于2026-11-30T12:41:02.501727+00:00至aa0a597a77f3e30aae977060d65bb91646e24e82后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
