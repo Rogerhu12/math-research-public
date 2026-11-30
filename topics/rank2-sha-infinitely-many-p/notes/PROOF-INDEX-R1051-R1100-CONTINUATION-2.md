@@ -602,3 +602,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：真实超奇异signed BF的原低阶消失**：CM−7四次属在第二域k−14的实际表示/相反refinement保留；两bounded全ray系统的真实Col恒等、norm-one切片Rubin有理下降及完整局部norm/control付水平整除，PR有限cyclo证非零minor后去混极。真实conjugate-row链映射令usual全Selmer第一anti Bockstein零，源落(X,t²)^(s−1)。坏通常Sha迫s≥4，原BF反圆分0..5系数均零；独立非零仍缺。 [完整证明](../results/R1081-cm7-supersingular-actual-signed-bf-order.md)。
+
+
+**R1081：固定E137的原BDP平方根阶数及前三矩**：真实CW signed Heegner KS用CM normalizer/中央−I核Howard假设；Euler-system反向包含配CW6.8和CHKL1.5(ii)得ord B≥max(s+,s−)−1，不使用平方自由主猜想等号或负twist秩。坏通常Sha迫原0..2阶系数零，实际CH测度为完整单Pic、全tame的x⁻¹权三矩。无穷非零仍缺。 [完整证明](../results/R1081-cm137-original-bdp-three-coefficients.md)。

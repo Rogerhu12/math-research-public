@@ -209,3 +209,6 @@
 
 - 2026-11-30 05:11:53 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表真实signed BF低阶源。根逐项读BL2.14/11/3.15、PR8.4及Rubin AWS II3.4、VII1.2/1.6/1.7/1.9、3.4/3.6、2.7/7，修正定理标签并核真实aτ、固定F先M后F、N_n系数单射、finite-colength局部控制、norm-one切片、vertical minor和混极、物理conjugate-row Bockstein。旧错引用草稿未发表；未把固定reader当BF非零。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开456d8bd128eb8c3bc9c4d6feeee22f5a76e14477、私库358f90eb66c940f7750db73d04f8245349124535，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:11:52 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:18:42 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表E137原BDP前三矩。根读CW6.2/6.8及6.12–15/A.4–A.5、Howard H0–5/1.6.1、CHKL1.5(ii)及CH3.7/3.8，核反向ideal包含、CM residual/central−I替代GL₂满像、signed propagation、通常全Selmer双符号及原x⁻¹/tame标记。删去不需要的E959数值断言；未证原前三矩无穷非零。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开7d8bb19dbf20698167b0a127fbf9a309040ab497、私库87e8ddbcbbcf4428b7f03a08eb3f6f26c3775abb，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:18:41 UTC；执行端均不可用，未执行成功。

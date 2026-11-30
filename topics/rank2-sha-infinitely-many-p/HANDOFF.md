@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核新规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异，读点记H。根8只在执行端真故障时许可API小文本备份，API不计pull。根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户。根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前H逐字归档](HANDOFF-before-actual-signed-bf-order-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记结论。
+[此前H逐字归档](HANDOFF-before-cm137-original-bdp-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记结论。
 
 最新成功实际pull --rebase：
 - 公开2026-11-30 00:10:03 UTC，main bd3e71950e37601726c599fcda9333932ae2d28e。
@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 456d8bd128eb8c3bc9c4d6feeee22f5a76e14477；私库 358f90eb66c940f7750db73d04f8245349124535；2026-11-30 05:11:53 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 7d8bb19dbf20698167b0a127fbf9a309040ab497；私库 87e8ddbcbbcf4428b7f03a08eb3f6f26c3775abb；2026-11-30 05:18:42 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 05:11:52 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 05:18:41 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -39,8 +39,7 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 
 
 ### R1081新增：CM−7四次属支
-[真四次属与固定点](results/R1081-cm7-quartic-genus-deformation-fixed-point-reader.md)：E=A10=78400v1、B=A5=1225b1；全16平移A²=16(1−tT+)(1−tT−)，两2核norm给128fV(O)。χ模16、χ²=χ8N，g真D8、p惰K−7和Q√2而分裂K′−14；DLR两±支reader=±½log局部norm。R=F(λZ)/F(barλZ)的(16,8)/(8,16)除子不交，一固定nP给非根单位r∈K′且所有大候选p读数非零，固定二阶cFκ/2亦非零。全局principal idele给2logr=−Σl∤p vl(r)ℓac(Frl)，有限支撑不可删；仍缺原BF/通常Selmer比较。算术正核真正两signed有界源的反圆分低阶消失。
-
+[四次属/固定点](results/R1081-cm7-quartic-genus-deformation-fixed-point-reader.md)：E=A10、B=A5rank0；全16译两2核norm给128fV(O)，真D8/第二域−14。DLR reader=±½log局部norm；固定nP给非根单位r、所有大候选p reader非零，固定二阶germ亦非零。principal idele的有限支撑返回不能删；此reader仍未识别为原BF低阶系数。
 
 ### R1082新增：研究p²本身的单位starter
 [真p²单位面](results/R1082-classical-study-prime-squared-unit-starter.md)：同固定K−7，p为E389超奇异，conductor p²全p(p−χ)树、每中点唯一反边给N_C P_np²=−(p−χ)P_n，包含全部驯H；不把p在旧tester环层的Artin当平凡。starter=p处测试strict0，wild R₂局部仍零复形，原bad迫完整P∈X²kerN。当地Cp全分歧break1，SS高度2log在e=p合法；[深四与split两矩](results/R1082-classical-wild-depth-four-split-two-moments.md)：A=kerTr(mL)自由O_F[ζp]一维，A⊂m²、XA=A∩m³、X²A=A∩m⁴。split p的完整p−1 ST轨用B=G0+p⁻¹G2(x^{p²}−1)真整depletion及零质量测度；原bad等价当地两整除p²|D^{p−2}g0、p³|(D^{2p−3}−2D^{p−2})g0。无限失败仍缺，φ′单位不能替两矩。[惰p两系数](results/R1082-classical-inert-quasi-canonical-two-coefficients.md)：Gross真level2全p(p+1)轨，endpoint389旗不丢，真tame线性u、z=t^{p+1}为Cp uniformizer；全logP modm⁴=g_p z+g_{2p+1}z²/2+g_{3p+2}z³/3，高分母尾已估。首格由N=0自动消，后二系数modp同时零恰当地X²；∞非零仍缺。
@@ -56,3 +55,7 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 
 ### R1081新增：真实signed BF低阶
 [原BF源/混极去除](results/R1081-cm7-supersingular-actual-signed-bf-order.md)：E=A10,k−14，χ′两p位±1、同f根对应物理相反根。BL两真bounded系统全n满足自Col零/交叉反号；两常数row保真。CM norm-one w切片的τ_w满足Rubin有理Hyp，aτ允许依w；res系数N_n单射与有限colength控制付局部cut下降，NF依F但先M后F。PR有限cyclo L≠0付W=0非零minor，水平整除+Weierstrass/normality去混极。真实conjugate-row比较使β_ac=0在全usual S（含Sha）；z在(X,t²)^(s−1)。bad给s≥4⇒原BF0..5全零。尚缺独立低阶非零；固定点reader不能直接代原源。
+
+
+### R1081新增：E137原BDP阶
+[原前三矩](results/R1081-cm137-original-bdp-three-coefficients.md)：p惰i分−7，CW全signed Heegner KS、Howard H0–5由CM normalizer及中央(−I,1)验证，非squarefree level不偷用GL₂满像。CW6.8及6.12–15反向包含给char X_rel,str ⊃(B²)；CHKL1.5(ii)原usual紧Sel ranks给ord B≥max(s+,s−)−1。bad⇒s+≥4⇒原BDP0,1,2全零。CH真单Pic测度含全tame、x⁻¹及κ=1/√−7框；∞非零仍缺。无需负twist有限或主猜想等号。
