@@ -30,3 +30,6 @@
 
 - [R938 actual constant-amplitude complete-orbit return](notes/2026-11-30-r938-first-measured-constant-amplitude-orbit-on-both-real-shell-meshes.md): run 46352953237 supplies two complete PL scans; the independent measured ratio lower bound is 876434/3631629, while the one-direction upper bound does not exclude the .3 threshold.
 - [Scope of the conditional diameter bound](notes/2026-11-30-r938-constant-amplitude-diameter-bound-and-its-premise.md): unchanged length/rim estimates also apply to equal endpoint amplitudes, but require the stated continuum metric premise. The original executed proof hash is retained; the clarification is separate.
+
+- [R938 co-moving two-bridge derivatives and the actual constant-amplitude continuation](notes/2026-11-30-r938-co-moving-angular-shape-derivatives-on-the-two-registered-buffers.md): two 45-column batches use the actual positive angular clock and its material-area weight; measured whole-orbit witnesses and diameter endpoints come from artifact 15346683223, with complete re-evaluation after a genuine spatial trial.
+- [Completed old R938 sixty-direction return](notes/2026-11-30-r938-completed-sixty-direction-continuation-on-the-old-material.md): 5,964 new units, the 486-coordinate finite return, and no accepted whole shell. The original exact target has already been excluded and is not relaunched.

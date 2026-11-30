@@ -1,0 +1,26 @@
+{
+  "schema": "R938-actual-positive-orbit-and-two-buffered-Cartesian-raw-angle-Jacobian",
+  "fixed_material": "R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1",
+  "physical_input": "R938-R921-periodic-Cartesian-ring-on-both-buffered-radii-v1",
+  "coupled_steps": 5,
+  "objective": "both signed material Gram and measured whole-orbit ratio on two actual meshes; same constant positive amplitude at every genuine time",
+  "second_shoulder": "raw chart restricted to unit-weight normalized core; full registered shell uses both transitions and both enclosed rims",
+  "scope": "after the local trial, compare both original material grids and both physical models on both complete shell meshes before any whole acceptance",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_constant_amplitude_ninety_columns_and_true_orbit_trials.py",
+  "workflow": ".github/workflows/visible-r938-positive-constant-orbit-and-90-buffered-Cartesian-columns-20261130.yml",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/notes/2026-11-30-r938-co-moving-angular-shape-derivatives-on-the-two-registered-buffers.md": "1d1e79075dbfafd178e0ddec2a44e374d1208ea0ab18ce324059af92ad963fb9",
+    "topics/visible-flex-new-mechanism/scripts/r938_vectorized_registered_angular_core_gram_variations.py": "5c93c79771c4dc04599a2a78096a75e459dd2df2409c11fc8de4880e27a0da19",
+    "topics/visible-flex-new-mechanism/scripts/r938_constant_positive_phase_witness_rows_and_complete_retests.py": "f9671cfed91f22260b0facec61dab1d8a8fc68adb0197179d5c4fdc753d82106",
+    "topics/visible-flex-new-mechanism/scripts/r938_constant_amplitude_ninety_columns_and_true_orbit_trials.py": "43d6f92a6fdf7494cafe7c553ea62fe8b6dffed779b2a29a078fd2ace3fdfd22",
+    ".github/workflows/visible-r938-positive-constant-orbit-and-90-buffered-Cartesian-columns-20261130.yml": "90f7fd9b8ee159cefc0fcfc080531c26189bf5b6607d5bc0609f3ed579ca2b4d"
+  },
+  "constant_gamma": 0.08,
+  "insertion": 1,
+  "first_orbit_run": 46352953237,
+  "first_orbit_artifact": {
+    "id": 15346683223,
+    "bytes": 569590,
+    "sha256": "795c5021760659df951d400b9a45c816979e8a70aca2ed88ca1ad65ca447a418"
+  }
+}
