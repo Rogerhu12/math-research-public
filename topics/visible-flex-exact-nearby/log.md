@@ -131,3 +131,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:25:46 UTC — R219 genuine terminal-body target
 
 根审完三件全文；R216真末端flux保符号，三nested optical cutoffs的lower norms全在其实际支撑有效，真实radial H2.5 trace含R，完整高尾与同H约束24低模ellipsoid dual已逐式核查；24个LOWCAP整型ceil由R214原输出独立精确验证。34个新区间以前未测。源码新增所有消费证明及前合同的每1790秒pull/diff guard，数学量及测量不变；源SHA25602d4b8ebefefbf2589516f28b7bbdbae826c385e855893a3248cf3da7d8eb9e0。仅源/合同，不写native结果。两规则核于d997eef4408fe4676dc82b6b57793f1a88dfb5fc，无变。
+
+### 2026-11-30 10:30:24 UTC — R225 common-parameter first positive cell
+
+根审完三件全文并与原Angular.coeffs/apply、poly/root_shift、modal_costs逐式核对：z的共同root-chord差2Z²/h界、同δ二次operator完整drift/locals/ordered primitive/mean/speed、先signed角点再norm、原root代数cube与真P*两接口全保。只消费原385060616B mixed与115987107B root科学日志，不重RK；其余bridge/bulk仍各按原费用。新结论编号R225留实收，root/topic核于1baa25239b2d6206307f9b696a33ec66b546b398无变。
