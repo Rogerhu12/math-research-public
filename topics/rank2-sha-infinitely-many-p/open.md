@@ -404,3 +404,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：固定K−7的研究超奇异p自身给原经典单位starter**：conductor-p²的全部p(p−χK(p))物理路径逐反边计算，N_C P_np²=−(p−χK(p))P_n为真正单位面，p分裂/惰皆成立。starter在p的全局贡献由实际strict测试杀，wild R₂局部零复形允许原二阶证明；原坏通常全Sha因此迫完整tame-trace点P∈X²kerN。当地break1与高度2log给必要深度；尚未证明该原条件失败。 [完整证明](results/R1082-classical-study-prime-squared-unit-starter.md)。
+
+
+**R1082：研究p²点的精确局部深四及分裂CM两矩**：break1的迹零格A满足XA=A∩m³、X²A=A∩m⁴，高度2log在e=p为过滤同构。原全p−1 ST迹以真Frobenius整修正B和零质量单位支测度展开，X²当地条件精确为p²|D^{p−2}g0及p³|(D^{2p−3}−2D^{p−2})g0；保全所有tame点和非线性修正。原无穷p非零仍未证明。 [完整证明](results/R1082-classical-wild-depth-four-split-two-moments.md)。
