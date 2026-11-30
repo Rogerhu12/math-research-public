@@ -36,16 +36,22 @@ def one(phys,sgn,th,point,extra,other,reference=None):
     return [min(float(np.min(t)) for t in gates),float(np.min(support.l)),float(np.max(offs.h)),float(np.max(S.norm2(X).h)),float(np.min(dist.l)),float(np.max(spec.h)),float(np.min(rr.l)),float(np.min(X[0].l))]
 def main():
     p=argparse.ArgumentParser();p.add_argument('field',type=Path);p.add_argument('--rad',type=int,default=2048);p.add_argument('--ang',type=int,default=256)
-    p.add_argument('--arc',type=int,default=65536);p.add_argument('--batch',type=int,default=12);p.add_argument('--chart',choices=['upper-outer','lower-outer','upper-flat','lower-flat','all'],default='all')
+    p.add_argument('--arc',type=int,default=65536);p.add_argument('--batch',type=int,default=12);p.add_argument('--equator-sector',type=int,choices=range(6),default=0);p.add_argument('--chart',choices=['upper-outer','lower-outer','upper-flat','lower-flat','all'],default='all')
     p.add_argument('--shard',type=int,nargs=2);p.add_argument('--receipt',type=Path);p.add_argument('--reference',type=Path);p.add_argument('--continue-from',type=Path);a=p.parse_args()
     root=S.F.Bound();co=T.Coeff(a.field,a.arc)
     ref=None
     if a.reference:
         Ref.parity(a.reference);ref=T.Coeff(a.reference,a.arc)
     base=rat(S.R+S.a)+box(S.F.lo,S.F.hi);_,av=root.enclose(Q(1),Q(1));lw=3*rat(S.eps*S.c*S.p*S.fz)*box(*av)
-    waist=base+lw;th0=co.cell(I(.5))[0]
-    modes=np.r_[1.,np.ones(len(co.ks)),np.zeros(len(co.ks))]
-    point=[sum(th0[i,j]*I(modes[i]) for i in range(len(modes))) for j in range(3)];point[0]+=waist
+    th0=co.cell(I(.5))[0];half=rat(Q(1,2));st=I(3).sqrt()/2
+    cos=[I(1),half,-half,I(-1),-half,half];sin=[I(0),st,st,I(0),-st,-st]
+    angle=a.equator_sector;ca,sa=cos[angle],sin[angle];waist=base+(-1)**angle*lw
+    modes=[I(1)]+[cos[(int(k)*angle)%6] for k in co.ks]+[sin[(int(k)*angle)%6] for k in co.ks]
+    point=[sum(th0[i,j]*mode for i,mode in enumerate(modes)) for j in range(3)]
+    point[0]+=waist*ca;point[1]+=waist*sa
+    # The unchanged inner sheet and marked collars have horizontal radius at most 1.02.
+    static_gap=(S.norm2(point[:2]).sqrt()-rat(Q(51,50))).l
+    if static_gap<=.18500000001:raise ArithmeticError('witness might approach a static patch')
     # At the bare equator and u=0, the angular generalized Rayleigh quotient is negative with this absolute size.
     B=rat(S.c*S.p*S.fz)*box(*av);u2=64*rat(S.eps).square()*B.square()/2
     seed_lower=float((u2/(base.square()+u2)).l)
@@ -54,7 +60,7 @@ def main():
     prior=None;paid=stats[:];records=[];prior_upper=None;old_keys=None;new_count=0
     if a.continue_from:
         prior=json.loads(a.continue_from.read_text())
-        if not prior['complete_domain'] or a.shard or a.chart!='all' or a.rad!=2*prior['rad'] or a.ang<prior['ang'] or prior['coefficient']!=co.sha or prior['reference']!=(ref.sha if ref else None) or prior['input_archive']!=hashlib.sha256(a.field.read_bytes()).hexdigest():raise ValueError('different field, target, or incomplete physical cover')
+        if not prior['complete_domain'] or a.shard or a.chart!='all' or a.rad!=2*prior['rad'] or a.ang<prior['ang'] or prior.get('equator_sector',0)!=a.equator_sector or prior['coefficient']!=co.sha or prior['reference']!=(ref.sha if ref else None) or prior['input_archive']!=hashlib.sha256(a.field.read_bytes()).hexdigest():raise ValueError('different field, target, or incomplete physical cover')
         old_keys={}
         for ch,hal,l,h in prior['unresolved_exact']:
             old_keys.setdefault((ch,hal),[]).append((Q(l),Q(h)))
@@ -100,7 +106,7 @@ def main():
         if new_count!=old_count:raise ArithmeticError(('missing true radial lines',new_count,old_count))
         for j in range(8):stats[j]=(min if j in (0,1,4,6,7) else max)(stats[j],prior['paid_stats'][j])
         stats[5]=min(stats[5],prior_upper)
-    out=dict(reference=ref.sha if ref else None,paid_stats=paid,unresolved_exact=records,input_archive=hashlib.sha256(a.field.read_bytes()).hexdigest(),coefficient=co.sha,spans=co.n,angular_modes=list(map(int,co.ks)),
+    out=dict(equator_sector=a.equator_sector,static_gap=float(static_gap),reference=ref.sha if ref else None,paid_stats=paid,unresolved_exact=records,input_archive=hashlib.sha256(a.field.read_bytes()).hexdigest(),coefficient=co.sha,spans=co.n,angular_modes=list(map(int,co.ks)),
              root=root.diagnostic,arclength=[float(co.arc.L.l),float(co.arc.L.h)],rad=a.rad,ang=a.ang,arc=a.arc,chart=a.chart,shard=a.shard,physical_cells=total,
              bounds=stats,unresolved_batches=len(bad),first_unresolved=bad[:9],complete_domain=covered,
              original_W0_lower=(None if ref else seed_lower),strict_whole_decrease=covered and not ref and stats[5]<seed_lower,whole_new_geometry=covered and not bad)
