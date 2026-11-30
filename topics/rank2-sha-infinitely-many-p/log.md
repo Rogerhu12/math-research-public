@@ -75,3 +75,5 @@
 - 2026-11-30 00:33:52 UTC｜Astra-rank2-Sha-0b097461-20261127：R1083：原固定disc−16 CM值非零已证明；Chen精确临界多项式排整个原389标记纤维，zB=iπrB且rB∈Q×，清除原比较的固定前提。run46328398479/job141552352658于00:22:18未给严格正Arb下界，未作证据、不重跑。原Heegner首导本原未证明。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开f22a1bbd090b615ba61b391012196c249b9b1524、私库d0c49f095fe0bd73ef546986f4893790db339df9，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 
 - 2026-11-30 00:34:59 UTC｜修复固定CM非零证明中的TeX定界符；数学内容和Chen精确来源未变。两实际pull命令仍报执行端不可用，API读公开792d0c961a82d4e1de00eeed5d31900556a64e1a、私库d4321546b597d492b9c38ffb82a9c5375520d43e；四README未变、QUEUE正确，API不计pull。
+
+- 2026-11-30 00:36:55 UTC｜固定CM证明改用字面Markdown公式，7组显示定界符已核；内容不变。实际两pull仍报执行端不可用；API读点公开b531aeb54be9b02aefdc71fdb6cd7d47017e164c、私库f765d4c5fa8b8d40462975b66ac4873e21684f3f，四README未变、QUEUE正确，API不计pull。
