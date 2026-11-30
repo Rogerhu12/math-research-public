@@ -18,7 +18,10 @@ def main():
     state,=a.disk.rglob("state.npz");report=json.loads(next(a.annulus.rglob("annulus-return.json")).read_text())
     afile,=a.annulus.rglob("annulus-2.npz");last=report["stages"][-1]
     assert last["accepted"] and digest(afile)==last["field_sha256"] and digest(dfile)==report["connector_sha256"]
+    d["_connector_sha256"]=digest(dfile)
     assert digest(state)==report["actual_regular_seed_sha256"]==d["actual_regular_field"]
+    if a.packet is not None and report.get("native_packet_sha256")!=digest(a.packet):
+        raise ValueError("Annular Jacobian requires its identical native tangent packet")
     if ("true tangent" in report["inner_model"])!=(a.packet is not None):
         raise ValueError("Need the same inner operator as the accepted annular field")
     with np.load(afile) as f:

@@ -13,6 +13,7 @@ HERE=Path(__file__).resolve().parent
 SCRIPTS=HERE.parents[1]
 sys.path.insert(0,str(HERE.parent/"g_branch"))
 import reach10_m3_native_dn as original
+from threefold_micro_binding import read_physical_packet
 
 CONFIG="fcee905733016eff919ff6ca42bd3b345aefb2fd547435332ee8ef5b679ddd51"
 PORT="4066bda18fd7e33a996cc7d722f75279ec272f208d45e3b8a03a7310a7ddb0b7"
@@ -22,6 +23,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("original","design","work"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--annulus",type=Path)
+    p.add_argument("--warm",type=Path,help="Accepted identical-metric full native response packet")
     a=p.parse_args();work=a.work.resolve();events=work/"events";events.mkdir()
     graph=original.unique(a.original,"linear-graph.json");port=graph.parent/"solver-port.json";cfgfile=graph.parent/"config.json"
     if tuple(map(original.hashfile,(graph,port,cfgfile)))!=(GRAPH,PORT,CONFIG):raise ValueError("Wrong full M3 physical template")
@@ -38,6 +40,10 @@ def main():
         with original.np.load(annfile) as state:H=state["inner_H"].tolist()
         origin="Accepted original nonlinear outer annulus on this fixed physical metric: "+original.hashfile(annfile)
     assert len(H)==24 and 0<H[0]<1e-13 and all(math.isfinite(x) for x in H)
+    warm_sha=None
+    if a.warm:
+        read_physical_packet(a.warm,d,original.hashfile(designfile))
+        warm_sha=original.hashfile(a.warm)
     original.instrument(chord/"scripts")
     worker=chord/"scripts/950f-tail-stage-port-v3.mjs"
     shutil.copy(HERE/"threefold_micro_scale.mjs",worker.parent)
@@ -46,6 +52,17 @@ def main():
         "const physical=scaledMicroTail(createRecalibrationFactory(cfg).assemble(),cfg.microHorizontal,cfg.microVertical, cfg.microParent);")
     # Report sampled scale covariance only as a check; the exact column identity is in the scaled factory.
     code=original.once(code,"event:'ready',parameters:dn.tail.parameters","event:'ready',linearScaleProbe:physical.linearScaleProbe,parameters:dn.tail.parameters")
+    if a.warm:
+        same_grid="""if(cfg.microWarmCheckpoint){
+ const raw=fs.readFileSync(cfg.microWarmCheckpoint),cp=JSON.parse(zlib.gunzipSync(raw)).response.checkpoint;
+ if(JSON.stringify(cp.parameters)!==JSON.stringify(dn.tail.parameters)||JSON.stringify(cp.rawNode)!==JSON.stringify(dn.tail.rawNode))
+  throw Error('Different native physical geometry, integration grid or Fourier dimension');
+ if(cp.states.length!==1153||!cp.states.every(r=>r.length===2*M&&r.every(Number.isFinite)))throw Error('Missing original stages');
+ last={states:cp.states.map(v=>Float64Array.from(v)),jets:{height:cp.cutHeight}};
+ trace({event:'identical_native_grid_direct_restart',packet:cfg.microWarmDigest,nodes:cp.states.length});
+}
+if(cfg.initialCheckpoint){"""
+        code=original.once(code,"if(cfg.initialCheckpoint){",same_grid)
     worker.write_text("import {scaledMicroTail} from './threefold_micro_scale.mjs';\n"+code)
     ext=SCRIPTS/"resume_n4_tail/native_extended"
     subprocess.run([sys.executable,ext/"prepare_recovered_native.py","--source-topic",chord,"--dest",native,
@@ -54,11 +71,13 @@ def main():
     cfg=original.read(cfgfile)
     cfg.update(microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
                maxIterations=12,solveTolerance=min(cfg.get("solveTolerance",2e-10),1e-9),traceFile=str(work/"worker-trace.jsonl"))
+    if a.warm:
+        cfg.update(microWarmCheckpoint=str(a.warm.resolve()),microWarmDigest=warm_sha)
     config=work/"runtime.json";original.dump(config,cfg);manifest=native/"native-manifest.json";root=native/"repro/source-root"
     source=work/"actual-binding.json"
     original.dump(source,dict(template_config=CONFIG,template_port=PORT,template_graph=GRAPH,covariance="mu'=gamma*h^8*mu",
          source_true_regular_field=d["actual_regular_field"],fixed_connector=original.hashfile(designfile),
-         input_H=H,input_origin=origin,
+         input_H=H,input_origin=origin,direct_same_grid_seed=warm_sha,
          new_micro_radius=physical_cut,new_cut_w=cut_w,h=h,gamma=gamma,complete_annular_join=False))
     env=dict(os.environ,VISIBLE_FLEX_SOURCE_ROOT=str(root),CLOSING_TAIL_CACHE=str(root/"topics/large-amplitude-twist-flex/scripts"),
         VISIBLE_FLEX_NATIVE_MANIFEST=str(manifest),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=original.hashfile(manifest),

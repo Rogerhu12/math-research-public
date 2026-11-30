@@ -9,6 +9,7 @@ import numpy as np
 from scipy.integrate import solve_bvp
 
 from regular_cap_darboux import digest,write
+from threefold_micro_binding import read_physical_packet
 from threefold_regular_cap import ThreefoldGrid,profile,radial,R,W
 from threefold_micro_connector import Connector,bernstein,f as exact_float
 
@@ -23,10 +24,10 @@ class Annulus:
         self.project=self.co*np.r_[1,np.full(M,2)][:,None]/angles
         D=np.array([r["old_stable_D"] for r in design["rows"]])
         self.U0=np.zeros(M);self.P0=np.zeros(M+1);self.J0=np.vstack([np.zeros(M),np.diag(R*D)])
+        self.native=None
         if inner_packet is not None:
-            rec=json.loads(gzip.decompress(inner_packet.read_bytes()));resp=rec["response"]
-            if not resp["converged"] or resp["residual"]>1e-9 or len(resp["heightJetJacobian"])!=1776:
-                raise ValueError("Complete physical microtail acceptance required")
+            rec=read_physical_packet(inner_packet,design,design["_connector_sha256"]);resp=rec["response"]
+            self.native=resp["jets"]
             self.U0=np.asarray(rec["request"]["height"])/(self.ri*self.wi)
             self.P0=np.r_[resp["jets"]["meanSlopeCorrection"],resp["jets"]["slope"]]/self.wi
             J=np.asarray(resp["heightJetJacobian"]).reshape(3*M+2,M)
@@ -100,10 +101,20 @@ class Annulus:
             projected=max(projected,float(abs(Yt[M:]-self.project@rhs.T).max()))
             minS=min(minS,float(S.min()));minD=min(minD,float((1-w*w*(1+p)**2/E-w*w*ut*ut).min()))
         H=self.ri*self.wi*sol.y[:M,0];slope=self.wi*sol.y[M:,0]
-        return dict(full_unprojected_physical_Darboux_sample=physical,normalized_kinematic=kinematic,
+        result=dict(full_unprojected_physical_Darboux_sample=physical,normalized_kinematic=kinematic,
                     normalized_projected_differential=projected,min_angular_denominator=minS,min_D=minD,
                     inner_H=H.tolist(),inner_slope=slope.tolist(),outer_slope=(W*sol.y[M:,-1]).tolist(),
                     bc=float(abs(self.bc(sol.y[:,0],sol.y[:,-1])).max()))
+        if self.native is not None:
+            at=np.array([0.]);yi=sol.y[:,0:1];dP=self.rhs(at,yi)[M:,0];A=self.background(at)[2][0]
+            d2=(self.wi/self.ri)*(dP+A*yi[M:,0])
+            old_slope=np.r_[self.native["meanSlopeCorrection"],self.native["slope"]]
+            old_second=np.r_[self.native["meanSecondCorrection"],self.native["second"]]
+            result["matched_inner"]=dict(height_delta=(H-self.ri*self.wi*self.U0).tolist(),
+                height_U_delta=float(np.max(abs(yi[:M,0]-self.U0))),
+                slope_delta=(slope-old_slope).tolist(),second_delta=(d2-old_second).tolist(),
+                native_request_H=(self.ri*self.wi*self.U0).tolist())
+        return result
 
 class RadialUnits:
     """Invertible nodewise re-scaling r/R; solve the same annulus at every refinement."""
@@ -134,18 +145,31 @@ def main():
     for k in ("design","disk","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--packet",type=Path);p.add_argument("--restart",type=Path);p.add_argument("--radial-normalization",action="store_true");a=p.parse_args()
     designfile,=a.design.rglob("microtail-linear-design.json");state,=a.disk.rglob("state.npz");d=json.loads(designfile.read_text())
+    d["_connector_sha256"]=digest(designfile)
     assert digest(state)==d["actual_regular_field"]=="dda92f5fe2e040a8b315e19b67edb8f1c06408f13eb6e89a1e15c0b2665df22e"
     H=[r["actual_cut_H"] for r in d["rows"]]
     ann=Annulus(d,state,H,a.packet);tip=math.log(R/ann.ri);tpl=tuple(p[1] for p in ann.connector.meridian)
     breakpoints=np.log(np.array(tpl)/ann.ri)
-    t=np.unique(np.r_[0.,np.linspace(0,tip,161),breakpoints,tip]);Y=ann.initialize(t)
     if a.restart:
-        with np.load(a.restart) as prev:t,Y=prev["t"],prev["states"]
-    if a.radial_normalization and a.restart:raise ValueError("Read the radial chart stored with a restart before enabling this mode")
+        earlier=json.loads((a.restart.parent/"annulus-return.json").read_bytes())
+        accepted=earlier["stages"][-1]
+        if not (accepted["accepted"] and accepted["field_sha256"]==digest(a.restart)
+                and earlier["connector_sha256"]==digest(designfile) and earlier["actual_regular_seed_sha256"]==digest(state)):
+            raise ValueError("The restart is not the accepted field on this fixed metric")
+        with np.load(a.restart) as prev:
+            t,Y=prev["t"].copy(),prev["states"].copy()
+            if not (float(prev["r_inner"])==ann.ri and np.array_equal(prev["outer_H"],H)
+                    and Y.shape==(49,len(t)) and np.isfinite(Y).all() and np.all(np.diff(t)>0)
+                    and t[0]==0. and t[-1]==tip):
+                raise ValueError("Invalid physical restart coordinates or outer height")
+    else:
+        t=np.unique(np.r_[0.,np.linspace(0,tip,161),breakpoints,tip]);Y=ann.initialize(t)
     fixed=RadialUnits(ann) if a.radial_normalization else ann
     if a.radial_normalization:Y=Y/fixed.units(t)
     a.out.mkdir(exist_ok=True,parents=True);reports=[]
-    for stage,tol in enumerate([1e-8,1e-10],1):
+    prior=digest(a.restart) if a.restart else None
+    tolerances=[1e-10,5e-11] if a.restart else [1e-8,1e-10]
+    for stage,tol in enumerate(tolerances,1):
         sol=solve_bvp(fixed.rhs,fixed.bc,t,Y,fun_jac=fixed.jac,bc_jac=fixed.bc_jac,tol=tol,bc_tol=1e-12,max_nodes=3200,verbose=1)
         f=a.out/("annulus-"+str(stage)+".npz")
         real=fixed.physical(sol) if a.radial_normalization else sol
@@ -154,7 +178,7 @@ def main():
         row=dict(accepted=bool(sol.success),solver_message=sol.message,requested_tolerance=tol,nodes=len(sol.x),
                  iterations=sol.niter,max_rms=float(sol.rms_residuals.max()),field_sha256=digest(f),audit=audit)
         reports.append(row);write(a.out/"annulus-return.json",dict(connector_sha256=digest(designfile),stages=reports,
-                    actual_regular_seed_sha256=digest(state),inner_model="true tangent at returned microtail" if a.packet else "native zero-state linear D",
+                    actual_regular_seed_sha256=digest(state),restart_sha256=prior,native_packet_sha256=digest(a.packet) if a.packet else None,inner_model="true tangent at returned microtail" if a.packet else "native zero-state linear D",
                     requires_true_DN_at_final_inner_H=True))
         print(json.dumps({k:v for k,v in row.items() if k!="audit"}|dict(physical=audit["full_unprojected_physical_Darboux_sample"],
               S=audit["min_angular_denominator"],D=audit["min_D"],inner_H3=audit["inner_H"][0],outer_slope3=audit["outer_slope"][1],BC=audit["bc"])),flush=True)
