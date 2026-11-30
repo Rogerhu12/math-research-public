@@ -115,3 +115,7 @@
 ## R938：两真硬端之间全第一桥的严格正投影
 
 [完整构造与证明](results/R938-a-uniformly-regular-horizontal-projection-on-the-first-buffered-bridge.md)。保原缓冲g/两真Enneper开领，宽1/8径钟及固定物理角径混合给整桥水平有向面积>.015；未控基场归一最小伸长>1e−4，与高度无关。10径、10角正密度自由量仍有>.015k/maxN的全域面积；任意匹配高度不损秩。给首桥及相邻硬片图嵌入，未授全壳reach/宏观/三Gram，须接实际新实体。
+
+## R937：调和速度的轴对称判据与空间伴随
+
+[完整证明](results/R937-axisymmetric-metrics-in-harmonic-coordinates-and-a-spatial-adjoint.md)。真harmonic measure u及共轭角使h=V⁻¹(du²+(P/2π)²dθ²)，V=|du|²；存在某个轴对称图当且仅当V沿各u圈恒定。固定旧g还需原容量、径速函数和双硬领角差。J=½∫(logV−f(u))²dA含面积变分，一个原K的伴随解给真实空间梯度，补μ=0边响应对共形因子的盲点；R894正质量定量η直接引用。离散V散布不冒连续真η下界。
