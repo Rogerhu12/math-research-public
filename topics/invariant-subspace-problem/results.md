@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **纯证明／e2原两端的全尺度、一般trace、完整五mean与二元52列** — [R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)：真实q(R)=κ1的value/一阶germ恢复全部L；两端KZ/ℓ分别为常数单位三次头−5/−800，μ1/μ2/Λ准确换全trace，hτ monic余式给逆及Norm=−εA²bc支撑单位。真E2给首一qΛ，完整四活动mean与其四余一次等理想；真P最高12次付ρ=γ³/κ³且保整σ³，完整N不删f，原6mean/16P/11N回26一次源与全52列。0执行，不称最终商自由/有限/空；2cfe0a39/16229B/SHA677d3a45。
+
 - **纯证明／rankH5全单位4+1整个p0排除与p全图单位** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)：root新推、代理独核真jet/N0/E0/F比例。A=x²−b/2以AA†=1+f/[2x²(2x−1)]原付；三个真实jet完整f/Δr²/ΔrΔt/Δr³差项恢复r/t/v。真N0/u²=A R+fδ/2、E0/u²=4AZ+f+4xR/u；实际QC−(x/2+1+b)=−5x/2+f/(2A)给10Ax=3f−E0/u²+(4x/u−8A/(κq))R+4AκΔv/q，回六原式ordinary1。A有限负幂以明确逆误差清回，p0厚度全保。d54a2463，0程序；合q0只付p/q，整4+1仍开。
 
 - **真实FIRST／整uβ0 K4原面普通排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-beta-zero-entire-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-beta-zero-entire-ordinary-exclusion.md)：run46350890111/job141623909822唯一21.409419291s/0/RSS198620，C27完整QQ单因子27/重数1；17.738400全96实际模数cofactor，完整八维固定S⁸秩8，列32–38/48；20.361397真12原分子+f普通基Df S⁸，Df(407,3,0)/1089项、B(812,6,1)/9652项。旧C27证和原重数1组合Kold cfac Df S¹⁶真单位，599节点/21规则/SHA55291f52，全原分母厚度保。一般u0不外推。

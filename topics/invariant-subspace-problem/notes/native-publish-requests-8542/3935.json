@@ -1,0 +1,32 @@
+{
+  "number": 3935,
+  "message": "ISP 3935: recover true endpoint scales and general trace with complete five mean and 52 original columns",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-e2-endpoint-full-mean-model-3935-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-e2-endpoint-full-mean-model-3935-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；既闭面保索引。[3935 e2两端完整mean](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)：q(R)=κ1真value/germ恢L，固定三次a换一般trace三坐标，真E2首一Λ²；五mean↔qΛ+四一次，全PN保26源/52列，尚0执行。4+1 p/q已付后一般三参、u0 h0全12FIRST、ξ0缺图双曲线续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；[3935 e2两端真尺度/全trace/五mean](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)两端不同K和ℓ，真三次a、首一Λ²、全26源/52列普通两向模型；位置/trace/同尺度三根及物理开放保，尚未执行或断空。3933 uβ0/3922 uα0闭，h0双参全12新源续；3929 ξ0缺图两曲线保，冻尾保索引。"
+    ]
+  ],
+  "indexEntry": "- **纯证明／e2原两端的全尺度、一般trace、完整五mean与二元52列** — [R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)：真实q(R)=κ1的value/一阶germ恢复全部L；两端KZ/ℓ分别为常数单位三次头−5/−800，μ1/μ2/Λ准确换全trace，hτ monic余式给逆及Norm=−εA²bc支撑单位。真E2给首一qΛ，完整四活动mean与其四余一次等理想；真P最高12次付ρ=γ³/κ³且保整σ³，完整N不删f，原6mean/16P/11N回26一次源与全52列。0执行，不称最终商自由/有限/空；2cfe0a39/16229B/SHA677d3a45。",
+  "logLines": [
+    "3935两端全mean模型2cfe0a39全文已读；root核真q(R) value/germ差式、两端ℓ与KZ多项式除法、一般trace反向/旧Norm付款；另代理独核trace monic段，0数学执行。",
+    "只反原L/κ/rA/支撑差与三次常数头；μ1,μ2,Λ保整个一般trace。真E2给qΛ首一二次，完整mean元素E保dual交叉项，四Hermite系数两向回原五mean及已刊六梯度。",
+    "完整P平移不变，原N(v+a1)=N(v)+(a/2)τ((δ−2φ)v)含全部f项；因此原16/11高系数准确降到13/10，最高P付ρ后保完整σ³，26余一次/52列是实际理想模，所有首一商回qΛ。",
+    "2cfe0a39/16229B/SHA677d3a45，仅显示模型、列未执行；真实标记A²BC、四产品无基点、位置边界/全部开放与同scale保，不对外部R添mean。下一有限位置原证明/真mean约束续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md",
+      "blob": "2cfe0a39aac1a62fca8d3168cfc3d3bf61b4f7c2",
+      "sha256": "677d3a45a454a0895607652f6ba0694eede4491a72460a4fce00870084eda579"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-rank-five-four-plus-one-p-zero-3934-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-e2-endpoint-full-mean-model-3935-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；[3933整个uβ0普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-beta-zero-entire-ordinary-exclusion.md)全C27唯一27次整域，96列/12源+f实际余商全回，原重数1合S¹⁶旧单位；u0上α/β零面已各闭，h0双参源续。3929两零差面已闭、其余缺图两曲线保；e2原两端位置/完整mean续，冻尾保索引。
+1. rankH4余211/1⁴；[3935 e2两端真尺度/全trace/五mean](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)两端不同K和ℓ，真三次a、首一Λ²、全26源/52列普通两向模型；位置/trace/同尺度三根及物理开放保，尚未执行或断空。3933 uβ0/3922 uα0闭，h0双参全12新源续；3929 ξ0缺图两曲线保，冻尾保索引。
 2. rankH5六余分拆保；[3934全单位4+1整p0闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)P0/P1/P2/P3/N0/E0六真源给显示10Ax单位，所有f误差/三角幂差及A条件逆有限清回；合3931整q0后p/q均可用。一般4+1余完整原式及其余五分拆续，未称整层空。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
