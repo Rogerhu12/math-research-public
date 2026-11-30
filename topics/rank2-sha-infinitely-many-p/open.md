@@ -97,3 +97,5 @@ R1082（已证明）：原D137完整genus AJ为tors且在e2形式群，故严格
 R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公寓ring-class迹精确(2−s−s⁻¹)Ξ，二阶−j²Ξ(1)。α=(16+√−33)/(16−√−33)在17估值±2，Kummer总ram与旧S/下一圆分层独立，可令原s primitive；每大study p都有无穷真aux ell使该companion二阶unit。全17 torus壳递推及两侧Hom格仍只是原ΘΞ乘整Laurent多项式，不能删除bare二阶门。 [完整证明](results/R1082-the-original-seventeen-genus-packet-and-its-exact-scope.md)。
 
 原有理Miller值的真实p-Kummer实现：固定study p后，由U在2的±8估值与完整Kummer/Chebotarev选无穷q67mod168、χ137(q)=+、q1modp，使全标有理A_q在q非p次幂，故H¹(Q,μp)非零。ram discriminant随q变化，原h1投影及usual条件仍须另证。 [完整证明](results/R1082-the-original-auxiliary-rational-miller-kummer-class.md)。
+
+全部深度mixed-usual来源的两完整secondary读取：B≥5m+1、只假定xyA全usual，真pn²等ogeny及norm修正把xyA置于已证M_mix格；两个原始有序读取均由一个共同标量决定。额外split辅助ell的全局部H¹确被x杀，但独立实际来源仍须另证。 [完整证明](results/R1084-the-complete-secondary-readers-of-every-deep-usual-mixed-class.md)。

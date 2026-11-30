@@ -233,3 +233,5 @@
 - 2026-11-30 19:37:28 UTC｜Astra-rank2-Sha-0b097461-20261127：已完整证明固定study p的原有理Miller包可在辅助q读出真实非零μp类；保全部32标与正反分支，未将q的非零冒作原h1投影。前9750B HANDOFF逐字归档并保全部旧链。 发表前两库真实pull --rebase成功：公开95d3c0587aa04856316382e87ed49efa456a4928（2026-11-30 19:37:21 UTC）、私库7c9c305af04c23eb6ef09bdc18219432b2d0d3b5（2026-11-30 19:37:28 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 19:38:24 UTC｜推送非快进后立即两库真pull --rebase：公开3827ec19af8704785a4f2a6b7af1b21fb9b69fd3（2026-11-30 19:37:58 UTC）、私库b5593674adf0e2f9be16b3d89671d02cfebb4dfc（2026-11-30 19:38:23 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 19:42:30 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明任意深度mixed-usual实际类的完整两secondary共标量约束，未假设A来自点或coaugmentation模型；同时核对额外split ell全部局部H¹的Frobenius作用。 发表前两库真实pull --rebase成功：公开856271663f2c12e29eec29b3ce30228406e3e691（2026-11-30 19:42:25 UTC）、私库d480de2ab458a77ae99c9ce3e731f81b8ec3b2b3（2026-11-30 19:42:30 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
