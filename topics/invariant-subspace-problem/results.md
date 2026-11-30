@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **整支排空／n=0、κ=0 的两个完整原必要覆盖互素** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-entire-branch-coprime-ordinary-covers.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-entire-branch-coprime-ordinary-covers.md)：74521204/12331B/SHA06bc72b9，纯证0执行。旧必要C41=f2³f35及新已返六域必要g25同原(r,t)，三因子QQ不可约次数2/35/25；互素严格付固定66阶Sylvester矩阵非零det，adj第一列与两份完整ordinary来源合成返1。两次未返资源尾照旧冻结，不将25域gcd冒充ordinary；一般三邻和ISP仍开。
+
 - **准确实测／C65 前六整域与原重数全部完成，末25域尾冻结；纯必要C25** — [2026-11-30-kappa-C65-six-whole-fields-first-timeout-and-necessary-C25-8542.md](notes/2026-11-30-kappa-C65-six-whole-fields-first-timeout-and-necessary-C25-8542.md)：run46328985629/job141554199984，120.091334918秒/−14/RSS260052；447条元数据返出。前6闭积F40及Ucol^13*S^10在60.983178646秒完成；末QQ25仅gcd1(75.570838秒)，未ordinary/模数/厚化/最终返回。完整已成身份纯组合给25次不可约必要覆盖；不是整κ排空，不重跑尾。
 
 - **整面排空／D³4 全常数共轭与平方零厚度完整普通返1** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-D-cube-four-exclusion-and-discriminant-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-D-cube-four-exclusion-and-discriminant-unit.md)：唯一run46328849655/job141553767935，14.445361108999975秒/0/RSS44472；源9ab5e6c9/input9efab279，全8norm/15原式、64+9基、真实分母+DAG完成。实际源次数18/20/18/20/24/48/72/44，第二源gcd1后全8处理；最终字面1，无支持幂。原全图付D³−4及σ/倒数判别式，不宣一般2+2或ISP完成。
