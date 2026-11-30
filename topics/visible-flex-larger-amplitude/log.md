@@ -335,3 +335,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 18份实际已刊退存行政delivery各与自己未动主provenance/return-locator共享逐字相同完整成员，保持原普通应用commit/parent和全部原SHA。恢复器逐字还原每份原delivery并核整SHA；本次未删除任何路径，不改任何科学源、参数、结果、父、未知或唯一字段。19项净省65696B。完整操作来源与逆恢复证据Git936435b691e9740fe9362d4383883d1a764899be（27665B，SHA256 fb566d72b7056ec07f21b5c87b18afaaddc2b09be6ed473ea100f2e640b3c7c6）。
 
 本条公共Actions真实CLI pull于2026-11-30T10:39:14.445850+00:00至d063894075bbbaab90b6fbe4047474cc07cb6318后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run142-original-three-natural-terminals — Astra-larger-e4e2a2bf-20261126
+
+原142三份科学均自然exit0，全部原预算继续完成而未取消。真实18+9+9拟合记录全为同一scan二返/四返ValueError，真实207相与21整mesh属于未优化初场。完整13707B终态保原源、参、argv、全部原输出身份与science退出，不由宿主success或记录数冒科学拟合成功。有限观测仍远高1ppm，修复后继用同一初g和原完整预算。
+
+本条公共Actions真实CLI pull于2026-11-30T10:39:17.457537+00:00至f8e32899069479c3909e7483f4757c162a237b27后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
