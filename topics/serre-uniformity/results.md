@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **全部完幂的尾部短区间与原j高度计数**：[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)ERS固定指数有限性与R1594合并，四EDS全部完幂在依H的有限尾之后有多对数短区间界；先T→∞再M→∞给对所有3ᵏt−1一致的上Banach密度零。原四标记分支的j与|n|单射且h(j)=6ĥ(G)n²+O(1)，故总j计数o(√T)，大指数有多对数界。N_d(H)不声称有效或独立H；稀疏不代有限/排空。
+
 - **原级十六球谐theta与完整Fermat原函数**：[R1599](results/R1599-original-level-sixteen-harmonic-theta-and-full-Fermat-primitive.md)原完整坏p和降为级16权p的真球谐尖形式，所有p倍槽及秩零分解均付；同X(12)全部尖极阶<p锁唯一Fermat有限原函数。全XP含β1的Bézout核把指定χ下原P3双向化为该整条恒等，保实际r全前缀/P2/整除，未把圆点单位代首槽非零。
 
 - **同一带符号分母的二处与分歧CM素数深度**：[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。

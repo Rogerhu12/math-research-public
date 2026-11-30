@@ -4,15 +4,17 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：95cfe69cc932cf79e59a092eeccc929642dd01e1**（2026-11-30 21:17:23 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：0d2f4dde1d131c41e746ba95daad1ebb9b5f7e45**（2026-11-30 21:18:40 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，21:09原生pwd复查仍报无可用环境；本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-level-sixteen-theta-and-full-primitive.md)、[完整open前态](open-archive-2026-11-30-before-level-sixteen-theta-and-full-primitive.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-all-perfect-power-density.md)、[完整open前态](open-archive-2026-11-30-before-all-perfect-power-density.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
-R1594已付四固定列同指标及全部正指标的大素指数短区间计数O((log2H)^(500/167+ε))，对3ᵏt−1一致；固定进程、坏位/残特征与所有量词保原文，稀疏不代有限/排空。
+R1594同指标及全部正指标的大素指数短区间界O((log2H)^(500/167+ε))已付，对3ᵏt−1一致；全部坏位/量词见原文。
+
+[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)ERS固定指数有限性与R1594合并，四EDS全部完幂在依H的有限尾之后有多对数短区间界；先T→∞再M→∞给对所有3ᵏt−1一致的上Banach密度零。原四标记分支的j与|n|单射且h(j)=6ĥ(G)n²+O(1)，故总j计数o(√T)，大指数有多对数界。N_d(H)不声称有效或独立H；稀疏不代有限/排空。
 
 ### O0：四固定原点、全分母与零第二位
 
@@ -40,7 +42,7 @@ R1596原判别式二整阶、全规范左右邻居、V_F=D·P_F与带权对合�
 
 R1589已付原全Euler/Bézout核及真实XP全节点谱逆，唯一缺格与β1保；固定前缀的唯一插值及P2高段全式见原文/前态，χ≠0的失配仍开。
 
-R1587完整十个Euler逆和截尾J/E已付，原第32槽指定残差仍未证非零；全式及所有边界见原文与逐字前态。
+R1587十个Euler逆、真实截尾J/E与第32槽全式保原文/前态，指定残差非零未付。
 
 R1580/83原全部奇好Hecke真线与母下降双向二进式保原文/前态；固定有限例外、全部f₂ₙ/f₄ₙ、原r₀/P2及所有尖仍保，固定非零核不代实际和非零。
 
