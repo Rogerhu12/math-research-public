@@ -460,3 +460,12 @@
 - 根核MJ6的同一第二位、MJ7逆Frob/正ℓ4与Teich等价、Σ=3+πV/X及s/判别式。新增MJ9采用root建议：先保原L位，再由H₆/L的唯一换位让pW→O，原t/首单位同消；2^16/3^9及Norm2/3的当地注入都付。
 - R1434已推82d13e8bec2ffe82b597b86f697b711e8789c069；H及open本轮前态逐字归档，仅压缩已登记细节。a1/τ0、余标量、一般r及O0–O6仍开；全文纸证，继续同位耦合与原周期实输入。
 - 本push规则：2026-11-30 00:21:43 UTC预写读取main f9538ab4f6f11ba6a331ecd1971d1ef5cac9b4c8；本次依次比较30提交/50文件均无本课题及两README变化。11-30 00:02:00 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：实际 Honda 对偶点与有限 Cartier 特征
+
+- root全文独核a51734d9c54c1729688e58aee4602b07369861fb：j_l raw权及每项最低e、restricted收敛、靶varpi^p半径全部log尾、唯一p修正与真实norm相同，均不借analytic log单射。真实R的方程和明确单位差因式锁βΓ常数，而非从special fibre任选lift。
+- 同Weil根的degree<p有限代表逐项核：Gauss和有限二项首j!/权、全部j含p−1、c1^(p−1)/p为Zp单位及其无分歧根；physical必须除同Λ_t并保KS首p项。
+- root亲读R1200 blob5d32ad547c08c908a20533e18194663eb751a73e §1–3，φ=V、dual F与1200.2/.15一致；旧CM节点更正仍保。增加raw满framing可换Weil支的说明，ĉ0/γ1只在选定支读，未当满作用不变常数。
+- lift差−ρ^(p−1)H0明确留在账；仅raw整、weight1、Q-only三条件同时成立时Borel首degree p压常数p varpiβ，未给全部Ω这些假设。R1435已推80f4f0437316752710f7a29ba29cd61a6c60d4f8；H完整前态归档，下一步真实Poincaré/Čech及node/低digits。
+- 本push规则：2026-11-30 00:30:21 UTC预写读取main ca8362044977b55c79de620860402fc1a7b927c0；本次依次比较22提交/62文件均无本课题及两README变化。11-30 00:02:00 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

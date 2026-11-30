@@ -1,5 +1,8 @@
 # 结论索引
 
+- **实际对偶挠点与有界 Cartier 特征的首 p 整代表（已证明；来源札记）**：[原Honda对偶点与有限character札记](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)付整个norm→Honda同构在缩放半径上的Jrad=Id modp²，证明由raw整权及带单位线性项的唯一方程，非analytic log单射。actual R=φP的Γ=Nβ(α)，其收敛挠点log迫βΓ=ĉ0 modp^(p−1)。χ_Q的唯一degree<p整代表由显式Gauss和给，c1/varpi^(p+1)=γ1∈W×，物理导数=(γ1/ĉ0)varpiβ/Λ_t(−εψ)；必须包含KS首p项、真实常数和jets。ordinary φ=V、dual F与R1200相同，但一般Hodge lift仍差−ρ^(p−1)H(0)。仅在原raw整、相同权1且只依Q三个条件下，首p差压为常数·p varpiβ；这些条件未授予全部Ω。继续原刚化Poincaré/Čech off-kernel frame单位及两节点，不能由finite character唯一性删掉。
+
+
 - **共同六同源点的非零混合标量与同原分母的纯标量联锁（已证明）**：[R1435](results/R1435-original-mixed-six-isogeny-units-and-same-prime-coupling.md)给同W=−Q−πR、S=φhatW的真实混合单位f=(V+2X′)/(X′+3)：精确(1−f)^6=16 f³μ²/λ，三移积为−1及−4；二处1−f深2/3、三处f≡2。固定L=S₃×C₂的唯一Std⊗κ反射线给[a]，单根正/负质量排a=0。每个原ℓ|Z在同L位有a[g2]=0、c[λ*]=c[μ*]、3a[g0]−c[λ*]=4[2]。只再升二次H₂H₃/L、同翻r1,r2使pW→O而保该L位，得到全部j的3c_j[U_j]−4c[λ*]=16[2]−9[3]；原局参的值和首单位同时消，Norm保两小域Kummer注入。a≠1给同实际三次式t³−st²+(s−6)t+1（s=3−2πk）的有限对数条件，保逆Frob及ℓ(4)；a=1只迫椭圆二位零。继续用这些同Z/同位的真实耦合，不能从密度、方程数或新单位独立推出排空。
 
 

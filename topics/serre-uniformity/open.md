@@ -133,6 +133,8 @@ R1423给β=0：原full-G小格W[G]Ω泛纤纯V_m，模p JH只W_hi/η；全部Wei
 [物理Hodge–Honda KS联锁](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)：同一特征零GM的Wr=C/r与Honda水平基给Λ²/Λ0²=r0 B′/(B′0 r(B))·Δ_H^-1；r0=1−B(0)³使用实际CM提升，不替剩余s或Teich。GH整体Δ整性及tame次数给Δ=1−u^(p+1)+O(u^(2p+2))，故靶的物理微分必须保1+(p/2)ψ^(p+1)，sourceΔ模p²为1。两端真实J=(r0 B′/(B′0 r(B)))^(1/2)及Λ0相位全部保，常数水平矩阵以u0完整消掉。至此b-map与Hodge单位联为一个实际函数；仍须在固定P整cochain同步输运Igusa/Hodge生成元、原Ω和node，不能直接抬modp特征根或删低digits。
 
 
+[原Honda对偶点与有限character札记](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)付整个norm→Honda同构在缩放半径上的Jrad=Id modp²，证明由raw整权及带单位线性项的唯一方程，非analytic log单射。actual R=φP的Γ=Nβ(α)，其收敛挠点log迫βΓ=ĉ0 modp^(p−1)。χ_Q的唯一degree<p整代表由显式Gauss和给，c1/varpi^(p+1)=γ1∈W×，物理导数=(γ1/ĉ0)varpiβ/Λ_t(−εψ)；必须包含KS首p项、真实常数和jets。ordinary φ=V、dual F与R1200相同，但一般Hodge lift仍差−ρ^(p−1)H(0)。仅在原raw整、相同权1且只依Q三个条件下，首p差压为常数·p varpiβ；这些条件未授予全部Ω。继续原刚化Poincaré/Čech off-kernel frame单位及两节点，不能由finite character唯一性删掉。
+
 ## O5：原固定 Y 的有效断点
 
 R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态](open-archive-2026-11-28-before-exact-Lame-conjugation.md)沿链，不重算。R907原四artifact真404，producer_inputs_pending；不能据摘要重造数组。五目标128→672、E2176九NormΦ/两端格仍需原 producer。未付 real Rcal I_Z³、YP/FM128/634、508主部rank507、P1 c/a、原σ/cY、活跃eη、d/N、nonp/Poincaré/splitting。R870的16ni/1959位d*须合法好约化非零；YL1=0非rank0、UE=dY+2period、End⁰G=F、torus≥g+1、μ3qφ*=0均不删Y。
