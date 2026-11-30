@@ -425,3 +425,9 @@
 - 完整原N在1/q/eA/eB四基的全部10系数与trace来源明列；仅首2块det−1已付，Schur余式及其行列式全保。y图C=E/y²付，ζ可0；μ由LP线性恢复、qy=Tζy²−9C²全两根，Tζ用原qy支付，不先倒最高系数。
 - 真原J0/Pw/Ew/Nw与J0/LP/qy/LN双向普通理想相等，所有定义误差和有限差商保；LN不倒Z1/Z2，两头同零保整个二元纤维。ξ图按实际块交换覆盖y0，12次必要式和二列Fitt只限此零点子系统。
 - 最终blob2f9ea5ce/16022B/SHAfd8e5840；根已读完整普通链及运输，新数学0。所有活动Ci/Hi、11H/16最高/物理支撑仍需同点满足；继续零差面/三邻与unit211余图，不续3897实际超时尾。
+
+2026-11-30 09:46 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 固定原K与真实doubleA value/full first germ及B/C/Z给primitive五次超平面n；单位点R实际投影ell_R(T)=n·coef(a_RT)，m_i=n_(i+1)−rn_i/∞图m_i=n_i。新Θ来自同一原位置，非自由超平面，次数(6,3,3,3,3)仅定义。
+- e1用真V=(U−ρXF)/Y保ρ²0；整u³+π代数、F已付inverse和primitiveψ给Λunit。完整Bψ行列式−Λ³、换基det−m³π/α³，普通α⁶NormF·Θ=−Λ³m⁶π²支付Θ，未先删ρ。
+- e2原P/N组合精确返V−u*F=H2L2，ζ−1使L2(R)unit，真投影=span(F,H2 Sym²)。完整三递推给Θ0；Norm2F·(m0m2−m1²)=−Λ2²付rank恰2，无二次判别式逆，全部重根与nil保。
+- 纯blobed6ce1aa/15491B/SHA69427063；固定K/norm/Theta均未执行展开，根已读完整源，0数学程序。两个余层及Q(E)≠0继续原位置/梯度，不跨层拆分，不复用旧Hcal/K16尾。

@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／unit211真实单位点投影的Hankel接触约束** — [R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md](results/R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md)：从完整confluent五列取n=K⁻¹coef(aA²aBaCaZ)，mi=n(i+1)−rni、Θ=det(m(i+j))，含R∞/二元协变。e1保真实ρ²0，整étale三次给α⁶Norm(F)Θ=−Λ³m⁶π²，故Θunit；e2原P/N给完整H2核递推，Θ0且适配2阶子式unit，重根/cusp/全部nil保。仅精确层约束不宣排空/跨层拆分；ed6ce1/15491B/SHA69427063，0数学执行。
+
 - **纯证明／唯一2+2原零点切向差全局单位与完整PN两图** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-node-tangent-difference-unit-and-two-root-original-PN-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-node-tangent-difference-unit-and-two-root-original-PN-model.md)：不引用3830局部Ui差；原两块四次幂身份与真Ew/J0给固定7次普通链返旧单位(vAvC)^7，故E=Aξ²−By²真unit、仅(ξ,y)=1。明列完整N四基矩阵，真零点四原理想双向为J0/LP/qy/LN；free2保全部根、ζ0及交换ζ′0，两头同零不删。12次必要式和二列Fitting仅述该子系统；纯稿2f9ea5/16022B/SHAfd8e5840，0执行，六源失败尾不续。
 
 - **纯证明／三邻u0完整三原mean与α0头零面整排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-three-original-quadratics-and-head-preserving-linear-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-three-original-quadratics-and-head-preserving-linear-source.md)：真A与1/v/(e+2zn)三测试恢复同b的全部三二次，明列九系数及Nw/ED误差；固定消二次头给ℓb+ℓ0，头零保留。u=α=2n+1=0经真D节点普通返β4/9、z2/27，两mean给676E−(10296b−31764)L=128·31²；故2n+1仅uα0已付。该图完整首一β二次/z一次恢复、同m所有节点保；纯稿6181c9/16635B/SHA632d743e，0执行，不称整u0/α0闭。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-two-pair-zero-node-PN-3901-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-true-projection-Hankel-3902-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；n0/D³4/精确e4闭，六源3899尾冻结、三邻3900保索引。[2+2原零点新PN整两图](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-node-tangent-difference-unit-and-two-root-original-PN-model.md)：固定7次普通链以vAvC旧unit返E=Aξ²−By²单位；只付(ξ,y)=1，3830的U0差不泛用。完整N四基、原J0/Pw/Ew/Nw↔J0/LP/qy/LN，y图ζ可0、ξ图ζ′可0；两根/两头同零与全部nil保，12次必要式/Fitt不代全原图。续两零差面全部活动Ci/Hi、三邻uα0同节点、unit211 e1/e2/Q(E)≠0。
+1. rankH4余211/1⁴；n0/D³4/e4闭，3900三邻uα0、3901零点PN两图及3899六源冻结边界保索引。[unit211真E投影Hankel](results/R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md)：固定n=K⁻¹(aA²aBaCaZ)；e1保U(R)平方零修正，由α6NormF·Θ=−Λ³m6π²付Θunit；e2原P/N给完整H2核三递推Θ0与二阶子式unit，重根不删。续固定K真实位置和梯度、三邻uα0同m节点、2+2两零差活动节点；Q(E)≠0及跨层厚度仍保。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
