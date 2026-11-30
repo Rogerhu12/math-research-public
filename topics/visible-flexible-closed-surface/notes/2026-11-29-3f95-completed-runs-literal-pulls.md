@@ -475,3 +475,5 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 本地非快进后的实际双库pull --rebase：2026-11-30T09:24:09.181136+00:00 public 8fdf66acf964ae75c4a99642f728bcae7a6e5e31、private 3bf437d1b6790bc8d34731d3bbd262aebe7bf125；三README仍原准确blob，根读精确私QUEUE本题仍进行中。重施本地文本后再推，不force。
 
 本地非快进后的实际双库pull --rebase：2026-11-30T09:24:31.508996+00:00 public 23804c68b7d0ee1c4c3de60f8bdd67890db2d52d、private 5328eb58f84d862b833304ff193fd7fb23f0df05；三README仍原准确blob，根读精确私QUEUE本题仍进行中。重施本地文本后再推，不force。
+
+2026-11-30 09:33 UTC根独立窄clone实际pull后读public74f323cc7ec32eb0425b979208e7a6db6465cd3d/private9a2699a0badbe4e7236618247106189fbe1859eb：公根99c5ad8d/私根1cc6a185不变，题README e2318baa→612306433cb794ac70a51af85982b308e990c43a；根经原始文件对照只读新增修改行，作者reach/D门由.03→.1，条3/中间清单及日期说明同步。35三层未推，全部代理立刻转真正新几何输入，H/open已更新。
