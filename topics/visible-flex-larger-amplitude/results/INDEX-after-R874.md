@@ -211,3 +211,5 @@
 - **R1085** [完整证明及其适用范围](R1085-a-wider-fixed-annulus-carries-the-same-open-grip-and-two-changing-rims-with-all-four-shoulders-on-one-torus.md)。
 
 - **R1086** [完整证明及其适用范围](R1086-an-actual-moving-outer-grip-disk-and-two-scalar-tests-for-the-whole-spatial-return.md)。
+
+- **R1087** [完整证明及其适用范围](R1087-at-fixed-reach-two-near-rigid-elliptic-entrances-with-different-poses-have-a-positive-metric-gap.md)。
