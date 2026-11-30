@@ -259,3 +259,5 @@
 - [R1122](R1122-the-original-marked-pair-imposes-a-physical-step-and-a-rank-six-quadratic-constraint.md): 原137实际材料pair的必要物理步量、rank6全非线性二次约束和真实Sobolev必要范数。
 
 - [Run138原终态](../notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json)：原父身份不同，谱算法前exit1；未访问不冒无下降。
+
+- [Run137/138首实际分歧](../notes/2026-11-30-run137-run138-first-actual-production-divergence.json)：桥末位→真实端口三数组A/B分支；新算法尚未访问。

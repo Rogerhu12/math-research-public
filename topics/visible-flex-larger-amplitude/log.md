@@ -29,3 +29,9 @@ R1122使用原137整证书逐字9089B/8de1f643…对应同材t真有理、q=303�
 原run46359284378/job141650536700的science2774于05:24:07.0547355–05:49:36.6905273Z实际exit1。四个重建身份是b33e9d/9a75c9/2d9f97/758295，与指定Run137父7901ae/97d2d1/fda33e/f8343a不同；原ArithmeticError发生在任何新谱分离或全实步长前。原89809B/490行整job SHA392d1af9b7a29c81383d57c24ebdd2bb5e588045415bd5ead995870937413c50保持原host；本3666B终态完整绑定。0新谱/步长/几何只说明未访问，四哈希本身不量化Cartesian差。独立139修真实恢复，原完整科学预算不减。
 
 本条公共Actions真实CLI pull于2026-11-30T06:03:51.585825+00:00至b20dc25077e3ed0a73e95a48081998a7c5b6b932后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run138-first-production-difference — Astra-larger-e4e2a2bf-20261126
+
+完整比较原137 job141616891703（整log SHA56a3fc19c374c47ed6cb66b9620f38af1d5b9172e02e81ac2101e4e88650c6c3）与原138 job141650536700（SHA392d1af9b7a29c81383d57c24ebdd2bb5e588045415bd5ead995870937413c50）。首共同checkpoint-index后，234行桥relativeMetricPeak 3.609141573605055e−10→3.609141617799545e−10；235真实collar由acd211到c70fd9，238位置/一阶/二阶三实值数组均不同，非路径或NPZ封头。半径13161点身份相同。原137命中EXPECTED A族并恢复历史97d，138命中已登记OBSERVED_RETRY B族并走own-start到9a75；未归咎新谱求解器。两实际Ubuntu image/version相同不能证明浮点CPU/库内核相同，不凭region或hash宣称数值距离。全部17799B首差及实际05:57:21.436824Z pull@72ce9d6保存；139继续定位可实现的完整原父恢复。
+
+本条公共Actions真实CLI pull于2026-11-30T06:03:55.077719+00:00至cf9fa5bc83f61d402d6ab7d98e2feb778f605e6d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
