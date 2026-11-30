@@ -145,7 +145,10 @@ def bind_rim(prefix,cap):
     r,w=Q.from_float(.3),Q.from_float(.04);E=1+w*w
     rs2=1/E;rss=7*w*w/(r*E*E)
     rn=-1/np.sqrt(float(E))
-    rslo, rshi=Q.from_float(float(down(rn))),Q.from_float(float(up(rn)))
+    lo=hi=rn
+    while Q.from_float(float(lo))**2<rs2:lo=down(lo)
+    while Q.from_float(float(hi))**2>rs2:hi=up(hi)
+    rslo,rshi=Q.from_float(float(down(lo))),Q.from_float(float(up(hi)))
     if not (rslo<rshi<0 and rslo**2>=rs2>=rshi**2):raise ValueError('Radical isolation failed')
     errors=[np.zeros_like(row[-1].real) for row in prefix[1:]]
     for ix in np.ndindex(errors[0].shape):

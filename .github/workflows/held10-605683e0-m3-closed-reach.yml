@@ -64,7 +64,7 @@ jobs:
               fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
               console.log(id,run,sha);
             }
-      - name: Bind the true common arclength jets and enclose all normal offsets
+      - name: Isolate the exact arclength radical by rational comparisons and enclose all normal offsets
         run: |
           python -u "$TOPIC/scripts/resume_605683e0/g_branch/reach10_m3_closed_reach.py" --prefix "$RUNNER_TEMP/actual-prefix" --cap "$RUNNER_TEMP/actual-disk" --out "$RUNNER_TEMP/geometry"
       - name: Record final repository rules
