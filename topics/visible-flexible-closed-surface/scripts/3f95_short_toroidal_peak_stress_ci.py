@@ -29,6 +29,7 @@ def main():
     ap.add_argument("--steps",type=int,default=12)
     ap.add_argument("--sites",type=int,default=112)
     ap.add_argument("--marked-energies",action="store_true")
+    ap.add_argument("--full-matched-grids",action="store_true")
     ap.add_argument("--expected-origin",nargs=3,metavar=("TARGET","FIELD","COEFFICIENT"))
     ap.add_argument("--allow-new-ancestry",action="store_true")
     o=ap.parse_args()
@@ -77,7 +78,9 @@ def main():
         root=o.out/("level-%d"%num);root.mkdir()
         prior=root/"ancestry.json";prior.write_text(json.dumps(chain)+"\n")
         mix=root/"search";audit=root/"audit"
-        run("marked_peak_solve" if o.marked_energies else "peak_stress",*args,"--chain",prior,"--out",mix,"--steps",o.steps,"--sites",o.sites)
+        name="full_grid_exchange" if o.full_matched_grids else ("marked_peak_solve" if o.marked_energies else "peak_stress")
+        knobs=["--with-marked-energies"] if o.full_matched_grids and o.marked_energies else []
+        run(name,*knobs,*args,"--chain",prior,"--out",mix,"--steps",o.steps,"--sites",o.sites)
         if not (mix/"accepted.npz").is_file():
             emit("no_sampled_peak_stress_successor",level=num,target=target,field=fields[-1],search=sha(mix/"result.json"))
             break
@@ -105,7 +108,7 @@ def main():
         accepted.append(row);emit("selected_true_peak_stress_successor",**row)
     report=dict(target=target,reference=reference,fields=fields,ancestors=chain,starting=list(origin),
                 source=sha(Path(__file__)),matches_46324920130=origin==HISTORICAL,expected=list(expected),matches_expected=origin==expected,
-                marked_energies=o.marked_energies,accepted=accepted)
+                marked_energies=o.marked_energies,full_matched_grids=o.full_matched_grids,accepted=accepted)
     out=o.out/"complete-stress-continuation.json";out.write_text(json.dumps(report,separators=(",",":"))+"\n")
     emit("complete_actual_position_for_composite",target=target,last=fields[-1],accepted=len(accepted),receipt=sha(out),
          interval_consumer_stress_work=str(o.out.resolve()))
