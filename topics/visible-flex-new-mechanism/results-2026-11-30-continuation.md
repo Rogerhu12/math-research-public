@@ -511,3 +511,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R940B：真实七步的联合空间与径向料结果](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)：0新接受，481953109882ns实费；原与候选g和全部有限几何分别保留。
 
 [R938：对径上盘约束](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)新增径向Gram容差1e−6的具体大姿排除；逐全下盘出口的最短线证明，不由C⁰近g借连接。
+
+[R940B原实返](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)追加八个真试步：度量改善均失宏观分离，真实回放吻合；记录缺失的未接受系数，改新的空间构造。
