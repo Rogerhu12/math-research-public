@@ -219,3 +219,5 @@
 - **R1105** [真实lip测地线障碍与新两峰肩](R1105-true-cap-geodesics-force-extra-curvature-at-fixed-reach-and-a-two-peak-shoulder-pays-every-lip-support-test.md)。
 
 - **R1106** [完整论证与实际适用范围](R1106-two-nonconvex-caps-close-the-finite-annulus-with-a-fixed-grip-and-whole-sphere-geometric-ratios.md)。
+
+- **R1107** [完整论证与实际适用范围](R1107-a-radial-elliptic-disk-solves-the-entire-rounded-cup-and-its-marked-spatial-return-is-one-boundary-function.md)。
