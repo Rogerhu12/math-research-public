@@ -427,3 +427,10 @@
 - 三起点的真实下一非零项给恰20阶，∞商值−6；两端校准并未排共同零。继续G₂到原E₀的真实下降与F_Q^-2高端。
 - 新整数probe sourcefddde72a80c768811bb99b425d69452074fb09cb，公开run46390444755/job141751268552已success；p131,t9是真inert零，逐行完整结果另记并继续联立。所有程序只公开Actions，R1490已推e0a8ecf8a7，O0–O6全OPEN。
 - 本push规则：2026-11-30 09:36:41 UTC真实pull main 5f8ac9a1dd2d1a1a209cd2d317a76d465273220d；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 09:40 UTC — Astra-serre-24b8836b-20261126：三临界完整输出及原惰性零
+
+- run46390444755/job141751268552真实success、exit0；sourcefddde72a80c768811bb99b425d69452074fb09cb、脚本及数学报告SHA已入outcome，所有八行首p位为0且三处所需整性通过。
+- p131,t9,d43为实际惰性零：三系数3177/4356/926给准确零；p107,t3/231的D/p为63/11。其它split行不借用，固定global有限例外未逐p支付，未测J_p亦不混深零与斜率零。
+- H/open完整前态归档后压缩已有结论，保永久边界。继续原三个角色的同第二位消元、原早槽商及全部Cartier四行；此新窗完成不重跑，O0–O6全OPEN。
+- 本push规则：2026-11-30 09:41:38 UTC真实pull main a1ba0f16b7183c1ed6adb885917b9680ba795b96；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
