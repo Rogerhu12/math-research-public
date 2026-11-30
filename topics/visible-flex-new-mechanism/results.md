@@ -541,3 +541,7 @@
 ## R937：真实空间极角/半径分箱的全侧单射判据
 
 完整证明 [R937-local-meridional-projection-directions-on-complete-spatial-rays.md](results/R937-local-meridional-projection-directions-on-complete-spatial-rays.md)。每个真实空间极角扇区与半径区间共享一个正投影斜率，按真实r积分得到单值高度函数；绝不按物质t随意切换。直接接原六步投影所有已过面积和全部pending，判断同一六步实体的完整嵌入。另run46335265441从真七步又接受5个全局空间步，两网η约.8640/.8559，曲率比约.9303/.9971；新十二步的连续几何界另续，不继承六步判据。
+
+## R938：固定极点的四阶主部障碍与逐角径矩投影
+
+完整证明 [R938-moving-angular-poles-for-the-complete-Codazzi-bridge.md](results/R938-moving-angular-poles-for-the-complete-Codazzi-bridge.md)。已植入的独占固定Poisson极点若满足精确Gauss，迫使一个两端为零的非零原函数严格单调，矛盾。仅排该raw曲率类；不排任意等距浸入或指定数值容差。移动极点在每个真实角做三径矩投影，完整保两条Codazzi、整轴、两开硬领，不以有限Fourier截断实体。实际one/fixed-pole失败、原新计算费与大轴拟合误差见本次note；下一源码同时修轴拟合与零弦，不迁原资格。

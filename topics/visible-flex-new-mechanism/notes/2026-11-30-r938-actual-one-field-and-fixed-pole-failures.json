@@ -1,0 +1,41 @@
+{
+  "one_field": {
+    "run": 46332634722,
+    "job": 141565731903,
+    "head": "c04738f5aecd81f279eb10cf3d93da7482bd901a",
+    "q_sha256": "dbe7043b50f93445ff11f7e95394d05027d1fa6449fea853e05e362949885c43",
+    "whole_accepted": [],
+    "new_units": 8022,
+    "new_exclusive_seconds": 1898.6232028439954,
+    "error": "Object-typed physical Jacobian operands reached a NumPy square root in the earlier common direction solver.",
+    "artifact": {
+      "id": 15339159659,
+      "bytes": 738228,
+      "sha256": "6d6ccefcb37d2a71b2d61246331bb725c4542dc5c87a01027c1c69e68279d2c5"
+    },
+    "fix": "Already published numerical real-array contract preserves actual entries, rejects nonnumeric and nonfinite data and saves new true Jacobian blocks."
+  },
+  "fixed_pole": {
+    "run": 46335823975,
+    "job": 141575806697,
+    "head": "1ca3e193b6a9438fab89eff238fe0adbbc44c7e0",
+    "whole_accepted": [],
+    "new_units": 6233,
+    "new_exclusive_seconds": 190.58526966499565,
+    "artifact": {
+      "id": 15340370957,
+      "bytes": 1056351,
+      "sha256": "a221315e889e0b12c99e2cef56cac7071b3f26665b339318a367e5b6cbb7be2e"
+    },
+    "axis_fit_component_errors": [
+      3.545374080923815,
+      0.9717303141868968,
+      1.1829528860617935
+    ],
+    "exact_continuous_isometry": false,
+    "cartesian_angular_truncation": false,
+    "angular_and_spatial_jet_probes": "Passed their two signed finite-difference resolutions; the full shell subsequently produced a nonfinite baseline from a zero selected chord.",
+    "error": "Nonfinite shell baseline 0, 31573 physical rows. This is retained as an execution failure, not acceptance.",
+    "continuation": "Refit the actual resolved axis at its real fine radial structures, use nondivided signed normal-ball deficits without treating different material points as identical, and replace the mathematically obstructed raw fixed pole by angle-resolved moving poles."
+  }
+}
