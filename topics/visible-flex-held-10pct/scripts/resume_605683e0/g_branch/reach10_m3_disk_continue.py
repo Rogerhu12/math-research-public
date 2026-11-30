@@ -53,7 +53,32 @@ def run_stage(a):
     for k in ('amplitude','warp-reference','modes','angular','bc-tol','physical-bc-tol'):
         options+=['--'+k,cmd[cmd.index('--'+k)+1]]
     model=make_model(options)
-    if a.older:
+    if a.newton_warm:
+        checkpoint=dn.unique(a.newton_warm,'return.json');report=dn.read(checkpoint)
+        packed=report['complete_original_step'];current=report['scientific_source']
+        if (current['G']!=a.target or current['prior_G']!=old_G
+                or current['prior_prefix_raw_sha256']!=dn.hashfile(raw)
+                or current['new_cap_metric_sha256']!=METRIC_SHA):
+            raise ValueError('Different actual design Newton predecessor')
+        stage_file=checkpoint.parent/packed['file']
+        if dn.hashfile(stage_file)!=packed['sha256']:raise ValueError('Changed full Newton field')
+        with np.load(stage_file) as f:
+            x,y,p,wscale=[f[k].copy() for k in ('x','y','p','pscale')]
+        if not np.array_equal(wscale,scales):raise ValueError('Different Newton scales')
+        # A repeated normalized coordinate is not an independent geometric point.
+        # Keep actual coordinate values; preserve the chart itself and all controls.
+        chart=np.asarray(model.chart_breaks)
+        groups=np.split(np.arange(len(x)),np.flatnonzero(np.diff(x)>=1e-12)+1)
+        keep=[];collapse=[]
+        for g in groups:
+            if len(g)==1:keep.append(g[0]);continue
+            nearest=abs(x[g,None]-chart).min(axis=1);k=g[np.argmin(nearest)]
+            if x[g[-1]]-x[g[0]]>1e-11 or np.max(abs(y[:,g]-y[:,k,None]))>1e-8:
+                raise ValueError('Repeated or nearby Newton knots carry different states')
+            keep.append(k);collapse.append([int(len(g)),float(x[k])])
+        x,y=x[keep],y[:,keep]
+        if np.any(np.diff(x)<=0):raise ValueError('Invalid real Newton mesh')
+    elif a.older:
         prior2=dn.read(a.older/'run.json');accepted2=dn.read(a.older/'return.json')
         file2=a.older/prior2['raw_return']['file']
         if not accepted2['finite_prefix_and_disk_BC_pass'] or dn.hashfile(file2)!=prior2['raw_return']['sha256']:
@@ -68,7 +93,7 @@ def run_stage(a):
     # far end is preserved for the first stage and extrapolated on later stages.
     start=model.initial(p).copy();s=model.chart(x,p[0])[0];end=model.flow(p[0]).prefix_end
     u=np.clip(s/(.5*end),0.,1.)
-    y+=(start-y[:,0])[:,None]*(1-u**3*(10-15*u+6*u*u))[None,:]
+    if not a.newton_warm:y+=(start-y[:,0])[:,None]*(1-u**3*(10-15*u+6*u*u))[None,:]
     if (not np.array_equal(scales,model.pscale) or not np.isfinite(y).all() or
             y.shape!=(73,len(x)) or not np.isfinite(p).all() or x[0]!=0 or x[-1]!=1):
         raise ValueError('Incomplete physical continuation initializer')
@@ -79,27 +104,61 @@ def run_stage(a):
         prior_delta=accepted['frozen_profile']['delta'],prior_prefix_raw_sha256=dn.hashfile(raw),
         prior_disk_sha256=receipt['state_sha256'],prior_DN_sha256=receipt['packet_sha256'],
         new_cap_metric_sha256=METRIC_SHA,design_delta_is_free=True,
-        warm_sha256=dn.hashfile(warm),secant_previous_G=accepted2['G'] if a.older else None)
+        warm_sha256=dn.hashfile(warm),secant_previous_G=accepted2['G'] if a.older and not a.newton_warm else None)
+    if a.dense_warm:source.update(fine_disk_anchor_artifact=15377718845,fine_disk_anchor_sha256='120dab72f7b8c505a371d64ebf410cabe053eb966eaee590f744e56a1f34ab46')
+    if a.newton_warm:
+        source.update(genuine_newton_sha256=packed['sha256'],newton_stage=packed['file'],coalesced_knots=collapse)
     (folder/'core.json').hardlink_to(core)
     dn.dump(folder/'return.json',dict(source=source,initializer_accepted=False))
     dn.publish(folder)
     files['raw-restart']=warm
-    Disk=provider(disk/'state.npz',source,events,parent_sha=receipt['state_sha256'])
-    execute(dict(prior,core_settings=settings),files,field,Disk,events,source,disk/'state.npz',linear)
+    parent=disk
+    if a.dense_warm:
+        parent=dn.unique(a.dense_warm,'state.npz').parent;receipt=dn.read(parent/'return.json')
+        if (receipt['state_sha256']!='120dab72f7b8c505a371d64ebf410cabe053eb966eaee590f744e56a1f34ab46'
+                or receipt['height']!=accepted['height'] or dn.hashfile(parent/'packet.json.gz')!=receipt['packet_sha256']):
+            raise ValueError('Different same-Dirichlet high-mode physical response')
+    M,n=(64,44) if a.fine_cap else (36,30)
+    Disk=provider(parent/'state.npz',source,events,parent_sha=receipt['state_sha256'],disk_modes=M,radial=n,
+                  parent_shape=(receipt['disk_modes']+1,receipt['disk_radial']))
+    try:execute(dict(prior,core_settings=settings),files,field,Disk,events,source,parent/'state.npz',linear)
+    except Exception as error:
+        info=field/'run.json'
+        if info.exists():
+            failure=events/'original-return-failure';failure.mkdir();ret=dn.read(info)
+            (failure/'run.json').hardlink_to(info)
+            for path in (field/'events.jsonl',*field.glob('inner-*.npz'),*field.glob('inner-*.json')):
+                if path.is_file():(failure/path.name).hardlink_to(path)
+            dn.dump(failure/'return.json',dict(G=a.target,error=repr(error),solver_error=ret.get('error'),
+                raw=ret.get('raw_return'),solver_success=ret.get('solver_success'),source=source))
+            dn.publish(failure)
+        raise
 
 
 def continue_design(a):
     work=a.work.resolve();work.mkdir()
     joint=dn.unique(a.archive,'return.json').parent;disk=dn.unique(a.cap,'state.npz').parent
     accepted,prior,full=sources(joint,disk)
-    if (prior['raw_return']['sha256']!='f10812355f0a6a1c2d522c62545ceb53ce910e25cc6a3dc25e8885eb13ca9b93'
-            or full['state_sha256']!='dda92f5fe2e040a8b315e19b67edb8f1c06408f13eb6e89a1e15c0b2665df22e'):
-        raise ValueError('Expected the fully coupled regular disk anchor')
-    G=accepted['G'];older=None;step=.0032-G
+    if a.fine_cap:
+        if (prior['raw_return']['sha256']!='53730cc2d868a265190290432393d16e03710c591744a880d5eea4549e66dfb5'
+                or full['state_sha256']!='6854bfbafdb857afbf3497abbf195cb44d14b5f5678938901a6fe8d59e9dc052'
+                or not a.newton_warm or not a.dense_warm):
+            raise ValueError('Expected the actual G006 acceptance, its dense disk and the next real Newton field')
+        warm=dn.read(dn.unique(a.newton_warm,'return.json'))['scientific_source']
+        first=warm['G']
+    else:
+        if (prior['raw_return']['sha256']!='f10812355f0a6a1c2d522c62545ceb53ce910e25cc6a3dc25e8885eb13ca9b93'
+                or full['state_sha256']!='dda92f5fe2e040a8b315e19b67edb8f1c06408f13eb6e89a1e15c0b2665df22e'):
+            raise ValueError('Expected the fully coupled regular disk anchor')
+        first=.0032
+    G=accepted['G'];older=None;step=first-G
     for index in range(100):
         target=min(.12,G+step);stage=work/f'stage-{index:03d}'
         cmd=[sys.executable,'-u',__file__,'--single','--archive',str(joint),'--cap',str(disk),
              '--physics',str(a.physics),'--work',str(stage),'--target',repr(target)]
+        if a.fine_cap:cmd+=['--fine-cap']
+        if a.dense_warm and older is None:cmd+=['--dense-warm',str(a.dense_warm)]
+        if a.newton_warm and index==0:cmd+=['--newton-warm',str(a.newton_warm)]
         if older:cmd+=['--older',str(older)]
         result=subprocess.run(cmd)
         out=stage/'events/joint-design'
@@ -137,5 +196,8 @@ if __name__=='__main__':
     parser.add_argument('--single',action='store_true')
     parser.add_argument('--target',type=float)
     parser.add_argument('--older',type=Path)
+    parser.add_argument('--fine-cap',action='store_true')
+    parser.add_argument('--dense-warm',type=Path)
+    parser.add_argument('--newton-warm',type=Path)
     args=parser.parse_args()
     run_stage(args) if args.single else continue_design(args)
