@@ -107,3 +107,4 @@ root于2026-11-30T13:29:52.263423+00:00在公共Actions临时partial sparse clon
 - **R1175。** 同原R1165 F0/g*两整通道全叶长恢复，除.07<l<.51小窗为原经线，窗内真斜叶；两帽/单turn真实开领全配。单场全reach≥1/D<9.90/握≥2/held>1.9997/δE成立，剩余整tensor<.080，非低于旧R1165的误差纪录；继续余两角行。
 
 - **R1180。** 同有限R1176 g偶轴钟，两整非刚帽+全角径行+两完整侧三Gram真闭合，强C²零相、整嵌入/held>1.84/握>2/δE。caps/sides实κ<1.055；宏期整.1D管仍欠，outer-X mixed>.18。继续该场全法管与余角行，不拼R1178管。
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull ed60de54d6b602e03db48ee471db6273f17a1e75
