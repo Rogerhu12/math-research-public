@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：ca68990d9617eda96fca109fec8d3d12b8b47b3e**（2026-11-30 19:47:01 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
+**公开两README已读提交：70620b94d37c6321defe6b2c2a8a76cbf1f06c96**（2026-11-30 19:49:13 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
 
 执行环境：19:09终端恢复但旧clone及临时状态已消失；同路径重新blob:none部分clone、sparse本题/工作流，恢复CLI。root独占main、代理交blob；PAT只CLI临时credential helper、不入文件；拒绝即pull --rebase、查两README再推。数学仅公开Actions，本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
@@ -35,6 +35,8 @@ R1565–70保原三二边母下降、全伴随矩/缺两低槽、真实邻居谱
 
 ### O4：实际两投影、全共链及整格
 
+[R1584](results/R1584-original-second-p-Cartier-low-pole-and-actual-variation-invariance.md)原N=m+1实际pure二p leading差从全节点得极≤(5p²−7)/2；全Weil framing使Cartier像降为L(3ΣP¹(Fp))η。四级全部det/JH无原Wr或η_fin，l1高块是Wr⊗η_fin，真Em整角全杀；逐节点pRes(f₀ᵖα)=0。只证允许变化的不变性，共同值及actual参考仍未付。
+
 [R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。
 
 [R1573](results/R1573-original-both-deck-meromorphic-RC-and-actual-CM-critical-source.md)正T₁=bR须保R在B0的简单极；原λ₀和同有理J给全SS→CM，含kA。真good-frame N=p比例及全ram6锁CM临界−m²c_mνℓ_(n+1)e₋₁/A₁，故两deck同一SS_RC+CM_an为−16c_mνe_n/A₁−9c_mνℓe₋₁/(4A₁)。SS两critical差/static/FP与I仍保。
@@ -53,4 +55,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1580唯一真线和R1583完整二进式继续，优先实际第32槽固定核的完整r₀偏置；f8重复旧尖，不将核非零当和非零。global继续R1584的X^p/p pure二p Cartier低角，须算真正参考共同值与完整FP。O2用R1582同三Miller数和原z_i/U_i指数，继续全3位及小q的同步立方/标量二次行；不得随q换单位。R1578/79下界与原Ξ互反抵消均不代排除。最后实际pull19:47:01，下一小时内同步；O0–O6全OPEN持续。
+O1从R1580唯一真线和R1583完整二进式继续，优先实际第32槽固定核的完整r₀偏置；f8重复旧尖，不将核非零当和非零。global从R1584全低角不变性继续造actual E-exact参考，须保二p全节点/normal界并算原X^p/p共同值；R1586待核，不先当值零。O2用R1582同三Miller数继续小q同步行；R1585同原Z的深3读取待核，低三立方可能自动，不随q换单位。R1578/79下界与原Ξ互反抵消均不代排除。最后实际pull19:49:13，下一小时内同步；O0–O6全OPEN持续。

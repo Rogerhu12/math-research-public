@@ -478,3 +478,11 @@
 - f₈=-32f₂准确重复旧尖；第32槽去两尖后有T=10独立真极，给固定次数≤8非零核，完整r₀及两端始终保，未把核非零冒称偏置和非零。
 - root独核全部相位、三次场嵌入、二进递推、有限界与第32槽偏置；H前态逐字存档，全文纸证，O0–O6全OPEN。
 - 本条CLI同步：2026-11-30 19:42:54 UTC真实pull至170b69d69648ce0208e8c2a73f62261ee2bcfd1d，两README完整diff为空已读；R1582已推a8e4f4961e6d4ee17719a732940f8cb133a0f600，公开祖先已核。 再次非快进已立即rebase至ca68990d9617eda96fca109fec8d3d12b8b47b3e / 2026-11-30 19:47:01 UTC，两README差异为空，继续推送。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1584 原二p变化的全Cartier不变性
+
+- 仅比较前两位在全轨相同的原pure整输入，保同一normal、实际frame/node/Weil；真实首个变化层沿G读取，不假整个modp³模型常数。
+- 两类full节点同给极(5p²−7)/2，Cartier后全μ_e框权为−d，除η真下降P¹且极至多3D；包括低degree、全部C倍及holomorphic项。
+- 四级完整JH保det指数，l1高块为Wr⊗η_fin而非Wr；原Em整角全杀目标，逐节点原pRes(f₀ᵖα)=0，未计算共同值或删完整FP.10。
+- root回读R1202§4/R1467§8并独核全Weil固定域、pole、四级角色和残数；actual参考及whole I/pI仍保，全文纸证，O0–O6全OPEN。
+- 本条CLI同步沿2026-11-30 19:47:01 UTC真实pull ca68990d9617eda96fca109fec8d3d12b8b47b3e，两README完整diff为空已读；R1583已推cbd54efcf89bad889ea16da1a767f37b57d467ef，拒绝继续立即rebase后重推。 再次非快进已立即rebase至70620b94d37c6321defe6b2c2a8a76cbf1f06c96 / 2026-11-30 19:49:13 UTC，两README差异为空，继续推送。
