@@ -1,0 +1,60 @@
+name: R938 turned-back full shell with both disks released and three material positions retained
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-turned-back-complete-material-sphere-with-released-lower-turn-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve-complete-sphere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 59
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-turned-back-complete-material-sphere-with-released-lower-turn-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_turned_back_closed_sphere_with_its_witnesses_and_released_lower_turn.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the physical inputs and common original reference
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          path=Path('topics/visible-flex-new-mechanism/computations/request-r938-turned-back-complete-material-sphere-with-released-lower-turn-20261130.json')
+          assert hashlib.sha256(path.read_bytes()).hexdigest()=='459813eb7ed65bf8cbbad9ea0e2961dbab0894b606287e3571ad4223b3abb1a8'
+          for name,digest in json.loads(path.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Test the original positions and change the released whole shell
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_fit_the_turned_back_closed_sphere_with_its_witnesses_and_released_lower_turn.py' 'topics/visible-flex-new-mechanism/computations/request-r938-turned-back-complete-material-sphere-with-released-lower-turn-20261130.json' actual-turned-back
+      - name: Keep the attained fields and their real costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-turned-back-released-full-sphere-${{ github.run_id }}
+          path: actual-turned-back/
+          if-no-files-found: warn

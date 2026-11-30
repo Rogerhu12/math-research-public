@@ -48,7 +48,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [新早铰硬锁排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)在真rim x=−.25由正K的II定号迫IIpp≥0，而.78/U完整硬盘转区有IIpp<0，不能精确同g连续延拓。只限该硬锁，不给1e−6排除；后继释放整转区，保真尾点位置/旧mark。
 
-[完整U嵌入](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)给解析quarter δmat≥.819>.3×2.682及δE>.020；凸支撑证整个壳的C²嵌入，未授同g/reach。实际binary两quarter值尚待同实体实读。新原g求解释放整下转区和上片，锁两真实尾点及旧mark；即使释放上直径见证，保旧标及真下U点仍严格δE>0。
+[完整U嵌入](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)给解析quarter δmat≥.819>.3×2.682及δE>.020；凸支撑证整个壳的C²嵌入，未授同g/reach。六件新源在同一U实体实读binary两quarter值/旧mild曲率，两工作网邻中时修形及独35角×10时刻全物理/双配准；没有预称数值通过。新原g求解释放整下转区和上片，锁两真实尾点及旧mark；即使释放上直径见证，保旧标及真下U点仍严格δE>0。
 
 ## 持续工作
 
