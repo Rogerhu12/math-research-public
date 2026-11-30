@@ -1,0 +1,53 @@
+name: R938 genuine closed long sleeve at one tenth of the whole diameter
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-closed-long-sleeve-at-one-tenth-diameter-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete-long-sleeve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-closed-long-sleeve-at-one-tenth-diameter-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_one_tenth_enneper_sleeve_and_stationary_wall.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_one_tenth_mesh_and_two_order_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bounded_cartesian_solve_on_the_one_tenth_long_sleeve.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the fixed inputs and install the numerical runtime
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          request=Path('topics/visible-flex-new-mechanism/computations/request-r938-closed-long-sleeve-at-one-tenth-diameter-20261130.json')
+          assert hashlib.sha256(request.read_bytes()).hexdigest()=='9541d8402aea3a738991aea4895b190cc57a35542a841e0e780c9e258256b7c4'
+          for name, digest in json.loads(request.read_text())['source_sha256'].items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest()==digest, name
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Solve both material grids with the whole closed-shell geometry
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r938_bounded_cartesian_solve_on_the_one_tenth_long_sleeve.py topics/visible-flex-new-mechanism/computations/request-r938-closed-long-sleeve-at-one-tenth-diameter-20261130.json r938-tenth-state
+      - name: Save the attained physical state and the actual trial costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-closed-long-sleeve-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r938-tenth-state/
+          if-no-files-found: warn

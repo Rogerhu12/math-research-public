@@ -32,7 +32,7 @@ R937原8角物质及其旧完整静片已在新.1D标准下受排，不继续旧
 
 旧180XYZ+62投影的run46384974017自然四stage、0新增work/0whole，22995新单位/1135.500037215独占秒，原两网η约6.19，见[实际返回](notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md)。旧首桥的全径正容量和角G=D²是原开桥的完整正结论；它不关闭全壳问题，不能直接迁给新的硬端/度量。规则变化前暂存的9件旧外壳姿态版未推main，不启动。
 
-新静体S=2/5、Zt=−11/10、浅深带1/16的完整正证明已刊：静侧两序球、整个Enneper盘及全部盘↔静侧混对在.4成立；若新活动段满足文中明确包络，则整D<4，固定底盘提供握持。桥的混对/曲率、三Gram和宏观仍待实际求。见[新静体和整硬盘](results/R938-a-stationary-wall-and-the-entire-Enneper-disk-at-radius-two-fifths.md)。新的完整活动g已明确：保真Enneper的1/200开放扩展，接1/4正缓冲、三段各长1的斜率过渡/常坡，再接1/32真平领，旧人工倾环/短锥完全释放。固定半径律及全部接缝二jet逐式定义，整活动|K|<4.6<.4⁻²；这是内蕴必要条件，不授空间曲率或等距存在。新45XYZ真实闭种及两网四相求解已备，直接求同一g。见[完整新度量](results/R938-one-buffered-material-from-the-Enneper-disk-to-the-lower-planar-rim.md)。
+新静体S=2/5、Zt=−11/10、浅深带1/16的完整正证明已刊：静侧两序球、整个Enneper盘及全部盘↔静侧混对在.4成立；若新活动段满足文中明确包络，则整D<4，固定底盘提供握持。桥的混对/曲率、三Gram和宏观仍待实际求。见[新静体和整硬盘](results/R938-a-stationary-wall-and-the-entire-Enneper-disk-at-radius-two-fifths.md)。新的完整活动g已明确：保真Enneper的1/200开放扩展，接1/4正缓冲、三段各长1的斜率过渡/常坡，再接1/32真平领，旧人工倾环/短锥完全释放。固定半径律及全部接缝二jet逐式定义，整活动|K|<4.6<.4⁻²；这是内蕴必要条件，不授空间曲率或等距存在。新整闭种和45XYZ源码已提交工作流r938-closed-long-sleeve-at-one-tenth-diameter.yml启动。零种是保真两开放领的全水平图，有完整C²嵌入/整D<4证明；45XYZ保持两端全二迹并允许水平投影回折。两个真实闭网、四相、两序全部顶点法球、整F0网格直径驱动.1D门和完整对面三角宏观，次数与四类exclusive纳秒实记。尚未返回，不授有限或连续资格。见[真实闭种](results/R938-the-registered-closed-seed-on-the-one-tenth-sleeve.md)。见[完整新度量](results/R938-one-buffered-material-from-the-Enneper-disk-to-the-lower-planar-rim.md)。
 
 ### 其他已启动与保留输入
 

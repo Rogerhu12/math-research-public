@@ -205,3 +205,5 @@
 [R938：新静体与完整Enneper盘在2/5半径的法球](results/R938-a-stationary-wall-and-the-entire-Enneper-disk-at-radius-two-fifths.md)覆盖静↔静、盘↔盘及两序盘↔静所有点对，并给完整D<4的活动包络充分条件；连接袖的曲率、球和三Gram仍待解。
 
 [R938：从Enneper盘到低平rim的完整缓冲材料](results/R938-one-buffered-material-from-the-Enneper-disk-to-the-lower-planar-rim.md)逐式固定新g、真两开放端与整体|K|<4.6；释放旧内部硬圈/锥，接下来在这个同g上求整闭曲面。
+
+[R938：新十分之一直径长袖的真实闭种](results/R938-the-registered-closed-seed-on-the-one-tenth-sleeve.md)证明零种完整C²嵌入和D<4，明确定义保真两硬开领的45XYZ场；公开实际全网联合求解已启动，尚无reach或Gram通过声明。

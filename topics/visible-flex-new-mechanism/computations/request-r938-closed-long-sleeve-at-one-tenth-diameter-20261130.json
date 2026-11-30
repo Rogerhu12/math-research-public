@@ -1,0 +1,48 @@
+{
+  "identity": "R938-Enneper-long-sleeve-and-marked-wall-tau-two-fifths-v1",
+  "reach_ratio": 0.1,
+  "reference_radius": 0.4,
+  "target": "reach >= 0.1 times the phase-zero diameter of the whole closed surface",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_one_tenth_enneper_sleeve_and_stationary_wall.py": "12cfe4a2f5c76ee779b0d1b71503dd3099cc7cd59dd9282579033b72230dcfce",
+    "topics/visible-flex-new-mechanism/scripts/r938_complete_one_tenth_mesh_and_two_order_contacts.py": "065a925a448924ed0ed04d148d8bed524fbf981dee957ed0da6fe1d459831783",
+    "topics/visible-flex-new-mechanism/scripts/r938_bounded_cartesian_solve_on_the_one_tenth_long_sleeve.py": "5859bef4ad8751aaca4d0047144b3ebfc99399d9bee6e7c05c1ecacf0516551a",
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da"
+  },
+  "topic_rule_commit": "77e5230b9bbdc5a429c745cc8a02a1b07b6c9776",
+  "topic_rule_blob": "ac6f84d696837052e20eeac5c4cf3b1d1f1e01f7",
+  "grids": [
+    {
+      "nr": 18,
+      "na": 24
+    },
+    {
+      "nr": 26,
+      "na": 32
+    }
+  ],
+  "subspace_columns": [
+    8,
+    16,
+    45,
+    16,
+    45
+  ],
+  "directional_step": 0.00004,
+  "trust": 0.08,
+  "phase_radians": [
+    "0",
+    "pi/4",
+    "pi/2",
+    "pi"
+  ],
+  "new_science": true,
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_bounded_cartesian_solve_on_the_one_tenth_long_sleeve.py",
+  "workflow": ".github/workflows/r938-closed-long-sleeve-at-one-tenth-diameter.yml",
+  "removed_old_internal_boundaries": [
+    "tilted Enneper annulus",
+    "short cone",
+    "short outgoing turn"
+  ],
+  "seed_q": "45 zeros on this new embedded closed seed"
+}
