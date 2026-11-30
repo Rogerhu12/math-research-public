@@ -1,4 +1,4 @@
-name: Held10 certified threefold zero-state physical disk slopes by rational Frobenius series
+name: Held10 exact shared two-jet Cartesian caps on certified full prefix tensors
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-threefold-series
+  group: held10-605683e0-q20-tensor-cap
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: cc4d8851b3651e8abdbebd80bd87cf81fe53103a
+  RULES_READ: dc93840463889c81529267a79ed07b2cc3fae05d
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -21,6 +21,22 @@ env:
 
 jobs:
   cartesian-disk:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: q120
+            joint: '15370794055'
+            tensor: '15372314318'
+            disk: '15372186842'
+            expected_tensor: 'e55a88b0'
+            expected_disk: 'a02fd2a318892b172981d2d0609a7d590e3b422d04c9565e4b4499c98045572b'
+          - variant: q145
+            joint: '15370719165'
+            tensor: '15374012368'
+            disk: '15372256679'
+            expected_tensor: '06aa59a8'
+            expected_disk: 'a23fdcefc6fdfff95a4cb554190394d760865848a4910e995e5f95814dde55f0'
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -41,11 +57,51 @@ jobs:
         run: |
           python -m pip install numpy==2.3.5 mpmath==1.3.0 scipy==1.16.3
           python "$DIR/new_metric_restore.py"
-      - name: Enclose every regular threefold physical zero-state derivative
-        run: |
-          python "$DIR/threefold_cap_jacobi.py" --out "$RUNNER_TEMP/true-threefold-D.json"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
-          name: held10-certified-threefold-D-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/true-threefold-D.json
+          artifact-ids: ${{ matrix.joint }}
+          run-id: 46404846129
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/joint
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ matrix.tensor }}
+          run-id: 46408890898
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/tensor
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ matrix.disk }}
+          run-id: 46407159278
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/disk
+      - name: Define the finite whole Cartesian disk with algebraically exact source rim jets
+        env:
+          TENSOR_PREFIX: ${{ matrix.expected_tensor }}
+          EXPECTED_DISK: ${{ matrix.expected_disk }}
+        run: |
+          python - <<'PY'
+          import os,sys,json,hashlib,subprocess
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);g,=(t/'tensor').rglob('tensor.npz');x,=(t/'disk').rglob('disk-cartesian.npz')
+          cap=t/'joint/cap-field.npz';p=json.loads((g.parent/'provenance.json').read_text());j=json.loads((t/'joint/summary.json').read_text())
+          def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+          assert p['raw_sha256']==j['raw_sha256'] and p['physical_sha256']==j['quintic_sha256']
+          assert sha(g).startswith(os.environ['TENSOR_PREFIX']) and sha(x)==os.environ['EXPECTED_DISK']
+          (t/'matched-tensor.npz').symlink_to(g)
+          subprocess.run([sys.executable,d/'regular_tensor_cap.py','--tensor',g,'--capstate',cap,'--disk',x,'--out',t/'polynomial'],check=True)
+          PY
+      - name: Certify the exact continuous disk, original physical metric, curvature and same-component chords
+        run: |
+          python "$DIR/regular_tensor_certificate.py" --tensor "$RUNNER_TEMP/matched-tensor.npz" --capstate "$RUNNER_TEMP/joint/cap-field.npz" --base "$RUNNER_TEMP/polynomial/cartesian-cap-basis.npz" --out "$RUNNER_TEMP/polynomial"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-exact-tensor-cap-${{ matrix.variant }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/polynomial
+            ${{ runner.temp }}/new-tail-rules.txt
           retention-days: 7
