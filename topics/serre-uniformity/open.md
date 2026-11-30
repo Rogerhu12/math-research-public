@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-complete-static-unit-correction.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-two-and-ramified-prime-depth.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -18,11 +18,13 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
+
 [R1594](results/R1594-original-varying-prime-modulus-and-polylogarithmic-short-interval-sieve.md)四固定列的同指标完幂在任意长H区间仅O((log2H)^(500/167+ε))个，对p=3ᵏt−1一致。更一般所有正指标n=t或3ᵏt−1、各自证人p>(log2H)^(500/167+δ)也有同计数界：固定坏位只删常数，真fine6/降层付复合指标，q=p各失一标签并在差积中控制。采用已登记固定进程θ=.667，保所有有限阈值；稀疏不代有限/排空。
 
-[R1592](results/R1592-original-deeper-three-adic-index-witnesses-at-53-and-8747.md)同指标p>9000时，原q53的真[9]坐标及d67两个Hasse非零值给d43/67/163的27|p+1；原q8747的Miller三降与两D₂六D₃精确给d19的2187|p+1。四固定线的k2全排、d19另排k3…6；仍须处理d19的k≥7及另三线k≥3，绝非主目标完成。
+R1592同指标p>9000时q53/8747原真坐标、Hasse与Miller三降分别给d43/67/163的27|p+1、d19的2187|p+1；更深层及全部E仍开。完整八次迹递推、素性余数与阈值保原文/逐字前态。
 
-[R1591](results/R1591-original-prime-seventeen-witness-excludes-first-three-adic-index-layer.md)同一个q=17在d19/43/67给基本判别式−d的唯一普通j，在d163给实际超奇j=8；原G约化均有九阶因子，故原素指标n≡±1 mod9。同指标p≡−1 mod3锁p≡−1 mod9，四固定线的k=v₃(p+1)=1全排。只属四固定线；k≥2及其它全部E仍开。
+R1591同q17的真实唯一普通j/超奇j8和G九阶因子给四固定线p≡−1mod9，关闭k1。R1592已将原负一深度推进；各完整原阈值、模标记与非CM范围保原文/前态。
 
 R1590同一Art/复格Weil标记锁PA[9]=H(∛U₀)与K₀；原PF自身三根的度数27、联合81，a₀=−1及全部本位零保留。完整三根、导子及方向见原文/逐字前态。
 

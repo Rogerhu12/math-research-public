@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一带符号分母的二处与分歧CM素数深度**：[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
+
 - **原完整CM静态单位的真实一级修正**：[R1597](results/R1597-original-complete-CM-static-unit-and-first-p-kernel-correction.md)原完整静态σ=(1+x²/3)^(−6maξ)相对端点近似多+2aξx^(p+1)；N=m的f₂有唯一i=m−3槽，full差−96、UV差−48aξc_m𝔞^L。S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L，原纯核改为S₀u_m+S₂v_m，并同批更正R1576.19–20。全部log/Moore余项及ram2/3/6已付；参考首p、两接口和whole FP仍未定。
 
 - **原全标记的坏素数带权对合与两端角色**：[R1596](results/R1596-original-discriminant-two-order-bad-prime-involution-and-endpoint-characters.md)原Nx+2Ny标记精确升至判别式二整阶；真规范左右邻居同时保模4/λ与全部短行。坏p原V_F=D·P_F，P_F在整个范数圆取值为带权对合，平方逐点−Na；R₁的p+1圆点全恰单零。原完整权和的两端分别投到良奇Hecke的自/反自伴角色，T₃²=T₉−9I，三分母轨与角度权不删；指定常数P_F(0)及全P2仍未排零。
