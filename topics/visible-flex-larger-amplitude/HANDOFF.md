@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T19:02:51.264154+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a4c628ea8646610b49b4523a60a3c8558356469c；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T19:02:55.968597+00:00在公共Actions临时partial sparse clone真实git pull --rebase至3f2f5ab0a546f5d655819f68957e977f21949ffe；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，δmat=max_t min_A∈E(3) max_p|Ft(p)−AF0(p)|≥.2D（计材料滑移、扣含反射整体配准），δE>0；全t reach≥.1D，whole relative metric≤1e−6；同g/参/全t真加密至机器/原容差、多相整mesh。作者已删H/δhold，历史旧比值不能直接重命名。
 
@@ -173,7 +173,7 @@ root于2026-11-30T19:02:51.264154+00:00在公共Actions临时partial sparse clon
 - **153完整实际运行。** source8c3aede8c58910abd34bb45ebedf842cf95bd803/run46484021258；cap/joint/signed真PID3884/2564/2729。cap18:39:32原27873B/Gitb7c51f1d50d893917a38d5ebf8c99f3a0d53c0d0：stage00五步四接受，doubled g=.0025020124924792298/II7.122148925937901；实际末网22347顶点/euler2/单连通且边关联方向0错。完整原152参数/g/源/预算共享，首阶段越过collision不冒ppm/全管，原后缀未全返。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 037422276d5a7479bceee636265a900f7bf7afdc
 
-- **R1209。** 整.625纵区间的两窗非线性真实两rim射击，两个单位速度/两帽开领六jet与整经线返回准确；真实空间mixed可响应，仍欠全mixed与纵向封口/宏tube，继续自由帽。
+- **R1209/1213。** 真两rim射击后，R1213显式全经线逆流再付两被动端/全2jet；同场mixed实站>.39且新δmat/D<.027。另完整flat周期带自由两帽三Gram准确，但两纵向曲域trace未接；两输出不可拼接。
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull ec40eab04c02777887e5fc9ec3fe34cbe89063c6
 <!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 745cf1d56885e7e36a2bef669b9061c13f312918
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 4e8511427c6ebd47533014a79fb58bc6ee225c6c

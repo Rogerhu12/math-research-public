@@ -61,3 +61,5 @@ R1209在R1205真实整.625纵区间与完整两侧返回中，以两真实肩窗
 2026-11-30T18:44:48Z本题作者a6af41f58d0ea9aecc3ccd4c0bc8ac6623cdd6e0改为配对材料δmat；已读本题与定义源实际diff，根README未变。上文旧148–153“继续/仍跑”是当时记录：18:49官方五run共15 job均failed，14原主线小note exit均null且没有完整终场表，150 signed未有主线note。不得从宿主失败补科学exit、异常原因或完整后缀。新输入必须按δmat重付；原H/held证不作新指标。140两行政结论实际已推bb8c1dd71b74544ceafb37eb2bddbbf6db490494、b228800d71e41b6b940847abb5aa9e182bd9e77a；随后R1211未刊，失败原因待原完整日志身份。
 
 R1211依新定义用全τ=B/4材料滑移：同真实闭面D0<4.70/全reach>.55，两个真实相反材料点弦从2+l变≤2.08，任含反射配准给δmat>.9597>.2D，独立标帽证明δE>0。全材料det及真全周负K窄带/两帽圆领三Gram准确；剩静态空间环两角函数，真实平面比较误差>.5，仍非全g。旧短相held只作历史子路径。 详见[完整R1211](results/R1211-an-eccentric-circular-grip-on-a-noncircular-periodic-waist-and-two-static-functions-for-the-whole-moving-metric.md)；必须同场解静态空间返回，换返回重核宏材料chord、reach与商正。
+
+R1213在原R1205全经线显式可逆空间流完成两真实纵向被动帽、位置框/全部2jet返回；两单位速度exact，全mixed仍实站>.39。新δmat/D<.027，故宏握旋转不再付新材料幅度。另一独立全周期rectifying平带释放两帽后全三Gram准确，两个纵向曲域trace未匹配；不同输出不可拼接冒完成。 详见[完整R1213](results/R1213-a-spatial-full-meridian-reversal-closes-both-passive-ends-and-a-free-rectifying-strip-realizes-all-three-rows-on-the-original-flat-cylinder.md)。原R1205小控制不能达新材料门槛，转向真实材料chord改变的输入；原R1193有限实现与dense .002窗的新界正核。

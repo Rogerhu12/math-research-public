@@ -85,3 +85,5 @@
 - [R1212](R1212-the-first-complete-Run151-fixed-metric-refit-is-not-a-convergent-thick-surface-refinement.md)：151实际全训练及首完整refit；六接受后误差升.015，原g/全预算继续。
 
 - [R1211](R1211-an-eccentric-circular-grip-on-a-noncircular-periodic-waist-and-two-static-functions-for-the-whole-moving-metric.md)：新δmat>.9597、D<4.70/全.55管/商正，精确面积和两静态角函数，未全g。
+
+- [R1213](R1213-a-spatial-full-meridian-reversal-closes-both-passive-ends-and-a-free-rectifying-strip-realizes-all-three-rows-on-the-original-flat-cylinder.md)：原完整纵向返回和独立全周期flat三行；新材料位移<.027D排当前小控制。
