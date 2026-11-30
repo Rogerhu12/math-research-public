@@ -20,6 +20,7 @@ sys.path.insert(0,str(SCRIPTS/"resume_closed"))
 from geometry_f9f458c8_q20_metric_algebra import (
     CenterFirstJet, affine, frac, iv_column, numerators, restrict_power)
 from interval_prefix_metric import quintic_powers, polynomial_l1_range, psub, zero_pair
+from angular_chart import weighted_numerators
 
 
 def upper(x):
@@ -48,6 +49,7 @@ def main():
     center_psi=sum(a*b for a,b in zip([Q(1),Q(2,5)*width,width**2/20],center_norms[1]))
     maximum=Q(0);raw_max=Q(0);lift_max=Q(0);worst=None
     failed=0;leaves=0;threshold=Q(999,10**9);first=[]
+    weighted_spans=[];chart_degree=96
     for i in range(len(knots)-1):
         left,right=map(frac,knots[i:i+2]);h=right-left
         c0=tuple(x[:,:,0] for x in quintic_powers(knots[i:i+2],data["jets"][:,:,i:i+2]))
@@ -74,12 +76,22 @@ def main():
                 assert hi<=3*end/4 and len(phase)==1
                 lift=center_s+center_psi/(rho*rmin)
             pending=[(Q(0),Q(1),0)]
+            weighted=None;chart_tail=None
             while pending:
                 a,b,depth=pending.pop()
                 u,v,w=(frac(polynomial_l1_range(x,a,b)) for x in (A,B,C))
-                raw=max(u+v/rmin,w/rmin**2+v/rmin)/rho**2
+                unnormalized=max(u+v/rmin,w/rmin**2+v/rmin)
+                raw=unnormalized/rho**2
+                if raw>=threshold and len(phase)==1:
+                    if weighted is None:
+                        weighted,chart_tail=weighted_numerators(A,B,C,phase[0],chart_degree)
+                        weighted_spans.append(dict(span=i,phase=float(phase[0]),degree=chart_degree,
+                                                   remainder_upper=upper(chart_tail)))
+                    U,V,W=(frac(polynomial_l1_range(x,a,b)) for x in weighted)
+                    with_chart=max(U+V/rmin,W/rmin**2+V/rmin)+unnormalized*chart_tail
+                    raw=min(raw,with_chart)
                 total=raw+2*(1+raw)*lift+lift**2
-                if total>=threshold and depth<12:
+                if total>=threshold and depth<8:
                     mid=(a+b)/2;pending.extend([(a,mid,depth+1),(mid,b,depth+1)])
                     continue
                 leaves+=1;raw_max=max(raw_max,raw);lift_max=max(lift_max,lift)
@@ -98,6 +110,7 @@ def main():
              center=center,center_differential_upper=upper(lift_max),raw_upper=upper(raw_max),
              threshold=float(threshold),auxiliary_below_threshold=failed==0,failed_leaves=failed,
              leaves=leaves,worst=worst,first_failures=first,
+             exact_inverse_chart_degree=chart_degree,weighted_spans=weighted_spans,
              seconds=time.monotonic()-started)
     args.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
     print(json.dumps(out),flush=True)

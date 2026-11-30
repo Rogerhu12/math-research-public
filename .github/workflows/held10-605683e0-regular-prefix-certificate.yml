@@ -26,7 +26,7 @@ jobs:
     env:
       VARIANT: ${{ matrix.variant }}
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 9ad7d59fa45f82d169cdab72be8a8d49baf1356d
+      RULES_READ: 9cc6c1205cb9462ae70c6738afd19f924a815003
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -110,7 +110,7 @@ jobs:
           path: ${{ runner.temp }}/regular-prefix
           if-no-files-found: warn
           retention-days: 90
-      - name: Tighten unresolved q120 metric enclosures while keeping the same complete field
+      - name: Keep the angular chart dependence in the complete fixed-g metric bound
         run: |
           python - <<'PY'
           import hashlib,json,os,pathlib
