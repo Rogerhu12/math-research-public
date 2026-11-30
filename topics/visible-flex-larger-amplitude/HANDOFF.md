@@ -89,8 +89,8 @@ root于2026-11-30T12:01:49.567276+00:00在公共Actions临时partial sparse clon
 - **R1167。** 两整角运动帽collar跨真实flat/负K界面，强C²全相等距并接8条2.00长负K出口；深肩若两刚翼夹持，真实材弦给有限宽度障碍，不能只缩条。全2.85道/角隙/共同turn未付。
 
 - **R1168。** 同R1152g两中心横矩逐全角真解，整中环/两转帽三Gram行与全径行精确，held>1.83；有限高频费用实付，小准备弯有.87管，宏场全II/reach与其余角行仍欠。
-<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 2c36dc1f7379c9697f04f88f0d31887453c76054
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 9bf62a77d53986dc96072351c171c814af1dee2e
 
 - **R1170。** 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull db8ee367c806a57dab6e4b9e4cf9828a99f1b2e5
+<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 614211df742bd222b9d06fdfb0367134bba87d4e
