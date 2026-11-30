@@ -1,7 +1,40 @@
 'use strict';
 // Certified fitted B-spline on the actual clamped mesh. The Python producer
 // converted every span's extraction weights with exact rational arithmetic.
-function fittedSpline(K,field,L,nu,centerOnly=false) {
+// The bank is local to one proof mesh. Only add() can read its packed values.
+// Its frame is the physical 3-fold cylindrical R/Z-cos, T-sin frame and
+// every midpoint is (j+1/2)*pi/(3*nu), both for centre and interval jets.
+function fittedAngles(K,nu) {
+ const harmonics=new Map(),branches=new Map();
+ function harmonic(k){
+  if(harmonics.has(k))return harmonics.get(k);
+  const sine=new Float64Array(nu),cosine=new Float64Array(nu);
+  for(let j=0;j<nu;j++){
+   const [s,c]=K.sincos(K.scale(k*(j+.5)/nu,K.pi));
+   if(Math.max(s[1]-s[0],c[1]-c[0])>5e-10)throw Error('angular coefficient enclosure');
+   sine[j]=(s[0]+s[1])/2;cosine[j]=(c[0]+c[1])/2;
+  }
+  const row=[sine,cosine];harmonics.set(k,row);return row;
+ }
+ function add(y,weight,k,axis,order){
+  const key=9*k+3*axis+order;
+  let branch=branches.get(key);
+  if(!branch){
+   const tangential=axis===1,sine=tangential?order!==1:order===1;
+   branch={values:harmonic(k)[sine?0:1],negative:tangential?order===2:order!==0};
+   branches.set(key,branch);
+  }
+  const t=branch.values;
+  if(branch.negative){for(let j=0;j<nu;j++)y[j]+=weight*(-t[j])}
+  else{for(let j=0;j<nu;j++)y[j]+=weight*t[j]}
+ }
+ return Object.freeze({kernel:K,nu,offset:.5,frame:'RZcos-Tsin-3k',add,
+   counts:()=>({harmonics:harmonics.size,signed_branches:branches.size,
+                midpoint_enclosures:harmonics.size*nu,stored_binary64_values:2*harmonics.size*nu})});
+}
+
+function fittedSpline(K,field,L,nu,centerOnly=false,angles=null) {
+ if(angles&&(angles.kernel!==K||angles.nu!==nu||angles.offset!==.5||angles.frame!=='RZcos-Tsin-3k'))throw Error('Different packed angular grid or physical frame');
  const {pt,dec,add,sub,mul,div,scale,hull}=K,one=pt(1),zero=pt(0),[n,M]=field.space;
  const keys=[[0,0],[1,0],[0,1],[2,0],[1,1],[0,2]];
  if(n!==field.mesh.length-1||n!==field.bernstein.length||field.mesh[0]!==0||field.mesh[n]!==1)throw Error('mesh dimension');
@@ -31,7 +64,7 @@ function fittedSpline(K,field,L,nu,centerOnly=false) {
   if(y<1&&1-x>1e-12){const w=div(sub(pt(y),pt(x)),sub(one,pt(x)));c=split(c,Math.min(1,Math.max(0,w[1])))[0]}
   return c.reduce((v,row)=>row.map((q,k)=>hull(v[k],q)));
  }
- const trig=Array.from({length:M+1},(_,k)=>Array.from({length:nu},(_,j)=>{
+ const trig=angles?null:Array.from({length:M+1},(_,k)=>Array.from({length:nu},(_,j)=>{
   const [s,c]=K.sincos(scale(k*(j+.5)/nu,K.pi)),sx=(s[0]+s[1])/2,cx=(c[0]+c[1])/2;
   if(Math.max(s[1]-s[0],c[1]-c[0])>5e-10)throw Error('angular coefficient enclosure');
   return [sx,cx];
@@ -60,6 +93,7 @@ function fittedSpline(K,field,L,nu,centerOnly=false) {
     // half-cell variation. k=0 has identically zero positive angle derivative.
     er[ax]+=w*(r+(1e-9+(centerOnly?0:K.U[1]*m/(2*nu)))*abs(box));
     const weight=c*w;
+    if(angles){angles.add(y[ax],weight,k,ax,b);continue}
     for(let j=0;j<nu;j++){
      const [s,z]=trig[k][j];
      const v=ax===1?(b===0?s:b===1?z:-s):(b===0?z:b===1?-s:-z);
@@ -167,4 +201,19 @@ if(typeof module!=="undefined"&&require.main===module){
   paid_bounds:out.paid_bounds,receipt:hash(fs.readFileSync(output))}));
  if(!out.geometry_complete)process.exitCode=1;
 }
-if(typeof module!=="undefined")module.exports={fittedSpline,consume};
+function compareFittedAngles(K,fields,L,nt,nu,i){
+ const angles=fittedAngles(K,nu),results=[];
+ for(const [role,field] of fields)for(const center of [false,true]){
+  const start=Date.now(),legacy=fittedSpline(K,field,L,nu,center)(i,nt),middle=Date.now();
+  const packed=fittedSpline(K,field,L,nu,center,angles)(i,nt),end=Date.now();
+  let compared=0;
+  for(let a=0;a<6;a++)for(let axis=0;axis<3;axis++)for(let j=0;j<nu;j++)for(let edge=0;edge<2;edge++){
+   const old=legacy[a][axis][j][edge],value=packed[a][axis][j][edge];
+   if(!Number.isFinite(old)||!Object.is(old,value))throw Error('Packed fitted interval disagrees: '+[role,center,i,a,axis,j,edge,old,value]);
+   compared++;
+  }
+  results.push({role,center,compared,legacy_ms:middle-start,packed_ms:end-middle});
+ }
+ return {nt,nu,i,results,legacy_midpoint_enclosures:fields.reduce((n,entry)=>n+2*(1+entry[1].space[1])*nu,0),...angles.counts()};
+}
+if(typeof module!=="undefined")module.exports={fittedSpline,fittedAngles,compareFittedAngles,consume};
