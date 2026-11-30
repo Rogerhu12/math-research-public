@@ -127,7 +127,7 @@ jobs:
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           request=json.loads((r/"ascending-nested-request.json").read_bytes())
-          if request["kind"]!="true_tenth_grid" or type(request["steps"]) is not int or not 1<=request["steps"]<=20:
+          if request["kind"]!="actual_31b3_full_sparse_position" or type(request["steps"]) is not int or not 1<=request["steps"]<=20:
               raise ValueError("The actual physical task is unspecified")
           if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",request["recipe"]):
               raise ValueError("The replay must be a recorded scalar-control JSON")
