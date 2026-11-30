@@ -51,9 +51,9 @@ root于2026-11-30T10:14:25.388022+00:00在公共Actions临时partial sparse clon
 
 - **142新厚双道完整入口。** [全部源/控制](computations/run142-thick-dwell-spatial-spheres-delivery.json)、[原请求](computations/run142-thick-dwell-spatial-spheres-request.json)由本条普通main提交触发；新R1151唯一初g/5图、全三Cartesian场及.1D原门。三家原18训练/9冻结+9独立同grefit、207相/21整mesh全保；数值run/原source/PID/exit待实际元数据，未称已返或继承订正后全管。
 - **143真平行壳完整入口。** [全部源/控制及旧prepared库存](computations/run143-r1152-moving-parallel-thick-spheres-complete-delivery.json)、[原请求](computations/run143-r1152-moving-parallel-thick-spheres-request.json)随本条普通main触发；新R1152唯一初g，完整三Cartesian场/原开握/全三行二形、两唇、两符号法球/碰撞/整网。三家18/9+9/207/21不减；run/source/PID/exit待实读，旧窄143未跑。
-<!--run142-thick-dwell-spatial-spheres-travelling-front-->142 [实测](notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json) 双README真pull 3a433e3b6753e1e95169ac96832405b1eeae28dd
 <!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 16ab35682f0b8fcaed0766ea61c45dcad9f33512
 <!--run142-thick-dwell-spatial-spheres-distributed-corrugation-->142 [实测](notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json) 双README真pull 801c53918238e99457b34c17e7f342382b77d5ac
 <!--run142-thick-dwell-spatial-spheres-alternating-twist-->142 [实测](notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json) 双README真pull ab0a31cb7f4d4fd4a302a491644b076e75ee17e9
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 0cd7f0f48d344001307a8a28582fd88080af7b60
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 86a70e614fc50a376c0f9c4ab008fe0b1c5f4799
+<!--run142-thick-dwell-spatial-spheres-travelling-front-->142 [实测](notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json) 双README真pull 52e8075ece1ce777e6564cdd22b1647efe1a16b7
