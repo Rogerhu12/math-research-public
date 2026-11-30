@@ -1,0 +1,15 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "workflow_commit": "5d7d79e39401b7aefa3c2017034f164b5ea7b1eb",
+  "reconstruction_source_commit": "41ece2da3582003af3ae0e95dc9f68c4fe2c63e8",
+  "new_source_reference": "immutable GITHUB_SHA of this triggering commit",
+  "successful_real_marked_fixture_run": 46331978714,
+  "successful_real_marked_fixture_job": 141563668558,
+  "purpose": "Recover the actual whole peak chain using its original source, then switch only the new solver and consumer to real full-position marked two-rim directions; retain each complete target, physical ancestry and actual final coefficients for their own full-domain proof.",
+  "physical_outer_levels": 2,
+  "inner_steps": 12,
+  "actual_peak_sites": 112,
+  "read_existing_proofs_independently": true,
+  "do_not_assign_unseen_previous_final_identity": true,
+  "no_artifacts": true
+}
