@@ -49,13 +49,11 @@ Green四源读取完整三层真boost，半径与两个球角都由同一新全X
 原λ4 D<2.682/τ=.2682；原170/宽182及硬锁限定排除沿open/notes，0全门。弱g ε1/4096另选D<2.696/τ=.2696，真153官档15422437212独η1.720237/κτ25.999562；三层重选shear旧q倍率0后121（官档15425197472），再真加88（官档15427934574/1431397519114ns），末独η.458810/κτ2.18277/球2.11117，中途κτ12.433@.8，0全门。全部旧源、峰/费/反标与嵌套范围沿结果索引，不重做/不跨g合步。
 
 
-单谐/固定生成元、固定单Cartesian材料坐标的精确刚性及定性正隙已刊[结果索引](results-2026-11-30-continuation.md)；无1e−6数值，未排当前非交换/高谐波/全XYZ。
+[新厚转带闭族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)另选初g，L=.78/r=.212/R=.105/σ=2⁻³⁰/a0=.03，严格D<.993、全时reach≥.102、δmat>.313、δE>.10；母η>1.1。完整中央开带反标仅|y|≤.008全Gram精确，整肩/侧未成；弱1/4相位短路已排指定小修类。
 
-[新厚转带闭族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)另选固定初g，L=.78/r=.212/R=.105/σ=2⁻³⁰/a0=.03，同族严格D<.993、全时reach≥.102、δmat>.313、δE>.10；母形应变>1.1，尚须完整同g修形，未完成。
+强弯[真103/1089](notes/2026-11-30-r938-103-working-changes-on-the-direct-strong-turned-strip.md)官档15428856542/171671660376ns，独η1.11962/κτ1.09936/球1.03286，0全门。上尾释放首run46526356554因expjet导入拼名失败，0科学/无档，旧q不变。新Morse证明：两tip固定且中央分隔圈距母≤.180迫负K质量≥.064π>.06π，只排精确同g的此类。
 
-[完整中央开带等距反标](results/R938-a-full-isometric-material-band-on-the-turned-strip.md)保持该厚母族全像/reach，同固定初g上|y|≤.008全时三Gram精确、δmat>.383；仅弯.03→.10仍有δE>0。肩/侧/时变y的全g尚待实际XYZ修，不当完成。
-
-强弯[真103/1089](notes/2026-11-30-r938-103-working-changes-on-the-direct-strong-turned-strip.md)官档15428856542/171671660376ns，独η1.11962/κτ1.09936/球1.03286，0全门。[上尾原硬锁长度矛盾](results/R938-releasing-the-two-upper-tail-patches-of-the-direct-turned-strip.md)后7源直接接真103、原71窗+71释放补窗，τ=.0993，同g保四真材料点，端切/弦全部导；不开旧硬锁族。弱1/4相位短路/.28限制已证，未运行。
+[真实全环境剪切](results/R938-an-ambient-shear-releasing-the-central-circle-with-a-separate-image-diameter-bound.md)移中央>.25，使其凸包穿tip连线，四幅点仍固定；全时闭嵌入且初g不变。末剪像D<.774，再加≤.100实残差仍δE>.007、δmat>.313；reach/全部g重新解。8源直接接103，修真expjet导入、测闭域有号Gauss面积/负K质量/多完整分隔圈支持及三Gram/双球；不跑已知小修硬类。弱1/4相位短路/.28限制沿原结果。
 
 [整转平移新g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)：D0<.600、母reach≥.066、母δmat>.205/δE>.043，同g全侧仍开。run46523153388[真123/988](notes/2026-11-30-r938-the-first-123-real-space-updates-of-the-translating-turn.md)，官档15429211465/642625446142ns，钟.5，末独η11.24028/κτ2.58689/球1.38167，0全门。旧两个像径硬点的材料短路<.636却末弦>.686，已排。10源接真q改τ=.0600，释放此二点只保下部材料幅二点；末真弦目标(.604,min(.635,route−.0006))，360侧路/所有新独峰和反角入口同读。非平面/非中心闭纬与全XYZ自由。单右整硬帽+左下幅点已由整平尾ruling给>.815/<.636精确矛盾；当前右帽有真XYZ列仅保一幅点，未被排。真测地/Parseval及传播不冒1e−6界。两原母像任意重标仍精确不等距：强弯负K质量.06π→2π；整转K<0到K>150的内距>.275→<.007。全XYZ改变像未排，纯登记只得定性正隙。
 

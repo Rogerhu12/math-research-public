@@ -186,7 +186,7 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 [同一个完整平滑闭族的厚度与两位移](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)：显式共同材料M和真位置，端锥/距离投影、短弦Hessian/长弦转移证明全过程reach≥.102，D0<.993，δmat>.313、δE>.10。新g为a0=.03初形诱导，σ=2⁻³⁰的C⁴全域hinge；不继承原λ4/weak任何数值或费用。原母形三Gram误差>1.1，须真实空间修形并在同g继续至完成精度；几何三条件已证不等于等距完成。
 
-[整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，同全XYZ修侧墙/帽；纯重标及两硬像点短路已排。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
+[整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，同强弯剪切续103；平移全XYZ，硬像点/重标已排。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
 
 新静环真14+11步冻结g2192937a…，九源补缺读后同25态全XYZ/两时弦续算。独立中轴θ1.54盘D<5.70/材料>1.71、硬领距>1.14，整桥另选新g实算。厚圆壳Möbius大滑标已证共同η>.998，不付小修坏种；800b旧0不重扫。
 
