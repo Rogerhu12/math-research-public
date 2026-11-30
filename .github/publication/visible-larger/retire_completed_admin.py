@@ -48,7 +48,17 @@ def check(repo,item,head,when,p):
     named=item["_retired_admin_rows"]
     baseline=proof["evidence"]["actual_pull"]["head"]
     if p.call(repo,"merge-base","--is-ancestor",baseline,head,safe=False).returncode:
-        p.call(repo,"fetch","origin",baseline)
+        # The publisher starts with a shallow partial clone. Fetching a baseline
+        # object alone does not reconnect the shallow boundary above that object.
+        # Extend actual main commit ancestry; keep blob filtering and the same
+        # final is-ancestor condition and all current-reference checks below.
+        depth=64
+        while p.line(repo,"rev-parse","--is-shallow-repository")=="true":
+            p.call(repo,"fetch","--filter=blob:none","--deepen="+str(depth),
+                   "origin","refs/heads/main")
+            if not p.call(repo,"merge-base","--is-ancestor",baseline,head,safe=False).returncode:
+                break
+            depth*=2
         if p.call(repo,"merge-base","--is-ancestor",baseline,head,safe=False).returncode:
             raise ValueError("The complete read-only administrative census is not an ancestor")
     old,links=p.nav_tree(repo,baseline)
