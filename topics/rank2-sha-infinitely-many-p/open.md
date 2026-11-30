@@ -479,3 +479,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：固定137四次扭曲族的两奇支秩至多一**：y²=x³−2^e137²x（e=1,3）及真实2-isogeny对偶，因2^34≡−1(mod137)排尽含137平方类；原/对偶下降像≤4与≤2，严格指数积4·2^rank迫rank≤1。故这两支不能提供完成标准要求的rank≥2对象。 [完整证明](results/R1082-odd-gaussian-quartic-rank-bound.md)。
+
+
+**R1084：深一全迹成本与原循环线的严格湮灭边界**：单τ对原cyclic M无Hom且Ext¹=O/(ζ−1)；真W/full split norm/full wild trace/p²读q_p(2)−1。整中心A使深格总p⁴后单位，却在原M字面0。原K1非对角变动确回split covector；Gee/LW/IMT给389p⁴q²正号原残余partner，仍欠原绝对非中央量非零。 [完整证明](results/R1084-integral-depth-one-tests-and-annihilator.md)。
