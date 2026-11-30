@@ -1,0 +1,54 @@
+name: R940 select a positive radial metric and actual spatial shape
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_released_radial_three_component_metric_and_shared_spatial_cones.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_select_a_complete_positive_radial_metric_and_an_actual_spatial_shape.py'
+      - '.github/workflows/visible-r940b-select-new-radial-material-on-the-retained-physical-world.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the actual zero-update spatial and two-coordinate solve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-real-seven-shape-with-fixed-donor"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15389730098/zip" -o "$p/parent.zip"
+          echo '5eec5cb0007e830eee3ff7349e26e54332cfaf6bed7c7f21cc3186ca66fb251c  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Measure fixed-B bias and adjust shape with a candidate radial target
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_select_a_complete_positive_radial_metric_and_an_actual_spatial_shape.py "$RUNNER_TEMP/r940b-real-seven-shape-with-fixed-donor" "$RUNNER_TEMP/r940b-radial-design-result"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-radial-material-design-and-actual-spatial-state
+          path: ${{ runner.temp }}/r940b-radial-design-result
+          if-no-files-found: warn
+          retention-days: 7
