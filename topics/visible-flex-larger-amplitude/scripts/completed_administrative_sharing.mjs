@@ -5,11 +5,17 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const digest=(algorithm,bytes)=>crypto.createHash(algorithm).update(bytes).digest('hex');
 const git=(...args)=>execFileSync('git',args,{maxBuffer:100000});
-const get=(root,parts)=>parts.reduce((v,key)=>v[key],root);
+const get=(root,parts)=>parts.reduce((v,key)=>{
+  if (v && v.ended_admin_rows) {
+    const [schemas,rows]=v.ended_admin_rows, [kind,...cells]=rows[key];
+    return Object.fromEntries(schemas[kind].map((name,i)=>[name,cells[i]]));
+  }
+  return v[key];
+},root);
 export function restoreCompletedAdministrativeSharing(doc) {
   const binding=doc.completed_administrative_sharing;
   if (!binding) return doc;
-  if (binding.schema!=='ended-publication-audit-whole-value-sharing-v1') throw new Error('Unrecognized sharing scope');
+  if (!['ended-publication-audit-whole-value-sharing-v1','ended-administrative-audit-whole-value-sharing-v2'].includes(binding.schema)) throw new Error('Unrecognized sharing scope');
   const active=new Set(), originals=new Map();
   function expand(value,root=false) {
     if (!value || typeof value!=='object') return value;
@@ -24,7 +30,7 @@ export function restoreCompletedAdministrativeSharing(doc) {
     if (Object.keys(value).length===1 && value.ended_admin_original) {
       const record=expand(get(doc,value.ended_admin_original));
       if (!originals.has(record.git_blob_sha)) {
-        const ref=record.restore_commit+':'+record.path;
+        const ref=(record.restore_commit || record.source_commit)+':'+record.path;
         if (!(record.bytes>0 && record.bytes<100000) ||
             git('rev-parse',ref).toString().trim()!==record.git_blob_sha ||
             Number(git('cat-file','-s',ref))!==record.bytes) throw new Error('Original metadata changed');
@@ -34,6 +40,14 @@ export function restoreCompletedAdministrativeSharing(doc) {
         originals.set(record.git_blob_sha,JSON.parse(raw));
       }
       return originals.get(record.git_blob_sha);
+    }
+    if (Object.keys(value).length===1 && value.ended_admin_rows) {
+      const [schemas,rows]=value.ended_admin_rows;
+      return rows.map(([kind,...cells])=>{
+        const keys=schemas[kind];
+        if (!keys || keys.length!==cells.length) throw new Error('Administrative row width differs');
+        return Object.fromEntries(keys.map((key,i)=>[key,expand(cells[i])]));
+      });
     }
     if (Array.isArray(value)) return value.map(v=>expand(v));
     return Object.fromEntries(Object.entries(value).filter(([key])=>!root || key!=='completed_administrative_sharing').map(([key,v])=>[key,expand(v)]));
