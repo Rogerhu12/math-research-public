@@ -1,0 +1,48 @@
+{
+  "scope": "Exact rational inequalities, displays rounded; cut only. No nonlinear tail or join is inferred.",
+  "archive_run": 46289401719,
+  "archive_artifact": 15328869956,
+  "prefix_sha256": "8281b52b7fb6e6ee690a71421c0da92e4a575ffec6d5c96e0131bee32eac5252",
+  "independent_trace_sha256": "ea0b6c1f98184b6f3d6b24bc0471b3fa92e7ff356659fc37e01347888d8f05fc",
+  "worker_summary_sha256": "f0daead26efb94eb7b6da739cbe5e24ce58adca393d9872a833f1e57754010ae",
+  "R127_cut_receipt_sha256": "157a942cbc422e348347fb48802bcd1feab9b8dfacfbbff075eaa0eddab2ef87",
+  "mean_z_s": "5925978151124211/72057594037927936",
+  "rows": {
+    "worker": {
+      "P_max": 0.23503048737718885,
+      "Pt_max": 0.5779567712997679,
+      "S_min": 0.9996464682880207,
+      "free_L0": {
+        "A_min": 0.6963010766636815,
+        "D_min": 0.9834731872218918,
+        "remainder_abs_max": 0.02578924965106872,
+        "minus_point_mean_upper": -0.20141431949456218,
+        "plus_point_mean_lower": 0.15219373560330518
+      },
+      "fixed_prefix_jet": {
+        "A_min": 0.8793421008129234,
+        "D_min": 0.9923800857964757,
+        "nonmean_A_l1_upper": 0.15193557301821867,
+        "ur_abs_upper": 0.11689362638137395
+      }
+    },
+    "unremeshed_signed_prefix": {
+      "P_max": 0.23503048737718962,
+      "Pt_max": 0.5779567712998186,
+      "S_min": 0.9996464682880207,
+      "free_L0": {
+        "A_min": 0.6963010766636811,
+        "D_min": 0.9834731872218906,
+        "remainder_abs_max": 0.025789249651072925,
+        "minus_point_mean_upper": -0.2014143194945578,
+        "plus_point_mean_lower": 0.15219373560327168
+      },
+      "fixed_prefix_jet": {
+        "A_min": 0.8793421008129059,
+        "D_min": 0.9923800857964757,
+        "nonmean_A_l1_upper": 0.15193557301823618,
+        "ur_abs_upper": 0.11689362638137395
+      }
+    }
+  }
+}

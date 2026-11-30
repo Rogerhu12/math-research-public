@@ -1,0 +1,42 @@
+{
+  "scope": "Full t=1 physical cut, known 24 nonmean slopes, adjusted scalar mean; finite-M root; no propagated tail.",
+  "cut": {
+    "r": 0.30000000000000004,
+    "w": 0.08000000000000027,
+    "E": 1.0064
+  },
+  "grid": {
+    "modes": 24,
+    "quadrature": 384
+  },
+  "rows": {
+    "original_worker": {
+      "frozen_prefix_L0": 0.031277673831142216,
+      "native_mean_residual_before": -7.794556666773644e-12,
+      "native_uncorrected_A": 0.91020638204048,
+      "native_uncorrected_D": 0.9927873775178732,
+      "corrected_L0": 0.031277673838690734,
+      "corrected_minus_original_u_r": 6.038813893383141e-13,
+      "mean_residual_at_corrected_cut": 0,
+      "reinserted_native_rel_root": 2.882192218251564e-16,
+      "reinserted_A": 0.9102063820480286,
+      "reinserted_D": 0.9927873775177322,
+      "reinserted_S": 0.9997496879948496,
+      "inferred_momentum_digest": "ed596ef43496b560bf1300191a878e6edb1040baeb39310adcbed0d28a7d48c3"
+    },
+    "unremeshed": {
+      "frozen_prefix_L0": 0.031277673831142216,
+      "native_mean_residual_before": -7.794556666773644e-12,
+      "native_uncorrected_A": 0.9102063820405097,
+      "native_uncorrected_D": 0.9927873775178732,
+      "corrected_L0": 0.03127767383869073,
+      "corrected_minus_original_u_r": 6.038808342268018e-13,
+      "mean_residual_at_corrected_cut": 0,
+      "reinserted_native_rel_root": 2.401826848543195e-16,
+      "reinserted_A": 0.9102063820480581,
+      "reinserted_D": 0.9927873775177322,
+      "reinserted_S": 0.9997496879948496,
+      "inferred_momentum_digest": "e60b92ad32ad5938b36943b23b8471f61136be5bd30347232fb121621352d397"
+    }
+  }
+}
