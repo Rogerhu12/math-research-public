@@ -9,3 +9,5 @@
 - [R1218](R1218-a-gaussian-area-condition-at-the-genuine-round-planar-collar-an-endpoint-correction-for-the-metric-and-an-exact-one-sided-positive-curvature-continuation.md)：全圆领C² Gauss面积条件、度量端点修正与真实单侧正K解；局部不冒整肩。
 
 - [R1219](R1219-two-protected-tangent-planes-give-an-intrinsic-shortcut-on-the-original-low-ellipse-sphere.md)：原低腰/圆领布局全空间也有ε>.34正底，真实改高度/端姿继续。
+
+- [R1220](R1220-a-tall-closed-ellipse-sphere-preserves-every-intrinsic-distance-in-its-protected-waist-through-a-quarter-period-material-motion.md)：新厚高腰闭球全保护腰成对内距真不变；同场reach/幅度齐，waist–cap/full Gram仍须空间修正。

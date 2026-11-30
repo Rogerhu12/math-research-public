@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T20:43:49.949377+00:00在公共Actions临时partial sparse clone真实git pull --rebase至33761b66028b4afabf41462e09e0631d3dc9652e；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T20:43:58.575540+00:00在公共Actions临时partial sparse clone真实git pull --rebase至f6a70b9bdd8d8a1918ec7fe16bccf2730772b3b4；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，δmat=max_t min_A∈E(3) max_p|Ft(p)−AF0(p)|≥.2D（计材料滑移、扣含反射整体配准），δE>0；全t reach≥.1D，whole relative metric≤1e−6；同g/参/全t真加密至机器/原容差、多相整mesh。作者已删H/δhold，历史旧比值不能直接重命名。
 
@@ -194,3 +194,5 @@ root于2026-11-30T20:43:49.949377+00:00在公共Actions临时partial sparse clon
 - **R1217。** 整t误差=静态全角相对同g；原种子任角无关SPD floor>.996。拟合词的幅度/形状商及同词未标体全法管→全phase transfer条件证明；18141B core完整。全g/真拟合tube未付，旧H=.20预备未启。
 
 - **R1218。** 全Gauss图degree排C²平圆领的非零线性K；改alpha末basis去该项，Q4<0有实际s^(5/2)准确局部延拓。有限分片解析exact只能旋转，不外推任意C²极限；全肩未解。
+
+- **R1220。** 真新H1.255/R.498闭体D<4.911、全tube>.496、δmat≥1/E3>0；整腰每对标号全壳内距exact不变，9513B新源。waist–cap center仍有真距离差，未全g；155三坐标/新g独立准备，不借种子管给拟合词。
