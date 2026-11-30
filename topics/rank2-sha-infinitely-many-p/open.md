@@ -497,3 +497,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原四阶标记固定全conductor-p商的Jacobi坐标及真实二边**：u=h0(−x/y)、u(T4)=1，v_H=Norm_Hu使h(E/H,ωV)=h0Δ_H；真实(1+i)箭满足c_H⁴=λ_H²−4、λ′c_H²=−2λ_H。原代数/Honda差δ_H=−ρ_H e_H的首ρ_H²系数由Lagrange算为显式p单位，故λ_H为真实uniformizer；不替代完整c0上界。 [完整证明](results/R1082-marked-global-jacobi-coordinate.md)。
+
+
+**R1082：原标记参数生成Gaussian conductor-p环类域且全范数恰为−p**：b_H=Δ_H²在M/K次数(p+1)/2，全CM及唯一p位作用精确；division polynomial在三个2-torsion点的递归给N(b_H)=−p。potential-good模型上translation恒等式付所有ℓ≠p处单位，故J_H=b_H^((p+1)/2)/p是全局单位，J_H−1是实际uniformizer。并未得到原完整c0的上界。 [完整证明](results/R1082-marked-ring-class-norm-unit.md)。

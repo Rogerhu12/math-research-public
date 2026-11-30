@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 c6d11e26d68e59ba76cfa11ff6421e6cdd694876；私库 22700fd42e83cec123d038da2b188b582af74efa；2026-11-30 07:14:54 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 07:14:44 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 dedb2c3743a8cc0d7f32063148b37426a9e8eb31；私库 3f9b465e530dbfcca9a381b707243ab034db22d8；2026-11-30 07:16:15 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 07:16:10 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前主攻：固定E137同一原整量
 
@@ -30,6 +30,8 @@ E:y²=x³−137²x。rank≥2及原所有strict/FS由[双惰第二除法](result
 
 [原标记Jacobi坐标](results/R1082-marked-global-jacobi-coordinate.md)：u=h0(−x/y)、u(T4)=1；全H的v_H=Norm_H u固定尺度，h(E/H,ωV)=h0Δ_H。真实(1+i)二边给c_H⁴=λ_H²−4、λ′c_H²=−2λ_H；δ_H=−ρ_H e_H，e_H首ρ²系数由Lagrange显式单位，故λ_H是真uniformizer。不能把此首项当完整Coleman trace上界。
 
+[原环类全范数](results/R1082-marked-ring-class-norm-unit.md)：b_H=Δ_H²生成Gaussian conductor-p环类域M，deg=(p+1)/2、唯一p位。真实division polynomial给N_M/K(b_H)=−p，potential-good模型和u(P+S+)u(P)=−1付所有ℓ≠p处单位。因此b_H生成p上唯一素理想，J_H=b_H^((p+1)/2)/p为全局单位，J_H−1是同局部uniformizer；非原trace上界。
+
 ## 固定theta与已封旧路
 
 原Taylor/Hurwitz–Bernoulli全整三chart已付，但真Hecke差分非恒例阻整性/增长反证；球向量Λ(v)=5/6阻smooth第三除法。E274/conductor8、同CM框三vertical theta全depletion已付，二阶log〈t〉B′独立非零未付。两奇Gaussian quartic由双2-isogeny降得rank≤1，不能拼rank2四字符族。完整公式、边界及文件链接均在[前H](HANDOFF-before-marked-jacobi-global-traces-20261130.md)及results/open/索引，勿重做。
@@ -37,7 +39,7 @@ E:y²=x³−137²x。rank≥2及原所有strict/FS由[双惰第二除法](result
 ## 原E389 mixed与深层实际返回
 
 [奇二阶](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)、[原−7tester](results/R1082-classical-minus-seven-split-heegner-single-test.md)付全usual/strict、P1=0/负Sel=1及bad⇒Pq∈X²kerN；p²-unit、split深四/两矩、惰p准典范全层等在前H。
-[原mixed p²q](results/R1084-mixed-p-squared-fermat-moment.md)：p为E389 SS且split K−7；真p面−(p−1)旧面，先杀Dq,DqDt再下降DpDq。positive strict于p,q及新t全FS给Z∈pE(Hp²q)；e=p(p−1)<p²−1给log(pE)=p m。Cartier μ|pZp∈pW、A_p阶(p−1)/p及真实父点j(a_i)均保，logZ=A_pM0−pM1 modp m。依次M0,M1 modp零；未付M1非零，也不称这些研究p已知无穷。
+[原mixed p²q](results/R1084-mixed-p-squared-fermat-moment.md)：E389 SS且split K−7，p面−(p−1)旧面；bad先杀Dq,DqDt，positive strict于p,q及新t全FS给DpDqY∈pE。e=p(p−1)<p²−1使log(pE)=p m；完整logZ=A_pM0−pM1含各父点j(a_i)，依次M0,M1 modp零。研究p无穷及M1非零均未付。
 
 [深一整测试](results/R1084-integral-depth-one-tests-and-annihilator.md)：原M=O[P¹(Z/p²)]到单深一τ无Hom，Ext¹=O/(ζp−1)。真W、全split norm和全wild trace分别付p/(ζ−1)、p、p，完整trace/p²读q_p(2)−1；中心类A再付p²给深格p⁴单位，**同一A在原M严格0**，禁借此返回。非对角K1变动真读−(B22−B11)/2。Gee/LW/IMT付实际weight2 level389p⁴q²、原残余/全部原型/根号+，不称L非零。
 [原radial非中央回返](results/R1084-original-radial-noncentral-return.md)：i′/r′真split-normalizer等变，r′i′/p在A⁻为可逆对称卷积，正确S+S0及U=(p−1)³/2。D⁻原odd和原λ全Heegner/Artin输入给λ(r′i′D⁻)/p²=−U M1 modm；绝对返回已付，含原λ的外向量独立非零仍欠。新6b1a214 global Igusa J/原Hodge类在审。

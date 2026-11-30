@@ -25,3 +25,6 @@
 
 - 2026-11-30 07:14:54 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原marked Jacobi参数和真实二边。根全审norm在T4的逐对归一、四二阶点及half点divisors、quotient微分缩放、两个quartic恒等式；复核Lagrange系数、v_j镜像、V_k(1)积式及高项modp不污染首ρ²。未把自由框或单线首项当主目标。H逐字归档后压缩已封theta路并保链接。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开c6d11e26d68e59ba76cfa11ff6421e6cdd694876、私库22700fd42e83cec123d038da2b188b582af74efa，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 07:14:44 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 07:16:15 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原marked Jacobi ringclass norm/unit。根核µ4 quotient与{H,iH}行动、用局部valuation证明全域生成、division polynomial递归符号和全norm−p、m偶数配对，以及ℓ=2也适用的potential-good竖除子消去。J_H−1首系数由上一条A3精确继承；未把global norm转作指定p位原L值的上界。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开dedb2c3743a8cc0d7f32063148b37426a9e8eb31、私库3f9b465e530dbfcca9a381b707243ab034db22d8，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 07:16:10 UTC；执行端均不可用，未执行成功。
