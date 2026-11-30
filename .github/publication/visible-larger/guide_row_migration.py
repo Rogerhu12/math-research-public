@@ -98,13 +98,89 @@ def restoring_namespace(repo,head,spec,p):
             if previous is missing: sys.modules.pop(name,None)
             else: sys.modules[name]=previous
 
+# The unchanged full reference census fixes file identities. Additional measured
+# members of exactly those same identities come from the separately fixed table.
+def scope_with_finished_measurements(spec,baseline,p):
+    descriptor=spec.get("additional_measured_member_scope")
+    if descriptor is None:
+        return baseline
+    if (spec.get("member_kind")!="keyed-measurement" or
+        descriptor.get("git_blob_sha")!="fbe473da2c5e41a1eaa5286cc11646fa61ebd563" or
+        descriptor.get("sha256")!="a9e3624be363a6e82b4ac8ca1d5e1a2fd4c8055488fdaaf36d5b536d588f5a67" or
+        descriptor.get("bytes")!=13615):
+        raise ValueError("unknown additional completed measurement declaration")
+    declaration=json.loads(p.source(descriptor))
+    extras={r[0]:r for r in declaration["rows"]}
+    if len(declaration["rows"])!=29 or len(extras)!=29:
+        raise ValueError("additional completed measurement scope differs")
+    combined=[]
+    for original in baseline["candidates"]:
+        r=extras.get(original[0])
+        if r is None:
+            combined.append(original)
+            continue
+        if (r[:4]!=original[:4] or str(r[4])!=str(original[4]) or r[6]!=original[5]):
+            raise ValueError("additional measured sections mix original fields")
+        members=list(original[6])
+        count=original[7]
+        for pointer,rows,gain in r[7]:
+            if (not pointer.startswith("/scientific_documents/") or re.search(r"~(?![01])",pointer)
+                or type(rows) is not int or rows<1 or type(gain) is not int or gain<1):
+                raise ValueError("invalid completed measurement member")
+            path=[key.replace("~1","/").replace("~0","~") for key in pointer[1:].split("/")]
+            if path in members:
+                raise ValueError("overlapping completed measurement declaration")
+            members.append(path)
+            count+=rows
+        combined.append(original[:6]+[members,count]+original[8:])
+    return dict(baseline,candidates=combined)
+
+
+def completed_admin_retirements(spec,repo,current,allowed,p):
+    recorded=spec.get("completed_admin_retirement")
+    if recorded is None:
+        return set()
+    commit="772ed0091daec870bf98a4d2c9e0f965cf1aa0ff"
+    parent="c68d37a6bf96799a9f36a891734821aa1e514019"
+    path=p.TOPIC+"notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json"
+    if (recorded.get("commit")!=commit or recorded.get("parent")!=parent or
+        recorded.get("path")!=path or recorded.get("git_blob_sha")!="3d8ffac48214b6f8250fda053089b75ec5b1dc9f" or
+        recorded.get("sha256")!="6732b19ec7711e5ad89dfe1100dce3f99d6338459fe87c3d2e9a6b2a3bbfef7d" or
+        recorded.get("bytes")!=39501):
+        raise ValueError("unknown finished administrative retirement")
+    for revision in (commit,parent):
+        p.four_history_commit(repo,revision)
+    if (p.file_at(repo,commit,path)!=recorded["git_blob_sha"] or
+        current.get(path)!=("100644",recorded["git_blob_sha"])):
+        raise ValueError("fixed retained source map differs")
+    document=json.loads(p.source(recorded))
+    rows=document["rows"]
+    prefix=document["paths_prefix"]
+    if (prefix!=p.TOPIC+"notes/" or len(rows)!=51 or
+        sum(r[1] for r in rows)!=662918 or
+        document["whole_classification"]["git_blob_sha"]!="e67813b124a9bdbfc1e5368fb6cc3646c7e4cf30"):
+        raise ValueError("published finished administrative identity map differs")
+    missing=set()
+    for r in rows:
+        name=prefix+r[0]
+        identity=("100644",r[2],r[1],r[3])
+        if allowed.get(name)!=identity or name in current:
+            continue
+        if p.file_at(repo,parent,name)!=r[2] or p.file_at(repo,commit,name) is not None:
+            raise ValueError("historical retirement is not the exact removed original")
+        missing.add(name)
+    if set(recorded["reviewed_missing_paths"])!=missing:
+        raise ValueError("complete reviewed historical retirement set differs")
+    return missing
+
+
 def install_guide_rows(repo,item,head,when,p):
     spec=item.get("guide_row_columns")
     if spec is None:
         return {}
     table=json.loads(p.source(spec["table"]))
     baseline=json.loads(p.source(spec["baseline"]))
-    rows,scopes,pools=complete_identities(table,baseline)
+    rows,scopes,pools=complete_identities(table,scope_with_finished_measurements(spec,baseline,p))
     recursive="exact_json_pointers" in table["columns"]
     keyed=spec.get("member_kind")=="keyed-measurement"
     if keyed and not recursive:
@@ -143,8 +219,9 @@ def install_guide_rows(repo,item,head,when,p):
     current,links=p.nav_tree(repo,head)
     if oldlinks or links or len(old)!=baseline["tracked_blob_paths"]:
         raise ValueError("complete tracked tree differs")
+    retired=completed_admin_retirements(spec,repo,current,allowed,p)
     for path,(_,oid,_,_) in allowed.items():
-        if current.get(path)!=("100644",oid):
+        if path not in retired and current.get(path)!=("100644",oid):
             raise ValueError("a reviewed historical index or record changed")
     words=[]
     for r in rows:
