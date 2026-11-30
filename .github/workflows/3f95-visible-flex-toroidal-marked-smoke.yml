@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
           mkdir "$RUNNER_TEMP/r395"
-          git archive df98b0a91b41e5c58d6ca6f4c36cbfcafa76750e "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive e50747ea20ae0cb9157e4f440d07bd3225fbfca7 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -68,12 +68,12 @@ jobs:
           set -euo pipefail
           cd "$S"
           sha256sum -c <<'CHECK'
-          c755a152b2673c1e1f3e0a305bd244d38a2c12e209a824c50b9bd2df116dc224  3f95_short_waist_cross_equator_actual_micro.py
+          a5ad7d435cd0ba80cd03d9e0a26eddbe22812efb686ec96a2c3e8b988ce70f63  3f95_short_waist_cross_equator_actual_micro.py
           8bf0d0bc5b43b8d2e79d5b44aa271ec55d99f3c2be39c3e5010bef0eaa42afc5  3f95_short_waist_rolled_cross_equator_chart.py
           eddcbc13c3335148bb78acae87a6082de3c83ace1b28829ad791411b3008c1b8  3f95_strong_waist_cooriented_full_seed.py
           CHECK
           python -u 3f95_strong_waist_cooriented_full_seed.py
-      - name: Fit four actual grids and invert on two independent material grids
+      - name: Free the equatorial intervals, fit four grids and invert at fixed labels
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_cross_equator_actual_micro.py" --spans 12 --modes 7 --steps 6
+          python -u "$S/3f95_short_waist_cross_equator_actual_micro.py" --spans 12 --modes 7 --steps 6 --six-anchors
