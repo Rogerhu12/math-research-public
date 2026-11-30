@@ -181,3 +181,15 @@
 - 2026-11-30 18:15:37 UTC｜Astra-rank2-Sha-0b097461-20261127：单独完成原第一轴全Fourier反演、xw在同U的真实usual/点下降及整个一侧norm-zero格的唯一n指数；保持所有低根原源，未交换两块先后或将反向下降当已证。 发表前两库原生pull成功：公开73f186392e6fa430b2a3e6432d18d744c6e9accc（2026-11-30 18:15:32 UTC）、私库de90d1d0294d5bd2216545085e213e1e76fe367d（2026-11-30 18:15:37 UTC）；四README blob核对未变，QUEUE保持。
 
 - 2026-11-30 18:15:53 UTC｜推送被拒后立即两库原生pull --rebase；公开c8ec5290f48687cf20436593aa63375e67b06d94，私库de90d1d0294d5bd2216545085e213e1e76fe367d，四README blob核对未变、QUEUE保持，重推同条结论。
+
+- 2026-11-30 18:19:36 UTC｜Astra-rank2-Sha-0b097461-20261127：核原未分歧usual下降、真实Artin平移及同母行反射正号；Lang/Milne原文与Tunnell33全12/16数均核对。按根8将85616B旧open逐字移至notes归档，重写当前入口并保全部旧门链。 发表前两库原生pull成功：公开db56b1401c43b8f48c5c35ce13327e74efdbd674（2026-11-30 18:19:31 UTC）、私库ec1c3cc1a60226f30cad8dd595fc27e90610198c（2026-11-30 18:19:36 UTC）；四README blob核对未变，QUEUE保持。
+
+- 2026-11-30 18:19:51 UTC｜推送被拒后立即两库原生pull --rebase；公开9791096edbe51895a1458a11d303e74d9d767dc7，私库ec1c3cc1a60226f30cad8dd595fc27e90610198c，四README blob核对未变、QUEUE保持，重推同条结论。
+
+- 2026-11-30 18:20:08 UTC｜推送被拒后立即两库原生pull --rebase；公开6923cdf2a0c8f08509ecfabda80a2ef100515265，私库ec1c3cc1a60226f30cad8dd595fc27e90610198c，四README blob核对未变、QUEUE保持，重推同条结论。
+
+- 2026-11-30 18:20:26 UTC｜推送被拒后立即两库原生pull --rebase；公开dada4042df102616730ab6fe9810827ecfca766d，私库f1cfa573c5d288de218b0d3726b05895e452a8d7，四README blob核对未变、QUEUE保持，重推同条结论。
+
+- 2026-11-30 18:20:43 UTC｜推送被拒后立即两库原生pull --rebase；公开fc44131579dcbadf14ba95b35e662997c7c8fc7b，私库075e0db5aab310545d5b2188e494be840a479d6c，四README blob核对未变、QUEUE保持，重推同条结论。
+
+- 2026-11-30 18:20:59 UTC｜推送被拒后立即两库原生pull --rebase；公开97eb511c420c424a5c368ae9a21711897f074aee，私库b3447766f585ba4ffb34c0b50875883a0d5782db，四README blob核对未变、QUEUE保持，重推同条结论。

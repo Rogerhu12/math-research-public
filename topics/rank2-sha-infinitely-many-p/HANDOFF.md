@@ -10,8 +10,8 @@
 [此前9953B完整H逐字归档](HANDOFF-before-original-fixed-k-packet-20261130.md)，含9754/9780B及此前全部逐字链、原输入与旧门。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
 
 最近成功实际pull --rebase：
-- 公开2026-11-30 18:15:49 UTC，main c8ec5290f48687cf20436593aa63375e67b06d94。
-- 私库2026-11-30 18:15:53 UTC，main de90d1d0294d5bd2216545085e213e1e76fe367d。
+- 公开2026-11-30 18:20:53 UTC，main 97eb511c420c424a5c368ae9a21711897f074aee。
+- 私库2026-11-30 18:20:59 UTC，main b3447766f585ba4ffb34c0b50875883a0d5782db。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 17:56恢复后重建两库blob:none/单main/depth1024/cone+sparse-index，现/dev/shm/rank2-{public,private}-worktree-20261130-1757；之后不截浅历史。
 故障期最后API读取（非pull）：公开 8f56986089e700b49118dc10cf5713a2820e8121；私库 5bbebfade18e099bd1d6b644d01be6258b75f87a；2026-11-30 17:55:39 UTC；四README blob未变、QUEUE保持。
@@ -25,7 +25,7 @@
 **D4：优先固定K的原二阶矩。** 原L=√−627p、K=√−33，N1双诱导/三非原全usualSha=0/两genus整单位已付；[两原Kato](results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)以实际全sum/加性log/PT给本原Z。[原Miller杯](results/R1082-actual-miller-functions-and-norms-for-the-study-prime-return.md)保同一原类，<a∪z2,P_c>=½a_L(rec b(P))、a∪z1=0；辅助Heisenberg不决定固定study。真2-factorBF/Hilbert稿待根审，不能用未付整frames。
 [真实改源](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)H^M=G_L(Mz)G_K(z)、M=8·137²；未平移源2/137双old恒零，AA/AB逐字保为关闭输入。原两独立倒置保全Euler/depletion，中央/一次/混合二次0，只两原纯轴；全部ℓ index、固定137全Gauss、真Schwartz full traces已付，非平均分母不丢。
 [纯L原完整比较](results/R1082-the-marked-original-pure-l-axis-and-its-two-integral-periods.md)：真全Pic重数4·16、2⁴原端、−1/ℓ全邻域、2 same-sign两半与137真测试经CFJ未平方seesaw，P0,L^M=−2⁴/(4·16ℓ)c[g]Θϑ^#Θ1^#；c固定非零有限集、Θϑ原整unit，bare二格仍欠。
-[固定K原包](results/R1082-the-original-split-trace-and-one-fixed-unweighted-k-packet.md)：19/p full split Fourier迹保全部s−1权支，裸端真实水平torus重标，137 nonsplitCartan原line付。四proper类逐点杀两类、余两类同Artin标相等；原bare=2Σ全部ℓ+1个h_K(z_*g_u)[rec u]，K/h/2/137/z_*全部固定、h_K(z_*)=0；与原P0,K同整理想。**该原完整discrete-log二阶矩非零未证。** 放宽辅助split条件、原反射正号及固定tame双theta新稿待审。
+[固定K原包](results/R1082-the-original-split-trace-and-one-fixed-unweighted-k-packet.md)：19/p full split Fourier迹保全部s−1权支，裸端真实水平torus重标，137 nonsplitCartan原line付。四proper类逐点杀两类、余两类同Artin标相等；原bare=2Σ全部ℓ+1个h_K(z_*g_u)[rec u]，K/h/2/137/z_*全部固定、h_K(z_*)=0；与原P0,K同整理想。**该原完整discrete-log二阶矩非零未证。** [真未分歧下降/原反射](results/R1082-unramified-usual-descent-and-the-fixed-row-reflection.md)：Néron恒等分量norm满、formal trace满及p′分量付任意未分歧p扩张usual下降；2/3原Artin自动0，其余真平移保留。j0²=−2的原137/2符号均+，母行u↦d/u，可整平移中心使原二阶恰Σh log²；仍欠非零。固定p0 tame双theta稿待审。
 
 **proper：同一137相对首差。** bad⇒原B_(p−4)=0；原完整Betti/Weil、两middle箭、全部137×4 crossing/∞/分歧/ℓ减项已连到[原三权整投影](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)。真实r1/2各p-new线，d0=0、d1,d2各p²；真Sym/2/p权给u_r²=137^r d_r/c_r°，c_r°=(−1)^rC_p。
 [原共同K_*](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)：p67mod168且(137/p)=+1，同φ的l1/137、D−3全部proper包；−3基准H_*单位、−411原加权恒定0，全部真实Hecke路径mid=1+p r(r+1)bc/ad，(d2+3d1)/p²=24C_p(K_*/H_*)²。未以单路径或任意trace切向量代原包。[全短权](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)1≤r≤p−2均同K_*，r与p−1−r归一GQ模p²同构；旧Dickson²的C首格相消。
