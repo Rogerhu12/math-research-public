@@ -152,3 +152,6 @@
 
 - 2026-11-30 03:03:24 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表真实L环类域的双本原导数、固定Miller函数及完整角色。root核20杀挠⇒全pb restriction单射、Fp[G] socle双注入、D₂ wrap项、两CM域p扩张反演不交、49方向类平方/真c号、两对称点全除子、非根单位与Zariski稠密选n、Weil原点值1及导数角色变化。明示原Θ比较尚缺。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开59944dae3bc28438d7dfd26b2e6df6d4b18c6e86、私库510be82520500f8e4a222a4938dc7efbedd37704，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 03:02:56 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 03:07:50 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表固定二度对应的真未分歧任意深度。root核p²/389/l CRT、最大序分解不需平方自由筛、单侧2理想支持及primitive野log推出精确pʲ阶、Γ的e≥j、原全B首矩读取、真实箭闭合β与角度望远镜。明示每圈holonomy与φ非零的区别及全起点迹的pʲ损失；H逐字续归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开79465827a48d994cc3dab9f5db9757f26d4dbcdf、私库04ac72d229c679714ca63ee9e2bd70538ee76191，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 03:06:48 UTC；执行端均不可用，未执行成功。

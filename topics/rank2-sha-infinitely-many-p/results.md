@@ -323,3 +323,6 @@
 
 
 **R1081：固定导三源的两本原水平二阶导数与真Miller函数已证明**：完整norm的两独立基点通过Fp[G] socle证明实际MW含两正则模、rank≥2pᵇ，且(g−1)²D₂Y=NY本原。K−7/L−19两环类p域由反演作用真不交。全signed-pair函数给Q√57系数及固定Q√−399非根单位Cₙ；moving Weil导数可非零，但角色χ−7且零点全评价1。未把其他CM域或改变角色后的非零冒充原Θ。 [完整证明](results/R1081-e57-two-horizontal-derivatives-and-fixed-miller-function.md)。
+
+
+**R1084：固定二度对应的任意深未分歧层及整holonomy已证明**：对允许p取D=s²−4·2^(pʲ)，CRT令v_pD=1并保389 split/辅助l inert；真β=(s+f√D_K)/2、(β)=𝔯^(pʲ)且野log单位，故[𝔯]exact order pʲ、Γ未分歧指数e≥j。原Z₀的j位由完整最大序类点首矩读取；每个真实2圈的相对角和为同一单位，无1/pʲ。全φ权类和非零仍缺，普通全起点graph迹不能替代。 [完整证明](results/R1084-fixed-degree-two-unramified-depth-and-holonomy.md)。
