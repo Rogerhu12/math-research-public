@@ -1,4 +1,4 @@
-name: Held10 true q120 six-jet join and both coupled physical-height seam spectra
+name: Held10 physical Cartesian Hermite two-jet seam on the actually coupled q120 cap
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-regular-cap-join-spectrum
+  group: held10-605683e0-q20-regular-cap-Hermite
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 5cceb292bb5fee0e0349824da66d0244fae5e1d3
+  RULES_READ: bd4ac14cf2b999cb33ac20e5f03724dfc5638686
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -21,20 +21,6 @@ env:
 
 jobs:
   cartesian-disk:
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - level: q120
-            cut: '15372366600'
-            cut_run: 46406887770
-            packet: '15370794055'
-            packet_run: 46404846129
-          - level: q145
-            cut: '15372029246'
-            cut_run: 46406351160
-            packet: '15372029397'
-            packet_run: 46406555565
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -57,46 +43,38 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ matrix.cut }}
-          run-id: ${{ matrix.cut_run }}
+          artifact-ids: '15373271139'
+          run-id: 46407380323
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/join
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15372366600'
+          run-id: 46406887770
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/cut
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ matrix.packet }}
-          run-id: ${{ matrix.packet_run }}
+          artifact-ids: '15370794055'
+          run-id: 46404846129
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/packet
-      - name: Bind the true 4096 physical positions and jets
+          path: ${{ runner.temp }}/joint
+      - name: Match the full physical end two-jet on a cap-side annulus and verify the original metric
         run: |
           python - <<'PY'
-          import os
+          import os,sys,subprocess
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);p,=(t/'cut').rglob('cut-cartesian.npz');(t/'port').symlink_to(p.parent,target_is_directory=True)
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);p,=(t/'cut').rglob('cut-cartesian.npz');j,=(t/'join').rglob('verified-join.json')
+          subprocess.run([sys.executable,d/'regular_cap_hermite.py','--join',j.parent,'--port',p.parent,'--joint',t/'joint','--out',t/'collar'],check=True)
           PY
-      - if: matrix.level == 'q120'
-        name: Independently compute the true q120 same-material six-jet discrepancy
-        run: |
-          python "$DIR/regular_cap_join.py" --joint "$RUNNER_TEMP/packet" --port "$RUNNER_TEMP/port" --out "$RUNNER_TEMP/jet"
-      - if: matrix.level == 'q145'
-        name: Restore the previous complete q145 discrepancy
-        run: |
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);p,=(t/'packet').rglob('verified-join.json');(t/'jet').symlink_to(p.parent,target_is_directory=True)
-          PY
-      - name: Measure mean, all nonconstant height modes, Cartesian normal and tangential discrepancies
-        run: |
-          python "$DIR/regular_cap_seam_modes.py" --join "$RUNNER_TEMP/jet" --port "$RUNNER_TEMP/port" --out "$RUNNER_TEMP/seam-modes.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-full-coupled-seam-${{ matrix.level }}-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-cap120-Hermite-collar-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/jet
-            ${{ runner.temp }}/seam-modes.json
+            ${{ runner.temp }}/collar
             ${{ runner.temp }}/new-tail-rules.txt
           retention-days: 7
