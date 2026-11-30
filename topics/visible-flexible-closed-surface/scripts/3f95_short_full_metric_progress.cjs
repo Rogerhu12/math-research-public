@@ -21,7 +21,8 @@ function summarize(rows,chain){
     eligible.sort((a,b)=>a.peak-b.peak);
     if((eligible[0]?.factor??0)!==z.prescreened_factor)throw Error('Raw prescreened physical factor changed');
     const raw=z.true_ray.slice(1).reduce((a,b)=>a.peak<=b.peak?a:b);
-    return {power:z.peak_power,original:before.peak,linear_weighted:z.linear_weighted,original_weighted:z.original_weighted,
+    return {power:z.peak_power,pass_index:z.pass_index,original:before.peak,linear_weighted:z.linear_weighted,original_weighted:z.original_weighted,
+            augmented_residual:z.relative_augmented_residual,linear_peak:z.linear_peak,quadratic_peak:z.quadratic_peak,amplitude_ratio:z.amplitude_ratio,
             lowest_raw:counts(raw),prescreened:eligible.length?counts(eligible[0]):null};
    });
    current={parent,source:row.source,rays,constrained_trials:0,constrained_acceptances:0,nonempty_rejections:0,limiting:{}};
