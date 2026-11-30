@@ -21,10 +21,6 @@ jobs:
             run: 46404846129
             packet: 15370794055
             tensor: 15373097099
-          - variant: q145
-            run: 46404846129
-            packet: 15370719165
-            tensor: 15373452187
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:
@@ -114,7 +110,7 @@ jobs:
           path: ${{ runner.temp }}/regular-prefix
           if-no-files-found: warn
           retention-days: 90
-      - name: Continue only the missing metric certificate and retain the paid geometry
+      - name: Tighten unresolved q120 metric enclosures while keeping the same complete field
         run: |
           python - <<'PY'
           import hashlib,json,os,pathlib

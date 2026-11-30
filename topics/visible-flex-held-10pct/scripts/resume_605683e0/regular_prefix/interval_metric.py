@@ -47,7 +47,7 @@ def main():
     center_s=sum(a*b for a,b in zip([Q(15,8)/width,Q(2),width/4],center_norms[0]))
     center_psi=sum(a*b for a,b in zip([Q(1),Q(2,5)*width,width**2/20],center_norms[1]))
     maximum=Q(0);raw_max=Q(0);lift_max=Q(0);worst=None
-    failed=0;leaves=0;threshold=Q(1,10**6);first=[]
+    failed=0;leaves=0;threshold=Q(999,10**9);first=[]
     for i in range(len(knots)-1):
         left,right=map(frac,knots[i:i+2]);h=right-left
         c0=tuple(x[:,:,0] for x in quintic_powers(knots[i:i+2],data["jets"][:,:,i:i+2]))
@@ -79,7 +79,7 @@ def main():
                 u,v,w=(frac(polynomial_l1_range(x,a,b)) for x in (A,B,C))
                 raw=max(u+v/rmin,w/rmin**2+v/rmin)/rho**2
                 total=raw+2*(1+raw)*lift+lift**2
-                if total>=threshold and depth<3:
+                if total>=threshold and depth<12:
                     mid=(a+b)/2;pending.extend([(a,mid,depth+1),(mid,b,depth+1)])
                     continue
                 leaves+=1;raw_max=max(raw_max,raw);lift_max=max(lift_max,lift)
@@ -96,7 +96,7 @@ def main():
              auxiliary_full_metric_upper=upper(maximum),
              exact_upper=[str(maximum.numerator),str(maximum.denominator)],
              center=center,center_differential_upper=upper(lift_max),raw_upper=upper(raw_max),
-             threshold=1e-6,auxiliary_below_threshold=failed==0,failed_leaves=failed,
+             threshold=float(threshold),auxiliary_below_threshold=failed==0,failed_leaves=failed,
              leaves=leaves,worst=worst,first_failures=first,
              seconds=time.monotonic()-started)
     args.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
