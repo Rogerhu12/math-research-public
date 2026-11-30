@@ -237,10 +237,10 @@ jobs:
               receipt=req["chart_saved_proof"];job=str(req["chart_saved_job"])
               if not re.fullmatch("[0-9a-f]{64}",receipt) or not re.fullmatch("[0-9]+",job):raise ValueError("Unrecognized actual receipt")
               path=r/"chart-physical-old-job.log"
-              subprocess.run(["curl","--fail","--silent","--show-error","--location","--retry","2",
-                              "--header","Authorization: Bearer "+os.environ["READ_JOB_TOKEN"],
+              subprocess.run(["curl","--fail","--silent","--show-error","--location","--retry","2","--config","-",
                               "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/"+job+"/logs",
-                              "--output",str(path)],check=True)
+                              "--output",str(path)],input='header = "Authorization: Bearer '+os.environ["READ_JOB_TOKEN"]+'"\n',
+                             text=True,check=True)
               found=[]
               for line in path.read_text().splitlines():
                   if receipt not in line or '"strict_same_target_decrease"' not in line:continue
