@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原割线Klein四次型的完整分母平方与同一标记单位（已证明）**：[R1550](results/R1550-original-marked-secant-Klein-quartic-and-exact-double-denominator.md)全部(r,6)=1,r>3的原相邻倍点割线给本原(u,v)，F=u⁴−6au²v²−8buv³−3a²v⁴=B_r²且v=B_m+ B_m−，2/3/d因子全付。原r=p时u−vα的理想恰c^(2p)，同Ψ复合将剩余有理单位定成±1，保全部U_i指数。BD协变量回原x_r/y_r和同j，明规范只差±24扭；F(1,0)=1阻其无解推论，未排完幂。
+
 - **实际双Hasse有界原函数、Verschiebung整二图与全SS正相位（已证明）**：[R1549](results/R1549-original-bounded-physical-zeta-Verschiebung-charts-and-positive-supersingular-phase.md)同一短框的c^m=ξ^pR+S给唯一奇Ψ=YR，dΨ=(g−fξ)ω；完整GM、弦切f s−s^p及全可分核trace成立。实际V的T^p−fT=−Ψ经O图粘成跨SS真正规化，锁[p]首槽−g^(p−1)。原Δ=−432及Baker实尺度给E_(p+1)=12g=−24H，全部Kβ∈Fp×，原有向三挠相位统一+1。没有改选modp² lift或令节点本身Fp；原P2/P3共零仍待。
 
 - **原定向分母的四次真主元、四共轭偶幂式及相邻整格（已证明必要结构）**：[R1548](results/R1548-original-quartic-generator-of-the-marked-denominator-and-halfpoint-quadrics.md)同三真z_i经带号Hilbert90得Nη_i=εZ，3/d分歧余因子全消；除法复合锁Y_*平方类3^b，用固定D的ρ主化真实四次标记理想c=(Ξ)，所有|σΞ|≈Z^(1/4)。四共轭原2p次式保全部单位标量；实际相邻m±两有理投影向量行列式恰Z^p，在c^p同余格成整基，m−为充分大p的唯一最短本原向量。固定四d必要式，未得不相容。

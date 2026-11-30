@@ -162,3 +162,11 @@
 - 根亲开Baker 1998原PDF核pp91/93/94/95：yB=2Y、qB=−ξ/Y、QB=−48L、RB=864M，∂=12∂mod。两条相位证明同得全Kβ∈Fp×；H根/β不假Fp，BXP²|H^p−H保端点。
 - 全文纸证；新奇权/物理Tate全CT正在接P2/P3，保所有Ev尾与零支，不将η²的CM或母类unit当非零。H逐字归档，O0–O6全OPEN。
 - 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:30:18 UTC读eccdcfc4b0a0818535449b63bbea4f472b5b1680，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1550 原割线的精确Klein完全幂
+
+- 根核所有r>3,(r,6)=1的好位局参、2/3投影整矩阵及3/d偶倍点负赋值，换回M的3d全消；原互素平方分母锁v=B_m+B_m−，F值正好B_r²。
+- 真实半点切线α生成同四次E，s(R+W)−α保实际2y_R；同c的2p深度结合全范数排其它位。除法复合与QG.4定剩余C∈Q，处处unit迫±1，未漏调节子。
+- 根手核Hessian、syzygy、两条割线及H=−16x_rB_r²/J=±128y_rB_r³；明确参考c4/c6给±24扭。亲读BD原式10–14/20–23、Th8.4及Cor8.5，F(1,0)=1且允许原CM目标，不能套无解。
+- 全文纸证无数学程序；真必要结构已接open/results并归档H。R1546全SS尾、R1551全P3实际Cartier及同Z全局兼容继续，O0–O6全OPEN。
+- 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:35:29 UTC读595c23b18e552e7f312627c3e822af0e98657de5，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

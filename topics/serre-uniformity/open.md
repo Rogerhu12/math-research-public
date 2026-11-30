@@ -16,6 +16,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1550](results/R1550-original-marked-secant-Klein-quartic-and-exact-double-denominator.md)全部(r,6)=1,r>3的原相邻倍点割线给本原(u,v)，F=u⁴−6au²v²−8buv³−3a²v⁴=B_r²且v=B_m+ B_m−，2/3/d因子全付。原r=p时u−vα的理想恰c^(2p)，同Ψ复合将剩余有理单位定成±1，保全部U_i指数。BD协变量回原x_r/y_r和同j，明规范只差±24扭；F(1,0)=1阻其无解推论，未排完幂。
+
 [R1548](results/R1548-original-quartic-generator-of-the-marked-denominator-and-halfpoint-quadrics.md)同三真z_i经带号Hilbert90得Nη_i=εZ，3/d分歧余因子全消；除法复合锁Y_*平方类3^b，用固定D的ρ主化真实四次标记理想c=(Ξ)，所有|σΞ|≈Z^(1/4)。四共轭原2p次式保全部单位标量；实际相邻m±两有理投影向量行列式恰Z^p，在c^p同余格成整基，m−为充分大p的唯一最短本原向量。固定四d必要式，未得不相容。
 
 [R1543](results/R1543-original-divided-Mordell-norm-character-and-matched-two-field-Frobenius-sums.md)同一原X范数矩扣其唯一local-p圆分类后可全球整除p，得导子恰N、p处0的真实χ_M；各原位为mℓ/(2n)，与原χ_K方向[c_Ah_w:2]。两Mordell邻函数和Cartan函数的全部Frob和都读(Z²−1)/p，零和不换逐项零。真L⁺内唯一p次根及λ^(p+1)精度锁b modp²，读全good邻点不需p²∣q−1。全部支持和零支保，未排全Z。
