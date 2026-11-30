@@ -1,6 +1,6 @@
 # 交接：真实全桥位移与完整共同度量
 
-**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。根已直接读2026-11-30 02:50:29 UTC实际私HEAD b010d167b7fbd8d5e85a9ec806e4cc36950e642c的QUEUE，仍本会话进行中。root管H/open/log/results，代理管独有源/notes；正式到R371，下一号R372。持续到真正完成，不因时长、失败或阶段结论停。
+**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。根已直接读2026-11-30 03:12:19 UTC实际私HEAD e73827b443a55896af489cf1b3f1bae6d68cac8e的QUEUE，仍本会话进行中。root管H/open/log/results，代理管独有源/notes；正式到R371，下一号R372。持续到真正完成，不因时长、失败或阶段结论停。
 
 标准：连通闭C²连续嵌入族；逐点固定有内H且diamH/D≥.2；全像held/D≥.05、含反射δE>0；全时非局部reach/D≥.03；一个完整g的归一全Gram含剪切全域全相位≤1e−6；固定g/域/物理参数/相位后的真实精化到容差；多STL各<5MB。强目标held/D≥.2、δE/D≥.05。强几何已有完整实例，共同度量未达。
 
@@ -10,7 +10,7 @@
 
 | 支路 | 实际run / job | 当前状态 |
 |---|---|---|
-| 全桥96→192 | 46337706569 / 141581772703 | workflow fcff02d1、trigger aee50588，科学源9325f056。02:26根/strong核仍production step11，尚无实际新接受数；后续同runner整Gram与真父比较。 |
+| 全桥96→192 | 46337706569 / 141581772703 | workflow fcff02d1、trigger aee50588，科学源9325f056。03:14核仍production step11，尚无实际新接受数；后续同runner整Gram与真父比较。 |
 | 环面marked | 46332602510 / 141565628402 | 41ece旧树重生、3c3429ea新方向2×12；实际组合/oracle过，step21自身完整域继续。未猜接受数、身份或误差。 |
 | 上行64加法空间 | 46338101900 / 141583044503 | workflow51c6cbbe、科学源e70e78c0；保持真实c4b3为底座，另加64跨零起点，1200真deBoor核及全四网、自己连续证。 |
 | 环面全七网 | 46341709794 / 141594667036 | workflow84a5fbb7、triggerc168bc5a，冻结0bbb386e。旧41ece逐SHA恢复9085；新6×16全七网+marked+coupled，真父点→子目标→完整域及未决几何续证。 |
@@ -27,7 +27,7 @@
 
 正式96两步/准确192四步、230分钟预算。d1_controls仅在d1/f834双SHA恢复后将641控制记stdout；原四步只读job141540923098实录，不入Git。保原699×1447及全部新结/中点，每场自己整几何。whole_manifest逐SHA核背景/父/nest/回执，再从同runner文件做完整Φ/J Gram、moments、phase-witness和真父下界；动态step名给真实accepted/peak/field。
 
-下一真实算子7be8c99a在run46339441887/job141587344694两个fixture实过（H²外段/尾移植、完整图Lie/法向投影），未用于生产强场。whole_history2805a8bc待本轮真实终态，从实录控制/逐SHA复放；若峰移至端窗要加真端窗自由。
+真实算子7be8c99a两fixture过、未用于强场。新短臂9.52消费者28242405在run46345423968/job141606471231实际fixture成功（完整装配b7d34248、1666×192×8），非新场。whole_history2805a8bc待真终态复放；另准备仅原fda/h24/core的五分钟尾诊断，不重解d1。
 
 **新短臂完整输入已实际构造，未替换运行中任务**：源aba36f4f的3f95_strong_reduced_rigid_arms.cjs，证明[短臂新闭族](notes/2026-11-30-3f95-strong-shortened-two-arms-closed-family.md)。只将原末直管1.15/1.05改.86/.76；新1666截面d18caee1、1536方向、32闭相位。root实际V8独算全逐字同：D<3.490802，H>1.2425090，held/D>.22154、δE/D>.05038；双臂间隙>1.10638。97d非臂自己已有norm<1.737/mix<3.590及.113法管。新完整g为2a0921d0，挂97d的完整族bb43b561，均不同于旧整闭g；原fda仅非臂问题不变。逐层挂同一新臂，臂误差恒0，才能复用旧非臂精化。后继可用r=.105、K<9.52（乘积.9996），仍须自己全域法管、两位置界及原接合，不能仅改数值门冒证。原长臂先收紧D<3.749592的独立源71cb37d7也已根实算，不与新spec混用。
 
@@ -59,11 +59,11 @@ R342 CI46258228511已逐字重生原R262四场/三4471284B STL，5778弱几何/�
 
 R366零样条三3280684B STL已实际交付，非R262/后继/最终；原R338三帧亦有记录。路径和全部SHA见归档H。
 
-执行器根02:34、代理02:14实调仍不能建进程。/tmp/visible-3f95-clones未推b5ae9680小文本已补远端；恢复先保留稿/比远端/rebase，不能盲推旧H。/workspace/scratch/3f95e8cefdcd有源/场/检查点。终端可用就git push，非快进立刻literal pull --rebase再推到成功；断线按根§8仅小文本API，409重读重施不冒rebase。
+执行器根03:13、代理02:58实调仍不能建进程。/tmp/visible-3f95-clones未推b5ae9680小文本已补远端；恢复先保留稿/比远端/rebase，不能盲推旧H。/workspace/scratch/3f95e8cefdcd有源/场/检查点。终端可用就git push，非快进立刻literal pull --rebase再推到成功；断线按根§8仅小文本API，409重读重施不冒rebase。
 
 ## 6. 规则与下次实际pull
 
-根已直接读成功rule run46343264023/job141599614321的literal pull：2026-11-30 **02:50:02 UTC公e732a6b7f3a23d80a209f8414063a334ff1abc7a，02:50:29私b010d167b7fbd8d5e85a9ec806e4cc36950e642c**；三README无变，日志的实际QUEUE行仍本会话。**下一最迟03:50 UTC双库literal pull --rebase**。每次pull后查三README，变更只读差异立即遵；已读完整HEAD见[实际pull记录](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)及前H。
+根已直接读成功fixture run46345423968/job141606471231的literal pull：2026-11-30 **03:11:21 UTC公8aa1aa8b75491752124afe7667c3654d7cd7abf4，03:12:19私e73827b443a55896af489cf1b3f1bae6d68cac8e**；三README无变，根另读该私HEAD的QUEUE仍本会话。**下一最迟04:11 UTC双库literal pull --rebase**。每次pull后查三README，变更只读差异立即遵；已读HEAD见[实际pull记录](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)及前H。
 
 规则blob：公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。
 
