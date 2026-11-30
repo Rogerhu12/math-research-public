@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／整个单基边零面及真实交换面 ordinary 排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-one-base-edge-zero-C40-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-one-base-edge-zero-C40-all-fields-original-multiplicities-ordinary-exclusion.md)。全C40两完整常数域、原重数与十五原值证书给K13 S10，经完整恢复/尺度/旧逆下降闭u0，再真实B/C交换闭v0；u、v各为原单位。
+
 - **unit211／真 A² jet 的三中心行共同头与 B 三图恢复** — [R150-appendix-unit211-marked-cubic-entire-zero-true-A-square-jet-center-row-linear-head-cover-and-B-recovery.md](results/R150-appendix-unit211-marked-cubic-entire-zero-true-A-square-jet-center-row-linear-head-cover-and-B-recovery.md)。实际值及一阶jet给共轭行ordinary1，再返三一次头的单位理想；每图B及其它全条件同点恢复，未判空。
 
 - **unit311／整C40全字段、原重数与十五原源唯一 FIRST 登记** — [r150-311-one-base-edge-zero-whole-C40-all-fields-first-8542-input.md](notes/r150-311-one-base-edge-zero-whole-C40-all-fields-first-8542-input.md)。一次全QQ分解、每字段全31回返/全七扫描/唯一S5、expanded15原base、原重数和完整积DAG；结果待真实回执。

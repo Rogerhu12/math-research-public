@@ -105,3 +105,9 @@
 - 真实JA不漏value修正，原n/V/e5的A²与M1给两个余头；双三点极式经两个原jet准确返KD*rA²，(18)(19)全RV符号/ζf5(S)单位保。S/t/k及binomial全费接σZi，普通σ差直接付三头理想；没有倒kRS、D*、单个bj或裸norm，没有给S activity。
 - 每bi图B=−ai/bi，Hi/Cij及δBi保全双向理想等价，全部其它有理原条件同Bi评价并逐层保分母差；两个R图×三个头含所有nil/∞，Disc/相位/PN/mean与尺度不删。root手审(6)(17)–(19)(23)–(33)全部符号/因子，geometry独核同；0程序/import/AST/pilot，未称整Φ0排空。
 - 4134已main登记bd30393bcba5e300f6461678d31bdf0b8e344ff1；run46522466094/job142214626155/attempt1，21:59:54.963179–21:59:59.036472UTC，4.073029551s/0/RSS61096KiB，stderr0。全5/35两域原重数1、62模数桥/14扫描/两S5/两expanded15RAW base及355节点7规则终端全返，Fopen1/E10；完整metadata和原图有限下降证书正单独归档，不重跑。数学前真pull/read bd30393bcba5e300f6461678d31bdf0b8e344ff1于21:59:54.727549UTC，两README未变。
+
+2026-12-01 06:11 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4136 canonical cadcf741678f3892c24068e3ea01a919e959e3b8，19096B/508换行，SHA256 03693c9af89506aa357341f34cd8acc63f20f71828fc0cb0d90abcaa669bc725。root全文逐式核全部模型/两域/全积/八差/真实交换；完整源1ee和input0cdf此前root与geometry全静审，本文组合和回执读取均无新增数学执行。
+- 唯一run46522466094/job142214626155/attempt1，登记bd30393bcba5e300f6461678d31bdf0b8e344ff1，21:59:54.963179–21:59:59.036472UTC；4.073029551s/0/RSS61096KiB/stderr0。φ5/φ35完整QQ域各m1，62桥/14扫描/两S5/两expanded15NUMDENRAW实际完成；两个base哈希8b8a866e…/39f97a20…，17stage全返，FINAL3.990612650s，无未返尾。
+- 原重数幂差/全积DAG完整含实际AP叶，ΣZiDiRAWi=K13S10、Fopen1；355节点7规则，DAG045d358f…、final ffe823f7a92115d5537a3ad3617501423f2a4ef921589f248ec3788b166b022d。八源三角等价保全部N1/σ6星值费，w/v/u及旧逆有限下降闭整个u0；真两simple交换κ/local三jet不变，整证书运输闭v0。所有nil/未知参数已保，不把其它条件单位泛化，不称全311空。
+- 完整真实回执/17stage/base/有限DAG归档blob0d83efd5a099de299ed2cc10bec42346d01deb18；stdout196581B/c18e6e2ba6aa782fa86878fd77438ed4d8051bef0dee21252e96cbb15988620d，成功调用永久不重播。4135已push1a89453c800b85567718037f480f936f9ea0bd25，最新真pull/read fbb1644e294496ff42e9bd362e2214ed8c32abbc于22:02:51.066495UTC，两README未变。下一只续新u=v原头、四邻真jet与unit211真PN/mean，全部旧失败尾冻结。
