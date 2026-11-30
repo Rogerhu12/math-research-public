@@ -19,3 +19,5 @@
 - [R1223：同一固定度量的全域严格Gram改善](R1223-one-periodic-material-angle-strictly-reduces-the-whole-gram-error-on-the-same-fixed-ellipse-sphere-metric.md) — 真实材料角/完整六jet/全三Gram；非ppm。
 
 - [R1224：保护椭圆的实际支撑法向预算](R1224-the-protected-ellipse-forces-a-definite-area-of-support-normals-onto-the-two-free-necks.md) — 固定旧g的exact/正reach极限障碍；完整质量匹配新目标及真闭圆参考，非圆仍未解。
+
+- [R1225：完整宽度的精确嵌入空间环带](R1225-a-full-width-embedded-flat-space-annulus-transfers-the-ellipse-material-clock-to-the-circle-clock.md) — 真3Gram/真周期两非平口/宏材料幅；闭帽与全tube仍开放。

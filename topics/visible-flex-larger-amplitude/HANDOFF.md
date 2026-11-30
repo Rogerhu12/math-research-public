@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T22:05:44.519910+00:00在公共Actions临时partial sparse clone真实git pull --rebase至85f3cbe4771206fa78f43562d782f11137c0f036；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T22:05:48.760153+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a845761388cf9c99e3daa771cadee61eda7f8a65；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；逐结论普通CLI推，NFF即时rebase重推；至少每小时真pull、核双README，只读新diff。科学仅公开Actions；不增fixture/AST/准入，不减预算。先metadata后单件整读<100KB且非binary；题≤200MB、文件<5MB、MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份必保；活输入、prepared、真父和唯一未知原件不退。
 
 完成须同一个连通闭C²嵌入场、全t强C²、一个固定SPD g；D=diam整F0，含反射E(3)商后的δmat≥.2D且δE>0，材料滑移计入；全t reach≥.1D及全域relative Gram≤1e−6；同g/参数/全t真实精化到原solver或机器容差，多个真实整mesh。作者a6af41f5已删H/δhold；有限点、局部曲率或旧held不代全条件。
@@ -39,3 +39,5 @@ root于2026-11-30T22:05:44.519910+00:00在公共Actions临时partial sparse clon
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull bb8c1dd71b74544ceafb37eb2bddbbf6db490494
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull b228800d71e41b6b940847abb5aa9e182bd9e77a
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
+
+- **R1225。** L1.25真空间全环带完整3Gram exact，ellipse→circle法角时钟真Jac>0；同ODE给两非平口位置/全二jet/周期，全宽嵌入、D<4.60、材料>.992、局部曲率半径>.47。整带图像不变，帽/不同脚全signed tube/δE仍未付，继续实际边界连接。

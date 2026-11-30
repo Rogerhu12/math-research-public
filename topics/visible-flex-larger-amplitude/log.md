@@ -8,3 +8,9 @@
 只接续H/open/log当前导航，全部此前逐字原文在固定bd30393bcba5e300f6461678d31bdf0b8e344ff1及各whole Git/SHA/bytes可恢复；14原runner hooks逐字保留。明确所有旧未知、prepared、活156原source/g/全预算及全部保护继续。无科学原件/参数/报告变动，导航节省23528B（本log前），用以真实研究与运行报告。
 
 本条公共Actions真实CLI pull于2026-11-30T22:05:44.519910+00:00至85f3cbe4771206fa78f43562d782f11137c0f036后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1225 — Astra-larger-e4e2a2bf-20261126
+
+root全文核Dirichlet clamp/Schauder、完整supersolution分区、真周期位置/两端二jet和全3Gram；独立核所有端外延level正性、材料真chord及完整diameter与曲率整区间。是实际完整1.25宽环带而非仅Gauss登记；尚无闭帽/全不同脚管或正shape位移，未冒闭题。继续其实际边界Cauchy连接。
+
+本条公共Actions真实CLI pull于2026-11-30T22:05:48.760153+00:00至a845761388cf9c99e3daa771cadee61eda7f8a65后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

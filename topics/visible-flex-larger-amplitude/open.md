@@ -29,3 +29,5 @@ R1224固定保护腰和整端≤.13位移迫两颈支撑法向面积≥.192；�
 ## 4. 旧实际状态不注销
 
 148/150/151/152/153共15原job实际failed，14最后小note terminal=false/exit=null，150 signed无原note、五artifact目录均0。科学exit/异常/信号/最后后缀未知，原身份及责任见[完整观察](notes/2026-11-30-five-original-workflow-failures-and-last-published-child-identities.json)。134/136等所有旧未知、141prepared未启、原恢复责任及更早全部限定范围仍由前完整open/H逐字保。147/149原exit0只限其本来报告，不移借新场。R1215旧.002窗dense仍不足.2，不同窗重启；R1208/1210只排各自原g/固定帽，不能外推总题不可能。子问题完成即推，再接下个；全部README条件前持续。
+
+**R1225真实全长桥已刊。** L=1.25的非线性Dirichlet ODE在完整周期有真全幅解，真空间frame与Cartesian积分严格给全qw/qq/ww；两口法角时钟q0=u+J/f→q1=u，实际位置/二jet周期均付，但两口非平，不能直接接旧圆帽。每真实高度的全延拓凸曲线证明整带嵌入，真chord给材料>.992、全角直径<4.60，全部曲率分区给局部半径>.47。该角滑移的整带像不变；不同脚normal-product和实际闭帽未解，焦距不代全管。新对称更长输入和实际帽BVP独立继续，不改活156原场/g/预算。
