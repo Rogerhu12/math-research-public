@@ -117,3 +117,9 @@
 - root全文410、f728 §2/4.1、e75 §3全读，手重展P0/E0/N0/P1、完整Dσ/e/d/Dd/d²及两mean；geometry全文独核并核ac18原(I,u,v)范围。m代p后的σ只更独立c/ell/j/r，trace/D随动；E1=2κ³sq、E2=2κ²(κs²−2q²)全原费用保，不从单边借单位。
 - f728真正全射影(p,q,s)普通理想由未取p/u商三角式、整数864与∞原−8接回；两三次身份及1=(1−X)(1+X+X²)+X³保完整nil，旧v尺度和逆有限下降得1∈(I,u−v,mraw)。末原P0保所有u−v费用，支付仅此图n/3mraw−v；整u=v仍开。0数学程序/import/AST/pilot。
 - 4136已实际pushecae75816316f303a83862e87c070d3ec925d3db，最新真pull/readfb433d2a8c6dadcaef2d1e5cceb102a8fdf7db40于2026-11-30T22:11:31.747910+00:00，两README未变。4134全部成功输入/字段/证书永久不重跑；root等边2m−1新ordinary1稿0506、stable等边m−1稿9d48按完整原来源续审，四邻真jet及unit211真PN/mean继续。
+
+2026-12-01 06:18 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4138 root新纯证明canonical0506c742ae3a09bf9d760d58cac5105d1dc5b322，11091UTF8 B/332换行，create→fetch逐字核同；相对92603仅inline公式定界与AI标注，无数学更改。root手推完整原链，geometry全文332独审、定点旧e75/f728范围准确，0数学执行/import/AST/pilot。
+- 仅用4117共同v逆，在整m1/2内P0→n1/2/p0，完整N0/E0→ell0/s0及全射影jet付q。实际D/trace全部随动，P2付κ²q²+bcΔ²，真N1/E1付L1/(2κ)，保预σ全部bc ell(w+r)与νE0/2。显示(23)不倒裸Δ返回h−j，再两实际h/j差回1/κ，不从点集或特殊根推普通排除。
+- 完整PB/PC和EB/EC给多项式w#/r#及Ω=Δ，终端(28)直接返回1；没有再反w/r。双σ的a/c/p/D/d/F全部依定义随动，有限差商、u−v及2mraw−v、真实v³/v²尺度和旧q/v逆逐层下降。整原半首均值面含nil与∞已闭，只付等边条件2mraw−v，整u=v和一般311仍保全部余PN/mean/K。
+- 4137已实际push110ebe9cbdf77a23611ff9ee816b30e409050eb1；最近真pull/read92e933013c97ab68b55c614bf32f97054c8d5bf6于2026-11-30T22:15:30.968957+00:00，两README未变。m−1纯稿9d48已root全文逐式核对，下一单独推；新四邻真5P/3H 4f0c43与unit211真PN/mean24a42并行审。当前无数学任务，全部成功源及失败尾均不重跑。

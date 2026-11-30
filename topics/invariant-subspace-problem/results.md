@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／等基边整半首均值头 ordinary 排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-half-first-mean-head-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-half-first-mean-head-ordinary-exclusion.md)。完整P2/N1/E1恢复h/j，两simple原最高式与mean显式组合回Δ并给ordinary1；两次恢复、所有nil和原尺度完整回填。
+
 - **unit311／等基边整零首均值头 ordinary 排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-zero-first-mean-head-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-zero-first-mean-head-ordinary-exclusion.md)。完整两个mean给(q,s)三次理想，旧全射影三jet普通单位接明确立方终端；等边mraw、b+c和3mraw−v付款，全厚度保留。
 
 - **unit311／整个单基边零面及真实交换面 ordinary 排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-one-base-edge-zero-C40-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-one-base-edge-zero-C40-all-fields-original-multiplicities-ordinary-exclusion.md)。全C40两完整常数域、原重数与十五原值证书给K13 S10，经完整恢复/尺度/旧逆下降闭u0，再真实B/C交换闭v0；u、v各为原单位。
