@@ -605,3 +605,5 @@ C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at
 [C19→C21两真实时空更新与136角新坏点](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：真实旧D两材料标签已恢复，官档15424335788，厚度/全同g/宏幅继续。
 
 [B11非交换率的真实零新增和两条较大有限候选](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)：官档15425130058，原1+1不合步，未接受真实候选可另立修形支。
+
+[两手性全刚体群的有限材料幅凸门](results/R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md)：真实双端/变D、四元数PSD、连续覆盖预算，坏幅实体只作坐标锚。
