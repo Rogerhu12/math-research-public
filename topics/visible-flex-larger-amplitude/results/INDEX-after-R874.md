@@ -215,3 +215,5 @@
 - **R1087** [完整证明及其适用范围](R1087-at-fixed-reach-two-near-rigid-elliptic-entrances-with-different-poses-have-a-positive-metric-gap.md)。
 
 - **R1104** [完整有限行程环带与两真实闭端条件](R1104-an-exact-finite-stroke-reflected-annulus-with-a-full-spatial-return-and-two-moving-lateral-circles.md)。
+
+- **R1105** [真实lip测地线障碍与新两峰肩](R1105-true-cap-geodesics-force-extra-curvature-at-fixed-reach-and-a-two-peak-shoulder-pays-every-lip-support-test.md)。

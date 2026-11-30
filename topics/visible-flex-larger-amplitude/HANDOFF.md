@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T04:13:14.041412+00:00在公共Actions临时partial sparse clone真实git pull --rebase至9df7d8c54c7b7875e811268ef4ec349e3ff75f60，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T04:13:16.969506+00:00在公共Actions临时partial sparse clone真实git pull --rebase至9ebda5eaa95da230342c3e8f648f5a790e8bb921，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,7 +16,7 @@ root于2026-11-30T04:13:14.041412+00:00在公共Actions临时partial sparse clon
 
 
 
-- **解析。** R1100仅消整帽四条Gram边际；R1103同帽clamped逐点核为零，放上下独立平面口线仍只刚动，平方根场首阶残差非零；改真空间侧角/非分离帽。R1101原墙弧同正K环位姿冲突；R1102又排d=.020正Gauss总量，换真实d=.036已付全相所有墙内分割预算与D<7.38/reach≥.224/held>1.482/grip>1.54/δE>.395，整二维肩+圆唇/两口二jet/SE3回归仍未解。零核/面积/short不充完整等距，既有结论不重做。
+- **解析。** R1104在一次固定g上给t=.15→−.32的完整精确曲口环带，D<2.304/reach≥.071/整像>.465/含反射差>.011；仍有两真曲圈、无固定开握，继续实际闭帽和全闭比值。R1105真cap测地线+reach又排d=.036精确/误差趋零，换实际两峰g已付全相所有可许lip的指定两极值面积预算与全几何；整二维肩+圆唇/两口二jet/空间回归仍未解，比较径g>.17。各旧零核/正gap只限明示范围，必要预算/short不充等距。
 - **137原任务。** source08da3184f0dbbeab30044e039dd610e0d2f056dc/run46348673087/1/job141616891703于03:41:53Z实起；03:42:15Z真pull65f70c644c116a5869cd6c54b21a12991a214de3，原production仍运行，未冒实际科学PID/终态。固定初g/chart/背景，4+4步、96→192及M20/40/80、LSMR220、科学260min/host360min，原全网及每新场完整连续几何后再全Gram；40min真pull累计H，科学raw只原runner/log。
 - **保全。** 36拒删维持且37实用原件；46/48/49与旧R48、全部真输入/参数/源/父/唯一状态不退。既有保护和完整表示史保[此前H](https://github.com/Rogerhu12/math-research-public/blob/38673b35f3ae236ba99e2ae36a0b13ac103e152f/topics/visible-flex-larger-amplitude/HANDOFF.md)。依根§15仅退51已完可再生行政输出662918B；每件源/完整固定参数/run/旧Git+SHA与历史入口在[再生表](notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)，18真参数/独有诊断原件保。所有原科学记录与可逆表示原值不改。
 
