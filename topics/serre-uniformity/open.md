@@ -12,6 +12,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1526](results/R1526-original-half-norm-three-line-packet-and-quadratic-reflections.md)变化权t=(p+1)/2的真三线包属于εωᵗ；两个反射分别读−3dp虚二次与3p实二次域，固定A包非零 iff p∤基本单位系数y_p。圆分生成元首项g(ε)h(−3dp)/t!为unit；实际整窗给k_F/k_A的τ0比例。每个同Z位真Tate读数为8σν⁻ᵗC₂；保Pell零支及两独立线同时全裂，未证与原Z矛盾。
+
 [R1524](results/R1524-original-inverse-norm-Frey-packet-at-every-Tate-denominator.md)原Frey六标记倒Norm包在每个同Z位精确为24σν⁻¹C₂及非连通差零；全部b≠0行用完整两矩与三倍半系调和恒等相消。真∂Λ=B X给δ₃P_F=P_A+2κZ_i，κ⇔τ沿原模型。D0迫每个Z位在真次数p的C₂扩张全裂；D≠0/τ0保非零b_F及有向三标记卷积，未证至少一处分裂失败。
 
 [R1522](results/R1522-original-weight-one-Robert-unit-reflection-and-three-preimage-regulator.md)原三原像D≠0 iff普通Cl(L′)/p的Std⊗ε₀ω型消失，D0时重数一；反射先付逆角色、p赋值及真单位首log。全6p Robert分布与固定平滑unit给同型整格：固定A正一权包非零 iff D≠0 iff原p首列不恒定。非零支接Mordell包的同标签比例，保两Γ及b_M0；D0不删原虚单位类群项。
