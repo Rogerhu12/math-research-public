@@ -118,6 +118,12 @@ def index_map(v,indices):
     return Jet(*(z[indices] if np.ndim(z) else z for z in (v.v,v.d,v.dd)))
 
 
+def density_addition(amp,y,w,h,t,a,side):
+    if callable(amp):
+        return amp(y,w,h,t,a,side)
+    return amp*window(y,w,h)*np.sin(2*np.pi*y/(8*w))*(1+.2*np.cos(t))
+
+
 def fit_wing(R,c,a,p,g,t,side,amp):
     h=R.seed.H_CENTER;w=R.seed.WIDTH;yy=R.all_y;k=R.ordered
     inside=(R.yn<h) if side==0 else (R.yn>h)
@@ -132,7 +138,7 @@ def fit_wing(R,c,a,p,g,t,side,amp):
     mo=contract(weights,g/(sqrtg+1))
     # The normalized moments have finite limits as a_x or a tend to zero.
     target=[mo+np.sum(weights),-jump(gx),jump(gz),jump(gy)-mo/ac]
-    ref=speed+amp*win*np.sin(2*np.pi*yy/(8*w))*(1+.2*np.cos(t))
+    ref=speed+density_addition(amp,yy,w,h,t,a,side)
     scales=[np.sqrt(np.sum(weights*win*z.v*z.v)/np.sum(weights*win)) for z in basis]
     if min(scales)<=1e-20:raise ArithmeticError(('zero row',scales))
     bn=[z/s for z,s in zip(basis,scales)]
@@ -147,7 +153,7 @@ def fit_wing(R,c,a,p,g,t,side,amp):
     ddz=np.linalg.solve(G,rhs('dd')-Gxx@z-2*Gx@dz)
     co=[Jet(*row) for row in zip(z,dz,ddz)]
     def density(y,b,speed):
-        d=speed+amp*window(y,w,h)*np.sin(2*np.pi*y/(8*w))*(1+.2*np.cos(t))
+        d=speed+density_addition(amp,y,w,h,t,a,side)
         return d+sum((v*z/scale for v,z,scale in zip(b,co,scales)),Jet(0.))*window(y,w,h)
     f=density(yy,basis,speed)
     err=max(abs((contract(weights,f*b)-goal).v) for b,goal in zip(basis,target))
@@ -155,7 +161,7 @@ def fit_wing(R,c,a,p,g,t,side,amp):
     if minf<=.2 or err>3e-13:
         raise ArithmeticError(('positive four-moment source',minf,err,cond,side))
     return f,density,dict(minimum=minf,condition=float(cond),residual=float(err),
-                          mass_change=float((target[0]-contract(weights,speed)).v))
+                          mass_change=float((target[0]-contract(weights,speed)).v)),(bn,weights,win,G,Gx)
 
 
 def setup(R,gall,t,amp):
@@ -184,7 +190,7 @@ def setup(R,gall,t,amp):
     return total
 
 
-def field(R,gg,t,amp):
+def field(R,gg,t,amp,differential=None):
     plans=setup(R,gg,t,amp);yy=np.concatenate([plan[-1] for plan in plans])
     allc=coef(yy,t);m=len(R.y);n=len(R.x);six=np.zeros((6,n,m,3));receipts=[]
     for i,(a,p,g,parts,ic,knots,z) in enumerate(plans):
@@ -206,6 +212,8 @@ def field(R,gg,t,amp):
         gy=gg[3,i,R.ordered+R.knot_id]/(2*gpos[:,0])
         six[5,i]=T0*gy[:,None]+Ty*(gpos[:,0]*zy)[:,None]
         receipts.extend([v[2] for v in parts])
+        if differential is not None:
+            differential(i,a,p,parts,z,zi,T0,Ty,f,q,gpos)
     return six,receipts
 
 
