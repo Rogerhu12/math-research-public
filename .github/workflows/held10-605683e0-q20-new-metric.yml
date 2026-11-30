@@ -1,4 +1,4 @@
-name: Held10 differentiate the actual fully matched 32-mode physical annulus
+name: Held10 exact planar poles with certified physical q120 log-radius transition
 on:
   push:
     branches: [main]
@@ -8,7 +8,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-m3-final-outer-32-DN
+  group: held10-605683e0-m2-q120-planar-poles-actual
   cancel-in-progress: false
 jobs:
   continuous-cap:
@@ -32,85 +32,42 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15378311454'
-          run-id: 46417969421
+          artifact-ids: '15373097099'
+          run-id: 46408240999
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/design
+          path: ${{ runner.temp }}/tensor
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15375295329'
-          run-id: 46410833304
+          artifact-ids: '15370794055'
+          run-id: 46404846129
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/disk
+          path: ${{ runner.temp }}/joint
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15383029397'
-          run-id: 46431116998
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/annulus
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15387490523'
-          run-id: 46431116998
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/actual
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15384657759'
-          run-id: 46427248856
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/initial
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15380966184'
-          run-id: 46423239418
+          artifact-ids: '15375255230'
+          run-id: 46410973518
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/base
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15386257675'
-          run-id: 46431116998
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/return
-      - name: Solve each of the 32 actual sensitivity columns on all 1806 nonlinear nodes
+      - name: Read the exact q120 complete disk and certify the physical fixed log-radius modification
         run: |
           python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
           python - <<'PY'
-          import gzip,os,json,subprocess,sys,hashlib
+          import os,sys,subprocess,hashlib
           from pathlib import Path
-          import numpy as np
           t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
           one=lambda p,n:next((t/p).rglob(n));sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
-          p=one("actual","packet.json.gz");initial=one("initial","packet.json.gz");q=json.loads(gzip.decompress(p.read_bytes()))
-          assert sha(p)=="1dbd008303012e79de6cb701efb9ea4712a66f3e41c31e9332ab4a7ef888b0cd"
-          rawJ=q["response"]["heightJetJacobian"];B=np.array(rawJ,dtype=np.float64).reshape(98,32)
-          print(json.dumps(dict(original_type=str(np.asarray(rawJ).dtype),checked_type=str(B.dtype),max_physical=float(np.max(abs(B))),finite=bool(np.isfinite(B).all()))))
-          prior=one("return","actual-interface.json");meta=json.loads(prior.read_text())
-          assert meta["same_requested_height_exact"] and meta["source_shooting"]==sha(p)
-          out=t/"matched-outer-32"
-          subprocess.run([sys.executable,d/"threefold_annulus_dn.py","--disk",t/"disk","--design",t/"design","--annulus",t/"annulus","--packet",initial,"--matched-packet",p,"--out",out],check=True)
-          (out/"actual-interface.json").write_bytes(prior.read_bytes())
-          old=one("base","full-outer-dn.npz");assert sha(old)=="e1dda09969b79bd57d964b2c7d3adcb9b9c6a8911d84c75e730db55f1d51fe45"
-          with np.load(old) as a,np.load(out/"full-outer-dn.npz") as b:
-              assert np.array_equal(np.r_[a["outer_H"],np.zeros(8)],b["outer_H"])
-              ix=list(range(24))+list(range(32,56))+[64,65]+list(range(66,90))
-              W=np.r_[np.full(24,.3),np.full(24,.3**2),.3,.3**2,np.ones(24)][:,None]
-              J0=a["physical_DN"];J1=b["physical_DN"][ix,:24];delta=(J1-J0)*W
-              result=dict(exact_old_24_outer_height=True,added_boundary_heights=b["outer_H"][24:].tolist(),max_shared_slope=float(np.max(abs(a["slope"]-b["slope"][:25]))),
-                  max_shared_second=float(np.max(abs(a["second"]-b["second"][:25]))),max_new_slope=float(np.max(abs(b["slope"][25:]))),max_new_second=float(np.max(abs(b["second"][25:]))),
-                  full_outer_dimensionless_change=float(np.max(abs(delta))),full_outer_dimensionless_relative=float(np.linalg.norm(delta)/np.linalg.norm(J0*W)),inner_interface=meta["source_shooting"])
-          (out/"fixed-frequency-comparison.json").write_text(json.dumps(result,indent=2));print(json.dumps(result))
+          ten=one("tensor","tensor.npz");cap=one("joint","cap-field.npz");base=one("base","cartesian-cap-basis.npz")
+          assert sha(ten)=="e55a88b006cbad2151355b8c86744fde1715eb0367efa243f09c29c1a902b414"
+          assert sha(cap)=="7786c3683b8bd4d0239301bfb96e02361f25985c4426448dd5bbeb6a1ac3d0ce"
+          assert sha(base)=="00a659fa155441bfcaa777e8419d7a7a3144d8c84cad9a0515fb7a781f7a386d"
+          subprocess.run([sys.executable,d/"regular_flat_poles.py","--tensor",ten,"--field",cap,"--basis",base,"--out",t/"complete-planar-local.json"],check=True)
           PY
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-refined-matched-32-physical-outer-DN-${{ github.run_id }}
-          path: ${{ runner.temp }}/matched-outer-32
+          name: held10-full-physical-planar-q120-caps-${{ github.run_id }}
+          path: ${{ runner.temp }}/complete-planar-local.json
           retention-days: 10
