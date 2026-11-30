@@ -19,6 +19,14 @@ FIELDS={'362426ffb723cfa8f65db18897cacc24e3bd86c8c1cbb81e69840980f58ec392':
 class Outer(R.Outer):
     def __init__(self,shoulder,field):
         super().__init__(shoulder)
+        # The exact inverse is odd around the seam because the speed is even.
+        # Negative sub-ulp angles can round to 2*pi when reduced modulo 2*pi.
+        original_inverse=self.shoulder.roll.xi
+        def inverse(angle):
+            if angle % (2*np.pi) > 2*np.pi-1e-12:
+                return -original_inverse(-float(angle))
+            return original_inverse(angle)
+        self.shoulder.roll.xi=inverse
         self.field_archive=hashlib.sha256(Path(field).read_bytes()).hexdigest()
         self.field_sha=FIELDS[self.field_archive]
         with np.load(field,allow_pickle=False) as f:
