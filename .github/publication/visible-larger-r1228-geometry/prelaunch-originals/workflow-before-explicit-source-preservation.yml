@@ -1,0 +1,67 @@
+name: R1228 complete original closed geometry certificate
+on:
+  push:
+    branches: [visible-larger-r1228-full-geometry]
+    paths:
+      - '.github/publication/visible-larger-r1228-geometry/request.json'
+      - '.github/workflows/visible-larger-r1228-full-geometry.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: visible-larger-r1228-full-geometry-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  complete_original_certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the complete original public mathematical source
+        id: source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1228_short_ellipse_closed_geometry_certificate.py
+            /topics/visible-flex-larger-amplitude/notes/2026-11-30-R1228-short-ellipse-closed-geometry-certificate-contract.md
+            /topics/visible-flex-larger-amplitude/results/R1226-a-finite-bending-of-one-thick-flat-space-annulus-with-congruent-nonplanar-exits.md
+            /.github/publication/visible-larger-r1228-geometry/
+            /.github/workflows/visible-larger-r1228-full-geometry.yml
+      - name: Select the actual pinned Python for directed integer interval arithmetic
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Execute all 512 cells, all 24 interval rounds, and both complete 512x512 pair classes
+        id: certificate
+        if: ${{ steps.source.outcome == 'success' && steps.python.outcome == 'success' }}
+        env:
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python -u .github/publication/visible-larger-r1228-geometry/run_complete_certificate.py
+      - name: Preserve all original interval endpoints, both full pair classes, and complete source identities
+        id: raw
+        if: ${{ always() && steps.source.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r1228-complete-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r1228-proof-output/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 6
+      - name: Publish actual small status only to the independent control branch
+        if: ${{ always() && steps.source.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+          PROOF_ARTIFACT_ID: ${{ steps.raw.outputs.artifact-id }}
+          PROOF_ARTIFACT_DIGEST: ${{ steps.raw.outputs.artifact-digest }}
+          PROOF_ARTIFACT_URL: ${{ steps.raw.outputs.artifact-url }}
+        run: python -u .github/publication/visible-larger-r1228-geometry/run_complete_certificate.py --publish
