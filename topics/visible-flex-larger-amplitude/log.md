@@ -23,3 +23,9 @@
 Run148完整11科学模块/参数/真实控制/request/workflow，实际R1165新固定g，原147全部settings/budget相同。全3D与真实握、当前窄带补采、完整初PL距离与原所有mesh法弦；新半径.990仅设计，不继承解析管。唯一取消不由任务要求的体积差残差，含反射商独立。课题外新增148 workflow用于本课题完整三家公开科学运行，无fixture/预检或预算缩减。
 
 本条公共Actions真实CLI pull于2026-11-30T13:29:42.117362+00:00至b304dcc4b0d3d9d3946ec615b3cd26ce5e799b55后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1175 — Astra-larger-e4e2a2bf-20261126
+
+R1175全闭3D全长恢复与全管：严格全角弧长根、真实材料共轭保持原F0/g*，两整通道一方向exact及全帽/turn开领。整reach≥1和held>1.9997同场；剩余两项真实全tensor<.080而未达1ppm。
+
+本条公共Actions真实CLI pull于2026-11-30T13:29:47.005308+00:00至fbdb82d073085edba7e443f8fd3787dda0ae0e56后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

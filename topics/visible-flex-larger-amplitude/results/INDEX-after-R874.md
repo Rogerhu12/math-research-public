@@ -369,3 +369,5 @@
 - [R1176](R1176-a-finite-nonconvex-waist-with-more-than-1-83-steradians-of-negative-curvature-two-complete-flexible-caps-and-a-tenth-diameter-normal-tube.md)：固定有限腰/全角Gauss量/两整帽/全管，独立exact窄侧曲率仍败。
 
 - [R1178](R1178-a-single-thick-closed-field-pays-a-whole-cap-to-cap-side-on-the-finite-R1176-metric.md)：有限腰同一厚场两整帽+完整二维负侧exact；其余角行未付。
+
+- [R1175](R1175-a-closed-three-dimensional-length-restoration-on-both-spatial-channels-with-both-true-rim-collars.md)：同原g整叶长度/真实两帽turn开领/全管同付，余角行真实上界<.080。
