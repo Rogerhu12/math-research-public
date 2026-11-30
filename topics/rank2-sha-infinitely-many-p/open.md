@@ -626,3 +626,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原除 p 第二函数的真实紧极阶与明确迹空间**：先在整Igusa层将原J缩为(Θ^(p−2)−Θ^(2p−3))/p，再以真Rankin–Cohen同权整节逐项控制，得原H_I只有SS极且≤3p+2。原unit-mass加权≤4p+1，完整横项≤2p，因此degree-two全算术迹已真实在O(−SS)及对偶Ω(SS)，degree-one用O(−5SS)；未把非零值替作迹。 [完整证明](results/R1084-native-short-quotient-and-compact-pole-bound.md)。
+
+
+**R1084：原第二函数乘法与 Cartier 的指定非零作用值**：由真T_q0Ωf≠0取最小p-unit系数c_d，再joint选ℓ、原q使N=qd+ℓ被p^m整除，完整H_I f_*卷积只余q Î(ℓ)hℓ c_d。全frame Fourier给每预定m≥2的实际C^m(H_I f_*)非零；m=2输出就在真Ω(SS)。这仍是指定算子值，尚不等于完整水平修正后的算术迹非零。 [完整证明](results/R1084-native-second-function-actual-cartier-operator-value.md)。
