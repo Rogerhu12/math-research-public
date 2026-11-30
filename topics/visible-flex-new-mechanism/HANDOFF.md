@@ -44,17 +44,17 @@ R935原半径二jet/双势、边界面积/真实位移尺沿results原全域前�
 
 C5及独立C8的原实返/坏峰沿notes；C8部分档由B后继字面读取，未落费用保持未知。
 
-**R938：旧输入与新λ4不混淆。** [旧715](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md)是8工作0全门、η5.955828/κτ2509.663/宏比.0376427；原分数幂与整领排除仍限各自类，733未派，不扩成全C²或1e−6。原盒与各完整支系见open/notes。
+**R938：旧715/半幂/整领限原输入和原类，详open/notes；新λ4的完整初g固定，不跨材料相加。**
 
 [新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、D0<2.80、diamH≥1.70、整初像宏距>.895及δE>0；硬片绝对.28球不代自由肩。实际选λ4后全初相g含混合项固定；λ1/2/8/64是不同材料。
 
-[首实返](notes/2026-11-30-r938-three-real-shoulder-changes-on-the-complete-bending-disk.md)为λ4的3工作0全门；[自由上盘](notes/2026-11-30-r938-an-upper-rigid-cap-measured-against-the-complete-frozen-reference.md)55试0新增、真实1212q保留。全部费用/官档/失真峰见原note，不重算。
-
-[上口必要运动](results/R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md)给降>.0049，无倾需>.0685。[真可用运动](results/R938-upper-cap-motions-that-clear-both-whole-hard-disks.md)给无倾降≤.30、倾≤.25降≤.19的全硬盘双序/两互补球；严格全μ只指原函数/数学Hermite，binary端项19/19已实核通过，未授中间μ。
+原上口/硬盘证明及19个binary端项实核沿results；数学全μ证明不自动授binary中间μ。
 
 [十节点实返](notes/2026-11-30-r938-ten-time-node-changes-and-the-remaining-upper-return-defect.md) run46464552299/job142009558089为138试/10节点更新/0整轨，119218444579ns；官档15398828808/57408B/SHA27a55f98…。两数组base82f219c2…/node7f569ffc…均保。独末η27.00437/κτ2.94735/球2.82683/宏比.33823656；完整硬末平片仅终态过，中点t=.25仍穿.00678227，t=.9625曲率21.09061。
 
 [真刚框](results/R938-two-rigid-open-parts-of-the-return-and-the-exact-strip-metric.md)给两开直区真等距与弯带完整误差恒等式，binary不同速度残项不省；[外缘必要与短领](results/R938-the-outer-lower-rim-forces-further-upper-motion-but-a-short-rigid-collar-clears-the-meridian-test.md)证明锁全外缘迫上点z<−.710，排该锁法配−.25；仅1/32短领过所述径的必要门。新源释放外缘/上盘，保两真数组，原10节点+9实中点变19节点，42新热点联合XYZ/姿态/协H、完整曲直及mark下盘所有序球；另18中点。新热点支撑严格止于k3之前，完整硬盘零六迹。四号[法向接片](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)只授理想构形，实际整肩/同g/全时reach仍开。
+
+[全角正宽领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)用真刚框及只在平侧宽x的角层，analytic参考的全三Gram误差O(x⁸)，全相共同正宽可到任意正容差；下盘+整领含自对的两序两号.28均成立。共同连续五阶残量精确不可能只限所述展开；实际finite输入幂次/积分和完整自由肩仍另做。
 
 ## 全域工具与继续动作
 
