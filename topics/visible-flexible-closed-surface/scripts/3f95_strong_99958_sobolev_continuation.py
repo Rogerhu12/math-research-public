@@ -1,0 +1,252 @@
+"""Apply full-space physical Sobolev minimax updates to the actual marked strong bridge."""
+import argparse
+import importlib.util
+import inspect
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+from types import SimpleNamespace
+
+for key in ("OPENBLAS_NUM_THREADS","MKL_NUM_THREADS","OMP_NUM_THREADS","NUMEXPR_NUM_THREADS"):
+    os.environ[key]="1"
+import numpy as np
+
+ROOT=Path(__file__).resolve().parent
+START=time.monotonic()
+
+
+def module(name):
+    spec=importlib.util.spec_from_file_location(name,ROOT/(name+".py"))
+    m=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+read=module("3f95_strong_99958_signed_history")
+prod=read.prod
+legacy=prod.legacy
+kernel=prod.load("3f95_strong_99958_sobolev_exchange","d73536eca14d37fc568f3fd13a71840427b1598a6875babb66af00386b9a455d")
+digest=prod.digest
+emit=prod.say
+
+
+def actual_field(o):
+    source=inspect.getsource(legacy.Field)
+    source=prod.once(source,'str(z["physicalSHA"])!=self.ids[5]',
+        '(str(z["physicalSHA"])!=self.ids[5] and str(self.meta.get("fixedMaterialChartSHA",""))!=self.ids[6])')
+    env=dict(legacy.__dict__)
+    exec(compile(source,str(legacy.__file__),"exec"),env)
+    return env["Field"](o,o.physical,o.chart)
+
+
+def current_collar(o):
+    if digest(o.collar)==prod.HISTORICAL[0]:
+        emit("whole-collar-identity",actual=digest(o.collar),qualification="R334/R339 same physical collar")
+        return
+    if o.collar_proof is None:
+        prod.cg.collar(SimpleNamespace(collar=o.collar,work=o.work/"current-quartic"))
+        path=o.work/"current-quartic/whole-collar-summary.json"
+    else:
+        path=o.collar_proof
+    report=json.loads(path.read_text())
+    if (report["actualNPZ"]!=digest(o.collar) or report["consumer"]!=digest(Path(prod.cg.__file__))
+        or report["spans"]!=256 or report["relativeGram"]>=1e-6 or report["unresolved"]!=0):
+        raise ArithmeticError("The complete actual short collar has no matching geometry and Gram receipt")
+    emit("whole-collar-identity",actual=digest(o.collar),qualification=digest(path))
+
+
+def certify(o,physical,path):
+    fr=o.work/"frenet.json"
+    if not fr.exists():
+        subprocess.run(["node",str(ROOT/"3f95_strong_material_frenet.cjs"),str(fr)],check=True)
+    args=SimpleNamespace(collar=o.collar,port=o.port,seed=o.seed,frenet=fr,local=o.core,overlap=physical,
+        out=path,height=1.55,kappa=8.84,inlet_only=False,angles=320,radial=2000,batch=160,depth=5,collar_modes=320)
+    result=prod.cg.whole_bridge(args)
+    if (result["checkedAxis"]!=[0,1] or result["overlapSHA"]!=digest(physical)
+        or result["actual_inputs"][:3]!=[digest(v) for v in (o.collar,o.port,o.seed)]):
+        raise ArithmeticError("The complete geometry was applied to another physical input")
+    return result["remaining"]==0
+
+
+def candidate_lines(D,q,base,old,proposals):
+    options=[]
+    alpha=np.array([2.**-8,2.**-6,2.**-4,.12,.22,.36,.55,.75,.90,1.,1.22,1.5])
+    for i,(desc,d) in enumerate(proposals):
+        dv,du=D.delta(d)
+        _,j,h=legacy.quadratics(D.V,D.U,dv,du)
+        curves=[]
+        for a in alpha:
+            peaks,sites=D.scores(q+a*j+a*a*h)
+            if peaks[0]<old[0]*(1-1e-8) and max(peaks)<base*(1-1e-8):
+                curves.append((max(peaks),peaks[0],float(a),peaks,sites))
+        if curves:
+            best=min(curves)
+            emit("Sobolev-actual-full-line",candidate=i,parameters=desc,peaks=best[3],alpha=best[2],sites=best[4])
+            for u,p,a,peaks,sites in curves:
+                options.append((u,p,i,a,peaks))
+    return sorted(options)
+
+
+def solve(o):
+    o.work.mkdir(parents=True,exist_ok=True)
+    prod.verify_disk(o.port)
+    current_collar(o)
+    F=actual_field(o)
+    D=prod.independent_observer(F)
+    selected=o.physical
+    W=F.W.copy()
+    started=digest(selected)
+    if not certify(o,selected,o.work/"entire-parent.json"):
+        raise ArithmeticError("Current full physical parent failed its own whole geometry")
+    meter=prod.step.PhysicalTrials(F,o)
+    accepted=[]
+    for level in range(o.steps):
+        if (time.monotonic()-START)/60>o.budget_minutes:
+            break
+        q=legacy.components(D.V,D.U)
+        old,oldsites=D.scores(q)
+        base=max(old)
+        prior,_=meter.prepare(W)
+        emit("Sobolev-actual-parent",level=level+1,field=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
+             peaks=old,sites=oldsites,signed_observations=prior.tolist())
+        proposals=kernel.coordinated(D,q,base,emit,limit=o.active,probes=o.probes)
+        lines=candidate_lines(D,q,base,old,proposals)
+        success=False
+        attempted={}
+        trials=0
+        for _,_,i,alpha,peaks in lines:
+            if trials>=o.geometry_attempts:
+                break
+            # After a failed full curvature tree use a strictly smaller physical step
+            # on that ray. Another candidate still retains all of its own smaller steps.
+            if i in attempted and alpha>.8*attempted[i]:
+                continue
+            desc,P=proposals[i]
+            C=W+alpha*P
+            now=meter.trial_values(C)
+            if not meter.allowed(now,prior):
+                continue
+            trials+=1
+            path=o.work/f"sobolev-{level+1}-{trials}.npz"
+            proof=o.work/f"sobolev-{level+1}-{trials}-geometry.json"
+            read.history.save_exact(F,path,C,digest(selected),digest(Path(__file__)))
+            ok=certify(o,path,proof)
+            emit("Sobolev-real-entire-geometry",field=digest(path),whole=ok,receipt=digest(proof),
+                 level=level+1,alpha=alpha,parameters=desc)
+            if not ok:
+                attempted[i]=alpha
+                continue
+            with np.load(path,allow_pickle=False) as z:
+                delta=z["overlapC"]-F.W
+            v,u=D.delta(delta)
+            V,U=D.V0+v,D.U0+u
+            score,site=D.scores(legacy.components(V,U))
+            if np.max(abs(np.array(score)-peaks))>3e-12:
+                raise ArithmeticError("The saved actual position does not reproduce its full spectral line")
+            if score[0]>=old[0]*(1-1e-8) or max(score)>=base*(1-1e-8):
+                continue
+            row=dict(level=level+1,position=digest(path),previous=digest(selected),chart=F.ids[-1],frozen=F.ids[2],
+                     geometry=digest(proof),source=digest(Path(__file__)),basis_source=digest(Path(kernel.__file__)),
+                     candidate=i,parameters=desc,external_alpha_hex=alpha.hex(),peaks=score,sites=site,
+                     actual_signed_observations=now.tolist())
+            emit("Sobolev-true-accepted-field",**row)
+            accepted.append(row)
+            D.V,D.U=V,U
+            W=C
+            selected=path
+            success=True
+            break
+        if not success:
+            emit("Sobolev-no-accepted-physical-update",level=level+1,full_descending_lines=len(lines),geometry_attempts=trials)
+            break
+    out=dict(parent=started,position=str(selected.resolve()),physical_sha=digest(selected),frozen=F.ids[2],
+             chart_sha=F.ids[-1],chart=str(o.chart.resolve()),history=accepted)
+    (o.work/"sobolev-result.json").write_text(json.dumps(out,indent=2)+"\n")
+    emit("Sobolev-actual-result",**out)
+    return out
+
+
+def main(o):
+    if o.mode=="manifest":
+        data=json.loads(o.manifest.read_text())
+        for k in ("collar","port","frozen","seed","core","physical","chart"):
+            path=Path(data["files"][k])
+            if digest(path)!=data["sha256"][k]:
+                raise ValueError(("The verified physical manifest no longer matches",k))
+            setattr(o,k,path)
+    if o.mode!="production":
+        return solve(o)
+    def dispatched(args):
+        for k in ("steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
+                  "energy_angles","energy_modes","marker_angles","momenta","mark_limit","minimum_violation"):
+            setattr(args,k,getattr(o,k))
+        phase=args.work
+        ids=[digest(getattr(args,k)) for k in ("collar","port","frozen","seed","core","overlay")]
+        original=read.only(read.log_rows(o.receipt),"physical-backend-branch")
+        if original["identities"]==ids:
+            hist=SimpleNamespace(**args.__dict__)
+            hist.work=phase/"signed-predecessor"
+            hist.receipt=o.receipt
+            hist.expect=o.expect
+            hist.live=None
+            manifest=read.restore(hist)
+            args.physical=Path(manifest["files"]["physical"])
+            args.chart=Path(manifest["files"]["chart"])
+        elif o.new_physical:
+            level=SimpleNamespace(**args.__dict__)
+            level.work=phase/"own-start"
+            F,D,W,pos,offset=prod.initialize(level)
+            entry=json.loads((level.work/"actual-entry.json").read_text())
+            args.physical=pos
+            args.chart=Path(entry["chart"])
+            if not entry["historical"]:
+                args.collar_proof=level.work/"actual-quartic/whole-collar-summary.json"
+            emit("Sobolev-distinct-actual-family",identities=ids,physical=digest(pos),same_frozen=ids[2]==original["identities"][2])
+            del F,D,W
+        else:
+            raise ArithmeticError("Six upstream arrays differ from the requested physical family")
+        args.work=phase/"Sobolev-actual"
+        return solve(args)
+    prev=prod.canon.main
+    prod.canon.main=dispatched
+    try:
+        return prod.canon.production(o)
+    finally:
+        prod.canon.main=prev
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    sub=p.add_subparsers(dest="mode",required=True)
+    a=sub.add_parser("inputs")
+    for name in ("collar","port","frozen","seed","core","physical","chart","work"):
+        a.add_argument(name,type=Path)
+    b=sub.add_parser("manifest")
+    b.add_argument("manifest",type=Path)
+    b.add_argument("work",type=Path)
+    c=sub.add_parser("production")
+    c.add_argument("work",type=Path)
+    c.add_argument("--legacy-source",type=Path,required=True)
+    c.add_argument("--frame-source",type=Path,required=True)
+    c.add_argument("--receipt",type=Path,required=True)
+    c.add_argument("--expect",required=True)
+    c.add_argument("--new-physical",action="store_true")
+    c.set_defaults(continuation_steps=0)
+    for pars in (a,b,c):
+        pars.add_argument("--steps",type=int,default=5)
+        pars.add_argument("--budget-minutes",type=float,default=220.)
+        pars.add_argument("--active",type=int,default=240)
+        pars.add_argument("--probes",type=int,default=18000)
+        pars.add_argument("--geometry-attempts",type=int,default=5)
+        pars.add_argument("--collar-proof",type=Path)
+        pars.add_argument("--radial-degree",type=int,default=4)
+        pars.add_argument("--energy-angles",type=int,default=379)
+        pars.add_argument("--energy-modes",type=int,nargs="+",default=list(prod.step.shape.DEFAULT_MODES))
+        pars.add_argument("--marker-angles",type=int,default=91)
+        pars.add_argument("--momenta",type=float,nargs="+",default=[0.,.22,-.22])
+        pars.add_argument("--mark-limit",type=int,default=4)
+        pars.add_argument("--minimum-violation",type=float,default=7.5e-7)
+    main(p.parse_args())
