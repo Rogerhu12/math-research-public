@@ -1,5 +1,9 @@
 # 结论索引
 
+- [R431：四个已登记完整厚腰的新全部刚体材料门](results/R431-registered-material-motion-of-four-fixed-metric-waists.md)（已证明）：R400两场、R406、R410分别自己的六材点和完整静圆给新δmat/D>.0528，含反射；最近的原796a/1547已有全U<3.530607470284088e−5、reach≥.370及δE>0，成为更近1ppm的新续算固定问题，不改名旧held。
+
+- [R432：准确纬向闭族的第二次完整严格精化](results/R432-sixfold-parallels-second-closed-refinement.md)（已证明）：同R395 g，3962→b857全U .008159642246798297<父真L .008191894940590581；58448640闭胞全部已付，自己reach/D>.1002989、δmat/D>.0564464、δE>0及三真STL整数证，包已交付，仍未1ppm。
+
 - [R429：逐纬准确G的完整闭族及真实严格精化](results/R429-exact-parallel-metric-and-closed-physical-refinement.md)（已证明、未达1ppm）：同原R395 g，真实3962全域U<.014799055<父真L .015002131，自己reach≥.37、D<3.691074、δmat/D>.05641、δE>0；三实际STL各<3.63MB逐面整数核且已交付。
 
 - [R430：固定大幅双谐整个原肩的三次全域严格精化](results/R430-three-strict-fixed-metric-refinements-of-the-large-motion-shoulder.md)（已证明的带边输入）：同原g/入口/144径片，72→96→108→144三次严格分离到U<9.105897e−13；末自己K<2.283416870和水平单叶，联合内领K<2.324427、全O3材料下界>.208422878。整闭返回带仍须另证。
