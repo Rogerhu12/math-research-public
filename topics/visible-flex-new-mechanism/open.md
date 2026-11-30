@@ -53,6 +53,8 @@ H24实际run46494784416直接恢复修复后的真48及原完整两翼/帽姿，
 
 [两个平行帽圈的精确材料半转幅度](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)给等半径r、水平/竖直中心距a,b的精确O(3) minimax L=(√((a+2r)²+b²)−√((a−2r)²+b²))/2；两点弦差下界由共同过中点半转严格取到。取中心(±r,0,±2r/√15)，若全初壳在|x|≤2.1r,|y|≤1.1r,|z|≤.6r，则D≤r√598/5、δmat/D≥30/√8970>.3，两个平领圈的全部跨圈±法球也有严格余量。这是同g连接的明确帽位姿目标，未构造环带/完整reach，未标像仍须独立δE论证；真实位置误差和整曲面盒覆盖不可省。
 
+[H25真实六候选返回](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md)：run46500863283/job142138187089为0选/6试、608unit/117757835682新ns，仍真49。独η.77506059、κτ1.5632482、球平方−.0715460，有限材料下界/采样D=.10479856。全步有限比.31987/.32655却η18.4、κτ>10⁵、跨帽球负；.1步仍有曲率坏点。官档15419541074/1008084B/SHA42c4c899…。三组标距区间均含零，未据此证δE>0；全时空和真D仍开。
+
 ## 3. R940B：原十一空间三图与完整邻条接合
 
 原7空间/3图的[联合零步返回](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)保原B g；.37只是未选定材料提案。随后run46476123044八试均拒，真实未接受方向未存入NPZ；[原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)中的未知费用不补零。[两次袖片更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md) run46480009836从7加2至9。原数值/费用/拒因保各note，不重新读其科学量作前置。
@@ -124,19 +126,19 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 ### 完整肩的原径速度与剩余横向条件
 
-[新早铰链完整肩的原径速度](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)对真实R=1.005/E=.505两圈证全p/t弦<1.65与原L>1.72。由原F0逐点起，早时异支三向IFT闭合、后时完整四个正指数矩及真弧长反标，构造全角/全时周期C²位置图，匹配两硬片二jet且精确g_ss。新turn在该存在证明中为解析单位速度，保留初微弯可用其真速度；有限新五次不自动授精确g_ss。积分分部给C²正则而不假定三阶。细方向网可高曲率，未证横Gram、秩二、嵌入或reach；实际后继只用低频真实方向和全曲率/球，不把该存在网当数值合格。
+[新早铰链完整肩的原径速度](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)给真实R=1.005/E=.505的全p/t弦<1.65、原L>1.72；三向IFT/四正矩/弧长反标构造匹配二jet的周期C²全肩且精确g_ss。只限解析单位速新turn（旧mild可用真速度），有限新原函数另核；C²由分部积分，不假定三阶。未授横Gram、秩、嵌入或reach，细方向网的高曲率不充作合格解。
 
 ### 新材料配准下的完整早铰肩
 
-[同标签双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给任意概率权的proper/improper两下界、分别拟合的有限上界、精确binary四元数PSD及真实位置误差扣除；D0<2.682时足够材料下界.8046，δE另用真实弦长增量。七个新科学文件从早铰真实四数组恢复，完整肩三端矩低频空间方向、原材料反图及两手性同解；新全角/时间节点与中点的三Gram、曲率、全序球继续实量，不再使用H/旧tip接受门。finite comparison和连续完成明确分开，旧tip只保历史。
+[同标签双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给任意概率权两手性下界、有限拟合上界、binary四元数PSD及位置误差扣除。D0<2.682时目标.8046，δE另证。早铰七源已实际运行，保真实四数组、完整肩三矩及原材料反图；有限比较不授连续时空，旧tip门删除。
 
 ### 两硬片的全时嵌入延拓
 
-[两硬运动的完整嵌入环境延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)：在上盘同动坐标用真实新铰(h,f)，水平h_x>0、固定X的f_v=sec(θ−β)≥1，径向饱和与单调竖直剪切给全R³的C²微分同胚，原F0逐点起、全下盘和上盘开领二jet精确匹配。三独指数mark的非水平/非竖直圆心面及水平切平面排除镜像，保δE>0。数学新turn取单位速度；finite新五次仍须实际测其速度/逆图，旧mild按真初形允许。该证明给完整嵌入的种，不授同g、reach或δmat下界；后继整体XYZ修正另读全物理量。
+[两硬运动的完整嵌入环境延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)由同动系真实新铰、单调水平/竖直剪切给全R³ C²微分同胚，匹配原F0及两硬片二jet。三独指数mark的圆心面和水平切平面排镜像，δE>0。解析单位速turn的完整嵌入种不授同g/reach/δmat；finite原函数及后续XYZ另读真实速度、逆图和物理量。
 
 ### 全肩的一个真实有限原函数
 
-[真实经线曲率预算及有限三端矩](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)：原F0同标签的κg在精确g下给空间曲率≤sqrt(κg²+τ⁻²)；C⁰近Gram不能推此界，实际只作方向。低频90维向量、每角三个真实位移矩和九维零矩曲率修正共同构造一个径向Hermite/角Fourier位置原函数；其六迹由同一位置微分，残余端债用真实积分补偿，切带及有限插值代价全实测。七源已实际推送，新双手性δmat、独立原标签/时间及全肩球同体读取，不将高曲率存在网作为合格解。
+[真实经线曲率预算及有限三端矩](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)在精确同g下给κ空间≤sqrt(κg²+τ⁻²)，C⁰近Gram不授此界。90维低频、三位移矩/九维零矩修正和统一Hermite/Fourier位置给六迹，端债真实积分补偿；插值/切带代价均实测。七源已推，完整材料幅/曲率/全球同体检查。
 
 ### 三矩后十九次真实工作更新
 

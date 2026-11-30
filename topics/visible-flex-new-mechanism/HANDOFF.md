@@ -30,6 +30,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [H25两帽独立轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)七件actual main48eb8e093a4082c54592de5a8ac5fc7f1bcbe8b3，科学run46500863283从真49开始，允许两帽倾/三平移和两翼XYZ。跨群法球对β二阶谐式给有限空间全时界/实反例；一个共同O(3)配准才是材料量。其未标像δE≤5/4096+3e−15，标距变化只证严格正，不冒宏观像幅。
 [精确两圈minimax](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)给真帽目标中心(±r,0,±2r/√15)及全初壳盒(2.1r,1.1r,.6r)：δmat/D≥30/√8970>.3，平领跨圈球有余；完整同g环带/reach仍未构造。
 
+[H25真实六候选返回](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md)：run46500863283/job142138187089为0选/6试、608unit/117757835682新ns，仍真49。独η.77506059、κτ1.5632482、球平方−.0715460，有限材料下界/采样D=.10479856。全步有限比.31987/.32655却η18.4、κτ>10⁵、跨帽球负；.1步仍有曲率坏点。官档15419541074/1008084B/SHA42c4c899…。三组标距区间均含零，未据此证δE>0；全时空和真D仍开。
+
 ## R940B：两个真实固定输入及完整时空弯曲
 
 共同父真11空间/3图官档15408949691。原B g与另一次固定真F0 g分别延续；新g身份R940B11-once-frozen-true-source-metric-46483652941-and-phase-dependent-closed-sphere-v1，不是旧.37提案。
