@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-single-A-azero-exclusion-3999-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u0-true-D-scale-4000-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。三邻u0分歧3994整E8/首一ω二次保全位置/η/尺度，指定h²余式非零且注册全返；3990三阶头unit、3992邻θ尺度，3998全27/六mean/真实γD双向普通接口，保全部λsc三次/真实E*和εD平方误差。新δsc原恢复与η头cover待核，3971旧尾冻结。e2单HA/r0由3987闭，3995完整两参/五trace/全27保真实K/germ；3997单HA/a1闭。[3999单HA整个a0真jet及全trace原普通排除](results/R150-appendix-unit211-single-A-residual-zero-total-double-weight-original-jet-and-weighted-trace-exclusion.md)：完整DN含E1/2和dual矩阵项给2K1=Π²θ²−r²，四真值/jet普通返回K1；Xi_a误差平方差先给ν1/2再整Q2=2j²−2j−1，全五迹给5j−1，显示组合返回33。故a和1−a仅同HA0皆已付，不挑根/不依a1证明。新的全HA同点jet加强继续；单HB/HC、无交/外部H重根、双差七值与其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。三邻u0分歧3994整E8/首一ω二次保全位置/η/尺度，全部注册返；3990三阶头unit、3992邻θ尺度、3998全27/六mean/真实γD双向普通接口。[4000真实D相对尺度的全原线性恢复](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-scale-linear-recovery-and-complete-original-errors.md)由真实γ付gD，三实际边恒等和完整M1/M2/M3/g1/g2/g3误差给4Nw+2znΛ△+zdRδsc gD=E_mom；真H常数保εD及平方项。仅旧头付δ0=−2nΛ△/(dRgD)，显示原1再付Λ△，全27/mean/λsc整三次及γ定义按差商双向回填。η两行头零的真原cover纯稿在写；3971旧98列未返尾不动。e2单HA/r0/a1/a0分别3987/3997/3999普通闭，a(1−a)仅同图已付；3995完整两参及全trace/27仍保原K/germ/六Gram，新全HA同点jet/trace常数核心在写；单HB/HC、无交/外部H重根、双差七值及其它分拆继续。
 2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0普通闭，原u/A/c/p已付；3993保完整二阶及真实N(T1)，九偶源Ai+BiV和ΔV准确给自由基交理想。[3996整个t0的双参数原恢复与完整I4覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-two-parameter-original-recovery-and-full-rank-cover.md)：t0准确q/r/w/ℓ0但T1=−2pε保留；原PB显示gD=3D−2普通单位，完整PB/P0/NB身份付T=x+D−1，EB付分母后以(x,D)恢复全部Gram和15源。七原低式P2/PB1/N2/NB/NB1/E2/EB1仍全保；I4恰(s−2ph,j−vh,k)整cover，未倒其中单头或x。稿(10)系数已全文核修为−21；其余证书直接来自原式，不依误值。继续七源与Δ0的两头原覆盖/实际位置和其它四分拆，所有旧资源尾冻结。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

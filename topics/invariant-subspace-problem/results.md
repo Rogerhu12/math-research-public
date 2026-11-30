@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原恢复／三邻u0分歧真实D尺度的无新增头线性恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-scale-linear-recovery-and-complete-original-errors.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-scale-linear-recovery-and-complete-original-errors.md)：γ真定义付gD，实际三边零对角给Kvv完整身份；原Nw全矩误差与H零阶的D非邻平方误差逐项显示。δsc以已付zdRgD恢复，并由原δsc单位普通付三角内部迹Λ△；全27、mean、γ及完整公共尺度通过有限差商双向返回。未倒未知位置头，不称原图有限或空；0数学执行。
+
 - **完整原普通排除／单HA整个a0面闭合，a获同图单位付款** — [R150-appendix-unit211-single-A-residual-zero-total-double-weight-original-jet-and-weighted-trace-exclusion.md](results/R150-appendix-unit211-single-A-residual-zero-total-double-weight-original-jet-and-weighted-trace-exclusion.md)：真实同A的P/N值和jet给K1，完整DN保E1与dual/D项后精确平方差；带Xi_a误差普通返回ν1/2及整Q2。完整五迹在整个二次商给5j−1，显示普通组合33返回原理想，所有厚度/germ尺度保留。独立于a1稿，只同HA0付a；0数学执行。
 
 - **完整纯原接口／三邻u0分歧全部27系数、真实γD和共同三次尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-physical-coefficients-and-common-cubic-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-physical-coefficients-and-common-cubic-scale.md)：固定K/同五支撑的真实shape Gram保完整γD定义及ΓD原单位；五列左逆双向回全部六mean。16最高/11H共享λsc³，真实A源EA与全CP/CH逐系数双向普通替换，保完整三次恢复/全部根和E*同尺度。未取商D非邻、m定义及零mean平方误差显式返回；不重做旧七源98列，0数学执行。
