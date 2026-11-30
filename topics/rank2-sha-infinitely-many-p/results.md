@@ -75,3 +75,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1082：完整两旗首项的真正 signed 对数积分（2026-11-30）
 
 由原 a_p=0 及 α²=−p 构造两根平均分布 μ⁺，深二质量 −h₂/p；所有后续尾界及异常 2→3 的全 p 子球相消逐式支付。原首项准确等于带同 ν_z、tame、137、stab 和全 Pic 权的 −∫log(q_x/q_x₀)dμ⁺。实际未分歧 torus 给 R=Λ(1−Nc)/N(1+cr)，tame 平均精确恢复 finite-log carry；first wild variation 的 0、±1 角为零，其余角全部保留。此等式不给完整积分非零。 [完整证明](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)。
+
+
+### R1082：原 conductor-p² torus 的全角及真实增广首项（2026-11-30）
+
+每个真实 tame ζ 的整个 p-仿射纤维严格满足 Σ_k h_{ζ,k}=−h_z。故完整 signed 积分的非平凡 tame 常数全消，0角保精确 finite-log，±1 两整槽消，余 j=2,…,p−1 是 D_j(c)Σζ^j k h 的完整和。原 C_p 群环元素 B_j 的增广整为0，B_j(ξ)/(ξ−1) modϖ恰读该第一矩；没有 Gauss 分母或逐父自由插值。全 PGL₂ 与 connected deck 的角别名明确区分。 [完整证明](results/R1082-actual-toric-augmentation-and-full-angle-moments.md)。
