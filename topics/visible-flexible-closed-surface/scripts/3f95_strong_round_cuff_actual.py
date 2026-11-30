@@ -153,16 +153,19 @@ def nonlinear_fit(F,T,raw):
                 ix=np.argpartition(-mags[part].ravel(),min(11,mags[part].size-1))[:12]
                 for jt,ju in zip(*np.unravel_index(ix,mags[part].shape)):active.add((int(part[jt]),int(ju)))
         add(q)
-        choices=[]
+        choices=[];rows=[];b=[]
         for rnd in range(5):
             ii,jj=np.array(sorted(active)).T
             use=q[ii,jj] if not choices else choices[-1][1][ii,jj]
             _,rot=np.linalg.eigh(use);M=dq[:,ii,jj]
-            rows=[];b=[]
-            for j,sign in ((0,-1),(1,1)):
-                a,z=rot[:,0,j],rot[:,1,j];Evec=sign*np.stack((a*a,2*a*z,z*z),axis=1)
-                rows.append(np.einsum("kji,ji->jk",M,Evec))
-                b.append(-np.einsum("ji,ji->j",q[ii,jj][:,(0,0,1),(0,1,1)],Evec))
+            # Keep both signs of each sampled Rayleigh direction. A direction
+            # that supplied the largest eigenvalue can become the smallest
+            # one after a physical step, including on a diagonal fixture.
+            for j in (0,1):
+                a,z=rot[:,0,j],rot[:,1,j];ray=np.stack((a*a,2*a*z,z*z),axis=1)
+                linear=np.einsum("kji,ji->jk",M,ray)
+                value=np.einsum("ji,ji->j",q[ii,jj][:,(0,0,1),(0,1,1)],ray)
+                rows.extend((linear,-linear));b.extend((-value,value))
             A=np.vstack(rows);rhs=np.concatenate(b)
             ans=linprog(np.r_[np.zeros(k),1.],A_ub=np.column_stack((A/base,-np.ones(len(rhs)))),
                         b_ub=rhs/base,bounds=[(-3,3)]*k+[(0,1.02)],method="highs")
