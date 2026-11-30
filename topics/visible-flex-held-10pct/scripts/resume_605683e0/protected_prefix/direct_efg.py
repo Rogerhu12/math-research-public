@@ -313,7 +313,7 @@ def main():
         actual_boundary_twojet_change=np.max(abs(q.boundary_delta),axis=1).tolist(),
         native_cap_H0=q.cap_H0,metric=rr.stats(q.c),physical_metric_fixed=True,
         original_tensor=digest(a.tensor),cap_state=digest(a.capstate),
-        source_summary=digest(a.packet/"summary.json"),lambda_core=q.meta["protection_homotopy"])
+        source_summary=digest(a.packet/"summary.json"),source_native_lambda=q.meta["protection_homotopy"],actual_reference_exact_arc=q.prefix.arc)
     emit(initial);write(a.out/"initial.json",initial)
     history=[];damp=a.damping
     for iteration in range(a.iterations):
