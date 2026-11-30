@@ -119,3 +119,7 @@
 ## R937：调和速度的轴对称判据与空间伴随
 
 [完整证明](results/R937-axisymmetric-metrics-in-harmonic-coordinates-and-a-spatial-adjoint.md)。真harmonic measure u及共轭角使h=V⁻¹(du²+(P/2π)²dθ²)，V=|du|²；存在某个轴对称图当且仅当V沿各u圈恒定。固定旧g还需原容量、径速函数和双硬领角差。J=½∫(logV−f(u))²dA含面积变分，一个原K的伴随解给真实空间梯度，补μ=0边响应对共形因子的盲点；R894正质量定量η直接引用。离散V散布不冒连续真η下界。
+
+### R937 独立36空间+4图的完整纬读数
+
+[实际返回](notes/2026-11-30-r937-final-independent-latitudes-and-radial-material-design.md)：三网下降未在真实物质48/73纬圈保持，最终误差1.061296/1.064728；补完的有向见证与全径设计没有新接受或新g。主41另续真实空间。
