@@ -707,3 +707,5 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 私循环实际拉取 2026-11-30T14:42:24.847493+00:00 public 126cc02aecc8e149c5389ee456f68f688edce2a4 private 94c036111c2deb6dcdc2db8de51e543b3fa0f1de；三README blob 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18,612306433cb794ac70a51af85982b308e990c43a,1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，均与已读规矩相同；此为真实pull后、推送前的候选HEAD，不把私推成功作为未核事实。
 
 公开literal pull正常退出且三README实读 2026-11-30T14:43:11.410076+00:00 public 3c1343403610c33f593b34bb3658fa3367cf50c8；私并行已成功literal pull 2026-11-30T14:42:24.847493+00:00 private 94c036111c2deb6dcdc2db8de51e543b3fa0f1de；blob ['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']。私推非快进仍正常循环；公仓保持正常Git逐条推送。
+
+公开literal pull正常退出且三README实读 2026-11-30T14:43:26.578217+00:00 public 78562d3a32efdc52e5960f1bf5be3b25c722d760；私并行已成功literal pull 2026-11-30T14:43:15.492331+00:00 private ea22f56e73bdec12eef90c63759cd38bda31b997；blob ['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']。私推非快进仍正常循环；公仓保持正常Git逐条推送。
