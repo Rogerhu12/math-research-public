@@ -223,3 +223,5 @@
 - **R1107** [完整论证与实际适用范围](R1107-a-radial-elliptic-disk-solves-the-entire-rounded-cup-and-its-marked-spatial-return-is-one-boundary-function.md)。
 
 - **R1108** [完整论证与实际适用范围](R1108-the-full-metric-fixes-strictly-nested-convex-parallel-sections-of-a-nonrotational-cap.md)。
+
+- **R1110** [完整论证与实际适用范围](R1110-a-rim-to-grip-chord-excludes-the-unrecessed-cap-and-two-recessed-returns-pay-all-corresponding-endpoint-costs.md)。
