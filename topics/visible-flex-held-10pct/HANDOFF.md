@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`f1a281f5b16acac7a0f25c77d744b8f348cbcf1d`（2026-11-30 09:02 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`4646ef43f72d0f350e27b6ee2b87f114e0917407`（2026-11-30 09:04 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`0f8913f85a8f65fccf7bb3c84017631dc2566fa7`（2026-11-30 09:00 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后已重克隆；08:57临时断机只清空`/tmp`，工作树、native与几何真场仍在。新恢复数据放`../recovered-artifacts/`；旧临时路径须先重取，不冒仍可用。
@@ -23,7 +23,7 @@
 
 实际新续算：G run46363198090已新增9档原接受，[G010与准确全角核心](notes/2026-11-30-605683e0-slow36-G009-G010-radius.md)：G=.07084835774662057/M48/1391点，RMS1.98434e−7/metric2.77988e−8，15357543038全场已核；仍为线性端口，继续原分支。S36 run46363198290尚无新接受回执。二者源`1eedcedfc`；q20原4×16 run46363534336已真接受.01（15356453573，包7d99fa6a…，原残差9.77746e−10），继续后续；旧warmup失败不再冒最新状态。mixed64 run46364730029/job141667663757（`0fe13c815`）从真post-Newton场接新J，max_nodes=12000而原门不变，暂无新接受。
 
-q20 [16×4实际原返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)首次.01全55344行4.06302348e−11通过；旧4×16亦已真到.01，尚非同g加密收敛证明。run46366984180继续同源全高度倍率；[当前.06375完整场的24→32模入口](notes/2026-11-30-605683e0-q20-full-frequency-input.md)已绑定15355836649/完整SHA2a28cb52…，run46380551932的M24完整DN/audit已回（15358657029，包e5b57a9e…，metric5.83175e−10），M32在1.17984e−7停（15359136660保全末态），原1e−9门不降；[M48/512](notes/2026-11-30-605683e0-q20-frequency48-entry.md)run46383754246从该真M24父场并行全110688行。初场/全F/J即时远存。
+q20 [16×4实际原返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)首次.01全55344行4.06302348e−11通过；旧4×16亦已真到.01，尚非同g加密收敛证明。run46366984180继续同源全高度倍率；[当前.06375完整场的24→32模入口](notes/2026-11-30-605683e0-q20-full-frequency-input.md)已绑定15355836649/完整SHA2a28cb52…，run46380551932的M24完整DN/audit已回（15358657029，包e5b57a9e…，metric5.83175e−10），[M32在1.17984e−7停](notes/2026-11-30-605683e0-q20-m32-plateau.md)（15359136660保末态）：全73792F逐位复算；48热点均高频π，80位/单ULP实测敏感，未证机器地板，原1e−9不降；[M48/512](notes/2026-11-30-605683e0-q20-frequency48-entry.md)run46383754246从该真M24父场并行全110688行。初场/全F/J即时远存。
 
 恢复源在`scripts/resume_605683e0/`；三代理并行，根统一git/Actions。每个真接受即时远存完整场；入口不算结果。
 
