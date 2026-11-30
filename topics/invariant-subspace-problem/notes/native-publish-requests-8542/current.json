@@ -1,43 +1,33 @@
 {
-  "number": 3967,
-  "message": "ISP 3967: register all C37 whole fields fifteen original sources support eight first",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-C37-all-fields-first-3967-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-C37-all-fields-first-3967-8542.md",
+  "number": 3968,
+  "message": "ISP 3968: derive sparse true P and N positive multiples for the full fourteen basis",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u-zero-sparse-true-PN-3968-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u-zero-sparse-true-PN-3968-8542.md",
+  "archiveResults": "notes/2026-11-30-results-before-u-zero-sparse-true-PN-3968-8542.md",
+  "archiveLog": "notes/2026-11-30-log-before-u-zero-sparse-true-PN-3968-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2两端、3959 Hline0闭；3963 C37→[3967全因子FIRST](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)全15/固定S8/全部原重数已登记待返，120s/1GiB。3964Schur、3965u0free14、3966一般R全16迹恢复已刊；新原NP/mean继续。"
+      "- 外均值5余211/1⁴；3961两端闭、3966一般R迹恢复/Nmean继续。3967 C37三全域实际闭（3.472s/0），全4+1普通拼合稿中，H5余五分拆继续。3965free14→[3968真稀疏PN](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md)全6P/10N/7源98列普通接口已刊；泛域z14输入静备，0试跑。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5：single5、4+1 q0/p0与3959 Hline0已闭，同图Hline全局unit；3963必要C37全未知x/原重数保。3967[全部QQ因子全15原值固定S8 FIRST](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)源码1532行/55071B、输入472行/20095B全静读，旧成功21842字符数学前缀逐字同且仅为同120秒内新目标必需输入；每域全15 NUM/DEN/模数余商先成，固定0…14与S8，allgcd0或余非零整原分量保。原重数幂差和累计ordinary DAG给最终Kold·c·Fopen·S^(5+8Σm)，不膨胀support/不付7x−4。唯一120s/1GiB/外135待返；3964真实Schur三头保而未添入本源。其它分拆与ISP继续。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭。3965一般u0真free7/14、7余源98列及旧z后纤维≤5/10/同m≤30已刊。[3968稀疏真P/N正乘](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md)在原四元代数逐项给P六系数/N十矩阵项，真核行仅zN和z²P即多项式；全7源各14基倍保持qz/ν1/qb和λ/J恢复普通来源，未局部化裸环不抹z厚度。下一全QQ(n,β)98列/z14必要覆盖源静备，未运行。3966一般R全16最高系数唯一迹/ρ、六几何式及全J已刊；原N和活动mean完整普通逆在写，未排空一般e2。双差七值/其它分拆继续。"
     ]
   ],
-  "indexEntry": "- **FIRST完整登记／C37全部QQ常数域、十五原来源、固定S8及原重数普通拼合** — [r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)：source716b5101/55071B/1532行、input693e4321/20095B/472行完整静读0预执行。已成功必要输入21842字符原数学字节不变并纳同一120秒；一次完整QQ分解，每全域先成15 NUM/DEN和真实模数余商，固定源序gcd/S8，EB降头不借泛域5界，allgcd0/余非零分量整保。实际ΣAi ni+Bf=S8后保原m厚度与全积DAG，最终Kold c Fopen S^(5+8Σm)全15actualDEN回原，不新倒x头。唯一120s/1GiB/外135待实际返回。",
+  "indexEntry": "- **完整纯原恒等式／一般u0的稀疏真P、十项N及十四基七源接口** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md)：原四元代数逐项展开P六项与N十个对称矩阵项；真实核行及v³/v²e/ve²/e³普通归约给zN、z²P全多项式，不选根、不反新头。五项同m节点用较低正乘，连同两mean余源形成全部7×14=98列；各步qz/ν1/qb与λ/J有限差商回原，裸环z厚度完整保留。仅重写实际来源并降低中间分母，不声称已解泛域或已有限化位置；0数学执行。",
   "logLines": [
-    "3967 source716b510101a05b2673baeaab87d35648fc1484b2/55071B/1532行、input693e4321f60e27658e8d7535446b8021b7287dba/20095B/472行全静读；from flint至旧EOF21842字符精确相同，新tail全部读，无数学/import/AST预执行。",
-    "源SHA256 c81c9a880ea7afa6c352f3db335f9fbea86e0385662fea9e4c1f4a4bcd36cda3；inputSHA256 2700486a66c1e5dcaea22fd7f33b2774bfeaabafd9c16a5cd0f43cfe64a4258c。所有原z度(-1×8,5,6,6,6,8,7,7)自含核；一次全QQfactor/每域全15actualNUM/DEN模数余商/固定S8。",
-    "base ΣAi ni+Bf=S8实际展开后，原m幂差及全积普通DAG保所有模数项；最终Kold c Fopen S^(5+8Σm)，全部15actualDEN回原；不反7x−4、不把allgcd0/余非零的原分量删掉。",
-    "注册唯一 ISP-8542-20261130-four-plus-one-C37-all-fields-fifteen-support-eight-3967-first，120s/1GiB/外135，旧成功prefix只作必要输入。3959头零独立证书不重跑；新Schur不暗添第16来源。结果严格按实际返回续，普通ISP未完。"
+    "3968原稿b1790a122c49263e7586df309320d5345c6b42ce，14167B/437行，SHA256 cdffa3c9c7fbfcdae66107a2fc61b8e2ae5fd9ba95fcbb36170bb6231d6fee74；root全文读并手核全部6P/10N、四个三次乘法规约、正乘式和原λ/J有限差商，0数学执行。",
+    "真实核行G0,g1z,g2z使zN/z²P多项式；S0/S1=8z/R倍，S2…4=8z²/R倍，保持同M=4m³。完整七源及14自由基给98列，所有ordinary商返qz/ν1/qb，再回NW/ED原来源；未知头与裸z厚度未除。",
+    "3967唯一FIRST实际3.472337506s/exit0/RSS62268、三QQ全因子3^5/3/19全部固定S8普通返回，原m合成目标Kold S61。全4+1正式拼3959头零证书在写，未重跑成功前缀外独立任务。",
+    "后继全QQ(n,β)98列固定z14仅静备source/input，尚无执行；一般unit211全N/mean真极化和9维二次乘法完整普通恢复继续。普通ISP未达完成标准。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542.py",
-      "blob": "716b510101a05b2673baeaab87d35648fc1484b2",
-      "sha256": "c81c9a880ea7afa6c352f3db335f9fbea86e0385662fea9e4c1f4a4bcd36cda3"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md",
-      "blob": "693e4321f60e27658e8d7535446b8021b7287dba",
-      "sha256": "2700486a66c1e5dcaea22fd7f33b2774bfeaabafd9c16a5cd0f43cfe64a4258c"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md",
+      "blob": "b1790a122c49263e7586df309320d5345c6b42ce"
     }
-  ],
-  "firstRun": {
-    "stem": "r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542",
-    "invocation": "ISP-8542-20261130-four-plus-one-C37-all-fields-fifteen-support-eight-3967-first",
-    "sourceSha256": "c81c9a880ea7afa6c352f3db335f9fbea86e0385662fea9e4c1f4a4bcd36cda3",
-    "inputSha256": "2700486a66c1e5dcaea22fd7f33b2774bfeaabafd9c16a5cd0f43cfe64a4258c"
-  }
+  ]
 }
