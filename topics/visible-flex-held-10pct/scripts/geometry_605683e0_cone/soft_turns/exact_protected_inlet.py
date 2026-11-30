@@ -36,7 +36,7 @@ def make_lift(obj,level):
     del obj.initial
     base=type("TwofoldProtectedInlet",(type(obj),),{"initial":native})
     window=(.5,.9)
-    lifted=mods["lift"].install_core_lift(obj.Flow,base,window=window)
+    lifted=mods["lift"].install_core_lift(type(obj.flow(0.)),base,window=window)
     mods["parameter_jacobian"].install(lifted,window=window)
     obj.__class__=lifted
 
@@ -93,6 +93,7 @@ def main():
              "--lam",str(newlam),"--lift",str(newmu),"--tol",str(tol)]
         if freeze:cmd+=["--freeze",freeze]
         rc=subprocess.run(cmd).returncode
+        if rc==22:raise RuntimeError("Inlet implementation exception; see original traceback")
         if rc or not (dest/"accepted-ready").exists():return None
         row=json.loads((dest/"summary.json").read_text())
         print(json.dumps(dict(event="actual_untruncated_core",step=serial,lambda_core=newlam,reference_lift=newmu,modes=m,
@@ -117,4 +118,9 @@ def main():
         if got is None:raise RuntimeError("Exact protected core fixed-metric refinement stopped")
         prior=got
 
-if __name__=="__main__":main()
+if __name__=="__main__":
+    try:main()
+    except (AttributeError,KeyError,TypeError,ImportError,IndexError):
+        import traceback
+        traceback.print_exc()
+        sys.exit(22)

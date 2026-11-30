@@ -1,4 +1,4 @@
-name: Held10 exact R138 material core reference lift on real protected positive shoulders
+name: Held10 exact R138 material inlet in the physical positive-turn flow
 on:
   workflow_dispatch:
   push:
