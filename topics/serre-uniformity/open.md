@@ -44,6 +44,8 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 ## O1：原两jet及真实p进位
 
+[R1583](results/R1583-original-two-cusp-equivalence-complete-dyadic-law-and-slot-32.md)原三条Tate边的真相位/尺度给整个母下降的双向二进恒等式，两不同嵌入的三次扩张证明充分性；全部f₂ₙ/f₄ₙ及母反取、24(p+3)检验窗均保。f₈为旧尖同一行；f₃₂−448f₂去两尖后为固定非零次数≤8核的完整r₀和，未证明该和普遍非零。
+
 [R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
 
 [R1577](results/R1577-original-fourth-order-mother-source-and-three-conjugate-elimination.md)原两自由槽经(θ+1/2)(θ+3/2)D=D(U)+6m₀(θ+a)P+6m₁P保完整偏置。每支真四阶ODE含实际首项补；特征零两支八解惯性独立，固定8×8矩阵除有限坏p外可逆，显式重建唯一F并给三支源相容。原总极阶3g−2使常项/三次项两核准充分；尚未证实际源失配。

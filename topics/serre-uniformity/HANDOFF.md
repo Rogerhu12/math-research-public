@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：37002d4b277174fe112c2dd1b2e8bb442fea5d77**（2026-11-30 19:27:23 UTC；非快进后真实pull --rebase，已检查两README完整diff为空）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。此前公开run46491127776/job142103687284于19:04:08真pull5cb1606cee8b00f5ec0d95a461874a86a440fe24亦成功。每次pull立即读差异、至少每小时，下一次须在本次真实pull一小时内。
+**公开两README已读提交：ca68990d9617eda96fca109fec8d3d12b8b47b3e**（2026-11-30 19:47:01 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
 
 执行环境：19:09终端恢复但旧clone及临时状态已消失；同路径重新blob:none部分clone、sparse本题/工作流，恢复CLI。root独占main、代理交blob；PAT只CLI临时credential helper、不入文件；拒绝即pull --rebase、查两README再推。数学仅公开Actions，本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-full-marked-mod-nine-package.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-complete-bad-two-criterion.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -24,11 +24,12 @@ R1529–1558保同Z主元、两实二次射线、真四次Ξ/2p整式、全部�
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1583](results/R1583-original-two-cusp-equivalence-complete-dyadic-law-and-slot-32.md)原三条Tate边的真相位/尺度给整个母下降的双向二进恒等式，两不同嵌入的三次扩张证明充分性；全部f₂ₙ/f₄ₙ及母反取、24(p+3)检验窗均保。f₈为旧尖同一行；f₃₂−448f₂去两尖后为固定非零次数≤8核的完整r₀和，未证明该和普遍非零。
+
 [R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
 
-[R1577](results/R1577-original-fourth-order-mother-source-and-three-conjugate-elimination.md)原两自由槽经(θ+1/2)(θ+3/2)D=D(U)+6m₀(θ+a)P+6m₁P保完整偏置。每支真四阶ODE含实际首项补；特征零两支八解惯性独立，固定8×8矩阵除有限坏p外可逆，显式重建唯一F并给三支源相容。原总极阶3g−2使常项/三次项两核准充分；尚未证实际源失配。
+R1575/77的两尖先唯一确定原u₁/u₂（p∤7019）；三真CM读数保完整r₀及附加B1。固定四阶母源含D(U)、m₀/m₁和真实首项补，两支八阶矩阵除固定有限坏p可逆；三支源及常项/三次项核准充要，实际偏置失配仍未付。全式见open及原结果。
 
-[R1575](results/R1575-original-two-cusp-elimination-unique-affine-candidate-and-three-terminating-moments.md)同一母函数在0/∞给l₀=ω/48、l₁=233ω/3072；原两自由列2×2 det为−300·11·7019/(2¹⁷·7²·13)，大p除明示有限例外可解唯一u₁/u₂。完整r₀进入真实偏置；三CM减两尖后为三个明确F_ℓ的终止矩，保i=0,N及SS三极/B1的−1。尚未证某矩非零。
 
 R1565–70保原三二边母下降、全伴随矩/缺两低槽、真实邻居谱，以及D(r)=6Σc_(a−i)r_iE_(2a+1−i)的全部r₀和两自由Euler列。物理Gauss相邻式、K″非齐次源/全P′、B1与母端不能删。九素四行及独立母三行均rank2/aug3，run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e，p71须K″；DONE不扩扫。R1564真inert良ℓ<p有cℓ≠0，但原S₂≠0且14985S₃=30914S₂仍须与P2/P3同排。R1478/R1500–62的前缀、整除、Λ≠0、全BP/GM/V、Miller/O、Bᵖcarry/共振、十二尖及全modp²升均保原文/逐字前态；full矩满秩不代偏置失配。
 
@@ -52,4 +53,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1580唯一真线、R1577三支源及R1575唯一偏置继续；R1583整个二进系数律待核，f8重复旧尖，优先实际f32新行。global继续R1584的X^p/p pure二p Cartier低角，须算真正参考共同值与完整FP。O2用R1582同三Miller数和原z_i/U_i指数，继续全3位及小q的同步立方/标量二次行；不得随q换单位。R1578/79下界与原Ξ互反抵消均不代排除。最后实际pull19:27:23，下一小时内同步；O0–O6全OPEN持续。
+O1从R1580唯一真线和R1583完整二进式继续，优先实际第32槽固定核的完整r₀偏置；f8重复旧尖，不将核非零当和非零。global继续R1584的X^p/p pure二p Cartier低角，须算真正参考共同值与完整FP。O2用R1582同三Miller数和原z_i/U_i指数，继续全3位及小q的同步立方/标量二次行；不得随q换单位。R1578/79下界与原Ξ互反抵消均不代排除。最后实际pull19:47:01，下一小时内同步；O0–O6全OPEN持续。
