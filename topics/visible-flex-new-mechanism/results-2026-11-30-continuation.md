@@ -67,3 +67,7 @@
 [完整证明](results/R937-vector-flow-bounds-from-both-hard-rims-and-their-normal-balls.md)把真实材料路径弦上界与两号硬法球给出的线性条带放在同一组未知空间位置上。非负有理行权且全部内点力精确平衡时，硬端功不得超过各边真实支撑之和；浮点余力用到硬端的额外真弦精确补偿并计支撑。可用于任意二维登记的必要界及真实clamped空间方向初始化，不从有限图可行推全壳存在。
 
 [34实际区间返回](notes/2026-11-30-r937-thirty-four-step-positive-width-curvature-and-normal-chord-products.md)：5个正宽曲率胞和8个真实点对产品通过；全动环364胞尝试后仍0已证、1044未决、面积39/50。r=.09尚未结合全D上界，未得到整壳reach。
+
+## R938：固定真实物质的Cartesian有限谱域与432列
+
+[完整构造与约束](results/R938-registered-Cartesian-fields-and-two-sided-spectral-constraints-on-both-bridges.md)在两座桥上完成角登记后添加真实C² Cartesian场，全部硬开领二迹保持；有限系数下两切向列仿射。谱上界与固定polar架的充分下LMI同时约束，独立正奇异值下限不被η>1的上谱误差掩盖。伸长松弛δ与真正Gram误差明确分开。实际曲率主向/有号两序法球、同物质径向分项及四完整格/整对面/D共同进入新形选择。真父为单场q2d9f5f17…，其高曲率失败不改写成已接受闭壳。

@@ -1,0 +1,67 @@
+{
+  "schema": "R938-postregistered-Cartesian-corrections-and-complete-shell-checks-v1",
+  "world": "R938-postregistered-Cartesian-two-braces-432-v1",
+  "fixed_material": "R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1",
+  "parent": {
+    "kind": "measured-single-clock",
+    "run": 46359020363,
+    "job": 141649688628,
+    "head": "015c0c307c55a89706e8e461494585096f27ccda",
+    "artifact": 15349093492,
+    "bytes": 15496798,
+    "sha256": "aae9e8b302d97852e51627fb868eef8d4136c24c68432e21ce52afafc7bfc1ce"
+  },
+  "parent_q_sha256": "2d9f5f17e9c5f7335c6e42b993ea72628c191615cb21ee294c673f30656f9cd5",
+  "previous_radial_observation": {
+    "run": 46354404901,
+    "artifact": 15348331150,
+    "bytes": 10026156,
+    "sha256": "1fc8bc34b684e51374fca35034627101746f7d1d7929a24916a302331f23a12a",
+    "mode": "read prior q and evaluate only named material labels"
+  },
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_complete_registered_Cartesian_tensor_steps_and_closed_shell.py",
+  "workflow": ".github/workflows/visible-r938-registered-Cartesian-steps-with-curvature-and-a-positive-lower-stretch-20261130.yml",
+  "spatial_rounds": 5,
+  "trust": 0.06,
+  "coefficient_box": 0.16,
+  "cut_rounds": 8,
+  "cuts_per_group": 16,
+  "cut_tolerance": 1e-7,
+  "l1_regularization": 0.0002,
+  "independent_floor_targets": [
+    0.05,
+    0.2,
+    0.5,
+    1
+  ],
+  "floor_weight": 0.15,
+  "physical_guard_weight": 0.05,
+  "physical_guard_trust_fraction": 0.02,
+  "sampled_yaw_for_local_contact_rows": [
+    0,
+    0.7853981633974483,
+    1.5707963267948966,
+    0.39269908169872414
+  ],
+  "contact_rows_per_group": 2,
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/results/R938-one-hard-end-Cartesian-field-and-one-angle-clock-on-each-buffered-bridge.md": "2b48d0f350cf6bd221b128d762f5175c58c8952c3e28352460404c33b2abda52",
+    "topics/visible-flex-new-mechanism/scripts/r938_hard_end_cartesian_fields_with_one_positive_clock.py": "e29f63614160978ae8a91c8e28b602a78a0198a26ead0068602529ceae2f2695",
+    "topics/visible-flex-new-mechanism/scripts/r938_single_cartesian_clock_both_complete_bridge_columns.py": "1c908575d9eab6cffaa39f3d85fa36e1bf4eda949f76c3184c406fca5f04b18e",
+    "topics/visible-flex-new-mechanism/scripts/r938_whole_shell_steps_on_two_hard_end_Cartesian_fields.py": "2137252fd12143baeaefa09e2fa534e6020c065d4465187f1695c2d5fdcc8be6",
+    ".github/workflows/visible-r938-two-hard-end-Cartesian-fields-on-the-actual-buffered-shell-20261130.yml": "a7971b3d01940185d9295bc6ef686c7ee6c5f9fb5a62b12d5d2cc00924e14022",
+    "topics/visible-flex-new-mechanism/scripts/r938_vectorized_registered_angular_core_gram_variations.py": "5c93c79771c4dc04599a2a78096a75e459dd2df2409c11fc8de4880e27a0da19",
+    "topics/visible-flex-new-mechanism/scripts/r938_constant_positive_phase_witness_rows_and_complete_retests.py": "f9671cfed91f22260b0facec61dab1d8a8fc68adb0197179d5c4fdc753d82106",
+    "topics/visible-flex-new-mechanism/scripts/r938_constant_amplitude_ninety_columns_and_true_orbit_trials.py": "43d6f92a6fdf7494cafe7c553ea62fe8b6dffed779b2a29a078fd2ace3fdfd22",
+    "topics/visible-flex-new-mechanism/computations/request-r938-two-hard-end-Cartesian-fields-and-one-clock-on-each-buffered-bridge-20261130.json": "6138dd8d04fa83cce237063d7e927bdc848c7611350b76ca533510550291bbda",
+    "topics/visible-flex-new-mechanism/notes/2026-11-30-r938-single-hard-end-clock-bridge-steps-and-the-closed-shell-curvature.md": "319602d6997efea4cdbb6c7b654e5599d01e8aacc46f154e66262fe4809ccf69",
+    "topics/visible-flex-new-mechanism/results/R938-registered-Cartesian-fields-and-two-sided-spectral-constraints-on-both-bridges.md": "06b7ddbfc3932e1c0d3967831f77f16fe5f0ea6177ceb4a8344172df476f20f2",
+    "topics/visible-flex-new-mechanism/scripts/r938_postregistered_cartesian_fields_on_both_complete_bridges.py": "84308cc0a226f7788caea578591b9d8fc29abc1f1600fe2d057876f6f557365a",
+    "topics/visible-flex-new-mechanism/scripts/r938_actual_registered_convex_upper_and_polar_lower_tensor_cuts.py": "6d1293a4851b95d09debf73350d02d05921b4ca224779fe47a78d4076a76e873",
+    "topics/visible-flex-new-mechanism/scripts/r938_ordered_real_shell_support_variations_after_material_registration.py": "35f3605232b2198c549f1d8f58d0f112086c189fe611b04a777d384360aeb840",
+    "topics/visible-flex-new-mechanism/scripts/r938_signed_radial_terms_at_attained_registered_bridge_labels.py": "34ec151046b5208e75e2c572113c6c64177cc958acd54044550ef850e3cc7475",
+    "topics/visible-flex-new-mechanism/scripts/r938_actual_four_grid_curvatures_and_ordered_ball_pairs_at_retained_marks.py": "6ed50447a93c2c1e401202b01608274295d83114aef0ae7617f3a21a822aa7b4",
+    "topics/visible-flex-new-mechanism/scripts/r938_complete_registered_Cartesian_tensor_steps_and_closed_shell.py": "33d5d522b9e5002038209be9b29c23b1cdcf2064d1befcc3327f1bf5c2f0220d",
+    ".github/workflows/visible-r938-registered-Cartesian-steps-with-curvature-and-a-positive-lower-stretch-20261130.yml": "babdfe6c19ade352256e1d133f062c427de6cd9280091d4e4b1b34a00f9514bc"
+  }
+}
