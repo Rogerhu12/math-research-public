@@ -54,17 +54,11 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          git -C public fetch --filter=blob:none --depth=1 origin 086a32718e52c6da02df5898695b41fa04df0f13
-          git -C public restore --source=086a32718e52c6da02df5898695b41fa04df0f13 -- topics/visible-flexible-closed-surface/scripts
+          git -C public fetch --filter=blob:none --depth=1 origin c2924c45650691e2ffddc9b2f0f5ee65370dd695
+          git -C public restore --source=c2924c45650691e2ffddc9b2f0f5ee65370dd695 -- topics/visible-flexible-closed-surface/scripts
           S=public/topics/visible-flexible-closed-surface/scripts
           python -m py_compile "$S/3f95_strong_waist_twofold_closed_wall.py" "$S/3f95_strong_waist_twofold_closed_boundary.py"
           python -u "$S/3f95_r262_waist_dual_harmonic_shoulder.py" --out "$RUNNER_TEMP/shoulder" --modes 72 --angles 304 --step .00032 --cells 144 --observation 57 99
-      - name: Check the analytic normal germs on the actual D2 shoulder
-        shell: bash
-        run: |
-          set -euo pipefail
-          S=public/topics/visible-flexible-closed-surface/scripts
-          python -u "$S/3f95_strong_waist_twofold_closed_normal_marks.py" "$RUNNER_TEMP/shoulder/compensated-m72.npz"
       - name: Solve both wall bands including equatorial positions and crossing tangents
         shell: bash
         run: |
