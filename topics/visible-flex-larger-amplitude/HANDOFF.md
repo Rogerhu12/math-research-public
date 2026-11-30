@@ -56,6 +56,6 @@ root于2026-11-30T10:39:20.771351+00:00在公共Actions临时partial sparse clon
 - **R1155同g真中性轨。** 直接在同R1152整个F₀用真实ζ及单位速轨，全部相完整算子<.394但站>.38；两含角行精确、全材料欧弦不增，全reach≥.94、held>1.75、开握/δE同场。五图六jet源随稿；剩余径行要真实补，不把两行当全度量。
 
 - **R1157全宽极限约束。** 对同初g、共同正reach及全域误差趋零，真测地弦与法球给C1,1等距极限；整平面二次吹起证asymptotic站|V|≤√−K。R1154实中相P/8站|V|>.30而√−K<.0002，故排其这个固定宽度极限；不排单一有限N或定量1ppm，继续改真实非平面极限环。
-<!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 137f0fe787726b49e624aeabeeabc9f34c5470b7
 <!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 56b059bbe5871eee6c0a960f4d62c025d2393e77
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 913e64f8e519e5a01692956afcc51f8e1fc9524d
+<!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 9191d4b6c417833c7a885c1299e976285641fa77
