@@ -1,0 +1,41 @@
+{
+  "schema": "nov15-static-source-review-whole-fields-v1",
+  "basis": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+  "reader": {
+    "role": "inverse of original textual source-observation side record",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_static_source_observation.mjs",
+    "name": "restore_ended_static_source_observation.mjs",
+    "bytes": 1519,
+    "sha256": "ede04d2ae3dab28b8776cb35531d712e8a3e62aec885224b2410670adbbe8d9a",
+    "git_blob_sha": "68823505e13f1e3f0a28902367cab1575a7af441"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request83-source-roundtrip-static.json",
+        "name": "2026-11-15-request83-source-roundtrip-static.json",
+        "bytes": 32907,
+        "sha256": "748735e36580ca30d0aa1cf68569508339eba2b6a72511ac3a537cd75e986190",
+        "git_blob_sha": "57edbd25f37812a765c6fd401d123e8d6cf7a158"
+      },
+      "new_note": {
+        "role": "completed source-observation receipt sharing its actual intact source",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request83-source-roundtrip-static.json",
+        "name": "2026-11-15-request83-source-roundtrip-static.json",
+        "bytes": 5233,
+        "sha256": "73cc4c8ee8762f553649cc3fece364461f5da478af96d7cf40fa19cbe787e633",
+        "git_blob_sha": "dea2fda2e0ef40bbe30e270c11d5ce29fe253961"
+      },
+      "source_input_for_inverse": {
+        "commit": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+        "path": "topics/visible-flexible-closed-surface/scripts/78718-tail-fourier-root-momentum.mjs",
+        "git_blob_sha": "6cb0985520931874fb68ea251f899e1f32968c13",
+        "bytes": 13809,
+        "sha256": "cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88"
+      },
+      "bytes_saved": 27674,
+      "precise_scope": "The single recorded administrative test imported no scientific module and made zero scientific calls. The only reference to this note in the current topic is the historical interface explanation. The actual worker loads the original carrier module and its observation hook, both independently preserved. The source strings here are outputs of the concluded static check; its unique original subobject, checks, control flags, parser receipts and two literal instrumentation edits all stay at the same location. The two old strings were separately compared in full to the actual source and the two values with the recorded edit applied. Whole receipt inverse was compared byte-for-byte."
+    }
+  ],
+  "net_topic_if_all": 26155
+}

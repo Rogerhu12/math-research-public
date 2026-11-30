@@ -1,0 +1,160 @@
+{
+  "schema": "completed-nov12-git-publication-program-source-sharing-v1",
+  "basis": "bfb86e96f816f2a885a5365c3ac886edb70f06a8",
+  "existing_reader": {
+    "role": "byte restorer for completed archive of publisher and Git pack administration",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_publisher_program.py",
+    "name": "restore_ended_publisher_program.py",
+    "bytes": 1477,
+    "sha256": "e154c66791d33b8ff73662c312663097f7bfb159cdc176c62fb389b914a99173",
+    "git_blob_sha": "783e34ca3a42a50015e36e9e21c3a9fd3c42fdfb"
+  },
+  "role_evidence": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-publication-object-batch-recovery.json",
+      "bytes": 891,
+      "git_blob_sha": "4f2a05e0c7735df2b0e6d4b4f09904ad4aa8ad9d",
+      "sha256": "1f50a9869f5026d2a26ca172612363ecd3b9d85a760ebde6cc9e5410000a3790"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-publisher-rebase-rule-adaptation.json",
+      "bytes": 1179,
+      "git_blob_sha": "08e74a1cd0648f8070bbc40a7afd51319c5ce3b3",
+      "sha256": "61642be8d81e22965017ea3b2c6afad87cc330d0fe3ae691e3f46288a66c7cd7"
+    }
+  ],
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint.py",
+        "name": "publish_topic_checkpoint.py",
+        "bytes": 10844,
+        "git_blob_sha": "6bc7da7a9095b8e8ad8c5b230d0d5554df606dc8",
+        "sha256": "70543eb55ed6932cf18a4ebc3228524fc100fd61e4bb88837cbf7b0458eb3cc3"
+      },
+      "new_note": {
+        "role": "same-path original Git administrative compatibility entrypoint",
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint.py",
+        "name": "publish_topic_checkpoint.py",
+        "bytes": 1899,
+        "sha256": "5e2fa89c20144a31d9a3d84f48bed488dcc63893c7b005a18551619fa83db349",
+        "git_blob_sha": "df37c02eb2a733be858e38203a42e278e64ee9af"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_rebase.py",
+        "name": "publish_topic_checkpoint_rebase.py",
+        "bytes": 13405,
+        "git_blob_sha": "17bf7ff883f90963c8dfe0d0554a69a4f795516f",
+        "sha256": "b8d4f7ca3337960d59690b719bae3a3149b80a467d2fff4e48c9efb5f23be676"
+      },
+      "bytes_saved": 8945,
+      "inverse": "python SAME_PATH --emit-historical-source prints the prior whole byte string. Other argv or import execute the exact recovered source with original __file__ and __name__."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_cached.py",
+        "name": "publish_topic_checkpoint_cached.py",
+        "bytes": 13207,
+        "git_blob_sha": "5da1a00f57c9a802ac1f603cd4b6a3562a6b6abb",
+        "sha256": "4e940463fbc4e9d165de8ab71dc69c029f4795ecd75755dfb3eb23f91d0b9d1b"
+      },
+      "new_note": {
+        "role": "same-path original Git administrative compatibility entrypoint",
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_cached.py",
+        "name": "publish_topic_checkpoint_cached.py",
+        "bytes": 1644,
+        "sha256": "447fd9b2aee1942d233a6e38dd12317caf68809ae9e6a06dbed0ba60be4e0e85",
+        "git_blob_sha": "00cccf91f5d0c062d130c587ead083733c22db36"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_rebase.py",
+        "name": "publish_topic_checkpoint_rebase.py",
+        "bytes": 13405,
+        "git_blob_sha": "17bf7ff883f90963c8dfe0d0554a69a4f795516f",
+        "sha256": "b8d4f7ca3337960d59690b719bae3a3149b80a467d2fff4e48c9efb5f23be676"
+      },
+      "bytes_saved": 11563,
+      "inverse": "python SAME_PATH --emit-historical-source prints the prior whole byte string. Other argv or import execute the exact recovered source with original __file__ and __name__."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_fast.py",
+        "name": "publish_topic_checkpoint_fast.py",
+        "bytes": 12248,
+        "git_blob_sha": "f97e14729097965153cb1a9e46aa8488e04b2d85",
+        "sha256": "6bba64265fed2a1fe2edb6b4c06a18ab7ce5e1d57f6041b6ca648fa92b13e495"
+      },
+      "new_note": {
+        "role": "same-path original Git administrative compatibility entrypoint",
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_fast.py",
+        "name": "publish_topic_checkpoint_fast.py",
+        "bytes": 2076,
+        "sha256": "4d6b61bbfdae68dca49e3e56fd2f178ed8a7a0b3b5131818c10a44e455956f38",
+        "git_blob_sha": "60362e136a619781d5230243a7270c888b001088"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_rebase.py",
+        "name": "publish_topic_checkpoint_rebase.py",
+        "bytes": 13405,
+        "git_blob_sha": "17bf7ff883f90963c8dfe0d0554a69a4f795516f",
+        "sha256": "b8d4f7ca3337960d59690b719bae3a3149b80a467d2fff4e48c9efb5f23be676"
+      },
+      "bytes_saved": 10172,
+      "inverse": "python SAME_PATH --emit-historical-source prints the prior whole byte string. Other argv or import execute the exact recovered source with original __file__ and __name__."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_negotiated.py",
+        "name": "publish_topic_checkpoint_negotiated.py",
+        "bytes": 13178,
+        "git_blob_sha": "14d6cc6dc3cdda6b53c8a5fd6cd4f323a28d75e0",
+        "sha256": "8d98a7cb8f57390803d90d1396d7d2cb3ffa94a0b95aa77e2b17eb22659a3fe9"
+      },
+      "new_note": {
+        "role": "same-path original Git administrative compatibility entrypoint",
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_negotiated.py",
+        "name": "publish_topic_checkpoint_negotiated.py",
+        "bytes": 2089,
+        "sha256": "eb9865578108b2053b473a540244c756e21afb28f54f2bc928e77ab353a73089",
+        "git_blob_sha": "6030fd6f9a1678d006babcffd1e104b43edcf823"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_checkpoint_rebase.py",
+        "name": "publish_topic_checkpoint_rebase.py",
+        "bytes": 13405,
+        "git_blob_sha": "17bf7ff883f90963c8dfe0d0554a69a4f795516f",
+        "sha256": "b8d4f7ca3337960d59690b719bae3a3149b80a467d2fff4e48c9efb5f23be676"
+      },
+      "bytes_saved": 11089,
+      "inverse": "python SAME_PATH --emit-historical-source prints the prior whole byte string. Other argv or import execute the exact recovered source with original __file__ and __name__."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_object_batches.py",
+        "name": "publish_topic_object_batches.py",
+        "bytes": 8924,
+        "git_blob_sha": "65c3421683af312bbf5ff18e9b1be4af0d0b63f0",
+        "sha256": "8f1b2e53132b8d73a49317e8c873c4db4af20be68ec93012451e7dce1d93e66e"
+      },
+      "new_note": {
+        "role": "same-path original Git administrative compatibility entrypoint",
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_object_batches.py",
+        "name": "publish_topic_object_batches.py",
+        "bytes": 2567,
+        "sha256": "3f624e1c0d5dd1f0117b17e7cbbba50f75f39a05c06fa78331ec891cec4f4716",
+        "git_blob_sha": "531cf13b6e71b366a2b81920779cc33486499317"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/computations/publish_topic_object_batches_v2.py",
+        "name": "publish_topic_object_batches_v2.py",
+        "bytes": 10915,
+        "git_blob_sha": "74080a8dd0eebd60d63eec74776e9f518fd90614",
+        "sha256": "ee1369a8a41961cab94bb4e9101f281ca8d1777529424bd2fbe8c0fc75722977"
+      },
+      "bytes_saved": 6357,
+      "inverse": "python SAME_PATH --emit-historical-source prints the prior whole byte string. Other argv or import execute the exact recovered source with original __file__ and __name__."
+    }
+  ],
+  "net_topic_if_all": 48126,
+  "scope": "Five archived Git-only disposable-clone/cache utilities from the November 12 snapshot. The completed old object-batch invocation has formal exit 130 and was superseded by verified tree-only v2 (both exact source hashes in the original receipt). Four legacy checkpoint helpers use prior checkpoint/cache logic; the explicit README rule revision replaced that publication procedure with the retained rebase publisher. These files solely transfer already existing Git objects: no one writes/reads them as a geometry, numerical input, scientific restore source, or output. The independent retained rebase and v2 siblings are actual source bodies. Every original source byte was reconstructed and compared directly, including program-specific CLI, retries, flags and imports. The separate current public Actions publisher is unaffected."
+}
