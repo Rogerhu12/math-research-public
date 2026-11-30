@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：42dfa2e8552a966901e74102c44ba1a15399097a**（2026-11-30 22:17:39 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本c2c4ee6fd756304def88051882e732903e6684ad /21:48:07，run46520502566/job142207648483；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：b467917689d963f3ec27789ef54ee9e9e7b7057a**（2026-11-30 22:20:44 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本c2c4ee6fd756304def88051882e732903e6684ad /21:48:07，run46520502566/job142207648483；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，22:11复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic107915323字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-high-bad-prime-slot.md)、[完整open前态](open-archive-2026-11-30-before-high-bad-prime-slot.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-complete-binary-Selmer.md)、[完整open前态](open-archive-2026-11-30-before-complete-binary-Selmer.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -16,15 +16,17 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1606](results/R1606-original-inert-denominator-and-the-complete-binary-Selmer-module.md)四固定A的Sel₂(Q)恰δ₂U；原偶倍Q与O在d的六标记好模型碰合，支付指定T₂整运输。每个负ℓ的全部H¹拉回落真实Tate线，严格群维e₂由全部bℓ锁定；ωU给实际cor原像，Sel₂(F/K)≅F₂^n⊕F₂[C₂]^e₂。与同F的R1572两p式相减，Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc；不需三检测，未以Sha非零排全负。
+
 R1605四裸EDS的B_n=1恰n1，d19另n2；固定a>1除(19,2)以Reynolds Th1.4得a|n完幂有限。各a阈值不统一，变动素指标/d19两倍奇指标仍开。R1603四标记j全部扭的H=|D|⁶H_j、指数尾与高度计数保原文，未证C(P)=0。
 
-[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
+[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同Z_*的v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1。实际支撑/整塔约束保前态，两检测位可不同；仅原F[p]≅A[p]，无F[d]同构。
 
 [R1592](results/R1592-original-deeper-three-adic-index-witnesses-at-53-and-8747.md)同指标p>9000时，原q53的真[9]坐标及d67两个Hasse非零值给d43/67/163的27|p+1；原q8747的Miller三降与两D₂六D₃精确给d19的2187|p+1。四固定线的k2全排、d19另排k3…6；仍须处理d19的k≥7及另三线k≥3，绝非主目标完成。
 
 R1581/82/85/88/90原三进整mark、定向导子、完整Miller差、U₀/Δ_R及PA[9]/PF三根度数27/81保原文；k1由R1591排，更深界见R1592。a₀=−1、深层全cube、本位零和标量二次行不删。
 
-R1572/74/78/79原双Selmer、Brauer掩码及R₂/R₃≫p^(256/103−η)保open/原文；导子、全部Z坏位、全负及p进零都保，仍与logZ=O(p)相容。
+R1572/74/78/79原双Selmer、Brauer掩码和R₂/R₃≫p^(256/103−η)保前态；同Z全坏位/本位零都保，仍兼容logZ=O(p)。
 
 R1529–1558真Ξ主互反抵消及全部零支保open/前态；B₁=1不得套非整EDS，四M_d不代全部E。
 
@@ -57,11 +59,11 @@ R1602完整静态参考以全Weil有限étale迹锁CM值，actual二p余项全�
 
 R1597更正完整σ：S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L；旧R1576同步改。R1595全p/p+j高源、2p正合与整FP高尾截止已付，CM保j≡1mod3；两者现按R1608同actual F全加。
 
-R1584/86原E-exact参考、二p极界、全Weil Cartier落V₃且E_m杀、精细H_N/Ξ已付；FP真首子项为pH_N只读模p，R1584§5尺度已更正。全部允许变化、共同参考及高源边界保原文/前态。
+R1584/86原E-exact、二p极界/Weil Cartier及H_N/Ξ保前态；FP真首子项pH_N只读modp，全部允许变化及高源界不撤。
 
 R1571/73/76全部SS→CM、T₁真极、两deck/全ram3/6及原critical normal保原文；近似σ与actual S₂区分不撤。R1608仅付全源有限读取，whole I/pI非零仍待。
 
-R1491–1567全部actual normal/reference、κ₀−b₀、old/top、临界高Γ、Ω/CM及两base/接口保原文/前态。whole I/pI须保λ、低digits/inactive/socle、偶Hecke；R1520 DI与CM真抵消。R1423只pureβ/R1438只单Q，CM ram3/node6/full12ma及FP各p分母不省。
+R1491–1567全部actual normal/reference、old/top、两base/接口及κ₀−b₀保前态。whole I/pI保λ/低digits/inactive/socle/偶Hecke；R1520真抵消、CM ram3/node6/full12ma及FP分母不撤。R1423/R1438只属pureβ/单Q。
 
 ## 已付输入及永久边界
 
@@ -73,4 +75,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1609原坏素全核/真实尾继续原非零χ全前缀与P2失配；R1593/99全尾及球谐原函数保留。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删；R1597/1602/1608已闭全源总式与参考公共行，继续同一whole V_M/I上的高Γ/实际偏置非包含。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。Actions真实pull21:48:07，原本地恢复即合并；O0–O6全OPEN持续。
+O1从R1609原坏素全核/真实尾继续原非零χ全前缀与P2失配；R1593/99全尾及球谐原函数保留。global的R1586/95/97/1602/08全源总式与公共行已付；继续同一whole V_M/I的高Γ、actual偏置及最后非包含，全部CM/接口/inactive不删。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。Actions真实pull21:48:07，原本地恢复即合并；O0–O6全OPEN持续。

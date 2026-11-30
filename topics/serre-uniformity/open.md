@@ -1,12 +1,12 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-high-bad-prime-slot.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-complete-binary-Selmer.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
-O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
+O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
 ## 原最低型：准确未付入口
 
-[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。各SS/CM/cusp极、pointed差、fixed-P配对和whole I/pI仍未付。
+[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。后续R1608已付fixed-P的完整共链总读取；actual V_M/高Γ、pointed输入与whole I/pI非包含仍待。
 
 [R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)原finite-flat有界Cartier代表在同一物理strict框给精确全节点式(12)，κcyc≡(p−1)! modp²。下降Γ₀整x=0及完整低于p²递推付U_d∈xᵖ，raw误差阶p(p−1)²；原全部Sℓ≠ℓ节点的Kummer单位差即使除p也超窗口。指定pointed差H_Q不删；同字面H的PS微分缺陷与三个负槽(27–31)全保，未求原Ω/T₁/u_N及whole I/pI。
 
@@ -14,9 +14,11 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 [R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。
 
-原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；原T₁、old u_N、actual γ下一位、wholeΩ和全CM/twister/centre/SS总共链未付。两个base maps及de Rham列的可读性不代这一步。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
+原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；原T₁/old u_N/actual γ下一位的指定输入及wholeΩ仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1606](results/R1606-original-inert-denominator-and-the-complete-binary-Selmer-module.md)四固定A的Sel₂(Q)恰δ₂U；原偶倍Q与O在d的六标记好模型碰合，支付指定T₂整运输。每个负ℓ的全部H¹拉回落真实Tate线，严格群维e₂由全部bℓ锁定；ωU给实际cor原像，Sel₂(F/K)≅F₂^n⊕F₂[C₂]^e₂。与同F的R1572两p式相减，Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc；不需三检测，未以Sha非零排全负。
 
 [R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
 
@@ -30,15 +32,15 @@ R1594原四列全正指标的O((log2H)^(500/167+ε))短区间界对3ᵏt−1一�
 
 R1592同指标p>9000时q53/8747原真坐标、Hasse与Miller三降分别给d43/67/163的27|p+1、d19的2187|p+1；更深层及全部E仍开。完整八次迹递推、素性余数与阈值保原文/逐字前态。
 
-R1591同q17的真实唯一普通j/超奇j8和G九阶因子给四固定线p≡−1mod9，关闭k1。R1592已将原负一深度推进；各完整原阈值、模标记与非CM范围保原文/前态。
+R1591同q17真实普通/超奇j及G九阶排四线k1；R1592推进更深。全部阈值/模标记/非CM范围保前态。
 
-R1590同一Art/复格Weil标记锁PA[9]=H(∛U₀)与K₀；原PF自身三根的度数27、联合81，a₀=−1及全部本位零保留。完整三根、导子及方向见原文/逐字前态。
+R1590同Art/复格Weil mark锁PA[9]=H(∛U₀)/K₀；PF三根度27/联合81，a₀=−1及本位全零保前态。
 
-R1588已付U₁/U₂显式整立方、U₀唯一非零类及Δ_R的ζ类/H(μ₉)；原全部mark、a₀零支与坏位Frob方向见原文/前态。k1另由R1591排，深层仍开。
+R1588原U₁/U₂整cube、U₀非零、Δ_R的ζ类/H(μ₉)保前态；全mark/a₀零/坏位Frob不删，深层仍开。
 
 R1585原Z_*=(Z/3)Z在三处深度恰v₃(p+1)，全负ℓ估值界及模3^(k+2)非交换已付；高k模九全零支保留，详原文/逐字前态。
 
-R1581/82原整T₃与指定mark、定向三/六次导子、全部Miller差及联合域独立性保原文/逐字前态；好位三cube、标量补集二次行与本位全零均不删，未排实际Z。
+R1581/82原整T₃/mark、定向导子、全部Miller差与联合独立性保前态；好位全cube/二次补行/本位全零不删，未排Z。
 
 [R1579](results/R1579-original-marked-mod-nine-character-and-cubic-valuation-radical.md)同一模六标记的模九真差投到W=F₉φ，像W⋊D₄；原Tate非零幂零锁Nw=1。固定四次底的真三/六次Hecke角色在每个3∤vℓZ位恰两驯标签，导子Norm≈R₃²；两类反射的全Euler幂及全部Z坏位给R₃≫p^(256/103−η)。不要求与R₂支持相交，不假设p进非零，仍未排原Z。
 

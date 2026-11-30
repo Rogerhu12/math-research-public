@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全负分母的完整二Selmer群模及同F的Sha差**：[R1606](results/R1606-original-inert-denominator-and-the-complete-binary-Selmer-module.md)四固定A的Sel₂(Q)恰δ₂U；原偶倍Q与O在d的六标记好模型碰合，支付指定T₂整运输。每个负ℓ的全部H¹拉回落真实Tate线，严格群维e₂由全部bℓ锁定；ωU给实际cor原像，Sel₂(F/K)≅F₂^n⊕F₂[C₂]^e₂。与同F的R1572两p式相减，Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc；不需三检测，未以Sha非零排全负。
+
 - **同一高权坏p槽与原CM自配对的精确比例**：[R1610](results/R1610-original-high-block-bad-prime-slot-and-CM-self-pairing.md)原高Φ_D的完整坏像由单行S(D)读取，真[Rᵖ]Φ_D=−cᴺS(D)/r。原负块Θ²与绝对Cartier逐点给同一S核/母正交超平面；Bézout首系数和整终止Saalschütz锁单位I，S(D(r))=−Iℓ_r(N_w)/P₀，S(D_*)=−IG(T_A,T_A)/(6m²)。这只识别同一坏槽，η零支/P2及实际偏置保留，不混用R1601另一theta的−54。
 
 - **原一次坏素算子的完整像与同一仿射尾**：[R1609](results/R1609-original-bad-prime-full-image-and-exact-affine-tail.md)原低权候选的一次保系数U_p经可分Igusa/Fermat降为P¹三倍极的完整残数；核恰〈N_w〉，全像为deg≤N−1负块。原P3等价N个真p(2+3j)槽全零且N_r≠0；外Frobenius/原Q的cusp相位保留。同一仿射尾E的两读取接原CM自配对和−P₀²；原η零支、P2/全前缀仍保，未证不相容。
