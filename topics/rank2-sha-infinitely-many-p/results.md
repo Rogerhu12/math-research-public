@@ -39,3 +39,5 @@
 已证明：判别式−7完整属权在原32p权四分量得到实际向量系数模性；唯一7处因子a7(h1)²−56²为p单位，原good Hecke保全部非本原向量。 [完整证明](results/R1082-genus-weighted-abel-jacobi-coefficients-at-the-original-level.md)。
 
 已证明：同一物理h1与四水平根给严格4t_p²=u1²：完整负959图一次p可除等价原充分判据；无需负扭复高度或L′非零。无限p的第一次非零仍欠。 [完整证明](results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md)。
+
+已证明：原U/K上全usual Sha满足p²Θ=res corΘ且pSha(U)被G固定；原整三槽的补偿行Ω在预留一层后全usual，残余为原保护p²类的限制。 [完整证明](results/R1084-the-whole-old-sha-transfer-and-the-high-usual-three-slot-row.md)。

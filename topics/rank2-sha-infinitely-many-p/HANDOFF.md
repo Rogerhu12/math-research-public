@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:47:18 UTC，main 81db5fbfcad8a05b49dca79ae62ae916b60eb9d1。
-私库：2026-11-30 22:47:19 UTC，main 6327efaa2475c4417e8d3491797cac148963a55a。
+公开：2026-11-30 22:47:21 UTC，main 62c9e6a02d9d1004c135b79de6fe6aefd0591bde。
+私库：2026-11-30 22:47:21 UTC，main 653580988517f26f10ac5fb0fae7f74111b40d85。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -65,3 +65,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [r1082-aj-one-seven-transfer](results/R1082-genus-weighted-abel-jacobi-coefficients-at-the-original-level.md)：判别式−7完整属权在原32p权四分量得到实际向量系数模性；唯一7处因子a7(h1)²−56²为p单位，原good Hecke保全部非本原向量。
 
 [r1082-negative-graph-physical-central-period](results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md)：同一物理h1与四水平根给严格4t_p²=u1²：完整负959图一次p可除等价原充分判据；无需负扭复高度或L′非零。无限p的第一次非零仍欠。
+
+[whole-old-sha-transfer-and-high-usual-row](results/R1084-the-whole-old-sha-transfer-and-the-high-usual-three-slot-row.md)：原U/K上全usual Sha满足p²Θ=res corΘ且pSha(U)被G固定；原整三槽的补偿行Ω在预留一层后全usual，残余为原保护p²类的限制。
