@@ -159,6 +159,6 @@ root于2026-11-30T17:25:59.381223+00:00在公共Actions临时partial sparse clon
 - **R1202。** R1202完整厚鼓包平移保持两整marked帽全部边界distance函数及全Clairaut散射，reach≥1/D0<9.7/held>2/握≥2.26/E3。距离球面积直接给当前像任固定帽标号eps>.10；不能由端距/散射或C0 Gram推出全g。6720B三图/三标号/六jet完整源同刊，尚未运行。
 
 - **R1204。** R1204固定正h=.30 exp(−1e8)、真实闭双开握、全reach≥1/D<7.26/held=3.2；完整有限扭场relative Gram<5.90e−8但任2D同像重标有eps>3e−8下界，故不能冒固定g精化完成。真空间radial geodesic另排指定硬π外迹的准确厚填充；下一步须释放真实外迹/高度，不继续缩h。5895B任意指数六jet源同刊，尚未运行。
-<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 5474ec9da57f72a7d0c38cdee8c3c76f727719ef
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull d0c82e9eb35cc80ea23f92e7e53181b5944fb653
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 5983e86b0330d5376e8525a7e54f77b1fb327339
+<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 382f6fd9cb44157b5d6bcc65fa6df0028a6a2063
