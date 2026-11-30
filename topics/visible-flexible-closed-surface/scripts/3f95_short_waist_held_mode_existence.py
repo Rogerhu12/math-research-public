@@ -34,7 +34,7 @@ def Fpoly(first):
     return [2*delta**2/7,-delta,Q(1)]
 
 def iq(a):return iv.mpf(a.numerator)/a.denominator
-def gain(b,side,R):
+def gain(b,side,R,order=3):
     iv.dps=40
     total=Q(0);floor=Q(1);d=iq(delta);bb=iq(b);ri=iq(R)
     for l,h in zip((Q(0),delta),(delta,Q(1))):
@@ -49,15 +49,15 @@ def gain(b,side,R):
                 al=p5*p3/p4**2;be=v*p5/p4
             else:
                 ff=v*v-d*v+2*d*d/7;fp=2*v-d;al=2*ff/fp**2;be=ff/fp
-            val=8*(rv*al-rvv*be)/r
+            val=(order*order-1)*(rv*al-rvv*be)/r
             bound=Q(*to_rational(abs(val)._mpi_[1]));lower=Q(*to_rational(r._mpi_[0]))
             total+=Q(ceil(bound*(1<<28)),1<<28)*(vh-vl);floor=min(floor,lower)
     return total,Q(floor.numerator*(1<<32)//floor.denominator,1<<32)
 
-def certify(b,side,R,dg=34,pieces=None):
+def certify(b,side,R,dg=34,pieces=None,order=3):
     grid=[Q(0),delta,Q(1,10),Q(1,4),Q(1,2),Q(3,4),Q(1)]
-    k=Q(8);a=Q(3,4)
-    integrated=Q(0);p0=Q(1);worst=Q(0);g,rmin=gain(b,side,R)
+    k=Q(order*order-1);a=Q(3,4)
+    integrated=Q(0);p0=Q(1);worst=Q(0);g,rmin=gain(b,side,R,order)
     for l,h in zip(grid,grid[1:]):
         hh=h-l;V=add([l],scale(B.V,hh));Y=add([Q(2)],scale(pow(V,2),-1));Y2=pow(Y,2)
         P6=product(pow(V,6),pow(Y,3));D6=B.to_v(P6)
@@ -65,7 +65,7 @@ def certify(b,side,R,dg=34,pieces=None):
         vc=(1+np.cos(np.pi*(np.arange(dg)+.5)/dg))/2
         vp=float(l)+float(hh)*vc
         r,rv,rvv,ff,fpv,fppv=H.terms(vp,float(b),side,float(R),float(delta))
-        A0=8*(rv*fppv-rvv*fpv)/(r*fpv**2)
+        A0=float(k)*(rv*fppv-rvv*fpv)/(r*fpv**2)
         fg,wg=np.polynomial.legendre.leggauss((dg+11)//2)
         xi=vc[:,None]*(1+fg)/2
         tphys=float(l)+float(hh)*xi
@@ -115,3 +115,4 @@ if __name__=='__main__':
         for b in bs:
             enc,row=certify(b,side,R);ends.append(enc);print(json.dumps(row),flush=True)
         assert ends[0][1]<0<ends[1][0] or ends[1][1]<0<ends[0][0]
+
