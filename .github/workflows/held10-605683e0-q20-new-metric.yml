@@ -1,4 +1,4 @@
-name: Held10 enclose the entire real central Cartesian cap and its common physical rim
+name: Held10 differentiate the actual fully matched 32-mode physical annulus
 on:
   push:
     branches: [main]
@@ -8,7 +8,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-m3-full-central-tensor-certify
+  group: held10-605683e0-m3-final-outer-32-DN
   cancel-in-progress: false
 jobs:
   continuous-cap:
@@ -32,45 +32,85 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15387365278'
-          run-id: 46433595467
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/central
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15384649149'
-          run-id: 46431517143
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/disk
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15384914663'
-          run-id: 46432831223
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/bg
-      - uses: actions/download-artifact@v4
-        with:
           artifact-ids: '15378311454'
           run-id: 46417969421
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/design
-      - name: Enclose the actual full material span and angular Fourier residuals of the complete inner cap
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15375295329'
+          run-id: 46410833304
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/disk
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15383029397'
+          run-id: 46431116998
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/annulus
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15387490523'
+          run-id: 46431116998
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/actual
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15384657759'
+          run-id: 46427248856
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/initial
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15380966184'
+          run-id: 46423239418
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/base
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15386257675'
+          run-id: 46431116998
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/return
+      - name: Solve each of the 32 actual sensitivity columns on all 1806 nonlinear nodes
         run: |
           python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
           python - <<'PY'
-          import os,sys,subprocess
+          import gzip,os,json,subprocess,sys,hashlib
           from pathlib import Path
+          import numpy as np
           t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
-          one=lambda x,n:next((t/x).rglob(n))
-          subprocess.run([sys.executable,d/"threefold_micro_tensor_proof.py","--tensor",one("central","inner-cartesian-tensor.npz"),"--collar",one("disk","outer-collar-jets-768.npz"),"--background",one("bg","actual-background.json"),"--design",one("design","microtail-linear-design.json"),"--out",t/"complete-central-proof.json"],check=True)
+          one=lambda p,n:next((t/p).rglob(n));sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+          p=one("actual","packet.json.gz");initial=one("initial","packet.json.gz");q=json.loads(gzip.decompress(p.read_bytes()))
+          assert sha(p)=="1dbd008303012e79de6cb701efb9ea4712a66f3e41c31e9332ab4a7ef888b0cd"
+          rawJ=q["response"]["heightJetJacobian"];B=np.array(rawJ,dtype=np.float64).reshape(98,32)
+          print(json.dumps(dict(original_type=str(np.asarray(rawJ).dtype),checked_type=str(B.dtype),max_physical=float(np.max(abs(B))),finite=bool(np.isfinite(B).all()))))
+          prior=one("return","actual-interface.json");meta=json.loads(prior.read_text())
+          assert meta["same_requested_height_exact"] and meta["source_shooting"]==sha(p)
+          out=t/"matched-outer-32"
+          subprocess.run([sys.executable,d/"threefold_annulus_dn.py","--disk",t/"disk","--design",t/"design","--annulus",t/"annulus","--packet",initial,"--matched-packet",p,"--out",out],check=True)
+          (out/"actual-interface.json").write_bytes(prior.read_bytes())
+          old=one("base","full-outer-dn.npz");assert sha(old)=="e1dda09969b79bd57d964b2c7d3adcb9b9c6a8911d84c75e730db55f1d51fe45"
+          with np.load(old) as a,np.load(out/"full-outer-dn.npz") as b:
+              assert np.array_equal(np.r_[a["outer_H"],np.zeros(8)],b["outer_H"])
+              ix=list(range(24))+list(range(32,56))+[64,65]+list(range(66,90))
+              W=np.r_[np.full(24,.3),np.full(24,.3**2),.3,.3**2,np.ones(24)][:,None]
+              J0=a["physical_DN"];J1=b["physical_DN"][ix,:24];delta=(J1-J0)*W
+              result=dict(exact_old_24_outer_height=True,added_boundary_heights=b["outer_H"][24:].tolist(),max_shared_slope=float(np.max(abs(a["slope"]-b["slope"][:25]))),
+                  max_shared_second=float(np.max(abs(a["second"]-b["second"][:25]))),max_new_slope=float(np.max(abs(b["slope"][25:]))),max_new_second=float(np.max(abs(b["second"][25:]))),
+                  full_outer_dimensionless_change=float(np.max(abs(delta))),full_outer_dimensionless_relative=float(np.linalg.norm(delta)/np.linalg.norm(J0*W)),inner_interface=meta["source_shooting"])
+          (out/"fixed-frequency-comparison.json").write_text(json.dumps(result,indent=2));print(json.dumps(result))
           PY
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-complete-true-central-cap-inequalities-${{ github.run_id }}
-          path: ${{ runner.temp }}/complete-central-proof.json
+          name: held10-refined-matched-32-physical-outer-DN-${{ github.run_id }}
+          path: ${{ runner.temp }}/matched-outer-32
           retention-days: 10

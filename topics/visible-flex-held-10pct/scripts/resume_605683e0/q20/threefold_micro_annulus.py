@@ -36,7 +36,7 @@ class Annulus:
             self.native=resp["jets"]
             self.U0=np.asarray(rec["request"]["height"])/(self.ri*self.wi)
             self.P0=np.r_[resp["jets"]["meanSlopeCorrection"],resp["jets"]["slope"]]/self.wi
-            J=np.asarray(resp["heightJetJacobian"]).reshape(3*M+2,M)
+            J=np.asarray(resp["heightJetJacobian"],dtype=float).reshape(3*M+2,M)
             self.J0=self.ri*np.vstack([J[2*M],J[:M]])
         with np.load(source_state) as z:
             self.b=z["b"].copy();self.old_height=z["H"].copy()
