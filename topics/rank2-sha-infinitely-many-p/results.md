@@ -256,3 +256,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：原 627 包上的真实四次类角色及两条不同诱导轴（2026-11-30）
 
 另取与四行 Hadamard 子列不同的固定 CRT 子列，保持原参考 d，并令 (p/11)=(p/19)=−。完整 genus θ33θ−4 消掉 Cl(L)[2]，因此具有真实 order-four 平方根 φ；ρ=Ind_L φ 是整 D4 表示，也从固定 Q√−33 的二次角色诱导，其导子只含 19 与 p 各一支。p 处确有 ordinary distinguished 线。ρ⊗ρ 整分成原 E137 与三个二次扭曲；三个伴随块由三素/五素 Monsky 满秩及真正 2-converse 逐 p 证明解析秩零。两条诱导轴的 tensor 分解是实际格恒等式，但 L 的非平凡 wild 特化是超尖，不能当 ordinary 家族；跨轴 leading 类与局部条件仍须另证。 [完整证明](results/R1082-genuine-quartic-class-character-and-two-inductions-through627.md)。
+
+### R1082：移动 CM 伴随角的全部 usual p-Sha 清零及同一整四槽节点（2026-11-30）
+
+对任意固定正奇 squarefree c，所有充分大的解析秩零 E_cp 由 Burungale–Flach 的完整 CM BSD 公式满足 #Sha≪_c p log p<p²：使用真正最小 Néron period、正号 Mellin 恒等式及统一 torsion 界。有限椭圆曲线 Sha 的交替配对使其 p 部分若非零至少有 p² 个元素，因此整个 Sha(E_cp/Q)[p∞] 为零。在真实 D4 子列上这清除三个伴随角的每层 usual Selmer；四个整幂等及真实局部 restriction/corestriction给 Sel(E/F₀)=res Sel(E/Q)。同一有理 period 格还给出 627p·L(E137,ad⁰ρ,1)/Ω137³ 为 p-unit。原固定曲线的 Selmer 完整保留；变形上的消块须先验证其实际局部条件。 [完整证明](results/R1082-moving-cm-sha-vanishing-and-integral-four-corner-node.md)。
