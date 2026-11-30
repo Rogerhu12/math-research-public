@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原两个Möbius扭点及同Z二次域的全部本位Selmer条件**：[R1614](results/R1614-original-Mobius-twist-points-and-complete-local-Selmer-conditions.md)原二根标记的唯一Möbius变换给两个真实非挠扭点，二Kummer同为γ；L=Q(√(D_AD_F))由原Z奇赋值分歧。原F[p]逐处运输P_F的p类，负split位实际Tate参数赋值3pm使该类零。p处两点深s/2，定位非零恰s=1、2；此时E=A^(D_A)在L的两相反字符张满全部p有限条件，p-relaxed=ordinary。s≥3保非零strict α，#N有界另保β；无同模反向奇异类/strict上界，尚不排原Z。
+
 - **原实际坏槽的无穷端与完整P2共同范数壳**：[R1612](results/R1612-original-infinity-readout-and-full-P2-bad-prime-shell.md)原仿射坏槽直接为V(r)=[tᴺ]L_r#W#/((1−t)P#²)，保全r₀且无SS求和/Frob；原母范数同由三∞留数、p²→p两分部给3n+2j=p的真实六维标记壳。原P2/全前缀⇔同一b(d₂)非零、全部幂基行及b(δ₂Π+C_Hd₂)=0；仍须证明指定失配。V(r)与母范数的比例不除零支，R1601的h_p不在该壳内。
 
 - **原二下降类与变量曲线的非零Cassels–Tate配对**：[R1613](results/R1613-original-binary-Selmer-classes-and-a-nonzero-Cassels-Tate-pairing.md)原S₄平方类γ在2/d本身平方，与α=δ₂U因实际奇赋值独立。负位真Tate两线为〈(1,0)〉/〈(Mℓ,1)〉，n+e₂=2时两类给完整有理Selmer。两负位均奇赋值、b≠0且各一split时，F/F′的Sel₂(Q)都零；普通/扭cor使Sha(F/K)[2∞]=〈resα,resγ〉≅F₂²，指定CT配对=½，Sel₄→Sel₂像零。未从原完幂构成相反提升，故尚不排该支。

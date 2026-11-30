@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-infinity-bad-prime-reader.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-Mobius-local-Selmer.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -18,19 +18,15 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1614](results/R1614-original-Mobius-twist-points-and-complete-local-Selmer-conditions.md)原二根标记的唯一Möbius变换给两个真实非挠扭点，二Kummer同为γ；L=Q(√(D_AD_F))由原Z奇赋值分歧。原F[p]逐处运输P_F的p类，负split位实际Tate参数赋值3pm使该类零。p处两点深s/2，定位非零恰s=1、2；此时E=A^(D_A)在L的两相反字符张满全部p有限条件，p-relaxed=ordinary。s≥3保非零strict α，#N有界另保β；无同模反向奇异类/strict上界，尚不排原Z。
+
 [R1613](results/R1613-original-binary-Selmer-classes-and-a-nonzero-Cassels-Tate-pairing.md)原S₄平方类γ在2/d本身平方，与α=δ₂U因实际奇赋值独立。负位真Tate两线为〈(1,0)〉/〈(Mℓ,1)〉，n+e₂=2时两类给完整有理Selmer。两负位均奇赋值、b≠0且各一split时，F/F′的Sel₂(Q)都零；普通/扭cor使Sha(F/K)[2∞]=〈resα,resγ〉≅F₂²，指定CT配对=½，Sel₄→Sel₂像零。未从原完幂构成相反提升，故尚不排该支。
 
 [R1606](results/R1606-original-inert-denominator-and-the-complete-binary-Selmer-module.md)四固定A的Sel₂(Q)恰δ₂U；原偶倍Q与O在d的六标记好模型碰合，支付指定T₂整运输。每个负ℓ的全部H¹拉回落真实Tate线，严格群维e₂由全部bℓ锁定；ωU给实际cor原像，Sel₂(F/K)≅F₂^n⊕F₂[C₂]^e₂。与同F的R1572两p式相减，Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc；不需三检测，未以Sha非零排全负。
 
-[R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
+R1605四裸EDS的B_n=1恰n1、d19另n2；固定a>1除(19,2)以Reynolds Th1.4得a|n完幂有限，各a阈值不统一，变动素指标/d19两倍奇指标仍开。R1603全部扭H=|D|⁶H_j、C(P)X^(1/6)与一致尾保前态，未证C(P)=0。R1594/1600的全正指标多对数短窗、3ᵏt−1上Banach密度零和原j计数均保原量词；依H无效阈值不代有限/排空。
 
-[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四标记j全部有理扭的H=|D|⁶H_j、Gaussian质量及C(P)X^(1/6)主项/一致误差保原文。C(P)>0恰原j存在，未证C(P)=0，只属四标记分支。
-
-[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
-
-R1594原四列全正指标的O((log2H)^(500/167+ε))短区间界对3ᵏt−1一致；固定坏位、q=p损失及θ=.667全量词保前态。
-
-[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)固定指数有限性与R1594给依H的多对数尾窗、统一3ᵏt−1上Banach密度零及原j的o(√T)计数。N_d(H)仍无效且可依H，稀疏不代有限/排空；原j与|n|单射及高度归一保原文。
+R1598同一Z_*的二/d精确深度、真整塔非交换及支撑估值界保原文/前态；两检测位可不同，原假设仅F[p]≅A[p]，无F[d]同构。
 
 R1592同指标p>9000时q53/8747原真坐标、Hasse与Miller三降分别给d43/67/163的27|p+1、d19的2187|p+1；更深层及全部E仍开。完整八次迹递推、素性余数与阈值保原文/逐字前态。
 

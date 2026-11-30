@@ -732,3 +732,10 @@
 - 公开Actions run46527942676/job142233886386确认22:31:32真实部分clone/pull成功，头bc97998742bb9d3d13cc3d41036368f56aa79f3d；距上一实际pull43分25秒。已亲读日志中的两README空差异，baseline a2d07c288d1f542e6150c3b5f59814bed29b8d15；两个规则blob未变。
 - 全topic元数据108243180字节、12881 blobs，所有MD小于100KB。22:35原生复试仍无执行环境，旧本地副本不冒充已合并。细节见[回执](notes/2026-11-30-actions-rule-pull-receipt-2231.md)。
 - R1612已推bc97998742bb9d3d13cc3d41036368f56aa79f3d。继续实际原P2失配、全v₂/Hecke源、同Z双扭原Selmer；O0–O6全OPEN，不以阶段结果收尾。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1614 原双扭点与完整本位条件
+
+- 三根唯一有理Möbius变换的两个实际点均非挠，二Kummer同为原γ；根独核平方因子、判别式符号与全部负位3pm/6pm重数，L的分歧来自同Z。
+- 在p的两个真扭分裂域中逐步检验s/2与s/2−1，定位非零恰s=1或2，所有深零支保留。原有限平坦标记基变再反下降，负split位仅对实际点证明p可除，完整p-Selmer运输已付。
+- 固定A点的Northcott与原奇根基增长给全局α非零；亲读Silverman AWS Th8.17(a)全部常数依赖，只在#N有界时由高度强制β非零。两字符在同E/L张满p有限空间才用互反给p-relaxed=ordinary；深支只得strict类，不称其矛盾。
+- H/open前态逐字保留并压缩旧已付入口；上一真实pull22:31:32/bc979987…，两README空差已推1d040cc40c5ac24e32ad179d772a69b88fd7e0cb。继续原同模反向条件、实际P2失配及whole Msat；O0–O6全OPEN，无数学程序。
