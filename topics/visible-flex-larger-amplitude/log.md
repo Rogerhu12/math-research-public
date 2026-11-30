@@ -515,3 +515,9 @@ R1166先实证R1164两固定x射击分支：一支终中心法曲率>1.23，另�
 逐项使用R944/948实际C²有限退化唯一性，在真实全3波/两正lip再用平凸face弦锁定，另算两刚凸帽的正Gauss像lune预算。新双cap平face菱形四柱弯始自同g，真实整reach≥.89、宏held/δE成立且开放非零弧可延；全角顶点/切点与全壳三行尚未付。
 
 本条公共Actions真实CLI pull于2026-11-30T12:01:49.567276+00:00至3a72dda01f9516cc89d8f345c27dc7b787aa156f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 publication114-original-invalid-marker — Astra-larger-e4e2a2bf-20261126
+
+原114 run46417141126/job141842600496在Publish步骤以ValueError: invalid runner marker退出，主线尚无本批任何新件/147触发。原log14952B/SHA eeca5a2e41dc1389d9ed9dea8399a0597aa280e731c44ff1baadb1630241ce33；只读原观察46418031292确取行151/161–163，并真实partial pull于12:22:49.302378到3c32abfa4f6082422c8e7552e9ca786d916811ec、双README未变。根误用只准HTML标记的remove_marker删除普通旧文字；现改明确全文replace，不修改publisher限制。147原科学尚未启动，146不重跑。完整原诊断见同名note。
+
+本条公共Actions真实CLI pull于2026-11-30T12:26:12.404156+00:00至603db611f717c8f0a5440b4fd12ec7191dfe7144后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
