@@ -259,7 +259,10 @@ def main(o):
     inp.work.mkdir(parents=True,exist_ok=False)
     inp.rational_bounds=S.nest.validate(inp.physical,inp.nest_parent,1.23)
     S.full.install_quadrature(S.prod.step)
-    F=S.actual_field(inp);D=S.prod.independent_observer(F);oracle=Physical(S,F)
+    F=S.actual_field(inp)
+    if F.cap!=1. or list(F.meta["window"])!=[0.,1.]:
+        raise ValueError("The physical Greville projection requires a full-length active group")
+    D=S.prod.independent_observer(F);oracle=Physical(S,F)
     meter=S.prod.step.PhysicalTrials(F,NS(radial_degree=4,energy_angles=379,energy_modes=S.prod.step.shape.DEFAULT_MODES,
              marker_angles=91,momenta=(0.,.22,-.22),minimum_violation=7.5e-7,mark_limit=4))
     q=S.legacy.components(D.V,D.U);old,_=D.scores(q);base=max(old)

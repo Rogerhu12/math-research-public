@@ -91,6 +91,11 @@ def active(D,q,ix,cap,kernel):
 
 
 def projection(S,D,q,controls):
+    if controls.get("kind")=="reference-transplant":
+        ans=D.transplant.direction(S,D,controls)
+        if S.green.array_sha(ans)!=controls["direction"]:
+            raise ArithmeticError("The true reference-transfer direction changed")
+        return ans
     kernel=S.kernel
     cuts=[(i,side,float.fromhex(c),float.fromhex(s)) for i,side,c,s in controls["cuts"]]
     w=np.zeros(len(cuts))
@@ -115,6 +120,26 @@ def choices(S,D,q,limit):
     old,i0=score(D,q,ker,ix)
     current=active(D,q,ix,limit,ker)
     out=[]
+    if getattr(D,"reference_difference",None) is not None:
+        desc=D.transplant.decomposition(S,D,q,ix)
+        S.emit("actual-exterior-reference-mean-and-anisotropy",rings=desc)
+        transplant_rows=[]
+        for start,width in ((LEFT,Q(1,16)),(Q(13,16),Q(1,32)),(Q(7,8),Q(1,32))):
+            for part in ("all","mean","ripple"):
+                controls=D.transplant.packet(start,width,part)
+                P=D.transplant.direction(S,D,controls)
+                controls["direction"]=S.green.array_sha(P)
+                dv,du=D.delta(P,ix)
+                _,lin,quad=S.legacy.quadratics(D.V[ix],D.U[ix],dv,du)
+                rows=[]
+                for a in (-.5,.125,.25,.5,.75,1.,1.25):
+                    peak=float(ker.wall(q[ix]+a*lin+a*a*quad).max())
+                    if peak<old*(1-1e-7):rows.append((peak,a))
+                if rows:
+                    peak,a=min(rows);out.append((peak,a,controls,P))
+                transplant_rows.append(dict(start=str(start),width=str(width),part=part,baseline=old,
+                                            best=(min(rows) if rows else None)))
+        S.emit("full-outer-frozen-position-transfer-nonlinear-lines",tests=transplant_rows)
     for sm in (.012,.045):
         H=Restricted(D.F,ker,sm)
         cuts=current.copy()
@@ -189,7 +214,7 @@ def fixture(S):
     if abs(real-peak)>2e-12 or real>=old[0]:
         raise ArithmeticError("Mismatch of the actual nonlinear exterior field")
     return dict(previous=old[0],actual=real,first_exact_support=str(start),direction=packet["direction"],
-                frozen_inner_derivatives_zero=True)
+                frozen_inner_derivatives_zero=True,true_reference_transfer=load("3f95_strong_99958_reference_transplant").fixture(S))
 
 
 def run(o):
@@ -209,12 +234,16 @@ def run(o):
     inp.rational_bounds=S.nest.validate(inp.physical,inp.nest_parent,1.23)
     S.full.install_quadrature(S.prod.step)
     F=S.actual_field(inp);D=S.prod.independent_observer(F)
+    D.transplant=load("3f95_strong_99958_reference_transplant")
+    sources=D.transplant.prepare(S,D)
+    S.emit("actual-outer-two-positions-compared-at-six-complete-jets",**sources)
     meter=S.prod.step.PhysicalTrials(F,NS(radial_degree=4,energy_angles=379,energy_modes=S.prod.step.shape.DEFAULT_MODES,
              marker_angles=91,momenta=(0.,.22,-.22),minimum_violation=7.5e-7,mark_limit=4))
     W=F.W.copy();accepted=[];selected=inp.physical
     for step in range(o.steps):
         q=S.legacy.components(D.V,D.U)
         common,_=D.scores(q)
+        D.outer_current_coefficients=W
         proposals,base,ix=choices(S,D,q,o.active)
         current,_=meter.prepare(W);success=False
         max_all=max(common)
@@ -244,10 +273,22 @@ def run(o):
                      all_before=common,all_after=newcommon,tail_peak_site=[float(D.t[site]),float(D.u[site])],
                      alpha=a.hex(),controls=packet,whole_geometry=S.digest(proof),rational_margin=margin)
             S.emit("actual-outer-position-with-own-whole-geometry",**rec)
+            rec["geometry_path"]=str(proof.resolve())
             accepted.append(rec);W=C;selected=xp;D.V,D.U=V,U;success=True
             break
         if not success:
             break
+    if accepted:
+        last=accepted[-1]
+        res=dict(data,files=dict(data["files"],physical=str(selected.resolve())),sha256=dict(data["sha256"],physical=S.digest(selected)))
+        res.update(parent=S.digest(inp.physical),position=str(selected.resolve()),physical_sha=S.digest(selected),
+                   terminal_geometry_path=last["geometry_path"],terminal_whole_geometry=last["whole_geometry"],
+                   terminal_common_grid_peak=last["all_after"][0],terminal_accepted_count=len(accepted),accepted_total=len(accepted))
+        ref=dict(physical=inp.physical,chart=inp.chart,background=inp.background,nest_parent=inp.nest_parent)
+        res["comparison_parent"]={k:(str(v.resolve()) if v else None) for k,v in ref.items()}
+        res["comparison_parent_sha256"]={k:(S.digest(v) if v else None) for k,v in ref.items()}
+        entry.checked(res)
+        (inp.work/"outer-selected.json").write_text(json.dumps(res,indent=2,allow_nan=False)+"\n")
     S.emit("actual-outer-position-result",accepted=len(accepted),field=S.digest(selected),frozen=F.ids[2],chart=F.ids[-1],
            physical=str(selected),qualification="tail-only objective; the entire former physical image below the exact support is retained")
     return accepted
