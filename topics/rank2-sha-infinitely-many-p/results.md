@@ -11,3 +11,5 @@
 已证明：每个去一标群给负号有限测试，完整中心交换子保持Wsmall全轨与旧校准；同一新R1使全部原早行整除y³，故j≤n−2。 [完整证明](results/R1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient.md)。
 
 已证明：完整Miller有限值指定一条全域strict参考伴类的真实奇异留数；其物理权四连接像只在原q非零，并保实际a_q(h1)/p单位。 [完整证明](results/R1082-singular-transpose-of-the-original-inverse-miller-value.md)。
+
+已证明：各预定深度以一素数同时清除全部其他局部杯；原全轨道Milnor符号等于固定有理点调节子，比例是真Weil配对唯一单位。 [完整证明](results/R1082-original-miller-milnor-symbol-and-the-fixed-mordell-weil-regulator.md)。
