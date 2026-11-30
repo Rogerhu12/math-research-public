@@ -1,0 +1,263 @@
+{
+  "schema": "isp-8542-execution-metadata-v1",
+  "result": "original-smooth-one-four-exact-quadruple-ruling-incidence-excluded",
+  "proofLeaf": "R150-appendix-unit211-one-four-entire-exact-quadruple-ruling-fixed-K-original-exclusion.md",
+  "provenance": {
+    "kind": "read-only-actual-Actions-job-log",
+    "repository": "Rogerhu12/math-research-public",
+    "runId": 46333349827,
+    "jobId": 141567977009,
+    "runAttempt": 1,
+    "runURL": "https://github.com/Rogerhu12/math-research-public/actions/runs/46333349827",
+    "registrationCommit": "1fb3659faab622e5ecfe76471db14671228e94b4",
+    "actualPullUTC": "2026-11-30T01:11:31.815139+00:00",
+    "readCommit": "1fb3659faab622e5ecfe76471db14671228e94b4",
+    "bothReadmesUnchanged": true,
+    "mathematicalRecordsRead": 7
+  },
+  "source": {
+    "leaf": "2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542.py",
+    "blob": "1bc9419bf52524896a3c3fa049b8f8d3543e737b",
+    "bytes": 20522,
+    "sha256": "f57a1c3f7deb664dafed0344cd6ed2605fc9792ad2ee8d51f1ad45d4b92a9da1",
+    "standardLibraryOnly": true,
+    "flintCalled": false,
+    "previousUnexecutedTextBlob": "a46c4d11d7001061d5f761e181e2c06887ff37d4"
+  },
+  "input": {
+    "leaf": "2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md",
+    "blob": "7866797012340a3d4e30c8fec981c189db2e1419",
+    "bytes": 14906,
+    "sha256": "9436ce9f6700122803fff99e9c5cd8bae44ad10cad929f71ae79617bea70e8cb"
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261130-unit211-four-contact-K16-3895-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "1fb3659faab622e5ecfe76471db14671228e94b4",
+    "sourceSha256": "f57a1c3f7deb664dafed0344cd6ed2605fc9792ad2ee8d51f1ad45d4b92a9da1",
+    "sourceBytes": 20522,
+    "inputSha256": "9436ce9f6700122803fff99e9c5cd8bae44ad10cad929f71ae79617bea70e8cb",
+    "inputBytes": 14906,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-30T01:11:32.144781+00:00",
+    "endUTC": "2026-11-30T01:11:35.365458+00:00",
+    "elapsedSeconds": 3.220544996000001,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 38200,
+    "stdoutBytes": 8878,
+    "stdoutSha256": "54a5a5efbc66e33269c477c092614bea37bcec411d0b9a36d0405c38cdfaf3bb",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "checkpoints": [
+    {
+      "record": "complete-position-environment",
+      "elapsedSeconds": 0.012250741000002563
+    },
+    {
+      "record": "complete-new-fixed-K-cofactor-source",
+      "elapsedSeconds": 0.10191678500000023
+    },
+    {
+      "record": "complete-thirty-two-multiplication-columns",
+      "elapsedSeconds": 1.8801841319999966
+    },
+    {
+      "record": "unique-fixed-target-one-membership",
+      "elapsedSeconds": 1.9567584400000015
+    },
+    {
+      "record": "ordinary-environment-target-one-return",
+      "elapsedSeconds": 2.5888875309999975
+    },
+    {
+      "record": "ordinary-actual-four-source-target-one-return",
+      "elapsedSeconds": 3.150321132000002
+    },
+    {
+      "record": "entire-actual-quadruple-ruling-position-exclusion",
+      "elapsedSeconds": 3.150392969000002
+    }
+  ],
+  "actual": {
+    "completeColumns": 32,
+    "freeEnvironmentDimension": 16,
+    "rank": 16,
+    "quotientDimension": 0,
+    "uniqueTarget": "1",
+    "member": true,
+    "allColumnsFormedBeforeTarget": true,
+    "noConstantFieldSplitting": true,
+    "noRootSelection": true,
+    "noUnknownPolynomialInverse": true,
+    "allXiMultiplicitiesRetained": true,
+    "newD": {
+      "degree": 81,
+      "sha256": "6fe630f4c81935fcb7aa82d35810ddc206388d3d903bafbc429c9c21824a090b",
+      "terms": 68
+    },
+    "cofactorProfiles": [
+      {
+        "degree": 14,
+        "sha256": "7a2ba334a1322410d6cf408f58ca67d3a68d6eda4c1d427c8caacaa53b511649",
+        "terms": 11
+      },
+      {
+        "degree": 14,
+        "sha256": "54335e9f6e1516e77a34cecd4b217dac313f3d238957ad8e61e60d9751643fc5",
+        "terms": 12
+      },
+      {
+        "degree": 14,
+        "sha256": "9c14b96b1d8d1a8b0883dc9323c7020c5a2da457e7e5fd7548a0406350904709",
+        "terms": 13
+      },
+      {
+        "degree": 13,
+        "sha256": "46665f66dca86d15aaa8c922e279c70e3766aac601f05972bb0740fc84247f1c",
+        "terms": 12
+      },
+      {
+        "degree": 12,
+        "sha256": "7939279a9336a4ff95839fba4b444755b089f282dbae1dc9b551da65fdabaa82",
+        "terms": 11
+      }
+    ],
+    "columnProfile": {
+      "columns": 32,
+      "nonzeroEntries": 512,
+      "rows": 16,
+      "sha256": "3c567940470f77b1395331b1b9de1fe2b793b41dcef47eb49f940e49062ce411"
+    },
+    "columnCombinationProfile": {
+      "length": 32,
+      "nonzeroEntries": 16,
+      "sha256": "e86a1704f1caf6c30ffe8a66fd007001e4dbfdab9bf2f81bb4c59c704d18a85c"
+    },
+    "ordinaryEnvironmentReturn": {
+      "sourceOrder": [
+        "Xi",
+        "q_R",
+        "h",
+        "D"
+      ],
+      "verified": true,
+      "identity": "1 = M_Xi*Xi + M_q*q_R + M_h*h + M_D*D",
+      "multiplierProfiles": [
+        {
+          "rDegree": 79,
+          "sha256": "6e0bb72ada992237708f57dc362231afbb8b5ce3aba3cfed2b77c504c635d408",
+          "terms": 1120,
+          "totalDegree": 92,
+          "zDegree": 13
+        },
+        {
+          "rDegree": 79,
+          "sha256": "182c73b540de7ed7b3d328b32db5bf7d7afb880a739a4b96fd07758fffd52ae3",
+          "terms": 1193,
+          "totalDegree": 92,
+          "zDegree": 14
+        },
+        {
+          "rDegree": 0,
+          "sha256": "10d763fa9cefefe0492fc2cb08c1acd11a897fba3c99f1fe755cbdd05b0cef42",
+          "terms": 8,
+          "totalDegree": 7,
+          "zDegree": 7
+        },
+        {
+          "rDegree": 0,
+          "sha256": "abdc4485561f0590777ad71c12b36a4a70e698339c2cdbeb2e25a27d43637850",
+          "terms": 8,
+          "totalDegree": 7,
+          "zDegree": 7
+        }
+      ]
+    },
+    "ordinaryActualReturn": {
+      "sourceOrder": [
+        "Xi",
+        "actual-h",
+        "actual-hPrime",
+        "new-D"
+      ],
+      "verified": true,
+      "identity": "1 = A_Xi*Xi + A_h*h + A_hPrime*hPrime + A_D*D",
+      "multiplierProfiles": [
+        {
+          "rDegree": 81,
+          "sha256": "70d3638d11213f3c6307a263a442c2e17f4a241b68c8ddaa8197e713213e6f8a",
+          "terms": 1382,
+          "totalDegree": 94,
+          "zDegree": 16
+        },
+        {
+          "rDegree": 0,
+          "sha256": "10d763fa9cefefe0492fc2cb08c1acd11a897fba3c99f1fe755cbdd05b0cef42",
+          "terms": 8,
+          "totalDegree": 7,
+          "zDegree": 7
+        },
+        {
+          "rDegree": 79,
+          "sha256": "a88186e0c68a259f83b9b051bb575282930d5d993f2d9d5e478e85780f77806b",
+          "terms": 1753,
+          "totalDegree": 99,
+          "zDegree": 21
+        },
+        {
+          "rDegree": 0,
+          "sha256": "abdc4485561f0590777ad71c12b36a4a70e698339c2cdbeb2e25a27d43637850",
+          "terms": 8,
+          "totalDegree": 7,
+          "zDegree": 7
+        }
+      ]
+    },
+    "finalCounters": {
+      "CramerScalarIdentities": 100,
+      "KInversePolynomialIdentities": 12,
+      "cofactorKernelIdentities": 4,
+      "eliminatedColumns": 32,
+      "formedColumns": 32,
+      "normalForms": 34,
+      "ordinaryActualFourSourceReturns": 1,
+      "ordinaryEnvironmentReturns": 1
+    }
+  },
+  "originalTransport": {
+    "source": "3891 exact quadruple-contact full P/N proof; fixed K actual four-dimensional activity space",
+    "coefficientCharts": 5,
+    "chartPower": 6,
+    "primitiveCoefficientsGenerateUnitIdeal": true,
+    "ordinaryGluingPower": 26,
+    "cofactorInversesUsed": false,
+    "proofStage": "formal ordinary Cramer/discriminant and multinomial composition; not a claim that numeric physical multipliers were printed"
+  },
+  "scope": {
+    "exactE4IncidenceEmpty": true,
+    "allNilpotentsInsideExactE4Retained": true,
+    "crossContactThickeningsSplit": false,
+    "e1Excluded": false,
+    "e2Excluded": false,
+    "qE_nonzeroExcluded": false,
+    "wholeUnit211Excluded": false,
+    "wholeISPCompleted": false
+  },
+  "storage": {
+    "coefficientPayloadIncluded": false,
+    "rawStdoutTemporaryOnly": true,
+    "sourceEmitsProfilesHashesCountsOnly": true,
+    "fullIdentitiesVerifiedInProcessBeforeMetadata": true,
+    "noRerun": true
+  }
+}
