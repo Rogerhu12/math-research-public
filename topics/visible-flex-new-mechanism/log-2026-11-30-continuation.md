@@ -337,3 +337,9 @@ On the finer mesh the curvature maximum was at $(s,\phi)=(3.640625,7\pi/4)$. The
 首轮run46404532739/job141799302138自然17完整trial/284扰动/4工作接受/0全网，81373882080独占ns，官档15371148771/8389B/SHAbaa3d266…；两网η8.48863/14.45750，细κτ431.1025、互补33716.072、内球D比1.043596、宏动比.188028，D3.554534，未合格。后继visible-r938-half-disk-hull-support-and-246-actual-spatial-fields.yml直接恢复该真实51q，保同g增195局部XYZ样条，完整每网凸包面的内球支撑及显式+z行、近切标和低Gram谱加入实际回溯，不把有限凸包当光滑资格。
 
 新四件map495d6c48b3352ae42b8ba1fd435cfeeea6a0486c，请求SHAfad12ffc8ac3cb35cc71ed1d563a4ed038b82b7f78017123fbb555e969a87dbe。另把R940B端距草算扣除实际平滑钟误差<.020，保守下界更正为>7.67，仍有η>.17；只影响该原两管圈固定的具体输入。
+
+## 2026-11-30｜R938 同g光滑高瓣与整像距离
+
+另在同一半径1/2材料上加入独立的高瓣空间输入：五组明确角/高/径参数都已有完整闭C²嵌入和D<4证明；公开visible-r938-half-disk-angular-lobe-entire-smooth-macro-witness.yml用有向整数盒把一个真实π/2源点对全硬盘/全袖/全静体比较6/5。尚未返回，不能预报宏观通过，陡瓣曲率/Gram仍须真实求解；与246分支分别记录，不冒用前者四次接受。
+
+完整正文db3732852db415bc58238ab3f768bf0f5f1b3bba，实际核da28e1a1397062e2ec1c3032b98422340b60c492及visible WF398d069f30bcc19c6ddde80c5dd983cec3ad401b。每个有界参数例的访问/正叶/反例或未决、独占ns由公开原生输出记录；没有重算原51/J。
