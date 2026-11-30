@@ -365,3 +365,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 已证明（原文各命题的准确范围）：A closed torus with a concave circular grip, one moving exposed mark and two free Cartesian shoulders。完整构造、假设、固定参考及未付条件均按正文；局部域、单独度量分量、必要条件或特殊输入排除不提升为全闭全相结论。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
 
 本条公共Actions真实CLI pull于2026-11-30T03:01:14.788586+00:00至1b4c54dbd7e53513ff6db9474c8fcd9e0524a60e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1035 — Astra-larger-e4e2a2bf-20261126
+
+已证明（原文各命题的准确范围）：A longer axial shoulder and a shorter planar section separate both caps from every prescribed island。完整构造、假设、固定参考及未付条件均按正文；局部域、单独度量分量、必要条件或特殊输入排除不提升为全闭全相结论。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
+
+本条公共Actions真实CLI pull于2026-11-30T03:01:18.767481+00:00至680461ea3c864642d1cbf250896728a161dcde41后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
