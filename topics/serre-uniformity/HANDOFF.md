@@ -4,23 +4,25 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：3426b5b42ae3ea781aac3048429e4aec767b1736**（2026-11-30 14:37:53 UTC；非FF后真实pull --rebase，两README diff为空）。最后成功真实pull为 **3426b5b42ae3ea781aac3048429e4aec767b1736，2026-11-30 14:37:53 UTC**，终端输出确认；两README无差异。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：c9e0025314be329bb6345823d9e1c506b6aa2729**（2026-11-30 14:51:16 UTC；终端断线后远端核两blob均未变，未冒称实际pull）。最后成功真实pull为 **33823054b1db3bbba946bf7a309d00b1562f2453，2026-11-30 14:45:19 UTC**，两README diff为空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-执行环境：已恢复CLI；新filter=blob:none/depth1部分clone在/tmp/serre-24b8836b-20261130h/repo，旧g目录随环境消失。R1530和R1537远端已确认，R1536失败调用未落main后才重建。每条结论立即commit/push；非FF立即pull --rebase、只读两README差异再推，循环到成功。root独占main、代理只给blob，PAT只CLI且不落文件；数学只公开Actions，本地仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
+执行环境：14:46 UTC终端再次unavailable，R1543文本准备调用悬断、未调用CLI提交；R1541推送已确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；恢复即部分clone/pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-complete-Legendre-square-trace.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-divided-Mordell-character.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
 
-[R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)同一F_p=f(G_d)在全部原位的相位恰ζ_p^(2δn)，消去范数段的剩余高标签。奇CM提升给固定D₀反共轭类Y_p，其正负原理想处分别读4Y_p=±[p⁴/27]；偶提升给真有理r_p，正一位pth iff ρS_K=0，系数/选位号全定。固定q₀ CRT可令r_p全球非零且独立[2],[3]，但其它支持、高度与ρ0未消，未证同Z不相容。
+[R1543](results/R1543-original-divided-Mordell-norm-character-and-matched-two-field-Frobenius-sums.md)同一原X范数矩扣其唯一local-p圆分类后可全球整除p，得导子恰N、p处0的真实χ_M；各原位为mℓ/(2n)，与原χ_K方向[c_Ah_w:2]。两Mordell邻函数和Cartan函数的全部Frob和都读(Z²−1)/p，零和不换逐项零。真L⁺内唯一p次根及λ^(p+1)精度锁b modp²，读全good邻点不需p²∣q−1。全部支持和零支保，未排全Z。
+
+[R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)真F_p=f(G_d)在全部原位相位ζ_p^(2δn)；奇提升Y_p给定向±[p⁴/27]，偶提升真有理r_p正一位pth iff ρS_K=0。CRT可锁r_p全球非零，但其它支持、高度与ρ0均保。
 
 [R1536](results/R1536-original-shifted-norm-circle-and-two-oriented-ray-readouts.md)完整裸挠Norm矩、k1反圆分读数和原平凡矩全定；全Norm一平均加真实碰撞为−3[3]/4n。负一位角部分0，正一位的全高矩/角部分、q_p(2)=ρ=0及两剩余次数均保。
 
-[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同η精确给v_p差=s−1及全Z范数界；实际半点根的全Taylor尾/非零子式给深度2/3与3/5上界。q=p自然全塔长度min(k,s−1)、Rubin赋值2(s−1)仍容s≥3和调节子零，不排原门。
+[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同η给s−1和全Z范数；实际半点全Taylor尾给深度2/3、3/5界，仍容s≥3及调节子零。
 
-[R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)真z_i保同Z每位定向；固定第三域h1自动，实值唯一锁z₀模±。原两射线差恰消碰撞而保全部零支；c₀1时同Z导子p本原范数式与p∣C iff τ₂0仍未证不相容。
+[R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)真z_i保同Z每位定向、两射线差及全部零支；c₀1时范数式与p∣C iff τ₂0仍未排。
 
 R1529同Z的定向本原b²−dpc²=4sign(Z modp)Z及两实二次反射射线全保，所有方向用同尖h_w/ε₀,S连接；τ0/Pell零的整Z关系仍未证不相容。
 
@@ -40,7 +42,7 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 [R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)同一G、H经指定U与真实分离半格给全第四通量。全部F′、B0行及e0下Pearson缺项保；次首unit不代原第四非零。
 
-[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)同C的N槽、双primitive和完整两端dlog扣除给唯一D_C；保hB^kXⁿ源。两真测试在CM端为零，余数h单位不排共零。
+[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)同C末安全槽、双primitive、两端dlog扣除锁D_C；CM端真测试0，源h单位不代共零排除。
 
 [R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)两原HT的四次物理迹与完整t⁻ᵖ伴随给全部SS/CM配对；T₂低k阶和四升点迹保，独立像不代原读数非零。
 
@@ -72,4 +74,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-各push完整pins见log及逐字前态；R1540 a7dcf946147a、R1539 e7ed31313432已推，R1541本条登记。O1 R1544全Miller三块、真实循环性与两平方必要式待核；旧P/Q接触合法消∞项不重复计独立排除。global R1542真实pure格、actual Hecke首p源与高权ordinary截面待核；O2 R1543真实整除p类、两CM域同整数第二位及唯一实根有限读取已核待推。继续原whole格和全Z不相容性；每次pull核两README，数学只公开Actions，O0–O6全OPEN。
+各push完整pins见log及逐字前态；R1541 469448294459已推，R1543本条登记。O1 R1544全Miller三块、真实循环性与两平方必要式正在核；R1545继续实际Df₁根上全P3含B0变换，不假根在Fp²。global R1542真实pure格、actual Hecke首p源与高权ordinary截面正在核全格/物理尺度；O2继续同Z两真实特征和原邻支撑的不相容性。全部零支不略，终端恢复即真实pull并核两README；数学只公开Actions，O0–O6全OPEN。

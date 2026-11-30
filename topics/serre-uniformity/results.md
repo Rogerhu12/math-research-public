@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Mordell整除p特征、两CM域同整数读数及全邻点有限实根（已证明）**：[R1543](results/R1543-original-divided-Mordell-norm-character-and-matched-two-field-Frobenius-sums.md)同一原X范数矩扣其唯一local-p圆分类后可全球整除p，得导子恰N、p处0的真实χ_M；各原位为mℓ/(2n)，与原χ_K方向[c_Ah_w:2]。两Mordell邻函数和Cartan函数的全部Frob和都读(Z²−1)/p，零和不换逐项零。真L⁺内唯一p次根及λ^(p+1)精度锁b modp²，读全good邻点不需p²∣q−1。全部支持和零支保，未排全Z。
+
 - **原Cauchy双投影、完整SS平方迹及两段真实矩（已证明准确读数）**：[R1541](results/R1541-original-Legendre-projections-full-supersingular-trace-and-resonant-degree-derivative.md)R1334全原尺度给U=Π_N(yⁿL)、V=Π_N(yᵃU)，e0时K₄恰为unit·μ(V²)。真实节点插值消尽P′权，完整内部迹另保准确c²/n；中央双计、两P3反射商及附加B0全保。μ_j低段为L²系数的阶乘倍，高段由同次数形变的有限闭路径导数确定；j=4k的唯一p极给真末外unit，非首共振的假零边界。仍未排原共零。
 
 - **原Lamé两臂的同一输入与Cauchy核的物理Hasse族（已证明完整运输）**：[R1539](results/R1539-original-two-Lame-arms-and-physical-Legendre-Hasse-primitive.md)完整第四读数是同一J的整数/半整数两臂严格三角和；负臂Lagrange把它接R1334原C22，但新输入x不冒充旧ξ。旧ξ恰为Legendre L，原e准确等于有界I(1)；原六次盖两真椭圆商经相同b(−s)给字面Hasse。真b_h反回文保完整截尾；I→W微分保(t+1)^p及两∞帧，e0只锁一个端常数，不代原P3全门。
