@@ -207,3 +207,5 @@
 - **R1083** [完整证明及其适用范围](R1083-a-bent-upper-face-both-whole-curved-shoulders-and-their-functional-boundary-conditions-on-the-shortened-torus.md)。
 
 - **R1084** [完整证明及其适用范围](R1084-one-prescribed-lower-wall-collar-forces-a-slab-violation-and-the-held-face-shadows-part-of-the-concave-entrance.md)。
+
+- **R1085** [完整证明及其适用范围](R1085-a-wider-fixed-annulus-carries-the-same-open-grip-and-two-changing-rims-with-all-four-shoulders-on-one-torus.md)。
