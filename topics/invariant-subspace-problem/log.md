@@ -123,3 +123,9 @@
 - 全原J0恢复保f/J0/Delta含2pAJ0D、正确E0/N0、P1/N1及P2差；K=BH4/(2yR2)，χ=−2J3/(yR2)，VJ仿射D但其头不倒。物理分母仅c,y,B,R2,3x−2，真实Loc/奇jet/完整T1²与自由Quad全部15先成；PB1真三次头−12cA、PB1+12cA PB二次及EB真头−2c仅核对，不改变原八源。
 - 固定全8序[3,4,7,8,9,12,13,14]和全部15标签；唯一字面S^deg(gD)，S=Sphys·J3·numV，J3来源4036/numV来源原t单位P2。泛域所有QQ(x)新分母实际清回Dclear(x)，全15真实DEN/RAW/Quad返回后仅剥Sphys·J3；不预剥x、不提取numV新纯x内容、不作任何因式或字段目标。
 - invocation ISP-8542-20261130-Jzero-whole-full15-fixed8-4052-first。120s/1GiB/外135从最初计时至完整输出，包含全部定义/导入/原源/扫描/普通回填；实际登记及再pull读两README、核源/input字节后只派一次。当前不声称本次gcd/未决覆盖或J0排空；后继只按实返继续。
+
+2026-11-30 21:11 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4053归档4052唯一实际数学run46423690984/job141865087734/attempt1，登记主2ea1778b6e53bdbfc78b9a8ae3268ced8e9a1a3c。前真实pull12:58:24.016072读同主，两README不变；12:58:24.185221–12:58:24.399725，0.2143564069999968s/exit0/RSS35628/stderr0，无重启。全部14数学记录返回。
+- 全15原源实际形成0.101718001s，全15真NUMDEN/15odd/7零及PB1头−12cA/EB头−2c身份0.107141377s；固定8序全扫gcd次数3,0,0,0,0,0,0,0。唯一S^0商1余0，实际清有理系数分母Dclear64，所有15普通NUM/真实DEN/RAW/Quad身份0.178926762s回。
+- Dclear64=Kpaid7 C57，Kpaid只由Sphys·J3三次gcd(4,2,1)付款；C57deg57/58terms SHA265e0f9bbbd25b59b6ef56ac871729dc4f71bafc9ace3af82911bb1f09ef087a。只有PB/PB1普通乘子非零，NUM次数(49,2)/(43,2)，RAW(59,2)/(56,2)。没有新x逆/预分解/选根，全部未知x纤维及原m保留。
+- 根核完整原始24wrapper+math记录，完整结果blob225966d4fd826efed1316a94f1bf22714ac62332/290行；metadata e51ad81216454c98f20c90b9dd4cb82e63dce7e1。证书SHA b7427ac452440df9a2503e65ceb111840b61e69b9b757399bb87c936470fd338。本条0新数学，仅C57普通必要条件不宣称整J0闭；后继全C57/原m/全分母NEW输入静态准备，4050冻结尾不动。

@@ -1,0 +1,36 @@
+{
+  "number": 4053,
+  "message": "ISP 4053: record whole J0 actual full-fifteen ordinary C57 cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Jzero-C57-result-4053-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Jzero-C57-result-4053-8542.md",
+  "archiveResults": "notes/2026-11-30-results-index-before-Jzero-C57-result-4053-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4053整J0首算实返C57必要覆盖，未闭；前读2ea1778b6e53bdbfc78b9a8ae3268ced8e9a1a3c；整χ0闭，全C57新包续。4050 Sy960尾冻；真B23/P13H8纯核续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0/χ0闭，原p/t/v−p/Γ/χ付、Δ入I。4048全C54普通闭见[完整结果](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md)。[4053整J0唯一首算实返C57必要覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-full-fifteen-first-ordinary-C57-cover.md)及[全部回执](notes/2026-11-30-Jzero-full15-fixed8-FIRST-metadata-8542.json)：run46423690984/job141865087734，0.214356407s/exit0/RSS35628；全15原NUMDEN/15odd/7恢复零，固定8 gcd次数3,0,0,0,0,0,0,0，唯一S⁰=1，实际Dclear64=Kpaid7·C57，全15DEN/RAW/Quad普通回。仅PB/PB1两乘子非零；纯x只剥Sphys·J3三步4/2/1，不预剥x/未知因子或重数。整个J0尚未闭，C57全因子/原m/真分母NEW FIRST静态准备，尚0执行。4047仅J0面x单位不泛化；一般原PB/PB1/EB消V与共同头纯核续，J0一般未付。其余冻结尾不动。"
+    ]
+  ],
+  "indexEntry": "- **实际普通必要覆盖／整个 J0 全十五来源的 C57 首次返回** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-full-fifteen-first-ordinary-C57-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-full-fifteen-first-ordinary-C57-cover.md)，[完整元数据](notes/2026-11-30-Jzero-full15-fixed8-FIRST-metadata-8542.json)。唯一0.214356407s/exit0，固定八序gcd为3,0,0,0,0,0,0,0；Dclear64=Kpaid7·C57及全部15真实DEN/RAW/Quad实际返回。只PB/PB1乘子非零，仅剥既付纯x支撑，所有未知纤维与原重数保留；得到C57∈(I,J0)，尚未排空J0。",
+  "logLines": [
+    "4053归档4052唯一实际数学run46423690984/job141865087734/attempt1，登记主2ea1778b6e53bdbfc78b9a8ae3268ced8e9a1a3c。前真实pull12:58:24.016072读同主，两README不变；12:58:24.185221–12:58:24.399725，0.2143564069999968s/exit0/RSS35628/stderr0，无重启。全部14数学记录返回。",
+    "全15原源实际形成0.101718001s，全15真NUMDEN/15odd/7零及PB1头−12cA/EB头−2c身份0.107141377s；固定8序全扫gcd次数3,0,0,0,0,0,0,0。唯一S^0商1余0，实际清有理系数分母Dclear64，所有15普通NUM/真实DEN/RAW/Quad身份0.178926762s回。",
+    "Dclear64=Kpaid7 C57，Kpaid只由Sphys·J3三次gcd(4,2,1)付款；C57deg57/58terms SHA265e0f9bbbd25b59b6ef56ac871729dc4f71bafc9ace3af82911bb1f09ef087a。只有PB/PB1普通乘子非零，NUM次数(49,2)/(43,2)，RAW(59,2)/(56,2)。没有新x逆/预分解/选根，全部未知x纤维及原m保留。",
+    "根核完整原始24wrapper+math记录，完整结果blob225966d4fd826efed1316a94f1bf22714ac62332/290行；metadata e51ad81216454c98f20c90b9dd4cb82e63dce7e1。证书SHA b7427ac452440df9a2503e65ceb111840b61e69b9b757399bb87c936470fd338。本条0新数学，仅C57普通必要条件不宣称整J0闭；后继全C57/原m/全分母NEW输入静态准备，4050冻结尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-full-fifteen-first-ordinary-C57-cover.md",
+      "blob": "225966d4fd826efed1316a94f1bf22714ac62332"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-Jzero-full15-fixed8-FIRST-metadata-8542.json",
+      "blob": "e51ad81216454c98f20c90b9dd4cb82e63dce7e1"
+    }
+  ]
+}
