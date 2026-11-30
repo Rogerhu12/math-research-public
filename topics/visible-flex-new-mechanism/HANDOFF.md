@@ -24,11 +24,11 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 同800ba02b…e89bb所有H23–H33源、费、真实q及限定排除沿open/结果索引。H30低61→65，独η.2656843/κτ1.43146/材料比.11811；另高4独η.8729925/κτ1.60688/材料比.29379，两球坏。高第3工作材料>.3但κτ约1.72；续接用真第4。H33各0/7保65/高4，720新/286942486945ns，官档15427388515。H31从57真9/80到66，官档15429420205/1723新/1105125210123ns，独η.42246952/κτ1.07980255/球−.00301379/材料比.11174170。H32从真57实0/14，官档15426474991/740新/259879813922ns。不同支不合步，有限平均Gram非合格实体。
 
-## R935新静环：真实25态的同g全XYZ续算
+## R935新静环：同g真实47态与独立中轴新种
 
-[完整新静环](results/R935-a-free-rotational-metric-and-a-statically-tilted-inner-disk-on-a-closed-shell.md)另选材料，不借800b。[实际14共设计+11固定g步](results/R935-a-finite-tilted-disk-and-eleven-steps-on-its-frozen-metric.md)run46525451241/官档15429053695已保存真q/三网格；冻g SHA2192937abe8a5decdee767f109ad73aae6b213261fc774903b391692544d609e。两训η.81375/.83958、κτ33.67/20.68、球−.26566/−.26512、材料比.28515/.28206。最终独网JSON bool失败，超账额未知，不冒训练为独网。
+原静环14共设计+11同g步的缺失独读已补，g SHA2192937abe8a5decdee767f109ad73aae6b213261fc774903b391692544d609e。[同材再22/131至47](results/R935-restoring-an-independent-annulus-measurement-and-changing-the-whole-field-on-its-fixed-metric.md)，run46528908028/官档15432040264，640新/237711300778ns；独η.98093326/κτ155.49294/球−.26546455/材料比.29193124。同一对实弦.46072→1.05059，必要短腿.87783，浮点冲突非连续证。原25独η1.09242/κτ646.955，恢复3/2419074081ns；原账474/126367400328ns后未知费明记，接缝<3e−16。
 
-九源同job仅补三缺失独读后立即真实全XYZ/峰局部窗、强振场撤除补偿、共享两时弦及D双腿联合方向；同真25/g不变、全相两序球/新独网同体。[共享弦完整界](results/R935-the-same-material-chord-at-several-times-on-a-thick-closed-surface.md)只给必要几何约束。原偏心.45/.85硬片球排除不重扫；[厚圆壳大角滑标对照](results/R935-a-rounded-shell-with-large-material-displacement-and-a-quantitative-metric-obstruction.md)虽全reach/材料/δE可证，同标签迫共同η>.998，禁作小修等距种。
+共享弦/径向中心界及凸方向沿索引；原偏心.45/.85侵硬片及厚壳大滑标η>.998已证，不重扫坏种。
 
 [独立中轴直立盘及整桥](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)θ1.54/cz1.39给全闭C²嵌入，连续D<5.70、两O3材料>1.71、δE>0、两整硬领间距>1.14。球上转圆后独立降高的真桥G=r²/F=0，E仍cos²变角；桥自身reach尚未证。新源从无高频母图共同选新g后24+20有限试，同XYZ/两时弦/完整球；不继承真25的g/接受步。
 
