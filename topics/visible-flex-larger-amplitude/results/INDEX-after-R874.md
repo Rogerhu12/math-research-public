@@ -233,3 +233,5 @@
 - **R1114** [完整首turn的实际延拓障碍](R1114-the-first-full-turn-excludes-exact-continuation-of-the-two-recessed-Fermi-caps-at-small-positive-band-curvature.md)。
 
 - **R1115** [全带共面角圈子类的定量与正gap](R1115-the-full-clamped-mast-metric-has-a-positive-error-gap-for-planar-angular-rings-with-fixed-reach.md)。
+
+- **R1113** [真实整像障碍与完整函数边界逆](R1113-the-compressed-image-misses-area-and-a-normal-graph-controls-both-full-geodesic-exits-and-area.md)。
