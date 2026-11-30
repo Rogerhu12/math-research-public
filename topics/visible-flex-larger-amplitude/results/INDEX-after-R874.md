@@ -355,3 +355,5 @@
 - [R1167](R1167-entire-isometric-moving-cap-collars-and-a-forced-transverse-width-in-the-real-prebent-shoulder.md) — 两整角运动帽collar跨真实flat/负K界面，强C²全相等距并接8条2.00长负K出口；深肩若两刚翼夹持，真实材弦给有限宽度障碍，不能只缩条。全2.85道/角隙/共同turn未付。
 
 - [R1168](R1168-the-two-transverse-moments-close-on-every-mark-of-the-middle-annulus-and-both-rotating-caps.md) — 同R1152g两中心横矩逐全角真解，整中环/两转帽三Gram行与全径行精确，held>1.83；有限高频费用实付，小准备弯有.87管，宏场全II/reach与其余角行仍欠。
+
+- [R1170](R1170-a-complete-rigid-collar-fixes-the-R1152-shell-and-both-cap-traces-can-be-released-at-tenth-diameter-thickness.md) — 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
