@@ -68,8 +68,12 @@ def main():
     result=json.loads((full/"continuous-cartesian-cap.json").read_text());roll["common_seam"]=result
     if result["tensor_sha256"]!=digest(tensor) or result["cap_state_sha256"]!=digest(cp):
         raise ValueError("Different final physical two-jet target")
+    subprocess.run([sys.executable,HERE/"regular_tensor_position.py","--tensor",tensor,"--field",cp,
+                    "--basis",definition/"cartesian-cap-basis.npz","--certificate",full/"continuous-cartesian-cap.json",
+                    "--config",d.config_path,"--out",full/"complete-radius.json"],check=True)
+    roll["position"]=json.loads((full/"complete-radius.json").read_text())
     write(out/"complete.json",roll)
     print(json.dumps(dict(shared_twojet=result["exact_common_cartesian_twojet"],metric=result["continuous_relative_metric_operator_error"],
                           curvature=result["actual_principal_curvature_max"],support=result["outward_support_lower"],
-                          radius=result["global_radius_upper"])),flush=True)
+                          radius=roll["position"]["all_point_radius_upper"],rim_metric_lower=roll["position"]["prescribed_rim_metric_lower"]["absolute_lower"])),flush=True)
 if __name__=="__main__":main()
