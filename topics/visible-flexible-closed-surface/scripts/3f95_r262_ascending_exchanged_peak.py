@@ -67,8 +67,16 @@ def run(o):
              peaks=absmod.peaks(before).tolist(),independent=before[-1],guard=true_g,new_training_reserve=GUARD,
              physical_continuous_budget=8.69,extra_shape=[len(extra["t"]),len(extra["u"])],
              guard_shape=[len(gt),len(gu)])
-    active=origin
-    for i in range(o.steps):
+    active=origin;recorded=[]
+    if o.recipe is not None:
+        if not o.recipe_sha or quad.digest(o.recipe)!=o.recipe_sha:raise ValueError("Different selected exchange controls")
+        saved=json.loads(o.recipe.read_bytes())
+        if (saved["scheme"]!="ascending-ten-grid-exchange-v1" or saved["base"]!=guard.BASE or
+            saved["parent"]!=PARENT or saved["coefficient"]!=COEF or saved["target"]!=origin["target"]
+            or saved["guard"]!=GUARD or saved["source_spans"]!=list(MISSED)):
+            raise ValueError("The complete physical chart or curve budget changed")
+        recorded=saved["controls"]
+    for i in range(len(recorded)+o.steps):
         jets=[fixed.physical(m,x) for m in models];gj=fixed.physical(dense_guard,x)
         windows,_=tail.compact.interior_supports(fixed,hist[:8],jets[:8],before[:8],guard.SPACE[0],end=1)
         rms=list(tail.candidate_directions(hist[:8],jets[:8],before[:8],windows,selected="overlay-16-rms22"))
@@ -77,14 +85,25 @@ def run(o):
         extras,audit=sites.directions(fixed,models,jets,before,limit=14,common_peak=top)
         src.emit("actual_exchanged_ray_columns",field=active["field"],sites=audit)
         choices=[]
-        for tangent in (False,True):
-            label="exchange10-"+("tangent" if tangent else "affine")
-            d,record=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
-                                 GUARD,rms[0][1],guard.controls(),relief,anchored=tangent,extra_seeds=extras)
-            src.emit("actual_exchanged_cone_columns",field=active["field"],method=label,**record)
-            if d is None:continue
-            trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,refine_wall=True,absolute=absmod,policy="union")
-            if trial:choices.append((*trial,label))
+        given=recorded[i] if i<len(recorded) else None
+        if given is not None:
+            label=given["choice"]
+            if (given["parent"]!=active["field"] or given["step"]!=45+i or label not in ("exchange10-affine","exchange10-tangent")):
+                raise ValueError("The ten-grid physical ancestry changed")
+            d,_=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
+                            GUARD,rms[0][1],guard.controls(),relief,recorded=given,anchored=label.endswith("-tangent"),extra_seeds=extras)
+            trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,absolute=absmod,policy="union",only_line=given["line"])
+            if trial is None:raise ArithmeticError("The actual ten-grid replay failed its former nonlinear gates")
+            choices.append((*trial,label))
+        else:
+            for tangent in (False,True):
+                label="exchange10-"+("tangent" if tangent else "affine")
+                d,record=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
+                                     GUARD,rms[0][1],guard.controls(),relief,anchored=tangent,extra_seeds=extras)
+                src.emit("actual_exchanged_cone_columns",field=active["field"],method=label,**record)
+                if d is None:continue
+                trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,refine_wall=True,absolute=absmod,policy="union")
+                if trial:choices.append((*trial,label))
         if not choices:break
         _,alpha,x,new,gg,label=min(choices,key=lambda c:c[0])
         num=45+i;name=f"genuine-exchanged-{num:03d}.npz"
@@ -94,8 +113,11 @@ def run(o):
                  observations=new[:4],tail_observations=new[4:8],dense_latitudes=new[8],exchange_latitudes=new[9],
                  guard=gg,base=guard.BASE,target=origin["target"],support_end="1")
         src.emit("actual_exchanged_true_field",before=absmod.peaks(before).tolist(),after=absmod.peaks(new).tolist(),**row)
+        if given is not None and (row["field"],row["coefficient"])!=(given["field"],given["coefficient"]):
+            raise ArithmeticError("Saved ten-grid coordinates regained a different actual position")
         rows.append(row);active=row;before=new
-    doc.update(history=rows,new_steps=len(rows)-45,accepted=len(rows)-1,exchanged_start=PARENT,
+    doc.update(history=rows,replayed_exchanged=len(recorded),new_steps=len(rows)-45-len(recorded),
+               accepted=len(rows)-1,exchanged_start=PARENT,exchanged_comparison_step=44+len(recorded),
                prescribed_curvature_cap=GUARD,continuous_curvature_budget=8.69)
     path.write_text(json.dumps(doc,allow_nan=False,separators=(",",":"))+"\n")
     src.emit("actual_exchanged_terminal",field=active["field"],coefficient=active["coefficient"],
@@ -106,6 +128,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for n in ("manifest","warm","work","released"):p.add_argument("--"+n,required=True,type=Path)
     p.add_argument("--steps",default=12,type=int)
+    p.add_argument("--recipe",type=Path);p.add_argument("--recipe-sha")
     o=p.parse_args()
-    if not 1<=o.steps<=20:raise ValueError("Unexpected number of physical iterations")
+    if not 0<=o.steps<=20 or (not o.steps and o.recipe is None):raise ValueError("Unexpected number of physical iterations")
     run(o)
