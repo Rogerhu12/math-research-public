@@ -123,3 +123,7 @@
 ### R937 独立36空间+4图的完整纬读数
 
 [实际返回](notes/2026-11-30-r937-final-independent-latitudes-and-radial-material-design.md)：三网下降未在真实物质48/73纬圈保持，最终误差1.061296/1.064728；补完的有向见证与全径设计没有新接受或新g。主41另续真实空间。
+
+### R938 全投影片上的横向伸长和滚动球
+
+[完整证明](results/R938-transverse-stretch-and-two-sided-rolling-balls-on-the-entire-projected-graph.md)：基场全高σmin>1/47；凸水平图的全竖截线曲率界推出整片任意点对的双序、双符号法球界，并给实际六迹六次式及有限高度步的仿射充分约束。自由桥未获该曲率界，整闭壳尚未完成。
