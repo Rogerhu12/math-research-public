@@ -88,3 +88,6 @@
 
 
 **R1084：原完整proper mixed条件的校正degree-one coherent迹**：Waterhouse4.5给每个普通固定包全Pic，全部框数恒定；真实水平线与ringclass G的|D|/|G|平均精确给1/h类平均（自逆类仍两线）。原bad因此迫FixSum(H_I)+(2/|G|)Σ_D|D|FixSum(Kℓ·π2*F_I)=0；严格O(−bSS)与coordinate Frobenius给真正k-linear H¹迹，无semilinear伪迹。兼容非空包与原f单位仍不证明完整迹非零。 [完整证明](../results/R1084-complete-proper-corrected-coherent-trace.md)。
+
+
+**R1084：原全q框的质量1、所有torus分量与独立CM Frobenius索引**：Tr_H(1−y^(p−1))=1无除p，真实j在整Pic/水平边恒定，完整校正迹可按j在全frame读取且横项用来源质量。p处估值字符正交使所有α_K及ζp独立，相对g核sl2保持所有solvable标签，因此非零j可隔离目标K；小scalar-level增标可再隔离exact order，仍保其全Pic。尚无完整原迹非零。 [完整证明](../results/R1084-full-frames-cm-frobenius-index-separation.md)。
