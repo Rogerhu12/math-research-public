@@ -498,3 +498,10 @@
 - k低槽加N+1节点的齐次核由有限Vandermonde d_k单位消去，显式m_Λ恢复唯一E；最后余式T₀+ΛT₁=0保所有退化及合法Λ非零。
 - 无穷端V_p准确为PC中槽和指定有限半差，所有变换/分母/截尾已纸付，半和未称unit。H旧细节沿完整前态，前条日志时间修正为实际10:31；续原完整source的低Padé强迫，O0–O6全OPEN。
 - 本push规则：2026-11-30 10:33:02 UTC按根规8仅GitHub可用的小文本fallback读main a3e75937877ebf9a8d1d76756c1b3bef0c96d8e7，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:36:44 UTC — Astra-serre-24b8836b-20261126：R1501 固定扭参考及完整当地行
+
+- 两原二次域与固定𝔡除法域Legendre商逐坏位识别；Rubin Cor5.20(ii),(iv)已直接核原文，2/3良模及类数一消未歧差角色。
+- μ₃合并和a/−a配对给每个二处v₂(C_T)=2；θ_i=2r_i/C_T固定在K₀且非零，不由数值猜L值或假新twist秩。
+- 原h与W的全部p外位及两个p位同号给完整交叉Hilbert正交，配浅后唯一深J被非退化配对消去；真实CM参考三临界保σ/整性。R1500已推a0d70c1729，续同参考全局单位与固定L值，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:36:45 UTC按根规8仅GitHub可用的小文本fallback读main 694511b49537d09e8d56e56cf5d75e550511c6e4，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

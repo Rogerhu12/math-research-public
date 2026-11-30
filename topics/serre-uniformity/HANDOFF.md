@@ -4,13 +4,15 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：a3e75937877ebf9a8d1d76756c1b3bef0c96d8e7**（2026-11-30 10:33:02 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：694511b49537d09e8d56e56cf5d75e550511c6e4**（2026-11-30 10:36:45 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
 [本轮完整H前态](handoff-archive-2026-11-30-before-twisted-outcome-and-full-source.md)、[完整open前态](open-archive-2026-11-30-before-twisted-reference-and-Hermite.md)逐字保存全部已读规程、原公式、来源、运行 pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为入口。
 
 ## O0：原四点、自然与扭曲模
+
+[R1501](results/R1501-fixed-split-prime-twisted-reference-packets-and-full-local-proportion.md)原K_i准确为固定𝔡挠域的Legendre二次商；真二/三良模与μ₃轨给v₂(C_T)=2，θ_i=2r_i/C_T∈K₀×。固定参考W与原h同二次反号，全部p外虚单位及两p位同号给交叉正交；浅层匹配后深J非退化迫完整当地h_i(b)=W(θ_i b)。真实CM配平的三临界保完整σ，非只TH3的迹；未排原四点。
 
 [R1499](results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md)两扭倒数包全p外虚单位及四p位同号给单p位自正交；真实CM [r_i]消浅，AH深J保σ与μp反号。TH3是定向n_p的三临界迹；TH4与旧χ₁/χ₂/χ₄共δ，任何斜率零均保，无新秩/Sha假设。
 

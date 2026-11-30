@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **固定扭参考的非零常数与完整当地比例（已证明）**：[R1501](results/R1501-fixed-split-prime-twisted-reference-packets-and-full-local-proportion.md)原K_i准确为固定𝔡挠域的Legendre二次商；真二/三良模与μ₃轨给v₂(C_T)=2，θ_i=2r_i/C_T∈K₀×。固定参考W与原h同二次反号，全部p外虚单位及两p位同号给交叉正交；浅层匹配后深J非退化迫完整当地h_i(b)=W(θ_i b)。真实CM配平的三临界保完整σ，非只TH3的迹；未排原四点。
+
 - **原正Miller原函数与全标记Hermite横截（已证明）**：[R1500](results/R1500-original-positive-Miller-primitive-full-marked-Hermite-and-middle-Jacobi-slot.md)原P2恰正Miller臂dJ=M_BdF_Q²的有界整原函数，J=F_Q²E、degE≤a−1；P3保全部SS及附加−Q的w^p。全k低槽+N+1节点以真d_k单位唯一插值，显式m_Λ保V_p0。完整P2/P3遂等价两个指定N维余式成合法非零比例，非仅四子行；V_p恰同PC中槽/有限半差，截半和未称unit。
 
 - **原自然零处的新扭迹与两个斜率（数值证据）**：[新扭迹精确结果](notes/2026-11-30-original-twisted-halfpoint-trace-probe-outcome.md)：run46398975769/job141780181213成功；实际惰性p131,t9的TH3余数262、E/p=2，Jnat93/Jtw114，定向n_p15130和全部整性通过。旧自然D/p0未重算；仅此新必要式有限见证，固定全球例外未逐p支付，不外推或重跑。
