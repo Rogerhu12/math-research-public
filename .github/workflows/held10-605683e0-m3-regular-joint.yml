@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 355
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 1e86d59fde0da72145fd4a886b9e810c2896bd92
+      RULES_READ: ee1fae685f3e32d48245d1a7cdf18e163a144282
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
       MKL_NUM_THREADS: '2'
