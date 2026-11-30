@@ -553,3 +553,7 @@
 ## R935：同一新材料上的真实径向峰与完整回翼
 
 完整论证 [R935-the-real-radial-peak-and-an-explicit-full-wing-on-the-same-material.md](results/R935-the-real-radial-peak-and-an-explicit-full-wing-on-the-same-material.md)。从实际run46336333253的同一 b9aa1dee…材料及7次动作接续：全回翼精确折平展开、邻正K弧、完整空间拼合，目标不变。两正材料坐标与全三Gram矩阵log保严重收缩方向灵敏度；全闭PL双向顶点到所有对方三角测未配准位移，独立记录旧腰见证。H取允许的双静盘并集，所有真D、曲率、两序±球、焊缝与第三网仍需通过，尚无合格全族。
+
+### R938｜原实际正轴、逐点Gauss与完整双Codazzi积分
+
+[R938-pointwise-Gauss-and-two-integral-Codazzi-equations-on-the-measured-ray.md](results/R938-pointwise-Gauss-and-two-integral-Codazzi-equations-on-the-measured-ray.md)：对同一R924材料严格给出 $|K|<66$，以两个有界主曲率和旋角构造全角逐点Gauss输入，直接使用原32参数正轴，两个前缀积分残差等价于完整Codazzi。角向非线性不截为有限Fourier实体；两硬端姿态与经校正后的真实三Gram/全壳接触仍必须实际求解。附完整新入口及8→16→36变量的实际续算参数，未声称已有闭壳或收敛。
