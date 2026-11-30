@@ -421,3 +421,7 @@ B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，�
 原独立1步run46441058353的η.08679更小但κτ3.64596/球+.06127失败；首binary端点故障另记419527652ns。完整[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)都须其全域条件。原8空间3图供体链与本5步链不混：run46437125506的η.406397/κτ1.035187、两真峰已刊，双峰后继run46441688379仍待返。[精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)reach≥1.08/D<10.8且宏动0，不代此5步形。
 
 [715实际返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210/job141929145266已8工作0全门/368755855965ns，官档15389917664/76803B/SHA1d625b03…，q30c0a099…；Dmax4.264372403、独立η5.955828/κτ2509.663/联合宏比.0376427。384母线左弦1.612128>1.25、右.862241<1，但两turn超额.846052/.119567；外部新minλ.0004730199在(2.9448611111,3.5342917353)，另一坏点(3.205,.5890486)。仅中带三Gram约3e−15。下一从此末态接真分数幂硬端，中心平移与实际两翼宏源分字段，整壳重新测。
+
+### 全球平方距与凸厚度
+
+[平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)已补：引原R352/R356，非零Gauss–Codazzi缺陷、S²平坦秩3连接/曲率1球面q给全局真重建；固定g上的凸b>r/双主曲率门结合星心定理才授reach。近解沿真相容整圈重建的角导误有积分界；C5原实体框不自动为原g相容圈，实际b²与实体支持分记。
