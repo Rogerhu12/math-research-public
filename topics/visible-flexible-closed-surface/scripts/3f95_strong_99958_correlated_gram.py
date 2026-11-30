@@ -168,11 +168,23 @@ def main(o):
     accepted_moments=moments.Integral() if moments is not None else None
     F,ids=M.energy.input_field(o)
     F.ids=ids
+    if F.L!=1.23 or F.frozen[0]!=F.L or min(F.seed[2],F.frozen[2],F.core[1],F.M)<0 or max(F.seed[2],F.frozen[2],F.core[1],F.M)>80:
+        raise ValueError("The R330 repair and low modes require the registered bridge length and frequencies")
+    with np.load(o.core,allow_pickle=False) as core:
+        if str(core["seedSHA"])!=ids[3] or str(core["frozenSHA"])!=ids[2]:
+            raise ValueError("The compact core belongs to another starting position or frozen metric")
     _,dc=F.ends.incoming_modes(80)
     incoming=hashlib.sha256(np.ascontiguousarray(dc).view(np.uint8)).hexdigest()
     disk=None
-    if ids[0]=="acd211cb7d54fd40a1237e1271481f502db052852b727b30f79ac382c28052fd" and incoming!="d8930728430b9e3bef602662c28fb5cec1fef3e61edae5fccffde1f453971e19":
-        raise ValueError("True native boundary matches the historical collar but the regenerated compact lift differs")
+    old_sources=["acd211cb7d54fd40a1237e1271481f502db052852b727b30f79ac382c28052fd",
+                 "648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65",
+                 "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
+                 "34ed75bd1bc650377de8a2d646637a17e6217adc627c74fd03cf5ae4b8cfc859"]
+    expect=o.incoming_sha
+    if expect is None and ids[:4]==old_sources:
+        expect="d8930728430b9e3bef602662c28fb5cec1fef3e61edae5fccffde1f453971e19"
+    if expect is not None and incoming!=expect:
+        raise ValueError(("The literal compact entrance lift differs from the requested field",incoming,expect))
     if ids[1]!="648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65":
         sp=importlib.util.spec_from_file_location("current_production",ROOT/"3f95_strong_99958_adaptive_production.py")
         provider=importlib.util.module_from_spec(sp)
@@ -309,6 +321,7 @@ if __name__=="__main__":
     p.add_argument("--depth",type=int,default=2)
     p.add_argument("--coarse-samples",type=int,default=100)
     p.add_argument("--threshold",type=float)
+    p.add_argument("--incoming-sha",help="Bind the actual emitted low-mode entrance for a different backend or field")
     p.add_argument("--moments",action="store_true",help="Integrate the actual signed area and radial Dirichlet/flux responses on the same cells")
     p.add_argument("--pilot-span",type=int)
     args=p.parse_args()
