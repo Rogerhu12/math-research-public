@@ -163,3 +163,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:49 UTC — R225完整原列只读收据入口
 
 根完整审reader：新source SHA256 c4cd2cca490846c283fcd17bfbd2940892d82643a1697d402769be8066cbe416，32次4列prefix、128列8band、全parameter证书逐项核；读取原positive115987107B/negative112757707B整log并核完整原hash/chain/65格/128列，旧总费用精确回归后，对同P*按每原列每band取两个独立上包之小再组装whole128。不得重跑已成功目标；输出仅运行日志，不入repo。真实CI开始pull两README并核原blob。规则核于62c8505de3d0da58b8fdaec99fdd38aca262ff3e，两blob未变。
+
+### 2026-11-30 10:50:17 UTC — R223
+
+完整核精确有向生成元、原顺序primitive、2D Wiener Laurent kernel及weighted mean；逐字OHR与R185核真实端trace、全部L² graph及独立height/mean。新9项BigInt有理审计包含wide/原支coercivity、正二次、mean独立平方、high六次幂、正交weakroot全过；仅既有R195域消费R214。真DF高频反例阻止将secant当全线性逆。 规则核于2f7e5f410c6128511567d941afb7e5dfa8c7eed9，root/topic两blob无变。

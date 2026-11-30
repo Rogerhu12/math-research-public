@@ -345,3 +345,8 @@
 ### R219 — 真实外端闭区间的全频体门严格通过
 
 [完整证明](results/R219-actual-whole-positive-body-spending-through-the-regular-endpoint.md)：原1347格完整新计算/42313B实际canonical主核，34个真闭区间包含外端值、全部∞moving模及独立mean。整个[37/16,25/8] L<.000742427、[5/2,R]<.000463019、[3,R]<.000190370；原R195退出只能在r<37/16。前一长窗upper>.0008不作contact证据。
+
+
+### R223 — 有向真差方程去掉未知斜率并加强实际弱根界
+
+[完整证明](results/R223-oriented-positive-secant-slope-free-Hilbert-conjugation-and-sharper-charged-comparison.md)：精确有向secant的正体型只需raw amplitude与独立mean；完整二维Wiener Hilbert共轭及真Robin比较均不含未知角导。仅在原R195已达支用R214/R197得E<3.960e−9t、独立mean<2.748e−9t、总weakroot<1.373e−8t。任意DF在仅raw门下并无一致coercivity，给出真高频反例；此结果不单独授权扩域degree或唯一性。
