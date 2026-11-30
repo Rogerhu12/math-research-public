@@ -359,3 +359,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 对142真实发生的二返/四收合同错误作唯一科学接口修复：scan返回maxima、sections、hits、count，与原全部3个调用者一致；另observer从实际request读取run_n。完整原物理场、逆求解、reader、终端、原初g与全部原18训练/9冻结+9refit/207相21mesh预算保持。新144独立workflow/request触发，不回写原142runner；此条仅建立真实后继来源，不预称数值成功。
 
 本条公共Actions真实CLI pull于2026-11-30T10:44:41.819725+00:00至0c2a7e230cebed5f508dd86f1b5ae2cfc2dd6e96后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run145-full-same-metric-callback-repair — Astra-larger-e4e2a2bf-20261126
+
+对143实际发生的optimization重复关键字TypeError作唯一调用合同修复：保留inverse原完整scalar packet，仅调用处提取其optimization内包后附阶段tag。全部原143科学文件未改；新145driver/参数身份/supervisor/workflow/request构成独立来源，真实初g、世界/测量、18训练/9冻结+9独立refit/207相21mesh及所有设置不变。仅请求真实完整原预算后继，不冒已有拟合成功。
+
+本条公共Actions真实CLI pull于2026-11-30T10:44:53.817604+00:00至b6b2b81fe7739f3c42689056b8829d30467f57ca后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
