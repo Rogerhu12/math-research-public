@@ -1,4 +1,4 @@
-"""Read three complete independent scopes of historical scientific measurements."""
+"""Audit current consumers of six completed measurements and seventy historical source-role receipts."""
 import json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,34 +7,44 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-first={"path":"control-only/37-complete-historical-primaries-original-measurement-members-read-only.json","bytes":24103,"git_blob_sha":"bf5cc1de32e64fa98d946fbc879f5f7f7a05cd1b","sha256":"9f18d20f1b893503184cc0d150e7788ce67560744986ea1f1b702118a3af039b"}
-second={"path":"control-only/supplementary-53-ended-primaries-measured-member-candidates.json","bytes":28439,"git_blob_sha":"2c238a368d9395a2101ac2948405d32ba30f0264","sha256":"cd4138c7635bcf6b843a36d3a32e434f15957b852cb93a5df9c94d1b54bd60b2"}
-third={"path":"control-only/four-keyed-original-measurement-candidates.json","bytes":3319,"git_blob_sha":"718e1aa63af14832ff6004a303bea30153eb71db","sha256":"bfae41c552a9c0e0f83670862205f525de5063ecd3169d1ecdbbf28d9a082d83"}
-a=json.loads(p.source(first));b=json.loads(p.source(second));c=json.loads(p.source(third))
+declarations = [{"path":"control-only/six-completed-125-132-source-identified-measurement-receipts-audit-candidates.json","bytes":4364,"git_blob_sha":"7ad6a08e8d6c282e4fc9a2a8b0c351df4aa702d2","sha256":"23a78393de43c9f92b63f3cd84ad0670b2365f1b58b28b21400e05d6f7b0bf89"},{"path":"control-only/current26-completed-primary-source-role-records-v4-readonly.json","bytes":11630,"git_blob_sha":"d77319fb03b6889f4038011f56684fc70c394aa6","sha256":"26eee4f92cd40261c6f8ac327cf990b7d9dffe91268e961eb883244b5c8e4e4a"},{"path":"control-only/other-completed-primary-source-role-records-post-publication64-v4-readonly.json","bytes":7916,"git_blob_sha":"634663dae882ad5cd224f0a40d41e23f46e5d174","sha256":"8572403447cdbcd63019ebb313a5c62295f08cf2e2c79d50ec10122e3b9b150e"},{"path":"control-only/early-completed-primary-source-role-records-v4-readonly.json","bytes":12006,"git_blob_sha":"dcdab3f3a91b3d6e9b73b80638f9ca2bfcfee24d","sha256":"1457c6e623c725b03bc25b9f6929ae7d8293816e2d2574c0472a9555a5d244fc"}]
 def parts(pointer):
-    if not pointer.startswith("/"): raise ValueError("explicit pointer absent")
-    return [v.replace("~1","/").replace("~0","~") for v in pointer[1:].split("/")]
-def normalize(table):
-    return [r[:5]+[r[6],[parts(v[0]) for v in r[8]],sum(v[1] for v in r[8])] for r in table["rows"] if r[9]>0]
-g26=normalize(a);g15=normalize(b)
-old={r[0]:r for r in a["rows"]}
-g4=[]
-for r in c["rows"]:
-    q=old[r[0]]
-    if r[:4]!=q[:4] or q[9]!=0: raise ValueError("independent keyed original identity")
-    g4.append(r[:4]+[q[4],q[6],[parts(v[0]) for v in r[4]],sum(v[1] for v in r[4])])
-if len(g26)!=26 or sum(r[9] for r in a["rows"])!=379833: raise ValueError("first original measurement census differs")
-if len(g15)!=15 or sum(r[9] for r in b["rows"])!=73039: raise ValueError("second original measurement census differs")
-if len(g4)!=4 or sum(r[5] for r in c["rows"])!=92616: raise ValueError("keyed original census differs")
-groups=[("twentysix-original-ended-primary-measurement-arrays",first,g26),("fifteen-further-original-ended-primary-measurement-arrays",second,g15),("four-original-ended-primary-keyed-measurements",third,g4)]
-targets=g26+g15+g4
-if len({r[0] for r in targets})!=45: raise ValueError("overlapping original primaries")
-index={"schema":"three-complete-ended-original-primary-measurement-reference-censuses-v1","scope":"Three separate complete measurement-scope censuses, read only. Complete_rows counts original named-array elements or named-object members and never independent physical phases or new scientific budget. Every original data byte, input, source, parent, coefficient and terminal state remains unchanged.","reports":[]}
-for label,job in [("publication61",141568140662),("publication62",141576182492)]:
+    if not pointer.startswith("/"):
+        raise ValueError("explicit pointer absent")
+    return [v.replace("~1", "/").replace("~0", "~") for v in pointer[1:].split("/")]
+
+def normalized(table, measurements):
+    for r in table["rows"]:
+        if measurements:
+            yield r[:6] + [[parts(pointer) for pointer in r[6]], r[7]]
+        else:
+            if not r[5] or any(job[1] != "completed" for job in r[5]):
+                raise ValueError("source-role observation has no final official jobs")
+            yield r[:5] + [r[6], [parts(member[0]) for member in r[7]], sum(member[1] for member in r[7])]
+
+groups = []
+for i,(label,n,gain) in enumerate([
+    ("six-run125-and-run132-ended-measurement-receipts", 6, 112233),
+    ("twentysix-current-representations-original-source-role-identities", 26, 41299),
+    ("sixteen-post-publication64-original-source-role-identities", 16, 25120),
+    ("twentyeight-early-ended-original-source-role-identities", 28, 42188),
+]):
+    original = declarations[i]
+    table = json.loads(p.source(original))
+    rows = list(normalized(table, i == 0))
+    if len(rows) != n or table["gross"] != gain:
+        raise ValueError("declared candidate census differs for "+label)
+    groups.append((label, original, rows))
+targets = [r for _,_,rows in groups for r in rows]
+if len({r[0] for r in targets}) != 76:
+    raise ValueError("overlapping original primary receipts")
+index={"schema":"four-complete-ended-scientific-result-and-role-reference-censuses-v1","scope":"Four independent complete current main reference censuses. Counts refer to original table members. The first group selects measurement receipts; the other three select declared and frozen source identity outputs.","reports":[]}
+for label,job in [("publication63",141579849948),("publication64",141586547133)]:
     q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
     if q.returncode==0:
         index[label+"_original_log"]={"bytes":len(q.stdout),"sha256":p.sha(q.stdout)}
-        if len(q.stdout)<100000: index[label+"_original_log"].update(put(q.stdout))
+        if 0 < len(q.stdout) < 100000:
+            index[label+"_original_log"].update(put(q.stdout))
     else: index[label+"_original_log"]={"returncode":q.returncode,"diagnostic":q.stderr.decode("utf8",errors="replace")}
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
@@ -55,6 +65,13 @@ with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     cache=p.nav_scan_cache
     for oid in sorted({v[1] for v in current.values()}-cache.keys()):
         cache[oid]=p.direct_nav_blob(repo,oid,words,pattern,retain)
+    for r in targets:
+        size,digest,hits=cache[r[2]]
+        if digest is None:
+            size,digest,hits=p.direct_nav_blob(repo,r[2],words,pattern,retain,keep_digest=True)
+            cache[r[2]]=(size,digest,hits)
+        if size!=r[1] or digest!=r[3]:
+            raise ValueError("original byte count or whole SHA256 changed: "+r[0])
     offset=0
     for name,original,rows in groups:
         end=offset+5*len(rows)
