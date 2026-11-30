@@ -43,7 +43,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已证数学及有限初D0<2.682；run46483520697实际624有理控制全正、30559990ns，原19端量复用。足够reach目标.2682、材料幅度.8046。
 [早铰真实返回](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md) run46484735485，25节点/100试/0工作/0全门，610290953490ns；官档15410895985/214024B/SHAdaff2810…。η3.521255426/κτ9.577661681，硬盘余正但肩侵+.0325919493，新δmat未测。四真实数组接后继；旧具体原下盘/上姿排除不转授新铰链。
 
-[材料双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给两手性权下界及有理PSD，真实位置误差另扣。新七源实际run **46491812342**（head35fe0fc8cd8051b30926a410d63276329a59929c）从完整早铰父做低频三矩/全肩/原材料反图和新配准。
+[材料双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给两手性权下界及有理PSD，真实位置误差另扣。[run46491812342实际返回](notes/2026-11-30-r938-nineteen-meridian-steps-and-both-rigid-material-parities.md)：25时点/44试/19工作/0全门，514719137704ns，官档15411414290。末材料双手性有限区间[.24360618,.25871260]，独末[.24268477,.25807109]；末η2.939542497、κτ6.419215013，独时.98125 κτ7.946814322。有限上界不授连续上界，.8046目标未获；同一真系数SHA7bd069e0…保留。
 [全空间嵌入延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)接两硬片二jet并严格δE>0；数学新unit turn与finite真速度分清。[有限三矩原函数](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)同位置给六迹及真端债；精确g的κg预算不能由C⁰近Gram继承。已刊全角径速仅授g_ss，不授横Gram/秩/曲率。全肩同g、厚度、材料幅度及所有时间仍须真正求解。
 
 ## 持续工作
