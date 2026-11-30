@@ -42,9 +42,19 @@ jobs:
           curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15391666075/zip" -o "$p/parent.zip"
           echo '7bbc7f6ab283bda98a866ff9c7ae2b71b15e75d9fc5e2baf652f33b2d8a7e65a  parent.zip' | (cd "$p" && sha256sum -c -)
           unzip -q "$p/parent.zip" -d "$p"
+      - name: Receive the original complete center and fixed-metric results from the interrupted first direction
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940c-original-squared-distance-partial"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15392356931/zip" -o "$p/partial.zip"
+          echo 'b394869e9affc9ddb6c32c5614fa697400c0d4623b98ba4d6be5e19db3d35d82  partial.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/partial.zip" -d "$p"
       - name: Fit the squared radius and actual spherical directions with physical curvature and ball checks
         run: >-
-          python topics/visible-flex-new-mechanism/scripts/r940c_fixed_metric_squared_distance_and_true_sphere_map_on_the_five_spatial_updates.py "$RUNNER_TEMP/r940c-controlled-five-spatial" "$RUNNER_TEMP/r940c-fixed-metric-squared-distance-result"
+          python topics/visible-flex-new-mechanism/scripts/r940c_fixed_metric_squared_distance_and_true_sphere_map_on_the_five_spatial_updates.py "$RUNNER_TEMP/r940c-controlled-five-spatial" "$RUNNER_TEMP/r940c-fixed-metric-squared-distance-result" "$RUNNER_TEMP/r940c-original-squared-distance-partial"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

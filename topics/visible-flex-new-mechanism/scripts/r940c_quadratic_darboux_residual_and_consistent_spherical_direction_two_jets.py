@@ -174,7 +174,7 @@ def check(world,space,co,c,groups,r):
                 Pi=-oi[:,:,None]*o[:,None,:]-o[:,:,None]*oi[:,None,:]
                 dx.append(np.einsum('nij,nj->ni',proj,U[:,a,1:])+np.einsum('nij,nj->ni',Pi,U[:,0,1:])+
                     (oi/R[:,None]-o*(ri/R**2)[:,None])*U[:,0,0,None]+o*(U[:,a,0]/R)[:,None])
-            Jacob=np.stack(dx,axis=1)/np.sqrt(g)[:,:,None];T=Y[:,1:3]/np.sqrt(g)[:,:,None]
+            Jacobian=np.stack(dx,axis=1)/np.sqrt(g)[:,:,None];T=Y[:,1:3]/np.sqrt(g)[:,:,None]
             dG=Jacobian@T.swapaxes(1,2)+T@Jacobian.swapaxes(1,2)
             TP=P[:,1:3]/np.sqrt(g)[:,:,None];TM=M[:,1:3]/np.sqrt(g)[:,:,None]
             actual=[(P[:,0]-M[:,0])/(2*h),(ep-em)/(2*h),(TP@TP.swapaxes(1,2)-TM@TM.swapaxes(1,2))/(2*h)]
