@@ -563,3 +563,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：固定负七的完整经典Heegner整输入已证明**：真实所有split下降邻给NℓP=(aℓ−Fr𝔩−Frbar𝔩)P，R136基层P₁=O，故NPq=0；两split位命名水平约化、p² Shapiro cochain、adjugate单次除det和相反惯性同时保留，得到完整finite–singular关系。负usual Sel=1、负H²≤2仍留d≥3一条strict lift；原一/二导皆零。故单Frobenius处完整Pq的主p点非零⇒通常全Sha[p∞]=0。低d分支只从rank≥2经usual parity与Cassels推出结论。尚缺无穷p全Pq非零。 [完整证明](../results/R1082-classical-minus-seven-split-heegner-single-test.md)。
+
+
+**R1081：固定E225同CM域同深度参考与原144点完整平移已证明**：χ15、χ45均Hecke conductor90，分别原零Rankin首导与严格非零rank1×rank0；Cremona原精确rank0因子及手算Mellin界已核。B₅全144标为主除子、物理χ5⁻¹，5 Jacobi与3深层完整卷积给∏U15(Z−Ss)^bs=U75(Z)^15，Weil导数为固定非零代数量。匹配实际点P=(−2∛25,5)及E9 rank1、E5625 rank0的Artin分解，regular q完整a_q−2迹皆保。原bad到144译整体的源比较尚缺，不由共用conductor/q或固定高度代替。 [完整证明](../results/R1081-e225-same-field-cubic-companion-and-full-correlation.md)。
