@@ -1,0 +1,32 @@
+{
+  "number": 4025,
+  "message": "ISP 4025: eliminate the true D scale from four original theta coefficients",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-scale-free-theta-4025-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-scale-free-theta-4025-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4025四真θ值消D尺度，完整27保；4024 D两头、4022 HBx0 Λ/切向付；3971尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4021同θ全27、4023真D高jets、4024真D c2/c3已付。现[4025四个无D尺度的真θ原系数](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md)由实际MD=p eDᵀ+eD pᵀ、p=q5，完整N_MD=dP3(p,X,X)+真实XD误差给n1=dP15、m1=dP14/3；原P15/P14普通消去H10/H9的δ，形成Φ15/Φ14/Ψ10/Ψ9度≤10/10/12/12。全部三个真实边的K双和、半极化和ε0²/ε0³/εm误差保，所选四原系数加ε0的理想精确两向等价；不以四值代替原27或付未知头。全27二次D尺度/P15≤960/y首一10后继已全文根审待逐条推。HBx0 4013q/4014f/4022Λ与真B切向已成，二jet353行新稿待核；其余分拆与x0/HB整图继续，3971等旧尾冻，普通ISP未完成。"
+    ]
+  ],
+  "indexEntry": "- **纯普通消尺度／同 theta 的四个真实 P/H 系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md)。真实MD交叉块由q5自身构成，完整三极化普通消H10/H9的D尺度，得次数≤10/10/12/12的四值；保完整epsilon0/epsilon_m及所有原矩阵项，所选四系数理想双向等价。未替代完整27，0数学执行。",
+  "logLines": [
+    "4025纯稿ebfddbdb441d2e12c5363a3c73184b809783af1e/11261B/378拆行/SHA25640dcdc119cecbacd9946b5a11252574f45cffa718822d25542ba20d0af35c52a根全文核；0程序/导入/试跑。",
+    "从完整N的四项直接展开真实MD，得dP3及完整XD误差；实际q5=p且q4_D=0，准确n1=dP15、m1=dP14/3，原H10/H9用2dδ和4dδ/3原P倍消尺度，无新头倒数。",
+    "三个真实边的S1/S2/S3和T双和、全部五迹及16J²L8K双线性恒等式逐项核，得Φ15/Φ14/Ψ10/Ψ9次数≤10/10/12/12。全部ε0²/ε0³/εm和真实半极化因子保，选中四系数加ε0在原恢复环有精确三角双向理想。",
+    "完整其余P/H、六mean、同γ/δ/λ及全部位置根继续施加；不称四值互素或原图空，后续全27二次D尺度/有限核心逐条发表，旧冻结尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md",
+      "blob": "ebfddbdb441d2e12c5363a3c73184b809783af1e",
+      "sha256": "40dcdc119cecbacd9946b5a11252574f45cffa718822d25542ba20d0af35c52a"
+    }
+  ]
+}

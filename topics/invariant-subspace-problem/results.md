@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通消尺度／同 theta 的四个真实 P/H 系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md)。真实MD交叉块由q5自身构成，完整三极化普通消H10/H9的D尺度，得次数≤10/10/12/12的四值；保完整epsilon0/epsilon_m及所有原矩阵项，所选四系数理想双向等价。未替代完整27，0数学执行。
+
 - **纯原因式及普通单位／真实 D polar 的双重零、余单根和 c2/c3** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md)。原U/V误差完整，c3字面为Delta_pos²s²(s−2)(s+6)，c2由已付W回返；全余根分离由真实K4边支付，保2[w]+2[D]重数。P13未知方差头仍保，0数学执行。
 
 - **纯真实高阶原值／D 自极下的三个 P jet 与两个 H jet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md)。真实D polar至多三次，完整P15/P14同θ度≤10；P13/H10/H9保实际D尺度、全部未知头和epsilon0/epsilon_m误差。五个必要来源未替代完整27，0数学执行。
