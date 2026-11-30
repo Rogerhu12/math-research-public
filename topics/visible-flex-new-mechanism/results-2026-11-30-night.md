@@ -40,3 +40,6 @@
 - [B正框真实1/0返回](notes/2026-11-30-r940b-positive-spatial-frames-on-the-two-saved-b11-motions.md)：各真q/P与完整费用、208独网缺口；6件保原整段接联合材料弦及实际全域幅上包。
 
 - [整转平移的118新增真实返回](notes/2026-11-30-r938-the-118-changes-of-the-translating-turn-with-bounded-gauss-principal-pairs.md)：η下降而曲率/球仍坏，完整真q和费用；6件把四个幅标签都释放并保真正动态弦条件。
+
+- [螺旋85新增与稳定短弦实际返回](notes/2026-11-30-r938-eighty-five-helical-updates-with-two-nonplanar-sections-and-integrated-short-chords.md)：原数百倍直接差与真实积分分清，真远球/度量仍坏，9件接此真父。
+- [圆形螺旋筒不能只靠轴相解开](results/R938-an-axial-phase-alone-cannot-unwind-the-circular-helical-cylinder.md)：任何轴相的定量η>1.6，限定类以外的中心/截面真实空间自由继续。
