@@ -7,7 +7,7 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-RUN_NUMBER, RUN = 136, 46337214243
+RUN_NUMBER, RUN = 134, 46332716721
 def unpack(d,k):
     if isinstance(d.get(k),list) and d[k]:return d[k]
     table=(d.get("typed_complete_row_tables") or {}).get(k)
@@ -43,44 +43,22 @@ def summarize(d):
         for row in unpack(d,k):
             r=row.get("record") or {};m=r.get("measurements") or {}
             x[k].append(dict(identity=row.get("identity"),point=r.get("point") or r.get("field_identity"),
-                actual=value(r,"stage","id","level","status","seed","score","errors"), solver=value(r.get("solver") or {},"status","message","actual_evaluations","admissible_trial_evaluations","last_admissible_evaluation","last_rejected_physical_trial"),
+                actual=value(r,"stage","id","level","status","seed","score","errors"),
                 phases=value(m,"requested_phases","completed_full_phase_forms","true_inner_frame_tilt","donor_minimum_positive_density"),
                 phase_errors_count=len(m.get("phase_errors") or []),errors=m.get("errors"),
-                extrema=m.get("physical_extrema") or {}))
+                extrema=value(m.get("physical_extrema") or {},*limits)))
     t=d.get("terminal") or {};x["terminal"]=value(t,"identity","point_sha256","completed_phases","initial_mesh_D","requested_phases","requested_meshes","index_returned","geometry_reports","extrema","errors","initial_diagnostic_errors","phase_errors","latest","topology")
     x["terminal"]["meshes"]=[value(m,"path","phase","bytes","sha256","ply_sha256","ply_bytes","uncompressed_sha256","uncompressed_bytes","actual_runner_file","vertex_le_f64_sha256") for m in t.get("meshes",[])]
     x["terminal"]["detail_files_count"]=len(t.get("detail_files",[]))
     x["family_end"]=d.get("family_end")
     if "last_original_exception" in d:x["last_original_exception"]=d["last_original_exception"]
     return x
-def read_log(job):
-    out={};finite=None;errors=[]
-    with tempfile.TemporaryFile() as buf:
-        proc=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
-        if proc.returncode:return {"log_error":proc.stderr.decode("utf8","replace")[:500]},None
-        buf.seek(0,2);n=buf.tell();buf.seek(0);h=hashlib.sha256();g=hashlib.sha1(("blob "+str(n)+"\0").encode());count=0;size=[]
-        for line in buf:
-            count+=1;h.update(line);g.update(line);body=line.decode("utf8","replace").rstrip("\r\n")
-            if "##[error]" in body:errors.append(body[:440])
-            if "public-finite-science-terminal-receipt-v1" not in body:continue
-            i=body.find("{")
-            if i<0:continue
-            try:r=json.loads(body[i:])
-            except ValueError:continue
-            if not isinstance(r,dict) or r.get("event")!="public-finite-science-terminal-receipt-v1":continue
-            raw=(body[i:]+"\n").encode()
-            size.append(digest(raw));data=r.get("finite_scientific_documents") or {}
-            finite=summarize(data)
-            out["original_execution"]=r.get("original_execution")
-            b=r.get("complete_public_source_bindings") or {}
-            out["complete_source_binding_counts"]=[len(b.get("declared_sources") or {}),sum(len(v) for v in (b.get("matching_frozen_roles_by_worktree_root") or {}).values())]
-            out["source_exceptions"]=b.get("other_observed_frozen_records") or {}
-        out.update(whole_log={"bytes":n,"git_blob_sha":g.hexdigest(),"sha256":h.hexdigest(),"lines":count},terminal_event_identities=size,last_errors=errors[-6:])
-    return out,finite
 
-orig=p.api("actions/runs/"+str(RUN))
-jobs=p.api("actions/runs/"+str(RUN)+"/jobs?per_page=16")["jobs"]
-out={"schema":"original-mast-terminal-and-live-primary-scope-v2","number":RUN_NUMBER,"official":value(orig,"id","head_sha","run_attempt","status","conclusion","run_started_at","updated_at"),"families":[]}
+import zipfile
+RUN_NUMBER, RUN = 136,46337214243
+out={"schema":"whole-original-run-log-archive-targeted-finite-terminal-observation-v1","run":RUN,"number":RUN_NUMBER,"families":[]}
+r=p.api("actions/runs/"+str(RUN))
+out["source"]=r["head_sha"];out["official"]={k:r[k] for k in ("id","run_attempt","status","conclusion","updated_at")}
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
@@ -88,37 +66,48 @@ with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     p.call(repo,"sparse-checkout","set","--no-cone","--stdin",data=("/README.md\n/"+p.TOPIC+"README.md\n").encode())
     p.call(repo,"checkout","main")
     head,when,reads=p.pull(repo)
-    out["actual_cli_pull"]=dict(head=head,utc=when,readmes=reads)
-    tree=subprocess.check_output(["git","-C",str(repo),"ls-tree",head+":"+p.TOPIC+"notes"]).decode().splitlines()
-    entries=[]
-    for line in tree:
-        info,path=line.split("\t",1);mode,kind,sha=info.split()
-        if path.startswith("run"+str(RUN_NUMBER)+"-") and path.endswith("-"+str(RUN)+"-1.json"):
-            n=int(subprocess.check_output(["git","-C",str(repo),"cat-file","-s",sha]))
-            entries.append((path,sha,n))
-    for path,sha,n in entries:
-        if not n<100000:raise ValueError("Unexpected large original mast primary; inspect metadata before returning its full content")
-        raw=subprocess.check_output(["git","-C",str(repo),"cat-file","blob",sha]); j=json.loads(raw);family=j["matrix_family"]
-        assert len(raw)==n and p.gitsha(raw)==sha and j["source_commit"]==orig["head_sha"] and int(j["run"])==RUN
-        job=next(q for q in jobs if family in q["name"]);obs,terminal=({},None)
-        if job["status"]=="completed":obs,terminal=read_log(job["id"])
-        d=summarize(j["scientific_documents"]);returned={}
-        for k in ("stage","frozen","refit"):
-            values={x["identity"]["path"]:x for x in d[k] if x.get("identity")}
-            for x in (terminal or {}).get(k,[]):
-                if x.get("identity"):values[x["identity"]["path"]]=x
-            returned[k]=list(values.values())
-        early=d["terminal"];late=(terminal or {}).get("terminal",{})
-        t=late if late.get("identity") or (not early.get("identity") and len(late.get("meshes",[]))>len(early.get("meshes",[]))) else early
-        returned["terminal"]=t;returned["family_end"]=(terminal or {}).get("family_end") or d.get("family_end")
-        outrecord=dict(family=family,job=value(job,"id","name","status","conclusion","started_at","completed_at"),
-           terminal_log_observation=obs,primary={"path":p.TOPIC+"notes/"+path,**digest(raw)},primary_disposition=value(j,"observed_utc","phase","terminal","child_pid","child_started_utc","child_returned_utc","child_returncode","stdout_stderr"),
-           counts=[len(returned["stage"]),len(returned["frozen"]),len(returned["refit"]),t.get("completed_phases",t.get("geometry_reports",t.get("detail_files_count"))),len(t.get("meshes",[]))],
-           summary_sha=put((json.dumps(returned,allow_nan=False,separators=(",",":"))+"\n").encode()),terminal_extent=value(t,"identity","point_sha256","initial_mesh_D","completed_phases","errors","phase_errors"),
-           actual_terminal_extrema=t.get("extrema") or {},family_end=returned["family_end"])
-        out["families"].append(outrecord)
-raw=(json.dumps(out,separators=(",",":"))+"\n").encode()
+    out["actual_cli_pull"]={"head":head,"utc":when,"readmes":reads}
+    with tempfile.TemporaryFile() as stream:
+        proc=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/runs/"+str(RUN)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=stream,stderr=subprocess.PIPE)
+        stream.seek(0,2);n=stream.tell();stream.seek(0)
+        if proc.returncode:
+            out["archive_read_error"]={"exit":proc.returncode,"message":proc.stderr.decode("utf8","replace")[:400]}
+        elif not zipfile.is_zipfile(stream):
+            out["archive_returned"]={"bytes":n,"format":"returned response is not a ZIP archive"}
+        else:
+            stream.seek(0);h=hashlib.sha256();oid=hashlib.sha1(("blob "+str(n)+"\0").encode())
+            while block:=stream.read(1048576):h.update(block);oid.update(block)
+            out["archive_identity"]={"bytes":n,"git_blob_sha":oid.hexdigest(),"sha256":h.hexdigest()}
+            with zipfile.ZipFile(stream) as z:
+                entries={}
+                for info in z.infolist():
+                    if info.is_dir() or not info.filename.endswith(".txt"):continue
+                    for family in ("transported-bow","rotated-normal","chord-reserve"):
+                        if family in info.filename:entries.setdefault(family,[]).append(info)
+                for family,items in entries.items():
+                    observed={"family":family,"files":[],"actual_terminal_events":[],"diagnostic_errors":[]}
+                    for info in items:
+                        hh=hashlib.sha256();og=hashlib.sha1(("blob "+str(info.file_size)+"\0").encode())
+                        with z.open(info) as f:
+                            for line in f:
+                                hh.update(line);og.update(line)
+                                if b"public-finite-science-terminal-receipt-v1" not in line:continue
+                                t=line[line.find(b"{"):].rstrip(b"\r\n")
+                                try:ev=json.loads(t)
+                                except (ValueError,TypeError):continue
+                                if not isinstance(ev,dict) or ev.get("event")!="public-finite-science-terminal-receipt-v1":continue
+                                key=digest(t+b"\n")
+                                if any(e.get("receipt_identity")==key for e in observed["actual_terminal_events"]):continue
+                                fields=ev.get("finite_scientific_documents") or {}
+                                data=summarize(fields);tt=data["terminal"]
+                                dat=(json.dumps(data,allow_nan=False,separators=(",",":"))+"\n").encode()
+                                evmeta={"receipt_identity":key,"execution":ev.get("original_execution"),"actual_source":ev.get("source_commit"),"fields":[len(data[k]) for k in ("stage","frozen","refit")]+[tt.get("completed_phases",tt.get("geometry_reports")),len(tt.get("meshes",[]))],"file":info.filename,"terminal_index":tt.get("identity")}
+                                if len(dat)<100000:evmeta["complete_finite_scalars"]=put(dat)
+                                else:evmeta["larger_finite_summary_identity"]=digest(dat)
+                                observed["actual_terminal_events"].append(evmeta)
+                        observed["files"].append({"member":info.filename,"bytes":info.file_size,"sha256":hh.hexdigest(),"git_blob_sha":og.hexdigest()})
+                    out["families"].append(observed)
+raw=(json.dumps(out,allow_nan=False,separators=(",",":"))+"\n").encode()
 meta=put(raw)
-print(json.dumps(meta),flush=True)
 with open(os.environ["GITHUB_OUTPUT"],"a") as f:
-    for key,value in meta.items(): f.write(str(key)+"="+str(value)+"\n")
+    for key,value in meta.items():f.write(str(key)+"="+str(value)+"\n")
