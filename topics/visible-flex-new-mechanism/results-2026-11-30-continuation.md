@@ -637,3 +637,9 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [厚闭族的真正全时等距材料开带](results/R938-a-full-isometric-material-band-on-the-turned-strip.md)：全中央带三Gram、δmat>.383、reach≥.102、弱弯δE>0；完整侧肩固定g仍开。
 
 完整新厚回弯六源：scripts/r938_fit_two_complete_bending_strip_families_on_their_common_initial_form.py；直接strong分支求同一实际新初g，窄领相位/.070修形已排不启动，开带定理范围保留。
+
+[完整整转平移/双帽与纵径真等距](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)：同身连续reach≥.066/D0<.655、δmat>.205、δE>.0155，剩完整两侧剪切。
+
+[初折转全体横环的共同直径约束](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)及七源实际全XYZ侧墙后继：同新g，5真钟/88窗/20真实响应；精确几何限制不冒近g硬证。
+
+[弱弯1/4材料相位的完整横侧短路](results/R938-a-transverse-shortcut-for-the-quarter-phase-weakly-turned-band.md)：两原中央真标初距<.371/末弦>.943，每点≤.28修形仍不容近g；与y截止无关，已排受限输入不运行。

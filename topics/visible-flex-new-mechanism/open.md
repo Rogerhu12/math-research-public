@@ -114,7 +114,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新增档：共同W(Yβ)+sinβU(Yβ)+(1−cosβ)V(Yβ)作用原上盘及整壳，四阶紧支环境场跨原缝，全六迹来自同一位置。固定原C g，W可改变F0；材料位移/初D的导包含初末两腿。原实际峰/相位邻域、两手性和双序球同解，40/80/120角及8/16/24相分别真实读取；新接受和费用单记，尚无合格闭族。
 
-[B/C真实零新增与材料比较](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)：B run46499257699两g支皆0增、122623845705ns；C run46493814983保19、2351966868375ns。C独η.12307519、κτ1.04039139、有限O(3)半转幅[.52648313,.52882814]，下界/采样D=.05324170；旧.32232不是δmat。B原104角侵球对保留，无连续时空上界。
+B/C原零新增及旧材料比较的数组/费用/失败范围见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)；最新B/C实态沿HANDOFF，旧.32232不冒δmat，有限样本无连续覆盖。
 
 ## 5. R938：同一 λ4 初相的新早铰链与完整肩
 
@@ -170,7 +170,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 [U释放转区的真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md)：实返、费用和限定范围已登记，不重做；最新实体见HANDOFF，各未解条件继续同体求。
 
-[原U与宽U多轮实际返回](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)：同原λ4 g，分别181/843和202/848真实工作/试，数组/费用各独立。独网仍有η.817197/κτ14.82674及η.935653/κτ2.49909，全门0；有限binary材料见证超过.8046，连续转移仍需位置误差。真坏点及全时球/Gram继续同体解决。
+原λ4两U的181/202实际返回、费用及全部拒因保[原note](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)，最新真实后继沿HANDOFF；有限binary不授连续幅，全g/reach仍须同体解。
 
 完整U结果追加宽入口证明：原λ4初形不变，仅新turn r=11/40、e=1/20；凸投影给解析全闭嵌入，7/32真实两quarter初弦>2.407/末<.781，δmat>.813>.8046，marks+真尾点另证δE>0。实际有限原函数不自动继承该证；新binary7/32与真实六迹/全g/reach另由对应实体读取。
 
@@ -185,6 +185,8 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 ### 新完整厚转带输入
 
 [同一个完整平滑闭族的厚度与两位移](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)：显式共同材料M和真位置，端锥/距离投影、短弦Hessian/长弦转移证明全过程reach≥.102，D0<.993，δmat>.313、δE>.10。新g为a0=.03初形诱导，σ=2⁻³⁰的C⁴全域hinge；不继承原λ4/weak任何数值或费用。原母形三Gram误差>1.1，须真实空间修形并在同g继续至完成精度；几何三条件已证不等于等距完成。
+
+[整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)同闭族D<.655/reach≥.066/δmat>.205/δE>.0155，完整两侧剩f dh剪切；七源5真钟、88XYZ窗+20真实滑移响应直接求全体。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
 
 ## 6. 其他保留的正向子问题与排除范围
 
