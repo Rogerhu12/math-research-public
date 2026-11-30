@@ -240,3 +240,11 @@
 - 逐点ML障碍随局部初值全零，六极以全局精确项清除；余所有SS与B1端决定Cartier，未以端点单位替代全和非零。
 - root独立纸核全部相位/递推/残数，完整H前态归档；实际pull16:36:38及两README空diff已登记，O0–O6全OPEN。
 - 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 16:45:09 UTC读d1068f417ae28fd0ac8cfd8986a4614b19ef6be0，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1559 全内SS有向升点与完整Miller–Cartier
+
+- 先用原b根和反射下降Fermat点，再由同一EF物理[p]首槽给Fr²=[−p]；四半点与三线显式双向恢复给全24升点。
+- 两原外测试的全部简单极精确给Φ_j部分分式；O常数仍是6S_j/L_j，保全内部SS与B1六个三挠端。
+- 真实L[p+1] Miller微分的全纯补为G(P)^p/γ₀；两次Cartier完整保p根与周期二，不推指定非零。
+- root独核来源、双向下降和O端残数，H完整归档；没有数学程序或旧探针重跑，O0–O6全OPEN。
+- 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 16:48:19 UTC读258475ffc344b595bc1b986c1b10b42c9f1eeb6f，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
