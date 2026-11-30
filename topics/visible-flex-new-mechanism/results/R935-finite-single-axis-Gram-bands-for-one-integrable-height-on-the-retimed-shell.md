@@ -56,3 +56,45 @@ To prove this, pass to a subsequence of the plane normals $u_j$ converging to $u
 In oriented coordinates, let $B_j=Df_j\,k^{-1/2}$. Its distance from $SO(2)$ tends uniformly to zero by polar decomposition. Consequently the weak limit $B=Df\,k^{-1/2}$ lies in the linear subspace $B_{11}=B_{22}$, $B_{12}=-B_{21}$. The positive Jacobians of $f_j$ converge uniformly to $\sqrt{\det k}$. They also converge to the Jacobian of $f$ in distributions: write the Jacobian as $\partial_1(f_j^1\partial_2 f_j^2)-\partial_2(f_j^1\partial_1 f_j^2)$ and use uniform convergence of the undifferentiated factor. Hence $\det B=1$ almost everywhere. The two linear identities now imply $B\in SO(2)$ almost everywhere. It follows that $(Df)^T Df=k$.
 
 Each row of $\operatorname{cof}(Df)=\sqrt{\det k}\,Df\,k^{-1}$ is divergence free by equality of mixed distributional derivatives. Thus both components of $f$ are weakly $k$-harmonic and smooth on the chosen smooth disk by interior elliptic regularity. The genuine local immersion $(f,h)$ induces $g$. Its scalar Darboux equation contradicts the chosen $u^TCu\ne0$. This argument requires neither a proposed global bending limit nor derivatives of the approximating Gram tensors. It applies to corrections from one plane per candidate and supplies no obstruction to three independent spatial components.
+
+## A finite correction on a material disk from its unchanged physical height
+
+Let $U$ be an interior closed material disk with smooth boundary and choose a constant oriented unit vector $u$ in physical space. Keep $h=u\cdot X$ fixed throughout $U$ and keep $X$ fixed on its boundary. Complete $u$ to a positively oriented physical orthonormal frame $(b_1,b_2,u)$. Put $f=(b_1\cdot X,b_2\cdot X)$ and $k=g-dh\otimes dh$. Assume $s=|dh|_g^2<1$ throughout $U$. A planar correction $f\mapsto f+v$ gives a spatial map with its original height. Exact equality of its first fundamental form with $g$ is equivalent to $(d(f+v))^T d(f+v)=k$.
+
+The unchanged boundary determines the oriented projected area even when the trial map overlaps itself. Green's formula gives
+$$
+\int_U d(f^1+v^1)\wedge d(f^2+v^2)=u\cdot a,
+\qquad a=\frac12\int_{\partial U}X\times dX .
+$$
+Suppose a corrected surface has relative Gram error at most $\eta<1-\sup_U s$. In a $g$-orthonormal material frame the two eigenvalues of $dh\otimes dh$ are $0$ and $s$. Subtracting it from the two Loewner bounds leaves a strictly positive lower bound for the planar Gram. The projected Jacobian has one sign on the connected disk. Monotonicity of determinant for positive-semidefinite matrices gives the following necessary inequalities for the *actual* fixed $u$:
+$$
+\int_U\sqrt{(1-\eta)(1-\eta-s)}\,dA_g
+\le |u\cdot a|\le
+\int_U\sqrt{(1+\eta)(1+\eta-s)}\,dA_g .
+$$
+In particular exact matching requires $|u\cdot a|=\int_U\sqrt{1-s}\,dA_g$. These tests compare boundary flux with a total intrinsic area. They do not assert that $k$ is flat or that a planar map with the required trace exists.
+
+There is a cheap local source of candidate axes. Let $T_1,T_2$ be the present Cartesian tangent vectors evaluated in a positively oriented $g$-orthonormal frame and let $W=T_1\times T_2$. Pointwise matching of the *old* projected area to the target area is $(u\cdot W)^2=1-u^TT^TTu$, where $T$ has rows $T_1,T_2$. Thus $u$ lies on the unit sphere and the quadratic level
+$$u^T(T^TT+WW^T)u=1.$$
+The eigenvalues of the matrix are the two eigenvalues $\lambda_1,\lambda_2$ of $TT^T$ and their product. This follows by taking the two actual principal tangent directions and the orthogonal normal; the identity also follows by continuity at degeneracy. When $1$ lies between its extreme eigenvalues, interpolation of *squared* principal coordinates gives real candidate directions. The same direction must still make $k$ positive over its patch and pass the full boundary-area comparison. The single-point calculation is a proposal for that comparison.
+
+Take a positively oriented $k$-orthonormal frame on $U$ and write $A$ for the real Jacobian matrix of $f+v$ with spatial components in its rows. If necessary reflect a planar output coordinate, so that the required boundary flux is positive. In this frame define the two complex-valued fields
+$$
+a_c=\tfrac12(A_{11}+A_{22}+i(A_{21}-A_{12})),\qquad
+b_c=\tfrac12(A_{11}-A_{22}+i(A_{21}+A_{12})).
+$$
+Here $a_c,b_c$ are affine in the coefficients of any compactly supported real finite basis for the two components of $v$. Direct expansion gives
+$$
+\|A\|_F^2-2\det A=4|b_c|^2,\qquad
+\det A=|a_c|^2-|b_c|^2 .
+$$
+The integral of the determinant term against $dA_k$ is fixed by the real boundary trace. Minimizing the nonnegative integral of $4|b_c|^2$ is a linear least-squares problem for the genuine two-component field with both boundary jets clamped. It corrects conformal distortion. The remaining local area ratio is $j=\det A$, with target $1$. Along any one affine proposed field, the squared deviation $(j-1)^2$ is a polynomial of degree at most four in the step, with fixed quadrature weights. In particular even a zero conformal residual and the correct total area still require a pointwise scale check.
+
+There is also an implementable convex sufficient test for *both* principal stretches in the fixed-height correction. At each tested point fix a unit complex phase $e^{i\gamma}$, for example the phase of the current $a_c$ where it is nonzero. For $0\le\epsilon<1$, require
+$$
+|a_c|+|b_c|\le\sqrt{1+\epsilon},\qquad
+\operatorname{Re}(e^{-i\gamma}a_c)-|b_c|\ge\sqrt{1-\epsilon}.
+$$
+Both constraints are convex in the same planar coefficients. Indeed the singular values of this oriented planar matrix are $|a_c|+|b_c|$ and $|a_c|-|b_c|$ when the second displayed inequality holds. Thus $(1-\epsilon)k\le d(f+v)^Td(f+v)\le(1+\epsilon)k$. Adding $dh\otimes dh$ yields a relative Gram error at most $\epsilon$ against the unchanged $g$, since $0<k\le g$. A fixed test phase is a sufficient inner approximation; the original trace, topology and possible angle variation are retained by the spatial coefficients. These formulas use no third derivatives.
+
+On different disks one can choose different *physical* $u$ and extend each truly compact $C^2$ variation by zero. A sum of these fields is one global three-component displacement with the hard open regions and all their traces unchanged. If supports overlap, the sum generally changes the frozen height used by an individual disk's proposal. Recompute the three entries of the actual total Gram everywhere, together with the actual diameter, curvature, ordered ball partners, and phase motion on the changed shell. Individual disk bounds apply to their own fixed-height problems.

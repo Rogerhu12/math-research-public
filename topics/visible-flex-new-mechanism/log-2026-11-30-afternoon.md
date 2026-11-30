@@ -125,3 +125,15 @@ C两真峰后继本次提交：从15388875601真8空间/3图恢复，肩7/16与�
 H15本次提交：用真45和独立47帽参数，两个共同全三维场、12真帽列与全周期框/极化Darboux联合，帽升试域[−.62,.85]不作数学限制。旧/新物理峰、53×61新网、全半转双序球/整像同候选再测。
 
 [周期物理框与真帽共同场](results/R935-periodic-Gauss-Weingarten-frames-and-joint-stationary-cap-spatial-steps.md)完整说明全正曲率分支符号、环/径路径图能量下界、六极化Darboux和实际有限交叉旋转。主入口9291bbea、请求f70635a1、公开visible-r935-periodic-gauss-weingarten-joint-cartesian-and-two-free-caps.yml；H12旧核仅新增mesh_type传参与随实际导数列数配维，不触发旧H12重算。API暂存不计pull，上一批d47d11c2…已实际推、1轮规则未变。
+
+## 2026-11-30 14:42:01 UTC｜715真空间中圈与自由源点、完整中带宏动界及法圈材料选择
+
+715本次提交：真711末态翼q、7空间中圈系数+3旋转+3真平移+702翼，目标W随真源点同步；两真实端角/两侧turn/同当期D全壳及48角独立网保外肩坏点，末384母线另报，新增接受待返。
+
+源14a19119/f4cb2c1a/3f715464/323be2fa、请求71f5e9d6、公开visible-r938-spatial-center-curve-and-two-hard-opening-turns.yml；新位置族用同一有限三维原函数和真实隐函数导数，不用平面cone替代原g。 [完整中带宏动必要界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)：任意两翼径Gram≤1+1e−6且本材料D>3.54时，达宏动必有某相对方向的整中带到目标硬集∪中带距离U>.441；双向离共同旋转集≤.2205的中带不可能由两翼补成，最终见证可在翼。
+
+**R940B：原单帽固定g。** 真峰修复4空间3图后另3分布空间；[联合minimax实返](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md) run46438956185/job141918466202为0新增，仍7空间3图。新232916937310ns、官档15389730098/SHA5eec5cb0…。旧65×173η.25987191，新77×193η.25638951同体不同网，不作收敛；89角D10.24277883/κτ.87483327/held3.17603378/partner+.17408364/球−2.456e−10。113/127角法圈RMS分别.77939763/.77943127。均为有限标签全yaw，未成连续全g/reach。下一真空间及材料选择用[不依赖预选径函数的法圈式](results/R940B-a-normal-circle-test-independent-of-the-radial-metric.md) $a=Ib$ 和全导；其固定纬叶族精确必要性不排C⁰近g或换叶族。新g必须另定身份后再同g真实收敛。
+
+
+
+R935[原固定轴/平面文](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)逐字保留前文并补紧支材料盘：有限η边界面积夹、固定h的真复导平方与线性LS、保持两主伸长的凸充分门；相叠空间场要重新全三Gram/曲率/法球，不把面积或单点匹配当足够。新blob808ca77c，当前H15自然运行不重复旧H10。

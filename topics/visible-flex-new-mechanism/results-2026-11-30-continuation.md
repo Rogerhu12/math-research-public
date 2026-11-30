@@ -385,3 +385,13 @@
 ### R935周期框及三维/静帽共同变化
 
 [完整方程与有限恢复](results/R935-periodic-Gauss-Weingarten-frames-and-joint-stationary-cap-spatial-steps.md)：同正曲率分支符号、两种图能量下界、共同三个Cartesian分量及真帽有限交叉旋转。图量只诊断所选连接。H15本次提交：用真45和独立47帽参数，两个共同全三维场、12真帽列与全周期框/极化Darboux联合，帽升试域[−.62,.85]不作数学限制。旧/新物理峰、53×61新网、全半转双序球/整像同候选再测。
+
+### 完整中带宏动与当前纬叶族材料选择
+
+ [完整中带宏动必要界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)：任意两翼径Gram≤1+1e−6且本材料D>3.54时，达宏动必有某相对方向的整中带到目标硬集∪中带距离U>.441；双向离共同旋转集≤.2205的中带不可能由两翼补成，最终见证可在翼。
+
+[不预定径函数的法圈必要式](results/R940B-a-normal-circle-test-independent-of-the-radial-metric.md)证明 $a=Ib$、C¹法向Stokes与真实全导；仅精确固定纬叶族，不排C⁰近g。
+
+[固定物理高度的材料盘](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)新增有限η面积夹、真二维LS及凸主伸长充分门；完整闭壳仍开。
+
+715本次提交：真711末态翼q、7空间中圈系数+3旋转+3真平移+702翼，目标W随真源点同步；两真实端角/两侧turn/同当期D全壳及48角独立网保外肩坏点，末384母线另报，新增接受待返。
