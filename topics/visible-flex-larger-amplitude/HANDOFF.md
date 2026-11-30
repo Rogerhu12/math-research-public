@@ -46,4 +46,4 @@ root于2026-11-30T05:23:47.601583+00:00在公共Actions临时partial sparse clon
 
 - **138已备启动。** 原137已完后换真实最坏谱方法：完整5网上下有向谱分离与每方向全实正负α二次包络，冻结原fda33/f834/同物理7901父，真96/M20、M40→192/M80精化。原4+4次，每次8交换×24全实割/5整几何，260min；6完整源/参一次普通main安装即触发，实际run/PID/退出待原job返，源码安装非科学成功。
 <!--run138-original-rule-reads--> Run138 46359284378/1 双README实读 2026-11-30T05:24:02Z@6022794f40233d95f82dd8ed94d8637c21c65c9f
-<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 4a882900f19c2252d2279c09c83e98ad908f54e1
+<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 5e3f30b972bed5703d0ae1b5ad1e736498bc5d5c
