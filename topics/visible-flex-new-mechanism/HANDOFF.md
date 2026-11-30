@@ -38,7 +38,10 @@ H18 run46456479616/job141980773130接H16实际零新增42：两翼各自共同XY
 
 **R940B：原单帽g。** [实际7空间3图](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md) run46438956185为0新增；官档15389730098。独η.25638951/D10.24277883/κτ.87483327/held3.17603378/partner+.17408364，未成连续全g/reach。新径向三SPD材料与共同XYZ选择run46443231206运行，旧物理峰和89×211/97角全像球保留；若选新g，另做同新g真空间加密。精确法圈必要式$a=Ib$已刊，不冒C⁰近g排除。
 
-**R940C：固定宽帽/收腰g，当前真实独立链C9。** [C9真实四步](notes/R940C-four-physical-updates-after-the-true-upper-shoulder-peak.md) run46452476486/job141966446677，原C5新邻域(.531984375,3.1456931675)发现κτ1.17440738，旧规则确有漏峰。新增4真空间/0图（.32/.08/.015/.08），当前独立链9/0；678223723657ns，官档15394913910/170008B/SHA3c259cbf…。113×251独立η.1550789628；111角整像并含保留坏邻域D9.966758804、κτ1.154682292、held/D.333022199、球4.22e−15。曲率仍不合格，不称连续reach。本次续接官档15394913910真实9步：55个有限物理方向含四旧Cartesian场的36分量混合、整母线率/终倾角及上肩割线修复；保原漏峰和两条密上肩带，4轮至127×271/119角整像。仅新实际接受才计步，仍须全部三Gram/两序球/真实曲率。
+**R940C：固定宽帽/收腰g，独立真C9。** [四物理更新](notes/R940C-four-physical-updates-after-the-true-upper-shoulder-peak.md) run46452476486/job141966446677，678223723657ns，官档15394913910/170008B/SHA3c259cbf…。原C5漏峰κτ1.17440738；新4空间/0图使本支9/0，独η.1550789628、D9.966758804/κτ1.154682292/held比.333022199，曲率仍不合格。55整母线/旧非圆物理列run46458281734续跑，保原峰与密上肩带。
+
+[球面积与完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)给半径积分双界、紧支面积修正、含自由极点且整硬开领恒等的正图；剩余剪切仍须消除。本次独立由官档15394913910真9步接全盘场，真六jet、两正图/求根及保面积流共同变化；原峰在旧材料和反图两方保留，3轮后129×277/121角整像。有限积分/拟合不冒连续精确；不与55列支相加。
+
 
 C5平方距首名误与修后0新增已刊，四FD≤9.46e−10；[全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)、[反消径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)、[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)均保全域前提。原8空间3图供体链独立，双峰后继46441688379运行，不与C9相加。
 
