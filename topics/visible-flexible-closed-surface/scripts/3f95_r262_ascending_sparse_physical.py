@@ -27,7 +27,21 @@ def signed_sites(models, residuals, lower=.85):
                     if key not in retained or score > retained[key][0]:
                         phi = float(angle[i,k]+(np.pi/2 if sign < 0 else 0.))
                         retained[key] = (score,h,int(i),k,sign,phi)
-    # Bound memory without losing the strongest signed row in any of 64 radial\n    # by 16 angular bins. Keep the remaining highest true rows up to 4096.\n    result=sorted(retained.values(), key=lambda v:-v[0])\n    if len(result)<=4096:return result\n    coarse={}\n    for z in result:\n        _,h,i,k,sign,_=z\n        model=models[h]\n        fold=np.arccos(np.clip(np.cos(3*model["u"][k]),-1.,1.))/np.pi\n        coarse.setdefault((min(63,int(64*model["t"][i])),min(15,int(16*fold)),sign),z)\n    chosen=dict.fromkeys(coarse.values())\n    for z in result:\n        chosen[z]=None\n        if len(chosen)>=4096:break\n    return list(chosen)
+    # Bound memory without losing the strongest signed row in any of 64 radial
+    # by 16 angular bins. Keep the remaining highest true rows up to 4096.
+    result=sorted(retained.values(), key=lambda v:-v[0])
+    if len(result)<=4096:return result
+    coarse={}
+    for z in result:
+        _,h,i,k,sign,_=z
+        model=models[h]
+        fold=np.arccos(np.clip(np.cos(3*model["u"][k]),-1.,1.))/np.pi
+        coarse.setdefault((min(63,int(64*model["t"][i])),min(15,int(16*fold)),sign),z)
+    chosen=dict.fromkeys(coarse.values())
+    for z in result:
+        chosen[z]=None
+        if len(chosen)>=4096:break
+    return list(chosen)
 
 
 def signed_row(model,jets,i,k,sign,phi):
@@ -156,6 +170,8 @@ def fixture():
     jets=(None,v,u)
     d=rng.normal(size=(nr,na));raw=rng.normal(size=(nt,nu,3));scales=.5+rng.random(d.size)
     sites=[(1.,0,1,2,1,.39),(1.,0,0,7,-1,1.18)]
+    scan=signed_sites([m],[raw],lower=-1.)
+    if not scan or set(z[4] for z in scan)!={-1,1}:raise ArithmeticError("The histogram lost a Rayleigh branch")
     J,val=build_rows([m],[jets],sites,[raw],1.,scales)
     analytic=J@(d.ravel()/scales)
     finite=[]
