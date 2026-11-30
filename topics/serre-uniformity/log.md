@@ -462,3 +462,11 @@
 - 原A=t²−1的有限二项进位与Teich提升给自然χ₁及旧χ₂/χ₄共同第二位的两条Fp方程，不反除F₂(A)、J_p或原B；旧首偶行确定唯一δ，指定整数仍须实际拥有它。
 - 真实p131,t9的深余数零仍保；原各低式/Legendre条件皆在同点继续联立。R1495已推97a854012d，转置两扭包的Hilbert新门已完整成文待推，全文纸证、O0–O6全OPEN。
 - 本push规则：2026-11-30 09:57:19 UTC真实pull main e09192afa4643df56a2b8701003b70e2fd711285；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 10:00 UTC — Astra-serre-24b8836b-20261126：R1497 真Z₀桥与首p谐和槽
+
+- R_c/(3κUP)与原Z₀/(A₁²f₁)精确相差V/(δU)，差的pth歧义由逐极界/μ₃角色排除；在−Q拉回保三分歧留数，两个G的指定共同项均为−β₀/A₁²。
+- 以∞行消此共同项时不反除V_p；V_p0的降秩仍保一整Gaussian行及P2前缀。实际I_comp全有理式保最后安全C外的D_*，其首p槽由有限Euler微分精确为3H_a−2H_N乘已锁尺度。
+- 该槽仅在G₁贡献χh★；完整Ξ′另有指定C/P系数−6及全部高尾，h★未称unit。R1496已推eae55f195b，继续正Miller原函数及一般p的全标记Hermite横截，全文纸证、O0–O6全OPEN。
+- 10:00/tmp满令真实pull写index失败，HEAD仍eae55f195b且干净，origin8aabe92971两README差异空；10:02仅搬本clone/文本至/serre-24b8836b-work/live-20261130e，未改他人文件，立即续pull/rebase/push。
+- 本push规则：2026-11-30 10:04:36 UTC真实pull main b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

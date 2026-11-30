@@ -48,6 +48,8 @@ R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的�
 
 ## O1：原两jet及真实p进位
 
+[R1497](results/R1497-original-two-Miller-affine-rows-and-second-kind-first-p-slot.md)原R_c/(3κUP)=Z₀/(A₁²f₁)+V/(δU)，全部SS主部及真−Q留数保留；两个指定G均有共同−β₀/A₁²，可联∞行且不除V_p。真正补原函数首p槽为δ(3H_a−2H_N)/(3κγ^(p+1))，在G₁恰贡献χ(3H_a−2H_N)、G₀无；完整Ξ′还保指定C/P槽−6及全部高尾，不以调和和预设单位。
+
 [R1495](results/R1495-original-three-torsion-de-Rham-mean-and-Miller-negative-two-boundary.md)同一G₂下降原E₀，唯一−Q的p极系数恰原K₄；减指定Ψ后进L((p−3)O)。δ=3/(κ²β₀)，deg≤a−1的de Rham均值等完整物理SS和，下一共振不外推。T1/Tzᵃ右端是真F_Q⁰/F_Q⁻²的−Q高槽；R_c=PI−e₀C−BᵃD_*和有界源完整保2a−1补项，四行矛盾未付。
 
 [R1492](results/R1492-original-six-marked-Dixon-slots-and-bounded-Hasse-primitives.md)同一属四盖b³+r⁶=1的六个原标记，H₁(1)=c_S q_N(0)/(48k)、K₄=−6c_phys H₂(1)均保原尺度。e0给唯一G₁=r⁷bS，K₄0等价G₂无六标记p极；所有角色/极界排尽pth补。同一平方恰为物理SS Petri和，端点±Q完整消去；H₂−18H₁²/7在三起点恰零20阶，∞的BᵃH₂/H₁²=−6。两真实原槽的共同非零仍待。

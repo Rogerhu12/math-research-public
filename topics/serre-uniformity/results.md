@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **两个原Miller仿射行与第二类原函数的首p共振（已证明）**：[R1497](results/R1497-original-two-Miller-affine-rows-and-second-kind-first-p-slot.md)原R_c/(3κUP)=Z₀/(A₁²f₁)+V/(δU)，全部SS主部及真−Q留数保留；两个指定G均有共同−β₀/A₁²，可联∞行且不除V_p。真正补原函数首p槽为δ(3H_a−2H_N)/(3κγ^(p+1))，在G₁恰贡献χ(3H_a−2H_N)、G₀无；完整Ξ′还保指定C/P槽−6及全部高尾，不以调和和预设单位。
+
 - **原倒数斜率的早槽多项式商与三个角色同第二位（已证明）**：[R1496](results/R1496-original-reciprocal-slope-divided-derivative-and-joint-second-digit.md)原倒数斜率经真实二同源/倍法恰J_p(t)=1−S_p(A)，S_p为(X²−X+1)^m除原F₂=∂^(p−3)X的普通商；余式同实际P，F₂0/J0均不反除。Teich第二位与有限二项进位把自然χ₁及旧χ₂/χ₄给两条纯Fp共同方程，旧首偶行确定唯一第二位；指定整数还须有该位，原四支非零仍待。
 
 - **原三挠de Rham均值、全SS求积与负二Miller高端（已证明）**：[R1495](results/R1495-original-three-torsion-de-Rham-mean-and-Miller-negative-two-boundary.md)同一G₂下降原E₀，唯一−Q的p极系数恰原K₄；减指定Ψ后进L((p−3)O)。δ=3/(κ²β₀)，deg≤a−1的de Rham均值等完整物理SS和，下一共振不外推。T1/Tzᵃ右端是真F_Q⁰/F_Q⁻²的−Q高槽；R_c=PI−e₀C−BᵃD_*和有界源完整保2a−1补项，四行矛盾未付。

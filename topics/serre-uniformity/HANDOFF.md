@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：e09192afa4643df56a2b8701003b70e2fd711285**（2026-11-30 09:57:19 UTC；真实pull后两README差异为空）。最后成功真实pull为 **e09192afa4643df56a2b8701003b70e2fd711285，2026-11-30 09:57:19 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7**（2026-11-30 10:04:36 UTC；真实pull后两README差异为空）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI /tmp/serre-24b8836b-live-20261130d，08:57临时FS回收后08:59从main重建depth1/tree:0非cone；root独占main，终端git push，非FF立即pull --rebase重推至成功，不force。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
+CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main，终端git push，非FF立即pull --rebase重推至成功，不force。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
 [本轮完整H前态](handoff-archive-2026-11-30-before-physical-finite-reader.md)、[完整open前态](open-archive-2026-11-30-before-physical-finite-reader.md)逐字保存全部已读规程、原公式、来源、运行 pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为入口。
 
@@ -16,15 +16,17 @@ CLI /tmp/serre-24b8836b-live-20261130d，08:57临时FS回收后08:59从main重�
 
 [R1494](results/R1494-original-reciprocal-differential-three-truncations-and-second-digit-slope.md)原八半点迹给单一有理W，归一不变时间唯一非整h槽a/p且a≡−1；原三临界条件严格等价三处整截断模p³。Jacobson付Q_m≡−x^p及J_p=1+Q_m′/p整，真实t↦t+pδ使深余数/p改变2δJ_p(t)。J_p非零时每余类恰一第二位过，零时整盘同读；四指定整数是否违反仍待，不由斜率多项式非恒推指定值非零。
 
-[R1490](results/R1490-original-rank-zero-reciprocal-torsion-packet-and-deep-integer-test.md)四半点的二挠符号配平将倒数v标记包H_b(R)真下降至未扭E₀/K₀自然模。全部坏位/原Z赋值及每p位浅1测量已付；H_f恰浅测量核，E₀秩0/Sha有限给全球H_b(R)=−tH_b(T₃)。参考平面维2，不假τ/c₀非零。原同Z位保v₀、ε_S、g(V)及p/π的完整Frob式；三真奇临界由整数Q_i递推，必要p b_(p²)−b_p−p b_(p²+p−1)≡0 modp²。未证四t在全部大p违反。
+R1490原四半点倒数包经真实二挠符号下降未扭E₀自然模，全部坏位/H_f/秩0已付，全球H_b(R)=−tH_b(T₃)。原同Z式保v₀/ε_S/pπ，不假τ/c₀非零；三临界必要式续R1494/96，固定四点未排。
 
-[R1482](results/R1482-original-odd-Kummer-values-by-two-degree-n-polynomials.md)原H_e/H_l在全函数域作真正Frob下降，保B的全部Leibniz缺陷及μ₆极界，唯一降到次数n的S/L。原点K_p0消去q_p(3)，两读数同零iff 2L=A(J+1)B_n³、2CS=2B_nT−A(B_n+2L)，J=A³；B_n0仍保且迫L=S=0。全部系数仅有限调和和与向下递推，不用τ或c非零，四指定A同时满足仍待排。
+R1482原H_e/H_l按真Frob及μ₆极界唯一降到次数n的S/L，K_p0消q_p(3)后两有向低式在同P上；B_n0仍迫L=S=0。原完整式及全部Bernoulli/τ/奇平面零支沿结果和前态，不由任一单位排共同零。
 
 R1479–80真类3/4除点群、分歧角色和高跳全部已付；τ0类4在p恰读H(P)，原双零iff当地分裂，不据大未歧群宣矛盾。R1465–74奇平面/全l谱/固定S₃秩2/近socle维5沿原文，τ0/V0/c1/y0与真p²碰撞全保。
 
 R1485真平移分母C_p=tD_p、B_p(G+T)=(t/3)D_p和二同源比例全付；新D_p与Z互素且支持阶2p。原six像与5处迹排四指定平移j，未排原四支；B₁为1/3/7/77，不能套非整EDS。
 
 ## O1：同源两jet与四必要行
+
+[R1497](results/R1497-original-two-Miller-affine-rows-and-second-kind-first-p-slot.md)原R_c/(3κUP)=Z₀/(A₁²f₁)+V/(δU)，全部SS主部及真−Q留数保留；两个指定G均有共同−β₀/A₁²，可联∞行且不除V_p。真正补原函数首p槽为δ(3H_a−2H_N)/(3κγ^(p+1))，在G₁恰贡献χ(3H_a−2H_N)、G₀无；完整Ξ′还保指定C/P槽−6及全部高尾，不以调和和预设单位。
 
 [R1495](results/R1495-original-three-torsion-de-Rham-mean-and-Miller-negative-two-boundary.md)同一G₂下降原E₀，唯一−Q的p极系数恰原K₄；减指定Ψ后进L((p−3)O)。δ=3/(κ²β₀)，deg≤a−1的de Rham均值等完整物理SS和，下一共振不外推。T1/Tzᵃ右端是真F_Q⁰/F_Q⁻²的−Q高槽；R_c=PI−e₀C−BᵃD_*和有界源完整保2a−1补项，四行矛盾未付。
 
@@ -60,4 +62,4 @@ O2/O3全部good-mask、CM α/isogeny尺度、低forcing、Euler/Bernoulli零因�
 
 **永久边界：**一般D/U及n/B无界，四M_d不代全部E。R1433仅c12=0，R1434仅指标下界；R1412¼+¾预算满，R1415高度7/6不足；bareψ/Robert/Heis不包装新障碍。外Selmer/Sha已付不代中间全球门；JKP/Zhang立方CM排支撤回不恢复。全部τ0/c1/Bernoulli/Wieferich/本位全零保留；固定m不外推增长m。
 
-R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494已推94d5405eba，R1491已推8fd8b644ca，R1495已推97a854012d，R1496本提交；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。
+R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494已推94d5405eba，R1491已推8fd8b644ca，R1495已推97a854012d，R1496已推eae55f195b，R1497本提交；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。
