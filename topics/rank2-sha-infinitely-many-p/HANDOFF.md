@@ -11,8 +11,8 @@
 [前9224B完整H逐字归档](HANDOFF-before-ramified-cm-and-norm-tests-20261130.md)，含9953/9754/9780B及全部原输入/旧门/读点链。[open](open.md)、[results](results.md)、[索引续四](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。open前85616B逐字保[旧卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。早期证明、索引、log不删；已封输入不重做。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 19:21:36 UTC，main fb95dd4e6413a77fe0f71ae1766fb6c0b55af4cb。
-- 私库2026-11-30 19:21:40 UTC，main ab7cb37e773370f7d8f8d4e93f6419f9ac3decc3。
+- 公开2026-11-30 19:31:41 UTC，main fde9ec8ef82fe29992320ab8b875188070e3f6c3。
+- 私库2026-11-30 19:32:03 UTC，main c914b064282d63a03b70e6132b5efb50d1b43a60。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/dev/shm/rank2-work-20261130-1910/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
 执行状态：2026-11-30 19:08:40 UTC执行端恢复；旧临时文件不可用，现已重建两库部分克隆并补真实pull。停止API refs，所有发表恢复终端CLI。故障期备份已在main，未将API读取冒作pull。
@@ -27,7 +27,7 @@
 [真改源](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)H^M=G_L(Mz)G_K(z)、M=8·137²；未平移2/137 old源恒零已关。两倒置杀常数/一次/混合二次，只剩原纯轴。[纯L未平方比较](results/R1082-the-marked-original-pure-l-axis-and-its-two-integral-periods.md)付4·16全proper重数、2⁴端与−1/ell全邻域、真137测试；原bare二格仍欠。
 [固定原K包](results/R1082-the-original-split-trace-and-one-fixed-unweighted-k-packet.md)保19/p全s−1 Fourier、2/137真标，四proper类杀两类余两类同Artin，bare=2Σ全部ell+1个h_K(z_*g_u)[rec u]，K/h/z_*固定且h_K(z_*)=0。
 [原反射](results/R1082-unramified-usual-descent-and-the-fixed-row-reflection.md)：未分歧usual下降真由Néron/formal norm满；2/3Artin自动0，余旧标不丢；j0²−2的137/2真符号皆+，u↦d/u，整居中原二阶Σh log²。
-[固定tame读取](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)：只选一次p0，G*=θ_K(φ0′)，原order-p^b商且ell同时inert K/Lp/L0；全部137Gauss/tame迹给C*aellP0*=χ137(ell)(F̃ell³−F̃ell) modp，P1*=0、P2*=−ellP0*。companion固定unit。[共同aux精确层](results/R1082-common-original-auxiliary-frobenius-and-exact-depth.md)另付下一圆分层与旧Kummer disjoint，能令v_p(ell+1)=b且全旧标split；不改前述quotient证明。**仍欠原Θ完整二阶非零。** 17全off-apartment companion非零及全局µ-character Bockstein稿继续；不从companion代bare。
+[固定tame读取](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)：只选一次p0，G*=θ_K(φ0′)，原order-p^b商且ell同时inert K/Lp/L0；全部137Gauss/tame迹给C*aellP0*=χ137(ell)(F̃ell³−F̃ell) modp，P1*=0、P2*=−ellP0*。companion固定unit。[共同aux精确层](results/R1082-common-original-auxiliary-frobenius-and-exact-depth.md)另付下一圆分层与旧Kummer disjoint，能令v_p(ell+1)=b且全旧标split；不改前述quotient证明。**仍欠原Θ完整二阶非零。** [真17 genus包](results/R1082-the-original-seventeen-genus-packet-and-its-exact-scope.md)：全16子迹=(2−s−s⁻¹)Ξ，17处±2估值的独立Kummer令s primitive，companion二阶unit。所有真17 torus壳/两侧Hom格仍乘原ΘΞ，不能删bare；fixed小q未经原Hecke投影的非零已关。µ-character及新几何源继续。
 
 **proper原相对首差。** bad⇒B_(p−4)=0；[原三权](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)真d0=0,d1/d2各p²、u_r²=137^r d_r/c_r°，c_r°=(−1)^rCp。[共同K_*](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)保同φ的l1/137、D−3全包，H_*unit、−411恒定0，真全部路径mid=1+p r(r+1)bc/ad，(d2+3d1)/p²=24Cp(K*/H*)²。
 [全短权](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)1≤r≤p−2仍同K_*，reciprocal归一GQ modp²同构；Dickson²首格消。[两三边CM环](results/R1082-two-original-length-three-cm-cycles-at137.md)保−411六类、137全型/2/p取向/质量；Tunnell a411=4，两半同unit；K*≠0恰S+/S−≢1 modp²。T3/7仍同差。

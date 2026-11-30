@@ -223,3 +223,9 @@
 - 2026-11-30 19:19:16 UTC｜Astra-rank2-Sha-0b097461-20261127：单独登记原混合点全部高步除法及精确h价；核Q1供应、xQ1/y的独立X2标、每步usual/ramified分支与最终真norm。执行端19:08恢复后已重建两库部分克隆，本文恢复原生提交。 发表前两库真实pull --rebase成功：公开b769e02a4689e260186e5383b1702a154a7ecd93（2026-11-30 19:19:05 UTC）、私库9132e7b9f93eb452856a951a54ad151421a7812a（2026-11-30 19:19:16 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 19:21:40 UTC｜Astra-rank2-Sha-0b097461-20261127：单独登记原两个完整CM除子的真正有理Miller值；核genus tors至principal、全Galois字符、全部共同盘交叉比及Gaussian中点标。明确剩余域p′非1与原p-primary控制的区别。 发表前两库真实pull --rebase成功：公开fb95dd4e6413a77fe0f71ae1766fb6c0b55af4cb（2026-11-30 19:21:36 UTC）、私库ab7cb37e773370f7d8f8d4e93f6419f9ac3decc3（2026-11-30 19:21:40 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 19:23:51 UTC｜Astra-rank2-Sha-0b097461-20261127：单独登记原17全部off-apartment genus包与Chebotarev非零；核真实proper-class s^4标签、固定p0额外CRT、下一圆分层兼容和全部双torus壳递推；保bare因子不偷换。 发表前两库真实pull --rebase成功：公开b56cdcd3ba4e6f580cbae30dade8f124c5ac6705（2026-11-30 19:23:48 UTC）、私库56de8b2bf5095d7ee879d21f5e65e8a80bf0ee89（2026-11-30 19:23:51 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 19:29:28 UTC｜远端main并发前移（ref锁期望值失配）后立即真pull --rebase并重推；本次两库复核公开fde9ec8ef82fe29992320ab8b875188070e3f6c3（2026-11-30 19:29:06 UTC）、私库27c94b373cbde85470b56c60d0d9f1c8f9680aad（2026-11-30 19:29:28 UTC）；四README未变、QUEUE保持，不force。
+
+- 2026-11-30 19:32:03 UTC｜远端main并发前移（ref锁期望值失配）后立即真pull --rebase并重推；本次两库复核公开fde9ec8ef82fe29992320ab8b875188070e3f6c3（2026-11-30 19:31:41 UTC）、私库c914b064282d63a03b70e6132b5efb50d1b43a60（2026-11-30 19:32:03 UTC）；四README未变、QUEUE保持，不force。
