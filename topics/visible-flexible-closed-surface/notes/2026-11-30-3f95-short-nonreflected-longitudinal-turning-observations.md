@@ -27,3 +27,15 @@ python 3f95_short_unequal_replay_coupled_243d.py /tmp/unequal-joint-141967979366
 ~~~
 
 The original coupled workflow was `b1ccaf649ef3f06605b26f44910aa27261e80428` and its request was `666a073c39e273c5a3d5e63b0859fe15b834b452`. The incoming R412 directed normal-tube calculation also ran to completion in that job.
+
+## Two independent transverse closure moments on the whole width
+
+The held rectangle is registered by its measured center and tangent. The angle is free at the material line $y=0$. Two real implicit scalars impose both end displacement components. The target is still the original R407 48-phase tensor. The source used by run [46455523716](https://github.com/Rogerhu12/math-research-public/actions/runs/46455523716) is `9366cece42cd4daa684cefc4dbd95cb9b930156f`. Its held and derivative fixture and its separate position fit both succeeded. The earlier run 46454697268 completed the derivative fixture but caught a mismatched quadrature shape before its position fit. Rebuilding the frozen tensor on the actual second quadrature fixes that shape.
+
+On three selection grids of sizes $47\times101\times14$, $67\times118\times17$ and $87\times144\times23$, the starting peaks were $9.6252869404,9.6379948803,9.6072492960$ in units of $10^{-7}$. Three steps of lengths $.75,1,.5$ gave $9.3244637307,9.2531739120,9.2127330441$ in those units. Job 141977332735 printed every accepted raw little-endian binary64 control hash. The three in order are
+
+- `3b0575fe75875d54e0f1d8bfbf1a4364a3a7f2da9e2bfa98fc24ecc76dd3de22`
+- `ef2817e6f4e7ad6006e30f4bebc392b3c969e74af2f9e5556b484b466949fd58`
+- `991df8f3796992e0ca5a99f83c05f250ba52fbe7c4f7605f45cbcb2392be5913`
+
+The independently evaluated $117\times185\times33$ peak changed from $9.62815149923263\cdot10^{-7}$ to $9.453810683617042\cdot10^{-7}$. The latter occurs at $(x,y,t)=(.3733333333333333,.000069258,\pi)$. Its measured maximum absolute principal curvature is $9.020276811344656$, and its transverse Gram discrepancy is at most $1.78\cdot10^{-15}$ on this grid. The source prints the complete final control in the independent observation row. These are finite-grid observations. The independent replay of an earlier field from a different job failed at the log fetch before touching its coefficients. The GitHub CLI explicitly requested permission to redirect ANSI escape sequences to the temporary log file. The new two-moment computation did not read those old controls.
