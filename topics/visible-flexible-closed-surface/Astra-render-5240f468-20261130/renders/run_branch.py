@@ -10,10 +10,18 @@ def git(*args):return subprocess.check_output(["git",*args],text=True).strip()
 def h(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def main():
  p=argparse.ArgumentParser();p.add_argument("--branch",required=True);a=p.parse_args()
- if a.branch not in ("crown","strong","torus-a","torus-b","refresh-crown"):raise ValueError("Unknown rendering branch")
+ if a.branch not in ("crown","strong","torus-a","torus-b","refresh-crown","verify"):raise ValueError("Unknown rendering branch")
  repo=Path(git("rev-parse","--show-toplevel"));tmp=Path(os.environ["RUNNER_TEMP"])/("render-"+a.branch);tmp.mkdir(exist_ok=True)
  generated=tmp/"generated";shared=tmp/"shared"
- if a.branch=="refresh-crown":
+ paths=[]
+ if a.branch=="verify":
+  groups=[]
+  viewers=sorted((repo/OWN).rglob("animation.html"))
+  if not viewers:raise ValueError("No actual published viewer to check")
+  for viewer in viewers:
+   run(sys.executable,"-u",HERE/"verify_viewer.py","--html",viewer,"--output",viewer.parent)
+   paths.extend(str((viewer.parent/name).relative_to(repo)) for name in ("viewer-check.json","viewer-check.png"))
+ elif a.branch=="refresh-crown":
   from refresh_render import recover
   g=recover(repo/OWN/"crown",tmp/"actual-published.npz")
   groups=[("crown",g,repo/OWN/"crown/provenance.json","R373 ascending crown | c4b3 + 97ee")]
@@ -29,7 +37,6 @@ def main():
   for name,title in [("r372-cartesian","R372 Cartesian successor | b33c43c9"),("37adc-seven-grid","37adc successor | 3cb0f7ee")]:
    if (generated/(name+".npz")).is_file():groups.append(("torus/"+name,generated/(name+".npz"),generated/(name+"-provenance.json"),title))
   if not groups:raise ValueError("No authenticated torus was reconstructed")
- paths=[]
  for relative,geometry,provenance,title in groups:
   dest=repo/OWN/relative;dest.mkdir(parents=True,exist_ok=True)
   metadata=json.loads(provenance.read_text())
@@ -54,7 +61,7 @@ def main():
  run("git","add","--",*paths)
  if subprocess.run(["git","diff","--cached","--quiet"]).returncode==0:
   print("Identical requested outputs are already present.",flush=True);return
- run("git","commit","-m","Render authenticated "+a.branch+" surfaces with fixed H and true phase animation")
+ run("git","commit","-m",("Verify offline playback and controls on actual phase viewers" if a.branch=="verify" else "Render authenticated "+a.branch+" surfaces with fixed H and true phase animation"))
  env=dict(os.environ);env.update(GIT_TERMINAL_PROMPT="0",GIT_CONFIG_COUNT="2",
   GIT_CONFIG_KEY_0="credential.helper",GIT_CONFIG_VALUE_0="",
   GIT_CONFIG_KEY_1="credential.helper",GIT_CONFIG_VALUE_1='!f() { printf "username=x-access-token\\npassword=%s\\n" "$GH_TOKEN"; }; f')

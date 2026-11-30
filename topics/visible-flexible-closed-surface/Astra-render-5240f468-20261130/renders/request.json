@@ -1,8 +1,7 @@
 {
-  "request": 4,
+  "request": 5,
   "targets": [
-    "torus-a",
-    "torus-b"
+    "verify"
   ],
-  "purpose": "Select the exact arithmetic fingerprint for each distinct requested torus before full replay"
+  "purpose": "Open the actual published self-contained animation completely offline and exercise its controls"
 }
