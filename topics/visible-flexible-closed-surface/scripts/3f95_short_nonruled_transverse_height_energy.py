@@ -93,4 +93,4 @@ def main(args):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--n',type=int,default=7)
     p.add_argument('--phases',type=int,default=5);p.add_argument('--steps',type=int,default=3)
-    main(p.parse_args())
+    p.add_argument('--previous',type=Path);main(p.parse_args())
