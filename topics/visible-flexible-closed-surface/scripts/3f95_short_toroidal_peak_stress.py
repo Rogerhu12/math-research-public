@@ -192,6 +192,8 @@ def constraints(grids,c,dirs,obs,base,inv,bounds):
         if len(a):
             matrices.append(np.column_stack((a,np.zeros(len(a)))))
             rhs.append(w)
+    if os.environ.get("ASTRA_TORUS_MEASURE_POLICY")=="observe":
+        return np.vstack(matrices),np.concatenate(rhs)
     val,jac=inv.values(c,dirs)
     for sign in (1.,-1.):
         matrices.append(np.column_stack((sign*jac/bounds[:,None],np.zeros(3))))
@@ -241,7 +243,8 @@ def main():
         for alpha in scales:
             trial=c+alpha*delta
             measures=inv.values(trial)
-            if not np.all(abs(measures)<bounds):
+            if not np.all(np.isfinite(measures)):raise ArithmeticError("Nonfinite integral diagnostic")
+            if os.environ.get("ASTRA_TORUS_MEASURE_POLICY")!="observe" and not np.all(abs(measures)<bounds):
                 if o.common_inward:
                     rejected.append(dict(alpha=alpha,integral_indices=np.flatnonzero(np.abs(measures)>=bounds).tolist(),
                                          true_integrals=measures.tolist(),integral_excess=(abs(measures)-bounds).tolist()))
@@ -277,5 +280,6 @@ def main():
     answer=dict(parent=p.result["selected_field"],target=p.frozen.identity,source=A.sha(Path(__file__)),
                 shared_riesz_source=A.sha(HERE/"3f95_strong_99958_sobolev_exchange.py"),history=history,
                 baseline_integrals=origin.tolist(),frozen_integral_bounds=bounds.tolist(),before=base.tolist(),after=obs)
+    if os.environ.get("ASTRA_TORUS_MEASURE_POLICY")=="observe":answer["measure_policy"]="observe"
     (o.out/"result.json").write_text(json.dumps(answer,separators=(",",":"))+"\n")
 if __name__=="__main__":main()
