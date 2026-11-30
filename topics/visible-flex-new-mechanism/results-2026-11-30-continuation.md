@@ -521,3 +521,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R935：完整腰热演化与六个真实空间试步](notes/2026-11-30-r935-registered-waist-heat-and-spatial-shoulder-return.md)：0新增，真43及全物理峰保留；新的两翼高度/支撑构造直接续此原料实体。
 
 [R938：十八个邻时更新与两个中时曲率峰](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md)：原g和真实21节点完整保留；0全门，硬盘侵入及.505/.575坏峰作为后继实际输入。
+
+[R935：首次48独网与有限回放配置](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)：如实记0提案配置失败与新费用，修复后复用真实48已付读数。

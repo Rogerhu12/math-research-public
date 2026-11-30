@@ -1,6 +1,9 @@
 """Replay a true two-wing parent and test full-waist support evolutions, their wide spatial splice and downstream Cartesian repairs."""
 import argparse
 from fractions import Fraction
+from hashlib import sha256
+from pathlib import PurePosixPath
+from zipfile import ZipFile
 import json
 from pathlib import Path
 import numpy as np
@@ -42,13 +45,32 @@ def regions(W,g,phases,limits):
 
 def run(c,files,out):
     out.mkdir(parents=True,exist_ok=True);book=PublicRun(c['seconds'],c['cache_mb']);F=Material(book,c['panels'])
-    S,bud,hist,parent=restore(F,c,files);common=float(c['uniform_weak_floor']);lift=c['admissible_lift']
+    failed=c.get('failed_shoulder_evaluation')
+    old_archive=files[-1] if failed else None
+    S,bud,hist,parent=restore(F,c,files[:-1] if failed else files);common=float(c['uniform_weak_floor']);lift=c['admissible_lift']
     if not 0<Fraction.from_float(common)<(min(Fraction(47,40),Fraction.from_float(47/40))+Fraction.from_float(lift[0]))/5:
         raise ValueError('invalid radius floor from the two stationary regions')
     screen=dict(c['extra_rows'],active_per_group=c['active_per_group'],common_radius_floor=common,
                 diameter_upper=float(Fraction(bud['ten_over_rootK_upper'])))
     state=dict(material=F.tag(),initial=sha(raw(S.tag())),source=parent,accepted=[],trials=[],models=[],held=[],
                continuous=False,whole_qualification=False)
+    if failed:
+        if old_archive.stat().st_size!=failed['size'] or sha256(old_archive.read_bytes()).hexdigest()!=failed['sha256']:
+            raise ValueError('different complete failed shoulder archive')
+        with ZipFile(old_archive) as archive:
+            names=[n for n in archive.namelist() if PurePosixPath(n).name=='summary.json']
+            if len(names)!=1:raise ValueError('expected a single saved failed numerical summary')
+            old=json.loads(archive.read(names[0]))
+        if (old['initial']!=state['initial'] or old['scene']!=state['initial'] or old['material']!=state['material']
+            or old['error']!=failed['terminal_error'] or old['accepted'] or old['trials']
+            or [sum(old['calls'].values()),sum(old['costs'].values())]!=failed['charged']):
+            raise ValueError('failed archive has another material, spatial state, exit point or cost')
+        kept=old['held'][-1]
+        if kept['scene']!=state['initial']:raise ValueError('old independent read covers a different spatial body')
+        state['held'].append(kept)
+        state['previous_measured_work']=dict(receipt=failed,calls=old['calls'],costs=old['costs'],reuse=old['reuse'],
+              mesh_reference=old.get('meshes'),independent_read_reused=True)
+        print('REUSED_TRUE_48_OPERATION_INDEPENDENT_SHELL',kept['scene'],compact(kept['whole']),failed['charged'],flush=True)
     def save():
         state.update(scene=sha(raw(S.tag())),poses=[[w.angle_end,w.lift_end] for w in S.sides],
                      calls=dict(book.calls),costs=dict(book.work),reuse=dict(book.reuse));put(out/'summary.json',state)
@@ -70,6 +92,9 @@ def run(c,files,out):
                 lambda w=w:spectral_summary(*tensors(w,y,p),tau,y,p)) for w in Y.sides]
     def hold():
         g=grid(F,c['holdout'],'independent complete through-shoulder waist shells');ph=np.pi*np.asarray(c['holdout_phases'])
+        if (state['held'] and state['held'][-1]['scene']==sha(raw(S.tag())) and
+            sha(raw(state['held'][-1]['whole']['grid']))==sha(raw(g.id))):
+            return g
         vals=actual(S,[g],ph,False,True)[0][0];r=region_rows(S,g,ph)
         state['held'].append(dict(scene=sha(raw(S.tag())),whole=vals,regions=r,spectral_at_inherited_peaks=original_peaks(S,.1*vals['D'])));save()
         print('SUPPORT_EVOLVED_SHELL_INDEPENDENT',len(state['accepted']),compact(vals),r,flush=True)
@@ -201,7 +226,9 @@ def run(c,files,out):
             g=hold()
             def snap(s,y,p,beta,n):
                 M=Cloud(s,g,beta);return dict(complete_six=M.Y,triangles=M.faces)
-            state['meshes']=write_meshes(S,g,[0.,np.pi/2,np.pi],out,snap)
+            if failed and sha(raw(S.tag()))==state['initial'] and state['previous_measured_work']['mesh_reference']:
+                state['retained_meshes_in_previous_archive']=failed['artifact']
+            else:state['meshes']=write_meshes(S,g,[0.,np.pi/2,np.pi],out,snap)
         except (Budget,*FAIL) as e:state['terminal_error']=repr(e)
         save();print('COMPLETE_REGISTERED_SUPPORT_BODY_AND_TRUE_FOLDED_CAPS_FINAL',state.get('status'),len(state['accepted']),
                      len(state['trials']),sum(book.calls.values()),sum(book.work.values()),flush=True)
