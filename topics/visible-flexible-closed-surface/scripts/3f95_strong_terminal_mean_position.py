@@ -43,6 +43,13 @@ def original_prefix(o):
     def cut(mark):
         if code.count(mark)!=1:raise ValueError(("Changed reconstruction boundary",mark))
         return code.index(mark)
+    if o.new_literal:
+        stop='    if not (work/"intrinsic-curvature.json").exists():'
+        code=code[:cut(stop)]+"    return prefix\n"
+        env=dict(replay.__dict__)
+        exec(compile(code,replay.__file__,"exec"),env)
+        files=env["main"](NS(work=o.work,checkpoint=[],legacy_source=o.legacy_source,new_literal=True))
+        return files,o.work/"disk/d3fine.json",o.work/"disk/d3m15.npz"
     code=code[:cut('    if "overlay" not in actual:')]
     unrelated='    if not (work/"intrinsic-curvature.json").exists():'
     ix=cut(unrelated)
@@ -96,30 +103,51 @@ def target(oracle,ref,t,L,transition):
     return e,g,es,gs,K,rad
 
 
-def setup(files,grid,physical):
-    if tuple(map(digest,files))!=IDS:raise ValueError(("Different original source chain",list(map(digest,files))))
-    collar,port,ref_path,seed_path,core=files
-    with np.load(core,allow_pickle=False) as data:
-        if list(data["region"])!=[0.,.36] or str(data["seedSHA"])!=IDS[3] or str(data["frozenSHA"])!=IDS[2]:
-            raise ValueError("Core is not the registered compact zero exterior")
+def setup(files,grid,physical,new_literal=False):
+    ids=tuple(map(digest,files))
+    registered=ids==IDS
+    if not new_literal and not registered:raise ValueError(("Different original source chain",ids))
+    if len(files) not in (4,5):raise ValueError("Need all four full fields and optionally the registered core")
+    collar,port,ref_path,seed_path=files[:4]
+    if len(files)==5:
+        with np.load(files[4],allow_pickle=False) as data:
+            if list(data["region"])!=[0.,.36] or str(data["seedSHA"])!=ids[3] or str(data["frozenSHA"])!=ids[2]:
+                raise ValueError("Core is not the bound compact zero exterior")
     loc=load("3f95_strong_local_bridge");rp=loc.replay;st=load("3f95_strong_streamed_inlet")
     br,_,ends=st.physical_ports(rp,collar,port,1.55)
-    tag=hashlib.sha256(f"{IDS[1]}/{float(1.55).hex()}/{digest(ROOT/'3f95_strong_raised_bridge.py')}".encode()).hexdigest()
-    ref=rp.read_state(ref_path,IDS[0],tag);seed=rp.read_state(seed_path,IDS[0],tag)
+    tag=hashlib.sha256(f"{ids[1]}/{float(1.55).hex()}/{digest(ROOT/'3f95_strong_raised_bridge.py')}".encode()).hexdigest()
+    ref=rp.read_state(ref_path,ids[0],tag);seed=rp.read_state(seed_path,ids[0],tag)
+    if ref[:3]!=(1.23,12,6) or seed[:3]!=(1.23,24,11):raise ValueError("The complete length, frozen basis or seed basis changed")
     u=(np.arange(181)+.5)*(np.pi/3)/181
     ref_eval=rp.Replay(br,ends,u)
     native=load("3f95_r338_closed_meshes");ep=load("3f95_short_exact_port")
     knots=np.array(json.loads(grid.read_text())["rows"])[:,3]
     with np.load(physical,allow_pickle=False) as z:
         fields=tuple(z[k] for k in ("delta","derivative","second"))
-    if tuple(hashlib.sha256(x.astype("<f8").tobytes()).hexdigest() for x in (knots,*fields))!=native.ARRAYS:
-        raise ValueError("The actual disk polynomial representatives differ")
+    hashes=dict(zip(("radius","position","first","second"),
+                    (hashlib.sha256(x.astype("<f8").tobytes()).hexdigest() for x in (knots,*fields)),strict=True))
+    printed=json.loads(port.read_text())
+    if hashes!=printed["certificate"]["hashes"]:raise ValueError("Disk tensor and physical port refer to distinct fields")
+    if not new_literal and tuple(hashes.values())!=native.ARRAYS:
+        raise ValueError("The registered disk polynomial representatives differ")
+    if new_literal:
+        certificate=grid.parent/"r332-r330-candidate-proof.json"
+        proof=json.loads(certificate.read_text())
+        sources={p.name:digest(p) for p in (grid,physical,port)}
+        if (proof["R330_input_file_sha256"]!=sources or proof["field_array_sha256"]!=hashes
+            or not proof["Gram_certified_less_than_2e_9"] or proof["rational_R_mouth"]!="27/20"
+            or float(proof["full_disk_reach_strict_lower"])<.1329
+            or not np.all(np.asarray(proof["true_minus_printed_mouth_upper"],dtype=float)<1e-14)):
+            raise ValueError("The exact R330 trace and the full disk certificate do not bind this physical candidate")
+        if np.shape(proof["true_minus_printed_mouth_upper"])!=(3,3):raise ValueError("Missing one of the nine true position-derivative bounds")
+        emit("this-literal-disk-native-identity",four_arrays=hashes,own_certificate=digest(certificate),
+             input_file_sha256=sources,historical_disk=tuple(hashes.values())==native.ARRAYS)
     exact,_=native.exact_port(ep,knots,fields)
     real=copy.copy(ends)
     real.rc=np.stack([exact[:,c,k//3] for c,k in ends.rm],axis=1)
     angles=np.r_[0.,u,np.pi/3]
     actual=rp.Replay(br,real,angles)
-    return NS(rp=rp,real_ends=real,br=br,L=seed[0],ref=ref,seed=seed,reference=ref_eval,actual=actual,angles=angles,
+    return NS(ids=ids,registered=registered,rp=rp,real_ends=real,br=br,L=seed[0],ref=ref,seed=seed,reference=ref_eval,actual=actual,angles=angles,
               transition=load("3f95_strong_99958_target_curvature").transition,fixed=load("3f95_strong_material_warp").fixed_metric)
 
 
@@ -219,7 +247,7 @@ def report(F,output,n,panels):
         return np.r_[np.cumsum(w[::-1])[::-1],0.]
     bfun=-integrate(D["bs"]);rev_z=1.55+integrate(np.sqrt(np.maximum(rad,0.)))
     exact_old_point=float(D["Q"][np.searchsorted(grid,.9821476091476091),0,0])
-    if abs(exact_old_point+.00016615988664869796)>1.e-10:raise ArithmeticError(("Exterior parent observer mismatch",exact_old_point))
+    if F.registered and abs(exact_old_point+.00016615988664869796)>1.e-10:raise ArithmeticError(("Exterior parent observer mismatch",exact_old_point))
     rows=[]
     for v in sites:
         i=np.searchsorted(grid,v);j=np.searchsorted(edges,v)
@@ -230,8 +258,20 @@ def report(F,output,n,panels):
                          mean_radius_displacement=D["d"][i],mean_radius_derivative=D["ds"][i],mean_vertical_discriminant=D["bd"][i],
                          negative_branch_correction=(D["bs"][i] if br[i] else None),valid_integrated_vertical=(bfun[j] if p1 is not None and v>=p1 else None)))
     emit("actual-fixed-metric-terminal-shape-diagnostic",nodes=len(grid),target_material_angles=181,score_angles=183,
-         historical_point=exact_old_point,frozen_value_agreement=err,rotation_last_bad_then_suffix=p2,mean_last_bad_then_suffix=p1,
+         actual_axial_point=exact_old_point,registered_five_inputs=F.registered,frozen_value_agreement=err,rotation_last_bad_then_suffix=p2,mean_last_bad_then_suffix=p1,
          min_revolution_discriminant=float(rad.min()),min_mean_vertical_discriminant=float(D["bd"].min()),rings=rows)
+    # When radial speed stays negative, this other real displacement matches
+    # mean E first and leaves the full angular metric to the actual two grids.
+    V=D["V"][:,1:-1];mr=V[:,:,0].mean(axis=1)
+    e_gap=D["e"]-dot(V,V).mean(axis=1);dr_disc=mr**2+e_gap
+    dr=np.full_like(mr,np.nan);allowed=(mr<0)&(dr_disc>0)
+    dr[allowed]=e_gap[allowed]/(mr[allowed]-np.sqrt(dr_disc[allowed]))
+    p3=suffix(grid,allowed);radial_e=-integrate(dr)
+    emit("actual-mean-E-negative-radial-branch",sampled_suffix=p3,minimum_discriminant=dr_disc.min(),
+         saved_rings=[dict(t=v,mean_radial_speed=mr[np.searchsorted(grid,v)],
+                       signed_derivative=(dr[np.searchsorted(grid,v)] if allowed[np.searchsorted(grid,v)] else None),
+                       radial_displacement=(radial_e[np.searchsorted(edges,v)] if p3 is not None and v>=p3 else None))
+                      for v in sites])
     indexes=np.searchsorted(grid,edges)
     data={k:arr[indexes] for k,arr in D.items()}
     old=score(F,edges,data,np.zeros((n-1,2)),n)
@@ -244,13 +284,15 @@ def report(F,output,n,panels):
         if not np.array_equal(grid[ii],xx):raise ArithmeticError("Missing actual interpolation site")
         w=np.clip((xx-A)/width,0,1);w=w**3*(10+w*(-15+6*w))
         matrix=F.br.radial(xx,n,0)[:,use]
-        for kind in ("mean-radial","mean-radial-vertical","circle"):
+        for kind in ("mean-radial","mean-radial-vertical","circle","E-first-radial"):
+            if kind=="E-first-radial" and (p3 is None or A<p3):continue
             if kind=="circle" and (p2 is None or A<p2):continue
             if kind=="mean-radial-vertical" and (p1 is None or A<p1):continue
             if kind=="circle":
                 # This is a mean-position direction toward the actual reference
                 # meridian. All true existing nonaxis Fourier coefficients remain.
                 y=np.stack((np.sqrt(D["g"][ii])-D["rho"][ii],rev_z[jj]-D["height"][ii]),axis=1)
+            elif kind=="E-first-radial":y=np.stack((radial_e[jj],np.zeros(len(ii))),axis=1)
             else:y=np.stack((D["d"][ii],bfun[jj] if kind=="mean-radial-vertical" else np.zeros(len(ii))),axis=1)
             C=np.zeros((n-1,2));C[use]=solve(matrix,w[:,None]*y,assume_a="gen")
             if not np.isfinite(C).all() or np.max(abs(matrix@C[use]-w[:,None]*y))>3e-13:raise ArithmeticError("Bad physical projection")
@@ -264,8 +306,8 @@ def report(F,output,n,panels):
     (pold,pnew),iu=independent_score(F,verify,C,n)
     if np.any(C[left<par["cut"]]) or not np.any(C):raise ValueError("Protected prefix or physical correction differs")
     output.mkdir(parents=True,exist_ok=True);path=output/"physical-mean-tail-direction.npz"
-    with path.open("xb") as f:np.savez_compressed(f,C=C,n=n,L=F.L,source=digest(__file__),frozen=IDS[2],physical_seed=IDS[3],active=[0.,1.])
-    emit("actual-clamped-two-coordinate-tail-position",frozen=IDS[2],seed=IDS[3],direction=digest(path),
+    with path.open("xb") as f:np.savez_compressed(f,C=C,n=n,L=F.L,source=digest(__file__),frozen=F.ids[2],physical_seed=F.ids[3],active=[0.,1.])
+    emit("actual-clamped-two-coordinate-tail-position",frozen=F.ids[2],seed=F.ids[3],direction=digest(path),
          data_sha256=hashlib.sha256(C.astype("<f8").tobytes()).hexdigest(),candidate=par,old=old,
          independent_parent=pold,independent_field=pnew,independent_radial=len(verify),independent_angles=iu,
          numerical_tail_descent=(peak<old[0] and pnew[0]<pold[0]),physical_groups="axisymmetric radial and vertical only",
@@ -274,9 +316,22 @@ def report(F,output,n,panels):
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("work",type=Path);parser.add_argument("--legacy-source",type=Path,required=True)
+    parser.add_argument("work",type=Path);parser.add_argument("--legacy-source",type=Path)
+    parser.add_argument("--new-literal",action="store_true",help="Bind the actual h12/h24 input and own native disk proof, with no compact-core replay")
+    parser.add_argument("--existing",type=Path,help="Use a complete on-runner pre-d1 directory without regenerating any field")
     parser.add_argument("--panels",type=int,default=240);parser.add_argument("--spans",type=int,default=192)
-    opt=parser.parse_args();files,grid,coefs=original_prefix(opt)
-    if tuple(map(digest,files))!=IDS:raise ValueError(("Registered compact exterior source mismatch",list(map(digest,files))))
-    emit("real-registered-pre-d1-exterior-inputs",sha256=IDS,physical_kernel="h24 past .72, core and original compact W zero, chart identity")
-    report(setup(files,grid,coefs),opt.work/"terminal-target",opt.spans,opt.panels)
+    opt=parser.parse_args()
+    if opt.existing is None:
+        if opt.legacy_source is None:parser.error("Fresh reconstruction needs its registered legacy solver")
+        files,grid,coefs=original_prefix(opt)
+    else:
+        src=opt.existing;disk=src/"disk"
+        grid,coefs=disk/"d3fine.json",disk/"d3m15.npz"
+        files=[src/"k617-level6144.npz",disk/"d3-port-m15.json",src/"h12.npz",src/"h24.npz"]
+        if not opt.new_literal:files.append(src/"alternate-xyz-01.npz")
+    ids=tuple(map(digest,files))
+    if not opt.new_literal and ids!=IDS:raise ValueError(("Registered compact exterior source mismatch",ids))
+    emit("actual-pre-d1-exterior-inputs",sha256=ids,registered_five=ids==IDS,
+         registered_first_four=ids[:4]==IDS[:4],new_literal=opt.new_literal,
+         physical_kernel="This actual h24 tail alone, identity material; no earlier candidate amplitudes are inferred")
+    report(setup(files,grid,coefs,opt.new_literal),opt.work/"terminal-target",opt.spans,opt.panels)
