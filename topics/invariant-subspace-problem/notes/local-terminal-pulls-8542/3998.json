@@ -1,0 +1,33 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "pulls": [
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-local-git-pull-rebase",
+      "before": "54096d3da65938f25dadc5aace088c77df3b6c2c",
+      "after": "8f0123393e02f0c9818187ff85ecaa01b896af60",
+      "afterLocalHead": "8f0123393e02f0c9818187ff85ecaa01b896af60",
+      "utc": "2026-11-30T08:45:55.022319+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-local-git-pull-rebase",
+      "before": "1b92d3e828afa27f4438acec7248dd38081c2fb4",
+      "after": "ffd9ad9802385b8d12ecce20b4a061cd96a201e6",
+      "afterLocalHead": "3ab2e0ff851707e4fba0a024574dfa5baa450c9f",
+      "utc": "2026-11-30T08:46:05.721374+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none"
+    }
+  ]
+}

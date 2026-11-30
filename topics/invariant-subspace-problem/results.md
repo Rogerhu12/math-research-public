@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原接口／三邻u0分歧全部27系数、真实γD和共同三次尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-physical-coefficients-and-common-cubic-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-physical-coefficients-and-common-cubic-scale.md)：固定K/同五支撑的真实shape Gram保完整γD定义及ΓD原单位；五列左逆双向回全部六mean。16最高/11H共享λsc³，真实A源EA与全CP/CH逐系数双向普通替换，保完整三次恢复/全部根和E*同尺度。未取商D非邻、m定义及零mean平方误差显式返回；不重做旧七源98列，0数学执行。
+
 - **完整原普通排除／单HA的整个a1面闭合，1−a在同图获单位付款** — [R150-appendix-unit211-single-A-residual-unit-total-double-weight-original-trace-and-true-jet-exclusion.md](results/R150-appendix-unit211-single-A-residual-unit-total-double-weight-original-trace-and-true-jet-exclusion.md)：a1由已付原两参恢复ν=j/2，完整五迹给整首一Q=j²−j+1；同真实dual点DP/DN保全部D交叉项，准确P1=3Π/2、N1=4。两个原值加两个原jet的显示普通组合返回−3Πunit，所有恢复差/二次厚度/真实germ尺度保持。只同HA0付1−a；0数学执行。
 
 - **完整纯原恢复／3+2整个t0的两个普通单位、双参数和真实秩覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-two-parameter-original-recovery-and-full-rank-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-two-parameter-original-recovery-and-full-rank-cover.md)：准确t0保非零T1=−2pε；原PB付款3D−2，完整NB矩阵项与P0/PB普通组合付款x+D−1，再EB恢复F。完整15源成为(x,D)和七真实剩余源；Gev合同把I4准确写成(s−2ph,j−vh,k)整cover。未倒x/任意单头，未排空t0；root改正一个常数误写后全稿核毕，0数学执行。

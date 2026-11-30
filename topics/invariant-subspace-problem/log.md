@@ -239,3 +239,9 @@
 - a1用原C/(jk²)付ν=j/2，整p/q二次不选根。完整加权迹C²T0=−8j(j−1)²(j²+1)(j²−j+1)；前因子均旧unit，普通返回整Q，含原P(U)/EZ及四活动mean，未加外点mean。
 - Q整商给r2/Πj4、真e01=0/e21=Π。DP真一次为3Π/2；DN保τ(g1DgA)/2，dual部分4和全部B/C交叉给2j，最后N1=4。PA=−Π/2、NA=−1；无导数点简单化。
 - 3PA FN1−2NA FP1−6ρUAU1(mFPA−UA FNA)=3PA N1−2NA P1=−3Πunit。完整恢复差及germ α/β返回原系数，未倒U1/去厚度；仅同HA0付1−a。继续a0及一般同点新约束。
+
+2026-11-30 16:45 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3998 2260f9a068dbe59acc14247c4a307fb033a342a9/18278B/601拆行/SHA256 fda7604a52a99b8ed2d894c770c4feb5174a0ddfa84ad83438b053d5f6486835；root全文核，另读原875721五点字典§2逐核mean尺度和全P/H，正文未改，0数学执行。
+- 真实u_i=λscγw(vi/κi)vbar_i、uD=λscγwδsc vbar5，末列负号保；γ=λsc²γw²ΓD原定义付款ΓD，2mλscΓD=1不可省。五真列左逆与τE=8Q2完整回六mean，不假设五点Gram逆。
+- 全16/11为γw6[λsc³P(Q)+R0³]及λscγw6/2[2λsc³NM(Q)+R0²]。真实EA=λsc³PA+vA³支付PA；CP/CH正乘和vA³ FP=EA R0³+λsc³CP、vA³ FH=EA R0²+λsc³CH给全部系数理想相等，不倒新头。
+- 完整λsc三次恢复、全部立方根与E*的L²Hhat4=ξJ仍保；εm=M1+dδsc εD0给H显示误差2εmR0²，零mean全部εD0平方项保。位置自由16及尺度自由3不冒称critical有限；继续δsc真实原恢复与η头cover。
