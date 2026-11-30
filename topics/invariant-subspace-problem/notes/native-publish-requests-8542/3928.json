@@ -1,0 +1,32 @@
+{
+  "number": 3928,
+  "message": "ISP 3928: derive both original double ruling endpoint position models",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-exact-e2-original-endpoints-3928-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-exact-e2-original-endpoints-3928-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0已闭。[e2原两端位置](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md)3928：原R∞/0准确Z−1/5，分别原付d/D、两参恢复g与两中心，各四低式保整η二次；只必要输入。C26整字段首次实返待登记，4+1 q0/u0 h0纯稿与C27字段续；冻尾保索引。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；[3928 e2原R∞/0](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md)两端各四低式/两参数与整η二次、d/D实际付款，真实A²BC/无基点/mean保，未断有限或空。3927 C26字段待实返，C27字段及一般u0 h0新线性头续；3922 uα0闭，3925两mean图保，冻尾保索引。"
+    ]
+  ],
+  "indexEntry": "- **纯证明／exact e2 原R=∞与0两端的四个低次位置输入** — [R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md)：R∞准确Z−1，d=t−s以du0=−1/5付；原R0准确Z5，同运K和系数反序，D=s+5t以Du1=1/32付。各端全部g/两中心由两参普通恢复，同整η²−3η+3与实际Fcan给四必要式，总次≤5/4/5/5，清分母回原PN/jet。原活动A²BC、所有支撑/四产品秩四/pencil无基点/物理mean保；不称有限/空，不在外部R添mean。c5377b9f/17818B/SHAec35dc70，0程序。",
+  "logLines": [
+    "3928两端完整纯稿全文已读，并以既刊K六行分别手核R∞与R0两中心恢复、位置头及全部g系数。原h(Z,R)在R∞迫Z−1，在R0由Z单位迫Z5，未混A/Z/R。",
+    "R∞同点d=t−s、du0=−1/5；R0独立真实k5、K与系数一同反序，D=s+5t、Du1=1/32。各整头付款只用原核线性式，η²−3η+3保全共轭。",
+    "两端Fcan实际四配对及同根第三关系给4低式，清实际25d²或1024D²后次数≤5/4/5/5；只必要位置模型，保原标记A²BC、无基点和物理mean/trace/尺度，不添加外部R mean。",
+    "c5377b9f/17818B/SHAec35dc70，0数学执行；原1faace草稿不作刊本。未使用已撤未刊的左核行列式代替pencil无基点说法，未重算K16或其它冻尾；继续真实其余PN/mean接合。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md",
+      "blob": "c5377b9fe8c3bc73dcf775f5686e08b6e712c022",
+      "sha256": "ec35dc70152c5dab24ebb5cbb357ac41b85a73c093d1818d59d9488f6f5634cd"
+    }
+  ]
+}

@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／exact e2 原R=∞与0两端的四个低次位置输入** — [R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md)：R∞准确Z−1，d=t−s以du0=−1/5付；原R0准确Z5，同运K和系数反序，D=s+5t以Du1=1/32付。各端全部g/两中心由两参普通恢复，同整η²−3η+3与实际Fcan给四必要式，总次≤5/4/5/5，清分母回原PN/jet。原活动A²BC、所有支撑/四产品秩四/pencil无基点/物理mean保；不称有限/空，不在外部R添mean。c5377b9f/17818B/SHAec35dc70，0程序。
+
 - **FIRST登记／ξ0 C26全部QQ常数域与原重数普通回返** — [2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md)及[完整源码](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542.py)：既有七源必要C26在同预算内定义并匹配SHA，完整QQ因式/原重数乘回；每整域先形成七原分子和实际den，固定七序gcd，非恒gcd仅以实际旧atom正幂付款，全未付s因子保。每成功域真七原式加φ回乘，再按原重数有限差幂/乘积DAG回17原标签。29419ad9/68212B/SHAafbf8bdb，输入8756cd1a/23149B/SHA49458e68；0数学预跑，120s/1GiB/135含全部定义。仅ε+ξ0/交换ε−y0，未预报空性。
 
 - **纯证明／rankH5全L单位4+1的原配对、均值与半根单位** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-base-pairing-mean-and-half-root-units.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-base-pairing-mean-and-half-root-units.md)：原τ规范/真实五Gram/全部mean、P、N固定；u0=0给q³、再q0给p³，原p=q0的A0/∞两位置及完整E1/N2/EB/E3使真Gram违detK单位，经两次三阶普通提升付u0。原P0再付d(A)、3x−1；2x−1面保p²并用真实P2常数单位整排。仅(p,q)共同unit，q0的准确余式仍开放，不借rankH4。7fe86788/14944B/SHAe5b96fe9，0程序。
