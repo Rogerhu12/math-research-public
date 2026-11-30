@@ -297,3 +297,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：整个增广簇的 usual Sha 消失与有限严格类的精确下降（2026-11-30）
 
 在同一个实际循环 core 上，完整增广簇 D 的 X-isogeny Selmer 在全部地方逐项等于原 core，点商 I/I² 已占满其阶 p^j，故整个 usual Sha(D/K)[p∞] 为零。由真正的连通核系数序列，每个有限 usual 类精确分解成 a v_B+res Z_B；非零残范数迫 a 为群环单位，strict 迫全部 split p 框为同一个常量，Z 降 j 层后是真正的基域 usual Selmer。取最小正号 compact 局部深度 d0，以 Y′=Y+pP0 构造同一 core，则超过 d0+1 和基域有限余部指数的深度排尽 j≥2。剩余 j=1 的 strict 顶存在，恰等价于同一真实 faithful 对数深度至少 B(p−1)，尚未制造独立的深顶来源。 [完整证明](results/R1084-whole-augmentation-sha-and-finite-strict-selmer-difference.md)。
+
+### R1084：标记素数同时分离所有全导子循环点包的整个饱和（2026-11-30）
+
+预选实际标记 qP，令全正号基域 MW 在其处至 A0 深度为零而 X1 保持本原正读数。对同一全坐标 U 内每一个 fully supported 循环层，真实范数点满足 p^j red(v_C)=red(P)；有限椭圆群两个 Smith 指数均至少 A0。以实际完整子群迹清除有理循环投影，整个点包和的饱和最多消耗 p^(tD)，故 A0≥(t+1)D+m 同时控制全部方向及其饱和。局部 X1 随全分歧限制仍非零，因而冻结该饱和所有任意深除法数据后，X 的自然平移仍完全自由。旧 R 上、对 qP 平凡的非平凡字符尚未包含在这个结论中。 [完整证明](results/R1084-marked-prime-separates-all-saturated-full-conductor-point-packets.md)。
