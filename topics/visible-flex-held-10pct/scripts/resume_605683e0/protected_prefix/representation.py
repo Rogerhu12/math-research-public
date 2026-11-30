@@ -61,6 +61,8 @@ def read_field(source,packet):
     native=PPoly.construct_fast(coeff,s,extrapolate=False,axis=1)
     sol=SimpleNamespace(x=s,y=rawy,p=p,sol=SharedJetQuintic.from_ppoly(native))
     measured=obj.physical_core_statistics()
+    measured.update(tent_control=float(obj._core.tent_control),tent_gap_derivative=float(obj._core.tent_derivative),
+                    physical_shoulder_kind=flow.actual_turns.family,physical_shoulder_sha256=digest(SOFT/"plateau_profile.py"))
     for key in ("axis_support_gap","target_curvature","material_halfwidth","tent_control"):
         if abs(float(measured[key])-float(meta[key]))>2e-11:
             raise ValueError("The complete accepted core changed: "+key)

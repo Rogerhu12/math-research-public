@@ -90,7 +90,7 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/initial
-      - name: Construct and read back the actual complete material core representation
+      - name: Construct the accepted complete material core with its physical normalization
         run: |
           python -m py_compile "$TOPIC/scripts/resume_605683e0/protected_prefix/"*.py
           python -u "$TOPIC/scripts/resume_605683e0/protected_prefix/representation.py" --source "$RUNNER_TEMP/turn-native/bundle/topics/visible-flexible-closed-surface" --packet "$RUNNER_TEMP/initial" --out "$RUNNER_TEMP/protected-prefix" --max-frequency 255 --angular 1024 --radial 1025
