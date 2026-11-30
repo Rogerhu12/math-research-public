@@ -123,3 +123,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：完整Miller Weil转置保真实Abel–Jacobi校正；linear挠矩的p²提升障碍为两行完整[p]-norm/cup/corestr，并与原h1物理格相差真tracezero c_h cup Z。额外good处局部障碍是D_h,v作用于全ΣT v(B_T)，未删交点或冒称usual；q非零finite测试与p严格零均保。 [完整证明](results/R1082-the-complete-weil-transpose-and-original-weight-four-bockstein.md)。
 
 已证明：在原两块全部固定之后，以真实反射、饱和C0点/compact-usual格及Kummer–Chebotarev指定一个新惰性r，使每个完整父类分支及y^(n−3)高Artin差分都恰p^m可除；保原FS算子而非抽象读数。NsW=nW−Q−NtW同时付NsW modn的U点性，尚未付C1下降、旧R0局部或新r的usual条件。 [完整证明](results/R1084-a-genuine-first-nonzero-level-of-every-complete-parent-after-the-fixed-conductor.md)。
+
+已证明：原两真实Miller类延伸到(5/p)=−的unram supersingular CM子射线，全部p²标签仍strict-at-p且在同一q有非零finite测试。由同一divF的完整Laurent主部M0,M1,M2,M_(p+1),M_(2p+1)明确读出原积分权四格的g′137(−5q)/p modp²；非零仍须完整有号和，不能用辅助q非幂替代。 [完整证明](results/R1082-the-original-miller-classes-on-the-supersingular-cm-ray-and-the-weight-four-laurent-readout.md)。

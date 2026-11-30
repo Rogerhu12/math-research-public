@@ -11,10 +11,10 @@
 [前9488B完整H逐字归档](HANDOFF-before-original-lattice-bockstein-20261130.md)，保全部前档、读点和未闭输入链；归档不代表解决。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open保[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 20:50:21 UTC，main 1eb0ccaee0fa5b84c39d7b0d1b2ea4f161d2a34b。
-- 私库2026-11-30 20:50:27 UTC，main 27f0a7b7b373942c0608cf84aabd8a87c15a6ad9。
+- 公开2026-11-30 20:53:16 UTC，main 0f9069ffca70ba07b36ec7f0364e09756d8f9672。
+- 私库2026-11-30 20:53:21 UTC，main d04c315c87de45f91aef0afde44e3e11da4a921a。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
-原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
+原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
 故障期最后API只读快照（**非pull**）：公开5ede7cc5146e4c38774a4eab1bc6243763eceedf、私库2299f17a0da54cbb513f03e90944ceaab3d636c3，2026-11-30 20:38:15 UTC；四README未变，QUEUE保持。
 
@@ -43,3 +43,5 @@
 原SS E389 Cartan：bad⇒全FixSum(B)=0而C²(Bf*)≠0，仍欠原trace非零或合法反向对应。O7/E17/E63/R295S/固定有限族/306图1156格全部原门保open归档链。继续真实高层parent、split新源和E137原h1；**主目标未完成，不等回复。**
 
 **整parent首次非零层已付。** [固定两块后新r](results/R1084-a-genuine-first-nonzero-level-of-every-complete-parent-after-the-fixed-conductor.md)保原全部old标，真恒等NsW=nW−Q−NtW modp^(m+1)给NsW modn为U点；不冒称C1下降。冻结整个C0 compact-usual与Q后，反射偶profile、全实际Kummer/Chebo造各分支NsW及y^(n−3)高差分都恰p^m可除，原完整FS给新r处sing恰m、finite零。r在两旧块之后，非原先选R0；仍欠使新类usual的真实条件，第二轴C1点下降与旧R0局部不曾付。
+
+**同一Miller的SS Laurent读取。** [SS子射线](results/R1082-the-original-miller-classes-on-the-supersingular-cm-ray-and-the-weight-four-laurent-readout.md)取(5/p)=−，原两CM标均unram SS；所有非零T的形式距离1/(p²−1)、R深2给全部B_T本地p幂，真两二维类仍q非零、p严格零。完整dF/F的五个主部M0,M1,M2,M_(p+1),M_(2p+1)在原同h1物理格精确给g′137(−5q)/p modp²；bad迫其零。须该全有号trace恰深1，单q非幂尚不推出。
