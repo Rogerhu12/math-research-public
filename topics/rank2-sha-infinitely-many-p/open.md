@@ -257,3 +257,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：固定负二完整包的尖点反射与标准项消失（2026-11-30）
 
 原实际边给 l_e(X)l_Xe(X)≡b·det(e,Xe)² mod p²，完整投影后把远端首格反射成带真实邻点权 h_e 的单边首矩 D。全部第二旗标的生成元校正是原 scalar pair 函数；非特征 l_e 的精确乘积把剩余未加权项化为原水平 pair。完整标量周期的一次 p 预算遂在 bad 下给指定 d8 全 good-square 包的标准项 F=0、远端 B=D；非零 nilpotent 项由真双 old 反边处理。加权 D 仍保留，未推出其消失或完整周期非零。 [完整证明](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)。
+
+### R1082：远端首格的真实水平导子 p³ 新测试（2026-11-30）
+
+两个原水平 eigenline 修正在实际三边路径的中央边上给 h_a·rk，模去两端 p² 旧测试后仍保留双变量矩形差。Teich 整提升及真反向平均给 Z，两端遗忘迹在特征零中严格为零、Atkin–Lehner 号为正，因此完整投影 PZ 属于真正导子 p³ 新空间。其 mixed symbol 为 (h(w)+h(w_a))/2，经过全 good-away 投影仍非零。原 bad 下 far 首格恰为同一完整 L 水平周期 T_L,3(PZ) mod p；该完整周期仍待求，未以函数非零替代。 [完整证明](results/R1082-genuine-horizontal-p3-new-test-for-the-opposite-cusp.md)。

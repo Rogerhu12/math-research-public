@@ -7,17 +7,17 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异、读点记H。根8仅执行端真故障时许可API小文本备份，API不计pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户；根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9694B完整H逐字归档](HANDOFF-before-gaussian-angular-reader-20261130.md)，其中保留全部已付结论细节、原9778B卷及更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-single-cyclic-integral-norm-20261130.md)。
+[此前9813B完整H逐字归档](HANDOFF-before-genuine-horizontal-p3-20261130.md)，其中保留原9694B/9778B卷、全部结论细节和更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-single-cyclic-integral-norm-20261130.md)。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 12:59:55 UTC，main b4edd87c226bab95205f52050fa73d9b0803178a。
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
-12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
+12:32曾恢复；旧scratch失后两库重新blob:none/单main/depth1024/cone+sparse-index。当前/dev/shm/rank2-{public,private}-worktree-20261130-1232；恢复即真pull核README并转CLI，后续不截浅历史。完整成功/失败记录在前H链。
 
-API读取（非pull）：公开 703dc2ae2ee493f8a27a5426f44d6ece89fb7b24；私库 d06f52c82eb1dbf2a0a712ce63d04fe37cb57f1c；2026-11-30 14:22:42 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 d8e169916b8484c437d213287c6a3c2aa2e933b3；私库 276ca5eef070abb3b3bc1cba91e26b51eb9a460f；2026-11-30 14:25:39 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 14:22:37 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 14:25:36 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -33,15 +33,13 @@ API读取（非pull）：公开 703dc2ae2ee493f8a27a5426f44d6ece89fb7b24；私�
 
 [完整Gaussian读数](results/R1082-complete-gaussian-cartan-differential-and-rational-digit.md)八个真split u张量合i⊗i，以仅依first flag的权用两套实际生成元实现；逐点标量/Hessian相消。C_p=(ΣλA_u^{p+1}−A_*^{p+1})/p系数整，剩数字校正是原scalar Iwahori，完整P后双old全消。bad必要式为全原Σ[2h q_pTr(Yi)−n(TrYi)^{-2}(D_i²−1)H_J11r(a)]=0。高角transvectant与真实endpoint/137/倒trace全部保留，不能用球形det Sym^{p−3}消失删角。[同一Gaussian双分歧框](results/R1082-simultaneous-gaussian-frames-and-complete-eleven-fourier-reader.md)Qζ₈下降基同时在p/11整，真实物理评估带j+1；全12真11邻点T₁₁=0杀k0列。原Q/137 Gauss归一给Fp系数，Frob真配(k,j)↦(7k,p−1−j)。双二次格χ_Tpχ_T11=Cbase·原χ−4种数·(x/p)(x/11)，其系数精确；其余(k,j)、数字及全部标记仍保，未证完整period非零。
 
-[固定d8全重标](results/R1082-fixed-minus-two-complete-far-generator-change.md)同tame scalar/全136包，三old0、g_D坐标至多损p、全split内和为原P_L unit倍；bad只迫所有合法far首格相同。[双Cartan返回](results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)R=pI+J−BᵗB，去端点R−p(p−1)/2=p(3−p)Π_g/2，真(g_D−h₀)/p整格证明一次p损sharp。[实际scalar探针](results/R1082-fixed-minus-two-physical-generator-change-attains-one-p.md)固定U_L真2-torus/全137 Gauss，norm字符正/Deligne给返回边，使真实orbit重标恰阶vλt−1。未付未收缩coarse frame同时实现，未给∞p。[完整尖点反射](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)l_e l_Xe≡b det(e,Xe)² modp²，bad令far=B=D_forward；原两跳K1借全部lift scalar correction和精确∏非特征l_e恒等式，整个指定d8 good-square包标准F0。非零nilpotent双old全结账。带h_e的D未消，真实K₀(p³)水平新槽稿2771a待根核。
+[固定d8全重标](results/R1082-fixed-minus-two-complete-far-generator-change.md)同tame scalar/全136包，三old0、g_D坐标至多损p、全split内和为原P_L unit倍；bad只迫所有合法far首格相同。[双Cartan返回](results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)R=pI+J−BᵗB，去端点R−p(p−1)/2=p(3−p)Π_g/2，真(g_D−h₀)/p整格证明一次p损sharp。[实际scalar探针](results/R1082-fixed-minus-two-physical-generator-change-attains-one-p.md)固定U_L真2-torus/全137 Gauss，norm字符正/Deligne给返回边，使真实orbit重标恰阶vλt−1。未付未收缩coarse frame同时实现，未给∞p。[完整尖点反射](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)l_e l_Xe≡b det(e,Xe)² modp²，bad令far=B=D_forward；原两跳K1借全部lift scalar correction和精确∏非特征l_e恒等式，整个指定d8 good-square包标准F0。非零nilpotent双old全结账。带h_e的D未消，[真水平p³新测试](results/R1082-genuine-horizontal-p3-new-test-for-the-opposite-cusp.md)原两水平correction在中央边成h_a rk模两端p² old；Z=(Z→+reverse)/2，Z→=h_a[r][k]给特征零双endpoint trace0及Atkin+。mixed symbol=(h(w)+h(w_a))/2，经全good P仍非零；newvector维数排旧，得实际导子p³-new非零函数。bad下原B=T_L,3(PZ)，完整同L周期仍未付，不能用symbol/函数非零替代。
 
 ## E389：原完整源与通常 Selmer
 
 原全proper/Pic/c/双389flag/phase、原H列/水平Cartan在H链。[共λ多导子](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)bad⇒usual corank≥4、kerλ≥3，全部D_p∏D_qY/tame/wild/mixed支保留；[finite严格网格](results/R1084-actual-multiaffine-strict-selmer-grid.md)仅真Sel_p，同K_r^Δ和相对p^(r−1)标签不消。非零列不代完整群环迹。
 
-[单循环通常norm](results/R1084-single-cyclic-ring-character-and-integral-usual-selmer-norm.md)两号flip保Y，MR7.1使O-corank1；Nu0、X^(p−2)u≡resy，p v=resY−X^(p−2)u给corv=Y。未套7.3，top非strict/MW。[全原Heegner压缩](results/R1084-single-cyclic-whole-heegner-binomial-compression.md)ordinary raw δ0；SS仅有限δ且Kim需389分歧。全class relations不除h_K、全Artin binom(s,t)无t!、精确pδ除法同C下降，ordinary b1任何t已degreep，完整χ/ϖ^t本原。该素批杀其它Sel方向，非共λ bad族。
-
-[同循环塔](results/R1084-single-cyclic-tower-heegner-nonvanishing-and-faithful-sha.md)至多δ阶全和0，其余faithful A_j O-MW rank1及whole通常Sha[p∞]0，变A_j不代主E。[物理log](results/R1084-single-physical-p-adic-logs-of-full-heegner-sums.md)关系根使双p位全裂，正P保d=vλP、至多δ+d例外阶；真负P local unit使各阶λZχ精确t/φ。t随Sel维，M0≥m。[严格compact成本](results/R1084-exact-local-cost-of-a-strict-cyclic-selmer-norm.md)真faithful核饱和，exact norm顶深floor((e−1)/(p−1))，finite余Sha商eC≤eK+1，不假定whole base有限。
+[单循环通常norm](results/R1084-single-cyclic-ring-character-and-integral-usual-selmer-norm.md)两号flip/MR7.1给O-corank1与整数corv=Y，top非strict或MW。[完整Heegner压缩](results/R1084-single-cyclic-whole-heegner-binomial-compression.md)ordinary rawδ0；SS仅有限δ且Kim需389分歧。全class relations/Artin binom无t!/不除h_K，精确pδ除法同C下降。ordinary任何t的完整χ/ϖ^t本原；该素批非共λ bad族。[同塔](results/R1084-single-cyclic-tower-heegner-nonvanishing-and-faithful-sha.md)至多δ例外阶，其余A_j真MW rank1及whole Sha[p∞]0，变A_j不代主E。[物理log](results/R1084-single-physical-p-adic-logs-of-full-heegner-sums.md)关系根使双p位真全裂，正P留d，负P可local unit，t仍随Sel维/M0≥m。[compact严格成本](results/R1084-exact-local-cost-of-a-strict-cyclic-selmer-norm.md)exact norm顶深floor((e−1)/(p−1))，有限Sha/Div商eC≤eK+1，不假定whole base有限。全部精确假设在前H及原证明。
 
 [匹配两last素](results/R1084-matched-last-primes-and-two-complete-finite-field-readings.md)bad正strict X的Sha Tate像本原、与P独立；旧r=max(d+−2,d−−1)偶、保X_m/P_m至(2,1)。浅U_h次数p^a,a=rh<m；冻结全旧MW仍能挪X的p^a平移，真core X−bP。两个固定惰ℓ在全ringclass全裂，原完整D_R D_q双读数det恰a。未匹配整K[R]，高余项全留。[同一物理log分离](results/R1084-matched-last-primes-and-one-physical-logarithm.md)固定q₀、任意L可匹配全旧MW p^L除点/E[p^L]/关系根，仍使λW从0 modp^m变精确a+d<m。−I付关系根相容；条件bad下不在该旧域塔连续，无连续性定理故无矛盾。
 
