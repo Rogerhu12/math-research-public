@@ -118,10 +118,45 @@ function bind() {
        JSON.stringify(report.actual_inputs.slice(0,3))!==JSON.stringify([fields.collar,fields.port,fields.seed])) {
       throw Error('Actual complete bridge geometry and member files differ');
     }
-    if(fields.collar!==baseline.collar || fields.port!==baseline.port || fields.frozen!==baseline.frozen) {
-      throw Error('This narrow theorem binds exactly the registered acd211/M15/fda33 fixed nonarm input');
+    const registeredCurrent='11bf99757c4fa8a7d6411d6e4d51e2605d65418576cce4d998c45cad9e2178da';
+    const registeredFourth='9126b160b7447fd5faf2d3ef86f1daa8bcaf2c2dbbe2595c35aaec5a5930b9bb';
+    if (fileSHA(path.join(__dirname,'3f95_strong_99958_current_geometry.py'))!==registeredCurrent ||
+        report.geometry_consumer!==registeredCurrent || report.reach_budget!==.113 || report.diameter_budget!==3.759 ||
+        report.collarSHA!==fields.collar || report.portSHA!==fields.port || report.seedSHA!==fields.seed ||
+        report.localSHA!==fields.core || report.actual_inputs[3]!=='d8930728430b9e3bef602662c28fb5cec1fef3e61edae5fccffde1f453971e19' ||
+        (report.exact_nest_ancestor||null)!==ancestor || m.physical_sha!==fields.physical ||
+        m.chart_sha!==fields.chart || m.frozen!==fields.frozen) {
+      throw Error('The registered full consumer, actual core/nesting, canonical marking or size gates differ');
     }
-    binding='verified live input archives and matching whole bridge receipt';
+    if(fields.background && (report.fullPhysicalGroupSHA!==fields.physical ||
+        report.fourthGroupConsumerSHA!==registeredFourth || fileSHA(path.join(__dirname,'3f95_strong_99958_full_group.py'))!==registeredFourth)) {
+      throw Error('Different frozen fourth-group physical consumer');
+    }
+    if(fields.collar!==baseline.collar || fields.port!==baseline.port || fields.frozen!==baseline.frozen || fields.chart!==baseline.chart) {
+      throw Error('This theorem uses the registered acd211/M15/fda33 problem with the positive f834 chart');
+    }
+    // The earlier interval summary stores no kappa option. Its actual production
+    // fixes 8.84 in source. Bind its accepted field and proof to that call site.
+    if (geometry===proof97d) {
+      if (Object.keys(fields).length!==7 || ancestor!==null ||
+          Object.keys(baseline).some(k=>fields[k]!==baseline[k])) throw Error('97d receipt bound to another actual field');
+    } else {
+      const ix=process.argv.indexOf('--original-run-log');
+      if(ix<0) throw Error('A different old receipt needs its original accepted production control log');
+      const producer='c0a95ad6ea047c631994ae3978a13f0068307e3fd3646a0976e43f5ba5474cfc';
+      if(fileSHA(path.join(__dirname,'3f95_strong_99958_sobolev_continuation.py'))!==producer) throw Error('Changed actual eight-point-eight-four production');
+      let accepted=false,proof=false;
+      for(const line of fs.readFileSync(process.argv[ix+1],'utf8').split(/\r?\n/)){
+        const off=line.indexOf('{'); if(off<0)continue;
+        let row; try{row=JSON.parse(line.slice(off));}catch{continue;}
+        if(row.stage==='Sobolev-true-accepted-field' && row.position===fields.physical && row.geometry===geometry &&
+           row.frozen===fields.frozen && row.chart===fields.chart && row.source===producer &&
+           (row.frozen_spatial_group||null)===(fields.background||null) && (row.exact_nest_parent||null)===ancestor) accepted=true;
+        if(row.stage==='Sobolev-real-entire-geometry' && row.field===fields.physical && row.receipt===geometry && row.whole===true)proof=true;
+      }
+      if(!accepted || !proof) throw Error('No matching recorded physical step and its whole proof at the registered curvature bound');
+    }
+    binding='verified actual files, the registered positive chart, physical source gates and its complete geometry receipt';
   }
   const metric={schema:'R327-short-straight-sections-complete-fixed-g-v1',central_and_arms:sha(body),
     arms_terminal_arclengths:['0.86','0.76'],
