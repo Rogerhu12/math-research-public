@@ -173,10 +173,11 @@ jobs:
              archive_once(path,name)
              write(path,heading+"\n\n[此前完整记录]("+name+")。正常分卷，保全部相对证明链接。\n")
            write(target,proof)
-           for change in item.get("handoff_replace",[]):
-            hs=h.read_text()
-            if hs.count(change["old"])!=1: raise RuntimeError("Handoff paragraph no longer matches reviewed text")
-            write(h,hs.replace(change["old"],change["new"],1))
+           for field,destination in (("handoff_replace",h),("open_replace",op)):
+            for change in item.get(field,[]):
+             prior=destination.read_text()
+             if prior.count(change["old"])!=1: raise RuntimeError("Reviewed paragraph no longer matches in "+destination.name)
+             write(destination,prior.replace(change["old"],change["new"],1))
            entry="已证明："+item["summary"]+" [完整证明]("+item["path"]+")。"
            append(base/"results.md",entry)
            append(base/"open.md",entry)
@@ -201,6 +202,26 @@ jobs:
             pulls()
             update_h()
             logline(item,True)
+            git("public","add","--",TOPIC)
+            git("public","commit","--amend","--no-edit")
+          update_h()
+          if git("public","status","--porcelain").stdout.strip():
+           receipt_item={"log":"已发表项目仅核对原文；补记本批实际两库pull与四README读点。"}
+           logline(receipt_item)
+           git("public","add","--",TOPIC)
+           git("public","commit","-m","Record actual repository pulls and unchanged study rules")
+           while True:
+            pushed=git("public","push","--porcelain","origin","HEAD:refs/heads/main",check=False)
+            if pushed.returncode==0:
+             print("RANK2_PULL_RECORD "+json.dumps({"commit":git("public","rev-parse","HEAD").stdout.strip(),"read_points":last,"utc":now()},ensure_ascii=False),flush=True)
+             break
+            detail=pushed.stdout+"\n"+pushed.stderr
+            if not any(s in detail for s in ("non-fast-forward","fetch first","cannot lock ref","failed to update ref")):
+             print(detail.replace(token,"[redacted]")[-12000:],flush=True)
+             raise RuntimeError("Native receipt push failed")
+            pulls()
+            update_h()
+            logline(receipt_item,True)
             git("public","add","--",TOPIC)
             git("public","commit","--amend","--no-edit")
           print("RANK2_TERMINAL_BATCH_COMPLETE "+now(),flush=True)
