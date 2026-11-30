@@ -201,3 +201,5 @@
 - **R1079** [完整证明及其适用范围](R1079-positive-tolerance-horizontal-slice-width-and-all-broad-translation-clocks-force-an-incompatible-cap-chord.md)。
 
 - **R1080** [完整证明及其适用范围](R1080-one-sided-flat-cuff-uniqueness-and-nonplanar-isometric-rim-sectors.md)。
+
+- **R1082** [完整证明及其适用范围](R1082-a-nonrigid-cap-propagates-through-the-whole-periodic-mast-and-a-sloping-active-cuff.md)。
