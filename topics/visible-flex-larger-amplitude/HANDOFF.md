@@ -149,8 +149,8 @@ root于2026-11-30T17:13:40.663468+00:00在公共Actions临时partial sparse clon
 - **R1200。** R1200用真空间geodesic曲率弦不等式排R1198原指定quarter端姿的R=.92厚填充，非仅平面障碍。另同g新闭short场有真实非刚全腰圈和两弯曲完整帽、全混合收缩与小固定δ整1.09管/held>2.32/握>2.8/E3；帽间真实路线少>2.2使当前像任保marks重标eps>.36，整g未付。
 
 - **R1197/152。** 独立R1193 g=(1,0,(1+a²r/2)²)，全t含0原g不变；全非握Cartesian修正含常数Chebyshev/完整ambient词及嵌套C²张量样条。真闭握plateau保持，全部sixjet同一位置；实际全曲率谱/双法球及真nodal位移norm的minimax有可行dual。完整源码预算已备，未运行；.002节点envelope不冒全C0、更不冒tube，原解析.141不移给修正场。
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 702f8c63d9403f37896f304d33625fae8ccad283
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 7367aa371043e3f9e1bd902d721b84baacde6685
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 2d6e83c21eddff5ac648c32bb21059ad642080e2
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 5b9ceff4d65b0f67d9ef1d80053f5686a5b3222a
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull d7cf30a9d769743150d1a32071e67eaddd02e642
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 148f6504c7e7bd3d7caefbb2214db91a32934df0
