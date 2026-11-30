@@ -53,3 +53,5 @@
 已证明：同一真双支整代数R有Heegner比H∈R，完整Betti比W=4H²；原t_p/p=−2(m_D/m7)H′(0) modp。局部模p变形与原第三Betti读数同一非零门。 [完整证明](results/R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md)。
 
 已证明：真coaugmentation负号wedge虽在每个循环子群消失，却由原B_t(X1,Z)单位检出于H¹(G,Sel∞U)，不能推出额外有限负Sha。 [完整证明](results/R1084-the-essential-negative-wedge-survives-in-infinite-selmer-cohomology.md)。
+
+已证明：真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。 [完整证明](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)。
