@@ -1,0 +1,195 @@
+{
+  "schema": "three-ret100n-o-p-completed-historical-integrity-checks-v1",
+  "basis": "903d0f1b04531b6e8744df3a55a146bb2c947651",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-current-scientific-dependencies.json",
+        "name": "ret100o-current-scientific-dependencies.json",
+        "bytes": 38304,
+        "sha256": "1b1d90aacd7ebbefe28981e14501c6a020168daa272c0b61f6ff096fef50612d",
+        "git_blob_sha": "fa380e9fd5a7343289e4da5fcee4fe9acdfe4de3"
+      },
+      "new_note": {
+        "role": "same concluded archival check with shared source-tree metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-current-scientific-dependencies.json",
+        "name": "ret100o-current-scientific-dependencies.json",
+        "bytes": 7425,
+        "sha256": "4f52e2914a10860aed3e9855854e18e46de52517a65a4eb3a142d3151ad2fc9d",
+        "git_blob_sha": "2ab1b16775d4b8a950751302f01958570a24681e"
+      },
+      "canonical_source": {
+        "commit": "1af8c420955300695dabace31a240a2aa76efc7c",
+        "directories": [
+          [
+            ".github/workflows",
+            "c940a72688ec52fd32e32c2a432e339f86eafa28",
+            ".github/workflows"
+          ],
+          [
+            "computations",
+            "3556fbe254ecdfc633de93af82a2fc58e4a76208",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "computations/ret100c-archived-metadata",
+            "b52e4a84634fbaa6af5f8ff4fae9e7d40d044610",
+            "topics/visible-flex-larger-amplitude/computations/ret100c-archived-metadata"
+          ],
+          [
+            "notes",
+            "646b5c441ce045fe8840e17c7d119877184e8484",
+            "topics/visible-flex-larger-amplitude/notes"
+          ],
+          [
+            "scripts/resume_20261126",
+            "23c6cf2d39fcd35b863b872ef6c2ceec9bfd1a05",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ],
+          [
+            "scripts/resume_20261128",
+            "e8b6fbaafbf22f838ccf93e84c0dca74bf31810e",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ]
+        ]
+      },
+      "changed_audit_member": "files",
+      "original_audit_rows": 322,
+      "exact_tree_matches": 311,
+      "fully_literal_exceptions": 11,
+      "full_lexical_inverse_report_bytes": 38304,
+      "original_note_inverse_sha256": "1b1d90aacd7ebbefe28981e14501c6a020168daa272c0b61f6ff096fef50612d",
+      "bytes_saved": 30879
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-current-scientific-dependencies.json",
+        "name": "ret100p-current-scientific-dependencies.json",
+        "bytes": 45632,
+        "sha256": "f0360167527107a981922c63db6d08ac80b6f7b74e900773a90827741a89dde3",
+        "git_blob_sha": "dcf09c5c1abed7c2cdf58beda93af535b7b787b4"
+      },
+      "new_note": {
+        "role": "same concluded archival check with shared source-tree metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-current-scientific-dependencies.json",
+        "name": "ret100p-current-scientific-dependencies.json",
+        "bytes": 9252,
+        "sha256": "a4eeede15ce3cbec94d6bc54ab05a0308a0bd414d92671d55f502543e4a33ff1",
+        "git_blob_sha": "3d2f5c096d76e0f936e122d10a41c1e0af770935"
+      },
+      "canonical_source": {
+        "commit": "092d4d9834744ad0e853df76a7ac30656876f71b",
+        "directories": [
+          [
+            ".github/workflows",
+            "29a5b4908667a4b35ed23bd1eb86d4e6c3ba9bf2",
+            ".github/workflows"
+          ],
+          [
+            "computations",
+            "9008131926f36d6a279f5edf08b9427ff796f41b",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "computations/ret100c-archived-metadata",
+            "b52e4a84634fbaa6af5f8ff4fae9e7d40d044610",
+            "topics/visible-flex-larger-amplitude/computations/ret100c-archived-metadata"
+          ],
+          [
+            "notes",
+            "50c9b1e5136173a5f5c705a25c4213f32eed1229",
+            "topics/visible-flex-larger-amplitude/notes"
+          ],
+          [
+            "results",
+            "89ea2d06441641f4c1e59df4cc9cb504bde0beee",
+            "topics/visible-flex-larger-amplitude/results"
+          ],
+          [
+            "scripts/resume_20261126",
+            "8f800de74990244d1cef581945889625b08017a7",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ],
+          [
+            "scripts/resume_20261128",
+            "f522c4f7fc532bf8150eff6aaafcbfe1fd03d2d6",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ]
+        ]
+      },
+      "changed_audit_member": "files",
+      "original_audit_rows": 366,
+      "exact_tree_matches": 366,
+      "fully_literal_exceptions": 0,
+      "full_lexical_inverse_report_bytes": 45632,
+      "original_note_inverse_sha256": "f0360167527107a981922c63db6d08ac80b6f7b74e900773a90827741a89dde3",
+      "bytes_saved": 36380
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100n-frozen-scope-and-closed-job-identities.json",
+        "name": "ret100n-frozen-scope-and-closed-job-identities.json",
+        "bytes": 52202,
+        "sha256": "ac74babd57f3ad66129f27132bb20e6d1b727942442dda0cadb34668771e7948",
+        "git_blob_sha": "11188c43c656c6bcbe57274018373c3c9f8f00b3"
+      },
+      "new_note": {
+        "role": "same concluded archival check with shared source-tree metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100n-frozen-scope-and-closed-job-identities.json",
+        "name": "ret100n-frozen-scope-and-closed-job-identities.json",
+        "bytes": 32873,
+        "sha256": "5a2b53c0d638520b5467707809c99527e49d7e68314ced5c885540ffd3b9f74d",
+        "git_blob_sha": "0a35ce6c401995d78e0c00d1b08434686bea8993"
+      },
+      "canonical_source": {
+        "commit": "e6e134d429ec951c2c028579ade98229e38c34cb",
+        "directories": [
+          [
+            "topics/visible-flex-larger-amplitude/computations",
+            "193a05733ba143271631c73db43d08be58c73095",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128",
+            "bed0781c0939a04d5ef81f49f1106f93c2aed05b",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ],
+          [
+            ".github/workflows",
+            "37b39bdb9443ad94426c013ec6cc3731fc586051",
+            ".github/workflows"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126",
+            "106a392d9969cb2fa3819d602b8fbd069a4c3da8",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ],
+          [
+            "topics/visible-flex-larger-amplitude/notes",
+            "6b2e20055bdda80791c48e0ac6b7ffb8099b129c",
+            "topics/visible-flex-larger-amplitude/notes"
+          ]
+        ]
+      },
+      "changed_audit_member": "parent_source_and_current_parameter_checks",
+      "original_audit_rows": 185,
+      "exact_tree_matches": 159,
+      "fully_literal_exceptions": 26,
+      "full_lexical_inverse_report_bytes": 52202,
+      "original_note_inverse_sha256": "ac74babd57f3ad66129f27132bb20e6d1b727942442dda0cadb34668771e7948",
+      "bytes_saved": 19329
+    }
+  ],
+  "reader": {
+    "role": "restore historical closed-scope audit rows",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_historical_closed_identity_checks.mjs",
+    "name": "restore_historical_closed_identity_checks.mjs",
+    "bytes": 1593,
+    "sha256": "6046cc9c62cdb08ac6fe47d4e9f8ad781faecb0ddd206406aacd27b5f013b155",
+    "git_blob_sha": "334c6cff5c482df3653033ab7f74cc0a568dc4e2"
+  },
+  "net_topic_if_all": 84995,
+  "matched_original_tree_rows": 836,
+  "fully_retained_exception_rows": 37,
+  "scope": "Only the historical input-check rows actually written by the completed RET100N/O/P archival studies. Three extant original reconstruction scripts read their true manifests, parents and edit groups; none reads these check lists to reconstruct scientific data. The extra detached/future P list, all N official job outcomes, all scientific sources and parameters, all past or current consumers, all unresolved source states and the original manifests are unchanged. For each N row the complete source SHA256 remains literal. The complete ordered contents and independent author review are restored with full byte/SHA256/Git verification. No historical scientific run is inferred to have finished by this transformation."
+}

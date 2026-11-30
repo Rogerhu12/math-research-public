@@ -1,0 +1,288 @@
+{
+  "schema": "ret100r-four-already-completed-physical-input-audit-inventory-rows-v1",
+  "basis": "903d0f1b04531b6e8744df3a55a146bb2c947651",
+  "reader": {
+    "role": "restore four completed historical screening ledgers",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ret100r_completed_inventory_rows.mjs",
+    "name": "restore_ret100r_completed_inventory_rows.mjs",
+    "bytes": 1433,
+    "sha256": "5c71c1718bed42f12a3c2c8857ad55e09631523fef2cc03302f56ad05aa9be3a",
+    "git_blob_sha": "765ac137862229a5a4f8d4aaa4f4c87dcc943cb7"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-1.json",
+        "name": "ret100r-protected-physical-inputs-1.json",
+        "bytes": 34503,
+        "sha256": "7cb5ad5927c0dd60c01d039c92e7b7db02efc1f2892fd7207a755e251eac2ef3",
+        "git_blob_sha": "d5734cf422c4e1e1829c0e8aefa58c004d9007ad"
+      },
+      "new_note": {
+        "role": "completed audit row table with immutable tree sources",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-1.json",
+        "name": "ret100r-protected-physical-inputs-1.json",
+        "bytes": 5422,
+        "sha256": "cfc5831d719edfcf40f0fc3e22cb4e927f01b839c6a8c5997780d6de57902abc",
+        "git_blob_sha": "dec27583cfe83812583a764ecfb2ddbe7fe3b6c3"
+      },
+      "canonical_source": {
+        "commit": "6583ab892637fd8d5798252c416258f53df4b6a8",
+        "directories": [
+          [
+            "computations",
+            "3ca0d44cf8588f98f2da68f8288f681423726e5b",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "scripts/resume_20261126",
+            "53c3d41a08e2091bb551ec3d7ee6b13680709d24",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ],
+          [
+            "scripts/resume_20261128",
+            "ea80b77ca41de1e11ac749927f0736f6c9d843aa",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ],
+          [
+            ".github/workflows",
+            "fdbc569723f08df57d51f5520ff25da037228050",
+            ".github/workflows"
+          ]
+        ]
+      },
+      "verified_original_rows": 300,
+      "actual_matching_historical_tree_rows": 300,
+      "unchanged_original_exception_rows": [],
+      "bytes_saved": 29081,
+      "full_lexical_inverse_report_bytes": 34503,
+      "original_note_inverse_sha256": "7cb5ad5927c0dd60c01d039c92e7b7db02efc1f2892fd7207a755e251eac2ef3"
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-2.json",
+        "name": "ret100r-protected-physical-inputs-2.json",
+        "bytes": 37648,
+        "sha256": "e21196681babdf1566f100232577565645d158111f45f6e1f0ae8374a7cdf3a4",
+        "git_blob_sha": "57a703ce2105a2c931a9db07895772fd79116c17"
+      },
+      "new_note": {
+        "role": "completed audit row table with immutable tree sources",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-2.json",
+        "name": "ret100r-protected-physical-inputs-2.json",
+        "bytes": 6308,
+        "sha256": "e5659f2b575f1ca09b371ca19000fa602debd844a6c4fb0ff425bf6571b62aa9",
+        "git_blob_sha": "d33829575c000d5ed2f192bbb531c4e04b9a6dd9"
+      },
+      "canonical_source": {
+        "commit": "6583ab892637fd8d5798252c416258f53df4b6a8",
+        "directories": [
+          [
+            "computations",
+            "3ca0d44cf8588f98f2da68f8288f681423726e5b",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "computations/ret100c-archived-metadata",
+            "b52e4a84634fbaa6af5f8ff4fae9e7d40d044610",
+            "topics/visible-flex-larger-amplitude/computations/ret100c-archived-metadata"
+          ],
+          [
+            "notes",
+            "c3c6e33471f2d60982471b419e14ac1555b9e8e7",
+            "topics/visible-flex-larger-amplitude/notes"
+          ],
+          [
+            "results",
+            "4f5d6edd2420e16feb61e0d7c0363cfe4c50020e",
+            "topics/visible-flex-larger-amplitude/results"
+          ],
+          [
+            "scripts/resume_20261126",
+            "53c3d41a08e2091bb551ec3d7ee6b13680709d24",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ],
+          [
+            ".github/workflows",
+            "fdbc569723f08df57d51f5520ff25da037228050",
+            ".github/workflows"
+          ]
+        ]
+      },
+      "verified_original_rows": 300,
+      "actual_matching_historical_tree_rows": 295,
+      "unchanged_original_exception_rows": [
+        [
+          ".github/workflows/visible-larger-r792-run55-entire-rectifying-spheres.yml",
+          6521,
+          "63b5d372df3ef515c9b534dda42709408ea1e03e"
+        ],
+        [
+          "computations/R792-run55-full-width-centers-and-complete-shoulders-launch.json",
+          14883,
+          "f2653fb262567a9585e8fd6c507854a221c9ebfa"
+        ],
+        [
+          "scripts/resume_20261126/r794_two_clock_restoration_and_four_complete_panels.py",
+          6403,
+          "65bcb0ee06d51e5e6fd95bb5bf9c9beb0c861fb9"
+        ],
+        [
+          "computations/run56-half-transfer-flare-request.json",
+          32263,
+          "2e533c1a2799ea35d16a128cffde2a0672b5f4ca"
+        ],
+        [
+          "computations/run56-complete-half-transfer-flare-source-and-launch-delivery.json",
+          41820,
+          "5172c8aa7e45dc502dd8db74d21594beb00234e2"
+        ]
+      ],
+      "bytes_saved": 31340,
+      "full_lexical_inverse_report_bytes": 37648,
+      "original_note_inverse_sha256": "e21196681babdf1566f100232577565645d158111f45f6e1f0ae8374a7cdf3a4"
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-3.json",
+        "name": "ret100r-protected-physical-inputs-3.json",
+        "bytes": 38511,
+        "sha256": "290188eadf743649c72878b0de1febccbafa13f425c725dc70d55c2aa8f828f6",
+        "git_blob_sha": "6f7c74f4544138ae3afbf53cd55269d92609f691"
+      },
+      "new_note": {
+        "role": "completed audit row table with immutable tree sources",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-3.json",
+        "name": "ret100r-protected-physical-inputs-3.json",
+        "bytes": 5344,
+        "sha256": "63c338c3e2862808f70755243962a45846b9a7d0f1a90381ab2c99365f545fa4",
+        "git_blob_sha": "865fe2ad4d16a926050fad3d528dacc98d3be4c0"
+      },
+      "canonical_source": {
+        "commit": "6583ab892637fd8d5798252c416258f53df4b6a8",
+        "directories": [
+          [
+            "computations",
+            "3ca0d44cf8588f98f2da68f8288f681423726e5b",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "scripts/resume_20261126",
+            "53c3d41a08e2091bb551ec3d7ee6b13680709d24",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ]
+        ]
+      },
+      "verified_original_rows": 300,
+      "actual_matching_historical_tree_rows": 300,
+      "unchanged_original_exception_rows": [],
+      "bytes_saved": 33167,
+      "full_lexical_inverse_report_bytes": 38511,
+      "original_note_inverse_sha256": "290188eadf743649c72878b0de1febccbafa13f425c725dc70d55c2aa8f828f6"
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-4.json",
+        "name": "ret100r-protected-physical-inputs-4.json",
+        "bytes": 34900,
+        "sha256": "a556de5efa98af6e7b92d28a1a02a55e9a704d6266cb6b6f733d1e1637f4cdab",
+        "git_blob_sha": "10d7a2130573a54cb5b7c0b3b38269ce8423daa0"
+      },
+      "new_note": {
+        "role": "completed audit row table with immutable tree sources",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-4.json",
+        "name": "ret100r-protected-physical-inputs-4.json",
+        "bytes": 6315,
+        "sha256": "9ffc8f2099b59ffbd14a5814a385cbf8caff436738c8b9764f0af49356a54fe5",
+        "git_blob_sha": "f35813fb695f8f95e1ace2fd551125aafc7e23fd"
+      },
+      "canonical_source": {
+        "commit": "6583ab892637fd8d5798252c416258f53df4b6a8",
+        "directories": [
+          [
+            "scripts/resume_20261126",
+            "53c3d41a08e2091bb551ec3d7ee6b13680709d24",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ],
+          [
+            "computations",
+            "3ca0d44cf8588f98f2da68f8288f681423726e5b",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "scripts/resume_20261128",
+            "ea80b77ca41de1e11ac749927f0736f6c9d843aa",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ],
+          [
+            ".github/workflows",
+            "fdbc569723f08df57d51f5520ff25da037228050",
+            ".github/workflows"
+          ]
+        ]
+      },
+      "verified_original_rows": 278,
+      "actual_matching_historical_tree_rows": 268,
+      "unchanged_original_exception_rows": [
+        [
+          "scripts/resume_20261128/bent_half_transfer_flare_phase.py",
+          18900,
+          "cc1e98db580cdeb50c0354a5d96164b1036baeaa"
+        ],
+        [
+          "scripts/resume_20261128/bent_half_transfer_flare_fields.py",
+          4175,
+          "d702bfce96cbfa989f1cd172ca6a79eeacf8e550"
+        ],
+        [
+          "scripts/resume_20261128/bent_half_transfer_flare_normal.py",
+          11030,
+          "557615a66d1df682f0cab26c056a069136b23e61"
+        ],
+        [
+          "scripts/resume_20261128/bent_half_transfer_flare_stress.py",
+          6443,
+          "1360ab6c635762272fc6a4f997a1091daf8e047c"
+        ],
+        [
+          "computations/bent-half-transfer-flare-phase-design-v1.json",
+          10884,
+          "e8f8e7ffc1a59ddbb0833fedf27ca194e5824133"
+        ],
+        [
+          "scripts/resume_20261128/observe_bent_half_transfer_flare_search.py",
+          1979,
+          "43cca0c733bd62439fad904aa5347b50e9896ab8"
+        ],
+        [
+          ".github/workflows/visible-larger-run56-half-transfer-flare.yml",
+          4874,
+          "e235c909b0720c17622e1dabe641f80e24449b40"
+        ],
+        [
+          "scripts/resume_20261126/r793_prebent_periodic_half_transfer.py",
+          10540,
+          "87d648150b4a67a909343146a9d825a8c57e92e5"
+        ],
+        [
+          "scripts/resume_20261126/r793_prebent_transfer_and_shared_heads.py",
+          8436,
+          "af5a2b411210df92112ee3e01e3e8874722876fc"
+        ],
+        [
+          "scripts/resume_20261126/r793_finite_midring_intervals.py",
+          4533,
+          "293a6e574001bb551b60f52023669deecbdf2d4d"
+        ]
+      ],
+      "bytes_saved": 28585,
+      "full_lexical_inverse_report_bytes": 34900,
+      "original_note_inverse_sha256": "a556de5efa98af6e7b92d28a1a02a55e9a704d6266cb6b6f733d1e1637f4cdab"
+    }
+  ],
+  "net_topic_if_all": 120740,
+  "full_original_rows": 1178,
+  "original_tree_matches": 1163,
+  "unchanged_detached_or_later_rows": 15,
+  "scope": "The original RET100R main report records all 1178 completed source-integrity inspections and independently signs these four generated three-column audit lists. Its surviving source recovery program reads the complete source edits and the true parents, and does not consume these lists. The change affects only the historical audit listings. Every protected scientific input, every prepared source and all true parents retain their original representation. The 15 rows absent at the one original historical tree are retained literally and in place; no scientific return is inferred. All four full original audit documents are reconstructed and verified by original byte count, SHA256 and Git blob."
+}
