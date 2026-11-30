@@ -137,3 +137,9 @@ Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方
 33份已终原科学表570行同路径改为完整列式，原1005987B→707074B，毛节298913B。57件当前全树引用审计完整扫描78216路径/75899独立blob；本组6份非MD历史索引已全文核、无程序消费者。旧索引原产生身份不改，实际Python独立还原逐件等于当前原件全部bytes/Git/SHA；旧v1不改，科学数值、字序、输入与唯一状态无丢失。实际还原receipt随本commit写入。
 
 本条公共Actions真实CLI pull于2026-11-30T01:04:14.573314+00:00至c04738f5aecd81f279eb10cf3d93da7482bd901a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 twentyfour-complete-fitted-intermediate-tables — Astra-larger-e4e2a2bf-20261126
+
+24份原fitted/intermediate完整双表各7+6行，共312行，原1293762B→902322B，毛节391440B。全部原标量token、数组/对象位置、数值及coeff身份均可逐字逆还原；168个coeff字段只为原bytes/SHA记录，不移走唯一向量或父。独立v2读器钉死旧v1词法解析，确定性正向编码器及逐件全身份一并发表，旧codec原件不动。全树审计中本组4非MD历史引用已全文核，当前新增引用再实际核；原失败结论保持。
+
+本条公共Actions真实CLI pull于2026-11-30T01:04:20.240964+00:00至06d41da3d8ade749701b90ec682bce65eaa0896a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
