@@ -70,3 +70,6 @@
 
 - 2026-11-30 08:31:13 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表完整proper mixed源及所有大SS p的可用性。根逐审G_n/B_n全p′face范数、完整bottom Pic torsion、c处惯性无p部、variable K Chebotarev及strict p处两split位只耗一维；亲读Matar–Nekovář2019 §4.4纠正旧误引，亲读Elkies1989 p165。手证CRT有界t和包含非基本判别的class-number上界；未把原Gq/f单位冒充完整CM非零。H旧稿逐字归档。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开b1a77db5acc1d362b3fd758ccda086c85f8122f5、私库99360d01c6b83b024a93ba345a3e87908d43ce1e，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 08:31:12 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 08:31:49 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表完整proper父点起点修正。根核真etale p²平移全Pic、逐点xi基无关、固定ideal的abelian p-Artin常数与B_n lift、q Cartan平移对整h/J/H的模p不变、同源ST指数n_s和composite Hasse边，再亲推两次完整平均；仅ΣF为零后才删全局常数。旧norm引文已在前条校为Matar–Nekovář2019。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开be4375d0b7c0c0868bbb9134f52c13989d2d07b3、私库43b3d21f5a1cc4db1da4b667c607157d278cacda，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 08:31:48 UTC；执行端均不可用，未执行成功。

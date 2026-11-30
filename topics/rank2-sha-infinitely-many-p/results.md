@@ -503,3 +503,6 @@
 
 
 **R1084：原mixed完整proper类群源可用于每个充分大超奇异p**：p∤h(O)下全p′子群范数保留所有旧类、原q补和p²面，旧conductor处无新p惯性，原strict/FS证明给bad下完整D_pD_qY∈pMW。用有界奇t及CRT取D=t²−4p，p/389/11split、h(D)≪√|D|log²|D|<p；与指定原Gq/f单位共存。Elkies给固定E389的SS p无穷，固定K−7split子集的未证无穷性不再作为前提；完整原读数非零仍待证明。 [完整证明](results/R1084-complete-proper-mixed-source-all-ss-p.md)。
+
+
+**R1084：完整proper类群中所有真实父点起点的精确Hasse补偿**：ξ_y=j(a_y)+2L_y真基无关；同一理想𝔰的实际p-Artin修正u_s独立于y，得ξ_sy−ξ_y=2K_s(y)+j(n_s)+u_s。仅在完整Pic上用h的p单位性求平均，再用原ΣF=0，才将原第二矩严格化为ΣH+(2/h)Σ_s,z K_s(z)F_sz=0。所有q权、补范数与双坐标保持，未断言任何父点单独为零或原整体非零。 [完整证明](results/R1084-complete-proper-parent-origin-hasse-correction.md)。

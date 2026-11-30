@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 b1a77db5acc1d362b3fd758ccda086c85f8122f5；私库 99360d01c6b83b024a93ba345a3e87908d43ce1e；2026-11-30 08:31:13 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 08:31:12 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 be4375d0b7c0c0868bbb9134f52c13989d2d07b3；私库 43b3d21f5a1cc4db1da4b667c607157d278cacda；2026-11-30 08:31:49 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 08:31:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 主攻一：固定E137的同一完整c0
 
@@ -49,3 +49,8 @@ Cnorm≡−h0b_pd0/(p²−1)·[P³g_(3m)−(3m+1)P²g_(2m)+(3m+1)(m+2)P g_m/2] m
 奇Gaussian quartic rank≤1、E274、全部p^a/Honda整augmentation、固定Taylor/HB、三/四CM裸本位、所有原对角Brandt迹恒零等已登记于前H/results/open/索引。不要重开；新源必须付原整体相对映射和p分母。
 
 三代理arithmetic_ultra/central_recovery/geometry_recovery只建ref-free blobs；根全审后独立推。Arb run46328398479失败、v22 run46267290603超时均未过原生产终门，勿原样重跑；新Actions先扫全账户jobs。执行端恢复立即两库真实pull并核README差异。**主目标未完成，继续，不等回复。**
+
+
+## 最新完整proper读数
+
+[完整父点起点修正](results/R1084-complete-proper-parent-origin-hasse-correction.md)：C=Pic(O)、h primep，原bad给ΣF_y=Σ(H_y+ξ_yF_y)=0，ξ_y=j(a_y)+2L_y。固定同一理想𝔰在所有父点上作用，真ST Q_target=Q_source^n_s与同一Artin修正常数u_s给ξ_sy−ξ_y=2K_s(y)+j(n_s)+u_s；完整平均才得j(n_s)+u_s=−2barK_s。故原整体精确为ΣH_y+(2/h)Σ_s,z K_s(z)F_sz=0。保全q补、实际389方向、双坐标；不得先删ξ_y或假设逐父点第一矩为零。下一步核同一完整Pic与coherent Frobenius迹。
