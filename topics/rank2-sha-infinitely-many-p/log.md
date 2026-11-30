@@ -140,3 +140,6 @@
 
 - 2026-11-30 02:48:39 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表真实迭代U、完整p-old和全部普通返回Pic/genus拆解；root逐段核循环核/实际degree表、p-projective逆与稳定单位、SS trace0、两q-horizontal全Pic负号、导子最大深度/下降边/全质量、c号与Q扭曲空间，以及在同一δ/H上增加有限Kummer域仍保原响应的取消。明确只关闭旧c11 single测量，非宣原bq本体零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开8074d2d84d971103223bc6c3a349d87ee4505e6d、私库ec973955ee93ec22ccce6d67772d747361179bfc，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 02:48:38 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 02:49:19 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表全部split旧因子统一单位、最大ramified p线及条件明确的惯性筛。root核精确旧线质量、水平平方1、两种整数的统一Hasse界、p行无除p，以及BT小尾/大尾X^7/8+X^3/4；直接读Elkies原Theorem B，校正页码为131。保固定局部相容假设及完整测量仍可为零的范围。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开5a0f8ee672c09649dd16959efa5c4fdd338fcee5、私库71f228e8c43fc445c7abc1eaac998a4ccf09d53b，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 02:49:18 UTC；执行端均不可用，未执行成功。

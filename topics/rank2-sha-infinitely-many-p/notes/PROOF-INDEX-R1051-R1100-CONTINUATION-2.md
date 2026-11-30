@@ -533,3 +533,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：全Pic返回、真实箭数符号与旧单U测量消失已证明**：U^a真为cyclic q^a且保kn1 carry，mixed norm=q^a389r迫χF389=(−1)^a。全p旧线及两q水平回a_q+2后，每个真实普通返回/导子均为χF完整ring-class点，cPχ=−χF389 Pχ。旧c11单U因此全落同一E^F(Q)；把其有限生成Kummer域并入共同H，保原响应同时杀其所有化约，关闭该完整测量。未断言原bq为零，正号偶箭的变动负扭曲和仍须另证。 [完整证明](../results/R1082-full-picard-return-parity-and-one-arrow-cancellation.md)。
+
+
+**R1082：ramified最大轨的split旧因子与真p线统一可逆已证明**：真实split系数为Tw/[ℓ(ℓ−1)]·((ℓ−2)ℓ⁻ʰaℓ+2Hℓ)、Hℓ²=1。对移动ℓ|(mp+1)，小ℓ固定非零整数、大ℓ转(1−2k)aℓ±2k的Hasse界统一排p整除；p线为ap−Hp单位。惯性因素可用Elkies πss≪x³⁄⁴和BT正密度避开，但须逐项核固定字段局部相容。仅轨内结论，不取消原single测量消失或证明全和非零。 [完整证明](../results/R1082-uniform-split-old-units-and-ramified-p-line.md)。

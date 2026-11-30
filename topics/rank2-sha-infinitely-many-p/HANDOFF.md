@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 8074d2d84d971103223bc6c3a349d87ee4505e6d；私库 ec973955ee93ec22ccce6d67772d747361179bfc；2026-11-30 02:48:39 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 5a0f8ee672c09649dd16959efa5c4fdd338fcee5；私库 71f228e8c43fc445c7abc1eaac998a4ccf09d53b；2026-11-30 02:49:19 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 02:48:38 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 02:49:18 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -36,7 +36,7 @@ API读取（非pull）：公开 8074d2d84d971103223bc6c3a349d87ee4505e6d；私�
 [全双腿HS](results/R1082-full-two-leg-compact-lift-and-common-frobenius.md)和[固定7型](results/R1082-fixed-inert-seven-type-and-compact-frobenius-graph.md)付真实K₁49新线、全边界消失、整体Hc²唯一compact图、同δ各good-r响应。互逆Frr²标量只在整体消，不能逐腿硬设1。
 [共同有限Galois筛](results/R1082-full-finite-galois-subgroup-and-trace-filter.md)付全nilpotent kernel、FL惯性分离、真p′补H/同δ和对角compression：裸迹零，J_K迹仅余F+=Q√43pd实二面。附加MW非零不替Gysin非零。
 [属类平均与原根](results/R1082-genus-average-and-primitive-ray-roots.md)：全部有限局部型使λ/λ0∈Cl⁺(F)^；实际a0A²平均仅余V0χI。原primitive twist和两真根之间错块属于O·N_C、正确块R×；uD=u0D−u1N，全carry保留。bad下原S0/regular-q使完整加权算术和零；非零尚缺。
-[全tame类型核](results/R1082-full-tame-local-types-and-marked-return-kernels.md)已根核：Tw/(ℓ+1)全惯性Hecke质量、split二次权及真第一旧线；zero-U det=389r。[全q标记/Uq](results/R1082-full-q-marking-and-forward-u-graph.md)已核两389箭及正向/dual方向：零阶δ(kn1/n2)(e−2J)，单U为−2δ(τ/(kn1))乘全邻减两horizontal，τ0全消。[全Pic/箭数符号](results/R1082-full-picard-return-parity-and-one-arrow-cancellation.md)已核：真U^a为cyclic q^a，single det=q389r用旧c11，zero/even用正号c；全p旧线、两q水平和每个导子Pic全付。cPχ=−χF389·Pχ，旧single全落固定于p的E^F(Q)，可在同H响应下真杀全部Kummer，故该完整single测量消失；不杀bq本体。split-old统一单位待发表；不再用单轨代全r和。
+[全tame类型核](results/R1082-full-tame-local-types-and-marked-return-kernels.md)已根核：Tw/(ℓ+1)全惯性Hecke质量、split二次权及真第一旧线；zero-U det=389r。[全q标记/Uq](results/R1082-full-q-marking-and-forward-u-graph.md)已核两389箭及正向/dual方向：零阶δ(kn1/n2)(e−2J)，单U为−2δ(τ/(kn1))乘全邻减两horizontal，τ0全消。[全Pic/箭数符号](results/R1082-full-picard-return-parity-and-one-arrow-cancellation.md)已核：真U^a为cyclic q^a，single det=q389r用旧c11，zero/even用正号c；全p旧线、两q水平和每个导子Pic全付。cPχ=−χF389·Pχ，旧single全落固定于p的E^F(Q)，可在同H响应下真杀全部Kummer，故该完整single测量消失；不杀bq本体。[split旧因子统一单位](results/R1082-uniform-split-old-units-and-ramified-p-line.md)已核(ℓ−2)aℓ±2的双整数界、Hp²=1和ap−Hp；惯性supersingular筛保固定局部相容前提。不以这些轨内单位代全r和。
 
 ### R1083
 [Chen精确−16CM量](results/R1083-fixed-minus16-cm-nonzero-critical-polynomial.md)已付zB≠0；原Chow–Heegner/Shimizu全tensor、[有号全双角](results/R1083-signed-full-angular-comparison-and-integral-derivative.md)付真−1/q例外、β(barπ)、primitive双图、ξ1 middle有理c1。逆Fourier差仅N_C常行，首矩modp^a零，无p分母增益。原首导非零仍缺；own-q常权/旧Darmon jets勿重做。
