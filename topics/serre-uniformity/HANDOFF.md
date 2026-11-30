@@ -4,25 +4,21 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：c2cea707b6cfc18044c5c0b805ef8b822179b70d**（2026-11-30 19:24:25 UTC；实际pull --rebase，两README完整diff为空并已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。此前公开run46491127776/job142103687284于19:04:08真pull5cb1606cee8b00f5ec0d95a461874a86a440fe24亦成功。每次pull立即读差异、至少每小时，下一次须在本次真实pull一小时内。
+**公开两README已读提交：37002d4b277174fe112c2dd1b2e8bb442fea5d77**（2026-11-30 19:27:23 UTC；非快进后真实pull --rebase，已检查两README完整diff为空）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。此前公开run46491127776/job142103687284于19:04:08真pull5cb1606cee8b00f5ec0d95a461874a86a440fe24亦成功。每次pull立即读差异、至少每小时，下一次须在本次真实pull一小时内。
 
 执行环境：19:09终端恢复但旧clone及临时状态已消失；同路径重新blob:none部分clone、sparse本题/工作流，恢复CLI。root独占main、代理交blob；PAT只CLI临时credential helper、不入文件；拒绝即pull --rebase、查两README再推。数学仅公开Actions，本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-good-Hecke-unique-line.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-full-marked-mod-nine-package.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
+
 [R1581](results/R1581-original-integral-three-adic-mark-and-oriented-cubic-conductor.md)同a₃=0经实际晶体全忠实、剩余不可约唯一格及局部中心化子，整T₃同构提升原指定mark，故Θ在所有3位恒1。d处联合驯惯性至多4阶，Norm condΘ=R₃²。固定C=E=H₂^ι；负ℓ的𝔷侧二次惰且为唯一分歧度二位，原Ξ的S=O度一位未歧，Θ(Fr)=ζ₃^(−(ℓ+1)/3)。未得全局排除。
 
-[R1579](results/R1579-original-marked-mod-nine-character-and-cubic-valuation-radical.md)同一模六标记的模九真差投到W=F₉φ，像W⋊D₄；原Tate非零幂零锁Nw=1。固定四次底的真三/六次Hecke角色在每个3∤vℓZ位恰两驯标签，导子Norm≈R₃²；两类反射的全Euler幂及全部Z坏位给R₃≫p^(256/103−η)。不要求与R₂支持相交，不假设p进非零，仍未排原Z。
-
-[R1578](results/R1578-original-marked-quadratic-character-and-odd-valuation-radical-bound.md)原TU.4全排序把两曲线二根导数比真降到C中的δ_jδ_k平方类；S₄四循环迫好q≥9p²，两个固定三次Hecke角色导子Norm≈R₂²。用同Z全部坏位的O(X^(1+ε)logX/p)误差、Dixit与Wu/7⁄64得到R₂=∏奇vℓZ ℓ≫p^(256/103−η)，含全负及全p进零；固定square支已有限。与logZ=O(p)仍相容，未排原完幂。
-
-[R1574](results/R1574-original-two-cover-Brauer-reciprocity-and-odd-support-mask.md)真六标记将δ₂U_d运到原F的投影二覆盖，所有ℓ|Z的局部值精确为vℓ(Z)bℓ/2，2/d/∞及其余位均零，故Σvℓ(Z)bℓ=0 mod2。负位bℓ为原半U的S₄四循环/[(ℓ+1)/2]Ū非零；负掩码奇总和迫同Z一个奇指数正位。真C中Ψ_p/c_p理想给同Artin标签；未强迫实际掩码奇。
-
-[R1572](results/R1572-original-all-negative-denominator-two-Selmer-groups-and-three-Sha-classes.md)以固定CM真生成元U_d和同一原F/F^(−d)，负位条件准确为互补未歧/分歧线；同一Poitou–Tate交替型给dim Sel_p=1+|S|−2r_S−rank T|Ann，另一条用S补。局部检测为[(ℓ+1)/j]Ū。两负位各一split且p检测非零给K上rank0/Sha[p]0；再有两3检测零才得Sha[3]维≥2，不视为矛盾。
+R1578/79的原S₄二角色与W⋊D₄三/六角色，固定三/四次底的导子Norm分别≈R₂²、R₃²。全部Z坏素误差、Dixit及Wu/7⁄64给R_j≫p^(256/103−η)，固定square/cube支已有限；不要求两支持相交，不假设任何p进非零，与logZ=O(p)仍相容。R1574完整二覆盖Brauer互反给ΣvℓZ·bℓ=0 mod2，负奇掩码才迫正奇位；R1572同一PT交替型锁两负支持Selmer，双检测再给rank/Sha结论但不构成矛盾。原所有标签、导子、公式及坏位见open/结果/逐字前态。
 
 R1529–1558保同Z主元、两实二次射线、真四次Ξ/2p整式、全部坏位Q_adj和两CM迹差p²(dB²−3b²)。真实θ范数−p、D4闭包及|T|≪√p Z仍付；主互反sgn(z₀)=−(Z modp)是自动式。F(u,v)=B_r²无S因子、r=p保c^(2p)单位±1，F(1,0)=1和BD同j/±24扭不排四d。原方向、全部标量与来源见open/结果/逐字前态；全负、无小正位、ρ0、等深抵消、τ0/Pell/c1/调节子及全p进零仍开，四M_d不代全部E。
 
@@ -56,4 +52,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1沿R1580真实唯一线及R1577三支源继续原R1575唯一偏置；R1583待核整个2-adic系数律，f8旧尖重复，优先新f32实际失配。global继续X^p/p的pure二p Cartier低角与完整reference/FP，不能由lift独立猜共同值0。O2已付R1581真T3/精确导子，继续R1582全三Miller/projective9包，同三个全局数贯穿全部小q，原Ξ互反逐位抵消不重报。最后实际pull19:24:25，O0–O6全OPEN持续。
+O1从R1580唯一真线、R1577三支源及R1575唯一偏置继续；R1583整个二进系数律待核，f8重复旧尖，优先实际f32新行。global继续R1584的X^p/p pure二p Cartier低角，须算真正参考共同值与完整FP。O2用R1582同三Miller数和原z_i/U_i指数，继续全3位及小q的同步立方/标量二次行；不得随q换单位。R1578/79下界与原Ξ互反抵消均不代排除。最后实际pull19:27:23，下一小时内同步；O0–O6全OPEN持续。

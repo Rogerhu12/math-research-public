@@ -24,6 +24,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
+
 [R1581](results/R1581-original-integral-three-adic-mark-and-oriented-cubic-conductor.md)同a₃=0经实际晶体全忠实、剩余不可约唯一格及局部中心化子，整T₃同构提升原指定mark，故Θ在所有3位恒1。d处联合驯惯性至多4阶，Norm condΘ=R₃²。固定C=E=H₂^ι；负ℓ的𝔷侧二次惰且为唯一分歧度二位，原Ξ的S=O度一位未歧，Θ(Fr)=ζ₃^(−(ℓ+1)/3)。未得全局排除。
 
 [R1579](results/R1579-original-marked-mod-nine-character-and-cubic-valuation-radical.md)同一模六标记的模九真差投到W=F₉φ，像W⋊D₄；原Tate非零幂零锁Nw=1。固定四次底的真三/六次Hecke角色在每个3∤vℓZ位恰两驯标签，导子Norm≈R₃²；两类反射的全Euler幂及全部Z坏位给R₃≫p^(256/103−η)。不要求与R₂支持相交，不假设p进非零，仍未排原Z。

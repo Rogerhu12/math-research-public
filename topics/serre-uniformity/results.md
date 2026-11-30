@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原模九全部三个Miller商与同步立方检测**：[R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
+
 - **原三处整标记与精确三角色导子**：[R1581](results/R1581-original-integral-three-adic-mark-and-oriented-cubic-conductor.md)同a₃=0经实际晶体全忠实、剩余不可约唯一格及局部中心化子，整T₃同构提升原指定mark，故Θ在所有3位恒1。d处联合驯惯性至多4阶，Norm condΘ=R₃²。固定C=E=H₂^ι；负ℓ的𝔷侧二次惰且为唯一分歧度二位，原Ξ的S=O度一位未歧，Θ(Fr)=ζ₃^(−(ℓ+1)/3)。未得全局排除。
 
 - **原全部奇好Hecke唯一真线与有限窗口**：[R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
