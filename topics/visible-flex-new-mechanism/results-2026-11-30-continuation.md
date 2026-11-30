@@ -676,3 +676,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 - [C闭球的单标量法力与全部真实位置](results/R940C-a-scalar-normal-force-for-the-full-physical-position-on-the-fixed-material-sphere.md)：Poisson与Hopf的精确充分必要条件；有限应变下不求导的位置/配准误差界。
 
 - [厚圆壳的大材料位移、正像变化与定量度量障碍](results/R935-a-rounded-shell-with-large-material-displacement-and-a-quantitative-metric-obstruction.md)：三个连续几何条件可同时成立，仍由真同标签弦排η≤.998及指定小邻域修补。
+
+- [一个刚性右帽与左下材料点已阻碍精确平移转弯](results/R938-one-rigid-right-cap-and-the-lower-left-witness-obstruct-the-translating-turn.md)：整平尾Cauchy传播给严格弦/内路矛盾；当前整帽已放开。
