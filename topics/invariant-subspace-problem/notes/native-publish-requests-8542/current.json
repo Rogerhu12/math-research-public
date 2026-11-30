@@ -1,35 +1,31 @@
 {
-  "number": 4044,
-  "message": "ISP 4044: record the entire chi-zero full15 first and actual ordinary C54 cover",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-chi0-C54-first-result-4044-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-chi0-C54-first-result-4044-8542.md",
+  "number": 4045,
+  "message": "ISP 4045: exclude the entire positive half-weight face of the true HB zero-mean graph",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-HB-positive-half-weight-exclusion-4045-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-HB-positive-half-weight-exclusion-4045-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4044整χ0真15/8实际C54覆盖；4043 χ0x0纯闭，前读805dca10897439a932080afd839427b94bcabf79；4041 HB有序RZ四位置；4039整Γ0闭；旧尾冻。"
+      "- 外均值5：4045 HB零均值2b−1付，4041有序RZ四位置续；4044整χ0实C54/4043 χ0x0闭，前读805dca10897439a932080afd839427b94bcabf79；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0整面闭，原p/t/v−p/Γ单位、Δ入I。4040整χ0两参数恢复、4043整χ0x0纯闭已刊。现[4044整χ0真二变量全15/固定8 FIRST的完整C54普通覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md)实际run46415364858/job141836560303/1，1.768506792s/exit0/RSS45552/stderr0，15记录全成。全15先成、7零/固定8 gcdA度7,0,0,0,0,0,0,0；单S^0=1，实际15 NUM/DEN/RAW/Quad回D80(69terms)，只剥c26得C54(43terms)，certdbb2c50ee820e458baa7c34ac4a29ec3395d21743fce160fe0ee2f9d73b4c64e。全普通恢复/尺度下降给C54∈(I,χ)，仅PB/PB1乘子非零。未factor/字段，未知x零纤维和原重数全保；4043 x单位未追改该FIRST。整C54各因子原重数的新输入在准备，χ0及一般3+2仍开放；无本次失败尾，所有旧冻结尾不动。"
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交已闭。当前HB且τgB0保真B一/二jet、Λ/α/(2b+1)单位和标记S；4037真C3恢复A/C四位置、4041原有序RZ完整二次图及真实K/全原式运输。现[4045同HB零均值图的正半权整面原mean/trace排除](results/R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md)纯ordinary给1∈I+(2b−1)，故2b±1现都在本图付。b=1/2后三真mean给−w²(ϖ+l)(3ϖ+z−3)，显式原逆先付ϖ+l，再由Λ付2z+3，完整差逼z=3/2,w=8/3,t=4；真实G/D/dual全双和及原P−2N加权迹返T0=196/27，抵原T0∈I。未加R/S mean、未选根/删厚度，未迁条件单位到一般图。当前HBx0全图尚未排空，继续真B三jet和同K四位置全部相容；旧资源尾冻。"
     ]
   ],
-  "indexEntry": "- **实际 FIRST／整个 chi0 真二变量十五来源的普通 C54 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md)。run46415364858/job141836560303/1，1.768506792s/exit0；15记录全成，固定8 gcdA度7,0,0,0,0,0,0,0，单S^0=1；全部NUM/实际二变量DEN/RAW/Quad回D80，只剥c26得完整C54。仅必要普通覆盖，未factor/字段或排空chi0；全部metadata已存。",
+  "indexEntry": "- **纯证明／HB 单 B 零均值图的正半权整面由真三 mean 和原加权迹排除** — [R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md)。显式普通逆取消mean乘积的第一因子，Λ付款后整厚度恢复z=3/2,w=8/3,t=4；真实D/全双和/dual贡献给原T0=196/27，与完整原来源矛盾。仅同HBx0图新增2b−1单位，未排空整图；数学执行0。",
   "logLines": [
-    "4044记录4042唯一实际run46415364858/job141836560303/attempt1，注册main805dca10897439a932080afd839427b94bcabf79；数学前12:06:25.364116真实pull读同提交，两README无差。实际12:06:25.557099–12:06:27.325814，1.7685067919999966s/exit0/RSS45552，stdout87837B hashf640590cb4b5cabe5bcde96f5d2dec2e6e38ee775f7c5631e6263bc088ea01c8，stderr0，15记录全成。",
-    "真实QQ[x,A]先成15原Quad/实际DEN，7恢复零，全8固定扫描gcdA度7,0,0,0,0,0,0,0，后六源未提前停。唯一S^0=1，全部15普通标签在QQ[x,A]/实际DEN/RAW/完整Quad回D80，degree80/69terms hash797a5d70eaab492acef5ea67cf445828862274b910766f20800bc7056c6b6fae。",
-    "纯x只按原c执行26次gcd/exact，K26/27terms hashba1273d09386a8f74f2fc3978c39bfe07192220fc51e650ba0615bd7d08a94ee，完整C54/43terms hashe3cabdcda179c57e52ffad9af6405d903446d00c31099f18a3f0f42ad4be5109。仅PB/PB1乘子非零，真RAW度(75,13)/(72,12)，原恢复及自由尺度下降给C54∈(I,χ)；不由泛域1宣原空。",
-    "完整metadata blobb13822afcf00ad4fde924f49c22397786b6339a6，证书dbb2c50ee820e458baa7c34ac4a29ec3395d21743fce160fe0ee2f9d73b4c64e。无本次失败尾；未因式/字段，未知零纤维与原重数完整保留。4043另刊x单位未更改本次固定输入；整C54后继新固定计划准备中。"
+    "4045根全文核d8eca925fd0a3bf374934760e583e6614733601f，11762B/441行，SHA256 b48b98d92a1bca7e062242326166300bc0a03c2e19fa383f3674ba6160a570b1。对照实际已刊a364/b1f恢复并由D=G Wτ独立核tG=l(2−z)w−t、rG=c[(z+2)t−2lw]、Λ=lz(z+3)w+(z+2+bl)t；未更改这些既刊正确公式。",
+    "整b=1/2真三mean给W=−w²(ϖ+l)(3ϖ+z−3)。显示1=F/(2z)−EC/(2zl²w)−(ϖ+l)(Aϖ−Q−/(l²w))/(2z)，普通付款首因子后原乘积给R+；8(2z+3)=3Λ/(zw)−(3z+5)R+支付后者，完整EC/F组合逼2z−3=0，继而w8/3,t4，所有有限差均保。",
+    "根独立核实际G、D、d、Dd及全部五迹：S3/2=1039/24、AD=202/27、A3=8327/864、A2=32/9、C3=20/9、f2/3，原T0=196/27。完整活动dual P/N迹、真实Z的P/mean及mean误差给T0∈I；finite差返1∈I+(2b−1)。仅当前HBτgB0新增2b−1单位，未加R/S mean、不排空整图；0数学执行。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md",
-      "blob": "d8f225928d1ecea9ee35b5398673113c88edb856"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-chi0-whole-bivariate-fixed8-FIRST-metadata-8542.json",
-      "blob": "b13822afcf00ad4fde924f49c22397786b6339a6"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md",
+      "blob": "d8eca925fd0a3bf374934760e583e6614733601f",
+      "sha256": "b48b98d92a1bca7e062242326166300bc0a03c2e19fa383f3674ba6160a570b1"
     }
   ]
 }
