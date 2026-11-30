@@ -138,3 +138,11 @@
 - R1517全P3用线性Frob置换运输到H根，显示核保节点实际域与1/3三次分歧权；其双线性型不称正定或Néron极化。W′谱为rank1只记真实导数值，不对零阶P3擅微分。
 - R1544已推298f7dbab8abca6317c282dd7cc24420ce4fec02；原H归档。15:02再次试终端返回No usable execution environment，继续根8小文本；全部数学纸证，O0–O6 OPEN。
 - 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:05:24 UTC读bb392a56a69c3459f3e4e2c895192c760569db98，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1547 同物理双求积与双周期完整高槽
+
+- R1545真H/P的所有有限留数与∞给双Gauss–Lobatto完整差，R1495精确δκ²锁3L=Beta；两原V平方回同一E₀的指定有界分解，未把旧Dixon S认成新U/V。
+- R1500的同E与完整P2给M=E+ZE′/a；Z^aE顶Bp被导数杀而零常有限原函数仍留−E_n，故两规共同端项−E_n/(3a)且M_a=2E_n，未拿旧carry重复作新障碍。
+- 回读R1484两exact GM/字面Hasse及全formal因子；反序P,H是同cubic的f,g。t=1/B逐项给原P3右侧完整∞的b槽；D_b=−W0、全部H根和及两reciprocal-square源保，b<p才用双物理周期替换。
+- R1545已推5c9ecde4b80635bb4a03f3320371e6e4b8bc94eb；原H归档，继续R1546/48及真实高槽。新文献检索返回已登记R1007/R1062的输入，未重复论证或重跑计算；O0–O6 OPEN。
+- 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:13:35 UTC读7e28283c721eb48c322234b0465631e315c626f4，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

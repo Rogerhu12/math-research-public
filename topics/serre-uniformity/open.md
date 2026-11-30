@@ -48,6 +48,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1547](results/R1547-original-dual-Gauss-Lobatto-rules-and-physical-two-period-convolution.md)原P及Df₁的H给同一Beta的两真规则，完整差恰∞留数；首次漏槽−F_a/m，原P2的Bᵖ消导仍留−E_n/(3a)端项。反序P/H恰同一物理cubic的f/g两Hasse行，全部P3固定权之∞项为−[tᵇ]zᵇD/(fg)/m。D_b=−W(0)不可由Euler恢复，真双周期仅在b<p段替换；完整H根和/∞项、零支不略，尚无不相容。
+
 [R1545](results/R1545-original-Lame-critical-divisor-and-complete-marked-Cauchy-transport.md)T⁻¹S的真实Jacobi谱恰原Df₁的H根，H=(2B−1)P−3BXP′、H′=−P/12；同U,V的两读数在全部H根共用36h/P(h)²权。完整Cauchy矩阵保原P根及额外0，反射0列给三重carry；全P3迁移为实际线性Frob核且保1/3分歧计数。原Sturm两强迫与Rc双侧Bézout全锁，不假H根在Fp²，不以变换本身排零。
 
 [R1544](results/R1544-original-full-Miller-Legendre-cycle-and-two-specified-square-traces.md)原Miller矩阵补真零log行，三残类给G的完整(u_x,v_x,f_x)及det(1−xTS²)=S(x)/S(0)。原Bézout锁真实循环列/行，并将全log矩送入同一TS²；三二挠整边界给两全参数分部式。e0迫U,V∈W₀且degU=N−1，消最高修正是旧接触；d≥2另迫同一V的μ(V²)=μ(yᵃV²)=0，两者全SS迹/尺度已付，尚未排共零。
