@@ -67,3 +67,9 @@ F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394ed
 ## 2026-11-30｜R938已知rank-one下界的真实首极图应用
 
 [应用说明](notes/2026-11-30-r938-apply-the-existing-rank-one-obstruction-to-the-retained-horizontal-field.md)直接引用已有R938-angular-connection-error第末节，不重复一般证明。当前同世界144高度把真实水平P固定，任意新高度只能给水平归一Gram加rank-one；必要误差|λmax−1|适用于任意高度函数。新4件只读原708445B：binary六迹另标，解析真31控首桥中部26轴点通过真正角逆、两Enneper单调半径根、两角速度、σ的v/ψ导和同一D的有向界新算。科学结果尚未返回，不能预断排除；若排则结束固定XY优化、改水平/62输入。全目标面/全直径宏观方法保其原适用范围。
+
+## 2026-11-30｜R938实际右圈64全正与双桥轴序修复
+
+[新实际正结论](notes/2026-11-30-r938-strict-convexity-of-the-actual-projected-right-conic-boundary.md)：原右圈64/64角胞完整一周全正，曲率分子/exp(2f)下界45355145863692833272703/37778931862957161709568；原member SHA0787f05edf950a36eb05ccababd6500db613386210eb0af873622ee350ffe10e。结合3192内域覆盖与两桥正径构造，实际共投影凸域成立，物理双序球仍是独立需满足的式。
+
+读回run46378729767/job141712412386随后在旧[:,ix,:,2]高级索引移径轴处失败，0整壳/0步，1725新单位/29.18199477499948独占秒/31.631206700999996墙秒；官档15356929726/18836B/SHA11b64c5d56fcab0b0afa8fbefed5bad712fdace8791b1da686fb0b61c050c7d8。新五件先取真实竖分量，再明确np.take(axis=1)及六迹维数检查；右圈及3192胞只读，接完整两桥物理比较。
