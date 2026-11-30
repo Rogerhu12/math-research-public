@@ -7,15 +7,15 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算。每完整结论单独提交立即推；根独占refs/H/open/log/index，非FF立即真pull --rebase后重推，禁force。两库发表前且至少每小时真pull，四README有变只读差异立刻遵守、读点记H。根8只在执行端真故障许可API小文本备份，非pull；恢复即原生。根12不增批准门；根16新代理astra/ultra/fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行仅公开Actions≤4CPU/16GB/6h，launch前全账户≤20未完jobs；不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9541B完整H逐字归档](HANDOFF-before-equal-lower-field-towers-20261130.md)，内保9651/9822/9815/9824/9902/9568/9893/9813/9694/9778B逐字链、全部原输入及旧门。[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
+[此前9541B完整H逐字归档](HANDOFF-before-equal-lower-field-towers-20261130.md)，内保9651/9822/9815/9824/9902/9568/9893/9813/9694/9778B逐字链、全部原输入及旧门。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 12:59:55 UTC，main b4edd87c226bab95205f52050fa73d9b0803178a。
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 a6aa35825bb5db6c4ed148ffb644887450d79989；私库 d551a54a54e6fef70fb957ef70684fdaa41b0abc；2026-11-30 17:15:04 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:15:00 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 ffad08c120184d488226ede186e9dda07d291e8e；私库 cdded1ee14240161fada5a8bd0aa117d6f54beed；2026-11-30 17:18:19 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:18:17 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：分别保持两条原ray
@@ -42,4 +42,4 @@ API读取（非pull）：公开 a6aa35825bb5db6c4ed148ffb644887450d79989；私�
 [不同惯性](results/R1084-unequal-inertia-in-the-original-old-character-points.md)：全部坐标非零、a1/a2至少一单位，真χ点ϖ价Σp^h_i+1，含最低p阶，faithful真点秩1。全D当地像e_iHf+d_iHtr；原p^kξ_j在C消失⇒p^k a2∈(a1)。omitted q1/a2单位才保该ξ_j，不推广wholeWC。
 [同低层两塔](results/R1084-equal-lower-fields-and-the-exact-whole-restriction-kernel.md)：同R/P_R，mixed两行(1,−1)/(1,0)，两向量a2=1与1−p^h t；j≤h同域。Y=P−p^h tX,n=p^j,k=max(0,j−h)，真实饱和M_C是J_k的图格a↦av+(p^h t/n)aug(a)resX，加resM′，J_k={aug∈p^k}。norm=p^kP+nM′，wholeWC核恰< p^hξ_j >，P型塔核0。复合U/C各阶p^(j−h)、处处未分歧且R/S裂；嵌U再norm差为−p^j tX，不能少相对次数。
 
-双循环原完整B0已付p²kerNorm⊂Zp[G]B0⊂kerNorm；深P型全usualSha注入U_D仅旧假设范围，D>1部分惯性不能自动推广。待根审同一原圈的cyclotomic多项式降阶及完整finite Selmer cor（cc823）；代理继续原F(Z)下降。三代理只给ref-free源，根每条核完立即推。**主目标未完成，持续，不等回复。**
+双循环原完整B0已付p²kerNorm⊂Zp[G]B0⊂kerNorm；深P型全usualSha注入U_D仅旧假设范围，D>1部分惯性不能自动推广。[整个finite cor](results/R1084-whole-finite-selmer-corestriction-on-the-original-cyclic-field.md)：真整数L=Dσ−(n−1)N/2有x²L=nx，Kummer交换方块给xL=−N；所有b≤j的cor Sel_(p^b)(E/C)=<Y_b>，cor全usualSha[p^b]=<image Y_b>。近塔为<p^hξ_b>，与restriction核在b<j的阶不同。待审原circle降阶、两非MW平面及全部中间域；代理继续原F(Z)下降。三代理只给ref-free源，根每条核完立即推。**主目标未完成，持续，不等回复。**
