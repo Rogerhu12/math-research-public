@@ -44,4 +44,4 @@ Astra-visible-flex-3f95e8ce-20261129持续进行，未完成。完成指标按�
 
 [R411](results/R411-quantitative-fixed-grip-shell-pose-chord-obstruction.md)的原H–壳指定弦给固定相对位姿下1.05975107557e−8地板。root已用共同握片平移再真实注册释放这个约束，并开放整个有号x/y的全部XYZ及时间槽。run46451245400实际1接受e29eab65，两fit下降但第三独立网升到9.68395427e−7，故不是全域改善；完整源和身份见2026-11-30-root-full-cartesian-pose-first-actual独稿。下一run46454703512使用三网共同fit、每网真梯度列和第四网独立观察，原69d全g固定，不能继承母体法管。
 
-[R412](results/R412-exact-transverse-nonreflected-packet-sphere.md)已给同原g全G准确和自身完整10%reach/H/held/δE；指定椭圆点全时同号，邻点(.252,.009594)却仍翻号。需要整个正K连通区兼容的真实角度场，不能再用一个小补丁代替全区。strong按所有11个正K半包统筹，short以全宽两真实闭合矩放开中间角/端态并继续准确G的X+角自由；recovery把同一弦释放中央场和24个原g准确肩片接合，定量外延仍须向整个.309肩推进。全部新输入各自先冻结实际场，再付完整E/F/G、全时法管与求解收敛。
+[R412](results/R412-exact-transverse-nonreflected-packet-sphere.md)已给同原g全G准确和自身完整10%reach/H/held/δE；指定椭圆点全时同号，邻点(.252,.009594)却仍翻号。需要整个正K连通区兼容的真实角度场，不能再用一个小补丁代替全区。strong按12个开斜段按11个预选符号类统筹，short以全宽两真实闭合矩放开中间角/端态并继续准确G的X+角自由；recovery把同一弦释放中央场和24个原g准确肩片接合，定量外延仍须向整个.309肩推进。全部新输入各自先冻结实际场，再付完整E/F/G、全时法管与求解收敛。
