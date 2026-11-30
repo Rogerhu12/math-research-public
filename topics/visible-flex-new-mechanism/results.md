@@ -625,3 +625,7 @@
 ### R938：两座曲率缓冲桥与完整新固定材料
 
 [旧第二桥的独立排除及新双桥完整构造](results/R938-two-curvature-buffers-and-the-fixed-material-on-all-three-shoulders.md)同时保原硬端半径/姿态/二jet/正钟和两原弧长，以两精确矩固定全部新D，正K带远离两个硬端，给正半径及|K|必要界；第三R902完整翼单独保其真实几何，未授新全壳解。7件真正空间/目标/参数入口把新D及两导送入全部实际源与复用key，首/二桥18中心自由列与原余翼共同求解。[旧两run实际返回](notes/2026-11-30-r938-characteristic-and-three-angular-moment-shell-returns.md)保2846/7895新费和0整壳接受，两个代码错误修进新g，不为已排g重开精确搜索。
+
+## 2026-11-30 后续新结论
+
+原索引接近单文件100KB上限；既有内容保留。此后的新结论见[后续索引](results-2026-11-30-continuation.md)，从复用R921的C²弧长二迹、完整逆图与可增原始角向空间开始。继续状态见HANDOFF/open，未达本题完成标准。
