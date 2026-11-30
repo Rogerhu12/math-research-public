@@ -1,7 +1,6 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "experiment": "Moving-frame physical waist positions with full Cartesian projection, true quadratic price exchange, and an independent fixed-baseline cover of the actual selected field",
-  "scientific_commit": "8f8b860e7158eb6816fb7bb905f89090819f41d4",
-  "workflow": "8da946252f5f96d27be623234ab35e17a235a326",
-  "requested": "2026-11-30T13:51:00Z"
+  "requested": "2026-11-30T15:00Z",
+  "source": "982023d083df68dbab0f4ee6bf74f2286dba1c13",
+  "purpose": "full material six-jet and finite comparison of the exact transverse metric on the unequal-packet family"
 }
