@@ -49,3 +49,5 @@
 - [R1193](R1193-an-axially-compensated-six-packet-sphere-at-finite-angle-with-whole-error-below-point0036.md)：六包真实纵补偿、全厚宏闭球与全metric<.0036；固定标号下界仍需实物/材料修正。
 
 - [R1195](R1195-full-finite-spectral-geometry-and-primal-dual-restoration-of-rejected-Cartesian-steps.md)：全有限谱几何恢复及真实拒步证据；不减原模型/预算，效果待原实跑。
+
+- **Run151**：原R1165全预算完整谱几何恢复，[完整交付](../computations/run151-r1165-geometry-bundle-complete-delivery.json)；有限模型gap不代连续tube，真实run/结果另记录。

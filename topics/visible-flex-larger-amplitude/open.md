@@ -126,3 +126,5 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - R1193真正换整个位置/材料场：六包实际partial moments和纵向正流给全g<.0036，但同场任fixed g仍>.0008；全.1D/宏held/闭握/E3解析均付。真实finite代码须独立测同一场，后继放开全部非握与t0位置，固定独立g，不能只修原inlay硬边。
 
 - R1195完整谱/双signed当前最近点几何恢复不是角度挑样：每训练点2×2全Rayleigh圈、完整仿射oracle及可行dual gap，真候选仍刷新全部有限normal点对。151原预算独立package准备中，原148/150不变，任何改善待真实完整返回。
+
+- 151完整新运行使用原R1165固定g/三家/18训练-9冻结-9refit及207相21整网，保全部原trial与预算，完整谱/双signed局部minimax只在原trial全拒后增加真实候选。完整源参/control已刊并触发，准备状态不冒实run/PID，所有改善待原全过程返回。

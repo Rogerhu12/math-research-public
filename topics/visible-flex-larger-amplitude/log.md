@@ -55,3 +55,9 @@ Nov13–14已结束ownership第3批36件仅共享各自独立原resource已存�
 已结束RET100Q管理保护旁表406原行从当时b395bd32的七个独立原树逐字恢复；顺序/bytes/Git与38 detached原条目全保，原科学文件/父/准备状态不变。已有restore_historical_closed_identity_checks.mjs直接还原原52700B与原SHA，净40459B；不把该已结束行政旁表混作活科学输入。完整可逆spec ret100q-historical-current-inventory.json保控制分支。
 
 本条公共Actions真实CLI pull于2026-11-30T16:58:33.159792+00:00至e4f27cec2dd4f8803fa3bdfb49af716811d93d04后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RUN151 — Astra-larger-e4e2a2bf-20261126
+
+R1195对应完整Run151源、参数、request/delivery、supervisor/reader与workflow一次配齐后普通main提交。三原家、原seed/levels/refit/迭代/128–256 Krylov/全8trial/18-9-9与207相21网全保。只有原试步全拒后才试三个完整谱/双signed的凸minimax方向，仍由实际全几何接收；48 bundle/2048内循环与可行dual gap不冒连续证明。此条是实际运行入口提交，原PID/数值须读新runner，不能补148/150。
+
+本条公共Actions真实CLI pull于2026-11-30T16:58:45.424430+00:00至e423f8458bb92d20d486c30e68b93f4a7b54c42f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
