@@ -59,3 +59,7 @@ F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394ed
 [实际note](notes/2026-11-30-r938-retained-right-cone-operand-and-the-first-two-bridge-projection-job.md)：run46376642556/job141705609841于07:50:49自然失败，aid(self.c)的dict进入LRU键；0完整四图、0空间/whole步。1726新单位/22.444729501000268独占秒/24.03277875500001墙秒；已付右圈二阶保官档15356223317/18384B/SHA06e84d6373da87287017081cfe9cfb90622da85a64471058f536c9858451cb22，读前不预断结论。
 
 新五件用完整c/极图/标签bytes键，实际钟只对传入物理系数作binary64转换；保原各空间参数的真实六迹传播。固定γ的两名义端幅位置按恒定延拓给零列，真实时间速度仍由yaw计算，不称可变γ导。入口只读原右圈各符号与一周完全覆盖，并核同一有限锥，随后接完整四图/62空间方向/两PL轨道；3192旧胞与右圈不重算。
+
+## 2026-11-30｜R935原D40零试步的已存LP决策
+
+[原同名note](notes/2026-11-30-r935-the-coupled-longitude-and-cartesian-search-on-the-forty-operation-shoulder.md)补入只读receiver实际所取465504B summary/SHA6789a76094d5b970dc92e16c90abf0e84737a679181fef2b3bea3724a77eee73：纯角两网有限必要下估.54710124/.54698296、数值可行上估.60105976/.60095557；联合分离LP返回success，但模型最大残差未低于原值，所以0非零候选进入完整试步。不是LP进程失败，不是二维登记/空间变形不可能。原23949新调用/520930174982ns不变；此次没有重算科学量。
