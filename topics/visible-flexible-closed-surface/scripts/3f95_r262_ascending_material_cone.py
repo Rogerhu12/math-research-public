@@ -17,27 +17,52 @@ def ray(v,sign):
     return sign*np.stack((co*co,2*co*si,si*si),axis=1)
 
 
-def oracle(raw,linear,z,nmax,level):
-    """Return full-grid spectral norm and the most violated current eigenvectors on each grid."""
+def outer_product(v,u):
+    dot=lambda a,b:np.einsum("...i,...i->...",a,b)
+    return np.stack((dot(v,v),dot(v,u),dot(u,u)),axis=1)
+
+
+def oracle(raw,linear,z,nmax,level,quadratic=None):
+    """Price whole marked tensors, retaining true supports of a convex upper function."""
     best=0.
     cuts=[]
     for grid,(p,jac) in enumerate(zip(raw,linear,strict=True)):
-        v=p+(jac@z if z is not None else 0.)
-        values,_=spectrum(v)
-        best=max(best,float(values.max()))
-        for sign,arr in zip((-1.,1.),values,strict=True):
+        affine=p+(jac@z if z is not None else 0.)
+        pos=affine
+        use_q=quadratic is not None and z is not None
+        if use_q:
+            V,U=quadratic[grid]
+            v,u=V@z,U@z
+            pos=affine+outer_product(v,u)
+        # Q(z) is a Gram matrix, so the negative signed spectral norm of the
+        # actual R0+Jz+Q(z) is bounded by the negative signed norm of R0+Jz.
+        # The positive signed quadratic Rayleigh forms are convex in z.
+        for sign,value in ((-1.,affine),(1.,pos)):
+            e,f,g=value.T
+            arr=sign*(e+g)/2+np.hypot((e-g)/2,f)
+            best=max(best,float(arr.max()))
             indices=np.flatnonzero(arr>level)
             if not len(indices):continue
             at=indices[np.argsort(-arr[indices],kind="stable")[:nmax]]
-            wt=ray(v[at],sign)
+            wt=ray(value[at],sign)
             for i,w in zip(at,wt,strict=True):
-                cuts.append(((grid,int(i),*map(float,w)),w@jac[i],float(w@p[i])))
+                row=w@jac[i]
+                intercept=float(w@p[i])
+                label=(grid,int(i),*map(float,w))
+                if use_q and sign>0:
+                    grad=(2*w[0]*(v[i]@V[i])+w[1]*(v[i]@U[i]+u[i]@V[i])+
+                          2*w[2]*(u[i]@U[i]))
+                    row=row+grad
+                    # A homogeneous quadratic has gradient dot z = 2q(z).
+                    intercept-=.5*float(grad@z)
+                    label+=tuple(map(float,z))
+                cuts.append((label,row,intercept))
     return best,cuts
 
 
-def minimize(raw,linear,curv,slack,rounds=24,batch=4):
+def minimize(raw,linear,curv,slack,rounds=24,batch=4,quadratic=None):
     n=linear[0].shape[-1]
-    best,cuts=oracle(raw,linear,None,batch,-np.inf)
+    best,cuts=oracle(raw,linear,None,batch,-np.inf,quadratic)
     zero=best
     retained={}
     selected=None
@@ -64,7 +89,7 @@ def minimize(raw,linear,curv,slack,rounds=24,batch=4):
             break
         z=lp.x[:n]-lp.x[n:2*n]
         level=float(lp.x[-1])
-        full,cuts=oracle(raw,linear,z,batch,level+1e-7)
+        full,cuts=oracle(raw,linear,z,batch,level+1e-7,quadratic)
         # Each update is accepted only after pricing every ray of every 2x2
         # real tensor at every original material sample, including both signs.
         trace.append(dict(round=iteration+1,rows=len(retained),full=full,restricted=level,
@@ -74,11 +99,16 @@ def minimize(raw,linear,curv,slack,rounds=24,batch=4):
     return selected,trace
 
 
-def variation(model,jets,d):
+def velocities(model,d):
     R,A=model["ops"]
     c=d.reshape(R[0].shape[1],A[0].shape[-1])
     dv=np.einsum("tk,uck->tuc",R[1]@c,A[0],optimize=True)
     du=np.einsum("tk,uck->tuc",R[0]@c,A[1],optimize=True)
+    return dv,du
+
+
+def variation(model,jets,d,precomputed=None):
+    dv,du=velocities(model,d) if precomputed is None else precomputed
     v,u=jets[1:3]
     E,G=model["g"].T
     def dot(a,b):return np.einsum("...i,...i->...",a,b)
@@ -87,7 +117,7 @@ def variation(model,jets,d):
                      2*dot(u,du)/G[:,None]),axis=-1).reshape(-1,3)
 
 
-def physical(fixed,curvature,models,jets,obs,seeds,rows,spans):
+def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods):
     """Split the actual weighted directions into disjoint physical radial blocks.
 
     Every returned vector is an element of the original (unreparameterized)
@@ -107,34 +137,70 @@ def physical(fixed,curvature,models,jets,obs,seeds,rows,spans):
     names=[]
     vectors=[]
     variations=[[] for _ in models]
+    use_major="majorant" in methods
+    radial=[[] for _ in models];angular=[[] for _ in models]
     for seed_name,seed in seeds:
         if seed is None:continue
         for block in np.unique(group):
             d=np.zeros_like(seed).reshape(nrow,-1)
             d[group==block]=seed.reshape(nrow,-1)[group==block]
             d=d.ravel()
-            q=[variation(m,j,d)/o["gram"] for m,j,o in zip(models,jets,obs,strict=True)]
+            velocity=[velocities(m,d) for m in models]
+            q=[variation(m,j,d,v)/o["gram"] for m,j,o,v in zip(models,jets,obs,velocity,strict=True)]
             size=max(float(spectrum(v)[0].max()) for v in q)
             if size<1e-15:continue
             vectors.append(d/size)
             names.append([seed_name,int(block),float(size)])
-            for arr,delta in zip(variations,q,strict=True):arr.append(delta/size)
-    if not vectors:return None,dict(columns=names,exchange=[])
+            for i,(arr,delta) in enumerate(zip(variations,q,strict=True)):
+                arr.append(delta/size)
+                if use_major:
+                    E,G=models[i]["g"].T;scale=obs[i]["gram"]
+                    v,u=velocity[i]
+                    radial[i].append((v/(size*np.sqrt(E*scale)[:,None,None])).reshape(-1,3))
+                    angular[i].append((u/(size*np.sqrt(G*scale)[:,None,None])).reshape(-1,3))
+    if not vectors:return [(method,None,dict(columns=names,exchange=[])) for method in methods]
     basis=np.stack(vectors,axis=1)
     jac=[np.stack(k,axis=2) for k in variations]
     groups=[curvature.loads(m,j) for m,j in zip(models,jets,strict=True)]
     cut=np.concatenate([c for c,_,_ in groups])@basis
     slack=np.maximum(0.,curvature.RESERVE-np.concatenate([k for _,k,_ in groups]))
-    best,trace=minimize(raw,jac,cut,slack)
-    if best is None:return None,dict(columns=names,exchange=trace)
-    d=basis@best
-    # Check that reduced columns predict the derivative of this actual, newly
-    # contracted position vector on the entire eight-grid physical domain.
-    discrepancy=max(float(np.max(abs(variation(m,j,d)/o["gram"]-v@best)))
-                    for m,j,o,v in zip(models,jets,obs,jac,strict=True))
-    if discrepancy>3e-11:raise ArithmeticError(("Actual physical variation changed",discrepancy))
-    return d,dict(columns=names,exchange=trace,same_position_derivative=discrepancy,
-                  coordinates=list(map(float,best)))
+    quadratic=[(np.stack(v,axis=2),np.stack(u,axis=2)) for v,u in zip(radial,angular,strict=True)] if use_major else None
+    result=[]
+    for method in methods:
+        if method not in ("affine","majorant"):raise ValueError("Unknown signed material cone")
+        best,trace=minimize(raw,jac,cut,slack,quadratic=quadratic if method=="majorant" else None)
+        out=dict(columns=names,exchange=trace)
+        if best is None:
+            result.append((method,None,out));continue
+        d=basis@best
+        discrepancy=0.
+        whole=0.
+        for k,(m,j,o,v) in enumerate(zip(models,jets,obs,jac,strict=True)):
+            dv,du=velocities(m,d)
+            linear=variation(m,j,d,(dv,du))/o["gram"]
+            discrepancy=max(discrepancy,float(np.max(abs(linear-v@best))))
+            E,G=m["g"].T
+            vv=(dv/np.sqrt(E*o["gram"])[:,None,None]).reshape(-1,3)
+            uu=(du/np.sqrt(G*o["gram"])[:,None,None]).reshape(-1,3)
+            q=outer_product(vv,uu)
+            whole=max(whole,float(spectrum(raw[k]+linear+q)[0].max()))
+            if method=="majorant":
+                V,U=quadratic[k]
+                discrepancy=max(discrepancy,float(np.max(abs(vv-V@best))),float(np.max(abs(uu-U@best))))
+        if discrepancy>3e-11:raise ArithmeticError(("Actual physical variation changed",discrepancy))
+        out.update(same_position_derivative=discrepancy,unit_nonlinear_peak=whole,coordinates=list(map(float,best)))
+        if method=="majorant":
+            envelope,_=oracle(raw,jac,best,1,np.inf,quadratic)
+            if whole>envelope+3e-11 or envelope>=1:
+                raise ArithmeticError(("The upper Gram cone missed the literal physical quadratic",whole,envelope))
+            out["unit_convex_upper"]=envelope
+        result.append((method,d,out))
+    return result
+
+
+def physical(fixed,curvature,models,jets,obs,seeds,rows,spans):
+    _,d,info=physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,("affine",))[0]
+    return d,info
 
 
 def fixture():
@@ -167,5 +233,34 @@ def fixture():
     numerical=oracle(p,j,t,1,np.inf)[0] if t is not None else np.inf
     if t is None or abs(t[0]-.4)>.001 or abs(numerical-.8)>2e-7:
         raise ArithmeticError(("Freshly rotated eigenvectors were lost",t,numerical))
+    # Independently test the conservative sign and each actual quadratic tangent.
+    quadr=[tuple(rng.normal(size=(len(v),3,3))*.11 for _ in range(2)) for v in raw]
+    marked=np.array([.08,-.13,.17])
+    _,all_cuts=oracle(raw,linear,marked,100,-np.inf,quadr)
+    support_gap=0.;envelope_gap=0.;touch=0.
+    for state in (marked,np.array([.31,.17,-.26]),np.array([-.13,.27,.10]),np.zeros(3)):
+        full,c=oracle(raw,linear,state,1,np.inf,quadr)
+        actual=0.
+        for grid,(p,J) in enumerate(zip(raw,linear,strict=True)):
+            V,U=quadr[grid]
+            true=p+J@state+outer_product(V@state,U@state)
+            actual=max(actual,float(spectrum(true)[0].max()))
+        envelope_gap=max(envelope_gap,actual-full)
+        for label,gradient,bval in all_cuts:
+            grid,i=label[:2];w=np.array(label[2:5])
+            v=raw[grid][i]+linear[grid][i]@state
+            if w[0]+w[2]>0:
+                V,U=quadr[grid]
+                vv=V[i]@state;uu=U[i]@state
+                v=v+np.array([vv@vv,vv@uu,uu@uu])
+            row_value=bval+gradient@state
+            support_gap=max(support_gap,float(row_value-w@v))
+            if np.array_equal(state,marked):touch=max(touch,abs(float(row_value-w@v)))
+    zz,tr=minimize(raw,linear,np.array([[1.,0.,0.]]),np.array([.25]),quadratic=quadr)
+    major=oracle(raw,linear,zz,1,np.inf,quadr)[0] if zz is not None else np.inf
+    if max(support_gap,envelope_gap,touch)>2e-13 or major>.765:
+        raise ArithmeticError(("Quadratic upper or its tangents failed",support_gap,envelope_gap,touch,major))
     return dict(samples=[len(v) for v in raw],full_peak=exact,rounds=len(trace),ray_error=gap,
-                rotating_sample=[float(t[0]),numerical,len(cuts)])
+                rotating_sample=[float(t[0]),numerical,len(cuts)],convex_majorant=major,
+                majorant_rounds=len(tr),signed_support_violation=support_gap,
+                actual_above_envelope=envelope_gap,active_tangent_error=touch)
