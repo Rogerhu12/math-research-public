@@ -51,8 +51,8 @@ root于2026-11-30T10:14:25.388022+00:00在公共Actions临时partial sparse clon
 
 - **142新厚双道完整入口。** [全部源/控制](computations/run142-thick-dwell-spatial-spheres-delivery.json)、[原请求](computations/run142-thick-dwell-spatial-spheres-request.json)由本条普通main提交触发；新R1151唯一初g/5图、全三Cartesian场及.1D原门。三家原18训练/9冻结+9独立同grefit、207相/21整mesh全保；数值run/原source/PID/exit待实际元数据，未称已返或继承订正后全管。
 - **143真平行壳完整入口。** [全部源/控制及旧prepared库存](computations/run143-r1152-moving-parallel-thick-spheres-complete-delivery.json)、[原请求](computations/run143-r1152-moving-parallel-thick-spheres-request.json)随本条普通main触发；新R1152唯一初g，完整三Cartesian场/原开握/全三行二形、两唇、两符号法球/碰撞/整网。三家18/9+9/207/21不减；run/source/PID/exit待实读，旧窄143未跑。
-<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull bb2376f1fc3a362339f7512f0e8449883a8e3fb6
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull f5836e2d372d4e00c9198df820c6a48d5cd0c0f3
 <!--run142-thick-dwell-spatial-spheres-travelling-front-->142 [实测](notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json) 双README真pull ae802904fe4ca6d8f42df0ae4c95de2fb755c530
 <!--run142-thick-dwell-spatial-spheres-distributed-corrugation-->142 [实测](notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json) 双README真pull 7f601f130fbae5330d780e3f488badfc6f8af7e2
 <!--run142-thick-dwell-spatial-spheres-alternating-twist-->142 [实测](notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json) 双README真pull d9867d83b79166a9be8e6e6fd12f6af1dfbaa287
+<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 386e427cfb233a50e79c44f72b8ae28f038e0d29
