@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原单位付款／三邻u0真实分歧面三阶行列式与线性位置头** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md)：完整P/H四五阶含误差配方，五极式满射右逆与真实中心核给删列单位det；精确因式付(x2r3−x3r2)²再付Jcusp，尺度恒等式付Kbar11(η+ω)−4Kbar12。保η0/所有原位置厚度，不外推任意候选两行；0数学执行。附3989全C43两域完整普通1实际metadata，等待原K²整合排除稿。
+
 - **唯一新目标登记／3+2曲率零面C43全部QQ域、九真实V行及原重数普通1** — [完整输入](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first-input.md)；[完整源码](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first.py)。source1789行/input428行全文静审，0预执行；成功旧C43仅在同新预算内构造必要输入，一次全部QQfactor，逐整域保45实际NUM/DEN余商和全36对，唯一普通1目标；必要时固定H^deg(g)几何和，不选D/V根。成功base必须实际清模数，随后全部原重数/累计DAG/原K²层。附3988E8完整实际metadata：整八维ω二次、固定h²非零余式，分歧面未闭。
 
 - **唯一新数学目标登记／三邻u0真实分歧面的全E8两行与固定字面h²** — [完整输入](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542-input.md)；[完整源码](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542.py)。781行source与481行input全文静审，0预执行；先全部原矩阵/两行/实际分母及E8/Rρ误差，再全次数互补分块与CRT，所有块只测预定1或hraw²，闭块逐两η坐标回原并全乘积DAG，未闭块/全部根/重数原封保留。内120秒/1GiB/外135含导入及全部构造；不接3971失败尾，当前不预报结果。

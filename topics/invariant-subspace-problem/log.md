@@ -191,3 +191,9 @@
 - 新唯一目标是全C43域/全部原重数中的K[D,V]普通1。旧成功前缀仅本新120秒内输入；全factor/全15 NUM/DEN/36对固定扫描，非恒g的固定全15 A列与H^deg g有限几何和；所有D/V/未知c纤维保。base逐展开模数回乘，厚度/全积完整DAG，末原封Kold κ0 Fopen，不增支持幂。
 - 唯一invocation ISP-8542-20261130-three-plus-two-C43-all-fields-3989-first，内120秒/1GiB外135含全部输入/导入/构造/全域/ordinary尾，未预报完成。全K0若普通1必须以已刊K²再提升到整个p0；否则仅剩Fopen及原必要Fopen²。
 - 附3988实际metadata9a17eb46b1a7082d5c8bbab6ec2dc2846ee0cf23：1.266541154s/exit0/RSS47428，08:09:34.589929–35.856601 UTC，5数学records全返；整个E8只有ω二次一块，固定h²余式非零，全块保，无资源尾/无新重跑。真正新三阶unit、邻值/尺度纯接口待核。
+
+2026-11-30 16:17 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3990原稿d6f8a01dc3c85db25dd481b791f96f8e515cff51/10026B，final95e28dfe5da723d2d57f1da15bf138bc299ff91a/10030B/SHA256 1d04c7906d4e3690b326fe3735ef6590c86b9f2162af81ae3fbaf31f23c68bea。root全文361拆行及完整det/jet尺度手核；只修两对多行数学定界符，create/fetch同，0数学执行。
+- Q=UᵀKV/(2γm)有显示右逆，真实δ核系数1支付删第1列det。完整FP/FN差式给ζ4/5、Y4/5；detB·8dm/(zRH*)·x2r2·Jcusp²原单位，付Jcusp。准确Jcusp=x2γw²/(8γm)[Kbar11(η+ω)−4Kbar12]，η0保，未向3988追加条件。
+- 附3989全61数学records实际metadatae36e100b323e7da3ed7c42a9779546466b16b51b；08:12:35.213009–37.782705 UTC，2.569453961s/exit0/RSS50540，stdout194400B/SHA b484036f262a35f323675791d7dfaf3251f7d735197e84f07cd13ebc22827cd0，stderr0，无重启/资源尾。
+- 全C43恰1与42次各m1，两域均全pair-gcd1，全部actualDEN/modulus/base/厚度/全积返回；final8293c09e...、DAG9c24f726...共59nodes31leaves10rules，字面目标原Kold而非支持大幂。原K²整合p0证明与一般p可逆十行V稿待核；其它开放面继续。
