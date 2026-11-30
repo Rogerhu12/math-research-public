@@ -3,28 +3,30 @@
     "root": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444",
     "topic": "6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5"
   },
-  "rules_last_read_commit": "1ff751df7377192a1e8536a28dc4ea221bc12ae6",
-  "execution_attempt": "NEW R1478 fixed-Frobenius Gaussian necessary-row matrix. No prior full Cartier/Frobenius p59/71/83 rerun. Keep P2 nonhomogeneous constant, B0=infinity, and Lambda!=0.",
+  "rules_last_read_commit": "ceb2829d0f5517d43b7e35a9b6bd6be12923211f",
+  "execution_attempt": "NEW R1490 balanced reciprocal half-point natural-character three-critical integer coefficient test. No rerun of old full Cartier, fixed Gaussian, PL or completed windows.",
   "computations": [
     {
-      "name": "original-cartier-fixed-gaussian-rows",
-      "script": "original_cartier_fixed_rows_probe.py",
-      "script_sha256": "b790eb7b480952b89e640b9f9f5821ea0d801f6062740c621df298299834d7b4",
+      "name": "original-balanced-odd-natural-critical-coefficients",
+      "script": "original_balanced_odd_natural_critical_probe.py",
+      "script_sha256": "36e06a86ef9ab572bf07cf62df17fcae27e2854f6522ff168b1e7325198cb6b7",
       "arguments": [
         "--primes",
-        "107,131,167,191,227,263,347,479,743,1019"
+        "107,131",
+        "--t-values",
+        "3,9,21,231"
       ],
-      "wrapper_timeout_seconds": 600
+      "wrapper_timeout_seconds": 1200
     }
   ],
   "source_sha256": {},
   "mathematical_sources": [
-    "results/R1447-original-CM-principal-parts-two-scalar-Cartier-image-test.md",
-    "results/R1478-original-Cartier-criterion-cubic-frame-and-two-Frobenius-fixed-Gaussian-rows.md",
-    "notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-method.md"
+    "results/R1490-original-rank-zero-reciprocal-torsion-packet-and-deep-integer-test.md",
+    "results/R1349-original-inert-denominator-three-critical-CM-values.md",
+    "notes/2026-11-30-original-balanced-odd-natural-critical-probe-method.md"
   ],
-  "runtime": "Standard CPython exact finite-field polynomial algebra, public Actions only; refuses execution unless GITHUB_ACTIONS=true.",
-  "acceptance": "All consistent, inconsistent, zero and exceptional outcomes retained. Record first inconsistent prefix and original-row combination giving (0,0,0,1), or unique rho/sigma/Lambda when present.",
-  "storage": "No generated arrays or artifacts or Releases; keep script, parameters, run/job/source pins, output SHA-256 and any small witness required for a paper argument.",
-  "mathematical_boundary": "Finite necessary-row probe, not full Cartier-image computation and not an all-prime nonvanishing or Serre conclusion."
+  "runtime": "Standard CPython exact modular integer coefficient recurrence; public GitHub Actions only, refusing execution unless GITHUB_ACTIONS=true.",
+  "acceptance": "Return all four t rows and actual inert flags, all required integrality checks, full mod-p polynomial identity, and the exact residue modulo p squared. Preserve zero, nonzero, split and exceptional outcomes.",
+  "storage": "No arrays, raw polynomial coefficients, artifacts or Releases; keep script, parameters, run/job/source pins, mathematical summary SHA-256 and necessary small witnesses.",
+  "mathematical_boundary": "Finite diagnostic of the new necessary congruence, not proof of all-prime nonvanishing. Global fixed exceptional primes are not independently resolved by this probe."
 }
