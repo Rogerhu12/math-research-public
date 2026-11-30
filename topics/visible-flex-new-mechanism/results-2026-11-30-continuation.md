@@ -334,3 +334,5 @@
 - [R938：新短层与新切平面的三完整壳实返](notes/2026-11-30-r938-the-matched-short-layer-and-a-changed-witness-plane-on-three-whole-shells.md)：8新工作0全门，134236672172ns；径向峰移位减小，独立近退化与曲率仍失败，继续真实改形。
 
 - [R935：同一旋转轴上释放两块静帽的初始布置](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)：同800b的全六迹、精确G、自由端pose及新双内球直径门；全部目标和静帽伙伴须按同一新实体计算。
+
+- [R940C：宽自由帽和收腰材料的精确闭参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：固定新g、完整嵌入/端迹、D<10.8、中央绝对Gauss质量>9；参照宏动为0，独立实际完整空间求解已启动。
