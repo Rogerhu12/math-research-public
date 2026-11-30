@@ -61,3 +61,5 @@
 - **[R1197](R1197-a-whole-sphere-Cartesian-solve-on-the-independent-six-packet-metric-with-free-initial-position.md)**：独立六包fixed g与自由整个F0，闭握C²全场、完整稀疏Gram/位置范数谱恢复，明确全量原预算及未付连续条件。
 
 - [R1199 — Two exact moulding disks and a thick closed return](R1199-two-exact-moulding-disks-and-a-closed-return-of-constant-transverse-speed-with-a-common-thick-tube.md)。R1199给同一闭场的两整准确moulding盘、单位横向速度闭返回及全.265管，D0<2.63/held≥.58/闭握>.616/E3；上帽R1193 g准确、下帽另一固定g准确，整壁角向仍>1.64且mixed未付。原转向符号和真返回主曲率分清，几何齐不冒全g。
+
+- [R1201 — A spatial return with exact angular metric and both wall areas](R1201-a-spatial-return-with-the-prescribed-angular-metric-closed-ring-circulation-and-both-wall-areas.md)。R1201沿R1199同一g保持两整帽与所有角向，真实双壁各自面积根与闭圈mixed积分准确；全活动侧经线非平面。全程只得统一tube>7.8e−7，.1D仅初相邻域；逐圈刚体无法支付真实mixed余项，整径行和宏管仍欠。
