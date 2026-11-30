@@ -172,6 +172,6 @@ root于2026-11-30T18:18:21.203292+00:00在公共Actions临时partial sparse clon
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 36ce57639e504688935add3cd181b365858e8dc1
 
 - **R1210。** R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带上不可exact延拓，允许下帽/整空间壁自由；同任正reach下连误差→0序列亦排。用实际g_j最短路的空间曲率界先取uniform极限，再二差得C¹,¹，不假定g_j导数受控；非量化正floor不冒1ppm。关键帽小开片在握区外，继续释放帽或换真实g。
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 99effff539efe4234d494d8c5270cafebf963ace
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull d7518c998204523a6fb8ea852ace3000009ba24e
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull ba26c1fefde5751247a65da9c0a075acfc458954
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull d76dad7fc02c412fb9704fb02c474ba724800b8d
