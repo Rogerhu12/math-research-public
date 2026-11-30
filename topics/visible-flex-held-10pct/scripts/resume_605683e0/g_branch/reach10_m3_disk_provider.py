@@ -52,11 +52,11 @@ def complete_evaluator(active_modes=24):
     return namespace['evaluate']
 
 
-def provider(parent,source,events,*,active_modes=24,disk_modes=36,radial=30,parent_sha=PARENT_SHA):
+def provider(parent,source,events,*,active_modes=24,disk_modes=36,radial=30,parent_sha=PARENT_SHA,parent_shape=(37,30)):
     if hashfile(parent)!=parent_sha:raise ValueError('Different predecessor disk field')
     with np.load(parent,allow_pickle=False) as z:
         b0=z['b'].copy();h0=z['H'].copy()
-        if str(z['metric'].item())!=METRIC_SHA or b0.shape!=(37,30):raise ValueError('Different initial field')
+        if str(z['metric'].item())!=METRIC_SHA or b0.shape!=parent_shape or h0.shape!=(parent_shape[0],):raise ValueError('Different initial field')
     if h0[1:25].tolist()!=source.get('prior_physical_height',source['height']) or np.any(h0[25:]):
         raise ValueError('Initial disk did not use the original complete height vector')
     evaluate=complete_evaluator(active_modes)
