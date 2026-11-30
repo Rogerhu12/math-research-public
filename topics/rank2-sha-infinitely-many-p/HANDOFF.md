@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:42:16 UTC，main 4d97aac934d6c039c04a27ee882c4a4a72233e72。
-私库：2026-11-30 22:42:16 UTC，main 1c8870d4ab893b340374383839366aa1d9411274。
+公开：2026-11-30 22:47:14 UTC，main 2dd3aac0a1657c571d4eb474d3176fab4f607ab0。
+私库：2026-11-30 22:47:14 UTC，main 13c3a34838f4f5816f806885215623c609cddab0。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -59,3 +59,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [actual-usual-root-and-unequal-depth-kernel](results/R1084-the-actual-usual-root-and-complete-unequal-depth-original-sha-kernel.md)：保强whole-C0 freeze和旧标p²局部层后，全部ramified评价零理想为(y^{p−1})；小M/K全usual核恰Z/p²·X1⊕Z/p·X2，原根确实usual。
 
 [reverse-kummer-invariant-usual-class](results/R1084-the-reverse-kummer-map-and-the-invariant-usual-class.md)：原相对同源的整点Kummer像恰y·k[t]e⊕k·resX1；τ=res_U e为非零G不变usual类，usual降至C1当且仅当j=0，且始终在强freeze小M中存活。
+
+[r1082-etale-diagonal](results/R1082-isogeny-diagonal-and-unconditional-etale-abel-jacobi-modularity.md)：全同源图的算术HS集中、完整迹矩收缩及无零theta Wronskian，给真正codim2 étale Abel–Jacobi权5/2系数模性；方法注明Du，所需特例逐项重证。

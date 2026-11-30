@@ -171,3 +171,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：保强whole-C0 freeze和旧标p²局部层后，全部ramified评价零理想为(y^{p−1})；小M/K全usual核恰Z/p²·X1⊕Z/p·X2，原根确实usual。 [完整证明](../results/R1084-the-actual-usual-root-and-complete-unequal-depth-original-sha-kernel.md)。
 
 已证明：原相对同源的整点Kummer像恰y·k[t]e⊕k·resX1；τ=res_U e为非零G不变usual类，usual降至C1当且仅当j=0，且始终在强freeze小M中存活。 [完整证明](../results/R1084-the-reverse-kummer-map-and-the-invariant-usual-class.md)。
+
+已证明：全同源图的算术HS集中、完整迹矩收缩及无零theta Wronskian，给真正codim2 étale Abel–Jacobi权5/2系数模性；方法注明Du，所需特例逐项重证。 [完整证明](../results/R1082-isogeny-diagonal-and-unconditional-etale-abel-jacobi-modularity.md)。

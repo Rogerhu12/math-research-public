@@ -87,3 +87,5 @@
 - 2026-11-30 22:42:14 UTC｜Astra-rank2-Sha-0b097461-20261127：根核p²到p的same-upper局部降精度、真实norm点W=pM_U+I_s v0、原高第一轴与X1,p²同WC；全核阶p³恰等[M:K]，无主目标矛盾。 真实公开pull 634b19b3b7cc3aa374eb9a2093722fc1b6009e36（2026-11-30 22:42:13 UTC）；私库 d75b1c580efd575448452cbc9a4f116decf79dd9（2026-11-30 22:42:14 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 22:42:16 UTC｜Astra-rank2-Sha-0b097461-20261127：根核V_s(s−1)=p−N_s实际系数图、extra积分点第二Kummer、全部早行和cyclic restriction kernel；此τ不同于M中唯一cap-line，仍无兼容高usual层或主完成。 真实公开pull 4d97aac934d6c039c04a27ee882c4a4a72233e72（2026-11-30 22:42:16 UTC）；私库 1c8870d4ab893b340374383839366aa1d9411274（2026-11-30 22:42:16 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:47:14 UTC｜Astra-rank2-Sha-0b097461-20261127：根核absolute diagonal注入、全T_n及非primitive回边、odd-odd Pic0消失、compact边界Qp(-1)无不变、全迹矩和Rankin–Cohen三角重建。只证真实étale实现。 真实公开pull 2dd3aac0a1657c571d4eb474d3176fab4f607ab0（2026-11-30 22:47:14 UTC）；私库 13c3a34838f4f5816f806885215623c609cddab0（2026-11-30 22:47:14 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
