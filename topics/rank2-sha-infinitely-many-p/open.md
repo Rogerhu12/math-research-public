@@ -64,7 +64,9 @@ $$
 $$
 [原实际 norm 与全部有限测试](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)已把 $z_0=x^{-1}N_tz$ 的首次 $t$ 障碍对所有真正底层检验杀掉，且 $\delta(z_0)$ 是通常 Sha 类；这尚不使它成为全局 norm。原 $D_s$ 的有限 usual 商与全部 $R_0$ cochain 项均已保留。
 
-**当前门：** 真恒等 $N_sW=nW-Q-N_tW\bmod p^{m+1}$ 已使 $N_sW\bmod n$ 成为原 $U$ 点，但其 $C_1$ 点下降以及先选 $R_0$ 的全部局部下降仍欠。固定两旧块后另选新 $r$，完整父类及其 $y^{n-3}$ 高差分可精确读到首次非零层 $p^m$；该 $r$ 非原先选 $R_0$，也没有使新类 usual 的条件。继续真实 norm-kernel 的有限 usual 商、原双轴 cup 与更高系数；首矩消失或抽象 coaugmentation 模不代替所缺下降。
+**n=p 的原早行已付，当前门移至全通常群。** 对任意预定有限B，[完整整深选择](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)在同一新选完整导子中消去原e全部R0行；[整个积分点](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)给真实零范数点及M_U=M_K⊕Zp[G]/ZpNG。导子依赖B，不能外推固定导子无限深，n=p^m的一般原向精度仍按旧文保留。
+
+[全有限商阶](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)已保可除费用d，给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K及I^p Sha(U)=0。[同一基域WC源与完整CT配对](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)将所有混合C识别为同一完美配对L，两pure源交叉秩δ给两层维数d+2g+2δ与2pr−3d−2g−2δ（g=dim S_K[p]）。这些等式仍与bad相容，当前继续同一原U中的实际高阶usual来源及具名部分局部读数，不能仅用抽象Smith存在性。
 
 ## 四、仍保留的其它原问题与计算入口
 
@@ -133,3 +135,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。 [完整证明](results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)。
 
 已证明：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。 [完整证明](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)。
+
+已证明：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。 [完整证明](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)。

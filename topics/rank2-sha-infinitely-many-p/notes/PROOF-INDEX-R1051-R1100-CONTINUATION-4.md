@@ -197,3 +197,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。 [完整证明](../results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)。
 
 已证明：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。 [完整证明](../results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)。
+
+已证明：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。 [完整证明](../results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)。

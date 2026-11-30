@@ -1,0 +1,48 @@
+# The common pairing on the ramified base classes and both bottom layers of the plane
+
+**已证明（原 bad-prime 假设下）。** 在原双块平面域中，全部两块都分歧的度 $p$ 子域给出同一个有限通常 Sha 子群，并在该子群上给出同一个非退化配对。两条纯块上的交叉配对确定上层有限商的头两层 Smith 重数。全程保留原基域可除余秩及其有限商。
+
+Use the full original deep plane, its actual norm-zero point lattice and the notation of [the complete plane order](R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md). Put $D=\Sha(E/K)[p^\infty]_{\rm div}$, $d=\operatorname{corank}D$, $S=S_K=\Sha(E/K)[p^\infty]/D$, $g=\dim_{\mathbf F_p} S[p]$. Let $R=R_0\sqcup R_1$ be the disjoint sets of marked primes of $K$. In formulas using their sizes write $r_i=|R_i|$ and $r=r_0+r_1$. At each mark the inertia equals the full local decomposition line and the other old direction splits. Write $B_T$ for the subgroup of $H^1(K,E)[p^\infty]$ locally zero off $T$ and with $p$-annihilated localizations on $T$, for $T=R_0,R_1,R$. Thus $\Sha(E/K)[p^\infty]$ is a subgroup of each $B_T$. Write $L_T=B_T/D$. All identifications below use actual elliptic restriction maps.
+
+## The common global source
+
+The local $p$-torsion in the Weil--Châtelet group at a mark has two dimensions over $k=\mathbf F_p$. For the three choices of $T$, the simultaneously strict ordinary $p$-Selmer subgroup of the base is the space spanned by $X_{1,p},X_{2,p},Z_p$. These are actual reductions of compact Selmer classes. Indeed the entire true transverse group at each of these three conductors is this space, already locally zero at every relevant prime. The reduction of the compact usual Selmer in $H^1(K,E[p])$ has dimension $3+d$, by the compact Kummer sequence and the split rank-three Mordell--Weil lattice. Full image makes the reduction injective modulo $p$ by the global $H^0$ sequence. Its evaluation against the selected local WC $p$-torsion therefore has rank $d$, using perfect local duality between this torsion and the point completion modulo $p$. Poitou--Tate for the usual $E[p^\infty]$ condition and its compact dual identifies the realizable local prescriptions with this annihilator: first apply the strict-to-relaxed comparison allowing the whole local WC quotient at $T$, then restrict the prescribed local vector to its $p$-torsion. The global point kernel passes to zero in WC. This proves
+$$
+   |L_T|=|S|\,p^{\,2|T|-d}.                                   \tag{1}
+$$
+
+If $C/K$ is a cyclic intermediate field ramifying at precisely $T$, every marked local $p$-torsion WC class on $T$ splits there. Indeed its pairing with norms vanishes since all local norms are $p$-multiples, by good totally ramified reduction and prime-to-residue-characteristic formal division. Therefore restriction sends $B_T$ into the ordinary Sha of $C$. Its WC kernel is the one original order-$p$ line contained in $D$. Restriction of $D$ covers the upstairs divisible subgroup. It follows that $L_T\to S_C$ is injective. The exact cyclic isogeny calculation in the preceding paper gives $|S_C|=|S|p^{2|T|-d}$, proving surjectivity. Likewise the complete WC kernel from $K$ to $U$ is precisely the two original divisible lines: the coaugmentation lattice identifies its order by $H^1(G,M_U)=H^2(G,\mathbf Z_p)\simeq k^2$. Consequently all $L_T$ embed in $S_U$ compatibly. In particular all mixed lines have *literally the same image* $L=L_R$, and the pure lines give $L_i=L_{R_i}\subset L$. Inside this common group $L_0\cap L_1=S$ by the disjointness of the two supports. Every component satisfies $pL_T=S$, by the cyclic norm and its injective finite restriction.
+
+## Comparison before summing the norms
+
+We compare the intrinsic perfect Cassels--Tate forms on the $S_C$ through these identifications. Take $a,b\in B_T$ and a $K$-torsor $X$ representing $a$. There is a canonical Galois identification $\mathrm{Pic}^0\bar X=E^\vee(\bar K)$, using the principal polarization for the second coefficient. Apply the global divisor boundary to $b\in H^1(K,\mathrm{Pic}^0\bar X)$, then lift through constants to a class $f\in H^2(G_K,\bar K(X)^\times)$ using $H^3(K,\bar K^\times)=0$. Both global operations exist before the torsor becomes locally trivial. It is only after restricting to a field where both inputs are everywhere locally trivial that we use the Cassels--Tate *pairing*. This is the homogeneous-space formula of Poonen and Stoll, [*The Cassels--Tate pairing on polarized abelian varieties*, §3.1, and Proposition 32](https://mathe2.uni-bayreuth.de/stoll/papers/sha.pdf).
+
+At $v\notin T$, $b_v=0$ makes $f_v$ constant in local function-field cohomology. The local point of $X$ makes this constant unique, by evaluation (or its specialization away from the chosen divisor support). Thus in every degree-$p$ field under comparison the sum of the terms above $v$ is $p\,\operatorname{inv}_v(f_v)$, where $f_v$ denotes that constant. At $v\in T$ every cyclic field that ramifies there has exactly one completion and this completion is the *same fixed local degree-$p$ extension inside $U_w$*. There both $a,b$ are locally zero. Therefore the restriction of the same global $f$ gives the same unique constant and the same invariant in every such field. These two cases include all places, and the usual homogeneous-space sum has finite support. Changing the chosen lift by global constants does not change the sum, by reciprocity. This proves equality of the full pairings for every pair of mixed fields. Applying the same calculation just to inputs in $B_{R_i}$ identifies the form from the pure conductor with the restriction of the mixed-field form. After dividing by divisible subgroups we obtain one perfect alternating form $P$ on $L$ for which both $(L_i,P|_{L_i})$ are perfect. The intrinsic $P$ is defined by the degree-$p$ fields; the restriction of the upstairs form on $S_U$ to $L$ is $pP$.
+
+Let $j:L\hookrightarrow S_U$ be the actual common injection, and $j^*:S_U\to L$ its adjoint for $P$ and the usual perfect form on $S_U$. This adjoint is surjective by finite duality. For $i=0,1$, let $\Pi_i:L\to L_i\subset L$ be orthogonal projection for $P$, defined integrally by the perfectness on $L_i$. For each mixed line $H$, the transfer $\mathcal N_H$ on $S_U$ equals $j j^*$. For the two pure lines it equals $j\Pi_i j^*$. These statements use the actual restriction/corestriction adjunction with the just identified form. Moreover $\mathcal N_G=p j j^*$, since the Galois group acts trivially on the finite cyclic Sha. The integral plane count $\sum_H\mathcal N_H=p+\mathcal N_G$ therefore gives
+$$
+    p\,\mathrm{id}_{S_U}=j(\Pi_0+\Pi_1-1)j^*,
+    \qquad p S_U=j(\Pi_0+\Pi_1-1)L .                         \tag{2}
+$$
+
+## Both Smith layers and the actual cross-support pairing
+
+Put $V=\operatorname{im}(\Pi_1|_{L_0})$, equivalently the image of the true cross-pairing $L_0\to L_1^\vee$ under the perfect form on $L_1$. Since $\Pi_1$ is the identity on $S\subset L_1$ and $pL_0=S$, we have $S\subset V$ and $pV=S$. The transpose cross-pairing has image of precisely the same order by finite duality. Let $\kappa=\dim_k(V/S)$. The kernel of $\Pi_0+\Pi_1-1$ is exactly
+$$
+    (L_0\cap L_1^\perp)\ \oplus\ (L_1\cap L_0^\perp).
+$$
+In fact a kernel element equals $\Pi_0 x+\Pi_1 x$; applying each projection shows that each summand is killed by the other projection. Conversely such pairs are in the kernel and have zero intersection. Their orders are $|L_0|/|V|$ and $|L_1|/|V|$. Thus (1) and (2) imply
+$$
+    |p S_U|
+     =\frac{|L|\,|V|^2}{|L_0|\,|L_1|}
+     =|S|\,p^{\,d+2\kappa}.                                  \tag{3}
+$$
+Furthermore writing $W_i=L_i[p]$, the rank $\delta$ of $P:W_0\times W_1\to \tfrac1p\mathbf Z/\mathbf Z$ satisfies $\kappa=g+\delta$. Indeed $V[p]=\Pi_1(W_0)$, because if $p\Pi_1(x)=0$ then $\Pi_1(px)=px=0$. Its intersection with the annihilator of $W_1$ in $L_1$ is exactly $S[p]$: that annihilator is $pL_1=S$, and $V$ contains $S$. Taking the remaining rank proves the assertion. Using $p^2 S_U=j(S)$ and the already computed absolute order yields
+$$
+ \begin{split}
+   \dim_k (pS_U)[p]&=d+2g+2\delta,\\
+   \dim_k S_U[p]&=2pr-3d-2g-2\delta .
+ \end{split}                                                  \tag{4}
+$$
+
+The two $W_i$ here can be obtained using actual base $p$-cocycles. For such a pure field $C$, the $G(C/K)$-invariants in $\mathrm{Sel}_p(E/C)$ are exactly the restrictions of the base residual Selmer relaxed at its $|T|$ marks, by inflation-restriction (global elliptic invariants vanish). At a ramified mark all singular values are killed by the totally ramified degree $p$, the other direction is finite in $C$, and outside the marks no singular value is killed. The study and bad primes split. Poitou--Tate and the strictly protected dimension three give dimension $3+2|T|$ of this relaxed group. The invariant part of $M_C/p$ has dimension four, since $M_C$ is the three-dimensional trivial module plus the coaugmentation quotient for the cyclic group, by the whole point lattice. Thus the image of the invariant residual classes in $\Sha(E/C)[p]$ has dimension $2|T|-1$, one less than its total dimension $2|T|$. The missing class may be taken to be $\operatorname{res}_C X_{p^2}$ for a compatible divisible lift of the generator $X_p$ of the exact WC capitulation line. If it came from a base $p$-cocycle then the difference of the base WC classes would lie in the order-$p$ restriction kernel, which is impossible after multiplication by $p$. This missing direction is divisible over $C$. Therefore the actual relaxed $p$-cocycles do span the full finite quotient $W_i$. The number $\delta$ in (4) is their actual cross-support rank, with common lifts compared as above. The argument neither sets this rank to zero nor deduces the finiteness of the original usual Sha.

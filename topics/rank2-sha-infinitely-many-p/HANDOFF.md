@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:14:59 UTC，main 5641d9f3459e012407b5bd26fd4ce07938ad626f。
-私库：2026-11-30 23:14:59 UTC，main 9a3e1a25506affde5d56d874db49ce89f30e0af2。
+公开：2026-11-30 23:15:02 UTC，main d391bbef0482ddecfedf99b1f19cb246c402e119。
+私库：2026-11-30 23:15:02 UTC，main 702fbb8eb6d746cb50f4977e06a5305e4af0e213。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -40,7 +40,7 @@ n=p同一适深导子上，原整个w在旧标降一层成全usual，全部faith
 
 真实单/双/三分裂圈的整导数生成整个relaxed群环模，三保护槽精确交替矩阵[[0,0,y],[0,0,x],[-y,-x,0]]保留。原完整反向投影=y·unit·e；一般早行ann指数j，j≤1才给残余反向usual。新整深结论使用同一真实多标签松弛图、全部局部条件和有限加法群环顶系数，n=p新选导子给j=0；原选择始终Wsmall同场，不追溯替换旧导子。
 
-rank-two单圈的负分歧核与primitive transvection的正usual核不可混。已推593fb048保部分分歧精度；真正transvection单循环p^a域全WC核=Z/p^v⊕Z/p^(a−v)，均usual。强freeze小M/K的全usual核恰Z/p²·X1⊕Z/p·X2，阶等[M:K]。相对真实Kummer像=y·k[t]e⊕k·resX1；τ=res_U e非零usual，且在该M中存活。全U usual Sha有p²Θ=res corΘ及pSha(U)被G固定；Ω整行的有限补项不可删。这些等式尚无坏假设矛盾。
+rank-two负分歧核与transvection正usual核不可混；单循环p^a全WC核=Z/p^v⊕Z/p^(a−v)，小M/K全usual核=Z/p²X1⊕Z/pX2。原U的τ=res e非零usual且在M存活；j=0时它是原div的p²限制。Ω有限补项不可删。设d为基域可除余秩、g=dim S_K[p]、r为原标记数，真全平面给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K、I^p Sha(U)=0。所有混合C有同一WC源L及完整CT配对；两pure源的真实交叉秩δ给dim(pS_U)[p]=d+2g+2δ、dim S_U[p]=2pr−3d−2g−2δ。
 
 ## 其它未闭输入
 
@@ -59,3 +59,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [signed-brauer](results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。
 
 [r1082-actual-two-lift-difference](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。
+
+[old-common-cassels-tate](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。
