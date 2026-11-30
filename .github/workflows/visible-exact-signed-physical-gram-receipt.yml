@@ -1,0 +1,43 @@
+name: Receive all signed physical Gram slabs and the actual gate
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-exact-signed-physical-gram-receipt.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receive-root:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          show-progress: false
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_signed_physical_gram_log_receipt.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_sparse_physical_lag_log_receipt.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_cayley_volume_log_receipt.py
+            /.github/workflows/visible-exact-signed-physical-gram-receipt.yml
+      - name: Verify the original governing files and actual receiver
+        run: |
+          before=$(git rev-parse HEAD)
+          git pull --quiet --rebase origin main
+          after=$(git rev-parse HEAD)
+          echo "$before $after"
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git fetch --quiet --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git diff --exit-code "$GITHUB_SHA" HEAD -- topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_sparse_physical_lag_log_receipt.py topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_signed_physical_gram_log_receipt.py topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_cayley_volume_log_receipt.py .github/workflows/visible-exact-signed-physical-gram-receipt.yml
+      - name: Read all 16 original radial slabs and reassemble their 18 complete comparisons
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_signed_physical_gram_log_receipt.py

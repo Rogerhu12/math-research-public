@@ -143,3 +143,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:35:01 UTC — R222
 
 根全审ASQ28/GSW原同一normalizer与strip，特别核Q I M_F Q bandwidth≤192、distance193时Id和一次项准确0、完整二次以后Neumann尾及P_D在全逆之后；真实c<1.013由p'>.9749精确付。新BigInt统一240000000(4D)^5分母独立核所有97:8191，near=[1,1,1,1,34,6,4]全过；120项正Taylor/192bit有向root核18个12位上包逐项与表吻合、全joint<.610102478818。R211两原高输入screen沿用已登记证书不重算。该改善仍未过5.5，也非全PDE/∞Schur。 规则核于c60b3c0efd853fb4156004fa6551b48f3ecb2193，root/topic两blob无变。
+
+### 2026-11-30 10:35:43 UTC — R217 complete read-only receipt
+
+科学首次46398932426/1 job141780032707已success。根逐字审reader与workflow，16×18原canonical/prefix/符号两域/中心与disk误差逐项全收；全部原有理组合、实际minimum和整门重组核验，R222新费只引用本次已主审3bdc4e175fdfe102ab4e19bf43c3624a2bd270cf。日志读取不重Gram/原producer。规则核于ff060e80fb4825ecfbde7c96ff83f7c8ac49ac1c无变。
