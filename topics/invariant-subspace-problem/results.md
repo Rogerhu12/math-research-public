@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通恢复／整个 Gamma 零面的两参数真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)。保完整P0/Gamma/Delta及奇偶恢复误差，D由真Delta恢复、K自由；真实PB/EB常数闭6x−5面，再用实际P2/3恢复自由平方V。全十五原值保留，八剩余来源K度≤4，无chi/D−1/未知头逆；未称Gamma0空，0数学执行。
+
 - **纯普通呈示／倒 L 坐标的首一十次与完整原方程** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md)。同y=a/L把本原Φ15变为全基环首一qy10，完整Xi/Eell/Eeta回返；三个其它真源给固定10×30呈示。全部27、六mean、同M/δ/λ及旧支持逐项恢复，Uy^12只清原值，不代最终cofactor分母；未称空，0数学执行。
 
 - **纯普通有限性／本原 P15 与整个 theta 核心长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md)。全六个有序根基及原位置长度≤16给B长度≤96；真Φ15的旧单位评价支付完整系数理想，保全部零头/幂零的有限普通Weierstrass步骤给整个theta商长度≤960。真实lambda三次环境≤2880且gamma_w自由，未称空，0数学执行。

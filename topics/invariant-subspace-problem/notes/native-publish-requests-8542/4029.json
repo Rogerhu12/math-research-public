@@ -1,0 +1,32 @@
+{
+  "number": 4029,
+  "message": "ISP 4029: recover the entire Gamma-zero face with two original parameters",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-Gamma0-recovery-4029-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-Gamma0-recovery-4029-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4029整Γ0两参数/八真源已恢复，FIRST全根审待登记；4028同y完整27/六mean；4022 HBx0 Λ/切向；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5与4+1已整闭，原3+2的p0整C43闭，4016整t0全C39闭付t并由真Δt给Δ入I，4020整v=p闭付一般v−p。现[4029整Γ0的两参数原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)由P0/Γ的全部普通差给p=x/9、A=2x(3x−1)/9等，旧两头覆盖付R2；真Δ给D=xN3/[2(3x−1)R2]且K自由。6x−5整零面由真实PB/EB常数−47440953/10628820直接闭；真实P2/3给VΓ，保全部偶/奇/ε/Δ原错误和自由t²VΓ，系数环只反x,c,3x−1,R2,6x−5。全15先形成，7恢复零后8真源K≤4，Γ0仍未称空。新的854行源/463行输入已全文根审、0执行，待唯一120s/1GiB/135 FIRST；同Γ非零x/γ/D及J0边界新纯输入待逐条核推。旧C29/C65/泛域等资源尾全部冻结，不能换名重跑；其它分拆和普通ISP仍开放。"
+    ]
+  ],
+  "indexEntry": "- **纯普通恢复／整个 Gamma 零面的两参数真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)。保完整P0/Gamma/Delta及奇偶恢复误差，D由真Delta恢复、K自由；真实PB/EB常数闭6x−5面，再用实际P2/3恢复自由平方V。全十五原值保留，八剩余来源K度≤4，无chi/D−1/未知头逆；未称Gamma0空，0数学执行。",
+  "logLines": [
+    "4029纯稿2c57cf06763787f06a1e160a51cfd71c5c658521/11278B/416拆行/SHA2565375079b971f761801b8da25cdf825bff4e2bb701d7f0c758c33ab1a7e6d98f7根全文核；0程序/导入/试跑。",
+    "P0和Gamma完整四坐标差给p=x/9、A=2xg/9等，原p/A支付x/g，已刊两头cover支付R2。Delta完整−AGammaK项保留后，D=xN3/(2gR2)，K自由；完整奇epsilon和偶E0/N0符号逐项保。",
+    "6x−5面真实PB/EB组合直接给−47440953/10628820非零常数，根逐项核所有恢复分数；实际P2/3的CV=c(v−p)已付后恢复VΓ，不反其K头、chi、D−1或1−x。自由t²VΓ先保V0，全部15原源/7恢复零/8实际K来源精确。",
+    "新的固定8源QQ(x)[K] FIRST源码854行/输入463行已完整根静审，尚0调用；将以真实4016 t单位支付目标Vnum，未知QQ(x)清算因子全保。不得把本纯恢复记为Gamma0闭，也未动旧冻结尾。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md",
+      "blob": "2c57cf06763787f06a1e160a51cfd71c5c658521",
+      "sha256": "5375079b971f761801b8da25cdf825bff4e2bb701d7f0c758c33ab1a7e6d98f7"
+    }
+  ]
+}
