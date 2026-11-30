@@ -18,7 +18,11 @@ B,D=N.B,N.design
 
 def parent(o):
     rr=json.loads((o.spectral_work/"actual-torus-spectral-96.json").read_text())
-    specs=[s for s in parents.CASES.values() if s["target"]==rr["target"]]
+    r369=dict(target="a3da69d008d0f6f31853d2bfd80c97c4ae172b3c807f377be13211c364ff0275",
+              reference="ea9ab70077db87f0fec4ad2b83ca194adde3abf8fd40f7ef3a0f34f7ca86c1bd",
+              spectral="8ec5e27e9e40e5d7459933f91324b238561410b75c52821f774e4183f71d8a76",
+              spectral_coefficient="e1df6cff8acf9a581b14a879cac77349737686dca80017e92a283ef3e1d8c57b")
+    specs=[s for s in (*parents.CASES.values(),r369) if s["target"]==rr["target"]]
     if not rr["all_five_geometry_and_decrease"]:
         raise ValueError("The starting position did not pass its five physical comparisons")
     if specs:
