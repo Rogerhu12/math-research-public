@@ -29,7 +29,7 @@ jobs:
           import datetime,json,os,re,subprocess
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
-          EXPECTED={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18',TOPIC+'/README.md':'d0432faff569c8e9af7ed4809847e12880976c11'}
+          EXPECTED={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18',TOPIC+'/README.md':'ac6f84d696837052e20eeac5c4cf3b1d1f1e01f7'}
           PRIVATE='1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a'
           def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
           base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
@@ -65,9 +65,12 @@ jobs:
             after=git(public,'rev-parse','HEAD')
             blobs={p:git(public,'rev-parse','HEAD:'+p) for p in EXPECTED}
             pubtime=utc()
+            row={'before':before,'after_actual_pull':after,'public_utc':pubtime,'public_readme_blobs':blobs}
+            report['rounds'].append(row)
             if blobs!=EXPECTED:raise ValueError('Public README changed; read the actual diff before publishing')
             git(private,'pull','--rebase','--no-autostash','origin','main')
             phead=git(private,'rev-parse','HEAD');pblob=git(private,'rev-parse','HEAD:README.md');ptime=utc()
+            row.update(private_after_actual_pull=phead,private_utc=ptime,private_root_blob=pblob)
             if pblob!=PRIVATE:raise ValueError('Private root README changed; read its actual private diff before publishing')
             rows=[l for l in (private/'QUEUE.md').read_text().splitlines() if l.lstrip().startswith('|') and 'visible-flex-new-mechanism' in l]
             if len(rows)!=1 or '进行中' not in rows[0] or 'Astra-new-mechanism-8cdb3418-20261128' not in rows[0]:raise ValueError('Queue no longer records this ongoing session')
@@ -77,11 +80,10 @@ jobs:
             if n!=1:raise ValueError('Public pull sentence missing')
             content,n=re.subn(r'私库最近实际终端 pull 为 \*\*[^*\n]+\*\*',
                 '私库最近实际终端 pull 为 **'+ptime+' / '+phead+'**',content,count=1)
-            if n!=1 or len(content.encode())>=10000:raise ValueError('Handoff private record missing or faithful archive required')
+            if n!=1 or len(content.encode())>=10000:raise ValueError('Handoff private record missing or 10KB limit exceeded')
             h.write_text(content);git(public,'add','--',TOPIC+'/HANDOFF.md')
             if run(public,'diff','--cached','--quiet',check=False).returncode:git(public,'commit','-m','Record actual Actions terminal pulls and unchanged rules')
-            row={'before':before,'after_actual_pull':after,'public_utc':pubtime,'public_readme_blobs':blobs,'private_after_actual_pull':phead,'private_utc':ptime,'private_root_blob':pblob,'queue_current_session_ongoing':True}
-            report['rounds'].append(row)
+            row['queue_current_session_ongoing']=True
             p=run(public,'push','origin','HEAD:main',check=False)
             if p.returncode==0:
              report.update(pushed=True,pushed_commit=git(public,'rev-parse','HEAD'));break
