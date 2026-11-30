@@ -30,10 +30,11 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，$E(3)$�
 
 [完整Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)有原腰解析精确g正宽初领、首项修正和任意幅保自旋球扭；不授完整肩。H23 run46485032592从真48构造完整两折翼及其XYZ修复。后继以真实Cauchy全腰/有限球扭、完整端矩和共同Cartesian原函数推进，并用新δmat两端导；所有原物理谱峰保留。整体同g、曲率/双序球和材料幅度仍开。
 
-## R940B：原B固定g与实际邻条
+## R940B：原B固定g，真11空间3图
 
 [真9袖片](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md)：run46480009836从7加2至9空间3图，158821076306ns；官档15406483707/SHA3f6d3eec…。独119×269 η.2526861320，D10.242891829、κτ.874831225。旧宏3.17547935不等于新δmat。
-run46483652941从真实两组12袖恢复，10/14条相邻整纬SO(3)/位置/相位接合及新峰角窗，末127×281；其实际返回另记，不能重放旧7作新步。[完整可展袖](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)只授原全正角lift内公式，全部六迹及变D误差须实取。
+[真实第十一空间体](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md)：run46483652941/job142077337736从9加2至11空间3图；996130603290新ns，官档15408949691/19188310B/SHAced85b5d…。独127×281/47489标签η.24367692828047716，RMS.1924881743731961，峰(2.4246031746031744,4.656399314871602)；D10.242913910879034、κτ.8748452197231259、有限球4.440892098500626e−16。旧未配准宏3.1753644623341297、伙伴+.17355387954668355只记旧规则，新δmat与δE未测。保真实两组邻条系数及原固定g，后继从该11体和新谱峰继续。
+[完整可展袖](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)保其原全正角lift前提，全部六迹与变D误差实取。
 
 原.37只是未选择的材料提案；原单体相位律换非轴对称g仍受R892/R923的全相位必要界，不能假称新g已解决。另开真实F_t时间空间场时须明确一次选定g、真F0及新增时间方向。新入口去除旧held/grip/partner接受门，原物理曲率/全序球仍保。
 

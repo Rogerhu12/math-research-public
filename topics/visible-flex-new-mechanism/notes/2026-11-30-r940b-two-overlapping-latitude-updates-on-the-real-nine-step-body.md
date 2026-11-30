@@ -1,0 +1,9 @@
+# R940B two accepted neighboring-latitude changes on the nine-update surface
+
+The solver retained two spatial changes under the original B material. The physical surface now includes eleven accepted spatial updates. The three earlier material chart updates were reused. On the last comparison rule the maximum relative three-component metric error was 0.24368106374460186. The separate 127 by 281 rule evaluated 47,489 material labels, including the caps. Its maximum was 0.24367692828047716 at tube coordinates $(2.4246031746031744,4.656399314871602)$ and its RMS was 0.1924881743731961. The previous nine-update body had a maximum of 0.2526861320 on its own held-out rule.
+
+The final finite geometric evaluation returned diameter 10.242913910879034, radius 1.0242913910879035, maximum absolute principal curvature times radius 0.8748452197231259, and the historical unregistered cross-phase displacement 3.1753644623341297. The partner margin was 0.17355387954668355. The largest squared signed rolling-ball violation on the finite clouds was $4.440892098500626\times10^{-16}$. These comparisons leave the continuous fixed-metric and rolling-ball requirements open.
+
+Public [run 46483652941](https://github.com/Rogerhu12/math-research-public/actions/runs/46483652941), job 142077337736, used 996,130,603,290 new exclusive scientific nanoseconds. The official state artifact 15408949691 is 19,188,310 bytes, SHA-256 `ced85b5d51149d72493c26f6213aee6e4389381300bfb34d2dad396eb2fb389e`. Both accepted coefficient lists and their actual local and neighboring donor fields are saved for the next spatial problem.
+
+The revised material-correspondence amplitude $\delta_{\rm mat}$, minimized over both components of $E(3)$, was not measured by this run. The displacement above and the partner test record the earlier acceptance rule; neither certifies the revised amplitude or $\delta_E>0$.
