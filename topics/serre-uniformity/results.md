@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原范数圆的短增广关系与增长谱（已证明必要下界）**：[R1466](results/R1466-original-norm-circles-short-augmented-relations-and-spectrum.md)同原𝒜_t=∏_(Nv=t)u_v（±计二）降全实循环J、[J:Q]=p−1，pth根亦降J。圆加法能量≤3(p+1)²及Norm一频轨给均匀Fourier O(p^3/4)，矩形误差O(p^3/4log²p)；仅删O(1)异常圆避对数奇点，原圆均值误差O_d(p^31/32log³p)。增广零的非零整数pth关系须ℓ¹>c_dlogp，U²−1乘积公式保有限/实坏位总高度。每个l|p−1分别迫≫logp条l-primary满阶Norm角色，与R1465忠实谱不交；不保证同一组全满阶、指定两低权或全Zsplit。
+
 - **原单挠因子短关系与忠实Cartan谱（已证明必要下界）**：[R1465](results/R1465-original-torsion-factor-height-gap-and-faithful-Cartan-spectrum.md)同原B_p=Z^p>1的u_v=(A−X(V_v))/(2−X(V_v))均虚单位；一个原ℓ的共轭位逐标签独占，故任意非零整数乘积非根单位。固定7的一个K位Frob及逆元处理给所有非根U∈D高度≥((log7)/2−log2)/8；单挠因子高度有界，真pth关系ℓ¹≥c_dp。子集计数给rank≫p；整数筛子E=∏_(l|m)(1−g^(m/l))、不交支集及2^ω(m)=p^o(1)给≥p^(1−o(1))个忠实Δ角色。f_v同界，不保证指定harmonic角色或全M在Z分裂，不与单位秩臆比。
 
 - **原Dixon全谱Euler与反序第四行（已证明）**：[R1464](results/R1464-original-Dixon-infinity-Euler-spectrum-and-reversed-fourth-row.md)用原Dixon u=θ/A^p、D₀u=−1及A/C→−1支的全主部，付Σh_(j−i)π_i/(3(j−i)+1)=(1+3λ∂λ)q_j。负−2→1与正1→−2系数均零，PP严格交换T；[u,T]=3D₀²及PP(D₀²C²)=−TC锁全谱。反序第四行恰4q′_N(0)，所有1+3l为单位，故同零重数，不能当独立新门。
