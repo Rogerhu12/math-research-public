@@ -215,3 +215,6 @@
 
 
 **R1082：两张真symplectic-frame上的完整首导已证明**：全basis/common-scalar的Cartesian transfer仅除m=(q−1)/p单位，det分量及SL₂平方类精确给−½Σ_{ε=1,e}Σ(i−j)Iij(ε)。q≡3 mod4可取P±Q；两个θ完整一阶槽与389两箭头均保，原p有限平面不变。尚未给真三杯非零。 [完整证明](results/R1082-two-symplectic-frame-good-prime-first-derivative.md)。
+
+
+**R1082：原完整首导的两个非平凡加性坐标已证明**：真q-complement torsor的e_n只除q单位；完整p轨给K0=H0=0，原augmentation给K1+K−1=0，故全部log-Gauss carry真消。Uq(1)〈a,bq(Frr²)〉=(H1+H−1)/2，保两θ槽、两389箭头与原有限平面；两加性局部系统的存在不证明该全域和非零。 [完整证明](results/R1082-two-additive-whittaker-coordinates-of-original-derivative.md)。
