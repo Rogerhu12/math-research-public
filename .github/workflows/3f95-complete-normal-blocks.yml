@@ -1,0 +1,46 @@
+name: 3f95 actual complete metric normal blocks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-queue/3f95-complete-normal-block-trigger.txt
+permissions:
+  contents: write
+concurrency:
+  group: 3f95-actual-complete-normal-blocks
+  cancel-in-progress: false
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      BLIS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12.16"
+      - name: Frozen source and numerical libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp -a topics/visible-flexible-closed-surface/scripts "$RUNNER_TEMP/science"
+          python -m venv "$RUNNER_TEMP/numerics"
+          "$RUNNER_TEMP/numerics/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          "$RUNNER_TEMP/numerics/bin/python" -m py_compile "$RUNNER_TEMP/science/3f95_root_complete_spacetime_block_preconditioner.py" "$RUNNER_TEMP/science/3f95_root_complete_spacetime_block_run.py"
+      - name: Exact original-J blocks and actual linear convergence comparison
+        env:
+          PUBLIC_WRITE_TOKEN: ${{ github.token }}
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/numerics/bin/python" -u "$RUNNER_TEMP/science/3f95_root_complete_spacetime_block_run.py" --source "$RUNNER_TEMP/science" --out "$RUNNER_TEMP/complete-normal-blocks"
