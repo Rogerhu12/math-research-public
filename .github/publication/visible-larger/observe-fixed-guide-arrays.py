@@ -1,4 +1,4 @@
-"""Read-only full references of twelve completed fixed-guide diagnostics; original publication58 log."""
+"""Read-only full references of thirty-three completed scientific tables; original publication59 log."""
 import json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,20 +7,16 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-out={"schema":"completed-surface-and-guide-tables-whole-current-reference-audit-v1","scope":"Read-only classification. No scientific file is changed, retired, reconstructed or deleted."}
-q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/141540908505/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+out={"schema":"thirtythree-complete-scientific-tables-whole-current-reference-audit-v1","scope":"Read-only classification. No scientific file is changed, retired, reconstructed or deleted."}
+q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/141555588003/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 if q.returncode==0:
-    out["publication58_original_log"]={"bytes":len(q.stdout),"sha256":p.sha(q.stdout)}
-    if len(q.stdout)<100000: out["publication58_original_log"].update(put(q.stdout))
-else: out["publication58_original_log"]={"returncode":q.returncode,"diagnostic":q.stderr.decode("utf8",errors="replace")}
-inp={"path":"control-only/r771-r774-uncorrected-chart-array-and-r766-derived-output-identities.json","bytes":12140,"git_blob_sha":"11df4341ac24c564b7532e10ec30c66932015a17","sha256":"5cdd0f241494e2988e74a445f5d8842aab0a77138c168f25932ea257ed4ecdc6"}
+    out["publication59_original_log"]={"bytes":len(q.stdout),"sha256":p.sha(q.stdout)}
+    if len(q.stdout)<100000: out["publication59_original_log"].update(put(q.stdout))
+else: out["publication59_original_log"]={"returncode":q.returncode,"diagnostic":q.stderr.decode("utf8",errors="replace")}
+inp={"path":"control-only/next-33-complete-row-tables-for-full-reference-audit.json","bytes":20356,"git_blob_sha":"cd83b79b4298d2cecf289aabcbf1e751bcd5f418","sha256":"3107a3e2817f25a92692788f3dfb539b981d09cbb7b6166fc5c41be805ca6685"}
 manifest=json.loads(p.source(inp))
-targets=[r for g in manifest["groups"][:2] for r in g["paths"]]
-extra_desc={"path":"control-only/r766-twelve-post-fit-finite-surface-table-candidates.json","bytes":6081,"git_blob_sha":"d3ee52a22b6d84e9614a20e57a09c1a6efbe89aa","sha256":"71bed935bddd75e5a3d1be4d314aa821fec3e612c12c8cdd07edef5e738f6ded"}
-extra=json.loads(p.source(extra_desc))
-targets.extend([r[0],r[1],r[3],r[4],"R766",str(i),[]] for i,r in enumerate(extra["rows"]))
-out["additional_original_classification"]=extra_desc
-if len(targets)!=24 or sum(r[1] for r in targets)!=1077279: raise ValueError("complete twenty-four original group")
+targets=manifest["rows"]
+if len(targets)!=33 or sum(r[1] for r in targets)!=1005987: raise ValueError("complete thirty-three original group")
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
