@@ -159,7 +159,7 @@ def main():
     if o.fixture or not(o.manifest and o.work and o.out):p.error("The marked physical continuation needs its selected parent's own manifest")
     import hashlib
     basefile=HERE/"3f95_strong_marked_ring_continuation.py"
-    expected="3b984c6fddcf343e9432edc6162b71a08773676e3c8c431dfd9caf8faff046ae"
+    expected="502f69609332635d1092679ba33447827e9926f90eba828e75ee41a37cfc06a6"
     if hashlib.sha256(basefile.read_bytes()).hexdigest()!=expected:raise ArithmeticError("Changed underlying marked whole-space consumer")
     sp=importlib.util.spec_from_file_location("marked",basefile);base=importlib.util.module_from_spec(sp);sp.loader.exec_module(base)
     before=base.columns

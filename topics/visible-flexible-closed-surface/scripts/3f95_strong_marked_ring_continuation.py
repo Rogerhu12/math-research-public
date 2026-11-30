@@ -207,7 +207,7 @@ def stage(current,folder,exchanges):
         data=json.loads(result.read_text())
         if (data["complete_fixed_metric"]!=spec["complete_metric_SHA256"] or data["complete_family"]!=arm.family_id(S,inp,path)
              or data["physical_sha"]!=S.digest(path)):raise ArithmeticError("Wrong physical or complete target identity")
-        accepted=dict(scope="complete independent-grid decrease" if whole else "exterior decrease with the complete grid no worse",
+        accepted=dict(scope="canonical and union grid maxima decrease" if whole else "exterior grid decreases; nominal canonical and union maxima rise by at most 1e-15",
                       raw_counts=raw_ids,previous=meta["physical_sha"],position=S.digest(path),frozen=F.ids[2],
                       complete_fixed_metric=data["complete_fixed_metric"],complete_family=data["complete_family"],
                       chart=F.positive_chart,controls=controls,regional_multipliers=[left.hex(),right.hex()],
