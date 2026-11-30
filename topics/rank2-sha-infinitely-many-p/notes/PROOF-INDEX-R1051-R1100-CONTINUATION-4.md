@@ -129,3 +129,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原始p² Hecke包含全部循环商及一个E[p]回边。相对椭圆群律的差由Q有理二变量函数给出。规范微分的全部极项只读原CM质量；实际像上的未求导函数可逐位回收。 [完整证明](../results/R1082-universal-hecke-miller-and-complete-supersingular-carry.md)。
 
 已证明：每个原未分歧标的p(p+1)个循环目标组成Eisenstein分支，和唯一回边的整合同理想恰为(p)。两分支交数除以实际回边导数后，恢复原CM坐标；带原四元数截面的全和给出g′137/p²模p。 [完整证明](../results/R1082-marked-second-hecke-isogeny-and-weight-four-intersection.md)。
+
+已证明：在 Fp[C_n²] 上剥去单位双曲对，原有符号 Morgan–Smith 读数确定整个奇异矩阵的正规形。两条 n−2 阶源的新惯性为 −N_t、−N_s，混合差分处处 usual。 [完整证明](../results/R1084-exact-alternating-matrix-and-high-mixed-heegner-jets.md)。
