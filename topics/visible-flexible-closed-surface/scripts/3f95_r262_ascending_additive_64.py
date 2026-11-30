@@ -34,7 +34,7 @@ def save_increment(path,x,meta,origin):
             additive_base_coefficient=origin["coefficient"])
 
 
-def candidate_directions(models,jets,observations,windows):
+def candidate_directions(models,jets,observations,windows,selected=None):
     spans,modes=SPACE
     channels=3*modes+2
     rows=np.unique(np.concatenate([compact.support_rows(fixed,spans,a,b) for a,b in windows]))
@@ -44,6 +44,9 @@ def candidate_directions(models,jets,observations,windows):
     peak=max(q["gram"] for q in observations)
     scales=[peak/q["gram"] for q in observations]
     for limit in (6,modes):
+        prefix=f"overlay-{limit}-"
+        if selected is not None and not selected.startswith(prefix):continue
+        wanted=selected[len(prefix):] if selected else None
         count=3*limit+2
         active=(channels*rows[:,None]+np.arange(count)).ravel()
         local=[]
@@ -57,14 +60,46 @@ def candidate_directions(models,jets,observations,windows):
         jac=np.concatenate([v*s for (_,v),s in zip(packs,scales,strict=True)])
         del packs
         base=SimpleNamespace(physical=lambda m,_:m["original_jets"])
-        choices,_=curvature.directions(base,local,np.zeros(len(active)),observations,raw,jac,True)
-        choices.extend([("spectral",fixed.exchange(raw,jac,peak)),("rms22",fixed.propose(raw,jac,peak,22))])
+        choices=[]
+        if wanted is None or wanted.startswith("curvature"):
+            choices,_=curvature.directions(base,local,np.zeros(len(active)),observations,raw,jac,True)
+        if wanted in (None,"spectral"):choices.append(("spectral",fixed.exchange(raw,jac,peak)))
+        if wanted in (None,"rms22"):choices.append(("rms22",fixed.propose(raw,jac,peak,22)))
         for name,d in choices:
-            if d is None:continue
+            if d is None or (wanted is not None and name!=wanted):continue
             delta=np.zeros((spans-1)*channels)
             delta[active]=d
             yield f"overlay-{limit}-{name}",delta
 
+
+
+def controls(path,origin):
+    if path is None:return []
+    record=json.loads(path.read_bytes())
+    if (record.get("scheme")!="actual-additive64-selected-directions-v1" or
+        record["target"]!=nested.TARGET or record["base"]!=origin["field"] or
+        record["base_coefficient"]!=origin["coefficient"] or not record["rows"]):
+        raise ValueError("The actual parent does not match the supplied scalar recipe")
+    ancestor=origin["field"]
+    for i,row in enumerate(record["rows"],1):
+        if (row["step"]!=i or row["parent"]!=ancestor or not 0<float(row["line"])<=1
+            or len(row["field"])!=64 or len(row["coefficient"])!=64):
+            raise ValueError("The selected physical scalar controls do not form a lineage")
+        ancestor=row["field"]
+    return record["rows"]
+
+
+def exact_control_trial(models,x,jets,obs,direction,alpha):
+    y=x+alpha*direction
+    fresh=[fixed.observation(m,fixed.physical(m,y)) for m in models]
+    for model,j,old,new in zip(models,jets,obs,fresh,strict=True):
+        dv=quad.delta_jets(model,direction)
+        c,b,q=quad.coefficients(model,j,dv)
+        predicted=float(fixed.op(c+alpha*(b+alpha*q)).max())
+        if (new["violation"] or abs(predicted-new["gram"])>1e-12 or
+            new["gram"]>=old["gram"]*(1-quad.GAIN)):
+            raise ArithmeticError("A retained scalar trial did not pass its original exact quadratic and nonlinear physical gates")
+    return max(q["gram"] for q in fresh),alpha,y,fresh
 
 def run(o):
     o.out.mkdir(parents=True,exist_ok=False)
@@ -86,40 +121,58 @@ def run(o):
     for model,original in zip(models,original_jets,strict=True):
         if not all(np.array_equal(v,w) for v,w in zip(fixed.physical(model,x),original,strict=True)):
             raise ArithmeticError("The full base six jets changed on opening the new position group")
+    recipe=controls(o.replay_recipe,origin)
     i=0
     parent=origin["field"]
     history=[]
-    for step in range(1,o.steps+1):
+    for step in range(1,len(recipe)+o.steps+1):
+        saved=recipe[step-1] if step<=len(recipe) else None
         jets=[fixed.physical(m,x) for m in models]
         obs=[fixed.observation(m,j) for m,j in zip(models,jets,strict=True)]
         windows,coverage=compact.interior_supports(fixed,models,jets,obs,SPACE[0])
         source.emit("actual_additive_crown_windows",step=step,base=origin["field"],parent=parent,
                     windows=[[str(a),str(b)] for a,b in windows],**coverage)
-        if not windows:break
+        if not windows:
+            if saved:raise ValueError("The recorded physical windows cannot be recovered")
+            break
         choices=[]
-        for name,direction in candidate_directions(models,jets,obs,windows):
-            candidate=quad.trial_on_direction(models,x,jets,obs,direction)
+        for name,direction in candidate_directions(models,jets,obs,windows,saved["strategy"] if saved else None):
+            candidate=(exact_control_trial(models,x,jets,obs,direction,float(saved["line"])) if saved else
+                       quad.trial_on_direction(models,x,jets,obs,direction))
             if candidate is not None:choices.append((*candidate,name))
-        if not choices:break
+        if not choices:
+            if saved:raise ArithmeticError("The selected direction could not be regenerated")
+            break
         _,alpha,x,obs,name=min(choices,key=lambda a:a[0])
         archive=o.out/f"actual-additive64-{step:03d}.npz"
         save_increment(archive,x,meta,origin)
         row=dict(parent=parent,field=quad.digest(archive),coefficient=source.digest(x),target=nested.TARGET,
                  strategy=name,line=alpha,observations=obs,space=list(SPACE),step=step,path=archive.name)
+        if saved and any(row[k]!=saved[k] for k in ("step","parent","strategy","line","field","coefficient")):
+            raise ArithmeticError(("The actual scalar-control replay changed the coefficient or archive",step,row["field"],saved["field"]))
         source.emit("actual_additive_crown_accepted",**row)
         history.append(row);parent=row["field"];i=step
     record=dict(base=origin["field"],base_coefficient=origin["coefficient"],base_path=str(path.resolve()),
                 initial_8=initial,base_observations=original_observations,base_six_jet_sha=original_digests,
-                target=nested.TARGET,history=history,accepted=i,source=quad.digest(Path(__file__)))
+                target=nested.TARGET,history=history,accepted=i,source=quad.digest(Path(__file__)),
+                verified_recipe=quad.digest(o.replay_recipe) if o.replay_recipe else None,
+                replayed_steps=len(recipe),new_steps=i-len(recipe))
     dest=o.out/"additive-receipt.json"
     dest.write_text(json.dumps(record,allow_nan=False,separators=(",",":"))+"\n")
-    source.emit("actual_additive_crown_terminal",base=origin["field"],steps=i,field=parent,receipt=quad.digest(dest))
+    control_path=o.out/"selected-directions.json"
+    small=dict(scheme="actual-additive64-selected-directions-v1",target=nested.TARGET,
+               base=origin["field"],base_coefficient=origin["coefficient"],
+               rows=[{k:r[k] for k in ("step","parent","strategy","line","field","coefficient")} for r in history])
+    control_path.write_text(json.dumps(small,allow_nan=False,separators=(",",":"))+"\n")
+    source.emit("actual_additive_crown_terminal",base=origin["field"],steps=i,field=parent,
+                receipt=quad.digest(dest),selected_scalar_recipe=quad.digest(control_path))
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("manifest","warm","report","out"):p.add_argument("--"+k,type=Path,required=True)
-    p.add_argument("--steps",type=int,default=12)
+    p.add_argument("--steps",type=int,default=12,help="Additional new physical optimization steps after any exact replay")
+    p.add_argument("--replay-recipe",type=Path,help="Small controls with original per-step source and coefficient SHA values")
     args=p.parse_args()
-    if args.steps<1:p.error("At least one physical trial is required")
+    if args.steps<0 or (args.steps==0 and not args.replay_recipe):p.error("Specify a selected exact replay or at least one new physical step")
     run(args)
