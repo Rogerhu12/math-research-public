@@ -161,7 +161,7 @@ Astra-exact-e4c2051d-20261130；QUEUE进行中。1–8及本次压缩前完整op
 
 POSALL原全正频/独立mean/96even/∞stable/真Robin及准入selectedheight已逆，ROOTCHARTS和RAW96保wholehigh真换行。R164/R162付完整自然H−1/6→H1/6正图coercive onto、逆<61375及纯F的WPL152.406970。**Cphys≤5.5、全部high反馈的96×96物理腰Schur未付**；ASQ28既成whole1.1994e259/false不称奇异。R154仅付真五自由负根消元，正selected约束仍在。R155完整128 trial finite Schur S>.00013648315，四块各≤3e−6或8e−6仍须实际后验；R158付selectedheight整次回授，R161实端D/mean/B和指定T，统一七次Lagrange的F/T及>128反馈继续。新真根双侧全128后验已发布，未填门。
 
-R151/R159真(1−t)残差支，g_b≠0；三低门为charged体预算8e−4、端A³9e−10、cutγA0≤1e−9/128，高cut/导数紧性自动付。R168实付J(g_b)≤1.149889912e−8，固定height线性WPL<3.958e−7；真实支t=1仍须以同全even/mean/Robin/height的实际强Newton方向支付三门。所有旧bridge false保。PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus；OPENSHAPE端口共值未知是否0，外域未接；HOLONOMYBRIDGE仅消一scalar余维。
+R151/R159真(1−t)残差支，g_b≠0；三低门为charged体预算8e−4、端A³9e−10、cutγA0≤1e−9/128，高cut/导数紧性自动付。R168实付J(g_b)≤1.149889912e−8，固定height线性WPL<3.958e−7；真实支t=1仍须以同全even/mean/Robin/height的实际强Newton方向支付三门。所有旧bridge false保。新signed强Newton全4656格/12模试探已发布，真DF至480模与全频纠正/独立mean/选高保，数值未预授。PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus；OPENSHAPE端口共值未知是否0，外域未接；HOLONOMYBRIDGE仅消一scalar余维。
 
 独立闭平极路线R152形式mean、R153真三阶metric设计、R157有限主特征四周期、R160 subprincipal实增益已付。R163真三次线性频率项c1=0，smooth内部principal+H1 compact moment修正、v0=0并保turn邻域不变。完整finite closed fixedmetric族、全返回逆、≥.05D held和全族reach仍待；三阶设计metric不能冒充沿族fixedmetric。RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
 
