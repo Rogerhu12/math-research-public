@@ -47,8 +47,10 @@ jobs:
             exit 1
           fi
           credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
-          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/toroidal-true-private"
-          git -C "$RUNNER_TEMP/toroidal-true-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          if ! { git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/toroidal-true-private" && git -C "$RUNNER_TEMP/toroidal-true-private" -c credential.helper="$credential" pull --quiet --rebase origin main; } >"$RUNNER_TEMP/3f95-private-pull.log" 2>&1; then
+            echo "Private main literal pull failed; the private diagnostic stays on this runner."
+            exit 1
+          fi
           git -C "$RUNNER_TEMP/toroidal-true-private" rev-parse HEAD HEAD:README.md
           expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
           actual=$(git -C "$RUNNER_TEMP/toroidal-true-private" rev-parse HEAD:README.md)
