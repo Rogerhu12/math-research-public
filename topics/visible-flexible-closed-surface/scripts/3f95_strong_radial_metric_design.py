@@ -155,6 +155,7 @@ def receipt_metric(meta,H,path):
     identity=dict(formula="D0(s)(identity + sum_j Bj5(t) Hj)D0(s), D0=positive diagonal square root of original 2d9 metric",
                   bridge_base=meta["frozen"],complete_base=meta["complete_fixed_metric"],coefficient_sha256=S.digest(path),
                   base_position=meta["physical_sha"],unchanged_complement="two actual c70 sleeves, two actual f674 disks, original R327 shoulders and shortened arms",
+                  reflected_bridge="pull back from upper via reflection in z=0, using the same outward s and angular u on both copies; shear changes sign in a signed axial coordinate",
                   derivatives="three clamped controls at each end, on the original material coordinates and closed seam identifications")
     return T.identifier(identity),identity
 
@@ -212,6 +213,7 @@ def run(o):
             if max(tested)>=max(parent_new)-2e-13 or tested[0]>=parent_new[0]-2e-13:continue
             ok,shape=B.owned_geometry(data,trial)
             if not ok:continue
+            last_parent=W
             W,H,dv0,du0,peaks=trial,new,dv,du,tested
             path=o.work/f"physical-{i:02d}.npz"
             with path.open("xb") as fp:np.savez_compressed(fp,coefficients=W)
@@ -236,11 +238,16 @@ def run(o):
         # The final closed object is the literal rounded even center plus
         # separate literal odd coefficients. Price this exact representation
         # again, independently of the design search's raw increment.
-        even,symmetric=B.old_space(W,field);odd=W-symmetric
-        ev,eu=D.delta((field.W+even)-field.W)
-        ov,ou=grid.delta(odd)
-        terminal,sites=grid.score(ev+ov,eu+ou,H)
-        report=B.verify_general(meta,inp,files,F.clock,W,dict(peaks=terminal,sites=sites,original_search_peaks=peaks,metric=frozen),folder)
+        def literal_score(add):
+            even,symmetric=B.old_space(add,field)
+            ev,eu=D.delta((field.W+even)-field.W)
+            ov,ou=grid.delta(add-symmetric)
+            return grid.score(ev+ov,eu+ou,H)
+        terminal,sites=literal_score(W)
+        prior,_=literal_score(last_parent)
+        improved=max(terminal)<max(prior)-2e-13 and terminal[0]<prior[0]-2e-13
+        report=B.verify_general(meta,inp,files,F.clock,W,dict(peaks=terminal,sites=sites,previous_on_final_metric=prior,
+            physical_same_target_grid_descent=improved,original_search_peaks=peaks,metric=frozen),folder)
         # Geometry is intrinsic to the physical surface and the arm/input
         # identity. Rebind the same geometric object to its genuinely new g.
         result=dict(complete_metric=frozen,physical_source_geometry=report,
