@@ -1,0 +1,27 @@
+# R940C. An exact reference with a broad free cap annulus and a constricted central sleeve
+
+The marked upper grip is the same physical graph over the disk of radius $1.13$, including the shallow relief and the three distinct identifying circles of R940B. The moving complement has a new fixed material. The upper terminal planar face reaches radius $1.66$ and the lower terminal radius remains $.32$. The upper radial enlargement leaves an annular width $.53$ between the grip and the start of the rounded shoulder. This input permits the upper terminal bending and the whole lower pose to be selected afresh.
+
+Put $L=6.5$, $u=t/L$, $f=\sin^4(\pi u)$, $S_7(u)=35u^4-84u^5+70u^6-20u^7$. On the entire central sleeve prescribe
+$$
+ D(t)=2.37+\tfrac12(1-S_7(u))-.90f,
+ \qquad v(t)=1+f/20,
+ \qquad m(t)=\sqrt{v(t)^2+D'(t)^2},
+ \qquad g=m^2dt^2+D^2dp^2 .
+$$
+There are no material parameters to optimize in this definition. The upper rounded cap uses the exact R940B meridian with $.50$ added to its cylindrical radius at every point. The lower rounded meridian is the original R940B meridian. For the upper flat part use the Euclidean polar metric through the full annulus $1.13\le r\le1.66$. For both rounded caps use the radial and angular squared speeds of their specified meridians. The fixed marked disk retains its true metric. The lower flat disk is Euclidean. Angular labels have period $2\pi$ with the same sign on both end circles as on the sleeve.
+
+A complete reference immersion is explicit. Set $Z(t)=-\int_0^t v(x)dx$ and $X(t,p)=(D(t)\cos p,D(t)\sin p,Z(t))$. Since $X_t\cdot X_p=0$, $|X_p|=D$, $|X_t|=m$, it realizes this one metric exactly. Put the upper shoulder at axial position zero and the lower shoulder at $Z(L)$. The two cap formulas above attach there. At both ends $D'=D''=v'=0$, $v=1$, so the position, inward unit axial tangent and the full radial and mixed second traces agree with the R940B shoulder joins in the same signed axial material coordinates. Adding a constant to the upper radius adds exactly $.50\,e(p)$ to its parametrization, including its first and second angular derivatives. At its terminal circle the planar annulus uses physical radius $1.66$. All joins are $C^2$ in the previously registered charts. The polar centers use the original Cartesian charts. Each meridian cap is the same simple monotone arc as before. The sleeve has $Z'<0$ and $D\ge1.47$; the two caps lie on its two exterior axial sides. This yields a closed embedded sphere with the prescribed marked disk.
+
+On this reference, the maximum radius is at most $2.87$. The entire axial span is at most $L(1+3/160)+2(1.19+.05)+.002$, including the shallow upper relief and the three small marks. It follows that its whole diameter is less than $10.8$. The fixed planar antipodal grip points are distance $2.26$ apart. The reference passes the required grip-diameter inequality. Its moving complement is a surface of revolution. Under the time law $Q_{-\beta}X(t,p+\beta)$ its spatial image stays fixed, so this reference alone has zero held displacement. The reach of the spatially changed shapes must be checked at their own radius $.1D_0$.
+
+The central curvature distribution differs substantially from R940B. Writing $ds=m\,dt$, the total absolute curvature is $2\pi\operatorname{Var}(D_s)$ as in the normal-circle vector-area result. At $u=1/4$ and $3/4$ one has $f=1/4$, $v=81/80$, $S_7'=140(3/16)^3$, and
+$$
+ D'(L/4)=\frac{-70(3/16)^3-.90\pi}{L},\qquad
+ D'(3L/4)=\frac{-70(3/16)^3+.90\pi}{L}.
+$$
+Thus $D_s(L/4)<-.39$, $D_s(3L/4)>.33$, and $D_s=0$ at both ends. The complete sleeve has total absolute curvature greater than $2\pi\cdot 2(.39+.33)>9$. This supplies genuine latitude curvature for the new problem. It does not prescribe a normal-circle area for a changed shape, force macro displacement or imply a reach bound. The signed area identity and the three components of the new fixed metric remain independent requirements.
+
+For an explicit release on the wider planar annulus, choose a smooth angle $\alpha(x)$ equal to zero for $|x|\le1.14$. Let its right and left signed limits be $-b$ and $3b/4$ over width $.45$, with the monotone transition $S_5(z)=10z^3-15z^4+6z^5$ clamped to $[0,1]$. With $C'=\cos\alpha$, $S'=\sin\alpha$, $C(0)=S(0)=0$, the map $(x,y)\mapsto(C(x),y,S(x))$ preserves the full planar metric and fixes the grip pointwise. Its only possibly nonzero principal curvature is $\alpha'$, which has the same sign on the two active strips. It vanishes through the terminal clamped transitions. Extend the transformation in signed height $h$ using $(C(x)-h\sin\alpha,y,S(x)+h\cos\alpha)$, and blend it to the identity in the upper rounded cap before its tube end. This gives a particular $C^2$ space on which to solve. Its spatial metric on the shoulder and all its normal balls must be measured on that space. Any subsequently applied lower rigid pose, nonplanar modes, and material maps are likewise tested on the new fixed target.
+
+The time action uses the same negative ambient rotation and positive material angular shift on the complete moving complement and the identity on the marked grip. On the open planar buffer these two rotations cancel pointwise. Every sampled starting shape therefore specifies a closed family for the entire time circle; finite geometric values on it retain their spatial sampling scope. The three fixed identifying circles retain the R940B rigidity marking, while the macroscopic held displacement requires a separate actual witness away from the grip.

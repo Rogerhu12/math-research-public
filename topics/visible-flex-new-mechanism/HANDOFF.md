@@ -37,9 +37,11 @@ H11 [柱半径和共同角闭合](results/R935-a-cylindrical-radius-and-the-angu
 
 R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-curvature-peak.md)：run46424068826/job141866396490，0空间0图、111796249456ns，官档15379823676/1894177B/SHA3320e08d…。同一两步实体的47×137新网在(t,p)=(4.6630434783,3.1292097336)见κτ1.374774887，旧六格漏峰；η.326403，法圈49/65/89角RMS .798615/.797744/.797766。旧有限几何通过不可沿用。新后继恢复此真末态，加入51×149及99邻点，用两端真迹的共同C²空间替换修峰，再联合正二维径图、紧支撑环境XYZ场、法圈面积、两序全2π球及随同一真D更新的宏动支撑；接受和新费用待自然返回。
 
+**R940C 独立新材料**：[宽帽和收腰的精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)已证整C²闭嵌入、D<10.8/H直径2.26/宏动0；固定D=2.37+.5(1−S7)−.90sin⁴、v=1+sin⁴/20、m²=v²+D′²，中央绝对Gauss质量>9，扩大上自由平带至.53。首公开求解用原B实际位移作物理供体，C独立从0计数，13空间/4正角钟、12真种/4联合步、49×101留出；整新上帽、真实全2π双序球/本态D和宏动各实测。B新峰修复另行，不移用旧几何通过；C新接受/费待自然返。
+
 **R938，同半径1/2盘、rim1.37、Zt−1.30、S=.4、长15/4的g。** 69四步、旧702八步与各自原账已刊notes；旧R=.75两布局已排不重算。全相硬片整数核run46419160528已全排内部宏观见证；run46420725066由原外域继续，150000新胞/91100排/1187过/43828未访、30444843713ns，官档15377489901/SHA12901b3f…。上下高度−2.35<z<1.05、共同材料角与同源法球只给必要条件，全布局仍开。
 
-[局部平窗真返回](notes/2026-11-30-r938-the-posed-material-sector-and-three-complete-measurements.md) run46423462719/job141864284558：6全种/15工作网对/9独立/8工作/0全门，196580851169ns；官档15379863810/101622B/SHA420e4eac…，末702 SHA0eb9134d…。真选第三W反射/π2、n_z=.57；独立D4.089270过硬肩4.05门、η4.77843、κτ3.35443、宏动.19002，s=.081/p=3π2的径Gram导−257.76。
+原第三W平窗run46423462719的8工作0全门/196580851169ns及其真正短径峰已刊notes，官档15379863810/SHA420e4eac…；不能把内窗精确三Gram当全壳。
 
 [全仿射中带弦幂与切平面](results/R938-tangent-planes-and-chord-power-on-the-entire-affine-annulus.md)：精确C²平带在m、|W|≥1.60的切平面必须距整外硬圆≤1.000001；展开直母线的|X|²−r²为仿射，平分量用最大值原理。排前三返回法向及实际第三W/.57法向延成整带，不冒近Gram量化障碍，不排局部窗。
 
@@ -53,8 +55,6 @@ R938 新短层/法向实返 [run46427213018](notes/2026-11-30-r938-the-matched-s
 
 [两序法球的全半转](results/R935-both-ordered-normal-balls-throughout-the-entire-physical-half-turn.md)及e31b9a53源码已刊。R935负yaw用min(w,0)，实际标签p0−β；反yaw换分支，R940B全2π直接用(r,z)。仅消有限空间对的时间变量，不冒材料全盖/缝同一性。全部成本与读过commit见实际receipt/notes，三个子代理均无下级，未完成持续推进。
 
-R938 首W在原中径m处的[全径母线锥排除](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)已完成到任意法向：左肩长度迫T·e>−.064；同一锥顶C=W+RT、R<4.32，整右硬圆必须落B(C,R−.174999)，其反向点迫相反严格不等式。只排首W/m/全径cone类；不同s*、不同W和非径母线仍开。
-
-R938 [同一测地线在宏观见证点的转向预算](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)已证明：允许三Gram各1e−6时，实际短测地线在见证纬度距W<.034；两端与穿过P的共同转向产生四段互不重叠角损失，内部代价2F(θ/2,h)，仅扣一次.034|u−v|。同一源相/两硬端同时使用；精确g可直接P=W，近等距不假定材料经线是测地线。
+R938 [首W任意法向整径cone排除](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)只在原m，其他s*/W/非径母线开放；[共同测地转向](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)用同源两端/四不交区间和单次.034|u−v|误差，近g不假定材料经线为测地线。
 
 H12 [同轴双固定帽的初始布置自由](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)已证：同800b、同yaw，γ(y)/a(y)给完整六迹且G逐纬不变，端值自由而H在每族中仍逐t固定。真实双帽位置/法向与实际D均须重算；新半径必要门取新Z和两内球，不沿用旧GRIP/RSTAR。

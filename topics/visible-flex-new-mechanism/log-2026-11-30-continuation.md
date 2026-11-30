@@ -568,3 +568,7 @@ R938 新短层/法向实返 [run46427213018](notes/2026-11-30-r938-the-matched-s
 ## 2026-11-30 13:30 UTC｜同材料双静帽候选位置的真实自由
 
 H12 [同轴双固定帽的初始布置自由](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)已证：同800b、同yaw，γ(y)/a(y)给完整六迹且G逐纬不变，端值自由而H在每族中仍逐t固定。真实双帽位置/法向与实际D均须重算；新半径必要门取新Z和两内球，不沿用旧GRIP/RSTAR。 完整稿d31894db含15D0²+20ZD0−100Z²−100(3/4)²≥0的两内球必要直径预算，给新统一weak半径；条件明确不是实际reach证书。open按现在未解任务更新，已登记历史仍见原日志/notes/结果索引，无新增档案前置。
+
+## 2026-11-30 13:36 UTC｜独立R940C精确闭参照与真实宏观空间变化
+
+**R940C 独立新材料**：[宽帽和收腰的精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)已证整C²闭嵌入、D<10.8/H直径2.26/宏动0；固定D=2.37+.5(1−S7)−.90sin⁴、v=1+sin⁴/20、m²=v²+D′²，中央绝对Gauss质量>9，扩大上自由平带至.53。首公开求解用原B实际位移作物理供体，C独立从0计数，13空间/4正角钟、12真种/4联合步、49×101留出；整新上帽、真实全2π双序球/本态D和宏动各实测。B新峰修复另行，不移用旧几何通过；C新接受/费待自然返。 最终入口89191271含新材料生成独占账，核心3e043126/4288e73e，公开visible-r940c-broad-free-cap-and-first-constricted-sleeve.yml；只读供体官档15379823676，不复跑B，全部C新科学只在本公开run。
