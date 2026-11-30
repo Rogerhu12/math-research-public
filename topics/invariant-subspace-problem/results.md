@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯原关系／整 J0=x=0 的真 PB/EB 五阶普通伴随排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md)。从4034保χ=−4/9及全奇jet，实际V、243PB三次与729EB二次的两步mod5纸面短除，固定5×5伴随返回非零有理常数；完整原误差与自由二次下降给1∈(I,J0,x)。x仅在J0面付，整J0/一般3+2未闭；数学执行0次。
+
 - **新 FIRST 登记／整 C54 全部字段、真实二变量分母与原重数普通返回** — [R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md](notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md)，[完整源码](notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first.py)。root全审1836+626行；同120s预算含已成必要前缀、全部因子/各31cofactor/固定8/单目标、真15 DEN-RAW-Quad base、原m及全产品DAG。固定末目标K26 Fopen S^(E+eold)，保x零纤维；执行前0次，实际结果待回。
 
 - **纯证明／HB 单 B 零均值图的正半权整面由真三 mean 和原加权迹排除** — [R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md)。显式普通逆取消mean乘积的第一因子，Λ付款后整厚度恢复z=3/2,w=8/3,t=4；真实D/全双和/dual贡献给原T0=196/27，与完整原来源矛盾。仅同HBx0图新增2b−1单位，未排空整图；数学执行0。

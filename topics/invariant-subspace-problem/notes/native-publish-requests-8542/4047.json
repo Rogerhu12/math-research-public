@@ -1,0 +1,32 @@
+{
+  "number": 4047,
+  "message": "ISP 4047: exclude the entire J0=x=0 face using true odd jets and a constant adjugate",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Jzero-xzero-pure-4047-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Jzero-xzero-pure-4047-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4047整J0x0纯闭/x仅J0付；4046 C54四字段全实返，前读733c52939c949b8351f4471a8ef80930c218473e，证书归档续；4045 HB 2b−1付/同K四位置续；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0闭，原p/t/v−p/Γ付、Δ入I。4046整C54唯一首算已实返全部4字段/原m，完整普通证书归档继续。新增[4047整J0=x0真非零奇jet的PB/EB五阶伴随排除](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md)：沿4034完整恢复，χ=−4/9、w=−4t/9，原T1与平方保持；V=−5D/2−299/36，243PB=243D³−549D²−1040D+617，729EB=1458D²+10818D+1189。两次纸面mod5短除及固定5×5整矩阵adj e0给非零常数普通回填，全厚度/自由二次下降得1∈(I,J0,x)，仅整J0面x付。数学程序0次，未迁用χ0x0证明；整J0仍开，下一全15/固定8新输入不预剥x；一般3+2和旧冻结尾保持。"
+    ]
+  ],
+  "indexEntry": "- **纯原关系／整 J0=x=0 的真 PB/EB 五阶普通伴随排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md)。从4034保χ=−4/9及全奇jet，实际V、243PB三次与729EB二次的两步mod5纸面短除，固定5×5伴随返回非零有理常数；完整原误差与自由二次下降给1∈(I,J0,x)。x仅在J0面付，整J0/一般3+2未闭；数学执行0次。",
+  "logLines": [
+    "4047纯稿blob0da27212a29022aadc1446e6d12ef83fc844a059，6562B/298行，SHA256 9c4bb19b86a1f24f23d367488c1423c2aa148e9cc40c123506cb7b87171a478d；根全文审并独立逐项核4034在x0实际坐标、V及完整PB/EB比例。",
+    "J0=x0准确c=A=−1,p=−4,v=−2,b=6,K=−34/9,χ=−4/9；保w=−4t/9,q=25t/9,r=−10t/9,ell=−t。F=D+25/9,e=1−4D,M=41/9,V=−5D/2−299/36；不误作χ0或w0。",
+    "243PB=243D³−549D²−1040D+617、729EB=1458D²+10818D+1189。纸面mod5 F−(D+1)E=3(D+1),E−3D(D+1)=4，次数保持；显式5列[E,DE,D²E,F,DF]的adj e0给δ5非零，原误差回填得1∈(I,J0,x)，保全厚度/原自由二次。",
+    "数学程序0次，非数值选根/非radical/非旧χ0x0搬运；x仅J0付款。4046唯一首算已实际16.061615353s/exit0/RSS67220KiB返回66条数学记录，4因子原重数全保、Fopen=1；其完整证书另条归档，不重跑。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md",
+      "blob": "0da27212a29022aadc1446e6d12ef83fc844a059",
+      "sha256": "9c4bb19b86a1f24f23d367488c1423c2aa148e9cc40c123506cb7b87171a478d"
+    }
+  ]
+}
