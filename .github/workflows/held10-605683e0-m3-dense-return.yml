@@ -1,0 +1,56 @@
+name: Audit the converged higher-G shoulder and disk at the original failed gate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-m3-dense-return.yml
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+      - name: Pull the current rules and check the actual two blobs
+        run: |
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 79a7ff04ae92757da510032e0ad48881c385a5db
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+            const id=15390315372,run=46421195237,key={...context.repo,artifact_id:id};
+            const {data:meta}=await github.rest.actions.getArtifact(key);
+            if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong source run');
+            const bytes=Buffer.from((await github.rest.actions.downloadArtifact({...key,archive_format:'zip'})).data);
+            const hash=b=>crypto.createHash('sha256').update(b).digest('hex'),zip=path.join(process.env.RUNNER_TEMP,'true-design.zip');
+            if(meta.digest!=='sha256:'+hash(bytes))throw Error('Wrong original archive');
+            fs.writeFileSync(zip,bytes);
+            const tmp=path.join(process.env.RUNNER_TEMP,'stage');fs.mkdirSync(tmp);cp.execFileSync('unzip',['-qo',zip,'-d',tmp]);
+            const original=JSON.parse(fs.readFileSync(path.join(tmp,'run.json'))),receipt=JSON.parse(fs.readFileSync(path.join(tmp,'return.json')));
+            for(const [name,sha]of Object.entries(receipt.sha256))if(hash(fs.readFileSync(path.join(tmp,name)))!==sha)throw Error('Source state checksum mismatch: '+name);
+            const a=original.prefix_audit,b=original.actual_outer_checks.at(-1),c=receipt.cap_audit,r=original.raw_return,g=original.gates;
+            const criteria={rms:[r.rms,g.tol],metric:[a.metric_l1,1e-6],physical_BC:[a.physical_bc_max,g.physical_bc_tol],
+              outer_BC:[b.actual_bc,g.bc_tol],seam:[original.tail_seam.nonmean_first_mismatch,g.physical_bc_tol],high_slope:[c.high_slope,g.physical_bc_tol],full_Darboux:[c.full_Darboux,2e-9]};
+            const pass=r.success&&r.status===0&&Object.values(criteria).every(([v,t])=>Number.isFinite(v)&&v>=0&&v<=t);
+            if(pass!==receipt.finite_prefix_and_disk_BC_pass)throw Error('Original scientific gate mismatch');
+            const out={id,run,G:receipt.G,delta:receipt.frozen_profile.delta,nodes:r.nodes,return_sha:hash(fs.readFileSync(path.join(tmp,'return.json'))),
+              original_raw:r.sha256,physical:original.physical_sha256,full_disk_packet:hash(fs.readFileSync(path.join(tmp,original.tail_seam.tail_record))),
+              passed:pass,criteria,high_H:receipt.height.slice(17),failing:Object.keys(criteria).filter(k=>criteria[k][0]>criteria[k][1])};
+            fs.writeFileSync('actual-dense-return.json',JSON.stringify(out,null,2)+'\n');console.log('Actual coupled gates',JSON.stringify(out));
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-dense-design-gates-and-full-field-source
+          path: actual-dense-return.json
+          if-no-files-found: error
