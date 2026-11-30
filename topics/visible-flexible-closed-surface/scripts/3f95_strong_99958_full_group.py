@@ -136,8 +136,8 @@ def build_actual(outer,field,cut):
     marker="    knots={Q(0),Q(1),Q(.095)}"
     if src.count(marker)!=1:
         raise ArithmeticError("The defining physical spline assembly changed")
-    before='''    for (lo,hi),mm,coeff in fourth_groups:
-        groups.append((Q(lo),Q(hi)-Q(lo),spline(len(coeff)+1,mm,coeff)))
+    before='''    for (left,right),mm,coeff in fourth_groups:
+        groups.append((Q(left),Q(right)-Q(left),spline(len(coeff)+1,mm,coeff)))
     knots=set(fourth_cut)'''
     env=dict(outer.__dict__,fourth_groups=[field.background_group,(field.meta["window"],field.M,field.W)],fourth_cut=cut)
     exec(compile(src.replace(marker,before),__file__,"exec"),env)
