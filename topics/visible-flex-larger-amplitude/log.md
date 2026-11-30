@@ -305,3 +305,9 @@ Run38完整四字段/16阶段、Run40原7阶段与Run41原5阶段在各自完整
 原140日志677038B由公开Actions原记录完整回读，无科学重跑。原科学PID2830/exit0，8实rank6 Riesz响应和16有正负投影谱、8抛物全实试探以及8完整接受场的原参数/源/SHA已登记。实际赢家8次均原全网proximal；与139的全部αhex、normalized worst和有符号观测相同，而场与几何回执SHA不同，不能称数组相同或新增方法改进。原全域Gram真L=.00032614025001179175、U=.00589550779076354、220669未决；strict_whole_descent和1ppm均false。partial passed_upper不冒全域上界，所有科学范围诚实保留；新版142/143另初g继续。
 
 本条公共Actions真实CLI pull于2026-11-30T10:14:25.388022+00:00至5648d257ebc709ab10c1db05868cb9e8e3583a7f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 seven-ended-identical-official-objects — Astra-larger-e4e2a2bf-20261126
+
+7件已结束launch/终态笔记的官方repository与actor对象与未动Run25第二JSON围栏完整原值逐字相同；各原run/source官方终态实核，精确反还原全部旧MD。只替重复元对象并保明确来源/完整原排版链接，净85062B；科学读数、独有HTTP状态、job/时间/未知、所有参数及真实输入不动。精确spec52129a2ef354f65d26a24196ed67b1d1bd784df3，Run25原主件4c0fa239624034686e203d5b05e35ce9c49d22dd保持。H仅收束旧导航到本次前完整实际head，为活规则marker留空间。
+
+本条公共Actions真实CLI pull于2026-11-30T10:23:23.396191+00:00至4d54a8f24778478a1cb8aaed935b59db6f2e8722后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
