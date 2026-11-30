@@ -35,7 +35,7 @@ R407 ZIP已交付。R408末34a2三STL各3964284B及3原源曾在旧strong-dev，
 
 ## 4. 同步和硬规则
 
-最新正常Git双pull：2026-11-30 19:58:24 UTC，公04c5b5c4edd0e6428ca96d19a717b53c76f7912d、私1e9e4b6be70833ed45880533223676c0ef1bcbd7；三README blob均同本页已读新规则，已检查无差异。
+最新正常Git双pull：2026-11-30 20:02:04 UTC，公c78e6bc9662b1ecb4cef8230cc1a1b4c6037e394、私e9b2b6e8b898c75acdeb20865149d651a6180e6b；三README blob均同本页已读新规则，已检查无差异。
 
 持久/workspace/scratch/3f95e8cefdcd；正常clones=/tmp/visible-3f95-clones/{public,private}，/tmp可能重置。宿主19:07恢复，旧工作根未挂载，已重新partial/sparse双clone及正常Git；不把旧断点文件当作已恢复。根§8此时仅小文本API；计算用Actions/有理V8。§15禁数组/完整证书/mesh入Git、Release、Actions artifact/cache；只源、有限控制、参数、run、SHA。H<10KB、md<100KB、topic<200MB。§16代理规格沿原规，不加独审/审批门。
 
