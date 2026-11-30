@@ -134,7 +134,14 @@ def main(a):
         Disk=mesh.restored_disk(Disk,a.affine,events,req)
         dn.dump(work/'mesh-recovery.json',resume_info)
         print(json.dumps(dict(event='actual_mesh_recovered',**resume_info)),flush=True)
-    staged=restored_portable(work,chart,height if resume_info else None);field=work/'prefix'
+    low_memory=getattr(a,'memory_restart',None)
+    if low_memory:
+        import reach10_m3_fixed_storage as keep
+        if M!=40 or not a.affine or not a.terminal:raise ValueError('Missing full 40-mode affine center or failure trace')
+        actual,Disk=keep.state(low_memory,a.affine,a.terminal,req,Disk,events,(x,y,p,new.pscale))
+        x,y,p,scale=actual
+        np.savez_compressed(raw,x=x,y=y,p=p,pscale=scale)
+    staged=restored_portable(work,chart,height if resume_info or low_memory else None);field=work/'prefix'
     newpaths=dict(paths,profile=newcfg,port=linear)
     newpaths.update({'raw-restart':raw,'tail-config':CONFIG,'outdir':field})
     tag=events/'initializer';tag.mkdir();(tag/raw.name).hardlink_to(raw)
@@ -149,6 +156,9 @@ def main(a):
     dn.dump(work/'baseline-relative-metric.json',baseline)
     original=resource.previous.load_module
     def load(name,path):
+        if low_memory and Path(path).name=='streamed_release_prefix_driver.py':
+            obj=original(name,path);obj.split_jac=lambda f,b:keep.mapped(f,b,work)
+            return obj
         if Path(path).name!='portable_prefix_continue.py':return original(name,path)
         obj=original(name,staged);obtain=obj.module
         def physical(label,file):
@@ -159,8 +169,13 @@ def main(a):
         def solve(*args,**kwargs):
             import f6curve_domain_newton as domain
             _,undo=accepted_steps.install(domain,field,new.pscale,{str(raw):dn.hashfile(raw),str(newcfg):dn.hashfile(newcfg)})
-            try:return solve0(*args,**kwargs)
-            finally:undo()
+            restore=None
+            try:
+                if low_memory:restore=keep.install(*args,kwargs,field)
+                return solve0(*args,**kwargs)
+            finally:
+                if restore:restore()
+                undo()
         obj.solve_bvp=solve
         return obj
     resource.previous.load_module=load;adapter.install=literal_column
@@ -214,4 +229,6 @@ if __name__=='__main__':
     parser.add_argument('--fine-disk',type=Path)
     parser.add_argument('--repair',type=Path)
     parser.add_argument('--affine',type=Path)
+    parser.add_argument('--memory-restart',type=Path)
+    parser.add_argument('--terminal',type=Path)
     main(parser.parse_args())
