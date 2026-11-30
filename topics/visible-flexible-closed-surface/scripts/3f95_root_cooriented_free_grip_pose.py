@@ -82,7 +82,8 @@ def run(o):
         inner = [float(v) for v in q if lo < v < hi and v not in joins]
         return np.r_[[lo] * 6, sorted(inner + list(joins) * 3), [hi] * 6]
 
-    b.tx = knots(-.420, .420, o.x, [-.111, .111], [0., -.25314, .25314])
+    native_x=.111+.309*np.unique(np.r_[.04,.46,.54,.96,np.arange(1,8)/8])
+    b.tx = knots(-.420, .420, o.x, [-.111, .111], np.r_[0.,native_x,-native_x])
     b.ty = knots(-.0388, .0388, o.y, [.00464, .00506], np.r_[root.seed.Y_KNOTS,-.012,.022])
     b.shape = (len(b.tx) - 12, len(b.ty) - 12, 2 * b.m + 1, 3)
     # The previous XY-even/Z-odd mask forced reflected endpoint graphs.
@@ -188,7 +189,8 @@ def run(o):
         added=np.array([u+l for u,w in [(96/97,1/4000),(19965/20000,1/800)] for l in (-w,0.,w)])*.0097
         y=np.unique(np.r_[y,added,-added,-.012,.022,.0096,-.0096,
                          -.0388+.0776*(np.arange(512)+.5)/512])
-        x=np.unique(np.r_[x,.252,-.252])
+        x=np.unique(np.r_[x,.252,-.252,.12276775,-.12276775])
+        y=np.unique(np.r_[y,.0023086,-.0023086])
         E.W.emit('prepare-unequal-full-held-grid', grid=which, axes=[len(x),len(y),len(t)])
         # The target contains the OLD 48 native forms, not the new base.
         g=object.__new__(root.Grid)
