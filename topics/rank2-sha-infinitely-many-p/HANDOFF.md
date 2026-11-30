@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 1b368eb7468afad901aacc87967e059c1aa32c23；私库 6d83577f28c2b91025308ec474bfc41b7a3f5628；2026-11-30 09:17:00 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 09:16:58 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 1bae8cccd891a7373c56c6f461354d16bf8f34f9；私库 18644edeceeeca5bb7bbd5af463ecfc5bfae7fde；2026-11-30 09:18:09 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 09:18:06 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原CM首Kummer与一次精确指数
 
@@ -56,3 +56,6 @@ API读取（非pull）：公开 1b368eb7468afad901aacc87967e059c1aa32c23；私�
 
 
 [原socle有号Gaussian Miller](results/R1082-signed-gaussian-miller-original-socle.md)：真j:z−1/4在middle old为+i、new为−i，b1j=[i]b1。整good-Hecke H杀除f/全g轨外所有char0包且modp仅m为1；A=Σ_G χ−7χ−4(σ)σ(HjYχ)、D*=x−barx。惰I辅助ℓ可取v_p(ℓ+1)=1及S=((ℓ+1)/p)y0≠0。TℓH=0⇒divΦℓ=TℓA、Φℓ∞=1；原循环F+Fᵗ使特纤维=(ℓ+1)ξℓ A。u=Φℓ(D*)∈Q(i)×、u bar u=1，其ℓ²−1/p Tate值精确e_E(iS,S)的2ξℓ|G|h_f(t/p)/(d_E(p+1))次幂。iS,S独立；**待证∞p该实际u的余值非1，u随ℓ变不能固定数Chebotarev。**
+
+
+[固定quartic全Gaussian周期](results/R1082-fixed-quartic-full-gaussian-period-cost.md)：ν²=χ5∘N、π⋆=AI(ψν)、Ωp=ην⁻¹的两本原因子g、h=θ(ψη⁻¹)χ5均根号+且同密度一非零。固定B₂,∞保全部tame；真p邻元平均1/p、βp=p/(p+1)²，S=(p+1)PΩ成本恰p。逆角首指数p²−p给v(Lh/Ω5)≥−1/(p+1)，合原g式得v(SbarS)≥v(Cnorm)=2vλt。**待∞p同全角上界≤3。** idele ηp=[a/bara]，真角权逆；仅可连tame一起共轭。

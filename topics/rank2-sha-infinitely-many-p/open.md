@@ -575,3 +575,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原CM首socle的两个指定CM除子及有号Gaussian Miller值**：真四分之一平移j、整good-Hecke H、全G有号投影给A；惰辅助ℓ上TℓA真主，∞归一Φℓ的特纤维为实际Miller函数。u=Φℓ(x−barx)∈Q(i)、norm1；其实际Tate值为e_E(iS,S)的单位倍(t_p/p)次幂，S非零且iS独立。原类非零问题等价这一真实余值非1；u随ℓ变化，仍需∞p证据。 [完整证明](results/R1082-signed-gaussian-miller-original-socle.md)。
+
+
+**R1082：固定quartic辅助的完整Gaussian周期与原指数下界**：ν²=χ5∘N，π⋆/Ωp的原primitive因子为g与逆角χ5扭；固定Hamilton源保所有tame test，βp=p/(p+1)²使全SbarS成本恰p。逆角完整CW首幂p²−p给v(Lh/Ω5)≥−1/(p+1)，从而v(SbarS)≥v(Cnorm)=2vλ(t_p)。上界仍欠；理想/idele互逆及同时共轭全部tame已明确。 [完整证明](results/R1082-fixed-quartic-full-gaussian-period-cost.md)。
