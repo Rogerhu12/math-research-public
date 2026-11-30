@@ -73,3 +73,6 @@
 
 
 **R1082：原J_0(Np²)指定残余块的完整谱只有三个旧E与一个指定g_λ**：原Γ自由/H⁰_m零给系数exact及整换底；GLS局部4.1.6和真实det/Hodge指数只许1、St。真Iwahori的p-new局部可约排掉，两个允许权的H¹各维2。Π=Ind_D^GL2 1全p-regular Brauer分解给2×1+2×St，总维8恰由旧E三份和指定CM伴随占满。未用未证整JL或有p分母的type projector，实际Heegner点本原性仍待。 [完整证明](../results/R1082-full-localized-proper-jacobian-spectrum.md)。
+
+
+**R1082：原proper J的完整一次p旧新交、同一残余Kummer商及原P的一次可除性**：三旧Gram=d(p+1)[[p,0,−1],[0,p,0],[−1,0,p]]；局部不可约性排旧p核，旧格饱和且全orthogonal交恰中间E[p]。完整八维谱把新正交格认作真实指定λ，vv†为p乘整同构，旧middle push与新optimal商模p经同一W quotient，故所有真点Kummer同余。原−7 Heegner点旧投影零，得原Pλ可除p；更深指数仍无上界。 [完整证明](../results/R1082-proper-jacobian-exact-middle-congruence.md)。

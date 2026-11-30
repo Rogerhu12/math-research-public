@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 5c471894d92632bc66d9d955296c4336e1377b4e；私库 ad718d1fc86e2dd808018755f9c34941b3d9586d；2026-11-30 08:37:57 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 08:37:56 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 39ef1ed3a98869531cfb2ebef01c9216feba1e89；私库 03cc5b917a664b500f2b1ce84b92a59c190a06a7；2026-11-30 08:38:55 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 08:38:50 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 主攻一：固定E137的同一完整c0
 
@@ -53,3 +53,6 @@ Cnorm≡−h0b_pd0/(p²−1)·[P³g_(3m)−(3m+1)P²g_(2m)+(3m+1)(m+2)P g_m/2] m
 ## 最新原J整谱
 
 [原proper J完整八维块](results/R1082-full-localized-proper-jacobian-spectrum.md)：Γ0(N)/±1 free，H⁰_m仅Eisenstein故原H¹系数函子exact、整格torsionfree且换底。polynomial lift好p crystalline，GLS局部4.1.6配HT{a,a+b+1}只许1/St；真Iwahori无SS残表示的p-new，二者H¹各维2。原middle Cartan Π=Ind_D^GL2 1的全Brauer分解只含2×1+2×St，故整个J_m维8＝三个旧E(6)+指定g_λ(2)。不使用异B整JL或p分母幂等；同J一次p胶/原点指数接着付。
+
+
+[原J精确一次p交](results/R1082-proper-jacobian-exact-middle-congruence.md)：三实际δ_r给u†u=d(p+1)[[p,0,−1],[0,p,0],[−1,0,p]]，中间唯一radical；若u有p核即kill整个中间E[p]，则u1†u1应p²除，矛盾，故旧格真饱和。全A∩A⊥的p部恰中间E[p]，指数无p²；八维谱使新正交格恰指定gλ，vv†=p×整同构。旧middle push和新optimal商T_J/p经同一W quotient，真实点Kummer可比较。原discr−7 P旧投影全零，因此Pλ∈pMWλ；**没有给p²不可除。**
