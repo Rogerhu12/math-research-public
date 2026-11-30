@@ -1,0 +1,32 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-three-neighbor-u-beta-zero-whole-eight-3923-first",
+  "source": "r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542.py",
+  "input": "r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md",
+  "sourceBlob": "2fc0f765a31abd4911ff349b0e4566ebeb5b2db7",
+  "sourceBytes": 38504,
+  "sourceSha256": "6a34b85a1c0bce64f1165619091d8ad09613f07b0433308551dfb62b51a2f835",
+  "inputBlob": "684d86293bee4e9092ea2cfdb91ef4ba5cce55eb",
+  "inputBytes": 17018,
+  "inputSha256": "4324b628cf45e6dad90d00153425c93af88240e527b5bf4776213afbedc6bffb",
+  "priorMathematicalInvocations": 0,
+  "rootFullSourceAndInputRead": true,
+  "staticASTPerformed": false,
+  "localExecutionEnvironmentUnavailable": true,
+  "fixedAlgebraDimension": 8,
+  "completeOriginalSourceCount": 12,
+  "completeOriginalColumnCount": 96,
+  "fixedTargetPower": 8,
+  "allColumnsReturnBeforeTargetSolve": true,
+  "actualPhysicalSupportFactorCount": 12,
+  "ordinaryTarget": "ACTUAL_CLEAR(n,k,b)*SOLVE_DEN(n)*S(n,k,b)^8",
+  "wholeQuarticAndQuadraticNoConjugateRootSelection": true,
+  "allActualUnknownNHeadsRetained": true,
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsAndDefinitionsIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}

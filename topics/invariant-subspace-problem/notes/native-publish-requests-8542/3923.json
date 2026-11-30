@@ -1,0 +1,51 @@
+{
+  "number": 3923,
+  "message": "ISP 3923: register whole beta zero eight dimensional first with all 96 original columns",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-beta-zero-whole-eight-FIRST-3923-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-beta-zero-whole-eight-FIRST-3923-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 2026-11-30 03:22 UTC本地不可用；由本题Actions原生部分pull/rebase逐条push，新FIRST仅发布后一次执行；恢复即回本地。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；单五重3920/整uα0 3922已闭。[uβ0八维FIRST](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md)3923唯一登记：真首一4×2/12原源/96列全返后固定S⁸，清实际纯n分母保全零纤维，120s/1GiB含导入，待实返。ξ0 C26、e2同位置/4+1及u0两头纯付款续，冻尾保索引。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；3922整uα0已闭；[3923 uβ0完整八维FIRST](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md)真4×2/12源/全96列/S⁸唯一目标待实返，未知纯n头保。一般u0两头覆盖纯证明续；3919 ξ0 C26字段未起，e2同K位置/三头续；闭面/冻尾保索引。"
+    ]
+  ],
+  "indexEntry": "- **FIRST登记／整个uβ0真八维呈示、全部96原列与固定S⁸** — [r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542.py)：已付c后原ND−dPD首一四次与Ev首一二次，完整8维含重根；全12来源/96列逐式乘回，固定12真物理支持因子积S的8次经完整商项DAG返回。一次固定QQ(n)列序求解，最后清实际纯n分母及全部原den，未知n零纤维保。2fc0f765/38504B/SHA6a34b85a，输入684d8629/17018B/SHA4324b628；0预跑，120s/1GiB/135含导入，环境失效后本题原生runner唯一执行。",
+  "logLines": [
+    "3923新uβ0全八维输入：原qk=Gk(ND−dPD)、qb=Ev/(Rc)两桥与完整真4点12来源先成，8基×12全部96列expanded乘回后才形成固定S⁸，源全文1190行/输入全文已读。",
+    "固定旧8因子与4真实Nv/detA/三物理点NormT/discv分子，不倒k/b未知多项式或共轭Norm。目标S积和三次平方保完整X+r商项DAG，全96列固定QQ(n)扫描一次，未知n头实际清回。",
+    "源2fc0f765/38504B/SHA6a34b85a，输入684d8629/17018B/SHA4324b628，0数学/AST/import预跑；唯一120s/1GiB/135含依赖及原定义，不换幂/列/目标，不开字段。",
+    "03:22 UTC本地执行环境不可用，远端核3922已推f7e63744；临时复用本题原生pull/rebase/push runner，旧3895请求不重触发。本新登记发布成功后仅一次新FIRST，恢复本地即回原生终端。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542.py",
+      "blob": "2fc0f765a31abd4911ff349b0e4566ebeb5b2db7",
+      "sha256": "6a34b85a1c0bce64f1165619091d8ad09613f07b0433308551dfb62b51a2f835"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md",
+      "blob": "684d86293bee4e9092ea2cfdb91ef4ba5cce55eb",
+      "sha256": "4324b628cf45e6dad90d00153425c93af88240e527b5bf4776213afbedc6bffb"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-beta-zero-whole-eight-first-request-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-three-neighbor-u-beta-zero-whole-eight-3923-first\",\n  \"source\": \"r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542.py\",\n  \"input\": \"r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md\",\n  \"sourceBlob\": \"2fc0f765a31abd4911ff349b0e4566ebeb5b2db7\",\n  \"sourceBytes\": 38504,\n  \"sourceSha256\": \"6a34b85a1c0bce64f1165619091d8ad09613f07b0433308551dfb62b51a2f835\",\n  \"inputBlob\": \"684d86293bee4e9092ea2cfdb91ef4ba5cce55eb\",\n  \"inputBytes\": 17018,\n  \"inputSha256\": \"4324b628cf45e6dad90d00153425c93af88240e527b5bf4776213afbedc6bffb\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"fixedAlgebraDimension\": 8,\n  \"completeOriginalSourceCount\": 12,\n  \"completeOriginalColumnCount\": 96,\n  \"fixedTargetPower\": 8,\n  \"allColumnsReturnBeforeTargetSolve\": true,\n  \"actualPhysicalSupportFactorCount\": 12,\n  \"ordinaryTarget\": \"ACTUAL_CLEAR(n,k,b)*SOLVE_DEN(n)*S(n,k,b)^8\",\n  \"wholeQuarticAndQuadraticNoConjugateRootSelection\": true,\n  \"allActualUnknownNHeadsRetained\": true,\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsAndDefinitionsIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
+    }
+  ],
+  "firstRun": {
+    "stem": "r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542",
+    "invocation": "ISP-8542-20261130-three-neighbor-u-beta-zero-whole-eight-3923-first",
+    "sourceSha256": "6a34b85a1c0bce64f1165619091d8ad09613f07b0433308551dfb62b51a2f835",
+    "inputSha256": "4324b628cf45e6dad90d00153425c93af88240e527b5bf4776213afbedc6bffb"
+  }
+}

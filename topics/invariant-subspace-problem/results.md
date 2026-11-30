@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **FIRST登记／整个uβ0真八维呈示、全部96原列与固定S⁸** — [r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542.py)：已付c后原ND−dPD首一四次与Ev首一二次，完整8维含重根；全12来源/96列逐式乘回，固定12真物理支持因子积S的8次经完整商项DAG返回。一次固定QQ(n)列序求解，最后清实际纯n分母及全部原den，未知n零纤维保。2fc0f765/38504B/SHA6a34b85a，输入684d8629/17018B/SHA4324b628；0预跑，120s/1GiB/135含导入，环境失效后本题原生runner唯一执行。
+
 - **唯一FIRST实返／整个u=α=0真实K4面普通单位排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-alpha-zero-entire-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-alpha-zero-entire-ordinary-exclusion.md)及[有界metadata](notes/2026-11-30-three-neighbor-u-alpha-zero-C3-physical-first-actual-8542-metadata.json)：run46345462013/job141606594358/attempt1，1.016491s/0/RSS47152KiB，完整C3恰一次因子原三重。真物理S仅一次支持剥离，全部12分母/原乘子/base因子cofactor实际返；有限幂差和旧C3给Uold·S³普通1，184节点/3身份，余cover常数。全β/同m/原支撑厚度保，不倒β共轭Norm；一般u0/其它K4仍开。
 
 - **纯证明／unit211 e2完整两二次返回、六低式与三头单位覆盖** — [R150-appendix-unit211-one-four-double-contact-two-original-quadrics-six-low-polars-and-three-head-unit-cover.md](results/R150-appendix-unit211-one-four-double-contact-two-original-quadrics-six-low-polars-and-three-head-unit-cover.md)：显示S−ΛQN−ΨQ0恰六个低次残项，整H二次上的F逆与普通除法使六式分别回原、反向也足；无新未知分母。真实plane限制P+cube=ℓQpl，原Frobenius cubic的bc/4常数身份普通支付(p22,p33,c*)=1，单头与半权零面全保。28924371/10731B/SHA7d73fcf8，0程序；同实际K/位置/mean仍待回填。
