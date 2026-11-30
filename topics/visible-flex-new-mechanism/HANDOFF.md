@@ -30,6 +30,8 @@ H17 run46453473780首次取档HTTP503、科学跳过/0新增；15:45:02仅重试
 
 [H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md) run46444238840为5试0接受/2849961989746ns，官档15394039279；仍独立42、η.922571391/κτ2.449257。真容量+.56001的接片κτ25.63，下一释放两翼独立形与帽位姿；不与H17分支合计。
 
+H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽位姿，共用完整同腰与800b固定g。合壳D0、两翼各三Gram、两序跨翼/动静全相球及整三角像同候选重测。[完整构造与边界面积式](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)给C²接缝、固定高真平面步、双体法向与材料二矩必要界、有限边多边形误差和真实位移全二次项；后者用于让局部修补真正移动边界，不授整壳解。H17独立47父继续，谱系不合并。
+
 [半径二jet与双势](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J须有单位零向，还须真实闭形式/周期/端迹。任意r(p)在整圈非零K带精确不可能；一般二维r仍开，无1e−6排除。§5全局势投影给未混合三Gram谱≤2ρ+ρ²，积分小不冒全域sup。
 
 **R940B：原单帽g。** [实际7空间3图](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md)的联合minimax run46438956185为0新增/232916937310ns，官档15389730098/SHA5eec5cb0…。77×193η.25638951、D10.24277883/κτ.87483327/held3.17603378/partner+.17408364/球−2.456e−10，有限标签全yaw，未成连续全g/reach。新径向三SPD材料与共同XYZ选择run46443231206运行：恢复该真父，保旧物理峰、89×211新网及97角整像/双序球；若实际选新g，另接同一新g的真实空间加密。精确法圈必要式$a=Ib$已刊，不能冒C⁰近g排除。
