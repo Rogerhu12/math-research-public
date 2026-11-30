@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive f37b99a70da3f429629987c89a0a099eb8ee4167 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 7eb8295966666341666f2cb37c770583b7398af3 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -61,5 +61,10 @@ jobs:
           python-version: "3.12.14"
       - name: Install the recorded host package versions
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-      - name: Move the complete gripper at its correct absolute material coordinates using eight true end moments
-        run: python -u "$S/3f95_short_cooriented_prescribed_grip.py"
+      - name: Continue both physical grip centers through the height and planar equations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/142033476553/logs" > "$RUNNER_TEMP/previous-signed-heights.log"
+          python -u "$S/3f95_short_cooriented_conditioned_height.py" --old-log "$RUNNER_TEMP/previous-signed-heights.log" --correct 1
