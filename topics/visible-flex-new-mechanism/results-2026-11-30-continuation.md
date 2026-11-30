@@ -537,3 +537,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R935：真实非圆腰的Gauss运输、精确初领和有限球扭](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)：完整空间积分和真实接帽偏量明确；沿真48直接试整两翼，未授全肩成功。
 
 全盘Dirichlet/轴心正图的完整实际七源已刊，真父C16；[全盘理论](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)与[全相嵌入](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)各保其连续前提，有限实际门另测。
+
+[R938完整初相共同球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已补实际624严格正控制run46483520697及精确gap：finite初D0<2.682正式证成，目标.2682。
