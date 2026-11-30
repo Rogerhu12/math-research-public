@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：2355a6ea713fb2b85bd4ccbbebce7f0ab8026599**（2026-11-30 05:00:02 UTC；真实pull后两README差异为空）。最后成功真实pull为 **2355a6ea713fb2b85bd4ccbbebce7f0ab8026599，2026-11-30 05:00:02 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：18ee6d1dc75e8fc4071ea447a5e4cdeadc7a378f**（2026-11-30 05:19:47 UTC；真实pull后两README差异为空）。最后成功真实pull为 **18ee6d1dc75e8fc4071ea447a5e4cdeadc7a378f，2026-11-30 05:19:47 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI现为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone。04:26环境更换失去旧副本，04:30重建部分clone并真实pull；旧R1405已发布，旧rebase完成与否未冒称，详log。root独占main，终端可用必git；非FF立即rebase重推、绝不force。数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -34,6 +34,8 @@ R1455同一H/J两臂九个零配对、唯一J_−J_+行及两有限尾和/差已
 
 ## O4：Cartier像、原I/pI和完整Ω
 
+[R1459](results/R1459-original-connected-source-first-p-contraction-and-pure-omega-compensation.md)在PF固定Q改元保全raw Jacobian/共轭level后，真实低Teich矩与Honda carry的完整普通源收缩为R_src=(1−A_N)R_old，A_N=Σ₀^⌊(N−1)/2⌋binom(m,l)binom(m,l+1)，A₀0。纯p e_Vm e_N自伴，连同Weil分支的N轨规模e=p²−1为单位，迫实际首p修正Res(S̄_h Ξ̄_N)=γ_N A_N R_old；A₁=A₂=−1/2、A₃=A₄=−11/16。物理γ/常Moore参考/真正Ω未混，未计算未加权Res(B^dh Ξ)、全fixed-P log或whole-MW/I/pI。
+
 [R1456](results/R1456-original-connected-line-low-moment-integral-lattice.md)在Mercuri–Schoof真实Borel模型构造原L₀⊂L=O[G]e₀⊂p⁻¹L₀，Weyl全轨给pL/pL₀=P_≤r/常数，恰低tame线1…r扩张一个p⁻¹。真实组成列η子/W_*商及e₀→X^rY^r锁尺度，精确M_j=p(p−1)a_(p−1−j)。原低偶2≤j≤r=m−1得M_j/p modp=b_m3^((r−j)/2)binom(r,(r−j)/2)/binom(r,j)单位；全部更高偶矩val0、低偶val1、零次/奇矩严格零。只求同一connected-line行，真实Teich carry、Ω/CM/两接口及完整收缩仍保。
 
 [R1447](results/R1447-original-CM-principal-parts-two-scalar-Cartier-image-test.md)将f|Γ∩imQ=0等价为两个实际标量：X=1−B、q=Q(1−X)、w=−⅓∫₀ˣt^(2k)q²，R=[B⁻¹q⁻³]_<k+ρX^k+σX^(k+1)满足常数补偿，再[B^(2k)qR]_≤2k≡λX^(2k)w^p modBq，λ≠0。全部三CM相位1/3、SS含b0及∞保，简单SS主部单射已证；Gauss递推使ρ/σ约束非退化。完整X→X^p不可删；同余无解仍待。
@@ -48,4 +50,4 @@ R1453原h_ℓ=log(F_(Sℓ)/F_s)的piecewise纯行，c(q)=(p−1)Tr(e_Ce_Tπ(n_�
 
 O2/O3原Gaussian mask、五域辛模2pg/carry沿open；h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。R1375六点迹非挠、R1377只排有界关系；full47八CM/4513 whole盘/41–47窗不重跑。O5 R907 artifact404不据摘要重造；O6仍须导子无关q<p²/4、ε(q)=−1且a_q≠0。K₂/K₈、3511/1093、p1019及全部未定零支保；撤回的JKP/Zhang立方CM排支不恢复。
 
-固定r1札记已推4f247d8c，R1463随本提交；前篇commit见log。root续R1447真实Frob双标量及R1459实Ω首p补偿；O1续原短范数/全谱Euler；O2续两harmonic高槽和零支；global续Ω补偿后的真实未加权行。O0–O6全OPEN，继续不等阶段回复。
+R1463已推2a6e2807，R1459随本提交；前篇commit见log。root续R1447真实Frob双标量及原height全谱；O1续原短范数/三臂同谱；O2续两harmonic高槽和零支；global续Ω补偿后的真实未加权行，先付PF.21非齐次缺陷。O0–O6全OPEN，继续不等阶段回复。

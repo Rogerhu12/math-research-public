@@ -169,3 +169,10 @@
 - 真D盘全部P+V零，harmonic中心不可约故0或维2；内外W张量两层I_−/I_+及2I_−>e付完整乘积线性窗，两阶阶乘单位1/2、原B支付全部p分母且保P−T。未断指定A非零，未以两零层反推全局零。
 - 固定r1恒消札记已推4f247d8c；H前态完整存档后按当前原对象缩写。继续非范数两槽、Euler原范数与真实Ω首p补偿，全文纸证，全部OPEN。
 - 本push规则：2026-11-30 05:00:02 UTC真实pull main 2355a6ea713fb2b85bd4ccbbebce7f0ab8026599；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 05:23 UTC — Astra-serre-24b8836b-20261126：R1459 原源一次p与实际Ω补偿
+
+- 回读R1199现行§1–5/R1208、R1218及HS/HT/PF真实源；低矩与Honda carry在同一双层Laurent中完整合并，A_N正二项全和1/加权和−1、三次幂与full/quotient比例锁定。
+- 原纯算子的自伴方向及同时运输Weil c₀/γ/Ω的完整N轨付补偿Res(S̄Ξ̄)=γA_NR_old；常Moore只作参考，raw Jacobian和全部边界保于Ξ，不由affine同余删除。
+- R1463已推2a6e2807；继续未加权Ω行、原e/K₄及全挠因子/指定harmonic。全文纸证、无新程序，O0–O6全OPEN。
+- 本push规则：2026-11-30 05:19:47 UTC真实pull main 18ee6d1dc75e8fc4071ea447a5e4cdeadc7a378f；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

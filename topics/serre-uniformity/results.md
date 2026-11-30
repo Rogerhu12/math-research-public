@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原connected源一次p收缩与纯Ω补偿（已证明）**：[R1459](results/R1459-original-connected-source-first-p-contraction-and-pure-omega-compensation.md)在PF固定Q改元保全raw Jacobian/共轭level后，真实低Teich矩与Honda carry的完整普通源收缩为R_src=(1−A_N)R_old，A_N=Σ₀^⌊(N−1)/2⌋binom(m,l)binom(m,l+1)，A₀0。纯p e_Vm e_N自伴，连同Weil分支的N轨规模e=p²−1为单位，迫实际首p修正Res(S̄_h Ξ̄_N)=γ_N A_N R_old；A₁=A₂=−1/2、A₃=A₄=−11/16。物理γ/常Moore参考/真正Ω未混，未计算未加权Res(B^dh Ξ)、全fixed-P log或whole-MW/I/pI。
+
 - **原全二次型挠平移及非范数两高槽（已证明必要条件）**：[R1463](results/R1463-original-harmonic-quadratic-translation-and-two-supersingular-layers.md)把L_b[F_Q]=4Q(b)[Ψ_p/c_p]付到全部Fp二次型。非Norm v²/v^(2p)分Fp基用真整数幂，常数只降K₀，PID和全部素位赋值锁−4[c_p]；全P+V在每个同Z位消失。中心harmonic像或0或真实维2，非零时给p²全分裂，和非零Norm中心独立。外/内W张量的真首层I_−=e−2p、I_+=e−2（2I_−>e）由原B^(p−3)D^(p−3)X及B^(p−1)D^(p−5)X在P减T=(0,1)的差检测，系数均−4e。未认定指定A至少一层非零，也不把两层零代全球像零。
 
 - **原Norm平方的四阶平移与同尖圆分比（已证明必要式）**：[R1462](results/R1462-original-quartic-norm-translation-and-same-cusp-cyclotomic-ratio.md)原Norm平方函数的全五阶差零给真实总次数≤4，CM旋转及全部有限赋值锁L_u²[F₂]=48N(u)²[Ψ_p/c_p]。原D盘值遂为N(u)Λ；真倍二除子式保2D首项与γ(0)=[2]−3[t]，原[2]/[π]分布确定Λ=−2H₁。中心全球[F₂(P)]=β₂C_−2，在每个同Z位β₂C_−2=−6nH₁（N(b)=3n）。故QM.3化为3M_(p−3;cj)=(4β₂/3−26/(9δ²))C_−2+8n²[2]。β₂0或β_P非零皆迫C^(3)_−1在全Z分裂；β_P0、β₂非零及各局部全零仍保。

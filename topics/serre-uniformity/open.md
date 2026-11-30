@@ -102,6 +102,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1459](results/R1459-original-connected-source-first-p-contraction-and-pure-omega-compensation.md)在PF固定Q改元保全raw Jacobian/共轭level后，真实低Teich矩与Honda carry的完整普通源收缩为R_src=(1−A_N)R_old，A_N=Σ₀^⌊(N−1)/2⌋binom(m,l)binom(m,l+1)，A₀0。纯p e_Vm e_N自伴，连同Weil分支的N轨规模e=p²−1为单位，迫实际首p修正Res(S̄_h Ξ̄_N)=γ_N A_N R_old；A₁=A₂=−1/2、A₃=A₄=−11/16。物理γ/常Moore参考/真正Ω未混，未计算未加权Res(B^dh Ξ)、全fixed-P log或whole-MW/I/pI。
+
 [R1456](results/R1456-original-connected-line-low-moment-integral-lattice.md)在Mercuri–Schoof真实Borel模型构造原L₀⊂L=O[G]e₀⊂p⁻¹L₀，Weyl全轨给pL/pL₀=P_≤r/常数，恰低tame线1…r扩张一个p⁻¹。真实组成列η子/W_*商及e₀→X^rY^r锁尺度，精确M_j=p(p−1)a_(p−1−j)。原低偶2≤j≤r=m−1得M_j/p modp=b_m3^((r−j)/2)binom(r,(r−j)/2)/binom(r,j)单位；全部更高偶矩val0、低偶val1、零次/奇矩严格零。只求同一connected-line行，真实Teich carry、Ω/CM/两接口及完整收缩仍保。
 
 [R1453](results/R1453-original-connected-line-Cech-projector-and-first-unit-moment.md)保原无支撑SS的connected-line包h_ℓ=log(F_(Sℓ)/F_s)，真实g作用双索引给N固定。纯U_m第∞行系数c(q)=1/(p+1)Σ_(gSg⁻¹∞=q)χ_m(g⁻¹)；原纤维=n_qTC，故=(p−1)Tr(e_Ce_Tπ(n_−q))。模p准确为−b_m[X^rY^r](Y²+3(X−qY)²)^r，r=m−1、b_m单位，次数r。真实Teich矩M₀/奇矩精确零，1≤j≤m时M_j∈pW，首unit是M_(m+1)，不是M₂；低M_(2j)/p、三个支持CM及完整Ω/I/pI仍待。
