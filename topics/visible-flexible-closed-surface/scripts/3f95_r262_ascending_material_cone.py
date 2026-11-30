@@ -22,7 +22,7 @@ def outer_product(v,u):
     return np.stack((dot(v,v),dot(v,u),dot(u,u)),axis=1)
 
 
-def oracle(raw,linear,z,nmax,level,quadratic=None):
+def oracle(raw,linear,z,nmax,level,quadratic=None,negative=None):
     """Price whole marked tensors, retaining true supports of a convex upper function."""
     best=0.
     cuts=[]
@@ -37,7 +37,9 @@ def oracle(raw,linear,z,nmax,level,quadratic=None):
         # Q(z) is a Gram matrix, so the negative signed spectral norm of the
         # actual R0+Jz+Q(z) is bounded by the negative signed norm of R0+Jz.
         # The positive signed quadratic Rayleigh forms are convex in z.
-        for sign,value in ((-1.,affine),(1.,pos)):
+        pn,jn=(p,jac) if negative is None else negative[grid]
+        neg=affine if negative is None else pn+(jn@z if z is not None else 0.)
+        for sign,value in ((-1.,neg),(1.,pos)):
             e,f,g=value.T
             arr=sign*(e+g)/2+np.hypot((e-g)/2,f)
             best=max(best,float(arr.max()))
@@ -46,8 +48,8 @@ def oracle(raw,linear,z,nmax,level,quadratic=None):
             at=indices[np.argsort(-arr[indices],kind="stable")[:nmax]]
             wt=ray(value[at],sign)
             for i,w in zip(at,wt,strict=True):
-                row=w@jac[i]
-                intercept=float(w@p[i])
+                row=w@(jn[i] if sign<0 else jac[i])
+                intercept=float(w@(pn[i] if sign<0 else p[i]))
                 label=(grid,int(i),*map(float,w))
                 if use_q and sign>0:
                     grad=(2*w[0]*(v[i]@V[i])+w[1]*(v[i]@U[i]+u[i]@V[i])+
@@ -60,9 +62,9 @@ def oracle(raw,linear,z,nmax,level,quadratic=None):
     return best,cuts
 
 
-def minimize(raw,linear,curv,slack,rounds=24,batch=4,quadratic=None):
+def minimize(raw,linear,curv,slack,rounds=24,batch=4,quadratic=None,negative=None):
     n=linear[0].shape[-1]
-    best,cuts=oracle(raw,linear,None,batch,-np.inf,quadratic)
+    best,cuts=oracle(raw,linear,None,batch,-np.inf,quadratic,negative)
     zero=best
     retained={}
     selected=None
@@ -89,7 +91,7 @@ def minimize(raw,linear,curv,slack,rounds=24,batch=4,quadratic=None):
             break
         z=lp.x[:n]-lp.x[n:2*n]
         level=float(lp.x[-1])
-        full,cuts=oracle(raw,linear,z,batch,level+1e-7,quadratic)
+        full,cuts=oracle(raw,linear,z,batch,level+1e-7,quadratic,negative)
         # Each update is accepted only after pricing every ray of every 2x2
         # real tensor at every original material sample, including both signs.
         trace.append(dict(round=iteration+1,rows=len(retained),full=full,restricted=level,
@@ -97,6 +99,48 @@ def minimize(raw,linear,curv,slack,rounds=24,batch=4,quadratic=None):
         if full<best:best,selected=full,z.copy()
         if full<=level+1.e-7:break
     return selected,trace
+
+
+def negative_tangent(raw,linear,quadratic,anchor):
+    """R0+Jz+DQ(anchor)z-Q(anchor) lies below the exact material tensor.
+
+    The difference is the positive semidefinite Gram matrix Q(z-anchor).
+    This gives a convex upper bound for the negative spectral branch which
+    touches the nonlinear tensor at the actual nonzero anchor.
+    """
+    if not np.isfinite(anchor).all():raise ValueError("Nonfinite displacement anchor")
+    out=[]
+    for p,J,(V,U) in zip(raw,linear,quadratic,strict=True):
+        v,u=V@anchor,U@anchor
+        dot=lambda a,B:np.einsum("pi,pij->pj",a,B,optimize=True)
+        derivative=np.stack((2*dot(v,V),dot(v,U)+dot(u,V),2*dot(u,U)),axis=1)
+        out.append((p-outer_product(v,u),J+derivative))
+    return out
+
+
+def tangent_fixture():
+    rng=np.random.default_rng(8333)
+    lengths=(15,11);n=3
+    raw=[rng.normal(size=(m,3)) for m in lengths]
+    jac=[rng.normal(size=(m,3,n)) for m in lengths]
+    Q=[(rng.normal(size=(m,3,n)),rng.normal(size=(m,3,n))) for m in lengths]
+    anchor=np.array([.25,-.09375,.1875]);neg=negative_tangent(raw,jac,Q,anchor)
+    gap=0.;touch=0.;over=0.
+    for z in (anchor,np.zeros(n),np.array([.1171875,.375,-.5]),np.array([-.75,.25,.5])):
+        exact=0.
+        for p,J,(V,U),(pn,jn) in zip(raw,jac,Q,neg,strict=True):
+            real=p+J@z+outer_product(V@z,U@z)
+            lower=pn+jn@z
+            identity=outer_product(V@(z-anchor),U@(z-anchor))
+            gap=max(gap,float(np.max(abs(real-lower-identity))))
+            if np.array_equal(z,anchor):touch=max(touch,float(np.max(abs(real-lower))))
+            exact=max(exact,float(spectrum(real)[0].max()))
+        envelope,_=oracle(raw,jac,z,1,np.inf,Q,neg)
+        over=max(over,exact-envelope)
+        if np.array_equal(z,anchor):touch=max(touch,abs(envelope-exact))
+    if max(gap,touch,over)>1e-12:raise ArithmeticError(("Nonzero material tangent is inconsistent",gap,touch,over))
+    return dict(site_counts=lengths,displacement_dimension=n,true_matrix_identity_error=gap,
+                nonzero_anchor_contact_error=touch,exact_above_convex_envelope=over)
 
 
 def velocities(model,d):
