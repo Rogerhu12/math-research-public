@@ -206,3 +206,6 @@
 
 
 **R1083：固定good-CM原Chow点与完整Heegner resolvent的比较已证明**：在原未平均全Pic上逐经典权消去完整Γ、ℓ-Euler与period，保i_N²和q/(q+1)²，AST将log平方恒等式提升为真点。以固定zB≠0为明确前提，Xmid,ρ=(q+1)UρHρ、Xend,ρ=a_qUρHρ且Uρ全研究p单位；zB未验、原Heegner导数本原未证，不算主目标完成。 [完整证明](results/R1083-fixed-good-cm-global-chow-heegner-comparison.md)。
+
+
+**R1083：全射线Hodge自相关单位与原首导的整张量比较已证明**：承接以zB≠0为前提的真点比较，物理a_j的有理循环自相关W∈Zp[C]×，无class-number除法。固定常数平方根与Qζp^a交域逼其为有理数；各order符号不必同一，但Θ(X)=e²c₁²W_half²Θ(H)全整成立。p∤e时低于|C|/2的首非零modp阶一致，保所有C_p^b原first coefficient；没有给其非零值。 [完整证明](results/R1083-full-ray-global-autocorrelation-and-original-derivative.md)。
