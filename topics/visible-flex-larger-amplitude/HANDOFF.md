@@ -57,6 +57,6 @@ root于2026-11-30T10:23:36.086041+00:00在公共Actions临时partial sparse clon
 - **R1154有界曲率整圈。** 同R1151真实负K圈以有限N双驻波和真六回闭合，所有相位整2×2形算子<.91、真±1正常乘积；正宽c/(1+N)带上<.95，完整Gram误差≤C(1+N)d²。N一次固定；宽度和常数不冒整3.11肩或百万分之一收敛，继续付整个返回。
 - **R1155同g真中性轨。** 直接在同R1152整个F₀用真实ζ及单位速轨，全部相完整算子<.394但站>.38；两含角行精确、全材料欧弦不增，全reach≥.94、held>1.75、开握/δE同场。五图六jet源随稿；剩余径行要真实补，不把两行当全度量。
 <!--run142-thick-dwell-spatial-spheres-distributed-corrugation-->142 [实测](notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json) 双README真pull 25b0b21f28a6040dffeead8ddbab371be395b941
-<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 57bd56acdbeb836e96a6f2bf6c6fd46e783dd0aa
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 30c07d8fb1b3bee46ebbd158b70a47cfb01dd4ed
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 1c85900da6e1b498c8be167fe5ad212c75db992f
+<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 0347980f5fbd48b0f7292cae93b0995b576bcf69
