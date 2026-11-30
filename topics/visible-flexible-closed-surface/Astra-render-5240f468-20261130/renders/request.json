@@ -1,9 +1,7 @@
 {
-  "request": 1,
+  "request": 2,
   "targets": [
-    "crown",
-    "torus-a",
-    "torus-b"
+    "strong"
   ],
-  "purpose": "User-requested actual geometry renders, no new research optimization beyond exact historical reconstruction"
+  "purpose": "Reconstruct only original 2d9f9774 / b02ccbaa with six authenticated historical controls"
 }

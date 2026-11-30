@@ -6,6 +6,7 @@ import importlib.util
 import json
 import math
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import sys
@@ -14,7 +15,7 @@ import tempfile
 from types import SimpleNamespace
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[4]
+REPO = Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip())
 SCRIPTS = "topics/visible-flexible-closed-surface/scripts"
 SCIENCE = "9325f0563c7193430c038175ebf45067763282dd"
 DISPLAY = "068ed5d2d6d9115d6171cd64f847c46d95da9504"
@@ -64,6 +65,12 @@ def module(name, directory):
 
 
 def source(work):
+    for revision in (SCIENCE, DISPLAY, LEGACY, FRAME5):
+        check_commit = subprocess.run(["git", "-C", str(REPO), "cat-file", "-e", revision+"^{commit}"],
+                                      stderr=subprocess.DEVNULL)
+        if check_commit.returncode:
+            subprocess.run(["git", "-C", str(REPO), "fetch", "--filter=blob:none", "--depth=1",
+                            "origin", revision], check=True)
     archive = work / "src"
     scripts = archive / SCRIPTS
     if not scripts.is_dir():
@@ -80,6 +87,54 @@ def source(work):
     ):
         dest.write_bytes(subprocess.check_output(["git", "-C", str(REPO), "show", f"{rev}:{SCRIPTS}/{name}"]))
     return scripts
+
+
+
+def calibrate(scripts, work):
+    """Select an arithmetic backend by the two original physical input hashes."""
+    env = os.environ.copy()
+    base = work / "prefix"
+    base.mkdir(exist_ok=True)
+    # A prior successful probe records only numerical-library switches. The
+    # child still verifies source, material and all accepted position hashes.
+    options = [{}]
+    no512 = "AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"
+    glibc = "glibc.cpu.hwcaps=-AVX512F,-AVX512VL,-AVX512BW,-AVX512DQ,-AVX512CD"
+    for blas in ("Haswell","Zen",""):
+        update = dict(NPY_DISABLE_CPU_FEATURES=no512,GLIBC_TUNABLES=glibc)
+        if blas:
+            update["OPENBLAS_CORETYPE"] = blas
+        options.append(update)
+    fingerprint = work / "backend.json"
+    if fingerprint.is_file() and (base/"k617-level6144.npz").exists():
+        check(base/"k617-level6144.npz","collar")
+        selected = json.loads(fingerprint.read_text())
+    else:
+        for switches in options:
+            with tempfile.TemporaryDirectory(prefix="arithmetic-",dir=work) as d:
+                trial = Path(d)
+                conf = {**env,**switches}
+                collar = trial/"k617-level6144.npz"
+                print("Probe the original collar and port with",switches or "native CPU",flush=True)
+                subprocess.run([sys.executable,str(scripts/"3f95_strong_material_collar.py"),
+                                "--angular-primitive","--levels","6144","--out",str(collar.with_suffix(".json"))],
+                               env=conf,check=True)
+                if digest(collar)!=HASH["collar"]:
+                    print("Different collar identity:",digest(collar),flush=True)
+                    continue
+                subprocess.run([sys.executable,str(scripts/"3f95_r329_m15_port_replay.py"),"--new-candidate",
+                                "--work",str(trial/"disk")],env=conf,check=True,stdout=subprocess.DEVNULL)
+                if digest(trial/"disk/d3-port-m15.json") != HASH["port"]:
+                    print("Different disk mouth:",digest(trial/"disk/d3-port-m15.json"),flush=True)
+                    continue
+                selected = switches
+                shutil.move(collar,base/collar.name)
+                fingerprint.write_text(json.dumps(selected)+"\n")
+                break
+        else:
+            raise RuntimeError("This host did not reproduce the 7763 arithmetic after testing native and AVX2 backends")
+    os.execve(sys.executable,[sys.executable,str(__file__),*sys.argv[1:]],
+              {**env,**selected,"STRONG_B02_ARITHMETIC":"1"})
 
 
 def registers():
@@ -293,11 +348,16 @@ def main():
     args = p.parse_args()
     if args.frames < 3 or args.frames % 2 != 1:
         raise ValueError("Choose an odd number of frames >=3 to include the exact midpoint")
-    work = (args.work or Path(tempfile.mkdtemp(prefix="strong-b02-"))).resolve()
+    if args.work is None:
+        args.work = Path(os.environ.get("STRONG_B02_WORK") or tempfile.mkdtemp(prefix="strong-b02-"))
+        os.environ["STRONG_B02_WORK"] = str(args.work)
+    work = args.work.resolve()
     work.mkdir(exist_ok=True,parents=True)
     scripts = source(work)
-    S = module("3f95_strong_99958_sobolev_continuation",scripts)
     manifest = args.inputs or work / "input-paths.json"
+    if not manifest.is_file() and not os.environ.get("STRONG_B02_ARITHMETIC"):
+        calibrate(scripts,work)
+    S = module("3f95_strong_99958_sobolev_continuation",scripts)
     if not manifest.is_file():
         if args.inputs:
             raise ValueError("Missing requested existing physical manifest")
