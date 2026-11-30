@@ -20,11 +20,11 @@ jobs:
           - variant: q120
             run: 46404846129
             packet: 15370794055
-            tensor: 15372314318
+            tensor: 15373097099
           - variant: q145
             run: 46404846129
             packet: 15370719165
-            tensor: 15374012368
+            tensor: 15373452187
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:
@@ -99,7 +99,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           artifact-ids: ${{ matrix.tensor }}
-          run-id: 46408890898
+          run-id: 46408240999
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/regular-prefix
@@ -123,6 +123,7 @@ jobs:
           print(json.dumps({'input_identity':{k:p[k] for k in ['raw_sha256','physical_sha256','metadata_sha256','metric_sha256','port_sha256','actual_primary','frozen_peak','turn_caps','physical_end']},'tensor_sha256':hashlib.sha256((root/'tensor.npz').read_bytes()).hexdigest(),'cut_sha256':hashlib.sha256((root/'cut-cartesian.npz').read_bytes()).hexdigest()}),flush=True)
           PY
           python -u "$TOPIC/scripts/resume_605683e0/regular_prefix/interval_metric.py" --data "$RUNNER_TEMP/regular-prefix/tensor.npz" --out "$RUNNER_TEMP/regular-prefix/metric-auxiliary.json" --center-boxes 1024
+          python -u "$TOPIC/scripts/resume_605683e0/regular_prefix/true_profile.py" --data "$RUNNER_TEMP/regular-prefix/tensor.npz" --provenance "$RUNNER_TEMP/regular-prefix/provenance.json" --auxiliary "$RUNNER_TEMP/regular-prefix/metric-auxiliary.json" --out "$RUNNER_TEMP/regular-prefix/metric-physical.json"
       - name: Save all continuous bounds and any unresolved boxes
         if: always()
         uses: actions/upload-artifact@v4
