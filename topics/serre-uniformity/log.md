@@ -515,3 +515,13 @@
 - MT.2的n、三个对称和、分母(1+4z)^3+27A³z、3AC₁(3A+2+8z)全部独核；a1/τ0/全log0继续。原三线札记已推057707484ccfa2af1f33e85e49b4f0cad623c152，初次ref UNKNOWN已立即新头重建成功。
 - H/open旧态逐字归档后压已登记入口；继续固定系数在真实SS根的Hasse比较、actual pointed Poincaré首p与原二系数。全文纸证；O0–O6 OPEN。
 - 本push规则：2026-11-30 01:27:49 UTC预写读取main fc143642d8f7fcaff0e2d9826533945ff1c9141c；本次依次比较94提交/87文件、1提交/11文件、1提交/8文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：原 pointed Poincaré 提升与 raw 运输
+
+- root独核01fe2345accb1fe42846cf2a6b9274bfa5459b3b全PF1–22；回读R1164原完整刚化line、Miller槽和两整frames。补明raw a_Q非零因子及fractional模的正确限制，未用点值零误判。
+- ψ*L_Q整section与ρ^p u∘ψ给真实off-kernel系数，Weierstrass商H0保。弦最后二阶极、平移导数、ζ和−p及完整GM primitive四次展开皆纸核，PF13的5br/−b²X/2cX⁻¹/−rX′及真实division polynomial导数保源变量。
+- 固定±Q的Z_y总degree p²、H_(p−1)∈p²、全ratio p²项、raw Jacobian与常Moore上幺全部核；PF21显式Teich lifts。全部root/overlap同搬，未从一个p次幂局部unit删除下一p信息。
+- H/open前态逐字归档后压已登记长入口；R1437已推f7102cd08b1a585ad8bd22abb3dfa34dc0466624，先两次UNKNOWN即新头重建至成功。终端01:27:25仍无环境，真实pull仍11-29 17:30:15Z，API不冒记pull。
+- 继续指定Ω、modular fixedP的原整共链及低digits，O1实际三块/低pairing，O2真实12核/Hasse；O0–O6 OPEN，未作阶段收尾。全文纸证。
+- 本push规则：2026-11-30 01:34:39 UTC预写读取main 7232ac37f98b6f53a40e87a963fe28de6b60e577；本次依次比较30提交/30文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

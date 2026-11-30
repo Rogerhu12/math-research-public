@@ -132,16 +132,9 @@ R1423给β=0：原full-G小格W[G]Ω泛纤纯V_m，模p JH只W_hi/η；全部Wei
 
 [R1425](results/R1425-original-critical-period-independent-on-complete-contact-kernel.md)已统一排新critical行只是全部旧jets/首周期的线性组合：k=n+1，完整Γ图T−cA=O(X^(k+1))上，A₁²f=[X^(2k)]D(T−cA)，D=(1−X)^−2/3G^−3，D₁=5/48、D₂=485/4032。P(Z)除Π_(2≤r≤k)(Z−r)的−k/−k+1/−k+2三值给二差比−37/98；实际U_*有限和的f为明确单位。原pure Abel函数除p后次数恰k，低1…n仍未知。此只在ambient Γ取得；必须继续Γ∩imQ（即T_A^⊥限制）及实际饱和whole-MW/I/pI，不把新行独立性代其可达或共同根商类非零。
 
-[Honda首个p变形札记](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)在原R1021 full-p对象以marked Honda同构取v1=u,v2=κ固定。全部log项在|T|≤|varpi|收敛，真p挠点给log0；X=α^(p−1),Y=β^(p−1)的真实affine模型为d=−κh_p、κXYh_(p−1)=1 modp^(p−1)，保完整整数h及选定Weil分支。Frad=Z+W−p(d Cp(Z,W)+κ Cp(Z^p,W^p)) modp²；实际换基随之。真Q商norm Nβ=Z^p−ψZ+pκΣ_(i=1)^(p−1)ψ^(p+1−i)Z^(p+(p−1)i)/i，d组整相消。两套生成元及flat逐varpi层付模型同构。它给fixedP reader的新真实source，但目标形变两标量、Hodge单位比、物理b-map、Ω和两个节点仍待；不能把[Z^p]norm=1误作d_s=0。
+[Honda源](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)、[靶](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)、[KS](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)与[对偶character](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)的全部公式/真实framing、原高尾估值及来源逐字保于[本轮完整前态](open-archive-2026-11-30-before-pointed-Poincare.md)，不撤原范围。source完整h_p/h_(p−1)、Frad及Teich换基、norm首p和零支保；target u′=−εψ、j′=1至p^(p−1)，Jrad=Id modp²、βΓ=ĉ0。实际KS保Λ²/Λ0²=r0 B′/(B′0 r(B))·Δ^-1，靶Δ^-1/2首p/2ψ^(p+1)、两端J及actualCM常数均不得删。有限character a♯唯一不代Poincaré off-kernel：差−ρ^(p−1)H0，只有raw整/权1/Q-only三条件同时成立才压常数·p varpiβ。满framing可换Weil支，物理除真Λ；一般Ω、fixedP全图和低digits继续。
 
-
-[Honda靶参数与Hodge札记](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)已由同一实际商同源确定标准Honda靶参数u′=−εψ modεp^(p−1)及norm→Honda导数j′=1 modp^(p−1)。相容源/靶标记使特殊同源真T^p，统一分母与GH c_i索引给带乘子两式φ1(u′)=h′φ0(u)、pφ0(u′)=h′φ1(u)；完整周期尾和F(z)−F(−ψ)单位因子不除d或φ0(u′)，含其零支。原旧eigen参数u′old=F_s(u′)的首p由同一坐标运输a_s,b_s给，未称物理frame为一；真b=B_s(u′)、ωphys=Λ_s(u′)ω_H仍须同步算Ω/节点。一般κ缩放分清target a^p与σa。下一步用原KS把B_s和Λ_s联锁，不把Honda中d1=0搬作全部reader修正零。
-
-
-[物理Hodge–Honda KS联锁](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)：同一特征零GM的Wr=C/r与Honda水平基给Λ²/Λ0²=r0 B′/(B′0 r(B))·Δ_H^-1；r0=1−B(0)³使用实际CM提升，不替剩余s或Teich。GH整体Δ整性及tame次数给Δ=1−u^(p+1)+O(u^(2p+2))，故靶的物理微分必须保1+(p/2)ψ^(p+1)，sourceΔ模p²为1。两端真实J=(r0 B′/(B′0 r(B)))^(1/2)及Λ0相位全部保，常数水平矩阵以u0完整消掉。至此b-map与Hodge单位联为一个实际函数；仍须在固定P整cochain同步输运Igusa/Hodge生成元、原Ω和node，不能直接抬modp特征根或删低digits。
-
-
-[原Honda对偶点与有限character札记](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)付整个norm→Honda同构在缩放半径上的Jrad=Id modp²，证明由raw整权及带单位线性项的唯一方程，非analytic log单射。actual R=φP的Γ=Nβ(α)，其收敛挠点log迫βΓ=ĉ0 modp^(p−1)。χ_Q的唯一degree<p整代表由显式Gauss和给，c1/varpi^(p+1)=γ1∈W×，物理导数=(γ1/ĉ0)varpiβ/Λ_t(−εψ)；必须包含KS首p项、真实常数和jets。ordinary φ=V、dual F与R1200相同，但一般Hodge lift仍差−ρ^(p−1)H(0)。仅在原raw整、相同权1且只依Q三个条件下，首p差压为常数·p varpiβ；这些条件未授予全部Ω。继续原刚化Poincaré/Čech off-kernel frame单位及两节点，不能由finite character唯一性删掉。
+[原pointed提升与raw改元](notes/2026-11-30-original-pointed-Poincare-lift-and-raw-parameter-transport.md)以ψ*L_Q的唯一刚化section锁ρ_V^p u_V∘ψ=1、aPoi=u′_V/cφ及与有界代表差−ρ^(p−1)H_Q(0)。真实物理系数=cψ/Y_Q·(5br−b²X_Q+2c/X_Q−r dX_Q/db)，同原division polynomial可给导数；物理/Honda frame差不删。固定±Q的奇raw参数Z_y实现α†=α−pDβ，完整unit比1−p²ΔR、根/overlap、raw Jacobian及Teich level共轭均付。仅原椭圆系数来源；一般Ω和modular fixedP整共链箭头仍待。
 
 ## O5：原固定 Y 的有效断点
 
