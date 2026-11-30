@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 35d5d22565c71df5f8612f401bc2e23a45f2d638；私库 a567c815f75ebb748a3a488aabad213c637e4564；2026-11-30 10:30:23 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 10:30:18 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 7d8e61f3c3d5f9cf49b32eb74193c7c8f246273d；私库 8156e14a93ba1d91be5b14ecdad995ff37094753；2026-11-30 10:30:47 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 10:30:41 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原首 Kummer、Miller 与完整角
 
@@ -57,3 +57,6 @@ central新1881全frame任意固定Cartier次非零、2481 degree-two genus补标
 
 
 [degree-two全Pic筛](results/R1084-degree-two-complete-picard-genus-sieve.md)：小r处真Jordan令每r|discO，2^(k−1)|h(O)而h≪p log²p，k=O(loglogp)排p|h。全frame质量∏r(r−1)单位、SS排除；原Fr²完整修正迹成立，AS tag=s^p+s，未自动取m。
+
+
+[Jordan对原块的真迹](results/R1084-squarefree-jordan-trace-original-block.md)：新小r处全m lifts只unram；finite inertia p′与Hasse严格排Steinberg level raising。K(r)型仅1⊕St，真Jordan迹1/0，故commuting算子加这些标记的m迹等原层；算术取m仍未付。

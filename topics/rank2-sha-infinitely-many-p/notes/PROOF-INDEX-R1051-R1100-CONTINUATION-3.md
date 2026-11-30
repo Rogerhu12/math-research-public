@@ -142,3 +142,6 @@
 
 
 **R1084：真实 degree-two Frobenius 的完整 Picard 算术迹**：平方自由小素 Jordan 标记给每个实际 multiplier order 的2^(k−1)|h(O)，配合h(O)≪p log²p排除p整除；M=p^o(1)仍有非空普通包。所有proper类、原水平双线、完整Weil分支及固定frame质量保留，真实Fr² bad零迹与s^p+s标签成立；未将其自动局部化。 [完整证明](../results/R1084-degree-two-complete-picard-genus-sieve.md)。
+
+
+**R1084：额外 Jordan 标记在原 Hecke 块上的迹精确回原层**：全部提升的m包在所选小r均unram，p′有限惯性排类型、Hasse界排Steinberg congruence；实际K(r)表示为1⊕St，非标量Jordan的迹分别1、0。故与新群交换的真算子在指定块加标记后，其迹等未加级不变部分；仍须合法从完整算术关系选块。 [完整证明](../results/R1084-squarefree-jordan-trace-original-block.md)。
