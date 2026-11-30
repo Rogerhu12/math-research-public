@@ -184,3 +184,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：任意深旧除点匹配下，同一物理 p-log 仍分离（2026-11-30）
 
 在原 ordinary bad 假设下，固定浅旧域 U_h、旧素批 R 和最后素 q₀，对任意深 L 可使新 q′ 在全部旧 MW 的 p^L 除点、E[p^L] 与实际关系根上有相同 Frobenius，同时 core 斜率差精确有阶 a=rh。原全部 Artin 纤维经整数 binomial 压缩后，同一 Q_p 的物理 log 分别为 0 mod p^m 和精确阶 a+d<m。因此其零谓词不可能在这条旧域塔上连续；尚无这种连续性输入，不能把条件分离本身当成主矛盾。 [完整证明](results/R1084-matched-last-primes-and-one-physical-logarithm.md)。
+
+### R1082：固定负二完整包中，实际 scalar 生成元变换达到恰一次 p 损失（2026-11-30）
+
+在真实 U_L scalar 实现中，固定 dyadic toric 线及全 137 Gauss 向量的 norm 条件令原 p 邻接的所有字符项取正值；固定水平 Ramanujan 界给充分大 p 的实际返回边。选择一个真实 ordered-pair 稳定子轨道重标，完整 old Gram 的中点项和 companion 坐标都精确有阶 −1，故原完整周期变化精确有阶 vλ(t_p)−1。这里已证明该 scalar 模型的可实现探针；未证明未收缩各 tame 分量上同一 coarse frame 的额外相容，也未产生所需的无穷素数。 [完整证明](results/R1082-fixed-minus-two-physical-generator-change-attains-one-p.md)。
