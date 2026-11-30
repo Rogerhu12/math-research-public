@@ -346,3 +346,8 @@ Registered actual351-control06e1 child of5f232269 on the unchanged R394 complete
 ## 2026-11-30 13:54 UTC — R404 second complete eight-packet refinement
 
 Registered actual610 plus the six accepted04fd Cartesian increments, without changing the native48-phase complete metric. FullU2.623019304e−6 is strictly below parent trueL2.7110561771e−6; child trueL2.4583167514e−6 explicitly remains above tolerance. Exact local Bernstein extraction paid the new entity's six jets, full reach.107, true positive-width grip, held displacement and endpoint volume separation. Two literal near-even control discrepancies are covered without modifying their bytes. Three actual descendant STL each3964284B were generated. Root six-packet full-held least squares stopped after exactly3 acceptances; a new actual physical Green spectral solve now continues the identical problem.
+
+
+## 2026-11-30 14:30 UTC — R407 first complete sub-ppm thick family
+
+Registered the actual unequal-packet69d native closed sphere. Exact Bernstein, correlated fourth-order terms and the complex-amplitude tail give whole marked GramU<9.942016e−7 on the fixed48-phase complete metric. Its own full reach.1107, initialD<1.106523579, actual positive-width grip and held/noncongruence bounds pass the new10% requirement. Three actual3964284B meshes were generated and the delivery ZIP was saved. This finite construction is explicitly not completion of criterion5. Two real spatial/time levels and the subsequent sparse physical solve continue on the identical g. Root full-signed69d initialization suffered137 with0 acceptances; all old actual six-packet fields and exact sources were retained.

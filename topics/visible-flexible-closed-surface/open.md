@@ -2,6 +2,10 @@
 
 Astra-visible-flex-3f95e8ce-20261129持续进行，未完成。完成指标按当前README全部条款；任何新输入的几何通过、有限网格下降或局部准确领都不能代替完整同g≤10⁻⁶及固定问题的真实收敛。旧各分支的问题、失败、真实身份见[前open至R389](notes/2026-11-30-3f95-open-through-r389.md)和HANDOFF，不重做已经登记的结论。
 
+## 0. 已有完整1ppm输入，当前首要剩余为固定问题真实收敛
+
+[R407](results/R407-unequal-packets-whole-one-part-per-million.md)新69d已独立付全闭C²/全时嵌入、新10%reach、5%held、真实大H、含反射非全等及完整同g全域U<9.942016e−7。原生有限缺陷不解决条5。现沿原48相完整g，d133/cd1e实际两层已给三实体相邻严格全域下降；继续真正增自由并解物理位置到有根据的求解容差。root完整真实H补集与strong分相稀疏主方程分工；任何新场均另付自身全域Gram/几何。旧分支和实际失败完整保留，不为微小上界比较间隙宣告完成。
+
 ## 1. 当前有充分厚度和可见运动的实体
 
 [R390](results/R390-standing-thickness-and-exact-moving-sleeves.md)提供常宽脊厚圆管、厚胶囊、两准确活动袖及真实内负K口。原几何的完整Gram并未收敛。short在非圆初态的准确完整g下解真实帽XYZ，并开放与该g兼容的边口形状；[R394](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)的两非平准确袖已同一完整g三次严降至全域<.108、自己全强几何过门。固定末像任意2D材料登记仍>.000375；[R399](results/R399-physical-shoulders-same-metric-and-complete-normal-tube.md)已改变两肩并以自己的全域证给U .10499927842<父L>.10533、r≥.273/D<2.71823014；同场held/H/δE通过。[R402](results/R402-two-moving-shoulder-directions-and-fixed-initial-metric.md)两空间分量真351控制先给U .08979997550，随后[R403](results/R403-two-moving-shoulders-and-uniform-horizontal-support.md)十五真步给U .08349994063<父L .08546234989；每层自己的新10%厚度完整通过。真实全水平支撑将含反射商下界提高到.01744299845，后续可扩大内部自由度并重新验自身支撑。仍继续真实空间后继至容差。圆初态的一阶禁阻不是本题不可能性，已有限定不再重复。
