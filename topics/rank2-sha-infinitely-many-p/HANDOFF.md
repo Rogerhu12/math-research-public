@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 41dde75100a7a1292aafb03945f25d9974e9c04f；私库 7b1d07f54de786d34f8f80d05b039ea82199273c；2026-11-30 07:16:54 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 07:16:53 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 01e58a4ba742ec9aa800bc5b1cf6d5ab10eb29b5；私库 c9ee806a3f26e9bc67875135bf7c9db11ec23802；2026-11-30 07:19:20 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 07:19:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前主攻：固定E137同一原整量
 
@@ -44,7 +44,8 @@ E:y²=x³−137²x。rank≥2及原所有strict/FS由[双惰第二除法](result
 [原mixed p²q](results/R1084-mixed-p-squared-fermat-moment.md)：E389 SS且split K−7，p面−(p−1)旧面；bad先杀Dq,DqDt，positive strict于p,q及新t全FS给DpDqY∈pE。e=p(p−1)<p²−1使log(pE)=p m；完整logZ=A_pM0−pM1含各父点j(a_i)，依次M0,M1 modp零。研究p无穷及M1非零均未付。
 
 [深一整测试](results/R1084-integral-depth-one-tests-and-annihilator.md)：原M到τ无Hom，Ext¹=O/(ζ−1)；全W/split norm/wild trace的各除法已付。中心A深格p⁴单位但原M严格0；非对角K1读−(B22−B11)/2。Gee/LW/IMT付真weight2 level389p⁴q²、全部原型/根号+，未付L非零。
-[原radial非中央回返](results/R1084-original-radial-noncentral-return.md)：i′/r′真split-normalizer等变，r′i′/p在A⁻为可逆对称卷积，正确S+S0及U=(p−1)³/2。D⁻原odd和原λ全Heegner/Artin输入给λ(r′i′D⁻)/p²=−U M1 modm；绝对返回已付，含原λ的外向量独立非零仍欠。新6b1a214 global Igusa J/原Hodge类在审。
+[原radial非中央返回](results/R1084-original-radial-noncentral-return.md)：真i′/r′ normalizer等变，r′i′/p在A⁻为可逆对称卷积，U=(p−1)³/2；原λ全Heegner/Artin输入给λ(r′i′D⁻)/p²=−U M1 modm，独立非零欠。
+[全局第二Igusa矩](results/R1084-global-igusa-second-moment.md)：完整q+1 lines的I_(u,j)=j保N_U，整J=(Θ^(p−2)−Θ^(p(p−1)−1))F/[p(p−1)]在Ig(p²)/µ_(p−1)，M1=J(x)+j(a)F0(x)。γJ−J=−2F0给原e_F/old-orth Serre单位；真SS全分歧令pull H¹O单射并有真实s′检测。指定CM值/完整算术trace非零仍欠，Hasse counterterm正在核。
 
 [原全对角迹恒零](results/R1084-full-native-diagonal-brandt-vanishing.md)已无条件封原允许trace：raw α真a_l、p深0+、q−、389−、∞−，全Fr保包，HK逐项零，含广义块。不得继续找这些对角迹非零。
 [整old-orth](results/R1084-integral-old-orthogonal-differential.md)的H-etale/f块自由、P像sum∈a及Serre配对单位仍保留，原厚层返回欠。[例外角](results/R1084-exceptional-torus-identities-selfdual-boundaries.md)End-Tate Id单位但真389箭使−χK389；K−43错号、Ki相应Rankin全零；已核整C∈(U−V)/平方，非首系数非零。

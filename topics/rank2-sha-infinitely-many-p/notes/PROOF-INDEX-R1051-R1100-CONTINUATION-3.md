@@ -28,3 +28,6 @@
 
 
 **R1082：原完整Cnorm在p⁴精度恰为三个普通球Hecke迹的指定组合**：全原f标记weight1 F与固定四阶标记h给Σ_H S_Hδ_H^n=p h0^(−pn)T_p(Fh^n)(E)。真实e_H−1∈ρ²令(J^p−1)∈p m，二阶binomial与全ramified trace精确保模p⁴，仅需n=p,p²+2p,2p²+3p三项。各归一p幂及Weil分量全保，尚缺同一组合的无穷p上界。 [完整证明](../results/R1082-three-spherical-hecke-original-trace.md)。
+
+
+**R1084：原第二mixed矩为真实wild Igusa整函数，野差分读回同一Serre单位**：完整N_U的q+1 lines权I_(u,j)=j先组成原Φ_I；整J=(Θ^(p−2)−Θ^(p(p−1)−1))F/[p(p−1)]给M1=J(x)+j(a)F0(x)，真实基变换为J↦J−2j(b)F0。γ差−2F0对应原e_F及old-orth Serre单位；SS全分歧保证原H¹O单射至真实wild cover，并有regular s′检测。仍未把单位变成原指定CM值或完整算术迹非零。 [完整证明](../results/R1084-global-igusa-second-moment.md)。
