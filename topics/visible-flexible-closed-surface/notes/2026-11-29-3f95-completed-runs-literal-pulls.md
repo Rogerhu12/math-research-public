@@ -387,3 +387,14 @@ Root separately fetched QUEUE at all three exact private HEADs. This topic remai
 ## 2026-11-30 — actual time-harmonic position fixture
 
 Run46368466996/job141679556205 completed successfully. Root read its literal partial clone/pull and rule gates: public **06:44:37 UTC / 1e2a20ab9a7df61263fcfa6a6ee837996aebd587**, private **06:45:28 UTC / fe282564fca69abc30f5dee39ef79ed37f756746**. The public root/topic/private root README blobs remain 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615 / 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a; no rule diff was present. Root separately fetched QUEUE at that exact private HEAD, blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c; this topic remains in progress under the current session. The fixture is a synthetic physical ripple with full initial metric, not an actual h24 whole-surface result. Next dual literal-pull deadline: **07:44 UTC**.
+
+## 2026-11-30 — completed three-cell/hotspot proof and actual h24 time pilot
+
+Root read both original logs' literal partial clone/pull commands and complete rule gates. Public root/topic/private root blobs remain 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615 / 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a; no rule diff was present.
+
+| Actual run / job | Public pull UTC / HEAD | Private pull UTC / HEAD |
+|---|---|---|
+| 46367307344 / 141675880585 | 06:34:54 / 09aaa6101b4dbd1967475bb5a18bb543cb68f5fd | 06:35:38 / 3c47d287c2b469acd0ef98f7fcce6a8fbbec5e23 |
+| 46369137425 / 141681677203 | 06:50:09 / 6c7d57f7ee622a303c3d65a25a3b5e70d2e48659 | 06:51:01 / b0916b1d6a4c56c4731e687127f875f57caaa7d5 |
+
+Root independently read QUEUE at both exact private HEADs, blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c. This topic remains in progress under the current session. The first run completes the original903c geometry and the new6f55 full proof. The h24 run measures actual c70/f674/2d9/91bc input and creates a new initial bridge metric f7a12548; it is distinct from canonical acd/648b/fda. No raw regenerated output was committed. Latest fully read dual pulls: **06:50:09/06:51:01 UTC**, next deadline **07:50 UTC**.
