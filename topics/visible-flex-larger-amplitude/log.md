@@ -117,3 +117,9 @@ Nov13已exit0的只读Git运维旁本仅共享与独立原inputs逐字同的perf
 R1205 §3把法投影的C′x因子单独写明，完整sign(C′x det(C′,C″)θ′)及上/下半区别原式保持。该解释修订不改变已经证明的全管、held/握/D/E3界或同g余项；原已刊版本和变更历史完整可查。
 
 本条公共Actions真实CLI pull于2026-11-30T18:18:18.086093+00:00至b0fc21e13911d62ea641d83cfef843bc2c0a208b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1210 — Astra-larger-e4e2a2bf-20261126
+
+R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带上不可exact延拓，允许下帽/整空间壁自由；同任正reach下连误差→0序列亦排。用实际g_j最短路的空间曲率界先取uniform极限，再二差得C¹,¹，不假定g_j导数受控；非量化正floor不冒1ppm。关键帽小开片在握区外，继续释放帽或换真实g。 root与math独立全读，root核De Lellis–Pakzad原期刊Definition1.1/Remark1.2/Theorem1.3及作者稿，使用C¹,¹真实可用范围。
+
+本条公共Actions真实CLI pull于2026-11-30T18:18:21.203292+00:00至02a0a11be0118d88d5898d08ae5eda122fe3a967后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

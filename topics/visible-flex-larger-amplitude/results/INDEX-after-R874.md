@@ -75,3 +75,5 @@
 - [R1208 — Free-cap exact realizations of R1206 still have small whole-image motion](R1208-a-fixed-open-grip-controls-the-whole-image-for-every-exact-immersion-of-the-R1206-metric-with-both-caps-free.md)。R1208对R1206原g/闭H给任意C²精确等距浸入的全像held<.160≤.080D，允许两帽和全部界面自由，连embedding/reach都无需假设。真上下K>0连通肩从H同位延拓，固定直线段，再用两条真实近弦控制剩余负K盘；不外推ppm。该原g/Grip已被排，继续换输入。
 
 - [R1205](R1205-two-moving-developable-disks-a-macroscopic-grip-rotation-and-a-periodic-orthogonal-coordinate-flow-on-the-whole-thick-sphere.md)：双完整可展盘、厚闭体及宏握旋转；两原对角/真S¹消mixed，但同g余两行有实站正底，继续修全场。
+
+- [R1210](R1210-the-flat-periodic-belt-of-the-initial-R1205-metric-excludes-every-positive-time-hard-upper-cap-even-as-a-bounded-reach-zero-error-limit.md)：原平闭柱排每个正相指定上帽的exact及统一正reach下误差→0；仅给非量化正底，握外帽可释放。

@@ -47,3 +47,5 @@ R1206真有限q=±.30完整闭体有reach>.295/D0<2.28/held>.535/闭H≥.56；�
 R1208对R1206原g/闭H给任意C²精确等距浸入的全像held<.160≤.080D，允许两帽和全部界面自由，连embedding/reach都无需假设。真上下K>0连通肩从H同位延拓，固定直线段，再用两条真实近弦控制剩余负K盘；不外推ppm。该原g/Grip已被排，继续换输入。
 
 R1205新双可展帽同真实闭体：整reach≥.230/D0<2.29/held>.474/闭握≥.476/E3>0，曲率包不反号且H在内在平上帽；原两对角exact，真S¹流消完整mixed后余U_u²与1−(pC′z)²，全误差<.374而实站log比>.149。完整几何不冒全g；指定终帽的flat闭母线障碍由R1210另审，继续自由帽/新g。 详见[完整R1205](results/R1205-two-moving-developable-disks-a-macroscopic-grip-rotation-and-a-periodic-orthogonal-coordinate-flow-on-the-whole-thick-sphere.md)；下一步必须真正改变空间返回或硬帽条件，不继续当前同一实站有底的标号场。
+
+R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带上不可exact延拓，允许下帽/整空间壁自由；同任正reach下连误差→0序列亦排。用实际g_j最短路的空间曲率界先取uniform极限，再二差得C¹,¹，不假定g_j导数受控；非量化正floor不冒1ppm。关键帽小开片在握区外，继续释放帽或换真实g。 详见[完整R1210](results/R1210-the-flat-periodic-belt-of-the-initial-R1205-metric-excludes-every-positive-time-hard-upper-cap-even-as-a-bounded-reach-zero-error-limit.md)。保全部R1205正面几何与固定残差；不将这个特定hard-cap障碍外推为总题不可能。
