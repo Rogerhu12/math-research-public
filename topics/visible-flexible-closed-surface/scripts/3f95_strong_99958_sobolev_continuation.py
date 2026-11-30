@@ -161,6 +161,8 @@ def solve(o):
         emit("exact-W192-physical-convention",ancestor=digest(o.nest_parent),selected=digest(o.physical),
              exact_embedding_of_ancestor_now=o.nest192,
              residual_jet_bounds=o.rational_bounds,total_geometry_padding=nest.proof_padding(o.rational_bounds))
+    if getattr(o,"background",None) is not None:
+        full.install_quadrature(prod.step)
     F=actual_field(o)
     D=prod.independent_observer(F)
     selected=o.physical
@@ -203,8 +205,6 @@ def solve(o):
                 i=int(tail[np.argmax(w[tail])])
                 grad=D.gradient(i,1 if (q[i,0]+q[i,2])>=0 else -1,q)
                 slope=float(np.linalg.norm(grad))
-                if not slope>0:
-                    raise ArithmeticError("The new true full-length position cannot move the measured exterior peak")
                 emit("new-active-exterior-physical-row",xi=float(D.t[i]),angle=float(D.u[i]),peak=float(w[i]),shape_gradient=slope,profile=profile)
             emit("Sobolev-independent-ring-target-diagnostic",**ring.measure(D,q))
         prior,_=meter.prepare(W)

@@ -57,6 +57,7 @@ def fixture(work):
     G=load("3f95_strong_99958_correlated_gram")
     full=S.full
     full.install_gram(G.M)
+    full.install_quadrature(S.prod.step)
     br=S.module("3f95_short_bridge")
     warp=S.module("3f95_strong_material_warp")
     loc=S.module("3f95_strong_local_bridge")
@@ -98,6 +99,16 @@ def fixture(work):
     F.o=NS(physical=x)
     full.augment_field(F,b,loc)
     assert np.array_equal(F.background_group[2],base)
+    F.ref=F.rp.Replay(br,ends,(2*np.arange(181)+1)*np.pi/(6*181))
+    # A scalar first derivative, DtN radial integration and length integration
+    # all consume the same four-term position on partitions containing frozen knots.
+    rr0=S.prod.step.shape.load_reference()
+    nt=2;nu=11
+    st=S.prod.step.canon.Moment(F,nt,nu)
+    tn=rr0.nodes(F,nt,nu)[0]
+    mk=S.prod.step.marks.quadrature(F,nt)[0]
+    if st.V.shape[:2]!=(len(tn),nu) or len(tn)<=2*96 or len(mk)<len(tn):
+        raise ArithmeticError("Missing full-field integral groups")
     pp=G.check_map(F,c,x)
     assert pp["squaredFrobeniusUpper"]<1
     opts=NS(collar=b,port=c,seed=x0,local=b,overlap=x,background=b)

@@ -244,9 +244,12 @@ def main(o):
     outside_t=Q(float(.9821476091476091))
     if Q(float(F.core[0][1]))<=Q(.72) and cap<=Q(.72) and (F.background_group is None or Q(float(F.background_group[0][1]))<=Q(.72)):
         outside_value,outside_index=exact_point_lower(coarse_state,target,outside_t)
+        active_end=Q(float(F.meta["window"][1]))
         exterior=dict(lower=outside_value,normalized_t=str(outside_t),angular_index=outside_index,half_sector_nodes=181,
-                      applies_to="h24 with the indicated core, chart and any C2 position corrections supported in [0,.72]")
-        print(json.dumps(dict(stage="compact-support-exterior-point-witness",**exterior)),flush=True)
+                      parent_seed=ids[3],fixed_g=ids[2],active_right=str(active_end),
+                      current_physical_field_has_this_immutable_witness=(active_end<=Q(.72)),
+                      applies_to="Only the h24 seed with the indicated compact core, compact chart and physical corrections supported in [0,.72].")
+        print(json.dumps(dict(stage="historical-compact-space-exterior-point-only",**exterior)),flush=True)
     else:
         exterior=None
     del coarse_state
@@ -287,6 +290,7 @@ def main(o):
         del coarse_state,coarse_map,prior,sourceframe
     NEST_BOUNDS=fine_remainder
     actual_rows=None
+    actual_outer_point=None
     records=[]
     pending=None
     passed_upper=0.
@@ -303,6 +307,12 @@ def main(o):
         physical=raw.Physical(F,frame,additional,True,rows=actual_rows)
         actual_rows=physical.rows
         chart=raw.Chart(F,o.chart,frame)
+        if depth==0:
+            _,ll,_,_=bounds(physical,target,chart,outside_t,outside_t,0.)
+            jo=int(np.argmax(ll))
+            actual_outer_point=dict(physical=ids[5],chart=M.energy.canon.digest(o.chart),lower=float(ll[jo]),
+                                    normalized_t=str(outside_t),half_sector_nodes=n,angular_index=jo)
+            print(json.dumps(dict(stage="selected-marked-physical-field-exterior-point",**actual_outer_point)),flush=True)
         half=I.iv_pair(iv.pi/(6*n))[1]
         pending_next={}
         unresolved_moments=moments.Integral() if moments is not None else None
@@ -390,7 +400,7 @@ def main(o):
              exact_nest_jet_error=NEST_BOUNDS,compact_incoming=incoming,current_disk_proof=disk,positive_chart=positive,whole_domain=whole,initial_cells=base,
              all_common_metrics_marked_pair=phase_best,threshold=stop,remaining=previous_count,passed_upper=passed_upper,true_point_lower=true_lower,
              rigorous_upper=max(passed_upper,records[-1]["current_upper"]) if whole else None,
-             coarse_h24_point_lower=h24_witness,compact_support_exterior_point=exterior,additional_actual_predecessor=predecessor,
+             coarse_h24_point_lower=h24_witness,historical_compact_space_exterior_point_only=exterior,selected_marked_exterior_point=actual_outer_point,additional_actual_predecessor=predecessor,
              strict_h24_descent=whole and max(passed_upper,records[-1]["current_upper"])<h24_witness[0],
              strict_whole_descent=whole and max(passed_upper,records[-1]["current_upper"])<coarse_witness[0],
              levels=records,bridge_upper_at_most_one_part_per_million=success and passed_upper<=1e-6)

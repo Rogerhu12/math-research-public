@@ -191,3 +191,41 @@ def geometry(cg,options,background,nest,ancestor,bounds):
                rational_minus_rounded_jet_bounds=bounds,additional_coordinate_padding=padding)
     options.out.write_text(json.dumps(out,indent=2)+"\n")
     return out
+
+
+def install_quadrature(step):
+    """Include the compact frozen group's material knots in all signed numerical integrals."""
+    if getattr(step,"full_group_quadrature_installed",False):
+        return
+    def knots(field):
+        info=getattr(field,"background_group",None)
+        return [] if info is None else np.linspace(*info[0],len(info[2])+2)
+    def augmented(fn,original,replacement):
+        source=inspect.getsource(fn)
+        if source.count(original)!=1:
+            raise ValueError("A physical quadrature partition changed")
+        space=dict(fn.__globals__,fourth_knots=knots)
+        exec(compile(source.replace(original,replacement),__file__,"exec"),space)
+        return space[fn.__name__]
+    moment=step.canon.Moment
+    moment.__init__=augmented_method(moment.__init__,knots)
+    prior_load=step.shape.load_reference
+    def reference():
+        ref=prior_load()
+        ref.nodes=augmented(ref.nodes,"edges=np.unique(k);","k.extend(fourth_knots(F));edges=np.unique(k);")
+        return ref
+    step.shape.load_reference=reference
+    step.marks.quadrature=augmented(step.marks.quadrature,"edges = np.unique(edges)","edges.extend(fourth_knots(field))\n    edges = np.unique(edges)")
+    step.marks.diagnostic.__globals__["quadrature"]=step.marks.quadrature
+    step.full_group_quadrature_installed=True
+
+
+def augmented_method(fn,knots):
+    import textwrap
+    source=textwrap.dedent(inspect.getsource(fn))
+    original="k=np.unique(kk);"
+    if source.count(original)!=1:
+        raise ValueError("The physical scalar quadrature partition changed")
+    space=dict(fn.__globals__,fourth_knots=knots)
+    exec(compile(source.replace(original,"kk.extend(fourth_knots(F));"+original),__file__,"exec"),space)
+    return space[fn.__name__]
