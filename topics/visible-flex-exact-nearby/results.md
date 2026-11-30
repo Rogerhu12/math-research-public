@@ -219,3 +219,5 @@
 - [R175：实际双侧共同列残差与正侧末端收费](results/R175-actual-bilateral-common-column-residuals-and-terminal-positive-charge.md)：原两端science与整log双链完整接收；正侧费用<3.63e−14，负侧旧插值真残差下界与未付矩阵门明确，继续新连续192模试探。
 
 - [R167：算术平极的真实非线性圆盘图](results/R167-arithmetic-flat-pole-exact-nonlinear-disk-chart.md)：完整半无限weighted CR逆保两mean，以analytic IFT给固定metric全频C²嵌入极帽，并由极点真极限消rotation/translation周期。中部与闭合仍待。
+
+- [R173：四次算术度数的极端正则与三阶设计](results/R173-degree-four-polar-regularity-and-cubic-designs.md)：权重1/2将真实全频极帽降至d4，并以正cap Dirichlet唯一性将全局H0→H1补解识别为物理衰减解；保全部三阶tensor极限，不授有限闭族。
