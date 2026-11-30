@@ -22,6 +22,8 @@ H16本次提交：仅接真42/15387458588，以容量根实际移两帽，先对
 
 [半径二jet消元](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J=Hess r+r(K_g−det_k Hess r)k须有k单位零方向；还须两真实闭形式/周期/端迹及主曲率盒。任意r(p)在整圈非零K带上精确不可能，仅限该径类；全二维r和三维场仍开，无1e−6定量排除。
 
+同一[半径二jet论文§5](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)新增真正的全环重建：把已选高度/角向共框分别投影到两真端迹的单值高度及绕1角势，容量常数为(<γ,dw>−J)/C，并实际移动外帽。未混合实体的三Gram相对谱误差由统一一阶场误差ρ给出2ρ+ρ²；积分小不冒全域sup，插值/端窗后的实体须另测。
+
 ### R940B/C：两固定材料的最新真实变化
 
 **R940B：原单帽固定g。** 真峰修复4空间3图后另3分布空间；[联合minimax实返](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md) run46438956185/job141918466202为0新增，仍7空间3图。新232916937310ns、官档15389730098/SHA5eec5cb0…。旧65×173η.25987191，新77×193η.25638951同体不同网，不作收敛；89角D10.24277883/κτ.87483327/held3.17603378/partner+.17408364/球−2.456e−10。法圈两网RMS见实返note。均为有限标签全yaw，未成连续全g/reach。下一真空间及材料选择用[不依赖预选径函数的法圈式](results/R940B-a-normal-circle-test-independent-of-the-radial-metric.md) $a=Ib$ 和全导；其固定纬叶族精确必要性不排C⁰近g或换叶族。B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，原B历史保留。全纬分别读原η/角均η/两点下界、a−Ib及点q；径向三SPD分量与共同XYZ联合，保旧物理峰/双序球/宏动。89×211新网及97角实体实际下降后才另定新g，接固定新g的真实空间加密；本次不称已有同g收敛。
