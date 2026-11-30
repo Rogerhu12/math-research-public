@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
           mkdir "$RUNNER_TEMP/r395"
-          git archive b7028cf776811ae7361eeb217030d6557c22f250 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 7fd63029f549422f9d9b899b8c021c0dca781527 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -71,10 +71,15 @@ jobs:
           cd "$S"
           sha256sum -c <<'CHECK'
           eddcbc13c3335148bb78acae87a6082de3c83ace1b28829ad791411b3008c1b8  3f95_strong_waist_cooriented_full_seed.py
-          2aba73727710abaae7779a71632f92dd1969fc8ae575605f5707acd1b19dd72d  3f95_short_waist_exact_parallel_metric.py
+          7a262c8004f060b6fff130fb1821ecefc1aaa0873f2866cab4993a49f3ed737c  3f95_short_waist_exact_parallel_metric.py
+          4a3f92bf73cccc29ad96820769eba49248b022e86726a2b5e38889547e1daf8e  3f95_short_waist_parallel_metric_refinement.py
           CHECK
           python -u 3f95_strong_waist_cooriented_full_seed.py
       - name: Evaluate all six actual jets, the original full metric, curvature and marked equator
         run: |
           set -euo pipefail
           python -u "$S/3f95_short_waist_exact_parallel_metric.py"
+      - name: Fit actual meridian and transverse positions with the parallel metric fixed
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_parallel_metric_refinement.py" "$RUNNER_TEMP/parallel14.npz" --spans 14 --steps 8 --rad 39 --angles 47
