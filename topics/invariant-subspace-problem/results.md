@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **新 FIRST 登记／整 C58 的全部 QQ 字段与原重数 ordinary 回返** — [4038登记](notes/2026-11-30-Gamma0-whole-C58-all-fields-FIRST-registration-8542.md)。1639行源/503行输入全文根审，0新目标预执行；同一预算必要输入生成、全因子/全31cofactor/固定8源/单一目标、实际15 RAW/Quad基与原重数完整DAG。120s/1GiB/135，待实际返回。
+
 - **纯普通位置恢复／真三次唯一恢复双活动 A 与简单 C** — [R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md](results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md)。kRZ误差修正后完整短除，旧zeta及A−C来源付首一化/subdiscriminant；A*/C*全部差、判别式三差商与全厚度反向因式双向保原A²C。固定K随MR/Sym5运输，全部原条件回四位置，未称有限或空，0数学执行。
 
 - **纯普通整面排除／J0 与 chi 同零由真实 PB/EB 十阶常数伴随关闭** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md)。保完整奇jet与自由二次，q2全域上手工mod5互素给固定10×10 QQ常数矩阵非零行列式，伴随及普通q2商回真实原源。仅1∈(I,J0,chi)，未称J0或一般图空，0数学执行。

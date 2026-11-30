@@ -479,3 +479,9 @@
 - 根核Vhat的kRZ修正使B/Z字面同零、两个首一因子的完整普通短除、最高c3=ζ及度≤2原余式；Δ−(A−C)²和A*/C*两个误差逐项重推，全部旧位置差原支持随替换保。
 - 判别式D的三有限差商逐项核；根用depressed cubic独立核完整反向factor两D误差与K3²−4Δ³=−27D，所有nil厚度保，A双点与C简单点不交换/选根。只给真实因子关联双向，不代全临界理想。
 - 明确MR=[[r,1],[1,0]]/det−1与Sym5同时运输固定K，旧无穷点保。原16P/11N、活动/Z mean、真实A derivative、weights/scales全按有限差商运输；S/R不加mean，不付未知kRS/ell(R)/新头。四位置相容继续，未称有限或空。
+
+2026-11-30 19:36 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4038新FIRST源10661b2b9311dc3bda65c3877858efd74e9c3fbf/63537B/1639拆行/SHA256f6c886b1a96cd7495f627b040d7a8b36f8bc846a798ef0a4ffb276918c6d6e6a；输入最终ea2e1e13b3c772953410b1b1b892d11f564c964b/15937B/503拆行/SHA2568c96368c80aee36f9694bb199a8aa4f8e2f9d1aa55e1888eaf441f49a4b68a0e。
+- 根全文读新header/尾862–1639和完整503输入，逐字确认旧4031从import time起28601字符完整相同，必要生成全在同一新预算；输入仅排版补一个ASCII空格且反向比较，其余与源全冻结。新目标0程序/import/AST/pilot/预因式。
+- 一次完整QQ全分解/原幂回乘，每域全部15NUM/15实际DEN/S共31普通cofactor再固定8全扫描；唯一S^deg(g)，支持零用实际S=phi cofactor。全部实际15 NUM-DEN-RAW-Quad基展开返，高次原重数/全产品用明确有限DAG，最后旧C58/content代入返Kold Fopen S^E。
+- 唯一120s/1GiB、外135，导入定义/成功输入再生/全域/普通返回/输出全计时；发布后真实pull核两README再入口。未返字段全原幂保，未预报Gamma0空；资源失败尾禁止改算法/顺序/预算续跑。
