@@ -99,3 +99,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 原有理Miller值的真实p-Kummer实现：固定study p后，由U在2的±8估值与完整Kummer/Chebotarev选无穷q67mod168、χ137(q)=+、q1modp，使全标有理A_q在q非p次幂，故H¹(Q,μp)非零。ram discriminant随q变化，原h1投影及usual条件仍须另证。 [完整证明](results/R1082-the-original-auxiliary-rational-miller-kummer-class.md)。
 
 全部深度mixed-usual来源的两完整secondary读取：B≥5m+1、只假定xyA全usual，真pn²等ogeny及norm修正把xyA置于已证M_mix格；两个原始有序读取均由一个共同标量决定。额外split辅助ell的全局部H¹确被x杀，但独立实际来源仍须另证。 [完整证明](results/R1084-the-complete-secondary-readers-of-every-deep-usual-mixed-class.md)。
+
+完整Gaussian Miller差：真实J±组件χ−4、全部dyadic/7/q质量给A_q^−≡U17^(±8)U49^(±8)，独立Kummer选q保证非p次幂。所得μpχ−4真类嵌入Ad⁰E137[p](1)，其额外good split分歧和完整Gaussian Hecke比值均明确；未称原h1或minimal Selmer非零。 [完整证明](results/R1082-the-complete-gaussian-miller-difference-and-its-actual-ramification.md)。
