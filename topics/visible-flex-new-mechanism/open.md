@@ -39,7 +39,9 @@
 
 ### 修复后真48的完整Cauchy/空间/材料后继
 
-H24实际run46494784416直接恢复修复后的真48及原完整两翼/帽姿，在同一800b g上以真实原腰Cauchy全圈演化、两分支有限保自旋球扭、实际折帽后三个正端矩和共同Cartesian两切列投影产生新空间场。完整canonical [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)追加§§6–8：分支支撑严格避整接圈、带六端迹的共同原函数、精确细化的条件边界、双手性δmat两端导及四独指数圆心/非圆开柱的严格δE。四圆心须仿射独立，当前平行异高帽满足；任意倾帽仅“平面不同”不够。十二件源复用同实体/同格/覆盖所需相位的旧独网物理量，实付所有新配准及binary有理下界；其余相位真实重取，所有旧宏动门删除。新两网/原峰/全球与末七相仍须同时通过，不授完整闭族。
+H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md) §§6–8保局部Cauchy、球扭端矩、共同Cartesian两列、材料双手性和四仿射独立marker中心的前提；实际从修复48独支接续，已付同实体网复用，全部新物理与配准实记费。
+
+[H24独立球扭真实49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)：run46494784416/job142116634366为1/4、12757unit/3263573172813新ns，官档15421020005/4572254B/SHAa8f8db01…。从修复48选Cauchy+有限球扭scale.4，独η.77160830、κτ2.01833283、球平方−.03423934、D样本3.52427904，材料下界.46144954/采样D=.13093445。另一双列/端矩候选η.538却κτ>5而拒。它与H23/H25的49独立，不相加；三Gram/曲率/球/连续幅仍未达标。
 
 ### 全腰Gauss运输的真实49
 
