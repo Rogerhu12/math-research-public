@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`8c6a50c837bc87129031c754d44e943b4b2337a7`（2026-11-30 09:08 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`ee94299fbc881e3c3282e52f687a2d8d42213ff2`（2026-11-30 09:13 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`0f8913f85a8f65fccf7bb3c84017631dc2566fa7`（2026-11-30 09:00 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后已重克隆；08:57临时断机只清空`/tmp`，工作树、native与几何真场仍在。新恢复数据放`../recovered-artifacts/`；旧临时路径须先重取，不冒仍可用。
@@ -47,7 +47,7 @@ mixed15/M64 [原6002点需求](notes/2026-11-30-605683e0-mixed15-m64-mesh-return
 
 1. 原53真场 SHA f89b074e…已恢复；[384实际DN](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)保原F/J、54×48/1776，metric6.1858e−6仍失败。旧run46376400483确为MemoryError；[53分块原J](notes/2026-11-30-605683e0-q20-53-prefix-memory.md)run46384495190已8步Newton且原网1725→3598，15360222239保全基场、峰709560KiB，尚无inner接受。全深stitch run46372353310最新λ=.03125（15357791748）；λ<1仍带48行临时接口项，必须到1并独验全55344行/真DN。原fine run46366984180到.064375（15357907175、4.0483e−10），未满幅。
 2. 新.24 [58真实DN与全深入口](notes/2026-11-30-605683e0-cone58-DN-and-full-input.md)及[同g升模](notes/2026-11-30-605683e0-geometry-cone58-frequency.md)M40 metric1.99645e−7已回，仍仅58段。[重网格域故障](notes/2026-11-30-605683e0-cone58-new-mesh-domain.md)修恢复初猜后，cone625 run46381912797已真625→1737→4896（15359914086保第18步），仍未完整inner；全深run46377358345仅λ=.00015983581542968747/minA=.01061047。新[.295全域一阶诊断](notes/2026-11-30-605683e0-geometry-full-leading-variation.md)全1152段最坏dA由−5062.12降至−13.9383；真47段残差5.3952e−10/metric4.5682e−9、边界1776齐，二jet未合。新g条件支持>.0953608，完整盘仍待实际支付；两种g不冒精化。`held10-605683e0-cone295.yml`从实际Cartesian口重现47段，再接原73态/24参/完整DN联合；每原Newton即时远存，资源用原块CSC。
-3. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
+3. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。 新[纯3有理输入](notes/2026-11-30-605683e0-detuned-pure3-field.md)原受迫列给a₂/G²≈−1.25、a₃/G³≈6.5且6/9不共振；G=.0004完整73态/540点已真重建，97BC/五点RMS通过，只是初值，须原BVP。
 4. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。
 
 [原低A局域谱与换图](notes/2026-11-30-605683e0-q20-low-A-physical-angle.md)已推8220e318：已解带外缺陷决定升模方向；换图四边二jet未合，单cell九个真实解不冒全深。
