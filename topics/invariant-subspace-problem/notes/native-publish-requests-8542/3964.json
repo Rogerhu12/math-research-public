@@ -1,0 +1,32 @@
+{
+  "number": 3964,
+  "message": "ISP 3964: give exact original Gram Schur block and ordinary three head unit cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-Schur-three-head-3964-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-Schur-three-head-3964-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭，3963一般4+1必要C37全因子FIRST静备。[3964真Schur三头](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)实际六jet determinant给普通单位理想，0程序、不付单头。3962 u0 α5/20元已刊，free7/14已核待刊；一般R继续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：single5、4+1 q0/p0及3959 Hline0已闭，同图Hline全局unit；3963全15原来源普通返必要C37，所有未知x/重数保，全QQ因子新FIRST静备。[3964真实Gram Schur三头普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)以旧z主块det2z³作同点合同，块[[ℓG,zjG],[zjG,2z²kG]]；真第4jet补6列detΔ6=(detÛ)²u^-6detK为旧unit，显示完整三乘子付(ℓG,jG,kG)=(1)，不付任一头或detG。jG=kG0条件z†/w†误差也完整，仍未排空；不改3960固定源或重跑。新wholeC37保全部原分子最大z8/actualDEN/模数余商；其它分拆和ISP继续。"
+    ]
+  ],
+  "indexEntry": "- **完整纯物理来源／全单位4+1真Gram的Schur三头普通单位理想** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)：规范列Yi=λiXi、K'=K/u无sqrt，真实3×3主块det2z³及逆只用旧z；实际合同给[[ℓG,zjG],[zjG,2z²kG]]与detG=2z5(2ℓGkG−jG²)。原第4jet补真正5A+B六列，Δ6=(detÛ)²u^-6detK原unit，显示三个完整普通乘子给(ℓG,jG,kG)=(1)，非约化基仍成立。只是已刊物理四阶子式覆盖的准确新三参数公式；不倒单头/Gramdet，不排空。jG=kG0的z†/w†差式全保，0程序。",
+  "logLines": [
+    "3964纯稿05c3a9b1/10078B全文静读；root手核B逆、Schur全部三条目、剪切后2×2块、实际6jet determinant普通乘子及jG/kG双零恢复；0数学执行。",
+    "真实主块det2z³只旧unit；Yi=λiXi与K/u无sqrt，第4jet补实际5A+B六列全confluent Vandermonde旧unit给Δ6，不是假补向量或单点rank推断。",
+    "显示1=三头普通组合，准确只付(ℓG,jG,kG)=(1)，不付任一单头或2ℓGkG−jG²。新内容为既刊四阶子式条件的真实三参数公式和全部分母/乘子。",
+    "条件jG=kG0有z−z†/w−w†完整误差，仅条件付ℓG，未排空；不更改既定15源。3963必要C37全部QQ因子新FIRST静备；free7/14纯稿已核待独立刊。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md",
+      "blob": "05c3a9b1e586668d41f88d93e1ca403dd9bf175a",
+      "sha256": "4cbcaf32a9c7f2eff775dfb24ddeb4f3319d0233e1dbd1c8c28d7df4448c7559"
+    }
+  ]
+}

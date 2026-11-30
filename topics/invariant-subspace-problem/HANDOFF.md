@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 53d14c139bd1cce15829654a92869a2db71dc113（2026-11-30T05:49:22.006704+00:00，本题runner真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** 17299df2f99796e01b537db0dd9bf7e32e7c175d（2026-11-30T05:51:47.004595+00:00，本题runner真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-30 03:41:29 UTC真实部分pull，根规则未变、状态相符；私库来源不入公库。
 - **执行环境：** 05:20 UTC终端仍不可用；Actions真pull/push续，每次核两README；恢复即回本地。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-four-plus-one-fifteen-necessary-C37-3963-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-four-plus-one-Schur-three-head-3964-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭。[3963一般4+1必要C37](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-all-fifteen-original-necessary-C37-ordinary-cover.md)全15/固定S5/actualDEN普通已返，未知x全保；全QQ因子新FIRST静备。3962 u0首一α5/20元已刊，free7/14新纯稿待核；一般R与双差七值继续。
+- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭，3963一般4+1必要C37全因子FIRST静备。[3964真Schur三头](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)实际六jet determinant给普通单位理想，0程序、不付单头。3962 u0 α5/20元已刊，free7/14已核待刊；一般R继续。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-fifteen-necessary-C37-3963-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-Schur-three-head-3964-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭，不能向一般R搬固定K结论。3962[一般u0真D首一α5与全20元环境](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-original-D-monic-alpha-five-and-twenty-environment.md)：旧z单位先返Gz=(Kqz+rν1)/z，再C5=Kν1−L Gz为四真实PD/ND/ED/Nw普通组合；唯一α5头−64dn6R²旧unit，未倒α或L。与qz/qb形成base(n,β)真free20，8余源全160列精确模呈示；旧z局部化后与12原节点子理想双向，全部根重数/同m/原unit像保。固定纤维核心≤20（同m≤60），非全物理方案有限或一般u0已闭；新free14纯研、一般R全16P原polar及双差非零七值继续。
-2. rankH5：single5、4+1 q0/p0及3959整个Hline0已闭，同图Hline全局unit。[3963全十五原来源必要C37普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-all-fifteen-original-necessary-C37-ordinary-cover.md)由3960唯一0.3648954s/0完整返回：EB→E2 gcd5→1，全部15扫描/固定S5/actualDEN清算；Dx95=旧paid58×C37，C37度37/38项SHA cfaba8015d0a1caf4cc6f4fa6def252c9ed1ac257cfa8906905bce3d2dd35bab，全部未知x零纤维/原重数保。七源/N1误差与3959普通幂差拼合给同图必要C，不称排空。全C37全部QQ因子/重数的新FIRST静备；特殊x EB可能零，固定支持界须核全原最大z8。真实Schur三头完整纯稿已核待刊，不改单头unit；其它分拆/ISP继续。
+2. rankH5：single5、4+1 q0/p0及3959 Hline0已闭，同图Hline全局unit；3963全15原来源普通返必要C37，所有未知x/重数保，全QQ因子新FIRST静备。[3964真实Gram Schur三头普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)以旧z主块det2z³作同点合同，块[[ℓG,zjG],[zjG,2z²kG]]；真第4jet补6列detΔ6=(detÛ)²u^-6detK为旧unit，显示完整三乘子付(ℓG,jG,kG)=(1)，不付任一头或detG。jG=kG0条件z†/w†误差也完整，仍未排空；不改3960固定源或重跑。新wholeC37保全部原分子最大z8/actualDEN/模数余商；其它分拆和ISP继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。
