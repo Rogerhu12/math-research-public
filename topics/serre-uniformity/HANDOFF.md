@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：fad48aa37543a76fc0191f0947adb955c562fa86**（2026-11-30 18:32:59 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
+**公开两README已读提交：d6fa08332085f081c7386350a859b7f5881e33db**（2026-11-30 18:54:12 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
 
 执行环境：17:36 UTC本地终端再次unavailable（exec-server transport closed）；按根8用集成小文本、期望HEAD/非force，拒绝即读新HEAD重基；恢复即CLI。root独占main、代理交blob；PAT仅CLI，数学仅公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-two-cusp-elimination.md)、[完整open前态](open-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-CM-static-two-endpoints.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -28,15 +28,13 @@ R1529–1558同Z定向主元、两实二次射线、真四次Ξ/四共轭2p式/Z
 
 [R1570](results/R1570-original-Miller-three-columns-and-single-Euler-primitive.md)原D(r)有可直接求导的截断整商；全部列精确为6c_(a−i)E_(2a+1−i)，两自由列为E₃/₂/E₁/₂，偏置r₀全保。Gauss相邻式使三CM行只读同E₁/₂及真实P′；K″保非齐次源，物理拉回为−6Ha·du/(2y)。尚未证一般增广det非零。
 
-R1568/69原全部S_j转成g个指定母矩配(2g−2)×g实际矩阵，full测试满秩不代窄d₂…d_N（缺两低槽）；原E须在像内，至少g−2左核。U_d=−36/(−16)^g Tr[z^(1−g)W/(z+32)]保v0消/v1母端。全母矩为C_(12h+7)单位三角列，保B1/六尖；O′=O+2Oj,j²=−1真6(p+1)邻居给同Φ，2g单极u^(2g)+1/4、分子互素/Φ0=0、C7=−49Φ(−1/27)/(48D₀)。逐项unit不代指定和非零，全文见结果及前态。
-
-[R1565](results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md)同一Y₀′=P²的真theta经三个实际二核给全两臂式；第二类移权锁唯一2β²ρ·bsP补项。原D_M必降到g₀=k/2维母空间，真实j287496行及j54000处两导数与P2构成同一两未知的四行。B0/B1和母端值全保，尚未证全p秩失配。
-
-R1564已证真inert良ℓ<p有cℓ≠0：全低零会迫唯一Jacobi–Padé线f14/f2=50，与实际split T7=20差30单位。R1562真weight p+3 F*全12尖/两角色给split本征、inert cℓHaη⁸s及两inert复合0；R1561物理T3全迹/转置保附加CM及高极。其原P2/两S仍未排。
+R1565–69保原三二边母下降、全伴随矩/缺两低槽、真邻居谱及指定三CM行。固定九素四行与母三行均rank2/aug3，run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e；p71须K″，DONE不扩扫。R1564以实际T7差30单位证真inert良ℓ<p的cℓ≠0；R1562完整12尖/两角色、R1561全T3仍保。全矩满秩或逐项unit不代实际偏置非零；全部原式/来源见逐字前态及结果。
 
 R1478/R1500–62的原前缀、整除、P2/∞/wᵖ/Λ≠0、全BP标记、GM/V整图、Miller/O补偿、Bᵖcarry、两周期、Frob根/p共振/D^p=D/S²、十二尖/B0/B1/∞/端点母值及全modp²升均保原文与前态。原S₂≠0且14985S₃=30914S₂仍须与完整P3同排，母非零或有限域平方和不代该门。
 
 ### O4：实际两投影、全共链及整格
+
+[R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。
 
 [R1573](results/R1573-original-both-deck-meromorphic-RC-and-actual-CM-critical-source.md)正T₁=bR须保R在B0的简单极；原λ₀和同有理J给全SS→CM，含kA。真good-frame N=p比例及全ram6锁CM临界−m²c_mνℓ_(n+1)e₋₁/A₁，故两deck同一SS_RC+CM_an为−16c_mνe_n/A₁−9c_mνℓe₋₁/(4A₁)。SS两critical差/static/FP与I仍保。
 
@@ -58,4 +56,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1用R1575唯一真偏置候选继续三CM终止矩；新二阶Euler/母四阶方程须带实际D(U)和两个矩，不能按阶数排零。R1573后global继续真正static的N=m两核比、原reference首p与完整FP及两接口/I。R1574二覆盖仅排奇掩码全负；O2继续同实际δ_i理想与二标记尺度，保持偶掩码/ρ0/全部p进零。九素窗口DONE，18:13:35最后实际pull；O0–O6全OPEN持续。
+O1继续R1575唯一真偏置及三终止矩；R1577固定四阶母消元已核，待立即发布并读实际源相容。global依R1576继续真正X^p/p的p² Cartier项、参考首p及FP全接口，不从modp exactness任择删高项。O2两标记的实际S4角色/R₂导子与mod9/R₃新稿待逐条核准，仍须同Z反向约束；四曲线不代全部E。最后实际pull18:13:35，下一小时之前执行；全O0–O6持续OPEN。

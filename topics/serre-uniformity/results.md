@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原 CM 静态两端及临界 normal 的整角**：[R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。
+
 - **R1575：同母两尖的唯一仿射候选与三个原终止矩**：[R1575](results/R1575-original-two-cusp-elimination-unique-affine-candidate-and-three-terminating-moments.md)同一母函数在0/∞给l₀=ω/48、l₁=233ω/3072；原两自由列2×2 det为−300·11·7019/(2¹⁷·7²·13)，大p除明示有限例外可解唯一u₁/u₂。完整r₀进入真实偏置；三CM减两尖后为三个明确F_ℓ的终止矩，保i=0,N及SS三极/B1的−1。尚未证某矩非零。
 
 - **R1574：原二覆盖 Brauer 互反与同一 Z 的奇指数掩码**：[R1574](results/R1574-original-two-cover-Brauer-reciprocity-and-odd-support-mask.md)真六标记将δ₂U_d运到原F的投影二覆盖，所有ℓ|Z的局部值精确为vℓ(Z)bℓ/2，2/d/∞及其余位均零，故Σvℓ(Z)bℓ=0 mod2。负位bℓ为原半U的S₄四循环/[(ℓ+1)/2]Ū非零；负掩码奇总和迫同Z一个奇指数正位。真C中Ψ_p/c_p理想给同Artin标签；未强迫实际掩码奇。

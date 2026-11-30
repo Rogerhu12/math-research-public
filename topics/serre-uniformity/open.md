@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)保全本次压缩前全部原式、边界、来源及运行记录。
+
 [完整open前态](open-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)保全本次压缩前全部原式、边界、来源及运行记录。
 
 [完整open前态](open-archive-2026-11-30-before-complete-Pade-short-matrix.md)保全本次压缩前全部原式、边界、来源及运行记录。
@@ -26,43 +28,11 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 [R1572](results/R1572-original-all-negative-denominator-two-Selmer-groups-and-three-Sha-classes.md)以固定CM真生成元U_d和同一原F/F^(−d)，负位条件准确为互补未歧/分歧线；同一Poitou–Tate交替型给dim Sel_p=1+|S|−2r_S−rank T|Ann，另一条用S补。局部检测为[(ℓ+1)/j]Ū。两负位各一split且p检测非零给K上rank0/Sha[p]0；再有两3检测零才得Sha[3]维≥2，不视为矛盾。
 
-[R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。
+R1529–1558 的同Z定向分母、真主元、两实二次射线、四次Ξ/四共轭2p式、实际相邻倍点割线与全部2/3/d尺度，均逐字保于[本次完整前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)及原结果。保同𝔷的−ε_i,S定向、z₀=−η/η̄、真实θ范数−p和D4闭包、|T|≪√p Z与全部原位符号；主互反sgn(z₀)=−(Z modp)是已满足恒等式。Q_adj正位检测modp²标量，负位自动可除；两CM迹差为p²(dB²−3b²)，ρ0、等深抵消及无小正位均不删。F(u,v)=B_r²无S因子且r=p保c^(2p)及单位±1；F(1,0)=1和BD同j/±24扭均不排完幂。原四次格、唯一最短相邻向量及halfpoint深度3/5、2/3界未给不相容。
 
-[R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)同一原Q_adj=Ψ_m+/Ψ_m−的2/3/d尺度全定，在每个正ℓ|Z其幂剩余为F^(2S_M)，准确检测M的modp²标量；负位自动可除。两真CM迹差非零且(tM−tA)(tM+tA)=p²(dB²−3b²)，给深度/大小界；ρ≠0时固定Q±之指数乘积=−4(tM−tA)/(3p²)。无小正位、ρ0及等深抵消均保，未排原完幂。
+R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三像单位线、两反射与全p位尺度。R1518实际Tr(wD)=Tr(wΛD)=0、D0/τ0/调节子零、R1515共同互反的ρ₁=ρ₂及全零、R1522 Robert单位整格、R1524 D0每个Z位全裂、R1526 Pell零支仍未排。非零全球类不迫指定Z位不分裂；所有固定/变化权量词、Γ相位、全k及相邻原函数来源见上述逐字前态，压缩不撤条件。
 
-[R1550](results/R1550-original-marked-secant-Klein-quartic-and-exact-double-denominator.md)全部(r,6)=1,r>3的原相邻倍点割线给本原(u,v)，F=u⁴−6au²v²−8buv³−3a²v⁴=B_r²且v=B_m+ B_m−，2/3/d因子全付。原r=p时u−vα的理想恰c^(2p)，同Ψ复合将剩余有理单位定成±1，保全部U_i指数。BD协变量回原x_r/y_r和同j，明规范只差±24扭；F(1,0)=1阻其无解推论，未排完幂。
-
-[R1548](results/R1548-original-quartic-generator-of-the-marked-denominator-and-halfpoint-quadrics.md)同三真z_i经带号Hilbert90得Nη_i=εZ，3/d分歧余因子全消；除法复合锁Y_*平方类3^b，用固定D的ρ主化真实四次标记理想c=(Ξ)，所有|σΞ|≈Z^(1/4)。四共轭原2p次式保全部单位标量；实际相邻m±两有理投影向量行列式恰Z^p，在c^p同余格成整基，m−为充分大p的唯一最短本原向量。固定四d必要式，未得不相容。
-
-[R1543](results/R1543-original-divided-Mordell-norm-character-and-matched-two-field-Frobenius-sums.md)同一原X范数矩扣其唯一local-p圆分类后可全球整除p，得导子恰N、p处0的真实χ_M；各原位为mℓ/(2n)，与原χ_K方向[c_Ah_w:2]。两Mordell邻函数和Cartan函数的全部Frob和都读(Z²−1)/p，零和不换逐项零。真L⁺内唯一p次根及λ^(p+1)精度锁b modp²，读全good邻点不需p²∣q−1。全部支持和零支保，未排全Z。
-
-[R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)同一F_p=f(G_d)在全部原位的相位恰ζ_p^(2δn)，消去范数段的剩余高标签。奇CM提升给固定D₀反共轭类Y_p，其正负原理想处分别读4Y_p=±[p⁴/27]；偶提升给真有理r_p，正一位pth iff ρS_K=0，系数/选位号全定。固定q₀ CRT可令r_p全球非零且独立[2],[3]，但其它支持、高度与ρ0未消，未证同Z不相容。
-
-[R1536](results/R1536-original-shifted-norm-circle-and-two-oriented-ray-readouts.md)原裸挠全权矩以完整奇L值整化给δ^k b_k C_k；k1读同K₀反圆分线及q_p(2)，平凡矩精确为−[p]−[3]/4。真实移位和的Norm一平均覆盖全部k1…p−1，碰撞常数合成−3[3]/4n；同Z两射线分别保定向和剩余次数。负一位实际角部分为零，正一位的全高矩/角部分及q_p(2)=ρ=0均保，未排全分母。
-
-[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
-
-[R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)原全局真根z_i保每个同Z位的−ε_i,S定向；固定第三域h=1本身自动，原实绝对值却唯一锁z₀模±。两共轭射线同位相减准确消碰撞常数，f与四p位给完整Frobenius和(7)，τ0时以同z₀消去椭圆第三位而保全部ρ/c/单位零支。c₀1时同定向Z有B²−3dp²C²=4ιZ、B≡±2及p∣C iff τ₂0；未证这组必要式不相容。
-
-[R1529](results/R1529-original-oriented-denominator-norm-and-two-real-quadratic-rays.md)原半点整数Legendre包给同Z的定向主理想𝔷_M和本原b²−dpc²=4 sign(Z modp)Z、b≡±2。两个普通实二次类数奇性自证。原射影Frey包与三线包分别给6e及4e/3的真理想幂，所有方向以同尖h_w/ε₀,S连接。τ0/Pell零支在实际二次域推出本位pth及非零反共轭射线中的整Z关系；未证这些关系迫Z不存在。
-
-[R1526](results/R1526-original-half-norm-three-line-packet-and-quadratic-reflections.md)变化权t=(p+1)/2的真三线包属于εωᵗ；两个反射分别读−3dp虚二次与3p实二次域，固定A包非零 iff p∤基本单位系数y_p。圆分生成元首项g(ε)h(−3dp)/t!为unit；实际整窗给k_F/k_A的τ0比例。每个同Z位真Tate读数为8σν⁻ᵗC₂；保Pell零支及两独立线同时全裂，未证与原Z矛盾。
-
-[R1524](results/R1524-original-inverse-norm-Frey-packet-at-every-Tate-denominator.md)原Frey六标记倒Norm包在每个同Z位精确为24σν⁻¹C₂及非连通差零；全部b≠0行用完整两矩与三倍半系调和恒等相消。真∂Λ=B X给δ₃P_F=P_A+2κZ_i，κ⇔τ沿原模型。D0迫每个Z位在真次数p的C₂扩张全裂；D≠0/τ0保非零b_F及有向三标记卷积，未证至少一处分裂失败。
-
-[R1522](results/R1522-original-weight-one-Robert-unit-reflection-and-three-preimage-regulator.md)原三原像D≠0 iff普通Cl(L′)/p的Std⊗ε₀ω型消失，D0时重数一；反射先付逆角色、p赋值及真单位首log。全6p Robert分布与固定平滑unit给同型整格：固定A正一权包非零 iff D≠0 iff原p首列不恒定。非零支接Mordell包的同标签比例，保两Γ及b_M0；D0不删原虚单位类群项。
-
-[R1518](results/R1518-original-three-preimage-Frobenius-and-mixed-unit-traces.md)原Ψ_p/Ψ_π交换给同Xi全函数桥；三原像有限半对数和实际MJ.6尺度锁D(a_i)=aC r_iℓ(G_i)，a≠0沿旧单根高度。原乘积与MT.1恰为同三次代数的Tr(wD)=Tr(wΛD)=0；a≠1时(x+2A)D为常数，D0iff固定单位型全p对数零且迫τ0。真实τ非零时可读原a，全部a1/τ0/调节子零保留，未证四点互斥。
-
-[R1515](results/R1515-original-conjugate-half-norm-reciprocity-and-fixed-unit-regulators.md)两个共轭逆Norm包各下降H₂上p外未歧角色；与原真单位U_i在四p位同符号相乘，主互反无τ假设给ρ₁{Φ(S)+KΛ+M/t²}=ρ₂{Φ(S)^p+KΛ+M/t²}。ρ₁≠ρ₂时原行迫τ0，联Xi(A)得无未知第二位的短式；相等非零及两者全零另保，未证四点排空。
-
-R1514 原[-p]的整Xi及全函数Frob下降保唯一q共振，τ0 iff D₁+2L₁=Xi(A)；原四指定整数须实际违反必要式，非恒性或可唯一解第二位不够。R1508三全k斜率的共同零判据及真实双/三同源分布完整，τ(ρ₁−ρ₂)=0保；τ非零锁反迹−1/n_p及同M，τ0/全部Jnat/Jtw0另保。
-
-[R1510](results/R1510-original-inverse-norm-halfpoint-packet-and-anticyclotomic-ray.md)原R+V的逆Norm包以ωε_d角色真实下降至固定K的p外未歧反圆分线，临界迹与Norm e锁c_U=−4ejρv_R S_K/Γ^p。dp圆分单位给全球比例，不反除ρ；实际Weil下降首项锁δΓ=−πC。每个ℓ|Z保同v*/S、p/π和剩余次数；ρ0则全球pth，ρ非零仍不保证指定处不分裂。
-
-R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rubin定理及全挠点Norm已付；原三临界与每个ℓ|Z使用同v*/S、p/π和剩余次数。全球比例及全局非零不代指定分母处分裂受阻。R1490/94/96/99全尾与实际第二位保持。
-
-新扭迹/自然三临界/Gaussian/PL的run与hash见HANDOFF及各outcome；均DONE不重跑，p131,t9真实自然D/p0和p1019旧两行相容保留。一般SS互素已被p743真Fp点否定。一般D/U和n/B无界，四M_d不能代全部E；R1485只排四个二挠平移j，B₁=1不得套非整EDS。R1412满预算/R1415不足、外Selmer与中间门区分及JKP/Zhang撤回保持。
+新扭迹/自然三临界/Gaussian/PL全部DONE不重跑，run/hash见HANDOFF及outcome；p131,t9自然D/p0与p1019旧解保，p743真Fp点已否一般SS互素。一般D/U与n/B无界，固定四M_d不代全部E；R1485仅四平移j，B₁=1不得套非整EDS。R1412满预算、R1415不足、外Selmer/中间门区别与JKP/Zhang撤回保持。全负、τ0/c1/调节子/Bernoulli/Wieferich及全部p进零继续OPEN。
 
 ## O1：原两jet及真实p进位
 
@@ -127,6 +97,8 @@ R1377六点迹Z与GR迹B任一aZ+bB挠关系（a≠0）须6|a|+2|b|≥1+√((p�
 R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic例外沿逐字前态；h3十六域至8788已于run46212590954完成，h4(1012,43)不称存在；S₄(D568,q11,a2)=82勘误保留。p≡1(3)的有效|D₂|下界与五固定域的全部m|2pg同模范围不扩大到变化D₂。B与原n无上界，首/次标量退化仍保。
 
 ## O4：同一actual格、完整MW与指定CM盘
+
+[R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。
 
 [R1573](results/R1573-original-both-deck-meromorphic-RC-and-actual-CM-critical-source.md)正T₁=bR须保R在B0的简单极；原λ₀和同有理J给全SS→CM，含kA。真good-frame N=p比例及全ram6锁CM临界−m²c_mνℓ_(n+1)e₋₁/A₁，故两deck同一SS_RC+CM_an为−16c_mνe_n/A₁−9c_mνℓe₋₁/(4A₁)。SS两critical差/static/FP与I仍保。
 

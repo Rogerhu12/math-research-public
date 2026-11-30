@@ -408,3 +408,11 @@
 - 三字面CM行减去两尖后，各有明确deg≤N−2的F_ℓ和全归一终止矩，首末项及所有阶乘单位保。
 - 完整超奇三极式复核，B1产生的−1不删；继续实际矩非消失与全母非齐次ODE，旧九素窗口不重算。
 - 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:32:59 UTC读fad48aa37543a76fc0191f0947adb955c562fa86，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：原静态两端与 N=m 完整整角
+
+- R1576：新增 N=m,m+1 的终端含全部 determinant，非分裂 Cartan 无零字符；保持原 raw/node bound 和 old/top。
+- 实际物理 μ₃与 Honda p 共轭靶图锁三 CM 支 H_F(0)=0；一般 SS 字面 pH0 不删。
+- 先作用 Δ₂ 再限制 C，static 两端给纯核比3/2与明确尺度；同参考首p/全部高normal及FP整类仍留。
+- root逐核原R1442/HT、终端、端点与ram因子；逐字归档H/open旧态后压缩索引，O0–O6全OPEN。
+- 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:54:12 UTC读d6fa08332085f081c7386350a859b7f5881e33db，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
