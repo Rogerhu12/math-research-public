@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 16:26:16 UTC",
-  "source": "15e765486a09b9106262657bdec0e4cc39bb9251",
+  "requested": "2026-11-30 16:30:38 UTC",
+  "source": "390c54d51e6cea5e2d91e94a1f9b6e90f683ca3f",
   "purpose": "Test six plateau turn controls and both longitudinal reflection colors on the cooriented inlay",
-  "reason": "Disambiguate the analytic native amplitude accessor from the scalar C in the two-moment matrix. Use the independently proved far base point .70960 and actual endpoint poses."
+  "reason": "The enlarged fixed tangent exhausted its horizontal moment at an actual central phase. Preserve the original grip orientation, leave the actual cooriented profile on its material band and use independently measured outer-wing directions."
 }
