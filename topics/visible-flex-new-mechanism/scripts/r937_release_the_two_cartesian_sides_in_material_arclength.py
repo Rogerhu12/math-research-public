@@ -196,10 +196,14 @@ def main():
     except Exception as exc:err=type(exc).__name__+': '+str(exc);raise
     finally:
         docs['error']=err;put(out/'summary.json',docs)
-        print(json.dumps(dict(complete=docs['complete'],error=err,stages={k:dict(
-            adopted=[s['chosen'] for s in v['steps']],return_before=v.get('return_before'),
-            return_after=v.get('return_after'),final=v.get('final'),improves_actual_six=v.get('passes_against_original_six_accepts')) for k,v in docs['stages'].items()},
-            sha256=hashlib.sha256((out/'summary.json').read_bytes()).hexdigest()),flush=True)
+        stages={}
+        for name,record in docs['stages'].items():
+            stages[name]=dict(adopted=[v['chosen'] for v in record['steps']],return_before=record.get('return_before'),
+                              return_after=record.get('return_after'),final=record.get('final'),
+                              improves_actual_six=record.get('passes_against_original_six_accepts'))
+        result=dict(complete=docs['complete'],error=err,stages=stages,
+                    sha256=hashlib.sha256((out/'summary.json').read_bytes()).hexdigest())
+        print(json.dumps(result,separators=(',',':')),flush=True)
 
 
 if __name__=='__main__':main()
