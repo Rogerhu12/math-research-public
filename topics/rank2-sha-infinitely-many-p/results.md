@@ -479,3 +479,6 @@
 
 
 **R1084：原第二mixed矩的tame Hasse修正、真实q边AS坐标与固定层整cusp form**：H=J−2LF0下降，原M0=0时逐父点M1=H_I；真边K_i=κ_i/A有简单SS极点，ΣK_i=−qj(q)单位，原ΣI_iK_i/[qj(q)]给H-torsor坐标。相对K_i必须留在原index内。固定G_q∈S_(p+1)(389,Z_p)支付ΣK_i d_i*f=G_q/A，任意物理KS单位b给最高极系数−b^(−(p−2))G_q。仍缺与原完整Pic读数的非零识别。 [完整证明](results/R1084-tame-hasse-counterterm-actual-edges.md)。
+
+
+**R1082：全部inert p的同一固定标记germ及其精确临界Hecke Taylor系数**：实际σ通过cσ作用于全f-torsion，原Rσ=ε(cσ)^−1R+；z=V/U、G=UR+的全部偶次系数为(4f/ΩJ)(−fB/(barfΩJ))^n L(barψ^(2n+1),n+1)，B=−π/(2ΩJ)，奇次为0。正规化续和、周期Legendre符号及p整jets均逐项支付。g_(p+1)/4识别首Cartier窗，仍未支付原三窗合成量的无穷p上界。 [完整证明](results/R1082-fixed-marked-cayley-critical-coefficients.md)。
