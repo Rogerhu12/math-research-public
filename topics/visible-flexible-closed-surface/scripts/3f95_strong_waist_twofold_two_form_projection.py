@@ -114,7 +114,7 @@ def fixture():
                          projected_gram=np.linalg.eigvalsh(j.T@j).tolist(),projected_curvature=k.tolist())))
 
 
-def run(p,outer,o,out):
+def run(p,outer,o,out,extra_projections=None):
     b=W.Basis(o.spans,o.modes)
     c=np.zeros(b.ends[-1])
     grids=[W.Grid(p,b,outer,o.rad+i,o.angles+j,d) for i,j,d in ((0,0,.19),(5,14,.53),(10,24,.86))]
@@ -129,6 +129,8 @@ def run(p,outer,o,out):
             rhs=targets(jets,gridsel.e,gridsel.g,min(.85,f*pk[0]),min(pk[1]*f,2.7))
             for eta in (.0004,.004,.04):
                 ds.append(integral(gridsel,rhs,eta))
+        if extra_projections is not None:
+            ds.extend(extra_projections(p,outer,gridsel,jets,pk))
         nr=len(ds)
         sites=sum((G.select(g,G.rows(g,c),o.contacts,pk) for g in grids),[])
         A=np.stack([z[2] for z in sites]);aa=np.array([z[1] for z in sites])
