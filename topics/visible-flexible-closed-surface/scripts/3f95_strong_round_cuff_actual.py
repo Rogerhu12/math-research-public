@@ -144,6 +144,7 @@ def nonlinear_fit(F,T,raw):
     coeff=np.zeros(k);history=[];active=set()
     for step in range(8):
         q=gram(v,u,e,g);base=float(peak(q).max())
+        if base<=2e-14:break
         dq=np.stack((2*B.dot(dV,v)/e[None,:,None],
                      (B.dot(dV,u)+B.dot(dU,v))/np.sqrt(e*g)[None,:,None],2*B.dot(dU,u)/g[None,:,None]),axis=-1)
         def add(Q):
