@@ -44,11 +44,34 @@ def signed_sites(models, residuals, lower=.85):
     return list(chosen)
 
 
+def material_pair(model,v,u):
+    chart=model.get("material_chart")
+    if chart is None:return v,u
+    bs,p=chart
+    angular=u/p[...,None]
+    return v-bs[...,None]*angular,angular
+
+
+def material_forms(fixed,model,jets):
+    v,u=material_pair(model,jets[1],jets[2])
+    return fixed.forms(model,(jets[0],v,u,*jets[3:]))
+
+
+def material_variation(opt,model,jets,d):
+    if "material_chart" not in model:return opt.variation(model,jets,d)
+    v,u=material_pair(model,jets[1],jets[2])
+    dv,du=material_pair(model,*opt.velocities(model,d))
+    return opt.variation(model,(jets[0],v,u,*jets[3:]),d,precomputed=(dv,du))
+
+
 def signed_row(model,jets,i,k,sign,phi):
     """The working row acts on physical coefficients in radial-major order."""
     R,A = model["ops"]
     eg = model["g"][i]
     p,q = np.cos(phi)/np.sqrt(eg[0]), np.sin(phi)/np.sqrt(eg[1])
+    if "material_chart" in model:
+        bs,chart_derivative=model["material_chart"]
+        q=(q-p*bs[i,k])/chart_derivative[i,k]
     active = np.flatnonzero((R[0][i] != 0.) | (R[1][i] != 0.))
     v = p*jets[1][i,k]+q*jets[2][i,k]
     dv = p*(A[0][k].T@v)
@@ -96,7 +119,7 @@ def curvature_rows(curvature,models,jets,guard,gj,cap,scales):
 
 def model_directions(fixed, curvature, opt, models, jets, before, guard, gj, cap):
     peak = max(v["gram"] for v in before)
-    raw = [fixed.forms(m,j)/peak for m,j in zip(models,jets,strict=True)]
+    raw = [material_forms(fixed,m,j)/peak for m,j in zip(models,jets,strict=True)]
     nr = models[0]["ops"][0][0].shape[1]
     na = models[0]["ops"][1][0].shape[-1]
     if (nr,na)!=(63,50):raise ValueError("Expected 3150 true clamped 64-span physical coefficients")
@@ -149,7 +172,7 @@ def model_directions(fixed, curvature, opt, models, jets, before, guard, gj, cap
             if not np.isfinite(trial).all():raise ArithmeticError("Nonfinite physical LSMR step")
             # Retain the best among the actual signed affine union on a few scalar fractions.
             dt = scale*(trial-y)
-            changes = [opt.variation(m,j,dt).reshape(q.shape)/peak
+            changes = [material_variation(opt,m,j,dt).reshape(q.shape)/peak
                        for m,j,q in zip(models,jets,raw,strict=True)]
             def score(a):
                 return max(float(opt.spectrum((p+a*v).reshape(-1,3))[0].max())
@@ -193,4 +216,18 @@ def fixture():
         finite.append(sgn*((base+eps*step)@(base+eps*step)-(base-eps*step)@(base-eps*step))/(2*eps))
     err=float(np.max(abs(analytic-finite)))
     if err>3e-8:raise ArithmeticError(("Physical sparse Rayleigh row differs from central difference",err))
-    return dict(two_signs=len(sites),physical_rows_shape=list(J.shape),centered_error=err)
+    m["material_chart"]=(.13*rng.normal(size=(nt,nu)),.7+.6*rng.random((nt,nu)))
+    marked,_=build_rows([m],[jets],sites,[raw],1.,scales)
+    tangent=marked@(d.ravel()/scales)
+    vm,um=material_pair(m,v,u)
+    dV=np.einsum("tk,uck->tuc",R[1]@d,A[0],optimize=True)
+    dU=np.einsum("tk,uck->tuc",R[0]@d,A[1],optimize=True)
+    dm,am=material_pair(m,dV,dU)
+    check=[]
+    for _,_,i,k,sgn,phi in sites:
+        p,q=np.array([np.cos(phi),np.sin(phi)])/np.sqrt(m["g"][i])
+        y=p*vm[i,k]+q*um[i,k];h=p*dm[i,k]+q*am[i,k];eps=1e-6
+        check.append(sgn*((y+eps*h)@(y+eps*h)-(y-eps*h)@(y-eps*h))/(2*eps))
+    cerr=float(np.max(abs(tangent-check)))
+    if cerr>3e-8:raise ArithmeticError(("True charted position Jacobian is inconsistent",cerr))
+    return dict(two_signs=len(sites),physical_rows_shape=list(J.shape),centered_error=err,charted_error=cerr)
