@@ -507,3 +507,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R935：真实高度、水平支撑及单个周长根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)：两真实标量的全纬圈度量公式、实际根与角矩的全二阶微分均完整证明；全肩与几何门仍开。
 
 [R938：对径经线限制上盘平移](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)：精确原g的U−,x<.136排已刊具体大姿的全肩延拓，给两径/双端真实方向的共同必要式；不外推近g。
+
+[R940B：真实七步的联合空间与径向料结果](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)：0新接受，481953109882ns实费；原与候选g和全部有限几何分别保留。
