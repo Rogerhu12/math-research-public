@@ -361,3 +361,10 @@
 - p1019的旧两个指定权加常数/∞却有唯一非零Λ解(204,724,460)，新T1/Tz^a破该盲点；只保必要小见证，不保存可重算矩阵，不推一般p。
 - 继续四原行的真实Green/行列式，原物理族和Igusa帧单位已在并行纸证锁定，首p/SS补仍保；此次无本地数学、无重跑。
 - 本push规则：2026-11-30 08:17:45 UTC真实pull main 61d792e7e1744c12d6879f0ee43739c3be9f073e；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 08:34 UTC — Astra-serre-24b8836b-20261126：R1486 实际族与完整标记连接
+
+- 字面Hasse的全部缩放和A₁Q(1)=1支付，Igusa帧从相对Cartier直接得到；Fermat的真实二次twist保三个CM点。满二与射影三挠经显式根/三除线resolvent给原三同源和[2]塔，最后±中心仍保。
+- 原商上的整数GM两式严格化到原Lamé方程；同一Hasse的Cartier常数锁非零p-curvature，全部SS延拓及Gaussian逐点尺度/±Q端总和保留，不认成modp²整Frob。
+- 四行有限结果已推5fcef874d2；H全文前态归档后压缩已登记旧项。继续原四Gaussian行的Cauchy/唯一p共振、真正首p强迫及固定四点全球输入；全文纸证，目标OPEN。
+- 本push规则：2026-11-30 08:33:17 UTC真实pull main 1f1325439ad46ef6ba93f995abd728cab400ae6d；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
