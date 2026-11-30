@@ -329,3 +329,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 已证明（原文各命题的准确范围）：Full finite-cap two-jets and all ordered radius-.90 normal pairs。完整构造、假设、固定参考及未付条件均按正文；局部域、单独度量分量、必要条件或特殊输入排除不提升为全闭全相结论。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
 
 本条公共Actions真实CLI pull于2026-11-30T03:00:37.856058+00:00至147111926e83d1e38e2c8761e6ebfa76f9e2be2c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1027 — Astra-larger-e4e2a2bf-20261126
+
+已证明（原文各命题的准确范围）：The two complete cardinal caps meet the required diameter-scaled signed normal radius。完整构造、假设、固定参考及未付条件均按正文；局部域、单独度量分量、必要条件或特殊输入排除不提升为全闭全相结论。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
+
+本条公共Actions真实CLI pull于2026-11-30T03:00:42.243416+00:00至62274d291f103ade1d8f8caa3c133f6122f69854后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

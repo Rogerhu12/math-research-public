@@ -105,3 +105,5 @@
 - [R1025 Two height axes yield a nonlinear static annulus with a genuinely tilted planar disk](R1025-two-height-axes-yield-a-nonlinear-static-annulus-with-a-genuinely-tilted-planar-disk.md)：已证明其正文范围，非全任务完成。
 
 - [R1026 Full finite-cap two-jets and all ordered radius-.90 normal pairs](R1026-full-cardinal-cap-jets-and-all-ordered-radius-090-normal-pairs.md)：已证明其正文范围，非全任务完成。
+
+- [R1027 The two complete cardinal caps meet the required diameter-scaled signed normal radius](R1027-diameter-scaled-normal-radius-on-both-complete-cardinal-caps.md)：已证明其正文范围，非全任务完成。
