@@ -49,4 +49,4 @@ root于2026-11-30T06:15:20.846141+00:00在公共Actions临时partial sparse clon
 
 - **139已备。** [完整8件源/请求](computations/run139-exact-parent-spectral-minimax-request.json)，原138两科学核不改。6个needs串行宿主+1行政account，最多1正式优化。各槽实生成原collar；仅acd211匹配者同PID/模块/目录接余5件，6上游及4物理身份全合后续原260min、4+4步、8×24轮、5全网/5整几何、256×500 depth2。优化入场即封后槽，原预算无缩；无fixture/指令强开/跨host科学数组。实际run未返，prepared非恢复成功。
 <!--run139-original-rule-reads--> Run139 46365051426/1 双README实读 2026-11-30T06:15:53Z@f7de30e211a972f0b0b784141b13cc447d4e49f4 2026-11-30T06:16:50Z@9ae66e97104db7e190d3964a700c5b355977c797 2026-11-30T06:17:55Z@5724d21f4ec8e50dcb28990e403e20e3b1c2b47f
-<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 0ebc4a1e8d30c112c609eb66154a9022a4a71406
+<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 476521afeded116410d31c5f08566f097bb0cd8e
