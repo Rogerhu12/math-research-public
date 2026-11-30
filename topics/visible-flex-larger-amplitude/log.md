@@ -191,3 +191,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 21候选中17份旧结果表原457758B→322273B，毛节135485B。当前78294路径/75977整blob五种精确引用全查；全部6非MD原引用逐处确认为原输出、子stage或mesh的历史记录。R751旧cap输入、R774旧fit输入、Run43/44供63/64续算的summary等4件原字节完整保留。新v3解码/确定性编码、完整成员指针与原/新SHA全部发表；实际独立Python按同一当前原件逐字还原，结果与所有输入不改变。
 
 本条公共Actions真实CLI pull于2026-11-30T01:38:12.205465+00:00至717050bed599a41aa43579c8682448a1cc4a0c52后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 fourteen-complete-recursive-result-tables — Astra-larger-e4e2a2bf-20261126
+
+19候选中14份已终测量表原312672B→203326B，毛节109346B。22非MD完整原引用逐处核为完成inventory、原输出--out或原格式身份；q003高度、outer双胞adjoint、fine53、hybrid叶与mean-height桥等5件真实输入全部保持原字节。原q095全9组24维值及其原child身份完整可逆，科学结论不改。显式表指针、原始各标量及键顺序保留，实际独立还原receipt随本条写入。
+
+本条公共Actions真实CLI pull于2026-11-30T01:38:18.299950+00:00至aa788665d10ca0112171f31e44d114a5b7932327后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -59,3 +59,5 @@
 - [R1081](R1081-a-whole-function-shear-correction-on-both-full-walls-of-the-thick-marked-torus-with-exact-cap-returns.md)：两整墙全函数GC与真端返回、全sup一步严格下降；未付1e−6或统一迭代。
 
 - [17份递归结果表完整身份](../notes/2026-11-30-seventeen-recursive-result-complete-identities.json)：原全字节同路径保留，可独立恢复；真实科学输入不变。
+
+- [14份递归结果表完整身份](../notes/2026-11-30-fourteen-recursive-result-complete-identities.json)：原全字节同路径保留，可独立恢复；真实科学输入不变。
