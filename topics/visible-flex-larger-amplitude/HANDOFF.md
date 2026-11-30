@@ -66,7 +66,6 @@ root于2026-11-30T11:12:55.809851+00:00在公共Actions临时partial sparse clon
 <!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 3f803a9119c8a4b679919ade26c4b75bf06a31bc
 <!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull 3d652550df1b6b6e7dd819299440684ab8a3ac74
 <!--run145-r1152-moving-parallel-callback-repair-joint-cartesian-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json) 双README真pull c5f2163ba19e516e89d1448ca33c79a483bea8e4
-<!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull d4fa2ac506cfa5a6d0a084831a84adc75bab3fe3
 
 - **R1158。** 同R1152初g在ζ=0/−1.02两完整非平面Cauchy圈上解真GC，统一正宽开环三Gram精确；真闭场全峰严格低于R1155原p₀，全相reach≥.89及宏幅/握/δE。正宽/下降未量化，+1.02余站仍>.38，继续整段回接。
 
@@ -81,3 +80,4 @@ root于2026-11-30T11:12:55.809851+00:00在公共Actions临时partial sparse clon
 - **R1162。** 同R1152初g由单个全角λ射击和可逆真实空间流恢复整个闭体两对角行，四象限同接口，完整上帽两jet/period回归；独立全reach≥.870/held>1.769。只余真实mixed，中心终站>.345，原纯横移端位不预称可收敛。
 <!--run145-r1152-moving-parallel-callback-repair-cap-and-rim-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json) 双README真pull 6f2d4bd53ae531259effbd418ad82df328983efa
 <!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull 0bceda2e8d020a9b092fd93aa327631a97377dff
+<!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull fc0dde57a38bee8ae1815b3d48b91c4a5c4911f5
