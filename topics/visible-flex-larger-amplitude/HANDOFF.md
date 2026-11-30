@@ -58,4 +58,4 @@ root于2026-11-30T10:39:20.771351+00:00在公共Actions临时partial sparse clon
 - **R1157全宽极限约束。** 对同初g、共同正reach及全域误差趋零，真测地弦与法球给C1,1等距极限；整平面二次吹起证asymptotic站|V|≤√−K。R1154实中相P/8站|V|>.30而√−K<.0002，故排其这个固定宽度极限；不排单一有限N或定量1ppm，继续改真实非平面极限环。
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 28bfbc43454c750a6b10543192b9e12fa338cf66
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 54e27c0552887d1f742eac5d964f9de2d22077cb
-<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 3d206d2f95b48687aa0d289b6f19f1f97e12bbf2
+<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull e25a9287a61a239f0caca0c79a3bdb691c863c85
