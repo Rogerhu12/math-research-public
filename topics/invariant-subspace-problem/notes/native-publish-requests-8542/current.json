@@ -1,35 +1,35 @@
 {
-  "number": 3957,
-  "message": "ISP 3957: eliminate original rho by all sixteen highest sources and prove relative trace finiteness without special R",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-unit211-sixteen-P-relative-trace-3957-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-unit211-sixteen-P-relative-trace-3957-8542.md",
+  "number": 3958,
+  "message": "ISP 3958: give entire u zero two monic four dimensional original environment and thirty two columns",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u-zero-monic-four-environment-3958-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u-zero-monic-four-environment-3958-8542.md",
   "hLines": [
     [
-      "- **执行环境：**",
-      "- **执行环境：** 05:20 UTC终端仍不可用；Actions真pull/push续，每次核两README；恢复即回本地。"
-    ],
-    [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；e2两端实闭待结果，9维首算待读。[3957全16P](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)不用特殊R，固定K逆行+13次整数DAG普通消rho；闭迹每chart84生成/残域长27，物理开部只quasi-finite。一般u0四维/4+1开头继续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；e2两端/4+1 Hline0实闭待结果。[3958一般u0真4元](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)两首一、八余源32列、真ND−PD线性/纯参数式，全头零保；0程序。全16P rho/迹有限已刊，一般4+1新15源静备。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0已闭；exact-e2两原R端点3954实返固定q²S20待结果，一般R仍开。[3957全16原最高系数](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)不借R/q(R)=κ1：真实K逆行配普遍13次整数短除给U³六系数ordinary1，rho精确消去保全16来源；闭迹代数每chart84生成，残域含厚度长≤27，物理unit开部仅拟有限，不称全位置有限/空。一般u0完整4环境与双差非零七值继续。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0已闭，e2两端首算实返固定目标待刊。3958[一般u0真双首一4元原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：q_b=(M0−4nM1)/(−2h)系数仅z一次，q_z=2PD/(nR)，八余源/32列与十二原组合精确双向；真ND−PD的Lz z+α²K及纯Cn、首一b4均普通保Lz/Hb零面。物理单位最后取实际像，固定(n,α,β)核心长≤4，不称全基有限；一般图仍开。全16P相对迹、双差非零七值继续。"
     ]
   ],
-  "indexEntry": "- **完整纯推进／不借R的原全十六最高系数rho消去与相对迹有限性** — [R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)：真实双点一jet与L′完整，K⁻¹Yg给u(q)=0/u(U)=g(Z)旧unit。六cube系数的普遍13次整数下降配固定K逆行直接ordinary1，无新非恒定分母消rho且保全16源；最高迹方向无Proj点，固定36×240整子式理想满射给每chart84生成，逐残域长≤27/局部27。实际trace单位开部只quasi-finite，Artin基才给总长；三次尺度全覆盖界81，五原chart/非约化厚度保。0程序。",
+  "indexEntry": "- **完整纯原呈示／一般u0的两首一四元环境、真D一次与三十二列** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：h原单位使三mean精确换(q_b,L1,L2)，q_b四系数对z仅一次并显示ω²抵消；真PD首一z2与ND−PD的保头Lz z+α²K给纯三参数Cn，两源还返首一b4。真自由基1,z,b,zb、实际companion交换、8余源32列恰为原值理想模呈示，全部Nw/ED恢复差及同m节点保。最后真实几何unit局部化，固定纤维核心≤4（同m覆盖≤12），不把原商称free或全基finite，不倒Lz/Hb/norm。0程序。",
   "logLines": [
-    "3957全16P纯稿b2287363全文root静读，固定ℓK、13次权下降、全16理想等式、最高cube/u排除与84/27模论全核；最终8b90de5e只明确B为Q代数并补换框架普通差式。",
-    "以weight(ci)=1+10i−i²，C3i中ci³真头1且其余权严格低，度13全部普通短除；固定K逆行ℓc=1直接给1=ΣBiC3i，rho−rho*=ΣBi P3i，完整16反向等式保。",
-    "任意原几何残域最高Fν³−θ(Fν³)U³仅ν0；全16cubics度7固定36×240满射，普通右逆给B^84→T，先真有限后局部Nakayama≤27。",
-    "一般trace-dependent单位局部化只保拟有限/纤维长，Artin才保总长；gamma³=rho*完整秩3界81与原Frobenius27区分；五原chart含∞，未宣布一般R/ISP完成。"
+    "3958纯稿29273fe2全586行root静读及新q_b四系数/ν1全部系数/两源恒等式/32列模块/原N极化手核，0程序；final6feccec6仅修§2display断裂。",
+    "q_b=(M0−4nM1)/(−2h)真正首一且仅z一次；真q_z=2PD/(nR)，ν1=(8n/R)(ND−PD)+(2nκ/R)ED−4ΔNw/(zR)，全部恢复误差保。",
+    "纯Cn=Lz²q_z+(α²K+lLz−Lz z)ν1及首一b4均正乘普通，无Lz/Hb/α/c逆；8余源×4基实际模呈示保全部头零/厚度与同m。",
+    "原unit最后按实际像局部化，仅纤维核心长≤4，非全基有限。附仅修3957追加框架差式的display分隔符（f3fc3ff7），数学和原范围不变。"
   ],
   "files": [
     {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md",
+      "blob": "6feccec65fbd7916442aaf7e11c7452c045aba2b"
+    },
+    {
       "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md",
-      "blob": "8b90de5ef98117f1e1ebaaebaae21cb070d203b2"
+      "blob": "f3fc3ff77bc861ebebd073866e0604bcf9503d44"
     }
   ]
 }
