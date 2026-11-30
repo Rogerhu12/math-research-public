@@ -3,8 +3,9 @@ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypt
 const K=require('./3f95_short_toroidal_arch_bounds.cjs'),P=require('./3f95_short_toroidal_incoming_bounds.cjs');
 const F=require('./3f95_short_toroidal_fitted_bounds.cjs'),C=require('./3f95_short_toroidal_correlated_gram.cjs');
 const R=require('./3f95_short_toroidal_curvature_residual.cjs'),N=require('./3f95_short_toroidal_donor_jets.cjs'),A=require('./3f95_short_toroidal_composite_jets.cjs');
+const shared=require('./3f95_short_toroidal_shared_row.cjs');
 const [mp,fp,cp,work,mode='pilot',nl='5',nr='320',na='512',goalText='.001',capText='16384']=process.argv.slice(2);
-if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|pilot|geometry|metric|both [levels radial angular gram-limit max-angular]');
+if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|cachecheck|pilot|geometry|metric|both [levels radial angular gram-limit max-angular]');
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex'),read=p=>fs.readFileSync(p);
 const mb=read(mp),fb=read(fp),cb=read(cp),man=JSON.parse(mb),base=JSON.parse(fb),full=JSON.parse(cb),bytes=read(path.join(path.dirname(mp),man.payload_file));
 const binary=x=>{const b=Buffer.alloc(x.length*8);x.forEach((v,j)=>b.writeDoubleLE(v,8*j));return b};
@@ -16,7 +17,7 @@ if(hash(mb)!=='7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e'
  base.phys.cut!==.7292||base.phys.length!==1.4679531693636219||base.phys.fraction!==.44||base.phys.rate!==.6||base.phys.threshold!==12||base.phys.width!==.0001)
  throw Error('Incorrect complete physical or frozen target provenance');
 const levels=Number(nl),start=Number(nr),angles=Number(na),goal=Number(goalText),cap=Number(capText);
-if(!['oracle','pilot','geometry','metric','both'].includes(mode)||!Number.isInteger(levels)||levels<1||levels>10||start<32||!Number.isInteger(start)||
+if(!['oracle','cachecheck','pilot','geometry','metric','both'].includes(mode)||!Number.isInteger(levels)||levels<1||levels>10||start<32||!Number.isInteger(start)||
  !Number.isInteger(angles)||angles<512||(angles&(angles-1))||!Number.isInteger(cap)||cap<angles||cap>32768||(cap&(cap-1))||!(goal>0))throw Error('Invalid physical coverage options');
 const sj=man.s.findIndex((r,i)=>r<=base.phys.cut&&man.s[i+1]>base.phys.cut),raw=man.s.slice(sj,sj+2);
 const get=(i,a,x,k)=>bytes.readDoubleLE(8*(i*8649+(3*a+x)*961+k));
@@ -25,7 +26,7 @@ const make=A.bind(K,P,F,N,base,full,raw,man.s,get),names=['area','rho','z','W','
 const init=()=>[Infinity,Infinity,Infinity,Infinity,0,0,Infinity,0],outer=(a,b)=>a.map((x,k)=>([4,5,7].includes(k)?Math.max:Math.min)(x,b[k]));
 const passes=b=>b.every(Number.isFinite)&&b[0]>.015&&b[1]>.115&&b[2]>.348&&b[3]>.115&&b[4]<1.879&&b[5]<3.759&&b[6]>0&&b[7]<1;
 const identity={field:full.actual,coefficient:full.final_coefficient,target:full.target,donor:full.donor,base:hash(fb),packet:hash(cb),native:full.native,local:full.local,
- charts:full.chart.map(x=>x.field),source:hash(read(__filename)),modules:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','curvature_residual','donor_jets','composite_jets'].map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),
+ charts:full.chart.map(x=>x.field),source:hash(read(__filename)),modules:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','curvature_residual','donor_jets','composite_jets','shared_row'].map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),
  mode,start,angles,goal,cap};
 fs.mkdirSync(work,{recursive:true});const meta=path.join(work,'identity.json'),id=JSON.stringify(identity);
 if(fs.existsSync(meta)){if(read(meta).toString().trim()!==id)throw Error('Wrong cached physical identity')}else fs.writeFileSync(meta,id+'\n');
@@ -48,11 +49,17 @@ function oracle(){
  return out;
 }
 const chk=oracle();if(mode==='oracle')process.exit(0);
+if(mode==='cachecheck'){
+ const nt=1280,nu=1024,rows=[3,94,615];
+ const result=shared.compare(K,C,base,make,nt,nu,rows,R.sylvester);
+ console.log(JSON.stringify({stage:'same_actual_composite_full_row_bit_check',actual:full.actual,target:full.target,nt,nu,rows:result}));
+ process.exit(0);
+}
 let pending=mode==='pilot'?[0,.025,.075,.142,.166,.207,.24,.38,.483,.78,.96].map(x=>Math.floor(x*start)):Array.from({length:start},(_,i)=>i);
 pending=[...new Set(pending)];let good=[],history=[],lower=0,lowerCell=null;
 const geom=mode!=='metric',metric=mode!=='geometry',last=mode==='pilot'?1:levels;
 for(let lev=0;lev<last&&pending.length;lev++){
- const nt=start*2**lev,nu=Math.min(cap,angles*2**lev),m=make(nt,nu),domain=new Map(),wrapped=Object.create(K);
+ const nt=start*2**lev,nu=Math.min(cap,angles*2**lev),m=geom&&metric?shared.bind(make(nt,nu)):make(nt,nu),domain=new Map(),wrapped=Object.create(K);
  wrapped.prove=(n,a,k,src)=>{src.domainCache=domain;return K.prove(n,a,k,src)};
  const file=path.join(work,'rows-'+nt+'-'+nu+'.jsonl'),known=new Map();
  if(fs.existsSync(file))for(const line of read(file).toString().trim().split('\n').filter(Boolean)){const q=JSON.parse(line);if(known.has(q.i))throw Error('duplicate saved row');known.set(q.i,q)}
@@ -63,7 +70,7 @@ for(let lev=0;lev<last&&pending.length;lev++){
    K.prove(nt,nu,m.actual.kind,actual);if(count!==nu)throw Error('incomplete angular geometry');m.clear();
   }
   if(metric){const r=C.correlatedLevel(wrapped,()=>m,base,nt,nu,new Set([i]),goal,1);upper=r.upper;low=r.lower;lowcell=r.lower_cell;if(!Number.isFinite(upper)||!Number.isFinite(low))throw Error('invalid directed metric');okay=okay&&upper<goal}
-  const q={i,pass:okay,bounds:geom?box:null,upper,lower:low,lower_cell:lowcell};known.set(i,q);fs.appendFileSync(file,JSON.stringify(q)+'\n');m.clear();
+  const q={i,pass:okay,bounds:geom?box:null,upper,lower:low,lower_cell:lowcell};known.set(i,q);fs.appendFileSync(file,JSON.stringify(q)+'\n');m.clear();if(m.releaseRow)m.releaseRow();
  }
  const rows=pending.map(i=>known.get(i)),yes=rows.filter(q=>q.pass),no=rows.filter(q=>!q.pass);
  if(rows.some((q,j)=>q.i!==pending[j])||yes.some(q=>(geom&&!passes(q.bounds))||(metric&&!(q.upper<goal))))throw Error('invalid saved classification');
