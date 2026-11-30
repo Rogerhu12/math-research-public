@@ -128,7 +128,8 @@ def process(o):
                     self.l,self.h=x.l,x.h
             def wrap(x):
                 if isinstance(x,(list,tuple)):return [wrap(v) for v in x]
-                return Local(x) if np.ndim(x.l) else x
+                local_interval=p.I(x.l,x.h)
+                return Local(local_interval) if np.ndim(x.l) else local_interval
             angular=wrap(local)
             def tile(n):
                 assert n==o.angles
