@@ -1,0 +1,49 @@
+name: R937 complete physical margins of the twelve-step shape
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r937_transport_all_twelve_accepted_steps_on_the_actual_spatial_cells.py'
+      - '.github/workflows/visible-r937-actual-twelve-step-geometric-margins.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  twelve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Read the three small completed public results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15339066619/zip > "$RUNNER_TEMP/six-certificate.zip"
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15339582489/zip > "$RUNNER_TEMP/seven-geometry.zip"
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15339798287/zip > "$RUNNER_TEMP/twelve.zip"
+      - name: Install NumPy to read the actual physical control arrays
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Bound both actual tensor-product fields and all-time mixed and held margins
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r937_transport_all_twelve_accepted_steps_on_the_actual_spatial_cells.py
+          "$RUNNER_TEMP/six-certificate.zip" "$RUNNER_TEMP/seven-geometry.zip" "$RUNNER_TEMP/twelve.zip"
+          "$RUNNER_TEMP/r937-twelve-geometry"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r937-twelve-accepted-shape-complete-mixed-and-held-bounds
+          path: ${{ runner.temp }}/r937-twelve-geometry
+          if-no-files-found: warn
+          retention-days: 7
