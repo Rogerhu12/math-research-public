@@ -42,6 +42,8 @@
 
 ## O1：原两jet及真实p进位
 
+[R1458](results/R1458-original-genus-four-primitive-block-and-short-coefficient-norm.md)在同一属四覆盖w³=1−q⁶上取实际j_−/j₀=f²/2/j_+，完整Cartier矩阵只有Uq′²、Vq′、U三对交叉，U/V均为已锁单位乘K₄，秩恰0或3。原r5全行与R1451线性迹给kc=40K₄/(81δ²ρ⁵)。同一J_−=t^(3k)(1−t)^aT、degT=a−2，真实两对角递推在j=k断臂且末条件等价e0；K₄=−81c*ρ⁵aβΣT_j²。T端值及三源独立已付，有限域范数可各向同性，仍须排指定平方和零。
+
 [R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。
 
 [R1451](results/R1451-original-full-Cartier-Wronskian-and-Chebyshev-forcing.md)在同一原三盖以x=V/R³降整个η=R^(−p)𝒲²ω₁到P¹，三极阶≤k,5k,2k−2全<p，∞留数零且x1分歧6；完整相对Cartier=4K₄R′²ω₁′/c*。原迹α=(R²X−24/X)/V、y=Y/Z及4y³−3y=x严格给D₁²h=R^p T_(2k)(x)。实际A′=c_A(1−x²)^N、P♯=∫₁ˣ AA′T_(2k)，全原归一、度<p；P♯在1恰2k阶、在−1为unit。C(P♯²dA)=2K₄dx′/(81c*)，K₄零等价原三极有界primitive存在；该primitive及低线性Cartier共消未被排除，不能用其它同次数测试替代。

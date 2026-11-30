@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：979e016588d3b1d36aed9494933cf1f373ce1078**（2026-11-30 04:14:36 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11、03:58复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：bea3d69af7f6bc104d27e7c2476c61d85a594e70**（2026-11-30 04:34:52 UTC；真实pull后两README差异为空）。最后成功真实pull为 **bea3d69af7f6bc104d27e7c2476c61d85a594e70，2026-11-30 04:34:52 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
+CLI现为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone检出。04:15旧环境恢复，R1405旧本地87d944已备份后fetch到4b0d2ac；04:26环境整体更换使旧目录消失，未确认其rebase完成。已重新部分clone并真实pull；R1405及后续数学成果早已在main，未重做。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
 H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-Shabat-cross-pair.md)、[完整open前态](open-archive-2026-11-30-before-connected-three-preimages.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
@@ -25,6 +25,8 @@ R1452真F[6]≅A[6]的σ_L带ε₀ε_d、满6p包非零；每Tate深度和低非
 R1443原固定偶r高包A/圆分线全球非零、全Robert导子下降和固定α单位已付，F=b_sA允许b_s0；固定m权rank3m不推广增长m。R1441 B=D^p/p、B^p=D、B_F−B_A=κD，κ≠0 iff τ≠0；原Γ/全六位迹保。R1445固定有理L_d及b₀(A)=L_d、b₀(F)=L_d+κC_A、Frey自配对/HA0⇒HF0与最高κ^(2r)恒消已付。所有原单挠/十二点完整临界输入沿前态。
 
 ## O1：原e与K₄不能同零
+
+[R1458](results/R1458-original-genus-four-primitive-block-and-short-coefficient-norm.md)在同一属四覆盖w³=1−q⁶上取实际j_−/j₀=f²/2/j_+，完整Cartier矩阵只有Uq′²、Vq′、U三对交叉，U/V均为已锁单位乘K₄，秩恰0或3。原r5全行与R1451线性迹给kc=40K₄/(81δ²ρ⁵)。同一J_−=t^(3k)(1−t)^aT、degT=a−2，真实两对角递推在j=k断臂且末条件等价e0；K₄=−81c*ρ⁵aβΣT_j²。T端值及三源独立已付，有限域范数可各向同性，仍须排指定平方和零。
 
 [R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。
 
@@ -50,4 +52,4 @@ R1442全部CM整支/Teich线、ram3/6/twister full12ma及R1446真Ñ/χ平均、
 
 O2/O3全部Gaussian mask、五域辛模2pg/carry沿open；h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。R1375六点迹非挠、R1377只排有界关系；full47八CM/4513 whole盘/41–47窗不重跑。O5 R907 artifact404不据摘要重造；O6须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019与全部未定零支永久保；已撤JKP/Zhang错误立方CM排支不恢复。
 
-R1456已推9df7d8c5，各前篇commit见log。root续R1447真实Frob双标量；O1续两Shabat臂/三次源上的真实K₄；O2续R1454明确圆分与R1457固定数分裂对原剩余标量的约束；global续已付首p矩同原Ω的完整收缩。O0–O6全OPEN，继续不等阶段回复。
+R1457已推3a31c003；R1458随本提交，各前篇commit见log。root续R1447真实Frob双标量；O1续短T实际范数与同源Ward；O2续同Z范数权全挠平移；global续低首p矩同原Ω完整收缩。O0–O6全OPEN，继续不等阶段回复。
