@@ -119,3 +119,6 @@
 
 - 2026-11-30 02:20:29 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表level9800实际split父点、完整2/5/7局部型及原双CM周期比较。root全文核角色/根号、真q邻边相对n(1/q)射线平移、2处functional equation的ε/L²和全部p幂整source；回读原integral-horizontal及CST(2.1)/(2.2)/§3.1。仅登记Θ²与首矩valuation，未声称首矩非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开7cb3e8e3c7a20b75a8d2c25def980f58e781292e、私库51b7800be6a36545b592c10c036bcccaeeac8862，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 02:20:27 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 02:25:03 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表新固定E57秩下界与真实单3邻整平方。root全文核两点坐标、dual2下降/无限下降、3 Gauss根号、7/19 test vectors、全部q−1原标和双packet比较；直接读Cremona原blob、CLTZ Th1.4/2.1、CST及原整source。逐式核Θ²前四系数及2b/5界，未擅自开整平方；独立非零尚待。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开b17eef43d81c85f256edadbafdc6c618c227a76c、私库f4dc0bcf43eb931e7bd34811012ef76ca70d02ae，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 02:25:02 UTC；执行端均不可用，未执行成功。

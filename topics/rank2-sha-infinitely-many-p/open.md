@@ -329,3 +329,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081：split真父点及完整2-Euler比较已证明**：π_A level9800/nebχ8、全2/5/7型、负两槽所有even-q角根号零，使单个原2父点保正分量。真q邻边去ρ(q)²、两raw sums消(q−1)²，得Θq²=(k/q)[d2]³(1−u2[d2]/√2)²PE#PB；所有固定因子在有限例外外为单位。坏全Sha用s_rat给首矩v≥b/2；原首矩非零仍缺，不从整平方偷开根。 [完整证明](results/R1081-split-definite-two-five-parent-and-full-euler-factor.md)。
+
+
+**R1081：固定E0^57的rank≥2、单3邻及整平方桥已证明**：159201bi1两点用dual-isogeny的−3/−19/−7平方类证独立；CLTZ付A=E0^-19秩一。真实C4导3全四角中0/1/3对所有even-q字符中央值零，单邻只余E57二次分量。原usual s_rat与真split-q全norm给bad⇒Θ²∈I⁶，首两系数v≥b/2、2b/5。尚未证明原系数非零；K19真Heegner母源与K−7原Euler源不可混同。 [完整证明](results/R1081-fixed-e57-single-three-neighbour-and-integral-square.md)。
