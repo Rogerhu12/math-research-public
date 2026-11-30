@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核新规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异，读点记H。根8只在执行端真故障时许可API小文本备份，API不计pull。根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户。根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前H逐字归档](HANDOFF-before-mixed-p-squared-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记结论。
+[此前H逐字归档](HANDOFF-before-mixed-p-squared-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)同步。勿重做已登记结论。
 
 最新成功实际pull --rebase：
 - 公开2026-11-30 00:10:03 UTC，main bd3e71950e37601726c599fcda9333932ae2d28e。
@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 e3a073bb533aa71c32cec3989837b1f64250570b；私库 6e4a849361c5e43555b3e7ac46a7be0a5c28f7d3；2026-11-30 06:37:41 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 9f047933f7a9f2c8ef45f573b978f88e0ae49c08；私库 71bf0618bcd0657e85b33405648b2a108986e1ae；2026-11-30 06:38:57 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 06:37:40 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 06:38:56 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前已付原桥与缺口
 
@@ -43,7 +43,7 @@ E:y²=x³−137²x，[双惰第二除法](results/R1081-cm137-double-inert-integ
 
 ## 继续工作及旧记录
 
-三代理只建ref-free blobs，根逐篇审核后独立推送。[指定CM伙伴](results/R1082-canonical-cm-density-one-nonvanishing.md)已付：对密度一p≡3(mod4)，g_p=θ(ψη_p)、η_p=[barψ_p/ψ_p]、level Np²、L(g_p,1)≠0。原χ−4径向消给每实际line≪λ⁻¹+p⁻¹/²，BT+Möbius排不faithful角，Galois回指定η。系数域Q(ζ_(p+1))⁺恰一个p位残余等于E，不能全位norm捷径。[原整指标](results/R1082-original-cm-companion-integral-index.md)付T1=T0〈barψ/ψ〉、同Robert单位(5)平滑因子20、Kato15.9/15.9.1全Euler非零、JLK5.2/6.1；v_p z1=length H²(T1)，dim H²(T1)/p=dim H²(T0)/p≥s−1。需上界≤2才给原Sha有限；Γ_n范数多出jn正由非平凡共轭费支付。[完整CW](results/R1082-full-companion-cw-integral-bound.md)付原−T_t Miller/Robert与第一真LT层全部和：L(barψη⁻¹,1)/Ω=固定p⁻¹单位·C_p；C_p/s1^(p−1)∈p^s OΦ，故v≥s−1+1/(p+1)，bad≥3+1/(p+1)。额外p来自原全局leading有限类、外系数σ及SV8.8，不以单Taylor项代全和。待审320d383奇quartic、8fec949双wild、738c2ee深1；原量上界继续。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
+三代理只建ref-free blobs，根逐篇审核后独立推送。[指定CM伙伴](results/R1082-canonical-cm-density-one-nonvanishing.md)已付：对密度一p≡3(mod4)，g_p=θ(ψη_p)、η_p=[barψ_p/ψ_p]、level Np²、L(g_p,1)≠0。原χ−4径向消给每实际line≪λ⁻¹+p⁻¹/²，BT+Möbius排不faithful角，Galois回指定η。系数域Q(ζ_(p+1))⁺恰一个p位残余等于E，不能全位norm捷径。[原整指标](results/R1082-original-cm-companion-integral-index.md)付T1=T0〈barψ/ψ〉、同Robert单位(5)平滑因子20、Kato15.9/15.9.1全Euler非零、JLK5.2/6.1；v_p z1=length H²(T1)，dim H²(T1)/p=dim H²(T0)/p≥s−1。需上界≤2才给原Sha有限；Γ_n范数多出jn正由非平凡共轭费支付。[完整CW](results/R1082-full-companion-cw-integral-bound.md)付原−T_t Miller/Robert与第一真LT层全部和：L(barψη⁻¹,1)/Ω=固定p⁻¹单位·C_p；C_p/s1^(p−1)∈p^s OΦ，故v≥s−1+1/(p+1)，bad≥3+1/(p+1)。额外p来自原全局leading有限类、外系数σ及SV8.8，不以单Taylor项代全和。[两奇quartic](results/R1082-odd-gaussian-quartic-rank-bound.md)的真实双2-isogeny在137排全含137平方类、实位留≤4×2，均rank≤1，不能凑rank2四字符族。待审8fec949双wild、738c2ee深1；原量上界及真norm参数返回继续。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
 更早CM−7 signed BF bad⇒0..5阶零、D8/−14 fixed reader、E225全译、E5625⊕E9、六指数、E57/K19、Chen固定zB等，均在前H/results及索引，勿重做；原返回缺口保留。
 Arb run46328398479失败、v22 run46267290603超时，未过终门，勿原样重跑；run/job/源hash/2255边界在前H。新数学执行先扫全账户jobs，输出不入git。
 执行端恢复立即两库真实pull并核README差异。**主目标未完成，继续研究，不等用户回复。**

@@ -659,3 +659,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：指定CM伴随完整CW读数的原坏素数整除下界**：全−T_t Miller/Robert源、真LT π=−p及完整tame和给 L(barψη⁻¹,1)/Ω=固定p⁻¹单位·C_p。实际J^(s−1)全局lift的leading系数均有限，外系数σ/Cartier/SV8.8再付p，故C_p/s1^(p−1)∈p^s，v_p L/Ω≥s−1+1/(p+1)，bad≥3+1/(p+1)。仍欠同一完整量在无穷p的上界。 [完整证明](../results/R1082-full-companion-cw-integral-bound.md)。
+
+
+本卷保持完整；后续证明在[续三索引](PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)。

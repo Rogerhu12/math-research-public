@@ -437,3 +437,6 @@
 
 
 **R1082：指定CM伴随完整CW读数的原坏素数整除下界**：全−T_t Miller/Robert源、真LT π=−p及完整tame和给 L(barψη⁻¹,1)/Ω=固定p⁻¹单位·C_p。实际J^(s−1)全局lift的leading系数均有限，外系数σ/Cartier/SV8.8再付p，故C_p/s1^(p−1)∈p^s，v_p L/Ω≥s−1+1/(p+1)，bad≥3+1/(p+1)。仍欠同一完整量在无穷p的上界。 [完整证明](results/R1082-full-companion-cw-integral-bound.md)。
+
+
+**R1082：固定137四次扭曲族的两奇支秩至多一**：y²=x³−2^e137²x（e=1,3）及真实2-isogeny对偶，因2^34≡−1(mod137)排尽含137平方类；原/对偶下降像≤4与≤2，严格指数积4·2^rank迫rank≤1。故这两支不能提供完成标准要求的rank≥2对象。 [完整证明](results/R1082-odd-gaussian-quartic-rank-bound.md)。
