@@ -42,26 +42,37 @@ def source(book,archive,F,basis,options):
         spatial_source=q.tolist(),actual_prior_changes=7,accepted_on_new_metric=0)
 
 
-def run(cfg,archive,out):
+def run(cfg,archive,out,*,restore_source=source,make_seed=MomentSurface):
     out.mkdir(parents=True,exist_ok=True);book=PublicRun(cfg['seconds'],cfg['cache_mb'])
-    F=Material(book,cfg['panels'])
-    budget=book.unit('64 exact central material cells and the new rotational comparison',
-                     [F.tag()],lambda:exact_budget(F))
-    basis=WholeBasis(cfg['interior_knots'])
+    F=Material(book,cfg['panels']);basis=WholeBasis(cfg['interior_knots'])
     put(out/'fixed-material.json',dict(material=F.tag(),descriptor=F.desc,
         shared_turn_nodes=F.metric_turn.u.tolist(),shared_turn_position_first_second=F.metric_turn.data.tolist(),
         exact_exposed_tangents='CV*(B-A)*(1,0) and CV*(B-A)*(0,-1)',
         finite_evaluation_roundoff_enclosed=False))
-    original,prior=source(book,archive,F,basis,cfg['actual_parent'])
+    restored=restore_source(book,archive,F,basis,cfg['actual_parent'])
+    if len(restored)==2:
+        original,prior=restored
+        budget=book.unit('64 exact central material cells and the new rotational comparison',
+                         [F.tag()],lambda:exact_budget(F))
+    else:
+        original,prior,budget=restored
+        if budget['material']!=F.tag():raise ValueError('retained target budget belongs to another metric')
     zero=np.zeros(basis.count);S=SpatialSurface(original,basis,zero)
     screen=dict(cfg['extra_rows'],diameter_upper=float(Fraction(budget['ten_over_rootK_upper'])),
                 active_per_group=cfg['active_per_group'])
-    state=dict(material=F.tag(),descriptor=F.desc,central_target_checks=budget,source=prior,
+    state=dict(material=F.tag(),descriptor=F.desc,central_target_checks=budget,source=prior,experiment=cfg['identity'],
                trials=[],seeds=[],accepted=[],training=[],checks=[],whole_qualification=False,
                continuous_isometry_or_geometry_certificate=False)
     def save():
+        if hasattr(original,'_cauchy_visits'):
+            shots=state.setdefault('computed_full_ring_routes',{})
+            for key,record in original._cauchy_visits.items():
+                if key in shots:continue
+                if 'error' in record:shots[key]=record;continue
+                shots[key]=record['info'];arrays={k:v for k,v in record.items() if isinstance(v,np.ndarray)}
+                np.savez_compressed(out/('whole-cauchy-'+key+'.npz'),**arrays)
         state['calls']=dict(book.calls);state['costs']=dict(book.work);put(out/'summary.json',state)
-    print('NEW_ARCLENGTH_RADIUS_MATERIAL',F.tag(),budget,prior['scene'],flush=True);save()
+    print('NEW_ARCLENGTH_RADIUS_MATERIAL',F.tag(),budget,prior['scene'],cfg['identity'],flush=True);save()
     if not all(budget['checks'].values()):
         print('UNRESOLVED_CENTRAL_COMPARISON',budget['checks'],flush=True)
     limit=book.limit;book.limit-=cfg['terminal_reserve']
@@ -100,7 +111,7 @@ def run(cfg,archive,out):
         queue=[(None,0.)]+[(opt,a) for opt in cfg['moment_options'] for a in cfg['amplitudes']]
         for option,amount in queue:
             try:
-                Y=original if option is None else MomentSurface(original,option,amount)
+                Y=original if option is None else make_seed(original,option,amount)
                 X=SpatialSurface(Y,basis,zero);values=[v[0] for v in readings(X,nets,ph)]
                 scores=[merit(v,cfg['merit'],GROUPS) for v in values]
                 item=dict(option=option,amplitude=amount,scene=sha(raw(X.tag())),accuracy=None if option is None else Y.report,
@@ -108,13 +119,17 @@ def run(cfg,archive,out):
                 if all(okay(v) for v in values) and (winner is None or max(scores)<winner[0]):
                     winner=max(scores),X,item
                     S=X;state['selection']=item
-                print('TRUE_ENDPOINT_MOMENT_SHAPE',option,amount,item['measurements'],flush=True)
+                print(cfg.get('seed_message','TRUE_ENDPOINT_MOMENT_SHAPE'),option,amount,item['measurements'],flush=True)
             except FAIL as exc:
                 item=dict(option=option,amplitude=amount,error=repr(exc))
-                print('MOMENT_SHAPE_UNAVAILABLE',option,amount,repr(exc),flush=True)
+                print(cfg.get('seed_unavailable_message','MOMENT_SHAPE_UNAVAILABLE'),option,amount,repr(exc),flush=True)
             state['seeds'].append(item);save()
         if winner is None:raise ArithmeticError('no complete regular starting world for the new fixed material')
-        _,S,state['selection']=winner;save();held()
+        _,S,state['selection']=winner
+        if hasattr(S.parent,'path'):
+            v=S.parent.path
+            np.savez_compressed(out/'selected-complete-cauchy-trajectory.npz',**{k:t for k,t in v.items() if isinstance(t,np.ndarray)})
+        save();held()
         checks=book.unit('two signed independent integral and vector directions on the new target',
                    [S.tag(),nets[0].id,cfg['jacobian_step']],lambda:verify_rows(S,cfg,nets[0]))
         state['signed_derivatives']=checks;save()

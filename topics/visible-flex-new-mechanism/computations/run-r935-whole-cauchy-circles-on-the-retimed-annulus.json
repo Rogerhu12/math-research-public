@@ -1,0 +1,430 @@
+{
+  "identity": "R935 complete periodic Frenet/GC continuation and true clamped closure on the 800ba02b retimed material",
+  "panels": 96,
+  "seconds": 2900,
+  "terminal_reserve": 250,
+  "cache_mb": 280,
+  "interior_knots": [
+    0,
+    0.14,
+    0.25,
+    0.335,
+    0.46,
+    0.58,
+    0.7,
+    0.78,
+    0.85
+  ],
+  "active_per_group": 12,
+  "merit": [
+    2,
+    2,
+    2,
+    3,
+    1,
+    0.06,
+    0.09,
+    0.7
+  ],
+  "regularize": 0.055,
+  "minimum_decrease": 1e-8,
+  "seam_limit": 1e-7,
+  "levels": [
+    {
+      "grids": [
+        [
+          28,
+          31,
+          0.21,
+          0.18
+        ],
+        [
+          30,
+          35,
+          0.69,
+          0.29
+        ]
+      ],
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "iterations": 5,
+      "trust": 0.055,
+      "objectives": [
+        [
+          2,
+          2,
+          2,
+          3,
+          1,
+          0.12,
+          0.2,
+          1
+        ],
+        [
+          1.5,
+          3.8,
+          1.6,
+          2,
+          1,
+          0.018,
+          0.1,
+          0.06
+        ],
+        [
+          3,
+          0.7,
+          0.8,
+          3.2,
+          1,
+          0.2,
+          0.02,
+          1.1
+        ]
+      ],
+      "fractions": [
+        1,
+        0.4,
+        0.15,
+        0.055,
+        0.018,
+        0.006
+      ]
+    },
+    {
+      "grids": [
+        [
+          33,
+          37,
+          0.58,
+          0.37
+        ],
+        [
+          37,
+          41,
+          0.28,
+          0.09
+        ]
+      ],
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "iterations": 4,
+      "trust": 0.028,
+      "objectives": [
+        [
+          2,
+          2,
+          2,
+          3,
+          1,
+          0.08,
+          0.12,
+          0.8
+        ],
+        [
+          3,
+          3.2,
+          1.5,
+          1.5,
+          1,
+          0.03,
+          0.02,
+          0.12
+        ]
+      ],
+      "fractions": [
+        1,
+        0.4,
+        0.12,
+        0.035,
+        0.01
+      ]
+    }
+  ],
+  "holdout": [
+    45,
+    49,
+    0.43,
+    0.39
+  ],
+  "holdout_phases": [
+    0,
+    0.19,
+    0.33,
+    0.5,
+    0.74,
+    1
+  ],
+  "actual_parent": {
+    "source_family": "retimed selected source and sixteen complete Cartesian changes",
+    "run": 46408006661,
+    "job": 141811268332,
+    "artifact": 15374067903,
+    "size": 1409711,
+    "sha256": "71e02d31a43e7cbc7edbe5feadc8cb33f1bbefc069af446841b88678a7e0890e",
+    "material": "800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb",
+    "accepts": 16,
+    "trials": 224,
+    "charged": [
+      9703,
+      626454500053
+    ]
+  },
+  "jacobian_step": 2e-7,
+  "jacobian_tolerance": 0.00012,
+  "extra_rows": {
+    "eta_for_weak_necessary_rows": 0.000001,
+    "compact_tests": [
+      [
+        0.075,
+        0.068,
+        0,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        1.5,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        3.1,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        4.7,
+        1.4
+      ],
+      [
+        0.24,
+        0.19,
+        0,
+        1.8
+      ],
+      [
+        0.24,
+        0.19,
+        3.1,
+        1.8
+      ],
+      [
+        0.36,
+        0.19,
+        1.25,
+        1.65
+      ],
+      [
+        0.36,
+        0.19,
+        4.35,
+        1.65
+      ],
+      [
+        0.62,
+        0.18,
+        0.25,
+        1.7
+      ],
+      [
+        0.62,
+        0.18,
+        2.9,
+        1.7
+      ],
+      [
+        0.7,
+        0.14,
+        1.5,
+        1.8
+      ],
+      [
+        0.7,
+        0.14,
+        4.4,
+        1.8
+      ]
+    ]
+  },
+  "moment_options": [
+    {
+      "shoot": [
+        19,
+        28,
+        "Frenet",
+        {
+          "seconds_per_shot": 42,
+          "rhs_limit": 10000,
+          "max_step": 0.012,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.35,
+        0.78
+      ]
+    },
+    {
+      "shoot": [
+        19,
+        28,
+        "Frenet",
+        {
+          "seconds_per_shot": 42,
+          "rhs_limit": 10000,
+          "max_step": 0.012,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.62,
+        0.85
+      ]
+    },
+    {
+      "shoot": [
+        25,
+        38,
+        "Gauss-Codazzi",
+        {
+          "seconds_per_shot": 44,
+          "rhs_limit": 10000,
+          "max_step": 0.009,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.35,
+        0.78
+      ]
+    },
+    {
+      "shoot": [
+        25,
+        38,
+        "Gauss-Codazzi",
+        {
+          "seconds_per_shot": 44,
+          "rhs_limit": 10000,
+          "max_step": 0.009,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.62,
+        0.85
+      ]
+    },
+    {
+      "shoot": [
+        33,
+        40,
+        "Frenet",
+        {
+          "seconds_per_shot": 60,
+          "rhs_limit": 10000,
+          "max_step": 0.008,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.35,
+        0.78
+      ]
+    },
+    {
+      "shoot": [
+        33,
+        40,
+        "Frenet",
+        {
+          "seconds_per_shot": 60,
+          "rhs_limit": 10000,
+          "max_step": 0.008,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.62,
+        0.85
+      ]
+    },
+    {
+      "shoot": [
+        33,
+        44,
+        "Gauss-Codazzi",
+        {
+          "seconds_per_shot": 60,
+          "rhs_limit": 10000,
+          "max_step": 0.008,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.35,
+        0.78
+      ]
+    },
+    {
+      "shoot": [
+        33,
+        44,
+        "Gauss-Codazzi",
+        {
+          "seconds_per_shot": 60,
+          "rhs_limit": 10000,
+          "max_step": 0.008,
+          "rtol": 2e-7,
+          "atol": 1e-9,
+          "chart_floor": 0.003,
+          "chart_residual": 0.055
+        }
+      ],
+      "section": [
+        0.62,
+        0.85
+      ]
+    }
+  ],
+  "amplitudes": [
+    0.22,
+    0.55,
+    1
+  ],
+  "seed_message": "TRUE_SPATIALLY_MARCHED_CAUCHY_SHELL",
+  "seed_unavailable_message": "UNAVAILABLE_MARCHED_SHELL"
+}

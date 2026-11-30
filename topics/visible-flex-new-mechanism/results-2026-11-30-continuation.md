@@ -243,3 +243,7 @@
 ### R940B：完整纬圈的角向度量与旋转Cauchy限制
 
 [完整证明](results/R940B-the-hoop-metric-and-the-circular-Cauchy-data-on-the-marked-shell.md)给真周长/质心归一后的精确G，C²数据所需的第二导数积分分部式，以及中心与角速度恢复F/E的必要充分方程。R927应用排完整旋转Cauchy的可见形，非圆条件仍开放。实际S末态继续同一固定g的空间求解。
+
+### R935：两条完整周期圈的实际新材料应用
+
+[H7具体应用](notes/2026-11-30-r935-advancing-two-periodic-circle-fields-on-the-retimed-material.md)从同g真实16步恢复腰圈全六jet，以已有Frenet/GC推进与真实共同位置场闭合；这里登记的是新物理输入和求解，原通用理论不重复，连续全壳要求仍未完成。

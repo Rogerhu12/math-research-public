@@ -124,20 +124,25 @@ def hard(t,p,material,at_end):
     return np.stack((x,u/m,v,(uu-mt*u/m)/(m*m),uv/m,vv),axis=1)
 
 
-def closest_completion(t,X,Xs,Yend,L):
+def closest_completion(t,X,Xs,Yend,L,*,radius=.0705):
     # Every exact continuation of this same latitude must satisfy these two per-label bounds.
     # On the radial geodesic, |dT/ds| <= 1/r by the required reach.
     point=norm(X-Yend[:,0]);cos=scalar_product(Xs,Yend[:,1])
     ang=np.arccos(np.clip(cos/np.maximum(1.e-15,norm(Xs)*norm(Yend[:,1])), -1,1))
     return dict(largest_required_chord=float(max(point)),remaining_interpolated_length=float(L),
        finite_chord_excess=float(max(point)-L),
-       finite_turn_excess=float(max(ang)-L/.0705),terminal_phase='same fixed orthogonal angles')
+       finite_turn_excess=float(max(ang)-L/radius),terminal_phase='same fixed orthogonal angles')
 
 
 def shot(m,n,route,rule):
-    p=2*np.pi*np.arange(n)/n;initial=hard(LEFT,p,m,False)
-    ang,total=m.integrals(LEFT,RIGHT);end=hard(RIGHT,p-ang,m,True)
-    D0=.825;Y,T0,P,Yss,Ysa,Yaa=np.moveaxis(initial,1,0)
+    start,finish=getattr(m,'shot_limits',(LEFT,RIGHT));source=getattr(m,'port_jets',None)
+    p=2*np.pi*np.arange(n)/n
+    initial=source(start,p) if source is not None else hard(start,p,m,False)
+    ang,total=m.integrals(start,finish)
+    end=source(finish,p-ang) if source is not None else hard(finish,p-ang,m,True)
+    D0=m.at(start)[2] if source is not None else .825
+    target_end=finish
+    Y,T0,P,Yss,Ysa,Yaa=np.moveaxis(initial,1,0)
     Z=np.cross(T0,P/D0);l=scalar_product(Yaa,Z);mix=scalar_product(Ysa,Z)
     if min(l)<=0:raise ValueError('incorrect real initial curvature orientation')
     if route=='Frenet':y0=Y.ravel()
@@ -149,8 +154,9 @@ def shot(m,n,route,rule):
     def diagnostics(t,vec):
         c,rate,D,U,dss=m.at(t)
         if route=='Frenet':
-            Y=vec.reshape(-1,3);v,k,Tg,Ng,B=frm(Y)
-            a=-U/(D*k);dis=1-a*a
+            Y=vec.reshape(-1,3);v,k,Tg,Ng,B=m.frenet_frame(t,p,Y) if hasattr(m,'frenet_frame') else frm(Y)
+            denom=v*k if source is not None else D*k
+            a=-U/denom;dis=1-a*a
             V=a[:,None]*Ng+np.sqrt(np.maximum(0.,dis))[:,None]*B
             return Y,V,float(dis.min()),float(np.max(abs(v/D-1))),None
         l,mix,Y,V,P,N=decode(vec)
@@ -178,7 +184,7 @@ def shot(m,n,route,rule):
             (-b[:,None]*V-(mix/D)[:,None]*P).ravel()])
     def stop(t,vec):return diagnostics(t,vec)[2]-rule['chart_floor']
     stop.terminal=True;stop.direction=-1
-    state=y0;times=[LEFT];positions=[Y.copy()];velocities=[T0.copy()];guards=[];last=LEFT;reason='full_target_reached'
+    state=y0;times=[start];positions=[Y.copy()];velocities=[T0.copy()];guards=[];last=start;reason='full_target_reached'
     saved=None
     for start,finish in zip(m.nodes[:-1],m.nodes[1:],strict=True):
         try:
@@ -199,10 +205,10 @@ def shot(m,n,route,rule):
         if not ans.success:break
         if e>rule['chart_residual'] or (ff is not None and ff>rule['chart_residual']):
             reason='finite spatial compatibility threshold exceeded';break
-    reached=last==RIGHT
+    reached=last==target_end
     admissible_endpoint=reached and reason=='full_target_reached'
-    x,vel,margin,e,ff=diagnostics(last,state);_,remaining=m.integrals(last,RIGHT)
-    front=closest_completion(last,x,vel,end,remaining)
+    x,vel,margin,e,ff=diagnostics(last,state);_,remaining=m.integrals(last,target_end)
+    front=closest_completion(last,x,vel,end,remaining,radius=getattr(m,'required_radius',.0705))
     if reached:
         if route=='Gauss-Codazzi':
             l,mix,Y,V,P,N=decode(state);_,_,D,U,dss=m.at(last);b=(mix*mix-D*dss)/l
@@ -210,7 +216,7 @@ def shot(m,n,route,rule):
         else:
             # Independent one-sided material-arclength difference of the entire saved actual circle.
             if len(times)<3:raise ValueError('second radial trace unresolved')
-            h=np.asarray([m.integrals(tt,RIGHT)[1] for tt in times[-3:]])
+            h=np.asarray([m.integrals(tt,target_end)[1] for tt in times[-3:]])
             weights=np.linalg.solve(np.stack((h**0,-h,h*h)),[0,1,0])
             dd=np.tensordot(weights,np.asarray(velocities[-3:]),axes=1)
             computed=np.stack((x,vel,deriv(x),dd,deriv(vel),deriv(x,2)),axis=1)

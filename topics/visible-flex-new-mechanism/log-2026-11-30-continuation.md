@@ -432,3 +432,7 @@ H5新g800ba02b…实际run46408006661/job141811268332自然16次空间接受、2
 R940B S132实际run46410896763/job141821210549自然2接受事件（1空间+2图），80203991181ns；官档15374108720/13428B/SHAd4d95786…。三η .689828/.677504/.677351、采样D10.25473、κτ.883763、支撑差3.72888，仅有限通过，未传初形连续证。整圈新正构造以真实周长缩放+正角逆使连续G恰等目标；无需第三导数的全两jet公式已证，F/E化成中心/共同扭钟速度线性族加一标量。任一完整中央纬若同时保旋转Cauchy则R927传播整帽、平翼弦等号迫δhold=0；不排非圆Cauchy。新42参从S132实际末态接全纬尺度/正角、16中心扭钟、24非平XYZ；visible-r940b-exact-hoop-center-velocity-and-nonplanar-shapes.yml已提交，四全网与65/97积分阶重测三Gram/整物理/联合内球宏观。有限积分jet按连续场近似处理，不授精确等距或连续reach。
 
 源map c3904e30e5984838a9bbecc70a7d2127b505b825；[整圈证明](results/R940B-the-hoop-metric-and-the-circular-Cauchy-data-on-the-marked-shell.md)与[S形自然返回](notes/2026-11-30-r940b-physical-return-of-the-equal-meridian-s-bend.md)分别保完整/有限范围。读到的具体求积风险：角逆由有限Fourier积分生成，返回jet用连续链式/IBP的求积近似；继续读取65/97阶真实差，不宣称该有限位置函数的精确两jet。
+
+## 2026-11-30 11:52:59 UTC｜R935两条完整周期Cauchy路线在真实新材料上推进
+
+实际母态为H5 run46408006661的16空间更新，固定g800ba02b…。新source adapter读真实R/R_y/R_yy/m/m_y、两端全部六迹，按原R937周期Frenet或Gauss–Codazzi实现计算；真轨迹差通过共同C²五次表接回上下硬领。两网/独立网三Gram、曲率、双序法球、缝与整像宏动均实际计算。原通用推进证明不重做，有限射击不授等距。[范围和具体实现](notes/2026-11-30-r935-advancing-two-periodic-circle-fields-on-the-retimed-material.md)。map383a2e39a1ba10e7b3c2b99775a01c2b00e6753b仅共用entry改为978fe5ebe01ea73665e09b4a79eb891c1e63da6e：保留原64胞fallback计费，H7复用真实已有预算，无重复科学核。新实际运行另记返回。
