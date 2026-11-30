@@ -357,3 +357,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：完整 137 尖点和的一个确切 Betti 非零判据（2026-11-30）
 
 在实际 X0(32p³) proper 正 Betti 格，固定 w0={0,∞} 与 w137=Σχ137(a){a/137,∞}。非 Eisenstein 相对提升整且唯一，w0 的真实两旧箭读数为单位。完整 Gauss 比给 w137 在物理 eigenclass 上的估值恰 2vλP_t(L)。G_t 的前四项在原 Z_p 系数中展开，故 B_(p−2)、B_(p−3) 恒为0 modp，而 B_(p−4)≠0 等价于所有真 t 的 Heegner 指数1；由已证两位界即得原 usual Sha 有限。该值可在总 fiber degree≤4 的三维 localized proper 子层读取，但必须保中央 Iwahori、两 p 框与全部136尖点；无限素数的非零尚待证明。 [完整证明](results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)。
+
+### R1084：同一旧非 core 循环域在所有 p^j 深度均不使 WC 类消失（2026-11-30）
+
+一次保护 P_m/X_m/Z_m 及真正 μ_(p^m) 余链中心，原旧 R 同时满足全部 j≤m 和每个 full-support order-p^j 方向。真实完整范数核 D 的两 x=σ−1 步具有 I/x²I=(Z/p^j)[e]/e²；全长 MS 配对将可提升 Selmer 像压到 (Z/p^j)P。故同一个旧 C 上整个 WC 限制核0，冻结其全 MW 的深除点仍保 X 满平移，无深度损失。各 faithful Sel corank1 未被当成点；只计真实 MW 的 r_i∈{0,1}，则 u=Σr_i 给准确 NM_C=p^jM_K+p^(j−u)ZpP。未知旧域合成仍不在断言内。 [完整证明](results/R1084-full-noncore-cyclic-layers-and-the-actual-norm-isogeny.md)。
