@@ -134,6 +134,24 @@ def make(alpha):
                  'max(max_correction)>.4 or max_frame_velocity>1.8')])
         return original(name,path,src,g)
     prior.numerical=numerical
+    def actual_angular():
+        filename = '3f95_r262_waist_rolled_angular_bounds'
+        angular_path, source = prior.fixed(filename,
+            'e9acf6a251d8c01edcd758ea0774155ba1ca425e314bc132754ddd6379bb252c')
+        # Replace the angular geometry on the preserved R419 frame.  The
+        # primitive for the new amplitude is computed separately above.
+        source = prior.alter(source, [
+            ('np.sin(6*j*xi)', 'np.sin(4*j*xi)'),
+            ('iv.sin(6*j*x)', 'iv.sin(4*j*x)'),
+            ('v=iv.sin(3*x)/64;d=3*iv.cos(3*x)/64',
+             'v=iv.sin(2*x)/32;d=2*iv.cos(2*x)/32'),
+            ('-9*c*v', '-4*c*v'),
+            ('2*d*d-9)-27*h*d*v', '2*d*d-4)-12*h*d*v'),
+            ('-9*d*v', '-4*d*v'),
+        ])
+        return numerical('twofold_real_seam', angular_path, source)
+
+    prior.angular=actual_angular
     src=prior.alter(inspect.getsource(prior.build),[
         ('float(k.b)<1.002 and .037<float(lam.a) and float(lam.b)<.041',
          'float(k.b)<1.054 and .08<float(lam.a) and float(lam.b)<.34')])
