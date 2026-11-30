@@ -121,3 +121,9 @@
 
 2026-11-30 02:59 UTC｜Astra-visible-flex-3f95e8ce-20261129
 - 新短臂完整身份的描述串已修aba36f4f：R329 M15填盘仅R≤Rc内盘平坦，外环的实际目标为a²[(1+w²)dR²+R²du²]、a=.5，不能简称整张flat disk。真实M15端口、非臂数值场、新臂模型及全部已算界不变；原17db1692/6ad344a9仅是过时描述元组。当前准确完整g为2a0921d0855d0b640f73a933ff6eaa504f84e0e6d9b8ba450341174074a641cc，完整97d短臂族bb43b561430d8af4aa1809a8b3794d1edc55a1db6fa38abad47c9056546555be。根直接比数学计算体逐字不变，并重新执行默认绑定和SHA得到这两身份；H/open同步。
+
+
+2026-11-30 03:30:24 UTC｜Astra-visible-flex-3f95e8ce-20261129
+- shared strong-sobolev-smoke.yml 0d82baa0/trigger4718ea52冻结28242405，真实run46345423968/job141606471231成功。新短臂全族方向/相位界和9.52/.105装配在实际Python/Node通过，assembly b7d34248efe3edff6cecb7bbe32bd6cb4be423fff6117d4931e904555cd23806；明确nominal_physical_trial=false，未产生新非臂度量下降。当前准确完整g为2a0921d…；新消费者先付真实当前场自己的整几何，再允许外段/全材料耦合方向，原8.84生产不改。
+- 该短job实际双pull：03:11:21公8aa1aa8b75491752124afe7667c3654d7cd7abf4，03:12:19私e73827b443a55896af489cf1b3f1bae6d68cac8e。根直接读五SHA、按真实私HEAD读QUEUE仍本会话，三规则blob未变；完整ledger2164b4ca、H d8996ca8，下一最迟04:11 UTC。一次API更新409后已重取实际当前blob并原样重施成功，不虚称本地rebase。03:27根exec仍无可用环境，继续根§8小文本API及真实CI。
+- 同一shared短workflow再以7172c565/trigger89f50742冻结7a9391ef，实际run46347422300开始真正pre-d1尾部诊断。只恢复acd/648/fda/34ed与aee core、原M15端口，先逐SHA核验；不重解d1/97d/Green。原181材料角目标与末germ、旧.982147真点逐值校验，测旋转判别/双主曲率及真实均值位置d、b，再在准确W192夹紧物理基中试方向和独立全角网。根与recovery独审端导数/二jet/根支/评分，采样有效后缀不冒整段证明；原长生产继续。
