@@ -37,7 +37,7 @@ jobs:
           date -u
           git -C public rev-parse HEAD
           git -C private rev-parse HEAD
-          git -C public show --stat --oneline HEAD
+          git -C public show --no-patch --format='%H %s' HEAD
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -51,17 +51,20 @@ jobs:
           numerics/bin/python -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
           cd public
           git fetch --filter=blob:none --depth=1 origin ff1b3050c0e1a7b7072cdcfb07beb8b64aa5a0f6
+          git fetch --filter=blob:none --depth=1 origin 4f751ce34136b418e04cbda67d2a48b1b1ebd2da
+          git show 4f751ce34136b418e04cbda67d2a48b1b1ebd2da:topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py > topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py
+          git show 4f751ce34136b418e04cbda67d2a48b1b1ebd2da:topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_multigrid_pricing.py > topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_multigrid_pricing.py
           git show ff1b3050c0e1a7b7072cdcfb07beb8b64aa5a0f6:topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_nonreflected_position.py > topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_nonreflected_position.py
           git show ff1b3050c0e1a7b7072cdcfb07beb8b64aa5a0f6:topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_transverse_jets.py > topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_transverse_jets.py
           sha256sum topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_nonreflected_position.py topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_transverse_jets.py
           ../numerics/bin/python -m py_compile topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py
-      - name: Two genuine Cartesian and relative-shell updates
+      - name: Actual Cartesian and relative-shell updates on three grids
         shell: bash
         run: |
           set -euo pipefail
-          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py --out "$RUNNER_TEMP/3f95-free-pose" --x 12 --y 16 --modes 4 --steps 2 --sites 10 --rounds 6 --joint-grids
-      - name: Third full-span observation of every actually accepted field
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py --out "$RUNNER_TEMP/3f95-free-pose" --x 12 --y 16 --modes 4 --steps 4 --sites 18 --rounds 24 --fit-indices 0 1 2
+      - name: Fourth independent full-span observation of accepted positions
         shell: bash
         run: |
           set -euo pipefail
-          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py --out "$RUNNER_TEMP/3f95-free-pose-observer" --observe-dir "$RUNNER_TEMP/3f95-free-pose" --observe-index 2 --x 12 --y 16 --modes 4
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py --out "$RUNNER_TEMP/3f95-free-pose-observer" --observe-dir "$RUNNER_TEMP/3f95-free-pose" --observe-index 3 --x 12 --y 16 --modes 4
