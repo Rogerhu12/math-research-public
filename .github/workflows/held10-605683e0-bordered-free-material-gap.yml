@@ -99,7 +99,7 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/support-tangent
-      - name: Continue through the actual nonlinear regular disk and upload each complete accepted field
+      - name: Continue using isolated physical meridians for every true gap tangent and archive all accepted fields
         uses: actions/github-script@v8
         with:
           script: |

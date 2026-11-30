@@ -22,6 +22,10 @@ from steep_joint import step
 import turn_profile
 
 
+class JacobianMismatch(Exception):
+    pass
+
+
 def stage(a):
     a.out.mkdir(parents=True,exist_ok=False);proof=a.out/"bordered";proof.mkdir()
     row,x,y,p,sc,s,poly=warm.read(a.restart);l0=row["protection_homotopy"];g0=row["frozen_core_gap"]
@@ -48,6 +52,12 @@ def stage(a):
         if not np.isfinite(gap):raise FloatingPointError("Nonfinite physical support gap")
         obj=model(cls,port,row["requested_q"],m,True,row["peak"],row["turn_caps"])
         obj.pscale=sc.copy();obj._core_key=None
+        # The native lift installer wraps Flow.geo on the class it receives. Every
+        # cached gap needs its own subclass so constructing a neighbor cannot
+        # mutate previously built physical reference geometry.
+        f=obj.flow(0.)
+        original=type(f)
+        f.__class__=type("GapLocalPhysicalFlow",(original,),{"__slots__":()})
         broad.install(a.lam,1.,row["turn_caps"],fixed_gap=gap)(obj)
         edge=Boundary(obj,rc["cap_angular_modes"],rc["cap_radial_degree"],disk=broad.DISK)
         edge.cap.initialize(a.restart/"cap-field.npz")
@@ -81,6 +91,17 @@ def stage(a):
     write(proof/"predictor.json",dict(seed=row["raw_sha256"],anchor=j,scaled_G_sensitivity=weights[j],Gscale=scale,
                                       fixed_parameter=pin,predicted_gap=g0+dl*rate,trials=trials))
     if a.check:
+        g=gap(P);sample=np.linspace(0,len(x)-1,17,dtype=int)
+        central=owner(g)
+        f0=central.fun(x[sample],Y[:,sample],P[:-1]).copy()
+        b0=central.bc(Y[:,0],Y[:,-1],P[:-1]).copy()
+        for gi in (g+1.2e-5,g-1.2e-5):
+            neighbor=owner(gi);neighbor.fun(x[sample],Y[:,sample],P[:-1])
+            neighbor.bc(Y[:,0],Y[:,-1],P[:-1])
+            if type(neighbor.flow(0.)) is type(central.flow(0.)):raise JacobianMismatch("The gap owners share the physical lift class")
+        f1=central.fun(x[sample],Y[:,sample],P[:-1]);b1=central.bc(Y[:,0],Y[:,-1],P[:-1])
+        if not np.array_equal(f0,f1) or not np.array_equal(b0,b1):
+            raise JacobianMismatch("A neighboring gap modified the original meridian/true disk")
         col,JJ=prepare_sys(n,len(x),m+1,fun,bc,jac,bc_jac,x,np.diff(x))
         def data(yy,pp,do=False):
             rr,ym,fn,fm=col(yy,pp);b=bc(yy[:,0],yy[:,-1],pp)
@@ -91,10 +112,10 @@ def stage(a):
         for h in (2e-7,8e-8):
             d=(data(Y+h*dy,P+h*dp)[0]-data(Y-h*dy,P-h*dp)[0])/(2*h)
             errors.append(float(abs(d-Jd).max()/max(1.,abs(Jd).max())))
-        if min(errors)>2e-5:raise ArithmeticError("Full bordered physical Jacobian mismatch "+str(errors))
+        if min(errors)>2e-5:raise JacobianMismatch("Full bordered physical Jacobian mismatch "+str(errors))
         first=splu(J).solve(-F)
         info=dict(dimension=J.shape[0],initial=float(abs(F).max()),jtest=errors,linear_defect=float(abs(J@first+F).max()),
-                  predicted_gap=g0+dl*rate,initial_gap=gap(P),full_first_change_in_gap=scale*first[-1],
+                  neighbor_primary_F_bitwise_identical=True,cross_model_checks=2,predicted_gap=g0+dl*rate,initial_gap=gap(P),full_first_change_in_gap=scale*first[-1],
                   physical_anchor=j,physical_anchor_value=pin)
         write(proof/"first-FJ.json",info);print(json.dumps({"actual_bordered_gauge_FJ":info}),flush=True)
     from f6curve_domain_newton import install as newton
@@ -146,7 +167,7 @@ def branch(a):
              "--lam",repr(trial),"--direction",direction,"--out",dest]
         if i==1:cmd.append("--check")
         ret=subprocess.run(cmd).returncode
-        if ret==22:raise RuntimeError("Implementation error in the native bordered solve")
+        if ret in (22,23):raise RuntimeError("Implementation or Jacobian mismatch in the native bordered solve")
         if ret or not (dest/"canonical"/"controlled-ready").is_file():
             stride/=2
             if stride<.00035:raise RuntimeError("Physical bordered solve stopped at "+str(lam))
@@ -162,6 +183,9 @@ if __name__=="__main__":
     p.add_argument("--lam",type=float);p.add_argument("--tol",type=float,default=4e-6);p.add_argument("--check",action="store_true")
     a=p.parse_args()
     try:(stage if a.restart else branch)(a)
+    except JacobianMismatch:
+        import traceback
+        traceback.print_exc();sys.exit(23)
     except (KeyError,TypeError,ImportError,IndexError,AttributeError):
         import traceback
         traceback.print_exc();sys.exit(22)
