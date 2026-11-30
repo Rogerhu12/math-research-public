@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：560043eefe8f6b7e83223554800c06a1c3044b67**（2026-11-30 07:42:30 UTC；真实pull后两README差异为空）。最后成功真实pull为 **560043eefe8f6b7e83223554800c06a1c3044b67，2026-11-30 07:42:30 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：f108115253493a6b3abd3adab05d44b683b86fb2**（2026-11-30 07:47:47 UTC；真实pull后两README差异为空）。最后成功真实pull为 **f108115253493a6b3abd3adab05d44b683b86fb2，2026-11-30 07:47:47 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01环境丢失，07:05从main重建，原未发布小文本已恢复，06:54旧pull成功但请求尚未写入。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。恢复细节沿log。
 
@@ -20,13 +20,13 @@ R1471完整双向分部保X_nV(n+1)，仅s=N且e0消端项；两行同ℒ_s、�
 
 ## O0：同一原完幂、全挠因子谱与真正平移
 
+[R1479](results/R1479-original-divided-point-class-four-extension-and-exact-odd-local-test.md)在同一[p]Q=P上，以s、H(Q)两实分量及三个F_q(Q)−F_q(P)构造真自由类4指数p群，阶p⁸；s、H(Q)+H(P)给类3阶p⁵。p外全未歧，τ非零全惯性；τ0类3在p全split，类4当地恰原H(P)平面。原OR.4两值全零iff类4在p全split；否则当地阶p²、唯一跳2p+1或p+2。函数模I层3/1与Galois对偶5/3严格区分，不据未歧大群存在宣矛盾。
+
 [R1474](results/R1474-original-three-preimage-regulator-and-marked-central-breaks.md)保真实[π]三原像及[2]四原像，准周期乘积分别为V³−3AᵖV−2Yᵖ、V⁴−6AᵖV²−8YᵖV−3A²ᵖ；两个非固定原像W必非零，三低阶种子至少两非零。τ_P≠0时同一固定S₃域的单位在每个p位读数秩2，三个中心在同一除点域中独立；唯一小跳线三倍为s_P−(1−c)V[u₀]/(3h₀)，其余大跳p³+1。全部三p位同时底扭至小跳iff V0（τ_P≠0），由原Norm总迹6τ_PV锁定；τ0、c1及高B幂零支均保。
 
 [R1472](results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md)同一[p]Q=P的H=E(Q,Φ(Q)^(1/p))/E真为阶p³指数p Heis；Φ(Q)全部有限位为单位，p外未分歧。τ_P0使所有p位全split，τ_P≠0使全Heis全分歧；L/E唯一跳1。中心H/L的下跳W(P)≠0为p³+1，W(P)0为p+1；H/F正上跳分别(1/e,1/(p−1))、(1/e,1/[p(p−1)])。小跳用真实温和角色s≡p+1 mod e及Kummer过滤排p倍，未以未化简Taylor深度冒认。两支均未排。
 
-[R1470](results/R1470-original-oriented-division-factors-and-mixed-Weil-commutators.md)在同一E=Dk的真[p]Q=P及p²挠点域M中定义全局有向Z_v。G=K_P⊕K_T，混合Weil交换子按v加性单射，故有向族模底域像恰维2；Z_v+Z_−v准确返回原u_v，不能据有向非零排原偶零。原a⁻²/a⁻²p限制仍单射。每个同Z位的真Frob为(by,y)，非盲y≠0时全部有向类在M上方同时split；y0保实际p²挠值及碰撞−[p]，不把整张图当局部分解群。
-
-[R1469](results/R1469-original-oriented-linear-translation-and-odd-local-layers.md)原F_v²/F_N/F_v²p的奇平移部严格只经H/H♮：L₂(b)=2bH、L_N(b)=bH♮+b^pH、L₂p(b)=2b^pH♮，且T_bH−H=2b[Ψ/cp]。四个除子p倍组合经Pic[p]的a/a^p角色与几何反转杀常数而全零；不是全偶关系核平移稳定。原DP.1付H(P+V)=H(P)全球相等，所有同Z位全split。真两首层为(e−2,1)/(e−2p,p)，实际系数−2eB^(p−1)∂^(p−4)X(P)、+2eB^(p−2)∂^(p−3)X(P)，总深e−1/e−p；任一非零给全球真维2奇平面。两系数同零和全平面零仍保。
+R1470原有向Z_v模底域像维2，Z_v+Z_−v精确还原原偶u_v；同Z位Frob真为(by,y)，非盲全部有向split，盲y0保真p²挠值/碰撞−[p]。有向非零不代偶谐权。R1469原H/H♮为奇平面，全Zsplit；两实首槽仅e−p/e−1，系数+2eB^(p−2)∂^(p−3)X、−2eB^(p−1)∂^(p−4)X。全部平移、尺度和当地全零沿原文件。
 
 R1465原完幂单因子独占及rank≫p、R1466各l的Norm圆≫logp谱，不指定原谐权。原偶关系核D→Dk→真除点域不变；平移稳定会迫像≤1，但原偶族尚无此稳定。近socle二权理想真维5；双临界pth伴随及所有本位全零沿前态，固定m不外推增长m。
 
@@ -52,6 +52,6 @@ R1459真实R_src及γ、R1456完整整E_m与PF.21共轭缺陷沿前态；参考�
 
 O2/O3原Gaussian全good-mask、CM α/isogeny尺度、全低forcing、Euler/Bernoulli零因子及两twist共同纤维沿open；p1019/K₂/K₈/3511/1093保。h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。full47八CM、4513 whole盘、41–47窗DONE不重跑。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq−1、aq≠0。
 
-R1474已推b84841dcf5；R1475已推f9a5b12ab4；R1476已推7d3f4c0a6c；R1477已推98ba91acf8；R1478本提交。[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)公开run46371323045/job141688574632，source5e25b5445c88ee2646eaaf4f6416b9fe869e32db；32素数至743即停：659的共同根不给Fp点，743给x460/A118/Y²260的真Fp点，均不匹配四固定A。一般SS同标记互素路线已否定，后续必须原四A及PL.2；不把有限证据或模p匹配当完幂。输出hash在札记，不保存数组。
+R1474已推b84841dcf5；R1475已推f9a5b12ab4；R1476已推7d3f4c0a6c；R1477已推98ba91acf8；R1478已推3508c9bef4；R1479本提交。[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)公开run46371323045/job141688574632，source5e25b5445c88ee2646eaaf4f6416b9fe869e32db；32素数至743即停：659的共同根不给Fp点，743给x460/A118/Y²260的真Fp点，均不匹配四固定A。一般SS同标记互素路线已否定，后续必须原四A及PL.2；不把有限证据或模p匹配当完幂。输出hash在札记，不保存数组。
 
 root续真Cartier像和固定点共同零；O1续移动六次盖/原矩及两jet；O2续高B幂；global续actual Ω最高极与原中心Hodge高jet。O0–O6全OPEN，继续。

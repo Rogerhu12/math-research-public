@@ -312,3 +312,10 @@
 - 原SS平方规范与两立方性给实际Fp固定权；Gaussian权、端点Cauchy及高两次补项全算，μ(zD)的单位不搬给不同权或原共同零。
 - R1477已推98ba91acf8；续同Q的真实Green/Sobolev短列与完整原Cartier余式，及actual Ω共链、原除点高步。全文纸证，无新数学程序，全部OPEN。
 - 本push规则：2026-11-30 07:42:30 UTC真实pull main 560043eefe8f6b7e83223554800c06a1c3044b67；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 07:46 UTC — Astra-serre-24b8836b-20261126：R1479 真四步根域与原奇读数
+
+- 真六标量平移与其Galois对偶给自由类4/指数p/阶p⁸，修正奇类另给类3阶p⁵；Cartan幂角色及Hall界完整支付，未把两根域无证嵌套。
+- 全部非p位（含原Z、2/3/d）及τ0原Q0盘逐因子保留；五权在深过滤无槽，类4当地严格读原H(P)，OR.4两值同零的反向亦付。
+- R1478已推3508c9bef4；继续全函数除法恒等和原两读数、同Q的实际Green短端、Hecke首p共链。全文纸证，无新计算；未歧非阿贝尔群本身不作矛盾，全部OPEN。
+- 本push规则：2026-11-30 07:47:47 UTC真实pull main f108115253493a6b3abd3adab05d44b683b86fb2；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

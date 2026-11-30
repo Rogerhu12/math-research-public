@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原除点四步扩张与奇权的精确当地判据（已证明）**：[R1479](results/R1479-original-divided-point-class-four-extension-and-exact-odd-local-test.md)在同一[p]Q=P上，以s、H(Q)两实分量及三个F_q(Q)−F_q(P)构造真自由类4指数p群，阶p⁸；s、H(Q)+H(P)给类3阶p⁵。p外全未歧，τ非零全惯性；τ0类3在p全split，类4当地恰原H(P)平面。原OR.4两值全零iff类4在p全split；否则当地阶p²、唯一跳2p+1或p+2。函数模I层3/1与Galois对偶5/3严格区分，不据未歧大群存在宣矛盾。
+
 - **原Cartier三次帧及两条固定Frobenius求积行（已证明）**：[R1478](results/R1478-original-Cartier-criterion-cubic-frame-and-two-Frobenius-fixed-Gaussian-rows.md)将R1447原P2–P3双向送到同Q的U/M/V；原−1为−A₁²，B0为∞的M_a=−ΛV_p。V=z^(a+1)(1−z)^aD、degD≤2N及实际t³=z/(1−z)把全部标记合为一次Frob余式，保三次相位和额外三点。真实平方权加两立方性给两行可撤Frob的Gaussian等式，端点Cauchy和高两次补项全保；μ(zD)单位只对其指定权，不代μ(D)、两原jet或Cartier无解。
 
 - **原actual-N最高p极及实际中心top行（已证明）**：[R1477](results/R1477-original-actual-normalizer-top-pole-and-centre-Hodge-readout.md)完整g/E筛得同一actual-N参考最高p极t_N=(N+3)(H_(N+2)−11/6)，不与κ₀混同。原靶t=ϑ_sWᵐ至所需高精度，真实Hasse–KS保Δ_H及L^(p+3)；first-centre高行Γ_(N+p+1),s给v_N=γ̃_N(H_(N+2)−11/6)−c₀ʳΓ/(N+3)，独立于actual p-lift。低jet以R1198.6/HT22完整换元支付；高Hodge仅一固定共振标量，未选零。u_N、κ₀、whole-MW和I/pI仍待。
