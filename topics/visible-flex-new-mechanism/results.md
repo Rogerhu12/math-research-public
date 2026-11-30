@@ -587,3 +587,9 @@
 ### R935｜任意可展返回翼都要求更大的固有半径增量
 
 [R935-a-minimum-circumference-gain-from-all-developable-return-fillings.md](results/R935-a-minimum-circumference-gain-from-all-developable-return-fillings.md) 对真实b9aa材料和原硬端给出完整阻碍：平盘母线延续强迫真实直径>3.4；不交自由弦的圆段面积与正K整圈的同符号边曲率给平均量A<2；真径向测地迫半径增长>.024，而该材料全桥只有<.023。桥与未知返回翼均允许任意非轴空间形状。引用原始可展性定理并附原有理描述符的有限精确比较程序。这排除本输入的精确C²厚闭壳，未声称1e−6非零误差下界；继续另选具有足够肩部固有增量的输入。
+
+### R937｜真实17/20形的精确坏对与24步续算
+
+[R937-an-ordered-pair-excludes-the-seventeen-and-twenty-step-physical-shapes.md](results/R937-an-ordered-pair-excludes-the-seventeen-and-twenty-step-physical-shapes.md) 列出两条具体原材料点对和严格有理正下界，排除这两张真实形状的要求reach及它们的一切纯重标；没有排原g或其他空间形状。
+
+[R937-finding-the-limiting-rolling-ball-on-a-sampled-shell.md](results/R937-finding-the-limiting-rolling-ball-on-a-sampled-shell.md) 证明逐源两符号的有限半径下降、初次无侵入的正确范围和提前停止界。下一入口直接接4新空间接受后的24态，原导数失败保留并在同方向核查。[24实态与全原g K结果](notes/2026-11-30-r937-retained-twenty-four-step-shape-and-complete-original-curvature-comparison.json) 记录原run/hash；全K必要门通过未授全reach。

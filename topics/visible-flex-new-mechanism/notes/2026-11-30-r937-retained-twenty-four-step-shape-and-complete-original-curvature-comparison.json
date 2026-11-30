@@ -1,0 +1,50 @@
+{
+  "actual_parent": {
+    "run": 46341571792,
+    "job": 141594223556,
+    "head": "1d75663e87077c9b30d091113ad669a126678031",
+    "from_steps": 20,
+    "retained_new_spatial_steps": [
+      0.015625,
+      0.03125,
+      0.015625,
+      0.03125
+    ],
+    "to_steps": 24,
+    "complete": false,
+    "stopped_on": "Fifth direction derivative check; the four already accepted physical fields are retained.",
+    "artifact": {
+      "id": 15342259130,
+      "bytes": 14923,
+      "sha256": "0e2e0902aa691512babe5b8a3c57330b540123e7b1f1a5ea801b38bad913dd1b"
+    }
+  },
+  "actual_parallel_twenty_branch": {
+    "run": 46341571817,
+    "job": 141594223491,
+    "joint_physical_accepts": 0,
+    "artifact": {
+      "id": 15341968666,
+      "bytes": 12874,
+      "sha256": "6c4e03b002c5882bc087a7e8d01d79d44ffba4081b10b40c01a522f47d079c73"
+    }
+  },
+  "complete_original_intrinsic_K": {
+    "run": 46339738895,
+    "job": 141588304924,
+    "old_passed": 301,
+    "new_passed": 2492,
+    "new_evaluations": 4542,
+    "pending": 0,
+    "stalled": 0,
+    "whole_upper": true,
+    "upper_abs_K_times_hard_radius_squared": "302074998410761092031700798847/302231454903657293676544000000",
+    "artifact": {
+      "id": 15342028868,
+      "bytes": 109387,
+      "sha256": "29b10a7992de56f9290df57055d387813ddb6416f5ac437238ceb924b6c080a3"
+    },
+    "scope": "A necessary intrinsic-curvature comparison is now proved over the entire original radial domain. Its upper interval is not an attained curvature, an exclusion, or a reach proof for any physical shape."
+  },
+  "next": "Continue the true 24-step coefficients. Reproduce the original failed derivative on the same direction and evaluate compensated position differences and an independent complex variation before new geometry steps. All old and new partners use the actual shape. The seventeen- and twenty-step pair exclusions are not transferred to the new shape."
+}
