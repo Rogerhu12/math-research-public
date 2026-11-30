@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 17:48:52 UTC",
-  "source": "dc09c71e25695f1a647aafe37a07db00491854db",
-  "purpose": "Restore all five actual complete nonruled positions, solve their transverse height energies and planar coordinates on seventeen phases, and measure thirty-three genuine fields",
-  "reason": "The previous five controls all improved but their interpolation raised the peak at 3pi/8. Interpolate corrections relative to the recovered parent and include the actual intermediate phases in the scientific solve."
+  "requested": "2026-11-30 17:57:54 UTC",
+  "source": "229009e0e4646e9e48448d43389ebf76f95fb59b",
+  "purpose": "Continue the genuine R416 sphere on the original R407 48-phase metric with physical height and planar coordinates, and test full two-by-two elliptic height Hessians",
+  "reason": "The true transverse coorientation was present, but a signed transverse component alone missed the smaller Hessian eigenvalue in 1524 of 2280 sampled positive-curvature cases on the independently rotated comparison surface. Recheck the actual R416 parent, its target, and all new complete positions."
 }
