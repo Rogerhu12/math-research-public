@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整κjet／新全mean的非零二参数必要曲线与完整普通伴随** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md)。新Eκ仅与旧D两源正乘，固定17列保K0/所有厚度并返回真原乘子；全五形式首根纯手证明n2特化β54、普遍≤60，所有原费用保留。必要曲线非排空，不恢复任何冻结算尾，数学0。
+
 - **整marked三次零面／两个真实零值厚面排除与实际零行四维生成元** — [R150-appendix-unit211-marked-cubic-entire-zero-two-zero-value-thick-face-exclusions-and-actual-zero-row-generator.md](results/R150-appendix-unit211-marked-cubic-entire-zero-two-zero-value-thick-face-exclusions-and-actual-zero-row-generator.md)。原三矩及完整最高二jet以旧单位Γ和固定平方回升闭UC0，再闭UA0；全部值差/dual η有显示逆，真confluent四基和原K-Wronskian保原误差及无穷远。只为当前Φ0图新付款，不宣排空，数学0。
 
 - **全单位3+1+1／真实公共因子、完整十三/九系数与高jet两坐标恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md)。Q(A)的原归属给首一公共因子，原Hermite右逆保五列基；新增N_A3和真PA5/NA4的已付双行头，含T0与专门化两类全部有限差商回原。只处理同u=v0条件，不自由化曲线或宣排空，数学0。
