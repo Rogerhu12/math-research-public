@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1554 原正端完整 CM Wronskian 及两固定外函数（已证明）**：[R1554](results/R1554-original-full-CM-Wronskian-and-two-fixed-outer-functions.md)同一满六上actual W=C_p·H_p，H_p为导子λ、infinity type2p−1的两真CM theta，全部p倍项由所有cusps极界及指数残类唯一消净。原S₂/S₃精确读取固定(P_j°)^pΦ的p²槽，保r_e^(p²)和真实59940比例；倍二四次支显式给两外函数。R1279旧exact不重复算新，原指定槽非零仍待。
+
 - **R1553 原相邻分母比的二阶射影 Frobenius 检测及两固定有理类（已证明）**：[R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)同一原Q_adj=Ψ_m+/Ψ_m−的2/3/d尺度全定，在每个正ℓ|Z其幂剩余为F^(2S_M)，准确检测M的modp²标量；负位自动可除。两真CM迹差非零且(tM−tA)(tM+tA)=p²(dB²−3b²)，给深度/大小界；ρ≠0时固定Q±之指数乘积=−4(tM−tA)/(3p²)。无小正位、ρ0及等深抵消均保，未排原完幂。
 
 - **R1552 原强迫两行的固定权四源与完整短 p² 卷积（已证明）**：[R1552](results/R1552-original-fixed-weight-four-source-and-full-pre-p-squared-convolution.md)原全标记S_j准确化为同一固定Φ=(E4/s)∫η²的pi槽，actual W=η^(4p)w/b^p在全部满六cusps整且θW=C_pE4/s。两真二元theta格使0<h<p²的全部p倍A_h为整数零，消尽整个读数窗中未定积分槽；固定theta相位、B1端和绝对Frob根保。仍须排S₂≠0且14985S₃=30914S₂。

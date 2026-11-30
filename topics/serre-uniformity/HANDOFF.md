@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：d7648ba73a97848bd12cb304b063a74cba75e520**（2026-11-30 16:12:34 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **e619e8e3f725bcf6965b49833a6c21804d6da3c5，2026-11-30 15:44:10 UTC**，由公开rules-sync run 46429182677 / job 141970833306 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：9215cc815f1d83c366c5086f5911f1078c4f0268**（2026-11-30 16:18:33 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **e619e8e3f725bcf6965b49833a6c21804d6da3c5，2026-11-30 15:44:10 UTC**，由公开rules-sync run 46429182677 / job 141970833306 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 执行环境：14:46 UTC终端再次unavailable，R1541 CLI推送及R1543集成推送均确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；已有rules-sync在终端中断期间每小时实际部分clone/pull，根逐次读取全部README diff；本地恢复再真实pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-adjacent-ratio-two-CM-readouts.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-full-CM-Wronskian.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -34,9 +34,11 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 ### O1：完整正块、原两jet与实际primitive
 
-[R1552](results/R1552-original-fixed-weight-four-source-and-full-pre-p-squared-convolution.md)原全标记S_j准确化为同一固定Φ=(E4/s)∫η²的pi槽，actual W=η^(4p)w/b^p在全部满六cusps整且θW=C_pE4/s。两真二元theta格使0<h<p²的全部p倍A_h为整数零，消尽整个读数窗中未定积分槽；固定theta相位、B1端和绝对Frob根保。仍须排S₂≠0且14985S₃=30914S₂。
+[R1554](results/R1554-original-full-CM-Wronskian-and-two-fixed-outer-functions.md)同一满六上actual W=C_p·H_p，H_p为导子λ、infinity type2p−1的两真CM theta，全部p倍项由所有cusps极界及指数残类唯一消净。原S₂/S₃精确读取固定(P_j°)^pΦ的p²槽，保r_e^(p²)和真实59940比例；倍二四次支显式给两外函数。R1279旧exact不重复算新，原指定槽非零仍待。
 
-[R1551](results/R1551-original-multiplicative-Cartier-full-positive-Miller-and-Tate-weight-block.md)全Kβ固定使α=dB/(ZP)=dlogG，真实D^p=D及S(F)^p=(1−D^(p−1))F；完整P3含B0/B1等价S(M)=χrem(X^aW)+BP/A1，并锁单一真实J、末槽W0。原Tate框给α=c^kΔ^g dQ/Q，U_p保系数时须反射B↦1−B，全权p+1正则块平方一。全部Ev的j尾及第p槽保；母η²由两实际theta格得整数A(pn)=A(n/p)，不代指定卷积非零。
+[R1552](results/R1552-original-fixed-weight-four-source-and-full-pre-p-squared-convolution.md)固定G/Φ、全部十二cusps、短p²窗p倍积分槽消去与B1端/绝对Frob根均保，原S₂/S₃比例未排。
+
+[R1551](results/R1551-original-multiplicative-Cartier-full-positive-Miller-and-Tate-weight-block.md)actual D^p=D、S²、完整P3含B0/B1、J末W0及Tate weightp+1反射均保；η²整数theta源不代指定非零。
 
 [R1549](results/R1549-original-bounded-physical-zeta-Verschiebung-charts-and-positive-supersingular-phase.md)同f/g唯一Ψ及全GM/弦切/同源成立，V真AS二图跨SS锁−g^(p−1)；Baker实尺度给全Kβ∈Fp×/正相位，未选modp² lift，P2/P3仍待。
 
@@ -72,4 +74,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1553已付同一Z的有理相邻比、两CM整迹及固定Q±，O2继续原完整支持/反射角色，不能由有理类全球非零推出指定不裂或小正位存在。O1推进R1554全CM companion与原两外函数，R1556保真实邻居高因子coupling，R1557固定L六非挠端及两低carry；global R1555续CM/cusp完整PP和同一regular商/odd-Hecke，whole仅V_M。每小时实际rules-sync pull；O0–O6全OPEN。
+R1554已锁原全CM Wronskian及两固定外函数；O1继续R1556同K权一/真实邻居全coupling，R1557固定L上六个非挠极和实际三同源的pth补，须真正消费原P2/P3，不能以trace等价终止。global R1555续CM/cusp完整PP及原regular商、actual odd-Hecke/whole V_M；O2 R1558继续同一Z支持与破反射所需真原数据。每小时实际rules-sync pull，O0–O6全OPEN。

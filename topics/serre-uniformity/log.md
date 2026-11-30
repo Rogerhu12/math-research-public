@@ -208,3 +208,11 @@
 - 原v′/B_m−²同类的坏因子由16[2]+9[3]恰消；ρ0、全部负位、无小正位、等深抵消与全局非零不代局部分裂皆保；未排完幂。
 - 完整H前态归档；纯纸证未跑数学程序、未重跑旧探针，O0–O6全OPEN且继续原未付门。
 - 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:12:34 UTC读d7648ba73a97848bd12cb304b063a74cba75e520，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1554 全CM正端与固定两外测试
+
+- 原G由level9 weight4 CM theta给出，I_G所有系数p整且归一到type2p−1；真满六全cusps极界及指数残类消全部pth自由项，得actual W全局等式。
+- 原Padé全反序在合法短槽成为两固定外函数；S₂/S₃准确为同一p²读数，外r_e^(p²)、绝对Frob、59940和倍二支u(u+2)全保。
+- root亲读Hecke/Shimura/Huber/Vidūnas原式并逐式核层、角色、相位和安全分母；R1279旧exact只校准，不称已排指定比例/whole门。
+- 全文纸证未跑数学程序、未重跑旧窗口；H完整前态归档、旧端项与全部零支保留，O0–O6全OPEN并继续。
+- 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:18:33 UTC读9215cc815f1d83c366c5086f5911f1078c4f0268，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
