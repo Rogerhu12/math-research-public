@@ -1,4 +1,4 @@
-name: 3f95 actual full-space strong continuation and entire correlated Gram
+name: 3f95 actual shortened strong continuation with complete physical directions
 on:
   push:
     branches: [main]
@@ -15,7 +15,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 360
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -30,10 +30,10 @@ jobs:
           git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
           git sparse-checkout set "$topic"
           git pull --quiet --rebase origin main
-          git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
+          git diff --exit-code 494627fda598b0a0844a2728cd910805ee6bc4b8 HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 9325f0563c7193430c038175ebf45067763282dd "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 7446ef949d6ed0d161104b9bcf0ee7161eec4a43 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -62,52 +62,84 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24.22.3"
-      - name: Recover the recorded legacy frozen-target solver and compile the actual successor
-        run: |
-          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
-          git show 5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b:topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_frame.py > "$RUNNER_TEMP/frame5af.py"
-          python -m py_compile "$S/3f95_strong_99958_adaptive_production.py" "$S/3f95_strong_99958_current_geometry.py" "$S/3f95_strong_99958_signed_trial_step.py" "$S/3f95_strong_99958_two_rim_shape.py" "$S/3f95_strong_99958_marked_distances.py" "$S/3f95_strong_99958_directed_meridian.py" "$S/3f95_strong_99958_boundary_energies.py" "$S/3f95_strong_99958_resume_joint.py" "$S/3f95_strong_99958_fixed_chart_step.py" "$S/3f95_strong_99958_schur_exchange.py" "$S/3f95_strong_99958_joint_schur.py" "$S/3f95_strong_99958_replay.py" "$S/3f95_strong_99958_frame.py" "$S/3f95_r262_full_gram_frame.py"
-      - name: Exercise the complete current physical API before costly reconstruction
+      - name: Restore the exact recorded numerical kernels and compile the new physical consumer
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_99958_full_group_fixture.py"
-          python -u "$S/3f95_strong_99958_d1_controls.py" fixture
-      - name: Read the actual predecessor's accepted compact controls from its original log
+          git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
+          git show 5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b:topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_frame.py > "$RUNNER_TEMP/frame5af.py"
+          git show 65f70c644c116a5869cd6c54b21a12991a214de3:topics/visible-flexible-closed-surface/scripts/3f95_short_toroidal_full_metric_lsmr.py > "$S/3f95_short_toroidal_full_metric_lsmr.py"
+          python - "$S" <<'PY'
+          import hashlib, pathlib, py_compile, sys
+          p=pathlib.Path(sys.argv[1])
+          checks={
+            "3f95_short_toroidal_full_metric_lsmr.py":"704ada15d37ded895fe24e8cafd20be644b7a1ffbd954fb1ab2f7cf6dbb660a5",
+            "3f95_strong_shortened_continuation.py":"a5df3a48c95115336abff3e671872957573ee33f63cdb853f42e77a7de202345",
+            "3f95_strong_actual_short_arm_model.py":"98e1920796f0079042f417c6a247f74e5be13f1e96b1db389ffdb5b892b91501"
+          }
+          for name,want in checks.items():
+              path=p/name
+              got=hashlib.sha256(path.read_bytes()).hexdigest()
+              if got!=want:raise SystemExit(("Different frozen mathematical source",name,got))
+              py_compile.compile(str(path),doraise=True)
+              print(name,got)
+          for name in ("3f95_strong_shortened_next_fixture.py","3f95_strong_terminal_horizontal_positions.py","3f95_strong_actual_full_cartesian_metric.py"):
+              py_compile.compile(str(p/name),doraise=True)
+              print(name,hashlib.sha256((p/name).read_bytes()).hexdigest())
+          PY
+      - name: Check true nonzero marking, full Cartesian adjoints, physical tail projection and both missed phases
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_shortened_next_fixture.py"
+      - name: Read both original actual reconstruction histories
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl --fail --location --silent --show-error --retry 3 --max-time 120 \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/jobs/141540923098/logs" \
-            > "$RUNNER_TEMP/strong-actual-predecessor.log"
-          test -s "$RUNNER_TEMP/strong-actual-predecessor.log"
+          for job in 141540923098 141581772703; do
+            curl --fail --location --silent --show-error --retry 3 --max-time 120 \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/jobs/$job/logs" \
+              > "$RUNNER_TEMP/actual-$job.log"
+            test -s "$RUNNER_TEMP/actual-$job.log"
+          done
       - name: Record actual CPU and numerical runtime before physical reconstruction
         run: |
           lscpu
           python -c 'import sys,numpy as np,scipy; print(sys.version); print("numpy",np.__version__,"scipy",scipy.__version__); np.show_runtime()'
-      - name: Compute genuine full-bridge physical successors and retain the same actual files
-        id: physical
+      - name: Restore one actual parent with its own complete identity and geometry
+        id: restore
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_99958_d1_controls.py" record -- production "$RUNNER_TEMP/strong-full-space" \
-            --legacy-source "$RUNNER_TEMP/legacy_curvature.py" \
+          python -u "$S/3f95_strong_shortened_continuation.py" restore \
+            --log "$RUNNER_TEMP/actual-141581772703.log" \
+            --receipt "$RUNNER_TEMP/actual-141540923098.log" \
             --frame-source "$RUNNER_TEMP/frame5af.py" \
-            --receipt "$RUNNER_TEMP/strong-actual-predecessor.log" \
-            --expect 97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad \
-            --new-physical --open-full --steps 2 --fine-steps 4 --budget-minutes 230 --compare-initial \
-            | tee "$RUNNER_TEMP/full-physical.log"
-          python "$S/3f95_strong_99958_whole_manifest.py" select \
-            "$RUNNER_TEMP/full-physical.log" "$RUNNER_TEMP/full-selected.json" \
-            --require-fine --github-output "$GITHUB_OUTPUT"
-      - name: "Whole proof: accepted=${{ steps.physical.outputs.accepted }} peak=${{ steps.physical.outputs.peak }} field=${{ steps.physical.outputs.field }}"
+            --legacy-source "$RUNNER_TEMP/legacy_curvature.py" \
+            --work "$RUNNER_TEMP/physical-source" --manifest "$RUNNER_TEMP/actual-parent.json"
+      - name: Solve actual shortened-arm positions with E and EF tail controls and the full physical metric Jacobian
+        id: search
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_shortened_continuation.py" search \
+            --manifest "$RUNNER_TEMP/actual-parent.json" --work "$RUNNER_TEMP/actual-shapes" \
+            --output "$RUNNER_TEMP/actual-selected.json" --steps 3 --defer-meshes --github-output "$GITHUB_OUTPUT"
+      - name: "Create three true complete meshes for field ${{ steps.search.outputs.field }}"
+        if: ${{ !cancelled() && steps.search.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_shortened_continuation.py" meshes \
+            --manifest "$RUNNER_TEMP/actual-selected.json" --work "$RUNNER_TEMP/export-short-arms"
+      - name: "Whole Gram for field ${{ steps.search.outputs.field }} · grid peak ${{ steps.search.outputs.peak }} · complete metric ${{ steps.search.outputs.metric }}"
+        if: ${{ !cancelled() && steps.search.outcome == 'success' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_strong_99958_whole_manifest.py" proof \
-            "$RUNNER_TEMP/full-selected.json" "$RUNNER_TEMP/full-Gram" \
-            --angles 256 --radial 500 --depth 2
+            "$RUNNER_TEMP/actual-selected.json" "$RUNNER_TEMP/whole-gram" \
+            --angles 256 --radial 500 --depth 4
