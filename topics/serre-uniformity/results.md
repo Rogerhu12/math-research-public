@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1575：同母两尖的唯一仿射候选与三个原终止矩**：[R1575](results/R1575-original-two-cusp-elimination-unique-affine-candidate-and-three-terminating-moments.md)同一母函数在0/∞给l₀=ω/48、l₁=233ω/3072；原两自由列2×2 det为−300·11·7019/(2¹⁷·7²·13)，大p除明示有限例外可解唯一u₁/u₂。完整r₀进入真实偏置；三CM减两尖后为三个明确F_ℓ的终止矩，保i=0,N及SS三极/B1的−1。尚未证某矩非零。
+
 - **R1574：原二覆盖 Brauer 互反与同一 Z 的奇指数掩码**：[R1574](results/R1574-original-two-cover-Brauer-reciprocity-and-odd-support-mask.md)真六标记将δ₂U_d运到原F的投影二覆盖，所有ℓ|Z的局部值精确为vℓ(Z)bℓ/2，2/d/∞及其余位均零，故Σvℓ(Z)bℓ=0 mod2。负位bℓ为原半U的S₄四循环/[(ℓ+1)/2]Ū非零；负掩码奇总和迫同Z一个奇指数正位。真C中Ψ_p/c_p理想给同Artin标签；未强迫实际掩码奇。
 
 - **R1573：两个原 deck 的完整亚纯 RC 与 actual CM 临界合并**：[R1573](results/R1573-original-both-deck-meromorphic-RC-and-actual-CM-critical-source.md)正T₁=bR须保R在B0的简单极；原λ₀和同有理J给全SS→CM，含kA。真good-frame N=p比例及全ram6锁CM临界−m²c_mνℓ_(n+1)e₋₁/A₁，故两deck同一SS_RC+CM_an为−16c_mνe_n/A₁−9c_mνℓe₋₁/(4A₁)。SS两critical差/static/FP与I仍保。

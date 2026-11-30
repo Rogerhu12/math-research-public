@@ -66,6 +66,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1575](results/R1575-original-two-cusp-elimination-unique-affine-candidate-and-three-terminating-moments.md)同一母函数在0/∞给l₀=ω/48、l₁=233ω/3072；原两自由列2×2 det为−300·11·7019/(2¹⁷·7²·13)，大p除明示有限例外可解唯一u₁/u₂。完整r₀进入真实偏置；三CM减两尖后为三个明确F_ℓ的终止矩，保i=0,N及SS三极/B1的−1。尚未证某矩非零。
+
 [R1570](results/R1570-original-Miller-three-columns-and-single-Euler-primitive.md)原D(r)有可直接求导的截断整商；全部列精确为6c_(a−i)E_(2a+1−i)，两自由列为E₃/₂/E₁/₂，偏置r₀全保。Gauss相邻式使三CM行只读同E₁/₂及真实P′；K″保非齐次源，物理拉回为−6Ha·du/(2y)。尚未证一般增广det非零。
 
 [R1569](results/R1569-original-full-mother-rank-and-complete-CM-triangular-neighbor-spectrum.md)全deg≤N测试→U_d满秩g，窄d₂…d_N另缺两真实低槽；不自动满秩。全部g个原母矩为同C_(12h+7)的单位三角列，保B1/六次尖。新O′=O+2Oj,j²=−1有6(p+1)真邻居，i<p唯一整分解给同一Φ；准确2g个单极u^(2g)+1/4、与分子互素、Φ0=0，C7=−49Φ(−1/27)/(48D₀)。各项单位不推原指定和非零。

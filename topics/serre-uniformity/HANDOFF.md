@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：3c431ea81fd242cfa5d1836ea053e9a1bee5eaa2**（2026-11-30 18:26:36 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
+**公开两README已读提交：fad48aa37543a76fc0191f0947adb955c562fa86**（2026-11-30 18:32:59 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
 
 执行环境：17:36 UTC本地终端再次unavailable（exec-server transport closed）；按根8用集成小文本、期望HEAD/非force，拒绝即读新HEAD重基；恢复即CLI。root独占main、代理交blob；PAT仅CLI，数学仅公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-both-deck-CM-critical.md)、[完整open前态](open-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-two-cusp-elimination.md)、[完整open前态](open-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -24,11 +24,11 @@ R1529–1558同Z定向主元、两实二次射线、真四次Ξ/四共轭2p式/Z
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1575](results/R1575-original-two-cusp-elimination-unique-affine-candidate-and-three-terminating-moments.md)同一母函数在0/∞给l₀=ω/48、l₁=233ω/3072；原两自由列2×2 det为−300·11·7019/(2¹⁷·7²·13)，大p除明示有限例外可解唯一u₁/u₂。完整r₀进入真实偏置；三CM减两尖后为三个明确F_ℓ的终止矩，保i=0,N及SS三极/B1的−1。尚未证某矩非零。
+
 [R1570](results/R1570-original-Miller-three-columns-and-single-Euler-primitive.md)原D(r)有可直接求导的截断整商；全部列精确为6c_(a−i)E_(2a+1−i)，两自由列为E₃/₂/E₁/₂，偏置r₀全保。Gauss相邻式使三CM行只读同E₁/₂及真实P′；K″保非齐次源，物理拉回为−6Ha·du/(2y)。尚未证一般增广det非零。
 
-[R1569](results/R1569-original-full-mother-rank-and-complete-CM-triangular-neighbor-spectrum.md)全deg≤N测试→U_d满秩g，窄d₂…d_N另缺两真实低槽；不自动满秩。全部g个原母矩为同C_(12h+7)的单位三角列，保B1/六次尖。新O′=O+2Oj,j²=−1有6(p+1)真邻居，i<p唯一整分解给同一Φ；准确2g个单极u^(2g)+1/4、与分子互素、Φ0=0，C7=−49Φ(−1/27)/(48D₀)。各项单位不推原指定和非零。
-
-[R1568](results/R1568-original-two-isogeny-adjoint-and-complete-Pade-source-short-matrix.md)原全部S_j经三条实际二边与带分歧留数，等于g个指定母矩配同一(2g−2)×g底域矩阵。U_d=−36/(−16)^g Tr[z^(1−g)W_d/(z+32)]为deg≤g−1，多项式系数仅三次Newton；v0迹真消、v1母端值保。原已知低段E必须在像内，至少g−2条左核约束；未把维数或有限probe代统一失配。
+R1568/69原全部S_j转成g个指定母矩配(2g−2)×g实际矩阵，full测试满秩不代窄d₂…d_N（缺两低槽）；原E须在像内，至少g−2左核。U_d=−36/(−16)^g Tr[z^(1−g)W/(z+32)]保v0消/v1母端。全母矩为C_(12h+7)单位三角列，保B1/六尖；O′=O+2Oj,j²=−1真6(p+1)邻居给同Φ，2g单极u^(2g)+1/4、分子互素/Φ0=0、C7=−49Φ(−1/27)/(48D₀)。逐项unit不代指定和非零，全文见结果及前态。
 
 [R1565](results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md)同一Y₀′=P²的真theta经三个实际二核给全两臂式；第二类移权锁唯一2β²ρ·bsP补项。原D_M必降到g₀=k/2维母空间，真实j287496行及j54000处两导数与P2构成同一两未知的四行。B0/B1和母端值全保，尚未证全p秩失配。
 
@@ -42,9 +42,7 @@ R1478/R1500–62的原前缀、整除、P2/∞/wᵖ/Λ≠0、全BP标记、GM/V�
 
 [R1571](results/R1571-original-meromorphic-RC-complete-SS-contraction-and-CM-finite-part.md)原T₁负deck双极来源用同一J_S及E₀原函数全局移到CM；全SS权/两个ram3保，∞由真次数界无留数。Σ_RC=A₁⁻² CT𝒞_m(K₁,Ê_S)允许CM t⁻¹，新增4mc_mνℓ_(n+1)e₋₁/A₁；actual critical另留9(λ_(m+2)e₋₂−λ_(m+1)e₋₁/2)。全FP/p、static和I仍未结算。
 
-[R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
-
-[R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
+R1566/67同一未改β参考锁κ₀−b₀=3q_p2−3q_p3/4−7/8−1/(4binom((p−3)/2,(p−3)/4)²)，不判unit。actual两临界h=m+1,m+2为mΓpR_m、2Γp−1R_m；其余高槽真零。e₋₂=8θ²Γp−1、e₋₁=4θΓp，kernel须补mλm+1+λm+2t；低h读p²、高h仅p，原old/top、全部harmonic和高Γ/CM/twister/FP分母/I保留。
 
 R1555/R1560/63已锁原整normal/reference、actual正Ω*、e*=ue且u≡1、N≤12p核及P/p²；whole同运Φ/ϑ，I*=I、z*j−zj∈pI。字面pH0、根/γ下一位、全Γ和未改β+h同框。原ordinary主部含全部SS/CM，∞≤m−1；正regular为V+，负剩一维𝔠，whole只准V_M。未知余项和靶首p不因选参考而消。
 
@@ -60,4 +58,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1 R1575两尖与真实偏置矩待root逐式核，继续全部母条件/三CM一般失配；九素窗口DONE。global已付R1573双deck RC/CM_an，继续SS critical差/static/FP整类及两接口/I。R1574已给同Z二覆盖奇掩码互反；O2须由原EDS实际输入强迫所需标签/奇指数或别的矛盾，不能以新域存在代替。R1572条件Selmer亦保零支。18:13:35最后实际pull，恢复即CLI；O0–O6全OPEN持续。
+O1用R1575唯一真偏置候选继续三CM终止矩；新二阶Euler/母四阶方程须带实际D(U)和两个矩，不能按阶数排零。R1573后global继续真正static的N=m两核比、原reference首p与完整FP及两接口/I。R1574二覆盖仅排奇掩码全负；O2继续同实际δ_i理想与二标记尺度，保持偶掩码/ρ0/全部p进零。九素窗口DONE，18:13:35最后实际pull；O0–O6全OPEN持续。
