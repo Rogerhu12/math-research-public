@@ -501,3 +501,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md)为34节点/0整轨，保两q及新接触/中点峰。[完整新证明](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)给精确反射经线下降门、旧quarter的1e−6径容差排除、新大姿全相硬球与可控曲率匹配经线。[显式全角领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)另已定analytic宽1/4096及<1e−11全三Gram。全肩、实际数值输入与完整同g闭族仍开。
 
 [R935：两个全空间谱块的一次实际形状更新](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md)：真47→48；独网未读新48，曲率/同g均未过。完整肩实际源直接续此父态。
+
+[R940C：全盘双Dirichlet正文](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)新增连续整边通量的单射/畸变定理及与真球面积密度合成的全部度量界；离散通量仅作真实方向。

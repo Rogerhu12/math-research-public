@@ -40,7 +40,7 @@ H15由45加2至独立47（官档15394865201）；H17三层三径因g−dr²非�
 
 [独立面积C10](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md) run46462317286仅由C9增1物理/0图，710707607174ns，官档15399708224/125959B/SHAc14b95cd…。η.1578069106/κτ1.154538932/held比.333010187；不与C13相加。[完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)的连续定理不由有限积分代替，剩余剪切仍开。
 
-[全盘双Dirichlet与世界射线图](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)把两球坐标消至同一正算子；J零+真球面积密度给全三Gram，近g下界只对固定R且须能量下界。真δL响应已给后继物理方向；紧支射线微分同胚只在原嵌入已知时保各相嵌入，不授reach/宏观。
+[全盘双Dirichlet与世界射线图](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)把两球坐标消至同一正算子；J零+真球面积密度给全三Gram，近g下界只对固定R且须能量下界。整边连续通量比k_b<1控制全盘单射/畸变，结合真球面积密度界控制三Gram；有限节点通量不授连续证书。真δL响应已给后继物理方向；紧支射线微分同胚只在原嵌入已知时保各相嵌入，不授reach/宏观。
 
 C5及独立C8的原实返/坏峰沿notes；C8旧部分已实读0新增、κτ1.17511817，未落费用未知。
 

@@ -80,3 +80,32 @@ $$
 is a diffeomorphism away from $c$. Its inverse first recovers $P$ and then divides by the same positive factor. It extends homeomorphically over $c$, and is $C^2$ on a surface staying away from $c$. For the R940C law with moving part rotated by $Q_{-\beta}$ and the held part fixed, the complete new phase equals the image of the complete old phase under $Q_{-\beta}\Psi Q_\beta$, because $\Psi$ fixes the rotation sweep of every held point. Global embeddedness therefore carries over. Quantitative reach, diameter, held displacement, and relative metric errors depend on the new realized surface.
 
 For the actual R940C cap, its swept set is contained in the ball centered at $h=(0,0,1.24)$ of radius $a=1.14$. If $d=|h-c|>a$, choose projection pole $(h-c)/d$. Every direction toward that ball has planar stereographic radius at least $(d+\sqrt{d^2-a^2})/a$. Disks strictly inside the circle of this radius protect the full swept cap. Individual radii and angular coefficients can now be fitted to the same angular Dirichlet targets. The Lipschitz inequality above concerns this class of physical trial maps.
+
+## Angular distortion from the one hard boundary
+
+Suppose the disk has a conformal coordinate onto the round disk that extends regularly to its boundary, and that the harmonic solution is $C^1$ on the closed disk. These conditions hold, for example, for smooth positive metrics and a smooth disk with smooth boundary data. Choose the orientation of the plane so the prescribed regular Jordan curve is traversed positively. Denote multiplication by $i$ in that plane by $J_0$. For an increasing boundary parameter $\theta$, let $T=\partial_\theta W_b$ and let $F$ be the outward conormal flux of the solution per unit $d\theta$. Its invariant definition is
+$$
+ \int_{\partial\Omega}\varphi F\,d\theta
+       =\int_\Omega \langle d\varphi,dW\rangle_Q\,dA_Q .
+$$
+Thus $F$ and $T$ are respectively the outgoing normal derivative and the positively oriented unit tangential derivative, both multiplied by $ds_Q/d\theta$. They can be obtained in the original material coordinates. Suppose $F-J_0 T$ never vanishes on the complete boundary and put
+$$
+ k_b=\sup_{\partial\Omega}{|F+J_0T|\over|F-J_0T|}.
+$$
+If $k_b<1$, the harmonic map $W$ is a diffeomorphism of the closed disk onto the closed bounded Jordan domain. At every interior point its larger to smaller singular value ratio with respect to $Q$ is at most $K_b=(1+k_b)/(1-k_b)$. Positive boundary Jacobian for a regular Jordan trace is the criterion of Alessandrini and Nesi, *Invertible harmonic mappings, beyond Kneser*, Theorem 1.3. [Original article](https://www.numdam.org/item/ASNSP_2009_5_8_3_451_0/)
+
+To see also the distortion estimate, use the conformal disk coordinate $\zeta$ and write $W=f(\zeta)+\overline{h(\zeta)}$ with $f,h$ holomorphic. Along the unit circle the two combinations in the ratio are common positive multiples of $2\bar\zeta\,\overline{h'}$ and $2\zeta f'$, respectively. The tangent $i\zeta f'-i\bar\zeta\overline{h'}$ is homotopic through nonvanishing vectors to $i\zeta f'$. The tangent of the positively oriented regular Jordan curve makes one turn. Hence $f'$ has zero winding on the circle and no zeros in the disk by the argument principle. The maximum modulus principle now bounds $|h'/f'|$ by $k_b$ everywhere. The Jacobian is positive everywhere and the winding of the boundary gives degree one in the Jordan interior and zero outside its closure, so local invertibility gives global injectivity. In conformal coordinates the singular values are proportional to $|f'|+|h'|$ and $|f'|-|h'|$, proving the estimate. This argument permits a nonconvex projected boundary.
+
+For the actual physical map $Y=c+R\pi^{-1}(W)$, let $a>0$ be the ratio of the pulled back spherical area density to $dA_Q$. The eigenvalues of $R^2(\pi^{-1}W)^*\sigma$ relative to $B$ have product $a^2$ and their ratio is at most $K_b^2$. Consequently if $a_-\le a\le a_+$ on the entire free disk, then
+$$
+ \min(1,a_-/K_b)\,g\preceq Y^*e
+       \preceq \max(1,a_+K_b)\,g .
+$$
+Indeed the remaining common radial summand is $dR\otimes dR$. In particular exact conormal agreement $F=-J_0 T$ and exact spherical area density suffice for the full metric. The preceding seam conditions apply when joining the held patch. The global bound uses the true conormal on the entire boundary and the area density throughout the disk.
+
+On a conforming piecewise-linear mesh with fixed polygonal trace $W_j$, the stiffness matrix gives the nodal boundary flux $F_j=(LW)_j$. Put $T_j=(W_{j+1}-W_{j-1})/2$ in cyclic order. The two discrete harmonic equations and the shoelace identity give
+$$
+ E_{\rm FEM}-2A_{\partial,\rm poly}
+      =\sum_j W_j\cdot(F_j+J_0T_j).
+$$
+Under a varying physical radius the trace stays fixed and $\delta F_j=((\delta L)W+L\delta W)_j$. This supplies two boundary rows per node from the same two differentiated Dirichlet solutions used for the interior density and metric. The finite nodal flux is an integrated nodal functional. Its ratio with the discrete tangent is a diagnostic and a spatial direction until an error bound for the continuous conormal has been supplied.
