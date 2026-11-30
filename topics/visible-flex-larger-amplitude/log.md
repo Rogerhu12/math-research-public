@@ -569,3 +569,9 @@ R1165同初g的较短位移钟d=.50仍有整像held≥2而保全reach/Grip/含�
 6份11/12完成出版清单在初次公开导入8ef38046e8b04adc6da1093c0730e1fc8747c2c9存在，其全1203行已与现行逐条核同。新表示只引用固定topic tree6cb3c8e7f7193ce0ca249dc34272c4fc91f56d0e的路径名；原每行旧尺寸（包括异于该tree者）与全部SHA256/顺序/正文完整留存，reader只ls-tree路径/OID、不取listed文件。所有科学结论、真正参数/源/父和pending原状态均原位，完整原当前小note逆字节双hash成立，含reader净省117421B。
 
 本条公共Actions真实CLI pull于2026-11-30T12:41:02.501727+00:00至aa0a597a77f3e30aae977060d65bb91646e24e82后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1173 — Astra-larger-e4e2a2bf-20261126
+
+R1173及完整有限源：同一R1165初g的整闭rank-one短场，把全角端口、真单一turn、宏held与全管同时支付；实际全Gram .098–.101明确保留，继续三维恢复。
+
+本条公共Actions真实CLI pull于2026-11-30T13:11:29.113111+00:00至6fca305b3a16bdd36f75c55e7e9e0632f95db259后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
