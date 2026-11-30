@@ -373,3 +373,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：同一完整中间周期的 Gaussian 角导数与单一有理数字（2026-11-30）
 
 八个实际 split 标记的二次张量合成固定 Gaussian 标记 i；依赖 first flag 的权重可由两套输入之前确定的真实生成元实现。两端 Hessian 的标量项逐点相消，整的数字校正仅在完整投影后落入双 old 并消失。原 bad 因而迫使完整 Σ[2h·q_pTr(Yi)−n(TrYi)⁻²(D_i²−1)H_J11,r(a)] 为零。角导数可写为 degree p−3 的 transvectant，但原 i、倒 trace、实际 11 与辅助偶长端点以及全 137 权仍在，不能据球形消失删除此项；所需的无穷素数非零尚未证明。 [完整证明](../results/R1082-complete-gaussian-cartan-differential-and-rational-digit.md)。
+
+### R1084：直接作用于有限严格 Selmer 类的 faithful 范数障碍（2026-11-30）
+
+实际差映射 σ^{p^{j−1}}−1 把 usual finite strict 类送入真实 A_j 的点格；非零 residual corestriction 强制该点为 O_j 生成元。degree p 时直接得 (p−1)B≤e，免去先提升 compact 类及 base 有限 Sha 商的成本。完整 Heegner 特征和与 monic 整特征线进一步在非例外层给 B≤d′。更基本地，全部辅助素的实际全分歧局部范数已强制 min(B,j,m)≤d′，故高于 d′ 的层不能供应更深 strict 顶；仅余低层，且它们可能全是 Newton 例外。没有据此证明原全 Sha 有限。 [完整证明](../results/R1084-direct-finite-strict-norm-obstruction-on-faithful-factors.md)。

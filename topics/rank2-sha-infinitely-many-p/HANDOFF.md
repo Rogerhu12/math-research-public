@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 200878181dbfc21bd91211d3f06b988072397257；私库 23027e7b2d74d9a82d3ffa845cd836adc272c392；2026-11-30 14:18:09 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 a6444c71768864316c616edaf1e0169e75b40b45；私库 c6a9396222895fea48fbbeadbc6c93dacca0262f；2026-11-30 14:19:20 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 14:18:08 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 14:19:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -45,7 +45,7 @@ API读取（非pull）：公开 200878181dbfc21bd91211d3f06b988072397257；私�
 
 [匹配两last素](results/R1084-matched-last-primes-and-two-complete-finite-field-readings.md)bad正strict X的Sha Tate像本原、与P独立；旧r=max(d+−2,d−−1)偶、保X_m/P_m至(2,1)。浅U_h次数p^a,a=rh<m；冻结全旧MW仍能挪X的p^a平移，真core X−bP。两个固定惰ℓ在全ringclass全裂，原完整D_R D_q双读数det恰a。未匹配整K[R]，高余项全留。[同一物理log分离](results/R1084-matched-last-primes-and-one-physical-logarithm.md)固定q₀、任意L可匹配全旧MW p^L除点/E[p^L]/关系根，仍使λW从0 modp^m变精确a+d<m。−I付关系根相容；条件bad下不在该旧域塔连续，无连续性定理故无矛盾。
 
-finite-faithful修订3de27b已根全文审，待单独登记：真g=σ^{p^{j−1}}−1将finite strict class送实际MW generator；degreep给B≤floor(e/(p−1))，无eK成本。物理log给非例外阶B≤d′，但局部norm本身已迫min(B,j,m)≤d′；高j不能造deep strict顶，只余低1≤j≤d′，可全落Newton例外集。
+[直接finite strict障碍](results/R1084-direct-finite-strict-norm-obstruction-on-faithful-factors.md)真g=σ^{p^{j−1}}−1把finite strict top送真实A_j MW generator，cor modp非零迫本原；degreep得B≤floor(e/(p−1))，无eK成本。实际monic Φ/(T−ζ)整特征线及完整χ/ϖ^t让非例外阶B≤d′，可用Y′=Ystrict+pP、d′=1+vλP。各q全分歧norm独立迫min(B,j,m)≤d′；m>d′时高j深strict顶已不可能，只余低1≤j≤d′，可全落Newton例外集，未供应所需反例top。
 
 ## 旧门与执行
 
