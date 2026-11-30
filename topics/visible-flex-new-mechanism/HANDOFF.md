@@ -47,7 +47,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [硬锁符号排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)仅排原λ4锁整转区的精确同g路径，不能扩成1e−6排除。
 [完整U几何种](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)原5/32幅≥.819、宽11/40半径/1/20入口的7/32幅>.813；解析嵌入不自动转给有限原函数。
 [U20](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md)官档15415966457、数组047e667b…，全g失败但大材料见证保留。
-后继46505863929已真实返回：old job142155801798新增181工作/843试/935657332982ns，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。wide job142155802369为202工作/848试/1051012759737ns，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用与数组独立，全部新峰/伙伴保留，仍0全门。
+[两U多轮实际返回](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)46505863929：old job142155801798新增181工作/843试/935657332982ns，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。wide job142155802369为202工作/848试/1051012759737ns，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用与数组独立，全部新峰/伙伴保留，仍0全门。
 [弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)是另选初Fε、ε1/4096，Dε<2.696、解析幅≥.824；新g仅du²余项。[截面刚性/有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)要求释放截面形状；P38/128Gauss同一位置六迹，binary另测。七源actual main92f264e…，不承接原λ4数组/步数。后继上盖固定/水平层反标仍须完整XYZ消混/径误差。
 
 [闭体单谐/固定物质生成元刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)已证，任意闭定向拓扑；不排非交换变率/非线性复合，也不授有限误差数值隙。
