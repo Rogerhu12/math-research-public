@@ -34,3 +34,5 @@
 - [同一圆弧材料的斜中段真实36新增至46](results/R935-thirty-six-spatial-changes-on-the-retained-rounded-annulus-metric.md)：新独η30.89/κτ19.43及真同材弦仍失败，完整官档/费用；H39独立不合步。
 
 - [五材标全文§5：联合两端28点的全域刚距界](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：d_rig²≤3√6 E、D最优全域杠杆、PSD正根与完整双端二次弦；有限采样不自动给全域上界。
+
+- [等面积终像在任何材料注册下的内径缺口](results/R938-the-intrinsic-diameter-of-the-terminal-equal-area-strip-under-any-registration.md)：全截线/真实折回路径给终<.977、初>.988，有限容差与小像邻域明确；不排已释放的整XYZ。
