@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T08:22:36.380880+00:00在公共Actions临时partial sparse clone真实git pull --rebase至26a567023842ada56fd6067603294b69ebc92785；随即核双README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变。每结论普通CLI push，NFF即pull --rebase重推，至少每小时真pull。已读§16；子代理gpt-6.2-astra/ultra/fork none。本地exec仍不可用；完整原读取/授权/规则/环境史保本页原历史链接，API快照不冒pull。
+root于2026-11-30T08:37:02.813734+00:00在公共Actions临时partial sparse clone真实git pull --rebase至92906f1f0105cdf2e7ed5a8fd959f5ace2dac34b；随即核双README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变。每结论普通CLI push，NFF即pull --rebase重推，至少每小时真pull。已读§16；子代理gpt-6.2-astra/ultra/fork none。本地exec仍不可用；完整原读取/授权/规则/环境史保本页原历史链接，API快照不冒pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -35,10 +35,9 @@ root于2026-11-30T08:22:36.380880+00:00在公共Actions临时partial sparse clon
 
 
 
-- **139实跑。** 原sourcef7de30e211a972f0b0b784141b13cc447d4e49f4/run46365051426/1于06:15:28Z起；[完整8件源/请求](computations/run139-exact-parent-spectral-minimax-request.json)保原138两核。6个needs串行宿主+1行政account，最多1正式优化。首collar匹配后原PID/模块/目录续全6上游+4物理身份；原260min、4+4步、8×24轮、5全网/5整几何、256×500 depth2全保，优化入场即封后槽。第三job141669405750于06:53:01Z官方Optimize进入；前二该步skipped，第三真实PID/首谱值待原log，未报接受。
-<!--run139-original-rule-reads--> Run139 46365051426/1 双README实读 2026-11-30T06:15:53Z@f7de30e211a972f0b0b784141b13cc447d4e49f4 2026-11-30T06:16:50Z@9ae66e97104db7e190d3964a700c5b355977c797 2026-11-30T06:17:55Z@5724d21f4ec8e50dcb28990e403e20e3b1c2b47f 2026-11-30T06:58:03Z@068ed5d2d6d9115d6171cd64f847c46d95da9504 2026-11-30T07:38:07Z@98ba91acf80bbb5af852b1ca5391f4881f8475d8 2026-11-30T07:39:08Z@323661f8afe9c85086c0603f190593c68901dd83 2026-11-30T07:40:08Z@23529c7a1a19ab78c0a5fb1138ad7f99b0fd796e 2026-11-30T07:41:09Z@ec44611723a54cf4a185829d85d037c483614c28 2026-11-30T07:42:10Z@99558c88512a19da6c9ad2c55118384cc224a5fc
+- **139原终态。** run46365051426/1第三宿主PID2895/exit0，同原137父及fda33 g逐步接受8个实际新场。两前宿主科学exit78；槽4–6未入场。五网实际改善，末共同峰.00032215993836；全域真下界.00032614025001，上界.00589550779076，220669未决，仍排1ppm。[完整终态](notes/2026-11-30-run139-signed-parent-spectral-official-terminal.json)、[历次双README实际pull](<https://github.com/Rogerhu12/math-research-public/blob/df7a8e3086d77c3e2d0b3730530046ee3a5c78dc/topics/visible-flex-larger-amplitude/HANDOFF.md>)。
 
-- **140实跑。** 原sourceca7fb85e97e994845d95867834018b14dd34ca48/run46368412898/1于06:43:46Z起；[完整12件源/请求](computations/run140-exact-parent-spectral-minimax-request.json)，7science含原138两核。同137父/g/chart，六真实未白化Riesz行/有符号二阶/重根/共同加速度/全实四次，真保存W+αP+α²A后原5网和整几何/wholeGram。4+4、8/24/5、260min及6串行宿主最多1优化全保；首job141679376951于07:19:25Z正式Optimize进入（恢复自06:44:16Z）；实际科学PID/六行/谱/接受待原log，139原生产继续。
+- **140实跑。** 原sourceca7fb85e97e994845d95867834018b14dd34ca48/run46368412898/1于06:43:46Z起；[完整12件源/请求](computations/run140-exact-parent-spectral-minimax-request.json)，7science含原138两核。同137父/g/chart，六真实未白化Riesz行/有符号二阶/重根/共同加速度/全实四次，真保存W+αP+α²A后原5网和整几何/wholeGram。4+4、8/24/5、260min及6串行宿主最多1优化全保；首job141679376951于07:19:25Z正式Optimize进入（恢复自06:44:16Z）；实际科学PID/六行/谱/接受待原log，140仍按自己的原父与全预算继续。
 <!--run140-original-rule-reads--> Run140 46368412898/1 双README实读 2026-11-30T06:44:18Z@d617c35d4632fa611af07d5824c51bab05729523 2026-11-30T07:24:26Z@36ef23b4f6eee57769725d7cf76ef407a83a075a 2026-11-30T08:04:31Z@eae03ae0469efab28b45761a672fb128eb1fc271
 
 已结束r780/134/135/137/138的10条原规则读取导航、全部head/UTC/原note链接逐字保[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/190bda9b8f52d40507d7a0e010f0bc8bb416aafb/topics/visible-flex-larger-amplitude/HANDOFF.md)及各原note；真实未返/失败边界不变，136/139/140活marker原位保留。

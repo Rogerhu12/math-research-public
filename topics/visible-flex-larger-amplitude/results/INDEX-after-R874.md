@@ -301,3 +301,5 @@
 - [R1139](R1139-a-joint-return-of-the-two-marked-exits-at-one-rectangular-conformal-modulus-with-a-pointwise-grip-on-the-same-closed-images.md) 两标记出口共同返回、开握重标及仍存的共形因子和过渡带。
 
 - [R1141](R1141-the-actual-cone-exit-curvature-debt-affine-holonomy-and-complete-oriented-ruling-data.md) 两真实锥口的正曲率预算、仿射deck和有向母线回带障碍。
+
+- [Run139原始终态和八个完整接受场](../notes/2026-11-30-run139-signed-parent-spectral-official-terminal.json)。
