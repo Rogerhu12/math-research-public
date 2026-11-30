@@ -1,25 +1,21 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_commit": "21c542b4e089e9c8aac27e9166ae44f68fdd6837",
-  "workflow_commit": "90da9a90ae41aca412dcb139ec8cae95d175c3a0",
-  "original_control_jobs": [
-    141625119717,
-    141581772703,
-    141540923098
-  ],
-  "shared_cartesian_kernel_commit": "65f70c644c116a5869cd6c54b21a12991a214de3",
-  "shared_cartesian_kernel_sha256": "704ada15d37ded895fe24e8cafd20be644b7a1ffbd954fb1ab2f7cf6dbb660a5",
-  "physical_mount_compiler_sha256": "13ad08d7026a734c846d7fa6261bb1a3d6c75288ad6f5ab205b70c0c1dadf192",
-  "purpose": "Authenticate the 3+1 terminal control lineage, recover the verified actual shortened input or a separately proved true alternate, generate its missing three native meshes, then recompute early and late full-position controls on this same fixed problem. Consume the separate actual speed-normalized circular receiver, changed terminal meshes and whole Gram independently in the same runner.",
-  "steps": 2,
-  "exchanges": 2,
-  "full_position": true,
-  "own_continuous_geometry": true,
-  "whole_gram": {
-    "angles": 256,
-    "radial": 500,
-    "depth": 4
+  "date_utc": "2026-11-30",
+  "source": "eb16f3a307b076e8ca2934004157cb7ecbe89b8c",
+  "workflow_commit": "08d7c1f228e9648cca81360cf25affc9fcbecc2f",
+  "purpose": "Recover actual c218 from authentic scalar controls and test three new full polar-frame physical corrections at its certified material tangent pair",
+  "actual_history": {
+    "run": 46364189019,
+    "job": 141665944471,
+    "field": "c2189df230d20487ef093139a3cdc6211e6ff86615685f3a4a4d36a0ed7970c9",
+    "fixed_complete_metric": "1da58bd643e48cc9cff9f26532ee1bff41e2622f3bc613fb686a88e9bd1e56c9"
   },
-  "alternate_complete_family_is_distinct": true,
-  "no_artifacts": true
+  "continuation": {
+    "steps": 3,
+    "exchanges": 2,
+    "matched_input_only_for_replay": true,
+    "changed_fields_pay_own_geometry": true,
+    "final_metric_tolerance": 0.000001
+  },
+  "storage": "Generate arrays, proof receipts and meshes only in the runner temporary directory; retain source, actual scalar controls and SHA identities."
 }
