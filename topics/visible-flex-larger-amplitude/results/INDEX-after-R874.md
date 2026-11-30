@@ -77,3 +77,5 @@
 - [R1070 夹端非平面经线的完整正矩坐标](R1070-a-global-positive-moment-chart-for-the-clamped-nonplanar-meridians-and-the-actual-poisson-clock.md)：完整原范围；未声称课题全部标准。
 
 - [R1074 真实刚袖去除旧混合行局部误差下限](R1074-rigid-collar-transport-removes-a-real-mixed-metric-floor-on-the-positive-mast-sphere.md)：完整原范围；未声称课题全部标准。
+
+- [R1088 同一真实等距宏杆面、缝合背盘与双侧法管](R1088-a-full-isometric-mast-face-and-sewn-back-with-uniform-two-sided-reach.md)：完整原范围；未声称课题全部标准。
