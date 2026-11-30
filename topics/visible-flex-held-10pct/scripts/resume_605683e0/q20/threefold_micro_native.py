@@ -53,13 +53,18 @@ def main():
     # Report sampled scale covariance only as a check; the exact column identity is in the scaled factory.
     code=original.once(code,"event:'ready',parameters:dn.tail.parameters","event:'ready',linearScaleProbe:physical.linearScaleProbe,parameters:dn.tail.parameters")
     if a.warm:
-        same_grid="""if(cfg.microWarmCheckpoint){
- const raw=fs.readFileSync(cfg.microWarmCheckpoint),cp=JSON.parse(zlib.gunzipSync(raw)).response.checkpoint;
- if(JSON.stringify(cp.parameters)!==JSON.stringify(dn.tail.parameters)||JSON.stringify(cp.rawNode)!==JSON.stringify(dn.tail.rawNode))
-  throw Error('Different native physical geometry, integration grid or Fourier dimension');
+        same_grid="""if(process.env.M3_MICRO_WARM){
+ const raw=fs.readFileSync(process.env.M3_MICRO_WARM),cp=JSON.parse(zlib.gunzipSync(raw)).response.checkpoint;
+ const current={...dn.tail.parameters,shootingAlgorithm:'bounded-chord-v1',chordMaxCorrections:cfg.chordMaxCorrections,finalStageJacobian:'fresh-original'};
+ const keys=new Set([...Object.keys(current),...Object.keys(cp.parameters)]);
+ const diff=[...keys].filter(k=>k!=='traceFile'&&JSON.stringify(cp.parameters[k])!==JSON.stringify(current[k]));
+ if(diff.length||JSON.stringify(cp.rawNode)!==JSON.stringify(dn.tail.rawNode)){
+  const details=diff.map(k=>[k,cp.parameters[k],current[k]]);
+  throw Error('Different native physical geometry or arithmetic '+JSON.stringify(details)+' raw-grid equal='+String(JSON.stringify(cp.rawNode)===JSON.stringify(dn.tail.rawNode)));
+ }
  if(cp.states.length!==1153||!cp.states.every(r=>r.length===2*M&&r.every(Number.isFinite)))throw Error('Missing original stages');
  last={states:cp.states.map(v=>Float64Array.from(v)),jets:{height:cp.cutHeight}};
- trace({event:'identical_native_grid_direct_restart',packet:cfg.microWarmDigest,nodes:cp.states.length});
+ trace({event:'identical_native_grid_direct_restart',packet:process.env.M3_MICRO_WARM_SHA,nodes:cp.states.length});
 }
 if(cfg.initialCheckpoint){"""
         code=original.once(code,"if(cfg.initialCheckpoint){",same_grid)
@@ -71,8 +76,6 @@ if(cfg.initialCheckpoint){"""
     cfg=original.read(cfgfile)
     cfg.update(microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
                maxIterations=12,solveTolerance=min(cfg.get("solveTolerance",2e-10),1e-9),traceFile=str(work/"worker-trace.jsonl"))
-    if a.warm:
-        cfg.update(microWarmCheckpoint=str(a.warm.resolve()),microWarmDigest=warm_sha)
     config=work/"runtime.json";original.dump(config,cfg);manifest=native/"native-manifest.json";root=native/"repro/source-root"
     source=work/"actual-binding.json"
     original.dump(source,dict(template_config=CONFIG,template_port=PORT,template_graph=GRAPH,covariance="mu'=gamma*h^8*mu",
@@ -84,6 +87,7 @@ if(cfg.initialCheckpoint){"""
         VISIBLE_FLEX_NATIVE_RUN_DIR=str(work/"native-fields"),VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
         VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(SCRIPTS/"nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py"),
         M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=GRAPH,M3_FULL_EVENTS=str(events),M3_FULL_SOURCE=str(source))
+    if a.warm:env.update(M3_MICRO_WARM=str(a.warm.resolve()),M3_MICRO_WARM_SHA=warm_sha)
     for key in ("LD_LIBRARY_PATH","LD_PRELOAD"):env.pop(key,None)
     with subprocess.Popen(["node","--max-old-space-size=9000",native/"scripts/950f-tail-stage-port-v3.mjs",config],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
         ready=json.loads(proc.stdout.readline());c=ready["cut"];par=ready["parameters"]
