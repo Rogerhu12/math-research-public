@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／D³4 全常数域与平方零厚度的真八元原 norm 模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-eight-original-norm-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-eight-original-norm-model.md)：a771c643，8873B/SHA36cfe83a。既成h/k/H付款普通推出2t±θ单位，以σ/h/k三角首一关系及完整有限逆恢复z；全部三个常数共轭与σ²厚度保。八必要正乘源的Ai²由Fi(Ai−σBi)+Bi²σ²原返回，全部15原来源及常数Φ有限DAG明确。0数学，整个D³4未宣布排空。
+
 - **纯原jets／唯一2+2奇异直线的两个N截点与simple-R精确接触** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-singular-line-and-original-simple-polar-root-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-singular-line-and-original-simple-polar-root-jets.md)：blobada06944bb7a2441c3ae2fbffdcc92caebb0b14b，10523B/SHA806d892d，0数学。完整N=2μ(λ+tμ)，pt真H一次头2给双向局部式；实际P二/三阶系数显示普通返回ξ1/υ1单位与曲率J2，精确两branch CRT接触(2,1)/(1,2)。p只保方向理想unit，重根/基点/非直线点与整体空性均未外推。
 
 - **纯原来源／κ真实邻值的T′单位与完整正向Cramer范数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-quartic-derivative-unit-and-forward-cramer-norm-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-quartic-derivative-unit-and-forward-cramer-norm-source.md)：blobddd0debbc82af1080fe957e9a453e741de1ad312，10218B/SHAa3d1e710，0数学。T+ζU=c²直接付ζ；真实两评价行列式给T′普通unit，仅真ζ而非整参数判别式。全部FP/FN六系数、Q误差及两列minor给Rγ的显式普通返回，detN零面已有原模块来源，无需加支持/求N逆或改已执行916b源；C65仍必要。
