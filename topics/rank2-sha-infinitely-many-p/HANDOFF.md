@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 4e1e87a1d4848ec94c755c40ac32a8929989de26；私库 4f60483d7c68336a7ca26810ad5a6d4701e94b66；2026-11-30 15:48:29 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 15:48:27 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 2a89c14942670b2b90efa510335306f2429c605b；私库 b8debb1a179830a2f40d0251fa7b1736c2a038fd；2026-11-30 15:49:35 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 15:49:34 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原完整周期与真实D4源
@@ -46,6 +46,6 @@ E:y²=x³−137²x、rank≥2，原p11mod56。原CW同物理位v(Cnorm)=2vλt；
 [全惯性点格/原Euler面](results/R1084-complete-inertia-point-lattice-and-actual-old-euler-face.md)令L0=K[R]保全部旧标，U=L0 C_q0,D。M♯={a:N_I a∈M_K}真饱和，含全部I非平凡成分加base，正局部至少A−D。每真B_g=Tr_(K[Rq0]/U)gP_Rq0有N_I B_g=a_q0 gP_R，所有旧标逐点成立。p^c W∈M♯+ΣZp B_g⇒正局部深A−D−c；一真实q0 Frob与矩阵τ抽plus，冻结这些W的b≤A−D−c除法仍X满平移。M♯本身可任意深冻；裸P_R除a_q0超预算，未假全源因式分解。
 
 [全增广Sha/finite下降](results/R1084-whole-augmentation-sha-and-finite-strict-selmer-difference.md)：全norm D的Sel_X与I/I²占满，whole ShaD0；finite s=a v+resZ，strict迫全p框常量，Z降j层真usual。取最小positive compact log d0、Y′=Y+pP0，B>d0+1+finite exponent排j≥2；j1严格顶⇔实际faithful log深≥B(p−1)。无独立深顶来源。
-52dadcc同(Cp)^2全部方向以自身primitive导子同时core待根核；新多标记方案尝试全M_U冻结/whole Sha注入，未先认饱和。
+[同U全部双循环方向真core](results/R1084-simultaneous-heegner-cores-in-every-bicyclic-direction.md)每惯性线L奇数个q，每一Q_H恰pL次真flip；每步每号≤p线性超平面不覆盖，保Y_m及真p裂，全部顶点(1,0)，无t<p限制。所有p²−1非triv角色用各自Q_H真原Heegner且faithful whole Sha0。Σ_H N_H=p+N_G给pM_U⊂ΣM_CH及同T，无饱和假设；P型cap最多被p杀，X型p·cap⊂⟨x1⟩。4e8e837进一步全旧除点、多标记及whole Sha注入待根核。
 
 三代理只ref-free源，根全审单条推。**主目标未完成，继续，不等回复。**

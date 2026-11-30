@@ -461,3 +461,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：研究素数整除真实新层级时的有限两位 Heegner 约束（2026-11-30）
 
 对原 proper Tate 商逐处构造 cartesian、自对偶的真实 finite 局部条件；辅助 ℓ 同时满足深矩阵条件并让所有 2、137、p 位在实际 p^h 环类层全裂。完整 prime-to-p 迹的因子 cℓ 保证范数及减模关系准确，先除真实 p^h 再降 λ^j 的有限—奇异两读由 Frobenius 特征多项式精确相差 −ℓFℓ⁻¹ 单位。Howard 的有限 1、2、3 层归纳因此适用。若原 E137 的 usual p-Sha 无限，至少三个正号 strict 类与一个真实负号本原类迫使 stub 杀掉原 y mod λ²；连已付共同点指数，全部真正 p³ 周期首位及原完整反向尖点 B(L) 必为零。仍需证明独立非零，不能把必要消失当作主定理。 [完整证明](../results/R1082-finite-two-digit-heegner-bound-at-the-wild-level-prime.md)。
+
+### R1084：同一个双循环域的所有非平凡方向同时具有真实 Heegner core（2026-11-30）
+
+给 F_p² 的每条惯性线安排 L 个素数，L 为任意足够大奇数，每个实际 quotient 导子恰经历 pL 次翻转。每步每个符号最多 p 个真正线性超平面不会覆盖联合 cocycle 读数空间，因而可同时保护 Y_m、深 Frobenius 与真实 p 位分裂，使全部 p+1 个顶点最终为 (1,0)，完全去掉 t<p 限制。每个非平凡角色都使用自己的 primitive 导子 Q_H，得到真实非挠 Heegner 点和 faithful whole p-Sha 消失。完整整群环恒等式 Σ_H N_H=p+N_G 给 pM_U⊂Σ_H M_CH 及同一 compact 包含；没有据此假设和已饱和。P 型的全限制核最多被 p 杀，X 型 p 倍核只落在原指定循环核中。 [完整证明](../results/R1084-simultaneous-heegner-cores-in-every-bicyclic-direction.md)。
