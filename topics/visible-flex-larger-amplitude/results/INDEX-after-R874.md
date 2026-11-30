@@ -231,3 +231,5 @@
 - **R1111** [完整rim材料距离与实际空间GC推进](R1111-a-whole-rim-distance-comparison-and-a-spatial-Gauss-Codazzi-advance-on-two-recessed-Fermi-caps.md)。
 
 - **R1114** [完整首turn的实际延拓障碍](R1114-the-first-full-turn-excludes-exact-continuation-of-the-two-recessed-Fermi-caps-at-small-positive-band-curvature.md)。
+
+- **R1115** [全带共面角圈子类的定量与正gap](R1115-the-full-clamped-mast-metric-has-a-positive-error-gap-for-planar-angular-rings-with-fixed-reach.md)。
