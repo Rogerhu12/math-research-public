@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 f63d84c1599b0c26be8a33a87b9caeac2d384559；私库 1cf18a6cbb344464dfdf73fc9684fb03de945618；2026-11-30 13:42:32 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 05bbc332d60765654990df6cb7a94ad16129227d；私库 845e07fdce68bc503e212d8be16379848732848c；2026-11-30 13:47:16 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 13:42:26 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 13:47:09 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -49,7 +49,9 @@ API读取（非pull）：公开 f63d84c1599b0c26be8a33a87b9caeac2d384559；私�
 
 [严格norm精确成本](results/R1084-exact-local-cost-of-a-strict-cyclic-selmer-norm.md)在degree p、E(C_w)[p]=0、真Sel_ϖ(A)=ky且faithful MW非零的明确假设下，Tate norm核是饱和O·u，loc(u)∈ϖ^eΛ、e有限且≥1。所有exact通常norm top局部系数恒阶−1，严格深度恰floor((e−1)/(p−1))，无整strict解。仅用Sha/Div有限商的指数e_K（不假定whole Sha有限），p id−incl norm经真A给e_C≤e_K+1，finite strict norm层数≤e_K+2+floor((e−1)/(p−1))。未建立原bad族足够深strict top供给。
 
-继续核原fixed CM的固定11箭及全136真实相位置换；E389核同原点源的双有限域读数，保浅旧迹与深余项。
+[中间真两极/固定11箭](results/R1082-ramified-middle-poles-and-fixed-eleven-edge-transport.md)完整K4合项是h(q_pβ−q_p n)+∂²_VH/(2n)，等于真实ramified CM两极与det项的整p差。n=11时(Y/p)J_p=J_11，137全136标签a↦−a且Gauss为+；实际U_Y det11，先整除后slash标量modp为1。全P的n=11r²只增真偶长ℓ路并保全部权。Gaussian genus只选原半包，不产生第二独立式。无穷p全有号和非零仍欠。
+
+继续核同d8真实全重标及双Cartan整格；E389核原点源双有限域读数，保浅旧迹与深余项。
 
 ## 旧门与执行
 
