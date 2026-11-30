@@ -80,7 +80,7 @@ def main():
             if it==0 and weight==20.:
                 ran=np.random.default_rng(337);z=ran.normal(size=(s.nr,basis.n))*.0001
                 dc=basis.pack(z);h=3e-6;r0=packed(tr,c);r1=packed(tr,c+h*dc);r2=packed(tr,c-h*dc)
-                b,_r,v,u,pe=tr.evaluate(c,True);D.install(tr,c if ref is None else ref)
+                D.install(tr,c if ref is None else ref);b,_r,v,u,pe=tr.evaluate(c,True)
                 y=(r1-r2)/(2*h);ww=1+weight*(pe/b['peak'])**4
                 a=np.sum(ww[:,None]*y**2);b0=z.ravel()@H@z.ravel()
                 if abs(a-b0)>5e-4*max(abs(a),1e-9):raise ArithmeticError(('real quadratic differential',a,b0))
