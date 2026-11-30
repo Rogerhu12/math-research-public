@@ -55,9 +55,9 @@ def read_port():
     return dict(cut=cut, parameters=summary, modes=summary["modes"], linearSlope=summary["D"])
 
 
-def model(cls, port, q, modes, fixed, peak):
+def model(cls, port, q, modes, fixed, peak, caps=(1.5,1.9)):
     cfg = dict(direction="outward", vu=0.4, vd=0.4, delta=peak, ramp=0.49, cycles=1,
-               prefix_bridge={"kind": KIND})
+               prefix_bridge={"kind": KIND}, turn_caps=list(caps))
     obj = cls(cfg, port, q, modes, max(96,16*modes), fixed, min(0.21,q))
     obj.bcweights = np.full(modes, 0.02)
     return obj
@@ -73,7 +73,7 @@ def warm(cls, port, obj, prior):
     with np.load(raw, allow_pickle=False) as z:
         x, yy, par0, oldscale=z["x"],z["y"],z["p"],z["pscale"]
     q0, m0=meta["requested_q"],meta["modes"]
-    old=model(cls, port, q0, m0, meta["fixed"],meta["reference_peak"])
+    old=model(cls, port, q0, m0, meta["fixed"],meta["reference_peak"],meta.get("turn_caps",(1.5,1.9)))
     oldf=old.flow(par0[0])
     par=np.zeros(obj.M)
     if obj.fixed:
@@ -115,15 +115,17 @@ def run(a):
     out.mkdir(parents=True,exist_ok=False)
     adaptive,cls=setup(a.source)
     port=read_port()
-    peak=.5457011374237413
+    peak=a.linear_peak
     if a.fixed:
         if a.freeze is None:
             raise ValueError("Fixed metric refinement needs the design field that froze its profile")
         frozen=json.loads((a.freeze/"summary.json").read_text())
         if not frozen["solver_success"] or frozen["config_sha256"] != SOURCE_CONFIG:
             raise ValueError("Different accepted design prefix")
+        if list(a.turn_caps)!=list(frozen.get("turn_caps",(1.5,1.9))):
+            raise ValueError("Fixed refinement changed a meridian curvature bound")
         peak=frozen["peak"]
-    obj=model(cls,port,a.q,a.modes,a.fixed,peak)
+    obj=model(cls,port,a.q,a.modes,a.fixed,peak,a.turn_caps)
     if a.restart:
         x,y,p=warm(cls,port,obj,a.restart)
     else:
@@ -162,7 +164,7 @@ def run(a):
     bc=float(np.max(abs(obj.bc(sol.y[:,0],sol.y[:,-1],sol.p))))
     good=bool(sol.success and residual<=a.tol and bc<=.01*a.tol)
     summary=dict(solver_success=good,message=sol.message,config_sha256=SOURCE_CONFIG,port_file_sha256=digest(HERE/"port.json"),
-                 reference_peak=peak,peak=returned_peak,fixed=a.fixed,requested_q=a.q,actual_primary=amp,modes=obj.M,
+                 turn_caps=list(a.turn_caps),reference_peak=peak,peak=returned_peak,fixed=a.fixed,requested_q=a.q,actual_primary=amp,modes=obj.M,
                  tolerance=a.tol,nodes=len(sol.x),angular=obj.nt,rms=residual,normalized_bc=bc,
                  meridian_length=flow.end,mode_indices=port["modes"][:obj.M],H=H.tolist(),central_support=center.tolist(),
                  axis_support_gap=float(2*center[::2].sum()),rho_sample=[float(rho.min()),float(rho.max())],
@@ -182,6 +184,8 @@ if __name__=="__main__":
     p.add_argument("--restart",type=Path)
     p.add_argument("--freeze",type=Path)
     p.add_argument("--q",type=float,required=True)
+    p.add_argument("--turn-caps",nargs=2,type=float,default=[1.5,1.9])
+    p.add_argument("--linear-peak",type=float,default=.5457011374237413)
     p.add_argument("--modes",type=int,required=True)
     p.add_argument("--tol",type=float,required=True)
     p.add_argument("--max-nodes",type=int,default=3200)

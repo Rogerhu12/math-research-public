@@ -16,6 +16,9 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--source",type=Path,required=True)
     ap.add_argument("--out",type=Path,required=True)
+    ap.add_argument("--turn-caps",nargs=2,type=float,default=[1.5,1.9])
+    ap.add_argument("--linear-peak",type=float,default=.5457011374237413)
+    ap.add_argument("--source-step",type=Path)
     a=ap.parse_args()
     out=a.out.resolve()
     out.mkdir(parents=True,exist_ok=False)
@@ -26,7 +29,7 @@ def main():
         count+=1
         dest=out/("step-%03d"%count)
         cmd=[sys.executable,"-u",solver,"--source",a.source,"--out",dest,"--q",str(q),
-             "--modes",str(modes),"--tol",str(tol)]
+             "--modes",str(modes),"--tol",str(tol),"--turn-caps",*map(str,a.turn_caps),"--linear-peak",str(a.linear_peak)]
         if prior is not None:
             cmd.extend(["--restart",prior])
         if freeze is not None:
@@ -43,8 +46,20 @@ def main():
     prev=None
     qold=0.0
     mold=0
+    if a.source_step:
+        prev=a.source_step.resolve()
+        initial=parameters(prev)
+        if initial["fixed"] or list(initial.get("turn_caps",(1.5,1.9)))!=a.turn_caps:
+            raise ValueError("Incompatible source family")
+        qold,mold=initial["requested_q"],initial["modes"]
+        for higher in (12,16):
+            lift=attempt(qold,higher,1e-6,prev)
+            if lift is None:
+                raise RuntimeError(f"Unable to lift accepted field from M={mold} to M={higher}")
+            prev,mold=lift,higher
     for target,requested_modes in ((.025,4),(.045,6),(.06,6),(.08,8),(.10,8),(.12,8),(.14,10),
                              (.15,10),(.16,10),(.17,12),(.18,12)):
+        requested_modes=max(mold,requested_modes)
         while target-qold>1e-9:
             nxt=target
             result=None

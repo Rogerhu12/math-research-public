@@ -25,7 +25,7 @@ def read_field(src, packet):
         s,coeff,saved_H=p["s"],p["coeff"],p["H"]
     if coeff.shape!=(6,len(s)-1,3*meta["modes"]+1) or not np.isfinite(coeff).all() or not np.all(np.diff(s)>0):
         raise ValueError("Invalid physical polynomial")
-    obj=model(cls,read_port(),meta["requested_q"],meta["modes"],meta["fixed"],meta["reference_peak"])
+    obj=model(cls,read_port(),meta["requested_q"],meta["modes"],meta["fixed"],meta["reference_peak"],meta.get("turn_caps",(1.5,1.9)))
     f=obj.flow(par[0])
     if not np.array_equal(obj.chart(x,par[0])[0],s):
         raise ValueError("The raw and physical mesh bindings differ")

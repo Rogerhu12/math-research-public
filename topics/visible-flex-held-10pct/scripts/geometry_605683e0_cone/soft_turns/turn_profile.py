@@ -13,7 +13,7 @@ KIND = "two_signed_turns_reach_tenth_v1"
 
 
 class Turns:
-    def __init__(self, peak, cut):
+    def __init__(self, peak, cut, caps=(1.5, 1.9)):
         self.cut = float(cut["radius"])
         self.last_angle = -math.atan2(1.0, cut["backgroundSlope"])
         if not 0.10 < peak < 1.12 or cut["backgroundSecond"] != 0:
@@ -21,7 +21,9 @@ class Turns:
         pieces = []
         length, radius = 0.0, 1.0
         rounding = 0.1
-        for start, end, cap in ((0.0, peak, 1.5), (peak, self.last_angle, 1.9)):
+        if len(caps)!=2 or min(caps)<=0 or max(caps)>2.65:
+            raise ValueError("Invalid signed-turn curvature bounds")
+        for start, end, cap in ((0.0, peak, caps[0]), (peak, self.last_angle, caps[1])):
             sign = 1 if end > start else -1
             t = abs(end - start) / (cap * (1 - rounding))
             angle = start
@@ -71,7 +73,7 @@ def install():
     def init(self, *args, **kwargs):
         old_init(self, *args, **kwargs)
         if self.cfg.get("prefix_bridge", {}).get("kind") == KIND:
-            path = Turns(self.cfg["delta"], self.port_data["cut"])
+            path = Turns(self.cfg["delta"], self.port_data["cut"], self.cfg.get("turn_caps",(1.5,1.9)))
             self.actual_turns = path
             self.prefix_end, self.end = path.join, path.end
             self.breakpoints, self.breaks = path.breaks[:-1], path.breaks
