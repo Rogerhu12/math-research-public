@@ -1,0 +1,83 @@
+name: R938 local curvature recovery on the two returned turned-back spheres
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-local-curvature-recovery-on-both-returned-turned-back-spheres-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve-complete-sphere:
+    strategy:
+      fail-fast: false
+      matrix:
+        turn: [old, wide]
+    runs-on: ubuntu-latest
+    timeout-minutes: 59
+    env:
+      TURN: ${{ matrix.turn }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-local-curvature-recovery-on-both-returned-turned-back-spheres-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_turned_back_closed_sphere_with_its_witnesses_and_released_lower_turn.py
+            /topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_jointly_reduce_the_two_returned_whole_spheres_with_local_frames_and_mobile_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_official_twenty_step_turned_back_sphere_and_its_wide_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r935_gauss_principal_pairs_and_joint_cartesian_jet_recovery.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_published_local_gauss_and_bounded_principal_frames.py
+            /topics/visible-flex-new-mechanism/scripts/r938_both_real_warm_generations_and_released_quarter_positions_with_local_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_fixed_metric_frame_and_second_form_fit_on_the_cartesian_sphere.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the physical inputs and common original reference
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          path=Path('topics/visible-flex-new-mechanism/computations/request-r938-local-curvature-recovery-on-both-returned-turned-back-spheres-20261130.json')
+          assert hashlib.sha256(path.read_bytes()).hexdigest()=='069431ef8cc8934c33344396c2cc5629540cf9568168e701fdfa567d41fd0786'
+          for name,digest in json.loads(path.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          old=Path('topics/visible-flex-new-mechanism/scripts/r935_gauss_principal_pairs_and_joint_cartesian_jet_recovery.py').read_text();shared=Path('topics/visible-flex-new-mechanism/scripts/r938_the_published_local_gauss_and_bounded_principal_frames.py').read_text()
+          assert shared[shared.index('ROOT_EPS='):].strip()==old[old.index('ROOT_EPS='):old.index('\n\nclass Basis:')].strip()
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read the original twenty-step state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15415966457/zip" > official.zip
+          if [ "$TURN" = old ]; then recent=15421567111; else recent=15422021344; fi
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$recent/zip" > recent.zip
+      - name: Change the moving shell and observe both ordered normal balls
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_jointly_reduce_the_two_returned_whole_spheres_with_local_frames_and_mobile_witnesses.py' 'topics/visible-flex-new-mechanism/computations/request-r938-local-curvature-recovery-on-both-returned-turned-back-spheres-20261130.json' "$TURN" official.zip recent.zip actual-turned-back
+      - name: Keep the attained fields and their real costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-local-curvature-recovery-${{ matrix.turn }}-${{ github.run_id }}
+          path: actual-turned-back/
+          if-no-files-found: warn
