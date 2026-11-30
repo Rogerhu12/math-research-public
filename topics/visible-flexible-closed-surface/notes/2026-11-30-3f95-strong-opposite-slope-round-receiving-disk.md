@@ -7,11 +7,11 @@ $$
 $$
 Use its horizontal-plane reflection for the lower cap. The whole disk's first fundamental form is exactly $(1+w^2)dr^2+r^2du^2$. R329 gives $w,w_R\to0$ at the inner cuff. The central flat disk reaches the ordinary Cartesian origin, hence the position is $C^2$ on the entire material disk. The phase action $R_\eta X(r,u-\eta)$ equals the same position pointwise. The two moving arms continue to supply the held-motion and quotient witnesses when attached to a suitable complete bridge. This cap is a replacement position on the same target. The previous M15 position, its numerical refinement and its cap-specific endpoint coefficients remain separate.
 
-On the outer macro annulus and its continuation $w=.000055(a/r)^{17}$. Set $r=r_0+L(1-t)$, $L=1.23$, $s=Lt$. The original frozen bridge target on $1-1/30000\le t\le1$ is already $(1+w^2)ds^2+r^2du^2$. The same closed formula
+On the outer macro annulus and its continuation $w=.000055(a/r)^{17}$. Set $r=r_0+L(1-t)$, $L=\operatorname{binary64}(1.23)$, $s=Lt$. The original frozen bridge target on $1-1/30000\le t\le1$ is its native endpoint germ. In the existing correlated consumer this germ uses the binary64 literals for $.675$ and $.000055$, while the R329 physical boundary is the rational $27/40$. The same closed formula
 $$
  Z(r)=1.55+\frac{.000055a^{17}}{16}(r^{-16}-r_0^{-16})
 $$
-continues the cap exactly through that entire terminal bridge interval. In the rotating frame its six jets are
+continues the physical cap smoothly through that entire terminal bridge interval. The largest normalized Gram discrepancy there is below $1.4\,10^{-16}$ with the original binary64 germ. Indeed, write $d=|\operatorname{binary64}(.675)-27/40|$, $b=\operatorname{binary64}(.000055)$, and $m=\max(b,.000055)(a/r_0)^{17}$. The angular relative difference is at most $2d/r_0+(d/r_0)^2$. The radial speed discrepancy is at most $q=|b-.000055|(a/r_0)^{17}+17md/r_0$, and the relative radial metric difference is at most $(2m+q)q<4\,10^{-28}$. These are exact rational inequalities in the accompanying source. If both germ constants are defined as the matching decimal rationals the difference is zero; the reported bound covers the actual binary64 consumer. The complete material disk remains an exact isometry. In the rotating frame its six jets are
 $$
  P=r e_r+Z e_z,\quad P_s=-e_r+w e_z,\quad P_u=r e_\theta,\quad
  P_{ss}=(17w/r)e_z,\quad P_{su}=-e_\theta,\quad P_{uu}=-r e_r .

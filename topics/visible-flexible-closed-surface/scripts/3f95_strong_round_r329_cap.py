@@ -15,7 +15,7 @@ HEIGHT=Q(31,20)
 RAD=Q(27,40)
 A=Q(1,2)
 W0=Q(55,1000000)
-L=Q(123,100)
+L=Q.from_float(1.23)
 END_GERM=Q(1,30000)
 NODE_SHA=("6e2eae62d8f6ef80c7aece733ef7c535259c38b09bf46a16b65d9d82532fe6cf",
           "7c200e062b2b00036050930dc68dad556e3b4b6c9bb51d8b76b7ae52961fde11")
@@ -42,13 +42,24 @@ def exact_certificate():
     assert zmin>Q(1549999,1000000) and zmax<Q(155029,100000)
     assert zmin**2>Q(15499,10000)**2*(1+slope**2)
     assert norm<Q(1691,1000)**2 and mixed<Q(3382,1000)**2
+    # Actual correlated-Gram code represents the old right switch constants
+    # as binary64; compare them with the R329 rational circle without changing
+    # its endpoint or the original frozen reference.
+    radial_gap=abs(Q.from_float(.675)-RAD)
+    wb=Q.from_float(.000055);rate_max=max(wb,W0)*(A/RAD)**17
+    rate_gap=abs(wb-W0)*(A/RAD)**17+17*rate_max*radial_gap/RAD
+    g_error=(2*RAD*radial_gap+radial_gap**2)/RAD**2
+    e_error=(2*rate_max+rate_gap)*rate_gap
+    assert (Q.from_float(.0001)>=Q(1,10000) and Q.from_float(.675)>=RAD and
+            g_error<Q(14,10**17) and e_error<Q(4,10**28))
     return dict(physical_target="R329 a^2[(1+w^2)dR^2+R^2du^2] and R362 exact outer germ",
                 cap_signature="upper graph Z_r=-w, lower z reflection, both rotations cancel under the material action",
                 radial_domain_upper=str(last),native_germ_t_lower=str(1-END_GERM),
                 curvature_upper=str(K),reach_lower=str(1/K),height_upper=str(zmax),
                 height_lower=str(zmin),norm_squared_upper=str(norm),mixed_squared_upper=str(mixed),
                 mean_endpoint_Z_s=str(-dz),mean_endpoint_Z_ss=str(dzz),
-                gram_error_on_disk_and_outer_germ=0,complete_bridge_included=False)
+                disk_gram_error=0,original_binary_target_outer_germ_relative_Gram_upper=str(max(g_error,e_error)),
+                exact_decimal_convention_outer_germ_Gram_error=0,complete_bridge_included=False)
 
 
 def macro_curve(r,u):
