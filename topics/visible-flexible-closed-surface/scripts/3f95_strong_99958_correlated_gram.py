@@ -85,7 +85,7 @@ def exact_point_lower(physical,target,t):
     return float(lam[idx]),idx
 
 
-def bounds(physical,target,chart,t0,t1,halfangle,moments=None):
+def bounds(physical,target,chart,t0,t1,halfangle,moments=None,phase=None):
     L=physical.L
     tm=(t0+t1)/2
     ds=M.qbox(Q(L)*(t1-t0)/2)[1]
@@ -140,7 +140,8 @@ def bounds(physical,target,chart,t0,t1,halfangle,moments=None):
     spectral=normalized_spectral(values,e,g)
     true_mid=normalized_spectral((I.sub(center[0],em),center[1],I.sub(center[2],gm)),em,gm)
     packet=moments.densities(values,means,e,g,spectral[1],I) if moments is not None else None
-    return spectral[1],true_mid[0],packet
+    marked=phase.witness(center,I) if phase is not None else None
+    return spectral[1],true_mid[0],packet,marked
 
 
 def framefile(directory,n):
@@ -163,6 +164,12 @@ def check_map(F,path,physical):
 
 def main(o):
     started=time.monotonic()
+    direction_phase=None
+    if o.phase_witness:
+        sp=importlib.util.spec_from_file_location("strict_marked_phase_response",ROOT/"3f95_strong_99958_phase_pair.py")
+        direction_phase=importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(direction_phase)
+    phase_best=None
     moments=None
     if o.moments:
         sp=importlib.util.spec_from_file_location("correlated_cell_moments",ROOT/"3f95_strong_99958_correlated_moments.py")
@@ -255,7 +262,7 @@ def main(o):
         coarse_map=raw.Chart(prior,opt.chart,sourceframe)
         coarse_witness=(-1.,None,None)
         for t in sorted(locations):
-            _,lower,_=bounds(coarse_state,target,coarse_map,t,t,0.)
+            _,lower,_,_=bounds(coarse_state,target,coarse_map,t,t,0.)
             j=int(np.argmax(lower))
             if lower[j]>coarse_witness[0]:
                 coarse_witness=float(lower[j]),str(t),j
@@ -307,7 +314,9 @@ def main(o):
                 r=a+(b-a)*Q(j+1,count)
                 if o.pilot_span is not None and span!=o.pilot_span:
                     continue
-                limit,low,packet=bounds(physical,target,chart,l,r,half,moments)
+                limit,low,packet,pair=bounds(physical,target,chart,l,r,half,moments,direction_phase)
+                if pair is not None and (phase_best is None or pair["epsilon_lower"]>phase_best["epsilon_lower"]):
+                    phase_best=dict(**pair,normalized_t=str((l+r)/2))
                 if not np.isfinite(limit).all():
                     raise ArithmeticError("Nonfinite interval result")
                 candidate_floor=max(candidate_floor,float(low[use].max()))
@@ -337,6 +346,7 @@ def main(o):
         true_lower=max(true_lower,candidate_floor)
         record=dict(depth=depth,checked=total,passed=pass_count,remaining=previous_count,
                     current_upper=current_upper,passed_upper=passed_upper,true_point_lower=true_lower,
+                    all_common_metrics_marked_pair=phase_best,
                     elapsed_seconds=time.monotonic()-started,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
         if moments is not None:
             record["area_and_marked_capacity"]=accepted_moments.finish(unresolved_moments,o.pilot_span is None,I)
@@ -352,7 +362,7 @@ def main(o):
              chart=M.energy.canon.digest(o.chart),source=M.energy.canon.digest(Path(__file__)),
              exact_nest_ancestor=M.energy.canon.digest(o.nest_parent) if o.nest_parent is not None else None,
              exact_nest_jet_error=NEST_BOUNDS,compact_incoming=incoming,current_disk_proof=disk,positive_chart=positive,whole_domain=whole,initial_cells=base,
-             threshold=stop,remaining=previous_count,passed_upper=passed_upper,true_point_lower=true_lower,
+             all_common_metrics_marked_pair=phase_best,threshold=stop,remaining=previous_count,passed_upper=passed_upper,true_point_lower=true_lower,
              rigorous_upper=max(passed_upper,records[-1]["current_upper"]) if whole else None,
              coarse_h24_point_lower=h24_witness,additional_actual_predecessor=predecessor,
              strict_h24_descent=whole and max(passed_upper,records[-1]["current_upper"])<h24_witness[0],
@@ -379,6 +389,7 @@ if __name__=="__main__":
     p.add_argument("--threshold",type=float)
     p.add_argument("--nest-parent",type=Path,help="Exact 96-span ancestor of a refined 192-span physical tensor")
     p.add_argument("--incoming-sha",help="Bind the actual emitted low-mode entrance for a different backend or field")
+    p.add_argument("--phase-witness",action="store_true",help="Certify two marked phases that require positive error for every common metric of this exact family")
     p.add_argument("--moments",action="store_true",help="Integrate the actual signed area and radial Dirichlet/flux responses on the same cells")
     p.add_argument("--pilot-span",type=int)
     args=p.parse_args()

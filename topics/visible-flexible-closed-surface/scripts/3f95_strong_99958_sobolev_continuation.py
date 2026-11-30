@@ -182,7 +182,8 @@ def solve(o):
             row=dict(level=level+1,position=digest(path),previous=digest(selected),chart=F.ids[-1],frozen=F.ids[2],
                      geometry=digest(proof),source=digest(Path(__file__)),basis_source=digest(Path(kernel.__file__)),
                      candidate=i,parameters=desc,external_alpha_hex=alpha.hex(),peaks=score,sites=site,
-                     actual_signed_observations=now.tolist(),rational_vs_nominal_spectral_bound=spectral_margin,
+                     actual_signed_observations=now.tolist(),signed_observation_domain="finite quadrature of the nominal binary center" if o.rational_bounds is not None else "finite quadrature of the binary field",
+                     rational_vs_nominal_spectral_bound=spectral_margin,
                      exact_nest_parent=digest(o.nest_parent) if o.nest_parent is not None else None)
             emit("Sobolev-true-accepted-field",**row)
             accepted.append(row)
@@ -219,7 +220,7 @@ def solve(o):
         gram=o.work/"continuous-Gram"
         cmd=[sys.executable,"-u",str(ROOT/"3f95_strong_99958_correlated_gram.py"),
              *[files[k] for k in ("collar","port","frozen","seed","core","physical","chart")],str(gram),
-             "--angles",str(o.gram_angles),"--radial",str(o.gram_radial),"--depth",str(o.gram_depth),"--moments"]
+             "--angles",str(o.gram_angles),"--radial",str(o.gram_radial),"--depth",str(o.gram_depth),"--moments","--phase-witness"]
         if not o.gram_whole:
             cmd+=["--pilot-span",str(o.gram_pilot)]
         if o.nest_parent is not None:
