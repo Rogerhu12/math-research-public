@@ -1,32 +1,32 @@
 {
-  "number": 4033,
-  "message": "ISP 4033: recover the Gamma-nonzero original three-parameter model",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-Gamma-nonzero-recovery-4033-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-Gamma-nonzero-recovery-4033-8542.md",
+  "number": 4034,
+  "message": "ISP 4034: recover the entire J-zero boundary with monic original PB cubic",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-J0-monic-PB-4034-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-J0-monic-PB-4034-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4032 Γ0仅整C58必要；4033 Γ非零x/γ/D原恢复及真B线性源/N2低次；4016/4020 t,v−p付/Δ入I；4028同y原27/六mean，4030 HB二jet/S；旧尾冻。"
+      "- 外均值5：4032 Γ0仅整C58必要；4033 Γ非零原三参数，4034整J0原两参数/PB首一三次；4016/4020 t,v−p付/Δ入I；4028同y原27/六mean，4030 HB二jet/S；旧尾冻。"
     ]
   ],
   "openLines": [
     [
       "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029整Γ0恢复、4031/4032唯一FIRST正常0.264770063s得到整C58普通必要覆盖，14记录全成，未知58次因子全重数保，新全部字段/原重数FIRST仅静态准备。现[4033一般Γ非零三参数原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md)以γ=Γ/c²给完整f差，真Δ恢复K仿射D、真实P2/3恢复V仿射D；只反cγPγAγLγ，x/y/g/R2/J0/D零面全保。实际PB/NB/EB全迹给线性K普通组合LB，保f/P1误差且不付其头；完整N2平方系数为Rhat+cΔ/(pA)，故D度≤3。全部15、七零/八源及自由t²V保，不称Γ非零空。整J0恢复/χ0纯后继根已核待逐条推；旧资源尾冻结，其它分拆及普通ISP开放。"
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029/4031/4032整Γ0仅C58普通必要覆盖，14记录全成且无失败尾；新全部字段/原重数FIRST静态准备。4033一般Γ非零x/γ/D、真LB/N2低次源已成。现[4034整个J0边界的原两参数与首一PB三次](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)保完整P0/J0/Δ差，旧两头cover付Γ、真Δ恢复K=BH4/(2yR2)且D自由，χ=−2J3/(yR2)只依x；真实P2/3恢复V仿射D，Q3/5x−4头未倒。系数环仅反c,y,B,R2,3x−2，无x/g/χ/D逆。全部15/八真来源保，PB真首一三次，N2和三mean D度≤2，其它P/N≤3；整J0仍未称空。J0/χ0十阶常数adj纯排除根已核待推；其余分拆与普通ISP开放，所有旧资源尾冻结。"
     ]
   ],
-  "indexEntry": "- **纯原恢复／Gamma 非零的三参数模型与两个低次真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md)。不反x的x/gamma/D完整恢复保全部P0/Delta/奇偶/P2差；真实PB/NB/EB组合对K线性且带准确f/P1误差，完整N2平方系数保cDelta/(pA)并给D度≤3。未付新头、未称空，0数学执行。",
+  "indexEntry": "- **纯普通恢复／整个 J0 边界与首一 PB 三次** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)。P0/J0/Delta全差保真实D自由，K和chi仅依x，P2恢复仿射V；只除c,y,B,R2,3x−2，PB对D真首一三次，N2/mean度≤2。保x/chi/D等零面与自由二次，未称J0空，0数学执行。",
   "logLines": [
-    "4033纯稿7623712be7e1c95b6a4c475a922ef311ec8eee32/9970B/402拆行/SHA2563909c2c100d6a4769b506262290ee134baced5800bc9243e94e152385b8a51ca根全文核；0程序/导入/试跑。",
-    "Γ=c²(2xg−9A)+2gf给γ=Γ/c²参数及全部四坐标f差；真Δ保2pAJ0D后仅除已付AΓ恢复K，原P2/3用c(v−p)恢复V。支撑仅cγPγAγLγ，不借Γ0的x/g/R2或倒J0/D头。",
-    "根从完整epsilon³×delta²乘法独立核PB、EB与NB的三条原迹，重展LB的w²/wt消项和epsilon→f/P1符号，又以D−1展开其真实K系数；该头未付。全部15和8真实剩余源保留。",
-    "完整N2的T1平方与回项保，根直接核Rtilde−Rhat=c[(2px−A)χ+Lo]=cΔ/(pA)，恢复后N2 D度≤3。仅新原输入，未运行新FIRST或称Γ非零闭，C58整字段与J0后继继续。"
+    "4034纯稿653560e9ec8a8ad5de58227378e047949e311f86/8837B/375拆行/SHA256ccd73030bf2a97a3f437c7e4f26b88975e791e29f994bf820f6c84062cc406aa根全文核；0程序/导入/试跑。",
+    "根从P0/J0定义重推四坐标完整误差、Γ−c²R2=9c²J0+2gf与v−p=c(3x−2)+2J0；已刊两头cover和4016/4020实际普通排除分别付Γ与v−p，不迁一般单头。",
+    "真Δ保2pAJ0D；根逐式核Ho/Lo、H4四次全系数及H4+cgR2=4cJ3，恢复K=BH4/(2yR2)、χ=−2J3/(yR2)，D自由。独立由真实e/k/j/M/s推E_D/c²=−Q3、E_K/c²=−(5x−4)、常数P5全部五次系数与等价未展开式。",
+    "PB的w²校正仅D≤2故真实三次头1；完整N2平方及Delta误差给D≤2，三mean亦≤2，八源全部保。只用c,y,B,R2,3x−2旧支持，未倒x/chi/D/新头；没有新FIRST或整J0空性结论。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md",
-      "blob": "7623712be7e1c95b6a4c475a922ef311ec8eee32",
-      "sha256": "3909c2c100d6a4769b506262290ee134baced5800bc9243e94e152385b8a51ca"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md",
+      "blob": "653560e9ec8a8ad5de58227378e047949e311f86",
+      "sha256": "ccd73030bf2a97a3f437c7e4f26b88975e791e29f994bf820f6c84062cc406aa"
     }
   ]
 }
