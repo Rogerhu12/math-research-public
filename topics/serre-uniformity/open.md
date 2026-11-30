@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[完整open前态](open-archive-2026-11-30-before-complete-Pade-short-matrix.md)保全本次压缩前全部原式、边界、来源及运行记录。
+
 [完整open前态](open-archive-2026-11-30-before-critical-analytic-finite-part.md)保全本次压缩前全部原式、边界、来源及运行记录。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
@@ -57,6 +59,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 新扭迹/自然三临界/Gaussian/PL的run与hash见HANDOFF及各outcome；均DONE不重跑，p131,t9真实自然D/p0和p1019旧两行相容保留。一般SS互素已被p743真Fp点否定。一般D/U和n/B无界，四M_d不能代全部E；R1485只排四个二挠平移j，B₁=1不得套非整EDS。R1412满预算/R1415不足、外Selmer与中间门区分及JKP/Zhang撤回保持。
 
 ## O1：原两jet及真实p进位
+
+[R1568](results/R1568-original-two-isogeny-adjoint-and-complete-Pade-source-short-matrix.md)原全部S_j经三条实际二边与带分歧留数，等于g个指定母矩配同一(2g−2)×g底域矩阵。U_d=−36/(−16)^g Tr[z^(1−g)W_d/(z+32)]为deg≤g−1，多项式系数仅三次Newton；v0迹真消、v1母端值保。原已知低段E必须在像内，至少g−2条左核约束；未把维数或有限probe代统一失配。
 
 [新R1565四行有限结果](notes/2026-11-30-original-two-isogeny-four-row-probe-outcome.md)：run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e，固定九素原四行及独立母三行均rank2/aug3；p71必须K″行。窗口已DONE不扩扫，继续母三行一般det；不把有限失配推广全p或四行rank代母rank。
 
@@ -138,9 +142,9 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 [R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)同一整有界χ的scalar运输给u_b=z u_F、ν_F=−z²ν_b/b²；原good fine节点使三个CM仅simple并锁准确系数，literal H0由T_F(0)=0消。真靶Tate/holomorphic迹给∞极≤m−1，完整proper部的分母rA²次数p。余多项式正侧属V+，负侧只剩原𝔠一维商；whole仍须保V/V_M和原末配对。
 
-[R1546](results/R1546-original-pure-normal-supersingular-first-p-principal-parts.md)同一pure格的全部normal逐层先界极，再由N=p−2无纯像及N=p−1/p比例2/1锁T₁的SS二阶/简单极；两物理系数保实际B_s、L_s、θ_s及字面H(B_s(0))/p。正kA、全部Weil/六标记、whole只改V_M与I/pI保，CM/cusp/regular/最后配对未付。
+[R1546](results/R1546-original-pure-normal-supersingular-first-p-principal-parts.md)原非CM两阶/简单PP及pure极化比例2/1已付；字面H0、实际B_s/L_s/θ_s与全Weil/六标记保于原文和完整前态。whole仅改V_M，CM/尖及原I末配对仍保。
 
-[R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)原pure格P/p²P经同一ordinary trace单射；完整首中心V=bk[B]≤n⊕ker c，正kA不删。真根点比、Weil/六层返回给首p Hecke源−2Sℓ，字面H乘子吸尽该源，成weight 2p+2 ordinary截面；Teich因子锁原Jacobian递推。whole-MW允许首p改动精确为原饱和M的V_M，非全部环境V。SS/CM/尖点极部、fixed-P及I/pI末行仍OPEN。
+[R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)同一pure格经ordinary trace单射，首中心仍含正kA；实际weight2p+2 Hecke/Teich/Hasse与全部全局界保于原文及完整前态。whole首p仅V_M非环境V，不能用ordinary替原I/pI。
 
 R1511 两分量首p主部、actual CM H/p/b₁/Λ₀及display首高共振保持；R1477 true top v_N、R1473未改β参考κ₀和old u_N的不同来源不可合并或选零。R1516已付实际base/η列，R1491完整Vélu的核/O主部始终带回。
 

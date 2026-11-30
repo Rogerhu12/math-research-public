@@ -344,3 +344,11 @@
 - 总摘要hash 2cbdcd5b071dc9b03a90674d584b6c64ab38e25762290e7c89caa5a120b30766；不存可重算raw/artifact；此新窗口DONE，不重跑或扩扫。
 - 继续一般母3×3行列式、R1568全S_j与原低段；有限失配不作统一结论，O0–O6仍OPEN。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:54:44 UTC读99515210dc6a6f3d91752c9c5b605c1ab9b42073，完整compare无两README/本题变化；终端unavailable按根8小文本非force。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1568全部原S行的实际二同源短矩阵
+
+- 三实际边与反射平均给同一全部S_j，源靶微分比及每个1/2/3分歧指数均在原留数中保持。
+- 迹在v0真消而v1原CM母端值保；三次Newton给全部U_d系数及deg≤g−1，不选Frob根。
+- 原固定低段E及ΛS=E落入(2g−2)×g同一矩阵，g−2左核只是必要条件，不当统一矛盾。
+- root逐式核全部比例/次数/端点/负指数与R1502；继续三D列一般det、指定母矩和完整P3。
+- 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:56:22 UTC读2543559c8f3c9137f844f5d13c5c6aae3dd54984，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
