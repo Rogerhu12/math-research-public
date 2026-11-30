@@ -108,7 +108,7 @@ root于2026-11-30T13:58:17.040225+00:00在公共Actions临时partial sparse clon
 - **149原全域入口。** R1180 η=0同场两帽/五图/全角/全t，真实outward区间三层FIFO全余盒继承；90000+410000+1500000细分、2400+5400+10200s不减，查r=.93/.917/.877六判据。star失败只拒该心；.877曲率真败才否.1D。全源参/原控制/输出定义在149 complete-delivery，待真run/PID，不借未决称证。
 <!--run149-r1180-full-signed-tube-interval-->149 [实测](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json) 双README真pull 09d894ebf7527bbd9e69f31d290b17b311cc27d6
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 54dfb210878a8d80fcea8be9610657f5beec91d7
-<!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull faada61d5a5d5e74849796dc03ccb0df835f50dd
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 21ea428296b7c85067dcb2a892e9c73e48656996
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 421e48ef5c77a0b06ad0deac64b131bf08d1edb1
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull dd8e7d413c53ac287e623d336436d12198d96bd3
+<!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 4f24d11a9a4cfdd400f88fe927af080f87db68eb
