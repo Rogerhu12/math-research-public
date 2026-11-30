@@ -602,3 +602,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原 Gaussian Miller 读数的四 CM 点式与完整支撑**：split-only 整 Hecke 投影保整个原块；u=Norm(Ψℓ(jx))/conjNorm。两个137素位的水平与垂直贡献均严格为零；剩余 Gaussian 指数为真有号水平交。marked multiplier 导子 c_i 保全部 p/H 增长，c|ℓc_i 且4rNp²|49dc²−t²。完整 order-p 余值乘积仍须无穷非零。 [完整证明](results/R1082-four-cm-values-complete-miller-support.md)。
+
+
+**R1082：Miller 四点式的两个实际 conductor-four 标记**：32|a 下平移±1/4的 primitive form 判别式16D，完整 M-pair multiplier order 精确为 Z+4O_K；H₄(K)=H(K)Q(i)。D=−7 的两真实 j 值在 Q(√7)，±移具有相反χ−4 genus标签；−7d 保全类群，后续Hecke导子依实际项增长。此标签尚不决定完整余值非零。 [完整证明](results/R1082-actual-conductor-four-cm-markings.md)。
