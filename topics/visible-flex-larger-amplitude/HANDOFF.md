@@ -62,9 +62,9 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 - **144同g修复后继。** [全部源参/预算](computations/run144-thick-dwell-spatial-spheres-delivery.json)和新workflow/request普通main触发；仅scan返回maxima/sections/hits/count四项及observer真实run_n，原142源身份保留。3家原18训练/9冻结+9refit/207相/21整网，全部设置与初g不变，无额外准入；实际run/PID及数值待原回报。
 
 - **145同g修复后继。** [全部源参/预算](computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json)和新workflow/request普通main触发；仅调用处取原packet[optimization]内容再挂tag，解除重复键，原143全部文件不改。3家原18/9+9/207/21、初g/物理逆/几何与预算不变，无额外准入；实际run/PID及数值待原回报。
-<!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull a8d8b8845eead589bef66a5ff0b7686b18f41840
 <!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 0660ce6be887eee1844d98aaf64b9d0ad8d8c051
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 9e46cd59d22baf41350a4d3fa71e03249250d70c
 <!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull a73ac59b065397c8624278600b28ce5e4a8ff017
 <!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull 6843cff361cf2fe409da56c5d7d70a26b93dae51
 <!--run145-r1152-moving-parallel-callback-repair-cap-and-rim-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json) 双README真pull 864654acc87c478b265a6f1e5344cfe84bd62fb2
+<!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull b413940e63cd1e493d5944251f659bd7fe061ece
