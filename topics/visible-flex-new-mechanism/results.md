@@ -497,3 +497,7 @@
 ## R935：真实两硬口之间的完整材料路径必要式
 
 [完整推导](results/R935-hard-port-lengths-on-the-circumference-protected-material.md)把同一固定M化成正交形式，按Clairaut参数给真实端点角漂移与全部路径长度，得到仅用相对Gram上界的空间弦必要式；精确等距时另有端切向和reach的转角预算。公开首测采用两套正径积分和真非圆/折圆端点完整框，保有限最坏证据；没有把浮点积分差当严格排除，也不以此阻塞全空间求解。
+
+## R938：单个周期场与完整右端六个位姿条件
+
+[完整推导](results/R938-integrated-Codazzi-fields-with-both-hard-end-curvature-moments.md)精确积分两条Codazzi，逐Fourier模用两个内支矩校正真右端曲率迹，全部矩非退化由原Enneper开领严格保证。Gauss残差为零时，一个角上的六个位姿条件即闭合整个右硬圈；另给残差、锚点和姿态校正后的全径角Gram上界。真实首算采用新双网共同下降，完整36列及后续16整壳列共同纳入两张网，再由原四观察接受。本次只派单场世界；已运行双场46330811423继续原输入，不重复启动旧单场请求。
