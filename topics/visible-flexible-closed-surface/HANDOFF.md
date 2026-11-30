@@ -32,7 +32,7 @@ root真实32/12全XYZ在18f69b03材料图和同g下，接受9ac2be54→66d78272�
 
 当前正常partial/sparse clones：/tmp/visible-3f95-clones/{public,private}。10:14重新clone并真pull：public386e427cfb233a50e79c44f72b8ae28f038e0d29、privatedcf19697ba9e402f54bed9797ac9de137f8b7c65；三README hash全不变。持久小源码/checkpoints在/workspace/scratch/3f95e8cefdcd；/tmp及/home会重置，不把可重算大阵常存workspace挤盘。
 
-最新根直接读的双partial/sparse clone+literal pull：**11:01:36 UTC public1e5649ddb00cb13fdd7e86830f894222ba064be7，private5e94c5a682593efc96858ca181754abe4f1426cc**；两仓pull均正常退出且三README逐blob核不变后才允许单独推送，任一失败即退出。精确私QUEUE仍本会话进行中。下次最迟**12:01 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
+最新根直接读的双partial/sparse clone+literal pull：**11:06:05 UTC publicffb637c47026add7911edd4c5c02a4f84c05e33a，private149d7a239161a837ed89fc726fe03a39c9c0173d**；两仓pull均正常退出且三README逐blob核不变后才允许单独推送，任一失败即退出。精确私QUEUE仍本会话进行中。下次最迟**12:06 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异；先pull再推，非快进立刻pull --rebase再推至成功。令牌只瞬时命令。H<10KB、md<100KB、topic<200MB，不写根LOG；§15可再生数组/mesh/完整证/Actions输出不入Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存回执已7ac1c25c删除。新代理遵§16。继续实际任务。
 

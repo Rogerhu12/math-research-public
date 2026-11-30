@@ -507,3 +507,5 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 本地推送前或非快进后的实际双库pull --rebase：2026-11-30T10:32:38.129078+00:00 public 0992f83094d9926f3a850ab18f54d000e60b509c、private 71caa1599dc0e26611dc15b6243e601dc5ba363d；三README仍当前已读准确blob，根读精确私QUEUE本题仍进行中。重施本地文本后再推，不force。
 
 严格双pull均正常退出、三README读取成功：2026-11-30T11:01:36.128046+00:00 public 1e5649ddb00cb13fdd7e86830f894222ba064be7、private 5e94c5a682593efc96858ca181754abe4f1426cc；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+严格双pull均正常退出、三README读取成功：2026-11-30T11:06:05.676064+00:00 public ffb637c47026add7911edd4c5c02a4f84c05e33a、private 149d7a239161a837ed89fc726fe03a39c9c0173d；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
