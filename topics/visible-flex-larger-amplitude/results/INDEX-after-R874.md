@@ -239,3 +239,5 @@
 - Run138: 三Gram最坏双谱全原网交换与全实正负步长；完整[请求](../computations/run138-full-grid-spectral-minimax-request.json)，实际结果待原任务。
 
 - [R1112](R1112-an-exact-spatial-turn-budget-separates-intrinsic-reserve-from-angular-and-mixed-curvature-costs.md): 完整全空间Fermi/GC给精确(A²+B²)′=2D−2V−2M，真角分布V与混曲率M均非负；非分离内禀D并非免费幅度。真R=2球面Bishop参考V=D全部消耗，给固定gnomonic ellipse/全圈嵌入带及D≥128π²/84375的实际解析下界。初球面mouth A=∮kg，须另付真实完整SO3/平移/两jet回归；必要预算非闭帽存在或1e−6障碍。
+
+- [R1117](R1117-a-symmetric-nonlinear-Cauchy-system-solves-the-entire-first-negative-protector-through-its-second-parabolic-circle.md): 真实对称双曲系统以原不除零变量付入口W/u有限jets和差能量，过第一完整>.64负K肩及第二简单抛物圈；末−W/[2(u*−u)]耗散和1/a正跟踪均明证。小相同一闭体上三Gram全该分量、两真cup、后肩全guu/gsu/面积同付，控制移至第二ramp。全相仅固定正宽精确入口及真实整体面积比较/管>.2225，不把不同字段拼成宏相整肩解。
