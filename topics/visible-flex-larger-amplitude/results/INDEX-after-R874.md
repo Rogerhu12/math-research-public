@@ -27,3 +27,5 @@
 - [12份R766完整可逆列表示](../notes/2026-11-30-twelve-r766-complete-row-column-identities.json)：300原相行及全原始字节可恢复；原失败数值照旧。
 
 - [Run135完整原预算整数幂修复](../computations/run135-concave-grip-and-cartesian-closed-torus-delivery.json)：完整4×3层60报84网；只修底数dtype，原128历史原件保留。
+
+- [Run125完整官方终态与真实归一化半径](../notes/2026-11-29-run125-two-height-spheres-official-terminal-and-normalized-radii.json)：原全预算齐；normal有限几何部分过线，三家固定g仍失败。

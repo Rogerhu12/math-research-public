@@ -95,3 +95,9 @@ Run132的17科学件、10控制、完整request/parameters/delivery已逐文件�
 128的两forward原note已返ValueError: Integers to negative integer powers are not allowed.，不能称数值拒绝。135保原七科学模块内容（六不变、geometry唯一非平凡power行dtype提升）、完整原参数和四家三层、native10/18/35及独立doubled19/35/69、14真材料chart、60全报84整网；不加probe或缩预算。新几何9998B/700f0ff47a0f8560e6b7bbf40141eb9bb4cf6766位于隔离run135_geometry，原de170815几何原路径不改。root已整读变化前后、全部新supervisor/adapter/workflow/request，原共同闭包此前整读；全科学source冻结后实际新PYTHONPATH，旧同名文件不在新worktree。通过真实ordinary main提交触发4独立作业；实际run/首读/PID/退出待原记录，未返不冒成功。
 
 本条公共Actions真实CLI pull于2026-11-30T00:32:36.326882+00:00至777f9c911d182456f509c7445c7783cfff4a2e54后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 run125-official-terminal-and-real-normalized-radii — Astra-larger-e4e2a2bf-20261126
+
+125三家全部原预算真实返回且science exit0：18训练、9不变冻结+9固定g独立refit、207相21整网。末relative g flux/balanced/normal=.0535432377/.0622700055/.0687393423均失败；仅normal有限法弦和II按整初像D上界9.676848200835243得归一化.0300430307/.0300678013。原Dmesh9.5973362、held/D .22758、grip/D .20839和有限PL全E3分别保；全连续reach与全部完成标准未付。原normal末系数未公开，不能从哈希重构或由132反填。此前publication58末条仅因199999474+14636超题容量未推；本条在完整数据可逆表示后正常提交。
+
+本条公共Actions真实CLI pull于2026-11-30T00:34:05.610208+00:00至6c2c195aeb5361ac4214b43868f87264a8980bf3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

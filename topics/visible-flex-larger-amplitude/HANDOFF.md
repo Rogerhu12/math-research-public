@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T00:32:36.326882+00:00在公共Actions临时partial sparse clone真实git pull --rebase至777f9c911d182456f509c7445c7783cfff4a2e54，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T00:34:05.610208+00:00在公共Actions临时partial sparse clone真实git pull --rebase至6c2c195aeb5361ac4214b43868f87264a8980bf3，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -29,10 +29,7 @@ root于2026-11-30T00:32:36.326882+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
 
-- **125。** source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856已23:02:18Z官方success；18阶段、9冻结+9原g refit、207相21整网齐，3 science exit0。末g flux/balanced/normal=.0535432/.0622700/.0687393。仅normal有限反法弦/II用D上界9.6768482仍得.0300430/.0300678；连续空间与1e−6均未付。原终态13526B/Git9c1d549e41a3e2cc1a86054088d5612e0f4ab212待刊。126/127未跑因各具体域冲突；129/130独立prepared。
-<!--run125-two-height-finite-static-spheres-normal-budget-->125 [实测](notes/run125-two-height-finite-static-spheres-normal-budget-46314558856-1.json) 双README真pull 105959aa7aed8521706521bb63b439b57466096a
-<!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull ce4a0297edb72f142514ead6b7ff590ff2b51ed5
-<!--run125-two-height-finite-static-spheres-balanced-disk-->125 [实测](notes/run125-two-height-finite-static-spheres-balanced-disk-46314558856-1.json) 双README真pull 351654850c0f849bcb4817747aece329331a0c93
+- **125。** source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856官方23:02:18Z success；[完整终态](notes/2026-11-29-run125-two-height-spheres-official-terminal-and-normalized-radii.json)保18训练、9冻结+9原g refit、207相21网和3 science exit0。末g三家=.0535432/.0622700/.0687393，全部失1e−6。normal有限法弦/II用D上界9.6768482得.0300430/.0300678，连续全管未证；原末系数仅身份返，132独立重建不冒同SHA。126/127具体冲突未跑，129/130独立prepared。
 
 - **128/132/135。** 128 source eb072389ea2317712b00db422d63def2e1f55a94/run46321068599：两forward原note实返整数负幂ValueError、0/15报0/21网，各reverse仍以官方为准。135本条保全部4家3层60报84网原预算，仅Jet非平凡幂底数升含float64；新隔离geometry路径，旧128原件不动。132 source328f4ba7a1365c743259695742b4ffd407b3d2be/run46324843741/1三job141541131757/141541132067/141541132078实起，PID/数值待原note；各独立原预算重建F0固定其g0，18/9+9/207/21全保。134/136、131、133完整prepared未跑；133自由末slab，旧R1058正K符号冲突不跨新输入。
 <!--run128-concave-grip-and-cartesian-closed-torus-standard-forward-->128 [实测](notes/run128-concave-grip-and-cartesian-closed-torus-standard-forward-46321068599-1.json) 双README真pull 328f4ba7a1365c743259695742b4ffd407b3d2be
