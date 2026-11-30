@@ -51,3 +51,4 @@ class RegularDiskMetric:
         return (sol.y[:,-1]/self.radius).tolist()
 
 FIXED_W020=RegularDiskMetric.read(HERE/"regular_cap_w020.json","94004eeae4fa874fbe191d1bfe702656328f95e3254375e1688894580e777f96")
+FIXED_W030=RegularDiskMetric.read(HERE/"regular_cap_w030.json","c756708ab27a099a4c8576b3c1182aa7fbd1775af59e11ffffacdf14b12a9969")
