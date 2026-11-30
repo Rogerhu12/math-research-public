@@ -156,19 +156,56 @@ def exact_repair(models,guard,work,rows,c):
     return (c["repair"]["choice"],x,new,g),old
 
 
-def guarded_trial(models,x,jets,old,guard,guard_jets,d):
+def guarded_trial(models,x,jets,old,guard,guard_jets,d,refine_wall=False):
     changes=[quad.delta_jets(m,d) for m in models]
     lines=[quad.coefficients(m,j,v) for m,j,v in zip(models,jets,changes,strict=True)]
     extra=quad.delta_jets(guard,d)
-    for alpha in quad.line_candidates(lines,[v["gram"] for v in old]):
+    old_peak=[v["gram"] for v in old]
+    def measure(alpha):
         predicted=fixed.observation(guard,[v+alpha*dv for v,dv in zip(guard_jets,extra,strict=True)])
-        if not shape(predicted):continue
+        if not shape(predicted):return None,"guard",predicted["K"]
         y=x+alpha*d
         new=observed(models,y);g=fixed.observation(guard,fixed.physical(guard,y))
-        if shape(g) and acceptable(new,old):
-            exact=[float(fixed.op(p+alpha*(v+alpha*q)).max()) for p,v,q in lines]
-            if max(abs(v-k["gram"]) for v,k in zip(exact,new,strict=True))>1e-12:raise ArithmeticError("Changed true nonlinear continuation")
-            return max(q["gram"] for q in new),alpha,y,new,g
+        if not shape(g):return None,"guard",g["K"]
+        if not acceptable(new,old):
+            why="shape" if any(v["violation"] for v in new) else "gram"
+            return None,why,max(v["K"] for v in new)
+        exact=[float(fixed.op(c+alpha*(v+alpha*q)).max()) for c,v,q in lines]
+        if max(abs(v-k["gram"]) for v,k in zip(exact,new,strict=True))>1e-12:raise ArithmeticError("Changed true nonlinear continuation")
+        return (max(q["gram"] for q in new),alpha,y,new,g),"accepted",g["K"]
+    points=quad.line_candidates(lines,old_peak)
+    if refine_wall:
+        def rank(a):
+            return max(float(fixed.op(c+a*(v+a*q)).max())/p for (c,v,q),p in zip(lines,old_peak,strict=True))
+        for a in (1.125,1.25,1.5,2.):
+            if rank(a)<1.-quad.GAIN:points.append(a)
+        points=sorted(set(points),key=rank)
+    rejected=[]
+    for alpha in points:
+        trial,reason,k=measure(alpha)
+        if trial is None:
+            if reason in ("guard","shape"):rejected.append((alpha,reason,k))
+            continue
+        if not refine_wall:return trial
+        better=[v for v in rejected if v[0]>alpha and rank(v[0])<rank(alpha)]
+        if not better:return trial
+        right,why,curvature=min(better,key=lambda v:v[0]);left=alpha
+        best=trial;best_score=rank(alpha);trace=[]
+        # A sign-preserving bracket produces actual intermediate candidates.
+        # No monotonicity of the principal curvatures or global feasibility
+        # follows from these finite evaluations; every chosen field is rechecked.
+        for _ in range(8):
+            t=(left+right)/2
+            test,status,kk=measure(t)
+            trace.append([t,status,kk])
+            if test is None:right=t
+            else:
+                left=t
+                score=rank(t)
+                if score<best_score:best,best_score=test,score
+        source.emit("actual_nine_grid_geometric_line_bracket",accepted_seed=alpha,rejected_at=min(better,key=lambda v:v[0])[0],
+                    rejected_by=why,rejected_K=curvature,trials=trace,selected=best[1],selected_relative_peak=best_score)
+        return best
     return None
 
 
@@ -316,7 +353,7 @@ def run(o):
                                                  CAP,chosen[0][1],controls(),relief,anchored=anchored,extra_seeds=extra)
                 source.emit("actual_independent_latitude_displacement",field=history[-1]["field"],method=label,**record)
                 if direction is not None:
-                    trial=guarded_trial(all_models,x,all_jets,all_old,guard,guard_jets,direction)
+                    trial=guarded_trial(all_models,x,all_jets,all_old,guard,guard_jets,direction,refine_wall=o.bracket_wall)
                     if trial:choices.append((*trial,label))
         else:
             for label,d in tail.candidate_directions(models,jets,old,windows,priced=True,material_cone=True,
@@ -352,5 +389,6 @@ if __name__=="__main__":
     p.add_argument("--latitude-sha")
     p.add_argument("--tangent-majorant",action="store_true")
     p.add_argument("--material-hotspots",action="store_true")
+    p.add_argument("--bracket-wall",action="store_true")
     p.add_argument("--steps",type=int,default=4)
     run(p.parse_args())
