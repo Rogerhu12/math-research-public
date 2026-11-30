@@ -410,3 +410,9 @@ H21完整九件图d12518c5340d8cd02bebafe2cbaf33f28c9273e3按实际48和两真�
 [全盘双Dirichlet正文](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)新增整硬边通量：连续k_b=sup|F+J₀T|/|F−J₀T|<1，在正则Jordan边界给全自由盘单射及畸变K_b=(1+k_b)/(1−k_b)；真实正球面积密度界a_±给min(1,a_−/K_b)g≤Y*e≤max(1,a_+K_b)g。已从原论文和复函数绕数完整证明，非凸投影边亦可。原真实缝六迹条件照用。
 
 同一双Dirichlet变化δL给完整边界通量变化；离散刚度/鞋带恒等式直接给实际空间方向，但有限节点通量比不代表连续上界，有限能量上估不能作排除。C后继保持真C13及其运行末态，继续实际消除全部三Gram与原上肩曲率峰。
+
+## 2026-11-30 17:36:28 UTC｜R935：完整高度与支撑单根证明
+
+[真实高度、水平支撑和单个周长根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)以两个真正空间标量h,z构造非平面闭纬圈，单个水平常量严格单调根给G=D²；其余E=h_s²+W²+V²、F=DV和两支速率/整周角移/两端迹均保留。不是逐点挑根后就授整肩。
+
+对实际原形添加u(y)n并重定弧长，完整u_y/u_yy、真实位置变分及角原函数二阶量仅用六迹；整圈分部消去三阶。原XYZ在支撑角的Fourier矩的两径阶也给出无隐藏三导公式。正投影、正根导数/速度及端窗的条件明确，过渡段全部三Gram和两翼完整几何继续实测。直接供H20/H21真实末态的非平面空间构造，不另立诊断前置。
