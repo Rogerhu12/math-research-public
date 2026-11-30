@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整K0／全Q[n]双首一四元模型、全三十二列及唯一PID支持目标** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-K-zero-global-polynomial-free-four-and-whole-thirty-two-column-PID-static-target.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-K-zero-global-polynomial-free-four-and-whole-thirty-two-column-PID-static-target.md)。完整新坐标误差、八原源正乘和实际J/三角/三邻支持付款；完整PID商实际长度δ后唯一S^δ，保全n厚度。纯证明及静态方案，尚未新FIRST。
+
 - **unit211／真实J_B支付行值与三原mean的整个等行值面排除** — [R150-appendix-unit211-marked-cubic-entire-zero-original-J-B-row-value-units-and-equal-row-value-exclusion-by-three-means.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-J-B-row-value-units-and-equal-row-value-exclusion-by-three-means.md)。同原剪切基J除子先付D_B、p、l，再以完整恢复差、三原mean及U12有限逆闭l=p；仅得下一同K三参相容输入，不称整个Φ0已空。纯手证明。
 
 - **unit311／单基边零且对边可逆图中的整个曲率零面排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-opposite-unit-entire-curvature-zero-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-opposite-unit-entire-curvature-zero-exclusion.md)。真曲率全射影厚度及两权CRT，以原P/N/mean普通给u0/vunit和对称图的p单位；不借uv0单位、不称这些图已空。纯手证明。
