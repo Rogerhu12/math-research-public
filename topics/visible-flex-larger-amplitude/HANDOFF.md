@@ -102,7 +102,6 @@ root于2026-11-30T15:11:22.186106+00:00在公共Actions临时partial sparse clon
 
 - **R1187/150原完整运行。** run46444205787/sourceb0df92a40，cap/joint真实PID2572/2600于14:54:58/14:55:05Z启动，signed原PID尚未返回。每家自身原g固定，全部真实行时间主块右变换保持原物理阻尼/线搜，Krylov128–256；全18训练/9冻结/9refit、207相/21网不减。原第一whole与实际退出仍待，源码等价不冒收敛。
 
-<!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 32d11ad85f57881c9d9a8a5f8245f8806e561941
 <!--run150-r1165-temporal-block-joint-cartesian-->150 [实测](notes/run150-r1165-temporal-block-joint-cartesian-46444205787-1.json) 双README真pull f9028eda6851864a79ec5771acc9b12a9fc75cbb
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 6ff60485036c58213f102bc4b37e5f8ea4fe6d01
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 9c6a066277d3a462ad4de05fa2832304f4cad1ec
@@ -113,3 +112,4 @@ root于2026-11-30T15:11:22.186106+00:00在公共Actions临时partial sparse clon
 - **R1190。** 同R1176 g真Uλ+Vλ+H_v=.98实体、两完整λcap=.01帽，面积窄端<A0−3.8t²/宽端>125>A0、严格增根；整全相.94管/握>2/held1.92/δE>0。相对端帽Moser付同一材料det=1，余两个伸缩/剪切仍欠。全area/六jet/有限flow三源已刊未执行，数值残差不得冒exact。
 
 - **R1192。** R1190原终负Gauss量<1.34而原g为(1.83,1.972)，纯重标不能趋零（无ppm下界）。真实固定有限高频轴势+原面积根在全相.94管/帽/握/held/逐点det下，终负量可跨[1.34,2.06]并取原值，正量由GB同配。全时曲率分布/全trace-free metric仍未付；未指定数值m。
+<!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 714924d944b7cd5e4461ab30b4274d25c6fcef5e
