@@ -2,13 +2,15 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-Miller-complete-spectrum.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-30-before-connected-three-preimages.md)逐字保全部旧公式、来源、运行 pins、零支及历史链；[HANDOFF](HANDOFF.md)记同步。已登记项不重算，以下压缩不撤任何条件。
 
 ## 原最低型：准确未付入口
 
 [R1063](results/R1063-original-Hecke-and-Hodge-graph-annihilator-family.md)已付全Hecke消MW与真辛商，最低两jet单位仍开；[R1058](results/R1058-original-Cartier-resonance-and-complete-lowest-residue-source.md)已付完整全根留数与最多七阶jet，其实际非零仍开。R1045/47的本原与共同零重数不代最低单位；R1057只关闭原X₁指定47深盘，不代full47或一般p。R1018–56全部原尺度、forcing、矩阵、旧来源和精确公式逐字保于[此前open](open-archive-2026-11-27-before-local-QC.md)，不重算已登记项。
 
 ## O0：完整一般 p；原规范来源与实际未付门
+
+[R1448](results/R1448-original-connected-three-preimage-norms-at-the-same-Tate-cusp.md)在同一原Z位以三同源图锁唯一p挠原像Q_c=V_u+D和真实Frey连通二标记c；j(F)t(D)^6给[t(D)]=[2/p]。先在特征零去极再作µ3平均，付非连通M_(p−2;jk)=M_(p−3;jk)=0和完整两行3M_(p−2;cj)=−2H₁+8n[2]、3M_(p−3;cj)=−2H₂−8nH₁+8n²[2]。原权3反向六位临界det已付，权2此证明仍缺号。固定Mordell H₁/H₂由满导子p的Robert指数生成非零，H₂=ρ_p C_−2且ρ_p≠0；同尖h=3nν给实际跨行(QM.5)，所有全球比例/本位零与τ0保留。
 
 [R1445](results/R1445-fixed-rational-CM-quasiperiod-slope-and-Frey-self-reciprocity.md)以固定α核的全部留数及α/αbar交换付有理L_d=cα/(α−αbar)，真CM作用于V=D^(p−2)X给V∘α−αV=Hα^p，从而b₀(A)=L_d、b₀(F)=L_d+κC_A。原L列准确由ζ−L_dt的两个半周期系数读取。同Frey低/高包在每Z位共经同一一维标记商，完整六位迹给self行(C4)；H_A本位零即迫H_F零，κ非零至多一个候选(C5)。二挠分布(C6)完整解释最高κ^(2r)项恒相消；不把固定有理斜率、次数界或候选有限代实际κ排除，τ0/本位零全保。
 
@@ -18,26 +20,7 @@
 
 [R1439](results/R1439-original-twelve-preimage-virtual-units-and-complete-critical-reciprocity.md)对同一12个W+t构造全p虚a_t=h_t(−pW)/h_t(W)及实际Mordell挠差包。2/3/d真好模型、全G0十二位、外字符先逆再Frob与τ/Γ号均付，得五型τ·(A)=0；Kη的12简单极/零轨排固定W的特征零零值，不代指定Fp读数。反向τΣB_j*/ξ_j=0精确为τ[s^p]G(s)C(2s)，G=(X²+2X−2)/(YY(2s))全保；原MT.2是τ[s^p]C(s)。纯半权有理核、[2]/π的α^(p+1)Norm均付。五行共同零及τ0整支仍待；继续互补高权两虚单位以消τ前提。
 
-
-本节R1003–1420的全部公式、来源、运行pins和边界逐字沿[本轮前态](open-archive-2026-11-29-before-lame-determinants.md)。一般D/U、n/B没有上界；固定四M_d真模6p/EDS双向不能代O0全覆盖。B_m=1 iff m1，指标下界/密度不给反向界；旧已登记窗口不重算。
-
-R1378仅排同指标c0；R1379变化r的c0须r²≫p²log max(p,r)、两分母及非单位，全部其它c/Wieferich/变化域保。R1387 c1未歧三除点商dim≫(loglogp)^(1/5)没有变化类群反向界。R1388–93混合3型Frey、负二中心、有限非CM目标与r1/fine6负号保；同指标四域p≡−1(12)，d67/163更−1(24/48)，一般r仅剩原±同余。原K₀ split仅在同指标由R1340排。
-
-R1400同B_((p+1)/3)实际Fermat线/q≫p/√logp；R1402/08/09原Heis保IA、同Bloch线b及真ρ，Bernoulli/local pth不推b非零，高层未付。R1404全商全位最大p幂为s−1、s=v_p log([p+1]G)−1；R1405/06两端Selmer/Sha核、全c≠0非挠与秩已付，中间全球箭头未付，不能从当地提升得全局。原ρ幂的相邻Frobenius恒等仍保全部f和标签。
-
-R1411连通真细模6p/双CM尖与原S允许Runge但统一小高度未付。R1412的¼+¾质量预算恰满，R1414半定向逆范数/二元harmonic范围不扩大，R1415权34高度7/6常数不足。R1416同B_((p+1)/3)非标量质量O_d(p√logp)，余≫p²为Frob_A=±I、q1modp/splitH/全射线；R1417同子集轨≫p/logp，两个K位各半，不假与Fermat线标签独立。
-
-R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保同q双CM、A[p]标量及ord G>r^(2−η)，仅环类全split。R1420同指标c1取β=(p+ζ₃)/√−3零纤维，u=(p²−p+1)/3的本原质量≫p²/loglogp；同q双范数/六单位迫q≳p³及两CM射线全split、线/q≫p/(√logp loglogp)。都未给原分母相反质量界；所有坏位/原始扣除在全文，不能用Chebotarev密度替代。
-
-[R1424](results/R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)的原反圆分χ、导子恰radZ、真实Tate权6vℓZ·N_A(v)、小范数理想全核至9p²/4和liminf logN·loglogp/log²p≥2逐字沿本轮前态。原邻χ/Frob双陪集与AC.6仍按同位物理权读取；p²标量q≥dp⁴/4支及相反N界未付，不从方程数代EDS质量。
-
-[R1426](results/R1426-original-full-adjoint-ray-and-same-generator-local-constraints.md)的DFG strict/flat群、原满sl₂伴随C与独立CM S、同α在N/p双读数、C²=−SχI及模p³真实Tate非齐次向量式逐字沿本轮前态。Kato/Robert对偶的实际权/归一全保，F代替单杯积自动相消；p²标量质量与相反原高度界待，不用群大小代素因子质量。
-
-[R1427](results/R1427-original-isogeny-discriminant-array-and-flat-third-digit.md)：原p+1判别式阵列的增广Kummer群秩p，与固定A及旧四维群独立；旧标量盲点仍须同一T排列。新的W(1)类与旧伴随用同一α、不同权重在同N上读取。原c1真t=s+1与Hensel/θ首项、y^p和y^(p+2)的pth图精确给k#=kF−ηkA：p定位属于原flat⊥，且零 iff s≥2 iff R1404全部原循环商/当地位可p除；原η=±保。最小dual Selmer零使原N的奇异权−6vℓZ B_C唯一决定k#。固定A,p的h经Robert实际单位与深类归一，导子指数p+3；原第三位 c3=Σ_(ℓ|N)(6vℓZ/fℓ)Tr(B_C h(Frob_l))，h各值由固定射线主化元和两槽截断读取。尚未证明此和非零，不能从方程/排列数推EDS质量上界。
-
-[R1429](results/R1429-original-marked-denominator-ray-array-and-high-character-vanishing.md)：原N的每个D位按Tate连通线组成互不交a_C，乘积(Z⁶)；真主式为(Z^{6(p−1)}U_F,C/U_A,SC)=a_C^(p²−1)，包括p处完全相消。在整个R=Cl_(𝔭^(p+3))(D)/p有[a_C]=[(Z⁶)]+c3 r_C，固定深W的r_C为p+1个不同范数一向量。原t2时全部异，t≥3时全部同，正好原全商当地p可除条件。全高特征ρ^j（含quadratic）均消，不需相应普通类群p部消；pro-p射线自由商另付每个非实高W_j至少一份。所有这些固定h_j给同一N标记的齐次式( DR.4 )，各fℓ/位数保真；原Z的实际大小、不同素因子的相干消去仍需消费，方程数不代上界。
-
-[R1431](results/R1431-original-denominator-excludes-simultaneously-zero-half-point-scalars.md)的原双零排除已由R1433严格加强；全D4定向、2p深度、Fermat线质量和原logZ预算仍沿本轮完整前态，不重做。不同指标及剩余标量未由此排除。
+本节R1003–1429及所有一般D/U、变化r、同B分母、射线/类群、原Heis/Kummer、Runge与高度输入逐字保于[本轮前态](open-archive-2026-11-30-before-connected-three-preimages.md)。无界n/B、反向高度及所有单位/Wieferich/变化域仍开。R1412的¼+¾预算恰满，R1415权34常数不足；R1426 full sl₂/Robert配对自动，不能当新障碍；R1427真实flat c3和R1429高角仍未给支持上界。
 
 [R1433](results/R1433-original-denominator-excludes-zero-conjugate-half-scalar.md)已排四域原同指标c12=0，c0及所有单位/椭圆对数任意。一个真根的正位最终消失，全部坏位/p直接付；D4负质量与David复位两端和logZ∼p hhatG矛盾。完整式沿本轮前态。
 
@@ -101,37 +84,11 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 [R1438](results/R1438-original-physical-reference-difference-and-pure-cuspidal-return.md)在遗忘P的真实K_Q以物理t_+核插值/刚化Miller付两个Q-only亚纯系数，物理Weierstrass余式与Honda代表分开。U固定及V_m^U=0使原p e_Vm e_N严格杀两参考差，central次序/e_Z/全部Weil和full-six/κ₄保；零遍及所有极/node主部。完整E_m含PS故不能同消。实际Ω=参考+补偿中纯返回全来自补偿；其全Picard/CM/twister下一p位继续求，不能据Q-only输入反推Ω。
 
-
 [原首共振/Cartier像固定检验](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)已于run46337147785/job141580001401成功：p59/71/83的(h,f)|Γ均秩2；实际(15T2+47T3,45T2+42T3,40T2+9T3)各在imQ且f=42/50/9。全B→B^p保，两路Cartier逐项一致。仅此三p有限证据；统一Γ∩imQ、whole-MW/I/pI和低digits仍待，旧paired/CM窗未重跑。
 
+原raw Cartier/节点res界、固定P有限Picard reader及全部Honda源/靶/KS、pointed与参数札记，完整公式和出处逐字沿[本轮前态](open-archive-2026-11-30-before-connected-three-preimages.md)。原g^p先取H¹/dE再除p，e₀=e/2，靶首p及J_s/actualCM常数不消。R1423只排纯型β并锁CM lift；R1425只付ambient Γ，须原Γ∩imQ及whole-MW/I/pI。R1275/79的两个非齐次Lamé周期、全SS Frob及R1307的−A保；R1394/97同尖余行含j≤3p−1和全部偶j。I/pI不假嵌入R/p，低1…n下一digits、每λ≠0共同根及Hensel商类均待。
 
-[raw Cartier/节点札记](notes/2026-11-30-original-raw-Cartier-coefficient-and-node-residue-bound.md)在原R_full先由finite-flat唯一degree<p代表和Q=0的整个scheme得a♯∈yR_full。跨Weil支γ1/ĉ0共同为κIg，齐次初始形在C=c0不恒零把径向精度提升成a♯/y−κIg∈m^N，N=(p−1)(p²−1)。真实node zw=varpi^t仅需m→(z,w,varpi)，全部整dualizing系数保留；第j项留数阶≥Nj/2−e v_p(j)>Mraw=2(m²+2e0+1)，e0=m(p+1)=e/2。因此这个规范比值不进入原fixed-P的完整下一p窗口；Poincaré off-kernel代表/一般Ω及pλ差仍未被删除。
-
-[固定P下一p完整读取](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)：同一P=(p−1)D0的g^p在M′=a+2e₀+1落立方零理想，二项log给全cochain；先取H¹、dE再除p，权交W读模p²。Bp完整整数五项和两精确截断、不同p提升差p·dE[h]均已付。真Zp平均/norm参数给v=−T♯(Q)^(p−1)、vw=p及完整节点形状；原affine u′=ε(c_sψ♯+p d_s(ψ♯)^(p+2))modp²ε，固定旧c时另有p c0ψ♯。两个标量、原Ω/b-map与整个p²曲线及CM/node运输未求，不得删掉；旧RC primitive和regular收缩的两个p亏项已明列。原Γ∩imQ、I/pI共同根和低位仍开。
-
-
-R1218–1307的实际晶体、双deck、π₀/SS/KS、饱和Hecke整格及whole-MW/原Lie字典全部沿[完整前态](open-archive-2026-11-29-before-CM-norm-phases.md)与各原文。R1233的59/71/83 run/job/source/hash和旧cross不重跑；−6m²、L(r^N)单位与泛型非零不代原指定末CM像。原A≅Λ*、v=xe+qye、R=Aeven/Annq、I=(x₀,y)、R/(I,q²)=W/(η,b₀,b₁)保inactive、κ-socle和全部精度；真正门z₁∉Σ_(j≥2)Wz_j+pI。
-
-R1374完整H̄=C_CM(Lλ−L0)、λ³=3A₁⁶w，I/pI原向量η𝕍−ξ𝕌，L0由整yx₀−x₀y消；没有假嵌入R/p，须每λ≠0指定值及[z₁]非零。R1275/79两真实非齐次Lamé周期、共同H₀、节点Frob和同标记除法全保；不作两齐次解。R1280保原Q权矩及p47反例，不重复恒零猜测。R1307同一a₁=ε∞top、DU=JV、DV=tJU−A、topV1，J只反演deg<degA；非零/非约化块、完整−A及全部残行ε∞⁻¹∂^h(ηDV−ξDU)(1)均保，不能以零谱链替换。
-
-R1316完整L_λ及唯一原CM点主部K_λ、c₁0、λ³单位三角基已付；H̃ω=Kdb/3 exact，原Q伴随保全部SS Frobenius/external λ和极界。全式沿原文/前态，Γ/active/原I/pI末行仍待。
-
-[原ML/Gauss边界](notes/2026-11-29-original-ML-logarithmic-boundary-and-Gauss-carry.md)已证明：β_bd=(u/r)db满足Cβ=β=dh/h，(C(fβ)/β)^p=f−∂^(p−1)f；原Kλ的gλ^pβ=r^(4n+2)Kλ(b^p)db/A²。最后安全Gauss C到h=(p−2)/3，κ_E(f₁DC−CDf₁)=−1−αJ、C(Jω/f₁²)=Q₀²ω/α，deg J=m<p。全部实际参数/极界保真；其它CM/SS/∞项未消，未付原I/pI共同根。
-
-R1394/1397及[同尖札记](notes/2026-11-29-original-cusp-Frobenius-and-finite-Hecke-readout.md)的全公式/来源沿[完整前态](open-archive-2026-11-29-before-transverse-tensor.md)：原∞余行和SS补项未消，三阶Bol必扭χ_p、二阶不扭；同尖ε^(p+1)=1、Q²=U_p²。完整余行含全部j≤3p−1（偶j保留），真I/pI读ε∞(ηa_ev−ξb)，不得假注入R/p或删inactive。固定原λ共同根/指定CM行非零仍待，值零不能微分出新约束。
-
-[原Abel下一p层札记](notes/2026-11-29-original-Abel-next-p-upper-coefficients.md)：同一moving点深π^(3m)，模π^(a+e₀+1)的有限Picard log、全部p分母高尾和饱和对偶给真F(w) modp²次数≤m。高列[z_(q+h)/p]=3^(q+1)A₁²[z_h]/(4(3h+1))，q列由I/pI内L0消；完整一维角及V^p消槽给n+2…q全零。原几何μ3/六标记固定a，原u严格eigen迫v仅1mod3次，所以source已模p准确。临界n+1原二维Ω由下述R1423补齐；1…n下一digits及真共同根商类仍未付，不以假提升或R/p代I/pI。
-
-[首共振周期札记](notes/2026-11-29-original-first-resonant-period-and-critical-high-pole.md)：原[t^(p+1)]T/A=A₁((Q−1)T)(1)，全局Wronskian首carry由同一对数边界锁−A₁²，外系数不多施Frob。有限PD/CM字符将其接回原target，e_(q−1)(DT)=−2A₁((Q−1)T)(1)。临界M_p两维的真实最高系数α=3mγ²A₁^−2((Q−1)T)(1)，两deck同b1定标；原Abel临界槽为λ₀^(−n−1)c^(p−3)(β/2−α)/(m+1)。第二β当时保留，现由[R1423](results/R1423-original-pure-cuspidal-critical-normal-and-next-p-Abel-column.md)的纯型约束补齐；并非使用超出原modp模型的UΨ输入normal或exactness。
-
-R1423给β=0：原full-G小格W[G]Ω泛纤纯V_m，模p JH只W_hi/η；全部Weil分支degree注入保真实M_p，低ω₁的PS商必含三维S₃，故不能出现。实际tame Reynolds下降及CM常数/W交给w*=(1+pa₁)w modp²。真I/pI中[z_(n+1)/p]=−ε_pol ε_∞^−1 3^(n+1)A₁ C_CM·((Q−1)𝕋)(1)，原两状态读成(t_spη+ξ)𝕌(1)−(η+ξ)𝕍(1)。全部inactive保留；该行非零、低1…n digits及其共同根处Hensel商类仍未付，不由L0=0代替。
-
-
-[R1425](results/R1425-original-critical-period-independent-on-complete-contact-kernel.md)已统一排新critical行只是全部旧jets/首周期的线性组合：k=n+1，完整Γ图T−cA=O(X^(k+1))上，A₁²f=[X^(2k)]D(T−cA)，D=(1−X)^−2/3G^−3，D₁=5/48、D₂=485/4032。P(Z)除Π_(2≤r≤k)(Z−r)的−k/−k+1/−k+2三值给二差比−37/98；实际U_*有限和的f为明确单位。原pure Abel函数除p后次数恰k，低1…n仍未知。此只在ambient Γ取得；必须继续Γ∩imQ（即T_A^⊥限制）及实际饱和whole-MW/I/pI，不把新行独立性代其可达或共同根商类非零。
-
-[Honda源](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)、[靶](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)、[KS](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)与[对偶character](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)的全部公式/真实framing、原高尾估值及来源逐字保于[本轮完整前态](open-archive-2026-11-30-before-pointed-Poincare.md)，不撤原范围。source完整h_p/h_(p−1)、Frad及Teich换基、norm首p和零支保；target u′=−εψ、j′=1至p^(p−1)，Jrad=Id modp²、βΓ=ĉ0。实际KS保Λ²/Λ0²=r0 B′/(B′0 r(B))·Δ^-1，靶Δ^-1/2首p/2ψ^(p+1)、两端J及actualCM常数均不得删。有限character a♯唯一不代Poincaré off-kernel：差−ρ^(p−1)H0，只有raw整/权1/Q-only三条件同时成立才压常数·p varpiβ。满framing可换Weil支，物理除真Λ；一般Ω、fixedP全图和低digits继续。
-
-[原pointed提升与raw改元](notes/2026-11-30-original-pointed-Poincare-lift-and-raw-parameter-transport.md)以ψ*L_Q的唯一刚化section锁ρ_V^p u_V∘ψ=1、aPoi=u′_V/cφ及与有界代表差−ρ^(p−1)H_Q(0)。真实物理系数=cψ/Y_Q·(5br−b²X_Q+2c/X_Q−r dX_Q/db)，同原division polynomial可给导数；物理/Honda frame差不删。固定±Q的奇raw参数Z_y实现α†=α−pDβ，完整unit比1−p²ΔR、根/overlap、raw Jacobian及Teich level共轭均付。仅原椭圆系数来源；一般Ω和modular fixedP整共链箭头仍待。
+R1438只允许对单个真实Q-only参考作pure U投影；原Cartan ordinary cover的每个connected-line ℓ都用F_(Sℓ)，piecewise全包不全U固定，因此不能据一个F_Q的对数消去全部SS。须继续原CM/twister/centre/SS总共链及Ω的完整收缩。
 
 ## O5：原固定 Y 的有效断点
 
@@ -140,3 +97,4 @@ R805–930 固定源/全jets/两图/Norm/trace/锚/运行 pins 见[逐字前态]
 ## O6：其它全局路线与永久边界
 
 完整旧分支见[逐字前态](open-archive-2026-11-28-before-complete-RC-CM.md)。R1004导子/交叉迹下界不付a/c上界，R236/238/249依赖M*=D(bc)²。原全局目标仍须统一q<p²/4、ε(q)=−1且a_q≠0；依导子密度或有限窗口不足。R707主41与R1125 full47已完成，只消费；R101/109有gap范围不外推全p，R4无Runge尖点盈余。变化CM不能套固定A、自动Norm不添类群矛盾。全部RF/SP/ZA/41S/41C、b/s/λζ²、CRT6、theta二挠/fullCorr/nonp和Shapiro边界不变。
+

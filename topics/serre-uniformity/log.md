@@ -57,3 +57,10 @@
 - 负角SS零精确给q|P−、R的前k系数固定；未删常数项给ρ/σ一条仿射约束。S的原Gauss三项递推证明该约束非退化。正角同余与λ≠0的逆向恢复齐全，不把必要式或条件数当矛盾。
 - 勘误R1446§7：w可逆为tail侧，centre仍先运输原相对平凡化，不在centre硬取I-log；不改全annulus估值/两frame式。H前态保留；无数学程序，不重跑原三个有限probe。R1446已推f57dc155；继续原两标量同余、O1真实第四Wronskian、O2同Z跨两CM标记和完整Ω，全部OPEN。
 - 本push规则：2026-11-30 03:31:38 UTC预写读取main a0212deb5feecf8d63cd42eec6d41d0f0e065ad7；本次依次比较10提交/33文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1448 同Z三原像和去极常数
+
+- 三同源图与唯一p挠原像锁原Frey连通c；以j(F)t(D)^6直接付[t(D)]=[2/p]，在未约化Qc处先保两碰撞极，再平移/µ3平均，完整H₀与[2]/[p]消去核清。
+- 权3反向临界全六位sign/Frob/Γ保，权2该证明不适用；固定Mordell满导子p的全部Robert平滑/JKPSZ给H₁/H₂全球非零，H₂真实圆分线和同尖h=3nν齐全，局部全split及零标量未排。
+- H/open前态逐字存档并缩短入口；记录piecewise connected-line不能当单个Q-only参考消SS。R1447已推d41f57ef；继续六层原标记/两jet与Ω总补偿，未作数学程序，全部OPEN。
+- 本push规则：2026-11-30 03:45:47 UTC预写读取main c54922dd97c71e44d4ddeaa554f96c0c54952187；本次依次比较47提交/66文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
