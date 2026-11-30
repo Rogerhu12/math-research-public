@@ -591,3 +591,5 @@ C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at
 原λ4真181/202两体后继：scripts/r938_jointly_reduce_the_two_returned_whole_spheres_with_local_frames_and_mobile_witnesses.py；真两数组、局部框/协变Hessian、全部旧真峰、完整XYZ及释放共同见证。
 
 [两真实Gauss体组合的三次更新至52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：run46511175521，完整实返/费用/被拒高曲率试；独立于H26真53。
+
+[嵌套完整转层与水平层精确度量](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)：全时C²嵌入/上盖/大材料幅/独立δE，第二族mark不同，剩余混/径度量和reach仍开。
