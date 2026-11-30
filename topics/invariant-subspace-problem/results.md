@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **完整原同构／唯一2+2两conic图与固定正图的合法覆盖** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-two-charts-original-block-conjugacy-and-fixed-chart-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-two-charts-original-block-conjugacy-and-fixed-chart-cover.md)：d50e1ba5/6272B/SHA70b107e1，0数学。活动块/g同换使hatG=−ΠhatGΠ⁻¹、原15误差/定义与M三次符号全返；两ε图同D/s，六源有符号置换。完整局部单位返回可用(v−−v+)^(2r−1)普通拼全，未返参数面不被同构升级。仅明确r取正整数。
+
 - **整面排空／三邻完整K4的整个n=1−d=0及一般Δ两单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-zero-weight-sum-exclusion-and-global-delta-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-zero-weight-sum-exclusion-and-global-delta-units.md)：3bd7dd63/8488B/SHA53719a09，0新数学。四已闭面范围/μ规范逐项核；完整QκL=n(fW+2μκQ)+(μκ/2)ED+2μND−2FPD，两个完整面逆与Q0普通合成保全部厚度返1。一般原商中n、Δ、Rμ−2f现在付为unit；一般μ/Q/κ/f各零头不删，三邻全图仍开。
 
 - **完整原几何／unit211 (1,4) 外部单位值R的接触三型与双根位置核** — [R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md](results/R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md)：最终4f4261aa/18621B/SHA3d427429，0数学。真实最高/第二梯度给e1整étale余三次、e2 primitive斜率和简单U根、e3整空；e4两高jet可逆线性部+幂零有限逆提升真h=hR′=0。全Ξ8及首一二次给位置核≤16，所有∞/原重数保；非整个临界长度，跨层厚度与三余物理层仍开。
