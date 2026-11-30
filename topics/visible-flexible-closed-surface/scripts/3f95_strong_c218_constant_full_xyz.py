@@ -172,7 +172,7 @@ def padded_source(cg,ordinary,padding,extra,executed):
     patch="    s=once(s,"+repr(raw)+","+repr(new)+")\n"
     out=cg.once(code,marker,"        injected+="+repr(patch)+"\n"+marker)
     compile(out,str(HERE/"3f95_strong_99958_current_geometry.py"),"exec")
-    executed.append(({f"{r},{b}":v for (r,b),v in table.items()},T.identifier(out)))
+    executed.append(({f"{r},{b}":v for (r,b),v in table.items()},hashlib.sha256(out.encode()).hexdigest()))
     return out
 
 
