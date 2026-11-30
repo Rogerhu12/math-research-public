@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：7cb43224d78f46a33697fe45aa4c7b4533fa97e4**（2026-11-30 09:44:24 UTC；真实pull后两README差异为空）。最后成功真实pull为 **7cb43224d78f46a33697fe45aa4c7b4533fa97e4，2026-11-30 09:44:24 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：b10a95e256e134faa95c1c94c511673655cd8e44**（2026-11-30 09:47:27 UTC；真实pull后两README差异为空）。最后成功真实pull为 **b10a95e256e134faa95c1c94c511673655cd8e44，2026-11-30 09:47:27 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-live-20261130d，08:57临时FS回收后08:59从main重建depth1/tree:0非cone；root独占main，终端git push，非FF立即pull --rebase重推至成功，不force。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -32,7 +32,9 @@ R1481/83同一短长二链、原两null与椭圆平方已付；R1492接原两有
 
 ## O4：真实首p与原完整格
 
-[R1488](results/R1488-original-physical-formal-log-Cartier-typification-and-isogeny-jets.md)实际T=−x/y给log系数H_n/n；真实Cartier曲线的Möbius投影构造整严格κ及整逆，保持全部p幂log槽。v₁=H_p、v₂=(H_{p²}−H_p^(p+1))/p，SS上v₂单位而未归一。径向模p²的κ/S、κ′有有限整reader；每条actual同源的首两行保source/target/物理λ，真循环核norm附完整非恒定U_q。Honda scaling、高v_i、原Ω/node/old收缩仍待，不把局部unit转给主行。
+[R1491](results/R1491-original-physical-isogeny-second-kind-column-and-finite-frame-reader.md)实际p同源的cup/GM付J=λ²/p与η列(pη−S_xω−dR_C)/λ；原全部核及O主部保留。真Teich核和锁首K_p，Vélu权4/6和指定12根给有限target/Hodge读数；κ截止10e+6p+2<p³只需H_p/H_p²并保node精度。实际Honda display保Λ及v₂；一般g₁/wholeΩ、u_N及整I/pI仍待，非任意target单位。
+
+R1488物理T=−x/y及真正Cartier曲线投影付整严格κ/逆，log槽H_n/n、v₁H_p和v₂(H_p²−H_p^(p+1))/p全保持；原norm完整U_q和true isogeny两行沿原文，未假v₂=1。
 
 [R1484](results/R1484-original-physical-elliptic-Gauss-Manin-and-first-p-period-source.md)付真cubic/ω/两exact GM及节点1/(2√3)，literal H_p首p强迫最高−4h_d unit；Dwork两dash给固定u↦u^p的B完整有理式。SS/边界极保，固定lift不代actual Honda/Ω/old。
 
@@ -54,4 +56,4 @@ O2/O3全部good-mask、CM α/isogeny尺度、低forcing、Euler/Bernoulli零因�
 
 **永久边界：**一般D/U及n/B无界，四M_d不代全部E。R1433仅c12=0，R1434仅指标下界；R1412¼+¾预算满，R1415高度7/6不足；bareψ/Robert/Heis不包装新障碍。外Selmer/Sha已付不代中间全球门；JKP/Zhang立方CM排支撤回不恢复。全部τ0/c1/Bernoulli/Wieferich/本位全零保留；固定m不外推增长m。
 
-R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494本提交；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。
+R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494已推94d5405eba，R1491本提交；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。

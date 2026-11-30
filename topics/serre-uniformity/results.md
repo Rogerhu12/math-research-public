@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际物理同源的第二类列与完整有限靶读取（已证明）**：[R1491](results/R1491-original-physical-isogeny-second-kind-column-and-finite-frame-reader.md)实际p同源的cup/GM付J=λ²/p与η列(pη−S_xω−dR_C)/λ；原全部核及O主部保留。真Teich核和锁首K_p，Vélu权4/6和指定12根给有限target/Hodge读数；κ截止10e+6p+2<p³只需H_p/H_p²并保node精度。实际Honda display保Λ及v₂；一般g₁/wholeΩ、u_N及整I/pI仍待，非任意target单位。
+
 - **原倒数深同余的单一微分、三截断与第二位斜率（已证明）**：[R1494](results/R1494-original-reciprocal-differential-three-truncations-and-second-digit-slope.md)原八半点迹给单一有理W，归一不变时间唯一非整h槽a/p且a≡−1；原三临界条件严格等价三处整截断模p³。Jacobson付Q_m≡−x^p及J_p=1+Q_m′/p整，真实t↦t+pδ使深余数/p改变2δJ_p(t)。J_p非零时每余类恰一第二位过，零时整盘同读；四指定整数是否违反仍待，不由斜率多项式非恒推指定值非零。
 
 - **原自然包三临界有限精确输出（数值证据）**：[三临界精确结果](notes/2026-11-30-original-balanced-odd-natural-critical-probe-outcome.md)：run46390444755/job141751268552成功；p107四t的D/p为63/45/17/11，p131为95/0/1/92。原惰性含p131,t9,d43真零；三处整性及Q_m全多项式身份均通过，未读J_p。固定全球例外未逐p支付，所有零支留作原三角色联立，有限窗不重跑。

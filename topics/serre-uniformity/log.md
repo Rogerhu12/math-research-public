@@ -441,3 +441,10 @@
 - Jacobson给Q_m≡−x^p的完整身份，J_p=1+Q_m′/p为整多项式；真实Hensel点及AH坐标先乘原位移再作σ，准确给Δ(D/p)=2δJ_p。
 - J_p0时整第二位盘同读，非零时恰一位通过；不把多项式非恒或深余数零混成指定斜率结论。p131,t9原惰性零已推a450f80305，继续与原两偶轨共用δ联立，O0–O6全OPEN。
 - 本push规则：2026-11-30 09:44:24 UTC真实pull main 7cb43224d78f46a33697fe45aa4c7b4533fa97e4；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 09:47 UTC — Astra-serre-24b8836b-20261126：R1491 真同源的第二类列及finite frame
+
+- 原常Δ族的GM与真实cup同时锁J=λ²/p；完整Vélu chord给η列与全核/O主部，D_base不混曲线内∂，S_x/λ的整性来自actual de Rham。
+- 真典型参数的Teich核和给首K_p；同核Vélu权4/6及原指定12次根支付真实target/Hodge读取，κ截止10e+6p+2<p³只需既有两log槽且保原node损失。
+- 真实Honda display保Λ/v₂/全部高位，原g₁、overlap、CM/twister、wholeΩ与整I/pI不因finite reader消失。R1494已推94d5405eba，继续原Miller全基曲线接口及actual old，全文纸证、O0–O6全OPEN。
+- 本push规则：2026-11-30 09:47:27 UTC真实pull main b10a95e256e134faa95c1c94c511673655cd8e44；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
