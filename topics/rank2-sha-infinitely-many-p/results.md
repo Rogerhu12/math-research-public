@@ -328,3 +328,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：真实研究 p-wild 第一层保留完整 finite Kummer 控制（2026-11-30）
 
 原 conductor-p 环类 C_p 层在 L_p 的不同指数为2(p−1)，绝对e=2p。真实好 supersingular formal [p] 系数直接给整个最大理想上的 log 等距；逆不同理想精确给 Tr m_M=m_L，并构造 O_L[C_p] 整 normal generator。于是全 p-adic 点范数满，研究 p 及所有其它坏位的通常条件均下降。结合原 D/L 与辅助轴的 usual Sel 全消、残余无挠和 p 群不变量，得到 D/M 及 D/(M·M_L) whole Sel_p∞=0。结论限真实第一 wild 层，未给 L-wild 诱导硬加 ordinary 过滤。 [完整证明](results/R1082-actual-wild-study-prime-axis-and-finite-kummer-control.md)。
+
+### R1082：一个整 norm-compatible 圆单位类精确切出原研究 p 环类塔（2026-11-30）
+
+以固定 χ2508 和真实根链定义 a_r=cor κ_(p^r)(1−ξ_rζ_r)⊗ζ_r∨⊗λ，完整 norm 给逐层精确兼容。原残余全乘积只作次数 k=(p+1)/2<p 的整形式展开，首位为 G(χ2508)h_L/k!；原 Kubota–Leopoldt 整测度明确证明所需 Bernoulli modp 同余，h_L<p 排 p 次幂。全局 class group 的 p 部分0后，反型类域商为 π_L Zp，此同一个 a 是整生成元，每 a_r 切出原 conductor p^r 的完整 proper 环类 p-商。塔的识别与仅第一层椭圆点 norm 的结论保持各自范围。 [完整证明](results/R1082-normalized-circular-class-for-the-actual-ramified-ring-tower.md)。
