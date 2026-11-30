@@ -93,3 +93,5 @@
 - [R1093 Exact negative-curvature Cauchy bands around the whole noncircular shell, their physical returns, and the price of prescribing four large slopes](R1093-whole-period-negative-curvature-Cauchy-bands-and-their-two-spatial-returns.md)：已证明其正文范围，非全任务完成。
 
 - [R1094 One full noncircular negative shoulder and both of its type-changing returns by analytic Cauchy evolution on a macroscopic closed sphere](R1094-one-entire-negative-shoulder-and-both-type-changing-returns-on-a-thick-macroscopic-sphere.md)：已证明其正文范围，非全任务完成。
+
+- [R992 Two thick macroscopic families on one nonaxisymmetric closed torus, complementary exact metric rows, and the true vertical end equation](R992-two-thick-macroscopic-closed-torus-families-on-one-nonaxisymmetric-metric-and-the-vertical-end-equation.md)：已证明其正文范围，非全任务完成。
