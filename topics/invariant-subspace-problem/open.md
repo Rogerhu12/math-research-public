@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-general-Z-finite-image-3876-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-one-four-vertex-cover-3877-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；已闭/单位保索引，κ新C65仅必要/C41冻。新[一般Z真分歧/奇异C5的有限位置像](results/R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md)：h(Z,T) QQ整，活动/外部两完整射影关联遗漏已成Z−6 QQ2空纤维，proper概形像有限含厚度。常数底d未算，真支撑全A/斜率/残二次位置≤12d；不是权/尺度/临界长度。光滑C5及零根node粘合/(1,4)未被覆盖；接(1,4)真实单位顶点、D³4及新C65原来源。
+1. rankH4余211/1⁴；已闭/单位/一般Z有限位置保索引，κC65必要/C41冻。新[(1,4)单位顶点Q(E)0覆盖](results/R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md)：真实五列对长度四限制秩≥3，原全PN及阶5矛盾迫四截ruling为中心化P奇方向，仅b1/2、c1/2、b+c1/2三真线，另得dB2f/dC2f或t0与bdB+cdC=f。E在曲线的原像仅外部残余U根，保h(Z,R)²，不冒用全参数mean；下一三线全原排除、D³4及新C65。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

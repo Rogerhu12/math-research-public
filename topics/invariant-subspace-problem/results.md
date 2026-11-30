@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯几何覆盖／光滑(1,4)的真实单位顶点quadric面** — [R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md](results/R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md)：原稿blob3081ef4497bce923bb46f377d91c0f630926a6d1，发表仅统一会话名，0数学。长度四限制秩与原全PN给三次锥奇方向，整三半权ruling及原N度约束全列；π0不从U²0删厚度。E落曲线只保外部残余根平方关系，原mean仍限活动节点/confluent，未宣Q(E)unit。
+
 - **纯有限位置／一般Z的完整simple-U根分歧与奇异C5关联** — [R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md](results/R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md)：最终blobe6255c61fa8449a51cebf2a93423fe514db046a3，0数学。QQ积分双三次底、完整齐次F铅笔及两个proper关联保碰撞/∞，用已成Z−6整QQ2空纤维得零维概形像D。真实Wronskian六次与残二次保全部Artin厚度，位置长度≤12 length_QQ(D)；d/RZ未计算、不反未知因子，非临界有限性。
 
 - **实际必要覆盖／κ0新正向模块全ordinary返回C65** — [2026-11-29-nzero-kappa-forward-first-complete-original-C65-8542.md](notes/2026-11-29-nzero-kappa-forward-first-complete-original-C65-8542.md)、[回执](notes/2026-11-29-nzero-kappa-forward-first-actual-8542-metadata.json)：run46325362943/job141542781485，9.732148846999998s/0/RSS98160，源916b。全16原源/14整列/26固定minor/3ordinary回乘已成；真实r分母去已付132次后留C65/66项/SHA0a719742，support幂0。κ明确未闭；wrapper仅返回47记录中的完整FINAL，不补造阶段，旧C51尾未重建。
