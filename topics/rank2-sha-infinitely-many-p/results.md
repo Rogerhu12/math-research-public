@@ -506,3 +506,6 @@
 
 
 **R1084：完整proper类群中所有真实父点起点的精确Hasse补偿**：ξ_y=j(a_y)+2L_y真基无关；同一理想𝔰的实际p-Artin修正u_s独立于y，得ξ_sy−ξ_y=2K_s(y)+j(n_s)+u_s。仅在完整Pic上用h的p单位性求平均，再用原ΣF=0，才将原第二矩严格化为ΣH+(2/h)Σ_s,z K_s(z)F_sz=0。所有q权、补范数与双坐标保持，未断言任何父点单独为零或原整体非零。 [完整证明](results/R1084-complete-proper-parent-origin-hasse-correction.md)。
+
+
+**R1082：原J_0(Np²)指定残余块的完整谱只有三个旧E与一个指定g_λ**：原Γ自由/H⁰_m零给系数exact及整换底；GLS局部4.1.6和真实det/Hodge指数只许1、St。真Iwahori的p-new局部可约排掉，两个允许权的H¹各维2。Π=Ind_D^GL2 1全p-regular Brauer分解给2×1+2×St，总维8恰由旧E三份和指定CM伴随占满。未用未证整JL或有p分母的type projector，实际Heegner点本原性仍待。 [完整证明](results/R1082-full-localized-proper-jacobian-spectrum.md)。
