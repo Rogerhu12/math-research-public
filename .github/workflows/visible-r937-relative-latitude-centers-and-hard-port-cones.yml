@@ -1,12 +1,10 @@
-name: R937 registered latitude centers and positive collar refinement on the actual thirty-four-step shell
+name: R937 complete the directed and phase readbacks of four retained registered updates
 on:
   push:
     branches: [main]
     paths:
-      - 'topics/visible-flex-new-mechanism/scripts/r937_finite_registered_latitude_centers_on_the_actual_spatial_iterate.py'
       - 'topics/visible-flex-new-mechanism/scripts/r937_refined_positive_material_maps_at_the_two_hard_collars.py'
-      - 'topics/visible-flex-new-mechanism/scripts/r937_equilibrated_spatial_vertex_flows_and_both_hard_normal_strips.py'
-      - 'topics/visible-flex-new-mechanism/scripts/r937_improve_the_complete_thirty_four_step_shape_by_latitude_and_hard_port_cones.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r937_finish_the_four_retained_registered_updates_after_the_witness_import.py'
       - '.github/workflows/visible-r937-relative-latitude-centers-and-hard-port-cones.yml'
   workflow_dispatch:
 permissions:
@@ -96,25 +94,21 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15344351442/zip > "$RUNNER_TEMP/true-peaks.zip"
-          echo 'dda13d19da2048ab2d6ffd48577ca1262f215482d4c3726f91baf755ffc1b8c5  true-peaks.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
           gh api repos/Rogerhu12/math-research-public/actions/artifacts/15345914072/zip > "$RUNNER_TEMP/spatial.zip"
           echo 'e53bd700af70a0661e333036bb0a58243576c020792a845f8a2bdc7459053f2a  spatial.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
-          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15346082150/zip > "$RUNNER_TEMP/thomson.zip"
-          echo '8eef67116b273be8fc332840830f0276a2e47cef72282844a66d60b6bd3abe0c  thomson.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
-          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15347998209/zip > "$RUNNER_TEMP/reach34.zip"
-          echo '67f88a60990da52dbe05829348c850bfc2ef2959e313e0f55d3f9f3aa15495dd  reach34.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
-      - name: Fit both independent material-latitude tables and improve the actual closed shape at its original target
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15352639520/zip > "$RUNNER_TEMP/four-registered.zip"
+          echo '5ee5a678739ba99cfb4d0ddeb090b6d5c60453993786e47416277a8c80a9d966  four-registered.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Complete the three unpaid directed witnesses and the final phase readback
         run: >-
-          python topics/visible-flex-new-mechanism/scripts/r937_improve_the_complete_thirty_four_step_shape_by_latitude_and_hard_port_cones.py
+          python topics/visible-flex-new-mechanism/scripts/r937_finish_the_four_retained_registered_updates_after_the_witness_import.py
           topics/visible-flex-new-mechanism/computations/r937-complete-controlled-return-and-two-sided-arclength-descent-20261130.json
           "$RUNNER_TEMP/accepted-cartesian.zip" "$RUNNER_TEMP/previous-contact.zip"
           "$RUNNER_TEMP/six-swept.zip" "$RUNNER_TEMP/arclength.zip"
-          "$RUNNER_TEMP/twelve.zip" "$RUNNER_TEMP/seventeen.zip" "$RUNNER_TEMP/twenty.zip" "$RUNNER_TEMP/twenty-four.zip" "$RUNNER_TEMP/limiting-radius.zip" dd7622d807c5083e0c17fd87fd1cc05492425773567b2eec525a87037ba08ec6 "$RUNNER_TEMP/true-peaks.zip" "$RUNNER_TEMP/spatial.zip" "$RUNNER_TEMP/thomson.zip" 8eef67116b273be8fc332840830f0276a2e47cef72282844a66d60b6bd3abe0c "$RUNNER_TEMP/reach34.zip" 67f88a60990da52dbe05829348c850bfc2ef2959e313e0f55d3f9f3aa15495dd "$RUNNER_TEMP/r937-thirty-four-step-latitude-port-cones"
+          "$RUNNER_TEMP/twelve.zip" "$RUNNER_TEMP/seventeen.zip" "$RUNNER_TEMP/twenty.zip" "$RUNNER_TEMP/twenty-four.zip" "$RUNNER_TEMP/limiting-radius.zip" dd7622d807c5083e0c17fd87fd1cc05492425773567b2eec525a87037ba08ec6 "$RUNNER_TEMP/spatial.zip" "$RUNNER_TEMP/four-registered.zip" "$RUNNER_TEMP/r937-four-retained-registered-witnesses-and-phases"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: r937-thirty-four-step-latitude-port-cones
-          path: ${{ runner.temp }}/r937-thirty-four-step-latitude-port-cones
+          name: r937-four-retained-registered-witnesses-and-phases
+          path: ${{ runner.temp }}/r937-four-retained-registered-witnesses-and-phases
           if-no-files-found: warn
           retention-days: 7

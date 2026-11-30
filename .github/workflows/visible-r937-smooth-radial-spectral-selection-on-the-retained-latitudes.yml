@@ -1,0 +1,53 @@
+name: R937 smooth radial target selection on one measured material-latitude table
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r937_whole_radial_spectral_cones_and_intrinsic_curvature_controls.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r937_smooth_radial_material_selection_on_the_returned_latitude_tables.py'
+      - '.github/workflows/visible-r937-smooth-radial-spectral-selection-on-the-retained-latitudes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  radial-fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 52
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the scientific dependencies
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the measured radius and angular contributions from the original public return
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15352639520/zip > "$RUNNER_TEMP/latitudes.zip"
+          echo '5ee5a678739ba99cfb4d0ddeb090b6d5c60453993786e47416277a8c80a9d966  latitudes.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          unzip -p "$RUNNER_TEMP/latitudes.zip" initial-latitude-centers.json | jq -c '{registered_34:.two_independent_rules|map({old_worst:max_by(.original.eta)|{t,original,mean,recentered,squared_rms_total,squared_rms_radial_bias,squared_rms_angular_variance,finite_best_bracket},common_worst:max_by(.finite_best_bracket[1])|{t,original,recentered,finite_best_bracket,squared_rms_radial_bias,squared_rms_angular_variance},all_rows:length})}'
+          unzip -p "$RUNNER_TEMP/latitudes.zip" final-latitude-centers.json | jq -c '{registered_after_four:.two_independent_rules|map({old_worst:max_by(.original.eta)|{t,original,mean,recentered,squared_rms_total,squared_rms_radial_bias,squared_rms_angular_variance,finite_best_bracket},common_worst:max_by(.finite_best_bracket[1])|{t,original,recentered,finite_best_bracket,squared_rms_radial_bias,squared_rms_angular_variance},all_rows:length})}'
+      - name: Fit a single clamped radial profile to every donor latitude and test the separate angular rule
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r937_smooth_radial_material_selection_on_the_returned_latitude_tables.py
+          "$RUNNER_TEMP/latitudes.zip" 5ee5a678739ba99cfb4d0ddeb090b6d5c60453993786e47416277a8c80a9d966 "$RUNNER_TEMP/r937-radial-material-selection"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r937-radial-material-selection
+          path: ${{ runner.temp }}/r937-radial-material-selection
+          if-no-files-found: warn
+          retention-days: 7
