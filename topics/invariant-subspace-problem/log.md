@@ -135,3 +135,9 @@
 - 完整物理P/H两尺度逐项核，H保(M+J0)Rhat²；真实rho同点定义、全部v*恢复、E_rho/极化/原Gram差同回。旧D0=Eω*²在T6有限逆给全部5P普通双向关系，root重展Φ2平方项，未倒整D/norm；完整十项N由真实G字面得到，未用mean简化或自由曲线。
 - 字面9D²N−Fcal=ZcalΦ全项、F7常项及三步反向全部手核，三个H与新三Fjet在同原低源商普通等价；未知L*头及其零面保，M三根/γw实际幅度/全部余27系数和mean不删。两零点图按原齐次Sym15/Sym10运输，所有nil/∞与旧逆误差完整。0数学程序/import/AST/pilot；新全27余系数只在手推，不续冻结尾。
 - 4139已实际push66c8e8e0b04b3e3a758528b6b73b84716127b8f6；真pull/read fca22ea33c1a329ad3a16022a0ff2cf3d1b9394b于22:22:24.748413UTC，两README未变。私库本地exec不可用；独立只读Actions helper ff6aec348a6824623f4c52663ea21bde58d37e8e/run46526258157/job142227969763在steps=[]时失败，logs404且可用接口未返平台原因，未推断billing/权限、未换权限或重派，未用PAT/未写main或QUEUE。API预读README和本题QUEUE仍准确但不计pull；最近有效private pull仍21:33:37.556358/read555c9ab。
+
+2026-12-01 06:38 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4141 canonical24a42f36f971996bd630c2b9df162308cca7eca6，21802B/670换行，SHA25626aefeb5864c5f681028e83325334bb6943afeb294c74b9cb627b0fd7c8789cb；root fetch逐字同。root全文1–670已读，geometry独立全文670并定点631 §5/§9、a5be §2/§4、a645、c107、ab092核通过；数学执行/import/AST/pilot均0。
+- 未平方En实际给常数相位α=ξ；kR整H余式、真实VB关系连全部εB²/QR费付款dhead，不反rS/c0/c1。根恢复dhead(S−S*)=ED−DBΦ−(α+1)Eph保整个Φ与H(S*)；DN精确极化、整相位短除及全部九N/δq/δu/EW原误差重展，未用只沿曲线取值替代整个二次。
+- 三真实隔离中心保A germ value修正；同K逆配对右端准确dE0/2、cEC/2、(aE0+dE1)/2和全部EW费用，旧单位反向恢复三mean，EB/EZ与六原梯度保。全部位置有限差/旧逆及K逆差、两R图θ^-1λ^-12/-11一致。既有有限位置输入进一步减小但不报长度/空；后续全真实位置/均值继续。
+- 4140已push146a92e7142f465b64762d530901e2529d6381a1；NFF后立即真pull/rebase于22:28:14.932373/read cac0b57c5d1cc0c0386d816c4c365bbe7b18ba06，两README未变，22:28:16.895912第二次push成功。私库最近有效pull仍21:33:37.556358/read555c9ab，22:36:16 exec再次无可用环境，已超过一小时；先前只读Actions在steps=[]失败/logs404且原因未返回，不把API读取算pull、不推断平台原因或另用凭据。公开实际pull周期继续。

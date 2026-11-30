@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／整个常数相位、全局余根恢复与三条原均值位置配对** — [R150-appendix-unit211-marked-cubic-entire-zero-constant-phase-global-residual-root-recovery-and-three-trace-free-mean-position-pairings.md](results/R150-appendix-unit211-marked-cubic-entire-zero-constant-phase-global-residual-root-recovery-and-three-trace-free-mean-position-pairings.md)。原未平方式识别相位；真实单位付款后保整个 B/S 余根恢复，完整原二次及九系数误差给三条同 K 配对和普通双向返回，保全部相位/幂零/无穷远。
+
 - **四邻总和二／真实五 P jet 与三 H jet 的普通位置接口** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-physical-five-P-three-H-jets-and-ordinary-position-interface.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-physical-five-P-three-H-jets-and-ordinary-position-interface.md)。完整实际幅度/J0/极化误差回原；五P有限三角恢复、三H无新头转换，所有真实K位置、未知L*零面与余高系数保留。
 
 - **unit311／等基边整共同首均值头排除与原曲率单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-common-edge-first-mean-head-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-common-edge-first-mean-head-ordinary-exclusion.md)。三个完整原源直接返p/q/s及e，再接全射影jet给ordinary1；结合独立零/半均值面，原未等边身份显示整个等边p逆。
