@@ -1,0 +1,30 @@
+{
+  "schema": "run156-single-original-job-log-administrative-observation-parameters-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "run_id": 46519269848,
+  "job_id": 142203280356,
+  "scientific_source_commit": "c8679fd6782edf31091678283fa924faa130f31a",
+  "observation_branch": "visible-larger-run156-log-observation",
+  "report_directory": ".github/observations/visible-larger-run156-log-observation",
+  "exclusive_original_byte_limit": 100000,
+  "maximum_head_requests": 8,
+  "allowed_text_mime_types": [
+    "text/plain",
+    "text/x-log"
+  ],
+  "allowed_exact_hosts": [
+    "api.github.com",
+    "github.com"
+  ],
+  "allowed_redirect_host_suffixes": [
+    ".blob.core.windows.net",
+    ".actions.githubusercontent.com",
+    ".githubusercontent.com"
+  ],
+  "expected_readmes": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "scope": "One actual original job-log HTTP object. No scientific computation, fixture, AST, admission test, source or parameter change, budget reduction, cancellation, main write or root-recovery write.",
+  "policy": "Manually preserve HEAD across redirects; strip Authorization permanently after a cross-host redirect. Never store signed query values. One GET only after explicit whole small unencoded text metadata; verify its complete headers before one complete read. No Range, chunked extraction, truncation or decompression. A clear complete UTF8 log may be retained unchanged only on the independent observation control branch; any detected credential risk keeps it only in the original artifact."
+}

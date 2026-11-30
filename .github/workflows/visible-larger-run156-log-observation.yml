@@ -1,0 +1,79 @@
+name: Run156 original job-log administrative metadata
+run-name: Observe original Run156 job-log metadata ${{ github.run_id }}
+
+on:
+  push:
+    branches: [visible-larger-run156-log-observation]
+    paths:
+      - '.github/administrative/visible-larger-run156-log-observation/observe.py'
+      - '.github/administrative/visible-larger-run156-log-observation/parameters.json'
+      - '.github/workflows/visible-larger-run156-log-observation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: visible-larger-run156-log-observation
+  cancel-in-progress: false
+
+jobs:
+  original_metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the complete administrative source
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /.github/administrative/visible-larger-run156-log-observation/observe.py
+            /.github/administrative/visible-larger-run156-log-observation/parameters.json
+            /.github/workflows/visible-larger-run156-log-observation.yml
+      - name: Observe whole-object HEAD metadata and only an eligible complete original
+        id: observe
+        timeout-minutes: 12
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 .github/administrative/visible-larger-run156-log-observation/observe.py observe
+      - name: Preserve the complete original HTTP observation
+        id: original
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: run156-log-observation-original-${{ github.run_id }}-${{ github.run_attempt }}
+          path: run156-log-observation-output/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 0
+      - name: Publish only ordinary CLI observations to the independent control branch
+        id: publish
+        if: ${{ always() && steps.checkout.outcome == 'success' && steps.original.outputs.artifact-id != '' }}
+        timeout-minutes: 12
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+          OBSERVATION_ARTIFACT_ID: ${{ steps.original.outputs.artifact-id }}
+          OBSERVATION_ARTIFACT_DIGEST: ${{ steps.original.outputs.artifact-digest }}
+          OBSERVATION_ARTIFACT_URL: ${{ steps.original.outputs.artifact-url }}
+        run: python3 .github/administrative/visible-larger-run156-log-observation/observe.py publish
+      - name: Preserve actual ordinary publication pulls and receipts
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: run156-log-observation-publication-${{ github.run_id }}-${{ github.run_attempt }}
+          path: run156-log-observation-output/publication/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 0

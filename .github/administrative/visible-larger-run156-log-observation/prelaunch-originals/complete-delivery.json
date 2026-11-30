@@ -1,0 +1,102 @@
+{
+  "schema": "run156-original-job-log-independent-administrative-observer-delivery-v1",
+  "prepared_utc": "2026-11-30T22:15:56Z",
+  "repository": "Rogerhu12/math-research-public",
+  "independent_control_branch": "visible-larger-run156-log-observation",
+  "source_files": [
+    {
+      "role": "Complete administrative observer source; manual HEAD redirects, one eligible original read, independent ordinary CLI publication",
+      "path": ".github/administrative/visible-larger-run156-log-observation/observe.py",
+      "name": "observe.py",
+      "bytes": 21601,
+      "sha256": "5bd03a0d428a6a8f4f542b8f269d77552f24b018163dc27b61ee5e00184f69d5",
+      "git_blob_sha": "3ee5dce96fabbc403dcf246ca0daf40ec720c045"
+    },
+    {
+      "role": "Complete original administrative parameters",
+      "path": ".github/administrative/visible-larger-run156-log-observation/parameters.json",
+      "name": "parameters.json",
+      "bytes": 1664,
+      "sha256": "1d7e64621a82029a81f0d95b393d2f0d58aa765ace3bc3dcda448008ecd45ecc",
+      "git_blob_sha": "3ed9538def4159e5d9b53ed095f1b0d7724faf18"
+    },
+    {
+      "role": "Independent control-branch workflow; source-only push trigger and complete observation artifacts",
+      "path": ".github/workflows/visible-larger-run156-log-observation.yml",
+      "name": "visible-larger-run156-log-observation.yml",
+      "bytes": 3424,
+      "sha256": "2cfb8ceea00fc21239517b86057a86bc35a5bb4ffaec1646dc0af674213d5e0a",
+      "git_blob_sha": "8cdb57ed911ed3614e0b0972015876b51b6fc5ea"
+    }
+  ],
+  "complete_parameters": {
+    "schema": "run156-single-original-job-log-administrative-observation-parameters-v1",
+    "repository": "Rogerhu12/math-research-public",
+    "run_id": 46519269848,
+    "job_id": 142203280356,
+    "scientific_source_commit": "c8679fd6782edf31091678283fa924faa130f31a",
+    "observation_branch": "visible-larger-run156-log-observation",
+    "report_directory": ".github/observations/visible-larger-run156-log-observation",
+    "exclusive_original_byte_limit": 100000,
+    "maximum_head_requests": 8,
+    "allowed_text_mime_types": [
+      "text/plain",
+      "text/x-log"
+    ],
+    "allowed_exact_hosts": [
+      "api.github.com",
+      "github.com"
+    ],
+    "allowed_redirect_host_suffixes": [
+      ".blob.core.windows.net",
+      ".actions.githubusercontent.com",
+      ".githubusercontent.com"
+    ],
+    "expected_readmes": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "scope": "One actual original job-log HTTP object. No scientific computation, fixture, AST, admission test, source or parameter change, budget reduction, cancellation, main write or root-recovery write.",
+    "policy": "Manually preserve HEAD across redirects; strip Authorization permanently after a cross-host redirect. Never store signed query values. One GET only after explicit whole small unencoded text metadata; verify its complete headers before one complete read. No Range, chunked extraction, truncation or decompression. A clear complete UTF8 log may be retained unchanged only on the independent observation control branch; any detected credential risk keeps it only in the original artifact."
+  },
+  "target": {
+    "run": 46519269848,
+    "attempt": 1,
+    "job": 142203280356,
+    "scientific_source_commit": "c8679fd6782edf31091678283fa924faa130f31a",
+    "original_job_logs_api": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/142203280356/logs"
+  },
+  "execution_status": "Prepared detached source blobs only. No observer run, HTTP HEAD/GET, ordinary CLI report publication, ref mutation or scientific action has been performed by this preparation.",
+  "design": {
+    "redirects": "Explicit HEAD on every hop; urllib automatic redirects disabled. HTTPS and named hosts only. Authorization is permanently disabled after a cross-host redirect. Signed URL query values and Authorization are never persisted or printed; the full transient URL is represented only by SHA256.",
+    "eligibility": "HTTP200; one explicit decimal complete Content-Length in [0,99999]; explicit text/plain or text/x-log; UTF8/ASCII when charset declared; absent or identity Content-Encoding; absent Transfer-Encoding. Otherwise zero GET calls.",
+    "read": "At most one GET. Before reading its body, require the same whole Content-Length, exact Content-Type and same ETag where HEAD supplied one. Strong ETag is also sent as If-Match. Any changed headers or redirect on GET causes no body read. Eligible body is consumed with one complete read(), no Range, chunked extraction, truncation, decompression or partial retry.",
+    "original": "A complete received object retains byte count, SHA256, Git blob SHA1 and original API source with actual HTTP timestamps/headers. It is preserved in the original observer artifact without edits. Full UTF8/no-NUL logs without detected credential markers may additionally be written unchanged to this independent branch; otherwise only artifact and identity are retained, with marker categories but no secret values.",
+    "publication": "Ordinary CLI partial sparse clone, branch pull --rebase, commit and push to this one independent branch. Main and visible-larger-root-recovery are explicitly rejected as targets. NFF immediately executes pull --rebase and checks both README hashes again, continuing until successful. Source triggers exclude all report paths.",
+    "bytes": "The original clear log is staged through ordinary git hash-object --no-filters and git update-index to preserve its exact original bytes despite possible text attributes. JSON status is a separate complete file below100KB. No topic file or scientific word is edited.",
+    "rules": "The observer compares root/topic README pins on both its actual control checkout and a fresh main fetch, labeled honestly as a fetch. Every actual branch pull has a recorded UTC/head and both checks. Changed rules prevent original-log retrieval and identify the need for root to read the actual diff.",
+    "artifacts": [
+      "Complete original HTTP observation, including any complete original log, is uploaded before publication; its actual artifact identity is included in the branch report.",
+      "Actual CLI pull and publication receipts are uploaded separately after publication, including after a failure."
+    ]
+  },
+  "expected_outputs": {
+    "status_path": ".github/observations/visible-larger-run156-log-observation/status-<actual_observer_run>-<attempt>.json",
+    "optional_unchanged_small_log": ".github/observations/visible-larger-run156-log-observation/whole-job-log-<actual_observer_run>-<attempt>.txt",
+    "original_artifact": "run156-log-observation-original-<actual_observer_run>-<attempt>",
+    "publication_artifact": "run156-log-observation-publication-<actual_observer_run>-<attempt>"
+  },
+  "launch_instructions": [
+    "Root first reviews these complete small sources and verifies the current root/topic README identities.",
+    "On the independent control branch only, attach all three source_files at their exact paths, preserving their full Git identities. Use a current main-derived tree for a new branch; preserve an existing branch if one already exists.",
+    "Creating or updating that independent branch with these source paths triggers its dedicated push workflow. Do not attach the workflow to main and do not modify Run156.",
+    "Read the resulting run/job metadata. Once its ordinary CLI report lands, inspect the immutable report-tree entry metadata before reading the whole small JSON.",
+    "Read the optional whole-log file only if its report and tree metadata both verify complete UTF8 text below100KB. Never read a prefix or extract a subset of a large original.",
+    "A404/405, unavailable Content-Length or nontext/compressed original yields an administrative metadata-only observation; it is not evidence of scientific failure or completion."
+  ],
+  "preparation_scope": [
+    "Only literal source/workflow/config/spec composition, administrative byte hashing and detached GitHub blob creation.",
+    "No source execution, compilation, AST, fixture, science, solver, benchmark or admission gate.",
+    "No main/QUEUE/ref change and no cancellation or modification of original Run156."
+  ]
+}
