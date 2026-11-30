@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-first-bad-prime-reader.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-high-bad-prime-slot.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -24,7 +24,7 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 [R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
 
-R1594原四列同指标及全部正指标的大素指数短区间界O((log2H)^(500/167+ε))已付，对3ᵏt−1一致；固定坏位、q=p标签损失及θ=.667全量词保原文/逐字前态。
+R1594原四列全正指标的O((log2H)^(500/167+ε))短区间界对3ᵏt−1一致；固定坏位、q=p损失及θ=.667全量词保前态。
 
 [R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)ERS固定指数有限性与R1594合并，四EDS全部完幂在依H的有限尾之后有多对数短区间界；先T→∞再M→∞给对所有3ᵏt−1一致的上Banach密度零。原四标记分支的j与|n|单射且h(j)=6ĥ(G)n²+O(1)，故总j计数o(√T)，大指数有多对数界。N_d(H)不声称有效或独立H；稀疏不代有限/排空。
 
@@ -54,6 +54,8 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 ## O1：原两jet及真实p进位
 
+[R1610](results/R1610-original-high-block-bad-prime-slot-and-CM-self-pairing.md)原高Φ_D的完整坏像由单行S(D)读取，真[Rᵖ]Φ_D=−cᴺS(D)/r。原负块Θ²与绝对Cartier逐点给同一S核/母正交超平面；Bézout首系数和整终止Saalschütz锁单位I，S(D(r))=−Iℓ_r(N_w)/P₀，S(D_*)=−IG(T_A,T_A)/(6m²)。这只识别同一坏槽，η零支/P2及实际偏置保留，不混用R1601另一theta的−54。
+
 [R1609](results/R1609-original-bad-prime-full-image-and-exact-affine-tail.md)原低权候选的一次保系数U_p经可分Igusa/Fermat降为P¹三倍极的完整残数；核恰〈N_w〉，全像为deg≤N−1负块。原P3等价N个真p(2+3j)槽全零且N_r≠0；外Frobenius/原Q的cusp相位保留。同一仿射尾E的两读取接原CM自配对和−P₀²；原η零支、P2/全前缀仍保，未证不相容。
 
 [R1607](results/R1607-original-all-prime-Hecke-short-window-and-unweighted-mother-primitive.md)原高列经全SS含两端的半线性双射降至权p−1；真实逐邻居μ式把split/inert条件双向化为纯Hecke本征。Bernstein奇部、反演偶阶与Vandermonde给全部p≡11mod12、p>37的奇良素ℓ≤p−4唯一真线，移除R1580有限例外。无权母Y₁及三二边与旧母全下降双向；已付整母下降内窗可缩ℓ≤3g−2。保原r₀/P2、χ≠0及全部前缀，未证偏置必失配。
@@ -72,7 +74,7 @@ R1587十个Euler逆、真实H⁻³高尾及J/E边界保前态，第32槽非零�
 
 R1583完整双向母下降保三Tate边、全部相位/f₂ₙ/f₄ₙ及窗；第32槽真实和未证非零。
 
-R1580旧固定权变形给全部奇好Hecke的真线和ℓ≤12(p+2)窗；R1607现已在原完整块无条件覆盖全部p>37并缩窗p−4。旧证明的有限例外不再限制此结论；实际r₀/P2失配仍须证明。
+R1580旧权变形/12(p+2)窗由R1607改为全部p>37和p−4窗；原r₀/P2失配仍待。
 
 [R1577](results/R1577-original-fourth-order-mother-source-and-three-conjugate-elimination.md)原两自由槽经(θ+1/2)(θ+3/2)D=D(U)+6m₀(θ+a)P+6m₁P保完整偏置。每支真四阶ODE含实际首项补；特征零两支八解惯性独立，固定8×8矩阵除有限坏p外可逆，显式重建唯一F并给三支源相容。原总极阶3g−2使常项/三次项两核准充分；尚未证实际源失配。
 
