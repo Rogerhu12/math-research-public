@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一非实邻元零纤维与有理除点的原始支撑**：[R1625](results/R1625-original-complex-neighbour-fibre-and-the-common-primitive-support.md)原非实邻元b₀=(p+ζ)/π的零纤维质量φ(u)ĥG不需单位标量1；真三标记付v_q(c)=e_q。若β_p=0，原除点落形式核的全部邻位质量≪p^(4/3)，余≫p²/loglogp质量皆偶深且该除点约化阶p。split与inert两CM比较均迫同q≫p³；再β_U=0时这些原始q在固定Q(A[p],p⁻¹U)中Fr_q²=1。无反向偶深质量界，不以密度代支撑。
+
 - **两实际点的完整相对Kummer塔与原分母正规闭包**：[R1623](results/R1623-original-joint-integral-Kummer-translations-and-normal-closure-at-an-actual-denominator-prime.md)同一p位联合幂极限给真实中央λI，固定两二塔/扭根；Sah与奇m位的−I/I区别两模，付P_A及P_*的相对整Kummer群Z_p⁴。β零时P_*=R，原P_F坐标第二列仍为pT_pF，指数p²保留。任一真实B位的纯p惯性与中央提升交换，保(I−G)b项，正规闭包含整第二平移塔；不将此当无限底上当地惯性或指定Selmer值。
 
 - **原H⁻³三极的双侧Frobenius分部与完整一参数尾**：[R1621](results/R1621-original-full-H-inverse-cube-two-sided-Frobenius-and-one-parameter-tail.md)原M=[Hr]≤a的全P3等价R/D在k+2…a槽全零，实际d₂行排χ0。真三极给双侧Frob换位；M=XP(1+λB)/P₀−BJ_-U/2唯一、degU≤2N，两个补项全部原标记零。P3遂等价z_(a−1−i)=z_(a−1)g_i的k槽尾；指定母尾为单位且逆式(10)明确。原P2是同U的(11)，全H⁻³低段经整Y(12)化简单极；仍待原两尖偏置的指定失配。

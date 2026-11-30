@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-two-sided-Frobenius-tail.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-neighbour-fibre-detection.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -19,6 +19,8 @@ R1538原实际σ不变与full ordinary trace、字面E/全部R_T和首p companio
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；原T₁/old u_N/actual γ下一位的指定输入及wholeΩ仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1625](results/R1625-original-complex-neighbour-fibre-and-the-common-primitive-support.md)原非实邻元b₀=(p+ζ)/π的零纤维质量φ(u)ĥG不需单位标量1；真三标记付v_q(c)=e_q。若β_p=0，原除点落形式核的全部邻位质量≪p^(4/3)，余≫p²/loglogp质量皆偶深且该除点约化阶p。split与inert两CM比较均迫同q≫p³；再β_U=0时这些原始q在固定Q(A[p],p⁻¹U)中Fr_q²=1。无反向偶深质量界，不以密度代支撑。
 
 [R1623](results/R1623-original-joint-integral-Kummer-translations-and-normal-closure-at-an-actual-denominator-prime.md)同一p位联合幂极限给真实中央λI，固定两二塔/扭根；Sah与奇m位的−I/I区别两模，付P_A及P_*的相对整Kummer群Z_p⁴。β零时P_*=R，原P_F坐标第二列仍为pT_pF，指数p²保留。任一真实B位的纯p惯性与中央提升交换，保(I−G)b项，正规闭包含整第二平移塔；不将此当无限底上当地惯性或指定Selmer值。
 
@@ -116,9 +118,7 @@ R1580旧权变形/12(p+2)窗由R1607改为全部p>37和p−4窗；原r₀/P2失�
 
 R1557/59/61原定向三挠、全部24升点、两真椭圆Cartier及全六端ML已付，R1556/96原带角度权CM邻居和完整升阶全保逐字前态；B1/SS/六三挠端、原O常数、高β̄′²/β′与剩余域Frob不删，局部rank2不代整算子降秩。R1478/1500/1502原全正块的固定前缀、截断、整除、P2、全BP节点及Λ≠0继续由R1621同U处理，不能换成任意母矩。
 
-R1551–56的乘法Cartier D^p=D、全P3/Tate反射、十二尖、同权母theta和两固定外函数、两个真CM角色、全部i<p四元数唯一邻居与p²短窗详本轮完整open前态及原文。二进角色rank2仅局部因子，不能降完整算子秩；实际β̄′²/β′、r_e^(p²)、59940尺度及B1端始终保。
-
-R1495–1549的正/反Miller原函数、全标记Hermite/余式、两真实周期与Lamé/Cauchy/双Hasse/物理V/GM来源全部保于前态链。α与g的物理尺度、SS全分歧、p共振/双周期及原modp²提升不改；Dixon同P*不作另一独立单位，不从有限域Gram或平方和取正性。已登记零比例、有限窗口和明确失败路线不重做。
+R1495–1556的全Miller/两真周期、原modp²升、物理V/GM及全标记Fay/Bol来源沿逐字前态和原文保留：十二尖、B1、SS全分歧、全部p共振/偏置、β̄′²/β′和r_e^(p²)、两个真CM角色均不删。局部rank2不降完整算子秩，Dixon同P*不当第二单位，有限域Gram/平方和不取正性，已登记零比例与有限窗口不重做。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

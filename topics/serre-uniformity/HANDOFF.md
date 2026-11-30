@@ -4,17 +4,19 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：5e1a152c0270aa7dc0f2691e03bedb941cffc346**（2026-11-30 23:28:50 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本33f64a846d1c5846794d0b83b6a1924df0d7aa0f /23:10:36，run46534166365/job142255587159；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：d5850cb31039f161a646f745f8534608fd3bf97a**（2026-11-30 23:39:51 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本33f64a846d1c5846794d0b83b6a1924df0d7aa0f /23:10:36，run46534166365/job142255587159；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:18复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108474224字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-two-sided-Frobenius-tail.md)、[完整open前态](open-archive-2026-11-30-before-two-sided-Frobenius-tail.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-neighbour-fibre-detection.md)、[完整open前态](open-archive-2026-11-30-before-neighbour-fibre-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1625](results/R1625-original-complex-neighbour-fibre-and-the-common-primitive-support.md)原非实邻元b₀=(p+ζ)/π的零纤维质量φ(u)ĥG不需单位标量1；真三标记付v_q(c)=e_q。若β_p=0，原除点落形式核的全部邻位质量≪p^(4/3)，余≫p²/loglogp质量皆偶深且该除点约化阶p。split与inert两CM比较均迫同q≫p³；再β_U=0时这些原始q在固定Q(A[p],p⁻¹U)中Fr_q²=1。无反向偶深质量界，不以密度代支撑。
 
 [R1623](results/R1623-original-joint-integral-Kummer-translations-and-normal-closure-at-an-actual-denominator-prime.md)同一p位联合幂极限给真实中央λI，固定两二塔/扭根；Sah与奇m位的−I/I区别两模，付P_A及P_*的相对整Kummer群Z_p⁴。β零时P_*=R，原P_F坐标第二列仍为pT_pF，指数p²保留。任一真实B位的纯p惯性与中央提升交换，保(I−G)b项，正规闭包含整第二平移塔；不将此当无限底上当地惯性或指定Selmer值。
 
@@ -24,13 +26,7 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 R1616–18原二进全GL₂、联合p塔交K、中央A[4]交H(i)与同L二层均付。原四差χ_V₀ I+ιγ，真实双扭后χ_−1 I+ιγ；self-cup自动消不提供Sel₄提升。三个固定反范数单位秩3，真non-split检测w_c^((ℓ+1)/p)=−1及β零时ℓ≫p log p保持，不能把标量单位模代原E[p]。详逐字前态和三篇原文。
 
-[R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。同一唯一有理p原像的±分量标签亦至少≫p^(2/5)，零标签总质量≪p^(1/3)。无#N限制；未排全部相容支。
-
-R1614原两Möbius点及完整Selmer运输保持：s1/2时原E/L两字符张满p有限条件；s≥3保strict α。R1620已给β零时同模分母奇异类，尚缺指定对偶，不将它改作仅p-relaxed。
-
-R1613同一α/γ的完整二Selmer与CT已付：两负位均奇、b≠0且各一split时，Sha(F/K)[2∞]=F₂²，CT(α,γ)=½、Sel₄→Sel₂像零。原完幂尚未给相反提升，详逐字前态与原文。
-
-R1606原全部负位Tate线、d处T₂整运输、Sel₂(F/K)=F₂^n⊕F₂[C₂]^e₂与同F的Sha维差保持。R1592的深三界、R1598同Z在2/d的真估值、固定a非统一完幂界及全部Miller/互反/本位零沿逐字前态；四固定M_d不代全部E。
+R1614/15原同Z双Möbius点、s1/2两字符张满p有限条件、s≥3 strict α、Fejér全质量/标签界均保前态，现R1620已给β零的实际N奇异类。R1613原CT(α,γ)=½与Sel₄像零只在指定两负mask成立，仍无相反提升；R1606完整二Selmer/整mark及R1592/98深位估值、全部互反零支不撤。四固定M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
 
