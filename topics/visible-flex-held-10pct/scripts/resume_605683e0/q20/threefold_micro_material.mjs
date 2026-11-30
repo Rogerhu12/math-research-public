@@ -27,6 +27,9 @@ function inverse(x){
   return (lo+hi)/2;
 }
 const modes=Array.from({length:M},(_,j)=>3*(j+1));
+const {createFastSplitFluxMomentumTailEngine}=await import(pathToFileURL(path.join(process.env.CLOSING_TAIL_CACHE,'f6tail_fast_split_flux_engine.mjs')));
+const {withCuspAwareRK}=await import(pathToFileURL(path.join(process.env.CLOSING_TAIL_CACHE,'f6tail_cusp_grid.mjs')));
+const probes=[],selected=new Set(input.probeStages??[]);
 const outer=c[0].profiles[0](1),inner=c.at(-1).profiles[0](0);
 const q=input.H.map(v=>v/outer.r**4),nodes=[];let linearA=Infinity,where=null;
 const ntheta=512,cos=Array.from({length:ntheta},(_,k)=>modes.map(m=>Math.cos(2*Math.PI*k*m/ntheta)));
@@ -42,12 +45,27 @@ for(let i=0;i<=N;i++){
     if(A<linearA){linearA=A;where={stage:i,theta:2*Math.PI*k/ntheta,r:g.r,w};}
   }
   nodes.push({t,r:g.r,w,U,P:[0,...P]});
+  if(i>0 && selected.has(i-1)){
+    const past=c[i-1],profile=past.profiles[0];
+    const eng=withCuspAwareRK(createFastSplitFluxMomentumTailEngine({modes:M,spacing:3,quadrature:cfg.quadrature,
+      mu:past.mu,orientation:1,projectionFloor:cfg.projectionFloor}));
+    let state=new Float64Array(2*M+2);state.set(q);state.set(q.map((v,j)=>v*gg[j]),M);let step=0;
+    let minA=Infinity,minD=Infinity,worstRelative=0;
+    try{
+      for(;step<=cfg.steps;step++){
+        const rt=eng.root(state,profile,step/cfg.steps);minA=Math.min(minA,rt.e.minA);minD=Math.min(minD,rt.e.minD);
+        worstRelative=Math.max(worstRelative,rt.err/rt.scale);
+        if(step<cfg.steps)state=eng.rk4(state,profile,step/cfg.steps,1/cfg.steps);
+      }
+      probes.push({stage:i-1,passed:true,minA,minD,worstRelative});
+    }catch(e){probes.push({stage:i-1,passed:false,step,error:String(e),minA:Number.isFinite(minA)?minA:null,minD:Number.isFinite(minD)?minD:null});}
+  }
   if(i<N)for(let j=0;j<M;j++)q[j]/=graph.gains[i][j];
 }
 const farScale=Math.sqrt(12)*c.at(-1).mu*Math.exp(-7*Math.log(inner.r)-inner.logw);
 const far=graph.graphs.at(-1).map(v=>farScale*v);
 console.log(JSON.stringify({ready:true,innerRadius:inner.r,innerW:Math.exp(inner.logw),outerRadius:outer.r,outerW:Math.exp(outer.logw),far,
-  linearA,where,nodes:nodes.reverse(),linearProbe:physical.linearScaleProbe}));
+  linearA,where,probes,nodes:nodes.reverse(),linearProbe:physical.linearScaleProbe}));
 for await(const line of readline.createInterface({input:process.stdin,terminal:false})){
  const {t,stop}=JSON.parse(line);if(stop)break;
  const rows=t.map(y=>{
