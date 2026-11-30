@@ -167,3 +167,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 ## 2026-11-30 09:39:11 UTC｜R937点上有限两基本形式构造
 
 完整[results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)直接登记：原形算子仿射场给四次PSD根与两号梯度；任意正T另可取固定切投影L=−γP、β²为相对最小特征值，使T−β²h=wwᵀ且新旧法向投影严格正，Hessian直接指定任意对称二形，可保/裁有号主曲率。紧支C²实现只授锚点及局部正则，支撑之间另验。仅把排版改为根规则美元数学，无新科学计算。新0.1D下R937正在改静体并另立全g，原两计算自然结果只供活动桥试种，不以点构造延续已不合新目标的旧完整静体。
+
+## 2026-11-30 09:46:27 UTC｜新0.1D的静盘/短turn障碍及原G/F自然结果
+
+[results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)给出对全部R935/R937原固定隆起的严格几何排除，及对原解析短turn的独立闭圈障碍；有限5c34表条件不提前宣称已付。公开小核读取真实96片binary Bernstein控制，计整turn/平端弧长、真正K、小D_s与cos下界，输出规范JSON及SHA；已补partial clone和实际binary静盘常数，不作本地科学。[notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md](notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md)保G43 1空间接受/1599135新/3125001412672ns及F42 0接受/1632280新/3332064337368ns，两枝按旧门自然实值登记。新全g改浅盘与长turn，G43仅作实际空间种子；旧H不启动。

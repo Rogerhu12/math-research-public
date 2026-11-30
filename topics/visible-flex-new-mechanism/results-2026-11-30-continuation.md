@@ -191,3 +191,5 @@
 - [R935闭圈Cauchy数据新增：共享圈最优常平移](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)：给定两径迹和夹紧端点，显式解唯一最小的Hermite位移径三导平方积分；圈位真变而五个微分迹不变，整壳几何另验。
 
 - [R937同点有限指定两基本形式](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)：单标量×固定环境仿射场精确实现任意正度量与对称二形；原形算子四次根与无条件切投影构造均给完整证明，整体误差及reach另解。
+
+- [R935/R937原静盘在0.1D下的排除与短turn闭圈障碍](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)：静隆起本身排全部容差；解析短turn独立排精确根，真实96片表适用条件由附公开有向核求。
