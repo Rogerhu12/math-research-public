@@ -64,3 +64,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：两条指定高 toric 方向及真实有限相位（2026-11-30）
 
 在同右L基(1,i)内，实际2正常化子符号与137中间Kirillov壳Weyl符号均+，给Φ_L(E_D)=2(p+1)Φ_L(X^pY)、Φ_I(E_i)=Φ_I((X+iY)^(p+1))/i；并非删除一个原端点。χ−p必须在表示及两toric字符同时移除；真实ramified 2-uniformizer两匹配角色均−1。左原始base-change为Qζ8单degree4 Hecke L，角2p+1和3；右因子为E274及Gaussian角2p+3，Gamma比1/(p+1)与真中间binomial均p单位。高周期原physical valuation上界仍未付。 [完整证明](results/R1082-actual-high-toric-directions-and-phases.md)。
+
+
+### R1082：所有原 tame discriminant 的完整周期与同一三元首项（2026-11-30）
+
+固定π_g上对全部指定tame ray的平方自由d，以全未平均Pic和B(d)得到2vB(d)=vCnorm+vC_d；没有p∤h_L或L(E137d)非零假设。变动ℓ|d的球/ramified torus/Euler/adjoint因子先在特征零完整相消，质量h_L²/L(1,χ_L)²再给√d，全部变动因子p单位；原bad因此强迫每个B(d)∈p²。真实nonsplit/split有限对数读者由同齐次P_b统一，split极端两项及旧全scalar周期0均保；ΔP_b=Q^(h−1)，非零零锥上P_b=−1。此统一多项式尚未证明完整divided theta非零。 [完整证明](results/R1082-uniform-complete-periods-and-ternary-carry.md)。
