@@ -92,7 +92,6 @@ root于2026-11-30T13:11:36.434705+00:00在公共Actions临时partial sparse clon
 
 
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull de37d80212fc93996c1fb70cd3670d45b970d60a
-<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 753bbefab16ddd1a754d787fb132bb9070866411
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull 44518be5d844d2c93dc3f5c4f8bc9c6c51e4d5a4
 
 - **R1173。** 同R1165 g*整五图单一height场，所有全圈端口/整turn/两帽兼容；全g差为负半定rank1 dz²。全reach≥1/D<9.90/握≥2/held>1.9997/δE>0同场成立；整Gram .098–.101，未称改善或1ppm。固定有限源同刊，解析tube不自动转给其浮点实现；继续真3D恢复缺失长度。
@@ -103,3 +102,4 @@ root于2026-11-30T13:11:36.434705+00:00在公共Actions临时partial sparse clon
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull fc673ddcae9bd41c7597958262bc2756587436b9
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull 1dd3669f573926cd3870b3a970a1b2475704e5e8
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull f42f91e4dad5ab19b2b7e32413014e44aa54bca3
+<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 53fc289ff4c23c467718ef6d6d7a6783861a62ab
