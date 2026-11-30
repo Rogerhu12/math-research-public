@@ -1,0 +1,130 @@
+{
+  "schema": "three-completed-actions-ret100opq-source-binding-audits-v1",
+  "basis": "903d0f1b04531b6e8744df3a55a146bb2c947651",
+  "reader": {
+    "role": "Byte-exact reader of original member-path audits",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_action_source_bindings.mjs",
+    "name": "restore_completed_action_source_bindings.mjs",
+    "bytes": 2177,
+    "sha256": "f1efb6a746ff640f3712da07da30b20b2fb47552ba9e7e14deff7d71235b4657",
+    "git_blob_sha": "4246db6fee5245ff9caa57a874599efb9545259c"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-original-action-source-bindings.json",
+        "bytes": 27310,
+        "git_blob_sha": "699ef88da41326e42ac57323b6a3c29eef897ee4",
+        "sha256": "b5f2e6bbb396626432a69bd4ad2f816366765ea605b145a46999dd6e01813c17"
+      },
+      "new_note": {
+        "role": "same ended Actions audit with shared canonical source member paths",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-original-action-source-bindings.json",
+        "name": "ret100o-original-action-source-bindings.json",
+        "bytes": 20022,
+        "sha256": "aa9068067e6f7e99db9e7ce33493b7ca0ede40dd6f000aa894c04864ec09dd24",
+        "git_blob_sha": "cda175a5f8a6dbd15beb7a3eaf5a66188d12ca2c"
+      },
+      "canonical_source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-closed-public-source-recovery.json",
+        "bytes": 40182,
+        "git_blob_sha": "fcb5c1da27bac049b03962c02ae708a1771eb867",
+        "sha256": "32d326890cf9540a7edd1b1017e250255765422aafeb2962e804253fcf7811d8",
+        "snapshot": "903d0f1b04531b6e8744df3a55a146bb2c947651"
+      },
+      "original_recovery_program": {
+        "path": "topics/visible-flex-larger-amplitude/computations/reproduce_ret100o_closed_public_sources.mjs",
+        "bytes": 3952,
+        "git_blob_sha": "f42f5771205af764ea53a63724e06f1fc901127b",
+        "sha256": "625c7ce0b04cc0993399058c0c531f5fadbd8b4187211d498b6b09c901bcc43e"
+      },
+      "source_program_reads": "whole source manifest, actual parent files and indexed source edits only",
+      "completed_runs": 19,
+      "completed_jobs": 38,
+      "whole_binding_rows": 118,
+      "member_path_forms": 13,
+      "shared_actual_source_basenames": 91,
+      "full_lexical_inverse_report_bytes": 27310,
+      "original_note_inverse_sha256": "b5f2e6bbb396626432a69bd4ad2f816366765ea605b145a46999dd6e01813c17",
+      "bytes_saved": 7288
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-original-action-source-bindings.json",
+        "bytes": 50319,
+        "git_blob_sha": "83b89942552f6c02acbc177f2200b871bcba5eb6",
+        "sha256": "472e930ebc7766882690602ebf1c2d18d27d718e7886f06e2c6ab9b56e82fa2e"
+      },
+      "new_note": {
+        "role": "same ended Actions audit with shared canonical source member paths",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-original-action-source-bindings.json",
+        "name": "ret100p-original-action-source-bindings.json",
+        "bytes": 33823,
+        "sha256": "0a445d6ed79141b49c32205af08046fe286620a7cbcf3a227c7081b39d7c671b",
+        "git_blob_sha": "bca0e3d52966b0b936c6c4ed4c20170da5c26a53"
+      },
+      "canonical_source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-closed-public-source-recovery.json",
+        "bytes": 63739,
+        "git_blob_sha": "7a50bdee1a25b0451a6b676d003cffed2f8778b5",
+        "sha256": "3bb99bade4c3c98858c1e8f080b0763f4297706ccc74dd2d801d1d769b6b349e",
+        "snapshot": "903d0f1b04531b6e8744df3a55a146bb2c947651"
+      },
+      "original_recovery_program": {
+        "path": "topics/visible-flex-larger-amplitude/computations/reproduce_ret100p_closed_public_sources.mjs",
+        "bytes": 3952,
+        "git_blob_sha": "c51be798d672a190a145fea4fa065b15a242875c",
+        "sha256": "1bbac1c9fe50e2f2727424f0c78fba6abd78b3f282d88f23842e66f905683000"
+      },
+      "source_program_reads": "whole source manifest, actual parent files and indexed source edits only",
+      "completed_runs": 27,
+      "completed_jobs": 45,
+      "whole_binding_rows": 220,
+      "member_path_forms": 11,
+      "shared_actual_source_basenames": 206,
+      "full_lexical_inverse_report_bytes": 50319,
+      "original_note_inverse_sha256": "472e930ebc7766882690602ebf1c2d18d27d718e7886f06e2c6ab9b56e82fa2e",
+      "bytes_saved": 16496
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-official-closed-source-bindings.json",
+        "bytes": 26301,
+        "git_blob_sha": "eeb1812a1944892ad12426e677dee2a43205d2cb",
+        "sha256": "2d544fabab09bd5388628103d1997a27e54c1bffda174f802d764fadcc7fdadd"
+      },
+      "new_note": {
+        "role": "same ended Actions audit with shared canonical source member paths",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-official-closed-source-bindings.json",
+        "name": "ret100q-official-closed-source-bindings.json",
+        "bytes": 21539,
+        "sha256": "2d658cd291042da64b0189f1fcf0d7c84320d2ad6a880b2373d78928bb611d38",
+        "git_blob_sha": "95fdc63770e4e616a0c07a872e111d6b1a5272dd"
+      },
+      "canonical_source": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-closed-source-recovery.json",
+        "bytes": 56974,
+        "git_blob_sha": "df5eb02884f5d8d02889b7c2340b407e88571a2b",
+        "sha256": "1deaafcd3f30900f99d2603f1b507efc35df42286cdbfb8b8be484878b243409",
+        "snapshot": "903d0f1b04531b6e8744df3a55a146bb2c947651"
+      },
+      "original_recovery_program": {
+        "path": "topics/visible-flex-larger-amplitude/computations/reproduce_ret100q_closed_public_sources.mjs",
+        "bytes": 4224,
+        "git_blob_sha": "f446b91788bd14deb4b21afe137633e339f26072",
+        "sha256": "4666c90e0dfc639a529c681ff910a73de2572849002d2d87d6b74cd267fe9acb"
+      },
+      "source_program_reads": "whole source manifest, actual parent files and indexed source edits only",
+      "completed_runs": 20,
+      "completed_jobs": 38,
+      "whole_binding_rows": 86,
+      "member_path_forms": 16,
+      "shared_actual_source_basenames": 72,
+      "full_lexical_inverse_report_bytes": 26301,
+      "original_note_inverse_sha256": "2d544fabab09bd5388628103d1997a27e54c1bffda174f802d764fadcc7fdadd",
+      "bytes_saved": 4762
+    }
+  ],
+  "scope": "Only the completed audit member file_bindings is represented with the exact original JSON member paths and canonical source basenames. Every official run, job, historical status, original request, action failure and all remaining text are retained. The original three source recovery manifests, original whole source parents, parameters, recipes, and all individual scientific outputs remain their own whole objects; they were not used as substitute data.",
+  "net_topic_bytes_saved": 26369
+}
