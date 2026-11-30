@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+from math import comb
 from pathlib import Path
 
 import numpy as np
@@ -65,6 +66,19 @@ class Space:
                           extrapolate='periodic')
         self.shape = (time_degree + 1, spans, 2 * modes + 1, 3)
         self.size = int(np.prod(self.shape))
+        # Exact algebraic conversion in real arithmetic, evaluated here in
+        # float64 for the numerical search. Four time subintervals retain
+        # cancellations between Legendre coefficients before taking bounds.
+        self.time_bernstein = np.zeros((time_degree + 1, time_degree + 1))
+        for k in range(time_degree + 1):
+            leg = np.zeros(time_degree + 1); leg[k] = 1
+            poly = np.polynomial.Polynomial(np.polynomial.legendre.leg2poly(leg))
+            power = poly(np.polynomial.Polynomial([-1., 2.])).coef
+            for i in range(time_degree + 1):
+                self.time_bernstein[i, k] = sum(power[j] * comb(i, j) / comb(time_degree, j)
+                                                 for j in range(min(i + 1, len(power))))
+        self.bound_angles = max(128, 16 * modes)
+        self.bound_angular = angular(2 * np.pi * np.arange(self.bound_angles) / self.bound_angles, modes)
 
     def time(self, h):
         # New independent approximation space on exactly the original time
@@ -83,9 +97,29 @@ class Space:
                 b2 * (speed / self.L)[:, None] ** 2 + b1 * (speed_prime / self.L)[:, None])
 
     def value_bound(self, c):
-        # Quintic periodic B splines are nonnegative and sum to one;
-        # |P_k|, |cos ku| and |sin ku| are at most one on this time interval.
-        return float(np.sum(np.max(np.linalg.norm(c, axis=-1), axis=1)))
+        if not np.any(c):
+            return 0.
+        # Every meridian and time value is a convex combination of the
+        # control-vector trigonometric polynomials below. At a maximum of
+        # ||F(u)||, fix the maximizing unit vector. Its scalar Fourier
+        # polynomial has derivative zero, and Bernstein's second derivative
+        # inequality bounds the gap to the nearest angular node.
+        control = np.tensordot(self.time_bernstein, c, axes=(1, 0))
+        def halves(v):
+            d = len(v) - 1; a = np.empty_like(v); b = np.empty_like(v)
+            a[0], b[d] = v[0], v[-1]
+            for j in range(1, d + 1):
+                v = (v[:-1] + v[1:]) * .5
+                a[j], b[d-j] = v[0], v[-1]
+            return a, b
+        pieces = [control]
+        for _ in range(2):
+            pieces = [h for p in pieces for h in halves(p)]
+        controls = np.concatenate(pieces)
+        values = np.einsum('brac,ua->bruc', controls, self.bound_angular, optimize=True)
+        factor = 1 - .5 * (np.pi * self.modes / self.bound_angles) ** 2
+        # The pad is a floating search guard, not an outward-rounded proof.
+        return float(np.max(np.linalg.norm(values, axis=-1)) / factor + 1e-13)
 
     def points(self, c, j, x, u, h):
         r = self.factors(j, np.asarray(x))[0]
@@ -275,7 +309,7 @@ def solve_direction(gs, obs, regularization, hot, iterations):
 
 
 def geometry_ok(rows, material, bound):
-    return (bound < .02 and material['ratio'] > .0505
+    return (np.isfinite(bound) and material['ratio'] > .0505
             and max(r['K'] for r in rows) < 2.69
             and min(r['support'] for r in rows) > .373
             and max(r['offset'] for r in rows) < .12
@@ -301,9 +335,17 @@ def main():
     p.add_argument('--steps', type=int, default=3)
     p.add_argument('--iterations', type=int, default=120)
     p.add_argument('--observe', type=Path)
+    p.add_argument('--warm', type=Path)
     o = p.parse_args(); o.out.mkdir(parents=True, exist_ok=True)
     s = Space(o.spans, o.modes, o.time_degree)
     c = np.zeros(s.shape)
+    if o.warm:
+        a = np.load(o.warm, allow_pickle=False)
+        if (a['c'].shape != s.shape or not np.array_equal(a['roots'], s.m.bs)
+                or str(a['metric']) != 'R395-original-angular-mean' or float(a['phase_end']) != END):
+            raise ValueError('foreign fixed-g complete-waist warm start')
+        c = a['c'].copy()
+        emit('loaded-actual-complete-six-chart-parent', field=sha(c), path=o.warm.name)
     if o.observe:
         a = np.load(o.observe, allow_pickle=False)
         if a['c'].shape != s.shape or not np.array_equal(a['roots'], s.m.bs):
@@ -314,7 +356,8 @@ def main():
              material=s.material(c), C0_bound=s.value_bound(c), whole_continuous_proof=False)
         return
     gs = [Grid(s, o.radial + j, o.angles + k, o.phases + l, f, label)
-          for j, k, l, f, label in ((0, 0, 0, .5, 'fit0'), (5, 13, 2, .231, 'fit1'))]
+          for j, k, l, f, label in ((0, 0, 0, .5, 'fit0'), (5, 13, 2, .231, 'fit1'),
+                                   (11, 25, 4, .137, 'fit2'))]
     seam = max(float(np.max(abs(s.bs([0.], d) - s.bs([1.], d)))) for d in range(5))
     if seam > 1e-9:
         raise ArithmeticError(('periodic coefficient seam', seam))
@@ -327,6 +370,7 @@ def main():
         obs = [g.evaluate(c, True) for g in gs]
         old = [z[0]['peak'] for z in obs]
         best = None; rejection = dict(metric=0, geometry=0)
+        rejected_geometry = []
         for reg, hot in ((.001, 24.), (.02, 8.), (.15, 48.)):
             d = solve_direction(gs, obs, reg, hot, o.iterations)
             # A derivative fixture compares the complete metric Jacobian to
@@ -350,6 +394,10 @@ def main():
                 material = s.material(y); bound = s.value_bound(y)
                 if not geometry_ok(rows, material, bound):
                     rejection['geometry'] += 1
+                    rejected_geometry.append(dict(alpha=alpha, C0_bound=bound,
+                        K=max(r['K'] for r in rows), support=min(r['support'] for r in rows),
+                        offset=max(r['offset'] for r in rows), rho=min(r['rho_min'] for r in rows),
+                        D=max(r['diameter_sample'] for r in rows), material=material['ratio']))
                     continue
                 score = max(r['peak'] for r in rows)
                 if best is None or score < best[0]:
@@ -357,7 +405,8 @@ def main():
             if best is not None:
                 break
         if best is None:
-            emit('no-accepted-complete-six-chart-step', step=it + 1, old=old, rejections=rejection)
+            emit('no-accepted-complete-six-chart-step', step=it + 1, old=old, rejections=rejection,
+                 actual_rejected_geometry=rejected_geometry)
             break
         _, c, rows, material, bound, alpha, reg, hot = best
         accepted += 1
