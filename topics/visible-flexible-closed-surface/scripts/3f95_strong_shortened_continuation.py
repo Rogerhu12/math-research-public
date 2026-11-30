@@ -157,7 +157,7 @@ def search(o):
         part.module=bind
         return part
     mount.module=assemble
-    mount.main(NS(manifest=o.manifest,work=o.work,collar_proof=None,strategy="outer-coupled",steps=o.steps,meshes=True))
+    mount.main(NS(manifest=o.manifest,work=o.work,collar_proof=None,strategy="outer-coupled",steps=o.steps,meshes=False))
     paths=[o.work/"position"/suffix for suffix in ("parent-with-short-arms.json","outer/actual-short-arm-winner.json","coupled/actual-short-arm-winner.json")]
     selected=next(p for p in reversed(paths) if p.exists())
     m=json.loads(selected.read_text())
@@ -169,6 +169,19 @@ def search(o):
                 print(key+"="+str(val),file=f)
     S.emit("selected-for-current-whole-Gram",field=m["physical_sha"],chart=m["chart_sha"],
            fixed_annulus=m["frozen"],complete_metric=m["complete_fixed_metric"],manifest=digest(o.output))
+    if not o.defer_meshes:
+        meshes(NS(manifest=o.output,work=o.work/"physical-mesh"))
+
+
+def meshes(o):
+    S=module("3f95_strong_99958_sobolev_continuation")
+    mount=module("3f95_strong_actual_short_arm_model")
+    meta=json.loads(o.manifest.read_text())
+    files={k:Path(v) for k,v in module("3f95_strong_99958_whole_manifest").checked(meta).items()}
+    R=mount.module("3f95_strong_reduced_arm_geometry",mount.BASE)
+    o.work.mkdir(parents=True,exist_ok=False)
+    spec,checks,grid,coef=mount.physical_binding(R,S,meta,files,o.work,None)
+    mount.render(S,spec,checks,o.manifest,grid,coef,o.work/"actual-three-frames")
 
 
 if __name__=="__main__":
@@ -179,4 +192,7 @@ if __name__=="__main__":
     b=subs.add_parser("search")
     for name in ("manifest","work","output"):b.add_argument("--"+name,type=Path,required=True)
     b.add_argument("--steps",type=int,default=3);b.add_argument("--github-output",type=Path)
-    o=p.parse_args();(restore if o.mode=="restore" else search)(o)
+    b.add_argument("--defer-meshes",action="store_true",help="Retain this same-runner manifest for a separate three-mesh step")
+    m=subs.add_parser("meshes")
+    m.add_argument("--manifest",type=Path,required=True);m.add_argument("--work",type=Path,required=True)
+    o=p.parse_args();{"restore":restore,"search":search,"meshes":meshes}[o.mode](o)
