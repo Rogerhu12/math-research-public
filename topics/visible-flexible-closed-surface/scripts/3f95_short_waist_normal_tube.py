@@ -44,8 +44,8 @@ def prove(n=1024):
     if not (Q(kl,S)<K and Q(rlo,S)>rho and 4*Q(dhi,S)<Q(18,5)**2):
         raise ArithmeticError(('whole local geometry',kl/S,rlo/S,2*(dhi/S)**.5))
     # The shorter angular route for a pair separated by at most m bins has arc length < pi/K.
-    m=n//9
-    if not 2*Q(smax,S)*(m+1)*K<n:raise ArithmeticError('short arc is too long')
+    m=n//15
+    if not 4*Q(smax,S)*(m+1)*K<n:raise ArithmeticError('short arc is too long')
     bad=[];far=0;direct=0
     for j,(r,z,nr,nz,v) in enumerate(rows):
         for delta in range(m+1,n-m):
