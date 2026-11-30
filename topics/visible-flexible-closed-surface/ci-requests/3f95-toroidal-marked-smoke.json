@@ -1,8 +1,8 @@
 {
-  "source": "7fd63029f549422f9d9b899b8c021c0dca781527",
-  "workflow": "c979e96b04701f7b194c438ee12822b0a1f1fd52",
-  "parent": "b7028cf776811ae7361eeb217030d6557c22f250",
+  "source": "3d0253aa5223478abb73df9a9d49b4d027c2a8d6",
+  "workflow": "9dd217e795ce13a96ba39f0cf6f13379a9529f0f",
+  "historical_coeff": "396261e43ff1bbf386623c465be99bc3566519ad2f346b830776fbdbc3a36cb0",
   "target": "R395-original-angular-mean-and-original-inner-marks",
-  "task": "Fit actual meridian height, tangential and vertical modes with exact parallel metric, signed curvature pricing and independent complete-surface checks",
-  "request_utc": "2026-11-30 22:47:44 UTC"
+  "task": "Select the actual eight-step field and enclose its continuous whole metric, independent parent witness and normal tube; zero unresolved required",
+  "request_utc": "2026-11-30 22:53:15 UTC"
 }
