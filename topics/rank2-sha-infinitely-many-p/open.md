@@ -491,3 +491,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原开放径向的End(τ)非中央整回返已付**：实际split-normalizer等变i′、r′使r′i′/p在原A⁻上为可逆对称卷积，正确质量U=(p−1)³/2。原D⁻与全q/389/Artin Heegner λ给λ(r′i′D⁻)/p²≡−U M1 modm。裸局部单位不够；所欠是这同一原λ外向量的独立非零。 [完整证明](results/R1084-original-radial-noncentral-return.md)。
+
+
+**R1082：同一原全迹的primitive整杯积等于真实有限Sha分量长度，并完整匹配通常残余Selmer**：t^(p+1)=p及原η⁻¹ Kummer lattice=t^p O使J(z)=5i(p+1)c0/f；PT+原整minor给v(c0)=length_O eη⁻¹Sha(E/Lη)[p∞]。该有限分量的O elementary divisors成对，原Honda division以Y=X^p+小量精确识别有限Kummer cocycles，故其p阶生成元数=dim_Fp Sel_p(E/Q)。生成元≤2或v(c0)≤3足以Sha(E/Q)[p]=0；跨p上界仍未付。 [完整证明](results/R1082-primitive-cup-finite-sha-residual-condition.md)。

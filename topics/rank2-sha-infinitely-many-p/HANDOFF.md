@@ -10,13 +10,13 @@
 [此前H逐字归档](HANDOFF-before-depth-one-returns-20261130.md)，保此前完整结论及归档链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
 
 最近成功实际pull --rebase：
-- 公开2026-11-30 00:10:03 UTC，main bd3e71950e37601726c599fcda9333932ae2d28e。
-- 私库2026-11-30 00:09:54 UTC，main c02cde04d6c0d4d25bef1f4b445861c9c45f99bf。
+- 公开2026-11-30 07:01:12 UTC，main d637b87fd661081dc78e33ff925a9f869e068eae。
+- 私库2026-11-30 07:01:12 UTC，main e005a848210358d5e5275a67e97e729ef05cf341。
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
-23:52两库partial clone blob:none/单main/depth1024/cone+sparse-index；后续pull不截短历史。目录/dev/shm/rank2-public-worktree-20261129-2352、rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public及math-research是链接。00:10后执行端失效，00:12根实测No usable execution environment；每条发表前真实两pull尝试均同样失败，不计成功。仅依根8暂API备份，恢复立即真实pull两库、核README差异；checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
+06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 5340464b3e3ff99e325b6deb547ac426e175ace2；私库 7f9b1988f4de534ee1ae044b5fa831dbd2956330；2026-11-30 06:56:49 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 06:56:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 d44e3bc43119b18d3cac6ee793a302bafda3b97f；私库 55dd2184588787d1ff86f515b9632e87ca636583；2026-11-30 07:10:33 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 07:10:32 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前主攻：固定E137同一原整量
 
@@ -26,7 +26,7 @@ E:y²=x³−137²x。rank≥2及原所有strict/FS由[双惰第二除法](result
 [原整指标](results/R1082-original-cm-companion-integral-index.md)：T1=T0〈barψ/ψ〉，同Robert单位(5)平滑20；JLK非等变5.2/6.1及Kato15.9/15.9.1全Euler，v_p z1=length H²(T1)，modp维数与原T0同且≥s−1。global index≤2可排bad；尚缺无穷p上界。Γ_n范数的jn由非平凡共轭费支付，无无限p整除。
 [完整CW](results/R1082-full-companion-cw-integral-bound.md)：真−T_t Miller/Robert、LT π=−p、τ^p全投影给L(barψη⁻¹,1)/Ω=固定p⁻¹单位·C_p。实际J^(s−1)global lift的leading均有限；外系数σ在同GK_S上半线性、Cartier及SV8.8再付p，C_p/s1^(p−1)∈p^s。故v_p L/Ω≥s−1+1/(p+1)，bad≥3+1/(p+1)。只许同一完整量的上界，不用单Taylor项代全和。
 
-[真循环商norm全迹](results/R1082-actual-cyclic-quotient-norm-trace.md)：y_H=Norm_φ(s)是整quotient参数，a_H=−ρ_H、ρ_H^(p+1)=p全精度；原标记norm函数给完整C/t=−(p²−1)^−1Tr_B/Φ F_H(O)=−c0/(p−1)。所有p+1真实商/全部标记保留，End(E/H)=Z+pZ[i]。bad⇒c0∈p⁴；当前求这同frame c0上界。geometry另核固定E/L_η积分杯、primitive local lattice及residual finite-line比较，不预认已证。[双wild中心非零](results/R1082-canonical-double-wild-cm-nonvanishing.md)：Mikawa q≡−1(28p)、q≪p^1.94给p||q+1；原tame η及p野ν_(p,i)均固定，某真q野比使level Np⁴q²中心非零。完整两wild Fourier/R=p√q、modp²及带1/p的modp线保留，未得原整非零。
+[真循环商norm全迹](results/R1082-actual-cyclic-quotient-norm-trace.md)：y_H=Norm_φ(s)是整quotient参数，a_H=−ρ_H、ρ_H^(p+1)=p全精度；原标记norm函数给完整C/t=−(p²−1)^−1Tr_B/Φ F_H(O)=−c0/(p−1)。所有p+1真实商/全部标记保留，End(E/H)=Z+pZ[i]。bad⇒c0∈p⁴；当前求这同frame c0上界。[primitive整杯及残余Selmer](results/R1082-primitive-cup-finite-sha-residual-condition.md)：实际η⁻¹ Kummer lattice=t^p O、fixedψ Kato15.9.1给J(z)=5i(p+1)c0/f；PT及minor指标给v(c0)=length_O Mη，Mη=eη⁻¹通常Sha(E/Lη)[p∞]有限。CT自伴idempotent与c半线性给O elementary divisors成对。Honda真division的Y=X^p+小量匹配原finite cocycles，dim_k Mη[p]=dim_Fp usual Sel_p(E/Q)。故O生成元≤2（尤其v(c0)≤3）即Sha[p]=0；仍缺无穷p上界。[双wild中心非零](results/R1082-canonical-double-wild-cm-nonvanishing.md)：Mikawa q≡−1(28p)、q≪p^1.94给p||q+1；原tame η及p野ν_(p,i)均固定，某真q野比使level Np⁴q²中心非零。完整两wild Fourier/R=p√q、modp²及带1/p的modp线保留，未得原整非零。
 
 ## 固定theta与已封旧路
 
