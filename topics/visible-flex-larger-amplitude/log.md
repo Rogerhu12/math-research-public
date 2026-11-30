@@ -25,3 +25,9 @@
 四份真实自然结束只读observer行政回执共享同一次原观察的既有字段/trace模板。所有时间、路径、原错误及科学退出未知逐字还原；独立首8371B原回执、含实际R734计算的另一原件均不动；不从observer完成推科学完成；净7539B。
 
 本条公共Actions真实CLI pull于2026-11-30T20:31:58.342338+00:00至81d74cb264450bcf57b81abdf116f027431a05b1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RET144D — Astra-larger-e4e2a2bf-20261126
+
+14个真实自然结束原计算的行政delivery仅将437个已逐项核对的固定原request/parameters相邻引用用共同路径记。完整恢复前表示及首次原文，原完整科学源、请求、预算、结果、状态和未知不改；原decoder兼容全部旧CLI，净22243B。
+
+本条公共Actions真实CLI pull于2026-11-30T20:32:02.351123+00:00至f1269456b8c8d831c9a2c4220647471ecde59df8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

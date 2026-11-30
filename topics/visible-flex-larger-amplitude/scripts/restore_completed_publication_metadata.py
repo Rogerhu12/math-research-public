@@ -180,8 +180,29 @@ def restore_request_summary(root, sources):
     return restored
 
 
+def expand_source_member_runs(node):
+    """Expand an ordered list of neighboring documentary pointers into the prior layout."""
+    if isinstance(node, ObjectPairs):
+        return map_children(node, lambda child, name: expand_source_member_runs(child))
+    if not isinstance(node, list):
+        return node
+    expanded = []
+    for entry in node:
+        if not isinstance(entry, ObjectPairs) or [key for key, _ in entry] != [b'"original_member_run"']:
+            expanded.append(expand_source_member_runs(entry))
+            continue
+        label, prefix, names = json.loads(serialize(entry[0][1]))
+        if not isinstance(label, str) or not isinstance(prefix, str) or not isinstance(names, list):
+            raise ValueError("invalid original documentary pointer run")
+        for name in names:
+            if not isinstance(name, str):
+                raise ValueError("invalid original member name")
+            expanded.append(tree(compact({"original_member_from": label, "pointer": prefix + name})))
+    return expanded
+
+
 def restore_delivery(data, identities, inputs, table_paths):
-    root = tree(data)
+    root = expand_source_member_runs(tree(data))
     sources = None
     if isinstance(root, ObjectPairs) and root and root[-1][0] == compact(SHARED_DECLARATIONS):
         sources = check_dependencies(identities, inputs)
@@ -306,8 +327,15 @@ def main():
     command.add_argument("--repo-root",type=Path,default=Path("."))
     command.add_argument("--registry",type=Path,help="Optional complete external dependency-identity object")
     command.add_argument("--member",action="append",help="Original JSON pointer; repeat for reported members")
+    command.add_argument("--prior-source-member-layout", action="store_true", help="Print the complete preceding archival publication layout")
     args=command.parse_args()
     data=args.represented.read_bytes();obj=json.loads(data)
+    if args.prior_source_member_layout:
+        previous = serialize(expand_source_member_runs(tree(data))) + b"\n"
+        if hashlib.sha256(previous).hexdigest() != args.expected_original_sha256:
+            raise ValueError("preceding archival layout differs")
+        sys.stdout.buffer.write(previous)
+        return
     identities=(json.loads(args.registry.read_bytes()) if args.registry else obj[LAYOUT]["dependencies"])
     inputs={label:(args.repo_root / identity["path"]).read_bytes() for label,identity in identities.items()}
     result,count=restore(data,identities,inputs,args.member)
