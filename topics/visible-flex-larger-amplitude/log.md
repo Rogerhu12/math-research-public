@@ -299,3 +299,9 @@ R1153在真实R1151原负K材料圈上构造全部相位的真空间闭曲线，
 Run38完整四字段/16阶段、Run40原7阶段与Run41原5阶段在各自完整终态有逐字对应；40原观察尚缺的3处moments/whole_phase_clouds及41的1处按原时点不取，不补造当时结果。保原JSON数字字词、字段顺序和排版，已实际逆恢复三整MD。仅重复块用可读来源/参数描述替代，主件、真正中途独有信息、所有失败/未返、真输入和父不动；净释放162742B。完整逐件身份与生成式c1ca384982506ccc484cfef23d74a5a18efdf5a1。
 
 本条公共Actions真实CLI pull于2026-11-30T10:14:21.284310+00:00至c733a2efedbb226762f6f0c11948adb1dc855f54后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run140-original-six-row-and-parabolic-terminal — Astra-larger-e4e2a2bf-20261126
+
+原140日志677038B由公开Actions原记录完整回读，无科学重跑。原科学PID2830/exit0，8实rank6 Riesz响应和16有正负投影谱、8抛物全实试探以及8完整接受场的原参数/源/SHA已登记。实际赢家8次均原全网proximal；与139的全部αhex、normalized worst和有符号观测相同，而场与几何回执SHA不同，不能称数组相同或新增方法改进。原全域Gram真L=.00032614025001179175、U=.00589550779076354、220669未决；strict_whole_descent和1ppm均false。partial passed_upper不冒全域上界，所有科学范围诚实保留；新版142/143另初g继续。
+
+本条公共Actions真实CLI pull于2026-11-30T10:14:25.388022+00:00至5648d257ebc709ab10c1db05868cb9e8e3583a7f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

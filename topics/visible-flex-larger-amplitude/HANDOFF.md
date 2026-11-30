@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T10:14:21.284310+00:00在公共Actions临时partial sparse clone真实git pull --rebase至c733a2efedbb226762f6f0c11948adb1dc855f54；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T10:14:25.388022+00:00在公共Actions临时partial sparse clone真实git pull --rebase至5648d257ebc709ab10c1db05868cb9e8e3583a7f；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -37,7 +37,7 @@ root于2026-11-30T10:14:21.284310+00:00在公共Actions临时partial sparse clon
 
 
 
-- **140官方终态，科学原log待读。** sourceca7fb85e97e994845d95867834018b14dd34ca48/run46368412898/1，首job141679376951官方Optimize07:19:25Z–09:09:19Z success、job09:09:24Z success，account141742714304于09:09:32Z success；槽2–6 skipped。原完整12源/请求、同137父/g/chart和4+4、8/24/5、260min全部保[原请求](computations/run140-exact-parent-spectral-minimax-request.json)。科学PID、exit、六真实Riesz行、谱/接受场和wholeGram尚未从原log返回，宿主success不替科学结论；仅回读原输出，不重跑。
+- **140原科学终态。** sourceca7fb85e97e994845d95867834018b14dd34ca48/run46368412898/1，原job141679376951科学PID2830/exit0，4+4全部8步接受；8实六行Gram满rank6，20/40/80模实际必要范数4.2761e−5→2.0045e−5，16投影谱各3负2正。8抛物实际试探均未胜，8赢家仍原全网proximal；与139八步αhex/normalized worst/有符号测值相同，场/几何SHA不同，未冒数组逐字相同或新算法改进。全域L=.0003261402500118/U=.005895507790764、220669未决；[完整原终态](notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)保全部源参/矩阵谱/逐步身份与原预算，不再把结束科学写活。
 
 所有已结束原runner的完整规则读取UTC/head保各原终态及[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/64ae764bf1613d8018873b1e4089a48e23e26afa/topics/visible-flex-larger-amplitude/HANDOFF.md)的全部历史链；140四次原读取亦完整保本次终态。活142/143 marker原位保留。
 

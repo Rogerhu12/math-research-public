@@ -325,3 +325,5 @@
 - [R1152](R1152-a-moving-normal-parallel-has-whole-reach-above-one-tenth-diameter-and-macroscopic-held-motion.md) 真实移动平行壳的全相.1D厚度、宏观held与完整尚欠Gram。
 
 - [R1153](R1153-a-real-negative-curvature-material-circle-reverses-incidence-through-space-with-exact-period-metric-jets-and-compatible-characteristic-births.md) 同真实负K材料圈的全相空间回归、完整度量jets及兼容的特征出生。
+
+- [Run140原科学终态](../notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)：真实rank6、16二次谱、八步与完整连续Gram边界。
