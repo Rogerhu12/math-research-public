@@ -34,7 +34,7 @@ def save_increment(path,x,meta,origin,release=False):
             additive_base_coefficient=origin["coefficient"],**({"physical_support_end":"1"} if release else {}))
 
 
-def candidate_directions(models,jets,observations,windows,selected=None,priced=False,material_cone=False,guard_jet_pairs=()):
+def candidate_directions(models,jets,observations,windows,selected=None,priced=False,material_cone=False,guard_jet_pairs=(),recorded_cone=None):
     spans,modes=SPACE
     channels=3*modes+2
     rows=np.unique(np.concatenate([compact.support_rows(fixed,spans,a,b) for a,b in windows]))
@@ -103,7 +103,7 @@ def candidate_directions(models,jets,observations,windows,selected=None,priced=F
                 r,a=guard["ops"]
                 limited=dict(guard,ops=([v[:,rows] for v in r],[v[:,:,:count] for v in a]))
                 shape_pairs.append((limited,guard_jets,reserve))
-            for method,proposed,record in optimizer.physical_options(fixed,curvature,local,jets,observations,seeds,rows,spans,methods,shape_pairs):
+            for method,proposed,record in optimizer.physical_options(fixed,curvature,local,jets,observations,seeds,rows,spans,methods,shape_pairs,recorded=recorded_cone):
                 source.emit("actual_all_material_eigen_exchange",angular_limit=limit,method=method,**record)
                 choices.append(("material-cone" if method=="affine" else "material-majorant",proposed))
         for name,d in choices:
