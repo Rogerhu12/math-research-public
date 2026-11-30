@@ -341,3 +341,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：整个 usual p-primary Sha 真正注入同一个深标记双循环域（2026-11-30）
 
 三个预备惯性块分别读满原 residual Selmer 的两个符号，再先完成 C0 的 P-core 并冻结它的整个 MW 除法域。借助真实 transverse/finite 交零，受约束的最多 p 个仿射失败超平面若平行就重合，因此最后一批标记既能指定原 S/MW 的完整对偶测试，也能保全部 p+1 个深循环 core。对每个实际上层点，局部真范数 p^D red(u)=red(Nu) 与两个 Smith 深度使其读数为零，而每个非零原 Sha[p] 在某一标记仍被检测。因此全 usual Sha(E/K)[p∞]→Sha(E/U_D)[p∞] 注入。D=1 时所有非平凡有理角色已是 faithful 秩一且全 Sha 消失，遂 divisible Sha 真同构、T_U=M_U+res T_K。D>1 的其它部分惯性角色仍未包含。 [完整证明](results/R1084-whole-usual-sha-injects-into-a-deeply-marked-bicyclic-field.md)。
+
+### R1084：一个完整满导 Heegner 点在 p² 内生成整个双循环 moving 点格（2026-11-30）
+
+实际选择 Fr_q=c+p^A Id modp^(A+1)，保持全部旧点除法和真 p 位分裂，并固定每个 a_q 的精确深度 A。完整原 Artin 迹满足 pB=Σ_H a(H)B_H−a(all)P1；每个 cyclic core 原 eigenpoint 的精确首位给 B_H 内容 k=(pL−1)/(p−1)。同一全导 B 除 p^(LA−1+k) 真整，扣其真 base norm 得 B0，随后 p²ker Norm_U/K⊂Zp[G]B0⊂ker Norm_U/K。没有逐角色有理投影或独立归一；商的指数界为 p²。原非core源的因式分解仍继续。 [完整证明](results/R1084-one-complete-bicyclic-heegner-point-generates-moving-lattice.md)。
