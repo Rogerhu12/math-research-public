@@ -1,0 +1,15 @@
+# R938. Two Cartesian rings on both buffered bridges, with variable and constant end amplitudes
+
+The two public calculations below use the same buffered material target and separate histories. Their accepted proposals and elapsed costs belong to their own input identities.
+
+The variable-end-amplitude [run 46350736333](https://github.com/Rogerhu12/math-research-public/actions/runs/46350736333) completed at 04:58:04 UTC on 30 November 2026, job 141623418579, head 6cd91d37a3ee22aeb294e8a2fe05902bce697e5e. It recorded 11,274 new units and 3005.0604420969544 new exclusive seconds, reached its clock limit, reported zero whole-shell acceptances and retained the 516-coordinate state with SHA-256 a84d471ade73ea9af0a67aad286888f1341fdf59efc4154be0a43c1d9a667c4e. Its first two full physical chart peaks were 357.80837357200346 and 357.70003643445557. The final higher-dimensional trial had reported the first two chart peaks 358.3041776009046 and 358.18790424503914 when the clock expired. The official artifact 15348363415 is 5095106 bytes, SHA-256 1abfd05435bfce89993c76c3e36d1eea9e4e155f60be77f65065e760a0c63595.
+
+The positive constant-amplitude [run 46354404901](https://github.com/Rogerhu12/math-research-public/actions/runs/46354404901) completed at 04:47:18 UTC, job 141635025286, head c15474004f9e7d9e3613989168ece170f9ec2122. It read the earlier complete phase-zero orbit meshes, set both amplitudes to .08 and kept full insertion. Five successive 90-coordinate proposals passed both co-moving signed-Gram tests and the reselected whole-target orbit comparison on both meshes. The final retained raw proposal has 516 coordinates with SHA-256 32ce6a1a4c6252799bff52ba96805f241e87e8f78475909399ffaad94faa8e1d. Its two directly measured interior-core peak strains were 356.55948579234416 and 356.27599016496043. The normalized core of the middle shoulder excludes both of its taper windows, so a large residual already occurs in the measured bridge interiors.
+
+| Constant-amplitude complete chart readout | Before, work | After, work | Before, independent | After, independent |
+|---|---:|---:|---:|---:|
+| Relative Gram peak | 357.80837357200346 | 356.55902333867664 | 357.7000364344555 | 356.48177219579054 |
+| Gram RMS | 31.19946099410867 | 29.59942830721728 | 35.16769222021741 | 33.096809367976356 |
+| Phase-zero PL diameter upper | 4.546705484390259 | 4.046155869960785 | 4.703165292739868 | 4.176906049251556 |
+
+Both models reported the same chart values on each registered input grid. The official artifact 15348331150 is 10026156 bytes, SHA-256 1fc8bc34b684e51374fca35034627101746f7d1d7929a24916a302331f23a12a. Its raw-angle-search-state.json records the separate whole-shell acceptance decision, both complete gate vectors and the final two swept-PL lower bounds. Five successful proposals in the co-moving objective are not by themselves five whole-shell acceptances. The measured Gram peaks remain far above the requested threshold, and neither calculation supplies a qualifying continuous shell.
