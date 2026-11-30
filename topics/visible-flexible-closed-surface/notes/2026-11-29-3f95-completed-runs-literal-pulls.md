@@ -435,3 +435,15 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 | 46370433465 / 141685753581 | 2026-11-30 07:00:41 / f0bf9d1fb3219f76695d51c728e97df8a5d1dab6 | 07:01:32 / a53dcf74fb581618ad6333efcdc38627a1e9a68a |
 
 每行实际规则blob仍为public根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic e2318baaa5a03c730200c26500ea2ddea7de7615、private根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。根逐个读取三准确private HEAD的QUEUE.md；均blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c，本题仍本会话/2026-11-29进行中。最新小时期限08:34 UTC；旧作业拉取不倒退期限。
+
+## full-phase-Jacobian-fixture-0806
+
+根实际直接读run46378888149/job141712926578完整终录，新独立物理Jac/时间插值fixture成功；科学9736838776858334c4955874570de04780604515，workflow21faed12436d0004e9d5c287bb08d99c31f39bfb，triggerca62224a14ddc716c9724e9a185d7796fa2549a0。未重生旧真实曲面。
+
+- 2026-11-30T08:06:58.0492787Z public literal pull HEAD 6825852c6cbb1d94e075c935129ae185b9452f4d
+- public root README 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- topic README e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T08:08:18.2793737Z private literal pull HEAD b216188672ddeba48775b8a77ddbc54d9e54b6e1
+- private root README 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+两库均真实partial/sparse clone与pull --rebase，公库两README diff通过，私根blob不变。根读取准确私HEAD的QUEUE.md，blob4825faff6c584e471bd39e6e24e4b9b8c804bf41；本题仍Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29进行中。最新小时期限09:06 UTC。
