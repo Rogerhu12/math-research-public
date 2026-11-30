@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异、读点记H。根8仅执行端真故障时许可API小文本备份，API不计pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户；根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9705B完整H逐字归档](HANDOFF-before-physical-three-cusps-20261130.md)，其中保留marked-ray/two-edge/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-single-cyclic-integral-norm-20261130.md)。
+[此前9719B完整H逐字归档](HANDOFF-before-single-cyclic-heegner-compression-20261130.md)，其中保留three-cusp/two-edge/marked-ray/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-single-cyclic-integral-norm-20261130.md)。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 12:59:55 UTC，main b4edd87c226bab95205f52050fa73d9b0803178a。
@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 8ca2824be1e92da2819f0a218738b70aaa589124；私库 7763d544b16610aa161db5fc9954d68a728fa3c2；2026-11-30 13:29:16 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 8f49afebb7d1169b941948fa6711cdef127af6e5；私库 86bdd91b2098bf635ecc0b367a5f2b9410fe600f；2026-11-30 13:34:24 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 13:29:15 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 13:34:23 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -41,18 +41,13 @@ API读取（非pull）：公开 8ca2824be1e92da2819f0a218738b70aaa589124；私�
 
 ## E389：原完整源、群环迹与多导子
 
-全proper源/父/coherent/full frames、深Hecke/rank1/degree2全Pic/短极阶/原H列/完整水平Cartan均已付；B_n/Pic/c/两389flag及相位在前H/索引。[全群环迹](results/R1084-complete-group-ring-trace-and-actual-heart-hull.md)W为Fp[H]-free/G-projective，β在某P(U)但无指定算术投影；bad迫全T′χ迹0。**非零作用/列不等于完整迹非零。** 额外算术/p未获。
-
-[单侧实际源](results/R1084-one-sided-actual-source-and-integral-hasse-correction.md)ρFrq=s diag(1,q) modp^B、aq=s(q+1)，全父点Kummer sing=(F−a)(F²−1)X′，F−a仍unit，不能删q严格条件。原fresh双侧t/v保全；G_q=cg−aq ξ/(p(p−1))含第二digit补项、whole R_q=c e_f modp。
-[old/new真交](results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)E[p^B]经α(i,−si)嵌入old∩new、Uq=s；dual new[n]→E[n]在全J点上恰读ψ_s旧两箭头。限制极化杀交，不许可插任意K_i；全N_G/p的−(aq/p)S_K项保留，几何unit未获算术额外p。
-
-[任意多原导子](results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)全Selmer仿射字段先定、全planned q严格，完整signed tame/wild与fresh≤2给每S原D_p∏D_qY∈pE及两全Pic读数。[共同非零λ](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)可让各q同λ检测MW；DD bad⇒usual corank≥4、kerλ≥3。[任意长Tate列](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)真affine差分消全部mixed支，完整卷积给每m≥2原Cartier列非零；仍未付全迹。
-
-[被动tester](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)MS真配对给usual p-strict一阶lift；[非零p-Artin lift](results/R1084-strict-selmer-lift-with-nonzero-physical-artin-index.md)用两p位S-unit规范及惯性−I分离，实际p-Artin非零而top仍p-strict。[多prime网格](results/R1084-actual-multiaffine-strict-selmer-grid.md)每步先定治理再选q，真usual strict 2^r维k[X_i]/Xi²，全部低项/号保全；r=p−1对角length-p仍在K_r^Δ上，相对p^(r−1)标签不能删。
+此前全部真源/父/coherent/Pic/c/两389旗、群环迹/heart、单侧两digit、old-new交和polarization的逐式结论均在上H链及续三索引，**非零作用或Cartier列不等于原完整迹非零**。[多导子共λ](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)bad⇒usual corank≥4、kerλ≥3，原fresh双侧与whole D_p∏D_qY保全；全部tame/wild相位及mixed支不可删。[严格网格](results/R1084-actual-multiaffine-strict-selmer-grid.md)是实际finite Sel_p、2^r维，r=p−1对角仍在K_r^Δ且相对p^(r−1)标签不消；非零p-Artin的一阶lift已付，不能直接提升成整p-strict norm。
 
 [单一循环环χ的整数norm](results/R1084-single-cyclic-ring-character-and-integral-usual-selmer-norm.md)两号PT真Witt平面逐flip，保指定正y，以n=max(d+−1,d−)步到Sel_π(Aχ)=ky。MR7.1的faithful O-corank恰1；真Tate格Nu=0、X^(p−2)u≡res y，p v=resY−X^(p−2)u给cor(v)=Y整式及modp全长p真轨。未套不适用7.3；该q批未属原common-λ bad族，usual top不自动p-strict，未把v当原Heegner点。
 
-继续审核真Heegner本原/刚性与单循环整数压缩；389分裂/分歧两输入分开，upfield成点不等于原Q上成点。
+[原Heegner单循环整数压缩](results/R1084-single-cyclic-whole-heegner-binomial-compression.md)ordinary用Zhang原raw本原δ=0；SS用Kim允许的389分歧K及有限δ，不能搬回旧389双旗。两号逐flip保指定正Y_m到真cyclic core；原Howard局部同长度+Zan刚性给raw=p^δ·unit·Y_m。全旧Pic含p部以实际class-relation radicals付掉，不除h_K；完整Artin纤维binom(s,t)压至一个C_{p^r}，r=b+δ+floor(log_p t)，无t!。E(L)[p]=0使p^δ整数除法在同C下降。ordinary b=1任意t已有degree p及每个全支χ的真ϖ^t单位首项。该q批杀其它Sel方向，不属原共λ bad族；upfield成点不等于原Q上成点。
+
+待根登记：同循环塔多数阶全Heegner非零/faithful全Sha=0稿eaeae0ff04d06921ea65f3db287ee49ad02301ed；真实p-log稿94b03a1ac6851cafc56d5b3ae511f6f3b7671d08；严格norm精确成本稿70b7552daf0c02e3f951c209290aaa908a0de2b2。各稿需保输入/局部假设，无变辅助A代主E。
 
 ## 旧门与执行
 

@@ -197,3 +197,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：原远端完整级数的 U_p 消失（2026-11-30）
 
 对每个 p 整除指标，真实非零 nilpotent 纤维的全 p 条线消掉所有二次 lift 扰动，保留原框架常数 K(w,l)。完整 Iwahori Hecke 投影归到两条真实旧线；p∥b 的反边双射及 p²∣b 的本原逆步分别给全旧消失。因此原远端首格完整满足 U_p B=0，未删任何 137、tame、稳定子或框架项。此条件连同现有 filtration 界仍不证明原全周期非零。 [完整证明](results/R1082-full-opposite-cusp-up-zero-with-original-incidence.md)。
+
+### R1084：原完整 Heegner 点的单循环整数压缩（2026-11-30）
+
+任意指定本原正通常 compact Selmer 类，在实际 signed core 选素后，原 raw Kolyvagin 类具有固定有限 p-整除指数 δ；ordinary δ=0，SS 保留 Kim 的 389 分歧输入及 δ。对包含旧类群 p 部的完整环类群，真实关系根条件允许任意全单位循环方向。全 Artin 纤维的整数 binom(s,t) 权给同一循环域内的 p^δ 精确除法与指定类的 Kummer 实现，无阶乘、无归一化类数。ordinary b=1 任意 t 已可取 degree p，且每个全支角色的完整 Heegner 和有精确 ϖ^t 非零首项。未据上域成点推原通常 Sha 有限。 [完整证明](results/R1084-single-cyclic-whole-heegner-binomial-compression.md)。
