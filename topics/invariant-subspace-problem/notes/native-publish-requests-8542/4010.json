@@ -1,0 +1,35 @@
+{
+  "number": 4010,
+  "message": "ISP 4010: return the actual complete t-zero FIRST and its necessary C39 ordinary cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-tzero-C39-return-4010-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-tzero-C39-return-4010-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3991 p0、4004整HA、4008η双头零面闭；4010真t0必要C39/全15返回，单域待付；首算前09:42:10另读47f6b0b11ae6747c69c2ee8536b6a51452723130双规无变；3971尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0原闭、u/A/c/p已付；3993十V、4001 Δ两头、4002一般I4原cover保。t0有3996双参、4005 D0/Dhalf/W0、4006 v0、4007 B/半权/QB头及N2两向原合成。[4010实际全15/七源FIRST的必要C39普通覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md)已完整返回：run46392990404/job141759812920/1，0.364579160s/exit0/RSS42540KiB，12记录全成且无本次未返目标。先保7字面零及NB1依赖；七源全扫gcd1，唯一S^0目标1；所有QQ(x)分母清Dx48，全15 NUM/DEN及RAW精确回乘，非零标签仅P2/PB1；仅剥旧c的9次因子得C39（degree39/39terms，SHA82cc0f92...），未知x纤维/全重数保。尚未闭整个t0；新C39所有常数域原重数FIRST仅静态准备、不预执行。v=p且Δ0的新H付款/八行V恢复及后继PB头两纯稿已交待核推；不依赖t0已空，不续资源尾。"
+    ]
+  ],
+  "indexEntry": "- **实际完整首算／准确t0全十五原来源的必要C39普通覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md)；[实际12记录与执行回执](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-metadata.json)。0.364579160秒、exit0；七源全扫gcd1但QQ(x)真分母清为Dx48，完整15 NUM/DEN与RAW普通返回后仅剥旧c九次，得到C39必要条件。全部未知x纤维和重数保留，不称t0已空，无本次失败尾。",
+  "logLines": [
+    "4010归档4009唯一FIRST实际run46392990404/job141759812920/attempt1，09:42:10.227571–10.592285 UTC，0.364579160s/exit0/RSS42540KiB、stderr0；12数学记录全部返回。源码/输入hash与登记吻合，Python3.12.14/flint0.9.0，0预执行/0重启，未触预算，无本次未返目标。",
+    "完整15实际P/N/mean先形成，七字面零与NB1依赖正确；固定七源indices2/4/7/8/12/13/14全扫，第二源后gcd1但后五仍返；唯一S^deg(g)=1，未因式/换幂/换源。实际支持与每一NUM/DEN的旧c/gD分母全返。",
+    "真Dx次数48/48项SHA7af8d117dc41ce15e79abf350aa0a2e566dd0d91983373cfab35a7504bfb755d；全15 RAW普通回乘后只剥旧c九次，C39次数39/39项SHA82cc0f92b9f06b0cd2b45c5a886b48824e80102e28a0dd5642985bfdcb8d32b0。非零原乘子仅P2/PB1，cert a276b06ae5838b6a01526a782d6ec329ac9f96598ed8b6c07c9d500958fc6bbc。",
+    "09:42:10预执行又实际pull main47f6b0b11ae6747c69c2ee8536b6a51452723130，根/topic规则blob仍99c5ad8/5fbd905，H另记。这里只给整t0必要C39；后继全常数域/原重数静态登记准备，未知纤维及一般3+2保留；所有旧冻结尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md",
+      "blob": "099dc4b6f87a51e193365e16e42c0bcae0faecf4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-metadata.json",
+      "blob": "c2a3dc34df0eb0d4b962f79eb68eb0052328a252"
+    }
+  ]
+}
