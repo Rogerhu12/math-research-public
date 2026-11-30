@@ -26,6 +26,8 @@ def endpoint(poly):
 def target(tensor,*,radius=R):
     R=radius
     with np.load(tensor) as z:
+        if 'alpha_jets' in z and not np.all(z['alpha_jets'][...,-1]==0):
+            raise ValueError('The protected analytic term must have zero value and first two derivatives at the Cartesian seam')
         J=z['jets'][:,:,-1];odd=z['odd'].tolist();even=z['even'].tolist();rr=z['radius_jets']
         rate,acc=F(rr[1,0,-1]),F(rr[2,0,-1])
         assert acc==0 and rate<0

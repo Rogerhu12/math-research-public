@@ -1,4 +1,4 @@
-name: Held10 Cartesian development of the actual fixed threefold microtail cap
+name: Held10 all-point sampled Cartesian development of the truly matched threefold microtail cap
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-frozen-first-complete-microtail-cap
+  group: held10-605683e0-q20-frozen-matched-complete-microtail-cap
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 679e9e2f30527f4f4f931ba8206cae047cdcdc1c
+  RULES_READ: 1dd3669f573926cd3870b3a970a1b2475704e5e8
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -50,8 +50,8 @@ jobs:
           path: ${{ runner.temp }}/template
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15379105996'
-          run-id: 46417969421
+          artifact-ids: '15379784948'
+          run-id: 46423239418
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/tail
@@ -64,18 +64,11 @@ jobs:
           path: ${{ runner.temp }}/design
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15377807368'
-          run-id: 46417969421
+          artifact-ids: '15378598003'
+          run-id: 46421310790
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/annulus
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15379902681'
-          run-id: 46422987481
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/raw-jets
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: '15375295329'
@@ -89,7 +82,9 @@ jobs:
           import os,sys,subprocess
           from pathlib import Path
           t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"]);g,=(t/"template").rglob("linear-graph.json")
-          p,=(t/"tail").rglob("packet.json.gz");raw,=(t/"raw-jets").rglob("all-physical-nodes.json.gz")
+          p,=(t/"tail").rglob("packet.json.gz");src=t/"new-tail-native/bundle/topics/visible-flexible-closed-surface"
+          subprocess.run(["node","--max-old-space-size=2500",d/"threefold_micro_raw_jets.mjs",src,g.parent/"config.json",p,t/"matched-raw","068614e5a819f82527f1933788c39386807f2b8c14167665aba308a220ec3989"],check=True)
+          raw=t/"matched-raw/all-physical-nodes.json.gz"
           B=t/"material-background.json.gz"
           subprocess.run(["node","--max-old-space-size=2500",d/"threefold_micro_background.mjs",t/"new-tail-native/bundle/topics/visible-flexible-closed-surface",g.parent/"config.json",p,B],check=True)
           subprocess.run([sys.executable,d/"threefold_micro_development.py","--annulus",t/"annulus","--disk",t/"disk","--design",t/"design","--raw",raw,"--background",B,"--out",t/"complete-actual-micro-cap"],check=True)
@@ -97,8 +92,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-real-threefold-disk-with-microtail-and-fixed-open-pole-${{ github.run_id }}
+          name: held10-truly-matched-threefold-disk-and-fixed-pole-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/complete-actual-micro-cap
             ${{ runner.temp }}/material-background.json.gz
+            ${{ runner.temp }}/matched-raw
           retention-days: 7
