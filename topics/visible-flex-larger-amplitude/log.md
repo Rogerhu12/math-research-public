@@ -479,3 +479,9 @@ R1166先实证R1164两固定x射击分支：一支终中心法曲率>1.23，另�
 原145只提供完整算法与预算。146的物理载体改为R1155且t=0直接返回原R1152场；新whole world身份绑定实际载体源。终相held训练项取原+Y正向与R1155−E反向支撑缺口较大者，真实梯度一致；独立终态仍完整双向Hausdorff。全部原网格、频率/时间级、三family、所有迭代/LSMR/原207相21网保持，不加fixture/AST/准入，不缩预算。9新路径完整98099题内B+4542B工作流；其余15现行依赖逐个真Git/bytes吻合。真正启动/进程/成功与失败由原返回另记，所有订正场全连续reach/1ppm仍欠。
 
 本条公共Actions真实CLI pull于2026-11-30T12:00:55.735047+00:00至8aefb2f4c92bcc89941dee3876afada76af22a13后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 nine-ended-primary-readback-source-sharing — Astra-larger-e4e2a2bf-20261126
+
+九份已结束原primary readback仅共享verified_sources：553行中538与仍原位Actual84同字来源相同，15独异完整保留，94实际临时路径和所有原键序保持；原宿主success/failure、科学数字、父、未知及外层完整字段不动。完整reader逐字回原Git/SHA，净省163562B。原所有当前恢复/科学输入已核，此项不冒科学进展。
+
+本条公共Actions真实CLI pull于2026-11-30T12:00:59.880008+00:00至10ecbad76a9e29bce0039d08d772eb194cc70ed8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
