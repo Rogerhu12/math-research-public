@@ -38,17 +38,13 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 [独立C10面积步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)和C8旧部分账按各note，不与13相加。正角图的精确面积定理不由有限积分代替；剩余剪切仍开。[全盘双Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)的J零+真球面积给三Gram，整边连续通量比给单射/畸变；有限能量/通量不作连续排除或证书。[轴心全盘](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)给真实帽圆靶、全局正角图/正半径与C²整领，从而全相闭嵌入；薄领的三Gram/曲率及整像宏动仍须真解。沿最新实际父态推进。
 
-**R938：旧715/半幂/整领限原输入和原类，详open/notes；新λ4的完整初g固定，不跨材料相加。**
+**R938：固定λ4完整初g，旧715/半幂/整领仅限各原类，不跨材料相加。** [原完整参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)与[共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给数学D0<2.682，目标.2682；实际binary新624相关控制单列公开返回，旧19端项直接沿原note。
 
-[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、D0<2.80（现[共同球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)改进为2.682）、diamH≥1.70、整初像宏距>.895及δE>0；硬片绝对.28球不代自由肩。实际选λ4后全初相g含混合项固定；λ1/2/8/64是不同材料。
+[原18邻时步](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md) run46476801052/job142053034591为18工作/0全门、570293873531ns；官档15406681980/207267B/SHA02788bbb…。base23335548…/nodea2c9b69d…(21,186,3)，末η1.60132/κ×.28=5.55166/硬盘侵.20192928；.505/.575曲率110.79/119.67保留。
 
-原上口/硬盘证明及19个binary端项实核沿results；数学全μ证明不自动授binary中间μ。
+[新早铰链](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)保同一F0，两迹原样；A−.40/r.32/角.78，下游原微弯整片刚转。H现为u<−.40、diam≥1.6；上盘Ry(.65t)+(.10t,0,−.36t)。解析全时硬盘/两互补球余>.577，终tip对整初像>.886；两对径分别真长/端迹/|κ|<1/.27，不授共同肩。10件源从原两数组仅择0/.4/1种子，186空间/正径钟/真两弯盘接触/原材料独立反图合解，旧中时坏点及.98125全保；径钟不计新物理像。有限原函数的真实硬片Gram与全肩门另测。
 
-[十八次邻时更新](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md) run46476801052/job142053034591为10块/29试/18工作步/0全门，570293873531ns；官档15406681980/207267B/SHA02788bbb…。真base23335548…/nodea2c9b69d…(21,186,3)。末η1.60132/κ×.28=5.55166/球4.60131，U_z−.910784、弦1.12290、两径亏额负、宏比.33823656；真硬盘仍侵.20192928。保.98125和新.505/.575，中时κ×.28=110.79/119.67，.575球32.95。继续真硬姿态/宽肩，.1D0必要门与绝对充分设计尺分开；径钟不计新像。
-
-[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)对原下盘精确g迫U_z<−.758；实际最短线排旧上口−.25至径Gram1e−6，仅所述数学硬片输入。Q_y(t),b=(.74t,0,−.62t)全相硬片.28球及单p0真长端迹通过；[对径证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以真实pπ及全出口最短线同时排该姿的精确g和1e−6径容差，不排新硬姿或新下盘。[全标记出口界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)保真开发速度/标记误差、可分两端弧及全出口inf，连续角胞下估才给全出口界。实际finite原函数不继承解析门。初相共同球给D0<2.682、目标.2682；新624有理控制等公开实际返回。继续物理改形和全肩，径钟只改注册。
-
-[全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已证全三Gram<1e−11、下盘+领含全部自对的两序两号.28。限定共同连续五阶残量精确障碍不排一般C²；实际finite原函数和未接完整肩仍另做。
+[原强制经线](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)排旧上口−.25至径Gram1e−6；[对径最短线](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)同时排原下盘大姿(.74,−.62)的精确g/1e−6，不外推新下盘。[全标记出口](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)真速度/标记误差+可分端弧+全出口inf给必要界，角胞下估才连续。[解析全角领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)宽1/4096三Gram<1e−11/下盘+领两序两号.28；有限原函数/新铰链不继承该数值界，共同五阶障碍不排一般C²。
 
 ## 全域工具与继续动作
 

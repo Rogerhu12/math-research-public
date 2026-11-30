@@ -531,3 +531,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R940C：轴心、真实固定帽与全相嵌入自由盘](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)：全局角图/极点/完整C²领已给出；同g、reach、宏动继续求解。
 
 [R940C：两个真实坐标步与一次球扭](notes/R940C-two-spatial-coordinate-updates-and-one-spherical-twist-on-the-thirteen-update-surface.md)：真实C16，独网η.1219138，κτ1.050295仍未过。
+
+[R938：更早下盘铰链及两条真长度经线](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)：同F0的新硬端全时分离；各对径可行而完整二维肩继续真解。
