@@ -5,10 +5,10 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`6c7d57f7ee622a303c3d65a25a3b5e70d2e48659`（2026-11-30 06:50 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
-- 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`1f105a24f780b42980d806d3cd72cda9f93fb946`（2026-11-30 06:20 UTC核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
+- 公开规则已读提交：`26743c65b7613b101781fee1be29cf48cb39b174`（2026-11-30 07:09 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`185c0233b1b0bff93d926abee2a7cd748d11f24d`（2026-11-30 07:07 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
-- 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，已回收完整归档`../recovered-artifacts/<artifactID>/`。前会话旧host目录在本机不存在，不能冒原路径字节可用。
+- 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后旧本地字节丢失，双仓已重克隆/真pull；按原Actions ID恢复所需完整场到`/tmp/held10-605683e0-artifacts/`，未取回者不得冒路径仍可用。
 - [接手时完整原H](https://github.com/Rogerhu12/math-research-public/blob/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-held-10pct/HANDOFF.md)保全部旧读头、原完整来源、本地未推状态。原R1–R127保留，不重做已登记结论。当前文献复核继续；Hu 2026-11原文与本仓库同源，不当作独立量化10%结论。
 
 ## 完成门
@@ -44,6 +44,7 @@ q20 [16×4真实返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)：run46
 - R128同NPZ真实843264位置盒已运行；半柱h=3/32给W>.39954818/R<1.58446783。条件e=.0025/.0105的held/D>.12425/.11861；新e=.037窗口仍>.10033，允许缩短活动前缀/换切口而重付实际尾经线、梯度和曲率。源及输出SHA在R128，禁止重做该扫描。新reach要求.03D更严，仍须真正闭场。
 - R129已严格证满24H切口的正支及零平均动量根；原全非平均斜率保留时A>.87934/D>.99237，原384点零模只须平均径向斜率增加(5.9e−13,6.2e−13)，非连续积分的零模定理。不能把旧全域minA下降冒切口障碍；完整深尾/远界/前缀seam仍另付。
 - R130实际原平台直母线新锥领已全角认证到r=.21，metric<4.696e−8/K<4.024；准确C²旧侧修补metric<2.446e−7/K<8.930，support>.3489993。新r=.24物理尾已真到58/1152、2832行1.1413678e−10，完整态SHA c8f8ef90…；高度已匹配但斜率/二导差.01292/.08948仍欠联解，见新物理尾note。不能把不同g的新入口算原加密。
+- R131新.24尾的真实完整背景已证正归一λ∈(36.26318,94.81220)、高度差<.02364017；同场经线L<.3655，若真实诱导梯度≤.925则尾support>.099。准确接R130且满足其余前提可给D<3.168936/held比例>.12602；背景K≤8不是非线性场K。
 - R108/R115固定帽及相位群可证全E(3)非全等，必须同一闭图；R111/R118插柱与整像距离须先有同场reach。R97–R101/R110/R114固定g精化/全时接口须实际导数/逆界，有限差不是Cauchy证明。
 - R119/R120/R123/R124是不同物理输入；R125必要值约束最终几何，不能拒合法中间小G。
 
@@ -53,6 +54,6 @@ mixed15/M64 新诊断：[完整计数](notes/2026-11-30-605683e0-mixed15-m64-mes
 
 ## 当前继续
 
-1. q20原同Cauchy外领已实测4种RK及默认根起点可修，仍未全尾；见[完整回执](notes/2026-11-30-605683e0-q20-full-cut-inward.md)。满24H空间BVP已真接受53/1152段（2592行2.680159108874146e−10），全54×48态SHA f89b074e…；54默认guard失败，[空间回执](notes/2026-11-30-605683e0-q20-spatial-first.md)已登记。新`couple_spatial.py`把53真DN的全部74×24导数、完整短域audit接原完整固定前缀，临时内Robin清楚标识，尚非1152全尾。并行细格幅值延拓已真到.03（artifact15352749665、残差7.92752e−10），继续全幅/新切口与真实seam。
+1. q20原同Cauchy外领已实测4种RK及默认根起点可修，仍未全尾；见[完整回执](notes/2026-11-30-605683e0-q20-full-cut-inward.md)。满24H空间BVP已真接受53/1152段（2592行2.680159108874146e−10），全54×48态SHA f89b074e…；54默认guard失败，[空间回执](notes/2026-11-30-605683e0-q20-spatial-first.md)已登记。新`couple_spatial.py`把53真DN的全部74×24导数、完整短域audit接原完整固定前缀，临时内Robin清楚标识，尚非1152全尾。并行细格幅值延拓已真到.055（artifact15353819032、残差5.544874746472951e−10，全场SHA5e5c10d7…），继续全幅/新切口与真实seam。
 2. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
 3. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。
