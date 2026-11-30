@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：ef8422b4ef774837bacbdfb5f625b52b50818988**（2026-11-30 11:57:22 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **ef8422b4ef774837bacbdfb5f625b52b50818988，2026-11-30 11:57:22 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：92cc26f5b83a7edda8b8804326ba3806b56855c6**（2026-11-30 12:05:30 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **92cc26f5b83a7edda8b8804326ba3806b56855c6，2026-11-30 12:05:30 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不在，已新clone filter=blob:none、depth1、非cone仅根README及本课题，11:40真实pull成功；课题137M<200MB；11:47工作挂载满，仅将本会话clone/文本移至/tmp空闲盘后续真实pull。历史Actions真pull为c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae/10:53:21，run46404138318/job141797941757。环境失效期间根规8小文本API检查从未冒称pull，恢复后已转回终端；非FF立即pull --rebase并再推，循环至成功，不force。root独占本课题main，代理只给未引用blob。PAT只CLI；数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -25,6 +25,8 @@ R1510原R+V逆Norm包以ωε_d降至固定K反圆分线，dp圆分单位和临�
 R1501/03/05的两个真实𝔡扭参考、全坏位、v₂(C_T)=2、非零L值与RubinTh10.8惰性p已付；固定有理F̃_i的挠值是真全局单位，完整原始点轨与[-p]分布给域Norm。R1490/94/96/99的三临界、同δ、实际Norm和J_p=1−S_p(A)沿前态。四指定整数不是任意第二位，全部F₂0/τ0/c₀0保；全域式同立仍待排。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1519](results/R1519-original-positive-Miller-elliptic-contact-and-complete-Mobius-p-slots.md)原P2的Miller原函数在指定椭圆标架成为Y=E/(κBⁿU)，保I_Q的真实接触与首漏Δ。全部Möbius两deck在原单支下降；SS三极、反标记和simple校正全保。最高λ³ᴺ行准确读取−Q的p槽，输入P给同全域恒等(9)；−1/8仅旧局部校准，未证whole-MW可选该输入或剩余项不能抵消。
 
 [R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
 
@@ -54,4 +56,4 @@ O2/O3保全good-mask、真实CM α/同源尺度、低forcing、Euler/Bernoulli�
 
 ## 接续
 
-R1510 daaba5ef6d、R1512 cda9f31fec、R1511 f6c0323687、R1513 e42047bd0b、R1514 119b44bc6f已推；R1515已推f1d529e28a。root/O1续整个positive与P2/前缀；O2续三斜率全零与原三同源；global续全Gbar对实际Ω/η列和整格。R1517已推54402fc1f5，R1518本条登记，R1516/19–22在推进。O0–O6全OPEN，继续，不等阶段回复。
+R1510 daaba5ef6d、R1512 cda9f31fec、R1511 f6c0323687、R1513 e42047bd0b、R1514 119b44bc6f已推；R1515已推f1d529e28a。root/O1续整个positive与P2/前缀；O2续三斜率全零与原三同源；global续全Gbar对实际Ω/η列和整格。R1517已推54402fc1f5，R1518已推3ce97f4fab；R1519本条登记，R1516/20–24在推进。O0–O6全OPEN，继续，不等阶段回复。

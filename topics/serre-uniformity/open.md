@@ -50,6 +50,8 @@ R1485只排四个指定二挠平移j；原Z支撑阶p、新D支撑阶2p及固定
 
 ## O1：原两jet及真实p进位
 
+[R1519](results/R1519-original-positive-Miller-elliptic-contact-and-complete-Mobius-p-slots.md)原P2的Miller原函数在指定椭圆标架成为Y=E/(κBⁿU)，保I_Q的真实接触与首漏Δ。全部Möbius两deck在原单支下降；SS三极、反标记和simple校正全保。最高λ³ᴺ行准确读取−Q的p槽，输入P给同全域恒等(9)；−1/8仅旧局部校准，未证whole-MW可选该输入或剩余项不能抵消。
+
 [R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
 
 [R1513](results/R1513-original-second-full-Cartier-block-and-canonical-Lame-primitive.md)高输入PR的Cartier像恰rem_BP(X^(2a−1)T_Z((θ+a)R)^p)，在全BP为同构；三角Hermite回原低输入，其余核全列J=−3T_A(1/t)/P(1/t)。同一Z_can与真实Lamé受迫式锁全局原函数及O补偿，Q的p零槽可消失。两个原Gaussian行有指定全逆像S±并共用J；仍保P2/∞及同Λ≠0。

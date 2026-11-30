@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原正Miller的实际椭圆接触与完整Möbius首p槽（已证明必要式）**：[R1519](results/R1519-original-positive-Miller-elliptic-contact-and-complete-Mobius-p-slots.md)原P2的Miller原函数在指定椭圆标架成为Y=E/(κBⁿU)，保I_Q的真实接触与首漏Δ。全部Möbius两deck在原单支下降；SS三极、反标记和simple校正全保。最高λ³ᴺ行准确读取−Q的p槽，输入P给同全域恒等(9)；−1/8仅旧局部校准，未证whole-MW可选该输入或剩余项不能抵消。
+
 - **三原像实际Frobenius与全退化混合单位的两个迹（已证明必要式）**：[R1518](results/R1518-original-three-preimage-Frobenius-and-mixed-unit-traces.md)原Ψ_p/Ψ_π交换给同Xi全函数桥；三原像有限半对数和实际MJ.6尺度锁D(a_i)=aC r_iℓ(G_i)，a≠0沿旧单根高度。原乘积与MT.1恰为同三次代数的Tr(wD)=Tr(wΛD)=0；a≠1时(x+2A)D为常数，D0iff固定单位型全p对数零且迫τ0。真实τ非零时可读原a，全部a1/τ0/调节子零保留，未证四点互斥。
 
 - **完整正Cartier的有符号普通矩与实际Miller极（已证明等价式）**：[R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
