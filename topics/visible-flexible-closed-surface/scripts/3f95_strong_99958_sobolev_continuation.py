@@ -196,8 +196,38 @@ def solve(o):
             break
     out=dict(parent=started,position=str(selected.resolve()),physical_sha=digest(selected),frozen=F.ids[2],
              chart_sha=F.ids[-1],chart=str(o.chart.resolve()),history=accepted)
+    files={k:str(getattr(o,k).resolve()) for k in ("collar","port","frozen","seed","core","chart")}
+    files["physical"]=str(selected.resolve())
+    out.update(files=files,sha256={k:digest(Path(v)) for k,v in files.items()},
+               exact_nest_parent=str(o.nest_parent.resolve()) if o.nest_parent is not None else None,
+               rational_vs_nominal_jets=o.rational_bounds,terminal_whole_geometry=accepted[-1]["geometry"] if accepted else digest(o.work/"entire-parent.json"))
     (o.work/"sobolev-result.json").write_text(json.dumps(out,indent=2)+"\n")
     emit("Sobolev-actual-result",**out)
+    if o.fine_steps and o.rational_bounds is None:
+        opts=SimpleNamespace(**o.__dict__)
+        opts.work=o.work/"same-fixed-g-fine192"
+        opts.steps=o.fine_steps
+        opts.fine_steps=0
+        opts.nest192=True
+        opts.nest_parent=None
+        opts.physical=selected
+        if o.collar_proof is None and F.ids[0]!=prod.HISTORICAL[0]:
+            opts.collar_proof=o.work/"current-quartic/whole-collar-summary.json"
+        del D,F,W,meter
+        return solve(opts)
+    if o.gram_whole or o.gram_pilot is not None:
+        gram=o.work/"continuous-Gram"
+        cmd=[sys.executable,"-u",str(ROOT/"3f95_strong_99958_correlated_gram.py"),
+             *[files[k] for k in ("collar","port","frozen","seed","core","physical","chart")],str(gram),
+             "--angles",str(o.gram_angles),"--radial",str(o.gram_radial),"--depth",str(o.gram_depth),"--moments"]
+        if not o.gram_whole:
+            cmd+=["--pilot-span",str(o.gram_pilot)]
+        if o.nest_parent is not None:
+            cmd+=["--nest-parent",str(o.nest_parent)]
+        emit("actual-composed-direct-consumer",physical=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
+             whole=o.gram_whole,pilot=o.gram_pilot,method="same-runner actual files")
+        del D,F,W,meter
+        subprocess.run(cmd,check=True)
     return out
 
 
@@ -212,7 +242,7 @@ def main(o):
     if o.mode!="production":
         return solve(o)
     def dispatched(args):
-        for k in ("nest192","nest_parent","steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
+        for k in ("fine_steps","gram_whole","gram_pilot","gram_angles","gram_radial","gram_depth","nest192","nest_parent","steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
                   "energy_angles","energy_modes","marker_angles","momenta","mark_limit","minimum_violation"):
             setattr(args,k,getattr(o,k))
         phase=args.work
@@ -270,6 +300,12 @@ if __name__=="__main__":
     for pars in (a,b,c):
         pars.add_argument("--nest192",action="store_true",help="Start at the same exact position in the 192-span space")
         pars.add_argument("--nest-parent",type=Path,help="Original 96-span ancestor of an already nested physical field")
+        pars.add_argument("--fine-steps",type=int,default=0,help="After 96 spans continue this actual winner at 192 on the same runner")
+        pars.add_argument("--gram-whole",action="store_true")
+        pars.add_argument("--gram-pilot",type=int,help="Run one canonical proof span of the actual terminal position")
+        pars.add_argument("--gram-angles",type=int,default=256)
+        pars.add_argument("--gram-radial",type=int,default=500)
+        pars.add_argument("--gram-depth",type=int,default=2)
         pars.add_argument("--steps",type=int,default=5)
         pars.add_argument("--budget-minutes",type=float,default=220.)
         pars.add_argument("--active",type=int,default=240)
