@@ -513,3 +513,7 @@
 ## R935：同一固定材料的两条曲线与硬端弦
 
 完整证明 [R935-two-material-curves-and-the-fixed-hard-port-chord.md](results/R935-two-material-curves-and-the-fixed-hard-port-chord.md)。两正积分 H、J 与相反角摆幅消去总剪切角，给任意核心嵌入都必须满足的相对 Gram 下界；真上下硬圈误差显式有界。对 frozen SHA b9d7313e… 的公开有向积分随本提交启动，尚不预报排除结果。
+
+## R938：同一硬端经线的完整周期 Codazzi 延拓
+
+完整证明 [R938-a-full-circle-Codazzi-extension-of-the-registered-hard-to-hard-ray.md](results/R938-a-full-circle-Codazzi-extension-of-the-registered-hard-to-hard-ray.md)。显式 0/m/2m 谐波与三个径向矩同时保整个指定轴的三曲率、两开硬领及两条 Codazzi 方程；原轴误差保留，不当作已精确闭合。真实 CF4 返回的 32 控制量生成新完整周期输入，解析 Gauss/端姿态导数参与双网及四整壳观察；另对同 q 的窄曲率领作独立积分和实际物理改进。全部连续 Gauss/闭合/reach 尚未取得。

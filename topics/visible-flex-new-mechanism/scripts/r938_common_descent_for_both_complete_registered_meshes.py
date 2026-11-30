@@ -36,8 +36,36 @@ def screen(q,prior=None):
     return r0,r1,d0,d1
 
 
+def real_array(value,ndim,name,metadata=None):
+    """Normalize finite numerical physical values before linear algebra, and reject wrapped records."""
+    from decimal import Decimal
+    from numbers import Real
+    a=np.asarray(value)
+    note=dict(operand=name,source_dtype=str(a.dtype),shape=list(a.shape))
+    if a.ndim!=ndim:raise ValueError('wrong physical operand rank: '+str(note))
+    if a.dtype.kind=='O':
+        kinds={}
+        for item in a.flat:
+            k=type(item).__module__+'.'+type(item).__name__
+            kinds[k]=kinds.get(k,0)+1
+            if not isinstance(item,(Real,Decimal)) or isinstance(item,(bool,np.bool_)):
+                raise TypeError('nonnumeric declared physical entry: '+str((note,k,repr(item)[:150])))
+        note['object_scalar_classes']=kinds
+    elif a.dtype.kind not in 'fiu':
+        raise TypeError('physical array does not contain real numbers: '+str(note))
+    result=np.ascontiguousarray(a,dtype=np.float64)
+    if not np.isfinite(result).all():raise ValueError('nonfinite physical operand: '+str(note))
+    if metadata is not None:metadata.append(note)
+    return result
+
+
 def common_step(jacobians,residuals,current,lo,hi,trust):
     from scipy.optimize import linprog
+    input_types=[]
+    residuals=[real_array(x,1,'fixed-label physical residual '+str(i),input_types) for i,x in enumerate(residuals)]
+    jacobians=[real_array(x,2,'fixed-label physical variations '+str(i),input_types) for i,x in enumerate(jacobians)]
+    if len(jacobians)!=2 or len(residuals)!=2 or any(j.shape!=(len(r),len(current)) for j,r in zip(jacobians,residuals,strict=True)):
+        raise ValueError('two registered residuals and their true column blocks mismatched: '+str(input_types))
     lo=np.maximum(lo-current,-trust);hi=np.minimum(hi-current,trust)
     if np.any(lo>0) or np.any(hi<0):
         raise ValueError('physical coordinates outside their stated bounds')
@@ -69,9 +97,9 @@ def common_step(jacobians,residuals,current,lo,hi,trust):
             p=t*step
             if t>0:options.append((float(np.max(G@p)),name,p))
     if not options:return np.zeros(n),[0.,0.],dict(method='no common descent in this bounded span',
-                                    lp_status=int(lp.status),raw_gradient_norms=scales.tolist())
+                                    lp_status=int(lp.status),raw_gradient_norms=scales.tolist(),numeric_operands=input_types)
     _,name,p=min(options,key=lambda z:z[0])
-    return p,(gradients@p).tolist(),dict(method=name,lp_status=int(lp.status),raw_gradient_norms=scales.tolist())
+    return p,(gradients@p).tolist(),dict(method=name,lp_status=int(lp.status),raw_gradient_norms=scales.tolist(),numeric_operands=input_types)
 
 
 def fit(q,cfg,progress):
@@ -143,6 +171,13 @@ def solve(req,cfg):
                        cfg['positive_length_nodes'],widths,cfg['radius'],off)
         a,b=cfg['positive_R917_A_and_insertion'][0]
         base=dict(host.seeds)['893'];z=pack(port.pack(base,*host.seed_amplitudes['893']),a,b)
+        original=Path('r938-official-two-field-state/state.json')
+        if original.is_file() and VERSION=='R938-Darboux-full-period-true-both-hard-collars-36-fields-and-complete-R924-shell-v1':
+            prior=read(original);saved=real_array(prior['q'],1,'official two-field checkpoint')
+            if (saved.shape!=z.shape or aid(saved)!=prior['q_id'] or prior['identity']!=VERSION
+                 or prior.get('whole_accepted')!=[] or not np.array_equal(saved[-10:],z[-10:])):
+                raise ValueError('different paid periodic two-field checkpoint')
+            z=saved.copy();state['starting_two_field_public_q']=prior['q_id']
         state.update(initial_q=z.tolist(),initial_id=aid(z),q=z.tolist(),actual_parent=aid(base),material_target=ID)
         key=[VERSION,aid(z[338:374]),[list(map(float,nets(j)[0])) for j in (0,1)],cfg['trust']]
         local=host.book.unit('R938_both_meshes_common_darboux_direction_8_16_36',key,
@@ -175,14 +210,21 @@ def solve(req,cfg):
         tags=[current['charts'][3*j]['tags'] for j in (0,1)]
         def rows(y,cols,j):
             return local_rows(host,models[j],port,y,settings[j],allnets[j],cfg,current['k'],current['sc'],tags[j],cols)
-        rlist=[rows(z,[],j)[0] for j in (0,1)];jlist=[]
+        typed=[]
+        rlist=[real_array(rows(z,[],j)[0],1,'shell baseline '+str(j),typed) for j in (0,1)];jlist=[]
         for j in (0,1):
             blocks=[]
             for i in range(0,len(dims),4):
                 cols=dims[i:i+4];progress(['actual paired shell frozen physical columns',aid(z),j,cols])
-                blocks.append(host.book.unit('R938_two_registered_meshes_full_physical_columns',
+                block=host.book.unit('R938_two_registered_meshes_full_physical_columns',
                      [port.port_id,aid(z),j,[aid(x) for x in allnets[j]],cols],
-                     lambda cols=cols,j=j:rows(z,cols,j)[1]))
+                     lambda cols=cols,j=j:rows(z,cols,j)[1])
+                block=real_array(block,2,'actual shell columns '+str([j,cols]),typed)
+                if block.shape!=(len(rlist[j]),len(cols)):raise ValueError('actual full physical column shape mismatch')
+                blocks.append(block)
+                np.savez_compressed(OUT/('current-jacobian-grid-'+str(j)+'-block-'+str(i)+'.npz'),
+                       q=z,indices=cols,residual=rlist[j],columns=block)
+                save_json(OUT/'current-operator-types.json',typed)
             jlist.append(np.column_stack(blocks))
         step,slopes,info=common_step(jlist,rlist,z[dims],lo[dims],hi[dims],cfg['trust'])
         node=dict(indices=dims,signed_slopes=slopes,solver=info,step=step.tolist(),trials=[])
@@ -191,7 +233,7 @@ def solve(req,cfg):
             for back in range(cfg['backtracks']):
                 scale=.5**back;t=z.copy();t[dims]=np.clip(z[dims]+step*scale,lo[dims],hi[dims])
                 signed=[float(r@(j@(t[dims]-z[dims]))) for r,j in zip(rlist,jlist,strict=True)]
-                progress(['paired full shape trial',aid(t),back]);rt=[rows(t,[],j)[0] for j in (0,1)]
+                progress(['paired full shape trial',aid(t),back]);rt=[real_array(rows(t,[],j)[0],1,'full coupled trial '+str(j)) for j in (0,1)]
                 trial=dict(q=aid(t),scale=scale,signed=signed,frozen_merits=[float(f@f) for f in rt])
                 node['trials'].append(trial)
                 if max(signed)>=0 or not all(f@f<r@r+2.e-4*sp for f,r,sp in zip(rt,rlist,signed,strict=True)):continue
