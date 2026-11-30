@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:14:03 UTC，main ed43455f45367c752e025a9c626b225d2962f701。
-私库：2026-11-30 23:14:03 UTC，main 02f8bc8f3fe67f66a1211649e1174ccbdfb17d65。
+公开：2026-11-30 23:14:59 UTC，main 5641d9f3459e012407b5bd26fd4ce07938ad626f。
+私库：2026-11-30 23:14:59 UTC，main 9a3e1a25506affde5d56d874db49ce89f30e0af2。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -28,7 +28,7 @@ E137:y²=x³−137²x，rank≥2已证。D4用p≡627mod137^e、χ137(p)=−；p
 
 全Hecke–Miller对应保p(p+1)循环目标及唯一E[p]回边；SS规范微分恢复完整有号质量。CM标的第二同源intersection给原三次收缩全和=g′137/p²。逐标三次项非零不推出该全和非零。
 
-原h1物理整格由Liu/Caruso全忠实及未除Frobenius迹排除模p² Gaussian二扭；整个Gaussian分点塔上惯性首层全反线性、第二层含完整SL₂主同余核。真负七Heegner类Z7本原且生成整个负扭Bloch–Kato整格；完整负959属图Z959=t_pZ7，t_p∈pZp。全同源图、原7处genus transfer及Waldspurger在同一物理h1上给严格4t_p²=u1²。所欠是无限研究p的v_p(t_p)=1，等价原trace零模p²辅助射线上完整Z959的非零第二位。Miller、实际图乘单位与Leray的已证比较保原全轨，均不自动给此非零。
+物理h1的整格及全Gaussian分点塔首两层已付。负七图Z7本原并生成整个负扭Bloch–Kato整格，负959完整属图Z959=t_pZ7、t_p∈pZp，同一h1有4t_p²=u1²。真J0(32p³)两支整代数R中，完整属点比例H∈R、完整Betti比W=4H²，且t_p/p=−2(m_D/m7)H′(0) modp。原权四/椭圆p²格的Baer差真实实现为ker N0²，β_h−β_X=−2∂N；原Miller奇异连接非零。所欠仍为无限研究p的H′(0)非零；变形本身非零不替代具名属点坐标。
 
 ## E389：通常条件与原R0行
 
@@ -57,3 +57,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [old-plane-finite-sha-order](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)：真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。
 
 [signed-brauer](results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。
+
+[r1082-actual-two-lift-difference](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。

@@ -42,7 +42,9 @@ $$
 
 [原 division 表示与 ramified CM 下一位](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)已把 $B_{p,\infty}$ 上同一 $h_1$ 的首 radical 坐标逐标对应到 $H'b_\Phi^p=c f_1$。真实两结构 CM lift 的归一对数差 $\mathscr L$ 精确抵消首位，完整 137-genus 点由 GZ 为 torsion，故其全对数和精确零。原整残余 $\mathscr E_\Phi$ 的全和恰为 $g'_{137}(-5p)/p^2$；其模 $p$ 非零即可给原 $v_p(u_1)=1$。**该完整残余和仍未知。** 晶体三次式及完整有号交点的已证公式保全；固定 $-3$ 父 torus 的 137-conductor 全包是另一个输入，不与 ramified $-5p$ 包混为一物。
 
-[新的两个真实二维 Miller 类](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)由全部 $p^2$ 个挠平移和固定 $E_{137}$ 非挠点构造，分别属于 $H^1(\mathbf Q,E_{137}[p])$ 与 $H^1(\mathbf Q,E_{137}[p](1))$，在辅助 $q$ 有完整非零 finite 读取，在研究 $p$ 严格为零。这里的控制问题已具体化为每个额外好素数处的完整 $\sum_T\lambda_T v(B_T)$，以及与原 $h_1$ 具名几何类的真实比较；仅表示同构还没有证明该比较。
+[原两个真实二维Miller类](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)及全奇异转置已保完整原轨。现在[真正三边雅可比上的p²差](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)把原h1与固定椭圆格的Baer差具名实现为ker N0²，β_h−β_X=−2∂N，原Miller连接值非零。这证明实际变形非零，但没有给出特定属点的坐标。
+
+[负扭全整格](results/R1082-full-negative-weight-four-selmer-lattice-and-the-divided-minus959-cycle.md)中Z959=t_pZ7、t_p∈pZp；[原中央周期](results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md)满足4t_p²=u1²。[实际J0(32p³)的全双支整Heegner比](results/R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md)H∈R给完整Betti比W=4H²及t_p/p=−2(m_D/m7)H′(0) modp。当前必须证明无限研究p的这一具名H′(0)非零；完整加权导子p环类和、Betti第三读数与负959图首个整商都是同一门。
 
 ## 三、E389：原完整积分点的反向纯轴
 
@@ -129,3 +131,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。 [完整证明](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)。
 
 已证明：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。 [完整证明](results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)。
+
+已证明：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。 [完整证明](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)。

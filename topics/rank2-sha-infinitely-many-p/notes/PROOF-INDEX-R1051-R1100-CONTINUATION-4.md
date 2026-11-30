@@ -195,3 +195,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。 [完整证明](../results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)。
 
 已证明：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。 [完整证明](../results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)。
+
+已证明：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。 [完整证明](../results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)。

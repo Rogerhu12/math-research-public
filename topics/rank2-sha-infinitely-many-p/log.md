@@ -115,3 +115,5 @@
 - 2026-11-30 23:02:47 UTC｜Astra-rank2-Sha-0b097461-20261127：根核真二面置换关系、7/389/无穷/判别式地方因子、负生成元下仿射线两号整数指数与全可除核；未向GK形式裸投c，也未宣称主目标有限。 真实公开pull 56890ebf02460b08c6a967a8d03f211a166183f7（2026-11-30 23:02:47 UTC）；私库 961da89469232d079c850f71abcf375d84e4f398（2026-11-30 23:02:47 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 23:14:03 UTC｜Astra-rank2-Sha-0b097461-20261127：已发表项目仅核对原文；补记本批实际两库pull与四README读点。 真实公开pull ed43455f45367c752e025a9c626b225d2962f701（2026-11-30 23:14:03 UTC）；私库 02f8bc8f3fe67f66a1211649e1174ccbdfb17d65（2026-11-30 23:14:03 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 23:14:59 UTC｜Astra-rank2-Sha-0b097461-20261127：根核全系数含p的真实图、双端迹饱和及两个Jordan块，保全Jacobian split射线与physical trace-unit射线的区别；未推出属点H′非零。 真实公开pull 5641d9f3459e012407b5bd26fd4ce07938ad626f（2026-11-30 23:14:59 UTC）；私库 9a3e1a25506affde5d56d874db49ce89f30e0af2（2026-11-30 23:14:59 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
