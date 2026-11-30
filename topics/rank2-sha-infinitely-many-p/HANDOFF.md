@@ -11,13 +11,13 @@
 [前9224B完整H逐字归档](HANDOFF-before-ramified-cm-and-norm-tests-20261130.md)，含9953/9754/9780B及全部原输入/旧门/读点链。[open](open.md)、[results](results.md)、[索引续四](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。open前85616B逐字保[旧卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。早期证明、索引、log不删；已封输入不重做。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 18:36:20 UTC，main 26dfb3ca1dc19ba7f5dea076d7c5c33f95e0ea18。
-- 私库2026-11-30 18:36:25 UTC，main 687268e58d49d14ec5c8041be78e7eb1f2964a41。
+- 公开2026-11-30 19:19:05 UTC，main b769e02a4689e260186e5383b1702a154a7ecd93。
+- 私库2026-11-30 19:19:16 UTC，main 9132e7b9f93eb452856a951a54ad151421a7812a。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
-原生工作树/dev/shm/rank2-{public,private}-worktree-20261130-1757，blob:none/单main/depth1024/cone+sparse-index，不再截浅。
-执行状态：18:36原division/CM结论b62465ccaafc414815bbcc2f897f5b9dde5bfe44已真推；之后exec-server transport disconnected且45s恢复超时，18:45重试No usable execution environment。此后不能执行新pull，研究继续并按根8保存小文本。
-最近失败pull尝试：2026-11-30 18:48:49 UTC，两库均No usable execution environment，不计成功pull。首次API ref更新报错后回读确认未写入且main前移，已立即尝试上述pull；后续沿新main作非force小文本提交。
-本次API只读快照（**非pull**）：公开4b0cb40071cba3db46dc028f30ee9a12e364c761、私库1a1daeec4de4df5346b9d585ec0404178aa08258，2026-11-30 19:05:40 UTC；四README未变，QUEUE保持。恢复后立即补两库pull/README差异。
+原生工作树/dev/shm/rank2-work-20261130-1910/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
+执行状态：2026-11-30 19:08:40 UTC执行端恢复；旧临时文件不可用，现已重建两库部分克隆并补真实pull。停止API refs，所有发表恢复终端CLI。故障期备份已在main，未将API读取冒作pull。
+故障期最后失败pull尝试：2026-11-30 18:48:49 UTC，两库均No usable execution environment，不计成功pull。首次API ref更新报错后回读确认未写入且main前移，已立即尝试上述pull；后续沿新main作非force小文本提交。
+故障期最后API只读快照（**非pull**）：公开4b0cb40071cba3db46dc028f30ee9a12e364c761、私库1a1daeec4de4df5346b9d585ec0404178aa08258，2026-11-30 19:05:40 UTC；四README未变，QUEUE保持。
 
 ## E137：同一原完整系数非零
 
@@ -42,4 +42,4 @@
 [原完整积分轨](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)：F保全部整数Artin/wrap/face，A_B/(Z/p^B)NG split注入；w仅先有限cohom，xyw经真usual、p n²整isogeny及饱和成U点，mixed格唯一index n新增UsUt z/n。
 [一侧全格](results/R1084-the-original-one-sided-integrated-axis-and-full-point-lattice.md)：全低根Fourier付m使Nt w在C0点至任意预定深度；R1 singular真降层、xw成U点。kerNs全格唯一index n新增UsNt z/n。coaugmentation模型与bad相容，不据维数称矛盾。
 [真norm与全有限tests](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)：primitive z0=x⁻¹Nt z、Nt kerNs=xM_C0^0、缺口Z/n，δ(z0)属通常Sha。R1 switch不扩第一Ds的有限Selmer；全actual t-bottom∈W+s-fixed，保R0的−χs∪B及原X2/Z unit pair。s不变/对称/c反号使Bt(W,W)=0，原z0对全部tests首障碍0。全norm仍需高步。
-[原两轴真除点](results/R1084-the-original-mixed-two-axis-division-and-fixed-bottom.md)：mixed新增Q与纯轴g的完整t底同一X2标，P=(Q−cg)/y是U真点，xP=nZ/y²；其底s-fixed唯一下降K。usual支由全Sha平面/R1 gauges/原unit cup只余Xi，可减真mixed标再除；否则保R0/R1奇异WC，不称Sha。高步稿继续；完整norm也可与coaug相容。继续原群环迹与独立真实供应者。**真正完成以前持续研究。**
+[原两轴真除点](results/R1084-the-original-mixed-two-axis-division-and-fixed-bottom.md)：mixed新增Q与纯轴g的完整t底同一X2标，P=(Q−cg)/y是U真点，xP=nZ/y²；其底s-fixed唯一下降K。usual支由全Sha平面/R1 gauges/原unit cup只余Xi，可减真mixed标再除；否则保R0/R1奇异WC，不称Sha。[原高步除法](results/R1084-the-original-higher-mixed-division-and-singular-alternative.md)用全tester迫每个usual中间底X1系数0，真做到P_(p−2)；末h=−binom(n,p)价m−1。若所有指定K下降usual，则p^(m−1)z0为真norm；否则保某实际R0/R1奇异WC。即m1完整norm仍与coaug相容。继续原群环迹与独立真实供应者。**真正完成以前持续研究。**
