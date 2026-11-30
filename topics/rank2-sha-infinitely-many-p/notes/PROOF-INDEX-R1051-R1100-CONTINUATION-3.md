@@ -31,3 +31,6 @@
 
 
 **R1084：原第二mixed矩为真实wild Igusa整函数，野差分读回同一Serre单位**：完整N_U的q+1 lines权I_(u,j)=j先组成原Φ_I；整J=(Θ^(p−2)−Θ^(p(p−1)−1))F/[p(p−1)]给M1=J(x)+j(a)F0(x)，真实基变换为J↦J−2j(b)F0。γ差−2F0对应原e_F及old-orth Serre单位；SS全分歧保证原H¹O单射至真实wild cover，并有regular s′检测。仍未把单位变成原指定CM值或完整算术迹非零。 [完整证明](../results/R1084-global-igusa-second-moment.md)。
+
+
+**R1084：原Igusa第二矩的真away-Hecke差读取同一Serre单位，完整commuting普通野轨迹却相消**：实际transported x_L=ψx给Q_L=Q^r、raw T_rΘ^mF=a_r r^(−m−1)Θ^mF，故(T_r−a_r)J=−a_r j(r)F0；原modp² Chebotarev可令其系数单位。对原wild γ交换的全部ordinary固定旗，p轨ΣJ=0，仿射标记权也逐轨0。该真非对角作用未提供原CM或完整算术迹非零。 [完整证明](../results/R1084-away-hecke-igusa-derivative-and-trace.md)。
