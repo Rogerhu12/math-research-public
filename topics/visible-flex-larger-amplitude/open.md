@@ -109,7 +109,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 8. 解析方向的实际剩余条件
 
-**主线A：真闭环的完整度量。** R1126同R=2非圆球link闭torus全相D0<3.14/reach≥.098/开握>.65/held>.69/E3>0，原Bishop两行exact而角行未付；actual Gram的式(11)仅保两特征速度，宏非圆F0与圆辅助常速场不混。R1129付6对称矩+3真位移的整函数右逆、保两开collar的C¹ Neumann与Banach非线性section，N整cells的两period/真实SE3/真正C²均闭，凸骨架藏真体内、连通开H/宏held/全E3/全相绝对双reach都付。相对同一g0^N完整Gram为O_b(1/N)，但末collar同入射k/2迫reach/D≤C_b/N；增N不是完成标准。继续固定N的真mixed修复或改变真实入射/中间站，不以小b免费消常数。R1131由真非圆F0求全变Gram线性与period adjoint；R1133继续实际小b及跨周scan，所有未付宏非零相/全2jet/全mixed保留。
+**主线A：真闭环的完整度量。** R1126真厚宏torus的几何及两个Bishop行、实际非圆F0式(11)与完整余函数原稿保留；圆辅助常速场不替宏g。R1129整函数非线性终端/N cells两period/真C²/宏几何，fullGram O_b(1/N)但归一reach≤C_b/N。R1133对b=b0/N实付统一整右逆、degree1全嵌入/宏几何，同时证明刚中站极限的真relative mixed正floor；旧球面normal入口即使任σ/任末站，完整周scan仍有K≳b^(-1/2)，开zero collar更有K≳b^(-1)。不能薄堆补完成。真正换Frenet-binormal B_F入口，显式真实σ=τ(ξ)(1+bη(ξ))/(1+uη′(ξ))与ξ+uη(ξ)=s，位置C(ξ)+u[B_F+ηT]，固定正物理宽上全三Gram精确，uniform II及两侧normal product、非刚出射六jet已付。此新带仍未闭，R1135接真实有曲率回程/非刚中站，不能硬钉旧平移末面。R1131继续实际宏非圆Γ的全变Gram线性、period adjoint及精确range。
 
 **主线B：宏幅实体的完整度量。** R1124真下帽全λ1..2三Gram、R1125三整环DN与R1128小锚阻碍均保原稿。R1132真实对称双腿让两帽末架平行：同整闭体D0<7.384、signed reach>.222、held>1.57、握>1.99、体积排全E3；真c/d改实体、完整面积唯一根、实体经线往返及速度反标，所有径Gram点态精确，原g全算子<.77而真mixed>.29。异角真实两帽点初内路<6.426、规定末端弦>6.60，严格排这种末姿的1e−6；不让优化继续已排端位。R1134必须真实改变侧移/纵降全轨迹，支付全上下帽材料弦及法管再修全角/mixed；重标不改几何弦。
 
