@@ -215,3 +215,5 @@
 - [R172：四次算术参考闭球的真实reach余量](results/R172-quantitative-reach-of-the-degree-four-arithmetic-sphere.md)：无外依赖BigInt Taylor9全512步与极端Riccati、全球两点normal chord证明D<4.24、reach≥.185；充分C²邻域保.03D，未付有限变形或held。
 
 - [R174：真实正侧分支双向charged通量实收](results/R174-actual-two-sided-charged-flux-on-the-positive-continuation.md)：46371354701/1全4664交段和五窗完整SHA核，实际端/切口raw及局部energy界已证；强A3/cutH1/body三门继续。
+
+- [R175：实际双侧共同列残差与正侧末端收费](results/R175-actual-bilateral-common-column-residuals-and-terminal-positive-charge.md)：原两端science与整log双链完整接收；正侧费用<3.63e−14，负侧旧插值真残差下界与未付矩阵门明确，继续新连续192模试探。

@@ -173,4 +173,7 @@ R172实证d4参考球D<4.24、reach≥.185，给邻域几何余量，实际finit
 
 R174实际双flux首算全收仍未付端A3/cutH1，继续新signed强Newton而不重原目标。
 
+
+R175双侧末端整收：正体/端unscaled<3.622183e−14/1.134310e−16，负旧插值真实source lower>.002286360而joint上界.000232630819未付旧门。新N192连续33格/全385×128/全primitive与signed腰中心后验首次启动；保前后物理全态，原根/剩余径向/无限反馈仍在。
+
 最终原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/双regularcaps及README全部定量几何条件须同解。继续实际缺口，不以阶段结果收尾。
