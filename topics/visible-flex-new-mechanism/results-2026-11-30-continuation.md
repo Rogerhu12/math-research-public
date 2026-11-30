@@ -547,3 +547,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R938：两手性同标签配准](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)：加权全刚体下界、有限显式拟合上界、两分支有理PSD及真正几何误差扣除；新完整肩源同步实际启动。
 
 [R938：两早铰硬运动的完整环境嵌入](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)：全空间单调三角映射、两硬片完整二jet及非刚体全像；同g/厚度/材料量仍独立。
+
+[R938：经线曲率预算和有限三端矩原函数](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)：同位置六迹、真实端积分与曲率修正；三Gram/球/全时误差直接读取。
