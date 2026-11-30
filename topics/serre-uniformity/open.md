@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1441](results/R1441-original-high-norm-virtual-units-and-integral-deformation-operator.md)对真实Mordell/A*/F*三标记构造高Norm包。F*在原Z的Tate每b层以次数2(p−1−s)<p−1消赋值，s>(p−1)/2才全p虚；整Teich协变付深a(p+1)，完整六位交替迹给无τ的(N.1)。固定偶r、大p的K_(2r−2)负ω^(1−r)类群消失与Dirichlet一重数给(N.2)，不除任何列。两真同特纤维B=D^p/p之差=κD，κ=ΔH/p、κ≠0 iff τ≠0；B^p=D及B(f^p)=−(Df)^p。r2真差为−4κL_h−3κ²e_h²/(4c_A³)模常数，L_h有原半周期系数式。全部τ0/列零/变化r边界保，(N.1–4)尚未互斥。
+
 [R1439](results/R1439-original-twelve-preimage-virtual-units-and-complete-critical-reciprocity.md)对同一12个W+t构造全p虚a_t=h_t(−pW)/h_t(W)及实际Mordell挠差包。2/3/d真好模型、全G0十二位、外字符先逆再Frob与τ/Γ号均付，得五型τ·(A)=0；Kη的12简单极/零轨排固定W的特征零零值，不代指定Fp读数。反向τΣB_j*/ξ_j=0精确为τ[s^p]G(s)C(2s)，G=(X²+2X−2)/(YY(2s))全保；原MT.2是τ[s^p]C(s)。纯半权有理核、[2]/π的α^(p+1)Norm均付。五行共同零及τ0整支仍待；继续互补高权两虚单位以消τ前提。
 
 
