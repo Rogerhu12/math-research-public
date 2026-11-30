@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T21:40:34.767298+00:00在公共Actions临时partial sparse clone真实git pull --rebase至fab27fc4f048ba581bcddb7fee969e17cabf2fb1；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T21:40:38.516915+00:00在公共Actions临时partial sparse clone真实git pull --rebase至3f8d8908f3d125071a87d7e67ba5ccd150d1e3eb；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE仍为进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；每结论普通CLI推，NFF立即rebase重推。全部科学仅公开Actions；不增fixture/AST/准入，不减任何原预算。先metadata，单件整读<100KB且非binary；题≤200MB，单件<5MB，MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份不可缺；活输入、真父、prepared、唯一未知原件均保。
 
 完成条件仍为同一个连通闭C²嵌入场、全t强C²、一个固定正定g；D=diam整F0，δmat=max_t min_A∈E(3) max_p|Ft(p)−AF0(p)|≥.2D，材料滑移计入且含反射整体刚体扣除，另δE>0；全t reach≥.1D、全域相对Gram≤1e−6；同g/真实参数/全t实际精化到原solver或机器容差、多相整mesh。作者a6af41f5已删H/δhold；旧比值不改名冒新指标。

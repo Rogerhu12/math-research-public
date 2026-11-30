@@ -13,6 +13,21 @@ const get=(root,parts)=>parts.reduce((v,key)=>{
   return v[key];
 },root);
 export function restoreCompletedAdministrativeSharing(doc) {
+  const literals=doc.completed_administrative_literal_dictionary;
+  if (literals) {
+    const decode=value=>{
+      if (!value || typeof value!=='object') return value;
+      if (Object.keys(value).length===1 && Object.hasOwn(value,'$ad')) {
+        if (!Number.isInteger(value.$ad) || typeof literals[value.$ad]!=='string') throw new Error('Invalid administrative literal');
+        return literals[value.$ad];
+      }
+      if (Array.isArray(value)) return value.map(decode);
+      return Object.fromEntries(Object.entries(value).map(([key,v])=>[key,decode(v)]));
+    };
+    const original={...doc};
+    delete original.completed_administrative_literal_dictionary;
+    doc=decode(original);
+  }
   const binding=doc.completed_administrative_sharing;
   if (!binding) return doc;
   if (!['ended-publication-audit-whole-value-sharing-v1','ended-administrative-audit-whole-value-sharing-v2'].includes(binding.schema)) throw new Error('Unrecognized sharing scope');
@@ -46,7 +61,7 @@ export function restoreCompletedAdministrativeSharing(doc) {
       return rows.map(([kind,...cells])=>{
         const keys=schemas[kind];
         if (!keys || keys.length!==cells.length) throw new Error('Administrative row width differs');
-        return Object.fromEntries(keys.map((key,i)=>[key,expand(cells[i])]));
+        return expand(Object.fromEntries(keys.map((key,i)=>[key,cells[i]])));
       });
     }
     if (Array.isArray(value)) return value.map(v=>expand(v));
