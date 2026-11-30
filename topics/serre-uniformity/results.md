@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原二挠平移分母与四个指定平移参数的五处迹（已证明）**：[R1485](results/R1485-original-rational-two-torsion-translate-and-prime-five-obstruction.md)同一有理二挠平移给C_p=tD_p、B_p(G+T)=(t/3)D_p，t=3/9/21/231；D_p与Z及6dt互素，支撑阶2p/原Z阶p严格分离。除法多项式比例及真二同源分母Z^p(t/3)D_p完全付清，固定因子和新D_p不能借非整首项EDS结果消去。原六标记像落±G+2M(Q)，奇平移有二挠分量；更强地，所有四个指定平移j在5的迹集合与原A_d不交，排其任意twist的模p同构。原四完幂分支与全部E仍未排。
+
 - **原两固定行的无节点式与真实首共振（已证明）**：[R1487](results/R1487-original-fixed-Gaussian-Cauchy-rows-and-Jacobi-resonance-derivative.md)原Cauchy函数给完整有理方程、反演和所有moment；首p共振严证[z^a]((1−z)Q²)⁻¹=A₁²，P2右端为0仍保U0=1。新T1/Tzᵃ两行精确化为K₀/K₁端值及H_s系数，K₁全部负幂/∞/唯一χ槽保留；共振Gaussian值等于同Q有限Jacobi参数导数Ξ′(a)，反向lc变形全消其整比例，不假导数非零或四行无解。
 
 - **原物理Hasse、实际扭点塔与整Lamé连接（已证明）**：[R1486](results/R1486-original-physical-Hasse-marked-torsion-cover-and-integral-Lame-connection.md)实际E_u/E_b的字面Hasse恰f/h，A₁Q(1)=1，原Igusa为Cartier固定微分帧的±商。Fermat上的真s二次twist给Δ=−432平滑族；满二及射影三挠分裂域分别为原三同源与[2]塔，保最后±中心。该族整GM准确∇_D²ω=−Uω/4，原CM水平两读数系数−1/2；ψ_D两列由h及Dh明确，所有SS第二列真unit，原Gaussian平方权正是其逆权。跨SS模p²/指定四行非零仍待。

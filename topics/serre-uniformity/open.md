@@ -20,6 +20,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1485](results/R1485-original-rational-two-torsion-translate-and-prime-five-obstruction.md)同一有理二挠平移给C_p=tD_p、B_p(G+T)=(t/3)D_p，t=3/9/21/231；D_p与Z及6dt互素，支撑阶2p/原Z阶p严格分离。除法多项式比例及真二同源分母Z^p(t/3)D_p完全付清，固定因子和新D_p不能借非整首项EDS结果消去。原六标记像落±G+2M(Q)，奇平移有二挠分量；更强地，所有四个指定平移j在5的迹集合与原A_d不交，排其任意twist的模p同构。原四完幂分支与全部E仍未排。
+
 [R1482](results/R1482-original-odd-Kummer-values-by-two-degree-n-polynomials.md)原H_e/H_l在全函数域作真正Frob下降，保B的全部Leibniz缺陷及μ₆极界，唯一降到次数n的S/L。原点K_p0消去q_p(3)，两读数同零iff 2L=A(J+1)B_n³、2CS=2B_nT−A(B_n+2L)，J=A³；B_n0仍保且迫L=S=0。全部系数仅有限调和和与向下递推，不用τ或c非零，四指定A同时满足仍待排。
 
 [R1480](results/R1480-original-division-polynomial-operator-and-class-three-ramification.md)以全部素于p乘法迹、μ₆权及原T₆规范证明全函数B^(p−1)∂^(p−3)X=K_p=(Φ−1)/p；未只复述固定点值。真h′=H(Q)+H(P)盘的p次系数由K_p(P)=0消去，τ非零的第三跳在V²≠A为2p³+1、V²=A为p³+p+1，原Heis跳及Herbrand运输全保；τ0全split，未排任一完幂分支。
