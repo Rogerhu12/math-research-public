@@ -1,6 +1,6 @@
 # A normal extension of the whole lower return at the scale-four reference
 
-This construction keeps the full initial surface of [the scale-four bending sphere](R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md), including its initially nonzero bend. It gives both radius-$.28$ ball inequalities from **every lower hard point to every point of the returning quarter-turn**, and both orders between the upper hard disk and this entire return at the explicit upper motion $b_z=-t/4$. The returning quarter-turn's inward ball also avoids the whole lower disk. Its outward ball against that disk, returning-segment self-pairs and the remaining wall retain separate conditions.
+This construction keeps the full initial surface of [the scale-four bending sphere](R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md), including its initially nonzero bend. It gives both radius-$.28$ ball inequalities from **every lower hard point to every point of the returning quarter-turn**, and both orders between the upper hard disk and this entire return at the explicit upper motion $b_z=-t/4$. Both normal balls from the corrected returning quarter-turn avoid the whole lower disk. Returning-segment self-pairs and the remaining wall retain separate conditions.
 
 ## One field with the original complete initial metric
 
@@ -71,4 +71,48 @@ $$
  Wr/h\le .014+2(.00311)/q+.36(.302)<.144,\qquad
  r^2/h\le 2(.014)^2(.302)+4(.00311+.36(.302)^2)^2/q<.018 .
 $$
-Including the position correction from (2), the loss in (3) is less than $(.0141+.28(.144+.501(.018)))h<.058h$. The corrected inward center is therefore at height at least $\tau$ above the supporting lower tangent plane, measured in direction $m$. All lower points, including the held marks, stay outside that open ball. At $h=0$ use the lower disk's own inequality. This establishes the third of the four ordered signs between the hard lower disk and the corrected whole quarter. The outward returning ball with the lower disk as target remains to be controlled.
+Including the position correction from (2), the loss in (3) is less than $(.0141+.28(.144+.501(.018)))h<.058h$. The corrected inward center is therefore at height at least $\tau$ above the supporting lower tangent plane, measured in direction $m$. All lower points, including the held marks, stay outside that open ball. At $h=0$ use the lower disk's own inequality. This establishes the third of the four ordered signs between the hard lower disk and the corrected whole quarter. The remaining sign is treated below.
+
+## The returning source's outward ball against the entire lower disk
+
+Let $F$ be the rolled lower disk at the current phase without its three downward marks, $B=R+c$, and $(u,v)=B(\cos p,\sin p)$. Write $T=(\cos\theta_\mu(u),0,-\sin\theta_\mu(u))$ and $e=(0,1,0)$. For any lower target $q_0$, put $d_0=F(u,v)-q_0$. In this paragraph $q_0$ is unmarked. Projection onto $(T,e)$ sends $(x,y)$ to $(U(x),y)$ up to translation, with
+$$
+ U'(x)=\cos(\theta_\mu(x)-\beta)>0,\qquad
+ U''(x)=-\sin(\theta_\mu(x)-\beta)\theta_\mu'(x),\qquad \beta=\theta_\mu(u).
+$$
+For every $R\le b\le B$, the projected radius-$b$ circle is simple and strictly convex. Indeed its signed curvature numerator, divided by $b^2$, is $U'(x)-x(1-x^2/b^2)U''(x)$. If $x>0$, the potentially adverse case is $\beta>\theta_\mu(x)$. For $x\ge0$ the initial increasing ramp of $\theta_\mu'$ is past, so $\theta_\mu(x)>x\theta_\mu'(x)$ and $\tan(\beta-\theta_\mu(x))\le\cot\theta_\mu(x)<1/\theta_\mu(x)$. If $x<0$, the potentially adverse case with nonzero derivative requires $-.1<x<0$ and $\beta<\theta_\mu(x)$. Here $|x|\theta_\mu'(x)\tan\theta_\mu(x)\le(.1/.34)\tan(.1/.34)<.1$. This proves the claimed sign, including on the constant pieces.
+
+Use the planar support direction $a_p=\cos p\,T+\sin p\,e$. At $b=B$ the unique support point is $(u,v)$ since $U'(u)=1$. At any $b$ let $\psi$ denote the angle of its support point. Differentiation of that maximum with respect to $b$ gives
+$$
+ \cos p\, U'(b\cos\psi)\cos\psi+\sin p\sin\psi
+   =\sqrt{\cos^2p\,U'(b\cos\psi)^2+\sin^2p}.
+$$
+The equality follows because the radius vector at this constrained maximum is parallel to the outward gradient of the support functional in the material plane. If $\cos p>.44$ or $\cos p<-.10$, all $b\cos p$ are on the same final or initial straight piece as $u$: $R(.44)>-.1+.34\Theta+1/256$, $R(-.10)<-.1$. Hence $\psi=p$ and the derivative is exactly one. In the remaining angles $|\sin p|\ge\sqrt{1-.44^2}>.897$. Integrating from $R$ to $B$ gives the bound for *every* lower target
+$$
+                         a_p\cdot d_0\ge .897c .                           \tag{4}
+$$
+
+Write $L=\sqrt{V^2+W^2(\cos^2p/d^2+\sin^2p)}$ for the normalizing denominator of $n_*$, so $1/d\le L\le1$. First take $W\ge.58$. Project the vector from the lower target to the pure outward center $F+h m-\tau n_*$ onto $a_p$. By (4) its length is at least
+$$
+ .897c + \tau W(\cos^2p/d+\sin^2p)/L
+ \ge W(.897q+.908\tau)>.303.
+$$
+Indeed $c\ge qW$ by integrating the turning-speed bound. Off the angular window just considered $d=1$, and on the window $d\le1+.302/.34$ with $\cos^2p\le.44^2$. The corrected outward center moves by at most $|E|+\tau|n'-n_*|<.0141(.302)+.28(1.001)(.041)<.016$. Here $n'$ is the normal of (2), and the factor $1.001$ converts its sine-angle bound to Euclidean chord length at sine less than $.041$. The actual outward ball therefore misses all lower targets; the additive mark displacement below $2^{-30}$ fits the same strict margin.
+
+For $W<.58$, $\alpha<.62$ and $V>.81$. From the nonnegative measure $dy-q\,d\alpha$ of total mass $e$,
+$$
+ h\le q(1-V)+eW<.060,\qquad L\ge1/(1+.060/.34)>.84.
+$$
+The returning angular rate has been nondecreasing up to this point, the final ramp being near $\pi/2$. Convexity of $\alpha$ on $[0,y]$ gives $h\le y\alpha(y)/2$, while $c\ge yV$. Consequently $Wc/h\ge 2(\sin\alpha/\alpha)\cos\alpha>1.51$ for $h>0$. Put $b_*=(\cos p/d)T\cdot d_0+\sin p\,e\cdot d_0$. Equations (4) and $d-1\le h/\rho$ give $b_*\ge.897c-.44h|d_0|/\rho$; the denominator correction vanishes outside the angular window. The lower generator's supporting plane and its radius-$\rho$ two-sided ball give $0\le m\cdot d_0\le |d_0|^2/(2\rho)$. For $D=d_0+h m$ these inequalities and $V/L\le1$ imply
+$$
+ |D|^2-2\tau n_*\cdot D\ \ge
+ A|d_0|^2+h^2-2\tau h+2\tau W(.897)c
+ - 2\tau W\frac{.44h}{\rho L}|d_0|, \qquad A=1-\tau/\rho>.176 .
+$$
+After replacing $(D,n_*)$ by $(D+E,n')$, the downward error in this **squared** margin is at most $2(|d_0|+h)B_0+2\tau|E|$, with $B_0=|E|+\tau|n'-n_*|\le .0075h+.00125W$ on $h<.060$. Completing the square in $|d_0|$ costs at most $[\tau W(.44h)/(\rho L)+B_0]^2/A$. Per unit $h$, this cost is below
+$$
+ \frac{[(.432(.060)+.00125)\sqrt{2/q}+.0075\sqrt{.060}]^2}{.176}<.031,
+$$
+using $W^2\le2h/q$. The two remaining losses per unit $h$ are $2B_0<.0024$ and $2\tau|E|/h<.0021$. The initial positive coefficient $2\tau(.897(1.51)-1)>.198$ thus leaves a corrected squared margin greater than $.15h$.
+
+A marked target moves by less than $2^{-30}$. For $h\ge10^{-7}$ the squared margin lost is less than $2(3)2^{-30}+2^{-60}<.15(10^{-7})$: the chord to the center is below $3$ by the developed lower material length $2R+c$, plus $h$, $\tau$ and $|E|$. For smaller $h$ a mark has material radius below $.56$. Its distance along the developed sheet from $(u,v)$ exceeds $.44$. The radius-$\rho$ chord comparison used above gives outward squared margin at $h=0$ against a source at $F(u,v)$ of at least $(1-\tau/\rho)[2\rho\sin(.44/(2\rho))]^2>.028$. In this formula $u,v$ stay fixed while comparing the normals $m$ and $n'$; this comparison uses the rolled sheet extended beyond radius $R$. Since $W^2\le2h/q$, the difference $|n'-m|\le2W+1.001r<.0021$. Including $h+|E|$ and the mark displacement loses less than $.005$ in squared margin. Thus the fourth ordered sign holds down to the glued rim. Together the four signs control the ideal hard lower disk against the whole corrected lower turn for every phase. The return's self-pairs and contacts with the rest of the free shoulder, and the complete metric and diameter requirements, still require their own estimates.

@@ -463,3 +463,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R940C：真实 C13 和独立面积 C10
 
 [四次整母线物理更新](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md)与[独立一次面积方向](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)均据实际 run/官档登记，分支不相加。前者独立η=.1313416707、κτ=1.059902304，仍未达到同g/曲率。下一源沿真实十三步作球面扭曲、全空间联络修正及整盘正材料图，持续保原物理峰。
+
+### R938：完整法向接片的第四个有序球号
+
+[同名完整证明](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)现覆盖整硬下盘与整个quarter四号，并保上盘全部号。嵌套卷盘投影的支持差与原初相修正逐项控制；不把该理想接片结论外推到带实际自由控制的整肩，后者及同g仍继续求解。
