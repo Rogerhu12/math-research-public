@@ -49,14 +49,14 @@ def covering_supports(spans,observations):
     single=tracked_support(spans,observations)
     gram=[o["gram_at"][0] for o in observations]
     curvature=[o["K_at"][0] for o in observations]
-    if all(single[0]<v<single[1] for v in gram):
+    if single[1]<=Fraction(15,16) and all(single[0]<v<single[1] for v in gram):
         return [single]
     options=[(Fraction(i,spans),Fraction(i+10,spans)) for i in range(1,spans-10)]
-    protected=(Fraction(15,16),Fraction(1))
+    protected=Fraction(15,16)
     # All new displacements vanish on the complete segment containing the
     # former 543a curvature failure, irrespective of observed point maxima.
-    options=[(a,b) for a,b in options if b<=protected[0]]
-    for count in range(2,len(gram)+1):
+    options=[(a,b) for a,b in options if b<=protected]
+    for count in range(1,len(gram)+1):
         best=None
         for windows in combinations(options,count):
             centers=[[float((a+b)/2) for a,b in windows if a<v<b] for v in gram]
@@ -77,13 +77,6 @@ def directions(fixed, curvature, models, jets, observations, raw, jac, x, tracke
         raise ValueError("Unexpected clamped physical crown degrees of freedom")
     if tracked=="cover":
         windows=covering_supports(spans,observations)
-        if windows and any(b>Fraction(15,16) for a,b in windows):
-            # A single window may have been chosen before the hard right guard.
-            restricted=[(Fraction(i,spans),Fraction(i+10,spans)) for i in range(1,spans-10)
-                        if Fraction(i+10,spans)<=Fraction(15,16)]
-            hot=[o["gram_at"][0] for o in observations]
-            valid=[w for w in restricted if all(w[0]<v<w[1] for v in hot)]
-            windows=[min(valid,key=lambda w:max(abs(float(sum(w)/2)-v) for v in hot))] if valid else []
     else:
         windows=[tracked_support(spans,observations) if tracked else (LEFT,RIGHT)]
     if not windows:return [],dict(support_windows=[],reason="No guarded coverage of all four physical maxima")
@@ -101,19 +94,20 @@ def directions(fixed, curvature, models, jets, observations, raw, jac, x, tracke
                             for o in observations):
         return [], receipt
     peak = max(o["gram"] for o in observations)
-    factors=np.ones(len(raw))
+    factors=None
     if tracked=="cover":
         lengths=[m["active_Gram_count"] for m in models]
         scales=[peak/o["gram"] for o in observations]
         if sum(lengths)!=len(raw):raise ArithmeticError("The four Gram-Jacobian packs have changed")
         factors=np.repeat(scales,lengths)
         receipt["observer_scales"]=scales
-    scaled=raw*factors[:,None]
+    scaled=raw if factors is None else raw*factors[:,None]
     out = []
     for limit in sorted({min(6, modes), modes}):
         count = 3 * limit + 2
         active = (channels * rows[:, None] + np.arange(count)).ravel()
-        J = jac[:, :, active]*factors[:,None,None]
+        J = jac[:, :, active]
+        if factors is not None:J=J*factors[:,None,None]
         local = []
         for m, original in zip(models, jets):
             R, A = m["ops"]
