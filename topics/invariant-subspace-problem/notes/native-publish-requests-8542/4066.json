@@ -1,0 +1,30 @@
+{
+  "number": 4066,
+  "message": "ISP 4066: derive the actual Nsecond Bmean chi quadratic and nonzero ordinary base curve",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-N2-chi-quadratic-4066-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-N2-chi-quadratic-4066-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4066真N2/EBχ二次与非恒零必要曲线；4065首一4/60列；4064整HBx0闭。首一3/新mean与D原分歧续；Sy960尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面闭，原一般c/A/p/t/v−p/Γ/χ/J0已付、Δ入I。[4059整J0/C57普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md)保[4058全实际回执](notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json)，J0面x/y/B/R2等专属单位不泛化。新[4065一般χ首一四次与全十五源有限呈示](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-quartic-and-actual-fifteen-source-finite-four-presentation.md)：2J0D+C+Γχ=Δ/(pA)，两真B组合的四次头B0=cΓ+3pJ、B1=(xc+A)Γ+4xpJ，准确系数身份(33)付首一M4；完整E0/N0/P1/N1/Δ/f/P2误差双向返原，不倒任一单头。基环QQ[x,A,1/(cAp*Γ*JL)]上裸偶B4自由4、保t的B8自由8，全15×4=60列普通呈示；真实其余源/物理开部继续保留，只逐剩余域保4/8长度，未称最终原商自由或空。4056共同三次头仍只付理想；新[4066真N2/EB二次与非恒零二参数必要曲线](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md)：Qχ=cN2−ApEB−c²VΔ/(pA)带完整ε/ζ余式，χ≤2不倒二次头；四维伴随普通返Norm，固定旧S分母层12/6→四列30，H=det(S³⁰M_Q)=S¹²⁰Norm为原必要多项式。x0/A=−1/6仅证明H非恒零（完整有理表及mod7 Norm=6），不是物理解或整图排除；规范偶必要基至多1维，仍保全15/物理开部。继续原B源首一3和另两mean二次的新降次，不重开冻结尾。"
+    ]
+  ],
+  "indexEntry": "- **完整原低次组合／N2与EB的χ二次及非恒零必要曲线** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md)。真N2带N(T1)，全部ε/ζ/Δ/f费用返原；固定四维伴随与S分母给普通H，完整有理点及mod7只证非恒零。数学0；保全15与物理开部，未闭一般3+2。",
+  "logLines": [
+    "4066纯稿990238875ff86df59baa641591a4a706c03cd6bd，13240B/518行，SHA256 4e8e2c7ee0d37e2a80e5f6a6af61908d953f3936a34d4fd473f5fc0e624492d8。根全文独核N2/EB取消、全TN和ζ/ε项、旧S各分母层及伴随普通回返；数学0。",
+    "根另逐项手算x0/A=−1/6的Eflat/N20/V/Qχ/R0/M4完整有理表及mod7范数6，S=5/108且S¹²⁰≡1。该点仅证指定H非恒零，不是原解，也不删其它纤维。所有原15源/开部/厚度保留，后续首一3与其它真mean二次续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md",
+      "blob": "990238875ff86df59baa641591a4a706c03cd6bd",
+      "sha256": "4e8e2c7ee0d37e2a80e5f6a6af61908d953f3936a34d4fd473f5fc0e624492d8"
+    }
+  ]
+}
