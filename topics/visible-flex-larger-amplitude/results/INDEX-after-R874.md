@@ -71,3 +71,5 @@
 - [R1203 — Two forced lower elliptic strips and a changed cap shape](R1203-the-two-lower-elliptic-strips-force-an-impossible-marked-return-even-when-the-disk-poses-are-free.md)。R1203在原R1199同g证明两完整下正K带强迫返回末切向，允许两帽独立任SE3与整个空间壁仍不能接指定clock180形状；只排exact，无ppm下界。真改下帽clock90/整下半刚移后，下半三Gram和上盘准确，完整C²嵌入/held>.547/握>.616，宏管和上半两行尚欠，只证正tube。
 
 - [R1206 — Finite two-cap motion and the actual signed side-wall residual](R1206-two-finite-developable-cap-motions-on-a-rounded-closed-body-with-a-common-marked-distance-bound-and-a-signed-side-wall-residual.md)。R1206真有限q=±.30新原g：两全帽三Gram及整角行exact，reach>.295/D0<2.28/held>.535/闭H径≥.56；两端镜像，中相体积证δE>0。全帽材料距条件及两端每经线总长相同仍不消壁mixed>.80；上rim邻正K的定向II反号排硬帽exact连续填充，未量化ppm。4879B六jet源完整，未运行；后继须改原g/约束。
+
+- [R1208 — Free-cap exact realizations of R1206 still have small whole-image motion](R1208-a-fixed-open-grip-controls-the-whole-image-for-every-exact-immersion-of-the-R1206-metric-with-both-caps-free.md)。R1208对R1206原g/闭H给任意C²精确等距浸入的全像held<.160≤.080D，允许两帽和全部界面自由，连embedding/reach都无需假设。真上下K>0连通肩从H同位延拓，固定直线段，再用两条真实近弦控制剩余负K盘；不外推ppm。该原g/Grip已被排，继续换输入。
