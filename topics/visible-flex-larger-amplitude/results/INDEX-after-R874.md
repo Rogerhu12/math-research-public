@@ -387,3 +387,5 @@
 - [R1186](R1186-finite-free-graph-caps-close-through-the-periodic-waist-at-a-tenth-diameter-normal-tube-with-all-angular-lengths.md)：真实有限帽与整周期腰同场全.94管/宏比值/全纬行，核心径差>.61仍欠；完整六jet源同刊。
 
 - [R1181](R1181-a-closed-two-speed-spatial-elliptic-return-and-the-curvature-cost-of-its-finite-clock.md)：全五图空间ellipse回程，真实mixed>.31/κ>1.045排该钟.1D管。
+
+- [R1188](R1188-a-full-smooth-meridian-return-on-the-thick-finite-cap-image-and-its-unavoidable-area-deficit.md)：同一厚像全经线返回，真实面积floor排一切重标ppm；继续空间形变。
