@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原H⁻³三极的双侧Frobenius分部与完整一参数尾**：[R1621](results/R1621-original-full-H-inverse-cube-two-sided-Frobenius-and-one-parameter-tail.md)原M=[Hr]≤a的全P3等价R/D在k+2…a槽全零，实际d₂行排χ0。真三极给双侧Frob换位；M=XP(1+λB)/P₀−BJ_-U/2唯一、degU≤2N，两个补项全部原标记零。P3遂等价z_(a−1−i)=z_(a−1)g_i的k槽尾；指定母尾为单位且逆式(10)明确。原P2是同U的(11)，全H⁻³低段经整Y(12)化简单极；仍待原两尖偏置的指定失配。
+
 - **原扭点无连续二次p可除与同模真实奇异类**：[R1620](results/R1620-original-Mobius-point-no-second-p-division-and-the-singular-Selmer-row.md)原P_F对所有充分大p均不可被p²整除。若β_p=0，唯一R=P_F/p给同φ的实际η；每个split真位的驯惯性恰3mℓaℓ，mℓ<p，奇异支撑B非空且承载logZ−O(p^(1/3))质量。其余位普通有限，p定位非零恰s3/4；在原E/L为反号类，α_p于全部N零。对全部普通Sel_p(A^DF)有真行Σ_B3mℓaℓ b_(ℓ,z)=0；未付该群的指定局部值，η不属仅p-relaxed门。
 
 - **原固定生成元的伴随扭点与同一支撑检测联锁**：[R1619](results/R1619-original-Mobius-companion-point-and-the-fixed-generator-on-the-same-support.md)同一M作用原U给真实P_U∈F^(D_U)，D_U=D_F(x_U−x_A)，二下降γ+α；其负位split由同(ℓ mod4,bℓ)锁。s≥2时本位β_U零恰固定A上[p+1]U≡O modp²。β_p=β_U=0必s≥3且该Wieferich成立，并使Σ_(ℓ≡1(4)或bℓ=1)mℓlogℓ≪p^(1/3)。有bℓ=1时第三类属真实双二次扩域另一字符，不冒充原L上第三类。

@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-true-singular-class.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-two-sided-Frobenius-tail.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -68,6 +68,8 @@ R1490–1526同两CM参考/坏位/逆Norm包/两反射/全p尺度保前态。R15
 
 ## O1：原两jet及真实p进位
 
+[R1621](results/R1621-original-full-H-inverse-cube-two-sided-Frobenius-and-one-parameter-tail.md)原M=[Hr]≤a的全P3等价R/D在k+2…a槽全零，实际d₂行排χ0。真三极给双侧Frob换位；M=XP(1+λB)/P₀−BJ_-U/2唯一、degU≤2N，两个补项全部原标记零。P3遂等价z_(a−1−i)=z_(a−1)g_i的k槽尾；指定母尾为单位且逆式(10)明确。原P2是同U的(11)，全H⁻³低段经整Y(12)化简单极；仍待原两尖偏置的指定失配。
+
 [R1612](results/R1612-original-infinity-readout-and-full-P2-bad-prime-shell.md)原仿射坏槽直接为V(r)=[tᴺ]L_r#W#/((1−t)P#²)，保全r₀且无SS求和/Frob；原母范数同由三∞留数、p²→p两分部给3n+2j=p的真实六维标记壳。原P2/全前缀⇔同一b(d₂)非零、全部幂基行及b(δ₂Π+C_Hd₂)=0；仍须证明指定失配。V(r)与母范数的比例不除零支，R1601的h_p不在该壳内。
 
 [R1610](results/R1610-original-high-block-bad-prime-slot-and-CM-self-pairing.md)原高Φ_D的完整坏像由单行S(D)读取，真[Rᵖ]Φ_D=−cᴺS(D)/r。原负块Θ²与绝对Cartier逐点给同一S核/母正交超平面；Bézout首系数和整终止Saalschütz锁单位I，S(D(r))=−Iℓ_r(N_w)/P₀，S(D_*)=−IG(T_A,T_A)/(6m²)。这只识别同一坏槽，η零支/P2及实际偏置保留，不混用R1601另一theta的−54。
@@ -110,15 +112,7 @@ R1580旧权变形/12(p+2)窗由R1607改为全部p>37和p−4窗；原r₀/P2失�
 
 [R1562](results/R1562-original-CM-companion-weight-and-nonzero-inert-Hecke-carry.md)同一真θ良ℓ/全部物理子群与g=−2H给weight p+3的F*=η^{2(p+3)}b²rem_XP(gw^p/B)，SS非零。全满六两角色和12尖锁split Tℓ=Aℓ(g3)，inert Tℓ=cℓ Ha_mod η⁸s且任意两inert复合0；真权零函数非p倍极阶证至少一个cℓ≠0。P3仅令F_M=χF*，原P2/两S指定比例仍待排。
 
-[R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真flex Tate形给v^(3N)(h+1)(h−2)P(B)=−g^nD_n，属4盖上σh=h/v与Véluμ=d₀/z*²保全附加CM点。原权p+1好T3=Tr(v^−aF(Bσ))，全函数域与S交换；其一次权转置为无乘子U3。Klein商Λ3 Cartier固定，原S₂/S₃全迹含SS/B1及z0高极、z∞零输入，不推非零。
-
-[R1559](results/R1559-original-full-oriented-three-torsion-lifts-and-elliptic-Miller-Cartier.md)原b/s先降Fp²，物理EF的[p]首−1锁Fr²=[−p]；四半点与三线双向有理对应给每个内SS全部24个L升点在L[p+1]。全部简单极给Φ_j的完整部分分式；真dlog m_P=κ_P+G(P)^pω/γ₀，Cη_j=ΣR_P^p dlog m_P且C³=C，保全SS/B1及原O常数，不称两和非零。
-
-[R1557](results/R1557-original-two-elliptic-Cartier-tests-and-complete-six-point-pole-clearing.md)原S_j=(L_j/6)(C_L(C_jSα)/ω)(O)，两固定C_j与G的全CM p次补锁相；Tr_h/B(GC_j)=γ₀d_j/L_j含全部常数及三进位。h=−1六点以逐点ML精确项全清，余全SS/B1六三挠端决定Cartier；单端单位不排原两和抵消。
-
-R1556原权一导子4λ、level144角色及完整O_K+O_Kj邻居读取已付；高β̄′²/β′耦合不删。R1596沿同一标记升整阶并保存全角度权，未由局部投影rank2推整算子降秩。
-
-R1478/R1500/R1502的原全正块仍保固定前缀、原有限截断、整除、P2、附加无穷标记、全部BP节点及Λ≠0。偏置T₀≠0已付，原S₂非零与14985S₃=30914S₂仅锁唯一Λ；完整S₂T₀+A₁u₂Δ₂T₁=0仍须排，不能用任意母矩替指定列。
+R1557/59/61原定向三挠、全部24升点、两真椭圆Cartier及全六端ML已付，R1556/96原带角度权CM邻居和完整升阶全保逐字前态；B1/SS/六三挠端、原O常数、高β̄′²/β′与剩余域Frob不删，局部rank2不代整算子降秩。R1478/1500/1502原全正块的固定前缀、截断、整除、P2、全BP节点及Λ≠0继续由R1621同U处理，不能换成任意母矩。
 
 R1551–56的乘法Cartier D^p=D、全P3/Tate反射、十二尖、同权母theta和两固定外函数、两个真CM角色、全部i<p四元数唯一邻居与p²短窗详本轮完整open前态及原文。二进角色rank2仅局部因子，不能降完整算子秩；实际β̄′²/β′、r_e^(p²)、59940尺度及B1端始终保。
 
