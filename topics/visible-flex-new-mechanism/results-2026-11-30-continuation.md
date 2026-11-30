@@ -315,3 +315,5 @@
 ### R940B：真实两步与完整法圈通量
 
 [两空间步实际返回](notes/R940B-released-cap-and-adjacent-ring-physical-transport-actual-return.md)把六网η降.325506但未完成；[Gauss像矢量面积与正径图变分](results/R940B-vector-area-of-the-normal-circles-on-the-fixed-central-sleeve.md)给同g全袖<.04的精确条件。新实际包从这份末态联合正图与完整空间场，独立记录图/形接受和全代价。
+
+- [R935：一个柱半径与整个材料圆的共同角方程](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)：正余Gram分解、角闭合与两周期、径积分误差恒等式；公开实际同g完整位置后继已启动，未有资格结论。

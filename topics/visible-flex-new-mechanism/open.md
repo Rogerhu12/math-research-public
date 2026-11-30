@@ -105,3 +105,7 @@ R875/R882/R886/R899/R905、R927完整中央/trim传播、R915完整R910高度指
 ### R940B 两步后按整圈Gauss像通量继续（2026-11-30）
 
 [真实两空间零图](notes/R940B-released-cap-and-adjacent-ring-physical-transport-actual-return.md)消原端符号障碍，六网η降.325506，宏动3.071488与.3D约只剩.017余量；94920301389ns。[完整矢量面积公式](results/R940B-vector-area-of-the-normal-circles-on-the-fixed-central-sleeve.md)为A(h)−A(l)=∫K_g mD∫N，整个目标袖预算<.04；任意正径图另有实际K_X J的边界变分及固定双边不变量。后继真实正径钟与5段刚圈、4组可积极梯度空间场共同求解，新47×137及原峰、最终65/89角通量。纯登记不能移除已知几何违规，空间候选仍重查真实D/宏动/整2π球；这些有限值不冒连续资格。
+
+### R935：同一800b上的柱半径与共同角闭合
+
+H11从同一H8真37步独立启动，六件源码/配置/公开入口见 [柱半径与整个材料圆的角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)。给定r，正余Gram分解后的共同角满足ψp=B、ψy=H；径积分使E精确，F/G误差由同一个角闭合残差积分控制，还须真周期与两端。实际共同C²位置、全部六导、两端二阶消失拼接与整壳测量，四级r/原37空间场共同试步；不混H9计数。800b的m≥min(V0,CV)、D≥WAIST来自同一6/5正钟和正半径律。尚无新实际接受。
