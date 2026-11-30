@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通有限性／本原 P15 与整个 theta 核心长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md)。全六个有序根基及原位置长度≤16给B长度≤96；真Φ15的旧单位评价支付完整系数理想，保全部零头/幂零的有限普通Weierstrass步骤给整个theta商长度≤960。真实lambda三次环境≤2880且gamma_w自由，未称空，0数学执行。
+
 - **纯普通替换／完整二十七条的二次 D 尺度呈示** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-quadratic-D-scale-original-replacement.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-quadratic-D-scale-original-replacement.md)。真实P/N三次尺度项精确抵消，完整epsilon_m保留；利用真实fD的二阶零点及已付常数头，以有限11项普通卷积双向替换全部十一条H，原十六条P全保。未称原图空，0数学执行。
 
 - **纯普通消尺度／同 theta 的四个真实 P/H 系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md)。真实MD交叉块由q5自身构成，完整三极化普通消H10/H9的D尺度，得次数≤10/10/12/12的四值；保完整epsilon0/epsilon_m及所有原矩阵项，所选四系数理想双向等价。未替代完整27，0数学执行。
