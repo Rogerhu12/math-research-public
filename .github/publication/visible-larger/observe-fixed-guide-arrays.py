@@ -1,4 +1,4 @@
-"""Record the original completed administrative original Run137 science terminal and actual current main pull."""
+"""Record the original completed administrative original Run138 science terminal and actual current main pull."""
 import hashlib,json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,29 +7,68 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-job=141616891703
-out=dict(original_run=46348673087,original_job=job,original_scientific_source="08da3184f0dbbeab30044e039dd610e0d2f056dc",original_log_sha256="56a3fc19c374c47ed6cb66b9620f38af1d5b9172e02e81ac2101e4e88650c6c3")
+job=141650536700;run=46359284378
+out={"schema":"actual-completed-run138-finite-stage-and-whole-domain-observation-v1","run":run,"job":job,"source":"984eff5e0a4812fd23eb23845e96b55032a305db","original_scientific_job_completed":"2026-11-30T05:49:38Z","events":{}}
 with tempfile.TemporaryFile() as buf:
-    subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,check=True)
-    buf.seek(0);h=hashlib.sha256();found=[]
-    for idx,raw_line in enumerate(buf,1):
-        h.update(raw_line)
-        if b"actual-correlated-chart-Gram-result" not in raw_line: continue
-        line=raw_line.decode("utf8","strict");start=line.find("{")
-        try:doc=json.loads(line[start:])
-        except ValueError:continue
-        if doc.get("stage")!="actual-correlated-chart-Gram-result":continue
-        sha=doc.pop("receipt");doc.pop("stage")
-        if sha!="8de1f643064583ea1def0abb28a8365f070bc1da7a5077da3f3ac63c45514434":continue
-        # The original writer used precisely these JSON options before emitting
-        # dict(stage=...,receipt=...,**out). No binary state is reconstructed.
-        content=(json.dumps(doc,indent=2,allow_nan=False)+"\n").encode()
-        if len(content)!=9089 or p.sha(content)!=sha:
-            raise ValueError("Original correlated-Gram JSON whole identity did not reproduce")
-        found.append(dict(original_stdout_line=idx,token_accurate_original_report=put(content)))
-    if h.hexdigest()!=out["original_log_sha256"] or len(found)!=1:
-        raise ValueError("Missing or ambiguous original Run137 terminal geometry proof")
-    out.update(original_report=found[0])
+    done=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
+    if done.returncode: raise ValueError(done.stderr.decode("utf8",errors="replace")[:300])
+    buf.seek(0,2);n=buf.tell();buf.seek(0)
+    h=hashlib.sha256();gid=hashlib.sha1(("blob "+str(n)+"\0").encode())
+    nlines=0;marker_lines=0;stage_counts={};returned=0;errors=[]
+    for raw in buf:
+        nlines+=1;h.update(raw);gid.update(raw)
+        line=raw.decode("utf8",errors="strict").strip()
+        if ("##[error]" in line or "Traceback " in line or "Error:" in line) and len(line)<1600:
+            errors.append((nlines,line[:850]))
+        i=line.find("{")
+        if i<0: continue
+        try: info=json.loads(line[i:])
+        except (ValueError,TypeError): continue
+        if not isinstance(info,dict): continue
+        if info.get("stage")=="actual-correlated-chart-Gram-result" and "receipt" in info:
+            body={k:v for k,v in info.items() if k not in ("stage","receipt")}
+            original=(json.dumps(body,indent=2,allow_nan=False)+"\n").encode()
+            if p.sha(original)!=info["receipt"]:
+                raise ValueError("Whole-Gram report differs from the original scientific SHA")
+            witness={k:body[k] for k in ("whole_domain","all_common_metrics_marked_pair","remaining","passed_upper","true_point_lower","rigorous_upper","strict_whole_descent","bridge_upper_at_most_one_part_per_million","selected_marked_exterior_point","additional_actual_predecessor") if k in body}
+            witness.update(original_stdout_line=nlines,whole_original_report_bytes=len(original),whole_original_report_sha256=info["receipt"])
+            if len(original)<100000:
+                witness["original_report"]=put(original)
+            out.setdefault("whole_gram_original",[]).append(witness)
+        label=next((x for x in info.values() if isinstance(x,str) and x.startswith("Run138-") and len(x)<120),None)
+        if not label:
+            label=next((x for x in info if isinstance(x,str) and x.startswith("Run138-") and len(x)<120),None)
+        if not label: continue
+        marker_lines+=1;stage_counts[label]=stage_counts.get(label,0)+1
+        trimmed={"original_line":nlines,"original_utc":line.split(" ",1)[0]}
+        for k,v in info.items():
+            if k in ("event","stage") or k==label: continue
+            if k=="evaluations" and label=="Run138-continuous-all-real-nonlinear-Rayleigh-exchange":
+                chosen=min(v,key=lambda x:x["normalized_peak"]) if v else None
+                trimmed["line_evaluation_summary"]={"first":v[0] if v else None,"best":chosen,"count":len(v),"tested_negative":sum(x["alpha"]<0 for x in v),"tested_positive":sum(x["alpha"]>0 for x in v),"true_better_than_parent":sum(x["normalized_peak"]<1-1e-8 for x in v),"range":[min((x["alpha"] for x in v),default=None),max((x["alpha"] for x in v),default=None)]}
+            elif k in ("files","comparison_parent","history","rational_vs_nominal_jets","scientific_inputs","actual_original_sources"):
+                data=json.dumps(v,allow_nan=False,separators=(",",":"),sort_keys=True).encode()
+                trimmed[k+"_decoded_json_identity"]={"bytes":len(data),"sha256":p.sha(data),"kind":type(v).__name__}
+            else:
+                data=json.dumps(v,allow_nan=False,separators=(",",":")).encode()
+                if len(data)<4000:
+                    trimmed[k]=v
+                else:
+                    trimmed[k+"_complete_decoded_json_identity"]={"bytes":len(data),"sha256":p.sha(data),"keys":list(v)[:80] if isinstance(v,dict) else None}
+        if label=="Run138-actual-host-return": returned+=1
+        out["events"].setdefault(label,[]).append(trimmed)
+    out["event_counts"]=stage_counts;out["whole_original_log"]={"bytes":n,"sha256":h.hexdigest(),"git_blob_sha":gid.hexdigest(),"lines":nlines}
+    if n<100000:
+        buf.seek(0);out["whole_original_log_detached"]=put(buf.read())
+    out["original_host_return_events"]=returned;out["last_original_errors"]=errors[-10:]
+    # Separate complete named event sets, preserving every attempt if the report is large.
+    for label,rows in list(out["events"].items()):
+        part=(json.dumps(rows,allow_nan=False,separators=(",",":"))+"\n").encode()
+        if len(part)>11000:
+            if len(part)<99000:
+                out["events"][label]={"count":len(rows),"whole_complete_event_set":put(part)}
+            else:
+                out["events"][label]={"count":len(rows),"whole_finite_set_bytes":len(part),"whole_finite_set_sha256":p.sha(part),"first":rows[0],"last":rows[-1],"all_values_remain_in_original_job":job}
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
