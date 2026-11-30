@@ -56,7 +56,6 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 - **R1155同g真中性轨。** 直接在同R1152整个F₀用真实ζ及单位速轨，全部相完整算子<.394但站>.38；两含角行精确、全材料欧弦不增，全reach≥.94、held>1.75、开握/δE同场。五图六jet源随稿；剩余径行要真实补，不把两行当全度量。
 
 - **R1157全宽极限约束。** 对同初g、共同正reach及全域误差趋零，真测地弦与法球给C1,1等距极限；整平面二次吹起证asymptotic站|V|≤√−K。R1154实中相P/8站|V|>.30而√−K<.0002，故排其这个固定宽度极限；不排单一有限N或定量1ppm，继续改真实非平面极限环。
-<!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 54e27c0552887d1f742eac5d964f9de2d22077cb
 <!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull e25a9287a61a239f0caca0c79a3bdb691c863c85
 
 - **144同g修复后继。** [全部源参/预算](computations/run144-thick-dwell-spatial-spheres-delivery.json)和新workflow/request普通main触发；仅scan返回maxima/sections/hits/count四项及observer真实run_n，原142源身份保留。3家原18训练/9冻结+9refit/207相/21整网，全部设置与初g不变，无额外准入；实际run/PID及数值待原回报。
@@ -68,3 +67,4 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 <!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull b413940e63cd1e493d5944251f659bd7fe061ece
 <!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull c54b11897455df69e6a09763fa8f107ac3a8e465
 <!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull 3564075d412665d681cef9be620b43820aa794c3
+<!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 6b3f0d9a8e38c251ec76cc8365ea2ac91020ab3a
