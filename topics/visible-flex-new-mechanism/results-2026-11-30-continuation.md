@@ -613,3 +613,5 @@ C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at
 [全R³可逆ambient变形与精确三Gram更新](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)：三源接真实C21/官档15424335788，136真坏点三网与152独验，严格reach公式保其原reach前提。
 
 [有限Cartesian曲率真实5步至57](notes/2026-11-30-r935-five-finite-cartesian-curvature-steps-on-the-registered-shell.md)：独网Gram/两谱/球同时改善，.44是设定目标非数学地板；官档15424721248，仍未合格。
+
+H30两实际闭壳的共同材料/曲率求解：scripts/r935_repair_both_measured_normal_fields_with_a_finite_material_displacement_bound.py；真61与H28真实高幅拒体各独立，固定800b，两O3/新D/完整空间同验。
