@@ -13,7 +13,7 @@ def radial(t,spans,order):
     return BSpline(k,selector,5,extrapolate=False)(t,nu=order)
 
 
-def search(fixed,models,x,base,field,coefficient,target,length,out,steps=10,spans=16,modes=10):
+def search(fixed,models,x,base,field,coefficient,target,length,out,steps=10,spans=16,modes=10,build=None):
     arc=fixed.load("3f95_short_arc_material_angular_map")
     eig=fixed.load("3f95_short_arc_frozen_spectral").spectral
     if len(models)!=9 or steps<1 or spans not in (8,16,32) or not 1<=modes<=32:
@@ -74,7 +74,29 @@ def search(fixed,models,x,base,field,coefficient,target,length,out,steps=10,span
     np.savez(out,normalized_angular_coefficients=c,space=np.array([spans,modes]),length=length,
              physical_field=field,base_field=base,physical_coefficient=coefficient,
              chart_coefficient=csha,target=target,representation="ascending-inverse-angle-v1")
-    result=dict(physical=field,base=base,coefficient=coefficient,chart_coefficient=csha,
+    if build is None:raise ValueError("Canonical material verification needs the complete physical source")
+    angles=np.r_[0.,(np.arange(41)+.31)*np.pi/(3*41),np.pi/3]
+    before=after=inverse_error=0.
+    for tm in (.08,.16,.27,.40,.54,.68,.83,.95):
+        t=np.array([tm]);times=radial(t,spans,0)@c;freq=3*np.arange(1,modes+1)
+        def material(w):return w+np.sin(w[:,None]*freq)@(times[0]/freq)
+        left=np.zeros_like(angles);right=np.full_like(angles,np.pi/3)
+        for _ in range(58):
+            mid=(left+right)/2;lo=material(mid)<angles
+            left=np.where(lo,mid,left);right=np.where(lo,right,mid)
+        inverse=(left+right)/2
+        inverse_error=max(inverse_error,float(np.max(abs(material(inverse)-angles))))
+        both=np.r_[angles,inverse];model=build(t,both)
+        V,U=fixed.physical(model,x)[1:3];n=len(angles)
+        raw=eig(V[:,:n],U[:,:n],model["g"])
+        l=arc.Lattice(t,inverse,spans,modes,length,radial)
+        _,bs,bu=l.jets(c);vn,un=arc.new_jets(V[:,n:],U[:,n:],bs,bu)
+        changed=eig(vn,un,model["g"])
+        before=max(before,*[float(v[0].max()) for v in raw])
+        after=max(after,*[float(v[0].max()) for v in changed])
+    if inverse_error>3e-14:raise ArithmeticError("The physical inverse of prescribed material samples failed")
+    result=dict(canonical_points=8*len(angles),canonical_before=before,canonical_after=after,
+                inverse_residual=inverse_error,physical=field,base=base,coefficient=coefficient,chart_coefficient=csha,
                 target=target,chart_sha=hashlib.sha256(out.read_bytes()).hexdigest(),
                 steps=len(history),parent_grids=original,final_grids=[q["peak"] for q in obs],
                 sample_angular_schur_floor=schur,global_angular_derivative_bound=arc.positivity(c))
@@ -109,7 +131,8 @@ def main(o):
     if len(expected)!=9 or max(abs(a["gram"]-b["gram"]) for a,b in zip(expected,actual,strict=True))>1e-13:
         raise ArithmeticError("The nine physical material grids differ")
     search(guard.fixed,models,x,doc["base"],row["field"],row["coefficient"],row["target"],L,
-           o.out,steps=o.steps,spans=o.spans,modes=o.modes)
+           o.out,steps=o.steps,spans=o.spans,modes=o.modes,
+           build=lambda t,u:guard.physical_grid(family,meta,base_x,t,u))
 
 
 if __name__=="__main__":
