@@ -106,7 +106,6 @@ root于2026-11-30T14:32:11.676889+00:00在公共Actions临时partial sparse clon
 
 - **149完整自然终态。** sourceb80e2c294/run46433859874/PID2551于14:01:04Z真实exit0，三原层2M splits/2814464 evaluations全返。.917曲率88505正叶/支持6892叶各0未决；.930曲率11556真负叶、1192863未决仅属其曲率。五源/全部原报、参数/命令/时刻/原FIFO SHA完整保[唯一原note](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json)，raw不复制。
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull c8cdcbf7a2d421be427304a5a324748062ff0c2d
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull fa6e9d8cc830de1f4d5be705faa700f07c2d9e11
 
 - **R1179。** 同R1165原g，真实横向面积根λ>.9969+保护原开握的全材料流给det(g*⁻¹g_t)=1全点全相；同场reach>.9938/D<9.90/held>1.9855/握≥2/含反射δE>0，允许真三维自由帽/turn小形变。余全剪切仍欠；未配准Gram<.043不能冒最终ppm，实际需trace−2≤1e−12/(1+1e−6)。
 
@@ -119,3 +118,4 @@ root于2026-11-30T14:32:11.676889+00:00在公共Actions临时partial sparse clon
 - **R1181。** 同R1165 g真空间ellipse纬圈、双帽/单turn/全二jet闭合，gφφ精确、全gll差<3.6e−5（负V半周exact）；同场held>1.981/握≥2/δE>0。但实mixed>.31、浅钟κ>1.045且D0>9.60，故该词.1D管失败；R1183换真动作，不继承旧短场管。
 
 - **R1188。** R1186每全经线真余长>.93t²，以全角周期根/正Jacobian/材料逆长使径行逐点exact，双帽开领全二jet；像完全相同故同.94管/held1.92。实际面积仍短>7.3t²，任意标号Gram>.055t²；R1190直接换实体，不能靠label成全g。
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull d27f8b52e2c1cca904b6d11e8b84f1645a841b54
