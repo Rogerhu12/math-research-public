@@ -321,3 +321,5 @@
 - [R1150](R1150-a-floating-terminal-frame-lowers-the-whole-metric-error-and-the-original-lip-fails-the-revised-thickness.md) 同初g的浮动末帧完整误差改进与原lip违反新厚度门槛。
 
 - [R1151](R1151-a-two-channel-sphere-with-a-vertical-dwell-and-a-full-signed-normal-tube-above-one-tenth-of-its-initial-diameter.md) 新厚双道球、真实竖直dwell及全相超过.1D₀的有向正常管。
+
+- [R1152](R1152-a-moving-normal-parallel-has-whole-reach-above-one-tenth-diameter-and-macroscopic-held-motion.md) 真实移动平行壳的全相.1D厚度、宏观held与完整尚欠Gram。
