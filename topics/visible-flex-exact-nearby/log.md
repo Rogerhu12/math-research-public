@@ -172,6 +172,8 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 
 根完整读局部高度/各向同性bootstrap/frame微局部等价证明，核真实cofactor在K=0的dp≠0且非cotangent径向。检索并读Bony1981原文§5定义d=m、Thm5.4及6.1/6.2原页：S=s+2,n=m=d=2给t<2s；所有C²/实符号/非零Hamilton条件在实际II验证。没有由wavefront定性结果虚构返回幅值或无穷逆。 规则核于b8b55ec96decaf8ada25f5494b61655da0d9a613，root/topic两blob无变。
 
-### 2026-11-30 10:54 UTC — 旧可重算诊断空间
+### 2026-11-30 10:53:53 UTC — 旧可重算诊断空间
 
-普通提交移除九份旧floating/pilot报告共261102B；完整原blob/bytes/SHA/source/原false及limitations列在notes/nine-obsolete-exploratory-reports-history.md。逐路径搜索只见manifest/旧process output/诊断引用，不动候选、原输入、源码、参数或历史；不重算。fresh规则核c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae无变。
+普通提交移除十份旧floating/pilot报告共261102B；完整原blob/bytes/SHA/source/原false及limitations列在notes/ten-obsolete-exploratory-reports-history.md。逐路径搜索只见manifest/旧process output/诊断引用，不动候选、原输入、源码、参数或历史；不重算。fresh规则核c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae无变。
+
+审计更正：清单实际含十份而非九份（总字节261102正确）；额外scalar-time-circle-pilot同为旧生成报告，其逐路径搜索与原limitations亦核。误写未来10:54时间已按本次真实clock更正；原历史parent固定c91348e。
