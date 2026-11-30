@@ -575,3 +575,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 - [两真实Gauss体的共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)：实际两输入共同物质六迹、帽yaw匹配/独立lift及完整Gram四次；六件新入口，分支计数不合并。
 
 [闭体单谐与固定材料生成元的精确刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)：完整C²证明，任意闭定向拓扑；不排当前高谐波或非交换变率，也不量化有限误差。
+
+B11真实非恒首弧后继：scripts/r940b_continue_the_accepted_full_sphere_quadratic_motion_with_independent_spatial_keyframes.py；官档15421001792，固定g*，2/4段真实独立空间帧、整时Gram和新136角实测。
