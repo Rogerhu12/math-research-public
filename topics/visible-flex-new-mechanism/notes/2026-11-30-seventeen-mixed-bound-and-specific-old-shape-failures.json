@@ -1,0 +1,45 @@
+{
+  "seventeen_mixed": {
+    "run": 46340200771,
+    "job": 141589801916,
+    "head": "09a2cf1316a8a090378a8b8c03f63afa224e80fc",
+    "all_times_both_orders_and_signs": true,
+    "transported": 2500,
+    "refined": 92,
+    "saved": 2592,
+    "unresolved": 0,
+    "held_sufficient_bound_passed": false,
+    "grip": true,
+    "artifact": {
+      "id": 15341702571,
+      "bytes": 62983,
+      "sha256": "548b06a7da7d97bae811184fecdf310d71e5eacf22271f4cc6aa3e7d71cabbb7"
+    },
+    "scope": "The mixed rolling result is compatible with the already reported moving-self failure. The insufficient held transport bound is not an exclusion of actual displacement. No property is transferred to the twenty-step shape."
+  },
+  "six_step_projection": {
+    "run": 46336677257,
+    "job": 141578505740,
+    "new_examined": 21050,
+    "pending": 73755,
+    "physical_sector_boxes": 17137,
+    "global_embedding_certified": false,
+    "artifact": {
+      "id": 15341895350,
+      "bytes": 407305,
+      "sha256": "09c656b5aea53b263874e66546c80ff0efc639f72d120448265fc784043e1b55"
+    },
+    "scope": "This concerns the old six-step shape and is not a certification of any later shape."
+  },
+  "r935_wide_turn": {
+    "run": 46340105072,
+    "job": 141589498523,
+    "head": "52bc0826f51a59564949ef3ac8aebe7f08a8b520",
+    "artifact": {
+      "id": 15342350251,
+      "bytes": 1439936,
+      "sha256": "513fc36cfd9da596b59151989612ea43f4e46536719e9c98452d29b0a9c4181a"
+    },
+    "scope": "The wide-turn candidates failed the complete physical checks. The first restoration call stopped on unresolved distinct assembled near-coincident vertices. This is a failed candidate/search input, not an exclusion of the fixed M+ material. Continue genuine full spatial changes, retaining original unscaled distances and signed inequalities."
+  }
+}
