@@ -479,3 +479,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：完整Fay三角与混合边界已证明**：真E分布因子α/barα、全部原标加法式及固定边界A*/8逐式核；第二边实际为混合两norm-log权。其unit-unit变换有144个Jacobi角，另保全部不本原层和第三边；真49a1/3136d1分量系数−1/144及5-depletion−6已辨认，未以此分量取代完整原二阶矩。 [完整证明](../results/R1081-complete-fay-triangle-and-mixed-boundary.md)。
+
+
+**R1082：移动背景完整有向矩阵标已证明**：原两头整反对偶U₂=U₁∨(j)χ_d，真2p维trace用−σX^(p−2)E₊₋及N_CE₊₋，保u_r的unsigned carry；新t=−1给Uq=det(1+Frq)，需E[p]的a,a⁻¹且a≠±1。43处真twist correspondence经本原新向量43/42规范给J_K²=1、P±=(1±J_K)/2。全CM幂等仍在，矩阵非零不替原算术三杯非零。 [完整证明](../results/R1082-moving-full-ray-oriented-matrix-marker.md)。
