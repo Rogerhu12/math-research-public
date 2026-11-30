@@ -413,3 +413,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：冻结原 Kato 分量与所有旧裂条件后，辅助中心仍能检测任意 strict 方向（2026-11-30）
 
 在H=KLQ(E[p])上，两不等价的CM残余模W=Vλ与V^s给满线性平移；真实规范杯余链的中心交换子给(μ_pλ)^s全部坐标，同时固定旧S的阿贝尔根式扩张。选原Q1 Frobenius后，ℓ=−1且λ(ℓ)=−1使中心固定，两个线性模无±1特征根，故实际局部b_iℓ可任意指定。原aℓ∪z2对compact strict P_i的PT值由该唯一ℓ读数给出；同分支aℓ∪z1=0。strict群含非零原MW向量，因此覆盖所有这些辅助L轴的整普遍类不能有非零模p参考Z中心。这一结论不假设原Sha大小，也不决定固定study圆单位方向的b(P)值。 [完整证明](results/R1082-horizontal-heisenberg-detection-for-the-actual-kato-pair.md)。
+
+### R1082：固定研究方向的原杯读数可由真实 Miller 函数与两个循环范数方程表示（2026-11-30）
+
+对原strict真实点P，H=KLQ(E[p])上的两Miller值给原Kummer坐标X_j，原Kato z2给既定Y_i。各(X_j,Y_i)的所有局部Brauer类为零，故存在实际Nη_ij=Y_i。保留整进位的显式中心K_ij满足dK_ij=y_i∪x_j；其差给原有序Weil杯的primitive。p′转移在与旧primitive之差余圈上进行，再用Cl_L[p]=0和负S-unit唯一消去全部新增及固定valuation。实际局部点R_p=P/p确定Miller根，最终负单位恰为原b(P)。公式没有证明其log/√−627p模p非零。 [完整证明](results/R1082-actual-miller-functions-and-norms-for-the-study-prime-return.md)。
