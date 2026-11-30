@@ -501,3 +501,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：两条固定 Kato 系的真整本原特化张成实际配对线（2026-11-30）
 
 使用固定 B1=E_(137·19)、B2=E_(137·627) 的负 Betti 框及原 η=χ−p 全字符和。Kato 12.5(1) 与真 x↦−px、y↦τ³y 的 twist 完整抵消 Gauss/period，给移动 D_i 的 exp*z_i=A_iω_Di。加性处真实 log点格=Zp，usual Sel 全消的整 PT 遂证明这些原 Kato 类本身整本原。实际 δ=√−33 与两 coset 组合 Z 使一侧整局部值0、另一侧2A1A2，精确为固定常数乘原完整 S(p)²；它生成真实单侧 rank-zero 线并可沿已证 K1 辅助轴提升。与完整 mixed 源的识别没有被假设。 [完整证明](../results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)。
+
+### R1082：真实研究 p-wild 第一层保留完整 finite Kummer 控制（2026-11-30）
+
+原 conductor-p 环类 C_p 层在 L_p 的不同指数为2(p−1)，绝对e=2p。真实好 supersingular formal [p] 系数直接给整个最大理想上的 log 等距；逆不同理想精确给 Tr m_M=m_L，并构造 O_L[C_p] 整 normal generator。于是全 p-adic 点范数满，研究 p 及所有其它坏位的通常条件均下降。结合原 D/L 与辅助轴的 usual Sel 全消、残余无挠和 p 群不变量，得到 D/M 及 D/(M·M_L) whole Sel_p∞=0。结论限真实第一 wild 层，未给 L-wild 诱导硬加 ordinary 过滤。 [完整证明](../results/R1082-actual-wild-study-prime-axis-and-finite-kummer-control.md)。
