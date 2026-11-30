@@ -1,4 +1,4 @@
-name: 3f95 full phase Jacobian and true time-position interpolation fixture
+name: 3f95 full odd and even Cartesian position fixture
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code bac0503c7614c422766394645875f1b46715c2e4 HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 9736838776858334c4955874570de04780604515 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 711b8e64edc7a60749366ff8f982b561bf838814 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -58,9 +58,9 @@ jobs:
           python-version: "3.12.14"
       - name: Install the recorded host package versions
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-      - name: Verify the full nonorthogonal phase Jacobian, its adjoint and actual position interpolation
+      - name: Verify full odd and even actual positions, material derivatives and continuous jet padding
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_strong_true_phase_position_jacobians.py"
-          python -u "$S/3f95_strong_true_phase_position_jacobians.py" --fixture
+          python -m py_compile "$S/3f95_strong_c218_constant_full_xyz.py"
+          python -u "$S/3f95_strong_c218_constant_full_xyz.py" --fixture
