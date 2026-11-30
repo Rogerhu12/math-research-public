@@ -35,7 +35,7 @@ def grouped_seeds(rms,greville,witness,repair,spans=64):
         yield f"curvature-inward-{count}-rows",h.ravel()
 
 
-def options(modules,models,jets,old,guard,guard_jets,guard_cap,rms,greville,physical_repair,recorded=None):
+def options(modules,models,jets,old,guard,guard_jets,guard_cap,rms,greville,physical_repair,recorded=None,anchored=False):
     fixed,curvature,opt=modules
     # Build K rows from actual full physical jets. Their restricted products are
     # small even though each original covector lives in the complete coefficient space.
@@ -43,12 +43,19 @@ def options(modules,models,jets,old,guard,guard_jets,guard_cap,rms,greville,phys
     if witness is None:raise ArithmeticError("No active terminal principal curvature")
     raw=[fixed.forms(m,j).reshape(-1,3)/p["gram"] for m,j,p in zip(models,jets,old,strict=True)]
     variations=[[] for _ in models];columns=[];names=[]
+    velocities=[[] for _ in models];use_q=anchored and recorded is None
     for name,h in grouped_seeds(rms,greville,witness,physical_repair):
-        q=[opt.variation(m,j,h)/p["gram"] for m,j,p in zip(models,jets,old,strict=True)]
+        speed=[opt.velocities(m,h) for m in models] if use_q else [None]*len(models)
+        q=[opt.variation(m,j,h,v)/p["gram"] for m,j,p,v in zip(models,jets,old,speed,strict=True)]
         size=max(float(opt.spectrum(v)[0].max()) for v in q)
         if size<1e-14:continue
         names.append([name,float(size)]);columns.append(h/size)
-        for a,v in zip(variations,q,strict=True):a.append(v/size)
+        for i,(a,v) in enumerate(zip(variations,q,strict=True)):
+            a.append(v/size)
+            if use_q:
+                dv,du=speed[i];E,G=models[i]["g"].T;peak=old[i]["gram"]
+                velocities[i].append(((dv/(size*np.sqrt(E*peak)[:,None,None])).reshape(-1,3),
+                                      (du/(size*np.sqrt(G*peak)[:,None,None])).reshape(-1,3)))
     if not columns:return None,dict(columns=names)
     basis=np.stack(columns,axis=1)
     if recorded is not None:
@@ -65,6 +72,24 @@ def options(modules,models,jets,old,guard,guard_jets,guard_cap,rms,greville,phys
     report=dict(columns=names,exchange=trace,dense_curvature_before=float(witness[0]),
                 dense_curvature_index=[int(witness[1]),int(witness[2])],full_signed_curvature_rows=sum(map(len,slack)))
     if z is None:return None,report
+    if use_q:
+        Q=[(np.stack([k[0] for k in v],axis=2),np.stack([k[1] for k in v],axis=2)) for v in velocities]
+        def exact(w):
+            return max(float(opt.spectrum(p+J@w+opt.outer_product(V@w,U@w))[0].max())
+                       for p,J,(V,U) in zip(raw,matrices,Q,strict=True))
+        fractions=(1.,.75,.5,.25,.125,.0625)
+        fraction=min(fractions,key=lambda a:exact(a*z))
+        anchor=fraction*z
+        negative=opt.negative_tangent(raw,matrices,Q,anchor)
+        z,exchange=opt.minimize(raw,matrices,np.concatenate(cut),np.concatenate(slack),quadratic=Q,negative=negative)
+        report.update(nonzero_anchor=anchor.tolist(),anchor_fraction=fraction,anchor_true_peak=exact(anchor),
+                      quadratic_exchange=exchange)
+        if z is None:return None,report
+        upper=opt.oracle(raw,matrices,z,1,np.inf,Q,negative)[0]
+        nonlinear=exact(z)
+        report.update(convex_upper=upper,actual_nine_grid_unit_peak=nonlinear)
+        if nonlinear>upper+4e-12:raise ArithmeticError("The tangent majorant fell below the true tensor")
+        if upper>=1.-1e-10:return None,report
     d=basis@z
     # Contract the literal physical displacement independently on all eight true
     # models before it can enter the original nonlinear search.
