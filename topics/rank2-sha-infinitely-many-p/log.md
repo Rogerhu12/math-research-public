@@ -254,3 +254,7 @@
 - 2026-11-30 12:47:56 UTC｜非快进后立即原生pull --rebase成功，公开读点d1f7bea25cde3dd5d40800aedbc6661d411d1576；根/topic README blob核对未变，再推本条结论。
 
 - 2026-11-30 12:48:15 UTC｜非快进后立即原生pull --rebase成功，公开读点94b5d7e379688afa46246a5dc0cc76a5ec84af75；根/topic README blob核对未变，再推本条结论。
+
+- 2026-11-30 12:54:10 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐式核cc829的136环类标签、u在137的−1、norm2有理临界点分类和实际g_a非整性、两根共轭非零、全dyadic norm字符、λ-avatar、odd ω与2符号、normalizer相位。独立核χ8母仅同L平方类旧周期0及even p-edge signed一致；没有扩大V1或删scalar/余角/全P。 发表前两库原生pull成功：公开8ac10fa297718926223d34f346fbcd53b1257d5e（2026-11-30 12:52:38 UTC）、私库61b1dbaa3f03f392b4a269eca2abf99c062b6f70（2026-11-30 12:52:45 UTC）；四README blob核对未变，QUEUE保持。
+
+- 2026-11-30 12:54:26 UTC｜非快进后立即原生pull --rebase成功，公开读点68f4cbe86e2c67f3e99cc8fe3592f9b4a7ec9416；根/topic README blob核对未变，再推本条结论。

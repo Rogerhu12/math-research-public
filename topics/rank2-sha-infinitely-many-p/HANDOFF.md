@@ -10,8 +10,8 @@
 [此前9932B完整H逐字归档](HANDOFF-before-native-recovery-and-split-poles-20261130.md)，其中保留marked-ray/two-edge/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
 
 最近成功实际pull --rebase：
-- 公开2026-11-30 12:48:15 UTC，main 94b5d7e379688afa46246a5dc0cc76a5ec84af75。
-- 私库2026-11-30 12:42:47 UTC，main 9febef3b107bba291a7af655b567379febc5c3e1。
+- 公开2026-11-30 12:54:26 UTC，main 68f4cbe86e2c67f3e99cc8fe3592f9b4a7ec9416。
+- 私库2026-11-30 12:52:45 UTC，main 61b1dbaa3f03f392b4a269eca2abf99c062b6f70。
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
@@ -29,7 +29,9 @@ old/new整格、finite-log、低高modp²、全部2/137真相位、Gaussian548/2
 
 [split水平极点/真CM值差](results/R1082-split-horizontal-poles-and-actual-divided-cm-evaluations.md)实际split μ⁺的r^N读−N M_j；同一高CM线在真p e_±值差/p给μζ，det线/尺度保全。全极点展开保全部角；scalar=logΛ/p+q_p(Nb)−ℒ₁(b)，Fermat项不删。六norm-one参考的±1系数为固定F的两个根方向对数梯度，仍未付原完整投影非零。
 
-待审固定L=Q(√−2)的136个137标记/χ8母，不自动属V1；原双尖点Fourier/eω与真实组件预算。中间尖点首和0已由旧周期0给出，不能当bad新结论；下一位/半权线下降/原global非零仍在审。
+[固定L的136真137标记](results/R1082-fixed-minus-two-complete-137-packet-and-odd-gradients.md)Pic(O137)≅F137×，真实下降格各a≠0令两根梯度均非零，除有限p全unit。D±与M±在a→−a各奇；真正odd ω与λ_L^±1在2的−号相消，137 parent无虚加相位。normalizer a→−1/a、r→−1/r给±1完整贡献相等。χ8母的old消失只在同一L平方类，E274其它theta不零；全部scalar/余角/全P仍待总非零。
+
+待审原双尖点Fourier/eω与真实组件预算：中间首和0由旧周期0自动给出，不是bad新约束；下一位/半权线下降/原global非零仍在审。
 
 ## E389：原完整源、群环迹与多导子
 

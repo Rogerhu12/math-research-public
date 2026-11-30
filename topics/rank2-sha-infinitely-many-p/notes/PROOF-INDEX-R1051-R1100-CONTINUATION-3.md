@@ -301,3 +301,7 @@
 ### R1082：split 水平极点与真实 CM 除 p 值差（2026-11-30）
 
 实际 split signed 分布的 r^N 读 −N M_j；同一 CM 高线在两个真实原始向量 p e_± 上的值差除 p 给第一切向矩，det 线与尺度不能略去。完整极点展开保留全部角度和 scalar logΛ/p+q_p(Nb)−ℒ₁(b)，其中 Fermat 项不可删。六 norm-one 参考平均的 ±1 系数恰为固定有理函数 F 的两个根方向对数梯度。原标记与全平方投影仍保留；某角的非零系数不等于原全周期非零。 [完整证明](../results/R1082-split-horizontal-poles-and-actual-divided-cm-evaluations.md)。
+
+### R1082：固定 L=Q(√−2) 的完整 137 下降包与 odd 端角（2026-11-30）
+
+136 个非零 Gauss 标记恰为 Pic(O137) 的全部元素。六参考的两根梯度在每个真实下降格均非零，因而除固定有限 p 后同时为单位；其 odd Fourier 系数配真正 λ_L^±1，恰补原 dyadic 均匀元符号。真实 normalizer 使 ±1 两个完整贡献相等。χ8 母的旧周期消失只用同一 L 平方类；梯度单位、某个 Fourier 系数单位仍不证明全投影周期非零。 [完整证明](../results/R1082-fixed-minus-two-complete-137-packet-and-odd-gradients.md)。
