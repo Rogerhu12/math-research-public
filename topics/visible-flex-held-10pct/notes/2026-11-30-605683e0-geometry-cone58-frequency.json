@@ -1,0 +1,284 @@
+{
+  "scope": "Finite original 58-span nonlinear equations and original sampled Cartesian metric from a single fixed r=.24 cone-ended design at full prescribed height. No bound on uncomputed spans, all angles, seam, family, or reach.",
+  "base": "R130 cone physical background",
+  "physical_spans": 58,
+  "total_physical_spans": 1152,
+  "gamma": 1,
+  "cut_cartesian_tensor_sha256": "59df7fd6052186632630668e7eee37fe8a5109f4aa4600549e7c45e816d511fb",
+  "initial_true_depth_58_packet_sha256": "c8f8ef90536aa187f45e7532776ab83b3ed44d6b0768fc47d21c25cb52007246",
+  "runs": [
+    {
+      "modes": 24,
+      "spans": 58,
+      "full_depth": 1152,
+      "state_rows": 2832,
+      "angles": 384,
+      "rk4_steps": 4,
+      "audit_steps": 32,
+      "residual": 1.1413678087192818e-10,
+      "jacobian_entries": 1776,
+      "audit": {
+        "fullD": 0.042653128109000155,
+        "normalizedFullDefect": 0.0013216334666658425,
+        "minLeading": 0.8151481835441363,
+        "minD": 0.9975498926648121,
+        "formalCurvature": 9.559955961001492,
+        "maxPhysicalPV": 0.0016044441788932912,
+        "actualMetric": 1.3155271281854673e-06,
+        "holonomy": 1.0310932066926598e-17
+      },
+      "complete_packet_bytes": 44570,
+      "complete_packet_sha256": "48858942d31dd9a93ac0dc14d6940742b3596d152b5a4a44923a7b3c2d287672",
+      "underlying_converged_nodal_states": "c8f8ef90536aa187f45e7532776ab83b3ed44d6b0768fc47d21c25cb52007246",
+      "history": null
+    },
+    {
+      "modes": 32,
+      "spans": 58,
+      "full_depth": 1152,
+      "state_rows": 3776,
+      "angles": 384,
+      "rk4_steps": 4,
+      "audit_steps": 32,
+      "residual": 1.7137158218836319e-10,
+      "jacobian_entries": 3136,
+      "audit": {
+        "fullD": 0.04651205386382716,
+        "normalizedFullDefect": 0.0015807534354462592,
+        "minLeading": 0.8132618409196681,
+        "minD": 0.9975455021633741,
+        "formalCurvature": 9.610120879928473,
+        "maxPhysicalPV": 0.001604392779319178,
+        "actualMetric": 1.1504964492615974e-06,
+        "holonomy": 1.3625371989532675e-17
+      },
+      "complete_packet_bytes": 60694,
+      "complete_packet_sha256": "7f7eab44d1f1e9d346c7d491824ca43f088bae8741b00697a79a438dbd754387",
+      "underlying_converged_nodal_states": "7f7eab44d1f1e9d346c7d491824ca43f088bae8741b00697a79a438dbd754387",
+      "history": [
+        {
+          "event": "M32_iteration",
+          "iteration": 0,
+          "norm": 11685.408663060474,
+          "minA": 0.8176798219620388,
+          "minD": 0.9975500706255905,
+          "sha": "0c9448a5942024ef73a2460773dece23aabb3a00b5902bc70568464469090758"
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 0,
+          "norm": 11685.408663060474,
+          "minA": 0.8176798219620388,
+          "minD": 0.9975500706255905,
+          "chartCondition": 2170.4719164892913,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 1,
+          "norm": 33.03609383822964,
+          "minA": 0.8129426298032973,
+          "minD": 0.9975453564981032,
+          "sha": "fe34cbdd15d084e21f97af686972db73811ff8b63ba450dd7451a28dbcd92700"
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 1,
+          "norm": 33.03609383822964,
+          "minA": 0.8129426298032973,
+          "minD": 0.9975453564981032,
+          "chartCondition": 2170.1311789987985,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 2,
+          "norm": 0.05796779306466066,
+          "minA": 0.8130720688311921,
+          "minD": 0.9975454953197731,
+          "sha": "e54c19f980b47357e5ed9606ff0af3246127d166366f1959891c144c3f8706a6"
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 2,
+          "norm": 0.05796779306466066,
+          "minA": 0.8130720688311921,
+          "minD": 0.9975454953197731,
+          "chartCondition": 2170.126940171482,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 3,
+          "norm": 1.849384991116086e-09,
+          "minA": 0.8130720829012791,
+          "minD": 0.9975454952958012,
+          "sha": "dadec1a89aedc62d785e20f4dfa585bed8bb57106a9209efe325595e03a9de12"
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 3,
+          "norm": 1.849384991116086e-09,
+          "minA": 0.8130720829012791,
+          "minD": 0.9975454952958012,
+          "chartCondition": 2170.126943604811,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "M32_iteration",
+          "iteration": 4,
+          "norm": 1.7137158218836319e-10,
+          "minA": 0.8130720829012871,
+          "minD": 0.9975454952958012,
+          "sha": "2e57c7b32fe0e118285a752f654abb2d21bfa01738ab1aa4142d3f1771f67b08"
+        }
+      ]
+    },
+    {
+      "modes": 40,
+      "spans": 58,
+      "full_depth": 1152,
+      "state_rows": 4720,
+      "angles": 384,
+      "rk4_steps": 4,
+      "audit_steps": 32,
+      "residual": 4.075039754568061e-10,
+      "jacobian_entries": 4880,
+      "audit": {
+        "fullD": 0.01942904604748015,
+        "normalizedFullDefect": 0.0005101868588567766,
+        "minLeading": 0.7824145027781719,
+        "minD": 0.9975478659269416,
+        "formalCurvature": 9.945299205415939,
+        "maxPhysicalPV": 0.0016044069165647857,
+        "actualMetric": 1.996446376868382e-07,
+        "holonomy": 2.8343839997497025e-17
+      },
+      "complete_packet_bytes": 81262,
+      "complete_packet_sha256": "cd43ef5544e5cc4a5a6cefa5089a06c30c3fdc2ba83bac0610e19f7f9d98eb5d",
+      "underlying_converged_nodal_states": "cd43ef5544e5cc4a5a6cefa5089a06c30c3fdc2ba83bac0610e19f7f9d98eb5d",
+      "history": [
+        {
+          "event": "frequency_iteration",
+          "iteration": 0,
+          "norm": 32683.323252755876,
+          "minA": 0.8056209517197861,
+          "minD": 0.9975539130443686,
+          "sha": "4ae361c307403a0fd6d15899f0f6be895ea843d2f2237dc226d299dbe03f0101"
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 0,
+          "norm": 32683.323252755876,
+          "minA": 0.8056209517197861,
+          "minD": 0.9975539130443686,
+          "chartCondition": 7958.9253417763475,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 1,
+          "norm": 1074.6705292706258,
+          "minA": 0.6928232065903634,
+          "minD": 0.9975358971023097,
+          "sha": "e3c22a741898365c5835c60a1d7d01903693a058d1341b600d2c31b6684dba4e"
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 1,
+          "norm": 1074.6705292706258,
+          "minA": 0.6928232065903634,
+          "minD": 0.9975358971023097,
+          "chartCondition": 7964.895453316464,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 2,
+          "norm": 156.92221615390073,
+          "minA": 0.7549129166708615,
+          "minD": 0.9975575111653663,
+          "sha": "15feb7964af1917627695529dd7e0bc81e193bd0d0e813117005283d47f61e0e"
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 2,
+          "norm": 156.92221615390073,
+          "minA": 0.7549129166708615,
+          "minD": 0.9975575111653663,
+          "chartCondition": 7965.048583578269,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 3,
+          "norm": 20.42677959991403,
+          "minA": 0.77799592247503,
+          "minD": 0.997549905053545,
+          "sha": "39758bf72525a193750ae7f1d3ce63966853605c762dfd7a5b5d056bcc72efd7"
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 3,
+          "norm": 20.42677959991403,
+          "minA": 0.77799592247503,
+          "minD": 0.997549905053545,
+          "chartCondition": 7965.049029414116,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 4,
+          "norm": 0.675324317728145,
+          "minA": 0.7820379692456992,
+          "minD": 0.9975479111589126,
+          "sha": "552aacf61388fe3fc4cbf26dae769622bc7c189533d7622162576a72e9a0cf53"
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 4,
+          "norm": 0.675324317728145,
+          "minA": 0.7820379692456992,
+          "minD": 0.9975479111589126,
+          "chartCondition": 7965.04109456433,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 5,
+          "norm": 0.000568499767002703,
+          "minA": 0.7821493705452683,
+          "minD": 0.9975478585450678,
+          "sha": "c94c596bbb30e567ac3f127735c365fe7bff1c9786a06c39a1e3a95757722859"
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 5,
+          "norm": 0.000568499767002703,
+          "minA": 0.7821493705452683,
+          "minD": 0.9975478585450678,
+          "chartCondition": 7965.040787893753,
+          "phase": "correction",
+          "sha": null
+        },
+        {
+          "event": "frequency_iteration",
+          "iteration": 6,
+          "norm": 4.075039754568061e-10,
+          "minA": 0.7821494557026962,
+          "minD": 0.9975478585046872,
+          "sha": "ce5634aaf89bc3c8e437eac92899b99882b4eb3d62748f90400b09f9d5113690"
+        }
+      ]
+    }
+  ]
+}
