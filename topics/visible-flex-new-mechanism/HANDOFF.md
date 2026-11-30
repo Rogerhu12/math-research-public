@@ -22,10 +22,10 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 ## R935：固定800b，H23/H24独立与H26真实53
 
-同800ba02b…e89bb、96片turn、中央弧长6/5。H21修复48/H22原43及全部旧费用/拒因在open，不重做。
+同800ba02b…e89bb、96片turn、中央弧长6/5。旧H21/H22来源、费用/拒因在open，不重做。
 [H23真49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)官档15412154533；[H24另一49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)官档15421020005。同原48但两独立实体，不能合步/平均异点误差。
 [H25](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md)0/6，仍H23真49。
-[H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051/job142159668453：4/40、988unit/442783302339ns，官档15420469364/1122678B/SHA9989ffe0…。独η.738491、κτ1.613903、球−.0600161、有限材料比.129347，三标距有理区间严格负但δE仍须嵌入/正则。全幅材料约.40候选因η>1.69/κτ>32拒。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)十源接此真53：法向相r=B+iC、闭环spin/向量期/真端债独列；宽S5肩只借被拒大幅试的两帽SE3，重建全肩，字面开尾二jet同体另测。H27由两个真49同点六迹另成体。
+[H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051真4/40，官档15420469364；费用/完整hash见note。独η.738491、κτ1.613903、球−.0600161、有限材料比.129347，三标距有理区间严格负但δE仍须嵌入/正则。全幅材料约.40候选因η>1.69/κτ>32拒。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)十源接此真53：法向相r=B+iC、闭环spin/向量期/真端债独列；宽S5肩只借被拒大幅试的两帽SE3，重建全肩，字面开尾二jet同体另测。H27由两个真49同点六迹另成体。
 [Gauss局部初领](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)、[两帽独轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)、[自由体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)均保完整条件；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。全同g/reach/材料幅仍开。
 
 [两个真实Gauss体的共同标签空间组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)H27从同一48仅恢复一次、读H23/H24两真49，逐翼对齐实际帽yaw，保各真lift；用A+w(B̃−A)+V的全部w′/w″/混导构造同一六迹。常幅整Gram四次、变幅和全XYZ均真读两网/独网，全相伙伴导和材料弦同体。仅从A计新空间步，B出处另保；有限尾角机差/条件δE不冒严格资格。
@@ -33,12 +33,12 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 ## R940B：真初g的首个空间弧及原两g支
 
 旧原B/真F0 g*两相移支分别加2/1，官档15411849296；整壳弯曲run46499257699零新增，原104角侵球对保留，细节在[B/C返回](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)。
-[静止g*首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077为独立1空间0图、38356094097ns，官档15421001792/41161B/SHAc1447fe6…。整时浮点η.00418056、κτ.875195、球3.14e−15，有限材料比仅.000329879。
+[静止g*首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077为独立1空间0图，官档15421001792；费用/hash见note。整时浮点η.00418056、κτ.875195、球3.14e−15，有限材料比仅.000329879。
 [二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)已给有限η位移界，固定段数不能宏幅收敛；三源已推：接官档15421001792真首步，先2再4段独立XYZ关键帧，整段四次Gram与104旧伙伴/136新网；分段不计空间步。g*身份沿原paper，不与旧两支合并。
 
 ## R940C：固定C的完整19体
 
-[C19](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)官档15411233184，后继46493814983零新增，官档15419175590。全时XYZ后继run46507589884/job142161916540已真实0增、107639681339ns，官档15420279029；末120角η.12370186、κτ1.039393，upper(.5945946,3.1826952)→(.6216216,同角)负球6.536e−6，新峰/伙伴进入优化。材料有限下界.5209114，采样D9.879不能覆盖或替代旧已知9.88855端点。
+[C19](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)官档15411233184，后继46493814983零新增，官档15419175590。[全时XYZ后继](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)run46507589884真0增，官档15420279029；末120角η.12370186、κτ1.039393，upper(.5945946,3.1826952)→(.6216216,同角)负球6.536e−6，新峰/伙伴进入优化。材料有限下界.5209114，采样D9.879不能覆盖或替代旧已知9.88855端点。
 [完整位置盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)的精确细化不授收敛，真实时空场已允许上盘/全XYZ和δF0。独C10不合步。
 
 ## R938：原λ4两U和另选的弱初g
@@ -47,7 +47,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [硬锁符号排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)仅排原λ4锁整转区的精确同g路径，不能扩成1e−6排除。
 [完整U几何种](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)原5/32幅≥.819、宽11/40半径/1/20入口的7/32幅>.813；解析嵌入不自动转给有限原函数。
 [U20](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md)官档15415966457、数组047e667b…，全g失败但大材料见证保留。
-[两U多轮实际返回](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)46505863929：old job142155801798新增181工作/843试/935657332982ns，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。wide job142155802369为202工作/848试/1051012759737ns，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用与数组独立，全部新峰/伙伴保留，仍0全门。
+[两U多轮实际返回](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)46505863929：原181/843，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。宽202/848，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用与数组独立，全部新峰/伙伴保留，仍0全门。
 [弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)是另选初Fε、ε1/4096，Dε<2.696、解析幅≥.824；新g仅du²余项。[截面刚性/有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)要求释放截面形状；P38/128Gauss同一位置六迹，binary另测。七源actual main92f264e…，不承接原λ4数组/步数。后继上盖固定/水平层反标仍须完整XYZ消混/径误差。
 
 [闭体单谐/固定物质生成元刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)已证，任意闭定向拓扑；不排非交换变率/非线性复合，也不授有限误差数值隙。

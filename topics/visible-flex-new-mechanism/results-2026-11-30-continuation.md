@@ -583,3 +583,5 @@ B11真实非恒首弧后继：scripts/r940b_continue_the_accepted_full_sphere_qu
 [逆Gauss图的切相、闭环与真实空间恢复](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)：完整等价条件与真53上新宽肩，十源真实求解；失败全幅只借帽姿，不继承其内部或资格。
 
 [原λ4两U真实181/202次工作更新](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)：run46505863929两官档/数组/实际费用，独验仍失败，两支分别续。
+
+[C19真实全时XYZ零新增及新有序肩接触](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)：run46507589884，实际费用/官档/120角峰及两个材料O(3)分支。
