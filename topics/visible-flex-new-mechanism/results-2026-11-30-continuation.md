@@ -159,3 +159,7 @@
 ## R938：有限高度步对整目标网与完整直径
 
 [完整证明](results/R938-finite-height-changes-against-every-opposing-triangle-and-every-diameter-pair.md)把所有目标三角的支持平面和全顶点对直径同时放入有限高度约束，并给两个顺序各自正确的变换与整数有向检验。尚无新宏观合格形状；光滑转移条件独立保留。
+
+## R938：真实首极图的任意高度误差严格大于1/2
+
+[完整应用证明](results/R938-an-outward-height-independent-strain-on-the-retained-first-bridge.md)在真实解析标记上排除当前固定水平P的所有高度，强于1e−6目标。一般rank-one原结果直接引用；该高度计算已普通取消。可变水平P的后继继续，整个课题未完成。
