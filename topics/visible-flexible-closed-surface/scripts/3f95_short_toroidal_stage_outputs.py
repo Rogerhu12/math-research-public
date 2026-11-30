@@ -1,0 +1,142 @@
+"""Expose authenticated physical scalars and the exact unfinished radial cells of a torus run."""
+import argparse
+import base64
+import hashlib
+import importlib.util
+import json
+import math
+from pathlib import Path
+import zlib
+
+
+def read(path):
+    return json.loads(Path(path).read_bytes())
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def compact(rows, n):
+    """Losslessly encode the exact sorted cell indices, using whichever spelling is shorter."""
+    runs = []
+    bits = bytearray((n + 7) // 8)
+    for i in rows:
+        if not isinstance(i, int) or not 0 <= i < n:
+            raise ValueError("An index lies outside the exact radial grid")
+        bits[i // 8] |= 1 << (i % 8)
+        if runs and runs[-1][1] + 1 == i:
+            runs[-1][1] = i
+        else:
+            runs.append([i, i])
+    zipped = base64.b64encode(zlib.compress(bits, 9)).decode("ascii")
+    if len(zipped) + 30 < len(json.dumps(runs, separators=(",", ":"))):
+        return {"zlib_lsb_first_base64": zipped, "bytes": len(bits)}
+    return {"inclusive_ranges": runs}
+
+
+def position(path):
+    chain = read(path)
+    target = chain["target"]
+    fields = chain["fields"]
+    ancestors = chain["ancestors"]
+    if len(fields) != len(ancestors) + 1 or not ancestors:
+        raise ValueError("Incomplete physical ancestry")
+    audit, field = map(Path, ancestors[-1])
+    row = read(audit)
+    if (row["target"] != target or row["parent"] != fields[-2] or row["field"] != fields[-1]
+            or sha(field) != fields[-1] or not row["unchanged_six_grids_decrease"]):
+        raise ValueError("The reported terminal position differs from its actual six-grid archive")
+    import numpy as np
+    file = Path(__file__).with_name("3f95_short_toroidal_chart_strain.py")
+    spec = importlib.util.spec_from_file_location("torus_physical_digest", file)
+    physical = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(physical)
+    with np.load(field, allow_pickle=False) as z:
+        c = np.ascontiguousarray(z["c"], dtype="<f8")
+        if (str(z["target"]) != target or str(z["parent"]) != row["parent"]
+                or str(z["coef"]) != row["coefficient"] or physical.D.arrsha(c) != row["coefficient"]):
+            raise ValueError("Terminal Cartesian coefficient identity differs")
+    if len(row["after"]) != 6:
+        raise ValueError("The six physical observations are missing")
+    peak = max(x["gram"] for x in row["after"])
+    if not math.isfinite(peak):
+        raise ValueError("Invalid actual sampled maximum")
+    start = chain.get("starting")
+    new = chain.get("accepted")
+    if start is not None and new is not None:
+        if list(new) and new[-1]["field"] != fields[-1]:
+            raise ValueError("The number of newly selected fields does not match the terminal one")
+        if not new and start[1] != fields[-1]:
+            raise ValueError("Zero new acceptances must retain the actual starting position")
+    return dict(target=target, field=fields[-1], coefficient=row["coefficient"],
+                accepted=len(new) if new is not None else None, peak=peak,
+                reported_stages=len(ancestors), stage_receipt=sha(path), terminal_receipt=sha(audit))
+
+
+def cover(work):
+    path = work / "final.json"
+    end = read(path)
+    ident = read(work / "identity.json")
+    if end["identity"] != ident or ident["mode"] not in ("metric", "geometry", "both"):
+        raise ValueError("A completed full-domain proof attempt is required")
+    pending = list(range(ident["start"]))
+    paid = []
+    missing = []
+    for entry in end["history"]:
+        nt, nu = entry["nt"], entry["nu"]
+        source = work / f"rows-{nt}-{nu}.jsonl"
+        with source.open() as stream:
+            rows = [json.loads(line) for line in stream if line.strip()]
+        rows.sort(key=lambda r: r["i"])
+        if [r["i"] for r in rows] != pending or any(type(r["pass"]) is not bool for r in rows):
+            raise ValueError("Actual written row identities differ from the inherited partition")
+        yes = [r for r in rows if r["pass"]]
+        missing = [r for r in rows if not r["pass"]]
+        if (len(rows), len(yes), len(missing)) != (entry["checked"], entry["paid"], entry["remaining"]):
+            raise ValueError("Written classifications differ from the original directed receipt")
+        paid.extend((nt, nu, r) for r in yes)
+        pending = [2*r["i"]+b for r in missing for b in (0, 1)]
+    if (pending != end["remaining_children"] or nt != end["finest"]
+            or sum(nt // n for n, _, _ in paid) != end["units"]
+            or sum(a for _, a, _ in paid) != end["cells"]
+            or end["units"] + len(missing) != nt or end["whole"] != (not pending)):
+        raise ValueError("Claimed leaf partition is incomplete")
+    metric = None
+    if ident["mode"] != "geometry":
+        pu = max((r["upper"] for _, _, r in paid), default=None)
+        if pu != end["paid_gram_upper"]:
+            raise ValueError("Paid metric maximum differs")
+        values = [v for v in [pu] + [r["upper"] for r in missing] if v is not None]
+        if not values or not all(math.isfinite(v) for v in values):
+            raise ValueError("Invalid complete metric enclosure")
+        metric = max(values)
+    child = compact([r["i"] for r in missing], nt)
+    return dict(field=ident["field"], coefficient=ident["coefficient"], target=ident["target"],
+                packet=ident["packet"], receipt=sha(path), finest=nt, angular=nu,
+                paid_units=end["units"], remaining=len(missing), whole=end["whole"],
+                reported_point_lower=end["point_lower"], point_cell=end["point_cell"],
+                full_gram_upper=metric, remaining_leaf_rows=child)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("phase", choices=("position", "cover"))
+    parser.add_argument("input", type=Path)
+    parser.add_argument("--github-output", type=Path)
+    args = parser.parse_args()
+    info = position(args.input) if args.phase == "position" else cover(args.input)
+    print(json.dumps({"stage": "actual_torus_" + args.phase + "_summary", **info}, separators=(",", ":")))
+    if args.github_output:
+        keys = ("target", "field", "coefficient", "accepted", "peak") if args.phase == "position" else (
+            "target", "field", "receipt", "remaining", "full_gram_upper")
+        with args.github_output.open("a") as out:
+            for key in keys:
+                value = str(info[key])
+                if any(c in value for c in "\r\n"):
+                    raise ValueError("Invalid single-line output")
+                out.write(f"{key}={value}\n")
+
+
+if __name__ == "__main__":
+    main()
