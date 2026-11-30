@@ -59,3 +59,15 @@ $$
  A_3 > (d/R_0)A_1A_2 + 4 C^2 A_1 A_2^2/h^2 .
 $$
 This follows by differentiating the displayed $c^2$, dividing out its positive factors and bounding the two denominator derivatives. Also $\int U/R=\log(R(S)/R_0)\le d f(T)/R_0$. The companion public verifier uses the real binary constants and first Bernstein cell of the **existing** 96-panel material. It checks the increasing first clock reaches $T$, the derivative inequality, the upper barrier with $B_0=2$, and $ (37/125)c(T)^2r_->1$ by rational arithmetic. Conditional on these explicit checks, the target has no exact $C^2$ realization with the prescribed open waist and the required reach. Here $37/125$ is the universal lower radius from the two inward balls at the original opposite outer flat points. Both these points and the original cylindrical Cauchy data must be retained. The result supplies no numerical positive lower bound for approximate Gram error, and does not apply to a changed waist Cauchy datum or to a different radial metric.
+
+## 4. Actual exact application on 2026-11-30
+
+Public [run 46404751566](https://github.com/Rogerhu12/math-research-public/actions/runs/46404751566), job 141800064716, scientific head `4474b5de5320158de5ab948997a125359a04aae1`, completed successfully at 10:57:38 UTC. All ten explicit checks were true: target identity, positive height and initial radius, original clock start, increasing first clock, inclusion of $t=1/32$, the hard-point diameter lower bound, positive radial change, increasing $c$, the strict upper comparison budget, and the strict curvature contradiction. The rounded and unrounded radius-subtraction conventions coincide for these stored constants, so their deduplicated exact check has one row.
+
+The strictly positive excess in $ (37/125)c(1/32)^2r_- -1$ was
+$$
+\frac{2468241157059642915399075021185849845057892514353052833609978718142337515007788507087435896988781098058081}{8211225718024724615347572874776649641081787577754072480985887538128279412827470632790769306743128033050271}.
+$$
+Thus the conditional application in section 3 is now an actual exclusion of exact realizations in the stated original open-waist class. The H2 broad fields, its retained rings and chains all vanish with their two-jets at that open waist; H3 and the prepared H4 allow only its common rigid translation. No claim is made about all embeddings of this metric with changed waist data, or a quantified $10^{-6}$ approximate error gap.
+
+The new exclusive scientific duration was **6,315,200 ns**. Output SHA-256: `353f453b1c45479c00d7d4675847ba13997a93d71a0712e0a6c72a3c2b4e6de0`. Official artifact **15371068511**, **1035 bytes**, SHA-256 `66d4c70f5dd6befb539ea85b3b69df08f264a433505395a49ad8569e5c6ad32c`. The complete fractions and flags remain in that native output; the repository retains the executable exact kernel and this conclusion.

@@ -16,7 +16,7 @@
 
 [H3七次真实改形](notes/2026-11-30-r935-seven-actual-bridge-steps-on-the-long-shoulder.md)在run46400369820自然72试/7接受，三网η≈.9369、曲率/滚球/宏动均未过，不达完成。2037新调用和72,880,152,988ns、官档15369403786已登记。准备好的H4固定Laplacian/弱积分续算未启动。
 
-[弱Codazzi完整论证](results/R935-a-weak-Codazzi-reach-bound-out-of-a-cylindrical-waist.md)在仅C²的连续II下建立逐纬有号曲率下界，适用保真开非圆柱腰Cauchy的精确目标。实际65f8首钟胞/正径变/单调c/比较上界/严格reach矛盾正在公开有理核检查。结论不自动排1e−6近似，也不排改变真腰Cauchy的所有嵌入。新中央材料D(s)=R0+dS5(s/(6/5))正准备与长turn、浅帽及两真实开端接齐，整g将重新固定；旧7步只可供新空间种子，不继承旧度量资格。
+[弱Codazzi完整论证](results/R935-a-weak-Codazzi-reach-bound-out-of-a-cylindrical-waist.md)在仅C²的连续II下建立逐纬有号曲率下界，适用保真开非圆柱腰Cauchy的精确目标。实际核run46404751566/job141800064716自然10/10全真（6315200独占ns、官档15371068511/1035B）；具体65f8保原开腰类的精确C²排除已闭，H2实际宽肩及ring/chain两jet也保该腰，H3/H4只可刚移该腰。结论不自动排1e−6近似，也不排改变真腰Cauchy的所有嵌入。新中央材料D(s)=R0+dS5(s/(6/5))及整共享96片转弯、三维端点矩H5八件已齐，正在实际部署，整g重新固定；旧7步只可供新空间种子，不继承旧度量资格。
 
 ### R940：排除旧双硬口嵌套族，改 R940B 单硬帽和自由下帽
 
