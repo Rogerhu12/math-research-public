@@ -1,4 +1,4 @@
-name: Held10 inspect recorded fixed microtail physics and accepted annular endpoint
+name: Held10 solve the scaled entire threefold microtail directly in physical material variables
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-threefold-true-return-readback
+  group: held10-605683e0-q20-m3-direct-material
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: fcbf70fee04ca7da9a07346a538ade74f40c9857
+  RULES_READ: a99a50aee7bac56d4d536d764ad463084ae755f1
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -43,39 +43,40 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15376780816'
-          run-id: 46415051989
+          artifact-ids: '15370360401'
+          run-id: 46401039531
           github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/actual
+          path: ${{ runner.temp }}/original
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15376705888'
-          run-id: 46415051989
+          artifact-ids: '15376217600'
+          run-id: 46414295009
           github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/trace
+          path: ${{ runner.temp }}/design
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: '15377360239'
           run-id: 46415563296
           github-token: ${{ github.token }}
-          merge-multiple: true
           path: ${{ runner.temp }}/annulus
-      - name: Read complete nonlinear response, first actual failure and physical annulus source
+      - name: Check the two new regular-pole metrics at the exact zero boundary
         run: |
-          python - <<'PY'
-          import os,json,gzip,hashlib
-          from pathlib import Path
-          import numpy as np
-          t=Path(os.environ['RUNNER_TEMP']);f,=(t/'actual').rglob('packet.json.gz');rec=json.loads(gzip.decompress(f.read_bytes()))
-          assert hashlib.sha256(f.read_bytes()).hexdigest()=='be07dd920d2b6b84a01e9d4b1721074f5d108910d2d1dca6cd8005276c1ca677'
-          r=rec['response'];print(json.dumps(dict(failed=r.get('failed'),last=r.get('lastIteration'),checkpoint=r.get('checkpoint') is not None,keys=list(r))))
-          trace,=(t/'trace').rglob('worker-trace.jsonl')
-          for line in trace.read_text().splitlines():
-              q=json.loads(line)
-              if q['event'] not in ['request','warm_initial_state']:print(json.dumps(q)[:3500])
-          state,=(t/'annulus').rglob('annulus-2.npz');source=json.loads(next((t/'annulus').rglob('annulus-return.json')).read_text())
-          with np.load(state) as z:actual=z['inner_H'];assert len(actual)==24 and np.isfinite(actual).all()
-          old=np.asarray(rec['request']['height']);print(json.dumps(dict(old_H3=old[0],new_H3=actual[0],absolute_max=float(abs(old-actual).max()),new_field=source['stages'][-1]['field_sha256'])))
+          PYTHONPATH="$DIR" python - <<'PY'
+          import json,numpy as np
+          from regular_cap_factory import FIXED_W030,FIXED_R052_W030
+          for g in (FIXED_W030,FIXED_R052_W030):
+              z=g.solver(24,12,24)(np.zeros(24))
+              assert z['metric_sha256']==g.sha256 and z['mean_total_outward_slope']==.3 and z['min_horizontal_discriminant']>0
+              D=g.linear_slopes();J=np.array(z['slope_jacobian'])
+              print(json.dumps(dict(physical_radius=g.radius,W=g.slope,metric_sha=g.sha256,linear_D2=D[0],linear_D4=D[1],discrete_D2=J[0,0],full_D=z['full_darboux_grid_max'])))
           PY
+      - name: Solve original physical nonlinear Darboux equations across all 72 native pieces with exact finite far moments
+        timeout-minutes: 47
+        run: |
+          python "$DIR/threefold_micro_material.py" --source "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --template "$RUNNER_TEMP/original" --design "$RUNNER_TEMP/design" --annulus "$RUNNER_TEMP/annulus" --out "$RUNNER_TEMP/direct-material"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-complete-threefold-material-fields-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/direct-material
+          retention-days: 7
