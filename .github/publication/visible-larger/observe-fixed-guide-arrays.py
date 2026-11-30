@@ -1,4 +1,4 @@
-"""Record the original completed administrative original Run137 science terminal and actual current main pull."""
+"""Record the original completed administrative publication 80 log and actual current main pull."""
 import hashlib,json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,31 +7,38 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-
-out={"schema":"intact-original-whole-domain-measurements-at-the-two-actual-physical-fields","runs":[]}
-inputs=[[137,46348673087,141616891703,181840,"56a3fc19c374c47ed6cb66b9620f38af1d5b9172e02e81ac2101e4e88650c6c3",9089,"8de1f643064583ea1def0abb28a8365f070bc1da7a5077da3f3ac63c45514434"],[139,46365051426,141669405750,511171,"3059575f37178c1d0e488596de1353620fdaf0a8c5ba4742c658a8571f020d28",9268,"6631ab30a8660d22ab5a21c84bcbbb07b309b181385a1de02022c6ff25543135"]]
-for number,run,job,expected_n,expected_digest,expected_report_n,expected_report_digest in inputs:
-    row={"number":number,"run":run,"job":job,"whole_original_output":None}
+def capture(ordinal,run,job,control,status,conclusion):
+    out=dict(publication=ordinal,run=run,job=job,control=control,status=status,conclusion=conclusion)
     with tempfile.TemporaryFile() as buf:
-        info=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
-        if info.returncode:row["log_error"]=info.stderr.decode("utf8","replace")[:400]
+        done=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
+        buf.seek(0,2); n=buf.tell(); buf.seek(0)
+        if done.returncode:
+            out["capture_error"]={"returncode":done.returncode,"text":done.stderr.decode("utf-8",errors="replace")[:480]}
         else:
-            buf.seek(0);h=hashlib.sha256();n=0;seen=[]
-            for line,b in enumerate(buf,1):
-                n+=len(b);h.update(b);pos=b.find(b"{")
-                if pos<0:continue
-                try:ev=json.loads(b[pos:])
-                except (ValueError,UnicodeError):continue
-                if not isinstance(ev,dict) or ev.get("stage")!="actual-correlated-chart-Gram-result":continue
-                row["record_line"]=line
-                rec=ev.pop("receipt",None);ev.pop("stage",None)
-                rb=(json.dumps(ev,indent=2,allow_nan=False)+"\n").encode()
-                row["returned_named_event"]={"claimed_original_sha256":rec,"reassembled_sha256":p.sha(rb),"bytes":len(rb)}
-                if len(rb)==expected_report_n and rec==p.sha(rb)==expected_report_digest:seen.append(rb)
-            if n!=expected_n or h.hexdigest()!=expected_digest:raise ArithmeticError("original host log identity differs")
-            if len(seen)==1:row["whole_original_output"]=put(seen[0])
-            row["original_log"]={"bytes":n,"sha256":h.hexdigest()}
-    out["runs"].append(row)
+            h=hashlib.sha256(); gid=hashlib.sha1(("blob "+str(n)+"\0").encode())
+            commits=[];readouts=[];errors=[]
+            for raw in buf:
+                h.update(raw);gid.update(raw)
+                line=raw.decode("utf8",errors="replace").rstrip("\r\n")
+                offset=line.find("{")
+                try: obj=json.loads(line[offset:]) if offset!=-1 else {}
+                except (ValueError,TypeError): obj={}
+                event=obj.get("event") if isinstance(obj,dict) else None
+                if event=="published":
+                    commits.append({k:obj[k] for k in ("item","source","parent","attempt","pull_utc","topic_before","topic_after")})
+                if event=="complete_original_tables_actual_restoration_receipt":
+                    readouts.append({k:obj[k] for k in ("schema","count","actual_pull_head","complete_original_rows","gross_saved_bytes","all_original_bytes_equal_after_independent_python_restore","restored_identity_rows_sha256","complete_changed_non_markdown_paths") if k in obj})
+                if ("##[error]" in line or "Error:" in line or "Traceback " in line) and len(line)<1400:
+                    errors.append(line[:750])
+            identity=dict(bytes=n,sha256=h.hexdigest(),git_blob_sha=gid.hexdigest())
+            if n<100000:
+                buf.seek(0)
+                published=put(buf.read())
+                if published!=identity: raise ValueError("complete administrative log identity mismatch")
+            out.update(whole_original_log=identity,original_blob_returnable=n<100000,
+                       published=commits,source_projection_receipts=readouts,errors=errors[-10:])
+    return out
+out={"schema":"completed-publications-original-ordinary-CLI-events-v1","original_publications":[capture(*r) for r in [[96,46381136583,141720248176,"448ca4913ee55d46309819410a0cb7d783addd46","completed","success"],[97,46383220340,141727063334,"d3c01d9402cd113c1a7417557ca7394ddf489dfe","completed","success"]]]}
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
