@@ -1,4 +1,4 @@
-name: Held10 all-point sampled Cartesian development of the truly matched threefold microtail cap
+name: Held10 actual same-height tangent comparison for two microscopic depths
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-frozen-matched-complete-microtail-cap
+  group: held10-605683e0-q20-real-threefold-tangent-depth
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 1dd3669f573926cd3870b3a970a1b2475704e5e8
+  RULES_READ: 1739855b7037a9653bf13abfb1b5334971e6d9bc
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -43,20 +43,6 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15370360401'
-          run-id: 46401039531
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/template
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15379784948'
-          run-id: 46423239418
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/tail
-      - uses: actions/download-artifact@v4
-        with:
           artifact-ids: '15378311454'
           run-id: 46417969421
           github-token: ${{ github.token }}
@@ -64,8 +50,8 @@ jobs:
           path: ${{ runner.temp }}/design
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15378598003'
-          run-id: 46421310790
+          artifact-ids: '15377807368'
+          run-id: 46417969421
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/annulus
@@ -76,25 +62,26 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/disk
-      - name: Develop the whole disk from the actual scalar field and fixed background on two radial and angular grids
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15379105996'
+          run-id: 46417969421
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/eight
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15380842189'
+          run-id: 46423744167
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/ten
+      - name: Locate the full physical source and compare every recovered exterior matrix entry on the identical height trace
         run: |
-          python - <<'PY'
-          import os,sys,subprocess
-          from pathlib import Path
-          t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"]);g,=(t/"template").rglob("linear-graph.json")
-          p,=(t/"tail").rglob("packet.json.gz");src=t/"new-tail-native/bundle/topics/visible-flexible-closed-surface"
-          subprocess.run(["node","--max-old-space-size=2500",d/"threefold_micro_raw_jets.mjs",src,g.parent/"config.json",p,t/"matched-raw","068614e5a819f82527f1933788c39386807f2b8c14167665aba308a220ec3989"],check=True)
-          raw=t/"matched-raw/all-physical-nodes.json.gz"
-          B=t/"material-background.json.gz"
-          subprocess.run(["node","--max-old-space-size=2500",d/"threefold_micro_background.mjs",t/"new-tail-native/bundle/topics/visible-flexible-closed-surface",g.parent/"config.json",p,B],check=True)
-          subprocess.run([sys.executable,d/"threefold_micro_development.py","--annulus",t/"annulus","--disk",t/"disk","--design",t/"design","--raw",raw,"--background",B,"--out",t/"complete-actual-micro-cap"],check=True)
-          PY
+          python "$DIR/threefold_micro_depth_tangent.py" --design "$RUNNER_TEMP/design" --annulus "$RUNNER_TEMP/annulus" --disk "$RUNNER_TEMP/disk" --eight "$RUNNER_TEMP/eight" --ten "$RUNNER_TEMP/ten" --out "$RUNNER_TEMP/full-tangent-comparison"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-truly-matched-threefold-disk-and-fixed-pole-${{ github.run_id }}
-          path: |
-            ${{ runner.temp }}/complete-actual-micro-cap
-            ${{ runner.temp }}/material-background.json.gz
-            ${{ runner.temp }}/matched-raw
+          name: held10-complete-physical-depth-tangent-comparison-${{ github.run_id }}
+          path: ${{ runner.temp }}/full-tangent-comparison
           retention-days: 7
