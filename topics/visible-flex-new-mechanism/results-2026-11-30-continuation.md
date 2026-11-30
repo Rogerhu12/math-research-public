@@ -340,3 +340,5 @@
 - [R938：完整闭球面导线与全仿射带两序法球](results/R938-closed-spherical-directrices-and-two-sided-balls-on-the-full-affine-component.md)：小非圆导线的全带精确g/嵌入/.405法球；自由源径标/角、真正左右两翼的完整公开求解已启动。
 
 - [R935：完整释放腰部的七次真实空间变化](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md)：同链44态，2784578851291ns，新独立曲率改善但全g/reach/宏动失败；该真末态的一条可积高度后继已实际提交。
+
+- **R935 双静帽初始位置实际入口**：同800b、真实44态、两静帽完整六迹和全时间有限空间接触一起变化；[同轴布置证明](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)。公开入口 visible-r935-free-stationary-grip-poses-and-the-whole-sphere.yml；新接受待实际返回。
