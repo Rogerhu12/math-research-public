@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 8c12f704c534b565e6393ee39e7c1bbb2d8d20e2；私库 b0692ca95c17cce74e921cefbe9936af82693d57；2026-11-30 14:21:54 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 703dc2ae2ee493f8a27a5426f44d6ece89fb7b24；私库 d06f52c82eb1dbf2a0a712ce63d04fe37cb57f1c；2026-11-30 14:22:42 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 14:21:54 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 14:22:37 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -33,7 +33,7 @@ API读取（非pull）：公开 8c12f704c534b565e6393ee39e7c1bbb2d8d20e2；私�
 
 [完整Gaussian读数](results/R1082-complete-gaussian-cartan-differential-and-rational-digit.md)八个真split u张量合i⊗i，以仅依first flag的权用两套实际生成元实现；逐点标量/Hessian相消。C_p=(ΣλA_u^{p+1}−A_*^{p+1})/p系数整，剩数字校正是原scalar Iwahori，完整P后双old全消。bad必要式为全原Σ[2h q_pTr(Yi)−n(TrYi)^{-2}(D_i²−1)H_J11r(a)]=0。高角transvectant与真实endpoint/137/倒trace全部保留，不能用球形det Sym^{p−3}消失删角。[同一Gaussian双分歧框](results/R1082-simultaneous-gaussian-frames-and-complete-eleven-fourier-reader.md)Qζ₈下降基同时在p/11整，真实物理评估带j+1；全12真11邻点T₁₁=0杀k0列。原Q/137 Gauss归一给Fp系数，Frob真配(k,j)↦(7k,p−1−j)。双二次格χ_Tpχ_T11=Cbase·原χ−4种数·(x/p)(x/11)，其系数精确；其余(k,j)、数字及全部标记仍保，未证完整period非零。
 
-[固定d8全重标](results/R1082-fixed-minus-two-complete-far-generator-change.md)同tame scalar/全136包，三old0、g_D坐标至多损p、全split内和为原P_L unit倍；bad只迫所有合法far首格相同。[双Cartan返回](results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)R=pI+J−BᵗB，去端点R−p(p−1)/2=p(3−p)Π_g/2，真(g_D−h₀)/p整格证明一次p损sharp。[实际scalar探针](results/R1082-fixed-minus-two-physical-generator-change-attains-one-p.md)固定U_L真2-torus/全137 Gauss，norm字符正/Deligne给返回边，使真实orbit重标恰阶vλt−1。未付未收缩coarse frame同时实现，未给∞p。代理继续原far反射与K₀(p³)实际水平槽，未登记为完成。
+[固定d8全重标](results/R1082-fixed-minus-two-complete-far-generator-change.md)同tame scalar/全136包，三old0、g_D坐标至多损p、全split内和为原P_L unit倍；bad只迫所有合法far首格相同。[双Cartan返回](results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)R=pI+J−BᵗB，去端点R−p(p−1)/2=p(3−p)Π_g/2，真(g_D−h₀)/p整格证明一次p损sharp。[实际scalar探针](results/R1082-fixed-minus-two-physical-generator-change-attains-one-p.md)固定U_L真2-torus/全137 Gauss，norm字符正/Deligne给返回边，使真实orbit重标恰阶vλt−1。未付未收缩coarse frame同时实现，未给∞p。[完整尖点反射](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)l_e l_Xe≡b det(e,Xe)² modp²，bad令far=B=D_forward；原两跳K1借全部lift scalar correction和精确∏非特征l_e恒等式，整个指定d8 good-square包标准F0。非零nilpotent双old全结账。带h_e的D未消，真实K₀(p³)水平新槽稿2771a待根核。
 
 ## E389：原完整源与通常 Selmer
 

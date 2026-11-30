@@ -381,3 +381,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：原中间周期的双分歧 Gaussian 框与完整 11 Fourier 展开（2026-11-30）
 
 同一 Q(ζ₈) 下降框在 p 和 11 同时给实际整旗标，物理多项式评估带精确指数 j+1。完整十二个 11 邻点的真实 T₁₁=0 消去常数 Fourier 列；原有理标记及 Gauss 归一保证系数在物理 F_p，真实共轭为 (k,j)↦(7k,p−1−j)。双二次格的两个局部符号之积精确等于原 χ−4 种数乘 (x/p)(x/11) 及固定基点号。该计算保留其余全部角格与数字项，未证明原完整投影周期非零。 [完整证明](../results/R1082-simultaneous-gaussian-frames-and-complete-eleven-fourier-reader.md)。
+
+### R1082：固定负二完整包的尖点反射与标准项消失（2026-11-30）
+
+原实际边给 l_e(X)l_Xe(X)≡b·det(e,Xe)² mod p²，完整投影后把远端首格反射成带真实邻点权 h_e 的单边首矩 D。全部第二旗标的生成元校正是原 scalar pair 函数；非特征 l_e 的精确乘积把剩余未加权项化为原水平 pair。完整标量周期的一次 p 预算遂在 bad 下给指定 d8 全 good-square 包的标准项 F=0、远端 B=D；非零 nilpotent 项由真双 old 反边处理。加权 D 仍保留，未推出其消失或完整周期非零。 [完整证明](../results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)。
