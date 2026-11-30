@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T14:13:52.783825+00:00在公共Actions临时partial sparse clone真实git pull --rebase至8a072fa8c583b6c72132d85a21c40765352fdc69；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T14:22:22.658694+00:00在公共Actions临时partial sparse clone真实git pull --rebase至d293f4d6b055b4d44c1d2fe00cbf4dd82f935e16；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,7 +18,7 @@ root于2026-11-30T14:13:52.783825+00:00在公共Actions临时partial sparse clon
 
 - **解析主线。** R1151厚双道和R1152真平行壳各有全.1D几何，完整1ppm未付。R1153–1157所有环/有限宽、误差、同g极限障碍的准确范围完整保原稿及本次前H；不能将局部带或未量化下降冒全肩、全闭体或收敛。
 
-- **容量保全。** 本批4份RET100R及3份RET100N/O/P只共享已结束审计重复行，净120740+84995B；所有未匹配/detached原行、真实保护对象/父/源参/prepared/未知及原manifest不动，完整字节可逆、scope与SHA保各spec。
+- **容量保全。** 本批3份已结束RET100O/P/Q Actions旁本只共享424条准确source/member路径，原66run/121job及全部status原位，整原JSON字节两SHA可逆，净26369B。三真正恢复manifest/所有源参/父/活输入/prepared/未知不动；旧各组保完整spec。
 
 
 
@@ -84,7 +84,7 @@ root于2026-11-30T14:13:52.783825+00:00在公共Actions临时partial sparse clon
 
 
 
-- **147原完整预算仍活。** 同146 g/载体/18+9+9/207相21网，握外过渡(.50,.50,.75)和两signed .865全训练点对/曲率线搜索，全部迭代保留。三家stage3 complete且训练违反量0，但独立加倍II为cap1.22018/joint1.20944/signed1.16675，均超1/.865；全g约.38731/.39074/.37981。真实早步有约束拒绝；有限网可行未冒加密或连续reach，所有原后缀仍须自然完成。
+- **147原终态继续。** run46418667512/sourcefdd44b1857003921c218a457a02f027dbf73fe91；signed PID3237@13:56:44、joint PID2830@14:13:59已自然exit0，各69相7网。两doubled g=.38308245/.39031087且II/法弦仍败；cap后缀仍原进程。完整18/9/9及总终态待cap返，不由宿主补science。
 
 
 
@@ -111,6 +111,5 @@ root于2026-11-30T14:13:52.783825+00:00在公共Actions临时partial sparse clon
 - **R1179。** 同R1165原g，真实横向面积根λ>.9969+保护原开握的全材料流给det(g*⁻¹g_t)=1全点全相；同场reach>.9938/D<9.90/held>1.9855/握≥2/含反射δE>0，允许真三维自由帽/turn小形变。余全剪切仍欠；未配准Gram<.043不能冒最终ppm，实际需trace−2≤1e−12/(1+1e−6)。
 
 - **R1184。** R1180刚帽极限沿真正K肩续到z±2.90，原路<5.807而端弦>5.85；固定reach给非量化全g/帽姿正差，不捏造ppm下界。同R1176 g换真有限λ=1+.01t²、上帽纯轴−1.92t²：两完整帽三行exact、其联合法弦半径.94、每对跨帽弦平方缩>20t²；余整侧尚欠。
-<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 909591af68ddea6bbdb2ad2c297252f94e14af17
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull a7dcf946147ae008ca890d072f0427bb747981ac
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 153a1fdc2c5729fe47dad0a4daff6979f0acfa43
