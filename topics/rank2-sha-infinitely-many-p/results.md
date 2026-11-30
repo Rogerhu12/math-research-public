@@ -43,3 +43,5 @@
 已证明：原U/K上全usual Sha满足p²Θ=res corΘ且pSha(U)被G固定；原整三槽的补偿行Ω在预留一层后全usual，残余为原保护p²类的限制。 [完整证明](results/R1084-the-whole-old-sha-transfer-and-the-high-usual-three-slot-row.md)。
 
 已证明：n=p时对任意预定B，可选一完整导子使原e全部R0局部行模p^B为零；真松弛群环图、惯性嵌套交换子与有限加法群环顶系数付全整数窗，再多留两层得原反向投影真点。 [完整证明](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)。
+
+已证明：原完整w可成为U上精确零范数点，M_U=M_K⊕Zp[G]/N_G，完整WC核即原通常平面；两轴compact全部对方旧标冻结在同域成立。 [完整证明](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)。

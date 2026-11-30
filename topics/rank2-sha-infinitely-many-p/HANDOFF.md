@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:57:36 UTC，main aa9fbf3a5d78a3610a8d4bc6114afb4093b2f343。
-私库：2026-11-30 22:57:36 UTC，main bceed993ab48ca415eaaeb733e37591b18056378。
+公开：2026-11-30 22:57:39 UTC，main 095271c15762dc15a8bb26717efc4dfae6953ac2。
+私库：2026-11-30 22:57:39 UTC，main bceed993ab48ca415eaaeb733e37591b18056378。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -34,7 +34,7 @@ E137:y²=x³−137²x，rank≥2已证。D4用p≡627mod137^e、χ137(p)=−；p
 
 固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的旧usual核Xi平面及精度费用保留。新完整选择在n=p时，对每个预定B可使原e全部R0行在p^B为零，原反向投影多留两层即真C1点；导子依赖B，不是固定旧导子无限升层。
 
-真完整积分轨/原整点格、第一轴norm及全部finite first testers已付。compact v0的整个轨为compact Selmer，只有augmentation倍数是真点。系数E[n]上xyA usual⇒corA=0；B>m不能外推，真反例res(v0)满足yA=0、corA=nX1精确阶p^(B−m)。I/I²系数仅Z/p^min(B,m)。
+n=p同一适深导子上，原整个w在旧标降一层成全usual，全部faithful投影及真点饱和再降三层，精确norm校正再降两层，得真实U零范数点。M_U=resM_K⊕Zp[G]/ZpNG，norm=p²M_K；两compact v0/v1全轨同时在对方旧块全零，v_i自身仍不称点。一般系数E[n]上xyA usual⇒corA=0；B>m不能外推，真反例res(v0)满足yA=0、corA=nX1精确阶p^(B−m)。I/I²系数仅Z/p^min(B,m)。
 
 全split transvection的实际单圈core可指定X1方向，完整新奇异数组仍保；强freeze整个C0 compact orbit给第一轴full usual类及augmentation真点。rank-two Frobenius两伴随位的整局部反射给整类唯一除p^b，新奇异JP仍存。同圈D₂给三行(P,0)、(U,JP)、(0,J⁻¹U)。
 
@@ -53,3 +53,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 ## 本轮已核并逐条发表
 
 [integral-reverse-earlier](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)：n=p时对任意预定B，可选一完整导子使原e全部R0局部行模p^B为零；真松弛群环图、惯性嵌套交换子与有限加法群环顶系数付全整数窗，再多留两层得原反向投影真点。
+
+[whole-heegner-coaugmentation](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)：原完整w可成为U上精确零范数点，M_U=M_K⊕Zp[G]/N_G，完整WC核即原通常平面；两轴compact全部对方旧标冻结在同域成立。
