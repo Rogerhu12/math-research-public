@@ -55,7 +55,7 @@ def install(lam,level,control):
         setup(obj);prior=obj.physical_core_statistics
         def measure():
             row=prior();c=obj._core
-            row.update(material_tent_transition=ETA,support_gap_lambda_derivative=GROWTH,
+            row.update(broad_outer_transition=TRANSITION,material_tent_transition=ETA,support_gap_lambda_derivative=GROWTH,
                        support_gap_q_derivative=2.,tent_control_lambda_derivative=c.tent_lambda_derivative)
             if lam==1 and (row["material_halfwidth"]!=HALFWIDTH or row["target_curvature"]!=K or row["core_arc_curvature_residual"]>1e-11):
                 raise ValueError("The accurate broad protected arc failed its independent return")

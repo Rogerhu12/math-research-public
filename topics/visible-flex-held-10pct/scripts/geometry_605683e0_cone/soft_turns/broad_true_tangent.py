@@ -20,10 +20,12 @@ from steep_joint import disk_port
 import turn_profile
 
 
-def native(source,seed,lam,angle=None,turn_caps=None):
+def native(source,seed,lam,angle=None,turn_caps=None,core_controls=None):
     meta,x,y,p,sc,ss,poly=read(seed)
     if meta["fixed"]:raise ValueError("Design tangent requires free physical peak")
     res=json.loads((seed/"response.json").read_text())
+    shape=(meta.get("support_gap_lambda_derivative",.18),meta.get("broad_outer_transition",.65)) if core_controls is None else core_controls
+    broad.GROWTH,broad.TRANSITION=map(float,shape)
     controls=meta["turn_caps"] if turn_caps is None else turn_caps
     selected=meta["intermediate_cone_angle"] if angle is None else angle
     class PhysicalAngle(PlateauTurns):

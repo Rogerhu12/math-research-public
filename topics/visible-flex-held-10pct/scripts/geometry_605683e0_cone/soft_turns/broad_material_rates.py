@@ -21,7 +21,7 @@ def analyze(a):
     r,x,y,p,sc,s,_=read(a.seed)
     lam=r["protection_homotopy"];angle=r["intermediate_cone_angle"]
     core=a.family=="core"
-    baseline=np.array([r["support_gap_lambda_derivative"],broad.TRANSITION] if core else r["turn_caps"],float)
+    baseline=np.array([r["support_gap_lambda_derivative"],r.get("broad_outer_transition",.65)] if core else r["turn_caps"],float)
     names=("gap_rate","transition") if core else ("up","down")
     m=r["modes"]
     if r["fixed"] or lam>=1. or r["true_inlet_lift"]!=1.:raise ValueError("Require a complete full-lift design seed")
@@ -86,6 +86,6 @@ if __name__=="__main__":
     if a.controls is None:analyze(a)
     else:
         row=json.loads((a.seed/"summary.json").read_text())
-        if a.family=="core":broad.GROWTH,broad.TRANSITION=a.controls
         caps=None if a.family=="core" else a.controls
-        np.save(a.out,native(a.source,a.seed,row["protection_homotopy"],row["intermediate_cone_angle"],caps)[0])
+        shape=a.controls if a.family=="core" else None
+        np.save(a.out,native(a.source,a.seed,row["protection_homotopy"],row["intermediate_cone_angle"],caps,shape)[0])
