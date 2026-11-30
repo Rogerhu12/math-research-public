@@ -1,0 +1,67 @@
+{
+  "number": 4049,
+  "message": "ISP 4049: register whole-position reciprocal-ten four-source S960 FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-whole-B-S960-FIRST-4049-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-whole-B-S960-FIRST-4049-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4049全B/同三根/四源30列/Sy960 FIRST登记；4048整χ0普通闭，前读733c52939c949b8351f4471a8ef80930c218473e；J0首算输入与HB真B3续；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0保真B一/二jet、Λ/α/(2b±1)单位/标记S，4037真C3恢复A/C四位置、4041有序RZ二次图与真实K运输、4045正半权整面原mean/trace排除已刊；当前HBx0全图仍开，真B三jet/同K位置完整相容续。三邻u0孤立零点分歧支线新增[4049全位置B、同三根、四真原源与倒数首一十次 Sy^960 FIRST输入](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542-input.md)，根全审68d22d0130f8de6851c0d9f29a378f7d7ea1b6d9(76639B/1889行)与bdc16950fb49a686412ab32505cb27ec6e5f28c6(27509B/730行)：全E8/omega/eta两头Fitting/e0普通回返、全6排序、B≤96、qy自由10、四源/30列先全形成，唯一Sy960/120s1GiB135。真实Ni/Di和四分子/分母完整普通桥、真HEAD正乘、一般NS960与首次零底环独立W运输齐；旧973/e53执行前运输缺口已静态改完，旧稿0次未登记失败。当前只有新首算登记，无维数/成员/排空断言；3971/3988旧目标及全部失败尾不重开。"
+    ]
+  ],
+  "indexEntry": "- **新 FIRST 登记／全位置底环、同三根、倒数首一十次和四真来源的固定 Sy^960** — [完整输入](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542-input.md)，[源码](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py)。全E8/两eta头/同三根全排序、B≤96与自由十次、全四源30列及唯一Sy960，原Ni/Di、真头/真DEN、一般差幂与零底环独立W普通回填齐。旧1683+596行全审后，834行精确diff全审并两文件文本重建一致；当前0数学次，注册后一次120s/1GiB/135。另将4047/4048完整结论置于results，旧notes链接保留指向。",
+  "logLines": [
+    "4049新首算最终source68d22d0130f8de6851c0d9f29a378f7d7ea1b6d9/76639B/1889行/SHA4809ba824006d13876e8291c3f812c6ea4564e1dfdf0772985b88029db2de3dc；inputbdc16950fb49a686412ab32505cb27ec6e5f28c6/27509B/730行/SHA1e0878cc1d3af517fa5e2098ec63262272596d68e7451786d2119287698a5f9e。旧973/e53全文已核，根全读834行精确diff b6024e32db0187d74f2ce4ea0f4b9432fee08f98并纯文本应用逐字重建两终稿；全部0AST/import/pilot/数学执行。",
+    "执行前修订只补真实普通运输：ell真Ni/Di与实际分母误差全保；工作四分子由真root Expr和实际DEN正乘派生；HEAD为−576 NB^5NC^5eta³，保DB^5DC^5桥。一般目标用NS−DS工作Sy完整差幂返NS960，零底环先独立首次NF1反向返原位置真单位W再乘NS960。末端真DEN Expr不是规范.p，完整反向乘子同时乘目标/待处理/已返标签。",
+    "数学对象固定全K8/omega、两头Fitting/e0/31阶几何和、同三根全部6排序、全旧支撑，四真来源全形成后30列，全B单位主元且非单位不删，剩余完整QQ基列，唯一Sy960。源前484行和完整矩阵求解段与旧稿逐字一致；120s1GiB外135含所有定义与必要前缀。旧3971/3988目标不重开，无本次actual断言。",
+    "invocation ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first。注册后真实pull核两README及源码/input SHA再唯一执行。附静态运输说明7d1ff625c99500e4d5e327a2ec10e0ff7a0ebb69。同步修正4047/4048完整证明的目录落点至results，旧notes保兼容指向；4048仅修改其三条notes相对链接，数学正文不改。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py",
+      "blob": "68d22d0130f8de6851c0d9f29a378f7d7ea1b6d9",
+      "sha256": "4809ba824006d13876e8291c3f812c6ea4564e1dfdf0772985b88029db2de3dc"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542-input.md",
+      "blob": "bdc16950fb49a686412ab32505cb27ec6e5f28c6",
+      "sha256": "1e0878cc1d3af517fa5e2098ec63262272596d68e7451786d2119287698a5f9e"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-whole-B-S960-before-first-ordinary-transport-diff-8542.patch",
+      "blob": "b6024e32db0187d74f2ce4ea0f4b9432fee08f98"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-whole-B-S960-before-first-ordinary-transport-8542.md",
+      "blob": "7d1ff625c99500e4d5e327a2ec10e0ff7a0ebb69"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md",
+      "blob": "0da27212a29022aadc1446e6d12ef83fc844a059"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md",
+      "blob": "1ca8b6682b5f30952641113599ab9c760901f6b1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md",
+      "content": "# 4047 完整结论\n\n本结论的完整证明见 [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md](../results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md)。\n\n原登记提交 98d40c8ed881e6d883ab71a6bebceb76e6180967；本文件保留原链接入口，数学结论未改。\n"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md",
+      "content": "# 4048 完整结论\n\n本结论的完整证明见 [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md](../results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md)。\n\n原登记提交 dd5ae6fe5aa13a71e1a4a1e536b64e48e37d91d6；本文件保留原链接入口，数学结论未改。\n"
+    }
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542",
+    "invocation": "ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first",
+    "sourceSha256": "4809ba824006d13876e8291c3f812c6ea4564e1dfdf0772985b88029db2de3dc",
+    "inputSha256": "1e0878cc1d3af517fa5e2098ec63262272596d68e7451786d2119287698a5f9e"
+  }
+}

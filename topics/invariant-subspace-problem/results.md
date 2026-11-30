@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **新 FIRST 登记／全位置底环、同三根、倒数首一十次和四真来源的固定 Sy^960** — [完整输入](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542-input.md)，[源码](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py)。全E8/两eta头/同三根全排序、B≤96与自由十次、全四源30列及唯一Sy960，原Ni/Di、真头/真DEN、一般差幂与零底环独立W普通回填齐。旧1683+596行全审后，834行精确diff全审并两文件文本重建一致；当前0数学次，注册后一次120s/1GiB/135。另将4047/4048完整结论置于results，旧notes链接保留指向。
+
 - **完整普通排除／整 chi 零面 C54 全字段及原重数** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md)，[4046完整元数据](notes/2026-11-30-chi0-whole-C54-all-fields-FIRST-metadata-8542.json)。唯一16.061615353s实际完成66数学记录，4因子(deg,m)=(1,12),(2,5),(3,1),(29,1)，全124模数余商/32扫描/4实际二变量DEN-RAW-Quad base；原m差幂与全产品返K26 S^34，Fopen=1。640节点13普通规则给1∈(I,χ)，χ一般3+2付；J0/x局部付款不外推，其他余项继续。
 
 - **纯原关系／整 J0=x=0 的真 PB/EB 五阶普通伴随排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-x-zero-true-odd-PB-EB-five-constant-adjugate-exclusion.md)。从4034保χ=−4/9及全奇jet，实际V、243PB三次与729EB二次的两步mod5纸面短除，固定5×5伴随返回非零有理常数；完整原误差与自由二次下降给1∈(I,J0,x)。x仅在J0面付，整J0/一般3+2未闭；数学执行0次。

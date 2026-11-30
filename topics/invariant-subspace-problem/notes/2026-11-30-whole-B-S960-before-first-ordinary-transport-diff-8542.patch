@@ -1,0 +1,833 @@
+--- a/whole-base-reciprocal-S960-first.py
++++ b/whole-base-reciprocal-S960-first.py
+@@ -603,10 +603,20 @@
+ def cc(k,v=1):return {k:dag.wrap(v)} if dag.wrap(v).idx!=EZ.idx else {}
+ 
+ REL=[]; ROOTS=[]; UNIT_IMAGES=[]; CHECKS=[]
++FIRST_ZERO_CERT=None; FIRST_ZERO_RELATION_LIMIT=None; FIRST_ZERO_LABEL=None
+ def root_relation(p,label,source):
+     p=fm(p); idx=len(REL)
+     REL.append({"p":p,"label":label,"root":True,"source":source})
+     ROOTS.append(idx); return idx
++def root_expression(expr,label,source,actual_denominator):
++    # Unexpanded TRUE polynomial numerator; no quotient representative is
++    # silently substituted for this root.  It is never used as an NF divisor.
++    idx=len(REL)
++    REL.append({"p":None,"expression":dag.wrap(expr),"label":label,
++                "root":True,"source":source,
++                "actualDenominatorExpression":dag.wrap(actual_denominator)})
++    ROOTS.append(idx)
++    return idx
+ def derived_relation(p,multiplier,terms,label,proof,unit_labels=()):
+     p=fm(p); multiplier=dag.wrap(multiplier); idx=len(REL)
+     assert all(i<idx for i in terms)
+@@ -782,6 +792,14 @@
+                 FSTAT["quotientBasisProducts"]+=1
+         self.free=[i for i in range(parent.dim) if i not in self.pivots]
+         self.setup([parent.basis[i] for i in self.free])
++        global FIRST_ZERO_CERT,FIRST_ZERO_RELATION_LIMIT,FIRST_ZERO_LABEL
++        if self.dim==0 and parent.dim and FIRST_ZERO_CERT is None:
++            zero,ordinary_one=self.nf(FONE,True)
++            assert not zero
++            FIRST_ZERO_CERT=dict(ordinary_one)
++            FIRST_ZERO_RELATION_LIMIT=len(REL)
++            FIRST_ZERO_LABEL=label
++            assert all(i<FIRST_ZERO_RELATION_LIMIT for i in FIRST_ZERO_CERT)
+     def nf(self,p,proof=False):
+         r,cert=self.parent.nf(p,proof)
+         vec=self.parent.vector(r)
+@@ -876,7 +894,14 @@
+     # Remove ONLY the already-paid unit's whole nilpotent primary component.
+     # mu=a^r*h, h(0)!=0.  a^r*h(a)=0 is returned ordinarily before quotient.
+     actual=fm(actual); aa=A.red(actual)
+-    note_unit(actual,aa,A,label,source)
++    if paid_value is None:
++        note_unit(actual,aa,A,label,source)
++    else:
++        # The true paid numerator and its clearing bridge are in UNIT_IMAGES.
++        # actual is only the finite element used by the unchanged algorithm.
++        chk=A.cv(actual)
++        assert chk.p==aa
++        CHECKS.append((label+" working image reduction",chk.c))
+     if A.dim==0:return A,FZERO
+     mu,mpf=minimal_polynomial(A,actual,"old unit "+label)
+     r=0
+@@ -1108,14 +1133,24 @@
+ for ij,p in KPAIR.items():
+     SUPPORT.append((p,"triangle edge kernel "+str(ij),"original full K4 triangle edge"))
+ 
+-def localized_product(A,atoms,label):
++def localized_product(A,atoms,label,paid_value=None,clearing_value=None):
+     total=A.cv(1)
+     for actual,lab,source in atoms:
+         total=total*A.cv(actual)
+-    UNIT_IMAGES.append({"label":label,"actualExpression":total.x,
+-                        "image":total.p,"error":total.c,
++    if paid_value is None:
++        paid_value=total
++        clearing_value=A.cv(1)
++    assert paid_value.A is A and clearing_value.A is A
++    clearing_error=paid_value-clearing_value*total
++    assert not clearing_error.p
++    UNIT_IMAGES.append({"label":label,"actualExpression":paid_value.x,
++                        "clearingExpression":clearing_value.x,
++                        "image":total.p,"ordinaryClearingError":clearing_error.c,
+                         "source":[{"label":lab,"source":src} for _,lab,src in atoms]})
+-    out,iv=localize_old(A,total.p,label,"complete literal product recorded above",paid_value=total)
++    # The finite element and its minimal polynomial are UNCHANGED.  Only its
++    # positive ordinary multiplier is the true old-unit clearing numerator.
++    out,iv=localize_old(A,total.p,label,"true old-unit numerator with full clearing bridge",
++                       paid_value=paid_value)
+     aa=[out.red(p) for p,_,_ in atoms]
+     pre=[out.red(1)]
+     for p in aa:pre.append(out.mul(pre[-1],p))
+@@ -1159,7 +1194,7 @@
+                      "actual polar denominator "+str(i)+":"+str(j))
+         row.append(fij)
+     FPOL.append(row)
+-ELL=[]
++ELL=[]; ELL_RAW_NUM=[]; ELL_RAW_DEN=[]; ELL_CLEAR_ERRORS=[]
+ for i in range(3):
+     j,k=[z for z in range(3) if z!=i]
+     iv1=known_inverse(B,TT[i]-TT[j],"neighbor difference for Lagrange")
+@@ -1167,6 +1202,17 @@
+     alph=B.red((WV[2]-(TT[j]+TT[k])*WV[1]+TT[j]*TT[k]*WV[0])*iv1*iv2)
+     ell=B.red(KAPPAS[i]*alph)
+     ELL.append(ell)
++    rawnum=KAPPAS[i]*(
++        (KIF[2][4]+ETA*KIF[2][5])
++        -(TT[j]+TT[k])*(KIF[1][4]+ETA*KIF[1][5])
++        +TT[j]*TT[k]*(KIF[0][4]+ETA*KIF[0][5]))
++    rawden=(RR-SS)**10*(TT[i]-TT[j])*(TT[i]-TT[k])
++    # TRUE ell=rawnum/rawden.  Keep this even if its canonical image is zero.
++    clear=B.cv(rawnum)-B.cv(rawden)*B.cv(ell)
++    assert not clear.p
++    ELL_RAW_NUM.append(rawnum); ELL_RAW_DEN.append(rawden)
++    ELL_CLEAR_ERRORS.append(clear.c)
++    CHECKS.append(("literal ell numerator/denominator "+str(i),clear.c))
+ for j in range(6):
+     e=sum((ELL[i]*FPOL[i][j] for i in range(3)),FZERO)
+     e-=FONE if j==4 else ETA if j==5 else FZERO
+@@ -1179,10 +1225,15 @@
+ B.zero_check(sum((ELL[i]*FPOL[i][4] for i in range(3)),FZERO)-1,
+              "full fourth coefficient matching")
+ 
++ELL_NUM_PRODUCT=B.cv(1); ELL_DEN_PRODUCT=B.cv(1)
++for pn,pd in zip(ELL_RAW_NUM,ELL_RAW_DEN):
++    ELL_NUM_PRODUCT=ELL_NUM_PRODUCT*B.cv(pn)
++    ELL_DEN_PRODUCT=ELL_DEN_PRODUCT*B.cv(pd)
+ B,ELL_INV=localized_product(
+     B,[(p,"ell_"+str(i),"actual E-star/H4 coefficient and original Fi/scale")
+        for i,p in enumerate(ELL)],
+-    "all three true E-star coefficients")
++    "all three true E-star coefficients",
++    paid_value=ELL_NUM_PRODUCT,clearing_value=ELL_DEN_PRODUCT)
+ av,bv,cv=[B.red(p) for p in ELL]
+ ia,ib,ic=[B.red(p) for p in ELL_INV]
+ et=B.red(ETA)
+@@ -1218,12 +1269,82 @@
+ # No ordinary scalar coefficient is recovered from a fabricated free Gram.
+ # ---------------------------------------------------------------------------
+ BY=PolynomialOver(B,0)
+-def yc(p):return BY.cv(p)
++
++class TrueFractionModel:
++    # cv is the UNCHANGED working Certified value.  n/d is the true expression.
++    # Exact polynomial bridge: d*cv.x - n = sum(error[i]*REL[i]["p"]).
++    # Only old geometric denominators occur in d.  No fraction is evaluated,
++    # no norm is inverted, and this layer makes no additional membership test.
++    __slots__=("cv","n","d","error")
++    def __init__(self,cv,n,d,error):
++        self.cv,self.n,self.d,self.error=cv,dag.wrap(n),dag.wrap(d),dict(error)
++    @property
++    def A(self):return self.cv.A
++    @property
++    def x(self):return self.cv.x
++    @property
++    def p(self):return self.cv.p
++    @property
++    def c(self):return self.cv.c
++    @classmethod
++    def literal(cls,p):
++        p=fm(p)
++        return cls(BY.cv(p),dag.atom(p),EONE,{})
++    @classmethod
++    def primitive(cls,working,numerator,denominator,label):
++        w=BY.cv(working)
++        clear=BY.cv(denominator)*w-BY.cv(numerator)
++        assert not clear.p
++        CHECKS.append((label+" actual fraction bridge",clear.c))
++        return cls(w,dag.atom(numerator),dag.atom(denominator),clear.c)
++    def wrap(self,other):
++        if isinstance(other,TrueFractionModel):
++            assert other.A is self.A
++            return other
++        return TrueFractionModel.literal(other)
++    def __add__(self,other):
++        other=self.wrap(other)
++        return TrueFractionModel(
++            self.cv+other.cv,self.n*other.d+other.n*self.d,self.d*other.d,
++            cadd(cscale(self.error,other.d),cscale(other.error,self.d)))
++    __radd__=__add__
++    def __neg__(self):
++        return TrueFractionModel(-self.cv,-self.n,self.d,cscale(self.error,-1))
++    def __sub__(self,other):return self+(-self.wrap(other))
++    def __rsub__(self,other):return self.wrap(other)+(-self)
++    def __mul__(self,other):
++        other=self.wrap(other)
++        # Dx*Dy*wx*wy-Nx*Ny = Dy*wy*(Dx*wx-Nx)+Nx*(Dy*wy-Ny).
++        return TrueFractionModel(
++            self.cv*other.cv,self.n*other.n,self.d*other.d,
++            cadd(cscale(self.error,other.d*other.x),
++                 cscale(other.error,self.n)))
++    __rmul__=__mul__
++    def __pow__(self,n0):
++        assert isinstance(n0,int) and n0>=0
++        r=self.wrap(1); a=self
++        while n0:
++            if n0&1:r=r*a
++            n0//=2
++            if n0:a=a*a
++        return r
++
++def yc(p):
++    return p if isinstance(p,TrueFractionModel) else TrueFractionModel.literal(p)
+ def ysum(items):
+     out=yc(0)
+     for p in items:out=out+p
+     return out
+-ay,by,cy=yc(av),yc(bv),yc(cv)
++ay,by,cy=[
++    TrueFractionModel.primitive(work,nn,dd,"ell "+str(i))
++    for i,(work,nn,dd) in enumerate(zip([av,bv,cv],ELL_RAW_NUM,ELL_RAW_DEN))]
++MKK=[TrueFractionModel.primitive(KK[i],kernel_coeff_at(TT[i],5),KAPPAS[i],
++                                "true polar fifth "+str(i)) for i in range(3)]
++MLL=[TrueFractionModel.primitive(LL[i],kernel_coeff_at(TT[i],4),KAPPAS[i],
++                                "true polar fourth "+str(i)) for i in range(3)]
++MHIJ={ij:TrueFractionModel.primitive(HIJ[ij],raw,KAPPAS[ij[0]]*KAPPAS[ij[1]],
++                                   "true normalized triangle "+str(ij))
++       for ij,raw in KPAIR.items()}
+ y=yc(YY)
+ Ay=ay-by*y
+ By=ay+cy*y
+@@ -1243,24 +1364,24 @@
+     return ysum(qh[i]*yc(uu[i]) for i in range(3))
+ def BH(uu,vv):
+     return ysum(qh[i]*ZZ[i]*yc(uu[i])*yc(vv[i]) for i in range(3))
+-TY=ysum(qh[i]*qh[j]*yc(HIJ[i,j]) for i,j in [(0,1),(0,2),(1,2)])
++TY=ysum(qh[i]*qh[j]*MHIJ[i,j] for i,j in [(0,1),(0,2),(1,2)])
+ def S1H(uu,vv):
+-    return ysum(qh[i]*qh[j]*yc(HIJ[i,j])*
++    return ysum(qh[i]*qh[j]*MHIJ[i,j]*
+                 (ZZ[i]**2*yc(uu[i])*yc(vv[i])+ZZ[j]**2*yc(uu[j])*yc(vv[j]))
+                 for i,j in [(0,1),(0,2),(1,2)])
+ def S2H(uu):
+-    return ysum(qh[i]*qh[j]*yc(HIJ[i,j])*
++    return ysum(qh[i]*qh[j]*MHIJ[i,j]*
+                 (ZZ[i]*yc(uu[i])+ZZ[j]*yc(uu[j]))
+                 for i,j in [(0,1),(0,2),(1,2)])
+ def S3H(uu,vv):
+-    return ysum(qh[i]*qh[j]*yc(HIJ[i,j])*ZZ[i]*ZZ[j]*
++    return ysum(qh[i]*qh[j]*MHIJ[i,j]*ZZ[i]*ZZ[j]*
+                 (yc(uu[i])*yc(vv[j])+yc(uu[j])*yc(vv[i]))
+                 for i,j in [(0,1),(0,2),(1,2)])
+ 
+-Ak,Al=AH(KK),AH(LL)
+-Bkk,Bkl=BH(KK,KK),BH(KK,LL)
+-C15=ysum(qh[i]*ZZ[i]**2*yc(KK[i])**3 for i in range(3))
+-C14=ysum(qh[i]*ZZ[i]**2*yc(KK[i])**2*yc(LL[i]) for i in range(3))
++Ak,Al=AH(MKK),AH(MLL)
++Bkk,Bkl=BH(MKK,MKK),BH(MKK,MLL)
++C15=ysum(qh[i]*ZZ[i]**2*MKK[i]**3 for i in range(3))
++C14=ysum(qh[i]*ZZ[i]**2*MKK[i]**2*MLL[i] for i in range(3))
+ NUM15=2*ay**6*C15-3*ay**3*Jy*Ak*Bkk+Jy**2*Ak**3
+ NUM14=3*(2*ay**6*C14-ay**3*Jy*(Al*Bkk+2*Ak*Bkl)+Jy**2*Ak**2*Al)
+ def raw_N_num(uu,vv):
+@@ -1268,7 +1389,7 @@
+     return (2*ay**6*S1H(uu,vv)
+             -ay**3*Jy*(TY*BH(uu,vv)+au*S2H(vv)+avv*S2H(uu))
+             +Jy**2*TY*au*avv+ay**6*S3H(uu,vv))
+-NUMN0,NUMN1=raw_N_num(KK,KK),raw_N_num(KK,LL)
++NUMN0,NUMN1=raw_N_num(MKK,MKK),raw_N_num(MKK,MLL)
+ DENP=(8*ay**9*Jy**2)
+ DENN=(16*ay**12*Jy**2)
+ RAW_FOUR=[NUM15,NUM14,NUMN0,NUMN1]
+@@ -1279,21 +1400,33 @@
+     "true H10 minus 2*d*delta*P15, with epsilon_m/epsilon_0 errors",
+     "true H9 minus (4/3)*d*delta*P14, with epsilon_m/epsilon_0 errors",
+ ]
+-FOUR_IDS=[]
++FOUR_IDS=[]; REAL_FOUR_IDS=[]; TRUE_NUM=[]; TRUE_DEN=[]
+ for i,rr in enumerate(RAW_FOUR):
+-    rid=root_relation(rr.p,"actual four-source numerator "+str(i),{
++    dd=RAW_DEN[i]
++    # The TRUE rational source is (rr.n/rr.d)/(dd.n/dd.d).
++    tn=rr.n*dd.d
++    td=rr.d*dd.n
++    TRUE_NUM.append(tn); TRUE_DEN.append(td)
++    realid=root_expression(tn,"true cleared four-source numerator "+str(i),{
+         "originalTag":ORIGINAL_TAGS[i],
+-        "rawExpression":rr.x.idx,
+-        "actualDenominator":RAW_DEN[i].p,
+-        "normalFormBridge":rr.c,
++        "trueNumeratorExpression":tn.idx,"actualDenominatorExpression":td.idx,
++        "workingDenominatorExpression":dd.x.idx,
++        "ordinaryNumeratorSubstitution":{str(k):v.idx for k,v in rr.error.items()},
++        "ordinaryDenominatorSubstitution":{str(k):v.idx for k,v in dd.error.items()},
+         "originalPowersAndScales":
+           ["lambda_sc","gamma_w","actual gamma_D definition","Fi and full E-star",
+-           "epsilon_0","epsilon_m","original coefficient inverse Sym15/Sym10"]})
+-    # Root is the polynomial representative.  In the terminal return it is
+-    # replaced by its raw expression minus THIS full base cofactor dictionary.
+-    REL[rid]["rawExpression"]=rr.x
+-    REL[rid]["rawBridge"]=rr.c
+-    REL[rid]["actualDenominator"]=RAW_DEN[i].p
++           "epsilon_0","epsilon_m","original coefficient inverse Sym15/Sym10"]},td)
++    REAL_FOUR_IDS.append(realid)
++    # td*rr.p-dd.x*tn =
++    #   dd.n*(rr.d*rr.x-rr.n)-rr.n*(dd.d*dd.x-dd.n)-td*(rr.x-rr.p).
++    bridge=csub(csub(cscale(rr.error,dd.n),cscale(dd.error,rr.n)),
++                cscale(rr.c,td))
++    rid=derived_relation(rr.p,td,cadd(cc(realid,dd.x),bridge),
++        "working four-source numerator "+str(i),
++        {"kind":"true_fraction_substitution_and_actual_denominator",
++         "trueRoot":realid,"trueDenominatorExpression":td.idx,
++         "workingDenominatorExpression":dd.x.idx},
++        ["actual old P/N denominator","true ell and polar denominator products"])
+     FOUR_IDS.append(rid)
+ 
+ # The four rational traces are formed directly, before any column or gcd.
+@@ -1305,7 +1438,7 @@
+     dd=rr-tt0;assert not dd.p
+     CHECKS.append(("full ordinary P trace denominator return",dd.c))
+ # N uses ALL four original summands, including tau(X D Y)/4.
+-for rr,uu,vv in [(NUMN0,KK,KK),(NUMN1,KK,LL)]:
++for rr,uu,vv in [(NUMN0,MKK,MKK),(NUMN1,MKK,MLL)]:
+     tt0=(2*ay**6*S1H(uu,vv)-ay**3*Jy*TY*BH(uu,vv)
+          -ay**3*Jy*(AH(uu)*S2H(vv)+AH(vv)*S2H(uu))
+          +Jy**2*TY*AH(uu)*AH(vv)+ay**6*S3H(uu,vv))
+@@ -1325,7 +1458,10 @@
+ emit("ALL_FOUR_TRUE_ORIGINALS_FORMED",
+      sourceOrder=ORIGINAL_TAGS,
+      rawNumerators=[fprofile(x.p) for x in RAW_FOUR],
+-     actualDenominators=[fprofile(x.p) for x in RAW_DEN],
++     actualDenominatorProfiles=[fprofile(x.p) for x in RAW_DEN],
++     actualDenominatorExpressionNodes=[x.idx for x in TRUE_DEN],
++     trueNumeratorExpressionNodes=[x.idx for x in TRUE_NUM],
++     completeCanonicalToTrueFractionBridges=True,
+      wholeBaseDimension=B.dim,allFourBeforeAnyColumns=True,
+      completePNIncludingMatrixLastTerm=True,transport=PH_TRANSPORT,
+      relations=len(REL),dagNodes=len(dag.nodes))
+@@ -1334,18 +1470,27 @@
+ # The raw P15 numerator's y10 coefficient is a^5*Ktheta=-576*b^5*c^5*eta^3.
+ HEAD=B.red(-576*bv**5*cv**5*ETA**3)
+ IHEAD=B.red(-fmpq(1,576)*B.power(ib,5)*B.power(ic,5)*B.power(ie,3))
+-B.zero_check(HEAD*IHEAD-1,"literal P15 reciprocal top old-unit inverse")
++B.zero_check(HEAD*IHEAD-1,"working P15 reciprocal top inverse with true-head bridge below")
+ num15co=coeffs(NUM15.p,0)
+ assert all(j<=10 for j in num15co)
+ B.zero_check(num15co.get(10,FZERO)-HEAD,
+              "P15 y10 head including entire ell and eta matching cofactors")
+ QY=YY**10+sum((B.red(IHEAD*c0)*YY**j for j,c0 in num15co.items() if j<10),FZERO)
+-qq=yc(HEAD)*yc(QY)-yc(NUM15.p)
++HEAD_TRUE=(BY.cv(-576)*(BY.cv(ELL_RAW_NUM[1])**5)
++           *(BY.cv(ELL_RAW_NUM[2])**5)*(BY.cv(ETA)**3))
++HEAD_CLEAR=(BY.cv(ELL_RAW_DEN[1])**5)*(BY.cv(ELL_RAW_DEN[2])**5)
++head_bridge=HEAD_TRUE-HEAD_CLEAR*BY.cv(HEAD)
++assert not head_bridge.p
++CHECKS.append(("literal reciprocal head clearing bridge",head_bridge.c))
++qq=HEAD_TRUE*BY.cv(QY)-HEAD_CLEAR*BY.cv(NUM15.p)
+ assert not qq.p
+-R_QY=derived_relation(QY,dag.atom(HEAD),cadd(cc(FOUR_IDS[0]),qq.c),
++R_QY=derived_relation(QY,HEAD_TRUE.x,
++                      cadd(cc(FOUR_IDS[0],HEAD_CLEAR.x),qq.c),
+                       "whole reciprocal monic ten",
+-                      {"kind":"actual P15 top and all ordinary matching errors"},
+-                      ["ell_B","ell_C","actual eta"])
++                      {"kind":"true numerator head with all denominator differences",
++                       "trueHeadExpression":HEAD_TRUE.x.idx,
++                       "headClearingExpression":HEAD_CLEAR.x.idx},
++                      ["true ell_B numerator","true ell_C numerator","actual eta"])
+ T=MonicExtension(B,0,10,R_QY)
+ assert T.dim==10*B.dim and T.dim<=960
+ 
+@@ -1376,7 +1521,11 @@
+  "a-2by=-Jy*(vC-1)/B","Ny=n*y*Ey/Jy",
+  "Dy=d*y*Ey","Ry=R*y*Ey","Ty=2*a^6*Lambda_triangle",
+ ]
+-# These are positive literal old-unit images; NO S_y inverse is computed.
++# SY.n/SY.d is the TRUE old-unit product.  SY.cv is only its working model.
++# SY.d*SY.x-SY.n has the full ordinary error SY.error, including every ell,
++# polar and edge substitution.  No canonical zero is called an original unit.
++TRUE_SY_NUM=SY.n; TRUE_SY_DEN=SY.d
++TRUE_SY_ERROR=dict(SY.error)
+ YCOLS=[]; COLUMN_COF=[]
+ for i,seed in enumerate(SEEDS):
+     for j in range(10):
+@@ -1392,7 +1541,10 @@
+ emit("ALL_THIRTY_B_COLUMNS",
+      bRows=10,bColumns=30,qqAmbient=T.dim,wholeBaseDimension=B.dim,
+      fullFourOriginals=True,allMonicQuotientsRetained=True,
+-     literalSupport=fprofile(SY.p),supportFactors=SUPPORT_Y_SOURCES,
++     workingSupportProfile=fprofile(SY.p),supportFactors=SUPPORT_Y_SOURCES,
++     trueSupportNumeratorNode=TRUE_SY_NUM.idx,
++     trueSupportDenominatorNode=TRUE_SY_DEN.idx,
++     trueSupportErrorNodes={str(k):v.idx for k,v in TRUE_SY_ERROR.items()},
+      uniqueTargetPower=960,unknownNormInversions=0,
+      relations=len(REL),dagNodes=len(dag.nodes))
+ 
+@@ -1583,61 +1735,110 @@
+ assert not RETURN.p
+ ROOT_CERT=cadd(ROOT_CERT,RETURN.c)
+ ZERO_BASE_COFACTOR=(B.dim==0)
+-if ZERO_BASE_COFACTOR:
+-    # No second target test: a zero algebra already has its constructed
+-    # ordinary 1-cofactor.  Use it for the lift, then multiply by the registered
+-    # S_y^960 if desired.  This avoids replacing a literal old unit by its zero
+-    # canonical image in an already-zero base.
+-    RETURN=T.cv(1)
+-    assert not RETURN.p
+-    ROOT_CERT=RETURN.c
+ 
+-# First exact ordinary identity is:
+-#     literal S_y**960 = sum(ROOT_CERT[id] * actual_relation[id]).
+-# Its target is the original unexpanded product, not a reduced representative.
+-# Now eliminate ALL derived/localization/monic relations in reverse DAG order.
+-TERMINAL_TARGET=RETURN.x if ZERO_BASE_COFACTOR else TARGET.x
+-TERMINAL_CERT=dict(ROOT_CERT)
+-CLEARED_MULTIPLIERS=[]
+-RAW_FINAL={}
+-for rid in range(len(REL)-1,-1,-1):
+-    tick()
+-    if rid not in TERMINAL_CERT:continue
+-    coef=TERMINAL_CERT.pop(rid)
+-    if coef.idx==EZ.idx:continue
+-    item=REL[rid]
+-    if item["root"]:
+-        if "rawExpression" in item:
+-            # canonical numerator = actual original numerator - full base error
+-            RAW_FINAL[rid]=RAW_FINAL.get(rid,EZ)+coef
+-            TERMINAL_CERT=csub(TERMINAL_CERT,cscale(item["rawBridge"],coef))
+-        else:RAW_FINAL[rid]=RAW_FINAL.get(rid,EZ)+coef
+-        continue
+-    mm0=item["multiplier"]
+-    TERMINAL_TARGET=TERMINAL_TARGET*mm0
+-    TERMINAL_CERT=cscale(TERMINAL_CERT,mm0)
+-    RAW_FINAL=cscale(RAW_FINAL,mm0)
+-    TERMINAL_CERT=cadd(TERMINAL_CERT,cscale(item["terms"],coef))
+-    if mm0.idx!=EONE.idx:
+-        CLEARED_MULTIPLIERS.append({"relation":rid,"multiplier":mm0,
+-                                    "paidLabels":item["unitLabels"]})
+-    FSTAT["ordinaryEliminations"]+=1
+-assert not TERMINAL_CERT
+-assert all(REL[i]["root"] for i in RAW_FINAL)
++def power_difference(a,b,n0):
++    # Universal polynomial (a^n-b^n)/(a-b), represented without division.
++    # This is a fixed finite identity, not an additional target test.
++    assert isinstance(n0,int) and n0>=1
++    if n0==1:return EONE
++    m=n0//2
++    hm=power_difference(a,b,m)
++    even=hm*(a**m+b**m)
++    return even if n0%2==0 else a*even+b**(2*m)
+ 
+-# Replace each true rational-source numerator by its ACTUAL denominator times
+-# that same true P/N value.  This direction only multiplies denominators.
++def ordinary_eliminate(target_expr,certificate):
++    # Invariant: target_expr = sum(certificate[id]*relation[id]).
++    # All new relation terms have strictly smaller IDs.  Before replacing a
++    # derived relation, multiply BOTH target and ALL retained coefficients by
++    # its true paid multiplier.  Expression roots need no NF operation.
++    terminal_target=dag.wrap(target_expr)
++    pending=dict(certificate); roots={}; cleared=[]
++    for rid in range(len(REL)-1,-1,-1):
++        tick()
++        if rid not in pending:continue
++        coef=pending.pop(rid)
++        if coef.idx==EZ.idx:continue
++        item=REL[rid]
++        if item["root"]:
++            roots[rid]=roots.get(rid,EZ)+coef
++            if "rawExpression" in item:
++                pending=csub(pending,cscale(item["rawBridge"],coef))
++            continue
++        mm0=item["multiplier"]
++        terminal_target=terminal_target*mm0
++        pending=cscale(pending,mm0)
++        roots=cscale(roots,mm0)
++        pending=cadd(pending,cscale(item["terms"],coef))
++        if mm0.idx!=EONE.idx:
++            cleared.append({"relation":rid,"multiplier":mm0,
++                            "paidLabels":item["unitLabels"]})
++        FSTAT["ordinaryEliminations"]+=1
++    assert not pending
++    assert all(REL[i]["root"] for i in roots)
++    return terminal_target,roots,cleared
++
++TRUE_TARGET=TRUE_SY_NUM**960
++STRUCTURAL_ZERO_RETURN=None
++if ZERO_BASE_COFACTOR:
++    # Keep the FIRST ordinary 1-cofactor, before any canonical value can
++    # collapse to zero.  Its full reverse return proves W in the original
++    # POSITION ideal, with W a product of true paid numerators, independently
++    # of the canonical SY model and independently of the four P/N roots.
++    assert FIRST_ZERO_CERT is not None
++    assert FIRST_ZERO_RELATION_LIMIT<=REAL_FOUR_IDS[0]
++    assert all(i<FIRST_ZERO_RELATION_LIMIT for i in FIRST_ZERO_CERT)
++    structural_w,structural_roots,CLEARED_MULTIPLIERS=ordinary_eliminate(
++        EONE,FIRST_ZERO_CERT)
++    assert all(i<REAL_FOUR_IDS[0] for i in structural_roots)
++    STRUCTURAL_ZERO_RETURN={
++        "firstZeroLabel":FIRST_ZERO_LABEL,
++        "firstZeroRelationLimit":FIRST_ZERO_RELATION_LIMIT,
++        "ordinaryOneCofactorNodes":{str(k):v.idx for k,v in FIRST_ZERO_CERT.items()},
++        "truePaidWExpressionNode":structural_w.idx,
++        "originalPositionMultiplierNodes":{str(k):v.idx for k,v in structural_roots.items()}}
++    # W=Sigma(position multipliers) is the exclusion evidence.  Multiplication
++    # by NS^960 gives the SAME registered target after the actual denominator
++    # DS^960: W*DS^960*(true S_y)^960.  No 0=1 in a zero algebra is used as an
++    # untransported original certificate; no extra membership target is tried.
++    TERMINAL_TARGET=structural_w*TRUE_TARGET
++    RAW_FINAL=cscale(structural_roots,TRUE_TARGET)
++    TRUE_TARGET_POWER_BRIDGE=None
++else:
++    # ROOT_CERT already proves (working SY.x)^960 in the full relation ideal.
++    # DS*SY.x-NS=Sigma(E_i R_i), so:
++    # NS^960=DS^960*(SY.x)^960-H_960(DS*SY.x,NS)*Sigma(E_i R_i).
++    hd=power_difference(TRUE_SY_DEN*SY.x,TRUE_SY_NUM,960)
++    true_cert=csub(cscale(ROOT_CERT,TRUE_SY_DEN**960),
++                   cscale(TRUE_SY_ERROR,hd))
++    TRUE_TARGET_POWER_BRIDGE={
++        "power":960,"workingTargetNode":TARGET.x.idx,
++        "trueNumeratorNode":TRUE_SY_NUM.idx,"trueDenominatorNode":TRUE_SY_DEN.idx,
++        "differencePolynomialNode":hd.idx,
++        "ordinaryBaseErrorNodes":{str(k):v.idx for k,v in TRUE_SY_ERROR.items()}}
++    TERMINAL_TARGET,RAW_FINAL,CLEARED_MULTIPLIERS=ordinary_eliminate(
++        TRUE_TARGET,true_cert)
++
++# Each expression root is its TRUE numerator = its TRUE unreduced denominator
++# times the same original P/N value.  Multiply that actual expression here.
++# The canonical denominator polynomial is used only in size profiles.
+ ORDINARY_ACTUAL={}
+ for rid,coef in RAW_FINAL.items():
+     item=REL[rid]
+-    den=item.get("actualDenominator",FONE)
+-    ORDINARY_ACTUAL[rid]=coef*dag.atom(den)
++    if "actualDenominatorExpression" in item:
++        denexpr=item["actualDenominatorExpression"]
++    else:
++        denexpr=dag.atom(item.get("actualDenominator",FONE))
++    ORDINARY_ACTUAL[rid]=coef*denexpr
+ 
+ # Full deterministic transcript hash without coefficient payloads.
+ proof_rows=[]
+ for i,item in enumerate(REL):
+-    row={"index":i,"label":item["label"],"root":item["root"],
+-         "polynomial":fprofile(item["p"])}
++    row={"index":i,"label":item["label"],"root":item["root"]}
++    if item["p"] is None:
++        row.update(trueExpressionNode=item["expression"].idx,
++                   actualDenominatorExpressionNode=item["actualDenominatorExpression"].idx)
++    else:
++        row["polynomial"]=fprofile(item["p"])
+     if not item["root"]:
+         row.update(multiplier=item["multiplier"].idx,
+                    earlierTags=sorted(item["terms"]),
+@@ -1651,9 +1852,14 @@
+ proof_hash=hashlib.sha256(json.dumps(proof_rows,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+ emit("ORDINARY_FOUR_ORIGINALS_ALL_BASE_AND_LOCALIZATION_RETURN",
+      fixedTarget="literal S_y**960",
+-     ordinaryTarget=("already-zero base unit cofactor, hence the fixed target"
+-                     if ZERO_BASE_COFACTOR else "literal S_y**960 times explicitly paid ordinary multipliers"),
++     ordinaryTarget=("independently returned true position W times NS**960"
++                      if ZERO_BASE_COFACTOR else "true NS**960 times explicitly paid ordinary multipliers"),
++     targetDenominatorMeaning="NS**960=DS**960*(true S_y)**960; DS contains only actual old denominators",
+      extraTargetTests=0,zeroBaseCofactorUsed=ZERO_BASE_COFACTOR,
++     structuralZeroReturn=STRUCTURAL_ZERO_RETURN,
++     trueSupportNumeratorNode=TRUE_SY_NUM.idx,
++     trueSupportDenominatorNode=TRUE_SY_DEN.idx,
++     finiteTargetPowerBridge=TRUE_TARGET_POWER_BRIDGE,
+      targetExpressionNode=TERMINAL_TARGET.idx,targetPower=960,
+      allFourActualDenominatorsReturned=True,
+      allE8RrhoAndTwoRowErrorsReturned=True,
+@@ -1661,7 +1867,7 @@
+      e0ActuallyReturnedInFullFiniteBase=True,doubleHeadNilpotencePower=31,
+      entirePositionComponentsRetained=True,noUnknownNormInverse=True,
+      rawTagsWithRetainedDAGMultipliers=[REL[i]["label"] for i in sorted(ORDINARY_ACTUAL)],
+-     originalFourWithRecordedMultiplierNodes=[i for i,rid in enumerate(FOUR_IDS)
++     originalFourWithRecordedMultiplierNodes=[i for i,rid in enumerate(REAL_FOUR_IDS)
+                           if rid in ORDINARY_ACTUAL and ORDINARY_ACTUAL[rid].idx!=EZ.idx],
+      clearedOrdinaryMultipliers=len(CLEARED_MULTIPLIERS),
+      ordinaryUnitImages=len(UNIT_IMAGES),
+--- a/whole-base-reciprocal-S960-first-input.md
++++ b/whole-base-reciprocal-S960-first-input.md
+@@ -27,11 +27,11 @@
+ 
+ 唯一源码 Git blob：
+ 
+-973db0bbdec452df5ca07b603c062f6c1b4aa1bc
++68d22d0130f8de6851c0d9f29a378f7d7ea1b6d9
+ 
+-- UTF-8字节数：66,294；
+-- 行数：1,683（按最终换行计）；
+-- SHA256：a813492071aad30a2b9b7a8bd76468709289a750951de02b131e4d30a0030b7b；
++- UTF-8字节数：76,639；
++- 行数：1,889（按最终换行计）；
++- SHA256：4809ba824006d13876e8291c3f812c6ea4564e1dfdf0772985b88029db2de3dc；
+ - create_blob后fetch_blob的完整文本逐字相同；
+ - 数学执行次数：0。
+ 
+@@ -334,6 +334,27 @@
+ 
+ 都带全部普通差，ki=[t5]fi、li=[t4]fi。a,b,c不是trace权。若匹配失败，源码不会继续构造“假定正确”的首一十次。
+ 
++### 8.1 执行前普通运输修订：保真实分子，不以规范零像付款
++
++设 $K^{-1}_{\rm num}$ 是上文原帧逆的未取商分子，$i,j,k$ 两两不同。源码保留真正多项式
++
++$
++\begin{aligned}
++N_i={}&\kappa_i\bigl[
++(K^{-1}_{{\rm num},2,4}+\eta K^{-1}_{{\rm num},2,5})
++-(t_j+t_k)(K^{-1}_{{\rm num},1,4}+\eta K^{-1}_{{\rm num},1,5})\\
++&\hspace{24mm}+t_jt_k(K^{-1}_{{\rm num},0,4}
+++\eta K^{-1}_{{\rm num},0,5})\bigr],\\
++D_i={}&(\rho-s)^{10}(t_i-t_j)(t_i-t_k).
++\end{aligned}
++$
++
++真实系数是 $\ell_i=N_i/D_i$。$D_i$ 由原位置差付款，$N_i=D_i\ell_i$ 由原 $\ell_i$ 付款。源码分别普通返回 $N_i-D_i\ell_{i,\mathrm{work}}$，保全部父关系乘子，不把已经取零的规范 $\ell_{i,\mathrm{work}}$ 称作裸环单位。
++
++三系数局部化仍用完全相同的有限元素及其最小多项式。唯一改变的是反向普通正乘：用真实 $N_AN_BN_C$ 的正幂，保它与 $D_AD_BD_C\prod\ell_{i,\mathrm{work}}$ 的完整差。凡第一次因此出现零代数，当时的原 $1$ 余商立即独立保存，尚不涉及任何后来的四个 P/N 来源。
++
++同样，$k_i,l_i,h_{ij}$ 的真实分母分别是 $\kappa_i,\kappa_i,\kappa_i\kappa_j$，其分子均为原 $K$ 的实际系数或边值。下一节的统一有理表达运输逐项记录这些差。
++
+ ## 9. 四真原分子、实际分母与固定顺序
+ 
+ 用106da原稿的同一y恢复。记
+@@ -420,6 +441,51 @@
+ 
+ 这些仅用已付a的完整逆，逐条乘回；没有丢掉规范化的原标签。数值原分子代表与未取商迹表达之间的全部B余商另存DAG，终端再替回。
+ 
++### 9.1 四来源与 canonical 系数之间的完整普通桥
++
++有限线性算法仍使用原来的工作代表，数值矩阵不变。新增的 TrueFractionModel 只在每个表达式旁保三项：
++
++$
++w,\qquad \frac{N}{D},\qquad
++D\,w-N=\sum_j E_jR_j.
++\tag{17a}
++$
++
++$w$ 是原 Certified.x 的未规范工作表达式；另有 $w-p=\sum C_jR_j$，其中 $p$ 是其有限规范代表。$N/D$ 始终是用真实 $N_i/D_i$、原极式分子及原边分母构造的值。所有 $D$ 都是原已付几何分母的有限乘积，无未知范数或新头。
++
++初始字面多项式取 $N=w,D=1,E=0$。每个非平凡 primitive 都实际普通返回其 $Dw-N$。加、乘只用以下多项式恒等：
++
++$
++\begin{aligned}
++D_XD_Y(w_X+w_Y)-(N_XD_Y+N_YD_X)
++ &=D_YE_X+D_XE_Y,\\
++D_XD_Yw_Xw_Y-N_XN_Y
++ &=D_Yw_YE_X+N_XE_Y.
++\end{aligned}
++\tag{17b}
++$
++
++这里 $E_X,E_Y$ 表示已经展开到旧关系的完整乘子和；代码逐项合并，不只保存等式名称。负号和非负整数幂通过同样规则处理。
++
++对第 $i$ 个工作分子 $X$ 与工作分母 $Y$，其真实 P/N 值是
++
++$
++F_i=\frac{N_XD_Y}{D_XN_Y}.
++$
++
++记真实分子 $\mathcal N_i=N_XD_Y$、真实实际分母 $\mathcal D_i=D_XN_Y$。四个根标签直接指向未取商表达式 $\mathcal N_i$，而非 $X$ 的规范代表。工作多项式 $p_X$ 则是下面的派生关系：
++
++$
++\boxed{
++\mathcal D_i p_X
++=Y\,\mathcal N_i+
++N_YE_X-N_XE_Y-\mathcal D_i(X-p_X).
++}
++\tag{17c}
++$
++
++代码用完整 coefficient dictionaries 构造右侧；$\mathcal D_i$ 是真旧单位正乘。终端再用 $\mathcal N_i=\mathcal D_iF_i$，乘的是原 Expr $\mathcal D_i$。分母的规范多项式仅用于大小 profile，不能代替这个实际乘子；因此它在底环规范化时的全部误差没有被省略。
++
+ 真H的普通三角运输是
+ 
+ $$
+@@ -447,13 +513,26 @@
+ \tag{19}
+ $$
+ 
+-这是旧单位。源码实际返回该系数与(19)之差的全部B普通余商，并返回H15的全B逆。按固定十次容量定义qy，保
++这是原图旧单位。有限算法中的 HEAD、其全B逆及十次容量均不改变；ordinary 正乘则使用真实清分母头
+ 
+-$$
+-H_{15}q_y=N_{15}+\text{全部位置及匹配误差}.
++$
++H_{\rm true}=-576N_B^5N_C^5\eta^3,\qquad
++D_{\rm head}=D_B^5D_C^5.
++$
++
++先实际普通返回 $H_{\rm true}-D_{\rm head}\,\mathrm{HEAD}$，再返回
++
++$
++\boxed{
++H_{\rm true}q_y
++=D_{\rm head}\,N_{15,\mathrm{work}}
+++\text{全部位置及匹配误差}.
++}
+ \tag{20}
+-$$
++$
+ 
++工作分子还按(17c)回到真原分子。即使有限 HEAD 已取成零，也不以它作为原单位正乘。$H_{\rm true}$ 的付款仅用真实 $N_B,N_C,\eta$，$D_{\rm head}$ 仅用旧位置差。
++
+ 旧theta的降头、幂零首项转成qy低项，未被删去。
+ 
+ 令T=B[y]/qy。T对B真自由10，QQ维数≤960。分别把G14、GN0、GN1乘1,y,...,y9并对同一个qy首一除；每一个商均保留。源码固定按原源顺序、每源j=0,...,9，**全30列先形成**。
+@@ -505,50 +584,104 @@
+ 
+ 所有主元逆都单列普通回乘证书。QQ Gaussian中的非零有理数逆是QQ常数单位，并不是新增参数头。
+ 
+-## 12. 完整ordinary回返与实际分母
++## 12. 完整 ordinary 回返、真实目标和零底环
+ 
+-源码采用表达式DAG，仅压缩大乘子，不省略普通关系。每一个规范操作都有
++源码采用表达式 DAG，仅压缩大乘子，不省略普通关系。每个有限规范操作保
+ 
+ $$
+-X=\operatorname{NF}(X)+\sum_j C_jR_j
++X=\operatorname{NF}(X)+\sum_jC_jR_j.
+ \tag{22}
+ $$
+ 
+-的完整乘子。乘法时用
++乘法用 $(X-p_X)Y+p_X(Y-p_Y)$ 加上 $p_Xp_Y$ 的父环余商，保全部交叉项。所有 $R_j$ 带严格较早的来源编号，局部化和首一关系均有
+ 
+ $$
+-XY-p_Xp_Y=(X-p_X)Y+p_X(Y-p_Y),
++u_jR_j=\sum_{k<j}c_{jk}R_k,
++\tag{23}
+ $$
+ 
+-再加pXpY首一/有限商余商，保所有交叉项。二进制求Sy^960也按(22)保每一步；没有将巨大的目标先取余后冒称字面旧单位。
++其中 $u_j$ 是真实已付多项式分子的正乘或 $1$。反向消去时先把当前目标、全部尚待处理的系数、已经收集的原系数一起乘 $u_j$，再代入右侧。这条不变量逐个保持；不会只乘正在消去的一项。
+ 
+-成功后先取得
++### 12.1 一般底环：固定目标回到真实 $S_y$
+ 
++令工作表达式为 $S_{\rm work}$。通过(17a)–(17b)，完整真实定义有
++
+ $$
+-\mathscr S_y^{960}
+-=\sum_i A_i\,N_i+\sum_j B_jR_j
+-\tag{23}
++\mathscr S_y=\frac{N_S}{D_S},\qquad
++D_SS_{\rm work}-N_S=\sum_jE_jR_j.
++\tag{24}
+ $$
+ 
+-于整个参数普通环；N_i是四条实际分子的代表，R_j含E8、Rrho、两行、同根、首一环境及所有局部化关系。
++$D_S$ 只含实际原位置分母，$N_S/D_S$ 才是(21)的真实原单位乘积。$N_S,D_S$ 及每个 $E_j$ 都以未取商 DAG 保存；不把规范 $S_{\rm work}$ 冒称实际原单位。
+ 
+-每个派生关系有已验证的
++全30列的唯一有限成员测试仍是同一个 $S_{\rm work}^{960}$，数值算法、排序和指数不变。若它返回
+ 
+ $$
+-u_jR_j=\sum_{k<j}c_{jk}R_k,
+-\tag{24}
++S_{\rm work}^{960}=\sum_j C_jR_j,
+ $$
+ 
+-u_j为已付款原单位的正乘或1。按反向拓扑顺序，把(23)正乘u_j，再代(24)。所有因子和原厚度保留。局部化的正乘由(5)给，不以未知范数代替。
++固定差幂多项式
+ 
+-四个规范分子还需替回其未取商迹表达，减掉各自保存的完整B余商。最后按(16)将原分子换成**实际分母乘真实P/N值**；这个步骤只有正乘，不把分母的规范像误作未知新单位。
++$$
++H_{960}(A,B)=\sum_{r=0}^{959}A^{959-r}B^r
++$$
+ 
+-目标、乘子及原单位像的普通定义差也通过DAG保留。实际参数代表与真实旧单位之间的差，均由完整前置原关系返回；它们的有限乘积差运输不能省掉。
++给出普通恒等式
+ 
+-若整个构造出的B本来就是零代数，仍先形成四源/30列并执行固定目标流程。普通提升使用构造B时已经返还的1余商，再乘固定目标。它是零底环的结构性cofactor，不是另一次原理想目标试算，也不把零规范代表字面叫作未取商旧单位。对应metadata明确标zeroBaseCofactorUsed。
++$$
++\boxed{
++N_S^{960}
++=\sum_j\left[
++D_S^{960}C_j-
++H_{960}(D_SS_{\rm work},N_S)E_j
++\right]R_j.
++}
++\tag{25}
++$$
+ 
+-全部位置/支撑/eta/根/匹配的普通标签在终端与四源同合；没有单独得到一个“泛域1”就宣布原图为空。
++代码用 $H_{2m}=H_m(A^m+B^m)$、$H_{2m+1}=AH_{2m}+B^{2m}$ 的有限 DAG 构造，不作除法或第二次成员测试。然后按(23)完整反向回原。由于
+ 
++$$
++N_S^{960}=D_S^{960}\mathscr S_y^{960},
++$$
++
++这是同一字面原目标清实际旧分母后的证书，不是增加幂或另换目标。
++
++### 12.2 零底环：先独立返原位置单位 $W$
++
++第一次某个 LinearQuotient 从非零父环变成零代数时，源码立即保存其普通 $1$ 余商、当时关系数和标签。这个证书全部来自当时已有的原位置关系，早于四个 P/N 根标签。以后任何 canonical 系数变成零都不改写这份证书。
++
++仍先形成完整四源、全部30列并按同一流程检查固定目标。到普通终端时，先将那份独立的 $1$ 余商按(23)完整反向消去，实际得到
++
++$$
++\boxed{W=\sum_j A_jR_j^{\rm original\ position},}
++\tag{26}
++$$
++
++其中 $W$ 是真实已付分子的乘积；位置标签和每个实际系数节点均保留。这里 $W$ 的原单位来源与 canonical $S_{\rm work}$ 无关。(26)本身才是零底环排除的普通证据；绝不拿零代数里的 $0=1$ 当原环的证据。
++
++随后只作正乘
++
++$$
++WN_S^{960}
++=\sum_j(N_S^{960}A_j)R_j^{\rm original\ position}.
++\tag{27}
++$$
++
++左侧为 $WD_S^{960}\mathscr S_y^{960}$，仍是同一字面目标和旧单位清分母。metadata 单独保(26)的首次 $1$ 余商与最终 $W$，再记录(27)。不存在第二个目标求解；若结构性证书尚未完整回返，即不能宣称零底环原排除。
++
++### 12.3 四个实际分母的末次回乘
++
++一般及零底环两种路线最终都只剩原根标签。对四个真分子根严格使用
++
++$$
++\mathcal N_i=\mathcal D_iF_i
++$$
++
++并将其普通系数乘未规范的 actualDenominatorExpression $\mathcal D_i$。这是(17c)定义的真实分母表达式，包括全部 $\ell_i=N_i/D_i$、polar及边系数清分母；规范多项式仅作 profile。所有位置、根、两行、定义误差与四原来源在同一反向 DAG 中合并。
++
++源码只数值返回这四条真 P/N 系数及全部参数/位置关系。它们再由(18)、真实 gammaD、Fi、同一 Sym15/Sym10 逆回全原模型；这一已刊符号运输不冒称新的全27机器展开。
++
+ ## 13. 实际输出、断言与范围
+ 
+ 运行只输出紧凑metadata：阶段名、单一累计秒数、维数、源顺序、基/列数、普通身份计数、实际分母profile、规范hash、DAG节点数/摘要以及终端范围。
+@@ -562,7 +695,8 @@
+ - 所有B主元逆普通返回；
+ - 固定目标十坐标实际全零；
+ - 全普通派生关系及局部化正乘回到根源；
+-- 四实际分母已乘回；
++- 四实际未规范分母表达式已乘回；
++- 真目标(25)已返回；若底环为零，先有独立(26)再有(27)；
+ - FINAL明确本命名原分歧必要图排除，仍不称ISP完成。
+ 
+ 若固定Sy^960在完整四源商中不属于理想，源码完整记录非零余式profile。该结果只说明这四源的必要模型尚不能排空；**不说明加入其余完整27/mean后的原物理图非空。**
+@@ -579,7 +713,7 @@
+ 
+ ## 15. 交付检查
+ 
+-本输入只说明一个尚未执行的完整FIRST。文本源由create/fetch保真，执行前由root对发布commit中的源码字节及SHA核对。
++本输入只说明一个尚未执行的完整FIRST。文本源由create/fetch保真，执行前由root对发布commit中的源码字节及SHA核对。原未执行稿 973db0bbdec452df5ca07b603c062f6c1b4aa1bc 及输入 e53a8b2bfc760267044dacd7dabe4214a5424a4f 保留；本修订只补执行前静态发现的真实分母/目标/零底环普通运输，不将旧稿登记成实际失败。
+ 
+ 完整数学目标与主要子对象可逐项定位：
+ 
