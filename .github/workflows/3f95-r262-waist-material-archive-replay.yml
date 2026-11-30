@@ -1,0 +1,82 @@
+name: Six material labels on original fitted waist archives
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/3f95-r262-waist-material-archive-replay.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-six-waist-material-archives
+  cancel-in-progress: false
+jobs:
+  material:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flexible-closed-surface/scripts/3f95_r262_waist_material_archives.py
+            /topics/visible-flexible-closed-surface/scripts/3f95_short_waist_material_rigid_witness.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Recover original positions and check registered material motion
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          publicdir="$RUNNER_TEMP/public-rules"
+          privatedir="$RUNNER_TEMP/private-rules"
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          test -n "$PRIVATE_READ_TOKEN"
+          env -u PRIVATE_READ_TOKEN git clone --quiet --depth=2 --filter=blob:none --sparse --single-branch -b main "https://github.com/$GITHUB_REPOSITORY.git" "$publicdir"
+          git -c credential.helper= -c credential.helper="$credential" clone --quiet --depth=2 --filter=blob:none --sparse --single-branch -b main https://github.com/Rogerhu12/math-research.git "$privatedir" > /dev/null 2>&1
+          env -u PRIVATE_READ_TOKEN git -C "$publicdir" sparse-checkout set --no-cone /README.md "/$topic/README.md"
+          git -C "$privatedir" -c credential.helper= -c credential.helper="$credential" sparse-checkout set --no-cone /README.md /QUEUE.md >/dev/null 2>&1
+          pull_rules() {
+            env -u PRIVATE_READ_TOKEN git -C "$publicdir" pull --quiet --rebase origin main
+            git -C "$privatedir" -c credential.helper= -c credential.helper="$credential" pull --quiet --rebase origin main >/dev/null 2>&1
+            date -u
+            git -C "$publicdir" rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+            git -C "$privatedir" rev-parse HEAD HEAD:README.md
+            test "$(git -C "$publicdir" rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+            test "$(git -C "$publicdir" rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$privatedir" rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+            grep -q 3f95e8ce "$privatedir/QUEUE.md"
+          }
+          pull_rules
+          source=8f8b860e7158eb6816fb7bb905f89090819f41d4
+          env -u PRIVATE_READ_TOKEN git -C "$publicdir" fetch --quiet --depth=1 --filter=blob:none origin "$source"
+          test "$(git -C "$publicdir" rev-parse FETCH_HEAD)" = "$source"
+          mkdir "$RUNNER_TEMP/source"
+          env -u PRIVATE_READ_TOKEN git -C "$publicdir" archive "$source" "$topic/scripts" | tar -xC "$RUNNER_TEMP/source"
+          env -u PRIVATE_READ_TOKEN python -u "$topic/scripts/3f95_r262_waist_material_archives.py" --source "$RUNNER_TEMP/source/$topic/scripts" --work "$RUNNER_TEMP/positions" &
+          worker=$!
+          trap 'kill "$worker" 2>/dev/null || true' EXIT
+          next=$((SECONDS+2400))
+          while kill -0 "$worker" 2>/dev/null; do
+            if (( SECONDS >= next )); then
+              pull_rules
+              next=$((SECONDS+2400))
+            fi
+            sleep 10
+          done
+          wait "$worker"
+          trap - EXIT
+          pull_rules

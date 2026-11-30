@@ -45,7 +45,7 @@ run46525913985/job142226935790已真实成功：四个原场逐字恢复，末57
 
 ## 5. 规则同步、正常Git及存储
 
-最新规则核对：2026-11-30 23:31 UTC，公普通pull/rebase 8db61dfd99a632290057b8e7a8203de5335250ca；私最近成功pull 658a16c85b2ea41a5f346c25fe303e8c1f9f0727。三README blob无差异。
+最新规则核对：2026-11-30 23:34 UTC，公普通pull/rebase 536ed13ad2a2d67085e5ca50c1a87f24d30a259d；私最近成功pull 658a16c85b2ea41a5f346c25fe303e8c1f9f0727。三README blob无差异。
 
 runner23:27实公df2dfe3ae04f814ce0e5cfbdff16d354280a5b5d/私2c82991891baad99eb09c5d8289d09de3cbdd8e4，三blob同。宿主恢复后实际双pull：2026-11-30 23:11:58 UTC，公51bcadafd1ab0deb84913b0ba1eaf01cb963a3b7，私658a16c85b2ea41a5f346c25fe303e8c1f9f0727；三blob同、QUEUE本会话实核。21:58–23:10仅执行器确实不可用期间按根§8保API小文本，现已回正常Git。
 
