@@ -1,0 +1,90 @@
+{
+  "schema": "two-ended-historical-corroborating-source-byte-comparisons-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "reader": {
+    "role": "Restore the two original closed byte comparisons, compact or first-published",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_two_closed_source_byte_readbacks.mjs",
+    "name": "restore_two_closed_source_byte_readbacks.mjs",
+    "bytes": 2092,
+    "sha256": "2453597b4148f4741fe3ae04011559e8daecd58f87a84b87909c01b1c8dde018",
+    "git_blob_sha": "d55054b2e570bf6db393d1d0eaa908b8a116736f"
+  },
+  "rows": [
+    {
+      "n": 66,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-actual66-primary-identity-readback.json",
+        "name": "2026-11-14-actual66-primary-identity-readback.json",
+        "git_blob_sha": "49003419469efe579e7470691d8d7f0a4d6f8001",
+        "bytes": 17720,
+        "sha256": "b95943337d8b8ca098676d980fbae1ce8bb5aaed2d5b0b49911bd3f83f37f03d"
+      },
+      "new_note": {
+        "role": "Completed independent source-byte readback preserving both historical layouts",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-actual66-primary-identity-readback.json",
+        "name": "2026-11-14-actual66-primary-identity-readback.json",
+        "bytes": 5595,
+        "sha256": "9d40e1144a61d288fe28fa8d7514c8e9f325a2d2545f37ceab390582caef6ff6",
+        "git_blob_sha": "e002f791916b4dbd788255181733b031c143d340"
+      },
+      "matched_rows": 53,
+      "verbatim_exception_rows": 2,
+      "independent_whole_source": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-primary-identity-readback.json",
+        "name": "2026-11-15-actual84-primary-identity-readback.json",
+        "git_blob_sha": "265b598a85efd4d1dfcbbd0232cfadf2275f3c4b",
+        "bytes": 25340,
+        "sha256": "8ad35492951033801dc672fd3d5c88a1b12a780d7ac0734102d807202a40613d"
+      },
+      "first_published": {
+        "commit": "1ceaf9f5010d5254b8d60ce7dd228dd66053d29b",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-14-actual66-primary-identity-readback.json",
+        "name": "2026-11-14-actual66-primary-identity-readback.json",
+        "git_blob_sha": "aa749616b4fe87f429a69def4c04381e8c1bcfec",
+        "bytes": 20738,
+        "sha256": "2b2a300e3790bbef8eed36decb31707ec9de7438d0ad4ac789e7e4eacdb5b62b"
+      },
+      "bytes_saved": 12125
+    },
+    {
+      "n": 94,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-actual94-dispatch-source-crosswalk.json",
+        "name": "2026-11-15-actual94-dispatch-source-crosswalk.json",
+        "git_blob_sha": "50b61686cbfb4e2baa630e0a5867acfc3c59e0b8",
+        "bytes": 13839,
+        "sha256": "22473818da8e1a68c63f4d651c36f929811d51170c7733b08c783793ce6e86fa"
+      },
+      "new_note": {
+        "role": "Completed independent source-byte readback preserving both historical layouts",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-actual94-dispatch-source-crosswalk.json",
+        "name": "2026-11-15-actual94-dispatch-source-crosswalk.json",
+        "bytes": 1668,
+        "sha256": "bd91bb43fa06ef1b803172049ed1aecf695aeb598b387308ac61fc5209f0f0cb",
+        "git_blob_sha": "5d9cea4bf4ca82d68703546d9838d1a3885f9f55"
+      },
+      "matched_rows": 69,
+      "verbatim_exception_rows": 0,
+      "independent_whole_source": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-actual94-original-dispatch-source-receipt.json",
+        "name": "2026-11-15-actual94-original-dispatch-source-receipt.json",
+        "git_blob_sha": "18c5ca3fda0cbfc5348ada0c0f6b226e44da726d",
+        "bytes": 10547,
+        "sha256": "e5f12ea346cb8a6904032989e02145b265d205c35762fe249b701951c27e116c"
+      },
+      "first_published": {
+        "commit": "b6315310bfe59c1bbe2889f37e7dc996341b4976",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-actual94-dispatch-source-crosswalk.json",
+        "name": "2026-11-15-actual94-dispatch-source-crosswalk.json",
+        "git_blob_sha": "bf9b09423dacd1b517060a21fd370dec43fad2a0",
+        "bytes": 16837,
+        "sha256": "293a48526e1030de94f2022738509b1823ebadbb39b0062ecbaf031d626ecdc9"
+      },
+      "bytes_saved": 12171
+    }
+  ],
+  "net_topic_if_all": 22204,
+  "scope": "Two completed independent Nov14/15 source-verification receipts, and solely their source_byte_checks columns. The full original run, original artifact, science status, warm/model lineage, counts, all checks, actual per-file comparisons and unique outcomes remain represented byte-for-byte. Actual66 shared 53 of 55 recorded matching source checks with the preserved original Actual84 independent table; the other two are literal. Actual94 shares all 69 observed byte matches with its same-run separately published original dispatch source list. Both source tables remain intact and are pinned by full immutable main commit, path, size, Git and SHA-256.",
+  "historical_consumers": "The original actual66 report describes this file as its independent verification of 15 original reports, 11 link checks and 55 source files; the actual warm/status are separate input objects. Its dedicated whole-byte addendum binds two separate completed array-audit outputs from the frozen read-only reader, not this clerk source roster as original array input. The original Nov16 finished two-twenty domain audit explicitly lists the relevant lines of the original Nov14 clerk object. The original actual94 report explicitly identifies the two records as a documentary crosswalk and an original dispatch receipt. Its actual frozen-results file binds this crosswalk at 16837 bytes/SHA 293a48526e1030de94f2022738509b1823ebadbb39b0062ecbaf031d626ecdc9. The Nov16 ended audit describes it as a produced source receipt. No scientific producer, scientific input, archived true parent, current observation or frozen-results list changes. Each path retains a direct exact reader for that historical consumer.",
+  "whole_inverse": "Each independent documentary donor was read in full. Every shared complete byte-check row, field name, key order, digest, number and comparison boolean was matched. Independently checked the full previous compact bytes AND the exact first-published versions read from their original 2026-11-14/15 commit at the same path; make both legally byte-available via the new reader (default compact, --as-published for original pretty bytes), checking threefold identities for both. The actual66 original was 20738 bytes with SHA 2b2a300e3790bbef8eed36decb31707ec9de7438d0ad4ac789e7e4eacdb5b62b."
+}

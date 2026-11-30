@@ -1,0 +1,190 @@
+{
+  "schema": "three-independently-original-child-returned-administrative-protocol-receipts-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "n": 82,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "name": "run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "git_blob_sha": "c779ba5fbce83c6a77b8334264d3e0971722b103",
+        "bytes": 10502,
+        "sha256": "eb90c399fb70dd362ab25d1244a0008f61226977723df94113db103998987744"
+      },
+      "new_note": {
+        "role": "Actual concluded worker ancillary administrative delivery",
+        "path": "topics/visible-flex-larger-amplitude/computations/run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "name": "run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "bytes": 4501,
+        "sha256": "8dc0c80d0af1005c51cfe8dfb55d8e08af51550422c5baf165c624db09169468",
+        "git_blob_sha": "bccd61c61f5a9dc94538d30c2957497c9b1c6dea"
+      },
+      "bytes_saved": 6001,
+      "run": "46219235403",
+      "attempt": 1,
+      "original_source": "91757a24c78b49cc1f00ae27bea4a05404efcf36",
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run82-entire-periodic-temporal-lips-request.json",
+        "bytes": 27589,
+        "git_blob_sha": "3845101b7ba0827f40958f855371d0f700266b86",
+        "sha256": "eddc897cfa618606d1215463cbb301662e1e0a40e736564598ca2c3a4aa8a40b"
+      },
+      "source_members": [
+        "scientific_budget_source",
+        "scientific_protocol",
+        "direct_input_lineage",
+        "compact_readout"
+      ],
+      "scientific_exit": {
+        "source_commit": "91757a24c78b49cc1f00ae27bea4a05404efcf36",
+        "run_started_utc": "2026-11-29T03:11:54Z",
+        "phase": "scientific-return",
+        "terminal": true,
+        "child_started": true,
+        "child_pid": 2893,
+        "child_returncode": 0,
+        "dependency_returncode": 0,
+        "child_started_utc": "2026-11-29T03:12:05Z",
+        "child_returned_utc": "2026-11-29T04:09:19Z"
+      },
+      "original_terminal_evidence": {
+        "name": "run82-entire-periodic-temporal-lips-46219235403-1.json",
+        "path": "topics/visible-flex-larger-amplitude/notes/run82-entire-periodic-temporal-lips-46219235403-1.json",
+        "bytes": 69920,
+        "git_blob_sha": "3ec30a060849535f934c2ba4636a62fa09bd786f",
+        "sha256": "7e11da3553e6c19928c73b78f10fd53fb5b78493363b1cf9031e538df3dbbd93"
+      },
+      "registered_pristine": {
+        "bytes": 25314,
+        "git_blob_sha": "3abe37c9ac4d32fcc8b0c1fce931b8b5673fad4f",
+        "sha256": "e3ced96e8efb3adc1be78944b0ee560a6f8545831d6ebc2ba9214a18ae6c5c1a"
+      }
+    },
+    {
+      "n": 84,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run84-complete-wide-periodic-lip-reach-delivery.json",
+        "name": "run84-complete-wide-periodic-lip-reach-delivery.json",
+        "git_blob_sha": "00132d8b5ad6e695c7286bb912804199079fe8ae",
+        "bytes": 7082,
+        "sha256": "68cac1c0ab162322862376a450414c31b79593c0b671ee8526e0fe81e082e566"
+      },
+      "new_note": {
+        "role": "Actual concluded worker ancillary administrative delivery",
+        "path": "topics/visible-flex-larger-amplitude/computations/run84-complete-wide-periodic-lip-reach-delivery.json",
+        "name": "run84-complete-wide-periodic-lip-reach-delivery.json",
+        "bytes": 5282,
+        "sha256": "cac0f7bd2bfb1b86a827a53b6d9ffbb18328b27da6970b9c53abdfe4446e1c4f",
+        "git_blob_sha": "563644303b6eee147d1a1bb434c3389ec35bb539"
+      },
+      "bytes_saved": 1800,
+      "run": "46221177238",
+      "attempt": 1,
+      "original_source": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run84-wide-periodic-lip-reach-request.json",
+        "bytes": 29866,
+        "git_blob_sha": "ba2a37b1a413a74cafc2afe818f1307441c7ef56",
+        "sha256": "81d3eab67c6ddb5b3e6dfd2da05ceb6c3b2b3946bb4a6abedf580b9c93c0ec20"
+      },
+      "source_members": [
+        "scientific_budget_source",
+        "scientific_protocol",
+        "direct_input_lineage",
+        "compact_readout"
+      ],
+      "scientific_exit": {
+        "source_commit": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+        "run_started_utc": "2026-11-29T03:37:15Z",
+        "phase": "scientific-return",
+        "terminal": true,
+        "child_started": true,
+        "child_pid": 2535,
+        "child_returncode": 0,
+        "dependency_returncode": 0,
+        "child_started_utc": "2026-11-29T03:37:23Z",
+        "child_returned_utc": "2026-11-29T05:41:44Z"
+      },
+      "original_terminal_evidence": {
+        "name": "run84-wide-periodic-lip-reach-46221177238-1.json",
+        "path": "topics/visible-flex-larger-amplitude/notes/run84-wide-periodic-lip-reach-46221177238-1.json",
+        "bytes": 48835,
+        "git_blob_sha": "14333c5eec90cb5d2318e2605140b97a7b34f4e1",
+        "sha256": "2fb7d1bfd8cbbf1a23541ae3bd847d2979a40b63b2d66eea78dc5540bc6b9722"
+      },
+      "registered_pristine": {
+        "bytes": 26497,
+        "git_blob_sha": "97771dd252cb6e9bd05e98a64b848c11d916e819",
+        "sha256": "f79aa84afbae0f90513135a1a131fbb6ec22ac7cf1d032665cafb7f2584a73ea"
+      }
+    },
+    {
+      "n": 94,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "name": "run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "git_blob_sha": "ecc9b14464c1261909320984f7bb60fbee67aabf",
+        "bytes": 7178,
+        "sha256": "1f9fb654feca68d3b8f4d74e1e37be1205ea19296502270ffac06de5414a0463"
+      },
+      "new_note": {
+        "role": "Actual concluded worker ancillary administrative delivery",
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "name": "run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "bytes": 5757,
+        "sha256": "3d28a36c856039bf926a0310a850032e0b5ddee74b3a50a7411ac606c8be6760",
+        "git_blob_sha": "b169654c9f4499a0760073b91076595545af6a64"
+      },
+      "bytes_saved": 1421,
+      "run": "46230662285",
+      "attempt": 1,
+      "original_source": "ffc200eee9339b7a97bfaa223020b9f379784193",
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+        "bytes": 61157,
+        "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+        "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+      },
+      "source_members": [
+        "scientific_budget_source",
+        "scientific_protocol",
+        "direct_input_lineage",
+        "compact_readout"
+      ],
+      "scientific_exit": {
+        "source_commit": "ffc200eee9339b7a97bfaa223020b9f379784193",
+        "run_started_utc": "2026-11-29T05:47:49Z",
+        "phase": "scientific-return",
+        "terminal": true,
+        "child_started": true,
+        "child_pid": 2571,
+        "child_returncode": 0,
+        "dependency_returncode": 0,
+        "child_started_utc": "2026-11-29T05:47:59Z",
+        "child_returned_utc": "2026-11-29T11:08:53Z"
+      },
+      "original_terminal_evidence": {
+        "name": "run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+        "path": "topics/visible-flex-larger-amplitude/notes/run94-central-cylinder-free-disks-and-shoulders-46230662285-1.json",
+        "bytes": 35943,
+        "git_blob_sha": "c73637fc1467fd7ab21f27c5ddf3cb857ed6d9bb",
+        "sha256": "e0f86b10f4e662049a031eba872cea35669570ed1d0e1df280106808e8fbd626"
+      },
+      "registered_pristine": {
+        "bytes": 62791,
+        "git_blob_sha": "2c9e71f9d2769fad2d4887d93b3287b2a9b6166e",
+        "sha256": "4e7e8fa46ba2063b4618ceb3dd113acf5b13bf3969d1cc2a896cab88cb8eca7d"
+      }
+    }
+  ],
+  "reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+    "name": "restore_completed_publication_metadata.py",
+    "git_blob_sha": "10cf02ef7b7d7445ac90ffc7a714a2e6f4c1524d",
+    "bytes": 14517,
+    "sha256": "771c677fa5e7bb23bcda87e01b4d0373ba10b3b229385ab7b26f83c9f013eaff"
+  },
+  "net_topic_if_all": 9222,
+  "scope": "Only the ancillary documentary delivery for independently verified natural returns 82,84,94 is represented. The 44-completed-deliveries original clerical catalog already distinguishes these administrative reviews from scientific requests, frozen sources, actual parents, measurements and first-class outputs. Each current extra declaration is represented only where its entire token sequence equals the declaration in the independent, unchanged original request. All recorded actual statuses, prior input declarations and unique text remain. No file from a host-cancelled, unobserved, prepared or continuing worker is part of this operation.",
+  "inverse": "For all three, restored the new outer layout to the complete previous compact receipt byte-for-byte. Recursively recovered each old original_member_from using exactly its originally registered complete request/parameter document; compared all three results byte-for-byte with the actual complete pristine receipt fetched by its original Git and byte size and checked SHA-256. The preexisting same-path Python reader is unchanged. The separate whole original job note explicitly reports real PID, child return code zero, scientific-return and child returned UTC for each."
+}
