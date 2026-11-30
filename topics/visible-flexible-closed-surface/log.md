@@ -78,3 +78,9 @@
 - 根直接读失败run46324777511/job141540923098全日志：原六输入全部逐字命中，d1/f834及四原实体59b4→7fee→55e4→97d严格恢复，四套compact控制已在原stdout；原g为fda33。marked-distance在loc.extension(...)[0]将真实generator当数组，进入新signed步前退出；0个新步，没有新DN/有向经线结果。这次不能说换成别的完整g，也不将恢复旧场重登为进展。
 - shared strong-sobolev-smoke.yml 57a28201仅复用双仓literal pull及固定包环境，运行1559402e的实际Python API/导入/准确嵌套/Sobolev夹具，不重生任何物理场。新adapter保原失败producer的硬身份，下一实际任务用该原stdout四控制直接重放，避免再解四步LP；原16轮联合父仍按真实源恢复。
 - H前版已归档6bfdd90d，当前6aff25a3；R369两相同材料向量note b5273b45经根核原有向源/区间整数比值，任意固定g下该已有8ec5误差>.00105161789。只指导继续真实物理位置，不作一般不存在或停止理由。新peak46327994683的Python夹具已真过、实际全位置求解进行中；三stage组合46326356791继续自身完整域。
+
+2026-11-30｜Astra-visible-flex-3f95e8ce-20261129
+- 真短run46330195835先捕获未注册动态旧类的inspect错误；835336da核原文件与类身份后注册，run46330823908/job141559974250完整成功。根直接读原日志：44脚本、两个真类、generator、11个真实signed shape导数（FD误差4.23242e−15）、五个Green方向逐字重放和81个有理嵌套等式均通过。夹具不是强场后继，不改原失败状态。
+- 新shared strong-sobolev.yml b08cf386/trigger4fe4ab63，实际run46331015513于00:47:40 UTC开始；request中的00:53是录入时误估，实际触发时间以本条和GitHub run元数据为准。先同job最新smoke，读取原失败job141540923098日志的四compact控制，再真实完整W96一步与准确W192四步，保原全部网和新结/中点guard，各场自身全几何，末场--gram-whole --compare-initial直接消费实际文件。实际新输入必须自绑完整g，错误源或损坏日志不能当新分支。未来Green控制仅stdout，不把系数/数组入Git或artifact。
+- 原主失败job、两个短job所有实际双库literal pull及三README blob已入37db553c。最新成功短job公00:45:59、私00:46:37均未变，最迟01:45 UTC再pull。前短request中的00:48同为误估，实际触发/拉取以原日志为准。恢复代理00:46再实调exec仍不可用，继续真实CI和小文本提交。
+- 峰值run46327994683已完成求解、真实组合包、15×18原实体核对及同g96真点；其末场连续全域正在付，接受数与实际目标尚未从终局日志核读，不预报改善。三stage独立全域及上行两真作业仍继续。
