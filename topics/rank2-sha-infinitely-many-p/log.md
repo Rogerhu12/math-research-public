@@ -10,3 +10,6 @@
 
 - 2026-11-30 06:47:42 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表深一整全trace及原annihilator。根逐式核诱导格/Ext、全p(p−1)坐标、W的p/(ζ−1)、真实split野范数p、全wild Fourier迹p、finite-log全域sum3/2、Fermat项、classsum p²及原M字面湮灭；读Gee3.1.5–7/LW3.11/IMT7.12–14核实际可globalize类型及全根号。H全文逐字归档后更新原主攻，不把深格单位当原mixed非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开6ab226e04206fd6fc3fd9aec2f119da626704c75、私库bcfd52e47559505ecf769d1061a16f9892c5923f，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 06:47:41 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:49:06 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表真实双wild指定CM伙伴非零。根核Mikawa精确量词（读Fouvry原研究文§2.6 Lem6的完整陈述）、K=97/50导致q<p²、双惰真实Frob偏移、深2/深1 Gauss全根号、完整AFE及虚b0/c0仅Fourier定义、P=p²可能非primitive最短向处理、R/p²全divisor误差和Galois余比。该结果仍仅复非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开e366244ff92a3add2a4203164fead9b0f3b6e423、私库854ec76f4de113eedb6d4b5c0bc71866342bb693，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:49:05 UTC；执行端均不可用，未执行成功。

@@ -443,3 +443,6 @@
 
 
 **R1084：深一全迹成本与原循环线的严格湮灭边界**：单τ对原cyclic M无Hom且Ext¹=O/(ζ−1)；真W/full split norm/full wild trace/p²读q_p(2)−1。整中心A使深格总p⁴后单位，却在原M字面0。原K1非对角变动确回split covector；Gee/LW/IMT给389p⁴q²正号原残余partner，仍欠原绝对非中央量非零。 [完整证明](results/R1084-integral-depth-one-tests-and-annihilator.md)。
+
+
+**R1082：指定tame与p第一野角的真实双野CM伙伴中心非零**：密度一研究p由Mikawa取q≡−1(28p)、q≪p^1.94且p||q+1；某实际j≠0使L(ψη_pν_(p,i)μ_q^j,1)≠0。两惰处根号−、全level Np⁴q²、原残余不变；完整两wild Fourier和真实modp²/带1/p的modp线付均值，CRT Galois固定η、ν；没有p整单位或规定q野比。 [完整证明](results/R1082-canonical-double-wild-cm-nonvanishing.md)。
