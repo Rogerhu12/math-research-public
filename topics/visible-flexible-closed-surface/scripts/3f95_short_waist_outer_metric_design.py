@@ -48,7 +48,8 @@ def run():
     p.add_argument('--warm',type=Path);p.add_argument('--freeze',type=Path);p.add_argument('--out',type=Path,required=True);o=p.parse_args()
     m=A.O.Outer();S=A.Space(m,o.spans,np.arange(1,o.degree+1));active=Active(S)
     G=A.Grid(S,o.sample,o.angles,.279);V=A.Grid(S,o.sample+11,o.angles+30,.141)
-    c=np.zeros((S.nr*S.nu,3)) if not o.warm else active.proj(load(o.warm,S))
+    c=np.zeros((S.nr*S.nu,3)) if not o.warm else load(o.warm,S)
+    if o.freeze is None:c=active.proj(c)
     fixed=None if not o.freeze else load(o.freeze,S)
     if fixed is not None:
         assert np.max(abs(active.sym(fixed)-fixed))<2e-12
@@ -97,6 +98,7 @@ def run():
         r,c,alpha=best;history.append(r)
         np.savez(o.out/'field.npz',c=c,spans=o.spans,ks=S.ks,eps=m.eps,roots=m.bs)
         print('accepted',step+1,alpha,json.dumps(r,default=float),flush=True)
+    np.savez(o.out/'field.npz',c=c,spans=o.spans,ks=S.ks,eps=m.eps,roots=m.bs)
     result=dict(field=hashlib.sha256(c.tobytes()).hexdigest(),target='new design' if fixed is None else hashlib.sha256(np.load(o.freeze)['c'].tobytes()).hexdigest(),
                 start=start,final=obs(V,c),comparison=V.compare(c),steps=history)
     (o.out/'actual.json').write_text(json.dumps(result,default=float));print('final',json.dumps({k:v for k,v in result.items() if k!='steps'},default=float),flush=True)
