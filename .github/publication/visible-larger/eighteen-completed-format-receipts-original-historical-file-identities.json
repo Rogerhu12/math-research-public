@@ -1,0 +1,564 @@
+{
+  "schema": "eighteen-completed-before-after-format-receipts-actual-whole-scientific-object-identities-v1",
+  "basis": "a6444c71768864316c616edaf1e0169e75b40b45",
+  "reader": {
+    "role": "restore the complete original administrative file-format receipt",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_format_change_receipt.mjs",
+    "name": "restore_completed_format_change_receipt.mjs",
+    "bytes": 2823,
+    "sha256": "9988de11fdeb91d31bab00187e00e643804e0d6dfae023f096a469c4f587fbfc",
+    "git_blob_sha": "5747e3871f9bb001adf9119974fee91b8f69878d"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-15-closed-source-requests-identity-projection-group-2.json",
+        "bytes": 12741,
+        "git_blob_sha": "cb34c2d6c4ced6ed012b3fa02472ab01025e3339",
+        "sha256": "91dae9c5e59de7ec5c31ef7c747a6c364d0015b605b78f85537c8922cff25d61"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-15-closed-source-requests-identity-projection-group-2.json",
+        "name": "2026-11-30-15-closed-source-requests-identity-projection-group-2.json",
+        "bytes": 6916,
+        "sha256": "5215c18300bbb1978ba905b05a5be0be1a400bc912e54dca4af7b3ae0af01269",
+        "git_blob_sha": "577d8c7e4aa363e56775a5b1287c99d8bb1859c3"
+      },
+      "actual_completed_main_commit": "e9a74111d9df9c1523405a0fc42262a2d8216959",
+      "actual_parent_commit": "0622f27cac0b0a2aacec3d4b19155cac23ff88fa",
+      "original_commit_title": "Preserve 15 closed reports through their original request identities",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 15,
+      "individually_measured_whole_sha256_fields": 30,
+      "full_lexical_inverse_report_bytes": 12741,
+      "original_note_inverse_sha256": "91dae9c5e59de7ec5c31ef7c747a6c364d0015b605b78f85537c8922cff25d61",
+      "bytes_saved": 5825
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 21821,
+        "git_blob_sha": "c84c2cf2471ff6c48a901b527986d4aa42fd3f80",
+        "sha256": "99cf01cb3bed24e23fdb78f7efc6c6de0940d75b385fbe1209da4e1858a1197a"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+        "name": "2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 11569,
+        "sha256": "43765b6e3961692bbb1893a5f4133e688b00a9d4c7e708f4cc68c7b0d3fdba1c",
+        "git_blob_sha": "64488ea983e649cd85bbb473b904ee872ce0869a"
+      },
+      "actual_completed_main_commit": "f552ff2ce1588d0206f8b5493b6850053013d389",
+      "actual_parent_commit": "990e551b322ebb0f30eb8ea9179036b08a0d8be6",
+      "original_commit_title": "Share repeated source metadata of twenty-three ended deliveries with exact original restoration",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 23,
+      "individually_measured_whole_sha256_fields": 46,
+      "full_lexical_inverse_report_bytes": 21821,
+      "original_note_inverse_sha256": "99cf01cb3bed24e23fdb78f7efc6c6de0940d75b385fbe1209da4e1858a1197a",
+      "bytes_saved": 10252
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-24-closed-source-requests-identity-projection-group-3.json",
+        "bytes": 18759,
+        "git_blob_sha": "da3e39146449ca406bb4d1b399879dbbf0fde694",
+        "sha256": "9f43241c2b1f35943deee08c0d3fb5af7e736e9cea0f358c405a8a8e5c11707f"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-24-closed-source-requests-identity-projection-group-3.json",
+        "name": "2026-11-30-24-closed-source-requests-identity-projection-group-3.json",
+        "bytes": 9262,
+        "sha256": "c9236a26ad0231a73609db2b6644fb5337e4c3e261491d54edb660a06f529235",
+        "git_blob_sha": "c1ebd1c3ddf5405d0060503a7efbdbcd2a72ade6"
+      },
+      "actual_completed_main_commit": "b4cf6ac44aae260f837df3c028f82541b0d075a0",
+      "actual_parent_commit": "a1b1d1f2070f4d524217213b2b62a3cdfc939c62",
+      "original_commit_title": "Preserve 24 closed reports through their original request identities",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 24,
+      "individually_measured_whole_sha256_fields": 48,
+      "full_lexical_inverse_report_bytes": 18759,
+      "original_note_inverse_sha256": "9f43241c2b1f35943deee08c0d3fb5af7e736e9cea0f358c405a8a8e5c11707f",
+      "bytes_saved": 9497
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-26-closed-source-requests-identity-projection-group-1.json",
+        "bytes": 20911,
+        "git_blob_sha": "49a8aa8ac5a04e38f5d5bd29ec774f0f843d3c35",
+        "sha256": "da6403dd04fe8f12bd0c9be1e1de980bbd357389d7077405f156518913028672"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-26-closed-source-requests-identity-projection-group-1.json",
+        "name": "2026-11-30-26-closed-source-requests-identity-projection-group-1.json",
+        "bytes": 10109,
+        "sha256": "f09593f8bfb8233b0e3fb4b0d2572b7dc8d3103cdeafd8ee545a08e235dc4880",
+        "git_blob_sha": "8c540f60006ca8130557b410adccae70dac95138"
+      },
+      "actual_completed_main_commit": "6207a987118cca4834f63d65b1ab07eda41f6ae2",
+      "actual_parent_commit": "c12c9c753be62da498bd56eb2eeea605c46cedeb",
+      "original_commit_title": "Preserve 26 closed reports through their original request identities",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 26,
+      "individually_measured_whole_sha256_fields": 52,
+      "full_lexical_inverse_report_bytes": 20911,
+      "original_note_inverse_sha256": "da6403dd04fe8f12bd0c9be1e1de980bbd357389d7077405f156518913028672",
+      "bytes_saved": 10802
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 50586,
+        "git_blob_sha": "4f868e5cdfcaa45e9247920a6a6575d16c73bd84",
+        "sha256": "9d21c225acd4795204620b79d2a74099c4f56f53089d7414417276723db8f802"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+        "name": "2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 26887,
+        "sha256": "2fe146edfaea221f195466d2aff287b47b92271ad00be82d48bc37f0880e4f00",
+        "git_blob_sha": "94ffdd5a3fa69e2a16e0aed1d42b3aaf480597ba"
+      },
+      "actual_completed_main_commit": "cb20954e4b84d868cec5cf70551f19c95b926f55",
+      "actual_parent_commit": "833c6472e5cc25a42a99e2d8bcd97558f0af4058",
+      "original_commit_title": "Preserve 44 completed deliveries through exact original input subtrees",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 44,
+      "individually_measured_whole_sha256_fields": 88,
+      "full_lexical_inverse_report_bytes": 50586,
+      "original_note_inverse_sha256": "9d21c225acd4795204620b79d2a74099c4f56f53089d7414417276723db8f802",
+      "bytes_saved": 23699
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json",
+        "bytes": 46486,
+        "git_blob_sha": "f674841cc50cd7c14247c45a667588dc920c117e",
+        "sha256": "d62f237354ebe8b29c84797df1979b2d87ffb754adb9b019b5579d4ba7deb774"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json",
+        "name": "2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json",
+        "bytes": 22915,
+        "sha256": "045a462f8848bd79c9bba492b361b821edd6d6b3692e00fa2e5aeeb9558ba531",
+        "git_blob_sha": "7ff15433589706ea4d344ad61a5fe602b690efa7"
+      },
+      "actual_completed_main_commit": "1efa4352d0f75a6123995b4ffc850c3d3b43abd0",
+      "actual_parent_commit": "5bb416eb1b2db3eeef857a5f87c103d91f9191e4",
+      "original_commit_title": "Preserve 51 completed source records and every ordered rule read",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 51,
+      "individually_measured_whole_sha256_fields": 102,
+      "full_lexical_inverse_report_bytes": 46486,
+      "original_note_inverse_sha256": "d62f237354ebe8b29c84797df1979b2d87ffb754adb9b019b5579d4ba7deb774",
+      "bytes_saved": 23571
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-ended-16-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "bytes": 11602,
+        "git_blob_sha": "50a54ea3f10ba50c684b7748ae0d4c41ee9228c7",
+        "sha256": "488fecc2315917937ee5a71060aff7f797d99c77c03a90d04e79574f7b51a27e"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-ended-16-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "name": "2026-11-30-ended-16-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "bytes": 5177,
+        "sha256": "2a4bb8135c8bfa39026ed64e52dc71faadd4a44119f9bcf2903036940539476c",
+        "git_blob_sha": "b521fcff6f5728466fa0a1d04417caa03a260ef2"
+      },
+      "actual_completed_main_commit": "f3575119b30b708cfa11d4900beb182a5282e800",
+      "actual_parent_commit": "e012ea52b8b31cf14a57d11cf5222cca3a5a7602",
+      "original_commit_title": "Preserve all original bytes in 16 ended output files with exact keyed measurement and historical source-record columns",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 16,
+      "individually_measured_whole_sha256_fields": 32,
+      "full_lexical_inverse_report_bytes": 11602,
+      "original_note_inverse_sha256": "488fecc2315917937ee5a71060aff7f797d99c77c03a90d04e79574f7b51a27e",
+      "bytes_saved": 6425
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-ended-24-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "bytes": 14721,
+        "git_blob_sha": "0f892ce0da8088b95586d1b90b6915d3afbb2cb0",
+        "sha256": "10651a4d54683969290a8880925fb4c499e9b51b6606398903cf2de1b3db9c0b"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-ended-24-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "name": "2026-11-30-ended-24-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "bytes": 5211,
+        "sha256": "908808b872a10a53f5702624414ea5c3c7934f79ea1c6df89539cb11515f2a3b",
+        "git_blob_sha": "e50113e0ced88397cf589800a53324c6d93a6b54"
+      },
+      "actual_completed_main_commit": "d372d859ee500542b4309f6c11e07e3b7831afbb",
+      "actual_parent_commit": "7a9391efcd647d9a86639541244cd1a60ec8ae9c",
+      "original_commit_title": "Preserve all original bytes in 24 ended output files with exact keyed measurement and historical source-record columns",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 24,
+      "individually_measured_whole_sha256_fields": 48,
+      "full_lexical_inverse_report_bytes": 14721,
+      "original_note_inverse_sha256": "10651a4d54683969290a8880925fb4c499e9b51b6606398903cf2de1b3db9c0b",
+      "bytes_saved": 9510
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-ended-26-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "bytes": 18056,
+        "git_blob_sha": "1e12eccf42285c60b0b60379f18cc1202d9a3ca9",
+        "sha256": "bebcbfc7f15434a130ade3b50bf2ae5e0d89f5fa31f41cbca9e230bd1301bc95"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-ended-26-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "name": "2026-11-30-ended-26-keyed-measurements-and-historical-source-records-and-original-identities.json",
+        "bytes": 6216,
+        "sha256": "0fab4e0213b0756f25b0820758460911a0edc2bdc0b89f4e56e762995822cfbd",
+        "git_blob_sha": "99475ab04042e98891abf4e4cba681f732c178bc"
+      },
+      "actual_completed_main_commit": "e012ea52b8b31cf14a57d11cf5222cca3a5a7602",
+      "actual_parent_commit": "aa1769ca131065c12876fcb0951c88b32f2a5161",
+      "original_commit_title": "Preserve all original bytes in 26 ended output files with exact keyed measurement and historical source-record columns",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 26,
+      "individually_measured_whole_sha256_fields": 52,
+      "full_lexical_inverse_report_bytes": 18056,
+      "original_note_inverse_sha256": "bebcbfc7f15434a130ade3b50bf2ae5e0d89f5fa31f41cbca9e230bd1301bc95",
+      "bytes_saved": 11840
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-four-keyed-original-measurement-complete-identities.json",
+        "bytes": 6380,
+        "git_blob_sha": "962525eed14ab239e80becd51d19a6627827e7aa",
+        "sha256": "10a88769d6246bb5c62a399091c1afe24c2c1037ebfdb04db7b35013c2068b9c"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-four-keyed-original-measurement-complete-identities.json",
+        "name": "2026-11-30-four-keyed-original-measurement-complete-identities.json",
+        "bytes": 5445,
+        "sha256": "b82e76bd4318f02302a73fe7aaa19d93288815b0a84b3beb12df70e58a91c8f5",
+        "git_blob_sha": "ec9d87cfb4c51170f74cf4c8950471bd0d1aff13"
+      },
+      "actual_completed_main_commit": "722f1dc8ced64ceb1a87013da82d0c49930714cc",
+      "actual_parent_commit": "ba744f30b745e4f7943471eebfabfcae650062ed",
+      "original_commit_title": "Preserve all original ordered scientific measurement keys and complete scalar records",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 4,
+      "individually_measured_whole_sha256_fields": 8,
+      "full_lexical_inverse_report_bytes": 6380,
+      "original_note_inverse_sha256": "10a88769d6246bb5c62a399091c1afe24c2c1037ebfdb04db7b35013c2068b9c",
+      "bytes_saved": 935
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-fourteen-recursive-result-complete-identities.json",
+        "bytes": 9151,
+        "git_blob_sha": "4afb3c1a47834c8337997a5beb18fe91f7db542b",
+        "sha256": "c772134872609d23ca9a5302f164cbfefa30d23b5cdda46706d86500ba725198"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-fourteen-recursive-result-complete-identities.json",
+        "name": "2026-11-30-fourteen-recursive-result-complete-identities.json",
+        "bytes": 4332,
+        "sha256": "b1a0d93f56b96a40d8c9eb771861f1289eab983d973fef4032b0fc7cee55ade2",
+        "git_blob_sha": "0d31ba6c43d495c8b79e6bd60109e9c09ebc6ee7"
+      },
+      "actual_completed_main_commit": "61f83a7643a922ea94d50dd4fc8dad2e451bf379",
+      "actual_parent_commit": "aa788665d10ca0112171f31e44d114a5b7932327",
+      "original_commit_title": "Preserve every original byte in 14 completed result tables",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 14,
+      "individually_measured_whole_sha256_fields": 28,
+      "full_lexical_inverse_report_bytes": 9151,
+      "original_note_inverse_sha256": "c772134872609d23ca9a5302f164cbfefa30d23b5cdda46706d86500ba725198",
+      "bytes_saved": 4819
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-fourteen-supplemental-primary-measurement-identities.json",
+        "bytes": 22807,
+        "git_blob_sha": "f09f4ffd08a596a973dce368a0f370aabb46d07d",
+        "sha256": "2d8588b5673a38a62d6c976787df2e33ce675949e3cf1288b8ae392eebaeb16b"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-fourteen-supplemental-primary-measurement-identities.json",
+        "name": "2026-11-30-fourteen-supplemental-primary-measurement-identities.json",
+        "bytes": 13092,
+        "sha256": "eaf785889d9ebfbc5e7da18a2e988a0ee74aad0557fe0309d77c47cca6b43445",
+        "git_blob_sha": "9e5890c066411ffd9b82aab153563bcdc5f07cf4"
+      },
+      "actual_completed_main_commit": "ba744f30b745e4f7943471eebfabfcae650062ed",
+      "actual_parent_commit": "7be8c99ac634efa257189b8427cb70dc0ea68c2d",
+      "original_commit_title": "Preserve all original supplementary measured records while retaining scientific input lineage",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 14,
+      "individually_measured_whole_sha256_fields": 28,
+      "full_lexical_inverse_report_bytes": 22807,
+      "original_note_inverse_sha256": "2d8588b5673a38a62d6c976787df2e33ce675949e3cf1288b8ae392eebaeb16b",
+      "bytes_saved": 9715
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-seventeen-recursive-result-complete-identities.json",
+        "bytes": 11143,
+        "git_blob_sha": "631a9156b1b1ff4feb664f0cd3cd542f51b8cfb8",
+        "sha256": "786fce8e06f6fbc5228ec6f8e7cbcf4c291190bcf250060bb71bca542c96dbad"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-seventeen-recursive-result-complete-identities.json",
+        "name": "2026-11-30-seventeen-recursive-result-complete-identities.json",
+        "bytes": 4883,
+        "sha256": "e7e7e2931201e0f1818fd2733c28b7e28e719e3f3f1ccd3d531374af98886e1b",
+        "git_blob_sha": "26dd2cdc4699c3310407a776b3efcf7a54f04893"
+      },
+      "actual_completed_main_commit": "aa788665d10ca0112171f31e44d114a5b7932327",
+      "actual_parent_commit": "717050bed599a41aa43579c8682448a1cc4a0c52",
+      "original_commit_title": "Preserve every original byte in 17 completed result tables",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 17,
+      "individually_measured_whole_sha256_fields": 34,
+      "full_lexical_inverse_report_bytes": 11143,
+      "original_note_inverse_sha256": "786fce8e06f6fbc5228ec6f8e7cbcf4c291190bcf250060bb71bca542c96dbad",
+      "bytes_saved": 6260
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-thirtythree-complete-row-column-identities.json",
+        "bytes": 15942,
+        "git_blob_sha": "ad706ef94e2549af3f7bf5024ea49afadc3f03e4",
+        "sha256": "b7481850e83173c7641b2cbf91db749f5a8bdebd547d3748033c6da93b1f9c3b"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-thirtythree-complete-row-column-identities.json",
+        "name": "2026-11-30-thirtythree-complete-row-column-identities.json",
+        "bytes": 3491,
+        "sha256": "b74100c6a75f5ef5234e253aeb9a37c4893804b9bf8b0e65f155e58171a6511f",
+        "git_blob_sha": "0d8309087bba5d073f3385e2b43eb7a274a91a26"
+      },
+      "actual_completed_main_commit": "06d41da3d8ade749701b90ec682bce65eaa0896a",
+      "actual_parent_commit": "c04738f5aecd81f279eb10cf3d93da7482bd901a",
+      "original_commit_title": "Preserve every original byte in thirty three completed scientific tables",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 33,
+      "individually_measured_whole_sha256_fields": 66,
+      "full_lexical_inverse_report_bytes": 15942,
+      "original_note_inverse_sha256": "b7481850e83173c7641b2cbf91db749f5a8bdebd547d3748033c6da93b1f9c3b",
+      "bytes_saved": 12451
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twelve-r766-complete-row-column-identities.json",
+        "bytes": 8143,
+        "git_blob_sha": "0951946a36c24343bdc5c4a712317dece270f6dc",
+        "sha256": "79b0633b118c5a1e504a13e608d15912a1e97c7998f226543812ad9dff262e8d"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twelve-r766-complete-row-column-identities.json",
+        "name": "2026-11-30-twelve-r766-complete-row-column-identities.json",
+        "bytes": 3953,
+        "sha256": "21b23edace6c18ca4c5c8fd2871b4a8161c5328c750457881379cdde1132eeba",
+        "git_blob_sha": "59d46c6257440705a4c41487357a7921fbad91f3"
+      },
+      "actual_completed_main_commit": "777f9c911d182456f509c7445c7783cfff4a2e54",
+      "actual_parent_commit": "fb2c428587e0c7341390c3f72318aa70554605bc",
+      "original_commit_title": "Preserve every historical R766 surface report byte in reversible columns",
+      "changed_receipt_member": "reports",
+      "actual_unchanged_scientific_file_pairs": 12,
+      "individually_measured_whole_sha256_fields": 24,
+      "full_lexical_inverse_report_bytes": 8143,
+      "original_note_inverse_sha256": "79b0633b118c5a1e504a13e608d15912a1e97c7998f226543812ad9dff262e8d",
+      "bytes_saved": 4190
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twelve-r771-r774-complete-row-column-identities.json",
+        "bytes": 8452,
+        "git_blob_sha": "b11107a899b34b5895c5ee99440d5166118fe647",
+        "sha256": "334012e73906905db32df0120e0bb2b0812a16107714b90551655dfbeb4b7f4e"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twelve-r771-r774-complete-row-column-identities.json",
+        "name": "2026-11-30-twelve-r771-r774-complete-row-column-identities.json",
+        "bytes": 4256,
+        "sha256": "5fa099fe0e56e7d1ae0d768be4fa3e24f62bb38a70c90e3011fe5d1916623f55",
+        "git_blob_sha": "c665a4a5f0f3b92eef649903dbf1210a3aa7fee4"
+      },
+      "actual_completed_main_commit": "fb2c428587e0c7341390c3f72318aa70554605bc",
+      "actual_parent_commit": "64b0aaba2e82a065c5d3159e0baa369573933b69",
+      "original_commit_title": "Preserve every historical R771/R774 result byte in reversible column tables",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 12,
+      "individually_measured_whole_sha256_fields": 24,
+      "full_lexical_inverse_report_bytes": 8452,
+      "original_note_inverse_sha256": "334012e73906905db32df0120e0bb2b0812a16107714b90551655dfbeb4b7f4e",
+      "bytes_saved": 4196
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twentyfour-fitted-intermediate-column-identities.json",
+        "bytes": 12402,
+        "git_blob_sha": "c27048b6256c51ca7d7387e114d78cd05007d4bb",
+        "sha256": "ec5643dbfac994c6b5e9ee3db560085a8e276c87ffe1bc13e02bdf69ed8b2ebf"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twentyfour-fitted-intermediate-column-identities.json",
+        "name": "2026-11-30-twentyfour-fitted-intermediate-column-identities.json",
+        "bytes": 3480,
+        "sha256": "6e51eec76446be532541c1e0861f3a5bf8629e0918e4266fba91aad3b54085f0",
+        "git_blob_sha": "a52242008aa2e2d37f7d670b9625ffb64220079a"
+      },
+      "actual_completed_main_commit": "fa0c053d3302a68d82cf0eeae002211846779a5a",
+      "actual_parent_commit": "06d41da3d8ade749701b90ec682bce65eaa0896a",
+      "original_commit_title": "Preserve complete fitted and intermediate rows with exact named columns",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 24,
+      "individually_measured_whole_sha256_fields": 48,
+      "full_lexical_inverse_report_bytes": 12402,
+      "original_note_inverse_sha256": "ec5643dbfac994c6b5e9ee3db560085a8e276c87ffe1bc13e02bdf69ed8b2ebf",
+      "bytes_saved": 8922
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twentysix-ended-primary-measurement-complete-identities.json",
+        "bytes": 21898,
+        "git_blob_sha": "4e9cf392ddda28e1b991cd5cf080c5d687b37200",
+        "sha256": "2ca2c9433adbd0044f5a40e7ebb036b777d34c0e53fe3cdedcff925efcf84122"
+      },
+      "new_note": {
+        "role": "same completed administrative format receipt with immutable original before/after objects",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-twentysix-ended-primary-measurement-complete-identities.json",
+        "name": "2026-11-30-twentysix-ended-primary-measurement-complete-identities.json",
+        "bytes": 10658,
+        "sha256": "73c2ef934d0f18fb2879c45fbdc9f6adad5a3b669004c30f418aa36ac60074ea",
+        "git_blob_sha": "a0456fca1ca80de77d7e49713a7847e583faf3cb"
+      },
+      "actual_completed_main_commit": "ec6ced6c2cc9d541cb08b6f3186f533d91b9b7fd",
+      "actual_parent_commit": "36b6423316da369ca41799f319575cdf75504362",
+      "original_commit_title": "Preserve every original measurement and scalar in twenty six ended primary notes",
+      "changed_receipt_member": "rows",
+      "actual_unchanged_scientific_file_pairs": 26,
+      "individually_measured_whole_sha256_fields": 52,
+      "full_lexical_inverse_report_bytes": 21898,
+      "original_note_inverse_sha256": "2ca2c9433adbd0044f5a40e7ebb036b777d34c0e53fe3cdedcff925efcf84122",
+      "bytes_saved": 11240
+    }
+  ],
+  "net_topic_bytes_saved": 171326,
+  "original_file_pairs": 405,
+  "distinct_original_whole_files": 675,
+  "distinct_whole_utf8_file_bytes": 23367977,
+  "scope": "Only the documentary rows (one reports member) of eighteen already committed administrative before/after representation receipts change. For every row the original complete published JSON file was read at both exact historical Git trees, under 100000 bytes each, independently checked against its original whole SHA256 and size. The reader verifies both directory trees and the restored full receipt SHA256, bytes and Git object. Retain all source/parent/measurement/parameter files, their original errors, cancelled/unreturned scope, and every actual scientific record. A path listed in an audit is used read-only for identity and receives no edit.",
+  "current_recovery_programs_checked": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/encode_keyed_measurement_tables.py",
+      "bytes": 1985,
+      "git_blob_sha": "18636b7d5f3424edcab3af4efca5f7c9c8897a38",
+      "sha256": "7b451fd7aec91c80b2b9f442506c0ed63e65687cb89d2718426862b2207c02af",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/encode_recursive_result_tables.py",
+      "bytes": 5531,
+      "git_blob_sha": "86a2a457cbedb2de1aa898f367b51a58fb8ead36",
+      "sha256": "7571778522bcd1970ec2ce72e1a6478928f4fb48bbacf14c44532e7431ef4083",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/guide-row-columns.mjs",
+      "bytes": 5917,
+      "git_blob_sha": "b8e8a28a6ae0c9188ae064a7b269496b685e95e2",
+      "sha256": "50c613e55515e3b1182358824f35a39d639f18588100d44a0ad30432362afdd1",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_fitted_tables.py",
+      "bytes": 3860,
+      "git_blob_sha": "15beba472196a13e9c937ea7e5d4dccd5daa3ee6",
+      "sha256": "080349f826ca3bc20a4f78a57046c8a8e7ee04d9d4f017d9f403796c83bf5a9e",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_guide_rows.py",
+      "bytes": 5052,
+      "git_blob_sha": "886e91dbe9fbebe91917d873e13d420facdd2562",
+      "sha256": "182994d913bfbb383eaeca3b887b202cbec53a226dcfe2b70b86d629b2516702",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_keyed_measurement_tables.py",
+      "bytes": 3855,
+      "git_blob_sha": "571b67e7792c8831368fc5b7bcbfb95497929750",
+      "sha256": "c3e760cfa824e7b08856b8722d8648e751292203ae2ecf5e8bebff0df26d90fe",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_original_request_source_records.py",
+      "bytes": 5922,
+      "git_blob_sha": "8af97c24e0c6b6bab3f85cb470d1e8b6e6c8d14a",
+      "sha256": "4c1aad14ab7865b22656d957fee0ce2c71037ea0123d11753ecd1e755cf350f6",
+      "hits": []
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_recursive_result_tables.py",
+      "bytes": 6217,
+      "git_blob_sha": "ffc0c31dc4b6c611314d5c0f4b0bce7c1cdaf5ba",
+      "sha256": "8445db95ea4a3c2125fa6cd0163ac08f846f57514571a86ed876a6fc87d02013",
+      "hits": []
+    }
+  ],
+  "current_consumer_scope": "All eight restoration/encoding programs actually named by the receipts read the supplied scientific output file, request or explicit pointer arguments; their complete current texts did not reference these receipt filenames. The original frozen Run147, Run148 and Run149 scientific input manifests contain none of these receipt paths.",
+  "live_closures": [
+    {
+      "run": 147,
+      "request": {
+        "role": "request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run147-r1155-finite-geometry-request.json",
+        "name": "run147-r1155-finite-geometry-request.json",
+        "bytes": 18948,
+        "sha256": "c9617ed578b2bc995a5dc14c6ea1a1158f26dd707be7303b5ba0a94342fb9304",
+        "git_blob_sha": "a476a02b1ad8c1375aebf0e1788145a35614bd7a"
+      }
+    },
+    {
+      "run": 148,
+      "request": {
+        "role": "request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run148-r1165-full-cartesian-request.json",
+        "name": "run148-r1165-full-cartesian-request.json",
+        "bytes": 23869,
+        "sha256": "34afe9c327d0468f9f29448d2d30f975c51228bff409d38c047f773e365b427b",
+        "git_blob_sha": "dda395f4591c2172f96429b3d4673777acac9590"
+      }
+    },
+    {
+      "run": 149,
+      "request": {
+        "role": "request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json",
+        "name": "run149-r1180-full-signed-tube-interval-request.json",
+        "bytes": 12344,
+        "sha256": "e100ee9681c8eb805cca08c7134070fd1325154d9f4917bd757d0defedb30347",
+        "git_blob_sha": "15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e"
+      }
+    }
+  ],
+  "first_last_objects_stay_pinned": true
+}
