@@ -1,4 +1,4 @@
-name: 3f95 same initial full-metric nonlinear time continuation
+name: 3f95 actual full initial metric rank and material identity
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code e7e2f7934b96f869cc47fa309ad0fe77d7a139dd HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 4cb34501e48218a65f0844d33079b6e22c31ac8e "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 6af8507bf4077a6e80ae4ab51af053fbc9c1cf07 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -66,23 +66,17 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
-          python -m py_compile "$S/3f95_strong_fixed_prefix_pair.py" "$S/3f95_strong_initial_metric_time_harmonics.py" "$S/3f95_short_temporal_peak_weights.py" "$S/3f95_strong_initial_metric_time_continuation.py"
+          python -m py_compile "$S/3f95_strong_fixed_prefix_pair.py" "$S/3f95_strong_complete_initial_metric_rank.py"
           python -c "import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__); numpy.show_runtime()"
-      - name: Check actual six high-mode jets at all inherited sparse validation sites and the physical convolution
-        run: |
-          set -euo pipefail
-          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_temporal_peak_weights.py"
-          python -u "$S/3f95_strong_initial_metric_time_continuation.py" --fixture
       - name: Reconstruct the same seven physical input files once
         id: prepare
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_strong_fixed_prefix_pair.py" prepare "$RUNNER_TEMP/four-real" "$RUNNER_TEMP/four-real.json" --legacy-source "$RUNNER_TEMP/legacy_curvature.py"
-      - name: Bind the actual initial metric and advance its clamped spacetime position at 32 64 and 96 spans
+      - name: Prove positive definiteness over the complete actual initial bridge and bind both caps and arms
         if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_initial_metric_time_continuation.py" --prefix "$RUNNER_TEMP/four-real.json" --work "$RUNNER_TEMP/time-continuation"
+          python -u "$S/3f95_strong_complete_initial_metric_rank.py" --prefix "$RUNNER_TEMP/four-real.json" --work "$RUNNER_TEMP/initial-rank"
