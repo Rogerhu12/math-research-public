@@ -45,3 +45,7 @@
 本次非FF后立即实际pull --rebase：公开046f60b55d3c8f90c64c252e1d95c1898df5f062（2026-11-30 00:00:18 UTC）、私库8382cd79e7ee9414eeefce2f4ae231ba3ce8a319（2026-11-30 00:00:49 UTC），四README差异空、QUEUE保持；新读点入H后重推。
 
 本次非FF后立即实际pull --rebase：公开afbba3392c67fea324e2217d44240cd204f77e47（2026-11-30 00:01:00 UTC）、私库54294b5ab09ea0d12a74c354d69c9c153c7e6232（2026-11-30 00:01:04 UTC），四README差异空、QUEUE保持；新读点入H后重推。
+
+- 2026-11-30 00:04:07 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：全十六平移中心与原秩二槽的区别已证明；全16中心自相关给16(2−c+[2]⁻¹)(2−c−[2]⁻¹)P_B的单位增广，读的是rank0母B。八个order4中心逐一为零/±原槽/±rank1负扭槽；1/8 Fourier和回母B。没有得到原E=78400v1的二阶非零。 实际pull公开cfa16fe6c14c0a00b05fffc06edfc4c3f58edd22（2026-11-30 00:04:07）、私库2851fefb6da8fd60f10ed72f76bdd2b131457d6c（2026-11-30 00:03:56）；四README差异空、QUEUE保持。
+
+同时订正上条书目作者为 Bullach–Hofer（Doc. Math.28 (2023),369–418）；定理与链接未变。

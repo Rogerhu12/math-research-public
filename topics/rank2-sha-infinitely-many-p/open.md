@@ -233,3 +233,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081：CM−7原水平二阶的任意p幂整精度已证明**：真有限abelian ray行列式与整Smith零行用s_rat，精确LT Coleman在外部有限非分歧层无除群阶；坏全Sha迫所有惯性q及p^b|q−1上的原Θq∈I³，故原二阶矩modp^b零。非单位但不为零modp^b的原矩亦足够；尚未证明存在。 [完整证明](results/R1081-cm7-integral-horizontal.md)。
+
+
+**R1081：全十六平移中心与原秩二槽的区别已证明**：全16中心自相关给16(2−c+[2]⁻¹)(2−c−[2]⁻¹)P_B的单位增广，读的是rank0母B。八个order4中心逐一为零/±原槽/±rank1负扭槽；1/8 Fourier和回母B。没有得到原E=78400v1的二阶非零。 [完整证明](results/R1081-cm7-sixteen-centers.md)。

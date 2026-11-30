@@ -30,4 +30,4 @@ Changing integer representatives in this expression adds multiples of $p^b$. The
 
 ## Sources and prior proved inputs
 
-Burns–Hofer, [Doc. Math. 2023](https://ems.press/content/serial-article-files/28566), §5.2 Theorem 5.5 and Proposition 5.6(a), including the finite-layer base-change diagram (5.6); Loeffler–Zerbes, [arXiv:1108.5954](https://arxiv.org/pdf/1108.5954), §6.4.2 Theorem 6.9. The precise original Fourier normalization is in [R1081](R1081-cm7-inert-rational-modular-symbol-interface.md).
+Bullach–Hofer, [Doc. Math. 2023](https://ems.press/content/serial-article-files/28566), §5.2 Theorem 5.5 and Proposition 5.6(a), including the finite-layer base-change diagram (5.6); Loeffler–Zerbes, [arXiv:1108.5954](https://arxiv.org/pdf/1108.5954), §6.4.2 Theorem 6.9. The precise original Fourier normalization is in [R1081](R1081-cm7-inert-rational-modular-symbol-interface.md).
