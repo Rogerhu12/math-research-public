@@ -1,13 +1,15 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested_at_utc": "2026-11-30 03:29:42 UTC",
-  "source": "7a9391efcd647d9a86639541244cd1a60ec8ae9c",
-  "workflow": "7172c56559ac206ce045b30ec73da2fe52d27efd",
-  "purpose": "Regenerate the registered original pre-d1 fixed metric and physical exterior, then measure and test genuine clamped terminal mean-position directions; no original d1 or Green solve is repeated.",
-  "source_sha256": "9913b699c4da7aeda860a25bf5bf0b5a84a2fa26e7df148cedf7082ecf66feb1",
-  "original_material_target_angles": 181,
+  "requested_at_utc": "2026-11-30 03:39:08 UTC",
+  "source": "0572e1a3c1d26d060536110007ac3dd4758a2a65",
+  "workflow": "ef3edba9fcd10390412829c3af7bb650e0417b4c",
+  "purpose": "Measure actual exterior position directions after binding this runner's own complete target, h24 seed and certified M15 disk. The prior strict registered-fda attempt failed its input gate; no original field identity is inferred.",
+  "mode": "new-literal",
+  "source_sha256": "830a8a7a8740bff3f8f766cf79e18fdd4afa4ff4c54def64332927d5ffd4e213",
   "panels": 240,
   "spans": 192,
+  "original_target_angles": 181,
+  "previous_failed_run": 46347422300,
   "actual_main_run_unchanged": 46337706569,
   "no_artifacts": true
 }
