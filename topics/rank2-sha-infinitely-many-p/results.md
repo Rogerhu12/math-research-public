@@ -296,3 +296,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：一个完整满导 Heegner 点在 p² 内生成整个双循环 moving 点格（2026-11-30）
 
 实际选择 Fr_q=c+p^A Id modp^(A+1)，保持全部旧点除法和真 p 位分裂，并固定每个 a_q 的精确深度 A。完整原 Artin 迹满足 pB=Σ_H a(H)B_H−a(all)P1；每个 cyclic core 原 eigenpoint 的精确首位给 B_H 内容 k=(pL−1)/(p−1)。同一全导 B 除 p^(LA−1+k) 真整，扣其真 base norm 得 B0，随后 p²ker Norm_U/K⊂Zp[G]B0⊂ker Norm_U/K。没有逐角色有理投影或独立归一；商的指数界为 p²。原非core源的因式分解仍继续。 [完整证明](results/R1084-one-complete-bicyclic-heegner-point-generates-moving-lattice.md)。
+
+### R1084：同一旧非 core 循环域的真正二步配对与全 WC 注入（2026-11-30）
+
+在原偶 R 同时保留 H(R)^+=(P,X)、H(R)^−=Z，通过实际两个 Heisenberg 中心控制完整余链，使每个全支持旧 degree-p 方向的 MS 配对 Bχ(P,Z)=0、Bχ(X,Z)为单位。真 A[π²]、split p/389 Kummer、q 的字面零 cocycle 及全部其它局部项均已对齐；MS 左核将 Selπ² 的像压到 kP。真实 0→E→Res_C E→A→0 遂给整个 Weil–Châtelet 群限制核0，允许冻结此旧 C 全 MW 除点后仍保 X 满平移。MR 奇性进一步给 faithful Sel 一 divisible 加两个 π 杀有限因子；不把 divisible 自动当真实点。 [完整证明](results/R1084-genuine-first-bockstein-on-the-old-noncore-cyclic-field.md)。

@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 ed35581be55a5c5c4b684143badf003a26975645；私库 94c8a454b8d245ad06818b306ca4190da64723a2；2026-11-30 16:05:56 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:05:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 dce2bbe365a25a40cffc1641d1cde1258973e5d3；私库 4573097a0eaaa67ccc0746fdd112b5b9a662b748；2026-11-30 16:08:56 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:08:50 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原全周期与真实 D4 源
@@ -46,4 +46,6 @@ API读取（非pull）：公开 ed35581be55a5c5c4b684143badf003a26975645；私�
 [深标wholeSha注入](results/R1084-whole-usual-sha-injects-into-a-deeply-marked-bicyclic-field.md)：三预备块读满S+/P、S−；先冻真C0全MW p^A除点，再相交仿射超平面选最后J0 probes。p^D red u=red N_J0u∈p^A使全上层MW局部0，而原每非零Sha[p]有probe非零，故wholeusual Sha[p∞]注入U_D。D1时divisible同构、T_U=M_U+resT_K；D>1部分惯性角色未付。
 [一个全满导点的整generator](results/R1084-one-complete-bicyclic-heegner-point-generates-moving-lattice.md)：L≡1 modp−1，实际Fr=c+p^A Id精确v_p a_q=A。所有全Artin fibers满足pB=Σ_Ha(H)B_H−a(all)P1。s=pL、k=(s−1)/(p−1)，每真B_H内容恰k；同一归一B*=B/p^(LA−1+k)整，扣真N_GB*/p²得B0。全moving格满足p²kerNorm⊂Zp[G]B0⊂kerNorm，无逐角色独立除p。原F(Z)与跨旧非core因式分解未付。
 
-三代理仅ref-free源，根全审单条推。待审MS旧非core/whole D深层；几何Betti低角、通常p线、136固定群字及实际惯性投影；算术真Shapiro/PT、Kato、wild formal、整Soulé和实际Miller读数。**主目标未完成，继续，不等回复。**
+[旧非core真Bockstein](results/R1084-genuine-first-bockstein-on-the-old-noncore-cyclic-field.md)：在原偶R保(P,X;Z)，全局mu_p杯为边界；两个纯Heisenberg中心使仅q*的Bχ(X,Z)单位、Bχ(P,Z)全0。实际A[π²]及每处Kummer给MS左核image⊂kP，故同一每全支持旧C的wholeWC限制核0，全旧M_C除点可冻而X无深度损失；未推至其合成。faithful Sel仅一divisible和两π杀有限因子，未当MW。
+
+三代理仅ref-free源，根全审单条推。待审whole D深层；几何Betti低角、通常p线、136固定群字及实际惯性投影；算术真Shapiro/PT、Kato、wild formal、整Soulé和实际Miller读数。**主目标未完成，继续，不等回复。**
