@@ -279,15 +279,15 @@ def go(o):
     if o.parent_field:
         parent_x,p_shape,pc,_,_=field_data(o.parent_field)
         parent_sha=F.sha(o.parent_field)
-        if o.expected_parent_field:
-            if (parent_sha,pc)!=(o.expected_parent_field,o.expected_parent_coefficient):
+        if getattr(o,"expected_parent_field",None):
+            if (parent_sha,pc)!=(o.expected_parent_field,getattr(o,"expected_parent_coefficient",None)):
                 raise ValueError("The independently specified physical parent differs")
         elif parent_sha not in (ARCHIVE,"d3e20f1267d0152ed419de4f4a0f5839afbcc180baedb8f3cb187040a95af6be"):
             raise ValueError("An independently recomputed parent needs its archive and coefficient SHA")
         pp=spline_tables(parent_x,p_shape);cg=centers if centers is not None else true_frame(o.frame,nu,True)
         lower=0.
         probes=(.665734693877551,.6722612612612612,.6737552447552447,.6738045977011494)
-        if o.parent_probe_t:
+        if getattr(o,"parent_probe_t",None):
             probes=tuple(dict.fromkeys((*probes,*o.parent_probe_t)))
         measured=[]
         for q in probes:
