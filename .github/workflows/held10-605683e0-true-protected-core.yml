@@ -1,0 +1,31 @@
+name: Held10 true protected material core exact-gap existence bounds
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-true-protected-core.yml'
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Verify current repository rules and physical inputs
+        run: |
+          git fetch --depth=1 --filter=blob:none origin 3a433e3b6753e1e95169ac96832405b1eeae28dd
+          git pull --rebase origin main
+          git diff --exit-code 3a433e3b6753e1e95169ac96832405b1eeae28dd HEAD -- README.md topics/visible-flex-held-10pct/README.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install mpmath==1.3.0
+      - name: Integrate the two rational root bracket endpoints with rigorous midpoint remainder
+        run: python topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/soft_turns/material_gap_bounds.py
