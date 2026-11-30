@@ -475,3 +475,8 @@
 - 4121 canonicalf9fec4e8b8dc782a8714a4bb99084f074fe32e9f，14586B/416行。根全文独立手审原三次P的二阶系数、完整N的D项、P2/NB平方差(16)，并核m−1 PB/EB/D³与m2/7 EB/PC的全部常数/δB系数，数学0。
 - 303ee§1点读核同物理曲线和detK−25600；完整六列的confluent Vandermonde各指数、分块jet除L、有限/无穷混合chart的w^(r(6−r))三角变换及第六个自极化配对逐项核过。有限平方回填与v逆下降保所有nil，未以五列非退化跳步，也未迁uv0条件单位。
 - 4120实际push 33761b66028b4afabf41462e09e0631d3dc9652e；前次真pull/read ca4656140ba42275071721997596941fa9384db0，两README未变。私库20:40:30.890154真pull/read cdfa43f13c98abeffea325d622136f17c984ddb1及QUEUE状态已写HANDOFF。整个半权头ddf8全文224行逐式核过，下一独立结论；单边w单位原模型与K0新源静审继续，无数学运行。
+
+2026-12-01 04:47 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4122 canonicalddf8a2e45b98d9f50355871a5d71f3aab155d73e，6638B/224行，SHA256964f31bd3cb079b4bb8321381679ae0373aa7111197d1dd05aa1d4edae647cf5。根全文独立手核M的完整展开、两低源12/13、实际JB行14、vu与C*的15/16、两次乘法17/18以及最终ordinary单位20；数学0。
+- 最终分母仅旧b/R/ω及非零有理常数，K/L/u*未反；全图1−2c付款不由HB/HC换字母或旧UC0厚面迁来，亦不依赖4118或4120。beafd既刊M原标签逐字点核，无来源替换；全部原K/A²/位置/P/N/mean继续保。
+- 4121实际push a7e891c168d05d267ea8774fe40026b8dff0fd66；该次真pull/read 92f264e6790cd7a5855de1d035fd1d23f334476b，两README未变。K0首执前静态列表快照已修为2dff985d8874c4bbd8ea2e33a64049e2d607473c/input087a8c602f453d04a42c140f24d20fa8646ad114，源仅两处+12字符，未登记/执行旧稿；root当前全文静审，单边w单位和独立四邻2+2原条件纯读继续。

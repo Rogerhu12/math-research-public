@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／真实三mean普通支付另一simple半权头** — [R150-appendix-unit211-marked-cubic-entire-zero-other-simple-half-weight-head-original-three-mean-unit.md](results/R150-appendix-unit211-marked-cubic-entire-zero-other-simple-half-weight-head-original-three-mean-unit.md)。完整未取商多项式身份以旧单位2b²R²ω为目标，付当前HB整Φ0的1−2c，保实际JB/Qg费用和所有nil；无新头逆。纯手证明。
+
 - **unit311／整个单基边图的一阶交边零面** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-entire-first-cross-jet-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-entire-first-cross-jet-zero-ordinary-exclusion.md)。原P2/NB平方覆盖、PB/EB/PC与真实六列恒等式普通闭w0；完整平方提升和4117下降给1∈(I,u,w)及对称式，保原N2自项。纯手证明。
 
 - **unit211／两个实际value mean与整个B迹等于A行值面** — [R150-appendix-unit211-marked-cubic-entire-zero-B-trace-equals-A-row-value-face-original-two-mean-exclusion.md](results/R150-appendix-unit211-marked-cubic-entire-zero-B-trace-equals-A-row-value-face-original-two-mean-exclusion.md)。完整实际恢复差与固定有限差商显示 ordinary 1，支付同一整Φ0原商的x−p；不反全图l−2或外推其它支撑。纯手证明。
