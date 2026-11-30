@@ -319,3 +319,5 @@
 - [R1147](R1147-ten-travelling-bends-spend-meridional-arclength-already-present-in-one-thick-closed-sphere.md) 真实十道预曲宏球、完整算子界与同位置六jet源码。
 
 - [R1150](R1150-a-floating-terminal-frame-lowers-the-whole-metric-error-and-the-original-lip-fails-the-revised-thickness.md) 同初g的浮动末帧完整误差改进与原lip违反新厚度门槛。
+
+- [R1151](R1151-a-two-channel-sphere-with-a-vertical-dwell-and-a-full-signed-normal-tube-above-one-tenth-of-its-initial-diameter.md) 新厚双道球、真实竖直dwell及全相超过.1D₀的有向正常管。
