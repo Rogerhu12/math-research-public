@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通付款／HB0、零均值整图的原梯度头 Lambda 与真实 B 切向** — [R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md](results/R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md)。三mean乘积保全部厚度；完整S3/2迹与真C节点经准确F、模5三重商单位和固定22列adj排整Lambda0；实际P/N一阶jets给tau(gB gBprime)=0。未刊错误尾保历史而不采用，完整HBx0仍未闭。
+
 - **纯完整回填／同 theta 的三真实 polar、权与全部二十七原系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-polar-theta-parameter-and-original-twenty-seven-return.md)。显示全部真实M/Fi/矩与E*误差、delta尺度和同点全27；旧单位Utheta控制原值分母CP9/CH11，实际乘子分母另逐项查。全部位置/排序及未知头保留，无新数学执行或空性结论。
 
 - **实际普通排除／整个 v=p、Delta=0 原面及一般 v−p 单位** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md)；[实际13记录与执行回执](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-metadata.json)。0.113919896秒、exit0，七源gcd为一次且唯一Sx目标整除，NUM/Rat/Quad全15原回乘；保V*0厚度。与4016原Delta关系合成，一般v−p真可逆，P2平方头付款；一般3+2仍开。
