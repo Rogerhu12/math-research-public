@@ -243,3 +243,5 @@
 - [R188：两个实际GLW自然频带的全物理低频泄漏](results/R188-actual-physical-leakage-of-both-GLW-natural-bands.md)：复用完整原源积分/两原输入窗口，任意Laurent remainder有真低频HS费用，两个right加∞<2.633882607；原finite仍须实收，未预授5.5。
 
 - [R191：连续192模末段修正通过四个局部块预算](results/R191-continuous-192-distal-correction-fits-local-four-block-budgets.md)：完整33负格、原15正末格及端残差/signed中心差各付两输入组和两means；四块<6.64e−8，保旧3040起值的局部scope，真root与全中段/∞仍待。
+
+- [R185：原选定正侧分支不再有末端退出](results/R185-actual-selected-positive-continuation-without-a-terminal-exit.md)：仅s=0，完整宽图/六阶紧性与真实physical Gauss核、已知系数joint/未知逐径范数、全非线性和新实际g_b源合收，真Z<5.69e−10；保body/cut两退出、t1和全闭合未付。
