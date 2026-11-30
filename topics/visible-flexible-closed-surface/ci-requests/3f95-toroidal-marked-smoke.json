@@ -1,8 +1,8 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "workflow_commit": "fc849a609bc00c178f82e97b9f9a23aa6e41de6f",
-  "science_commit": "65f70c644c116a5869cd6c54b21a12991a214de3",
-  "purpose": "Test the full 175 by 278 Cartesian tensor Jacobian, its physical adjoint, the normalized three-component finite difference and nonlinear reduction on a reachable fixed metric.",
-  "no_original_field_reconstruction": true,
+  "requested_at_utc": "2026-11-30 08:11:21 UTC",
+  "workflow_commit": "067ac6306d4b3d2f457c66f5933f3714eeda731a",
+  "scientific_source": "9faf083af2ec5de1cb44336d3c6e77fad8068f86",
+  "purpose": "Verify the nonlinear positive stretch and the affine negative stretch on a real two-column nonorthogonal patch and against a global analytic one-column minimum.",
   "no_artifacts": true
 }
