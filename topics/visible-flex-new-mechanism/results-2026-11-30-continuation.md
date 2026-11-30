@@ -659,3 +659,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [两点/八点锚真实完整零新增](notes/2026-11-30-r940b11-completed-two-site-anchor-and-eight-site-anchor-returns.md)：两套9真帧直接接四件全S² H源，新160网，旧已付proposals不重扫。
 
 [真实第66个注册壳](results/R935-nine-accepted-adaptive-cartesian-steps-on-the-registered-shell.md)：57+9/80，各费用/官档，独η.42247、κτ1.07980、法球仍坏，原65/高4独立。
+
+[强弯真103更新](notes/2026-11-30-r938-103-working-changes-on-the-direct-strong-turned-strip.md)后[两上尾长度障碍及释放](results/R938-releasing-the-two-upper-tail-patches-of-the-direct-turned-strip.md)：原71+71补窗接真q/τ.0993；[弱g另加88实返](notes/2026-11-30-r938-88-further-cartesian-updates-and-the-final-supported-ring-comparison.md)独立保留，全部未达全体门。
