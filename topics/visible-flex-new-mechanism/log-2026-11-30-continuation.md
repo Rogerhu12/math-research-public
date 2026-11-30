@@ -37,3 +37,9 @@ F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394ed
 完整证明直接补入[原调和矩论文](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)：两势各自的伴随/共边通量给真矩下界，保带号a(P,p)项，不把离散stationarity当精确；一般C²权的混合二阶余项完整。采用真turn周期和原有理端点定义conforming P1，真实41五件有向核分片积面积/正Hodge平方/源与通量平方/带号交项；RT0两外边界角流0，全部三角面积相符且零未决才可能严格，局部或浮点无排除。原target_cover的area_lower是∫mD、不含2π，R因子已据原定义核对。
 
 [独立实际返回](notes/2026-11-30-r937-one-independent-cartesian-step-from-two-harmonic-area-moments.md)：run46373934862从真41保1XYZ→42/0图更新，不与主43相加；两原物质纬η仍1.041071/1.040525。官档15356213173/54110B/SHA09f04ac7624f1763b35a56384678b47a7f4e88c32c54d8feff71583a84b99d59。科学step17分28秒墙钟，逐算子CPU未记，未重跑补账。
+
+## 2026-11-30｜R938首144高度试的实际类型失败与直接续算
+
+[真实note](notes/2026-11-30-r938-original-vertical-programs-and-the-first-nonzero-physical-trial.md)：run46376159383/job141704047097于07:48:42失败，首非零高度六迹项object→float64相加抛错，0试步测量、0新接受；4292新单位/111.24378097199997独占秒/149.058319722墙秒。完整官档15356607476/708445B/SHA998f07e47522bac90918eb7fa6ef327528ff993c4f32f8cb0d5303ac93208ead保原四壳/两网和首144方向（2080截线、308曲率、300Gram、32球）。
+
+新五件只对真实高度场的t/p/s/m/mt作有限实数binary64边界，六迹形状/有限性逐项查；直接核收此原档的零高度末态、初网/四图和首方向，接第一次非零实际试步。首LP不再求，程序类型错误不排除方向的物理可能性。所有全壳、双PL、宏观/曲率/球原门继续。

@@ -1,0 +1,9 @@
+# The first nonzero vertical trial and the retained polar state
+
+The completed two-bridge height job read the three retained polar updates, recomputed the full original baseline and stored both registered meshes. The four baseline peak relative Gram errors were 3.7358699448543016, 3.744926453620746, 3.7358699448543016 and 3.744926453620746. The maximum principal-curvature and ordered normal-ball ratios were 14.183771907870959 and 11.538903843867859. Its first linear programs produced 2,080 sectional rows, 308 principal-curvature rows, 300 Gram rows and 32 ordered-ball rows. The two first-bridge projection determinants on the working grids had respective sampled minima 0.2089055339880613 and 0.17773401323974314.
+
+The first nonzero candidate reached the addition of the vertical derivatives to the Cartesian six-jet table. An object-valued summand could not be added in place to a float64 array. The job exited before its first trial measurement. It recorded zero new working updates and zero new original whole-shell comparison steps. This failure leaves the physical candidacy of that direction undecided. The original four grids, both complete orbit observations, and all calculated directions are in the finalized artifact.
+
+The archived predecessor records distinguish the three earlier updates. Stage 0 was a working update. Stage 1 at choice 1 passed the original four-grid and two-orbit step comparison, at peak Gram error 4.085820191874802 and lower orbit ratios 7480013/30277707 and 2159823/8655541. Stage 2 improved the working merit. None gives continuous qualification.
+
+Run 46376159383, job 141704047097, head c46816ac9eb1c47c304e12ffb0a40e46f71539f2, completed 2026-11-30 07:48:42 UTC. Its 4,292 new units accounted for 111.24378097199997 exclusive seconds and 149.05831972200002 science wall seconds. Official artifact 15356607476 contains 708445 bytes with SHA256 998f07e47522bac90918eb7fa6ef327528ff993c4f32f8cb0d5303ac93208ead.
