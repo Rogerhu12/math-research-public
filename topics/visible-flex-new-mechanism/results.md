@@ -537,3 +537,7 @@
 ## R935：第三个材料——完整平回翼及全中央曲率控制
 
 完整构造 [R935-a-flat-full-return-and-a-globally-curvature-bounded-short-rotational-material.md](results/R935-a-flat-full-return-and-a-globally-curvature-bounded-short-rotational-material.md)。从原R937零控制真空间体生成单个固定旋转材料，所有径角胞保证逐点短；完整回翼可由真折平面精确实现，中央以同V构造D，|K|≤64。左硬柱邻域严格K<0、右坡K>0，保真两硬端两jet与整球4π曲率积分。公开运行先实际生成有理系数，再在同一材料上做全闭壳真实空间/重标/极分解改形与第三独立网；没有因此授予嵌入、reach或等距可解性。
+
+## R937：真实空间极角/半径分箱的全侧单射判据
+
+完整证明 [R937-local-meridional-projection-directions-on-complete-spatial-rays.md](results/R937-local-meridional-projection-directions-on-complete-spatial-rays.md)。每个真实空间极角扇区与半径区间共享一个正投影斜率，按真实r积分得到单值高度函数；绝不按物质t随意切换。直接接原六步投影所有已过面积和全部pending，判断同一六步实体的完整嵌入。另run46335265441从真七步又接受5个全局空间步，两网η约.8640/.8559，曲率比约.9303/.9971；新十二步的连续几何界另续，不继承六步判据。

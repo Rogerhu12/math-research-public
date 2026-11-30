@@ -1,0 +1,18 @@
+# R937. A complete polar fiber can use different meridional projection directions on one actual moving shell
+
+Let $X(t,p)=(x,y,z)$ be the upper R937 moving surface in its true periodic material angle. Write $r=\sqrt{x^2+y^2}$, $\theta=\arg(x+iy)$, $N=X_t\times X_p$, and $\Theta=xy_p-yx_p$. Suppose $r,z,\Theta>0$ on the compact moving core. Each material parallel winds once about the vertical axis, by continuation from the prescribed hard waist. Thus each fixed physical polar ray meets each parallel exactly once, with $p=p(t,\theta)$. The implicit derivative on that ray satisfies
+$$
+  \frac{dr}{dt}=\frac{r N_z}{\Theta},\qquad
+  \frac{dz}{dt}=-\frac{xN_x+yN_y}{\Theta}.
+$$
+These are the derivatives at fixed physical angle, including the change in the material label.
+
+Partition the physical polar circle into finitely many closed wedges and the nonnegative physical radii into finitely many intervals, the last unbounded. For each wedge and radius interval allow its own positive real number $\lambda$. On every material point mapping to that product require
+$$
+ -(xN_x+yN_y)-\lambda rN_z>0.
+$$
+There is no requirement that neighboring products use the same slope. To prove injectivity, fix an actual angle $\theta$, choose a wedge containing it and let $f(r)$ be the continuous piecewise-linear primitive of the selected slopes in that wedge. On the complete ray, $z(t)-f(r(t))$ is absolutely continuous with positive derivative almost everywhere. At a radial breakpoint either adjacent inequality suffices when the curve passes through it. On a level set of positive measure the derivative of the absolutely continuous $r(t)$ vanishes almost everywhere on that level set, so both slopes give the same derivative. The height is strictly increasing between every two distinct material radii. Its positivity test also forces $N\ne0$. The proof only compares two points after they have the same spatial angle, so no continuity in the choice of slopes across angular wedges is needed.
+
+The unchanged continuation below the lower core is the vertical hard cylinder, on which this height has positive derivative for each ray. On the outer folded disk the slopes must exceed the maximal absolute radial height slope of the folded sheet at fixed true angle; the R937 hard-wing comparison in the constant-slope proof applies to each of the five unchanged positive slopes. The same ordered sweep and reflection then give injectivity of the complete moving part. The separately proved stationary cap separation applies at all phases. This test does not by itself bound the reach between two moving points or the three metric coefficients.
+
+The first public test on the six-accepted shape ended with 15,759 material boxes examined, no exhausted depth leaf and 27,589 pending records for several slopes together. On the complement of the remaining material boxes of a particular slope, that slope already satisfies all its four strict inequalities. For each remaining material box, interval bounds for $(x,y)$ enclose its possible true radial intervals and angular wedges. A point can be in an angular wedge of width less than $\pi$ only if both oriented determinants against the edge rays have the required sign. Remove that slope on every spatial product its box may meet. A slope left on every product proves the full criterion above. The code also retains smaller rectangles on which a failing four-inequality projection has a strictly negative upper bound. Such a rectangle eliminates that specific constant projection, without asserting a self-intersection of the surface. A time limit leaves all unscreened rectangles as possible intersections. The tested six-step spatial coefficients and the previously certified material areas are unchanged.

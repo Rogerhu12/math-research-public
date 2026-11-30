@@ -1,0 +1,88 @@
+{
+  "run": 46335265441,
+  "job": 141574059538,
+  "head": "fdaf974e882e845c4133cd4c631415312aaa097a",
+  "artifact": {
+    "id": 15339798287,
+    "bytes": 58293,
+    "sha256": "e25fb525b97e5b637d3c245fc03b7b2f09c9302fb766dbe3f8aa5ca9e9b329c8"
+  },
+  "summary_sha256": "86056717dbf2649926132f7dc0b0620946dc6988f8ae160346b3daf5213e3987",
+  "source_accepted_steps": 7,
+  "new_accepted_physical_steps": 5,
+  "levels": [
+    {
+      "chosen": [
+        [
+          "peak_and_curvature",
+          true,
+          0.04925318388396227
+        ],
+        [
+          "polar",
+          true,
+          0.25
+        ]
+      ],
+      "final": [
+        {
+          "eta": 0.8751955591443521,
+          "rms": 0.3354243083751133,
+          "ball": 5.118648560564765e-13,
+          "k": 0.9306796348185891,
+          "D": 2.896452091764311,
+          "held": 0.9496700206042311
+        },
+        {
+          "eta": 0.8687180603364923,
+          "rms": 0.35434877213729116,
+          "ball": 1.1022953383399425e-13,
+          "k": 0.9890587230821949,
+          "D": 2.8974233738919324,
+          "held": 0.9495167868827991
+        }
+      ]
+    },
+    {
+      "chosen": [
+        [
+          "polar",
+          true,
+          0.125
+        ],
+        [
+          "peak_and_curvature",
+          true,
+          0.01669770055939089
+        ],
+        [
+          "peak_and_curvature",
+          true,
+          0.03408285574419698
+        ]
+      ],
+      "final": [
+        {
+          "eta": 0.8640337633205735,
+          "rms": 0.3300049648900325,
+          "ball": 5.118960810790441e-13,
+          "k": 0.9302936690897776,
+          "D": 2.8976167041041476,
+          "held": 0.9528420206733057
+        },
+        {
+          "eta": 0.8559409009757601,
+          "rms": 0.3486767277180174,
+          "ball": 1.1023734008963615e-13,
+          "k": 0.9970745403697308,
+          "D": 2.898830961603701,
+          "held": 0.9527084001639017
+        }
+      ]
+    }
+  ],
+  "whole_metric_qualified": false,
+  "continuous_moving_to_moving_reach": false,
+  "embeddedness_certified": false,
+  "scope": "Two full physical observation meshes, actual global compatible Cartesian fields and curvature constraints. The seven-step mixed/held certificate requires a new bound for these five actual field increments. The parallel graph continuation concerns its explicitly unchanged six-step input."
+}
