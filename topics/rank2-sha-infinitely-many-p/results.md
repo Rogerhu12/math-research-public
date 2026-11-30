@@ -233,3 +233,6 @@
 
 
 **R1081：原完整norm循环及真实支撑上的固定非零尖点周期已证明**：同一Γ(F_E)的真Sczech同态读全部u二次权，独立加法与q分布给C₁⁄₈=q(q+1)A*/8、L(gT₂₈₀g⁻¹)=−280A*；A*=−192A₈、A*/(c_Ec_B)∈Q×，Kummer可使此实际权亦为p单位。全部其余u未被消去，仍未证明原S₂非零。 [完整证明](results/R1081-complete-norm-cycle-sczech-parabolic.md)。
+
+
+**R1082：固定13三次背景的完整整theta头已证明**：固定S₃的Artin二阶矩、相对regulator和capitulation界在密度一研究素数上消去整个Std⊗χ₋p类群分量；实际FL切≤1，真最小B/p单生成。保原双边导子、两个有序头与完整R=O[Cp]，A=R[Z]/P，真theta转置为Ann(Z)=R·P(Z)/Z，全部augmentation carry保留；未给收缩和非零。 [完整证明](results/R1082-fixed13-cubic-full-integral-theta-head.md)。

@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21、00:25、00:28实际命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 2bf728ab43fcbea31067cf0872c5bd8a8203658a；私库 9f4b3942f7bed072437a5f3ee78adaaefa3f46d7；2026-11-30 00:42:36 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 b5ef837e18e078e300c56583c8e941035b70791a；私库 93138587b7ad76e59a4c826b646b895fc94d9054；2026-11-30 00:53:05 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：已封闭的多来源入口
 
@@ -30,7 +30,7 @@ API读取（非pull）：公开 2bf728ab43fcbea31067cf0872c5bd8a8203658a；私�
 ## R1082：真三叉、两frame与新固定三次背景
 
 同edge本原重配在所有首腿向量上为零。真projective tripod的完整Euler比det(1−Frq|T0)在regular处为单位，仍为同一原source。两真symplectic-frame给−½Σ(i−j)Iij，全部q轨/θ槽/389双箭头保留；两additive Whittaker坐标保同一个原first coefficient，未证明非零。原−43右属M129=M5单位不替左Θ''与rank-one log本原。
-新方向：固定13的三次ring-class φ，两个真父ψφ与ψφ⁻¹保active ψ²；p≡2 mod3时adjoint的Std⊗χ_−p由固定S₃域控制。geometry正在核相对regulator、密度一类群消失、真实FL切与完整q-diamond整socle，不能把p处晶体分歧方向称无分歧，不能用未经验证的R=T/CM头识别。根找到Balestrieri等arXiv:2505.17940 Cor6.12的固定Artin二阶矩，可经Markov给素数例外o(X/logX)；完整证明尚待发表。
+[固定13三次背景](results/R1082-fixed13-cubic-full-integral-theta-head.md)已根全文复核并发表：相对Reg_F≫logp、固定Artin二阶矩和capitulation有界给密度一的整个U类群消失。真实FL切≤1，p处ramified方向未删；先Dirichlet twist-minimal用DFG，再两个整Gauss/13⁄12新向量映射回原13²。完整R=O[Cp]上A=R[Z]/P，真Mar模块满射与socle P/Z均付，包含X-carry，不给原contract非零。movingκ的Pell单位和两quadratic类群版本正在根审；更换背景后全两头trace须重算。
 
 ## R1083：全局Chow–Heegner比较与固定CM常数
 
