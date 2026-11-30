@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-29T23:43:36.981775+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1bb2e325dbfee7338431218b5bbd0f0beca03852，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T00:32:16.384126+00:00在公共Actions临时partial sparse clone真实git pull --rebase至64b0aaba2e82a065c5d3159e0baa369573933b69，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -31,16 +31,10 @@ root于2026-11-29T23:43:36.981775+00:00在公共Actions临时partial sparse clon
 
 - **125。** source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856已23:02:18Z官方success；18阶段、9冻结+9原g refit、207相21整网齐，3 science exit0。末g flux/balanced/normal=.0535432/.0622700/.0687393。仅normal有限反法弦/II用D上界9.6768482仍得.0300430/.0300678；连续空间与1e−6均未付。原终态13526B/Git9c1d549e41a3e2cc1a86054088d5612e0f4ab212待刊。126/127未跑因各具体域冲突；129/130独立prepared。
 <!--run125-two-height-finite-static-spheres-normal-budget-->125 [实测](notes/run125-two-height-finite-static-spheres-normal-budget-46314558856-1.json) 双README真pull 105959aa7aed8521706521bb63b439b57466096a
-<!--run121-compensated-common-rotation-short-gc-->121 [实测](notes/run121-compensated-common-rotation-short-gc-46285742402-1.json) 双README真pull 5ab08c22b9cc3738eb05212e7813452dd44f79fb
-<!--run121-compensated-common-rotation-long-gc-->121 [实测](notes/run121-compensated-common-rotation-long-gc-46285742402-1.json) 双README真pull 0ee0df70ea8857cc76d9c1c9f409aa22783292f1
-<!--run121-compensated-common-rotation-middle-gc-->121 [实测](notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json) 双README真pull 62b84c534c350567af969a17c3ec0c366d2edc12
-<!--run122-curved-dwell-true-metric-triples-middle-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json) 双README真pull 620adc97c7547c1bd71b2e0152d51bb106bc4cb2
-<!--run122-curved-dwell-true-metric-triples-long-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-long-gc-46287467262-1.json) 双README真pull c91b5f52a38abb276c01b0f28f047c2524b0ebec
 <!--run125-two-height-finite-static-spheres-flux-gate-->125 [实测](notes/run125-two-height-finite-static-spheres-flux-gate-46314558856-1.json) 双README真pull ce4a0297edb72f142514ead6b7ff590ff2b51ed5
 <!--run125-two-height-finite-static-spheres-balanced-disk-->125 [实测](notes/run125-two-height-finite-static-spheres-balanced-disk-46314558856-1.json) 双README真pull 351654850c0f849bcb4817747aece329331a0c93
 
 - **128/132。** 128 source eb072389ea2317712b00db422d63def2e1f55a94/run46321068599/1，四job原科学进行，PID/数值待原note；4家3层60报84网。132本条以最终924d0faf完整交付启动三家，各先原预算重建实际F0后固定其真g0；7新科学模块+全部原donor及原18训练/9冻结+9refit/207相21网，独立phase三维修正、全两rim/II/法球/整网均保。实际run/PID随官方补，未返不当合格。131 prepared；133为R1061自由末slab，旧R1058两exact端正K符号冲突未跑。
-<!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull afeffda278bda0444a0f0244ec97ce2b826f5fd2
 <!--run128-concave-grip-and-cartesian-closed-torus-standard-forward-->128 [实测](notes/run128-concave-grip-and-cartesian-closed-torus-standard-forward-46321068599-1.json) 双README真pull 328f4ba7a1365c743259695742b4ffd407b3d2be
 <!--run128-concave-grip-and-cartesian-closed-torus-enriched-forward-->128 [实测](notes/run128-concave-grip-and-cartesian-closed-torus-enriched-forward-46321068599-1.json) 双README真pull c8fcd4361c3168ec82076836d1f353d246f26b19
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 5e6122ef173cd475f5265219c36ccf7b4cbaaff7

@@ -21,3 +21,5 @@
 - [Run121完整官方终态](../notes/2026-11-29-run121-compensated-common-rotation-official-terminal.json)：12/18全部g失败，9冻结/207相/21网未返，三主退出未知。
 
 - [Run122完整官方终态](../notes/2026-11-29-run122-curved-dwell-true-metric-triples-official-terminal.json)：三完整粗阶段仍全g失败，其余后缀与退出未知。
+
+- [12份R771/R774完整可逆列表示](../notes/2026-11-30-twelve-r771-r774-complete-row-column-identities.json)：全部原字节可恢复，实际核验见同日original-byte-restoration-receipt；科学结论不变。
