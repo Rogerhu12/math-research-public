@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 3a790fed960b9097efa632b69d31d92e3b9cabe2；私库 e5cc6170b1f547d813ac3bb0f2b7d79560b01307；2026-11-30 16:33:29 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:33:26 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 f1bfe4de722c2fc66c6cd3ad99c637204cf6ba6a；私库 648e8988571f38157b3f09d93431077dfea460b0；2026-11-30 16:39:32 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:39:31 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：全物理源的两个主方向
@@ -44,7 +44,7 @@ API读取（非pull）：公开 3a790fed960b9097efa632b69d31d92e3b9cabe2；私�
 固定E389a1/K=√−7、ordinary split nonanomalous/full-image大p，原proper/Pic/c/双389flag/原H标保档。bad usual corank≥4、strict≥3；ordinary rawδ0，SS不能直接用Kim无389分歧。核心格、fullsupport饱和/全惯性匹配、finite strict顶门详上一H。原源或点除法必须是同一旧域、同一全Artin标。
 
 **旧R主线。** [原degree-p MS](results/R1084-genuine-first-bockstein-on-the-old-noncore-cyclic-field.md)与[全深完整D](results/R1084-full-noncore-cyclic-layers-and-the-actual-norm-isogeny.md)：一次保P_m/X_m/Z_m和mu_(p^m)全余链，旧R的H(R,j)=(Z/p^j){P,X,Z}。整D=kerfullNorm、I/x²I=(Z/p^j)[e]/e²，实际全部Kummer使MS image⊂P_j。故同一每fullsupport旧C_j wholeWC限制核0；冻其全MW除点仍X满平移无层损失，**不推广未控合成域**。真实r_i∈{0,1}，u=Σr_i给NM_C=p^jM_K+p^(j−u)ZpP。
-[完整compact格](results/R1084-full-norm-kernel-finite-quotient-and-compact-norm.md)：detx价j给S_D/div=(Z/p^j)²且x杀，真x⁻¹=Dσ/p^j余链给corv=P，socle/Nakayama得T_C=Zp[G]v⊕resT′K。v尚非点。新双末原互反统一所有rawκ_Rℓ同一c_R，旧原B_R下一矩与真实faithful点秩在根审。改用两个mixed中心时radical改Yχ，不得沿用P-radical的wholeWC注入。
+[完整compact格](results/R1084-full-norm-kernel-finite-quotient-and-compact-norm.md)：detx价j给S_D/div=(Z/p^j)²且x杀，真x⁻¹=Dσ/p^j余链给corv=P，socle/Nakayama得T_C=Zp[G]v⊕resT′K。v尚非点。[原双末统一尺度](results/R1084-one-normalization-for-all-genuine-last-prime-heegner-classes.md)：真Uℓ=Fℓ−aℓ配同ζ_n全circle；两处原互反给κ_R=0及每个深ℓ（含非core）κ_Rℓ=c_R{Lℓ(P,Z)X−Lℓ(X,Z)P}，同一c_R单位。单旧C全点除法可匹配，几何仍未证只依旧域。旧B_R下一矩/真实faithful点秩在审。改用两个mixed中心时radical改Yχ，不得沿用P-radical的wholeWC注入。
 
 **双循环已付。** 同U=(Fp)²每p+1方向各自真Q_H core、全非trivfaithful Sha0；深标P型给wholeusualSha注入U_D（D>1未控部分惯性角色），D1 divisible同构。一个全满导原B经共同归一/真base correction得到[整B0](results/R1084-one-complete-bicyclic-heegner-point-generates-moving-lattice.md)，p²kerNorm⊂Zp[G]B0⊂kerNorm，未分角色独立除p。原全source因式分解仍继续。
 
