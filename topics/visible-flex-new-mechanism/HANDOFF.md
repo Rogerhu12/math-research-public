@@ -22,9 +22,7 @@
 
 ## 当前真实计算与继续方向
 
-**R935：同g800ba02b…，96片turn、中央弧长6/5。** 44分H10至46/H12至47/H13至45，40分H14至42；各父沿实返note，不跨支相加。
-
-H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全部参数/费用见各实返notes；均未全门。H19续47，H18续42，分支不相加。
+**R935：同g800ba02b…，96片turn、中央弧长6/5。** 真48(H19/H21)与真43(H18/H20)两支独立，完整父链/原费沿原实返notes，不跨支相加。
 
 [H19实际48](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md)继续；[H21首次48独网](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md) run46475341987/job142047865617因缺replay_scales在0提案处失败，4059新/1231588183468ns；官档15407655099/1804654B/SHAaf61ffa0…。真48独η.89542746/κτ2.4408195/球−.0524403/D3.1729777/宏.8124104。修复源补有限尺度、直接复用已付独网/旧峰/图，未存工作另计。仍以全腰到真折帽完整场及自身非平面三Gram修复继续，不与H22真43相加。
 
@@ -34,7 +32,7 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 **R940B：原g，真9空间3图。** [旧部分账](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)不补未知费；[联合7零步](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)8实试全失宏动，.37料提案未定g、拒绝系数未存。[两袖片真步](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md) run46480009836/job142064457367为+2至9，158821076306ns；官档15406483707/4245013B/SHA3f6d3eec…。独119×269 η.2526861320，峰(.6610169492,.6856379982)，D10.242891829/κτ.874831225/球−1.66537e−9/宏3.17547935，有限过而连续未过。[实际纬圈袖](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)保原g/帽/静集。后继直接重建两组实存袖，10/14邻条SO(3)/位置/相位整圈接合及新峰角窗，与宏动/内球/三Gram同解，末127×281；不把换材料或纯图算空间步。
 
-**R940C：固定宽帽/收腰g，真C16。** [C13父](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md)官档15399491928；[C16实返](notes/R940C-two-spatial-coordinate-updates-and-one-spherical-twist-on-the-thirteen-update-surface.md) run46468127147/job142022342191加2真实XYZ(.075,.075)+1球扭(.032)，累计16空间0图，4272461999587ns；官档15408196371/259938B/SHA36b024e7…。新53033点η.12191381546/峰(.4710144928,4.8813916541)，D9.890451121/κτ1.050295144/球4.107825e−15/宏比.321985990/内伙伴+.465411375。曲率/同g未过，旧上肩峰和新tube峰都保留。全盘Dirichlet/轴心正图七源已刊，从真16求真实R/两角，带正世界图/可移极点/实际曲率修复；三轮后149×307，三Gram/两谱峰/全角球/宏动同体读，纯图另记。
+**R940C：固定宽帽/收腰g，真C16。** [C13父](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md)官档15399491928；[C16实返](notes/R940C-two-spatial-coordinate-updates-and-one-spherical-twist-on-the-thirteen-update-surface.md) run46468127147/job142022342191加2真实XYZ(.075,.075)+1球扭(.032)，累计16空间0图，4272461999587ns；官档15408196371/259938B/SHA36b024e7…。新53033点η.12191381546/峰(.4710144928,4.8813916541)，D9.890451121/κτ1.050295144/球4.107825e−15/宏比.321985990/内伙伴+.465411375。曲率/同g未过，旧上肩峰和新tube峰都保留。全盘Dirichlet/轴心正图七源已刊，从真16求真实R/两角，带正世界图/可移极点/实际曲率修复；三轮后149×307，三Gram/两谱峰/全角球/宏动同体读，纯图另记。[两速度消元](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)用Lie_h与原物理曲率行，后继接全盘真末态。
 
 [独立C10面积步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)和C8旧部分账按各note，不与13相加。正角图的精确面积定理不由有限积分代替；剩余剪切仍开。[全盘双Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)的J零+真球面积给三Gram，整边连续通量比给单射/畸变；有限能量/通量不作连续排除或证书。[轴心全盘](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)给真实帽圆靶、全局正角图/正半径与C²整领，从而全相闭嵌入；薄领的三Gram/曲率及整像宏动仍须真解。沿最新实际父态推进。
 

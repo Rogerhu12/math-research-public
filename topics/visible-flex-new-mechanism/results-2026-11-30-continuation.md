@@ -539,3 +539,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 全盘Dirichlet/轴心正图的完整实际七源已刊，真父C16；[全盘理论](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)与[全相嵌入](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)各保其连续前提，有限实际门另测。
 
 [R938完整初相共同球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已补实际624严格正控制run46483520697及精确gap：finite初D0<2.682正式证成，目标.2682。
+
+[R940C：两材料速度与真实空间步](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)：Lie_h、原物理双曲率、完整有限应力和全盘正图；仍须新实体全门。

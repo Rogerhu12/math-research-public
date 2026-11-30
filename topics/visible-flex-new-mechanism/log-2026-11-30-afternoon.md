@@ -522,3 +522,7 @@ H22完整八件图922dc80e807e76ffb48eadb58407627374563a16直接恢复这一真�
 ## 2026-11-30 18:35:36 UTC｜R938完整初相的实际精确正控制
 
 [固定初相共同球的实际系数返回](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md) run46483520697/job142076877087全部48×13=624控制严格正，30559990新ns；输入primitive SHA55826758…，表SHA2cb093720d9878171bb025988abdc0cd707eda0aa97ac2fb26ad6d8eaa290604。官档15409141793/34713B/SHA104861212e6d349e76a11e004d852aa29ad484cfd1da0c161ea91340430556dd。论文保精确最小gap及同一全闭球面延拓，实际binary初D0<2.682、固定.2682充分门正式已证；未授新时域reach，不重跑旧19端量。
+
+## 2026-11-30 18:40:33 UTC｜R940C原物理标签上的两材料速度消元
+
+[真实空间步中的两材料速度消元](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)严格用实际h的Lie导与固定g白化；三Gram和真实双曲率同一个Schur系统，正罚后保材料列不能改变的残量。完整有限二次应力恒等、C²固定世界法向场、全盘正材料图及混合两迹给出，不用仅C¹的fN作有限C²场。纯图曲率行在原物理标签处为零，新候选须同时看原物理云与反图；有限左零向量不冒连续平衡应力。后继沿正在真实运行的C16全盘返回，不另开旧体副本。open已把已有状态并入各原分支，所有未解条件与旧范围/引用保持。
