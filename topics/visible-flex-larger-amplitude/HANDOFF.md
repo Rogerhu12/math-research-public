@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T21:03:16.686739+00:00在公共Actions临时partial sparse clone真实git pull --rebase至24ee79ea7f2898de59dd9e43b926534ee4c4fe01；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T21:07:29.464946+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b9a7c47e446ab37a028ae1c72d4bbf63a76a7ff2；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE仍为进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；每结论普通CLI推，NFF立即rebase重推。全部科学仅公开Actions；不增fixture/AST/准入，不减任何原预算。先metadata，单件整读<100KB且非binary；题≤200MB，单件<5MB，MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份不可缺；活输入、真父、prepared、唯一未知原件均保。
 
 完成条件仍为同一个连通闭C²嵌入场、全t强C²、一个固定正定g；D=diam整F0，δmat=max_t min_A∈E(3) max_p|Ft(p)−AF0(p)|≥.2D，材料滑移计入且含反射整体刚体扣除，另δE>0；全t reach≥.1D、全域相对Gram≤1e−6；同g/真实参数/全t实际精化到原solver或机器容差、多相整mesh。作者a6af41f5已删H/δhold；旧比值不改名冒新指标。
@@ -41,3 +41,5 @@ R1191–1215各旧候选的精确/近似、局部/全域、C²/C³、原g/已换
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull bb8c1dd71b74544ceafb37eb2bddbbf6db490494
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull b228800d71e41b6b940847abb5aa9e182bd9e77a
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
+
+- **R1222。** 全C²平圆领外不可能紧邻整圈严格负K，任意消失阶/非旋转场均排；proper负度有限逆cover→全锥Legendre极限→真实有限流传−1绕数，与完整校准直线非负绕数矛盾。仅exact，未证C¹,¹极限/ppm；155共同设计允许其余符号，不减预算。

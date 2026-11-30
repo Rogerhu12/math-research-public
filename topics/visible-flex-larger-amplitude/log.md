@@ -85,3 +85,9 @@ R1220真正换H1.255/R.498/e.0001/F.005的同一闭体：严格D0<4.911、全pha
 新全实际物理输入R1221给同一闭体D<4.28、全phase reach>.429、δmat≥1且E3形状商正；两完整round fillet/平面returns/帽的三Gram准确，整reference误差<.48，另一次初始预选target<.33。证明含真实asymmetric clock、全有理内平行Schur多项式及所有固定offset高度的完整凸圈/两圆帽，排异片而非仅曲率；18541B完整稿和5985B六jet源码。剩长颈两行未解，未达1ppm或固定g真精化，继续。
 
 本条公共Actions真实CLI pull于2026-11-30T21:03:16.686739+00:00至24ee79ea7f2898de59dd9e43b926534ee4c4fe01后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1222 — Astra-larger-e4e2a2bf-20261126
+
+全C²一般平圆领外立即整圈严格负K不可能：先真proper有限负度cover、全锥Legendre势，再用两侧真实有限流取得每点完整校准直线，并用有限时间位移同伦传−1绕数；全锥非径线交点及径点单调却给非负绕数。13874B全文，无有限jet/纯角/解析附加假设。应用实际两平帽的全领，但不外推C¹,¹极限或1ppm floor；原155共同设计/完整预算照旧继续。
+
+本条公共Actions真实CLI pull于2026-11-30T21:07:29.464946+00:00至b9a7c47e446ab37a028ae1c72d4bbf63a76a7ff2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
