@@ -227,3 +227,9 @@
 - 同HA0原runit；完整原mean/J_A显示身份付l,j,j−1,k,Γ，得到θ=Cν、Σ/Π/δ²及a/γ公式，保整个p/q首一二次与所有原支持。a,1−a,f,ζ,Δ不倒；反向M1/Q/L给全部原mean，六真实Gram及原germ仍须保。
 - 全加权trace=T0+τ[(f−5d/2)E]且T=τFP−2τFN−2ρP(U)−ρmEZ。完整实际D的五迹含6r及全部交叉项，DT=j²k⁴C²ν²原unit清成总度≤17二元多项式；形式j1值−2ν(2ν−1)^5(2ν+1)^3证明非零，不用于物理除头或重开r0。
 - 真实A最高/二阶源普通恢复ρ*=−PA/UA³、m*=MUA；全部16 P*和11 N*系数逐错误项返回，并保Lm/EZ、固定K、真实六Gram/位置/ruling/尺度。仅完整原模型及必要trace曲线，未称单HA或普通ISP已完；继续a1/a0与其它原面。
+
+2026-11-30 16:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3996初稿971372fa53863936f9beadd3fb9eccff360e4653未刊；root全文328拆行发现gD身份常数头−15误写，直接原PB展开应−21。仅该处改成final9563ee01e55ee977bab4765a1f10f302c5be20b5/9515B/SHA256 d60575a3c77d9349aad49212089eef9a215be518952f8f71c58aee667b12530a，fetch逐字差核；0数学执行。
+- 完整t0是q=r=w=ℓ0，真T1=−2pε保二阶/mean贡献。2=gD(27a+2gD²−6gD−21)−54PB支付gD；b准确误差−2PB/gD直接来自原PB，不依旧误写。
+- 完整NB由(F−x)Z+(1/2−D)M+pD/2+s/4给4NB=2A+vBv+TBT。root逐F/T²/T/常数及v²核，6cA=12cNB+2(P0+PB)Bv−T(HTBv+3cBT)付款T，原EB/4T恢复F，全部恢复差商与原尺度保。
+- 完整15来源保七剩余真值；Gev合同为J2加真实2×2块，I4=(s−2ph,j−vh,k)整cover；P2/3保p²真项，未倒x或任一cover头，未称t0空。继续Δ支撑两头普通cover及七原低式。

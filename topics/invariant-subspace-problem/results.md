@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原恢复／3+2整个t0的两个普通单位、双参数和真实秩覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-two-parameter-original-recovery-and-full-rank-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-two-parameter-original-recovery-and-full-rank-cover.md)：准确t0保非零T1=−2pε；原PB付款3D−2，完整NB矩阵项与P0/PB普通组合付款x+D−1，再EB恢复F。完整15源成为(x,D)和七真实剩余源；Gev合同把I4准确写成(s−2ph,j−vh,k)整cover。未倒x/任意单头，未排空t0；root改正一个常数误写后全稿核毕，0数学执行。
+
 - **完整纯原恢复／单HA全部mean的j/ν两参模型、非零加权迹曲线与完整27系数回填** — [R150-appendix-unit211-single-A-residual-entire-means-two-parameter-recovery-and-nonzero-original-trace-curve.md](results/R150-appendix-unit211-single-A-residual-entire-means-two-parameter-recovery-and-nonzero-original-trace-curve.md)：同固定K/e2精确二重ruling，3987后r原单位；原mean显示身份逐次付真实头并保全部二次根，反向恢复全部mean。完整五迹形成付分母DT的非零二元必要多项式，保真正Gram/位置/germ；原A两源恢复ρ/m，再双向回填全16最高/11二阶、真实zero mean及六Gram。a/1−a/f等未倒，不把必要曲线当原图排除。0数学执行。
 
 - **完整实际返回／三邻u0分歧整E8上的首一位置二次与全部保留块** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-E8-two-row-first-entire-monic-position-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-E8-two-row-first-entire-monic-position-quadratic.md)：3988唯一FIRST用完整原两行、110矩阵零式、8ρ/E普通桥、7常数逆、13真实分母及全CRT，返回整个degree8常数块上的首一ω二次。指定h²的16项余式非零，闭块为0；完整K8[ω]/δ是自由秩16必要位置环境，η/原尺度/全部critical条件未删，不宣称原图有限或空。运行所有目标已返回，无本次冻结尾；整合0新数学执行。
