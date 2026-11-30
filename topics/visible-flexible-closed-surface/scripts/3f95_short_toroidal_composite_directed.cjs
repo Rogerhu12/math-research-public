@@ -4,8 +4,9 @@ const K=require('./3f95_short_toroidal_arch_bounds.cjs'),P=require('./3f95_short
 const F=require('./3f95_short_toroidal_fitted_bounds.cjs'),C=require('./3f95_short_toroidal_correlated_gram.cjs');
 const R=require('./3f95_short_toroidal_curvature_residual.cjs'),N=require('./3f95_short_toroidal_donor_jets.cjs'),A=require('./3f95_short_toroidal_composite_jets.cjs');
 const shared=require('./3f95_short_toroidal_shared_row.cjs');
-const [mp,fp,cp,work,mode='pilot',nl='5',nr='320',na='512',goalText='.001',capText='16384',priorWork,priorSHA]=process.argv.slice(2);
-if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|cachecheck|pilot|geometry|metric|both [levels radial angular gram-limit max-angular [prior-work prior-final-sha256]]');
+const [mp,fp,cp,work,mode='pilot',nl='5',nr='320',na='512',goalText='.001',capText='16384',supportFile,supportSHA]=process.argv.slice(2);
+const priorWork=mode==='currentpoint'?null:supportFile,priorSHA=mode==='currentpoint'?null:supportSHA;
+if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|cachecheck|currentpoint|pilot|geometry|metric|both [levels radial angular gram-limit max-angular [prior-work prior-final-sha256]]');
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex'),read=p=>fs.readFileSync(p);
 const mb=read(mp),fb=read(fp),cb=read(cp),man=JSON.parse(mb),base=JSON.parse(fb),full=JSON.parse(cb),bytes=read(path.join(path.dirname(mp),man.payload_file));
 const binary=x=>{const b=Buffer.alloc(x.length*8);x.forEach((v,j)=>b.writeDoubleLE(v,8*j));return b};
@@ -17,7 +18,7 @@ if(hash(mb)!=='7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e'
  base.phys.cut!==.7292||base.phys.length!==1.4679531693636219||base.phys.fraction!==.44||base.phys.rate!==.6||base.phys.threshold!==12||base.phys.width!==.0001)
  throw Error('Incorrect complete physical or frozen target provenance');
 const levels=Number(nl),start=Number(nr),angles=Number(na),goal=Number(goalText),cap=Number(capText);
-if(!['oracle','cachecheck','pilot','geometry','metric','both'].includes(mode)||!Number.isInteger(levels)||levels<1||levels>10||start<32||!Number.isInteger(start)||
+if(!['oracle','cachecheck','currentpoint','pilot','geometry','metric','both'].includes(mode)||!Number.isInteger(levels)||levels<1||levels>10||start<32||!Number.isInteger(start)||
  !Number.isInteger(angles)||angles<512||(angles&(angles-1))||!Number.isInteger(cap)||cap<angles||cap>32768||(cap&(cap-1))||!(goal>0))throw Error('Invalid physical coverage options');
 const sj=man.s.findIndex((r,i)=>r<=base.phys.cut&&man.s[i+1]>base.phys.cut),raw=man.s.slice(sj,sj+2);
 const get=(i,a,x,k)=>bytes.readDoubleLE(8*(i*8649+(3*a+x)*961+k));
@@ -28,6 +29,7 @@ const passes=b=>b.every(Number.isFinite)&&b[0]>.015&&b[1]>.115&&b[2]>.348&&b[3]>
 const identity={field:full.actual,coefficient:full.final_coefficient,target:full.target,donor:full.donor,base:hash(fb),packet:hash(cb),native:full.native,local:full.local,
  charts:full.chart.map(x=>x.field),source:hash(read(__filename)),modules:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','curvature_residual','donor_jets','composite_jets','shared_row'].map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),
  mode,start,angles,goal,cap};
+if(mode==='currentpoint')identity.suggestion_sha256=supportSHA;
 let prior=null;
 if(priorWork||priorSHA){
  if(mode!=='geometry'||!priorWork||!/^[a-f0-9]{64}$/.test(priorSHA)||path.resolve(priorWork)===path.resolve(work))
@@ -70,6 +72,24 @@ function oracle(){
  return out;
 }
 const chk=prior?prior.oracle:oracle();if(mode==='oracle')process.exit(0);
+if(mode==='currentpoint'){
+ if(!supportFile||!/^[a-f0-9]{64}$/.test(supportSHA)||start!==8192||angles!==4096)
+  throw Error('Expected the actual parent site file and its SHA-256 on the registered point mesh');
+ const sb=read(supportFile),sites=JSON.parse(sb);
+ if(hash(sb)!==supportSHA||sites.field!==full.actual||sites.target!==full.target||sites.coefficient!==full.final_coefficient||
+    !Array.isArray(sites.sites)||sites.sites.length!==6||sites.sites.some(z=>!(z.gram>=0)||!Array.isArray(z.at)||z.at.length!==2||
+      !z.at.every(Number.isFinite))||Math.max(...sites.sites.map(z=>z.gram))!==sites.peak)
+  throw Error('The actual composite position differs from its six original physical observers');
+ const lower=require('./3f95_short_toroidal_current_point.cjs').lower;
+ const witness=lower(K,make,base,start,angles,sites.sites.map(z=>z.at[0]));
+ const receipt={stage:'true_current_composite_parent_point',target:full.target,reference:full.reference,field:full.actual,
+  coefficient:full.final_coefficient,packet:hash(cb),fitted:hash(fb),site_source:supportSHA,stage_receipt:sites.stage_receipt,
+  physical_receipt:sites.terminal_receipt,parent_sampled_maximum:sites.peak,witness,oracle:chk,
+  source:hash(read(__filename)),kernel:hash(read(require.resolve('./3f95_short_toroidal_current_point.cjs')))};
+ const result=JSON.stringify(receipt)+'\n',out=path.join(work,'point.json');
+ if(fs.existsSync(out)&&read(out).toString()!==result)throw Error('A different actual parent witness already exists');
+ fs.writeFileSync(out,result);console.log(JSON.stringify({...receipt,receipt:hash(result)}));process.exit(0);
+}
 if(mode==='cachecheck'){
  const nt=1280,nu=1024,rows=[3,94,615];
  const result=shared.compare(K,C,base,make,nt,nu,rows,R.sylvester);
