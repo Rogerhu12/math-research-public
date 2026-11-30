@@ -51,9 +51,9 @@ jobs:
           numerics/bin/python -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
           node --version
           cd public
-          git fetch --filter=blob:none --depth=1 origin eaa4904f58a86d3cca107062b806287b3bd8abe8
-          git show eaa4904f58a86d3cca107062b806287b3bd8abe8:topics/visible-flexible-closed-surface/scripts/3f95_root_spatial_shear_initial_metric.py > topics/visible-flexible-closed-surface/scripts/3f95_root_spatial_shear_initial_metric.py
-          git show eaa4904f58a86d3cca107062b806287b3bd8abe8:topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py > topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py
+          git fetch --filter=blob:none --depth=1 origin 153e3e267364dd389d550fb096c00169ec3ca045
+          git show 153e3e267364dd389d550fb096c00169ec3ca045:topics/visible-flexible-closed-surface/scripts/3f95_root_spatial_shear_initial_metric.py > topics/visible-flexible-closed-surface/scripts/3f95_root_spatial_shear_initial_metric.py
+          git show 153e3e267364dd389d550fb096c00169ec3ca045:topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py > topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py
           git fetch --filter=blob:none --depth=1 origin 6d7145d51415363c6152629fad8f4ce5e964e25c
           git show 6d7145d51415363c6152629fad8f4ce5e964e25c:topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs > topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs
           git show 6d7145d51415363c6152629fad8f4ce5e964e25c:topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs > topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs
@@ -61,6 +61,11 @@ jobs:
           for source in 3f95_r262_spatial_wing_jet_table.cjs 3f95_r262_spatial_wing_analytic_jets.cjs 3f95_strong_packet_strip.cjs 3f95_strong_unequal_packet_cooriented_first_moment.cjs 3f95_strong_unequal_packet_fourth.cjs; do
             git show 56663882b101566dc1d85aacf8f388a33b3f6d5a:topics/visible-flexible-closed-surface/scripts/"$source" > topics/visible-flexible-closed-surface/scripts/"$source"
           done
+          git fetch --filter=blob:none --depth=1 origin 2638b8bfc0879cc4c7ed13b56e747be543ad5042
+          for source in 3f95_r262_spatial_wing_closed_knots.cjs 3f95_r262_unequal_grip_preserved_strip.cjs; do
+            git show 2638b8bfc0879cc4c7ed13b56e747be543ad5042:topics/visible-flexible-closed-surface/scripts/"$source" > topics/visible-flexible-closed-surface/scripts/"$source"
+          done
+          node topics/visible-flexible-closed-surface/scripts/3f95_r262_spatial_wing_closed_knots.cjs --fixture
           sha256sum topics/visible-flexible-closed-surface/scripts/3f95_root_spatial_shear_initial_metric.py topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs
           ../numerics/bin/python -m py_compile topics/visible-flexible-closed-surface/scripts/3f95_root_spatial_shear_initial_metric.py
       - name: Two actual full XYZ updates on the fixed initial metric
