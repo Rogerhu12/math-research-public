@@ -151,3 +151,5 @@
 - 2026-11-30 23:42:56 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字审−55全class/genus输入、短AFE严格正下界、Tunnell原文p325计数及p329平方公式、Gross–Zagier全trace归一；真β的两个middle值及degree16成本、Frob平方全eJ[p]和独立Kummer域、两次完整Tate读数与4H′指数均已核。 发表前两库真实pull --rebase成功：公开f09c031fd2aed2b69cf3ed4be646ab723d682ae4（2026-11-30 23:42:51 UTC）、私库cf97024b8a3bdeae41e40d1efb3cbd264bf14067（2026-11-30 23:42:56 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 23:43:10 UTC｜推送非快进后立即两库真pull --rebase：公开b5d652061985addb8a0a919efce6baa974a96b4e（2026-11-30 23:43:06 UTC）、私库c269d5e93d6fe57455a99f35420a6ff568542b12（2026-11-30 23:43:10 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 23:46:17 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字根审两short方向的实际finite像长度M+d、切换后π-socle的所有地方反射、同一ℓ检测primitive点；缺面全部按实际|R|付Euler精度后才提π^|R|，并明算normvar c作用及(p/π)e=p−N以保原符号。 发表前两库真实pull --rebase成功：公开31cbc72f045981d1cbd0d44de5e0acbe640d250e（2026-11-30 23:46:11 UTC）、私库915d57c0a2600bfc0e55d25155045f2ed9c2132d（2026-11-30 23:46:16 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

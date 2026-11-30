@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:43:06 UTC，main b5d652061985addb8a0a919efce6baa974a96b4e。
-私库：2026-11-30 23:43:10 UTC，main c269d5e93d6fe57455a99f35420a6ff568542b12。
+公开：2026-11-30 23:46:11 UTC，main 31cbc72f045981d1cbd0d44de5e0acbe640d250e。
+私库：2026-11-30 23:46:16 UTC，main 915d57c0a2600bfc0e55d25155045f2ed9c2132d。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -59,3 +59,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 ## 本轮已核并逐条发表
 
 - 已证[两完整CM有限周期](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)：固定−55完整属包、实际四分之一平移β与原−7包给kerN²内真实有限Tate测试点U；Λ0=[NU,D−]为本原p次根，原−959完整属读数Λ=[U,4YDη]=Λ0^(4H′)。原p射线另加χ−11(p)=−，保所有Pic标及剩余域norm；本原性仅属于比较分母，无无限p分子非零宣称。
+
+- 已证[exact-faithful-index](results/R1084-exact-faithful-heegner-index-and-primitive-full-binomial-value.md)：实际H=A⊕(O/π^d)^2且M>|R|+d时，完整Wχ的精确π阶为|R|+d；同一新core处两finite方向给strict长d，切换群循环，真FS及同一primitive点检测给等式。d+1≤p−1时原全binomial系数P_d modp真实非零，含完整c标架与对角p/π比较。
