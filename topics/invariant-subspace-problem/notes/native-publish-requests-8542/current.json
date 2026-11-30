@@ -1,31 +1,47 @@
 {
-  "number": 3949,
-  "message": "ISP 3949: return true N1 linear source and monic single mean cubic for whole four plus one",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-N1-EB-cubic-3949-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-N1-EB-cubic-3949-8542.md",
+  "number": 3950,
+  "message": "ISP 3950: preregister first complete C22 fields with whole eight dimensional algebra and original multiplicities",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-c-zero-C22-whole-fields-first-3950-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-c-zero-C22-whole-fields-first-3950-8542.md",
+  "archiveResults": "notes/2026-11-30-results-before-c-zero-C22-whole-fields-first-3950-8542.md",
+  "archiveLog": "notes/2026-11-30-log-before-c-zero-C22-whole-fields-first-3950-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；3948实返h0全6域闭，待单列结果。3949[4+1真N1/EB](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)：N1对w线性，EB旧unit头首一三次；头零留整J3及w根，未闭。c0C22全域静读已完，真H七值/e2/9维续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；3948实返h0全6域闭。3950[c0C22全域FIRST](notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md)0次登记：完整4×2、12/96原列、同S8/原重数，120s/1GiB。4+1真N1/EB已刊，真H七值/e2/9维与一般u0续。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5单5已闭，余六分拆；4+1整p0/q0已闭，七源完整恢复x,z,w。3949[真N1线性与EB首一三次](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)给𝓝=[A²/x+(5−g)z]w+K2z²−K0z；线性头零仅推出整J3=49x³−42x²+28x−10及z恢复，所有EB三根和其它原条件保留，未反此头。新整9维15原值静备，另六分拆/跨型全程未冒称完成。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；整Xi0/Y0已闭，全非零差仍开；3948实返h0六域全闭（原重数7,4,18,3,3,1），一般u0仍开。3950[c0C22全部QQ因子域FIRST](notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md)先0次登记，整个alpha4×b2厚度、12原源/96列、同S8固定目标、每域实际NUM/DEN/phi与原重数拼合。真H七值/e2两端新5源及hunit一般u0继续。"
     ]
   ],
-  "indexEntry": "- **纯原式推进／全单位4+1真N1线性与EB旧单位头首一三次** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)：同七源恢复后𝓝=[A²/x+(5−g)z]w+K2z²−K0z，完整六系数逐式返回；线性头零普通给J3=49x³−42x²+28x−10，并只在此面付5−g、恢复z。EB最高w³系数(2x−1)/z是旧unit，全部三次可首一；保全部根/其它原条件/尺度与原误差，不把新头当unit，不称空。纯证明0程序。",
+  "indexEntry": "- **新FIRST登记／三邻c0 C22全部QQ因子域与整个八维厚度** — [输入](notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md)、[源码](notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542.py)：源64680B/SHAfc6af665，输入14424B/SHA18d4a685；root已全静读，数学0次。120s/1GiB内自含已成C22必要参数，再完整分解保原重数；每域全12/96原列、首一alpha4×b2、唯一S8和实际模数/分母回返，全部原误差及未解因子幂保，不预报成功。",
   "logLines": [
-    "3949完整纯稿a827258b，7973B/SHA6a1f1200，root全文及原N1 polar、全六系数、EB最高头和J3普通组合逐式手核，0程序。",
-    "真𝓝=Hline*w+K2*z²−K0*z，K0=x(7x²+1)/(3x−1)，K2=(4g²−5g−5)/A；所有同七恢复误差按有限差商普通回填。",
-    "Hline[(5−g)w+K2z]−(5−g)𝓝=zxJ3/[(3x−1)(2x−1)]；Hline0留整个J3，不预付头；仅该面付5−g并恢复z。",
-    "EB/u²完整原单点mean的w³头(2x−1)/z已付，故同一完整w三次首一；全其它原条件保，普通ISP与一般4+1仍开。"
+    "3950首次登记c0C22整域source565fa12a/input6bfb5dfb；root读完必要前缀全文差异及完整554行新尾/全部输入，0import/AST/pilot。",
+    "全QQ分解及原重数，全部完整Kphi[alpha,b]/(qa,qb)八维，12真NUM/DEN、96基变换与实际phi商先返；不得借旧泛beta主元或alpha/b norm逆。",
+    "每域唯一定S8，全96固定扫描；实际12原标签+phi普通基式后按原幂有限差商与全部已闭积，再和旧Kold*C22*S8身份拼回，未解保持原幂。",
+    "120s/1GiB/外135含所有必要输入/定义/新字段与回返；仅元数据。I/L按体积归档保全历史，普通ISP及一般u0仍开放。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md",
-      "blob": "a827258be15b32503976392cc31c7ace6494970d"
+      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542.py",
+      "blob": "565fa12ac609be4a18a76454174c038469cd6669"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md",
+      "blob": "6bfb5dfb1bc65818a4f92ebdb418b6128a909429"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-c-zero-C22-whole-fields-first-request-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-u-c-zero-C22-whole-eight-fields-3950-first\",\n  \"source\": \"r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542.py\",\n  \"input\": \"r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md\",\n  \"sourceBlob\": \"565fa12ac609be4a18a76454174c038469cd6669\",\n  \"sourceBytes\": 64680,\n  \"sourceSha256\": \"fc6af665825109e5a297c9d2062cce7b7ff9bc9e98ce6d6e20d9060d1e0a0ede\",\n  \"inputBlob\": \"6bfb5dfb1bc65818a4f92ebdb418b6128a909429\",\n  \"inputBytes\": 14424,\n  \"inputSha256\": \"18d4a68546bbc6f42db32a00be4e100fcc1bb1b984d739703347f25a98a15378\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"necessaryInput\": {\n    \"runId\": \"46354857929\",\n    \"jobId\": \"141636480126\",\n    \"degree\": 22,\n    \"terms\": 23,\n    \"sha256\": \"134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817\",\n    \"onlyGeneratedAsNecessaryInputInsideSingleNewBudget\": true\n  },\n  \"scope\": \"entire original u=c=0 face through every C22 constant field and original multiplicity\",\n  \"coefficientAlgebra\": \"QQ[beta]/(phi)[alpha,b]/(qalpha,qb), monic quartic times monic quadratic\",\n  \"fixedAlgebraDimension\": 8,\n  \"fixedOriginalSources\": 12,\n  \"fixedOriginalColumns\": 96,\n  \"fixedPerFieldSupportPower\": 8,\n  \"entireFactorizationAndOriginalMultiplicities\": true,\n  \"allActualOriginalDenominatorsAndFactorCofactorsRequired\": true,\n  \"unknownFactorsRetainOriginalPowers\": true,\n  \"noNormOrAlphaBPolynomialInverse\": true,\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsDefinitionsNecessaryInputAndWholeReturnsIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542",
+    "invocation": "ISP-8542-20261130-u-c-zero-C22-whole-eight-fields-3950-first",
+    "sourceSha256": "fc6af665825109e5a297c9d2062cce7b7ff9bc9e98ce6d6e20d9060d1e0a0ede",
+    "inputSha256": "18d4a68546bbc6f42db32a00be4e100fcc1bb1b984d739703347f25a98a15378"
+  }
 }
