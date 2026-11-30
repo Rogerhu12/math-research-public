@@ -40,7 +40,7 @@ def bernstein_range(c):
     a=[sum((c[j]*v(Q(math.comb(i,j),math.comb(n,j))) for j in range(i+1)),v(0)) for i in range(n+1)]
     return iv.mpf([min(low(x) for x in a),max(high(x) for x in a)])
 def unite(xs):return iv.mpf([min(low(x) for x in xs),max(high(x) for x in xs)])
-def norm2(xs):return high(iv.sqrt(sum((x*x for x in xs),v(0))))
+def norm2(xs):return high(iv.sqrt(sum((x**2 for x in xs),v(0))))
 
 
 class Phase:
