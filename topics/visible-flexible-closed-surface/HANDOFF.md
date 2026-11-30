@@ -44,9 +44,9 @@ run46512279736/job142178476605@132e86e5首次真实24/9/3→48/13/5，5472→233
 
 ## 4. 规则同步与宿主
 
-最新规则核对：2026-11-30 22:13 UTC，recovery公开runner真实公pull/rebase 92e933013c97ab68b55c614bf32f97054c8d5bf6；私成功pull c4035897330522e47176a64ae5c49d36f48e33ca。三README blob无差异；只记录被授权的本题状态和读取身份。
+最新规则核对：2026-11-30 22:24 UTC，公开runner实际公pull/rebase 90d518cebfc1552b1e4245458d2966b12f2b95a5；私成功pull c3b179818678de77f4b36492e18622654a9634f0。三README blob无差异；run46526769290，私仓输出已捕获。
 
-已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核，只读变化照做；双仓至少每小时，下一≤23:13 UTC。21:59 API再核三blob未变，这不是literal pull。非FF立即pull --rebase再推至成功。
+已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核，只读变化照做；双仓至少每小时，下一≤23:19 UTC。21:59 API再核三blob未变，这不是literal pull。非FF立即pull --rebase再推至成功。
 
 21:58执行器实际transport disconnected，用户环境明确unavailable；最后大H/note写命令根本未执行。现在仅按根§8用API保小原文，恢复即回正常Git、pull/rebase核规。令牌只临时CLI环境，不写文件/提交。
 
