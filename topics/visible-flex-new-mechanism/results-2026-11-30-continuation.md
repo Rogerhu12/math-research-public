@@ -193,3 +193,5 @@
 - [R937同点有限指定两基本形式](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)：单标量×固定环境仿射场精确实现任意正度量与对称二形；原形算子四次根与无条件切投影构造均给完整证明，整体误差及reach另解。
 
 - [R935/R937原静盘在0.1D下的排除与短turn闭圈障碍](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)：静隆起本身排全部容差；解析短turn独立排精确根，真实96片表适用条件由附公开有向核求。
+
+- [R938宽rim、静肩与两个原缓冲度量在0.1D下的排除](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)：给一般两端法向/全径下界；旧静肩排任何容差，保原rim时两旧活动g各无精确根，需明确新完整输入。

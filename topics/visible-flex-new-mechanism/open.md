@@ -30,17 +30,13 @@
 
 所有候选保原5网/9相位、原真有向曲率/两序球和正确Registered反标；纯登记保每相整像，空间变化仍需整像与reach验证。真41的[部分调和后验](notes/2026-11-30-r937-harmonic-moments-and-partial-flux-enclosures-on-the-41-step-shape.md)仅12/1458根、1446未请求，strict_exclusion=null，不排任何登记或新形，无须重跑旧41补账。独立36及其坏纬/径拟合、旧34与28容量/Thomson结论仅属原物理形，见原notes，不转授当前两支。
 
-### R938：两缓冲g，真实双桥与独立XYZ
+### R938：新的厚静体、硬圈布局与活动度量
 
-固定ID R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1；L1=47/40、L2=13/20、γ=.08、b=1，真硬D/U/A和脉冲两矩不改。原R924两桥已排精确等距，非有限1e−6排除；此前90、432、紧支/SOC、144及首极图的各次接受/拒绝与费用均见既有notes，不重复。
+新[0.1D完整排除](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)给出三项：旧静肩法曲率半径<.130而D/10>.26398，直接排任何容差；任何闭壳保原水平宽rim真切迹，都有D≥2R_b+2τ，τ=D/10>.3299；两个旧缓冲度量分别有K>10与|K|>11，违必要|K|≤τ⁻²<9.2，因此更换静体而保两旧活动g仍无精确根。一般两端切投影的直径下界也在正文完整证明，不借旧网格直径。
 
-固定原水平图的任意高度已由[真解析标上的严格误差>1/2](results/R938-an-outward-height-independent-strain-on-the-retained-first-bridge.md)排除；旧144高度已普通取消。最后原件保存3工作步/0whole、21053单位/732.7214714589966独占秒，取消间隙费用未知，见[最后保存状态](notes/2026-11-30-r938-last-saved-state-of-the-cancelled-vertical-search.md)。只读取原档，不续该族。新[完整圈长应用证明](results/R938-a-retained-planar-latitude-too-long-for-every-angular-registration.md)已由run46386195179的128有向弦多边形给出Lxy/(2πD)>53/50，连任意正角钟/任意高度但保原水平纬线像的扩大族也已排。该障碍不能迁给可变水平P；继续真正改变水平纬线。
+旧180XYZ+62投影的run46384974017自然四stage、0新增work/0whole，22995新单位/1135.500037215独占秒，原两网η约6.19，见[实际返回](notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md)。旧首桥的全径正容量和角G=D²是原开桥的完整正结论；它不关闭全壳问题，不能直接迁给新的硬端/度量。规则变化前暂存的9件旧外壳姿态版未推main，不启动。
 
-原共投影有限锥已完整3192盒/1756正叶、0未决；右边界64/64严格正，原共投影凸域条件已付。两次接口错误后，[真实双桥62](notes/2026-11-30-r938-a-retained-two-bridge-horizontal-step-and-remaining-curvature.md) run46380000924自然得1工作步/0whole，档15360490042；24645新单位/1023.170372独占秒。四η约6.19，首桥密径κτ约230、第二桥约25.38，原最坏物理门97.318，仍未过。
-
-当前run46384974017从这份真实保留态交替180独立XYZ与62投影方向；宽/局部C²径支持覆盖实际坏点，全部原四网、两完整轨道及真六迹继续。宏观条件对每个真实源点和相位检查所有目标三角三顶点及所有直径对，非线性候选重新构造并给整数舍入界。[完整宏观门](results/R938-finite-height-changes-against-every-opposing-triangle-and-every-diameter-pair.md)已刊；双序PL到光滑的误差和实际reach仍须付清。
-
-独立XYZ会改变桥的正投影/图性，不能继承旧桥嵌入或共投影球结论；未变锥和边界继续复用原证。零水平控基场的1/47下伸长只属原场，共投影跨片双序球的积分/L01充分界也须由当前真实数据满足。新[完整首桥归一化构造](results/R938-vertical-length-normalization-and-a-regular-entire-first-bridge.md)的全径容量现已由run46389398714实际证成：h=1/8，w=v/32+31v^10/32，334次区间访问完整覆盖原径区间。两统一正下界和[完整首桥角等距推论](results/R938-a-complete-angular-isometric-first-bridge-for-the-measured-two-buffer-metric.md)已刊，给出同一原g的解析G=D²、正水平嵌入及真两端硬开领六迹。接下来将该明确新物理输入连接真实第二桥，逐圈空间旋转/平移保解析G并修正E/F；192样本/Jackson90的有限实现还需在原两网实测自身G误差，整壳reach与宏观独立验证。
+当前设计更厚静体（候选S=.4、缩短原深带）并调整硬rim/短锥相对位姿，活动第一/二及第三连接段需要新的真实长度、端姿或度量，全部另立完整固定g标识。选择时联合约束整F0直径与实际τ≥.1D，再求三Gram、全时reach和整像δhold≥.3D；保两端二jet、解析正角归一及全对面面片工具须按新输入核条件，旧全g不续。
 
 ### 其他已启动与保留输入
 

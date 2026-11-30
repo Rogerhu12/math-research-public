@@ -171,3 +171,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 ## 2026-11-30 09:46:27 UTC｜新0.1D的静盘/短turn障碍及原G/F自然结果
 
 [results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)给出对全部R935/R937原固定隆起的严格几何排除，及对原解析短turn的独立闭圈障碍；有限5c34表条件不提前宣称已付。公开小核读取真实96片binary Bernstein控制，计整turn/平端弧长、真正K、小D_s与cos下界，输出规范JSON及SHA；已补partial clone和实际binary静盘常数，不作本地科学。[notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md](notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md)保G43 1空间接受/1599135新/3125001412672ns及F42 0接受/1632280新/3332064337368ns，两枝按旧门自然实值登记。新全g改浅盘与长turn，G43仅作实际空间种子；旧H不启动。
+
+## 2026-11-30 09:49:54 UTC｜R938新0.1D下原静肩与两旧活动g排除
+
+[results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)完整证明原静肩主半径<.130，原宽rim下D/10>.26398；更换静体后一般切投影直径不等式仍令τ>.3299、|K|<9.2，而原两缓冲各有真K>10及|K|>11，排精确全壳根而不伪称单次1e−6误差下界。原角G正结论保原开桥范围。[notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md](notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md)保旧180+62四stage0新增、22995新/1135.5000372149866秒及官档a51224a9…；未推main的旧9件不派。新静体/硬位姿/活动g同时构造，新的整像D和τ联立，不把旧门倍乘当全体已经合格。本条解析无新科学数值。
