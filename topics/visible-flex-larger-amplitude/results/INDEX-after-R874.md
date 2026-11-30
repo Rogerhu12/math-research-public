@@ -327,3 +327,5 @@
 - [R1153](R1153-a-real-negative-curvature-material-circle-reverses-incidence-through-space-with-exact-period-metric-jets-and-compatible-characteristic-births.md) 同真实负K材料圈的全相空间回归、完整度量jets及兼容的特征出生。
 
 - [Run140原科学终态](../notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)：真实rank6、16二次谱、八步与完整连续Gram边界。
+
+- [R1154](R1154-closed-spatial-incidence-reversal-with-a-subunit-full-shape-operator-and-a-signed-unit-normal-product.md) 真实闭空间圈的完整形算子小于1与有正宽的单位正常乘积。
