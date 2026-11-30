@@ -1,32 +1,32 @@
 {
-  "number": 4007,
-  "message": "ISP 4007: pay the remaining t-zero heads and combine true N-second with B-first sources",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-tzero-B-half-heads-4007-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-tzero-B-half-heads-4007-8542.md",
+  "number": 4008,
+  "message": "ISP 4008: exclude the entire ramification eta-head zero face by all six physical recurrence rows",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-eta-head-zero-six-row-4008-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-eta-head-zero-six-row-4008-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3991全3+2 p0、4004 e2整HA闭；4005–4007 t0四面闭/原B半权头付款，4003η头/4000真δsc/3998全27；3971尾冻结。"
+      "- 外均值5：3969全4+1、3991全3+2 p0、4004 e2整HA闭；4005–4007 t0四面/原头；4008整η双头零面六行闭，4000真δsc/3998全27；3971尾冻结。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0原闭、u/A/c/p已付；3993十V、4001 Δ两头、4002一般I4原cover保。t0有3996双参、4005整D0/Dhalf/W0闭及真RB恢复、4006整v0闭。[4007原B/半权头付款及N2–Bfirst两向合成](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md)由原P差直接付B=K+p/2，完整ζ=1−2v闭面经原EB+E0返640，故B/ζ/(D−x)同t0单位；真Bfirst付QB，N2与2vZ²B−QB CN有显示两向普通返回。所有E0符号按原mean统一，未刊3557已修；尚无七真源整体1，固定新FIRST源dcbf188/input7f8d24静态待全文审核，未执行，未知x纤维及旧失败尾均保。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端闭。三邻u0分歧3994整E8/首一ω二次，3990三阶unit、3992邻θ尺度、3998全27/六mean/真γD、4000真δsc、4003两η头理想=(2b+Rα)已成。[4008整个η双头零面六原行普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md)用旧U*/C4完整误差给两个同点四重极式；保全部三实际邻点及无穷远，以支持G(1,s)=(s−ρ)^3和15子式伴随接原源。全部E8根经模3非零位置及零剩余三阶det/27≡2证明满秩；整8维固定有理CCᵀ伴随返原1，故仅准确分歧上f*与2b+Rα付unit、两η头理想1，单头仍可零。已交整个η位置商≤16及真D列ηunit两纯稿待核，尚未闭全分歧；3971尾冻结。4004固定K/e2整HA原闭（真jet→QH，完整四维7整node伴随），单HB/HC保真实x0入口、无活动余根/外部H重根、双差七值和其它分拆继续；未称一般211/ISP完成。"
     ]
   ],
-  "indexEntry": "- **完整原普通单位／3+2准确t0的B、半权头与N2–Bfirst两向替换** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md)：未取零商的原P差给B显示逆；整个1−2v闭面保真实mean和式，经两条恒等式返640。原B第一jet给QB逆，完整N2保T1平方与正确E0误差，和2vZ²B−QB CN互相普通返回。单位仅限t0，未闭全部七源。",
+  "indexEntry": "- **完整原普通排除／三邻u0准确分歧的整个η双头零面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md)：以真实三邻共同三次支持完整作用两个同点四重极式，保六行十五子式和无穷远。全E8各特征零根由完整模3/零剩余三阶论证覆盖，整八维固定有理伴随给普通原1；因此仅准确分歧上两η头共同生成1，未支付任何单头或排空全分歧。",
   "logLines": [
-    "4007最终ae6a7f787453d0e88fbca013cda5958834c92df1/7669B/277拆行/SHA256 213df7248fc8c51c08af1ba05386968d60d61c9cfac9e88a1a4f2c6e6d9ba1f9，root全文及全部恒等式手核；未刊3557继承E0反号已同步修好，0数学执行。",
-    "原P差2(P0−PB)=p+(3c−1)L+δQ+2δ²−2δ³，连同EN/RB完整差商直接给B=K+p/2普通逆；ζ0中D=x，P差恢复b，PB/正确EB+E0给Q2/Q3，两条Euclid返640。",
-    "因此仅整个t0付款B、1−2v、D−x；原Bfirst消k给JB=QB W−2vZ²并付QB。完整N2=BW−CN+RN保T1平方和+(ZG+W)E0/2，QB(N2−RN)−BJB=2vZ²B−QB CN，显示两向性。",
-    "未关闭整个t0或全3+2，不把临时x或单Schur头升级为单位；新的完整七源静态包已固定但仍未执行，必须全文原来源审完才准唯一FIRST，所有未知x纤维和资源尾保留。"
+    "4008 final93fe6a387adb735e051585434b3db5b84ea5bcf6/16467B/572拆行/SHA256 d8de05a2c6015523657230148a9b2339ddbf931f46857088ca2ec30126d2a580。root全文核原来源/K逆/六行/全常数返回，lit独核§6–8全部算术；旧793仅补明确Sym5逆将t误差返原齐次系数，0程序。",
+    "旧U*/C4直接给t4/t5的完整I+(f*)误差，不先倒ΘA；三个真实邻点支持G保原无穷远，字面G(1,s)=(s−ρ)^3。原K逆两完整极式向量形成6×4矩阵，15个adj都返同一六原值与旧支持单位。",
+    "模3所有x≠0满列秩（保x1例外）；全E8/5首一3整及L≡2保全部根。ρ余0时s=3u、ρ=3c且u/c余1，固定四行det/27≡1+c²=2，无根丢失。全部15子式在整八维代数生成1，以8×120列矩阵CCᵀ固定有理正det/adj定义普通证书。",
+    "完整E8/Rρ/帧逆/低jet差商逐层返原1，付准确分歧f*=−d(2b+Rα)/H*和两η头共同理想1；单头/全分歧/未知θ尺度仍保。整个η位置商与真D列η单位已交待核；既刊3988所有非零余式及3971冻结尾状态不变。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md",
-      "blob": "ae6a7f787453d0e88fbca013cda5958834c92df1",
-      "sha256": "213df7248fc8c51c08af1ba05386968d60d61c9cfac9e88a1a4f2c6e6d9ba1f9"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md",
+      "blob": "93fe6a387adb735e051585434b3db5b84ea5bcf6",
+      "sha256": "d8de05a2c6015523657230148a9b2339ddbf931f46857088ca2ec30126d2a580"
     }
   ]
 }
