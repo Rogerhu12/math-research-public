@@ -97,7 +97,7 @@ root于2026-11-30T12:26:34.129764+00:00在公共Actions临时partial sparse clon
 - **R1174。** 同R1172固定g的前/后两整高平直侧带，真实两运动帽全框/两开collar、全三Gram及两jet同时闭合，正根强C²贯穿0。整闭patch仍嵌入/握>2/held>1.87/δE及跨帽弦成立，但实窄钟主曲率>16、reach≤1/16；必须加宽真实回程并换有限非凸输入，不能继承旧.94管。
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 1e7c949665e079fc5b86d248b44f3277042fceb6
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull ee71543120e36cfe148c74a9ab52af40ed145932
-<!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull 93b9de9b83b90aadd680edb3800a3dfa3f0cffbc
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull f94cef59b56d8193672aa7d6f81735f52da52808
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 16089ebf5b63069ec87f8e3a472fbb168cc05961
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull 5fed860028b5976db79e7094b6c1ee1be9448772
+<!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull 989b5feba33f4c104033ceef0b26cb7b7a8bc5cc
