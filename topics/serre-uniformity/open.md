@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1445](results/R1445-fixed-rational-CM-quasiperiod-slope-and-Frey-self-reciprocity.md)以固定α核的全部留数及α/αbar交换付有理L_d=cα/(α−αbar)，真CM作用于V=D^(p−2)X给V∘α−αV=Hα^p，从而b₀(A)=L_d、b₀(F)=L_d+κC_A。原L列准确由ζ−L_dt的两个半周期系数读取。同Frey低/高包在每Z位共经同一一维标记商，完整六位迹给self行(C4)；H_A本位零即迫H_F零，κ非零至多一个候选(C5)。二挠分布(C6)完整解释最高κ^(2r)项恒相消；不把固定有理斜率、次数界或候选有限代实际κ排除，τ0/本位零全保。
+
 [R1443](results/R1443-original-full-Tate-unit-and-fixed-ray-generators.md)在固定偶r、充分大p时，以JKPSZ负权类群消失和Rubin完整单位指数证明原A高Norm三点包维二非零、C_(2s)圆分线维一非零；完整Robert生成范围降至2p，四个固定α的平滑因子为单位。真实Tate每b≠0层同时消赋值和ζ相位，连通层给F_ic=−2(2^(2s)−1)N(v0)^(-s)C_(2s)，非连通差为零；所有位共用唯一F=b_s A，b_s允许零。任意预先固定m个偶权得真实rank3m，不把全局生成或固定阈值代指定局部非零/增长权阈值；跨正负位分裂约束及p位Γ归一同时保。
 
 [R1441](results/R1441-original-high-norm-virtual-units-and-integral-deformation-operator.md)对真实Mordell/A*/F*三标记构造高Norm包。F*在原Z的Tate每b层以次数2(p−1−s)<p−1消赋值，s>(p−1)/2才全p虚；整Teich协变付深a(p+1)，完整六位交替迹给无τ的(N.1)。固定偶r、大p的K_(2r−2)负ω^(1−r)类群消失与Dirichlet一重数给(N.2)，不除任何列。两真同特纤维B=D^p/p之差=κD，κ=ΔH/p、κ≠0 iff τ≠0；B^p=D及B(f^p)=−(Df)^p。r2真差为−4κL_h−3κ²e_h²/(4c_A³)模常数，L_h有原半周期系数式。全部τ0/列零/变化r边界保，(N.1–4)尚未互斥。

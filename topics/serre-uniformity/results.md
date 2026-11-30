@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **固定有理 CM 准周期斜率与同 Frey 互反（已证明必要式）**：[R1445](results/R1445-fixed-rational-CM-quasiperiod-slope-and-Frey-self-reciprocity.md)以固定α核的全部留数及α/αbar交换付有理L_d=cα/(α−αbar)，真CM作用于V=D^(p−2)X给V∘α−αV=Hα^p，从而b₀(A)=L_d、b₀(F)=L_d+κC_A。原L列准确由ζ−L_dt的两个半周期系数读取。同Frey低/高包在每Z位共经同一一维标记商，完整六位迹给self行(C4)；H_A本位零即迫H_F零，κ非零至多一个候选(C5)。二挠分布(C6)完整解释最高κ^(2r)项恒相消；不把固定有理斜率、次数界或候选有限代实际κ排除，τ0/本位零全保。
+
 - **原相邻偶窗的常行列式和单整长幂零链（已证明）**：[R1444](results/R1444-original-adjacent-even-window-constant-pencil-and-regular-nilpotent.md)对原Fourier奇窗添一边，以全部binomial核h及简单谱权W_j=W_0(−1)^j binom(2k,j)付det(K_e−λJ_e)=a_0^(2k)。两端±1及Schur静态项保真，K_e⁻¹J_e为单长2k幂零块；K_e⁻¹e末的原归一已锁。原e和e=0时K4正是此逆阵头两槽，双零还迫相邻连续Pf_(k−1)、Pf_(k−2)同零；整窗单位/循环仍未排这两个指定小Pf。
 
 - **同一原分母的全 Tate 首单位与固定射线生成元（已证明必要条件）**：[R1443](results/R1443-original-full-Tate-unit-and-fixed-ray-generators.md)在固定偶r、充分大p时，以JKPSZ负权类群消失和Rubin完整单位指数证明原A高Norm三点包维二非零、C_(2s)圆分线维一非零；完整Robert生成范围降至2p，四个固定α的平滑因子为单位。真实Tate每b≠0层同时消赋值和ζ相位，连通层给F_ic=−2(2^(2s)−1)N(v0)^(-s)C_(2s)，非连通差为零；所有位共用唯一F=b_s A，b_s允许零。任意预先固定m个偶权得真实rank3m，不把全局生成或固定阈值代指定局部非零/增长权阈值；跨正负位分裂约束及p位Γ归一同时保。
