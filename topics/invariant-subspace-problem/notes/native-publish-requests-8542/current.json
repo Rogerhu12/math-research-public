@@ -1,30 +1,30 @@
 {
-  "number": 4069,
-  "message": "ISP 4069: derive the whole fixed K D-ramification quadratics and sixteen-dimensional model",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-D-K-two-quadratics-4069-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-D-K-two-quadratics-4069-8542.md",
+  "number": 4070,
+  "message": "ISP 4070: reduce to the original monic chi cubic and three actual quadratic sources",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-monic-chi-cubic-4070-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-monic-chi-cubic-4070-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4069整D分歧两ω二次/全16环境，固定1新FIRST静审；4068 B/C面内mean。一般原χ首一3核完待刊，HB位置对续；旧尾冻。"
+      "- 外均值5：4070原χ首一3/45列、三真二次/Hmean；4069 D整16模型新FIRST静审；4068 B/C面内mean付。HB非零mean续；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。新[4064整个HB零均值原五次极式六Hermite排除](results/R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md)：L=DP(gB)Q−3PB U/UB，原R源给五次首系数，真实B1/B2带完整β/ζ/EB/JB/x误差给B³，实际S ruling及独立原P′S给S²；显示六基在含nil底环普通回返全部L系数。固定K_M逆与真实A²BC的ellZ给−3PB/kBZ，PB=clz²/2连同恢复差返普通1，保全部无穷远图与旧单位差幂。新[4068 B/C普通置换、两面均值单位与活动交模](results/R150-appendix-unit211-simple-residual-zero-mean-B-C-symmetry-original-units-and-active-intersection-module.md)从未规范G/Wτ/D和真实列给I自同构，普通得(I,HC,xC)=1。仅各HB/HC面付xB/xC；旧Res(g,H)=HA²HBHC provenance保，HA已付后去其单位平方因子，旧BC CRT给真实τq(T)在整活动交模上的显示逆，等价(I,g,H,τq)=(1)。不付Res，不删外部H根；下一同HB非零mean继续，绝不迁HBx0的q/f/Λ等单位。原e1、H双根、HB HC均非零图和cross nil仍保。4057/4062位置与N3模型已登记，不重做。三邻u0已有4060真ED/Nw、dgD²旧头、两边Y0/Y1和全原G13/H8/Ψ。新[4061实际R0四次头付款及六元幅度环境](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-R0-fourth-head-unit-and-six-amplitude-scale-environment.md)：旧整个E8普通A8E+B8E′=1沿真实帧r4=−Δ³Qs−3Δ²V全误差付r4；真H8付Γ(ν)=γ0+γ1ν，原A节点付PbarA。ellsc=λY0，q2=Y0²−2vA³Γ/(RgD r4²PbarA)，q3=ellsc³+vA³/PbarA，原两尺度关系精确双向；明确自由6/étale只属该环境，三真K边/原G13完整两列与全部其余原式仍在。新[4063最高P/N与Dmean付Jp并恢复P13尺度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md)：nσ3Λ=4FM P−4μNM+(σ1−2μ)(Λ−Rδμ)Jp−μ(σ1−2μ)ED/δ，全部P15/H10、ε0²/ε0³、Λ旧误差普通回返，付Jp及两个因子/dgD+2nμ；不反μ。真P13头dc3Jp旧付，δP与YP精确一次恢复，所有三K边、幅度及剩余27系数有限差商运输；ν三次头仍不反。新[4067原P14/H9法向单位头与D二三阶分歧模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P14-H9-unit-normal-head-and-D-cusp-original-model.md)：完整ED误差付两原梯度在(e△,eD)的2×2头；真实P15普通付(ΔA,ΔB)理想，保κjet·Ddet的四原系数身份，不倒单差或任一新因子。Ddet与真D投影一jet两K子式精确理想等价；分歧面原P12/H8全误差给jet det=−r4⁵/(2λ⁶pC⁵)旧单位，几何纤维仅说明精确(2,3)，两整面/相交nil均保。新[4069整D分歧固定K两ω二次与自由16环境](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-fixed-K-two-quadratics-and-sixteen-dimensional-original-model.md)：同三根Lagrange完整回r2/r3/r4，Q1=H(AT−Bb2)−CA²、Q2以K35R2−K25R3字面消a，反向a=lC/kC与Fa*把两源全回真D分歧。整个K8的A/B/C均普通付款，ρ0/2/−6三边界给32/1098/52974常数；Q1头AB²/2旧付，首一2×E8自由16保全部重根。H仅由Q1付款，a仅真实E*付不在裸B16反；唯一新FIRST目标1∈(Q2)，完整16列/实际秩/原DEN回返待登记执行，不称D面已闭；4050纯支撑/ell/四源/30/Sy960/普通尾和3971/3988冻结尾不动。"
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面闭，原一般c/A/p/t/v−p/Γ/χ/J0已付、Δ入I。[4059整J0/C57普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md)保[4058全实际回执](notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json)，J0面x/y/B/R2等专属单位不泛化。新[4065一般χ首一四次与全十五源有限呈示](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-quartic-and-actual-fifteen-source-finite-four-presentation.md)：2J0D+C+Γχ=Δ/(pA)，两真B组合的四次头B0=cΓ+3pJ、B1=(xc+A)Γ+4xpJ，准确系数身份(33)付首一M4；完整E0/N0/P1/N1/Δ/f/P2误差双向返原，不倒任一单头。基环QQ[x,A,1/(cAp*Γ*JL)]上裸偶B4自由4、保t的B8自由8，全15×4=60列普通呈示；真实其余源/物理开部继续保留，只逐剩余域保4/8长度，未称最终原商自由或空。4056共同三次头仍只付理想；新[4066真N2/EB二次与非恒零二参数必要曲线](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md)：Qχ=cN2−ApEB−c²VΔ/(pA)带完整ε/ζ余式，χ≤2不倒二次头；四维伴随普通返Norm，固定旧S分母层12/6→四列30，H=det(S³⁰M_Q)=S¹²⁰Norm为原必要多项式。x0/A=−1/6仅证明H非恒零（完整有理表及mod7 Norm=6），不是物理解或整图排除；规范偶必要基至多1维，仍保全15/物理开部。新[4070原首一χ三次、三真二次与低分母相容式](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md)：真实G0/G1减EB倍消四次，M4=(χ+2)M3+kB EB精确且不倒χ+2，M3首一；全15×3=45列，裸偶3/保t6仅环境和逐纤维界。真QN=cN2−ApEB、QB=cEB1+2vyEB、QE=cE2−2(A+xp)EB全χ≤2，E20/完整εζ/逐层fΔe kP2差全返原；三系数行adj首行给Hmean=S¹⁴detT，合法系数点mod7 Hmean=1仅证非恒零。Hnorm与Hmean独立/共同因子仍未判，不倒det；继续三头理想及全原相容，不重开冻结尾。"
     ]
   ],
-  "indexEntry": "- **全原位置模型／整D分歧两二次与完整十六元环境** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-fixed-K-two-quadratics-and-sixteen-dimensional-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-fixed-K-two-quadratics-and-sixteen-dimensional-original-model.md)。三实际根Lagrange双向回D分歧，整个K8上A/B/C付款后Q1首一2；保Q2/实际a误差与全部nil。数学0，固定目标1尚未执行，未闭D面。",
+  "indexEntry": "- **更小原呈示／首一χ三次、三真二次及Hmean** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md)。真实B行与原EB精确组合给M3，不倒χ+2/V1；原EB1/E2全误差给两新二次，固定S¹⁴三阶伴随返回必要Hmean。全15/45列与逐纤维3/6，数学0，未付det或两曲线独立性。",
   "logLines": [
-    "4069 canonical f0216de0e3937f5cfdddf085c48a637a02054cf3，14687B/487行，SHA256 54eb254189236429e2bbe39403257e1e6e12b98e8ba955d1aefd359393106e66。仅K六维基底说明较88ae澄清；根全文及r余式/Q1/Q2/a双向、三根Lagrange和全K8付款独核，数学0。",
-    "ρ0/2/−6的32/1098/52974及E(2)/E(−6)原值逐项手算，旧B/Δ/rho费用保全。自由16保整个E8与ω二重厚度；H由Q1付，a仅实际E*付。后继只静写一个固定1目标的全16列新FIRST，不迁旧支撑算法或恢复3988/4049冻结尾。"
+    "4070纯稿622039513400e6f72bcdce7779da3676eecdbf98，17900B/700行，SHA256 ef9d739c38a3d065cc3e27640fb01eb7c17ebd3bf1b5580e88b2e2e18738a7d7。根全文独核M3全部系数、原Bδ/Aε² mean坐标、全εζ、逐层δ(29)与Rmean(34)的f/P2差；数学0。",
+    "模7整恢复表、E10/E20、三Q系数矩阵及det4/S14=2逐项手算，Hmean=1只证该必要多项式非恒零。所有真实15源/物理开部/幂零保留，M4仍正确；首一3缩45列不是取三次因子，Hnorm/Hmean共同曲线仍开，不倒未知头或det。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-fixed-K-two-quadratics-and-sixteen-dimensional-original-model.md",
-      "blob": "f0216de0e3937f5cfdddf085c48a637a02054cf3",
-      "sha256": "54eb254189236429e2bbe39403257e1e6e12b98e8ba955d1aefd359393106e66"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md",
+      "blob": "622039513400e6f72bcdce7779da3676eecdbf98",
+      "sha256": "ef9d739c38a3d065cc3e27640fb01eb7c17ebd3bf1b5580e88b2e2e18738a7d7"
     }
   ]
 }
