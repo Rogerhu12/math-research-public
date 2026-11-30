@@ -134,36 +134,8 @@ actual61 完整原请求明确保全部 13 个 actual59 选中输入、完整 57
 
 以下路径均相对于课题目录。每项还在 provenance 中保有原 run、完整恢复 tuple、known/unknown SHA-256 来源、producer 和全部参数来源。
 
-| ID | 相对路径 | 字节 | 固定 Git blob |
-|---|---|---:|---|
-| ret53-01 | `notes/public-actions-43619564953-1-nativesplitprobe/native-same-schedule-split-probe/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` |
-| ret53-02 | `notes/public-actions-43622149326-1-rawcell0steps/native-rawcell0-step-capture/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` |
-| ret53-03 | `notes/public-actions-43630351235-1-stage43probe/native-stage43-local-j-probe/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` |
-| ret53-04 | `notes/public-actions-43634889730-1-directld/native-rawcell0-direct-ld/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` |
-| ret53-05 | `notes/public-actions-43636504089-1-directldtrial/native-direct-ld-trial/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` |
-| ret53-06 | `notes/public-actions-43637356027-1-dampedchain/native-damped-chain-original-trial/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` |
-| ret53-07 | `notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/original-live-identity-before-failed61-seed.json` | 52,899 | `3138af87d499e8763258d40351c31578eae091e3` |
-| ret53-08 | `notes/public-actions-43675377211-1-current576native/native-word-first-current576/original-live-identity-before-failed73-seed.json` | 52,899 | `3138af87d499e8763258d40351c31578eae091e3` |
-| ret53-09 | `notes/public-actions-43637356027-1-dampedchain/native-damped-chain-qr/output-array-manifest.json.gz` | 133,187 | `dbb0dd15e150ca78cfdd68dc5a2893f362545567` |
-| ret53-10 | `notes/public-actions-43640772654-1-original576damped/native-original576-damped-chain-qr/input-binding.json.gz` | 61,380 | `55a09b22568098451a695a79363313d3dc55a49c` |
-| ret53-11 | `notes/public-actions-43640772654-1-original576damped/native-original576-damped-chain-qr/output-array-manifest.json.gz` | 57,270 | `6d21e3d2e26979895b4f6e874c6553973436e83d` |
-| ret53-12 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-000/qr/input-binding.json.gz` | 72,206 | `c00b7abc7e1b03e085fbebe777c9c4a83eae2c45` |
-| ret53-13 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-000/qr/output-array-manifest.json.gz` | 57,370 | `cea818068e8c0998ce305788f310737bc7681ca0` |
-| ret53-14 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-001/qr/input-binding.json.gz` | 72,310 | `3787404793a1655162489488ff0773756b567d37` |
-| ret53-15 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-001/qr/output-array-manifest.json.gz` | 57,368 | `5299bebfaa6aa5ed152629e47bbd87293b973c5a` |
-| ret53-16 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-002/qr/input-binding.json.gz` | 72,310 | `527a7e6b49d4cea45072c98c809e095fa764afe7` |
-| ret53-17 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-002/qr/output-array-manifest.json.gz` | 57,374 | `5da3036c7feeb715595c304e32b81193f09667ff` |
-| ret53-18 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-003/qr/input-binding.json.gz` | 72,324 | `2e486bccd9b21b75f1ff8f43bfd702a0136e5e9d` |
-| ret53-19 | `notes/public-actions-43645948199-1-current576native/native-current576-damped/iteration-003/qr/output-array-manifest.json.gz` | 57,340 | `12688dccaf1ea38326a82f4f08f4f1c2534a0059` |
-| ret53-20 | `notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/iteration-000/qr/input-binding.json.gz` | 73,277 | `75f2aad7d764d2d83063d9479735639b22624d65` |
-| ret53-21 | `notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/iteration-000/qr/output-array-manifest.json.gz` | 57,452 | `dda9438749d399aab3ba1df065b7b3837f7b5aae` |
-| ret53-22 | `notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/iteration-001/qr/input-binding.json.gz` | 73,286 | `a07b5a5edfbdfe8a9caa5104fb76af24b46b1305` |
-| ret53-23 | `notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/iteration-001/qr/output-array-manifest.json.gz` | 57,448 | `3c79b2c6b52c2faa8550e0b215f5bfc935cf2f28` |
-| ret53-24 | `notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/iteration-002/qr/input-binding.json.gz` | 73,266 | `34bb59ed8b5af1108d97d8a1b01dadff1c4467fa` |
-| ret53-25 | `notes/public-actions-43657001633-1-current576native/native-noj-primal-current576-damped/iteration-002/qr/output-array-manifest.json.gz` | 57,490 | `637dd9155c1fe73967eccef18f53801b7910fcb6` |
-| ret53-26 | `notes/public-actions-43675377211-1-current576native/native-word-first-current576/iteration-000/word-candidate/input-binding.json.gz` | 67,801 | `81a7feabac09767566e2cf4fc07b7d7a0d9b9404` |
-| ret53-27 | `notes/public-actions-43620111146-1-nativesplitband/native-split-equilibrated-correction/input-binding.json` | 256,056 | `efd0151e0fa176d0f27d90f23e0e0bc8f8455ca4` |
-| ret53-28 | `notes/public-actions-43620111146-1-nativesplitband/native-split-equilibrated-correction/new-system-array-identities.json` | 154,415 | `69c678dfcfc6fc8f59b64a776e833f68e2a01aca` |
+<!-- ended-admin-table 0 -->
+完整 28 项行政身份表与[原账本](../computations/legacy-native-generated-metadata-retention-53-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 三组分别为 423,192 B、1,230,459 B、410,471 B，合计 2,064,122 B。只删除这 28 个精确对象。原 source/config/request/spec、数值数组、checkpoint、完整结果与证明、当前 science 材料、ports 与 Nelder 均不在此表。
 
@@ -192,3 +164,5 @@ actual61 完整原请求明确保全部 13 个 actual59 选中输入、完整 57
 本批只读 source/小参数/小原 note 与树元数据，生成完整文本台账及哈希；没有本地科学、AST/fixture、benchmark、raw 解压、队列操作或 ref 写入。旧实际结果未经改变。实施无需新增独立科学重跑、扫描或验收门；root 只按已授权范围对精确 fresh 对象做一次普通提交，保留原 source/参数与恢复合同，并在提交记录中报告实际净容量。
 
 后续任何 active run 的实际值、trial 接受、完整 field、误差或新证书仍只能由其自己的完整真实返回决定，与此存储操作无关。
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-53-provenance.json","bytes":94825,"sha256":"ada078519ce0759aea56d21c413072c019f4bba76c8357bee7ecd85959640353","git_blob_sha":"7c01d5c8af9da2f85e346f1f46412f737b05d62d"}],"original":{"bytes":22124,"sha256":"6fa396e1cddf3385b31d703fcf120c01aac47753ee0d0c1cc7b408148f869750","git_blob_sha":"bae0dc6cf167d78feb871037799b402605e06deb"},"tables":[{"groups":[[0,"candidates"]],"header":"| ID | 相对路径 | 字节 | 固定 Git blob |\n|---|---|---:|---|\n","row":"| {id} | `{path:relative}` | {bytes:commas} | `{git_blob_sha}` |\n"}]} -->

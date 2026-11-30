@@ -28,26 +28,8 @@ A request's raw SHA256 is not the SHA256 of a later wrapper or a new JSON serial
 
 All paths below are relative to `topics/visible-flex-larger-amplitude/`. The table gives actual Git-tree byte counts and blob identities. Known whole-file SHA256 values are recorded in full in the provenance. Five values remain explicitly null because the large or compressed candidate body was not read.
 
-| ID | Exact relative path | Bytes | Git blob | Whole SHA256 |
-|---|---|---:|---|---|
-| 1 | `notes/public-actions-43603818345-1-zerorkprobe/same-RK-candidate-native-probe/original-live-identity.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` | known |
-| 2 | `notes/public-actions-43604874829-1-zerorkprobev2/same-RK-candidate-native-probe-v2/original-live-identity.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` | known |
-| 3 | `notes/public-actions-43605912092-1-zerorkprobev3/same-RK-candidate-native-probe-v3/original-live-identity.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` | known |
-| 4 | `notes/public-actions-43607404925-1-nativeseed/native-actual23-seeded-full/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` | known |
-| 5 | `notes/public-actions-43611175099-1-nativecorrection/native-correction-capture/original-live-identity-before-seed.json` | 52,899 | `1730e2713f0b8673a8144a9e747a498145a0c582` | known |
-| 6 | `notes/public-actions-43672150224-1-modelresponse/actual83-original-transport-receipt.json` | 197,634 | `370f64eb1a9dd91f69121fadadc70d22ec5afd8b` | null |
-| 7 | `notes/public-actions-43668743706-1-modelresponse/actual73-realized-trial/root-return-packet-manifest.json` | 157,973 | `07ad10b2353fbb99796377589b3625d9e42562b9` | null |
-| 8 | `notes/public-actions-43668743706-1-modelresponse/actual73-realized-trial/input-binding.json.gz` | 116,398 | `02f95ce8d247ff8bc3a1686477e369edfabe6c7e` | null |
-| 9 | `notes/public-actions-43622149326-1-rawcell0steps/native-rawcell0-step-capture/verified-launch-intent.json` | 166,639 | `d5e84bda4c20f572f500680eaf446de3574697cb` | null |
-| 10 | `notes/public-actions-43634889730-1-directld/native-rawcell0-direct-ld/verified-launch-intent.json` | 166,625 | `5e4bb6093baef21264a9776b63f56e0978f28c50` | null |
-| 11 | `notes/public-actions-43632067148-1-stagecovariance/saved-stage-covariance/input-binding.json` | 67,216 | `3236d2c73febb795c54a3d82a1706cbf81c3bd01` | known |
-| 12 | `notes/public-actions-43632067148-1-stagecovariance/saved-stage-full-reference/input-binding.json` | 58,717 | `0a23943d3a7bab83c592e7d0a4d820d84fcdbe56` | known |
-| 13 | `notes/public-actions-43632067148-1-stagecovariance/saved-stage-covariance/array-manifest.json` | 49,663 | `ee7638164b1bbbcfcac9613950651782fc813ea5` | known |
-| 14 | `notes/public-actions-43632067148-1-stagecovariance/actual47-artifact-fetch-receipt.json` | 28,310 | `e926844825aee44baee51cef3fdf6ea0f02bcb12` | known |
-| 15 | `notes/public-actions-43634889730-1-directld/rawcell0-direct-ld-correction/output-array-manifest.json` | 29,049 | `f8d24866c8eff84fdbfb9310f20b9b5e05d31ed3` | known |
-| 16 | `notes/public-actions-43620111146-1-nativesplitband/native-split-equilibrated-correction/output-array-manifest.json` | 25,417 | `a478aa918a68c6c624afc4c043a7065bb4d449bf` | known |
-| 17 | `notes/public-actions-43623850723-1-rawcell0band/rawcell0-step-equilibrated-correction/output-array-manifest.json` | 23,542 | `70b2de1515c6092a3130741723b7fdb78e598c0c` | known |
-| 18 | `notes/public-actions-43626121246-1-rawcell0gauge/rawcell0-gauge-correction/output-array-manifest.json` | 25,042 | `f05b4294bfcc6a04d741bb3cb53f14010cca27be` | known |
+<!-- ended-admin-table 0 -->
+完整 18 项行政身份表与[原账本](../computations/legacy-native-generated-metadata-retention-54-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 There are **thirteen known** candidate whole SHA256 values and **five unknown** values. A null value does not mean an empty file or a successful numerical recreation. It means the complete fixed Git blob and its size are the exact recovery identity available here; no unrelated input or ZIP hash is substituted.
 
@@ -159,3 +141,5 @@ The complete delivery manifest lists these four retained documents plus itself, 
 Before an ordinary publication, root matches only the proposed old path/blob/size identities against its fresh tree and retains concurrent unrelated work. That is the existing publication boundary, not a new scientific acceptance or rerun requirement. A mismatch is not permission to delete a different object.
 
 At preparation time this package has not deleted any file or changed a ref. It does not claim scientific progress beyond preservation of the original evidence.
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-54-provenance.json","bytes":71382,"sha256":"bddc58ec4a307f2eda278ed670adb34f70204c34828818f9eeed29d9636d78b5","git_blob_sha":"8121bc0e7b73ac5fae50a702dcb209f7fd4d75ea"}],"original":{"bytes":21074,"sha256":"1f9e09dfccf08225767d6cc290d8e79678a59df3bcec27c39502af444dda4b18","git_blob_sha":"56e13d50514d4f19e9abd567c2241bc6797d40a2"},"tables":[{"groups":[[0,"candidates"]],"header":"| ID | Exact relative path | Bytes | Git blob | Whole SHA256 |\n|---|---|---:|---|---|\n","row":"| {id} | `{path:relative}` | {bytes:commas} | `{git_blob_sha}` | {sha256:known} |\n"}]} -->

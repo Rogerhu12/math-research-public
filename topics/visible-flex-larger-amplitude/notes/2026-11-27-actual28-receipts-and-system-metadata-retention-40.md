@@ -10,25 +10,8 @@
 
 删除集合只有这17条路径。原源、完整请求/配置/spec、warm/status、已接受状态、科学payload、其他manifest、实际结果与结论均不在本批删除集合内。其他已经实施的退存保持其各自完整恢复账，不被本条改写成当前树仍有原raw。
 
-| # | topic内相对路径 | 字节 | 完整Git blob |
-|---|---|---:|---|
-| 1 | `notes/public-actions-43615494107-1-nativeband/actual28-artifact-fetch-receipt.json` | 44420 | `e75c26980bc02326adb0be5d79036f49098fc1b8` |
-| 2 | `notes/public-actions-43617334081-1-nativeequilibrated/actual28-artifact-fetch-receipt.json` | 44420 | `56abe5c384101941fba749f1047d35952a6fdfee` |
-| 3 | `notes/public-actions-43619564953-1-nativesplitprobe/actual28-artifact-fetch-receipt.json` | 44420 | `20c722aef7f0c5600dd90951b4ad9593df6862b2` |
-| 4 | `notes/public-actions-43620111146-1-nativesplitband/actual28-artifact-fetch-receipt.json` | 44420 | `061aab9f5c010e0baa0f71bf2f26305f9231218c` |
-| 5 | `notes/public-actions-43622149326-1-rawcell0steps/actual28-artifact-fetch-receipt.json` | 44420 | `5b5597e3b1121461a28a44733bdf9c9acd087948` |
-| 6 | `notes/public-actions-43623850723-1-rawcell0band/actual28-artifact-fetch-receipt.json` | 44420 | `80870165fad4d18fd9df0dc74d0dedad8ba667fb` |
-| 7 | `notes/public-actions-43626121246-1-rawcell0gauge/actual28-artifact-fetch-receipt.json` | 44420 | `2bf6778a61e8e3627c2a002e6de4e639f32632b7` |
-| 8 | `notes/public-actions-43630351235-1-stage43probe/actual28-artifact-fetch-receipt.json` | 44417 | `173ac1867fabf69b2e2659ef751417c1c22fbc66` |
-| 9 | `notes/public-actions-43634201913-1-directld/actual28-artifact-fetch-receipt.json` | 44418 | `853c427f61173e359134f1d0ea0d33d31997b3f3` |
-| 10 | `notes/public-actions-43634889730-1-directld/actual28-artifact-fetch-receipt.json` | 44418 | `78f9e785371dd16fb857d405fad7d51e853126dc` |
-| 11 | `notes/public-actions-43636504089-1-directldtrial/actual28-artifact-fetch-receipt.json` | 44418 | `c054399c7395da63a1a152163ffb151cbb38320f` |
-| 12 | `notes/public-actions-43637356027-1-dampedchain/actual28-artifact-fetch-receipt.json` | 44418 | `cb694cf91a6ee68eeb92102704c23dbad67b6340` |
-| 13 | `notes/public-actions-43640772654-1-original576damped/actual28-artifact-fetch-receipt.json` | 44424 | `4c0f07d3646a27f98be9ecd70fd6701ca9f654ce` |
-| 14 | `notes/public-actions-43634889730-1-directld/rawcell0-direct-ld-correction/input-binding.json.gz` | 335715 | `0c750ac433c3b63676bdf7605e6435867fa90fec` |
-| 15 | `notes/public-actions-43637356027-1-dampedchain/native-damped-chain-qr/input-binding.json.gz` | 335715 | `0c750ac433c3b63676bdf7605e6435867fa90fec` |
-| 16 | `notes/public-actions-43623850723-1-rawcell0band/rawcell0-step-equilibrated-correction/input-binding.json.gz` | 163834 | `582cf14113591e9f06601734a5d34507f2d830a1` |
-| 17 | `notes/public-actions-43623850723-1-rawcell0band/rawcell0-step-equilibrated-correction/new-system-array-identities.json` | 337393 | `ee32358a8273840f863763bbd4d4e214b746b85a` |
+<!-- ended-admin-table 0 -->
+完整 17 项行政身份表与[原账本](../computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 两个335,715 B的gzip确实具有同一Git blob。它们仍是两个不同run路径：这一字节事实不合并actual54和actual57的方向、目标、时间或实际验收结论。
 
@@ -148,20 +131,8 @@ actual54原完整artifact为run43634889730、artifact14129522378、457,357,361 B
 
 ## 8. 已核生成/消费源码的精确身份
 
-| 角色 | 完整源 | Whole SHA256 |
-|---|---|---|
-| actual28取件核 | [exact_20261114_fetch_pinned_public_artifact.py](../computations/exact_20261114_fetch_pinned_public_artifact.py) | `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859` |
-| actual41取件适配 | [exact_20261114_fetch_pinned_rawcell0_steps.py](../computations/exact_20261114_fetch_pinned_rawcell0_steps.py) | `328403614476954cddfdc9b7c764e27d668d44042f8da3efa63cb2e8076c5b79` |
-| actual54完整取件 | [root_20261114_fetch_pinned_direct_ld54.py](../computations/root_20261114_fetch_pinned_direct_ld54.py) | `96e07ffe20e8d28f15d77c1f2acca1ff9d60b5646de1144978b0add777b82331` |
-| 原捕获绑定与JSON/gzip读写 | [geometry_20261114_native_captured_band_correction.py](../computations/geometry_20261114_native_captured_band_correction.py) | `b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390` |
-| 完整逐原步系统构造 | [exact_20261114_rawcell0_step_system.py](../computations/exact_20261114_rawcell0_step_system.py) | `fde0e03918814c9400a37eeb7719ecd0894c204490ee830fa128a3a49797cc81` |
-| 42清单写入 | [exact_20261114_rawcell0_step_equilibrated_correction.py](../computations/exact_20261114_rawcell0_step_equilibrated_correction.py) | `30a467e8f08d73fcdcd8a69b2d911e0d9f57489c3397c21c775ed1ec4f6cabe6` |
-| 完整direct-LD系统构造 | [exact_20261114_rawcell0_direct_ld_system.py](../computations/exact_20261114_rawcell0_direct_ld_system.py) | `b64b6ed8b387834b5cc9332675127a1dcbb15a317c3400f5b768d18cdbdf5a8e` |
-| 54绑定写入 | [exact_20261114_rawcell0_direct_ld_equilibrated_correction.py](../computations/exact_20261114_rawcell0_direct_ld_equilibrated_correction.py) | `42e10320252935015c65bbc34579947e559182bb1b2a74ca1aa13a6597c064b9` |
-| 57绑定写入 | [exact_20261114_native_damped_chain_qr.py](../computations/exact_20261114_native_damped_chain_qr.py) | `9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33` |
-| 旧逐原步trial读入 | [geometry_20261114_native_rawcell0_step_trial_replay.py](../computations/geometry_20261114_native_rawcell0_step_trial_replay.py) | `f944c877a47013621a9753f2769e3687f6d6a4b2daf5d91fd6dd1021b102fa1e` |
-| 旧direct-LD trial读入 | [geometry_20261114_native_direct_ld_trial_replay.py](../computations/geometry_20261114_native_direct_ld_trial_replay.py) | `41976f4298d361ad06d0753698eebcd5149d3ce56410904768d6426610c2984e` |
-| 旧damped trial读入 | [geometry_20261114_native_damped_chain_trial_replay.py](../computations/geometry_20261114_native_damped_chain_trial_replay.py) | `ebd3110e7ba9b2edeca155370d2c7fd6f02d3757ae285379d54a2b4a39793ccd` |
+<!-- ended-admin-table 1 -->
+完整 12 项行政身份表与[原账本](../computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 机器账本另保74个不同完整源版本的原commit/blob/size与已知whole SHA。read_text表示本次或本会话实际已读的小完整源正文；original_request表示原完整请求声明的SHA；unknown保null，不假装做过全文验证。未改动这些完整源，也未以此表替代源码。
 
@@ -182,3 +153,5 @@ actual42、54、57各自publisher的完整身份分别保留。对于其他收�
 ## 11. 本批交付
 
 账本与本note均完整小于100,000 B，远端未引用blob先保护。原始候选gross减去这两个完整新增记录就是本批净空间收益；原科学源、全部参数和结果范围不为容量目标裁减。构造代理不改refs、不删除tracked文件，也不自行触发队列。
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json","bytes":88784,"sha256":"3799a6276dfb0b6bcacee56d527f839f1e06d19e4b004a795bf31df25e62c6da","git_blob_sha":"18504a759582ff48b19412660aa980b61e28d136"}],"original":{"bytes":23067,"sha256":"55169884d37c039fe503f8345ca02551f14ea8d087c75a7e31ae8bdc083898ed","git_blob_sha":"828048427d848f0e7ffb12ef9ed18586597dce88"},"tables":[{"groups":[[0,"candidates"]],"header":"| # | topic内相对路径 | 字节 | 完整Git blob |\n|---|---|---:|---|\n","row":"| {$n} | `{path:relative}` | {bytes} | `{git_blob_sha}` |\n"},{"items":[[0,"source_objects",1],[0,"source_objects",22],[0,"source_objects",59],[0,"source_objects",0],[0,"source_objects",23],[0,"source_objects",24],[0,"source_objects",53],[0,"source_objects",54],[0,"source_objects",61],[0,"source_objects",73],[0,"source_objects",57],[0,"source_objects",62]],"labels":["actual28取件核","actual41取件适配","actual54完整取件","原捕获绑定与JSON/gzip读写","完整逐原步系统构造","42清单写入","完整direct-LD系统构造","54绑定写入","57绑定写入","旧逐原步trial读入","旧direct-LD trial读入","旧damped trial读入"],"header":"| 角色 | 完整源 | Whole SHA256 |\n|---|---|---|\n","row":"| {$label} | [{file}](../computations/{file}) | `{sha256}` |\n"}]} -->
