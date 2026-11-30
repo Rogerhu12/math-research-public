@@ -379,3 +379,5 @@
 - [R1182](R1182-uniform-star-support-reduces-the-returning-two-cap-sphere-to-its-true-focal-curvatures.md)：同场全相star支持>.94，整signed tube归结实际全II；mixed与曲率数值结论仍待。
 
 - [R1179](R1179-exact-material-area-the-normalized-two-sided-tube-and-free-spatial-shape-controls-on-the-macroscopic-R1165-sphere.md)：同原g精确材料面积/真握/全管与自由空间小邻域，最终剪切及1ppm未付。
+
+- [R1184](R1184-elliptic-continuation-overdraws-a-cross-cap-material-route-and-finite-nonrigid-caps-shorten-all-cross-chords.md)：旧端姿真实跨肩路障碍；同g有限非刚两帽/改轴姿全跨帽弦有余，整侧继续。
