@@ -278,17 +278,29 @@ def go(o):
     prior=None
     if o.parent_field:
         parent_x,p_shape,pc,_,_=field_data(o.parent_field)
-        if F.sha(o.parent_field) not in (ARCHIVE,"d3e20f1267d0152ed419de4f4a0f5839afbcc180baedb8f3cb187040a95af6be"):
-            raise ValueError("The comparison parent is not one of the two audited actual archives")
+        parent_sha=F.sha(o.parent_field)
+        if o.expected_parent_field:
+            if (parent_sha,pc)!=(o.expected_parent_field,o.expected_parent_coefficient):
+                raise ValueError("The independently specified physical parent differs")
+        elif parent_sha not in (ARCHIVE,"d3e20f1267d0152ed419de4f4a0f5839afbcc180baedb8f3cb187040a95af6be"):
+            raise ValueError("An independently recomputed parent needs its archive and coefficient SHA")
         pp=spline_tables(parent_x,p_shape);cg=centers if centers is not None else true_frame(o.frame,nu,True)
         lower=0.
-        for q in (.665734693877551,.6722612612612612,.6737552447552447,.6738045977011494):
-            t=Q(q);i=int(t*p_shape[0])
+        probes=(.665734693877551,.6722612612612612,.6737552447552447,.6738045977011494)
+        if o.parent_probe_t:
+            probes=tuple(dict.fromkeys((*probes,*o.parent_probe_t)))
+        measured=[]
+        for q in probes:
+            if not 0<=q<=1:raise ValueError("A parent witness must lie in the physical interval")
+            t=Q(q);i=min(int(t*p_shape[0]),p_shape[0]-1)
             pt=physical(evaluate_control(cv,t),evaluate_control(pp[i],t*p_shape[0]-i),
                         right,cg,df,phase,nu,t,Q(0),True)
             target=base.metric_boxes(base.physical(ref,right,t,Q(0)),refs,t,Q(0))
-            lower=max(lower,relative(pt,target,lower=True))
-        prior=dict(field=F.sha(o.parent_field),coefficient=pc,space=p_shape,witness=lower)
+            value=relative(pt,target,lower=True)
+            measured.append(dict(t_hex=float(q).hex(),lower=value))
+            lower=max(lower,value)
+        prior=dict(field=parent_sha,coefficient=pc,space=p_shape,witness=lower,
+                   directed_point_witnesses=measured)
         if o.require_parent_decrease:effective=min(effective,math.nextafter(lower,-math.inf))
         print(json.dumps(dict(stage="actual_nested_parent_lower",parent=prior,working_goal=effective)),flush=True)
     totals=dict(boxes=0,leaves=0,failed=0,maximum_depth=0,metric_failed=0,geometry_failed=0,gram=0.,W=9.,rho=9.,z=9.,area=9.,sylvester=9.,norm=0.,mixed=0.)
@@ -344,6 +356,8 @@ def go(o):
     o.out.write_text(json.dumps(out,allow_nan=False)+"\n")
     print(json.dumps(dict(out,receipt=F.sha(o.out)),allow_nan=False),flush=True)
     if not out["strict_same_target_decrease"]:raise ArithmeticError("The strict continuous target comparison was not proved")
+    if o.require_parent_decrease and not out["strict_against_actual_nested_parent"]:
+        raise ArithmeticError("The strict whole-field improvement over the specified physical parent was not proved")
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("manifest","frame","field","out"):p.add_argument("--"+k,type=Path,required=True)
@@ -351,8 +365,14 @@ if __name__=="__main__":
     p.add_argument("--goal",type=float,default=.056);p.add_argument("--allow-recomputed-child",action="store_true")
     p.add_argument("--reference-frame",type=Path,help="Directed R351 frame at the 181 exact reference angles")
     p.add_argument("--parent-field",type=Path)
+    p.add_argument("--expected-parent-field");p.add_argument("--expected-parent-coefficient")
+    p.add_argument("--parent-probe-t",type=float,action="append",help="Add a true physical radial point for the independently directed parent lower bound")
     p.add_argument("--expected-field");p.add_argument("--expected-coefficient")
     p.add_argument("--require-parent-decrease",action="store_true")
     opts=p.parse_args()
     if opts.require_parent_decrease and not opts.parent_field:p.error("A real parent archive is required")
+    if bool(opts.expected_parent_field)!=bool(opts.expected_parent_coefficient):
+        p.error("Specify both parent archive and coefficient SHA values")
+    if (opts.expected_parent_field or opts.parent_probe_t) and not opts.parent_field:
+        p.error("Parent checks and point witnesses require the physical archive")
     go(opts)
