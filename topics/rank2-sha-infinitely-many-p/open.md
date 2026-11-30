@@ -473,3 +473,5 @@ R1082：同一个实际整Hecke投影的全部Iwahori路径给midρ_r(g)(XY)^r=1
 R1084：在原bad p的正TateSha选两原饱和方向X1,X2，同一实际R两轴U/K=(Z/p^m)²的整个usual Sha核恰〈ξ1,ξ2〉，整个WC核杀于p^m。真实regular W冻结及完整Selmer探测保所有点/余链条件。对任意H≤G，F=U^H杀的平面子群嵌入(G/H)^∨，故大小≤[F:K]、全平面只在U消；亦给原Q实嵌度p^(2m)域的完整usual核。未从capitulation推出Q点。 [完整证明](results/R1084-two-original-sha-directions-and-all-intermediate-fields.md)。
 
 R1084：同一plane域可使R0、R1、R皆原noncore；Wsmall冻结配合P/Q真实校准，迫所有探测共享的norm基点T0可整除，保精确全usual核。每个非平凡原char（含遗漏/partial）faithful真点rank1；任意循环C阶d均NM_C=dM_K、整个WC核阶d。m=1全部p+1核恰原usual线；高层partial仍需核实际局部奇异项。 [完整证明](results/R1084-both-original-axis-fields-and-the-exact-total-cyclic-cost.md)。
+
+R1084：对同一全源P_R的非零局部Artin指数，以真实整多项式逐个去因子；在所有高阶根的Euler误差受控后按monic Φ下降，精确付每级一p，得H(1)∈M_C+p^(j−max vp(a))M_L。故原mixed Y的该阶Sha类在同C消。遗漏首标时，原H1在点商非零，其完整缺标特征值价恰Σ其它p^h；不能将其当C中点。 [完整证明](results/R1084-removing-each-original-unequal-artin-factor-before-descent.md)。
