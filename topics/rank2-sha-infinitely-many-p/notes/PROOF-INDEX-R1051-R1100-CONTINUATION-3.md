@@ -573,3 +573,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：三权在完整整格上先投影，原 p² 除法后首位得到严格控制（2026-11-30）
 
 对固定p纳入权2/4/6的所有特征零Galois格、所有系数嵌入、Eisenstein与p^c gluing；同一有限商内的p′惯性J使全部特征值为真Teichmüller升举。Chebotarev选同一ℓ到p^(c+4)，三次P(Sℓ)在整Fourier格到p⁴等完整e_r，故D_p=(d₂+3d₁+2d₀)/(96p²)∈Z_p且其非零恰等原门。L∩wL的两有限商只有非middle Borel角色，原m全消；因此normalized Wp在真实整cohom格可逆，每符号恰rank2。权4/6原空间各选一条真正p-new Steinberg h_(p,r)，e_rF_r=d_rh_(p,r)；保全部旧/Eis/gluing费用，不凭残余半单迹直接除p²。 [完整证明](../results/R1082-integral-fixed-weight-components-before-division-by-p2.md)。
+
+### R1082：原中央 weight2 项精确为零，两高权项各自含完整 p²（2026-11-30）
+
+中央X₀(32p)原wχ在两E₁旧箭上的周期都由L(E137,1)=0消去。无权完整crossing给2(c₀(ℓ^j)−g(0)a(ℓ^j))，全部公共尖点补偿是(j+1)倍固定值；任意深的同一三次投影杀其trace2项，故独立于测试ℓ的d₀精确为零。再用原一次核Σabτ_ab=−N^(p−2)+N^(p−1)/2的真实零，与−8n/Y交数比较，先投后除p给d₁+d₀∈p²Z_p，继而d₁、d₂分别在p²Z_p。原完整门因此为(d₂+3d₁)/(96p²)模p非零；两项各自的首位仍未判定。 [完整证明](../results/R1082-central-winding-zero-and-two-separate-p2-contents.md)。

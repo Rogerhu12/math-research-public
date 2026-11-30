@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 4f65194c2af4a874261dd451572a0252dcf8ae5f；私库 89285a43f57eb70648d8ca79022a983b7708096e；2026-11-30 17:11:31 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:11:30 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 a6aa35825bb5db6c4ed148ffb644887450d79989；私库 d551a54a54e6fef70fb957ef70684fdaa41b0abc；2026-11-30 17:15:04 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:15:00 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：分别保持两条原ray
@@ -29,7 +29,7 @@ API读取（非pull）：公开 4f65194c2af4a874261dd451572a0252dcf8ae5f；私�
 **proper p³原总和。** 双支R/O′、M=R²、两middle箭、proper p²极化及137 D†D单位、参考K′√−959与Nek/GZ已付。有限两位界与真RM极化/PT给bad⇒原B_(p−4)=0；[原Betti](results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)非零⇔原全部Heegner首位1，才给目标。全ray四trace三次投影、136原群字、单handle已付。
 [全Weil矩阵](results/R1082-absolute-weil-pairing-of-the-original-marked-cusp-paths.md)与[两绝对cycle](results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)保原指定路径：eVDχ=ι_p T_p，原判据⇔T_p≠0，对面固定2sγ−/p。
 [全crossing](results/R1082-exact-transverse-intersections-and-two-eisenstein-convolutions.md)：全部137×4路径给8H_i，两反向Eisenstein卷积含137分歧支与ℓ减项；原三次P的四项完整组合为唯一判据。**∞p全和非零未付**。locally ordinary/global irred变化p块不丢。
-[三个真经典权](results/R1082-three-classical-rankin-cohen-weights-and-the-full137-trace.md)：F_r=Tr_[32p·137/32p][f,V_(4p)g]_r，实际W137给互换支；W32p=(−1)^(r+1)，96p²H_j=c2(d)/d²+3c1(d)/d+2c0(d)。[整三权投影](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)：取所有特征零格modp^(c+4)同一有限商的p′ J，原三次P(Sℓ)在全部gluing格到p⁴等真正e_r；D_p=(d2+3d1+2d0)/(96p²)整且等原判据。L∩wL的非middle有限商全被m消，故真Wp整可逆，每号一条rank2 cohom；r=1,2各选真正p-new h_(p,r)。待审d0=0/两p²整除及ST两原平方无相消；单权非零不代全和。
+[三个真经典权](results/R1082-three-classical-rankin-cohen-weights-and-the-full137-trace.md)：F_r=Tr_[32p·137/32p][f,V_(4p)g]_r，实际W137给互换支；W32p=(−1)^(r+1)，96p²H_j=c2(d)/d²+3c1(d)/d+2c0(d)。[整三权投影](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)：取所有特征零格modp^(c+4)同一有限商的p′ J，原三次P(Sℓ)在全部gluing格到p⁴等真正e_r；D_p=(d2+3d1+2d0)/(96p²)整且等原判据。L∩wL的非middle有限商全被m消，故真Wp整可逆，每号一条rank2 cohom；r=1,2各选真正p-new h_(p,r)。[中央精确零/两p²](results/R1082-central-winding-zero-and-two-separate-p2-contents.md)：原中央两旧箭wχ真0；完整交数及(j+1)尖点补偿经任意深同一投影给d0=0。原一次核全杀给d1+d0∈p²，故d1,d2分别p²整。原唯一门(d2+3d1)/(96p²)非零；ST两原平方无相消待审，单权非零不代全和。
 
 ## E389：同一旧非core点的真实下降
 
