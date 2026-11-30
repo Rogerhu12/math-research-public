@@ -82,3 +82,6 @@
 
 
 **R1082：原完整CW读数与真实原Heegner指数平方的精确等式**：固定正扭曲E′的真周期/导子为Ω/√d、df，严格Honda同构使(s′1/s1)^(p−1)=1；两个原完整(C)与同J GZ给t_p²=d Cnorm/Cnorm′。保全部p+1商的norm cotangent及真实Frobenius外相位，Cnorm′还原为固定非零4f′L(barψ′,1)/Ω′的单位倍。因此v(Cnorm)=2vλ(t_p)，原bad迫P至少二次λ可除；仍需∞p的一次精确性。 [完整证明](../results/R1082-original-cw-heegner-index-square.md)。
+
+
+**R1082：原J真实纤积、全部紧Kummer条件及原CM除子的首socle类**：四维格为T_E×_W T_g、R自由秩二；局部饱和逆像保全部H⁰连接类，负Sel=R e，正Sel=(p Sel_old,0)。原D_m=ε(t_p/p)e，其实际p可除指数为vλ(t_p)−1，首Kummer是W_sub中的overline(t_p/p)κ_W(χ(𝔭)Q0)，且子模到全L/pL的H¹注入。原bad迫真实子模类零；∞p非零仍未付。 [完整证明](../results/R1082-actual-jacobian-fiber-product-socle-kummer.md)。

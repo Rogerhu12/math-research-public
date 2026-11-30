@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 08233ab66770d1515d7b0926bd5ed95e8db06b6e；私库 28f8f7249b9e73a77c81fb49b4e7b6d2aff2dd9d；2026-11-30 08:52:35 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 08:52:34 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 110563a2afecc321908f267f6898e19c72a89ae3；私库 d09ef15160d461cab644ff4a0eb5c2325fadbd69；2026-11-30 08:58:50 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 08:58:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 主攻一：固定E137的原点整指数
 
@@ -53,3 +53,6 @@ E:y²=x³−137²x，rank≥2已付。全部旧Taylor/HB、真边/环类norm、�
 
 
 [原CW＝Heegner指数平方](results/R1082-original-cw-heegner-index-square.md)：E′=E137^d、f′=df、Ω′=Ω/√d、η′=η，真实[−p]Honda同构在p扭上给(s′1/s1)^(p−1)=1；两原完整(C)式与GZ比例精确给t_p²=d Cnorm/Cnorm′。全p+1真实norm商特纤维cotangent同Fr，标记T_t↦T_cbar(t)把外反型改成ε′(c)^−1 F′+(O)，固定F′+(O)=4f′L(barψ′,1)/Ω′非零，故所有大p的Cnorm′单位。因此v(Cnorm)=2vλ(t_p)，原bad迫vλ(t_p)≥2。**主门改为同一P在∞p恰一次λ可除，不能用另一点本原替代。**
+
+
+[原J纤积及首socle Kummer](results/R1082-actual-jacobian-fiber-product-socle-kummer.md)：剥去端点旧块后，真实四维格L=T_E×_W T_g，为R=Zp×Fp Zp自由秩二；ε=(0,p)。各处真正紧Kummer是有理条件的饱和逆像，保H⁰(Kv,W)连接类；global H⁰(W)=0使Sel(L)等匹配对。负号Sel(L)=R·e，e=(χ(𝔭)Q0,Qχ)；正号恰(p Sel_old,0)，不删未知余秩。原D_m=ε(t_p/p)e，实际MW的p指数=vλ(t_p)−1；其首Kummer位于W_sub⊂L/pL，等overline(t_p/p)κ_W(χ(𝔭)Q0)，商W读数恒零。原bad迫此子模类零；**待证∞p该真实类非零。**
