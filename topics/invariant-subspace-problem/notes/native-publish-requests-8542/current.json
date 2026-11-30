@@ -1,32 +1,32 @@
 {
-  "number": 4024,
-  "message": "ISP 4024: pay the two true D polar heads with all original kernel errors",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-true-D-polar-units-4024-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-true-D-polar-units-4024-8542.md",
+  "number": 4025,
+  "message": "ISP 4025: eliminate the true D scale from four original theta coefficients",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-scale-free-theta-4025-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-scale-free-theta-4025-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4021/23全27及D高jet，4024真D c2/c3付；4022 HBx0 Λ/切向付；3971尾冻。"
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4025四真θ值消D尺度，完整27保；4024 D两头、4022 HBx0 Λ/切向付；3971尾冻。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4021同θ全27、4023真D最高三P/两H后，[4024真实D极式两头普通付款](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md)给完整fD=Δpos⁴t²(W+Ht)+Δpos³U t(1−t)²+Δpos²V(1−t)³及Δpos²H=s²(s−2)(s+6)−ΔposU+V；c2保UV误差、c3字面等于Δpos²s²(s−2)(s+6)，二头真unit。原余单根rD=−W/H与0/1/∞及三个真实邻点均以原单位/真实K4边分离，零因子2[w]+2[D]+[rD]保重数。只付真c3，不付P13方差头或N未知一次头；四无δθ值/全27二次D尺度/P15≤960/y首一10诸纯稿根审待逐条推。HBx0 4013q/4014f/4022Λ与真B切向已成，真二jet新稿待审；其余x0/HB整图/无活动余根/外部H重根/双差七值/其它分拆继续，3971尾冻，普通ISP未完成。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4021同θ全27、4023真D高jets、4024真D c2/c3已付。现[4025四个无D尺度的真θ原系数](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md)由实际MD=p eDᵀ+eD pᵀ、p=q5，完整N_MD=dP3(p,X,X)+真实XD误差给n1=dP15、m1=dP14/3；原P15/P14普通消去H10/H9的δ，形成Φ15/Φ14/Ψ10/Ψ9度≤10/10/12/12。全部三个真实边的K双和、半极化和ε0²/ε0³/εm误差保，所选四原系数加ε0的理想精确两向等价；不以四值代替原27或付未知头。全27二次D尺度/P15≤960/y首一10后继已全文根审待逐条推。HBx0 4013q/4014f/4022Λ与真B切向已成，二jet353行新稿待核；其余分拆与x0/HB整图继续，3971等旧尾冻，普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **纯原因式及普通单位／真实 D polar 的双重零、余单根和 c2/c3** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md)。原U/V误差完整，c3字面为Delta_pos²s²(s−2)(s+6)，c2由已付W回返；全余根分离由真实K4边支付，保2[w]+2[D]重数。P13未知方差头仍保，0数学执行。",
+  "indexEntry": "- **纯普通消尺度／同 theta 的四个真实 P/H 系数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md)。真实MD交叉块由q5自身构成，完整三极化普通消H10/H9的D尺度，得次数≤10/10/12/12的四值；保完整epsilon0/epsilon_m及所有原矩阵项，所选四系数理想双向等价。未替代完整27，0数学执行。",
   "logLines": [
-    "4024纯稿cbf57f540bd5c882fd24b6898f39790485894bd5/6683B/220拆行/SHA256ca51bf0afb24c71f262062ed8c262df77128a662969b93e02ece87e4ff78dab9根全文静审，原帧barv5=−v(s)符号与齐次展开全核；0数学程序。",
-    "真实fD完整因式保U=QT(s,rho)、V=Q(s,rho)，不反t−1；Delta_pos²H=s²(s−2)(s+6)−Delta_pos U+V。c2保UV普通误差，c3的UV字面抵消为Delta_pos²s²(s−2)(s+6)。三E8评价常数/旧全W单位来源逐项核，非选根非泛域推断。",
-    "余rD=−W/H、rD−1及全部ti−rD均由原单位/三个真实K4边支付，完整齐次零因子2[w]+2[D]+[rD]保厚度。只新增真D两系数单位，不支付HD方差头或任一N未知头。",
-    "该纯增量接4023最高jet接口，完整27、三根排序、theta和尺度都保；后继已审四θ值/全27二次尺度/有限核心逐条推，一般分歧图及普通ISP仍未闭。"
+    "4025纯稿ebfddbdb441d2e12c5363a3c73184b809783af1e/11261B/378拆行/SHA25640dcdc119cecbacd9946b5a11252574f45cffa718822d25542ba20d0af35c52a根全文核；0程序/导入/试跑。",
+    "从完整N的四项直接展开真实MD，得dP3及完整XD误差；实际q5=p且q4_D=0，准确n1=dP15、m1=dP14/3，原H10/H9用2dδ和4dδ/3原P倍消尺度，无新头倒数。",
+    "三个真实边的S1/S2/S3和T双和、全部五迹及16J²L8K双线性恒等式逐项核，得Φ15/Φ14/Ψ10/Ψ9次数≤10/10/12/12。全部ε0²/ε0³/εm和真实半极化因子保，选中四系数加ε0在原恢复环有精确三角双向理想。",
+    "完整其余P/H、六mean、同γ/δ/λ及全部位置根继续施加；不称四值互素或原图空，后续全27二次D尺度/有限核心逐条发表，旧冻结尾不动。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md",
-      "blob": "cbf57f540bd5c882fd24b6898f39790485894bd5",
-      "sha256": "ca51bf0afb24c71f262062ed8c262df77128a662969b93e02ece87e4ff78dab9"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-four-scale-free-theta-original-coefficients.md",
+      "blob": "ebfddbdb441d2e12c5363a3c73184b809783af1e",
+      "sha256": "40dcdc119cecbacd9946b5a11252574f45cffa718822d25542ba20d0af35c52a"
     }
   ]
 }
