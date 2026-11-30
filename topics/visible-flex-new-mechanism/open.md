@@ -112,7 +112,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 [单一可加密Cartesian完整盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)保原完整材料、真极点、开领和五次位置精确加密；六迹同位微分，系数细化不授等距收敛。其原11源run46493814983已真实0新增，结果见B/C返回note。
 
-C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新增档：共同W(Yβ)+sinβU(Yβ)+(1−cosβ)V(Yβ)作用原上盘及整壳，四阶紧支环境场跨原缝，全六迹来自同一位置。固定原C g，W可改变F0；材料位移/初D的导包含初末两腿。原实际峰/相位邻域、两手性和双序球同解，40/80/120角及8/16/24相分别真实读取；新接受和费用单记，尚无合格闭族。
+C19全时XYZ已实际返回，完整时变位置及六迹、初末两腿材料导、旧有序峰保[原note](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)；当前C24后继沿HANDOFF，有限读数不授全域。
 
 B/C原零新增及旧材料比较的数组/费用/失败范围见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)；最新B/C实态沿HANDOFF，旧.32232不冒δmat，有限样本无连续覆盖。
 
@@ -172,7 +172,7 @@ B/C原零新增及旧材料比较的数组/费用/失败范围见[原note](notes
 
 原λ4两U的181/202实际返回、费用及全部拒因保[原note](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)，最新真实后继沿HANDOFF；有限binary不授连续幅，全g/reach仍须同体解。
 
-完整U结果追加宽入口证明：原λ4初形不变，仅新turn r=11/40、e=1/20；凸投影给解析全闭嵌入，7/32真实两quarter初弦>2.407/末<.781，δmat>.813>.8046，marks+真尾点另证δE>0。实际有限原函数不自动继承该证；新binary7/32与真实六迹/全g/reach另由对应实体读取。
+宽U完整证明在原结果：同λ4初形、r11/40/e1/20、7/32真实两quarter给δmat>.813，marks/尾点给δE；实际finite原函数/六迹/全g/reach各核，不自动继承。
 
 [ε初弯的新固定g](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)明确换输入：ε=1/4096，保同一个gε，初D<2.696，解析材料幅≥.824/独立δE>0；全部原弱g误差只在du²，尚缺全壳同g/reach。[逐标截面刚性与同一有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)排精确刚截面类，四XYZ释放此限制。P38端校准、三段128Gauss的同一位置/六迹，解析误差2π³⁹/39!，binary实际另测。七件22sweep/1150秒直接求全壳，无旧数组/接受数继承；原λ4两U独立。
 
@@ -187,6 +187,8 @@ B/C原零新增及旧材料比较的数组/费用/失败范围见[原note](notes
 [同一个完整平滑闭族的厚度与两位移](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)：显式共同材料M和真位置，端锥/距离投影、短弦Hessian/长弦转移证明全过程reach≥.102，D0<.993，δmat>.313、δE>.10。新g为a0=.03初形诱导，σ=2⁻³⁰的C⁴全域hinge；不继承原λ4/weak任何数值或费用。原母形三Gram误差>1.1，须真实空间修形并在同g继续至完成精度；几何三条件已证不等于等距完成。
 
 [整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)同闭族D<.655/reach≥.066/δmat>.205/δE>.0155，完整两侧剩f dh剪切；七源5真钟、88XYZ窗+20真实滑移响应直接求全体。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
+
+新自由旋转g静环六源另起：真实6姿/235控制先共同选位置和三角均g，保存后同g修全体；原800b的H32/H33各真实0增及失败已刊，不把较大材料比与曲率/球失败拆开。新静环的全部g、完整reach、真实D/两O3幅仍须同体成立。
 
 ## 6. 其他保留的正向子问题与排除范围
 
