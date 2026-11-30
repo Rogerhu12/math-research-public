@@ -113,6 +113,15 @@ def cover(work, seen=None):
         if [r["i"] for r in rows] != pending or any(type(r["pass"]) is not bool for r in rows):
             raise ValueError("Actual written row identities differ from the inherited partition")
         yes = [r for r in rows if r["pass"]]
+        for row in yes:
+            if ident["mode"] != "metric":
+                b = row["bounds"]
+                if (not b or len(b) != 8 or not all(math.isfinite(v) for v in b)
+                    or not (b[0] > .015 and b[1] > .115 and b[2] > .348 and b[3] > .115
+                            and b[4] < 1.879 and b[5] < 3.759 and b[6] > 0 and b[7] < 1)):
+                    raise ValueError("An inherited complete leaf does not meet the original geometric gates")
+            if ident["mode"] != "geometry" and not (0 <= row["upper"] < ident["goal"]):
+                raise ValueError("An inherited complete leaf does not meet its original metric gate")
         missing = [r for r in rows if not r["pass"]]
         if (len(rows), len(yes), len(missing)) != (entry["checked"], entry["paid"], entry["remaining"]):
             raise ValueError("Written classifications differ from the original directed receipt")
