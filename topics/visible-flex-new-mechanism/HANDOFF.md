@@ -26,9 +26,9 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 ## R935新静环：真实10态同f2ee的斜直线/全局力续算
 
-此前两个独立材料2192937a的真47（独η.98093/κτ155.49）及2b9680a的真44（独η.77212/κτ6.2572），真实q/费/跨时弦失败沿前册索引及各note，未合步/未成全体。原偏心硬球/大角滑标η>.998/裸竖带reach<.12均已限定证明，不重扫。
+旧2192937a真47/2b9680a真44的源/费/独峰沿notes，三材料不合。偏心硬球、大角滑标η>.998、裸竖带reach<.12各限定旧类，不重扫。
 
-[真圆弧10态](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310：5共同设计后5同g，冻SHAf2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883，有限材料比.47201/Dsample5.30917；同对.03113→1.66857、应短≥1.06183。初比较4/3208065154ns、主175/167582158486ns；空间把手只点格正而独圈失败，未混进母优化。
+[圆弧真10](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310：5共设+5同g，冻f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883；跨时同对.03113→1.66857需短≥1.06183。比较4/3208065154ns、主175/167582158486ns；失败空间把手未进母优化。
 
 [真斜中段/round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)及[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)各自接真10/同f2ee：原q、整末圈、XYZ和固定g力同体；固定G不重置，纯钟不改像/reach。77纬两求积，旧短/长相各锚新对，全g/reach仍开。[有限容差双环比较](results/R935-two-concentric-material-annuli-at-finite-metric-error-and-positive-reach.md)5件只对重构有限系数及显式余量给有向结论，原父未存表SHA/解析模型未排；不拦两真实空间续算。
 
@@ -42,7 +42,7 @@ H支0零增/支1单步、材料登记实0+0及先前两中断源/费沿notes保�
 
 C19/C21→C24及独C10的真源/费/峰沿notes，不合步。[Green实际0增](notes/2026-11-30-r940c24-complete-bipolar-green-return-and-the-168-angle-rolling-partner.md)run46524895684/官档15430309579/2074401456877ns。独168×21 η.123640819/κτ1.09134521@upper(.6916744,3.1418719)；phase96负球upper(.518,5.1625133)→(.526,5.1701239)亏.00019576068。材料长度下/上.52010849/.53177978，新采D9.81863254；旧9.818569696真标签保留。全g/reach/幅尚开。
 
-4源接此真官档，16相/三非恒法向+原法向，零合力标量源和全球Poisson回收XYZ；旧五网/坏对与新184×23同读。任正则球图的真迹/切向力差控制三Gram（3π/8、Lp与λmin因子），不用g共形图；有限Galerkin不冒全点。
+4源接此真官档，16相/三非恒法向+原法向，零合力标量源和全球Poisson回收XYZ；旧五网/坏对与新184×23同读。任正则球图的真迹/切向力差控制三Gram（3π/8、Lp与λmin因子），不用g共形图；有限Galerkin不冒全点。[单法球图的多真逆像限制](results/R940C-one-normal-sphere-map-at-several-material-inverse-images.md)：三独立S迫Φ局部圆刚性，analytic才全局；各材料独立法向控制未排，近样本法向不冒真同纤维。
 
 ## R938：旧λ4/弱初g实态保留
 

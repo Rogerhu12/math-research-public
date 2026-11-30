@@ -91,7 +91,7 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 
 [单一可加密Cartesian完整盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)保原完整材料、真极点、开领和五次位置精确加密；六迹同位微分，系数细化不授等距收敛。其原11源run46493814983已真实0新增，结果见B/C返回note。
 
-C19全时XYZ已实际返回，完整时变位置及六迹、初末两腿材料导、旧有序峰保[原note](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)；C24 Green真0后接单法力全XYZ，168坏对保留，有限读数非全域。
+C19全时XYZ已实际返回，完整时变位置及六迹、初末两腿材料导、旧有序峰保[原note](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)；C24 Green真0后接单法力全XYZ，168坏对保留。单一Φ后复合法图的三真逆像限制已证；当前材料依赖法向可分别改各片，未被排。有限读数非全域。
 
 B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)；B登记及全位置导均实0+0后接非仿射五标力/时变正框，固定F0；续接实态沿HANDOFF。旧.32232非δmat，有限样本非连续证。
 
