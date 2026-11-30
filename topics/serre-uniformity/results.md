@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原正Miller原函数与全标记Hermite横截（已证明）**：[R1500](results/R1500-original-positive-Miller-primitive-full-marked-Hermite-and-middle-Jacobi-slot.md)原P2恰正Miller臂dJ=M_BdF_Q²的有界整原函数，J=F_Q²E、degE≤a−1；P3保全部SS及附加−Q的w^p。全k低槽+N+1节点以真d_k单位唯一插值，显式m_Λ保V_p0。完整P2/P3遂等价两个指定N维余式成合法非零比例，非仅四子行；V_p恰同PC中槽/有限半差，截半和未称unit。
+
 - **原自然零处的新扭迹与两个斜率（数值证据）**：[新扭迹精确结果](notes/2026-11-30-original-twisted-halfpoint-trace-probe-outcome.md)：run46398975769/job141780181213成功；实际惰性p131,t9的TH3余数262、E/p=2，Jnat93/Jtw114，定向n_p15130和全部整性通过。旧自然D/p0未重算；仅此新必要式有限见证，固定全球例外未逐p支付，不外推或重跑。
 
 - **原扭半点包的Hilbert配对与定向Frobenius迹（已证明）**：[R1499](results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md)原两扭倒数包全p外虚单位，四p位同二次符号给各包自正交，无新秩/Sha假设。真实CM [r_i]消浅，AH深J读数保σ；μp反号锁Trace条件。TH3为定向n_p的K₀有理三临界迹，n_p符号由真实Frob定；TH4与原χ₁/χ₂/χ₄共δ且不反除Jtw，全部零支保留。统一排原四点仍待。

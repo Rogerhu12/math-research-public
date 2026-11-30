@@ -42,6 +42,8 @@ R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的�
 
 ## O1：原两jet及真实p进位
 
+[R1500](results/R1500-original-positive-Miller-primitive-full-marked-Hermite-and-middle-Jacobi-slot.md)原P2恰正Miller臂dJ=M_BdF_Q²的有界整原函数，J=F_Q²E、degE≤a−1；P3保全部SS及附加−Q的w^p。全k低槽+N+1节点以真d_k单位唯一插值，显式m_Λ保V_p0。完整P2/P3遂等价两个指定N维余式成合法非零比例，非仅四子行；V_p恰同PC中槽/有限半差，截半和未称unit。
+
 [R1497](results/R1497-original-two-Miller-affine-rows-and-second-kind-first-p-slot.md)原R_c/(3κUP)=Z₀/(A₁²f₁)+V/(δU)，全部SS主部及真−Q留数保留；两个指定G均有共同−β₀/A₁²，可联∞行且不除V_p。真正补原函数首p槽为δ(3H_a−2H_N)/(3κγ^(p+1))，在G₁恰贡献χ(3H_a−2H_N)、G₀无；完整Ξ′还保指定C/P槽−6及全部高尾，不以调和和预设单位。
 
 [R1495](results/R1495-original-three-torsion-de-Rham-mean-and-Miller-negative-two-boundary.md)同一G₂下降原E₀，唯一−Q的p极系数恰原K₄；减指定Ψ后进L((p−3)O)。δ=3/(κ²β₀)，deg≤a−1的de Rham均值等完整物理SS和，下一共振不外推。T1/Tzᵃ右端是真F_Q⁰/F_Q⁻²的−Q高槽；R_c=PI−e₀C−BᵃD_*和有界源完整保2a−1补项，四行矛盾未付。
