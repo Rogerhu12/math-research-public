@@ -81,3 +81,5 @@ R1082（已证明）：固定一次p0的真实G*及N*，保原137全Gauss/tame�
 R1082（已证明）：同一h1转B_{p,∞}、同l1/137，真整Φ先入radical，Hasse/KS和Serre-dual惯性排除给H′bΦ^p=c f1逐SS标。两真实ram CM结构lift的L满足traceΦY/p≡−Tr(cL)；完整−685p/137 genus点由GZ为tors，故全L=0。整余差E的原有号全和恰g′137(−5p)/p²，非零足够原u1价1；全和非零未证。 [完整证明](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)。
 
 R1084（已证明）：同一原xw真点给primitive z0=x⁻¹N_tz，N_t kerN_s=xM_C0^0、缺口Z/n，δ(z0)属通常Sha。R1改transverse后第一真D_s有限Selmer不变；全部实际t底层检验恰落W+s-fixed，R0完整−χ_s∪B保留并由原X2/Z单位pair杀斜率。s不变/对称/c反号使B_t(W,W)=0，故原z0首次t障碍对全tester为零；未称全norm或Sha有限。 [完整证明](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)。
+
+R1082（已证明）：在原Φ同一晶体框，两个真实结构CM点的w±=(pC±s)/barE；GM的(p,w)^4 PD厚化与Gaussian形式群给原L模p²三次jet，反不变性补s⁴到s⁵。原E modp精确为Tr(J_A barE+A0C+D1 C²/barE+2D2 CE/barE+D3 E²/barE)，第二Witt标消去、D1逐点unit。全2/137有号和仍原g′137/p²；真Hecke切差的完整平均0，不能推出非零。 [完整证明](results/R1082-the-original-crystalline-cubic-cm-coefficient.md)。
