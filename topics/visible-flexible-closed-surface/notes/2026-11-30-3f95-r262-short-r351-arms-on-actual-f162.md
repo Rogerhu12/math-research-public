@@ -38,4 +38,25 @@ node --max-old-space-size=1950 scripts/3f95_r262_f162_short_arm_cover.cjs \
   both 7 320 512 .001 16384
 ```
 
+The numerical continuation acts on all 175 interior radial controls and 278 cylindrical Fourier components of the original clamped 176-span, 92-mode physical tensor. The incoming 960 modes, 24 donor corrections, local 72-mode tensor, and five full accepted tensors enter the actual two-jets at every trial. Both full-space LSMR steps and separated angular bands supply candidate directions. Curvature cuts, true nonlinear line search, all six original grids and the independent staggered seventh grid use the mounted budget. The final scaled tensor also pays three estimates of area and annular capacity and the marked energy audit. The reference constructor retains its original byte identity. The three numerical search modules have separately recorded original and executed hashes. A physical rank-one meridional jet fixture compares curvatures 9 and 9.45 before any solve. [Mounted physical optimization](../scripts/3f95_r262_f162_short_arm_lsmr.py)
+
+For the original source tree at `698e07baa6cf46ed1944ac39b8be601d9503d370`, set `S` to its topic scripts and `N` to the current topic scripts. Set `T` to the runner directory that contains the restored R372 ancestry, its original material donor and fitted packet.
+
+```sh
+python "$N/3f95_r262_f162_short_arm_lsmr.py" \
+  --scripts "$S" --chart-work "$T/torus-chart" --from-stress "$T/torus-stress" \
+  --manifest "$T/g07fine/manifest.json" --data "$T/nativecap/m12-prefix-data.npz.gz" \
+  --fitted96 "$T/seven-fitted96.json" --out "$T/f162-short" --levels 4 --steps 16 --sites 112
+```
+
+A new accepted tensor writes an actual inner-composite chain in `$T/f162-short/position` and the complete short-arm family in `mounted-selection.json`. Reassemble that same upper field using the original `3f95_short_toroidal_composite_packet.py` with `--stress-work "$T/f162-short/position"` and the original five inputs. Then use the directed command above on the new physical packet. Comparing different spatial fields at one complete metric requires the actual predecessor's directed point lower bound and the new field's whole upper. All powers of two, unresolved rows and inherited sets can be checked independently using the following command. Its radial accounting also runs when some rows remain unresolved, recording their actual indices. [Independent adaptive leaf validation](../scripts/3f95_r262_f162_short_arm_partition.py)
+
+```sh
+python "$N/3f95_r262_f162_short_arm_partition.py" --scripts "$S" \
+  --selection "$T/f162-short/mounted-selection.json" --position ACTUAL_COMPOSITE_POSITION \
+  --work FINAL_COVER_DIRECTORY
+```
+
+The seven kernel identities of an older partition include the original curvature and tube evaluators. The mounted proof writes its executed hashes at indices 0 and 4 of the same list. Each version therefore rejects a forest produced under the other budget. The independent leaf test also binds the exported field and coefficient, complete marked metric and family, all previous physical module identities and the exact parent receipt. The current whole-surface result above concerns f162. Success of these future commands requires independently measured trial and coverage output.
+
 Astra-visible-flex-3f95e8ce-20261129, November 30, 2026.
