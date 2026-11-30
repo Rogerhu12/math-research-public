@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[实际除点域与平移理想边界](notes/2026-11-30-original-division-fibre-and-even-Kummer-relation-kernel.md)证明原偶单因子的Kummer关系核在D、Dk和真[p]除点域中相同，核纯奇/原族逐项偶。完整[p]拉回只在各纤维内平移，不使原v平移；原偶评价若平移稳定则像≤1，与R1465原完幂分支大p的rank≫p矛盾。原v²/v^(2p)权实际为a⁻²/a⁻²p，在增广代数对应两个近socle单项，生成理想仅维5；即使另有有向稳定评价，也不产生先前低次数平方理想的维数矛盾。带方向子因子及其原偶返回箭头仍待。
+
 [谐二次双平移临界札记](notes/2026-11-30-original-harmonic-double-translation-and-two-critical-normalizations.md)完整核v²z⁻²的e层及v²N(z)⁻¹的p(p−1)、e+p−1两层。绝对B^(p−1)D^(p−3)X(P)=0已由原Ψ(P)/Ψ(T₆)和6G_e(T₆)=(2^e−1)(π^e−1)G_e(O)支付；G_e(O)至多一重p分母。后两层为4e²F^p、4e²F，恰匹配(1+bϖ^(p−1))^p；不能孤取晚层迫F0，亦未处理更深层。
 
 [R1466](results/R1466-original-norm-circles-short-augmented-relations-and-spectrum.md)同原𝒜_t=∏_(Nv=t)u_v（±计二）降全实循环J、[J:Q]=p−1，pth根亦降J。圆加法能量≤3(p+1)²及Norm一频轨给均匀Fourier O(p^3/4)，矩形误差O(p^3/4log²p)；仅删O(1)异常圆避对数奇点，原圆均值误差O_d(p^31/32log³p)。增广零的非零整数pth关系须ℓ¹>c_dlogp，U²−1乘积公式保有限/实坏位总高度。每个l|p−1分别迫≫logp条l-primary满阶Norm角色，与R1465忠实谱不交；不保证同一组全满阶、指定两低权或全Zsplit。
