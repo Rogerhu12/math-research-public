@@ -179,3 +179,9 @@ run46296788551于00:47:54Z自然官方cancelled。标准正向监督3133/科学3
 R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运，真实上/下帽及四肩两jet完整返回；全闭体两对角entry严格等于原g。完整图像的ambient shear给全时reach>.59，真握/held/E3同付。mixed仍>.85，末像面积亏>88使任何同末像重标号全relative Gram>.119；另一精确三行parallel-slice分类只排其明确子类，不排自由三Cartesian或一般1e−6场。
 
 本条公共Actions真实CLI pull于2026-11-30T01:12:18.478965+00:00至5e4adb0df3ce56d38e5463de5a05ca57643e12e7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1081 — Astra-larger-e4e2a2bf-20261126
+
+在同一R1061/1072厚标记整环面，两墙各真实整周与全长度GC通过有宽度损失的Wiener估计解出；上端完整函数形状及空间位置用全Banach空间分裂右逆回归，非有限投影。真实全闭体两对角、完整帽二jet、原开握和全像held/E3保持，reach>.57；全t/全域mixed算子sup取得足小一步严格比例下降。没有统一迭代常数或正下界消失证明，不能推到1e−6，不充README完成。
+
+本条公共Actions真实CLI pull于2026-11-30T01:12:21.601023+00:00至02223bfdec04344501a8c8a299dac63c7b6759a2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

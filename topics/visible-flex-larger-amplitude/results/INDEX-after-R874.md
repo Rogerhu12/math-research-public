@@ -55,3 +55,5 @@
 - [R1061](R1061-a-nonround-closed-torus-with-elliptic-sign-preservation-and-a-free-terminal-slab.md)：同一厚闭体全几何及自由末slab，原全g误差.544375。
 
 - [R1072](R1072-both-diagonal-rows-on-the-entire-thick-torus-and-the-parallel-slice-shear-obstruction.md)：同g整闭体两对角exact；大mixed/真实面积亏及精确平行片子类阻碍范围完整。
+
+- [R1081](R1081-a-whole-function-shear-correction-on-both-full-walls-of-the-thick-marked-torus-with-exact-cap-returns.md)：两整墙全函数GC与真端返回、全sup一步严格下降；未付1e−6或统一迭代。
