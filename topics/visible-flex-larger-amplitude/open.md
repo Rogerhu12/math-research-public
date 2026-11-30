@@ -12,7 +12,7 @@
 
 ## 活跃原 Run156
 
-source c8679fd6782edf31091678283fa924faa130f31a，run46519269848/job142203280356。首note仍未见，科学PID/g/迭代未知；行政step进行中不冒数值进展。完整入口 computations/run156-static-ellipse-{request,complete-delivery,parameters}.json。R1221真seed/pooled .11初始目标；原12stage共256物理步：设计24/24/32、fixed12/16/20/20/24/24、refit16/20/24。全部LSMR、training/doubled、五真实帽phase、21整网、全部真clock分段8/16补点及原节点保。
+source c8679fd6782edf31091678283fa924faa130f31a，run46519269848/job142203280356。首完整原note记录supervisor2498、科学PID108982于23:33:55.088072UTC启动；deps成功且全源核验一致，scientific_progress仍null，冻g/迭代/退出尚无实际记录。完整入口 computations/run156-static-ellipse-{request,complete-delivery,parameters}.json。原12stage/256物理步及全LSMR、training/doubled、五帽phase、21整网、真实clock分段8/16与原节点全部继续。
 
 三设计后仅冻一次g；P3.04修复只在freeze前。frozen word和每prolonged stage输入先持久保存；后缀续全场/g/source/参数/下一stage/iteration/damping和完整artifact。75是交接，不是完成；不删后缀。拟合候选须自己付全管，不借seed。22:21独立HEAD原log为API303→Azure404，无size、GET=0；不推科学失败。未来行政元数据计数优化只备稿，待真实完整parent才审后续，不动活source/预算。
 

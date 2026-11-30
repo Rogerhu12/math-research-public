@@ -4,14 +4,14 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T23:47:44.341326+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a568adf3daa1dec1110c5b9e1676eefe65037aa1；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T23:47:47.681015+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ec75c73fbcb7791b03b1eebdea0ce71d536cb44f；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；逐结论普通CLI推，NFF即时rebase重推；至少每小时真pull、核双README，只读新diff。科学仅公开Actions；不增fixture/AST/准入，不减预算。先metadata后单件整读<100KB且非binary；题≤200MB、文件<5MB、MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份必保；活输入、prepared、真父和唯一未知原件不退。
 
 完成须同一个连通闭C²嵌入场、全t强C²、一个固定SPD g；D=diam整F0，含反射E(3)商后的δmat≥.2D且δE>0，材料滑移计入；全t reach≥.1D及全域relative Gram≤1e−6；同g/参数/全t真实精化到原solver或机器容差，多个真实整mesh。作者a6af41f5已删H/δhold；有限点、局部曲率或旧held不代全条件。
 
 ## 当前实际研究
 
-- Run156完整原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；23:07实际step5仍in_progress，最新main无首note，科学PID/冻g/迭代未知。独立HEAD原logs仅API303→Azure404/无整size，GET=0，非科学失败。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json；原256步全预算继续。
+- Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；首完整note证supervisor2498、science PID108982于23:33:55.088072UTC启动，deps成功且全源身份一致；该note无迭代/冻g/退出，不补造。原256步继续；入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json。
 - 同R1221 seed/pooled .11初始目标，三设计24/24/32、六fixed12/16/20/20/24/24、三refit16/20/24，共256原物理步，全部LSMR/训练及doubled/五帽phase/21整网保。三设计后只冻结一次，原frozen word与stage输入先持久落盘；交接传完整场/g/source/下一iteration/damping/全artifact后续，不改已冻g或删后缀，75不是完成。
 - Run155原全准备未启动保控制eb05d393ff85a5918b2912d407b0a681913d0b07的prepared-run155及original-revisions；154原低H布局全准备保69267023a345d1920fcf9ad66a7f73d89ab887fc，未启动。二者均无PID/冻g/结果可补造。
 - R1220整保护腰所有材料内距已exact，仍腰–帽心有差；R1221真等周长圆化种子全D<4.28/独立全phase reach>.429/δmat≥1/E3>0，两整fillet/plane/cap三Gram准确，余实际1.25颈。R1223同预选g旧真实>.292→新全<.290，图像与腰标号相同保几何；非ppm，独立源不覆盖156。
