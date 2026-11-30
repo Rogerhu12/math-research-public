@@ -53,3 +53,7 @@
 ## R938：两端真实Cartesian单场与统一正角钟
 
 见 [完整构造](results/R938-one-hard-end-Cartesian-field-and-one-angle-clock-on-each-buffered-bridge.md)。原两缓冲g和恒γ=.08保持固定，每桥共同真硬端位置/径切向/径加速度定一个Hermite场；所有新增Cartesian基两端二迹为零。单一正平均密度的角钟与尺度同时在端部二阶消失，继承共同角导及混导。真实锥接口用同一邻接单元的有限六迹，另测其与原连续解析锥的差异，不把有限值声称成解析身份。原第5提案90系数只用于新物理种子，完整新壳重新测全部Gram、两套全orbit与直径。本次同时只修已失败双序消费者的JSON布尔，不重复旧科学量。
+
+## R938：双序网格界转移到真实光滑全族
+
+[完整条件证明](results/R938-conditional-transfer-of-swept-mesh-bounds-to-a-closed-surface-with-reach.md)先用真实reach和三角方差得到单侧ε，再用最近投影同伦/degree得到全闭面的反侧界。圆缝的插值误差b给两有界分量真面→对应PL的ε_b=max(ε,3b)。有真实材料插值h和存储顶点误差σ时，正序上界U_+加2σ+ε_b+ε，反序上界U_-加2σ+ε_b+h，全held取二者max，不依赖高度或静补旋转对称。另保原有高度时更尖单序转移、真实顶点两序下界和整D上下界。真实reach、材料与网格前提均须另证，当前坏Gram候选不满足自动转授。
