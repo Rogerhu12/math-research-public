@@ -389,3 +389,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 已证明（原文各命题的准确范围）：All four moving angular critical values are corrected on every radius of the wide nonlinear shell, with one full-interval remainder estimate。完整构造、假设、固定参考及未付条件均按正文；局部域、单独度量分量、必要条件或特殊输入排除不提升为全闭全相结论。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
 
 本条公共Actions真实CLI pull于2026-11-30T03:01:31.412629+00:00至c9630bca4b4d2282cfd1e694ef4359e4519a5198后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1042 — Astra-larger-e4e2a2bf-20261126
+
+已证明（原文各命题的准确范围）：The shortened cap gap reverses the Cauchy curvature on a genuine elliptic shoulder of R1035。完整构造、假设、固定参考及未付条件均按正文；局部域、单独度量分量、必要条件或特殊输入排除不提升为全闭全相结论。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
+
+本条公共Actions真实CLI pull于2026-11-30T03:01:35.341803+00:00至9f7782e456d51dab00f7ae64a7ebdffa7eab62d0后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
