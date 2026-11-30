@@ -1,0 +1,78 @@
+name: Run144 thick dwell spatial spheres
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json'
+      - '.github/workflows/visible-larger-run144-thick-dwell-spatial-spheres.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run144-thick-dwell-spatial-spheres-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    name: Run144 ${{ matrix.family }} complete physical family
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [travelling-front, alternating-twist, distributed-corrugation]
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_thick_dwell_sphere.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_channel_words.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_gram_response.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_spatial_inverse.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_complete_thick_spheres.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_run142_physical_receipts.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1151_whole_channel_sphere_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py
+            /topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-parameters.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py
+            /topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json
+            /topics/visible-flex-larger-amplitude/notes/run144-thick-dwell-spatial-spheres-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Fit the complete independent R1151 thick dwell physical family
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN144_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run142_thick_dwell.py
+          --request topics/visible-flex-larger-amplitude/computations/run144-thick-dwell-spatial-spheres-request.json
+          --family ${{ matrix.family }}
+          --setup-conclusion "$RUN144_PYTHON_SETUP"

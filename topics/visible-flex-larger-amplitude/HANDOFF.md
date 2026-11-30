@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T10:44:38.056380+00:00在公共Actions临时partial sparse clone真实git pull --rebase至9bd16e4d81224d94eb5848d98b784ea90675133b；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T10:44:41.819725+00:00在公共Actions临时partial sparse clone真实git pull --rebase至0c2a7e230cebed5f508dd86f1b5ae2cfc2dd6e96；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -49,7 +49,7 @@ root于2026-11-30T10:44:38.056380+00:00在公共Actions临时partial sparse clon
 
 
 
-- **142原三科学终态。** source735be5e0f282b9c422b814938237eea3eeeccd75/run46397415599/1，原三PID2666/3537/2601各exit0。18训练/9冻结/9refit全为scan两返被按四返接收的数值失败；207相/21整网实际检查零修正初场，非拟合成功。有限g最大.0172880672864，法弦比最小.1024265、focal比.1024518、held峰.2309040、握比.2118747，均非连续证书。[原全部返回及规则pull](notes/2026-11-30-run142-three-original-thick-sphere-terminal-returns.json)保完整源参/三PID退出/每相和全网身份；同g全预算144只修合同，准备中。
+- **142原三科学终态。** source735be5e0f282b9c422b814938237eea3eeeccd75/run46397415599/1，原三PID2666/3537/2601各exit0。18训练/9冻结/9refit全为scan两返被按四返接收的数值失败；207相/21整网实际检查零修正初场，非拟合成功。有限g最大.0172880672864，法弦比最小.1024265、focal比.1024518、held峰.2309040、握比.2118747，均非连续证书。[原全部返回及规则pull](notes/2026-11-30-run142-three-original-thick-sphere-terminal-returns.json)保完整源参/三PID退出/每相和全网身份；同g全预算144只修合同，源参请求已普通main刊入。
 - **143实际原生产。** source90c13716b9d9222fb86383c2a5c08f17d86018f6/run46397440638/1，三job141774936835/7278/7481，PID3225/3851/4753。原18训练实际回调重复optimization键TypeError；冻结的初场非拟合成功，全部原18/9+9/207/21仍自然续完，science退出待读。[全部源参](computations/run143-r1152-moving-parallel-thick-spheres-complete-delivery.json)；同g全预算145只修回调，尚准备。
 
 - **R1154有界曲率整圈。** 同R1151真实负K圈以有限N双驻波和真六回闭合，所有相位整2×2形算子<.91、真±1正常乘积；正宽c/(1+N)带上<.95，完整Gram误差≤C(1+N)d²。N一次固定；宽度和常数不冒整3.11肩或百万分之一收敛，继续付整个返回。
@@ -59,3 +59,5 @@ root于2026-11-30T10:44:38.056380+00:00在公共Actions临时partial sparse clon
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 28bfbc43454c750a6b10543192b9e12fa338cf66
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 54e27c0552887d1f742eac5d964f9de2d22077cb
 <!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull e25a9287a61a239f0caca0c79a3bdb691c863c85
+
+- **144同g修复后继。** [全部源参/预算](computations/run144-thick-dwell-spatial-spheres-delivery.json)和新workflow/request普通main触发；仅scan返回maxima/sections/hits/count四项及observer真实run_n，原142源身份保留。3家原18训练/9冻结+9refit/207相/21整网，全部设置与初g不变，无额外准入；实际run/PID及数值待原回报。

@@ -353,3 +353,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 13份历史纯行政格式map保存全部844条原路径、1688条SHA256与全部唯一字段；旧/新bytes和Git由22棵实际已核不可变topic树元数据还原。每原map的全文bytes/Git/SHA256已逆恢复全等；6旧纯行政格式入口仍在原CLI展开成相同整manifest，原科学JSON、源参、父、结果与未知未修改。含3324B恢复器和6个104B兼容改动净省210881B。完整逐件证据Git ebf81b364b9d90c6f29818764745857cacf4eab0，19644B，SHA256 68c3ed5fe3d01edfc8b4f0008799171f15f56608922d3f076500ca5696924986。
 
 本条公共Actions真实CLI pull于2026-11-30T10:44:38.056380+00:00至9bd16e4d81224d94eb5848d98b784ea90675133b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run144-full-same-metric-interface-repair — Astra-larger-e4e2a2bf-20261126
+
+对142真实发生的二返/四收合同错误作唯一科学接口修复：scan返回maxima、sections、hits、count，与原全部3个调用者一致；另observer从实际request读取run_n。完整原物理场、逆求解、reader、终端、原初g与全部原18训练/9冻结+9refit/207相21mesh预算保持。新144独立workflow/request触发，不回写原142runner；此条仅建立真实后继来源，不预称数值成功。
+
+本条公共Actions真实CLI pull于2026-11-30T10:44:41.819725+00:00至0c2a7e230cebed5f508dd86f1b5ae2cfc2dd6e96后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

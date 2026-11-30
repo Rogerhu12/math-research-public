@@ -120,8 +120,7 @@ def scan(w,target,ts,nr,nq,*,second=False,collect=0,keep_sections=False):
                 if not second and k in ("principal","gauss"): continue
                 loc=dict(point(c,0. if c==0 else 1.,0.,t),coordinates="polar Cartesian")
                 update(maxima,k,float(val),loc,k in ("lambda_min","area_ratio","gauss"))
-    return {"samples_in_regular_charts":count,"phases":len(ts),"extrema":maxima,
-            "chart_extrema":secs},hits
+    return maxima,secs,hits,count
 
 
 def selected(hits,n):

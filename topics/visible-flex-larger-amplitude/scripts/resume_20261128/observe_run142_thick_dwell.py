@@ -31,6 +31,7 @@ runner=identities.runner
 def documents(value,note):
     root=Path(value["command"][-1])
     records=summarize(root,value["matrix_family"],bool(value.get("terminal")))
+    records["scope"]="real per-family Run "+str(value["run_number"])+" files returned so far"
     return (records if value.get("terminal") else durable(records)),{}
 
 
@@ -81,7 +82,7 @@ def supervise_family(request_path, setup_conclusion, family):
     run,attempt=os.environ["GITHUB_RUN_ID"],os.environ["GITHUB_RUN_ATTEMPT"]
     matrix = request["family_execution"]
     if family not in matrix["families"]:
-        raise ValueError("Unexpected Run142 matrix family")
+        raise ValueError("Unexpected public science matrix family")
     prefix=request["attempt_note_prefix"]+"-"+family
     note=TOPIC+"/notes/"+prefix+"-"+run+"-"+attempt+".json"
     work=Path(os.environ["RUNNER_TEMP"])/(prefix+"-"+run+"-"+attempt)
@@ -99,7 +100,7 @@ def supervise_family(request_path, setup_conclusion, family):
     READ_SINCE_PUBLICATION.append([timestamp(),base])
     value=dict(schema=request["actual_observation_schema"],run_number=request["run_number"],
         handoff_marker=matrix["handoff_markers"][family], matrix_family=family,
-        matrix_job_name="Run142 "+family+" complete physical family",
+        matrix_job_name="Run"+str(request["run_number"])+" "+family+" complete physical family",
         run=run,attempt=attempt,source_commit=trigger,initial_readme_checked_commit=base,
         command_identity_sha256=sha(contract),request=dict(path=request_relative,bytes=len(request_raw),sha256=sha(request_raw)),
         scientific_inputs=request["scientific_inputs"],actual_frozen_inputs=None,
