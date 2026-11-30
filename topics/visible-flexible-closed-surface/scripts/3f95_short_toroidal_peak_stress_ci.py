@@ -30,10 +30,12 @@ def main():
     ap.add_argument("--sites",type=int,default=112)
     ap.add_argument("--marked-energies",action="store_true")
     ap.add_argument("--full-matched-grids",action="store_true")
+    ap.add_argument("--coupled-strain",action="store_true")
     ap.add_argument("--expected-origin",nargs=3,metavar=("TARGET","FIELD","COEFFICIENT"))
     ap.add_argument("--allow-new-ancestry",action="store_true")
     o=ap.parse_args()
-    if not 1<=o.levels<=4:ap.error("Request one to four real successive positions")
+    if not 1<=o.levels<=8:ap.error("Request one to eight real successive positions")
+    if o.coupled_strain and not o.full_matched_grids:ap.error("Coupled strain columns are available on the full matched grids")
     chart=read(o.chart_work/"complete-chart-continuation.json");base=o.chart_work/"archive"
     start=o.from_stress/"complete-stress-continuation.json";prev=read(start)
     target=prev["target"];fields=list(prev["fields"]);reference=prev["reference"];chain=[]
@@ -80,6 +82,7 @@ def main():
         mix=root/"search";audit=root/"audit"
         name="full_grid_exchange" if o.full_matched_grids else ("marked_peak_solve" if o.marked_energies else "peak_stress")
         knobs=["--with-marked-energies"] if o.full_matched_grids and o.marked_energies else []
+        if o.coupled_strain:knobs.append("--coupled-strain")
         run(name,*knobs,*args,"--chain",prior,"--out",mix,"--steps",o.steps,"--sites",o.sites)
         if not (mix/"accepted.npz").is_file():
             emit("no_sampled_peak_stress_successor",level=num,target=target,field=fields[-1],search=sha(mix/"result.json"))
@@ -108,7 +111,7 @@ def main():
         accepted.append(row);emit("selected_true_peak_stress_successor",**row)
     report=dict(target=target,reference=reference,fields=fields,ancestors=chain,starting=list(origin),
                 source=sha(Path(__file__)),matches_46324920130=origin==HISTORICAL,expected=list(expected),matches_expected=origin==expected,
-                marked_energies=o.marked_energies,full_matched_grids=o.full_matched_grids,accepted=accepted)
+                marked_energies=o.marked_energies,full_matched_grids=o.full_matched_grids,coupled_strain=o.coupled_strain,accepted=accepted)
     out=o.out/"complete-stress-continuation.json";out.write_text(json.dumps(report,separators=(",",":"))+"\n")
     emit("complete_actual_position_for_composite",target=target,last=fields[-1],accepted=len(accepted),receipt=sha(out),
          interval_consumer_stress_work=str(o.out.resolve()))
