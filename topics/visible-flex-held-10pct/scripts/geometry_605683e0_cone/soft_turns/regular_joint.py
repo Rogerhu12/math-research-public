@@ -18,8 +18,8 @@ from regular_cap_darboux import METRIC, R, W
 
 
 class Boundary:
-    def __init__(self,obj,cap_modes,radial):
-        if not obj.fixed or obj.bridge.sigma!=-1 or obj.port["cut"]["radius"]!=R or obj.port["cut"]["backgroundSlope"]!=W:
+    def __init__(self,obj,cap_modes,radial,allow_design=False):
+        if (not obj.fixed and not allow_design) or obj.bridge.sigma!=-1 or obj.port["cut"]["radius"]!=R or obj.port["cut"]["backgroundSlope"]!=W:
             raise ValueError("The nonlinear disk needs the frozen outward-oriented shoulder and identical rim metric")
         self.cap=RegularCapDN(cap_modes,radial,obj.M)
         self.obj=obj
@@ -34,7 +34,14 @@ class Boundary:
             h=-obj.q*yb[obj.iz:]
             actual=self.evaluate(h,True)
             obj.Dmatrix=np.asarray(actual["slope_jacobian"],dtype=float)[:obj.M]
-            return native_jac(ya,yb,p)
+            A,B,P=native_jac(ya,yb,p)
+            if not obj.fixed:
+                h0=2e-7
+                v=p.copy();v[0]+=h0
+                w=p.copy();w[0]-=h0
+                P[obj.n:,0]=(self.terminal(yb,v)-self.terminal(yb,w))/(2*h0)
+                obj.flow(p[0])
+            return A,B,P
         obj.bc_jac=bc_jac
 
     def evaluate(self,h,jac):
@@ -61,21 +68,22 @@ class Boundary:
         return np.asarray((obj.q*dy[obj.iz:]-np.asarray(out["slope"][:obj.M])/self.scale)/obj.bcweights,float)
 
 
-def solve_step(a,core_adapter=None):
+def solve_step(a,core_adapter=None,design=False):
     if digest(CAP/"regular_cap_config.json")!=METRIC:
         raise ValueError("Canonical regular disk metric has changed")
-    recorded=json.loads((a.freeze/"summary.json").read_text())
-    if recorded["config_sha256"]!=SHOULDER_METRIC or not recorded["solver_success"]:
-        raise ValueError("The frozen complete shoulder was designed for another disk")
-    a.fixed=True
-    a.turn_caps=recorded["turn_caps"]
-    a.linear_peak=recorded["peak"]
-    a.q=recorded["requested_q"]
+    a.fixed=not design
+    if a.fixed:
+        recorded=json.loads((a.freeze/"summary.json").read_text())
+        if recorded["config_sha256"]!=SHOULDER_METRIC or not recorded["solver_success"]:
+            raise ValueError("The frozen complete shoulder was designed for another disk")
+        a.turn_caps=recorded["turn_caps"]
+        a.linear_peak=recorded["peak"]
+        a.q=recorded["requested_q"]
     owners=[]
     def install(obj):
         if core_adapter is not None:
             core_adapter(obj)
-        owners.append(Boundary(obj,a.cap_modes,a.radial))
+        owners.append(Boundary(obj,a.cap_modes,a.radial,allow_design=design))
     obj,physical,meta=run(a,provider,install)
     root=owners[0]
     with np.load(a.out/"physical.npz",allow_pickle=False) as z:
@@ -102,7 +110,8 @@ def solve_step(a,core_adapter=None):
     meta.update(terminal_kind="actual-nonlinear-regular-polar-disk",cap_response_sha256=digest(a.out/"response.json"),
                 cap_metric_sha256=METRIC,cap_solver_sha256=digest(CAP/"regular_cap_map.py"),
                 cap_darboux_sha256=digest(CAP/"regular_cap_darboux.py"),boundary_source_sha256=digest(__file__),
-                scope="Frozen physical meridian and regular cap. All represented nonzero first-height modes are solved in the actual nonlinear map. Full Cartesian and mean two-jet matching, refinement and global geometric gates require independent tests.")
+                shoulder_metric_frozen_in_stage=not design,
+                scope="Physical meridian and regular cap recorded. All represented nonzero first-height modes are solved in the actual nonlinear map. Full Cartesian and mean two-jet matching, refinement and global geometric gates require independent tests.")
     write(a.out/"summary.json",meta)
     (a.out/"accepted-ready").write_text(meta["raw_sha256"]+"\n")
     print(json.dumps(dict(event="nonlinear_disk_joint",q=meta["actual_primary"],modes=obj.M,cap_modes=a.cap_modes,
