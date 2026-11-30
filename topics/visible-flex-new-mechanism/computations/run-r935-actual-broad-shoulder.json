@@ -1,0 +1,167 @@
+{
+  "identity": "R935 broad shoulder, small complete returning disk and a common nonaxisymmetric drifting waist",
+  "output": "r935-actual-broad-shoulder",
+  "panels": 96,
+  "seconds": 5400,
+  "cache_mb": 2400,
+  "previous_ys": [],
+  "directions": [
+    935403,
+    935404
+  ],
+  "signed_step": 7e-7,
+  "jac_tol": 0.004,
+  "fractions": [
+    1,
+    0.4,
+    0.16,
+    0.05,
+    0.014
+  ],
+  "levels": [
+    {
+      "work": [
+        3,
+        13
+      ],
+      "ind": [
+        4,
+        17
+      ],
+      "holdout": [
+        5,
+        23
+      ],
+      "phases": 3,
+      "iterations": 4,
+      "radial_intervals": 10,
+      "angular_modes": 8,
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.035,
+      "repair_weights": [
+        [
+          1,
+          1.1,
+          3,
+          8,
+          0.005
+        ],
+        [
+          0.4,
+          5,
+          9,
+          26,
+          0.01
+        ],
+        [
+          1,
+          0.2,
+          0.5,
+          1.5,
+          0.002
+        ]
+      ]
+    },
+    {
+      "work": [
+        4,
+        17
+      ],
+      "ind": [
+        5,
+        23
+      ],
+      "holdout": [
+        6,
+        29
+      ],
+      "phases": 4,
+      "iterations": 4,
+      "radial_intervals": 16,
+      "angular_modes": 12,
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.028,
+      "repair_weights": [
+        [
+          1,
+          1.1,
+          3,
+          8,
+          0.005
+        ],
+        [
+          0.4,
+          5,
+          9,
+          26,
+          0.01
+        ],
+        [
+          1,
+          0.2,
+          0.5,
+          1.5,
+          0.002
+        ]
+      ]
+    },
+    {
+      "work": [
+        5,
+        23
+      ],
+      "ind": [
+        6,
+        29
+      ],
+      "holdout": [
+        7,
+        37
+      ],
+      "phases": 5,
+      "iterations": 3,
+      "radial_intervals": 26,
+      "angular_modes": 20,
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.022,
+      "repair_weights": [
+        [
+          1,
+          1.1,
+          3,
+          8,
+          0.005
+        ],
+        [
+          0.4,
+          5,
+          9,
+          26,
+          0.01
+        ],
+        [
+          1,
+          0.2,
+          0.5,
+          1.5,
+          0.002
+        ]
+      ]
+    }
+  ]
+}

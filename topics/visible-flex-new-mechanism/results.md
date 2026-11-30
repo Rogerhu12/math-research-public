@@ -597,3 +597,7 @@
 ### R938｜同一真实材料点的有限三Gram纠正与60列完整壳
 
 [R938-finite-Cartesian-corrections-at-registered-marks-of-the-whole-bridge.md](results/R938-finite-Cartesian-corrections-at-registered-marks-of-the-whole-bridge.md) 给出保持两真硬领及指定点位置的有限空间场，能把该点的两个实际归一列直接改为正交帧；每个正的分数步都严格降低该点的非零谱应变。两点同时纠正须核实际矩阵秩，系数盒可能给零可行步，不推全域下降。实入口含36个空间拼接权和24个独立Cartesian方向，先两原网/实际有号方向，再四完整壳；旧仅w请求未启动。
+
+### R935：完整旧返回翼排除后，一个新的完整宽转肩材料
+
+[宽肩构造及固定三Gram](results/R935-a-complete-wide-circular-shoulder-with-a-small-flat-return.md)先以真实弧长.32完成整个转肩，R=.90、半径增量>.16；三个空间中心日程共享一个目标，两硬帽和静盘并集保留。完整三网/整壳求解随源参数启动。[旧第三材料的实际全可展排除](notes/2026-11-30-r935-complete-return-exclusion-and-new-broad-shoulder.md)记录46343228957所有有理比较成功；精确排除不冒有限1e−6定量界。
