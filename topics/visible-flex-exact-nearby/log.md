@@ -93,3 +93,9 @@ root逐项审完整forced Neumann源符号、全pole尾、八腿复合相位/实
 ### 2026-11-30 10:03:19 UTC — R209 完整30费实收
 
 root从reader原job141764366115完整log独立取6324B canonical，SHA193e95620c82890b58141035094f1435c8878fc29bfd58a68fc866611bbcafbc，并核内5452B科学actual SHA7305ebe5…。独立256bit有理向外根重组30项，最优m64/d32，同原finite球误差<1e−60；原whole与R206换费均false如实保留。根/topic在53157ab561811ec097ec60a77dac29d213c717e1无变。
+
+### 2026-11-30 10:04:15 UTC — R210 全真根原记录
+
+root自原reader job141765538470完整log取6549B canonical并核SHA14ca3cb6fba93a158474167683f0d415e3bd6c16b8835576d69efe65428c7016，核43项有理比较及所有负lower=0。全物理partial root/原dr/mean/primitive units保留；输出索引j384是角频4j1536。新readonly分费源逐行核同115987107B原流/SHA/33row链并回算原whole，分七区域，不伪造未储δ拆分。两README在a7226bb0df838fe46d2d4add693d7b24cc3c280a无变。
+
+H本次压缩前完整逐字见父a7226bb0df838fe46d2d4add693d7b24cc3c280a，所有原约束保留。

@@ -297,3 +297,7 @@
 ### R209 — 实收原全输入稀疏物理频移
 
 [完整证明与运行身份](results/R209-sparse-physical-lags-on-the-full-original-input.md)：原16 slab/257 lag/927自然行/全原输入及strip/dJ/alpha全付，18原prefix全收、30组合独立精确比较。最优m64,d32得finite<7.386493595744；R206后whole<9.734064924744仍超过5.5，只是未过的upper，不作operator lower。继续危险列signed联合。
+
+### R210 — 新192共真根完整双侧后验
+
+[完整证明与原记录](results/R210-first-bilateral-true-root-residuals-of-the-mixed-192-trial.md)：33正/32负物理格、63个完整signed顶点packet、全128列8band和独立mean全实收，两group unscaled root上界<.001703590857/.000566738377，仍不足8e−6；主要收费在正ordinary dual，非tent。源lower不是Schur error lower；quarter-index和真实4j单位已明确，继续核partial/ordinary及共同δ依赖。
