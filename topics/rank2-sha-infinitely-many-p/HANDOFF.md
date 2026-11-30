@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:34:15 UTC，main 1a8efbab5ddfe48b7c695ba660d9dfca947c8dea。
-私库：2026-11-30 22:34:15 UTC，main 2e02bdb3b052d941b871730918c6bc3f3e666ce8。
+公开：2026-11-30 22:34:18 UTC，main 810b5991aa2cf521391e4079f99ee17034094602。
+私库：2026-11-30 22:34:18 UTC，main 2e02bdb3b052d941b871730918c6bc3f3e666ce8。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -59,3 +59,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [original-miller-leray-class-on-the-weight-four-middle-grade](results/R1082-original-miller-leray-class-on-the-weight-four-middle-grade.md)：全除点推前扭子与原符号给X上的H³，q留数是真Pic⁰/n类；两退化箭与原Iwahori中间商在模p送入原h1、Wp负分量。
 
 [e137-primitive-minus-seven](results/R1082-a-primitive-physical-weight-four-heegner-cycle-of-discriminant-minus-seven.md)：真CM图√−7保持原p水平线，交格中间值为单位；全退化及Wp后归约为固定非挠点x−cx真Kummer，得物理权四负七扭本原全域Heegner类。
+
+[e137-physical-heegner-anticyclotomic-regulator](results/R1082-physical-heegner-graph-and-anticyclotomic-unit-for-the-miller-residue.md)：实际负七Heegner图乘负959域反循环射线单位，给原h1χ137的全深度物理调节子；仅q处阶p，模p为完整Miller符号唯一单位倍。
