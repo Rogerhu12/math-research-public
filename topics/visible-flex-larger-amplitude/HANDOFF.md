@@ -49,4 +49,4 @@ root于2026-11-30T23:21:06.130957+00:00在公共Actions临时partial sparse clon
 
 - **R1228。** 新A1.8/B1/L1.85原完整run46530932973（source642aaa16250e4395622f82cc935609c7af8dfea3）全512cells/24轮/524288两类点对6项全正。保持带二jet的真平滑闭非凸比较族全D<3.693/reach≥.4025/δmat>.817/闭δE>0；原12116B完整result在控制157d7852a3cfc6d578ac2c2122570eaf2dbededf，raw保artifact15431696325。生产者22:50:18.035536UTC真pull9966d5ce3add39a6c86a1de6741a81231f0c2a48核双README未变。带同g exact，两帽共同g/全域精化和最终mesh仍未付，继续。
 
-<!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 2e6046ab62457e123302a33997cddf4032502272
+<!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 0b6fcfbf9ac2b4b23378b2f9f3b8ca9bf60e86b3
