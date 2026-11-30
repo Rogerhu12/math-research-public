@@ -245,3 +245,8 @@
 - 4077完整纯稿 f7fc6e7250d136d7873a4dab73b1ddcbff446aee，19429B/615行，SHA256 bf7201b6b7535d58817be326c6340f9b82010d46f36bfc3ea66d87c2c4a59a4d，数学0。根全文核496行初稿与最终全部差，回读b70bc§1–5/c43abc真实四列及无基点；旧ℓ1/F3关系准确去重，ρ恢复保。
 - 整Φ零再施M0/M1/M2：实际A²隔离+完整recurrence给偶F/H/U与Ev误差；全P奇部含γ³x³H³P(eB)，两旧F/H逆普通返A/B/C/D极式；真(z,y,r)商基det d及S=TᵀMT给1−2b入I，再adj返普通1，未反半权。stable仅独核Frobenius末段，未泛称全稿独核。
 - 完整差幂把三个Mi返w0加原I，提i0；z=i0w1保ε0给Cbar2/3。两字面位置式提i1，普通1−i1M1∈I，全整Φ零方向唯一−M0/(2M1)，n0未付、全球二次未首一。整Φ及一般HB仍开；后续真gradient/固定K与κ、3+1+1继续。
+
+2026-11-30 23:58 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4078新D-FIRST准确注册：source84b407b7f48cdd0ae040a7b2fb471ab1a76821ed，50769B/1178行，SHA256 e011cd3a4e1b17ad50768db7f0a8c108bf418822e2c7d311f6d8b67820d16b06；input10d4615dbedafb5ff361d0b06c8bc70856eceeb7，25372B/756行，SHA256 7f80e37290fde43e7cdabbd3ea87acbfb5d7a81afb71e40cbb780709f87295f3。
+- 根全文读旧948/472及最终全部修订/756输入，手独推完整DN三方向、Ne/Mlambda、CP/CN；新15变量普通分子、真三点九cofactor/定义差、负费用、旧Qlambda完整补偿与Cw=P0均保。全K8/16列/唯一1/原分母/正rho桥/三根/所有旧尺度DAG不变，原8标签补成11标签；准备数学/import/AST/pilot均0。
+- 先真实pull查规发布不变source/input，再原生runner实际pull查规唯一调用；120s/1GiB含全部定义（外135）。必须全原尾返回才称命名D面排除；非成员只给完整必要商。旧S960/98列/全45冻结尾不接续，不换目标、资源、算法或分拆重放。
