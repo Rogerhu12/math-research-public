@@ -35,7 +35,7 @@ def grouped_seeds(rms,greville,witness,repair,spans=64):
         yield f"curvature-inward-{count}-rows",h.ravel()
 
 
-def options(modules,models,jets,old,guard,guard_jets,guard_cap,rms,greville,physical_repair,recorded=None,anchored=False):
+def options(modules,models,jets,old,guard,guard_jets,guard_cap,rms,greville,physical_repair,recorded=None,anchored=False,extra_seeds=()):
     fixed,curvature,opt=modules
     # Build K rows from actual full physical jets. Their restricted products are
     # small even though each original covector lives in the complete coefficient space.
@@ -44,7 +44,7 @@ def options(modules,models,jets,old,guard,guard_jets,guard_cap,rms,greville,phys
     raw=[fixed.forms(m,j).reshape(-1,3)/p["gram"] for m,j,p in zip(models,jets,old,strict=True)]
     variations=[[] for _ in models];columns=[];names=[]
     velocities=[[] for _ in models];use_q=anchored and recorded is None
-    for name,h in grouped_seeds(rms,greville,witness,physical_repair):
+    for name,h in (*grouped_seeds(rms,greville,witness,physical_repair),*extra_seeds):
         speed=[opt.velocities(m,h) for m in models] if use_q else [None]*len(models)
         q=[opt.variation(m,j,h,v)/p["gram"] for m,j,p,v in zip(models,jets,old,speed,strict=True)]
         size=max(float(opt.spectrum(v)[0].max()) for v in q)
