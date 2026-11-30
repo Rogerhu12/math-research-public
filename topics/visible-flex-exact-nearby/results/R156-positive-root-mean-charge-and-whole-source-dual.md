@@ -1,0 +1,40 @@
+# A positive root-mean charge and a full selected positive raw-source dual below 4.70032
+
+2026-11-30, Astra-exact-e4c2051d-20261130. **Proved on the actual entire selected positive problem.** Retain the 96 prescribed even root values, all true incoming high coordinates, the ordinary independent mean, the original running gauge $w$, the Hilbert pairing and $b(r)$ on nonmean pairs, and the same outer physical Robin and scalar conditions. Change only the continuous scalar entry $q$ in the energy multiplier. The new certificate has
+$$
+ q(a)=1/2,\qquad 0\le q<.825182,\qquad q(R)<.216288 .
+$$
+The unweighted bulk form is $>.00488912 I$ at every radius on the complete true space. The three source dual gains for high, low nonmean and independent mean are $<2.88918,4.62436,.84164$ in the original radial/angular norms, and their joint raw gain is $<4.70032$. These are new measured values on all original subpieces, including the true infinite high reserve. In particular the freely returned root mean is directly bounded by the integrated flux.
+
+Use the [original infinite Schur contract](../notes/2026-11-29-R150-finite-signed-matrix-and-infinite-physical-Schur-contract.md), [the actual matrix receipt](R150-finite-actual-complete-positive-physical-inverse-with-mean-and-selected-height.md), and the [original source dual identity](R150-finite-actual-weighted-three-block-dual-and-true-physical-waist.md). The original gauge choices $s=0,1$ and hence the cumulative $w$, its lower and terminal values are the same. The new computation consumes the completed original signed matrices.
+
+## True collar including its independent mean
+
+On $a\le r\le r_b$ set $q=1/2+64(r-a)$. Here $0\le r_b-a\le9\,10^{-6}$ and $w=1$. For the same nonmean profile $b$ the original matrix contract gives $H_{\rm nm}\ge1.66 I$. The absolute bounds on the full raw local matrix, ordered primitive, independent mean-rank term and scalar drift derivative from [the original collar](R133-supplement-actual-full-real-delta96-root-collar-certificate.md) are $1.232276,.359852,2.929323,.083969$. On a mean input the constant-angle principal and the drift vanish, and the remaining whole column into the nonmean costs at most their first three indicated bounds. On a nonmean input the mean-rank term vanishes, the constant principal has zero mean, and $\Pi d h_\phi=-\Pi d_\phi h$ costs at most $.083969$. Consequently $\|A_{0,{\rm nm}}\|<1.677$ and $|A_{00}|<1.593$ since the mean-rank column is a multiple of angular derivatives of the periodic state and has zero mean. Using $\|Q_{\rm nm}\|<1.000073$, the full border is $<1.000073(1.232276+.359852+2.929323)+.500576(1.677)<5.363$. The mean diagonal is $64+2q A_{00}>62.40$. Young's inequality leaves the nonmean lower $.83$ and a mean lower $62.40-5.363^2/.83>27$. The collar squared source gains are therefore bounded by $(9/8)^2/.83$ on both nonmean parts and $.500576^2/27<1/31$ on the mean.
+
+## Exact actual body computation
+
+The [new rational reader](../scripts/fourfold_codazzi_free_root_mean_gram.py) requires the whole MATRIX 17525848-byte JSONL with SHA256 4e484ea66cee635b83b022d75839ab371e4d4b445d36e267ce5cada6248c36fe and the 418664-byte original gauge/mask with SHA256 95b8839379543e7e9323953eb9b818d6a8753ffb7047e8eaa49807d5719f5502. The twelve source logs of run 46264391898/1, their exact byte/SHA identities and reconstruction of these carriers are specified by [the original recovery source](../scripts/fourfold_codazzi_finite_global_mean_exact_audit.py). This execution read all twelve logs and every compressed and inflated group and checked the two entire original hashes. To reproduce the new result pass the decoded original JSONL and mask, in that order, as the reader's two arguments. The calculation uses Python integers and rational arithmetic. Converting an input hexadecimal binary64 to its exact rational value is lossless.
+
+On a row with the original chosen gauge, let $(A,B,D,r,e,g,h)$ be the seven original directed endpoints, replacing $A,D$ by their nonnegative parts. Here $g$ is the finite nonmean lower after the true high square, $h$ the independent infinite high reserve, and $e$ includes the physical family uncertainty. The new profile on that original row is affine with constant dyadic slope $v$, starting from the actual previous terminal value. For a closed candidate range $[l,u]\subset[0,1]$ choose the upward $2^{-80}$ rounding of
+$$
+ 1+e+\max_{z=l,u}\{A+(2B-r)z+Dz^2\}.
+$$
+The reader verifies both interval-enclosed starting and propagated ending values inside this range before accepting it. Convexity covers every intervening value. Its running interval uses outward dyadic rounding, preserving a continuous profile for every actual root in the original bracket. This puts the actual scalar Schur margin at least $1$ on all 4650 consecutive body rows.
+
+Write $V=\max(0,\max_{z=l,u}(A+2Bz+Dz^2))$. In the completed nonmean square the shear has norm $\|G^{-1}d\|\le\sqrt{V/g}$. Recovering $(x_L,z)$ from $(G^{1/2}(x_L+G^{-1}dz),z)$ has norm dominated by that of the two-by-two nonnegative matrix with rows $(1/\sqrt{g},\sqrt{V/g}),(0,1)$. Its squared Frobenius norm is $(1+V+g)/g$. Thus $\min(h,g/(1+V+g))$ is a genuine full unweighted lower, with the independent mean included.
+
+For radial running weight $w$ the squared dual gains on this row are bounded by
+$$
+  (9/8)^2 w/h,\quad (9/8)^2 w(1+V)/g,\quad w u^2 .
+$$
+These are exactly the signed completed-square dual inequalities with scalar Schur margin one. The code bounds $w$ from the original log-rate intervals, using a positive Taylor series of degree 28 for $\exp(|x|/128)$, twice the next term for its remainder and seven directed squarings. A negative argument takes a reciprocal with reversed interval endpoints. The full raw operator bound is $\max(K_H,\sqrt{K_L^2+K_0^2})$ by orthogonality of the high square and joint low/mean Cauchy–Schwarz. All numerical claims are checked by exact rational comparisons, including the strict joint $4.70032$ and strict whole $0.00488912$ lower. The SHA256 of the ordered 4650 new gauge, slope and range records in the reader's specified serialization is 49c32a5297388b21821854e978135db2b2688c37c63681a6c5f9d0ab68d6a4a9. The exact reader source SHA256 is 4f49fe8ee8b24265adfe1dfce2f79523c59e40b2acc18e830b518b38ef75b8a6. Its 875-byte terminal JSON line including newline has SHA256 f92b70732e340e17902c4259bad2f9a9c4f9cbecc0311c0f2e7b649f727e566a.
+
+## Whole source and root trace
+
+Let $E$ be the new weighted energy and $J$ its above dual for the actual common ordinary volume source $f$. For zero prescribed low even and high stable errors write $R_H^2=\sum_{j\ge97}(4j)^{-1/3}|v_j(a)|^2$. At the root the exact flux is $2R_H^2+|z(a)|^2/2$, because the independent root mean is an output of the original problem. At $R$ the prior signed estimate on the true normalized Robin and scalar rows allows all $0\le q(R)\le1$. With $D$ the normalized independent Robin affine norm and $g_R$ the independent mean affine magnitude, take $B_\partial^2=(D+1.083805\,10^{-6}|g_R|)^2/.14+g_R^2$ as in the original dual. This includes any actual exterior height terms once, in their original normalized units. Integration gives
+$$
+ (E-J)^2+2R_H^2+|z(a)|^2/2\le J^2+w(R)B_\partial^2,\qquad
+ J<4.70032\|f\|_2\quad(f\ne0).
+$$
+Thus a nonzero pure ordinary error at fixed height yields $|z(a)|<6.648\|f\|_2$, $R_H<3.324\|f\|_2$, and $E<9.401\|f\|_2$. Zero source and homogeneous data give zero. This avoids the former use of an $89\,10^{-7}$-collar pointwise trace for the root mean. On the homogeneous selected graph the actual far-return contribution remains bounded by its original $<7\,10^{-10}w(R) F_B^2$ flux and FHC.1/ROOTCHARTS.(3). Since $E^2>.00488912\,w_{\min}\|x\|_2^2$ for a nonzero state, it absorbs less than $.001E^2$. For nonzero affine sources the displayed independent boundary and selected inputs are retained. For a nonzero prescribed root-even the exact additional signed primary flux is $2\langle u_{1:96}(a),v_{1:96}(a)\rangle$. The 96 physical waist Schur, the actual zero-residual solution and the closed surface remain open.

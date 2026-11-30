@@ -162,7 +162,7 @@ POSALL全部正频/独立mean/96even/∞stable/真Robin/准入selectedheight已�
 
 PLANARPHASE/COLLAR/FIXEDMETRIC真平腰与同κ̄内annulus已成；OPENSHAPE只授有限实际端口共值，公共偏差未指定0，外body/caps未接。HOLONOMYBRIDGE仅消一mean余维。原ROOTGRAPH/WAISTCOER/SIGNEDWAIST/SEVENWEAK全源及端口保。
 
-PCONT真正侧残差(1−t)局部族与cut8196准入已成，g_b严格非零；R151把全段停止原因收至三实际低门：893A0+80角导A0+4500mean≤1.10e−5、端A³≤9e−10、真cutγA0≤1e−9/128，高cut及高导逃逸已排除。仍须证明直到t=1不碰界。PRIMITIVE cellbubble入旧状态球而余L2严格正，两segment桥旧球false保；改进能量与根迹继续，不把trial当解。
+PCONT真正侧残差(1−t)局部族与cut8196准入已成，g_b严格非零；R151把全段停止原因收至三实际低门：893A0+80角导A0+4500mean≤1.10e−5、端A³≤9e−10、真cutγA0≤1e−9/128，高cut及高导逃逸已排除。仍须证明直到t=1不碰界。PRIMITIVE cellbubble入旧状态球而余L2严格正，两segment桥旧球false保；R156同全4650原Gram新正meancharge给whole>.00488912、joint4.70032并直接付自由根mean；继续根迹及实际残差，不把trial当解。
 
 独立平极闭球：R152给每个已解nonzero阶的真正holonomy均值闭合；完整有限非线性族及其held/reach仍待。一次设计metric与沿族固定metric须区分；原RULED/FLATRIMS/CAPINVERSE/COLLISION尚无共同闭面。
 

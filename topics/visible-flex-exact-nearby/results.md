@@ -185,3 +185,5 @@
 - [R154：五个真实负根列及稳定腰部消元](results/R154-five-actual-negative-root-columns-and-elimination.md)：原3073格、whole193×5与无限误差全收；PN最小奇异>.6707159、graph<.072028，原正selected约束和其余全系统仍在。
 
 - [R155：完整128列有理试探及96维Schur](results/R155-complete-rational-Cayley-waist-Schur.md)：全541数组及整数Gram核验，S>.00013648315；保同root输入标度、b腰缩放及两个完整扰动门。真实双侧后验和无限反馈仍须另付。
+
+- [R156：正根均值荷及完整源项对偶](results/R156-positive-root-mean-charge-and-whole-source-dual.md)：原4650完整Gram与同mask的新有理计算，q根=.5、whole>.00488912、joint4.70032；完整mean/root/high及原selectedheight保，未授残差零或96腰逆。

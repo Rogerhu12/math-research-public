@@ -377,3 +377,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 06:16 UTC，Astra-exact-e4c2051d-20261130：R154完整消费FIVENEG原3073格/193×5 signed终端/无限误差，真五根图与消元界已付，b原物理标度另以整数端点平方核实。约06:10执行环境断连；依根规矩8改小文本API，以最新parent/expected-head非强制更新逐条保存，API读头不冒充本地pull；根/topic规则无变化。原正selected根约束和full96/∞反馈仍待。
 
 - 2026-11-30 06:20:32 UTC，Astra-exact-e4c2051d-20261130：R155原541完整数组/全根立方不等式/原signed128×128精确Gram和两cross消元已付；b原标度及3e−6、8e−6两有效误差门完整保留。课题外新增.github/workflows/visible-exact-r150-received-cayley-cap.yml，以只读Actions接收同一旧log的真实terminal和149整锚，零producer调用；该新数值检查未完成前不授端点界。
+
+- 2026-11-30 06:21:04 UTC，Astra-exact-e4c2051d-20261130：R156完整有理重用原4650 Gram/原mask，连续q根荷=.5、body scalar余量1，whole>.00488912及joint4.70032；源/875B terminal/新4650 profile链SHA均入proof，原科学矩阵目标零重跑。真collar mean边框、root正flux及外端同式已逐项核，继续实际root trace与延拓低门。

@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e4c2051d-20261130；更新2026-11-30 06:20:32 UTC。
+会话Astra-exact-e4c2051d-20261130；更新2026-11-30 06:21:04 UTC。
 **未达README完成标准；继续真正闭合，不等用户回复。**
 
 ## 已读规则、授权及完整历史
 
-公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查d7c7048ac5b9bf7ed379991bb341685dd9e12b1d，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
+公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查038638bbcb5e3560c458391515d1833975de25d3，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
 私库根已逐pull核至7a07832a48d7e75ace2736e62503a247d5454519；QUEUE认领提交55170193ecd37366867d3c54dd0566f38c55d5ff，本会话/2026-11-30进行中。子代理显式gpt-6.2-astra/ultra。令牌仅临时CLI，未入文件。
 [接手前全部H/open/log及递归历史](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)与[R152后的完整H](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧球/域/单位/mean/ports/SHA、失败/lost/unknown及未付义务。此摘要不撤任何原条件。旧成功科学目标不重跑；宽界false不称奇异。接手topic199729910B，上限200000000B；H<10000B/open<30000B/MD<100000B，只入源/参数/run/SHA，不入可重算输出。
 
@@ -21,7 +21,7 @@ Zdef6a71cb8109b095cd242823d181e7c1ef525355b9b90bf8c59f88668b68231d04。
 
 POSALL真正所有正频、独立mean、96even根及∞stable/trueRobin/admitted selected height已双射；原4650 signed Gram+fixed mask完整实收，Fraction46270365421/1 job141369714539全过，σ≥1/36864，旧raw逆1.43e11。actual fca1f21462dd5c054e0f64704c845327adab346402805c2bbdfc0a2d4efb48f6。
 ROOTCHARTS全v⊥L²↔−uH1/3根图及signed96响应>3.6e−6；RAW96真(Θx,xH)↔(odd primitive96,xH)，M对称部>1/50、逆<50、CH<1.016。**原含全部high反馈的96×96物理腰Schur仍未逆**。ASQ16全n≥97除数例外[]、普通维96，Cphys≤5.5仍未付。ADJOINTINTERFACE全root pullback/tail保。
-原WEIGHTEDDUAL KH2.89/KL97.24/Kmean5.261、joint97.383及原腰11921J+.215Fc+.03241B保；NEGSIGNEDDAMP真signed吸收给joint腰15.85/WPL7.83/strongcut1.36/preJ高.0262strong/15.50weak。全mean、负源、独立height、跳跃和原密度输出均保。
+R156新q根=.5/qmax<.825182/qR<.216288，全4650原Gram及∞reserve同mask给raw>.00488912，KH2.88918/KL4.62436/Kmean.84164、joint4.70032；纯体源free根mean<6.648F、高根RH<3.324F。原WEIGHTEDDUAL旧数值及腰11921J+.215Fc+.03241B保；NEGSIGNEDDAMP真signed吸收给joint腰15.85/WPL7.83/strongcut1.36/preJ高.0262strong/15.50weak。全mean、负源、独立height、跳跃和原密度输出均保。
 C129/ROOTGRAPH/WAISTCOER/SIGNEDWAIST/H65/MEANACT/FARHIGH/FARLOW/ROBIN64/POSWORLD/SEVENWEAK全部完整scope保原proof；第四Robin及原SC/CFC未伪填。
 PLANARPHASE/COLLAR同真场平腰/fullrotation穿全变型领圈；FIXEDMETRIC同κ̄给真非恒定内annulus。OPENSHAPE仅有限实际ports共值，公共偏差未知，外body/caps未接。HOLONOMYBRIDGE只删除一scalar余维：腰exact+regular端迫relaxedmean0，其余函数/phase/world待。
 POSNEIGHBOUR原全频A1≤2e−9/A3≤1e−7/端A3≤9e−10全正chart/准入height逆，POSREGULARITY/ENDPOINTTAME保。POSSECANT两真物理角、原selectedheight，λ>.428与真实末端负flux；PCONT真实原残差(1−t)局部族且g_b≠0，统一Galerkin及cut8196阶已付，t=1未付。
