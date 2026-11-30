@@ -359,3 +359,5 @@
 - [R1170](R1170-a-complete-rigid-collar-fixes-the-R1152-shell-and-both-cap-traces-can-be-released-at-tenth-diameter-thickness.md) — 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
 
 - [R1172](R1172-two-entire-nonrigid-caps-with-uniform-cross-cap-room-on-a-thick-closed-sphere.md) — 新一次g的两整非刚帽从平顶延至44°全rim，三Gram全exact、每正相两rim非平且所有异标跨帽弦有实余量；整比较D<9.18/reach≥.94/握>2/held>2.05/δE>0，但真侧站误差>.60。ε/η需先共同固定在存在邻域，不冒任意机器值；全侧/全period及有限非凸输入另付。
+
+- [R1169](R1169-a-shorter-displacement-clock-and-an-exact-longitudinal-bridge-onto-the-entire-outer-turn.md) — R1165同初g剪钟d=.50以整像证held≥2；真实双cap/整turn经线两jet和shape<.96已付。新精确全纵带实接固定下帽到同一刚外块/上帽并真转.40，两个开接缝完整。原两近刚径l=2.14和另反面端口均有实材路障碍；继续释放另一侧整圆函数，未称全闭三行。
