@@ -15,7 +15,7 @@ from solve import HERE, digest
 
 SOURCE=HERE.parents[1]/"resume_transfer/material_flattened_support_core.py"
 SOURCE_SHA="1d655f2bdad53e1d320c1115a9873abe399a9b7ba930722c415d02dedb9b1f20"
-def provider(lam):
+def provider(lam,halfwidth=.70,transition=.25,curvature=.55):
     if digest(SOURCE)!=SOURCE_SHA:
         raise ValueError("Original R53 core source differs")
     text=SOURCE.read_text()
@@ -28,8 +28,8 @@ def provider(lam):
         index=original.__code__.co_freevars.index("PlanarSupportCore")
         cells=list(original.__closure__)
         reference=cells[index].cell_contents
-        factory=mod.make_factory(reference,dict(homotopy=lam,halfwidth=.70,transition=.25,
-            target_curvature=.55,curvature_blend=1.,arc_nodes=1024,quadrature_order=10,integration_cells=48,transition_cells=16))
+        factory=mod.make_factory(reference,dict(homotopy=lam,halfwidth=halfwidth,transition=transition,
+            target_curvature=curvature,curvature_blend=1.,arc_nodes=1024,quadrature_order=10,integration_cells=48,transition_cells=16))
         cells[index]=CellType(factory)
         bound=FunctionType(original.__code__,original.__globals__,original.__name__,original.__defaults__,tuple(cells))
         bound.__kwdefaults__=original.__kwdefaults__
@@ -40,12 +40,12 @@ def provider(lam):
             original=np.asarray(c.coefficients)
             stats=c.summary()
             ks=np.concatenate([c.evaluate(a)["kappa"] for a in np.array_split(np.linspace(0,2*np.pi,1024,endpoint=False),16)])
-            test=c.evaluate(np.linspace(np.pi/2-.7,np.pi/2+.7,129))
-            error=float(max(abs(test["kappa"]-.55)))
+            test=c.evaluate(np.linspace(np.pi/2-halfwidth,np.pi/2+halfwidth,129))
+            error=float(max(abs(test["kappa"]-curvature)))
             if lam==1 and error>1e-12:
                 raise ValueError("Requested constant-curvature exact inlet lost in readback")
-            return dict(core_kind="twofold-R53-material-protection",protection_homotopy=lam,material_halfwidth=.70,
-                transition_width=.25,target_curvature=.55,core_arc_curvature_residual=error,
+            return dict(core_kind="twofold-R53-material-protection",protection_homotopy=lam,material_halfwidth=halfwidth,
+                transition_width=transition,target_curvature=curvature,core_arc_curvature_residual=error,
                 actual_primary_role="primary coefficient of pre-flattening support used as Newton control",
                 preflattening_support_parameters=original.tolist(),physical_core=stats,
                 axis_support_gap=float(edge[0,0]-edge[1,1]),rho_sample=[float(1/ks.max()),float(1/ks.min())],

@@ -40,8 +40,8 @@ def make_lift(obj,level):
     mods["parameter_jacobian"].install(lifted,window=window)
     obj.__class__=lifted
 
-def adapter(lam,level,controls,inlet_transform=None):
-    attach=stats_adapter(lam,controls)
+def adapter(lam,level,controls,inlet_transform=None,core_provider=None):
+    attach=stats_adapter(lam,controls) if core_provider is None else stats_adapter(lam,controls,core_provider)
     def install(obj):
         attach(obj)
         if inlet_transform is not None:inlet_transform(obj)

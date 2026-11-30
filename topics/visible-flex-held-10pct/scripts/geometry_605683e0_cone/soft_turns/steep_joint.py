@@ -50,7 +50,7 @@ def linear_peak(control,profile=ProtectedTurns,port_provider=port):
         return rhs(curve.end,v)[1]-rp*D*v[1]
     return brentq(end,.48,.56,xtol=2e-12)
 
-def step(a,disk=FIXED_W020,port_provider=port,profile=ProtectedTurns,control=None,profile_source=None):
+def step(a,disk=FIXED_W020,port_provider=port,profile=ProtectedTurns,control=None,profile_source=None,core_builder=None,gap_target=None):
     control=VARIANTS[a.variant] if control is None else control
     turn_profile.Turns=profile
     if a.restart:
@@ -64,17 +64,22 @@ def step(a,disk=FIXED_W020,port_provider=port,profile=ProtectedTurns,control=Non
     opt=SimpleNamespace(source=a.source,out=a.out,restart=a.restart,freeze=a.freeze,linear_peak=beta,q=a.q,
         modes=a.modes,turn_caps=control,cap_modes=max(24,2*a.modes),radial=max(12,a.modes),tol=a.tol,max_nodes=3600)
     level=min(1.,2*a.lam)
-    connect=adapter(a.lam,level,control,material_complement.material_complement)
+    connect=(adapter(a.lam,level,control,material_complement.material_complement) if core_builder is None
+             else core_builder(a.lam,level,control))
     def install(obj):
         connect(obj);old=obj.physical_core_statistics
         def statistics():
             r=old();c=obj._core;gap=r["axis_support_gap"]
-            if abs(gap-2*obj.support_amplitude)>2e-11:raise ValueError("Signed Cartesian support gap differs")
+            goal=2*obj.support_amplitude if gap_target is None else gap_target(obj.support_amplitude,a.lam)
+            if abs(gap-goal)>2e-11:raise ValueError("Signed Cartesian support gap differs")
             r.update(material_complement_gauge=True,tent_control=float(getattr(c,"tent_control",0.)),
-                     tent_gap_derivative=float(getattr(c,"tent_derivative",0.)),physical_gap_control=2*obj.support_amplitude,
+                     tent_gap_derivative=float(getattr(c,"tent_derivative",0.)),physical_gap_control=goal,
                      actual_primary_role="half true physical support gap",tent_source_sha256=digest(material_complement.__file__),
                      shoulder_disk_joint_sha256=digest(__file__),background_terminal_radial_speed=-1/math.sqrt(1+disk.slope**2),
                      background_terminal_frenet_margin=disk.slope**2/(1+disk.slope**2))
+            if gap_target is not None:
+                r.update(actual_primary_role="raw support parameter with explicitly prescribed physical gap",
+                         gap_target_source_sha256=digest(sys.modules[gap_target.__module__].__file__))
             if profile_source is not None:
                 path=obj.flow(obj._core_key[0] if obj.fixed else obj._flow_key).actual_turns
                 r.update(physical_shoulder_kind=path.family,physical_shoulder_sha256=digest(profile_source),

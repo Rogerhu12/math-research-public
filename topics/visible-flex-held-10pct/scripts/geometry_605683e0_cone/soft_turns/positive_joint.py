@@ -14,9 +14,9 @@ from solve import HERE, digest
 
 KIND="R138-protected-positive-turn-v1"
 PARAMS={"mild":(2.55,2.05,.5194770500189617),"compact":(2.7,2.35,.5417839959827239)}
-def stats_adapter(lam,controls):
+def stats_adapter(lam,controls,core_provider=provider):
     if not 0<=lam<=1:raise ValueError("Invalid material homotopy")
-    attach=provider(lam)
+    attach=core_provider(lam)
     def install(obj):
         attach(obj)
         original=obj.physical_core_statistics

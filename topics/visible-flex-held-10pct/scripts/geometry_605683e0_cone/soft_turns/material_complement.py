@@ -18,14 +18,14 @@ from regular_joint import solve_step
 from solve import HERE,digest
 
 
-def tent(theta,L,U):
+def tent(theta,L,U,eta=.06):
     """Odd material-angle shift, smooth on the whole sector and zero in the protected arc."""
     u=np.asarray(theta,float);upper=u>L
     x=np.where(upper,2*L-u,u)/U
     right=x>.5
     s=np.minimum(x,1-x)
     v,p,d,dd=[np.zeros_like(x) for _ in range(4)]
-    eta=.06
+    if not 0<eta<.25:raise ValueError("Invalid material transition width")
     def poly(z):
         return (z**3*(10-15*z+6*z*z), z**4*(2.5-3*z+z*z),
                 30*z*z*(1-z)**2,60*z*(1-z)*(1-2*z))
@@ -42,15 +42,15 @@ def tent(theta,L,U):
     return np.where(upper,-v,v),np.where(right,-p,p),np.where(upper,-d,d),np.where(right,-dd,dd)
 
 
-def compensate(c,target):
+def compensate(c,target,eta=.06,target_lambda_derivative=None):
     L=c.halfperiod;U=L-c.halfwidth
     old=c._phase_fields
-    breaks=U*np.array([0,.06,.44,.5,.56,.94,1.])
+    breaks=U*np.array([0.,eta,.5-eta,.5,.5+eta,1.-eta,1.])
     grid=np.unique(np.r_[np.linspace(0,L,97),breaks,U-c.transition,U,L])
     gx,gw=np.polynomial.legendre.leggauss(12)
     x=((grid[1:,None]+grid[:-1,None])+(grid[1:,None]-grid[:-1,None])*gx)/2
     q=((grid[1:,None]-grid[:-1,None])*gw/2).ravel()
-    x=x.ravel();base=old(x);phi=base["phi"];psi=tent(x,L,U)[0]
+    x=x.ravel();base=old(x);phi=base["phi"];psi=tent(x,L,U,eta)[0]
     c0=0.
     for i in range(16):
         f=phi+c0*psi;sn,co=np.sin(f),np.cos(f)
@@ -62,7 +62,7 @@ def compensate(c,target):
     else:raise FloatingPointError("Gap normalization failed at the actual material angle")
     control=(np.r_[2.,np.zeros(c._p-1)]-base["phi_p"]@(q*(sn+co)))/J
     def phase(t):
-        p=old(t);v,dp,d2,d3=tent(t,L,U)
+        p=old(t);v,dp,d2,d3=tent(t,L,U,eta)
         p["phi"]+=c0*v;p["phi_p"]+=control[:,None]*v
         p["kappa"]+=c0*dp;p["kappa_p"]+=control[:,None]*dp
         p["kappa_u"]+=c0*d2;p["kappa_uu"]+=c0*d3
@@ -71,7 +71,7 @@ def compensate(c,target):
     first_bound,_=c._bound_provider(c.original)
     k0lo,k0hi=1/c.original.rho_upper,1/c.original.rho_lower
     first_bound+=c.homotopy*(630/(256*c.transition))*max(abs(k0lo-c.k+c.beta),abs(k0hi-c.k+c.beta))
-    first_bound+=abs(c0)*1.875/(.06*U)
+    first_bound+=abs(c0)*1.875/(eta*U)
     for N in (512,1024,2048,4096,8192,16384):
         kap=phase(np.arange(N)*c.period/N)["kappa"]
         slack=first_bound*c.period/(2*N)+1e-12
@@ -87,6 +87,10 @@ def compensate(c,target):
     c._position_grid=np.vstack((np.zeros(c._p+1,dtype=complex),np.cumsum(inc,axis=0)))
     start=c._position_grid[-1]/np.expm1(1j*c.period);c.reflection_roundoff=float(max(abs(start.imag)))
     c._origin=start.real.astype(complex);c._cache_theta=None;c._cache_jets=None
+    if target_lambda_derivative is not None:
+        local,_,_,_,integral=c._window(x)
+        base_lambda=c._omega(x)[:,0]+(local-integral)*c._beta_all[0]
+        c.tent_lambda_derivative=float((target_lambda_derivative-q@((sn+co)*base_lambda))/J)
     c.tent_control=c0;c.tent_derivative=J;c.tent_residual=residual
     return c
 
