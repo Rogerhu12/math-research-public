@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-Schur-three-head-3964-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-zero-free-seven-fourteen-3965-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭，不能向一般R搬固定K结论。3962[一般u0真D首一α5与全20元环境](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-original-D-monic-alpha-five-and-twenty-environment.md)：旧z单位先返Gz=(Kqz+rν1)/z，再C5=Kν1−L Gz为四真实PD/ND/ED/Nw普通组合；唯一α5头−64dn6R²旧unit，未倒α或L。与qz/qb形成base(n,β)真free20，8余源全160列精确模呈示；旧z局部化后与12原节点子理想双向，全部根重数/同m/原unit像保。固定纤维核心≤20（同m≤60），非全物理方案有限或一般u0已闭；新free14纯研、一般R全16P原polar及双差非零七值继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭，一般R另做同K新输入。3962 u0首一α5/20元后，[3965真D全基free7/14与局部长度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)给(qz,ν1)真实最高权(z²−dα³,α²z)，普遍UFD全syzygy降次/完整初始交叠，真二源q5规则付全基free7，任意非约化基变换保；真qb后free14、七余源全98列精确原模呈示。显式α²双重商/含b四元商仅系数模split，稳定核像给旧z后固定纤维核心≤5/10、同m≤30，不称free5/10或环直积。完整恢复误差/actualunits/所有头零保；新原低式与14元源静备，一般R全16P nilpolar新稿静核，双差七值仍开。
 2. rankH5：single5、4+1 q0/p0及3959 Hline0已闭，同图Hline全局unit；3963全15原来源普通返必要C37，所有未知x/重数保，全QQ因子新FIRST静备。[3964真实Gram Schur三头普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)以旧z主块det2z³作同点合同，块[[ℓG,zjG],[zjG,2z²kG]]；真第4jet补6列detΔ6=(detÛ)²u^-6detK为旧unit，显示完整三乘子付(ℓG,jG,kG)=(1)，不付任一头或detG。jG=kG0条件z†/w†误差也完整，仍未排空；不改3960固定源或重跑。新wholeC37保全部原分子最大z8/actualDEN/模数余商；其它分拆和ISP继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
