@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **唯一新数学目标登记／三邻u0真实分歧面的全E8两行与固定字面h²** — [完整输入](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542-input.md)；[完整源码](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542.py)。781行source与481行input全文静审，0预执行；先全部原矩阵/两行/实际分母及E8/Rρ误差，再全次数互补分块与CRT，所有块只测预定1或hraw²，闭块逐两η坐标回原并全乘积DAG，未闭块/全部根/重数原封保留。内120秒/1GiB/外135含导入及全部构造；不接3971失败尾，当前不预报结果。
+
 - **完整纯原排除／unit211单活动余根HA0的真实Gram头r0整面闭合** — [R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-original-weighted-trace-exclusion.md](results/R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-original-weighted-trace-exclusion.md)：实际ruling楔积经可逆compound-frame只余pt−qs，原单位付款；真实JA与四mean有逆恢复ζ单参数。完整加权原P−2N迹逐项返回双点一次/原Z/全mean，五迹有限展开给已付unit −2(2ζ−1)(2ζ+1)³/ζ，普通返回1，所有权重边界/幂零/尺度保留。不需96位置计算；仅HA0上支付r，一般HA0及e2继续。数学运行0。
 
 - **完整实际普通必要覆盖／全单位3+2曲率零面的C43及原平方厚度** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-actual-C43-ordinary-cover-and-square-thickness-lift.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-actual-C43-ordinary-cover-and-square-thickness-lift.md)：3984唯一FIRST完整形成十五原值、九个V一次整行与36带原标签组合，实际清全部分母回乘得DC52；只剥已付9次支持得完整C43。准确K0给C43∈I+(p,K)，以原K²有限恒等式给C43²∈I+(p)，不丢零纤维/幂零厚度。42记录已刊；尚未处理全部常数域，不称p0或一般3+2排空。

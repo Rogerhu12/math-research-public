@@ -1,0 +1,43 @@
+{
+  "number": 3988,
+  "message": "ISP 3988: register one complete E8 two-row literal h-square ramification FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-E8-two-row-h2-first-3988-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-E8-two-row-h2-first-3988-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3987 e2 HA/r0闭；3986 p0必要C43²，全域FIRST待核；3988三邻整E8两行h²唯一FIRST已登记，待返；3971尾冻结。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974/77/82三邻u0 H*unit、二jet/准确x1分歧/全E8及原四阶两行后，[3988唯一新全E8两行h² FIRST](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542-input.md)登记sourcea489a55/input69d076：先原QQ[s,ρ,ω]全部Kbar/实际逆分母/两行/Δ及Rρ和E8 ordinary bridge，按ω²→ω→常数头完整gcd分块；各全QQ[s]/q块保全部ω根与η0，只测次数0目标1、次数1/2字面hraw²，恒零/非零余式块完整保；成功须返回原两行实际全分母、E8/Rρ/q的两η坐标并全积DAG。120秒/1GiB/135，0预执行；当前只登记，不预报形成/排空。原Eq26/27及低jet/中心/判别式桥按已刊普通身份组合，不声称重跑旧13源；3971剩42列/泛域/z14/C尾冻结。3987单HA/r0整面已闭，仅HA0付r；HA/r非零、HB/HC单交、无活动交、外部H重根继续。新三阶物理det-unit及邻值单参数/共同尺度两纯稿已交待核，未塞进本冻结FIRST。双差七值/其它分拆同。"
+    ]
+  ],
+  "indexEntry": "- **唯一新数学目标登记／三邻u0真实分歧面的全E8两行与固定字面h²** — [完整输入](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542-input.md)；[完整源码](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542.py)。781行source与481行input全文静审，0预执行；先全部原矩阵/两行/实际分母及E8/Rρ误差，再全次数互补分块与CRT，所有块只测预定1或hraw²，闭块逐两η坐标回原并全乘积DAG，未闭块/全部根/重数原封保留。内120秒/1GiB/外135含导入及全部构造；不接3971失败尾，当前不预报结果。",
+  "logLines": [
+    "3988冻结sourcea489a55c36d0cb138cb80346a9b0e97c6d63ce30/26846B/781拆行，SHA256 dd95619a6a9682a1c1228bf32780540c28d310a225e015217ea5abe62e6c4169；input69d076392dfe4dae426497cd8e0ab2aa09c4bbfe/15265B/481拆行，SHA256 63180bad86d52062584dc2e17c4df1275a95242c7afb0301c846a3f0b60cdf74；root全文静核未改，0数学执行。",
+    "原QQ[s,ρ,ω]矩阵乘回、两行/Δ/真实分母先形成；全E8的旧支撑差普通付款后每raw→lift保(2Δ0)^m及actual DEN、Rρ/E8普通余商。完整ω次数gcd互补分块与CRT，不选域/根，不倒未知rowhead或norm。",
+    "固定各块目标仅degree0的1或degree1/2的字面hraw²；成功才普通返回两原行的η常数/一次全坐标和全部实际分母、E8/Rρ/q余商；全部已闭块按完整乘积DAG回原，未闭块及重数/η0保。机器边界严格为新四位置源，原Eq26/27等按既刊普通身份组合。",
+    "唯一invocation ISP-8542-20261130-u0-ramification-E8-two-row-h2-3988-first，内120秒/1GiB外135覆盖import/定义/构造，未预执行或预报结果。3971全部未返尾不动；新三阶det-unit与一参数真实尺度两纯后继尚待核，不追加本首次目标。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542.py",
+      "blob": "a489a55c36d0cb138cb80346a9b0e97c6d63ce30",
+      "sha256": "dd95619a6a9682a1c1228bf32780540c28d310a225e015217ea5abe62e6c4169"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542-input.md",
+      "blob": "69d076392dfe4dae426497cd8e0ab2aa09c4bbfe",
+      "sha256": "63180bad86d52062584dc2e17c4df1275a95242c7afb0301c846a3f0b60cdf74"
+    }
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542",
+    "invocation": "ISP-8542-20261130-u0-ramification-E8-two-row-h2-3988-first",
+    "sourceSha256": "dd95619a6a9682a1c1228bf32780540c28d310a225e015217ea5abe62e6c4169",
+    "inputSha256": "63180bad86d52062584dc2e17c4df1275a95242c7afb0301c846a3f0b60cdf74"
+  }
+}

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-single-A-rzero-exclusion-3987-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-E8-two-row-h2-first-3988-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974/77/82三邻u0 H*unit、二jet/准确分歧/全E8及原四阶两行保全部εD/H0..3来源；det次数≤2不先称非零或排空，新全K8两行hω² FIRST完整source/input待审，3971剩42列/泛域/z14/C尾冻结。3980 e2三活动pair普通闭/HA²交模后，[3987单HA余根且真实Gram r=0整面原普通排除](results/R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-original-weighted-trace-exclusion.md)：真实JA、F_AH′A与compound-frame付pt−qs，四原mean完整恢复单参数ζ；完整原加权P−2N迹含双点一次、Z值和全mean误差，五真实迹手推给−2(2ζ−1)(2ζ+1)³/ζ原已付unit。故仅HA0图上r已付，不搬到HA非零图。3985≤96必要位置环境保留但本面已闭，无需执行。其余单HA/r非零、单HB/HC、无活动交及外部H重根继续；双差七值/其它分拆同。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974/77/82三邻u0 H*unit、二jet/准确x1分歧/全E8及原四阶两行后，[3988唯一新全E8两行h² FIRST](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542-input.md)登记sourcea489a55/input69d076：先原QQ[s,ρ,ω]全部Kbar/实际逆分母/两行/Δ及Rρ和E8 ordinary bridge，按ω²→ω→常数头完整gcd分块；各全QQ[s]/q块保全部ω根与η0，只测次数0目标1、次数1/2字面hraw²，恒零/非零余式块完整保；成功须返回原两行实际全分母、E8/Rρ/q的两η坐标并全积DAG。120秒/1GiB/135，0预执行；当前只登记，不预报形成/排空。原Eq26/27及低jet/中心/判别式桥按已刊普通身份组合，不声称重跑旧13源；3971剩42列/泛域/z14/C尾冻结。3987单HA/r0整面已闭，仅HA0付r；HA/r非零、HB/HC单交、无活动交、外部H重根继续。新三阶物理det-unit及邻值单参数/共同尺度两纯稿已交待核，未塞进本冻结FIRST。双差七值/其它分拆同。
 2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3981付全3+2 u/A/c；3983 p0原K²与准确K0三参九源→3984唯一FIRST全返15真源/9whole NUM/DEN/36普通对及所有实际原乘子。[3986完整普通必要覆盖及原平方厚度](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-actual-C43-ordinary-cover-and-square-thickness-lift.md)：DC52=已付9次支持·C43（44项），精确K0有ΣLi DENi RAWi=DC；仅P2/PB/PB1乘子非零但15标签全保，原p0以C=J0+KB和K²给C²。全42记录/actual metadata已刊，0.565554655s/exit0/RSS39664KiB，全部注册目标实际返回，无本次未返尾。尚未排p0或倒C；全C43所有QQ域/原重数/九来源普通1新FIRST完整静态包600f2e/e068已交待核，旧成功前缀只准于新预算自含，不独立回放。一般物理位置及其它四分拆继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
