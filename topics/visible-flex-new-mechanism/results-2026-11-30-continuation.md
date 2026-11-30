@@ -699,3 +699,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 - [倾盘的真实圆滑子午线、三维自由转柄与径长预算](results/R935-rounded-meridians-and-a-radial-budget-for-a-tilted-disk.md)：完整宏几何与逐径κ界、裸竖带reach<.12的真双点反例、自由空间修形及独立新g。
 
 - [同标签曲率与面积形式不变的厚螺旋球面和平面转弯](results/R938-a-thick-helical-sphere-and-a-plane-turn-with-the-same-labelled-curvature-and-area-form.md)：完整闭母几何/两幅及全时reach，独立初g与唯一剪切缺项；全XYZ实际求解。
+
+- 真实平移145态后继：协变二迹/局部Gauss框与全局帽空间拟合五源，父定义与全部有限缺口沿[145返回](notes/2026-11-30-r938-two-mobile-diameter-labels-and-145-new-cartesian-updates-of-the-translating-turn.md)。
