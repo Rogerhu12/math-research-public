@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-alpha-zero-actual-3910-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-polar-3911-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；[uα0全12源实返C3](notes/2026-11-30-three-neighbor-u-alpha-zero-twelve-first-pure-n-cubic-8542.md)仅必要覆盖，残原节点/同m/固定K继续；uβ0四次×二次、e2位置与2+2零差七值继续。既有闭面/冻尾保索引。
+1. rankH4余211/1⁴；3910 uα0残C3继续原Nv/同m；[e2原三阶接触](results/R150-appendix-unit211-one-four-double-contact-original-normal-polar-vanishing-and-third-order-unit-section-contact.md)保p11/E及六低系数，接固定K同点。uβ0与2+2零差七源续，既有冻尾保索引。
 2. rankH5七种单位长度五分拆仍开；[单五重原均值与对角曲率单位](results/R150-appendix-essential-four-local-five-unit-rank-five-actual-mean-and-diagonal-curvature-units.md)新付：同τ正规化/全mean与最高P1/P2返h0上的p⁴；固定K给(p,q,h)=1，P4/P5/mean在p=h0返单位，四次有限合成保nil。由P0付h/p，支撑0/2/−6/∞整排；一般位置单五重与其余六分拆继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

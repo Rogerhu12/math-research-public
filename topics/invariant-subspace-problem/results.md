@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／unit211 e2原normal极式消失与实际单位截面三阶接触** — [R150-appendix-unit211-one-four-double-contact-original-normal-polar-vanishing-and-third-order-unit-section-contact.md](results/R150-appendix-unit211-one-four-double-contact-original-normal-polar-vanishing-and-third-order-unit-section-contact.md)：整H二次含重根上用F²真inverse，两次普通短除与完整误差给原p11=0及E=a2p10+mτ²(2ζ+1)p22+3τ³b2=0；两式加六低系数双向等价全P。真y4 jet再付U−ζτa_RF被a_R³普通整除，完整相位/∞/原尺度保。b70bc071/11993B/SHA66b3ae19，0程序，不施外部mean、不宣整e2空。
+
 - **实际完成／u=α=0整图十二原来源的纯n三次必要覆盖** — [2026-11-30-three-neighbor-u-alpha-zero-twelve-first-pure-n-cubic-8542.md](notes/2026-11-30-three-neighbor-u-alpha-zero-twelve-first-pure-n-cubic-8542.md)：3908唯一FIRST run46341418244/job141593727131，0.41492669s/0/RSS45144；全12原值/24列/276固定对/最终3次普通乘回齐，GEN25只剥paid22得C3（SHA db452112），字面普通目标(53,7)/322项SHAa15b5b37。全部实际分母付款，完整面含未知头零保；C3仅必要，未作常数域、未排空。源码/输入/实际元数据齐。
 
 - **纯证明／u=β=0整面原D首一四次与完整mean首一二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-original-quartic-and-monic-mean-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-original-quartic-and-monic-mean-quadratic.md)：先由原PD的单位身份付α，再以实际r=z/α、k=2nr−3d恢复α/z；真ND−dPD给k首一四次，完整第三mean给b首一二次（头−2nRz）。全12来源与同m保留，按实际分母先清再首一除法；c=0、2n+1=0与全部判别式零面都保。5d8dead4/12181B/SHA54480fc8，0程序，不宣整面空/模恒秩。
