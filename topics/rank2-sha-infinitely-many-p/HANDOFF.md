@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:34:23 UTC，main 940e94fd451cd799234f65d839dd2100e9131785。
-私库：2026-11-30 22:34:23 UTC，main 2e02bdb3b052d941b871730918c6bc3f3e666ce8。
+公开：2026-11-30 22:42:06 UTC，main b7028cf776811ae7361eeb217030d6557c22f250。
+私库：2026-11-30 22:42:06 UTC，main d75b1c580efd575448452cbc9a4f116decf79dd9。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -46,22 +46,8 @@ rank-two单圈各层全WC核由负分歧D₂类生成，原usual限制单射；�
 
 E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open与归档。完整生产门未PASS，再执行须Actions预查任务数并保原输入、脚本/参数/run/哈希。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-actual-split-heegner-polynomial-bockstein-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[weight-four-two-sign-order-and-the-auxiliary-miller-ray](results/R1082-weight-four-two-sign-order-and-the-auxiliary-miller-ray.md)：证同一原Miller辅助射线能指定真权四迹，保全非幂与P本原，并得两符号good Hecke整像与实际未分歧H¹阶。
-
-[r1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient](results/R1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient.md)：每个去一标群给负号有限测试，完整中心交换子保持Wsmall全轨与旧校准；同一新R1使全部原早行整除y³，故j≤n−2。
-
-[singular-transpose-of-the-original-inverse-miller-value](results/R1082-singular-transpose-of-the-original-inverse-miller-value.md)：完整Miller有限值指定一条全域strict参考伴类的真实奇异留数；其物理权四连接像只在原q非零，并保实际a_q(h1)/p单位。
-
-[original-miller-milnor-symbol-and-the-fixed-mordell-weil-regulator](results/R1082-original-miller-milnor-symbol-and-the-fixed-mordell-weil-regulator.md)：各预定深度以一素数同时清除全部其他局部杯；原全轨道Milnor符号等于固定有理点调节子，比例是真Weil配对唯一单位。
-
-[original-miller-leray-class-on-the-weight-four-middle-grade](results/R1082-original-miller-leray-class-on-the-weight-four-middle-grade.md)：全除点推前扭子与原符号给X上的H³，q留数是真Pic⁰/n类；两退化箭与原Iwahori中间商在模p送入原h1、Wp负分量。
-
-[e137-primitive-minus-seven](results/R1082-a-primitive-physical-weight-four-heegner-cycle-of-discriminant-minus-seven.md)：真CM图√−7保持原p水平线，交格中间值为单位；全退化及Wp后归约为固定非挠点x−cx真Kummer，得物理权四负七扭本原全域Heegner类。
-
-[e137-physical-heegner-anticyclotomic-regulator](results/R1082-physical-heegner-graph-and-anticyclotomic-unit-for-the-miller-residue.md)：实际负七Heegner图乘负959域反循环射线单位，给原h1χ137的全深度物理调节子；仅q处阶p，模p为完整Miller符号唯一单位倍。
-
-[e137-negative-selmer-959](results/R1082-full-negative-weight-four-selmer-lattice-and-the-divided-minus959-cycle.md)：原负七扭全Bloch–Kato整格为Zp·Z7；完整负959属字符图Z959=t_p Z7且t_p∈pZp，固定主除子给残余零，真trace零模p²射线检测v_p(t_p)=1。
-
-[earlier-quadratic](results/R1084-simultaneous-vanishing-of-the-quadratic-earlier-singular-coefficients.md)：同一完整新R1以真实双数杯积、惯性嵌套交换子和所有标记的符号选择，同时杀早期二次奇异系数；e早行属y³、原反向投影属y⁴，j≤n−3。
+[actual-split-heegner-polynomial-bockstein](results/R1084-actual-split-heegner-polynomial-and-mixed-bockstein-lift.md)：同一完整分裂圆先在整点格除p^{2b}，保留被p^b乘过的三次项，得到原三导数的四条实际Bockstein关系与原字符特化。

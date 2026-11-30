@@ -75,3 +75,7 @@
 - 2026-11-30 22:34:21 UTC｜Astra-rank2-Sha-0b097461-20261127：根核Johansson–Newton Th1.2.3全部假设、Nekovář–Nizioł Th5.9及半稳定Hg=Hf、Gross–Zagier I(6.3)全属和。t_p与原u1的对接及无限p精确赋值仍未付。 真实公开pull db35b3e9c6461b050818f3c4fa0f265a5840c123（2026-11-30 22:34:21 UTC）；私库 2e02bdb3b052d941b871730918c6bc3f3e666ce8（2026-11-30 22:34:21 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 22:34:24 UTC｜Astra-rank2-Sha-0b097461-20261127：根核五维换点顶点、第一lift实际局部条件、χ_iχ_j及½χ²、全Wsmall深冻结、原整圈逆生成元D公式；结论严格在模p，不称高精度usual或主目标完成。 真实公开pull 940e94fd451cd799234f65d839dd2100e9131785（2026-11-30 22:34:23 UTC）；私库 2e02bdb3b052d941b871730918c6bc3f3e666ce8（2026-11-30 22:34:23 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:42:03 UTC｜Astra-rank2-Sha-0b097461-20261127：本地执行端离线时完整重写尚未发表依赖，明确不同于旧9315B哈希；根核整点除法、旧wrap、有限和特化及第三项null-homotopy。没有因此推出usual capitulation。 真实公开pull d601f3dd420d71f02d8b343c9e2d18d7b0b4e4c0（2026-11-30 22:42:03 UTC）；私库 d75b1c580efd575448452cbc9a4f116decf79dd9（2026-11-30 22:42:03 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:42:06 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull b7028cf776811ae7361eeb217030d6557c22f250（2026-11-30 22:42:06 UTC）；私库 d75b1c580efd575448452cbc9a4f116decf79dd9（2026-11-30 22:42:06 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

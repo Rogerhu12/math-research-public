@@ -95,3 +95,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：原负七扭全Bloch–Kato整格为Zp·Z7；完整负959属字符图Z959=t_p Z7且t_p∈pZp，固定主除子给残余零，真trace零模p²射线检测v_p(t_p)=1。 [完整证明](results/R1082-full-negative-weight-four-selmer-lattice-and-the-divided-minus959-cycle.md)。
 
 已证明：同一完整新R1以真实双数杯积、惯性嵌套交换子和所有标记的符号选择，同时杀早期二次奇异系数；e早行属y³、原反向投影属y⁴，j≤n−3。 [完整证明](results/R1084-simultaneous-vanishing-of-the-quadratic-earlier-singular-coefficients.md)。
+
+已证明：同一完整分裂圆先在整点格除p^{2b}，保留被p^b乘过的三次项，得到原三导数的四条实际Bockstein关系与原字符特化。 [完整证明](results/R1084-actual-split-heegner-polynomial-and-mixed-bockstein-lift.md)。
