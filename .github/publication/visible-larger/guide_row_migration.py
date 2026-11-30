@@ -75,10 +75,22 @@ def json_pointer(document,pointer):
 
 def restoring_namespace(repo,head,spec,p):
     saved={};missing=object()
+    projection=spec.get("member_kind")=="completed-original-request-projection"
+    names=("restore_guide_rows","restore_recursive_result_tables")
+    if projection:
+        names=names+("encode_recursive_result_tables","restore_keyed_measurement_tables","encode_keyed_measurement_tables")
+        required=("886e91dbe9fbebe91917d873e13d420facdd2562","ffc0c31dc4b6c611314d5c0f4b0bce7c1cdaf5ba",
+                  "86a2a457cbedb2de1aa898f367b51a58fb8ead36","571b67e7792c8831368fc5b7bcbfb95497929750",
+                  "18636b7d5f3424edcab3af4efca5f7c9c8897a38")
+        dependencies=spec.get("decoder_dependencies",[])
+        if ([(d["path"],d["git_blob_sha"]) for d in dependencies]!=
+                [(p.TOPIC+"scripts/"+name+".py",oid) for name,oid in zip(names,required)] or
+                spec["decoder"]["git_blob_sha"]!="8af97c24e0c6b6bab3f85cb470d1e8b6e6c8d14a"):
+            raise ValueError("original-request projection decoder or ordered base modules differ")
     try:
         for dep in spec.get("decoder_dependencies",[]):
             name=PurePosixPath(dep["path"]).stem
-            if name not in ("restore_guide_rows","restore_recursive_result_tables") or name in saved:
+            if name not in names or name in saved:
                 raise ValueError("only the immutable lexical and recursive base decoders may be imported")
             if p.file_at(repo,head,dep["path"])!=dep["git_blob_sha"]:
                 raise ValueError("current immutable base decoder identity differs")
@@ -183,6 +195,13 @@ def install_guide_rows(repo,item,head,when,p):
     rows,scopes,pools=complete_identities(table,scope_with_finished_measurements(spec,baseline,p))
     recursive="exact_json_pointers" in table["columns"]
     keyed=spec.get("member_kind")=="keyed-measurement"
+    projection=spec.get("member_kind")=="completed-original-request-projection"
+    projection_rows={}
+    if projection:
+        fields=table["columns"]
+        projection_rows={r[0]:dict(zip(fields,r)) for r in table["rows"]}
+        if not recursive or not spec.get("receipt_in_original_job_log_only"):
+            raise ValueError("explicit closed-result source record scope is required")
     if keyed and not recursive:
         raise ValueError("explicit keyed member pointers absent")
     if len(rows)!=spec["expected_count"] or sum(r[1]-r[4] for r in rows)!=spec["expected_gross_bytes"]:
@@ -255,7 +274,22 @@ def install_guide_rows(repo,item,head,when,p):
         if [desc["bytes"],desc["git_blob_sha"],desc["sha256"],desc["expected_sha"]]!=[newsize,newgit,newsha,oldgit]:
             raise ValueError("whole replacement identity differs")
         after=p.source(desc)
-        data=namespace["restore"](after,table_paths=scopes[path]) if recursive else namespace["restore"](after)
+        if projection:
+            declared=projection_rows[path]
+            request_path=p.path_ok(declared["request_path"])
+            expected_request={"path":request_path,"bytes":declared["request_bytes"],"sha256":declared["request_sha256"]}
+            request_git=declared["request_git"]
+            if (json.loads(before)["request"]!=expected_request or not request_path.startswith(p.TOPIC+"computations/")
+                    or not request_path.endswith(".json") or request_path in files or
+                    not 0<expected_request["bytes"]<100000 or p.file_at(repo,head,request_path)!=request_git):
+                raise ValueError("current unchanged original request and complete old report declaration differ")
+            request=p.call(repo,"cat-file","blob",request_git).stdout
+            if (len(request)!=expected_request["bytes"] or p.sha(request)!=expected_request["sha256"] or
+                    p.gitsha(request)!=request_git or declared["complete_original_source_records"]!=phases):
+                raise ValueError("whole request source, count or exact byte identity differs")
+            data=namespace["restore"](after,request_data=request,table_paths=scopes[path])
+        else:
+            data=namespace["restore"](after,table_paths=scopes[path]) if recursive else namespace["restore"](after)
         if data!=before or p.sha(data)!=oldsha or p.gitsha(data)!=oldgit or len(data)!=oldsize:
             raise ValueError("independent exact original-byte restoration failed")
         document=json.loads(after)
@@ -266,6 +300,13 @@ def install_guide_rows(repo,item,head,when,p):
             for pointer in scopes[path]:
                 original_member=json_pointer(original,pointer)
                 encoded=json_pointer(document,pointer)
+                if projection:
+                    if (original_member.get("schema")!="keyed-measurement-columns-v4" or
+                            encoded.get("schema")!="original-request-identity-projection-v1" or
+                            encoded.get("request_git")!=request_git):
+                        raise ValueError("only previously keyed complete source rows may be projected")
+                    counts.append(len(original_member["row_keys"]))
+                    continue
                 if type(original_member) is not (dict if keyed else list) or not original_member:
                     raise ValueError("original named member is not a complete scientific table")
                 count=len(original_member)
@@ -296,6 +337,9 @@ def install_guide_rows(repo,item,head,when,p):
         changed_identity_rows_sha256=p.sha((json.dumps(changed,separators=(",",":"))+"\n").encode()),
         reviewed_historical_metadata=spec["reviewed_historical_metadata"],
         scope="Every original scientific scalar token, string, escape, key order, array position and final LF is recoverable byte for byte from the same current file. Historical run indexes keep their original produced-byte identities, verified by the decoder. No result, parameter, state, row, coefficient or scientific source is removed, approximated or relabelled as successful. Protected groups are unchanged.")
+    if projection:
+        report.update(schema="complete-closed-result-original-request-restoration-v1",
+                      scope="The three explicit closed-run source declaration or frozen-match members restore the previous entire report using its current byte-identical original request, fixed decoder and captured worker prefix. Every original measurement, time, path, scientific value and process fact is recoverable exactly.")
     data=(json.dumps(report,separators=(",",":"))+"\n").encode()
     if len(data)>=spec["receipt_max_bytes"]:
         raise ValueError("complete actual restoration receipt exceeds declared limit")
