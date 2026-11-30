@@ -1,4 +1,4 @@
-name: Held10 exact Fourier length of the complete actual physical cut
+name: Held10 all physical 32-mode outer annulus and matched 32-mode inner nonlinear response
 on:
   push:
     branches: [main]
@@ -8,18 +8,94 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-r052-physical-length-077571875
+  group: held10-605683e0-q20-microscopic-coupled-M32
   cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
+  RULES_READ: 1c97dbd53a5d09a94fb1a74a65922d2d253aeb9a
+  PYTHONUNBUFFERED: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+
 jobs:
-  continuous-cap:
+  annulus:
     runs-on: ubuntu-24.04
-    timeout-minutes: 175
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15375295329'
+          run-id: 46410833304
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/disk
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15378311454'
+          run-id: 46417969421
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/design
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15378598003'
+          run-id: 46421310790
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/previous
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15384657759'
+          run-id: 46427248856
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/warm32
+      - name: Solve all 65 outer physical fields using the actual 32-mode inner response
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
+          python - <<'PY'
+          import hashlib,os,json,subprocess,sys
+          from pathlib import Path
+          import numpy as np
+          t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
+          f,=(t/"previous").rglob("annulus-2.npz")
+          packet,=(t/"warm32").rglob("packet.json.gz")
+          h=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          assert h(f)=="94e7c72bba5657368d26501bb0b0e14d848657eb4a6a491974d2d3ea26952ec8"
+          assert h(packet)=="1659eaad054a8ab55e35639b493d85b510a842ac3c17e8a72270ec1e7726bc28"
+          with np.load(f) as z:
+              H=z["outer_H"].tolist()
+              assert len(H)==24 and z["states"].shape==(49,1806)
+          hfile=t/"actual-outer-H32.json";hfile.write_text(json.dumps(H+[0.]*8))
+          subprocess.run([sys.executable,d/"threefold_micro_annulus.py","--design",t/"design","--disk",t/"disk","--packet",packet,"--height",hfile,"--restart",f,"--radial-normalization","--out",t/"m3-annulus"],check=True)
+          PY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-same-physical-outer-annulus-M32-${{ github.run_id }}
+          path: ${{ runner.temp }}/m3-annulus
+          retention-days: 10
+  physical-inner:
+    needs: annulus
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
     env:
       TOPIC: topics/visible-flex-held-10pct
-      DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
+      RULES_READ: 1c97dbd53a5d09a94fb1a74a65922d2d253aeb9a
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
-      PYTHONUNBUFFERED: '1'
+      MKL_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,23 +109,124 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 46425741409
-          artifact-ids: '15380468418'
-          path: ${{ runner.temp }}/tensor
-      - name: Integrate the exact Fourier moments of the squared normalized cut velocity
+          run-id: '46401039531'
+          artifact-ids: '15370360401'
+          path: ${{ runner.temp }}/m3-dn-terminal
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15378311454'
+          run-id: 46417969421
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/m3-design
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-same-physical-outer-annulus-M32-${{ github.run_id }}
+          path: ${{ runner.temp }}/m3-annulus
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15384657759'
+          run-id: 46427248856
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/m3-warm
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15375295329'
+          run-id: 46410833304
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/disk
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15380449385'
+          run-id: 46427248856
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/freq32
+      - name: Recover original finite shooting and native physical kernels
         run: |
           python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/m3-dn-sdk" @actions/artifact@2.3.2
           python - <<'PY'
-          import hashlib,os,sys,subprocess
+          import os,json,subprocess
           from pathlib import Path
-          t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
-          f,=(t/"tensor").rglob("protected-tensor.npz")
-          assert hashlib.sha256(f.read_bytes()).hexdigest()=="f105e343850c2ee0c1dc4a17036dd2d6ef32d373f4225fafcb4609c960b0b451"
-          subprocess.run([sys.executable,d/"regular_cut_arclength.py","--config",d/"regular_cap_r052_w030.json","--tensor",f,"--out",t/"complete-cut-length.json"],check=True)
+          p=Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          for rev in sorted({r["revision"] for r in json.loads(p.read_bytes())["files"]}|{os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--no-tags","--depth=1","--filter=blob:none","origin",rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/m3-dn-rules" HEAD
+          git -C "$RUNNER_TEMP/m3-dn-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/m3-dn-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/m3-dn-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/m3-dn-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/m3-dn-rules" rev-parse HEAD > "$RUNNER_TEMP/m3-dn-rule-heads.txt"
+          s="$TOPIC/scripts"
+          w="$RUNNER_TEMP/m3-dn-work"
+          mkdir "$w"
+          python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo . --dest "$w/recovered"
+          python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$w/recovered" --dest "$w/sparse"
+          python "$s/resume_m3/install_shared_tail_engines.py" --copy-from "$w/sparse/bundle/topics/visible-flexible-closed-surface" --source-topic "$w/periodic-source" --manifest "$w/shared.json" --export-modules "$w/shared-modules"
+          python "$s/resume_n4_tail/install_periodic_quadrature.py" --source-topic "$w/periodic-source" --manifest "$w/periodic.json"
+          python "$s/resume_m3/install_bounded_chord_tail.py" --copy-from "$w/periodic-source" --source-topic "$w/chord-source" --manifest "$w/chord.json"
+          g++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off -fexcess-precision=standard -frounding-math -DVF_BUILD_MAIN "$s/resume_n4_tail/native_extended/frozen_flow_production.cpp" -o "$w/frozen_flow_batch" -lm
+      - name: Solve and retain every actual full shooting field
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),rl=require('node:readline');
+            const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'m3-dn-work'),rules=path.join(tmp,'m3-dn-rules');
+            const heads=path.join(tmp,'m3-dn-rule-heads.txt');
+            const client=new(require(path.join(tmp,'m3-dn-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
+            const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/q20/threefold_micro_native.py');
+            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--original',path.join(tmp,'m3-dn-terminal'),'--design',path.join(tmp,'m3-design'),'--annulus',path.join(tmp,'m3-annulus'),'--warm',path.join(tmp,'m3-warm','packet.json.gz'),'--refined-graph',path.join(tmp,'freq32'),'--work',work],{env,detached:true,stdio:['ignore','pipe','inherit']});
+            const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
+            let ruleError=false;
+            const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});
+              if(git('pull','--rebase','origin','main').status||git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md').status){ruleError=true;try{process.kill(-child.pid,'SIGTERM')}catch{};return;}
+              fs.appendFileSync(heads,git('rev-parse','HEAD').stdout);
+            };
+            const timer=setInterval(check,3000000);
+            try{
+              for await(const line of rl.createInterface({input:child.stdout,crlfDelay:Infinity})){
+                console.log(line);let e;try{e=JSON.parse(line)}catch{continue}
+                if(e.event!=='scientific_packet')continue;
+                if(path.dirname(e.folder)!==path.join(work,'events'))throw Error('Invalid completed field folder');
+                fs.copyFileSync(heads,path.join(e.folder,'rules-read-heads.txt'));
+                const files=fs.readdirSync(e.folder).map(x=>path.join(e.folder,x)),name=['held10-matched-32-physical-threefold-microtail',path.basename(e.folder),context.runId,process.env.GITHUB_RUN_ATTEMPT].join('-');
+                try{await client.uploadArtifact(name,files,e.folder,{retentionDays:7,compressionLevel:0})}
+                catch(err){await client.uploadArtifact(name+'-retry',files,e.folder,{retentionDays:7,compressionLevel:0})}
+              }
+              if(await done!==0||ruleError)throw Error('Original full-height nonlinear return incomplete');
+            }finally{clearInterval(timer);check();if(child.exitCode===null)try{process.kill(-child.pid,'SIGTERM')}catch{}}
+      - name: Compare all true Cartesian-height end traces and differentiate the complete outer problem
+        run: |
+          python - <<'PY'
+          import os,sys,subprocess
+          from pathlib import Path
+          t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"]);w=t/"m3-dn-work"
+          packet=w/"events/full-return/packet.json.gz";old=t/"m3-warm/packet.json.gz"
+          common=["--design",t/"m3-design","--annulus",t/"m3-annulus","--disk",t/"disk"]
+          subprocess.run([sys.executable,d/"threefold_micro_crosscheck.py",*common,"--packet",packet,"--out",w/"actual-interface.json"],check=True)
+          subprocess.run([sys.executable,d/"threefold_annulus_dn.py",*common,"--packet",old,"--matched-packet",packet,"--out",w/"full-outer-32"],check=True)
           PY
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-physical-full-cut-length-${{ github.run_id }}
-          path: ${{ runner.temp }}/complete-cut-length.json
+          name: held10-matched-outer-full-M32-DN-${{ github.run_id }}
+          path: ${{ runner.temp }}/m3-dn-work/full-outer-32
           retention-days: 10
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-matched-32-physical-threefold-microtail-terminal-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/m3-dn-work/events/full-return/return.json
+            ${{ runner.temp }}/m3-dn-work/actual-interface.json
+            ${{ runner.temp }}/m3-dn-work/actual-binding.json
+            ${{ runner.temp }}/m3-dn-work/worker-trace.jsonl
+            ${{ runner.temp }}/m3-dn-work/native-source/native-manifest.json
+            ${{ runner.temp }}/m3-dn-work/runtime.json
+            ${{ runner.temp }}/m3-dn-rule-heads.txt
+          retention-days: 7
