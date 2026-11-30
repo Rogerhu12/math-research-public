@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 16:30:38 UTC",
-  "source": "390c54d51e6cea5e2d91e94a1f9b6e90f683ca3f",
-  "purpose": "Test six plateau turn controls and both longitudinal reflection colors on the cooriented inlay",
-  "reason": "The enlarged fixed tangent exhausted its horizontal moment at an actual central phase. Preserve the original grip orientation, leave the actual cooriented profile on its material band and use independently measured outer-wing directions."
+  "requested": "2026-11-30 16:41:44 UTC",
+  "source": "386f1173076190b35866bc4a1e030cead1cb630c",
+  "purpose": "Change the actual three-dimensional wing by eight linear closed-end moment equations without changing its transverse metric or endpoint gripper pose",
+  "reason": "The independent a946 mesh exposed excess curvature despite positive elliptic orientation. Check the complete original tangent indicatrix and four moments per wing on the new 0.008-floor parent. Inspect the actual a946 hotspot independently."
 }
