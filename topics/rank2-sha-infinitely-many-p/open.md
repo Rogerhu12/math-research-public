@@ -401,3 +401,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：真实 Kato 补角可整 norm 提升，原剩余杯积有唯一局部 Picard 读数（2026-11-30）
 
 第一 wild 层真实 formal 点包含 m_L⊂m_M 为 Z_p 饱和；全 usual0 的 PT 因而给完整 relaxed corestriction 满射，使原负 Kato z1 可沿整个 C_p 提升，故 a∪z1=0。对原 E 的任意 strict residual P，同一个 z2 的全局杯在 μ_pλ 中为边界：所用 Sha² 由 Cl_L[p]=0 消掉，是 torus 的群。负 S-unit 的完整 valuation 唯一消去全部固定坏位，保留规范 b(P)∈(L_p×/p)^−。实际 compact cone 计算得 <a∪z2,P_c>=½a_L(rec b(P))，等于已规范单位乘 log b(P)/π_L modp。这个原值的非零尚未证明，也未将普通全局连接零等同新单侧局部 cone 的提升。 [完整证明](results/R1082-one-kato-norm-lift-and-the-canonical-original-picard-cup.md)。
+
+### R1084：同一旧完整 Heegner 点的首个存活 Artin 项恰为 r+1 次（2026-11-30）
+
+在旧 fullsupport C/K、N=p^j>r+2 上，真实末q导数η_q在C除q处usual；任意群环t下，tB_R的有限Kummer为零使tη_q属于整个usual Sel。完整V_rη_q为独立于radical Y的base线，而x²usual入compact regular格，故B_R的x阶只可能r+1或r+2；原split389取向给cB_R=−s^bB_R，r偶排后一项。足够深的同一原圈给全精度V_(r+1)B_R=单位·resY_a；当φ(p^j)>r+1，原faithful Heegner点ϖ价恰r+1，真实MW秩1。允许mixed Y=b_XP−b_PX，但此时不借用P型的wholeWC非cap。 [完整证明](results/R1084-exact-first-surviving-full-artin-coefficient-of-the-old-point.md)。
