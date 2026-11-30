@@ -33,7 +33,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive 62b12f8bc55865b5d620a302234c96456cefe848 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 8f8b860e7158eb6816fb7bb905f89090819f41d4 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -62,12 +62,8 @@ jobs:
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
       - name: Validate the tensor contractions with the original Kronecker map and its adjoint
         run: python -u "$S/3f95_short_waist_tensor_maps.py"
-      - name: Check both true temporal colors, the shifted full Gram and all radial normal equations
-        run: python -u "$S/3f95_short_waist_full_initial_metric_phases.py" --fixture
-      - name: Check the actual coupled per-phase Jacobian, node reconstruction and signed spacetime prices
-        run: |
-          python -u "$S/3f95_short_waist_true_phase_jacobians.py" --fixture
-          python -u "$S/3f95_short_waist_temporal_spectral_exchange.py" --fixture
+      - name: Independently differentiate the true moving geometric frame and weighted position Jacobian
+        run: python -u "$S/3f95_short_waist_moving_frame_fixture.py"
       - name: Solve the original fixed physical metric on sixteen radial spans
         id: coarse
         run: |
@@ -129,111 +125,44 @@ jobs:
           set -euo pipefail
           python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/richdesign/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --spans 128 --degree 61 --sample 153 --angles 250 --steps 18 --out "$RUNNER_TEMP/richchild"
           printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/richchild/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/richchild/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Pay the complete ten-percent reach and held gates of the current true baseline ${{ steps.richchild.outputs.field }}'
-        id: baselinegeom
+      - name: Solve the actual parent in its moving normal and two tangent directions
+        id: moving1
         if: ${{ always() && steps.richchild.outcome == 'success' }}
         run: |
           set -euo pipefail
-          out="$RUNNER_TEMP/baselinegeom-base.json"
-          args=(--reference "$RUNNER_TEMP/richdesign/field.npz")
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/richchild/field.npz" "${args[@]}" --rad 2048 --ang 384 --arc 65536 --receipt "$out"
-          for pair in '4096 768' '8192 1536' '16384 3072' '32768 4096'; do
-            if jq -e .whole_new_geometry "$out" >/dev/null; then break; fi
-            read -r nr na <<< "$pair"
-            next="$RUNNER_TEMP/baselinegeom-$nr.json"
-            python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/richchild/field.npz" "${args[@]}" --rad "$nr" --ang "$na" --arc 65536 --continue-from "$out" --receipt "$next"
-            out="$next"
-          done
-          jq -c '{coefficient,reference,bounds,whole_new_geometry,unresolved_batches,whole_initial_metric_upper,temporal_family}' "$out"
-          echo "whole=$(jq -r .whole_new_geometry "$out")" >> "$GITHUB_OUTPUT"
-      - name: 'Certify the true parent point on the independent original angular-mean metric ${{ steps.richdesign.outputs.field }}'
-        id: point
-        if: ${{ always() && steps.richdesign.outcome == 'success' }}
+          python -u "$S/3f95_short_waist_moving_frame_positions.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/richdesign/field.npz" "$RUNNER_TEMP/frame1" --modes 10 --rad 119 --angles 264 --steps 14
+          jq -e --arg p "${{ steps.richchild.outputs.field }}" --arg g "${{ steps.richdesign.outputs.field }}" '.parent==$p and .reference==$g' "$RUNNER_TEMP/frame1/actual.json"
+          printf 'field=%s\npeak=%s\nsteps=%s\n' "$(jq -r .field "$RUNNER_TEMP/frame1/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/frame1/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/frame1/actual.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Price the true quadratic positive strain on ${{ steps.moving1.outputs.field }} after ${{ steps.moving1.outputs.steps }} accepted steps at ${{ steps.moving1.outputs.peak }}'
+        id: moving2
+        if: ${{ always() && steps.moving1.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/richdesign/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/true-parent.json"
-          printf 'lower=%s\n' "$(jq -r .lower "$RUNNER_TEMP/true-parent.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Subdivide unpaid original frozen-metric cells against the actual parent point ${{ steps.point.outputs.lower }}'
-        if: ${{ always() && steps.point.outcome == 'success' && steps.richchild.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_adaptive_correlated_rows.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/richdesign/field.npz" --parent-receipt "$RUNNER_TEMP/true-parent.json" --rad 1024 --angles 384 512 768 1024 1536 2048 2048 --arc 65536 --out "$RUNNER_TEMP/tight-actual.json"
-      - name: 'Follow the constrained nonlinear position path on the same frozen baseline target ${{ steps.richdesign.outputs.field }}'
-        if: ${{ always() && steps.richchild.outcome == 'success' }}
-        id: trust
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_physical_trust_path.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/waist-trust" --reference "$RUNNER_TEMP/richdesign/field.npz" --rad 147 --angles 264 --active 43 --steps 24 --free-amplitude
-          printf 'field=%s\npeak=%s\nstep=%s\n' "$(jq -r .field "$RUNNER_TEMP/waist-trust/actual.json")" "$(jq -r '[.selected[].peak]|max' "$RUNNER_TEMP/waist-trust/actual.json")" "$(jq -r .best_step "$RUNNER_TEMP/waist-trust/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Check the selected new static-position field ${{ steps.trust.outputs.field }} against its immediate frozen-metric parent'
+          python -u "$S/3f95_short_waist_moving_frame_quadratic.py" "$RUNNER_TEMP/frame1/field.npz" "$RUNNER_TEMP/richdesign/field.npz" "$RUNNER_TEMP/frame2" --modes 16 --rad 151 --angles 288 --steps 16
+          jq -e --arg p "${{ steps.moving1.outputs.field }}" --arg g "${{ steps.richdesign.outputs.field }}" '.parent==$p and .reference==$g' "$RUNNER_TEMP/frame2/actual.json"
+          printf 'field=%s\npeak=%s\nsteps=%s\n' "$(jq -r .field "$RUNNER_TEMP/frame2/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/frame2/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/frame2/actual.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Check the selected new static-position field ${{ steps.moving2.outputs.field }} against its initial frozen-metric parent'
         id: compare
-        if: ${{ always() && steps.trust.outcome == 'success' && steps.trust.outputs.step != '0' }}
+        if: ${{ always() && steps.moving2.outcome == 'success' && steps.moving2.outputs.field != steps.richchild.outputs.field }}
         run: |
           set -euo pipefail
           python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/richchild/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/fixed-direct-parent.json"
-          python -u "$S/3f95_short_waist_adaptive_correlated_rows.py" "$RUNNER_TEMP/waist-trust/field.npz" "$RUNNER_TEMP/richdesign/field.npz" --parent "$RUNNER_TEMP/richchild/field.npz" --parent-receipt "$RUNNER_TEMP/fixed-direct-parent.json" --rad 1024 --arc 65536 --out "$RUNNER_TEMP/tight-direct-successor.json"
-      - name: 'Prove the independently selected fixed-target successor geometry at the true field ${{ steps.trust.outputs.field }}'
+          opts=(--stop-at-lower)
+          if jq -e '[.final[].peak]|max<=0.000001' "$RUNNER_TEMP/frame2/actual.json" >/dev/null; then opts+=(--goal 0.00000099999999999); fi
+          python -u "$S/3f95_short_waist_adaptive_correlated_rows.py" "${opts[@]}" "$RUNNER_TEMP/frame2/field.npz" "$RUNNER_TEMP/richdesign/field.npz" --parent "$RUNNER_TEMP/richchild/field.npz" --parent-receipt "$RUNNER_TEMP/fixed-direct-parent.json" --rad 1024 --arc 65536 --out "$RUNNER_TEMP/tight-direct-successor.json"
+      - name: 'Prove the independently selected fixed-target successor geometry at the true field ${{ steps.moving2.outputs.field }}'
         id: trustgeom
-        if: ${{ always() && steps.trust.outcome == 'success' && steps.trust.outputs.step != '0' }}
+        if: ${{ always() && steps.moving2.outcome == 'success' && steps.moving2.outputs.field != steps.richchild.outputs.field }}
         run: |
           set -euo pipefail
           out="$RUNNER_TEMP/trustgeom-base.json"
           args=(--reference "$RUNNER_TEMP/richdesign/field.npz")
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/waist-trust/field.npz" "${args[@]}" --rad 2048 --ang 384 --arc 65536 --receipt "$out"
+          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/frame2/field.npz" "${args[@]}" --rad 2048 --ang 384 --arc 65536 --receipt "$out"
           for pair in '4096 768' '8192 1536' '16384 3072' '32768 4096'; do
             if jq -e .whole_new_geometry "$out" >/dev/null; then break; fi
             read -r nr na <<< "$pair"
             next="$RUNNER_TEMP/trustgeom-$nr.json"
-            python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/waist-trust/field.npz" "${args[@]}" --rad "$nr" --ang "$na" --arc 65536 --continue-from "$out" --receipt "$next"
-            out="$next"
-          done
-          jq -c '{coefficient,reference,bounds,whole_new_geometry,unresolved_batches,whole_initial_metric_upper,temporal_family}' "$out"
-          echo "whole=$(jq -r .whole_new_geometry "$out")" >> "$GITHUB_OUTPUT"
-      - name: 'Freeze the complete true initial first form and solve the actual signed spacetime peak equations on ${{ steps.richchild.outputs.field }}'
-        id: green
-        if: ${{ always() && steps.richchild.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          python - <<'PY'
-          import hashlib,os
-          from pathlib import Path
-          import numpy as np
-          root=Path(os.environ['RUNNER_TEMP'])
-          c=np.load(root/'richchild/field.npz')['c']
-          np.savez(root/'phase-zero.npz',x=np.zeros((2,*c.shape)),parent=hashlib.sha256(c.tobytes()).hexdigest(),time_modes=np.array([3]))
-          PY
-          python -u "$S/3f95_short_waist_temporal_spectral_exchange.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/phase-zero.npz" "$RUNNER_TEMP/waist-green" --order 7 --active 37 --rad 100 --angles 270 --sites 98 --steps 11
-          printf 'field=%s\npeak=%s\naccepted=%s\n' "$(jq -r .field "$RUNNER_TEMP/waist-green/actual.json")" "$(jq -r '[.final[][0]]|max' "$RUNNER_TEMP/waist-green/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/waist-green/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Solve full nonlinear marked phase Jacobians from ${{ steps.green.outputs.field }} with seven real temporal modes at ${{ steps.green.outputs.peak }}'
-        id: coupled
-        if: ${{ always() && steps.green.outcome == 'success' && steps.green.outputs.accepted != '0' }}
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_true_phase_jacobians.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/waist-green/field.npz" "$RUNNER_TEMP/waist-coupled" --order 9 --active 39 --rad 106 --angles 288 --steps 6
-          printf 'field=%s\npeak=%s\naccepted=%s\n' "$(jq -r .field "$RUNNER_TEMP/waist-coupled/actual.json")" "$(jq -r '[.final[][0]]|max' "$RUNNER_TEMP/waist-coupled/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/waist-coupled/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: Select the actual nonzero complete spacetime field for the independent physical proof
-        id: timefield
-        if: ${{ always() && steps.green.outcome == 'success' && steps.green.outputs.accepted != '0' }}
-        run: |
-          set -euo pipefail
-          pick="$RUNNER_TEMP/waist-green"
-          if test -f "$RUNNER_TEMP/waist-coupled/actual.json" && jq -e '.accepted>0' "$RUNNER_TEMP/waist-coupled/actual.json" >/dev/null; then pick="$RUNNER_TEMP/waist-coupled"; fi
-          cp "$pick/field.npz" "$RUNNER_TEMP/nonzero-time.npz"
-          sha256sum "$RUNNER_TEMP/nonzero-time.npz"
-          echo "field=$(jq -r .field "$pick/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Enclose all physical phases on the actual nonzero field ${{ steps.timefield.outputs.field }} and its full nonaxisymmetric initial metric'
-        id: timegeom
-        if: ${{ always() && steps.timefield.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          out="$RUNNER_TEMP/timegeom-base.json"
-          args=(--temporal "$RUNNER_TEMP/nonzero-time.npz")
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/richchild/field.npz" "${args[@]}" --rad 2048 --ang 384 --arc 65536 --receipt "$out"
-          for pair in '4096 768' '8192 1536' '16384 3072' '32768 4096'; do
-            if jq -e .whole_new_geometry "$out" >/dev/null; then break; fi
-            read -r nr na <<< "$pair"
-            next="$RUNNER_TEMP/timegeom-$nr.json"
-            python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/richchild/field.npz" "${args[@]}" --rad "$nr" --ang "$na" --arc 65536 --continue-from "$out" --receipt "$next"
+            python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/frame2/field.npz" "${args[@]}" --rad "$nr" --ang "$na" --arc 65536 --continue-from "$out" --receipt "$next"
             out="$next"
           done
           jq -c '{coefficient,reference,bounds,whole_new_geometry,unresolved_batches,whole_initial_metric_upper,temporal_family}' "$out"
