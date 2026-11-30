@@ -4,15 +4,17 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：d31d8f6fc58481c00bfa763420e5268f3cc9efba**（2026-11-30 18:57:37 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
+**公开两README已读提交：708764dcb0a8206d5c1ebecd55ce38599b775528**（2026-11-30 19:03:54 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
 
 执行环境：17:36 UTC本地终端再次unavailable（exec-server transport closed）；按根8用集成小文本、期望HEAD/非force，拒绝即读新HEAD重基；恢复即CLI。root独占main、代理交blob；PAT仅CLI，数学仅公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-odd-valuation-radical.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-cubic-valuation-radical.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1579](results/R1579-original-marked-mod-nine-character-and-cubic-valuation-radical.md)同一模六标记的模九真差投到W=F₉φ，像W⋊D₄；原Tate非零幂零锁Nw=1。固定四次底的真三/六次Hecke角色在每个3∤vℓZ位恰两驯标签，导子Norm≈R₃²；两类反射的全Euler幂及全部Z坏位给R₃≫p^(256/103−η)。不要求与R₂支持相交，不假设p进非零，仍未排原Z。
 
 [R1578](results/R1578-original-marked-quadratic-character-and-odd-valuation-radical-bound.md)原TU.4全排序把两曲线二根导数比真降到C中的δ_jδ_k平方类；S₄四循环迫好q≥9p²，两个固定三次Hecke角色导子Norm≈R₂²。用同Z全部坏位的O(X^(1+ε)logX/p)误差、Dixit与Wu/7⁄64得到R₂=∏奇vℓZ ℓ≫p^(256/103−η)，含全负及全p进零；固定square支已有限。与logZ=O(p)仍相容，未排原完幂。
 
@@ -42,11 +44,7 @@ R1478/R1500–62的原前缀、整除、P2/∞/wᵖ/Λ≠0、全BP标记、GM/V�
 
 [R1571](results/R1571-original-meromorphic-RC-complete-SS-contraction-and-CM-finite-part.md)原T₁负deck双极来源用同一J_S及E₀原函数全局移到CM；全SS权/两个ram3保，∞由真次数界无留数。Σ_RC=A₁⁻² CT𝒞_m(K₁,Ê_S)允许CM t⁻¹，新增4mc_mνℓ_(n+1)e₋₁/A₁；actual critical另留9(λ_(m+2)e₋₂−λ_(m+1)e₋₁/2)。全FP/p、static和I仍未结算。
 
-R1566/67同一未改β参考锁κ₀−b₀=3q_p2−3q_p3/4−7/8−1/(4binom((p−3)/2,(p−3)/4)²)，不判unit。actual两临界h=m+1,m+2为mΓpR_m、2Γp−1R_m；其余高槽真零。e₋₂=8θ²Γp−1、e₋₁=4θΓp，kernel须补mλm+1+λm+2t；低h读p²、高h仅p，原old/top、全部harmonic和高Γ/CM/twister/FP分母/I保留。
-
-R1555/R1560/63已锁原整normal/reference、actual正Ω*、e*=ue且u≡1、N≤12p核及P/p²；whole同运Φ/ϑ，I*=I、z*j−zj∈pI。字面pH0、根/γ下一位、全Γ和未改β+h同框。原ordinary主部含全部SS/CM，∞≤m−1；正regular为V+，负剩一维𝔠，whole只准V_M。未知余项和靶首p不因选参考而消。
-
-R1491–1555及原文/open全保同σ靶、ν/Cσ、base/η、Vélu核/O、CM H/p、b₁/Λ₀、−p a_s u^(−p−1)du与靶首p；R1520完整DI/CM真抵消，母unit不关闭原门。指定pointed差、全Ω首p、g₁、T₁/u_N、CM/twister/overlap和完整E_m/PS仍待付。I=(x₀,y)，I/pI不嵌R/p；须z₁∉Σ其它行+pI，保全部λ、低digits/inactive/socle及Hecke偶j。R1423仅pureβ/R1438仅单Q；CM ram3/node6/full12ma、V_N=V_HU_N与old u_N+9v_N/4/top v_N/γ下一位不改。只node单位log可二次截，不能删centre/SS/Ω。
+R1566/67固定未改β参考的κ₀−b₀及两actual临界mΓpR_m、2Γp−1R_m，保e₋₂/e₋₁、低h的p²与高h的p、全harmonic/高Γ。R1555/60/63锁actual整normal/reference、Ω*、全同运和I*=I；一般SS字面pH0、γ下一位、未改β与全old/top不删。R1491–1555的σ靶/ν/Cσ、两base、Vélu/O、CM H/p及靶首p均保，R1520真DI/CM抵消不能关门。I=(x₀,y)，须在I/pI证z₁∉其它行+pI；全λ、低digits/inactive/socle及偶Hecke保。R1423只pureβ/R1438只单Q，CM ram3/node6/full12ma、V_N=V_HU_N和全部FP/p分母不可省。完整式/来源见open、原文及逐字前态。
 
 ## 已付输入及永久边界
 
@@ -58,4 +56,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1以R1577三支实际源与R1575唯一偏置候选继续；R1580固定权真实D块全奇Hecke一维及有限Sturm窗待审，须消费r₀。global依R1576继续X^p/p真实p² Cartier项、reference首p及FP全接口。O2继续R1579真mod9/R₃角色与同Z反向约束；R1578下界不能替代矛盾，新的Ξ主互反逐位抵消，不重复登记零。最后实际pull18:13:35，下一小时之前执行；所有原门OPEN。
+O1逐审R1580固定权真实D块全奇Hecke唯一线和12(p+2)整Sturm窗；继续R1577实际源与R1575偏置，新的坏U₂式须先核真实old/mark。global继续R1576后X^p/p实际二p Cartier项及完整reference/FP。O2继续原模九diag与全三类的同Z全球Kummer包；R1578/79仅下界，原Ξ主互反逐位抵消不重报。新rules-sync已随本次提交请求，须读完成run并记实际pull；所有O0–O6全OPEN持续。
