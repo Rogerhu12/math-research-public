@@ -1,0 +1,73 @@
+name: 3f95 D2 intrinsic meridian length and real two-rim pose
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-strong-twofold-meridian-steering.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-strong-twofold-meridian-steering-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PUBLIC_READ_TOKEN: ${{ github.token }}
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+      - name: Literal partial sparse dual pulls and current author rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f'
+          auth="$(printf 'x-access-token:%s' "$PUBLIC_READ_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          public_git() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" "$@"; }
+          public_git clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research-public.git public
+          git -C public sparse-checkout init --cone --sparse-index
+          git -C public sparse-checkout set topics/visible-flexible-closed-surface/scripts
+          git -C public checkout main
+          public_git -C public -c merge.stat=false pull --rebase origin main
+          private_git() {
+            if ! git "$@" >"$RUNNER_TEMP/private-sync-output" 2>&1; then
+              echo 'Private rule synchronization failed' >&2
+              return 1
+            fi
+          }
+          private_git -c credential.helper="$helper" clone --quiet --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
+          private_git -C private -c credential.helper="$helper" sparse-checkout init --cone --sparse-index
+          private_git -C private -c credential.helper="$helper" sparse-checkout set
+          private_git -C private -c credential.helper="$helper" checkout --quiet main
+          private_git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main
+          date -u
+          git -C public rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
+          git -C private rev-parse HEAD HEAD:README.md
+          test "$(git -C public rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git -C public rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          test "$(git -C private rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: ''
+      - name: Restore actual sources and original D2 shoulder
+        id: prepare
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          auth="$(printf 'x-access-token:%s' "$PUBLIC_READ_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" fetch --filter=blob:none --depth=1 origin 634d862391cbce2a6ae03fbce52bf7bc9852e96c
+          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" restore --source=634d862391cbce2a6ae03fbce52bf7bc9852e96c -- topics/visible-flexible-closed-surface/scripts
+          S=public/topics/visible-flexible-closed-surface/scripts
+          python -m py_compile "$S/3f95_strong_waist_twofold_closed_wall.py" "$S/3f95_strong_waist_twofold_closed_boundary.py"
+          python -u "$S/3f95_r262_waist_dual_harmonic_shoulder.py" --out "$RUNNER_TEMP/shoulder" --modes 72 --angles 304 --step .00032 --cells 144 --observation 57 99
+      - name: Measure the geodesic steering constraints of the actual D2 shoulders
+        shell: bash
+        run: |
+          set -euo pipefail
+          S=public/topics/visible-flexible-closed-surface/scripts
+          python -u "$S/3f95_strong_waist_twofold_meridian_steering.py" "$RUNNER_TEMP/shoulder/compensated-m72.npz" --u 128 --sphere 1000 --K 2.67 --yaw 0 .39269908169872414 .7853981633974483 1.1780972450961724 1.5707963267948966 --height -.20 -.12 -.06 0 .06
