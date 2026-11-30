@@ -629,3 +629,5 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 严格双pull均正常退出、三README读取成功：2026-11-30T14:01:00.771559+00:00 public 19338e26ab95545483a024c1f5db55a6c5b4c6d3、private bb64d5853150102548e1d5e3a9ad07817c309498；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
 
 严格双pull均正常退出、三README读取成功：2026-11-30T14:01:25.034294+00:00 public 54dfb210878a8d80fcea8be9610657f5beec91d7、private 23e05beffb8b3b9adb010071ece0d542ac6bdea7；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+严格双pull均正常退出、三README读取成功：2026-11-30T14:01:45.840397+00:00 public 21ea428296b7c85067dcb2a892e9c73e48656996、private d0566cd6de17867721255924c6830d9d065ec5cb；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
