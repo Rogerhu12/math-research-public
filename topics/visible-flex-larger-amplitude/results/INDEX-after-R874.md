@@ -139,3 +139,5 @@
 - [R1098 Four marked boundary traces violate the positive-tolerance covariance bound](R1098-the-four-marked-boundary-traces-of-one-slot-violate-the-positive-tolerance-covariance-bound.md)：同一真实槽四边在1e−6亦不相容；继续新真实边界。
 
 - [R1047. A sign obstruction at a real finite lip, a full rectifying outside, and unit meridians to both moving inside lips](R1047-a-flat-wall-ruling-a-signed-finite-lip-and-two-released-complete-cap-annuli.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1048. Angular Gauss–Codazzi fluxes and a true normal extension of the relocated cap across each elliptic shoulder lip](R1048-angular-Gauss-Codazzi-fluxes-and-the-true-nonlinear-cap-normal-extension.md)：已证明正文明确范围，非课题全标准完成。
