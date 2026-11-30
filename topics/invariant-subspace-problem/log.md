@@ -93,3 +93,9 @@
 - 新ordinary链保C_V/w1/q0↔E2/E3/E4完整方向；真三点V逐(T−B)首一除与全部RV/ζ；t0/k0/每个binomial中心费用，正乘得三行Z2/Z3/Z4，不先反ζ或单行系数。完整Hpos自由2上的norm显示实际伴随，模7两真根实际K0逆给Z2=4/3、norm5，7饱和及两图全cover保证QQ非零。
 - 新位置行权θ²a²/θ²/θ²a⁻²与未取F0的p/q转换误差全保，stable独立三权核同；root手算全部两根/六坐标与四行恢复，0数学程序/import/AST/pilot。此为低中心新必要来源，保Disc/相位/真实P/N/mean及全部nil/∞，未称位置环境空、全权尺度有限或普通ISP完成。
 - 4132已实际push051be2f4f39dd2b5b2795ae309baecfbfc992986；真pull/read fc330b40882f41d5cd06b7d3c0d25504c59ddd1d于21:49:49.852667UTC，两README未变。C40 source1ee/input0cdf已root与geometry完整静审，只待新的唯一FIRST登记，尚0执行；K0旧PID尾冻结。
+
+2026-12-01 05:59 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4134新完整目标事前统一登记：source1ee17474d488d345f9a9b9bd8c9debb86995cefd 63025B/1647换行 SHA256 d13c226a96c55a9595a5497f7a12300a02c77a558ccd0897f4abda6fe98ae20c；input0cdf2953f7652093061d992dd570e8ff4dcd8531 39348B/1184换行 SHA256 7c6504a30101f3069f4693c56e6806b3d52fcc7be090f496ad356f84c802646c。root和geometry均全文只读通过，事前0数学执行/import/AST/pilot/预因式；完整双审元数据另存。
+- 必要P2→PC原标签/C40形成只为新全部字段目标，同预算保全15真值/NUM/DEN/实际RAW和旧单位剥除；不运行4128旧七目标，不迁4123及其它冻结尾。一次fullQQfactor保全部共轭/原重数，每字段全部31普通模数商和每次QQ[m]逆Bezout先成，然后全七及唯一固定S5，零支持/零源/非成员均按预定分支不换目标。
+- 每成功字段须全15expanded NUM/DEN/RAW base真实回乘，原φ^e用完整幂差DAG，累计乘积只用普通加乘。全实际AP多项式leaf保在内存，最终Zi=K13 c Fopen Ai+Bacc Oi逐原DEN给K13 c Fopen S^E；不称高次全局乘子全部展开，不删nil或未知m/d头。输入I7/I8全八差、w/v尺度及u误差完整原返回；FN/FP/G2均非代替源。
+- 唯一调用ISP-8542-20261130-unit311-one-base-wholeC40-all-fields-S5-4134-first；Python3.12.14/python-flint0.9.0，单START总120s/RLIMIT_AS1GiB/外135s，含导入/定义/输入/全因子/算术/输出。原生工作流先实际pull/rebase两README门，再准确main登记及同SHA唯一执行，按真实receipt另记全部返回层级。4133已pushd64dc0ade76ebdd9c3a10ed424d74f7289f6c82e；最新实际pull/readecb4a10a63828db7a28c8e88e30b341a69d6bed1，两README未变。当前不预报C40字段排空或普通ISP完成。

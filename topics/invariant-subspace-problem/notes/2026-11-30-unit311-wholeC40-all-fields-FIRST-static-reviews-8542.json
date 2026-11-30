@@ -1,0 +1,69 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "root": {
+    "source": "1ee17474d488d345f9a9b9bd8c9debb86995cefd",
+    "sha256": "d13c226a96c55a9595a5497f7a12300a02c77a558ccd0897f4abda6fe98ae20c",
+    "fullLines": 1647,
+    "copied658LinesExact": true,
+    "newSourceReadInFull": true,
+    "mathematicalExecutions": 0,
+    "AST": 0,
+    "imports": 0,
+    "pilots": 0,
+    "checks": [
+      "knownP2/PC C40 formation only as new input; no oldseven/oldtarget",
+      "singlewholefactorization and product40 preservation",
+      "wholeCF modularinverse exact QQm Bezout; globalphi quotient independently verified",
+      "31 actualNUM/DEN/S ordinary bridges before fixedseven",
+      "zeroS andzeroGCD correct wholefield handling; sole S5",
+      "full15 NUM DEN RAW expandedbase return",
+      "multiplicitygeometric sum ordinary identity withphi^m",
+      "accumulation exact tags no mutable alias; actualAP polynomialleaves",
+      "final K13 content Fopen S^E ordinary DAG includingallrawden",
+      "allunknownfactors/mult retained; no expandedglobalmultipliers claim"
+    ],
+    "awaitingFullInput": false,
+    "independentSourceRead": "r150_open_geometry",
+    "input": "0cdf2953f7652093061d992dd570e8ff4dcd8531",
+    "inputSha256": "7c6504a30101f3069f4693c56e6806b3d52fcc7be090f496ad356f84c802646c",
+    "inputAll1184Read": true,
+    "inputReuseI3through7Exact": true,
+    "inputReuseI2I8I9AllDifferencesRead": true,
+    "newI10through20FullRead": true,
+    "independentFullReview": "r150_open_geometry",
+    "inputChecks": [
+      "same C40 ordinary P2-PC definition without old seven target replay",
+      "31 all-source/DEN/S modulo bridges",
+      "full field inverse Bezout",
+      "fixed S5 all fields and original multiplicities",
+      "expanded base15 NUM/DEN/RAW",
+      "actual coefficient polynomial DAG leaves and exact power/product/plus sign",
+      "all I7-I8 finite physical fee and paid inverse returns",
+      "full completion and unresolved factor boundaries"
+    ]
+  },
+  "independent": {
+    "source": "1ee17474d488d345f9a9b9bd8c9debb86995cefd",
+    "input": "0cdf2953f7652093061d992dd570e8ff4dcd8531",
+    "reviewer": "r150_open_geometry",
+    "allSource1647": true,
+    "allInput1184": true,
+    "zeroMathematicalExecution": true,
+    "sourceSha256": "d13c226a96c55a9595a5497f7a12300a02c77a558ccd0897f4abda6fe98ae20c",
+    "inputSha256": "7c6504a30101f3069f4693c56e6806b3d52fcc7be090f496ad356f84c802646c",
+    "verdict": "no blocker",
+    "checks": [
+      "31 bridges every field",
+      "coefficient inverse QQm Bezout",
+      "all seven and only S5 including Sbar0",
+      "base15 actual NUM DEN RAW",
+      "original multiplicity power difference",
+      "full product and final plus sign",
+      "actual AP DAG leaves no mutable alias"
+    ]
+  },
+  "invocation": "ISP-8542-20261130-unit311-one-base-wholeC40-all-fields-S5-4134-first",
+  "sourceSha256": "d13c226a96c55a9595a5497f7a12300a02c77a558ccd0897f4abda6fe98ae20c",
+  "inputSha256": "7c6504a30101f3069f4693c56e6806b3d52fcc7be090f496ad356f84c802646c",
+  "priorMathematicalExecutions": 0
+}
