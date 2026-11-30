@@ -32,12 +32,11 @@ H29真57官档15424721248（52+5/10），独η.44114524/κτ1.169427/球−.0055
 
 [完整新静环](results/R935-a-free-rotational-metric-and-a-statically-tilted-inner-disk-on-a-closed-shell.md)六源不借800b：6种真斜盘/235控制、两真平开领+完整静外体，先共求三角均Gram，再保存真实descriptor冻结唯一g；后续每次dM=0。全相跨体两序球用真(r,z)最近伙伴，双O3/新独网/三闭网格同体。大偏心.45与.85姿虽材料/D已证，却各侵底盘/上圈，解析排除后不扫描。尚无全g/reach完成。
 
-## R940B：真初g的首个空间弧及原两g支
+## R940B：同真实g*的两套八段空间末态
 
-旧原B/真F0 g*相移支各+2/+1，官档15411849296；整壳弯曲零增、104角侵球对沿open。静止g*首步官档15421001792为独立1空间0图。
-二次空间场固定段数不能宏幅收敛，原证明沿open。四段真1+1官档15423367684，新1空间0图，136角η.00669604/有限材料比.000808。后继[两非交换材料率](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)三源[真实零新增](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)run46514037929/官档15425130058；两有限厚度过的未接受支η.01863/.07439、材料下.04226/.08127可各自修形，[真实材点锚/放大铅笔](results/R940B11-prescribed-material-displacement-at-finitely-many-labels-during-a-spatial-metric-correction.md)三源读取两实proposal，≤8材点锚按PSD区间1→48分级放大，余空间polar/Hessian修g，8时段整Gram；原1+1不加步，g*独立。
+原B/真F0 g*两相移支与四段1+1的全部费用/范围沿open。两非交换真proposal官档15425130058保独立，不加原接受史。锚首次自设三点停（47255416893ns/15426413966）后，两点/八点[完整实返](notes/2026-11-30-r940b11-completed-two-site-anchor-and-eight-site-anchor-returns.md)run46522027566官档15428077393/156392330866ns，0+0新增；两完整九帧真数组已存，136角全时η.01863173/.07438571、有限材料下.04225660/.08318990，均未达全体门。
 
-B锚首run46521051396在三marker人为条件停，0新、47255416893ns，官档15426413966；两源已改真实两点段长证，退化SVD合法；原完整8段未存，必要重建另记新费。
+[单H/全S²位置](results/R940B11-one-mean-curvature-field-on-the-fixed-material-sphere-and-recovery-of-the-full-position.md)含完整Codazzi/Gauss、真SO3和位置积分、rank1二型差刚性及真同g的全O3 H差上界。四科学件直接接上述两真九帧，首0同g*，全闭圈/两极/极间链接、104/136旧序点及新160、整段g与三网物理同体读。平凡小H方向不是宏幅解，有限G/回路误差不能冒真实全g。
 
 ## R940C：同原g的真正24体
 
