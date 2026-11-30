@@ -201,3 +201,5 @@
 - [R160：真实有限四返回路的subprincipal实增益1](results/R160-unit-subprincipal-transport-on-pinned-four-return.md)：真实两flux消元、半密度实虚符号和同轨倒行给整圈积分零，含纬反射及corner归一；完整cap/Airy/Maslov和余项未由此授予。
 
 - [R164：全无限分数阶能量根迹与正侧DtN](results/R164-complete-fractional-energy-root-traces-and-positive-DtN.md)：真dyadic collar保输运/全mean，odd H1/6与even H−1/6迹、原selected图全射及coercivity已证；未授腰Schur或非线性闭合。
+
+- [R162：实际完整正根迹和腰部源项增益](results/R162-actual-positive-root-traces-and-waist-source-gains.md)：新46369130859/1全scope已收，纯F的whole弱根/WPL/joint系数19.464492/152.406970/308.512194，原selected96及完整分数阶图定量改善。保fixedheight/输入域与独立误差条件。

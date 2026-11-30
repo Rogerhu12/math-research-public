@@ -158,7 +158,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 Astra-exact-e4c2051d-20261130，QUEUE进行中。1–8保留；[R152后完整open](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/open.md)及全部递归历史保全部原球/域/单位/mean/ports/失败/unknown。新proof与接收身份见results.md、HANDOFF；旧成功科学目标不重做。
 
-POSALL全部正频/独立mean/96even/∞stable/真Robin/准入selectedheight已逆；ROOTCHARTS全根图、RAW96保wholehigh真换行已成。R164新真全root能量H−1/6→H1/6图已全射/coercive，逆<128160，全部mean/端/height在同完成中保留。ASQ16全高除数例外[]，但**Cphys≤5.5及含全部high反馈的96×96物理腰Schur仍未付**。ASQ28已全收而whole上界1.1994e259、below5.5=false；非奇异性。TC旧预算失败保。R154真FIVENEG五根列及∞误差已收，PN>.6707159、图范数<.072028，只支付五自由列消元，原正selected约束仍在。R155全128 signed trial及finite Schur已严格核，S>.00013648315、原标度bS>.00010034912；四块各≤8e−6是尚待支付的有效误差门，真实volume/Robin/mean/全部>128反馈均保；R158已将整次selectedheight纠正cut归到同trial的T/F/B，R161实收D<3.786e−13、mean<1.453e−17且指定cut插值T<9.960383；真正全体F及>128反馈仍待，末端双侧新后验已启动。
+POSALL全部正频/独立mean/96even/∞stable/真Robin/准入selectedheight已逆；ROOTCHARTS全根图、RAW96保wholehigh真换行已成。R164新真全root能量H−1/6→H1/6图已全射/coercive，R162实际低迹后全逆<61375/coercive>1.6293e−5，全部mean/端/height在同完成中保留；纯F真实WPL增益152.406970、joint308.512194。ASQ16全高除数例外[]，但**Cphys≤5.5及含全部high反馈的96×96物理腰Schur仍未付**。ASQ28已全收而whole上界1.1994e259、below5.5=false；非奇异性。TC旧预算失败保。R154真FIVENEG五根列及∞误差已收，PN>.6707159、图范数<.072028，只支付五自由列消元，原正selected约束仍在。R155全128 signed trial及finite Schur已严格核，S>.00013648315、原标度bS>.00010034912；四块各≤8e−6是尚待支付的有效误差门，真实volume/Robin/mean/全部>128反馈均保；R158已将整次selectedheight纠正cut归到同trial的T/F/B，R161实收D<3.786e−13、mean<1.453e−17且指定cut插值T<9.960383；真正全体F及>128反馈仍待，末端双侧新后验已启动。
 
 PLANARPHASE/COLLAR/FIXEDMETRIC真平腰与同κ̄内annulus已成；OPENSHAPE只授有限实际端口共值，公共偏差未指定0，外body/caps未接。HOLONOMYBRIDGE仅消一mean余维。原ROOTGRAPH/WAISTCOER/SIGNEDWAIST/SEVENWEAK全源及端口保。
 

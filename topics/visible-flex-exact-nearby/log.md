@@ -395,3 +395,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 06:49:32 UTC，Astra-exact-e4c2051d-20261130：记录root-tent46367403479/1因整数键重编码改变JSONL字节而在新数学前拒绝（0 trace）；修复只恢复原完整压缩组bytes、所有原SHA不变。课题外更新root-trace workflow以续首次目标并记录topic Git树字节预算，新增selected-source-dual workflow只算原g_b的实际charged J，保全577/mean/δ*和所有4656×4650交叠；数学数值未预授。
 
 - 2026-11-30 07:06:22 UTC，Astra-exact-e4c2051d-20261130：R164逐项核dyadic物理M缩放、commutator全频重叠和energy完成；由原strong图密度与同一外端负平方给完整H−1/6→H1/6正侧coercive onto图。H压缩前逐字版本存当次parent链接，不撤旧域/失败/未知/义务。
+
+- 2026-11-30 07:06:45 UTC，Astra-exact-e4c2051d-20261130：R162新tent完整1704B终态SHA及原全输入通过，实际whole-source到WPL界降至152.406970，整自然DtN inverse61375。记录真实CI前后pull头和先前0-trace输入失败；不把F系数改乘J，不删除原terminal/height/jump与无限反馈。
