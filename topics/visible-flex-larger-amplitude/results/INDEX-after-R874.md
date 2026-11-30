@@ -265,3 +265,5 @@
 - [R1125](R1125-three-complete-reset-passages-from-the-determined-wall-and-four-exact-finite-phase-returns-from-the-moving-disk.md)：同wall三个整正环稠密DN/真jet近接，四真角区全λ1..2精确外返；两末角函数/三个seam、固定非零相收敛与宏幅仍欠。
 
 - [R1128](R1128-the-two-sleeve-anchors-bound-both-directed-distances-for-a-completely-free-cup-and-a-finite-short-mount-changes-them.md)：两个实锚锁住含全自由帽的宏幅；真短安装held>1.71，径Gram/全reach仍欠。
+
+- [Run135完整四家终态](../notes/2026-11-30-run135-concave-cartesian-torus-four-official-returns.json)：原60报84网全返、四家科学exit0；全g/有限厚度/held仍未达。
