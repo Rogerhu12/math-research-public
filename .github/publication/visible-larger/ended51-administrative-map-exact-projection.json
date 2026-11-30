@@ -1,0 +1,79 @@
+{
+  "schema": "ended51-administrative-map-complete-independent-projection-v1",
+  "basis": "aa9d85f126aea239f64d6e6a5891d2c53fbf99f7",
+  "old_note": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json",
+    "bytes": 39501,
+    "sha256": "6732b19ec7711e5ad89dfe1100dce3f99d6338459fe87c3d2e9a6b2a3bbfef7d",
+    "git_blob_sha": "3d8ffac48214b6f8250fda053089b75ec5b1dc9f"
+  },
+  "new_note": {
+    "role": "Exact administrative map projection from the already existing whole classification",
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json",
+    "name": "2026-11-30-reproducible-administrative-outputs-source-and-parameters.json",
+    "bytes": 3271,
+    "sha256": "a9fe1f4f1934774b80e79b87fe6f2a9fc02bd413272b6d24f8fa39d6dd6064e9",
+    "git_blob_sha": "ddb3b398600f5ab3f0d08ebbdafeed6d1bc5ec81"
+  },
+  "new_inverse": {
+    "role": "Metadata-only byte-exact inverse using the complete independent original classification",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_administrative_output_map.mjs",
+    "name": "restore_completed_administrative_output_map.mjs",
+    "bytes": 1928,
+    "sha256": "a85f59b9e6783c05d2f73f643b6ad935902818fa5fe4a8306b7c68c96bed67c5",
+    "git_blob_sha": "cf81d8d31181c013997e67775d3f6b05e8e527d8"
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Exact administrative map projection from the already existing whole classification",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json",
+      "name": "2026-11-30-reproducible-administrative-outputs-source-and-parameters.json",
+      "bytes": 3271,
+      "sha256": "a9fe1f4f1934774b80e79b87fe6f2a9fc02bd413272b6d24f8fa39d6dd6064e9",
+      "git_blob_sha": "ddb3b398600f5ab3f0d08ebbdafeed6d1bc5ec81",
+      "expected_sha": "3d8ffac48214b6f8250fda053089b75ec5b1dc9f"
+    },
+    {
+      "role": "Metadata-only byte-exact inverse using the complete independent original classification",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_administrative_output_map.mjs",
+      "name": "restore_completed_administrative_output_map.mjs",
+      "bytes": 1928,
+      "sha256": "a85f59b9e6783c05d2f73f643b6ad935902818fa5fe4a8306b7c68c96bed67c5",
+      "git_blob_sha": "cf81d8d31181c013997e67775d3f6b05e8e527d8",
+      "expected_sha": null
+    }
+  ],
+  "required_control_attachment": {
+    "role": "Unchanged independent original administrative classification, prepared before its51-output retirement",
+    "path": ".github/publication/visible-larger/original-admin51-classification.json",
+    "name": "original-admin51-classification.json",
+    "bytes": 80355,
+    "sha256": "eada73ba577bb095db0afa98a0d4dfb7d4797288b12a65957a74d38d6547f7e6",
+    "git_blob_sha": "e67813b124a9bdbfc1e5368fb6cc3646c7e4cf30"
+  },
+  "control_attachment_reason": "The original independent80355-byte classification already existed as complete blob e67813b before the main output map. Its exact bytes were freshly fetched and SHA checked. Metadata traversal of durable control81a3bf did not find a tree entry for that blob, so preserve this unchanged original as a named control attachment before publication; do not claim an invented historical commit/path. It is existing administrative control evidence, not a scientific data relocation.",
+  "net_topic_bytes_saved_before_H_log": 34302,
+  "original_map_bytes": 39501,
+  "new_map_bytes": 3271,
+  "new_reader_bytes": 1928,
+  "independent_original_verification": {
+    "full_bytes": 80355,
+    "sha256": "eada73ba577bb095db0afa98a0d4dfb7d4797288b12a65957a74d38d6547f7e6",
+    "git_blob_sha": "e67813b124a9bdbfc1e5368fb6cc3646c7e4cf30",
+    "all51_row_projection_equal": true,
+    "all33_producer_fields_and_object_order_equal": true,
+    "all_method_recipes_equal": true,
+    "exact_full_original_map_bytes_reconstructed": true
+  },
+  "full_inverse_command": "node topics/visible-flex-larger-amplitude/scripts/restore_completed_administrative_output_map.mjs topics/visible-flex-larger-amplitude/notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json /path/to/complete/original-admin51-classification.json",
+  "scope": "One already completed administrative map only. Its51 rows are ended administrative outputs and its33 producer records are publication/audit identities. All source control commits, complete recipes, fixed main/time/run/attempt, old whole Git/SHA/bytes and all prior exclusions remain exactly recoverable from independent full unchanged original evidence. No original scientific array/report, true parent, live/prepared source or unknown state is changed.",
+  "protected_unchanged": "37,36,46/48/49,oldR48,RET63/75; all18 originally excluded administrative outputs; all actual scientific originals.",
+  "not_done": [
+    "No refs/main/QUEUE change",
+    "No scientific computation",
+    "No source execution, fixture, AST, or scientific preflight",
+    "No large or binary body",
+    "No splitting/encoding"
+  ],
+  "operation": "First retain required_control_attachment in the owned control tree. Use the existing ordinary CLI publisher for only the two topic descriptors, with exact expected_sha guards and normal root actual pull/H/log. The inverse accepts the complete independent file explicitly and verifies raw bytes, Git blob and SHA256 before parsing."
+}
