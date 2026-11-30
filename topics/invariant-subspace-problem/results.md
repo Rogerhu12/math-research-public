@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整个真实D分歧原排除／剩余整图强制κjet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-ordinary-exclusion-and-forced-kappa-jet.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-ordinary-exclusion-and-forced-kappa-jet.md)及[完整唯一回执](notes/2026-11-30-entire-D-full16-FIRST-metadata-8542.json)。全16/QQrank16/字面1与原11标签全部返回；实际W证书接旧GRA/GRB付款Ddet，再κDdet完整原源给κ∈I。全部nil保，κ剩余图仍开。
+
 - **全单位3+1+1：原十五源、κ可逆恢复与首一六维环境** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-fifteen-source-recovery-and-monic-six-dimensional-environment.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-fifteen-source-recovery-and-monic-six-dimensional-environment.md)。同原三重点/两simple及τ，P0首一m³、全weighted mean首一F²；全十五源普通理想替换，十三余源/固定K与全部厚度保。三odd行带完整E0误差，不倒新头；六维只必要环境，数学0。
 
 - **整marked三次零面：线性余式整零原排除与全局唯一方向** — [R150-appendix-unit211-marked-cubic-entire-zero-linear-remainder-zero-original-even-polar-exclusion.md](results/R150-appendix-unit211-marked-cubic-entire-zero-linear-remainder-zero-original-even-polar-exclusion.md)。全原P奇部保立方eB项，旧F/H逆两次回普通极式；真实Frobenius商三基det/adj返1，所有误差/半权/厚度保。再以原C2/C3与递推付整个Φ零图的w0/M1，真实z=−M0/(2M1)，不倒n0；整Φ与一般HB仍开，数学0。
