@@ -219,7 +219,8 @@ def run(o):
         g.X,g.Y,g.T=augmented(b.tx,x,0),augmented(b.ty,y,1),root.time_basis(t,b.m)
         return g
 
-    gs = [grid(1 if o.observe_dir else 0)]
+    gs=([grid(o.observe_index)] if o.observe_dir else
+        [grid(j) for j in ((0,1) if o.joint_grids else (0,))])
     if o.observe_dir:
         candidates=[('unchanged-background',np.zeros(b.shape))]
         for path in sorted(o.observe_dir.glob('position-*.npz')):
@@ -292,6 +293,8 @@ if __name__ == '__main__':
     p.add_argument('--field-bound', type=float, default=1e-4)
     p.add_argument('--order',type=int,default=12)
     p.add_argument('--chunk',type=int,default=8)
+    p.add_argument('--joint-grids',action='store_true')
+    p.add_argument('--observe-index',type=int,default=2)
     p.add_argument('--x', type=int, default=24)
     p.add_argument('--y', type=int, default=32)
     p.add_argument('--modes', type=int, default=6)
