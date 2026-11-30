@@ -2,36 +2,52 @@
   "session": "Astra-rank2-Sha-0b097461-20261127",
   "conclusions": [
     {
-      "id": "r1082-etale-diagonal",
-      "path": "results/R1082-isogeny-diagonal-and-unconditional-etale-abel-jacobi-modularity.md",
-      "blob": "b6b7d5cc53fe0812b77f768c471b132b2b103324",
-      "message": "Prove arithmetic Abel-Jacobi modularity from the full isogeny diagonal",
-      "summary": "全同源图的算术HS集中、完整迹矩收缩及无零theta Wronskian，给真正codim2 étale Abel–Jacobi权5/2系数模性；方法注明Du，所需特例逐项重证。",
-      "log": "根核absolute diagonal注入、全T_n及非primitive回边、odd-odd Pic0消失、compact边界Qp(-1)无不变、全迹矩和Rankin–Cohen三角重建。只证真实étale实现。"
+      "id": "integral-reverse-earlier",
+      "path": "results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md",
+      "blob": "c7a065badd760ea064c5b42b69fc4cdfd6403c96",
+      "message": "Kill the whole earlier rows of one fully marked order-p reverse field at any prescribed depth",
+      "summary": "n=p时对任意预定B，可选一完整导子使原e全部R0局部行模p^B为零；真松弛群环图、惯性嵌套交换子与有限加法群环顶系数付全整数窗，再多留两层得原反向投影真点。",
+      "log": "根及arithmetic独立全文逐式核查，共同图无分母、p-local Tor反射、全relaxed freeze与flip非循环、squarefree degree p无阶乘、u²O真实进位与Boolean覆盖均付；正文补有限惯性杯积primitive及c兼容分支。导子依赖B，主目标未完成。",
+      "handoff_replace": [
+        {
+          "old": "原h1物理整格由Liu/Caruso全忠实及未除Frobenius迹排除模p² Gaussian二扭；在整个Gaussian分点塔上惯性首层全反线性、第二层含完整SL₂主同余核。原中央周期仍未知。新辅助射线/奇异转置/固定点调节子/真正Leray中间商的逐条已推范围见下；模p比较或高阶调节子不冒充u1非零。",
+          "new": "原h1物理整格由Liu/Caruso全忠实及未除Frobenius迹排除模p² Gaussian二扭；整个Gaussian分点塔上惯性首层全反线性、第二层含完整SL₂主同余核。真负七Heegner类Z7本原且生成整个负扭Bloch–Kato整格；完整负959属图Z959=t_pZ7，t_p∈pZp。全同源图、原7处genus transfer及Waldspurger在同一物理h1上给严格4t_p²=u1²。所欠是无限研究p的v_p(t_p)=1，等价原trace零模p²辅助射线上完整Z959的非零第二位。Miller、实际图乘单位与Leray的已证比较保原全轨，均不自动给此非零。"
+        },
+        {
+          "old": "固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的全usual核Xi平面、全WC核杀n；纯轴与第一chart全付，反向原先选R0完整局部仍欠。",
+          "new": "固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的旧usual核Xi平面及精度费用保留。新完整选择在n=p时，对每个预定B可使原e全部R0行在p^B为零，原反向投影多留两层即真C1点；导子依赖B，不是固定旧导子无限升层。"
+        },
+        {
+          "old": "真实单/双/三分裂圈的整导数生成整个relaxed群环模。三保护槽精确交替矩阵为[[0,0,y],[0,0,x],[-y,-x,0]]；高mixed usual类与整norm行不消原R0。原完整反向投影=y·unit·e；有限/横截早行有同一ann指数j，仅j≤1才给残余反向usual。原选择必须Wsmall同场，不可追溯替换先前whole-C0 freeze。",
+          "new": "真实单/双/三分裂圈的整导数生成整个relaxed群环模，三保护槽精确交替矩阵[[0,0,y],[0,0,x],[-y,-x,0]]保留。原完整反向投影=y·unit·e；一般早行ann指数j，j≤1才给残余反向usual。新整深结论使用同一真实多标签松弛图、全部局部条件和有限加法群环顶系数，n=p新选导子给j=0；原选择始终Wsmall同场，不追溯替换旧导子。"
+        },
+        {
+          "old": "rank-two单圈各层全WC核由负分歧D₂类生成，原usual限制单射；部分分歧域全核=旧正usual核⊕新负分歧核。已推593fb048保全精度成本。新transvection单循环两usual方向、小合成域的真norm-kernel格/全Sha0/原p²上层核稿在继续；依赖未推时不称公开已证。单次unequal-depth cap达到域次数本身不矛盾，已排norm-square的局部交换假矛盾。",
+          "new": "rank-two单圈的负分歧核与primitive transvection的正usual核不可混。已推593fb048保部分分歧精度；真正transvection单循环p^a域全WC核=Z/p^v⊕Z/p^(a−v)，均usual。强freeze小M/K的全usual核恰Z/p²·X1⊕Z/p·X2，阶等[M:K]。相对真实Kummer像=y·k[t]e⊕k·resX1；τ=res_U e非零usual，且在该M中存活。全U usual Sha有p²Θ=res corΘ及pSha(U)被G固定；Ω整行的有限补项不可删。这些等式尚无坏假设矛盾。"
+        }
+      ]
     },
     {
-      "id": "r1082-aj-one-seven-transfer",
-      "path": "results/R1082-genus-weighted-abel-jacobi-coefficients-at-the-original-level.md",
-      "blob": "d9793030053ae3f9a1add53cb24052cb174b1f85",
-      "message": "Carry the negative-seven genus test through the original weight-four Hecke component",
-      "summary": "判别式−7完整属权在原32p权四分量得到实际向量系数模性；唯一7处因子a7(h1)²−56²为p单位，原good Hecke保全部非本原向量。",
-      "log": "根核PGL2有限测试商、全部64条T7²分支、同源图度因子、真Weil协变及Alfes–Ehlen Prop3.2原文；原137标记和两局部方向完整保留。"
+      "id": "whole-heegner-coaugmentation",
+      "path": "results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md",
+      "blob": "cdc1392d4fe329c5ac6e40942b12b5ca24efe0f8",
+      "message": "Recover the full original Heegner coefficient and exact two-block point lattice",
+      "summary": "原完整w可成为U上精确零范数点，M_U=M_K⊕Zp[G]/N_G，完整WC核即原通常平面；两轴compact全部对方旧标冻结在同域成立。",
+      "log": "根核每个旧地方的两真norm降一层、p³全部忠实投影及饱和、再降两层norm校正、两socle整满格、H¹/真norm分裂与compact v1完整长度界。此实际coaugmentation仍与坏假设相容。",
+      "handoff_replace": [
+        {
+          "old": "真完整积分轨/原整点格、第一轴norm及全部finite first testers已付。compact v0的整个轨为compact Selmer，只有augmentation倍数是真点。系数E[n]上xyA usual⇒corA=0；B>m不能外推，真反例res(v0)满足yA=0、corA=nX1精确阶p^(B−m)。I/I²系数仅Z/p^min(B,m)。",
+          "new": "n=p同一适深导子上，原整个w在旧标降一层成全usual，全部faithful投影及真点饱和再降三层，精确norm校正再降两层，得真实U零范数点。M_U=resM_K⊕Zp[G]/ZpNG，norm=p²M_K；两compact v0/v1全轨同时在对方旧块全零，v_i自身仍不称点。一般系数E[n]上xyA usual⇒corA=0；B>m不能外推，真反例res(v0)满足yA=0、corA=nX1精确阶p^(B−m)。I/I²系数仅Z/p^min(B,m)。"
+        }
+      ]
     },
     {
-      "id": "r1082-negative-graph-physical-central-period",
-      "path": "results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md",
-      "blob": "e5a41d242d70036714653d0aa07e5a089a27dde4",
-      "message": "Identify the divided original Heegner graph with the central toric coefficient",
-      "summary": "同一物理h1与四水平根给严格4t_p²=u1²：完整负959图一次p可除等价原充分判据；无需负扭复高度或L′非零。无限p的第一次非零仍欠。",
-      "log": "根核原division-packet/reciprocal规范、四根b1=±4与b137=±8t、χ−4χ−p真实neb和Hecke twist，并核Ramsey§6的Waldspurger局部平方公式；137在2、7、p均平方。"
-    },
-    {
-      "id": "whole-old-sha-transfer-and-high-usual-row",
-      "path": "results/R1084-the-whole-old-sha-transfer-and-the-high-usual-three-slot-row.md",
-      "blob": "83786b42fde47640706ffde850ffc572f67a47db",
-      "message": "Prove the whole old Sha transfer and construct the high usual three-slot row",
-      "summary": "原U/K上全usual Sha满足p²Θ=res corΘ且pSha(U)被G固定；原整三槽的补偿行Ω在预留一层后全usual，残余为原保护p²类的限制。",
-      "log": "根核每个真实degree-p忠实因子、Burnside整范数、旧标same-upper降一层及完整core高位；j>0的τ不属p²Sha(U)，其有限补项不能删除。"
+      "id": "complete-finite-smith-same-compositum",
+      "path": "results/R1084-the-complete-finite-smith-comparison-in-the-same-compositum.md",
+      "blob": "d8321714896049fd3a5ab3280091babc1376f3e9",
+      "message": "Compute all finite Sha Smith blocks in the same small compositum",
+      "summary": "同一M的每个循环D_i/F使有限Sha的全部既有Smith指数恰升一且不添p块；M/U既有指数升一，全部新p块由原标记数R和可除余秩d精确计数，完整Brauer比p^{(p−1)(d+2)}。",
+      "log": "根核实际φ及dual=(g−1,N)、全部strict/relaxed地方、norm点余核、原faithful有限Sha的CT零像、可除群的d−c核及所有p个同域分支。保留d费用，不援引只适用有限全Sha的公式作伪矛盾。"
     }
   ]
 }
