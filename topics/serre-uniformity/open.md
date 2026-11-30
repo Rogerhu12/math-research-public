@@ -120,7 +120,9 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-[R1584](results/R1584-original-second-p-Cartier-low-pole-and-actual-variation-invariance.md)原N=m+1实际pure二p leading差从全节点得极≤(5p²−7)/2；全Weil framing使Cartier像降为L(3ΣP¹(Fp))η。四级全部det/JH无原Wr或η_fin，l1高块是Wr⊗η_fin，真Em整角全杀；逐节点pRes(f₀ᵖα)=0。只证允许变化的不变性，共同值及actual参考仍未付。
+[R1586](results/R1586-original-E-exact-normal-reference-and-fixed-P-p-power-scale.md)原actual E-exact参考由raw对偶点控制完整二p极，Cartier仍落V₃并被E_m全杀。精细H_N给RX=32a*/5、两核15/8及全Ξ/κΔ/old/top，但FP.10的真首ψᵖ子项是pH_N，只读γ_N RX模p；R1584§5已明确改作精细reader。原p+j高源/CM/static/两接口及whole I/pI仍须总收缩。
+
+[R1584](results/R1584-original-second-p-Cartier-low-pole-and-actual-variation-invariance.md)原N=m+1实际pure二p leading差从全节点得极≤(5p²−7)/2；全Weil framing使Cartier像降为L(3ΣP¹(Fp))η。四级全部det/JH无原Wr或η_fin，l1高块是Wr⊗η_fin，真Em整角全杀；逐节点pRes(f₀ᵖα)=0。变化不变性已付；共同参考和实际FP外系数见R1586，whole仍未付。
 
 [R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。
 

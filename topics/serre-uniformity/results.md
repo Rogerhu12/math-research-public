@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原E正合参考、精细残数及FP实际外系数**：[R1586](results/R1586-original-E-exact-normal-reference-and-fixed-P-p-power-scale.md)原actual E-exact参考由raw对偶点控制完整二p极，Cartier仍落V₃并被E_m全杀。精细H_N给RX=32a*/5、两核15/8及全Ξ/κΔ/old/top，但FP.10的真首ψᵖ子项是pH_N，只读γ_N RX模p；R1584§5已明确改作精细reader。原p+j高源/CM/static/两接口及whole I/pI仍须总收缩。
+
 - **原同指标的更深三进层及完整3⁷点阶**：[R1592](results/R1592-original-deeper-three-adic-index-witnesses-at-53-and-8747.md)同指标p>9000时，原q53的真[9]坐标及d67两个Hasse非零值给d43/67/163的27|p+1；原q8747的Miller三降与两D₂六D₃精确给d19的2187|p+1。四固定线的k2全排、d19另排k3…6；仍须处理d19的k≥7及另三线k≥3，绝非主目标完成。
 
 - **同一素数十七关闭四固定线的三进第一层**：[R1591](results/R1591-original-prime-seventeen-witness-excludes-first-three-adic-index-layer.md)同一个q=17在d19/43/67给基本判别式−d的唯一普通j，在d163给实际超奇j=8；原G约化均有九阶因子，故原素指标n≡±1 mod9。同指标p≡−1 mod3锁p≡−1 mod9，四固定线的k=v₃(p+1)=1全排。只属四固定线；k≥2及其它全部E仍开。

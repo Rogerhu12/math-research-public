@@ -205,11 +205,11 @@ $$
 \tag{1584.16}
 $$
 
-## 5. 对实际 X^p/p 残差读取的不变性
+## 5. 对精细除 p 残数读取的不变性
 
 在所比较的同一 normal 中，两个实际整输入的差为
-varpi^(Nd)p^2 alpha 至下一层。原 X^p/p 项除去共同 normal
-尺度后，在 W/p^2 的潜在差是
+varpi^(Nd)p^2 alpha 至下一层。另考虑精细 divided reader
+$(1/p)\operatorname{Res}(f_0^p\Omega_N)$，其在 W/p^2 的潜在差是
 $$
 p\,\operatorname{Res}(f_0^{\,p}\alpha),
 \tag{1584.17}
@@ -266,3 +266,6 @@ whole-MW 任添 pP。R1560 的 V_M、饱和 Msat 及 I/pI
 
 **root 独立复核。** 回读 R1202 §4 的两类真实节点及 R1467 §8 的完整极界，核此处只读首个非零层，不冒认模 $p^3$ 常数模型。直接核 $\mu_e$ 在全部 Weil 分支上的固定函数域、Cartier 的 $p^{-1}$ 字符、无穷微分零阶和三阶有理极界；四级 Dickson 商的两个 determinant 指数均保留，$l=1$ 高因子确为 $W_r\otimes\eta_{\rm fin}$，原整 $E_m$ 的像为零。由自然性及逐节点 Cartier–residue 等式只得到允许差的不变性；未计算共同值，未替换原实际 pure 参考或 whole $I/pI$。
 
+
+
+**R1586 的实际尺度更正。** [R1586](R1586-original-E-exact-normal-reference-and-fixed-P-p-power-scale.md) 从完整 FP.8–10 重新核定本 normal 的外系数：$\varepsilon^p\pi_0^{Nm}/(p\pi_0^{m^2})=1$，故原首 $\psi^p$ 单项为 $p\mathcal H_N$。本篇 (1584.17) 现在明确写为精细除 $p$ reader 的变化；此前把字面 $X^p/p$ 直接当作乘回共同 normal 后的外系数的表述已更正。全 Cartier 命题和逐节点消去仍成立；实际 FP 该单项在当前窗口仅需 $\mathcal H_N\bmod p$。

@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：bb8832ffb7bb48fe7622f543e518e380a080b3d3**（2026-11-30 20:40:18 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：a1ce6af073bc5d7079f74968531e84b49bff218d**（2026-11-30 20:42:04 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-deeper-three-adic-witnesses.md)、[完整open前态](open-archive-2026-11-30-before-deeper-three-adic-witnesses.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-exact-reference-and-FP-scale.md)、[完整open前态](open-archive-2026-11-30-before-deeper-three-adic-witnesses.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -49,7 +49,9 @@ R1565–70原三二边/母下降、Gauss全P′、K″非齐次及全部r₀/P2/
 
 ### O4：实际两投影、全共链及整格
 
-[R1584](results/R1584-original-second-p-Cartier-low-pole-and-actual-variation-invariance.md)原N=m+1实际pure二p leading差从全节点得极≤(5p²−7)/2；全Weil framing使Cartier像降为L(3ΣP¹(Fp))η。四级全部det/JH无原Wr或η_fin，l1高块是Wr⊗η_fin，真Em整角全杀；逐节点pRes(f₀ᵖα)=0。只证允许变化的不变性，共同值及actual参考仍未付。
+[R1586](results/R1586-original-E-exact-normal-reference-and-fixed-P-p-power-scale.md)原actual E-exact参考由raw对偶点控制完整二p极，Cartier仍落V₃并被E_m全杀。精细H_N给RX=32a*/5、两核15/8及全Ξ/κΔ/old/top，但FP.10的真首ψᵖ子项是pH_N，只读γ_N RX模p；R1584§5已明确改作精细reader。原p+j高源/CM/static/两接口及whole I/pI仍须总收缩。
+
+R1584实际pure二p变化的全Cartier不变性：全Weil降V₃，l1高因子是Wr⊗η_fin，真E_m全杀。pRes(f₀ᵖα)=0是精细除p reader的变化；实际FP外系数已由R1586更正并恢复。
 
 [R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。
 
@@ -69,4 +71,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已独核待推，下一步同一固定母的3p/9p两端和良3四邻居，保全部相位/高因子。global的R1586全E-exact/精细reader已独核待推，FP实际首项为pH_N仅读模p；R1595的p+j高源全段待核，CM/static/两接口及I/pI不删。O2由R1592转随规模增长的真实辅助位；R1594较大筛待核Fouvry固定进程原文，只能稀疏不冒称排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
+O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已独核待推，下一步同一固定母的3p/9p两端和良3四邻居，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p+j高源全段待核，CM/static/两接口及I/pI不删。O2由R1592转随规模增长的真实辅助位；R1594较大筛待核Fouvry固定进程原文，只能稀疏不冒称排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。

@@ -542,3 +542,11 @@
 - 原群三Sylow由Weil配对知循环，故不可三除给完整3⁷阶；同一模p表示及好位条件给2187|p+1，其它三行27|p+1，明确保p>9000及全部旧阈值。
 - root逐项手核素性余数、四次h、两Hasse行、全部八次迹递推和Miller首项；H/open前态保存，无数学程序，较深负一类及O0–O6仍OPEN。
 - R1591已原子非force推901f7c32d4aa583fff89933316a9199aac9a2f3e；环境20:32起不可用，依根规8仅小文本API，父头/两README每次重检，恢复立即实际pull，不将API检查冒称git pull。 API父头再检bb8832ffb7bb48fe7622f543e518e380a080b3d3 / 2026-11-30 20:40:18 UTC，两README及本题无变化，按新tree保全非force更新。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1586 正合参考与原FP外p尺度
+
+- 原raw对偶点及静态carry给C₀二p差的全极界；一次ρ共轭、完整node/Weil和真E_m角支付实际E-exact参考，不任选全局Hodge lift。
+- 两核RX=32a*/5、比例15/8及两个seed矩给完整Ξ/κΔ/old/top精细reader；literal整数RhatX和所有高Γ保留。
+- 另从原FP整共链核得首ψp子项是pH_N，当前W/p²只读模p；明确更正R1584§5的外系数表述，Cartier命题不撤，其余p+j高源及CM/static/接口不删。
+- root重读IG、R1566及FP.1–10并手核全部次数、残数与标量；H前态存档，全文纸证，whole I/pI及O0–O6全OPEN。
+- R1592已非force推a1ce6af073bc5d7079f74968531e84b49bff218d；环境仍不可用，根规8只小文本API、固定父头重检两README，恢复立即实际pull。 API父头再检a1ce6af073bc5d7079f74968531e84b49bff218d / 2026-11-30 20:42:04 UTC，两README及本题无变化，按新tree保全非force更新。
