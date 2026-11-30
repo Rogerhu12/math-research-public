@@ -1,0 +1,19 @@
+# Changing the grip pose and closing the two transverse wings on the R407 target
+
+The longitudinal marked chord of the R408 positions exceeds the limit of the frozen metric by a squared relative amount greater than $1.05975\,10^{-8}$. A physical way to change those marks is to place the centre of the true grip at $(x,y_c,0)$ relative to the shell, with $y_c=w/2$, and retain the native grip-plane angle $\theta\cos t$. In the central strip this is a time-dependent rigid translation of the complete open planar grip. After grip registration the shell therefore has its own changed rigid pose. The correction extends physically across both transverse wings. The native R407 reference, including all 48 phases, is retained.
+
+Write $k=a(x)\theta$ and $\Lambda(a,y)^2=\langle(1+b_j(a)q(y))^2\rangle_{48}$. The native $g_{yy}$ also includes its true longitudinal-coordinate derivative squared. The new transverse curve has derivative $\gamma_y=\Lambda(\cos\alpha,\sin\alpha)$ and $\gamma(y_c)=(y_c,0)$. On the first positive packet $\alpha=k p\cos t$. On the other three positive packets use $kp c_i$ with $c_i=m_R+d_R v_i$. On the four negative packets use their own $kp c_i$, $c_i=m_L+d_L u_i$. Both vectors have zero sum and unit norm. Take $u=(1,-1,1,-1)/2$ and
+$$
+ v=(1,0,-1)\cos\psi/\sqrt2+(1,-2,1)\sin\psi/\sqrt6 .
+$$
+On either side of the centre require $\int\Lambda\sin\alpha=0$ and $\int(\Lambda\cos\alpha-1)=0$. The recovered parameters produce a complete transverse curve from $(-4w,0)$ to $(4w,0)$ passing through the prescribed grip centre. The two equations used in the numerical solve are scaled by $k$ and $k^2$, respectively, with their removable limits evaluated from the sine and cosine series. The additive $d_R v,d_Lu$ supplies a nonzero common turning pattern at both endpoint phases. On the central band $a=1$, $a'=0$, $\Lambda^2=g_{yy}$, and $P(x,y)=(x,\gamma(y))$ gives the full central metric.
+
+A third condition matches the two sides' first moments of $\Lambda\cos\alpha-1$, each weighted by its positive distance from $y_c$. Equivalently the signed first moment on the *whole* interval vanishes. It is imposed by choosing $\psi$. This removes a longitudinal/transverse mixed error seen when the two wing closures alone were used. The longitudinal-coordinate correction then uses the single gauge
+$$
+ X=x-a'(x)\left[\int_{-4w}^{y}\gamma_a\cdot\gamma_y\,dy-
+ S((y+4w)/(8w))\int_{-4w}^{4w}\gamma_a\cdot\gamma_y\,dy\right],
+ \qquad S(h)=h^3(10-15h+6h^2).
+$$
+The gauge has matching first and second endpoint derivatives. The actual first form includes both derivatives of this corrected longitudinal coordinate. The negative longitudinal half is defined by reflection in $x$. A first calculation using separate gauges on the two wings reached $1.0606\,10^{-5}$ in the normalized mixed component.
+
+Run `node scripts/3f95_strong_unequal_packet_split_moment.cjs 31 23 9`. On 31 longitudinal coordinates, 130 signed transverse coordinates including span interiors and the R409 site, and 23 novel-position phases, all target values used the original 48 phases. The new normalized operator peak was $3.4801612\,10^{-6}$, the absolute normalized mixed component was below $8.604\,10^{-11}$ and the normalized transverse component below $1.002\,10^{-10}$. The native position evaluated on this grid gave $9.62723\,10^{-7}$. A separate $13\times130\times11$ calculation with eight quadrature nodes gave $3.40116\,10^{-6}$, $8.606\,10^{-11}$ and $9.807\,10^{-11}$. Both are sampled physical-jet calculations. The numerical implementation takes centred amplitude differences for the longitudinal derivatives. The dominant longitudinal residual, existence of one smooth branch on the entire parameter domain, full closed geometry and the remaining elliptic-patch sign constraints still need verification. None of these figures improves the verified R408 field.
