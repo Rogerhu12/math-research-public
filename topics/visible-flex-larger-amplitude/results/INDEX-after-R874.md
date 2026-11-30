@@ -381,3 +381,5 @@
 - [R1179](R1179-exact-material-area-the-normalized-two-sided-tube-and-free-spatial-shape-controls-on-the-macroscopic-R1165-sphere.md)：同原g精确材料面积/真握/全管与自由空间小邻域，最终剪切及1ppm未付。
 
 - [R1184](R1184-elliptic-continuation-overdraws-a-cross-cap-material-route-and-finite-nonrigid-caps-shorten-all-cross-chords.md)：旧端姿真实跨肩路障碍；同g有限非刚两帽/改轴姿全跨帽弦有余，整侧继续。
+
+- [R1185](R1185-the-original-full-domain-interval-run-certifies-the-R1180-tenth-diameter-tube.md)：原149全域全时.917 tube真证与.930焦点反例；同场混合Gram和具体正η未付。
