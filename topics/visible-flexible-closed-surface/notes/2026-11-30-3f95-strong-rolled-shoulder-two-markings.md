@@ -1,0 +1,14 @@
+# Two material coordinate changes on the complete rolled waist
+
+Use the closed 108-mode shoulder input of the accompanying six-chart note and the original fixed R395 metric. Optimize both coordinates, radial and angular, on each of the two joining annuli $[.48,1]$ and $[1.068,1.44]$. Identity holds on the entire accurate curved shoulder, at the four original Hölder germs, and at both equators. The chart evaluation uses the physical first and second chain rules, including the Hessian of the material map. Each correction is clamped through order two at both radial ends. Lower and upper copies follow vertical reflection, and angular evaluation follows the original phase conjugation.
+
+The two observed fields used fourteen quintic radial spans and a constant together with four sine/cosine harmonics in $3u$ in each coordinate. On the inner annulus four accepted steps reduced the staggered normalized Gram peak from $.02456554$ to $.00769061$. On the outer annulus three accepted steps reduced it from $.03843998$ to $.01780839$. The independent whole-surface observation with 96 radial samples plus staggered points, 144 angles and five phases gave $.017813562383033776$. The largest sampled absolute curvature was $2.682490045$, support exceeded $.40558981$, and twice the largest point norm was $3.687574$. The six-jet finite-difference check gave $4.71\,10^{-9}$ and the common meridian-arclength seam discrepancy was below $8\,10^{-16}$.
+
+For each of the two actual coefficient fields, apply the derivative control differences of the radial splines and the absolute frequency weights of their trigonometric factors. An exact rational upper bound for $\sup\|D(\Phi-\mathrm{id})\|_F^2$ is below $.000184461896$ and $.000307888776$, respectively. Extending the maps by the identity gives periodic lifts with displacement Lipschitz constant below one. The resulting maps and their inverses are globally defined, so at each phase the image, geometric reach and image congruence class are exactly those of the parent. The geometric estimates in the whole-surface observation remain samples. The changes act on the same fixed material metric, so their smaller relative Gram peaks are meaningful independently of image equality.
+
+Source SHA-256 `8cf5062ed3068bbcbc8fa78bd917f5c50a4ba6d58447c1d8b71cf9cd27ae67b5`. Actual coefficient array digests in inner and outer order are `3d12b15d4ac4d031d8d6f05a886e60d995a3b2293e3112a792b3a6e44f22e1f2` and `d25a0ec93b2287195cb3559142599e0122bdb57505085b01230cb2648eac674d`.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python scripts/3f95_strong_waist_rolled_material_charts.py /tmp/rolled-fields/rolled-m108.npz --n 14 --m 4 --steps 4 --out /tmp/rolled-material14
+OPENBLAS_NUM_THREADS=1 python scripts/3f95_strong_waist_rolled_material_charts.py /tmp/rolled-fields/rolled-m108.npz --observe --radial 96 --angles 144 --phases 5 --out /tmp/rolled-material14
+```
