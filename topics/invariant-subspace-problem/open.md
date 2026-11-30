@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-c-zero-actual-C22-cover-3946-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-two-within-block-differences-3947-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；[3946一般u0/c0 ordinary C22](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-c-zero-twelve-source-necessary-C22-ordinary-cover.md)1.968s/0，完整12源/96普通列与固定七真支持S⁸，全部实际β解分母22/23项/SHA134438dd，0paid剥，204DAG/13规目标U C22 S⁸，c0未闭；新全字段静备。h0C52字段/ξ0缺图两曲线实闭待记/e2全trace有限续。
+1. rankH4余211/1⁴；[3947唯一2+2整Xi0及块交换Y0闭](results/R150-appendix-essential-four-unit-four-unique-two-pair-entire-two-within-block-zero-differences-ordinary-exclusion.md)两精确缺曲线实返1，完整QQ[D]/全7/17原标签+tρ差商，全权根与厚度保，再CRT/旧开图有限幂付两同块差全局unit；一般双非零差仍开。新真H奇差模型查重续。h0C52与c0C22整字段静备，e2有限真位置/trace接。
 2. rankH5剩余长度五分拆；单5全闭，4+1已付p,q全局单位。[3945七原式完整三参恢复](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-seven-original-sources-complete-three-parameter-recovery.md)P0付b(x)、x−1真unit，P1/N0/E0/P2/E1/P3全误差回r/v/u3/t/u2/s；x,z,w同点，κ²p³=zu³保整个尺度，剩余mean/N/高式/物理rank全部保。N1线性/EB首一三次正在纯证，未称4+1空；其他分拆/冻尾保原索引。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
