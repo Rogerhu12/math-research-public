@@ -454,3 +454,8 @@
 - 新Norm分子74/分母48，剥仅已付η因子8得首一F66；全部九φ原m、2738B全精确系数实导出。18字段块S6全返，104×9模数桥/240×9列、18base/厚化/累计与Norm终端完成，每块S168且Fopen1；末DAG7622节点/4423全叶/6037规则 SHA25627277fcf247b367a073a3fa6ad112b709fa78d71f9d7dd94de709f6bd79b9ac4。原层按已审input有限回填，不冒称巨大全局乘子或未规范K重展开。
 - 根据准确记录写结果稿ac18a09944ce377b2019d92b484e5db966293bff及有界metadata2e1ea82099d982384edfb30ba9c830faa7af2915，保全9因子与原m/两块及全部完成时间/源hash。普通1闭整uv0，仅由其付(u,v)理想和整个u0/v0的对边逆，再接4112 p付款；未付一般图ν/F/V1，未宣整体311/ISP完成。旧C11/C22历史不改，新ψ11不冒称同旧C11；旧成功和失败目标均不复算。
 - 4116发布20:16:02.392309真pull/read fc93fdac208a5d58a6372848ebce5f0fb5f99590；数学前20:16:14.799022另真pull/read d75c678a29db0e020711b80574b1f0e16a4fcf87，两README均未变。root已全文手核bce4的448行真Tlow/dual rest/一次ATBT及全部位置差，待下一独立结论发布；单边682六源稿已收继续审，K0新全PID源码续静写。
+
+2026-12-01 04:30 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4118 canonicalbce4f96a31e18eac7ec187d6757603ddf5cc6f4d，14424B/448换行，SHA2564eda797d4bd5cc3ce0192c7dd40e7d7f051ccf9cd2dbb656114827ec5d8b4889。根全文手审，独立从完整分块五迹消Es/Eg回Tlow，再由actual dual rest矩阵逐项核S2/S3/SAs/trA²/trA³/K3/Kgg和特征两式；FT的s²/ω³取消与AT/BT全部系数核合，数学0。
+- 原8bfd§2–3只读点核确认Rg是更大kernel呈示的定义差，在本实际G字面为0；保其扩大呈示误差。ΠT、ΠM两精确差、星坐标所有Qg/RΛ/G0差与固定二次消元全核，不倒AT，也不把resultant单行冒等价原理想。
+- 4117实际push fc2c12a5462964fcedc8c164af65e04f2d3ae6af；2026-11-30T20:24:42.132735+00:00真pull/read eefb14472b632ec3ea350d83465a2a784a72730b，两README未变。stable另全文222 split行核ac18实际完成范围及(u,v)单位理想→u0对边逆→4112 p有限普通接合，无阻断，不冒称另重读全部metadata。新单边682全文449行已根逐式手核包括N1完整23式，后继w0及整Φ0 x=p/半权面续审；无新数学执行。

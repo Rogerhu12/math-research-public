@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／完整B梯度、原三阶全迹与actual dual rest一次行** — [R150-appendix-unit211-marked-cubic-entire-zero-original-B-gradient-weighted-trace-linear-rest-row-and-position-compatibility.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-B-gradient-weighted-trace-linear-rest-row-and-position-compatibility.md)。原节点/三矩/全部mean费用给Tlow与ATs+BT；同一实际位置返回ΠT/ΠM，未知一次头及nil全保，固定消元不替代原两行。纯手证明。
+
 - **unit311／共同N2新Norm全部九因子与原重数闭整个u=v=0原图** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-common-N2-Norm-all-eta-fields-entire-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-common-N2-Norm-all-eta-fields-entire-ordinary-exclusion.md)。唯一FIRST32.294799701s/0，全9整域×双曲率/2160列/原m与普通终端全返；准确1∈I311+(u,v)，并把4112 p付款接整个单边零图。整311及ISP仍开。
 
 - **unit311／共同N2新Norm、全部η字段与原重数、双曲率全20源唯一FIRST完整输入** — [r150-unit311-uv0-common-n2-norm-all-eta-fields-both-curvatures-full20-s6-first-input.md](notes/r150-unit311-uv0-common-n2-norm-all-eta-fields-both-curvatures-full20-s6-first-input.md)。新Norm/adj必要式及每整字段双240列、唯一S6、实际φ/DEN/RAW/原m和全积普通返回；共120s/1GiB/外135s，准确登记后唯一执行，尚无结果预告。
