@@ -596,3 +596,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原 indexed 第二微分的完整双极主部**：原 f_I 非零，CΩ(f_I) 的主部 primitive 边界恰 2e_F，与实际 old-orthogonal 整 tester 配对为单位；整个 fixed-base 主部所在 m 块经每真箭传递，给同一 b₀≠0 且 CΩ(f_I)−b₀Vf_I 仅 simple poles。未假定变 q 层重数一，也未声称其 C² 的 m 投影或完整 Picard 平均非零。 [完整证明](results/R1084-indexed-second-differential-principal-part.md)。
+
+
+**R1084：原全 coset 的双线性 H-trace 与极化 Cartier 等式**：零 H-norm 给 Tr_H(yZ_H)=H_I、Tr_H(yZ_F)=F_I，实际横边的 invariant 坐标差严格消去而 target K 保留；真 C(Hνη+Hην)=−dU(hηhν)+2C(hηhνdL)，两次 Cartier 后仅 simple poles。输入 Z_H f_*+H_f T_U 两项全留，尚未付完整 corrected Picard 非零。 [完整证明](results/R1084-full-coset-bilinear-cartier-trace.md)。

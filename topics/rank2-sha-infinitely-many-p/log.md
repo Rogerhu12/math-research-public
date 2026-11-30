@@ -124,3 +124,6 @@
 
 - 2026-11-30 09:59:23 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：独立发表894eb第三节及同b₀实际箭扩展。根全核全q框加法Fourier核、H-torsor étale下界、双极primitive坐标独立与原2e_F边界、实际tester；逐箭用K_i简单极和V相容性搬运整个主部。保留再Cartier时simple项可能取消的真实限制。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开68dd7f68f9b53800127d966ea131156ec4b7c419、私库38287314cb4b143d8f5529f8b85f8c4e16440e48，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 09:59:13 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 10:00:12 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：独立发表894eb第四节。根全审D/Tr_H符号、源与目标AS差的零norm消去、cusp宽度及逆Frobenius下j(n1)+j(n2)恒等式、Igusa阶数和两次Cartier极阶。明确保原全U陪集、两个双线性交叉项及全部水平修正；无1/p平均。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开f1017def2286c2bb06b5a18904c8bb18195ab195、私库19a00b91a7c87a2f41996ab0562116d896dfd9ad，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 10:00:11 UTC；执行端均不可用，未执行成功。
