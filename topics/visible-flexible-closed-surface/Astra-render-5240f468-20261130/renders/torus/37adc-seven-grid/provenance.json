@@ -1,0 +1,143 @@
+{
+  "target": "37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
+  "science": "0bbb386e1531a504fc3a3d0c4a7b2da61d02c514",
+  "workflow": "84a5fbb7c1f5ec058d35bf98940eeac7acd05273",
+  "workflow_path": ".github/workflows/3f95-visible-flex-toroidal-seven-grid.yml",
+  "run": 46341709794,
+  "job": 141594667036,
+  "parent": "9085d7e73c3d4498965d35737fc2024789a40c23f217941d4a276a2a867598f5",
+  "parent_coef": "cefb5e8ae0b7fbda67df131f05f658e6148228a3219f59cfc054ca8611caf56a",
+  "field": "3cb0f7ee942db69e29468c0e483865adbc06f182f877ca94915b572260e9f982",
+  "audit_max": 0.000686688341113052,
+  "steps": 6,
+  "parent_directed_lower": 0.00069687220447,
+  "attempted_goal": 0.0006958538181343053,
+  "source_commits": {
+    "original": "66b39787205ac2f17f7c48d1939b286f95d42bf0",
+    "numerical_history": "41ece2da3582003af3ae0e95dc9f68c4fe2c63e8",
+    "assembly": "068ed5d2d6d9115d6171cd64f847c46d95da9504"
+  },
+  "source_paths": [
+    "scripts/3f95_short_toroidal_chart_strain.py",
+    "scripts/3f95_short_toroidal_chart_successor.py",
+    "scripts/3f95_short_toroidal_peak_stress_ci.py",
+    "scripts/3f95_short_toroidal_return_screen.py",
+    "scripts/3f95_r262_toroidal_free_shape_port.py",
+    "scripts/3f95_r262_ascending_torus_meshes.py",
+    "scripts/2ecf-r299-actual-thick-arms-and-tapered-central-belt-v3.py"
+  ],
+  "proof_status_source": "HANDOFF.md at 068ed5d2d6d9115d6171cd64f847c46d95da9504",
+  "material_phase": "eta=1.15*(1-t)",
+  "fixed_patch": "Original second R317 physical arm, root ring through its tip. One prescribed held frame.",
+  "num_frames": 17,
+  "coefficient": "4899a44d59a3cb833601a2462c60220d2f2ab1f2a911acc62c0c2d98f61917c4",
+  "final_receipt": "f726cbe2678a72969e779a27510ac3ed7465377bcf604dab270944639b6149b3",
+  "final_six_grids": [
+    {
+      "grid": "parent_training",
+      "gram": 0.0006850746704489758,
+      "at": [
+        0.08503401360544217,
+        0.5001741680801389
+      ]
+    },
+    {
+      "grid": "child_training",
+      "gram": 0.0006854998382145489,
+      "at": [
+        0.0625,
+        0.8965535439741452
+      ]
+    },
+    {
+      "grid": "original_common",
+      "gram": 0.0006842951406186965,
+      "at": [
+        0.0741504424778761,
+        0.5400651687884299
+      ]
+    },
+    {
+      "grid": "independent_full_circle",
+      "gram": 0.0006865305554932104,
+      "at": [
+        0.024323741007194245,
+        1.0080678778810457
+      ]
+    },
+    {
+      "grid": "dense_matched_circles",
+      "gram": 0.0006827523680466909,
+      "at": [
+        0.11512027491408934,
+        1.167870706510268
+      ]
+    },
+    {
+      "grid": "holdout",
+      "gram": 0.000686688341113052,
+      "at": [
+        0.16549586776859504,
+        0.9142394174753575
+      ]
+    }
+  ],
+  "terminal_extra_staggered": null,
+  "archive_parents": [
+    "fb2c779dd9de170c355d9692f43b3f03d7ab44451df7ea0f8071828d5b9159b2",
+    "4d7b0ef79f807d58e20261538729ebbdeb1a61053c1d03fde619c8b04513e840",
+    "e51e5434b49f3577ffa09cd138177b68cfa198125b33a90446f3e2846af724cb",
+    "340edb2d8618b59cbdd093dfd31d189410117f2fa25cb45e04aa38c7147fd32a",
+    "6c80570fa261e016d4418a4be83183a23f10eb64a0b4ed6c8dd8af51709c1e70",
+    "6774fd6c6cfe8ecbc3a7f119e9b232620b6c25a552a0b6e17ad1240e1c2d7b3c",
+    "b88b44462a21cb6f3290c94ef0ad46701daaf6ae3938de9c951418b5121c5df1",
+    "ec77332cc5d9287f44a8cd937401f549f53ac929883ced8ca7d6fad7bd054289",
+    "6ae202ba37de4d0b4a3daeca7b4044206b94bea30f58d252cb2afe5672e8fef0",
+    "9085d7e73c3d4498965d35737fc2024789a40c23f217941d4a276a2a867598f5",
+    "7c170728818f45b4feac82ea3c4ab11c2ea69005c2e6d545718e4828ffd7ae91",
+    "1aa4168499ec6292de5afb3c7a5ca4df00bf54d35abb4af99167aaaf08c95564",
+    "ceca9d411a95bf7ffd9f873c7c156c2c333d0ff7ab68ce9b3688d691bd5525b3",
+    "1359de9930a08d06874ea3df513ef43c9c8c18334f8dafcc3741df81c781e806",
+    "34a6013a23c3309917091deac14e704636d3e97daf5b6aef0c2085118cae0981",
+    "3cb0f7ee942db69e29468c0e483865adbc06f182f877ca94915b572260e9f982"
+  ],
+  "original_reference": "335e5471fc85ec131577f65f160d9dc1cde6163606515ba6fd4b7cc83e9b61d1",
+  "donor": "5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90",
+  "donor_manifest": "7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e",
+  "original_prefix": "359d491cd592962d467fdd538013977ee9a92070346de41c227d9ca3e1ef3bd0",
+  "material_cut": 0.7292,
+  "inner_sleeve_shape": [
+    -0.006131324939163398,
+    4.10201807342972e-05
+  ],
+  "topology": {
+    "vertices": 14268,
+    "edges": 42804,
+    "faces": 28536,
+    "Euler": 0,
+    "genus": 1,
+    "shared_edges": true,
+    "single_link_cycles": true,
+    "connected": true
+  },
+  "held_vertices": 2401,
+  "seam_max_abs": {
+    "arm_root_0": 4.002966042486721e-16,
+    "arm_root_1": 3.1401849173675503e-16,
+    "top_donor": 4.965068306494546e-16,
+    "bottom_donor": 4.965068306494546e-16,
+    "physical_inlet": 1.5543122344752192e-15,
+    "pairs_return": 0.0,
+    "mirror_equator": 0.0
+  },
+  "held_max_before_roundoff_rounding": 1.1102230246251565e-15,
+  "output_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387",
+  "geometry_note": "Final six-grid audit for the 37adc descendant. Any numerical whole-domain or reach statement requires its own terminal receipt.",
+  "render_reconstruction": {
+    "run_id": "46373430066",
+    "run_attempt": "1",
+    "source_commit": "2432c5166b8a48635deb883856d33535b037c029",
+    "branch": "torus-b",
+    "geometry_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387"
+  }
+}

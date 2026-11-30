@@ -1,0 +1,72 @@
+{
+  "sampled_H_max_motion": 0.0,
+  "vertices": 14268,
+  "triangles": 28536,
+  "edges": 42804,
+  "Euler_characteristic": 0,
+  "closed_oriented_edges": true,
+  "frames": 17,
+  "times": [
+    0.0,
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.3125,
+    0.375,
+    0.4375,
+    0.5,
+    0.5625,
+    0.625,
+    0.6875,
+    0.75,
+    0.8125,
+    0.875,
+    0.9375,
+    1.0
+  ],
+  "coordinate_frame": "original registered holding frame; no per-frame alignment or rescaling",
+  "camera": {
+    "azimuth_degrees": -55,
+    "elevation_degrees": 23,
+    "orthographic_half_height": 2.65,
+    "focal_point": [
+      0,
+      0,
+      0
+    ]
+  },
+  "title": "37adc successor | 3cb0f7ee",
+  "source_geometry_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387",
+  "stl": [
+    {
+      "file": "t0.stl",
+      "bytes": 1426884,
+      "sha256": "f109426144e9fb974ced9b6fdd130d984e1f3a9b0b546c692fad72a266e5482a",
+      "triangles": 28536,
+      "additional_float32_error_from_input_samples": 1.1912032160665831e-07
+    },
+    {
+      "file": "t1.stl",
+      "bytes": 1426884,
+      "sha256": "4ec0f5ed1d7d6e9e95f995aa6b14c6524c78348d82e0ad666624137c1c59f948",
+      "triangles": 28536,
+      "additional_float32_error_from_input_samples": 1.1917911812986404e-07
+    }
+  ],
+  "viewer": {
+    "file": "animation.html",
+    "bytes": 1043183,
+    "sha256": "77ebf265ff74b9eeb470ff0495fa8acca182f6482901d63ef528761980ba6d44",
+    "compression": "lossless temporal XOR and byte shuffle, then gzip, of little-endian float32 positions; no inferred frames",
+    "raw_position_float32_max_coordinate_error": 1.1919235154422836e-07
+  },
+  "surface.png": {
+    "sha256": "72f240459d5116743da253a2107eaa99dd162f3a0803e290b7702f91498e6972",
+    "bytes": 159708
+  },
+  "preview.png": {
+    "sha256": "51f5ca968a2702fd825fec67d303165b58df2e58a46a8247208d656949a31cdc",
+    "bytes": 50018
+  }
+}
