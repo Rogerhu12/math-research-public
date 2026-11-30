@@ -55,7 +55,9 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [真实全环境剪切](results/R938-an-ambient-shear-releasing-the-central-circle-with-a-separate-image-diameter-bound.md)移中央>.25，使其凸包穿tip连线，四幅点仍固定；全时闭嵌入且初g不变。末剪像D<.774，再加≤.100实残差仍δE>.007、δmat>.313；reach/全部g重新解。8源直接接103，修真expjet导入、测闭域有号Gauss面积/负K质量/多完整分隔圈支持及三Gram/双球；不跑已知小修硬类。全方向分隔圈/标记段界cm−sB≤ε按真实负K预算给正向约束，精确测地采样ε≤h²/(8τ)，近g不冒预算守恒；弱1/4短路沿原结果。
 
-[整转平移新g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)：D0<.600、母reach≥.066、母δmat>.205/δE>.043，同g全侧仍开。run46523153388[真123/988](notes/2026-11-30-r938-the-first-123-real-space-updates-of-the-translating-turn.md)，官档15429211465/642625446142ns，钟.5，末独η11.24028/κτ2.58689/球1.38167，0全门。旧两个像径硬点的材料短路<.636却末弦>.686，已排。10源接真q改τ=.0600，释放此二点只保下部材料幅二点；末真弦目标(.604,min(.635,route−.0006))，360侧路/所有新独峰和反角入口同读。非平面/非中心闭纬与全XYZ自由。单右整硬帽+左下幅点已由整平尾ruling给>.815/<.636精确矛盾；当前右帽有真XYZ列仅保一幅点，未被排。真测地/Parseval及传播不冒1e−6界。两原母像任意重标仍精确不等距：强弯负K质量.06π→2π；整转K<0到K>150的内距>.275→<.007。全XYZ改变像未排，纯登记只得定性正隙。
+[整转平移](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)D0<.600/τ=.0600，同g全侧仍开。真123官档15429211465后释放两像径点，[新145/1006](notes/2026-11-30-r938-two-mobile-diameter-labels-and-145-new-cartesian-updates-of-the-translating-turn.md)run46527121561/官档15431591535/1042962219957ns，q9e531f…3fae4b，原钟.5、另母幅0。末独η2.5740144/κτ2.505156/球1.9921495，全时球2.117644@.625，0全门。二固定材料幅.2089204；实两手性.229928/.230031，移动弦.6164783给像见证.008239扣位置误差；另两短路尚超.03090/.02949。独横测地残差−14.42150与曲率邻峰保留，接真实全XYZ/宽右帽。
+
+两硬像点<.636/>.686及单整右帽+左下点>.815/<.636已排各自范围。两母像精确纯重标也排：强弯负K质量.06π→2π；整转K区内距>.275→<.007。仅定性正隙，当前全XYZ/非中心横圈/帽释放均保，不把真测地/传播当1e−6界。
 
 ## 持续工作
 
