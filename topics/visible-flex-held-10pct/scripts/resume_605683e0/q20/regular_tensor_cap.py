@@ -23,7 +23,8 @@ def jacobi(row,m,j,c,cutoff=False):
             if cutoff:accumulate(row,p+2,-term)
 def endpoint(poly):
     return [sum(poly),sum(p*a for p,a in enumerate(poly)),sum(p*(p-1)*a for p,a in enumerate(poly))]
-def target(tensor):
+def target(tensor,*,radius=R):
+    R=radius
     with np.load(tensor) as z:
         J=z['jets'][:,:,-1];odd=z['odd'].tolist();even=z['even'].tolist();rr=z['radius_jets']
         rate,acc=F(rr[1,0,-1]),F(rr[2,0,-1])
@@ -34,10 +35,11 @@ def target(tensor):
             v,vs,vss=map(F,J[:,k]);vr=vs/rate;vrr=(vss-acc*vr)/rate**2
             ret[tag]=(v,F(R)*vr,F(R)**2*vrr)
     return ret,rate,acc
-def read_base(tensor,capstate,disk,nb,Mxy):
-    q,rate,acc=target(tensor)
+def read_base(tensor,capstate,disk,nb,Mxy,*,radius=R,slope=W,metric_sha=METRIC):
+    R=radius
+    q,rate,acc=target(tensor,radius=R)
     with np.load(capstate) as z:
-        assert z['metric'].item()==METRIC
+        assert z['metric'].item()==metric_sha
         b=z['b'].copy();H=z['H'].copy()
     with np.load(disk) as z:
         X=z['X'];x=z['r']/R;assert x[0]==0 and x[-1]==1
@@ -57,12 +59,15 @@ def read_base(tensor,capstate,disk,nb,Mxy):
     # These coefficients define a new finite representative. The boundary correction below uses every tensor mode.
     fit[abs(fit)<2e-16]=0.
     return modes,fit,align,b,H
-def polynomials(tensor,capstate,base):
-    q,rate,acc=target(tensor)
-    with np.load(capstate) as z:b=z['b'];H=z['H']
+def polynomials(tensor,capstate,base,*,radius=R,slope=W,metric_sha=METRIC):
+    R,W=radius,slope
+    q,rate,acc=target(tensor,radius=R)
+    with np.load(capstate) as z:
+        assert z['metric'].item()==metric_sha
+        b=z['b'];H=z['H']
     with np.load(base) as z:
         fit=z['fit'];modes=z['odd'];align=z['align'];L=int(z['localization_order'])
-        assert z['tensor'].item()==digest(tensor) and z['cap_state'].item()==digest(capstate)
+        assert z['tensor'].item()==digest(tensor) and z['cap_state'].item()==digest(capstate) and z['metric'].item()==metric_sha
     polys={};R0,W0=F(R),F(W)
     for k in range(2):
         for i,m0 in enumerate(modes):
@@ -99,11 +104,11 @@ def main():
     for k in ['tensor','capstate','disk','out']:p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--order',type=int,default=8);p.add_argument('--radial',type=int,default=22);p.add_argument('--angular',type=int,default=97)
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
-    m,fit,align,b,H=read_base(a.tensor,a.capstate,a.disk,a.radial,a.angular)
+    m,fit,align,b,H=read_base(a.tensor,a.capstate,a.disk,a.radial,a.angular,**physical)
     base=a.out/'cartesian-cap-basis.npz'
     np.savez_compressed(base,fit=fit,odd=m,align=np.asarray(align),localization_order=a.order,
-        tensor=digest(a.tensor),cap_state=digest(a.capstate),source_disk=digest(a.disk),metric=METRIC)
-    polys,ret=polynomials(a.tensor,a.capstate,base)
+        tensor=digest(a.tensor),cap_state=digest(a.capstate),source_disk=digest(a.disk),metric=physical['metric_sha'])
+    polys,ret=polynomials(a.tensor,a.capstate,base,**physical)
     ret.update(tensor_sha256=digest(a.tensor),cap_state_sha256=digest(a.capstate),source_disk_sha256=digest(a.disk),
               degree=a.radial,localization=a.order,upper_bump=bool(np.max(abs(fit))>0))
     write(a.out/'definition.json',ret);print(json.dumps(ret))

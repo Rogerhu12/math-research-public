@@ -9,8 +9,8 @@ from regular_cap_certify import BITS,UNIT,Box,box,cheb,ceildiv,down,up,trig
 from regular_cap_darboux import R,W,METRIC,digest,write
 from regular_tensor_cap import polynomials,F
 
-def convert(row,mode,axis,kind,D):
-    z=[[0,0] for _ in range(D+1)];R0=F(R)
+def convert(row,mode,axis,kind,D,*,radius=R):
+    z=[[0,0] for _ in range(D+1)];R0=F(radius)
     for p,c in enumerate(row):
         if not c:continue
         if kind=='position':offset=0;factor=1
@@ -27,14 +27,15 @@ def convert(row,mode,axis,kind,D):
         v=float(Q(l+h,2*UNIT));lo=down(float(Q(l,UNIT)));hi=up(float(Q(h,UNIT)));mid[i]=v;rad[i]=up(max(v-lo,hi-v))
     return mid,rad
 class Audit:
-    def __init__(self,polys,phi=4096,theta=2048):
+    def __init__(self,polys,phi=4096,theta=2048,*,radius=R):
+        self.radius=radius
         self.polys=polys;self.D=max(map(len,polys.values()))-1;self.M=max(k[1] for k in polys)
         self.phi=phi;self.theta=theta;self.radial=np.arange(phi//2+1);self.angular=np.arange(theta//4+1)
         c0,_=trig(phi);cc,ss=trig(theta);self.x=(Box(down(c0[self.radial,None]-4e-16),up(c0[self.radial,None]+4e-16))+1)/2
         self.cosrad=c0[np.outer(self.radial,np.arange(self.D+1))%phi];self.cc=cc;self.ss=ss;self.errors={}
     def field(self,axis,kind):
         tags=sorted(k for k in self.polys if k[0]==axis);ms=np.array([k[1] for k in tags])
-        mid,rad=map(np.array,zip(*(convert(self.polys[tag],tag[1],axis,kind,self.D) for tag in tags)))
+        mid,rad=map(np.array,zip(*(convert(self.polys[tag],tag[1],axis,kind,self.D,radius=self.radius) for tag in tags)))
         sine=(axis==1)^(kind in ('angular','rt'))
         table=(self.ss if sine else self.cc)[np.outer(ms,self.angular)%self.theta]
         val=(self.cosrad@mid.T)@table
@@ -53,11 +54,17 @@ def lo(q):return float(down(float(q.a)))
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ['tensor','capstate','base','out']:p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--config',type=Path)
     a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
-    polys,definition=polynomials(a.tensor,a.capstate,a.base);q=Audit(polys)
+    if a.config:
+        from regular_cap_factory import RegularDiskMetric
+        spec=RegularDiskMetric.read(a.config,digest(a.config));radius,slope,metric=spec.radius,spec.slope,spec.sha256
+    else:radius,slope,metric=R,W,METRIC
+    polys,definition=polynomials(a.tensor,a.capstate,a.base,radius=radius,slope=slope,metric_sha=metric)
+    q=Audit(polys,radius=radius)
     with np.load(a.base) as dat:align=dat['align'].tolist()
     dr=[q.field(k,'radial') for k in range(3)];dt=[q.field(k,'angular') for k in range(3)]
-    x=q.x;w=W*x*(15-10*x.sq()+3*x.sq().sq())/8;E=1+w.sq()
+    x=q.x;w=slope*x*(15-10*x.sq()+3*x.sq().sq())/8;E=1+w.sq()
     a11=sum((v.sq() for v in dr),box(0))-E;a22=sum((v.sq() for v in dt),box(0))-1
     a12=sum((v*t for v,t in zip(dr,dt)),box(0))
     metrics=[q.bound(z,2*q.D,2*q.M) for z in [a11,a12,a22]]
@@ -75,14 +82,14 @@ def main():
         hess.append(v)
     K2=iv.sqrt(sum((interval(max(v[0],v[2]))+interval(v[1]))**2 for v in hess))
     zr=interval(q.bound(dr[2],q.D,q.M)['absolute']);zt=interval(q.bound(dt[2],q.D,q.M)['absolute'])
-    height_derivative=iv.sqrt(zr**2+zt**2);r=interval(R);ep=1+interval(W)**2
+    height_derivative=iv.sqrt(zr**2+zt**2);r=interval(radius);ep=1+interval(slope)**2
     zaxis=polys[2,0][0];zaxis=iv.mpf(zaxis.numerator)/zaxis.denominator
     zmin=zaxis-r*height_derivative;zmax=zaxis+r*height_derivative;radius=r*(1+rho)
     assert lo(zmin)>0
     normal_z=lam**2/(iv.sqrt(ep)*(1+er))
     assert 0<lo(normal_z)<=1
     support=zmin*normal_z-radius*iv.sqrt(1-normal_z**2)
-    ret=dict(**definition,metric_sha256=METRIC,tensor_sha256=digest(a.tensor),cap_state_sha256=digest(a.capstate),
+    ret=dict(**definition,metric_sha256=metric,tensor_sha256=digest(a.tensor),cap_state_sha256=digest(a.capstate),
              radial_degree=q.D,angular_order=q.M,phi_nodes=q.phi,theta_nodes=q.theta,metric_entries=metrics,
              continuous_relative_metric_operator_error=hi(er),all_domain_embedding_horizontal_lower=lo(lam),
              ordinary_cartesian_hessian=hi(K2),actual_principal_curvature_max=hi(K2/(1-er)),
