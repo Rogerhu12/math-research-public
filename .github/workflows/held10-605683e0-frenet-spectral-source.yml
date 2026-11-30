@@ -94,7 +94,7 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/initial
-      - name: Resolve the true radial and angular origin of projected velocity and material metric error
+      - name: Resolve the true radial and angular origin of the checked real Cartesian field
         run: |
           owner="$TOPIC/scripts/geometry_605683e0_cone/soft_turns"
           source_dir="$RUNNER_TEMP/turn-native/bundle/topics/visible-flexible-closed-surface"

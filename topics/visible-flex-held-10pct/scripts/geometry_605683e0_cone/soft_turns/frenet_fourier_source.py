@@ -19,7 +19,9 @@ def polar(F,angle):
     return np.stack((c.real,c.imag,F[...,2]),axis=-1)
 
 def coeff(F):
-    q=abs(np.fft.rfft(F,axis=0))/len(F);q[1:-1]*=2
+    v=np.asarray(F,np.complex128)
+    if np.max(abs(v.imag))>2e-12:raise ValueError("Physical Fourier field has a nonreal component")
+    q=abs(np.fft.rfft(v.real,axis=0))/len(F);q[1:-1]*=2
     return q
 
 def atom(vec):
