@@ -389,3 +389,5 @@
 - [R1181](R1181-a-closed-two-speed-spatial-elliptic-return-and-the-curvature-cost-of-its-finite-clock.md)：全五图空间ellipse回程，真实mixed>.31/κ>1.045排该钟.1D管。
 
 - [R1188](R1188-a-full-smooth-meridian-return-on-the-thick-finite-cap-image-and-its-unavoidable-area-deficit.md)：同一厚像全经线返回，真实面积floor排一切重标ppm；继续空间形变。
+
+- [R1187](R1187-exact-temporal-principal-blocks-for-the-complete-R1165-physical-linearization.md)：全物理行时间主块保持同一阻尼模型，Run150完整科学源/参数；实际解与全域证继续。

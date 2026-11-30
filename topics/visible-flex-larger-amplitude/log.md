@@ -137,3 +137,9 @@ R1188全period真射击/完整弧长根与正Jacobian付原径行及双完整帽
 147三个原科学PID全自然exit0，完整18训练/9冻结/9refit及207相21整网返回核齐；三doubled Gram .39156636/.39031087/.38308245均违反目标。法弦/曲率也失败，held下界<.2的语义单独保持。总note实际19887B链接全部原primary/receipt及逐相网身份，避免复制原行。148实际CLOCK/拓扑相同但cap初target哈希不同，记录未知原因且不推误差量。
 
 本条公共Actions真实CLI pull于2026-11-30T14:43:24.721065+00:00至dc20039bfafa677a2fb34f8bf856a37961370a94后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1187 — Astra-larger-e4e2a2bf-20261126
+
+R1187证明全部真实选定行J的时间主块公式，双端法弦和全局行先求完整导数再平方；块Cholesky右变换在原系数上保物理阻尼，与原damped least squares等价，完整跨模式耦合保留。Run150新inverse/driver/参数同刊；完整预算不减，128–256 Krylov及1e−9内容差，未称已执行或收敛。
+
+本条公共Actions真实CLI pull于2026-11-30T14:43:29.307828+00:00至78562d3a32efdc52e5960f1bf5be3b25c722d760后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
