@@ -18,10 +18,10 @@ def inv_q(M):
             if k!=j:
                 a=z[k][j];z[k]=[b-a*c for b,c in zip(z[k],z[j])]
     return [r[m:] for r in z]
-def six_weights(span,k,n):
+def six_weights(span,k,n,multiplicity=1):
     # Left and right endpoints use the same polynomial branch of the indexed quintic span.
-    knots=[Q(0)]*5+[Q(i,n) for i in range(n+1)]+[Q(1)]*5
-    j=5+span;I6=[[Q(int(a==b)) for b in range(6)] for a in range(6)]
+    knots=sorted([Q(0)]*5+[Q(i,n) for i in range(n+1)]+[Q(1)]*5+[Q(1,2)]*(multiplicity-1))
+    j=5+span+(multiplicity-1 if 2*span>=n else 0);I6=[[Q(int(a==b)) for b in range(6)] for a in range(6)]
     per=[]
     for node in range(6):
         t=Q(5*span+node,5*n);p=[v[:] for v in I6]
@@ -76,12 +76,14 @@ class Coeff:
         if c.dtype!=np.float64 or not np.isfinite(c).all() or float(raw['eps'])!=1/400:raise ValueError('unexpected physical packet')
         self.ks=raw['ks'];self.n=int(raw['spans']);self.arc=Arc(rad);self.sha=hashlib.sha256(c.tobytes()).hexdigest()
         if np.any(self.ks!=np.arange(1,len(self.ks)+1)) or len(raw['roots'])!=2 or not float(S.F.lo)<raw['roots'][0]<float(S.F.hi) or raw['roots'][1]!=.2:raise ValueError('foreign outer waist')
-        tensor=np.pad(c.reshape(self.n-1,1+2*len(self.ks),3),((3,3),(0,0),(0,0)))
+        self.mult=int(raw['equator_multiplicity']) if 'equator_multiplicity' in raw else 1
+        if self.mult not in (1,3) or self.mult==3 and self.n%2:raise ValueError('invalid equatorial knot sequence')
+        tensor=np.pad(c.reshape(self.n+self.mult-2,1+2*len(self.ks),3),((3,3),(0,0),(0,0)))
         nodes=[Q(j,5) for j in range(6)];inv=inv_q([[math.comb(5,i)*v**i*(1-v)**(5-i) for i in range(6)] for v in nodes])
         self.bez=[]
         for j in range(self.n):
-            W=six_weights(j,inv,self.n)
-            ctrl=stack([sum(rat(w)*I(z) for w,z in zip(row,tensor[j:j+6])) for row in W])
+            W=six_weights(j,inv,self.n,self.mult);left=j+(self.mult-1 if 2*j>=self.n else 0)
+            ctrl=stack([sum(rat(w)*I(z) for w,z in zip(row,tensor[left:left+6],strict=True)) for row in W])
             D1=(ctrl[1:]-ctrl[:-1])*(5*self.n);D2=(D1[1:]-D1[:-1])*(4*self.n);D3=(D2[1:]-D2[:-1])*(3*self.n)
             self.bez.append(([ctrl,D1,D2],[floorv(D1),floorv(D2),floorv(D3)]))
     def cell(self,q):
