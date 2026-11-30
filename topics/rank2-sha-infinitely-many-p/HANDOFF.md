@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 d28a046c8bd62c3606c62ac05955a4661d87d054；私库 4e8a95516eb41ef9b30472c8a208ef57f0390675；2026-11-30 11:46:44 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 11:46:15 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 cc3eb683f8c5723b8ddb57064ab1405259502e94；私库 89e0e07a0ec22a85703d922f78aac88f64ac6b63；2026-11-30 11:51:21 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 11:51:20 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原完整周期、rank2高格与实际首项
 
@@ -33,7 +33,7 @@ API读取（非pull）：公开 d28a046c8bd62c3606c62ac05955a4661d87d054；私�
 [原H全作用](results/R1084-native-second-function-actual-cartier-operator-value.md)每预定m≥2的C^m(H_I f*)非零；J短2p−3/H≤3p+2/b_HH≤4p+1、真degree2 Ω(SS)已付。[完整水平Cartan](results/R1084-complete-horizontal-cartan-reader-nonzero-action.md)整Hecke序选ℓ_D消完整横项、fixedsum=原bad关系，C²(Bf*)及N_HC²(b_HBf*)非零。[原heart](results/R1084-corrected-native-heart-and-simple-pole-mass.md)β:M/k1真嵌入、βI在U，任何G投old P(1)杀βI；simple b′保全fixedsum，Z_(p−1)非零仍非算术迹。
 [全群环迹](results/R1084-complete-group-ring-trace-and-actual-heart-hull.md)由真étale torsor/Serre付W在R=Fp[H]上自由、G投射；β在某P(U)项非指定算术投影。A_B=D C²M_B的每σ系数等真实fixedsum，bad迫每T′χ的全R迹0，正规化子使迹odd，Cartan word确选极端线。**非零作用还不是非零完整迹。** 旧小r Jordan/低极m窗〈f,Vf〉条件保留，Cartier不假保某PIM副本；Borel逆/除p fullG逆也未获新增bad许可。
 [单侧实际源/Hasse](results/R1084-one-sided-actual-source-and-integral-hasse-correction.md)ρFrq=s diag(1,q) modp^B、q=−(1+p)²、aq=s(q+1)。全父点redX及pX′=redX给sing=(F−a)(F²−1)X′，F−a为unit；不能删q严格条件。原fresh t/v及两混合读数完整保留。真G_q=cg−(aq/(p(p−1)))ξ modp^a，ξ=(1−e)E_(p−1)f∈pS；第二digit补项不可删，whole R_q=c e_f modp。
-[单侧old/new真有限格](results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)E[p^B]经α(i,−si)嵌入old∩new、Uq=s，是真weak q-new特征；dual new[n]→E[n]对actual全J点的Kummer恰读ψ_s=φ(pr₁,*−s pr₂,*)。限制极化会杀该交。完整N_G/p=(q−1)d(mq c−(aq/p)S_K)f*的第二项保留；未获算术额外除p许可。新多q预选Selmer零/共同λ类、DD parity bad⇒corank≥4、任意长原D_p∏D_q p可除及真Tate非零列待根审；整full trace非零仍欠。原单侧FS不杀深线，不能以旧错误推出多q。
+[单侧old/new真有限格](results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)E[p^B]经α(i,−si)嵌入old∩new、Uq=s，是真weak q-new特征；dual new[n]→E[n]对actual全J点的Kummer恰读ψ_s=φ(pr₁,*−s pr₂,*)。限制极化会杀该交。完整N_G/p=(q−1)d(mq c−(aq/p)S_K)f*的第二项保留；未获算术额外除p许可。[任意多q原完整源](results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)先固定全部正Selmer仿射字段，再择每个planned Frq=c；全部tester在planned q严格为0。自然V不损主cyclo/adj0，CM标签保留；逐signed tame/wild面及fresh≤2预算给任意S的实际D_p∏D_qY∈pE及两全Pic读数。共同非零λ/DD parity及真Tate列待根审；完整迹非零仍欠。原单侧FS不杀深线，不能以旧错误推出多q。
 
 ## 旧门与执行
 

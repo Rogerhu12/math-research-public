@@ -232,3 +232,8 @@
 ### R1084：单侧 old/new 实际有限交及 dual new 的 Kummer 测试（2026-11-30）
 
 原 E[p^B] 经 α(i,−s i) 真嵌入 J_old∩J_new，U_q=s，只有弱 q-new 模 p^B 特征的结论。其 Cartier 对偶 A^dual[p^B]→E[p^B]在全部实际 J 点上读出的 Kummer 类恰是 ψ_s=φ(pr₁,*−s pr₂,*) 的原旧两箭头组合；用 A 的限制极化会杀交，不能据此插入任意 K_i 权。全群逆算子的精确除 p 式保留 −(aq/p)S_K 项，几何单位不构成算术额外一阶消失。 [完整证明](../results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)。
+
+
+### R1084：固定 Selmer 严格核中的任意多个真实导子素数（2026-11-30）
+
+先固定完整 rational Selmer 仿射字段 L_Y，再在其上要求各 planned Fr_q 为实际复共轭类，所有正测试类在全部 planned q 同时为零。自然 V 商不影响主 cyclotomic 或 adjoint Hecke 调整，全部原 CM 标签兼容。逐个符号/面/地方核算后，bad 给任意有限 S 的完整 D_p∏_{q∈S}D_qY 在自己的实际定义域内可 p 除；tame 面、wild 的单位 p-face、两原 proper-Pic 读数均保全。结论限于预选素数族，不是任意原双侧 q。 [完整证明](../results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)。
