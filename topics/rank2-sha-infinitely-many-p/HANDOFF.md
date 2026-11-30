@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 ac6e6c89e7f44c7d0429468585cc23075aae4859；私库 06efcdd528cfc41821fd916ce4ef14870e39d06a；2026-11-30 01:05:05 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 7712c610f41b0a2f479e7752df88f8bd3c6455fc；私库 dd316a921eab7222f14affd141add97602bbd85d；2026-11-30 01:06:44 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -55,3 +55,6 @@ K=Q√−p、389split，完整h_K及prime-to-p子群真迹。central已写原D_p
 
 
 [tame惰导子扩展](results/R1082-moving-tame-inert-full-ray-maps.md)已根全文审发表：κ在−1的全符号、三个adjoint二次、真LLZ完整modulus/pr₁截面、最大p字段相同、两原轴和全部四项norm均付。去掉split norm限制后类群/FL结论为原相容正密度p中的密度一。m473与p≡3 mod389给(d/389)=−1，两新属E^D±根数皆−，不得用它们作非零中央值；geometry另做固定c改号及完整e_CM有向三杯。
+
+
+[R1084真野p全域桥](results/R1084-research-prime-wild-ring-class-sha-criterion.md)已根全文审发表：唯一p′全迹保N_p=(a_p−1)，旧≤2惰导数归零付p面；混合D_p类无须p有限条件，真cochain及d_l恢复(l+1)/p，两个惰测试+strict正类迫bad⇒D_p X_p∈pE(F_p)。原完整点非可除尚缺；local W及AS/LT几何读取继续核。

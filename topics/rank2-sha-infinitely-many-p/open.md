@@ -284,3 +284,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：移动tame惰导子的完整射线扩展已证明**：真κ(−1)=1、原ad三个二次分量、已分歧层pr₁整截面及完整modulus层数均付；最大p射线/环类字段真相同，两原induced轴、同时diamond及全部四项norm保留，额外χ_d(q)不能删。两最小theta头在原相容正密度研究素数的密度一子集上为完整rank2；p≡3 mod389时m473的两新属根数皆负，不能作非零中央值种子。 [完整证明](results/R1082-moving-tame-inert-full-ray-maps.md)。
+
+
+**R1084：研究p野环类的原全域Sha充分判据已证明**：保全部h_K及唯一p′子群真迹，N_p X_pn=(a_p−1)X_n；bad下旧≤2惰导数零使D_p混合类真下降。实际余循环保d_ℓ并给原CR9奇异值；两惰测试与正strict全局互反推出坏通常全Sha⇒D_p X_p∈pE(F_p)。此处没有把p作惰辅助素，也未证明原D_p X_p非可除。 [完整证明](results/R1084-research-prime-wild-ring-class-sha-criterion.md)。

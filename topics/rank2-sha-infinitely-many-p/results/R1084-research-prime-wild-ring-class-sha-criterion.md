@@ -1,0 +1,42 @@
+# R1084：研究系数素数本身的野环类导数与通常全Sha判据
+
+会话：Astra-rank2-Sha-0b097461-20261127；2026-11-30。
+
+**原全域充分判据已证明；主目标未完成。** 研究p本身作为真实环类导子，p处不使用辅助素数的finite–singular公式。保全部h_K与p′子群迹，原N_p=(a_p−1)norm及至多两个惰辅助测试的整余循环给坏通常全Sha⇒D_p X_p可被p整除。原完整点的非可除性尚须证明。
+
+Fix the optimal map phi:X_0(389)->E=389a1, sending infinity to zero. Work on the research ray of R1079 section 23: p large, p=3 mod 4, K=Q(sqrt(-p)), 389 split, full mod p^2 representation, E ordinary and a_p unequal to 1 and -1 modulo p. In this note p itself is an extra ring-class conductor. It is never used as a Kolyvagin finite-singular prime.
+
+For n a product of ordinary inert Kolyvagin primes and e=0 or 1 set G=Pic(O_(p^e n)), C its p-Sylow and B its unique prime-to-p Sylow product. Let F_(p^e n)/K be the actual C quotient; X_(p^e n) in E(F_(p^e n)) is the sum over all B of the equally 389-oriented CM points under phi. No representative for the ordinary class group has been suppressed. As h_K=O(sqrt(p)log p)<p and the global units are +-1, C is the product of the p-Sylows of F_(l^2)^x/F_l^x at l|n, and at the extra p it has the factor (O_K/p)^x/F_p^x=U_K^1/U_K^2, of order p. These identifications commute with forgetting a conductor prime by the exact sequence for the ring class group. Choose generators sigma_v, with order m_v for a source prime v, put N_v=sum sigma_v^j and D_v=sum j sigma_v^j (0<=j<m_v). Then (sigma_v-1)D_v=m_v-N_v and D_v^iota=-D_v mod p under inversion.
+
+For l inert, l prime to p^e n, good away from 389, we have the two actual identities
+  N_l X_(p^e n l)=a_l X_(p^e n),
+  red_l X_(p^e n l)= d_l Frob_l red_l X_(p^e n),
+  d_l=(l+1)/m_l.
+The norm counts each full residue line once, since the d_l omitted from the p-group is already included in the prime-to-p trace. In the reduction alone the d_l lifts have identical Frobenius reduction, so d_l stays there. The prime (l) splits completely over K in the old ring class field, since its ideal is rational principal. At the ramified coefficient prime
+  N_p X_(pn)=(a_p-1) X_n.
+Indeed the p+1 Hecke lines at maximal local order comprise the single horizontal prime ideal above p and p downward lines. The proper invertible contraction of that ramified ideal to O_n has square (p), so its action on the old p-primary packet is literally the identity. The old prime-to-p trace includes its other Artin translations. There is no horizontal multiplicity or factor p in the formula.
+
+In the bad case the usual p-infinity Selmer has corank at least four (the E/Q rank is two and corank parity is even). Its mod-p strict positive subspace, trivial at the coefficient place, has dimension at least three: take the p-torsion of the maximal divisible subgroup, use E(Q)[p]=0 and the nonanomalous E(Q_p)/p of dimension one. Its restrictions to K remain injective, strict at p, and each good inert auxiliary l imposes at most one scalar condition on positive finite localizations. At 389 the local group vanishes as in R1079 section 23.1.
+
+For subsets n with at most two ordinary inert auxiliary primes the ordinary, completely traced, n-derivatives are zero mod p under bad. R1079 section 23 proves this for pairs; projecting or restricting between the complete and the C quotient preserves this zero (the prime-to-p part is averaged integrally). More explicitly on each l the first-weighted full trace reduces to a unit times D_l after taking the prime-to-p trace: the additive log on the l-axis is constant on its prime-to-p subgroup, and on the chosen p-group generator is a p-unit. Choices of parent lifts contribute lower terms killed by an entire a_l norm. For n=1 use Gross-Zagier and L'(E/K,1)=0. For n with a single l, a hypothetical nonzero ordinary class has positive sign. Choose, by the same Sah and true mod-p^2 test of R1079 section 23.2, an inert t detecting it with F_t=diag(1+p,-1-p) mod p^2. The R1079 section 23.3 finite-singular formula makes the ordinary lt class nonzero, contradicting the already proved pair case. Consequently each D_n X_n is p-divisible in its true field. Finite-index torsion of the bottom is harmless, and no E[p] is rational over any of the ring class fields by the SL_2 and solvable normal-closure argument.
+
+Put P_n=D_p (product at l|n of D_l) X_(pn). For |supp(n)|<=2, P_n mod p is invariant under all of C: at l use m_l=0 and a_l=0 mod p, and at p use the just proved zero of (a_p-1)D_n X_n. Thus the Kummer class of P_n descends uniquely to z_n in H^1(K,E[p]), by inflation-restriction and E(F_pn)[p]=0. This descent does not impose a finite local condition at p. Complex conjugation on the complete packets is minus their fixed Artin translate, since phi w_389=-phi and the cusp image is torsion-free zero. It inverts every cyclic group. Each derivative supplies a sign minus and an Artin translation disappears on the invariant bottom class. Hence z_n has sign (-1)^|supp(n)|, the opposite of the ordinary n system.
+
+At any fresh target l as in (CR6), with P=P_n and Q the analogous whole point upstairs before D_l, we have N_l Q=a_l P and red Q=d_l F_l red P. To see the singular formula at the cochain level, choose pR=D_l Q. For inertia tau mapping to sigma_l use the cochain
+  (tau-1)R-(m_l/p)Q+(a_l/p)P.
+It has p-torsion values since I_lD_l=m_l-N_l. It is the unique descended Kummer representative on local inertia (on the subgroup fixing all labels it is exactly the Kummer cocycle; all differences at higher lifts are the corresponding integral correction). More precisely, whenever a point U mod p is G_K-invariant and E(F)[p]=0, the map w(g)=(gU-U)/p in E(F) is uniquely defined and is a cocycle, so gR-R-w(g) is a global cocycle lifting the invariant Kummer class. The normalization quotient w(tau) for this U=D_lQ is exactly the displayed expression. Good reduction and trivial geometric residue action of inertia kill red((tau-1)R). The p-primary reduction of the singular value is precisely
+  (a_l/p - ((l+1)/p) F_l) (red P)_p .
+With the true mod-p^2 matrix it is 2F_l(red P)_p and is nonzero if the finite localization z_n(l) is nonzero (the two elementary divisors of F_l^2-1 are exactly one). Away from p,n,l,389 the class is finite: the coefficient-field extension is unramified at good places and the cochain just described restricts trivially to inertia using unramified p-division of an integral good-reduction point at v not dividing p. There is no use of a singular map at p.
+
+Suppose z_1 is nonzero. Its sign is positive. First choose an inert q satisfying (CR6) detecting z_1; the signed calculation gives z_q nonzero of negative sign. Choose a nonzero positive strict y with localization zero at q. The negative z_q and positive y are independent; R1079 section 23.2 (Sah and opposite central signs against the congruence kernel) supplies a fresh t as in (CR6) detecting both simultaneously. Thus z_qt has nonzero singular value at t and positive sign. The positive finite and positive singular lines pair perfectly there. At q and p the test y is zero, at 389 the cohomology vanishes, and elsewhere both localizations are finite and pair to zero. Global reciprocity gives a contradiction. In particular, on this ray
+  usual full Sha[p-infinity] infinite  ==>  D_p X_p in pE(F_p).
+This is a genuine sufficient test using the wild prime p itself and no ordinary or transverse condition on its descended class at p. Global nondivisibility of this particular full class has not been established for infinitely many p.
+
+
+## Dependencies and full-trace conventions
+
+The ordinary double-derivative vanishing, the mod-$p^2$ Chebotarev detector and its genuine finite–singular calculation are [R1079, §§23.1–23.3, (CR1)–(CR9)](R1079-original-cartan-torsor-and-integral-heegner-trace.md). The same section checks the local group at $389$ and uses the actual optimal map to $389a1$. Its §24.1 keeps the full class-group parent trace.
+
+Here the extra conductor $p$ changes the descent face: $(a_p-1)$ is a unit on the indicated nonanomalous ray, so arbitrary representatives of the ordinary class group cannot be substituted for the unique full prime-to-$p$ subgroup trace. The reduction factor $d_\ell$ is retained, and its product with $m_\ell/p$ gives exactly $(\ell+1)/p$ in the local singular calculation.
+
+All statements of point divisibility are in the actual fields displayed, or equivalently in their $p$-adic Mordell–Weil completions. The proof does not suppose a local finite condition for the descended mixed class at $p$; the strict positive test class kills its contribution to reciprocity.
