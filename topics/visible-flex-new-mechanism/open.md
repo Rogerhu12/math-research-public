@@ -110,7 +110,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 C19全时XYZ已实际返回，完整时变位置及六迹、初末两腿材料导、旧有序峰保[原note](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)；C24 Green真0后接单法力全XYZ，168坏对保留，有限读数非全域。
 
-B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)；B真H1后的全材料登记实0后全位置导续算，续接实态沿HANDOFF。旧.32232非δmat，有限样本非连续证。
+B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)；B登记及全位置导均实0+0后接非仿射五标力/时变正框，固定F0；续接实态沿HANDOFF。旧.32232非δmat，有限样本非连续证。
 
 ## 5. R938：同一 λ4 初相的新早铰链与完整肩
 

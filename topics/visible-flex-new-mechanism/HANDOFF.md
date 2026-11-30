@@ -22,7 +22,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 ## R935：原800b实态保留
 
-同800ba02b…e89bb全部H23–H33源/费/真q/排除沿open/结果索引。H30低65独η.26568/κτ1.43146，另高4独η.87299/κτ1.60688/材料比.29379，球均坏；H33各0保这两真态。H31从57真加9至66独η.42247/κτ1.07980，H32真57零增。不能混支/重做，有限平均Gram非合格实体。
+同800ba02b…e89bb的H23–H33真q/费/限定排除沿open/notes。H30低65/高4独η.26568/.87299、κτ1.43146/1.60688；H33各0保留。H31真66、H32真57不合支，无合格全体。
 
 ## R935新静环：真实10态同f2ee的斜直线/全局力续算
 
@@ -32,25 +32,23 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [斜中段及固定g的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)8件接真实10/同f2ee：两真实水平斜率、正整末圈钟/两转弧、原q与独峰局部XYZ同算；三Gram/两序球/两O3/双腿+D仍实读。固定tensor的迹及真切向力用原一阶g/同位二迹，仿射空间线的全四次目标实选。[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)6件亦从真10/同f2ee独立接续：整圈正密度反图及空间周长列，77纬两角积分，旧跨时对按短/长相分别锚成两组真材料。纯钟不改像/reach，固定G不重置；全g/reach未成。
 
-## R940B：同固定B11初g的两个独立真路径
+## R940B：同固定B11初g的两真路径与全空间正框
 
-原四段/非交换/锚史及闭球H真支0零增、支1单步沿open/notes。完整H/位置与全材料居中证明沿[夜间索引](results-2026-11-30-night.md)及前册。[帽反解修复后真0+0](notes/2026-11-30-r940b11-complete-whole-sphere-registration-after-the-physical-meridian-inverse-repair.md)run46531047982/官档15433173809/1199133239219ns，保origin_0/accepted_1各原系数。新独176×13 η.03209096/.04604716、κτ.95513/.96769、球约3.69e−15；材料下长度.0424514/.271606、采上.042498/.278706、Dsample10.24291391，非达标幅。两先前实中断费/实态分别记，未重付。
+H支0零增/支1单步、材料登记实0+0及先前两中断源/费沿notes保留。[真全位置导亦0+0](notes/2026-11-30-r940b11-two-returned-mean-coordinate-derivatives-and-a-new-192-angle-measurement.md)run46535432692/官档15433772365/349270322888ns：每支20提案/3全面，独192×17 η.03236750/.05090344、κτ.987135/.972940、球约5.4e−15。材料下长度.04259179/.27181006、有限上.04271696/.27850307，Dsample10.24291391，远未幅门。
 
-5源绑定这两真实路径与原B11初体：全闭边有残差LS/有号polar/位置Jac，真材料两端导、104原坏对及176原/登记伙伴、两O3同实体方向；四网后独192，并用原Bézier核检查存储二进端六迹的有限raw关键点段。有限raw不冒连续全族，全g/reach/幅仍开。
+[真实非仿射场上的时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)7件接这个真实官档，两父不合步、F0固定。整XYZ物理响应/非仿射放大后同P(t)>0解全三Gram、双谱和两序球的真全域仿射上支；各时段四个三次Bernstein控制覆盖已读空间标签的全时间，非空间连续证。[五真材标必要见证](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)证明合格幅必远离任仿射>D/50，至多5标签；小必要界非.3D充分界，双变端保初腿范数。真正五标/全O3下支、104/176/192旧点和新208×21同体读。
 
 ## R940C：同原g的C24与全球法力续算
 
-旧C19/C21和真3 Lorentz至C24的全部源/费/峰沿open/notes，独C10不合步。[Green实际0增](notes/2026-11-30-r940c24-complete-bipolar-green-return-and-the-168-angle-rolling-partner.md)run46524895684/官档15430309579/2074401456877ns。独168×21 η.123640819/κτ1.09134521@upper(.6916744,3.1418719)；phase96负球upper(.518,5.1625133)→(.526,5.1701239)亏.00019576068。材料长度下/上.52010849/.53177978，新采D9.81863254；旧9.818569696真标签保留。全g/reach/幅尚开。
+C19/C21→C24及独C10的真源/费/峰沿notes，不合步。[Green实际0增](notes/2026-11-30-r940c24-complete-bipolar-green-return-and-the-168-angle-rolling-partner.md)run46524895684/官档15430309579/2074401456877ns。独168×21 η.123640819/κτ1.09134521@upper(.6916744,3.1418719)；phase96负球upper(.518,5.1625133)→(.526,5.1701239)亏.00019576068。材料长度下/上.52010849/.53177978，新采D9.81863254；旧9.818569696真标签保留。全g/reach/幅尚开。
 
 4源接这个真实官档，在16真相三种非恒法向及原法向，以零合力单标量源和同一全球Poisson回收三XYZ，10局部基覆盖两个实上肩胞；五组64/120/136/152/168及原坏对/双O3/D弦，新独184×23，全部同一实体。任正则球图由迹/真切向力差控制三Gram，常数3π/8及Lp界除λmin(b^-1g)，不求g共形图。m/a为XYZ全二次，有限Galerkin非全点。
 
 ## R938：旧λ4/弱初g实态保留
 
-原λ4 170/宽182、弱g153/121后再88均0全门，全部真q/峰/费/限定排除沿open/notes。三材料独立，不重做；弱88独η.45881/κτ2.18277，全时κτ12.433@.8。
+原λ4 170/182及弱g153/121后88独立，真q/费/失败沿open/notes，不重做。强初g另选a0=.03，[完整母族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)严格D<.993/reach≥.102/δmat>.313/δE>.10而g未成；仅中央开带可精确同g。
 
-[新厚转带闭族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)另选初g，L=.78/r=.212/R=.105/σ=2⁻³⁰/a0=.03，严格D<.993、全时reach≥.102、δmat>.313、δE>.10；母η>1.1。完整中央开带反标仅|y|≤.008全Gram精确，整肩/侧未成；弱1/4相位短路已排指定小修类。
-
-强弯真103后[全圈剪切真58](notes/2026-11-30-r938-the-whole-ring-shear-from-the-103-update-strong-turn.md)run46530900078/官档15434315003：962试/219访、1405418352149ns、qeba897…45631（完整SHA在note）。独η55.90668/κτ41.15622/球28.25608，全时κ42.46687/球33.12797@.93；负K积分6.17/8.64仅两求积，初应.06π，材料两手性.318608/.321143，仍0全门。原两tip+中央圈≤.180的Morse精确g排除及分隔圈预算沿结果，不扩为近g结论。
+强弯真103后[全圈剪切真58](notes/2026-11-30-r938-the-whole-ring-shear-from-the-103-update-strong-turn.md)run46530900078/官档15434315003：962试/219访、1405418352149ns、qeba897…23bdc1（完整SHA在note）。独η55.90668/κτ41.15622/球28.25608，全时κ42.46687/球33.12797@.93；负K积分6.17/8.64仅两求积，初应.06π，材料两手性.318608/.321143，仍0全门。原两tip+中央圈≤.180的Morse精确g排除及分隔圈预算沿结果，不扩为近g结论。
 
 [等面积实体收短/展宽](results/R938-a-thick-area-preserving-contraction-that-retains-the-labelled-Gaussian-curvature-measure.md)保持同强初g：真实j从1至.1、全转区不改标签曲率方向，横面真展宽，以A=A00+P(l+2w)+4wl定w。解析母全时K dA逐材不变/总面积不变/reach≥.102，末l=.1005、w<.314、D1<.847、δmat>.338/δE>.070；全g仍变。8件接真58原q，迁移倍率1/.35/0分别记录，全部帽/宽面XYZ释放并容许>.29实变。原四幅点不再硬锁；新母reach/幅不授任意修后候选，三Gram/双球/曲率/实际全K面积/两O3同体读。
 

@@ -17,3 +17,7 @@
 
 - [强初g全圈剪切实际58](notes/2026-11-30-r938-the-whole-ring-shear-from-the-103-update-strong-turn.md)：完整真实费用/旧q来源及独网失败；更多工作步未变成合格解。
 - [同初g的等面积收短与展宽闭族](results/R938-a-thick-area-preserving-contraction-that-retains-the-labelled-Gaussian-curvature-measure.md)：逐材有号Gauss测度/总面积、全reach与两幅同时成立，全部三Gram待真实空间修形；直接接真58。
+
+- [B全位置导两支真实0与新192角读数](notes/2026-11-30-r940b11-two-returned-mean-coordinate-derivatives-and-a-new-192-angle-measurement.md)：全费、实际官档和保留真父。
+- [厚且大幅的同度量运动必有五材标见证](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：任意仿射的D/50缺口、五点与两变端的正确完整范数。
+- [真实非仿射路径的时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)：同P的全g/两曲率/两序球支、三次时间全控制和真实材料下支，7件绑定新真父。
