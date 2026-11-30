@@ -189,3 +189,9 @@
 - root逐项重展TB全部六迹及完整D、PB/EB/NB的D系数，2gE*/8gP*/C5及七次2g²[4N*−2(n−F)E*]=2m³R4全系数手核；模11保5/4次的Euclid与fixed9 adj完整，普通恢复及1=A0+δr0B0+δΨr0s1全核。
 - 本稿不依赖待刊c4d8九源模型，先闭(Ψ,ell)厚面再原产品拼合付款整个等边ell/Λ/L；δ/Ψ不单独付款，不迁一般311，不称整等边或ISP完成。0数学/import/AST/pilot，所有已成FIRST不重播/失败尾冻结。
 - 4148已实际push463dc5438d41ee8365a93ac6ba0bec3fd4a5749f于2026-11-30T23:19:16.180132+00:00；最后真pull/readc991e1301be4f439328f8868d945497a1cfbd6a8于23:19:13.273356，两README未变。private实际pull缺口如HANDOFF如实保留；新δ0全原15+RM/每字段固定64列仅静写。
+
+2026-12-01 07:34 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4150原c4d8df9bb36c3d014082f8626cb8ee84886a3dab为10363B/378换行、SHA256c8cc524b3dfad105e27a269fa0639990ba5e3cb895d497f5be0572c2177ed3fe；canonical aa6cb1d3a193bae20638d01aa68cb7180ba65663为10759B/380换行，create→fetch逐字一致，只加4149全图ell/Λ/L付款的时序范围及末句对应改写，数学零改。
+- root全文378，手推m/L/η及X/W/ν/q恢复、P2三极完整展开、BN(T0,T2)与N(T1)的独立D项、E2；TB完整tau(TB DTB)的2qw−2zw²+2c ell wr给NB准确B系数；全九A/B及free2交理想、κ分次/旧逆/v费用核合。
+- geometry全文378并定点回读b4a4 §1–4/e75 §2–3，九A/B和原N2两项及D交迹独审通过。未称Ψ0空/真实K后继free2；4149已经付款L，初始L0只用于完整系数身份，未冒开放物理面。0数学/import/AST/pilot。
+- 4149实际push8db61dfd99a632290057b8e7a8203de5335250ca于2026-11-30T23:30:57.741131+00:00，真pull/read2544ba5d2da511582ab7f6550dd5ac584d9f2a2d于23:30:53.406680，两README未变。新δ0源码/input继续完整静审，不先登记或执行；private真实pull缺口及全部冻结尾照HANDOFF保。

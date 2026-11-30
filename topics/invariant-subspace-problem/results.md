@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **等基边／另一奇因子整面的九条真实一次 D 来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-whole-face-nine-original-linear-D-sources-and-free-quadratic-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-whole-face-nine-original-linear-D-sources-and-free-quadratic-recovery.md)。完整六低源恢复后列出其余九个 Ai+D Bi，包括完整 N2 两项和实际 D 交迹；保整个初始二次与全部普通费用，另按4149付款L。
+
 - **等基边／另一奇因子的整零交边面与全图交边单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-cross-edge-zero-and-global-cross-edge-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-cross-edge-zero-and-global-cross-edge-unit.md)。三个真实原源的固定五次/四次常数证书闭 Ψ=ell=0，再与原 Ψδ 及 δ=0 证书普通拼合，付款整个等基边图的 ell/Λ/L，保全部厚度。
 
 - **四邻总和二／真实六条 K 边、共同尺度与四次—六次相容** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-six-K-edges-common-scale-and-quartic-sextic-compatibilities.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-six-K-edges-common-scale-and-quartic-sextic-compatibilities.md)。六实际边与全部五尺度同时恢复，完整 27 系数及全部原均值/节点双向返回；共同尺度与整个三次保留，未付高头及所有无穷远覆盖完整。
