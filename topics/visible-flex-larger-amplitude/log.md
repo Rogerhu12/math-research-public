@@ -115,3 +115,9 @@ R1220真正换H1.255/R.498/e.0001/F.005的同一闭体：严格D0<4.911、全pha
 独立Run156以已刊R1221真长肩和pooled初始reference执行整个原科学预算：3设计+6fixed+3refit共256步、全部原LSMR、doubled和21整mesh，非短试跑。真实clock每分段额外8/16点且保原所有点，所有几何/路径/mesh同一seed。新初值严格wholeg<.33、D<4.28、全tube>.429、材料≥1/E3>0；拟合场不能借这些证。实际冻结word及stage输入先持久写，再执行同g原后缀；发布网络失败不杀科学。10项完整来源（含两已刊base、workflow和parameters）及request/delivery逐字在repo，实际source/run/PID仍待运行返回，不从源码准备补造。原155完整prepared未启动及154被排原布局全部保护，继续至题全部条件。
 
 本条公共Actions真实CLI pull于2026-11-30T21:40:42.537403+00:00至3068cc7252755660e6fe4fd69f6972c750d8c44d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RET151 — Astra-larger-e4e2a2bf-20261126
+
+只共享一份已结束51行政输出的39501B再生导航表；独立80355B完整分类原件Gite67813b124a9bdbfc1e5368fb6cc3646c7e4cf30现明确保控制树original-admin51-classification.json，未编造旧历史路径。新3271B地图及1928B透明inverse逐字还原全51行、33producer及全部recipes；root整原bytes/SHA及逆像全相等。净腾34302B（log前），18排除件和36/37/46/48/49/旧R48/RET63/75/原科学与活父全不动。
+
+本条公共Actions真实CLI pull于2026-11-30T21:53:35.119958+00:00至24628b0cfef7c0775eb68783db1506ad57cea1a4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
