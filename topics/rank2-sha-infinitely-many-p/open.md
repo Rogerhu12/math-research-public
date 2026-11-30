@@ -58,6 +58,8 @@ $$
 $$
  \frac1n\frac{N_s-n}{x}N_tz.
 $$
+[原实际 norm 与全部有限测试](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)已把 $z_0=x^{-1}N_tz$ 的首次 $t$ 障碍对所有真正底层检验杀掉，且 $\delta(z_0)$ 是通常 Sha 类；这尚不使它成为全局 norm。原 $D_s$ 的有限 usual 商与全部 $R_0$ cochain 项均已保留。
+
 **当前门：** 同一已固定 $U$ 的 $N_sw$ 真第二纯轴，以及它在先选 $R_0$ 的全部局部下降。可继续真实 norm-kernel 的有限 usual 商、原双轴 cup 与更高系数；首矩消失或抽象 coaugmentation 模不代替此下降。
 
 ## 四、仍保留的其它原问题与计算入口
@@ -77,3 +79,5 @@ R1082（已证明）：原potentially-good companions在任意未分歧扩张的
 R1082（已证明）：固定一次p0的真实G*及N*，保原137全Gauss/tame迹和全部Artin标；原order-p^b quotient毋须精确v_p(ell+1)，同时付ell inert K/Lp/L0。one-active特征零P1*=0、P2*=−ellP0*；genus1迹给C*aellP0*≡χ137(ell)(F̃ell³−F̃ell)。companion固定整单位，故真读原Θ同一二阶；两指数仍动，非零仍欠。 [完整证明](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)。
 
 R1082（已证明）：同一h1转B_{p,∞}、同l1/137，真整Φ先入radical，Hasse/KS和Serre-dual惯性排除给H′bΦ^p=c f1逐SS标。两真实ram CM结构lift的L满足traceΦY/p≡−Tr(cL)；完整−685p/137 genus点由GZ为tors，故全L=0。整余差E的原有号全和恰g′137(−5p)/p²，非零足够原u1价1；全和非零未证。 [完整证明](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)。
+
+R1084（已证明）：同一原xw真点给primitive z0=x⁻¹N_tz，N_t kerN_s=xM_C0^0、缺口Z/n，δ(z0)属通常Sha。R1改transverse后第一真D_s有限Selmer不变；全部实际t底层检验恰落W+s-fixed，R0完整−χ_s∪B保留并由原X2/Z单位pair杀斜率。s不变/对称/c反号使B_t(W,W)=0，故原z0首次t障碍对全tester为零；未称全norm或Sha有限。 [完整证明](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)。
