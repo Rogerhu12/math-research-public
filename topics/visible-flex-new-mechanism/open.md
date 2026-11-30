@@ -59,29 +59,12 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 
 [两个真实Gauss体的共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[真实3/19至52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：独η.65045994、κτ1.569396、球−.06348672，有限材料比.10790278。大物理步Gram改善但曲率25.76而拒，继续真实法向/二导约束；H24只供方向，H26真53独立。
 
-## 3. R940B：原十一空间三图与完整邻条接合
+## 3. R940B：固定初g的两个真实全时路径
 
-[联合零步返回](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)、[原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)、[两次袖片更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md)：实返、费用和限定范围已登记，不重做；最新实体见HANDOFF，各未解条件继续同体求。
+原11空间/3图官档15408949691、两固定g分支与早期实际返回保[原记录](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)。原B g与真F0诱导g*独立，不合步；原相位R892限制、指定纬叶精确排除、固定N多项式刚性均保原范围，不能改名规避。
 
-[真实第十一空间体](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md) run46483652941从9加2至11空间3图，996130603290ns、官档15408949691。独η.24367693、峰(2.4246031746,4.6563993149)，D10.24291391、κτ.87484522。旧未配准宏值不冒δmat，完整真实两组邻条和峰保留。
+[二次空间出发](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)与闭球H/全位置/全材料登记已经实际续算，最新origin_0/accepted_1两父见HANDOFF。全材料登记和真位置导均新增0，旧104/176/192真实材料与坏对保留，不重付旧样本。现用[非仿射场与时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)，F0固定、三Gram/双谱/两序球/两手性材料幅同一个实体。三次Bernstein只包已观测空间标签的全时间，真正全空间、幅≥.3D及δE>0仍须补齐；新增208×21不能代连续证。
 
-宏观支撑、真实初相直径及全序球随同一新实体读取；原法圈式排除限指定纬叶精确类，不外推C⁰近g或换叶。旧单体相位构造不能仅改名非轴g来规避R892必要界；新的F_t时间空间自由度须真正不同。
-
-### B11真正时间空间自由度与两个固定输入
-
-B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一个新固定g*分别求解；g*是该真F0全部诱导tensor，任一网格仍评同一source，初相位置恒等。新族在整个周期上加入U(p)−U(p+β)、sinβ W、(1−cosβ)V真实空间项，两个材料盘均有C²全角场且开领二jet一致；原静帽也释放，所有初/末腿配准导齐入，δF0在新分支为零。原单体相位类R892下界不被改名绕过。原角均值偏置/所有角对Λ与物理步同一run实取；后继末104角×26相加密、三Gram/两谱/全序球/两手性δmat，旧目标分支不和新g数值相加。没有连续达标声明。
-
-### 两个固定输入的实际时间空间末态
-
-[B11两固定输入的真实时间空间返回](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)：实返、费用和限定范围已登记，不重做；最新实体见HANDOFF，各未解条件继续同体求。
-
-### 两真实末态的整壳单位速弯曲
-
-三源分别接run46494160368两个真实末态，按真实长轴作单位速完整环境弯曲，β=0逐点固定；整3D微分在弯曲面基下为((1−κv)T,N,k)，同一位置给六迹。将原104角每相真正坏对/最大对保留到新实体雅可比及接受条件，粗筛大弯/幅度与全XYZ修正后再做104角×26相。原B g和新F0 g独立延续，0或1真实新空间步各自记录，未有新通过声明。
-
-[B11静止g*及二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)保真F0/g*，Gauge/二阶补偿/四次整时Gram及两手性材料界。引用R1073精确多项式刚性；新δmat≤N Rg B(η)表明固定N不能宏幅收敛，需增长真时间段或非多项式框。启动与旧两g支分开。
-
-[B11静止支真实首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md)：实返、费用和限定范围已登记，不重做；最新实体见HANDOFF，各未解条件继续同体求。
 
 ## 4. R940C：真十九步的完整自由盘与物理修形
 
@@ -182,7 +165,7 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 [同一个完整平滑闭族的厚度与两位移](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)：显式共同材料M和真位置，端锥/距离投影、短弦Hessian/长弦转移证明全过程reach≥.102，D0<.993，δmat>.313、δE>.10。新g为a0=.03初形诱导，σ=2⁻³⁰的C⁴全域hinge；不继承原λ4/weak任何数值或费用。原母形三Gram误差>1.1，须真实空间修形并在同g继续至完成精度；几何三条件已证不等于等距完成。
 
-[整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，强弯剪切真58仍坏，接同初g等面积收短/展宽且帽全放；平移123再145接协变二迹；独立螺旋保K/面积但剪切待全XYZ解，各g独立。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
+[整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，强弯剪切真58仍坏，接同初g等面积收短/展宽且帽全放；平移123再145接协变二迹；独立螺旋真6后接两有限非平面旋场/稳定短弦，K/面积母性质不授修后全g，各g独立。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
 
 新静环独立2192937a真47、2b9680a真44均未成，见实返。新圆弧f2ee真10独η114.95/κτ180.92，接真实斜中段/全XYZ与round迹力，不重造父q；同f2ee正纬钟/真实周长另接真10，固定G与两个锚相真标签不变，三材料独立。裸竖带reach<.12、大角滑标η>.998旧类不重扫。
 

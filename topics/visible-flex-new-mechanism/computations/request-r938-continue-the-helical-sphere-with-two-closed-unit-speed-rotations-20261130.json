@@ -1,0 +1,101 @@
+{
+  "identity": "R938-two-nonplanar-closed-section-rotations-after-six-genuine-helical-updates-v1",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py": "6f2f12392c3dcacd5b9657958c6b308aa574541ac417f9ad7d519558ac97edb3",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py": "7c7e0fe7606501fce93aa100509ed3e7c4a45f9220e33c5f0332d12d722ffc0e",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py": "48c22a4cce4b00db0af8ade9a1972a86eec62798fd35b46f3c0d0b0b10c7ed5f",
+    "topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py": "b465c8e204f696b641c4f2114f481037f62557f1022003a1f4c8af4d58e33e0f",
+    "topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py": "38f3971b61dafac3e5a5ade4e029511b7f37fc24a8d0e3e48aad80afce89b936",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py": "d76dd396d04dc8779952d153a74061c249c2e89089980ef5f890164af7743db0",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_and_horizontal_layer_directions_on_a_graded_turn.py": "2d896fb1da2c6eabca7a49f1bb43534c83e67d785718a09462c3f6a058eccb29",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_rounded_material_strip_and_its_whole_cartesian_reference.py": "f528c6e5b425f650231d6e6a98ddd63b595f8c1a8c6573bb338e4ed02298be3e",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_closed_arclength_phase_on_the_complete_stadium_section.py": "7d61b1c6a5596cfb8b13cc41414bd04d498cdad8ceda4c2fdeef03acfab2203d",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_spatial_directions_on_the_complete_rounded_strip.py": "0829340a6a84701d4c2ed561082f168760de674f5a16d9ee45863b2ab9e3dfb6",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py": "54a84b6a042b2268b81f43fdc4909df26c367bc633fd3782f31875de4bbffdd2",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_circular_helical_tube_and_the_shared_area_and_curvature_density.py": "a8db2c2c641bd47c882ce20b18fdefccdb75ac382933ae4d0c5b07456e366e05",
+    "topics/visible-flex-new-mechanism/scripts/r938_all_cartesian_controls_and_the_helical_axial_shear.py": "59e0056cdc9913807df4865f2d767ef9f4115959bf0e90b1725f0a201d9fbba0",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_full_spatial_metric_curvature_and_helical_shear_direction.py": "9901331d6410f5812142098a7b6111a28e862a4aa5e7215e4e2f52194a3d3520",
+    "topics/visible-flex-new-mechanism/scripts/r938_fit_a_closed_helical_sphere_to_its_own_fixed_initial_form.py": "beeab1dba48292c5a7389ee190de0cc227374facef91eb24d91d4ca2596a7e68",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_whole_unit_sphere_rotations_and_their_real_closed_polynomial_primitive.py": "c92739e4d0545cc88956252cd1b419ca5b9262657478c19b4e73dc174d3e1892",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_rounded_helical_sphere_with_full_two_rotation_and_cartesian_directions.py": "a7aa3eb2bcae4a357d20b67b90032ed86b3e859669ffc4acd6a96c2b4c5f1823",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_mixed_helical_metric_and_geodesic_direction_with_moving_transverse_sections.py": "257fe37173a66de132a63b92f96e6ffbc9081c88541247544b863bd7dc8bc7ff",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_helical_sphere_with_two_real_nonplanar_transverse_modes.py": "1e30267d36ad441748e6b32f1d1b2fed6f8ffda755bac8f58a3e385a35ff7ff1",
+    "topics/visible-flex-new-mechanism/scripts/r938_integrated_two_jet_normal_chords_on_genuinely_distinct_helical_material_labels.py": "8789629dc228176f6ca58e92ef3d311346210e6603f433e92bd3e0ebe4b3807e"
+  },
+  "initial_reference": {
+    "length": ".78",
+    "radius": ".105",
+    "turn": ".212",
+    "ramp": ".016",
+    "sigma": "2^-30",
+    "initial_torsion_to_curvature": "12/5",
+    "target": "actual initial position and its full Cartesian first form, including the helical shear",
+    "old_scientific_donor": null
+  },
+  "radius": 0.094,
+  "absolute_control_norm": 0.19,
+  "grids": [
+    6,
+    9,
+    15
+  ],
+  "times": [
+    0,
+    0.16,
+    0.34,
+    0.53,
+    0.72,
+    0.86,
+    1
+  ],
+  "independent_times": [
+    0,
+    0.08,
+    0.25,
+    0.435,
+    0.625,
+    0.79,
+    0.93,
+    1
+  ],
+  "sweeps": 38,
+  "wall_seconds": 1390,
+  "trust": [
+    0.032,
+    0.016,
+    0.042
+  ],
+  "regularization": [
+    0.045,
+    0.085,
+    0.022
+  ],
+  "fractions": [
+    1,
+    0.5,
+    0.2,
+    0.075,
+    0.022
+  ],
+  "hot": 30,
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_continue_the_helical_sphere_with_two_real_nonplanar_transverse_modes.py",
+  "workflow": ".github/workflows/visible-r938-two-real-closed-nonplanar-transverse-rotations-on-the-helical-sphere.yml",
+  "coverage": "Independent material labels and intervening times are observed separately; metrics are the actual first forms of the finite primitives. The radius .094 follows from the new analytic D0<.940, subject to the finite initial position error.",
+  "parent": {
+    "run": 46533713947,
+    "job": 142254015008,
+    "commit": "147c1bbf940aa8886d86d486a117f2ad91789df3",
+    "artifact": 15433840614,
+    "bytes": 44940,
+    "sha256": "98e91156270abd2c64582a5c5531710de9176d7484284cd1b3e7601daa3172aa",
+    "identity": "R938-new-helical-sphere-with-a-shared-curvature-density-and-full-Cartesian-corrections-v1/helix",
+    "q": "d6cf209c6b6b10be3cfe3e5d297cd30034fb613601901a0e1e602e35b76020c0",
+    "exclusive_ns": 320705444065
+  },
+  "first_angle_bound": 0.26,
+  "second_angle_bound": 0.05,
+  "scope": "Retain the actual six-update angular registration and Cartesian vector. Two independent finite rotating tangent fields add twelve real coefficient directions for true nonplanar circles. Each smooth short contact path is integrated in its own actual cubed-sphere coordinate system at two finite quadrature orders. No continuous rolling-ball claim follows from a finite rule."
+}

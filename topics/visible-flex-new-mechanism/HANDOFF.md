@@ -30,7 +30,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [真圆弧10态](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310：5共同设计后5同g，冻SHAf2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883，有限材料比.47201/Dsample5.30917；同对.03113→1.66857、应短≥1.06183。初比较4/3208065154ns、主175/167582158486ns；空间把手只点格正而独圈失败，未混进母优化。
 
-[斜中段及固定g的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)8件接真实10/同f2ee：两真实水平斜率、正整末圈钟/两转弧、原q与独峰局部XYZ同算；三Gram/两序球/两O3/双腿+D仍实读。固定tensor的迹及真切向力用原一阶g/同位二迹，仿射空间线的全四次目标实选。[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)6件亦从真10/同f2ee独立接续：整圈正密度反图及空间周长列，77纬两角积分，旧跨时对按短/长相分别锚成两组真材料。纯钟不改像/reach，固定G不重置；全g/reach未成。
+[真斜中段/round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)及[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)各自接真10/同f2ee：原q、整末圈、XYZ和固定g力同体；固定G不重置，纯钟不改像/reach。77纬两求积，旧短/长相各锚新对，完整三Gram/双谱/双球/两O3/D仍开。
 
 ## R940B：同固定B11初g的两真路径与全空间正框
 
@@ -42,7 +42,7 @@ H支0零增/支1单步、材料登记实0+0及先前两中断源/费沿notes保�
 
 C19/C21→C24及独C10的真源/费/峰沿notes，不合步。[Green实际0增](notes/2026-11-30-r940c24-complete-bipolar-green-return-and-the-168-angle-rolling-partner.md)run46524895684/官档15430309579/2074401456877ns。独168×21 η.123640819/κτ1.09134521@upper(.6916744,3.1418719)；phase96负球upper(.518,5.1625133)→(.526,5.1701239)亏.00019576068。材料长度下/上.52010849/.53177978，新采D9.81863254；旧9.818569696真标签保留。全g/reach/幅尚开。
 
-4源接这个真实官档，在16真相三种非恒法向及原法向，以零合力单标量源和同一全球Poisson回收三XYZ，10局部基覆盖两个实上肩胞；五组64/120/136/152/168及原坏对/双O3/D弦，新独184×23，全部同一实体。任正则球图由迹/真切向力差控制三Gram，常数3π/8及Lp界除λmin(b^-1g)，不求g共形图。m/a为XYZ全二次，有限Galerkin非全点。
+4源接此真官档，16相/三非恒法向+原法向，零合力标量源和全球Poisson回收XYZ；旧五网/坏对与新184×23同读。任正则球图的真迹/切向力差控制三Gram（3π/8、Lp与λmin因子），不用g共形图；有限Galerkin不冒全点。
 
 ## R938：旧λ4/弱初g实态保留
 
@@ -56,9 +56,13 @@ C19/C21→C24及独C10的真源/费/峰沿notes，不合步。[Green实际0增](
 
 硬像点、整硬帽及裸母纯重标的限定排除沿结果索引；当前全XYZ/横圈/帽释放均保，精确测地/传播不冒1e−6界。
 
-## R938独立螺旋新g
+## R938独立螺旋新g与真实6态
 
-[厚螺旋→平面U](results/R938-a-thick-helical-sphere-and-a-plane-turn-with-the-same-labelled-curvature-and-area-form.md)全闭C²、D0<.940、reach≥.102、两O3材料>.2825>.3D、δE>.072。n=12/5→0、同κ，全部真标签K/面积/横速不变，唯一g剪切R²nκ仍变；∫|∇K|²排裸母纯重标。七源以真实n0初g（含混项）、τ=.094、单24次速度原函数和全XYZ，四完整相位种后实选；仅两幅点固定，横圈/帽全可变。不继承103/145的g、步或母reach到修后。无12瓣分支。
+[完整螺旋母族](results/R938-a-thick-helical-sphere-and-a-plane-turn-with-the-same-labelled-curvature-and-area-form.md)：D0<.940/reach≥.102/δmat>.2825>.3D/δE>.072；n=12/5→0逐标签K/面积/横速恒定而混合g变，∫|∇K|²排纯重标。g独立于103/145。
+
+[真6末态](notes/2026-11-30-r938-the-six-real-updates-and-the-short-directed-contacts-of-the-helical-sphere.md)run46533713947/官档15433840614/320705444065ns：6工作/1129试/228访，独η7.373498/κτ.909749、两手性.293532。直接球632.498来自同图径差约1e−9两真标，尚需稳定弦；全时直接球666.74@.93。原两标.290789，修量.13233已超母像径余量，不继承δE。
+
+[两有限旋场的真实非平面横圈](results/R938-closed-nonplanar-transverse-curves-with-exact-material-speed-and-two-finite-rotation-fields.md)完整闭合/精确单位横速、非平面/非中心对称、小C²全闭厚族及必要II范围已证；径传播方程未证闭BVP可解。9件接上述真6全q，加12真实角列，原全XYZ保；近材料弦按同场一二迹积分两序球及导，GL4/8差非严格包围，真异材零弦不放行。全三Gram/全reach仍开。
 
 ## 持续工作
 

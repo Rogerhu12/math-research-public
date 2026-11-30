@@ -21,3 +21,6 @@
 - [B全位置导两支真实0与新192角读数](notes/2026-11-30-r940b11-two-returned-mean-coordinate-derivatives-and-a-new-192-angle-measurement.md)：全费、实际官档和保留真父。
 - [厚且大幅的同度量运动必有五材标见证](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：任意仿射的D/50缺口、五点与两变端的正确完整范数。
 - [真实非仿射路径的时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)：同P的全g/两曲率/两序球支、三次时间全控制和真实材料下支，7件绑定新真父。
+
+- [螺旋真实6步与相近标签的直接法球读数](notes/2026-11-30-r938-the-six-real-updates-and-the-short-directed-contacts-of-the-helical-sphere.md)：真父/全费/两网失败及数值相消局限。
+- [两有限旋场的闭非平面横圈与径向全g传播](results/R938-closed-nonplanar-transverse-curves-with-exact-material-speed-and-two-finite-rotation-fields.md)：精确横速、真实小C²厚闭族与必要II范围；9件直接继续真6，闭全g仍开。
