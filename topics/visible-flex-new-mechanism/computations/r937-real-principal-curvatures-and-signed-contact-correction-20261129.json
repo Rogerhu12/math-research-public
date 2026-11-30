@@ -1,0 +1,56 @@
+{
+  "radial_cells": 7,
+  "angular_modes": 3,
+  "phases": 5,
+  "active_per_sign": 24,
+  "levels": [
+    {
+      "grids": [
+        [
+          3,
+          17
+        ],
+        [
+          4,
+          23
+        ]
+      ],
+      "iterations": 4,
+      "trust": 0.01
+    },
+    {
+      "grids": [
+        [
+          5,
+          23
+        ],
+        [
+          6,
+          31
+        ]
+      ],
+      "iterations": 5,
+      "trust": 0.005
+    }
+  ],
+  "scales": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125
+  ],
+  "unused_grids": [
+    [
+      8,
+      37
+    ],
+    [
+      9,
+      43
+    ]
+  ],
+  "scope": "Continue the actual accepted fixed-tensor R937 Cartesian state. Use the completed BVP controls to locate actual curvature and both signed ordered contact failures of its finest factor 1/8. Keep both the retained accepted shell and its complete terminal-strip branch, with the same original eight-angle material. Simultaneous metric, curvature and contact steps are tested on each complete closed physical shell, followed by unused grids. Finite replay proves neither continuum success nor exclusion.",
+  "source_shape": "Actual 46321831598 final current after 15 accepted updates, in two physical branches: retained actual shell, and same retained shell with the new 2a terminal strip. Both retain the original eight-angle target."
+}
