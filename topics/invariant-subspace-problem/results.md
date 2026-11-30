@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **HB整marked三次恒零／真实方向两头与全二次线性** — [R150-appendix-unit211-single-B-marked-cubic-entire-zero-true-direction-unit-pair-and-complete-quadratic-linear-position-model.md](results/R150-appendix-unit211-single-B-marked-cubic-entire-zero-true-direction-unit-pair-and-complete-quadratic-linear-position-model.md)。实际A²杀germ付方向两头理想，完整Hankel pencil把整三次零换两真二次；三基图覆盖相对étale2并保线性剩余全降头。数学0，不宣原HB有限或空。
+
 - **一般HB原均值／真实marked三次双根与两二次** — [R150-appendix-unit211-single-B-residual-mean-marked-Hankel-cubic-double-root-and-two-quadratic-position-rows.md](results/R150-appendix-unit211-single-B-residual-mean-marked-Hankel-cubic-double-root-and-two-quadratic-position-rows.md)。同一固定K三次的实际B值及一jet普通等价原mean，完整adj与c2付Δ保误差；两齐次二次和必要Disc不反头，整三次恒零面保。数学0，HB其余原相容仍开。
 
 - **一般HB原均值的双向纯位置呈示** — [R150-appendix-unit211-single-B-residual-original-two-first-jets-and-mean-fixed-K-position-pair.md](results/R150-appendix-unit211-single-B-residual-original-two-first-jets-and-mean-fixed-K-position-pair.md)。真实ruling、两P一jet及全N一次系数保全部尺度，原Bmean等价固定K五次齐次配对；不施x0，不借零面单位，保∞与nil。数学0，HB余图仍开。
