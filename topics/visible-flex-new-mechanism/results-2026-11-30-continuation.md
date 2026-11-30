@@ -529,3 +529,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R940B：原材料两次真实可展袖更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md)：累计9空间3图；新邻条接合直接沿实存九步。
 
 [R940C：轴心、真实固定帽与全相嵌入自由盘](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)：全局角图/极点/完整C²领已给出；同g、reach、宏动继续求解。
+
+[R940C：两个真实坐标步与一次球扭](notes/R940C-two-spatial-coordinate-updates-and-one-spherical-twist-on-the-thirteen-update-surface.md)：真实C16，独网η.1219138，κτ1.050295仍未过。
