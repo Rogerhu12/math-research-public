@@ -1,0 +1,86 @@
+name: 3f95 complete waist with actual material registration constraint
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-root-complete-waist-material-constrained.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-complete-waist-material-constrained-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+      - name: Literal partial sparse dual pulls and current author rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f'
+          git clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research-public.git public
+          git -C public sparse-checkout init --cone --sparse-index
+          git -C public sparse-checkout set topics/visible-flexible-closed-surface/scripts
+          git -C public checkout main
+          git -C public -c merge.stat=false pull --rebase origin main
+          git -c credential.helper="$helper" clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
+          git -C private -c credential.helper="$helper" sparse-checkout init --cone --sparse-index
+          git -C private -c credential.helper="$helper" sparse-checkout set
+          git -C private -c credential.helper="$helper" checkout main
+          git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main
+          date -u
+          git -C public rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
+          git -C private rev-parse HEAD HEAD:README.md
+          test "$(git -C public rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git -C public rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          test "$(git -C private rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: ''
+      - name: Fixed scientific source and actual six chart seed
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv numerics
+          numerics/bin/python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          numerics/bin/python -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
+          git -C public fetch --filter=blob:none --depth=1 origin "$GITHUB_SHA"
+          git -C public show "$GITHUB_SHA":topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py > "$RUNNER_TEMP/3f95_root_complete_waist_material_constrained.py"
+          git -C public fetch --filter=blob:none --depth=1 origin 768262676c789c18107242d8684320a98763e001
+          git -C public restore --source=768262676c789c18107242d8684320a98763e001 -- topics/visible-flexible-closed-surface/scripts
+          sha256sum public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py public/topics/visible-flexible-closed-surface/scripts/3f95_short_waist_complete_metric_jets.py public/topics/visible-flexible-closed-surface/scripts/3f95_strong_waist_cooriented_full_seed.py
+          numerics/bin/python -m py_compile public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py
+          numerics/bin/python public/topics/visible-flexible-closed-surface/scripts/3f95_strong_waist_cooriented_full_seed.py
+      - name: Reproduce the two actual complete closed parent steps
+        shell: bash
+        run: |
+          set -euo pipefail
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py --out "$RUNNER_TEMP/3f95-full-waist-replay" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --steps 2 --iterations 120
+      - name: Continue the actual replay with unchanged physical function space and metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C public fetch --filter=blob:none --depth=1 origin 4e630356c1e6199ac70f312223de0bbcca20f578
+          git -C public show 4e630356c1e6199ac70f312223de0bbcca20f578:topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py > public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py
+          sha256sum public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py --out "$RUNNER_TEMP/3f95-full-waist" --warm "$RUNNER_TEMP/3f95-full-waist-replay/field.npz" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --steps 5 --iterations 180
+      - name: Preserve the actual six point registration in eight requested steps
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp "$RUNNER_TEMP/3f95_root_complete_waist_material_constrained.py" public/topics/visible-flexible-closed-surface/scripts/
+          sha256sum public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/material-fixture" --warm "$RUNNER_TEMP/3f95-full-waist/field.npz" --fixture
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/3f95-constrained-waist" --warm "$RUNNER_TEMP/3f95-full-waist/field.npz" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --steps 8 --iterations 240 --material-floor .1855 --diameter-search 3.70
+      - name: Observe every actually accepted constrained field independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          for field in "$RUNNER_TEMP"/3f95-constrained-waist/field-[0-9].npz; do
+            numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/3f95-constrained-independent" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --observe "$field"
+          done
