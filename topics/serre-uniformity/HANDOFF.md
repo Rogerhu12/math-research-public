@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：0423453493313cebc248ecb590e43878d0eb09bc**（2026-11-30 23:25:20 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本33f64a846d1c5846794d0b83b6a1924df0d7aa0f /23:10:36，run46534166365/job142255587159；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：5e1a152c0270aa7dc0f2691e03bedb941cffc346**（2026-11-30 23:28:50 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本33f64a846d1c5846794d0b83b6a1924df0d7aa0f /23:10:36，run46534166365/job142255587159；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:18复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108474224字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
@@ -15,6 +15,8 @@
 R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1623](results/R1623-original-joint-integral-Kummer-translations-and-normal-closure-at-an-actual-denominator-prime.md)同一p位联合幂极限给真实中央λI，固定两二塔/扭根；Sah与奇m位的−I/I区别两模，付P_A及P_*的相对整Kummer群Z_p⁴。β零时P_*=R，原P_F坐标第二列仍为pT_pF，指数p²保留。任一真实B位的纯p惯性与中央提升交换，保(I−G)b项，正规闭包含整第二平移塔；不将此当无限底上当地惯性或指定Selmer值。
 
 [R1620](results/R1620-original-Mobius-point-no-second-p-division-and-the-singular-Selmer-row.md)原P_F对所有充分大p均不可被p²整除。若β_p=0，唯一R=P_F/p给同φ的实际η；每个split真位的驯惯性恰3mℓaℓ，mℓ<p，奇异支撑B非空且承载logZ−O(p^(1/3))质量。其余位普通有限，p定位非零恰s3/4；在原E/L为反号类，α_p于全部N零。对全部普通Sel_p(A^DF)有真行Σ_B3mℓaℓ b_(ℓ,z)=0；未付该群的指定局部值，η不属仅p-relaxed门。
 
@@ -38,7 +40,7 @@ R1606原全部负位Tate线、d处T₂整运输、Sel₂(F/K)=F₂^n⊕F₂[C₂
 
 R1610高块坏槽为S(D)，真[Rᵖ]Φ_D=−cᴺS(D)/r；Θ²/负Cartier和Bézout全尺度给S(D(r))=−Iℓ_r(N_w)/P₀、S(D_*)=−IG(T_A,T_A)/(6m²)。Saalschütz所付I为单位，母范数未必非零；原η零支/P2/偏置保，不能混用R1601的−54。
 
-[R1609](results/R1609-original-bad-prime-full-image-and-exact-affine-tail.md)原低权候选的一次保系数U_p经可分Igusa/Fermat降为P¹三倍极的完整残数；核恰〈N_w〉，全像为deg≤N−1负块。原P3等价N个真p(2+3j)槽全零且N_r≠0；外Frobenius/原Q的cusp相位保留。同一仿射尾E的两读取接原CM自配对和−P₀²；原η零支、P2/全前缀仍保，未证不相容。
+R1609原全低块一次U_p的核〈N_w〉、全负像和P3的N个真实p槽/外Frob相位保前态；R1610母自配比例和所有η零支均未反除。R1621处理同一完整输入，未替P2/偏置失配。
 
 R1607全SS半线性降权及Bernstein奇部给全部p>37、ℓ≤p−4唯一真线，完整母下降后可缩3g−2。R1604四CM线与整Eichler的+p²返回、N_w=T_A(1−B)及9ℒN_r=−χP全保。R1599/1601原级16全坏倍数、h_p=−54/h_3p=−27d₀、首k奇槽、m₂/m₁=27/32和χ/β1/β^p保前态，均不代原r₀/P2失配。
 

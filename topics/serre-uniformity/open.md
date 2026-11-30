@@ -20,6 +20,8 @@ R1538原实际σ不变与full ordinary trace、字面E/全部R_T和首p companio
 
 ## O0：原一般p、固定四点与全局门
 
+[R1623](results/R1623-original-joint-integral-Kummer-translations-and-normal-closure-at-an-actual-denominator-prime.md)同一p位联合幂极限给真实中央λI，固定两二塔/扭根；Sah与奇m位的−I/I区别两模，付P_A及P_*的相对整Kummer群Z_p⁴。β零时P_*=R，原P_F坐标第二列仍为pT_pF，指数p²保留。任一真实B位的纯p惯性与中央提升交换，保(I−G)b项，正规闭包含整第二平移塔；不将此当无限底上当地惯性或指定Selmer值。
+
 [R1620](results/R1620-original-Mobius-point-no-second-p-division-and-the-singular-Selmer-row.md)原P_F对所有充分大p均不可被p²整除。若β_p=0，唯一R=P_F/p给同φ的实际η；每个split真位的驯惯性恰3mℓaℓ，mℓ<p，奇异支撑B非空且承载logZ−O(p^(1/3))质量。其余位普通有限，p定位非零恰s3/4；在原E/L为反号类，α_p于全部N零。对全部普通Sel_p(A^DF)有真行Σ_B3mℓaℓ b_(ℓ,z)=0；未付该群的指定局部值，η不属仅p-relaxed门。
 
 [R1619](results/R1619-original-Mobius-companion-point-and-the-fixed-generator-on-the-same-support.md)同一M作用原U给真实P_U∈F^(D_U)，D_U=D_F(x_U−x_A)，二下降γ+α；其负位split由同(ℓ mod4,bℓ)锁。s≥2时本位β_U零恰固定A上[p+1]U≡O modp²。β_p=β_U=0必s≥3且该Wieferich成立，并使Σ_(ℓ≡1(4)或bℓ=1)mℓlogℓ≪p^(1/3)。有bℓ=1时第三类属真实双二次扩域另一字符，不冒充原L上第三类。
