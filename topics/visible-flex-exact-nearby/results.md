@@ -350,3 +350,8 @@
 ### R223 — 有向真差方程去掉未知斜率并加强实际弱根界
 
 [完整证明](results/R223-oriented-positive-secant-slope-free-Hilbert-conjugation-and-sharper-charged-comparison.md)：精确有向secant的正体型只需raw amplitude与独立mean；完整二维Wiener Hilbert共轭及真Robin比较均不含未知角导。仅在原R195已达支用R214/R197得E<3.960e−9t、独立mean<2.748e−9t、总weakroot<1.373e−8t。任意DF在仅raw门下并无一致coercivity，给出真高频反例；此结果不单独授权扩域degree或唯一性。
+
+
+### R220 — 真实粗糙等距帽的有限Sobolev奇性穿过变型纬圈
+
+[完整证明](results/R220-finite-Sobolev-propagation-through-the-true-parabolic-turn.md)：用三个局部Cartesian高度的真实Darboux方程及Bony原定理，shape H^s、s≥7时真实H^r wavefront在s≤r<2s−2内沿实际特征传播；简单turn上Hamilton向量非零，完整frame/shape microlocal等价已付。仅内域有限正则传播，不给conormal coefficient、边界返回、控制逆或无限腰匹配。

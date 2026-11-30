@@ -167,3 +167,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:50:17 UTC — R223
 
 完整核精确有向生成元、原顺序primitive、2D Wiener Laurent kernel及weighted mean；逐字OHR与R185核真实端trace、全部L² graph及独立height/mean。新9项BigInt有理审计包含wide/原支coercivity、正二次、mean独立平方、high六次幂、正交weakroot全过；仅既有R195域消费R214。真DF高频反例阻止将secant当全线性逆。 规则核于2f7e5f410c6128511567d941afb7e5dfa8c7eed9，root/topic两blob无变。
+
+### 2026-11-30 10:51:34 UTC — R220
+
+根完整读局部高度/各向同性bootstrap/frame微局部等价证明，核真实cofactor在K=0的dp≠0且非cotangent径向。检索并读Bony1981原文§5定义d=m、Thm5.4及6.1/6.2原页：S=s+2,n=m=d=2给t<2s；所有C²/实符号/非零Hamilton条件在实际II验证。没有由wavefront定性结果虚构返回幅值或无穷逆。 规则核于b8b55ec96decaf8ada25f5494b61655da0d9a613，root/topic两blob无变。
