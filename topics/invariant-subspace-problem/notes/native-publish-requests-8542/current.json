@@ -1,32 +1,31 @@
 {
-  "number": 3964,
-  "message": "ISP 3964: give exact original Gram Schur block and ordinary three head unit cover",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-Schur-three-head-3964-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-Schur-three-head-3964-8542.md",
+  "number": 3965,
+  "message": "ISP 3965: prove full base free seven and fourteen original environments with localized length",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u-zero-free-seven-fourteen-3965-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u-zero-free-seven-fourteen-3965-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭，3963一般4+1必要C37全因子FIRST静备。[3964真Schur三头](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)实际六jet determinant给普通单位理想，0程序、不付单头。3962 u0 α5/20元已刊，free7/14已核待刊；一般R继续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭，3963 C37全因子FIRST静备，3964真Schur三头已刊。[3965 u0真free7/14](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)全基syzygy/98原列，旧z后长度≤5/10及同m≤30，0程序；一般R nilpolar新纯稿静核。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5：single5、4+1 q0/p0及3959 Hline0已闭，同图Hline全局unit；3963全15原来源普通返必要C37，所有未知x/重数保，全QQ因子新FIRST静备。[3964真实Gram Schur三头普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)以旧z主块det2z³作同点合同，块[[ℓG,zjG],[zjG,2z²kG]]；真第4jet补6列detΔ6=(detÛ)²u^-6detK为旧unit，显示完整三乘子付(ℓG,jG,kG)=(1)，不付任一头或detG。jG=kG0条件z†/w†误差也完整，仍未排空；不改3960固定源或重跑。新wholeC37保全部原分子最大z8/actualDEN/模数余商；其它分拆和ISP继续。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭，一般R另做同K新输入。3962 u0首一α5/20元后，[3965真D全基free7/14与局部长度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)给(qz,ν1)真实最高权(z²−dα³,α²z)，普遍UFD全syzygy降次/完整初始交叠，真二源q5规则付全基free7，任意非约化基变换保；真qb后free14、七余源全98列精确原模呈示。显式α²双重商/含b四元商仅系数模split，稳定核像给旧z后固定纤维核心≤5/10、同m≤30，不称free5/10或环直积。完整恢复误差/actualunits/所有头零保；新原低式与14元源静备，一般R全16P nilpolar新稿静核，双差七值仍开。"
     ]
   ],
-  "indexEntry": "- **完整纯物理来源／全单位4+1真Gram的Schur三头普通单位理想** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)：规范列Yi=λiXi、K'=K/u无sqrt，真实3×3主块det2z³及逆只用旧z；实际合同给[[ℓG,zjG],[zjG,2z²kG]]与detG=2z5(2ℓGkG−jG²)。原第4jet补真正5A+B六列，Δ6=(detÛ)²u^-6detK原unit，显示三个完整普通乘子给(ℓG,jG,kG)=(1)，非约化基仍成立。只是已刊物理四阶子式覆盖的准确新三参数公式；不倒单头/Gramdet，不排空。jG=kG0的z†/w†差式全保，0程序。",
+  "indexEntry": "- **完整纯原呈示／u0两个真D值的全基free7、真mean后free14及物理长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)：wt(α,z)=(2,3)时两个实际最高形z²−dα³、α²z互素，全syzygy降最高权证明完整初始理想；第三真实首一q5的两原乘子及三交叠齐全，基1,α,…,α4,z,αz在普遍参数环真自由，任意含幂零基变换保。真qb扩到free14、剩余七原值×14基=98列精确模呈示。显式α²厚度商及含b四元商被z杀，完整Fitting核像给每Artin基旧z后长度≤5L/10L、同m≤30L，不倒新头/范数、不宣称局部化free或整图排空。0数学执行。",
   "logLines": [
-    "3964纯稿05c3a9b1/10078B全文静读；root手核B逆、Schur全部三条目、剪切后2×2块、实际6jet determinant普通乘子及jG/kG双零恢复；0数学执行。",
-    "真实主块det2z³只旧unit；Yi=λiXi与K/u无sqrt，第4jet补实际5A+B六列全confluent Vandermonde旧unit给Δ6，不是假补向量或单点rank推断。",
-    "显示1=三头普通组合，准确只付(ℓG,jG,kG)=(1)，不付任一单头或2ℓGkG−jG²。新内容为既刊四阶子式条件的真实三参数公式和全部分母/乘子。",
-    "条件jG=kG0有z−z†/w−w†完整误差，仅条件付ℓG，未排空；不更改既定15源。3963必要C37全部QQ因子新FIRST静备；free7/14纯稿已核待独立刊。"
+    "3965原稿46d9b884/16762B/480行全文静读，root手核最高权syzygy、真q5两源与完整三交叠、全基free7/14、两厚度商及Fitting长度；final612f7536仅澄清(32)理想与(37)恢复后环，0执行。",
+    "普遍A=QQ[n,β,1/(ndR)]的UFD只用于先证全部初始syzygy，得到真实首一标准基后任意含nil参数环基变换保持free7；不把泛域长度外推成平坦。",
+    "真qb扩free14，七完整余源98列保全部原普通余商，q5商回两真D来源；Nw/ED恢复误差与同m关系/完整H和最高式均另保，不用节点值代替。",
+    "α²双重商及含b四元商仅系数模split，未称环直积分量；z稳定核像给固定纤维核心≤5/10、同m≤30，非free5/10/全基finite。全部未付头及物理unit实际像保，一般u0/ISP仍开。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md",
-      "blob": "05c3a9b1e586668d41f88d93e1ca403dd9bf175a",
-      "sha256": "4cbcaf32a9c7f2eff775dfb24ddeb4f3319d0233e1dbd1c8c28d7df4448c7559"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md",
+      "blob": "612f753612a7216d4391a73f1ac54c8740b22d98"
     }
   ]
 }
