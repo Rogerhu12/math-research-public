@@ -1,0 +1,37 @@
+name: R938 opposite-center clearance of both complete hard components
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-opposite-center-covers-for-the-lower-parallel-wall.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_complementary_center_clearance_for_the_lower_parallel_wall.py
+      - name: Cover both full hard domains with directed rational bounds
+        run: |
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          assert hashlib.sha256(Path('topics/visible-flex-new-mechanism/scripts/r938_complementary_center_clearance_for_the_lower_parallel_wall.py').read_bytes()).hexdigest()=='530ca4b2a7744846fc9510fa811718dfdba95a735c3196633ef5b8c7c9d898a7'
+          PY
+          python 'topics/visible-flex-new-mechanism/scripts/r938_complementary_center_clearance_for_the_lower_parallel_wall.py' hard-centers
+      - name: Save every certified, excluded and unresolved cell
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-lower-wall-hard-center-covers-${{ github.run_id }}
+          path: hard-centers/
+          if-no-files-found: warn

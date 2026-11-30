@@ -34,7 +34,13 @@ R937原8角物质及其旧完整静片已在新.1D标准下受排，不继续旧
 
 旧180XYZ+62投影的run46384974017自然四stage、0新增work/0whole，22995新单位/1135.500037215独占秒，原两网η约6.19，见[实际返回](notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md)。旧首桥的全径正容量和角G=D²是原开桥的完整正结论；它不关闭全壳问题，不能直接迁给新的硬端/度量。规则变化前暂存的9件旧外壳姿态版未推main，不启动。
 
-新静体S=2/5、Zt=−11/10、浅深带1/16的完整正证明已刊：静侧两序球、整个Enneper盘及全部盘↔静侧混对在.4成立；若新活动段满足文中明确包络，则整D<4，固定底盘提供握持。桥的混对/曲率、三Gram和宏观仍待实际求。见[新静体和整硬盘](results/R938-a-stationary-wall-and-the-entire-Enneper-disk-at-radius-two-fifths.md)。新的完整活动g已明确：保真Enneper的1/200开放扩展，接1/4正缓冲、三段各长1的斜率过渡/常坡，再接1/32真平领，旧人工倾环/短锥完全释放。固定半径律及全部接缝二jet逐式定义，整活动|K|<4.6<.4⁻²；这是内蕴必要条件，不授空间曲率或等距存在。新45XYZ真实闭种及两网四相求解已备，直接求同一g。见[完整新度量](results/R938-one-buffered-material-from-the-Enneper-disk-to-the-lower-planar-rim.md)。
+旧R910窄肩、原两缓冲g、原硬rim/短锥及47/40短首桥的完整排除保原results，不重做。旧180+62自然输出和原首桥角G正结论仅原输入有效，见已刊notes/results。
+
+新S=.4、Zt=−11/10虽然静/盘及混对逐点球已证，但同一材料定向的两互补法球直接排任何闭完成：静赤道使D>3.44，τ=.34时硬Enneper r=.75、cos2φ=−1/3的负球与同方位rim正球重叠。完整证明results/R938-complementary-balls-exclude-the-minus-eleven-tenths-wall.md；全水平图的更弱排除也留正文。不仅图，原显式回折也受此排。原45包CLI仅因WF路径不符实际失败、未推main，后51包亦未派，两者科学0，不能续旧高度。
+
+现用同一长袖内蕴g，把真外平端和整个S=.4静体下移到Zt=−29/20，折廓最高倍率从1.20降为1，并改世界标识。公开visible-r938-opposite-center-covers-for-the-lower-parallel-wall.yml已提交：全硬盘内球↔全静外侧与盘↔盘两互补符号的完整有向盒，科学返回待读；活动桥仍须全部三Gram/双符号互补球/曲率/全D及宏观的同一真实求解。不得把已证硬片两侧球转授整壳。新真51空间包正直接部署。
+
+[新高度完整排除](results/R938-complementary-balls-exclude-the-minus-eleven-tenths-wall.md)说明为何逐点滚球不够，两个必须处于不同补分量的整球也必须不交。新的全硬盒与实际空间求解并行，未返回前无通过声明。
 
 ### 其他已启动与保留输入
 

@@ -1,6 +1,8 @@
 # A stationary wall and complete Enneper disk at absolute normal radius $2/5$
 
-This new physical input keeps the original hard Enneper disk and its open extension, its marked angular variable, the hard outer rim radius $R_b=\operatorname{fl}(1.02)+3/10$, the width of the planar upper flange, and the three bottom engraving profiles. Change the upper flange height to $Z_t=-11/10$, the stationary parallel radius to $S=2/5$, and the equatorial added depth to $\Delta=1/16$. All phases use the same stationary wall. Changes to the moving connectors and target metric are independent choices. The diameter and radius estimates below use the new placements.
+The complete closed placement at $Z_t=-11/10$ is excluded by [the complementary-ball obstruction](R938-complementary-balls-exclude-the-minus-eleven-tenths-wall.md). The point-to-ball conclusions below retain their stated scope; the lower-wall construction translates this stationary piece before trying a closed completion.
+
+This physical input keeps the original hard Enneper disk and its open extension, its marked angular variable, the hard outer rim radius $R_b=\operatorname{fl}(1.02)+3/10$, the width of the planar upper flange, and the three bottom engraving profiles. Change the upper flange height to $Z_t=-11/10$, the stationary parallel radius to $S=2/5$, and the equatorial added depth to $\Delta=1/16$. All phases use the same stationary wall. Changes to the moving connectors and target metric are independent choices. The diameter and radius estimates below use the new placements.
 
 ## Stationary geometry and six traces
 
