@@ -81,7 +81,8 @@ def develop(c,angles,res,out):
     # Use the true material stream directly at these radii for the metric check.
     native=z[wmask];native=native[::max(1,4//res)]
     native=np.vstack([np.array([0.,0.,0.,-1]),np.array([c.cuff,0.,0.,-1]),native])
-    outer=np.unique(np.r_[ri,c.annmesh,np.geomspace(ri,R,650*res),np.linspace(ri,R,450*res),R])
+    collar=np.linspace(R-R/16,R,33)
+    outer=np.unique(np.r_[ri,c.annmesh,np.geomspace(ri,R,650*res),np.linspace(ri,R,450*res),collar,R])
     t=np.log(outer/ri);_,w,ratio=c.ann.background(t)
     rad=np.r_[native[:,0],outer];w=np.r_[native[:,1],w];wp=np.r_[native[:,2],w[len(native):]*ratio/outer]
     if np.any(np.diff(rad)<=0):raise ValueError("Cartesian integration radii are not ordered")
@@ -93,6 +94,9 @@ def develop(c,angles,res,out):
     all_m=ms[:,None];co=np.cos(all_m*th);dt=-all_m*np.sin(all_m*th);dtt=-all_m**2*co
     coeff_mean=c.mean(rad);mpp=c.mean(rad,1);Xsave=np.empty((len(save),angles,3))
     max_metric=max_curvature=0.;min_proj=1.;worst=None;rim=None
+    collar_idx=np.searchsorted(rad,collar)
+    if not np.array_equal(rad[collar_idx],collar):raise ValueError("Missing a shared material collar radius")
+    collar_jets=np.empty((3,len(collar),angles,3))
     with TemporaryDirectory() as tmp:
         matrices=np.memmap(Path(tmp)/"radial-arrays",mode="w+",dtype=np.complex128,shape=(3,len(rad),angles))
         for k in range(0,angles,24):
@@ -136,13 +140,27 @@ def develop(c,angles,res,out):
             if K.max()>max_curvature:
                 nr,ia=np.unravel_index(np.argmax(K),K.shape);max_curvature=float(K[nr,ia]);worst=[float(r[valid][nr,0]),float(th[ia])]
             selected=np.flatnonzero((save>=k)&(save<sl.stop));Xsave[selected]=X[save[selected]-k]
+            ci=np.flatnonzero((collar_idx>=k)&(collar_idx<sl.stop))
+            for j,jet in enumerate((X,Xr,Xrr)):
+                collar_jets[j,ci]=jet[collar_idx[ci]-k]
             if sl.stop==len(rad):rim=dict(X=X[-1],Xr=Xr[-1],Xt=Xt[-1],Xrr=Xrr[-1],Xrt=Xrt[-1],Xtt=Xtt[-1])
         del matrices
     f=out/f"complete-disk-{angles}.npz";wedge=angles//3
     np.savez_compressed(f,r=rad[save],theta=th[:wedge],X=Xsave[:,:wedge],rotational_copies=3)
     if f.stat().st_size>=5_000_000:raise ValueError("Threefold disk mesh exceeds size limit")
     rf=out/f"actual-rim-{angles}.npz";np.savez_compressed(rf,theta=th,**rim)
-    return dict(angles=angles,radial_integration=len(rad),actual_exported_rings=len(save),all_positive_radius_angle_samples=(len(rad)-1)*angles,
+    cf=out/f"outer-collar-jets-{angles}.npz"
+    if any(not np.array_equal(collar_jets[j,-1],rim[key]) for j,key in enumerate(("X","Xr","Xrr"))):
+        raise ValueError("Collar and rim came from different radial developments")
+    coeff=np.fft.rfft(collar_jets,axis=2)/angles
+    rebuilt=np.fft.irfft(coeff*angles,n=angles,axis=2)
+    np.savez_compressed(cf,r=collar,theta=th,cartesian_jets=collar_jets,coefficients=coeff,
+        radial_derivative_orders=[0,1,2],annulus_field_sha256=c.af,connector_sha256=c.connector,
+        rim_sha256=digest(rf),metric_radius=R,frequency_convention="numpy.rfft(theta)/N; real Nyquist, common physical radii",
+        radial_definition="Quintic Hermite on physical radius between adjacent common 0th,1st,2nd jets")
+    if cf.stat().st_size>=5_000_000:raise ValueError("Outer collar archive exceeds size limit")
+    return dict(angles=angles,radial_integration=len(rad),outer_collar_sha256=digest(cf),
+                collar_angular_reconstruction=np.max(abs(rebuilt-collar_jets),axis=(1,2,3)).tolist(),actual_exported_rings=len(save),all_positive_radius_angle_samples=(len(rad)-1)*angles,
                 actual_metric=max_metric,actual_principal=max_curvature,curvature_location=worst,horizontal_projection=min_proj,
                 field_sha=digest(f),rim_sha=digest(rf),terminal_perturbative_seam=c.seam,
                 fixed_rotational_subdisk_radius=c.lo,physical_flat_cuff_radius=c.cuff)
