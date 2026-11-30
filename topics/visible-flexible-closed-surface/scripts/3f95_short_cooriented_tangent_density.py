@@ -1,6 +1,4 @@
 """Distribute transverse arclength along the original spatial tangent curve of each wing."""
-import argparse
-import functools
 import hashlib
 import importlib.util
 import json
@@ -9,7 +7,6 @@ import subprocess
 from types import SimpleNamespace
 
 import numpy as np
-from scipy.interpolate import CubicHermiteSpline
 from scipy.optimize import brentq
 
 HERE=Path(__file__).resolve().parent
@@ -229,6 +226,7 @@ def assess(R,gg,t,amp):
 def main():
     seed=C.M.N.Surface(8).s
     x=np.array([0.,.1682,.252,.358865]);y=np.unique(np.r_[np.linspace(-.0388,.0388,23),-.00278,.00465,.00485,.00505,.009594,.0096])
+    previous={}
     for order in (4,6):
         R=Material(seed,x,y,order);g=R.target()
         for t in (0.,.7,1.7,np.pi):
@@ -239,8 +237,20 @@ def main():
             hold=float(np.max(d[:,ids]));change=float(d.max())
             if hold>4e-12 or change<1e-10:
                 raise ArithmeticError(('physical closed-wing null moment',hold,change))
-            print(json.dumps(dict(t=t,order=order,baseline=ra,changed=rb,position_difference=change,
+            key=float(t)
+            diff=None if key not in previous else [float(abs(v-u).max()) for v,u in zip(jb,previous[key])]
+            previous[key]=jb
+            print(json.dumps(dict(t=t,order=order,baseline=ra,changed=rb,order_change_six=diff,position_difference=change,
                                   fixed_wing_endpoint_difference=hold)),flush=True)
+
+    xx=.252;yy=.009594;t=.7;dx=2e-5;dy=2e-8
+    R=Material(seed,[xx-dx,xx,xx+dx],[yy-dy,yy,yy+dy],6)
+    j,_=field(R,R.target(),t,.0003)
+    samples=[]
+    for k,kx,ky in [(0,1,2),(1,3,4),(2,4,5)]:
+        samples.append([float(abs((j[k,2,1]-j[k,0,1])/(2*dx)-j[kx,1,1]).max()),
+                        float(abs((j[k,1,2]-j[k,1,0])/(2*dy)-j[ky,1,1]).max())])
+    print(json.dumps(dict(nonzero_density_physical_sixjet_finite_differences=samples,x=xx,y=yy,t=t)),flush=True)
 
 
 if __name__=='__main__':main()
