@@ -115,6 +115,24 @@ def polar_target(V,U):
     return np.column_stack((np.zeros_like(V),delta[:,:,0],delta[:,:,1]))
 
 
+def regularized_interpolant(resolvable,spec,V,rhs,diag,green,limit):
+    positive=spec[resolvable]
+    vectors=V[:,resolvable]
+    coeff=vectors.T@rhs
+    scale=max(float(spec[-1]),1.)
+    unconstrained=0.
+    for regularizer in (0.,1e-10,1e-8,1e-6,1e-4,.01,1.,100.,1e4,1e6,1e8,1e10,1e12):
+        multipliers=vectors@(coeff/(positive+scale*regularizer))
+        C=np.einsum("m,mnk->nk",multipliers/diag,green,optimize=False)
+        maximum=float(np.max(abs(C)))
+        if regularizer==0.:unconstrained=maximum
+        if not np.isfinite(maximum):raise ArithmeticError("Nonfinite clamped polar interpolation controls")
+        if maximum<=limit:
+            return C,dict(unconstrained_coefficient_max=unconstrained,regularizer=regularizer,
+                          coefficient_max=maximum,coefficient_limit=limit)
+    raise ArithmeticError("Physical polar interpolation remains ill-conditioned after regularization")
+
+
 def position(D,ix,region_name,h,K):
     F=D.F;n=len(F.W);a=operator(D,ix);b=polar_target(D.V[ix],D.U[ix])
     if F.cap!=1. or list(F.meta["window"])!=[0.,1.]:raise ValueError("Full physical correction basis expected")
@@ -134,19 +152,21 @@ def position(D,ix,region_name,h,K):
     if spec.min() < -1e-8:raise ArithmeticError("Physical interpolation covariance lost positivity")
     rhs=b.ravel()/diag
     resolvable=spec>spec[-1]*2e-10
-    multipliers=V[:,resolvable]@((V[:,resolvable].T@rhs)/spec[resolvable])
-    C=np.einsum("m,mnk->nk",multipliers/diag,green,optimize=False)
+    # Vanishing endpoint derivatives and nearby angular frames can demand
+    # vast cancelling coefficients for the unconstrained exact interpolation.
+    # Keep the genuine proposed position inside a small physical trust box.
+    C,conditioning=regularized_interpolant(resolvable,spec,V,rhs,diag,green,4e-4)
     if np.any(C[~keep]):raise ArithmeticError("The two real position supports intersect")
     predicted=a.reshape(len(ix),9,-1)@C.ravel()
     dv,du=D.delta(C,np.asarray(ix,dtype=int))
     mismatch=max(np.max(abs(dv-predicted[:,3:6])),np.max(abs(du-predicted[:,6:])))
-    if mismatch>1e-11:raise ArithmeticError(("Physical marked tangent adjoint differs from the original observer",mismatch))
+    if mismatch>1e-11:raise ArithmeticError(("Physical marked tangent adjoint differs from the original observer",mismatch,conditioning))
     scale=max(np.max(abs(b)),1e-30)
     err=np.max(abs(predicted-b))/scale
     val=ring.spectrum(S.legacy.components(D.V[ix]+dv,D.U[ix]+du))
     actual=np.column_stack((predicted[:,:3],dv,du))
     per_point=np.max(np.abs(actual-b),axis=1)
-    return C,dict(rows=len(rows),pointwise_target_errors=per_point.tolist(),pointwise_relative_Gram=val.tolist(),rank=int(np.sum(resolvable)),max_relative_interp_error=float(err),
+    return C,dict(conditioning=conditioning,rows=len(rows),pointwise_target_errors=per_point.tolist(),pointwise_relative_Gram=val.tolist(),rank=int(np.sum(resolvable)),max_relative_interp_error=float(err),
                   measured_polar_tangent_errors=float(val.max()),largest_position_change=float(np.max(abs(predicted[:,:3]))),
                   estimate=np.max(abs(C)).item(),independent_jacobian_difference=float(mismatch))
 
@@ -167,12 +187,13 @@ def real_directions(D,q,sel,key):
 
 
 
-def fixture():
+def fixture(near_right=False):
     br=S.module("3f95_short_bridge");L=1.23;n=192;m=24;basis=R.desc(m)
     D=NS()
     F=NS(W=np.zeros((n-1,len(basis))),cap=1.,nw=n,desc=basis,br=br,meta={"window":[0.,1.]})
     D.F=F
     t=np.array([T0,T0,.35636798336798337,.359375,.005741772151898734,.805,.891,.978])
+    if near_right:t[5:]=[.965,.999713,1.-2.**-25]
     u=np.array([PH[0],PH[1],3.7204433082753194,.631123717940594,.4616501,.12,.37,.68])
     def coords(t,u):
         f=np.sin(np.pi*t)**3;df=3*np.pi*np.sin(np.pi*t)**2*np.cos(np.pi*t)/L
@@ -198,6 +219,13 @@ def fixture():
     worst=0.;source=np.zeros_like(F.W)
     for key,ix in (("left",np.arange(5)),("right",np.arange(5,8))):
         C,data=position(D,ix,key,3.,42.)
+        if near_right and key=="right":
+            check=data["conditioning"]
+            if check["regularizer"]<=0 or check["coefficient_max"]>4e-4 or data["independent_jacobian_difference"]>1e-11:
+                raise ArithmeticError(("Near-rim interpolation trust and tangent fixture failed",data))
+            S.emit("actual-near-clamp-polar-interpolation-fixture",**check,independent_difference=data["independent_jacobian_difference"],
+                   target_residual=data["measured_polar_tangent_errors"])
+            return
         if data["measured_polar_tangent_errors"]>2e-8 or data["largest_position_change"]>2e-10:
             raise ArithmeticError(("Full marked polar recovery failed",key,data))
         worst=max(worst,data["measured_polar_tangent_errors"]);source+=C
@@ -235,7 +263,7 @@ if __name__=="__main__":
     p.add_argument("--fixture",action="store_true")
     o=p.parse_args()
     if o.fixture:
-        fixture()
+        fixture();fixture(near_right=True)
         raise SystemExit(0)
     if not(o.manifest and o.work and o.out):p.error("The current actual marked complete manifest and outputs are required")
     fixture()
