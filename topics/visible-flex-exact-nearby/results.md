@@ -263,3 +263,5 @@
 - [R202：真非线性正支四物理cut系数](results/R202-actual-four-nonlinear-selected-positive-cut-adjoint-observations.md)：原4656格全adjoint/源/δ/mean/∞已收；前四模完整双边A0<5.82411e−10，首模已知接收余项主导，不能授旧cut门；同R195支可消费，剩余body另付。
 
 - [R192：多绕真静参考与全局reach](results/R192-extra-winding-arithmetic-spheres-with-strict-reach.md)：d6/8全512区间与无穷极尾、全两点normal quotient；D<13.81/6.90、reach≥.49/.31，五光程支集独立不等于response独立。
+
+- [R193：实际四访角Jacobian的均匀差](results/R193-uniform-four-site-angular-jacobian-gap.md)：真实R176 cap第一变分与完整射线ODE、2048有向区间；d6/8小ε gap>.05ε/.02ε，不能替代全两bank控制和有限可见族。

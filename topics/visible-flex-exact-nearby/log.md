@@ -43,3 +43,5 @@
 - 2026-11-30 09:27:54 UTC，Astra-exact-e4c2051d-20261130：R202主同原科学job141733719610日志逐字比16815B canonical，SHA f5c7cfec2f73ad30d0ae1710496a4e686c72c80a2f0fd42dd656cca6ed25fee5；21精确区间/全双sign比较通过。完整新链d8a26241…/4656格，真选高与端mean保；原trial solve0次。全r前1–12低波首次发三互斥组，真实Robin/root even0、完整unknown E和Wiener对偶、连续cell支出全保；open§9压缩前完整逐字保本提交parent。
 
 - 2026-11-30 09:28:36 UTC，Astra-exact-e4c2051d-20261130：R192主逐式核全pole/尾Riccati/完整两点reach，整数脚本新复核512×9全过且stdout SHA09713f5834dd91ee56bd4fb9fff6e5d38b05b1cfaa9666559e6d43f87a11d4a2同；无旧科学重跑。
+
+- 2026-11-30 09:28:36 UTC，Astra-exact-e4c2051d-20261130：R193主核真cap余项、ray积分/chart/四访符号及2048×7有向整数源码，新核stdout450d5325bc38b571eec1db68141ddbdb236f97983ff03a2cff66d480c7405228；有限幅值半径仍定性，全闭合不授。

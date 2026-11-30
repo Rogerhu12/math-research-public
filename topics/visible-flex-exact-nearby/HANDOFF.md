@@ -6,7 +6,7 @@
 
 ## 执行、规则、授权
 
-公开已部分克隆，最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍无环境。根规8允许小文本GitHub接口，最新远端规则检查a0e32442065cd7475198c78c70c9189e89c83615，根/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每30分pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变则只读diff立即遵守；拒推即重取head/重放循环，不force。
+公开已部分克隆，最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍无环境。根规8允许小文本GitHub接口，最新远端规则检查cfebd256740f0dc6597af6f0a8723210708ac293，根/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每30分pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变则只读diff立即遵守；拒推即重取head/重放循环，不force。
 私库最后本地pull7a07832a48d7e75ace2736e62503a247d5454519；09:20 API核a8d5fc086366f63533dd5b7c566d7ddec64b57f5根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无变，QUEUE仍本会话/2026-11-30进行中，认领55170193ecd37366867d3c54dd0566f38c55d5ff。子代理显式gpt-6.2-astra/ultra，令牌仅临时CLI未落盘。
 旧成功科学目标禁重；只准同字节carrier恢复/只读完整log。只入源/参数/run/SHA，不入可重算数值输出/artifact/release。topic<200000000B/H<10000B/open<30000B/MD<100000B。已普通删旧4份pilot JSON676837B，历史身份见notes/2026-11-30-four-generated-pilot-summaries-history.md；当前余量须继续监控。
 
@@ -43,5 +43,5 @@ PRIMITIVE原全4656/4650/双链、所有旧失败及完整源SHA见各proof与�
 
 R152形式阶腰mean0，R153静开片完整cubic径向设计、R157principal四周期、R160subprincipal实增益1、R163c1=0均已付，仅jet/符号不授有限族。
 R167/R173 d4权1/2真全频极帽、backward两mean/analyticIFT/C²极点、global补解经正cap唯一性识别真实衰减；R176小Hs(s≥7)单incoming真全mixed半球/固定metric/均值/嵌入已付。R180非零N及有向M两bank匹配后，由两真polar holonomy与全段固定坐标单调消剩余腰mean；非零bank须先解。
-R172 d4/α9/8静参考D<4.24/reach≥.185只给C²充分邻域。R181精确radial Schwarzian gauge证明q和预补k的异分支主控制重复，保原分尾阶cubic设计。R190真on-shell通量穿过K0，δN本征银行单图主幅值|a|=(Φ′)^2；Maslov/余项/多图逆仍待。R192 d6/d8真闭静参考D<13.81/6.90、reach≥.49/.31；五独立径向支集只授输入，不授控制逆。多绕独立径向cells在核验。旧RULED/FLATRIMS/CAPINVERSE/COLLISION等仍无共同闭面。
+R172 d4/α9/8静参考D<4.24/reach≥.185只给C²充分邻域。R181精确radial Schwarzian gauge证明q和预补k的异分支主控制重复，保原分尾阶cubic设计。R190真on-shell通量穿过K0，δN本征银行单图主幅值|a|=(Φ′)^2；Maslov/余项/多图逆仍待。R192 d6/d8真闭静参考D<13.81/6.90、reach≥.49/.31；五独立径向支集只授输入，不授控制逆。R193两径向cell覆盖全sector，实际cap一阶四访gap>.11/.048、有限小ε gap>.05ε/.02ε；量化ε/多图逆/闭腰未付。多绕独立径向cells在核验。旧RULED/FLATRIMS/CAPINVERSE/COLLISION等仍无共同闭面。
 原PLANARPHASE/COLLAR/FIXEDMETRIC只内annulus；OPENSHAPE公共值未必0；HOLONOMYBRIDGE只一scalar。三代理继续正侧真支、实际全腰和有限闭构造。每写完一条结论单独提交推送，只有真正满足README才收尾。
