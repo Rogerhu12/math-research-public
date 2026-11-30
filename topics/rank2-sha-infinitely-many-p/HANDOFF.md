@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用；01:09两库实际pull、01:18至01:38各条发表前两库重试仍报No usable execution environment，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 4aa47bc133f512dc0a69ebd54d1d172820881702；私库 47704cf41e00cb944e71ba707fb0f9865f3a6c08；2026-11-30 01:46:07 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 a88b03941a0dcbbd4a9978190a5eed2fb8f16dcd；私库 4902915991064d9a9a09d28f969a3fb946ce569e；2026-11-30 01:50:19 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -53,3 +53,6 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源SH
 
 
 [R1084双真实截面与jet](results/R1084-two-actual-ideal-sections-and-finite-steinberg-jet.md)已根全文逐式审发表：全pb群环消相位、正确389新旗、旧Kummer augmentation与底B-trivial独立、canonical nilpotent jet均核。全迹非零继续。
+
+
+[R1082固定7型compact图](results/R1082-fixed-inert-seven-type-and-compact-frobenius-graph.md)已根全文核：真K₁49移格、六维D线/U无不变、两boundary项与product唯一compact代表全付。正号c可先加c≡11 mod7；原射线字段unram7已回(U11)核。仍保整体Frr²互逆标量。

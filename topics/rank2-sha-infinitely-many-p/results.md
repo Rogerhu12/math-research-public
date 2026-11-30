@@ -278,3 +278,6 @@
 
 
 **R1084：双真实ideal截面与原有限Steinberg jet已证明**：DSS′U_b≡hDY_b modp^b，两个任意完整截面的误差均为原N_BNU_b=0；逐项必须是真复合同源。Minkowski度≤4p/π²可含389，但目标旗按原𝔑重建。首层可同时杀所有旧父且保潜在原Z₀信号，完整h_K和等于规范nilpotent有限Steinberg一阶jet；未证明整和非零。 [完整证明](results/R1084-two-actual-ideal-sections-and-finite-steinberg-jet.md)。
+
+
+**R1082：固定惰7型给真compact图已证明**：相容p≡5 mod7且49∤mp+1保7∥d；可先固定正号c并加c≡11 mod7。g=diag(7,1)真移K₁49到D线，有限六维cuspidal型无U不变，整杀全部cusp invariants/coinvariants；Hc¹→H¹及product Hc²→H²整同构，原Frobenius/tame图有唯一compact代表。全张量保两腿互逆标量，未给全图非零。 [完整证明](results/R1082-fixed-inert-seven-type-and-compact-frobenius-graph.md)。
