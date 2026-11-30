@@ -305,3 +305,5 @@
 - [Run139原始终态和八个完整接受场](../notes/2026-11-30-run139-signed-parent-spectral-official-terminal.json)。
 
 - [R1143](R1143-a-physical-correction-restores-both-conformal-equations-and-the-complete-held-circle-flux-on-the-doubled-curved-return.md) 小相两共形方程与整握圈通量的同场真实修复。
+
+- [R1142](R1142-a-physical-normal-correction-prescribes-the-two-dimensional-residual-and-a-generic-marking-admits-a-strict-whole-maximum-decrease.md) 二维真实物理余量处方与generic前态完整最大值下降。
