@@ -1,7 +1,8 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "science": "6af8507bf4077a6e80ae4ab51af053fbc9c1cf07",
-  "workflow": "20e4602944d29fa10eb80a318bfcf0f64a71a2e0",
-  "purpose": "Compute a positive directed eigenvalue bound of the entire h24 initial bridge metric over its exact radial pieces and all angular sectors. Bind both reflected collars and disks, shortened arms and complete true initial material source. No harmonic solver or ancestral LP.",
-  "utc": "2026-11-30 07:17:27 UTC"
+  "science": "de965bd95f3edf0eb2d768db1f6c5b5f9f7404b2",
+  "workflow": "82e415b4f57d647bdaaa8d7dc85b9e9b2d612a94",
+  "previous": "46372591814/141692652185",
+  "purpose": "Authenticate old and new arm formula bytes separately and certify full bridge metric rank on one explicit AVX2-class numerical reference. Hash the actual inputs and report whether they equal f7; do not transfer proof between differing inputs.",
+  "utc": "2026-11-30 07:22:37 UTC"
 }
