@@ -236,3 +236,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：同一原 h 的四个完整种数包与真实 wild 群环单位（2026-11-30）
 
 同一 627 进程上，θ33、θ57 及各乘 θ−4 的四个全 Picard 周期同时为原物理 p 单位。真实 p、3 分歧理想给完整四端点 Hadamard 评估，行列式 ±16∏Pθ 为单位，未选择单个类或删除有限标记。实际 conductor-p order 的类群核是 F_p，全部 p 个二端孩子的球迹精确为 −h 原顶点；因此完整群环元素的增广为 −Pθ，是 Z_p[F_p] 的单位，所有真实 wild 角色特化都为单位。原加权 middle 的额外比较仍待证明。 [完整证明](results/R1082-four-complete-genus-packets-and-actual-wild-group-ring-units.md)。
+
+### R1082：原 p³ 全整双支代数与完整周期的本原对偶（2026-11-30）
+
+实际平移对应 N 在饱和 old 商模 p 上给长 p−1 的单 Jordan 链，完整 new 格由完美计数对偶同样成为单变量整代数 R 的自由秩一模。两条 Eisenstein 物理支的整闭包沿 O′/p 按 N 坐标粘合，导子恰为 pO′²。固定 L₀ 的完整单位周期非零于 socle，因此生成整个 R 对偶；原 L 周期比遂是一个整元素 H_L，其一次系数模 p 恰为原 far 首格除以固定单位。该系数仍待非零或 bad 强迫消失的真正全局比较，未以局部代数代主结论。 [完整证明](results/R1082-integral-two-branch-algebra-and-primitive-complete-period-dual.md)。
