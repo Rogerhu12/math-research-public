@@ -277,3 +277,5 @@
 - [R194：全真实负转折的分数阶增益](results/R194-fractional-negative-turning-layer-gain.md)：G=I+bσy精确消外层logΛ项，逐频θ与全drift/primitive/mean保；root H^-5/6⊕H^-7/6、任意插入H^-5/6⊕H^-1，数值常数另付。
 
 - [R197：全正体真实独立均值](results/R197-actual-independent-moving-mean-throughout-the-positive-body.md)：4656格两端真mean、非线性全未知field、连续径向sup全收；全mean<6.667889e−9、mean双重支出<3.595993e−5，未消非均值body门。
+
+- [R206：高natural两带的真投影低尾接收](results/R206-projected-strong-low-tail-of-the-high-natural-bands.md)：对原非紧Laurent tail的同一显式HS majorant换strong物理权，第一带<1.715329067、第二<.617242262，含∞共<2.347571329；无两个upper相减和科学重跑。
