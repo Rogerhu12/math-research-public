@@ -577,3 +577,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [闭体单谐与固定材料生成元的精确刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)：完整C²证明，任意闭定向拓扑；不排当前高谐波或非交换变率，也不量化有限误差。
 
 B11真实非恒首弧后继：scripts/r940b_continue_the_accepted_full_sphere_quadratic_motion_with_independent_spatial_keyframes.py；官档15421001792，固定g*，2/4段真实独立空间帧、整时Gram和新136角实测。
+
+[固定一个全局材料坐标的路径刚性与定性正隙](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)：完整C²及低正则证明；非数值1e−6障碍，完整XYZ路线仍开。

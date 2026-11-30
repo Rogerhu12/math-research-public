@@ -178,6 +178,8 @@ R938两支多轮源直接接U20官档15415966457/047e667b…：原U保原三点�
 
 [单谐与固定材料角速度的精确刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)：闭C²浸入的C+A cosβ+B sinβ同g路径，以及dF_t=exp(t[w(p)]×)dX且各时空间闭合的固定材料生成元，只能整体刚体。弱Codazzi与紧致性覆盖任意闭定向拓扑。当前非线性材料相移/环境复合及真实非交换多率未被此排除；不声称1e−6定量隙，不重做本类。
 
+[固定一个材料Cartesian坐标的全闭路径刚性](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)：精确C²同g路径只剩全刚体；F0嵌入、固定曲率帽与正宏幅时，闭测度/低正则紧致性给定性Gram正隙，不给1e−6值。保持旧y的平面层构造可作几何种，完整求解必须允许y随材料变；不同片不同方向、一般XYZ未排。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
