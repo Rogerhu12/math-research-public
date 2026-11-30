@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／u=β=0整面原D首一四次与完整mean首一二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-original-quartic-and-monic-mean-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-original-quartic-and-monic-mean-quadratic.md)：先由原PD的单位身份付α，再以实际r=z/α、k=2nr−3d恢复α/z；真ND−dPD给k首一四次，完整第三mean给b首一二次（头−2nRz）。全12来源与同m保留，按实际分母先清再首一除法；c=0、2n+1=0与全部判别式零面都保。5d8dead4/12181B/SHA54480fc8，0程序，不宣整面空/模恒秩。
+
 - **FIRST登记／u=α=0整图十二原来源与完整β二次代数** — [r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542-input.md](notes/r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542.py)：3900/3903原D节点付2n+1、原线性头ℓ付b，先形成实际G/全mean/五节点等12原式，再返24列，固定276小行列式带标签QQ[n]gcd只剥已付支持，全部原源乘回后才认纯n必要覆盖或单位。e209f877/27318B/SHA8b6ad3a9；输入fa8b66f6/11896B/SHAa84f4a71，仅文件名对齐；登记前0数学执行，仅AST。120s/1GiB/外135含导入定义，一次自动执行待元数据。
 
 - **纯证明／unit211 e2真顶三原系数与完整二次相位恢复** — [R150-appendix-unit211-one-four-double-contact-top-three-original-coefficients-and-whole-quadratic-phase-recovery.md](results/R150-appendix-unit211-one-four-double-contact-top-three-original-coefficients-and-whole-quadratic-phase-recovery.md)：原phase与第二梯度先付a2，再以同一单位U=mτa2(2ζ+1)普通恢复L三系数，完整保z8的L²贡献及Qζ误差；全F/H/第五截面同尺度恢复，剩八原最高系数与整个ζ²+ζ+1二次代数。f7dcb258/10192B/SHAf6563384，0程序，未作16列或固定K展开，二元仅固定基环境。
