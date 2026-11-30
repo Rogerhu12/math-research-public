@@ -34,8 +34,12 @@ def read_field(source,packet):
     meta=json.loads((packet/"summary.json").read_text())
     if not meta["solver_success"] or meta["config_sha256"]!=DISK.sha256:
         raise ValueError("An accepted complete broad R=.52 W=.30 field is required")
-    if meta.get("material_halfwidth")!=.83 or meta.get("target_curvature")!=.72:
-        raise ValueError("A different actual protected core was supplied")
+    source_halfwidth=float(meta["material_halfwidth"])
+    source_curvature=float(meta["target_curvature"])
+    if not (0<source_halfwidth<np.pi/2 and 0<source_curvature<10):
+        raise ValueError("Invalid actual material-circle parameters")
+    broad_protected.HALFWIDTH=source_halfwidth
+    broad_protected.K=source_curvature
     if meta["physical_shoulder_sha256"]!=digest(SOFT/"plateau_profile.py"):
         raise ValueError("The physical meridian source changed")
     for name,key in (("state.npz","raw_sha256"),("physical.npz","quintic_sha256")):

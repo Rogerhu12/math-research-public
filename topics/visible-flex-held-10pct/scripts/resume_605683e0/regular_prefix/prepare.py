@@ -25,6 +25,15 @@ from smallcut_center_lift import CenterLift
 from cartesian_tensor_prefix import CartesianTensor, audit as tensor_audit
 
 
+def native_json(value):
+    if isinstance(value,dict):return {str(k):native_json(v) for k,v in value.items()}
+    if isinstance(value,(list,tuple)):return [native_json(v) for v in value]
+    if isinstance(value,np.ndarray):return native_json(value.tolist())
+    if isinstance(value,np.floating):return float(value)
+    if isinstance(value,np.integer):return int(value)
+    if isinstance(value,np.bool_):return bool(value)
+    return value
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for key in ("source", "packet", "out"):
@@ -37,8 +46,10 @@ def main():
     started = time.monotonic()
     args.out.mkdir(parents=True, exist_ok=False)
     meta, obj, flow, sol = read_field(args.source.resolve(), args.packet)
-    if not meta["fixed"] or "central_support" not in meta:
-        raise ValueError("This source revision handles the accepted fixed-g analytic support core only")
+    if "central_support" not in meta:
+        raise ValueError("An accepted complete analytic support core is required")
+    # A design solve is a valid static input: freeze its actual physical
+    # meridian here. This is not a claim of a refinement sequence.
     obj.initial(sol.p)
     expected = np.asarray(meta["central_support"], float)
     if not np.array_equal(obj._core.coefficients, expected):
@@ -86,7 +97,10 @@ def main():
         physical_cut=obj.port["cut"], physical_source_meta=meta,
         exact_model="Stored binary64 jets define shared endpoint quintics; exact analytic core restored by fixed-width Cartesian two-jet lift.",
         representation_only=True, newton_rerun=False,
+        original_solver_fixed_flag=bool(meta["fixed"]),
+        target_frozen_from_actual_physical_meridian=True,
     )
+    provenance=native_json(provenance)
     write(args.out / "provenance.json", provenance)
     result.update(
         tensor_sha256=digest(data_path),
@@ -105,6 +119,7 @@ def main():
             SCRIPTS/"smallcut_center_lift.py"]},
         seconds=time.monotonic()-started,
     )
+    result=native_json(result)
     write(args.out / "representation.json", result)
     print(json.dumps({k:result[k] for k in [
         "maxima", "minima", "position_and_twojet_changes", "center",

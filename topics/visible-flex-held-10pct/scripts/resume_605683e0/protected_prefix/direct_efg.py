@@ -128,6 +128,14 @@ class Whole:
         essential=np.unique(np.r_[0.,self.end,self.flow.breaks,self.flow.spline.x*self.end,
                                   .5*self.flow.prefix_end,.9*self.flow.prefix_end,.75*self.end,self.lift_start])
         essential=essential[(essential>=0)&(essential<=self.end)]
+        # These are correction-basis knots, not physical metric breakpoints.
+        merged=[float(essential[0])]
+        for x in essential[1:]:
+            if x-merged[-1]<=64*np.spacing(max(1.,abs(float(x)))):
+                if abs(x-self.end)<abs(merged[-1]-self.end):merged[-1]=float(x)
+            else:merged.append(float(x))
+        essential=np.asarray(merged)
+        essential[0]=0.;essential[-1]=self.end
         raw=np.linspace(0,self.end,args.spans+1)
         sep=self.end/args.spans*.18
         raw=raw[np.min(abs(raw[:,None]-essential[None,:]),axis=1)>sep]

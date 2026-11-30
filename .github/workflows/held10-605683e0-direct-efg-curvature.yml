@@ -1,5 +1,5 @@
 name: Held10 direct full metric with actual principal-curvature constraints
-# Full normal and second-derivative variation; hard finite-grid curvature step guard.
+# Full normal and second derivatives; merge only ULP-duplicate correction-basis knots.
 on:
   workflow_dispatch:
   push:

@@ -1,0 +1,105 @@
+name: Held10 actual q151 complete Cartesian shoulder geometry
+# The accepted M20 fixed-metric field has its actual meridian explicitly frozen.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-q151-geometry.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-q151-geometry
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the original pinned native sources
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          files=[]
+          for p in (scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                    scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json'):
+              files.extend(json.loads(p.read_text())['files'])
+          for rev in sorted({r['revision'] for r in files}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
+          for r in files:
+              p=dest/r['target']
+              data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',r['revision']+':'+r['path']])
+              if len(data)!=r['bytes'] or hashlib.sha256(data).hexdigest()!=r['sha256']:
+                  raise ValueError('Different source: '+r['target'])
+              p.parent.mkdir(parents=True,exist_ok=True)
+              if not p.exists():p.write_bytes(data)
+          PY
+      - name: Recover the true fixed q151 M20 joint shoulder and native cap
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15391678210
+          run-id: 46445950602
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/joint
+      - name: Define and read the same full Cartesian two-jet field
+        run: |
+          python - <<'PY'
+          import os,subprocess,sys
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP']);scripts=Path(os.environ['TOPIC'])/'scripts'
+          packet,=(root/'joint').rglob('summary.json')
+          subprocess.run([sys.executable,'-u',str(scripts/'resume_605683e0/regular_prefix/prepare.py'),
+              '--source',str(root/'turn-native/bundle/topics/visible-flexible-closed-surface'),
+              '--packet',str(packet.parent),'--out',str(root/'q151-prefix'),
+              '--max-frequency','127','--angular','1536','--radial','2049'],check=True)
+          PY
+      - name: Preserve the complete Cartesian field before continuous bounds
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: q151-complete-C2-field-${{ github.run_id }}
+          path: ${{ runner.temp }}/q151-prefix
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Enclose the new whole-center and whole-angle shoulder geometry
+        run: |
+          python - <<'PY'
+          import json,os,subprocess,sys
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])/'q151-prefix'
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          row=json.loads((root/'representation.json').read_text())
+          print(json.dumps({'actual_before_continuous':row['maxima'],'minima':row['minima']}),flush=True)
+          subprocess.run([sys.executable,'-u',str(scripts/'resume_605683e0/regular_prefix/interval_geometry.py'),
+            '--data',str(root/'tensor.npz'),'--out',str(root/'geometry.json'),
+            '--include-center','--angular-quadrant','1024','--curvature','3.25',
+            '--support','.32','--diameter','3.01','--witness','.2'],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-continuous-complete-shoulder-${{ github.run_id }}
+          path: ${{ runner.temp }}/q151-prefix
+          if-no-files-found: warn
+          retention-days: 90
