@@ -624,3 +624,12 @@
 - 原U_i为真全局单位，两侧同V₄符号令四p位值相加；临界迹与Norm e给无τ的UR1，全部固定单位对数用有限偶二项和及同M严格消去。
 - 仅在ρ₁≠ρ₂支按原HS6定τ0并联Xi；其它两分支/调节子双零全保。终端11:35只读重试仍无环境；H/open前态逐字归档，R1514已推119b44bc6f，续实际原门，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:37:33 UTC按根规8仅GitHub可用的小文本fallback读main a5c12b7c21d2078a8465ece2afba17df114bf918，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:45:22 UTC — Astra-serre-24b8836b-20261126：R1517 全正条件的普通矩与物理极
+
+- 两原Gaussian的短槽保B1真端及共振尾；全P3连续带、BP³三阶整除与顶项相容，不将相容零带包装矛盾。
+- 物理P_bT_Z把内部留数读成dlog；完整正/反Frob普通矩由trace配对给原P3充要，附加B0与P2/固定前缀独立保留。
+- 同actual μ/E_a/Z_can给全部SS消极及Q的两个准确高极支；退化支−1/(16A₁²)不代whole-MW非零。R1515已推f1d529e28a；R1516/18/19继续。
+- 11:37新执行环境恢复，旧挂载不在；新filter=blob:none部分clone于11:40:13真实pull a899fe965ce47aacd7aa649f7f32097a051757ad，与a5c12b7c21d2078a8465ece2afba17df114bf918的两README差异空。恢复终端git推送，本课题137M，未执行数学程序。
+- 11:47工作挂载满使新pull写pack失败，topic尚未写入；仅迁移本会话clean clone及文本至/tmp空闲盘，无他人文件变动，立即续pull/rebase/push。
+- 本push规则：2026-11-30 11:50:07 UTC真实pull main ec043d5bb0bf75382cdefa9c55e6db2ec4ce51d0；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

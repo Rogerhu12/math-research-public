@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **完整正Cartier的有符号普通矩与实际Miller极（已证明等价式）**：[R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
+
 - **共轭半点逆Norm与固定单位的无τ主互反式（已证明必要式）**：[R1515](results/R1515-original-conjugate-half-norm-reciprocity-and-fixed-unit-regulators.md)两个共轭逆Norm包各下降H₂上p外未歧角色；与原真单位U_i在四p位同符号相乘，主互反无τ假设给ρ₁{Φ(S)+KΛ+M/t²}=ρ₂{Φ(S)^p+KΛ+M/t²}。ρ₁≠ρ₂时原行迫τ0，联Xi(A)得无未知第二位的短式；相等非零及两者全零另保，未证四点排空。
 
 - **原平方Frobenius的全仿射整坐标与椭圆第二位（已证明必要式）**：[R1514](results/R1514-original-square-Frobenius-coordinate-and-elliptic-second-digit.md)原[-p]在Z/p²仿射开集给真正Xi=(X∘[-p]−X^(p²))/p；3p²整截只一共振，由同六挠点校准。全函数B/Frob下降压为C Xi=−2WY^(p²)−H(X)^p+原常数X^(p²)，Fp点又有短D(J)式。原τ0准确等价D₁+2L₁=Xi(A)，联原两反迹行得不除斜率的乘积条件；未证四指定点统一互斥。

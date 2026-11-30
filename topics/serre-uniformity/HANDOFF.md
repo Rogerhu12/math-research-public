@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：a5c12b7c21d2078a8465ece2afba17df114bf918**（2026-11-30 11:37:33 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，2026-11-30 10:53:21 UTC**，在公开Actions run46404138318/job141797941757执行；部分filter=blob:none、仅检出两README、差异空。最后本地pull仍为b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7/10:04:36，终端恢复仍须本地pull。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：ec043d5bb0bf75382cdefa9c55e6db2ec4ce51d0**（2026-11-30 11:50:07 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **ec043d5bb0bf75382cdefa9c55e6db2ec4ce51d0，2026-11-30 11:50:07 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。终端重试仍无环境；serre-rules-sync公开只读workflow已真实partial clone/pull成功，继续按至多一小时的间隔发新baseline请求。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
+CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不在，已新clone filter=blob:none、depth1、非cone仅根README及本课题，11:40真实pull成功；课题137M<200MB；11:47工作挂载满，仅将本会话clone/文本移至/tmp空闲盘后续真实pull。历史Actions真pull为c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae/10:53:21，run46404138318/job141797941757。环境失效期间根规8小文本API检查从未冒称pull，恢复后已转回终端；非FF立即pull --rebase并再推，循环至成功，不force。root独占本课题main，代理只给未引用blob。PAT只CLI；数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
 [本轮完整H前态](handoff-archive-2026-11-30-before-zero-digit-conjugate-reciprocity.md)、[完整open前态](open-archive-2026-11-30-before-zero-digit-conjugate-reciprocity.md)逐字保存全部已读规程、原公式、来源、运行 pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为入口。
 
@@ -23,6 +23,8 @@ R1510原R+V逆Norm包以ωε_d降至固定K反圆分线，dp圆分单位和临�
 R1501/03/05的两个真实𝔡扭参考、全坏位、v₂(C_T)=2、非零L值与RubinTh10.8惰性p已付；固定有理F̃_i的挠值是真全局单位，完整原始点轨与[-p]分布给域Norm。R1490/94/96/99的三临界、同δ、实际Norm和J_p=1−S_p(A)沿前态。四指定整数不是任意第二位，全部F₂0/τ0/c₀0保；全域式同立仍待排。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
 
 R1513第二个完整高Cartier同构为rem_BP(X^(2a−1)T_Z((θ+a)R)^p)，含B0；三角Hermite传原低块，完整余核列J=−3T_A(1/t)/P(1/t)。同Z_can的全局Lamé强迫、O处U^p补偿、两个原Gaussian的指定S±已定。Q的p槽是可零的零槽；单个d_R unit不代四行矛盾。
 
@@ -50,4 +52,4 @@ O2/O3保全good-mask、真实CM α/同源尺度、低forcing、Euler/Bernoulli�
 
 ## 接续
 
-R1510 daaba5ef6d、R1512 cda9f31fec、R1511 f6c0323687、R1513 e42047bd0b、R1514 119b44bc6f已推；R1515本条登记。root/O1续整个positive与P2/前缀；O2续三斜率全零与原三同源；global续全Gbar对实际Ω/η列和整格。R1516/17在推进。O0–O6全OPEN，继续，不等阶段回复。
+R1510 daaba5ef6d、R1512 cda9f31fec、R1511 f6c0323687、R1513 e42047bd0b、R1514 119b44bc6f已推；R1515已推f1d529e28a。root/O1续整个positive与P2/前缀；O2续三斜率全零与原三同源；global续全Gbar对实际Ω/η列和整格。R1517本条登记，R1516/18/19在推进。O0–O6全OPEN，继续，不等阶段回复。
