@@ -176,7 +176,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 [ε初弯的新固定g](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)明确换输入：ε=1/4096，保同一个gε，初D<2.696，解析材料幅≥.824/独立δE>0；全部原弱g误差只在du²，尚缺全壳同g/reach。[逐标截面刚性与同一有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)排精确刚截面类，四XYZ释放此限制。P38端校准、三段128Gauss的同一位置/六迹，解析误差2π³⁹/39!，binary实际另测。七件22sweep/1150秒直接求全壳，无旧数组/接受数继承；原λ4两U独立。
 
-[单谐与固定材料角速度的精确刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)：闭C²浸入的C+A cosβ+B sinβ同g路径，以及dF_t=exp(t[w(p)]×)dX且各时空间闭合的固定材料生成元，只能整体刚体。弱Codazzi与紧致性覆盖任意闭定向拓扑。当前非线性材料相移/环境复合及真实非交换多率未被此排除；不声称1e−6定量隙，不重做本类。
+[单谐与固定材料角速度的精确刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)：闭C²浸入的C+A cosβ+B sinβ同g路径，以及dF_t=exp(t[w(p)]×)dX且各时空间闭合的固定材料生成元，只能整体刚体。弱Codazzi与紧致性覆盖任意闭定向拓扑。追加固定g、五完整材料面reach≥cD及宏幅固定的定性Gram正隙：管体积防D塌缩，复用已证曲率紧性，五相二次谐波恒等；无1e−6数值。当前非线性相移/环境复合及非交换多率未排，不重做本类。
 
 [固定一个材料Cartesian坐标的全闭路径刚性](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)：精确C²同g路径只剩全刚体；F0嵌入、固定曲率帽与正宏幅时，闭测度/低正则紧致性给定性Gram正隙，不给1e−6值。保持旧y的平面层构造可作几何种，完整求解必须允许y随材料变；不同片不同方向、一般XYZ未排。
 
