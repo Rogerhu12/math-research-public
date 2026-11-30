@@ -134,3 +134,5 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 - R1198真预弯新g所有材料路short、完整径/mixed/四带/两帽exact及reach≥1.10；当前像整体面积floor>.15，需改完整曲角实体，不能只重标。
 
 - R1200旧指定腰端姿被真空间geodesic厚弦不等式排；新同g完整非刚腰/两动帽/整1.09管仍有帽间路径floor>.36，需改同场实体而非补旧标号。
+
+- R1197/152冻结独立R1193 g，放开整个非握及实际F0；全Chebyshev常数项与C² ambient/样条空间，真实fixed-g/原全stage精化。位置norm进完整有限凸oracle与真候选filter；目标Gauss/面积相对g而非当前F0。尚无新数值，所有整.1D/全g与持续精化仍需实付。

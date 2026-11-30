@@ -57,3 +57,5 @@
 - **[R1198](R1198-a-finitely-precurved-inward-waist-makes-every-material-path-short-on-a-thick-macroscopic-shell-with-four-exact-axial-panels.md)**：R1198一次新g由真预弯凹腰固定，r_t≤r0使每条材料路径非扩张，完整径/mixed与四整个平带及两帽/returns exact；同场reach≥1.10/D0<10.76/held>2.24/闭握>4.42/E3。唯全角行未付，整体面积下降>42、A0<270排当前像任标号eps≤.15。完整6860B显式源同刊，尚未运行。
 
 - **[R1200](R1200-a-space-geodesic-obstruction-at-the-inward-waist-and-a-new-short-closed-field-with-a-nonrigid-complete-waist-and-two-moving-disks.md)**：R1200用真空间geodesic曲率弦不等式排R1198原指定quarter端姿的R=.92厚填充，非仅平面障碍。另同g新闭short场有真实非刚全腰圈和两弯曲完整帽、全混合收缩与小固定δ整1.09管/held>2.32/握>2.8/E3；帽间真实路线少>2.2使当前像任保marks重标eps>.36，整g未付。
+
+- **[R1197](R1197-a-whole-sphere-Cartesian-solve-on-the-independent-six-packet-metric-with-free-initial-position.md)**：独立六包fixed g与自由整个F0，闭握C²全场、完整稀疏Gram/位置范数谱恢复，明确全量原预算及未付连续条件。
