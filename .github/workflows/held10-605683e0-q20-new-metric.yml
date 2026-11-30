@@ -1,11 +1,11 @@
-name: Held10 develop the complete locked R295 q151 M20 regular disk
+name: Held10 continue the accepted full M2 annulus with positive-domain Newton
 on:
   push:
     paths:
       - .github/workflows/held10-605683e0-q20-new-metric.yml
   workflow_dispatch:
 concurrency:
-  group: held10-q151-whole-actual-disk
+  group: held10-fixed-twofold-guarded-annulus
   cancel-in-progress: false
 permissions:
   contents: read
@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 350
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 490f2a5a897238caac36885e6f07144d5fa20560
+      RULES_READ: cf866288a86e1a157174ca437119f160780d56e6
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -32,20 +32,56 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          run-id: '46445950602'
-          artifact-ids: '15391678210'
+          run-id: '46445785360'
+          artifact-ids: '15391722567'
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/joint
-      - name: Bind source rules and develop actual disk
+          path: ${{ runner.temp }}/linear
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: '46446456179'
+          artifact-ids: '15392085663'
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/restart
+      - name: Read the exact original full-domain Newton source and current rules
         run: |
+          rev=46fe93d4bb708fdfb7935e91b8141ea77586f0d2
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$rev"
+          git show "$rev:topics/visible-flexible-closed-surface/repro/source-root/topics/large-amplitude-twist-flex/scripts/f6curve_domain_newton.py" > "$RUNNER_TEMP/domain.py"
           git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
           git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
           python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-          python -u "$TOPIC/scripts/resume_605683e0/q20/regular_locked_cartesian.py" --joint "$RUNNER_TEMP/joint" --out "$RUNNER_TEMP/whole-cap"
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20sdk" @actions/artifact@2.3.2
+      - name: Solve all represented nonlinear radial and angular equations
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'), cp=require('node:child_process'), path=require('node:path');
+            const tmp=process.env.RUNNER_TEMP,out=path.join(tmp,'annular');
+            const client=new(require(path.join(tmp,'q20sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const child=cp.spawn('python',['-u',path.join(process.env.TOPIC,'scripts/resume_605683e0/q20/twofold_floquet_annulus.py'),'--seed',path.join(tmp,'linear'),'--out',out,'--restart',path.join(tmp,'restart/full-annulus.npz'),'--domain-newton',path.join(tmp,'domain.py')],{stdio:'inherit'});
+            const done=new Promise((resolve,reject)=>{child.once('exit',resolve);child.once('error',reject)});
+            const sent=new Set();let rules=Date.now();
+            async function save(){
+              if(!fs.existsSync(out))return;
+              for(const d of fs.readdirSync(out).filter(k=>k.startsWith('trial-')).sort()){
+                const p=path.join(out,d);
+                if(sent.has(d)||!fs.existsSync(path.join(p,'ready')))continue;
+                await client.uploadArtifact('twofold-annulus-'+d+'-'+context.runId,fs.readdirSync(p).map(f=>path.join(p,f)),p,{retentionDays:14});
+                sent.add(d);
+              }
+            }
+            while(child.exitCode===null&&child.signalCode===null){
+              await save();
+              if(Date.now()-rules>50*60*1000){rules=Date.now();for(const a of [['fetch','--no-tags','--depth=1','--filter=blob:none','origin','main'],['diff','--exit-code','HEAD','FETCH_HEAD','--','README.md',process.env.TOPIC+'/README.md']]){
+                if(cp.spawnSync('git',a,{stdio:'inherit'}).status){child.kill();throw Error('Author rules changed');}}}
+              await Promise.race([done,new Promise(r=>setTimeout(r,3000))]);
+            }
+            await save();if(await done!==0)throw Error('Whole physical annulus failed');
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: q151-M20-physical-cap-${{ github.run_id }}
-          path: ${{ runner.temp }}/whole-cap
+          name: twofold-annulus-chronology-${{ github.run_id }}
+          path: ${{ runner.temp }}/annular/history.json
           retention-days: 14

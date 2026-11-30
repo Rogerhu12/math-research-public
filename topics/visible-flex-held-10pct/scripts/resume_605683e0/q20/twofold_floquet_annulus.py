@@ -26,6 +26,11 @@ class Annulus(PhysicalAnnulus):
             self.P0=np.r_[n['jets']['meanSlopeCorrection'],n['jets']['slope']]/self.wi
             self.J0=self.ri*np.vstack([J[48],J[:24]])
         self.cache={}
+    def point(self,t,y):
+        try:return super().point(t,y)
+        except ValueError as err:
+            if str(err)!='Annular positive projection lost':raise
+            raise FloatingPointError(str(err)) from err
     def background(self,t):
         # solve_bvp evaluates fixed meshes repeatedly, including their midpoints.
         from hashlib import blake2b
@@ -56,7 +61,13 @@ class Annulus(PhysicalAnnulus):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('seed','out'):p.add_argument('--'+k,type=Path,required=True)
-    p.add_argument('--packet',type=Path);p.add_argument('--restart',type=Path);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+    p.add_argument('--domain-newton',type=Path);p.add_argument('--packet',type=Path);p.add_argument('--restart',type=Path);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+    guard=None
+    if a.domain_newton:
+        import importlib.util
+        if digest(a.domain_newton)!='6cb269210e609e1f49c20004be0ce3f9f68e43e47ab57eaf16bb9e56fa3be654':raise ValueError('Different full-domain Newton')
+        sp=importlib.util.spec_from_file_location('real_annular_domain',a.domain_newton);mod=importlib.util.module_from_spec(sp);sp.loader.exec_module(mod)
+        guard=mod.install()
     rec=json.loads((a.seed/'return.json').read_bytes());file=a.seed/'linear-whole-field.npz';assert digest(file)==rec['field_sha']
     with np.load(file) as v:d={k:v[k] for k in v}
     packet=None
@@ -77,7 +88,7 @@ def main():
         with np.load(a.restart) as old:
             assert old['source'].item()==rec['field_sha']
             accepted=(float(old['scale']),old['x'].copy(),old['y'].copy())
-        queue=[(1.,2e-6),(1.,1e-8)]
+        start=accepted[0];queue=[(start,min(1e-5,2e-5)),*[(v,1e-5) for v in (.21,.22,.25,.3,.4,.55,.7,.85,1.) if v>start],(1.,1e-6),(1.,1e-8)]
     for i in range(1,45):
         if not queue:break
         scale,tol=queue.pop(0);model.scale=check.scale=scale
@@ -98,6 +109,7 @@ def main():
             passed=bool(sol.success and row['rms']<=tol and row['audit1024']['bc']<=min(1e-10,tol/100) and row['audit1024']['min_D']>0)
         except (ValueError,FloatingPointError,np.linalg.LinAlgError,RuntimeError) as exc:
             passed=False;row['error']=repr(exc)
+        if guard is not None:row['newton']=guard.copy()
         row['accepted']=passed
         write(folder/'return.json',row);(folder/'ready').write_text(rec['field_sha']+'\n')
         history.append(row);write(a.out/'history.json',history)
