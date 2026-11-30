@@ -151,3 +151,32 @@ $$
 These formulas supply the preceding true physical chain rule from one field. Smooth clamped radial splines with periodic angular modes can represent both components of $v_\sigma$. A fitted approximate harmonic direction can choose its coefficients without turning an unproved discrete harmonic gradient into a regularity theorem. The exact flow remains a valid registration even if that choice gives no metric improvement.
 
 Composing such a flow with the hard-collar-preserving chart retains the image identity above. Finite integration error and interpolation derivatives belong to the actual numerical registration and must be measured or bounded; they are not removed by the exact-flow theorem. All three relative Gram entries, the same frozen material identity, and the requested refinement remain necessary. No numerical scientific evaluation is claimed in this proof.
+
+## 7. Use an already computed harmonic field as a finite direction
+
+The current massless boundary solver already produces a constant-boundary harmonic trial. Its first stored column is the zero-boundary correction to $x=(y-y_0)/(y_1-y_0)$. The adapter [r937_saved_harmonic_potential_and_clamped_material_flow.py](../scripts/r937_saved_harmonic_potential_and_clamped_material_flow.py) reads that column and its original radial and angular nodes. It does not solve another stiffness system or replay the old spatial evaluations.
+
+Fit a smooth potential $U(x,p)=x+x(1-x)P(x,p)$, where $P$ is a finite Bernstein–Fourier field, to those nodal values. This is a direction proposal, not a certified harmonic solution. Let $w$ be a nonnegative smooth clamping factor, identically zero on the two complete protected collars. For fixed $a>0$ and $\epsilon>0$ take, in the dimensionless coordinates,
+$$
+ v=-\frac{w(U-x)}{U_x^2+aU_p^2+\epsilon^2}(U_x,aU_p).
+$$
+At zero flow time, with the target label $x$ fixed,
+$$
+ \left.\frac{d}{d\sigma}\frac12
+       \bigl(U(\Psi_\sigma(x,p))-x\bigr)^2\right|_{\sigma=0}
+ =-\frac{w(U-x)^2(U_x^2+aU_p^2)}
+           {U_x^2+aU_p^2+\epsilon^2}\le0 .
+$$
+This explains the proposed direction. It does not prove a finite-time decrease or any decrease of the metric error. The denominator remains positive at fitted critical points. With a fourth-order endpoint-zero clamping polynomial, optionally using two degree-seven transitions and a plateau, the velocity extends as a $C^3$ field by zero and its exact flow is a $C^2$ diffeomorphism fixing the protected open collars. The adapter differentiates this same scalar formula through order two, rescales both coordinate components and derivatives back to $y$, and calls the existing R925 variational right-hand side and physical two-jet push. It does not use the old velocity provider's added unit angular speed.
+
+The seed callback must specify the actual coordinate chart in which those harmonic data were computed. If that is a raw chart, composition with a preceding registration is retained explicitly. Replacing raw labels by fixed-material labels without that composition would test a different metric.
+
+There is also an elementary sufficient global condition for the finite RK4 map used in the adapter. For a globally periodic, radially clamped $C^2$ vector field on the plane, suppose a justified bound $\|Dv\|\le L$ holds everywhere. A step of magnitude $h$ has
+$$
+ \|D\Psi_h^{\rm RK4}-I\|
+ \le |h|L+\frac{(|h|L)^2}{2}
+             +\frac{(|h|L)^3}{6}+\frac{(|h|L)^4}{24}.
+$$
+This follows by differentiating its four stages successively and using the triangle inequality. If the right side is $q<1$, write the map as $I+e$ with $\operatorname{Lip}(e)\le q$. The equation $\xi+e(\xi)=z$ has a unique solution by contraction for every $z$, and the derivative is invertible. Hence that step is a global $C^2$ diffeomorphism. It commutes with angular translation by $2\pi$ and fixes the protected collars, so it descends to the required annulus. Compositions inherit these properties. For example $|h|L\le1/2$ makes the bound $83/128<1$.
+
+The simultaneous first- and second-variation RK4 stages are the derivatives of the same finite map before arithmetic error. Neither an unverified estimate of $L$ nor a positive determinant at finitely many labels supplies this global condition. The implementation reports its finite sampled determinant and retains this distinction; a rigorous numerical realization would also enclose its arithmetic and derivative errors. This sufficient condition is available when useful and is not an additional prerequisite for trying a newly measured candidate.
