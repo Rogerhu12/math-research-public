@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／unit211固定K的活动四次矩阵与全部原pencil恢复** — [R150-appendix-unit211-smooth-one-four-fixed-K-activity-quartic-four-by-five-kernel-and-original-position-atlas.md](results/R150-appendix-unit211-smooth-one-four-fixed-K-activity-quartic-four-by-five-kernel-and-original-position-atlas.md)：R_g四行由K^-1(Yg/Xg)实际移位构成，整核准确是XF/YF落原W_q的四次空间；真(1,4)核恰两元，无nil遗漏。五个最大子式与40个三阶图普通伴随回填，实际无基点反向成立；R_gG=P23 R_Gg连接已成四重M(r)，不重跑K16。固定同一e2位置/两中心/相位而非自由Gram；b256b917/11559B/SHAb74f2f27，0程序。
+
 - **FIRST登记／2+2真实ε+∩ξ0的完整七低原值** — [2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542-input.md)及[完整源码](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542.py)：固定[n1A,p1A,LA,LBN,LBP,LN,FQ]全成，实际x*/整C/D二次及15原＋Xi/J0共17标签，四次有限投影全返。一次QQ(D)[s]七源联合、最终实际分母/全部乘子普通返回，止于未付纯D或完整s-gcd，不开字段尾。9275ecc0/47729B/SHAb59d3213，输入b20926c2/15490B/SHA3bd5331c；0数学预跑，120s/1GiB/135含导入。交换只给ε−y0，另两组合保。
 
 - **纯证明／unit211 e2第二原中心、整相位下降与三阶接触位置式** — [R150-appendix-unit211-one-four-double-contact-second-original-center-phase-descent-and-third-contact-position-model.md](results/R150-appendix-unit211-one-four-double-contact-second-original-center-phase-descent-and-third-contact-position-model.md)：实际四列的完整湮灭模K^-1(f4·H0O1)，第二ν=K^-1(Yf4)以νU真实单位付款dν；相位由同位置整环唯一恢复，QR/KR/JR均给完整原误差。实际quartic pencil由V/H/位置恢复，ν/n逐列反向保true Ajet、∞、H重根与尺度。c43abc1d/11647B/SHA6d8a1b59，0程序，未宣整e2空。
