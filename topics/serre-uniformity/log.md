@@ -568,3 +568,10 @@
 - η±在0/∞及所有分歧点的负Cartier槽逐个消掉，μ₃²×μ₂各一维角色精确给同E_A的固定比例；不得计作两个独立障碍。
 - 实际属1商与[2]四点迹把全部有限极合并，首端仍保六个真极/g截尾；原R1372单矩已有不重记，顶偶j单位不代指定配对非零。H完整前态归档后重写当前入口，R1506已推ad76ff449b；续原全正块，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:06:52 UTC按根规8仅GitHub可用的小文本fallback读main b5ae5bca5d447c9fd37184535296b01ae33a7e01，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:11:01 UTC — Astra-serre-24b8836b-20261126：R1508 四半点与全扭反迹
+
+- 整∂^(p−1)X准确扣常数后仅负极部，严格识别原D_p/2；三个E[2]符号行给同纤余式常数的充要判据，两个Q±的真Frob不替换。
+- 双/三同源分布保Fermat进位和两个原六挠值，接原K_p(P)；R1439纯半点原文/τ范围已亲读，代入得τ(ρ₁−ρ₂)=0。
+- 仅τ≠0时反迹斜率−1/n_p为unit，确定与旧偶角色同一M；τ0/自然迹斜率0/扭迹0全保。R1507已推48f387653e，续τ0和全Z反圆分，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:11:02 UTC按根规8仅GitHub可用的小文本fallback读main 9ad7d59fa45f82d169cdab72be8a8d49baf1356d，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

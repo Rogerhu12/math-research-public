@@ -22,6 +22,8 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 ## O0：原一般p、固定四点与全局门
 
+[R1508](results/R1508-original-three-reciprocal-slopes-on-the-four-half-points.md)真实∂^(p−1)X的整常数归一给Λ(X³)=原D_p(X)/2；三全k斜率同零iffΛ(X³)+X^p mod原D_A为常数，两个Q±及实际双/三同源锁全部常数并接K_p(P)。R1439原纯半点行给τ(ρ₁−ρ₂)=0；τ≠0时反迹斜率准确−1/n_p，唯一M与旧两偶行共享。τ0保四点余式、K_p及完整两扭行，未得统一排除。
+
 [R1505](results/R1505-original-fixed-rational-Coleman-units-on-the-two-twisted-curves.md)固定𝔡挠点的h≤27多项式D_T=E+r_iZO₁给原E_i/K₀上的真实有理F̃_i，首导u_i/θ。其每个非零p^n挠值在全部有限位均为全局单位；支撑及O归一严格付坏2/3/d，不靠modp范数。第一逆标签投影恰原W/2；奇深槽全由Newton有限递推和不变时间读取。精确[-p]分布及原始点完整局部轨给整塔域Norm，不把范数相容代原ℓ|Z的非分裂。
 
 [R1503](results/R1503-fixed-half-point-twists-nonzero-central-values-and-global-reciprocal-packets.md)真twist导子2𝔡及原E₁*有限和给L(ψ̄_i,1)/Ω_i=−ε̄(b₀)r_iC_T/(4f)∈K₀×，非零由二处赋值纸证。RubinTh10.8在惰性p仍适用，充分大p的自然类群分量消失；真实D_i单位格一重数和浅层锁全球h_i(b)=W_T(θ_i b)。每个ℓ|Z的FR4与自然行共用v₀/S，保原p/π和全挠包；尚未排这些实际全球式同立。
