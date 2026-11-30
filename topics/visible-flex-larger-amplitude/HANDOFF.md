@@ -46,7 +46,7 @@ root于2026-11-30T06:15:20.846141+00:00在公共Actions临时partial sparse clon
 
 - **138已终。** 原984eff5/run46359284378/job141650536700、science2774/exit1，05:49:38Z failure；谱前实重建B族9a75/2d9/758而非原A族97d/fda/f834。0谱分离/步长/新几何，非算法无下降。原整身份/时间/预算/PID与首数组分歧见[终态](notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json)、[首差](notes/2026-11-30-run137-run138-first-actual-production-divergence.json)，不归咎未测CPU库。
 <!--run138-original-rule-reads--> Run138 46359284378/1 双README实读 2026-11-30T05:24:02Z@6022794f40233d95f82dd8ed94d8637c21c65c9f
-<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull a6b2c9ae8ef6bc0fc323ac8fc4fe56d728678857
 
 - **139已备。** [完整8件源/请求](computations/run139-exact-parent-spectral-minimax-request.json)，原138两科学核不改。6个needs串行宿主+1行政account，最多1正式优化。各槽实生成原collar；仅acd211匹配者同PID/模块/目录接余5件，6上游及4物理身份全合后续原260min、4+4步、8×24轮、5全网/5整几何、256×500 depth2。优化入场即封后槽，原预算无缩；无fixture/指令强开/跨host科学数组。实际run未返，prepared非恢复成功。
 <!--run139-original-rule-reads--> Run139 46365051426/1 双README实读 2026-11-30T06:15:53Z@f7de30e211a972f0b0b784141b13cc447d4e49f4 2026-11-30T06:16:50Z@9ae66e97104db7e190d3964a700c5b355977c797 2026-11-30T06:17:55Z@5724d21f4ec8e50dcb28990e403e20e3b1c2b47f
+<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 0ebc4a1e8d30c112c609eb66154a9022a4a71406
