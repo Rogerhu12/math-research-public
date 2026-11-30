@@ -75,3 +75,5 @@
 - [R1067 有限Poisson关节与刚杆的整闭体幅度和法管](R1067-a-finite-poisson-joint-and-a-rigid-mast-pay-the-held-grip-quotient-and-reach-bounds-with-exact-radial-speed.md)：完整原范围；未声称课题全部标准。
 
 - [R1070 夹端非平面经线的完整正矩坐标](R1070-a-global-positive-moment-chart-for-the-clamped-nonplanar-meridians-and-the-actual-poisson-clock.md)：完整原范围；未声称课题全部标准。
+
+- [R1074 真实刚袖去除旧混合行局部误差下限](R1074-rigid-collar-transport-removes-a-real-mixed-metric-floor-on-the-positive-mast-sphere.md)：完整原范围；未声称课题全部标准。
