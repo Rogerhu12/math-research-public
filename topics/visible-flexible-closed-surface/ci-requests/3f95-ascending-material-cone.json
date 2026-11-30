@@ -1,13 +1,13 @@
 {
-  "kind": "true_tenth_grid",
-  "source": "b7817ac4fad242309607da17298050c048e094ee",
-  "steps": 12,
+  "kind": "actual_31b3_full_sparse_position",
+  "source": "b88d080aff7aa7adc9472c77d1ddfa5db4c8a6dd",
+  "steps": 5,
   "base": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
   "parent": "8333366613f6b9b4ffdd6b7effcf2aafea75a77fb979e1650b071aaefe554dec",
   "coefficient": "4465d6609e10d66ef1934dbfe9658969fa2c43d2ceb707fb4945609913773ea0",
   "recipe": "2026-11-30-3f95-r262-8333-ten-selected-controls.json",
   "recipe_sha256": "d47c1438a2b9aeb9ea4d3979778b0ff0ebc37ab4528d7486163014c764519a6e",
-  "request": "2026-11-30 07:39:20 UTC",
+  "request": "2026-11-30 08:30:26 UTC",
   "guarded_recipe_sha256": "692e7d5dbeaa3d837ec68f9cf8f066530491ba686835831ad8943b124ef73245",
   "guarded_parent": "4878c94e4c2df0f1f878288ef5a27456b15d01c9a5ca1b745a4b3bc3cc6ec637",
   "guarded_coefficient": "666011dd23e95580381c79e2f7c40e9c9b134d0ac76b474db1a7512142d2211f",
@@ -25,5 +25,20 @@
   "chart_saved_parent": "6f55204efd2861dcb7c51451180789177c45dda4a1f7b9f5c47c788a83e0be23",
   "chart_saved_coefficient": "9ecc7722bec424c75a835a8b8d9ca70854a5078a461754ca2515ebd766aacea7",
   "chart_saved_proof": "2a8d8b46c7649f603abb9289cec3def6642473ab42850764fac22d00d0a1306b",
-  "chart_saved_job": 141675880585
+  "chart_saved_job": 141675880585,
+  "exchange_recipe": "2026-11-30-3f95-r262-31b3-twelve-ten-grid-controls.json",
+  "exchange_sha": "0735ff3ca9e4c21a7c32ffaeee11cdde86a4751fd477674120db162e70415feb",
+  "exchange_parent": "31b34f347273c8d3e2ba9f523ee547c59f9eb705637734a5d266acf2d6e49034",
+  "exchange_coefficient": "4f61977ea8808b6fe609ac2b9c3d9ea9713ea7b9e7143538590213ebd1d6bf51",
+  "additional_parent_radials": [
+    0.8203125,
+    0.8734899475524476,
+    0.8794642857142857,
+    0.8765524475524475,
+    0.43242528735632185,
+    0.6877412587412587,
+    0.9245135135135135
+  ],
+  "check_31b": true,
+  "repeat_parent_angular": false
 }
