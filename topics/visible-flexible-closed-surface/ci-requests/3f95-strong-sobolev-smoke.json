@@ -1,6 +1,8 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "a4d5114a25a558531fb99173cce40f139b0754ab",
-  "workflow": "5861dfb9bf6423626471d9ebcf82c8a8c9380df9",
-  "purpose": "Full-circle projected physical Jacobian, radial non-diagonal SPD metric and clamped seam test; explicit design then fixed-metric refinement"
+  "kind": "actual-odd-Hessian-six-jet-and-conditioned-polar-fixtures",
+  "science": "d66ede7639eca1bcb024a155675efa959a69d46d",
+  "workflow": "984ab42095442c320a101de9b4ccc288bbc9880d",
+  "nonce": "2026-11-30T08:45:00Z",
+  "scope": "New operators only; no re-generation of any prior physical field"
 }
