@@ -74,6 +74,8 @@
 
 [R132](results/R132-q20-continuous-isometric-annular-family.md)把原q20满幅切口提升为同一g、全部t的连续角精确等距嵌入环领，曲率<2.75，环领两端全E(3)刚体商Hausdorff>.00245。共同正宽存在但未量化，不能继承到深处退化圈；原固定前缀二jet、完整深尾/帽与整面10%仍须真付。
 
+[R133](results/R133-q20-actual-prefix-exact-collar-splice.md)已付原q20满幅实际前缀到R132准确短领的完整Cartesian两jet，原g误差<1.376e−7、K<8.001。仍只有正宽存在、非全t前缀；下一是实际深尾跨特征表示/全深BVP和封帽，不能再把终切口局部拼接当未付而重做。
+
 ## O3. 冻结最终g再精化
 
 [原设计DN的M48/M64固定g频率入口](notes/2026-11-30-605683e0-gauge-fixed-frequency.md)已准备并核原高模端口及真实F/J；须先有目标G=.1422的全非线性设计DN通过，不能以当前线性端口前缀冒父锚。

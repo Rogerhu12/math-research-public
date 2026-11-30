@@ -191,3 +191,7 @@ GitHub REST workflow_dispatch明确返回403 `Resource not accessible by persona
 ## 2026-11-30 07:54 UTC — 新完整尾的raw节点计数修复及实际前缀域返回
 
 新cone-full run46376693206/job141705776091在首次F/J之前报9≠73：原raw节点只记8物理cell边界，新1152段准确rawNode=[0,144,…,1152]，不是每旧物理子段一个。现在严格核此九项序列，全部1153×48态/55344原方程不变，从未有的首完整低幅F/J继续，终包15356897021保失败输入。原cone-coupled run46376693197/job141705775973已通过完整58首F/J与真DN并远存响应1/2，但第一BVP抛Frenet域−6.395236e−5，无内层接受；终包15356124344/ZIP a89767a0…已取，下一先区分初始collocation中点与Newton试探，不放松原域门。原q20修补prefix run46376400483仍继续。
+
+## 2026-11-30 07:55 UTC — R133同一真g的实际前缀/准确短领C²接缝
+
+[R133](results/R133-q20-actual-prefix-exact-collar-splice.md)对原完整张量终端三项Cartesian差用整数加权Wiener代数严包，再在真实最后跨度作准确五次两jet修补：位置<2.535e−12、一导<3.899e−8、二导<.000505，整图相对原真g误差<1.376e−7、实际主曲率<8.001、support>.34899。根全文独审Wiener误差传播、残差逆/平方根、Hermite控制列及几何运输；补读TruePrefix固定切口坐标全部源码，统一原rCut/wCut的binary atlas，消除名义/导出端口混用。原宽未量化的准确短领可缩短拼入，整个开放环带嵌入和完整像旋转距离仍保持；没有推成全t固定前缀、闭帽或完成。小回执SHA eaeed4cd…保全部严格分数。
