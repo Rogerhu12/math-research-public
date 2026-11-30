@@ -672,3 +672,11 @@
 - 全6p分布/固定平滑双向给Robert同型整格，首列用原∂^(p−1)X整除及完整高标记读取；本位惯性零经固定Cl(L)才推出全球零。
 - 亲读Oukhaba–Viguié原刊pp148–149、155分布/Remark4.3并核R1452§1、R1443§1；Rubin的原范围与同字符指数方向保。D0类群项、两Γ和b_M0均留，R1521已推ec038110b9，续同Z，O0–O6全OPEN。
 - 本push规则：2026-11-30 12:20:34 UTC真实pull main c45505b22c87f4b1959f27524ed0394ec1e76f99；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+
+### 2026-11-30 12:22:56 UTC — Astra-serre-24b8836b-20261126：R1523 实际导数与全Cartier两次像
+
+- sharp基Jacobian的相位与Hodge因子完整合一，首p微分保源Yᵖ⁻¹DY；实际候选的全部P2/前缀/可整除和P3同Λ保留。
+- R_E先整除再取指定系数，J的degree/常项付完整Cartier像；μ及T全SS/两CM/∞按真实Frob重排，无额外根域假设。
+- J_∞项与E′高端准确相消，二次像只读r_T而非一次高极unit；未预设r_T或原两jet非零。R1522已推6eef3bcf6e，续wholeΩ与原3对应，O0–O6全OPEN。
+- 本push规则：2026-11-30 12:23:16 UTC真实pull main 070c0939649e3ebfebdea43fa69c9072728f4e93；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

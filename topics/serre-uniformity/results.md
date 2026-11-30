@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际商首p函数的导数与完整两次Cartier像（已证明）**：[R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。
+
 - **原正一权Robert包、普通类群反射与三原像调节子（已证明双向判据）**：[R1522](results/R1522-original-weight-one-Robert-unit-reflection-and-three-preimage-regulator.md)原三原像D≠0 iff普通Cl(L′)/p的Std⊗ε₀ω型消失，D0时重数一；反射先付逆角色、p赋值及真单位首log。全6p Robert分布与固定平滑unit给同型整格：固定A正一权包非零 iff D≠0 iff原p首列不恒定。非零支接Mordell包的同标签比例，保两Γ及b_M0；D0不删原虚单位类群项。
 
 - **实际商作用于原CM插值的首p函数与全标记主部（已证明等价式）**：[R1521](results/R1521-original-actual-quotient-first-p-cochain-of-the-CM-interpolant.md)同一原Y施actual sharp商所得y₁/H_Yᵖ完整含R_E、γ与立方根补偿；P3恰等价减χZ_can后全部SS和−Q主部消去，独立整提升。Q的真最高极p²+p+1系数γ²/(κP₀²)固定为unit，O恰p−1极；这与R1517构造函数区分，未以两端非零代完整原门不相容。

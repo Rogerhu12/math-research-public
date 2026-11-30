@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：c45505b22c87f4b1959f27524ed0394ec1e76f99**（2026-11-30 12:20:34 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **c45505b22c87f4b1959f27524ed0394ec1e76f99，2026-11-30 12:20:34 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：070c0939649e3ebfebdea43fa69c9072728f4e93**（2026-11-30 12:23:16 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **070c0939649e3ebfebdea43fa69c9072728f4e93，2026-11-30 12:23:16 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不在，已新clone filter=blob:none、depth1、非cone仅根README及本课题，11:40真实pull成功；课题137M<200MB；11:47工作挂载满，仅将本会话clone/文本移至/tmp空闲盘后续真实pull。历史Actions真pull为c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae/10:53:21，run46404138318/job141797941757。环境失效期间根规8小文本API检查从未冒称pull，恢复后已转回终端；非FF立即pull --rebase并再推，循环至成功，不force。root独占本课题main，代理只给未引用blob。PAT只CLI；数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -23,6 +23,8 @@ R1515 两共轭逆Norm包与真单位的四p位互反给无τ的UR1；ρ₁≠ρ
 R1510 原逆Norm包沿同Weil标记锁δΓ=−πC并与固定K反圆分线成确切比例；ρ0则全球pth，ρ非零不代指定ℓ|Z不分裂。R1501/03/05 两真𝔡扭参考、坏位、非零L值、Rubin惰性p范围及完整挠点Norm已付，未排所有原包同立。一般D/U、n/B无界，四M_d不代全部无CM曲线。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。
 
 [R1521](results/R1521-original-actual-quotient-first-p-cochain-of-the-CM-interpolant.md)同一原Y施actual sharp商所得y₁/H_Yᵖ完整含R_E、γ与立方根补偿；P3恰等价减χZ_can后全部SS和−Q主部消去，独立整提升。Q的真最高极p²+p+1系数γ²/(κP₀²)固定为unit，O恰p−1极；这与R1517构造函数区分，未以两端非零代完整原门不相容。
 
@@ -54,4 +56,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521 ec038110b9已推，R1522本条登记。global+O1继续R1520的实际DI及weighted原共链；O1的R1523全Cartier、O2的R1524同Z Tate及R1526变化权、O1的R1525实际3对应在推进。O0–O6全OPEN，继续原全门，不等阶段回复。
+R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521 ec038110b9已推，R1522 6eef3bcf6e已推，R1523本条登记。global+O1继续R1520的实际DI及weighted原共链；O1继续全Cartier后的原条件、O2的R1524同Z Tate及R1526变化权、O1的R1525实际3对应在推进。O0–O6全OPEN，继续原全门，不等阶段回复。
