@@ -232,8 +232,14 @@ def main():
             refresh=False;rebuild+=1
         mat,rhs=constraints(meshes,c,dirs,obs,base,inv,bounds)
         n=dirs.shape[-1]
-        result=linprog(np.r_[np.zeros(n),1.],A_ub=mat,b_ub=rhs,
-                       bounds=[(-trust,trust)]*n+[(0.,None)],method="highs")
+        if os.environ.get("ASTRA_TORUS_QUADRATIC_EXCHANGE")=="1":
+            if not o.common_inward or os.environ.get("ASTRA_TORUS_MEASURE_POLICY")!="observe":
+                raise ValueError("The common normalized physical exchange needs the seven-grid diagnostic branch")
+            exchange=module("3f95_short_toroidal_quadratic_exchange")
+            result=exchange.solve(meshes,c,dirs,obs,mat,rhs,trust,emit)
+        else:
+            result=linprog(np.r_[np.zeros(n),1.],A_ub=mat,b_ub=rhs,
+                           bounds=[(-trust,trust)]*n+[(0.,None)],method="highs")
         if not result.success:raise ArithmeticError(("Zero-position feasible LP failed",result.message))
         delta=np.einsum("rcd,d->rc",dirs,result.x[:n],optimize=True)
         chosen=None
