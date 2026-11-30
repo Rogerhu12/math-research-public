@@ -37,13 +37,15 @@ def main(args):
     anchors=B.anchors(args.seventeen,train.n)
     schedule=sorted(set(range(0,65,4))|set(range(20,45)))
     w=B.weight(audit);worst=np.zeros(4);same_count=0;target="original R407 48 native phases"
-    prev=None;ends=[];identities=[]
+    prev=None;ends=[];identities=[];recombined_gap=0.
     for k in schedule:
         t=np.linspace(0.,np.pi,65)[k]
         if k%4==0:
-            c=anchors[k//4]
+            c=N.between(first,t)+N.between(extra,t)
+            known=N.sha(c)==events[k]["actual"]
+            if not known:raise ArithmeticError(("unchanged 65-phase input identity",k,N.sha(c),events[k]["actual"]))
+            recombined_gap=max(recombined_gap,float(np.max(np.abs(c-anchors[k//4]))))
             js,pose=N.read_fields(t,[audit])
-            known=True
         else:
             ev=events[k]
             c=N.between(first,t)+N.between(extra,t)
@@ -84,7 +86,7 @@ def main(args):
     (a,ai),(b,af)=ends;gap=ai-af
     held=(.70960-a[1])*np.sin(gap)-2.*.228056473465*np.sin(gap/2)**2+a[2]*np.cos(gap)-b[2]
     print(json.dumps(dict(stage="whole_nonuniform_real_positions",target=target,sha=identities,
-        number=len(schedule),historical=same_count,spatial=[len(audit.x),len(audit.y)],subdivision=args.divisions,
+        number=len(schedule),historical=same_count,recombined_anchor_gap=recombined_gap,spatial=[len(audit.x),len(audit.y)],subdivision=args.divisions,
         sample_gram=float(worst[0]),sample_K=float(worst[1]),all_time_at_spatial_sites=float(worst[2]),
         grip_jet=float(worst[3]),held=held)),flush=True)
 
