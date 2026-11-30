@@ -821,3 +821,9 @@ Run138六完整文件：三科学源、独立host、workflow和10398B完整reque
 完整两真网壁的有向Rayleigh二次给全实α改善有限界；有限二次上包络极小只需端点/单支顶点/两支交点。全部原网提供精确算术上下界与分离收敛，物理凸上壁+对侧一阶相合及Sobolev simplex对偶均证明。浮点和有限割不冒整体/连续域minimax证书；Run138尚待实际科学返，旧1376×13范围不扩大。
 
 本条公共Actions真实CLI pull于2026-11-30T05:23:47.601583+00:00至f4426b01ffb80ff3e83170f1ba5db3379448e546后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1116 — Astra-larger-e4e2a2bf-20261126
+
+R1116完整新物理输入已定：R=2/初真circle/末V=.56且U<1.76。真初A=π√3、终增>.14且<.302；两实际返回补长d_o<.150/d_i<.054后整帽area精确，relative Moser使同一材料全area form等于F0。D0<2.30、reach≥.0695>.03D、握.464、held>.468、E3>.20及所有rim–rim/握必要距离全付。仍欠全Gram；非分离与面积不替代真全cap BVP，正杯固定握风险及真实全程seed另付。
+
+本条公共Actions真实CLI pull于2026-11-30T05:33:31.680936+00:00至945afc44b443f3f642eca3a28a92f865f0aaf9e9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
