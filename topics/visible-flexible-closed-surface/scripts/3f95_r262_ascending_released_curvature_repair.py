@@ -256,6 +256,36 @@ def run(o):
         source.emit("actual_initial_dense_latitudes",target=tail.nested.TARGET,base=BASE,field=history[-1]["field"],
                     observation=dense,shape=[len(latitude["t"]),len(latitude["u"])])
         history[-1]["dense_latitudes"]=dense
+        if o.latitude_recipe is not None:
+            if not o.latitude_sha or quad.digest(o.latitude_recipe)!=o.latitude_sha:
+                raise ValueError("Different low-dimensional latitude displacement recipe")
+            lr=json.loads(o.latitude_recipe.read_bytes())
+            if (lr["scheme"]!="ascending-latitude-displacement-controls-v1" or lr["target"]!=tail.nested.TARGET or
+                lr["base"]!=BASE or lr["parent"]!=history[-1]["field"] or lr["coefficient"]!=history[-1]["coefficient"] or
+                lr["previous_recipe"]!=quad.digest(o.append_recipe) or not lr["controls"]):
+                raise ValueError("The fixed material target or true incoming position differs")
+            for saved in lr["controls"]:
+                if (saved["step"]!=len(history) or saved["parent"]!=history[-1]["field"] or
+                    saved["choice"]!="latitude16-affine"):
+                    raise ValueError("Incomplete marked-latitude lineage")
+                jets=[fixed.physical(m,x) for m in models]
+                windows,_=tail.compact.interior_supports(fixed,models,jets,obs,SPACE[0],end=1)
+                chosen=list(tail.candidate_directions(models,jets,obs,windows,selected="overlay-16-rms22"))
+                if len(chosen)!=1:raise ArithmeticError("Original full physical RMS seed is absent")
+                all_models=models+[latitude];all_jets=jets+[fixed.physical(latitude,x)]
+                d,_=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,obs+[dense],guard,
+                                    fixed.physical(guard,x),CAP,chosen[0][1],controls(),relief,recorded=saved)
+                _,alpha,x,fresh=tail.exact_control_trial(all_models,x,all_jets,obs+[dense],d,saved["line"])
+                obs,dense=fresh[:-1],fresh[-1]
+                g=fixed.observation(guard,fixed.physical(guard,x))
+                if not shape(g):raise ArithmeticError("The original dense terminal curvature reserve differs")
+                row=save(len(history),x,history[-1]["field"],saved["choice"],alpha,obs,g)
+                identity(row,saved)
+                row["dense_latitudes"]=dense
+                history.append(row)
+            replayed=len(history)-1
+            source.emit("all_original_latitude_coordinates_replayed",count=len(lr["controls"]),recipe=quad.digest(o.latitude_recipe),
+                        field=history[-1]["field"],coefficient=history[-1]["coefficient"],observation=dense)
     for step in range(1+replayed,1+replayed+o.steps):
         old=obs
         jets=[fixed.physical(m,x) for m in models]
@@ -305,5 +335,7 @@ if __name__=="__main__":
     p.add_argument("--append-recipe",type=Path)
     p.add_argument("--append-sha")
     p.add_argument("--latitude-cone",action="store_true")
+    p.add_argument("--latitude-recipe",type=Path)
+    p.add_argument("--latitude-sha")
     p.add_argument("--steps",type=int,default=4)
     run(p.parse_args())
