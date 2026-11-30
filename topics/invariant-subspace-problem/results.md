@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通恢复／整个 J0 边界与首一 PB 三次** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)。P0/J0/Delta全差保真实D自由，K和chi仅依x，P2恢复仿射V；只除c,y,B,R2,3x−2，PB对D真首一三次，N2/mean度≤2。保x/chi/D等零面与自由二次，未称J0空，0数学执行。
+
 - **纯原恢复／Gamma 非零的三参数模型与两个低次真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md)。不反x的x/gamma/D完整恢复保全部P0/Delta/奇偶/P2差；真实PB/NB/EB组合对K线性且带准确f/P1误差，完整N2平方系数保cDelta/(pA)并给D度≤3。未付新头、未称空，0数学执行。
 
 - **实际 FIRST 完整返回／整 Gamma0 的普通 C58 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md)。run46407488773/job141809498242/1，0.264770063s、exit0，14记录全成；全15真实Quad/八固定来源及全部实际DEN回返D64，剥仅已付K6后保整C58原重数。不是Gamma0空；无本次失败尾，后继须独立整C58输入。

@@ -1,0 +1,32 @@
+{
+  "number": 4034,
+  "message": "ISP 4034: recover the entire J-zero boundary with monic original PB cubic",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-J0-monic-PB-4034-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-J0-monic-PB-4034-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4032 Γ0仅整C58必要；4033 Γ非零原三参数，4034整J0原两参数/PB首一三次；4016/4020 t,v−p付/Δ入I；4028同y原27/六mean，4030 HB二jet/S；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029/4031/4032整Γ0仅C58普通必要覆盖，14记录全成且无失败尾；新全部字段/原重数FIRST静态准备。4033一般Γ非零x/γ/D、真LB/N2低次源已成。现[4034整个J0边界的原两参数与首一PB三次](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)保完整P0/J0/Δ差，旧两头cover付Γ、真Δ恢复K=BH4/(2yR2)且D自由，χ=−2J3/(yR2)只依x；真实P2/3恢复V仿射D，Q3/5x−4头未倒。系数环仅反c,y,B,R2,3x−2，无x/g/χ/D逆。全部15/八真来源保，PB真首一三次，N2和三mean D度≤2，其它P/N≤3；整J0仍未称空。J0/χ0十阶常数adj纯排除根已核待推；其余分拆与普通ISP开放，所有旧资源尾冻结。"
+    ]
+  ],
+  "indexEntry": "- **纯普通恢复／整个 J0 边界与首一 PB 三次** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)。P0/J0/Delta全差保真实D自由，K和chi仅依x，P2恢复仿射V；只除c,y,B,R2,3x−2，PB对D真首一三次，N2/mean度≤2。保x/chi/D等零面与自由二次，未称J0空，0数学执行。",
+  "logLines": [
+    "4034纯稿653560e9ec8a8ad5de58227378e047949e311f86/8837B/375拆行/SHA256ccd73030bf2a97a3f437c7e4f26b88975e791e29f994bf820f6c84062cc406aa根全文核；0程序/导入/试跑。",
+    "根从P0/J0定义重推四坐标完整误差、Γ−c²R2=9c²J0+2gf与v−p=c(3x−2)+2J0；已刊两头cover和4016/4020实际普通排除分别付Γ与v−p，不迁一般单头。",
+    "真Δ保2pAJ0D；根逐式核Ho/Lo、H4四次全系数及H4+cgR2=4cJ3，恢复K=BH4/(2yR2)、χ=−2J3/(yR2)，D自由。独立由真实e/k/j/M/s推E_D/c²=−Q3、E_K/c²=−(5x−4)、常数P5全部五次系数与等价未展开式。",
+    "PB的w²校正仅D≤2故真实三次头1；完整N2平方及Delta误差给D≤2，三mean亦≤2，八源全部保。只用c,y,B,R2,3x−2旧支持，未倒x/chi/D/新头；没有新FIRST或整J0空性结论。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md",
+      "blob": "653560e9ec8a8ad5de58227378e047949e311f86",
+      "sha256": "ccd73030bf2a97a3f437c7e4f26b88975e791e29f994bf820f6c84062cc406aa"
+    }
+  ]
+}

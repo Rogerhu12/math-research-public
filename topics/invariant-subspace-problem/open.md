@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-Gamma-nonzero-recovery-4033-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-J0-monic-PB-4034-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四θ真值、4026全27二次D、4027全θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ与真B切向后，现[4030真实B二jet与marked根判别式单位](results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md)从同K真实Q/U及自极一jet付H′(B)，真φQ″单位；完整covariant二jet给ΛφZ2+2bflz(2b+1)α²∈I，故整个b=−1/2面闭且2b+1、α付，未倒2b−1。原exacte2的H(R)及Y(Z)差单位来源逐条核，首一H的另一marked根S=−h1−B与A/B/C/Z/R全分离，H与同根三次判别式只在本HB图付。未称HBx0整图空；同K/S及真实位置式继续，Γ0首次输入全根审。其余分拆/交层nil开放，3971等旧尾冻，普通ISP未完成。
-2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029整Γ0恢复、4031/4032唯一FIRST正常0.264770063s得到整C58普通必要覆盖，14记录全成，未知58次因子全重数保，新全部字段/原重数FIRST仅静态准备。现[4033一般Γ非零三参数原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-gamma-nonzero-three-parameter-original-recovery-B-linear-source-and-full-Nsecond-coefficient.md)以γ=Γ/c²给完整f差，真Δ恢复K仿射D、真实P2/3恢复V仿射D；只反cγPγAγLγ，x/y/g/R2/J0/D零面全保。实际PB/NB/EB全迹给线性K普通组合LB，保f/P1误差且不付其头；完整N2平方系数为Rhat+cΔ/(pA)，故D度≤3。全部15、七零/八源及自由t²V保，不称Γ非零空。整J0恢复/χ0纯后继根已核待逐条推；旧资源尾冻结，其它分拆及普通ISP开放。
+2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029/4031/4032整Γ0仅C58普通必要覆盖，14记录全成且无失败尾；新全部字段/原重数FIRST静态准备。4033一般Γ非零x/γ/D、真LB/N2低次源已成。现[4034整个J0边界的原两参数与首一PB三次](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)保完整P0/J0/Δ差，旧两头cover付Γ、真Δ恢复K=BH4/(2yR2)且D自由，χ=−2J3/(yR2)只依x；真实P2/3恢复V仿射D，Q3/5x−4头未倒。系数环仅反c,y,B,R2,3x−2，无x/g/χ/D逆。全部15/八真来源保，PB真首一三次，N2和三mean D度≤2，其它P/N≤3；整J0仍未称空。J0/χ0十阶常数adj纯排除根已核待推；其余分拆与普通ISP开放，所有旧资源尾冻结。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。
