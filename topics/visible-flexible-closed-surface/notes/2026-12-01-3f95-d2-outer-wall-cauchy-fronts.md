@@ -1,0 +1,16 @@
+# Two physical outer-wall continuations from the original twofold R395 shoulders
+
+The fixed metric is the original R395 rotational angular mean on the outer wall. The true meridian arclength from shoulder to equator is approximately 1.509227670763. Its first radial turning point is already at arclength .757340915501. The two actual shoulder archives generated on this runner have SHA-256 `48188f84ff25cf2c8ae73a248fdfb9085a91d7bdbbf1053e9d092aa840f6c2c1` and `85798c82591db86080053a0bf1bc3500ccd35de4bac93d331d73a40c9709234e`, respectively.
+
+Start with each M72 full shoulder at native radius 1.12. The physical position, both first derivatives, and all three second derivatives supply the Cauchy germ. Write \(g=ds^2+f(s)^2du^2\). On a front \(s=\tau+w(\tau)\cos(2u-\phi)\), let \(p=s_\tau,q=s_u\). The coordinate metric is \((p^2,pq,q^2+f^2)\), of determinant \(p^2f^2\). The two Codazzi equations advance the mixed and angular second-form components. Gauss supplies the remaining component. Simultaneously the physical Gauss equations advance the world position and tangent frame. The stored real field is a radial quintic Hermite interpolation of a Fourier correction to the actual inlet two-jet, clamped through second order at its initial seam. The separate exact-torus differentiation test gave Codazzi differences below \(1.82\,10^{-10}\) and frame differences below \(2.0\,10^{-10}\).
+
+| Inlet coefficient | Outermost arclength on the horizontal front | Intrinsic K at the front stop | Independently sampled maximum absolute principal curvature |
+|---|---:|---:|---:|
+| .18 | .19154814 | .54779863 | 41.6811 |
+| .23 | .19659607 | .55813958 | 60333.1 |
+
+For each amplitude two independently tilted fronts used \(w=\pm .23\sin^2(\pi\tau/(2S))\), \(\phi=.70\), where \(S\) is the shoulder-to-equator arclength. Both again reached the numerical normal-curvature floor .008 near arclength .18–.206. Every reported source field was re-evaluated on an independently staggered angular grid with at least one interior point per Hermite span. The smallest final peak metric discrepancy among the three .18 fields was .01013. The .23 fields had larger sampled discrepancies and high-frequency instability. These computations did not produce a closed bounded-curvature candidate. A forward Cauchy scheme in positive intrinsic curvature amplifies angular errors, so the observed growth does not by itself establish a singularity of an exact embedding.
+
+The separate four-label material lemma gives rigorous bounds for the analytic inlet rings. Complete material registration, full normal tube, and closure require the eventual whole physical field. The shooting experiment changes the true inlet latitude to \(a\sin2\xi+b\sin6\xi+c\sin10\xi\), traces moving curvature and spectral tails, and reevaluates shortlisted position fields at independent angular cutoffs.
+
+[Actual Actions run 46525779416](https://github.com/Rogerhu12/math-research-public/actions/runs/46525779416) · [Original arclength and six jets](../scripts/3f95_strong_waist_twofold_outer_arclength.py) · [Oblique Cauchy continuation](../scripts/3f95_strong_waist_twofold_outer_cauchy.py) · [Inlet shooting](../scripts/3f95_strong_waist_twofold_outer_shoot.py)
