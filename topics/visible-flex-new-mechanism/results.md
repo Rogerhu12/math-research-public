@@ -481,3 +481,7 @@
 ## R938：同一个全长输入的三转面联合条件
 
 [完整条件证明](results/R938-three-turning-planes-and-the-transverse-length-budget.md)用三个转动平面、两个真实横框转接区及精确二阶长度预算，给同一个输入的全轴三Gram、开扇E=1和所有跨角两序法球。前提是实际三维端点零点与固定R924材料的严格容量门同时成立；当前尚未授这些前提。公开首算直接读取真实D/D′及全部硬领、以区间3×3导数和闭球收缩判零点，保全部候选与各失败余量；不重算旧五矩门，不将此条件结果冒作全角/闭壳解。
+
+## R937：618非零场与真实1/32接触步的直接接续
+
+原run46321831598的15接受状态与run46326928039的实际1/32增量共同恢复，保留原signed数组，独立复数和中心longdouble核仍用原 $5\cdot10^{-4}$ 门。原失败9×43物理网进入实际约束，全相球和直径以解析相位消元进入LP，再作真全壳有限步检验。另一个公开核仅对这一固定已知输入作全径Bernstein×有向角的混对空间界；它不自动授给未来改形，也不授活动内部reach。源码入口r937_continue_real_contact_and_fold_with_time_eliminated.py及r937_entire_spatial_displacement_and_mixed_reach_for_actual_accepted_shape.py。

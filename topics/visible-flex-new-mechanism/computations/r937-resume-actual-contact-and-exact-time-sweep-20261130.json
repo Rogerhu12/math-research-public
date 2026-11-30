@@ -1,0 +1,73 @@
+{
+  "previous": {
+    "run": 46326928039,
+    "accepted": 0.03125,
+    "source": "actual_unchanged_cartesian/final-physical.npz"
+  },
+  "original": {
+    "run": 46321831598,
+    "accepts": 15
+  },
+  "active": 24,
+  "join_start": 0.785,
+  "levels": [
+    {
+      "grids": [
+        [
+          3,
+          17
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          9,
+          43
+        ]
+      ],
+      "phases": 3,
+      "trust": 0.006,
+      "iterations": 3
+    },
+    {
+      "grids": [
+        [
+          5,
+          23
+        ],
+        [
+          7,
+          35
+        ],
+        [
+          9,
+          43
+        ]
+      ],
+      "phases": 5,
+      "trust": 0.003,
+      "iterations": 4
+    }
+  ],
+  "validation": [
+    [
+      8,
+      37
+    ],
+    [
+      10,
+      47
+    ]
+  ],
+  "scales": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625
+  ],
+  "scope": "All rotations for the finite physical sites of the same Cartesian surface. Original fixed metric, independent signed operands, global motion diameter, both ordered contact signs, principal curvatures and full nonlinear trials. The separate geometric proof covers mixed spatial pairs only under its stated displacement and graph hypotheses. Spaces between moving sites remain unverified."
+}
