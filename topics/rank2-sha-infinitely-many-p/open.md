@@ -527,3 +527,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：完整非对角换参补偿模p⁴共同消失，原读数只剩三个固定临界值的规定组合**：真实Wronskian使D=4λ′/((4−λ²)A²)整，B1=WRA阶3，每引B0/p提高m阶，至3m+1最多损两次p；完整Taylor差∈p后乘P³落p⁴。故Cnorm≡−h0b_pd0/(p²−1)[P³g_(3m)−(3m+1)P²g_(2m)+(3m+1)(m+2)P g_m/2]。保实际phase、b_p、d0；仍待该同一组合在∞p的独立上界。 [完整证明](results/R1082-three-fixed-critical-values-original-trace.md)。
+
+
+**R1084：保原辅助q条件可使真实固定层Hasse边迹的f分量为单位**：SS残数格经J0(389p) torus排原niveau2，得S_(p+1)残f块秩一整lift g_p；BLZ未缩盘整族及Breuil LT给ρ_g〈χ〉^(−(p−1)/2)与ρ_E modp²真实惯性迹差。H¹(GL2(Z/p²),sl2)=0迫差在原kernel全sl2，故保Frob_E=diag(1+p,−1−p)及K/ray仍能任定a_q(g_p)/p，得到e_f(G_q/A)单位。原完整CM/Pic读数识别及所需研究p集无穷性仍未付。 [完整证明](results/R1084-prescribed-unit-original-hasse-edge-trace.md)。
