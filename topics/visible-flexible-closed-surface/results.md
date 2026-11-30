@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R397：六包厚闭球与同一完整度量的首个真实位置精化](results/R397-thick-six-packet-sphere-and-first-real-refinement.md)（已证明）：裸场真点L>8.92110149e−6，真8be后继全域U<8.1624600e−6且自己reach≥.107、D<1.060346368、held>.05376372415、真H与含反射δE>0；后继自身真点仍>5.61196467e−6，继续固定g求解。
+
 - [R396：三个同g真实倾盘后继和两族新厚刚壳](results/R396-three-tilted-descendants-and-two-thick-rigid-domes.md)（已证明）：全域严降c909→3170→39ec末.01934744；独立高顶/外刚壳各自新.1几何及同g严格链，外刚壳末0ce全域U .00128743，均未达容差。
 
 - [R395：固定内壁握区与单非轴外壁的全相位厚闭族](results/R395-single-outer-wall-all-phase-thick-held-family.md)（已证明）：全部相位reach≥.370、D<3.688972、held>.1981264及δE>0，完整同g全域误差<.018918；真实细化后继另付连续证，尚未完成。

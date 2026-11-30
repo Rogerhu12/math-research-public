@@ -1,0 +1,55 @@
+# First true six-packet XYZ child with a strict whole-surface improvement
+
+Session Astra-visible-flex-3f95e8ce-20261129, 2026-11-30 UTC. The bare sphere, its held frame, the quantities $a,p,v,\gamma,U$ and its exact 48-phase $g$ are specified in the [bare Gram proof](2026-11-30-3f95-strong-six-packet-continuous-gram.md) and the [complete geometry proof](2026-11-30-3f95-strong-all-phase-six-packet-inlay.md).
+
+## Exact changed physical surface
+
+The archived source `3f95_root_packet_full_xyz_initial.py` (SHA-256 `f143d2cf2a0eaae4e660de1e12b1bc794dc0e60ba61cc70fc4d5311c2d02e688`) takes two accepted physical steps at 8 longitudinal spans, 24 nominal transverse spans (also cutting at the pulse knots) and four time harmonics. Its input seed SHA is `eca1ff176f56e52f10cba8515ed50aa27113728a834b3ff4239b44c0c6badcfa`. The first position archive has SHA `78625316c2cf33c902287dc54d2fe0f23b3481c61947a6176c1b99d3eb0cb317`; the second, proved here, has SHA `8be00b6c3b331b2a7b2152be92266d35b39ba730da64d0fb2f9f55f01d9f0e8b`. The exact correction is the literal binary control tensor on its literal quintic knot axes, with leading/trailing three zero control rows on both axes and time coefficients $1,\cos kt,\sin kt$. Extend it as zero outside its positive-$x$ taper, and use $\Delta P(-x,y)=\operatorname{diag}(-1,1,1)\Delta P(x,y)$ on the opposite taper. Both native and corrected positions then share the same spatial reflection. Its sign change on the off-diagonal material Gram coefficient is exactly the corresponding change of material frame. The same $g$ and materials apply on both sides and on the entire original shell.
+
+## Whole normalized Gram
+
+Put $V=\Delta P_x$, $W=\Delta P_y$, $A=\int v$. The surrogate for the full corrected residual adds, to the bare second harmonic in the $E$ slot, the matrix with entries
+$$
+2(V_x+a'AV_z)+V\cdot V,\quad
+W_x+V_y+a'AW_z+avV_z+V\cdot W,\quad
+2(W_y+avW_z)+W\cdot W .
+$$
+Here the subscripts on the vector components denote Cartesian axes. This is the true quadratic perturbation, with just the two native linear coefficients replaced by $(1,0,a'A)$ and $(0,1,av)$. Uniform componentwise errors of the native coefficients are bounded by $(d_x,8\sup|Y_a|,8r_{Z1})$ and $(d_y,b_{\max}+\theta^2/2,b_{\max}\theta+\theta^3/6)$, respectively. Exact outward differences of the literal spline control nets, the nonnegative partition of unity, and the sum of the absolute coefficients in time then give total absolute entry remainders at most $7.162565\,10^{-7},5.487208\,10^{-8},1.911602\,10^{-7}$. These include the bare varying remainders and its exact reference average.
+
+The surrogate is a symmetric polynomial matrix of degrees at most $(10,10)$ on every union cell of all exact pulse, taper and stored binary knots. Its time degree is at most eight. For example, $A^2$ has transverse degree ten, and the highest products of two corrected first derivatives have total degree at most ten along either single axis. Each material cell is mapped linearly from $[-1,1]$. To cover it evaluate the rational nodes $\pm(1-z^2)/(1+z^2)$ with $z=j/n,\ 0\le j\le n$. Writing the variable as $\cos h$, the closest grid angle is within $1/n$ because $(2\arctan z)'\le2$. The analogous rational rotations cover the full phase circle. For a degree-$d$ scalar polynomial pulled to the circle, Bernstein's inequality gives $|f''|\le d^2\|f\|_\infty$. The absolute maximum has zero angular derivative; hence the grid maximum is at least $(1-d^2/(2n^2))\|f\|_\infty$. Fix the signed extremizing unit Rayleigh direction before applying this argument, then apply the one-dimensional bounds successively in all three coordinates. The correct factor is their product. On the central region the taper derivatives and the whole correction vanish; the bare remainder bound covers this part directly.
+
+At $n=22$ in space and $n_t=24$ in time the exact norming set has 617 longitudinal, 4489 transverse, and 96 time nodes counting the complete knot union. The largest surrogate spectral norm was $.000005610835132450177$. Python constructs all local nonnegative B-spline weights as rational numbers, all phase nodes and powers by rational rotations, all pulse/taper source moments by rational integration with fixed-point square-root enclosures. Derivative control endpoints use outward products and differences on the binary coefficients. Each resulting control midpoint differs from its exact value by $<10^{-12}$. Taking at most 25 time terms and two convex B-spline blends introduces at most $2.51\,10^{-11}$ error per Cartesian derivative component, including ordinary matrix multiply rounding. For the seed coefficients absolute conversion error is bounded by one ulp at the true magnitudes (the square-root enclosures have width of order $10^{-43}$); the spatial term $(aa''+(a')^2)\mathcal D$ uses $|\mathcal D|<10^{-5}$, $|aa''+(a')^2|<126$. With all correction components $<.003$ and all rational design weights in $[0,1]$, the spectral error of the discrete evaluation is covered by $10^{-9}$. The spatial and temporal multiplier is $1.316845573$. The final upper bound on the true, complete, normalized error is
+$$
+8.162459997\,10^{-6}<8.921101490400970\,10^{-6}
+<\sup\|g^{-1/2}(I_{\rm bare}-g)g^{-1/2}\|_2 .
+$$
+The middle bound uses the actual two native phases at $(.2496,0)$. Peak fitting on the training grids alone would not have furnished this strict comparison.
+
+On the child itself a sharper true lower bound exceeds $5.611964671586533\,10^{-6}$. Use $x=590587/5000000$, $y=16733/2500000$, $(\cos t,\sin t)=(63/65,16/65)$ and the material direction $(1,1/50)$. The independent consumer `3f95_strong_packet_successor_point.py position-02.npz` forms all 48 reference phases using the four repeated half angles from $\pi/3$ to $\pi/48$. It integrates full symmetric packets by midpoint products and a partial packet by integrating the pulse-polynomial Taylor terms, including their nested primitives for $U$ and $U_a$. On each normalized polynomial interval of length at most one the Taylor remainders in derivative order $d=0,1,2$ are bounded by $\theta^9/(9-d)!$ before multiplication by $1+bq$ and its derivatives. Outward coefficient intervals bound both direct and iterated integrals because all integration monomials in the local coordinate are nonnegative. The physical correction and both derivative bases at the rational material point use exact Cox--de Boor fractions on the literal binary knots. The ratio of the true quadratic form residual to its exact frozen target in the stated direction yields the lower bound. The original three finite observers missed this small neighborhood.
+
+## All-phase geometry
+
+The projected map of the two modified rectangles has Jacobian determinant $>.99901752$, using both the native derivative bounds and all components of the corrected first-derivative control nets. The unchanged boundary gives a global graph by the degree-one argument. Write its upward normal as $(-\xi,-\zeta,1)$ divided by its norm. Full bounds for the graph slopes are $|\xi|<.001828568$, $|\zeta|<.043065456$. All projected points stay in $T$ since $|X|<.375,|Y|<.031$.
+
+For the sharp second-form bound, keep the scalar $a v_y+\Delta P_{yy,z}$ together: the fast turning native curvature and the literal spline acceleration are functions of the same position and time. On each common knot cell this scalar has separate spatial degrees at most five. After subdividing each true cell $3\times3$, convert to the tensor Bernstein controls by exact rational inversion of the degree-five evaluation matrix. Bound each control in time by its values at 288 rational circular nodes times $1/(1-4^2/(2\cdot72^2))$. The float transformation uses two matrices of infinity norms $<40$; input interval/control midpoint error is $\le 10^{-12}$ in each time coefficient, spatial spline weights are computed exactly before converting to float, and all raw controls of $\Delta P_{yy}$ have sum of magnitudes $<4$. A discrete padding of $10^{-7}$ covers propagation through both transforms and the nine time terms. The resulting absolute upper is $9.308692434$ over 42 by 306 spatial subrectangles.
+
+Specifically, for $\phi=av$, split
+$$
+H_{yy}=a v_y+\Delta P_{yy,z}+
+ [\lambda(\cos\phi+\zeta\sin\phi)-1]\phi_y+
+ \lambda_y(\sin\phi-\zeta\cos\phi)-\xi(X_{yy}+\Delta P_{yy,x})-\zeta\Delta P_{yy,y}
+$$
+before unit normal normalization. Bound $\zeta-\tan\phi$ using corrected $P_y$ orthogonality; this retains the cancellation $\cos\phi+\tan\phi\sin\phi=\sec\phi$. For $H_{xx},H_{xy}$ the absolute native derivatives from the complete inlay proof plus the correction's own differentiated control bounds suffice. Uniform absolute entries are below $.016062074,.373653885,9.322709583$; both signs of the matrix are dominated by $9.3441023135$ times the identity by the two-dimensional determinant test. From the complete Gram bound $I_{\rm child}\succeq(1-\epsilon)g$, and $g\succeq.9998271086\,\mathrm{Id}$, both principal curvatures are $<1000/107$. The true material surface is everywhere $C^2$ after extension by zero on the exterior.
+
+The support about the original shell center is $>.10992113$. Using the original exterior and its transverse signed-offset proof gives **whole reach at least $.107$**. The new $D<1.060346368$ follows from the bare diameter and twice the control displacement bound. The rigidly held strip remains unchanged on $|x|<.1079999$; thus $\operatorname{diam}H>.21599979$ and the original bottom-plane witness is still $>.05376372415$. For the volume witness at phase zero the bare graph is nonnegative and has $Z\ge w\theta m_1(1-\theta^2/24)/2$ on $|x|<.108$, $w\le |y|\le2w$, with horizontal Jacobian at least $1-\theta^2/2$. The terminal graph is the negative on the same horizontal coordinates. At either phase the graph changes over an area $\le.75\cdot.061$ by at most $\sup|\Delta P_z|+.043(\sup|\Delta P_x|+\sup|\Delta P_y|)$, where these are the three Cartesian component bounds of the displacement itself. The volume difference remains $>7.6603169\,10^{-7}$; compactness gives $\delta_E>0$ including reflections.
+
+## Real meshes and reproduction
+
+Generate the input by the recorded two actual solver steps in [the exact solver replay note](2026-11-30-3f95-root-full-position-solvers-and-actual-fields.md), verify the position SHA, run `3f95_strong_packet_successor_gram.py position-02.npz > gram.json`, then `3f95_strong_packet_successor_geometry.py position-02.npz gram.json` and `3f95_strong_packet_successor_meshes.py position-02.npz out`. Each output is a closed, consistently oriented sphere mesh with 32,386 vertices, 64,768 faces, 207 common grip vertices and 3,238,484 bytes. The initial, middle and terminal digests are respectively
+
+- `5d560fd51320c8952d336db306a5242b01de4613cadf873446d26d5493f08a9f`
+- `22fff7e9c1fb139a277e1a13f018778a3bffe89f02ee4e4b94759612e9481e49`
+- `e72015f7453218bc62fbe888e44db23719915792cb8bd96cfde0155ca9d2f5d4`
+
+This is a strict fixed-input whole-domain descent. The attained upper bound is still above $10^{-6}$.
+
