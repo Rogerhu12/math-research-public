@@ -553,3 +553,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：完整原 winding 对应一个确定的旧椭圆 p 阶坐标（2026-11-30）
 
 四条χ−8加权路径在X₀(32p³)逐对消去边界，是真绝对cycle；两middle箭各自将其送到同一固定E₁负周期sγ₋，s≠0由原E₂中央值给出。原wχ的前两位零使完整eV Dχ落在实际old底ι_p E₁[p]，其中ι_p=(δ₁*+δ₂*)φ*是原饱和包含，故存在唯一T_p∈E₁(R)[p]。全主极化配对把原B_(p−4)非零精确化为e_p(T_p,2sγ₋/p)≠1，即T_p≠0。T_p仍由所有136条原路径决定，尚未证明是某个固定非零整数的约化。 [完整证明](../results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)。
+
+### R1082：原136×4全部路径的交数等于两支完整 Eisenstein 卷积（2026-11-30）
+
+在原投影后，一次与常数核项因原前两位为零而消失。真实crossing的C=8c、c=4pl及0<Uv<y给ab=−4lb/y；完整正负方向及全部原角标合成8倍权重。137∤c给a=χ*ε、b=1*χε的A_p卷积；137|c给必须保留的互换B_p。ℓ共同因子只减一次H_(j−1)，全部Hecke分母壳望远为8H_i。故原B_(p−4)非零精确等价于原三次P的四项组合 (u₀+ℓu₂)H₀+(u₁+2ℓu₃)H₁+u₂H₂+u₃H₃ 非零。固定小壳确零；未建立固定有限Hecke投影，也未证明整个组合无穷p非零。 [完整证明](../results/R1082-exact-transverse-intersections-and-two-eisenstein-convolutions.md)。
