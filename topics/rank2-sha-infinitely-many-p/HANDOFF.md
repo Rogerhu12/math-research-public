@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:40:10 UTC，main 2edba6cf5cb8c6074c556bc32a79e51c7704843f。
-私库：2026-11-30 23:40:14 UTC，main 43254cc26ba3efc271f0fef7f7d8a9dde9c4bdd0。
+公开：2026-11-30 23:40:30 UTC，main 825da1fe34af5a13b424d1b88446aecfd5bb8e9b。
+私库：2026-11-30 23:40:34 UTC，main 0d073957306e159091c8d79a9472f24b2d871b63。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -40,7 +40,7 @@ n=p同一适深导子上，原整个w在旧标降一层成全usual，全部faith
 
 真实单/双/三分裂圈的整导数生成整个relaxed群环模，三保护槽精确交替矩阵[[0,0,y],[0,0,x],[-y,-x,0]]保留。原完整反向投影=y·unit·e；一般早行ann指数j，j≤1才给残余反向usual。新整深结论使用同一真实多标签松弛图、全部局部条件和有限加法群环顶系数，n=p新选导子给j=0；原选择始终Wsmall同场，不追溯替换旧导子。
 
-rank-two负分歧核与transvection正usual核不可混；单循环p^a全WC核=Z/p^v⊕Z/p^(a−v)，小M/K全usual核=Z/p²X1⊕Z/pX2。原U的τ=res e非零usual且在M存活；j=0时它是原div的p²限制。Ω有限补项不可删。设d为基域可除余秩、g=dim S_K[p]、r为原标记数，真全平面给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K、I^p Sha(U)=0。所有混合C有同一WC源L及完整CT配对；两pure源的真实交叉秩δ给dim(pS_U)[p]=d+2g+2δ、dim S_U[p]=2pr−3d−2g−2δ。
+rank-two负分歧核与transvection正usual核不可混；单循环p^a全WC核=Z/p^v⊕Z/p^(a−v)，小M/K全usual核=Z/p²X1⊕Z/pX2。原U的τ=res e非零usual且在M存活；j=0时它是原div的p²限制。Ω有限补项不可删。设d为基域可除余秩、g=dim S_K[p]、r为原标记数，真全平面给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K、I^p Sha(U)=0。所有混合C有同一WC源L及完整CT配对；两pure源的真实交叉秩δ给dim(pS_U)[p]=d+2g+2δ、dim S_U[p]=2pr−3d−2g−2δ。 新全strict群及整深提升给原U上xyα usual即原p^b精度为真point；双整norm饱和只花一位。先定B≥exp_p(S_K)+2再选U，xy杀整个usual Sha(U)[p∞]。当前继续寻找与此实际消子不相容的具名usual来源，或付新三标签整点格；非仅换名同一局部门。
 
 ## 其它未闭输入
 
@@ -61,3 +61,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 - 已证[specified-old-positive-p2](results/R1084-two-usual-order-p-squared-classes-and-the-exact-tester-norm.md)：同一原U上两条正usual p²类满足pΘ=res b′，在旧两块对真P/Q有指定相反partial charges；纯轴最高循环差有限非零，但实际residual顶属于NtTq、整个点格、紧v0及原保护类，冻结后没有额外独立Frobenius自由。
 
 - 已证[plane-strict-integral-depth](results/R1084-strict-selmer-through-each-prescribed-integral-depth-on-the-original-plane.md)：先定B再选原U，所有1≤b≤B真Strict_p^b=(Q/p^b)⊕(Z/p^b){v0,v1,Z}自由秩p²+2；U内双norm付一位给完整旧零，全global coefficient单射及WCusual反射完成上界，无固定导子无限精度断言。
+
+- 已证[plane-mixed-usual-annihilator](results/R1084-the-mixed-usual-class-is-an-actual-point-and-annihilates-the-whole-usual-sha.md)：原U上xyα usual即在原p^b精度已是真点，两个norm以本原整列消v0/v1；双整norm的Smith cokernel指数p，至多一位入共同核。预选B≥exp_p(S_K)+2后，xy消掉完整usual Sha(U)[p∞]，不是只finite商。

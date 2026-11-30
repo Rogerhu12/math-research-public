@@ -145,3 +145,5 @@
 - 2026-11-30 23:39:58 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字审预定B量词、完整compact v1旧行的生成与一位余量、local constant系数包含单射，以及所有非旧usual条件由完整WC反射；残基真基逐层达上界。 发表前两库真实pull --rebase成功：公开d5850cb31039f161a646f745f8534608fd3bf97a（2026-11-30 23:39:51 UTC）、私库ea0b10ae8ee7de4081c7d50f14705a8dc6125ad9（2026-11-30 23:39:57 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 23:40:14 UTC｜推送非快进后立即两库真pull --rebase：公开2edba6cf5cb8c6074c556bc32a79e51c7704843f（2026-11-30 23:40:10 UTC）、私库43254cc26ba3efc271f0fef7f7d8a9dde9c4bdd0（2026-11-30 23:40:14 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 23:40:34 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字核NtQ与X2、v0、Z的真整本原列以及反轴，完全不作p除法即获同深point；行列总和模p的唯一约束给双norm精确一位代价，再用res D_K=D_U和p²S_U=res S_K升到整个usual WC群。 发表前两库真实pull --rebase成功：公开825da1fe34af5a13b424d1b88446aecfd5bb8e9b（2026-11-30 23:40:30 UTC）、私库0d073957306e159091c8d79a9472f24b2d871b63（2026-11-30 23:40:34 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
