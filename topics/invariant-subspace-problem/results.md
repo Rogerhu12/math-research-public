@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整原分支排除／rank H5同L全单位4+1整个闭** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-original-exclusion-by-C37-fields.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-original-exclusion-by-C37-fields.md)：3967实际全C37三QQ常数域（3^5、3、19）、每域全15真源/actualDEN/32模数返回与固定S8普通cofactor全部成功；原5/1/1厚度及累计乘积给S56，接旧必要C37身份得KoldS61。全部七恢复/N1/原尺度误差返回，3959整个头零面普通1再以有限幂清分母拼合，整个4A+B原ideal1；没有一般7x−4、选根或删厚度。执行3.472337506秒/exit0/RSS62268，最终原证书057a0e1b…、DAG97/32/14；完整无长系数[实际metadata](notes/2026-11-30-four-plus-one-C37-whole-fields-first-actual-8542-metadata.json)。余五长度五分拆及普通ISP继续。
+
 - **完整纯原恒等式／一般u0的稀疏真P、十项N及十四基七源接口** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md)：原四元代数逐项展开P六项与N十个对称矩阵项；真实核行及v³/v²e/ve²/e³普通归约给zN、z²P全多项式，不选根、不反新头。五项同m节点用较低正乘，连同两mean余源形成全部7×14=98列；各步qz/ν1/qb与λ/J有限差商回原，裸环z厚度完整保留。仅重写实际来源并降低中间分母，不声称已解泛域或已有限化位置；0数学执行。
 
 - **FIRST完整登记／C37全部QQ常数域、十五原来源、固定S8及原重数普通拼合** — [r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)：source716b5101/55071B/1532行、input693e4321/20095B/472行完整静读0预执行。已成功必要输入21842字符原数学字节不变并纳同一120秒；一次完整QQ分解，每全域先成15 NUM/DEN和真实模数余商，固定源序gcd/S8，EB降头不借泛域5界，allgcd0/余非零分量整保。实际ΣAi ni+Bf=S8后保原m厚度与全积DAG，最终Kold c Fopen S^(5+8Σm)全15actualDEN回原，不新倒x头。唯一120s/1GiB/外135待实际返回。
