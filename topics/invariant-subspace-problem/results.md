@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211整Φ0／原B节点支付真实rest总均值与二次因子** — [R150-appendix-unit211-marked-cubic-entire-zero-original-B-node-rest-total-mean-and-quadratic-factor-units.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-B-node-rest-total-mean-and-quadratic-factor-units.md)。真实dual kernel不借g生成性，完整PB/NB/JB/EB及UB−2m组合显式返1；付Λcirc、Hg和同Jgeom位置头，伴随p²l关系保全，三mean原加权二次式续，数学0。
+
 - **整κjet／整个D多项式K0的原双向倒坐标二次与四维纤维** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-polynomial-K-zero-original-reciprocal-quadratic-and-four-fiber-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-polynomial-K-zero-original-reciprocal-quadratic-and-four-fiber-model.md)。全一次头可逆变化与L的单位常数二次普通付tK/r，真首一倒坐标和原PD给固定Artin纤维≤4LC；保H∞0/双根、全定义误差及原Eκ/八值/同K，非排空或全基自由，数学0。
 
 - **unit211整Φ0／真实Y混合矩单位与三内部Gram的原N恢复** — [R150-appendix-unit211-marked-cubic-entire-zero-actual-Y-mixed-moment-units-and-internal-Gram-affine-recovery.md](results/R150-appendix-unit211-marked-cubic-entire-zero-actual-Y-mixed-moment-units-and-internal-Gram-affine-recovery.md)。两个实际det付Cg，B mean和三矩付两个混合矩；dual差商及真实N/J/JB给三内部Gram唯一仿射恢复，保全部差与低源双向。三剩余mean明示二次式、全N与同K仍保，数学0。

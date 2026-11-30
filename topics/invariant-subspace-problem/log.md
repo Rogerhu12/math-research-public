@@ -369,3 +369,8 @@
 - 4101 canonical 05887b8e7774acfcc8055f9f71482d43b83a3690，12874B/396行，SHA256 d31284587262be9b83470316227c7ec8ccba5764fc6ba90b7c2e26e147c28cff。根全读394行初稿及唯一2行差，独立手核坐标逆、L三系数（中括号2BK、常数括号1）、完整差商、六次判别式和Artin长度，数学0。
 - 根指出独立tK时(15)还须−d εt/(4n²)；作者canonical仅补该实际原误差，根fetch差核相同，旧5f36未刊。全K0的tK/r支付由原ν1和单位常数d直接返回，不反H∞/Ud/Vd/判别式。
 - 真首一xK二次×原PD首一z二次只给固定参数≤4LC，α0/c0早已整图关闭不重做，K0的Sκ=0不具检验效力。原Eκ/两mean/五同m节点/真实K和48次异常继续；旧冻结程序尾不重开。
+
+2026-12-01 02:20 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4102纯稿8bfd42686d6fdc9b8e7b9830ab40e42fcf1e24b5，10479B/339行，SHA256 521034e2519f80dd6f2836c0410b6c3b8746cef73313a44172baf9fd6bc95aa0；根全读339行，独立从实际rest kernel与完整N(g)重推Lambda H/Rg/Q/JB身份、ordinary1、伴随三次及全迹mean组合，数学0。
+- 新支付仅Λcirc/Hg与4100实际Jgeom线性头𝓛，不付Λcirc−2ux、p/l/s或二次其它头；原UB−2m/FPB/FNB/EB/JB及三矩/对角费均显示返回。仍保全部三mean、N十一系数、原P/K/A²与无穷远运输。
+- 去重：根全文读旧96ae0df9(321行)和9b234cfd(415行)，确认同general-trace且a可0、原2A+B+C+Z的p/q几何零面已闭；不重跑/重新登记，不把旧几何结论改称已有显示ordinary乘子。4101推送NFF后原生立即pull-rebase且两README未变，第二次成功；ISP未完成。
