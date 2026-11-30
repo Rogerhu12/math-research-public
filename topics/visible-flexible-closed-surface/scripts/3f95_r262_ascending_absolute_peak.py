@@ -1,4 +1,8 @@
 """Optimize the absolute material peak on the union of existing physical grids."""
+import hashlib
+import json
+from pathlib import Path
+
 import numpy as np
 from scipy.optimize import linprog
 
@@ -8,6 +12,30 @@ def peaks(rows):
     if not len(values) or np.any(values<=0) or not np.isfinite(values).all():
         raise ValueError("Expected finite positive material Gram peaks")
     return values
+
+
+def latitude_history(path,seen=None):
+    path=Path(path)
+    seen=set() if seen is None else set(seen)
+    sha=hashlib.sha256(path.read_bytes()).hexdigest()
+    if sha in seen:raise ValueError("Cyclic latitude control dependency")
+    seen.add(sha)
+    here=json.loads(path.read_bytes())
+    if here["scheme"]=="ascending-latitude-displacement-controls-v1":return here
+    if here["scheme"]!="ascending-latitude-extra-controls-v1":raise ValueError("Unknown latitude control scheme")
+    name=here["parent_recipe"]
+    if name!=Path(name).name or not name.startswith("2026-11-30-3f95-r262-") or not name.endswith(".json"):
+        raise ValueError("Expected a local scalar position recipe")
+    before=path.with_name(name)
+    if hashlib.sha256(before.read_bytes()).hexdigest()!=here["parent_recipe_sha256"]:
+        raise ValueError("The preceding literal control recipe changed")
+    prior=latitude_history(before,seen)
+    tail=prior["controls"][-1]
+    if (not here["controls"] or prior["base"]!=here["base"] or prior["target"]!=here["target"]
+        or (tail["field"],tail["coefficient"])!=(here["parent"],here["coefficient"])
+        or here["controls"][0]["parent"]!=tail["field"] or here["controls"][0]["step"]!=tail["step"]+1):
+        raise ValueError("The new scalar controls do not continue the true prior field")
+    return dict(prior,controls=prior["controls"]+here["controls"])
 
 
 def normalization(rows):
