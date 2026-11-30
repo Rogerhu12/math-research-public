@@ -40,6 +40,8 @@ R1433–52同原高Norm/六标记/固定混合单位与全部当前公式逐字�
 
 ## O1：原两jet及真实p进位
 
+[R1471](results/R1471-original-fourth-Hahn-arm-double-summation-and-common-terminating-reader.md)用实际权的逆伴随反Newton基，保U_n最高项及移动上边，原短平方臂经两次有限分部归到同一ℒ_s。第一输入a为双对角齐次核，第二t保末t_s0，增量t_i/a_i−t_(i+1)/a_(i+1)除整臂标量后与s无关；首槽是真终止balanced 4F3。无条件保X_nV(n+1)，仅s=N且e0消端项，此时K₄只读ℒ_N(t)。共同零仍未排，完整长和单位不代原截臂。
+
 [R1468](results/R1468-original-half-Dixon-confluent-remainders-and-fourth-Hahn-arm.md)以同一三参数截和𝒰建立b=N的双节点余式与b=n的简单节点余式，二对角J_b及全部H_s(J_b)逐项闭式，保合流一导。有限Dixon清母恰Ω Z_N；原e位于u=1/9，原O最小缺口的D²链位于1/6，第四行并非这个O导数。简单线把原e送1/12，e0下K₄为原r=1..k−1整臂Σ(3r−1)Z_n(−r(n+r))²乘全已锁单位。整平方圆、Cauchy留数及Newton平方端项准确，三参数任意反向平移有完整末项；不从简单谱、邻格单位或初面单位推短尾非零。
 
 [R1464](results/R1464-original-Dixon-infinity-Euler-spectrum-and-reversed-fourth-row.md)用原Dixon u=θ/A^p、D₀u=−1及A/C→−1支的全主部，付Σh_(j−i)π_i/(3(j−i)+1)=(1+3λ∂λ)q_j。负−2→1与正1→−2系数均零，PP严格交换T；[u,T]=3D₀²及PP(D₀²C²)=−TC锁全谱。反序第四行恰4q′_N(0)，所有1+3l为单位，故同零重数，不能当独立新门。

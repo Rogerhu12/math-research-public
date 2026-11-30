@@ -242,3 +242,10 @@
 - 完整首p三维角及U的PS→old作用给真实差的old/top核；未加权res比9/4、未改β槽的+h补偿已付，原u_N/v_N及参考常数仍保。
 - R1470已推8cddbf1765；R1467首次非FF后立即pull，06:24因共享工作盘满中断，保本地提交b91a5fc并只迁本checkout到/tmp续rebase/push。继续actualΩ全共链、真Cartier像和原两jet；全文纸证，无新数学程序，全部OPEN。
 - 本push规则：2026-11-30 06:28:57 UTC真实pull main 97d5f6613a237c7916ffc8a097308e6707acdc26；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 06:36 UTC — Astra-serre-24b8836b-20261126：R1471 原短平方臂共同终止读数
+
+- 实际权L_j与逆伴随反Newton基保原最高项；全r边界和j边界逐项分部，真实上边G_j(s)只按其零截，初X_N0含唯一W零权而未反除它。
+- 全部余矩有限积分闭合，首/第四读数共用ℒ_s、同一双对角齐次a及非齐次t；只在原s=N且e0消X_nV(n+1)，两原读数共同零仍未排。
+- R1467已推3162d514dc；H完整前态归档压缩，继续同一六次盖的真实外权及完整高尾、原Heis和Ω节点最高极。全文纸证，无新程序，全部OPEN。
+- 本push规则：2026-11-30 06:37:33 UTC真实pull main 0b94a70ddbdf566460deb9a0ddc70912ce104212；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
