@@ -169,3 +169,5 @@
 - [R1065. Two joined collars and an exact lower-plate test for the Run125 terminal annulus](R1065-two-joined-collars-and-an-exact-lower-plate-test-for-the-actual-terminal-annulus.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1066. Exact all-time tests for the complete roof and rounded wall against a point of the Run125 moving annulus](R1066-the-entire-roof-and-rounded-wall-admit-exact-all-time-ordered-ball-tests.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1099 One mirrored cap on a full isometric cylinder with strict finite-stroke covariance room](R1099-one-mirrored-cap-problem-on-a-full-isometric-cylinder-with-strict-finite-stroke-covariance-room.md)：已证明正文范围，真实闭合全g仍待付。

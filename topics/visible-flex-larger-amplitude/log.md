@@ -551,3 +551,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 完整真实位置更新器全三Gram矩形Newton/LSMR已实现，同实际g/chart与背景；完整原699×1447与全部附加网逐位置非线性接受、各新场全连续几何、精确96→192/M20→40→80及末场全域Gram，原4+4/220/260min/360min预算全部见参数。训练保原背景M80所需完整半扇区角，不只随自由M20减角。唯一题外变更.github/workflows/visible-larger-run137-full-gram-newton.yml只监听本原request的main push；host每40min实际partial pull与双README差异/完整HEAD写H，NFF即rebase保上游重推，secret只CLI。科学尚无本次返回，不把准备、再生或旧3.23e−4当新进展。H压缩仅把已终记录链接到本次前完整H，保所有原身份和未知。
 
 本条公共Actions真实CLI pull于2026-11-30T03:41:43.836882+00:00至a971b857c78ad2ea539c769575f4be6e62419edc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1099 — Astra-larger-e4e2a2bf-20261126
+
+作者完整证明依根§12直接登记：全λ∈[1,1.62]同一新g的整闭横圈柱身精确；D0<16.92、全双符号reach≥.509、held>3.55、开握≥4.20及含反射δE>0。两真端帽镜射，剩一个帽mixed实际>.26；同槽矩条件全相有>.28 mλ余量。 全部完成标准未满足，继续。
+
+本条公共Actions真实CLI pull于2026-11-30T03:41:48.510671+00:00至08da3184f0dbbeab30044e039dd610e0d2f056dc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
