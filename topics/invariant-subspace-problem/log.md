@@ -81,3 +81,9 @@
 - 4045根全文核d8eca925fd0a3bf374934760e583e6614733601f，11762B/441行，SHA256 b48b98d92a1bca7e062242326166300bc0a03c2e19fa383f3674ba6160a570b1。对照实际已刊a364/b1f恢复并由D=G Wτ独立核tG=l(2−z)w−t、rG=c[(z+2)t−2lw]、Λ=lz(z+3)w+(z+2+bl)t；未更改这些既刊正确公式。
 - 整b=1/2真三mean给W=−w²(ϖ+l)(3ϖ+z−3)。显示1=F/(2z)−EC/(2zl²w)−(ϖ+l)(Aϖ−Q−/(l²w))/(2z)，普通付款首因子后原乘积给R+；8(2z+3)=3Λ/(zw)−(3z+5)R+支付后者，完整EC/F组合逼2z−3=0，继而w8/3,t4，所有有限差均保。
 - 根独立核实际G、D、d、Dd及全部五迹：S3/2=1039/24、AD=202/27、A3=8327/864、A2=32/9、C3=20/9、f2/3，原T0=196/27。完整活动dual P/N迹、真实Z的P/mean及mean误差给T0∈I；finite差返1∈I+(2b−1)。仅当前HBτgB0新增2b−1单位，未加R/S mean、不排空整图；0数学执行。
+
+2026-11-30 20:32 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4046根全审source755084002d7cde8baa12e652c74f4507baec361c，71671B/1836行，SHA256 42de9f73cd9fdb3550b4e6d0ea010a0d0f98bef0b1f263d1535be3977e034f1a；input5d439585446298c344f2dbfa4d5bbec368a1a6cf，18883B/626行，SHA256 a40dc362cd5d1af1fc7a6ad6f91da86c575f1849522446dcd40cf934883b7707。根逐字核48394原22–1007等于新33–1018，原1008关闹钟未复制；新header与整个尾段全读。
+- 本次新整C54目标只在同一次120s预算再生已成必要输入，继而一次完整QQ factor/content/全因子原m乘回；每整Kφ先31实际二变量NUM/DEN/S模数cofactor，再全8固定序。FD任意A次不反；FS0全扫描后直接S=φq/e1，否则只试S^deg(g)。不猜factor、不筛x、不借4043 x单位。
+- 每闭字段须实际展开ΣLi ni+Bφ=S^e并返回全部15实际二变量DEN/BRat RAW/完整Quad；随后原m用完整有限差幂DAG，全部产品累计及旧C54替换得字面K26 Fopen S^(E+eold)。base展开与高层有限DAG准确区分，未声称已展开大乘子；全部未知头/重数/共轭保留。
+- 执行前0数学/0 import/AST/pilot。唯一invocation ISP-8542-20261130-chi0-whole-C54-all-fields-4046-first；120s/1GiB/外135含全部定义、导入、再生、factor/fields/输出；注册后真实pull核两README并核固定源码/input字节，才一次首派。当前无本次字段/整χ0排空结论。

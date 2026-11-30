@@ -1,0 +1,43 @@
+{
+  "number": 4046,
+  "message": "ISP 4046: register all C54 fields with actual bivariate denominators and original multiplicities",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-whole-C54-all-fields-FIRST-4046-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-whole-C54-all-fields-FIRST-4046-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4046整C54全字段/原重数FIRST登记待实返；4044整χ0实C54，前读805dca10897439a932080afd839427b94bcabf79；4045 HB 2b−1付/同K四位置续；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0闭，原p/t/v−p/Γ付、Δ入I。4040整χ0两参数、4043 χ0x0纯闭、4044实际C54必要覆盖已刊。现[4046整C54全部QQ字段/实际二变量DEN/原重数 FIRST输入](notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md)根全审source755084002d7cde8baa12e652c74f4507baec361c/71671B/1836行与input5d439585446298c344f2dbfa4d5bbec368a1a6cf/18883B/626行。同预算再生4042已成必要前缀，原关闹钟行明确不复制；唯一全QQ因式、各φ全31 NUM/DEN/S cofactor、全8序，FS0固定e1普通S=φq或单S^deg，actual展开15 bivar/BRat/Quad base后原m差幂与全产品DAG。末目标K26 Fopen S^(E+eold)，x因子不筛/不借4043，120s/1GiB/135含全部。仅已登记唯一调用，未有本次factor/字段/Fopen/χ0排空断言；一般3+2开放，旧冻结尾不动。"
+    ]
+  ],
+  "indexEntry": "- **新 FIRST 登记／整 C54 全部字段、真实二变量分母与原重数普通返回** — [R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md](notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md)，[完整源码](notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first.py)。root全审1836+626行；同120s预算含已成必要前缀、全部因子/各31cofactor/固定8/单目标、真15 DEN-RAW-Quad base、原m及全产品DAG。固定末目标K26 Fopen S^(E+eold)，保x零纤维；执行前0次，实际结果待回。",
+  "logLines": [
+    "4046根全审source755084002d7cde8baa12e652c74f4507baec361c，71671B/1836行，SHA256 42de9f73cd9fdb3550b4e6d0ea010a0d0f98bef0b1f263d1535be3977e034f1a；input5d439585446298c344f2dbfa4d5bbec368a1a6cf，18883B/626行，SHA256 a40dc362cd5d1af1fc7a6ad6f91da86c575f1849522446dcd40cf934883b7707。根逐字核48394原22–1007等于新33–1018，原1008关闹钟未复制；新header与整个尾段全读。",
+    "本次新整C54目标只在同一次120s预算再生已成必要输入，继而一次完整QQ factor/content/全因子原m乘回；每整Kφ先31实际二变量NUM/DEN/S模数cofactor，再全8固定序。FD任意A次不反；FS0全扫描后直接S=φq/e1，否则只试S^deg(g)。不猜factor、不筛x、不借4043 x单位。",
+    "每闭字段须实际展开ΣLi ni+Bφ=S^e并返回全部15实际二变量DEN/BRat RAW/完整Quad；随后原m用完整有限差幂DAG，全部产品累计及旧C54替换得字面K26 Fopen S^(E+eold)。base展开与高层有限DAG准确区分，未声称已展开大乘子；全部未知头/重数/共轭保留。",
+    "执行前0数学/0 import/AST/pilot。唯一invocation ISP-8542-20261130-chi0-whole-C54-all-fields-4046-first；120s/1GiB/外135含全部定义、导入、再生、factor/fields/输出；注册后真实pull核两README并核固定源码/input字节，才一次首派。当前无本次字段/整χ0排空结论。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first.py",
+      "blob": "755084002d7cde8baa12e652c74f4507baec361c",
+      "sha256": "42de9f73cd9fdb3550b4e6d0ea010a0d0f98bef0b1f263d1535be3977e034f1a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md",
+      "blob": "5d439585446298c344f2dbfa4d5bbec368a1a6cf",
+      "sha256": "a40dc362cd5d1af1fc7a6ad6f91da86c575f1849522446dcd40cf934883b7707"
+    }
+  ],
+  "firstRun": {
+    "stem": "R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first",
+    "invocation": "ISP-8542-20261130-chi0-whole-C54-all-fields-4046-first",
+    "sourceSha256": "42de9f73cd9fdb3550b4e6d0ea010a0d0f98bef0b1f263d1535be3977e034f1a",
+    "inputSha256": "a40dc362cd5d1af1fc7a6ad6f91da86c575f1849522446dcd40cf934883b7707"
+  }
+}

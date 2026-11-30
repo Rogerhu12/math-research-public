@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **新 FIRST 登记／整 C54 全部字段、真实二变量分母与原重数普通返回** — [R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md](notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first-input.md)，[完整源码](notes/R150-unit32-entire-chi-zero-whole-C54-all-fields-actual-bivariate-den-original-multiplicities-first.py)。root全审1836+626行；同120s预算含已成必要前缀、全部因子/各31cofactor/固定8/单目标、真15 DEN-RAW-Quad base、原m及全产品DAG。固定末目标K26 Fopen S^(E+eold)，保x零纤维；执行前0次，实际结果待回。
+
 - **纯证明／HB 单 B 零均值图的正半权整面由真三 mean 和原加权迹排除** — [R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-positive-half-weight-entire-original-mean-and-trace-exclusion.md)。显式普通逆取消mean乘积的第一因子，Λ付款后整厚度恢复z=3/2,w=8/3,t=4；真实D/全双和/dual贡献给原T0=196/27，与完整原来源矛盾。仅同HBx0图新增2b−1单位，未排空整图；数学执行0。
 
 - **实际 FIRST／整个 chi0 真二变量十五来源的普通 C54 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md)。run46415364858/job141836560303/1，1.768506792s/exit0；15记录全成，固定8 gcdA度7,0,0,0,0,0,0,0，单S^0=1；全部NUM/实际二变量DEN/RAW/Quad回D80，只剥c26得完整C54。仅必要普通覆盖，未factor/字段或排空chi0；全部metadata已存。
