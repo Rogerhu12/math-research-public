@@ -25,3 +25,5 @@
 已证明：同一完整新R1以真实双数杯积、惯性嵌套交换子和所有标记的符号选择，同时杀早期二次奇异系数；e早行属y³、原反向投影属y⁴，j≤n−3。 [完整证明](results/R1084-simultaneous-vanishing-of-the-quadratic-earlier-singular-coefficients.md)。
 
 已证明：同一完整分裂圆先在整点格除p^{2b}，保留被p^b乘过的三次项，得到原三导数的四条实际Bockstein关系与原字符特化。 [完整证明](results/R1084-actual-split-heegner-polynomial-and-mixed-bockstein-lift.md)。
+
+已证明：原primitive transvection的单循环p^a域全WC核恰为两条通常方向Z/p^v⊕Z/p^{a−v}；每个高忠实因子真π-Selmer一维且Sha全零，点性只付a层。 [完整证明](results/R1084-one-cyclic-field-capitulating-both-original-protected-usual-directions.md)。

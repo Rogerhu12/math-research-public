@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:42:06 UTC，main b7028cf776811ae7361eeb217030d6557c22f250。
-私库：2026-11-30 22:42:06 UTC，main d75b1c580efd575448452cbc9a4f116decf79dd9。
+公开：2026-11-30 22:42:08 UTC，main 9975013213a2018517c80189d96ee2afa8df784d。
+私库：2026-11-30 22:42:09 UTC，main d75b1c580efd575448452cbc9a4f116decf79dd9。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -51,3 +51,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 ## 本轮已核并逐条发表
 
 [actual-split-heegner-polynomial-bockstein](results/R1084-actual-split-heegner-polynomial-and-mixed-bockstein-lift.md)：同一完整分裂圆先在整点格除p^{2b}，保留被p^b乘过的三次项，得到原三导数的四条实际Bockstein关系与原字符特化。
+
+[one-cyclic-field-two-usual-directions](results/R1084-one-cyclic-field-capitulating-both-original-protected-usual-directions.md)：原primitive transvection的单循环p^a域全WC核恰为两条通常方向Z/p^v⊕Z/p^{a−v}；每个高忠实因子真π-Selmer一维且Sha全零，点性只付a层。
