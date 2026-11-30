@@ -10,7 +10,7 @@ jobs:
   physical_and_continuous:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 38
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 1ba5c34768ebe38dd22061c31c14826fdb04e4a0
+          ref: 2475253da02e57fec7ecdf63eb17750ea571c3b6
           sparse-checkout: topics/visible-flexible-closed-surface/scripts
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -48,3 +48,10 @@ jobs:
           echo '8d08883e0ca2e91a6539eaf9acd70863ccd681b90003b3fbc02ea814d80e32a5  3f95_r262_waist_dual_harmonic_gram.py' | sha256sum --check
           python -u 3f95_r262_waist_dual_harmonic_gram.py "$RUNNER_TEMP/twoharm/compensated-m72.npz" | tee "$RUNNER_TEMP/complete-gram.json"
           sha256sum "$RUNNER_TEMP/complete-gram.json"
+      - name: Bound all principal curvatures and prove the horizontal projection is one sheet
+        working-directory: topics/visible-flexible-closed-surface/scripts
+        run: |
+          set -euo pipefail
+          echo 'd4f22c9975a7a063bb1592d90772566bd89d05d845058895bd5d7a587f9a0e6d  3f95_r262_waist_dual_harmonic_geometry.py' | sha256sum --check
+          python -u 3f95_r262_waist_dual_harmonic_geometry.py "$RUNNER_TEMP/twoharm/compensated-m72.npz" "$RUNNER_TEMP/complete-gram.json" | tee "$RUNNER_TEMP/complete-geometry.json"
+          sha256sum "$RUNNER_TEMP/complete-geometry.json"
