@@ -40,6 +40,6 @@ root于2026-11-30T00:34:23.569659+00:00在公共Actions临时partial sparse clon
 <!--run128-concave-grip-and-cartesian-closed-torus-standard-reverse-->128 [实测](notes/run128-concave-grip-and-cartesian-closed-torus-standard-reverse-46321068599-1.json) 双README真pull e07e5ec3a3d9c42d96ba3f2317822fc88a2c67c5
 <!--run132-phase-dependent-fixed-initial-spheres-spectral-peak-->132 双README真pull 534951755c3bc177811f7554b777d16dfe8ea84d
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-forward-46329533400-1.json) 双README真pull 835336daf55dd5bda76d6e7ef6f74e7b8854b287
-<!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull c3e9a7f80c8e11ef6441b99e87d1ec26a5ba27e1
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-reverse-46329533400-1.json) 双README真pull aaaaafa6cab06505f55682c77256a9872975918e
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 0fc29d60bb1266ecf027e180d82462f9cc69cab0
+<!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull 68193204e9c6c786dfd348bfa30c93ad58c6b5f2
