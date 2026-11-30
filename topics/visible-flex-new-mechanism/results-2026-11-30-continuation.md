@@ -303,3 +303,7 @@
 ### R935：真实37态后的完整腰部空间变化
 
 [H8真九步](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md)仍未过独立门；[完整同弧长非圆腰与全相宏观理论](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)已用于H9实际续算。同g真实末态恢复，改变全开腰两迹，广相位实际测两向整像。[两次误触旧R937的费用](notes/2026-11-30-r937-two-collateral-shooting-runs-and-their-original-costs.md)独立登记，无虚报为新进展。
+
+### R935：整个半转的两法球顺序
+
+[完整公式与全物理导](results/R935-both-ordered-normal-balls-throughout-the-entire-physical-half-turn.md)和角树源码消去有限空间样本的全部时间变量；注明真实材料标签平移、缝同一性未判及剩余连续空间证明义务。算子首次刊入，未重复科学。
