@@ -18,14 +18,14 @@ from solve import digest,model,setup,write
 import turn_profile
 
 
-def native(source,seed,lam,gap=None):
+def native(source,seed,lam,gap=None,angle=None):
     r,x,y,p,sc,s,poly=warm.read(seed)
     if not r["fixed"] or "frozen_core_gap" not in r:raise ValueError("Require the truly fixed physical gap seed")
     broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]
     if "complement_core_anchor" in r:
         from broad_complement_basis import install
         install(r["complement_core_anchor"])
-    class Actual(PlateauTurns):intermediate_angle=r["intermediate_cone_angle"]
+    class Actual(PlateauTurns):intermediate_angle=r["intermediate_cone_angle"] if angle is None else angle
     turn_profile.Turns=Actual;_,cls=setup(source);port,_=more_modes(r["modes"])
     obj=model(cls,port,r["requested_q"],r["modes"],True,r["peak"],r["turn_caps"])
     obj.pscale=sc.copy();obj._core_key=None
@@ -77,7 +77,8 @@ def install_predictor(a):
             pp=p+alpha*dp;yy=y+alpha*dy
             try:
                 inlet=obj.initial(pp);flow=obj.flow(pp[0]);ss=obj.chart(x,pp[0])[0]
-                if abs(ss-s).max()>3e-12:raise ValueError("The fixed spatial grid changed")
+                if not getattr(a,"new_physical_profile",False) and abs(ss-s).max()>3e-12:raise ValueError("The fixed spatial grid changed")
+                if not np.all(np.diff(ss)>0.) or abs(ss[-1]-flow.end)>3e-12:raise ValueError("Invalid recomputed material meridian")
                 yy=yy+(inlet-yy[:,0])[:,None]*warm.taper(flow,ss)
                 value,diag=warm.merit(obj,x,yy,pp);trials.append(dict(alpha=alpha,**diag))
                 if best is None or value<best[0]:best=(value,yy,pp,alpha)

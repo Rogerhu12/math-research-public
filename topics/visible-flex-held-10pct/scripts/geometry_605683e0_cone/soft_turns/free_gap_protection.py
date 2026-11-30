@@ -83,8 +83,10 @@ def stage(a):
     if "complement_core_anchor" in r:
         from broad_complement_basis import install
         install(r["complement_core_anchor"])
+    angle=r["intermediate_cone_angle"]+dr.get("selected_angle_rate",0.)*(a.lam-r["protection_homotopy"])
+    a.new_physical_profile=("selected_angle_rate" in dr)
     class Actual(PlateauTurns):
-        intermediate_angle=r["intermediate_cone_angle"]
+        intermediate_angle=angle
     def connect(l,mu,controls):
         attach=broad.install(l,mu,controls,fixed_gap=g)
         def install(obj):
@@ -98,11 +100,12 @@ def stage(a):
          control=tuple(r["turn_caps"]),profile_source=broad.PROFILE,core_builder=connect,gap_target=goal,
          keep_reference=True)
     out=read(a.out)
-    if (out["frozen_core_gap"]!=g or out["peak"]!=design["peak"] or not out["fixed"]
+    if (out["frozen_core_gap"]!=g or out["peak"]!=design["peak"] or out["intermediate_cone_angle"]!=angle or not out["fixed"]
         or out["protection_homotopy"]!=a.lam or abs(out["axis_support_gap"]-g)>2e-11
         or out["support_gap_q_derivative"]!=0.):raise ValueError("Physical field readback disagrees")
     out.update(gap_continuation_source=digest(__file__),previous_complete_field=r["raw_sha256"],
-               support_path_derivative=dr["selected_rate"],parameter_normalization="physical-curvature",
+               support_path_derivative=dr["selected_rate"],meridian_angle_path_derivative=dr.get("selected_angle_rate",0.),
+               new_physical_meridian_in_design=a.new_physical_profile,parameter_normalization="physical-curvature",
                full_protection_refinement=False)
     write(a.out/"summary.json",out);(a.out/"controlled-ready").write_text(out["raw_sha256"]+"\n")
     print(json.dumps({"true_controlled_gap":dict(l=a.lam,g=g,rms=out["rms"],metric=out["audit"]["metric_l1"],
