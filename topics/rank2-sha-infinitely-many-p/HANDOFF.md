@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 47f6b0b11ae6747c69c2ee8536b6a51452723130；私库 4feb705d0c8c03e519440493f747c518850ee8b0；2026-11-30 09:42:08 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 09:42:06 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 68dd7f68f9b53800127d966ea131156ec4b7c419；私库 38287314cb4b143d8f5529f8b85f8c4e16440e48；2026-11-30 09:59:23 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 09:59:13 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原点首Kummer、Miller与完整角
 
@@ -57,3 +57,6 @@ API读取（非pull）：公开 47f6b0b11ae6747c69c2ee8536b6a51452723130；私�
 
 
 [原Ω的指定Cartier非零](results/R1084-native-second-differential-corrected-cartier-nonzero.md)：Ωη=dHη+2hηdL真下方，原箭给TqΩf=−2cf。Dlog=Ecalζ=(p−1)^−1dlog(Δ^(p−1)/A¹²)在SS残12；hη极α^p/t^p，故CΩη双极−2αdt/t²。原h_f非恒定使此非零；Hecke主部差仅simple，完整主部属于m，故固定level e_mCΩf=a f+b₀Vf、b₀≠0，e_mC²Ωf=b₀f。未将fixed-base结果外推q层或全Pic。
+
+
+[原indexed主部](results/R1084-indexed-second-differential-principal-part.md)：CΩ(f_I)双极原始边界=2e_F，真old-orthogonal配对单位；每实际箭传同一b₀，CΩ(f_I)−b₀Vf_I仅simple。未推q层C²的m投影或全Pic非零。

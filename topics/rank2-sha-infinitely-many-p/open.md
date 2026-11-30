@@ -593,3 +593,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原第二修正微分的指定Cartier方向确实非零**：Ω=dH+2h dL与真箭给TqΩf=−2cf；Dlog的SS残12使CΩη的双极为−2αdt/t²。原f的全double主部非零且为指定m本征，故固定层e_mCΩf=a f+b₀Vf、b₀≠0，e_mC²Ωf=b₀ f。此具体非零尚未转成原完整indexed Pic值。 [完整证明](results/R1084-native-second-differential-corrected-cartier-nonzero.md)。
+
+
+**R1084：原 indexed 第二微分的完整双极主部**：原 f_I 非零，CΩ(f_I) 的主部 primitive 边界恰 2e_F，与实际 old-orthogonal 整 tester 配对为单位；整个 fixed-base 主部所在 m 块经每真箭传递，给同一 b₀≠0 且 CΩ(f_I)−b₀Vf_I 仅 simple poles。未假定变 q 层重数一，也未声称其 C² 的 m 投影或完整 Picard 平均非零。 [完整证明](results/R1084-indexed-second-differential-principal-part.md)。
