@@ -38,7 +38,7 @@ def capture(ordinal,run,job,control,status,conclusion):
             out.update(whole_original_log=identity,original_blob_returnable=n<100000,
                        published=commits,source_projection_receipts=readouts,errors=errors[-10:])
     return out
-out={"schema":"completed-publications-original-ordinary-CLI-events-v1","original_publications":[capture(*r) for r in [[87,46373705406,141696206918,"8815531cef5d22397b7f18da5cc0c1764118e9df","completed","success"],[88,46374417444,141698471196,"2d9915d98207eb59bd5c2ae76f951ac87080a4e5","completed","success"]]]}
+out={"schema":"completed-publications-original-ordinary-CLI-events-v1","original_publications":[capture(*r) for r in [[89,46375036711,141700450968,"6ff54117f90c5ad3a57a79a636699709ab76dd60","completed","success"]]]}
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
