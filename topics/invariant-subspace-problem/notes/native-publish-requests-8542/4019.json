@@ -1,0 +1,43 @@
+{
+  "number": 4019,
+  "message": "ISP 4019: register unique entire equal-v-p Delta-zero full fifteen seven-x FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-equal-v-p-seven-first-4019-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-equal-v-p-seven-first-4019-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016整t0普通闭/t付/Δ入I；4017–18全v=p/Δ0 H、D−1、χ及PB平方头付；4019全15/七单x唯一FIRST已登记待返，一般3+2未闭。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991 p0闭/u,A,c,p付；3993十V、4001 Δ两头、4002一般I4保。4016整t0四域/原重数全15普通闭，t付且Δ入I；4017–18全v=p/Δ0 H、D−1、χ及PB平方头普通已付。[4019新完整15/七单x唯一FIRST](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md)冻结1b4efb源码/2e19be输入，根全文读631/376行，0预执行。自由QQ(x)[t]/(t²−V*)上真长度五直积，先全部原P/N/mean，再15奇系数/8恢复零；固定七源[4,7,8,9,12,13,14]全扫完整gcd，仅一次Sx^deg(g)；六支持x,1−x,c,H,num(D−1),numχ，所有actualDEN先付，成功需NUM/Rat/Quad三层全15真实回乘。保V*0幂零，不靠4016删t0，不反未知x头或I4。120s/1GiB/135含全部导入/定义，尚待实际结果，不预报该面空；一般3+2/ISP未闭，旧失败尾冻。"
+    ]
+  ],
+  "indexEntry": "- **唯一新目标登记／整个 v=p、Delta=0 的全十五原值及七个单 x 来源** — [完整输入](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md)；[冻结源码](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542.py)。两纯前置4017/18先已发表；全部631/376行根静审，保自由t²=V*与真实T1平方，六已付支持、固定七序和唯一Sx^deg(g)；需完整NUM/Rat/Quad十五标签普通回乘。120秒/1GiB/135，登记时0预执行，未预报空性。",
+  "logLines": [
+    "4019冻结source1b4efb342d3843183158d6f79b77d1e9ffd2d225/21729B/631拆行/SHA256c8bc6b7b3ba9e13ebb2b7c1c7156123edbc79712c90e9fbb690fa5d2944959e0；input2e19be62c150f71aede7594ab053c50fda2f5c1a/12064B/376拆行/SHA256dc9b62725f188f227baee4ce21930930f95e633407b459bf99f3f29a64cf3cfa。",
+    "两前置纯稿4017 main1ac3828480cd132f54b022593f61920999c80608及4018 main1bbadc554d991a7699d1b46e768e05172f2b26c6已实际推。root全文631源码/376输入逐行静读，核原恢复/E0符号/PB全误差、完整自由二次/物理直积/真T1²、固定七源和六支持；数学0导入/AST/预算/试跑。",
+    "全15实际P/N/mean先成，核15奇系数0与八恢复零[0,1,2,3,5,6,10,11]，剩[4,7,8,9,12,13,14]全部扫gcd；唯一Sx^deg(g)若不整除保必要g/余式，不换幂/头/源。成功需全15 NUM、actualDEN、Rat RAW与原Quad RAW完整回乘，保全部V*0厚度。",
+    "唯一invocation ISP-8542-20261130-unit32-equal-v-p-delta-zero-seven-4019-first；内120秒/1GiB/外135含全部数学定义。当前只是登记待返，未称v=p面或一般3+2已空；4016 t付款不作为本输入删纤维假设，旧资源尾均保。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542.py",
+      "blob": "1b4efb342d3843183158d6f79b77d1e9ffd2d225",
+      "sha256": "c8bc6b7b3ba9e13ebb2b7c1c7156123edbc79712c90e9fbb690fa5d2944959e0"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md",
+      "blob": "2e19be62c150f71aede7594ab053c50fda2f5c1a",
+      "sha256": "dc9b62725f188f227baee4ce21930930f95e633407b459bf99f3f29a64cf3cfa"
+    }
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542",
+    "invocation": "ISP-8542-20261130-unit32-equal-v-p-delta-zero-seven-4019-first",
+    "sourceSha256": "c8bc6b7b3ba9e13ebb2b7c1c7156123edbc79712c90e9fbb690fa5d2944959e0",
+    "inputSha256": "dc9b62725f188f227baee4ce21930930f95e633407b459bf99f3f29a64cf3cfa"
+  }
+}

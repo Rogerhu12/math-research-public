@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **唯一新目标登记／整个 v=p、Delta=0 的全十五原值及七个单 x 来源** — [完整输入](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md)；[冻结源码](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542.py)。两纯前置4017/18先已发表；全部631/376行根静审，保自由t²=V*与真实T1平方，六已付支持、固定七序和唯一Sx^deg(g)；需完整NUM/Rat/Quad十五标签普通回乘。120秒/1GiB/135，登记时0预执行，未预报空性。
+
 - **纯普通单位／整个 v=p、Delta=0 的 PB 平方头与七个单 x 原来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md)。D−1以511普通常数付款；χ0的原R4/P9经完整mod7/Sylvester证书普通排除；CV=(3/2)(1−D)χ²单位，保准确PB恢复误差及自由t²=V*全厚度。七真源尚未运行，不预报空性。
 
 - **纯原恢复／整个 v=p、Delta=0 图的 H 单位与八个平方来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md)。800172普通常数支付整个H；准确原P2/Delta恢复D/K，保全部原误差；完整十五原值余八个Ai+BiV，含V0厚度。纯证明，无新增数学执行，未声称该面已空。
