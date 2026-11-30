@@ -156,29 +156,33 @@ def exact_repair(models,guard,work,rows,c):
     return (c["repair"]["choice"],x,new,g),old
 
 
-def guarded_trial(models,x,jets,old,guard,guard_jets,d,refine_wall=False):
+def guarded_trial(models,x,jets,old,guard,guard_jets,d,refine_wall=False,absolute=None,policy=None,only_line=None):
     changes=[quad.delta_jets(m,d) for m in models]
     lines=[quad.coefficients(m,j,v) for m,j,v in zip(models,jets,changes,strict=True)]
     extra=quad.delta_jets(guard,d)
     old_peak=[v["gram"] for v in old]
+    denominator=[max(old_peak)]*len(old_peak) if policy else old_peak
     def measure(alpha):
         predicted=fixed.observation(guard,[v+alpha*dv for v,dv in zip(guard_jets,extra,strict=True)])
         if not shape(predicted):return None,"guard",predicted["K"]
         y=x+alpha*d
         new=observed(models,y);g=fixed.observation(guard,fixed.physical(guard,y))
         if not shape(g):return None,"guard",g["K"]
-        if not acceptable(new,old):
+        accept=absolute.improvements(old,new,quad.GAIN,policy) if policy else acceptable(new,old)
+        if not accept:
             why="shape" if any(v["violation"] for v in new) else "gram"
             return None,why,max(v["K"] for v in new)
         exact=[float(fixed.op(c+alpha*(v+alpha*q)).max()) for c,v,q in lines]
         if max(abs(v-k["gram"]) for v,k in zip(exact,new,strict=True))>1e-12:raise ArithmeticError("Changed true nonlinear continuation")
         return (max(q["gram"] for q in new),alpha,y,new,g),"accepted",g["K"]
-    points=quad.line_candidates(lines,old_peak)
+    if only_line is not None:
+        return measure(only_line)[0]
+    points=quad.line_candidates(lines,denominator)
     if refine_wall:
         scores={}
         def rank(a):
             if a not in scores:
-                scores[a]=max(float(fixed.op(c+a*(v+a*q)).max())/p for (c,v,q),p in zip(lines,old_peak,strict=True))
+                scores[a]=max(float(fixed.op(c+a*(v+a*q)).max())/p for (c,v,q),p in zip(lines,denominator,strict=True))
             return scores[a]
         for a in (1.125,1.25,1.5,2.):
             if rank(a)<1.-quad.GAIN:points.append(a)
@@ -285,6 +289,10 @@ def run(o):
                         coefficient=history[-1]["coefficient"],recipe=quad.digest(o.append_recipe),original_cone_exchanges=0)
     replayed=len(history)-1
     latitude=None
+    absolute=fixed.load("3f95_r262_ascending_absolute_peak")
+    if o.absolute_peak:
+        if not o.latitude_cone:raise ValueError("The common absolute peak requires the real ninth material grid")
+        source.emit("absolute_union_and_individual_caps_fixture",**absolute.fixture(opt))
     if o.latitude_cone:
         lowrank=fixed.load("3f95_r262_ascending_guarded_latitude_cone")
         source.emit("additional_latitude_displacement_fixture",**lowrank.fixture())
@@ -312,7 +320,8 @@ def run(o):
                 raise ValueError("The fixed material target or true incoming position differs")
             for saved in lr["controls"]:
                 if (saved["step"]!=len(history) or saved["parent"]!=history[-1]["field"] or
-                    saved["choice"] not in ("latitude16-affine","latitude16-tangent","latitude16-sites-affine","latitude16-sites-tangent")):
+                    not any(saved["choice"]==prefix+end for prefix in ("latitude16","latitude16-sites")
+                            for end in ("-affine","-tangent","-nine-affine","-nine-tangent","-union-affine","-union-tangent"))):
                     raise ValueError("Incomplete marked-latitude lineage")
                 jets=[fixed.physical(m,x) for m in models]
                 windows,_=tail.compact.interior_supports(fixed,models,jets,obs,SPACE[0],end=1)
@@ -323,9 +332,18 @@ def run(o):
                 if "-sites-" in saved["choice"]:
                     site_module=fixed.load("3f95_r262_ascending_material_hotspots")
                     extras,_=site_module.directions(fixed,all_models,all_jets,obs+[dense])
-                d,_=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,obs+[dense],guard,
+                policy=next((k for k in ("nine","union") if "-"+k+"-" in saved["choice"]),None)
+                observed_before=obs+[dense]
+                normalized=absolute.normalization(observed_before) if policy else observed_before
+                d,_=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,normalized,guard,
                                     fixed.physical(guard,x),CAP,chosen[0][1],controls(),relief,recorded=saved,anchored=saved["choice"].endswith("-tangent"),extra_seeds=extras)
-                _,alpha,x,fresh=tail.exact_control_trial(all_models,x,all_jets,obs+[dense],d,saved["line"])
+                if policy:
+                    result=guarded_trial(all_models,x,all_jets,observed_before,guard,fixed.physical(guard,x),d,
+                                         absolute=absolute,policy=policy,only_line=saved["line"])
+                    if result is None:raise ArithmeticError("Recorded absolute-peak trial lost its physical gates")
+                    _,alpha,x,fresh,_=result
+                else:
+                    _,alpha,x,fresh=tail.exact_control_trial(all_models,x,all_jets,observed_before,d,saved["line"])
                 obs,dense=fresh[:-1],fresh[-1]
                 g=fixed.observation(guard,fixed.physical(guard,x))
                 if not shape(g):raise ArithmeticError("The original dense terminal curvature reserve differs")
@@ -367,13 +385,20 @@ def run(o):
                 extra,site_report=sites.directions(fixed,all_models,all_jets,all_old)
                 prefix+="-sites"
                 source.emit("true_marked_physical_covectors",parent=history[-1]["field"],sites=site_report)
+            if o.absolute_peak:
+                prefix+="-"+o.absolute_peak
+                model_old=absolute.normalization(all_old)
+                model_oracle=absolute.modules(opt,all_old,o.absolute_peak,quad.GAIN)
+            else:
+                model_old=all_old;model_oracle=opt
             for anchored in ((False,True) if o.tangent_majorant else (False,)):
                 label=prefix+("-tangent" if anchored else "-affine")
-                direction,record=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,all_old,guard,guard_jets,
+                direction,record=lowrank.options((fixed,tail.curvature,model_oracle),all_models,all_jets,model_old,guard,guard_jets,
                                                  CAP,chosen[0][1],controls(),relief,anchored=anchored,extra_seeds=extra)
                 source.emit("actual_independent_latitude_displacement",field=history[-1]["field"],method=label,**record)
                 if direction is not None:
-                    trial=guarded_trial(all_models,x,all_jets,all_old,guard,guard_jets,direction,refine_wall=o.bracket_wall)
+                    trial=guarded_trial(all_models,x,all_jets,all_old,guard,guard_jets,direction,refine_wall=o.bracket_wall,
+                                        absolute=absolute,policy=o.absolute_peak)
                     if trial:choices.append((*trial,label))
         else:
             for label,d in tail.candidate_directions(models,jets,old,windows,priced=True,material_cone=True,
@@ -383,6 +408,10 @@ def run(o):
         if not choices:break
         _,alpha,x,obs,g,label=min(choices,key=lambda c:c[0])
         if latitude is not None:
+            if o.absolute_peak:
+                source.emit("actual_absolute_union_child_samples",policy=o.absolute_peak,
+                            parent=history[-1]["field"],before=absolute.peaks(all_old).tolist(),
+                            after=absolute.peaks(obs).tolist(),violations=[q["violation"] for q in obs])
             dense=obs[-1];obs=obs[:-1]
         row=save(step,x,history[-1]["field"],label,alpha,obs,g)
         if latitude is not None:
@@ -410,6 +439,7 @@ if __name__=="__main__":
     p.add_argument("--tangent-majorant",action="store_true")
     p.add_argument("--material-hotspots",action="store_true")
     p.add_argument("--bracket-wall",action="store_true")
+    p.add_argument("--absolute-peak",choices=("nine","union"))
     for n in ("three-903c-original","three-903c-frame","three-903c-out"):
         p.add_argument("--"+n,type=Path)
     p.add_argument("--steps",type=int,default=4)
