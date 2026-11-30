@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／双曲率全20源FIRST实际普通回返、全图η十一次必要覆盖与66长度规范核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-full-six-both-curvatures-twenty-source-ordinary-eta-eleven-cover-and-sixty-six-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-full-six-both-curvatures-twenty-source-ordinary-eta-eleven-cover-and-sixty-six-core.md)。唯一13.2927s/0完成两全120列与同S6；完整Dη Hmodel S6回原RAW，三共同N标签使C11直接回整uv0，保全部未知纤维与实际位置条件。
+
 - **unit311／全六维双曲率二十原源唯一S6 FIRST登记输入** — [r150-unit311-u0-v0-eta-full6-both-curvatures-full20-target-s6-first-input.md](notes/r150-unit311-u0-v0-eta-full6-both-curvatures-full20-target-s6-first-input.md)，[完整源码](notes/r150-unit311-u0-v0-eta-full6-both-curvatures-full20-target-s6-first.py)。两个完整曲率块全部240列先成，同一120s内各一次固定目标；原模型/NUM/DEN/η分母与全部恢复DAG保，实际返回另记，未预报空性。
 
 - **整κjet／三个真实mean的6/7/7正乘普通替换** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-three-mean-degree-six-seven-seven-ordinary-replacement.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-three-mean-degree-six-seven-seven-ordinary-replacement.md)。旧mean恒定行变换接真实κ恢复，以已付h/Lη给三个较低次值及完整双向误差；八值/全32列输入保同原理想，非独立新增约束或计算结果。
