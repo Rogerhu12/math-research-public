@@ -483,3 +483,5 @@ R1082：原ℓ端点的三种非中央局部值由实际Kirillov与全部flags�
 R1082：原纯L轴的真实Schwartz函数有两整恒等式：3/11/19/p full Eichler迹为两最大序之和；ℓ one-active/depleted full Γ0(ℓ²)迹为−ℓ⁻¹Σν(i/j)1_Hom(Lj,Li)。全ℓ+1邻域及rank-one Fourier标签保留，无研究p或ℓ+1分母。全Pic对只同genus幸存，精确16重及两1/2单位因子已付；固定2/137与全局尺度另审。 [完整证明](results/R1082-unaveraged-original-ramified-and-two-neighbor-schwartz-traces.md)。
 
 R1082：原纯L轴以真C=UV⁻¹,D=UbarV⁻¹及active反线性residue给两同向#；保4·16质量、2⁴真实端点、−1/ℓ邻域全迹。原2/137局部测试与CFJ未平方seesaw给P0,L^M=−2⁴/(4·16ℓ)c[g]Θϑ^#Θ1^#，c属固定有限非零尺度。原Θϑ augmentation为unit，故原P0,L与bareΘ1生成同一整理想；bare二阶非零未证。 [完整证明](results/R1082-the-marked-original-pure-l-axis-and-its-two-integral-periods.md)。
+
+R1082：原整格/真实共同Hecke投影扩到1≤r≤p−2，各号仍唯一p-new线；所有原l=1/137、D=−3系数比首项均由同K_*乘r(r+1)给出。全好素trace满足a_v(h_r)/v^r≡a_v(E1)+p r(r+1)A_v，故r与p−1−r真G_Q模p²表示同构。r=p+1旧Dickson²的C首格相消。增加权数并未证明原K_*非零。 [完整证明](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)。

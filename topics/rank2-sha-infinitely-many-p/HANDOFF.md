@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 17a7618e71c598455e72b543ea38c7128afff0f2；私库 5c3a4fd16e10a57fa1b37a5db5a98a2c0ebb19e0；2026-11-30 17:50:28 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:50:27 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 3b1b466738151e533161e358aba7fde9ebaed7ec；私库 7d1f1e1d52ba88a35880405b715239fe1ada8eaa；2026-11-30 17:51:17 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:51:09 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：保持两条不同原ray
@@ -29,7 +29,7 @@ API读取（非pull）：公开 17a7618e71c598455e72b543ea38c7128afff0f2；私�
 **proper p³原完整总和。** 原双支/两middle箭/137 D†D/proper p²极化/PT与Nek/GZ已付；bad⇒原B_(p−4)=0，非零才给目标。[原绝对cycles](results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)保指定路径，eVDχ=ι_pT_p，原门T_p≠0；[全crossing](results/R1082-exact-transverse-intersections-and-two-eisenstein-convolutions.md)保137×4路径、∞补偿、分歧支及ℓ减项。
 [三权/整投影](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)以同一全部Galois/gluing商的p′J付原P=e_r到p⁴，r1/2各真p-new线；[中央零](results/R1082-central-winding-zero-and-two-separate-p2-contents.md)付d0=0、d1,d2各p²。[原两平方](results/R1082-decorated-central-windings-and-two-original-square-roots.md)保真Sym/2/p权，c_r°=(−1)^rC_p modp、u_r²=137^r d_r/c_r°。
 [互换真参数](results/R1082-reciprocal-fixed-parameters-for-the-two-original-half-integral-maps.md)在p67mod168、(137/p)=+1用−3辅助，同φ的l1/137负D映射保−3/−411全部proper类、两水平端与137权；原−3基准单位，固定筛后u∈p²⇔真series∈p²。
-[同一真mixed系数](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)：原common整Hecke全部路径g=(a b;pc d)给midρ_r(g)m_r=1+p r(r+1)bc/ad modp²；−411完整加权包恒定0、−3基准H_*单位，(d2+3d1)/p²=24C_p(K_*/H_*)² modp。**K_*非零仍欠**；不以单路径/任意切向量代原包。全短权与原双闭环稿待审，继续固定137相对首差。
+[同一真mixed系数](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)：原common整Hecke全部路径g=(a b;pc d)给midρ_r(g)m_r=1+p r(r+1)bc/ad modp²；−411完整加权包恒定0、−3基准H_*单位，(d2+3d1)/p²=24C_p(K_*/H_*)² modp。**K_*非零仍欠**；不以单路径/任意切向量代原包。[全部短权](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)：1≤r≤p−2每号仍唯一真p-new h_r，全实际Hecke整代数共同投影给同K_*与r(r+1)；所有好v有a_v(h_r)/v^r=a_v(E1)+p r(r+1)A_v modp²，r与p−1−r真归一GQ模p²同构。r=p+1的旧Dickson²首格C严格相消，不能充原K_*。双闭环稿待审，继续固定137相对首差。
 
 ## E389：同一旧非core点的真实下降
 
