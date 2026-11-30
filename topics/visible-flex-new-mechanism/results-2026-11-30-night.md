@@ -36,3 +36,5 @@
 - [五材标全文§5：联合两端28点的全域刚距界](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：d_rig²≤3√6 E、D最优全域杠杆、PSD正根与完整双端二次弦；有限采样不自动给全域上界。
 
 - [等面积终像在任何材料注册下的内径缺口](results/R938-the-intrinsic-diameter-of-the-terminal-equal-area-strip-under-any-registration.md)：全截线/真实折回路径给终<.977、初>.988，有限容差与小像邻域明确；不排已释放的整XYZ。
+
+- [B正框真实1/0返回](notes/2026-11-30-r940b-positive-spatial-frames-on-the-two-saved-b11-motions.md)：各真q/P与完整费用、208独网缺口；6件保原整段接联合材料弦及实际全域幅上包。
