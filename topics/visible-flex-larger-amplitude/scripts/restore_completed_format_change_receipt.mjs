@@ -10,6 +10,51 @@ const source = document[key];
 if (source.format !== 'whole-before-and-after-scientific-files-v1') throw new Error('Unknown receipt format');
 const git = (...args) => execFileSync('git', args, {maxBuffer: 20_000_000});
 const digest = (algorithm, bytes) => crypto.createHash(algorithm).update(bytes).digest('hex');
+
+// These three completed format-change receipts repeat dependency objects from
+// independently committed publication deliveries. Open the immutable administrative
+// delivery in its own historical directory before reusing its exact declaration.
+function expandDeliverySources() {
+  const shared = source.shared_delivery_sources;
+  if (!shared) return;
+  if (shared.format !== 'completed-delivery-dependencies-v1') throw new Error('Unknown dependency source schema');
+  const trees = shared.directories.map(({commit, path, tree}) => {
+    if (git('rev-parse', commit + ':' + path).toString().trim() !== tree) throw new Error('Unexpected delivery tree');
+    return git('ls-tree', '-z', tree).toString().split('\0').filter(Boolean).map(line => {
+      const tab = line.indexOf('\t');
+      const [, type, oid] = line.slice(0, tab).split(' ');
+      return {name:line.slice(tab+1), type, oid};
+    }).filter(item => item.type === 'blob').sort((a,b) => a.name < b.name ? -1 : a.name > b.name ? 1 : 0);
+  });
+  const cache = new Map();
+  for (const row of source.ordered_receipt_rows) {
+    if (!Array.isArray(row[5])) continue;
+    const [group, position, keys] = row[5];
+    const file = trees[group]?.[position];
+    if (!file?.name.endsWith('delivery.json')) throw new Error('Unexpected publication delivery name');
+    if (!cache.has(file.oid)) {
+      const size = Number(git('cat-file','-s',file.oid));
+      if (!Number.isInteger(size) || size < 1 || size >= 100000) throw new Error('Unexpected whole delivery size');
+      const data = git('cat-file','blob',file.oid);
+      if (data.length !== size) throw new Error('Incomplete publication delivery');
+      const dependencies = JSON.parse(data).$complete_original_delivery_layout?.dependencies;
+      if (!dependencies) throw new Error('Missing original dependency declaration');
+      cache.set(file.oid, dependencies);
+    }
+    const original = cache.get(file.oid);
+    row[5] = Object.fromEntries(shared.key_sets[keys].map(key => {
+      if (!Object.hasOwn(original, key)) throw new Error('Unknown original dependency');
+      return [key, original[key]];
+    }));
+  }
+  delete source.shared_delivery_sources;
+  const data = Buffer.from(JSON.stringify(document) + '\n');
+  const oid = digest('sha1', Buffer.concat([Buffer.from('blob ' + data.length + '\0'), data]));
+  if (data.length !== shared.previous.bytes || oid !== shared.previous.git_blob_sha ||
+      digest('sha256', data) !== shared.previous.sha256) throw new Error('Incomplete previous whole receipt');
+}
+expandDeliverySources();
+
 function directory(commit, expected) {
   const tree = git('rev-parse', commit + ':' + source.directory).toString().trim();
   if (tree !== expected) throw new Error('Unexpected historical directory');
