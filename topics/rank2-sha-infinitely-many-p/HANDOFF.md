@@ -14,7 +14,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；均未变，QUEUE正确。
 23:48执行器恢复；旧tmpfs树已失，23:52重新部分克隆两库（blob:none/单main/depth1024/cone+sparse-index）并实际pull。当前各.git在 /dev/shm/rank2-public-worktree-20261129-2352、rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接。后续pull不截短浅历史。22:54–23:48故障期API小文本提交已由本次真pull接回；API记录保前H。根checkpoints保sync/push-retry/register-v2脚本及source/config，令牌不落文件。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8暂API小文本备份，API不计pull，恢复即实际补拉。
 
-API读取（非pull）：公开 50bfcc674147f5e60df22f0405b5b6e5cdd0dd60；私库 0c9fd2e4d00fa6cf68deba8a512341582dab38d8；2026-11-30 00:18:53 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 7b4a91c67074dedd2ce4aa1f5b427cb29673739b；私库 0c9fd2e4d00fa6cf68deba8a512341582dab38d8；2026-11-30 00:19:00 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：晶体平面、全tester与多来源限制
 
@@ -50,3 +50,6 @@ R1079全Cartan、固定有限族、E17 m_p∈p³、R295 S、E63八阶见前H/ope
 
 
 [R1082：真三叉Gysin与原q箭头的完整本原Euler比](results/R1082-projective-split-ray-tripod-and-primitive-euler-factor.md)：全projective q-frame的真degree q(q−1)与原primitive共edge积分q−1抵消；独立核三点kernel全部collision及真π₂。原−43两θ未分歧根t=1精确，Uq=q+1−q⁻ʰa_q(f)=det(1−Frq|T0)。faithful差的norm ideal付完整modp低格；regular处单位，但仍是同一原类，没有提供非零。
+
+
+[R1082：两张真symplectic-frame上的完整首导](results/R1082-two-symplectic-frame-good-prime-first-derivative.md)：全basis/common-scalar的Cartesian transfer仅除m=(q−1)/p单位，det分量及SL₂平方类精确给−½Σ_{ε=1,e}Σ(i−j)Iij(ε)。q≡3 mod4可取P±Q；两个θ完整一阶槽与389两箭头均保，原p有限平面不变。尚未给真三杯非零。

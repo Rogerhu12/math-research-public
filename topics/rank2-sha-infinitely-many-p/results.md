@@ -212,3 +212,6 @@
 
 
 **R1082：真三叉Gysin与原q箭头的完整本原Euler比已证明**：全projective q-frame的真degree q(q−1)与原primitive共edge积分q−1抵消；独立核三点kernel全部collision及真π₂。原−43两θ未分歧根t=1精确，Uq=q+1−q⁻ʰa_q(f)=det(1−Frq|T0)。faithful差的norm ideal付完整modp低格；regular处单位，但仍是同一原类，没有提供非零。 [完整证明](results/R1082-projective-split-ray-tripod-and-primitive-euler-factor.md)。
+
+
+**R1082：两张真symplectic-frame上的完整首导已证明**：全basis/common-scalar的Cartesian transfer仅除m=(q−1)/p单位，det分量及SL₂平方类精确给−½Σ_{ε=1,e}Σ(i−j)Iij(ε)。q≡3 mod4可取P±Q；两个θ完整一阶槽与389两箭头均保，原p有限平面不变。尚未给真三杯非零。 [完整证明](results/R1082-two-symplectic-frame-good-prime-first-derivative.md)。
