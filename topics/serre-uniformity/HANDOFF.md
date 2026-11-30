@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：3b618adbf27a55b3158af6dd7a8b3180e1619191**（2026-11-30 21:22:54 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：cfdc7ac0bc692e5b6834752fad38ff0cc618728c**（2026-11-30 21:26:19 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，21:09原生pwd复查仍报无可用环境；本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-all-integral-indices.md)、[完整open前态](open-archive-2026-11-30-before-all-integral-indices.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-full-CM-Eichler-identification.md)、[完整open前态](open-archive-2026-11-30-before-full-CM-Eichler-identification.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -36,9 +36,9 @@ R1529–1558真Ξ主互反抵消及全部零支保open/前态；B₁=1不得套�
 
 ### O1：完整正块、原两jet与实际primitive
 
-[R1601](results/R1601-original-second-bad-prime-and-complete-P3-Jacobi-residues.md)原第二坏p算子精确为−(1+x∂)全圆插值，h_p=−54、h_3p=−27d₀。完整Fermat Cartier给全BXP留数及原P3双向式，首k个奇槽已充分且由不含p邻居的固定有理格和读取；真χ首槽及m₂/m₁=27/32给全偏置必要行(9)。保β1/β^p、P2和全部前缀，单位高槽不代原低槽或失配。
+[R1604](results/R1604-original-four-CM-lines-full-Eichler-primitive-and-literal-TA.md)第二坏p的齐次多项式全分成四条CM线，原2/λ标记整格给固定源G的二次Eichler原函数；全p整化必须保+J₂(R^(p²))/p。全节点Wronskian和单位双对角把真实N_w字面锁T_A(1−B)，尺度全消得J₂^[p]=T_A(1−B)/(sP)。原P3双向等价9ℒN_r=−χP且χ=−m₁；完整偏置/P2仍未排。
 
-[R1599](results/R1599-original-level-sixteen-harmonic-theta-and-full-Fermat-primitive.md)原完整坏p和降为级16权p的真球谐尖形式，所有p倍槽及秩零分解均付；同X(12)全部尖极阶<p锁唯一Fermat有限原函数。全XP含β1的Bézout核把指定χ下原P3双向化为该整条恒等，保实际r全前缀/P2/整除，未把圆点单位代首槽非零。
+R1599/1601原级16权p球谐尖形式、全坏倍数及Fermat有限原函数已付；第二坏算子给h_p=−54、h_3p=−27d₀、全BXP留数与P3双向，首k奇槽充分，m₂/m₁=27/32。全部χ/β1/β^p、前缀/P2及整除保原文/前态，单位高槽不代失配。
 
 R1596原判别式二整阶、全规范左右邻居、V_F=D·P_F与带权对合已付；R₁全圆恰单零。两端良奇Hecke角色、T₃²=T₉−9I及全部角度权/三分母轨保原文；圆点单位不代P_F(0)非零。
 

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原四条CM直线与全去坏位Eichler原函数的字面识别**：[R1604](results/R1604-original-four-CM-lines-full-Eichler-primitive-and-literal-TA.md)第二坏p的齐次多项式全分成四条CM线，原2/λ标记整格给固定源G的二次Eichler原函数；全p整化必须保+J₂(R^(p²))/p。全节点Wronskian和单位双对角把真实N_w字面锁T_A(1−B)，尺度全消得J₂^[p]=T_A(1−B)/(sP)。原P3双向等价9ℒN_r=−χP且χ=−m₁；完整偏置/P2仍未排。
+
 - **四裸EDS全部整指标与固定倍数的完幂有限性**：[R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
 
 - **原第二坏素数与P3完整Jacobi留数判据**：[R1601](results/R1601-original-second-bad-prime-and-complete-P3-Jacobi-residues.md)原第二坏p算子精确为−(1+x∂)全圆插值，h_p=−54、h_3p=−27d₀。完整Fermat Cartier给全BXP留数及原P3双向式，首k个奇槽已充分且由不含p邻居的固定有理格和读取；真χ首槽及m₂/m₁=27/32给全偏置必要行(9)。保β1/β^p、P2和全部前缀，单位高槽不代原低槽或失配。
