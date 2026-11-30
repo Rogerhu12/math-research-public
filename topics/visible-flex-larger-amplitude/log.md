@@ -43,3 +43,9 @@ Nov13–14已结束ownership第1批35件仅共享各自独立原resource已存�
 Nov13–14已结束ownership第2批35件仅共享各自独立原resource已存的重复字段。每个源都有真实finished UTC、wait4_observed与原exit/signal；signal不推原因。原启动唯一字段/实argv顺序/PID/namespace/旧状态均保，完整JSON字节与SHA逐件逆核；node scripts/restore_ended_wait4_ownership.mjs 原ownership路径重建整件。原终态/resource/科学输出/输入/父不改，本批净52894B；控制spec ended-november13-14-wait4-observer-companions-2.json保全旧新源身份。
 
 本条公共Actions真实CLI pull于2026-11-30T16:57:56.587600+00:00至4ac9bbf64ec8372b41b27a0b31835d380e9741b3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RET130D — Astra-larger-e4e2a2bf-20261126
+
+Nov13–14已结束ownership第3批36件仅共享各自独立原resource已存的重复字段。每个源都有真实finished UTC、wait4_observed与原exit/signal；signal不推原因。原启动唯一字段/实argv顺序/PID/namespace/旧状态均保，完整JSON字节与SHA逐件逆核；node scripts/restore_ended_wait4_ownership.mjs 原ownership路径重建整件。原终态/resource/科学输出/输入/父不改，本批净67495B；控制spec ended-november13-14-wait4-observer-companions-3.json保全旧新源身份。
+
+本条公共Actions真实CLI pull于2026-11-30T16:58:28.576831+00:00至6618a7809605d613a0058a679a3a1786b696cf50后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
