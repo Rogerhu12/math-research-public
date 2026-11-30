@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯原恢复／整个 v=p、Delta=0 图的 H 单位与八个平方来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md)。800172普通常数支付整个H；准确原P2/Delta恢复D/K，保全部原误差；完整十五原值余八个Ai+BiV，含V0厚度。纯证明，无新增数学执行，未声称该面已空。
+
 - **实际全域普通证书／整个准确 t=0 面排除及原 Delta 关系** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md)；[完整45记录与执行回执](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-metadata.json)。12.993032888秒、exit0，C39四域包括二重线性因子全部普通回返，完整十五RAW目标Kold*S²；整t0闭，t在原商可逆，旧Δt来源给Δ属于原理想。一般3+2仍开，无本次未返目标。
 
 - **唯一新数学目标登记／必要C39的全部常数域、原重数与十五原源普通回返** — [完整输入](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-input.md)；[完整源码](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542.py)。1627行source/492行input全静审，成功旧输入仅在同一次120秒内构造；全部QQ因子/重数、每域31个原模数返回、固定七源与唯一S^deg(g)，成功后expanded普通基证书/厚度/全积DAG/全部15 RAW。内120秒/1GiB/外135，0预执行，未预报结果。

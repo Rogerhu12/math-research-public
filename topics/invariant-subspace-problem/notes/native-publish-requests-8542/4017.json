@@ -1,0 +1,32 @@
+{
+  "number": 4017,
+  "message": "ISP 4017: recover the entire equal-v-p Delta-zero original face and eight square sources",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-equal-v-p-recovery-4017-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-equal-v-p-recovery-4017-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016整t0普通闭、t付/Δ入原I；4017全v=p/Δ0的H付款/DK恢复与八V源，PB头后继待推；一般3+2余图/3971冻尾保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991 p0原闭/u,A,c,p付；3993十V、4001 Δ两头、4002一般I4保。4016实际C39全四域/原重数完整回返Kold*S²，整t0普通闭，故t付且Δ入原I。[4017全v=p且Δ0恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md)以原P2和Δ给2yHD+J=4Δ/(A²c)−4(6x−5)P2/(3p)；27J+BHH=−2Λ和5504²H−(12Λ−69896)Λ=800172支付整H，恢复D=−J/(2yH)、K=c(2yD−Q)/4并保全部误差。15原来源中7字面零，余PB/PB1/N2/NB/NB1/E2/EB/EB1八个Ai+BiV，V0/t0厚度全保，不从4016反写新输入。下一5e923纯PB最高平方头已全审待发表；631行source/376输入新七源单xFIRST已根全文静审，仍0执行，待前置发表后独立登记。一般3+2/ISP未闭，所有旧失败尾冻。"
+    ]
+  ],
+  "indexEntry": "- **纯原恢复／整个 v=p、Delta=0 图的 H 单位与八个平方来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md)。800172普通常数支付整个H；准确原P2/Delta恢复D/K，保全部原误差；完整十五原值余八个Ai+BiV，含V0厚度。纯证明，无新增数学执行，未声称该面已空。",
+  "logLines": [
+    "4017纯稿2751b665c065532612f1500fe191c9ee50bce1db/9198B/374拆行/SHA256b6279aafa2d8200a23a1a43f89d2b3d1c28789eb716603798b93b5e0cbb51f60全文根审，0程序/导入/试跑，不需新执行作门。",
+    "v=p给2A=xc、p=xcy，原P2与Δ完整消元2yHD+J=4Δ/(A²c)−4(6x−5)P2/(3p)。两显式Euclid恒等式普通返800172，支付H；D/K恢复保P2/Δ和E0/N0/P1/N1误差。",
+    "完整真P2及四个Schur坐标逐项核回；15原源七字面零，八个PB/PB1/N2/NB/NB1/E2/EB/EB1各Ai+BiV，原T1平方保。自由t²=V含V0全部厚度，不反t、V、3x−2或6x−5。",
+    "4016全t0已闭，但本稿独立保持原v=p/Δ0全范围；后继PB头纯证及七源静态FIRST按次序推进，一般3+2与普通ISP仍未完成，旧资源尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md",
+      "blob": "2751b665c065532612f1500fe191c9ee50bce1db",
+      "sha256": "b6279aafa2d8200a23a1a43f89d2b3d1c28789eb716603798b93b5e0cbb51f60"
+    }
+  ]
+}
