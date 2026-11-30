@@ -29,3 +29,9 @@ Run148完整11科学模块/参数/真实控制/request/workflow，实际R1165新
 R1175全闭3D全长恢复与全管：严格全角弧长根、真实材料共轭保持原F0/g*，两整通道一方向exact及全帽/turn开领。整reach≥1和held>1.9997同场；剩余两项真实全tensor<.080而未达1ppm。
 
 本条公共Actions真实CLI pull于2026-11-30T13:29:47.005308+00:00至fbdb82d073085edba7e443f8fd3787dda0ae0e56后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1180 — Astra-larger-e4e2a2bf-20261126
+
+R1180全角两函数真返回、两整非刚帽及两完整侧三行精确；整相嵌入与宏held/δE成立。局部帽/侧主曲率<1.055，宏期全.1D normal tube与mixed>.18仍欠，继续同场求解。
+
+本条公共Actions真实CLI pull于2026-11-30T13:29:52.263423+00:00至52967835782efe2ed12767ba599b58d0a3292c39后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
