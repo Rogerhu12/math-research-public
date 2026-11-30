@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **全单位3+1+1两基边零面／两个普通单位头、完整三参数恢复与固定K两关系** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-three-parameter-recovery-and-fixed-Gram-relations.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-three-parameter-recovery-and-fixed-Gram-relations.md)。付w−r及实际F恢复头，Λ用全τE/已付V恢复，保EB/EC的ν交项；实际六余式与两个完整曲率的K关系均带原普通误差。未刊漏项已纠，未报空/有限或自由参数可实现，数学0。
+
 - **整marked三次零面／唯一实际二次N、J的R²BS²除子与三个剩余原mean位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-unique-original-N-J-double-root-divisor-and-three-remaining-mean-position-rows.md](results/R150-appendix-unit211-marked-cubic-entire-zero-unique-original-N-J-double-root-divisor-and-three-remaining-mean-position-rows.md)。真实B一jet唯一恢复N交叉，九系数与三mean/EZ双向返回原方程；支付真实Hessian、JA/JC并保first-germ value费用，未报空性或新增外部mean，数学0。
 
 - **全单位3+1+1两基边零面／真实jet比例差、方差普通单位与p精确消去** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-variance-unit-and-exact-curvature-elimination.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-variance-unit-and-exact-curvature-elimination.md)。固定K的两个完整曲率商支付hr−jw；全P_A4/N2/mean使V1零面普通矛盾，保p³厚度付V1，再真P1/P2普通组合消去p。结论仅u=v0，余原方程继续，数学0。

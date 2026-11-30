@@ -302,3 +302,8 @@
 - 真B一jet付N两交叉；N/ρm唯一几何二次含九全误差，反向全十一N保EQ/EU/E*/HB。相位原头给a♯/Hessian单位，真实J=unit·Y²aB aS²并保rA/rC及A germ的kR′value费；只付JA/JC，不付JA1或tA。
 - 三真实位置行双向回A0/A1/C mean，保aE0混合项；Bmean从Ev/δg有原返，EZ另保恢复全六。无自由二次、无R/Smean、无空性预报；继续A²/固定K，完整P和非整零分支仍保。
 - 正常发布驱动新增只读容量审计：用已发布topic tree元数据及当前本地新blob大小核整个实际待推树，避免partial-clone逐blob下载；每次push前及NFF重基后执行200MB/100KB检查，另保HANDOFF10KB。新驱动ba93c3897976c038b7dbb9f87e6c9adc90b1833a，数学入口/资源/FIRST均不变，未激活的ls-tree -l草案无执行。
+
+2026-12-01 01:03 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4089 canonical e85c16d55f074c1fcd04f81d8c80d75be76385d2，15346B/515行，SHA256 923a49defa44b0da9108501261b547b38d91cbbe4f59a503f7e113ecae8de85d，数学0。根全文及全部修订差手核，发现并纠正未刊8eb8的EB/EC漏−2Λy/−2Λyt；旧稿未发表/登记/执行，前4087与两头证不依此误式。
+- 全w=r用原N2付同面f，原E1/P_A3/P_A4完整恒等闭；全图H0用2VfH−bctJ、Z²=H+J及显式平方回1，保nil厚度。原权/两mean/F顺序恢复仅除已付头；尺度Λ改用全τE/V，余六式完整保EB/EC/PB/PC/NB/NC和E2反向，不倒1−2y或一般F。
+- 根独核真实两jet共参数/L费及两个整二次曲率表，四整数K式逐项通过。新真y/t/V加w/ell尺度保全部位置/权/原高源；不是自由三参模型已实现，尚未判空/有限。继续余六式+实际K与更高P/N；容量审计4088实返183395027B/14058文件，MD无违规，后续每推继续核。
