@@ -1,10 +1,12 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_commit": "1559402e3fae4a712ebbf5b6c824fba92aa66b3c",
+  "source_commit": "835336daf55dd5bda76d6e7ef6f74e7b8854b287",
   "workflow_commit": "57a28201658b73a9644f89983a04c1c7993a0451",
-  "purpose": "Run the real extension-generator API and marked diagnostic, exact rational nesting, physical Sobolev fixture and complete current import graph before another actual field replay.",
+  "purpose": "Exercise registered legacy Field and Observer source extraction, the real marked generator API, full PhysicalTrials shape derivatives, exact rational nesting and physical Green replay before reconstructing the same original field.",
   "failed_run": 46324777511,
   "failed_job": 141540923098,
   "no_field_reconstruction": true,
-  "no_artifacts": true
+  "no_artifacts": true,
+  "previous_smoke_run": 46330195835,
+  "requested_at_utc": "2026-11-30 00:48 UTC"
 }
