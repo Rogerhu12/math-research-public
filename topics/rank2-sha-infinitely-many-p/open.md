@@ -133,3 +133,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：对同一SS CM Miller函数逐项取唯一深p根，全部正向矩严格零；反向矩精确落原有理点R/p的通常有限Kummer线上，非零当且仅当(log R/p²)(b_p−b1^p)非零。Teich权筛选、深度p(p+1)−1、break1及真实点除p均逐项证明；未将局部根当全域p²提升。 [完整证明](results/R1082-the-second-local-miller-moment-and-the-actual-usual-kummer-line.md)。
 
 已证明：在每个真实unram SS标，用唯一p′torsion lift和完整Hecke迹消去旧Kummer坐标的逐vertex常数，得到同原h1的二位整误差多项式；每个vertex三次齐次项非零，而原g′137(−5q)/p²是完整divF加权和。保原CM全包与实际旧对数和精确零，没有用单点非零替代周期。 [完整证明](results/R1082-pointwise-old-kummer-subtraction-and-the-complete-unramified-cubic-error.md)。
+
+已证明：全X[p²]真实轨corestriction（含非primitive inverse权pλ）给全域二阶类，其归约严格等于完整N_[p]B低矩，保同q精确p²阶及同study第二局部Kummer读取。参考格β_X全域消，物理β_h仅余c_h cup Z^N；每个非零额外good残数必须完全split CM第二分点，全部原标与pushforward保留。 [完整证明](results/R1082-the-actual-second-division-orbit-norm-lift-and-remaining-weight-four-obstruction.md)。

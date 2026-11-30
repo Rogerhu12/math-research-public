@@ -273,3 +273,7 @@
 - 2026-11-30 20:59:53 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明同一完整Miller值的第二局部Kummer读取和实际usual有限线比较；完整极点项在精度外、两Teich字符保留b1/bp，按真ramification break与原点除p确定统一归一，不以通用函数例子宣称原CM系数非零。 发表前两库真实pull --rebase成功：公开127f89f0371953cb883797d0483e2ecb9c69280d（2026-11-30 20:59:47 UTC）、私库8dc8c1f2278098cb11d93bfa79183931c64f6488（2026-11-30 20:59:53 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 21:04:00 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明逐unram CM标的旧Kummer全图扣除及真实三次余项。所有Hecke邻点与torsion lift总和严格匹配，标量Brandt缺席杀逐vertex常数；完整genus和仍是原待付非零门。 发表前两库真实pull --rebase成功：公开1e72bdedfe95c614779960866bacb4886c0113e3（2026-11-30 21:03:55 UTC）、私库dfebc60c66b809689b27f0598dd08fa74ed5600c（2026-11-30 21:04:00 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:06:20 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明实际p²轨的全域corestriction塔、精确function norm与完整第二divisor pushforward，保同q及p的原读数；按真参考格lift筛掉所有不split第二CM分点的good奇异。物理c_h仍保、未将椭圆群乘p误当原CM同源。HANDOFF正常归档压缩。 发表前两库真实pull --rebase成功：公开0db6e0607df30798077633c86ea5307069620800（2026-11-30 21:06:15 UTC）、私库48cd2184efd76bd3b9821de3e1d1ef649d26aad1（2026-11-30 21:06:19 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:06:34 UTC｜推送非快进后立即两库真pull --rebase：公开575d4819534efd961f2298e5b6ff612310f8f76e（2026-11-30 21:06:30 UTC）、私库48cd2184efd76bd3b9821de3e1d1ef649d26aad1（2026-11-30 21:06:34 UTC）；四README未变、QUEUE保持，重推同一结论。
