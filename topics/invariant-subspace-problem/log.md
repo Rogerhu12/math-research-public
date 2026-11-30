@@ -69,3 +69,9 @@
 - 全14数学阶段实返：全15真实Frobenius值/8zero/实际NUM-DEN/31转换，七序各扫后15标签，唯一S^0=1，全纯m LCΜ正清、15actualDEN/RAW返回及固定五支持剥除。第二PC使gcd1，后五仍扫描；非零原乘子恰P2/PC。DCLEAR度53/44项、paid度13/4项、C40度40/41项；全部profile/实际乘积/计数见完整metadata3c26f9726f32d96891d3bbb1bbed2799aea9f590。未导出C40系数或因式，未称u0闭。
 - root与geometry全文220split行核：C40由公开确定算法及真实identity定义，不靠hash猜因子；全八差/u/v³v²/w/已付逆有限回填分层准确。手展QcAc−9Bc=94−24m，3674及22044关系，真FN系数共同unit。A0保C40所有重数长≤40；nil幂外倒序/次数内升序给≤3生成，商与支持局部化不增长，规范核心≤120。实际位置与未规范w/κ不计，全未知m继续。
 - 当前无数学运行；4128全部登记尾返完不重启，4123冻结尾不续。后继只静态准备完整C40所有因子/原m的15原桥、固定七序与唯一S5，不提前因式/执行。私库21:33:37.556358UTC真pull/read555c9ab63aa2dde5eb3c4a1e75fadcf0fbbc76c5，README不变/QUEUE精确进行中；公开本数学前真pull/read e759addf13d9c5d86d284858e39b8738c77409e2，两README不变。整Φ0相位ab092与四邻新二次4c001继续。
+
+2026-12-01 05:38 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4130 canonical ab092f95c8893255af86da8611b29def073b54e0，11703B/332换行 SHA256 b1315a742d7216413987024d3cf155508e64b09758772ddcd3ee812739229f12；相对6637b仅配套引用42f40→a645，无公式改变。root全文逐式手核(5)(6)(8)–(19)，另定点读08eb中心/recurrence/实际剪切及6314真实十二次头Qph原单位来源。
+- 新ordinary链从真实n(TF*)六系数及recurrence费，经过Qph/eC完整平方差，接一般HB三点向量与RV，保HB²/δU及未商实际第1/5坐标。中心消去全部δt/δS/δJ/δR/δK显示，得16kSB²+4Rcal kSB+Rcal²；Rcal只旧A逆定义，原图再付款ξ=4kSB/Rcal。没有倒n0/n1/qn或未知位置头。
+- geometry全文332并核canonical唯一引用变化、08eb §§1–4/6314 §§1–4.1及刚审a645/4ea/a0ac；独立展开TF*、两平方差、D5坐标和两R图权，无阻断。Rcal'=θRcal、kSB'=θkSB、ξ'=ξ，全常数二次及全部nil/∞保；不把常数环境自由2误称整个临界商自由2、不宣位置核心空性。0数学程序/import/AST/pilot。
+- 4129已实际push be800354d4b4932b2bde163fe01c586466e9ca9b；最新真pull/read5140cd0e1eac760f1ede5c64df927e1a4d20ac1a于21:35:33.217897UTC，两README未变。全C40字段新完整输入只静态准备；真N2新四次7500、四邻总和二新二次4c001与更低中心位置8ef214全原链继续。普通ISP仍开。

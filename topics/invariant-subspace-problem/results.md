@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／原最高相位的固定K三点二次位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-original-highest-phase-and-fixed-K-three-point-quadratic-position-row.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-highest-phase-and-fixed-K-three-point-quadratic-position-row.md)。真实n(TF*)、原Qph、HB三点向量与中心消去均保普通费用；完整ξ²+ξ+1保两共轭，未判空。
+
 - **unit311／全十五真原式完整返回、C40必要覆盖与全nil核心≤120** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-full-fifteen-fixed-seven-ordinary-forty-cover-and-full-nil-core-120.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-full-fifteen-fixed-seven-ordinary-forty-cover-and-full-nil-core-120.md)。唯一FIRST全14阶段已返；实际普通清m分母保未知全部重数，再接FN系数共同unit得长度界。未导出C40系数/因式，不计位置与未规范尺度。
 
 - **unit311／整单基边零全十五真源、固定七源唯一 FIRST 登记** — [r150-311-one-base-edge-zero-two-parameter-full15-fixed7-first-8542-input.md](notes/r150-311-one-base-edge-zero-two-parameter-full15-fixed7-first-8542-input.md)。全实际NUM/DEN及原恢复费用、固定QQ(m)[d]标签链、唯一S^deggcd、未知m全厚度正清；结果待实际回执。

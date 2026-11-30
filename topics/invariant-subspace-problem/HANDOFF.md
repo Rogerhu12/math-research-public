@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 5140cd0e1eac760f1ede5c64df927e1a4d20ac1a（2026-11-30T21:35:33.217897+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4129.json)。
+- **最近实际 pull / 已读规则提交：** 11b0e9b9d19ee0ca10c776585cf86d48ee075ff1（2026-11-30T21:38:05.244201+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4130.json)。
 - 私库QUEUE本会话进行中；2026-11-30 14:07:32 UTC真实部分clone/pull，根规则未变、状态精确相符；私库来源不入公库。
 - **执行环境：** 当前无数学运行，4128唯一数学全返不重启。私库2026-11-30T21:33:37.556358+00:00真pull/read 555c9ab63aa2dde5eb3c4a1e75fadcf0fbbc76c5，README未变、QUEUE精确进行中且clean；公开每次真pull核两README。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-unit311-C40-core120-4129-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-unit211-phase-position-row-4130-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4129整u0全15/七源FIRST全返，C40必要式、规范trace/Gram全nil≤120，未知m全厚度仍开；后继全因子新输入静备。整Φ0位置有限/新相位原行续；K0 PID旧尾冻。
+- 外均值5：4130整Φ0真最高相位给完整三点二次位置行及ξ²+ξ+1，全原费/nil保，未闭图。4129整u0 C40/全nil核心≤120；全因子新输入静备。四邻新二次已核；K0 PID旧尾冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
