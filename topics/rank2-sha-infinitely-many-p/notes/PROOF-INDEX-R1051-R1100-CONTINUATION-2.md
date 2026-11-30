@@ -464,3 +464,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：移动split导子的完整最小theta头已证明**：11(473p+1)/4=ds²给显式norm-one Pell单位，其p处真反不变类非零；GS短Euler例外界、genus与随机Selberg筛消两p-class群，Iwaniec给≫X/log³ᐟ²X不同p。真实singleton FL线横截两Qp二次线，故最小B=O、两theta头在完整O[Cp]上rank2；新背景最终原首导非零未付。 [完整证明](../results/R1082-moving-split-pell-minimal-theta-head.md)。
+
+
+**R1082：移动tame惰导子的完整射线扩展已证明**：真κ(−1)=1、原ad三个二次分量、已分歧层pr₁整截面及完整modulus层数均付；最大p射线/环类字段真相同，两原induced轴、同时diamond及全部四项norm保留，额外χ_d(q)不能删。两最小theta头在原相容正密度研究素数的密度一子集上为完整rank2；p≡3 mod389时m473的两新属根数皆负，不能作非零中央值种子。 [完整证明](../results/R1082-moving-tame-inert-full-ray-maps.md)。

@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 5d7d79e39401b7aefa3c2017034f164b5ea7b1eb；私库 3faac597e2f8651600bf91b5e6ecf7c92ae17ab6；2026-11-30 01:03:34 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 ac6e6c89e7f44c7d0429468585cc23075aae4859；私库 06efcdd528cfc41821fd916ce4ef14870e39d06a；2026-11-30 01:05:05 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -52,3 +52,6 @@ K=Q√−p、389split，完整h_K及prime-to-p子群真迹。central已写原D_p
 
 
 [移动split-Pell头](results/R1082-moving-split-pell-minimal-theta-head.md)已根全文审发表：Pell局部单位、GS例外的多重计数、genus及Selberg权D^o(1)、Iwaniec真不同素数、CEGM两singleton线、DFG返回与完整q环均核。数量仅含已实施同余/trace条件；不能把任意额外非阿贝尔Frobenius筛选塞入Iwaniec计数。
+
+
+[tame惰导子扩展](results/R1082-moving-tame-inert-full-ray-maps.md)已根全文审发表：κ在−1的全符号、三个adjoint二次、真LLZ完整modulus/pr₁截面、最大p字段相同、两原轴和全部四项norm均付。去掉split norm限制后类群/FL结论为原相容正密度p中的密度一。m473与p≡3 mod389给(d/389)=−1，两新属E^D±根数皆−，不得用它们作非零中央值；geometry另做固定c改号及完整e_CM有向三杯。
