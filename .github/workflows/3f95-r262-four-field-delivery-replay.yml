@@ -1,0 +1,45 @@
+name: R262 four physical fields and three current-field meshes
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/3f95-r262-four-field-delivery-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-r262-four-field-delivery-replay
+  cancel-in-progress: false
+jobs:
+  physical_recovery:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - name: Read the fixed replay driver
+        uses: actions/checkout@v4
+        with:
+          ref: c03916a56baa779de9f1c87df9fccfb6e27749b0
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /topics/visible-flexible-closed-surface/scripts/3f95_r262_delivery_replay_ci.py
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - name: Install original numerical versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Rebuild four fields and verify the fourth field and its three meshes
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          M12_RECOVERY_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=topics/visible-flexible-closed-surface/scripts/3f95_r262_delivery_replay_ci.py
+          echo '2ff0a118e4c0617baee900e0e6a075f2b4813f75751a3130b173a48d9dad2a3e  '"$file" | sha256sum --check
+          python -u "$file"
