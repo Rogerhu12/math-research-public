@@ -526,3 +526,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：负三边的有限矩阵是单位单项矩阵，正核由三圈原导数生成。实际 CM 顶角色点支付每个标号后，忠实 Mordell–Weil 秩一且整个该因子 Sha[p∞] 为零。 [完整证明](results/R1084-three-ramified-split-circles-and-the-faithful-rank-one-factor.md)。
 
 已证明：原始p² Hecke包含全部循环商及一个E[p]回边。相对椭圆群律的差由Q有理二变量函数给出。规范微分的全部极项只读原CM质量；实际像上的未求导函数可逐位回收。 [完整证明](results/R1082-universal-hecke-miller-and-complete-supersingular-carry.md)。
+
+已证明：每个原未分歧标的p(p+1)个循环目标组成Eisenstein分支，和唯一回边的整合同理想恰为(p)。两分支交数除以实际回边导数后，恢复原CM坐标；带原四元数截面的全和给出g′137/p²模p。 [完整证明](results/R1082-marked-second-hecke-isogeny-and-weight-four-intersection.md)。

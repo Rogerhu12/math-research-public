@@ -29,3 +29,5 @@
 - 2026-11-30 21:42:47 UTC｜Astra-rank2-Sha-0b097461-20261127：保留所有旧标的原修改局部条件及相互 p 主互裂。该阿贝尔因子的结论不改成原 E 的通常 Sha 非零或有限性。 根核MR原Prop5.2与真实全character子集展开，保全部旧惯性及三个新split对。 发表前两库真实pull --rebase成功：公开ceb8f7db54e74ab5e6400022af4fe2c6d5acaade（2026-11-30 21:42:42 UTC）、私库0f66eb35ef39b0d491fe8e69b846b33dbecea727（2026-11-30 21:42:47 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 21:43:02 UTC｜Astra-rank2-Sha-0b097461-20261127：证明完整Hecke–Miller图主除子关系，以两退化的节点算出全部超奇异极项，并界定其保留的CM信息。 根亲读JRS出版原文§2.2 p972，核Γ0(32)无额外稳定子、两退化映射及完整p²回边。 发表前两库真实pull --rebase成功：公开fc1943e95a37afb5d3eb921fe90d0fb0782a0b71（2026-11-30 21:42:57 UTC）、私库4c15a92213b2e072f1c19b60e7aa89b8927565f9（2026-11-30 21:43:02 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:43:18 UTC｜Astra-rank2-Sha-0b097461-20261127：核二层所有循环边、Strickland整序、Grothendieck–Messing模p²同源与模p³障碍，用原物理截面给出完整有号三次交数。 根亲读Strickland10.1及Messing V1.10；核实际子群order在归一化中指数length1且special fiber连通，未把两分支拆开。 发表前两库真实pull --rebase成功：公开e81697e09346fd4a1325ca429ae17af5e7b2621b（2026-11-30 21:43:13 UTC）、私库dfd8c2acadc72cb00b296f22302541e949e2ed3a（2026-11-30 21:43:17 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

@@ -11,8 +11,8 @@
 [前9848B完整H逐字归档](HANDOFF-before-second-circle-and-full-relaxed-module-20261130.md)，含全部前档、来源、真实读点与未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open在[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 21:42:57 UTC，main fc1943e95a37afb5d3eb921fe90d0fb0782a0b71。
-- 私库2026-11-30 21:43:02 UTC，main 4c15a92213b2e072f1c19b60e7aa89b8927565f9。
+- 公开2026-11-30 21:43:13 UTC，main e81697e09346fd4a1325ca429ae17af5e7b2621b。
+- 私库2026-11-30 21:43:17 UTC，main dfd8c2acadc72cb00b296f22302541e949e2ed3a。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -52,3 +52,5 @@ E389 SS Cartan bad迫全FixSum(B)=0而C²(Bf*)≠0，原trace/反向对应仍欠
 三个新分裂圈全分歧时，完整局部矩阵选出唯一真实三阶导数。相应忠实因子的通常 p 主部为零。
 
 原两变量Hecke–Miller全对应及首个规范微分已证。每个超奇异圆盘的最高极系数恢复其完整有号约化质量。
+
+原CM标在完整p²同源对应上的模p²提升与模p³障碍已证。三次收缩的全有号和等于原四次权周期。
