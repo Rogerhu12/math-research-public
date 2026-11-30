@@ -99,3 +99,9 @@
 - 必要P2→PC原标签/C40形成只为新全部字段目标，同预算保全15真值/NUM/DEN/实际RAW和旧单位剥除；不运行4128旧七目标，不迁4123及其它冻结尾。一次fullQQfactor保全部共轭/原重数，每字段全部31普通模数商和每次QQ[m]逆Bezout先成，然后全七及唯一固定S5，零支持/零源/非成员均按预定分支不换目标。
 - 每成功字段须全15expanded NUM/DEN/RAW base真实回乘，原φ^e用完整幂差DAG，累计乘积只用普通加乘。全实际AP多项式leaf保在内存，最终Zi=K13 c Fopen Ai+Bacc Oi逐原DEN给K13 c Fopen S^E；不称高次全局乘子全部展开，不删nil或未知m/d头。输入I7/I8全八差、w/v尺度及u误差完整原返回；FN/FP/G2均非代替源。
 - 唯一调用ISP-8542-20261130-unit311-one-base-wholeC40-all-fields-S5-4134-first；Python3.12.14/python-flint0.9.0，单START总120s/RLIMIT_AS1GiB/外135s，含导入/定义/输入/全因子/算术/输出。原生工作流先实际pull/rebase两README门，再准确main登记及同SHA唯一执行，按真实receipt另记全部返回层级。4133已pushd64dc0ade76ebdd9c3a10ed424d74f7289f6c82e；最新实际pull/readecb4a10a63828db7a28c8e88e30b341a69d6bed1，两README未变。当前不预报C40字段排空或普通ISP完成。
+
+2026-12-01 06:02 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4135 canonical c107fc2fa2abc4aca8332ba68b46f47fb0e96897，14803B/412换行，SHA256 af0285e6c2b96711542789010a5a268812481129affa6cc6da2f9cfd25773226。root与geometry已全文逐式静审；定点核a0ac(8)–(12)实际A germ/κθ/kRA单位、631 §7的A−S/C−S、a645真实ζ/e/eS/kBS、f7fc M1及ba57完整中心来源，不扩大旧范围。
+- 真实JA不漏value修正，原n/V/e5的A²与M1给两个余头；双三点极式经两个原jet准确返KD*rA²，(18)(19)全RV符号/ζf5(S)单位保。S/t/k及binomial全费接σZi，普通σ差直接付三头理想；没有倒kRS、D*、单个bj或裸norm，没有给S activity。
+- 每bi图B=−ai/bi，Hi/Cij及δBi保全双向理想等价，全部其它有理原条件同Bi评价并逐层保分母差；两个R图×三个头含所有nil/∞，Disc/相位/PN/mean与尺度不删。root手审(6)(17)–(19)(23)–(33)全部符号/因子，geometry独核同；0程序/import/AST/pilot，未称整Φ0排空。
+- 4134已main登记bd30393bcba5e300f6461678d31bdf0b8e344ff1；run46522466094/job142214626155/attempt1，21:59:54.963179–21:59:59.036472UTC，4.073029551s/0/RSS61096KiB，stderr0。全5/35两域原重数1、62模数桥/14扫描/两S5/两expanded15RAW base及355节点7规则终端全返，Fopen1/E10；完整metadata和原图有限下降证书正单独归档，不重跑。数学前真pull/read bd30393bcba5e300f6461678d31bdf0b8e344ff1于21:59:54.727549UTC，两README未变。

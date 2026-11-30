@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／真 A² jet 的三中心行共同头与 B 三图恢复** — [R150-appendix-unit211-marked-cubic-entire-zero-true-A-square-jet-center-row-linear-head-cover-and-B-recovery.md](results/R150-appendix-unit211-marked-cubic-entire-zero-true-A-square-jet-center-row-linear-head-cover-and-B-recovery.md)。实际值及一阶jet给共轭行ordinary1，再返三一次头的单位理想；每图B及其它全条件同点恢复，未判空。
+
 - **unit311／整C40全字段、原重数与十五原源唯一 FIRST 登记** — [r150-311-one-base-edge-zero-whole-C40-all-fields-first-8542-input.md](notes/r150-311-one-base-edge-zero-whole-C40-all-fields-first-8542-input.md)。一次全QQ分解、每字段全31回返/全七扫描/唯一S5、expanded15原base、原重数和完整积DAG；结果待真实回执。
 
 - **unit211／原中心三线性位置行及更低有限核心** — [R150-appendix-unit211-marked-cubic-entire-zero-original-isolating-center-three-linear-position-rows-and-lower-finite-core.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-isolating-center-three-linear-position-rows-and-lower-finite-core.md)。真实中心三来源双向普通等价，三点商/所有平移差回原；全二根norm有非零手算见证，保完整位置厚度及两R图，未判空。
