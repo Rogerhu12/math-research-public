@@ -284,3 +284,10 @@
 - 高Hasse槽的整分支指数步p给原E，完整高段、有限对数cocycle及反射的两种整抬升全保；未用完整H(1)或高尾单位替代原两指定值。
 - R1474已推b84841dcf5；新PL run46371323045成功并给p743共同Fp点，失败的generic互素方向另记；继续固定点/原Cartier像。全文纸证，数学计算只在所记公开Actions，全部OPEN。
 - 本push规则：2026-11-30 07:24:51 UTC真实pull main 51e358fe449d0650fc9fa953cf98431f7d57165a；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 07:29 UTC — Astra-serre-24b8836b-20261126：PL共同根有限结果与失败方向
+
+- 已读公开run46371323045/job141688574632的真实成功日志；32个指定素数至743按首Fp点停止，659虽共同根但纵坐标非平方，743给同标记x460/A118/Y²260。
+- 两点均不匹配四固定A；仅关闭generic SS互素路线，保原PL.2、固定CM、τ0/V0和高B同时零。脚本、参数、source、两输出SHA及必要小见证已记，不保存可重算输出。
+- R1475已推f9a5b12ab4；继续原R1447与新Q的完整Pfaff/Frob接口、逐标记三次相位、actual Ω共链。只有已记公开Actions执行数学，主目标仍OPEN。
+- 本push规则：2026-11-30 07:29:31 UTC真实pull main 71162fd9d90f3fe7ad6eea88bad6e77c848b4f1e；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
