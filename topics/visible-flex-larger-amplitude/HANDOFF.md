@@ -152,5 +152,5 @@ root于2026-11-30T17:13:40.663468+00:00在公共Actions临时partial sparse clon
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull dbe8668cede3b154f31386ab901af3d5e731f6b7
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 702f8c63d9403f37896f304d33625fae8ccad283
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 7367aa371043e3f9e1bd902d721b84baacde6685
-<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull d2825ad4af4423f02d96a07d5384566f25517c03
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull d5ec91e9cd5241b0bbb0a78ec58cd75364829c31
+<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 2d6e83c21eddff5ac648c32bb21059ad642080e2
