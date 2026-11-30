@@ -2,7 +2,6 @@ name: 3f95 D2 inlet shooting and independent physical mode refinements
 on:
   push:
     paths:
-      - '.github/workflows/3f95-strong-twofold-profile-shoot.yml'
       - 'topics/visible-flexible-closed-surface/ci-queue/3f95-strong-twofold-profile-shoot-trigger.txt'
   workflow_dispatch:
 permissions:
@@ -38,7 +37,6 @@ jobs:
           private_git -C private -c credential.helper="$helper" sparse-checkout set
           private_git -C private -c credential.helper="$helper" checkout --quiet main
           private_git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main
-          git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main
           date -u
           git -C public rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
           git -C private rev-parse HEAD HEAD:README.md

@@ -2,7 +2,6 @@ name: 3f95 D2 physical Cauchy extension around both outer charts
 on:
   push:
     paths:
-      - '.github/workflows/3f95-strong-twofold-outer-cauchy.yml'
       - 'topics/visible-flexible-closed-surface/ci-queue/3f95-strong-twofold-outer-cauchy-trigger.txt'
   workflow_dispatch:
 permissions:
@@ -27,11 +26,17 @@ jobs:
           git -C public sparse-checkout set topics/visible-flexible-closed-surface/scripts
           git -C public checkout main
           git -C public -c merge.stat=false pull --rebase origin main
-          git -c credential.helper="$helper" clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
-          git -C private -c credential.helper="$helper" sparse-checkout init --cone --sparse-index
-          git -C private -c credential.helper="$helper" sparse-checkout set
-          git -C private -c credential.helper="$helper" checkout main
-          git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main
+          private_git() {
+            if ! git "$@" >"$RUNNER_TEMP/private-sync-output" 2>&1; then
+              echo 'Private rule synchronization failed' >&2
+              return 1
+            fi
+          }
+          private_git -c credential.helper="$helper" clone --quiet --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
+          private_git -C private -c credential.helper="$helper" sparse-checkout init --cone --sparse-index
+          private_git -C private -c credential.helper="$helper" sparse-checkout set
+          private_git -C private -c credential.helper="$helper" checkout --quiet main
+          private_git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main
           date -u
           git -C public rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
           git -C private rev-parse HEAD HEAD:README.md
