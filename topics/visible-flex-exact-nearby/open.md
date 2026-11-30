@@ -162,7 +162,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 R200完整192同共根trial W>.000016724476/S>.00013580074699；原96even+32stable、192输出、独立mean与全末端均实收。R191旧3040局部四块<6.64e−8非whole。R183旧128根宽upper不作singularity；R210新192根双侧全收，两group root上界<.001703590857/.000566738377仍不足门；正ordinary dual主费，七域只读分费正在收。整径向/∞仍待，不由finite拟合授逆。
 
-R195保持原94步/Nash/实际height，同selected真支hybrid cut<7.82e−8和Z<5.70e−10自动支付，仅body893A0+80A0φ+4500mean≤8e−4退出。R189真实非线性误差E<4.966e−9t/总weakroot<1.604e−8t；R202真四cut A0<5.82411e−10；R197全rmean<6.667889e−9；R207同physical角全∞+mean原dr-L² cap<5.17e−8。新1–12三组及15窗三角导/无限高尾正在收；t1、其余body、s>0和全负匹配仍待。R184/R186小三强值仅trial。
+R195保持原94步/Nash/实际height，同selected真支hybrid cut<7.82e−8和Z<5.70e−10自动支付，仅body893A0+80A0φ+4500mean≤8e−4退出。R189真实非线性误差E<4.966e−9t/总weakroot<1.604e−8t；R202真四cut A0<5.82411e−10；R197全rmean<6.667889e−9；R207同physical角全∞+mean原dr-L² cap<5.17e−8。R216已付真Robin端k1–3通量，labelled全非线性值界不假设未知analytic迹。新1–12三组及15窗三角导/无限高尾正在收；t1、其余body、s>0和全负匹配仍待。R184/R186小三强值仅trial。
 
 R177完整unitdisk finite77.317404711/whole86.284148259 false；ASQ28原false保。R187全支preJ8.553825，R199下cut费、R203真P97全支4.394308已付；R188 high+∞2.633882607、R206强低tail换费2.347571329；R211原输入三域再收至1.151452957。R209 sparse原全输入18prefix/30组合已实收，finite<7.386493595744、R206后whole<9.734064924744、R211后<8.537946552744仍false，危险列signed联合待；独立mean/postJ/positive/nonlocal/∞不可漏收。R194 turning额外1/6阶仅定性C，不能替数字门。
 

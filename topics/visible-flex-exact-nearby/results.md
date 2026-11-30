@@ -305,3 +305,8 @@
 ### R211 — 原输入三域联合付两自然高带
 
 [完整证明](results/R211-three-original-input-windows-for-the-high-natural-bands.md)：完整原signed divisor整数筛给除190外g<.317，原>2^20加1/3权<.001505；保真实Q T_F位置、190 contour泄漏、完整wrong-sign/alpha。两自然高带加∞<1.151452957，合R209<8.537946552744仍false；不把natural截当physical支撑。
+
+
+### R216 — 真正外端分数阶Robin通量
+
+[完整证明](results/R216-fractional-physical-Robin-flux-on-the-actual-positive-branch.md)：在R195实际Z≤5.70e−10与原selected height上，以labelled Fourier背景/平方零Hilbert fibre重证完整非线性Hs值界；同physical端k=1,2,3有P_k≤−1.96‖Y‖²+2A_s‖Y‖≤A_s²/1.96。独立mean、真实非零残差及全部高度不删，可供不在R处消失的真实能量cutoff。

@@ -111,3 +111,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:21 UTC — R217 actual signed matrix target
 
 逐字审完新source/contract/manifest/workflow；保持原112GLW输入、真正自然反射、χ有限均相位及全physical输出，符号联合后才取输入Gram。已审核复盘算术误差与Q*Q逆界，不把数值eigensolver当证书。18个cut/threshold各7个weighted stacks均逐整slab取upper；normal original输入、strip、dJ/α及R211高+∞全付。仅提交源/合同/身份；实际通过性待run。检查两README于0a06d18840b335725803b1f2508591f48fdf3380，blob均未变。10:20执行环境仍不可用，私库2eb0d448ad545d5d5a92ed1e8295f7bd0ad31c6c规则未变，QUEUE仍本会话进行中。
+
+### 2026-11-30 10:27 UTC — R216 genuine fractional endpoint
+
+根逐字审完原D/M/L/S公式及新labelled algebra证明；全Green用total physical frequency，mean子代数、真实implicit小根与每个marked fibre保留，2^(n−1)标记计数给同实际Hs值界。独立BigInt核全部6个扩背景/域/导数常数门通过；原Robin仿射符号、物理逆角、baseline tail、selected height与通量负号已对齐。不是任意rough图导数Hs界，也不授whole body。根/topic规则核于f72e69ee2cbdcb71153993c1f9db402fdefcb474，均无变。
