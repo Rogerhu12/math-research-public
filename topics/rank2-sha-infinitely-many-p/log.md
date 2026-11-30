@@ -267,3 +267,5 @@
 - 2026-11-30 20:53:21 UTC｜推送非快进后立即两库真pull --rebase：公开0f9069ffca70ba07b36ec7f0364e09756d8f9672（2026-11-30 20:53:16 UTC）、私库d04c315c87de45f91aef0afde44e3e11da4a921a（2026-11-30 20:53:21 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-11-30 20:55:39 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明split三jet实际点源、两个split处逐cochain的FS与独立负点first；根亲读Darmon3.4普通CM分支及3.10完整split Euler公式，未以截断假全群。原9593B HANDOFF正常归档，保全部旧门。 发表前两库真实pull --rebase成功：公开48cff3a29acc562e102684de558b20ce2be7fcf8（2026-11-30 20:55:34 UTC）、私库d9760e2d7e25c75e9248a3a0c0a73622ea5e2dac（2026-11-30 20:55:39 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 20:57:17 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明全群split transvection真实来源，补足J和旧parent两种不同n-division、完整transverse局部值以及旧标两cocycle的逐项互反式；记录单位corestriction的精确反号与其六处mixed奇异费用。 发表前两库真实pull --rebase成功：公开16d67e0318c00c3734f13c36426478aed1195183（2026-11-30 20:57:13 UTC）、私库230e04af7ba0ddf0069bf2be0647fe46031d5f9a（2026-11-30 20:57:17 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

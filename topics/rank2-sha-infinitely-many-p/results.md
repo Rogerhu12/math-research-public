@@ -498,3 +498,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原两真实Miller类延伸到(5/p)=−的unram supersingular CM子射线，全部p²标签仍strict-at-p且在同一q有非零finite测试。由同一divF的完整Laurent主部M0,M1,M2,M_(p+1),M_(2p+1)明确读出原积分权四格的g′137(−5q)/p modp²；非零仍须完整有号和，不能用辅助q非幂替代。 [完整证明](results/R1082-the-original-miller-classes-on-the-supersingular-cm-ray-and-the-weight-four-laurent-readout.md)。
 
 已证明：真实split ring-class导数在原I³系数商上存在，保原整P/P′、非恒定Frobenius修正B与真实division；两个split处完整FS为(S⁻¹−F⁻¹)f，纯X²的两不变量相加，even总投影first为(u_r Z,0)。同一非零局部二次项不能lift原全群环，因此尚非mixed-usual来源。 [完整证明](results/R1084-the-split-ring-class-three-jets-and-the-independent-negative-point.md)。
+
+已证明：原L充分裂且椭圆Frobenius为真transvection的单个split辅助素数，给完整H¹(U,E[n]) Heegner源并能指定原正Sha核心制限制。完整奇异数组可恰为两相邻素差；其xy混合差分有六个非零项，不能冒称usual。实际totram Kummer消失使每个零奇异项同时全local零；两处符号给精确交叉公式。 [完整证明](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)。

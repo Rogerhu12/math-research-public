@@ -11,8 +11,8 @@
 [前9593B完整H逐字归档](HANDOFF-before-split-three-jets-and-second-local-moment-20261130.md)，保全部前档、读点和未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open保[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 20:55:34 UTC，main 48cff3a29acc562e102684de558b20ce2be7fcf8。
-- 私库2026-11-30 20:55:39 UTC，main d9760e2d7e25c75e9248a3a0c0a73622ea5e2dac。
+- 公开2026-11-30 20:57:13 UTC，main 16d67e0318c00c3734f13c36426478aed1195183。
+- 私库2026-11-30 20:57:17 UTC，main 230e04af7ba0ddf0069bf2be0647fe46031d5f9a。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -42,3 +42,5 @@
 [真split三jet](results/R1084-the-split-ring-class-three-jets-and-the-independent-negative-point.md)在Fr_U=s、Fr_E=1的新split r用原整P/P′及真实division得∂=(S⁻¹−F⁻¹)f；原全圈norm仅在I³商消。两个split不变量相加，纯X²迫第一负点读数单位，even总投影的有序first为(u_r Z,0)。原全群局部惯性必在Ns k[G]、其I³像0，故此真实来源不能lift全群、更非mixed-usual。Darmon3.4/3.10原文已读。
 
 原SS E389 Cartan bad⇒全FixSum(B)=0但C²(Bf*)≠0，仍欠同原trace非零/合法反向对应。O7/E17/E63/R295S/固定有限族/306图1156格原门保open档链。三线继续实际全群来源、原父类局部和E137同h1整比较；**主目标未完成，不等回复。**
+
+[全群split transvection真源](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)：r全裂原L、FrE=1+N，原完整D_r点给H¹(U,E[n])，cor=CλZ(λX2·X1−λX1·X2)。完整sing可恰为e1(s−1)的相邻两处差，xy后六处非零；零sing项实际全local零。不能同时冻mixed格并保单位cor。
