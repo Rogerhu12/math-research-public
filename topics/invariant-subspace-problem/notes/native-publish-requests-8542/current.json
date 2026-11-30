@@ -1,32 +1,32 @@
 {
-  "number": 4026,
-  "message": "ISP 4026: replace all eleven H equations by quadratic true D-scale sources",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-full27-quadratic-D-4026-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-full27-quadratic-D-4026-8542.md",
+  "number": 4027,
+  "message": "ISP 4027: prove primitive P15 and the entire theta core length bound",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-primitive-P15-length960-4027-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-primitive-P15-length960-4027-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4026原27全H二次D尺度替换；4025四真θ值、4024 D两头已付；4022 HBx0 Λ/切向；3971尾冻。"
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4027全θ核心≤960且P15本原；4026完整27二次D尺度；4022 HBx0 Λ/切向；3971尾冻。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4021同θ全27、4024真D c2/c3、4025四个无D尺度真θ值已成。现[4026完整二十七条的二次D尺度呈示](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-quadratic-D-scale-original-replacement.md)用真实fD N−μpP的三次δ精确相消及εm=M1+dδε0，形成JD=J0+δJ1+δ²J2；fD=t²B+Uu+Vv且B(0)=Δpos⁴W旧unit，通过长度11的完整普通卷积回收全部FH0..10，故(U,V,16P,11H)=(U,V,16P,JD2..12)。保原U/V、尺度和所有矩阵/mean误差，无fD/t/未知头倒数。P15≤960/y首一10后继已全文根审待逐条推。HBx0 4013q/4014f/4022Λ与真B切向已成，二jet全文核且补引用后待逐条推；其余分拆与x0/HB整图继续，3971等旧尾冻，普通ISP未完成。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四个无D尺度真θ值、4026全27二次D尺度已成。现[4027本原P15与整个theta核心长度≤960](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md)保全部首一三次再二次的六个有序根基，原位置商B长度≤96；Φ15在θ0=−b/a的值Kθ=−576b⁵c⁵η³/a⁵为旧unit，完整Eell/Eeta差项给系数理想1。有限Artin基的全部因子/幂零用有限普通Weierstrass步骤保留，故整个Φ15商长度≤960；真实λ三次环境≤2880，γw仍自由。没有倒未知θ最高头或挑根，不称空。y首一10及原全27/六mean呈示已全文根审待推；HBx0 4013q/4014f/4022Λ切向、真实二jet后继继续。其余分拆与x0/HB整图开放，3971等旧尾冻，普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **纯普通替换／完整二十七条的二次 D 尺度呈示** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-quadratic-D-scale-original-replacement.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-quadratic-D-scale-original-replacement.md)。真实P/N三次尺度项精确抵消，完整epsilon_m保留；利用真实fD的二阶零点及已付常数头，以有限11项普通卷积双向替换全部十一条H，原十六条P全保。未称原图空，0数学执行。",
+  "indexEntry": "- **纯普通有限性／本原 P15 与整个 theta 核心长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md)。全六个有序根基及原位置长度≤16给B长度≤96；真Φ15的旧单位评价支付完整系数理想，保全部零头/幂零的有限普通Weierstrass步骤给整个theta商长度≤960。真实lambda三次环境≤2880且gamma_w自由，未称空，0数学执行。",
   "logLines": [
-    "4026纯稿5a75b1e0d8665e3a18057af6402b94e1efb5510e/8976B/310拆行/SHA256ee7c9690bd98c7d1f6327c6837c464c0ecc86f69e1b44b1a496a873c22cd0ba3根全文核；0程序/导入/试跑。",
-    "真实Q=X+δfD eD及MD=p eDᵀ+eD pᵀ逐项展开P/N，核所有三次δ项和N的真实四分之一矩阵项；fD N−μpP三次项精确相消，JD=fD FH−2μpFP有完整J0/J1/J2，εm=M1+dδε0未丢。",
-    "真实fD=t²Δpos⁴(W+Ht)+Uu+Vv，以已付Δpos⁴W构造11项有限逆，逐j=0..10的普通卷积把FHj回到JD2..12、全部原P及U/V，准确保H11t11余项；逆向直接由JD定义，全部27有双向普通理想等式。",
-    "不倒fD、t、H或未知norm，不用所选四θ值代全27；全部六mean/同尺度原恢复继续，有限完整theta/y后继逐条发布，旧冻结尾不动。"
+    "4027纯稿65ae0498531865415e6e7a5345fde93b064006dd/13365B/408拆行/SHA256feef0a7a60d099157a8371503ee3e8f63deb27a34849120a5696f89c0bba2d9d根全文核；0程序/导入/试跑。",
+    "全原位置环≤16上首一三次再首一二次保完整六个有序根及旧差局部化，得实际B长度≤96，不假设平坦或逐点根。真Φ15在θ0=−b/a的精确Kθ=−576b⁵c⁵η³/a⁵已付，完整Eell/Eeta普通差乘子逐项保，系数理想1。",
+    "每个完整Artin局部因子按残余次数e≤10取实际单位系数；逐幂零层有限首一除法构造u*g，明确新误差−(u−1)r−qr升层，保所有幂零和最高头零因子。全商长度Σe·dimBν≤960，无未知最高头整体求逆。",
+    "实际节点lambda三次给≤2880环境，gamma_w仍自由；这仅有限原核心，未计算矩阵秩/空性，全部27及mean继续施加，旧资源失败尾不动。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-full-twenty-seven-quadratic-D-scale-original-replacement.md",
-      "blob": "5a75b1e0d8665e3a18057af6402b94e1efb5510e",
-      "sha256": "ee7c9690bd98c7d1f6327c6837c464c0ecc86f69e1b44b1a496a873c22cd0ba3"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md",
+      "blob": "65ae0498531865415e6e7a5345fde93b064006dd",
+      "sha256": "feef0a7a60d099157a8371503ee3e8f63deb27a34849120a5696f89c0bba2d9d"
     }
   ]
 }
