@@ -475,3 +475,5 @@ R1084：在原bad p的正TateSha选两原饱和方向X1,X2，同一实际R两轴
 R1084：同一plane域可使R0、R1、R皆原noncore；Wsmall冻结配合P/Q真实校准，迫所有探测共享的norm基点T0可整除，保精确全usual核。每个非平凡原char（含遗漏/partial）faithful真点rank1；任意循环C阶d均NM_C=dM_K、整个WC核阶d。m=1全部p+1核恰原usual线；高层partial仍需核实际局部奇异项。 [完整证明](results/R1084-both-original-axis-fields-and-the-exact-total-cyclic-cost.md)。
 
 R1084：对同一全源P_R的非零局部Artin指数，以真实整多项式逐个去因子；在所有高阶根的Euler误差受控后按monic Φ下降，精确付每级一p，得H(1)∈M_C+p^(j−max vp(a))M_L。故原mixed Y的该阶Sha类在同C消。遗漏首标时，原H1在点商非零，其完整缺标特征值价恰Σ其它p^h；不能将其当C中点。 [完整证明](results/R1084-removing-each-original-unequal-artin-factor-before-descent.md)。
+
+R1082：对同一改正源H^M及全部Euler/depletion，证明每个原辅助变量独立倒置不变。证明保3/11/19/p全primitive twist、原dyadic两相同PS的共同J和真γ³平移，未以prime-to-conductor系数代全源。中央period0与独立倒置使一次、混合二次全消；原二格只余纯L/K两轴，非零未付。 [完整证明](results/R1082-two-separate-involutions-on-the-corrected-original-endpoint.md)。

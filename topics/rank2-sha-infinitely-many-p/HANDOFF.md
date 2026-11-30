@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 8b9231d20141d1401fa02f183bea371b4a8c6c22；私库 b28fa098fc860e30010cf4d7d312cfea6dc0f45b；2026-11-30 17:41:30 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:41:23 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 fa289d9b20c4fa680942f606183355a860693a2a；私库 51b4bd4e9f1848356600d93c739d4854014256a9；2026-11-30 17:44:46 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:44:24 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：分别保持两条原ray
@@ -24,7 +24,7 @@ API读取（非pull）：公开 8b9231d20141d1401fa02f183bea371b4a8c6c22；私�
 
 **D4原杯。** L=√−627p、K1=√−33；N1全部CRT与真实双诱导、三非原wholeSha[p∞]0、两完整种数单位及周期已付。[两原Kato系统](results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)通过实际全sum、移动加性log=Zp及usual0 PT给本原配对Z；原K1单侧轴自由1、第一wild层真formal norm、研究方向圆单位a切全部proper环类层见前档。
 [规范原杯](results/R1082-one-kato-norm-lift-and-the-canonical-original-picard-cup.md)和[原Miller/Norm](results/R1082-actual-miller-functions-and-norms-for-the-study-prime-return.md)精确给<a∪z2,P_c>=½a_L(rec b(P))，a∪z1=0；b(P)用同一Kato/真P的函数及唯一负valuation归一。**固定study值非零仍欠。** 已证辅助中心可检测任意strict方向，不能据此决定固定study。
-真实2-factorBF/Hilbert环类模型待根审。[未平移源整零](results/R1082-untranslated-dihedral-product-is-old-at-two-fixed-places.md)：原Qtheta在2仅level4、137未分歧，所有端点/P-trace/Uℓ对原f恒0；AA/AB旧稿逐字保于该文，仅为被关闭的字面输入。[真实固定改源](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)：H^M=G_L(Mz)G_K(z)、M=8·137²；DN原假设给2/137真test，所有固定标保留。实际Wp cusp带κ²η(M)、两者皆−1，真Tr_p H^M=W^M+U_pH^M。ℓ四方向norm/Gram及(Uℓ²−1)Uℓ降至固定tame，原P0^M为完整四系数总和；局部非零不代全局。
+真实2-factorBF/Hilbert环类模型待根审。[未平移源整零](results/R1082-untranslated-dihedral-product-is-old-at-two-fixed-places.md)：原Qtheta在2仅level4、137未分歧，所有端点/P-trace/Uℓ对原f恒0；AA/AB旧稿逐字保于该文，仅为被关闭的字面输入。[真实固定改源](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)：H^M=G_L(Mz)G_K(z)、M=8·137²；DN原假设给2/137真test，所有固定标保留。实际Wp cusp带κ²η(M)、两者皆−1，真Tr_p H^M=W^M+U_pH^M。ℓ四方向norm/Gram及(Uℓ²−1)Uℓ降至固定tame，原P0^M为完整四系数总和；局部非零不代全局。[两独立involution](results/R1082-two-separate-involutions-on-the-corrected-original-endpoint.md)：同时3/11/19/p真primitive twist、单K槽模4与双槽同PS的J反转配对，给原P^M(ν,μ)分别在ν/μ倒置下不变。全central本来0，故一次与混合二次0，仅两原纯轴二格可能；未证任何轴非零。
 
 **proper p³原总和。** 双支R/O′、M=R²、两middle箭、proper p²极化及137 D†D单位、参考K′√−959与Nek/GZ已付。有限两位界与真RM极化/PT给bad⇒原B_(p−4)=0；[原Betti](results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)非零⇔原全部Heegner首位1，才给目标。全ray四trace三次投影、136原群字、单handle已付。
 [全Weil/两绝对cycle](results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)保原指定路径，eVDχ=ι_pT_p，原门T_p≠0，对面固定2sγ−/p；[全crossing](results/R1082-exact-transverse-intersections-and-two-eisenstein-convolutions.md)保137×4路径、∞补偿、137分歧支及ℓ减项，得原三次P的四项完整卷积。∞p非零未付，变化p块不丢。
