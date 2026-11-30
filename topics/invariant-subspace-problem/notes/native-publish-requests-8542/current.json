@@ -1,32 +1,43 @@
 {
-  "number": 4057,
-  "message": "ISP 4057: recover the HB weight globally from actual jets and mean with old units",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-HB-position-linear-4057-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-HB-position-linear-4057-8542.md",
+  "number": 4058,
+  "message": "ISP 4058: register whole J0 C57 all-fields actual-denominator original-multiplicity FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Jzero-whole-C57-FIRST-4058-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Jzero-whole-C57-FIRST-4058-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4057 HBx0真jet/mean全位置b线性，33原源全保；4056双头闭、C57全域包审毕；前读28e6c08e840b58fe7d59d316a518c113b5b6c757；Dmean边模型续，Sy960尾冻。"
+      "- 外均值5：4058整J0全C57/全域原m FIRST登记；4057 HB位置b线性、4056双头闭；前读a422f4f669193ee345383d105217396e734f53c6；Dmean真两边续。Sy960尾冻，未宣新全域返。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0有Λ/α/(2b±1)/(1+b)/标记S，4037 A/C四位置、4041有序RZ真K与4055负单位权排除沿用。新[4057真实二三jet+mean的全位置权重线性恢复](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)：Tpos由原t/c付，r=T/q；W→qW=b²−Bpos，Bpos=1+z²[2r−l(3−z)]/r²；真EN*/E2*/scalar/Φ余式与fhat差返e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r。字面2(b−b*)=e2−2qW−qb，b*=Jb/2−Bpos+(Hb−1/2)Ω/2，无Hb/未知头逆；(qb,qW,e2)=(b−b*,FW,FP)保厚度。真权重/θA/fhat/EG及完整33原源沿有限差商双向替代，保原amplitude/支撑像/全部∞运输；不把纯位置必要式称有限或空，HBx0仍开，真N3位置行核续。三邻u0分歧4054真P13/H8/Ω续93b3真Dmean/Nw旧dgD²头/边两参；4050仅eta16，其纯支撑/ell/四源/30/Sy960/普通尾冻结，3971/3988尾不动。"
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0/χ0闭，p/t/v−p/Γ/χ原付、Δ入I。4053原J0首算仅C57必要覆盖；现[4058整个C57全部字段、实际分母与原重数NEW FIRST](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first-input.md)已登记，sourceec710bf2/68408B/1742行，input2722a221/21464B/748行，根全新段+旧成功字节前缀及完整input审完。唯一120s/1GiB/外135含旧必要15源输入再生和全部新数学；旧932关闹钟不复制，0预执行/import/AST/预因式。一次完整QQ分解，所有原m，每域先全15真NUM/DEN/S的31cofactor、固定全8，再唯一S^deg(gD)或FS0的原S=φq/e1；全expanded ordinary base、实际RAW/Quad、原m有限幂差、全积和Kpaid7 Fopen S^E普通回。x零与未知D头全部保留，当前未宣任何新字段闭。4056两真B头原覆盖(2χ+1,3A−xc)=(1)只付理想，J0一般仍待本次实返；χ首一四次仅J0开图纯推，所有冻结尾不动。"
     ]
   ],
-  "indexEntry": "- **完整普通恢复／HB 零均值真二三 jet 与 mean 给全位置 b 线性式** — [R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)。原W、qb与精确二jet e2固定相减得2(b−b*)，只除原单位，无新头；完整理想等式保所有厚度。全33原源、真实fhat/EG、幅度、支撑及ordered RZ/∞按普通差商双向运输；数学0，删除b二次变量而未宣称位置有限或空。",
+  "indexEntry": "- **新 FIRST 登记／整 J0 的 C57 全 QQ 因子、真分母及原重数** — [完整输入](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first-input.md)，[源码](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first.py)。源1742行/输入748行根静态全审，旧必要前缀逐字同且仍计入唯一120s/1GiB/135；一次全因式、每域31模数返回/全8/唯一目标，真NUM/DEN/RAW/Quad base后原m与全积有限ordinary DAG。准备阶段数学0，不预宣字段或整J0闭。",
   "logLines": [
-    "4057纯稿blob5bd2eeee50fc28a2a70f4b48213a8e791bbac0b2，14062B/474行，SHA256 3fded15c6e4a563c36baff297c2a2df0344eec9aa349e3d8c01cc29fc6c35a67。根全文与W的δc/δw/δt、E47的EN/E2/PBscalar/Φ余式、δf及e2确切倍率、全理想双向逐项手核；数学程序0。",
-    "原Tpos由t/c付、r=Tpos/q。qW=b²−Bpos=z²W*/(c²T²)+z²(1+b)δc；全W−W*差显示。真实E47减A47δf=(1−b)²α²T/(3z)·e2，e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r；所有倍率均已有原unit来源，保真实fhat−f=−c²EG/2。",
-    "b*=Jb/2−Bpos+(Hb−1/2)Ω/2；2(b−b*)=e2−2qW−qb，精确(qb,qW,e2)=(b−b*,b*²−Bpos,b*²−Hb b*+Jb)。不除Hb/Jb/判别式，不挑二次根，a0及一切nil厚度全保；本稿不依赖4055负权付款。",
-    "全部16P+11N+CB+4mean+EZ共33原源在b*普通代换，θA/c/a/t/fhat和EG全差保留，原幅度FPB及m定义、每个旧物理unit位置像、真实K/Sym5/无穷远全部双向运输。位置是否有限/空仍未决；后继真N3位置行与Dmean边模型独立核续，全冻结尾不动。"
+    "4058 NEW whole-C57 sourceec710bf2dca93e13d8111550f9abc0478d28dc59，68408B/1742行，SHA256 3b61c731536153f1aa25d1bbfd55f347b8b7c6b76f1d657a855ab18e0bbedf7c；input2722a221d63bc9578b6d31337959f55408af2ccc，21464B/748行，SHA256 14fad194dc089a9e3641e6fb0a9576e7a3b3a5af0d78fb13a72da7e0da0a387b。根新1–27/937–1742全读，旧24–931与新28–935文本逐字核相同且旧全文已审，完整input748行已读。",
+    "4052成功必要输入在本次同一绝对预算再生：C57 SHA265e0f9bbbd25b59b6ef56ac871729dc4f71bafc9ace3af82911bb1f09ef087a、Dclear64/Kpaid7/oldExponent0及全十五真源普通证书；旧第932关闹钟不复制。只有一次全QQ分解，全部因子/原m按次数和全系数字符串定序，未预知因子、未预分解、未选根。",
+    "每域先真实15NUM+15DEN+S的31个QQ[x,D]模数cofactor、再固定8序全扫；FS0也先全8后原S=φq/e1，非零支持仅一次S^deg(gD)。每个成功base实际展开全部15标签、真实DEN/RAW/完整Quad；原m差幂与全积以有限ordinary DAG保，最后结合旧证书返Kpaid7 Fopen S^(E+0)，不把旧unit擅变S幂、不借新x付款。",
+    "invocation ISP-8542-20261130-Jzero-whole-C57-all-fields-4058-first；120s/1GiB/外135含导入/输入/全字段/原回返与输出，source/input交后未改，0数学执行/import/AST/pilot。登记后真实pull/recheck两README与固定字节再唯一派一次；当前未宣新字段/整J0闭，若任何未返只按真实边界冻结，不重开旧Sy960尾。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md",
-      "blob": "5bd2eeee50fc28a2a70f4b48213a8e791bbac0b2",
-      "sha256": "3fded15c6e4a563c36baff297c2a2df0344eec9aa349e3d8c01cc29fc6c35a67"
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first.py",
+      "blob": "ec710bf2dca93e13d8111550f9abc0478d28dc59",
+      "sha256": "3b61c731536153f1aa25d1bbfd55f347b8b7c6b76f1d657a855ab18e0bbedf7c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first-input.md",
+      "blob": "2722a221d63bc9578b6d31337959f55408af2ccc",
+      "sha256": "14fad194dc089a9e3641e6fb0a9576e7a3b3a5af0d78fb13a72da7e0da0a387b"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first",
+    "invocation": "ISP-8542-20261130-Jzero-whole-C57-all-fields-4058-first",
+    "sourceSha256": "3b61c731536153f1aa25d1bbfd55f347b8b7c6b76f1d657a855ab18e0bbedf7c",
+    "inputSha256": "14fad194dc089a9e3641e6fb0a9576e7a3b3a5af0d78fb13a72da7e0da0a387b"
+  }
 }
