@@ -153,3 +153,9 @@
 - root全文579、geometry全文579独审，stable仅准确列明trace及常数表局部核。完整HN/真实G收缩准确τ(E)/2，EW保九N/列/自极/相位费用；(16)三完整HB短除、ES+、(26) −K*Phi(j²Z0−Y)和whole-phase norm(28)全手展，不反新dhead/norm、不选相位根。
 - root与geometry分别手乘K0六行mod7逆、九中心向量及14配对，得Ā2/Bbar4/N5；原有序曲线(F):7=(F)及两个7单位定义头使QQ非零提升准确。两R图λ^-7/-14且theta消；新的是实际总mean必要行，不重报既有有限位置结论，不报交理想长度或排空。全部PN/A²C/旧位置/剩mean保，0数学执行/import/AST/pilot。
 - 4142已实际pushd601f3dd420d71f02d8b343c9e2d18d7b0b4e4c0于22:41:33.109701；真实pull/read61bdd3c350065ae713b147bb92661fe079f875ce于22:41:30.075450，两README未变。无数学运行，成功源不重播/失败未返尾仍冻；私库执行阻塞及实际pull缺口继续按HANDOFF如实保留。
+
+2026-12-01 06:49 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4144 canonicalb4a4b6ada7cbd88e1079ebce84a772222f18e0bd，13982B/507换行，create→fetch逐字同；原9c5a0cc1284608687860afac1f2168475b27d61b为13981B/506换行，SHA256ffc7657cd76affda1e8dbb4cfabd3250e982a729569bb5fed6d799e5a4e3d2d6。最终只在(26)闭$$后加空行，精确逆变逐字返原；中间排版blob16d4闭定界错误在发布前发现弃用，未引用至main。
+- root全文506逐式从真实T/D/trace重推；literature全文506及e75 (3)–(13)定点独核。三偶差保δn²；DE/两odd恢复/Ψδ全正反、F项精确抵消；δ0完整P2的DP与halfD²曲率两项、F系数/常数及M/Lambda手展一致。无F/X/δ/ell新逆，不按reduced拆乘积。
+- 真实EB/EC完整D交项给weighted首一QX，七剩来源准确；root与literature分别由完整crossN(T0,T2)+N(T1)重推N2，κp²系数3(m−F−z/2)及全部J/H/d2/Lambda项一致。初始二次环境仅相对自由2，不迁完整物理商；恢复差/旧逆/trace-D随动及v³/v²全部回原，保nil/∞，0数学/import/AST/pilot。
+- 4143已实际push8c2e18dfce3b27860f4b2a4be079bf69710f12f0于22:44:57.845961；真pull/read58fb3c783973299c2e2cb221972760709be24b64于22:44:54.437861，两README未变。全部成功源不重播、旧失败尾仍冻；当前原实际K和剩余mean继续，不将本接口报空。私库环境阻塞/有效pull缺口仍按HANDOFF原样保留。
