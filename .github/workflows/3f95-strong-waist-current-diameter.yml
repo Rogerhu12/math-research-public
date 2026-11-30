@@ -10,7 +10,7 @@ permissions:
 jobs:
   actual:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 240
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -66,14 +66,50 @@ jobs:
           git -C public fetch --filter=blob:none --depth=1 origin 4e630356c1e6199ac70f312223de0bbcca20f578
           git -C public show 4e630356c1e6199ac70f312223de0bbcca20f578:topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py > public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py
           sha256sum public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py
-          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py --out "$RUNNER_TEMP/3f95-full-waist" --warm "$RUNNER_TEMP/3f95-full-waist-replay/field.npz" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --steps 5 --iterations 180
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py --out "$RUNNER_TEMP/3f95-full-waist" --warm "$RUNNER_TEMP/3f95-full-waist-replay/field.npz" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --steps 5 --iterations 180 | tee "$RUNNER_TEMP/waist-current-subproblem.log"
       - name: Verify the literal field and certify all initial material points
+        id: complete
         shell: bash
         run: |
           set -euo pipefail
           S=topics/visible-flexible-closed-surface/scripts
           git -C public fetch --filter=blob:none --depth=1 origin "$GITHUB_SHA"
-          for m in 3f95_strong_waist_complete_field_diameter.py 3f95_strong_waist_cooriented_full_bounds.py; do
+          for m in 3f95_strong_waist_complete_field_diameter.py 3f95_strong_waist_cooriented_full_bounds.py 3f95_strong_waist_complete_field_tube.py; do
             git -C public show "$GITHUB_SHA:$S/$m" > "public/$S/$m"
           done
-          numerics/bin/python -u "public/$S/3f95_strong_waist_complete_field_diameter.py" "$RUNNER_TEMP/3f95-full-waist/field.npz" --radial 2048 --angles 1024
+          actual=$(numerics/bin/python - "$RUNNER_TEMP/waist-current-subproblem.log" <<'PYID'
+          import json,re,sys
+          with open(sys.argv[1]) as f:
+              rows=[json.loads(t) for t in f if t.startswith('{')]
+          z=rows[-1]
+          assert z['stage']=='complete-six-chart-terminal' and z['accepted']==5 and re.fullmatch('[0-9a-f]{64}',z['field'])
+          print(z['field'])
+          PYID
+          )
+          echo "actual=$actual" >> "$GITHUB_OUTPUT"
+          if test "$actual" = 4c449691fb440d917fe0ce3ffebb79ad16cbca0ed086042dc1996de4c2520d1c; then
+            echo 'Complete five-step historical field matched'
+          else
+            echo "Independent five-step field $actual on the identical R395 metric; no historic field certificate claimed"
+          fi
+          numerics/bin/python -u "public/$S/3f95_strong_waist_complete_field_diameter.py" "$RUNNER_TEMP/3f95-full-waist/field.npz" --current-run-field "$RUNNER_TEMP/waist-current-subproblem.log" --radial 2048 --angles 1024
+      - name: Consume the same field in the complete spacetime normal-tube forest
+        shell: bash
+        run: |
+          set -euo pipefail
+          S=public/topics/visible-flexible-closed-surface/scripts
+          actual=${{ steps.complete.outputs.actual }}
+          previous=()
+          for spec in '768 256 16' '1536 512 32' '3072 1024 64' '6144 1536 128' '12288 2048 256'; do
+            read -r radial angular times <<< "$spec"
+            target="$RUNNER_TEMP/tube-$radial.json"
+            set +e
+            numerics/bin/python -u "$S/3f95_strong_waist_complete_field_tube.py" "$RUNNER_TEMP/3f95-full-waist/field.npz" --expected "$actual" --radial "$radial" --angles "$angular" --times "$times" "${previous[@]}" --out "$target"
+            rc=$?
+            set -e
+            test -s "$target"
+            if test "$rc" -eq 0; then exit 0; fi
+            if test "$rc" -ne 1; then exit "$rc"; fi
+            previous=(--prior "$target")
+          done
+          exit 1

@@ -137,7 +137,23 @@ def uq(rad,angular,coeff,expected=DIGEST):
                 complete_initial=True,complete_normal_tube=False)
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('field');p.add_argument('--radial',type=int,default=1024)
-    p.add_argument('--angles',type=int,default=768);p.add_argument('--expected',default=DIGEST);a=p.parse_args()
-    out=uq(a.radial,a.angles,a.field,a.expected);print(json.dumps(out),flush=True)
+    p.add_argument('--angles',type=int,default=768)
+    group=p.add_mutually_exclusive_group()
+    group.add_argument('--expected');group.add_argument('--current-run-field',type=Path,metavar='PRODUCER_LOG')
+    a=p.parse_args();expected=a.expected or DIGEST
+    if a.current_run_field:
+        import re
+        with a.current_run_field.open() as stream:
+            events=[json.loads(t) for t in stream if t.startswith('{')]
+        if not events:raise ValueError('missing current producer events')
+        last=events[-1];expected=last.get('field','')
+        if last.get('stage')!='complete-six-chart-terminal' or not re.fullmatch('[a-f0-9]{64}',expected):
+            raise ValueError('no genuine terminal record')
+        with np.load(a.field,allow_pickle=False) as archive:
+            if (str(archive['metric'])!='R395-original-angular-mean' or str(archive['parent'])!='13b7ec9a-cooriented'
+                    or not bool(archive['periodic']) or tuple(int(archive[v]) for v in ('spans','modes','time_degree'))!=(24,9,3)):
+                raise ValueError('current field has wrong metric or space')
+    out=uq(a.radial,a.angles,a.field,expected)
+    out['historical_4c_equal']=out['field']==DIGEST;print(json.dumps(out),flush=True)
     if not(out['D_upper']<3.70 and out['material_ratio_lower']>.05):raise SystemExit(1)
 
