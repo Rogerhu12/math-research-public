@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:22:25 UTC，main 54c9a72678345e6499e594f2e0c10047eb2f5f3a。
-私库：2026-11-30 23:22:30 UTC，main b7c8850ae6eae1025764681647d31c3ea16738cf。
+公开：2026-11-30 23:32:52 UTC，main 76664bf96467a163c55f46aac0932f2a7caced0f。
+私库：2026-11-30 23:32:56 UTC，main 88abe0acd5e69a40d399e8241ab3afa247418a49。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -67,3 +67,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [negative-elementary-old](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。
 
 [geometry-short-hecke-cm-separation](results/R1082-short-hecke-separation-of-the-two-horizontal-cm-packets.md)：两完整水平CM包经真T_n的有限碰撞强制qp³整除正数26852n²−t²；保全部长Hecke及垂直、无穷项。
+
+- 已证[高阶字符的真实父Heegner点](results/R1084-a-primitive-adjacent-core-detects-the-actual-point-of-a-higher-selmer-character.md)：实际 A⊕(O/π^k)^2 且 M>|R|+2k 时，一枚新相邻ordinary core强迫完整 Wχ≠0，vπ≤|R|+2k。须先付该实际导数的标记数/深度，尚非三标签整点格。

@@ -125,3 +125,11 @@
 - 2026-11-30 23:15:07 UTC｜Astra-rank2-Sha-0b097461-20261127：根核p²不受限全局升、每个相同上层τ^p的真实local值及外部局部度p抵消；初始first-coefficient/quadratic选择明确保原R0 tester，不量化仅满足后图秩的其它U。 真实公开pull 30cee1a5626047ca10c686c949705aa684ddb09d（2026-11-30 23:15:07 UTC）；私库 702fbb8eb6d746cb50f4977e06a5305e4af0e213（2026-11-30 23:15:07 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 23:22:30 UTC｜Astra-rank2-Sha-0b097461-20261127：证明 $-7,-959$ 两个完整 CM 包的短 Hecke 分离界，保留所有水平旗、良 Hecke 同源和有限素数。 根亲核Gross–Zagier原III.1–3的实际modular diagram和Deuring reduction，逐式核degree-n运输、完整C_p³、非交换端元与q处极大理想。执行端恢复后已完成公开23:16:05、私库23:17:51两库真pull，四README未变、QUEUE保持；Actions所有已核稿包括80c32daa已成功，现接回native。 发表前两库真实pull --rebase成功：公开54c9a72678345e6499e594f2e0c10047eb2f5f3a（2026-11-30 23:22:25 UTC）、私库b7c8850ae6eae1025764681647d31c3ea16738cf（2026-11-30 23:22:30 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 23:32:11 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字根审higher-faithful-parent全文及Howard原文(13)、Lemmas1.7.2–1.7.3、Prop1.7.4：全旧字符和的leading项为π^|R|乘真raw-core；strict长度≤2k，真实local comparison推出非挠及整除度界。保留M>|R|+2k实际条件，不宣称任意随J长大的导数可直接过门。 发表前两库真实pull --rebase成功：公开bcfe4058ba42dd70a182b97ba5d7a457259d4ac8（2026-11-30 23:32:01 UTC）、私库8c6e881f8c526118efea6ef1f412fe3a8b1648fb（2026-11-30 23:32:11 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 23:32:26 UTC｜推送非快进后立即两库真pull --rebase：公开e175e8369f18db6413f55a5799d455bb420a538c（2026-11-30 23:32:22 UTC）、私库fe5ad5a96d8bf252652ba75c544d8126b1dd2af8（2026-11-30 23:32:26 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 23:32:42 UTC｜推送非快进后立即两库真pull --rebase：公开61b01b505dd0317b1c9946043765e6a64798266f（2026-11-30 23:32:38 UTC）、私库d02d18554789b050fa9b8446b86727f7fbd5a0f2（2026-11-30 23:32:42 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 23:32:56 UTC｜推送非快进后立即两库真pull --rebase：公开76664bf96467a163c55f46aac0932f2a7caced0f（2026-11-30 23:32:52 UTC）、私库88abe0acd5e69a40d399e8241ab3afa247418a49（2026-11-30 23:32:56 UTC）；四README未变、QUEUE保持，重推同一结论。

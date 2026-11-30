@@ -205,3 +205,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。 [完整证明](../results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)。
 
 已证明：两组原 $32p^3$ 水平旗的端元在同一阶 $p^3$ 循环群上交换，由此给出良 Hecke 短范围内全部有限水平交数为零的界。 [完整证明](../results/R1082-short-hecke-separation-of-the-two-horizontal-cm-packets.md)。
+
+已证明：对实际固定导数R及order-p字符，若真通常Selmer为 A⊕(O/π^k)^2、M=(p−1)J>|R|+2k，则新选一个相邻原ordinary core给出完整字符Heegner点非挠及 vπ(Wχ)≤|R|+2k；全部旧脸Euler项与Howard真finite–singular单位均付，条件是该实际R的精度预算，不把抽象KS非零倒推点。 [完整证明](../results/R1084-a-primitive-adjacent-core-detects-the-actual-point-of-a-higher-selmer-character.md)。
