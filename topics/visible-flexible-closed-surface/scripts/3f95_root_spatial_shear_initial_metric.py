@@ -26,7 +26,7 @@ HERE = Path(__file__).resolve().parent
 SEED = '69d46e4e2fed01107898f8d8c40547b06c911d81c83733b61d30fd2e83f97b41'
 KERNEL = 'c1f78499e0d33f08854a34a073cac0e2cd6eb121f64402e5f26717aed785cce7'
 BACKGROUNDS = []
-BASE_SHA = 'caf2897541a54a0c1a9205687a022113bddc00a4ca49af14222878f8e5cd8edb'
+BASE_SHA = '248765c15e91a4345dbe94cc59a92e22af6ee6b9dcd18a1c250e1b6a83ffbee7'
 TRANSVERSE_SHA = '408f5f2618bf3528e3080db3abaa1009acf7df1233c7804d9fb1375ca00c068d'
 TARGET_METRIC = 'R414/R416 exact initial t=0 induced complete metric, original spatial-shear parameters'
 REPRESENTATION = 'R414/R416 raw spatial-shear six-jets; full XYZ and common grip translation; frozen initial metric'
@@ -72,7 +72,7 @@ def run(o):
     native = module('unequal_native', seedpath)
     native.HERE = HERE if sha(HERE / '3f95_strong_packet_physical_seed.py') == '391960258c8ba130031f325af3ae610e7a11c4ce49cc977decbbc0cd0929a070' else HERE.parent / 'strong-dev'
     root.seed = native.build()
-    bp=HERE/'3f95_r262_spatial_wing_jet_table.cjs'
+    bp=HERE/'3f95_r262_spatial_wing_closed_knots.cjs'
     tp=HERE/'3f95_r262_spatial_wing_analytic_jets.cjs'
     if sha(bp)!=BASE_SHA or sha(tp)!=TRANSVERSE_SHA:
         raise ValueError('different actual spatial-shear parent')
