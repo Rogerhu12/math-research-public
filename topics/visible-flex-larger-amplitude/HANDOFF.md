@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T14:54:33.344763+00:00在公共Actions临时partial sparse clone真实git pull --rebase至eba734f8a6b9c84908e4193666871b21d3cc313b；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T15:11:05.246560+00:00在公共Actions临时partial sparse clone真实git pull --rebase至f9848e0b48247192ba5c7c85f1f5cf7a431947b4；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,7 +18,7 @@ root于2026-11-30T14:54:33.344763+00:00在公共Actions临时partial sparse clon
 
 - **解析主线。** R1151厚双道和R1152真平行壳各有全.1D几何，完整1ppm未付。R1153–1157所有环/有限宽、误差、同g极限障碍的准确范围完整保原稿及本次前H；不能将局部带或未量化下降冒全肩、全闭体或收敛。
 
-- **容量保全。** 19份已结束RET交付旁本只共享自家不变provenance/参的原行，原ordinary main提交及删除历史逐项实核，完整原字节可逆，净97777B。32恢复器不消费这些旁本；实际guards/全部科学源参/父/活输入/prepared/唯一未知原位不动。
+- **容量保全。** 19已结束交付旁本共享原行净97777B；再4份真实已执行删除台账只共享255条原历史metadata，整原字节可逆净74301B。原提交/父目录/每个小JSON已实核；全部源参/真父/活输入/prepared/唯一未知原位不动。
 
 
 
@@ -90,35 +90,18 @@ root于2026-11-30T14:54:33.344763+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1173/1175/1177。** 同R1165 g全rank1短场/整叶长及真帽turn开领均已付，整tensor未达ppm；指定双刚领冲突和纯重排面积floor不排自由148。另负V半周/肩/turn exact，正V/period/内握余项完整保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/ec5ca5af9907b588ce6a88b62acaa20d9919d438/topics/visible-flex-larger-amplitude/HANDOFF.md)及各原稿，R1179以真形变消面积障碍。
+- **此前科学完整范围。** R1173–1188的所有原源、同g/各分量、全管、具体障碍和未付条件逐字保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/7e97a9f568ff17004ca3b9e26e8b4e081df40206/topics/visible-flex-larger-amplitude/HANDOFF.md)、[前open](https://github.com/Rogerhu12/math-research-public/blob/7e97a9f568ff17004ca3b9e26e8b4e081df40206/topics/visible-flex-larger-amplitude/open.md)及全部原稿。R1179真实面积根与材料流付det=1且整.9938管；尚欠剪切，原未配准.043不能当最终g。R1181真空间ellipse虽角行exact但mixed>.31、κ>1.045排其.1D管；R1183完整抛物period/真双帽/单turn付G/M与六jet，指定高度径差>8%、.1D管未付。R1189真正换空间角变高度。
 
-- **R1176/1178/1180有限g。** 固定.12015凹腰/全角Gauss量各>1.83；R1178两帽+负侧exact与整.935管同场，正侧误差>.60。R1180两帽/全径/两整侧exact、held>1.84；现149/R1185付η0全.917管，mixed>.18仍欠。全部前身准确范围保原稿和本次前H。
+- **R1176有限g主线。** 固定.12015凹腰、全角±Gauss各>1.83；R1178两帽/负侧exact、整.935管而正侧>.60。R1180两帽/全径/两整侧exact，mixed>.18；R1182+原149/R1185现付η0全.917管>.1D0。小正η仅存在邻域；.930有真负焦点盒。R1184刚帽极限原路<5.807对端弦>5.85，无ppm定量下界；真实有限λ=1+.01t²帽和轴移1.92改掉该姿限制。
 
+- **148原完整运行。** run46428978826/sourcefbdb82d0，三家全6训练已返；cap首冻结doubled g=.01168233、首refit .01193512，joint冻结.01220779，signed冻结.01873704。原完整后缀继续。三CLOCK逐值同/witness拓扑同，cap实际target SHA52259a84…异于joint/signed9d8b9328…，原因/差量未知；各家自身g固定。9.90/.990仅设计值。
 
-- **148原完整运行。** run46428978826/sourcefbdb82d0，三家全6训练已返；cap/joint首冻结doubled g=.01168233/.01220779，signed stage05 .01900011。三CLOCK逐值同、witness拓扑同，但cap实际target SHA52259a84…异于joint/signed9d8b9328…；原因/差量未知，不能凭hash补数。每家自身实际原g贯穿全refit，原完整后缀继续；9.90/.990仅设计值。
+- **149完整自然终态。** run46433859874/sourceb80e2c294/PID2551于14:01:04Z真实exit0，三层2M splits/2814464 evaluations全返。.917曲率88505正叶/支持6892叶各0未决；.930曲率11556真负叶、1192863未决仅属其曲率。全部原源/参/命令/数值/FIFO身份保[唯一原note](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json)。
 
+- **R1186/1188。** 真有限帽λcap=1+.01t²与轴压1.92的单一五图全角闭场全reach≥.94/D0<9.17/握>2/held≥1.92/δE>.625。R1186全角行及两帽exact，核心径差>.61；R1188真实经线逆长付径行，但总面积短>7.3t²排任意重标Gram≤.055t²。R1190改变实体，不能混两种材料配准。
 
+- **R1187/150原完整运行。** run46444205787/sourceb0df92a40，cap/joint真实PID2572/2600于14:54:58/14:55:05Z启动，signed原PID尚未返回。每家自身原g固定，全部真实行时间主块右变换保持原物理阻尼/线搜，Krylov128–256；全18训练/9冻结/9refit、207相/21网不减。原第一whole与实际退出仍待，源码等价不冒收敛。
 
-
-
-
-- **R1182/1185。** 原149 η0全时全角盒证使同一R1180场reach≥.917>.1D0；R1182 signed径图证明付所有非局部对。原.930存在真负焦点盒，不能宣称.93管。固定充分小正η可保.1D，仅存在邻域；mixed>.18和R1184帽姿障碍仍在。
-
-- **149完整自然终态。** sourceb80e2c294/run46433859874/PID2551于14:01:04Z真实exit0，三原层2M splits/2814464 evaluations全返。.917曲率88505正叶/支持6892叶各0未决；.930曲率11556真负叶、1192863未决仅属其曲率。五源/全部原报、参数/命令/时刻/原FIFO SHA完整保[唯一原note](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json)，raw不复制。
-
-- **R1179。** 同R1165原g，真实横向面积根λ>.9969+保护原开握的全材料流给det(g*⁻¹g_t)=1全点全相；同场reach>.9938/D<9.90/held>1.9855/握≥2/含反射δE>0，允许真三维自由帽/turn小形变。余全剪切仍欠；未配准Gram<.043不能冒最终ppm，实际需trace−2≤1e−12/(1+1e−6)。
-
-- **R1184。** R1180刚帽极限沿真正K肩续到z±2.90，原路<5.807而端弦>5.85；固定reach给非量化全g/帽姿正差，不捏造ppm下界。同R1176 g换真有限λ=1+.01t²、上帽纯轴−1.92t²：两完整帽三行exact、其联合法弦半径.94、每对跨帽弦平方缩>20t²；余整侧尚欠。
-
-- **R1186。** 同R1176原g取真实有限λcap=1+.01t²、上端轴压1.92t²，单一五图全角闭场全reach≥.94/D0<9.17/握>2/整held≥1.92/含反射δE>.625。所有纬向行及两整帽全三行精确；真核心径差>.61、mixed有明确式，完整源六jet同刊未执行，未把管证移给浮点评估。
-
-- **R1181。** 同R1165 g真空间ellipse纬圈、双帽/单turn/全二jet闭合，gφφ精确、全gll差<3.6e−5（负V半周exact）；同场held>1.981/握≥2/δE>0。但实mixed>.31、浅钟κ>1.045且D0>9.60，故该词.1D管失败；R1183换真动作，不继承旧短场管。
-
-- **R1188。** R1186每全经线真余长>.93t²，以全角周期根/正Jacobian/材料逆长使径行逐点exact，双帽开领全二jet；像完全相同故同.94管/held1.92。实际面积仍短>7.3t²，任意标号Gram>.055t²；R1190直接换实体，不能靠label成全g。
-
-- **R1187/150完整入口。** 同148冻结初始源、每家实际g固定，全部真实行时间主块右变换/原物理阻尼保持原LS问题，Krylov128–256；全18训练/9冻结/9refit、207相/21mesh及原几何线搜不减。新完整source/参/request/controls已刊，待实际run/PID；源码等价非收敛。
-
-- **R1183。** 同R1165 g、两真µ2e−5活动帽及非刚全turn，Q>.98给全宽周期抛物续接，G/M两行和全period/六jet精确，整嵌入/held>1.9997/握≥2/δE付；.1D管未证。指定高度终浅环有δE<−.08E，不能靠精积分消末径差；R1189换真实角变高度。
 <!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 32d11ad85f57881c9d9a8a5f8245f8806e561941
 <!--run150-r1165-temporal-block-joint-cartesian-->150 [实测](notes/run150-r1165-temporal-block-joint-cartesian-46444205787-1.json) 双README真pull f9028eda6851864a79ec5771acc9b12a9fc75cbb
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 6ff60485036c58213f102bc4b37e5f8ea4fe6d01

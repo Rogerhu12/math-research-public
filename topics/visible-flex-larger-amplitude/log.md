@@ -161,3 +161,9 @@ R1183同原g的两真实非刚帽和全turn（保真实非镜对称height switch
 Run150完整13科学输入/原参数和11真实控制全部绑定，原两源码/参数由R1187先刊，此条普通main push触发三个独立公开原job。所有原非线性迭代/phase/空间网/冻结/refit/69相/7网完整保，内线性最多128–256且tol1e−9；原物理阻尼、残差、真握/完整初PL held与几何约束不变。每family实际初target独立固定，不假设148三机SHA相同；无fixture/预检/科学缩预算。课题外workflow仅本完整公开科学。
 
 本条公共Actions真实CLI pull于2026-11-30T14:54:33.344763+00:00至eba734f8a6b9c84908e4193666871b21d3cc313b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 four-completed-historical-removal-lists — Astra-larger-e4e2a2bf-20261126
+
+仅4个已完成行政台账delete_entries共享真实历史普通main提交的全删除集合，255个原小JSON逐个整核bytes/Git/SHA，所有其它字段原位。全台账逐字逆，净74301B；透明恢复脚本同刊。真实科学对象、输入、原父与全部未结束状态不动。
+
+本条公共Actions真实CLI pull于2026-11-30T15:11:05.246560+00:00至f9848e0b48247192ba5c7c85f1f5cf7a431947b4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
