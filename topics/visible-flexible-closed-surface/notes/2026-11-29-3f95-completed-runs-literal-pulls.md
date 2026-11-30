@@ -91,3 +91,65 @@
 - corrected real API smoke run46330823908/job141559974250: literal public pull 2026-11-30 00:45:59 UTC 15514cd8195a10cab957414e739be0fc0cdc2d60; literal private pull 00:46:37 UTC b870b5163c73181f1e866cf847c824e30968f9ae. Root read the complete successful job log; all three README blobs match the same unchanged baseline. Real class construction, marked extension, complete signed shape derivatives, exact rational nesting and five replayed physical directions passed. These are API checks, not new strong fields. Next literal pulls no later than 01:45 UTC.
 
 - marked physical smoke run46331978714/job141563668558: literal public pull 2026-11-30 00:57:59 UTC b2b9e0350b7ed2ae7eb50ba98f9b6eb1e0a58435; literal private pull 00:58:50 UTC 1f3cd21f5254bfb9a7cb65d392ba59352750b40e. Root read the complete successful log and all three unchanged baseline README blobs. The actual 175-by-278 physical basis fixture passed its weak derivative, two-jet transfer and nonlinear value checks; this is not a claim of improvement of the production torus. Next literal pulls no later than 01:57 UTC.
+
+## ascending-543a run46318620473 / job141539581221
+
+root 直接读取完整终局日志；以下是实际两仓 literal pull --rebase 后的五项输出，三规则均无变化。科学作业成败独立记录。
+
+- 2026-11-29T23:38:15.1524703Z be4d8cd8fe92ad5eca7203c51e2a6715bea57052
+- 2026-11-29T23:38:15.1525638Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-29T23:38:15.1526827Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-29T23:39:04.6876001Z 4afaa1b12317750520e561d89c7d2bc7a5451949
+- 2026-11-29T23:39:04.6876830Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+## three-stage-composite run46326356791 / job141545949421
+
+root 直接读取完整终局日志；以下是实际两仓 literal pull --rebase 后的五项输出，三规则均无变化。科学作业成败独立记录。
+
+- 2026-11-30T00:01:04.5311887Z afbba3392c67fea324e2217d44240cd204f77e47
+- 2026-11-30T00:01:04.5312373Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-30T00:01:04.5312894Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T00:01:49.4702884Z e415602957980fd1a99f4c152fbaaafa3c2eb661
+- 2026-11-30T00:01:49.4703545Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+## strong-full-space run46331015513 / job141560583290
+
+root 直接读取完整终局日志；以下是实际两仓 literal pull --rebase 后的五项输出，三规则均无变化。科学作业成败独立记录。
+
+- 2026-11-30T00:48:02.2473061Z 78ba5b3cb3b19eb90b89fabe59a380c06ce4e164
+- 2026-11-30T00:48:02.2474259Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-30T00:48:02.2475224Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T00:48:46.0426018Z fc655d4916cebf038d30fd79e94f608cea42ca6f
+- 2026-11-30T00:48:46.0426593Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+## ascending-direct-local run46334318639 / job141571015327
+
+root 直接读取完整终局日志；以下是实际两仓 literal pull --rebase 后的五项输出，三规则均无变化。科学作业成败独立记录。
+
+- 2026-11-30T01:21:03.2097469Z 8d829e40c143b9c8ed4853f665b718a918ef2535
+- 2026-11-30T01:21:03.2098180Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-30T01:21:03.2098990Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T01:21:47.3475877Z 3bfef2c48e7798125372d7bbcb06ab8d67c13cf2
+- 2026-11-30T01:21:47.3476406Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+## d1-format-fixture run46334599366 / job141571925959
+
+root 直接读取完整终局日志；以下是实际两仓 literal pull --rebase 后的五项输出，三规则均无变化。科学作业成败独立记录。
+
+- 2026-11-30T01:23:52.5861378Z 8422a696023dbe449c6661f9f8a907a000dd44a7
+- 2026-11-30T01:23:52.5862045Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-30T01:23:52.5862565Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T01:24:37.9245418Z c96b386b80f583414c9f6ce0f289e6b77b42dc53
+- 2026-11-30T01:24:37.9245942Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+## ascending-multiple-support run46335648697 / job141575265906
+
+root 直接读取完整终局日志；以下是实际两仓 literal pull --rebase 后的五项输出，三规则均无变化。科学作业成败独立记录。
+
+- 2026-11-30T01:34:34.1652710Z 7232ac37f98b6f53a40e87a963fe28de6b60e577
+- 2026-11-30T01:34:34.1653359Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-30T01:34:34.1654059Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T01:35:24.2754902Z 9ddb715c377459e9ca031441d439e9d0b6b86c7d
+- 2026-11-30T01:35:24.2755614Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+最新已读实际双pull为2026-11-30 01:34:34 UTC公开7232ac37f98b6f53a40e87a963fe28de6b60e577、01:35:24私9ddb715c377459e9ca031441d439e9d0b6b86c7d。下一实际双pull最迟02:34 UTC；后续更早成功的新pull会更新此期限。
