@@ -579,3 +579,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 B11真实非恒首弧后继：scripts/r940b_continue_the_accepted_full_sphere_quadratic_motion_with_independent_spatial_keyframes.py；官档15421001792，固定g*，2/4段真实独立空间帧、整时Gram和新136角实测。
 
 [固定一个全局材料坐标的路径刚性与定性正隙](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)：完整C²及低正则证明；非数值1e−6障碍，完整XYZ路线仍开。
+
+[逆Gauss图的切相、闭环与真实空间恢复](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)：完整等价条件与真53上新宽肩，十源真实求解；失败全幅只借帽姿，不继承其内部或资格。

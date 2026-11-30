@@ -1,0 +1,75 @@
+name: R935 measured Gauss map, tangent phase and complete cap poses
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-the-measured-gauss-map-unit-tangent-phase-and-two-free-cap-poses.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-the-measured-gauss-map-unit-tangent-phase-and-two-free-cap-poses.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 74
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-the-measured-gauss-map-unit-tangent-phase-and-two-free-cap-poses.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install locked scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Recover the measured complete retimed shell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fetch_archive() {
+            local item_id="$1" item_path="$2" attempt
+            for attempt in 1 2 3 4; do
+              if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$item_id/zip" > "$item_path.partial"; then
+                mv "$item_path.partial" "$item_path"
+                return 0
+              fi
+              sleep "$((5*attempt))"
+            done
+            return 1
+          }
+          fetch_archive 15374067903 "$RUNNER_TEMP/retimed-source.zip"
+          fetch_archive 15375382032 "$RUNNER_TEMP/observed-moment-shell.zip"
+          fetch_archive 15378766146 "$RUNNER_TEMP/measured-ring-and-partners.zip"
+          fetch_archive 15383177660 "$RUNNER_TEMP/observed-whole-waist.zip"
+          fetch_archive 15388346228 "$RUNNER_TEMP/measured-gauss.zip"
+          fetch_archive 15388207058 "$RUNNER_TEMP/measured-fixed-cap-poses.zip"
+          fetch_archive 15394865201 "$RUNNER_TEMP/synchronized-terminal.zip"
+          fetch_archive 15395573763 "$RUNNER_TEMP/radius-terminal.zip"
+          fetch_archive 15404345530 "$RUNNER_TEMP/spectral-terminal.zip"
+          fetch_archive 15420469364 "$RUNNER_TEMP/real-free-terminal-rates.zip"
+          fetch_archive 15412154533 "$RUNNER_TEMP/folded-spatial-shot.zip"
+      - name: Solve on two grids and measure the entire held-out shell
+        run: |
+          python "$PROJECT/scripts/r935_solve_the_measured_gauss_map_tangent_phase_and_entire_closed_shell.py" --config "$PROJECT/computations/run-r935-the-measured-gauss-map-unit-tangent-phase-and-two-free-cap-poses.json" --inputs "$RUNNER_TEMP/retimed-source.zip" "$RUNNER_TEMP/observed-moment-shell.zip" "$RUNNER_TEMP/measured-ring-and-partners.zip" "$RUNNER_TEMP/observed-whole-waist.zip" "$RUNNER_TEMP/measured-gauss.zip" "$RUNNER_TEMP/measured-fixed-cap-poses.zip" "$RUNNER_TEMP/synchronized-terminal.zip" "$RUNNER_TEMP/radius-terminal.zip" "$RUNNER_TEMP/spectral-terminal.zip" "$RUNNER_TEMP/folded-spatial-shot.zip" "$RUNNER_TEMP/real-free-terminal-rates.zip" --output r935-whole-normal-phase-shells
+          sha256sum r935-whole-normal-phase-shells/summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Retain measured shells, independent points and the complete controls
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r935-whole-normal-phase-shells-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r935-whole-normal-phase-shells/
+          retention-days: 7
+          if-no-files-found: warn
