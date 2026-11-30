@@ -162,7 +162,7 @@ POSALL全正/独立mean/96even/∞stable/Robin/准入选高、ROOTCHARTS及RAW96
 
 R175两末端全收：正unscaled<3.63e−14；负旧trial source lower>.002286360、joint upper.000232630819，非奇异。R183同隐式a/H*原root128 trial正33/负32格全收，原两组unscaled upper .689528/2.184137，128列129+源lower>.01391895/.00460967；源下界不当matrix误差下界。真cut八点Lebesgue<1.444475/T<14.387522。R191负N192全33格接收已成，加旧正末15/端及signed差四块各<6.64e−8，仅旧3040起值局部；新全192正稳定图和共根至腰整负trial首次发，完整后验待。R179全96⊕∞齐次选高<2^-31223140/腰<2^-31223168已付；全体源/∞反馈仍待。
 
-R151/R159真实(1−t)残差支与两pin局部族已成，R178去旧端A3退出。R185仅原s=0进一步消去末端退出，真Z<5.69e−10<9e−10；仅body≤8e−4、cutγA0≤1e−9/128两门和t1未付。原s>0桥不自动继承新g_b源界。R184真Newton trial三强值小、Jerr<1.906340e−9/Eerr<3.812679e−9，真强下界0，不能代实际支通过。物理gamma/Z观察已success，完整证明核验中；新真实cap源<4.570438e−14|1−t|，连未知linear/quad/mean/真实outer已用于R185。
+R151/R159真实(1−t)残差支与两pin局部族已成，R178去旧端A3退出。R185仅原s=0进一步消去末端退出，真Z<5.69e−10<9e−10；仅body≤8e−4、cutγA0≤1e−9/128两门和t1未付。原s>0桥不自动继承新g_b源界。R184真Newton trial三强值小、Jerr<1.906340e−9/Eerr<3.812679e−9，真强下界0，不能代实际支通过。R186物理trial γ<6.123536732e−12/Z<2.532988730e−13全收，真tangent四区间含0；新真实cap源<4.570438e−14|1−t|，连未知linear/quad/mean/真实outer已用于R185。
 
 ASQ28原完整whole1.1994e259/false保。R188原两high全部Laurent leakage分账，真实right和∞共<2.633882607，finite须另付。R177 unitdisk46375852718/1同927×4192/8192/2240/2048原序运行，15.50有限费若<5.19356，换R187全支撑8.553825足过5.5；实际结果未收。R182 physical≥896费4.028027、R187余项8.553825只用于对应preJ源，完整mean/positive/nonlocal及matched Schur仍另付。
 

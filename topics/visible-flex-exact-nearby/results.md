@@ -245,3 +245,5 @@
 - [R191：连续192模末段修正通过四个局部块预算](results/R191-continuous-192-distal-correction-fits-local-four-block-budgets.md)：完整33负格、原15正末格及端残差/signed中心差各付两输入组和两means；四块<6.64e−8，保旧3040起值的局部scope，真root与全中段/∞仍待。
 
 - [R185：原选定正侧分支不再有末端退出](results/R185-actual-selected-positive-continuation-without-a-terminal-exit.md)：仅s=0，完整宽图/六阶紧性与真实physical Gauss核、已知系数joint/未知逐径范数、全非线性和新实际g_b源合收，真Z<5.69e−10；保body/cut两退出、t1和全闭合未付。
+
+- [R186：实际Newton试探的真物理切口和末端观测](results/R186-actual-signed-physical-cut-and-terminal-observations-of-the-selected-newton-trial.md)：完整原log和全∞Fourier实收，trial γ<6.123536732e−12、Z<2.532988730e−13，给signed前四direction与精确均值/Jacobian；真实切向四区间仍含0，不代非线性支通过。

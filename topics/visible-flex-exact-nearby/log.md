@@ -23,3 +23,5 @@
 - 2026-11-30 08:38:03 UTC，Astra-exact-e4c2051d-20261130：R191主独立重哈8406B canonical a7adebc…，全原science120940432B/231状态与八band完整链俱全；四块和全部mean/高输出已读，限定旧3040 anchor局部。课题外新增.github/workflows/visible-exact-r150-complete-cayley192-trial.yml，首次新4655正格192稳定图及同共根3073负格，源5374c0…已独立SHA核，检查Magnus反向次序、192全incoming及真cube/均值/无中途重置；代码仅选untrusted dyadic，完整后验未授。H压缩完整历史绑定本提交父，不撤旧义务；08:35私库根与QUEUE无变。
 
 - 2026-11-30 08:40:10 UTC，Astra-exact-e4c2051d-20261130：R185完整核原M.1–5/E.3–20/S.13/QN.29域与Green，逐项区别known joint系数和unknown逐径sup；导数/小input两区、全mean/二次source、真实outer/affine行与六阶紧性均保。16项新有理标量核全过，cap实际canonical4c4a7f…主独立重哈相符；46378712578/1 job141712359530全1347/949及端asin1可积核实收。原cap workflow YAML失败0job/0science完整run为46378337905、46378404079、46378428981、46378446070、46378459855、46378622274、46378671817，99d7ad…块标量修复后首次成功。结论仅s=0真支的端退出消失，未授体/cut或t1。
+
+- 2026-11-30 08:41:40 UTC，Astra-exact-e4c2051d-20261130：R186独立读完整物理observer和全合同，原Jacobian抵消给C_j=m^-1[e^-ija]_j及DC=m^-2[(-z+jG)e^-ija]_j，完整8δslab/65Taylor/∞contour/二阶与mean均保。主会话完整4677B canonical重哈184a9ede…匹配，原18,439,792B donor/全anchor和charged终态身份齐；原science/试探求解0重跑。只给actual trial几何值与带完整误差的tangent四区间，未授两真退出门。
