@@ -1,9 +1,9 @@
 {
-  "source": "656991561f8f0b340138705f2b570fb01398dd52",
-  "workflow": "227facc4dfca687e3e8789ecf0193636dd6e097a",
+  "source": "e70e78c0ce57ea7075b67cb546c236002af1a11e",
+  "workflow": "51c6cbbe15654df45586cbfebdfce097664c79e5",
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "direction_mode": "interior-local",
-  "joint_window_run": 46335648697,
-  "prior_example_field": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
-  "purpose": "Retain this run's actual joint-window archive, cover near-ties on all original physical grids by three substantial quintic basis values, and certify the new field against the actual retained predecessor on the complete continuous fixed metric and embedded geometry."
+  "direction_mode": "overlay64",
+  "parent_replay_run": 46337454827,
+  "parent_replay_c4b3": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
+  "purpose": "Retain the genuine 32-span parent and start a second physical 64-span group at exactly zero. Certify the exact sum and six jets on the common partition against this actual predecessor; measure fixed-tail witness radii."
 }
