@@ -309,3 +309,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：移动 CM 伴随角的全部 usual p-Sha 清零及同一整四槽节点（2026-11-30）
 
 对任意固定正奇 squarefree c，所有充分大的解析秩零 E_cp 由 Burungale–Flach 的完整 CM BSD 公式满足 #Sha≪_c p log p<p²：使用真正最小 Néron period、正号 Mellin 恒等式及统一 torsion 界。有限椭圆曲线 Sha 的交替配对使其 p 部分若非零至少有 p² 个元素，因此整个 Sha(E_cp/Q)[p∞] 为零。在真实 D4 子列上这清除三个伴随角的每层 usual Selmer；四个整幂等及真实局部 restriction/corestriction给 Sel(E/F₀)=res Sel(E/Q)。同一有理 period 格还给出 627p·L(E137,ad⁰ρ,1)/Ω137³ 为 p-unit。原固定曲线的 Selmer 完整保留；变形上的消块须先验证其实际局部条件。 [完整证明](results/R1082-moving-cm-sha-vanishing-and-integral-four-corner-node.md)。
+
+### R1084：整个非平凡惯性点格与原全部旧标 Euler 面的真实有限深匹配（2026-11-30）
+
+在 U=K[R]·C_q0,D 中保留完整旧 ring-class 域，M♯={a:N_I a∈M_K} 是真饱和，包含全部 q0 惯性非平凡成分及基域点。其正号局部深度至少 A−D。对每个原标签，完整新 Heegner 点的真 trace B_g 满足 N_I B_g=a_q0 gP_R；任何 p^cW 落在 M♯ 与全部 B_g 的整和中，正局部深度至少 A−D−c。用同一个真实余域 Frobenius 及固定 U 的矩阵共轭抽取正分量，证明冻结 b≤A−D−c 层全部这些点的除法仍允许 X 的满自然平移，不假设该点和饱和。恢复裸 gP_R 所需除 a_q0 的成本超出此预算，完整变量 Heegner 源的因式分解尚未得到。 [完整证明](results/R1084-complete-inertia-point-lattice-and-actual-old-euler-face.md)。
