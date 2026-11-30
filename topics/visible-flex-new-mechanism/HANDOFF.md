@@ -50,9 +50,9 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [新厚转带闭族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)另选初g，L=.78/r=.212/R=.105/σ=2⁻³⁰/a0=.03，严格D<.993、全时reach≥.102、δmat>.313、δE>.10；母η>1.1。完整中央开带反标仅|y|≤.008全Gram精确，整肩/侧未成；弱1/4相位短路已排指定小修类。
 
-强弯[真103/1089](notes/2026-11-30-r938-103-working-changes-on-the-direct-strong-turned-strip.md)官档15428856542/171671660376ns，独η1.11962/κτ1.09936/球1.03286，0全门。上尾释放首run46526356554因expjet导入拼名失败，0科学/无档，旧q不变。新Morse证明：两tip固定且中央分隔圈距母≤.180迫负K质量≥.064π>.06π，只排精确同g的此类。
+强弯真103后[全圈剪切真58](notes/2026-11-30-r938-the-whole-ring-shear-from-the-103-update-strong-turn.md)run46530900078/官档15434315003：962试/219访、1405418352149ns、qeba897…45631（完整SHA在note）。独η55.90668/κτ41.15622/球28.25608，全时κ42.46687/球33.12797@.93；负K积分6.17/8.64仅两求积，初应.06π，材料两手性.318608/.321143，仍0全门。原两tip+中央圈≤.180的Morse精确g排除及分隔圈预算沿结果，不扩为近g结论。
 
-[真实全环境剪切](results/R938-an-ambient-shear-releasing-the-central-circle-with-a-separate-image-diameter-bound.md)移中央>.25，使其凸包穿tip连线，四幅点仍固定；全时闭嵌入且初g不变。末剪像D<.774，再加≤.100实残差仍δE>.007、δmat>.313；reach/全部g重新解。8源直接接103，修真expjet导入、测闭域有号Gauss面积/负K质量/多完整分隔圈支持及三Gram/双球；不跑已知小修硬类。全方向分隔圈/标记段界cm−sB≤ε按真实负K预算给正向约束，精确测地采样ε≤h²/(8τ)，近g不冒预算守恒；弱1/4短路沿原结果。
+[等面积实体收短/展宽](results/R938-a-thick-area-preserving-contraction-that-retains-the-labelled-Gaussian-curvature-measure.md)保持同强初g：真实j从1至.1、全转区不改标签曲率方向，横面真展宽，以A=A00+P(l+2w)+4wl定w。解析母全时K dA逐材不变/总面积不变/reach≥.102，末l=.1005、w<.314、D1<.847、δmat>.338/δE>.070；全g仍变。8件接真58原q，迁移倍率1/.35/0分别记录，全部帽/宽面XYZ释放并容许>.29实变。原四幅点不再硬锁；新母reach/幅不授任意修后候选，三Gram/双球/曲率/实际全K面积/两O3同体读。
 
 [整转平移](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)D0<.600/τ=.0600，同g全侧仍开。真123官档15429211465后释放两像径点，[新145/1006](notes/2026-11-30-r938-two-mobile-diameter-labels-and-145-new-cartesian-updates-of-the-translating-turn.md)run46527121561/官档15431591535/1042962219957ns，q9e531f…3fae4b，原钟.5、另母幅0。末独η2.5740144/κτ2.505156/球1.9921495，全时球2.117644@.625，0全门。二固定材料幅.2089204；实两手性.229928/.230031，移动弦.6164783给像见证.008239扣位置误差；另两短路尚超.03090/.02949。独横测地残差−14.42150与曲率邻峰保留，五源接真145全部q，原123仅定12局部中心原顺序；添独峰常/线/二次窗及两整帽广列，固定F0六迹算Γ/K，局部主值Gauss框与全XYZ拟合/原全J交替，末留出15格。
 

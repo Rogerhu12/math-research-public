@@ -14,3 +14,6 @@
 - [倾斜中段/正末圈与固定度量的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)：真实三维转柄/截面二迹与闭球力的明确专门化，8件直接接真10。
 
 - [同一圆弧固定材料的正纬钟与真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)：明确区分纬上速度密度和不可由图消去的长度差，6件从真实10态/同f2ee继续。
+
+- [强初g全圈剪切实际58](notes/2026-11-30-r938-the-whole-ring-shear-from-the-103-update-strong-turn.md)：完整真实费用/旧q来源及独网失败；更多工作步未变成合格解。
+- [同初g的等面积收短与展宽闭族](results/R938-a-thick-area-preserving-contraction-that-retains-the-labelled-Gaussian-curvature-measure.md)：逐材有号Gauss测度/总面积、全reach与两幅同时成立，全部三Gram待真实空间修形；直接接真58。
