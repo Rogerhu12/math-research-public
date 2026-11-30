@@ -512,3 +512,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原全split transvection源经cor_U/C0得到真正完整usual类，覆盖每个旧R1子集及每阶faithful父类；真实π_i两次、完整低根反演与WC降m精度证明(s−1)A0成点及A0 usual。它在新增r整local零，norm为单位原X1；没有偷换原顺序或把原α宣为全U usual。 [完整证明](results/R1084-the-complete-first-axis-usual-source-from-a-split-transvection.md)。
 
 已证明：一个真实全群split transvection类可使常数和两first实际为零，其三次奇异profile任取四个系数；完整两split处及旧标互反给三个真实二阶正类的四个配对。P=x³使纯s二阶具有原X2单位方向，保归一唯一性与全三次奇异费用，不声称全mixed-usual。 [完整证明](results/R1084-the-actual-cubic-split-profile-and-quadratic-cross-axis-readings.md)。
+
+已证明：原实际范数Miller类的h1格Bockstein中，Gaussian对角投影由类数一及真实Weber射线域包含在全域消去。剩余反线型在每个实际非零额外残数处非零即满秩，因此物理β为零恰等于该完整支撑全部分裂真实h1二阶系数域；BHN逐坐标保所有地方，不存在不同素数间抵消替代。 [完整证明](results/R1082-the-off-diagonal-obstruction-on-the-actual-normed-miller-support.md)。

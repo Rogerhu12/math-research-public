@@ -8,11 +8,11 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h；launch前查全账户未完jobs≤20，不留可重算输出。H<10000B、每MD<100KB、topic<200MB。私库QUEUE已核仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[前9865B完整H逐字归档](HANDOFF-before-actual-second-division-norm-lift-20261130.md)，含全部前档、真实读点、旧来源与未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open保[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
+[前9639B完整H逐字归档](HANDOFF-before-off-diagonal-and-whole-class-division-20261130.md)，含全部前档、真实读点、旧来源与未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open保[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 21:15:04 UTC，main a73847e1abad321b2a46f8c877e30f7e6e76f0c5。
-- 私库2026-11-30 21:15:14 UTC，main 3f69164047fa5abd8dc5bab05073fd0899d60796。
+- 公开2026-11-30 21:19:49 UTC，main 49d835072414995df9ee916e064d0ed821155737。
+- 私库2026-11-30 21:19:54 UTC，main 83c5627b4158da6cfe556f051ff365d30ac30238。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -21,9 +21,9 @@
 
 固定E137:y²=x³−137²x，rank≥2已证。D4研究p≡627mod137^e、χ137(p)=−；proper p67mod168、χ137(p)=+，两射线不可混用。全部proper/Pic/2/7/137/质量/Artin/原引文成本保前档。
 
-**D4仍欠原二阶非零。** L=√−627p、K=√−33的双诱导、三非原whole usual Sha=0、genus单位和两Kato本原Z已付；未平移2/137旧源恒零，真源M=8·137²。固定K/h/z*、h(z*)=0，bare=2Σ全ell+1邻点h(z*g_u)[rec u]，反射给Σh log²。[固定tame](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)原两Fourier系数保全深度；未deplete三old坐标、17包和U2仍含原f周期，不代替非零。
+**D4仍欠原二阶非零。** 原L/K双诱导、三非原whole usual Sha=0、genus单位及两Kato本原Z已付。真源M=8·137²，固定K/h/z*的全ell+1有标二阶Σh log²尚欠非零。[固定tame](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)、未deplete三old坐标、17包/U2仍带原全局周期，全部成本保前档。
 
-**proper仍欠v_p(u1)=1。** bad⇒B_(p−4)=0、v_p(u1)≥2。短权和−411环均只读原K*；全S+/S−非零未知。同h1在B_(p,∞)的首radical给H′bΦ^p=c f1逐标unit，ram−685p的全genus点tors使全对数零；真整残余全和=g′137(−5p)/p²。逐点非零不等于此原全和非零。
+**proper仍欠v_p(u1)=1。** bad⇒B_(p−4)=0、v_p(u1)≥2；全短权及−411环只读原K*。ram−685p全genus点tors、原一位Kummer全和零、二位全和=g′137(−5p)/p²，逐点非零不替代全有号和。原division/crystalline成本保前档。
 
 **同一完整Miller。** D137=divF；D′的Gaussian差H=(J−J⁻¹)D′，B(z)=F(τ_zH)。原全32标给U49，A_q^−=U17^±8U49^±8为真实非幂。q115mod168、χ137(q)=−、q−1modp^b；保7处唯一vertex。PT有限exemplary+T685/T5真交点+Serre排全p挠/SS碰撞。P*来自固定E137非挠点，R=(p+1)(q+1)P*/p，B_T=B(T+R)/B(T−R)。
 [两真实二维类](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)对全p²标以T与λ_T=Tr(S/T)取矩落E137[p](1)/E137[p]；q读−2T0/−2λ_T0乘原非幂、p严格零、2/137 H¹零，全部额外good残数保留。
@@ -38,9 +38,9 @@
 固定389a1/K√−7、ordinary split nonanomalous/full-image大p。bad usual corank≥4；正TateSha X1/X2、负点Z、正MW P/Q。原R0/R1/R真noncore且末κ=0，两secondary单位标固定。U=(C_n)²、n=p^m；whole usual核Xi平面，whole WC核杀n；第一chart已付，反向partial仍欠先选R0全局部。
 [原完整积分轨](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)保整数Artin/wrap/face；w先只finite cohom，xyw经usual及pn²真整同源为U点，M_mix=Zp[G]Z+ZpQ、nQ=UsUtZ。[全一侧格](results/R1084-the-original-one-sided-integrated-axis-and-full-point-lattice.md)Nt w和xw真点、唯一index n缺口；coaug模型相容。z0有限norm全部实际t测试零，高步除法到p−2仍需所列下降usual，未付时留下真实R0/R1奇异。
 [无损低jet](results/R1084-lossless-low-jets-of-every-original-mixed-usual-class.md)及完整深度供应者：任意实际A且xyA全usual⇒cor A=0、两原ordered secondary同一标量；全Shapiro、R tame、p/389及三带号cup均付，不需点lift或coaug。
-[整parent FS](results/R1084-the-exact-singular-coordinate-and-complete-parent-of-the-original-orbit.md)γ值=(Fr_q−a_q)κ(red(N_uF_(R/q))_1)(Fr_q²)、φ=0，全旧标保留；R1处Nt w真点使parent全零。[两块后新r首次层](results/R1084-a-genuine-first-nonzero-level-of-every-complete-parent-after-the-fixed-conductor.md)NsW=nW−Q−NtW付NsW modn仅U点；冻结整个C0 compact-usual和Q，以真反射/Kummer–Chebo使完整parent及y^(n−3)差分恰p^m可除。r在两块之后，不付旧R0、C1下降或新usual条件。
-[真split三jet](results/R1084-the-split-ring-class-three-jets-and-the-independent-negative-point.md)Fr_U=s、Fr_E=1的实际P/P′在I³商给∂=(S⁻¹−F⁻¹)f；两split处相加，even总first为(u_rZ,0)。全群惯性Ns k[G]在I³像0，故此源不能lift全群，不是mixed-usual。Darmon3.4/3.10已亲读。
-[全群split transvection](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)r充分裂L、Fr_E=1+N，完整D_r给H¹(U,E[n])，cor=CλZ(λX2·X1−λX1·X2)。sing可恰e1(s−1)相邻两素差，xy后六处非零；零sing项全local零。不能同时冻mixed格并保单位cor。weak-new与intrinsic新商点的完整visible边界保前档，指定非零visible点尚欠。
+原完整parent FS保所有old标、φ=0；R1冻结全零。两块后新r已读各整parent及y^(n−3)差分恰p^m，并以NsW=nW−Q−NtW付NsW modn仅U点；未付C1下降、原先选R0或新增r usual，完整证明链接保前档。
+[真split三jet](results/R1084-the-split-ring-class-three-jets-and-the-independent-negative-point.md)Fr_U=s时在I³商给first=(u_r Z,0)，但全群Ns惯性像0，不能lift全群；两split的完整FS与Darmon原文保。
+[全群split transvection](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)r充分裂L、Fr_E=1+N，完整D_r给H¹(U,E[n])，cor=CλZ(λX2·X1−λX1·X2)。sing可恰e1(s−1)相邻两素差，xy后六处非零；零sing项全local零。不能同时冻mixed格并保单位cor。weak-new及intrinsic新商点未闭门保前档。
 
 原SS E389 Cartan bad⇒全FixSum(B)=0但C²(Bf*)≠0，原trace非零/合法反向对应仍欠。O7/E17/E63/R295S/固定有限族/306图1156格全部原门保open链。三线继续原h1全域比较、近邻域的真实点和通常条件与全双轴分裂来源；**主目标未完成，不等回复。**
 
@@ -49,3 +49,5 @@
 [新split源的整C0 usual](results/R1084-the-complete-first-axis-usual-source-from-a-split-transvection.md)：真冻结整个v0轨、保X2/Z单位；每个旧R1子集及faithful层π_i z先usual、π_i²成点，全根反演得(s−1)A0点。高层nA0 usual再降m给A0整usual且r全local0、norm为单位X1；原α的全U mixed-usual仍未付，反号抵消保留。
 
 [全split三次profile](results/R1084-the-actual-cubic-split-profile-and-quadratic-cross-axis-readings.md)指定P=ax³+bx²y+cxy²+dy³，真A常数及first均0，二阶Q20/Q11/Q02正类无归一歧义；三次四个实际cup读数分别ua/ub/uc/ud。P=x³使纯s二阶跨到X2单位，仍有完整xyP奇异，不是mixed-usual。
+
+[原物理β只余Gaussian off](results/R1082-the-off-diagonal-obstruction-on-the-actual-normed-miller-support.md)：diag在I上为只ram p的加法char，经Cl_I(p²)⊂I(X[p²])，故全域diag cup Z^N=0。实际额外支撑a_v≠0处off是x↦b_v bar x，非零即可逆；β_h=0恰全部这些v再split物理h1二阶域。2/137 H²、p strict、q unram及BHN均保，尚未付支撑分裂/物理lift。
