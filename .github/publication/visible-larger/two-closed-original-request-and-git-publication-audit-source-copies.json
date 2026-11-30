@@ -1,0 +1,344 @@
+{
+  "schema": "two-closed-administrative-audits-reuse-their-actual-trigger-requests-and-publication-receipts-v1",
+  "basis": "f2035c782606a2726c05a71a3536fa876fe6732d",
+  "reader": {
+    "role": "restore complete passive audit fields from the real original Git sources",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_audit_source_fields.mjs",
+    "name": "restore_completed_audit_source_fields.mjs",
+    "bytes": 2005,
+    "sha256": "f62b15fbd24c70a416a538e7c72ad45960326e6ccf0ff464ed9f107ddca09fbb",
+    "git_blob_sha": "0c15d36a8c63052022732c66ff59e188c04229b2"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 97000,
+        "git_blob_sha": "fcecfc159e521016ec0b1a8eeb115178c684b7f8",
+        "sha256": "d67d0a2c731e9560d7f322a74b16369da81bd9a959b6be1c051a07c9aa1c1856"
+      },
+      "new_note": {
+        "role": "same completed administrative audit with its byte-exact original source values",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "name": "legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 55418,
+        "sha256": "1ee15eea3fba553d884937c273de47936a256822daddff7a28eab7513a1ec933",
+        "git_blob_sha": "491f816fbd86a94d0e57e9c0e92af590c48751e4"
+      },
+      "actual_completed_retirement": {
+        "n": 38,
+        "head": "1c1be842d0f1abda690b598875750b536c71f695",
+        "parent": "15365691d79c29206ee6d664b8d37e850dd58298",
+        "title": "Retain complete receipt provenance and retire eight historical administrative copies (38)",
+        "added": 1,
+        "removed": 8
+      },
+      "canonical_source_objects": [
+        [
+          "949d7056a8fbee4d5b6b3fd27b67a7f6cda7ec74",
+          "topics/visible-flex-larger-amplitude/computations/public-model-response-request.json",
+          7654,
+          "b4c07b69eab7ecb96736c9b2cd7980d2062f2cbf",
+          "36596d2e9f1276b323f047f008f4d43e9932ad1ab25729aa1675808a4dd9243b"
+        ],
+        [
+          "8f79c33c697e18525ac9fffd7fab592f20f10df8",
+          "topics/visible-flex-larger-amplitude/computations/public-model-response-request.json",
+          8155,
+          "ec30ee19e1c43ce1c441f024fa8773e0006b7ef3",
+          "8096ddefaf4e069d75d1d13d1459e244cf53067acce013b303382101cd465a8f"
+        ],
+        [
+          "e849b7f103f7e96cd3c243b678ef001508be0ddb",
+          "topics/visible-flex-larger-amplitude/computations/public-current576-noj-probe-request.json",
+          2667,
+          "39a5a6d870b0d5c4bc6bd92cd077b88e975a72c8",
+          "c0dcd04ec91df9ba8147a591602eb0f0b56707825f36fbcd6986276329ec280f"
+        ],
+        [
+          "ab974f19df95e509346fa15d0cefc037780434fd",
+          "topics/visible-flex-larger-amplitude/computations/public-condensed-qp-request.json",
+          12675,
+          "cd12d6193c3d51a6322d3f2570c4a832301e9276",
+          "478a9bd116ed46504a9354424191f00fc9061655d9d7ebebc35abeef81cc1fd4"
+        ],
+        [
+          "3df227cb306922ee7eed7bf61764c6dc7c5a3eb9",
+          "topics/visible-flex-larger-amplitude/computations/public-current576-noj-matched-primal-request.json",
+          3996,
+          "ae376f712a535a29fff9a56599e4095b2c3b68af",
+          "46150710b03b5286cca2469ab1d846eaa8f60e52953647911f9285cb6df07080"
+        ],
+        [
+          "9515d5aaf7c68f8efd366438d6bd81ce73c3486f",
+          "topics/visible-flex-larger-amplitude/computations/public-native-noj-primal-request.json",
+          4544,
+          "1526463b6e4fa8198105b1c2fb33e217fed185b9",
+          "1823b6908d875f7e30975704f2182d9f2b0a34af83c6026b0e813ffaca199acc"
+        ],
+        [
+          "8d199eda5c1f1df162ded244e8dfd012e0c8d127",
+          "topics/visible-flex-larger-amplitude/computations/public-native-realized-trial-request.json",
+          5120,
+          "ed9da472fbb25c3a90138393110901c124a53ec2",
+          "90da387ca0e9fa57b22e89bce34a8692f1e4e1ffa993542d5b38be9f175c68b8"
+        ],
+        [
+          "c337fbad640298d5cdffadb1451746fbdd773662",
+          "topics/visible-flex-larger-amplitude/computations/public-completed-readback-request.json",
+          1488,
+          "35a7c5b43cd1ea0bd42c6260c8b8604eab9a0c4c",
+          "3b721367e23311f5901f2b97c9536cf9224be906c339def5bdaaa345cceaabf7"
+        ],
+        [
+          "4a2824deaf68a6fd1a55ae464aa87737956a42f7",
+          "topics/visible-flex-larger-amplitude/computations/public-completed-readback-request.json",
+          3184,
+          "9792fb20c67f122eb4d67dbb7f97e88fcbccae08",
+          "60097d6734c8847436454b4248056a983ea668e98b9f3443f598a249cfc9284d"
+        ]
+      ],
+      "shared_members": [
+        [
+          "complete_original_scientific_requests",
+          0,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_scientific_requests",
+          1,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_scientific_requests",
+          2,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_scientific_requests",
+          3,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_scientific_requests",
+          4,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_scientific_requests",
+          5,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_scientific_requests",
+          6,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_recovery_requests",
+          0,
+          "complete_original_request"
+        ],
+        [
+          "complete_original_recovery_requests",
+          1,
+          "complete_original_request"
+        ]
+      ],
+      "bytes_saved": 41582,
+      "full_lexical_inverse_report_bytes": 97000,
+      "original_note_inverse_sha256": "d67d0a2c731e9560d7f322a74b16369da81bd9a959b6be1c051a07c9aa1c1856",
+      "source_specific_scope": "Seven original scientific requests and two original recovery requests, each fetched from its own recorded Actions trigger commit and original request path. Every parsed member including original object-key order matches the audit copy. Genuine request files, actual run constraints, failures and the full ancillary receipt evidence are untouched.",
+      "actual_current_exact_filename_search": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-artifact-fetch-receipts-retention-38.md"
+      ],
+      "canonical_in_preceding_nineteen": false,
+      "matching_recovery_loader_paths": []
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 84159,
+        "git_blob_sha": "040fd0e54e6046163d26d0fc079e35d5a4fc5fb6",
+        "sha256": "c27fef6aaf5a5aba204555fcbd30531b84d6e0e95938ea2b3d44c959ab2dcffa"
+      },
+      "new_note": {
+        "role": "same completed administrative audit with its byte-exact original source values",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "name": "legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 64062,
+        "sha256": "c259d22b15f5aa43fb87ca7de439200db3b11d213b5428b916c2d5535cb1acf2",
+        "git_blob_sha": "5e07b6c9b0298f964040a3396baeadce665bcd38"
+      },
+      "actual_completed_retirement": {
+        "n": 81,
+        "head": "f7313bb0ee180fcba6c1f294381d9b7856b02a2a",
+        "parent": "d231ee916678b594ac79f08a0aba0517cffe7a84",
+        "title": "Retain complete history of four old administrative publication receipts (RET81)",
+        "added": 1,
+        "removed": 4
+      },
+      "canonical_source_objects": [
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-corrected-r63-r73-publication.json",
+          78809,
+          "5361ee1247eddb52177614aa38576c84999ae1ee",
+          "bfac948dd0ac5a540a06b2273c3f9bc6d469a52ff9862eb07c49499ec5a8cec7"
+        ],
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-corrected-r63-r73-stable-batch.json",
+          42835,
+          "dc03b675803f1eb4a9055d60fc43d1e6b74a5444",
+          "16158e899c5013a91f28c4e62be92e3d52b8fe1202a95316938c9156acce0bda"
+        ],
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r74-r79-publication.json",
+          80999,
+          "cb4ad32864aeacc7c0b17707dd364256c8095652",
+          "0372bab081bc824ec689b737721b8fbd97a2351fcd26ac3c80a5a139f7c84778"
+        ],
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r74-r79-stable-batch-v2.json",
+          62859,
+          "6ceeb6427f08d25756e171549ec43908e2a87142",
+          "28e60b96821b7df8adf95846be1fd8373ede7156af58f12ab53a569017701776"
+        ],
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r81-r82-r11-publication.json",
+          85508,
+          "0541378b1fc2e3f39d2a155083669ff366a296ae",
+          "a17353419db973cfaee02e75e3a8bcb545ba26dce55876de7a109a3e8c44ea1b"
+        ],
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r81-r82-strong-r11-stable-batch.json",
+          56807,
+          "9f8235b9dc82853ff678b4ad14fae6f912db7f12",
+          "63b66a747c46271048b64de127b4c71aa0f70e6429505700feec58c5defd3dbe"
+        ],
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r80-r83-profile-publication.json",
+          43657,
+          "69c3e2c8b71e7c7306c23f4221c83f5f58778033",
+          "95daf32cc47b006bc10ac81e5ec9831b0f9d5a10cebf09d8f0313a42c9017f10"
+        ],
+        [
+          "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r80-r83-profile-stable-batch.json",
+          27920,
+          "161e5b2e3c9a4e27b68218f3f122a343fb63bac9",
+          "540110848c44c10350b6f163eed22a4ea2d302761e6090a56d8a85373f104f95"
+        ]
+      ],
+      "shared_members": [
+        [
+          "complete_receipt_groups",
+          0,
+          "original_top_level_fields"
+        ],
+        [
+          "complete_receipt_groups",
+          0,
+          "original_cache_state_excluding_per_file_lists"
+        ],
+        [
+          "complete_receipt_groups",
+          0,
+          "original_complete_merge_state"
+        ],
+        [
+          "complete_receipt_groups",
+          0,
+          "original_selection",
+          "full_record_except_files"
+        ],
+        [
+          "complete_receipt_groups",
+          1,
+          "original_top_level_fields"
+        ],
+        [
+          "complete_receipt_groups",
+          1,
+          "original_source_object_commit_record"
+        ],
+        [
+          "complete_receipt_groups",
+          1,
+          "original_cache_state_excluding_per_file_lists"
+        ],
+        [
+          "complete_receipt_groups",
+          1,
+          "original_complete_merge_state"
+        ],
+        [
+          "complete_receipt_groups",
+          1,
+          "original_selection",
+          "full_record_except_files"
+        ],
+        [
+          "complete_receipt_groups",
+          2,
+          "original_source_object_commit_record"
+        ],
+        [
+          "complete_receipt_groups",
+          2,
+          "original_cache_state_excluding_per_file_lists"
+        ],
+        [
+          "complete_receipt_groups",
+          2,
+          "original_complete_merge_state"
+        ],
+        [
+          "complete_receipt_groups",
+          2,
+          "original_selection",
+          "full_record_except_files"
+        ],
+        [
+          "complete_receipt_groups",
+          3,
+          "original_source_object_commit_record"
+        ],
+        [
+          "complete_receipt_groups",
+          3,
+          "original_cache_state_excluding_per_file_lists"
+        ],
+        [
+          "complete_receipt_groups",
+          3,
+          "original_complete_merge_state"
+        ],
+        [
+          "complete_receipt_groups",
+          3,
+          "original_selection",
+          "full_record_except_files"
+        ]
+      ],
+      "bytes_saved": 20097,
+      "full_lexical_inverse_report_bytes": 84159,
+      "original_note_inverse_sha256": "c27fef6aaf5a5aba204555fcbd30531b84d6e0e95938ea2b3d44c959ab2dcffa",
+      "source_specific_scope": "Four actual original administrative Git publication records and four actual frozen selection records, each read as a complete small public UTF8 JSON. Shared copies include original merge and cache-state fields and selection metadata. All unique fields, the independent private-API evidence, physical evidence, unknown state, run outcomes and network-failure narrative stay original.",
+      "actual_current_exact_filename_search": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-28-four-publication-receipts-retention-81.md",
+        "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-delivery.json"
+      ],
+      "canonical_in_preceding_nineteen": false,
+      "matching_recovery_loader_paths": []
+    }
+  ],
+  "net_topic_bytes_saved": 59674,
+  "scope": "No original source, parameter, request, publication receipt, selection file, active scientific input or historical parent is a write target. The two old closed administrative extractions retain their complete original lexically verified inverse. Each selected canonical source was read whole under the 100000-byte limit and verified against its own fixed public Git commit/path, byte count, Git blob and SHA256. Unselected fields keep their original ordering and values. The authentic original requests had seven completed science and two completed recovery Actions. Current exact-name search returned only documentary Markdown or delivery references. The complete 32 current RET100 restoration programs and fixed source/parameter manifests had no literal candidate path."
+}

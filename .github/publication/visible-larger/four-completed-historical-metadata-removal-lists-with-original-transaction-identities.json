@@ -1,0 +1,308 @@
+{
+  "schema": "four-completed-historical-generated-metadata-removal-lists-represented-by-actual-transactions-v1",
+  "basis": "53e5669cc0e42e766480e0c9773b6eb1932967c2",
+  "reader": {
+    "role": "reconstruct the original completed administrative file-removal rows",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_historical_retention_deletion_rows.mjs",
+    "name": "restore_historical_retention_deletion_rows.mjs",
+    "bytes": 2113,
+    "sha256": "89f7a8f2c35b3d55b00f43ac5a81300c379b796f9d3b51b73722446345198f63",
+    "git_blob_sha": "d1de8aedac9d9318306fc76aaa1df26008e6acd7"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-launch-array-metadata-retention-55-provenance.json",
+        "bytes": 73350,
+        "sha256": "f99494acc2595e0e1898947430956b2da24a38012382be078349e7c091216aa4",
+        "git_blob_sha": "98e272693f8d7d120a6c602df22c7728f30eb4df"
+      },
+      "new_note": {
+        "role": "same ended historical provenance ledger, exact removal rows from immutable ordinary main changes",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-launch-array-metadata-retention-55-provenance.json",
+        "name": "legacy-launch-array-metadata-retention-55-provenance.json",
+        "bytes": 66833,
+        "sha256": "fce60cbc2ff159d8f51d23603afa77f5bee54617f58e14416c4625d657493153",
+        "git_blob_sha": "bda28a000707c7c0022bbb6cd673c9b1e218fc15"
+      },
+      "actual_transaction": "a95c1e62e763d9144890c546db0cc624dfe21fb4",
+      "original_parent": "49068887c5795dab3172fb0eafd81ffc2e900e33",
+      "official_commit_title": "Retain complete original launch and array metadata before exact descriptive retirement 55",
+      "complete_removed_paths_reported_by_official_compare": 19,
+      "whole_historical_generated_JSON_objects_fully_verified": 19,
+      "whole_historical_generated_JSON_bytes": 719337,
+      "maximum_historical_JSON_bytes": 85076,
+      "changed_documentary_member": "delete_entries",
+      "full_lexical_inverse_report_bytes": 73350,
+      "original_note_inverse_sha256": "f99494acc2595e0e1898947430956b2da24a38012382be078349e7c091216aa4",
+      "bytes_saved": 6517,
+      "exact_name_search_results": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-28-legacy-launch-array-metadata-retention55.md"
+      ],
+      "recovery_program_mentions": [],
+      "canonical_in_preceding_nineteen_deliveries": false
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-prelaunch-window-metadata-retention-56-provenance.json",
+        "bytes": 65118,
+        "sha256": "5b3f804348f35b82f283b5e5027d0f22c03a4744d3c8f8ee9c9ef5e8cd88cd0c",
+        "git_blob_sha": "fb7a0ddc3f2301df7c6216cb6b48c4517b55aa07"
+      },
+      "new_note": {
+        "role": "same ended historical provenance ledger, exact removal rows from immutable ordinary main changes",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-prelaunch-window-metadata-retention-56-provenance.json",
+        "name": "legacy-prelaunch-window-metadata-retention-56-provenance.json",
+        "bytes": 9121,
+        "sha256": "c6aa8298c79523e92febcc1fde12af6f472f8b42d701ed11a4a0058aae5d9ed3",
+        "git_blob_sha": "9ef0a90050031b3e9d40f33bf76c99a140f2b907"
+      },
+      "actual_transaction": "64106a992374d5cccd1fe0efc53aa19f2b014339",
+      "original_parent": "e1b02f09579c62dd2134efcd37af21e2489bf276",
+      "official_commit_title": "Preserve complete legacy metadata and retire 189 exact descriptors for continued half-wave research",
+      "complete_removed_paths_reported_by_official_compare": 189,
+      "whole_historical_generated_JSON_objects_fully_verified": 189,
+      "whole_historical_generated_JSON_bytes": 1805389,
+      "maximum_historical_JSON_bytes": 39230,
+      "changed_documentary_member": "delete_entries",
+      "full_lexical_inverse_report_bytes": 65118,
+      "original_note_inverse_sha256": "5b3f804348f35b82f283b5e5027d0f22c03a4744d3c8f8ee9c9ef5e8cd88cd0c",
+      "bytes_saved": 55997,
+      "exact_name_search_results": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-28-legacy-prelaunch-window-metadata-retention56.md"
+      ],
+      "recovery_program_mentions": [],
+      "canonical_in_preceding_nineteen_deliveries": false
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-small-core-request-metadata-retention-57-provenance.json",
+        "bytes": 90620,
+        "sha256": "db3cbdda0b8b11c8e68c9d5811cbf44c84951e10000fe305cb39548ab3c9e9a4",
+        "git_blob_sha": "fe81c7032f3a7696f69a41e6f5a547757bfaa082"
+      },
+      "new_note": {
+        "role": "same ended historical provenance ledger, exact removal rows from immutable ordinary main changes",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-small-core-request-metadata-retention-57-provenance.json",
+        "name": "legacy-small-core-request-metadata-retention-57-provenance.json",
+        "bytes": 87468,
+        "sha256": "92ec35b3124df785396dd9a5fb9edc7784e6ac7f3a490b03fd002d9cc5492ca1",
+        "git_blob_sha": "2e5d689e92987a101877f3ab643f145128301787"
+      },
+      "actual_transaction": "e7338b5d891f20871ffd57a4f5a5d276c32a98be",
+      "original_parent": "65fa581ed617e3c283278bedde248941e91299b6",
+      "official_commit_title": "Preserve complete small-core request provenance and retire thirteen exact metadata wrappers",
+      "complete_removed_paths_reported_by_official_compare": 13,
+      "whole_historical_generated_JSON_objects_fully_verified": 13,
+      "whole_historical_generated_JSON_bytes": 452401,
+      "maximum_historical_JSON_bytes": 55267,
+      "changed_documentary_member": "delete_entries",
+      "full_lexical_inverse_report_bytes": 90620,
+      "original_note_inverse_sha256": "db3cbdda0b8b11c8e68c9d5811cbf44c84951e10000fe305cb39548ab3c9e9a4",
+      "bytes_saved": 3152,
+      "exact_name_search_results": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-28-legacy-small-core-request-metadata-retention57.md"
+      ],
+      "recovery_program_mentions": [],
+      "canonical_in_preceding_nineteen_deliveries": false
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-request-identity-retention-58-provenance.json",
+        "bytes": 46242,
+        "sha256": "c815c8e0258ca942131686ab1df76a3f7dfd2fc36454da365047d1c31aecc4a9",
+        "git_blob_sha": "bac5a2c66123a5b3df78acb0257a3c54dbd62cd6"
+      },
+      "new_note": {
+        "role": "same ended historical provenance ledger, exact removal rows from immutable ordinary main changes",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-request-identity-retention-58-provenance.json",
+        "name": "legacy-request-identity-retention-58-provenance.json",
+        "bytes": 35494,
+        "sha256": "b47227bf79e5dc68cbd9c2cf42d94068b4b7de36779da7961797bb68c53ed15c",
+        "git_blob_sha": "1712478daa77214cade024c7ae03b1fc37f263f8"
+      },
+      "actual_transaction": "ee87b590cf6fd8604e6a2add24a3d61e49fca42d",
+      "original_parent": "7e40321a66fe496bbef13724faffb7a7801e106d",
+      "official_commit_title": "Preserve all 34 original request identities and exact reader restoration while reclaiming old wrapper bytes",
+      "complete_removed_paths_reported_by_official_compare": 34,
+      "whole_historical_generated_JSON_objects_fully_verified": 34,
+      "whole_historical_generated_JSON_bytes": 232591,
+      "maximum_historical_JSON_bytes": 18452,
+      "changed_documentary_member": "delete_entries",
+      "full_lexical_inverse_report_bytes": 46242,
+      "original_note_inverse_sha256": "c815c8e0258ca942131686ab1df76a3f7dfd2fc36454da365047d1c31aecc4a9",
+      "bytes_saved": 10748,
+      "exact_name_search_results": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-28-legacy-request-identity-retention58.md",
+        "topics/visible-flex-larger-amplitude/computations/legacy-request-identity-retention-58-complete-delivery.json"
+      ],
+      "recovery_program_mentions": [],
+      "canonical_in_preceding_nineteen_deliveries": false
+    }
+  ],
+  "net_topic_bytes_saved": 74301,
+  "total_verified_generated_objects": 255,
+  "scope": "Only four already executed administrative delete_entries arrays are represented in their historical provenance ledgers. The declared rows coincide with the complete removed-path set of each actual ordinary main commit. Each original parent directory metadata entry, full small generated JSON, byte count, SHA256 and Git identity was checked. Every other top-level member of each old ledger, including source/parameters, numerical evidence, excluded or unfinished work, producer and recovery contracts, remains as originally written. The numerical subjects, retained inputs and recipes are not part of this write set. These four ledgers are absent from the complete current text of the 32 checked recovery programs and historical manifests, and are absent from the preceding 19 companion sources.",
+  "recovery_consumer_files": [
+    [
+      "reproduce_ret100c_old_science_publications.py",
+      2153,
+      "cb37fd7afa6347322ca3764446de316bdbb744bc"
+    ],
+    [
+      "reproduce_ret100d_original_queue_archives.py",
+      1973,
+      "614183f90241e4617973c494267575b97dd38c0b"
+    ],
+    [
+      "reproduce_ret100e_closed_documentary_archives.mjs",
+      3650,
+      "4d13bf2352912704df03179838b1fe0361128b58"
+    ],
+    [
+      "reproduce_ret100f_early_selector_archives.py",
+      2586,
+      "6e4f5f222f18580469fd40fe9574e8182552fb52"
+    ],
+    [
+      "reproduce_ret100g_old_fejer_branches.py",
+      2179,
+      "de29820d38b88df78c0e90664f21098ffc826efe"
+    ],
+    [
+      "reproduce_ret100h_closed_branch_parameters.mjs",
+      4096,
+      "7a8b2b35be1b58cfc1ffd9469c78f3f0d5130ea1"
+    ],
+    [
+      "reproduce_ret100i_whole_branch_parameters.mjs",
+      4625,
+      "75e348ab25d3deefab91c44814ed536d1cee165d"
+    ],
+    [
+      "reproduce_ret100j_meridian_branch_parameters.mjs",
+      5412,
+      "23e68f7f76120c6a7b7c3c36325dc3f2483c6dd2"
+    ],
+    [
+      "reproduce_ret100k_full3_and_live128_parameters.mjs",
+      5423,
+      "0ce8d964bc3944a115d71d5815f6919c8721c354"
+    ],
+    [
+      "reproduce_ret100l_controls_native_and_current_c_parameters.mjs",
+      6263,
+      "168ad6b1b25ac095c611250d1981f082a772f050"
+    ],
+    [
+      "reproduce_ret100m_closed_solver_and_current_c_parameters.mjs",
+      7009,
+      "7de5b4525be34992baa84d7ee478fef71abff2d2"
+    ],
+    [
+      "reproduce_ret100n_closed_actions_full_parameters.mjs",
+      3333,
+      "ec1d9997cc5d7a7043b220517988fa0dbb817a71"
+    ],
+    [
+      "reproduce_ret100o_closed_public_sources.mjs",
+      3952,
+      "f42f5771205af764ea53a63724e06f1fc901127b"
+    ],
+    [
+      "reproduce_ret100p_closed_public_sources.mjs",
+      3952,
+      "c51be798d672a190a145fea4fa065b15a242875c"
+    ],
+    [
+      "reproduce_ret100q_closed_public_sources.mjs",
+      4224,
+      "f446b91788bd14deb4b21afe137633e339f26072"
+    ],
+    [
+      "reproduce_ret100r_prepared_sources.mjs",
+      2832,
+      "6cb958a248f823702f9c79c6aeb3313cd3928481"
+    ],
+    [
+      "reproduce_ret100s_historical_sources.mjs",
+      2663,
+      "04e8931e08ff570b69727f8dfcd79219cae64155"
+    ],
+    [
+      "ret100e-closed-documentary-reproduction.json",
+      19686,
+      "4b780a46eff743658e9fc1e1130f30a22323634a"
+    ],
+    [
+      "ret100f-early-selector-archive-recovery.json",
+      9913,
+      "0168911cb0151656d2bc455489fba9267d75d2cc"
+    ],
+    [
+      "ret100g-old-fejer-branch-recovery.json",
+      12828,
+      "27ac9fc88cc6d4e4a6cc26bf679e338b66d4a377"
+    ],
+    [
+      "ret100h-closed-branch-parameter-recovery.json",
+      23270,
+      "d6798e04460d7e9d2a7ad8357f4bcf11b69648bc"
+    ],
+    [
+      "ret100i-whole-branch-parameter-recovery.json",
+      33368,
+      "cd87018dfd76a364aacbf0ec4257b6cb65b9dec5"
+    ],
+    [
+      "ret100j-closed-meridian-parameter-recovery.json",
+      49223,
+      "d5c23aa57f5de2bcfa5ade67f1be82eafedd28b2"
+    ],
+    [
+      "ret100k-closed-full3-and-live128-request-recovery.json",
+      61853,
+      "20ed228c9c2888878a0468e963446569a8bdea84"
+    ],
+    [
+      "ret100l-closed-controls-native-and-current-c-request-recovery.json",
+      93870,
+      "3de35a0edbecfee742ad2060073e2ee8f134b508"
+    ],
+    [
+      "ret100m-closed-solver-and-current-c-whole-parameter-recovery.json",
+      81800,
+      "7159b68222264912a105258a5da02b0babda409a"
+    ],
+    [
+      "ret100n-closed-actions-whole-parameter-recovery.json",
+      44093,
+      "17a5f96c4159a0498a315b03ec9e2a86611ba43e"
+    ],
+    [
+      "ret100o-closed-public-source-recovery.json",
+      40182,
+      "fcb5c1da27bac049b03962c02ae708a1771eb867"
+    ],
+    [
+      "ret100p-closed-public-source-recovery.json",
+      63739,
+      "7a50bdee1a25b0451a6b676d003cffed2f8778b5"
+    ],
+    [
+      "ret100q-closed-source-recovery.json",
+      56974,
+      "df5eb02884f5d8d02889b7c2340b407e88571a2b"
+    ],
+    [
+      "ret100r-closed-prepared-source-recovery.json",
+      26897,
+      "a6f32728ba90c45d4ef9290e95d8f8fe7c8ae79e"
+    ],
+    [
+      "ret100s-historical-physical-source-recovery.json",
+      55244,
+      "4eaec63fee657f6c795a0ab893a32c0b41e06717"
+    ]
+  ]
+}
