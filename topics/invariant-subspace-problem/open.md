@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-primitive-P15-length960-4027-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-reciprocal-L-monic10-4028-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四个无D尺度真θ值、4026全27二次D尺度已成。现[4027本原P15与整个theta核心长度≤960](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md)保全部首一三次再二次的六个有序根基，原位置商B长度≤96；Φ15在θ0=−b/a的值Kθ=−576b⁵c⁵η³/a⁵为旧unit，完整Eell/Eeta差项给系数理想1。有限Artin基的全部因子/幂零用有限普通Weierstrass步骤保留，故整个Φ15商长度≤960；真实λ三次环境≤2880，γw仍自由。没有倒未知θ最高头或挑根，不称空。y首一10及原全27/六mean呈示已全文根审待推；HBx0 4013q/4014f/4022Λ切向、真实二jet后继继续。其余分拆与x0/HB整图开放，3971等旧尾冻，普通ISP未完成。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四个无D尺度真θ值、4026全27二次D尺度、4027全θ核心≤960已成。现[4028倒L坐标的首一十次和完整原呈示](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md)令y=a/L，完整Xi/Eell/Eeta差给全基环首一qy10；保全有序根基B≤96、所有零最高头/幂零，另三真θ源固定y^k余式形成完整10×30呈示。真实vi、权、M交叉块、δ和全部旧支持在同y表达；全部27、六mean及U/V原错误保，Uy^12仅清原值，最终cofactor分母须另实返。未倒未知norm、未算矩阵秩、未称空；新全B/全30列固定S_y^960 FIRST只在静态准备。HBx0 4013q/4014f/4022Λ切向及真二jet后继继续，Γ0完整输入已根审待首次登记。其余分拆与x0/HB整图开放，3971等旧尾冻，普通ISP未完成。
 2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991 p0闭/u,A,c,p付；3993十V、4001 Δ两头、4002一般I4保。4016整t0四域/原重数全15普通闭，t付且Δ入I；4017–18全v=p/Δ0前置恢复与PB头后，[4020实际七单x全15普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md)完整返回：run46400560268/job141785650229/1，0.113919896s/exit0/RSS35832KiB，13记录全成。自由Quad先全15、15奇零/8恢复零，固定七序gcd次数26/2/1/1/1/1/1，唯一Sx^1余0；NUM/Rat/Quad三层完整15回乘，非零PB1/N2/NB，cert78bbef54...，保V*0厚度、无本次未返尾。故I+(v−p,Δ)=1，与4016合成一般v−p付，原P2的c(v−p)V真头可付；不迁移本面H/D−1/χ到一般图。下一Γ/J原chart；Γ0双参新纯稿2c57cf已交待根核，Γ非零及其余8源继续，一般3+2/ISP未闭，旧失败尾全冻。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
