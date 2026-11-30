@@ -115,5 +115,5 @@ root于2026-11-30T15:32:08.244140+00:00在公共Actions临时partial sparse clon
 
 - **R1194同有限g。** 旧1190/92两原帽marks真内距<10.04对原>10.15，排指定像+marks Gram≤.02。新单肩逆高根把两整个±X二维极间矩形三行与全壳竞争距离exact，真两帽/握/held1.92/E3；两条带II<1.053，其余Y/角区、整.1D管/面积仍另付。
 <!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 0b5271178697de02d9de9d37aa067240765ca836
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 2cf4fd22c6d77c695c406ef9f0c5c15c43abe8e0
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull f78f2ec034bf4b169798a5148725b163ab6d020b
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 6669216d34b75a9dca925d813df369db62036d2c
