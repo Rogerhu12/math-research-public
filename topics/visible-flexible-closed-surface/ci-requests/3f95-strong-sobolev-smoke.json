@@ -1,15 +1,12 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested_at_utc": "2026-11-30 03:39:08 UTC",
-  "source": "0572e1a3c1d26d060536110007ac3dd4758a2a65",
-  "workflow": "ef3edba9fcd10390412829c3af7bb650e0417b4c",
-  "purpose": "Measure actual exterior position directions after binding this runner's own complete target, h24 seed and certified M15 disk. The prior strict registered-fda attempt failed its input gate; no original field identity is inferred.",
-  "mode": "new-literal",
-  "source_sha256": "830a8a7a8740bff3f8f766cf79e18fdd4afa4ff4c54def64332927d5ffd4e213",
-  "panels": 240,
-  "spans": 192,
-  "original_target_angles": 181,
-  "previous_failed_run": 46347422300,
-  "actual_main_run_unchanged": 46337706569,
+  "source": "fcdd8146cf691c514b44bf56afa0acdcb42931cb",
+  "workflow": "fd004f63d324ce989b1c688725cda277ba3f2666",
+  "purpose": "Use the actual fixed metric's positive vertical rotational branch, join its exact corrected M15 cuff through a smooth physical displacement, preserve both endpoint jets and every original mode, then evaluate the real new clamped XYZ positions on independent full-circle grids and their own actual geometry.",
+  "source_sha256": "7725fd9ebefcc81327e0c7aa24d9990bf09588239a001ce989a795fcbf927a48",
+  "new_literal_four_inputs": true,
+  "curvature_rejection_regions": "all sampled regions; no inferred continuous suffix",
+  "exact_physical_mouth_two_jets": true,
+  "main_run_unchanged": 46351269392,
   "no_artifacts": true
 }
