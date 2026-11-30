@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **真实原普通单位／三邻u0分歧的η由D列和共同尺度付款** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)：同一真实E*第五polar系数与原γ插值定义给字面普通恒等式，完整保Fi/Dγ/εη误差，显示η逆；与θ/gD/δsc全尺度核对给H5=γξ/γD′。不依赖新增双头结论、不支付单头，准确范围仅真实原分歧图。
+
 - **完整有限位置商／三邻u0分歧的整个η两行商至多16维** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md)：新六行/15子式证书在纯位置环付两η头理想1；真首一ω二次给16维底环，完整Fitting与31次普通返回保双头nil厚度并恢复η。没有把单头先设单位，不称整个临界方案16维，θ/邻根/权和尺度仍保。
 
 - **实际完整首算／准确t0全十五原来源的必要C39普通覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-full-fifteen-first-necessary-C39-ordinary-cover.md)；[实际12记录与执行回执](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-metadata.json)。0.364579160秒、exit0；七源全扫gcd1但QQ(x)真分母清为Dx48，完整15 NUM/DEN与RAW普通返回后仅剥旧c九次，得到C39必要条件。全部未知x纤维和重数保留，不称t0已空，无本次失败尾。

@@ -1,0 +1,32 @@
+{
+  "number": 4012,
+  "message": "ISP 4012: pay eta using the actual D column and complete common-scale errors",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-true-D-eta-unit-4012-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-true-D-eta-unit-4012-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39全返待常数域；4008双头零面闭、4011整η商≤16、4012真D付η；θ/3971尾保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧3990三阶unit、3992邻θ尺度、3998全27/六mean/真γD、4000真δsc、4003头理想、4008整f*0六行闭，4011包含η的整个两行位置商≤16已成（保单头零/全部nil厚度，不称fullcritical16）。[4012真实D列的η普通付款](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)由同一E*、Fi=ai ei p′−ξ和实际γ定义精确给γD′H5−ξγ=Σ(GiD/p′)Fi−ξDγ，保εη后直接给η逆γD′H4/(ξγ)。完整gD与θ共同尺度误差核回H5=γξ/γD′，不漏一阶γ、不倒单头，付款只限真实分歧图；纯有限位置层可据此再局部化η。θ/full27及真D高jet两纯稿待核；3971尾不动。单HB/HC真实x0上q0/f0两普通排除已核待推，x0整体/无活动余根/外部H重根/双差七值及其它分拆继续；普通ISP未完成。"
+    ]
+  ],
+  "indexEntry": "- **真实原普通单位／三邻u0分歧的η由D列和共同尺度付款** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)：同一真实E*第五polar系数与原γ插值定义给字面普通恒等式，完整保Fi/Dγ/εη误差，显示η逆；与θ/gD/δsc全尺度核对给H5=γξ/γD′。不依赖新增双头结论、不支付单头，准确范围仅真实原分歧图。",
+  "logLines": [
+    "4012 final94ba02cc70165e6babed61e2ce43a70b084b1cb6/7249B/249拆行/SHA256 1b330d635829af859999eedae9f5cdeb46eec1c989a661f5d25f663317ea3d0d，root全文逐式手核；final仅修11式显示美元号，0数学程序。",
+    "真实uD=γD′barv5、E*=Σai ei ui、γ为同三邻D行实际二次插值头；γD′H5−ξγ=Σ(Gphys_iD/p′)Fi−ξDγ完整未取商。保H5−ηH4误差即1=γD′H4η/(ξγ)−Qη/(ξγ)，所有分母此前已付。",
+    "完整shape给gD−γw/(2mγD′)=−γw Dγ/(2γmγD′)，全θ共同匹配给L²gD/J−η=ED*−Στi Ei_sc/p′，核回H5=γξ/γD′仅一次γ；未删D自极或把Hj误当十一原H梯度。",
+    "η0普通整厚面因此仅在真实分歧图闭，C5/H5随旧C4/H4也付；不倒两行任一单头，不移至抽象纯位置图。完整位置商据真实来源可再局部化η，θ/27系数/三邻排序/共同尺度继续保，旧冻结尾不变。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md",
+      "blob": "94ba02cc70165e6babed61e2ce43a70b084b1cb6",
+      "sha256": "1b330d635829af859999eedae9f5cdeb46eec1c989a661f5d25f663317ea3d0d"
+    }
+  ]
+}
