@@ -28,7 +28,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [完整新静环](results/R935-a-free-rotational-metric-and-a-statically-tilted-inner-disk-on-a-closed-shell.md)另选材料，不借800b。[实际14共设计+11固定g步](results/R935-a-finite-tilted-disk-and-eleven-steps-on-its-frozen-metric.md)run46525451241/官档15429053695已保存真q/三网格；冻g SHA2192937abe8a5decdee767f109ad73aae6b213261fc774903b391692544d609e。两训η.81375/.83958、κτ33.67/20.68、球−.26566/−.26512、材料比.28515/.28206。最终独网JSON bool失败，超账额未知，不冒训练为独网。
 
-九源同job仅补三缺失独读后立即真实全XYZ/峰局部窗、强振场撤除补偿、共享两时弦及D双腿联合方向；同真25/g不变、全相两序球/新独网同体。[共享弦完整界](results/R935-the-same-material-chord-at-several-times-on-a-thick-closed-surface.md)只给必要几何约束。原偏心.45/.85硬片球排除不重扫。
+九源同job仅补三缺失独读后立即真实全XYZ/峰局部窗、强振场撤除补偿、共享两时弦及D双腿联合方向；同真25/g不变、全相两序球/新独网同体。[共享弦完整界](results/R935-the-same-material-chord-at-several-times-on-a-thick-closed-surface.md)只给必要几何约束。原偏心.45/.85硬片球排除不重扫；[厚圆壳大角滑标对照](results/R935-a-rounded-shell-with-large-material-displacement-and-a-quantitative-metric-obstruction.md)虽全reach/材料/δE可证，同标签迫共同η>.998，禁作小修等距种。
 
 [独立中轴直立盘及整桥](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)θ1.54/cz1.39给全闭C²嵌入，连续D<5.70、两O3材料>1.71、δE>0、两整硬领间距>1.14。球上转圆后独立降高的真桥G=r²/F=0，E仍cos²变角；桥自身reach尚未证。新源从无高频母图共同选新g后24+20有限试，同XYZ/两时弦/完整球；不继承真25的g/接受步。
 
@@ -58,8 +58,6 @@ Green四源读取完整三层真boost，半径与两个球角都由同一新全X
 强弯[真103/1089](notes/2026-11-30-r938-103-working-changes-on-the-direct-strong-turned-strip.md)官档15428856542/171671660376ns，独η1.11962/κτ1.09936/球1.03286，0全门。[上尾原硬锁长度矛盾](results/R938-releasing-the-two-upper-tail-patches-of-the-direct-turned-strip.md)后7源直接接真103、原71窗+71释放补窗，τ=.0993，同g保四真材料点，端切/弦全部导；不开旧硬锁族。弱1/4相位短路/.28限制已证，未运行。
 
 [整转平移新g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)：D0<.600、母reach≥.066、母δmat>.205/δE>.043，同g全侧仍开。run46523153388[真123/988](notes/2026-11-30-r938-the-first-123-real-space-updates-of-the-translating-turn.md)，官档15429211465/642625446142ns，钟.5，末独η11.24028/κτ2.58689/球1.38167，0全门。旧两个像径硬点的材料短路<.636却末弦>.686，已排。10源接真q改τ=.0600，释放此二点只保下部材料幅二点；末真弦目标(.604,min(.635,route−.0006))，360侧路/所有新独峰和反角入口同读。非平面/非中心闭纬与全XYZ自由，真测地/Parseval仅精确设计条件，不冒近g证。
-
-[三初相已付读取](notes/2026-11-30-r938-stored-initial-geometry-of-three-completed-sphere-runs.md)run46514197071：原/宽初κτ.91286、weak .91719，已有单网球比<.905；无已测初相失败，非连续reach证明，0新科学。
 
 ## 持续工作
 
