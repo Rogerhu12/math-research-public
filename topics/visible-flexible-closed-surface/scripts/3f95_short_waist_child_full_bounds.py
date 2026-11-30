@@ -36,9 +36,16 @@ def one(phys,sgn,th,point,extra,other,reference=None):
     return [min(float(np.min(t)) for t in gates),float(np.min(support.l)),float(np.max(offs.h)),float(np.max(S.norm2(X).h)),float(np.min(dist.l)),float(np.max(spec.h)),float(np.min(rr.l)),float(np.min(X[0].l))]
 def main():
     p=argparse.ArgumentParser();p.add_argument('field',type=Path);p.add_argument('--rad',type=int,default=2048);p.add_argument('--ang',type=int,default=256)
-    p.add_argument('--arc',type=int,default=65536);p.add_argument('--batch',type=int,default=12);p.add_argument('--equator-sector',type=int,choices=range(6),default=0);p.add_argument('--chart',choices=['upper-outer','lower-outer','upper-flat','lower-flat','all'],default='all')
+    p.add_argument('--arc',type=int,default=65536);p.add_argument('--temporal',type=Path);p.add_argument('--batch',type=int,default=12);p.add_argument('--equator-sector',type=int,choices=range(6),default=0);p.add_argument('--chart',choices=['upper-outer','lower-outer','upper-flat','lower-flat','all'],default='all')
     p.add_argument('--shard',type=int,nargs=2);p.add_argument('--receipt',type=Path);p.add_argument('--reference',type=Path);p.add_argument('--continue-from',type=Path);a=p.parse_args()
     root=S.F.Bound();co=T.Coeff(a.field,a.arc)
+    family=None
+    if a.temporal is not None:
+        if a.reference and a.reference.resolve()!=a.field.resolve():raise ValueError('temporal comparison must use its own true initial field')
+        a.reference=a.field
+        spec=importlib.util.spec_from_file_location('waist_time',Path(__file__).with_name('3f95_short_waist_time_envelope.py'))
+        time=importlib.util.module_from_spec(spec);spec.loader.exec_module(time)
+        family=time.apply(T,co,a.field,a.temporal)
     ref=None
     if a.reference:
         Ref.parity(a.reference);ref=T.Coeff(a.reference,a.arc)
@@ -60,6 +67,7 @@ def main():
     prior=None;paid=stats[:];records=[];prior_upper=None;old_keys=None;new_count=0
     if a.continue_from:
         prior=json.loads(a.continue_from.read_text())
+        if prior.get('temporal_family')!=family:raise ValueError('different spacetime envelope')
         if not prior['complete_domain'] or a.shard or a.chart!='all' or a.rad!=2*prior['rad'] or a.ang<prior['ang'] or prior.get('equator_sector',0)!=a.equator_sector or prior['coefficient']!=co.sha or prior['reference']!=(ref.sha if ref else None) or prior['input_archive']!=hashlib.sha256(a.field.read_bytes()).hexdigest():raise ValueError('different field, target, or incomplete physical cover')
         old_keys={}
         for ch,hal,l,h in prior['unresolved_exact']:
@@ -110,6 +118,12 @@ def main():
              root=root.diagnostic,arclength=[float(co.arc.L.l),float(co.arc.L.h)],rad=a.rad,ang=a.ang,arc=a.arc,chart=a.chart,shard=a.shard,physical_cells=total,
              bounds=stats,unresolved_batches=len(bad),first_unresolved=bad[:9],complete_domain=covered,
              original_W0_lower=(None if ref else seed_lower),strict_whole_decrease=covered and not ref and stats[5]<seed_lower,whole_new_geometry=covered and not bad)
+    if family is not None:
+        # The normalized difference of any two forms within epsilon of the same
+        # axisymmetric reference is bounded relative to the initial form by 2 epsilon/(1-epsilon).
+        epsilon=I(float(stats[5]));out['temporal_family']=family
+        out['whole_initial_metric_upper']=float((2*epsilon/(1-epsilon)).h) if covered and epsilon.h<1 else None
+        out['comparison_target']='exact full nonaxisymmetric initial first form of parent, at the same material point'
     if a.receipt:a.receipt.write_text(json.dumps(out))
     print(json.dumps({k:v for k,v in out.items() if k!='unresolved_exact'}),flush=True)
 if __name__=='__main__':main()
