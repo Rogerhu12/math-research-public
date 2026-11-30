@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **一般HB原均值／真实marked三次双根与两二次** — [R150-appendix-unit211-single-B-residual-mean-marked-Hankel-cubic-double-root-and-two-quadratic-position-rows.md](results/R150-appendix-unit211-single-B-residual-mean-marked-Hankel-cubic-double-root-and-two-quadratic-position-rows.md)。同一固定K三次的实际B值及一jet普通等价原mean，完整adj与c2付Δ保误差；两齐次二次和必要Disc不反头，整三次恒零面保。数学0，HB其余原相容仍开。
+
 - **一般HB原均值的双向纯位置呈示** — [R150-appendix-unit211-single-B-residual-original-two-first-jets-and-mean-fixed-K-position-pair.md](results/R150-appendix-unit211-single-B-residual-original-two-first-jets-and-mean-fixed-K-position-pair.md)。真实ruling、两P一jet及全N一次系数保全部尺度，原Bmean等价固定K五次齐次配对；不施x0，不借零面单位，保∞与nil。数学0，HB余图仍开。
 
 - **更小原呈示／首一χ三次、三真二次及Hmean** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md)。真实B行与原EB精确组合给M3，不倒χ+2/V1；原EB1/E2全误差给两新二次，固定S¹⁴三阶伴随返回必要Hmean。全15/45列与逐纤维3/6，数学0，未付det或两曲线独立性。
