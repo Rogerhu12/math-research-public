@@ -51,3 +51,13 @@ C精确标记参照已补[全法向管reach≥1.08](results/R940C-an-exact-refer
 H14从实际H11真40态独立提交：[同真实r的双加权Dirichlet](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)，双口完整真角lift/两容量/λ与共轭误差，新五半径参数和分片有理正定下界；共同Hermite-Fourier空间六迹在两开放接合区恢复原壳，47×59新独立全壳和全半转有限球重读，不借H12真实静帽释放。新接受待返。附近Gram⇒σ1−σ2能量上界，有限Ritz大值不能作不存在证明。
 
 核f745f02d、真实三层恢复a6abfa32、入口4cf00cc9、参数f21e7dd1；公开visible-r935-weighted-dirichlet-height-angle-and-the-whole-retimed-body.yml。只恢复H11官档15385144615、原H5/H6/H8；纯单向ODE不复跑，双加权Ritz、半径变化和真实新壳全公开计费。保持800b同g和两个真实硬帽，边值优化的常数在原壳开放接合区域消掉后才评价完整实体。
+
+## 2026-11-30 14:07:40 UTC｜B三分布步与C三逆径步的真实末态
+
+**R940B：原固定单帽材料。** [最新3分布空间步](notes/R940B-three-distributed-cartesian-steps-and-the-independent-whole-latitude.md) run46433959307/job141900838591接上一真峰修复4空间3图，再3纯空间0图（.12/.25/.12），151798027266ns；官档15385907344/1887403B/SHA24dfd71cf3f7a384f8feaaf9936fff1e70214c3a50c183eedffef027603c203c。5全工作网η≤.25765514，65×173独立η.25987191、峰(4.7734375,5.4703663062)；79角实体D10.24270305/κτ.87480554/held3.17638873/partner+.17437228/球−3.6517733e−9，全相只覆盖有限标签。113角法圈RMS.77939763非连续证书，继续实际宽场，旧峰/旧4步不重跑。
+
+**R940C：独立宽帽/收腰同g。** [最新3逆径空间步](notes/R940C-three-inverse-radial-spatial-steps-and-the-positive-sampled-center.md) run46433694003/job141899878405接首3空间3图，再3纯空间0图（.60/.28/.28），119336691394ns；官档15385732287/11346B/SHAa3e9fded76ab663c75936615b481943788ca3149d7108cc0c73571d20b00fb0d。59×151 η.49477686、全组.49619405、D10.19067623/held3.15793355/partner+.27183212，κτ1.04026339/球+.0004812244仍厚度失败。星心c=(.704934,−.002900,−2.841950)有限支持裕+.09404547；[全法管星心定理](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)要求全域h>r/r|κ|<1，不能继承有限格。
+
+C固定D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²。[精确标记参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)已证reach≥1.08、D<10.8、H直径2.26，宏动0，不能借给移动形。[圆截面倾斜的退化界](results/R940C-tilted-latitude-initializers-and-their-vanishing-macro-limit.md)给全圈F=0/G精确及E预算，但δhold≤2(A+R)J√ε，所以只用有限大形起步；下一场同时释放上自由肩及整个袖的非圆变化，不固定整段旋转Cauchy圈。
+
+全部实际新费用分开；当前题树元数据8c48e0bc…递归未截断、6380文件/144025379B，Markdown均<100KB，未生成新的证书包或整日志。
