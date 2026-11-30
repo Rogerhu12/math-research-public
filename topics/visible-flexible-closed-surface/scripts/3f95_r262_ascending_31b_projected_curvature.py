@@ -26,7 +26,7 @@ def mid(vec):
 def data(js):
     V,U=js[1,0],js[0,1]
     N=I.cross(U,V);area=I.iroot(I.normsq(N))
-    if np.min(area[0])<=0:raise ArithmeticError("A possibly singular 31b physical frame")
+    if np.min(area[0])<=0:return None
     tangent=np.stack((mid(V),mid(U)),axis=1)
     metric=tangent@tangent.swapaxes(1,2)
     I0=(I.normsq(V),I.dot(V,U),I.normsq(U))
@@ -106,7 +106,8 @@ def main(o):
         nonlocal worst
         t=Q(j,2**depth);h=Q(1,2**depth)
         jets=c.physical(a,b,right,frame,df,phase,nu,t,h)
-        margin=sylvester(data(jets))
+        forms=data(jets)
+        margin=sylvester(forms) if forms is not None else -1.e100
         if margin>0:
             leaves.append((j,depth,margin,"paid"));return
         # At sufficiently narrow cells distinguish a true upper-budget violation
@@ -115,7 +116,9 @@ def main(o):
             tm=t+h/2
             pj=c.physical(c.evaluate_control(a,Q(1,2)),c.evaluate_control(b,Q(1,2)),
                           right,center,df,phase,nu,tm,Q(0),True)
-            lower=point_witness(data(pj))
+            point_forms=data(pj)
+            if point_forms is None:raise ArithmeticError("A true point conflicts with the covered area lower bound")
+            lower=point_witness(point_forms)
             witness=[lower[0],float(tm).hex(),*lower[1:]]
             if witness[0]>worst[0]:worst=witness
             root=int(t*64)
