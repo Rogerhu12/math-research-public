@@ -1,0 +1,41 @@
+name: R938 read the retained final checkpoint of the cancelled height family
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-r938-saved-state-of-the-cancelled-height-family-20261130.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Read the last written state and all previous decisions
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15358421771/zip > cancelled.zip
+          python - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          p=Path('cancelled.zip')
+          if p.stat().st_size!=4488083 or hashlib.sha256(p.read_bytes()).hexdigest()!='9b43963a350aaea1681d29be9ae1be054f1e9e06f3053ca5960e7d6083047f76':
+              raise ValueError('different cancelled source')
+          with zipfile.ZipFile(p) as arc:
+              files=[v.filename for v in arc.infolist() if not v.is_dir()]
+              sname=[v for v in files if v.rsplit('/',1)[-1]=='vertical-section-shell-state.json']
+              if len(sname)!=1 or len(files)!=32:raise ValueError('different saved checkpoint')
+              original=arc.read(sname[0]);s=json.loads(original)
+              moves=[{k:v for k,v in a.items() if k!='whole'} for a in s['working_updates']]
+              observations=[{k:v for k,v in st.items() if k not in ('profiles','trials')}|
+                  {'saved_trials':[{k:r.get(k) for k in ('choice','alpha','score','original_step_eligible','both_orbits','domain_failure')} for r in st['trials']]}
+                  for st in s['stages']]
+              report=dict(run=46377748776,job=141709191175,artifact=15358421771,member=sname[0],
+                  bytes=len(original),sha256=hashlib.sha256(original).hexdigest(),files=files,
+                  stage=s.get('stage'),saved_units=s.get('new_units'),saved_exclusive_seconds=s.get('new_exclusive_seconds'),
+                  working=moves,original_comparison=s['whole_accepted'],last_retained_whole=s.get('retained_whole'),
+                  saved_observations=observations,new_scientific_evaluations=0)
+              print('R938_CANCELLED_HEIGHT_STATE',json.dumps(report,sort_keys=True),flush=True)
+          PY
