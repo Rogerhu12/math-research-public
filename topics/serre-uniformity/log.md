@@ -232,3 +232,11 @@
 - 全部finite PP的分母rA²度p，余W_poly/V仅负侧原𝔠一维；正侧类已由PP定，whole仍保V/V_M、actualκ_pol和全部末共链。
 - root回读实际格/KS/CM node/cusp来源并纸核全部常数；H前态归档，未跑数学程序或重跑旧窗口，O0–O6全OPEN。
 - 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:31:39 UTC读7c424d9d9be0a6a5419146697c56de76c66f1389，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1557 原两椭圆Cartier值、全迹与六点清极
+
+- 两指定外函数在同一L上显式化，原S₂/S₃由同一O的绝对Cartier值精确读取，保全部物理相位。
+- CM同源完整p次补锁两个非挠端与B1三挠端；四次迹三项低阶carry逐一为零，含常数无遗漏。
+- 逐点ML障碍随局部初值全零，六极以全局精确项清除；余所有SS与B1端决定Cartier，未以端点单位替代全和非零。
+- root独立纸核全部相位/递推/残数，完整H前态归档；实际pull16:36:38及两README空diff已登记，O0–O6全OPEN。
+- 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 16:45:09 UTC读d1068f417ae28fd0ac8cfd8986a4614b19ef6be0，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

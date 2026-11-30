@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1557 原两外测试的椭圆 Cartier 值、完整函数迹与六点清极（已证明）**：[R1557](results/R1557-original-two-elliptic-Cartier-tests-and-complete-six-point-pole-clearing.md)原S_j=(L_j/6)(C_L(C_jSα)/ω)(O)，两固定C_j与G的全CM p次补锁相；Tr_h/B(GC_j)=γ₀d_j/L_j含全部常数及三进位。h=−1六点以逐点ML精确项全清，余全SS/B1六三挠端决定Cartier；单端单位不排原两和抵消。
+
 - **R1555 原 CM/cusp 完整首 p 主部与唯一多项式商（已证明）**：[R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)同一整有界χ的scalar运输给u_b=z u_F、ν_F=−z²ν_b/b²；原good fine节点使三个CM仅simple并锁准确系数，literal H0由T_F(0)=0消。真靶Tate/holomorphic迹给∞极≤m−1，完整proper部的分母rA²次数p。余多项式正侧属V+，负侧只剩原𝔠一维商；whole仍须保V/V_M和原末配对。
 
 - **R1556 原两 CM 角色与完整四元数邻居读数（已证明）**：[R1556](results/R1556-original-two-CM-characters-and-complete-quaternion-neighbor-readout.md)母η²在同K的真导子4λ、level144权一角色锁定；O_K+O_Kj,j²=−2的6(p+1)范数p元给全部p+1像线及i<p唯一整邻居分解。原AI_G全部pi槽保−1/(72r)、mod4/λ角色及β̄′²/β′耦合；仅二进标记投影rank2，不把完整算子降秩，原两指定S行仍待排。
