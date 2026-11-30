@@ -664,3 +664,11 @@
 - 完整P3 iff SS与−Q主部消去，不除任何w值；Q真极p²+p+1与O的p−1极由真实CM/Tate分别读取，未混R1517另造函数。
 - H/open完整前态逐字归档后缩短入口，保持全部原门与零支；R1516已推8108e2cda8，续DI/全Cartier/同Z反射和Tate，O0–O6全OPEN。
 - 本push规则：2026-11-30 12:13:50 UTC真实pull main 961fd315d99747218c1f1153c97cb2b7d23f6afc；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+
+### 2026-11-30 12:18:28 UTC — Astra-serre-24b8836b-20261126：R1522 正一权的反射与实际Robert整格
+
+- 普通Cl的V型Kummer对偶为ρ，p赋值和未分歧局部深p−1严格检查；固定饱和真单位型的全首log核恰D0，未假非零p进log首位非零。
+- 全6p分布/固定平滑双向给Robert同型整格，首列用原∂^(p−1)X整除及完整高标记读取；本位惯性零经固定Cl(L)才推出全球零。
+- 亲读Oukhaba–Viguié原刊pp148–149、155分布/Remark4.3并核R1452§1、R1443§1；Rubin的原范围与同字符指数方向保。D0类群项、两Γ和b_M0均留，R1521已推ec038110b9，续同Z，O0–O6全OPEN。
+- 本push规则：2026-11-30 12:20:34 UTC真实pull main c45505b22c87f4b1959f27524ed0394ec1e76f99；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

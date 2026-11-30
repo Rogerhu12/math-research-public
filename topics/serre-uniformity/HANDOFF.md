@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：961fd315d99747218c1f1153c97cb2b7d23f6afc**（2026-11-30 12:13:50 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **961fd315d99747218c1f1153c97cb2b7d23f6afc，2026-11-30 12:13:50 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：c45505b22c87f4b1959f27524ed0394ec1e76f99**（2026-11-30 12:20:34 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **c45505b22c87f4b1959f27524ed0394ec1e76f99，2026-11-30 12:20:34 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不在，已新clone filter=blob:none、depth1、非cone仅根README及本课题，11:40真实pull成功；课题137M<200MB；11:47工作挂载满，仅将本会话clone/文本移至/tmp空闲盘后续真实pull。历史Actions真pull为c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae/10:53:21，run46404138318/job141797941757。环境失效期间根规8小文本API检查从未冒称pull，恢复后已转回终端；非FF立即pull --rebase并再推，循环至成功，不force。root独占本课题main，代理只给未引用blob。PAT只CLI；数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -13,6 +13,8 @@ CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不�
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1522](results/R1522-original-weight-one-Robert-unit-reflection-and-three-preimage-regulator.md)原三原像D≠0 iff普通Cl(L′)/p的Std⊗ε₀ω型消失，D0时重数一；反射先付逆角色、p赋值及真单位首log。全6p Robert分布与固定平滑unit给同型整格：固定A正一权包非零 iff D≠0 iff原p首列不恒定。非零支接Mordell包的同标签比例，保两Γ及b_M0；D0不删原虚单位类群项。
 
 [R1518](results/R1518-original-three-preimage-Frobenius-and-mixed-unit-traces.md)原Ψ_p/Ψ_π交换给同Xi全函数桥；三原像有限半对数和实际MJ.6尺度锁D(a_i)=aC r_iℓ(G_i)，a≠0沿旧单根高度。原乘积与MT.1恰为同三次代数的Tr(wD)=Tr(wΛD)=0；a≠1时(x+2A)D为常数，D0iff固定单位型全p对数零且迫τ0。真实τ非零时可读原a，全部a1/τ0/调节子零保留，未证四点互斥。
 
@@ -52,4 +54,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521本条登记。global+O1继续R1520的实际DI及weighted原共链；O1的R1523全Cartier、O2的R1522反射/Robert与R1524同Z Tate读数在推进。O0–O6全OPEN，继续原全门，不等阶段回复。
+R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521 ec038110b9已推，R1522本条登记。global+O1继续R1520的实际DI及weighted原共链；O1的R1523全Cartier、O2的R1524同Z Tate及R1526变化权、O1的R1525实际3对应在推进。O0–O6全OPEN，继续原全门，不等阶段回复。
