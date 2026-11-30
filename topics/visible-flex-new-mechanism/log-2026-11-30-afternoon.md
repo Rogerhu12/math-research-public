@@ -207,3 +207,9 @@ C5固定g实际后继：仅恢复官档15391666075的五次真空间变动，平
 [收敛半幂硬端排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)：完整右肩的收敛√x高度展开被Darboux最低项锁成旋转领；旧负K整圈唯一性及已刊仿射环直纹延拓锁全中带。真左硬材料对的弦长超过1.25，故该精确类不能闭合。仅限收敛半幂或正宽理想旋转领，不排一般C²/非解析尾，也未给1e−6定量界。733原领源不派；改用真实弯折硬端和新的完整参考g。
 
 完整证明blob b9e72dcb0fe60e9adcbc7daa312d5e7fbfee7613。直接引用真实路径R938-tangent-planes-and-chord-power-on-the-entire-affine-annulus.md的整开发域直纹结论，不虚构R909文件。局部正解与本完整排除的范围分开；不作全C²失败或有限误差下界。
+
+## C5首平方距实返与同一状态名误修复
+
+[平方距首实返](notes/R940C-first-squared-distance-direction-name-failure-and-recovery.md) run46448811632/job141953360480因Jacobian局部名误停，0新增/5019714625ns；官档15392356931/42229B/SHAb394869e…。真有限星心(1.0133015063,.0000613233,−3.1913856106)，采样支持1.29669561。修复直接接旧全网/几何/中心/标量表，只重建未保存的4方向数组；新费用另记。
+
+修复仅原Jacobian名字，完整恢复入口另保存本次真实方向数组，避免再缺；三源映射0b8a8fc7c807a84b86c1d9fc925cefcbbe7e50ac。旧失败不算空间更新，下一97×227与完整新几何结果以真正返回登记。
