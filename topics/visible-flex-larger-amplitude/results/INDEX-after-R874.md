@@ -147,3 +147,5 @@
 - [R1051. Lifting the actual nonconstant cap across one whole radial width by a moving rigid tangent frame](R1051-the-short-parallel-rim-pays-a-nonconstant-prescribed-cap-on-the-entire-radial-width.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1052. A moving material circle cannot meet both prescribed ends of the upper S shoulder at the required metric accuracy](R1052-two-prescribed-ends-force-a-material-circle-to-change-its-angular-deformation.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1053. A whole-angle reduction of the radial cost and an exact annulus carrying part of the same visible inclination](R1053-reducing-the-entire-angular-orbit-cost-and-transferring-inclination-to-one-exact-annulus.md)：已证明正文明确范围，非课题全标准完成。

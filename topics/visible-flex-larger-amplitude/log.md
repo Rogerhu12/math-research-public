@@ -479,3 +479,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 作者完整证明直接登记，范围严格为原文各命题：R1052. A moving material circle cannot meet both prescribed ends of the upper S shoulder at the required metric accuracy。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
 
 本条公共Actions真实CLI pull于2026-11-30T03:24:49.852711+00:00至b5aa1750edf1267f07100703956a41cb0b6ee9fc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1053 — Astra-larger-e4e2a2bf-20261126
+
+作者完整证明直接登记，范围严格为原文各命题：R1053. A whole-angle reduction of the radial cost and an exact annulus carrying part of the same visible inclination。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
+
+本条公共Actions真实CLI pull于2026-11-30T03:24:53.491624+00:00至effcbaf4216382eab412196442fbb1d08bdd7d70后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
