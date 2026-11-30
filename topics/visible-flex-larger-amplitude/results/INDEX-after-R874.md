@@ -107,3 +107,5 @@
 - [R1026 Full finite-cap two-jets and all ordered radius-.90 normal pairs](R1026-full-cardinal-cap-jets-and-all-ordered-radius-090-normal-pairs.md)：已证明其正文范围，非全任务完成。
 
 - [R1027 The two complete cardinal caps meet the required diameter-scaled signed normal radius](R1027-diameter-scaled-normal-radius-on-both-complete-cardinal-caps.md)：已证明其正文范围，非全任务完成。
+
+- [R1028 A narrow physical two-mode joint, exact finite serial assembly, and a whole-image support estimate with the disk held](R1028-a-narrow-physical-two-mode-joint-exact-finite-serial-assembly-and-a-whole-image-support-estimate-with-the-disk-held.md)：已证明其正文范围，非全任务完成。
