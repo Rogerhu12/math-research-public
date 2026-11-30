@@ -43,7 +43,7 @@ short原13b共同跨赤道图：固定六点放角单步完整赤道.01725224→
 
 ## 5. 规则、宿主与保存
 
-最新规则核对：2026-11-30 22:47 UTC，公开runner实际公pull/rebase 8fa2e034b5dac0fb3c92027928e11226aa0a4c6b；私成功pull f484dba0abf5e8c37bad8d5949fb968df45d4fbb。三README blob无差异；run46530358833，私仓输出已捕获。
+最新规则核对：2026-11-30 22:47 UTC，公开runner实际公pull/rebase f97c8fd8dbc3ebcdba9e85f55d505eb9835c650d；私成功pull f484dba0abf5e8c37bad8d5949fb968df45d4fbb。三README blob无差异；run46530358833，私仓输出已捕获。
 
 已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull立即比对、只读变化照做；双仓至少每小时，runner40min。下一≤23:42 UTC。22:44 API再核三blob未变，不冒literal pull；其他同轮真读提交在前H/各run。非FF立即pull --rebase再推到成功。
 
