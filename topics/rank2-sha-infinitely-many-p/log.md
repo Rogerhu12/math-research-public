@@ -142,3 +142,6 @@
 
 - 2026-11-30 10:24:19 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表6d4a。根全审每个split/nonsplit/ramified tame test、c1/c2全平均、D/T整幂等、固定finite stabilizer精确性、W的GLS权及local D_p不可约比较、整秩一与全Pic归约、实Schur-index实现和同一表示的period/Ad消去；arith独核。纠CST位置为opening §2(2.1)，不以所有d的裸theta族推非零。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开03f72f02aba2d2273523b44a28266d4f42ff2b97、私库81901d841a2eedfcea23d4f7dc6c042088ce3345，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 10:24:18 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 10:30:23 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：拆发表2481前两节。根全核Jordan循环向量的整中心化子、ramified-ideal relation与ring class因子、h界/CRT非空、SS排除、full frame质量、完整水平Artin平均及degree2 AS tag。明确coordinate Fr²的Fp模型/基变线性化，未冒称绝对Fr在扩域上k-linear。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开35d5d22565c71df5f8612f401bc2e23a45f2d638、私库a567c815f75ebb748a3a488aabad213c637e4564，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 10:30:18 UTC；执行端均不可用，未执行成功。

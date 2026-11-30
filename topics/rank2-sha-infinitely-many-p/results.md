@@ -575,3 +575,6 @@
 
 
 **R1082：同一 g′ 上两个固定完整 CM 包的原指标比较**：Hamilton 内 I 与 L=Q√−d 的同p测试成本严格相消，全部固定 tame toric 因子是单位；有限型的 W 补块由真实 crystalline 权排除，原整块秩一并归约为固定 E₁。完整 I 包为单位，完整 L 包 modp 为零；有理置换模型的实实现给同一物理位 v(P_L/P_I)=vλ(t_p)。指定首carry对无穷p非零仍待。 [完整证明](results/R1082-same-representation-two-fixed-complete-cm-packets.md)。
+
+
+**R1084：真实 degree-two Frobenius 的完整 Picard 算术迹**：平方自由小素 Jordan 标记给每个实际 multiplier order 的2^(k−1)|h(O)，配合h(O)≪p log²p排除p整除；M=p^o(1)仍有非空普通包。所有proper类、原水平双线、完整Weil分支及固定frame质量保留，真实Fr² bad零迹与s^p+s标签成立；未将其自动局部化。 [完整证明](results/R1084-degree-two-complete-picard-genus-sieve.md)。
