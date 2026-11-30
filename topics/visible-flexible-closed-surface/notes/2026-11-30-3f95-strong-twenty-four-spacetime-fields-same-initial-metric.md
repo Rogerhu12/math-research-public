@@ -1,0 +1,21 @@
+# Twenty-four accepted spacetime position increments on the exact same initial metric
+
+The public production run 46377042175, job 141706891455, used source `390f4209585c336148be34c07b7e8e2767e94aa7`, workflow `7741481550e78e77fdc7903ae1770d53cd105f2c`, and trigger `9510bc4b5395947ba040baae9ce52d1e5fabef1e`. The seven underlying physical files reproduced the actual R382 original. The complete initial metric is `f09b868cc9aac557a4ab8cfe38614d56f9f4568f5ed9aa3926534580813374ce`, whose full non-diagonal bridge metric is `f7a1254899f2ea8777101335f2cac5a3b3c18be357762cf7dddda0cb8fd90f39`. The first three and following five physical groups reproduced all eight input hashes, ending in `ab15af73cad6c51a83daac0a21107f071110e68f99af4e131bed5f3d3bde9d4e`. The remaining calculation made 24 accepted XYZ-position additions. All preceding groups stay in the realized position. A zero increment preserves the previous complete field exactly.
+
+The four observers retain the complete material interval, full angular circle, and sampled physical phases, including both endpoints. The final observer also adds staggered left and full radial rows and more intermediate phases. Its baseline was independently measured on the same original eight groups. The table shows relative spectral Gram maxima.
+
+| Additional groups | First observer | Second observer | Third observer | Fourth observer |
+|---:|---:|---:|---:|---:|
+| 0 | 0.00127979733 | 0.00123574807 | 0.00126765786 | 0.00134942425 |
+| 1 | 0.00117409408 | 0.00120449908 | 0.00119813852 | 0.00121350601 |
+| 6 | 0.00110500390 | 0.00110045683 | 0.00110619032 | 0.00110754769 |
+| 7 | 0.00108657669 | 0.00108763227 | 0.00108967298 | 0.00109161881 |
+| 12 | 0.00107421025 | 0.00107419505 | 0.00107617590 | 0.00107657003 |
+| 18 | 0.00107119198 | 0.00107113737 | 0.00107159314 | 0.00107247819 |
+| 24 | 0.00107084149 | 0.00107064277 | 0.00107107369 | 0.00107214185 |
+
+Each of the 24 accepted physical fields reduced all four independently rescored maxima. The first six additions used 96 radial spans, 32 spatial harmonics per parity and 16 temporal harmonics. The subsequent 18 used 128, 40 and 21. They are additions to the original physical position with exact zero initial phase and exact zero endpoint two-jets. Their coefficient files were hashed in the authentic job's compact-control records. Step 25 found zero candidates amongst the existing searched rays. This is a numerical limitation of those proposals. In steps 17–24 the accepted scale was at most $1/16$, and seven of these scales were $1/32$. The last four active radial coordinates were approximately $.144,.05648,.23596,.20189$, at material phases $.59867,.56557,.57970,.92280$. More resolution confined to the original left endpoint would omit three of the four current active regions.
+
+The terminal field has 32 physical groups. The last group has SHA-256 `27e2a74b45ac15308d8dfc3d211f82b676a9bdd486d890c06a06a25c8d9b844b`. Its sampled maximum absolute principal curvature was $8.129539283$ rounded up, its sampled minimum support was $0.35841909$ rounded down, and its sampled norm and mixed diameter estimate were below $1.7362918$ and $3.5890718$. The terminal four-grid maximum is $0.001072141848234$ rounded up. This is a $20.54\%$ decrease against the same original four-grid maximum. These finite observations give genuine same-metric numerical refinement. Reaching the specified $10^{-6}$ uniform tolerance and certifying all phases of these particular positions remain open.
+
+The original solve used `3f95_strong_temporal_exchange_continuation.py`. The compact restoration source `3f95_strong_temporal_exchange_replay.py` at `c280930c7952bfa9339bf33016c5e9294eed0f2e` regenerates only the proposals required by each selected exchange, checks every physical increment SHA and rescores the four observers independently. The eight originals come from run 46374705837/job 141699404590. The two original job logs and the terminal digest together determine the 32-field restoration. All solution arrays remain temporary. The subsequent experiment evaluates the true full physical Jacobian of the current positions at separate real phase nodes, preserving the same complete $g_0$.
