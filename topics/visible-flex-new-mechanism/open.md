@@ -121,3 +121,7 @@ R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-c
 ### R935：一条可积高度的精确Gram约束与共同轴下界
 
 H10 [同一可积高度的有限精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)已成完整证明：Y=X+fu，B+wwᵀ的两下界符号支为凸二阶锥，上界椭圆/退化支齐全；同一标量的两导共用系数，不能用不可积点态最优代替曲面。任非负单位权给共同轴必要下界Σw_i(|a_i|²−1)−λmax(Σw_i a_i a_iᵀ)，选轴只提供候选；真有限谱、完整原标签和新独立网继续检验。H9真实归档尚未返，不冒后继已接受。
+
+### R938：首实际W、全嵌入与分别匹配的两侧经线
+
+另已证明[首外W的完整嵌入与两侧分别单位经线](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)：不同解析实体在真m达首W及返回法向，正面积窗三Gram精确；两个各自长度预算1.575/2.175由无改像的真实角剪切与弧长坐标补齐，整个E=1，D<4.10、未配准宏动>1.24>.3D。全壳F/G和reach≥.1D仍开，不与第三W数值实体混同。

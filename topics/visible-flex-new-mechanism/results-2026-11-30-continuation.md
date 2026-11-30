@@ -324,3 +324,5 @@
 - [R938：真实Enneper圆周匹配内层](results/R938-a-circumference-matched-Enneper-layer-next-to-the-prescribed-opening.md)：同材料F/G精确的物理短层，径向误差继续真求解；[上一平窗实返](notes/2026-11-30-r938-the-posed-material-sector-and-three-complete-measurements.md)8工作0全门。
 
 - [R935：同一可积高度的有限精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)：所有上下界退化支、全局共同轴加权谱下界，以及同一标量场的有限凸可行约束；连续空间和完整几何资格仍开。
+
+- [R938：首外部见证点与两侧分别单位化的完整嵌入](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)：达实际首W/返回法向，正面积窗三Gram精确，整个E=1，D<4.10且未配准宏动>1.24；全壳F/G及.1D reach仍开。
