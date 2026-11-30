@@ -279,3 +279,5 @@
 - [R1132](results/R1132-opposite-shoulder-bends-restore-the-whole-area-and-every-radial-length-while-an-oblique-cap-chord-excludes-the-prescribed-poses.md): 真双腿同体付整面积/每径Gram与厚宏几何；异角帽点6.60>6.426严格排规定末姿，改真实纵降继续。
 
 - [R1133](results/R1133-the-physical-thin-cell-limit-its-spherical-half-turn-and-a-bounded-curvature-nonrigid-scan.md): 实际薄堆mixed/半转曲率障碍；真Frenet-binormal新scan固定正宽全三Gram精确、非刚末六jet，闭回程未付。
+
+- [R1131](results/R1131-the-actual-variable-Gram-periodic-adjoint-and-exact-range-on-the-macroscopic-torus.md): 真宏非圆Γ全变Gram/周期adjoint/exact range与独立位移period；mixed实阈约2.5e−8，未冒线性为闭柔。

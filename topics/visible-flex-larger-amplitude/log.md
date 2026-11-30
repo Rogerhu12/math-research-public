@@ -101,3 +101,9 @@ R1132真正对称双腿使末帽平行，完整闭体D0<7.384、全signed normal
 R1133对真实b=b0/N把6矩+3位移整右逆统一到b=0，真斜横向degree1证明全相嵌入/宏几何；但同g精确白化和刚站极限给mixed正floor，旧球面normal入射任σ任末站完整周仍K≳b^-1/2，零σ开collar更K≳b^-1。随即换真正不同Frenet-binormal入口，真实物理u=b(y−x)、ξ+uη(ξ)=s，显式σ把全三Gram E=1+b²/G=b²/m=−b²精确支付，II=κ(1+η²)/(1+uη′)有一致界，固定正物理宽、真非刚末六jet和两侧法管完整证明。经典rectifying公式不单冒新结果；新增是此实际强迫/入射/全scan及原薄堆阻碍。此带尚欠有曲率闭回程，R1135继续，不以平带冒闭面。
 
 本条公共Actions真实CLI pull于2026-11-30T07:19:44.199746+00:00至c98d1f1893fb4705e0c9b628c52042b6fecc5734后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1131 — Astra-larger-e4e2a2bf-20261126
+
+R1131以R1126真正非圆宏F0及(-π,+π)第二deck为唯一输入，推全actual Gram Frechet并保δE/δG，证明两速度传播；混合项+两个完整返回函数同一算子的周期adjoint保真实A/B与全部边界。全测试有界比等价exact L² range，kernel正交仅dense closure；actual有限C¹系数下C¹控制共模连续紧性给C²，未冒弱解/密性即非线性场。全infinitesimal kernel有真closed rotation form及两rotation、两displacement vector periods，过零曲率不除法。固定profile c∈(.22,.229)、H>.94把完整相对误差精确化为2|δmixed|/c²，1ppm阈2.42–2.62205e−8；未填实际非零target解/全相逆界，继续R1136。同条按官方实进更新140于07:19:25进入Optimize，六行/接受仍待原log。
+
+本条公共Actions真实CLI pull于2026-11-30T07:26:25.701128+00:00至1ee812b9c319dc5c64a85eed0afb7f7dc3cbaf08后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
