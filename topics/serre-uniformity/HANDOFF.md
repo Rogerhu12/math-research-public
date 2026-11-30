@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：694511b49537d09e8d56e56cf5d75e550511c6e4**（2026-11-30 10:36:45 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：bfc9eaf3e7abdb7623ee15511d9c17fbff8ac81a**（2026-11-30 10:41:29 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -31,6 +31,8 @@ R1495同一G₂下降原E₀，唯一−Q的p极读原K₄；减指定Ψ进L((p�
 R1492同六标记H₁/H₂读原e/K₄，全部pth端点补和SS Petri尺度保；三起点20阶/∞商−6不排共同零。R1489仅四必要标量行：共同β、两个B_geo实际余式、g_k单位消∞及完整降秩判据，不混R1500全节点系统。R1481/83两null/平方、R1486 literal Hasse/满六塔/整GM与全部低式沿前态，有限域Gram无正性。
 
 ## O4：actual首p、wholeΩ及原整格
+
+[R1498](results/R1498-original-physical-Miller-first-p-cocycle-and-complete-supersingular-poles.md)真fine同源两微分节点给actual靶首p简单SS极；CM原ram3保p+1极界，Tate值及实际twist反号排尽L(Q+Q⁻)的pth补。整个με=ε{R_c/[P(BX)^a]+E_a}/6，两个原G精确读同Miller留数。进位给实际B_t模p²及u靶ν=z^pS(1/u)−C_p^u；不由Jacobian首层多除p猜Hodge下一位，wholeΩ/原整格仍待。
 
 [R1491](results/R1491-original-physical-isogeny-second-kind-column-and-finite-frame-reader.md)真实p同源cup/GM给J=λ²/p及η列(pη−S_xω−dR_C)/λ。真Teich核和、Vélu权4/6、指定12根保actual target/Hodge；κ截止10e+6p+2<p³只需H_p/H_p²，保node精度。一般g₁/wholeΩ、u_N与整I/pI仍待。
 

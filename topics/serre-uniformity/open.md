@@ -6,6 +6,8 @@
 
 ## 原最低型：准确未付入口
 
+[R1498](results/R1498-original-physical-Miller-first-p-cocycle-and-complete-supersingular-poles.md)真fine同源两微分节点给actual靶首p简单SS极；CM原ram3保p+1极界，Tate值及实际twist反号排尽L(Q+Q⁻)的pth补。整个με=ε{R_c/[P(BX)^a]+E_a}/6，两个原G精确读同Miller留数。进位给实际B_t模p²及u靶ν=z^pS(1/u)−C_p^u；不由Jacobian首层多除p猜Hodge下一位，wholeΩ/原整格仍待。
+
 [R1491](results/R1491-original-physical-isogeny-second-kind-column-and-finite-frame-reader.md)实际p同源的cup/GM付J=λ²/p与η列(pη−S_xω−dR_C)/λ；原全部核及O主部保留。真Teich核和锁首K_p，Vélu权4/6和指定12根给有限target/Hodge读数；κ截止10e+6p+2<p³只需H_p/H_p²并保node精度。实际Honda display保Λ及v₂；一般g₁/wholeΩ、u_N及整I/pI仍待，非任意target单位。
 
 [R1489](results/R1489-original-four-Cartier-rows-common-coefficient-and-branch-remainders.md)原P2、∞及T1/Tzᵃ四行全化为同一β=[zᵃ](1−z)^(−a)读数；F₋=QC和F₊=z^(−a)(F₋−QC_<a)均低次，后者准确保原2a高截断。它们恰为同一B_geo的两指定余式，未丢QL补。两k槽用有限Vandermonde严证为unit，以g_k无条件消∞行，余下三行保仿射输入和Λ≠0，给包含所有降秩的双向判据。一般三行列式非零仍待。

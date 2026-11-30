@@ -505,3 +505,10 @@
 - μ₃合并和a/−a配对给每个二处v₂(C_T)=2；θ_i=2r_i/C_T固定在K₀且非零，不由数值猜L值或假新twist秩。
 - 原h与W的全部p外位及两个p位同号给完整交叉Hilbert正交，配浅后唯一深J被非退化配对消去；真实CM参考三临界保σ/整性。R1500已推a0d70c1729，续同参考全局单位与固定L值，O0–O6全OPEN。
 - 本push规则：2026-11-30 10:36:45 UTC按根规8仅GitHub可用的小文本fallback读main 694511b49537d09e8d56e56cf5d75e550511c6e4，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:41:28 UTC — Astra-serre-24b8836b-20261126：R1498 actualMiller与靶首p
+
+- 实际fine节点两乘子经R1023§3.1和ConradTh1.1核准；源KS单位、靶Frob及真实ram3保各SS/CM的完整极界。
+- 真twist的源靶同构先给ρ反号，再中央−1归回指定残ρ；μ12约化单射排i/三次根差，基Ut/Vt的反号严格。Tate cusp及L(Q+Q⁻)反号排全部pth歧义，非任选Frob lift。
+- 整个με、原两G留数和actualB_t/u模p²全给出，二项进位及所有高尾保留；不能从该Jacobian首层反读λ/p下一位。R1501已推1442542616，续真正Tate周期/Hodge/node，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:41:29 UTC按根规8仅GitHub可用的小文本fallback读main bfc9eaf3e7abdb7623ee15511d9c17fbff8ac81a，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原实际Miller首p全函数与靶坐标（已证明）**：[R1498](results/R1498-original-physical-Miller-first-p-cocycle-and-complete-supersingular-poles.md)真fine同源两微分节点给actual靶首p简单SS极；CM原ram3保p+1极界，Tate值及实际twist反号排尽L(Q+Q⁻)的pth补。整个με=ε{R_c/[P(BX)^a]+E_a}/6，两个原G精确读同Miller留数。进位给实际B_t模p²及u靶ν=z^pS(1/u)−C_p^u；不由Jacobian首层多除p猜Hodge下一位，wholeΩ/原整格仍待。
+
 - **固定扭参考的非零常数与完整当地比例（已证明）**：[R1501](results/R1501-fixed-split-prime-twisted-reference-packets-and-full-local-proportion.md)原K_i准确为固定𝔡挠域的Legendre二次商；真二/三良模与μ₃轨给v₂(C_T)=2，θ_i=2r_i/C_T∈K₀×。固定参考W与原h同二次反号，全部p外虚单位及两p位同号给交叉正交；浅层匹配后深J非退化迫完整当地h_i(b)=W(θ_i b)。真实CM配平的三临界保完整σ，非只TH3的迹；未排原四点。
 
 - **原正Miller原函数与全标记Hermite横截（已证明）**：[R1500](results/R1500-original-positive-Miller-primitive-full-marked-Hermite-and-middle-Jacobi-slot.md)原P2恰正Miller臂dJ=M_BdF_Q²的有界整原函数，J=F_Q²E、degE≤a−1；P3保全部SS及附加−Q的w^p。全k低槽+N+1节点以真d_k单位唯一插值，显式m_Λ保V_p0。完整P2/P3遂等价两个指定N维余式成合法非零比例，非仅四子行；V_p恰同PC中槽/有限半差，截半和未称unit。
