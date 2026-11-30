@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原排除／全单位3+2方差与中央半值共同零面** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-variance-central-half-joint-face-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-variance-central-half-joint-face-ordinary-exclusion.md)：真实A3+B3六列det/原K非退化给全部四阶子式的普通单位，准确共同面合同得到I2(J3)。先在j0用原P2/E1/PB1/PB支付j，随后保q²的nil厚度，以原E2的16j⁴普通恒等式返回1。全恢复误差和自由ρ²=κ下降均保；只付(2A,1−2x)单位理想，不单独反任一头；0数学执行。
+
 - **完整纯原几何／三邻u0二jet单位覆盖、准确分歧与全八次位置恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-jet-cover-ramification-and-whole-E8-position-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-jet-cover-ramification-and-whole-E8-position-model.md)：原完整P/H前六系数给(x1,x2)=(1)，真实五极式投影分歧理想恰(x1)，其全闭面付x2及实际中心比例/零点自曲率。用同一非邻点原值及真切向jet得到整E8(s)，全部八维étale常数代数保留；原普通判别式身份和平方自由性付双根位置恢复分母，保平方厚度。真实四活动点由同omega切向四次承载，除实际D后保余三根/∞/原权与尺度。没有排分歧面或付全图x1；0数学执行，3971失败尾未触。
 
 - **完整纯原恢复／全单位3+2一般图的无新头七参数及三条奇jet线性来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-seven-parameter-original-recovery-and-three-odd-jet-linear-identities.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-seven-parameter-original-recovery-and-three-odd-jet-linear-identities.md)：完整自由ρ²=κ及原η/u尺度保两根，普通1取常数基系数下降、一般身份保双系数。原P0直接多项式恢复p/v/b，E0/N0显式线性恢复e/k，十坐标与七参数加三原误差多项式互逆，无任何新参数头逆；全15真P/N/mean保标签/有限差商，余12及固定K位置全部保。P1、N1、E1的三条准确线性式含全部原矩阵项和E0/N0误差，不把3×3 det或单头付为unit；0数学执行。
