@@ -41,6 +41,7 @@ def main():
     field = space["actual_field"](None)
     if not callable(field.original_jets) or not callable(gram.bounds):
         raise ArithmeticError("Physical field or continuous consumer unavailable")
+    guards = load("3f95_strong_99958_signed_guard_fixture").fixture(continuation)
     green = continuation.green.fixture(continuation)
     result = continuation.marked_fix.fixture(continuation.prod.step)
     for file, opts in (("exact_nesting", ["--fixture"]), ("sobolev_fixture", [])):
@@ -49,7 +50,7 @@ def main():
                       "source_SHA256": {k: covered[k] for k in covered if k in {
                           "3f95_strong_99958_signed_history.py", "3f95_strong_99958_correlated_gram.py",
                           "3f95_strong_99958_sobolev_continuation.py","3f95_strong_99958_marked_generator.py"}},
-                      "replayed_green_controls": green, "real_extension_marked_curve": result}, sort_keys=True), flush=True)
+                      "full_signed_guards": guards, "replayed_green_controls": green, "real_extension_marked_curve": result}, sort_keys=True), flush=True)
 
 
 if __name__ == "__main__":
