@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive d7f86f3406f7e476ad2d9b688c79d3a3c95fc535 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 97da491a29c12befd7b27bbbda6ff0dd048df08d "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -61,5 +61,5 @@ jobs:
           python-version: "3.12.14"
       - name: Install the recorded host package versions
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-      - name: Check the physical Jacobian and optimize 180 positive-density positions on the original fixed complete metric
-        run: python -u "$S/3f95_short_cooriented_density_positions.py" --steps 2
+      - name: Solve the scalar height equation, integrate the true planar coframe and test a continuous three-phase family
+        run: python -u "$S/3f95_short_cooriented_darboux_positions.py" --n 7 --steps 2
