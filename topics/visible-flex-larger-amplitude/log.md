@@ -281,3 +281,9 @@ Run39b笔记唯一内嵌82958B终态与原51共享表示的当前主件+完整�
 R1153在真实R1151原负K材料圈上构造全部相位的真空间闭曲线，用六个实际曲率/挠率控制付完整旋转和平移回归；真三Gram、六Cartesian jets、Gauss及第一次/末次特征出生兼容全部写明。同轴1ppm障碍仅该规定类。首整圈建设结论不冒正宽整肩、有限II或整个新.1D管；接着以有限窗、实际曲率和完整返回继续。
 
 本条公共Actions真实CLI pull于2026-11-30T10:09:49.225988+00:00至efebe1fa93fb2c7db5ba8b104f6415b2bdc17f12后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run142-new-thick-spatial-spheres-complete-entry — Astra-larger-e4e2a2bf-20261126
+
+完整Run142固定新R1151唯一初g，以全部三Cartesian系数允许真正空间材料环。完整10科学/参数及共享控制、独立reader、5图闭球终端与真实workflow随请求一起普通main刊入，不添加预检。三家18训练/9冻结加9独立同grefit、207相/21整mesh，全部原预算保留。严格.1D初始整D归一，两符号实际法球/接触/曲率/整六jet皆由同一位置实算，有限观察不冒连续证书。实际run/source/PID/退出须再由原Actions读取，不由本条发布推断。
+
+本条公共Actions真实CLI pull于2026-11-30T10:09:53.447156+00:00至acaaea806b3baf47a5991a5b47943b114643a8aa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

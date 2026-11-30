@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T10:09:49.225988+00:00在公共Actions临时partial sparse clone真实git pull --rebase至efebe1fa93fb2c7db5ba8b104f6415b2bdc17f12；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T10:09:53.447156+00:00在公共Actions临时partial sparse clone真实git pull --rebase至acaaea806b3baf47a5991a5b47943b114643a8aa；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -49,3 +49,5 @@ root于2026-11-30T10:09:49.225988+00:00在公共Actions临时partial sparse clon
 - **R1152新平行厚壳。** 真芯全0..1.90外正常乘积单射，实际R=.95外壳同一初g给所有相reach≥.94、D₀<8.65、held>1.90、开握>2及含反射δE>0；真三波K正量>1.42。真实新壳径Gram仍>.54，角/mixed照式全收。五图同位置六jet源随稿，143准备全空间同g修复，未冒计算已跑或1ppm已付。
 
 - **R1153真实整圈。** 同新R1151初g的负K原材料圈，全宏相真空间curve、全SE(3)回归及三Gram/六jet/Gauss兼容均已付，含首次和末次退化出生；同轴1ppm类排除有实际区间常数。正宽套筒、显式II界及全.1D法管尚欠，不能由陡窄窗或圈数据冒全体柔性。
+
+- **142新厚双道完整入口。** [全部源/控制](computations/run142-thick-dwell-spatial-spheres-delivery.json)、[原请求](computations/run142-thick-dwell-spatial-spheres-request.json)由本条普通main提交触发；新R1151唯一初g/5图、全三Cartesian场及.1D原门。三家原18训练/9冻结+9独立同grefit、207相/21整mesh全保；数值run/原source/PID/exit待实际元数据，未称已返或继承订正后全管。
