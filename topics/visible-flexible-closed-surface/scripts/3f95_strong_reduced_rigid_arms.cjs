@@ -98,7 +98,7 @@ function fileSHA(p) {
 
 function bind() {
   const index = process.argv.indexOf('--manifest');
-  let fields = {...baseline}, ancestor=null, geometry=proof97d, binding='R362 registered real parent in job 141560583290';
+  let fields = {...baseline}, ancestor=null, geometry=proof97d, shortReport=null, binding='R362 registered real parent in job 141560583290';
   if (index>=0) {
     const m=JSON.parse(fs.readFileSync(process.argv[index+1],'utf8'));
     fields={};
@@ -120,8 +120,19 @@ function bind() {
     }
     const registeredCurrent='11bf99757c4fa8a7d6411d6e4d51e2605d65418576cce4d998c45cad9e2178da';
     const registeredFourth='9126b160b7447fd5faf2d3ef86f1daa8bcaf2c2dbbe2595c35aaec5a5930b9bb';
+    const newSource='3c0eea0822969f044b47e84da770b3b7314af1098f33d2e6ad7abf62ad0fbf2c';
+    const newArmProof=Object.hasOwn(report,'reduced_arm_proof_source');
+    if(newArmProof){
+      const g=report.short_arm_exact_gates;
+      if(report.reduced_arm_proof_source!==newSource || fileSHA(path.join(__dirname,'3f95_strong_reduced_arm_geometry.py'))!==newSource ||
+         report.reduced_arm_model!==sha(body) || report.registered_chart!==fields.chart ||
+         !g || g.absolute_reach!==.105 || g.absolute_principal_curvature!==9.52 || g.support!==.115 ||
+         g.maximum_nonarm_norm!==1.737 || g.maximum_mixed_using_horizontal_radius_2_197!==3.590 ||
+         g.minimum_outer_height!==.348 || g.compact_complete_diameter!==3.490802) throw Error('Different shortened-arm physical gates');
+      shortReport=report;
+    }
     if (fileSHA(path.join(__dirname,'3f95_strong_99958_current_geometry.py'))!==registeredCurrent ||
-        report.geometry_consumer!==registeredCurrent || report.reach_budget!==.113 || report.diameter_budget!==3.759 ||
+        report.geometry_consumer!==registeredCurrent || report.reach_budget!==(newArmProof ? .105 : .113) || report.diameter_budget!==(newArmProof ? 3.490802 : 3.759) ||
         report.collarSHA!==fields.collar || report.portSHA!==fields.port || report.seedSHA!==fields.seed ||
         report.localSHA!==fields.core || report.actual_inputs[3]!=='d8930728430b9e3bef602662c28fb5cec1fef3e61edae5fccffde1f453971e19' ||
         (report.exact_nest_ancestor||null)!==ancestor || m.physical_sha!==fields.physical ||
@@ -140,7 +151,7 @@ function bind() {
     if (geometry===proof97d) {
       if (Object.keys(fields).length!==7 || ancestor!==null ||
           Object.keys(baseline).some(k=>fields[k]!==baseline[k])) throw Error('97d receipt bound to another actual field');
-    } else {
+    } else if(!newArmProof) {
       const ix=process.argv.indexOf('--original-run-log');
       if(ix<0) throw Error('A different old receipt needs its original accepted production control log');
       const producer='c0a95ad6ea047c631994ae3978a13f0068307e3fd3646a0976e43f5ba5474cfc';
@@ -164,6 +175,7 @@ function bind() {
     collar:fields.collar,corrected_disk_port:fields.port,frozen_reference:fields.frozen,phase:['1.035','0']};
   const image={schema:'R327-short-straight-sections-actual-closed-family-v1',complete_metric:sha(JSON.stringify(metric)),
     seed:fields.seed,core:fields.core,physical:fields.physical,chart:fields.chart,background:fields.background||null,exact_nest_parent:ancestor};
+  if(shortReport && (shortReport.complete_fixed_metric!==image.complete_metric || shortReport.complete_family!==sha(JSON.stringify(image)))) throw Error("Different complete marked family in the new geometry receipt");
   return {binding,geometry_receipt:geometry,complete_metric:metric,complete_metric_SHA256:image.complete_metric,
     complete_family:image,complete_family_SHA256:sha(JSON.stringify(image))};
 }

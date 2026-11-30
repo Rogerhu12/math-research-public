@@ -82,6 +82,13 @@ node scripts/3f95_strong_reduced_rigid_arms.cjs
 
 若给 `--manifest /path/to/current.json`，另逐项流式核同一冻结非臂问题的真实位置、已证正 f834 材料图、实际 core、第四组、所需祖先与整几何回执。原消费者 `3f95_strong_99958_current_geometry.py` 的 SHA-256 为 `11bf99757c4fa8a7d6411d6e4d51e2605d65418576cce4d998c45cad9e2178da`，其桥和袖的词法变换分别给出 $1.737$ 与 $3.590$ 两个固定尺寸门。旧几何回执不含实参曲率；除已登记 97d 完整回执外，程序要求同时给 `--original-run-log`，查同一 $8.84$ 实参生产源的真实接受记录、字段、标记及整几何回执逐一匹配。默认 97d 实例直接引用其已登记回执。独立复算重建了全部 1666 截面、1536 支撑方向、32 相位、两个见证、全部有向界和两个完整身份，均与上表数值一致。早版身份元组将 R329 全填盘简称为平盘；此处按 R329 的准确分片目标订正描述，重新计算了上列两个身份 SHA。物理公式、位置、所有有向支持和比例均未改。原 `1.15/1.05` 臂的 STL 与本条新结束的两直段及末帽不同。此处仅报告数学构造、完整参数、非臂复用及新的几何预算。
 
+独立的完整物理曲率消费者为 `scripts/3f95_strong_reduced_arm_geometry.py`。输入旧非臂的真实四组位置清单后，先在本新 $g'$ 上重新支付整父场的 $9.52$ 双号曲率矩阵、$>.115$ 支撑、$1.737/3.590$ 位置门和 $>.348$ 高度，再可选择同一 $g'$ 的已有位置方向。每个接受另付自身整证。回执显式记录实际门值、完整度量、物理族、标记及消费者源码；此前的 $8.84$ 运行仍属原输入。此命令按新问题运行，不预报接受次数。
+
+~~~sh
+python scripts/3f95_strong_reduced_arm_geometry.py --fixture
+python scripts/3f95_strong_reduced_arm_geometry.py --manifest CURRENT.json --work NEW_WORK --strategy outer-coupled --steps 3
+~~~
+
 三帧显示消费者为 `scripts/3f95_strong_reduced_arm_meshes.py`。给包含实际七个文件路径的清单（`files` 的键为 `collar,port,frozen,seed,core,physical,chart`），以及 R329 的原细径网和 M15 原生四数组时，可用下式重生 97d 新族。
 
 ~~~sh
