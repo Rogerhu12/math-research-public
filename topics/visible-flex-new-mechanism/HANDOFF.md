@@ -34,7 +34,7 @@ H15已真推6be0d2aa…，science46441688536运行：唯一父45官档1538834622
 
 **R938：旧半径1/2/rim1.37/15/4材料如实保留。** [715末态](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210，8工作0全门/368755855965ns，官档15389917664/SHA1d625b03…。独立η5.955828/κτ2509.663/联合宏比.0376427，左弦1.612128>1.25，两turn仍超。完整中带宏动界U>.441、局部分数幂正片与[收敛半幂整领排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)分别保原范围；733未派，不扩成全C²或1e−6排除。旧外域1187必要盒/43828未访及原输入排除见open。
 
-[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)：半径1.005底盘按同材料连续柱折，ρ=.34、初角比例1/512，三固定曲率指数mark在大面积H内；完整顶Enneper/两圆角/竖肩/底盘由一个解析位置和两个严格单调三角映射组成全时C²嵌入球面。完整初相D0<2.80、diamH≥1.70，末真点对整个初相距>.895，严格刚体商>0。只把完整初相实际诱导g固定一次；全相自由肩三Gram/reach仍开。λ=1/2/4/8是各自明确的新输入，改λ不算同g收敛。两硬片绝对.28双序及互补球已证；不移给整肩。有限程序的同一原函数六jet与解析理想曲线的差别另如实测量。
+[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)：半径1.005底盘按同材料连续柱折，ρ=.34、初角比例1/512，三固定曲率指数mark在大面积H内；完整顶Enneper/两圆角/竖肩/底盘由一个解析位置和两个严格单调三角映射组成全时C²嵌入球面。完整初相D0<2.80、diamH≥1.70，末真点对整个初相距>.895，严格刚体商>0。只把完整初相实际诱导g固定一次；全相自由肩三Gram/reach仍开。λ=1/2/4/8/64是各自明确的新输入，改λ不算同g收敛。两硬片绝对.28双序及互补球已证；不移给整肩。有限程序同一原函数六jet/速度误差另测。新完整同g求解本次发出：一次择参考，随后两独立时间场共同修真肩，两工作网/三时相及另五独立时相，原三Gram/曲率/双序球/两极整像全部同体。
 
 ## 全域工具与继续动作
 
