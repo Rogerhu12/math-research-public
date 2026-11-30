@@ -296,3 +296,6 @@
 
 
 **R1081：K19实际非挠四邻及全split-q横迹已证明**：X₀49自身的导3点j正常闭包含19分歧；19好超奇异点赋值1/360排19挠，prime-to-19挠域不分歧，故点非挠；各H_c挠统一被20杀。真C4中常数/二次分量零，两个原四次分量非零、两异划分给独立2(Y±σY)。在E57原q射线，全q−1横枝norm=(a_q∓2)×固定横向，完整pᵇ商不除kernel。原CM Euler系数非零仍须真实跨源对应。 [完整证明](results/R1081-e57-actual-heegner-tetrad-and-complete-split-trace.md)。
+
+
+**R1084：全原jet的固定5/2权theta首系数已证明**：实际L_M上Q=−pa²−vw，norm1给v⁻¹=−w，使canonical Steinberg jet化为真实harmonic线性权。几何全SS点、两Lie嵌入、两389旗与2/|R×|质量得a₁=−4ε(t0)α·λ(locℓZ0) modp；p-primary discriminant指数p。其它系数依线性lift可变，非Hecke本征/非零定理。 [完整证明](results/R1084-full-ramified-jet-and-weight-five-halves-coefficient.md)。
