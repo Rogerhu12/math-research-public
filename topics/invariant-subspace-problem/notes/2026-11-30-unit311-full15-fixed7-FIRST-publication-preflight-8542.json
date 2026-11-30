@@ -1,0 +1,53 @@
+{
+  "kind": "publication-preflight-failure-before-any-mathematics",
+  "number": 4128,
+  "runId": 46516609824,
+  "jobId": 142193797762,
+  "attempt": 1,
+  "helperPin": "11373945e99a4a434be4ae7cd1bab1d38211403d",
+  "errorUTC": "2026-11-30T21:25:44.1113908Z",
+  "error": "RuntimeError: Markdown 100KB",
+  "stage": "native publication write; before git add/commit/push",
+  "lastConfirmedLargestMarkdown": {
+    "path": "topics/invariant-subspace-problem/log.md",
+    "bytes": 99824,
+    "mainCommit": "3b618adbf27a55b3158af6dd7a8b3180e1619191"
+  },
+  "actualPull": {
+    "session": "Astra-ISP-8542378f-20261127",
+    "kind": "actual-actions-publication-git-pull-rebase",
+    "before": "cfdc7ac0bc692e5b6834752fad38ff0cc618728c",
+    "after": "cfdc7ac0bc692e5b6834752fad38ff0cc618728c",
+    "afterLocalHead": "cfdc7ac0bc692e5b6834752fad38ff0cc618728c",
+    "utc": "2026-11-30T21:25:43.342167+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true,
+    "partialCloneFilter": "blob:none",
+    "actionsRunId": "46516609824",
+    "actionsRunAttempt": "1",
+    "publisherPin": "11373945e99a4a434be4ae7cd1bab1d38211403d"
+  },
+  "mathematicalExecutions": 0,
+  "mathSteps": [
+    {
+      "name": "Python setup",
+      "status": "skipped"
+    },
+    {
+      "name": "pinned dependency installation",
+      "status": "skipped"
+    },
+    {
+      "name": "published-source first invocation",
+      "status": "skipped"
+    },
+    {
+      "name": "mathematical output receipt",
+      "status": "skipped"
+    }
+  ],
+  "fix": "archive complete previous log and preserve its last ten dated blocks; source/input/target/order/budget/invocation unchanged"
+}
