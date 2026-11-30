@@ -163,3 +163,9 @@ C[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle
 独立C1步后继本次提交：从15389496619保原非圆场，单值全母线坐标的C²倾角率、其导及同中心原函数联合；5度量预算×2双主曲率门、327×109独立控制读，再真末帽水平位移及全域XYZ。83×199新网/89角实际整壳D，低于宏动门的保留仅属中间态，绝不标合格。
 
 源码3b7226f9/3d554765，公开visible-r940c-complete-tilt-rate-and-noncircular-spatial-release.yml；先重放实际71×179原态，再新132/264胞同位置多项式及全六迹比较；曲率±门包括完整混合项，非圆场及新远端位移始终全物理再测。另一8步C两曲率邻域run46441688379保持独立。上一分数幂接片已真推f1e893f4… /14:51:50 UTC，两轮规则未变。
+
+## 2026-11-30 14:54:06 UTC｜真42态自由容量高度实移两帽
+
+H16本次提交：仅接真42/15387458588，以容量根实际移两帽，先对同新径固定/原限幅/自由根逐项对照，再真三维场与12帽列联合。世界轴才把角常数当共轴yaw；偏轴保持真实角迹。原窗仅截正解与已移动实体之差，49×61新网、全半转双序球/整像同候选重新付费；未授资格，与45的H15分开。
+
+[完整物理公式](results/R935-realizing-a-free-capacitary-height-in-the-stationary-cap-positions.md)与核心32540b3c/入口09eab86b/请求e6a89fbd及visible-r935-physical-cap-flux-and-integrable-weighted-height-on-the-complete-shell.yml本次提交。保持同800b，真实两端半径按原内禀弧长混合；同端弦区间只用于当前端曲线。原正性Bernstein界与实际Galerkin节点另记，不拿未证连续性作为有限尝试前置。C整母线前批已真推53e5669c… /14:53:20 UTC，两轮规则未变。
