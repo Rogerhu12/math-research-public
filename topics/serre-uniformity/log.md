@@ -280,3 +280,11 @@
 - 若全部cℓ零，惰性奇指数递推使deck差仅p倍尖槽，但其真权零函数在某SS有极阶p+3，矛盾；任意两inert复合仍零。
 - root独核几何/字符/全部权及非零极阶证明；P3同一χ和原P2/两S门仍保，H归档，未运行数学程序。
 - 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 17:03:33 UTC读be5527f7691ff07eb06bdf416ded5439b9a3f815，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1563 actual old槽与原fixed-P首p收缩
+
+- W/p²整节点normal form及精确torus筛给旧槽只读ν₀，保一次p进位与raw深界；fixed-P不加权测试自身仍选真中层。
+- 显式G_s(F)及[t^(N+1)]补项保字面pH0、Hensel原根、实际F首p位；same-reference f₂旧槽0和整数递推给唯一实际u_N。
+- 代回未改β的原u_N+9v_N/4，+h不重复，R1477高Γ/共振保；CM/两接口/全源和原Msat/I/pI输入不删。
+- root回读R1467/R1473/R1477/R1546并独核全部尺度及整除次序；H归档，全文纸证，总配对和原末类仍OPEN。
+- 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 17:09:49 UTC读c46dbfc6f8097fa926c2deb9ecafba9cbb60934b，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

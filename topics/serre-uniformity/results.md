@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1563 原普通分子的整old槽及固定P首p补偿（已证明）**：[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
+
 - **R1562 原正Miller列的实际CM伴随权及非零惰性Hecke补项（已证明）**：[R1562](results/R1562-original-CM-companion-weight-and-nonzero-inert-Hecke-carry.md)同一真θ良ℓ/全部物理子群与g=−2H给weight p+3的F*=η^{2(p+3)}b²rem_XP(gw^p/B)，SS非零。全满六两角色和12尖锁split Tℓ=Aℓ(g3)，inert Tℓ=cℓ Ha_mod η⁸s且任意两inert复合0；真权零函数非p倍极阶证至少一个cℓ≠0。P3仅令F_M=χF*，原P2/两S指定比例仍待排。
 
 - **R1558 原两CM二次角色、同一分母定向及循环四次闭包（已证明）**：[R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。

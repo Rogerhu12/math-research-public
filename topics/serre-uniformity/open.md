@@ -120,6 +120,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
+
 [R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)正PP商给唯一actual Ω*∈P+/p²，νΩ*=T̃_e+pR̃_PP；真实正则模使e*=ue,u∈1+pAev，全部N≤12p实际核重构P/p²并读负regular商。whole同步Φ*/ϑ*/x/y，逐r原行不变、I*=I且z*j−zj∈pI，不借I/pI→R/p；裸T1仍按固定参考，原末列非包含未付。
 
 [R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)同一整有界χ的scalar运输给u_b=z u_F、ν_F=−z²ν_b/b²；原good fine节点使三个CM仅simple并锁准确系数，literal H0由T_F(0)=0消。真靶Tate/holomorphic迹给∞极≤m−1，完整proper部的分母rA²次数p。余多项式正侧属V+，负侧只剩原𝔠一维商；whole仍须保V/V_M和原末配对。

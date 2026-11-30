@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：be5527f7691ff07eb06bdf416ded5439b9a3f815**（2026-11-30 17:03:33 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **a12f673a1dbbe03fa5ded9dc548442f6e1064884，2026-11-30 16:36:38 UTC**，由公开rules-sync run 46429182677 / job 142007019943 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：c46dbfc6f8097fa926c2deb9ecafba9cbb60934b**（2026-11-30 17:09:49 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **a12f673a1dbbe03fa5ded9dc548442f6e1064884，2026-11-30 16:36:38 UTC**，由公开rules-sync run 46429182677 / job 142007019943 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-执行环境：14:46 UTC终端再次unavailable，R1541 CLI推送及R1543集成推送均确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；已有rules-sync在终端中断期间每小时实际部分clone/pull，根逐次读取全部README diff；本地恢复再真实pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
+执行环境：最近终端重试仍报No such file or directory、无法创建process；R1541最后CLI推送已确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；已有rules-sync在终端中断期间每小时实际部分clone/pull，根逐次读取全部README diff；本地恢复再真实pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-CM-companion-Hecke-carry.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-integral-old-normal-reader.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -62,7 +62,9 @@ R1512/13/17/19全BP、P3带/正反Frob矩、同μ及Miller/O补偿皆保；P_bT_
 
 ### O4：实际两投影、全共链及整格
 
-[R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)正PP商给唯一actual Ω*∈P+/p²，νΩ*=T̃_e+pR̃_PP；真实正则模使e*=ue,u∈1+pAev，全部N≤12p实际核重构P/p²并读负regular商。whole同步Φ*/ϑ*/x/y，逐r原行不变、I*=I且z*j−zj∈pI，不借I/pI→R/p；裸T1仍按固定参考，原末列非包含未付。
+[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
+
+[R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)唯一actual正Ω*及e*=ue,u≡1modp、全部N≤12p核重构P/p²与负regular商已付；whole同运Φ/ϑ，逐r原行不变、I*=I、z*j−zj∈pI。裸T1保固定参考，末列仍开。
 
 [R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)整u_b=z u_F、ν_F=−z²ν_b/b²及CM全系数保；literal H0由T_F0消，真靶Tate与holomorphic格给∞≤m−1，全部proper分母rA²度p；正regular属V+，负仅原𝔠，whole仍V/V_M。
 
@@ -70,9 +72,9 @@ R1542/46 actual ordinary模p²单射、字面H/Teich/weight2p+2 Hecke与非CM SS
 
 
 
-R1538同一σ靶/完整m层的真ν与Cσ=−η_JT仍在open；exact与末角色、pointed和whole I/pI条件保留。
+R1538同σ靶/完整m层的真ν与Cσ=−η_JT保持；R1528 bounded深窗/pointed H_Q/三负槽保，R1520原DI与完整CM源真抵消，母类unit不关闭P3/whole/I。
 
-R1528同bounded Igusa代表与深Hasse窗、pointed H_Q和三负槽保持；R1520原DI与完整CM源反类真实抵消，母类unit不关闭P3、wholeΩ或I/pI。
+
 
 
 
@@ -90,4 +92,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1562已付实际weight p+3全模形式的split本征、非零inert补项及两步消去；O1继续坏p的同物理全Cartier和原P2低段，必须保Ha_mod、B0赋零/B1与真实比例。global R1563从actual ordinary全p位读旧u_N，含literal H0/原根/same-reference后回fixed-P完整共链和同I/pI末列。O2 R1558真二次spin已推，继续原定向范数/实际p²输入，全负/ρ0/c1/调节子零保留。每小时实际rules-sync pull，O0–O6全OPEN。
+R1563已锁actual旧u_N和原未改β收缩；global继续同F_a的全SS/CM/∞总配对，O2并行求同一actual参考κ₀−b₀，不能重标抹去。O1 R1564坏p全Cartier/实际Beta矩及有限惰性界根审，R1565以逐个真实二同源接原M双臂和P2低前缀，Ha_mod/全端点保留。O2原同Z共轭范数目标仍开，固定指数奇赋值直接消费R1338旧结论不重记。每小时实际rules-sync pull，O0–O6全OPEN。
