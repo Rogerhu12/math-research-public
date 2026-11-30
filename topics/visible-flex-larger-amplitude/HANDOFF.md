@@ -105,9 +105,9 @@ root于2026-11-30T13:49:26.242950+00:00在公共Actions临时partial sparse clon
 - **R1180。** 同有限R1176 g偶轴钟，两整非刚帽+全角径行+两完整侧三Gram真闭合，强C²零相、整嵌入/held>1.84/握>2/δE。caps/sides实κ<1.055；宏期整.1D管仍欠，outer-X mixed>.18。继续该场全法管与余角行，不拼R1178管。
 
 - **R1177。** 同R1165 g的真实负V半周，C²双曲光学费<.64与另一正K侧唯一性在同一零圈给两指定刚领须同姿；不排148自由端/不证1ppm下界。R1173所有材料重排仍误差>.0019。另整负V半周两肩+全turn新非刚端三Gram/6jet实付；正V/全period/内握接续继续。
-<!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull 5ed7182ff66f9f4f3e23d3e4deac1e23c0eebd9f
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull bb8253f53dec58d2da9283aa1102d9d86b3799f2
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull c6f4779d8a76f3e9e0da83b958e6b07e59ba1d6e
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull f5a2450ecd0104471f022d707a708a921d151d39
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull bd0d6ec8ad42e2e5160eefc67ee9648941e301db
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 78c05c40f6c162586a8e2812e817efa6d5f7db29
+<!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull bb1a38cc0bad689baec36c47f8371f62c03ef028
