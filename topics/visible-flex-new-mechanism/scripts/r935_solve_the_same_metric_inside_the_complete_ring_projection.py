@@ -22,6 +22,14 @@ from r935_direct_public_search_on_the_shared_open_wings import PublicRun,Budget,
 from r935_postregistered_shell_and_clamped_spatial_jets import snapshot
 
 
+def json_ready(value):
+    if isinstance(value,np.generic):return value.item()
+    if isinstance(value,np.ndarray):return json_ready(value.tolist())
+    if isinstance(value,dict):return {k:json_ready(v) for k,v in value.items()}
+    if isinstance(value,(tuple,list)):return [json_ready(v) for v in value]
+    return value
+
+
 def scene(S):return sha(canonical_json(S.tag()))
 
 
@@ -98,7 +106,7 @@ def run(cfg,first,second,last,proj):
     S,exact,h4=registered_parent(S,proj,cfg['normalized'])
     st=dict(material=F.tag(),source=[h1,h2,h3,h4],accepted=[],trials=[],operators=[],stages=[],
             whole_qualification=False,continuous=False)
-    save=lambda:put(out/'summary.json',st)
+    save=lambda:put(out/'summary.json',json_ready(st))
     print('replayed actual complete normalized shell',h4,flush=True);save()
     try:
         for k,lv in enumerate(cfg['levels']):
@@ -111,7 +119,7 @@ def run(cfg,first,second,last,proj):
                 nonlocal S,gr,base
                 if not items:return False
                 _,S,gr,base,op=min(items,key=lambda z:z[0]);st['accepted'].append(dict(k=k,operation=op,tag=scene(S)))
-                print('accepted normalized physical correction',op['method'],compact(base),flush=True);save();return True
+                save();print('accepted normalized physical correction',op['method'],compact(base),flush=True);return True
             repairs=[]
             for candidate,patches,record in repair(S,gr,lv['repair'],B if exact else 1.):
                 gg,rr=observe(candidate,validation[:2],all_ph);ok=improves(rr,base)

@@ -710,5 +710,6 @@
     "size": 1110571,
     "sha256": "e246be238fb207674ecdb27d57404544be5735d03258f5dc69b8cd4e6058428e",
     "previous_run": 46350159314
-  }
+  },
+  "reporting_revision": "Preserve native NumPy scalar measurements as their identical built-in JSON values before writing the summary"
 }
