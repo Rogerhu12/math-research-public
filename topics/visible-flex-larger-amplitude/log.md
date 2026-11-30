@@ -569,3 +569,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 26件已结束报告无损投影到当前字节相同原请求，独立整件逆向复原；所有数学值、原时间/PID/退出/唯一状态保留。完整原身份/审计/固定参数见绑定表，实际恢复receipt只原job log；保护组不动。
 
 本条公共Actions真实CLI pull于2026-11-30T04:05:29.126966+00:00至c12c9c753be62da498bd56eb2eeea605c46cedeb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 source-record-projection-2-of-3 — Astra-larger-e4e2a2bf-20261126
+
+第2/3组15件已结束报告仅无损投影重复来源身份到当前字节相同原请求；独立整件逆向恢复原数学值、时间、PID、退出、唯一状态全部原字节。审计46349414919/job141619236569真实pull03:49:25.892633Z@ffff2d1ed1970acd1bd38bcb15a80f54e6d92bca，双README未变；实际恢复receipt只原job log。65件净632343B未计导航，旧73及36/46/48/49等保护不变。
+
+本条公共Actions真实CLI pull于2026-11-30T04:05:48.740203+00:00至0622f27cac0b0a2aacec3d4b19155cac23ff88fa后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
