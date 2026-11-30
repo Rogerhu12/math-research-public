@@ -47,3 +47,14 @@ $$
 Their vertical parts are $z_i,z_{ij}$. Since $r>0$ these comparisons are equivalent to matching the full cylindrical jets, along with the physical position, at the two labelled circles. A construction retaining prescribed open collars must agree with their fields throughout. A positive tensor on a band, or weighted conjugacy with both periods, does not by itself check the remainder of the closed surface, the moving–stationary contacts, or the entire macroscopic motion.
 
 This is a radius-dependent physical reduction of the cylindrical construction for material `800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb`. In two dimensions $\det A=r^{-2}$, whereas the conductivity of the ordinary intrinsic unweighted capacity problem has determinant one. No new numerical value is claimed here.
+
+**A necessary quantitative test for a fixed spatial radius.** Suppose an actual cylindrical map of the prescribed boundary data, degree and orientation has relative Gram error at most $\eta$. Set $s=|dr|_g^2<1$ and assume pointwise $\xi=\eta/(1-s)<1$ on the whole band. Since $k\succeq(1-s)g$, subtraction of the same $dr^2$ gives
+$$
+(1-\xi)k\preceq dz^2+r^2d\theta^2\preceq(1+\xi)k.
+$$
+The singular values of the matrix with rows $dz,r\,d\theta$ in a positive $k$-orthonormal frame lie between $\sqrt{1-\xi}$ and $\sqrt{1+\xi}$. The lower endpoint is positive, so the sign fixed on the actual collar cannot change on the connected band. In the positive orientation, its squared Frobenius norm minus twice its determinant equals $(\sigma_1-\sigma_2)^2=r^2|d\theta-r^{-1}*_kdz|_k^2$. Therefore the minimum energy defect $\mathcal D_{\min}$ for the two genuine boundary traces must satisfy
+$$
+\mathcal D_{\min}\le
+\int {(\sqrt{1+\xi}-\sqrt{1-\xi})^2\over r}\,dA_k .
+$$
+If fixed boundary constants are released, minimize only over their actual admissible values and twist classes. The same necessary upper bound holds for the resulting minimum. It is an implication for this prescribed physical $r$ and the independent pointwise metric tolerance. Conforming finite-dimensional Ritz fields with exact hard boundary data and exact integration give an upper estimate of $\mathcal D_{\min}$. Exclusion would require a sufficiently large certified lower bound for that minimum and a rigorous upper enclosure of the right side. The floating-point Dirichlet fit and its approximate quadrature provide candidate maps and error observations.

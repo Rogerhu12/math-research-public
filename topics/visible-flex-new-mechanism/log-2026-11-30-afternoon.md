@@ -45,3 +45,9 @@ H13源07bef4c0/9ce00f41、参数c47011d6，公开visible-r935-bounded-gauss-fram
 C精确标记参照已补[全法向管reach≥1.08](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：完整子午偏面单调、真实浅标的水平Id扰动、各片投影/高度分离与紧致区间的严格嵌套。参照宏动0；移动候选不能继承。
 
 新717源码40761f44/c804bc11/dcc4a786/588f54fb、请求8dae7f14、公开visible-r938-real-central-curvature-sign-and-two-spatial-wings.yml。直接恢复15382959580真实态；新物理计算与已付3744/168严格分开。
+
+## 2026-11-30 14:03:36 UTC｜真40态的双加权边值及新空间后继
+
+H14从实际H11真40态独立提交：[同真实r的双加权Dirichlet](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)，双口完整真角lift/两容量/λ与共轭误差，新五半径参数和分片有理正定下界；共同Hermite-Fourier空间六迹在两开放接合区恢复原壳，47×59新独立全壳和全半转有限球重读，不借H12真实静帽释放。新接受待返。附近Gram⇒σ1−σ2能量上界，有限Ritz大值不能作不存在证明。
+
+核f745f02d、真实三层恢复a6abfa32、入口4cf00cc9、参数f21e7dd1；公开visible-r935-weighted-dirichlet-height-angle-and-the-whole-retimed-body.yml。只恢复H11官档15385144615、原H5/H6/H8；纯单向ODE不复跑，双加权Ritz、半径变化和真实新壳全公开计费。保持800b同g和两个真实硬帽，边值优化的常数在原壳开放接合区域消掉后才评价完整实体。
