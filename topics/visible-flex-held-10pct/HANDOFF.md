@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`d953021d302d308583712507e3a0543b5b3905d4`（2026-11-30 06:29 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`4e1dba8080464564e75e73d3f63b6ddd88b88205`（2026-11-30 06:31 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`1f105a24f780b42980d806d3cd72cda9f93fb946`（2026-11-30 06:20 UTC核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，已回收完整归档`../recovered-artifacts/<artifactID>/`。前会话旧host目录在本机不存在，不能冒原路径字节可用。
@@ -31,9 +31,9 @@
 
 原S36 λ=.3754538333421505/M48是前会话更高真接受（RMS1.9916980e−7/metric4.2315016e−8），.40/.3875只有部分Newton。原高成本field/QR只在失效旧host；相关note保存SHA和旧路径，不是远端field备份。已查相关源码/notes/实际归档未找到可取完整字节。S58转入是现可恢复的另一路径，不能称.09375/.125超过旧.375。
 
-实际新续算已启动：G run46363198090、S36 run46363198290，源`1eedcedfc43ac5a6427ac3f07cfb21d1bba49819`；q20原4×16 run46363534336，源`f30ddb59`。mixed64 run46364730029/job141667663757（源`0fe13c815`）从真post-Newton全场接新J，max_nodes=12000而原验收门不变。目前这些完整续算仅启动，无新接受。
+实际新续算：G run46363198090已新增6档原接受，最新G=.05084835774662057/M24/1285点，RMS1.9986389e−7/metric3.1766597e−9，artifact15351763865完整场已回收；它仍在继续。S36 run46363198290尚无新接受回执。二者源`1eedcedfc`；q20原4×16 run46363534336（`f30ddb59`）仍续算。mixed64 run46364730029/job141667663757（`0fe13c815`）从真post-Newton场接新J，max_nodes=12000而原门不变，暂无新接受。
 
-q20另一算法入口`held10-605683e0-q20-finer.yml`保原满24H/.01输入：289个旧状态逐项保留，以原RK插入到16×4/1153点，每物理段仍64步，执行3次原Newton后收缩回旧4×16测全部原方程。它试较短射击段的条件数，不是新g或已接受解；实际return仍待回收。
+q20 [16×4真实返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)：run46365317566/job141669560549将原289状态保留并以原RK插到1153点，原每段64步不变；.01全部55344行一次全Newton后4.063023479999366e−11过门。旧4×16收缩13872行却2.7590008145e−8未过，非精化收敛证明。官方artifact15352856727/fine-response SHA0bba09f2…已实取，`held10-605683e0-q20-fine-continue.yml`直接接此原场，先逐位全F/J，再后续倍率/真DN/固定前缀耦合，不重跑四个旧档。
 
 新恢复代码集中`scripts/resume_605683e0/`；q20、G/λ和几何/文献代理并行，根统一提交/推送/Actions。代码入口不算求解结果。新真接受须立即保完整场，避免只依宿主退出上传。
 

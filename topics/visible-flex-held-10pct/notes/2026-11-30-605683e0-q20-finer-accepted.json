@@ -1,0 +1,78 @@
+{
+  "source_run": 46365317566,
+  "source_job": 141669560549,
+  "source_head": "61c17e4f790aadf4a3d63b9a68fc12dbf03c2069",
+  "official_artifact": 15352856727,
+  "artifact_zip_sha256": "05a8a56e1e4e0be277c98c8e5ece331eea8a38af979e0c32cec1eb80d07ec4f4",
+  "artifact_bytes": 1113687,
+  "full_response_sha256": "0bba09f2ecc7b9a75d03c7c258f9e721056946dd14dbbadc32d97d2e2dab54e1",
+  "full_response_bytes": 555310,
+  "true_rule_pull_heads": [
+    "d8af02a1c94d39412ba337120e612dafeb89c41a",
+    "3b5cbd2eb06dd41a796f47a5ca96c7d8d6e9e854"
+  ],
+  "transfer": {
+    "event": "complete_finer_initial",
+    "fine_parts": 16,
+    "steps": 4,
+    "outer_nodes_retained": 289,
+    "interior_nodes": 864,
+    "physical_spans_checked": 1152,
+    "source_norm": 2.2172477196960845e-09,
+    "transferred": {
+      "rows": 55344,
+      "norm": 2.2172477196960886e-09,
+      "worst": {
+        "node": 116,
+        "component": 46,
+        "kind": "shooting"
+      },
+      "mean": 0.022684048901656817
+    },
+    "source_sha256": "8887bc66c742973ff65c2b98da80a60b7ff3d90cb8e9f6bc7f437d140c80d187"
+  },
+  "fine": {
+    "event": "finer_return",
+    "scale": 0.01,
+    "parts": 16,
+    "steps": 4,
+    "converged": true,
+    "residual": 4.063023479999366e-11,
+    "minA": 0.8824035605263072,
+    "minD": 0.9999251710724206,
+    "meanHeightToCut": 0.022684048901656817,
+    "history": [
+      {
+        "iteration": 0,
+        "norm": 2.2172477196960886e-09,
+        "minA": 0.8824035605263071,
+        "minD": 0.9999251710724206,
+        "chartCondition": 273708.4538440241,
+        "step": 1
+      },
+      {
+        "iteration": 1,
+        "norm": 4.063023479999366e-11,
+        "minA": 0.8824035605263072,
+        "minD": 0.9999251710724206
+      }
+    ]
+  },
+  "coarse": {
+    "event": "contracted_field_on_original_4x16",
+    "source_scales": 16,
+    "contracted": {
+      "rows": 13872,
+      "norm": 2.759000814501145e-08,
+      "worst": {
+        "node": 29,
+        "component": 47,
+        "kind": "shooting"
+      },
+      "mean": 0.022684048901656883
+    },
+    "fine_native_converged": true,
+    "fine_native_residual": 4.063023479999366e-11
+  },
+  "physical_parameter_scope": "The scaled fixed-prefix physical cut .01, all 24 original H, M24 depth8; neither full target H nor a coupled closed family."
+}

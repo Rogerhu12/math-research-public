@@ -11,8 +11,11 @@ async function main(){
   const {DefaultArtifactClient}=require(path.join(temp,'q20-sdk/node_modules/@actions/artifact'));
   const client=new DefaultArtifactClient();
   const env=Object.fromEntries(Object.entries(process.env).filter(([key])=>!/token|secret|password/i.test(key)));
-  const child=spawn('timeout',['--kill-after=30s','305m','python','-u',path.join(__dirname,'resume.py'),
-    '--repo',repo,'--archive',path.join(temp,'q20-input'),'--work',work],
+  const fine=process.env.Q20_FINE_ARCHIVE;
+  const script=fine?'continue_fine.py':'resume.py';
+  const extra=fine?['--fine',fine]:[];
+  const child=spawn('timeout',['--kill-after=30s','305m','python','-u',path.join(__dirname,script),
+    '--repo',repo,'--archive',path.join(temp,'q20-input'),'--work',work,...extra],
     {cwd:repo,env,detached:true,stdio:['ignore','pipe','inherit']});
   const ended=new Promise((resolve,reject)=>{
     child.on('error',reject);child.on('close',(code,signal)=>resolve({code,signal}));
