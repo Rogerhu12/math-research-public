@@ -270,20 +270,47 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for key in ("manifest","warm","out"):p.add_argument("--"+key,type=Path,required=True)
     src=p.add_mutually_exclusive_group(required=True)
+    src.add_argument("--direct-nesting",action="store_true",help="Embed the actual 8/8 parent exactly through 16 to 32, round once, and start a new physical branch")
     src.add_argument("--field",type=Path,help="The actual archived 543a physical parent")
     src.add_argument("--continue-report",type=Path,help="Continue the actual retained terminal 32/16 field after this driver's previous search")
     src.add_argument("--replay-recorded",action="store_true",help="Solve only the 15 selected directions and verify each actual archive")
     p.add_argument("--current-line",action="store_true",help="Follow the actual current accepted input with its own four-grid geometry gates and identities")
     p.add_argument("--steps",type=int,default=10)
-    p.add_argument("--candidate-directions",choices=("full","local","both"),default="full")
+    p.add_argument("--candidate-directions",choices=("full","local","tracked-local","both"),default="full")
     o=p.parse_args()
     if o.steps<1:p.error("At least one physical continuation step is required")
     o.out.mkdir(parents=True,exist_ok=False)
     check_fixture()
     if o.current_line and not o.replay_recorded:p.error("--current-line applies only to a fully physically tested route")
-    x,meta,models,initial=inspect_source(o.manifest,o.warm,o.current_line or bool(o.continue_report))
-    parent=HISTORICAL[-1][5];exact_chain=True;previous_row=None
-    if o.continue_report:
+    x,meta,models,initial=inspect_source(o.manifest,o.warm,o.current_line or bool(o.continue_report) or o.direct_nesting)
+    parent=HISTORICAL[-1][5];exact_chain=True;previous_row=None;direct_receipt=None
+    if o.direct_nesting:
+        transfer=fixed.load("3f95_r262_ascending_direct_transfer")
+        compact=fixed.load("3f95_r262_ascending_local_support")
+        fixture=transfer.fixture(fixed)
+        source.emit("nonzero_exact_direct_transfer_fixture",**fixture)
+        width=meta["design"][3]
+        set_space(models,(8,8),width)
+        starter=[fixed.observation(m,fixed.physical(m,x)) for m in models]
+        input_coefficient=source.digest(x)
+        x,audit=transfer.transfer(fixed,x,width)
+        set_space(models,(32,16),width)
+        checked=[fixed.observation(m,fixed.physical(m,x)) for m in models]
+        if any(q["violation"] or abs(q["gram"]-r["gram"])>3e-12 for q,r in zip(checked,starter,strict=True)):
+            raise ArithmeticError("The direct nested physical transfer changed the accepted geometry or observer")
+        support=compact.tracked_support(32,checked)
+        rows=compact.support_rows(fixed,32,*support)
+        if len(rows)!=5 or any(not compact.check_radial_zeros(m,rows,*support) for m in models):
+            raise ArithmeticError("The initial 250-column physical support changed")
+        start=o.out/"direct-8-to-32.npz"
+        snapshot(start,x,(32,16),meta)
+        parent=digest(start);exact_chain=False
+        direct_receipt=dict(initial_8=initial,initial_coefficient=input_coefficient,nested_32=parent,
+                            nested_coefficient=source.digest(x),input_observations=starter,
+                            nested_observations=checked,initial_support=list(map(str,support)),
+                            control_rows=rows.tolist(),nonlinear_ancestors_replayed=0,**audit)
+        source.emit("actual_direct_from_eight_to_thirtytwo",**direct_receipt)
+    elif o.continue_report:
         x,previous_row=read_successor(o.continue_report,initial,meta)
         parent=previous_row["field"];exact_chain=parent==HISTORICAL[-1][5]
     elif o.field:
@@ -316,9 +343,10 @@ def main():
             extras,gate=curvature.directions(fixed,models,x,obs,raw,jac,validated)
             if gate:validated=True
             dirs.extend(extras)
-        if o.candidate_directions in ("local","both"):
+        if o.candidate_directions in ("local","tracked-local","both"):
             compact=fixed.load("3f95_r262_ascending_local_support")
-            local,bounds=compact.directions(fixed,curvature,models,jets,obs,raw,jac,x)
+            local,bounds=compact.directions(fixed,curvature,models,jets,obs,raw,jac,x,
+                                            tracked=o.candidate_directions=="tracked-local")
             source.emit("physical_compact_radial_displacements",step=step,parent=parent,**bounds)
             dirs.extend(local)
         choices=[]
@@ -337,7 +365,7 @@ def main():
         parent=row["field"];history.append(row);source.emit("actual_quadratic_full_grid_successor",**row)
     f=o.out/"quadratic-receipt.json"
     f.write_text(json.dumps(dict(parent=starting_parent,initial_8=initial,initial_state=initial_state,
-        historical_543a=exact_chain,target=nested.TARGET,history=history,
+        historical_543a=exact_chain,target=nested.TARGET,history=history,direct_transfer=direct_receipt,
         steps=len(history),source=digest(Path(__file__)),candidate_directions=o.candidate_directions),separators=(",",":"))+"\n")
     source.emit("quadratic_search_finished",accepted=len(history),final=parent,receipt=digest(f))
 
