@@ -11,8 +11,8 @@
 [前9848B完整H逐字归档](HANDOFF-before-second-circle-and-full-relaxed-module-20261130.md)，含全部前档、来源、真实读点与未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open在[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 21:45:27 UTC，main feeee9a2c844807be65216e66d85e468c0fc5a97。
-- 私库2026-11-30 21:45:32 UTC，main 91d121a2b062fd374dca4a735bd343bb981719a3。
+- 公开2026-11-30 21:45:59 UTC，main 22f936c9a623b8f9b05324327d6ef29041e1740f。
+- 私库2026-11-30 21:46:06 UTC，main b71346065ace2eac1d8c94117cab189c695947fb。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -62,3 +62,5 @@ E389 SS Cartan bad迫全FixSum(B)=0而C²(Bf*)≠0，原trace/反向对应仍欠
 [分歧限制核](results/R1084-degree-p-split-neighbor-and-its-wholly-ramified-capitulation-kernel.md)：真p次邻域中整个WC限制核阶p，由D₂底负分歧类生成；原usual Sha限制单射。全χ点新圈恰二阶。
 
 同一分裂辅助素数的各层完整 WC 限制核为二次导数生成的循环群；在新处分歧，原 usual Sha 逐层单射。
+
+物理权四原整格模p²与Gaussian非分歧二扭首次分开。在整个Gaussian分点塔及非分歧域上，真实物理惯性像首层为全反线性空间，二层包含完整SL₂主同余核。

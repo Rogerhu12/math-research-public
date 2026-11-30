@@ -536,3 +536,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一rank-two split素上，真实p次环类邻域的忠实π-Selmer恰为负分歧线。原投影Heegner组合在新圈精确二阶，付出忠实秩一及Sha零。范数和Herbrand商给完整WC核阶p且无usual方向。 [完整证明](results/R1084-degree-p-split-neighbor-and-its-wholly-ramified-capitulation-kernel.md)。
 
 已证明：同一真实二次导数的整圆多项式下放，在每个预定 p 幂层都有相应精度。各层忠实因子秩一且 usual Sha 的 p 部分为零，范数与 Herbrand 商确定全部限制核。 [完整证明](results/R1084-full-split-ring-neighbor-tower-and-ramified-capitulation.md)。
+
+已证明：Liu任意半稳定格与Caruso有限扭全忠实给模p²的未除Frobenius，u=0特化保存迹。Steinberg两斜率1、2排除同模二次扭。Gaussian塔上反线性惯性满，取p次幂和交换子生成完整第二层。 [完整证明](results/R1082-physical-off-direction-and-full-local-congruence.md)。
