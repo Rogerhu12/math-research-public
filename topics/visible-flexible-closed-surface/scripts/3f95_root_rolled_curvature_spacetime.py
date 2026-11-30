@@ -13,8 +13,6 @@ def module(name):
     return result
 
 
-C = module('3f95_root_complete_spacetime_curvature_contacts')
-R, S = C.R, C.S
 Choice = module('3f95_strong_waist_spacetime_parent_choice')
 
 
@@ -49,6 +47,8 @@ if __name__ == '__main__':
         raise SystemExit(0)
     options, remaining = parse_parent_kind(sys.argv[1:])
     sys.argv = [sys.argv[0], *remaining]
+    C = module('3f95_root_complete_spacetime_curvature_contacts')
+    R, S = C.R, C.S
     R.Space = Choice.make_space(options.parent_kind, R)
     if '--observe' in remaining:
         Observer = module('3f95_root_rolled_streamed_observer')
