@@ -177,3 +177,4 @@ root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clon
 
 - **153完整新运行入口。** 六新文件全刊触发，真实run/PID须看原note；17项完整科学闭包直接复用152的19568B原参数，g/几何/种子/全18训练9冻结9refit/207相21网及线性预算逐值不变。只在三角化前统一64eps尺度物质别名，所有不同保留侧角/共rim和原collision/全signed pair守卫仍在；报实际mesh历史整身份与真实碰撞两标签。准备和采样修复不冒数值或连续管。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 8c3aede8c58910abd34bb45ebedf842cf95bd803
+<!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull 6e4bbc96597797b80accfbc3ce6eaa8874f9d445
