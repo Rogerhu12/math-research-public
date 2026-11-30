@@ -1,0 +1,35 @@
+{
+  "number": 4020,
+  "message": "ISP 4020: close the entire equal-v-p Delta-zero original face and pay v-p globally",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-equal-v-p-entire-closure-4020-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-equal-v-p-entire-closure-4020-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016整t0闭/t付/Δ入I；4020全v=p/Δ0十三记录全返普通闭，v−p一般付。首算前10:30:21实读36a0ecafb733597cc81a45a44fe65cfcdb5a8072双规无变。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991 p0闭/u,A,c,p付；3993十V、4001 Δ两头、4002一般I4保。4016整t0四域/原重数全15普通闭，t付且Δ入I；4017–18全v=p/Δ0前置恢复与PB头后，[4020实际七单x全15普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md)完整返回：run46400560268/job141785650229/1，0.113919896s/exit0/RSS35832KiB，13记录全成。自由Quad先全15、15奇零/8恢复零，固定七序gcd次数26/2/1/1/1/1/1，唯一Sx^1余0；NUM/Rat/Quad三层完整15回乘，非零PB1/N2/NB，cert78bbef54...，保V*0厚度、无本次未返尾。故I+(v−p,Δ)=1，与4016合成一般v−p付，原P2的c(v−p)V真头可付；不迁移本面H/D−1/χ到一般图。下一Γ/J原chart；Γ0双参新纯稿2c57cf已交待根核，Γ非零及其余8源继续，一般3+2/ISP未闭，旧失败尾全冻。"
+    ]
+  ],
+  "indexEntry": "- **实际普通排除／整个 v=p、Delta=0 原面及一般 v−p 单位** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md)；[实际13记录与执行回执](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-metadata.json)。0.113919896秒、exit0，七源gcd为一次且唯一Sx目标整除，NUM/Rat/Quad全15原回乘；保V*0厚度。与4016原Delta关系合成，一般v−p真可逆，P2平方头付款；一般3+2仍开。",
+  "logLines": [
+    "4020归档4019实际run46400560268/job141785650229/attempt1，10:30:21.444310–21.558395 UTC，0.113919896s/exit0/RSS35832KiB/stderr0；13数学记录全部返，无本次失败或未返目标。stdout43955B SHA23e42708486f09593fd24724bc8cd974b9b8997d685dfcd6520b45972a00ad5b，execution1094B SHAfdbc845c5b95edb3f0374886b87c7e4c3af501dd45bf3f869a0d70f38b72e7f0。",
+    "全部15实际Quad原值先成，15奇系数0与8恢复零完整返回；七固定源gcd次数26/2/1/1/1/1/1，最终一次2项SHA8d1111317f49bdd6dab0667c1b136240311b9b628bfcde852e1e7fd96694f2fd。唯一Sx^1实际整除，Sx14次14项，六支持未改变。",
+    "NUM/Rat/原Quad三层全15普通回乘目标Sx，非零标签PB1/N2/NB，RAW乘子次数78/77/31；证书78bbef5479938e145c20820b0b78ee20a331fad4bf834a9392b3716d067399ce。完整P2/Δ/PB/奇jet误差和自由ρ下降给整v=p/Δ0原普通1，V*0/t0全保。",
+    "与4016 Δ∈I合成一般v−p单位，原P2的c(v−p)V头真付，不把H/D−1/χ移出其原面。首算前10:30:21.113904实际pull/read36a0ecafb733597cc81a45a44fe65cfcdb5a8072双README无变另记H；一般Γ/J图和普通ISP仍开，旧资源尾保持。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md",
+      "blob": "3a7298446b2fa08cb56cf31cd555f3ade5b86424"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-metadata.json",
+      "blob": "f7c32d0a4b1330f96e61650a18369de8c40e477c"
+    }
+  ]
+}

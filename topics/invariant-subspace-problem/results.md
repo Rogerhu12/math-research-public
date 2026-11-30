@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **实际普通排除／整个 v=p、Delta=0 原面及一般 v−p 单位** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-equal-v-p-delta-zero-seven-single-x-first-ordinary-exclusion.md)；[实际13记录与执行回执](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-metadata.json)。0.113919896秒、exit0，七源gcd为一次且唯一Sx目标整除，NUM/Rat/Quad全15原回乘；保V*0厚度。与4016原Delta关系合成，一般v−p真可逆，P2平方头付款；一般3+2仍开。
+
 - **唯一新目标登记／整个 v=p、Delta=0 的全十五原值及七个单 x 来源** — [完整输入](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md)；[冻结源码](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542.py)。两纯前置4017/18先已发表；全部631/376行根静审，保自由t²=V*与真实T1平方，六已付支持、固定七序和唯一Sx^deg(g)；需完整NUM/Rat/Quad十五标签普通回乘。120秒/1GiB/135，登记时0预执行，未预报空性。
 
 - **纯普通单位／整个 v=p、Delta=0 的 PB 平方头与七个单 x 原来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md)。D−1以511普通常数付款；χ0的原R4/P9经完整mod7/Sylvester证书普通排除；CV=(3/2)(1−D)χ²单位，保准确PB恢复误差及自由t²=V*全厚度。七真源尚未运行，不预报空性。
