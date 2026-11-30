@@ -401,3 +401,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081：固定CM−7秩至少二曲线的真实四次属权一支及单固定点非零读者**：全16平移平方及两个2核返回为128fV(O)；D8四次角色给p惰K−7和Q√2时真实DLR reader=±½log局部norm。原曲线上一预先固定nP的R值在K′−14为非根单位，对所有充分大候选p读数非零，固定二阶germ亦非零。principal-idele有限支撑返回严格保留；没有把该函数值识别为原BF类。 [完整证明](results/R1081-cm7-quartic-genus-deformation-fixed-point-reader.md)。
+
+
+**R1082：固定K−7的研究超奇异p自身给原经典单位starter**：conductor-p²的全部p(p−χK(p))物理路径逐反边计算，N_C P_np²=−(p−χK(p))P_n为真正单位面，p分裂/惰皆成立。starter在p的全局贡献由实际strict测试杀，wild R₂局部零复形允许原二阶证明；原坏通常全Sha因此迫完整tame-trace点P∈X²kerN。当地break1与高度2log给必要深度；尚未证明该原条件失败。 [完整证明](results/R1082-classical-study-prime-squared-unit-starter.md)。

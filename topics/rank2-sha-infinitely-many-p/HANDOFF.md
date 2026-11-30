@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 ffc6782afd625c28ab099f31a91cff6c0b6c236d；私库 b22081fc0188801b3b89f128eb5897033f105104；2026-11-30 04:23:49 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 effc466774bd07e9aaa8d48bcb0d5bf33034de0d；私库 bde395cb00d7ee47feba925bdb6164715d0c7c2c；2026-11-30 04:29:19 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 04:23:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 04:29:17 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -48,3 +48,7 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 
 ### R1081新增：CM−7四次属支
 [真四次属与固定点](results/R1081-cm7-quartic-genus-deformation-fixed-point-reader.md)：E=A10=78400v1、B=A5=1225b1；全16平移A²=16(1−tT+)(1−tT−)，两2核norm给128fV(O)。χ模16、χ²=χ8N，g真D8、p惰K−7和Q√2而分裂K′−14；DLR两±支reader=±½log局部norm。R=F(λZ)/F(barλZ)的(16,8)/(8,16)除子不交，一固定nP给非根单位r∈K′且所有大候选p读数非零，固定二阶cFκ/2亦非零。全局principal idele给2logr=−Σl∤p vl(r)ℓac(Frl)，有限支撑不可删；仍缺原BF/通常Selmer比较。算术正核真正两signed有界源的反圆分低阶消失。
+
+
+### R1082新增：研究p²本身的单位starter
+[真p²单位面](results/R1082-classical-study-prime-squared-unit-starter.md)：同固定K−7，p为E389超奇异，conductor p²全p(p−χ)树、每中点唯一反边给N_C P_np²=−(p−χ)P_n，包含全部驯H；不把p在旧tester环层的Artin当平凡。starter=p处测试strict0，wild R₂局部仍零复形，原bad迫完整P∈X²kerN。当地Cp全分歧break1，SS高度2log在e=p合法；完整驯迹的两个首格非零仍待付。
