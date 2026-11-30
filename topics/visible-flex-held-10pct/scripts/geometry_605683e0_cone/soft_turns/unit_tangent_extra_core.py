@@ -22,6 +22,9 @@ def main(a):
     a.out.mkdir(parents=True,exist_ok=False)
     row,x,_,p0,sc,s0,_=read(a.seed);m=a.modes;L=a.core_modes;n=2*m;ex=L-m;N=max(216,12*m,8*L+8)
     if ex<=0:raise ValueError("Add real material parameter directions")
+    if a.hybrid:
+        if "complement_core_anchor" in row:raise ValueError("The retained true low support block must match the raw physical seed")
+        row["hybrid_material_core_low"]=m
     obj,_=problem(a.source,row,L,N);p=direct_parameters(obj,row,p0,sc)
     with np.load(a.rings/"unit-tangent-fields.npz",allow_pickle=False) as f:
         if f["source"].item()!=row["raw_sha256"]:raise ValueError("Wrong source rings")
@@ -91,17 +94,54 @@ def main(a):
     info=dict(source=row["raw_sha256"],lambda_core=row["protection_homotopy"],angular_modes=m,physical_core_modes=L,
         native_dimension=len(F0),native_F=float(abs(F0).max()),native_l2=float(np.linalg.norm(F0)),
         physical_angular_nodes=Nu,selection="actual H1 tangent phase, including curvature; 1e-7 parameter tie breaker",
+        added_chart=("compact physical phase controls retaining the complete native low block" if a.hybrid else "native support"),
         added_material_columns=ex,added_column_rank=int(np.linalg.matrix_rank(S)),column_fd=fd,
         native_parameter_response_singular_values=np.linalg.svd(sp[:m,None]*Vp,compute_uv=False).tolist(),
         independent_bordered_direction_relative_error=dj,full_direction=reports)
     write(a.out/"actual-extra-core.json",info)
-    np.savez_compressed(a.out/"actual-extra-core.npz",source=row["raw_sha256"],x=x,y=y,p=p,pscale=obj.pscale,
+    np.savez_compressed(a.out/"actual-extra-core.npz",hybrid=bool(a.hybrid),source=row["raw_sha256"],x=x,y=y,p=p,pscale=obj.pscale,
                         anchor=anchor,native=old,minimum=d,lambda_core=row["protection_homotopy"])
     print(json.dumps({"true_material_freedom":info}),flush=True)
     if reports["extra_core"]["physical_phase_H1"]>0.9*reports["native"]["physical_phase_H1"]:
         raise RuntimeError("The added physical central shapes did not improve the unsolved inverse problem enough to continue")
+    starty,startp=y.copy(),p.copy()
+    if a.prepolish:
+        grid_h=np.diff(x);bc_size=n+L
+        def score(ff):
+            inner=ff[:-bc_size].reshape((n,-1),order="F")/grid_h
+            return float(np.sqrt(np.mean(inner**2)+np.sum(ff[-bc_size:]**2)))
+        trace=[]
+        for i in range(22):
+            base0,J0=next_data(starty,startp,True);before=score(base0);step0=splu(J0).solve(-base0)
+            dy=step0[:-L].reshape(starty.shape,order="F");dp=step0[-L:]
+            if not np.isfinite(step0).all():raise ArithmeticError("The real physical preconditioner produced a nonfinite trial")
+            choices=[];best=None
+            for power in range(14):
+                alpha=.5**power;yy=starty+alpha*dy;pp=startp+alpha*dp
+                try:
+                    trial=next_data(yy,pp)[0];value=score(trial);ph,ka=actual_core(pp)
+                    choices.append(dict(fraction=alpha,score=value,physical_phase_change=float(abs(ph-phase0).max()),
+                              curvature_range=[float(ka.min()),float(ka.max())]))
+                    if value<before*(1.-.001*alpha) and (best is None or value<best[0]):
+                        best=(value,yy,pp,alpha)
+                    if value<.55*before:break
+                except (ArithmeticError,ValueError,np.linalg.LinAlgError) as err:
+                    choices.append(dict(fraction=alpha,domain=str(err)[:180]))
+            if best is None:
+                trace.append(dict(iteration=i,before=before,trials=choices,accepted=False));break
+            value,starty,startp,alpha=best
+            trace.append(dict(iteration=i,before=before,trials=choices,accepted=True,after=value,alpha=alpha))
+            dest=a.out/f"initializer-{i+1:03d}";dest.mkdir()
+            np.savez_compressed(dest/"state.npz",x=x,y=starty,p=startp,pscale=obj.pscale,anchor=anchor,anchor_origin=p,
+                                source=info["source"],angular_modes=m,material_modes=L)
+            detail=dict(source=info["source"],actual_full_F=abs(next_data(starty,startp)[0]).max(),
+                        true_merit=float(value),previous_merit=before,accepted_fraction=alpha,raw=digest(dest/"state.npz"))
+            write(dest/"merit.json",detail);(dest/"initializer-ready").write_text(detail["raw"]+"\n")
+            print(json.dumps({"true_extra_core_newton_initializer":detail}),flush=True)
+            if value<2e-7:break
+        write(a.out/"prepolish.json",trace)
     from f6curve_domain_newton import install
-    install();sol=solve_bvp(fun,bc2,x,y,p,fun_jac=jac,bc_jac=bj2,tol=a.tol,bc_tol=.01*a.tol,max_nodes=2300,verbose=2)
+    install();sol=solve_bvp(fun,bc2,x,starty,startp,fun_jac=jac,bc_jac=bj2,tol=a.tol,bc_tol=.01*a.tol,max_nodes=2300,verbose=2)
     rr=float(sol.rms_residuals.max());b=float(abs(bc2(sol.y[:,0],sol.y[:,-1],sol.p)).max())
     path=a.out/"state.npz";np.savez_compressed(path,x=sol.x,y=sol.y,p=sol.p,pscale=obj.pscale,core_anchor=anchor,anchor_origin=p)
     if not sol.success or rr>a.tol or b>.01*a.tol:
@@ -137,4 +177,5 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("source","seed","rings","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--modes",type=int,default=18);p.add_argument("--core-modes",type=int,default=30)
+    p.add_argument("--hybrid",action="store_true");p.add_argument("--prepolish",action="store_true");
     p.add_argument("--tol",type=float,default=4e-6);main(p.parse_args())

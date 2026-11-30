@@ -88,6 +88,9 @@ def problem(source,row,m,N):
     from solve import KIND,setup
     if "frozen_core_gap" not in row:raise ValueError("Require the true prescribed support constant")
     broad.GROWTH=row["support_gap_lambda_derivative"];broad.TRANSITION=row["broad_outer_transition"]
+    if "hybrid_material_core_low" in row:
+        from hybrid_material_core import install as install_hybrid
+        install_hybrid(row["hybrid_material_core_low"])
     if "complement_core_anchor" in row:
         from broad_complement_basis import install
         install(row["complement_core_anchor"])
