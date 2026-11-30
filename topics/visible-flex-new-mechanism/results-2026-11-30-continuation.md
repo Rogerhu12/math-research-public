@@ -495,3 +495,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R940B/C8：两个实际部分账及 B 联合空间后继
 
 [完整短实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)区分已落账和未知费用、新B零合格选料。后继三源830221af…联合真实空间、三Gram新料及物理/内禀曲率，只有实际改进才冻结并继续同g空间更新。
+
+### R938：实际十九节点与通过硬盘/经线条件的大姿态
+
+[十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md)为34节点/0整轨，保两q及新接触/中点峰。[完整新证明](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)给精确反射经线下降门、旧quarter的1e−6径容差排除、新大姿全相硬球与可控曲率匹配经线。[显式全角领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)另已定analytic宽1/4096及<1e−11全三Gram。全肩、实际数值输入与完整同g闭族仍开。
