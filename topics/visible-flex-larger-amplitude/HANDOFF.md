@@ -63,6 +63,6 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 - **144同g修复后继。** [全部源参/预算](computations/run144-thick-dwell-spatial-spheres-delivery.json)和新workflow/request普通main触发；仅scan返回maxima/sections/hits/count四项及observer真实run_n，原142源身份保留。3家原18训练/9冻结+9refit/207相/21整网，全部设置与初g不变，无额外准入；实际run/PID及数值待原回报。
 
 - **145同g修复后继。** [全部源参/预算](computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json)和新workflow/request普通main触发；仅调用处取原packet[optimization]内容再挂tag，解除重复键，原143全部文件不改。3家原18/9+9/207/21、初g/物理逆/几何与预算不变，无额外准入；实际run/PID及数值待原回报。
-<!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 3eae724250598cf0f133a4e2d2f9086e04209c89
 <!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull d670158b2f251bedfec5b5d8f7e8f3cf1b03532e
 <!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull a8d8b8845eead589bef66a5ff0b7686b18f41840
+<!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 0660ce6be887eee1844d98aaf64b9d0ad8d8c051
