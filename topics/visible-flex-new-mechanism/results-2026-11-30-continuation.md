@@ -216,3 +216,5 @@
 - [R938 下移布局硬片与种子预算](results/R938-complementary-centers-and-a-diameter-budget-for-the-lower-wall.md)：完整局部正证明，明确整个硬布局已被上项排除；实际全硬盒返回见新note。
 
 - [R938 半径1/2硬盘、新宽静体与两类内球预算](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)：全硬互补球/内球直径与完整种子嵌入及D<4，固定新15/4材料；整袖等距、reach和宏动继续实际求解。
+
+- [R935 由原柱腰出发的弱Codazzi reach约束](results/R935-a-weak-Codazzi-reach-bound-out-of-a-cylindrical-waist.md)：仅C²连续II下的质量坐标/线性特征比较及逐纬主曲率下界；具体65f8材料应用由公开分数核实际检查。

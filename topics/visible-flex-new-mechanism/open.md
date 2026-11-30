@@ -10,15 +10,13 @@
 
 ## 2. 当前直接求解
 
-### R935：新0.1D静盘及长转弯完整物质
+### R935：原长turn材料的弱C²障碍与新的中央径向度量
 
-[固定隆起与短turn完整排除](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)已给出原R926两静盘主半径<.21、固定弦使D/10≥.235的矛盾；该静片原样保留的R935/R937完整族全部不合新reach。即使改浅隆起，原5c34的解析短turn也被整圈法向/总曲率阻碍排；原96片binary表在run46393786757/job141762518455实际11/11全真，完整弧长、正K和小D_s等对应条件均已闭合，故原5c34即使更换浅帽仍被短turn排除。
+[旧固定帽及短turn排除](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)已完成，实际96片核run46393786757的11/11通过，不重做。新65f8d585…的[H1首轮](notes/2026-11-30-r935-first-long-shoulder-and-the-two-sided-diameter-budget.md)零种及已修运行错误保持真实范围；H2宽肩支run46399051279仍运行。
 
-旧门的G43与F42自然结果见[真实回放](notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md)：G由C42接受1XYZ，三η .576584/.576584/.575033、曲率与球仍未过，1599135新调用；F五完整提案/0接受、保持C42，1632280新调用。两官方末态和费用已登记，不把旧3%门改称10%通过。
+[H3七次真实改形](notes/2026-11-30-r935-seven-actual-bridge-steps-on-the-long-shoulder.md)在run46400369820自然72试/7接受，三网η≈.9369、曲率/滚球/宏动均未过，不达完成。2037新调用和72,880,152,988ns、官档15369403786已登记。准备好的H4固定Laplacian/弱积分续算未启动。
 
-[长turn首轮实际返回](notes/2026-11-30-r935-first-long-shoulder-and-the-two-sided-diameter-budget.md)记录新固定g 65f8d585…：run46396335946自然失败于已定位变量遮蔽，零种优于.20旧G残形但三η≈.9664、κτ≈5.56及球/宏观均未过；0新完整角试/0接受，费用13149/34764987334ns。新的两内向球给D²下界，实际同g曲率核给D上界，两者相容但不授候选资格。
-
-同gH2已提交：直接恢复实选零种并修复空圈分支，试五种不同完整宽肩形后做全角Cauchy增益及两网/独立网整相物理接受；提案允许恢复路径，.1D正式验收标准不变。不重测已否决.20旧残形、不重算已付K界。同一65f8新g另开H3直接37XYZ支，从H1已实测零种和19KB官档直接恢复，不依赖旧G43祖档或H2结果。C²样条跨过原A，联动整个非H腰的xy，完整三Gram/两号曲率/两序球/初态D/π整对面三角宏观均有实际解析行；两网真实试步后第三网5相及全闭缝独立复测。visible-r935-direct-spatial-restoration-on-the-long-shoulder.yml已提交启动，H2与H3分别计空间步及费用，尚未预报结果。见[直接空间说明](notes/2026-11-30-r935-direct-spatial-restoration-across-the-long-shoulder.md)。
+[弱Codazzi完整论证](results/R935-a-weak-Codazzi-reach-bound-out-of-a-cylindrical-waist.md)在仅C²的连续II下建立逐纬有号曲率下界，适用保真开非圆柱腰Cauchy的精确目标。实际65f8首钟胞/正径变/单调c/比较上界/严格reach矛盾正在公开有理核检查。结论不自动排1e−6近似，也不排改变真腰Cauchy的所有嵌入。新中央材料D(s)=R0+dS5(s/(6/5))正准备与长turn、浅帽及两真实开端接齐，整g将重新固定；旧7步只可供新空间种子，不继承旧度量资格。
 
 ### R940：大圆角完整闭壳与同一新度量
 
