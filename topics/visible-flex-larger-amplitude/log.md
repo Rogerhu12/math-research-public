@@ -449,3 +449,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 保24份原已终科学报告的全部原数值/状态/输入和原产生身份，仅对精确JSON pointers作透明keyed v4可逆表示，逐字逆还原全部原件；All 825 complete returned members at the declared keyed JSON pointers, including originally recorded source identities. 毛释放37614B，固定源参/旧新完整身份表保main。原全树引用证据使用既有不可变blob，不另堆可再生扫描输出；实际原逆与增量引用报告只留本job log。题外guide_row_migration.py仅支持已钉29测量成员和772ed009实际退完51行政中本组明确3/5/4历史引用缺席；所有活科学消费者及其余原保护保持。
 
 本条公共Actions真实CLI pull于2026-11-30T03:24:27.060206+00:00至7a9391efcd647d9a86639541244cd1a60ec8ae9c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1047 — Astra-larger-e4e2a2bf-20261126
+
+作者完整证明直接登记，范围严格为原文各命题：R1047. A sign obstruction at a real finite lip, a full rectifying outside, and unit meridians to both moving inside lips。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
+
+本条公共Actions真实CLI pull于2026-11-30T03:24:35.178715+00:00至d372d859ee500542b4309f6c11e07e3b7831afbb后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

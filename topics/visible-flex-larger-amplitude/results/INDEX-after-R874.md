@@ -137,3 +137,5 @@
 - [R1097 Common far-field rotation closes all saturated returns and leaves one mixed row on four slots](R1097-a-common-far-field-rotation-closes-all-saturated-returns-and-leaves-one-mixed-row-on-four-slots.md)：新同实体全期几何与两对角精确，唯一混合行未达。
 
 - [R1098 Four marked boundary traces violate the positive-tolerance covariance bound](R1098-the-four-marked-boundary-traces-of-one-slot-violate-the-positive-tolerance-covariance-bound.md)：同一真实槽四边在1e−6亦不相容；继续新真实边界。
+
+- [R1047. A sign obstruction at a real finite lip, a full rectifying outside, and unit meridians to both moving inside lips](R1047-a-flat-wall-ruling-a-signed-finite-lip-and-two-released-complete-cap-annuli.md)：已证明正文明确范围，非课题全标准完成。
