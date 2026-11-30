@@ -571,3 +571,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 - [完整U种子的宽入口证明](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)：同原λ4初形，11/40半径、1/20入口、7/32见证给解析完整嵌入及δmat>.813；真实有限原函数/完整同g/reach不由此认证。
 
 - [新弱初g完整球](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)与[逐标刚截面定理/同一有限速度原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)：明确不同材料，解析幅度/三Gram余项及真实全壳七件科学源，不继承原λ4接受数。
+
+- [两真实Gauss体的共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)：实际两输入共同物质六迹、帽yaw匹配/独立lift及完整Gram四次；六件新入口，分支计数不合并。

@@ -41,7 +41,7 @@
 
 H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md) §§6–8保局部Cauchy、球扭端矩、共同Cartesian两列、材料双手性和四仿射独立marker中心的前提；实际从修复48独支接续，已付同实体网复用，全部新物理与配准实记费。
 
-[H24独立球扭真实49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)：run46494784416/job142116634366为1/4、12757unit/3263573172813新ns，官档15421020005/4572254B/SHAa8f8db01…。从修复48选Cauchy+有限球扭scale.4，独η.77160830、κτ2.01833283、球平方−.03423934、D样本3.52427904，材料下界.46144954/采样D=.13093445。另一双列/端矩候选η.538却κτ>5而拒。它与H23/H25的49独立，不相加；三Gram/曲率/球/连续幅仍未达标。
+[H24独立球扭真实49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 ### 全腰Gauss运输的真实49
 
@@ -59,11 +59,13 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 
 [自由帽终姿六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)H26从H23→H25真49，U′=U[ω]×/a′=Uv，终姿自由；同纬cone/XYZ/全相真伙伴导/腰帽弦/真实D同解。有限四元数五次原函数的实际六迹、ODE差和binary排零新付，不能用理想率替真实Gram；全几何待返。
 
-[H26自由终姿的真实53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) 46506957051/job142159668453为4/40、988unit/442783302339ns，官档15420469364/1122678B/SHA9989ffe0…。从H23真49加4；独η.738491、κτ1.613903、球−.0600161、材料下界/采样D=.129347。全幅约.40候选η>1.69/κτ>32拒。三标距差严格负仅条件证δE，完整几何/幅度均未达标。
+[H26自由终姿的真实53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
+
+[两个真实Gauss体的共同标签空间组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)H27从同一48仅恢复一次、读H23/H24两真49，逐翼对齐实际帽yaw，保各真lift；用A+w(B̃−A)+V的全部w′/w″/混导构造同一六迹。常幅整Gram四次、变幅和全XYZ均真读两网/独网，全相伙伴导和材料弦同体。仅从A计新空间步，B出处另保；有限尾角机差/条件δE不冒严格资格。
 
 ## 3. R940B：原十一空间三图与完整邻条接合
 
-原7空间/3图的[联合零步返回](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)保原B g；.37只是未选定材料提案。随后run46476123044八试均拒，真实未接受方向未存入NPZ；[原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)中的未知费用不补零。[两次袖片更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md) run46480009836从7加2至9。原数值/费用/拒因保各note，不重新读其科学量作前置。
+[联合零步返回](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)、[原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)、[两次袖片更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 [真实第十一空间体](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md) run46483652941从9加2至11空间3图，996130603290ns、官档15408949691。独η.24367693、峰(2.4246031746,4.6563993149)，D10.24291391、κτ.87484522。旧未配准宏值不冒δmat，完整真实两组邻条和峰保留。
 
@@ -75,7 +77,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 ### 两个固定输入的实际时间空间末态
 
-[B11两固定输入的真实时间空间返回](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)：run46494160368/job142114410235，112832352084新ns；官档15411849296/91329B/SHAe7df8d0d…。原B g新增2空间/0图，104角η.23934829144988168、κτ.9081459693、球缺陷.01300855697；一次固定真F0 g独支新增1空间/0图，104角η.6266258914168357、κτ.9608914769、球缺陷.00283277115。72角通过的球在104角均失败，后继携带这些真坏对。有限材料下界除采样初D各.0978662794/.0962482355，非连续比例下界或上界，δmat≥.3D未定；原F0角广义比1.6334774018。两支的末态/系数独立，不能相加。
+[B11两固定输入的真实时间空间返回](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 ### 两真实末态的整壳单位速弯曲
 
@@ -83,7 +85,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 [B11静止g*及二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)保真F0/g*，Gauge/二阶补偿/四次整时Gram及两手性材料界。引用R1073精确多项式刚性；新δmat≤N Rg B(η)表明固定N不能宏幅收敛，需增长真时间段或非多项式框。启动与旧两g支分开。
 
-[B11静止支真实首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077/job142157962363独立1空间0图、38356094097新ns，官档15421001792/41161B/SHA c1447fe6…。13416标签整时浮点Bernsteinη.00418056451，κτ.87519531、球缺3.14e−15；650同标签有限幅[.00337892370,.00339710771]，下界/采样D=.000329879。初相同X，浮点η6.66e−16；远未宏幅/1e−6，不与旧B两支合步，后继从该真末态继续多段。
+[B11静止支真实首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 ## 4. R940C：真十九步的完整自由盘与物理修形
 
@@ -91,7 +93,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 [C13父](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md)接[C16三步](notes/R940C-two-spatial-coordinate-updates-and-one-spherical-twist-on-the-thirteen-update-surface.md)：run46468127147加两XYZ和一球扭，独η.12191381546、κτ1.050295144，仍超曲率。所有旧上肩峰与新tube峰都保留，详细参数、费用与官档沿原note。
 
-[C19真实完整盘返回](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)：run46485861287/job142085131693从16加3真实空间至19/0图，1657888395091新ns；官档15411233184/167700B/SHA77060762…。三步分别环境.009、真球向/半径.29、含局部二阶曲率修复；独58637标签η.12027648769963295、RMS.06516978720137281，峰(.5270270270,4.86439294545)。D9.888547867740675、κτ1.0403913912883669、有限球6.328271240363392e−15。曲率仍超；旧未配准比.3224440635仅历史，新δmat未测。后继接这个真实19体，不再从旧16或9重算。
+[C19真实完整盘返回](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 [C10独立面积一步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)从C9另加1物理/0图，不与19相加。C5零步、原72试、C9开邻域漏峰与C8独立部分的完整结果保原notes；旧有限曲率通过不冒连续reach。新后继沿真实C19继续，不另从旧C9重做。
 
@@ -118,7 +120,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 [完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、D0<2.8、diam H≥1.7、整初像宏距>.895及δE>0。实际选 λ4 后初相完整g含混合项固定，λ1/2/8/64各是不同材料。硬盘的绝对 .28 球不代整个自由肩；数学单位原函数的结论与实际Hermite原函数须分别符合前提。
 
-[十九节点旧父](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md)后，[十八次邻时真实更新](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md) run46476801052为18工作/29试/0全门，570293873531ns，保真21节点nodea2c9b69d…/base23335548…。上盘刚姿、完整肩和相邻时间共同实测，原父失败位置、分支、费用和数组均在两note；不跨支相加。当前改用下述早铰输入，其真实四数组独立接续。
+[十九节点旧父](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md)、[十八次邻时真实更新](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 已完成的边界工具与真正未解的连接：
 
@@ -156,7 +158,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 ### 三矩后十九次真实工作更新
 
-[早铰肩的新材料真实返回](notes/2026-11-30-r938-nineteen-meridian-steps-and-both-rigid-material-parities.md)：run46491812342实际25时点/44试/19工作/0全门、514719137704ns，官档15411414290；末η2.939542497、κτ6.419215013，独时.98125 κτ7.946814322。双手性有限末幅度[.24360618,.25871260]，独末[.24268477,.25807109]，仅有限标签上界；真系数SHA7bd069e0…保留，.8046目标和同g/reach仍未获。
+[早铰肩的新材料真实返回](notes/2026-11-30-r938-nineteen-meridian-steps-and-both-rigid-material-parities.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 ### 原λ4下盘硬锁的真实符号障碍
 
@@ -166,7 +168,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 [完整U嵌入与材料幅](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从原初形经平旧弯/总π转给解析quarter全时C²嵌入、δmat≥.819及δE>.020；binaryquarter及有限新原函数各需自身前提。固定g须释放整个转区/上片，仅保两真尾点、旧marks；上直径见证释放后可用三标镜像排除+真下U点证δE>0。完整肩同g/reach仍开。
 
-[U释放转区的真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md) run46499498762为20工作/25试、31563349686ns，官档15415966457、真数组047e667b…。binary5/32比较通过，末双点下界.8329863、两手性binary样本下界1.011177/独1.004489。末η18.0104/独18.1852，工作κτ20.219945在(.4208333333,2.8256223816)，独网漏峰；同g/reach/连续嵌入仍缺。全部真峰/邻点一起修正。
+[U释放转区的真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
 R938两支多轮源直接接U20官档15415966457/047e667b…：原U保原三点和真修正；宽U新turn半径11/40、入口1/20、7/32两quarter点，父修正投新零空间。两支同原λ4 F0/g、旧EPS不变；各28 sweep/1300秒，三网含全部旧真峰/邻点，完整XYZ/Gram/曲率/球同解，费用/接受数独立。
 

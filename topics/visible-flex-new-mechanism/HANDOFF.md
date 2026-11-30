@@ -28,6 +28,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051/job142159668453：4/40、988unit/442783302339ns，官档15420469364/1122678B/SHA9989ffe0…。独η.738491、κτ1.613903、球−.0600161、有限材料比.129347，三标距有理区间严格负但δE仍须嵌入/正则。全幅材料约.40候选因η>1.69/κτ>32拒。H28接此真53，H27由两个真49各自同点六迹另成新体。
 [Gauss局部初领](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)、[两帽独轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)、[自由体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)均保完整条件；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。全同g/reach/材料幅仍开。
 
+[两个真实Gauss体的共同标签空间组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)H27从同一48仅恢复一次、读H23/H24两真49，逐翼对齐实际帽yaw，保各真lift；用A+w(B̃−A)+V的全部w′/w″/混导构造同一六迹。常幅整Gram四次、变幅和全XYZ均真读两网/独网，全相伙伴导和材料弦同体。仅从A计新空间步，B出处另保；有限尾角机差/条件δE不冒严格资格。
+
 ## R940B：真初g的首个空间弧及原两g支
 
 旧原B/真F0 g*两相移支分别加2/1，官档15411849296；整壳弯曲run46499257699零新增，原104角侵球对保留，细节在[B/C返回](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)。
