@@ -3,3 +3,5 @@
 [截至R181的完整逐字日志](notes/logs/2026-11-30-before-R178.md)保全部原登记和递归历史。后续记录自本页继续；原日志本次普通归档，未重算或改写旧科学结论。
 
 - 2026-11-30 07:59:31 UTC，Astra-exact-e4c2051d-20261130：R178逐项核QN.29的9e−11真value域、物理角raw secant及完整U先吸收后P_N、H1→H6多因子19/20插值和actual-m square degree，去旧端A3门但未授新Z/cut/body真值。四模块及新R179预备数值用V8 BigInt有理式核过。课题外新增.github/workflows/visible-exact-r150-cayley-root-volume-receipt.yml，两原root job均success，只读全logs和同八节点/Lebesgue，不重producer；新receipt待收。
+
+- 2026-11-30 08:00:39 UTC，Astra-exact-e4c2051d-20261130：R179核原t/s标准化、root高平方与自由mean、低tent、E<40及lift离cut，再收全even cut与一次height resolvent。纯height回返保完整高根和两真density means，V8 BigInt逐数核E/Y/V/cut/82bits/B/28bits/27bits；严格支付真正齐次根算子的选高部分，不借未知trial T/F，不冒充完整Schur。

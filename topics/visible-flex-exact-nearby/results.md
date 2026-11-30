@@ -227,3 +227,5 @@
 - [R181：精确径向坐标自由度与主分支控制的重复](results/R181-exact-radial-gauge-and-no-second-principal-branch-control.md)：q/k两势有完整Schwarzian gauge；预补两径向导数的k在异特征主散射仅为4q倍q，不能作第二独立通道。保原分尾阶cubic设计。
 
 - [R178：仅以真实末端曲率值监控的正侧延拓](results/R178-positive-continuation-on-the-actual-terminal-curvature-ball.md)：用真Z A0≤9e−11代旧两分量A3门，raw L2模块、先全图吸收再投影及六阶19/20插值给uniform紧性；保body/cut门、原mean/选高与t1未付。
+
+- [R179：完整混合根空间的真实选高收费](results/R179-actual-selected-height-of-the-entire-homogeneous-mixed-root-space.md)：原96⊕ℓ² stable输入同真实mean/Robin，根flux与全cut直接付height<2^-31223140及腰回返<2^-31223168；不依赖未收trial T/F，完整高Schur仍另付。
