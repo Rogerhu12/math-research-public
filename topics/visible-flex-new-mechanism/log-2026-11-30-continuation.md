@@ -209,3 +209,13 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 run46393786757/job141762518455/head b10a95e256e134faa95c1c94c511673655cd8e44，于09:47:23自然success；root已亲读官方科学stdout，complete=true，全部11条件true，canonical JSON SHA c5b480ecf8b2bf7f583942b66c0cebba6a5716e238c8654c006ec30dfa36e4d4。原96片binary表也被完整短turn总曲率论证排，不再保留条件式措辞。完整稿538448ce；未记exclusive计时，不能把含安装的步骤时长充作独占费用。只回读现有已付结果，没有重新计算；不排新18/25长turn。
 
 同期R938原6件暂存db1e0dba的CLI发布run46397991637于10:13:45实际失败，pushed=false、rounds=[]，原因工作流路径不以允许的visible-前缀开头。旧零种求解未到main且没有科学run；保留失败记录，不变更发布guard。新显式回折已备，将沿允许路径直接部署其最新同g输入。
+
+## 2026-11-30 10:18:22 UTC｜R935新长turn首轮实际失败与同g宽肩恢复
+
+**R935：18/25长turn、浅帽的真实新固定g**。原R926固定隆起主半径<.21而D/10≥.235；原5c34的96片binary短turn已由run46393786757/job141762518455自然11/11全真证明排除，详见固定帽/短turnresults，不重算。旧G43与F42实际输出、费用和谱系保notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md，不把旧.03D门转授新资格。
+
+新完整g身份65f8d5855a2c9e46e74911412c1c4fc540ebf95dcc1837c794c5b57a099ae75d，18/25转弯+正中央钟+h1/1024浅帽。run46396335946/job141771174811实际选零种而非.20G43残形，0完整角增益试/0接受；13149新/34764987334ns，官档15367046063/19656B/SHAfc441bfe…；三η .966326/.966377/.966370，κτ5.27443/5.48106/5.55831，球负、宏动.7713<.9728，UnboundLocalError已定位并修正。完整结果与两内向球D下界/实K上界见notes/2026-11-30-r935-first-long-shoulder-and-the-two-sided-diameter-budget.md。
+
+同g后继H2恢复这份真实零种选态，另试五种完整宽肩横移/收径/凹入/升高并联立全角Cauchy增益、两训练网及独立网、全部历史相位物理云、完整采样D和.1D两号两序球。新方向的7倍曲率仅允许恢复提案，不改变验收1倍阈值；不重试已否决.20G43，不重算同g的已付有向K界。工作流visible-r935-long-turn-shallow-caps-one-tenth.yml已提交继续，未预报返回。
+
+后继5件c33d9098，root仅把WF中的重复同g intrinsic计算换成从15367046063直接读原JSON，最终WF cc2e61f0；费用未重复充新。图源全物理二迹与原g/初态D门不变，正文db82ee97已亲读并对官方stdout。尚无新的接受数。

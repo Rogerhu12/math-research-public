@@ -46,13 +46,22 @@ jobs:
           gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15351626875/zip" > "$RUNNER_TEMP/projector.zip"
           gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15354982132/zip" > "$RUNNER_TEMP/secants.zip"
           gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15362921799/zip" > "$RUNNER_TEMP/cauchy-bands.zip"
-      - name: Measure the intrinsic curvature of this new fixed material
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15367046063/zip" > "$RUNNER_TEMP/first-long-turn.zip"
+      - name: Retain the already computed intrinsic bound on the identical fixed material
         run: |
           mkdir -p r935-long-return-shallow-grips
-          python "$PROJECT/scripts/r935_intrinsic_curvature_and_the_feasible_initial_diameter.py" | tee r935-long-return-shallow-grips/intrinsic-diameter.json
+          python - "$RUNNER_TEMP/first-long-turn.zip" <<'PY'
+          import pathlib, sys, zipfile
+          with zipfile.ZipFile(sys.argv[1]) as z:
+              names=[n for n in z.namelist() if n.rsplit("/",1)[-1]=="intrinsic-diameter.json"]
+              if len(names)!=1: raise ValueError("missing original intrinsic bound")
+              raw=z.read(names[0])
+          pathlib.Path("r935-long-return-shallow-grips/intrinsic-diameter.json").write_bytes(raw)
+          print("Retained the already paid intrinsic-bound JSON; no new curvature computation.")
+          PY
       - name: Solve for the angular variations and replay the complete fixed material and every retained physical cloud
         run: |
-          python "$PROJECT/scripts/r935_solve_the_long_turn_with_two_shallow_disks_and_full_cauchy_bands.py" --first "$RUNNER_TEMP/broad.zip" --second "$RUNNER_TEMP/pose.zip" --last "$RUNNER_TEMP/circle.zip" --normalized "$RUNNER_TEMP/normalized.zip" --projector "$RUNNER_TEMP/projector.zip" --previous "$RUNNER_TEMP/secants.zip" --bands "$RUNNER_TEMP/cauchy-bands.zip" --config "$PROJECT/computations/run-r935-long-turn-and-shallow-grips.json"
+          python "$PROJECT/scripts/r935_solve_the_long_turn_with_two_shallow_disks_and_full_cauchy_bands.py" --first "$RUNNER_TEMP/broad.zip" --second "$RUNNER_TEMP/pose.zip" --last "$RUNNER_TEMP/circle.zip" --normalized "$RUNNER_TEMP/normalized.zip" --projector "$RUNNER_TEMP/projector.zip" --previous "$RUNNER_TEMP/secants.zip" --bands "$RUNNER_TEMP/cauchy-bands.zip" --prior-new "$RUNNER_TEMP/first-long-turn.zip" --config "$PROJECT/computations/run-r935-long-turn-and-shallow-grips.json"
           sha256sum r935-long-return-shallow-grips/summary.json >> "$GITHUB_STEP_SUMMARY"
       - name: Keep the solver summary and independent physical arrays
         if: always()
