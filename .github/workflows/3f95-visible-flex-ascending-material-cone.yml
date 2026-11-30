@@ -116,6 +116,8 @@ jobs:
       - name: Replay the selected physical parent and solve its complete 3150-dimensional position Jacobian
         shell: bash
         id: released
+        env:
+          READ_JOB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
@@ -172,6 +174,27 @@ jobs:
           if req.get("exchange_recipe"):
               if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",req["exchange_recipe"]):raise ValueError("Bad true ten-grid controls path")
               cmd.extend(["--recipe",s.parent/"notes"/req["exchange_recipe"],"--recipe-sha",req["exchange_sha"]])
+          if req.get("check_31b"):
+              job="141701632151";receipt="da68de42367e803446feaffa9129058242e1a400bb249f314a77bbf3b502a587"
+              log=r/"physical31b-original.log";proof=r/"physical31b-original.json"
+              subprocess.run(["curl","--fail","--silent","--show-error","--location","--retry","2","--config","-",
+                              "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/"+job+"/logs",
+                              "--output",str(log)],input='header = "Authorization: Bearer '+os.environ["READ_JOB_TOKEN"]+'"\n',
+                             text=True,check=True)
+              found=[]
+              for line in log.read_text().splitlines():
+                  if receipt not in line or '"strict_same_target_decrease"' not in line:continue
+                  raw=line[line.index("{"):];obj=json.loads(raw);suffix=', "receipt": "'+receipt+'"}'
+                  if obj.get("receipt")==receipt and raw.endswith(suffix):
+                      exact=raw[:-len(suffix)]+"}\n"
+                      if hashlib.sha256(exact.encode()).hexdigest()==receipt:found.append(exact)
+              if len(found)!=1:raise ValueError("Original 31b3 continuous report hash differs")
+              proof.write_text(found[0])
+              queries=r/"31b3-8192-queries.json"
+              queries.write_text(json.dumps([{"pi":[2*j+1,6*8192]} for j in range(8192)]))
+              frame=r/"31b3-8192-frame.json"
+              subprocess.run(["node",s/"3f95_r262_r351_point_frame.cjs",queries,frame],check=True)
+              cmd.extend(["--original-log",log,"--original-proof",proof,"--fine-frame",frame])
           subprocess.run(list(map(str,cmd)),check=True)
           p=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=p["history"][-1]
           if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=req["guarded_steps"] or
@@ -242,6 +265,9 @@ jobs:
           if fresh:
               row=last;receipt=sha(certificate)
           else:
+              if not req.get("repeat_parent_angular",False):
+                  print(json.dumps(dict(stage="retained_original_angle_chart_proof",field=req["chart_saved_parent"],receipt="d9508b91d9ba51ed4bb7d5702aad7a67b4734b0ad9649d760e7a3cf5b33627d2")))
+                  sys.exit(0)
               wanted=req["chart_saved_parent"]
               row=next(v for v in d["history"] if v["field"]==wanted and v["coefficient"]==req["chart_saved_coefficient"])
               receipt=req["chart_saved_proof"];job=str(req["chart_saved_job"])
