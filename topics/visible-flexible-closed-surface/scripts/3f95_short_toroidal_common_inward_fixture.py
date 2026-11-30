@@ -14,7 +14,7 @@ spec.loader.exec_module(peak)
 
 def main():
     length=1.47
-    p=SimpleNamespace(port=SimpleNamespace(length=length),frozen=lambda t:np.ones((len(t),2)))
+    p=SimpleNamespace(port=SimpleNamespace(length=length,center=.6),frozen=lambda t:np.ones((len(t),2)))
     shape=(175,278)
     co=np.zeros(shape)
     co[:,0]=.003*np.sin(np.pi*np.arange(1,176)/176)**4
@@ -63,7 +63,18 @@ def main():
     if not fixed.success or fixed.fun<1.-1e-11:raise ArithmeticError("A frozen active integral reported progress")
     inactive,unused=peak.inward_planes(base*0.,jac,hard)
     if inactive.shape!=(0,2) or unused.size:raise ArithmeticError("Inactive hard walls acquired a progress constraint")
-    print(json.dumps(dict(stage="true_nonlinear_common_inward_position_fixture",physical_shape=list(shape),
+    # Test the reported locations against three real failing geometric gates.
+    # Moving the cylinder down changes only its Cartesian position.
+    tt=np.linspace(0.,1.,19);uu=np.array([0.,.31,.47])
+    j0=dict(zip(peak.A.K,field(p,tt,uu),strict=True))
+    j0[0,0]=j0[0,0].copy();j0[0,0][...,2]-=.2
+    trial=SimpleNamespace(t=tt,u=uu,g=p.frozen(tt),p=p,vals=lambda c,keys:{k:j0[k] for k in keys})
+    localized=peak.failed_geometry(trial,zero,.5)
+    if not {"upper_half_height","low_return_clearance","curvature_limit"}<=localized.keys():
+        raise ArithmeticError(("Missing real geometric failures",localized))
+    if abs(localized["upper_half_height"]["excess"]-.2)>1e-12 or localized["upper_half_height"]["at"][0]!=0.:
+        raise ArithmeticError(("The genuine blocking material point was not located",localized))
+    print(json.dumps(dict(stage="true_nonlinear_common_inward_position_fixture",physical_shape=list(shape),localized=localized,
         quadrature=[257,145],old=base.tolist(),selected=after.tolist(),maximum_before=peak0,maximum_after=peak1,
         epigraph=epigraph,physical_step=value,fd_error=error,unchangeable_epigraph=float(fixed.fun))),flush=True)
 
