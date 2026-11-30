@@ -1,0 +1,14 @@
+{
+  "kind": "actual-local-partial-clone-pull-rebase",
+  "repositoryKind": "public",
+  "session": "Astra-ISP-8542378f-20261127",
+  "before": "26743c65b7613b101781fee1be29cf48cb39b174",
+  "after": "a6ccca45d80c9339874c816f25fabfa23d760735",
+  "utc": "2026-11-30T07:09:40.334984+00:00",
+  "rules": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "rulesUnchanged": true,
+  "partialCloneFilter": "blob:none"
+}

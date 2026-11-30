@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-three-plus-two-seven-parameter-3976-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-zero-two-jet-E8-3977-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974三邻u0全物理六jet付H*=b−dα；新一/二jet普通覆盖及x1=0分歧面全E8位置输入纯稿中，分歧支未预排。3971 c970只有全13/7/4规则/56列，泛域/z14/C均无，未返42列及目标资源冻结。3970一般R全Nmean后，[3975精确e2的H(A)=H(B)=0与H(A)=H(C)=0整个普通排除](results/R150-appendix-unit211-exact-double-ruling-active-residual-A-B-A-C-original-collision-exclusion.md)：完整N在R一次系数给J_A，真双点两support P/EA给条件u/2u−p/2u−q/p/q/p−q及权重恢复；实际行Δ、完整mean差和2ρUA³fA²p³终端全回原。H(A)自身及H(B)=H(C)仍保，活动(Hi,Hi′)=1不排H外部双根。全J/JN/EZ/六S与固定K位置继续，一般e2未闭；双差七值/其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974三邻u0完整六jet付H*后，[3977真实二jet普通覆盖与整个E8分歧位置模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-jet-cover-ramification-and-whole-E8-position-model.md)：1∈(I,x1,x2)，准确分歧理想I+(x1)上x2unit；实际五点Lagrange左逆支付中心比例，再付自曲率/自极式二阶头。原非邻D满足完整E8(s)，保全八维代数与双根平方，rho=(9AD−BC)/(2Delta0)的所有逆由普通源支付；同omega的四次切向余因子及三个邻点全根保留。分歧面及x1开图都未排。3971 c970只返全13/7/4规则/56列，剩42列与泛域/z14/C尾冻结。3970一般R全Nmean后3975精确e2 AB/AC余根共同面闭；BC新完整纯稿已核待推，单H及外部双根仍保。全J/JN/EZ/六S/固定K位置和双差七值/其它分拆继续。
 2. rankH5：3969全单位4+1与single5已闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3972同L全单位3+2整个u0已普通排除；[3976一般u图七参无新头恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-seven-parameter-original-recovery-and-three-odd-jet-linear-identities.md)在完整自由ρ²=κ扩张归一两top权并保原u尺度，P0多项式恢复p/v/b不反任何x或方差头，E0/N0线性返e/k，原十坐标与(x,A,D,F,U,S,w,f,E0,N0)多项式互逆。全15真实来源保普通误差，余12及实际固定K保留；三条奇jet P/N/mean精确线性，3×3矩阵det及A/p/x/半根均未倒入。新A=0且2x−1=0闭面纯稿在写，未据此先付任一单头。其它四分拆继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
