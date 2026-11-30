@@ -68,6 +68,70 @@ def covering_supports(spans,observations):
     return []
 
 
+
+def interior_supports(fixed,models,jets,observations,spans):
+    """Cover every near-maximal radial sample by several genuine quintic controls."""
+    if spans!=32:raise ValueError("The protected endpoint is defined for 32 spans")
+    sites=[]
+    protected_near=[]
+    for index,(model,field,observed) in enumerate(zip(models,jets,observations,strict=True)):
+        by_radius=fixed.op(fixed.forms(model,field)).max(axis=1)
+        if abs(by_radius.max()-observed["gram"])>2e-13:
+            raise ArithmeticError("The material observer and support selector disagree")
+        R=model["ops"][0][0]
+        for j in np.flatnonzero(by_radius>=.997*by_radius.max()):
+            t=model["t"][j]
+            if t>=float(RIGHT):
+                protected_near.append((index,float(t),float(by_radius[j])))
+                continue
+            sites.append((index,float(t),R[j]))
+    meta=dict(near_peak_fraction=.997,near_peak_rows=len(sites),
+              protected_near_peaks=protected_near,criterion="three basis values >=1/32 and total basis mass >=0.75")
+    if not sites or any(q["gram_at"][0]>=float(RIGHT) for q in observations):
+        return [],dict(meta,reason="An observer maximum is fixed outside the active radial support")
+    positions=np.array([t for _,t,_ in sites])
+    basis=np.asarray([v for _,_,v in sites])
+    options=[]
+    for start in range(21):
+        left,right=Fraction(start,spans),Fraction(start+10,spans)
+        rows=support_rows(fixed,spans,left,right)
+        controls=basis[:,rows]
+        substantial=(controls>=1/32).sum(axis=1)
+        mass=controls.sum(axis=1)
+        good=(substantial>=3)&(mass>=.75)
+        if not good.any():continue
+        mask=sum(1<<int(j) for j in np.flatnonzero(good))
+        options.append((left,right,mask))
+    required=(1<<len(sites))-1
+    eligible=0
+    for _,_,mask in options:eligible|=mask
+    if eligible!=required:
+        meta["uncovered_t"]=[float(t) for j,t in enumerate(positions) if not eligible>>j&1]
+        return [],meta
+    curv=[o["K_at"][0] for o in observations]
+    best=None
+    for count in range(1,len(options)+1):
+        for bundle in combinations(options,count):
+            covered=0
+            for _,_,mask in bundle:covered|=mask
+            if covered!=required:continue
+            centers=np.asarray([float((a+b)/2) for a,b,_ in bundle])
+            distance=np.min(np.abs(positions[:,None]-centers[None,:]),axis=1)
+            score=(max(distance),sum(distance),sum(any(a<v<b for a,b,_ in bundle) for v in curv))
+            if best is None or score<best[0]:best=(score,bundle)
+        if best is not None:break
+    windows=[(a,b) for a,b,_ in best[1]]
+    rows=np.unique(np.concatenate([support_rows(fixed,spans,a,b) for a,b in windows]))
+    controls=basis[:,rows]
+    counts=(controls>=1/32).sum(axis=1)
+    total=controls.sum(axis=1)
+    if min(counts)<3 or min(total)<.75 or max(b for _,b in windows)>RIGHT:
+        raise ArithmeticError("A selected window does not preserve the required physical leverage")
+    meta.update(min_substantial_controls=int(min(counts)),minimum_retained_mass=float(min(total)),
+                near_peak_range=[float(min(positions)),float(max(positions))],
+                distinct_near_peak_radii=len(np.unique(positions)))
+    return windows,meta
+
 def directions(fixed, curvature, models, jets, observations, raw, jac, x, tracked=False):
     radial, angular = models[0]["ops"]
     spans = radial[0].shape[1] + 1
@@ -75,11 +139,14 @@ def directions(fixed, curvature, models, jets, observations, raw, jac, x, tracke
     modes, remainder = divmod(channels - 2, 3)
     if remainder or x.size != (spans - 1) * channels:
         raise ValueError("Unexpected clamped physical crown degrees of freedom")
-    if tracked=="cover":
+    interior={}
+    if tracked=="interior":
+        windows,interior=interior_supports(fixed,models,jets,observations,spans)
+    elif tracked=="cover":
         windows=covering_supports(spans,observations)
     else:
         windows=[tracked_support(spans,observations) if tracked else (LEFT,RIGHT)]
-    if not windows:return [],dict(support_windows=[],reason="No guarded coverage of all four physical maxima")
+    if not windows:return [],dict(support_windows=[],**interior)
     left,right=windows[0]
     rows=np.unique(np.concatenate([support_rows(fixed,spans,a,b) for a,b in windows]))
     exterior_samples=[check_radial_zeros(model,rows,left,right,windows[1:]) for model in models]
@@ -90,12 +157,13 @@ def directions(fixed, curvature, models, jets, observations, raw, jac, x, tracke
                    K_hot_t=[o["K_at"][0] for o in observations],
                    K_hotspots_outside=sum(not any(a<o["K_at"][0]<b for a,b in windows)
                                           for o in observations))
+    receipt.update(interior)
     if not len(rows) or any(not any(a<o["gram_at"][0]<b for a,b in windows)
                             for o in observations):
         return [], receipt
     peak = max(o["gram"] for o in observations)
     factors=None
-    if tracked=="cover":
+    if tracked in ("cover","interior"):
         lengths=[m["active_Gram_count"] for m in models]
         scales=[peak/o["gram"] for o in observations]
         if sum(lengths)!=len(raw):raise ArithmeticError("The four Gram-Jacobian packs have changed")
