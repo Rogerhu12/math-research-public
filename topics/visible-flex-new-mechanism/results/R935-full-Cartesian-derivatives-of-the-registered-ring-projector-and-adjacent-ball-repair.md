@@ -60,3 +60,34 @@ $$
 choosing the positive sign when $j=0$. For a nonzero short material separation $v$, let $h_P$ be the positive definite induced Gram matrix at the source. The covector $e=h_Pv/\sqrt{v^T h_Pv}$ has unit dual norm and $e\cdot v>0$. Use a scalar function $\sigma^2(1-\exp[-(e\cdot z)^2/(2\sigma^2)])$ times two compact $C^2$ windows in the material differences $z$ from $P$. The function and its gradient vanish at $P$, and its value at $Q$ is positive when both points lie strictly inside the windows. Divide $h$ by that measured value to obtain the physical amplitude along $n$. Reflection and the current phase rotation transport the world direction back to the actual upper-sheet controls. Multiple such pairs are combined only with disjoint material supports. An optional amplitude reduction has the corresponding quadratic response with $h$ scaled by the same factor.
 
 Only the selected ordered clearance at the old radius has this exact response. The trial can move a diameter endpoint, change principal curvatures between the two rings, or worsen a different ball. The implementation therefore recomputes the actual phase-zero diameter, full registered separation, the curvatures, and the two signed ordered ball minima on each validation sample. Success of the differential check or a sampled geometric gate confers no continuous isometry or reach certificate.
+
+## Conditioning the nearly redundant Cartesian directions
+
+For the undamped continuous arclength and circumference projector, the projected ring itself has arclength centroid $C$. Holding its parametrized output fixed to first order therefore gives $\delta C=0$. Differentiating the formula for its dilated position at a fixed final angle gives the necessary raw variation
+$$
+ Z=b(y)(X-C)+f(y,\theta)X_\theta,\qquad f(y,0)=0.
+$$
+Conversely, a positive uniform dilation about $C$ and any degree-one reparametrization fixing the angular anchor leave this exact output unchanged. Differentiating their orbits gives every such direction for differentiable variations with sufficient regularity. A uniform angular shift preserves the angular anchor only when the shift itself is zero. Its independent effect on the labeled output is retained.
+
+The numerical projector uses finite quadrature, retained Fourier modes, a radial interpolant and optional damping. Its complete derivative is used to determine the actual response of every basis column. We retain the unpenalized proposals and add a softly conditioned least-squares proposal. At a sampled raw circle set $l=|X_\theta|$, $T=X_\theta/l$, $Q=(I-TT^T)(X-C)$. For a Cartesian displacement $Z$ this proposal adds quadratic costs on
+$$
+ \widehat b=\frac{\int Q\cdot Z\,dl}{\int |Q|^2\,dl},
+ \qquad
+ \widehat f(\theta)-\widehat f(0),\qquad
+ \widehat f=\frac{T\cdot[Z-\widehat b(X-C)]}{l}.
+$$
+The implementation computes these linear functionals by a common positive angular quadrature and weights each cost by the corresponding projection fraction. For the displayed ideal kernel directions these functionals recover the dilation and anchored tangential coefficients. A uniform angular displacement remains free. No displacement obtained by multiplying a merely $C^1$ tangent field is inserted into the $C^2$ model. The proposal still uses the full original Cartesian spline space, undergoes the same nonlinear registered-surface reconstruction and competes under the same three physical and metric evaluations.
+
+## A second step in the actual material coordinates
+
+A separate branch starts at a projected surface and adds the same clamped Cartesian spline field *after* the angular registration. At fixed final material points the normalized two-row tangent matrix is now exactly affine, $A=B+P(q)$. This is the postregistered full-step model of [the R935 finite-Cartesian result](R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md). Let $U=(BB^T)^{-1/2}B$, so $UU^T=I$. For $0\le\eta<1$ the conditions
+$$
+   AA^T\preceq(1+\eta)I,\qquad
+   \operatorname{Sym}(AU^T)\succeq\sqrt{1-\eta}\,I
+$$
+imply $(1-\eta)I\preceq AA^T$. Indeed for unit $v$, $v^TAU^Tv\le|A^Tv|\,|U^Tv|=|A^Tv|$. At a fixed scalar $\eta_0<1$, putting $a=\sqrt{1-\eta_0}$ gives the affine upper bound $\sqrt{1-\eta}\le a+(\eta_0-\eta)/(2a)$. Thus the maximum of the following two sitewise convex functions of the spline coefficients is a sufficient relative Gram tolerance whenever its reported value lies below one:
+$$
+   \lambda_{\max}(AA^T)-1,\qquad
+   \eta_0+2a\bigl(a-\lambda_{\min}(\operatorname{Sym}(AU^T))\bigr).
+$$
+The solver separates upper and lower supports in their extremal real eigendirections. It keeps both the trial giving the best sufficient envelope and the trial giving the best directly measured Gram on the full training sites. For each returned field it recomputes the actual Cartesian surface tangents independently of the affine matrix and measures the difference. Actual acceptance also uses the older signed ball pair, diameter, both registered-image directions, curvature, and the validation grids. This branch and the rebuilt-projector branch use the same frozen tensor. They produce different surface candidates because they apply their spatial corrections on opposite sides of the angular registration.
