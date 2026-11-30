@@ -251,3 +251,5 @@
 - [R189：整条真实非线性分支与实际Newton段的比较](results/R189-nonlinear-comparison-with-the-entire-signed-newton-trial-segment.md)：保完整变系数/端mean/Robin及同选高，实际E误差<4.966e−9t、独立mean<3.078e−9t、whole弱root<1.505e−8t；加trial总根位移<1.604e−8t，强门仍待。
 
 - [R190：真实旋转场通量与完整腰主振幅](results/R190-on-shell-rotational-flux-and-principal-waist-amplitude.md)：div(wṼ−w̃V)=0穿过真K0 turn；δN本征银行通量同权r⁴√−K|η|⁻³，真实单图返回的振幅绝对值=(Φ′)²。只定主幅值，不定Maslov/余项或多图全逆。
+
+- [R177：完整复圆盘自然频率接收的实际结果](results/R177-complete-unit-disk-natural-reception-and-still-false-local-gate.md)：46375852718/1三target全收，6058B canonical独立重哈；节点幂半径4.554387e−76，但finite77.317404711/whole86.284148259仍false，R187/R188换费后45.302240630仍未过5.5。

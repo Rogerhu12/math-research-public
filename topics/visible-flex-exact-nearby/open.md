@@ -164,7 +164,7 @@ R175两末端全收：正unscaled<3.63e−14；负旧trial source lower>.0022863
 
 R151/R159真实(1−t)残差支与两pin局部族已成，R178去旧端A3退出。R185仅原s=0进一步消去末端退出，真Z<5.69e−10<9e−10；仅body≤8e−4、cutγA0≤1e−9/128两门和t1未付。原s>0桥不自动继承新g_b源界。R184真Newton trial三强值小、Jerr<1.906340e−9/Eerr<3.812679e−9，真强下界0，不能代实际支通过。R186物理trial γ<6.123536732e−12/Z<2.532988730e−13全收，真tangent四区间含0；新真实cap源<4.570438e−14|1−t|，连未知linear/quad/mean/真实outer已用于R185。R189全非线性误差E<4.966e−9t、真总弱root<1.604e−8t；新四adjoint首次发，whole cut/体仍待。
 
-ASQ28原完整whole1.1994e259/false保。R188原两high全部Laurent leakage分账，真实right和∞共<2.633882607，finite须另付。R177 unitdisk46375852718/1同927×4192/8192/2240/2048原序运行，15.50有限费若<5.19356，换R187全支撑8.553825足过5.5；实际结果未收。R182 physical≥896费4.028027、R187余项8.553825只用于对应preJ源，完整mean/positive/nonlocal及matched Schur仍另付。
+ASQ28原完整whole1.1994e259/false保。R188原两high全部Laurent leakage分账，真实right和∞共<2.633882607，finite须另付。R177 unitdisk46375852718/1全收，finite77.317404711/whole86.284148259 false；R187/R188换费45.302240630仍false，继续新joint有限接收。R182 physical≥896费4.028027、R187余项8.553825只用于对应preJ源，完整mean/positive/nonlocal及matched Schur仍另付。
 
 平极路线R152形式mean、R153三阶metric设计、R157principal真四周期、R160整圈subprincipal、R163真c1=0已付。R167/R173 d4真全频非线性极帽及物理cubic极端，R176任意小Hs单incoming真全mixed上半球/固定metric/两mean/C²嵌入已付。R180真两polar holonomy已消两bank匹配后剩余腰mean；非零bank、静开片和有限可见族仍待。R172只证d4静参考D<4.24/reach≥.185。R181精确radial gauge排除q和预补k作为两个独立主散射分支控制，原分尾阶三阶设计仍有效。R190真on-shell无1/K通量给单图|a|=(Φ′)^2，不授Maslov或多图全逆。其他RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
 

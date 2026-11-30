@@ -29,3 +29,5 @@
 - 2026-11-30 08:50:51 UTC，Astra-exact-e4c2051d-20261130：R189独立核原R171 actual DC≤2.1e−19并补入明确出处，原trial scalar .031*4.338e−16合成1.36578e−17<1.4e−17；11项实际非线性Taylor/J/energy/mean/low-high及whole root有理核均过。整段own selected height合法、全chord变化不冻结。课题外新增.github/workflows/visible-exact-selected-nonlinear-cut-adjoint.yml，完整四真cut adjoint新target，核raw复系数转置D、真实跳/两端/mean、完整原signed源矩、dyadic cubic及全部参数幂、unknown averaged生成元和full角二阶；仅四观测不授全部cut/体门。
 
 - 2026-11-30 08:53:49 UTC，Astra-exact-e4c2051d-20261130：R190主逐式核dY=Ω×dF的三分量兼容、真实S对称与无1/K的双线性守恒；由δII和Ωθ独立推两bankη^-3通量，交项实部严格消去，真incoming packet变元得|a|=(Φ′)^2。仅实际on-shell/单canonical graph局部，off-shell及多图干涉不借此授逆；极点真regular保证端flux0。
+
+- 2026-11-30 08:58:10 UTC，Astra-exact-e4c2051d-20261130：R177完整run46375852718/1 job141703060017 success，原whole6058B SHA72d327ac…主纯JS独立重哈，三目标/全927×4192/8192/2240/2048双向及原G_k次序齐；carrier两进程0返回，原high whole5192B/全log双SHA已收，0旧science重跑。finite radius4.554387e−76但low77.317404711，原gainwhole86.284148259/false；新R187/R188有理换费45.302240630/仍false，不能把上界当true lower或奇异。转实际physical projected/联合signed有限接收，不重复旧矩阵。
