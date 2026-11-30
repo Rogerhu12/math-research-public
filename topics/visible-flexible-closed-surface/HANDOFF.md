@@ -30,6 +30,6 @@ root同g真Boehm升16/48/6得42cdd0ad，加入新点后峰5.4919775e−6；旧�
 
 13:07–13:14主机不可用，/tmp及/home重置；workspace源码和真实字段完整保留。R399正式稿已按§8成功存7b5ab59f；R400 API候选045cdd0更新ref返回GraphQL未知错误，读回main确认未发布，改本次正常Git保存。13:14重建两仓partial/cone/sparse-index（private899B），并完成新的双literal pull；旧本地89b91fc6已由同正式稿保全。
 
-最新根直接读的双partial/sparse clone+literal pull：**13:28:24 UTC publicbff6a79853efdb9bc81cf694ec2fdbbbafdcff40，privateed3cbf0001fa2e9a8aba6bc9ceec8f60bb4d00dd**；两仓pull均正常退出且三README逐blob核不变后才允许单独推送，任一失败即退出。精确私QUEUE仍本会话进行中。下次最迟**14:28 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
+最新根直接读的双partial/sparse clone+literal pull：**13:28:53 UTC public3e7f970ce425d7500ca55d59b1822518e5449bc3，privatedc584476f8db2261142d8d9caf08f040cf7a8e8d**；两仓pull均正常退出且三README逐blob核不变后才允许单独推送，任一失败即退出。精确私QUEUE仍本会话进行中。下次最迟**14:28 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异；先pull再推，非快进立刻pull --rebase再推至成功。令牌只瞬时命令。H<10KB、md<100KB、topic<200MB，不写根LOG；§15可再生数组/mesh/完整证/Actions输出不入Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存回执已7ac1c25c删除。新代理遵§16。继续实际任务。
