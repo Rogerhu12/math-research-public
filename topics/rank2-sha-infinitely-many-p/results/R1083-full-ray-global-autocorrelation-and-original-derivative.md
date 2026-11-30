@@ -27,3 +27,8 @@ At the residue field k=F_p (or any inert unramified coefficient residue field) p
 ## Prior proved inputs and scope
 
 The preceding result is [the full physical Chow–Heegner comparison](R1083-fixed-good-cm-global-chow-heegner-comparison.md). Its fixed nonzero inactive-value hypothesis is retained throughout. The [Hodge normalization](R1083-cm-ray-research-prime-hodge-normalization.md) gives saturation before adding the p-primary character field. The tensor proof does not identify square-root signs at different orders and does not replace the integral group ring by separate rational idempotents.
+
+
+## Fixed nonzero input resolved (2026-11-30)
+
+The hypothesis that the original inactive CM value is nonzero is now proved by [Chen's exact critical polynomial on the full original j-fiber](R1083-fixed-minus16-cm-nonzero-critical-polynomial.md). No primitivity or nonvanishing of the moving Heegner first derivative follows from this fixed input.

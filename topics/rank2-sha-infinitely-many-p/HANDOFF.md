@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21、00:25、00:28实际命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 dba431b79062eca0a8c7bd8d911b56811a48229e；私库 c75abde8704e962e90f448d799a871920f1ad064；2026-11-30 00:29:37 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 f22a1bbd090b615ba61b391012196c249b9b1524；私库 d0c49f095fe0bd73ef546986f4893790db339df9；2026-11-30 00:33:52 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：已封闭的多来源入口
 
@@ -35,11 +35,11 @@ API读取（非pull）：公开 dba431b79062eca0a8c7bd8d911b56811a48229e；私�
 ## R1083：全局Chow–Heegner比较与固定CM常数
 
 [全局比较](results/R1083-fixed-good-cm-global-chow-heegner-comparison.md)、[全ray自相关](results/R1083-full-ray-global-autocorrelation-and-original-derivative.md)已发表：以固定zB≠0为明确前提，真未平均点满足Xmid,ρ=(q+1)UρHρ、Xend,ρ=a_qUρHρ，Uρ全研究p单位。真Hodge自相关W∈Zp[C]×及tensor恒等式保原低阶；未给原Heegner first derivative非零。
-central新找到Chen arXiv:1412.2827 Def1.5、§5 Table2可排固定disc−16 CM点为f389零点，根正核全部j纤维与真实旗。另在做原双theta全η的unsquared Whittaker/Shimizu比较，必须付全局同号和真old两图；不以平方猜线性相位。所有原own-q深度零、旧Darmon二阶/第四jet已登记，禁止重做。
+Chen arXiv:1412.2827 Def1.5、§5 Table2已由根核清：固定disc−16的全部j纤维无f389零点，原zB非零已付。另在做原双theta全η的unsquared Whittaker/Shimizu比较，必须付全局同号和真old两图；不以平方猜线性相位。所有原own-q深度零、旧Darmon二阶/第四jet已登记，禁止重做。
 
 ## 计算与下个动作
 
-固定CM Arb源SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20。00:20:33全15库五状态全分页，13runs/16未完jobs、0错；仅启动run46328398479/job141552352658，源commit1e670860bd618aa2582b5b3e795a36e24cf44c13。00:22:18数学步返回“No strict positive lower bound”，**无数值证书**，非超时；没有重跑。根排查Horner球包络传播，同时优先核Chen精确文献。输出仅Actions，不入git。
+固定CM Arb源SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20。00:20:33全15库五状态全分页，13runs/16未完jobs、0错；仅启动run46328398479/job141552352658，源commit1e670860bd618aa2582b5b3e795a36e24cf44c13。00:22:18数学步返回“No strict positive lower bound”，**无数值证书**，非超时；没有重跑。Chen精确文献现已独立付zB非零；该数值失败不影响证明，不原样重跑。输出仅Actions，不入git。
 v22 run46267290603/job141360000052于19:15:07 timeout，2255商链/306边界、B160/306，未过终门，禁原样重跑。
 下一步持续审并发表上述完成条目；真正未付仍是原二阶/首导的非零或新的全Sha控制。执行端恢复即两实际pull、只看README差异、记新读点；未完成不收尾。
 
@@ -48,3 +48,6 @@ v22 run46267290603/job141360000052于19:15:07 timeout，2255商链/306边界、B
 
 
 [R1081：秩零伴槽保原二阶矩的全部p幂精度](results/R1081-rank-zero-companion-native-second-moment.md)：保原E与固定B的完整模符号，P_E#P_B=q c_Ec_B[64]Θ_EΘ_B#；混合整数J≡2D_ED_B aug(Θ_B)S₂(E) modp^b，外因全p单位。双Gauss相位消去，q³恢复真有号整数；有限实正表达式的同余不证明J非零modp^b。
+
+
+[固定CM非零](results/R1083-fixed-minus16-cm-nonzero-critical-polynomial.md)：根直接核Chen Def1.5、§5 Table2的精确H₋₁₉²F₆₀不可约分解，排整个原disc−16有理j纤维，故zB≠0、rB∈Q×。原比较和tensor的固定前提现已付清，未给原首导非零。Arb作业失败没有被用作证据。

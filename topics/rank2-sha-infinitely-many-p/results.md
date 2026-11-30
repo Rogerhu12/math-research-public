@@ -227,3 +227,6 @@
 
 
 **R1081：秩零伴槽保原二阶矩的全部p幂精度已证明**：保原E与固定B的完整模符号，P_E#P_B=q c_Ec_B[64]Θ_EΘ_B#；混合整数J≡2D_ED_B aug(Θ_B)S₂(E) modp^b，外因全p单位。双Gauss相位消去，q³恢复真有号整数；有限实正表达式的同余不证明J非零modp^b。 [完整证明](results/R1081-rank-zero-companion-native-second-moment.md)。
+
+
+**R1083：原固定判别式−16的CM值严格非零已证明**：Chen精确临界多项式为H₋₁₉²F₆₀，F₆₀不可约；原商B/〈1/2〉的有理j具有CM判别式−16，整个389标记纤维均非零。因此原zB=i(17+10i)rB有rB∈Q×，清除全局比较和tensor恒等式的固定非零前提；原Heegner首导本原仍未证明。 [完整证明](results/R1083-fixed-minus16-cm-nonzero-critical-polynomial.md)。
