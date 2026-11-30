@@ -294,3 +294,49 @@ def solve_direction(gs, obs, c, regularization, hot, iterations):
     R.emit('no-accepted-contact-direction-returning-actual-newton',
            metric_rows=len(contacts.metric), curvature_rows=len(contacts.walls))
     return newton
+
+
+def fixture():
+    """Check the new differential on actual nonzero fields in every chart."""
+    s = B.Space(12, 5, 2)
+    g = S.OriginalGrid(s, 9, 27, 4, .31, 'physical-differential-fixture')
+    rng = np.random.default_rng(4271202)
+    c = rng.normal(size=s.shape)*.00002
+    contacts = Contacts([g], c, 2.695)
+    metric_errors, curvature_errors = [], []
+    for j in range(6):
+        ids = [(abs(x-.37), k) for k, (jj, x) in enumerate(g.labels) if jj == j]
+        ix = min(ids)[1]
+        for ih in (0, len(g.h)-1):
+            at = (ih, ix, (5*j+3*ih) % len(g.u))
+            six = actual_six(g, c, at)
+            values, directions = principal(six)
+            for k in range(2):
+                sign = 1. if values[k] >= 0 else -1.
+                cov, value, pq = curvature_covectors(six, directions[:, k], sign)
+                row = coefficient_row(g, at, cov)
+                curvature_errors.append(contacts.check(g, at, row,
+                    lambda q: curvature_functional(q, pq, sign)))
+            A = reference_metric(six, g, at)[0]
+            values, directions = np.linalg.eigh(A)
+            for k in range(2):
+                sign = 1. if values[k] >= 0 else -1.
+                w = directions[:, k]
+                cov, value = metric_covectors(six, g, at, w, sign)
+                row = coefficient_row(g, at, cov)
+                metric_errors.append(contacts.check(g, at, row,
+                    lambda q: sign*float(w@reference_metric(q, g, at)[0]@w)))
+    R.emit('actual-six-chart-contact-fixture', charts=6, phases=2,
+           metric_functionals=len(metric_errors),
+           curvature_functionals=len(curvature_errors),
+           maximum_metric_error=max(metric_errors),
+           maximum_curvature_error=max(curvature_errors),
+           parent='original-complete-cooriented-13b',
+           whole_continuous_proof=False)
+
+
+if __name__ == '__main__':
+    import sys
+    if '--fixture' not in sys.argv:
+        raise ValueError('Use the complete parent-selecting driver, or --fixture --out PATH.')
+    fixture()
