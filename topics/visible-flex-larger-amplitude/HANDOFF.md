@@ -106,7 +106,7 @@ root于2026-11-30T13:29:52.263423+00:00在公共Actions临时partial sparse clon
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull bdbc98f1cd2951a16b5a250415201bc413d6d5a2
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull ff59b633e065ff95e0c974ac4386578f786f31d6
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 5a65fed13ab5eea4f5f81094f5a39c30124b151e
-<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 5f6f2cad7f41107bb0f5e3945796b6cb9a624918
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull d64af0586e062446eb609f640d419fce2a64dc52
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull 8203bf829b303f51d94c5ee859fcb50a0348c97c
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 4e075335d4190f54c61238ddcb314e555f72e3f1
+<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 998878f233066c5396137221f60a94b2983c5c73
