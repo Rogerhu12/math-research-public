@@ -104,7 +104,6 @@ root于2026-11-30T15:11:22.186106+00:00在公共Actions临时partial sparse clon
 
 <!--run150-r1165-temporal-block-joint-cartesian-->150 [实测](notes/run150-r1165-temporal-block-joint-cartesian-46444205787-1.json) 双README真pull f9028eda6851864a79ec5771acc9b12a9fc75cbb
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 6ff60485036c58213f102bc4b37e5f8ea4fe6d01
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 2d557d09af4a2515b460c79c4d43bcd807657177
 
 - **R1189。** 同R1165 g真硬站的空间环有两个真实渐近过零，局部Gauss–Codazzi+Cauchy与全SE(3)六返回付完整正宽环三行；同一输出续完整外肩/turn保G/M与六jet。内双盘功能匹配、外余径行、宏.1D管和全时电影仍未付。
 
@@ -113,3 +112,4 @@ root于2026-11-30T15:11:22.186106+00:00在公共Actions临时partial sparse clon
 - **R1192。** R1190原终负Gauss量<1.34而原g为(1.83,1.972)，纯重标不能趋零（无ppm下界）。真实固定有限高频轴势+原面积根在全相.94管/帽/握/held/逐点det下，终负量可跨[1.34,2.06]并取原值，正量由GB同配。全时曲率分布/全trace-free metric仍未付；未指定数值m。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull cf866288a86e1a157174ca437119f160780d56e6
 <!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 503573f818ed186cd0b3898b3f50a3def7cea09a
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 85fe8283e9bc0fe03a7464a353a37d8de394c745
