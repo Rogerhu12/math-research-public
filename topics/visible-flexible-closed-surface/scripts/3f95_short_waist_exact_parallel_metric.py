@@ -45,8 +45,11 @@ class Outer(P.Outer):
                          x*((sine/(2*speed)) @ self.weights),
                          -x*((sine**2/(4*speed**3)) @ self.weights)))
 
+    def coefficients(self, j, t):
+        return P.coefs(self, j, t)
+
     def parameters(self, j, t):
-        r, z, a, b, c = P.coefs(self, j, t)
+        r, z, a, b, c = self.coefficients(j, t)
         raw = self.ref._data(j,t)
         rr, bb, cc = [np.stack(raw[i::4]) for i in (0,2,3)]
         g = multiply(rr,rr) + (.5*self.eps**2)*(64*multiply(bb,bb)+9*multiply(cc,cc))
@@ -59,7 +62,7 @@ class Outer(P.Outer):
     def coordinates(self, m, avg, goals):
         turns = np.floor((goals+PERIOD/2)/PERIOD)
         local = goals-turns*PERIOD
-        x = local.copy()
+        x = local.astype(np.result_type(local, m), copy=True)
         for _ in range(6):
             integ = self.integral(m, x)[0]
             speed = np.sqrt(1+m*np.sin(3*x)**2)
