@@ -197,3 +197,10 @@
 - 真圆均值误差与增广零消公共积分，U²−1乘积公式统一付全部实/有限正质量，得ℓ¹>c_dlogp；两支整数筛子给每个l分别≫logp条l-primary满阶Norm角色。
 - R1465已推7a4cea48；H前态完整归档。继续指定harmonic、原e/K₄与实际Ω/Cartier像，未把增长谱或分裂密度代原完幂排除，全文纸证，全部OPEN。
 - 本push规则：2026-11-30 05:29:52 UTC真实pull main 0217e0979df592ffddd68883004427d60ce60310；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 05:33 UTC — Astra-serre-24b8836b-20261126：双谐平移临界两项自动性的范围
+
+- 真双Teich权、两张量映射、首指标与全部整低项核清；v²z⁻²的e层绝对式由原Ψ和六挠分布已付，Lagrange端项至多一重p分母。
+- v²N(z)⁻¹两层准确为4e²F^p/4e²F，回读R1441完整B^p=D与BV=X^p后锁pth伴随；晚层不单列作F0，未限缩更深未查层。
+- R1466已推d152ae96；单独存notes以免重走，继续原Norm指定权、真Cartier像及Ω中心极部。全文纸证，无新数学程序，全部OPEN。
+- 本push规则：2026-11-30 05:36:12 UTC真实pull main ea2a6b85907f8c9669b810d729500fd9c830e905；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：0217e0979df592ffddd68883004427d60ce60310**（2026-11-30 05:29:52 UTC；真实pull后两README差异为空）。最后成功真实pull为 **0217e0979df592ffddd68883004427d60ce60310，2026-11-30 05:29:52 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：ea2a6b85907f8c9669b810d729500fd9c830e905**（2026-11-30 05:36:12 UTC；真实pull后两README差异为空）。最后成功真实pull为 **ea2a6b85907f8c9669b810d729500fd9c830e905，2026-11-30 05:36:12 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI现为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone。04:26环境更换失去旧副本，04:30重建部分clone并真实pull；旧R1405已发布，旧rebase完成与否未冒称，详log。root独占main，终端可用必git；非FF立即rebase重推、绝不force。数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -19,6 +19,8 @@ H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Rel
 [R1463](results/R1463-original-harmonic-quadratic-translation-and-two-supersingular-layers.md)把L_b[F_Q]=4Q(b)[Ψ_p/c_p]付到全部Fp二次型。非Norm v²/v^(2p)分Fp基用真整数幂，常数只降K₀，PID和全部素位赋值锁−4[c_p]；全P+V在每个同Z位消失。中心harmonic像或0或真实维2，非零时给p²全分裂，和非零Norm中心独立。外/内W张量的真首层I_−=e−2p、I_+=e−2（2I_−>e）由原B^(p−3)D^(p−3)X及B^(p−1)D^(p−5)X在P减T=(0,1)的差检测，系数均−4e。未认定指定A至少一层非零，也不把两层零代全球像零。
 
 R1460–62同原Ψ/c_p的Norm一次/平方平移已付；全部P+V在同Z为零，中心β_P C^(3)_−1、β₂C_−2及真实高槽/全部零支保。平方盘值N(b)Λ，Λ=−2H₁；β₂C_−2=−6nH₁，N(b)=3n。R1454正Weilδ锁H₁=C^(3)_−1/(2δ)、H₂=13C_−2/(9δ²)。R1457给2^16·3^9当地pth及真实p³、条件p⁴全split。固定r1札记在特征零Σh_js_i=0，只封一次列，不消SX平方列。全部精确常数/τ0/β0及source沿前态。
+
+双权临界札记已付：v²z⁻²的绝对e层本由原Ψ/T₆给；v²N(z)⁻¹早晚4e²F^p/4e²F为同一pth伴随，不再当新门，更深层仍开。
 
 一般D/U及n/B无界，四固定M_d不代表全部E。R1433只排c12=0、R1434仅下界、R1435混合a1⇒τ0、R1436全Zsplit尚无违例素因子。R1448原Qc与P的范数分开、h=3nν及两高行全部常数保。R1452真6p/σ_L与κ形变(κJ+3κ²S)∧W=0的S非恒定，但W0/S∥W/κ0仍开。R1441–45的B、全六位迹、固定L_d及最高κ^(2r)恒消保；固定m高权不外推增长m。全部公式/source/run/hash沿前态和open。
 
@@ -50,4 +52,4 @@ R1453原h_ℓ=log(F_(Sℓ)/F_s)的piecewise纯行，c(q)=(p−1)Tr(e_Ce_Tπ(n_�
 
 O2/O3原Gaussian mask、五域辛模2pg/carry沿open；h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。R1375六点迹非挠、R1377只排有界关系；full47八CM/4513 whole盘/41–47窗不重跑。O5 R907 artifact404不据摘要重造；O6仍须导子无关q<p²/4、ε(q)=−1且a_q≠0。K₂/K₈、3511/1093、p1019及全部未定零支保；撤回的JKP/Zhang立方CM排支不恢复。
 
-R1465已推7a4cea48，R1466随本提交；前篇commit见log。root续R1447真实Frob双标量及原Norm谱后续；O1续原短范数/三臂同谱与双原标记Hermite；O2续真正harmonic高槽和零支，双权pth伴随自动不另算障碍；global续Ω补偿后的真实未加权行，先付PF.21非齐次缺陷。O0–O6全OPEN，继续不等阶段回复。
+R1466已推d152ae96，双平移临界札记随本提交；前篇commit见log。root续R1447真实Frob双标量及原Norm谱后续；O1续原短范数/三臂同谱与双原标记Hermite；O2续真正harmonic高槽和零支，双权pth伴随自动不另算障碍；global续Ω补偿后的真实未加权行，先付PF.21非齐次缺陷。O0–O6全OPEN，继续不等阶段回复。
