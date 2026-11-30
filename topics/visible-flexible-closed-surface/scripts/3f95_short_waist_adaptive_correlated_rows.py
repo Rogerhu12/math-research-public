@@ -11,13 +11,15 @@ S,T,I=C.S,C.T,C.I
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('field',type=Path);p.add_argument('reference',type=Path)
-    p.add_argument('--parent-receipt',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
+    p.add_argument('--parent',type=Path);p.add_argument('--parent-receipt',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
     p.add_argument('--rad',type=int,default=1024);p.add_argument('--angles',type=int,nargs='+',default=[384,512,768,1024,1536,2048,2048])
     p.add_argument('--arc',type=int,default=65536);o=p.parse_args();ref=T.Coeff(o.reference,o.arc);c=T.Coeff(o.field,o.arc)
     for z in (ref,c):C.exact_at(z.arc)
     pp=json.loads(o.parent_receipt.read_text());script_sha=hashlib.sha256(Path(C.__file__).read_bytes()).hexdigest()
-    if (pp['field'],pp['reference'],pp['archive'],pp['source'])!=(ref.sha,ref.sha,hashlib.sha256(o.reference.read_bytes()).hexdigest(),script_sha):
-        raise ValueError('the strict true parent point must be on the identical stored reference position')
+    parent=o.parent if o.parent is not None else o.reference
+    parent_coefficient=hashlib.sha256(np.load(parent)['c'].tobytes()).hexdigest()
+    if (pp['field'],pp['reference'],pp['archive'],pp['source'])!=(parent_coefficient,ref.sha,hashlib.sha256(parent.read_bytes()).hexdigest(),script_sha):
+        raise ValueError('the strict true point must match the actual parent position and its separately frozen reference')
     raw=np.load(o.reference);m=len(ref.ks);coef=raw['c'].reshape(ref.n+ref.mult-2,2*m+1,3)
     if np.any(coef[:,:m+1,1]!=0) or np.any(coef[:,m+1:][:,:,[0,2]]!=0):raise ValueError('reflection of full reference')
     goal=float(np.nextafter(pp['lower'],-np.inf));assert goal>0
@@ -59,7 +61,7 @@ def main():
         if not unpaid:pending=[];break
         pending=[(a,b,ll,hh) for a,b,l,h,v in unpaid for ll,hh in [(l,(l+h)/2),((l+h)/2,h)]]
     report=dict(field=c.sha,reference=ref.sha,archive=hashlib.sha256(o.field.read_bytes()).hexdigest(),
-         reference_archive=pp['archive'],parent_true_lower=pp['lower'],strict_goal=goal,whole=not pending,
+         reference_archive=hashlib.sha256(o.reference.read_bytes()).hexdigest(),parent=parent_coefficient,parent_archive=pp['archive'],parent_true_lower=pp['lower'],strict_goal=goal,whole=not pending,
          upper=(paid_upper if not pending else history[-1]['upper']),lower=whole_low,history=history,
          final_unpaid_original_rows=0 if not pending else len(unpaid),
          actual_unpaid=[] if not pending else [[a,b,str(l),str(h),v] for a,b,l,h,v in unpaid])
