@@ -87,7 +87,7 @@ class Run:
         return TOPIC+'/HANDOFF.md'
 
     def commit(self,paths,message):
-        self.git(self.pub,'add',*paths)
+        self.git(self.pub,'add','--sparse','--',*paths)
         if self.git(self.pub,'diff','--cached','--quiet',check=False).returncode==0:return
         self.git(self.pub,'commit','--quiet','-m',message)
         while True:
@@ -96,7 +96,7 @@ class Run:
                 emit('actual-small-result-pushed',commit=self.git(self.pub,'rev-parse','HEAD').stdout.strip());return
             self.git(self.pub,'pull','--quiet','--rebase','origin','main')
             rule_path=self.handoff()
-            self.git(self.pub,'add',rule_path)
+            self.git(self.pub,'add','--sparse','--',rule_path)
             self.git(self.pub,'commit','--amend','--no-edit','--quiet')
 
     def refresh(self):
