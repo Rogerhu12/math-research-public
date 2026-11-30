@@ -1,0 +1,94 @@
+name: Held10 actual third angular level of the frozen regular closed threefold surface
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-m3-r145-fixed40-return.yml
+concurrency:
+  group: held10-605683e0-m3-r145-fixed40-return
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  estimate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: d8e92e3c2227eb456e8e38751a6852fc1807021c
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical runtime and check project rules
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$RULES_READ"
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/rules-worktree" HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules-worktree" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules-worktree" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules-worktree" rev-parse HEAD > "$RUNNER_TEMP/pure3-rule-heads.txt"
+      - name: Retrieve the two full predecessor archives directly by immutable ID
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+            for(const [id,run,folder] of [[15379291058,46420741471,'preceding32'],[15387441158,46431290166,'current40']]){
+              const key={...context.repo,artifact_id:id};
+              const {data:meta}=await github.rest.actions.getArtifact(key);
+              if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
+              const {data}=await github.rest.actions.downloadArtifact({...key,archive_format:'zip'});
+              const bytes=Buffer.from(data),sha=crypto.createHash('sha256').update(bytes).digest('hex');
+              if(meta.digest!=='sha256:'+sha)throw Error('Different original ZIP');
+              const up=path.join(process.env.RUNNER_TEMP,folder),zip=up+'.zip';
+              fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
+              console.log(id,run,sha);
+            }
+      - name: Read the actual converged 32 and 40 free-mode returns, including all final original gates
+        run: |
+          t="$RUNNER_TEMP"
+          mkdir "$t/cert"
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          temp=Path(os.environ['RUNNER_TEMP']);rows=[]
+          for M,folder in [(32,'preceding32'),(40,'current40')]:
+              file,=(temp/folder).rglob('run.json');p=file.parent
+              rec=json.loads(file.read_bytes());out=json.loads((p/'return.json').read_bytes())
+              assert out['finite_fixed_joint_pass'] and rec['solver_success'] and rec['modes']==M
+              assert all(hashlib.sha256((p/k).read_bytes()).hexdigest()==v for k,v in out['sha256'].items())
+              assert out['frozen_profile']['delta']==.06906940543198851 and rec['fixed_metric_refinement']
+              row=dict(modes=M,raw=out['raw'],G=out['true_fixed_G'],RMS=out['rms'],sampled_operator=out['refined_sampled_operator'],
+                  physical=out['sha256']['physical.npz'],nodes=rec['raw_return']['nodes'],angular=rec['angular'],
+                  actual_bc=rec['actual_outer_checks'][-1]['actual_bc'],physical_bc=rec['prefix_audit']['physical_bc_max'],
+                  metric_l1=rec['prefix_audit']['metric_l1'],true_seam=out['seam']['nonmean_first_mismatch'],
+                  cap_audit=out['cap_audit'],higher_level_frozen_metric=out['frozen_profile'],baseline=out['baseline_sampled_operator'])
+              rows.append(row)
+              print(json.dumps({k:v for k,v in row.items() if k not in ['higher_level_frozen_metric','cap_audit']}),flush=True)
+              print(json.dumps(dict(full_angular_Darboux=out['cap_audit']['full_Darboux'])),flush=True)
+          assert rows[0]['higher_level_frozen_metric']==rows[1]['higher_level_frozen_metric']
+          (temp/'cert/return.json').write_text(json.dumps(rows,indent=2)+'\n')
+          PY
+          git -C "$t/rules-worktree" pull --rebase origin main
+          git -C "$t/rules-worktree" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$t/rules-worktree" rev-parse HEAD >> "$t/pure3-rule-heads.txt"
+          cp "$t/pure3-rule-heads.txt" "$t/cert/rules-read-heads.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-same-regular-metric-actual-32-40-return-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cert
+          retention-days: 7
