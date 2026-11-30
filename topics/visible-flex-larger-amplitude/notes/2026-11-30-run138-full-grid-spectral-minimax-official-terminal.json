@@ -1,0 +1,81 @@
+{
+  "schema": "Run138-official-terminal",
+  "source": "984eff5e0a4812fd23eb23845e96b55032a305db",
+  "run": 46359284378,
+  "attempt": 1,
+  "job": 141650536700,
+  "status": "completed",
+  "conclusion": "failure",
+  "job_started_at": "2026-11-30T05:23:43Z",
+  "job_completed_at": "2026-11-30T05:49:38Z",
+  "science_process": {
+    "original_line": 231,
+    "original_utc": "2026-11-30T05:24:07.0547355Z",
+    "pid": 2774,
+    "run": "46359284378"
+  },
+  "host_return": {
+    "original_line": 467,
+    "original_utc": "2026-11-30T05:49:36.6905273Z",
+    "continuous_gram": null,
+    "last_published_read": "6022794f40233d95f82dd8ed94d8637c21c65c9f",
+    "last_successful_rules_read": "6022794f40233d95f82dd8ed94d8637c21c65c9f",
+    "pid": 2774,
+    "science_returncode": 1,
+    "selected": null,
+    "stopped_for_rule_change": false
+  },
+  "rule_read": {
+    "original_line": 222,
+    "original_utc": "2026-11-30T05:24:02.4261355Z",
+    "changed": [],
+    "current_readme_blobs": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/visible-flex-larger-amplitude/README.md": "bff8aea253a9e6a7a4fac28d810ac454c5499fec"
+    },
+    "head": "6022794f40233d95f82dd8ed94d8637c21c65c9f",
+    "previous_read": "34fa01c88e1770158e4748a2ab571b59ec32cd21",
+    "utc": "2026-11-30T05:24:02Z"
+  },
+  "source_binding": {
+    "bytes": 10398,
+    "sha256": "dedc5daac295bffb67954c34c7ce99c109c071316c0346b791a1a2668fa19e23"
+  },
+  "physical_input": {
+    "original_line": 445,
+    "original_utc": "2026-11-30T05:49:36.6195815Z",
+    "actual": {
+      "physical": "b33e9dcb1124cc98600036aac4940bc466b8542e51870bbfdb39110f0a6d9e63",
+      "background": "9a75c90d23f151f1676b9ffea12a6da62874b24b03757b6dbed6b7182141038b",
+      "target": "2d9f977409cb05cb7c4e91ac0dccdb6b7476e13b1af783653e4e46ea27c2938c",
+      "chart": "758295b6c54cf30c531eb2c1daca3bb446fea4c6d0c64235cce1af59be5faea1"
+    },
+    "expected": {
+      "physical": "7901ae16a7b63d52c26d195f2170e2e0ce113fb12e4c5fbaf6a4f5f5945941ff",
+      "background": "97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad",
+      "target": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
+      "chart": "f8343af37d7f06d93abc1cd79de263a1a2ba47d225f155ae220bb6f9d6974c23"
+    },
+    "original_run": 46348673087,
+    "original_source": "08da3184f0dbbeab30044e039dd610e0d2f056dc"
+  },
+  "returned": {
+    "production_parent_reconstructions": 1,
+    "full_grid_separations": 0,
+    "minimax_lines": 0,
+    "accepted_children": 0,
+    "whole_geometry_children": 0,
+    "final_whole_gram_proofs": 0
+  },
+  "conclusion_scope": "Original producer ran and returned a material parent. Its four required identities differed from the recorded Run137 field. The solver raised ArithmeticError before minimax separation. This run supplies no measurement of the minimax solver or of a gradient at the intended parent. The four hashes alone do not measure a numerical difference in Cartesian position or target metric.",
+  "error": [
+    466,
+    "2026-11-30T05:49:36.6226932Z ArithmeticError: Reconstructed position is a different marked physical parent: {'physical': 'b33e9dcb1124cc98600036aac4940bc466b8542e51870bbfdb39110f0a6d9e63', 'background': '9a75c90d23f151f1676b9ffea12a6da62874b24b03757b6dbed6b7182141038b', 'target': '2d9f977409cb05cb7c4e91ac0dccdb6b7476e13b1af783653e4e46ea27c2938c', 'chart': '758295b6c54cf30c531eb2c1daca3bb446fea4c6d0c64235cce1af59be5faea1'}"
+  ],
+  "original_full_job_log": {
+    "bytes": 89809,
+    "sha256": "392d1af9b7a29c81383d57c24ebdd2bb5e588045415bd5ead995870937413c50",
+    "git_blob_sha": "17a23e05bd5088150cd1c9b2d222fc7ca9ed8e0f",
+    "lines": 490
+  }
+}

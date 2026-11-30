@@ -257,3 +257,5 @@
 - [R1124](R1124-the-noncircular-lip-forces-a-singular-displacement-cost-and-a-prebent-cap-pays-its-true-interface.md): 非圆真唇的非线性奇异位移成本；真实预弯大握端全rim双领三Gram，尚欠完整mixed return。
 
 - [R1122](R1122-the-original-marked-pair-imposes-a-physical-step-and-a-rank-six-quadratic-constraint.md): 原137实际材料pair的必要物理步量、rank6全非线性二次约束和真实Sobolev必要范数。
+
+- [Run138原终态](../notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json)：原父身份不同，谱算法前exit1；未访问不冒无下降。

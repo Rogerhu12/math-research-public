@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T05:51:30.736451+00:00在公共Actions临时partial sparse clone真实git pull --rebase至48f518db4d45544f3a0dcccd19e6031eaab6b81d，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T06:03:51.585825+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b20dc25077e3ed0a73e95a48081998a7c5b6b932，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -44,6 +44,6 @@ root于2026-11-30T05:51:30.736451+00:00在公共Actions临时partial sparse clon
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull 07f6f6d2a8a19a9e762360dfc676ceab94282fd9
 <!--run137-original-rule-reads--> Run137 46348673087/1 双README实读 2026-11-30T03:42:15Z@65f70c644c116a5869cd6c54b21a12991a214de3 2026-11-30T04:22:24Z@4255fd4a4ba26feb1a841b6aab915d6485ebc73f
 
-- **138实跑。** source984eff5e0a4812fd23eb23845e96b55032a305db/run46359284378/1/job141650536700，05:23:43Z原任务起、05:24:01Z科学步in_progress；真实PID/退出待返。完整5网双谱分离+全实正负α，原fda33/f834/同物理7901父、96/M20/M40→192/M80；4+4步、8交换×24割/步、5整几何/步、260min全保。R1120给精确数学范围，浮点有限割非连续全域证书。
+- **138已终。** 原source984eff5e0a4812fd23eb23845e96b55032a305db/run46359284378/1/job141650536700，science2774于05:24:07.0547355–05:49:36.6905273Z实跑exit1，官方05:49:38Z failure。重建物理b33e/背景9a75/目标2d9/图758并非指定7901/97d/fda/f834，原身份门在谱算法前抛错；0谱分离/0步长/0新几何，不是算法无下降。完整身份/源参/原pull见[终态](notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json)。修复以独立139续原4+4步、8×24割/步、5整几何/步、260min，原未访问预算不缩。
 <!--run138-original-rule-reads--> Run138 46359284378/1 双README实读 2026-11-30T05:24:02Z@6022794f40233d95f82dd8ed94d8637c21c65c9f
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 08349815605a89dbc3c527688720fb118ce7285d
