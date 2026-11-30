@@ -22,7 +22,7 @@ class Chart:
             if csha!=str(z["chart_coefficient"]):raise ValueError("Different chart coefficients")
         bound=max(sum((abs(Q.from_float(float(v))) for v in row),Q(0)) for row in b)
         if not bound<1:raise ArithmeticError("Global material Jacobian positivity was not established")
-        self.n=n;self.m=m
+        self.n=n;self.m=m;self.jacobian_lower=core.base.box(1-bound)[0]
         self.identity=dict(archive=digest,coefficient=csha,underlying=field,base=base_sha,target=target,
                            shape=[n,m],normalized_row_l1=[bound.numerator,bound.denominator])
         # The radial slot holds just c_m, never its rotating-frame Cartesian derivatives.
@@ -64,7 +64,8 @@ class Chart:
         k=[Q(3*j) for j in range(1,self.m+1)]
         inv=[1/v for v in k];one=[Q(1)]*len(k)
         A=jet(1,sine,inv);B=F.add(F.pt(1.),jet(0,cosine,one))
-        if np.min(B[0])<=0:raise ArithmeticError("Local interval division by an unverified angular Jacobian")
+        B=(np.maximum(B[0],self.jacobian_lower),B[1])
+        if np.min(B[1]-B[0])<0 or np.min(B[0])<=0:raise ArithmeticError("Local interval division by an unverified angular Jacobian")
         return A,B,jet(2,sine,inv),jet(1,cosine,one),jet(0,sine,[-v for v in k])
 
     def transform(self,original,l,h,center=False):
