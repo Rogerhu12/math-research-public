@@ -1,0 +1,82 @@
+name: Held10 locate the actual original five-point error on the high-G 65/64 shoulder
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-m3-soft-mesh-error.yml
+concurrency:
+  group: held10-605683e0-m3-soft-mesh-error
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: bf6b4534c3f7a56f1f5583f221670fe300137fe3
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical runtime and check project rules
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python - <<'PY'
+          import os, json, subprocess
+          from pathlib import Path
+          p = Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revs = {r["revision"] for r in json.loads(p.read_bytes())["files"]}
+          for rev in sorted(revs | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/rules-worktree" HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules-worktree" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules-worktree" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules-worktree" rev-parse HEAD > "$RUNNER_TEMP/pure3-rule-heads.txt"
+      - name: Retrieve the two full predecessor archives directly by immutable ID
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+            for(const [id,run,folder] of [[15378532983,46421195237,'actual-prefix'],[15381836189,46426246336,'initializer'],[15386114353,46426246336,'accepted-step'],[15387956637,46426246336,'after-refine'],[15390023422,46426246336,'last-refine']]){
+              const key={...context.repo,artifact_id:id};
+              const {data:meta}=await github.rest.actions.getArtifact(key);
+              if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
+              const {data}=await github.rest.actions.downloadArtifact({...key,archive_format:'zip'});
+              const bytes=Buffer.from(data),sha=crypto.createHash('sha256').update(bytes).digest('hex');
+              if(meta.digest!=='sha256:'+sha)throw Error('Different original ZIP');
+              const up=path.join(process.env.RUNNER_TEMP,folder),zip=up+'.zip';
+              fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
+              console.log(id,run,sha);
+            }
+      - name: Recover the original fixed-profile prefix source
+        run: |
+          s="$TOPIC/scripts"
+          b="$RUNNER_TEMP/pure3-source"
+          mkdir "$b"
+          python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$b/recovered-source"
+          python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$b/recovered-source" --dest "$b/runtime-source"
+          python "$s/resume_m3/multistage_flat_profile.py" --source-topic "$b/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$b/multistage-source"
+      - name: Recompute the original RMS on the three actual complete fields
+        run: |
+          python -u "$TOPIC/scripts/resume_605683e0/g_branch/reach10_m3_soft_mesh_error.py" --joint "$RUNNER_TEMP/actual-prefix" --initial "$RUNNER_TEMP/initializer" --physics "$RUNNER_TEMP/pure3-source" --checkpoint "$RUNNER_TEMP/accepted-step" "$RUNNER_TEMP/after-refine" "$RUNNER_TEMP/last-refine" --out "$RUNNER_TEMP/measured"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-original-shoulder-mesh-errors
+          path: ${{ runner.temp }}/measured
+          if-no-files-found: error
