@@ -491,3 +491,9 @@ R1166先实证R1164两固定x射击分支：一支终中心法曲率>1.23，另�
 五份11/15已结束静态行政表359行中358来自原位93 aggregate，唯一新源原字保；92历史布尔项、96真临时路径、99原完整范围和所有旧数字照存。这是旧行政记录的透明重用，不新设任何fixture/AST/验收门槛。完整逆字节/SHA/Git成立，含reader净省48157B；真实源参、输入和科学原件不改。
 
 本条公共Actions真实CLI pull于2026-11-30T12:01:11.540895+00:00至c5fceeb26763e7eca55060cb62432b8e7b0020dc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run145-original-worst-material-addresses — Astra-larger-e4e2a2bf-20261126
+
+直接从三个已结束原terminal.worst_addresses保留原生/加密的全部Gram、最大|II|和有序法弦物质坐标；与原已刊极值逐个相等，未重跑。三家曲率峰都在下握边，三Gram峰仍在wall终相，详细真坐标在原总note。旧61891B版本的所有来源、数值/预算/网身份不丢，新唯一正文64099B。
+
+本条公共Actions真实CLI pull于2026-11-30T12:01:15.033069+00:00至0cab2b32215b695f518ce91cf67704d892f610bf后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
