@@ -97,7 +97,7 @@ def main():
         physical_metric_sha256=meta["config_sha256"],
         state_count=tensor.n, knots=len(tensor.rep.x),
         maximum_frequency=maximum, inserted_knots=tensor.inserted_knots,
-        original_expanded_join_roundoff_max=jumps.max(axis=1).tolist(),
+        original_expanded_join_roundoff_max=np.asarray(jumps.max(axis=1),float).tolist(),
         center_shared_twojet_exact=True, profile=provenance,
         sources_sha256={str(p.relative_to(SCRIPTS)):digest(p) for p in [
             Path(__file__), SOFT/"audit.py", SOFT/"turn_profile.py",

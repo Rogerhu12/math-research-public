@@ -20,9 +20,11 @@ jobs:
           - variant: q120
             run: 46404846129
             packet: 15370794055
+            tensor: 15373097099
           - variant: q145
             run: 46404846129
             packet: 15370719165
+            tensor: 15373452187
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:
@@ -93,10 +95,17 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/initial
-      - name: Construct the exact shared-two-jet Cartesian representative without rerunning Newton
+      - name: Recover the already generated full tensor after receipt serialization failed
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ matrix.tensor }}
+          run-id: 46408240999
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/regular-prefix
+      - name: Compile the continuous bounds
         run: |
           python -m py_compile "$TOPIC/scripts/resume_605683e0/regular_prefix/"*.py
-          python -u "$TOPIC/scripts/resume_605683e0/regular_prefix/prepare.py" --source "$RUNNER_TEMP/turn-native/bundle/topics/visible-flexible-closed-surface" --packet "$RUNNER_TEMP/initial" --out "$RUNNER_TEMP/regular-prefix" --angular 1536 --radial 2049
       - name: Save the actual full representation before continuous certification
         if: always()
         uses: actions/upload-artifact@v4

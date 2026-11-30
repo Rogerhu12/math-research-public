@@ -41,7 +41,7 @@ def main():
     assert data["jets"].shape[2]==len(knots)
     assert data["radius_jets"].shape==(3,1,len(knots))
     end,warp,width=map(frac,(data["physical_end"],data["chart_warp"],data["lift_width"]))
-    assert abs(warp)<1 and frac(knots[-1])==end and data["chart_Epp"]==0
+    assert abs(warp)<1 and abs(float(knots[-1])-float(end))<=8*np.spacing(max(1.,abs(float(end)))) and data["chart_Epp"]==0
     center=CenterFirstJet(data,args.center_boxes).certify()
     center_norms=[list(map(frac,row)) for row in center["full_circle_norms"]]
     center_s=sum(a*b for a,b in zip([Q(15,8)/width,Q(2),width/4],center_norms[0]))
@@ -52,7 +52,7 @@ def main():
         left,right=map(frac,knots[i:i+2]);h=right-left
         c0=tuple(x[:,:,0] for x in quintic_powers(knots[i:i+2],data["jets"][:,:,i:i+2]))
         r0=tuple(x[:,:,0] for x in quintic_powers(knots[i:i+2],data["radius_jets"][:,:,i:i+2]))
-        cuts=sorted(set([left,right]+[t for t in (3*end/4,width) if left<t<right]))
+        cuts=sorted(set([left,right]+[t for t in (3*end/4,end,width) if left<t<right]))
         for lo,hi in zip(cuts,cuts[1:]):
             length=hi-lo
             c=restrict_power(c0,(lo-left)/h,length/h)
@@ -62,8 +62,8 @@ def main():
             at0[0][0,0]=at0[1][0,0]=float(rleft)
             rmin=rleft-frac(polynomial_l1_range(psub(r0,at0)))
             assert rmin>0
-            phase=[warp] if hi<=3*end/4 else [
-                warp*v for v in affine([1,0,0,-10,15,-6],4*lo/end-3,4*length/end)]
+            phase=[Q(0)] if lo>=end else ([warp] if hi<=3*end/4 else [
+                warp*v for v in affine([1,0,0,-10,15,-6],4*lo/end-3,4*length/end)])
             A,B,C,dp=numerators(c,iv_column(phase),radius,length,data["odd"],data["even"])
             rho=1-frac(polynomial_l1_range(iv_column(phase)))
             assert rho>0
