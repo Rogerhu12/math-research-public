@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **新固定数学目标登记／原3+2整个p0准确K0，全十五来源、九线性V行和三十六普通消去** — [完整FIRST输入](notes/R150-three-plus-two-pzero-Kzero-nine-linear-full-fifteen-thirtysix-pairs-first-input.md)；[完整源码](notes/R150-three-plus-two-pzero-Kzero-nine-linear-full-fifteen-thirtysix-pairs-first.py)。source789bb777全文850拆行及准确input8aff9c83全文已审，数学预执行0次；内120秒/1GiB/外135。先完整15实际源，九个whole NUM/DEN、全部36普通对子固定顺序，QQ(c)[D]唯一目标1；全部真实乘子清分母返原，仅剥已付S0而保未知c重数。精确K0的任何结论须按已刊K²层回原，当前仅登记，不预告结果。
+
 - **完整纯原模型／全单位3+2曲率零面的K平方厚度与九条线性二次坐标来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-original-square-thickness-and-nine-linear-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-original-square-thickness-and-nine-linear-sources.md)：在整个p0上P0、P1/E1的普通恢复只使用已付c(c+1)(3c−1)，全部odd为同U倍。原N1付KU，原N2=KW+U²RN及P2的完整U²误差配真实I4子式给(U,W)普通覆盖，返K²而不删K。准确K0的全15来源中九余式唯一为Ai+BiU²，整个U²=V扩张保全部根与V0，三十六二行消去保原标签；未来单位证书须有限提升越过K²，当前p0未闭，0数学执行。
 
 - **完整纯原来源／三邻u0分歧的四阶最高jet、同三支撑与整个E8上的两行位置必要式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md)：完整最高式给C0..3=0、C4=−d x2²/z为unit且保C5；真实E*极式的四重零与同一组三邻张成条件，精确给2×2 M(ω)(1,η)=0。未取商保εD及全部低H项，中间Hankel行仅在原误差商恒零；两余行及det=DL0−BL2都有普通原标签。位置差在全K8由三个E8常数与Q有限差商付款，保全部八分量、旧尺度、η0及所有退化头；只得det次数≤2，未证明其非零或排分歧。0数学执行，旧3971尾未触。

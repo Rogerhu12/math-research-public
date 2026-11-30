@@ -155,3 +155,9 @@
 - final798008ee9f6a7d0018eeefb576014c38163fab0c/8940B，SHA256 7c734dd98049e0e359e57c11e708fa8e56781b797cac0e457e6c65ca249240ee，fetch逐字同；仅补原line315缺失的一个数学块结束$，数学未改。
 - K²=K²J0+alpha K(KU)+beta{K N2−(KU)U RN}普通来源保二次厚度；准确K0的chi/e/k/q均手推，完整9余式由真实epsilon反号/原总次保证严格Ai+BiU²。首一自由扩张保V0，全部36行对无需未知头逆，未来1须J1(1+KT)+K²T²返原。
 - 3982两行原位置源已推4557a3b2，所有公开pull/规则完整历史已保存。三邻wholeK8两行固定hω²目标与3+2 p0全15/九/36固定目标都仅在静态准备，未预执行、未重开旧失败尾；e2 HA单交/r0新位置核心继续。
+
+2026-11-30 15:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3984 source789bb7778fefea5ffa31f622bd7ca78b3d1bcbe3/27689B/850拆行，SHA256 2a459b911c16ddc8123551eb9c9168a3c2354a2c757420b1790aba9c133f6add，root全文静态审完、源码无改、0数学执行。
+- input原4b3abc8d全文295拆行；final8aff9c830445c9e5b0e441cefd4a12171cb54866/11017B/SHA256 c9e7b48f6f77037d9b997f9130f6790175fcc535128aa86ee6cc63cdcf382f61，fetch逐字同，仅补一个公式结束符和修证明相对链接，目标/来源未改。
+- 全15先实际构造→九whole V行→全36字典序普通对→全36带15标签QQ(c)[D]gcd扫描固定1；成功才清actual乘子分母与逐行NUM/DEN完整回乘，仅剥c(c+1)(3c−1)。未知C/厚度保留；精确K0证书须K²有限提升，不预称p0空。
+- 唯一新invocation ISP-8542-20261130-three-plus-two-pzero-Kzero-nine-3984-first，120秒/1GiB/135含导入/定义/构造及所有返回，未预执行。runner发布驱动只同步全pull记录/H链接，不改数学预算或旧失败事实；三邻新FIRST与e2单交位置证明并行静态工作。
