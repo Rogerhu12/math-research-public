@@ -71,6 +71,7 @@ def position(path):
             raise ValueError("Zero new acceptances must retain the actual starting position")
     return dict(target=target, field=fields[-1], coefficient=row["coefficient"],
                 accepted=len(new) if new is not None else None, peak=peak,
+                sites=[dict(grid=v["grid"], gram=v["gram"], at=v["peak"]) for v in row["after"]],
                 reported_stages=len(ancestors), stage_receipt=sha(path), terminal_receipt=sha(audit))
 
 
@@ -159,9 +160,17 @@ def main():
     parser.add_argument("phase", choices=("position", "cover"))
     parser.add_argument("input", type=Path)
     parser.add_argument("--github-output", type=Path)
+    parser.add_argument("--write-json", type=Path)
     args = parser.parse_args()
     info = position(args.input) if args.phase == "position" else cover(args.input)
     print(json.dumps({"stage": "actual_torus_" + args.phase + "_summary", **info}, separators=(",", ":")))
+    if args.write_json:
+        data = json.dumps(info, separators=(",", ":"), allow_nan=False) + "\n"
+        if args.write_json.exists():
+            if args.write_json.read_text() != data:
+                raise ValueError("Saved parent observations differ from the actual source")
+        else:
+            args.write_json.write_text(data)
     if args.github_output:
         keys = ("target", "field", "coefficient", "accepted", "peak") if args.phase == "position" else (
             "target", "field", "receipt", "remaining", "full_gram_upper")
