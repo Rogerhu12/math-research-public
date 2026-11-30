@@ -33,3 +33,5 @@
 - [Run123完整官方终态](../notes/2026-11-30-run123-strong-end-affine-annuli-official-terminal.json)：三job取消、九粗已起；原预算各项未返及科学退出未知完整保。
 
 - [R1038完整证明](R1038-a-nonlinear-two-row-retraction-on-the-whole-wide-sphere-strictly-decreases-its-worst-full-metric-error.md)：在R1036同一宽球的实际两行与真实周期/均值约束上给非线性局部回缩：从真实off-shell有界右逆经带约束小响应，严格降低一次worst全metric，同时保该小邻域几何。完整周期返回、位置、函数空间及导数损失均留全文；不推出有限大步或可迭代至1e−6。
+
+- [R1043完整证明](R1043-a-physical-four-function-response-controls-the-true-angular-extrema-on-whole-intervals-of-radii.md)：在R1038的实际径区间上，四个真实角函数控制全部四条角临界值分支；完整有限秩trace和H7右逆、实际period/mean条件及空间参数依赖给出。原宽球并非因局部可解即得到全域固定g收敛，仍欠统一迭代余量。
