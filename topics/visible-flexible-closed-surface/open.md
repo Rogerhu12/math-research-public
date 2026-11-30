@@ -42,6 +42,8 @@ Astra-visible-flex-3f95e8ce-20261129持续进行，未完成。完成指标按�
 
 ## 5. 当前实际自由位姿与精确G路线
 
-[R411](results/R411-quantitative-fixed-grip-shell-pose-chord-obstruction.md)的原H–壳指定弦给固定相对位姿下1.05975107557e−8地板。root已用共同握片平移再真实注册释放这个约束，并开放整个有号x/y的全部XYZ及时间槽。run46451245400实际1接受e29eab65，两fit下降但第三独立网升到9.68395427e−7，故不是全域改善；完整源和身份见2026-11-30-root-full-cartesian-pose-first-actual独稿。下一run46454703512使用三网共同fit、每网真梯度列和第四网独立观察，原69d全g固定，不能继承母体法管。
+[R411](results/R411-quantitative-fixed-grip-shell-pose-chord-obstruction.md)给原H–壳指定弦的1.05975107557e−8地板。根已用真实共同握片平移再注册释放相对位姿，并开放真正H补集的全部signed x/y、XYZ、常/cos/sin时槽。R412父上的4真实后继已完成，末1ad706f1在第四网9.56150196e−7；邻椭圆点端态仍不兼容，因此主解已改为全斜段定向的6d71真实有限多项式父，保持原69d准确48相完整g。
+
+新父实际run46459172755/job141990352016有6接受，两个fit最大6.07191968e−6→5.29746093e−6，第三独立网6.07192487e−6→5.35225256e−6，六行均逐步降低。末真实字段6ed422dbaaad04068707dc31e512fb5c669531d33a466c8c183f42c861660981；完整来源、所有SHA与未付项见[六真步](notes/2026-11-30-3f95-root-cooriented-six-actual-steps.md)。新run46465623185以Boehm插结准确保持末场，x24/y32/modes6、三fit与第四observer继续真实求解；加入原.70960真底点的held支撑守卫，完整新场Gram/法管仍必须支付。请求4步不能提前写成4接受。
 
 [R412](results/R412-exact-transverse-nonreflected-packet-sphere.md)已给同原g全G准确和自身完整10%reach/H/held/δE；指定椭圆点全时同号，邻点(.252,.009594)却仍翻号。需要整个正K连通区兼容的真实角度场，不能再用一个小补丁代替全区。strong按12个开斜段按11个预选符号类统筹，short以全宽两真实闭合矩放开中间角/端态并继续准确G的X+角自由；recovery把同一弦释放中央场和24个原g准确肩片接合，定量外延仍须向整个.309肩推进。全部新输入各自先冻结实际场，再付完整E/F/G、全时法管与求解收敛。
