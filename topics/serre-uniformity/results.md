@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1571：原亚纯 RC 的完整 SS 收缩与实际 CM 有限部**：[R1571](results/R1571-original-meromorphic-RC-complete-SS-contraction-and-CM-finite-part.md)原T₁负deck双极来源用同一J_S及E₀原函数全局移到CM；全SS权/两个ram3保，∞由真次数界无留数。Σ_RC=A₁⁻² CT𝒞_m(K₁,Ê_S)允许CM t⁻¹，新增4mc_mνℓ_(n+1)e₋₁/A₁；actual critical另留9(λ_(m+2)e₋₂−λ_(m+1)e₋₁/2)。全FP/p、static和I仍未结算。
+
 - **R1570：原三列的完整截断商与单一 Euler 原函数**：[R1570](results/R1570-original-Miller-three-columns-and-single-Euler-primitive.md)原D(r)有可直接求导的截断整商；全部列精确为6c_(a−i)E_(2a+1−i)，两自由列为E₃/₂/E₁/₂，偏置r₀全保。Gauss相邻式使三CM行只读同E₁/₂及真实P′；K″保非齐次源，物理拉回为−6Ha·du/(2y)。尚未证一般增广det非零。
 
 - **R1569 全母测试满秩、全部CM三角矩及真实邻居极集（已证明）**：[R1569](results/R1569-original-full-mother-rank-and-complete-CM-triangular-neighbor-spectrum.md)全deg≤N测试→U_d满秩g，窄d₂…d_N另缺两真实低槽；不自动满秩。全部g个原母矩为同C_(12h+7)的单位三角列，保B1/六次尖。新O′=O+2Oj,j²=−1有6(p+1)真邻居，i<p唯一整分解给同一Φ；准确2g个单极u^(2g)+1/4、与分子互素、Φ0=0，C7=−49Φ(−1/27)/(48D₀)。各项单位不推原指定和非零。

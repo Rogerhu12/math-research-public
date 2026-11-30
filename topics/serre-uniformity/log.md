@@ -368,3 +368,11 @@
 - 一般增广det仍开；九素四行/母三行窗口已付，不重跑或扩扫。
 - 终端不可用，复用现有rules-sync请求实际部分clone/pull及两README差异；尚未把请求冒称已pull。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 18:13:20 UTC读80b45c70cd14ae14599b7bb5dd681c6a696cde55，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1571 全 SS 亚纯 RC 到真实 CM 有限部
+
+- 原T₁的SS二极、CM简极与∞界全保；显式同源J_S/E₀原函数锁全部留数及三升点尺度。
+- SS完整求和等于同CM的RC常数，真实t⁻¹多给4mc_mνℓe/A₁；两个actual−RC差仍保，未称全配对非零。
+- root核源常数、无穷界、两ram3及Vandermonde；F/G只按m+2<p−1的合法有限窗解释，不添无限水平解。
+- 本小时rules-sync run46481914840/job142071229727成功；18:13:35真实部分pull e9b07bb，已读完整空差异，两README blob/hash均不变。
+- 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:18:05 UTC读0c2f61339839c366ff19ac6901e29a0eb4720cb1，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

@@ -122,6 +122,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1571](results/R1571-original-meromorphic-RC-complete-SS-contraction-and-CM-finite-part.md)原T₁负deck双极来源用同一J_S及E₀原函数全局移到CM；全SS权/两个ram3保，∞由真次数界无留数。Σ_RC=A₁⁻² CT𝒞_m(K₁,Ê_S)允许CM t⁻¹，新增4mc_mνℓ_(n+1)e₋₁/A₁；actual critical另留9(λ_(m+2)e₋₂−λ_(m+1)e₋₁/2)。全FP/p、static和I仍未结算。
+
 [R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
 
 [R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
