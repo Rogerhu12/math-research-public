@@ -1,0 +1,15 @@
+"use strict";
+// Actual split-wing endpoint-II and original direct-sum target-K sample.
+const fs=require("fs"),path=require("path"),crypto=require("crypto");
+function scan(nx=36,ng=8){
+ const source=fs.readFileSync(path.join(__dirname,"3f95_strong_unequal_packet_split_moment.cjs"),"utf8");
+ if(crypto.createHash("sha256").update(source).digest("hex")!=="99547a8f30b823af061e833d9841346516bc559fbb8c60bcac23fc2edeb0a42e")throw Error("different split-wing position");
+ const a=source.indexOf("return [v.reduce((s,b)=>s+b*b,0)"),b=source.indexOf("\n  });",a);
+ const c=source.indexOf(" let top=[0,0,0]",b),d=source.indexOf("\n}\n",c);
+ if(!(a>0&&a<b&&b<c&&c<d))throw Error("actual PVA source");
+ const text=source.slice(0,a)+"const epsilon=1e-8,lo=Math.max(edges[0],edges[j]-epsilon),hi=Math.min(edges.at(-1),edges[j]+epsilon);\n   const l=vel[1](pkt(lo)),r=vel[1](pkt(hi)),cy=(r[0]-l[0])/(hi-lo),cz=(r[1]-l[1])/(hi-lo);\n   let uy_a=g[4]*e[0]+g[5]*e[1]+g[2]*e[2]+g[3]*e[3];\n   let uy_y=e[2]*e[0]+e[3]*e[1]+g[2]*cy+g[3]*cz;\n   if(!old){const n=edges.length-1,rho=(edges[j]-edges[0])/width;uy_a-=dsm(rho)*Ua[n]/width;uy_y-=60*rho*(1-rho)*(1-2*rho)*U[n]/(width**2);}\n   const mixed=[-app*uy-ap*ap*uy_a,ap*e[2],ap*e[3]],yy=[-ap*uy_y,cy,cz];return [v,w,mixed,yy];"+source.slice(b,c)+" const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];\n const xg=Array.from({length:nx},(_,i)=>F+L*(i+.371)/nx).concat([.252]);\n let cnt=0,bad=0,ranges=[],sample=[],maxErr=0,high0=0,positive=0;const grid=[];\n for(let i=0;i<xg.length;i++){const x=xg[i],dx0=2e-6,states=[x-dx0,x,x+dx0].map(M),ref=edges.map(()=>Array(11).fill(0));\n  for(let j=0;j<48;j++){\n   const th0=j*Math.PI/48,tabs=states.map(q=>make(...q,th0,true));tabs[1].forEach(([v,w,b,c],k)=>{\n    const a=tabs[2][k][0].map((hi,n)=>(hi-tabs[0][k][0][n])/(2*dx0));\n    const terms=[dot(v,v),dot(v,w),dot(w,w),dot(a,c),dot(b,b),dot(a,v),dot(a,w),dot(b,v),dot(b,w),dot(c,v),dot(c,w)];terms.forEach((vv,k1)=>ref[k][k1]+=vv/48);\n   });\n  }\n  const ends=[0,Math.PI].map(t=>make(...states[1],t,false).map(([v,w,b,c])=>{const n=cross(v,w);return dot(n,c)/(Math.hypot(...n)*dot(w,w));}));\n  const pos=[];\n  for(let j=0;j<edges.length;j++){const [e,f,g,ac,bb,av,aw,bv,bw,cv,cw]=ref[j],det=e*g-f*f;\n   const dual=(a,b,c,d)=>(g*a*c-f*(a*d+b*c)+e*b*d)/det;\n   const K=(ac-bb-dual(av,aw,cv,cw)+dual(bv,bw,bv,bw))/det;\n   const one=[x,edges[j],K,ends[0][j],ends[1][j]];grid.push(one);\n   if(K>.001){positive++;pos.push(edges[j]);if(ends[0][j]*ends[1][j]<0){bad++;if(K>high0)high0=K;}}\n   if(x===.252&&![0,.0096].every(y=>Math.abs(edges[j]-y)>1e-8))sample.push(one);\n  }\n  if(pos.length)ranges.push([x,Math.min(...pos),Math.max(...pos)]);\n }\n return {grid,nx:xg.length,ny:edges.length,total:grid.length,positive,opposite:bad,largestKWithOpposite:high0,sample};\n"+source.slice(d);
+ const run=Function("module","require","__dirname",text+"\nreturn start;")({},require,__dirname);
+ return run(nx,2,ng);
+}
+if(require.main===module){const {grid,...r}=scan(...process.argv.slice(2).map(Number));console.log(JSON.stringify(r));}
+module.exports={scan};
