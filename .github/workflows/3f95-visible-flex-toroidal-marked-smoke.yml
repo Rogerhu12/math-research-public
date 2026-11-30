@@ -15,7 +15,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 28
+    timeout-minutes: 55
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
           mkdir "$RUNNER_TEMP/r395"
-          git archive 7fd63029f549422f9d9b899b8c021c0dca781527 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 3d0253aa5223478abb73df9a9d49b4d027c2a8d6 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -73,6 +73,7 @@ jobs:
           eddcbc13c3335148bb78acae87a6082de3c83ace1b28829ad791411b3008c1b8  3f95_strong_waist_cooriented_full_seed.py
           7a262c8004f060b6fff130fb1821ecefc1aaa0873f2866cab4993a49f3ed737c  3f95_short_waist_exact_parallel_metric.py
           4a3f92bf73cccc29ad96820769eba49248b022e86726a2b5e38889547e1daf8e  3f95_short_waist_parallel_metric_refinement.py
+          536867144760a33af50c0b2bddfd3eea5d4c186a548667f65877d69d84025498  3f95_short_waist_parallel_metric_cover.py
           CHECK
           python -u 3f95_strong_waist_cooriented_full_seed.py
       - name: Evaluate all six actual jets, the original full metric, curvature and marked equator
@@ -83,3 +84,20 @@ jobs:
         run: |
           set -euo pipefail
           python -u "$S/3f95_short_waist_parallel_metric_refinement.py" "$RUNNER_TEMP/parallel14.npz" --spans 14 --steps 8 --rad 39 --angles 47
+      - name: Pay the parent witness and the final actual position on the full continuum
+        run: |
+          set -euo pipefail
+          field="$RUNNER_TEMP/parallel14.npz"
+          coefficient=$(python -c 'import hashlib,numpy as n,sys; print(hashlib.sha256(n.load(sys.argv[1])["c"].tobytes()).hexdigest())' "$field")
+          if test "$coefficient" = 396261e43ff1bbf386623c465be99bc3566519ad2f346b830776fbdbc3a36cb0; then echo recovered_396261e4; else echo independent_actual_field="$coefficient"; fi
+          proof="$S/3f95_short_waist_parallel_metric_cover.py"
+          last="$RUNNER_TEMP/parallel-cover-0.json"
+          python -u "$proof" "$field" "$last" --expected "$coefficient" --rad 400 --angles 192 --goal .0148
+          for level in 1 2 3 4 5 6; do
+            if python -c 'import json,sys; sys.exit(not json.load(open(sys.argv[1]))["complete"])' "$last"; then break; fi
+            next="$RUNNER_TEMP/parallel-cover-$level.json"
+            n=$((192 * 2 ** level))
+            python -u "$proof" "$field" "$next" --expected "$coefficient" --rad 400 --angles "$n" --split 2 --prior "$last" --goal .0148
+            last="$next"
+          done
+          python -c 'import json,sys; v=json.load(open(sys.argv[1])); print("terminal",v["identity"]["coeff"],v["paid_mass"],len(v["pending"]),v["parent_point_lower"],v["paid"],flush=True); sys.exit(not v["complete"])' "$last"
