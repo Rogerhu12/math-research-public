@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异、读点记H。根8仅执行端真故障时许可API小文本备份，API不计pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户；根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9737B完整H逐字归档](HANDOFF-before-single-cyclic-integral-norm-20261130.md)，其中保留marked-ray/two-edge/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-single-cyclic-integral-norm-20261130.md)。
+[此前9705B完整H逐字归档](HANDOFF-before-physical-three-cusps-20261130.md)，其中保留marked-ray/two-edge/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-single-cyclic-integral-norm-20261130.md)。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 12:59:55 UTC，main b4edd87c226bab95205f52050fa73d9b0803178a。
@@ -15,29 +15,25 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 02fdbbf82aa494e227cbdbf89a6982bb944ab743；私库 4545f49cad86267ef837148b63b4e695d10e02ed；2026-11-30 13:11:13 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 095b1127ec37d9f4e44de114c789174454e494c9；私库 b7e6e4eeba23e47c1d866b29b80d6741bf21d804；2026-11-30 13:14:42 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 13:11:01 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 13:14:41 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
-## E137：原完整首项与同一物理位
+## E137：原完整首项与真实尖点
 
-固定E:y²=x³−137²x、rank≥2；原p≡11 mod56。[原CW](results/R1082-original-cw-heegner-index-square.md)同物理位v(Cnorm)=2vλt≥2，bad⇒vλt≥2。原首槽overline(t/p)κ(y₀)；**仍须∞p原vλt=1，正Sel未知余秩未丢。** genus/全J_m维8/一次p交、Miller全支撑/conductor4/H₄、同Artin母/同g′全CM包均已付，条件全在前H链；禁随ℓ函数冒固定数。
+固定 E:y²=x³−137²x、rank≥2，原 p≡11 mod56。[原CW](results/R1082-original-cw-heegner-index-square.md)同物理位 v(Cnorm)=2vλt≥2，bad⇒vλt≥2；原首槽 overline(t/p)κ(y₀)。**仍须无穷p原vλt=1；正Sel未知余秩未丢。** genus、全J_m、Miller/conductor4、同Artin母及全137/tame相位等全部已付条件见前H链，不重做。原Rankin只给真实原f投影的val等式，不能拿全[B,H]/p²非零代该投影；Eis均值不删，E274只作参考。
 
-old/new整格、finite-log、低高modp²、全部2/137真相位、Gaussian548/274、B₂与全角已付。[原Rankin](results/R1082-complete-rankin-reader-and-quadratic-correction.md)左原f投影val=2v(P_L^H/P_I^H)、右单位。全[B,H]/p²非零未付原投影val2；Eis均值和∞/2/137/Γ保留，E274仅rank0参考。
+[全d carry](results/R1082-uniform-complete-periods-and-ternary-carry.md)对原ray所有fundamental、无h_L限制，bad⇒p²|B(d)。旧E137 theta对任意有限p-Schwartz全零，whole高格Θ⊂p；Legendre/唯一p交/真T_p整格/原D三壳已付。[全标ray递推](results/R1082-integral-square-recursion-on-complete-marked-rays.md)付真实标记缩放和imprimitive三项，bad传至**已付ray**全series及p整除指标；未付ray不扩入。
 
-[全d carry](results/R1082-uniform-complete-periods-and-ternary-carry.md)原ray所有平方自由d无h_L限制，真实质量相消，bad⇒p²|B(d)。Legendre/唯一p交/真T_p整格与原D过滤三壳已付；E137任意有限p-Schwartz旧theta全0、whole高格Θ⊂p。[全标ray递推](results/R1082-integral-square-recursion-on-complete-marked-rays.md)含真标记缩放和imprimitive三项，bad由全fundamental传至已付ray完整series，p整除指标亦付；禁扩至未付ray。
+[两旗](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)四/六壳全消、真P¹(Z/p²)全Fermat和；固定ν独立x/d且tame协变，resultant和St切向共同补frame。[真CM次位](results/R1082-actual-cm-lift-reverse-edge-next-digits.md)含∞1/2及全图表V_b；[signed积分](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)原首项=−全Pic∫log(q_x/q_x₀)dμ⁺。全部尾界/ν/137/stab保全。全内角0是finite-log，±1全0、其它j是真aug一阶；全ray-class Fourier仅在p′G₀，原相关权不删，单χ非零不代全和。
 
-[两旗](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)在(d/p)=1时四/六壳全消，余真P¹(Z/p²)全Fermat和；固定ν独立x/d且全tame协变，resultant与St切向共同补frame。[真CM反边次位](results/R1082-actual-cm-lift-reverse-edge-next-digits.md)T_p^*=0给A_a/μ_a关系，∞的1/2、全图表V_b与scalar不可删。[signed积分](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)原首项=−全Pic∫log(q_x/q_x₀)dμ⁺；深2质量、全部尾界及ν/137/tame/stab已付。
-[全内角](results/R1082-actual-toric-augmentation-and-full-angle-moments.md)0角完整finite-log，±1槽全0，余j真第一矩；connected r=u⁻²别名不得多删。[全ray class](results/R1082-complete-ray-class-periods-of-the-two-edge-reader.md)G₂→G₀核μ_(p+1)×Cp，真Θ/ϖ读矩；全部2/137标记保全，仅p′G₀ Fourier且相关权保留，单χ非零不代全和。
-[split真读者/全平方投影](results/R1082-split-two-edge-reader-and-actual-square-hecke-projection.md)原V1 ray在(−b/p)=1时排两真实水平首枝；四/六壳首箭函数由whole joint projector进真实Iwahori两旧线，完整CM理想移位全0。两步准确A=−J+E_K；E_K含两参考枝，须对整marked数组用同P(Tℓ²)，得到A=−P J，所有imprimitive/tame缩放一起变，禁裸b删E_K。split全部D′j=(c^(j+1)−cbar^(j+1))/(c−cbar)和Teich常项保留；±1一般可有但不作usual残Selmer同线。
+[split全平方投影](results/R1082-split-two-edge-reader-and-actual-square-hecke-projection.md)真实A=−J+E_K，必须整marked数组同P(Tℓ²)后A=−P J，不能裸b删E_K。[两水平极点](results/R1082-split-horizontal-poles-and-actual-divided-cm-evaluations.md)真实p e_±的CM值差/p及det尺度；scalar的q_p(Nb)不删，六参考端角是固定F梯度。[固定L=Q(√−2)136标记](results/R1082-fixed-minus-two-complete-137-packet-and-odd-gradients.md)全Pic(O137)，真梯度除有限p均unit；odd ω补λ±的2符号，normalizer给±1完整贡献相等。χ8母old消失仅同L平方类，E274其它theta不零；全scalar/余角/全P非零仍欠。
 
-[split水平极点/真CM值差](results/R1082-split-horizontal-poles-and-actual-divided-cm-evaluations.md)实际split μ⁺的r^N读−N M_j；同一高CM线在真p e_±值差/p给μζ，det线/尺度保全。全极点展开保全部角；scalar=logΛ/p+q_p(Nb)−ℒ₁(b)，Fermat项不删。六norm-one参考的±1系数为固定F的两个根方向对数梯度，仍未付原完整投影非零。
+[原Fricke物理纤维](results/R1082-physical-two-cusp-fourier-and-unique-reverse-flag.md)同Schwartz ξ(q_p l_A)，G(ξ)=pζp²；真双尖点level p²。除√p后原始双支是唯一A∈P¹(Z/p²)，反步归到真邻点w_(Xe)，全旧常数消后首位=−Σh(w_(Xe))q_p(t_Xe)，所有框unit/tame保全。标准尖点bad额外ϖ不自动跨到此处；局部整格逆未付。
 
-[固定L的136真137标记](results/R1082-fixed-minus-two-complete-137-packet-and-odd-gradients.md)Pic(O137)≅F137×，真实下降格各a≠0令两根梯度均非零，除有限p全unit。D±与M±在a→−a各奇；真正odd ω与λ_L^±1在2的−号相消，137 parent无虚加相位。normalizer a→−1/a、r→−1/r给±1完整贡献相等。χ8母的old消失只在同一L平方类，E274其它theta不零；全部scalar/余角/全P仍待总非零。
-
-待审原双尖点Fourier/eω与真实组件预算：中间首和0由旧周期0自动给出，不是bad新约束；下一位/半权线下降/原global非零仍在审。
+K稿20efe43ac23bd4299189aaeb5d0ad90091366434：eω/g把∞提升至整p、中间真实μ₂与逐SS半权下降；L稿000a0a82f5eef7a9e23d0d30e25f0a40c0fca5dd的θ-cycle/真实Shimura排权正在根核原典，尚未登记。far全U_p稿47f8159537bece1bdb8d560028e91a519cec6bf1待审；不能仅凭filtration+U_p排fixed全母。
 
 ## E389：原完整源、群环迹与多导子
 

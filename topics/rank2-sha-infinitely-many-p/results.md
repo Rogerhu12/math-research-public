@@ -132,3 +132,7 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1084：单一真实循环环类商中的指定整数 Selmer 范数（2026-11-30）
 
 在原 proper Heegner 输入上，逐 prime 的两号自对偶 Witt 平面与 Poitou–Tate 给真实升降，并以指定正线 y 留到 faithful Sel_π(Aχ)=ky。MR7.1 给 O-corank 恰1；实际 Tate 格的 Nu=0、X^(p−2)u≡res y，结合 p v=resY−X^(p−2)u，严格得到 cor(v)=Y，mod p 生成完整自由 k[Cp] 轨。顶端满足 usual 条件，但不自动 p-strict；此处 q 族未证明满足此前 common-λ 导数消失条件，亦未认定 v 是原 Heegner 点。 [完整证明](results/R1084-single-cyclic-ring-character-and-integral-usual-selmer-norm.md)。
+
+### R1082：同一物理两旗 theta 的精确 Fourier 与唯一反旗（2026-11-30）
+
+原 ξ 的高斯和精确为 pζp²，三维 Fourier 支撑给真 level p² 与原始、非原始两种整尺度。每个原始 norm-p²b 的 Y 恰选唯一 cyclic A，反向真 p 边还原成单邻点 w_(Xe)。全旧常数项消后，实际 Fricke 首位是 −Σh(w_(Xe))q_p(t_Xe)，框的 unit 和全 tame/Pic 运输俱在。标准尖点额外 ϖ 不自动传到该式；单个 Schwartz 生成元的真实成本已明确。 [完整证明](results/R1082-physical-two-cusp-fourier-and-unique-reverse-flag.md)。
