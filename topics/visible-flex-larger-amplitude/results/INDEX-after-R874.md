@@ -209,3 +209,5 @@
 - **R1084** [完整证明及其适用范围](R1084-one-prescribed-lower-wall-collar-forces-a-slab-violation-and-the-held-face-shadows-part-of-the-concave-entrance.md)。
 
 - **R1085** [完整证明及其适用范围](R1085-a-wider-fixed-annulus-carries-the-same-open-grip-and-two-changing-rims-with-all-four-shoulders-on-one-torus.md)。
+
+- **R1086** [完整证明及其适用范围](R1086-an-actual-moving-outer-grip-disk-and-two-scalar-tests-for-the-whole-spatial-return.md)。
