@@ -22,14 +22,14 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 ## R935：同一800b材料，真49、真48与真43分别继续
 
-固定800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96片turn、中央弧长6/5。H21首次真48独网因缺replay_scales于0提案失败；[原实返](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)保4059unit/1231588183468ns。[修复真返回](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md) run46482911485直接复用已付真48独网，实际自然0/3，保48，10463unit/2439640237671ns；官档15410019377/18909B/SHA40941312…。H23 run46485032592实际1选/3试至真49，11471unit/2953164966769ns；独η.7744233303、κτ1.5632538405、球平方−.0718281838，官档15412154533。原.8487426未配准，新δmat未测。[真49返回](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)保两过筛候选只选1；H24 run46494784416仍从修复真48独立，不能相加。
+固定800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96片turn、中央真弧长6/5。H21真48首次独网的失败及[修复0/3返回](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md)保原费用/实体；修复仍48。H23 run46485032592实际1选/3试至真49，11471unit/2953164966769ns；独η.7744233303、κτ1.5632538405、球平方−.0718281838，官档15412154533。原.8487426未配准，新δmat未测。[真49返回](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)保两过筛候选只选1；H24 run46494784416仍从修复真48独立，不能相加。
 [真43的周长/高度返回](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md) run46480590697为0/8，11555unit/2939659094980ns；官档15412345580。η下降但曲率变坏，保43，新δmat未测。
 
 [完整Gauss/Cauchy构造](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)新§§6–8给分支球扭、六端迹共同Cartesian投影和两手性材料幅度；四圆心仿射独立/其他片局部C²,¹时证非圆开腰δE>0。H24十二源实际接修复真48，旧已付同格物理量仅在同实体/全部所需相位覆盖时复用，新δmat、binary证及δFt−QδF0另付真量。两工作网、旧物理峰及末51×63/七相；全肩三Gram、曲率/全序球/材料幅度仍开。
 
 ## R940B：真11、原g与新的固定初相g
 
-[真11空间/3图](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md) run46483652941，+2空间，996130603290ns；官档15408949691/19188310B/SHAced85b5d…。独47489标签η.24367692828047716、κτ.8748452197231259、D10.242913910879034；旧宏3.1753644623不等于新δmat。
+[原真11空间/3图](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md)是两新分支共同父，官档15408949691；旧宏数不是δmat。
 
 六件新源真实恢复全部邻条场，保原B g另走空间系数。另一新分支 **R940B11-once-frozen-true-source-metric-46483652941-and-phase-dependent-closed-sphere-v1** 一次选定真实B11 F0全部诱导三Gram；新增真实周期时间空间场，F0逐点不变，原静帽也可真动，仍保持完整开领。不是原单体相位律改g；R892原量词仍保。[实际run46494160368](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)原g加2空间、新g独支加1，112832352084ns，官档15411849296；末104角η各.23934829145/.62662589142，球缺陷各.013008557/.002832771，均失败。有限材料下界除采样初D约.09787/.09625，不授连续幅度上下界。后继分别从各真末态、真实坏对继续。旧.37未选择提案不转授新分支。
 
@@ -41,10 +41,12 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 ## R938：同一λ4初g，完整早铰肩
 
 [共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已证数学及有限初D0<2.682；run46483520697实际624有理控制全正、30559990ns，原19端量复用。足够reach目标.2682、材料幅度.8046。
-[早铰真实返回](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md) run46484735485，25节点/100试/0工作/0全门，610290953490ns；官档15410895985/214024B/SHAdaff2810…。η3.521255426/κτ9.577661681，硬盘余正但肩侵+.0325919493，新δmat未测。四真实数组接后继；旧具体原下盘/上姿排除不转授新铰链。
+[早铰父run46484735485](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md)为25时点/100试/0工作，610290953490ns，四数组接下述真实19工作末态；具体旧姿排除不能转授新输入。
 
 [材料双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给两手性权下界及有理PSD，真实位置误差另扣。[run46491812342实际返回](notes/2026-11-30-r938-nineteen-meridian-steps-and-both-rigid-material-parities.md)：25时点/44试/19工作/0全门，514719137704ns，官档15411414290。末材料双手性有限区间[.24360618,.25871260]，独末[.24268477,.25807109]；末η2.939542497、κτ6.419215013，独时.98125 κτ7.946814322。有限上界不授连续上界，.8046目标未获；同一真系数SHA7bd069e0…保留。
 [全空间嵌入延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)接两硬片二jet并严格δE>0；数学新unit turn与finite真速度分清。[有限三矩原函数](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)同位置给六迹及真端债；精确g的κg预算不能由C⁰近Gram继承。已刊全角径速仅授g_ss，不授横Gram/秩/曲率。全肩同g、厚度、材料幅度及所有时间仍须真正求解。
+
+[新早铰硬锁排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)在真rim x=−.25由正K的II定号迫IIpp≥0，而.78/U完整硬盘转区有IIpp<0，不能精确同g连续延拓。只限该硬锁，不给1e−6排除；后继释放整转区，保真尾点位置/旧mark。
 
 ## 持续工作
 
