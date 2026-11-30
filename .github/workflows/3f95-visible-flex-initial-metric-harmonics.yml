@@ -1,4 +1,4 @@
-name: 3f95 original f09b spacetime support exchange
+name: 3f95 true phase Jacobians on the 32-group f09b field
 on:
   push:
     branches: [main]
@@ -35,7 +35,7 @@ jobs:
           git diff --exit-code e7e2f7934b96f869cc47fa309ad0fe77d7a139dd HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 390f4209585c336148be34c07b7e8e2767e94aa7 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 904904e0d9bfab1aac2fdfdc2e2d05424e322b82 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -70,7 +70,8 @@ jobs:
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
           grep -m1 -E "^flags.* avx2( |$)" /proc/cpuinfo >/dev/null
-          python -u "$S/3f95_strong_temporal_exchange_continuation.py" --fixture
+          python -u "$S/3f95_strong_temporal_exchange_replay.py" --fixture
+          python -m py_compile "$S/3f95_strong_true_phase_position_jacobians.py"
           python -m py_compile "$S/3f95_strong_fixed_prefix_pair.py" "$S/3f95_strong_temporal_coupled_peak_positions.py" "$S/3f95_strong_initial_metric_time_continuation.py"
           python -c "import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__); numpy.show_runtime()"
       - name: Obtain the authentic compact controls of the original eight f7 groups
@@ -79,7 +80,9 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --location --silent --show-error --retry 3 --max-time 120 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/jobs/141699404590/logs" > "$RUNNER_TEMP/eight-f7.log"
+          curl --fail --location --silent --show-error --retry 3 --max-time 120 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/jobs/141706891455/logs" > "$RUNNER_TEMP/exchange-f7.log"
           test -s "$RUNNER_TEMP/eight-f7.log"
+          test -s "$RUNNER_TEMP/exchange-f7.log"
       - name: Reconstruct the same seven physical input files once
         id: prepare
         run: |
@@ -91,8 +94,13 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_strong_temporal_exchange_continuation.py" --parents --original "$RUNNER_TEMP/eight-f7.log" --prefix "$RUNNER_TEMP/four-real.json" --work "$RUNNER_TEMP/time-groups" | tee "$RUNNER_TEMP/time-groups.log"
-      - name: Bind all eight original groups and continue from the actual terminal field
+      - name: Restore all 32 literal physical groups using only accepted controls
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_temporal_exchange_continuation.py" --original "$RUNNER_TEMP/eight-f7.log" --prefix "$RUNNER_TEMP/four-real.json" --groups "$RUNNER_TEMP/time-groups" --chain-log "$RUNNER_TEMP/time-groups.log" --work "$RUNNER_TEMP/continued-spacetime" --steps 26
+          python -u "$S/3f95_strong_temporal_exchange_replay.py" --original "$RUNNER_TEMP/eight-f7.log" --exchange-log "$RUNNER_TEMP/exchange-f7.log" --prefix "$RUNNER_TEMP/four-real.json" --groups "$RUNNER_TEMP/time-groups" --chain-log "$RUNNER_TEMP/time-groups.log" --work "$RUNNER_TEMP/continued-spacetime" --expect 27e2a74b45ac15308d8dfc3d211f82b676a9bdd486d890c06a06a25c8d9b844b
+      - name: Solve full nonlinear material tangents at real phase nodes of the checked terminal
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_true_phase_position_jacobians.py" --prefix "$RUNNER_TEMP/four-real.json" --physical-log "$RUNNER_TEMP/exchange-f7.log" --directories "$RUNNER_TEMP/time-groups" "$RUNNER_TEMP/continued-spacetime" --work "$RUNNER_TEMP/true-phase-nodes" --steps 3 --iterations 300
