@@ -1,0 +1,94 @@
+name: 3f95 actual initial full-metric time-harmonic bridge
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-initial-metric-harmonics.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-initial-metric-harmonics
+  cancel-in-progress: false
+jobs:
+  port:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - name: Pull public main, inspect its rules, freeze the source
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$topic"
+          git pull --quiet --rebase origin main
+          git diff --exit-code e7e2f7934b96f869cc47fa309ad0fe77d7a139dd HEAD -- README.md "$topic/README.md"
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          mkdir "$RUNNER_TEMP/strong-closest-frozen"
+          git archive e366244ff92a3add2a4203164fead9b0f3b6e423 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+      - name: Pull private main and check its current rules
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if test -z "$PRIVATE_READ_TOKEN"; then
+            echo "MR_TOKEN is unavailable; private literal pull has not occurred."
+            exit 1
+          fi
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/strong-closest-private"
+          git -C "$RUNNER_TEMP/strong-closest-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          git -C "$RUNNER_TEMP/strong-closest-private" rev-parse HEAD HEAD:README.md
+          expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          actual=$(git -C "$RUNNER_TEMP/strong-closest-private" rev-parse HEAD:README.md)
+          if test "$actual" != "$expected"; then
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
+            exit 1
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install the recorded host package versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Recover only the original frozen-target solver
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
+          python -m py_compile "$S/3f95_strong_fixed_prefix_pair.py" "$S/3f95_strong_initial_metric_time_harmonics.py" "$S/3f95_short_temporal_cuff_jets.py" "$S/3f95_strong_stationary_cap_windows.py"
+          python -c "import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__); numpy.show_runtime()"
+      - name: Reconstruct the same seven physical input files once
+        id: prepare
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_fixed_prefix_pair.py" prepare "$RUNNER_TEMP/four-real" "$RUNNER_TEMP/four-real.json" --legacy-source "$RUNNER_TEMP/legacy_curvature.py"
+      - name: Measure both complete physical cuff traces on the actual shared prefix
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_short_temporal_cuff_jets.py" --prefix "$RUNNER_TEMP/four-real.json" --angles 1536 --out "$RUNNER_TEMP/cuff-differences.json"
+      - name: Solve clamped physical time harmonics and measure the actual full initial Gram
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_initial_metric_time_harmonics.py" --prefix "$RUNNER_TEMP/four-real.json" --output "$RUNNER_TEMP/harmonic-response.npz"
+      - name: Measure independent stationary cap transitions with their true six spatial jets
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_stationary_cap_windows.py" --prefix "$RUNNER_TEMP/four-real.json" --output "$RUNNER_TEMP/stationary-cap.json"
