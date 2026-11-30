@@ -79,3 +79,9 @@ R1220真正换H1.255/R.498/e.0001/F.005的同一闭体：严格D0<4.911、全pha
 仅续当前HANDOFF/open导航；前完整9704B H、18715B open及全历史链保不可变提交d9a993be37df6da651023e424f3718c247ff9d73的逐字原件/全身份，14原runner hook及全部未知/失败/真父/prepared责任继续。原results/notes/源码/参数不改；此处容量变化不删除或缩减科学。
 
 本条公共Actions真实CLI pull于2026-11-30T21:03:13.654919+00:00至7d904b8ef4a6fbbe91e886e8be37fe51f5f48474后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1221 — Astra-larger-e4e2a2bf-20261126
+
+新全实际物理输入R1221给同一闭体D<4.28、全phase reach>.429、δmat≥1且E3形状商正；两完整round fillet/平面returns/帽的三Gram准确，整reference误差<.48，另一次初始预选target<.33。证明含真实asymmetric clock、全有理内平行Schur多项式及所有固定offset高度的完整凸圈/两圆帽，排异片而非仅曲率；18541B完整稿和5985B六jet源码。剩长颈两行未解，未达1ppm或固定g真精化，继续。
+
+本条公共Actions真实CLI pull于2026-11-30T21:03:16.686739+00:00至24ee79ea7f2898de59dd9e43b926534ee4c4fe01后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

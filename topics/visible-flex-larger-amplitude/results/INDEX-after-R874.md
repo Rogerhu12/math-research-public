@@ -11,3 +11,5 @@
 - [R1219](R1219-two-protected-tangent-planes-give-an-intrinsic-shortcut-on-the-original-low-ellipse-sphere.md)：原低腰/圆领布局全空间也有ε>.34正底，真实改高度/端姿继续。
 
 - [R1220](R1220-a-tall-closed-ellipse-sphere-preserves-every-intrinsic-distance-in-its-protected-waist-through-a-quarter-period-material-motion.md)：新厚高腰闭球全保护腰成对内距真不变；同场reach/幅度齐，waist–cap/full Gram仍须空间修正。
+
+- R1221 — [R1221-equal-perimeter-rounding-realizes-both-complete-returns-of-the-tall-ellipse-sphere-and-retains-a-global-two-sided-normal-tube.md](R1221-equal-perimeter-rounding-realizes-both-complete-returns-of-the-tall-ellipse-sphere-and-retains-a-global-two-sided-normal-tube.md)；真等周长圆化完整两返回、独立全管>.429/D<4.28、材料≥1，整reference<.48/另预选target<.33，剩长颈全g。

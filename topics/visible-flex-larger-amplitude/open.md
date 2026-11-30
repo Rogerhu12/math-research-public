@@ -25,7 +25,7 @@ R1220另给角无关target三函数的一维充分保护条件；P≥3.04本身�
 
 **R1219低布局不可再投算。** 原H=.20固定保护腰/下平圆领在reach≥.1D下，任意全三维自由肩及任何初g都有同两标号内距初>4.456、末<3.124，从而relative ε>.34。H=.46且实r≥.44也排ε≤.07；只知r=.4则不据该式判死。原Run154全8件prepared源/参逐字保控制69267023a345d1920fcf9ad66a7f73d89ab887fc的prepared-run154目录，未启动，不能补造PID/冻结g/结果。R1216–18原局部与几何正面范围保留。
 
-**R1221独立长肩输入在审。** 真物理肩把整个fillet/平面return/帽保持原全三Gram，误差只在实际长颈；新六jet源与完整二侧管各独立核，不覆盖155原输入、不借旧tube，也不把常数量级初始误差当ppm。具体新结论只在完整稿通过后登记。
+**R1221独立新长肩已刊。** 等周长support圆化保真实材料坐标；两个整fillet、两整平面return和全部帽的三Gramexact，剩误差仅实际1.25长颈的mixed/纵行。原R1220同reference全域relative<.48，独立预选E=1+.11λ′²全域<.33。严格全场D<4.28、独立signed法管经标帽transfer后全phase>.429，δmat≥1/E3>0；5985B全六jet源及全18541B稿独立可复算。不是一ppm、不是同g误差趋零，不能覆盖155原输入或借几何证给拟合词。详见[完整R1221](results/R1221-equal-perimeter-rounding-realizes-both-complete-returns-of-the-tall-ellipse-sphere-and-retains-a-global-two-sided-normal-tube.md)。
 
 ## 3. Run155完整实际任务
 

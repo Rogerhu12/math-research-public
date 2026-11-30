@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T21:03:13.654919+00:00在公共Actions临时partial sparse clone真实git pull --rebase至7d904b8ef4a6fbbe91e886e8be37fe51f5f48474；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T21:03:16.686739+00:00在公共Actions临时partial sparse clone真实git pull --rebase至24ee79ea7f2898de59dd9e43b926534ee4c4fe01；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE仍为进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；每结论普通CLI推，NFF立即rebase重推。全部科学仅公开Actions；不增fixture/AST/准入，不减任何原预算。先metadata，单件整读<100KB且非binary；题≤200MB，单件<5MB，MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份不可缺；活输入、真父、prepared、唯一未知原件均保。
 
 完成条件仍为同一个连通闭C²嵌入场、全t强C²、一个固定正定g；D=diam整F0，δmat=max_t min_A∈E(3) max_p|Ft(p)−AF0(p)|≥.2D，材料滑移计入且含反射整体刚体扣除，另δE>0；全t reach≥.1D、全域相对Gram≤1e−6；同g/真实参数/全t实际精化到原solver或机器容差、多相整mesh。作者a6af41f5已删H/δhold；旧比值不改名冒新指标。
@@ -15,7 +15,7 @@ root于2026-11-30T21:03:13.654919+00:00在公共Actions临时partial sparse clon
 - Run155独立完整源、三设计/六fixed/三refit共256物理迭代及21整网正准备投算；实际source/run/PID只从原返回登记。一次共同设计后冻结同一度量系数字节，所有后缀、精化和工人交接保同目标/参数/未减预算。完整原场、metric、下一迭代/阻尼/原报告随完整artifact接续，不把交接冒完成。有限几何/target剖面报告均非连续证。
 - R1217静态全角全三Gram等价、拟合词的δmat/δE条件及同词未标体全法管→所有标帽phase的transfer保留；全拟合管仍须实证。R1218 C²平圆领禁非零线性K，仅alpha最后径basis改为O(x⁴)，其余basis不动；有限分片解析exact旋转障碍不外推任意C²加密极限。
 - R1219已严格排原H=.20布局任意自由肩/共同g：真内距初>4.456、末<3.124，ε>.34；H=.46且实r≥.44亦排ε≤.07。Run154原8完整prepared源/参仍保控制69267023a345d1920fcf9ad66a7f73d89ab887fc，未启动，无PID/冻结g/结果可补造。
-- 新R1221是另一个实际长肩物理初始化，完整新源及全管证明独立审查中；不能覆盖155的原输入或借旧tube。每个已登记结论按原完整稿继续，欠缺全g与真正固定g精化不得用局部/有限证据替代。
+- **R1221已刊。** 同一新等周长圆化肩D<4.28、独立全phase reach>.429、δmat≥1/E3>0；两整fillet/两整平面return/两整帽三Gramexact，旧同reference全误差<.48，另一次预选E=1+.11λ′²全误差<.33。5985B新六jet源完整，剩真实1.25长颈mixed/纵行未解；非ppm且不覆盖155原输入。
 
 ## 历史完整性与未返责任
 
