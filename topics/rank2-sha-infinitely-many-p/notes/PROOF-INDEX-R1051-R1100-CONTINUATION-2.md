@@ -431,3 +431,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1083：全射线Hodge自相关单位与原首导的整张量比较已证明**：承接以zB≠0为前提的真点比较，物理a_j的有理循环自相关W∈Zp[C]×，无class-number除法。固定常数平方根与Qζp^a交域逼其为有理数；各order符号不必同一，但Θ(X)=e²c₁²W_half²Θ(H)全整成立。p∤e时低于|C|/2的首非零modp阶一致，保所有C_p^b原first coefficient；没有给其非零值。 [完整证明](../results/R1083-full-ray-global-autocorrelation-and-original-derivative.md)。
+
+
+**R1082：真三叉Gysin与原q箭头的完整本原Euler比已证明**：全projective q-frame的真degree q(q−1)与原primitive共edge积分q−1抵消；独立核三点kernel全部collision及真π₂。原−43两θ未分歧根t=1精确，Uq=q+1−q⁻ʰa_q(f)=det(1−Frq|T0)。faithful差的norm ideal付完整modp低格；regular处单位，但仍是同一原类，没有提供非零。 [完整证明](../results/R1082-projective-split-ray-tripod-and-primitive-euler-factor.md)。
