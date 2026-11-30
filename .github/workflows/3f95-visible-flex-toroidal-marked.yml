@@ -1,4 +1,4 @@
-name: 3f95 overrun-guarded physical continuation of the exact b33 moving torus
+name: 3f95 near-inlet full Cartesian solve on one authenticated torus parent
 on:
   push:
     branches: [main]
@@ -131,7 +131,6 @@ jobs:
           python -u "$S/3f95_short_toroidal_spectral_96.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --kind ${{ matrix.kind }} --out "$RUNNER_TEMP/torus-spectral96" --steps-48 18 --steps-96 26 --top 4 --dense 4096 --allow-new-target
           N="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$N/3f95_short_full_metric_parents.py" spectral "$RUNNER_TEMP/torus-spectral96/actual-torus-spectral-96.json" --github-output "$GITHUB_OUTPUT"
-          grep -Fxq 'case=r372_f162' "$GITHUB_OUTPUT"
       - name: Add genuine native donor position directions and evaluate their true six-jet fields
         id: native
         if: ${{ always() && steps.spectral.outcome == 'success' }}
@@ -164,6 +163,7 @@ jobs:
           python -u "$N/3f95_short_full_metric_parents.py" stress "$RUNNER_TEMP/actual-stress-sites.json" --chain "$RUNNER_TEMP/torus-stress/complete-stress-continuation.json"
       - name: Reproduce the four previous full-Cartesian updates on the original 62ea target
         id: b33
+        if: ${{ steps.stress.outcome == 'success' && steps.spectral.outputs.case == 'r372_f162' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/toroidal-seven-frozen/topics/visible-flexible-closed-surface/scripts"
@@ -176,8 +176,39 @@ jobs:
           if exact!=("62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5","b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73","1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8",4):
               raise ValueError(("Exact b33 physical source failed to reproduce",exact))
           PY
-      - name: Pay the genuine b33 parent point and compare all 221184 packed versus original interval endpoints
+      - name: Bind the exact 62ea b33 descendant or the independent 37adc stress descendant
+        id: route
+        if: ${{ always() && steps.stress.outcome == 'success' && (steps.b33.outcome == 'success' || steps.b33.outcome == 'skipped') }}
+        run: |
+          set -euo pipefail
+          case "${{ steps.spectral.outputs.case }}" in
+            r372_f162)
+              test "${{ steps.b33.outcome }}" = success
+              path="$RUNNER_TEMP/torus-b33"
+              sites="$RUNNER_TEMP/b33-sites.json"
+              ;;
+            original_6774)
+              test "${{ steps.b33.outcome }}" = skipped
+              path="$RUNNER_TEMP/torus-stress"
+              sites="$RUNNER_TEMP/actual-stress-sites.json"
+              ;;
+            *) exit 1 ;;
+          esac
+          python - "$sites" "${{ steps.spectral.outputs.case }}" "$path" "$GITHUB_OUTPUT" <<'PY'
+          import json,sys
+          p=json.load(open(sys.argv[1]))
+          cases={
+              "r372_f162":("62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5","b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73","1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8"),
+              "original_6774":("37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b","6774fd6c6cfe8ecbc3a7f119e9b232620b6c25a552a0b6e17ad1240e1c2d7b3c","f37ccca61e714fa2b295cd23a8996ac2cfa0d67ebb78d7b44bc3331acbae6a29")}
+          selected=tuple(p[k] for k in ("target","field","coefficient"))
+          if selected!=cases[sys.argv[2]]:raise ValueError(("Wrong independently registered origin",selected))
+          with open(sys.argv[4],"a") as f:
+              for k,v in zip(("target","field","coefficient","path","sites"),(*selected,sys.argv[3],sys.argv[1])):f.write(f"{k}={v}\n")
+          print(json.dumps(dict(stage="strict_registered_inlet_route",case=sys.argv[2],origin=selected)))
+          PY
+      - name: Pay the selected parent's actual point and compare 221184 original and packed endpoints
         id: parent
+        if: ${{ steps.route.outcome == 'success' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/toroidal-inlet-frozen/topics/visible-flexible-closed-surface/scripts"
@@ -187,7 +218,10 @@ jobs:
           F="$RUNNER_TEMP/seven-fitted96.json"
           P="$RUNNER_TEMP/seven-parent/position.json"
           python -u "$S/3f95_short_toroidal_fitted_packet.py" --base-work "$W/archive/base-pairs" --spectral-work "$W/archive/spectral-pairs" --out "$F"
-          python -u "$S/3f95_short_toroidal_composite_packet.py" --chart-work "$W" --stress-work "$RUNNER_TEMP/torus-b33" --manifest "$M" --data "$D" --fitted96 "$F" --out "$RUNNER_TEMP/seven-parent"
+          python -u "$S/3f95_short_toroidal_composite_packet.py" --chart-work "$W" --stress-work "${{ steps.route.outputs.path }}" --manifest "$M" --data "$D" --fitted96 "$F" --out "$RUNNER_TEMP/seven-parent"
+          if test "${{ steps.spectral.outputs.case }}" = original_6774; then
+            python -u "$S/3f95_short_full_metric_parents.py" packet "$P" --fitted "$F"
+          else
           python - "$P" "$F" <<'PY'
           import hashlib,json,sys
           p=json.load(open(sys.argv[1]))
@@ -195,16 +229,18 @@ jobs:
           if len(p["chart"])!=9 or any(p[k]!=v for k,v in expected.items()) or hashlib.sha256(open(sys.argv[2],"rb").read()).hexdigest()!=expected["base_packet"]:
               raise ValueError("New composite source does not bind the exact complete b33 position")
           PY
+          fi
           node --max-old-space-size=1900 "$S/3f95_short_toroidal_composite_directed.cjs" "$M" "$F" "$P" "$RUNNER_TEMP/b33-trig" cachecheck
-          sites="$RUNNER_TEMP/b33-sites.json"
+          sites="${{ steps.route.outputs.sites }}"
           digest=$(sha256sum "$sites" | cut -d' ' -f1)
           node --max-old-space-size=1800 "$S/3f95_short_toroidal_composite_directed.cjs" "$M" "$F" "$P" "$RUNNER_TEMP/seven-parent-point" currentpoint 1 8192 4096 .001 4096 "$sites" "$digest"
       - name: Solve the actual inlet overshoots with full spatial coordinates and seven physical grids
         id: physical
+        if: ${{ steps.parent.outcome == 'success' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/toroidal-inlet-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_toroidal_peak_stress_ci.py" --chart-work "$RUNNER_TEMP/torus-chart" --from-stress "$RUNNER_TEMP/torus-b33" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-seven" --sites 120 --steps 16 --levels 3 --full-matched-grids --marked-energies --coupled-strain --common-inward --full-metric-lsmr --inlet-minimax --measure-diagnostics --expected-origin 62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5 b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73 1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8 2>&1 | tee "$RUNNER_TEMP/new-inlet-physical.log"
+          python -u "$S/3f95_short_toroidal_peak_stress_ci.py" --chart-work "$RUNNER_TEMP/torus-chart" --from-stress "${{ steps.route.outputs.path }}" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-seven" --sites 120 --steps 16 --levels 3 --full-matched-grids --marked-energies --coupled-strain --common-inward --full-metric-lsmr --inlet-minimax --measure-diagnostics --expected-origin "${{ steps.route.outputs.target }}" "${{ steps.route.outputs.field }}" "${{ steps.route.outputs.coefficient }}" 2>&1 | tee "$RUNNER_TEMP/new-inlet-physical.log"
           chain="$RUNNER_TEMP/torus-seven/complete-stress-continuation.json"
           python -u "$S/3f95_short_toroidal_stage_outputs.py" position "$chain" --write-json "$RUNNER_TEMP/seven-selected.json" --github-output "$GITHUB_OUTPUT"
           node "$S/3f95_short_full_metric_progress.cjs" "$RUNNER_TEMP/new-inlet-physical.log" "$chain" "$GITHUB_OUTPUT"
@@ -214,11 +250,11 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/toroidal-inlet-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_short_toroidal_same_parent_goal.py" --parent-point "$RUNNER_TEMP/seven-parent-point/point.json" --child-chain "$RUNNER_TEMP/torus-seven/complete-stress-continuation.json" --out "$RUNNER_TEMP/seven-goal.json" --github-output "$GITHUB_OUTPUT"
-          if test "${{ steps.physical.outputs.accepted }}" = 0; then exit 0; fi
+          if test "${{ steps.physical.outputs.accepted }}" = 0 && test "${{ steps.spectral.outputs.case }}" = r372_f162; then exit 0; fi
           python -u "$S/3f95_short_toroidal_composite_packet.py" --chart-work "$RUNNER_TEMP/torus-chart" --stress-work "$RUNNER_TEMP/torus-seven" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --fitted96 "$RUNNER_TEMP/seven-fitted96.json" --out "$RUNNER_TEMP/seven-position"
       - name: ${{ format('Enclose field {0} · sampled {1} · parent lower {2} · target {3}', steps.physical.outputs.field, steps.physical.outputs.peak, steps.metricgoal.outputs.parent_lower, steps.metricgoal.outputs.goal) }}
         id: cover
-        if: ${{ steps.metricgoal.outcome == 'success' && steps.physical.outputs.accepted != '0' }}
+        if: ${{ steps.metricgoal.outcome == 'success' && (steps.physical.outputs.accepted != '0' || steps.spectral.outputs.case == 'original_6774') }}
         env:
           ACTUAL_GRAM_GOAL: ${{ steps.metricgoal.outputs.goal }}
         run: |
@@ -276,7 +312,7 @@ jobs:
           sys.exit(0 if ok else 1)
           PY
       - name: Report a fully verified unchanged b33 parent after zero new acceptances
-        if: ${{ steps.metricgoal.outcome == 'success' && steps.physical.outputs.accepted == '0' }}
+        if: ${{ steps.metricgoal.outcome == 'success' && steps.physical.outputs.accepted == '0' && steps.spectral.outputs.case == 'r372_f162' }}
         run: |
           python - "$RUNNER_TEMP/seven-selected.json" "$RUNNER_TEMP/seven-goal.json" <<'PY'
           import json,sys
