@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **311 等基边交差零面／完整 N₂ 单位与真实两简单点首一四次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-complete-N2-unit-and-actual-simple-position-quartics.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-complete-N2-unit-and-actual-simple-position-quartics.md)。整厚度普通返回支付本面的 7m−2、Λ、ℓ；同一真实 K 与 germ 给覆盖无穷远的两个首一四次及全二阶差，七原余源与物理支持继续保留。
+
 - **311 等基边／完整奇项乘积与一阶交差零面的首一二次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-original-odd-product-and-zero-cross-difference-monic-quadratic-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-original-odd-product-and-zero-cross-difference-monic-quadratic-recovery.md)。全六低源普通等价五个恢复差及完整 Ψδ；δ=0 整面保曲率两项恢复 F，真实加权均值给首一二次，完整七个原余源与全部物理关系继续保留。
 
 - **unit211／原总均值的固定 K 收缩与非零有序 R/Z 位置式** — [R150-appendix-unit211-marked-cubic-entire-zero-original-total-mean-K-trace-contraction-and-nonzero-ordered-RZ-norm-row.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-total-mean-K-trace-contraction-and-nonzero-ordered-RZ-norm-row.md)。完整原极化和总迹普通返回，保全部 HB 与未平方相位误差消去 B/S；明确两项相位范数及模 7 饱和证明给新的纯位置必要行，全部图与幂零保留。

@@ -159,3 +159,9 @@
 - root全文506逐式从真实T/D/trace重推；literature全文506及e75 (3)–(13)定点独核。三偶差保δn²；DE/两odd恢复/Ψδ全正反、F项精确抵消；δ0完整P2的DP与halfD²曲率两项、F系数/常数及M/Lambda手展一致。无F/X/δ/ell新逆，不按reduced拆乘积。
 - 真实EB/EC完整D交项给weighted首一QX，七剩来源准确；root与literature分别由完整crossN(T0,T2)+N(T1)重推N2，κp²系数3(m−F−z/2)及全部J/H/d2/Lambda项一致。初始二次环境仅相对自由2，不迁完整物理商；恢复差/旧逆/trace-D随动及v³/v²全部回原，保nil/∞，0数学/import/AST/pilot。
 - 4143已实际push8c2e18dfce3b27860f4b2a4be079bf69710f12f0于22:44:57.845961；真pull/read58fb3c783973299c2e2cb221972760709be24b64于22:44:54.437861，两README未变。全部成功源不重播、旧失败尾仍冻；当前原实际K和剩余mean继续，不将本接口报空。私库环境阻塞/有效pull缺口仍按HANDOFF原样保留。
+
+2026-12-01 06:58 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4145 canonicala2e77c0c5c913f1c94618a3ac8d30952e49a640b，13186B/431换行，SHA256ab56f9ab3dee0c5f193437fa73720cb655ef02fd66044ffb5d6f6519e35abec6，create→fetch逐字同。root全文431，literature全文431及f728 §2未取p/u的真实germ/两曲率图定点独审；0数学/import/AST/pilot。
+- 完整N2与weighted mean全系数手核，m2/7的CE/CN四项/KN0=−115320/7^6逐项独立计算；RK有限有理差商是QQ[m,g^-1]元素，(13)整7m−2面ordinary1，不将非零代入冒充厚度证明。Λ/ell只在δ0付款，所有前恢复差/旧逆/trace-D随动保。
+- 原p曲率单位→A有限图合法；真q的mu差完整，Qalpha两展开及Qpos全部五coef手核，∂alpha k−lambda0 k=D G、齐次degree4准确给D5原标签。全(27)两边sigma³gamma³gammaB gammaC lambda²f尺度及u/v/δ/theta_h项独核，(29)方向一致；原quartic首头零面与∞全保，初始free16不迁后继物理商，全七来源续。
+- 4144已实际push8b004793b197168827d608722fa5f7a1b4da0aab于22:49:33.985923；真pull/readb25441f6e834c601fe274acd1bf9473ed79448a8于22:49:30.135836，两README未变。当前纯新E2/weightedP及其它同K新源继续；成功源不重播、旧失败尾全冻。私库环境阻塞与有效pull缺口保持准确记录。
