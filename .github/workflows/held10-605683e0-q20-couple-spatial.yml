@@ -1,0 +1,153 @@
+name: Held10 q20 shortened physical tail with actual nonlinear prefix coupling
+on:
+  workflow_dispatch:
+    inputs:
+      seed_b64:
+        description: Complete gzip checkpoint from an accepted local spatial depth
+        required: false
+        type: string
+      source_run:
+        description: Run containing the named complete spatial checkpoint artifact
+        required: false
+        type: string
+      source_artifact:
+        description: Artifact ID containing seed.json.gz, for direct Actions restart
+        required: false
+        type: string
+      seed_sha256:
+        description: SHA256 from the original accepted event
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-q20-couple-spatial
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: e272eb263c21ed53e2a17788904c6e512cb69fdf
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical dependencies and published source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Recover the original complete accepted and terminal physical fields
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15328869956'
+          run-id: 46289401719
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-input
+      - name: Download a previously accepted complete field if selected
+        if: inputs.source_artifact != ''
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ inputs.source_artifact }}
+          run-id: ${{ inputs.source_run }}
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/spatial-archived
+      - name: Recover the exact spatial seed and artifact client
+        run: |
+          set -euo pipefail
+          python - <<'PYTHON'
+          import base64, hashlib, json, os, re
+          from pathlib import Path
+          inputs=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())['inputs']
+          expected=inputs['seed_sha256']
+          if not re.fullmatch('[0-9a-f]{64}',expected): raise ValueError('Invalid published seed digest')
+          encoded=inputs.get('seed_b64','')
+          runid=inputs.get('source_run','')
+          aid=inputs.get('source_artifact','')
+          if bool(encoded)==bool(aid) or bool(runid)!=bool(aid): raise ValueError('Select one exact checkpoint transport')
+          if encoded:
+              buf=base64.b64decode(encoded,validate=True)
+          else:
+              if not (runid.isdecimal() and aid.isdecimal()): raise ValueError('Invalid source artifact identity')
+              buf=(Path(os.environ['RUNNER_TEMP'])/'spatial-archived/seed.json.gz').read_bytes()
+          if hashlib.sha256(buf).hexdigest()!=expected: raise ValueError('Dispatched bytes differ from accepted return')
+          dest=Path(os.environ['RUNNER_TEMP'])/'spatial-start'
+          dest.mkdir()
+          (dest/'seed.json.gz').write_bytes(buf)
+          print('Verified original complete spatial seed',expected,len(buf))
+          PYTHON
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-spatial-start-${{ github.run_id }}
+          path: ${{ runner.temp }}/spatial-start
+          retention-days: 5
+      - name: Solve original prefix jointly against the full-height physical subdomain
+        env:
+          Q20_SPATIAL_SEED: ${{ runner.temp }}/spatial-start/seed.json.gz
+          Q20_SPATIAL_SHA: ${{ inputs.seed_sha256 }}
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const path=require('node:path');
+            const entry=path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20/live.cjs');
+            await new Promise((resolve,reject)=>{
+              const child=require('node:child_process').spawn(process.execPath,[entry],{stdio:'inherit'});
+              child.on('error',reject);
+              child.on('close',code=>code===0?resolve():reject(new Error('Original scientific process exit '+code)));
+            });
+      - name: Read final project rules
+        if: always()
+        run: |
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Preserve full scientific returns and latest complete iteration state
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-605683e0-q20-coupled-short-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/q20-next/actual/
+            ${{ runner.temp }}/q20-next/config.json
+            ${{ runner.temp }}/q20-next/profile.json
+            ${{ runner.temp }}/q20-next/chart.json
+            ${{ runner.temp }}/q20-next/original-worker-height.json
+            ${{ runner.temp }}/q20-next/node-arithmetic.json
+            ${{ runner.temp }}/q20-next/literal-first-FJ.json
+            ${{ runner.temp }}/q20-next/return.json
+            ${{ runner.temp }}/spatial-start/seed.json.gz
+            ${{ runner.temp }}/q20-rules-heads.txt
+          retention-days: 5
+          compression-level: 1
+          if-no-files-found: warn

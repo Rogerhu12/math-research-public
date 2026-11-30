@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`97fcacc60dcd894452aa2430886afd9a596feb35`（2026-11-30 06:45 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`6c7d57f7ee622a303c3d65a25a3b5e70d2e48659`（2026-11-30 06:50 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`1f105a24f780b42980d806d3cd72cda9f93fb946`（2026-11-30 06:20 UTC核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，已回收完整归档`../recovered-artifacts/<artifactID>/`。前会话旧host目录在本机不存在，不能冒原路径字节可用。
@@ -53,6 +53,6 @@ mixed15/M64 新诊断：[完整计数](notes/2026-11-30-605683e0-mixed15-m64-mes
 
 ## 当前继续
 
-1. q20原同Cauchy外领已实测4种RK及默认根起点可修，仍未全尾；见[完整回执](notes/2026-11-30-605683e0-q20-full-cut-inward.md)。新满24H空间BVP已真接受到53/1152段（2592行残差2.680159108874146e−10），全54×48态SHA f89b074e…保留；54段默认内根guard失败，[全部空间回执/入口](notes/2026-11-30-605683e0-q20-spatial-first.md)已登记，不重跑该失败。并行16×4幅值延拓和新的内根/切口输入，最后真DN重配前缀；切短区域和临时线性Robin不冒原完整尾。
+1. q20原同Cauchy外领已实测4种RK及默认根起点可修，仍未全尾；见[完整回执](notes/2026-11-30-605683e0-q20-full-cut-inward.md)。满24H空间BVP已真接受53/1152段（2592行2.680159108874146e−10），全54×48态SHA f89b074e…；54默认guard失败，[空间回执](notes/2026-11-30-605683e0-q20-spatial-first.md)已登记。新`couple_spatial.py`把53真DN的全部74×24导数、完整短域audit接原完整固定前缀，临时内Robin清楚标识，尚非1152全尾。并行细格幅值延拓已真到.03（artifact15352749665、残差7.92752e−10），继续全幅/新切口与真实seam。
 2. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
 3. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。
