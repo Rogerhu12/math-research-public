@@ -50,7 +50,7 @@ python -u scripts/3f95_root_cooriented_free_grip_pose.py --out /tmp/3f95-coorien
 python -u scripts/3f95_root_cooriented_free_grip_pose.py --out /tmp/3f95-cooriented-pose-observer --observe-dir /tmp/3f95-cooriented-pose --observe-index 2 --x 12 --y 16 --modes 4
 ```
 
-随后真实细化源scripts/3f95_root_cooriented_refinement.py@51f70032c3f75d77c1dec128a53ff3a411da175a，以Boehm插结精确保留第六位置，x24/y32/modes6、三fit及第四独立观察。当前工作流提交0a5e629499b309db609fdedbb1b2cf794fc8ec73，实际run46465623185/job142013368700在运行；截至本稿只有旧六步已付，尚不报新细网接受。
+随后真实细化源scripts/3f95_root_cooriented_refinement.py@51f70032c3f75d77c1dec128a53ff3a411da175a，以Boehm插结精确保留第六位置，x24/y32/modes6、三fit及第四独立观察。当前工作流提交0a5e629499b309db609fdedbb1b2cf794fc8ec73，实际run46465623185/job142013368700现已全部成功；四个细化实体和第四独立网见下方第5节。
 
 新细化另加入真正远底点的held支撑门.05530。Ω包含T⊕B_.010602，故(0,.70960,−2h)是真静底点。δ=α_i−α_f=.0812、原握心加T后的(Y_i,Z_i),(Y_f,Z_f)给
 
@@ -63,3 +63,25 @@ L=(.70960−Y_i)sinδ−.228056473465(1−cosδ)+Z_i cosδ−Z_f。
 本run于2026-11-30 16:12:34 UTC完成两个部分/稀疏clone后的literal pull --rebase。public读HEAD d7648ba73a97848bd12cb304b063a74cba75e520；private读HEAD d60e31f996b60e4b8f9009c984b213c8181ce76c。公根/题/私根README blob仍分别99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、612306433cb794ac70a51af85982b308e990c43a、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。新细化run实际双pull/规则检查也已成功，准确HEAD待终录后补，未冒API读取为Git同步。
 
 宿主执行器实际unavailable时按根§8仅小文本API保全源与本记录。修改课题外唯一workflow用于真实同g求解、双库规则同步和细化复现，不产生持久计算数组。六次有限观察改善是继续求解的依据，不是完成声明。
+
+## 5. 已完成的空间/时间真细化四步
+
+run46465623185/job142013368700全部成功。先前六个实际文件逐SHA准确重生到原6ed422db；然后Boehm插结至x24/y32/modes6，169533真实自由，三个fit尺寸76×661×20、142×785×34、162×809×41，4次确实接受。插结六jet的实际最大变化从位置2.12e−22到二阶2.89e−15，独立第四网的二阶3.55e−15；这是浮点插结的实际对照，目标完整g及父的位置表达均不另改。
+
+细化生产源3f95_root_cooriented_refinement.py@51f70032c3f75d77c1dec128a53ff3a411da175a，实际SHA **0cf2e0666c8cded44cd8ac3c345d38be9014a97b2405089b5df42780890a27c2**。定价仍39fd255cb780e63827f1800232dc702a695aa615fd2271bb063f57d8930d510d，未混后来曲率分离/CG方向。第四独立网182×833×48，直接父6ed422db在该网为5.343843025059317e−6。
+
+|细步|实际文件SHA256|三fit最大|第四独立峰|第四K样值|
+|---|---|---|---|---|
+|1|1e4d89b3ad79dfe1e83637d8d79417021a1424813721b423c20c76b906cfa51b|0.000005275390517995399|0.000005275219378726628|8.94357247571551|
+|2|59f372dfc30c6826748b7e5e88f9ecfbec1ecad3e40e8a5351cf2aba7d4c2696|0.000005234587426048394|0.000005244165863993640|8.94301651100227|
+|3|14c0b8ba2835bca0fa8a114a0c628db852eb72077aecaedc1013f9cfdc84ee48|0.000005186977245290196|0.000005209958748293306|8.94369957087143|
+|4|3cb25ab385f106899343e037881cce73183726f8b0a47bad97c403df1e7ea6d0|0.000005146500752650355|0.000005169680851038352|8.94423046494432|
+
+末3cb25ab3在第四网的峰位置(−.371,.0014370370370370353,π)，C0控制界2.84273352101999e−6，真实held支撑值减余量后.05618881420852307；第四最小投影Jac样值.999087088159702、Gram行列式.9999930417776712。四真子场在三fit和第四观察均逐步改善，仍未到1e−6，自己的连续全域Gram/法管尚未付。原6场和细4场的物理增量必须用正确的空间/时间基底解释。
+
+```bash
+python -u scripts/3f95_root_cooriented_refinement.py --current /tmp/3f95-cooriented-pose/position-06.npz --out /tmp/3f95-cooriented-refined --x 24 --y 32 --modes 6 --steps 4 --sites 24 --rounds 24 --fit-indices 0 1 2 --minimum-held .05530
+python -u scripts/3f95_root_cooriented_refinement.py --current /tmp/3f95-cooriented-pose/position-06.npz --out /tmp/3f95-cooriented-refined-observer --observe-dir /tmp/3f95-cooriented-refined --observe-index 3 --x 24 --y 32 --modes 6
+```
+
+该run在2026-11-30 16:46:01 UTC实际双partial/sparse clone+literal pull后，public读HEAD **0a5e629499b309db609fdedbb1b2cf794fc8ec73**、private **0ac48330328d22ced164fead3543f47b97411f34**；三规则blob仍为前述原值。根已经直接读终录，而不以API猜HEAD。下一真实run46475625221/job142048870190将严格重生到本末场3cb25ab3，接上完整Jacobian240迭代/新曲率峰约束并保留线性目标余量9.0249，实际曲率门仍9.025；两请求步尚未完成，源/新工作流c93d60884a3182f65e1fbaed660e6837be912805另记。
