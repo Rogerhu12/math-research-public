@@ -590,3 +590,6 @@
 
 
 **R1084：原第二函数乘法与 Cartier 的指定非零作用值**：由真T_q0Ωf≠0取最小p-unit系数c_d，再joint选ℓ、原q使N=qd+ℓ被p^m整除，完整H_I f_*卷积只余q Î(ℓ)hℓ c_d。全frame Fourier给每预定m≥2的实际C^m(H_I f_*)非零；m=2输出就在真Ω(SS)。这仍是指定算子值，尚不等于完整水平修正后的算术迹非零。 [完整证明](results/R1084-native-second-function-actual-cartier-operator-value.md)。
+
+
+**R1084：原完整水平修正的同一 Cartan 算术读者及非零作用**：全整Hecke序择ℓ_D使真实Σ_all KℓFℓ=0；regular Frobenius在对应split/nonsplit Cartan normalizer标记上恰一固定提升。完整函数B保原全部Artin/horizontal质量，bad⇒FixSum(B)=0；实际p′ Cartan全平均给C²(Bf_*)≠0，且原mass的H-norm非零、输出生成free H轨。仍需同一算子迹非零。 [完整证明](results/R1084-complete-horizontal-cartan-reader-nonzero-action.md)。

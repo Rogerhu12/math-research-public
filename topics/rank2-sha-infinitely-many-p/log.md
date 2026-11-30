@@ -157,3 +157,6 @@
 
 - 2026-11-30 10:40:48 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：拆发表819末节。根全核源1/q尺度及J的j(k/q)、N∈p²使j((N−qj)/q)=j(j)、所有卷积共同频率、最小d排全部低项、q>2ℓ/d+1排高项与multiplicative分支；真GL2 Cheb付辅助ℓ非零trace和同原q全标签。m≥2量词及原H-quotient完整保留。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开60070bee39372074ffe40fd5aa530ba952b563b6、私库fc5ddd7765a13e6f661bbc8fb3d719c9c3278167，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 10:40:47 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 10:49:21 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表4b85，根与arith独立核全sw整Hecke/字段仅p389q、L∩V、Σall缺陷式、regular Cartan mass1、全proper Pic/两方向2/h、p′ projective平均及原mass free H轨。明确split是quadratic K而非ring class全分裂。H9915B和open94216B逐字归档；H补回此前9777B归档直链，旧未闭问题全部保留。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开9e3a67d45516803c1ab09be0c3b01a57a9425809、私库4bcd14f90c7c1b6f344b61a128cac05e2955e8ac，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 10:49:10 UTC；执行端均不可用，未执行成功。
