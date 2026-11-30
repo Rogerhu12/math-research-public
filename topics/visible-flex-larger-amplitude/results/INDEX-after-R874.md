@@ -373,3 +373,5 @@
 - [R1175](R1175-a-closed-three-dimensional-length-restoration-on-both-spatial-channels-with-both-true-rim-collars.md)：同原g整叶长度/真实两帽turn开领/全管同付，余角行真实上界<.080。
 
 - [R1180](R1180-one-two-cap-sphere-returns-every-radial-metric-row-and-both-full-flat-sides-under-an-even-axial-bend.md)：全角径行/两整侧/两非刚帽闭合；局部焦半径付，整宏管及余角行未付。
+
+- [R1177](R1177-two-prescribed-rigid-collars-disagree-at-a-real-parabolic-arc-and-an-exact-spatial-return-crosses-the-sector.md)：真实C²双刚领冲突/短场重排面积floor，另非刚全turn负V半周精确；自由全场仍续。
