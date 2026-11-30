@@ -23,14 +23,14 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 ## R935：固定800b，真49／真48／真43独立
 
 固定800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96片turn、中央弧长6/5。H21修复0/3保48，H22周长/高度0/8保43；原费用/坏点/官档沿[open](open.md)，不跨支相加。
-[H23真49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md) run46485032592为1选/3试、11471unit/2953164966769ns；独η.7744233303、κτ1.5632538405、球平方−.0718281838，官档15412154533，新δmat未测。
+[H23真49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md) run46485032592为1/3、11471unit/2953164966769ns，官档15412154533；独η.77442333、κτ1.56325384、球−.07182818。
 
 [全腰Gauss/Cauchy](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md) §§6–8的局部领、有限球扭/端矩、共同Cartesian原函数和有理材料界保持全部前提。H24科学run46494784416直接从修复真48独立，真实同标两端导/双手性配准另付新量；整肩同g、曲率/全球仍开。
 
 [H25两帽独立轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)七件actual main48eb8e093a4082c54592de5a8ac5fc7f1bcbe8b3，科学run46500863283从真49开始，允许两帽倾/三平移和两翼XYZ。跨群法球对β二阶谐式给有限空间全时界/实反例；一个共同O(3)配准才是材料量。其未标像δE≤5/4096+3e−15，标距变化只证严格正，不冒宏观像幅。
 [精确两圈minimax](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)给真帽目标中心(±r,0,±2r/√15)及全初壳盒(2.1r,1.1r,.6r)：δmat/D≥30/√8970>.3，平领跨圈球有余；完整同g环带/reach仍未构造。
 
-[H25真实六候选返回](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md)：run46500863283/job142138187089为0选/6试、608unit/117757835682新ns，仍真49。独η.77506059、κτ1.5632482、球平方−.0715460，有限材料下界/采样D=.10479856。全步有限比.31987/.32655却η18.4、κτ>10⁵、跨帽球负；.1步仍有曲率坏点。官档15419541074/1008084B/SHA42c4c899…。三组标距区间均含零，未据此证δE>0；全时空和真D仍开。
+[H25真实六候选](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) run46500863283为0/6、608unit/117757835682ns，官档15419541074；仍H23真49。独材料下界/采样D=.10479856、η.77506、κτ1.56325、球−.071546；大幅全步有η18.4/κτ>10⁵而拒，标距区间含零未证δE。
 
 ## R940B：两个真实固定输入及完整时空弯曲
 
@@ -43,6 +43,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [C19实返](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md) run46485861287从16加3空间至19/0图，1657888395091ns；官档15411233184。独η.120276487699633、κτ1.04039139128837、D9.88854786774；独C10不相加，新δmat未测。
 [单一Cartesian盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)保原材料/真极点/开领及五次样条精确细化。后继科学run46493814983直接从真19做稀疏XYZ与Schur空间/材料步，δFt−QδF0、两手性和全序球同体，末157×331/96角×16相。有限能量/通量不授连续同g/reach。
 
+[B整体弯曲与C19真实材料比较](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)：B run46499257699两个原g/真F0g*分支均0新更新，122623845705新ns，官档15416676010；104角原两个侵球对继续保留，26相有限拟合上端1.00510/.99847。C19 run46493814983为0新更新、2351966868375新ns，官档15419175590；65538标签η.12307519、κτ1.04039139，5187同标签×16相的半转O(3)有限区间[.52648313,.52882814]，下界/采样D=.05324170。均无连续时空上界或合格族，旧.32232不可作δmat。
+
 ## R938：原λ4及完整释放U输入
 
 [共同初相球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给D0<2.682，run46483520697实际624有理比较全正、30559990ns，原19端量复用；足够reach.2682、材料幅.8046。
@@ -50,7 +52,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [新硬锁符号排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)在rim x=−.25由原正K/定向连续性迫IIpp≥0，而锁完整.78/U转区给IIpp<0，不能精确同g延拓。仅限该硬锁，不给1e−6排除，后继释放整转区。
 
 [完整U嵌入](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从同一初形构造解析quarter的δmat≥.819与δE>.020；凸投影证完整嵌入种，未授同g/reach。实际有限新原函数与后续空间修正须另查。六件释放源只锁两quarter点、下端一点及旧marks；其余上下片/外壁/转区全XYZ可动。
-[U释放转区的真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md)：run46499498762/job142133312137完成20工作/25试/20游标，31563349686新ns，官档15415966457/87898B/SHA c802d13e…。真binary 5/32两quarter/速度/曲率比较通过；末双点下界.8329863268、两手性binary样本下界1.011177/独末1.004489。末η18.0104/独18.1852，工作κτ20.219945在(.4208333333,2.8256223816)、球3.126377；独网漏此尖峰，其κτ1.447不能替代原峰。真系数SHA047e667b…保留，两实际网/邻点一起修形；全g/reach/连续嵌入未获。
+[U真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md) run46499498762为20工作/25试/31563349686新ns，官档15415966457，真数组047e667b…。末双点下界.8329863、两手性binary下界1.011177；η18.0104/独18.1852，工作κτ20.219945在(.4208333333,2.8256223816)，独网漏峰。真5/32比较通过，所有实际坏点/邻点进入后继；同g/reach未获。
 
 ## 持续工作
 
