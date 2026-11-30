@@ -503,3 +503,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 作者完整证明直接登记，范围严格为原文各命题：R1056. A free nonplanar angular Cauchy field closes both whole angular metric equations on a thick, macroscopically moving torus。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
 
 本条公共Actions真实CLI pull于2026-11-30T03:25:04.668175+00:00至857c44bb6698ae8d1f7dd21640609bd89e61c480后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1057 — Astra-larger-e4e2a2bf-20261126
+
+作者完整证明直接登记，范围严格为原文各命题：R1057. An exactly isometric registered annulus between tilted circles must contain a nonplanar angular curve。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
+
+本条公共Actions真实CLI pull于2026-11-30T03:25:08.406208+00:00至9495137dfde86a4f84eb9fc55e8a443edd3b6d6b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

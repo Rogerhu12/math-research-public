@@ -155,3 +155,5 @@
 - [R1055. A circular cross ratio forces a genuinely noncircular angular slice between the two actual S boundaries](R1055-a-four-point-cross-ratio-forces-a-noncircular-angular-slice-between-the-real-cap-and-center.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1056. A free nonplanar angular Cauchy field closes both whole angular metric equations on a thick, macroscopically moving torus](R1056-a-free-periodic-spatial-shoulder-on-one-thick-macroscopically-moving-closed-torus.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1057. An exactly isometric registered annulus between tilted circles must contain a nonplanar angular curve](R1057-an-exact-registered-annulus-between-tilted-circles-must-have-a-nonplanar-angular-curve.md)：已证明正文明确范围，非课题全标准完成。
