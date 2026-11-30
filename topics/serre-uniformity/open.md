@@ -52,6 +52,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1551](results/R1551-original-multiplicative-Cartier-full-positive-Miller-and-Tate-weight-block.md)全Kβ固定使α=dB/(ZP)=dlogG，真实D^p=D及S(F)^p=(1−D^(p−1))F；完整P3含B0/B1等价S(M)=χrem(X^aW)+BP/A1，并锁单一真实J、末槽W0。原Tate框给α=c^kΔ^g dQ/Q，U_p保系数时须反射B↦1−B，全权p+1正则块平方一。全部Ev的j尾及第p槽保；母η²由两实际theta格得整数A(pn)=A(n/p)，不代指定卷积非零。
+
 [R1549](results/R1549-original-bounded-physical-zeta-Verschiebung-charts-and-positive-supersingular-phase.md)同一短框的c^m=ξ^pR+S给唯一奇Ψ=YR，dΨ=(g−fξ)ω；完整GM、弦切f s−s^p及全可分核trace成立。实际V的T^p−fT=−Ψ经O图粘成跨SS真正规化，锁[p]首槽−g^(p−1)。原Δ=−432及Baker实尺度给E_(p+1)=12g=−24H，全部Kβ∈Fp×，原有向三挠相位统一+1。没有改选modp² lift或令节点本身Fp；原P2/P3共零仍待。
 
 [R1547](results/R1547-original-dual-Gauss-Lobatto-rules-and-physical-two-period-convolution.md)原P及Df₁的H给同一Beta的两真规则，完整差恰∞留数；首次漏槽−F_a/m，原P2的Bᵖ消导仍留−E_n/(3a)端项。反序P/H恰同一物理cubic的f/g两Hasse行，全部P3固定权之∞项为−[tᵇ]zᵇD/(fg)/m。D_b=−W(0)不可由Euler恢复，真双周期仅在b<p段替换；完整H根和/∞项、零支不略，尚无不相容。

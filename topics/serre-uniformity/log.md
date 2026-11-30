@@ -170,3 +170,11 @@
 - 根手核Hessian、syzygy、两条割线及H=−16x_rB_r²/J=±128y_rB_r³；明确参考c4/c6给±24扭。亲读BD原式10–14/20–23、Th8.4及Cor8.5，F(1,0)=1且允许原CM目标，不能套无解。
 - 全文纸证无数学程序；真必要结构已接open/results并归档H。R1546全SS尾、R1551全P3实际Cartier及同Z全局兼容继续，O0–O6全OPEN。
 - 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:35:29 UTC读595c23b18e552e7f312627c3e822af0e98657de5，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1551 原完整Cartier行与真实Tate正则块
+
+- 根逐式核α全留数/dlog、D^p=D、所有degree界与含0/1全节点Vandermonde；原P3双向判据及J_N=W0、完整有理序列复原全含，未省χ≠0和P2低前缀。
+- 同物理c4/c6微分尺度锁E4/E6、t(Q)、c^p=−c和α=c^kΔ^g dQ/Q；绝对Cartier撤根后保反射，准确weight p+1全块/两特征重数不冒认原Igusa整格。
+- 亲读NIST满二六变换/η变换及Huber等作者原稿Lemma2.2(2.15)，两平方惰性直接证整数A(pn)=A(n/p)。全部Ev多项式和H行第p槽保，未从母形式谱推出指定非零。
+- 全文纸证无数学程序；旧H逐字归档并以open保较早O1全部公式。R1546 SS完整主部、R1552固定源、R1553同Z继续，O0–O6全OPEN。
+- 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:43:12 UTC读e013cbb762ac94aee97c26ff0ceeb2cf5f39854a，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
