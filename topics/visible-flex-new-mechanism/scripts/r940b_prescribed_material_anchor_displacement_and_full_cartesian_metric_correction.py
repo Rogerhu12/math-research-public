@@ -29,8 +29,19 @@ class Pinned:
         b=a.B[0]@model.M;v=b[ix]
         _,R,perm=qr(v.T,pivoting=True,mode='economic');d=abs(np.diag(R))
         keep=perm[:min(8,np.count_nonzero(d>max(d[0]*.0001,1e-10)))]
-        if len(keep)<3:raise ValueError('too few independent global material anchors')
-        self.ids=ix[keep];self.weights=w[keep]/sum(w[keep]);self.values=b[self.ids]
+        ids=list(map(int,ix[keep]));weights=list(map(float,w[keep]))
+        if len(ids)<2:
+            if not ids:
+                ids=[int(np.argmax(np.linalg.norm(b,axis=1)))];weights=[1.]
+            j=ids[0];base=b[j];perp=b-np.outer(b@base,base)/(base@base)
+            distinct=np.linalg.norm(perp,axis=1)>max(1.e-9,np.linalg.norm(base)*.0001)
+            dx=np.linalg.norm(xyz-xyz[j],axis=1);dy=np.linalg.norm(end-end[j],axis=1)
+            distinct&=dx>1.e-6*a.D
+            if not np.any(distinct):raise ValueError('the entire spatial basis has no second independent physical site')
+            k=int(np.argmax(np.where(distinct,abs(dx-dy),-np.inf)));ids.append(k);weights=[.5,.5]
+        self.ids=np.array(ids,dtype=int);self.weights=np.array(weights)/sum(weights);self.values=b[self.ids]
+        self.anchor_selection=dict(weighted_registration_sites=len(top),independent_witness_sites=len(keep),
+            used_two_point_distance_recovery=len(keep)<2,active_physical_sites=len(ids))
         U,d,Vt=np.linalg.svd(self.values,full_matrices=True);n=len(d)
         self.pinv=(Vt[:n].T/d)@U.T;self.null=Vt[n:].T
         self.bt=model.BT@self.null;self.bh=model.second@self.null

@@ -629,3 +629,5 @@ H31从真实57收紧三网共同阈值：scripts/r935_tighten_both_finite_tangen
 [H30两个实际分支各4步](computations/r935-actual-two-finite-material-and-curvature-branches-65-and-wide-four-20261130.md)：真实65与高幅4各自末态/费用，曾到.3的材料状态仍有曲率/法球失败，全部条件继续同体解。
 
 H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材料矩，真实三维sigma成员各自全体测；源scripts/r935_replay_physical_fields_from_the_joint_material_and_metric_moment_problem.py，数学沿共享Gram§4。
+
+[B11锚首尝试真实失败及两点合法后继](notes/2026-11-30-r940b11-first-material-anchor-attempt-and-two-site-recovery.md)：0新/47255416893ns，不要求无关第三点，完整8段必要重建另计。

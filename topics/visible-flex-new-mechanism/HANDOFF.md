@@ -33,6 +33,8 @@ H29真57官档15424721248（52+5/10），独η.44114524/κτ1.169427/球−.0055
 旧原B/真F0 g*相移支各+2/+1，官档15411849296；整壳弯曲零增、104角侵球对沿open。静止g*首步官档15421001792为独立1空间0图。
 二次空间场固定段数不能宏幅收敛，原证明沿open。四段真1+1官档15423367684，新1空间0图，136角η.00669604/有限材料比.000808。后继[两非交换材料率](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)三源[真实零新增](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)run46514037929/官档15425130058；两有限厚度过的未接受支η.01863/.07439、材料下.04226/.08127可各自修形，[真实材点锚/放大铅笔](results/R940B11-prescribed-material-displacement-at-finitely-many-labels-during-a-spatial-metric-correction.md)三源读取两实proposal，≤8材点锚按PSD区间1→48分级放大，余空间polar/Hessian修g，8时段整Gram；原1+1不加步，g*独立。
 
+B锚首run46521051396在三marker人为条件停，0新、47255416893ns，官档15426413966；两源已改真实两点段长证，退化SVD合法；原完整8段未存，必要重建另记新费。
+
 ## R940C：固定C的完整19体
 
 C19官档15411233184；两个零增后继/全部旧有序肩峰沿open，五源已[真加2至C21](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：run46512837023，官档15424335788；136角η.123608276/κτ1.064076/球侵3.602e−5，有限材料比.05235779。旧D两真实标签已恢复并随位移更新；[全ambient有限变形](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)三源接C21真q，正ℓ的timelike lift全R3可逆，三网含136新坏点及旧D对、152新独网；真实双端/全六迹重测。有限D不代连续D，旧已知端点必须保留。

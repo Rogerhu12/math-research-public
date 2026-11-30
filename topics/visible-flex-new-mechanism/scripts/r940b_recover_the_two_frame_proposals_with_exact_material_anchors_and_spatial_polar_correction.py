@@ -75,9 +75,10 @@ def main(donor,source,out):
         seeds=[old['finite_tradeoffs'][k]['parameters'] for k in ('0.03','0.12')]
         for no,p in enumerate(seeds):
             times=np.linspace(0.,1.,9);curves=np.stack([z[0] for z in proj.path(times,p)])
+            arrays['baseline_'+str(no)]=curves;save()
             pin=Pinned(proj,curves[-1]);anchors=[label(fit.g,int(i)) for i in pin.ids]
             branch=dict(source_parameters=p,previous_status='real_unaccepted_frame_proposal',anchor_labels=anchors,
-                        anchor_weights=pin.weights,proposals=[],full=[],accepted_spatial_corrections=0)
+                        anchor_weights=pin.weights,anchor_selection=pin.anchor_selection,proposals=[],full=[],accepted_spatial_corrections=0)
             st['branches'].append(branch);arrays['baseline_'+str(no)]=curves
             baseline=[read_rule(a,curves,D,contacts if j==0 else (),True) for j,a in enumerate(real)]
             branch['baseline_in_the_new_eight_time_sections']=[reduced(r) for r in baseline];save()
