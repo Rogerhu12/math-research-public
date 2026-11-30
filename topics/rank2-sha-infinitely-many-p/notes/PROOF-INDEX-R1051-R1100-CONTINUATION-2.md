@@ -593,3 +593,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：惰性研究p的完整准典范两系数判据**：Gross level2全p(p+1)轨与endpoint实际389旗给真tame参数u，z=t^{p+1}为原Cp层uniformizer；完整log迹至m⁴严格为g_p z+g_{2p+1}z²/2+g_{3p+2}z³/3，含p幂分母的全部高尾仍在m⁴。N=0杀首格，后二系数modp同时零当且仅当当地X²；不以φ的线性项替全驯迹，非零仍待证。 [完整证明](../results/R1082-classical-inert-quasi-canonical-two-coefficients.md)。
+
+
+**R1081：固定E137双惰性下降和原整格第二除法**：显式2-descent给rank≥2，K−7原P1由GZ/Kolyvagin固定杀。p3mod4且tester t惰K、CMi；真F_t²=−t和完整(t+1)/p迹付FS，normalizer/−I付共同Chebotarev。bad通常Sha给正strict d≥3，旧及混首导零；D°与整J=DD°/p、真实旧面修正A_t付二阶FS，故原p²点P∈X²kerN，无负扭曲Sel维数假设。∞p非消尚未证明。 [完整证明](../results/R1081-cm137-double-inert-integral-second-division.md)。
