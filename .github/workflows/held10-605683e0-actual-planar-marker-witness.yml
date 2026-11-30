@@ -1,0 +1,103 @@
+name: Held10 measure the complete equator support witness for an actual changing protected window
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-actual-planar-marker-witness.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-actual-planar-marker-witness
+  cancel-in-progress: false
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: r052-wide
+            run: 46443302179
+            packet: 15390706673
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      VARIANT: ${{ matrix.variant }}
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 3a433e3b6753e1e95169ac96832405b1eeae28dd
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical dependencies and published source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/cone-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Materialize all original physical and prefix sources from pinned manifests
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          for fn in manifests:
+              for row in json.loads(fn.read_text())['files']:
+                  p=dest/row['target']
+                  data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',row['revision']+':'+row['path']])
+                  if len(data)!=row['bytes'] or hashlib.sha256(data).hexdigest()!=row['sha256']:
+                      raise ValueError('Different source for '+row['target'])
+                  if not p.exists():
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      p.write_bytes(data)
+          PY
+          python -m py_compile "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/"*.py
+          echo "92ad381ae8802f0460df84259d8bc99b6fc59a2f90546efea0140e4cdd43eed1  $TOPIC/scripts/resume_605683e0/q20/regular_cap_r052_w030.json" | sha256sum -c -
+      - name: Recover the complete R=.52 W=.30 M13 field and true regular cap for the tangent-angle basis
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ matrix.packet }}
+          run-id: ${{ matrix.run }}
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/initial
+      - name: Compute the true opposite-normal support separation and holder chord on the actual equator
+        run: |
+          python -u "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/actual_equator_marker_budget.py" --source "$RUNNER_TEMP/turn-native/bundle/topics/visible-flexible-closed-surface" --seed "$RUNNER_TEMP/initial" --out "$RUNNER_TEMP/equator-witness"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-equator-witness-rings-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/equator-witness
+          if-no-files-found: warn
+          retention-days: 90
