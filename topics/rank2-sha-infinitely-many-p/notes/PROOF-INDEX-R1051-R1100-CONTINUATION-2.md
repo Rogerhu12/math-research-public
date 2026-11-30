@@ -452,3 +452,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1083：原固定判别式−16的CM值严格非零已证明**：Chen精确临界多项式为H₋₁₉²F₆₀，F₆₀不可约；原商B/〈1/2〉的有理j具有CM判别式−16，整个389标记纤维均非零。因此原zB=i(17+10i)rB有rB∈Q×，清除全局比较和tensor恒等式的固定非零前提；原Heegner首导本原仍未证明。 [完整证明](../results/R1083-fixed-minus16-cm-nonzero-critical-polynomial.md)。
+
+
+**R1081：原完整norm循环及真实支撑上的固定非零尖点周期已证明**：同一Γ(F_E)的真Sczech同态读全部u二次权，独立加法与q分布给C₁⁄₈=q(q+1)A*/8、L(gT₂₈₀g⁻¹)=−280A*；A*=−192A₈、A*/(c_Ec_B)∈Q×，Kummer可使此实际权亦为p单位。全部其余u未被消去，仍未证明原S₂非零。 [完整证明](../results/R1081-complete-norm-cycle-sczech-parabolic.md)。
