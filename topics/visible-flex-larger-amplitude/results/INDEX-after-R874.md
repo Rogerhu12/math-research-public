@@ -89,3 +89,5 @@
 - [R1213](R1213-a-spatial-full-meridian-reversal-closes-both-passive-ends-and-a-free-rectifying-strip-realizes-all-three-rows-on-the-original-flat-cylinder.md)：原完整纵向返回和独立全周期flat三行；新材料位移<.027D排当前小控制。
 
 - [R1215](R1215-the-registered-six-packet-sphere-and-its-position-window-under-the-revised-material-displacement-criterion.md)：原六包真实新材料幅度及dense固定位置窗极限均不足，换完整输入继续。
+
+- [R1216](R1216-a-closed-moving-ellipse-waist-sphere-a-two-sided-normal-tube-and-the-meridional-length-constraint-on-its-metric-design.md)：完整新椭圆材料幅度/整法管/商正，原参考g的真实路长不足；共同度量设计须先付更强P条件。
