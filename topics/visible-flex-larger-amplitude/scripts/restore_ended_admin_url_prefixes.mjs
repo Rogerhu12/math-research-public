@@ -11,6 +11,17 @@ const binding=JSON.parse(text.slice(at+marker.length,-5));
 if(binding.schema!=='ended-admin-url-prefix-v1')throw Error('Wrong schema');
 const digest=(name,value)=>crypto.createHash(name).update(value).digest('hex');
 let paper=text.slice(0,at);
+if(binding.links?.length){
+ const intro=/\n<!-- ended-admin-url-directory -->\n[^\n]*\n<!-- \/ended-admin-url-directory -->\n/g;
+ if([...paper.matchAll(intro)].length!==1)throw Error('Directory notice count');
+ paper=paper.replace(intro,'');
+ for(const t of binding.links){
+  if(!/^H\d+$/.test(t.tag)||!/^https:\/\/github\.com\/Rogerhu12\/math-research-public\/blob\/[0-9a-f]{40}\/topics\/visible-flex-larger-amplitude\/$/.test(t.prefix))throw Error('Wrong identity prefix');
+  let count=0;
+  paper=paper.replace(new RegExp('\\x60'+t.tag+'/([A-Za-z0-9_./-]+)\\x60','g'),(_,path)=>{count++;return '<'+t.prefix+path+'>';});
+  if(count!==t.count)throw Error('Source URL count');
+ }
+}
 for(const [i,t]of binding.tables.entries()){
  if(!/^https:\/\/github\.com\/Rogerhu12\/math-research-public\/blob\/[0-9a-f]{40}\/topics\/visible-flex-larger-amplitude\/notes\/$/.test(t.prefix))throw Error('Wrong fixed original directory');
  const re=new RegExp('<!-- ended-admin-url-table '+i+' -->\\n[^\\n]*\\n([\\s\\S]*?)<!-- /ended-admin-url-table '+i+' -->\\n','g');
