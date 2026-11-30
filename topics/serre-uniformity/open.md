@@ -12,6 +12,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1482](results/R1482-original-odd-Kummer-values-by-two-degree-n-polynomials.md)原H_e/H_l在全函数域作真正Frob下降，保B的全部Leibniz缺陷及μ₆极界，唯一降到次数n的S/L。原点K_p0消去q_p(3)，两读数同零iff 2L=A(J+1)B_n³、2CS=2B_nT−A(B_n+2L)，J=A³；B_n0仍保且迫L=S=0。全部系数仅有限调和和与向下递推，不用τ或c非零，四指定A同时满足仍待排。
+
 [R1480](results/R1480-original-division-polynomial-operator-and-class-three-ramification.md)以全部素于p乘法迹、μ₆权及原T₆规范证明全函数B^(p−1)∂^(p−3)X=K_p=(Φ−1)/p；未只复述固定点值。真h′=H(Q)+H(P)盘的p次系数由K_p(P)=0消去，τ非零的第三跳在V²≠A为2p³+1、V²=A为p³+p+1，原Heis跳及Herbrand运输全保；τ0全split，未排任一完幂分支。
 
 [R1479](results/R1479-original-divided-point-class-four-extension-and-exact-odd-local-test.md)在同一[p]Q=P上，以s、H(Q)两实分量及三个F_q(Q)−F_q(P)构造真自由类4指数p群，阶p⁸；s、H(Q)+H(P)给类3阶p⁵。p外全未歧，τ非零全惯性；τ0类3在p全split，类4当地恰原H(P)平面。原OR.4两值全零iff类4在p全split；否则当地阶p²、唯一跳2p+1或p+2。函数模I层3/1与Galois对偶5/3严格区分，不据未歧大群存在宣矛盾。

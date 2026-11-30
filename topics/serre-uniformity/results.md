@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原奇权大导数的低次Frobenius下降（已证明）**：[R1482](results/R1482-original-odd-Kummer-values-by-two-degree-n-polynomials.md)原H_e/H_l在全函数域作真正Frob下降，保B的全部Leibniz缺陷及μ₆极界，唯一降到次数n的S/L。原点K_p0消去q_p(3)，两读数同零iff 2L=A(J+1)B_n³、2CS=2B_nT−A(B_n+2L)，J=A³；B_n0仍保且迫L=S=0。全部系数仅有限调和和与向下递推，不用τ或c非零，四指定A同时满足仍待排。
+
 - **原Dixon的真实六阶平方及两端原函数（已证明）**：[R1481](results/R1481-original-Dixon-Jacobi-Fuchsian-square-and-endpoint-primitives.md)同一q_s全切点给固定源S及真Jacobi谱λ=(27/2)ΔH；全长平方为H†RH，原N短块保非零rank1末边。三Fuchs指标及真实首共振k已付，不混x方程与λ多项式。e0精确等价两次指定Beta原函数端值J(1)=0，并唯一HT=J_N；K₄保原单位后恰∫(1−x)^aT²。其零再等价有界P_*，没有使用有限域平方和正性。
 
 - **原除法商的整函数恒等与三步全部正跳（已证明）**：[R1480](results/R1480-original-division-polynomial-operator-and-class-three-ramification.md)以全部素于p乘法迹、μ₆权及原T₆规范证明全函数B^(p−1)∂^(p−3)X=K_p=(Φ−1)/p；未只复述固定点值。真h′=H(Q)+H(P)盘的p次系数由K_p(P)=0消去，τ非零的第三跳在V²≠A为2p³+1、V²=A为p³+p+1，原Heis跳及Herbrand运输全保；τ0全split，未排任一完幂分支。
