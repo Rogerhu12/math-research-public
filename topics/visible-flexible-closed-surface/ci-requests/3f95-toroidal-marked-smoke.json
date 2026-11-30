@@ -1,8 +1,8 @@
 {
-  "source": "b7028cf776811ae7361eeb217030d6557c22f250",
-  "workflow": "21435affd7bb365ca4aa31088a62d51482061362",
-  "parent": "13b7ec9afd9c9a4f9fe29638c5433c372071a94a",
+  "source": "7fd63029f549422f9d9b899b8c021c0dca781527",
+  "workflow": "c979e96b04701f7b194c438ee12822b0a1f1fd52",
+  "parent": "b7028cf776811ae7361eeb217030d6557c22f250",
   "target": "R395-original-angular-mean-and-original-inner-marks",
-  "task": "Measure the new physical parallel-normalized closed family, including its six jets, marked material and the complete original metric",
-  "request_utc": "2026-11-30 22:42:36 UTC"
+  "task": "Fit actual meridian height, tangential and vertical modes with exact parallel metric, signed curvature pricing and independent complete-surface checks",
+  "request_utc": "2026-11-30 22:47:44 UTC"
 }
