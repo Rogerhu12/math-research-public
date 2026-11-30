@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一素数十七关闭四固定线的三进第一层**：[R1591](results/R1591-original-prime-seventeen-witness-excludes-first-three-adic-index-layer.md)同一个q=17在d19/43/67给基本判别式−d的唯一普通j，在d163给实际超奇j=8；原G约化均有九阶因子，故原素指标n≡±1 mod9。同指标p≡−1 mod3锁p≡−1 mod9，四固定线的k=v₃(p+1)=1全排。只属四固定线；k≥2及其它全部E仍开。
+
 - **原CM模九参考域与Frey三根的精确标记**：[R1590](results/R1590-original-reference-projective-nine-field-and-oriented-Frey-cube-classes.md)原固定PA[9]/H精确为H(∛U₀)：Steinberg/AS给三处导子9及实际Art方向，Serre–Tate与真复格Weil配对锁P_A=K₀κ(U₀)。因此原PF[9]自身就是三根z₀U₀^(−a₀−1),z₁,z₂，联合参考再添U₀；真度数27/81。a₀=−1及所有原p位零保留，未以这些域存在排原Z。
 
 - **原全Euler核的Bézout恒等与指定偏置谱逆**：[R1589](results/R1589-original-full-Euler-Bezout-kernel-and-unique-bias-interpolation.md)全Euler核准确为X^(a−1)/(6P₀)·(G(B)A(z)−A(B)G(z))/(B−z)，A=XP；唯一(m,k)缺格及B=z/β1全核。原D在XP全部节点给真正非退化谱逆；μ_r(v)=L(v)F_r(v)，固定r₀/r₁后F_r=F_D^int+(v+31/144)v下乘k/a!。原P3是D=χD_*的全前缀，P2另取v=a…a+N一条加权和，未证一般失配。

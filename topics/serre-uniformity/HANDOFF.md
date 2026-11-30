@@ -4,15 +4,17 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：81a092f157b0d7ea8660a8447a9eaf32d6be673f**（2026-11-30 20:28:03 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
+**公开两README已检提交：0b6e2556cb6140ffe3683122120a8635b42e03d5**（2026-11-30 20:36:42 UTC；API重取父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
-执行环境：19:09终端恢复但旧clone及临时状态已消失；同路径重新blob:none部分clone、sparse本题/工作流，恢复CLI。root独占main、代理交blob；PAT只CLI临时credential helper、不入文件；拒绝即pull --rebase、查两README再推。数学仅公开Actions，本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：20:32不可用，本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-oriented-reference-nine-field.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-prime-seventeen-index-witness.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1591](results/R1591-original-prime-seventeen-witness-excludes-first-three-adic-index-layer.md)同一个q=17在d19/43/67给基本判别式−d的唯一普通j，在d163给实际超奇j=8；原G约化均有九阶因子，故原素指标n≡±1 mod9。同指标p≡−1 mod3锁p≡−1 mod9，四固定线的k=v₃(p+1)=1全排。只属四固定线；k≥2及其它全部E仍开。
 
 [R1590](results/R1590-original-reference-projective-nine-field-and-oriented-Frey-cube-classes.md)原固定PA[9]/H精确为H(∛U₀)：Steinberg/AS给三处导子9及实际Art方向，Serre–Tate与真复格Weil配对锁P_A=K₀κ(U₀)。因此原PF[9]自身就是三根z₀U₀^(−a₀−1),z₁,z₂，联合参考再添U₀；真度数27/81。a₀=−1及所有原p位零保留，未以这些域存在排原Z。
 
@@ -34,9 +36,9 @@ R1529–1558的原Z主元、两实二次射线、真Ξ与两CM迹差均沿open/�
 
 [R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
 
-[R1583](results/R1583-original-two-cusp-equivalence-complete-dyadic-law-and-slot-32.md)原三条Tate边的真相位/尺度给整个母下降的双向二进恒等式，两不同嵌入的三次扩张证明充分性；全部f₂ₙ/f₄ₙ及母反取、24(p+3)检验窗均保。f₈为旧尖同一行；f₃₂−448f₂去两尖后为固定非零次数≤8核的完整r₀和，未证明该和普遍非零。
+R1583整个母下降等价于原真相位二进式；全部f₂ₙ/f₄ₙ及24(p+3)窗见原文。f₈是旧尖，f₃₂−448f₂固定非零核尚不代实际和非零。
 
-[R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
+R1580固定h=η⁸(3τ)的真Weston/Rouquier切向锁全部奇好Hecke空间为D_*一维，充分窗口12(p+2)；保固定有限坏p、完整原r₀/P2，未证偏置不在线上。
 
 R1575/77两尖先唯一决定u₁/u₂（p∤7019）；全r₀/B1与三真CM读数及四阶母源/三支相容均保open/原文，尚无指定偏置失配。
 
@@ -65,4 +67,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1580唯一真线和R1583完整二进式推进：R1587已付固定十Euler逆/真实截尾，R1589完整CD核/谱逆已付、继续非零χ的全前缀与P2，须保原r₀、B1及P2，不把核非零当和非零。global的R1586造actual E-exact参考，另核原FP.10的共同normal与每个p因子；裸reader不得冒称整个Xᵖ项。O2从R1588唯一U₀类继续：R1590真CM模九域与固定矩阵方向已付，R1591同q17关k1已独核待推，a₀=−1及全部标量零保留。R1578/79下界、Ξ互反抵消不代排除。最后实际pull20:28:03，下次一小时内；O0–O6全OPEN持续。
+O1从R1580唯一真线和R1583完整二进式推进：R1587已付固定十Euler逆/真实截尾，R1589完整CD核/谱逆已付、继续非零χ的全前缀与P2，须保原r₀、B1及P2，不把核非零当和非零。global的R1586造actual E-exact参考，另核原FP.10的共同normal与每个p因子；裸reader不得冒称整个Xᵖ项。O2从R1588唯一U₀类继续：R1590真CM模九域与固定矩阵方向已付，R1591同q17已关k1，R1592同q53/8747更深层已独核待推，a₀=−1及全部标量零保留。R1578/79下界、Ξ互反抵消不代排除。最后实际pull20:28:03，下次一小时内；O0–O6全OPEN持续。

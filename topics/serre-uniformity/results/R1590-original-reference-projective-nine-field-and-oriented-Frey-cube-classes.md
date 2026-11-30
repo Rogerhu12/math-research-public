@@ -76,3 +76,4 @@ $$
 
 **root 复核。** 亲读 Serre–Tate §7 印刷 pp.510–512 的 Lie 行列式、Theorem 10 的离散有限相位及 Theorem 11 的 $\rho_\ell(a)=\varepsilon(a)\psi_\ell(a_\ell^{-1})$，其均匀元方向为算术 Frobenius。独立展开 Steinberg 两式相减和 $\lambda$ 的 Artin–Schreier 约化，核准 (1) 的负号、(2) 的 $-l$、范数四次幂及精确导子 $(9)$。复格由实际实微分稳定，故 $\bar c/c=\pm1$；两条实射影线的范数都为一，原 Tate 配对定向确给 $B_\beta=K_0$。最后用原四个赋值行核三/四根分别独立，域等式与带标记矩阵等式分别证明，保留 $a_0=-1$ 和全部局部零。
 
+**后续范围收紧。** [R1591](R1591-original-prime-seventeen-witness-excludes-first-three-adic-index-layer.md) 用同一个素数十七证明：在四条原固定曲线的充分大同指标支，$9\mid p+1$。故本篇关于 $v_3(p+1)=1$ 的局部条件保持为已证条件命题，但该同指标分支已被随后排除；更深三进层和全部无 CM 曲线的主目标并未因此完成。
