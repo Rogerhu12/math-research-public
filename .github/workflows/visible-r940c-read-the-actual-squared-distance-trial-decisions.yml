@@ -1,0 +1,34 @@
+name: R940C read the saved derivative checks and trial decisions
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940c-read-the-actual-squared-distance-trial-decisions.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Print the completed direction checks and trials from the official archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15392918290/zip" -o result.zip
+          echo '3d70317f7c15f72930461ebf719f38b7039fdb91382cf91827f29a914bd0b7d7  result.zip' | sha256sum -c -
+          python - <<'PY'
+          import json
+          import zipfile
+          with zipfile.ZipFile('result.zip') as z:
+              names=[n for n in z.namelist() if n.split('/')[-1]=='summary.json']
+              if len(names)!=1:
+                  raise ValueError('expected the original unique result')
+              state=json.loads(z.read(names[0]))
+          for i,row in enumerate(state['rounds']):
+              print(json.dumps(dict(round=i,direction_checks=row['direction_checks'],previews=row['previews'],trials=row['trials'],exit=row.get('exit')),separators=(',',':')))
+          PY
