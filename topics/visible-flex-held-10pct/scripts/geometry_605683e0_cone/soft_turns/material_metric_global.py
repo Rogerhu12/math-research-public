@@ -66,6 +66,29 @@ def audit(obj,physical,height,p,N):
                 physical_worst_s=where.tolist(),angular=N,radial=len(ss))
 
 
+def system(obj,ops):
+    m=obj.M
+    cap=Boundary(obj,max(32,2*m),max(16,m),disk=broad.DISK)
+    f=obj.flow(0.);e=f.end;q=obj.q;n=obj.n;M=obj.M
+    def fun(x,Y,pp):
+        s,ds=obj.chart(x,pp[0]);return ds[None,:]*ops.apply(s,Y,pp)[0][:-1]/q
+    def jac(x,Y,pp):
+        s,ds=obj.chart(x,pp[0]);_,J,K=ops.apply(s,Y,pp,True)
+        return ds[None,None,:]*J[:-1]/q,ds[None,None,:]*K[:-1]/q
+    def bc(ya,yb,pp):
+        init=obj.initial(pp);H=-q*yb[obj.iz:];df=cap.evaluate(H,False)
+        V=ops.apply([e],yb[:,None],pp)[0]
+        return np.r_[ya-init,(V[obj.iz:n,0]-np.asarray(df["slope"][:M])/cap.scale)/obj.bcweights]
+    def bc_jac(ya,yb,pp):
+        obj.initial(pp);df=cap.evaluate(-q*yb[obj.iz:],True)
+        _,J,K=ops.apply([e],yb[:,None],pp,True)
+        A=np.zeros((n+M,n));B=np.zeros_like(A);P=np.zeros((n+M,M));A[:n]=np.eye(n);P[:n]=-obj._initial_jac
+        Kb=J[obj.iz:n,:,0].copy();Kb[:,obj.iz:]+=q*np.asarray(df["slope_jacobian"])[:M,:M]/cap.scale
+        B[n:]=Kb/obj.bcweights[:,None];P[n:]=K[obj.iz:n,:,0]/obj.bcweights[:,None]
+        return A,B,P
+    return cap,fun,jac,bc,bc_jac
+
+
 def main(a):
     a.out.mkdir(parents=True,exist_ok=False);base,_,_,_,_,_,_=read(a.seed)
     if "frozen_core_gap" not in base or not base["fixed"]:raise ValueError("Original fixed geometry packet required")
@@ -83,24 +106,14 @@ def main(a):
             x,y,p=z["x"],z["y"],z["p"]
         transfer=meta["transfer"]
     write(a.out/"warm-readback.json",transfer)
-    cap=Boundary(obj,max(32,2*m),max(16,m),disk=broad.DISK)
+    cap,fun,jac,bc,bc_jac=system(obj,ops)
     f=obj.flow(p[0]);e=f.end;q=obj.q;n=obj.n;M=obj.M
-    def fun(x,Y,pp):
-        s,ds=obj.chart(x,pp[0]);return ds[None,:]*ops.apply(s,Y,pp)[0][:-1]/q
-    def jac(x,Y,pp):
-        s,ds=obj.chart(x,pp[0]);_,J,K=ops.apply(s,Y,pp,True)
-        return ds[None,None,:]*J[:-1]/q,ds[None,None,:]*K[:-1]/q
-    def bc(ya,yb,pp):
-        init=obj.initial(pp);H=-q*yb[obj.iz:];df=cap.evaluate(H,False)
-        V=ops.apply([e],yb[:,None],pp)[0]
-        return np.r_[ya-init,(V[obj.iz:n,0]-np.asarray(df["slope"][:M])/cap.scale)/obj.bcweights]
-    def bc_jac(ya,yb,pp):
-        obj.initial(pp);df=cap.evaluate(-q*yb[obj.iz:],True)
-        _,J,K=ops.apply([e],yb[:,None],pp,True)
-        A=np.zeros((n+M,n));B=np.zeros_like(A);P=np.zeros((n+M,M));A[:n]=np.eye(n);P[:n]=-obj._initial_jac
-        Kb=J[obj.iz:n,:,0].copy();Kb[:,obj.iz:]+=q*np.asarray(df["slope_jacobian"])[:M,:M]/cap.scale
-        B[n:]=Kb/obj.bcweights[:,None];P[n:]=K[obj.iz:n,:,0]/obj.bcweights[:,None]
-        return A,B,P
+    if a.collocation_warm is not None:
+        with np.load(a.collocation_warm,allow_pickle=False) as zz:
+            if (zz["source"].item()!=base["raw_sha256"] or float(zz["sigma"])!=1.0 or
+                not np.array_equal(x,zz["x"]) or not np.array_equal(obj.pscale,zz["pscale"])):
+                raise ValueError("The full unforced material-stage warm is not for this input")
+            y,p=zz["y"].copy(),zz["p"].copy()
     from f6curve_domain_newton import install
     install()
     print(json.dumps(dict(actual_global_material_solver=True,modes=m,nodes=len(x),lambda_core=row["protection_homotopy"],
@@ -146,6 +159,7 @@ def main(a):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("source","seed","out"):p.add_argument("--"+name,type=Path,required=True)
+    p.add_argument("--collocation-warm",type=Path)
     p.add_argument("--warm",type=Path);p.add_argument("--modes",type=int,required=True);p.add_argument("--lam",type=float)
     p.add_argument("--tol",type=float,default=4e-6);p.add_argument("--max-nodes",type=int,default=3200)
     main(p.parse_args())
