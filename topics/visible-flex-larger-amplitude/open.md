@@ -17,7 +17,7 @@
 
 **R1220高腰闭椭圆种子已刊。** 真H1.255/R.498/e.0001/F.005，严格D<4.911、全phase reach>.496、δmat≥1>.2D、δE>0；完整9513B六jet源在main。整保护腰任两标号（含不同高度）全壳内距exact等于展开圆柱值，证明涵盖任一或两整帽。旧低布局的腰点捷径真正移除；仍有major腰–帽心>2.655、minor<2.537的实际距离差，未修seed全metric有正底，必须实际改变自由三维空间肩。
 
-R1220另给角无关target三函数的一维充分保护条件；P≥3.04本身不推出它们。Run155每原阶段独立报告完整声明剖面上的各余量，这只是有限诊断，不是准入新测试、连续证或更改固定g。完整证明与source：`results/R1220-a-tall-closed-ellipse-sphere-preserves-every-intrinsic-distance-in-its-protected-waist-through-a-quarter-period-material-motion.md`。
+R1220另给角无关target三函数的一维充分保护条件；P≥3.04本身不推出它们。Run156每原阶段独立报告完整声明剖面上的各余量，这只是有限诊断，不是准入新测试、连续证或更改固定g。完整证明与source：`results/R1220-a-tall-closed-ellipse-sphere-preserves-every-intrinsic-distance-in-its-protected-waist-through-a-quarter-period-material-motion.md`。
 
 **R1217全静态三Gram化约。** 所有材料相位对同一角无关g的误差等于同一静态场的全角误差，两帽刚转。真实笛卡尔三分量在完整自由肩共同拟合，无旧.002位置窗；alpha/beta/gamma三正定剖面先设计再冻结。拟合词若为真正嵌入，保护腰仍给δmat≥1，四不同标记与横交腰圆给δE>0。必须给同一个拟合未标闭体的真实全法管，再用原transfer覆盖所有标帽相位；不能借R1220种子管。
 
@@ -27,11 +27,17 @@ R1220另给角无关target三函数的一维充分保护条件；P≥3.04本身�
 
 **R1221独立新长肩已刊。** 等周长support圆化保真实材料坐标；两个整fillet、两整平面return和全部帽的三Gramexact，剩误差仅实际1.25长颈的mixed/纵行。原R1220同reference全域relative<.48，独立预选E=1+.11λ′²全域<.33。严格全场D<4.28、独立signed法管经标帽transfer后全phase>.429，δmat≥1/E3>0；5985B全六jet源及全18541B稿独立可复算。不是一ppm、不是同g误差趋零，不能覆盖155原输入或借几何证给拟合词。详见[完整R1221](results/R1221-equal-perimeter-rounding-realizes-both-complete-returns-of-the-tall-ellipse-sphere-and-retains-a-global-two-sided-normal-tube.md)。
 
-## 3. Run155完整实际任务
+## 3. Run156完整实际任务及原155保护
 
-完整源、参数、request、delivery已准备；实际source/run/PID只从真正启动的原返回登记。原预算三设计阶段24/24/32步，六fixed阶段12/16/20/20/24/24步，三refit阶段16/20/24步，共256物理迭代；每阶段保完整原LSMR预算、doubled全节点、五真实帽相位及末21完整材料网。每次工人交接传原场/metric全部系数、原source/参数、下一stage/iteration/damping及所有原raw，接续准确未完后缀，不冒科学完成。
+当前实际投算输入改用已刊R1221真实等周长圆化闭体和其明确pooled E=Ebase+.11λ′²初始reference；同一实际seed全relative<.33、D<4.28、全phase reach>.429、δmat≥1/E3>0，两整turn/plane/cap三Gram准确。它命名独立Run156，不把原155准备冒已运行。原155全部源参/request/delivery及准备修订逐字保控制eb05d393ff85a5918b2912d407b0a681913d0b07的prepared-run155和prepared-run155-original-revisions；未启动，无PID/冻结g/结果可补造。
 
-三共同设计后只冻结一次同一g系数字节；必要的P3.04正对数修复仅属freeze前初始设计且明记。其后所有fixed/refit逐迭代逐阶段核同一g，不重新共同设计。真实拟合D、材料商与全管要重新付；有限法球/曲率/网拓扑和声明剖面值不能替连续证。临时发布错误保raw并重试，不杀原科学后缀；真实README改变保存actual diff并由root立即依新规处理。
+完整Run156源、参数、request、delivery在main普通CLI提交并请求首次完整执行；实际source/run/PID只从原运行返回登记。原预算三设计24/24/32，六fixed12/16/20/20/24/24，三refit16/20/24，共256物理迭代。全部LSMR预算、原training/doubled节点、五帽相位及21整网保留；实际新clock各真分段另加8/16采样，原节点不减，几何/mesh/路径积分/target剖面含全部真join。未加fixture/AST/准入或缩短first run。
+
+三共同设计后只冻结一次g；P3.04正对数修复只在freeze前且明记。实际冻结全word在任何fixed迭代之前写入continuation-state，各prolonged stage输入也在原后缀开始前持久记录。其后逐迭代/阶段核同g系数字节；每工人交接传完整原场/metric、source/参数、下一stage/iteration/damping及全部原raw，不重新选择target，不删除后缀，不冒科学完成。
+
+每个候选的全部相位使用其自身同一个phase0实测D0，有限曲率/全有序法球给r_sample≥.1D0，D0≤4.94仅留材料chord下界1的设计余量。有限几何/target剖面/mesh拓扑均非连续证，必须重新付同一拟合场的全D、商幅度、全法管及固定g真正精化。原seed tube不借给拟合词；临时发布错误只保raw重试，作者真实README变化保存实际diff并即时依新规处理。
+
+完整入口：`computations/run156-static-ellipse-request.json`和`run156-static-ellipse-complete-delivery.json`；具体预算见完整`run156-static-ellipse-parameters.json`。原R1223另一个材料初始化不覆盖本运行原source。
 
 ## 4. 旧科学实际状态及持续责任
 
@@ -41,4 +47,4 @@ R1220另给角无关target三函数的一维充分保护条件；P≥3.04本身�
 
 R1215原R1193解析/12-6有限场的材料幅度上界及.002窗dense连续极限<.101均已证，不同窗重启；R1211全τ宏材料滑移及R1213真两被动端返回的已付/未付严格按原稿。R1208对原g/Grip、R1210对原g/指定hard-cap的障碍只在原范围，不能外推总题不可能；更早各C²/C³、exact/近似、局部/全域、旧held/新材料指标界限原样保。换输入不取消未返责任，不重做已登记结论；每个新子问题得到完整结论即普通推，再继续全场固定g缺口。
 
-**R1222全C²圆领负K障碍已证。** 固定真实平圆领外立即整圈K<0不可能，不要求有限jet、解析/旋转对称或K消失阶。原梯度proper负度有限cover与圆锥Legendre势用两侧真梯度流取全域校准极限；有限时间非零流位移保−1绕数，不偷用原梯度方向一致收敛。全部非径校准直线在lifted共同sheet交点排除迫局部平行，径点使最终绕数非负，得矛盾。只排exact一般C²；未付C¹,¹ compactness/定量ppm，未排隔着正K或平段后的负区。155三函数共同设计仍可选择允许符号，不减任何原预算。见[完整R1222](results/R1222-a-flat-round-cuff-on-a-C2-surface-cannot-be-followed-immediately-by-a-complete-collar-of-strictly-negative-Gaussian-curvature.md)。
+**R1222全C²圆领负K障碍已证。** 固定真实平圆领外立即整圈K<0不可能，不要求有限jet、解析/旋转对称或K消失阶。原梯度proper负度有限cover与圆锥Legendre势用两侧真梯度流取全域校准极限；有限时间非零流位移保−1绕数，不偷用原梯度方向一致收敛。全部非径校准直线在lifted共同sheet交点排除迫局部平行，径点使最终绕数非负，得矛盾。只排exact一般C²；未付C¹,¹ compactness/定量ppm，未排隔着正K或平段后的负区。156三函数共同设计仍可选择允许符号，不减任何原预算。见[完整R1222](results/R1222-a-flat-round-cuff-on-a-C2-surface-cannot-be-followed-immediately-by-a-complete-collar-of-strictly-negative-Gaussian-curvature.md)。
