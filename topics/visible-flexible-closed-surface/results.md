@@ -7,6 +7,14 @@
 
 ## 新增结论
 
+- [R393：倾转圆纬闭球在同一固定度量上的六次严格全域下降](results/R393-tilted-circle-spheres-six-strict-fixed-metric-refinements.md)（已证明）：七实际全族均reach/D>.1、held/D>.05、固定H/D>.2及含反射δE>0；同一完整g真实严格上界8/89→.057440801→.050697186→.047618374→.045133909→.034412424→.02371674681，尚未达容差。
+
+- [R392：两次严格同g标记下降与固定实际肩的内距限制](results/R392-two-strict-thick-family-refinements-and-intrinsic-gap.md)（已证明）：8/3与16/5真全局材料图分别U .18713734、.16455893，均低于实父L；固定原肩不能靠换图达标，不限制新XYZ。
+
+- [R391：全相位厚双Enneper闭球](results/R391-thick-double-Enneper-closed-family.md)（已证明）：全闭reach≥.32、D<2.84、held>.2345、真实大H及含反射δE>0；三实际STL，各自完整g误差仍高。
+
+- [R390：新厚闭环面和两块准确活动袖](results/R390-standing-thickness-and-exact-moving-sleeves.md)（已证明）：常宽圆管reach/D=1/8、held/D≥.0525；胶囊全闭reach/D>.1、两正长全角袖准确同g，余肩和负K入口的真实闭合仍须解。
+
 - [R364：同原帽全曲率及完整七成四接收域](results/R364-whole-cap-curvature-and-continuous-point74-receiving-region.md)（已证明）：203行后再定向109行，完整29023行K≤6.434376272682818；真binary64 .74倍reach>.1150072623。完整既有放置凸包的帽可用r=.115，5778/8682各自reach/D>.0408808916/>.0408905018。新桥仍另付。
 
 - [R363：实际点法曲率下界与强构造必要尺度](results/R363-actual-cap-curvature-lower-bound-and-necessary-strong-scale.md)（已证明）：原实际r=4755477515419909/2^53、θ=π真反演给κ>6.4289761084，独立镜经线给>6.411007985。保原帽真点/原紧臂时λ>.7175507984，绝对r=.115需λ>.7393322524；仅排此类.70，不排换肩/新闭图。两原修正场按自身R253另转。

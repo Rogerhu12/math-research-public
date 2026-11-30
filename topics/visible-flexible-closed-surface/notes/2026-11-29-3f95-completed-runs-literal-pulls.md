@@ -515,3 +515,17 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 严格双pull均正常退出、三README读取成功：2026-11-30T11:09:23.007638+00:00 public e8b4fe19f3878a78ab3225300b3eb88a342f9767、private e3a71a0f6752de2a21281ae34971fb6fb76560b0；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
 
 严格双pull均正常退出、三README读取成功：2026-11-30T11:10:13.544106+00:00 public d608dd34b9d89739f196c9e4d142515941a1fbb8、private 7faca8b4be289af9cb11229d009933c6d281d034；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+严格双pull均正常退出、三README读取成功：2026-11-30T11:19:35.466520+00:00 public e56f8fb85ba09eb758009d61fbe502c48e2666c7、private 1ef8486300d85571673218808c3c1edc941d2973；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+严格双pull均正常退出、三README读取成功：2026-11-30T11:20:15.887382+00:00 public a46636e92e5b87fea409a18ff868617a4b836636、private 35be7ff259d945b333f1f6c59a27d96dec3a8fb2；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+严格双pull均正常退出、三README读取成功：2026-11-30T11:21:04.605878+00:00 public daaba5ef6db286630b5040efc43acbcc7c0ed40e、private 509fefb316818d6b9cd2080f024deac5e22b14d5；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+严格双pull均正常退出、三README读取成功：2026-11-30T11:21:52.081236+00:00 public 74ff193b595030eb6a9205c71c42c06f7792ac62、private 6ab22141db215f65a5d3e63b229210517326d7bb；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+严格双pull均正常退出、三README读取成功：2026-11-30T11:22:24.328188+00:00 public 462f4d59695b09ec9f95647ed8b6d633188703ff、private 2cd49ee5fb9619f0dc4dda3ece13c6109f3deb4f；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+2026-11-30 11:34 UTC执行主机不可用期间的§8小文本保全：API实际读public ae7476a9679f38c22babf619e2bc624b74cc1703，private 9a1280627aafd053e54f791cb8707b734218f7cd；三README仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/612306433cb794ac70a51af85982b308e990c43a/1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，QUEUE本题仍本会话进行中。这不是literal pull；最后成功literal双pull为11:22:24 UTC，失败push的aa61a3对象作为第二亲保留，首亲重新取当前main并禁止force。
+
+2026-11-30 11:35:17 UTC §8小文本合并尝试1：API实际再读public 3a08cbfd2690e96dac4c3e27da2514514f0c2f1b、private 16f2b467ebeb8e414d7665a5d0c875bb87c45921；三规则blob全未变，精确QUEUE仍本会话进行中。首亲绑定此public，禁止force。
