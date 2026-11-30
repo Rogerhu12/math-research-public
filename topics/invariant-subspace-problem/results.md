@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整marked三次零面／真实pencil剪切、倒数四低源与两个权重头普通单位** — [R150-appendix-unit211-marked-cubic-entire-zero-real-pencil-shear-reciprocal-coefficients-and-weight-head-units.md](results/R150-appendix-unit211-marked-cubic-entire-zero-real-pencil-shear-reciprocal-coefficients-and-weight-head-units.md)。两个原中心先恢复U，再det1剪切保持Q/U；完整N/P及实际trace极式返回整Φ0/HB内1−2b、1−b的普通证书，全部nil和K/germ尺度保留，不报整面空，数学0。
+
 - **全单位3+1+1两基边零面／原mean一阶ν的普通付款** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-first-mean-jet-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-first-mean-jet-unit.md)。真实曲率与全部∞普通拼合支付q,w,r；完整P_A3/N2/mean/NB给显示终端整数18，再原p³三次提升得到1∈(I,u,v,ν)。只付条件ν，不报整311或两边面空，数学0。
 
 - **全单位3+1+1原三边覆盖／两个曲率双厚度与P0三次提升** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-base-edge-ideal-and-curvature-thickness-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-base-edge-ideal-and-curvature-thickness-cover.md)。同L真p缩放、四曲率面/全部∞普通拼合先付(p,u,v,ell)，实际P0的p³再给1∈(I,u,v,ell)。仅理想覆盖，保全部nil，不付全局单边或判空，数学0。
