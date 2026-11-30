@@ -314,3 +314,15 @@ Root directly read the full original log of run46351692503/job141626466482. It c
 - Public root/topic README blobs: `99c5ad8d06e939e6cfbbab1afdeffa5463f15f18` / `e2318baaa5a03c730200c26500ea2ddea7de7615`; private root: `1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a`. The actual public diff gate and private identity gate passed; no rule changes.
 - Root separately fetched QUEUE.md at that exact private HEAD and read this topic still in progress under Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29.
 - Next actual dual pull deadline: 05:12 UTC. This input's full exterior trial failed to improve its true finite peak; that scientific outcome does not erase either successful pull.
+
+## 2026-11-30 04:18–04:23 UTC — two priced runs and actual latitude positions
+
+The root directly read the three complete original job logs and checked each public README diff and private README identity gate. All public root/topic/private root blobs remain respectively `99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`, `e2318baaa5a03c730200c26500ea2ddea7de7615`, `1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a`.
+
+| Actual run / job | Public literal pull UTC / HEAD | Private literal pull UTC / HEAD |
+|---|---|---|
+| 46352373745 / 141628592458 | 04:18:27 / cc20ac3596cae09c71ba20ec7f87d22ce28fcdd3 | 04:19:08 / 23e772eac2cb9cf273c515e54dd8e7248df793dc |
+| 46352601347 / 141629305945 | 04:20:35 / 7308b7e8d9c43a0e2380c1b794a07bbc271dbc0c | 04:21:25 / f25913b88611a95207e177c4648262ce0b5352d0 |
+| 46352797481 / 141629904097 | 04:22:19 / 4255fd4a4ba26feb1a841b6aab915d6485ebc73f | 04:23:05 / 3b977987d9a057e7af7b01434dbed7ecea3af894 |
+
+The root separately read QUEUE.md at the first and latest exact private HEADs; both retain this topic in progress under the current session. The latest QUEUE blob is d324b893fc70c6936316ca49fb86466113ca1a40. Next actual dual-pull deadline: **05:22 UTC**. The first priced run stopped at its actual parent identity, the second reconstructed c4b3 exactly and then hit a missing CLI attribute; neither failure cancels the successful recorded pulls.
