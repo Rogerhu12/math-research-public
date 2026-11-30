@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`04ea1820bbc5b2a2f502aaa7f414acd10ea6bd96`（2026-11-30 05:59 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`884b160f65220581626515183e3e54e8e5d11f89`（2026-11-30 06:01 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`，认领循环实际pull至`6a42b75`，每次私根无差异；成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`。QUEUE准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，已回收完整归档`../recovered-artifacts/<artifactID>/`。前会话旧host目录在本机不存在，不能冒原路径字节可用。
@@ -30,6 +30,8 @@
 |普通G/M64|run46308868241返回RMS142.0414519/solver_success=false，零新接受|15333197882保全，不原样冷重跑|
 
 原S36 λ=.3754538333421505/M48是前会话更高真接受（RMS1.9916980e−7/metric4.2315016e−8），.40/.3875只有部分Newton。原高成本field/QR只在失效旧host；相关note保存SHA和旧路径，不是远端field备份。已查相关源码/notes/实际归档未找到可取完整字节。S58转入是现可恢复的另一路径，不能称.09375/.125超过旧.375。
+
+实际新续算已启动：G run46363198090、S36 run46363198290，源`1eedcedfc43ac5a6427ac3f07cfb21d1bba49819`。目前仅启动，无新接受。
 
 新恢复代码集中`scripts/resume_605683e0/`；q20、G/λ和几何/文献代理并行，根统一提交/推送/Actions。代码入口不算求解结果。新真接受须立即保完整场，避免只依宿主退出上传。
 

@@ -1,0 +1,42 @@
+{
+  "scope": "Native input identity and full first F/J replay; zero Newton updates, no new accepted warmup",
+  "session": "Astra-held10-605683e0-20261130",
+  "source_run": 46289401719,
+  "source_job": 141430044877,
+  "source_artifact": 15328869956,
+  "source_zip_sha256": "4d36a4c1cf4568f86df26987d2cb9a2cf4159ce22d228e40136d841d2d37b4c7",
+  "source_terminal_response_sha256": "8887bc66c742973ff65c2b98da80a60b7ff3d90cb8e9f6bc7f437d140c80d187",
+  "source_scale": 0.01,
+  "original_worker_sha256": "36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a",
+  "source_full_height_field": "q20-actual-coupled/summary.json:initial_worker_height",
+  "terminal_state": [
+    289,
+    48
+  ],
+  "original_parameter_count": 55,
+  "first_FJ": {
+    "event": "literal_4x16_first_native_FJ",
+    "norm": 2.2172477196960845e-09,
+    "rows": 13872,
+    "physical_nodes": 9,
+    "minA": 0.8824035605263071,
+    "minD": 0.9999251710724206
+  },
+  "original_calibration": {
+    "wCut": 0.08,
+    "oldCut": 0.050562950903706314,
+    "delta0": 0.006,
+    "a": 2.75,
+    "local_node": "v24.22.3",
+    "std_math_pow": 1.2946978995932869e-05,
+    "no_use_std_math_pow": 1.2946978995932865e-05,
+    "original": 1.2946978995932865e-05
+  },
+  "original_gate": 1e-09,
+  "newly_accepted": [],
+  "worker_vs_minus_separately_extracted_height": {
+    "different_entries": 23,
+    "maximum_absolute_difference": 8.809142651444724e-19,
+    "maximum_mode": 4
+  }
+}
