@@ -207,3 +207,5 @@
 - [R168：实际selected背景残差的全charged对偶](results/R168-actual-selected-source-in-the-charged-dual.md)：新46369130852/1全4656×4650真实δ*含mean，J≤1.149889912e−8；特定固定height ordinary线性修正weakroot/WPL/joint严界已付，保独立terminal/height/负源。
 
 - [R163：真三次线性频率项严格消失与光滑转点](results/R163-vanishing-cubic-linear-symbol-and-smooth-turns.md)：实际polarization、两symbol级与真实Legendre范数无1/m项，反射迫c1=0；smooth interior principal及compact H1 moments付全三阶，v0=0且turn邻域不变。有限fixedmetric族仍待。
+
+- [R169：两个真实普通负particular的五腰条件](results/R169-five-exact-waist-conditions-on-the-two-ordinary-particulars.md)：五自由根精确消元，Newton/参数源完整体及有序高输出已付，两density mean严格零；保正selected图、正body与全反馈未付。
