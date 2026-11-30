@@ -90,7 +90,7 @@ function correlatedLevel(K,make,data,nt,nu,select=null,threshold=Infinity,batch=
    const X=div(ex,ec),Y=div(fy,sqrt(mul(ec,gc))),Z=div(gz,gc);
    const tr=scale(.5,add(X,Z)),di=scale(.5,sub(X,Z));
    let up=Math.min(K.ball(0,Math.max(abs(X),abs(Z))+abs(Y))[1],K.ball(0,abs(tr)+supRoot(add(sq(di),sq(Y))))[1]);
-   if(!germ&&directional?.rotatedUpper){
+   if(!germ&&directional?.rotatedUpper&&!(up<directional.rotateAtOrAbove)){
     const radial=[sub(d[0],es),d[2],sub(d[4],gs)],angular=[d[1],d[3],d[5]];
     up=Math.min(up,directional.rotatedUpper(K,[ccX,F,ccZ],radial,angular,e0,g0,ec,gc,dS,dU));
    }
