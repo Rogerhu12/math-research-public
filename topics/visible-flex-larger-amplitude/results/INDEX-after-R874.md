@@ -297,3 +297,5 @@
 - [Run136冻结65相最坏法弦的真实自由肩位置、三家角相与归一半径](../notes/2026-11-30-run136-frozen-shoulder-ordered-chords-and-radius-bound.json)。
 
 - [R1140](R1140-a-full-physical-speed-function-repairs-the-pointwise-area-form-and-a-supported-flow-strictly-lowers-the-macroscopic-remaining-energy.md) 逐点面积式、弯帽材料费用及宏终相真实能量下降。
+
+- [R1139](R1139-a-joint-return-of-the-two-marked-exits-at-one-rectangular-conformal-modulus-with-a-pointwise-grip-on-the-same-closed-images.md) 两标记出口共同返回、开握重标及仍存的共形因子和过渡带。
