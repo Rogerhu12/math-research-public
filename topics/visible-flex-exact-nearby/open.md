@@ -162,10 +162,10 @@ POSALL全正/独立mean/96even/∞stable/Robin/准入选高、ROOTCHARTS及RAW96
 
 R175双末端全收：正体/端unscaled<3.622183e−14/1.134310e−16；负旧插值source lower>.002286360，joint上界.000232630819未付门，非算子奇异。新N192 run46375374573/1逐33格保全385×128连续态，真实残差/新signed腰中心待收；真根46371777585/1两job已success，新whole-log receiver接同隐式a/H*全128/统一Lagrange fee，数值待收。R158保一般trial的T/F/B接收；R179已直接付真实全96⊕∞齐次root列的selectedheight<2^-31223140、unscaled腰回返<2^-31223168，不再以该部分未知trial T/F作门，其他径向/∞feedback仍待。
 
-R151/R159真实(1−t)残差支与两pin共同局部族；R178三门body8e−4、真端Z A0≤9e−11、cutγA0 1e−9/128；旧端A3门已去，端even斜率≤2.8e−9足够。R168实J(g_b)≤1.149889912e−8只授特定fixedheight线性费；R171实际支weak根7.38e−8|t|和非零Newton切向、R174两flux已付但强门未付。新真实selected强Newton46375549267/1全4656格、实际端/mean/height与全部频率误差运行，绝不以trial门授真解t1。
+R151/R159真实(1−t)残差支与两pin共同局部族；R178三门body8e−4、真端Z A0≤9e−11、cutγA0 1e−9/128；旧端A3门已去，端even斜率≤2.8e−9足够。R168实J(g_b)≤1.149889912e−8只授特定fixedheight线性费；R171实际支weak根7.38e−8|t|和非零Newton切向、R174两flux已付但强门未付。新真实selected强Newton46375549267/1全4656格、实际端/mean/height与全部频率误差运行，绝不以trial门授真解t1；新s=0 cap forcing端核1347×949只读原源且含未知T角变换，值待收。
 
 ASQ28全部成功whole1.1994e259/false保。新R177 unitdisk46375852718/1同全927×4192/8192/2240/2048双向alpha，真15.50preJ gain，旧high仅收完整5192B终态，新finite未收且不预授5.5。所有原∞、nonlocal、mean、positive-return条件保。
 
-平极路线R152形式mean、R153三阶metric设计、R157principal真四周期、R160整圈subprincipal、R163真c1=0已付。R167/R173 d4真全频非线性极帽及物理cubic极端，R176任意小Hs单incoming真全mixed上半球/固定metric/两mean/C²嵌入已付。两bank非零闭合、静开片和有限可见族仍待。R172只证d4静参考D<4.24/reach≥.185。R181精确radial gauge排除q和预补k作为两个独立主散射分支控制，原分尾阶三阶设计仍有效。其他RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
+平极路线R152形式mean、R153三阶metric设计、R157principal真四周期、R160整圈subprincipal、R163真c1=0已付。R167/R173 d4真全频非线性极帽及物理cubic极端，R176任意小Hs单incoming真全mixed上半球/固定metric/两mean/C²嵌入已付。R180真两polar holonomy已消两bank匹配后剩余腰mean；非零bank、静开片和有限可见族仍待。R172只证d4静参考D<4.24/reach≥.185。R181精确radial gauge排除q和预补k作为两个独立主散射分支控制，原分尾阶三阶设计仍有效。其他RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
 
 PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus；OPENSHAPE共值未必0；HOLONOMYBRIDGE仅一scalar。§1–8与本次完整前open的全部源/mean/ports/ν/选高/第四Robin/Schur/世界匹配及最终README义务逐项保留，必须同解。held和含反射δE为像集Hausdorff，纯刚体相移δE=0；继续真正闭合。
