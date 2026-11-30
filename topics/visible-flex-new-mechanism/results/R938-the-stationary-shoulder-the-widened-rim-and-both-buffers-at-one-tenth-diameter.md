@@ -57,3 +57,33 @@ $$
 At this pulse center the base acceleration is exactly $1/4$, since it lies in the constant central segment. Hence $d''(c)>.25+2.4(6/l)>12.4$. Thus $|K(c)|>11$. Both test circles are in smooth open portions. These strict intrinsic inequalities exclude an exact isometry even after replacement of all the stationary side and all unfixed spatial controls. They give no stated $10^{-6}$ bound for an individual approximate metric. The exact-angular first-bridge theorem continues to give its proven angular coefficient on the original open bridge.
 
 The [radial source](../scripts/r938_two_curvature_buffers_and_the_fixed_three_shoulder_metric.py) gives the acceleration, moments and pulse placement in the pulse function and the constructor and jet method of Bridge.
+
+## The original upper flange and cone violate a normal ball without any metric hypothesis
+
+At its true right cut the R910 cone is a centered horizontal oval $\Gamma$ at $z=Z_c$. For every specified $|\gamma|\le.15$, R910 §§2–3 give $1.198<D_*<1.213$, $|\Gamma_h-D_*e_r|<.104$, and $.268<Z_c-Z_t<.297$. The last follows from the R902 turn height integral and the original exterior height smaller than $2\cdot10^{-10}$. For each $q\in\Gamma$ take $p$ at the same physical polar angle on the hard rim $r=R_b$ in the plane $z=Z_t$. Its upward unit normal is $e_z$. Their horizontal distance is smaller than $.227$. Thus
+$$
+ |q-p|^2<.227^2+.297^2<.140,\qquad
+ 2(D/10)e_z\cdot(q-p)>2(.26398)(.268)>.141 .
+$$
+The ordered upper-rim normal ball contains a point of the cone. This holds for all the registered amplitudes, independent of the two intervening surfaces, the sidewall, and the choice or accuracy of their metrics. A new physical input retaining those patches must change their relative placement or shape.
+
+## The first length at the requested finite tolerance
+
+Suppose the first connector retains both prescribed open Enneper patches in their R917 placements and has material length $l=47/40$ in a metric $ds^2+d(s)^2d\phi^2$. Only the two known open end metrics will be used for angular estimates. Let its relative spectral Gram error throughout the closed surface be at most $\eta=10^{-6}$. The hard rim and the new reach ratio give $\operatorname{reach}>.3299$. Use the smaller radius $\tau=.21$ for a necessary tangent-turn estimate. At the $\phi=\pi/2$ ends $A,B$, with forward radial tangents $T_0,T_1$, [R917 §1](R917-a-two-tangent-length-obstruction-and-a-longer-tilted-ring-connector.md) gives for $e=(0,5,12)/13$
+$$
+ e\cdot(B-A)>.85,\quad -.79<e\cdot T_0<-.77,\quad .32<e\cdot T_1<.34 .
+$$
+
+Apply the clamped-arclength argument of R917 §2 at its two genuine offset markers $s=-h,l+h$, $h=.02$. The shortest spatial-surface geodesic has length $a$ bounded above by the length of the registered meridian. The clamped coordinate has Lipschitz constant $k=(1-\eta)^{-1/2}$ and net increase $l+2h$. Its total excess is
+$$
+ 0\le Q=ka-(l+2h)\le (l+2h)(\sqrt{(1+\eta)/(1-\eta)}-1)<1.3\cdot10^{-6}.
+$$
+Split at the first crossing of $s=0$ and last crossing of $s=l$. Each end segment has length at most $(h+Q)/k<.020002$, remains on its prescribed Enneper patch, and contains at least $h$ of unclamped arclength. The tilted ring is wider than $.03749$, preventing a shortcut past its other rim. Both endpoint neighborhoods have $1.1<d<1.25$. Along each end segment Clairaut's constant $p=d^2\phi'$ gives $|p|\le1.25\sqrt{2Q/h}$ and a forward angular tangent component $|p|/d<.013$. The forward radial sign follows from the net increase and the impossibility of $|p|/d=1$. The angular change is at most $(\sqrt{2Q(.020002)}+Q)/1.1<.0003$, using Cauchy–Schwarz off the clamped set and its length at most $Q/k$ on the clamped set. Thus each crossing is within $.000375$ of the designated point. Since $|\partial_\phi T_i|<4$ there, each actual crossing tangent is within angle $.016$ of the designated radial tangent.
+
+Write $\theta_i=\arccos(e\cdot T_i)$. The displayed bounds give $\theta_0-\sin\theta_0>1.80$, $\theta_1-\sin\theta_1>.20$, $\theta_0<2.50$ and $\theta_1<1.26$. The corresponding two subarcs of lengths $\tau$ times the true crossing angles fit disjointly inside the middle geodesic, whose length is at least $l/k$. Its spatial curvature is at most $1/\tau$. The integration of $1-e\cdot T$ from both ends, using the $2$-Lipschitz function $\theta-\sin\theta$, requires its length to be greater than
+$$
+ .85-.00075+.21(2-4\cdot.016)>1.25 .
+$$
+Yet that length is at most $\sqrt{1+\eta}(l+2h)-2h<1.176$. The contradiction applies directly to the individual $10^{-6}$ threshold, retaining both true open end pieces and the prescribed first length. In particular, reshaping the first radius pulses alone cannot repair this branch.
+
+Finally the original third bridge of length less than $.410$ gives a separate exact meridional test. At the right cone cut R910 §3 gives $F_s\cdot e_r<-.59$ in the material radial direction, and the hard outer plane has terminal tangent $+e_r$ at the same marker. Their angle is greater than $2$. An exact fixed-angle meridian in the radial metric is a unit-speed geodesic and can turn by at most $.410/.3299<1.25$. This final meridional argument assumes an exact isometry. The ordered two-patch ball above already covers arbitrary metric error in the original placement.

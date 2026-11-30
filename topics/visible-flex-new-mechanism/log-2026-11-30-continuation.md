@@ -175,3 +175,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 ## 2026-11-30 09:49:54 UTC｜R938新0.1D下原静肩与两旧活动g排除
 
 [results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)完整证明原静肩主半径<.130，原宽rim下D/10>.26398；更换静体后一般切投影直径不等式仍令τ>.3299、|K|<9.2，而原两缓冲各有真K>10及|K|>11，排精确全壳根而不伪称单次1e−6误差下界。原角G正结论保原开桥范围。[notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md](notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md)保旧180+62四stage0新增、22995新/1135.5000372149866秒及官档a51224a9…；未推main的旧9件不派。新静体/硬位姿/活动g同时构造，新的整像D和τ联立，不把旧门倍乘当全体已经合格。本条解析无新科学数值。
+
+## 2026-11-30 09:56:15 UTC｜R938两个硬件的真实球与有限容差长度
+
+原[results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)前三节保留，追加完整证明：R910全|γ|≤.15的真上rim/右锥点有|q−p|²<.140而新半径下2τn·(q−p)>.141，独立于任意度量精度；R917两真开领、原47/40长度在η=1e−6时夹紧超长Q<1.3e−6，端切转向要求中弧>1.25，但可用长度<1.176，直接矛盾。原第三<.410短桥精确g下另缺转角。均为解析新常数应用，无新科学数值，促使新静体/硬位姿/长度同时更换。
