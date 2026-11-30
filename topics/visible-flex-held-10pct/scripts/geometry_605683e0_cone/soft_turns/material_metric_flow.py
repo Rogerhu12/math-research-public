@@ -88,6 +88,7 @@ def problem(source,row,m,N):
     from solve import KIND,setup
     if "frozen_core_gap" not in row:raise ValueError("Require the true prescribed support constant")
     broad.GROWTH=row["support_gap_lambda_derivative"];broad.TRANSITION=row["broad_outer_transition"]
+    broad.HALFWIDTH=row["material_halfwidth"];broad.K=row["target_curvature"]
     if "hybrid_material_core_low" in row:
         from hybrid_material_core import install as install_hybrid
         install_hybrid(row["hybrid_material_core_low"])

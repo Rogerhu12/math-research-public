@@ -33,6 +33,7 @@ def anchor(a):
         u=z["u"].copy();expected={k:z[k].copy() for k in ("F","Ft","Ftt")}
     chart=reference(r,p,sc)
     broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]
+    broad.HALFWIDTH=r["material_halfwidth"];broad.K=r["target_curvature"]
     material_chart(chart)
     class Actual(PlateauTurns):intermediate_angle=r["intermediate_cone_angle"]
     import solve

@@ -30,6 +30,7 @@ def main(a):
     if r.get("field_convention"):raise ValueError("Require the native finite Frenet field")
     if lam==1. and not r["core_arc_curvature_residual"]<=1e-11:raise ValueError("The exact physical protected inlet is absent")
     broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]
+    broad.HALFWIDTH=r["material_halfwidth"];broad.K=r["target_curvature"]
     if "complement_core_anchor" in r:
         from broad_complement_basis import install
         install(r["complement_core_anchor"])

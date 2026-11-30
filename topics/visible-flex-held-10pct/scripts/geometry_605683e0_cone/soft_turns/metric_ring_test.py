@@ -16,6 +16,7 @@ import turn_profile
 def geometry(source,seed):
     r,x,y,p,sc,knots,poly=read(seed);m=r["modes"]
     broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r.get("broad_outer_transition",.65)
+    broad.HALFWIDTH=r["material_halfwidth"];broad.K=r["target_curvature"]
     if "complement_core_anchor" in r:
         from broad_complement_basis import install
         install(r["complement_core_anchor"])

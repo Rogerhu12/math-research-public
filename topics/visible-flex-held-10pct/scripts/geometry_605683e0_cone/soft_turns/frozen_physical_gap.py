@@ -42,6 +42,9 @@ def run(a):
             raise ValueError("A frozen physical input changed")
     if r.get("frozen_core_gap",gap)!=gap or r["peak"]!=design["peak"]:
         raise ValueError("The restart no longer has the frozen support gap or meridian")
+    if r["material_halfwidth"]!=design["material_halfwidth"] or r["target_curvature"]!=design["target_curvature"]:
+        raise ValueError("The accurate physical circular window changed during fixed-parameter refinement")
+    broad.HALFWIDTH=design["material_halfwidth"];broad.K=design["target_curvature"]
     broad.GROWTH,broad.TRANSITION=eta,width
     if "complement_core_anchor" in design:
         from broad_complement_basis import install as use_local
