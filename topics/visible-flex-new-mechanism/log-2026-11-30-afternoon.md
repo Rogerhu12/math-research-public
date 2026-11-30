@@ -17,3 +17,17 @@ H12从真实H9累计44态独立启动：固定800b材料，γ(y)/a(y)同时释�
 [共同星心法向管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)已证明：C²浸入S²若全域h>r、r|κ|<1，径投影为单叶覆盖，平行壳径函数随s严格递增，故嵌入/reach≥r。真实Y=c+(X−c)/u有精确支撑SOC和二形仿射矩阵充分行；有限格仅其标签，不能授连续资格。
 
 新源码9861098d/5118f1d1/ec7aa536，公开visible-r940c-true-inverse-radial-shape-and-normal-support.yml；只恢复C三步官档及原B物理供体，新增科学只在该公开运行。
+
+## 2026-11-30 13:59 UTC｜H11三新空间步、完整调和周期及H13/B共同二阶场
+
+**R935：同g800ba02b…，中央真弧长6/5、共享96片turn。** H5十六+H6十二+H8九=同链37，H7独立不加。[H9真44态](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md) run46422122999：7新空间/23163新/2784578851291ns，官档15383177660/SHA1b6872cc…。独立η.926334、κτ2.535675、球−.05026345、最好整像.816764/D3.167015，所有全壳门未过。
+
+H10真可积高度从44已推ebdb1d19…，run46431870778中；共同轴/同一f六导/精确Gram双支/全半转有限球及原坏点、50×57新网。H12双静帽初始pose从同44已真推f5a2450e…/13:53:50 UTC，三轮规则未变；γ(y)/a(y)保逐t固定H，真帽点/法向/D、两内球必要预算及全6迹一起读，不沿用旧GRIP/RSTAR。两者新接受均待返。
+
+[H11真40态](notes/2026-11-30-r935-three-coupled-spatial-changes-after-the-cylindrical-coframe-search.md) run46426353242/job141874203378：37+3联合空间、44trial/7706新/2058645024490ns；官档15385144615/2079311B/SHA9f6e4434de3bb85eaa5badd7ea6906c48b6c057679fce9c91cb01d64ece98302。纯柱方向20/20未过，独立η.918258、κτ2.864362、球−.0421266、最大像距.816080/D3.155839，0全门。新[加权调和高与角](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)给同r的整环Dirichlet及两容量闭期、正耦合残量；还须λ=1、真实端角/全6迹。其后继将从40，不能与44混加。
+
+H13从44直接求[有界Gauss二形和共同Cartesian二阶场](results/R935-bounded-Gauss-principal-pairs-and-simultaneous-Cartesian-two-jet-recovery.md)：SO(3)标架、detS=K的完整四次分支、固定g连接下两切量/三协变Hessian在同一周期C²场一起实现；324/864空间系数、47×53新网及实际全壳球/宏观。局部目标不授Codazzi或连续全域。
+
+B新后继同次提交：固定原B、实际4空间3图末态，复用H13局部Gauss核并在整袖周期Cartesian及完整下帽平移中实现，3曲率权×2法圈权；保旧137峰/上肩全径41组，新57×157工作/65×173留出、79角真实体和113角法圈，实际同D的双序球/宏动全部重测，未有新接受。
+
+H13源07bef4c0/9ce00f41、参数c47011d6，公开visible-r935-bounded-gauss-frames-and-the-global-cartesian-jet-fit.yml；B源6587f037/64417f28，公开visible-r940b-distributed-Gauss-and-normal-circle-shape.yml。H13用已有44，B用15384814333真实新态，两固定g和费用分别记录，父求解不重跑。

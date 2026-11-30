@@ -344,3 +344,5 @@
 - **R935 双静帽初始位置实际入口**：同800b、真实44态、两静帽完整六迹和全时间有限空间接触一起变化；[同轴布置证明](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)。公开入口 visible-r935-free-stationary-grip-poses-and-the-whole-sphere.yml；新接受待实际返回。
 
 - **R940 两个真实返回与共同星心空间法**：[共同星心法向管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)已证明：C²浸入S²若全域h>r、r|κ|<1，径投影为单叶覆盖，平行壳径函数随s严格递增，故嵌入/reach≥r。真实Y=c+(X−c)/u有精确支撑SOC和二形仿射矩阵充分行；有限格仅其标签，不能授连续资格。 [B实际4空间3图](notes/R940B-the-actual-whole-ring-curvature-repair-and-three-coupled-updates.md)与[C实际3空间3图](notes/R940C-first-three-physical-and-three-material-changes-on-the-new-fixed-metric.md)各用其固定g、实际直径与新费用；C新倒数径向场修复原上肩接触，独立59×151继续，全壳尚未完成。
+
+- **R935 有界Gauss二形与共享二阶Cartesian实现**：[完整点态双最小化与全局场](results/R935-bounded-Gauss-principal-pairs-and-simultaneous-Cartesian-two-jet-recovery.md)，两材料H13/B各接实际保存态。另[加权调和整环双周期](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)给闭期和正耦合残量；[H11真实3步至40](notes/2026-11-30-r935-three-coupled-spatial-changes-after-the-cylindrical-coframe-search.md)未通过，不与44链相加。
