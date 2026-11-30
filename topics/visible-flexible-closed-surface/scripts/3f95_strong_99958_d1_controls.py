@@ -96,6 +96,7 @@ def source_for(rebuilding,replay):
 
 
 def recover(rebuilding,inputs,out,record,emit):
+    code,joint=source_for(rebuilding,record is not None)
     p,c=out.with_suffix(".physical.npz"),out.with_suffix(".chart.npz")
     if digest_file(inputs[-1])!=rebuilding.W96:
         raise ValueError("The actual W96 parent is different")
@@ -104,7 +105,6 @@ def recover(rebuilding,inputs,out,record,emit):
         return p,c
     if p.exists() or c.exists():
         raise FileExistsError("An unmatched predecessor file exists")
-    code,joint=source_for(rebuilding,record is not None)
     captured={}
     def select(ids,ds,labels,L,cap,sp,mo,nc,nd,solve):
         basis=dict(inputs=list(ids),joint_source=rebuilding.OLD,exchange_source=EXCHANGE,recovery_source=RECOVERY,
