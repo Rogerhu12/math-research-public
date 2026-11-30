@@ -302,3 +302,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：固定Pell背景的两正属根数已证明**：原c11在p≡3 mod389给两负根数；先固定素c≡11 mod688且c≡−1/128 mod389，再取m=43c、cn=ds²，原Pell、类群密度一、FL与全ray头保持，4cn≡c² mod389使E^(−pd)、E^(43pd)根数均+。c独立于p，未给中央非零或p单位。 [完整证明](results/R1082-fixed-pell-backgrounds-positive-genus-signs.md)。
+
+
+**R1084：原研究p整塔与实际simple-zero门已证明**：真a_p−1首范数及后a_pX_s−X_(s−1)给ordinary稳定化Y；坏全Sha仅用正可除余秩≥3，经各p^b真cochain/CT4与两strict行迫D_bY_b∈p^b。Shapiro准确列给唯一Y=IZ，D_bY_b=p^bZ_b−resZ₀，故bad⇒Z₀=0⇔Y∈I²。无需H²满射或首层单位；原Z₀非零尚未证明。 [完整证明](results/R1084-full-wild-anticyclotomic-tower-and-simple-zero.md)。
