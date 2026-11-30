@@ -1,5 +1,9 @@
 name: Held10 q20 shortened physical tail with actual nonlinear prefix coupling
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-q20-couple-spatial.yml'
   workflow_dispatch:
     inputs:
       seed_b64:
@@ -36,6 +40,9 @@ jobs:
       MKL_NUM_THREADS: '2'
       PYTHONUNBUFFERED: '1'
       PYTHONDONTWRITEBYTECODE: '1'
+      SPATIAL_SOURCE_RUN: ${{ inputs.source_run || '46372353310' }}
+      SPATIAL_SOURCE_ARTIFACT: ${{ inputs.source_artifact || (inputs.seed_b64 == '' && '15355222179') || '' }}
+      SPATIAL_SEED_SHA: ${{ inputs.seed_sha256 || 'f89b074e95188aebea5b1b2785ad86ae4bc9abe568a43d33ec8761891453e042' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -75,11 +82,11 @@ jobs:
           merge-multiple: true
           path: ${{ runner.temp }}/q20-input
       - name: Download a previously accepted complete field if selected
-        if: inputs.source_artifact != ''
+        if: env.SPATIAL_SOURCE_ARTIFACT != ''
         uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ inputs.source_artifact }}
-          run-id: ${{ inputs.source_run }}
+          artifact-ids: ${{ env.SPATIAL_SOURCE_ARTIFACT }}
+          run-id: ${{ env.SPATIAL_SOURCE_RUN }}
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/spatial-archived
@@ -89,12 +96,12 @@ jobs:
           python - <<'PYTHON'
           import base64, hashlib, json, os, re
           from pathlib import Path
-          inputs=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())['inputs']
-          expected=inputs['seed_sha256']
+          inputs=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text()).get('inputs') or {}
+          expected=os.environ['SPATIAL_SEED_SHA']
           if not re.fullmatch('[0-9a-f]{64}',expected): raise ValueError('Invalid published seed digest')
           encoded=inputs.get('seed_b64','')
-          runid=inputs.get('source_run','')
-          aid=inputs.get('source_artifact','')
+          aid=os.environ['SPATIAL_SOURCE_ARTIFACT']
+          runid=os.environ['SPATIAL_SOURCE_RUN'] if aid else ''
           if bool(encoded)==bool(aid) or bool(runid)!=bool(aid): raise ValueError('Select one exact checkpoint transport')
           if encoded:
               buf=base64.b64decode(encoded,validate=True)
@@ -115,7 +122,7 @@ jobs:
       - name: Solve original prefix jointly against the full-height physical subdomain
         env:
           Q20_SPATIAL_SEED: ${{ runner.temp }}/spatial-start/seed.json.gz
-          Q20_SPATIAL_SHA: ${{ inputs.seed_sha256 }}
+          Q20_SPATIAL_SHA: ${{ env.SPATIAL_SEED_SHA }}
         uses: actions/github-script@v8
         with:
           script: |

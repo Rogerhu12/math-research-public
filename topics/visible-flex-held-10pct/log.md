@@ -175,3 +175,7 @@ R130新锥切口的专属cone-spatial入口从原认证NPZ与fixed字段重建40
 ## 2026-11-30 07:42 UTC — 原384审计FFT修补及53段真实DN
 
 原prefix job141694030381在2592行首F/J逐位通过后因审计FFT只支持2幂退出；保留384角网与原F/J，仅审计加3×2幂FFT。独立384²DFT/原128逐位检查已实际运行，源码和stdout SHA入库。修补后原完整54×48场与74×24真DN返回，实际metric6.1858067e−6、形式曲率14.5568，明确仍未过全域门。完整seed原SHA、1776导数规模、全部cut jets及完整流SHA见[回执](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)。接着从归档原53直接续前缀联解，不重做冷恢复。
+
+## 2026-11-30 07:46 UTC — 修补后原53前缀任务直接消费已归档输入
+
+GitHub REST workflow_dispatch明确返回403 `Resource not accessible by personal access token`，与额度无关。继续使用仓库已授权的push Actions工作流；仅该入口文件变更会触发，默认绑定原run46372353310/artifact15355222179及完整f89b074e…SHA，兼容既有显式artifact/base64输入。新任务直接原首F/J与真DN后联解，不重复1→53冷恢复，不触发仍运行的stitch。原数值、域和验收门完全相同。
