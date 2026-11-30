@@ -557,3 +557,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [原λ4新早铰的有向曲率排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)：取真rim标签R cos p=−.25，初相外侧未受旧mild影响，原quarter正K/正II；引用R922定向连续性及已付19速度控，精确同g/C²全时迫rim IIpp≥0。锁完整.78早铰或U第二阶段却有IIpp=−νβ′R²sin²p<0，故这两个理想硬锁输入不能精确延拓。此结论不排一般释放转区、近Gram1e−6或已有完整环境嵌入；后继固定g只保真尾点/旧mark并释放整转区。
 
 [完整U形嵌入与大材料幅度](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从原初形先平旧微弯、再作总π/r=.28转弯；真实横截图及凸支持的法线投影证全闭壳全时C²嵌入。解析quarter的两真标点初弦>2.303、末弦<.665给δmat≥.819>.3×2.682，另初终直径给δE>.020；实际binaryquarter需自己的5/32两值，未冒已测。恢复原g必须释放整个转区及上片，仍可锁两真尾点/旧mark；若上直径见证释放，三个独标的镜像排除+真下U点仍证δE>0。全肩同g/reach未获。
+
+[两独立帽轴与同一活动环带](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)以共同刚架写Fβ=Y(y,p+β)，各帽绕各自真实末轴运动；同800b三Gram需Y本身满足。真49后继H25七件释放两帽倾/三平移及两翼XYZ，全部初/末标签用一个O(3)配准，另报三部分同拟合残差。此类活动环带像固定、帽仅relief变化，严格δE≤5/4096+3e−15；独指数标圈的跨帽距离变可证δE>0，不称宏观像变。两序±跨群法球为β的二阶谐式，给有限空间点全时下界和真实反例，未授连续空间覆盖。新两网/独37×43六相从H23真实49开始，H24真48独支继续。

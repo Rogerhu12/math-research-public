@@ -45,6 +45,10 @@ H24实际run46494784416直接恢复修复后的真48及原完整两翼/帽姿，
 
 [H23真实第49步](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)：run46485032592/job142082173290自然1选/3试，11471新unit/2953164966769ns；官档15412154533/3398709B/SHAeafe0ebe…。同一原48父上的.42及1候选皆过原筛，最终只应用scale1，累计真49。独η.7744233303000914、κτ1.5632538404644487、球平方−.0718281837674591、D4.073494685802422、缝2.27744e−13，曲率和全球仍失败。旧未配准.8487425846不是δmat；新配准与δE待下一真实49分支测。H24 run46494784416仍从修复真48独立，不合并步数。
 
+### 真49的两独立帽轴与材料滑移
+
+[两独立帽轴与同一活动环带](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)以共同刚架写Fβ=Y(y,p+β)，各帽绕各自真实末轴运动；同800b三Gram需Y本身满足。真49后继H25七件释放两帽倾/三平移及两翼XYZ，全部初/末标签用一个O(3)配准，另报三部分同拟合残差。此类活动环带像固定、帽仅relief变化，严格δE≤5/4096+3e−15；独指数标圈的跨帽距离变可证δE>0，不称宏观像变。两序±跨群法球为β的二阶谐式，给有限空间点全时下界和真实反例，未授连续空间覆盖。新两网/独37×43六相从H23真实49开始，H24真48独支继续。
+
 ## 3. R940B：原十一空间三图与完整邻条接合
 
 原7空间/3图的[联合零步返回](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)保原B g；.37只是未选定材料提案。随后run46476123044八试均拒，真实未接受方向未存入NPZ；[原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)中的未知费用不补零。[两次袖片更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md) run46480009836从7加2至9。原数值/费用/拒因保各note，不重新读其科学量作前置。
