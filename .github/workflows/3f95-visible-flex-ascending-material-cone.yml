@@ -1,4 +1,4 @@
-name: 3f95 solve the absolute material peak on the crown and cover the complete field
+name: 3f95 continue the absolute crown peak and certify the same-image material chart
 on:
   push:
     branches: [main]
@@ -212,4 +212,58 @@ jobs:
           for v in data["parent_peak_proposals"]["radial_proposals"]:cmd.extend(["--parent-probe-t",v])
           for v in (15/16,121/128,61/64,31/32,63/64,1.):cmd.extend(["--parent-probe-t",v,"--compare-latitude",v])
           subprocess.run(list(map(str,cmd)),check=True)
+          PY
+      - name: Fit and enclose an angular chart on this restored physical crown
+        if: always() && steps.released.outcome == 'success'
+        shell: bash
+        env:
+          READ_JOB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,pathlib,re,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"]);s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          req=json.loads((r/"ascending-nested-request.json").read_bytes())
+          d=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=d["history"][-1]
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          certificate=r/"released-whole.json"
+          report=json.loads(certificate.read_bytes()) if certificate.is_file() else {}
+          fresh=(report.get("strict_against_actual_nested_parent") and report.get("field")==last["field"] and report["summary"]["failed"]==0)
+          if fresh:
+              row=last;receipt=sha(certificate)
+          else:
+              wanted=req["chart_saved_parent"]
+              row=next(v for v in d["history"] if v["field"]==wanted and v["coefficient"]==req["chart_saved_coefficient"])
+              receipt=req["chart_saved_proof"];job=str(req["chart_saved_job"])
+              if not re.fullmatch("[0-9a-f]{64}",receipt) or not re.fullmatch("[0-9]+",job):raise ValueError("Unrecognized actual receipt")
+              path=r/"chart-physical-old-job.log"
+              subprocess.run(["curl","--fail","--silent","--show-error","--location","--retry","2",
+                              "--header","Authorization: Bearer "+os.environ["READ_JOB_TOKEN"],
+                              "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/"+job+"/logs",
+                              "--output",str(path)],check=True)
+              found=[]
+              for line in path.read_text().splitlines():
+                  if receipt not in line or '"strict_same_target_decrease"' not in line:continue
+                  text=line[line.index("{"):];obj=json.loads(text);suffix=', "receipt": "'+receipt+'"}'
+                  if obj.get("field")==row["field"] and obj.get("receipt")==receipt and text.endswith(suffix):
+                      exact=text[:-len(suffix)]+"}\n"
+                      if hashlib.sha256(exact.encode()).hexdigest()==receipt:found.append(exact)
+              if len(found)!=1:raise ValueError("Missing the authenticated earlier complete physical geometry")
+              certificate=r/"chart-prior-verified.json";certificate.write_text(found[0])
+          out=r/"angular-selected.npz";w=r/"guarded64";field=w/row["path"];base=pathlib.Path(d["base_path"])
+          if sha(base)!=d["base"] or sha(field)!=row["field"]:raise ValueError("Missing physical chart input")
+          def run(args):subprocess.run([str(v) for v in args],check=True)
+          run([sys.executable,"-u",s/"3f95_r262_ascending_angular_chart.py","--manifest",r/"g07fine/manifest.json",
+               "--warm",r/"crown-selected/fixed","--work",w,"--out",out,"--steps",10,"--physical",row["field"],"--coefficient",row["coefficient"]])
+          chart=json.loads(out.with_suffix(".json").read_bytes())
+          if chart["chart_sha"]!=sha(out) or chart["physical"]!=row["field"]:raise ValueError("The selected physical chart changed")
+          if not chart["steps"]:
+              print(json.dumps(dict(stage="no_new_material_chart",physical=row["field"],source=sha(s/"3f95_r262_ascending_angular_chart.py"))));sys.exit(0)
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_angular_certificate.py","--manifest",r/"g07fine/manifest.json",
+               "--field",field,"--base",base,"--physical-receipt",certificate,"--receipt-sha",receipt,
+               "--chart",out,"--chart-sha",chart["chart_sha"],"--frame",r/"crown-frame-4096.json",
+               "--reference-frame",r/"crown-frame-181.json","--max-depth",14,"--out",r/"angular-whole.json"]
+          for v in row["observations"]+row["tail_observations"]+[row["dense_latitudes"]]:
+              cmd.extend(["--parent-probe-t",v["gram_at"][0]])
+          run(cmd)
           PY
