@@ -609,3 +609,7 @@
 ### R938：全周精确闭角之后，去掉四重类的完整mixed障碍
 
 [全周闭角与规定周长](results/R938-an-exactly-closed-angular-coordinate-with-the-prescribed-circumference.md)给真无限角原函数及两个硬开领；[四重协变的mixed-metric障碍](results/R938-a-mixed-metric-obstruction-for-fourfold-covariant-closed-rings.md)从四字符及解析直线矛盾证明精确F=0迫静质心/固定轴，故不连真实两硬轴。该类10件搜索没有派发，也不授有限η排除。[三角向矩及正材料登记](results/R938-three-angular-moments-and-positive-material-registration-on-every-circle.md)以三个乘子校正真单位切均值，证明整域正密度、精确闭合/G=D²、全隐式六迹与硬领；一般6/2/1旋轴场越出前一类。剩余E/F和所有完整几何继续实求。
+
+### R937：所有lift端点类的精确距离及同一登记整数
+
+[完整公式与共同Dehn整数](results/R937-exact-lifted-rim-distances-and-a-common-registration-winding.md)用单位闭一形式给每个lift的精确材料内距，并复用原Clairaut记录对全部真实路径交同一个整数区间。[当前28的两个真实混合切曲率反例及容量返回](notes/2026-11-30-r937-two-curvature-points-and-the-full-capacity-return.md)记录46346047803严格r_h²κ_n²>1、两坏对真U<r_h，和46346047653两FE有号导通过但0接受。前次内距仅数值分段失败/0长度，新完整有理cut与共同整数核随源实际接续；有限FE低模数不冒严格排除。
