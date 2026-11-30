@@ -1,49 +1,31 @@
 {
-  "number": 3948,
-  "message": "ISP 3948: preregister first whole C52 fields with all twelve original sources and multiplicities",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-h-zero-C52-whole-fields-first-3948-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-h-zero-C52-whole-fields-first-3948-8542.md",
+  "number": 3949,
+  "message": "ISP 3949: return true N1 linear source and monic single mean cubic for whole four plus one",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-N1-EB-cubic-3949-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-N1-EB-cubic-3949-8542.md",
   "hLines": [
     [
-      "- **执行环境：**",
-      "- **执行环境：** 05:03 UTC终端仍不可用；Actions真pull/push续，每次核两README；恢复即回本地。"
-    ],
-    [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；整Xi0/Y0已闭。3948登记[h0C52全域首次](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)，0先算；全12/14支持、原重数、NUM/DEN及phi误差，120s/1GiB。c0C22全域静读；真H七值、e2两端及4+1接。"
+      "- 外均值5余211/1⁴与rankH5六分拆；3948实返h0全6域闭，待单列结果。3949[4+1真N1/EB](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)：N1对w线性，EB旧unit头首一三次；头零留整J3及w根，未闭。c0C22全域静读已完，真H七值/e2/9维续。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；整Xi0/Y0已ordinary1，全非零差仍开。3948新[h0C52完整常数域FIRST](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)先登记0执行，全12原值、14真支持、每个完整QQ因子及原重数，必须实际返NUM/DEN/phi再计闭；C52必要已刊[R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md)。c0C22整8维全域静读，e2两端完整新5源及真H七值接。"
+      "2. rankH5",
+      "2. rankH5单5已闭，余六分拆；4+1整p0/q0已闭，七源完整恢复x,z,w。3949[真N1线性与EB首一三次](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)给𝓝=[A²/x+(5−g)z]w+K2z²−K0z；线性头零仅推出整J3=49x³−42x²+28x−10及z恢复，所有EB三根和其它原条件保留，未反此头。新整9维15原值静备，另六分拆/跨型全程未冒称完成。"
     ]
   ],
-  "indexEntry": "- **新FIRST登记／三邻h0 C52全部完整QQ因子域及原重数** — [完整输入](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)与[源码](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542.py)：源52934B/SHA38a44790，输入15997B/SHA4b192f3d；数学0次登记。原C52必要输入在同一120s/1GiB预算自含匹配，再全QQ分解保原重数，固定12值顺序与14真单位；每域先实际NUM/DEN/phi普通返回，再有限乘积拼回旧身份。未返回域保原幂，不预记因子数或空性。",
+  "indexEntry": "- **纯原式推进／全单位4+1真N1线性与EB旧单位头首一三次** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)：同七源恢复后𝓝=[A²/x+(5−g)z]w+K2z²−K0z，完整六系数逐式返回；线性头零普通给J3=49x³−42x²+28x−10，并只在此面付5−g、恢复z。EB最高w³系数(2x−1)/z是旧unit，全部三次可首一；保全部根/其它原条件/尺度与原误差，不把新头当unit，不称空。纯证明0程序。",
   "logLines": [
-    "3948首次登记h0C52全常数域source273d1895/input114772ee；完整源码及输入root逐段静读，数学0次，无import/AST/pilot。",
-    "唯一新目标全QQ因子域Kphi[y]及每个原重数；旧C52必要参数仅同一预算自含定义，匹配degree52/35/SHA69f552dc，不另跑旧目标。",
-    "每域全12 NUM/DEN和全部14真支持先成；普通域误差实际除phi回返，固定来源顺序及真实支持幂，Li=ΣAiNUM+Biphi后按原幂与旧身份拼接；未付零纤维全保。",
-    "120s/1GiB/外135s含imports/定义/旧必要输入/所有域；只元数据，不预报闭合；终端05:03仍不可用，真Actions pull/rules回执随首次运行记录。"
+    "3949完整纯稿a827258b，7973B/SHA6a1f1200，root全文及原N1 polar、全六系数、EB最高头和J3普通组合逐式手核，0程序。",
+    "真𝓝=Hline*w+K2*z²−K0*z，K0=x(7x²+1)/(3x−1)，K2=(4g²−5g−5)/A；所有同七恢复误差按有限差商普通回填。",
+    "Hline[(5−g)w+K2z]−(5−g)𝓝=zxJ3/[(3x−1)(2x−1)]；Hline0留整个J3，不预付头；仅该面付5−g并恢复z。",
+    "EB/u²完整原单点mean的w³头(2x−1)/z已付，故同一完整w三次首一；全其它原条件保，普通ISP与一般4+1仍开。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542.py",
-      "blob": "273d1895d0f662881d223d6719f47be8a20be072"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md",
-      "blob": "114772eed6cf313e43114e87e2fdfa303874039a"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-h-zero-C52-whole-fields-first-request-8542.json",
-      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-u-h-zero-C52-whole-fields-twelve-source-3948-first\",\n  \"source\": \"2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542.py\",\n  \"input\": \"2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md\",\n  \"sourceBlob\": \"273d1895d0f662881d223d6719f47be8a20be072\",\n  \"sourceBytes\": 52934,\n  \"sourceSha256\": \"38a44790ecaf3d97e64d92e67beff1042073e21812a8df6cb23c12ff717188f1\",\n  \"inputBlob\": \"114772eed6cf313e43114e87e2fdfa303874039a\",\n  \"inputBytes\": 15997,\n  \"inputSha256\": \"4b192f3d92036c7732964941bdbd80ad82938a62a54070f3fcd23cbb5a4174b5\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"scope\": \"entire original h=4*n*beta-c=0 face through all complete C52 constant fields and all original multiplicities\",\n  \"necessaryInput\": {\n    \"runId\": \"46353937249\",\n    \"jobId\": \"141633529229\",\n    \"pureDegree\": 52,\n    \"terms\": 35,\n    \"sha256\": \"69f552dca65ec91baa364a427f9d938c8980eecee1c5b922f50e6d003587f5d7\",\n    \"regeneratedOnlyAsNecessaryInputInsideSingleNewBudget\": true\n  },\n  \"fixedSourceCount\": 12,\n  \"fixedSourceOrder\": [\n    3,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    0,\n    1,\n    2,\n    4\n  ],\n  \"factorization\": \"complete QQ factorization with every original multiplicity\",\n  \"coefficientAlgebra\": \"entire QQ[x]/(phi)[y]\",\n  \"allSourcesAndDenominatorsBeforeProjection\": true,\n  \"allFactorCofactorsActuallyReturned\": true,\n  \"actualOldSupportOnly\": true,\n  \"unknownFactorsRetainOriginalPowers\": true,\n  \"noOldEntryPointInvoked\": true,\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsDefinitionsNecessaryInputAndWholeFieldReturnsIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md",
+      "blob": "a827258be15b32503976392cc31c7ace6494970d"
     }
-  ],
-  "firstRun": {
-    "stem": "2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542",
-    "invocation": "ISP-8542-20261130-u-h-zero-C52-whole-fields-twelve-source-3948-first",
-    "sourceSha256": "38a44790ecaf3d97e64d92e67beff1042073e21812a8df6cb23c12ff717188f1",
-    "inputSha256": "4b192f3d92036c7732964941bdbd80ad82938a62a54070f3fcd23cbb5a4174b5"
-  }
+  ]
 }
