@@ -1,0 +1,211 @@
+{
+  "identity": "R935-H39-positive-full-latitude-clocks-and-real-circumference-changes-on-the-same-H37-target",
+  "parent_identity": "R935-H37-actual-rounded-rays-and-spatial-turn-handles-with-a-new-budgeted-material",
+  "parent_run": 46533288314,
+  "parent_head": "9b7bfb68801f9293f6566325998e5e3741e0b3eb",
+  "training": [
+    [
+      19,
+      35,
+      0.247
+    ],
+    [
+      26,
+      43,
+      0.604
+    ]
+  ],
+  "validation": [
+    53,
+    81,
+    0.711
+  ],
+  "phases": [
+    0.25,
+    0.5,
+    0.755,
+    1,
+    1.37,
+    1.73
+  ],
+  "validation_phases": [
+    0.103,
+    0.27,
+    0.437,
+    0.55,
+    0.732,
+    0.91,
+    1,
+    1.136,
+    1.36,
+    1.55,
+    1.8,
+    1.957
+  ],
+  "rows": 16,
+  "chord_nodes": 376,
+  "chord_rows": 19,
+  "desired_eta": 0.000001,
+  "registration_rounds": 19,
+  "pose_trust": [
+    0.085,
+    0.115,
+    0.115,
+    0.125
+  ],
+  "spatial_trust": 0.105,
+  "slope_trust": 0.46,
+  "pose_ranges": [
+    [
+      0.85,
+      1.568
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      1.1,
+      2.5
+    ]
+  ],
+  "step_one_norm": 22,
+  "ridge": 0.14,
+  "iterations": 26,
+  "steps": [
+    1,
+    0.64,
+    0.32,
+    0.14,
+    0.065,
+    0.023,
+    0.007
+  ],
+  "objectives": [
+    [
+      1.35,
+      1.34,
+      1.25,
+      4.3,
+      2
+    ],
+    [
+      1.9,
+      0.98,
+      1.21,
+      3.9,
+      2.3
+    ],
+    [
+      1.27,
+      1.84,
+      1.4,
+      4.5,
+      1.85
+    ]
+  ],
+  "seconds": 3220,
+  "reserve": 120,
+  "force_grids": [
+    [
+      13,
+      27,
+      0.352
+    ],
+    [
+      17,
+      31,
+      0.691
+    ]
+  ],
+  "force_holdout": [
+    49,
+    81,
+    0.813
+  ],
+  "force_ridge": 0.15,
+  "frozen_target": "f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1",
+  "parent_steps": 10,
+  "angular_nodes": 257,
+  "radial_rows": 97,
+  "speed_floor": 0.0001,
+  "twist_radii": 105,
+  "twist_angles": 271,
+  "twist_ridge": 0.00029,
+  "twist_anchor": 0.004,
+  "powers": [
+    1,
+    0.7
+  ],
+  "blends": [
+    0,
+    0.17,
+    0.33,
+    0.56,
+    0.78,
+    0.94,
+    1
+  ],
+  "twists": [
+    0,
+    0.52,
+    1
+  ],
+  "clock_grids": [
+    [
+      19,
+      39,
+      0.329
+    ],
+    [
+      26,
+      49,
+      0.619
+    ]
+  ],
+  "length_measure_radii": 77,
+  "length_grids": [
+    [
+      645,
+      0.217
+    ],
+    [
+      1151,
+      0.589
+    ]
+  ],
+  "length_rows": 67,
+  "length_angles": 433,
+  "length_shrink": 0.62,
+  "length_expand": 1.55,
+  "length_windows": [
+    [
+      0.5,
+      1.55
+    ],
+    [
+      0.19,
+      0.27
+    ],
+    [
+      0.39,
+      0.24
+    ],
+    [
+      0.63,
+      0.27
+    ],
+    [
+      0.81,
+      0.22
+    ],
+    [
+      0.94,
+      0.14
+    ]
+  ]
+}

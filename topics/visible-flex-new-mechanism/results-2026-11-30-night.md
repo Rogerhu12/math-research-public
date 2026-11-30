@@ -12,3 +12,5 @@
 
 - [R935圆弧真10与独立横向失败](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)：实际5+5、冻结f2ee、费用和全缺口。
 - [倾斜中段/正末圈与固定度量的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)：真实三维转柄/截面二迹与闭球力的明确专门化，8件直接接真10。
+
+- [同一圆弧固定材料的正纬钟与真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)：明确区分纬上速度密度和不可由图消去的长度差，6件从真实10态/同f2ee继续。
