@@ -517,3 +517,7 @@
 ## R938：同一硬端经线的完整周期 Codazzi 延拓
 
 完整证明 [R938-a-full-circle-Codazzi-extension-of-the-registered-hard-to-hard-ray.md](results/R938-a-full-circle-Codazzi-extension-of-the-registered-hard-to-hard-ray.md)。显式 0/m/2m 谐波与三个径向矩同时保整个指定轴的三曲率、两开硬领及两条 Codazzi 方程；原轴误差保留，不当作已精确闭合。真实 CF4 返回的 32 控制量生成新完整周期输入，解析 Gauss/端姿态导数参与双网及四整壳观察；另对同 q 的窄曲率领作独立积分和实际物理改进。全部连续 Gauss/闭合/reach 尚未取得。
+
+## R937：真硬直径与所有局部近对的双法球
+
+完整证明 [R937-the-hard-diameter-and-local-moving-normal-ball-pairs.md](results/R937-the-hard-diameter-and-local-moving-normal-ball-pairs.md)。真硬点给 $D^2\ge3233/400$；全局 reach 的局部必要式与固定源法向的矩形全近对充分式分列。独立0/1/2喷流紧支撑场给实际改形方向。七步真输入已由公开46334829478证明全时混对、held与握持；同g、嵌入、动动reach未授。原8角同g的两条曲线/Clairaut硬端必要核随本提交运行。

@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse,hashlib,io,json,zipfile
 import numpy as np
+from scipy.interpolate import BSpline,PPoly
 from r937_release_the_two_cartesian_sides_in_material_arclength import (
     PositiveMeridian,PhysicalArclength,recover_swept,EndCap,TerminalObserver,LEFT,HIGH,T)
 from r937_continue_real_contact_and_fold_with_time_eliminated import recover,measure,strict,checks
@@ -32,20 +33,40 @@ def initial_shape(path,inputs,cap,params):
             q=v['q'];ks=v['radial_knots'];ms=v['angular_modes']
         path_clocks,=[n for n in files if n.rsplit('/',1)[-1]=='physical-clocks.npz']
         state=f.read(path_clocks)
-    g=TerminalObserver(9,43,True,cap)
-    ref=[PositiveMeridian(LEFT,HIGH,params['global_cells'],g.t),PositiveMeridian(T,HIGH,params['return_cells'],g.t),
-         PositiveMeridian(*params['cross_seam'],params['cross_seam_cells'],np.r_[g.t,T])]
+    expected=((3,LEFT,HIGH,params['global_cells']),(1,T,HIGH,params['return_cells']),
+              (2,*params['cross_seam'],params['cross_seam_cells']))
+    ref=[];receipt=[]
     with np.load(io.BytesIO(state),allow_pickle=False) as old:
-        for i,c in zip((3,1,2),ref,strict=True):
-            if not (np.array_equal(c.nodes,old['nodes_'+str(i)]) and
-                    np.array_equal(c.speed.c,old['positive_speed_poly_'+str(i)]) and
-                    np.array_equal(c.columns.t,old['knots_'+str(i)])):raise ValueError('original positive clock differs')
+        for i,left,right,count in expected:
+            # These are the actual saved cubic coefficients. A fresh call to target
+            # and PCHIP can differ by rounding and is unnecessary to read the shape.
+            nodes=old['nodes_'+str(i)].copy()
+            co=old['positive_speed_poly_'+str(i)].copy()
+            knots0=old['knots_'+str(i)].copy()
+            if (nodes.ndim!=1 or len(nodes)<2 or nodes[0]!=left or nodes[-1]!=right or
+                not np.all(np.diff(nodes)>0) or co.shape!=(4,len(nodes)-1) or not np.isfinite(co).all()):
+                raise ValueError('invalid saved positive clock '+str(i))
+            if (knots0.shape!=(count+7,) or not np.array_equal(knots0[:4],np.zeros(4)) or
+                not np.array_equal(knots0[-4:],np.ones(4)) or not np.all(np.diff(knots0[3:-3])>0)):
+                raise ValueError('invalid saved clamped knots '+str(i))
+            c=object.__new__(PositiveMeridian)
+            c.left=nodes[0];c.right=nodes[-1];c.nodes=nodes
+            c.speed=PPoly(co,nodes,extrapolate=False)
+            c.primitive=c.speed.antiderivative();c.origin=c.primitive(c.left)
+            c.total=float(c.primitive(c.right)-c.origin)
+            nc=len(knots0)-4
+            c.columns=BSpline(knots0,np.eye(nc)[:,3:-3],3,axis=0,extrapolate=False);c.n=nc-6
+            if not np.isfinite(c.total) or c.total<=0 or np.any(c.speed(nodes)<=0):
+                raise ArithmeticError('invalid original positive primitive '+str(i))
+            ref.append(c);receipt.append(dict(index=i,intervals=len(nodes)-1,controls=c.n,
+                saved_polynomial_sha256=hashlib.sha256(co.tobytes()).hexdigest(),
+                saved_nodes_sha256=hashlib.sha256(nodes.tobytes()).hexdigest()))
         if not np.array_equal(live.q,old['actual_six_accepted_swept_q']):raise ValueError('different preceding real six-step state')
     shape=PhysicalArclength(live,ref,params['angular_order'],q)
     if not np.array_equal(shape.modes,ms) or not np.array_equal(shape.rad.t,ks):raise ValueError('altered shape field')
     shape.w=cap.w
     return shape,dict(archive='15338533848',run='46332634611',chosen=chosen,stored_q_sha256=hashlib.sha256(current).hexdigest(),
-                      previous_true_accepted=6,validation=b['stages'][key]['final'])
+                      previous_true_accepted=6,actual_clock_receipts=receipt,validation=b['stages'][key]['final'])
 
 
 def dense(F,rows,base):
@@ -63,12 +84,13 @@ def main():
     for k in ('params','previous_params','original','accepted_contact','six','arclength','out'):ap.add_argument(k,type=Path)
     a=ap.parse_args();cfg=json.loads(a.params.read_bytes());params=json.loads(a.previous_params.read_bytes());root=a.out
     root.mkdir(parents=True,exist_ok=True);cap=EndCap(24)
-    live,prior=initial_shape(a.arclength,(a.original,a.accepted_contact,a.six),cap,params)
     grids=[TerminalObserver(*z,bool(i),cap) for i,z in enumerate(cfg['whole_grids'])]
     phase=np.linspace(0.,np.pi,7)
-    trials=dict(source=prior,fixed_tensor='original R937 eight positive angular samples and its original two regular hard collars',
+    trials=dict(fixed_tensor='original R937 eight positive angular samples and its original two regular hard collars',
                 complete=False,whole_metric_verified=False,continuous_rolling_verified=False,levels=[])
     try:
+        live,prior=initial_shape(a.arclength,(a.original,a.accepted_contact,a.six),cap,params)
+        trials['source']=prior;put(root/'summary.json',trials)
         for level in cfg['levels']:
             nr,na,nit=level;clock=PositiveMeridian(LEFT,HIGH,nr,np.unique(np.r_[grids[0].t,grids[1].t]))
             F=Surface(live,clock,na)

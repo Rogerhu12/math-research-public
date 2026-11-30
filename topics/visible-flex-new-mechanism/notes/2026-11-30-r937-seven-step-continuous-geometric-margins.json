@@ -1,0 +1,25 @@
+{
+  "run": 46334829478,
+  "job": 141572636033,
+  "head": "46417bc30de966d22ee66c614c9feba0eb62fc86",
+  "artifact": {
+    "id": 15339582489,
+    "bytes": 1287,
+    "sha256": "6492a5f556c5dc3f9d2fafd1e78f0d1cfedefe6a2760c75ff77408bf5a631c53"
+  },
+  "actual_shape_npz_sha256": "74310567c7cf392e33a6d60a8fd44113ab37843301d9804371641b4bfbffd1f2",
+  "additional_uniform_displacement_upper": "839963727680124775213857158152951695/340282366920938463463374607431768211456",
+  "all_time_mixed_both_orders_both_signs": true,
+  "held_macro": true,
+  "grip_diameter": true,
+  "whole_metric_verified": false,
+  "moving_to_moving_rolling_verified": false,
+  "embeddedness_verified": false,
+  "scope": "Actual seven-step shape; geometric bounds propagated with the explicit additional Cartesian field. This does not assign the six-step embedding projection's unfinished coverage to the seven-step shape.",
+  "polar_failure": {
+    "run": 46334829509,
+    "job": 141572635753,
+    "stage": "Before full Jacobian and trials; newly regenerated clock differs from the original stored clock.",
+    "fix": "Restore the original complete stored PPoly coefficients, nodes and clamped spline knots from the checked actual seven-step archive."
+  }
+}

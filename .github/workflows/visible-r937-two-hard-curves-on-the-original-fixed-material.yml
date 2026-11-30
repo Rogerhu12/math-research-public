@@ -1,0 +1,39 @@
+name: R937 two hard-rim curves and geodesic budgets on the original eight-angle material
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r937_two_real_hard_rim_chords_on_the_original_eight_angle_metric.py'
+      - '.github/workflows/visible-r937-two-hard-curves-on-the-original-fixed-material.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  two-curves:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the original interval-source runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Bound the true length and both endpoint positions and normals
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r937_two_real_hard_rim_chords_on_the_original_eight_angle_metric.py "$RUNNER_TEMP/r937-two-hard-paths" --refinements 1 2 4 8 16
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r937-original-eight-angle-tensor-two-hard-curve-bounds
+          path: ${{ runner.temp }}/r937-two-hard-paths
+          if-no-files-found: warn
+          retention-days: 7
