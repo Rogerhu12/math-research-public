@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原双核的最后安全输入与唯一全局正则化伴随（已证明精确槽）**：[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)两原读数恰取同一last-safe C的N槽，反序H给无p次歧义的双primitive。ω_C两端真余数±h且h为unit；扣完整(h/k)dlogF_Q后唯一有界R_C给全局D_C，必须保源补hB^kXⁿ。两指定配对为−e₀/2[Bᴺ]D_C F̄_i；原测试在两CM端皆零使对数余数贡献恰消，h单位不排两槽共零。
+
 - **原两全核的物理迹、两有限伴随与完整双配对（已证明等价读数）**：[R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)原HT₁=J_n、HT₂=Z经同一四次迹落物理Jacobi的N/N−2两层，非齐次top为unit；两单边伴随以完整t⁻ᵖ原函数与两端严格锁定。一般乘积保持四升点之迹，给两个指定配对的全部SS与两CM公式(6)，并保T₂的真实低端k阶。独立像和额外测试单位均不证明两原读数不共零。
 
 - **原全分母的定向本原范数表示与两条实二次射线（已证明必要式）**：[R1529](results/R1529-original-oriented-denominator-norm-and-two-real-quadratic-rays.md)原半点整数Legendre包给同Z的定向主理想𝔷_M和本原b²−dpc²=4 sign(Z modp)Z、b≡±2。两个普通实二次类数奇性自证。原射影Frey包与三线包分别给6e及4e/3的真理想幂，所有方向以同尖h_w/ε₀,S连接。τ0/Pell零支在实际二次域推出本位pth及非零反共轭射线中的整Z关系；未证这些关系迫Z不存在。

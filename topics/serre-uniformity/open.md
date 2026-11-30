@@ -34,6 +34,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)两原读数恰取同一last-safe C的N槽，反序H给无p次歧义的双primitive。ω_C两端真余数±h且h为unit；扣完整(h/k)dlogF_Q后唯一有界R_C给全局D_C，必须保源补hB^kXⁿ。两指定配对为−e₀/2[Bᴺ]D_C F̄_i；原测试在两CM端皆零使对数余数贡献恰消，h单位不排两槽共零。
+
 [R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)原HT₁=J_n、HT₂=Z经同一四次迹落物理Jacobi的N/N−2两层，非齐次top为unit；两单边伴随以完整t⁻ᵖ原函数与两端严格锁定。一般乘积保持四升点之迹，给两个指定配对的全部SS与两CM公式(6)，并保T₂的真实低端k阶。独立像和额外测试单位均不证明两原读数不共零。
 
 [R1527](results/R1527-original-three-isogeny-short-binomial-square-and-five-marked-nodes.md)原三对应Hasse平方精确为J₀Σbinom(n,h)²s²ʰ；同一D的Laurent支撑两边均短于p，真实端D(−1)=0锁唯一常数。完整p槽化为短正部的三个读数，η±确由Frob对换。原固定前缀/P2与五个P3节点给含χ≠0的精确商空间判据；三阶子式非零足以排原门，未证全p必非零。

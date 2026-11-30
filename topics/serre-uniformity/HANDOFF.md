@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：abb6611d18b78f552a305314a5e4523da7317bc1**（2026-11-30 13:14:15 UTC；API compare 99提交/116文件，两README无差异；不计pull）。最后成功真实pull为 **863d91c32c811810e3ff42bf660f4c1b54761545，2026-11-30 13:04:03 UTC**，终端输出已确认；13:07后环境失联，API读取不计pull。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：0b84966fd326d962f7da889945e8bdfc4938984e**（2026-11-30 13:16:24 UTC；API compare 9提交/35文件，两README无差异；不计pull）。最后成功真实pull为 **863d91c32c811810e3ff42bf660f4c1b54761545，2026-11-30 13:04:03 UTC**，终端输出已确认；13:07后环境失联，API读取不计pull。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-执行环境：13:07后终端断开且复试无可用环境；原/tmp/serre-24b8836b-20261130g/repo的R1530未确认本地状态，远端核无本条后按根规8小文本API继续，恢复后先查本地再真实pull。非FF立即读新头、核规则差异并重建到成功，force=false；API不冒称pull。root独占main、代理只给blob，PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
+执行环境：13:07后终端断开且复试无可用环境；原/tmp/serre-24b8836b-20261130g/repo的失联状态待恢复核对；R1530已由API推351c29ca4a，恢复后先核该提交再真实pull，防止重复。按根规8仅传小文本。非FF立即读新头、核规则差异并重建到成功，force=false；API不冒称pull。root独占main、代理只给blob，PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-physical-trace-adjoints.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-global-last-safe-adjoint.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -18,15 +18,17 @@
 
 [R1526](results/R1526-original-half-norm-three-line-packet-and-quadratic-reflections.md)变化权t=(p+1)/2的真三线包属于εωᵗ；两个反射分别读−3dp虚二次与3p实二次域，固定A包非零 iff p∤基本单位系数y_p。圆分生成元首项g(ε)h(−3dp)/t!为unit；实际整窗给k_F/k_A的τ0比例。每个同Z位真Tate读数为8σν⁻ᵗC₂；保Pell零支及两独立线同时全裂，未证与原Z矛盾。
 
-[R1524](results/R1524-original-inverse-norm-Frey-packet-at-every-Tate-denominator.md)原Frey六标记倒Norm包在每个同Z位精确为24σν⁻¹C₂及非连通差零；全部b≠0行用完整两矩与三倍半系调和恒等相消。真∂Λ=B X给δ₃P_F=P_A+2κZ_i，κ⇔τ沿原模型。D0迫每个Z位在真次数p的C₂扩张全裂；D≠0/τ0保非零b_F及有向三标记卷积，未证至少一处分裂失败。
+R1524 原Frey倒Norm包在每个同Z位为24σν⁻¹C₂，完整Tate两矩/半系三倍和保；δ₃P_F=P_A+2κZ_i，κ⇔τ。D0迫全部Z位在非零C₂线上全裂，未证有一处不裂；D非零/τ0及b_M0均保。
 
 R1522 原Std⊗ε₀ω类群反射、全6p Robert整指数与首p列非恒定均 iff原三原像调节子D≠0；D0时类群重数一，不能删。R1518 原Ψ_p/Ψ_π与真实MJ.6尺度锁三原像D(a_i)和同三次代数两迹；a≠1时(x+2A)D常数，D0迫τ0。全部a1/τ0/调节子零保，未证四指定点互斥。
 
-R1515 两共轭逆Norm的四p位互反UR1不假τ：ρ₁≠ρ₂迫τ0，相等非零和全零保。R1514 actual[-p]全仿射Xi及唯一q共振锁τ0判据；R1508三斜率、两扭与全部Jnat/Jtw0均保，原四个第二位仍须排。
+R1508/14/15三斜率/两扭/全部Jnat、Jtw0及原[-p]Xi保持；UR1不假τ，ρ₁≠ρ₂迫τ0，相等非零与全零保，四指定第二位仍须排。
 
 R1510 同Weil标记锁δΓ=−πC及固定K反圆分线；ρ0时全球pth，ρ非零不保证指定ℓ|Z不分裂。R1501/03/05两真𝔡扭、坏位、非零L值、Rubin惰性p和全挠Norm已付；一般D/U、n/B无界，四M_d不代全部无CM E。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)两原读数恰取同一last-safe C的N槽，反序H给无p次歧义的双primitive。ω_C两端真余数±h且h为unit；扣完整(h/k)dlogF_Q后唯一有界R_C给全局D_C，必须保源补hB^kXⁿ。两指定配对为−e₀/2[Bᴺ]D_C F̄_i；原测试在两CM端皆零使对数余数贡献恰消，h单位不排两槽共零。
 
 [R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)原HT₁=J_n、HT₂=Z经同一四次迹落物理Jacobi的N/N−2两层，非齐次top为unit；两单边伴随以完整t⁻ᵖ原函数与两端严格锁定。一般乘积保持四升点之迹，给两个指定配对的全部SS与两CM公式(6)，并保T₂的真实低端k阶。独立像和额外测试单位均不证明两原读数不共零。
 
@@ -62,5 +64,5 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-本轮已推R1519 ab4d72b2ca、R1516 8108e2cda8、R1521 ec038110b9、R1522 6eef3bcf6e、R1523 c3f3da0394、R1524 d1ff5d422e、R1520 64ea525f51、R1525 efddf32c03、R1526 ce546d6908；R1527 09ff5edccf已推，R1529 540ab481b1已推，R1530本条登记。此前pins见逐字前态。
-global续R1528原fixed-P wholeΩ，实付同一frame；O1 R1532全局正则化adjoint D_C待根核，续R1533全正块的真实非零测试可达性；O2 R1531固定第三域/真除点根的同Z互反待核，续R1534全部零支的原全局门。O0–O6全OPEN，继续原全门，不等阶段回复。
+本轮已推R1519 ab4d72b2ca、R1516 8108e2cda8、R1521 ec038110b9、R1522 6eef3bcf6e、R1523 c3f3da0394、R1524 d1ff5d422e、R1520 64ea525f51、R1525 efddf32c03、R1526 ce546d6908；R1527 09ff5edccf已推，R1529 540ab481b1已推，R1530 351c29ca4a已推，R1532本条登记。此前pins见逐字前态。
+global续R1528原fixed-P wholeΩ，实付同一frame；O1 R1533物理CP/Wilson真分离半格、全forcing及Pearson待核，继续其与原正块联立；O2 R1531固定第三域/真除点根的同Z互反待核，续R1534全部零支的原全局门。O0–O6全OPEN，继续原全门，不等阶段回复。
