@@ -1,0 +1,193 @@
+{
+  "schema": "run156-future-external-administrative-metadata-only-continuation-draft-v1",
+  "prepared_utc": "2026-11-30 22:35:04 UTC",
+  "status": "Nonlaunchable administrative preparation only. No workflow, ref, live process or original scientific file has been changed. Original run46519269848 continues; no original science PID, frozen target or failure is inferred.",
+  "repository": "Rogerhu12/math-research-public",
+  "original_scientific_source_commit": "c8679fd6782edf31091678283fa924faa130f31a",
+  "original_scientific_request": {
+    "path": "topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-request.json",
+    "bytes": 8414,
+    "git_blob_sha": "47d903dabfac74701d2228a07555c4e8d8e0968b",
+    "sha256": "fa31f64dc0c9d6aa218e88c162609ad673de6b9545d0c3de94980ae981c515e3"
+  },
+  "original_parameter_file": {
+    "role": "Run156 complete original parameters including actual clock pieces without reducing any inherited budget",
+    "path": "topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-parameters.json",
+    "name": "run156-static-ellipse-parameters.json",
+    "bytes": 7938,
+    "sha256": "9330ea6184cc010d6b7c4d8cc1d19849c984831be3316d286d35048400125f8c",
+    "git_blob_sha": "0b9c6ea256fea5f1937635f46ec126edfc1b9a25"
+  },
+  "retained_original_complete_sources": [
+    {
+      "kind": "r1220-base",
+      "role": "complete R1220 genuinely taller physical seed",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py",
+      "name": "r1220_tall_ellipse_static_seed.py",
+      "bytes": 9513,
+      "git_blob_sha": "ed226f478dc1b59fec4077a64844c86cae913b6c",
+      "sha256": "be302a070c7363498552eebc9676060fcb1b558b4a01a2d6be4f9ebfef584f01"
+    },
+    {
+      "kind": "r1221-physical",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_equal_perimeter_round_tail_seed.py",
+      "bytes": 5985,
+      "git_blob_sha": "0d850d7432734e2536ad223c0c04d4aabe1c7607",
+      "sha256": "59ee1d0cefc79efc0266be7a88b10d9c15bb9d0f4f50bf93877cc6b7b0a17114",
+      "name": "r1221_equal_perimeter_round_tail_seed.py"
+    },
+    {
+      "kind": "seed",
+      "role": "Run156 complete pooled seed selector with canonical original FLAT and H join identities",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_seed.py",
+      "name": "r1221_run156_seed.py",
+      "bytes": 1199,
+      "sha256": "8bb229b00d5cef8e4f29f8d0227c9864bb00804d59d38daf32a9f61f2a26b982",
+      "git_blob_sha": "c416320439a0596c23f7e4f965066678c75e632d"
+    },
+    {
+      "kind": "model",
+      "role": "Run156 complete original Gram model retaining all inherited nodes plus every actual clock piece",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_gram_model.py",
+      "name": "r1221_static_gram_model.py",
+      "bytes": 18407,
+      "sha256": "ce0418137e43ea4104d91285632e666a905534a17b1bc8daa3110a9e076d4a3a",
+      "git_blob_sha": "a92fb8115cc4db0acfb9b9931d2252e8a0bc5ecd"
+    },
+    {
+      "kind": "geometry",
+      "role": "Run156 whole geometry/profile/meshes with actual original clock boundaries added and all inherited nodes retained",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_geometry_reports.py",
+      "name": "r1221_static_geometry_reports.py",
+      "bytes": 17306,
+      "sha256": "ef6f4458ceec4c52b4792d888566ceb752ed090d8e62ccf19eab67ed3a56b53a",
+      "git_blob_sha": "198d91bf384484eb06523890245190e0a9c45ef8"
+    },
+    {
+      "kind": "driver",
+      "role": "Run156 full original driver committing the exact frozen target and every stage input before fixed scientific work",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_static_ellipse.py",
+      "name": "r1221_run156_static_ellipse.py",
+      "bytes": 12429,
+      "sha256": "854597c6035b4902046f70075dd9811696d1dd9bb9ce16ae7562cba4c0e321e7",
+      "git_blob_sha": "927fb7569cd5ed4a410935b157b6d9e9454b149a"
+    },
+    {
+      "kind": "supervisor",
+      "role": "Run156 complete original supervisor; full inherited scientific budget and exact same-target worker continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run156_static_ellipse.py",
+      "name": "observe_run156_static_ellipse.py",
+      "bytes": 18230,
+      "sha256": "fc3775f11a7bc4eba0bb9bd040d0b5b9b632aaefea6ccaeb960a1ddc626b531b",
+      "git_blob_sha": "7a468c20c5b59634fbdfcef13e890d8ca4c0650b"
+    },
+    {
+      "kind": "after-upload",
+      "role": "Run156 complete original after-upload; full inherited scientific budget and exact same-target worker continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run156_after_upload.py",
+      "name": "run156_after_upload.py",
+      "bytes": 4279,
+      "sha256": "f7eca0c7af87f8aa27e46f4ea6b9f6f563dadaf71679e3342b4155d8ab7b5fc3",
+      "git_blob_sha": "dfd061090fa0079106aabe0ddc4d3bd6071fcd23"
+    },
+    {
+      "kind": "workflow",
+      "role": "Run156 complete original workflow; full inherited scientific budget and exact same-target worker continuation",
+      "path": ".github/workflows/visible-larger-run156-static-ellipse.yml",
+      "name": "visible-larger-run156-static-ellipse.yml",
+      "bytes": 5995,
+      "sha256": "d15b4521bc5c75cca3b3054e33229321f81d84223c099272aa859a4c3064562b",
+      "git_blob_sha": "b903d6ffc4cadda9c7680edaaa65a0896176ffda"
+    },
+    {
+      "kind": "parameters",
+      "role": "Run156 complete original parameters including actual clock pieces without reducing any inherited budget",
+      "path": "topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-parameters.json",
+      "name": "run156-static-ellipse-parameters.json",
+      "bytes": 7938,
+      "sha256": "9330ea6184cc010d6b7c4d8cc1d19849c984831be3316d286d35048400125f8c",
+      "git_blob_sha": "0b9c6ea256fea5f1937635f46ec126edfc1b9a25"
+    }
+  ],
+  "prepared_external_administrative_files": [
+    {
+      "kind": "census",
+      "path": ".github/administrative/visible-larger-run156-metadata-continuation/run156_topic_metadata_census.py",
+      "bytes": 10208,
+      "sha256": "6b981f3b1f77566a8ffa1eb383faafbecb9cad8e29d991281ef8a24817272637",
+      "git_blob_sha": "2f16f00c3994b4dc8151e228a54b24b883cbf1db"
+    },
+    {
+      "kind": "supervisor",
+      "path": ".github/administrative/visible-larger-run156-metadata-continuation/observe_run156_static_ellipse.py",
+      "bytes": 19261,
+      "sha256": "d8b6809debfc63848c2fc81f12559ad6eeeae2080153cff62418fdcc00d51340",
+      "git_blob_sha": "d9ea2e2048d59526bebd4727740908891d9319b3"
+    },
+    {
+      "kind": "after-upload",
+      "path": ".github/administrative/visible-larger-run156-metadata-continuation/run156_after_upload.py",
+      "bytes": 4759,
+      "sha256": "e3b41a91eb8172c52f678ea64f49f6fd8b6375a4cac8e9d3314410592589d9c1",
+      "git_blob_sha": "a682076b20730b771f8fb77366d190a7841998cf"
+    }
+  ],
+  "exact_scope": {
+    "census": "Replace only the ls-tree -rlz topic-size census with exact-current-HEAD immutable Git tree metadata. No git blob-size query, science blob GET, scalar refit, model change, parameter edit, word repair, stage skip, target change, or budget change.",
+    "binding": "Read actual HEAD and HEAD:topics/visible-flex-larger-amplitude via git rev-parse. Request that exact topic-tree SHA from GitHub. Count only a complete recursive response with truncated=false. If truncated=true, discard it for counting and traverse every complete nonrecursive directory. Count every blob path even when two paths have the same blob SHA; gitlinks are excluded as in the original counter.",
+    "complete_receipt": "Record exact checkout HEAD and tree SHA, method, complete per-directory accounting, each original HTTP metadata response's whole bytes/SHA256/Git identity, and final complete count. Record only a compact binding in the main note. The full original administrative census stays with worker raw artifacts.",
+    "snapshot": "Verify the owned publication checkout still has the same HEAD and topic tree after counting. A concurrent remote change is handled by the unchanged ordinary NFF pull/rebase/retry path.",
+    "errors": "API failure is an administrative publication error under the original supervisor catch/retry behavior. It is never a scientific failure or evidence of completion. No scientific source is modified.",
+    "identity": "The actual executing external supervisor/after-upload/helper and optional executed workflow file are separately identified by complete bytes/SHA256/Git, actual administrative checkout commit, observed entrypoint, workflow head and original scientific checkout commit. Retained original c867 complete_sources continue to identify retained original files, including the old supervisor; they are explicitly not relabeled as the new executor.",
+    "after_upload": "The original after-upload imports Publisher from its adjacent supervisor and hard-codes a main-workflow dispatch. Therefore the future external after-upload must execute next to the new external supervisor and route only to an explicitly bound dedicated administrative continuation workflow/ref. Its original main copy remains unchanged."
+  },
+  "minimal_source_changes": {
+    "supervisor": [
+      "Add one import from the new adjacent administrative census module.",
+      "Before serializing the existing note, attach separate current/historical administrative execution identities and scope clarification, then obtain the complete immutable-tree topic byte count and its receipt.",
+      "Remove the original ls-tree -rlz/count loop. Keep the original projected size formula and all original publication guards.",
+      "Add the actual administrative runtime identity to the new worker-history row. The original driver Popen command and every scientific budget remain byte-for-byte the original statements."
+    ],
+    "after_upload": [
+      "Its filename and ordinary import remain the same within the external administrative directory, so it imports the new adjacent supervisor, while the scientific checkout retains the untouched original files.",
+      "Replace only the hard-coded dispatch ref/workflow with required RUN156_ADMIN_DISPATCH_REF, RUN156_ADMIN_WORKFLOW_NAME, and RUN156_ADMIN_SOURCE_COMMIT bindings; pass admin_source_commit as a separate administrative input. Explicitly refuse main or root-recovery as this new dispatch ref."
+    ],
+    "helper": "New pure administrative module. It performs source identity reads and immutable Git tree metadata enumeration only."
+  },
+  "future_execution_plan": [
+    "Wait for an actual complete original parent artifact and preserve its actual run/attempt/id/digest plus all original raw state. Do not presume an artifact or usable continuation word, do not cancel the running original job, and do not replace an unknown original scientific suffix.",
+    "Only after root reviews the actual parent and all complete administrative sources, prepare a separately named administrative control workflow. No such workflow is included or launched by this draft.",
+    "Use two explicit checkouts: scientific at unchanged c8679fd6782edf31091678283fa924faa130f31a, and administrative at its own immutable reviewed commit in a separate directory.",
+    "Restore the actual complete parent artifact into the original RUN156_OUTPUT directory. Keep original request, parameters, driver, model, geometry, seed, coefficient word, frozen metric, next stage/iteration/damping, dependencies, worker allowance and all remaining stages/nodes/meshes unchanged.",
+    "Execute the external observe_run156_static_ellipse.py with cwd set to the scientific checkout and with the original --request path. Pass RUN156_SOURCE_COMMIT=c8679fd6782edf31091678283fa924faa130f31a and the separately pinned RUN156_ADMIN_SOURCE_COMMIT; provide the actual administrative workflow path for identity recording.",
+    "After unchanged whole-artifact upload, execute the external run156_after_upload.py from that same administrative directory and scientific cwd. Bind the actual administrative workflow/ref explicitly; preserve source_commit, parent_run/attempt and root_run for every successor.",
+    "A future dispatch is only claimed when its actual HTTP response succeeds. No dispatch endpoint or first-parent startup is asserted by this draft. An unavailable control workflow route leaves the complete uploaded original artifact and remaining budget intact for root's explicit continuation.",
+    "Read the actual source/run/PID/metric word and full census identities from the resulting original reports; never infer science from preparation or administrative success."
+  ],
+  "mandatory_future_environment": {
+    "RUN156_SOURCE_COMMIT": "c8679fd6782edf31091678283fa924faa130f31a",
+    "RUN156_ADMIN_SOURCE_COMMIT": "<actual immutable reviewed administrative checkout commit>",
+    "RUN156_ADMIN_WORKFLOW_FILE": "<actual complete administrative workflow file in its checkout>",
+    "RUN156_ADMIN_DISPATCH_REF": "<dedicated immutable administrative continuation branch or supported immutable ref; never main/root-recovery>",
+    "RUN156_ADMIN_WORKFLOW_NAME": "<actual registered dedicated administrative continuation workflow filename>",
+    "RUN156_PARENT_RUN": "<actual original complete parent run>",
+    "RUN156_OUTPUT": "<original complete parent output directory; unchanged>"
+  },
+  "unobserved_bindings": {
+    "parent_artifact": null,
+    "administrative_commit": null,
+    "administrative_workflow": null,
+    "first_continuation_run": null,
+    "scientific_pid": null
+  },
+  "preparation_performed": "Literal source composition, whole administrative identity hashing and detached blob creation only. No source execution, AST, fixture, science, admission gate, ref/main/QUEUE mutation or run cancellation.",
+  "current_actual_observation_reference": {
+    "observer_run": 46526182053,
+    "control_result_commit": "aa2575ef0df2e26b145302fa3e7b9cb0c48169a0",
+    "status": {
+      "bytes": 8023,
+      "git_blob_sha": "2b3bf02ed8d15300f40b7f9136a3d9c0794bb004"
+    },
+    "actual_scope": "Parent reported API HEAD303 then original Azure HEAD404, no object size and GET=0. This is not evidence of a scientific PID, failure, or frozen target."
+  }
+}
