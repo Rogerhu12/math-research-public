@@ -16,6 +16,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。
+
 [R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)同一原Q_adj=Ψ_m+/Ψ_m−的2/3/d尺度全定，在每个正ℓ|Z其幂剩余为F^(2S_M)，准确检测M的modp²标量；负位自动可除。两真CM迹差非零且(tM−tA)(tM+tA)=p²(dB²−3b²)，给深度/大小界；ρ≠0时固定Q±之指数乘积=−4(tM−tA)/(3p²)。无小正位、ρ0及等深抵消均保，未排原完幂。
 
 [R1550](results/R1550-original-marked-secant-Klein-quartic-and-exact-double-denominator.md)全部(r,6)=1,r>3的原相邻倍点割线给本原(u,v)，F=u⁴−6au²v²−8buv³−3a²v⁴=B_r²且v=B_m+ B_m−，2/3/d因子全付。原r=p时u−vα的理想恰c^(2p)，同Ψ复合将剩余有理单位定成±1，保全部U_i指数。BD协变量回原x_r/y_r和同j，明规范只差±24扭；F(1,0)=1阻其无解推论，未排完幂。

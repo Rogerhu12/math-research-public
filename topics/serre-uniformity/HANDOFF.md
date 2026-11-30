@@ -4,17 +4,19 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：f2860be3e45700a0cd62917bb141d6d6e52f76ea**（2026-11-30 16:55:51 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **a12f673a1dbbe03fa5ded9dc548442f6e1064884，2026-11-30 16:36:38 UTC**，由公开rules-sync run 46429182677 / job 142007019943 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：532175d44e2ef8bd1ad36d43137f2c0ff235cf7f**（2026-11-30 16:58:38 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **a12f673a1dbbe03fa5ded9dc548442f6e1064884，2026-11-30 16:36:38 UTC**，由公开rules-sync run 46429182677 / job 142007019943 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 执行环境：14:46 UTC终端再次unavailable，R1541 CLI推送及R1543集成推送均确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；已有rules-sync在终端中断期间每小时实际部分clone/pull，根逐次读取全部README diff；本地恢复再真实pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-oriented-three-isogeny-Hecke.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-two-CM-quadratic-character.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
 
-[R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)同一原Q_adj=Ψ_m+/Ψ_m−的2/3/d尺度全定，在每个正ℓ|Z其幂剩余为F^(2S_M)，准确检测M的modp²标量；负位自动可除。两真CM迹差非零且(tM−tA)(tM+tA)=p²(dB²−3b²)，给深度/大小界；ρ≠0时固定Q±之指数乘积=−4(tM−tA)/(3p²)。无小正位、ρ0及等深抵消均保，未排原完幂。
+[R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。
+
+[R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)原Q_adj全坏位尺度、正ℓ的F^(2S_M)与modp²标量检测保；两真CM迹差和p²(dB²−3b²)、ρ≠0的固定Q±读数均保，无小正位、ρ0和等深抵消未排。
 
 R1548/50真η_i、四共轭2p式及det=Z^p整基、m−最短均保；所有(r,6)=1原割线F(u,v)=B_r²无S因子，r=p同c^(2p)单位±1，BD同j/±24扭与F(1,0)=1未排四d。
 
@@ -86,4 +88,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1561已付真实3邻居、全有理Cartier交织与Klein全标记折叠；O1 R1562以惰性好ℓ和分裂ℓ的原CM本征输入构造实际weight p+3模形式，须保Ha_mod真权和两步惰性carry，继续原P2/P3及两S行不相容。global R1563用R1560的actual ordinary全p位读取旧u_N，须含literal H0/原根/same-reference，随后回fixed-P完整中层配对。O2 R1558同Z二次spin根审，实号互反自动仍开，继续原内部或p²输入。每小时实际rules-sync pull，O0–O6全OPEN。
+R1558已付同Z的真二次spin与D4闭包；实号互反自动，不由角色独立/旧杯积强迫正位，O2继续真正原内部或p²输入，全部ρ0/c1/调节子零保留。O1 R1562真CM好Hecke/weight p+3全模形式稿根审，须保Ha_mod真权、两步惰性carry与原P2/P3，继续两指定S行不相容。global R1563从actual ordinary全p位读旧u_N，含literal H0/原根/same-reference后回fixed-P全共链和同I/pI末列。每小时实际rules-sync pull，O0–O6全OPEN。

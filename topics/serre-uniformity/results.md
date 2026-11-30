@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1558 原两CM二次角色、同一分母定向及循环四次闭包（已证明）**：[R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。
+
 - **R1561 原有向三挠Hasse、真实三同源及全标记Cartier–Hecke（已证明）**：[R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真flex Tate形给v^(3N)(h+1)(h−2)P(B)=−g^nD_n，属4盖上σh=h/v与Véluμ=d₀/z*²保全附加CM点。原权p+1好T3=Tr(v^−aF(Bσ))，全函数域与S交换；其一次权转置为无乘子U3。Klein商Λ3 Cartier固定，原S₂/S₃全迹含SS/B1及z0高极、z∞零输入，不推非零。
 
 - **R1560 原全局纯格首p参考、实际Hecke重构及同一period理想运输（已证明）**：[R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)正PP商给唯一actual Ω*∈P+/p²，νΩ*=T̃_e+pR̃_PP；真实正则模使e*=ue,u∈1+pAev，全部N≤12p实际核重构P/p²并读负regular商。whole同步Φ*/ϑ*/x/y，逐r原行不变、I*=I且z*j−zj∈pI，不借I/pI→R/p；裸T1仍按固定参考，原末列非包含未付。
