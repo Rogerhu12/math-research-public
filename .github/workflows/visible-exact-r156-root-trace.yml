@@ -40,9 +40,30 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Record topic byte budget from tree metadata
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          base='https://api.github.com/repos/Rogerhu12/math-research-public'
+          def get(path):
+              req=urllib.request.Request(base+path,headers={'Authorization':'Bearer '+os.environ['GH_READ_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'topic-byte-budget'})
+              with urllib.request.urlopen(req,timeout=90) as f:
+                  return json.load(f)
+          head=os.environ['GITHUB_SHA']
+          tree=get('/git/commits/'+head)['tree']['sha']
+          for name in ('topics','visible-flex-exact-nearby'):
+              tree=next(x['sha'] for x in get('/git/trees/'+tree)['tree'] if x['path']==name and x['type']=='tree')
+          data=get('/git/trees/'+tree+'?recursive=1')
+          assert not data['truncated']
+          blobs=[x for x in data['tree'] if x['type']=='blob']
+          largest=sorted(blobs,key=lambda x:x.get('size',0),reverse=True)[:20]
+          print('EXACT_TOPIC_BYTE_BUDGET',json.dumps({'head':head,'tree':tree,'bytes':sum(x.get('size',0) for x in blobs),'files':len(blobs),'largest':[{'path':x['path'],'bytes':x['size']} for x in largest]},separators=(',',':')),flush=True)
+          PY
       - name: Install the original streaming JSON reader
         run: python -m pip install --disable-pip-version-check ijson==3.4.0.post0
-      - name: Compute new full-root observation duals
+      - name: Compute new full-root observation duals from the original compressed row bytes
         env:
           GH_READ_TOKEN: ${{ github.token }}
           PYTHONDONTWRITEBYTECODE: '1'

@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e4c2051d-20261130；更新2026-11-30 06:40:55 UTC。
+会话Astra-exact-e4c2051d-20261130；更新2026-11-30 06:49:32 UTC。
 **未达README完成标准；继续真正闭合，不等用户回复。**
 
 ## 已读规则、授权及完整历史
 
-公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查bfa42bd2150b76d0b3923d77c6f1c855f1fec010，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
+公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查c68c9ae5e37e949d62a93109dee4a5ef4c8add32，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
 私库终端根核至7a07832a48d7e75ace2736e62503a247d5454519，06:39 UTC API核e43d24327fac3340f1811c6a63b1a4831275bb51根无变；QUEUE认领提交55170193ecd37366867d3c54dd0566f38c55d5ff，本会话/2026-11-30进行中。子代理显式gpt-6.2-astra/ultra。令牌仅临时CLI，未入文件。
 [接手前全部H/open/log及递归历史](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)与[R152后的完整H](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧球/域/单位/mean/ports/SHA、失败/lost/unknown及未付义务。此摘要不撤任何原条件。旧成功科学目标不重跑；宽界false不称奇异。接手topic199729910B，上限200000000B；H<10000B/open<30000B/MD<100000B，只入源/参数/run/SHA，不入可重算输出。
 
@@ -39,7 +39,7 @@ CAYLEY46280968498/1 job141402811425全log134785385B SHA00c4068ff226a8995d83f4bc1
 PRIMITIVE46278338016/1及audit46281118771/1全4656 signed矩/修正/双链已收；actual97b8432e4bfc81e07ed1ceabbfd07ea86e20d1e2332f5de32b72459ce9141f3f。cellbubble A1<1.859821e−9/A3<5.487866e−8/端0，余L2∈(1.372586e−10,8.435839e−8)；第一mode signed积分严格负，g_b≠0。两全segment桥旧球失败保，非exact。
 NATIVE14 donor46278486505/1及audit46279841657/1全收；本会话原positive13 native/MATRIX4650/mask均整SHA恢复，全部bytes/身份见原H与R154–R156，只恢复原输入、不重算science。
 
-新root-tent只读计算已发：原4650 Gram/mask及13 native整SHA，完整有限根观测与原weak/WPL/DtN新对偶；尚无数值前不填界。
+root-tent46367403479/1在新数学前拒原JSONL重编码SHA（0 trace），现改逐原gzip组保原bytes并复核whole；原mask/Gram/native身份不改。修复首算及新4656×4650实际J(g_b)目标并行发布，数值待收。
 
 新双侧anchor-volume已发：正末15格、负末33格全部128列，八原锚七次trial，真family/mean及>128至320泄漏逐格有向后验；数值未收，不先填门。
 

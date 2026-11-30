@@ -1,4 +1,5 @@
 """New root trace test using the old complete matrix and true raw body coefficients."""
+import base64
 import gzip
 import hashlib
 import json
@@ -8,6 +9,7 @@ import subprocess
 import tempfile
 from fractions import Fraction as F
 from pathlib import Path
+from unittest.mock import patch
 
 import ijson
 import fourfold_codazzi_finite_global_mean_exact_audit as audit
@@ -76,10 +78,35 @@ def checked_rules(event):
 
 
 def restore_grams(dest):
-    rows=audit.read_all(audit.PARAMETERS)
     rp=dest/'rows.jsonl'
     mp=dest/'mask.json'
-    rp.write_bytes(b''.join(audit.recanon(r)+b'\n' for r in rows))
+    original_api=audit.api
+    def capture(path):
+        data=original_api(path)
+        if not path.endswith('/logs'):
+            return data
+        # JSON object integer keys can reorder on a fresh sorted serialization.
+        # Copy the original compressed-group byte payloads, in their actual order.
+        groups={}
+        tag=' R150_MATRIX_GRAM_CHUNK '
+        for line in data.decode('utf-8-sig').splitlines():
+            if tag not in line:
+                continue
+            sh,l,h,hr,hg,idx,total,tok=line.split(tag,1)[1].split()
+            key=(int(l),int(h),hr,hg,int(total))
+            chunks=groups.setdefault(key,{})
+            i=int(idx)
+            assert i not in chunks or chunks[i]==tok
+            chunks[i]=tok
+        for (l,h,hr,hg,total),chunks in sorted(groups.items()):
+            assert list(sorted(chunks))==list(range(total))
+            packed=base64.b64decode(''.join(chunks[i] for i in range(total)),validate=True)
+            raw=gzip.decompress(packed)
+            assert sha(packed)==hg and sha(raw)==hr and raw.count(b'\n')==h-l
+            actual.write(raw)
+        return data
+    with rp.open('wb') as actual, patch.object(audit,'api',capture):
+        rows=audit.read_all(audit.PARAMETERS)
     js=('const t=('+audit.CARRIER_JS+');const fs=require("node:fs");'
         'const r=JSON.parse(fs.readFileSync(0));const x=t.solve(r,1,12,0,"collar32");'
         'process.stdout.write(JSON.stringify(x.mask)+"\\n");')

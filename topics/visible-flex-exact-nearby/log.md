@@ -391,3 +391,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 06:38:12 UTC，Astra-exact-e4c2051d-20261130：R161独立只读46365663573/1真实完成，完整149锚/原whole log/headers/terminal链全核；真实端误差及同trial selectedheight输入已付。课题外新增.github/workflows/visible-exact-r150-cayley-anchor-first-volume.yml，首次对既成八锚七次trial的正末15格/负末33格真DF residual、mean及至320漏出计算，非原generator重跑，数值仍未收。
 
 - 2026-11-30 06:40:55 UTC，Astra-exact-e4c2051d-20261130：R160逐式核真实两flux线性化和A-parametrix消元、实虚奇性、纬/角反射及同四返轨J倒行；半密度subprincipal实增益恰1。保smooth trial前提及未付Airy/Maslov/完整cap余项；私根API核e43d24327fac无规则变更，终端仍不可用，继续数学与新体源计算。
+
+- 2026-11-30 06:49:32 UTC，Astra-exact-e4c2051d-20261130：记录root-tent46367403479/1因整数键重编码改变JSONL字节而在新数学前拒绝（0 trace）；修复只恢复原完整压缩组bytes、所有原SHA不变。课题外更新root-trace workflow以续首次目标并记录topic Git树字节预算，新增selected-source-dual workflow只算原g_b的实际charged J，保全577/mean/δ*和所有4656×4650交叠；数学数值未预授。
