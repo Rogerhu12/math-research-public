@@ -11,6 +11,7 @@ def mod(n):
     spec=importlib.util.spec_from_file_location(n,Path(__file__).with_name(n+'.py'))
     obj=importlib.util.module_from_spec(spec);spec.loader.exec_module(obj);return obj
 O=mod('3f95_short_waist_single_outer');J=mod('3f95_short_waist_grip_arc_lsmr')
+tensor=mod('3f95_short_waist_tensor_maps')
 class Space:
     def __init__(self,m,spans,ks):
         self.m=m;self.ks=np.array(ks);self.arc=J.M.Arc(m)
@@ -35,6 +36,7 @@ class Space:
         return [csr_matrix(np.where(active[:,None],a,0)) for a in (rr,J.vec(sp,rs),J.vec(sp**2,rss)+J.vec(spp,rs))]
 
 class Grid(J.Grid):
+    operator=tensor.operator
     def __init__(self,S,ns,nu,off,check=False):
         self.S=S;self.B=[];self.init=[];self.g=[];self.labels=[];self.block=[]
         self.u=2*np.pi*(np.arange(nu)+off)/nu;uu=self.u;h=1.4e-5
@@ -54,9 +56,9 @@ class Grid(J.Grid):
             self.init.append([cen,V,U,A,B,D]);e,g=S.m.target(j,t)
             self.g.append([np.repeat(e,nu),np.repeat(g,nu)])
             rr=S.factors(j,t);ub=[csr_matrix(J.fs(uu,S.ks,b)) for b in range(3)]
-            self.B.append([kron(rr[a],ub[b],format='csr') for a,b in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]])
+            self.B.append([(rr[a],ub[b]) for a,b in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]])
             tv,uv=np.meshgrid(t,uu,indexing='ij');self.labels+=list(zip(np.full(tv.size,j),tv.ravel(),uv.ravel()));self.block.append((j,t))
-        self.B=[vstack(x,format='csr') for x in zip(*self.B,strict=True)]
+        self.B=[tensor.Maps(x) for x in zip(*self.B,strict=True)]
         self.init=[np.concatenate([a.reshape(-1,3) for a in col]) for col in zip(*self.init,strict=True)]
         E,G=[np.concatenate(arr) for arr in zip(*self.g,strict=True)];self.l=1/np.sqrt(E);self.m=1/np.sqrt(G);self.b=np.zeros_like(E)
     def compare(self,c):
