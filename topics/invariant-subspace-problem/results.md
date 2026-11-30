@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原恢复／全单位3+2一般图的无新头七参数及三条奇jet线性来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-seven-parameter-original-recovery-and-three-odd-jet-linear-identities.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-seven-parameter-original-recovery-and-three-odd-jet-linear-identities.md)：完整自由ρ²=κ及原η/u尺度保两根，普通1取常数基系数下降、一般身份保双系数。原P0直接多项式恢复p/v/b，E0/N0显式线性恢复e/k，十坐标与七参数加三原误差多项式互逆，无任何新参数头逆；全15真P/N/mean保标签/有限差商，余12及固定K位置全部保。P1、N1、E1的三条准确线性式含全部原矩阵项和E0/N0误差，不把3×3 det或单头付为unit；0数学执行。
+
 - **完整原位置闭面排除／精确e2活动余根A–B和A–C两个整碰撞面** — [R150-appendix-unit211-exact-double-ruling-active-residual-A-B-A-C-original-collision-exclusion.md](results/R150-appendix-unit211-exact-double-ruling-active-residual-A-B-A-C-original-collision-exclusion.md)：同固定K/canonical quartic/原γ尺度，F/H Bezout正乘付f_i/U_i及活动(Hi,Hi′)头。完整N的原R一次系数给J_A普通余差；真双点行的两support三次递推在HA0付u、2u−p、2u−q和p/q/p−q，原权重差保。两真实行正乘Δ及完整mean Taylor返终端2ρUA³fA²p³，旧单位逆像和有限差幂给(I,HA,HB)=(I,HA,HC)=1；保全部nil/∞、a0、HA自身、HBHC及H外部双根，0数学执行。
 
 - **完整物理闭面排除／一般三邻u0的真实N平移头H*=b−dα为单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-physical-six-jet-and-N-translation-head-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-physical-six-jet-and-N-translation-head-unit.md)：同原零点的真实P/H前六系数与lambda普通差商，在A[t]/t6形成显式C_P/C_N/C_*；AP L²常数−864d²α²z³只含旧单位，有限六项逆给全部C0…5原标签。真实五次极式、固定K与齐次五列Lagrange左逆再返回字面ordinary1，保gamma³、全部矩误差、J自由和所有nil/∞；α付款只引用整个原uα0。因此当前u0全图H*unit及N的二维双曲限制成立，一般图仍开。纯证明0执行，与3971冻结98列/z14尾独立。
