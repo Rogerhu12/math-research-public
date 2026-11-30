@@ -471,3 +471,5 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 为减少历史对象/索引内存与持久盘占用，根重新depth1+filter=blob:none+sparse clone两main，迁至/tmp独有clones，启用稀疏索引；随后两库再次真实pull --rebase。09:04:10.468120 UTC public4646ef43f72d0f350e27b6ee2b87f114e0917407，09:06:49.467925 private765b5fe75eff33465c3039267c92f4e1c9030c1a。公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，三准确blob均与已读规则相同；无新差异要读。根读准确私QUEUE blob4825faff6c584e471bd39e6e24e4b9b8c804bf41，本题仍本会话/2026-11-29进行中。下次最迟10:04 UTC。原令牌只瞬时CLI/helper环境，未写文件或配置。
 
 本地非快进后的实际双库pull --rebase：2026-11-30T09:11:27.255352+00:00 public c9dd614cfdc157cb339d753e0481dd1a43d52674、private 3629c98849b44c1ff00adf099b84adebf890ed6a；三README仍原准确blob，根读精确私QUEUE本题仍进行中。重施本地文本后再推，不force。
+
+本地非快进后的实际双库pull --rebase：2026-11-30T09:24:09.181136+00:00 public 8fdf66acf964ae75c4a99642f728bcae7a6e5e31、private 3bf437d1b6790bc8d34731d3bbd262aebe7bf125；三README仍原准确blob，根读精确私QUEUE本题仍进行中。重施本地文本后再推，不force。
