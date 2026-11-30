@@ -1,0 +1,17 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "requested_at_utc": "2026-11-30 00:53 UTC",
+  "source_reference": "immutable GITHUB_SHA of this triggering commit",
+  "workflow_commit": "b08cf386de702c3f48ac222c977a9d0a7ebfdc62",
+  "actual_predecessor_run": 46324777511,
+  "actual_predecessor_job": 141540923098,
+  "successful_real_api_run": 46330823908,
+  "successful_real_api_job": 141559974250,
+  "expected_same_family_final": "97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad",
+  "purpose": "Replay accepted original controls from the original failed job log, apply full-space real physical directions at 96 and exact nested 192 spans on the unchanged complete metric, and consume the same terminal files in their own whole correlated Gram and geometry proof.",
+  "fine_steps": 4,
+  "whole_continuous_gram": true,
+  "compare_actual_parent_point": true,
+  "explicitly_separate_different_actual_inputs": true,
+  "no_artifacts": true
+}
