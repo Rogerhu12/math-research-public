@@ -467,3 +467,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R938：完整法向接片的第四个有序球号
 
 [同名完整证明](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)现覆盖整硬下盘与整个quarter四号，并保上盘全部号。嵌套卷盘投影的支持差与原初相修正逐项控制；不把该理想接片结论外推到带实际自由控制的整肩，后者及同g仍继续求解。
+
+### R935：实际43与完整腰演化
+
+[H18实际一次两翼更新](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md)保留43，旧打印独网只属42。[完整腰演化与三Gram响应](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)给非圆正热曲线、常角锚、空间修正和全三迹回肩；有限同体步骤继续检验完整闭壳。

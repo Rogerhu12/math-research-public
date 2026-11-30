@@ -24,15 +24,15 @@
 
 **R935：同g800ba02b…，96片turn、中央弧长6/5。** 44分H10至46/H12至47/H13至45，40分H14至42；各父沿实返note，不跨支相加。
 
-[H15实返](notes/2026-11-30-r935-periodic-frame-and-stationary-cap-steps-on-the-real-45-change-shell.md) run46441688536自45加2至独立47；官档15394865201。独η.907452942/κτ2.445025055/球−.0507044654，未成同g全门；完整帽位姿随实际父保持，费用与全数据见note。
+[H15实返](notes/2026-11-30-r935-periodic-frame-and-stationary-cap-steps-on-the-real-45-change-shell.md)45加2至独立47，官档15394865201；η.907452942/κτ2.445025055，完整帽姿和费用见note。
 
 [H17实返](notes/2026-11-30-r935-the-open-rim-radius-test-on-the-actual-47-step-shell.md) run46453473780/attempt2只试三层三径，g−dr²非正导致0候选/0实体步，仍47；1339602906488ns，官档15395573763。不排所有半径或XYZ；独η.90743719/κτ2.39441935，完整实量见note。
 
 [固定g两个仿射谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)给全XYZ凸修形；H19本次直接恢复H17真47，双翼独立空间场/帽位姿，两构造网加独立45×57/七相。真实共同轴边界面积、内弦与全三维谱块方向先量完整实体，帽yaw有限复合后的两块另实取；再联合全三Gram/曲率/两序球/整像。Gauss/Codazzi与全reach另需，不据近g排除；不与H18的42父相加。
 
-[H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md) run46444238840为5试0接受、官档15394039279；仍独立42，η.922571391/κτ2.449257。真容量根接片失败，下一放开两翼独立形与帽位姿；不与47父相加。
+[H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md)5试0接受，官档15394039279，保真42；容量根完整接肩失败，详见原note。
 
-H18 run46456479616/job141980773130独立接H16真42：两翼各自XYZ/紧支平面场及帽姿，共用完整腰和800b固定g；合壳自己的D0、双侧三Gram、全相跨翼两序球与整像重测。[双翼构造与边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)含C²焊接和真实边点位移尺；不与H19的47父相加。
+[H18实返](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md) run46456479616/job141980773130自42加1至43、8试、2949796477771ns/13091unit；官档15401340910/21249B/SHA c09b3f9f…。原打印独网仍属42，不能充43。H20直接恢复43的两物理场/帽姿并打印真入选trial，以[实际腰逆曲率演化和三Gram修正](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)构造整中央并C²回肩；固定材料角锚、共框/拟合框两响应都实测，再全XYZ/帽位姿改形。51×63/七相留出、535s末预算；不与H19独立47相加。[边界面积与位移尺](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)沿用完整前提。
 
 [半径二jet与双势](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J须有单位零向，还须真实闭形式/周期/端迹。任意r(p)在整圈非零K带精确不可能；一般二维r仍开，无1e−6排除。§5全局势投影给未混合三Gram谱≤2ρ+ρ²，积分小不冒全域sup。
 
