@@ -1,0 +1,28 @@
+{
+  "material": "R924 fixed matched first shoulder",
+  "length": "47/40",
+  "radius": "3/25",
+  "support_test_radii": [
+    "123/1000",
+    "3/20"
+  ],
+  "actual_end_charts": [
+    "Enneper at 1/200 extension",
+    "scaled, tilted Enneper at r=1/32-1/2048"
+  ],
+  "phase_centers": [
+    "pi/2",
+    "-pi/2"
+  ],
+  "angular_offsets": [
+    0,
+    0.017
+  ],
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_exact_three_dimensional_hard_end_brackets.py": "f2586d84844249d99e8e850591fed6c2222a6fa35b9d05bce2bad0692be372e1",
+    "topics/visible-flex-new-mechanism/scripts/r938_complete_two_hard_ends_and_full_meridian_measurement.py": "3dc6e2e3a76c6b870838104b2e5e7e34bcfe4f43de9afb9e6f1a4833e4d8ee4a",
+    ".github/workflows/visible-r938-complete-hard-end-meridians-20261129.yml": "09acbafb32b4deac2c0d48d6f1de54af368e12cdf339c34146bea673745b85ad",
+    "topics/visible-flex-new-mechanism/scripts/r936_geometric_turn_and_registered_Enneper_shoulder.py": "58855b470d3e3859fc50bea95d355db8878961c262013fe55a2f79c413e69dfd"
+  },
+  "continuous_closed_shell": false
+}
