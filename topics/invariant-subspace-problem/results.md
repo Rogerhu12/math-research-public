@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **唯一FIRST实返／整个u=α=0真实K4面普通单位排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-alpha-zero-entire-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-alpha-zero-entire-ordinary-exclusion.md)及[有界metadata](notes/2026-11-30-three-neighbor-u-alpha-zero-C3-physical-first-actual-8542-metadata.json)：run46345462013/job141606594358/attempt1，1.016491s/0/RSS47152KiB，完整C3恰一次因子原三重。真物理S仅一次支持剥离，全部12分母/原乘子/base因子cofactor实际返；有限幂差和旧C3给Uold·S³普通1，184节点/3身份，余cover常数。全β/同m/原支撑厚度保，不倒β共轭Norm；一般u0/其它K4仍开。
+
 - **纯证明／unit211 e2完整两二次返回、六低式与三头单位覆盖** — [R150-appendix-unit211-one-four-double-contact-two-original-quadrics-six-low-polars-and-three-head-unit-cover.md](results/R150-appendix-unit211-one-four-double-contact-two-original-quadrics-six-low-polars-and-three-head-unit-cover.md)：显示S−ΛQN−ΨQ0恰六个低次残项，整H二次上的F逆与普通除法使六式分别回原、反向也足；无新未知分母。真实plane限制P+cube=ℓQpl，原Frobenius cubic的bc/4常数身份普通支付(p22,p33,c*)=1，单头与半权零面全保。28924371/10731B/SHA7d73fcf8，0程序；同实际K/位置/mean仍待回填。
 
 - **纯证明／rankH5准确单五重单位块整面普通排除** — [R150-appendix-essential-four-local-five-unit-rank-five-entire-single-quintuple-original-P4-E3-E4-exclusion.md](results/R150-appendix-essential-four-local-five-unit-rank-five-entire-single-quintuple-original-P4-E3-E4-exclusion.md)：3914七原式恢复后新增真实P4/E3/E4；P4以旧单位头恢复k，E4与E2先付χ及原q，显示q†避免新q分母；E3给244ρ+353χ+161。两二次完整未取商运输及非零整数R≡6(mod7)返普通1，七步有限差幂回十原系数，包含q0和全部nil厚度。43a8f424/16355B/SHAf4b42fb6，0程序；其余六rankH5分拆/原ISP保开放。

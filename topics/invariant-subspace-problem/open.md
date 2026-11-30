@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-six-low-three-heads-3921-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-alpha-zero-entire-closed-3922-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；[3921 e2六低式/三头](results/R150-appendix-unit211-one-four-double-contact-two-original-quadrics-six-low-polars-and-three-head-unit-cover.md)为剩余原PN精确替代，原bc/4付三个头共同unit，全部单头零面与旧权边界保，续同K/位置。3918全uα0实返1待详登；3919 ξ0 C26仍必要，β0全8维续；冻尾保索引。
+1. rankH4余211/1⁴；[3922全uα0](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-alpha-zero-entire-ordinary-exclusion.md)普通1整排，C3原三重与12实际分母全保，一般u0仍开放，继续β0完整8维/一般αβ。3919 ξ0 C26必要字段未起；e2六低式/三头回同K位置续；既有闭面/冻尾保索引。
 2. rankH5：准确单五重单位支撑已由[3920完整原P4/E3/E4](results/R150-appendix-essential-four-local-five-unit-rank-five-entire-single-quintuple-original-P4-E3-E4-exclusion.md)普通1整排，保非约化底环和q0；其余六分拆4+1、3+2、3+1+1、2+2+1、2+1+1+1、1⁵继续开放。下一准确全L单位4+1从自身实际4jet/单点P与mean继续，不搬用rankH4缺陷支撑的半权结论；跨分拆闭包/厚度并未自动分解。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
