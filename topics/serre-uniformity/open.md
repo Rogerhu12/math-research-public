@@ -2,7 +2,7 @@
 
 **O0–O6全OPEN，未达README完成标准。** 须完整证明全部无CM E/Q的绝对Serre常数，或p→∞完整反例族。有限窗、条件、单盘或四固定点均不足。
 
-[完整前态](open-archive-2026-11-30-before-physical-finite-reader.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
+[完整前态](open-archive-2026-11-30-before-twisted-reference-and-Hermite.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
 
 ## 原最低型：准确未付入口
 
@@ -10,23 +10,15 @@
 
 [R1489](results/R1489-original-four-Cartier-rows-common-coefficient-and-branch-remainders.md)原P2、∞及T1/Tzᵃ四行全化为同一β=[zᵃ](1−z)^(−a)读数；F₋=QC和F₊=z^(−a)(F₋−QC_<a)均低次，后者准确保原2a高截断。它们恰为同一B_geo的两指定余式，未丢QL补。两k槽用有限Vandermonde严证为unit，以g_k无条件消∞行，余下三行保仿射输入和Λ≠0，给包含所有降秩的双向判据。一般三行列式非零仍待。
 
-[R1488](results/R1488-original-physical-formal-log-Cartier-typification-and-isogeny-jets.md)实际T=−x/y给log系数H_n/n；真实Cartier曲线的Möbius投影构造整严格κ及整逆，保持全部p幂log槽。v₁=H_p、v₂=(H_{p²}−H_p^(p+1))/p，SS上v₂单位而未归一。径向模p²的κ/S、κ′有有限整reader；每条actual同源的首两行保source/target/物理λ，真循环核norm附完整非恒定U_q。Honda scaling、高v_i、原Ω/node/old收缩仍待，不把局部unit转给主行。
-
-[R1484](results/R1484-original-physical-elliptic-Gauss-Manin-and-first-p-period-source.md)同一E_u/E_b的字面方程、物理微分、两exact primitive及整GM全付；节点周期尺度为1/(2√3)。literal H_p模p恰原f，P H_p/p最高系数−4h_d为真单位。固定u↦u^p的首p周期余项B保完整Frob微分列，并由Dwork两dash周期的p²截断给有限有理式，全部SS的p阶分母及z=0边界仍保。此lift不冒充actual Honda商，源单位不代u_N/Ω收缩。
-
-[R1487](results/R1487-original-fixed-Gaussian-Cauchy-rows-and-Jacobi-resonance-derivative.md)原Cauchy函数给完整有理方程、反演和所有moment；首p共振严证[z^a]((1−z)Q²)⁻¹=A₁²，P2右端为0仍保U0=1。新T1/Tzᵃ两行精确化为K₀/K₁端值及H_s系数，K₁全部负幂/∞/唯一χ槽保留；共振Gaussian值等于同Q有限Jacobi参数导数Ξ′(a)，反向lc变形全消其整比例，不假导数非零或四行无解。
-
-[R1486](results/R1486-original-physical-Hasse-marked-torsion-cover-and-integral-Lame-connection.md)实际E_u/E_b的字面Hasse恰f/h，A₁Q(1)=1，原Igusa为Cartier固定微分帧的±商。Fermat上的真s二次twist给Δ=−432平滑族；满二及射影三挠分裂域分别为原三同源与[2]塔，保最后±中心。该族整GM准确∇_D²ω=−Uω/4，原CM水平两读数系数−1/2；ψ_D两列由h及Dh明确，所有SS第二列真unit，原Gaussian平方权正是其逆权。跨SS模p²/指定四行非零仍待。
-
 [固定Gaussian探针结果](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-outcome.md)：run46379813958/job141715952130，source4685976ea6；十指定p仅P2/∞/T1/Tzᵃ四行即rank3/aug4。p1019旧两指定行相容(ρ,σ,Λ)=(204,724,460)，新四行给真左核矛盾；完整hash/小见证在札记。只有限证据，续四行一般纸式，不重跑。
 
-[R1483](results/R1483-original-sixth-order-image-two-global-null-states-and-elliptic-square-pair.md)原零重数≥2 iff 有degW≤N−2使H†RHW=J_N，真实长二链消去末rank1；全像的两个指定正交解T₁/T₂及Z首高格完整付清。实际Pfaff/六盖送到E:y²=ξ³−1上唯一A_E=ξ⁻¹ℬ(u)，D_E²A_E=−(1−u)^kJ_N(u)/4；e0 iffℬ(1)=0 iff(1−u)^(k+1)|ℬ。原V(1−u)读取同A_E双导平方，K₄读取−∫ℬ²/(1−u)，整pth端点补和V_p保留，两个指定正交仍未排。
+R1481/83原短长平方、两正交与原椭圆primitive保全部端点；R1484固定Frob lift不冒actual Honda商，R1486 literal Hasse/Igusa/满六真帧与整GM、R1488真Cartier整典型化均保持。R1487全部Laurent/∞/χ与真Ξ′仍保，现由R1495/97接原Miller高端。完整公式、来源和未付入口逐字保在前态及各结果，邻unit不代共同非零。
 
-[R1481](results/R1481-original-Dixon-Jacobi-Fuchsian-square-and-endpoint-primitives.md)同一q_s全切点给固定源S及真Jacobi谱λ=(27/2)ΔH；全长平方为H†RH，原N短块保非零rank1末边。三Fuchs指标及真实首共振k已付，不混x方程与λ多项式。e0精确等价两次指定Beta原函数端值J(1)=0，并唯一HT=J_N；K₄保原单位后恰∫(1−x)^aT²。其零再等价有界P_*，没有使用有限域平方和正性。
-
-[R1063](results/R1063-original-Hecke-and-Hodge-graph-annihilator-family.md)已付全Hecke消MW与真辛商，最低两jet单位仍开；[R1058](results/R1058-original-Cartier-resonance-and-complete-lowest-residue-source.md)已付完整全根留数与最多七阶jet，其实际非零仍开。R1045/47的本原与共同零重数不代最低单位；R1057只关闭原X₁指定47深盘，不代full47或一般p。R1018–56全部原尺度、forcing、矩阵、旧来源和精确公式逐字保于[此前open](open-archive-2026-11-27-before-local-QC.md)，不重算已登记项。
+R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶jet实际非零仍待。R1045/47本原不代共同零，R1057只关闭原X₁指定47深盘，不代full47或一般p；R1018–56沿前态继续。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1499](results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md)原两扭倒数包全p外虚单位，四p位同二次符号给各包自正交，无新秩/Sha假设。真实CM [r_i]消浅，AH深J读数保σ；μp反号锁Trace条件。TH3为定向n_p的K₀有理三临界迹，n_p符号由真实Frob定；TH4与原χ₁/χ₂/χ₄共δ且不反除Jtw，全部零支保留。统一排原四点仍待。
 
 [R1496](results/R1496-original-reciprocal-slope-divided-derivative-and-joint-second-digit.md)原倒数斜率经真实二同源/倍法恰J_p(t)=1−S_p(A)，S_p为(X²−X+1)^m除原F₂=∂^(p−3)X的普通商；余式同实际P，F₂0/J0均不反除。Teich第二位与有限二项进位把自然χ₁及旧χ₂/χ₄给两条纯Fp共同方程，旧首偶行确定唯一第二位；指定整数还须有该位，原四支非零仍待。
 

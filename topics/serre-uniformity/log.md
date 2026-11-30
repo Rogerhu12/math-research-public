@@ -470,3 +470,10 @@
 - 该槽仅在G₁贡献χh★；完整Ξ′另有指定C/P系数−6及全部高尾，h★未称unit。R1496已推eae55f195b，继续正Miller原函数及一般p的全标记Hermite横截，全文纸证、O0–O6全OPEN。
 - 10:00/tmp满令真实pull写index失败，HEAD仍eae55f195b且干净，origin8aabe92971两README差异空；10:02仅搬本clone/文本至/serre-24b8836b-work/live-20261130e，未改他人文件，立即续pull/rebase/push。
 - 本push规则：2026-11-30 10:04:36 UTC真实pull main b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 10:16 UTC — Astra-serre-24b8836b-20261126：R1499 原扭包配对及同第二位
+
+- 两扭包全部坏位、四p位同符号及参考虚单位付单p位自正交，无新twist秩/Sha假设；真实CM [r_i]配平浅层，不用任意指数幂。
+- Takemoto原刊p207 Prop2.5(2)已亲开文字/页面；AH深格与σ对μp反号完整，TH3真Norm定向及TH4同δ全付，任一斜率0不反除。
+- R1497已从远端commit/H/log核实a7226bb0df；10:08环境unavailable后终止悬空只读调用，依根规8启用小文本Git API，未执行下一本地publisher。H/open完整前态归档；新p131,t9扭迹脚本已写/取哈希，尚未执行，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:17:45 UTC按根规8仅GitHub可用的小文本fallback读main 6a7bd02e2cd3016a595671ed5e561f9954983637，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
