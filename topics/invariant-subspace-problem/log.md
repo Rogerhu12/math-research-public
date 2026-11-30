@@ -85,3 +85,9 @@
 - 全QQ因子唯一degree22/m1，完整alpha4×b2；1.985439全96基变换/phi差，rank8、解列32–38及40，3.384764实际12 NUM/DEN+模数基式，B度(228,5,1)/2700项。
 - 3.385305原重数/全积回返，FINAL3.564213全部闭Copen1，354DAG/17rules/SHAbb713356；old×new给Kold U S16真unit，整c0闭，仅同u0的c付款。
 - 纯结果1cef19ff全文及全部实际profiles root核读；执行前05:08:32.657379真pull读3c68cc82，两README无异。所有恢复误差/原m保，不外推一般u0或ISP。
+
+2026-11-30 13:19 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3954新首源8b514bde与修正输入93470eec全部root静读，734行源码/349行输入，0import/AST/pilot；旧输入9aae仅文字历史。
+- 两端各全4真实位置及G=q(T−A)²(T−B)(T−C)判别先成；独立原K/反序K各12行、Bezout正号det=q²DiscG和全部5定义标签明确。
+- 唯一q²S20；整Kη[s,w]固定五标签GB，不反非恒定头；普通九原+Phi实际回返后才记闭，全部根/重数与w0保，支持仅w/GZ/真实pencil Res(H,V)。
+- 两端共同120s/1GiB/外135，资源尾冻结；已识别实现错误按根README12保失败和修补计数，不借修补改数学算法/次序/预算。普通ISP及一般e2仍开。

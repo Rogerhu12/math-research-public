@@ -50,6 +50,8 @@
 
 ## 新增结论
 
+- **新FIRST登记／unit211 exact-e2原两端四位置与真实双活动判别源** — [完整输入](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md)、[源码](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542.py)：27805B/SHA8c5a6e46；输入13686B/SHA5ed2c570（仅README12修补边界文本修正），0数学。两端全5源先成，固定R∞→R0，整Kη[s,w]带五标签GB不反参数；固定q²S20经真Bezout/adj返九原+Phi。两端共120s/1GiB/外135，已证明完整商K长≤20保证固定充分幂，未预报空性。
+
 - **整面实际排除／三邻一般u0的整个c=3−2n=0原闭面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)及[实际元数据](notes/2026-11-30-u-c-zero-C22-whole-fields-first-actual-8542-metadata.json)：run46357576175/job141645150591/1，3.623367041s/0/RSS66292。完整唯一QQ22/m1，真首一alpha4×b2全部厚度，全96基变换和原12+DEN+phi回返；实际B度(228,5,1)/2700项。旧ΣOiNUM=Kold C22 S8和新ΣAiNUM+B C22=U S8合普通Kold U S16；354DAG/17规则/SHA bb713356，整c0闭，c单位仅同u0图，一般u0未闭。
 
 - **纯原式推进／唯一2+2全非零差真H单位线性恢复与七纯三参数原值** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-nonzero-differences-original-H-linear-recovery-and-seven-three-parameter-values.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-nonzero-differences-original-H-linear-recovery-and-seven-three-parameter-values.md)：承3947整Xi/Y单位，用真C/D H奇差以系数1恢复omega=Omega，完整J0、LP、qomega、qM误差保。FQ+两A-H+三真实Ri=Ci−2viHi+完整Nzero七值正反返回全15条件及原三次尺度；B均值由τH、τ(vH)和Etr原身份付，不倒单个node或未知norm。3901原二次明确只作依赖，0程序/不续3897冻结六源。

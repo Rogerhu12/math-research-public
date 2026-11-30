@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-three-neighbor-c-zero-exclusion-3953-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-two-endpoints-discriminant-first-3954-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；整Xi0/Y0与三邻h0已闭。[3953整个u=c=0原排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)唯一QQ22/m1完整域，原alpha4×b2/96列全厚度，12 NUM/DEN+真实phi余商回返；旧C22式和新S8式合Kold U S16普通unit，故c仅同一般u0内unit。一般u0仍开，真hunit首一4环境续；全非零差真H七值已刊仍开，e2两端新5源待首派。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0已整闭，一般u0/双非零差仍开。3954[exact-e2原R∞后R0新五源FIRST](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md)0次登记；全四位置+真G=q(T−A)²(T−B)(T−C)判别，完整Kη[s,w]保所有降头和厚度，固定q²S20返九原+Phi；两端同120s/1GiB，不借未知参数逆、不续冻结Hcal。一般u0真free4、全非零差七值续。
 2. rankH5单5已闭，余六分拆；4+1整p0/q0已闭，七源完整恢复x,z,w。3949[真N1线性与EB首一三次](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)给𝓝=[A²/x+(5−g)z]w+K2z²−K0z；线性头零仅推出整J3=49x³−42x²+28x−10及z恢复，所有EB三根和其它原条件保留，未反此头。新整9维15原值静备，另六分拆/跨型全程未冒称完成。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

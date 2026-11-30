@@ -1,0 +1,45 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-unit211-two-endpoints-position-discriminant-3954-first",
+  "source": "2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542.py",
+  "input": "2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md",
+  "sourceBlob": "8b514bde76b82beed304af9d188a054befad3c7f",
+  "sourceBytes": 27805,
+  "sourceSha256": "8c5a6e46b11a123f44953c8df46c0bd7230491107174de1744eef9b962f7dee7",
+  "inputBlob": "93470eec0103752015c9069b30438fe88572d50c",
+  "inputBytes": 13686,
+  "inputSha256": "5ed2c570e0cfc2c659a7edcffaf6915f342e9e687ad630c429b44afcafdf03e4",
+  "previousUnexecutedInputBlob": "9aaeefcac9d9e58bd1bd46de68af61389a3eaaf2",
+  "inputOnlyRevision": "README12 implementation repair boundary; no mathematical source, target, order or budget change",
+  "priorMathematicalInvocations": 0,
+  "rootFullSourceAndInputRead": true,
+  "staticASTPerformed": false,
+  "localExecutionEnvironmentUnavailable": true,
+  "scope": "actual exact-e2 unit211 original R=infinity then R=0 endpoint faces",
+  "endpointOrder": [
+    "R_infinity",
+    "R_zero"
+  ],
+  "allFiveSourcesForBothEndpointsBeforeIdealComputation": true,
+  "coefficientRing": "entire QQ[eta]/(eta^2-3eta+3)[s,w]",
+  "fixedSeeds": [
+    "qE0",
+    "qE1",
+    "qE2",
+    "qE3",
+    "Disc(G)"
+  ],
+  "genuineNewSource": "G=q*(T-A)^2*(T-B)*(T-C) double-activity defining coefficients and full Bezout discriminant return",
+  "fixedTerminalTarget": "q^2*S^20 with q=w^2 and S=w*G(Z)*Res(H,V)",
+  "fixedSourceReturn": "nine original rows plus actual Phi cofactor",
+  "nonconstantCoefficientInverses": 0,
+  "allOriginalPositionMultiplicityRetained": true,
+  "oldFrozenMathematicalEntryPointsCalled": false,
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "bothEndpointsImportsDefinitionsAndAllReturnsIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}
