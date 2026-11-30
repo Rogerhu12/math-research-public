@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Lamé留数的分离半格、两个指定输入及全第四通量（已证明恒等式）**：[R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)原P、C的完整Lamé留数给互异半格真权及单位总质量；指定对角U同时搬运原G、H，首列每格为有符号二项式，两个原零条件共用同一G乘法。全F′给实际第四读数的完整通量式(10)。e0下真密度Pearson缺项锁下一系数为单位；它与每个通量分母非零均不排第四读数为零。
+
 - **原定向Z的固定生成元、两射线全Frobenius和及第三位消元（已证明必要式）**：[R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)原全局真根z_i保每个同Z位的−ε_i,S定向；固定第三域h=1本身自动，原实绝对值却唯一锁z₀模±。两共轭射线同位相减准确消碰撞常数，f与四p位给完整Frobenius和(7)，τ0时以同z₀消去椭圆第三位而保全部ρ/c/单位零支。c₀1时同定向Z有B²−3dp²C²=4ιZ、B≡±2及p∣C iff τ₂0；未证这组必要式不相容。
 
 - **原双核的最后安全输入与唯一全局正则化伴随（已证明精确槽）**：[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)两原读数恰取同一last-safe C的N槽，反序H给无p次歧义的双primitive。ω_C两端真余数±h且h为unit；扣完整(h/k)dlogF_Q后唯一有界R_C给全局D_C，必须保源补hB^kXⁿ。两指定配对为−e₀/2[Bᴺ]D_C F̄_i；原测试在两CM端皆零使对数余数贡献恰消，h单位不排两槽共零。

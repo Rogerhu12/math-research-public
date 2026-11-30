@@ -26,3 +26,11 @@
 - 原−R良盘二阶Taylor保实际p³精度，真根支付除p；τ0分支保a_i0或单位Wieferich的乘积E_i，以同z₀消τ₂，所有ρ相等/全零不反除。3/d残号及基本单位两号相反迫c₀1下实际−η/η̄；同Z在3与p同号才给B≡±2，p∣C iff τ₂0。
 - R1532已推7099294870bb7cafcbb175bcd491738016d1f8c5，H前态逐字归档，O0–O6全OPEN。继续实际高jet/全forcing/wholeΩ，全文纸证，无数学程序。
 - 本push规则：2026-11-30 13:18:39 UTC API已读main 6c8b87a2f7bf4ab2110e0169e9cd7419c6a9d9a8；从已登记头比较16提交/22文件，无课题或两README变化。终端不可用，最后已确认真实pull 863d91c32c811810e3ff42bf660f4c1b54761545/2026-11-30 13:04:03 UTC；根规8小文本API、force=false/expected_sha，拒绝即检查新头重建，不称API为pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1533 原半格与完整第四通量
+
+- 根逐项核R1356终止Dougall/旧Hermite矩、R1296.5全格首列及R1370.6实际强迫；Euler只取合法有限窗，j0终止参数相等也不越N添槽，所有分母及总质量为单位。
+- 同一U共轭和左乘D*次序、反序二项式首列、Lagrange全乘法与完整两端通量已付；e0下Pearson反射和真实v0锁次首系数，相位/126分母核清。未把这些单位当原第四非零，全文纸证。
+- H前态逐字归档；R1531已推afb134ed1786927d0b221df0d39fafdeb9e6bed6。13:31终端复试仍无环境；更新本课题已有rules-sync请求触发公开Actions真实部分clone/pull，仅查两README，无数学计算。
+- 继续R1528/34/35全文与实际全Φ、同Z兼容性、wholeΩ；所有原零支及O0–O6 OPEN保留，不等阶段回复。
+- 本push规则：2026-11-30 13:30:51 UTC API已读main 8931bfd9972365c45c302a98ec7faeb16add116f；从已登记头比较70提交/109文件，无课题或两README变化。终端不可用，最后已确认真实pull 863d91c32c811810e3ff42bf660f4c1b54761545/2026-11-30 13:04:03 UTC；根规8小文本API、force=false/expected_sha，拒绝即检查新头重建，不称API为pull。
