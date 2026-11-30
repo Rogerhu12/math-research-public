@@ -106,7 +106,7 @@ jobs:
           from pathlib import Path
           root=Path('/tmp/isp-8542-first-runs')/os.environ['ISP_INVOCATION']
           print(json.dumps({'actionsRunId':os.environ['GITHUB_RUN_ID'],'actionsRunAttempt':os.environ['GITHUB_RUN_ATTEMPT'],'invocation':os.environ['ISP_INVOCATION']}),flush=True)
-          bulk={'allSixteenRaw','samePointOriginalTagProfiles','trueMonicTOriginalTags','geometricOldUnitImageTags','allOriginalBasisColumns','allSixteenOrdinaryMultipliers','allFourteenNumerators','allFourteenDenominators','ordinaryFourteenNumeratorMultipliers','actualFourteenSourceMultipliers','thickMultiplierProfiles','ordinaryNumeratorMultipliers','actualOriginalMultipliers','allTwelveNumerators','allTwelveActualDenominators','allTwelveOrdinaryNumeratorMultipliers','allTwelveOrdinaryNecessaryTags','allEightProjections','allEightOriginalNormalizedDenominators','allTwelveActualNumerators','eightProjectedMultipliers','ordinaryTwelveNumeratorMultipliers','actualTwelveSourceMultipliers'}
+          bulk={'allSixteenRaw','samePointOriginalTagProfiles','trueMonicTOriginalTags','geometricOldUnitImageTags','allOriginalBasisColumns','allSixteenOrdinaryMultipliers','allFourteenNumerators','allFourteenDenominators','ordinaryFourteenNumeratorMultipliers','actualFourteenSourceMultipliers','thickMultiplierProfiles','ordinaryNumeratorMultipliers','actualOriginalMultipliers','allTwelveNumerators','allTwelveActualDenominators','allTwelveOrdinaryNumeratorMultipliers','allTwelveOrdinaryNecessaryTags','allEightProjections','allEightOriginalNormalizedDenominators','allTwelveActualNumerators','eightProjectedMultipliers','ordinaryTwelveNumeratorMultipliers','actualTwelveSourceMultipliers','actualSixteenTags','quadraticOriginalTags','commonNumeratorMultipliers','allSixteenNumeratorMultipliers','allSixteenActualOriginalMultipliers'}
           def compact_item(x):
               if isinstance(x,list):return [compact_item(v) for v in x]
               if not isinstance(x,dict):return x
@@ -130,9 +130,9 @@ jobs:
                       try:item=json.loads(line)
                       except json.JSONDecodeError:continue
                       if isinstance(item,dict):records.append(compact_item(item))
-                  compact=json.dumps(records,separators=(',',':'))
-                  if len(compact.encode())<=64000:print(compact,flush=True)
-                  else:print(json.dumps({'returnedRecordCount':len(records),'lastReturnedRecord':records[-1] if records else None}),flush=True)
+                  print(json.dumps({'returnedRecordCount':len(records)},separators=(',',':')),flush=True)
+                  for item in records:
+                      print(json.dumps(item,separators=(',',':')),flush=True)
               elif len(data)<=65536:print(data.decode('utf-8',errors='replace'),flush=True)
               else:print('Bounded text return exceeded; raw output remains temporary only.',flush=True)
           PY

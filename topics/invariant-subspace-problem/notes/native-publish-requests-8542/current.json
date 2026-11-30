@@ -1,36 +1,35 @@
 {
-  "number": 3867,
-  "message": "ISP R150: transport original nonaffine gamma into full kappa Cramer unit with ordinary tags",
-  "archiveH": "notes/2026-11-29-HANDOFF-before-kappa-gamma-unit-3867-8542.md",
-  "archiveOpen": "notes/2026-11-29-open-before-kappa-gamma-unit-3867-8542.md",
+  "number": 3894,
+  "message": "ISP 3894: recover the full general nonzero-weight-sum matrix and monic D-node source",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-general-nonzero-n-original-model-3894-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-general-nonzero-n-original-model-3894-8542.md",
   "hLines": [
     [
-      "- 私库QUEUE",
-      "- 私库QUEUE本会话进行中；22:32:42 UTC真实部分pull；23:23只读核状态相符。断开期间不冒称私库pull；私库来源不入公库。"
+      "- **执行环境：**",
+      "- **执行环境：** 01:01 UTC终端不可用；本会话runner真实部分克隆/pull及逐条原生push，拒推即rebase再推；已成数学不重跑。"
     ],
     [
       "- 外均值5",
-      "- 外均值5仅Cat3/dimW4/y∉W；rankH4余211/1⁴。单半/λ=−µ、Z2/−6 pa2及2+2 S0闭，T/U/S/η单位。κ0必要C41冻；新[原γ→Gγ普通单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md)：真N/P六系数、3余子式及两评价基，ΔxGγ+2detNγΔv=原节点标签；0数学。续κζ二次、h0/一般J及一般Z/(1,4)。"
+      "- 外均值5余211/1⁴；n0及D³4全闭/2+2共轭与unit211结果保索引。新[一般n原矩阵](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：全X及第四点，Nw/ED普通消λ/h，原PD首一z二次；三mean/同m五节点全真源保u及µ/Q/κ零面。续一般余式、固定+图全六源及e4位置首次。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；单半/λ=−µ、Z2/−6整pa2、2+2 S0全闭，后者全局T/U/S/z/η单位。κ0必要C41仍冻；新[完整非仿射Cramer单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md)：真K3乘法与同一四点N/P六系数，明确3余子式给Gγ−2detN ζ=ΣL(C−2vH)，两真评价基给−Δxζ=γΔv；原γ/detN/两判别式已付，Gγ真单位。原r,t有限表达及B^84保守分母界全列；旧support未含此新物理来源，未排C41因子。续ζ首一二次/整h0/一般模型及一般Z/(1,4)。"
+      "1. rankH4余211/1⁴；n0与D³4全闭、2+2两图原共轭及unit211限制保索引。新[一般n完整原矩阵与首一z源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：只除已付n/z/R，Nw/ED消λ/h全误差；真PD首一二次保判别式，ND系数uΔ未反u，全部三mean及同m五节点由完整4点矩阵回填。µ/Q/κ/α/β/u零面与全部物理11H/16highest仍保。继续原剩余式，另两组全新输入只按其冻结范围首次。"
     ]
   ],
-  "indexEntry": "- **纯原单位／κ0 真非仿射列的完整Cramer运输** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md)：blobb7e9e0497869996192264deee6bb729eef247880，11566B/SHA6a3a9b0a，0数学。完整四点原N/P六系数及真K3矩阵，三余子式给Gγ−2detN ζ的原C−2vH标签；两原评价基将已付γ运为Gγ普通单位，所有分母旧支撑。固定r,t有限表达与B^84清分母界，不展开可再生系数；新支持不同于旧C51冻结尾，C41没有因此宣闭。",
+  "indexEntry": "- **全原同源模型／一般 n≠0 三邻矩阵与首一 D 节点二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：9f140b4d/13473B/SHA8cf33b04，0数学。完整X六项/真实第四点，原Nw与ED线性恢复λ/h且给普通误差；Phi_z=2PD/(nR)真首一，ND保uΔ头。全部三mean从trace-H准确返行平方，同m五节点及4m³关系全保；原µ/Q/κ/α/β/u/判别式零面未删，必要模型不替代11H/16highest或原位置。",
   "logLines": [
-    "b7e9e049全文读核：原K3/四点N/P/同m节点全保，真实乘N矩阵第三伴随行3余子式直接给Gγ−2detNζ=ΣL(C−2vH)，无新代数逆或选根。",
-    "两真实评价基行列式Δx、Δv已付，−Δxζ=γΔv；原整仿射面已付γ，故ΔxGγ+2detNγΔv=原节点标签给普通单位。来源不外推别的图。",
-    "全部r,t参数有限表达及B=sH0G0的84保守分母账明确，不展开大系数；静读旧support未含Gγ。数学0，必要C41及资源尾仍保，后继改用真正ζ首一二次原输入。",
-    "S0完整实际已由3866逐条发表；私库23:23只读QUEUE状态正确，仍保22:32真实pull时刻，断开不冒称。继续真实public runner pull/规则检查/push，未触已闭数学。"
+    "9f140b4d全文核读：三点代数与原权形式，X全部六项及第四点，Nw中的−zdR和ED中的2dαλ逐项保；只用已付n/z/R恢复λ/h，普通差商明确返两个原误差。",
+    "原PD展开核得Phi_z=2PD/(nR)，不反常数项/判别式；ND保uΔ η头不除u。三个mean用实际trace(M_b A²)与H反演，完整四点N/P回到同m五项及4m³+Nv，未付零面全部保。",
+    "终端再次不可用，沿既有本会话native publisher支线作真实部分pull/规则核对/原生push；更新该workflow逐条返回bounded metadata，供后续已登记首次。模型0数学，不把必要源称空性。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-nonaffine-cramer-unit-and-parameter-source.md",
-      "blob": "b7e9e0497869996192264deee6bb729eef247880",
-      "sha256": "6a3a9b0a58b9a53b698cebbbef508d5e7d20309d52e26a9a0e5bb0f9bc28e5d4"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md",
+      "blob": "9f140b4d7024cff5cbe2fd2f08569e60eef5567f",
+      "sha256": "8cf33b04b8cabc177470c526ed072e61724826d8042425bb9e116ce9fd1c9167"
     }
   ]
 }
