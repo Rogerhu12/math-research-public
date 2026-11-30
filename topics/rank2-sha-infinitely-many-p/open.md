@@ -314,3 +314,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：完整双腿Hc²及共同δ响应已证明**：两仿射腿Hc⁰=0使product Hc¹=0，整体Frr²不变张量有唯一算术Hc²；沿真实有限j_u与原e_n首腿回原三杯，不要求逐腿固定。全仿射Gysin的HS首边给原z_n，p′节同一coboundary下z_n((δg)²)=(1+g)z_n(δ)，所有允许good-r读同一δ。保完整signed/unsigned；compact图存在和最终非零另付。 [完整证明](results/R1082-full-two-leg-compact-lift-and-common-frobenius.md)。
+
+
+**R1084：双真实ideal截面与原有限Steinberg jet已证明**：DSS′U_b≡hDY_b modp^b，两个任意完整截面的误差均为原N_BNU_b=0；逐项必须是真复合同源。Minkowski度≤4p/π²可含389，但目标旗按原𝔑重建。首层可同时杀所有旧父且保潜在原Z₀信号，完整h_K和等于规范nilpotent有限Steinberg一阶jet；未证明整和非零。 [完整证明](results/R1084-two-actual-ideal-sections-and-finite-steinberg-jet.md)。
