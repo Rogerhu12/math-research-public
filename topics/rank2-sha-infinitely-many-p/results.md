@@ -110,3 +110,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1084：原非零 Artin 标记下的真实 multiaffine Selmer 网格（2026-11-30）
 
 逐步先固定 parent cochains 再选新 q，得到 usual Sel(K_r) 内严格于全部 p/389 位的真实 2^r 维 k[X_i]/(X_i²)矩形；混合底差分为 (−1)^r res y，各符号和各 q 惯性消失逐处保全。fresh 检测处的完整配对是所有 multiaffine 相对矩及其低阶项。r=p−1 时任意全非零方向的真实对角 Cp 上有 length-p string，其基域为 K_r^Δ，仍有 p^(r−1) 相对标签；未取得 K 上单一 q 的完整轨道测试。 [完整证明](results/R1084-actual-multiaffine-strict-selmer-grid.md)。
+
+
+### R1082：分裂两特征枝的真实读者与整条平方 Hecke 投影（2026-11-30）
+
+原 V1 ray 的 split 输入必须排两水平 eigenbranches。四/六壳逐首箭的真函数由同整 away projector 落入原 weight2 Iwahori 两旧退化，完整 CM 理想平移分别令其全周期0。深二留下精确 A=−J+E_K，参考两枝不能直接删除；在整条 marked 系数数组施同 P(Tℓ²)，真实 low/high Hecke 三项模p一致，故 A=−P J。split D′j全角、resultant、imprimitive指标及两向tame缩放均随P保留；未给指定系数非零。 [完整证明](results/R1082-split-two-edge-reader-and-actual-square-hecke-projection.md)。

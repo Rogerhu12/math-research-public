@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行短暂恢复，旧scratch丢失；两库重建blob:none/单main/depth1024/cone+sparse-index后真pull成功，07:01:12是双回执接收UTC。07:01:50再次断连。现worktrees为/dev/shm/rank2-public-worktree-20261130-0657及/dev/shm/rank2-private-worktree-20261130-0657。API从不计pull，恢复即原生补拉/核README并转CLI，后续不截浅历史，令牌仅临时进程。
 
-API读取（非pull）：公开 4b617bfb126f144dac8ac0e715fe3170345f2320；私库 37167be78f613255ea57417c58486ce2b8d5f051；2026-11-30 12:19:29 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 12:19:24 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 0bbe468f743e421527454aa457859650c0b4968d；私库 8757a63774c534e5265babe0872254dcf3baab7a；2026-11-30 12:21:21 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 12:21:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原完整首项与同一物理位
 
@@ -29,7 +29,7 @@ API读取（非pull）：公开 4b617bfb126f144dac8ac0e715fe3170345f2320；私�
 
 [两旗](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)在(d/p)=1时四/六壳各自全消，剩P¹(Z/p²)全Fermat和。固定norm-one ν_z独立原x/d且全tame协变；resultant与μ_a=[X^(p−2)Y]H_w共同补偿frame，真St提升θψ₁^pχ−p。[signed积分](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)α²=−p平均分布的深2质量−h₂/p、2→3全子球Σk及所有尾界已付。原首项=−全Pic∫log(q_x/q_x₀)dμ⁺，ν/137/tame/stab全留。
 [实际全角](results/R1082-actual-toric-augmentation-and-full-angle-moments.md)真torus r=ū/u、R=Λ(1−Nc)/N(1+cr)，每ζ全Σ_kh=−h_z。0角为完整finite-log；±1整槽0，余j=2,…,p−1为D_jΣζ^j k h。B_j真aug0、B_j(ξ)/(ξ−1) modϖ为第一矩。connected r=u⁻²下j与j+(p+1)/2别名，禁多删。[全ray class周期](results/R1082-complete-ray-class-periods-of-the-two-edge-reader.md)固定d后的真G₂→G₀核=μ_(p+1)×C_p，G₁保所有2/137 ray标签。每j≠0真Θ₂(χ,1)=0，Θ₂(χ,ξ)/ϖ modϖ为原第一矩；只在p′的G₀做Fourier，原权D_j(c_a)χ(s_a)^−1相关全留，单χ非零不顶替。
-最新方向：split d两本征首枝必须排除；原±1野角一般可有但指定x⊥reference时消。四/六壳首箭函数拟经原weight2 Iwahori旧块全消；两步κ₂用同away Hecke投影全qseries消边界，须连其它ratio/Teich一起受全good-square变换，不能在裸d删支。两代理独核后待冻文根审。裸nodal微分不glue，d(Hasse f)/单SS点非零不替代本完整读数。
+[split真读者/全平方投影](results/R1082-split-two-edge-reader-and-actual-square-hecke-projection.md)原V1 ray在(−b/p)=1时排两真实水平首枝；四/六壳首箭函数由whole joint projector进真实Iwahori两旧线，完整CM理想移位全0。两步准确A=−J+E_K；E_K含两参考枝，须对整marked数组用同P(Tℓ²)，得到A=−P J，所有imprimitive/tame缩放一起变，禁裸b删E_K。split全部D′j=(c^(j+1)−cbar^(j+1))/(c−cbar)和Teich常项保留；±1一般可有但不作usual残Selmer同线。
 
 ## E389：原完整源、群环迹与多导子
 
