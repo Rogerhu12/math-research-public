@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-three-plus-two-variance-zero-3981-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-zero-fourth-jet-two-rows-3982-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974三邻u0付H*，3977二jet普通覆盖、准确分歧、实际中心/曲率及全E8位置恢复都保；分歧支和x1开图未排，四阶真Pjet位置输入在写。3971只返56/98列，余列/泛域/z14/C尾冻结。3970一般R全Nmean与3975 AB/AC碰撞闭后，[3980整个H(B)=H(C)=0普通排除及精确活动交模](results/R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md)：真l/d可逆运输，S0/F1/PB付s q0，完整EA/E1的rTheta身份付r而返e0，原A同点PA=0与NA=r/16配mean给NA+1/128原来源，原P/N立方差返常数；不倒UA/m。三pair均闭，活动交模精确R[T]/(g,H)=R/(HA²HBHC)，保A位置nil修正与平方厚度；不付结果式或单HA/HB/HC，外部H双根及单活动交/无交图继续。全J/JN/EZ/六S/固定K位置、双差七值/其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974三邻u0 H*unit、3977准确分歧/二jet cover及全E8后，[3982原四阶最高jet与完整2×2位置来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md)：在x1=0全闭面C0..3=0、C4=−d x2²/z真unit，C5保全部原误差。E*=Σai ei ui的真实极式四重零；真w0/D∞坐标中同三根全取，以原D单重/中心比例付切向余三次头，三Hankel行的中间行仅在保εD误差后恒零。余两行M(ω)(1,η)=0各有完整H0..3/εD源，det=DL0−BL2且degω≤2，只是必要式，未称非零/首一/头unit/分歧闭。全E8位置差由E8(0/2/−6)及固定Q有限差商普通付款。3971余42列/泛域/z14/C资源尾冻结。3980 e2三活动pair闭，交模R/(HA²HBHC)保平方与nil位置修正；单交/无交/外部H双根及全部J/JN/EZ/六S/固定K位置继续，双差七值/其它分拆同。
 2. rankH5：3969全单位4+1与single5已闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3972全3+2 u0、3978(A,c)共同面及3979整half面闭；[3981整个A=0方差面原N二jet普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-variance-zero-original-N-second-ordinary-exclusion.md)：真I4子式在A=x0付q、原E1/E2排x0；准确A0上c/x付p/v，三odd真源逐式付U/S/w/q/r零。原P2/E0/N0付Z/g，N2保BN(T0,T2)+N(T1)全五trace及两次中间合并，给真D线性恢复；两B最高源给同一Q，完整RD误差回乘到两六次Q6/R6。纸面模5全短除付十二阶固定Sylvester常数det，伴随定义QQ普通1，所有原误差/nil/自由rho下降保留。一般六参(x,A,D,F,t,w)现只付A和c；A0内部x/p/v/Z/g/b均不得移到一般图。完整余真节点/2×2 odd det/实际物理位置继续，p0等未付头仍保；其它四分拆继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

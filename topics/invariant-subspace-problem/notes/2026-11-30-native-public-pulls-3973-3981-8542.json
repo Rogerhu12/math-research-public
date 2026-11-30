@@ -1,0 +1,497 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "publicRecovery": {
+    "kind": "actual-local-partial-clone-pull-rebase",
+    "repositoryKind": "public",
+    "session": "Astra-ISP-8542378f-20261127",
+    "before": "26743c65b7613b101781fee1be29cf48cb39b174",
+    "after": "a6ccca45d80c9339874c816f25fabfa23d760735",
+    "utc": "2026-11-30T07:09:40.334984+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true,
+    "partialCloneFilter": "blob:none"
+  },
+  "publications": [
+    {
+      "number": 3973,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "a1155978ca4a4de58dc39ceb9a6bb3bf12b82662",
+            "after": "a2cae42c454b1fa822ac73e111271d39f37468ea",
+            "afterLocalHead": "a2cae42c454b1fa822ac73e111271d39f37468ea",
+            "utc": "2026-11-30T06:42:48.355054+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 1,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 3002fa87bbcb456ecad815bfb7b519542b2eee03 but expected a2cae42c454b1fa822ac73e111271d39f37468ea)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "65466f2811232a98f6cbd4b629e965ba9bdd936f",
+            "after": "3002fa87bbcb456ecad815bfb7b519542b2eee03",
+            "afterLocalHead": "2d422b38d545abd3c0100531541550355e12800f",
+            "utc": "2026-11-30T06:42:59.905997+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 2,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "072be3f9bdf2ee09049d65fcaa71813cd240bee4",
+            "after": "2b4c75031993e06fb4160fea72078724bec68648",
+            "afterLocalHead": "546d191e83a3718b7416c4d3a3f6a54d60f1fafc",
+            "utc": "2026-11-30T06:43:12.330496+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "21b5b402218c52b49f571a97e19307b2b9dde003",
+          "utc": "2026-11-30T06:43:18.578861+00:00",
+          "attempts": 3,
+          "number": 3973,
+          "lastRulesReadCommit": "2b4c75031993e06fb4160fea72078724bec68648",
+          "files": 5,
+          "Hbytes": 9770,
+          "Obytes": 30493
+        }
+      ]
+    },
+    {
+      "number": 3974,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "21b5b402218c52b49f571a97e19307b2b9dde003",
+            "after": "6ab226e04206fd6fc3fd9aec2f119da626704c75",
+            "afterLocalHead": "6ab226e04206fd6fc3fd9aec2f119da626704c75",
+            "utc": "2026-11-30T06:47:44.983890+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 1,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "24f583c0f0b491f03a3782c53bab09642d45a2d8",
+            "after": "a84cf72603813634f1a0054700ce90bf578a4763",
+            "afterLocalHead": "4153446a8c653d0a8f7f0e3220f06fabdf2adc38",
+            "utc": "2026-11-30T06:47:55.849858+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "940b3b548d0557230a076d9374c81e5cb62feb4a",
+          "utc": "2026-11-30T06:48:01.567614+00:00",
+          "attempts": 2,
+          "number": 3974,
+          "lastRulesReadCommit": "a84cf72603813634f1a0054700ce90bf578a4763",
+          "files": 9,
+          "Hbytes": 9783,
+          "Obytes": 30801
+        }
+      ]
+    },
+    {
+      "number": 3975,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "940b3b548d0557230a076d9374c81e5cb62feb4a",
+            "after": "4d5091cb73e03d6209c80045bb91fae24f6e61ec",
+            "afterLocalHead": "4d5091cb73e03d6209c80045bb91fae24f6e61ec",
+            "utc": "2026-11-30T06:54:11.160526+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "07084c0a26615c1e4e56b81a7eaa3f0b5651eead",
+          "utc": "2026-11-30T06:54:16.957579+00:00",
+          "attempts": 1,
+          "number": 3975,
+          "lastRulesReadCommit": "4d5091cb73e03d6209c80045bb91fae24f6e61ec",
+          "files": 8,
+          "Hbytes": 9767,
+          "Obytes": 30752
+        }
+      ]
+    },
+    {
+      "number": 3976,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "07084c0a26615c1e4e56b81a7eaa3f0b5651eead",
+            "after": "070eb65645cf9a05adf8c6693cd022688725855c",
+            "afterLocalHead": "070eb65645cf9a05adf8c6693cd022688725855c",
+            "utc": "2026-11-30T06:59:35.264070+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 1,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "fb63a46b52ac0d47d8099cb65d7d1f3ee7a6d1db",
+            "after": "d637b87fd661081dc78e33ff925a9f869e068eae",
+            "afterLocalHead": "dd66ec374c6537230d418b9b9eda1316799047bf",
+            "utc": "2026-11-30T06:59:45.409007+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "918e4beaa4e4b1fbb4c4b9347df7b487f5ee8141",
+          "utc": "2026-11-30T06:59:52.312316+00:00",
+          "attempts": 2,
+          "number": 3976,
+          "lastRulesReadCommit": "d637b87fd661081dc78e33ff925a9f869e068eae",
+          "files": 8,
+          "Hbytes": 9804,
+          "Obytes": 30855
+        }
+      ]
+    },
+    {
+      "number": 3977,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "a6ccca45d80c9339874c816f25fabfa23d760735",
+            "after": "342e64324d42b48a4fde033b53f15755848166ee",
+            "afterLocalHead": "342e64324d42b48a4fde033b53f15755848166ee",
+            "utc": "2026-11-30T07:12:53.163014+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 1,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "1dd247d0ee39b26e437bd57492413064fdf659db",
+            "after": "5d7b843ecf87477e877902868af0c2b88e3e208f",
+            "afterLocalHead": "b2bbf9c911ea7f26c2c14382c1565103088146e6",
+            "utc": "2026-11-30T07:13:04.913475+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "f0098b068901144f554af6f171e324294500c392",
+          "utc": "2026-11-30T07:13:10.852890+00:00",
+          "attempts": 2,
+          "number": 3977,
+          "lastRulesReadCommit": "5d7b843ecf87477e877902868af0c2b88e3e208f",
+          "files": 10,
+          "Hbytes": 9763,
+          "Obytes": 30952
+        }
+      ]
+    },
+    {
+      "number": 3978,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "f0098b068901144f554af6f171e324294500c392",
+            "after": "1b39acace7158d8aa717a3121cb10432e04d30ac",
+            "afterLocalHead": "1b39acace7158d8aa717a3121cb10432e04d30ac",
+            "utc": "2026-11-30T07:14:32.711401+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 1,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "91c504b23165d6ca09a51839f823c2f3f6da86f4",
+            "after": "a8e3ccdbfb5930c05642e448a9d10d2b50ae363f",
+            "afterLocalHead": "1c9279588ad4f6e8447645ece1f7b88c1ecb0a64",
+            "utc": "2026-11-30T07:14:43.376902+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "c6d11e26d68e59ba76cfa11ff6421e6cdd694876",
+          "utc": "2026-11-30T07:14:49.606993+00:00",
+          "attempts": 2,
+          "number": 3978,
+          "lastRulesReadCommit": "a8e3ccdbfb5930c05642e448a9d10d2b50ae363f",
+          "files": 8,
+          "Hbytes": 9758,
+          "Obytes": 30962
+        }
+      ]
+    },
+    {
+      "number": 3979,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "c6d11e26d68e59ba76cfa11ff6421e6cdd694876",
+            "after": "dedb2c3743a8cc0d7f32063148b37426a9e8eb31",
+            "afterLocalHead": "dedb2c3743a8cc0d7f32063148b37426a9e8eb31",
+            "utc": "2026-11-30T07:16:22.279630+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 1,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "0ddcdf4292f30cb1dd4e6954264fd8f66133b9f1",
+            "after": "ce587b2b4cba51d3d0017ccde8bd8e9da005d253",
+            "afterLocalHead": "81a3a32bd2473cef3723796986f82b0d75ca430b",
+            "utc": "2026-11-30T07:16:33.203776+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 2,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 3077bebf70bbdc22e401d794f6bcf8a8d293a376 but expected ce587b2b4cba51d3d0017ccde8bd8e9da005d253)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "0f115d9a683276af7e2b401b8c075f0c9be5597c",
+            "after": "6af8507bf4077a6e80ae4ab51af053fbc9c1cf07",
+            "afterLocalHead": "17f458bdd421c5a448a1fa40bcb56212bd7fd001",
+            "utc": "2026-11-30T07:16:45.609355+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "41dde75100a7a1292aafb03945f25d9974e9c04f",
+          "utc": "2026-11-30T07:16:51.489425+00:00",
+          "attempts": 3,
+          "number": 3979,
+          "lastRulesReadCommit": "6af8507bf4077a6e80ae4ab51af053fbc9c1cf07",
+          "files": 8,
+          "Hbytes": 9773,
+          "Obytes": 30988
+        }
+      ]
+    },
+    {
+      "number": 3980,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "41dde75100a7a1292aafb03945f25d9974e9c04f",
+            "after": "7277b02f9781e4c96c8d9108ad2fe6b97b772206",
+            "afterLocalHead": "7277b02f9781e4c96c8d9108ad2fe6b97b772206",
+            "utc": "2026-11-30T07:18:18.972553+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "d6c2fccfe64ffd3f15db859a12918cfd0736df3d",
+          "utc": "2026-11-30T07:18:26.276528+00:00",
+          "attempts": 1,
+          "number": 3980,
+          "lastRulesReadCommit": "7277b02f9781e4c96c8d9108ad2fe6b97b772206",
+          "files": 8,
+          "Hbytes": 9773,
+          "Obytes": 30983
+        }
+      ]
+    },
+    {
+      "number": 3981,
+      "records": [
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "d6c2fccfe64ffd3f15db859a12918cfd0736df3d",
+            "after": "c98d1f1893fb4705e0c9b628c52042b6fecc5734",
+            "afterLocalHead": "c98d1f1893fb4705e0c9b628c52042b6fecc5734",
+            "utc": "2026-11-30T07:19:41.208236+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "pushRejected": true,
+          "attempt": 1,
+          "output": "To https://github.com/Rogerhu12/math-research-public.git\n ! [remote rejected] HEAD -> main (cannot lock ref 'refs/heads/main': is at 8433d8a2452d3ca6b4526ae050e3b833817e34ec but expected c98d1f1893fb4705e0c9b628c52042b6fecc5734)\nerror: failed to push some refs to 'https://github.com/Rogerhu12/math-research-public.git'\n"
+        },
+        {
+          "actual_pull": {
+            "session": "Astra-ISP-8542378f-20261127",
+            "kind": "actual-local-git-pull-rebase",
+            "before": "6d30c06dd1495e941b1634599683b97eee2fddc0",
+            "after": "8433d8a2452d3ca6b4526ae050e3b833817e34ec",
+            "afterLocalHead": "c4236aa7ae2252e2df49f2fe5d2048362064f870",
+            "utc": "2026-11-30T07:19:53.549086+00:00",
+            "rules": {
+              "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+              "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+            },
+            "rulesUnchanged": true,
+            "partialCloneFilter": "blob:none"
+          }
+        },
+        {
+          "status": "pushed",
+          "commit": "3135a4df8c6f6d70ddedbe43ce2219dd132d7163",
+          "utc": "2026-11-30T07:19:59.871740+00:00",
+          "attempts": 2,
+          "number": 3981,
+          "lastRulesReadCommit": "8433d8a2452d3ca6b4526ae050e3b833817e34ec",
+          "files": 8,
+          "Hbytes": 9777,
+          "Obytes": 31136
+        }
+      ]
+    }
+  ],
+  "scope": "Public repository only. No private repository source or token included. Every listed pull compared both root and topic README blobs; full hashes retained."
+}

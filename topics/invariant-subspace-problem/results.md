@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原来源／三邻u0分歧的四阶最高jet、同三支撑与整个E8上的两行位置必要式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md)：完整最高式给C0..3=0、C4=−d x2²/z为unit且保C5；真实E*极式的四重零与同一组三邻张成条件，精确给2×2 M(ω)(1,η)=0。未取商保εD及全部低H项，中间Hankel行仅在原误差商恒零；两余行及det=DL0−BL2都有普通原标签。位置差在全K8由三个E8常数与Q有限差商付款，保全部八分量、旧尺度、η0及所有退化头；只得det次数≤2，未证明其非零或排分歧。0数学执行，旧3971尾未触。
+
 - **完整纯原排除／全单位3+2整个方差零面，由原N二阶jet与两条六次必要式返1** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-variance-zero-original-N-second-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-variance-zero-original-N-second-ordinary-exclusion.md)：准确A0上先用真六列子式/E1/E2关闭x0，再由已付两头cover与三odd原式付全部奇坐标零。原P2付条件Z/g；原N2完整保BN(T0,T2)+N(T1)，五项trace/中间式显式给D线性恢复。原PB/PB1及该恢复的全部RD误差产生真正六次Q6/R6，完整纸面模5短除证明固定十二阶Sylvester det非零，伴随返回有理普通1。一般图因此付A，与3979的c合用；条件x/p/v/Z/g/b不外推，全部厚度和rho自由下降保留，0数学执行。
 
 - **完整纯原排除／unit211精确e2的B–C余根共同面及完整循环活动交模** — [R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md](results/R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md)：沿原l/d付款的真实Gram/trace，完整原mean给S0/F1及rTheta单位见证；PB支付s q0，原JB返e0，原A的PA=0与保D矩阵项NA=r/16经两条mean恢复到−1/128。原同点P/N立方差返回非零常数，UA和m不反演。结合3975三pair皆普通闭；Hermite CRT与(Hi,Hi′)=1精确给R[T]/(g,H)≅R/(HA²HBHC)，保双活动点的参数平方厚度。单活动余根、无交图和外部H重根仍保，0数学执行。
