@@ -94,3 +94,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：原固定 Gaussian 两阶及完整角修正（2026-11-30）
 
 真实level M=64·137²、t=8·137²，137低项只经原f-new正交后移除。原左四平方格Z[√−2]⊕Z[√−2]274√−2·i严格改写为Gaussian conductors548/274两格，保全部权与重数。B/p=eG_L^p全q展开含constant成立，故B₂=(B−peG_L^p)/p²为真整模形式，除p²的RC有准确两项与Cartier返回。实际同L有限标的两个正常化子给C_j奇j0、C_(m−j)=−C_j，完整2^m iΦ(X^pY)=2C₀+Σ_even a_j C_j；C₀∈p且所有内角a_j∈p，原首项仍是带内角的完整表达，不以单最高角非零替代。 [完整证明](results/R1082-fixed-gaussian-orders-and-complete-angle-correction.md)。
+
+
+### R1084：单侧 Frobenius 的完整混合源与深 Hasse 补项（2026-11-30）
+
+同一 q 可满足 q=−(1+p)²、ρFrq≡s diag(1,q) modp^B 并保全部固定 Hecke/CM 标记。其完整有限到奇异 Kummer 比较为 F−a，仍为同构；原 q 严格条件及原双侧 fresh t/v 不可删。bad 仍给原 D_pD_q 全点 p可除和两完整 proper-Pic 读数。指定深 G_q=cg−(aq/(p(p−1)))ξ modp^a，ξ∈pS，第二 digit 的补项保留；整 S₂ 上 R_q=c e_f modp，指定 C^m(H_I f*) 非零列不受 aq/p 改变。 [完整证明](results/R1084-one-sided-actual-source-and-integral-hasse-correction.md)。
