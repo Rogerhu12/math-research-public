@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-alpha-zero-linear-head-3903-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-rank-five-local-five-units-3904-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,8 +20,8 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；已闭n0/D³4/e4及3901PN/3902Hankel保索引，3899六源尾冻。[uα0整线性头ℓunit](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-alpha-zero-linear-head-unit-and-whole-recovery.md)：原ℓ0/PD/ND付头零f，再真回F4/H9；显示模7互素短除/13阶伴随返1，全厚度付ℓ。b=−ℓ0/ℓ保同β首一二次，f/共轭ℓ/Normℓ不泛付。下一新整12来源只实际ℓ幂清分母，保未知纯n头；2+2两零差节点及unit211两剩余接触真实位置继续。
-2. rankH5全部七种单位长度五分拆仍开。
+1. rankH4余211/1⁴；已闭n0/D³4/e4及3901PN/3902Hankel保索引，3899六源尾冻。3903已付uα0整ℓ，b唯一恢复但共轭/Normℓ未付；续同β二次12原源首次、2+2两零差七值及unit211同根位置/完整P/N。
+2. rankH5七种单位长度五分拆仍开；[单五重原均值与对角曲率单位](results/R150-appendix-essential-four-local-five-unit-rank-five-actual-mean-and-diagonal-curvature-units.md)新付：同τ正规化/全mean与最高P1/P2返h0上的p⁴；固定K给(p,q,h)=1，P4/P5/mean在p=h0返单位，四次有限合成保nil。由P0付h/p，支撑0/2/−6/∞整排；一般位置单五重与其余六分拆继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

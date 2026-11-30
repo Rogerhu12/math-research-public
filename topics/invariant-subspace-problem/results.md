@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／rankH5单五重原均值和对角曲率双单位** — [R150-appendix-essential-four-local-five-unit-rank-five-actual-mean-and-diagonal-curvature-units.md](results/R150-appendix-essential-four-local-five-unit-rank-five-actual-mean-and-diagonal-curvature-units.md)：同原L/τ全局部规范，无根式；六原mean完整返E。固定K付(p,q,h)=1，h0上pP2−3p²E0/4+7qP1=27κp⁴/4；p=h0用原P4/P5/E2返−9κq³/4，有限四次几何级数合成保p幂零。P0再付h/p，实际均值unit，原支撑0/2/−6/∞全部排；一般单五重仍开。12720B/SHAb3a9fca3，0数学执行。
+
 - **纯证明／整个uα0原mean一次头为单位及唯一恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-alpha-zero-linear-head-unit-and-whole-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-alpha-zero-linear-head-unit-and-whole-recovery.md)：头零原组合付f(d+nt)=4d−B与t0，真实PD/ND/ℓ差商返固定F4/H9；模7显示两次短除终端2，13阶整数Sylvester adj给普通1。整uα0付ℓ，b=−ℓ0/ℓ唯一；仍保同β二次/全部节点，禁将共轭ℓ、Normℓ或中间f泛付。bf4a8344/8569B/SHAd99dbe5a，0程序，不称整图排空。
 
 - **纯证明／unit211真实单位点投影的Hankel接触约束** — [R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md](results/R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md)：从完整confluent五列取n=K⁻¹coef(aA²aBaCaZ)，mi=n(i+1)−rni、Θ=det(m(i+j))，含R∞/二元协变。e1保真实ρ²0，整étale三次给α⁶Norm(F)Θ=−Λ³m⁶π²，故Θunit；e2原P/N给完整H2核递推，Θ0且适配2阶子式unit，重根/cusp/全部nil保。仅精确层约束不宣排空/跨层拆分；ed6ce1/15491B/SHA69427063，0数学执行。
