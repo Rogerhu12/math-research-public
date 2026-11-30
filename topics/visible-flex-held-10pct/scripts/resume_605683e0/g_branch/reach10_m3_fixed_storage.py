@@ -90,7 +90,10 @@ def install(fun,bc,x,y,p,opts,field,balanced=False):
         import reach10_m3_fixed_qr as qr
         qr.local(old,n,m,k,original_factor)
     def factor(A):
-        if balanced:return qr.full(A,n,len(x),k,field)
+        if balanced:
+            nodes,extra=divmod(A.shape[0]-k,n)
+            if extra:raise ValueError('Invalid adaptive collocation dimension')
+            return qr.full(A,n,nodes,k,field)
         before=A.nnz;A.eliminate_zeros()
         emit(event='same_original_SuperLU_start',whole_rows=A.shape[0],stored=before,nonzero=A.nnz)
         try:
