@@ -148,3 +148,6 @@
 
 
 **R1084：全标记层真实 residue 排除与 holomorphic 置换直和**：fine Deligne–Rapoport 图格含完整标记和Hecke，残普通Steinberg的whole D_p稳定线排原超奇异E[p]，故整个Ω(SS)_m已全纯。真t_i=e_m(K_i f_i)之和cf_*非零，唯一socle使k[P¹(F_q)]注入且分裂；实际Cartier式为e_mC²Ω(f_i)=b₀f_i+2C²t_i，仅对原Fp系数作同式线性推广，未假C保持该副本。 [完整证明](../results/R1084-full-level-residues-and-actual-permutation-summand.md)。
+
+
+**R1084：原除 p 第二函数的真实紧极阶与明确迹空间**：先在整Igusa层将原J缩为(Θ^(p−2)−Θ^(2p−3))/p，再以真Rankin–Cohen同权整节逐项控制，得原H_I只有SS极且≤3p+2。原unit-mass加权≤4p+1，完整横项≤2p，因此degree-two全算术迹已真实在O(−SS)及对偶Ω(SS)，degree-one用O(−5SS)；未把非零值替作迹。 [完整证明](../results/R1084-native-short-quotient-and-compact-pole-bound.md)。

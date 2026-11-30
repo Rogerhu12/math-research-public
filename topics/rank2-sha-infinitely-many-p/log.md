@@ -151,3 +151,6 @@
 
 - 2026-11-30 10:36:55 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表3998。根亲读DR fine版本和Ribet原图格/monodromy/away-Hecke；全核饱和edge lattice、char0提升与whole D_p不可约矛盾、free H下残数注入、heart/Borel Fourier、M projective-injective与socle及真正t_i。修用整个D_p可约而非误比单独inertia，并保Fp半线性限制。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开1442542616f97b2f8923011308b60329fa321a1b、私库0ab328f9728183bfacc3b0e8c38e26019d041451，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 10:36:54 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 10:39:49 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：拆发表819前三标题中的短J/紧极阶两节。根核除p前模p²恒等、cusp有理指数、同权W整性、B_i只一阶误差、a=0/1/≥2三种L极阶、精确3p+2、原非incidence AS mass及全部横项、严格Fr² fibre零。仅用直接q原理，删无须依赖的Howe旁引。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开d88ab89fd60d857c2d19fc3b37e9790a5759d605、私库c47c1d0765409b3600302ae42e5522f17a67695a，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 10:39:48 UTC；执行端均不可用，未执行成功。
