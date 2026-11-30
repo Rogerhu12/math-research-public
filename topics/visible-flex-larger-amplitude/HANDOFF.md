@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T14:54:22.349150+00:00在公共Actions临时partial sparse clone真实git pull --rebase至d6b807c6254d684b15c47e931164d0609e1abdc1；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T14:54:33.344763+00:00在公共Actions临时partial sparse clone真实git pull --rebase至eba734f8a6b9c84908e4193666871b21d3cc313b；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -116,7 +116,7 @@ root于2026-11-30T14:54:22.349150+00:00在公共Actions临时partial sparse clon
 
 - **R1188。** R1186每全经线真余长>.93t²，以全角周期根/正Jacobian/材料逆长使径行逐点exact，双帽开领全二jet；像完全相同故同.94管/held1.92。实际面积仍短>7.3t²，任意标号Gram>.055t²；R1190直接换实体，不能靠label成全g。
 
-- **R1187/150已备科学源。** 实际每残差行（法弦先合双端）组成每空间模式/分量的全时间JᵀJ主块；Cholesky右变换并显式物理阻尼保持原子问题/全部交叉耦合。Krylov增128–256、原非线性/几何线搜及18/9/9/207/21全保。完整逆/driver/参已刊，未冒实际启动或收敛；同冻结初始源，每家自身target固定。
+- **R1187/150完整入口。** 同148冻结初始源、每家实际g固定，全部真实行时间主块右变换/原物理阻尼保持原LS问题，Krylov128–256；全18训练/9冻结/9refit、207相/21mesh及原几何线搜不减。新完整source/参/request/controls已刊，待实际run/PID；源码等价非收敛。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull bf6b4534c3f7a56f1f5583f221670fe300137fe3
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 40654bb2cf8c3119880e45f83938dedd9488fdb6
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 18414fd7d32b2b881b8eb20dd08d0f0e2cb4f41c

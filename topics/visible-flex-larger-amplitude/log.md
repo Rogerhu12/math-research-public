@@ -155,3 +155,9 @@ R1187证明全部真实选定行J的时间主块公式，双端法弦和全局�
 R1183同原g的两真实非刚帽和全turn（保真实非镜对称height switch）单场闭合；Q>.98与正角密度给全宽抛物续接，G/M/period/两jet exact。宏held/握/E3成立、.1D管未证；真实终浅圈积分迫>8%径差，继续角变高度。
 
 本条公共Actions真实CLI pull于2026-11-30T14:54:22.349150+00:00至d6b807c6254d684b15c47e931164d0609e1abdc1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run150-original-full-temporal-block — Astra-larger-e4e2a2bf-20261126
+
+Run150完整13科学输入/原参数和11真实控制全部绑定，原两源码/参数由R1187先刊，此条普通main push触发三个独立公开原job。所有原非线性迭代/phase/空间网/冻结/refit/69相/7网完整保，内线性最多128–256且tol1e−9；原物理阻尼、残差、真握/完整初PL held与几何约束不变。每family实际初target独立固定，不假设148三机SHA相同；无fixture/预检/科学缩预算。课题外workflow仅本完整公开科学。
+
+本条公共Actions真实CLI pull于2026-11-30T14:54:33.344763+00:00至eba734f8a6b9c84908e4193666871b21d3cc313b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
