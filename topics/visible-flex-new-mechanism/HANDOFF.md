@@ -24,19 +24,17 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 同800ba02b…e89bb的H23–H33真q/费/限定排除沿open/notes。H30低65/高4独η.26568/.87299、κτ1.43146/1.60688；H33各0保留。H31真66、H32真57不合支，无合格全体。
 
-## R935新静环：真实10态同f2ee的斜直线/全局力续算
+## R935新静环：真实10态同f2ee的空间续算
 
-旧2192937a真47/2b9680a真44的源/费/独峰沿notes，三材料不合。偏心硬球、大角滑标η>.998、裸竖带reach<.12各限定旧类，不重扫。
+旧2192937a真47/2b9680a真44各自失败保notes；偏心硬球/大角滑标/裸竖带只排其旧类。[圆弧真10](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310，5共设+5固定，冻f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883；同对.03113→1.66857仍坏，全部原费沿note。
 
-[圆弧真10](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310：5共设+5同g，冻f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883；跨时同对.03113→1.66857需短≥1.06183。比较4/3208065154ns、主175/167582158486ns；失败空间把手未进母优化。
-
-[真斜中段/round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)及[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)各自接真10/同f2ee：原q、整末圈、XYZ和固定g力同体；固定G不重置，纯钟不改像/reach。77纬两求积，旧短/长相各锚新对，全g/reach仍开。[有限容差双环比较](results/R935-two-concentric-material-annuli-at-finite-metric-error-and-positive-reach.md)5件只对重构有限系数及显式余量给有向结论，原父未存表SHA/解析模型未排；不拦两真实空间续算。
+H38真斜中段/round迹力与H39正纬钟/真实周长均独立接这个真q/同g。固定G不重置，纯钟不改像/reach；旧短/长相各锚新材料对。H40双环面积比较仅包明确重构有限系数+余量，原未存表SHA/预插值解析形未被排，不拦空间续算。完整证明/源及run沿[夜间索引](results-2026-11-30-night.md)。全g/reach未成。
 
 ## R940B：同固定B11初g的两真路径与全空间正框
 
 H支0零增/支1单步、材料登记实0+0及先前两中断源/费沿notes保留。[真全位置导亦0+0](notes/2026-11-30-r940b11-two-returned-mean-coordinate-derivatives-and-a-new-192-angle-measurement.md)run46535432692/官档15433772365/349270322888ns：每支20提案/3全面，独192×17 η.03236750/.05090344、κτ.987135/.972940、球约5.4e−15。材料下长度.04259179/.27181006、有限上.04271696/.27850307，Dsample10.24291391，远未幅门。
 
-[真实非仿射场上的时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)7件接这个真实官档，两父不合步、F0固定。整XYZ物理响应/非仿射放大后同P(t)>0解全三Gram、双谱和两序球的真全域仿射上支；各时段四个三次Bernstein控制覆盖已读空间标签的全时间，非空间连续证。[五真材标必要见证](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)证明合格幅必远离任仿射>D/50，至多5标签；小必要界非.3D充分界，双变端保初腿范数。真正五标/全O3下支、104/176/192旧点和新208×21同体读。
+[真实非仿射场上的时变正空间框](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)7件接这个真实官档，两父不合步、F0固定。整XYZ物理响应/非仿射放大后同P(t)>0解全三Gram、双谱和两序球的真全域仿射上支；各时段四个三次Bernstein控制覆盖已读空间标签的全时间，非空间连续证。[五真材标必要见证](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)证明合格幅必远离任仿射>D/50，至多5标签；小必要界非.3D充分界，双变端保初腿范数。真正五标/全O3下支、旧点与新208×21同体读。该文§5另给全材/全时幅上界：真实线性部的三次矩阵控制、材料角Poisson凸包、跨宽Gaussian相关矩阵；未评的公式不冒当前数值包围。
 
 ## R940C：同原g的C24与全球法力续算
 

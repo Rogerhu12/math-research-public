@@ -28,3 +28,5 @@
 - [有限度量误差和正reach下的两同心材料环带比较](results/R935-two-concentric-material-annuli-at-finite-metric-error-and-positive-reach.md)：真实闭面距离、C²比较传递与四半径Loewner界；5件对明确重构有限模型作有向求值，原解析输入未被冒称排除。
 
 - [一个法球映射在多个材料逆像上的限制](results/R940C-one-normal-sphere-map-at-several-material-inverse-images.md)：完整C²平行联络、三形算子相容、局部/解析全局刚性及真正残量界；不排当前逐材料法向修形。
+
+- [正空间框全文§5：连续材料幅上界](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)：真实仿射部/Poisson凸包/跨宽Gaussian相关矩阵与全时间三次控制，双中心使用同一平移；数值包围待实际计算。
