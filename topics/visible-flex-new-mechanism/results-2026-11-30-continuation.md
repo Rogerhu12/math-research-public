@@ -183,3 +183,5 @@
 ### R938：任意正角钟与高度也不能修复该水平纬线像
 
 [完整应用证明](results/R938-a-retained-planar-latitude-too-long-for-every-angular-registration.md)以真实128边有向弦多边形证明水平周长/目标周长>53/50，从而排除保持此材料纬线平面像的所有正角度配准和高度。新空间位移会改变其输入，不能继承该排除。
+
+- [R938整首桥正高度归一化与精确角度量](results/R938-vertical-length-normalization-and-a-regular-entire-first-bridge.md)：在明确全径圈长余量条件下，构造保真硬端、水平嵌入且角Gram精确为原D²的完整首桥；余量的真实公开区间任务另行返回，其余两Gram、reach与整像宏观仍未解。
