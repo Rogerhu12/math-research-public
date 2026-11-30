@@ -377,3 +377,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 36个已结束notes标准源对照由60个固定完整源/请求/工作流以原上下文3或5行逐字再生；实际逐字比较与整Git/SHA核等，含新1477B恢复器净396468B。全部真实科学源参/输入/父/结果不改，四个scripts父补丁明确排除，未执行科学的旧95/25限制保原note。完整spec Git6b20bef1e3160a5a470bde72708aa2333cab16a5、52468B、SHA25641902429f9a2810657c30899f80b06ff3a87578c189375a9682f4bd62c507c75。109原job141795077590真实失败仅容量199977761+23822，超1583B，原14655B日志SHA与10:59:20真实partial pull/doubleREADME无diff已完整保存。当前H/open只把已完重复叙述折至固定原头，全部原完整文字/源参/未知/预算/所有旧链接仍保，活runner markers原位不动。
 
 本条公共Actions真实CLI pull于2026-11-30T11:11:25.000320+00:00至17571efc8fdcf54486d8bbd3f6b22cd07550345b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1158 — Astra-larger-e4e2a2bf-20261126
+
+唯一原峰先得真严格margin，再真实非平Cauchy圈以全GC和frame/position求统一正宽，同一闭场全角导速度归一及log-cutoff两jet接回。全II<1.07与全近/远signed chord付reach≥.89、宏幅/握/含反射δE。仅两开环精确；全峰改善未量化，+1.02实站>.38。原109未入main，此条实际独立重刊。
+
+本条公共Actions真实CLI pull于2026-11-30T11:12:30.954259+00:00至5f17c62e771d1cf1564b5c2b44c1e0212d073ae4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

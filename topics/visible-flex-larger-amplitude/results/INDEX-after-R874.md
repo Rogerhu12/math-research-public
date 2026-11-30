@@ -333,3 +333,5 @@
 - [R1155](R1155-a-unit-speed-neutral-rail-on-the-R1152-sphere-improves-the-whole-metric-with-a-signed-tenth-diameter-tube.md) 同R1152原度量上的完整中性轨改进及真实全相厚度。
 
 - [R1157 — actual fixed-width asymptotic transverse constraint](R1157-a-bounded-curvature-full-width-limit-has-a-sharp-asymptotic-transverse-constraint-at-the-actual-R1154-station.md)：同g真C1,1/整平面吹起给|V|≤√−K，排R1154特定平面宏极限，非所有3D或单频1ppm。
+
+- [R1158 — two nonplanar material annuli recover the full metric at the actual R1155 maximum with a signed tenth diameter tube](R1158-two-nonplanar-material-annuli-recover-the-full-metric-at-the-actual-R1155-maximum-with-a-signed-tenth-diameter-tube.md)：同R1152初g的两个真非平面正宽开环三行精确，整个闭场全峰严格降/reach≥.89；余站>.38。未量化下降与分立CK解均非全段收敛。
