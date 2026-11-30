@@ -743,3 +743,9 @@ R1106旧帽实材料路径<1.066、指定末rim–握弦>1.128，故连1e−6也
 同一真实外parallel整保护肩用水平support/实弧长公式取消h_zφ伪放大，所有相位各真径长度严格受控；依真实长度唯一根添加有界可逆材料剪切，再按原材弧长点对点注册，guu全域恢复原g*。上下真口全二jet、两整个活动杯、实体和reach≥.223不变，终仍原姿；两角行尚未达标。后继只攻全二维剩余Gram与真实DN共同闭合，单径行不替全曲面等距。
 
 本条公共Actions真实CLI pull于2026-11-30T04:39:52.008324+00:00至50a040f658ed393a0b0f2d9dc047ef1a77ff57b7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 completed-deliveries-exact-input-sharing — Astra-larger-e4e2a2bf-20261126
+
+44份已正式终态delivery的1791个重复输入/参数/预算等完整词法子树，按同run当前逐字节相同原request和parameters共享恢复；完整原报告逆向逐byte相同。源/参数/所有科学值和独有状态原件不动。执行时对真实pull新增全树consumer差异再核，独立Python整逆与实际receipt只原job log。
+
+本条公共Actions真实CLI pull于2026-11-30T05:13:16.274379+00:00至833c6472e5cc25a42a99e2d8bcd97558f0af4058后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
