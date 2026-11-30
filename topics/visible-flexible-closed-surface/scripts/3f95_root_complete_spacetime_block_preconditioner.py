@@ -87,6 +87,8 @@ def exact_blocks(gs, obs, weights, scale, regularization):
                        block_size=block_size,blocks=nr,
                        elapsed_seconds=time.monotonic()-start,
                        max_rss_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+        if hasattr(g,'release_linear'):
+            g.release_linear(z)
     indices = np.arange(block_size)
     blocks[:,indices,indices] += regularization**2
     coordinate_scale = np.moveaxis(np.broadcast_to(scale[...,None],s.shape),1,0).reshape(nr,block_size)
@@ -170,6 +172,7 @@ class PhysicalContactRiesz:
 
 
 def solve_direction(gs,obs,c,regularization,hot,iterations):
+    solve_direction.contact_riesz = None
     s = gs[0].s
     weights,scale = weights_and_scale(gs,obs,regularization,hot)
     blocks = exact_blocks(gs,obs,weights,scale,regularization)
