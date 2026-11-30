@@ -1,0 +1,141 @@
+name: Held10 q20 original full height on increasing shooting depth
+on:
+  workflow_dispatch:
+    inputs:
+      seed_b64:
+        description: Complete gzip checkpoint from an accepted local spatial depth
+        required: false
+        type: string
+      source_run:
+        description: Run containing the named complete spatial checkpoint artifact
+        required: false
+        type: string
+      source_artifact:
+        description: Artifact ID containing seed.json.gz, for direct Actions restart
+        required: false
+        type: string
+      seed_sha256:
+        description: SHA256 from the original accepted event
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-q20-spatial
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: f30ddb59cb5cfe77763158ea39c55dba1b995da0
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore immutable nonlinear source revisions and read both rules
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          p = Path(os.environ['TOPIC'])/'scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json'
+          revisions = {row['revision'] for row in json.loads(p.read_text())['files']}
+          for rev in sorted(revisions | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          rules="$RUNNER_TEMP/spatial-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/spatial-rules.txt"
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15328869956'
+          run-id: 46289401719
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-input
+      - name: Download a previously accepted complete field if selected
+        if: inputs.source_artifact != ''
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ inputs.source_artifact }}
+          run-id: ${{ inputs.source_run }}
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/spatial-archived
+      - name: Recover the exact spatial seed and artifact client
+        run: |
+          set -euo pipefail
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/spatial-sdk" @actions/artifact@2.3.2
+          python - <<'PYTHON'
+          import base64, hashlib, json, os, re
+          from pathlib import Path
+          inputs=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())['inputs']
+          expected=inputs['seed_sha256']
+          if not re.fullmatch('[0-9a-f]{64}',expected): raise ValueError('Invalid published seed digest')
+          encoded=inputs.get('seed_b64','')
+          runid=inputs.get('source_run','')
+          aid=inputs.get('source_artifact','')
+          if bool(encoded)==bool(aid) or bool(runid)!=bool(aid): raise ValueError('Select one exact checkpoint transport')
+          if encoded:
+              buf=base64.b64decode(encoded,validate=True)
+          else:
+              if not (runid.isdecimal() and aid.isdecimal()): raise ValueError('Invalid source artifact identity')
+              buf=(Path(os.environ['RUNNER_TEMP'])/'spatial-archived/seed.json.gz').read_bytes()
+          if hashlib.sha256(buf).hexdigest()!=expected: raise ValueError('Dispatched bytes differ from accepted return')
+          dest=Path(os.environ['RUNNER_TEMP'])/'spatial-start'
+          dest.mkdir()
+          (dest/'seed.json.gz').write_bytes(buf)
+          print('Verified original complete spatial seed',expected,len(buf))
+          PYTHON
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-spatial-start-${{ github.run_id }}
+          path: ${{ runner.temp }}/spatial-start
+          retention-days: 5
+      - name: Continue the original full-height field from its accepted spatial boundary
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const file=require('node:path').join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20/spatial_live.cjs');
+            await new Promise((resolve,reject)=>{
+              const child=require('node:child_process').spawn(process.execPath,[file],{stdio:'inherit'});
+              child.on('error',reject);
+              child.on('close',code=>code===0?resolve():reject(new Error('Scientific process exit '+code)));
+            });
+      - name: Read final project rules
+        if: always()
+        run: |
+          set -euo pipefail
+          rules="$RUNNER_TEMP/spatial-rules"
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/spatial-rules.txt"
+      - name: Preserve accepted fields and any pending full iteration
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-spatial-final-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 5
+          if-no-files-found: warn
+          path: |
+            ${{ runner.temp }}/spatial-rules.txt
+            ${{ runner.temp }}/spatial/*.json
+            ${{ runner.temp }}/spatial/*.jsonl
+            ${{ runner.temp }}/spatial/*.json.gz
