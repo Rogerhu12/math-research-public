@@ -425,3 +425,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：同一固定Taylor序列精确识别原BDP中心阶**：原三项整depletion、全驯方向及x⁻¹/κ给物理Mellin。n_j=(p−1)p^j处v(n_j!a_nj)最终等于d(j+1)+常数；d≥3等价所有j的三倍赋值界，也强迫全p−1倍指标的相应界。恒零测度单列处理；不把无限测试称有限测试，未证无穷p失败。 [完整证明](results/R1082-fixed-taylor-original-bdp-mellin.md)。
+
+
+**R1082：原BDP三阶零的固定Hurwitz–Bernoulli分母判据及真实反例**：固定Gauss–Manin框的代数导子保证b_n全S整；Clarke高精度分母使b_nH_n³全p整恰等价原中心阶≥3。相同目标的四个真实Hecke退化组合非恒定且全序列S整，严格排除仅用跨CM、整性和收敛的泛化证明；未证明原球向量分母无穷。 [完整证明](results/R1082-fixed-hurwitz-bernoulli-original-order.md)。

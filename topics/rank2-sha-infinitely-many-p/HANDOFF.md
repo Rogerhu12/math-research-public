@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 09265d33437f1adbd1a501e5469a7ab5f0997686；私库 c181b8c8ee71192c63791964629861cbf6c8bbb9；2026-11-30 05:28:32 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 8091bca764dc15c45087520a3ac493d299019884；私库 5c2ce918b59296c36053147b783b5cfbdfe160ba；2026-11-30 05:30:24 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 05:28:31 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 05:30:22 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -62,3 +62,7 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 
 ### R1082新增：原Mellin固定序列
 [精确增长率](results/R1082-fixed-taylor-original-bdp-mellin.md)：split K−7，真整B=G0−apG1(t^p)/p+G2(t^p²)/p，D B=cφ f♭；CH原x⁻¹恰抵D，κ只给单位/群平移。W=λlogt且λunit；n_j=(p−1)p^j，v(n_j!a_nj)=ord(A)(j+1)+常数最终精确，恒零则比率∞。ord A≥3 iff所有j赋值≥3(j+1)；所有n>0,p−1|n亦有3(1+vp n)界。无穷违例仍未付。
+
+
+### R1082新增：固定分母与真实反例
+[Hurwitz–Bernoulli](results/R1082-fixed-hurwitz-bernoulli-original-order.md)：一固定Gauss–Manin框上代数derivation给b_n=n!a_n全S整。CM−7 H_n由Clarke真高精度公式付分母：split且p−1|n时vH=−1−vp n，inert全整。C_n=b_nH_n³全p整 iff 原BDP阶≥3。真实四Hecke退化的φ△系数b_n(δⁿ−1)³却全S整且非恒定；故跨CM/整性/收敛不足，须原球向量。
