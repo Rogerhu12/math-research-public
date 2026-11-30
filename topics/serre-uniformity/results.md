@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原定向生成元、真半点根的定量深度及自然全塔长度（已证明分支上界）**：[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
+
 - **原Lamé留数的分离半格、两个指定输入及全第四通量（已证明恒等式）**：[R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)原P、C的完整Lamé留数给互异半格真权及单位总质量；指定对角U同时搬运原G、H，首列每格为有符号二项式，两个原零条件共用同一G乘法。全F′给实际第四读数的完整通量式(10)。e0下真密度Pearson缺项锁下一系数为单位；它与每个通量分母非零均不排第四读数为零。
 
 - **原定向Z的固定生成元、两射线全Frobenius和及第三位消元（已证明必要式）**：[R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)原全局真根z_i保每个同Z位的−ε_i,S定向；固定第三域h=1本身自动，原实绝对值却唯一锁z₀模±。两共轭射线同位相减准确消碰撞常数，f与四p位给完整Frobenius和(7)，τ0时以同z₀消去椭圆第三位而保全部ρ/c/单位零支。c₀1时同定向Z有B²−3dp²C²=4ιZ、B≡±2及p∣C iff τ₂0；未证这组必要式不相容。

@@ -4,25 +4,23 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：8931bfd9972365c45c302a98ec7faeb16add116f**（2026-11-30 13:30:51 UTC；API compare 70提交/109文件，两README无差异；不计pull）。最后成功真实pull为 **863d91c32c811810e3ff42bf660f4c1b54761545，2026-11-30 13:04:03 UTC**，终端输出已确认；13:07后环境失联，API读取不计pull。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：3d84f575afffa8053166b59ba42ee7786173df1e**（2026-11-30 13:34:18 UTC；API compare 39提交/32文件，两README无差异；不计pull）。最后成功真实pull为 **e12d64afff6ad7344e062d3475251befb2090088，2026-11-30 13:31:07 UTC**，公开Actions run46429182677/job141884030749日志确认；两README无差异，API读取不计pull。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 执行环境：13:07后终端断开且复试无可用环境；原/tmp/serre-24b8836b-20261130g/repo的失联状态待恢复核对；R1530已由API推351c29ca4a，恢复后先核该提交再真实pull，防止重复。按根规8仅传小文本。非FF立即读新头、核规则差异并重建到成功，force=false；API不冒称pull。root独占main、代理只给blob，PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-separated-Lame-half-grid.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-quantitative-original-depth.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
+
 [R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)原全局真根z_i保每个同Z位的−ε_i,S定向；固定第三域h=1本身自动，原实绝对值却唯一锁z₀模±。两共轭射线同位相减准确消碰撞常数，f与四p位给完整Frobenius和(7)，τ0时以同z₀消去椭圆第三位而保全部ρ/c/单位零支。c₀1时同定向Z有B²−3dp²C²=4ιZ、B≡±2及p∣C iff τ₂0；未证这组必要式不相容。
 
 [R1529](results/R1529-original-oriented-denominator-norm-and-two-real-quadratic-rays.md)原半点整数Legendre包给同Z的定向主理想𝔷_M和本原b²−dpc²=4 sign(Z modp)Z、b≡±2。两个普通实二次类数奇性自证。原射影Frey包与三线包分别给6e及4e/3的真理想幂，所有方向以同尖h_w/ε₀,S连接。τ0/Pell零支在实际二次域推出本位pth及非零反共轭射线中的整Z关系；未证这些关系迫Z不存在。
 
-R1526 t=(p+1)/2真三线的两二次反射给固定A包非零 iff p∤y_p；圆分首项g(ε)h(−3dp)/t!为unit，实际Γ/κ运输保τ0比例及每个Z位8σν⁻ᵗC₂。Pell零支与独立线全裂保，未得矛盾。
-
-R1524 原Frey倒Norm包在每个同Z位为24σν⁻¹C₂，完整Tate两矩/半系三倍和保；δ₃P_F=P_A+2κZ_i，κ⇔τ。D0迫全部Z位在非零C₂线上全裂，未证有一处不裂；D非零/τ0及b_M0均保。
-
-R1522 原Std⊗ε₀ω类群反射、全6p Robert整指数与首p列非恒定均 iff原三原像调节子D≠0；D0时类群重数一，不能删。R1518 原Ψ_p/Ψ_π与真实MJ.6尺度锁三原像D(a_i)和同三次代数两迹；a≠1时(x+2A)D常数，D0迫τ0。全部a1/τ0/调节子零保，未证四指定点互斥。
+R1522/24/26的Std反射、全6p Robert、C₂非零线与变化半Norm三线均保真实Γ/κ/同Z方向；D0、Pell零、两独立线全裂、b_M0、c1及调节子零均未排。R1518原三原像同两迹不反除D，不称已付至少一处不裂。
 
 R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度和全部ρ/Jnat/Jtw/τ/c零支保留；全局生成不代指定ℓ不分裂，一般D/U和n/B无界，四M_d不代全部E。
 
@@ -64,5 +62,5 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-本轮各push完整pins见log及逐字H前态；R1530 351c29ca4a、R1532 7099294870、R1531 afb134ed17已推，R1533本条登记。此前结论不重做。
-global续R1528原physical bounded frame与全node界，blob已成待root读；O1 R1535完整Pearson强迫及两个原P2/P3输入待核，R1537续实际全Φ求和；O2 R1534真根高jet/全尾/minor高度及全塔自然商待核，R1536续同Z兼容性。已更新现有rules-sync请求，使公开Actions真正部分clone/pull并只输出两README差异，等真实日志后登记新pull。O0–O6全OPEN，继续原全门，不等阶段回复。
+本轮各push完整pins见log及逐字H前态；R1530 351c29ca4a、R1532 7099294870、R1531 afb134ed17、R1533 969be89895已推；R1534本条登记。此前结论不重做。
+global续R1528原physical bounded frame与全node界，blob已成待root读；O1 R1535完整Pearson强迫/两原P2/P3输入及R1537实际全Φ短求和待核；O2 R1536续同Z的非平凡定向兼容性，Norm对角均值的自动零不得伪作新限制。现有rules-sync run46429182677/job141884030749已成功真实pull，两README差异空；每小时续查。O0–O6全OPEN，继续原全门，不等阶段回复。

@@ -12,6 +12,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
+
 [R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)原全局真根z_i保每个同Z位的−ε_i,S定向；固定第三域h=1本身自动，原实绝对值却唯一锁z₀模±。两共轭射线同位相减准确消碰撞常数，f与四p位给完整Frobenius和(7)，τ0时以同z₀消去椭圆第三位而保全部ρ/c/单位零支。c₀1时同定向Z有B²−3dp²C²=4ιZ、B≡±2及p∣C iff τ₂0；未证这组必要式不相容。
 
 [R1529](results/R1529-original-oriented-denominator-norm-and-two-real-quadratic-rays.md)原半点整数Legendre包给同Z的定向主理想𝔷_M和本原b²−dpc²=4 sign(Z modp)Z、b≡±2。两个普通实二次类数奇性自证。原射影Frey包与三线包分别给6e及4e/3的真理想幂，所有方向以同尖h_w/ε₀,S连接。τ0/Pell零支在实际二次域推出本位pth及非零反共轭射线中的整Z关系；未证这些关系迫Z不存在。

@@ -34,3 +34,11 @@
 - H前态逐字归档；R1531已推afb134ed1786927d0b221df0d39fafdeb9e6bed6。13:31终端复试仍无环境；更新本课题已有rules-sync请求触发公开Actions真实部分clone/pull，仅查两README，无数学计算。
 - 继续R1528/34/35全文与实际全Φ、同Z兼容性、wholeΩ；所有原零支及O0–O6 OPEN保留，不等阶段回复。
 - 本push规则：2026-11-30 13:30:51 UTC API已读main 8931bfd9972365c45c302a98ec7faeb16add116f；从已登记头比较70提交/109文件，无课题或两README变化。终端不可用，最后已确认真实pull 863d91c32c811810e3ff42bf660f4c1b54761545/2026-11-30 13:04:03 UTC；根规8小文本API、force=false/expected_sha，拒绝即检查新头重建，不称API为pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1534 原深度的定量界
+
+- 根核同η的两实符号、原导数−2r_i单位及精确v_p差=s−1；R1396 §4/David原高度归一给logZ主项。两/三变量真根的Vandermonde节点分别由Frob倒数和degree8范数排碰撞，未假τ₂非零。
+- 全阶整数递推H_(j+1)=p∂H_j+L H_j、整行正规及极大子式高度已核；同一实际值的全部j≥p尾由j!赋值严格更深，故指定代数数真实非零，再用高度下界取2/3与3/5指数。固定四d不扩作全部E。
+- 回读R1369 HS.1–4及本征q=p入口、R1361原扭微分尺度，确认h_p=s−1及Rubin赋值2(s−1)；ℓ|Z的pn_ℓ−1另保。H前态归档；继续R1528/35/37及同Z兼容性，O0–O6全OPEN。
+- 真实pull已由公开Actions run46429182677/job141884030749/source969be89895cb8adce7354df7dd7b05edd976c8a4确认：2026-11-30 13:31:07 UTC至e12d64afff6ad7344e062d3475251befb2090088，filter=blob:none、clean，较afb134ed17两README diff为空，两个blob及SHA256与已读一致；不保存可重算日志。上条终端复试时标13:31为近似记录，不冒充pull。
+- 本push规则：2026-11-30 13:34:18 UTC API已读main 3d84f575afffa8053166b59ba42ee7786173df1e；从已登记头比较39提交/32文件，无课题或两README变化。终端不可用，最后已确认真实pull e12d64afff6ad7344e062d3475251befb2090088/2026-11-30 13:31:07 UTC；根规8小文本API、force=false/expected_sha，拒绝即检查新头重建，不称API为pull。
