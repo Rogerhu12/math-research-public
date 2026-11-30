@@ -487,3 +487,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R938：全角正宽 C² 领
 
 [完整正构造与第五阶条件障碍](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)给 analytic 输入上的全角 O(x⁸) 三Gram、任意正容差共同正宽、下盘和整领含自对的全部 .28 有序球；限定第五阶连续残量不能精确等距。实际有限原函数和完整肩仍保独立缺口。
+
+### R935：从腰到真实折帽的整肩构造
+
+[同名完整扩充](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)新增全肩热截面/中心积分/单位折切、跨水平口不除b的全三Gram系统，以及严格凸平面纬圈高谐守恒和有限混合误差积分界。后者仅该平面子族，完整非平面实体求解继续。
