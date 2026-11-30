@@ -115,6 +115,17 @@ def branch(a):
         r=read(prior);lam=r["protection_homotopy"]
         if lam==1.:break
         direction=a.out/("direction-"+r["raw_sha256"][:14])
+        if a.initial_direction is not None and r["raw_sha256"]==read(a.initial)["raw_sha256"] and not direction.exists():
+            source=a.initial_direction;dr=json.loads((source/"fixed-direction.json").read_text())
+            if dr["seed"]!=r["raw_sha256"]:raise ValueError("Different restored full native lambda-gap tangent")
+            direction.mkdir();rate=dr["unrestricted_rate"]
+            with np.load(source/"fixed-direction.npz",allow_pickle=False) as zz:
+                fields={k:zz[k] for k in zz.files}
+            if fields["source"].item()!=r["raw_sha256"]:raise ValueError("Different restored tangent field")
+            fields["du"]=fields["lambda_tangent"]+rate*fields["gap_tangent"]
+            np.savez_compressed(direction/"fixed-direction.npz",**fields);dr["selected_rate"]=rate
+            dr["original_tangent_sha"]=digest(source/"fixed-direction.npz");write(direction/"fixed-direction.json",dr)
+            (direction/"direction-ready").write_text(dr["seed"]+"\n")
         if not (direction/"direction-ready").is_file():
             subprocess.run([sys.executable,"-u",__file__,"--differentiate","--source",a.source,
                             "--restart",prior,"--out",direction],check=True)
@@ -141,7 +152,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("source","out"):p.add_argument("--"+k,type=Path,required=True)
     for k in ("initial","restart","freeze","direction"):p.add_argument("--"+k,type=Path)
-    p.add_argument("--sample",type=float,nargs=2);p.add_argument("--lam",type=float)
+    p.add_argument("--initial-direction",type=Path);p.add_argument("--sample",type=float,nargs=2);p.add_argument("--lam",type=float)
     p.add_argument("--tol",type=float,default=4e-6);p.add_argument("--differentiate",action="store_true")
     a=p.parse_args()
     try:
