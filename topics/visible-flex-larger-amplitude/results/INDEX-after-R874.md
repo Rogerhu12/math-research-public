@@ -249,3 +249,5 @@
 - [R1120](R1120-an-all-real-rayleigh-exchange-for-the-two-true-full-grid-gram-walls.md): 完整两真网壁的有向Rayleigh二次给全实α改善有限界；有限二次上包络极小只需端点/单支顶点/两支交点。全部原网提供精确算术上下界与分离收敛，物理凸上壁+对侧一阶相合及Sobolev simplex对偶均证明。浮点和有限割不冒整体/连续域minimax证书；Run138尚待实际科学返，旧1376×13范围不扩大。
 
 - [R1116](R1116-a-finite-spherical-cone-with-two-area-corrected-physical-returns-and-a-recessed-marked-grip.md): 有限R=2真实完整球cone/双面积修正返回/外凹固定握；宏观管/幅/全材料弦均付，full Gram未付。
+
+- [R1121](R1121-the-fixed-positive-disk-forces-the-old-sphere-and-a-bending-flat-grip-disk-returns-to-the-same-mixed-sleeve.md): 原正杯固定开握的实际全域精确刚性；换真平盘大握/活动rim后同一mixed sleeve与完整出口/面积接回，余角行未付。
