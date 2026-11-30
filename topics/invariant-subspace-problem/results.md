@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整marked三次零面／唯一实际二次N、J的R²BS²除子与三个剩余原mean位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-unique-original-N-J-double-root-divisor-and-three-remaining-mean-position-rows.md](results/R150-appendix-unit211-marked-cubic-entire-zero-unique-original-N-J-double-root-divisor-and-three-remaining-mean-position-rows.md)。真实B一jet唯一恢复N交叉，九系数与三mean/EZ双向返回原方程；支付真实Hessian、JA/JC并保first-germ value费用，未报空性或新增外部mean，数学0。
+
 - **全单位3+1+1两基边零面／真实jet比例差、方差普通单位与p精确消去** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-variance-unit-and-exact-curvature-elimination.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-variance-unit-and-exact-curvature-elimination.md)。固定K的两个完整曲率商支付hr−jw；全P_A4/N2/mean使V1零面普通矛盾，保p³厚度付V1，再真P1/P2普通组合消去p。结论仅u=v0，余原方程继续，数学0。
 
 - **4078非邻商的机器边界更正／施UD之前的完整纯有限普通回填** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-first-nonneighbor-finite-original-correction.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-first-nonneighbor-finite-original-correction.md)。机器已核范围是命名非邻商；本篇显式构造tJP/tJN与σ/λ/η/坐标全差并接原K标签，使施商前普通来源完整。未执行这些新余商，旧16列/目标/冻结字节不动。

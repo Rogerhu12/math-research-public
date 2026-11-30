@@ -26,6 +26,32 @@ def git(args,check=True):
   raise SystemExit(p.returncode)
  return p
 def txt(args):return git(args).stdout.strip()
+TOPIC_SIZE_CACHE={}
+def audit_committed_topic():
+ published_tree=txt(["rev-parse","origin/main:"+TOPIC.rstrip("/")])
+ if published_tree not in TOPIC_SIZE_CACHE:
+  url="https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"+published_tree+"?recursive=1"
+  request=urllib.request.Request(url,headers={"Authorization":"Bearer "+secret,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"})
+  with urllib.request.urlopen(request,timeout=60) as response:metadata=json.load(response)
+  if metadata.get("truncated"):raise RuntimeError("truncated topic metadata")
+  TOPIC_SIZE_CACHE[published_tree]={item["sha"]:int(item["size"]) for item in metadata["tree"] if item["type"]=="blob"}
+ sizes=TOPIC_SIZE_CACHE[published_tree]
+ records=git(["ls-tree","-r","-z","HEAD","--",TOPIC]).stdout.split("\0")
+ count=0;total=0;largest_md={"path":None,"bytes":0};violations=[]
+ for record in records:
+  if not record:continue
+  meta,path=record.split("\t",1)
+  mode,kind,sha=meta.split()
+  if kind!="blob":continue
+  amount=sizes[sha] if sha in sizes else int(txt(["cat-file","-s",sha]))
+  count+=1;total+=amount
+  if path.endswith(".md"):
+   if amount>largest_md["bytes"]:largest_md={"path":path,"bytes":amount}
+   if amount>=100000:violations.append({"path":path,"bytes":amount})
+ audit={"commit":txt(["rev-parse","HEAD"]),"utc":now(),"publishedMetadataTree":published_tree,"files":count,"bytes":total,"limitBytes":200000000,"largestMarkdown":largest_md,"markdownViolations":violations}
+ emit({"topicMetadataAudit":audit})
+ if total>=200000000 or violations:raise RuntimeError("topic committed-file capacity limit")
+ return audit
 def pull():
  before=txt(["rev-parse","HEAD"])
  git(["pull","--rebase","origin","main"])
@@ -107,7 +133,9 @@ if not set(staged)<=set(changed):raise RuntimeError("unexpected stage")
 git(["-c","user.name="+SESSION,"-c","user.email=ai-assisted@users.noreply.github.com","commit","-m",spec["message"]])
 attempt=0
 while True:
- attempt+=1;p=git(["push","origin","HEAD:main"],check=False)
+ attempt+=1
+ audit_committed_topic()
+ p=git(["push","origin","HEAD:main"],check=False)
  if p.returncode==0:
   result={"status":"pushed","commit":txt(["rev-parse","HEAD"]),"utc":now(),"attempts":attempt,"number":spec["number"],"lastRulesReadCommit":rec["after"],"files":len(staged),"Hbytes":len((REPO/TOPIC/"HANDOFF.md").read_bytes()),"Obytes":len((REPO/TOPIC/"open.md").read_bytes())}
   emit(result)

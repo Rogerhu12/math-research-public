@@ -296,3 +296,9 @@
 - 4087新纯稿95964c60f4ba3a652e1b24ac677a140cf825f606，10899B/372行，SHA256 d08b8a1fdeaaab7c47f379d6c9bfe5f7b5460b76c5330c9b68bd49c8f72df262，0程序/导入/试算。根全文手核两qss余式、−93/976和−28625/423792真比例差，不选二次根，L/参数共同修正全保。
 - 完整P_A4−DP(T1)T2保3P3(T0,T0,T4)+6P3(T0,T1,T3)+3P3(T0,T2,T2)，N2保交项。原P_A3/P_A4/N2/E1的两矩组合和两B0/C0误差均根独导，V1零面迫实际hr−jw0，与真K单位矛盾；所有零头先由原源付款。
 - 同P0的p³有限三次提升付条件V1；实际P1/P2含全部−9m³/κ项给p=[P2−(d2−3m/κ)P1/ν]/(3κV1)∈I+(u,v)。只在两基边零面精确p0，继续两个完整曲率与剩余原源，非整面排空，不续已冻generic/Hermite目标。
+
+2026-12-01 00:59 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4088新纯稿6314110f8ffded624ca087f1fced6c1fbbd9ecdd，16983B/519行，SHA256 8b6146a26d672e923e3189e9e7ebab132ccd8489f24369a4efa0960c65e3e743，数学0。根全文手核并定点读a5be原mean双向、wholeHA/BC准确范围；p20/d0和4085权重单位不重复登记。
+- 真B一jet付N两交叉；N/ρm唯一几何二次含九全误差，反向全十一N保EQ/EU/E*/HB。相位原头给a♯/Hessian单位，真实J=unit·Y²aB aS²并保rA/rC及A germ的kR′value费；只付JA/JC，不付JA1或tA。
+- 三真实位置行双向回A0/A1/C mean，保aE0混合项；Bmean从Ev/δg有原返，EZ另保恢复全六。无自由二次、无R/Smean、无空性预报；继续A²/固定K，完整P和非整零分支仍保。
+- 正常发布驱动新增只读容量审计：用已发布topic tree元数据及当前本地新blob大小核整个实际待推树，避免partial-clone逐blob下载；每次push前及NFF重基后执行200MB/100KB检查，另保HANDOFF10KB。新驱动ba93c3897976c038b7dbb9f87e6c9adc90b1833a，数学入口/资源/FIRST均不变，未激活的ls-tree -l草案无执行。
