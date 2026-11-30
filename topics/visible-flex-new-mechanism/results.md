@@ -533,3 +533,7 @@
 ## R935：1040 整径胞已严格排除周长保护参考
 
 完整实际推论 [R935-the-circumference-material-fails-the-prescribed-hard-rim-chord.md](results/R935-the-circumference-material-fails-the-prescribed-hard-rim-chord.md)。run46334641502 / job141572057981 的有向硬弦比较在摆幅 π/4 给相对度量下界严格大于1/64；原固定 b9d7313e… 即使不要求嵌入或reach也不能满足真实两硬端及η≤1/64。不迁给后续新材料。停止该输入的所有新优化，已有有限状态与失败原样登记。
+
+## R935：第三个材料——完整平回翼及全中央曲率控制
+
+完整构造 [R935-a-flat-full-return-and-a-globally-curvature-bounded-short-rotational-material.md](results/R935-a-flat-full-return-and-a-globally-curvature-bounded-short-rotational-material.md)。从原R937零控制真空间体生成单个固定旋转材料，所有径角胞保证逐点短；完整回翼可由真折平面精确实现，中央以同V构造D，|K|≤64。左硬柱邻域严格K<0、右坡K>0，保真两硬端两jet与整球4π曲率积分。公开运行先实际生成有理系数，再在同一材料上做全闭壳真实空间/重标/极分解改形与第三独立网；没有因此授予嵌入、reach或等距可解性。
