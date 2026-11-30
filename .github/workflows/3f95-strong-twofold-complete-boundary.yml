@@ -60,8 +60,8 @@ jobs:
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           auth="$(printf 'x-access-token:%s' "$PUBLIC_READ_TOKEN" | base64 -w0)"
           echo "::add-mask::$auth"
-          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" fetch --filter=blob:none --depth=1 origin 128dd12e4f93134c8042a6751a050fad905f06e5
-          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" restore --source=128dd12e4f93134c8042a6751a050fad905f06e5 -- topics/visible-flexible-closed-surface/scripts
+          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" fetch --filter=blob:none --depth=1 origin 5ba3ed9aa53b5285bd628b4afe61e446d55c4314
+          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" restore --source=5ba3ed9aa53b5285bd628b4afe61e446d55c4314 -- topics/visible-flexible-closed-surface/scripts
           S=public/topics/visible-flexible-closed-surface/scripts
           python -m py_compile "$S/3f95_strong_waist_twofold_closed_wall.py" "$S/3f95_strong_waist_twofold_closed_boundary.py"
           python -u "$S/3f95_r262_waist_dual_harmonic_shoulder.py" --out "$RUNNER_TEMP/shoulder" --modes 72 --angles 304 --step .00032 --cells 144 --observation 57 99
@@ -83,3 +83,9 @@ jobs:
           set -euo pipefail
           S=public/topics/visible-flexible-closed-surface/scripts
           python -u "$S/3f95_strong_waist_twofold_free_contacts.py" "$RUNNER_TEMP/shoulder/compensated-m72.npz" "$RUNNER_TEMP/D2-BVP" "$RUNNER_TEMP/quarter-turn" "$RUNNER_TEMP/contact" --spans 36 --modes 10 --contacts 23 --iterations 110 --steps 9
+      - name: Release the half-height by 0.20 and refit the two complete meridians
+        shell: bash
+        run: |
+          set -euo pipefail
+          S=public/topics/visible-flexible-closed-surface/scripts
+          python -u "$S/3f95_strong_waist_twofold_lowered_rims.py" "$RUNNER_TEMP/shoulder/compensated-m72.npz" "$RUNNER_TEMP/D2-BVP" "$RUNNER_TEMP/quarter-turn" "$RUNNER_TEMP/contact" "$RUNNER_TEMP/lowered" --height -.20 --spans 40 --modes 10 --steps 18
