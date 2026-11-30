@@ -41,6 +41,11 @@ def choose(parent,chain,child,fallback):
                  "5564ed20b06d856577d886676c6c5309ab1ab6515f27c41bced61f04443b2f85") and
         parent["reference"]=="47288f91a8b1eff60e6d494eb6cb38f351eef6f3e3f82f590d0ec8d15d4dd8a9"):
         known=.00073590296078
+    if (origin==("62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5",
+                 "b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73",
+                 "1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8") and
+        parent["reference"]=="47288f91a8b1eff60e6d494eb6cb38f351eef6f3e3f82f590d0ec8d15d4dd8a9"):
+        known=.00065455846287412
     if known is not None:
         lower=max(lower,known)
     sample=child["peak"]
@@ -53,6 +58,8 @@ def choose(parent,chain,child,fallback):
         if not sample<goal<lower:
             possible=False
             goal=fallback
+    if child["accepted"] and 0<sample<1e-6 and lower>1e-6:
+        goal=1e-6
     return dict(target=child["target"],parent_field=origin[1],parent_coefficient=origin[2],
                 child_field=child["field"],child_coefficient=child["coefficient"],new_acceptances=child["accepted"],
                 own_parent_point=witness["point"],own_parent_lower=witness["strict_lower"],
