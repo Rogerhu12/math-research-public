@@ -39,3 +39,5 @@
 - [R1046完整证明](R1046-a-compact-physical-repair-of-two-metric-rows-and-the-entire-angular-variance.md)：对同一实体给紧支撑物理修正，同时支付真实两metric行及整角方差的四个全局矩约束；真实z六响应、全部返回与衔接留稿。小量局部修正不能代替全域第三行、有限幅度和统一正常管证明。
 
 - [R1050完整证明](R1050-crossing-both-zero-normal-curvature-rays-and-paying-an-exact-nonflat-radial-metric-on-two-bands.md)：在两条真负K带上穿过两条零法曲率方向，支付一个精确非平坦径metric；全Gauss–Codazzi、SE(3)返回和四个真collar计入。已得带内真三行与严格小响应，整径其余宽度和同一全体达到1e−6仍欠；不把局部带拼接冒完整闭解。
+
+- [33份完整历史表逐字身份](../notes/2026-11-30-thirtythree-complete-row-column-identities.json)：570行同件完整可逆，科学结论不变。

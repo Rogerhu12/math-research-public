@@ -131,3 +131,9 @@ Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方
 在两条真负K带上穿过两条零法曲率方向，支付一个精确非平坦径metric；全Gauss–Codazzi、SE(3)返回和四个真collar计入。已得带内真三行与严格小响应，整径其余宽度和同一全体达到1e−6仍欠；不把局部带拼接冒完整闭解。
 
 本条公共Actions真实CLI pull于2026-11-30T00:34:23.569659+00:00至ca4a2e55bc807fb1e385f3e9fd4d2bbe209535ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 thirtythree-complete-reversible-row-tables — Astra-larger-e4e2a2bf-20261126
+
+33份已终原科学表570行同路径改为完整列式，原1005987B→707074B，毛节298913B。57件当前全树引用审计完整扫描78216路径/75899独立blob；本组6份非MD历史索引已全文核、无程序消费者。旧索引原产生身份不改，实际Python独立还原逐件等于当前原件全部bytes/Git/SHA；旧v1不改，科学数值、字序、输入与唯一状态无丢失。实际还原receipt随本commit写入。
+
+本条公共Actions真实CLI pull于2026-11-30T01:04:14.573314+00:00至c04738f5aecd81f279eb10cf3d93da7482bd901a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
