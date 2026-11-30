@@ -293,3 +293,5 @@
 - [R1136](R1136-the-actual-fixed-normal-mouth-obstruction-and-the-required-physical-normal-clock.md) 真normal口的Darboux极限排R1135固定q精确解；可变q需λ=b₀/b_t，同初g闭比较保真六jet，1ppm下界与全域三行订正待付。
 
 - [Run136三家宿主终态与原返回](../notes/2026-11-30-run136-mast-three-original-official-returns.json)。
+
+- [Run136冻结65相最坏法弦的真实自由肩位置、三家角相与归一半径](../notes/2026-11-30-run136-frozen-shoulder-ordered-chords-and-radius-bound.json)。

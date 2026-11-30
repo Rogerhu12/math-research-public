@@ -1,0 +1,252 @@
+{
+  "scope": "Run136 results for the three frozen refinement-2 fields and their actual 65-phase measurements",
+  "run": 46337214243,
+  "attempt": 1,
+  "source_commit": "a046a6001617309c6bccd5bc87c12b48ae7e0d81",
+  "terminal_diameter": null,
+  "terminal_phase_count": 0,
+  "inputs": [
+    {
+      "path": "scripts/resume_20261129/r1074_rigid_sleeve_chord_geometry.py",
+      "bytes": 5728,
+      "sha256": "669ecb20e7cb9f1407799854105ec04d0f155e77366413892376a9b36c727d07",
+      "git_blob": "f21eed7b5a6524c4d1d4c7d08934717f9e4c523a"
+    },
+    {
+      "path": "scripts/resume_20261129/r1074_clamped_mast_world.py",
+      "bytes": 4460,
+      "sha256": "c8d7a980500c98a20c2c8c6576451081cc4962a1e38a08d0d2975dddc8605f6b",
+      "git_blob": "62c538ae15c7536922667b94fe965fc640134e11"
+    },
+    {
+      "path": "scripts/resume_20261129/r1067_rigid_mast_and_fixed_housing.py",
+      "bytes": 7296,
+      "sha256": "d065e3e78f4dcb73472f13b7a53739c56fd7f1c40be03d8278c22d94d0664007",
+      "git_blob": "06affc2ede9496e1c0ad68adfbdbf4dce259fc50"
+    },
+    {
+      "path": "scripts/resume_20261129/r1067_whole_mast_sphere_terminal.py",
+      "bytes": 19044,
+      "sha256": "428a189fe710fed3e444dde29e9f22a284efcc9eb0242b8ef79caf7f296d0098",
+      "git_blob": "60c4b96de42803b0b4fcb2473407f1aacdfe376c"
+    },
+    {
+      "path": "scripts/resume_20261128/closed_body_mesh_geometry.py",
+      "bytes": 8315,
+      "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+      "git_blob": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1"
+    }
+  ],
+  "sample_reference": "The original finite summary for each family is identified below. Its /frozen/2/extrema/inverse_normal_chord includes the maximum, maximum_phase, ordered_addresses and coincident_pairs. Its /frozen/2/extrema/principal_absmax and /frozen/2/extrema/original_initial_relative_gram give the separate curvature and metric maxima.",
+  "radius_derivation": [
+    "The mast top uses material radius r=A+(u-TOP_JOIN)*TOP_SCALE, A=1.02, TOP_SCALE=13.962 and TOP_SCALE*TOP_JOIN=10.332. The inner rigid sleeve ends at INNER=A+.10=1.12.",
+    "The reported u=0.7474369206212781 and 0.7548652464853581 give r=1.1237142857142857 and approximately 1.22742857142857, respectively. Both stations lie on the free shoulder beyond the inner cut. Their respective distances from the cut are approximately .003714285714286 and .10742857142857.",
+    "For an ordered pair x,y the recorded L is 2*abs((y-x) dot n_x)/norm(y-x)^2. Requiring y to stay outside both open balls of radius R centered at x+R*n_x and x-R*n_x gives R<=1/L by squaring the two distance inequalities. The original floor labels (-3.7,0,-2) and (3.7,0,-2) enforce D0>=7.4 for each frozen field. Its normalized radius as tested by the reported pair is at most 1/(7.4*L). These evaluated finite witnesses fall below .03 with D0 still unknown. They provide no terminal field or validated continuous-roundoff certificate."
+  ],
+  "families": [
+    {
+      "family": "chord-reserve",
+      "primary": {
+        "path": "topics/visible-flex-larger-amplitude/notes/run136-rigid-sleeve-chord-mast-spheres-chord-reserve-46337214243-1.json",
+        "bytes": 93283,
+        "sha256": "038ca27ab4ed52085c8e58dba839e170167059b3ec6b7e60a3160b8eda609411",
+        "git_blob_sha": "bf5515f576768b5b4d5897341eaa5fd3771df4c1"
+      },
+      "original_finite_summary": {
+        "bytes": 57388,
+        "git_blob_sha": "d2e683f489e89577a31e1d1cc758cc14301d414c",
+        "sha256": "02abb1b05a3b8eb647d8c234889460a280383607002b75cdefddc43308a459a7"
+      },
+      "max_inverse_normal_chord": {
+        "maximum": 8.878615538979426,
+        "maximum_phase": 2.405281875404685,
+        "ordered_addresses": [
+          {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 0.3365992128846207,
+            "u": 0.7474369206212781,
+            "vertex": 4084
+          },
+          {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 0.3365992128846207,
+            "u": 0.7548652464853581,
+            "vertex": 4144
+          }
+        ],
+        "coincident_pairs": 0
+      },
+      "normalized_radius_upper_from_pair_and_grip": 0.01522029358539705,
+      "max_abs_principal": {
+        "maximum": 5.643628676698032,
+        "maximum_phase": 2.454369260617026,
+        "address": {
+          "address": {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 0.3365992128846207,
+            "u": 0.7474369206212781,
+            "vertex": 4084
+          },
+          "undefined": 0,
+          "value": 5.643628676698032
+        }
+      },
+      "max_relative_gram_to_original_F0": {
+        "maximum": 0.39174431237713037,
+        "maximum_phase": 2.3071071049800045,
+        "address": {
+          "address": {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 0.2243994752564138,
+            "u": 0.7920068758057585,
+            "vertex": 4443
+          },
+          "undefined": 0,
+          "value": 0.39174431237713037
+        }
+      },
+      "inner_sleeve_gram": 1.3366415068343131e-15,
+      "outer_sleeve_gram": 2.2204460492503165e-16
+    },
+    {
+      "family": "rotated-normal",
+      "primary": {
+        "path": "topics/visible-flex-larger-amplitude/notes/run136-rigid-sleeve-chord-mast-spheres-rotated-normal-46337214243-1.json",
+        "bytes": 93077,
+        "sha256": "8c4faeff9b24d729958481689f6d6decff34c9c649f030ccb6b6ea0275d62711",
+        "git_blob_sha": "751fdcda1142c275e417c5301bf77e65f34a336e"
+      },
+      "original_finite_summary": {
+        "bytes": 57118,
+        "git_blob_sha": "d4abb413ce7e929d1d0e34284fca1d8d37c7ac62",
+        "sha256": "85287a49f2d9cc2aa419c6a93d15477d3ad4c740ebdb94d7b86b864990235d99"
+      },
+      "max_inverse_normal_chord": {
+        "maximum": 9.530443919786446,
+        "maximum_phase": 0.8344855486097889,
+        "ordered_addresses": [
+          {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 1.3463968515384828,
+            "u": 0.7474369206212781,
+            "vertex": 4094
+          },
+          {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 1.3463968515384828,
+            "u": 0.7548652464853581,
+            "vertex": 4154
+          }
+        ],
+        "coincident_pairs": 0
+      },
+      "normalized_radius_upper_from_pair_and_grip": 0.014179311716485413,
+      "max_abs_principal": {
+        "maximum": 6.202742398035568,
+        "maximum_phase": 0.9326603190344698,
+        "address": {
+          "address": {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 1.2341971139102759,
+            "u": 0.7474369206212781,
+            "vertex": 4093
+          },
+          "undefined": 0,
+          "value": 6.202742398035568
+        }
+      },
+      "max_relative_gram_to_original_F0": {
+        "maximum": 0.42208026267228194,
+        "maximum_phase": 1.9144080232812801,
+        "address": {
+          "address": {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 0.4487989505128276,
+            "u": 0.858861808582479,
+            "vertex": 4985
+          },
+          "undefined": 0,
+          "value": 0.42208026267228194
+        }
+      },
+      "inner_sleeve_gram": 1.3454060484000704e-15,
+      "outer_sleeve_gram": 2.2204460492503165e-16
+    },
+    {
+      "family": "transported-bow",
+      "primary": {
+        "path": "topics/visible-flex-larger-amplitude/notes/run136-rigid-sleeve-chord-mast-spheres-transported-bow-46337214243-1.json",
+        "bytes": 93175,
+        "sha256": "ce5c2797a93417d4f8277a4091d1bd350dd480b0c578fbcbe61a00ffeb3273dd",
+        "git_blob_sha": "87c7359289fcb56d237a8d61fe4a101c714e6fe7"
+      },
+      "original_finite_summary": {
+        "bytes": 57097,
+        "git_blob_sha": "093435777fffb6ead7025aca005708329601e61b",
+        "sha256": "9437777fbe7ff55cbf9ef7ba25c837a0b2e01e5b045aa075042f36aca3a02063"
+      },
+      "max_inverse_normal_chord": {
+        "maximum": 9.214966100179511,
+        "maximum_phase": 0.8835729338221293,
+        "ordered_addresses": [
+          {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 4.487989505128276,
+            "u": 0.7474369206212781,
+            "vertex": 4124
+          },
+          {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 4.487989505128276,
+            "u": 0.7548652464853581,
+            "vertex": 4184
+          }
+        ],
+        "coincident_pairs": 0
+      },
+      "normalized_radius_upper_from_pair_and_grip": 0.014664745769656456,
+      "max_abs_principal": {
+        "maximum": 6.030912504603767,
+        "maximum_phase": 0.9817477042468103,
+        "address": {
+          "address": {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 4.375789767500069,
+            "u": 0.7474369206212781,
+            "vertex": 4123
+          },
+          "undefined": 0,
+          "value": 6.030912504603767
+        }
+      },
+      "max_relative_gram_to_original_F0": {
+        "maximum": 0.38306284949045954,
+        "maximum_phase": 2.405281875404685,
+        "address": {
+          "address": {
+            "chart": "top",
+            "piece": "top-active-annulus",
+            "psi": 3.478191866474414,
+            "u": 0.7845785499416784,
+            "vertex": 4414
+          },
+          "undefined": 0,
+          "value": 0.38306284949045954
+        }
+      },
+      "inner_sleeve_gram": 1.3454060484000704e-15,
+      "outer_sleeve_gram": 2.2204460492503165e-16
+    }
+  ]
+}
