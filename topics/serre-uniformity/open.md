@@ -46,6 +46,8 @@ R1433–52同原高Norm/六标记/固定混合单位与全部当前公式逐字�
 
 ## O1：原两jet及真实p进位
 
+[R1475](results/R1475-original-moving-sextic-Hasse-family-and-integral-branch-log-response.md)把原e及条件e0下K₄统一到E=P⋆B°及E乘H的真实≤N前缀；移动y²=(1−X⁶)(1−zX⁶)的三Cartier分量、三个椭圆商与全部高Hasse槽已对齐。原高槽单分支指数移p再除p给b₀E，完整高段为调和差，倒数cocycle及整反射保留所有尾；H(1)单位不代短前缀，B°首共振未删。两原读数共同零仍待。
+
 [R1471](results/R1471-original-fourth-Hahn-arm-double-summation-and-common-terminating-reader.md)用实际权的逆伴随反Newton基，保U_n最高项及移动上边，原短平方臂经两次有限分部归到同一ℒ_s。第一输入a为双对角齐次核，第二t保末t_s0，增量t_i/a_i−t_(i+1)/a_(i+1)除整臂标量后与s无关；首槽是真终止balanced 4F3。无条件保X_nV(n+1)，仅s=N且e0消端项，此时K₄只读ℒ_N(t)。共同零仍未排，完整长和单位不代原截臂。
 
 [R1468](results/R1468-original-half-Dixon-confluent-remainders-and-fourth-Hahn-arm.md)以同一三参数截和𝒰建立b=N的双节点余式与b=n的简单节点余式，二对角J_b及全部H_s(J_b)逐项闭式，保合流一导。有限Dixon清母恰Ω Z_N；原e位于u=1/9，原O最小缺口的D²链位于1/6，第四行并非这个O导数。简单线把原e送1/12，e0下K₄为原r=1..k−1整臂Σ(3r−1)Z_n(−r(n+r))²乘全已锁单位。整平方圆、Cauchy留数及Newton平方端项准确，三参数任意反向平移有完整末项；不从简单谱、邻格单位或初面单位推短尾非零。
