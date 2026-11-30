@@ -245,3 +245,9 @@
 - 真实u_i=λscγw(vi/κi)vbar_i、uD=λscγwδsc vbar5，末列负号保；γ=λsc²γw²ΓD原定义付款ΓD，2mλscΓD=1不可省。五真列左逆与τE=8Q2完整回六mean，不假设五点Gram逆。
 - 全16/11为γw6[λsc³P(Q)+R0³]及λscγw6/2[2λsc³NM(Q)+R0²]。真实EA=λsc³PA+vA³支付PA；CP/CH正乘和vA³ FP=EA R0³+λsc³CP、vA³ FH=EA R0²+λsc³CH给全部系数理想相等，不倒新头。
 - 完整λsc三次恢复、全部立方根与E*的L²Hhat4=ξJ仍保；εm=M1+dδsc εD0给H显示误差2εmR0²，零mean全部εD0平方项保。位置自由16及尺度自由3不冒称critical有限；继续δsc真实原恢复与η头cover。
+
+2026-11-30 16:47 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3999 14b90306856877f9d43ceaa80c97d938257a825e/11292B/426拆行/SHA256 744f3aa336aeee4218db79b8fa5fb86b296a82fad7cf0fe46b712cb131a36133；root全文及所有DP/DN/mean误差、二次恢复/五迹逐项手核，正文未改，0数学执行。
+- 同HA0/a0真DN保τ(g1DgA)=2r+θ(pt+qs)及E1/2。K1=N1−(2/3)(j+θ)P1准确给2K1=Π²θ²−r²；M1与E1显示抵消。两个真实A值加两个jet普通返回3PA K1，未倒U1。
+- 保Xi_a=jk²+C(2ν−j)，完整平方差身份返回2ν−1；Xi_a=wQ2+tν(jtν−Q2)返回整Q2。全二次内五迹A2=10−2j/A3=35−19j/2/AD=28−8j/C3=24j−30/S3=55−9j，各原完整交叉保。
+- 完整加权trace（含原Z的P(U)/EZ）给5j−1，(10j−8)(5j−1)−25Q2=33。全普通恢复差/尺度/germ及厚度返回原1；只同HA0付a，未称一般单HA完成，继续全同点jet约束及其余原图。
