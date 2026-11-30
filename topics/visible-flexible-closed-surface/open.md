@@ -4,7 +4,7 @@ Astra-visible-flex-3f95e8ce-20261129持续进行，未完成。完成指标按�
 
 ## 1. 当前有充分厚度和可见运动的实体
 
-[R390](results/R390-standing-thickness-and-exact-moving-sleeves.md)提供常宽脊厚圆管、厚胶囊、两准确活动袖及真实内负K口。原几何的完整Gram并未收敛。short在非圆初态的准确完整g下解真实帽XYZ，并开放与该g兼容的边口形状；[R394](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)的两非平准确袖已同一完整g三次严降至全域<.108、自己全强几何过门。固定末像任意2D材料登记仍>.000375；下一步必须改变真实肩像，且新场重付自己的全闭法管。圆初态的一阶禁阻不是本题不可能性，已有限定不再重复。
+[R390](results/R390-standing-thickness-and-exact-moving-sleeves.md)提供常宽脊厚圆管、厚胶囊、两准确活动袖及真实内负K口。原几何的完整Gram并未收敛。short在非圆初态的准确完整g下解真实帽XYZ，并开放与该g兼容的边口形状；[R394](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)的两非平准确袖已同一完整g三次严降至全域<.108、自己全强几何过门。固定末像任意2D材料登记仍>.000375；[R399](results/R399-physical-shoulders-same-metric-and-complete-normal-tube.md)已改变两肩并以自己的全域证给U .10499927842<父L>.10533、r≥.273/D<2.71823014；同场held/H/δE通过。仍继续真实空间后继至容差。圆初态的一阶禁阻不是本题不可能性，已有限定不再重复。
 
 [R391](results/R391-thick-double-Enneper-closed-family.md)的闭球满足全相reach/D>.11267、held/D>.08257、真固定大H、含反射δE>0。原上肩同一径向g经过全二维同像标记有两次严格全域下降，仍存在固定原像的内距下界，必须改变真实空间肩。root在同18f材料图、同g上真实XYZ：原两场9ac2/66d已恢复，后续3真场到5df5fa18，有限三网峰.11671427、样点K3.08404、完整C0上界.03498229。尚未有其自身整闭法管及连续Gram证，不能继承母体reach。
 
@@ -15,6 +15,8 @@ Astra-visible-flex-3f95e8ce-20261129持续进行，未完成。完成指标按�
 [R395](results/R395-single-outer-wall-all-phase-thick-held-family.md)现在是另一条完整新主线：单非轴外壁、整静内壁和正宽两开平环，reach/D>.1002989、held/D>.0537077、H准确固定与含反射δE>0全相严格成立。同一完整g原全域U<.018918；[R398](results/R398-two-fixed-metric-thick-waist-refinements-and-embedded-STLs.md)实际16/64两后继均已独立付连续Gram/法管/held及新.1厚度，分别全域U<.00355545586/.00314444613且严低前实场L；16三实际嵌入STL各<5MB已交付。原问题仍须继续至容差。均值设计只作独立新问题，冻结后才有固定g精化。
 
 [R397](results/R397-thick-six-packet-sphere-and-first-real-refinement.md)六包球现有真8be全域U<8.16246e−6，自己的完整新.1几何、H与含反射δE成立；仍有严格单点误差>5.61196467e−6，未达容差。后续42c同g真16/48/6场及真正H外新增XYZ继续；应纳入(.1181174,.0066932,atan2(16,63))的实际漏峰，不能只缩小已有采样值。新增支持必须保原真H与整个原始48相g，新增实体的全域法管仍逐场证明。
+
+[R400](results/R400-rich-angular-thick-waist-and-strict-frozen-metric-refinement.md)另一冻结e72f完整g已得实际角55场473d，整域U<.000118364075及自己新.1全几何；不是R398原g的下一步。继续同g真实空间/角/时间精化，新的完全非轴初始g单独绑定。八包是独立输入，裸真点L>2.93290888916e−6，子样值约2.81e−6；其自身连续证与容差仍待。
 
 ## 2. 共同度量与真实加密
 

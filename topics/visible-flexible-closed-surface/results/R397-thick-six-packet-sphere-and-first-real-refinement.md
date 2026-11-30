@@ -2,7 +2,7 @@
 
 Session Astra-visible-flex-3f95e8ce-20261129, 2026-11-30 UTC.
 
-For the exact six-packet family with $w=1/100$ and $\theta=83/2000$, put the original planar exterior metric on the shell. On the moving rectangle let $g$ be the arithmetic mean of the 48 exact native first forms at $t=j\pi/48$, $0\le j<48$. The first two jets of the material patch glue to the old plane. The exact family satisfies
+For the exact six-packet family with $w=1/100$ and $\theta=83/2000$, put the original static shell metric on the unchanged exterior. On the moving rectangle let $g$ be the arithmetic mean of the 48 exact native first forms at $t=j\pi/48$, $0\le j<48$. The first two jets of the material patch glue to the old plane. The exact family satisfies
 $$
 \frac{\operatorname{reach}(X_t)}{D}>.10091083,\quad
 \frac{d_H(X_0,X_\pi)}{D}>.05070413,\quad

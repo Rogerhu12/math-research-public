@@ -316,3 +316,13 @@ Registered the bare thick six-packet sphere and actual 8be two-step XYZ child wi
 ## 2026-11-30 12:46 UTC — R398 two whole-domain refinements and real embedded meshes
 
 Registered exact original R395 complete g, actual16 coefficient87a31215 and64 coefficientfb668176. Their complete Gram upper bounds .00355545586 and .00314444613 are strictly below the respective actual parents; each changed physical family has its own full reach .370, held and fixed-H/Euclidean-noncongruence proof. Three16-stage ASCII STL each<3.63MB retain all four tiny true markers, with exact-integer mesh embedding proof; the actual ZIP has already been provided to the user. Corrected the outward bare lower bound to >.01725203818, as .01725203819 rounded inward. Continued same-g packet Newton and independent thick-waist physical refinements; final tolerance remains open.
+
+
+## 2026-11-30 13:12:31 UTC — R399 recovery and R400 certified rich-angle refinement
+
+Host became unavailable at13:07 after actual137 kills. R399 local commit89b91fc6/rebased273eb had not reached main; recovered the fully read formal theorem through authorized §8 small-text API7b5ab59f, including the exact terminal-sleeve support argument. Registered R400: same frozen e72f complete g, actual 64-span angular19→37→55 physical changes6618/60ea/473d, full U<.000118364075 below original achieved lower .00047493921566, own whole-time10% reach and5% held conditions. The independent796a/43e52 pair is explicitly not a certified strict comparison. Kept every raw array/mesh/receipt out of Git. Six-packet curvature job was killed before any acceptance; full actual-H-complement source written but not launched before transport failed. This is continued research, not completion.
+
+
+## 2026-11-30 13:23 UTC — normal Git recovery after host restart
+
+Rebuilt both partial clones with cone sparse indexes and completed literal dual pull at13:16:41 (public356b6f9, privatea3e48b8c), all three README blobs unchanged. Recovered R400 text from unpublished Git object045cdd0; no overwrite of concurrent scientific sources. Preserved literal v3/v4 and full-H prototype source; the latter stopped on an actual scaled-adjoint mismatch before any solver step, now being repaired. Independent span-interior observations disprove claimed full-domain descent for6b152 and8-packet98a/52d; those remain finite-grid trials only.

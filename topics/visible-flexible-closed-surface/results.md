@@ -7,6 +7,10 @@
 
 ## 新增结论
 
+- [R400：真实角谱扩展后的厚闭族和冻结完整度量的严格下降](results/R400-rich-angular-thick-waist-and-strict-frozen-metric-refinement.md)（已证明）：原32参考e72f同一完整g，实际64/19→37→55得473d，整域U<.000118364075<原真L>.00047493921566，间隔>.00035657514；同场reach/D>.1002770、held/D>.0528329、真H及含反射δE>0。另一796a新g的43e52全几何也过，父子全域区间仍重合，不冒严格下降。
+
+- [R399：保整空间双袖的真实肩精化与全闭正常管](results/R399-physical-shoulders-same-metric-and-complete-normal-tube.md)（已证明）：234个实际物理/角控制、同原R394完整初始g，末全域U .10499927842<直接父真L>.10533；自身reach≥.273、初D<2.71823014、held>.14985、H>.59985、含反射δE>.0064，未达最终容差。
+
 - [R398：同一完整厚腰度量的两次真实精化及三个嵌入STL](results/R398-two-fixed-metric-thick-waist-refinements-and-embedded-STLs.md)（已证明）：原零场真L>.01725203818，16全U .00355545586；16真L>.00319736129，64全U .00314444613。两个真实后继各自全时reach≥.370、D<3.687930与完整held/H/含反射δE过门；16三实STL各<3.63MB且精确整数证嵌入。
 
 - [R397：六包厚闭球与同一完整度量的首个真实位置精化](results/R397-thick-six-packet-sphere-and-first-real-refinement.md)（已证明）：裸场真点L>8.92110149e−6，真8be后继全域U<8.1624600e−6且自己reach≥.107、D<1.060346368、held>.05376372415、真H与含反射δE>0；后继自身真点仍>5.61196467e−6，继续固定g求解。
