@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原形式Cartier、Legendre共振与SS留数全消（已证明）**：[R1476](results/R1476-original-formal-Cartier-pair-Legendre-resonance-and-supersingular-residue-cancellation.md)原X0有标记盘的两Cartier系数给E=−2(Π⋆D_L)/pb₀，Legendre整差(PL−PN)/p保强迫的xᵖ/n边界。实际Q的全部双极留数逐点零；有界B_geo与Q互素，原E完整化为(n+1)Q(1)⁻²∫yⁿP(x/y)Q(y)dy。两原行遂为同一Q与反向P的真实Beta矩，第四行仍限e0及≤N前缀；不称全球晶体分裂或共同零已排。
+
 - **原移动六次盖与高Hasse整分支响应（已证明）**：[R1475](results/R1475-original-moving-sextic-Hasse-family-and-integral-branch-log-response.md)把原e及条件e0下K₄统一到E=P⋆B°及E乘H的真实≤N前缀；移动y²=(1−X⁶)(1−zX⁶)的三Cartier分量、三个椭圆商与全部高Hasse槽已对齐。原高槽单分支指数移p再除p给b₀E，完整高段为调和差，倒数cocycle及整反射保留所有尾；H(1)单位不代短前缀，B°首共振未删。两原读数共同零仍待。
 
 - **原三原像调节子与全部中心跳（已证明）**：[R1474](results/R1474-original-three-preimage-regulator-and-marked-central-breaks.md)保真实[π]三原像及[2]四原像，准周期乘积分别为V³−3AᵖV−2Yᵖ、V⁴−6AᵖV²−8YᵖV−3A²ᵖ；两个非固定原像W必非零，三低阶种子至少两非零。τ_P≠0时同一固定S₃域的单位在每个p位读数秩2，三个中心在同一除点域中独立；唯一小跳线三倍为s_P−(1−c)V[u₀]/(3h₀)，其余大跳p³+1。全部三p位同时底扭至小跳iff V0（τ_P≠0），由原Norm总迹6τ_PV锁定；τ0、c1及高B幂零支均保。

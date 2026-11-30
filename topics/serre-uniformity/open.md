@@ -48,6 +48,8 @@ R1433–52同原高Norm/六标记/固定混合单位与全部当前公式逐字�
 
 ## O1：原两jet及真实p进位
 
+[R1476](results/R1476-original-formal-Cartier-pair-Legendre-resonance-and-supersingular-residue-cancellation.md)原X0有标记盘的两Cartier系数给E=−2(Π⋆D_L)/pb₀，Legendre整差(PL−PN)/p保强迫的xᵖ/n边界。实际Q的全部双极留数逐点零；有界B_geo与Q互素，原E完整化为(n+1)Q(1)⁻²∫yⁿP(x/y)Q(y)dy。两原行遂为同一Q与反向P的真实Beta矩，第四行仍限e0及≤N前缀；不称全球晶体分裂或共同零已排。
+
 [R1475](results/R1475-original-moving-sextic-Hasse-family-and-integral-branch-log-response.md)把原e及条件e0下K₄统一到E=P⋆B°及E乘H的真实≤N前缀；移动y²=(1−X⁶)(1−zX⁶)的三Cartier分量、三个椭圆商与全部高Hasse槽已对齐。原高槽单分支指数移p再除p给b₀E，完整高段为调和差，倒数cocycle及整反射保留所有尾；H(1)单位不代短前缀，B°首共振未删。两原读数共同零仍待。
 
 [R1471](results/R1471-original-fourth-Hahn-arm-double-summation-and-common-terminating-reader.md)用实际权的逆伴随反Newton基，保U_n最高项及移动上边，原短平方臂经两次有限分部归到同一ℒ_s。第一输入a为双对角齐次核，第二t保末t_s0，增量t_i/a_i−t_(i+1)/a_(i+1)除整臂标量后与s无关；首槽是真终止balanced 4F3。无条件保X_nV(n+1)，仅s=N且e0消端项，此时K₄只读ℒ_N(t)。共同零仍未排，完整长和单位不代原截臂。

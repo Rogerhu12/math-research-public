@@ -291,3 +291,10 @@
 - 两点均不匹配四固定A；仅关闭generic SS互素路线，保原PL.2、固定CM、τ0/V0和高B同时零。脚本、参数、source、两输出SHA及必要小见证已记，不保存可重算输出。
 - R1475已推f9a5b12ab4；继续原R1447与新Q的完整Pfaff/Frob接口、逐标记三次相位、actual Ω共链。只有已记公开Actions执行数学，主目标仍OPEN。
 - 本push规则：2026-11-30 07:29:31 UTC真实pull main 71162fd9d90f3fe7ad6eea88bad6e77c848b4f1e；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 07:32 UTC — Astra-serre-24b8836b-20261126：R1476 原两行的完整Beta配对
+
+- 有标记整形式盘的两槽与原E逐系数除p严格对齐，Legendre相同余高阶整差给真正xᵖ边界；未冒充全球crystalline矩阵。
+- Q根的二阶极留数全部逐点消去，有界B_geo与Q互素；原首/第四行共同送至同Q真实有限Beta矩，外尺度、e0条件、短前缀全保。
+- PL失败方向已推a31daf0e3b；原Cartier像经Pfaff、完整Frob、三次相位及∞补偿接入同Q，正在用准确端点/高斯测试推进，不把坐标变化认作无解。全文纸证，全部OPEN。
+- 本push规则：2026-11-30 07:33:28 UTC真实pull main 4dcfe5c4a9c81f90adee27ad2ec6e3ff5ff97d9c；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
