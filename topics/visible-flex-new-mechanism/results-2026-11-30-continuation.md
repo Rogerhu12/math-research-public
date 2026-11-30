@@ -283,3 +283,7 @@
 ### R935：原开腰Cauchy带的真实最终返回
 
 [两次空间更新及实际成本](notes/2026-11-30-r935-two-cauchy-band-changes-on-the-original-long-shoulder.md)登记原65f8输入自然终止的三网失败值与2341725382351ns真实费用；该保开腰类已有严格排除，不继续此输入，也不并入新材料的接受数。
+
+### R935：完整周期Cauchy后九次真实空间更新
+
+[H7自然实返](notes/2026-11-30-r935-nine-cartesian-changes-after-the-retimed-cauchy-shooting.md)登记同新g、独立H5父链的九次训练接受与全失败的独立观测；453666538575ns真实成本，不混入H6或H8。
