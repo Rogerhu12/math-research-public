@@ -45,3 +45,5 @@
 - [24份完整双表身份](../notes/2026-11-30-twentyfour-fitted-intermediate-column-identities.json)：312行全标量在原件完整保留，可逐字还原。
 
 - [128四原进程终态](../notes/2026-11-30-run128-concave-grip-and-cartesian-closed-torus-official-terminal.json)：四exit1，0/60报告0/84网，原错误全保。
+
+- [132完整原终态](../notes/2026-11-30-run132-phase-dependent-fixed-initial-spheres-official-terminal.json)：18/9+9/207/21全返，三家全g和有限厚度失败。

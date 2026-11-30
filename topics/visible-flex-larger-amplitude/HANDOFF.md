@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T01:04:31.351035+00:00在公共Actions临时partial sparse clone真实git pull --rebase至fa0c053d3302a68d82cf0eeae002211846779a5a，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T01:04:34.851878+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a19a8414be62131c3754dd2e552e699cc398374a，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -29,14 +29,12 @@ root于2026-11-30T01:04:31.351035+00:00在公共Actions临时partial sparse clon
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
 <!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
 
-- **125。** source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856官方23:02:18Z success；[完整终态](notes/2026-11-29-run125-two-height-spheres-official-terminal-and-normalized-radii.json)保18训练、9冻结+9原g refit、207相21网和3 science exit0。末g三家=.0535432/.0622700/.0687393，全部失1e−6。normal有限法弦/II用D上界9.6768482得.0300430/.0300678，连续全管未证；原末系数仅身份返，132独立重建不冒同SHA。126/127具体冲突未跑，129/130独立prepared。
+- **125。** source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856官方23:02:18Z success；[完整终态](notes/2026-11-29-run125-two-height-spheres-official-terminal-and-normalized-radii.json)保18训练、9冻结+9原g refit、207相21网和3 science exit0。末g三家=.0535432/.0622700/.0687393，全部失1e−6。normal有限法弦/II用D上界9.6768482得.0300430/.0300678，连续全管未证；原末系数仅身份返；132原预算独立重建后实际rawcoeff SHA相同，不预设NPZ相同。126/127具体冲突未跑，129/130独立prepared。
 
 - **128终态。** source eb072389ea2317712b00db422d63def2e1f55a94/run46321068599于00:33:01Z官方failure；[完整终态](notes/2026-11-30-run128-concave-grip-and-cartesian-closed-torus-official-terminal.json)保四科学PID/原note/全stderr身份，4家均exit1为整数负幂ValueError，0/60报0/84网。135按全原预算独立修复。
-- **132/135。** 132实际完整终态已读、下一条独立刊；135 source0ca5c403d98700b40eeef42a046103faa2b235f3/run46329533400于00:32:45–46Z四job实跑，科学PID2637/3451/3082/4442。原4×3层60报84网保；三家首层5报7网实返，余以原note为准。
+- **132终态。** source328f4ba7a1365c743259695742b4ffd407b3d2be/run46324843741/1于00:33:42Z success；[完整终态](notes/2026-11-30-run132-phase-dependent-fixed-initial-spheres-official-terminal.json)保18训练/9冻结+9同g refit/207相21网、三science exit0。全g=.0600639/.0629980/.0614818，三有限II/法弦归一半径均<.03。实际独立重建rawcoeff SHA均e8db6e66…与125观察值相同，不预设NPZ同字节。
+- **135实跑。** source0ca5c403d98700b40eeef42a046103faa2b235f3/run46329533400，4科学PID2637/3451/3082/4442，原4×3层60报84网；三家首层5报7网实返。enriched-forward首doubled全g=.00968363、有限半径比=.0273423仍失败，继续原预算。
 - **待启。** 134完整14科学/10控制已读、原18/9+9/207/21待普通main触发；136/131/133仍prepared。133自由末slab，旧R1058正K符号冲突不跨新输入。
-<!--run132-phase-dependent-fixed-initial-spheres-metric-interior-->132 [实测](notes/run132-phase-dependent-fixed-initial-spheres-metric-interior-46324843741-1.json) 双README真pull 0ca5c403d98700b40eeef42a046103faa2b235f3
-<!--run132-phase-dependent-fixed-initial-spheres-normal-reserve-->132 [实测](notes/run132-phase-dependent-fixed-initial-spheres-normal-reserve-46324843741-1.json) 双README真pull 0dd595a49155d700d8435157bf605b27d0bec5c1
-<!--run132-phase-dependent-fixed-initial-spheres-spectral-peak-->132 双README真pull 534951755c3bc177811f7554b777d16dfe8ea84d
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 388423ab1859c6bf28d5c13462aa80140961cd79
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-reverse-46329533400-1.json) 双README真pull 88873df1ec28b988c99b0623652bca6c710ded87
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull 8550e28ddbcd35be0efae3815631328f0bf66d43

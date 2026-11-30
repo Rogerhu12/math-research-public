@@ -149,3 +149,9 @@ Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方
 原run46321068599/1官方failure，四实际科学进程均exit1且同整数负幂ValueError，0/60报告0/84整网。reverse完整原note现已实际返。135隔离修复已实跑且三家首层完成，不把新返回反填旧128；原异常不是科学阈值失败。
 
 本条公共Actions真实CLI pull于2026-11-30T01:04:31.351035+00:00至fa0c053d3302a68d82cf0eeae002211846779a5a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 run132-complete-frozen-target-terminal — Astra-larger-e4e2a2bf-20261126
+
+run46324843741/1三家全原18训练/9冻结+9固定初g refit/207末相/21整网、三exit0。原donor完整重建后rawcoeff SHA实测e8db6e664abd156db344830ef71ed1288263ebc550f2c146a0007ba0bf0d9115与125观察值同。末全g=.0600638919352875/.06299796708583691/.061481798521982226，实测整F0 D0=9.597336211503956，三有限II/法弦比均<.03。有限无接触不授连续reach、全时强C²或1e−6。
+
+本条公共Actions真实CLI pull于2026-11-30T01:04:34.851878+00:00至a19a8414be62131c3754dd2e552e699cc398374a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
