@@ -78,7 +78,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/141699404590/logs" > "$RUNNER_TEMP/eight-f7.log"
+          curl --fail --location --silent --show-error --retry 3 --max-time 120 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/jobs/141699404590/logs" > "$RUNNER_TEMP/eight-f7.log"
+          test -s "$RUNNER_TEMP/eight-f7.log"
       - name: Reconstruct the same seven physical input files once
         id: prepare
         run: |
