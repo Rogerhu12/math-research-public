@@ -459,3 +459,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 
 - [R938：保持真实初g的完整法向下return](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)：完整quarter对整个硬下盘的三种有序号以及上硬盘全对，明确原初弯修正/法向损失与有限场范围；同片/剩余全肩仍开。
 - [R938：上硬盘原材料相与全肩六端迹](results/R938-the-upper-disk-material-rotations-and-the-registered-shoulder-ends.md)：引用已刊R853，仅增加λ4原盘自同构分类与新下盘的完整接法，不把该上盘重新注册当新宏动。
+
+### R940C：真实 C13 和独立面积 C10
+
+[四次整母线物理更新](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md)与[独立一次面积方向](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)均据实际 run/官档登记，分支不相加。前者独立η=.1313416707、κτ=1.059902304，仍未达到同g/曲率。下一源沿真实十三步作球面扭曲、全空间联络修正及整盘正材料图，持续保原物理峰。
