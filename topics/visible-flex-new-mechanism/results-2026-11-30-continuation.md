@@ -43,3 +43,9 @@
 
 - [R938 both ordered all-time PL distances](results/R938-both-ordered-all-time-distances-on-the-registered-rotating-PL-shell.md): adaptive true source-triangle and rational-yaw cells, convex target-face upper bounds, attained lower bounds, and exact coverage bookkeeping in both directions; no rotational symmetry of static polygons is assumed.
 - [Actual variable- and constant-amplitude Cartesian returns](notes/2026-11-30-r938-buffered-Cartesian-whole-steps-with-variable-and-constant-end-amplitudes.md): the old variable-amplitude run has zero whole-shell acceptances; five constant-amplitude proposals reduce measured quantities but retain a peak strain above 356. The new consumer reads the actual producer decision and uses its saved meshes directly.
+
+## R937：完整闭壳reach的短双法弦判据
+
+见 [完整证明](results/R937-short-double-normal-chords-and-a-complete-closed-shell-reach-test.md)。对紧致无边界C²曲面先排不同材料点重合，若全域主曲率绝对值≤1/r，则reach≥r等价于没有长度<2r的非零双法弦。证明从最小两序法球商导出双法弦；真实诱导路径上界U<πr可直接排短对。更强的全域曲率K≤1/r给U<[2π−2arcsin(Kr)]/K。有限选点、单动环和局部胞均不授整壳reach。
+
+对实际29+5=34形状启动区间六迹/受限Bernstein胞，而非迁移独立30形状记录。原主续在首NumPy布尔记录时失败，最小原生JSON修正保留原物理目标和全部有号约束。

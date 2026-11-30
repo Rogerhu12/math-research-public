@@ -19,7 +19,21 @@ from r937_release_the_two_cartesian_sides_in_material_arclength import TerminalO
 from r937_continue_real_contact_and_fold_with_time_eliminated import measure
 from r937_seek_and_certify_curvature_and_ordered_pairs_of_the_six_step_shape import TAU2,replay_curvature
 from r937_finite_normal_radius_descent_and_compensated_signed_pair_checks import sampled_limit
-from r937_repair_the_actual_bvp_contact_and_curvature import put,costs
+from r937_repair_the_actual_bvp_contact_and_curvature import costs
+
+
+def native_json(value):
+    # Preserve numerical observations and true/false verdicts in the public checkpoint.
+    if isinstance(value,np.generic):
+        return value.item()
+    if isinstance(value,np.ndarray):
+        return value.tolist()
+    raise TypeError(f'unsupported checkpoint value {type(value).__name__}')
+
+
+def save_state(path,state):
+    payload=json.dumps(state,separators=(',',':'),allow_nan=False,default=native_json)
+    tmp=path.with_suffix('.tmp');tmp.write_text(payload+'\n');tmp.replace(path)
 
 
 def receive(args,B,Z):
@@ -134,7 +148,7 @@ def run(a):
     obs,sweep,r,registered_checks=closed(S,C,observers);dense=[s.dense(S,r) for s in surveys];strict=strict_geometry(S,surveys,dense,six,fixed)
     st=dict(complete=False,fixed_material='original R937 eight-angle',base_steps=29,parents=parents,actual_spatial_parent=parent_name,
             other_chart_replayed=inherited,initial=old,initial_strict=strict,initial_registered_twojet=registered_checks,steps=[],accepted=[],continuous_metric=False,continuous_reach=False)
-    save=lambda:put(a.out/'summary.json',st)
+    save=lambda:save_state(a.out/'summary.json',st)
     def operand():
         np.savez(a.out/'current-chart-and-spatial-operand.npz',chart=C.q,two_bands=S.q[:6],broad=S.q[6:],chart_knots=B.x,spatial_knots=Z.x)
     save();operand();started=time.monotonic()
@@ -232,7 +246,7 @@ def run(a):
     except Exception as e:st['error']=type(e).__name__+': '+str(e);raise
     finally:
         save();print(json.dumps(dict(complete=st['complete'],error=st.get('error'),physical_parent=parent_name,accepted=st['accepted'],
-                                    final_measured=st.get('final_actual')),separators=(',',':')),flush=True)
+                                    final_measured=st.get('final_actual')),separators=(',',':'),allow_nan=False,default=native_json),flush=True)
 
 
 if __name__=='__main__':
