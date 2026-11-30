@@ -106,3 +106,8 @@
 - shared ascending-direct-local.yml 51c6cbbe、源e70e78c0、run46338101900/job141583044503继续实际零起点64跨加法自由。上一run46337454827确实逐字恢复c4b3，但11个近峰径行在受保护32基中只有2有效基，0新接受。新空间保留真实32底座，完整数值/有理消费者均付两项，1200真deBoor对照，并付冻结尾6真点来决定是否要继续解除尾空间限制。
 - shared strong-extra-position-smoke.yml 09a21ea9/trigger949a7384，run46339441887/job141587344694两独立真实fixture均成功；源7be8c99a。外支集限制H²和h12−h24向96的准确移植、完整材料图的7项Lie/法向算子与二jet投影都有实际数值。它们是算子夹具，尚不是原强场的后继；主生产46337706569仍在恢复/真实求解。未来whole_history2805a8bc只消费该实际终局的控制/SHA并重付选中自己几何，不重解已选LP。
 - 根直接读四个新完成job的literal双pull，并逐规则blob核无变，完整记录a700690c。最新02:12:56公开20785f22099284283594c5e57670aa171d1ef177、02:13:45私有db989e60be219cf9b5e8a19962f2a1c650b479e9；根按该私HEAD读QUEUE仍本会话进行中。下一实际双pull最迟03:12 UTC。H更新06466713（9991字节），open同步实际状态，不停在中间报告。
+
+2026-11-30 02:34 UTC｜Astra-visible-flex-3f95e8ce-20261129
+- 新独立shared toroidal-seven-grid.yml 84a5fbb7，trigger c168bc5acc066c0b18f2962975a71a6850662b02，实际run46341709794/job141594667036。冻结66b397原始两级输入、41ece2da原数值谱系、0bbb386e新七网/marked/完整材料Lie算子；先真实短fixture。旧stress只将唯一旧62ea入口谓词换成已知37adc/340e/92fc的精确三SHA，并保原historical=False与全部数值行，实际原文/谓词SHA记stdout；旧peak原6774门不改，末9085/cefb及四接受硬核。
+- 新物理6轮×16步、112候选热点，完整原六网加独立错位网每次进入谱极值交换，选中系数仍全部六原网/三积分/marked矩阵独立复验。新currentpoint直接消费9085完整组合位置的实际有向点；same_parent_goal逐核同g、reference、全部accepted父子链，只有真子峰低于此父真L才取其间目标。整体缓存消费者后，严格绑定同一final receipt/分区，仅续算几何未决子；代码0/1都必须有完整且状态一致的回执，最终不成功就保留失败。
+- root与recovery独审工作流数据依赖、严格身份及连续分区；没有新科学改良预报。原marked与全桥/上行64任务继续，未取消、未重跑已有完整证明。02:34根再次实际exec仍没有可用执行环境，继续根§8小文本API和真实CI。
