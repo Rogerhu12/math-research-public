@@ -26,5 +26,8 @@
   "separate_3cb0": 46341709794,
   "measure_policy": "Record all three physical integrals and two-rim marked energy on the actual final coefficient. Seven strict spectral decreases and the true geometric gates remain active.",
   "actual_comparisons": 221184,
-  "no_artifacts": true
+  "no_artifacts": true,
+  "requested": "2026-11-30 07:30:49 UTC",
+  "workflow": "de0b043318f196313358e32201be3a21118847e4",
+  "purpose": "Apply 3 real inlet-guarded full-Cartesian macro rounds to the exact 62ea/b33 or separately to 37adc/6774; strict same-parent point, full seven-grid recheck, directed composite enclosure."
 }
