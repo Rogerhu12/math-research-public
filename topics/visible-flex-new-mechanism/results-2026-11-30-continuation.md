@@ -643,3 +643,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [初折转全体横环的共同直径约束](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)及七源实际全XYZ侧墙后继：同新g，5真钟/88窗/20真实响应；精确几何限制不冒近g硬证。
 
 [弱弯1/4材料相位的完整横侧短路](results/R938-a-transverse-shortcut-for-the-quarter-phase-weakly-turned-band.md)：两原中央真标初距<.371/末弦>.943，每点≤.28修形仍不容近g；与y截止无关，已排受限输入不运行。
+
+整转平移的同一初形追加严格D0<.600（正余量测度控制全部弦），所以后继τ=.0600足够、δmat>.205、δE>.043；旧已启.066自然运行，非重换g或重付。
