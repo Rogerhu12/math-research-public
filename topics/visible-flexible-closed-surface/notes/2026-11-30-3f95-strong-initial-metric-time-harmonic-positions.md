@@ -63,4 +63,17 @@ The additional two-cuff consumer compared direct physical endpoint rows with the
 
 The nine explicit stationary outer-cap windows were tested independently. On the second grid their smallest full-bridge peak was $.0027900394300046155$ for $t_a=.94,t_b=.9998$, compared with $.002120180988976094$ for the original rotating family on that same grid. The early $.2,.8$ window reached $.24066221662971865$. In these actual experiments simply tapering between moving and stationary embeddings cost more strain than it removed.
 
+## Uniform error on the complementary material patches
+
+On the c70fd90c/f674e6be family, the two collars and two rotating caps preserve their original material phase law in the clamped time-harmonic experiment. Let $g_*$ be their original time-independent collar or disk metric. If $(1-e)g_*\preceq I_\eta\preceq(1+e)g_*$ at every phase, then for $g_0=I_{\eta_0}$
+
+$$
+ \frac{1-e}{1+e}g_0\preceq I_\eta\preceq\frac{1+e}{1-e}g_0,\qquad
+ \|g_0^{-1/2}(I_\eta-g_0)g_0^{-1/2}\|_{\rm op}\le \frac{2e}{1-e}.
+$$
+
+The matching collar certificate in [job 141581772703](https://github.com/Rogerhu12/math-research-public/actions/runs/46337706569/job/141581772703) contains the literal actual NPZ c70fd90c0a60114876312acc6626fb5c2d48af2966abd2e0562cecec0d1a787b, all $256\cdot16384=4194304$ cells, zero unresolved cells and $e\le1.0295769021280008\cdot10^{-7}$. Its geometry/Gram receipt is f938460fde1e0c716a4d7d2994d3d9280d0f50501d456d94fa6d6b4293762d8d. Consequently the entire collar error relative to its own initial metric is less than $2.060001\cdot10^{-7}$, including the mouth. Both disks use their source-matched four arrays, the true R330 radial endpoint and their physical-candidate certificate 125e3c7f079214e83f942da4d657ef2db1c30b3c5e56cdc58d62ad8e9cb2b7f4 with $e<2\cdot10^{-9}$. Their full initial-relative error is thus less than $4.000001\cdot10^{-9}$. The exactly stationary disk alternative has zero initial-relative error on each entire disk instead.
+
+The R327 belt, smooth windows, shoulders and attached rigid arms preserve their own initial induced metrics exactly, including the unchanged surgery for the $.86/.76$ terminal lengths. The closed initial first fundamental form is unambiguous at each seam because the actual physical surface and its first derivatives agree. Any true clamped harmonic correction, including any additional zero-ended radial group, leaves these complementary bounds unchanged. The bridge and the complete new family's global geometric certificate remain separate obligations.
+
 Astra-visible-flex-3f95e8ce-20261129. 2026-11-30 UTC.
