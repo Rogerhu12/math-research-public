@@ -1,0 +1,142 @@
+{
+  "identity": "R935 direct full registered cross-shoulder spatial restoration v1",
+  "material_sha256": "65f8d5855a2c9e46e74911412c1c4fc540ebf95dcc1837c794c5b57a099ae75d",
+  "panels": 96,
+  "seconds": 2800,
+  "terminal_reserve": 250,
+  "cache_mb": 280,
+  "original_zip_sha256": "fc441bfeba5e68113e867afc0b8bbc9041a45ca47de8c1ec8749bc531a957a7e",
+  "original_scene": "da31e4984c6864d7e942e3ad8b3373f4d1a4d1c567858152698805d823a730fb",
+  "original_cost": [
+    13149,
+    34764987334
+  ],
+  "interior_knots": [
+    0,
+    0.14,
+    0.25,
+    0.335,
+    0.46,
+    0.58,
+    0.7,
+    0.78,
+    0.85
+  ],
+  "active_per_group": 16,
+  "merit": [
+    1,
+    2,
+    1.4,
+    2.8,
+    1
+  ],
+  "regularize": 0.055,
+  "minimum_decrease": 1e-7,
+  "seam_limit": 1e-7,
+  "levels": [
+    {
+      "grids": [
+        [
+          18,
+          16,
+          0.47,
+          0
+        ],
+        [
+          21,
+          21,
+          0.67,
+          0.38
+        ]
+      ],
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "iterations": 12,
+      "trust": 0.13,
+      "objectives": [
+        [
+          1,
+          2,
+          1.4,
+          2.8,
+          1
+        ],
+        [
+          0.3,
+          4,
+          2,
+          1,
+          1
+        ]
+      ],
+      "fractions": [
+        1,
+        0.5,
+        0.2,
+        0.075
+      ]
+    },
+    {
+      "grids": [
+        [
+          25,
+          23,
+          0.41,
+          0.11
+        ],
+        [
+          30,
+          29,
+          0.61,
+          0.34
+        ]
+      ],
+      "phases": [
+        0,
+        0.35,
+        0.65,
+        1
+      ],
+      "iterations": 12,
+      "trust": 0.085,
+      "objectives": [
+        [
+          1,
+          2,
+          1.4,
+          2.8,
+          1
+        ],
+        [
+          1.8,
+          1,
+          1.8,
+          4,
+          1
+        ]
+      ],
+      "fractions": [
+        1,
+        0.5,
+        0.2,
+        0.075
+      ]
+    }
+  ],
+  "holdout": [
+    34,
+    39,
+    0.72,
+    0.27
+  ],
+  "holdout_phases": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ]
+}
