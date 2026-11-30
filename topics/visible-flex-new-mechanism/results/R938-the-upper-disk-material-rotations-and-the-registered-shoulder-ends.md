@@ -1,0 +1,20 @@
+# The material rotation of the upper hard disk and the shoulder's two end frames
+
+[R853 already gives the rotation-conjugate Enneper material family and all its same-disk normal pairs](R853-exact-midpoint-chords-and-all-core-normal-ball-pairs-for-Enneper-disks.md). Its relative angle can now be used independently of the continuously bending lower disk. Use the scale-four upper patch of the [complete bending sphere](R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md) with hard radius $E=.505$. Allow the upper material to move by an intrinsic isometry of this disk as well as a rigid motion in space. This introduces a relative angle in the shoulder boundary data. It keeps the full marked lower disk and the selected initial metric.
+
+In complex horizontal coordinates the upper map is
+$$
+ A(r,p)=(r e^{ip}-r^3 e^{-3ip}/48,\ r^2\cos(2p)/4).
+$$
+Its metric is $(1+r^2/16)^2(dr^2+r^2dp^2)$. With the sign convention $\alpha=-\delta$ in R853, the scaled field at time $t$ has that same tensor on the entire upper disk for any real $\delta(t)$:
+$$
+ A_\delta(r,p)=Q_z(-\delta)A(r,p+\delta)
+  =(r e^{ip}-r^3 e^{-3ip-4i\delta}/48,\ r^2\cos(2p+2\delta)/4).
+$$
+One can then apply any physical rigid pose $(Q(t),b(t))$ to $A_\delta$. At time zero use $\delta(0)=0,\ Q(0)=I,\ b(0)=0$. The angles $p$ remain the original fixed labels in all tensor comparisons. In particular $A_{\pi/2}(E,0)$ has the original horizontal position, while its height is below its original height by $E^2/2>.1275$. The material point can pay a necessary displacement even when the full upper disk merely acquires a new yaw as an unlabelled point set.
+
+This additional parameter exhausts the connected intrinsic re-registrations of the given hard disk. Its Gaussian curvature $-4/[16(1+r^2/16)^4]$ is strictly increasing as a function of $r>0$. Any intrinsic self-isometry fixes the radial coordinate. At each $r>0$ preservation of the angular line element forces $p\mapsto\pm p+\delta(r)$, and the vanishing mixed metric entry forces $\delta'(r)=0$. The sign in the identity component is positive. This statement concerns self-isometries of this particular disk; a general isometric immersion of a negative-curvature metric need not have its same image.
+
+On an upper neighborhood use the same substitution on the mother's full top-taper position. Continue into the original registered shoulder by adding this position difference times a radial cutoff whose value is one on the upper hard disk and whose first and second derivatives vanish at both cut endpoints. The quintic or septic choice can be made constant on a short open outer extension if an unchanged taper germ is required. A further rigid-pose correction equal to the full motion on the disk and flat to second order at the lower cut gives a single Cartesian world. Differentiating that position computes the upper endpoint, its two tangent vectors and the three second material derivatives. The angular boundary derivative includes the phase in both harmonics. All six original lower-disk traces are preserved. Because $\delta(0)=0$ and the initial pose is the identity, the complete initial metric, including the marked held area, is unchanged.
+
+The set of all upper points and normals after reassignment is precisely the original pair set rotated about the vertical by $-\delta$ and moved by $(Q,b)$. The vertical position and normal estimates in [the two-disk clearance result](R938-upper-cap-motions-that-clear-both-whole-hard-disks.md) therefore hold for every $\delta$, at every time and for all labels of both disks, under either of its two stated pose conditions. The marked disk's macro witness against the entire initial sphere likewise stays fixed. Intermediate phases of a binary Hermite model have the same rounding qualification as in that result. Neither the local taper's tensor nor its contacts with the rest of the spherical shoulder follow from this exact disk formula. They must be assessed from the new $A_\delta$ and the continued shoulder together.
