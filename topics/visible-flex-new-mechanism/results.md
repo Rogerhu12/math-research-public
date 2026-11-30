@@ -613,3 +613,7 @@
 ### R937：所有lift端点类的精确距离及同一登记整数
 
 [完整公式与共同Dehn整数](results/R937-exact-lifted-rim-distances-and-a-common-registration-winding.md)用单位闭一形式给每个lift的精确材料内距，并复用原Clairaut记录对全部真实路径交同一个整数区间。[当前28的两个真实混合切曲率反例及容量返回](notes/2026-11-30-r937-two-curvature-points-and-the-full-capacity-return.md)记录46346047803严格r_h²κ_n²>1、两坏对真U<r_h，和46346047653两FE有号导通过但0接受。前次内距仅数值分段失败/0长度，新完整有理cut与共同整数核随源实际接续；有限FE低模数不冒严格排除。
+
+### R935：新宽肩的真实11步、完整绕帽路径与整纬圈改形
+
+[实际返回及同目标续接](notes/2026-11-30-r935-eleven-actual-broad-shoulder-steps-and-fixed-target-continuation.md)记录46345534930的固定5c34bc48…材料、11空间步、三网误差和仍失败的完整宏观门。[两硬圈及所有帽部绕行](results/R935-two-hard-rims-and-all-cap-detours-on-the-broad-shoulder.md)将硬弦必要下界扩至完整闭材料路径；[有限整纬圈姿态及横向速度](results/R935-whole-latitude-motion-and-transverse-speed-on-the-broad-shoulder.md)给保持G的真实SE3六迹、Schur/剪切变分。恢复11实场的全壳后继随源参数启动，保持同g，不继承旧采样几何为连续证。
