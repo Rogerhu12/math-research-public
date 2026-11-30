@@ -311,3 +311,7 @@
 ### R938：真实外域见证位置与完整连接带
 
 [四个实际候选及新域成本](notes/2026-11-30-r938-four-exterior-witness-locations-with-a-compatible-inner-center.md)和[正面积平面材料窗](results/R938-a-flat-material-sector-at-a-hard-ball-witness-location.md)已接到702末态的真实完整空间求解。保硬端、加密短径层并实测全壳；名义D与局部精确均不替代整族资格。
+
+### R940B：真实两步与完整法圈通量
+
+[两空间步实际返回](notes/R940B-released-cap-and-adjacent-ring-physical-transport-actual-return.md)把六网η降.325506但未完成；[Gauss像矢量面积与正径图变分](results/R940B-vector-area-of-the-normal-circles-on-the-fixed-central-sleeve.md)给同g全袖<.04的精确条件。新实际包从这份末态联合正图与完整空间场，独立记录图/形接受和全代价。

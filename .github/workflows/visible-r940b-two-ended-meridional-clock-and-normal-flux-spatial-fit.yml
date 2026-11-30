@@ -1,0 +1,56 @@
+name: R940B registered meridians and coupled spatial normal-area corrections on the true two-step shell
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_two_ended_positive_meridional_arclength_registration.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_cartesian_integral_of_true_polar_gradient_after_meridian_alignment.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_measured_vector_area_and_its_true_Cartesian_spatial_derivative.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_true_meridional_clock_and_integrated_polar_spatial_repair.py'
+      - '.github/workflows/visible-r940b-two-ended-meridional-clock-and-normal-flux-spatial-fit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the actual released cap and accepted transverse field
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-parent-frenet"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15379171938/zip" -o "$p/parent.zip"
+          echo 'b47e1816688d77253c6e36ec3796a914b6e803535d8c85b8a4795c0dedff6114  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Fit the positive radial clock and true Cartesian spectral and vector-area changes
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_true_meridional_clock_and_integrated_polar_spatial_repair.py "$RUNNER_TEMP/r940b-parent-frenet" "$RUNNER_TEMP/r940b-meridional-area" --run 46421225413 --artifact 15379171938
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-true-meridians-vector-area-and-Cartesian-polar-state
+          path: ${{ runner.temp }}/r940b-meridional-area
+          if-no-files-found: warn
+          retention-days: 7
