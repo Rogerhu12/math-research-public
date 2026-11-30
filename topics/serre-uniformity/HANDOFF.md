@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：10ffcd40f6bcc812420dfe84ac8eb24fc01e3e63**（2026-11-30 23:53:59 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：02b1c45195532b41bcbb5fa14b7c6f85679e6744**（2026-11-30 23:59:51 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:50复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108760835字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
@@ -30,6 +30,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1624](results/R1624-original-two-cusp-bias-summation-and-Jacobi-rational-solution.md)同一H⁻³三极的普通矩y_i给全段三对角分部，两个负下标补项和两自由槽的三个上漏项全保。真实两尖消元后的原P2残差为(6)，未预判非零。实际Jacobi有理解Z₀满足LZ₀=D⁻¹−K，精确C²补偿及R_c差商把全低窗降为同一简单极和两初值；裸W₀不代wW₀的原母，P3全部约束仍在。
+
 [R1621](results/R1621-original-full-H-inverse-cube-two-sided-Frobenius-and-one-parameter-tail.md)原M=[Hr]≤a的全P3等价R/D在k+2…a槽全零，实际d₂行排χ0。真三极给双侧Frob换位；M=XP(1+λB)/P₀−BJ_-U/2唯一、degU≤2N，两个补项全部原标记零。P3遂等价z_(a−1−i)=z_(a−1)g_i的k槽尾；指定母尾为单位且逆式(10)明确。原P2是同U的(11)，全H⁻³低段经整Y(12)化简单极；仍待原两尖偏置的指定失配。
 
 R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母范数零支、P2全部幂基行及原偏置仍须同时满足；R1621未替这些指定失配。R1575–89两尖唯一输入/第32槽、r₀、7019及全低forcing均保逐字前态。R1565九素探针已DONE，不重跑扩扫。
@@ -52,4 +54,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1沿R1621同U的完整P3一参数尾与P2短式，实用全H⁻³和原两尖求指定端差；R1612/1609及母范数零支不删。global沿R1611普通单射和R1622整cusp参考，继续原完整收缩/Hecke轨与PP对偶的有源比较；R1608总式及whole V_M/I的高Γ、actual偏置、全部CM/接口/inactive不删。O2沿R1620实际η及全Selmer对偶行求指定局部值，兼用R1619伴随点、R1618四差及R1613原CT/四提升；不以奇异类存在或稀疏界排空。所有原p进零保留。Actions真实pull23:52:06，已读回执及两README空差异。原本地恢复即合并；O0–O6全OPEN持续。
+O1沿R1621完整P3尾及R1624真实两尖/P2残差(6)，继续证明同一全H⁻³偏置的指定失配；R1612/1609及母范数零支不删。global沿R1611普通单射和R1622整cusp参考，继续原完整收缩/Hecke轨与PP对偶的有源比较；R1608总式及whole V_M/I的高Γ、actual偏置、全部CM/接口/inactive不删。O2沿R1620实际η及全Selmer对偶行求指定局部值，兼用R1619伴随点、R1618四差及R1613原CT/四提升；不以奇异类存在或稀疏界排空。所有原p进零保留。Actions真实pull23:52:06，已读回执及两README空差异。原本地恢复即合并；O0–O6全OPEN持续。
