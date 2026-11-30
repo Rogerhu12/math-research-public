@@ -425,3 +425,7 @@ B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，�
 ### 全球平方距与凸厚度
 
 [平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)已补：引原R352/R356，非零Gauss–Codazzi缺陷、S²平坦秩3连接/曲率1球面q给全局真重建；固定g上的凸b>r/双主曲率门结合星心定理才授reach。近解沿真相容整圈重建的角导误有积分界；C5原实体框不自动为原g相容圈，实际b²与实体支持分记。
+
+### R935物理半径、二阶方向与完整回收
+
+[半径二jet消元](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J=Hess r+r(K_g−det_k Hess r)k须有k单位零方向；还须两真实闭形式/周期/端迹及主曲率盒。任意r(p)在整圈非零K带上精确不可能，仅限该径类；全二维r和三维场仍开，无1e−6定量排除。
