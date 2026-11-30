@@ -85,3 +85,7 @@ F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394ed
 [完整真实故障/费用note](notes/2026-11-30-r935-first-C42-curvature-measure-fit-stopped-at-the-spatial-cache-key.md)：run46377229438/job141707502958于07:57:14失败；正确恢复C42后，原aid=[dtype,shape list,SHA]嵌入Python键而不可hash。0完整proposal回放、0接受，14853新调用/180182070733独占ns，官档15357226598/4437B/SHA8517f230bf63b8f17affeb8e3fbb4197845ab42569d233dcf2a7cbb77ee3c469。原异常status为null真实保留，不冒科学正常结束。
 
 4件修复仅对该完整实身份用原raw规范JSON bytes作缓存键，grid/两target/derivative仍在键中；未料异常记录类型/消息并重抛。所有原g/物理门/前驱不改，重新建真实C42中心所需量如实计新费。E与接下来的整圈Cauchy输入各按真实父态独立。
+
+## 2026-11-30｜R935闭圈Cauchy数据
+
+完整证明直接入results：从目标正定双坐标g、真实整圈C及连接ω构造两支余法向e±，再取V=bT+νe与唯一混迹V′，用Gauss给法向二阶项和材料协变加速度，得到同时满足圈上三Gram及其一阶径导的六迹。严格分支间隙内可作实际局部C²延拓；没有声称邻带等距、跨圈可积性或整壳几何已解。此为符号推导，无新数值费用；下一G拟合真完整圈与共享空间带。

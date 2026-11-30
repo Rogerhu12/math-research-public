@@ -49,3 +49,5 @@ R875/R882/R886/R899/R905、R927完整中央/trim传播、R915完整R910高度指
 公开Actions继续实际科学计算；保脚本、参数、run、SHA和简要真实结果，不提交可重算证书/整日志，也不上传Release。必要临时checkpoint只保继续所需；重建明确新计费，未知旧费用不补零。五次Actions外JS算术来源披露仍有效，后来的正式90/676是独立正式结果。每条新结论实际终端推送；每次pull核README差异并记commit，至少每小时；私QUEUE保持进行中，非快进即时rebase重推。按根README12停止审查/归档前置，把时间用于解上述完整数学任务。
 
 已完成的历次接受、失败、证明与官档均在log、notes和results两个索引保留；open只列仍须完成的当前任务。本次只更新本页当前状态，不新增历史归档。
+
+R935闭圈Cauchy数据已解：两支余法向由真实闭圈和目标连接确定，混迹必须为同一V′，法向加速度由Gauss决定，完整证明见 results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md。下一实际空间带须同时拟合这些圈数据与共享Cartesian场、原三Gram和全部几何条件；圈条件不充当整带解。
