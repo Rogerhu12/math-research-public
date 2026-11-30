@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-h-zero-actual-C52-cover-3941-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-c-zero-whole-eight-S8-FIRST-3942-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；[3941 h0全12 ordinary C52](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md)2.019s/0：实际所有原源/DEN先成，ND/Ev fixed gcd1后清全部x分母Dx71，剥同S付19，余C52/35项/SHA69f552dc；普通目标Uacc Kpaid C52，h0仍开，全部未知厚度保。新全字段静备；3938 c0全4×2、3940 ξ0两曲线、e2有限位置/全trace续。
+1. rankH4余211/1⁴；[3942一般u0/c0全4×2 FIRST](notes/r150_three_neighbor_u_c_zero_whole_eight_dimensional_support_eight_first_8542-input.md)全12真源/96普通列/两常数首一桥/S⁸同目标，QQ(β)仅临时求解，全实际DEN与未知β纤维返，0预跑唯一120s待实。3941 h0C52新全字段备；3940 ξ0两曲线/e2有限位置全trace续，冻尾保索引。
 2. rankH5六余分拆保；[3934全单位4+1整p0闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)P0/P1/P2/P3/N0/E0六真源给显示10Ax单位，所有f误差/三角幂差及A条件逆有限清回；合3931整q0后p/q均可用。一般4+1余完整原式及其余五分拆续，未称整层空。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

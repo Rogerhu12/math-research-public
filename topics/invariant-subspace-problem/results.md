@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **FIRST登记／一般u0/c0整个首一4×2、十二源九十六普通列与固定S⁸** — [r150_three_neighbor_u_c_zero_whole_eight_dimensional_support_eight_first_8542-input.md](notes/r150_three_neighbor_u_c_zero_whole_eight_dimensional_support_eight_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_c_zero_whole_eight_dimensional_support_eight_first_8542.py)：原D组合先唯一恢复z0，真实PD/24和−Ew/(12z0)各用index2/6完整12标签；全四点/同m/12NUM-DEN先成，全96列逐项实际乘回后构造同七真支持S⁸。单次全96固定QQ(β)扫描、清实际β解分母与全部原DEN，以有限普通DAG返全12；未知参数头全保。源159427ee/40951B/SHA677d5dd1，输入3f6f6334/16037B/SHAf16bdd3d，0预跑。
+
 - **实际返回／h0全十二真来源的普通必要C52覆盖，未闭整面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md)及[实际元数据](notes/2026-11-30-u-h-zero-two-parameter-twelve-source-first-actual-8542-metadata.json)：run46353937249/job141633529229/1，2.019327907s/0/RSS49624；0.9632s全12真实源/同m/DEN先成，1.0664s14真支持桥回。固定ND→Ev在1.8553s得gcd1；1.8679s实际清Dx71/54项/SHA7cda84d7，12普通返回以U3U5正乘，剥已付纯x19保C52/35项/SHA69f552dc。1.9337s FINAL未闭，28节点/4规DAG71790057；无factor/字段/重启，所有未知x零纤维和重数保。
 
 - **纯证明／ξ0剩余缺图精确CRT两条完整一参数原曲线** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md)：3939前已刊3929关闭的ε+ξ0和ε−y0是重叠开图范围；精确缺图v+=0给t=2/D及ρ1=D/2、ρ2=4/D²−D/2，差Fc/D²已付，普通Qρ误差显示并给全厚度CRT。原完整四元权、Gram、十五来源+ξ/J0及同一点七值/17DAG保；每个分量支持只由实际旧单位像与有限差商付款，不冒称全局单位。若两个分量普通闭，以有限幂接旧开图再真实块交换；当前未执行/未称全ξ0空。f840c2ea/12776B/SHA2d9149d6，0程序。
