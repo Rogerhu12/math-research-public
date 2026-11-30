@@ -203,10 +203,19 @@ def main():
     if max(original_seams)>3e-11:raise ArithmeticError(('free-band seams',original_seams))
     fds=[]
     for j in (0,2,3,5):
-        t=np.array([.16,.41,.73]);u=np.array([.16,1.22,2.4]);h=1.1e-5
-        x=f.six(j,t,u,.18);rr=(f.six(j,t+h,u,.18)-f.six(j,t-h,u,.18))/(2*h)
-        au=(f.six(j,t,u+h,.18)-f.six(j,t,u-h,.18))/(2*h)
-        fds.append(max(np.max(abs(rr[:3]-x[[1,3,4]])),np.max(abs(au[:3]-x[[2,4,5]]))))
+        t=np.array([.16,.41,.73]);u=np.array([.16,1.22,2.4])
+        x=f.six(j,t,u,.18)
+        def central(h):
+            rr=(f.six(j,t+h,u,.18)-f.six(j,t-h,u,.18))/(2*h)
+            au=(f.six(j,t,u+h,.18)-f.six(j,t,u-h,.18))/(2*h)
+            return np.stack([rr[:3],au[:3]])
+        d1=central(.00064);d2=central(.00032);d3=central(.00016)
+        first=(4*d2-d1)/3;second=(4*d3-d2)/3
+        actual=np.stack([x[[1,3,4]],x[[2,4,5]]])
+        err1=float(np.max(abs(first-actual)));err2=float(np.max(abs(second-actual)))
+        print(json.dumps(dict(stage='two-rim-six-jet-convergence',chart=j,
+                   first_error=err1,second_error=err2,between=float(np.max(abs(first-second))))),flush=True)
+        fds.append(max(err1,err2))
     if max(fds)>2e-5:raise ArithmeticError(('composed six-jets',fds))
     print(json.dumps(dict(stage='real-two-rim-fixture',physical=f.physical_id,fd=fds,seams=original_seams)),flush=True)
     files=[o.out/s for s in ('outer.npz','inner.npz')]
