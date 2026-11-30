@@ -166,4 +166,4 @@ root于2026-11-30T17:36:52.380182+00:00在公共Actions临时partial sparse clon
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 5278534f21fe05bea14040c5033f065b702851aa
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 2192d382698be2e98c24fc2a9f4b6d1545c26a04
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull e64c8e90c416c75cbff2934fa18fe1e03e80b2e1
-<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 2f1214c90b1438a9ae359eec88f80d20f3f63d96
+<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 07206b41a1ba05f31383b11769c75036cccccd76
