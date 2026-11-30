@@ -24,6 +24,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1590](results/R1590-original-reference-projective-nine-field-and-oriented-Frey-cube-classes.md)原固定PA[9]/H精确为H(∛U₀)：Steinberg/AS给三处导子9及实际Art方向，Serre–Tate与真复格Weil配对锁P_A=K₀κ(U₀)。因此原PF[9]自身就是三根z₀U₀^(−a₀−1),z₁,z₂，联合参考再添U₀；真度数27/81。a₀=−1及所有原p位零保留，未以这些域存在排原Z。
+
 [R1588](results/R1588-original-fixed-halfpoint-cube-roots-and-marked-ninth-cyclotomic-direction.md)原U₁/U₂给显式整立方根，U₀在D₃深1/2故唯一非零立方线。原Li类变为−zi加a₀U₀；原a₀有三处首位读取，允许零。固定Δ_R类准确为ζ，域为H(μ₉)；交比与真Weil方向独锁−αs=1，所有实际Z位的Frob为(ℓ^f−1)/3。全负k1时同一原zi当地满二维，未排所有支。
 
 [R1585](results/R1585-original-signed-denominator-three-adic-depth-and-marked-cubic-Frobenius.md)原两ψ值与三处真好盘偶导数给Z_*=(Z/3)Z、k=v₃(p+1)时v₃(Z_*−1)=k且首位为−(p+1)/3ᵏ。全负同一实际ℓ满足v₃(mℓ)+v₃(ℓ+1)≤k；其H_w原F射影模3^(k+2)已非交换。k1时原三个L_i当地张满二维，固定Δ_R非立方；高k低模九全零保留，未排全负。

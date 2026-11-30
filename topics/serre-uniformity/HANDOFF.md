@@ -4,23 +4,25 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：b942c746e16c95205c8cc7667450399ca19b9a46**（2026-11-30 20:22:12 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
+**公开两README已读提交：81a092f157b0d7ea8660a8447a9eaf32d6be673f**（2026-11-30 20:28:03 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
 
 执行环境：19:09终端恢复但旧clone及临时状态已消失；同路径重新blob:none部分clone、sparse本题/工作流，恢复CLI。root独占main、代理交blob；PAT只CLI临时credential helper、不入文件；拒绝即pull --rebase、查两README再推。数学仅公开Actions，本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-full-Euler-Bezout-kernel.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-oriented-reference-nine-field.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1590](results/R1590-original-reference-projective-nine-field-and-oriented-Frey-cube-classes.md)原固定PA[9]/H精确为H(∛U₀)：Steinberg/AS给三处导子9及实际Art方向，Serre–Tate与真复格Weil配对锁P_A=K₀κ(U₀)。因此原PF[9]自身就是三根z₀U₀^(−a₀−1),z₁,z₂，联合参考再添U₀；真度数27/81。a₀=−1及所有原p位零保留，未以这些域存在排原Z。
+
 [R1588](results/R1588-original-fixed-halfpoint-cube-roots-and-marked-ninth-cyclotomic-direction.md)原U₁/U₂给显式整立方根，U₀在D₃深1/2故唯一非零立方线。原Li类变为−zi加a₀U₀；原a₀有三处首位读取，允许零。固定Δ_R类准确为ζ，域为H(μ₉)；交比与真Weil方向独锁−αs=1，所有实际Z位的Frob为(ℓ^f−1)/3。全负k1时同一原zi当地满二维，未排所有支。
 
 [R1585](results/R1585-original-signed-denominator-three-adic-depth-and-marked-cubic-Frobenius.md)原两ψ值与三处真好盘偶导数给Z_*=(Z/3)Z、k=v₃(p+1)时v₃(Z_*−1)=k且首位为−(p+1)/3ᵏ。全负同一实际ℓ满足v₃(mℓ)+v₃(ℓ+1)≤k；其H_w原F射影模3^(k+2)已非交换。k1时原三个L_i当地张满二维，固定Δ_R非立方；高k低模九全零保留，未排全负。
 
-[R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
+R1582完整原模九差C|GH=ΣKiκ(Li)，Li=zi^pUi^ai；四尖和[-p]未歧消去锁原单位，3位全cube，小好非标量同迹全cube，标量位保真det二次行。三类独立，所有固定mark与零支见open/原文。
 
-R1581以真整T₃同构提升原指定mark，三处Θ全平凡、d处无三惯性，Norm condΘ=R₃²。原负位𝔷侧二次惰、Ξ侧裂，指定S=O度一位Θ(Fr)=ζ₃^(−(ℓ+1)/3)，标记与完整证明见open/原文。
+R1581真整T₃提升原mark；Θ三处平凡、Norm condΘ=R₃²。负ℓ的𝔷侧惰/Ξ侧裂、ΘFrob方向及全证明保open/原文。
 
 R1572/74/78/79的同Z双Selmer、Brauer掩码及真Hecke角色保open/前态：R₂/R₃各≫p^(256/103−η)，导子Norm≈Rj²、全部Z坏位误差及固定square/cube有限均付；不假支持交集，不假p进非零，仍与logZ=O(p)相容。
 
@@ -63,4 +65,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1580唯一真线和R1583完整二进式推进：R1587已付固定十Euler逆/真实截尾，R1589完整CD核/谱逆已付、继续非零χ的全前缀与P2，须保原r₀、B1及P2，不把核非零当和非零。global的R1586造actual E-exact参考，另核原FP.10的共同normal与每个p因子；裸reader不得冒称整个Xᵖ项。O2从R1588唯一U₀类继续：R1590真CM模九域与固定矩阵方向待独核，a₀=−1及全部标量零保留。R1578/79下界、Ξ互反抵消不代排除。最后实际pull20:22:12，下次一小时内；O0–O6全OPEN持续。
+O1从R1580唯一真线和R1583完整二进式推进：R1587已付固定十Euler逆/真实截尾，R1589完整CD核/谱逆已付、继续非零χ的全前缀与P2，须保原r₀、B1及P2，不把核非零当和非零。global的R1586造actual E-exact参考，另核原FP.10的共同normal与每个p因子；裸reader不得冒称整个Xᵖ项。O2从R1588唯一U₀类继续：R1590真CM模九域与固定矩阵方向已付，R1591同q17关k1已独核待推，a₀=−1及全部标量零保留。R1578/79下界、Ξ互反抵消不代排除。最后实际pull20:28:03，下次一小时内；O0–O6全OPEN持续。
