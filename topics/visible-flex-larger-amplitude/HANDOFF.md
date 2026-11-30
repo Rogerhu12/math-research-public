@@ -110,5 +110,5 @@ root于2026-11-30T13:58:17.040225+00:00在公共Actions临时partial sparse clon
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull b80e2c29443822473e94215554e77ec3b0b3c6b2
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull bee90db5019c733b602e00aab5ca9aa88fcbd8b9
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull dab8fedeb0bc430a1bf8489c7dac6c55e3187f1a
-<!--run149-r1180-full-signed-tube-interval-->149 [实测](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json) 双README真pull 6a03093c0b23676680ebc441e2013045ee99f68e
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull d3043f808a8cb910bf605b16482d0fd4905efe31
+<!--run149-r1180-full-signed-tube-interval-->149 [实测](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json) 双README真pull 60d476e0a8a07c88cb45e859c2c7c912f091b751
