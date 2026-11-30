@@ -1,6 +1,6 @@
 # 交接：新 reach/D≥.1 下的真实闭曲面求解
 
-**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。正式到R394，下一R395。root管H/open/log/results，代理管独有源/notes。持续至全部完成，不等用户续令。
+**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。正式到R395，下一R396。root管H/open/log/results，代理管独有源/notes。持续至全部完成，不等用户续令。
 
 完成标准：连通闭C²、C²连续且全时嵌入；固定有内H、diamH/D≥.2；完整像held/D≥.05、含反射δE>0；全时reach/D≥.1；同一完整g全部归一E/F/G全域全相≤1e−6；固定几何/度量/时间真实精化到容差；多真STL各<5MB。D为完整初像直径。作者11月30日把reach/D由.03提高至.1；所有原长臂/短臂输入只为中间结果，不再为它们开无止境微下降生产。
 
@@ -20,6 +20,8 @@ root同旧g的整盘真实Cartesian XYZ先在7b6图接受3107→86fb两场，三
 
 **[R394空间两准确袖](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)**：同一完整g三次直接父子严格改善，末全域U<.108，自己reach/D>.102384、held/D>.05114379、H/D>.20472、含反射δE/D>.00595。任意保纬线图误差>.012；对这个固定pulse实际终像，任意二维重标也>.000375（严格负K圆盘面积比较），必须改真肩像。恢复代理继续真正新XYZ与原R262。
 
+**[R395单外壁全部相位](results/R395-single-outer-wall-all-phase-thick-held-family.md)**：ε1/400、外射击真根[-.3883029695,-.3883029692]，全静内壁+两真开平环，四异Hölder标记给含反射δE>0。3148800闭格+静记号全付reach≥.370,D<3.688972,held>.1981264，归一>.1002989/.0537077，完整同g U<.018918。固定g新CI46409946881/job141817954995的真实16/32/64分别ea24/245c/9f8b99b9，末三网峰.00298827925；仅父体连续证已完，子体全证与真加密继续。short另设计完整角均值新g，冻结前不混原链。
+
 ## 2. 接近结束的旧记录与明确的R262恢复
 
 R387/R388/R389已完整入results及前H，各真实严格下降和自己的旧r.115证保留，但都不满足新.1D。旧Q run46382825596/job141725779313仅收原终录，不重复。R369谱带同a3da七网末.000910775尚非完整连续证；35父/c218等原旧厚度输入不开新无止境微下降。
@@ -32,7 +34,7 @@ R387/R388/R389已完整入results及前H，各真实严格下降和自己的旧r
 
 最新根直接读的双partial/sparse clone+literal pull：**11:22:24 UTC public462f4d59695b09ec9f95647ed8b6d633188703ff，private2cd49ee5fb9619f0dc4dda3ece13c6109f3deb4f**；该轮两仓pull均正常退出，三README逐blob核不变；随后的第五次push遇远端同时更新的ref锁竞争退出。精确私QUEUE仍本会话进行中。下次最迟**12:22 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
-11:28 UTC执行环境不可用，根按§8仅通过集成保全小文本。最后失败push已上传的aa61a3f14801f3351f61663ab4e943bf55567b25对象仍可读，保留其历史为合并第二亲；首亲始终取新main且只快速前进。集成最新读取2026-11-30 11:39:34 UTC public 61c24f586b8cdba17f9eb18ca099cc67cec51450、private b3197855fa1d662cd6cf3e0d61f106490880b1c0，三规则blob不变、QUEUE本会话进行中；这不冒充literal pull。终端恢复后立即正常pull --rebase并复核。R394空间袖已正式登记；R395新单外壁全相厚族完整证已入notes，16/32/64实际同g末采样.00298828，后继自己的全域证继续。
+11:28 UTC执行环境不可用，根按§8仅通过集成保全小文本。最后失败push已上传的aa61a3f14801f3351f61663ab4e943bf55567b25对象仍可读，保留其历史为合并第二亲；首亲始终取新main且只快速前进。集成最新读取2026-11-30 11:40:23 UTC public a89ed8bd12e11d21259c3e1846f1df1f17a8366d、private 08bca5a57377712667f17eb70e6bf21d560d6fd5，三规则blob不变、QUEUE本会话进行中；这不冒充literal pull。终端恢复后立即正常pull --rebase并复核。R394空间袖已正式登记；R395新单外壁全相厚族已正式登记，16/32/64实际同g末采样.00298828，后继自己的全域证继续。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异；先pull再推，非快进立刻pull --rebase再推至成功。令牌只瞬时命令。H<10KB、md<100KB、topic<200MB，不写根LOG；§15可再生数组/mesh/完整证/Actions输出不入Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存回执已7ac1c25c删除。新代理遵§16。继续实际任务。
 
