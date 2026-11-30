@@ -20,7 +20,7 @@ def mod(k):
 B=mod("3f95_strong_terminal_mean_position")
 if B.digest(B.__file__)!="830a8a7a8740bff3f8f766cf79e18fdd4afa4ff4c54def64332927d5ffd4e213":raise ValueError("Unknown actual fixed metric and native endpoint evaluator")
 ALL=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
-PARTS=(.72,.8,.85,.88,.9,.94,.96,.98,.99,.995,.999)
+PARTS=(.72,.8,.85,.88,.9,.94,.95,.96,.98,.99,.995,.999)
 TAU=2*np.pi
 
 
