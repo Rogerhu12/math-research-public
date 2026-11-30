@@ -1,9 +1,9 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_commit": "9325f0563c7193430c038175ebf45067763282dd",
-  "workflow_commit": "370202d1172618ae57b4dc6271a642436d8b4fc6",
-  "purpose": "Run the corrected real four-group geometry/Gram fixture, full marked Jacobian, frozen reference and all signed-integral knot partitions; preceding actual failure exposed interval rounding function name shadowing.",
-  "previous_actual_fixture_run": 46337017952,
-  "production_not_yet_run": true,
+  "source": "7be8c99ac634efa257189b8427cb70dc0ea68c2d",
+  "workflow": "09a21ea94a0ba77efb74865f25788d44383f8700",
+  "purpose": "Run two independent actual-operator fixtures: exterior principal Riesz block with exact 12/24-to-96 transfer, and complete Lie/normal strain with chart Hessian, inverse marking and full-circle physical projection. This does not regenerate a production field.",
+  "independent_results_preserve_failures": true,
+  "actual_main_run_unchanged": 46337706569,
   "no_artifacts": true
 }
