@@ -631,3 +631,5 @@ H31从真实57收紧三网共同阈值：scripts/r935_tighten_both_finite_tangen
 H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材料矩，真实三维sigma成员各自全体测；源scripts/r935_replay_physical_fields_from_the_joint_material_and_metric_moment_problem.py，数学沿共享Gram§4。
 
 [B11锚首尝试真实失败及两点合法后继](notes/2026-11-30-r940b11-first-material-anchor-attempt-and-two-site-recovery.md)：0新/47255416893ns，不要求无关第三点，完整8段必要重建另计。
+
+[新厚转带完整闭族：全时reach≥.102、D<.993、δmat>.313、δE>.10](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)：三几何条件同体严格证明；新初g明确，母族应变>1.1，仍欠全部同g。

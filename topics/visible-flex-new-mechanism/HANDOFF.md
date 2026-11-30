@@ -50,6 +50,8 @@ C19官档15411233184；两个零增后继/全部旧有序肩峰沿open，五源�
 
 单谐/固定生成元、固定单Cartesian材料坐标的精确刚性及定性正隙已刊[结果索引](results-2026-11-30-continuation.md)；无1e−6数值，未排当前非交换/高谐波/全XYZ。
 
+[新厚转带闭族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)另选固定初g，L=.78/r=.212/R=.105/σ=2⁻³⁰/a0=.03，同族严格D<.993、全时reach≥.102、δmat>.313、δE>.10；母形应变>1.1，尚须完整同g修形，未完成。
+
 ## 持续工作
 
 尚无合格闭族；全3Gram/两谱/全序两号球/真实初D/两手性材料幅/独立δE须同一全时实体，有限样本非连续证明。继续逐结论CLI推送及每pull规则检查，QUEUE进行中。

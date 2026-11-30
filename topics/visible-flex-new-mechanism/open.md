@@ -182,6 +182,10 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 [原/宽局部框实返](notes/2026-11-30-r938-mobile-quarter-pairs-and-two-bounded-frame-returns.md)新增170/182；弱g另有[三层121实返](notes/2026-11-30-r938-121-real-spatial-updates-of-the-weak-reference-horizontal-layers.md)：真实shear且旧q倍率0，末独η.775969/κτ1.74711/球2.20472，中途t.67 κτ9.182831，0全门，各数组/费用已登记。8件后继接真121官档15425197472，闭凸下环精确角向g和两经线、真正法高释放后15列加旧全XYZ，交替攻实坏中时；两已证完整种的g/reach仍须全体解，不合原λ4谱系。
 
+### 新完整厚转带输入
+
+[同一个完整平滑闭族的厚度与两位移](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)：显式共同材料M和真位置，端锥/距离投影、短弦Hessian/长弦转移证明全过程reach≥.102，D0<.993，δmat>.313、δE>.10。新g为a0=.03初形诱导，σ=2⁻³⁰的C⁴全域hinge；不继承原λ4/weak任何数值或费用。原母形三Gram误差>1.1，须真实空间修形并在同g继续至完成精度；几何三条件已证不等于等距完成。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
