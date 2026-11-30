@@ -61,3 +61,6 @@
 
 
 **R1082：同一指定CM伴随的−7负扭导数相对密度一非零，并给真实原Heegner分量**：完整Mellin核2E1/除logp、所有线与faithful Möbius平均给正轴极限2(1+1/7)(1−1/137)L(1,χ_−4)；在inert且split−7的原p子集中保持密度一。Gross–Zagier用于真实Np²与同一理想(2^5,137²,p²)，经有理MW向量的系数Galois作用返回指定g。负扭解析order1与点非零已付，指定λ的本原性/指数上界未付。 [完整证明](../results/R1082-distinguished-cm-negative-derivative-heegner.md)。
+
+
+**R1082：同一指定负Heegner分量的通常Selmer维一、真整直线和通常Sha为零**：固定E959由Elkies非例外Heegner计算及GZ/Kolyvagin付rank1/有限Sha；原CM伴随各共轭惯性严格分离使T_g⊗Zp=∏Zp。原指定λ的Honda finite、2/137/7处H¹=0及其余good unram条件精确同E959，得Sel_λ维1、负MW_λ=Zp、Sha_λ∞=0。原P经真实Fricke在该负线非零，但其整指数和原E137正分量仍未获上界。 [完整证明](../results/R1082-integral-negative-heegner-line.md)。

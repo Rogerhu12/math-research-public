@@ -15,14 +15,14 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 8db3cbc3612dd5f3bb91251a0aebccaa404daaf6；私库 fe59d333bba8cc228ad6615c717727f75869ace1；2026-11-30 08:12:30 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 08:12:29 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 e63ca1ae58e492514e75d92274275c72a59d58da；私库 97f53434b0356cf064a498ee9208fa0e3f380497；2026-11-30 08:15:51 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 08:15:50 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 主攻一：固定E137的同一完整c0
 
 E:y²=x³−137²x，rank≥2已付。所有原Taylor/HB、vertical theta、真(1+i)边/环类norm、原球迹及历次封路均保于[前H](HANDOFF-before-three-critical-values-and-edge-unit-20261130.md)，不重做。
 
-[指定CM伴随非零](results/R1082-canonical-cm-density-one-nonvanishing.md)：密度一inert p，原η=[barψ/ψ]、g=θ(ψη)、level Np²、根号+、L(g,1)≠0；完整Möbius/axis/BT及faithful Galois返回已付。系数域仅一物理p位，不能全p位norm。指定双wild的中央非零也已付，但原本原性未付。[同一负扭导数/真Heegner点](results/R1082-distinguished-cm-negative-derivative-heegner.md)：在inert且split K′=−7的相对密度一p，L(g,1)≠0且L′(g⊗χ_−7,1)≠0。完整2E1核/除logp及faithful sieve给轴极限2(1+1/7)(1−1/137)L(1,χ_−4)，GZ原层Np²、理想指数(5,2,2)、同一P=[x−∞]的有理MW/Hecke Galois返回指定位。点非零已付，指定p位整指数尚无上界。
+[指定CM伴随非零](results/R1082-canonical-cm-density-one-nonvanishing.md)：密度一inert p，原η=[barψ/ψ]、g=θ(ψη)、level Np²、根号+、L(g,1)≠0；完整Möbius/axis/BT及faithful Galois返回已付。系数域仅一物理p位，不能全p位norm。指定双wild的中央非零也已付，但原本原性未付。[同一负扭导数/真Heegner点](results/R1082-distinguished-cm-negative-derivative-heegner.md)：在inert且split K′=−7的相对密度一p，L(g,1)≠0且L′(g⊗χ_−7,1)≠0。完整2E1核/除logp及faithful sieve给轴极限2(1+1/7)(1−1/137)L(1,χ_−4)，GZ原层Np²、理想指数(5,2,2)、同一P=[x−∞]的有理MW/Hecke Galois返回指定位。[负Heegner整线](results/R1082-integral-negative-heegner-line.md)：原E137的−7扭为固定E959；Elkies原非例外Heegner非挠/GZ/Kolyvagin付rank1和有限通常Sha。g各共轭惯性指数k_b=1+(p−1)b仅b本身相同，故T_g⊗Zp=∏Zp真整幂等；原λ的usual finite条件在p由Honda X^p、在2/137/7由H¹=0、其余good unram精确匹配E959。因此负扭Sel_λ维1、负MW_λ=Zp、通常Sha_λ∞=0；同一P经Fricke/去cuspidal torsion落此负线且非零。**其原λ指数仍无上界；正分量未解决。**
 
 [原整指标](results/R1082-original-cm-companion-integral-index.md)：同Robert/Kato类，平滑20及JLK5.2/Kato15.9.1给真signed minors指数。[完整CW](results/R1082-full-companion-cw-integral-bound.md)保所有原标记/外σ/Cartier，bad s≥4迫Cnorm∈p^s。[primitive杯积](results/R1082-primitive-cup-finite-sha-residual-condition.md)：真实η⁻¹ Kummer lattice=t^pO，J(z)=5i(p+1)c0/f，v(c0)=length_O Mη；该通常Sha的η⁻¹伴随分量有限、O elementary divisors成对；Honda实际finite cocycles给dim Mη[p]=dim Sel_p(E/Q)。故v(c0)≤3足够原Sha[p]=0。
 
