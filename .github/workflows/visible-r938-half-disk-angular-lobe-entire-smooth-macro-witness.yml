@@ -1,0 +1,37 @@
+name: R938 smooth displacement of an entire half-disk lobe opposite the full surface
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-half-disk-angular-lobe-entire-smooth-macro-witness.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_all_surface_clearance_from_one_rotated_half_disk_lobe.py
+      - name: Bound one real quarter-turn source against the whole smooth target
+        run: |
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          assert hashlib.sha256(Path('topics/visible-flex-new-mechanism/scripts/r938_all_surface_clearance_from_one_rotated_half_disk_lobe.py').read_bytes()).hexdigest()=='99de89fd08b97edc018c09adf78289677d0668fad64f12dd54a7934ea2c818fe'
+          PY
+          python 'topics/visible-flex-new-mechanism/scripts/r938_all_surface_clearance_from_one_rotated_half_disk_lobe.py' lobe-state
+      - name: Save the actual per-world proof results and any failed material label
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-half-disk-quarter-turn-lobe-${{ github.run_id }}
+          path: lobe-state/
+          if-no-files-found: warn
