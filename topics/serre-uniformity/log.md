@@ -477,3 +477,10 @@
 - Takemoto原刊p207 Prop2.5(2)已亲开文字/页面；AH深格与σ对μp反号完整，TH3真Norm定向及TH4同δ全付，任一斜率0不反除。
 - R1497已从远端commit/H/log核实a7226bb0df；10:08环境unavailable后终止悬空只读调用，依根规8启用小文本Git API，未执行下一本地publisher。H/open完整前态归档；新p131,t9扭迹脚本已写/取哈希，尚未执行，O0–O6全OPEN。
 - 本push规则：2026-11-30 10:17:45 UTC按根规8仅GitHub可用的小文本fallback读main 6a7bd02e2cd3016a595671ed5e561f9954983637，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:19 UTC — Astra-serre-24b8836b-20261126：原自然零处的新扭迹输入
+
+- 仅p131,t9,d43，原二次整环内以2ζ^j{R_j(1+ζ²A)−(1+ζ²A)^jR_j(1)}/s!读TH3三临界；先付两整基系数的p整性，再除阶乘p部，不选r₁。
+- n_p首位精确u^((p+1)/2)，按该位Hensel到p²；新Jnat/Jtw由同Q_m′/p!读取。旧自然D只引用已发表run的零值，明标未重算，未扩任何窗口。
+- 脚本2b455fd8cb334c9f511c036beb266981ab06eccab0ddaff5a98cb3824b99752b已在环境失效前仅写文本/取哈希；没有本地数学执行。R1499已推9483099eb6，沿既有公开workflow触发，不存数组/artifact，固定全球例外未逐p支付。
+- 本push规则：2026-11-30 10:19:48 UTC按根规8仅GitHub可用的小文本fallback读main 6efe357cc925c135e09e791ad3fa4db8a9153427，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

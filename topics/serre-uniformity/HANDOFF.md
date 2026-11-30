@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：6a7bd02e2cd3016a595671ed5e561f9954983637**（2026-11-30 10:17:45 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：6efe357cc925c135e09e791ad3fa4db8a9153427**（2026-11-30 10:19:48 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -54,6 +54,8 @@ R1477实际最高p极与高Hodge行保v_N=γ̃_N(H_(N+2)−11/6)−c₀ʳΓ/(N+3
 
 ## 已完成输入、其它分支及永久边界
 
+[新扭迹输入](notes/2026-11-30-original-twisted-halfpoint-trace-probe-method.md)只在已记录自然零p131,t9读R1499新TH3与Jnat/Jtw；n_p按真实Frob定向Hensel，不重算旧D、不扩窗。脚本仅公开Actions；本提交为输入，尚无结果。
+
 [三临界精确结果](notes/2026-11-30-original-balanced-odd-natural-critical-probe-outcome.md)：run46390444755/job141751268552成功；p107四t的D/p为63/45/17/11，p131为95/0/1/92。原惰性含p131,t9,d43真零；三处整性及Q_m全多项式身份均通过，未读J_p。固定全球例外未逐p支付，所有零支留作原三角色联立，有限窗不重跑。
 
 [固定Gaussian结果](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-outcome.md)run46379813958/job141715952130，十指定p的P2/∞/T1/Tzᵃ均rank3/aug4。p1019旧两权有解(204,724,460)，新四行真破；仅有限证据，不重跑，hash/见证沿札记。
@@ -64,4 +66,4 @@ O2/O3全部good-mask、CM α/isogeny尺度、低forcing、Euler/Bernoulli零因�
 
 **永久边界：**一般D/U及n/B无界，四M_d不代全部E。R1433仅c12=0，R1434仅指标下界；R1412¼+¾预算满，R1415高度7/6不足；bareψ/Robert/Heis不包装新障碍。外Selmer/Sha已付不代中间全球门；JKP/Zhang立方CM排支撤回不恢复。全部τ0/c1/Bernoulli/Wieferich/本位全零保留；固定m不外推增长m。
 
-R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494已推94d5405eba，R1491已推8fd8b644ca，R1495已推97a854012d，R1496已推eae55f195b，R1497已推a7226bb0df，R1499本提交；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。
+R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494已推94d5405eba，R1491已推8fd8b644ca，R1495已推97a854012d，R1496已推eae55f195b，R1497已推a7226bb0df，R1499已推9483099eb6，本提交送新扭迹输入；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。

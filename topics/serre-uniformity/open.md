@@ -18,6 +18,8 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 ## O0：原一般p、固定四点与全局门
 
+[新扭迹输入](notes/2026-11-30-original-twisted-halfpoint-trace-probe-method.md)只在已记录自然零p131,t9读R1499新TH3与Jnat/Jtw；n_p按真实Frob定向Hensel，不重算旧D、不扩窗。脚本仅公开Actions；本提交为输入，尚无结果。
+
 [R1499](results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md)原两扭倒数包全p外虚单位，四p位同二次符号给各包自正交，无新秩/Sha假设。真实CM [r_i]消浅，AH深J读数保σ；μp反号锁Trace条件。TH3为定向n_p的K₀有理三临界迹，n_p符号由真实Frob定；TH4与原χ₁/χ₂/χ₄共δ且不反除Jtw，全部零支保留。统一排原四点仍待。
 
 [R1496](results/R1496-original-reciprocal-slope-divided-derivative-and-joint-second-digit.md)原倒数斜率经真实二同源/倍法恰J_p(t)=1−S_p(A)，S_p为(X²−X+1)^m除原F₂=∂^(p−3)X的普通商；余式同实际P，F₂0/J0均不反除。Teich第二位与有限二项进位把自然χ₁及旧χ₂/χ₄给两条纯Fp共同方程，旧首偶行确定唯一第二位；指定整数还须有该位，原四支非零仍待。
