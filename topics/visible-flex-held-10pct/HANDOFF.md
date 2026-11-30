@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`22517fccdc4ddddb99f020639357aa730422b81a`（2026-11-30 08:18 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`b7c242148e82d276e0a9671fba8765ba94131b93`（2026-11-30 08:27 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`dff12067fde201b488d4a481adc2847fa00620c6`（2026-11-30 07:49 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后旧本地字节丢失，双仓已重克隆/真pull；按原Actions ID恢复所需完整场到`/tmp/held10-605683e0-artifacts/`，未取回者不得冒路径仍可用。
@@ -19,9 +19,7 @@
 
 [五条原作业全精度回执](notes/2026-11-30-605683e0-g-lambda-returns.json)保run/job/源head/接受失败/原SHA；[本轮恢复记录](notes/2026-11-30-605683e0-resume-and-late-returns.md)给边界。所有大ZIP只在scratch。
 
-原q20、slow36、mixed15、S58→S36、普通G和小G全部完整归档的ID/原SHA/真实接受边界见上两记录，均按精确输入恢复，不重跑登记步骤。
-
-原S36 λ=.3754538333421505/M48是前会话更高真接受（RMS1.9916980e−7/metric4.2315016e−8），.40/.3875只有部分Newton。原高成本field/QR只在失效旧host；相关note保存SHA和旧路径，不是远端field备份。已查相关源码/notes/实际归档未找到可取完整字节。S58转入是现可恢复的另一路径，不能称.09375/.125超过旧.375。
+原S36 λ=.3754538333421505/M48真接受的完整field/QR随旧host丢失，当前只有SHA/旧路径，已查归档无完整副本；新S58转入不冒超过旧.375。原.40/.3875仅部分Newton。
 
 实际新续算：G run46363198090已新增7档原接受，[最新完整G006](notes/2026-11-30-605683e0-slow36-G006-field.md)为G=.06284835774662056/M24/1325点，RMS1.9935002e−7/metric9.6307185e−7，artifact15352787103全场已回收；它仍继续，前档15351763865也保完整。S36 run46363198290尚无新接受回执。二者源`1eedcedfc`；q20原4×16 run46363534336（`f30ddb59`）仍续算。mixed64 run46364730029/job141667663757（`0fe13c815`）从真post-Newton场接新J，max_nodes=12000而原门不变，暂无新接受。
 
@@ -49,6 +47,6 @@ mixed15/M64 新诊断：[完整计数](notes/2026-11-30-605683e0-mixed15-m64-mes
 
 ## 当前继续
 
-1. 原53完整场已逐字恢复：run46372353310/artifact15355222179，SHA f89b074e…；[384修补及真实DN](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)保原F/J，原54×48场/74×24DN已实际返回，metric6.1858e−6仍失败。原prefix因旧FFT退出，修补后直接续归档场。原全深双场stitch仍运行，λ<1只算带48行临时接口项，最新λ=.0234375已远存15355543453；须λ=1归零并独验全55344行/真DN。原fine run46366984180已真到.06375（15355836649，残差3.7889e−10），并非满幅；cone run46372470126已恢复新.24原58完整SHA c8f8ef90…至15355362203，[新前缀联解/全深入口](notes/2026-11-30-605683e0-cone58-DN-and-full-input.md)已发布；58真DN的metric1.31553e−6仍失败；cone-coupled46376693197首BVP域失败已归档15356124344，查真实中点；cone-full46376693206首F/J前的raw计数已修9，不改1152段，继续实际升模/全深。
+1. 原53完整场已逐字恢复：run46372353310/artifact15355222179，SHA f89b074e…；[384修补及真实DN](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)保原F/J，原54×48场/74×24DN已实际返回，metric6.1858e−6仍失败。原prefix因旧FFT退出，修补后直接续归档场。原全深双场stitch仍运行，λ<1只算带48行临时接口项，最新λ=.03125已远存15357791748（全场SHA7b25bff4…）；须λ=1归零并独验全55344行/真DN。原fine run46366984180已真到.064375（15357907175，残差4.0483e−10），并非满幅；cone run46372470126已恢复新.24原58完整SHA c8f8ef90…至15355362203，[新前缀联解/全深入口](notes/2026-11-30-605683e0-cone58-DN-and-full-input.md)已发布；58真DN的metric1.31553e−6仍失败；[58重网格域故障](notes/2026-11-30-605683e0-cone58-new-mesh-domain.md)已定位原209→625中点，直接R130重建625真实正域初猜，保原方程/RMS/BC，专属cone625立即真联解；cone-full46376693206首F/J前的raw计数已修9，不改1152段，继续实际升模/全深。
 2. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
 3. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。

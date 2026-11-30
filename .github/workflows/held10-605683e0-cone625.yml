@@ -1,0 +1,166 @@
+name: Held10 cone 58 direct 625 actual prefix and DN
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-cone625.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-cone625
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: f4b13ad4e86fb0c43e760c1642d88408d937e9c2
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical dependencies and published source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/cone-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Recover the original complete accepted and terminal physical fields
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15328869956'
+          run-id: 46289401719
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-input
+
+      - name: Recover original R11 tensor and provenance
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15327118284'
+          run-id: 46304289267
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/r11
+      - name: Use the runner Node 24 binary for the native nonlinear worker
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const dirname=require('node:path').dirname(process.execPath);
+            require('node:fs').appendFileSync(process.env.GITHUB_PATH,dirname+'\n');
+
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15356124344'
+          run-id: 46376693197
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/old-58
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15355362203'
+          run-id: 46372470126
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/cone-seed
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15354772958'
+          run-id: 46372470126
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/cone-port
+      - name: Restore immutable original sources
+        run: python "$TOPIC/scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py" --repo . --output "$RUNNER_TEMP/cone-source"
+      - name: Solve on the actual refined cone mesh and preserve every accepted Newton field
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),p=require('node:path'),crypto=require('node:crypto');
+            const {spawn,spawnSync}=require('node:child_process'),tmp=process.env.RUNNER_TEMP,repo=process.env.GITHUB_WORKSPACE;
+            const work=p.join(tmp,'direct625'),actual=p.join(work,'actual');
+            const entry=p.join(repo,process.env.TOPIC,'scripts/resume_605683e0/g_branch/cone_58_replay.py');
+            const args=['--kill-after=30s','305m','python','-u',entry,'--terminal',p.join(tmp,'old-58','coupled'),
+              '--archive',p.join(tmp,'q20-input'),'--tensor',p.join(tmp,'r11','certified-tensor.npz'),
+              '--cauchy',p.join(tmp,'cone-port','port','cauchy.json'),'--recovered',p.join(tmp,'cone-source'),
+              '--transport',p.join(tmp,'cone-seed'),'--work',work,'--direct-refined-warm','--guard-adaptive-trials'];
+            const env=Object.fromEntries(Object.entries(process.env).filter(([key])=>!/token|secret|password/i.test(key)));
+            const client=new (require(p.join(tmp,'cone-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const child=spawn('timeout',args,{cwd:repo,env,detached:true,stdio:['ignore','pipe','inherit']});
+            const ended=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
+            const rules=p.join(tmp,'q20-rules');
+            function checkRules(){
+              const git=(...v)=>spawnSync('git',['-C',rules,...v],{encoding:'utf8'});
+              const pull=git('pull','--rebase','origin','main');
+              const diff=git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md');
+              if(pull.status!==0||diff.status!==0){try{process.kill(-child.pid,'SIGTERM')}catch{};return}
+              fs.appendFileSync(p.join(tmp,'q20-rules-heads.txt'),git('rev-parse','HEAD').stdout);
+            }
+            const timer=setInterval(checkRules,3000000);
+            let count=0;
+            try {
+              for await(const line of require('node:readline').createInterface({input:child.stdout,crlfDelay:Infinity})){
+                console.log(line);let row;
+                try {row=JSON.parse(line)} catch {continue}
+                if(!['actual_refined_cartesian_initializer','actual_prefix_newton_step','new_actual_DN','recut_inner_return'].includes(row.event))continue;
+                if(!/^(?:direct-warm-full\.npz|accepted-step-\d+\.npz|actual-dn_\d+\.json\.gz|inner-\d+\.npz)$/.test(row.file))throw Error('Unexpected return path');
+                const root=row.event==='actual_prefix_newton_step'?p.join(actual,'Newton-diagnostic'):actual;
+                const source=p.join(root,row.file),id=String(++count).padStart(4,'0'),snapshot=p.join(tmp,'scientific-return-'+id);
+                fs.mkdirSync(snapshot);
+                const dest=p.join(snapshot,row.file);fs.copyFileSync(source,dest);
+                const sha=crypto.createHash('sha256').update(fs.readFileSync(dest)).digest('hex');
+                if(sha!==row.sha256)throw Error('Complete scientific field changed during transport');
+                fs.writeFileSync(p.join(snapshot,'return.json'),JSON.stringify({...row,spans:58,full_spans:1152},null,2)+'\n');
+                for(const f of ['effective-tail-config.json','physical-warm.json','direct-warm-report.json'])
+                  if(fs.existsSync(p.join(actual,f)))fs.copyFileSync(p.join(actual,f),p.join(snapshot,f));
+                const opts={retentionDays:7,compressionLevel:1},files=fs.readdirSync(snapshot).map(n=>p.join(snapshot,n));
+                const name='held10-cone625-'+id+'-'+row.event+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT;
+                try{await client.uploadArtifact(name,files,snapshot,opts)}
+                catch(e){console.error(e.message);await client.uploadArtifact(name+'-retry',files,snapshot,opts)}
+              }
+              if(await ended!==0)throw Error('Original 58-span physical prefix/DN returned without finite acceptance');
+            } finally {clearInterval(timer)}
+      - name: Read final rules
+        if: always()
+        run: |
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-rules-heads.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-cone625-terminal-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/direct625
+            ${{ runner.temp }}/q20-rules-heads.txt
+          retention-days: 7
+          compression-level: 1
