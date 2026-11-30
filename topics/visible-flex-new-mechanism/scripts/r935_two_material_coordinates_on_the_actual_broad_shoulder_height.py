@@ -176,30 +176,47 @@ def map_jet(op,u,p):
 
 
 class EarlierCloud:
-    """Carry each earlier physical sample through arbitrary accepted two-coordinate changes."""
+    """Read the current physical surface on earlier material labels, with its true waist pose."""
     def __init__(self,source,operations):
         self.source=source;self.ops=list(operations)
         if not self.ops:raise ValueError('at least one actual operation is required')
         self.base=source.base;self.book=source.book
-        self._tag=['R935 two-dimensional forward material history for a closed physical cloud',
-            source.tag(),[op.tag() for op in self.ops]]
+        # The static-wing builder walks the physical parent chain to recover the
+        # already established rigid waist translation. Its core uses the earlier
+        # labels below; the attached cylinder belongs to the same current body.
+        self.parent=self.ops[-1]
+        changed=[i for i,op in enumerate(self.ops) if np.any(op.shape)]
+        self.active=self.ops[:changed[-1]+1] if changed else []
+        if self.active:
+            last=self.active[-1]
+            self._tag=['R935 previously registered physical cloud with the full waist pose v2',
+                source.tag(),[op.tag() for op in self.active[:-1]],last.basis.name,aid(last.shape)]
+        else:
+            # All operations are pure core reparametrizations that preserve both
+            # hard collars. Every position and partial derivative on the old
+            # labels is precisely the source value, including the static pieces.
+            self._tag=source.tag()
     def tag(self):return self._tag
     def original(self,*args):return self.source.original(*args)
-    def added_displacement(self):return self.ops[-1].added_displacement()
+    def added_displacement(self):
+        return self.source.added_displacement() if not self.active else self.active[-1].added_displacement()
     def orbit(self,y,p,beta):
         y,p=np.broadcast_arrays(np.asarray(y,float),np.asarray(p,float));dims=y.shape
+        if not self.active:return self.source.orbit(y,p,beta)
         def read():
-            xs=y.ravel();ps=p.ravel()+beta;ans=[]
+            xs=y.ravel();ps=p.ravel()+beta
+            baseline=self.source.orbit(y,p,beta)['six'].reshape(-1,6,3)
+            ans=[]
             for k in range(0,len(xs),144):
                 u=xs[k:k+144];a=ps[k:k+144];j=identity(u,a)
-                v=np.array(self.source.orbit(u,a,0.)['six'],copy=True)
-                for i,op in enumerate(self.ops):
+                v=np.zeros((len(u),6,3))
+                for i,op in enumerate(self.active):
                     u,a=j[:,0].T
                     if np.any(op.shape):v+=composition(op.basis.value(u,a,op.shape),j)
-                    if i+1<len(self.ops):j=composition(map_jet(op,u,a),j)
-                ans.append(rotate(v,beta))
+                    if i+1<len(self.active):j=composition(map_jet(op,u,a),j)
+                ans.append(baseline[k:k+144]+rotate(v,beta))
             z=np.concatenate(ans).reshape(dims+(6,3))
             if not np.isfinite(z).all():raise ArithmeticError('invalid retained physical cloud')
             return dict(six=z)
-        return self.book.unit('two-coordinate geometric history at the original physical labels',
+        return self.book.unit('two-coordinate physical history and original phase with complete waist pose v2',
             [self.tag(),aid(y),aid(p),float(beta)],read)

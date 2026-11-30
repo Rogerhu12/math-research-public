@@ -1,0 +1,59 @@
+name: R935 complete Cauchy circle bands on the real C42 surface
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-closed-cauchy-ring-spatial-bands.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-actual-whole-circle-cauchy-bands-on-C42.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 108
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-actual-whole-circle-cauchy-bands-on-C42.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the certified-identity compact predecessor geometry and coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15344380084/zip" > "$RUNNER_TEMP/broad.zip"
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15344833050/zip" > "$RUNNER_TEMP/pose.zip"
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15346725157/zip" > "$RUNNER_TEMP/circle.zip"
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15347329740/zip" > "$RUNNER_TEMP/normalized.zip"
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15351626875/zip" > "$RUNNER_TEMP/projector.zip"
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15354982132/zip" > "$RUNNER_TEMP/secants.zip"
+      - name: Build both transverse velocities and radial accelerations and solve on the complete actual shell
+        run: |
+          python "$PROJECT/scripts/r935_solve_a_complete_spatial_band_with_both_conormal_branches.py" --first "$RUNNER_TEMP/broad.zip" --second "$RUNNER_TEMP/pose.zip" --last "$RUNNER_TEMP/circle.zip" --normalized "$RUNNER_TEMP/normalized.zip" --projector "$RUNNER_TEMP/projector.zip" --previous "$RUNNER_TEMP/secants.zip" --config "$PROJECT/computations/run-r935-actual-whole-circle-cauchy-bands-on-C42.json"
+          sha256sum r935-C42-full-cartesian-cauchy-bands/summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the solver summary and independent physical arrays
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r935-C42-full-cartesian-cauchy-bands-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r935-C42-full-cartesian-cauchy-bands/
+          retention-days: 7
+          if-no-files-found: warn

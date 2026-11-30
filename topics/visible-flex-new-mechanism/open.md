@@ -51,3 +51,5 @@ R875/R882/R886/R899/R905、R927完整中央/trim传播、R915完整R910高度指
 已完成的历次接受、失败、证明与官档均在log、notes和results两个索引保留；open只列仍须完成的当前任务。本次只更新本页当前状态，不新增历史归档。
 
 R935闭圈Cauchy数据已解：两支余法向由真实闭圈和目标连接确定，混迹必须为同一V′，法向加速度由Gauss决定，完整证明见 results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md。下一实际空间带须同时拟合这些圈数据与共享Cartesian场、原三Gram和全部几何条件；圈条件不充当整带解。
+
+R935 E真实7试已自然结束0接受：较大步改善Gram却违反曲率，小步违反有向球；旧标签假seam来自漏.05腰平移，七项独立正确拒因仍成立，详见2026-11-30-r935-seven-two-coordinate-physical-trials-on-D40-and-the-recovered-waist-pose.md。修复EarlierCloud物理parent及纯登记原六迹后，从独立C42接G：完整圈两支余法向、同一混迹及径向加速度，拼成一个共享Cartesian场；末独立第三网预留620秒。没有继承D40失败为C42结论。
