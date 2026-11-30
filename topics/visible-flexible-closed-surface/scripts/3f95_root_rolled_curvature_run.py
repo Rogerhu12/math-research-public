@@ -162,6 +162,7 @@ class Run:
         self.refresh();threading.Thread(target=self.watch,daemon=True).start()
         S,D,py=self.source,self.directory/'fields',self.python;D.mkdir(parents=True,exist_ok=True)
         command=lambda name,*a:[py,'-u',str(S/name),*map(str,a)]
+        self.execute('parent-option-parser',command('3f95_root_rolled_curvature_spacetime.py','--parser-fixture'))
         self.execute('contact-differentials',command('3f95_root_complete_spacetime_curvature_contacts.py',
                      '--fixture','--out',D/'contact-fixture'))
         self.execute('signed-interval-primitives',command('3f95_short_waist_rolled_tile_primitives.py'))
