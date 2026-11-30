@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：1ff751df7377192a1e8536a28dc4ea221bc12ae6**（2026-11-30 08:10:03 UTC；真实pull后两README差异为空）。最后成功真实pull为 **1ff751df7377192a1e8536a28dc4ea221bc12ae6，2026-11-30 08:10:03 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：8a860f9f4ce280d656b876ab1874db4795af40d8**（2026-11-30 08:13:05 UTC；真实pull后两README差异为空）。最后成功真实pull为 **8a860f9f4ce280d656b876ab1874db4795af40d8，2026-11-30 08:13:05 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01环境丢失，07:05从main重建，原未发布小文本已恢复，06:54旧pull成功但请求尚未写入。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。恢复细节沿log。
 
@@ -56,8 +56,10 @@ R1459真实R_src及γ、R1456完整整E_m与PF.21共轭缺陷沿前态；参考�
 
 ## 其它分支与正在推进的输入
 
+[新固定Gaussian行探针](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-method.md)只核R1478原常数、∞及14个真实Fp固定权，三未知ρ/σ/Λ；p107,131,167,191,227,263,347,479,743,1019，等待公开Actions实际结果。非旧full-Cartier窗，不外推一般p；脚本/参数/hash见方法。
+
 O2/O3原Gaussian全good-mask、CM α/isogeny尺度、全低forcing、Euler/Bernoulli零因子及两twist共同纤维沿open；p1019/K₂/K₈/3511/1093保。h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。full47八CM、4513 whole盘、41–47窗DONE不重跑。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq−1、aq≠0。
 
-R1480已推f9259dbd89；R1481已推ca5f919724；R1482已推1faadff11c；R1483本提交。[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)公开run46371323045/job141688574632，source5e25b5445c88ee2646eaaf4f6416b9fe869e32db；32素数至743即停：659的共同根不给Fp点，743给x460/A118/Y²260的真Fp点，均不匹配四固定A。一般SS同标记互素路线已否定，后续必须原四A及PL.2；不把有限证据或模p匹配当完幂。输出hash在札记，不保存数组。
+R1482已推1faadff11c，R1483已推42f45af3eb，历史沿log。[PL共同根失败方向](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)：32素数至743停，659无Fp点，743为x460/A118/Y²260真Fp点，均非四固定A。generic互素路线已否，保原PL.2；run46371323045/job141688574632、source/hash在札记，已完成不重跑。
 
 root续真Cartier像和固定点共同零；O1续移动六次盖/原矩及两jet；O2续高B幂；global续actual Ω最高极与原中心Hodge高jet。O0–O6全OPEN，继续。

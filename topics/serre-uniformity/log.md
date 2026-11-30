@@ -347,3 +347,10 @@
 - 固定椭圆上的唯一二次primitive保全部帧、三二挠零阶及有限极界；原V与K₄接同一函数的导数平方/自身平方，Möbius换元的完整pth端点补和∞行均保留。
 - R1482已推1faadff11c；正在据同一平方桥续Green，另准备固定Gaussian必要行的新有限probe；全文纸证，所有主要分支仍OPEN。
 - 本push规则：2026-11-30 08:10:03 UTC真实pull main 1ff751df7377192a1e8536a28dc4ea221bc12ae6；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 08:12 UTC — Astra-serre-24b8836b-20261126：新固定Gaussian必要行输入
+
+- 新脚本只算R1478指定固定权行的三未知仿射矩阵，保原−A₁²和B0=∞；逐前缀返回实际左核矛盾或相容解，所有退化保留。
+- 参数为107,131,167,191,227,263,347,479,743,1019；未运行本地数学，仅写文本/取脚本SHA。请求沿现有公开Serre current exact research触发，无新共享文件改动、无artifact/Release/可重算数据入库。
+- R1483已推42f45af3eb；继续同一椭圆两平方的Green、真实Hasse/Igusa帧与old共链。运行成功及输出不预报，主目标OPEN。
+- 本push规则：2026-11-30 08:13:05 UTC真实pull main 8a860f9f4ce280d656b876ab1874db4795af40d8；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

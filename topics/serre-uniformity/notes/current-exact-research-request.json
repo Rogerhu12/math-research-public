@@ -3,30 +3,28 @@
     "root": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444",
     "topic": "6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5"
   },
-  "rules_last_read_commit": "07084c0a26615c1e4e56b81a7eaa3f0b5651eead",
-  "execution_attempt": "NEW R1363 same-mark primitive F_n versus Legendre P_n common-root test; p=11 mod12, bound2000, stop after first common mark giving an Fp point. No prior shifted-Legendre, weighted-Legendre, fixed-CM or Cartier-window rerun.",
+  "rules_last_read_commit": "1ff751df7377192a1e8536a28dc4ea221bc12ae6",
+  "execution_attempt": "NEW R1478 fixed-Frobenius Gaussian necessary-row matrix. No prior full Cartier/Frobenius p59/71/83 rerun. Keep P2 nonhomogeneous constant, B0=infinity, and Lambda!=0.",
   "computations": [
     {
-      "name": "original-primitive-legendre-common-mark",
-      "script": "original_primitive_legendre_gcd_probe.py",
-      "script_sha256": "37794556f3563c2a086af3cb1c7acb37b0007eb76aaf39c93e771eac4930533e",
+      "name": "original-cartier-fixed-gaussian-rows",
+      "script": "original_cartier_fixed_rows_probe.py",
+      "script_sha256": "b790eb7b480952b89e640b9f9f5821ea0d801f6062740c621df298299834d7b4",
       "arguments": [
-        "--bound",
-        "2000",
-        "--stop-after",
-        "1"
+        "--primes",
+        "107,131,167,191,227,263,347,479,743,1019"
       ],
-      "wrapper_timeout_seconds": 120
+      "wrapper_timeout_seconds": 600
     }
   ],
   "source_sha256": {},
   "mathematical_sources": [
-    "results/R1363-original-equal-index-truncated-primitive-and-Legendre-Hasse-condition.md",
-    "results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md",
-    "notes/2026-11-30-original-primitive-Legendre-common-root-probe-method.md"
+    "results/R1447-original-CM-principal-parts-two-scalar-Cartier-image-test.md",
+    "results/R1478-original-Cartier-criterion-cubic-frame-and-two-Frobenius-fixed-Gaussian-rows.md",
+    "notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-method.md"
   ],
-  "runtime": "Standard CPython exact Fp polynomial algebra; public Actions only. Script refuses execution outside GITHUB_ACTIONS=true.",
-  "acceptance": "Record every gcd degree and the first rational squared mark giving an Fp Mordell point; all zero and nonzero outcomes accepted. A common root closes only the generic disjointness route, never supplies an original fixed-point perfect power or a Serre counterexample.",
-  "storage": "No generated arrays, artifacts or Releases. Retain source, parameters, run/job IDs, output digest and any small exact witness needed for a paper argument.",
-  "mathematical_boundary": "Finite probe only. Neither generic coprimality for all p nor exclusion of the four specified points is inferred from an empty window."
+  "runtime": "Standard CPython exact finite-field polynomial algebra, public Actions only; refuses execution unless GITHUB_ACTIONS=true.",
+  "acceptance": "All consistent, inconsistent, zero and exceptional outcomes retained. Record first inconsistent prefix and original-row combination giving (0,0,0,1), or unique rho/sigma/Lambda when present.",
+  "storage": "No generated arrays or artifacts or Releases; keep script, parameters, run/job/source pins, output SHA-256 and any small witness required for a paper argument.",
+  "mathematical_boundary": "Finite necessary-row probe, not full Cartier-image computation and not an all-prime nonvanishing or Serre conclusion."
 }

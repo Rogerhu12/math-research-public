@@ -6,6 +6,8 @@
 
 ## 原最低型：准确未付入口
 
+[新固定Gaussian行探针](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-method.md)只核R1478原常数、∞及14个真实Fp固定权，三未知ρ/σ/Λ；p107,131,167,191,227,263,347,479,743,1019，等待公开Actions实际结果。非旧full-Cartier窗，不外推一般p；脚本/参数/hash见方法。
+
 [R1483](results/R1483-original-sixth-order-image-two-global-null-states-and-elliptic-square-pair.md)原零重数≥2 iff 有degW≤N−2使H†RHW=J_N，真实长二链消去末rank1；全像的两个指定正交解T₁/T₂及Z首高格完整付清。实际Pfaff/六盖送到E:y²=ξ³−1上唯一A_E=ξ⁻¹ℬ(u)，D_E²A_E=−(1−u)^kJ_N(u)/4；e0 iffℬ(1)=0 iff(1−u)^(k+1)|ℬ。原V(1−u)读取同A_E双导平方，K₄读取−∫ℬ²/(1−u)，整pth端点补和V_p保留，两个指定正交仍未排。
 
 [R1481](results/R1481-original-Dixon-Jacobi-Fuchsian-square-and-endpoint-primitives.md)同一q_s全切点给固定源S及真Jacobi谱λ=(27/2)ΔH；全长平方为H†RH，原N短块保非零rank1末边。三Fuchs指标及真实首共振k已付，不混x方程与λ多项式。e0精确等价两次指定Beta原函数端值J(1)=0，并唯一HT=J_N；K₄保原单位后恰∫(1−x)^aT²。其零再等价有界P_*，没有使用有限域平方和正性。
