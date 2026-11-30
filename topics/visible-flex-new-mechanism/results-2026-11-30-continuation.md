@@ -87,3 +87,7 @@
 ## R935：固定材料内压缩点的负二阶方向
 
 [原有限Cartesian论文§5](results/R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md)只作追加，前文逐字保留。固定正权完整三Gram平方在有限XYZ线中精确四次；若某自由内点归一Gram有本征值<1，常世界法向的紧支振荡使高频主k²项严格负，余项O(k)，再选相位使一次变分精确为零，故两侧足够小非零C²振幅都降低该积分损失。实际新源仍只探索当前空间尺度、固定所有权、检查四次驻点及端点并复测全场峰/曲率/球/held。它不保证最大误差下降，不提供Nash存在性或当前壳几何余量。
+
+## R937：一条固定正径钟下的整径谱拟合
+
+[完整证明](results/R937-a-joint-radial-spectral-fit-with-a-prescribed-meridian-clock.md)直接承接R892单纬共同中心，固定m及真实物质登记后，对u=D、v=Dc同时拟合全部径角。对固定η<1，两全Gram Loewner序等价两个仿射矩阵范数锥；原硬开领、C²拼接、正u和|K_g|≤K0的两线性径式可在同一Bernstein空间内共同满足。正K折盘法像面积必要式只在其全部前提成立时附加。当前原g求解未换；实际另选新g时必须固定donor、函数、登记和参数范围后重新验证其固定g加密极限。
