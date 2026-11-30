@@ -140,6 +140,47 @@ def inward_planes(value, jacobian, bounds, weight=.2):
     return np.vstack(planes),np.concatenate(rhs)
 
 
+def failed_geometry(mesh, trial, curvature_limit):
+    """Locate each actual excess on the same frozen material grid."""
+    jets = mesh.vals(trial, A.K)
+
+    def inspect(row, col):
+        cut = {key: values[row, col] for key, values in jets.items()}
+        view = A.JetView(mesh.t[row], mesh.u[col], cut)
+        return wall.B.torus.observe_field(mesh.p.port, view, None, mesh.g[row], .115)
+
+    row, col = slice(0, len(mesh.t)), slice(0, len(mesh.u))
+    original = inspect(row, col)
+    found = {}
+    if original["k"] > curvature_limit:
+        point = original["curvature_peak"]
+        found["curvature_limit"] = dict(excess=original["k"]-curvature_limit, at=[point["t"],point["u"]])
+    for name, excess in original["geometry_violations"].items():
+        if excess <= 0:
+            continue
+        if name == "curvature":
+            point = original["curvature_peak"]
+            found[name] = dict(excess=excess, at=[point["t"],point["u"]])
+            continue
+        # The named gate is a maximum of a pointwise violation. Bisect on the
+        # identical physical jets and target, then check the single-site value.
+        spans = [row, col]
+        for axis in (0, 1):
+            while spans[axis].stop-spans[axis].start > 1:
+                old = spans[axis]
+                mid = (old.start+old.stop)//2
+                spans[axis] = slice(old.start,mid)
+                val = inspect(*spans)["geometry_violations"][name]
+                if val < excess-2e-13*max(1.,abs(excess)):
+                    spans[axis] = slice(mid,old.stop)
+        witnessed = inspect(*spans)["geometry_violations"][name]
+        if abs(witnessed-excess)>2e-13*max(1.,abs(excess)):
+            raise ArithmeticError(("Could not localize the observed geometry gate",name,excess,witnessed))
+        found[name] = dict(excess=excess, at=[float(mesh.t[spans[0].start]),float(mesh.u[spans[1].start])],
+                           site_excess=witnessed)
+    return found
+
+
 def constraints(grids,c,dirs,obs,base,inv,bounds):
     matrices=[];rhs=[]
     for mesh,old,b in zip(grids,obs,base):
@@ -203,7 +244,7 @@ def main():
             if not np.all(abs(measures)<bounds):
                 if o.common_inward:
                     rejected.append(dict(alpha=alpha,integral_indices=np.flatnonzero(np.abs(measures)>=bounds).tolist(),
-                                         true_integrals=measures.tolist()))
+                                         true_integrals=measures.tolist(),integral_excess=(abs(measures)-bounds).tolist()))
                 continue
             after=[g.observe(trial) for g in meshes]
             if all(v[0]<b[0] and v[1]==0 and v[2]<=max(8.615,b[2]-.000015) for v,b in zip(after,obs)):
@@ -213,8 +254,10 @@ def main():
                 for mesh,v,b in zip(meshes,after,obs):
                     cap=max(8.615,b[2]-.000015)
                     if v[0]>=b[0] or v[1]!=0 or v[2]>cap:
-                        failures.append(dict(mesh=mesh.name,peak=v[0],previous=b[0],at=v[4],kappa=v[2],
-                                             kappa_limit=cap,geometry_violation=v[1]))
+                        geo = failed_geometry(mesh,trial,cap) if v[1]!=0 or v[2]>cap else {}
+                        failures.append(dict(mesh=mesh.name,peak=v[0],previous=b[0],at=v[4],
+                                             peak_excess=v[0]-b[0],kappa=v[2],kappa_limit=cap,
+                                             curvature_excess=v[2]-cap,geometry_violation=v[1],geometry_gates=geo))
                 rejected.append(dict(alpha=alpha,true_integrals=measures.tolist(),failed_grids=failures))
         if o.common_inward:
             emit("true_common_inward_trial_gates",step=step,parent=p.result["selected_field"],target=p.frozen.identity,
