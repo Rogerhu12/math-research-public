@@ -491,3 +491,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R935：从腰到真实折帽的整肩构造
 
 [同名完整扩充](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)新增全肩热截面/中心积分/单位折切、跨水平口不除b的全三Gram系统，以及严格凸平面纬圈高谐守恒和有限混合误差积分界。后者仅该平面子族，完整非平面实体求解继续。
+
+### R940B/C8：两个实际部分账及 B 联合空间后继
+
+[完整短实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)区分已落账和未知费用、新B零合格选料。后继三源830221af…联合真实空间、三Gram新料及物理/内禀曲率，只有实际改进才冻结并继续同g空间更新。

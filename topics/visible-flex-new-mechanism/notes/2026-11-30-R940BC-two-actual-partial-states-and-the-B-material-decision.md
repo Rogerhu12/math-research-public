@@ -1,0 +1,9 @@
+# R940B and R940C. Actual partial states and the B material decision
+
+The B radial-material run 46443231206 and the independent C eight-update run 46441688379 reached their job time limits. The receiver read both saved summaries and state files in public run 46469808465, job 142028296260.
+
+* **B.** The checkpoint contains the original seven spatial updates, three material registrations and one additional material-design proposal. That proposal used candidate 0 at gain 0.37 and recorded error 0.2585985682743751. It changed no spatial coefficient. The saved scientific cost is 52,124,326,694 ns. The original archive is 15401810265, 1,895,733 bytes, SHA-256 `1ac69617be621b5c249cae46b18ec4b82f0a3c2143a064c3a0edfdb84f25f3fe`.
+* **C eight-update branch.** The checkpoint has no additional acceptance and zero completed trial rounds. Its new sampled diameter was 10.202971338200552, its maximum curvature times the sampled rolling radius was 1.1751181695480435, and its finite all-phase ball defect was $4.44\times10^{-16}$. Its saved scientific cost is 15,937,771,180 ns. The original archive is 15398988635, 11,970 bytes, SHA-256 `9c68e05758a55715e46184ae413664af30b3c5f846399f1c77f0563e80388ceb`. In both interrupted runs the unrecorded cost of an in-progress calculation is unknown.
+* **B continuation.** The new radial profiles were tested against the fixed seven-update spatial state. The original material gave a held-out error of 0.2568858148379567 at tube coordinates $(3.6931818181818183,1.9227738165146249)$ on 27,641 sites. No profile earned the required decrease and geometry conditions together, so no new material was frozen and no fixed-material spatial step ran. New exclusive scientific cost was 40,630,393,315 ns. The result archive is 15402708341, 1,901,031 bytes, SHA-256 `b4c493b1082dc78cf2af4649ec288327607abdead607b5276c0109e65dc06bec`.
+
+[Public recovery and B selection](https://github.com/Rogerhu12/math-research-public/actions/runs/46469808465)
