@@ -40,6 +40,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1535](results/R1535-original-complete-Pearson-forcing-and-two-positive-Cartier-inputs.md)同一G、H的全强迫降到N个整数平方；原端t0与末z_k保留，e0 iff整格总和零，第四值恰为(8)的全G_mΦ伴随读数。两真T_i的有限I_i给P2转置，完整B⁻ᵖ不得全局换1；正块中两个V_i由真实低两槽证独立，P3关系(10)仍含两个商L_i，未据独立性排共零。
+
 [R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)原P、C的完整Lamé留数给互异半格真权及单位总质量；指定对角U同时搬运原G、H，首列每格为有符号二项式，两个原零条件共用同一G乘法。全F′给实际第四读数的完整通量式(10)。e0下真密度Pearson缺项锁下一系数为单位；它与每个通量分母非零均不排第四读数为零。
 
 [R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)两原读数恰取同一last-safe C的N槽，反序H给无p次歧义的双primitive。ω_C两端真余数±h且h为unit；扣完整(h/k)dlogF_Q后唯一有界R_C给全局D_C，必须保源补hB^kXⁿ。两指定配对为−e₀/2[Bᴺ]D_C F̄_i；原测试在两CM端皆零使对数余数贡献恰消，h单位不排两槽共零。

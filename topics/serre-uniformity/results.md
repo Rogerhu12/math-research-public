@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际第四强迫的整数格全伴随及两个原正块测试（已证明同一读数）**：[R1535](results/R1535-original-complete-Pearson-forcing-and-two-positive-Cartier-inputs.md)同一G、H的全强迫降到N个整数平方；原端t0与末z_k保留，e0 iff整格总和零，第四值恰为(8)的全G_mΦ伴随读数。两真T_i的有限I_i给P2转置，完整B⁻ᵖ不得全局换1；正块中两个V_i由真实低两槽证独立，P3关系(10)仍含两个商L_i，未据独立性排共零。
+
 - **原物理有界Igusa框、全部节点深比较及首p三负槽（已证明整身份）**：[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)原finite-flat有界Cartier代表在同一物理strict框给精确全节点式(12)，κcyc≡(p−1)! modp²。下降Γ₀整x=0及完整低于p²递推付U_d∈xᵖ，raw误差阶p(p−1)²；原全部Sℓ≠ℓ节点的Kummer单位差即使除p也超窗口。指定pointed差H_Q不删；同字面H的PS微分缺陷与三个负槽(27–31)全保，未求原Ω/T₁/u_N及whole I/pI。
 
 - **原定向生成元、真半点根的定量深度及自然全塔长度（已证明分支上界）**：[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
