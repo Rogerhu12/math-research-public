@@ -40,3 +40,4 @@ root于2026-11-30T01:50:01.926828+00:00在公共Actions临时partial sparse clon
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-reverse-46329533400-1.json) 双README真pull a046a6001617309c6bccd5bc87c12b48ae7e0d81
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull 306519aa01735bfe73b02abed362baf8a0cca654
 <!--run136-rigid-sleeve-chord-mast-spheres-rotated-normal-->136 [实测](notes/run136-rigid-sleeve-chord-mast-spheres-rotated-normal-46337214243-1.json) 双README真pull a83d921fe92e5d348a7d2a796126942f6076505f
+<!--run136-rigid-sleeve-chord-mast-spheres-chord-reserve-->136 [实测](notes/run136-rigid-sleeve-chord-mast-spheres-chord-reserve-46337214243-1.json) 双README真pull 9325f0563c7193430c038175ebf45067763282dd
