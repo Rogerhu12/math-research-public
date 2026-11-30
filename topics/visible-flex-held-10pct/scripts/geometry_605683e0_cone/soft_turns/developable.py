@@ -15,7 +15,7 @@ def diff(v):
     return np.fft.ifft((1j*k)[:,None]*np.fft.fft(v,axis=0),axis=0).real
 
 
-def propagate(obj,flow,s,y,dy,N,r,mean_height=0.):
+def propagate(obj,flow,s,y,dy,N,r,mean_height=0.,project_modes=None):
     B,B1,B2=flow.basis(N)
     fr,sp,_=flow.velocity_s(np.array([s]),y[:,None],dy[:,None],B1,B2)
     g=fr["geo"]
@@ -63,6 +63,22 @@ def propagate(obj,flow,s,y,dy,N,r,mean_height=0.):
     vr=strip*(p0*sn-p1*cs)/det
     X=q+v[:,None]*direct
     Xr=ur[:,None]*(qp+v[:,None]*direct_p)+vr[:,None]*direct
+    if project_modes is not None:
+        # Differentiate the continuous material-angle integral before quadrature. Integrating
+        # the derivative of cos(m theta)*theta_u by parts removes a mixed coordinate derivative.
+        u=2*np.pi*np.arange(N)/N
+        theta_u=1.+diff((th-u)[:,None])[:,0]
+        if np.min(theta_u)<=0:
+            stats["material_derivative_minimum"]=float(theta_u.min())
+            return None,stats
+        vr0=-strip*R/np.sqrt(disc)
+        theta_r=strip*R0*t*vr0/R**2
+        z_r=direct[:,2]*vr0
+        z_u=diff(X[:,2,None])[:,0]
+        co=np.cos(2*np.arange(1,project_modes+1)[:,None]*th)
+        H=-2/N*(co@(X[:,2]*theta_u))
+        Hr=-2/N*(co@(z_r*theta_u-z_u*theta_r))
+        return (H,Hr),stats
     # Pull back the entire represented physical circle using an orientation-preserving angle.
     from scipy.interpolate import CubicSpline
     psi=2*np.pi*np.arange(N)/N

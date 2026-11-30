@@ -48,11 +48,10 @@ class Ruled:
     def endpoint(self,y,p,N):
         f,L=self.geometry(p)
         yp=f.fun(np.array([L]),y[:,None],p)[:,0]
-        data,stats=propagate(self.obj,f,L,y,yp,N,self.r)
+        data,stats=propagate(self.obj,f,L,y,yp,N,self.r,project_modes=self.obj.M)
         if data is None:
             raise FloatingPointError("Actual ruling chart failed "+json.dumps(stats))
-        H=cosine(data[0][:,2],self.obj.M)
-        Hr=cosine(data[1][:,2],self.obj.M)
+        H,Hr=data
         return H,Hr,stats
 
     def tail(self,y,p):
@@ -67,9 +66,16 @@ class Ruled:
         A=np.zeros((n+m,n));B=np.zeros_like(A);P=np.zeros((n+m,m))
         A[:n]=np.eye(n);self.obj.initial(p);P[:n]=-self.obj._initial_jac
         for j in range(n):
-            h=2e-6/max(1,(1+j%m)**2)
-            v,w=yb.copy(),yb.copy();v[j]+=h;w[j]-=h
-            B[n:,j]=(self.tail(v,p)-self.tail(w,p))/(2*h)
+            frequency=1 if j==0 else 2*(1+(j-1)%m)
+            h=4e-6/frequency**4
+            for trial in range(12):
+                v,w=yb.copy(),yb.copy();v[j]+=h;w[j]-=h
+                try:
+                    B[n:,j]=(self.tail(v,p)-self.tail(w,p))/(2*h)
+                    break
+                except FloatingPointError:
+                    if trial==11:raise
+                    h*=0.5
         if not self.obj.fixed:
             h=2e-6;v,w=p.copy(),p.copy();v[0]+=h;w[0]-=h
             P[n:,0]=(self.tail(yb,v)-self.tail(yb,w))/(2*h)
