@@ -242,3 +242,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：同一edge重配本原角色的整段零已证明**：把两个theta改成同向ray并在首腿用真逆Dirichlet Gauss新向量，返回原表示后二theta I角色ξ(d/a)。对任一首腿spherical translate，含edge与其顶点的apartment有det1 unit torus固定首腿却非平凡作用后二腿，故整个common-edge diagonal为零；不只一个q−1因子。 [完整证明](results/R1082-common-edge-primitive-zero.md)。
+
+
+**R1083：固定good-CM原Chow点与完整Heegner resolvent的比较已证明**：在原未平均全Pic上逐经典权消去完整Γ、ℓ-Euler与period，保i_N²和q/(q+1)²，AST将log平方恒等式提升为真点。以固定zB≠0为明确前提，Xmid,ρ=(q+1)UρHρ、Xend,ρ=a_qUρHρ且Uρ全研究p单位；zB未验、原Heegner导数本原未证，不算主目标完成。 [完整证明](results/R1083-fixed-good-cm-global-chow-heegner-comparison.md)。
