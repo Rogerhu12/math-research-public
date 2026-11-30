@@ -40,7 +40,9 @@ $$
 
 [两组三边 CM 环](results/R1082-two-original-length-three-cm-cycles-at137.md)在 $-411$ 的 class-order-three 正密度子射线上保全部 proper 类、2 型、137 type-I、两方向和质量。真实 adjoint cocycle 的迹精确读环；Tunnell $a(411)=4$ 给两半同一固定单位。$K_*\ne0$ 恰为 $S_+/S_-\not\equiv1\bmod p^2$。完整 $T_3,T_7$ 垂支仍只给原差的单位倍。
 
-[原 division 表示与 ramified CM 下一位](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)已把 $B_{p,\infty}$ 上同一 $h_1$ 的首 radical 坐标逐标对应到 $H'b_\Phi^p=c f_1$。真实两结构 CM lift 的归一对数差 $\mathscr L$ 精确抵消首位，完整 137-genus 点由 GZ 为 torsion，故其全对数和精确零。原整残余 $\mathscr E_\Phi$ 的全和恰为 $g'_{137}(-5p)/p^2$；其模 $p$ 非零即可给原 $v_p(u_1)=1$。**该完整残余和仍未知。** 正继续其晶体三次式与真实有号全交点；固定 $-3$ 父 torus 的 137-conductor 全包是另一个输入，不与 ramified $-5p$ 包混为一物。
+[原 division 表示与 ramified CM 下一位](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)已把 $B_{p,\infty}$ 上同一 $h_1$ 的首 radical 坐标逐标对应到 $H'b_\Phi^p=c f_1$。真实两结构 CM lift 的归一对数差 $\mathscr L$ 精确抵消首位，完整 137-genus 点由 GZ 为 torsion，故其全对数和精确零。原整残余 $\mathscr E_\Phi$ 的全和恰为 $g'_{137}(-5p)/p^2$；其模 $p$ 非零即可给原 $v_p(u_1)=1$。**该完整残余和仍未知。** 晶体三次式及完整有号交点的已证公式保全；固定 $-3$ 父 torus 的 137-conductor 全包是另一个输入，不与 ramified $-5p$ 包混为一物。
+
+[新的两个真实二维 Miller 类](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)由全部 $p^2$ 个挠平移和固定 $E_{137}$ 非挠点构造，分别属于 $H^1(\mathbf Q,E_{137}[p])$ 与 $H^1(\mathbf Q,E_{137}[p](1))$，在辅助 $q$ 有完整非零 finite 读取，在研究 $p$ 严格为零。这里的控制问题已具体化为每个额外好素数处的完整 $\sum_T\lambda_T v(B_T)$，以及与原 $h_1$ 具名几何类的真实比较；仅表示同构还没有证明该比较。
 
 ## 三、E389：原完整积分点的反向纯轴
 
@@ -107,3 +109,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一完整Gaussian类可放在q115mod168、q≡−1 modp^b的真正E137/−7 Kolyvagin素数；7处唯一共同vertex补全。通过7/2估值独立性同时杀有限旧类的局部测试而保持新非幂，得任意长独立有限族；移动奇异支撑和未付Heegner比较仍明列。 [完整证明](results/R1082-the-same-complete-gaussian-class-at-true-kolyvagin-primes.md)。
 
 已证明：固定大study p后，可在原任意正密度辅助Chebotarev集合中排掉全部非零X[p]平移的两完整CM包碰撞：PT有限exemplary含所有异常graph，真ram理想给T685/T5，有限char0交点逐coset有非CM腿，Serre开像使其SS例外密度零。保完整p²标签及J的真实Frobenius作用。 [完整证明](results/R1082-excluding-every-nonzero-p-torsion-translate-of-the-original-cm-packets.md)。
+
+已证明：由固定E137非挠点和全部p²个真正Miller平移构造两类，系数恰为E137[p]及E137[p](1)：原q处−2λ_T0/−2T0非零，原study p逐个B_T属于1+p²而局部类严格零；2/137也零。额外good奇异残数完整保为Σλ_T v(B_T)，表示匹配尚未给原h1或usual比较。 [完整证明](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)。

@@ -480,3 +480,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一完整Gaussian类可放在q115mod168、q≡−1 modp^b的真正E137/−7 Kolyvagin素数；7处唯一共同vertex补全。通过7/2估值独立性同时杀有限旧类的局部测试而保持新非幂，得任意长独立有限族；移动奇异支撑和未付Heegner比较仍明列。 [完整证明](results/R1082-the-same-complete-gaussian-class-at-true-kolyvagin-primes.md)。
 
 已证明：固定大study p后，可在原任意正密度辅助Chebotarev集合中排掉全部非零X[p]平移的两完整CM包碰撞：PT有限exemplary含所有异常graph，真ram理想给T685/T5，有限char0交点逐coset有非CM腿，Serre开像使其SS例外密度零。保完整p²标签及J的真实Frobenius作用。 [完整证明](results/R1082-excluding-every-nonzero-p-torsion-translate-of-the-original-cm-packets.md)。
+
+已证明：由固定E137非挠点和全部p²个真正Miller平移构造两类，系数恰为E137[p]及E137[p](1)：原q处−2λ_T0/−2T0非零，原study p逐个B_T属于1+p²而局部类严格零；2/137也零。额外good奇异残数完整保为Σλ_T v(B_T)，表示匹配尚未给原h1或usual比较。 [完整证明](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)。

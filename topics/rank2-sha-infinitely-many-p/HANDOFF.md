@@ -11,8 +11,8 @@
 [前9524B完整H逐字归档](HANDOFF-before-two-dimensional-miller-20261130.md)，保9750/9224/9953/9754/9780B前档及全部原输入、旧门、读点链。当前[open](open.md)、[results](results.md)、[索引续四](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；open前85616B仍保[旧卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。已封输入不重做，归档不代表解决。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 19:54:53 UTC，main 8d964513a38c98c92547ae35f68ba0d8f86391e6。
-- 私库2026-11-30 19:54:57 UTC，main 6644525c0454ed2075e2464eb6efe231cd322290。
+- 公开2026-11-30 19:58:01 UTC，main 48eb8e093a4082c54592de5a8ac5fc7f1bcbe8b3。
+- 私库2026-11-30 19:58:06 UTC，main 47216944ac4ba12de82659765045f6b608b7fda1。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/dev/shm/rank2-work-20261130-1910/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
 执行状态：2026-11-30 19:08:40 UTC执行端恢复；旧临时文件不可用，现已重建两库部分克隆并补真实pull。停止API refs，所有发表恢复终端CLI。故障期备份已在main，未将API读取冒作pull。
@@ -28,7 +28,7 @@
 [原division/CM](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)：同h1转B_(p,∞)，Φ入radical，H′bΦ^p=c f1在每SS标给b unit。真ram lifts给L与traceΦY/p≡−Tr(cL)；−685p完整genus点由GZ tors，故全L=0。逐标整E=(traceΦY/p+Tr(c̃L))/p的全有号和=g′137(−5p)/p²，其非零⇒u1价1，尚未证明非零。
 [晶体三次jet](results/R1082-the-original-crystalline-cubic-cm-coefficient.md)：真w±=(pC±s)/barE、PD厚化(p,w)^4给E modp=Tr(J_A barE+A0C+D1 C²/barE+2D2 CE/barE+D3 E²/barE)。D1逐标unit不是全和非零；尚欠真实下一位J_A全系数。根亲读Messing V(1.4),(1.6),(1.10)。
 [全Gaussian对角](results/R1082-the-full-two-packet-gaussian-diagonal.md)：全碰撞只有j=±49、Z=j±32i，奇split唯一、p两标、2有8段，全权|I_p|=3136但未原h1投影。[原有理Miller](results/R1082-the-original-rational-miller-value-of-the-two-cm-packets.md)：D137的AJ tors且formal故0，D137=divF；D137/D1同χ−5p，F(D1)∈Q×，全32标cross ratio给U^±32 modp，U=(49+5√137)/(49−5√137)。p′非1本身不付p-primary。
-[真辅助q的p-Kummer](results/R1082-the-original-auxiliary-rational-miller-kummer-class.md)：U在2两处估值±8；完整Kummer/Chebotarev选q67mod168、χ137(q)=+、q1modp，使真正有理A_q=F137,q(D1,q)在q非p次幂，故全局H¹(Q,μp)非零。辅助q改变ram discriminant；原h1投影和usual条件未由此支付。[完整Gaussian差](results/R1082-the-complete-gaussian-miller-difference-and-its-actual-ramification.md)：J±真组件χ−4与全部局部质量给A_q^−≡U17^(±8)U49^(±8)，选q使前者非p次幂、后者为p次幂。真类落μpχ−4⊂Ad⁰E137[p](1)，在2/5/7/137/p/q无估值；非零必有额外good split奇异支撑。Gaussian ring-class真Hecke比值读取非零，原h1投影及usual条件仍欠。[全非零p挠平移排除](results/R1082-excluding-every-nonzero-p-torsion-translate-of-the-original-cm-packets.md)：PT有限exemplary排全部大p的char0挠差；真ram ideal给T685/T5，固定p的所有平移交点有限且至少一腿非CM。逐Frobenius coset真isogeny与Serre开像排密度零SS候选，保任何既定正密度Chebotarev集合。继续真E137[p]类与原h1比较。
+[真辅助q的p-Kummer](results/R1082-the-original-auxiliary-rational-miller-kummer-class.md)：U在2两处估值±8；完整Kummer/Chebotarev选q67mod168、χ137(q)=+、q1modp，使真正有理A_q=F137,q(D1,q)在q非p次幂，故全局H¹(Q,μp)非零。辅助q改变ram discriminant；原h1投影和usual条件未由此支付。[完整Gaussian差](results/R1082-the-complete-gaussian-miller-difference-and-its-actual-ramification.md)：J±真组件χ−4与全部局部质量给A_q^−≡U17^(±8)U49^(±8)，选q使前者非p次幂、后者为p次幂。真类落μpχ−4⊂Ad⁰E137[p](1)，在2/5/7/137/p/q无估值；非零必有额外good split奇异支撑。Gaussian ring-class真Hecke比值读取非零，原h1投影及usual条件仍欠。[全非零p挠平移排除](results/R1082-excluding-every-nonzero-p-torsion-translate-of-the-original-cm-packets.md)：PT有限exemplary排全部大p的char0挠差；真ram ideal给T685/T5，固定p的所有平移交点有限且至少一腿非CM。逐Frobenius coset真isogeny与Serre开像排密度零SS候选，保任何既定正密度Chebotarev集合。[两真实二维Miller类](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)：固定非挠P、R=(p+1)(q+1)P*/p，全p²个B_T及λ_T(S)=Tr(S/T)、T两矩分别给原E137[p]及E137[p](1)真非零类；q处全部非零只在±T0，两项为−2λ_T0/−2T0。再限(5/p)=+、q−1modp²使全部B_T在study p为1+p²单位，两个类都strict-at-p。2/137全H¹=0；good额外奇异处仍须保全Σλ_T v(B_T)，不能认作usual或原h1具名类。
 
 ## E389：原全轨、点格、usual/奇异二择
 
