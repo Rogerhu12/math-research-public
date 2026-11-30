@@ -312,3 +312,28 @@ The main archive is 15363713009, 17,083 bytes, SHA-256 `02982fd9e444721527146326
 
 
 完整障碍 b616701098dac43a5ff4b9ce2c3528eaa2d7f385 已读；固定原gη>1/5、任意圈不变gη>.13只对所述嵌套support/原ambient预算和双硬口类。继续独立R940B，上单固定盘与下倾盲帽；根手推发现保原新下帽位姿仍有>7.69对<7.09端距离矛盾，已交子代理纳入实际位姿自由或明确新材料，不把该原seed当接近等距。
+
+## 2026-11-30｜R938 四次真改形与246空间列后继
+
+# The first 51 physical directions on the half-radius Enneper disk
+
+Public Actions run [46404532739](https://github.com/Rogerhu12/math-research-public/actions/runs/46404532739), job 141799302138, completed at 10:57:25 UTC on November 30, 2026. Its scientific head was `5eca9c5f1237195a0536ed315156275c654655d7`. The shell used the half-radius disk, the marked rim at height $-1.30$, the $3/2$ middle material span, and the six nonlinear and 45 additive Cartesian directions.
+
+Four working steps reduced the joint objective. Zero states satisfied all sampled gates. There were 17 actual full candidates, 284 directional perturbations and no rejected evaluation domains. Exclusive science time was 81.373882080 seconds: 0.026306859 for grid construction, 78.302903482 for complete candidate evaluations, 3.020622977 for directional rows and 0.024048762 for the linear solves. The final 51-vector has SHA-256 `66218447efe8ca2e23eaa6e5b4f84ef91186dde9d502fb9a3122b4d0765ab0fc`. Official artifact 15371148771 is 8,389 bytes with SHA-256 `baa3d2669c529ba551d34a6440affdf52b3513d22b177aedff8f93ea6e1d4099`.
+
+| End-of-run observed quantity | First mesh | Second mesh |
+|---|---:|---:|
+| Phase-zero diameter | 3.5545342664 | 3.5545342664 |
+| Relative spectral metric error | 8.48863 | 14.45750 |
+| Radius times largest principal curvature | 28.87786 | 431.10253 |
+| Largest point-to-ball quotient | 14.40551 | 211.15224 |
+| Largest complementary-center quotient | 218.49313 | 33716.07200 |
+| Largest interior-ball diameter ratio | 1.00210 | 1.04360 |
+| Attained unaligned displacement witness divided by diameter | .188175 | .188028 |
+
+On the finer mesh the curvature maximum was at $(s,\phi)=(3.640625,7\pi/4)$. The largest point-to-ball quotient involved material radii $3.640625$ and $3.635$ at angle zero. The largest complementary-center quotient involved $.255$ and $.145625$ at angle $3\pi/16$. The smaller mesh's complementary maximum involved $.125$ and $.005$. These are actual finite measurements. In particular the two material meshes resolve substantially different curvature and normal changes.
+
+
+首轮run46404532739/job141799302138自然17完整trial/284扰动/4工作接受/0全网，81373882080独占ns，官档15371148771/8389B/SHAbaa3d266…；两网η8.48863/14.45750，细κτ431.1025、互补33716.072、内球D比1.043596、宏动比.188028，D3.554534，未合格。后继visible-r938-half-disk-hull-support-and-246-actual-spatial-fields.yml直接恢复该真实51q，保同g增195局部XYZ样条，完整每网凸包面的内球支撑及显式+z行、近切标和低Gram谱加入实际回溯，不把有限凸包当光滑资格。
+
+新四件map495d6c48b3352ae42b8ba1fd435cfeeea6a0486c，请求SHAfad12ffc8ac3cb35cc71ed1d563a4ed038b82b7f78017123fbb555e969a87dbe。另把R940B端距草算扣除实际平滑钟误差<.020，保守下界更正为>7.67，仍有η>.17；只影响该原两管圈固定的具体输入。

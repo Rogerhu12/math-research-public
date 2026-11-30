@@ -24,7 +24,7 @@
 
 [完整西侧短路与东端距离障碍](results/R940-the-western-shortcut-and-the-opposite-hard-port-distance.md)覆盖三条support约束及原已准小ambient类，任意保边二维登记下原g有η>1/5，任意圈不变g仍有η>.13。停止这个已经排除的具体几何类；正几何不能代替等距解，单改旧g经线长度也不足。
 
-新R940B使用唯一上硬握盘、长弯管和自由倾轴盲帽。现种子的完整几何稿已收到，但保原下帽位姿时有上西点到下端平面距离>7.69而指定g经线<7.09的必要障碍。真实下帽位姿、非圆截面与完整空间修正必须进入新求解，或在首次实算前明确换足够的完整g；旧圆管空间类不能自行变成等距族。此新方向仍未达标。
+新R940B使用唯一上硬握盘、长弯管和自由倾轴盲帽。现种子的完整几何稿已收到，但保原下帽位姿时有上西点到下端平面距离>7.67而指定g经线<7.09的必要障碍。真实下帽位姿、非圆截面与完整空间修正必须进入新求解，或在首次实算前明确换足够的完整g；旧圆管空间类不能自行变成等距族。此新方向仍未达标。
 
 旧R937主44与独立43的[两份最终返回](notes/2026-11-30-r937-last-two-original-fixture-returns.md)分别保原真实谱系及实际登记。原完整帽已被新reach排除，不继续旧world。R937点上两形、路径和原g一阶框等已刊工具可用于新输入，各自的局部/有限范围保持不变。
 
@@ -34,7 +34,7 @@
 
 下移到Zt=−29/20的R=.75布局虽有[实际全硬互补盒通过](notes/2026-11-30-r938-opposed-hard-center-cover-and-the-interior-diameter-exclusion.md)，仍被[同内侧两球直径](results/R938-two-interior-balls-exclude-the-lowered-three-quarters-disk-layout.md)排除：D>4.1与静肩D<4.05矛盾，完整证明涵盖两种全局有界侧方向。两份3.25/3.75旧51空间包均未运行，科学0。[下移布局的硬片与种子正结论](results/R938-complementary-centers-and-a-diameter-budget-for-the-lower-wall.md)只保自身范围。
 
-现改硬Enneper盘半径1/2、rim1.37、上平端−1.30、静平行半径.4、赤道加深1/32，固定新活动材料长度15/4。[新硬片、内球预算与完整回折种子](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)已刊：全部硬内球并直径<3.68，种子与硬内球并D<4，活动|K|<4.7。visible-r938-half-disk-overhang-with-both-center-budgets.yml已提交启动，两材料网四相、51真空间方向，不继承旧布局的q。同一g的整闭壳三Gram、两号曲率、两序滚球及互补球、所有内球与全表面直径、未配准宏动仍须实际空间求解和连续证明。旧首桥角G等正结论只属旧开桥，不拼接成新全壳。
+现改硬Enneper盘半径1/2、rim1.37、上平端−1.30、静平行半径.4、赤道加深1/32，固定新活动材料长度15/4。[新硬片、内球预算与完整回折种子](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)已刊：全部硬内球并直径<3.68，种子与硬内球并D<4，活动|K|<4.7。[51方向实际返回](notes/2026-11-30-r938-half-disk-overhang-first-51-spatial-directions.md)已刊：17整trial/284扰动/4工作接受/0整网合格，81373882080ns，两网误差8.48863/14.45750，宏动比约.188，细网曲率与近切严重。后继246真空间方向保这份实q和同g，加入195局部样条及每网全凸包面/显式+z内球支撑，按实际最坏标继续修形。同一g的整闭壳三Gram、两号曲率、两序滚球及互补球、所有内球与全表面直径、未配准宏动仍须实际空间求解和连续证明。旧首桥角G等正结论只属旧开桥，不拼接成新全壳。
 
 ### 其他已启动与保留输入
 

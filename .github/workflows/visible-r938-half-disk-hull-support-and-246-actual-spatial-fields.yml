@@ -1,0 +1,78 @@
+name: R938 retained half disk with full hull support and 246 spatial fields
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-complete-hull-support-and-local-jets-from-the-51-state-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-long-sleeve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-complete-hull-support-and-local-jets-from-the-51-state-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py
+            /topics/visible-flex-new-mechanism/scripts/r938_marked_half_disk_mesh_and_the_interior_ball_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r938_embedded_half_disk_overhang_and_51_physical_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_mesh_spatial_steps_with_interior_and_exterior_ball_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resume_the_half_disk_with_actual_hull_faces_and_local_two_jets.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the fixed inputs and install the numerical runtime
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          request=Path('topics/visible-flex-new-mechanism/computations/request-r938-complete-hull-support-and-local-jets-from-the-51-state-20261130.json')
+          assert hashlib.sha256(request.read_bytes()).hexdigest()=='fad12ffc8ac3cb35cc71ed1d563a4ed038b82b7f78017123fbb555e969a87dbe'
+          for name, digest in json.loads(request.read_text())['source_sha256'].items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest()==digest, name
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Check the completed source run and its published official state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/runs/46404532739 > "$RUNNER_TEMP/half-disk-parent-run.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15371148771 > "$RUNNER_TEMP/half-disk-parent-artifact.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          base=Path(os.environ['RUNNER_TEMP'])
+          run=json.loads((base/'half-disk-parent-run.json').read_bytes())
+          artifact=json.loads((base/'half-disk-parent-artifact.json').read_bytes())
+          assert run['head_sha']=='5eca9c5f1237195a0536ed315156275c654655d7' and run['conclusion']=='success'
+          assert artifact['digest']=='sha256:baa3d2669c529ba551d34a6440affdf52b3513d22b177aedff8f93ea6e1d4099' and artifact['size_in_bytes']==8389
+          assert artifact['workflow_run']['id']==run['id']==46404532739
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46404532739
+          name: r938-half-disk-spatial-overhang-with-all-center-budgets-46404532739-1
+          path: retained-parent
+      - name: Resume the real spatial state with all convex hull faces and local second jets
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r938_resume_the_half_disk_with_actual_hull_faces_and_local_two_jets.py topics/visible-flex-new-mechanism/computations/request-r938-complete-hull-support-and-local-jets-from-the-51-state-20261130.json retained-parent/state.json r938-hull-state
+      - name: Save every new working state and its physical coefficients
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-local-spatial-fields-and-actual-hull-support-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r938-hull-state/
+          if-no-files-found: warn
