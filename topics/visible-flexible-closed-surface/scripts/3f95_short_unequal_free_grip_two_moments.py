@@ -140,6 +140,8 @@ class Rule(J.Rule):
 class Grid(J.Grid):
     def __init__(self,*args):
         super().__init__(*args);self.rule=Rule(args[0],self.x,self.y,args[-1])
+        self.gg=self.rule.target()
+        if self.gg.shape[2]!=self.rule.all_y.size:raise ValueError('material moment integration layout')
 
 
 def jac_site(R,t,indices,field):
@@ -192,7 +194,8 @@ def fixture():
     e=endcheck(s,c)
     if max(q[0] for q in vals)>3e-11 or min(q[1] for q in vals)<1e-12 or parity>3e-12 or max(e['first']['delta'],e['second']['delta'])>2e-13:
         raise ArithmeticError((vals,parity,e))
-    print(json.dumps(dict(nonzero_derivatives=vals,exact_x_reflection_test=parity,endpoints=e,root_vertical=rr.last[1].tolist())),flush=True)
+    small=Grid(s,4,5,2,.47,6).physical(c)
+    print(json.dumps(dict(first_actual_grid=small,nonzero_derivatives=vals,exact_x_reflection_test=parity,endpoints=e,root_vertical=rr.last[1].tolist())),flush=True)
 
 
 def run(n):
