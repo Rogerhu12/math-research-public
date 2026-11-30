@@ -38,7 +38,7 @@ def ray_column(model,jets,i,k,phase,sign,factor):
     return d.ravel(),dict(slope=dot,direct=exact,finite=observed)
 
 
-def candidates(fixed,models,jets,old):
+def candidates(fixed,models,jets,old,common_peak=None):
     sites=[]
     for h,(m,j,o) in enumerate(zip(models,jets,old,strict=True)):
         a,b,c=np.moveaxis(fixed.forms(m,j),-1,0)
@@ -49,7 +49,7 @@ def candidates(fixed,models,jets,old):
         for block in np.unique(band):
             rows=np.flatnonzero(band==block)
             ii,k=np.unravel_index(np.argmax(norm[rows]),(len(rows),len(m["u"])))
-            i=int(rows[ii]);k=int(k);scale=float(norm[i,k]/o["gram"])
+            i=int(rows[ii]);k=int(k);scale=float(norm[i,k]/(common_peak if common_peak is not None else o["gram"]))
             if scale<.96:continue
             sign=-1 if mid[i,k]<0 else 1
             phase=float(.5*np.arctan2(b[i,k],(a[i,k]-c[i,k])/2))+(np.pi/2 if sign<0 else 0.)
@@ -59,10 +59,10 @@ def candidates(fixed,models,jets,old):
     return sorted(sites,key=lambda item:-item[0])
 
 
-def directions(fixed,models,jets,old,limit=12):
+def directions(fixed,models,jets,old,limit=12,common_peak=None):
     chosen=[];cols=[];audit=[]
     factor=radial_factor(models[0]["ops"][0][0].shape[1])
-    for score,h,i,k,sign,phase,t,u,fold in candidates(fixed,models,jets,old):
+    for score,h,i,k,sign,phase,t,u,fold in candidates(fixed,models,jets,old,common_peak):
         if any(abs(t-a)<1/48 and abs(fold-b)<.042 and sign==s for a,b,s in chosen):continue
         d,check=ray_column(models[h],jets[h],i,k,phase,sign,factor)
         if d is None:continue
