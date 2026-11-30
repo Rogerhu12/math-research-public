@@ -417,3 +417,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 07:40 UTC，Astra-exact-e4c2051d-20261130：R175完整双log/128列五带/两ordered chain及实际终态已核，正末费用与负旧插值真实source lower严格分开，不以大上界称奇异。课题外新增.github/workflows/visible-exact-r150-negative-dense192.yml，首次逐33原格保全385×128连续态、七次密插值/全DF后验与真新腰矩阵；原成功science不重。07:38私根322394682bc0ff04b182fea560c86ebdfc0e2dfe及QUEUE核无变；终端仍不可用，依根8继续小文本接口。
 
 - 2026-11-30 07:43 UTC，Astra-exact-e4c2051d-20261130：课题外新增.github/workflows/visible-exact-selected-newton-strong-direction.yml，首次求同全even0/真实Robin/独立mean/选高的完整正侧强Newton。全4656格四次源参数、Hermite+bubble及完整DF/Gram/有符号低观测逐项复核；F_B<1e−100吸入7.28e−14与1.04e−17真实端余量，内部无漏F_B体项。试探门与全频真误差/大高阶上界分记，尚不授三门或t=1。
+
+- 2026-11-30 07:47 UTC，Astra-exact-e4c2051d-20261130：课题外新增.github/workflows/visible-exact-r177-unit-disk-reception.yml；原矩形ball重复乘法造成大上界，现按既证R149-ASQ28a的单位圆disk递推首次实现同全927×4192真正矩阵，保8192/2240/2048/原输入权和双alias。15.50来自同1/200根窗7.83×1.978737，b_j仅除原.719×2039×2再缩放；旧high完整5192B/SHA只读新收费，零旧矩阵/高带目标重跑。源/manifest/frozen原树逐SHA准入，新结果未预授，整体5.5与Schur仍待。

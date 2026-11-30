@@ -1,0 +1,369 @@
+{
+  "DCP": {
+    "actual": {
+      "bytes": 26046,
+      "encoding": "utf-8",
+      "git_blob_sha": "87f4f2d4883e7108c25c61cbe83ebf703de72d65",
+      "path": "topics/visible-flex-exact-nearby/notes/particular_density_Theta_ci/run-46124617641-1/actual-particular-density-Theta.json",
+      "role": "DCP_actual",
+      "sha256": "2f90550a3c44e3b2a6c434179992dec191da149d08cfdc7876d379d4522c5e5b"
+    },
+    "execution": {
+      "bytes": 30740,
+      "encoding": "utf-8",
+      "git_blob_sha": "3e6846d940f2bcad707954479f2fd62c1f367dcf",
+      "path": "topics/visible-flex-exact-nearby/notes/particular_density_Theta_ci/run-46124617641-1/execution.json",
+      "role": "DCP_execution",
+      "sha256": "5ceba0c5540deb7d010377ed4fc8d591a8f53bb53080cab549d5538a8d107335"
+    },
+    "manifest": {
+      "bytes": 98658,
+      "encoding": "utf-8",
+      "git_blob_sha": "1ab275dcc4f4b552e0f15feaf256f1eed74534f4",
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-particular-density-Theta-inputs.json",
+      "role": "DCP_manifest",
+      "sha256": "d85c0d55f82e50d9f061756a4d132db6780992654f3c01fbf5ae9a03657c44df"
+    }
+  },
+  "Releases": false,
+  "artifacts": false,
+  "files": [
+    {
+      "bytes": 31537,
+      "encoding": "utf-8",
+      "git_blob_sha": "09e493b23eea35db95f76b29d5b54aa70cafccb7",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_complete_finite_columns_owner.py",
+      "role": "cfc",
+      "sha256": "ed52e1d3037c3a8025ea912da918133f12507306f8ce82a7acd14b7735478756",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 98658,
+      "encoding": "utf-8",
+      "git_blob_sha": "1ab275dcc4f4b552e0f15feaf256f1eed74534f4",
+      "path": "topics/visible-flex-exact-nearby/notes/2026-11-28-particular-density-Theta-inputs.json",
+      "role": "DCP_manifest",
+      "sha256": "d85c0d55f82e50d9f061756a4d132db6780992654f3c01fbf5ae9a03657c44df",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 26046,
+      "encoding": "utf-8",
+      "git_blob_sha": "87f4f2d4883e7108c25c61cbe83ebf703de72d65",
+      "path": "topics/visible-flex-exact-nearby/notes/particular_density_Theta_ci/run-46124617641-1/actual-particular-density-Theta.json",
+      "role": "DCP_actual",
+      "sha256": "2f90550a3c44e3b2a6c434179992dec191da149d08cfdc7876d379d4522c5e5b",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 30740,
+      "encoding": "utf-8",
+      "git_blob_sha": "3e6846d940f2bcad707954479f2fd62c1f367dcf",
+      "path": "topics/visible-flex-exact-nearby/notes/particular_density_Theta_ci/run-46124617641-1/execution.json",
+      "role": "DCP_execution",
+      "sha256": "5ceba0c5540deb7d010377ed4fc8d591a8f53bb53080cab549d5538a8d107335",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 8831,
+      "encoding": "utf-8",
+      "git_blob_sha": "0676cd93f68bfb3ff681f7cb54ebcef857514eb2",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_root_Laurent_Taylor_algebra.py",
+      "role": "GLW_0",
+      "sha256": "9eb4b99b9a6b569233a3b7c3da80da7d2738c4f0bd18040654ff5b7beace2d4b",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 30953,
+      "encoding": "utf-8",
+      "git_blob_sha": "d3844d036fd66038d86833a7610fd9025d5a9a31",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_common_radial_potential_budget.py",
+      "role": "GLW_1",
+      "sha256": "042713687b7d2d561ba25678a76ae9dbd95e042ec1d57bf4a0caa89310063fe7",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 19425,
+      "encoding": "utf-8",
+      "git_blob_sha": "185f1ad0139ba38d811acb0ba7ac44468066ae36",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_signed_density_transport_arithmetic.py",
+      "role": "GLW_2",
+      "sha256": "217a91e25ec7bb6cad5c115ddc4749f4d714c5ca47601e8ad8dd540e69ed1718",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 5672,
+      "encoding": "utf-8",
+      "git_blob_sha": "a883e8881c92de456f78e3e4e9fc3617c4318d4d",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_phase_original_inputs.py",
+      "role": "GLW_3",
+      "sha256": "474955e7fd52c9a6b25c949bf652d7d0a6c8a8cf774f92f2a8e3ccd063d2567c",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 5338,
+      "encoding": "utf-8",
+      "git_blob_sha": "57d270dc16e165ed2840de5ab4d49141c18403fc",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_characteristic_seed_admission.py",
+      "role": "GLW_4",
+      "sha256": "935b84c00ac651c3a9bd099dcd25575de8a4da19bb54c285da97e3560724ceb3",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 4979,
+      "encoding": "utf-8",
+      "git_blob_sha": "b184fbfabe1b9f4fc1a4e79935684004e4820e53",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_characteristic_root_input.py",
+      "role": "GLW_5",
+      "sha256": "c23734e005a9bd80941aebeb6b23858aecc0d5d2715ffcc02fcc5ac889a6b129",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 4569,
+      "encoding": "utf-8",
+      "git_blob_sha": "6ecaef45df697277015e4c84313235ae9835c9f9",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_ratio_live_rules.py",
+      "role": "GLW_6",
+      "sha256": "6586b4b034a34e733319e039b53852c72db0cdf13634ae9f2735eaf1e1dc38ab",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 4747,
+      "encoding": "utf-8",
+      "git_blob_sha": "321bd52af81937a7fd6cfe31325c9910cea110f7",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_ratio_prefix.py",
+      "role": "GLW_7",
+      "sha256": "fcc08a0e5f8769b0c215ee25e61d6ecaf73c308d14adb24d68b39bc6328833a3",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 7000,
+      "encoding": "utf-8",
+      "git_blob_sha": "3fae0b7003fb420d94d2e1d4ac13d2dab1e2aca3",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_correlated_collar_reference.py",
+      "role": "GLW_8",
+      "sha256": "2f7f1b88e411726b9098ce98264d6e7778b03dbc7dbdb557bb6537fd6a16af53",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 6844,
+      "encoding": "utf-8",
+      "git_blob_sha": "2a04b299aba2a68392568eed06a9c86bc6d84d78",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_collar_signed_inputs.py",
+      "role": "GLW_9",
+      "sha256": "e854d245cd066379986c25fd7b932129553cc13af56d51919de538e5592377a1",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 2054,
+      "encoding": "utf-8",
+      "git_blob_sha": "84d636592bd0fe07fbac745f2be5c87f82d12025",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_collar_signed_helper_admission.py",
+      "role": "GLW_10",
+      "sha256": "7056e9d4ecbab413a721dc874ddec4ebadfeb52fff1d416d4464799ed208879f",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 7141,
+      "encoding": "utf-8",
+      "git_blob_sha": "167b7c869a9b97eaae4ca72469b089afd3f3a1a3",
+      "path": "topics/visible-flex-exact-nearby/results/R149-supplement-signed-genuine-local-collar-operator-and-anchored-reference-Green-matrix.md",
+      "role": "GLW_11",
+      "sha256": "c9f6e2142f9442350e45a45a3d2096860d507ef8fe3db87d3e5429f7000c68b0",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 6319,
+      "encoding": "utf-8",
+      "git_blob_sha": "d1d2d0eceda0be748b66f7441700fce1aa6e939a",
+      "path": "topics/visible-flex-exact-nearby/results/R149-supplement-signed-free-first-wave-and-correlated-genuine-potential.md",
+      "role": "GLW_12",
+      "sha256": "d7ab6241aabc17f85eab1c8c4af49ed8c5f2f45eee85e96080a48f8491ad3e4d",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 3637,
+      "encoding": "utf-8",
+      "git_blob_sha": "76b93c09e33dd0fb3f28c2044b0b3efb372030de",
+      "path": "topics/visible-flex-exact-nearby/results/R149-supplement-actual-whole-signed-cut-seed.md",
+      "role": "GLW_13",
+      "sha256": "ed1ccb4be58a63527792cd77eec693ca02041d2f8333b6fab48c1732139e56cf",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 5769,
+      "encoding": "utf-8",
+      "git_blob_sha": "f108ae9e272db077cbe8765e51567ba1143d8a6b",
+      "path": "topics/visible-flex-exact-nearby/results/R149-supplement-first-genuine-source-through-the-physical-waist-and-common-input.md",
+      "role": "GLW_14",
+      "sha256": "34bccc6e9822771767527918644498e6fcf49b089ec64db6c480b8bf0ef627a9",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 10482,
+      "encoding": "utf-8",
+      "git_blob_sha": "b4dc5f5f21394c5163dacd40edc22d6cdb82b333",
+      "path": "topics/visible-flex-exact-nearby/results/R133-supplement-actual-complete-common-radial-potential-and-root-piece-image.md",
+      "role": "GLW_15",
+      "sha256": "6b6db11ba57bb1273bc84d352fc2318cc69bb982a5a4803e662903932a41cbf1",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 11950,
+      "encoding": "utf-8",
+      "git_blob_sha": "50f93ac88b606f212677b78495c3347e31129a1e",
+      "path": "topics/visible-flex-exact-nearby/results/R133-supplement-actual-genuine-common-radial-columns-and-old-circle-inverse.md",
+      "role": "GLW_16",
+      "sha256": "188cd24795061e44cb1d36bec707e453da40d89f33619df6d7f43af0ef97c1ec",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 27645,
+      "encoding": "utf-8",
+      "git_blob_sha": "9b8741b1508d7c3754d76f884d48a6af14d1194f",
+      "path": "topics/visible-flex-exact-nearby/notes/common_radial_potential_budget_ci/run-43685624307-1/execution.json",
+      "role": "GLW_17",
+      "sha256": "d4c48d613cad95a3ad67ccb965acc2e76dc4e7786634a6234850667607ea08e9",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 16120,
+      "encoding": "utf-8",
+      "git_blob_sha": "5e7669f1990e1c4e9e3769afe3641ef6d84b82a3",
+      "path": "topics/visible-flex-exact-nearby/notes/common_reference_columns_old_circle_ci/run-43688459733-1/execution.json",
+      "role": "GLW_18",
+      "sha256": "fabe59eed2174e92352f71b8a0e9d80ce8c127580806f5dab917345b05337f57",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 34986,
+      "encoding": "utf-8",
+      "git_blob_sha": "7d98ea7cf831c7da1ebddfe1c6e6e53761e0f89f",
+      "path": "topics/visible-flex-exact-nearby/notes/correlated_first_Airy_local_numerator_ci/run-43666374252-1/consumers/process.json",
+      "role": "GLW_19",
+      "sha256": "6396a554ab8401d709744b47315ab73830dfe2051937a980ecaab0efa8fc82db",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 4468,
+      "encoding": "utf-8",
+      "git_blob_sha": "5509938ecde44147ac10d0aaf8b67afe52cad544",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_collar_signed_laurent_enclosure.py",
+      "role": "GLW_20",
+      "sha256": "e797145349273c8cb0b659ae208722159c2422f1ce63fd63ddaf4fde38f48d5f",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 4481,
+      "encoding": "utf-8",
+      "git_blob_sha": "f68579848623481787fb138719e60fc9fa36099c",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_collar_laurent_terminal.py",
+      "role": "GLW_21",
+      "sha256": "ac9e7b224d93d2a126a60fe5e8a40769635ab69f8b33be1cb1033971b37257e2",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 3324,
+      "encoding": "utf-8",
+      "git_blob_sha": "82851fe91ef4b1144a66b789baff71946cf27d5c",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_collar_laurent_receiver.py",
+      "role": "GLW_22",
+      "sha256": "7ba5fbbbfcec269d19ae97472b18d3b36e63904f336a8bcdc96d7b02c2fd60dd",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 10764,
+      "encoding": "utf-8",
+      "git_blob_sha": "976e99b31d9f8b7ac0b45f58c7f3b877719ae9c1",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_collar_laurent_owner.py",
+      "role": "GLW_23",
+      "sha256": "290bce8a2056df6b098baa8ddd2c3b109884cb6c783267d2cd1bb595a02ae4ed",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 6409,
+      "encoding": "utf-8",
+      "git_blob_sha": "e711445291a02e64a832d8f3ae345deda673a239",
+      "path": "topics/visible-flex-exact-nearby/results/R149-supplement-signed-Laurent-terminal-column-and-physical-shift-reception.md",
+      "role": "GLW_24",
+      "sha256": "dd5552164a4fcc0a3e547d9f5adbdaa4ab6edb23224f15b1859bc91245aae04d",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 10000,
+      "encoding": "utf-8",
+      "git_blob_sha": "a8a91cc543e4837e7888d103442642a5b5d4403c",
+      "path": "topics/visible-flex-exact-nearby/results/R149-supplement-natural-frequency-reception-before-the-waist-readout.md",
+      "role": "ASQ28_proof",
+      "sha256": "fc353c2e793b5be6df5139ed18c006f5f784f9702d85b5ab7833edbb86285134",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 7127,
+      "encoding": "utf-8",
+      "git_blob_sha": "7cead51390e1ba0993688685cfd11f0d7da5377d",
+      "path": "topics/visible-flex-exact-nearby/results/R149-supplement-true-strict-cut-and-two-physical-output-windows.md",
+      "role": "ASQ29_proof",
+      "sha256": "abe1a95b43921636f3068fbb5f0fbe856f73d1243949514716b84da2bd4fb349",
+      "commit": "7a647d711f53a25189cd349d7f766dd5179bd8fb"
+    },
+    {
+      "bytes": 24180,
+      "encoding": "utf-8",
+      "git_blob_sha": "b3a1f54b2e834b392d3e93e2fb7a044fb42143be",
+      "path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_r177_unit_disk_natural_reception.py",
+      "role": "science",
+      "sha256": "35e1d323ffe17faf1131a5ec8da08fc53e34ef4ad1094c8cc22f92945bc8da9e"
+    }
+  ],
+  "kind": "R177_unit_disk_original_order_natural_frequency_inputs_v1",
+  "old_private_GLW_927": {
+    "bytes": 17192,
+    "run": "46146513475/1",
+    "sha256": "6a3c2d3ad1e26fcc032d37124a3448083b6af1ea9effc4e18904fcb3f29b76dc"
+  },
+  "old_registered_targets_recomputed": 0,
+  "parameters": {
+    "alpha_degree": 2048,
+    "bits": 320,
+    "grid": 8192,
+    "intermediate": 2240,
+    "natural_low": [
+      97,
+      1023
+    ],
+    "new_high_bands": [
+      [
+        1024,
+        4096
+      ],
+      [
+        4097,
+        1048576
+      ]
+    ],
+    "new_high_ratio": "9/8",
+    "original_inputs": [
+      97,
+      4288
+    ],
+    "radial_slabs": 16,
+    "power_enclosure": "dyadic_centres_with_uniform_complex_disk",
+    "source_gain": "15.50",
+    "old_band_source_run": "46269908633/1"
+  },
+  "repository": "Rogerhu12/math-research-public",
+  "repository_outputs": false,
+  "targets": [
+    "received_old_high_bands_with_new_signed_gain",
+    "unit_disk_ordered_927_by_4192_finite_reception",
+    "unit_disk_complete_local_source_right_action"
+  ],
+  "original_input_tree": "7a647d711f53a25189cd349d7f766dd5179bd8fb",
+  "received_old_actual": {
+    "run": "46269908633/1",
+    "job_id": 141368259393,
+    "canonical_bytes": 5192,
+    "sha256": "5ac93d5d0b4c808f586cae098b48ad8eff9e3a1cb56c44ce4e50dbb574d009ff"
+  }
+}
