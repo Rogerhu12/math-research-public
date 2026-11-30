@@ -25,3 +25,5 @@
 - [R1226：同一厚环带的真实有限弯曲与全法向积](R1226-a-finite-bending-of-one-thick-flat-space-annulus-with-congruent-nonplanar-exits.md) — 完整公开1000×2有理证书全正；D<4.64、r=.467、两商位移、真实两口互配，一帽仍待解。
 
 - [R1227：固定Bishop全闭截面的材料流障碍](R1227-a-closed-fixed-bishop-plane-profile-cannot-carry-the-R1226-material-slide.md) — 真周期Killing积分；动态空间闭连接仍开放。
+
+- [R1228](R1228-a-shorter-ellipse-band-admits-closed-nonconvex-comparison-spheres-with-the-material-and-thickness-margins.md)：真正闭非凸比较族的全材料/厚度/闭δE余量；带同g exact，两帽共同g仍缺。
