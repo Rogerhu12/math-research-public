@@ -620,3 +620,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：原反圆分Mellin与所有实际层的Honda整系数精确等价**：真实ρ与LT π的相位经全tame迹抵消，所有primitive字符的同Gauss比较给A=CHv_even=CHv_odd且CH单位。原阶≥j恰等价每层P_n∈X^(j−1)kerTr；点塔系数的归一与Col±分开。接全p^a原global整除可直接得坏通常Sha⇒原三阶零，未证∞非零。 [完整证明](../results/R1082-original-honda-mellin-all-layer-equivalence.md)。
+
+
+**R1084：原完整Pic导数到真正coherent Frobenius迹**：在所列ordinary研究p条件下保实际q线、全部proper classes及389方向；coset不依赖性和全FS不要求类群扩张分裂，p|h不除h。BP/Waterhouse/SGA5给O(−2D)所有正Frobenius层的允许整迹必要消失。极项仅−p、−1，排掉1−p捷径；未宣任何允许迹非零。 [完整证明](../results/R1084-complete-ordinary-pic-coherent-trace.md)。

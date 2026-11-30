@@ -227,3 +227,6 @@
 
 - 2026-11-30 05:40:41 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原全塔Honda–Mellin等价。根读IP4.1/4.5/4.6/4.9/4.11、Katz和原CH，核π=p〈u〉与物理ρ=pu、LT整isom的unit measure、全tame及primitive Gauss、同首+e_m和两个parity有界WPT。精确区分直接点系数与Coleman归一，unique normzero preimages付全层逆向。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开3976cb97382fd10f9680ceb70db12b48f6fa526b、私库81a843e826619e7c0586d1b6ae62258986d4e258，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:40:39 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:47:46 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表完整ordinary Pic导数/coherent迹。根读BP3.5/3.17、Waterhouse4.5和SGA5 III6.12，核full cosets、全q norm、未分裂类群、p|h、全Weil框与真实sheaf multiplier；把exact analytic order2改为仅所需≥2。O(−2D)去谱例外仍保holomorphic trace，非零留待原输入。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开3997b60cbdcdc1cfc13da5486f2701a2f2269e58、私库7aa5b9b6fd2a4baf8bceee9d293789caf53d4778，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:47:45 UTC；执行端均不可用，未执行成功。
