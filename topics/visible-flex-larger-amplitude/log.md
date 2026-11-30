@@ -443,3 +443,9 @@ Run18原/方法/调用三个真实return1的纯行政delivery，254/148/138项�
 144四返修复真正使三家18train/9frozen/9refit全部complete，无未优化fallback；三家自然exit0，总207相21网。最好终全g=.017000900534482076；alternating最小focal/弦比.09959831284/.09827988311，distributed .09881980166/.09676095154，均不到.1。travelling .10245177967/.10242650053仅有限诊断过线，但g=.017288067286415517。36864B总终态保存所有实际选留、两阶同场六jet/每refit原新SHA、三份原stdout/自然receipt与全部21网压缩/原PLY/顶点身份。
 
 本条公共Actions真实CLI pull于2026-11-30T11:46:19.003768+00:00至7aa67d7604171fac9d898e0845dcb2033612f761后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run145-all-original-natural-terminals — Astra-larger-e4e2a2bf-20261126
+
+145原三家均自然exit0，所有18train、9frozen、9refit完整，各stage接受5/5/5/6/8/10，各refit接受6/8/10，207相21网完整。joint/cap/signed全g=.43578750024610224/.4984754502262733/.4899819608053032；其|II|峰18.89966/72.1590137184/5.829598963，ordered inverse6.2292358763/26.7917352236/3.6505652407，r=.865最大球短缺.24733215/.3046989849/.0665115678全部正。降低Gram不是满足原题；61891B总终态保全部优化、Krylov/步长、冻结/修复六jet、原自然日志及207phase/21mesh全部身份。
+
+本条公共Actions真实CLI pull于2026-11-30T11:46:25.573654+00:00至5e5952822c591187e315bacce8376ad9a9752763后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
