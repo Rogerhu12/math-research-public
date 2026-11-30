@@ -45,8 +45,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api repos/Rogerhu12/math-research-public/actions/jobs/142238922831/logs > "$RUNNER_TEMP/frame.log"
-          gh api repos/Rogerhu12/math-research-public/actions/jobs/142245848537/logs > "$RUNNER_TEMP/levels.log"
+          gh api --allow-escape-sequences repos/Rogerhu12/math-research-public/actions/jobs/142238922831/logs > "$RUNNER_TEMP/frame.log"
+          gh api --allow-escape-sequences repos/Rogerhu12/math-research-public/actions/jobs/142245848537/logs > "$RUNNER_TEMP/levels.log"
           echo 'b069b3f7e6ea120e2a1301eaa6ba43656e6a03fa0361e4756e78da3335c7d598  3f95_r262_waist_actual_dual_roundoff.py' | sha256sum --check
           python 3f95_r262_waist_actual_dual_roundoff.py "$RUNNER_TEMP/frame.log" "$RUNNER_TEMP/levels.log" | tee "$RUNNER_TEMP/fixed-dual-comparison.jsonl"
           sha256sum "$RUNNER_TEMP/fixed-dual-comparison.jsonl"
