@@ -89,3 +89,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：原完整 Rankin 投影、单位分母与二阶修正（2026-11-30）
 
 两真实∞-cusp Eisenstein节经同一Petersson unfolding给左RC/右乘积比−L_L(p+1)/(√2 L_I(p+2))，Γ完全抵消，2/137原Euler均1。原高f整块rank1与权2 E274的固定全投影付ℓ_f(A_IH_I)为p单位。B=A_L−(E_(p,1,χ)+E_(p,χ,1))/2的全p轴/常数精确同余给[B,H_L]/p²整且每大p全空间非零。真正J-real有理下降及两实际Weyl关系付共轭周期同物理位等valuation，遂v(ℓ_f左/ℓ_f右)=2v(P_L^H/P_I^H)；原目标是指定左投影恰valuation2，不能用未投影修正非零或删Eis均值项替代。 [完整证明](results/R1082-complete-rankin-reader-and-quadratic-correction.md)。
+
+
+### R1082：原固定 Gaussian 两阶及完整角修正（2026-11-30）
+
+真实level M=64·137²、t=8·137²，137低项只经原f-new正交后移除。原左四平方格Z[√−2]⊕Z[√−2]274√−2·i严格改写为Gaussian conductors548/274两格，保全部权与重数。B/p=eG_L^p全q展开含constant成立，故B₂=(B−peG_L^p)/p²为真整模形式，除p²的RC有准确两项与Cartier返回。实际同L有限标的两个正常化子给C_j奇j0、C_(m−j)=−C_j，完整2^m iΦ(X^pY)=2C₀+Σ_even a_j C_j；C₀∈p且所有内角a_j∈p，原首项仍是带内角的完整表达，不以单最高角非零替代。 [完整证明](results/R1082-fixed-gaussian-orders-and-complete-angle-correction.md)。
