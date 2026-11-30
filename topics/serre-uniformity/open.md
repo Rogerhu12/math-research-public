@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-complete-binary-Selmer.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-variable-Cassels-Tate.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -8,15 +8,17 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 [R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。后续R1608已付fixed-P的完整共链总读取；actual V_M/高Γ、pointed输入与whole I/pI非包含仍待。
 
-[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)原finite-flat有界Cartier代表在同一物理strict框给精确全节点式(12)，κcyc≡(p−1)! modp²。下降Γ₀整x=0及完整低于p²递推付U_d∈xᵖ，raw误差阶p(p−1)²；原全部Sℓ≠ℓ节点的Kummer单位差即使除p也超窗口。指定pointed差H_Q不删；同字面H的PS微分缺陷与三个负槽(27–31)全保，未求原Ω/T₁/u_N及whole I/pI。
+[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)同一strict框的finite-flat有界Cartier、κcyc及模p²全主部见原文/前态；整x=0下降与degree<p²递推付U_d∈xᵖ，全部Sℓ≠ℓ误差除p仍超窗。原H_Q、PS三个负槽、Ω/T₁/u_N及whole I/pI输入不删。
 
-[R1520](results/R1520-original-actual-Frobenius-obstruction-weighted-CM-source-compensation.md)原sharp商的全部regular-lift差主部恰为Z₀/(A₁²f₁)，Serre trace=−1/δ。完整CM regular余项的Cartier为dlogV/(3δ)，故规定加权类W(J)=J(1/2)ᵖDI，J_∞实抵消。原Y自身的e_Q恰给反类，weighted DI与source总迹为零；母类unit不能关闭P3/wholeΩ/I/pI。
+[R1520](results/R1520-original-actual-Frobenius-obstruction-weighted-CM-source-compensation.md)原sharp商regular-lift主部、DI及CM regular余项真抵消；同一Y给反类。全部权/迹/κ沿前态，母类unit不能关闭P3/wholeΩ/I/pI。
 
-[R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。
+[R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化、原node四分支与两composition已付actual s,t modp²；相反支及d(xᵖ)/d(yᵖ)、Vélu主部/原第二列保前态，未决定任意Ω的A[1]/T₁/u_N或whole I/pI。
 
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；原T₁/old u_N/actual γ下一位的指定输入及wholeΩ仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1613](results/R1613-original-binary-Selmer-classes-and-a-nonzero-Cassels-Tate-pairing.md)原S₄平方类γ在2/d本身平方，与α=δ₂U因实际奇赋值独立。负位真Tate两线为〈(1,0)〉/〈(Mℓ,1)〉，n+e₂=2时两类给完整有理Selmer。两负位均奇赋值、b≠0且各一split时，F/F′的Sel₂(Q)都零；普通/扭cor使Sha(F/K)[2∞]=〈resα,resγ〉≅F₂²，指定CT配对=½，Sel₄→Sel₂像零。未从原完幂构成相反提升，故尚不排该支。
 
 [R1606](results/R1606-original-inert-denominator-and-the-complete-binary-Selmer-module.md)四固定A的Sel₂(Q)恰δ₂U；原偶倍Q与O在d的六标记好模型碰合，支付指定T₂整运输。每个负ℓ的全部H¹拉回落真实Tate线，严格群维e₂由全部bℓ锁定；ωU给实际cor原像，Sel₂(F/K)≅F₂^n⊕F₂[C₂]^e₂。与同F的R1572两p式相减，Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc；不需三检测，未以Sha非零排全负。
 
@@ -48,7 +50,7 @@ R1581/82原整T₃/mark、定向导子、全部Miller差与联合独立性保前
 
 R1572/74原双Selmer与Brauer掩码的完整局部式、同Z全部正负位和Sha三类条件保原文/逐字前态；未迫实际奇掩码或局部非零，不能以这些条件排全负支。
 
-R1529–1558同Z定向分母、真主元、两射线、四次Ξ/共轭2p式、相邻倍点与全部2/3/d尺度逐字保本次完整前态及各原文。同𝔷/Γ/−ε_i,S、θ范数−p、D4及|T|≪√pZ全保；主互反已满足。Q_adj负位自动，正位仍需非零；两CM迹差p²(dB²−3b²)、ρ0/等深抵消/无小正位全保。F(u,v)=B_r²无S因子，r=p保c^(2p)/±1；单位输入与BD同j/±24扭不排完幂。原最短相邻向量、halfpoint深度3/5和2/3界未给不相容。
+R1529–1558同Z全部定向分母/主元/射线/Ξ/共轭2p/相邻倍点及2/3/d尺度逐字保前态。同𝔷/Γ/−ε_i,S、Normθ=−p、D4、|T|≪√pZ和两CM迹差全保；主互反已满足。Q_adj负位自动，ρ0/等深抵消/无小正位不删；F(u,v)=B_r²无S因子，r=p保c^(2p)/±1。BD同j/±24扭、halfpoint深度3/5与2/3仍不排完幂。
 
 R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三像单位线、两反射与全p位尺度。R1518实际Tr(wD)=Tr(wΛD)=0、D0/τ0/调节子零、R1515共同互反的ρ₁=ρ₂及全零、R1522 Robert单位整格、R1524 D0每个Z位全裂、R1526 Pell零支仍未排。非零全球类不迫指定Z位不分裂；所有固定/变化权量词、Γ相位、全k及相邻原函数来源见上述逐字前态，压缩不撤条件。
 
