@@ -521,3 +521,6 @@
 
 
 **R1082：原J真实纤积、全部紧Kummer条件及原CM除子的首socle类**：四维格为T_E×_W T_g、R自由秩二；局部饱和逆像保全部H⁰连接类，负Sel=R e，正Sel=(p Sel_old,0)。原D_m=ε(t_p/p)e，其实际p可除指数为vλ(t_p)−1，首Kummer是W_sub中的overline(t_p/p)κ_W(χ(𝔭)Q0)，且子模到全L/pL的H¹注入。原bad迫真实子模类零；∞p非零仍未付。 [完整证明](results/R1082-actual-jacobian-fiber-product-socle-kummer.md)。
+
+
+**R1084：原完整proper mixed条件的校正degree-one coherent迹**：Waterhouse4.5给每个普通固定包全Pic，全部框数恒定；真实水平线与ringclass G的|D|/|G|平均精确给1/h类平均（自逆类仍两线）。原bad因此迫FixSum(H_I)+(2/|G|)Σ_D|D|FixSum(Kℓ·π2*F_I)=0；严格O(−bSS)与coordinate Frobenius给真正k-linear H¹迹，无semilinear伪迹。兼容非空包与原f单位仍不证明完整迹非零。 [完整证明](results/R1084-complete-proper-corrected-coherent-trace.md)。
