@@ -85,7 +85,6 @@ root于2026-11-30T12:01:49.567276+00:00在公共Actions临时partial sparse clon
 
 
 - **145原峰地址。** 三doubled最大曲率均在lower_face握边：cap(0.99512449,.03237280,t1)72.159，joint(−.99512449,−.03237280,t.953125)18.900，signed(.46034229,.03319597,t1)5.830；最坏法弦亦跨|y|≈.03。完整native/doubled原地址补入唯一总note，支持检查窄过渡的真实曲率费用，未冒因果已证。
-<!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull 203c62931aeb22063338360eb6b6edad9ec6f65a
 
 - **R1167。** 两整角运动帽collar跨真实flat/负K界面，强C²全相等距并接8条2.00长负K出口；深肩若两刚翼夹持，真实材弦给有限宽度障碍，不能只缩条。全2.85道/角隙/共同turn未付。
 
@@ -94,3 +93,4 @@ root于2026-11-30T12:01:49.567276+00:00在公共Actions临时partial sparse clon
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 9bf62a77d53986dc96072351c171c814af1dee2e
 
 - **R1170。** 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
+<!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull db8ee367c806a57dab6e4b9e4cf9828a99f1b2e5
