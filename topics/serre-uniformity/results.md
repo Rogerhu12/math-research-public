@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原级十六球谐theta与完整Fermat原函数**：[R1599](results/R1599-original-level-sixteen-harmonic-theta-and-full-Fermat-primitive.md)原完整坏p和降为级16权p的真球谐尖形式，所有p倍槽及秩零分解均付；同X(12)全部尖极阶<p锁唯一Fermat有限原函数。全XP含β1的Bézout核把指定χ下原P3双向化为该整条恒等，保实际r全前缀/P2/整除，未把圆点单位代首槽非零。
+
 - **同一带符号分母的二处与分歧CM素数深度**：[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
 
 - **原完整CM静态单位的真实一级修正**：[R1597](results/R1597-original-complete-CM-static-unit-and-first-p-kernel-correction.md)原完整静态σ=(1+x²/3)^(−6maξ)相对端点近似多+2aξx^(p+1)；N=m的f₂有唯一i=m−3槽，full差−96、UV差−48aξc_m𝔞^L。S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L，原纯核改为S₀u_m+S₂v_m，并同批更正R1576.19–20。全部log/Moore余项及ram2/3/6已付；参考首p、两接口和whole FP仍未定。

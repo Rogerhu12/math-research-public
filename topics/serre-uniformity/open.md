@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-two-and-ramified-prime-depth.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-level-sixteen-theta-and-full-primitive.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -32,9 +32,7 @@ R1588已付U₁/U₂显式整立方、U₀唯一非零类及Δ_R的ζ类/H(μ₉
 
 R1585原Z_*=(Z/3)Z在三处深度恰v₃(p+1)，全负ℓ估值界及模3^(k+2)非交换已付；高k模九全零支保留，详原文/逐字前态。
 
-[R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
-
-[R1581](results/R1581-original-integral-three-adic-mark-and-oriented-cubic-conductor.md)同a₃=0经实际晶体全忠实、剩余不可约唯一格及局部中心化子，整T₃同构提升原指定mark，故Θ在所有3位恒1。d处联合驯惯性至多4阶，Norm condΘ=R₃²。固定C=E=H₂^ι；负ℓ的𝔷侧二次惰且为唯一分歧度二位，原Ξ的S=O度一位未歧，Θ(Fr)=ζ₃^(−(ℓ+1)/3)。未得全局排除。
+R1581/82原整T₃与指定mark、定向三/六次导子、全部Miller差及联合域独立性保原文/逐字前态；好位三cube、标量补集二次行与本位全零均不删，未排实际Z。
 
 [R1579](results/R1579-original-marked-mod-nine-character-and-cubic-valuation-radical.md)同一模六标记的模九真差投到W=F₉φ，像W⋊D₄；原Tate非零幂零锁Nw=1。固定四次底的真三/六次Hecke角色在每个3∤vℓZ位恰两驯标签，导子Norm≈R₃²；两类反射的全Euler幂及全部Z坏位给R₃≫p^(256/103−η)。不要求与R₂支持相交，不假设p进非零，仍未排原Z。
 
@@ -51,6 +49,8 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 新扭迹/自然三临界/Gaussian/PL全部DONE不重跑，run/hash见HANDOFF及outcome；p131,t9自然D/p0与p1019旧解保，p743真Fp点已否一般SS互素。一般D/U与n/B无界，固定四M_d不代全部E；R1485仅四平移j，B₁=1不得套非整EDS。R1412满预算、R1415不足、外Selmer/中间门区别与JKP/Zhang撤回保持。全负、τ0/c1/调节子/Bernoulli/Wieferich及全部p进零继续OPEN。
 
 ## O1：原两jet及真实p进位
+
+[R1599](results/R1599-original-level-sixteen-harmonic-theta-and-full-Fermat-primitive.md)原完整坏p和降为级16权p的真球谐尖形式，所有p倍槽及秩零分解均付；同X(12)全部尖极阶<p锁唯一Fermat有限原函数。全XP含β1的Bézout核把指定χ下原P3双向化为该整条恒等，保实际r全前缀/P2/整除，未把圆点单位代首槽非零。
 
 [R1596](results/R1596-original-discriminant-two-order-bad-prime-involution-and-endpoint-characters.md)原Nx+2Ny标记精确升至判别式二整阶；真规范左右邻居同时保模4/λ与全部短行。坏p原V_F=D·P_F，P_F在整个范数圆取值为带权对合，平方逐点−Na；R₁的p+1圆点全恰单零。原完整权和的两端分别投到良奇Hecke的自/反自伴角色，T₃²=T₉−9I，三分母轨与角度权不删；指定常数P_F(0)及全P2仍未排零。
 
