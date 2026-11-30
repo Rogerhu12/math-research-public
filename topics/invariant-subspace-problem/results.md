@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整marked三次零面：线性余式整零原排除与全局唯一方向** — [R150-appendix-unit211-marked-cubic-entire-zero-linear-remainder-zero-original-even-polar-exclusion.md](results/R150-appendix-unit211-marked-cubic-entire-zero-linear-remainder-zero-original-even-polar-exclusion.md)。全原P奇部保立方eB项，旧F/H逆两次回普通极式；真实Frobenius商三基det/adj返1，所有误差/半权/厚度保。再以原C2/C3与递推付整个Φ零图的w0/M1，真实z=−M0/(2M1)，不倒n0；整Φ与一般HB仍开，数学0。
+
 - **整3+2全45列唯一FIRST：完整返回和冻结边界** — [4076实际回执](notes/2026-11-30-general-full45-FIRST-return-and-freeze-8542.md)及[五条完整metadata](notes/2026-11-30-general-full45-FIRST-metadata-8542.json)。120.108132614s/−14，全部15 NUM/DEN和45首一列返回；Hermite/δ/唯一目标/纯x/原普通尾未返回且冻结，不给空性或长度结论。
 
 - **整个κjet面／三条真实边线性恢复与完整四理想等价** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-jet-three-edge-linear-recovery-and-original-ideal-equivalence.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-jet-three-edge-linear-recovery-and-original-ideal-equivalence.md)。显示Fi与全部ED误差，两个字面和式回最高N及κ；原四条件等价ED/Π/两边行。真RD进一步给同尺度M=δMbar，三条固定K边、全P/H/mean/矩/尺度与相交nil保留，数学0；整κ仍开。
