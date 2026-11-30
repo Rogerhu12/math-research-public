@@ -125,12 +125,28 @@ def grids_for(p,shape):
     u3=np.unique(np.r_[0.,np.pi/3,theta,(np.arange(421)+.29)*np.pi/(3*421)])
     return [wall.Mesh(p,t,u,shape,k) for t,u,k in ((t1,u1,"training"),(t2,u2,"staggered"),(t3,u3,"ancestor_peaks"))]
 
+def inward_planes(value, jacobian, bounds, weight=.2):
+    # At t=1 this is the original hard wall. At t<1 a nearly saturated
+    # integral gains positive first-order room for the true nonlinear step.
+    active=np.abs(value)>=.95*bounds
+    if not np.any(active):
+        return np.empty((0,jacobian.shape[1]+1)),np.empty(0)
+    planes=[];rhs=[]
+    for sign in (1.,-1.):
+        v=sign*value[active]/bounds[active]
+        d=sign*jacobian[active]/bounds[active,None]
+        planes.append(np.column_stack((d,np.full(len(v),-weight))))
+        rhs.append(1.-weight-v)
+    return np.vstack(planes),np.concatenate(rhs)
+
+
 def constraints(grids,c,dirs,obs,base,inv,bounds):
     matrices=[];rhs=[]
     for mesh,old,b in zip(grids,obs,base):
         g,val=mesh.constraints(c,dirs,.81*old[0])
-        matrices.append(np.column_stack((g/b,-np.ones(len(g)))))
-        rhs.append(-val/b)
+        scale=old[0] if getattr(inv,"common_inward",False) else b
+        matrices.append(np.column_stack((g/scale,-np.ones(len(g)))))
+        rhs.append(-val/scale)
         a,w=mesh.curvature_planes(c,dirs,max(8.56,old[2]+1e-7))
         if len(a):
             matrices.append(np.column_stack((a,np.zeros(len(a)))))
@@ -139,6 +155,9 @@ def constraints(grids,c,dirs,obs,base,inv,bounds):
     for sign in (1.,-1.):
         matrices.append(np.column_stack((sign*jac/bounds[:,None],np.zeros(3))))
         rhs.append((bounds-sign*val)/bounds)
+    if getattr(inv,"common_inward",False):
+        gate,offset=inward_planes(val,jac,bounds)
+        matrices.append(gate);rhs.append(offset)
     return np.vstack(matrices),np.concatenate(rhs)
 
 def main():
@@ -147,6 +166,7 @@ def main():
         ap.add_argument("--"+key,type=Path,required=True)
     ap.add_argument("--steps",type=int,default=12)
     ap.add_argument("--sites",type=int,default=112)
+    ap.add_argument("--common-inward",action="store_true")
     o=ap.parse_args()
     if not 30<=o.sites<=260 or not 1<=o.steps<=40:ap.error("Use 30..260 actual sites and 1..40 steps")
     o.kind="pairs";o.out.mkdir(exist_ok=False)
@@ -154,6 +174,7 @@ def main():
     p=X.init(o);shape=p.extras[-1].shape
     if shape!=(175,278):raise ValueError(("Expected the genuine 176-span 92-mode physical family",shape))
     c=np.zeros(shape);inv=wall.Invariants(p,shape)
+    inv.common_inward=o.common_inward
     origin=inv.values(c);bounds=np.maximum(1e-6,abs(origin))
     integrals=stress.integral_directions(p,shape,inv)
     meshes=grids_for(p,shape)
@@ -173,13 +194,32 @@ def main():
         if not result.success:raise ArithmeticError(("Zero-position feasible LP failed",result.message))
         delta=np.einsum("rcd,d->rc",dirs,result.x[:n],optimize=True)
         chosen=None
-        for alpha in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+        rejected=[]
+        scales=(1.,.5,.25,.125,.0625,.03125,.015625,.0078125)
+        if o.common_inward:scales+=(.00390625,.001953125,.0009765625)
+        for alpha in scales:
             trial=c+alpha*delta
             measures=inv.values(trial)
-            if not np.all(abs(measures)<bounds):continue
+            if not np.all(abs(measures)<bounds):
+                if o.common_inward:
+                    rejected.append(dict(alpha=alpha,integral_indices=np.flatnonzero(np.abs(measures)>=bounds).tolist(),
+                                         true_integrals=measures.tolist()))
+                continue
             after=[g.observe(trial) for g in meshes]
             if all(v[0]<b[0] and v[1]==0 and v[2]<=max(8.615,b[2]-.000015) for v,b in zip(after,obs)):
                 chosen=(trial,measures,after,alpha);break
+            if o.common_inward:
+                failures=[]
+                for mesh,v,b in zip(meshes,after,obs):
+                    cap=max(8.615,b[2]-.000015)
+                    if v[0]>=b[0] or v[1]!=0 or v[2]>cap:
+                        failures.append(dict(mesh=mesh.name,peak=v[0],previous=b[0],at=v[4],kappa=v[2],
+                                             kappa_limit=cap,geometry_violation=v[1]))
+                rejected.append(dict(alpha=alpha,true_integrals=measures.tolist(),failed_grids=failures))
+        if o.common_inward:
+            emit("true_common_inward_trial_gates",step=step,parent=p.result["selected_field"],target=p.frozen.identity,
+                 predicted_common_epigraph=float(result.fun),position_norm=float(np.max(abs(delta))),
+                 integral_bounds=bounds.tolist(),accepted_alpha=None if chosen is None else chosen[3],rejected=rejected)
         if chosen is None:
             trust*=.45;miss+=1;refresh=True
             emit("true_peak_step_declined",step=step,trust=trust,baseline=[v[0] for v in obs])
