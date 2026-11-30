@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **完整普通覆盖／两个真实 B 行消平方坐标及共同三次头排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md)。原PB/PB1/EB保ε/ζ，得R0/R1及两真实D³头；完整共同头面由原Delta线性式和两二次式，不反其δ头生成两五次，模5固定10列adj常数回原，证明(2χ+1,3A−xc)=(1)。数学0，只付头理想、未付单头或一般J0。
+
 - **完整普通排除／HB 零均值整个负单位权 b=-1 面** — [R150-appendix-unit211-single-B-residual-zero-mean-negative-unit-weight-entire-original-mean-and-trace-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-negative-unit-weight-entire-original-mean-and-trace-exclusion.md)。原三mean与Λ依次付2z+3、x并给整个F=2x³+3x+4；真实G/D/d/f、全dual迹T0清为Tnum。完整模5三次商的五迹、实际D/d/Dd与短除给固定15列adj非零常数，回原得1∈(I,b+1)；只当前HBx0图付1+b，数学0，整HBx0未闭。
 
 - **完整纯证明／真 P13、H8 的 D 尺度一次两行与共同尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md)。真M△+δ(peᵀ+epᵀ)极化使δ²按原P13普通倍消去；完整FP/FH含r4²、ε0、εm和λ。给两行A0+A1δ/B0+B1δ及无新头Ω原节点返回，所有零头/实际K位置/尺度仍保；数学0，未宣称原图空，未重开Sy960冻结尾。
