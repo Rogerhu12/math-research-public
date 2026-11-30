@@ -167,3 +167,7 @@
 ### R935：完整闭圈上的两支余法向与空间Cauchy数据
 
 [完整证明](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)给出目标连接、闭圈转角与两支余法向的精确关系，构造唯一混迹及满足Gauss和三Gram一阶径兼容的空间二迹。局部实际C²延拓成立；邻带等距及整壳reach仍需另解。
+
+### R937：全边界路径刻画角登记
+
+[完整证明](results/R937-angular-registration-as-a-boundary-path-problem.md)把固定径叶的凸逐点约束化为所有有向边界路径条件，构造周期Lipschitz势，并在任意严格放宽误差下保完整硬领获得C²正角图；还给漂移两极流间的全圈正导端射。有限网络不等于连续可行证书。

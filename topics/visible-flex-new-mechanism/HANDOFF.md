@@ -8,7 +8,7 @@
 私库最近实际终端 pull 为 **2026-11-30 08:37:38 UTC / f507ee9332cbd72cc0bbe2ddb7a4e27e8ebf3cbe**；QUEUE仍为本会话进行中。
 已读根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次真正部分克隆/pull的全部重试轮均查README；变化只读差异立即执行，至少每小时。每结论真推，非快进立即pull --rebase再推至成功，禁止force。各次读过的实际commit由上述锚点和publisher receipt记录。本地exec仍无可用环境；公开Actions publisher实际CLI，API暂存不计pull。
 
-根12/15：完整证明直接results；没有冻结、逐字审读、双peer、独立重跑、唯一FIRST、多代祖档或永不重算前置。必要科学量可在公开Actions新算并如实计新费。仓库不放可复现整日志/证书，仅源码/参数/run/hash/简明结论；必要小状态可保留。旧整日志清理见632850cd及原note，不新增审查/归档前置。H<10KB/open<30KB/md<100KB/topic<200MB。公式美元定界，根16子代理显式astra/ultra。不得以时限、中间报告或现有输入失败停下。
+根12/15：完整证明直接results；不新增冻结/审读/peer/重跑/祖档前置。必要新科学量只在公开Actions算并如实记费；仓库保源码/参数/run/hash/短结论及必要小状态，不放整日志/证书包（原清理632850cd）。H<10KB/open<30KB/md<100KB/topic<200MB。美元数学；根16子代理astra/ultra。不得因时限、中间报告或输入失败停下。
 
 当前日志续写 [log-2026-11-30-continuation.md](log-2026-11-30-continuation.md)；旧log.md完整保留，只因单文件100KB上限另起续卷，不新增归档或审查前置。
 
@@ -39,7 +39,7 @@ F首run46377229438恢复C42后aid list键失败：0完整提案/接受，14853�
 
 独立旧34→36+4图：两真纬η1.061296/1.064728；补端0接受、全径Schur/拟合失败见notes/2026-11-30-r937-final-independent-latitudes-and-radial-material-design.md。未换g；原34整壳364测/0证/1044未决不迁新形。
 
-双硬领叶族/平顶流/调和V判据及空间伴随已刊；Q−β XΦSβ和原Registered反标保整像，纯登记不计XYZ。任意登记的调和面积矩η界、单正平方Gλ/双伴随及新按目标的残差通量后验完整证明现同canonical；RT0周期共边通量/有向全三角积分五件只对应真41，覆盖与误差未全过不授严格排除。新零模W1完整界/一空间伴随已刊，接独立42官档15356213173及其真两势；7广径带×完整3平移/9仿射=84空间维，固定原g，每接受须实解新势、W1下降且保5网/9相/旧有向球曲率。没有合格族。
+R937双硬领叶族/正流/调和V、空间伴随及任意登记面积矩误差已刊；Q−β XΦSβ及原Registered反标保像，纯图不计XYZ。真41的RT0有向后验未全覆盖，无严格排除；零模W1界/一伴随已刊，独立42后继84真空间列每接受须新势/W1降并保全几何。新完整边界有向路径判据对固定径叶及Dehn整数给全W¹∞角图充要；η′>η可保硬领C²平滑，两极流给全圆正导端射，见results/R937-angular-registration-as-a-boundary-path-problem.md。有限图通过不授连续可行。没有合格族。
 
 **R938**：原R924两桥的原g/硬端/reach已被全C²弱Codazzi排除精确等距，非有限1e−6排除，不再搜。当前固定R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1，L1=47/40、L2=13/20、γ=.08、b=1，真硬D/U/A及脉冲两矩保。材料D>.43/1.21、|K|<45/17不授空间reach。旧16/60/90/单场/432/compact及原144均自然完0whole；其成本/坏点在原notes，旧PL上界不迁光滑壳。
 
