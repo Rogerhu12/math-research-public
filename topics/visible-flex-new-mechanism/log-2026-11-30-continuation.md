@@ -163,3 +163,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 ## 2026-11-30 09:35:20 UTC｜题README新reach≥0.1D立即应用
 
 真实CLI publisher run46391032586在09:29:54发现题README变更而未推送72c7a49…，0科学量；根99c5ad8d…不变，题由d0432faf…变ac6f84d6…，仅差异在77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过：完成3及中间清单reach从.03D提高为.1D。所有子代理已通知，新求解按新目标，旧计算保原范围。该失败轮旧receipt未保存停止前的本地rebase后commit，不能补造；本次重新真实pull并记录。改共享.github/workflows/visible-cli-publish-reviewed-topic-during-outage-20261128.yml的已读题blob，并在检查前保存每轮实际pull的commit/blob，使未来规则变化也留完整记录；非快进仍立即rebase再推，不跳过差异检查。未发布R938整壳9件保原staging，待新.1D配置替代，不触发旧门科学。
+
+## 2026-11-30 09:39:11 UTC｜R937点上有限两基本形式构造
+
+完整[results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)直接登记：原形算子仿射场给四次PSD根与两号梯度；任意正T另可取固定切投影L=−γP、β²为相对最小特征值，使T−β²h=wwᵀ且新旧法向投影严格正，Hessian直接指定任意对称二形，可保/裁有号主曲率。紧支C²实现只授锚点及局部正则，支撑之间另验。仅把排版改为根规则美元数学，无新科学计算。新0.1D下R937正在改静体并另立全g，原两计算自然结果只供活动桥试种，不以点构造延续已不合新目标的旧完整静体。
