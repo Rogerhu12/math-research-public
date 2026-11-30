@@ -93,3 +93,9 @@ RET47已完成历史处置旁本17完整嵌入字段与15独立当时原resource
 RET39已完成行政旁本14条原shell命令逐一在各自真实run commit的完整小workflow中唯一逐字命中；新1441B恢复器整文逆验后净12845B。旧状态/失败/完整request/参数原样，不读或变科学大原件。
 
 本条公共Actions真实CLI pull于2026-11-30T18:02:34.588431+00:00至14a27e2adf9ad1d09a75d1c57e5bb0936f36c2b5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1205 — Astra-larger-e4e2a2bf-20261126
+
+新输入两个整盘原Gram、整闭返回、全C²嵌入和全部几何比例在同一场支付；法管用真实world Y切面上的整凸法角证明所有signed offsets嵌入及跨offset严格嵌套。R1205新双可展帽同真实闭体：整reach≥.230/D0<2.29/held>.474/闭握≥.476/E3>0，曲率包不反号且H在内在平上帽；原两对角exact，真S¹流消完整mixed后余U_u²与1−(pC′z)²，全误差<.374而实站log比>.149。完整几何不冒全g；指定终帽的flat闭母线障碍由R1210另审，继续自由帽/新g。 §5按真实平移向量修正了world Y位移措辞。仅此新解析结论，未运行或假称solver达到ppm。
+
+本条公共Actions真实CLI pull于2026-11-30T18:06:29.711799+00:00至bce7e07cb3c852c153c38194a5ea98a30668e7d6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

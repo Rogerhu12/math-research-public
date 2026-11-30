@@ -45,3 +45,5 @@ R1206真有限q=±.30完整闭体有reach>.295/D0<2.28/held>.535/闭H≥.56；�
 ## 6. 最新完整障碍与实际改向
 
 R1208对R1206原g/闭H给任意C²精确等距浸入的全像held<.160≤.080D，允许两帽和全部界面自由，连embedding/reach都无需假设。真上下K>0连通肩从H同位延拓，固定直线段，再用两条真实近弦控制剩余负K盘；不外推ppm。该原g/Grip已被排，继续换输入。
+
+R1205新双可展帽同真实闭体：整reach≥.230/D0<2.29/held>.474/闭握≥.476/E3>0，曲率包不反号且H在内在平上帽；原两对角exact，真S¹流消完整mixed后余U_u²与1−(pC′z)²，全误差<.374而实站log比>.149。完整几何不冒全g；指定终帽的flat闭母线障碍由R1210另审，继续自由帽/新g。 详见[完整R1205](results/R1205-two-moving-developable-disks-a-macroscopic-grip-rotation-and-a-periodic-orthogonal-coordinate-flow-on-the-whole-thick-sphere.md)；下一步必须真正改变空间返回或硬帽条件，不继续当前同一实站有底的标号场。
