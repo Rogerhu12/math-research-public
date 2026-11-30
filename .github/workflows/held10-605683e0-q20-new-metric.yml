@@ -1,11 +1,11 @@
-name: Held10 actual twofold microscopic 1152-span feedback at the accepted nonlinear Floquet annulus
+name: Held10 develop the complete locked R295 q151 M20 regular disk
 on:
   push:
     paths:
       - .github/workflows/held10-605683e0-q20-new-metric.yml
   workflow_dispatch:
 concurrency:
-  group: held10-605683e0-micro-m2-actual-annulus
+  group: held10-q151-whole-actual-disk
   cancel-in-progress: false
 permissions:
   contents: read
@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 350
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 7e97a9f568ff17004ca3b9e26e8b4e081df40206
+      RULES_READ: 490f2a5a897238caac36885e6f07144d5fa20560
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -32,113 +32,20 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          run-id: '46401640368'
-          artifact-ids: '15371560027'
+          run-id: '46445950602'
+          artifact-ids: '15391678210'
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/template
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46408240999'
-          artifact-ids: '15373097099'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-tensor
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46404846129'
-          artifact-ids: '15370794055'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-joint
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46410973518'
-          artifact-ids: '15375255230'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-basis
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46445785360'
-          artifact-ids: '15391722567'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/floquet
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46446456179'
-          artifact-ids: '15392085663'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/annulus
-      - name: Recover original finite shooting and native physical kernels
+          path: ${{ runner.temp }}/joint
+      - name: Bind source rules and develop actual disk
         run: |
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+          git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
           python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/m3-dn-sdk" @actions/artifact@2.3.2
-          python - <<'PY'
-          import os,json,subprocess
-          from pathlib import Path
-          p=Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
-          p2=Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json"
-          for rev in sorted({r["revision"] for f in (p,p2) for r in json.loads(f.read_bytes())["files"]}|{os.environ["RULES_READ"]}):
-              subprocess.run(["git","fetch","--no-tags","--depth=1","--filter=blob:none","origin",rev],check=True)
-          PY
-          git worktree add --detach --no-checkout "$RUNNER_TEMP/m3-dn-rules" HEAD
-          git -C "$RUNNER_TEMP/m3-dn-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/m3-dn-rules" checkout --detach HEAD
-          git -C "$RUNNER_TEMP/m3-dn-rules" pull --rebase origin main
-          git -C "$RUNNER_TEMP/m3-dn-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/m3-dn-rules" rev-parse HEAD > "$RUNNER_TEMP/m3-dn-rule-heads.txt"
-          s="$TOPIC/scripts"
-          w="$RUNNER_TEMP/m3-dn-work"
-          mkdir "$w"
-          python "$s/nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py" --repo . --output "$RUNNER_TEMP/m2-factory"
-          python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo . --dest "$w/recovered"
-          python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$w/recovered" --dest "$w/sparse"
-          python "$s/resume_m3/install_shared_tail_engines.py" --copy-from "$w/sparse/bundle/topics/visible-flexible-closed-surface" --source-topic "$w/periodic-source" --manifest "$w/shared.json" --export-modules "$w/shared-modules"
-          python "$s/resume_n4_tail/install_periodic_quadrature.py" --source-topic "$w/periodic-source" --manifest "$w/periodic.json"
-          python "$s/resume_m3/install_bounded_chord_tail.py" --copy-from "$w/periodic-source" --source-topic "$w/chord-source" --manifest "$w/chord.json"
-      - name: Solve and retain every actual full shooting field
-        uses: actions/github-script@v8
-        with:
-          script: |
-            const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),rl=require('node:readline');
-            const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'m3-dn-work'),rules=path.join(tmp,'m3-dn-rules');
-            const heads=path.join(tmp,'m3-dn-rule-heads.txt');
-            const client=new(require(path.join(tmp,'m3-dn-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
-            const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
-            const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/q20/twofold_micro_native.py');
-            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--source',path.join(tmp,'m2-factory/bundle/topics/visible-flexible-closed-surface'),'--template',path.join(tmp,'template'),'--floquet',path.join(tmp,'floquet'),'--annulus',path.join(tmp,'annulus'),'--tensor',path.join(tmp,'seed-tensor'),'--joint',path.join(tmp,'seed-joint'),'--basis',path.join(tmp,'seed-basis'),'--work',work],{env,detached:true,stdio:['ignore','pipe','inherit']});
-            const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
-            let ruleError=false;
-            const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});
-              if(git('pull','--rebase','origin','main').status||git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md').status){ruleError=true;try{process.kill(-child.pid,'SIGTERM')}catch{};return;}
-              fs.appendFileSync(heads,git('rev-parse','HEAD').stdout);
-            };
-            const timer=setInterval(check,3000000);
-            try{
-              for await(const line of rl.createInterface({input:child.stdout,crlfDelay:Infinity})){
-                console.log(line);let e;try{e=JSON.parse(line)}catch{continue}
-                if(e.event!=='scientific_packet')continue;
-                if(path.dirname(e.folder)!==path.join(work,'events'))throw Error('Invalid completed field folder');
-                fs.copyFileSync(heads,path.join(e.folder,'rules-read-heads.txt'));
-                const files=fs.readdirSync(e.folder).map(x=>path.join(e.folder,x)),name=['held10-twofold-actual-microtail',path.basename(e.folder),context.runId,process.env.GITHUB_RUN_ATTEMPT].join('-');
-                try{await client.uploadArtifact(name,files,e.folder,{retentionDays:7,compressionLevel:0})}
-                catch(err){await client.uploadArtifact(name+'-retry',files,e.folder,{retentionDays:7,compressionLevel:0})}
-              }
-              if(await done!==0||ruleError)throw Error('Original full-height nonlinear return incomplete');
-            }finally{clearInterval(timer);check();if(child.exitCode===null)try{process.kill(-child.pid,'SIGTERM')}catch{}}
+          python -u "$TOPIC/scripts/resume_605683e0/q20/regular_locked_cartesian.py" --joint "$RUNNER_TEMP/joint" --out "$RUNNER_TEMP/whole-cap"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-twofold-actual-microtail-terminal-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/m3-dn-work/terminal.json
-            ${{ runner.temp }}/m3-dn-work/events/input
-            ${{ runner.temp }}/m3-dn-work/actual-binding.json
-            ${{ runner.temp }}/m3-dn-work/worker-trace.jsonl
-            ${{ runner.temp }}/m3-dn-work/native-source/native-manifest.json
-            ${{ runner.temp }}/m3-dn-work/runtime.json
-            ${{ runner.temp }}/m3-dn-rule-heads.txt
-          retention-days: 7
+          name: q151-M20-physical-cap-${{ github.run_id }}
+          path: ${{ runner.temp }}/whole-cap
+          retention-days: 14

@@ -43,11 +43,16 @@ def read_base(tensor,capstate,disk,nb,Mxy,*,radius=R,slope=W,metric_sha=METRIC):
     with np.load(capstate) as z:
         assert z['metric'].item()==metric_sha
         b=z['b'].copy();H=z['H'].copy()
-    with np.load(disk) as z:
-        X=z['X'];x=z['r']/R;assert x[0]==0 and x[-1]==1
-        ft=2*np.fft.rfft(X[:,:,:2],axis=1)/X.shape[1]
     modes=np.arange(1,max(Mxy,max(m for ax,m in q if ax<2))+1,2)
-    initial=np.stack([ft[:,modes,0].real,-ft[:,modes,1].imag],axis=0)
+    with np.load(disk) as z:
+        x=z['r']/R;assert x[0]==0 and x[-1]==1
+        if 'xy_projected' in z:
+            if z['cap'].item()!=digest(capstate) or z['metric'].item()!=metric_sha or not np.array_equal(z['xy_modes'][:len(modes)],modes):
+                raise ValueError('Projected Cartesian development differs from the source cap or spectrum')
+            initial=z['xy_projected'][:,:len(x),:len(modes)].copy()
+        else:
+            X=z['X'];ft=2*np.fft.rfft(X[:,:,:2],axis=1)/X.shape[1]
+            initial=np.stack([ft[:,modes,0].real,-ft[:,modes,1].imag],axis=0)
     align=[1 if initial[k,-1,0]*float(q[k,1][0])>=0 else -1 for k in (0,1)]
     if align[0]*align[1]!=1:raise ValueError('Unexpected horizontal orientation')
     fit=np.zeros((2,len(modes),nb))
