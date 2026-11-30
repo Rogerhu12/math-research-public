@@ -358,6 +358,14 @@
             "ridge": 0.00006,
             "curvature_weight": 1.8
           }
+        ],
+        "replay_scales": [
+          1,
+          0.7,
+          0.4,
+          0.18,
+          -0.18,
+          -0.45
         ]
       },
       "opening_trials": [
@@ -574,6 +582,14 @@
             "ridge": 0.000025,
             "curvature_weight": 1.8
           }
+        ],
+        "replay_scales": [
+          1,
+          0.7,
+          0.4,
+          0.18,
+          -0.18,
+          -0.45
         ]
       },
       "opening_trials": [
@@ -753,5 +769,18 @@
       9720,
       2980433298061
     ]
+  },
+  "failed_shoulder_evaluation": {
+    "run": 46475341987,
+    "job": 142047865617,
+    "head": "bf63bb8f9706569039f4c7a04c1e9742d7fc9d6d",
+    "artifact": 15407655099,
+    "size": 1804654,
+    "sha256": "af61ffa012e4fc46f7995ac5b38961f621295f9d43f9c672692db4e086180b69",
+    "charged": [
+      4059,
+      1231588183468
+    ],
+    "terminal_error": "KeyError('replay_scales')"
   }
 }

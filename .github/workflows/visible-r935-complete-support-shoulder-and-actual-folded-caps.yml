@@ -59,9 +59,10 @@ jobs:
           fetch_archive 15394865201 "$RUNNER_TEMP/synchronized-terminal.zip"
           fetch_archive 15395573763 "$RUNNER_TEMP/radius-terminal.zip"
           fetch_archive 15404345530 "$RUNNER_TEMP/spectral-terminal.zip"
+          fetch_archive 15407655099 "$RUNNER_TEMP/paid-shoulder-read.zip"
       - name: Solve on two grids and measure the entire held-out shell
         run: |
-          python "$PROJECT/scripts/r935_solve_the_entire_shoulder_response_and_match_its_actual_folded_caps.py" --config "$PROJECT/computations/run-r935-complete-support-shoulder-and-actual-folded-caps.json" --inputs "$RUNNER_TEMP/retimed-source.zip" "$RUNNER_TEMP/observed-moment-shell.zip" "$RUNNER_TEMP/measured-ring-and-partners.zip" "$RUNNER_TEMP/observed-whole-waist.zip" "$RUNNER_TEMP/measured-gauss.zip" "$RUNNER_TEMP/measured-fixed-cap-poses.zip" "$RUNNER_TEMP/synchronized-terminal.zip" "$RUNNER_TEMP/radius-terminal.zip" "$RUNNER_TEMP/spectral-terminal.zip" --output r935-complete-support-shoulder-shells
+          python "$PROJECT/scripts/r935_solve_the_entire_shoulder_response_and_match_its_actual_folded_caps.py" --config "$PROJECT/computations/run-r935-complete-support-shoulder-and-actual-folded-caps.json" --inputs "$RUNNER_TEMP/retimed-source.zip" "$RUNNER_TEMP/observed-moment-shell.zip" "$RUNNER_TEMP/measured-ring-and-partners.zip" "$RUNNER_TEMP/observed-whole-waist.zip" "$RUNNER_TEMP/measured-gauss.zip" "$RUNNER_TEMP/measured-fixed-cap-poses.zip" "$RUNNER_TEMP/synchronized-terminal.zip" "$RUNNER_TEMP/radius-terminal.zip" "$RUNNER_TEMP/spectral-terminal.zip" "$RUNNER_TEMP/paid-shoulder-read.zip" --output r935-complete-support-shoulder-shells
           sha256sum r935-complete-support-shoulder-shells/summary.json >> "$GITHUB_STEP_SUMMARY"
       - name: Retain measured shells, independent points and the complete controls
         if: always()

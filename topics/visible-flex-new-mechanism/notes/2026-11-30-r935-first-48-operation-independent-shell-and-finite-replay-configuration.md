@@ -1,0 +1,7 @@
+# First independent read of the 48-operation shell and the interrupted full-shoulder spatial fit
+
+The run recovered the 48-operation parent of the sharp-Hessian and boundary-area branch and evaluated its complete independent shell. It then stopped inside the first fitted mode proposal because the configuration omitted the required finite replay scales. No complete new trial or accepted operation was recorded. The public run ended with failure at 17:58:40 UTC on 2026-11-30. Its 4,059 new scientific units consumed 1,231,588,183,468 exclusive nanoseconds.
+
+The independent relative Gram error was 0.8954274626633739. Its three component maxima were 0.8904823883599494, 0.791914522330719 and 0.33555475758820963. The curvature ratio was 2.440819517875003, signed squared rolling-ball margin -0.05244029935614753 and initial diameter 3.1729777064080285. The best sampled opposite-image separation was 0.8124103816088979 at 2.779568714160116 radians. The half-turn gave 0.808603474908937. The grip spanned 2.34625106814052, and the largest seam discrepancy was 2.27744386539177e-13.
+
+The corrected run restores that independent measurement and its prior cost ledger. Working quantities that were never serialized are rebuilt as new work. No mathematical exclusion follows from the numerical configuration error. Run 46475341987, job 142047865617, head bf63bb8f9706569039f4c7a04c1e9742d7fc9d6d. Official artifact 15407655099 has 1,804,654 bytes and SHA-256 af61ffa012e4fc46f7995ac5b38961f621295f9d43f9c672692db4e086180b69.
