@@ -1,12 +1,14 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-Mobius-height-mass.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-height-two-double-pole.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
 ## 原最低型：准确未付入口
 
-[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。后续R1608已付fixed-P的完整共链总读取；actual V_M/高Γ、pointed输入与whole I/pI非包含仍待。
+[R1611](results/R1611-original-height-two-isogeny-Artin-Schreier-and-pure-double-pole-detection.md)原真实首p同源系数给全局f的AS差与完整Hecke交换子；physical GM对H_(p²)的p²整除给W₂(DT)=−JT/2+(ℓ_H−e_H)A/2。实际Honda双极为单位乘T(s)，全A根检测整个V，故普通c_ord:V→Rbar/V亦单射，任何regular/whole V_M改动不能抵消。θ完整相位保留；尚未付原fixed-P总收缩到这些PP对偶的有源比较，I/pI末非包含仍开。
+
+R1538原实际σ不变与full ordinary trace、字面E/全部R_T和首p companion完整保留；R1611现在付整个纯V的双极及普通商单射。原fixed-P完整收缩已由R1608列出，指定whole residual向量仍须同一实际Hecke轨排核，不能只用母类或J单位。
 
 [R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)同一strict框的finite-flat有界Cartier、κcyc及模p²全主部见原文/前态；整x=0下降与degree<p²递推付U_d∈xᵖ，全部Sℓ≠ℓ误差除p仍超窗。原H_Q、PS三个负槽、Ω/T₁/u_N及whole I/pI输入不删。
 
@@ -146,11 +148,7 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 [R1608](results/R1608-original-complete-fixed-P-first-p-contraction-and-common-period-row.md)真实pP深层log中合并全Čech；section1/链/三CM两接口/cusp全覆盖。整trace先保1/(2e)、1/(6e)，原换基保物理核且全e节点同值，才精确化½/⅙。R1595全analytic与R1602完整static给同一actual F的全W/p²行；公共κΔ恰乘L₀，单位归一保I/Msat及z_j modpI，余δC=−3q₂/2−15/8+1/(4binom(r,L)²)。全有限Hecke输入已接回；实际V_M/高Γ、全部inactive与末列非包含仍开。
 
-R1602原两接口完整静态参考、全Weil有限étale迹、actual二p余项和κ_CM−b₀全式26–27已付；保原B_m/高Γ及full→UV一次除二。R1608现按同一actual F作完整全源求和，末门不变。
-
-R1597已更正完整静态σ的+2aξx^(p+1)遗漏：S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L；R1576.19–20同步改为S₀u+S₂v。全部ram2/3/6及零系数保原文/前态；参考值由R1602接续。
-
-R1595完整analytic的p与全部p+j高源及整数FP高尾截止已付，CM仅保j≡1mod3。原高Γ、真实尺度及2p正合消失保原文/前态，须和R1602静态项在whole I/pI总收缩。
+R1595/1597/1602原全analytic高源、actual S₂=−48aξ(3c_m−2^m)𝔞^L、CM/static两接口及全Weil有限étale迹均保于逐字前态和原文；R1608已按同actual F作总读取。R1611再付普通首p类单射；simple/regular、高源与原总迹仍可在fixed-P指定收缩抵消，尚须真实对偶比较。
 
 [R1586](results/R1586-original-E-exact-normal-reference-and-fixed-P-p-power-scale.md)原actual E-exact参考由raw对偶点控制完整二p极，Cartier仍落V₃并被E_m全杀。精细H_N给RX=32a*/5、两核15/8及全Ξ/κΔ/old/top，但FP.10的真首ψᵖ子项是pH_N，只读γ_N RX模p；R1584§5已明确改作精细reader。原p+j高源/CM/static/两接口及whole I/pI仍须总收缩。
 
