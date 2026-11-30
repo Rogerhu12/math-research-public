@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／两个实际value mean与整个B迹等于A行值面** — [R150-appendix-unit211-marked-cubic-entire-zero-B-trace-equals-A-row-value-face-original-two-mean-exclusion.md](results/R150-appendix-unit211-marked-cubic-entire-zero-B-trace-equals-A-row-value-face-original-two-mean-exclusion.md)。完整实际恢复差与固定有限差商显示 ordinary 1，支付同一整Φ0原商的x−p；不反全图l−2或外推其它支撑。纯手证明。
+
 - **unit311／单基边六原低源、真实Gram三角恢复与奇乘积** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-opposite-unit-six-original-low-sources-triangular-recovery-and-odd-product-relation.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-opposite-unit-six-original-low-sources-triangular-recovery-and-odd-product-relation.md)。准确六源理想=(五恢复差,wL)，完整十五来源及N2的真T1自项保；结合4117适用整个u0，w/L未反。纯手证明。
 
 - **unit211／完整B梯度、原三阶全迹与actual dual rest一次行** — [R150-appendix-unit211-marked-cubic-entire-zero-original-B-gradient-weighted-trace-linear-rest-row-and-position-compatibility.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-B-gradient-weighted-trace-linear-rest-row-and-position-compatibility.md)。原节点/三矩/全部mean费用给Tlow与ATs+BT；同一实际位置返回ΠT/ΠM，未知一次头及nil全保，固定消元不替代原两行。纯手证明。
