@@ -470,3 +470,8 @@
 - 这里仅使用此前已付c,h,Hg,Σ,b,R,l,v，l−2始终未在全图倒置；完整五变量差商给所有I标签。同一p,d运输回原x−p，实际K/A²/位置/其余P/N与三个mean未删，不称Φ0有限或空。4118 Tlow不是此证依赖。
 - 4119真push94e43f07704dd6892b84fbaee798a3adfe29307f，2026-11-30T20:39:45.058152+00:00真pull/read a3cd3698e4823aa7063b82b9170e99f524887311，两README未变。私库本地恢复后实际pull 20:40:30.890154，read cdfa43f13c98abeffea325d622136f17c984ddb1，根README blob1cc6a185未变，目标QUEUE精确匹配且clean；此前失败未算成功。
 - f9fec4整w0已根全文416行并核实际六列/原K/平方厚度，待独立发布。新K0草稿静审发现一次可变coordinateTags后改会污染旧DAG规则，执行前仅改列表快照并重定源/input身份，未登记/执行原稿；半权面与同K新输入继续。
+
+2026-12-01 04:44 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4121 canonicalf9fec4e8b8dc782a8714a4bb99084f074fe32e9f，14586B/416行。根全文独立手审原三次P的二阶系数、完整N的D项、P2/NB平方差(16)，并核m−1 PB/EB/D³与m2/7 EB/PC的全部常数/δB系数，数学0。
+- 303ee§1点读核同物理曲线和detK−25600；完整六列的confluent Vandermonde各指数、分块jet除L、有限/无穷混合chart的w^(r(6−r))三角变换及第六个自极化配对逐项核过。有限平方回填与v逆下降保所有nil，未以五列非退化跳步，也未迁uv0条件单位。
+- 4120实际push 33761b66028b4afabf41462e09e0631d3dc9652e；前次真pull/read ca4656140ba42275071721997596941fa9384db0，两README未变。私库20:40:30.890154真pull/read cdfa43f13c98abeffea325d622136f17c984ddb1及QUEUE状态已写HANDOFF。整个半权头ddf8全文224行逐式核过，下一独立结论；单边w单位原模型与K0新源静审继续，无数学运行。
