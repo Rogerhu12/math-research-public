@@ -279,6 +279,9 @@ def main(o):
     true_lower=0.
     previous_count=None
     base=None
+    stop=coarse_witness[0] if o.threshold is None else o.threshold
+    if stop<=0:
+        raise ArithmeticError("Need a strictly positive comparison threshold")
     for depth in range(o.depth+1):
         n=o.angles*2**depth
         file=framefile(o.work,n)
@@ -293,9 +296,6 @@ def main(o):
         pass_count=0
         current_upper=0.
         candidate_floor=0.
-        stop=coarse_witness[0] if o.threshold is None else o.threshold
-        if stop<=0:
-            raise ArithmeticError("Need a strictly positive comparison threshold")
         knots=sorted(additional)
         for span,(a,b) in enumerate(zip(knots[:-1],knots[1:])):
             coarse_count=max(1,math.ceil((b-a)*o.radial))
@@ -344,7 +344,7 @@ def main(o):
         if previous_count!=total-pass_count:
             raise ArithmeticError("Duplicate or omitted unresolved boxes")
         true_lower=max(true_lower,candidate_floor)
-        record=dict(depth=depth,checked=total,passed=pass_count,remaining=previous_count,
+        record=dict(depth=depth,threshold=stop,checked=total,passed=pass_count,remaining=previous_count,
                     current_upper=current_upper,passed_upper=passed_upper,true_point_lower=true_lower,
                     all_common_metrics_marked_pair=phase_best,
                     elapsed_seconds=time.monotonic()-started,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
@@ -353,8 +353,18 @@ def main(o):
         records.append(record)
         print(json.dumps(dict(stage="actual-correlated-chart-Gram-cover",**record)),flush=True)
         pending=pending_next
-        if not pending or true_lower>=stop:
+        if not pending:
             break
+        if true_lower>=stop:
+            if o.threshold is None and stop<h24_witness[0] and true_lower<h24_witness[0] and depth<o.depth:
+                # The selected predecessor point is insufficient for a strict
+                # comparison. Already accepted cells pass the larger h24 bound
+                # as well. Retain every old unresolved cell and all four children.
+                print(json.dumps(dict(stage="actual-initial-coarse-bound-now-tested",
+                                      former=stop,h24=h24_witness[0],true_point_lower=true_lower)),flush=True)
+                stop=h24_witness[0]
+            else:
+                break
         del chart,physical,frame
     whole=o.pilot_span is None
     success=whole and previous_count==0
