@@ -8,22 +8,8 @@
 
 开始时直接取得的当前提交为 `837c4fdea41e621264b3cd9dd658aca1abaf0847`。其课题树 `30aab0137711db07129c97c42b84d1b2ea4b4126` 有 12,005 条记录且未截断。历史提交 `60321451c058c6a51da58c37ae5ec6f2d1145f74` 的课题树 `22b07f5196012810bab15ff242ae83e227076420` 有 10,190 条记录且未截断。下列每项在两棵树中均有**相同完整路径、Git blob 和字节数**。完整 SHA-256 均来自原小 manifest 或原完整计划；没有为了补摘要读取候选正文。
 
-| 序号 | 相对于 notes 的完整文件名 | 字节 | Git blob 前缀 |
-|---:|---|---:|---|
-| 1 | `2026-11-13-geometry-six-control-preparation-q096-identity-grid.json` | 80511 | `b4a4145046b4` |
-| 2 | `2026-11-13-strong-current-stale-fine-geometry-preparation-r1-grid.json` | 92799 | `eca635fbddc8` |
-| 3 | `2026-11-13-strong-initial-laws-geometry-q106-grid.json` | 81513 | `c0eb9e222131` |
-| 4 | `2026-11-13-strong-native32-stale-fullmean-geometry-preparation-r1-grid.json` | 93798 | `0f4fb3534c3c` |
-| 5 | `2026-11-13-strong-q106-secant-fullmean-geometry-grid.json` | 81238 | `5850a8ffa77a` |
-| 6 | `2026-11-13-strong-q122-complete-mean-geometry-baseline-r1-grid.json` | 89815 | `d7d63c0dee17` |
-| 7 | `2026-11-13-strong-q122-fine-coarse-warm-geometry-preparation-r1-grid.json` | 91808 | `982a9f4f65ef` |
-| 8 | `2026-11-13-strong-q126-current-m32-geometry-baseline-r1-grid.json` | 90611 | `552832f3d1d4` |
-| 9 | `2026-11-13-strong-secant-fullmean-geometry-prepare-baseline-grid.json` | 80779 | `2faad4aed414` |
-| 10 | `2026-11-13-geometry-six-control-preparation-five-regression-r1.json` | 48329 | `621debb9cb0e` |
-| 11 | `2026-11-13-strong-current-nine-geometry-session-recovery-r2-receipt.json` | 147007 | `a53d23da194b` |
-| 12 | `2026-11-13-strong-current-nine-geometry-session-recovery-r3-receipt.json` | 216444 | `fbc09f453e43` |
-| 13 | `2026-11-13-strong-old-frozen-notes-dedup-r1.json` | 228529 | `3825647f1f0e` |
-| 14 | `2026-11-13-geometry-carrier-curvature-r1.json` | 208914 | `611c8da57e17` |
+<!-- ended-admin-table 0 -->
+完整 14 项行政身份表与[原账本](../computations/legacy-derived-grid-recovery-retention-52-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 完整 40 位 Git blob、64 位 SHA-256、原证据身份、恢复提交和可实施删除项在 [完整 provenance](../computations/legacy-derived-grid-recovery-retention-52-provenance.json)；本表的短前缀只便于阅读，不是实施标识。
 
@@ -113,3 +99,5 @@ git show 837c4fdea41e621264b3cd9dd658aca1abaf0847:topics/visible-flex-larger-amp
 
 本批没有读取十四个候选正文，没有解压大 gzip，没有本地执行科学、AST、编译、测试算例或数值重放。这里也不增加一个必须先重新计算旧科学才能开展当前工作的门槛。未来如需科学重算，须在获准 runner 使用其真正完整原输入与源码；新返回不自动获得旧报告的字节身份。本批提供的立即可用恢复机制是固定 Git 对象。
 
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-derived-grid-recovery-retention-52-provenance.json","bytes":58506,"sha256":"150e80909f4bdafd6c178930268adfe95ef5d47660f278e5b28f52fe97c3b237","git_blob_sha":"10b3d93b66a11a4c67b5d87edc7761a68064b9c6"}],"original":{"bytes":14660,"sha256":"4ac15765b3455d361cf459fbbcd67242aa1c5d4167fdfe8f52abdb9e3214adee","git_blob_sha":"3384812f22531de23799782bacb71d2501e8f7ea"},"tables":[{"groups":[[0,"candidates"]],"labels":["b4a4145046b4","eca635fbddc8","c0eb9e222131","0f4fb3534c3c","5850a8ffa77a","d7d63c0dee17","982a9f4f65ef","552832f3d1d4","2faad4aed414","621debb9cb0e","a53d23da194b","fbc09f453e43","3825647f1f0e","611c8da57e17"],"header":"| 序号 | 相对于 notes 的完整文件名 | 字节 | Git blob 前缀 |\n|---:|---|---:|---|\n","row":"| {$n} | `{path:base}` | {bytes} | `{$label}` |\n"}]} -->
