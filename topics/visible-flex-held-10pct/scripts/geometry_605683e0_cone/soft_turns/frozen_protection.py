@@ -18,7 +18,7 @@ from solve import digest,model,setup,write
 import turn_profile
 
 
-def native(source,seed,lam):
+def native(source,seed,lam,gap=None):
     r,x,y,p,sc,s,poly=warm.read(seed)
     if not r["fixed"] or "frozen_core_gap" not in r:raise ValueError("Require the truly fixed physical gap seed")
     broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]
@@ -29,7 +29,7 @@ def native(source,seed,lam):
     turn_profile.Turns=Actual;_,cls=setup(source);port,_=more_modes(r["modes"])
     obj=model(cls,port,r["requested_q"],r["modes"],True,r["peak"],r["turn_caps"])
     obj.pscale=sc.copy();obj._core_key=None
-    broad.install(lam,1.,r["turn_caps"],fixed_gap=r["frozen_core_gap"])(obj)
+    broad.install(lam,1.,r["turn_caps"],fixed_gap=(r["frozen_core_gap"] if gap is None else gap))(obj)
     resp=json.loads((seed/"response.json").read_text())
     end=Boundary(obj,resp["cap_angular_modes"],resp["cap_radial_degree"],disk=broad.DISK)
     end.cap.initialize(seed/"cap-field.npz")
