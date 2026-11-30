@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1570：原三列的完整截断商与单一 Euler 原函数**：[R1570](results/R1570-original-Miller-three-columns-and-single-Euler-primitive.md)原D(r)有可直接求导的截断整商；全部列精确为6c_(a−i)E_(2a+1−i)，两自由列为E₃/₂/E₁/₂，偏置r₀全保。Gauss相邻式使三CM行只读同E₁/₂及真实P′；K″保非齐次源，物理拉回为−6Ha·du/(2y)。尚未证一般增广det非零。
+
 - **R1569 全母测试满秩、全部CM三角矩及真实邻居极集（已证明）**：[R1569](results/R1569-original-full-mother-rank-and-complete-CM-triangular-neighbor-spectrum.md)全deg≤N测试→U_d满秩g，窄d₂…d_N另缺两真实低槽；不自动满秩。全部g个原母矩为同C_(12h+7)的单位三角列，保B1/六次尖。新O′=O+2Oj,j²=−1有6(p+1)真邻居，i<p唯一整分解给同一Φ；准确2g个单极u^(2g)+1/4、与分子互素、Φ0=0，C7=−49Φ(−1/27)/(48D₀)。各项单位不推原指定和非零。
 
 - **R1568 全部原Padé标记和的二同源伴随与短矩阵（已证明）**：[R1568](results/R1568-original-two-isogeny-adjoint-and-complete-Pade-source-short-matrix.md)原全部S_j经三条实际二边与带分歧留数，等于g个指定母矩配同一(2g−2)×g底域矩阵。U_d=−36/(−16)^g Tr[z^(1−g)W_d/(z+32)]为deg≤g−1，多项式系数仅三次Newton；v0迹真消、v1母端值保。原已知低段E必须在像内，至少g−2条左核约束；未把维数或有限probe代统一失配。

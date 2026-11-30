@@ -360,3 +360,11 @@
 - 新O′真6(p+1)邻居与唯一i<p整分解给同一Φ的完整2g单极、Φ0=0及C7常数；留数单位不代值单位。
 - root核全部角色、两端次数、六单位和与常数；压缩H/open前态保全，继续三实际D列的一般det。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 18:04:20 UTC读806d5c50f4eefe7977e07ecfd6b7ead926b3a50f，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1570 原三列的 Euler 读取
+
+- 证明并纸核原截断整商、全部6cE列和完整偏置r₀，不对余式的单点代式擅求导。
+- Gauss相邻式、j287496行、j54000两普通导与物理椭圆拉回全保，K″的P′源明确。
+- 一般增广det仍开；九素四行/母三行窗口已付，不重跑或扩扫。
+- 终端不可用，复用现有rules-sync请求实际部分clone/pull及两README差异；尚未把请求冒称已pull。
+- 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 18:13:20 UTC读80b45c70cd14ae14599b7bb5dd681c6a696cde55，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
