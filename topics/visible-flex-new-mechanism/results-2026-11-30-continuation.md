@@ -287,3 +287,7 @@
 ### R935：完整周期Cauchy后九次真实空间更新
 
 [H7自然实返](notes/2026-11-30-r935-nine-cartesian-changes-after-the-retimed-cauchy-shooting.md)登记同新g、独立H5父链的九次训练接受与全失败的独立观测；453666538575ns真实成本，不混入H6或H8。
+
+### R938：702个真空间方向的八次工作接受
+
+[完整实际短记录](notes/2026-11-30-r938-eight-sparse-geodesic-steps-and-the-independent-radial-defect.md)保三网及独立径向缺口、宏观倒退和67765325143ns真实成本；没有一步满足全部有限门。
