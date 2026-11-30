@@ -384,3 +384,11 @@
 - 同一全球自正交像锁交替型和两条精确维数式；两素数条件下再由真模六运输得两个独立三阶Sha类。
 - 结果仅条件性限制同一实际Z，未强迫检测/支集，不关闭全负或任何零支；继续实际二theta/Brauer输入。
 - 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:21:16 UTC读41ae6e3279850d5a403b73f11aaedfcead91e5d6，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1573 两deck及actual CM临界
+
+- 正侧B0的b⁻²真实极沿全SS finite-part保留；原λ₀、kA与负侧λ₁分别按三轨选取。
+- R1555同good-frame N=p比例一与全ram6，连原全部低normal的公共因子，给actual CM临界−m²系数。
+- 全RC+CM analytic的低卷积消去；真实新增极项留下−9/4，两个deck公式同框，不把部分非零当全行。
+- root回读1213/1555并核极界、相位与两数值；继续SS critical差、static、完整FP及两接口。
+- 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:24:57 UTC读47221643f01be8c9a76dcedeb6ac0f7e67b7d822，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

@@ -124,6 +124,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1573](results/R1573-original-both-deck-meromorphic-RC-and-actual-CM-critical-source.md)正T₁=bR须保R在B0的简单极；原λ₀和同有理J给全SS→CM，含kA。真good-frame N=p比例及全ram6锁CM临界−m²c_mνℓ_(n+1)e₋₁/A₁，故两deck同一SS_RC+CM_an为−16c_mνe_n/A₁−9c_mνℓe₋₁/(4A₁)。SS两critical差/static/FP与I仍保。
+
 [R1571](results/R1571-original-meromorphic-RC-complete-SS-contraction-and-CM-finite-part.md)原T₁负deck双极来源用同一J_S及E₀原函数全局移到CM；全SS权/两个ram3保，∞由真次数界无留数。Σ_RC=A₁⁻² CT𝒞_m(K₁,Ê_S)允许CM t⁻¹，新增4mc_mνℓ_(n+1)e₋₁/A₁；actual critical另留9(λ_(m+2)e₋₂−λ_(m+1)e₋₁/2)。全FP/p、static和I仍未结算。
 
 [R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
