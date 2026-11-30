@@ -575,3 +575,7 @@
 [R937-convex-angular-registration-and-a-one-dimensional-twist-condition.md](results/R937-convex-angular-registration-and-a-one-dimensional-twist-condition.md) 将全部正角登记的完整相对三Gram约束写成同一势梯度上的Lorentz锥与椭球交；每个端扭整数内是凸问题。显式归一弧长子类进一步只余一维扭速区间及其积分条件，含边界退化、周期、硬领和C²正则性说明。
 
 [真实十七步有向失败及三次实修](notes/2026-11-30-r937-directed-seventeen-step-failure-and-three-actual-local-repairs.json)：44672标签揭露旧稀网遗漏；原17形的纯角登记严格不能到1e−6。3真实局部空间修正成20步，dense eta=.87496、接触缺陷.19389仍未合格，继续真空间修正。
+
+### R938｜同一真轴的特征兼容修复与完整周期壳
+
+[R938-characteristic-repair-endpoint-submersion-and-a-periodic-Gauss-field.md](results/R938-characteristic-repair-endpoint-submersion-and-a-periodic-Gauss-field.md) 给出保持Gauss与原k零集的剪切修复、非零k段的端点六自由满秩、沿完整轴同时匹配两Codazzi的周期SL₂角场。高阶零、材料拼接正则、射出吸引范围均明列条件；不把有限测量当精确射出根。七件实际后继直接接原正轴32参数，增加真窄角层并保留两网所有原标签，重新检验实际四份全壳数据。
