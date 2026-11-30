@@ -28,6 +28,7 @@ def module(name):
 read=module("3f95_strong_99958_signed_history")
 prod=read.prod
 legacy=prod.legacy
+ring=module("3f95_strong_99958_ring_centers")
 kernel=prod.load("3f95_strong_99958_sobolev_exchange","d73536eca14d37fc568f3fd13a71840427b1598a6875babb66af00386b9a455d")
 digest=prod.digest
 emit=prod.say
@@ -109,6 +110,8 @@ def solve(o):
         q=legacy.components(D.V,D.U)
         old,oldsites=D.scores(q)
         base=max(old)
+        if level==0:
+            emit("Sobolev-independent-ring-target-diagnostic",**ring.measure(D,q))
         prior,_=meter.prepare(W)
         emit("Sobolev-actual-parent",level=level+1,field=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
              peaks=old,sites=oldsites,signed_observations=prior.tolist())
