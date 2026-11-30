@@ -5,8 +5,8 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`cf10a0f2816a9c867b4feb88c7cb1377cf6c83c1`（2026-11-30 07:46 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
-- 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`185c0233b1b0bff93d926abee2a7cd748d11f24d`（2026-11-30 07:07 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
+- 公开规则已读提交：`866cf1008cfe66ccc7fe1aa7225edbe14bc7fa73`（2026-11-30 07:49 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`dff12067fde201b488d4a481adc2847fa00620c6`（2026-11-30 07:49 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后旧本地字节丢失，双仓已重克隆/真pull；按原Actions ID恢复所需完整场到`/tmp/held10-605683e0-artifacts/`，未取回者不得冒路径仍可用。
 - [接手时完整原H](https://github.com/Rogerhu12/math-research-public/blob/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-held-10pct/HANDOFF.md)保全部旧读头、原完整来源、本地未推状态。原R1–R127保留，不重做已登记结论。当前文献复核继续；Hu 2026-11原文与本仓库同源，不当作独立量化10%结论。
@@ -47,6 +47,6 @@ mixed15/M64 新诊断：[完整计数](notes/2026-11-30-605683e0-mixed15-m64-mes
 
 ## 当前继续
 
-1. 原53完整场已逐字恢复：run46372353310/artifact15355222179，SHA f89b074e…；[384修补及真实DN](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)保原F/J，原54×48场/74×24DN已实际返回，metric6.1858e−6仍失败。原prefix因旧FFT退出，修补后直接续归档场。原全深双场stitch仍运行，λ<1只算带48行临时接口项，最新λ=.0234375已远存15355543453；须λ=1归零并独验全55344行/真DN。原fine run46366984180已真到.06375（15355836649，残差3.7889e−10），并非满幅；cone run46372470126已恢复新.24原58完整SHA c8f8ef90…至15355362203，待新前缀联解。
+1. 原53完整场已逐字恢复：run46372353310/artifact15355222179，SHA f89b074e…；[384修补及真实DN](notes/2026-11-30-605683e0-q20-384-audit-and-short-DN.md)保原F/J，原54×48场/74×24DN已实际返回，metric6.1858e−6仍失败。原prefix因旧FFT退出，修补后直接续归档场。原全深双场stitch仍运行，λ<1只算带48行临时接口项，最新λ=.0234375已远存15355543453；须λ=1归零并独验全55344行/真DN。原fine run46366984180已真到.06375（15355836649，残差3.7889e−10），并非满幅；cone run46372470126已恢复新.24原58完整SHA c8f8ef90…至15355362203，[新前缀联解/全深入口](notes/2026-11-30-605683e0-cone58-DN-and-full-input.md)已发布；58真DN的metric1.31553e−6仍失败，继续实际升模。
 2. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
 3. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。

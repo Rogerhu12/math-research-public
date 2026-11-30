@@ -179,3 +179,7 @@ R130新锥切口的专属cone-spatial入口从原认证NPZ与fixed字段重建40
 ## 2026-11-30 07:46 UTC — 修补后原53前缀任务直接消费已归档输入
 
 GitHub REST workflow_dispatch明确返回403 `Resource not accessible by personal access token`，与额度无关。继续使用仓库已授权的push Actions工作流；仅该入口文件变更会触发，默认绑定原run46372353310/artifact15355222179及完整f89b074e…SHA，兼容既有显式artifact/base64输入。新任务直接原首F/J与真DN后联解，不重复1→53冷恢复，不触发仍运行的stitch。原数值、域和验收门完全相同。
+
+## 2026-11-30 07:49 UTC — 新.24尾完整58真DN与全深/原前缀双入口
+
+[完整有限域返回与新输入比较](notes/2026-11-30-605683e0-cone58-DN-and-full-input.md)：恢复2832原行逐位1.1413678e−10，59×48全态和74×24真DN/audit均实际返回；metric1.3155271e−6、形式K9.55996未过原门。三物理切口保全部24H/一二jet比较，.21虽首模小但高阶更大，原全深线性初猜在其满幅momentum求根失败，仅否该初猜。优先.24的专属两个原任务：从58归档立即真前缀联解；另在同一新g全部1152段由低幅原方程逐接受续满幅。全部真响应即时远存，完整新frozen profile与原数值阈值保持，入口和阶段solver_success不冒完整度量或二jet闭合。私库真pull至dff12067fd，根README无差异，QUEUE认领仍准确。
