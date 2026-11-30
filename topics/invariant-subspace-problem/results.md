@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／unit211 e2第二原中心、整相位下降与三阶接触位置式** — [R150-appendix-unit211-one-four-double-contact-second-original-center-phase-descent-and-third-contact-position-model.md](results/R150-appendix-unit211-one-four-double-contact-second-original-center-phase-descent-and-third-contact-position-model.md)：实际四列的完整湮灭模K^-1(f4·H0O1)，第二ν=K^-1(Yf4)以νU真实单位付款dν；相位由同位置整环唯一恢复，QR/KR/JR均给完整原误差。实际quartic pencil由V/H/位置恢复，ν/n逐列反向保true Ajet、∞、H重根与尺度。c43abc1d/11647B/SHA6d8a1b59，0程序，未宣整e2空。
+
 - **纯证明／rankH5单五重原三角恢复与完整mean双曲线** — [R150-appendix-essential-four-local-five-unit-rank-five-original-triangular-recovery-and-mean-conic.md](results/R150-appendix-essential-four-local-five-unit-rank-five-original-triangular-recovery-and-mean-conic.md)：同一τ/K核的真实P0/P1/P2/E0/E1/P3/E2在已付κ/p/h局部化双向等价于完整系数恢复与F=24ρ²+69ρχ+42χ²+40ρ+2χ+18；AB=27F−2774付两个线性单位，整F曲线以Aunit双向参数化，81Aq²+ph(A²+296A+22192)=0保q0。11666B/SHA c6b467c4，0数学程序；仅七源等价，余原梯度/固定K仍开。
 
 - **纯证明／u=β=0的c=3−2n整头面普通排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-c-leading-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-c-leading-face-exclusion.md)：真D节点给E9/J全误差，两个完整mean保零头后的线性项，普通得到α二次A2/B2；L=32B2−27A2与明确整数身份返回6724435968，整个c0含nil闭。只在β0付款c，M1/c给系数分母纯n的首一b二次，与原k四次配合仍保全12原源/同m。4dff0f14/7517B/SHA24364153，0程序。
