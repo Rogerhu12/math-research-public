@@ -82,7 +82,27 @@ def run(o):
         given=recorded[i] if i<len(recorded) else None
         choices=[]
         if given is None and o.sparse_physical:
-            if i==len(recorded):src.emit("two_signed_sparse_physical_fixture",**sparse_solver.fixture())
+            if i==len(recorded):
+                src.emit("two_signed_sparse_physical_fixture",**sparse_solver.fixture())
+                if o.fine_frame:
+                    from types import SimpleNamespace
+                    calc=module("3f95_r262_ascending_31b_projected_curvature")
+                    if active["field"]!=calc.FIELD:raise ValueError("The refined guard needs the exact 31b3 increment")
+                    result=o.work/"31b3-five-curvature-roots.json"
+                    calc.main(SimpleNamespace(original=o.original_proof,log=o.original_log,
+                              field=o.work/active["path"],base=bp,manifest=o.manifest,frame=o.fine_frame,
+                              out=result,depth=16))
+                    finer=json.loads(result.read_bytes())
+                    witness=list(finer["root_lower"].values())
+                    if witness:
+                        ts=np.array([float.fromhex(z[1]) for z in witness])
+                        us=np.array([(2*z[2]+1)*np.pi/(6*finer["nu"]) for z in witness])
+                        ngt=np.unique(np.r_[gt,np.clip((ts[:,None]+np.arange(-3,4)/16384).ravel(),0.,1.)])
+                        ngu=np.unique(np.r_[gu,np.clip((us[:,None]+np.arange(-3,4)*np.pi/(3*finer["nu"])).ravel(),0.,np.pi/3)])
+                        dense_guard=guard.physical_grid(family,meta,base_x,ngt,ngu)
+                        gj=fixed.physical(dense_guard,x)
+                    src.emit("true_31b3_guard_with_projected_witnesses",proof=quad.digest(result),signed=witness,
+                             full=guard.fixed.observation(dense_guard,gj),all_five_roots=finer["coverage"])
             for label,d,report in sparse_solver.model_directions(fixed,tail.curvature,opt,models,jets,before,dense_guard,gj,GUARD):
                 src.emit("actual_full_physical_LSMR_direction",field=active["field"],method=label,**report)
                 if d is None:continue
@@ -139,6 +159,7 @@ if __name__=="__main__":
     p.add_argument("--steps",default=12,type=int)
     p.add_argument("--sparse-physical",action="store_true",help="Use all 3150 clamped XYZ coefficients on fresh steps")
     p.add_argument("--recipe",type=Path);p.add_argument("--recipe-sha")
+    for name in ("original-proof","original-log","fine-frame"):p.add_argument("--"+name,type=Path)
     o=p.parse_args()
     if not 0<=o.steps<=20 or (not o.steps and o.recipe is None):raise ValueError("Unexpected number of physical iterations")
     run(o)
