@@ -1,7 +1,7 @@
 """Radial Parseval terms of a frozen threefold waist reference made from its physical literal tensor."""
 import numpy as np
 def parity(path):
-    f=np.load(path);m=len(f['ks']);c=f['c'].reshape(int(f['spans'])-1,2*m+1,3)
+    f=np.load(path);m=len(f['ks']);c=f['c'].reshape(-1,2*m+1,3)
     # Reflection u -> -u makes every mixed angular mean exactly zero.
     if np.any(c[:,:m+1,1]!=0) or np.any(c[:,m+1:][:,:,[0,2]]!=0):raise ValueError('reference is not exactly reflection-symmetric')
 def column(a):return type(a)(a.l[...,None],a.h[...,None])
