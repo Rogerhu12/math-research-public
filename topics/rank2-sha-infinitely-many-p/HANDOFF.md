@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用；01:09两库实际pull、01:18及本条发表前重试仍报No usable execution environment，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 536615b535aa1bc0b5e47a7941d1667c30395283；私库 820545485787909f48b8f0b16ba341ed3c8151c2；2026-11-30 01:27:46 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 fdaf974e882e845c4133cd4c631415312aaa097a；私库 08ca9ebfe6ec55813994120a42dfb19c97fa41db；2026-11-30 01:30:13 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -50,3 +50,6 @@ central全塔稿14d70dd与ordinary局部稿394adea已交根全文核：Y=IZ唯�
 
 
 [R1082有向矩阵标](results/R1082-moving-full-ray-oriented-matrix-marker.md)已根全文核发表：真全环反对偶、完整signed/unsigned矩阵迹、t=−1的det(1+Frq)及43本原twist J_K皆核。仍保原CM幂等；后续whole双腿HS与全谱消除不可偷过实际原图。
+
+
+[R1082固定c改号](results/R1082-fixed-pell-backgrounds-positive-genus-signs.md)已根全文核：c≡11 mod688且−1/128 mod389先固定；新d给两属正根数，Pell与类群/FL证明常数只依c。只消原c11强制零，不提供非零值。

@@ -482,3 +482,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：移动背景完整有向矩阵标已证明**：原两头整反对偶U₂=U₁∨(j)χ_d，真2p维trace用−σX^(p−2)E₊₋及N_CE₊₋，保u_r的unsigned carry；新t=−1给Uq=det(1+Frq)，需E[p]的a,a⁻¹且a≠±1。43处真twist correspondence经本原新向量43/42规范给J_K²=1、P±=(1±J_K)/2。全CM幂等仍在，矩阵非零不替原算术三杯非零。 [完整证明](../results/R1082-moving-full-ray-oriented-matrix-marker.md)。
+
+
+**R1082：固定Pell背景的两正属根数已证明**：原c11在p≡3 mod389给两负根数；先固定素c≡11 mod688且c≡−1/128 mod389，再取m=43c、cn=ds²，原Pell、类群密度一、FL与全ray头保持，4cn≡c² mod389使E^(−pd)、E^(43pd)根数均+。c独立于p，未给中央非零或p单位。 [完整证明](../results/R1082-fixed-pell-backgrounds-positive-genus-signs.md)。
