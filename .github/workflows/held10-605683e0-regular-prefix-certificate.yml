@@ -20,11 +20,11 @@ jobs:
           - variant: q120
             run: 46404846129
             packet: 15370794055
-            tensor: 15373097099
+            tensor: 15372314318
           - variant: q145
             run: 46404846129
             packet: 15370719165
-            tensor: 15373452187
+            tensor: 15374012368
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:
@@ -99,7 +99,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           artifact-ids: ${{ matrix.tensor }}
-          run-id: 46408240999
+          run-id: 46408890898
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/regular-prefix
@@ -114,9 +114,14 @@ jobs:
           path: ${{ runner.temp }}/regular-prefix
           if-no-files-found: warn
           retention-days: 90
-      - name: Enclose every radial and angular box of the actual representative
+      - name: Continue only the missing metric certificate and retain the paid geometry
         run: |
-          python -u "$TOPIC/scripts/resume_605683e0/regular_prefix/interval_geometry.py" --data "$RUNNER_TEMP/regular-prefix/tensor.npz" --out "$RUNNER_TEMP/regular-prefix/geometry-interval.json" --include-center --angular-quadrant 1024 --curvature 3.2 --support .32 --diameter 3.03 --witness 0
+          python - <<'PY'
+          import hashlib,json,os,pathlib
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'regular-prefix'
+          p=json.loads((root/'provenance.json').read_text())
+          print(json.dumps({'input_identity':{k:p[k] for k in ['raw_sha256','physical_sha256','metadata_sha256','metric_sha256','port_sha256','actual_primary','frozen_peak','turn_caps','physical_end']},'tensor_sha256':hashlib.sha256((root/'tensor.npz').read_bytes()).hexdigest(),'cut_sha256':hashlib.sha256((root/'cut-cartesian.npz').read_bytes()).hexdigest()}),flush=True)
+          PY
           python -u "$TOPIC/scripts/resume_605683e0/regular_prefix/interval_metric.py" --data "$RUNNER_TEMP/regular-prefix/tensor.npz" --out "$RUNNER_TEMP/regular-prefix/metric-auxiliary.json" --center-boxes 1024
       - name: Save all continuous bounds and any unresolved boxes
         if: always()

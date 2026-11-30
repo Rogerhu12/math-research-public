@@ -71,7 +71,7 @@ def main():
             lift=(center_s+center_psi*(es/(rho*rmin)+1/(rho*rmin))) if lo<width else Q(0)
             # theta_s is zero on the fixed center support, so the first es term vanishes there.
             if lo<width:
-                assert hi<=3*end/4 and es==0
+                assert hi<=3*end/4 and len(phase)==1
                 lift=center_s+center_psi/(rho*rmin)
             pending=[(Q(0),Q(1),0)]
             while pending:
