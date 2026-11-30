@@ -1,4 +1,4 @@
-name: 3f95 actual opposite round cap and joint full metric tail
+name: 3f95 one actual prefix for cap inlet and closed ring positions
 on:
   push:
     branches: [main]
@@ -14,7 +14,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code 494627fda598b0a0844a2728cd910805ee6bc4b8 HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 9456def5ee894a507c5a76c53672ad2271a7088c "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive cdc1c0982749f9a0359a78979c6b4b334c7530ed "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -66,10 +66,35 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
-          python -m py_compile "$S/3f95_strong_terminal_latitude_positions.py" "$S/3f95_strong_round_r329_cap.py" "$S/3f95_strong_round_cuff_actual.py"
-      - name: Verify the true six cap jets then fit joint physical directions on the unchanged complete target
+          python -m py_compile "$S/3f95_strong_fixed_prefix_pair.py" "$S/3f95_strong_round_cuff_actual.py" "$S/3f95_strong_ascending_vertical_positions.py" "$S/3f95_strong_closed_ring_flow.py"
+      - name: Verify true cap jets retained Rayleigh cuts marked inlet and ring flow derivatives
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_round_cuff_actual.py" "$RUNNER_TEMP/opposite-round-cap" \
-            --legacy-source "$RUNNER_TEMP/legacy_curvature.py"
+          python -u "$S/3f95_strong_round_cuff_actual.py" --fixture
+          python -u "$S/3f95_strong_ascending_vertical_positions.py" --fixture
+          python -u "$S/3f95_strong_closed_ring_flow.py" --fixture
+      - name: Reconstruct the same seven physical input files once
+        id: prepare
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_fixed_prefix_pair.py" prepare "$RUNNER_TEMP/four-real" "$RUNNER_TEMP/four-real.json" --legacy-source "$RUNNER_TEMP/legacy_curvature.py"
+      - name: Fit the actual opposite round cap and complete metric tail
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_fixed_prefix_pair.py" round "$RUNNER_TEMP/round-fits" "$RUNNER_TEMP/four-real.json"
+      - name: Fit actual ascending meridians with full marked speed and shear
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_fixed_prefix_pair.py" ascending "$RUNNER_TEMP/inlet-fits" "$RUNNER_TEMP/four-real.json"
+      - name: Fit actual closed ring speed shear and circumferential strain rate
+        if: ${{ !cancelled() && steps.prepare.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_closed_ring_flow.py" "$RUNNER_TEMP/ringflow" --prepared "$RUNNER_TEMP/four-real.json"
