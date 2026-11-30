@@ -585,3 +585,5 @@ B11真实非恒首弧后继：scripts/r940b_continue_the_accepted_full_sphere_qu
 [原λ4两U真实181/202次工作更新](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)：run46505863929两官档/数组/实际费用，独验仍失败，两支分别续。
 
 [C19真实全时XYZ零新增及新有序肩接触](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)：run46507589884，实际费用/官档/120角峰及两个材料O(3)分支。
+
+C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at_the_measured_shoulder_pair_and_material_curvature_peak.py，原19体、最新120角坏点、64/120训练与136独验，真实旧D标签保留。
