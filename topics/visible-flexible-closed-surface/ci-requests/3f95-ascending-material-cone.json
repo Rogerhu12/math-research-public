@@ -1,14 +1,17 @@
 {
-  "kind": "continue_guarded_4878",
-  "source": "3857f52ef9f77702177dbe6fe13adf07952872fc",
+  "kind": "latitude_crown_08e4",
+  "source": "dfd3947700ff1f244f8e8a94588bf4dbed9bfd7c",
   "steps": 8,
   "base": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
   "parent": "8333366613f6b9b4ffdd6b7effcf2aafea75a77fb979e1650b071aaefe554dec",
   "coefficient": "4465d6609e10d66ef1934dbfe9658969fa2c43d2ceb707fb4945609913773ea0",
   "recipe": "2026-11-30-3f95-r262-8333-ten-selected-controls.json",
   "recipe_sha256": "d47c1438a2b9aeb9ea4d3979778b0ff0ebc37ab4528d7486163014c764519a6e",
-  "request": "2026-11-30 05:39:24 UTC",
+  "request": "2026-11-30 05:53:10 UTC",
   "guarded_recipe_sha256": "692e7d5dbeaa3d837ec68f9cf8f066530491ba686835831ad8943b124ef73245",
   "guarded_parent": "4878c94e4c2df0f1f878288ef5a27456b15d01c9a5ca1b745a4b3bc3cc6ec637",
-  "guarded_coefficient": "666011dd23e95580381c79e2f7c40e9c9b134d0ac76b474db1a7512142d2211f"
+  "guarded_coefficient": "666011dd23e95580381c79e2f7c40e9c9b134d0ac76b474db1a7512142d2211f",
+  "append_sha256": "cc0c84994a3140f8259bf0e9a851ec55a04f2733f0774d89fde0ad1720e2e001",
+  "actual_parent": "08e4f74d2b4c6a132a333749ffece7af848de72dc557405bb2606a62c1ffc055",
+  "actual_coefficient": "3b1ee6803b8a11eaf9810370deda934a5a1ae83dd49985045536d9a685e4da0d"
 }
