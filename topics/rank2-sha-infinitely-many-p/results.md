@@ -83,3 +83,5 @@
 已证明：实际H=A⊕(O/π^d)^2且M>|R|+d时，完整Wχ的精确π阶为|R|+d；同一新core处两finite方向给strict长d，切换群循环，真FS及同一primitive点检测给等式。d+1≤p−1时原全binomial系数P_d modp真实非零，含完整c标架与对角p/π比较。 [完整证明](results/R1084-exact-faithful-heegner-index-and-primitive-full-binomial-value.md)。
 
 已证明：真三标签域包含原U；四支持同时finite/transverse翻转，固定三槽Boolean目标仅添16(p−1)标且先定计数再定深度。全部degree-p子域真faithful点、norm=pM_K、指定正usual一线WC核；唯一中性角色π³双short项，其余π双short。不宣称全三维整coaug格。 [完整证明](results/R1084-a-three-label-extension-with-a-prescribed-cubic-neutral-character-and-all-cyclic-kernels.md)。
+
+已证明：第三标签首向量定为−aL0−bL1后，唯一全导中性ν=(a,b,1)具有非零偶二阶、radical为真负点Z；同一全P_R的integrated F两正一次及真Z二次使dual理想余商k[ε]/ε²，原orbit维p³−2。中性C的全WC核0、norm/pM_K恰Z，F仍只在L真point及D有限cohom。 [完整证明](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)。

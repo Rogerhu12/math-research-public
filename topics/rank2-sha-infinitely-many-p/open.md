@@ -70,6 +70,8 @@ $$
 
 [各循环符号Smith](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)与[原U全负群](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)进一步给兼容初始first-coefficient/quadratic选择的同一U上Sha(U)[p∞]^−=(Fp)^(pr)，正有限商阶为|S_K^+|p^(pr−2d)。旧R0的全Tq^-冻结是此负号指数结论的实际输入；它未消除基域正号可除部分。
 
+[三标签全导中性与原整轨](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)已用真相邻core精确指数取出同一F的两正首层及负Z二层，残轨p³−2、dual余格k[ε]/ε²。其neutral cyclic全WC核0且norm多出Z。此处F在L是真point、在D是有限cohom；仍须付遗漏旧块的全finite行和真D整点格，再找与bad不相容的实际关系。
+
 ## 四、仍保留的其它原问题与计算入口
 
 原 E389 supersingular 路线的完整 Cartan 算术读者 $B$ 满足 bad $\Rightarrow\operatorname{FixSum}(B)=0$，而 $C^2(Bf_*)\ne0$。原群环迹、真实 $P(U)$ 包络、全部 horizontal mass 已付；仍欠同一个原算子的 trace 非零或合法算术反向对应。非零作用不能代替 trace。细节及原固定标签都在本次逐字归档和此前链。
@@ -161,3 +163,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：实际H=A⊕(O/π^d)^2且M>|R|+d时，完整Wχ的精确π阶为|R|+d；同一新core处两finite方向给strict长d，切换群循环，真FS及同一primitive点检测给等式。d+1≤p−1时原全binomial系数P_d modp真实非零，含完整c标架与对角p/π比较。 [完整证明](results/R1084-exact-faithful-heegner-index-and-primitive-full-binomial-value.md)。
 
 已证明：真三标签域包含原U；四支持同时finite/transverse翻转，固定三槽Boolean目标仅添16(p−1)标且先定计数再定深度。全部degree-p子域真faithful点、norm=pM_K、指定正usual一线WC核；唯一中性角色π³双short项，其余π双short。不宣称全三维整coaug格。 [完整证明](results/R1084-a-three-label-extension-with-a-prescribed-cubic-neutral-character-and-all-cyclic-kernels.md)。
+
+已证明：第三标签首向量定为−aL0−bL1后，唯一全导中性ν=(a,b,1)具有非零偶二阶、radical为真负点Z；同一全P_R的integrated F两正一次及真Z二次使dual理想余商k[ε]/ε²，原orbit维p³−2。中性C的全WC核0、norm/pM_K恰Z，F仍只在L真point及D有限cohom。 [完整证明](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)。

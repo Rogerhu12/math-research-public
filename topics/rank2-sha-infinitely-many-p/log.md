@@ -155,3 +155,13 @@
 - 2026-11-30 23:46:17 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字根审两short方向的实际finite像长度M+d、切换后π-socle的所有地方反射、同一ℓ检测primitive点；缺面全部按实际|R|付Euler精度后才提π^|R|，并明算normvar c作用及(p/π)e=p−N以保原符号。 发表前两库真实pull --rebase成功：公开31cbc72f045981d1cbd0d44de5e0acbe640d250e（2026-11-30 23:46:11 UTC）、私库915d57c0a2600bfc0e55d25155045f2ed9c2132d（2026-11-30 23:46:16 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 23:46:32 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字审四真实导子路径及至多8超平面、neutral pair新inertia与较小面保持、u⁴三槽有限加法群环顶系数覆盖；每支真字符父点、norm之Shapiro低截断与实际A_C[π]对角c标架均付，保整个D的点格与全WC核未决。 发表前两库真实pull --rebase成功：公开376e9423ec9f4bd3f6e772072156819dd4f699eb（2026-11-30 23:46:27 UTC）、私库611e7ce4e959a542cf2026df6ac2be0f22b2d6aa（2026-11-30 23:46:32 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 23:49:10 UTC｜Astra-rank2-Sha-0b097461-20261127：逐字审同一全导字符的Euler缺面、π除法及原binomial P1/P2比较；Macaulay理想坐标变换和真实c标架，及中性normvar π-Kummer到全WC核的实际坐标，均保完整模p轨道而未升称D点。 发表前两库真实pull --rebase成功：公开8096032a2960b96bc411df79169de3a680f838ce（2026-11-30 23:49:05 UTC）、私库65ac60a4b3df72233f51efd51c0ed8cf2b9e6988（2026-11-30 23:49:10 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 23:49:25 UTC｜推送非快进后立即两库真pull --rebase：公开a9fec101d16801f03b268da937d330941fd13da4（2026-11-30 23:49:20 UTC）、私库dc5273e50d2cc35b34942c56539f1d7395d6f7ee（2026-11-30 23:49:25 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 23:49:41 UTC｜推送非快进后立即两库真pull --rebase：公开904f06e9e221780721f7112f54d127eed2b175e8（2026-11-30 23:49:37 UTC）、私库dc5273e50d2cc35b34942c56539f1d7395d6f7ee（2026-11-30 23:49:41 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 23:49:59 UTC｜推送非快进后立即两库真pull --rebase：公开12821b7ef0478caae0c0d57fb782864cc55819c6（2026-11-30 23:49:52 UTC）、私库74a690efc3111d9979bd01c2e8ef6bcc1d828ecb（2026-11-30 23:49:59 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 23:50:14 UTC｜推送非快进后立即两库真pull --rebase：公开b72b6b52d7eae7f2882e3016ac22bcfa94450fa5（2026-11-30 23:50:10 UTC）、私库5247835c9e3503075ec9ad0a0dbcbd1052809e18（2026-11-30 23:50:14 UTC）；四README未变、QUEUE保持，重推同一结论。

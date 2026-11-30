@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:46:27 UTC，main 376e9423ec9f4bd3f6e772072156819dd4f699eb。
-私库：2026-11-30 23:46:32 UTC，main 611e7ce4e959a542cf2026df6ac2be0f22b2d6aa。
+公开：2026-11-30 23:50:10 UTC，main b72b6b52d7eae7f2882e3016ac22bcfa94450fa5。
+私库：2026-11-30 23:50:14 UTC，main 5247835c9e3503075ec9ad0a0dbcbd1052809e18。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -42,6 +42,8 @@ n=p同一适深导子上，原整个w在旧标降一层成全usual，全部faith
 
 rank-two负分歧核与transvection正usual核不可混；单循环p^a全WC核=Z/p^v⊕Z/p^(a−v)，小M/K全usual核=Z/p²X1⊕Z/pX2。原U的τ=res e非零usual且在M存活；j=0时它是原div的p²限制。Ω有限补项不可删。设d为基域可除余秩、g=dim S_K[p]、r为原标记数，真全平面给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K、I^p Sha(U)=0。所有混合C有同一WC源L及完整CT配对；两pure源的真实交叉秩δ给dim(pS_U)[p]=d+2g+2δ、dim S_U[p]=2pr−3d−2g−2δ。 新全strict群及整深提升给原U上xyα usual即原p^b精度为真point；双整norm饱和只花一位。先定B≥exp_p(S_K)+2再选U，xy杀整个usual Sha(U)[p∞]。当前继续寻找与此实际消子不相容的具名usual来源，或付新三标签整点格；非仅换名同一局部门。
 
+三标签新输入：实际每个faithful字符的完整Wχ有精确π阶|Rχ|+dχ，原点binomial系数按p/π与真实normvar对角标架比较。可令唯一全导中性ν=(a,b,1)具有偶二阶、radical=负Z；同一原F在L的残轨维p³−2，dual余格k[ε]/ε²；neutral cyclic的全WC核0，norm/pM_K恰Z。F目前在D仅为有限cohom；全域真点、两束遗漏旧块的finite行及其后真实矛盾仍须付，不能从各字符点性代替整格。
+
 ## 其它未闭输入
 
 E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open与归档。完整生产门未PASS，再执行须Actions预查任务数并保原输入、脚本/参数/run/哈希。
@@ -56,10 +58,8 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 
 [此前完整交接与已推结论](HANDOFF-before-native-fixed-minus55-complete-periods-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-full-conductor-neutral-quadratic-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[两完整CM有限周期](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)：固定−55完整属包、实际四分之一平移β与原−7包给kerN²内真实有限Tate测试点U；Λ0=[NU,D−]为本原p次根，原−959完整属读数Λ=[U,4YDη]=Λ0^(4H′)。原p射线另加χ−11(p)=−，保所有Pic标及剩余域norm；本原性仅属于比较分母，无无限p分子非零宣称。
-
-- 已证[exact-faithful-index](results/R1084-exact-faithful-heegner-index-and-primitive-full-binomial-value.md)：实际H=A⊕(O/π^d)^2且M>|R|+d时，完整Wχ的精确π阶为|R|+d；同一新core处两finite方向给strict长d，切换群循环，真FS及同一primitive点检测给等式。d+1≤p−1时原全binomial系数P_d modp真实非零，含完整c标架与对角p/π比较。
-
-- 已证[three-label-cubic-cyclic-kernels](results/R1084-a-three-label-extension-with-a-prescribed-cubic-neutral-character-and-all-cyclic-kernels.md)：真三标签域包含原U；四支持同时finite/transverse翻转，固定三槽Boolean目标仅添16(p−1)标且先定计数再定深度。全部degree-p子域真faithful点、norm=pM_K、指定正usual一线WC核；唯一中性角色π³双short项，其余π双short。不宣称全三维整coaug格。
+- 已证[full-conductor-neutral-quadratic](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)：第三标签首向量定为−aL0−bL1后，唯一全导中性ν=(a,b,1)具有非零偶二阶、radical为真负点Z；同一全P_R的integrated F两正一次及真Z二次使dual理想余商k[ε]/ε²，原orbit维p³−2。中性C的全WC核0、norm/pM_K恰Z，F仍只在L真point及D有限cohom。
