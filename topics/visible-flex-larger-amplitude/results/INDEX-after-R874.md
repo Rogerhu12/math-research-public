@@ -343,3 +343,5 @@
 - [R1160 — every complete marked meridian regains its speed on a nonplanar thick macroscopic sphere](R1160-every-complete-marked-meridian-regains-its-speed-on-a-nonplanar-thick-macroscopic-sphere.md)：整高度全经线径行原值、两真帽完整回归、独立reach≥.875/held>1.770；全误差<.377而真实mixed>.355。下一步须真实消第三行并检查端位可行性。
 
 - [R1161 — support normals force two separated returns and a spatial periodic solution continues on a fixed channel interval](R1161-support-normals-force-two-separated-returns-and-a-spatial-periodic-solution-continues-on-a-fixed-channel-interval.md)：指定末椭圆与固定握实际支持法像缺口排完整精确/正reach趋零序列；不同末迹另论。真三低点空间替代可固定2.74长区间同g小幅续，但不付闭体宏幅或帽。
+
+- [R1162 — one angular shooting parameter and a reversible spatial flow recover both diagonal rows on the whole thick sphere](R1162-one-angular-shooting-parameter-and-a-reversible-spatial-flow-recover-both-diagonal-rows-on-the-whole-thick-sphere.md)：一套全角λ+可逆空间流使整个同g闭体两对角精确，独立reach≥.870/held>1.769；真实mixed>.345。需从实体修第三行和全部端位回归，不能把两行当全g。
