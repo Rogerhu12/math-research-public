@@ -339,3 +339,5 @@
 - [R1156 — the first transverse gauss codazzi condition at the actual R1154 zeros and a compatible finite jet repair](R1156-the-first-transverse-gauss-codazzi-condition-at-the-actual-R1154-zeros-and-a-compatible-finite-jet-repair.md)：实际首横GC排原R1154未改零带的C³精确续接；显式有限simple-zero修复与局部全Gram O(y⁴)仅有限jet，不能冒全宽或1ppm下界。
 
 - [R1159 — exact full Gram continuation through every characteristic birth on a periodic strip of the R1151 sphere](R1159-exact-full-Gram-continuation-through-every-characteristic-birth-on-a-periodic-strip-of-the-R1151-sphere.md)：同g真实特征混合数据加非特征重叠给全phase周期正宽带三Gram精确、II<.95、±1法积；宽c₀P/N非整3.11通道，闭握与全端仍未付。
+
+- [R1160 — every complete marked meridian regains its speed on a nonplanar thick macroscopic sphere](R1160-every-complete-marked-meridian-regains-its-speed-on-a-nonplanar-thick-macroscopic-sphere.md)：整高度全经线径行原值、两真帽完整回归、独立reach≥.875/held>1.770；全误差<.377而真实mixed>.355。下一步须真实消第三行并检查端位可行性。

@@ -395,3 +395,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 R1159以真实Gauss–Codazzi特征斜率m,n在两条不同实数据线求解，有限阶输运收缩给所有出生/两cut phase切换真解；只在实际非特征中间线上接数据，二维重叠由同完整trace唯一性一致。六空间回归控制完全避开真零带，真实全周position/frame闭，单一固定正宽c₀P/N全相三Gram严格相同。全shape<.95与±1法积仅该真带；无实用宏宽/整肩/握/闭体宣称。
 
 本条公共Actions真实CLI pull于2026-11-30T11:12:43.588288+00:00至a26c04a39e1ed9016f3321df90ea263dde77f71b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1160 — Astra-larger-e4e2a2bf-20261126
+
+R1160在同初g真实全侧规定Fζ=U+P n_R，利用P奇/θ偶真实积分使两个rim与完整帽两jet返回，非平角圈为真实空间位置。全三行公式保H sinθ大mixed项；径行exact、角误差<.0111、全算子<.377但mixed>.355。实际非正交Gram下全II矩阵及完整signed offset图付自己的reach≥.875>.1D₀、held>1.770和握/δE；不冒小D意味着全g小。
+
+本条公共Actions真实CLI pull于2026-11-30T11:12:47.624140+00:00至7e3321bd34ac70dac5beac46e64e16f655f59b2c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
