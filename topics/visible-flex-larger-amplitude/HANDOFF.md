@@ -43,7 +43,7 @@ root于2026-11-30T05:23:47.601583+00:00在公共Actions临时partial sparse clon
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-reverse-46329533400-1.json) 双README真pull 8fde2d8064e7595eebace48b9e54a78cd6c2c58c
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull 07f6f6d2a8a19a9e762360dfc676ceab94282fd9
 <!--run137-original-rule-reads--> Run137 46348673087/1 双README实读 2026-11-30T03:42:15Z@65f70c644c116a5869cd6c54b21a12991a214de3 2026-11-30T04:22:24Z@4255fd4a4ba26feb1a841b6aab915d6485ebc73f
-<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull c175e6a23c900dc6a513d02cb110cc2b0cd662b2
 
 - **138已备启动。** 原137已完后换真实最坏谱方法：完整5网上下有向谱分离与每方向全实正负α二次包络，冻结原fda33/f834/同物理7901父，真96/M20、M40→192/M80精化。原4+4次，每次8交换×24全实割/5整几何，260min；6完整源/参一次普通main安装即触发，实际run/PID/退出待原job返，源码安装非科学成功。
 <!--run138-original-rule-reads--> Run138 46359284378/1 双README实读 2026-11-30T05:24:02Z@6022794f40233d95f82dd8ed94d8637c21c65c9f
+<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 4a882900f19c2252d2279c09c83e98ad908f54e1
