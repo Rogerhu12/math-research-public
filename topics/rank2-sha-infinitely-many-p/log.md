@@ -221,3 +221,6 @@
 
 - 2026-11-30 05:34:35 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表E137普通支原BDP下界。根读Howard2.1.3/2.2.10/2.3及BCK4.4/5.2、17–18，核CM split Cartan-normalizer、中央极限−I、原α稳定点递推、坏素点及ordinary局部传播。只用一侧KS包含，明确不套BCK5.1的大像主猜想等号；接固定全分母后仍保原∞非零缺口。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开846a606a77096a364305e0aea019a71dd7efd92e、私库0bc56b8fc63bd81a3af6a1c1441c65f7a7ecaefc，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:34:34 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:39:29 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表E137每个p^a精度的原全层两次整除。根逐式核J整性、完整norm的奇偶层区别、primitive strict test与full division联域中央−I、降至首非零残层和真FS全精度；另补唯一零迹Q_a的实际trace相容，不将levelwise结论直接冒充Iwasawa整除。H逐字归档并重整为当前已付路线/原缺口。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开4fc6987b44cafb49c03145d04df98a410debfb42、私库6aa5edb432af403e94da18da8ce4e57f585ed7e6，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:39:23 UTC；执行端均不可用，未执行成功。

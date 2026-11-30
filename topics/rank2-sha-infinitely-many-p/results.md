@@ -392,3 +392,6 @@
 
 
 **R1081：固定E137的普通支原BDP阶数桥**：双ordinary惯性轴、swap及中央−I替代大像假设，真实单位根Heegner稳定化满足Howard KS。BCK4.4和5.2(17–18)的一侧包含配CHKL通常紧Selmer界，得ord B≥max(s+,s−)−1。与超奇异支合覆全部大split−7 p；有限Sha-good假设迫同一固定b_nH_n³全S整，但原分母无穷尚缺。 [完整证明](results/R1081-cm137-ordinary-original-bdp-order.md)。
+
+
+**R1081：E137全p幂Heegner层的两次整除和真实相容**：在m=p^a精度保全部旧Artin、mixed faces及真finite–singular；严格正整格rank≥3提供primitive双row测试。坏通常Sha迫每个实际P_a∈X²kerN；唯一零迹除法点Q_a由原迹递推自动满足TrQ_a=−Q_a−2。尚无原点无穷p非零。 [完整证明](results/R1081-cm137-all-power-integral-second-division.md)。
