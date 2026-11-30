@@ -36,7 +36,7 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 **R940C：固定宽帽/收腰g，真C13。** [四整母线实步](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md) run46458281734/job141987165828自C9加4空间/0图，1467087629366ns；官档15399491928/227818B/SHA6b1c4e67…。独127×271 η.1313416707、D9.906506992/κτ1.059902304/held比.327474436，保上肩(.5208928571,5.1663580891)及全部旧峰。当前run46468127147以此真父做球面扭曲/全XYZ球联络和正整盘材料图，三轮后139×293/123角。纯图保原物理点法向云/反图峰，物理步重取D/八类全相球/整像，不借换标签藏曲率。
 
-[独立C10面积步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)和C8旧部分账按各note，不与13相加。正角图的精确面积定理不由有限积分代替；剩余剪切仍开。[全盘双Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)的J零+真球面积给三Gram，整边连续通量比给单射/畸变；有限能量/通量不作连续排除或证书。后继沿真13末态，世界射线图只在原嵌入已知时保嵌入，reach/宏动另实测。
+[独立C10面积步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)和C8旧部分账按各note，不与13相加。正角图的精确面积定理不由有限积分代替；剩余剪切仍开。[全盘双Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)的J零+真球面积给三Gram，整边连续通量比给单射/畸变；有限能量/通量不作连续排除或证书。[轴心全盘](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)给真实帽圆靶、全局正角图/正半径与C²整领，从而全相闭嵌入；薄领的三Gram/曲率及整像宏动仍须真解。沿最新实际父态推进。
 
 **R938：旧715/半幂/整领限原输入和原类，详open/notes；新λ4的完整初g固定，不跨材料相加。**
 
