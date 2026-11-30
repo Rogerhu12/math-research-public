@@ -1,0 +1,253 @@
+{
+  "schema": "eight-ended-conservation-scope-audits-exact-directory-members-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100n-frozen-scope-and-closed-job-identities.json",
+        "name": "ret100n-frozen-scope-and-closed-job-identities.json",
+        "bytes": 32873,
+        "git_blob_sha": "0a35ce6c401995d78e0c00d1b08434686bea8993",
+        "sha256": "5a2b53c0d638520b5467707809c99527e49d7e68314ced5c885540ffd3b9f74d"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100n-frozen-scope-and-closed-job-identities.json",
+        "name": "ret100n-frozen-scope-and-closed-job-identities.json",
+        "bytes": 22256,
+        "sha256": "36b72991c3f353de54687f9aac638f55e44d5eea1ae527f46d9990ca374ea14b",
+        "git_blob_sha": "f068612a35330ffefcb2a9c305712486e0936a03"
+      },
+      "bytes_saved": 10617,
+      "immutable_small_text_blobs_in_order": 159,
+      "independently_checked_whole_source_digests": 159,
+      "original_exceptional_rows_unchanged": 26
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-current-scientific-dependencies.json",
+        "name": "ret100o-current-scientific-dependencies.json",
+        "bytes": 7425,
+        "git_blob_sha": "2ab1b16775d4b8a950751302f01958570a24681e",
+        "sha256": "4f52e2914a10860aed3e9855854e18e46de52517a65a4eb3a142d3151ad2fc9d"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-current-scientific-dependencies.json",
+        "name": "ret100o-current-scientific-dependencies.json",
+        "bytes": 4239,
+        "sha256": "5bc5906e950c4988152738fb64b396408655f24890dec7260fc22ac92c71b5c3",
+        "git_blob_sha": "496743ee3daaeb07d21345f361d65af6fd1f4f98"
+      },
+      "bytes_saved": 3186,
+      "immutable_small_text_blobs_in_order": 310,
+      "independently_checked_whole_source_digests": 0,
+      "original_exceptional_rows_unchanged": 12
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-current-scientific-dependencies.json",
+        "name": "ret100p-current-scientific-dependencies.json",
+        "bytes": 9252,
+        "git_blob_sha": "3d2f5c096d76e0f936e122d10a41c1e0af770935",
+        "sha256": "a4eeede15ce3cbec94d6bc54ab05a0308a0bd414d92671d55f502543e4a33ff1"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-current-scientific-dependencies.json",
+        "name": "ret100p-current-scientific-dependencies.json",
+        "bytes": 5139,
+        "sha256": "3ce324b5dd03d6a3761f07175649741301da44f3ebe9f67b7bc1c942cc996ed0",
+        "git_blob_sha": "fee6a2c1d5bf391aa9d13483f869f063f0144ef3"
+      },
+      "bytes_saved": 4113,
+      "immutable_small_text_blobs_in_order": 365,
+      "independently_checked_whole_source_digests": 0,
+      "original_exceptional_rows_unchanged": 1
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-current-frozen-and-prepared-inputs.json",
+        "name": "ret100q-current-frozen-and-prepared-inputs.json",
+        "bytes": 12241,
+        "git_blob_sha": "b0fdb118b8e7ae5b7291cb01d66f59ebba76475e",
+        "sha256": "c3448e8904e4d98e53e7ff8fbe64dab2e85ac29b554fa5980f6162c984337160"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-current-frozen-and-prepared-inputs.json",
+        "name": "ret100q-current-frozen-and-prepared-inputs.json",
+        "bytes": 7683,
+        "sha256": "fb11a914997ad90ec0c90121b6fdf6e3c1f461aa7ca68948b2386e1f66334be1",
+        "git_blob_sha": "aa3c634a8588707f1e3da6580c0a403f605bcd24"
+      },
+      "bytes_saved": 4558,
+      "immutable_small_text_blobs_in_order": 405,
+      "independently_checked_whole_source_digests": 0,
+      "original_exceptional_rows_unchanged": 1
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-1.json",
+        "name": "ret100r-protected-physical-inputs-1.json",
+        "bytes": 5422,
+        "git_blob_sha": "dec27583cfe83812583a764ecfb2ddbe7fe3b6c3",
+        "sha256": "cfc5831d719edfcf40f0fc3e22cb4e927f01b839c6a8c5997780d6de57902abc"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-1.json",
+        "name": "ret100r-protected-physical-inputs-1.json",
+        "bytes": 1948,
+        "sha256": "2872fb0a1b761dd4117bd62682df709b5a1accb0687b8add719d1c8c092e9964",
+        "git_blob_sha": "f1e4c1c138233390dfb2f892a9676a50550d6a92"
+      },
+      "bytes_saved": 3474,
+      "immutable_small_text_blobs_in_order": 299,
+      "independently_checked_whole_source_digests": 0,
+      "original_exceptional_rows_unchanged": 1
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-2.json",
+        "name": "ret100r-protected-physical-inputs-2.json",
+        "bytes": 6308,
+        "git_blob_sha": "d33829575c000d5ed2f192bbb531c4e04b9a6dd9",
+        "sha256": "e5659f2b575f1ca09b371ca19000fa602debd844a6c4fb0ff425bf6571b62aa9"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-2.json",
+        "name": "ret100r-protected-physical-inputs-2.json",
+        "bytes": 3876,
+        "sha256": "53e30358d58086ed3bb10435a1fedc7fdc8aa8d4a8de5a5cf70ca220b7811fab",
+        "git_blob_sha": "ed9c3eb553517ad44f22f170f73e6cefd9757e67"
+      },
+      "bytes_saved": 2432,
+      "immutable_small_text_blobs_in_order": 295,
+      "independently_checked_whole_source_digests": 0,
+      "original_exceptional_rows_unchanged": 5
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-3.json",
+        "name": "ret100r-protected-physical-inputs-3.json",
+        "bytes": 5344,
+        "git_blob_sha": "865fe2ad4d16a926050fad3d528dacc98d3be4c0",
+        "sha256": "63c338c3e2862808f70755243962a45846b9a7d0f1a90381ab2c99365f545fa4"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-3.json",
+        "name": "ret100r-protected-physical-inputs-3.json",
+        "bytes": 3292,
+        "sha256": "7d3369c1be6ee7b03d7b4a292f428654f44c360e7690e028036c7f8b977d42bd",
+        "git_blob_sha": "229768f133d41cc711580ae8a5dde6132e9cc1d6"
+      },
+      "bytes_saved": 2052,
+      "immutable_small_text_blobs_in_order": 300,
+      "independently_checked_whole_source_digests": 0,
+      "original_exceptional_rows_unchanged": 0
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-4.json",
+        "name": "ret100r-protected-physical-inputs-4.json",
+        "bytes": 6315,
+        "git_blob_sha": "f35813fb695f8f95e1ace2fd551125aafc7e23fd",
+        "sha256": "9ffc8f2099b59ffbd14a5814a385cbf8caff436738c8b9764f0af49356a54fe5"
+      },
+      "new_note": {
+        "role": "Closed documentary inspection, sorted immutable tree metadata and original registered exclusions",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100r-protected-physical-inputs-4.json",
+        "name": "ret100r-protected-physical-inputs-4.json",
+        "bytes": 4559,
+        "sha256": "0988ae41f79fa24c5a76758dfa77e55d0a9bbf054e5e8b441d31097aaec1be21",
+        "git_blob_sha": "79bb51f3c15fb831df69776cb091b841384be268"
+      },
+      "bytes_saved": 1756,
+      "immutable_small_text_blobs_in_order": 268,
+      "independently_checked_whole_source_digests": 0,
+      "original_exceptional_rows_unchanged": 10
+    }
+  ],
+  "required_new_helper": {
+    "role": "Reconstruct selected byte counts and digests from original immutable directory metadata and small historical texts",
+    "path": "topics/visible-flex-larger-amplitude/scripts/closed_scope_directory_members.mjs",
+    "name": "closed_scope_directory_members.mjs",
+    "bytes": 2448,
+    "sha256": "53330df6fffb36c27fde5aa0f8e1d811932a6fae6bc473ce4c2f21a6f335b11a",
+    "git_blob_sha": "2aaf7b77acb98b6c27f4248036d7a47d0ebf9330"
+  },
+  "reader_updates": [
+    {
+      "old": {
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_historical_closed_identity_checks.mjs",
+        "name": "restore_historical_closed_identity_checks.mjs",
+        "bytes": 1593,
+        "git_blob_sha": "334c6cff5c482df3653033ab7f74cc0a568dc4e2",
+        "sha256": "6046cc9c62cdb08ac6fe47d4e9f8ad781faecb0ddd206406aacd27b5f013b155"
+      },
+      "new": {
+        "role": "Original historical scope reader, compatible with previous records and inventory directory ranges",
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_historical_closed_identity_checks.mjs",
+        "name": "restore_historical_closed_identity_checks.mjs",
+        "bytes": 2113,
+        "sha256": "df5c1e2cd36d6cb4f25088cbbca2eefb81498194299502ab65f65cc1be4fda85",
+        "git_blob_sha": "ae2bfd82384ae2c6b9d204a1a956c07eff7272e3"
+      }
+    },
+    {
+      "old": {
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_ret100r_completed_inventory_rows.mjs",
+        "name": "restore_ret100r_completed_inventory_rows.mjs",
+        "bytes": 1433,
+        "git_blob_sha": "765ac137862229a5a4f8d4aaa4f4c87dcc943cb7",
+        "sha256": "5c71c1718bed42f12a3c2c8857ad55e09631523fef2cc03302f56ad05aa9be3a"
+      },
+      "new": {
+        "role": "Original historical scope reader, compatible with previous records and inventory directory ranges",
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_ret100r_completed_inventory_rows.mjs",
+        "name": "restore_ret100r_completed_inventory_rows.mjs",
+        "bytes": 1953,
+        "sha256": "268915f98c3b7e10cb39bf1a97589e3bf50db17bdd4b48d2e48c0abd2c7b59ad",
+        "git_blob_sha": "dd24f6c1365c2ee7f8062af9961703c0681ef123"
+      }
+    }
+  ],
+  "net_topic_if_all": 28700,
+  "actual_original_recursion": "The five retained original reconstructors were reread, together with their whole retained material registries. N reads independent_parent_files, retired_documents and complete_edit_groups. O/P read retained_whole_parents, complete_edit_documents, original_files and parent_for_original. Q reads prior_whole_reconstructors, retained_or_reconstructed_whole_parents, complete_edit_documents and original_files. R reads complete_source_patch_documents and original_files. All mentions of these eight scope-check papers in those registries are in protection_and_historical_jobs, protected_scope_documents, or protection’s documentary inventory lists, outside all of those actual recovery input fields. Source requests, parameter bodies, scientific original executables, actual failure or first-hand unknowns and every true physical reconstruction parent remain byte-identical.",
+  "original_reconstruction_registries": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/ret100n-closed-actions-whole-parameter-recovery.json",
+      "bytes": 44093,
+      "git_blob_sha": "17a5f96c4159a0498a315b03ec9e2a86611ba43e",
+      "sha256": "f09c7e1282b619875a46d060784847c03149a0ef4dc92f39065f1211f7c05fee"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/ret100o-closed-public-source-recovery.json",
+      "bytes": 40182,
+      "git_blob_sha": "fcb5c1da27bac049b03962c02ae708a1771eb867",
+      "sha256": "32d326890cf9540a7edd1b1017e250255765422aafeb2962e804253fcf7811d8"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/ret100p-closed-public-source-recovery.json",
+      "bytes": 63739,
+      "git_blob_sha": "7a50bdee1a25b0451a6b676d003cffed2f8778b5",
+      "sha256": "3bb99bade4c3c98858c1e8f080b0763f4297706ccc74dd2d801d1d769b6b349e"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/ret100q-closed-source-recovery.json",
+      "bytes": 56974,
+      "git_blob_sha": "df5eb02884f5d8d02889b7c2340b407e88571a2b",
+      "sha256": "1deaafcd3f30900f99d2603f1b507efc35df42286cdbfb8b8be484878b243409"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/ret100r-closed-prepared-source-recovery.json",
+      "bytes": 26897,
+      "git_blob_sha": "a6f32728ba90c45d4ef9290e95d8f8fe7c8ae79e",
+      "sha256": "2018e5a69b00c6d078d44fe5d7a3e977a0304ea29ba0f15bc11fad0ec1d03775"
+    }
+  ],
+  "scope": "Only eight already-ended independent archival inventory recensions. Range ordinals name complete original files in a fixed Git tree sorted by the existing reader. Counted sizes were checked against its individual Git metadata, and all 159 SHA-256 fields against the full original small immutable UTF-8 texts. Other entries, including any larger/binary/unmatched object, retain all old literal fields. The reader uses git ls-tree -z without -l and asks for sizes of only the explicitly selected small plain text files. No scientific program executes. Each immediate prior whole document reconstructed exactly. The old official outcome fields and all scientific/prepared bytes are untouched; optional --prior-directory-ranges emits the previous administrative view."
+}
