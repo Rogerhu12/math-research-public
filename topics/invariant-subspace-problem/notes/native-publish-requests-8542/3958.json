@@ -1,0 +1,35 @@
+{
+  "number": 3958,
+  "message": "ISP 3958: give entire u zero two monic four dimensional original environment and thirty two columns",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u-zero-monic-four-environment-3958-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u-zero-monic-four-environment-3958-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；e2两端/4+1 Hline0实闭待结果。[3958一般u0真4元](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)两首一、八余源32列、真ND−PD线性/纯参数式，全头零保；0程序。全16P rho/迹有限已刊，一般4+1新15源静备。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0已闭，e2两端首算实返固定目标待刊。3958[一般u0真双首一4元原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：q_b=(M0−4nM1)/(−2h)系数仅z一次，q_z=2PD/(nR)，八余源/32列与十二原组合精确双向；真ND−PD的Lz z+α²K及纯Cn、首一b4均普通保Lz/Hb零面。物理单位最后取实际像，固定(n,α,β)核心长≤4，不称全基有限；一般图仍开。全16P相对迹、双差非零七值继续。"
+    ]
+  ],
+  "indexEntry": "- **完整纯原呈示／一般u0的两首一四元环境、真D一次与三十二列** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：h原单位使三mean精确换(q_b,L1,L2)，q_b四系数对z仅一次并显示ω²抵消；真PD首一z2与ND−PD的保头Lz z+α²K给纯三参数Cn，两源还返首一b4。真自由基1,z,b,zb、实际companion交换、8余源32列恰为原值理想模呈示，全部Nw/ED恢复差及同m节点保。最后真实几何unit局部化，固定纤维核心≤4（同m覆盖≤12），不把原商称free或全基finite，不倒Lz/Hb/norm。0程序。",
+  "logLines": [
+    "3958纯稿29273fe2全586行root静读及新q_b四系数/ν1全部系数/两源恒等式/32列模块/原N极化手核，0程序；final6feccec6仅修§2display断裂。",
+    "q_b=(M0−4nM1)/(−2h)真正首一且仅z一次；真q_z=2PD/(nR)，ν1=(8n/R)(ND−PD)+(2nκ/R)ED−4ΔNw/(zR)，全部恢复误差保。",
+    "纯Cn=Lz²q_z+(α²K+lLz−Lz z)ν1及首一b4均正乘普通，无Lz/Hb/α/c逆；8余源×4基实际模呈示保全部头零/厚度与同m。",
+    "原unit最后按实际像局部化，仅纤维核心长≤4，非全基有限。附仅修3957追加框架差式的display分隔符（f3fc3ff7），数学和原范围不变。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md",
+      "blob": "6feccec65fbd7916442aaf7e11c7452c045aba2b"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md",
+      "blob": "f3fc3ff77bc861ebebd073866e0604bcf9503d44"
+    }
+  ]
+}

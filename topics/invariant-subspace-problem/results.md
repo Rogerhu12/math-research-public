@@ -50,6 +50,8 @@
 
 ## 新增结论
 
+- **完整纯原呈示／一般u0的两首一四元环境、真D一次与三十二列** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：h原单位使三mean精确换(q_b,L1,L2)，q_b四系数对z仅一次并显示ω²抵消；真PD首一z2与ND−PD的保头Lz z+α²K给纯三参数Cn，两源还返首一b4。真自由基1,z,b,zb、实际companion交换、8余源32列恰为原值理想模呈示，全部Nw/ED恢复差及同m节点保。最后真实几何unit局部化，固定纤维核心≤4（同m覆盖≤12），不把原商称free或全基finite，不倒Lz/Hb/norm。0程序。
+
 - **完整纯推进／不借R的原全十六最高系数rho消去与相对迹有限性** — [R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)：真实双点一jet与L′完整，K⁻¹Yg给u(q)=0/u(U)=g(Z)旧unit。六cube系数的普遍13次整数下降配固定K逆行直接ordinary1，无新非恒定分母消rho且保全16源；最高迹方向无Proj点，固定36×240整子式理想满射给每chart84生成，逐残域长≤27/局部27。实际trace单位开部只quasi-finite，Artin基才给总长；三次尺度全覆盖界81，五原chart/非约化厚度保。0程序。
 
 - **新FIRST登记／4+1 N1头零完整九维代数与十五原来源固定1** — [输入](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md)、[源码](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542.py)：22137B/SHA6d1acc7c、输入12068B/SHA8c7ad814；root全静读0执行。15真P/N/mean先成，完整J3/49×真EB首一三次，135列逐条在QQ(x)[w]返qx/qw实际余商，再固定QQ目标1；全15原分子/实际den最终普通回乘，仅原五线性单位分母。120s/1GiB/外135，不取w根或norm，不预称空。
