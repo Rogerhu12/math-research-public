@@ -123,3 +123,9 @@
 - 仅用4117共同v逆，在整m1/2内P0→n1/2/p0，完整N0/E0→ell0/s0及全射影jet付q。实际D/trace全部随动，P2付κ²q²+bcΔ²，真N1/E1付L1/(2κ)，保预σ全部bc ell(w+r)与νE0/2。显示(23)不倒裸Δ返回h−j，再两实际h/j差回1/κ，不从点集或特殊根推普通排除。
 - 完整PB/PC和EB/EC给多项式w#/r#及Ω=Δ，终端(28)直接返回1；没有再反w/r。双σ的a/c/p/D/d/F全部依定义随动，有限差商、u−v及2mraw−v、真实v³/v²尺度和旧q/v逆逐层下降。整原半首均值面含nil与∞已闭，只付等边条件2mraw−v，整u=v和一般311仍保全部余PN/mean/K。
 - 4137已实际push110ebe9cbdf77a23611ff9ee816b30e409050eb1；最近真pull/read92e933013c97ab68b55c614bf32f97054c8d5bf6于2026-11-30T22:15:30.968957+00:00，两README未变。m−1纯稿9d48已root全文逐式核对，下一单独推；新四邻真5P/3H 4f0c43与unit211真PN/mean24a42并行审。当前无数学任务，全部成功源及失败尾均不重跑。
+
+2026-12-01 06:22 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4139 canonical b40daba330a53149802f2c7a0dde9a6e3a569fdd，10255UTF8 B/339换行，create→fetch逐字同；stable原稿9d48为9101B/307换行，root全文核其全部原恒等式，新增§7只接已刊4137/4138的独立头证给显式p逆，前面公式不改。0数学程序/import/AST/pilot。
+- 实际全trace/D给F=az+κ²s/2+M−bc ell；未取m1商的δ=2V−1、完整P0/P1/N0三条差直接返p/q/s。root手展开(5)(9)–(13)、全射影jet代入(18)及未取等边raw P0(20)，不倒g/2V/F/odd头，不选点或删厚度，旧v尺度与全部u−v/trace费用有限下降。
+- 接4137零首均值头和4138半头（后者不依赖m1）后，U=mraw(mraw−v)(2mraw−v)为等边原unit。p#=−v(3mraw−v)κ/U、Heq=bu(u−v)(u+v−3mraw)给原字面1=p p#+(2P0−Heq)/U，各逆按三原证有限下降。故p仅在整u=v付；q/s/F/w/r及一般311曲率未付，全部nil/∞/真实K继续。
+- 4138已实际push5fa0465182086b2e4434e0587995cd00b3978794；真pull/read0fb8968cda49a706bba1dbe3be5bcb739029d27e于2026-11-30T22:19:02.146974+00:00，两README未变。本地executor现不可用；私库QUEUEROW连接只读核仍准确，真实pull由只读Actions helper接续，未把API读当pull。公开发布继续原生git；新4f0c43/24a42完整原后继审读中，无数学运行或冻结尾重启。
