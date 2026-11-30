@@ -315,3 +315,5 @@
 - [R1144](R1144-the-coupled-conformal-and-area-operator-its-complete-cylinder-range-and-the-physical-quadratic-remainder.md) 同真实体的共形与面积联立算子、整柱精确范围和全二次Gram费用。
 
 - [R1148](R1148-a-three-wave-curvature-reserve-supplies-the-full-cap-shadow-on-a-thick-macroscopic-closed-mount.md) 三波真实曲率储备、五图六jet及自由末帽的新完整实体。
+
+- [R1147](R1147-ten-travelling-bends-spend-meridional-arclength-already-present-in-one-thick-closed-sphere.md) 真实十道预曲宏球、完整算子界与同位置六jet源码。
