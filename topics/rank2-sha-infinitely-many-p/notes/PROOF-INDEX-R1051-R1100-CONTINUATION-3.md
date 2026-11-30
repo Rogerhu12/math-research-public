@@ -106,3 +106,6 @@
 
 
 **R1082：同一完整周期的Gaussian模p²有限核**：真实Q(i) test下降，Hurwitz全部24左单位和所有tame质量保留；原S权为r逆，全共轭才用r。Teich[x]≡barx^p给全B_p=24(−bars_p)^p barS，且同一物理λ有v(SbarS)=2vS。因此B_p modp²非零足以证原t_p恰一次可除；尚缺∞p这一非零。 [完整证明](../results/R1082-complete-gaussian-kernel-mod-p-squared.md)。
+
+
+**R1084：同一个原q的实际Hasse算子在全部holomorphic微分上恰rank one**：加入固定weight2所有补包/实际整序仍保全深adjoint与principal determinant，故Tq2整体零而weightp+1仅g指定。完整真q箭给ℛq(η)=c e_fη对整个H⁰Ω成立，trace=c单位；定义域及原完整算术读数仍须分别核对。 [完整证明](../results/R1084-single-q-rank-one-actual-holomorphic-operator.md)。

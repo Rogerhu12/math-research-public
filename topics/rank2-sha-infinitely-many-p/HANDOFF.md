@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 4816fc9a6d4cf527ec656d84146b8d0fac0669f9；私库 cc4671cc0c426243183826493749f939a9c2f4ec；2026-11-30 09:31:24 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 09:31:23 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 77e5230b9bbdc5a429c745cc8a02a1b07b6c9776；私库 13b6942101839d2459521080af57a03befd0edde；2026-11-30 09:33:04 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 09:33:03 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原点首Kummer、Miller与完整角
 
@@ -45,3 +45,6 @@ API读取（非pull）：公开 4816fc9a6d4cf527ec656d84146b8d0fac0669f9；私�
 
 
 [完整Gaussian核modp²](results/R1082-complete-gaussian-kernel-mod-p-squared.md)：真实test纯张量线经Kirillov/µ4降到Q(i)，Hurwitz norm p生成元δ=(A+Bj)/2各line恰24左单位。实际r=baru/u=−A/(Bs_p)，原24S=Σw₊[r]⁻¹；全共轭24barS=Σbarw₊[r]。Teich[x]≡barx^p modp²给B_p=Σbarw₊(δ)barA^p B^p/(NB)^p=24(−bars_p)^p barS。p在Qζp+1的局部Fr恰conj，故vSbarS=2vS。**同一B_p modp²非零⇒原vλt=1；∞p非零未付。**
+
+
+[单q真holomorphic rank-one](results/R1084-single-q-rank-one-actual-holomorphic-operator.md)：将固定S2全部补ρ与整Hecke序也纳入同一Frobenius精度，保原q及全CM标签，Tq2整体0、Tq(p+1)仅g指定。真箭ℛq(η)=ΣK_i d_i*η在整个H⁰Ω恰c e_fη，trace=c单位；不是只在f上的非零矩阵元。原mixed值仍待。
