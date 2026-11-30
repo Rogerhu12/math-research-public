@@ -179,3 +179,9 @@ results/R935-finite-material-displacement-constraints-for-both-rigid-motion-comp
 ### 2026-11-30：逆Gauss真53→61及被拒大幅实体
 
 run46512167374/job142178087561、headf413572738528b1fc461e2e29753a6a6a36e85e4于21:12:58success；8/122，1607unit/665250264571ns，官档15424541033/1721931B/SHA731882d2…。真61独η.260802399、κτ2.777592、球−.04138573、有限材料比.08401417，正常选中wide_scale=0。被拒广肩两格材料比.34208/.34536，正常切相修复后.307195/.309139，但Gram.9793/.9671、κτ25.60/15.62和球失败。下一大幅轨可用实际坐标/两真帽姿与全Q凸幅模型继续修形，不能给低Gram61加旧拒步、不能把有限D比冒全连续幅。
+
+### 2026-11-30：C21的全ambient有限boost
+
+完整results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md给R=sqrt(ell²+|X−c|²)、正ell与Lorentz boost，整R³光滑可逆且六迹来自同一位置；真全Gram增量是dR′⊗dR′−dR⊗dR，包含混项，多中心复合实际逐层算。全域reach充分界明确须原已证reach及新初D，当前有限C21失败不能继承它。
+
+三源直接读run46512837023真2+19官档15424335788、真实q及各旧父；64/120/136三网同接受，136新曲率/负球近邻/旧新直径双点保留，152角新独验。每层已接受空间改形保留，新的非线性多中心动作真实初末两端及两O3配准/三Gram/双曲率/有序球同测。无预报新步，不把global配准当形变。

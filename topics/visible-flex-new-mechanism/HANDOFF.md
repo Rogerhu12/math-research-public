@@ -37,7 +37,7 @@ Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE
 
 ## R940C：固定C的完整19体
 
-[C19](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)官档15411233184，后继46493814983零新增，官档15419175590。[全时XYZ后继](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)run46507589884真0增，官档15420279029；末120角η.12370186、κτ1.039393，upper(.5945946,3.1826952)→(.6216216,同角)负球6.536e−6，五源已[真加2至C21](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：run46512837023，官档15424335788；136角η.123608276/κτ1.064076/球侵3.602e−5，有限材料比.05235779。旧D两真实标签已恢复并随位移更新；新136坏点进入后继。材料有限下界.5209114，采样D9.879不能覆盖或替代旧已知9.88855端点。
+[C19](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)官档15411233184，后继46493814983零新增，官档15419175590。[全时XYZ后继](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)run46507589884真0增，官档15420279029；末120角η.12370186、κτ1.039393，upper(.5945946,3.1826952)→(.6216216,同角)负球6.536e−6，五源已[真加2至C21](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：run46512837023，官档15424335788；136角η.123608276/κτ1.064076/球侵3.602e−5，有限材料比.05235779。旧D两真实标签已恢复并随位移更新；[全ambient有限变形](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)三源接C21真q，正ℓ的timelike lift全R3可逆，三网含136新坏点及旧D对、152新独网；真实双端/全六迹重测。材料有限下界.5209114，采样D9.879不能覆盖或替代旧已知9.88855端点。
 [完整位置盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)的精确细化不授收敛，真实时空场已允许上盘/全XYZ和δF0。独C10不合步。
 
 ## R938：原λ4两U和另选的弱初g
