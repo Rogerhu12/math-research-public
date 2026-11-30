@@ -385,3 +385,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 06:26:46 UTC，Astra-exact-e4c2051d-20261130：R157直接由真实Gauss–Codazzi flux核principal polynomial、两turn支、真实lift reversibility及scalar导数−4∫v/√−q，Banach IFT得有限四周期；四点/导数1/cotangent回返逐式完成。仅主特征层，继续实际subprincipal和完整wave余项。
 
 - 2026-11-30 06:26:46 UTC，Astra-exact-e4c2051d-20261130：R158由原POSALL负端−.28保留一次Young后的−.14，真high65的H1/2–H−1/2径向trace和有限/mean输出给全cut估计；原selectedheight resolvent整次付清。未套任何未知端点或体残差数字，继续具体共同trial后验。
+
+- 2026-11-30 06:35:12 UTC，Astra-exact-e4c2051d-20261130：R159核新q下全principal congruence、真实物理终端、root charge和完整强迫factorial cut，扩大到8e−4且完整两pin桥入域；给每个真实起点共同ε的降残差族，未宣t=1。课题外新增.github/workflows/visible-exact-r156-root-trace.yml及只读新tent消费者，恢复原Gram/mask/native为输入并只计算新root观测；每次pull印完整规则HEAD，不重跑旧矩阵目标。

@@ -1,0 +1,49 @@
+name: True positive root traces from new charged tent duals
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/visible-exact-r156-root-trace.yml"
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r156-root-trace
+  cancel-in-progress: false
+jobs:
+  charged-root-trace:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_free_root_mean_gram.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_global_mean_exact_audit.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_signed_unbounded_positive_energy.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_charged_root_tent.py
+            /topics/visible-flex-exact-nearby/notes/2026-11-28-full-physical-multiple-shooting-inputs.json
+            /topics/visible-flex-exact-nearby/notes/full_delta_positive_ci/run-43615531666-1-full-real-delta-positive/evidence/full-delta-complete-positive-N97-high-inverse-summary.json
+            /topics/visible-flex-exact-nearby/notes/full_delta_positive_ci/run-43615531666-1-full-real-delta-positive/native-full-delta-complete-positive-N97-high-inverse.json.gz-1f3e5fa630f39a66-parts.json
+            /.github/workflows/visible-exact-r156-root-trace.yml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install the original streaming JSON reader
+        run: python -m pip install --disable-pip-version-check ijson==3.4.0.post0
+      - name: Compute new full-root observation duals
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_charged_root_tent.py

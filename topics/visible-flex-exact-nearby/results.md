@@ -193,3 +193,5 @@
 - [R157：实际有限幅度主特征四周期](results/R157-finite-arithmetic-characteristic-four-cycle.md)：真实metric scalar IFT、turn和反演给四site精确闭合及第四导数1，不需εm小；尚不授wave振幅、全算子或有限等距族。
 
 - [R158：全体源与真实端误差到原selectedheight的完整接收](results/R158-complete-selected-cut-from-volume-and-true-terminal.md)：全even cut含独立mean及无限尾≤2e18F+2.5e10B，原一次回授实际闭合；同trial的T、F、B数值及负/高matching仍另付。
+
+- [R159：两条完整pin桥上的真实正侧降残差邻域及扩大延拓域](results/R159-charged-positive-continuation-through-both-pinned-bridges.md)：charged预算8e−4、λ>.768，所有起点有共同ε的真实(s,t)族；三低门首次接触或t=1，试探桥与真实降残差方向明确分开。
