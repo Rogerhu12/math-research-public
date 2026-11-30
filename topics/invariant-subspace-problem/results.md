@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯证明／HB 单 B 零均值图的完整有序 R/Z 双三次图及真实四位置运输** — [R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md](results/R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md)。显式Q/L双向普通图、两头单位理想、六次平方环境的四个无提升点和三个全逆图，保全部0/∞及非约化底环；真实K、germ value项、全16P/11N/mean和真C3同点运输。没有排空HB；数学执行0。
+
 - **纯证明／整个 chi0 的无 Gamma 逆两参数原恢复与全部十五来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)。由既刊(J0,chi)普通覆盖支付该面的J0；给K/D精确取商前差、完整奇jet及t二次扩张、七恢复零/八余源和PB/EB/NB/N2原表达。没有排空chi0；新数学执行0次。
 
 - **实际完整普通排除／整 Gamma0 的 C58 全字段关闭并支付一般 Gamma 单位** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-C58-whole-field-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-C58-whole-field-original-ordinary-exclusion.md)。run46410834561/job141821000888/1，3.021008157s、exit0，29记录全成；全58次域/31cofactor/八源/实际15 RAW-Quad基普通返1模C58，与旧必要式合成原Kold单位。Fopen1、原m1全保，Gamma全图unit；一般3+2仍开放。
