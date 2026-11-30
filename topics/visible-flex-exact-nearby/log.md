@@ -59,3 +59,5 @@
 - 2026-11-30 09:40:59 UTC，Astra-exact-e4c2051d-20261130：R197主与实际job141749105844原log逐字比1746B canonical及SHA a99cec198882f91274c940c9d8530ee59195cea707eb1921aac0c53eace34fb2；11新有理比较全过。新链c8f47e2d…全4656/22合法双向选择，原science0重跑。
 
 - 2026-11-30 09:40:59 UTC，Astra-exact-e4c2051d-20261130：R206主核R188完整X=2SQ原两近远operand及同一P97/原right窗口；2^128新整数/5有理门全过，S_s<.967616、S>.020970、真实high+∞<2.347571329。sparse原entry保持，实际后只纯收费组合。
+
+- 2026-11-30 09:40:59 UTC，Astra-exact-e4c2051d-20261130：R204主全文核同一aux cap连续、两真控制全四轨和移动turn、hypergeometric尾/真regular m16；1024×8新整数核同stdout0f9ddd26760328610988cd7eb572d6fbfe79fabf480eb2bfa18bb46ec4ab17cf。仅有限八site与ray gap，全odd腰/低模/有限几何另付。

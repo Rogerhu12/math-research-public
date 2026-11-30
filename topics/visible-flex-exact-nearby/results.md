@@ -279,3 +279,5 @@
 - [R197：全正体真实独立均值](results/R197-actual-independent-moving-mean-throughout-the-positive-body.md)：4656格两端真mean、非线性全未知field、连续径向sup全收；全mean<6.667889e−9、mean双重支出<3.595993e−5，未消非均值body门。
 
 - [R206：高natural两带的真投影低尾接收](results/R206-projected-strong-low-tail-of-the-high-natural-bands.md)：对原非紧Laurent tail的同一显式HS majorant换strong物理权，第一带<1.715329067、第二<.617242262，含∞共<2.347571329；无两个upper相减和科学重跑。
+
+- [R204：两条真中性四轨与单绕八访差](results/R204-two-neutral-four-cycles-and-eight-visit-radial-gap.md)：真实finite cap唯一连续、两参数Brouwer、pole regular m16与1024有向格；只钉八点，不假设全圈G⁴=Id，不授全部腰匹配或可见幅值。
