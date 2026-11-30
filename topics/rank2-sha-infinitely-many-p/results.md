@@ -388,3 +388,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1084：同一原点的两塔低层相同，高层的整个 WC 限制核可精确计算（2026-11-30）
 
 同R的两mixed行选为(1,−1)/(1,0)，两全单位方向a₂=1及1−p^h t在j≤h给完全相同的C_j。对第二塔Y=P−p^h tX、n=p^j，原真MW饱和性和全部faithful点秩给实际图格M_C≅J_k⊕M′，k=max(0,j−h)、J_k={a∈Z_p[G]:aug(a)∈p^k}，嵌入为av+(p^h t/n)aug(a)resX。真实norm为p^kP+nM′；完整H¹(G,M_C)=Z/p^k识别整个WC限制核为< p^h ξ_j >，第一塔核0。两塔复合对各塔是阶p^(j−h)的处处未分歧扩张；原包到共同C_h的迹相同，但嵌复合再norm必须乘该相对次数，差为−p^j tX。 [完整证明](results/R1084-equal-lower-fields-and-the-exact-whole-restriction-kernel.md)。
+
+### R1082：全部交点卷积来自同一个完整 137 迹的三个经典权（2026-11-30）
+
+取固定weight1 Eisenstein f=E(χ137,χ−8)、g=E(1,χ137χ−8)，F_r=Tr_[32p·137/32p][f,V_(4p)g]_r，r=0,1,2。真实partial W137交换两输入且全规范因子乘积1，故F_r=[f,Vg]_r+137^(−r)U137[g,Vf]_r；全Fricke为(−1)^(r+1)。三个真Rankin–Cohen核为1、2x−1、6x²−6x+1，完整常数项按6x²组合消去，给精确96p²H_j=c₂(d)/d²+3c₁(d)/d+2c₀(d)。因此原门是三个level32p固定权2/4/6贡献的共同p²之后首位；不能先丢其中某权。 [完整证明](results/R1082-three-classical-rankin-cohen-weights-and-the-full137-trace.md)。
