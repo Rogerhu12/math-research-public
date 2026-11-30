@@ -16,7 +16,7 @@ root真实32/12全XYZ在18f69b03材料图和同g下，接受9ac2be54→66d78272�
 
 **[R393倾圆盘闭球六次严格下降](results/R393-tilted-circle-spheres-six-strict-fixed-metric-refinements.md)**：同一固定完整g_(1/2)、材料域和全相位，B=.5恒等8/89→fe9f上界.057440801→f66e .050697186→7b6c .047618374→真B=.45的0f3e .045133909→真圆心fee8 .034412424→20实际步eca4242b .02371674681；每一后继U严格小于前一场已达L。每行自己的reach/D>.1、held/D>.05、固定H/D>.2、含反射δE>0；末reach≥.32,D<3.081130,held>.15562442。末三STL各2637684B，完整源、真实系数身份和再生命令在两notes；可重算数组不入库。strong继续新的真实位置，不把不同g混入本链。
 
-root同旧g的整盘真实Cartesian XYZ先在7b6图接受3107→86fb两场，三网峰.04491162，之后方向无下降；eca图全方向LP受内存杀死，0接受。另一个完整新g设计在真实XYZ上已4接受至00b328aa，三网峰.04081680、held样点.17014；这是逐步设计g，不算原g精化，冻结后才有新固定问题。源和真实采样限制待下一记录。strong新mast已独立整几何，初g误差1/129；另探局部圆柱六包与小条H。short新真实夹持共g双端仅证明有限对，不把它当连续族；继续实际全相位问题。
+root同旧g的整盘真实Cartesian XYZ先在7b6图接受3107→86fb两场，三网峰.04491162，之后方向无下降；eca图全方向LP受内存杀死，0接受。另一个完整新g设计在真实XYZ上已4接受至00b328aa，三网峰.04081680、held样点.17014；这是逐步设计g，不算原g精化，冻结后才有新固定问题。源和真实采样限制待下一记录。strong新mast已独立整几何，初g误差1/129；root局部六包真实全6jet在scripts/3f95_strong_packet_strip.cjs，48相/82x/每包240积分全Gram采样8.85546e−6、K9.19750、法向预算内；这是固有缺陷，尚非同g精化，真实端部修正和全域补片证继续。short新真实夹持共g双端仅证明有限对，不把它当连续族；继续实际全相位问题。
 
 **[R394空间两准确袖](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)**：同一完整g三次直接父子严格改善，末全域U<.108，自己reach/D>.102384、held/D>.05114379、H/D>.20472、含反射δE/D>.00595。任意保纬线图误差>.012；对这个固定pulse实际终像，任意二维重标也>.000375（严格负K圆盘面积比较），必须改真肩像。恢复代理继续真正新XYZ与原R262。
 
@@ -34,7 +34,7 @@ R387/R388/R389已完整入results及前H，各真实严格下降和自己的旧r
 
 最新根直接读的双partial/sparse clone+literal pull：**11:22:24 UTC public462f4d59695b09ec9f95647ed8b6d633188703ff，private2cd49ee5fb9619f0dc4dda3ece13c6109f3deb4f**；该轮两仓pull均正常退出，三README逐blob核不变；随后的第五次push遇远端同时更新的ref锁竞争退出。精确私QUEUE仍本会话进行中。下次最迟**12:22 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
-11:28 UTC执行环境不可用，根按§8仅通过集成保全小文本。最后失败push已上传的aa61a3f14801f3351f61663ab4e943bf55567b25对象仍可读，保留其历史为合并第二亲；首亲始终取新main且只快速前进。集成最新读取2026-11-30 11:40:23 UTC public a89ed8bd12e11d21259c3e1846f1df1f17a8366d、private 08bca5a57377712667f17eb70e6bf21d560d6fd5，三规则blob不变、QUEUE本会话进行中；这不冒充literal pull。终端恢复后立即正常pull --rebase并复核。R394空间袖已正式登记；R395新单外壁全相厚族已正式登记，16/32/64实际同g末采样.00298828，后继自己的全域证继续。
+11:28 UTC执行环境不可用，根按§8仅通过集成保全小文本。最后失败push已上传的aa61a3f14801f3351f61663ab4e943bf55567b25对象仍可读，保留其历史为合并第二亲；首亲始终取新main且只快速前进。集成最新读取2026-11-30 11:51:33 UTC public 711991d897933c59e96acb35a8bc7e8ec29d4c30、private bca34224d13671ae74a8572c9e4981adf33b7cca，三规则blob不变、QUEUE本会话进行中；这不冒充literal pull。终端恢复后立即正常pull --rebase并复核。R394空间袖已正式登记；R395新单外壁全相厚族已正式登记，16/32/64实际同g末采样.00298828，后继自己的全域证继续。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异；先pull再推，非快进立刻pull --rebase再推至成功。令牌只瞬时命令。H<10KB、md<100KB、topic<200MB，不写根LOG；§15可再生数组/mesh/完整证/Actions输出不入Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存回执已7ac1c25c删除。新代理遵§16。继续实际任务。
 
