@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1472](results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md)同一[p]Q=P的H=E(Q,Φ(Q)^(1/p))/E真为阶p³指数p Heis；Φ(Q)全部有限位为单位，p外未分歧。τ_P0使所有p位全split，τ_P≠0使全Heis全分歧；L/E唯一跳1。中心H/L的下跳W(P)≠0为p³+1，W(P)0为p+1；H/F正上跳分别(1/e,1/(p−1))、(1/e,1/[p(p−1)])。小跳用真实温和角色s≡p+1 mod e及Kummer过滤排p倍，未以未化简Taylor深度冒认。两支均未排。
+
 [R1470](results/R1470-original-oriented-division-factors-and-mixed-Weil-commutators.md)在同一E=Dk的真[p]Q=P及p²挠点域M中定义全局有向Z_v。G=K_P⊕K_T，混合Weil交换子按v加性单射，故有向族模底域像恰维2；Z_v+Z_−v准确返回原u_v，不能据有向非零排原偶零。原a⁻²/a⁻²p限制仍单射。每个同Z位的真Frob为(by,y)，非盲y≠0时全部有向类在M上方同时split；y0保实际p²挠值及碰撞−[p]，不把整张图当局部分解群。
 
 [R1469](results/R1469-original-oriented-linear-translation-and-odd-local-layers.md)原F_v²/F_N/F_v²p的奇平移部严格只经H/H♮：L₂(b)=2bH、L_N(b)=bH♮+b^pH、L₂p(b)=2b^pH♮，且T_bH−H=2b[Ψ/cp]。四个除子p倍组合经Pic[p]的a/a^p角色与几何反转杀常数而全零；不是全偶关系核平移稳定。原DP.1付H(P+V)=H(P)全球相等，所有同Z位全split。真两首层为(e−2,1)/(e−2p,p)，实际系数−2eB^(p−1)∂^(p−4)X(P)、+2eB^(p−2)∂^(p−3)X(P)，总深e−1/e−p；任一非零给全球真维2奇平面。两系数同零和全平面零仍保。

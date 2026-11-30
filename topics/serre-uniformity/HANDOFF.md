@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：0b94a70ddbdf566460deb9a0ddc70912ce104212**（2026-11-30 06:37:33 UTC；真实pull后两README差异为空）。最后成功真实pull为 **0b94a70ddbdf566460deb9a0ddc70912ce104212，2026-11-30 06:37:33 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：a2cae42c454b1fa822ac73e111271d39f37468ea**（2026-11-30 06:42:47 UTC；真实pull后两README差异为空）。最后成功真实pull为 **a2cae42c454b1fa822ac73e111271d39f37468ea，2026-11-30 06:42:47 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI为/workspace/scratch/24b8836b87e3/serre-live-20261130a（06:26原工作盘满，将本checkout保原提交迁至/tmp/serre-24b8836b-live-20261130b并留原路径软链），depth1/tree:0/极小非cone；04:26丢失后04:30已重建，06:08短断线后原repo保留、临时publisher已恢复。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，绝不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。旧R1405已发布，旧环境rebase完成与否未冒称，详log。
 
@@ -19,6 +19,8 @@ CLI为/workspace/scratch/24b8836b87e3/serre-live-20261130a（06:26原工作盘�
 R1461原移位核无基点、e0读Q(−k)=0，标记log p槽已付但不迫K₄。R1458原属四三primitive与Cartier秩0或3、平方尾在j=k断臂；有限域平方各向同性保。R1449–55三∞支、𝒲平方、两尾和/差，R1440/44整窗单长幂零及Cauchy子式均不代指定小Pf。旧Lamé/Pell/Rodrigues/carry边界沿完整前态，不重跑固定窗。
 
 ## O0：同一原完幂、全挠因子谱与真正平移
+
+[R1472](results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md)同一[p]Q=P的H=E(Q,Φ(Q)^(1/p))/E真为阶p³指数p Heis；Φ(Q)全部有限位为单位，p外未分歧。τ_P0使所有p位全split，τ_P≠0使全Heis全分歧；L/E唯一跳1。中心H/L的下跳W(P)≠0为p³+1，W(P)0为p+1；H/F正上跳分别(1/e,1/(p−1))、(1/e,1/[p(p−1)])。小跳用真实温和角色s≡p+1 mod e及Kummer过滤排p倍，未以未化简Taylor深度冒认。两支均未排。
 
 [R1470](results/R1470-original-oriented-division-factors-and-mixed-Weil-commutators.md)在同一E=Dk的真[p]Q=P及p²挠点域M中定义全局有向Z_v。G=K_P⊕K_T，混合Weil交换子按v加性单射，故有向族模底域像恰维2；Z_v+Z_−v准确返回原u_v，不能据有向非零排原偶零。原a⁻²/a⁻²p限制仍单射。每个同Z位的真Frob为(by,y)，非盲y≠0时全部有向类在M上方同时split；y0保实际p²挠值及碰撞−[p]，不把整张图当局部分解群。
 
@@ -48,4 +50,4 @@ R1459 fixed-Q raw/Jacobian/全N轨给R_src=(1−A_N)R_old及Res(S̄_hΞ̄_N)=γ_
 
 O2/O3原Gaussian全good-mask、CM α/isogeny尺度、全低forcing、Euler/Bernoulli零因子及两twist共同纤维沿open；p1019/K₂/K₈/3511/1093保。h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。full47八CM、4513 whole盘、41–47窗DONE不重跑。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq−1、aq≠0。
 
-R1467已推3162d514dc；本提交登记R1471。root续R1447真Cartier像与同点Legendre/原V的接口；O1续实际反前缀及同一六次盖的原Hadamard读数，完整高尾保；O2续原Heis分歧与两奇槽的低V流；global续未改β参考及全node最高极的actual Ω读数。未证候选不作结论，O0–O6全OPEN，继续。
+R1471已推e3a073bb53；本提交登记R1472。root续真Cartier像及PL同点Legendre/原V共同零；O1续真实移动六次盖的原Hadamard/branch-log高槽，保完整高尾；O2续原奇两槽的低V流与同一p²标记数组的一次矩；global续未改β参考及actual Ω的centre/node最高极。全部未证候选保open，O0–O6仍OPEN，继续。
