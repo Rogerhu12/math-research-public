@@ -38,7 +38,7 @@ def physical_rows(grids,c,maxrows):
         tabs.append((j,tab))
         for branch,(val,_,_) in enumerate(tab):
             ib=np.searchsorted([0.,.015,.03,.045,.06,.075,.09,.105,.12,.14,.165,.19,.22,.26,.31,.39,.49,.63,.8],g.t,side="right")
-            jb=np.floor(g.u/(np.pi/3)*32).astype(int).clip(0,31)
+            jb=np.floor(getattr(g,"folded_angles",g.u)/(np.pi/3)*32).astype(int).clip(0,31)
             it,iu=np.nonzero(val>=.65*np.max(val))
             if not len(it):continue
             for l in np.argsort(val[it,iu])[::-1]:
