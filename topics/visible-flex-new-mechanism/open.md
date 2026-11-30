@@ -61,7 +61,7 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 
 [H26自由终姿的真实53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md)：这些真实输入、接受/拒绝、数值、费用和范围已登记，不重做；各g与独立分支不合步，旧未配准宏值不作δmat。最新实体及下一求解见HANDOFF，本节未解条件和全时完成标准仍须同体满足。
 
-[两个真实Gauss体的共同标签空间组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)H27从同一48仅恢复一次、读H23/H24两真49，逐翼对齐实际帽yaw，保各真lift；用A+w(B̃−A)+V的全部w′/w″/混导构造同一六迹。常幅整Gram四次、变幅和全XYZ均真读两网/独网，全相伙伴导和材料弦同体。仅从A计新空间步，B出处另保；有限尾角机差/条件δE不冒严格资格。
+[两个真实Gauss体的共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[真实3/19至52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：独η.65045994、κτ1.569396、球−.06348672，有限材料比.10790278。大物理步Gram改善但曲率25.76而拒，继续真实法向/二导约束；H24只供方向，H26真53独立。
 
 ## 3. R940B：原十一空间三图与完整邻条接合
 
