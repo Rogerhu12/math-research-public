@@ -229,3 +229,15 @@ root 直接读取成功完整作业。两库实际部分稀疏克隆后分别 li
 - 2026-11-30T02:50:29.1893928Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
 
 下一实际双pull最迟2026-11-30 03:50 UTC；后续更早已读成功pull可更新期限。
+
+## shortened-arm actual fixture run46345423968 / job141606471231
+
+root 直接读取成功完整日志：实际两仓部分稀疏clone后各literal pull --rebase，三份README检查无变化。根另读下列精确私有HEAD的QUEUE，课题仍为本会话进行中。科学结果是实际装配/几何夹具，不是新物理下降。
+
+- 2026-11-30T03:11:21.2715000Z 8aa1aa8b75491752124afe7667c3654d7cd7abf4
+- 2026-11-30T03:11:21.2715661Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-30T03:11:21.2716127Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T03:12:19.9398731Z e73827b443a55896af489cf1b3f1bae6d68cac8e
+- 2026-11-30T03:12:19.9399533Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+最新已读实际公开pull为2026-11-30 03:11:21 UTC，私有为03:12:19 UTC。下一双库literal pull最迟04:11 UTC。
