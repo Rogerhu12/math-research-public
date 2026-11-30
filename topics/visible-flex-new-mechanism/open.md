@@ -25,7 +25,7 @@
 - [半径二jet与全环重建](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：固定g−dr²正、Hess/K零向、两闭形式周期、端迹与主曲率盒须同一真实r满足。r(p)排除仅限整圈非零K带；完整r(s,p)/XYZ仍开，单值高度与绕1角势的原前提保留。
 - [独立两翼与真实边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两个全协H谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：两个谱块提供空间方向；Gauss/Codazzi、材料二矩、真实边点与新D尺度不能由近g/单块谱盒替代。H16坏根κτ19.27/25.63及端债47.7881不重试，.15不是数学上限。
 
-[H23原腰Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)以双正lift/空间倾转保真自旋与面积，X由同一P积分，∫cN是实际偏量；整角接帽的三Gram代价必须实读。首阶解析系统已给同原非圆腰的正宽精确g初领与d^(5/2)首项修正，有限Q_a(f′)Q_N(f−qf′)严格保自旋/面积。初领不授整肩，球扭后仍有真实端矩/横Gram/曲率。实际run46485032592/job142082173290直接从已付真48及原峰/伙伴起，用两网完整折翼及自身XYZ修复；不与H21修复或真43相加。
+[H23原腰Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)已给同原非圆腰的正宽精确g初领、d^(5/2)修正、有限球扭保spin/面积与三个端矩。初领不授完整肩；真实横Gram、端债、两谱/全球及材料配准仍须同体解决。H23原真实48→49及原峰见返回note，H24从修复48独立。
 
 新的真实候选必须在完整两翼、静帽和接缝上读取三Gram、两主曲率、双序两号全相球及整像位移；旧物理峰、全腰材料锚和真实帽位姿都保留。没有该分支的合格闭族。
 
@@ -49,7 +49,7 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 
 ### 真49的两独立帽轴与材料滑移
 
-[两独立帽轴与同一活动环带](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)以共同刚架写Fβ=Y(y,p+β)，各帽绕各自真实末轴运动；同800b三Gram需Y本身满足。真49后继H25七件释放两帽倾/三平移及两翼XYZ，全部初/末标签用一个O(3)配准，另报三部分同拟合残差。此类活动环带像固定、帽仅relief变化，严格δE≤5/4096+3e−15；独指数标圈的跨帽距离变可证δE>0，不称宏观像变。两序±跨群法球为β的二阶谐式，给有限空间点全时下界和真实反例，未授连续空间覆盖。新两网/独37×43六相从H23真实49开始，H24真48独支继续。
+[两独立帽轴与同一活动环带](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)以Fβ=Y(y,p+β)和两真实帽轴取同标签共同O(3)配准；两翼XYZ/三Gram均属同800b实体。有限空间跨群两序±法球的二阶谐式给全时下界/实反例，未授空间覆盖。环带像固定，δE≤5/4096+3e−15；标距变化仅条件地证正，非宏观像变。
 
 ### 两帽圈精确刚体商与真大幅靶
 
@@ -126,7 +126,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 [共同初相球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已给数学及实际finite的D0<2.682，固定目标.2682。实际run46483520697/job142076877087的624有理控制全正，30559990新ns，官档15409141793/34713B/SHA10486121…；旧19端量直接复用，不以终相D替初D。
 
-[新早铰链](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)从A=−.40/r=.32/角.78改变下盘，原微弯及真速度在下游整片刚转；同一F0逐点/两迹原样。H现为下盘u<−.40，diamH≥1.6。上盘Ry(.65t)+(.10t,0,−.36t)，解析全时两硬盘及两互补球中心距>.577，终tip对整初像>.886；两对径分别能保真长/端二迹且|κ|<1/.27，未授二维肩。该新下盘不受原大姿排除的原输入量词约束。
+[新早铰链](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)用A=−.40/r=.32/角.78及上盘Ry(.65t)+(.10t,0,−.36t)，同F0和二jet，解析两硬盘互补球中心距>.577；两对径保真长/二迹且|κ|<1/.27。未解二维肩，后续真实返回和新硬锁排除见下；旧H/宏值仅为历史。
 
 [早铰完整肩的实际返回](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md) run46484735485为25时点/100试/0工作/0全门，610290953490ns，官档15410895985；原0/.4/1种选0。末η3.52126、κτ9.57766、球1.56153，肩仍侵下盘；旧tip不冒δmat。f0815423…/9df21b83…与原两数组完整保留。
 
@@ -160,11 +160,13 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 
 ### 完整U嵌入的新几何输入
 
-[完整U形嵌入与大材料幅度](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从原初形先平旧微弯、再作总π/r=.28转弯；真实横截图及凸支持的法线投影证全闭壳全时C²嵌入。解析quarter的两真标点初弦>2.303、末弦<.665给δmat≥.819>.3×2.682，另初终直径给δE>.020；实际binaryquarter需自己的5/32两值，未冒已测。恢复原g必须释放整个转区及上片，仍可锁两真尾点/旧mark；若上直径见证释放，三个独标的镜像排除+真下U点仍证δE>0。全肩同g/reach未获。
+[完整U嵌入与材料幅](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从原初形经平旧弯/总π转给解析quarter全时C²嵌入、δmat≥.819及δE>.020；binaryquarter及有限新原函数各需自身前提。固定g须释放整个转区/上片，仅保两真尾点、旧marks；上直径见证释放后可用三标镜像排除+真下U点证δE>0。完整肩同g/reach仍开。
 
 [U释放转区的真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md) run46499498762为20工作/25试、31563349686ns，官档15415966457、真数组047e667b…。binary5/32比较通过，末双点下界.8329863、两手性binary样本下界1.011177/独1.004489。末η18.0104/独18.1852，工作κτ20.219945在(.4208333333,2.8256223816)，独网漏峰；同g/reach/连续嵌入仍缺。全部真峰/邻点一起修正。
 
 R938两支多轮源直接接U20官档15415966457/047e667b…：原U保原三点和真修正；宽U新turn半径11/40、入口1/20、7/32两quarter点，父修正投新零空间。两支同原λ4 F0/g、旧EPS不变；各28 sweep/1300秒，三网含全部旧真峰/邻点，完整XYZ/Gram/曲率/球同解，费用/接受数独立。
+
+完整U结果追加宽入口证明：原λ4初形不变，仅新turn r=11/40、e=1/20；凸投影给解析全闭嵌入，7/32真实两quarter初弦>2.407/末<.781，δmat>.813>.8046，marks+真尾点另证δE>0。实际有限原函数不自动继承该证；新binary7/32与真实六迹/全g/reach另由对应实体读取。
 
 ## 6. 其他保留的正向子问题与排除范围
 
