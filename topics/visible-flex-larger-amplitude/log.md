@@ -545,3 +545,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 作者完整证明直接登记，范围严格为原文各命题：R1066. Exact all-time tests for the complete roof and rounded wall against a point of the Run125 moving annulus。 局部等距、必要条件、有限场误差或局部几何不充整个闭面全期固定g及全部完成标准；继续当前全场构造。
 
 本条公共Actions真实CLI pull于2026-11-30T03:25:31.118588+00:00至6298831a785541f3757a9ee8e76137fa0399553d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run137-full-three-Gram-position-Newton — Astra-larger-e4e2a2bf-20261126
+
+完整真实位置更新器全三Gram矩形Newton/LSMR已实现，同实际g/chart与背景；完整原699×1447与全部附加网逐位置非线性接受、各新场全连续几何、精确96→192/M20→40→80及末场全域Gram，原4+4/220/260min/360min预算全部见参数。训练保原背景M80所需完整半扇区角，不只随自由M20减角。唯一题外变更.github/workflows/visible-larger-run137-full-gram-newton.yml只监听本原request的main push；host每40min实际partial pull与双README差异/完整HEAD写H，NFF即rebase保上游重推，secret只CLI。科学尚无本次返回，不把准备、再生或旧3.23e−4当新进展。H压缩仅把已终记录链接到本次前完整H，保所有原身份和未知。
+
+本条公共Actions真实CLI pull于2026-11-30T03:41:43.836882+00:00至a971b857c78ad2ea539c769575f4be6e62419edc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
