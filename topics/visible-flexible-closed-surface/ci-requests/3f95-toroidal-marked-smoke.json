@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "experiment": "Actual fixed metric on the R395 thick waist, 16 to 32 to 64 spans",
-  "scientific_commit": "3afc4698365364b299d321c250e111ff9f98cfdb",
-  "workflow": "258b1043058bef5db6640c80679ac0e1c8abacfd",
+  "experiment": "Full verified Gram and tube of the true fitted sixteen-span R395 waist. Separate optional mean design.",
+  "scientific_commit": "dc5546b19eefc9495e2cb787cc64b22c71245d2d",
+  "workflow": "7cbcdfeda9bc3aaba464136bf7d0b937725c81d8",
   "artifacts": false
 }
