@@ -14,7 +14,7 @@ p=importlib.util.spec_from_file_location('curved',HERE/'3f95_short_nonruled_heig
 N=importlib.util.module_from_spec(p)
 p.loader.exec_module(N)
 E,H,D=N.E,N.H,N.D
-TABLE=HERE/'3f95_r262_spatial_wing_jet_table.cjs'
+TABLE=HERE/'3f95_r262_spatial_wing_closed_knots.cjs'
 
 BATCH="""const fs=require('fs'),src=require(process.argv[1]),cfg=JSON.parse(fs.readFileSync(process.argv[2]));
 const phases=cfg.phases,ys=[...new Set(cfg.grids.flatMap(g=>g.y))].sort((a,b)=>a-b);
