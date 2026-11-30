@@ -1,7 +1,7 @@
 "use strict";
 // Exact central position from actual finite angular templates. Rounded template coefficients are literal data
 // generated here; the physical normalizations and horizontal root use defining integrals of the true frozen metric.
-function establish(rawR,rawI,rawP,rawWing,subpanels=96,anchors=32) {
+function establish(rawR,rawI,rawP,rawWing,subpanels=96,anchors=32,hash) {
  const q=Function("module","require",rawR+"\nreturn q;")({},undefined);
  const I=Function("module","require",rawI+"\nreturn {Z,O,D,pt,add,sub,mul,div,square,trig};")({},undefined);
  const {D,pt,add,sub,mul,div,square}=I, zero=pt(0),one=pt(1),Q=q(1),Z=q(0);
@@ -111,6 +111,8 @@ function establish(rawR,rawI,rawP,rawWing,subpanels=96,anchors=32) {
   const den=sub(pt(2),square(mul(iv(theta),pt(cmax))));const low=div(add(LR[0][0].energy,LR[0][1].energy),den)[1],high=mul(pt(.5),add(LR[1][0].energy,LR[1][1].energy))[0];
   worstLow=Math.max(worstLow,low);leastHigh=Math.min(leastHigh,high);anchorsData.push({LR,high});
  }
+ const controlsSHA=hash(JSON.stringify(anchorsData.map(v=>v.LR.map(s=>s.map(x=>x.C.map(c=>c*dyCoef))))));
+ if(controlsSHA!=="19948cf4d772ba5d71c2d745ef6d6ea7168c5093f6d2a398aac465f5c5ec5d42")throw Error("different quantized angular templates "+controlsSHA);
  const sincLower=iv(Q.minus(th2.over(q(6))))[0];
  for(let k=0;k<anchors;k++){
   let ds=zero;const a=anchorsData[k],b=anchorsData[k+1];
@@ -142,7 +144,7 @@ function establish(rawR,rawI,rawP,rawWing,subpanels=96,anchors=32) {
  if(!(markedSquaredSlack>0))throw Error("entire open grip marked paths");
  if(m1.n*1000n!==524n*m1.d)throw Error("native first moment");
  if(!(largestSlope<2.142&&largestValue<1.39&&K<8.994&&allB[1]<.000177))throw Error("quantitative collar input bounds");
- return {anchors,subpanels,cells:side.map(z=>z.n),excess:[excess[0],exUpper],b:[...allB],worstLow,leastHigh,largestHighLoss,lowGap,leastGap,largestSlope,largestValue,largestCorrection,K,yDrift,markedSquaredSlack};
+ return {controlsSHA,anchors,subpanels,cells:side.map(z=>z.n),excess:[excess[0],exUpper],b:[...allB],worstLow,leastHigh,largestHighLoss,lowGap,leastGap,largestSlope,largestValue,largestCorrection,K,yDrift,markedSquaredSlack};
 }
 function run(n){
  const fs=require("fs"),path=require("path"),crypto=require("crypto"),rows=[
@@ -151,7 +153,7 @@ function run(n){
  ["3f95_strong_packet_strip.cjs","823c8d2b4bf693cb6bdcd0fa099f9dcc8aef16d692abe6d3f379baf1f7051dd1"],
  ["3f95_strong_unequal_packet_cooriented_first_moment.cjs","4973f98798a7c269d8697cd0e30d32a3aa7915dfbf43205a737113eb65fcd2c2"]];
  const src=rows.map(([n,h])=>{const a=fs.readFileSync(path.join(__dirname,n),"utf8");if(crypto.createHash("sha256").update(a).digest("hex")!==h)throw Error("different source "+n);return a;});
- return establish(...src,n);
+ return establish(...src,n,32,s=>crypto.createHash("sha256").update(s).digest("hex"));
 }
 if(typeof module!=="undefined")module.exports={establish,run};
 if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(Number(process.argv[2]||96))));
