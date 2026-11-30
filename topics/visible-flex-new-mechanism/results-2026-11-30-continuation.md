@@ -233,3 +233,5 @@
 - [R938 全标签法球→球面嵌入与reach](results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md)：C²浸入、共同图及有限覆盖的完整证明；同域全相简化需真实高度前提，有限网无此授予。
 
 - [R940B 同g S弯、等长经线与自由全肩](results/R940B-equal-length-meridians-on-a-returned-vertical-spine.md)：全中央E精确、完整初形.1D reach/宏动/H/刚体商，F/G保留；原98冻结点>1e−6障碍已完整说明。
+
+- [R938 两段单位切场、三维端点矩与真实中圈](results/R938-two-unit-speed-meridional-bridges-through-a-middle-angular-lobe.md)：同一连续场守两真实开口/中间开段及径E，有限公共六jet及整壳剩余条件直接求解。

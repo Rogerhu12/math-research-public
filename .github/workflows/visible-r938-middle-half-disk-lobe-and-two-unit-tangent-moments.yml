@@ -1,0 +1,57 @@
+name: R938 whole half-disk body with a shared middle lobe and two spatial endpoint moments
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-two-three-dimensional-endpoint-moments-at-the-middle-lobe-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  two-spatial-moments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-two-three-dimensional-endpoint-moments-at-the-middle-lobe-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py
+            /topics/visible-flex-new-mechanism/scripts/r938_marked_half_disk_mesh_and_the_interior_ball_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_mesh_spatial_steps_with_interior_and_exterior_ball_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r938_embedded_half_disk_overhang_and_51_physical_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resume_the_half_disk_with_actual_hull_faces_and_local_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_unit_tangent_bridges_through_a_middle_angular_lobe.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_both_middle_lobe_endpoint_moments_on_the_whole_shell.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the actual material and normalized-tangent sources
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          req=Path('topics/visible-flex-new-mechanism/computations/request-r938-two-three-dimensional-endpoint-moments-at-the-middle-lobe-20261130.json')
+          assert hashlib.sha256(req.read_bytes()).hexdigest()=='d3670a24c8b17b35e10cd293b329200bb256aeb951509a797b1ed56c467698a0'
+          for k,v in json.loads(req.read_bytes())['source_sha256'].items():
+              assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Close both spatial endpoint moments and take genuine joint steps
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_solve_both_middle_lobe_endpoint_moments_on_the_whole_shell.py' 'topics/visible-flex-new-mechanism/computations/request-r938-two-three-dimensional-endpoint-moments-at-the-middle-lobe-20261130.json' middle-state
+      - name: Save actual endpoint data, coefficients and the complete measured shell
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-middle-lobe-two-endpoint-moments-${{ github.run_id }}
+          path: middle-state/
+          if-no-files-found: warn
