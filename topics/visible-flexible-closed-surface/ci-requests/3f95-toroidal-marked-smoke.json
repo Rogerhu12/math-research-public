@@ -1,6 +1,8 @@
 {
-  "source": "trigger-commit-GITHUB_SHA",
+  "source": "df98b0a91b41e5c58d6ca6f4c36cbfcafa76750e",
+  "workflow": "d6593bd5680e87c48f54ef47ccd4c0c3439ad088",
   "parent": "13b7ec9afd9c9a4f9fe29638c5433c372071a94a",
-  "task": "actual 16/32 parents then 64/128 fixed-R395-metric spatial and angular refinement with priced true material and signed curvature",
-  "request_utc": "2026-11-30T19:57:00Z"
+  "target": "R395-original-angular-mean-and-original-inner-marks",
+  "task": "One common material map on the canonical cooriented closed waist, followed by rational diffeomorphism and actual matched-material checks",
+  "request_utc": "2026-11-30 22:33:01 UTC"
 }
