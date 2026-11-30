@@ -1,4 +1,4 @@
-name: 3f95 actual independently bound terminal mean physical diagnostic
+name: 3f95 actual increasing rotational tail with exact corrected mouth
 on:
   push:
     branches: [main]
@@ -14,7 +14,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 40
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -29,10 +29,10 @@ jobs:
           git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
           git sparse-checkout set "$topic"
           git pull --quiet --rebase origin main
-          git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
+          git diff --exit-code 494627fda598b0a0844a2728cd910805ee6bc4b8 HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 0572e1a3c1d26d060536110007ac3dd4758a2a65 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 54f0c757263f7bf6f8f5eb953630e3646d886609 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -66,10 +66,10 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
-          python -m py_compile "$S/3f95_strong_terminal_mean_position.py"
-      - name: Measure genuine exterior positions against the original fixed metric
+          python -m py_compile "$S/3f95_strong_terminal_mean_position.py" "$S/3f95_strong_terminal_revolution.py"
+      - name: Construct and measure actual positive-meridian positions and the true two-jet cuff
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_terminal_mean_position.py" "$RUNNER_TEMP/terminal-mean" \
-            --legacy-source "$RUNNER_TEMP/legacy_curvature.py" --panels 240 --spans 192 --new-literal
+          python -u "$S/3f95_strong_terminal_revolution.py" "$RUNNER_TEMP/positive-rev" \
+            --legacy-source "$RUNNER_TEMP/legacy_curvature.py"
