@@ -20,6 +20,8 @@ R1538原实际σ不变与full ordinary trace、字面E/全部R_T和首p companio
 
 ## O0：原一般p、固定四点与全局门
 
+[R1619](results/R1619-original-Mobius-companion-point-and-the-fixed-generator-on-the-same-support.md)同一M作用原U给真实P_U∈F^(D_U)，D_U=D_F(x_U−x_A)，二下降γ+α；其负位split由同(ℓ mod4,bℓ)锁。s≥2时本位β_U零恰固定A上[p+1]U≡O modp²。β_p=β_U=0必s≥3且该Wieferich成立，并使Σ_(ℓ≡1(4)或bℓ=1)mℓlogℓ≪p^(1/3)。有bℓ=1时第三类属真实双二次扩域另一字符，不冒充原L上第三类。
+
 [R1618](results/R1618-original-quadratic-field-central-four-division-layer-and-Mobius-difference.md)原L=Q(√−V₀)在奇m位分歧，而TP全部二次字符杀该位惯性，故TP·A[4]=TP·L且TP∩A[4]=H(i)；全二塔交为Hμ₂∞。原同Weil四挠差在sl(V)=F₂I⊕ιV中恰χ_V₀ I+ιγ，真实双Möbius扭后χ_−1 I+ιγ；四连接之差为其与指定类的作用杯积。自配γ自动消，未给R1613的Sel₄提升。
 
 [R1617](results/R1617-original-nonsplit-Tate-unit-and-three-fixed-projective-four-division-units.md)原CM射影四除域恰H(i)，三个指定w_i=(1+t_i)/(1−t_i)为反范数单位秩3，Galois循环负号全付。每个真实ℓ|Z、ℓ≡1 mod4处，原β_p定位零恰w_c^((ℓ+1)/p)=−1；全球β_p=0遂使这些ℓ≫_d p log p。ℓ≡3处仍总可除。固定单位惯性仅标量ω，不能直接构成同一E[p]所需奇异类。
