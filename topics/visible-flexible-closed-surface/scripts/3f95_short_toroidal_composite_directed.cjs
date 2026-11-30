@@ -4,6 +4,7 @@ const K=require('./3f95_short_toroidal_arch_bounds.cjs'),P=require('./3f95_short
 const F=require('./3f95_short_toroidal_fitted_bounds.cjs'),C=require('./3f95_short_toroidal_correlated_gram.cjs');
 const R=require('./3f95_short_toroidal_curvature_residual.cjs'),N=require('./3f95_short_toroidal_donor_jets.cjs'),A=require('./3f95_short_toroidal_composite_jets.cjs');
 const shared=require('./3f95_short_toroidal_shared_row.cjs');
+const sizes=require('./3f95_short_toroidal_size_rows.cjs');
 const [mp,fp,cp,work,mode='pilot',nl='5',nr='320',na='512',goalText='.001',capText='16384',supportFile,supportSHA]=process.argv.slice(2);
 const priorWork=mode==='currentpoint'?null:supportFile,priorSHA=mode==='currentpoint'?null:supportSHA;
 if(!work)throw Error('Usage: manifest.json fitted96.json chart-position.json workdir oracle|cachecheck|currentpoint|pilot|geometry|metric|both [levels radial angular gram-limit max-angular [prior-work prior-final-sha256]]');
@@ -28,7 +29,7 @@ const init=()=>[Infinity,Infinity,Infinity,Infinity,0,0,Infinity,0],outer=(a,b)=
 const passes=b=>b.every(Number.isFinite)&&b[0]>.015&&b[1]>.115&&b[2]>.348&&b[3]>.115&&b[4]<1.879&&b[5]<3.759&&b[6]>0&&b[7]<1;
 const identity={field:full.actual,coefficient:full.final_coefficient,target:full.target,donor:full.donor,base:hash(fb),packet:hash(cb),native:full.native,local:full.local,
  charts:full.chart.map(x=>x.field),source:hash(read(__filename)),modules:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','curvature_residual','donor_jets','composite_jets','shared_row'].map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),
- mode,start,angles,goal,cap};
+ mode,start,angles,goal,cap,size_kernel:hash(read(require.resolve('./3f95_short_toroidal_size_rows.cjs')))};
 if(mode==='currentpoint')identity.suggestion_sha256=supportSHA;
 let prior=null;
 if(priorWork||priorSHA){
@@ -105,13 +106,15 @@ for(let lev=0;lev<last&&pending.length;lev++){
  const file=path.join(work,'rows-'+nt+'-'+nu+'.jsonl'),known=new Map();
  if(fs.existsSync(file))for(const line of read(file).toString().trim().split('\n').filter(Boolean)){const q=JSON.parse(line);if(known.has(q.i))throw Error('duplicate saved row');known.set(q.i,q)}
  for(const i of pending){if(known.has(i))continue;let box=init(),okay=true,count=0,lastJ,upper=null,low=null,lowcell=null;
+  const size=geom?sizes.start(K):null;
   if(geom){const actual=(r,n,a)=>m.actual[0](r,n,a);actual.onlyRows=new Set([i]);actual.domainCache=domain;
    actual.jetCell=(r,j,J)=>{lastJ=J};actual.inspect=(r,j,b)=>{if(r!==i)throw Error('different material row');count++;
+    size.addCell(j,lastJ[0],b);
     if(!b){okay=false;return}if(!(b[6]>0))b[6]=Math.max(b[6],R.sylvester(K,lastJ));box=outer(box,b);okay=okay&&passes(b)};
    K.prove(nt,nu,m.actual.kind,actual);if(count!==nu)throw Error('incomplete angular geometry');m.clear();
   }
   if(metric){const r=C.correlatedLevel(wrapped,()=>m,base,nt,nu,new Set([i]),goal,1);upper=r.upper;low=r.lower;lowcell=r.lower_cell;if(!Number.isFinite(upper)||!Number.isFinite(low))throw Error('invalid directed metric');okay=okay&&upper<goal}
-  const q={i,pass:okay,bounds:geom?box:null,upper,lower:low,lower_cell:lowcell};known.set(i,q);fs.appendFileSync(file,JSON.stringify(q)+'\n');m.clear();if(m.releaseRow)m.releaseRow();
+  const q={i,pass:okay,bounds:geom?box:null,size:size?size.finish(nu):null,upper,lower:low,lower_cell:lowcell};known.set(i,q);fs.appendFileSync(file,JSON.stringify(q)+'\n');m.clear();if(m.releaseRow)m.releaseRow();
  }
  const rows=pending.map(i=>known.get(i)),yes=rows.filter(q=>q.pass),no=rows.filter(q=>!q.pass);
  if(rows.some((q,j)=>q.i!==pending[j])||yes.some(q=>(geom&&!passes(q.bounds))||(metric&&!(q.upper<goal))))throw Error('invalid saved classification');
