@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **一般原图首一呈示／χ四次与完整十五来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-quartic-and-actual-fifteen-source-finite-four-presentation.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-quartic-and-actual-fifteen-source-finite-four-presentation.md)。已付J0恢复D，两个真实B行四次头普通组合成首一M4；保全部低源误差及15×4列。自由4/8只属构造环境，额外原开部按逐纤维范围；数学0，一般3+2未闭。
+
 - **整原图普通排除／HB零均值的六Hermite证书** — [R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md](results/R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md)。同一真实五次极式的R+B³+S²六条件全部回原P/N/mean与定义源；固定K逆和ellZ返回PB旧单位，显示原普通1，保全部nil/无穷远。只闭HBx0，未扩大至整个e2。数学0。
 
 - **完整普通付款／Jp及真实P13尺度一次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md)。三角逐边与特征式给完整最高P/N/Dmean身份；保非邻和矩误差支付Jp等头，真实δP/YP双向恢复，全部剩余原系数仍在。数学0，未闭整分歧面。
