@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／u=β=0的c=3−2n整头面普通排除** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-c-leading-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-beta-zero-c-leading-face-exclusion.md)：真D节点给E9/J全误差，两个完整mean保零头后的线性项，普通得到α二次A2/B2；L=32B2−27A2与明确整数身份返回6724435968，整个c0含nil闭。只在β0付款c，M1/c给系数分母纯n的首一b二次，与原k四次配合仍保全12原源/同m。4dff0f14/7517B/SHA24364153，0程序。
+
 - **纯证明／2+2单同块零差面的实际三邻值与完整二次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-three-value-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-three-value-original-model.md)：x=vA=vB，Δx=4x²−4x+9与全部Qω原误差齐；C/D保完整二次，两差乘积−1/2、Δx原unit，权双向恢复。真实H平均将x固定为(Jn0+9BTN)/(2JTN)，全部FQ厚度/七原低值/同尺度三根保。1ad47234/10086B/SHA236fcae6，0程序，不合并A/B物理点、不宣空。
 
 - **纯证明／unit211 e2原normal极式消失与实际单位截面三阶接触** — [R150-appendix-unit211-one-four-double-contact-original-normal-polar-vanishing-and-third-order-unit-section-contact.md](results/R150-appendix-unit211-one-four-double-contact-original-normal-polar-vanishing-and-third-order-unit-section-contact.md)：整H二次含重根上用F²真inverse，两次普通短除与完整误差给原p11=0及E=a2p10+mτ²(2ζ+1)p22+3τ³b2=0；两式加六低系数双向等价全P。真y4 jet再付U−ζτa_RF被a_R³普通整除，完整相位/∞/原尺度保。b70bc071/11993B/SHA66b3ae19，0程序，不施外部mean、不宣整e2空。
