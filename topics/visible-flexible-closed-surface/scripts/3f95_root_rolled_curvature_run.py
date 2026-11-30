@@ -128,6 +128,7 @@ class Run:
         if self.failure:raise RuntimeError(self.failure)
         emit('begin-actual-scientific-command',name=label,arguments=argv)
         logfile=self.directory/(label+'.log');selected,tail=[],deque(maxlen=12)
+        last_linear=None
         p=subprocess.Popen(argv,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,
                            bufsize=1,start_new_session=True);self.child=p
         with logfile.open('w') as log:
@@ -137,12 +138,14 @@ class Run:
                 except (json.JSONDecodeError,ValueError):row=None
                 if isinstance(row,dict):
                     stage=row.get('stage','')
+                    if stage=='actual-streamed-complete-material-direction':last_linear=row
                     if stage in ('accepted-complete-rolled-spacetime-step','complete-rolled-spacetime-terminal',
                                  'independent-complete-rolled-spacetime-field','actual-six-chart-contact-fixture',
                                  'actual-rolled-periodic-refinement'):
                         selected.append(row)
                         if stage=='accepted-complete-rolled-spacetime-step':
-                            self.publish('Actual complete curvature step '+str(row['step'])+' in '+label,row)
+                            self.publish('Actual complete curvature step '+str(row['step'])+' in '+label,
+                                         dict(row,actual_linear_solve=last_linear))
         code=p.wait();self.child=None
         if report:self.publish('Actual scientific stage '+label,
                               dict(returncode=code,records=selected[-12:],tail=list(tail),log_sha256=digest(logfile)))
@@ -163,6 +166,9 @@ class Run:
         S,D,py=self.source,self.directory/'fields',self.python;D.mkdir(parents=True,exist_ok=True)
         command=lambda name,*a:[py,'-u',str(S/name),*map(str,a)]
         self.execute('parent-option-parser',command('3f95_root_rolled_curvature_spacetime.py','--parser-fixture'))
+        if os.environ.get('ROOT_LINEAR_SOLVER')=='exact-blocks':
+            self.execute('actual-block-fixture',command('3f95_root_complete_spacetime_block_preconditioner.py',
+                         '--fixture','--out',D/'block-fixture'))
         self.execute('contact-differentials',command('3f95_root_complete_spacetime_curvature_contacts.py',
                      '--fixture','--out',D/'contact-fixture'))
         self.execute('signed-interval-primitives',command('3f95_short_waist_rolled_tile_primitives.py'))
@@ -199,11 +205,13 @@ class Run:
         self.execute('actual-parent-roundtrip',command('3f95_strong_waist_spacetime_parent_choice.py',
                      kind,shoulder,D/'rolled128.npz'))
         solve='3f95_root_rolled_curvature_spacetime.py'
-        common=['--parent-kind',kind,'--shoulder',shoulder,'--parent',D/'rolled128.npz']
+        common=['--parent-kind',kind,'--linear-solver',os.environ.get('ROOT_LINEAR_SOLVER','streamed'),
+                '--shoulder',shoulder,'--parent',D/'rolled128.npz']
         self.refresh()
         self.execute('complete-curvature-48',command(solve,*common,'--out',D/'complete48',
                      '--spans',48,'--modes',13,'--time-degree',5,'--radial',18,'--angles',60,
-                     '--phases',7,'--steps',4,'--iterations',240))
+                     '--phases',7,'--steps',int(os.environ.get('ROOT_COARSE_STEPS','4')),
+                     '--iterations',int(os.environ.get('ROOT_COARSE_ITERATIONS','240'))))
         for field in sorted((D/'complete48').glob('field-[0-9]*.npz')):
             out=D/('observe48-'+field.stem)
             self.execute('independent48-'+field.stem,command(solve,*common,'--out',out,
@@ -213,7 +221,9 @@ class Run:
         self.refresh()
         self.execute('complete-curvature-96',command(solve,*common,'--out',D/'complete96',
                      '--warm',D/'complete48/field.npz','--spans',96,'--modes',17,'--time-degree',7,
-                     '--radial',24,'--angles',84,'--phases',9,'--steps',3,'--iterations',360))
+                     '--radial',24,'--angles',84,'--phases',9,
+                     '--steps',int(os.environ.get('ROOT_FINE_STEPS','3')),
+                     '--iterations',int(os.environ.get('ROOT_FINE_ITERATIONS','360'))))
         for field in sorted((D/'complete96').glob('field-[0-9]*.npz')):
             out=D/('observe96-'+field.stem)
             self.execute('independent96-'+field.stem,command(solve,*common,'--out',out,
