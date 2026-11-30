@@ -61,7 +61,6 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 - **144同g修复后继。** [全部源参/预算](computations/run144-thick-dwell-spatial-spheres-delivery.json)和新workflow/request普通main触发；仅scan返回maxima/sections/hits/count四项及observer真实run_n，原142源身份保留。3家原18训练/9冻结+9refit/207相/21整网，全部设置与初g不变，无额外准入；实际run/PID及数值待原回报。
 
 - **145同g修复后继。** [全部源参/预算](computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json)和新workflow/request普通main触发；仅调用处取原packet[optimization]内容再挂tag，解除重复键，原143全部文件不改。3家原18/9+9/207/21、初g/物理逆/几何与预算不变，无额外准入；实际run/PID及数值待原回报。
-<!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 70f1c7d98418d9679e5c5c060cd721acfb371729
 <!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull 20094419565f1a5af53871083a44ce741d4552a5
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 04883edeea89af6c3165a927984a2093fe50e05f
 <!--run145-r1152-moving-parallel-callback-repair-joint-cartesian-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json) 双README真pull 2d8d5e118c44b301a9f9f745aef3ea4964d081e3
@@ -69,3 +68,4 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 <!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull 0583d49891e2f9360ec540fe2b7b9f71559a0a50
 <!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull 6a0f7f17509d0d40bf1a1c58c7e27eeeb04ada12
 <!--run145-r1152-moving-parallel-callback-repair-cap-and-rim-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json) 双README真pull 4a2da6fc57bd0e0131fb86813752bf1ac764c50e
+<!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull a9d2c9fbea833df797e412331bc02a9399e6941e
