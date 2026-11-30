@@ -38,9 +38,9 @@
 
 **R938：固定λ4完整初g，旧715/半幂/整领仅限各原类，不跨材料相加。** [原完整参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)与[共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给数学D0<2.682，目标.2682；实际624全正已证（run46483520697/30559990ns），旧19端项直接复用。
 
-[原18邻时步](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md) run46476801052/job142053034591为18工作/0全门、570293873531ns；官档15406681980/207267B/SHA02788bbb…。base23335548…/nodea2c9b69d…(21,186,3)，末η1.60132/κ×.28=5.55166/硬盘侵.20192928；.505/.575曲率110.79/119.67保留。
+[原18步真父](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md) run46476801052为18工作/0全门、570293873531ns；官档15406681980/207267B/SHA02788bbb…，base23335548…/nodea2c9b69d…(21,186,3)。末η1.60132/κ×.28=5.55166/硬侵.20192928，.505/.575曲率110.79/119.67仍保。
 
-[新早铰链](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)保同一F0，两迹原样；A−.40/r.32/角.78，下游原微弯整片刚转。H现为u<−.40、diam≥1.6；上盘Ry(.65t)+(.10t,0,−.36t)。解析全时硬盘/两互补球余>.577，终tip对整初像>.886；两对径分别真长/端迹/|κ|<1/.27，不授共同肩。10件源从原两数组仅择0/.4/1种子，186空间/正径钟/真两弯盘接触/原材料独立反图合解，旧中时坏点及.98125全保；径钟不计新物理像。有限原函数的真实硬片Gram与全肩门另测。
+[新早铰链](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)保同一F0，两迹原样；A−.40/r.32/角.78，下游原微弯整片刚转。H现为u<−.40、diam≥1.6；上盘Ry(.65t)+(.10t,0,−.36t)。解析全时硬盘/两互补球余>.577，终tip对整初像>.886；两对径分别真长/端迹/|κ|<1/.27，不授共同肩。[全角径速](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)已给精确g_ss/真初相/二jet，未授横Gram/秩/曲率。10件源从原两数组仅择0/.4/1种子，186空间/正径钟/真两弯盘接触/原材料独立反图合解，旧中时坏点及.98125全保；径钟不计新物理像。有限原函数的真实硬片Gram与全肩门另测。
 
 [原强制经线](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)排旧上口−.25至径Gram1e−6；[对径最短线](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)同时排原下盘大姿(.74,−.62)的精确g/1e−6，不外推新下盘。[全标记出口](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)真速度/标记误差+可分端弧+全出口inf给必要界，角胞下估才连续。[解析全角领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)宽1/4096三Gram<1e−11/下盘+领两序两号.28；有限原函数/新铰链不继承该数值界，共同五阶障碍不排一般C²。
 
