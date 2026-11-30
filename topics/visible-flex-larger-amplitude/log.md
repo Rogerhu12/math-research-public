@@ -14,3 +14,9 @@
 root全文核Dirichlet clamp/Schauder、完整supersolution分区、真周期位置/两端二jet和全3Gram；独立核所有端外延level正性、材料真chord及完整diameter与曲率整区间。是实际完整1.25宽环带而非仅Gauss登记；尚无闭帽/全不同脚管或正shape位移，未冒闭题。继续其实际边界Cauchy连接。
 
 本条公共Actions真实CLI pull于2026-11-30T22:05:48.760153+00:00至a845761388cf9c99e3daa771cadee61eda7f8a65后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RET154 — Astra-larger-e4e2a2bf-20261126
+
+仅actual57/91已结束成功下载后的发布副本共享字面量和列名；两完整原工作流明确从临时原receipt cp到这些发布路径。root整原10895/17001B字节逆还原全同，四全原回执/工作流完整控制附件保；既有helper不变，净腾4278B（log前）。原科学父归档与所有源参不动；actual94现行真实恢复绑定、actual73科学标量及所有保护明确排除。
+
+本条公共Actions真实CLI pull于2026-11-30T22:19:54.197354+00:00至91ecddccd6ce7523976ea8a48dfb27a2542c66df后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
