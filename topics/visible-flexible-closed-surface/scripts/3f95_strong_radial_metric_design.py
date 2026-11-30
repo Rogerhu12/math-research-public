@@ -108,10 +108,17 @@ class Fitting:
         original_frame=forms(v,w)/np.column_stack((e,np.sqrt(e*g),g))[:,None,:]
         projected=project(original_frame)
         nonradial=T.spectrum(*np.moveaxis(projected,-1,0))
+        x,y,z=np.moveaxis(original_frame,-1,0)
+        schur=x-y*y/z
+        top=schur.max(axis=1);low=schur.min(axis=1)
+        witness=(top-low)/(top+low)
+        wi=int(np.argmax(witness));j=int(np.argmax(schur[wi]));k=int(np.argmin(schur[wi]))
+        ring_bound=dict(peak=float(witness[wi]),t=float(self.t[wi]),angles=[float(self.u[j]),float(self.u[k])],
+                        relative_schur=[float(top[wi]),float(low[wi])])
         peak=T.spectrum(*np.moveaxis(raw,-1,0))
         p=np.max(peak,axis=1)
         ids=np.argsort(-p)[:8]
-        return dict(nonradial_all=float(nonradial.max()),details=[dict(t=float(self.t[i]),peak=float(p[i]),mean=mean[i].tolist(),
+        return dict(nonradial_all=float(nonradial.max()),sampled_all_radial_metrics_and_ring_charts=ring_bound,details=[dict(t=float(self.t[i]),peak=float(p[i]),mean=mean[i].tolist(),
                     nonradial_peak=float(nonradial[i].max())) for i in ids])
 
 
@@ -295,3 +302,4 @@ if __name__=="__main__":
     if o.fixture:fixture()
     elif o.manifest and o.work:run(o)
     else:p.error("Supply the actual complete original c218 material target and a new output folder")
+
