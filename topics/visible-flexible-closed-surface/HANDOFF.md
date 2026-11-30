@@ -46,11 +46,13 @@ short对肩两侧真实XYZ带修正，肩上零二迹。16→32→64，461bbfabe
 
 R407 ZIP已交付；R408旧三网格/三原源在现宿主均未找到，不用近似文件冒原SHA，当前优先用户指定R262和准确厚腰。
 
-20:08/tmp卷重置后成功双pull公c1f461f1d83114244db01ce6b9b19115afd41cf3/私8229ae18abbe79ec6271a2ff58c824228abfddad；20:15–29满盘/断连的失败不算成功pull。20:29–38实际执行器不可用，按根§8仅小文本API保源。20:39恢复正常Git，新真实partial/sparse克隆/tmp/3f95-current-public、/tmp/3f95-current-private。公已普通pull至d9a993be，再非FF rebase依次0f9069ff、268e0a3e，三规则blob均同下；源码三组均已正常推a3a5ef6fc/72d7239ab/da7ad350a。私普通pull先成功0e9a053d…，其后bounded浅拉取失败三次后最后真正成功8dc8c1f2278098cb11d93bfa79183931c64f6488，根blob未变；失败不冒成功。
+20:08/tmp重置、20:15–29满盘/断连的失败完整在前H。20:29–38实际执行器不可用，根§8小文本API保源；20:39恢复正常Git，真实partial/sparse克隆/tmp/3f95-current-public、/tmp/3f95-current-private。私普通pull先0e9a053d，浅拉取三次失败后成功8dc8c1f2278098cb11d93bfa79183931c64f6488。公普通rebase依次d9a/0f906/268e/f413572738528b1fc461e2e29753a6a6a36e85e4，三规则未变。三组原件已推a3a5/72d7/da7a；R421/H/实际精化workflow已推132e86e5e6d97ca307c2533199b3975e9d17b0ac。
 
 持久工作根/workspace/scratch/3f95e8cefdcd，原未推patch在root-full-waist/unpushed-r418-after-reset.patch；如今所有科学原件已正常补推，旧git-public工作树移/tmp/3f95-old-public-source并保原路径symlink释放磁盘。历史.git symlink元数据已失，不能在那里直接提交。根job142138832626原log在root-full-waist。当前H代替20:38旧状态，不用旧patch覆盖H/index。
 
 ## 5. 固定执行纪律
+
+最新规则核对：2026-11-30 21:04 UTC，公普通pull/rebase 65f1d4474ca05eca535867f05757968bc9ddd99c；私最近成功pull 8dc8c1f2278098cb11d93bfa79183931c64f6488。三README blob无差异。
 
 每次pull检查公根/本题/私根README，仅读新差异，至少每小时；变即执行并记读commit。已读blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。正常Git可用就用Git，非FF立刻pull --rebase再推，循环成功；API409则重读SHA合并。根§15禁数组/完整证书/mesh入Git、Release、Actions artifact/cache；仅源/有限控制/参数/run/SHA。H<10KB、md<100KB、topic<200MB；不加独审或审批门。
 
