@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／unit211 e2完整两二次返回、六低式与三头单位覆盖** — [R150-appendix-unit211-one-four-double-contact-two-original-quadrics-six-low-polars-and-three-head-unit-cover.md](results/R150-appendix-unit211-one-four-double-contact-two-original-quadrics-six-low-polars-and-three-head-unit-cover.md)：显示S−ΛQN−ΨQ0恰六个低次残项，整H二次上的F逆与普通除法使六式分别回原、反向也足；无新未知分母。真实plane限制P+cube=ℓQpl，原Frobenius cubic的bc/4常数身份普通支付(p22,p33,c*)=1，单头与半权零面全保。28924371/10731B/SHA7d73fcf8，0程序；同实际K/位置/mean仍待回填。
+
 - **纯证明／rankH5准确单五重单位块整面普通排除** — [R150-appendix-essential-four-local-five-unit-rank-five-entire-single-quintuple-original-P4-E3-E4-exclusion.md](results/R150-appendix-essential-four-local-five-unit-rank-five-entire-single-quintuple-original-P4-E3-E4-exclusion.md)：3914七原式恢复后新增真实P4/E3/E4；P4以旧单位头恢复k，E4与E2先付χ及原q，显示q†避免新q分母；E3给244ρ+353χ+161。两二次完整未取商运输及非零整数R≡6(mod7)返普通1，七步有限差幂回十原系数，包含q0和全部nil厚度。43a8f424/16355B/SHAf4b42fb6，0程序；其余六rankH5分拆/原ISP保开放。
 
 - **唯一FIRST实返／ξ0七原值完整普通清算与必要C26** — [2026-11-30-two-pair-xi-zero-seven-first-ordinary-C26-necessary-cover-8542.md](notes/2026-11-30-two-pair-xi-zero-seven-first-ordinary-C26-necessary-cover-8542.md)及[有界元数据](notes/2026-11-30-two-pair-xi-zero-seven-first-actual-8542-metadata.json)：run46344511467/job141603574164/attempt1，3.320171s/0/RSS53960KiB，全7源先成、七实际分母与17原标签完整返。函数域常数gcd的全部未知D分母保为普通目标；只剥旧单位后C26为26次/27项/SHA74056804。准确ε+ξ0及交换ε−y0，另两组合保。未分因子/开字段，未排空整面；3897失败尾不重开。
