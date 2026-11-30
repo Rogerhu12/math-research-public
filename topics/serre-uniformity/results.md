@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际双Hasse有界原函数、Verschiebung整二图与全SS正相位（已证明）**：[R1549](results/R1549-original-bounded-physical-zeta-Verschiebung-charts-and-positive-supersingular-phase.md)同一短框的c^m=ξ^pR+S给唯一奇Ψ=YR，dΨ=(g−fξ)ω；完整GM、弦切f s−s^p及全可分核trace成立。实际V的T^p−fT=−Ψ经O图粘成跨SS真正规化，锁[p]首槽−g^(p−1)。原Δ=−432及Baker实尺度给E_(p+1)=12g=−24H，全部Kβ∈Fp×，原有向三挠相位统一+1。没有改选modp² lift或令节点本身Fp；原P2/P3共零仍待。
+
 - **原定向分母的四次真主元、四共轭偶幂式及相邻整格（已证明必要结构）**：[R1548](results/R1548-original-quartic-generator-of-the-marked-denominator-and-halfpoint-quadrics.md)同三真z_i经带号Hilbert90得Nη_i=εZ，3/d分歧余因子全消；除法复合锁Y_*平方类3^b，用固定D的ρ主化真实四次标记理想c=(Ξ)，所有|σΞ|≈Z^(1/4)。四共轭原2p次式保全部单位标量；实际相邻m±两有理投影向量行列式恰Z^p，在c^p同余格成整基，m−为充分大p的唯一最短本原向量。固定四d必要式，未得不相容。
 
 - **原双Gauss–Lobatto规则、共振端和物理双周期卷积（已证明）**：[R1547](results/R1547-original-dual-Gauss-Lobatto-rules-and-physical-two-period-convolution.md)原P及Df₁的H给同一Beta的两真规则，完整差恰∞留数；首次漏槽−F_a/m，原P2的Bᵖ消导仍留−E_n/(3a)端项。反序P/H恰同一物理cubic的f/g两Hasse行，全部P3固定权之∞项为−[tᵇ]zᵇD/(fg)/m。D_b=−W(0)不可由Euler恢复，真双周期仅在b<p段替换；完整H根和/∞项、零支不略，尚无不相容。

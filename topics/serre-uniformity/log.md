@@ -154,3 +154,11 @@
 - 原m±的投影向量保真正最简分母；2/3处好坐标变换的det赋值严格<1且为整数，故无漏坏因子。全位det=Z^p给同余整基，David高度给指定m−唯一最短，未给矛盾上界。
 - 全文纸证无数学程序；H逐字归档并更新open/results。R1549实际AS/相位、R1546全SS尾、R1550 Klein继续，O0–O6全OPEN。
 - 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:24:49 UTC读ba6c1f8e149c949566f4ae868a4bd848e59db727，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1549 实际有界原函数、V整二图及正相位
+
+- 根逐式核字面f/g提取、Ψ唯一极界、全GM两个exact项、弦切三极除子与全核Vélu常数；并亲读R1486全框、R1504原晶体两列和R1511实际首p²槽。
+- 普通AS域以目标不容单极给真次数p；两图有限平坦且跨SS光滑，正规化唯一识别完整V。核坐标、O线性系数g及−g^(p−1)首槽均用实际参数，未在SS反除f。
+- 根亲开Baker 1998原PDF核pp91/93/94/95：yB=2Y、qB=−ξ/Y、QB=−48L、RB=864M，∂=12∂mod。两条相位证明同得全Kβ∈Fp×；H根/β不假Fp，BXP²|H^p−H保端点。
+- 全文纸证；新奇权/物理Tate全CT正在接P2/P3，保所有Ev尾与零支，不将η²的CM或母类unit当非零。H逐字归档，O0–O6全OPEN。
+- 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:30:18 UTC读eccdcfc4b0a0818535449b63bbea4f472b5b1680，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
