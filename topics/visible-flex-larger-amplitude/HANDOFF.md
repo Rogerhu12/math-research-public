@@ -97,7 +97,6 @@ root于2026-11-30T13:29:52.263423+00:00在公共Actions临时partial sparse clon
 - **R1176。** 一次固定有限三腰最大深.12015，真实全角∫K⁺及∫K⁻各>1.83；两整帽三Gram与比较整壳reach≥.94/D<9.17/握与held>2.05/δE同付。另两整二维接帽侧虽exact却κ>10，不把其场混入比较管；完整六jet源同刊，余全侧/全肩继续。
 
 - **R1178。** 同R1176有限g，真积分放开上帽平移；同一整闭场的完整负Y侧（全高/横宽2.08）与两整非刚帽及两开重叠三Gram全exact。该场全reach≥.935、D<9.17、握>2、held>2.01、δE>0；正Y真站仍误差>.60，继续同场正侧/其余曲肩全角。
-<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 65e42cf3c39a531b44c50476c435bef2b79b1333
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 23f75704082f3671471d6856d3244b0563e8cd0b
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull b839bd867be9fa7b152d62f1dae7e4a308dd6774
 
@@ -110,3 +109,4 @@ root于2026-11-30T13:29:52.263423+00:00在公共Actions临时partial sparse clon
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 980f1d325190d9e08444accdc8daa8a9e1825497
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 86d6be96f79d2403642884de0c95417d2846a290
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull e12d64afff6ad7344e062d3475251befb2090088
+<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull cb613724b7b2bc8ef6f3b433f57a656b1c2f7d88
