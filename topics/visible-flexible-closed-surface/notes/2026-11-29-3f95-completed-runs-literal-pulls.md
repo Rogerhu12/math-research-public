@@ -305,3 +305,12 @@ root 直接读取成功完整日志：实际两仓部分稀疏clone后各literal
 - 2026-11-30T03:43:45.1936625Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
 
 最新根已读实际双pull：2026-11-30 03:44:50 UTC公494627fda598b0a0844a2728cd910805ee6bc4b8，03:45:44 UTC私cd69f94d756463d8c7bee0712837e1a0a4f9b26c。根按该准确私HEAD读QUEUE仍本会话进行中。下一双库literal pull最迟04:44 UTC。
+
+## 2026-11-30 04:12/04:13 UTC — actual positive-meridian tail
+
+Root directly read the full original log of run46351692503/job141626466482. It contains successful partial/sparse clones and literal `git pull --rebase` for both repositories:
+- Public 04:12:10 UTC: `754b1390a41813f6f9bedc45bebc66c02afdea88`.
+- Private 04:13:04 UTC: `6f89aeba01be7d4e86afba6c89ca9fdc140f4077`.
+- Public root/topic README blobs: `99c5ad8d06e939e6cfbbab1afdeffa5463f15f18` / `e2318baaa5a03c730200c26500ea2ddea7de7615`; private root: `1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a`. The actual public diff gate and private identity gate passed; no rule changes.
+- Root separately fetched QUEUE.md at that exact private HEAD and read this topic still in progress under Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29.
+- Next actual dual pull deadline: 05:12 UTC. This input's full exterior trial failed to improve its true finite peak; that scientific outcome does not erase either successful pull.
