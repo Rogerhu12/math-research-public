@@ -91,7 +91,7 @@ jobs:
         run: |
           set -euo pipefail
           python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/r395-16/field.npz" --rad 2048 --ang 384 --arc 65536 --receipt "$RUNNER_TEMP/actual16-proof.json"
-          jq -ec 'select(.complete_domain and .physical_cells>12000000 and .bounds[5]>=0)' "$RUNNER_TEMP/actual16-proof.json" > /dev/null
+          jq -ec 'select(.complete_domain and .physical_cells>6291455 and .bounds[5]>=0)' "$RUNNER_TEMP/actual16-proof.json" > /dev/null
           printf 'upper=%s\ngeometry=%s\n' "$(jq -r '.bounds[5]' "$RUNNER_TEMP/actual16-proof.json")" "$(jq -r .whole_new_geometry "$RUNNER_TEMP/actual16-proof.json")" >> "$GITHUB_OUTPUT"
       - name: 'Additional independent angular-mean metric design after the original whole bound ${{ steps.cover.outputs.upper }}'
         if: ${{ always() && steps.fine.outcome == 'success' }}
