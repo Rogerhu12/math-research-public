@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整实际普通必要覆盖／全单位3+2曲率零面的C43及原平方厚度** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-actual-C43-ordinary-cover-and-square-thickness-lift.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-actual-C43-ordinary-cover-and-square-thickness-lift.md)：3984唯一FIRST完整形成十五原值、九个V一次整行与36带原标签组合，实际清全部分母回乘得DC52；只剥已付9次支持得完整C43。准确K0给C43∈I+(p,K)，以原K²有限恒等式给C43²∈I+(p)，不丢零纤维/幂零厚度。42记录已刊；尚未处理全部常数域，不称p0或一般3+2排空。
+
 - **完整纯原位置模型／unit211单HA余根、真实Gram头r0的至多96维标记位置环境** — [R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-complete-ninety-six-position-model.md](results/R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-complete-ninety-six-position-model.md)：新dual双零与原Wronskian身份给整两四次；在实际(1,4) atlas用固定Sylvester普通证书排A0/∞，曲率关系保A2/−6全部厚度。完整四次R、原零列首一Z三次、整相位二次、实际frame/Hermite Vandermonde返monic活动四次再整有序B/C二次，总位置环境≤96；余H根由primitive线性式恢复且保∞。尺度和全部原临界条件继续，不称图空或整临界长度。0数学执行。
 
 - **新固定数学目标登记／原3+2整个p0准确K0，全十五来源、九线性V行和三十六普通消去** — [完整FIRST输入](notes/R150-three-plus-two-pzero-Kzero-nine-linear-full-fifteen-thirtysix-pairs-first-input.md)；[完整源码](notes/R150-three-plus-two-pzero-Kzero-nine-linear-full-fifteen-thirtysix-pairs-first.py)。source789bb777全文850拆行及准确input8aff9c83全文已审，数学预执行0次；内120秒/1GiB/外135。先完整15实际源，九个whole NUM/DEN、全部36普通对子固定顺序，QQ(c)[D]唯一目标1；全部真实乘子清分母返原，仅剥已付S0而保未知c重数。精确K0的任何结论须按已刊K²层回原，当前仅登记，不预告结果。

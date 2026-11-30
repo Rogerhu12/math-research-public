@@ -167,3 +167,9 @@
 - A0/∞的新普通链在任意含nil系数环先模X³付Delta0，再只取消单项式，固定互素二次4×4 Sylvester返回1；真实曲率保完整CRT。余线Lambda原unit付款，R+1由179/817付款，原Z三次/全eta二次及真frame/Vandermonde付monic g、全B/C二次；所有旧支持只局部化有限基。
 - 附3984唯一实际metadata75ea67c6680dad74970e4861f2a4101d0bf199ad：注册main99558c88；07:42:11.491447–12.057201 UTC，0.565554655s/exit0/RSS39664KiB；42数学records、全15/九/36/全部ordinary终端已返，stderr0，无预执行或重启。
 - 3984实际DC52/剥付9/剩C43，只得精确K0必要覆盖；cert324ae7a3902ac71914ba620ef95825bac8f0ed94eb38f1a096dd5428409944c3。C43²原厚度正式稿已交待核，全部C43域新目标仅静备；三邻wholeK8新source/input同待审，旧失败尾均不动。
+
+2026-11-30 16:05 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3986完整证明2f35d27952711fb703801442d81af57caf6caf71/9996B/287拆行，SHA256 0f51846bd7156e13715b9c171d3822d9b9b3eb203c1bfa9131c35bc153ec4bcd；root全文及已刊source/actual records核合，0新数学执行。
+- 实际ΣLi DENi RAWi=DC52；P2/PB/PB1原乘子(c,D)度(47,5)/(50,3)/(47,3)、265/182/177项，15标签全保。六次只剥S0已付因子，剩C43；泛域1未冒称原1。
+- 原恢复只用已付u/A/c/x/(3x−2)与旧尺度，C=J0+KB、K²∈I+(p)严格给C²=J0(C+KB)+K²B²。全自由二次归一化取常数基下降，全部零/幂零纤维保留。
+- 同步真实每小时pull并核两README差异；3984全部目标已返，C43全域新FIRST及三邻E8新FIRST均仅静备待核；e2 HA/r0新加权迹整排除稿已交待审，3985位置环境记录仍保。
