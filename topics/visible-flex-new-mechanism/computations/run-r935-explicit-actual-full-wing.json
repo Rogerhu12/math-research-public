@@ -1,0 +1,558 @@
+{
+  "identity": "R935 same M+ actual-parent continuation with a complete matched folded return and measured contact-aware log strain",
+  "output": "r935-explicit-full-wing",
+  "seconds": 5250,
+  "cache_mb": 1900,
+  "previous_ys": [
+    0.01,
+    0.05,
+    0.11,
+    0.22,
+    0.37,
+    0.49,
+    0.64,
+    0.77,
+    0.9,
+    0.965,
+    0.978,
+    0.985,
+    0.99,
+    0.997,
+    0.9999749348305594
+  ],
+  "directions": [
+    31339,
+    91357
+  ],
+  "signed_step": 5e-7,
+  "jac_tol": 0.00015,
+  "levels": [
+    {
+      "work": [
+        3,
+        13
+      ],
+      "ind": [
+        4,
+        17
+      ],
+      "holdout": [
+        5,
+        23
+      ],
+      "radial_intervals": 8,
+      "angular_modes": 8,
+      "radial_knots": [
+        0.025,
+        0.08,
+        0.16,
+        0.28,
+        0.43,
+        0.61,
+        0.8,
+        0.905,
+        0.965,
+        0.974,
+        0.982,
+        0.991,
+        0.997
+      ],
+      "phases": 3,
+      "iterations": 6,
+      "goal": 0.000001,
+      "damping": [
+        [
+          0.012,
+          3
+        ],
+        [
+          0.003,
+          4
+        ],
+        [
+          0.0008,
+          5
+        ]
+      ],
+      "peak_weight": 24,
+      "curvature_warning": 0.8,
+      "curvature_target": 0.94,
+      "curvature_weight": 2.5,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.035,
+      "fractions": [
+        1,
+        0.5,
+        0.25,
+        0.125,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.00390625,
+        0.001953125,
+        0.0009765625,
+        0.00048828125,
+        0.000244140625,
+        0.0001220703125
+      ],
+      "max_registration_steps": 1,
+      "speed_modes": 8,
+      "speed_angles": 96,
+      "registrations": [
+        [
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          false,
+          1,
+          1,
+          0
+        ],
+        [
+          false,
+          0.5,
+          1,
+          0
+        ],
+        [
+          false,
+          1,
+          1,
+          1
+        ]
+      ],
+      "invariant_weights": [
+        [
+          1,
+          1,
+          3,
+          0.003
+        ],
+        [
+          0.5,
+          3,
+          8,
+          0.012
+        ],
+        [
+          1,
+          0.5,
+          1,
+          0.0008
+        ]
+      ],
+      "polar_bending": [
+        0.012,
+        0.0015
+      ],
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "physical_weights": [
+        [
+          0.003,
+          3,
+          3
+        ],
+        [
+          0.012,
+          10,
+          6
+        ],
+        [
+          0.035,
+          23,
+          12
+        ],
+        [
+          0.09,
+          40,
+          30
+        ]
+      ],
+      "chart_bending": [
+        0.002,
+        0.02
+      ],
+      "chart_updates": 2
+    },
+    {
+      "work": [
+        4,
+        17
+      ],
+      "ind": [
+        5,
+        23
+      ],
+      "holdout": [
+        6,
+        29
+      ],
+      "radial_intervals": 16,
+      "angular_modes": 16,
+      "radial_knots": [
+        0.025,
+        0.08,
+        0.16,
+        0.28,
+        0.43,
+        0.61,
+        0.8,
+        0.905,
+        0.965,
+        0.974,
+        0.982,
+        0.991,
+        0.997
+      ],
+      "phases": 4,
+      "iterations": 7,
+      "goal": 3e-7,
+      "damping": [
+        [
+          0.012,
+          3
+        ],
+        [
+          0.003,
+          4
+        ],
+        [
+          0.0008,
+          5
+        ]
+      ],
+      "peak_weight": 24,
+      "curvature_warning": 0.8,
+      "curvature_target": 0.94,
+      "curvature_weight": 2.5,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.028,
+      "fractions": [
+        1,
+        0.5,
+        0.25,
+        0.125,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.00390625,
+        0.001953125,
+        0.0009765625,
+        0.00048828125,
+        0.000244140625,
+        0.0001220703125
+      ],
+      "max_registration_steps": 1,
+      "speed_modes": 12,
+      "speed_angles": 128,
+      "registrations": [
+        [
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          false,
+          1,
+          1,
+          0
+        ],
+        [
+          false,
+          0.5,
+          1,
+          0
+        ],
+        [
+          false,
+          1,
+          1,
+          1
+        ]
+      ],
+      "invariant_weights": [
+        [
+          1,
+          1,
+          3,
+          0.003
+        ],
+        [
+          0.5,
+          3,
+          8,
+          0.012
+        ],
+        [
+          1,
+          0.5,
+          1,
+          0.0008
+        ]
+      ],
+      "polar_bending": [
+        0.012,
+        0.0015
+      ],
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "physical_weights": [
+        [
+          0.003,
+          3,
+          3
+        ],
+        [
+          0.012,
+          10,
+          6
+        ],
+        [
+          0.035,
+          23,
+          12
+        ],
+        [
+          0.09,
+          40,
+          30
+        ]
+      ],
+      "chart_bending": [
+        0.002,
+        0.02
+      ],
+      "chart_updates": 2
+    },
+    {
+      "work": [
+        5,
+        23
+      ],
+      "ind": [
+        6,
+        29
+      ],
+      "holdout": [
+        7,
+        37
+      ],
+      "radial_intervals": 32,
+      "angular_modes": 32,
+      "radial_knots": [
+        0.025,
+        0.08,
+        0.16,
+        0.28,
+        0.43,
+        0.61,
+        0.8,
+        0.905,
+        0.965,
+        0.974,
+        0.982,
+        0.991,
+        0.997
+      ],
+      "phases": 5,
+      "iterations": 8,
+      "goal": 5e-8,
+      "damping": [
+        [
+          0.012,
+          3
+        ],
+        [
+          0.003,
+          4
+        ],
+        [
+          0.0008,
+          5
+        ]
+      ],
+      "peak_weight": 24,
+      "curvature_warning": 0.8,
+      "curvature_target": 0.94,
+      "curvature_weight": 2.5,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.022,
+      "fractions": [
+        1,
+        0.5,
+        0.25,
+        0.125,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.00390625,
+        0.001953125,
+        0.0009765625,
+        0.00048828125,
+        0.000244140625,
+        0.0001220703125
+      ],
+      "max_registration_steps": 1,
+      "speed_modes": 16,
+      "speed_angles": 160,
+      "registrations": [
+        [
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          false,
+          1,
+          1,
+          0
+        ],
+        [
+          false,
+          0.5,
+          1,
+          0
+        ],
+        [
+          false,
+          1,
+          1,
+          1
+        ]
+      ],
+      "invariant_weights": [
+        [
+          1,
+          1,
+          3,
+          0.003
+        ],
+        [
+          0.5,
+          3,
+          8,
+          0.012
+        ],
+        [
+          1,
+          0.5,
+          1,
+          0.0008
+        ]
+      ],
+      "polar_bending": [
+        0.012,
+        0.0015
+      ],
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "physical_weights": [
+        [
+          0.003,
+          3,
+          3
+        ],
+        [
+          0.012,
+          10,
+          6
+        ],
+        [
+          0.035,
+          23,
+          12
+        ],
+        [
+          0.09,
+          40,
+          30
+        ]
+      ],
+      "chart_bending": [
+        0.002,
+        0.02
+      ],
+      "chart_updates": 2
+    }
+  ],
+  "speed_floor": 0.03125,
+  "widths": [
+    0.22,
+    0.4
+  ],
+  "vertical_panels": 48,
+  "amplitude_shift_pairs": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0.15
+    ],
+    [
+      1,
+      0.3
+    ],
+    [
+      0.5,
+      0
+    ],
+    [
+      0.125,
+      0
+    ],
+    [
+      0.03125,
+      0
+    ]
+  ],
+  "rim_distances": [
+    [
+      0.003,
+      0.00075,
+      0.00012,
+      0.00005,
+      0.000025,
+      0.0000125,
+      0.000005
+    ],
+    [
+      0.0003,
+      0.00008,
+      0.00001875,
+      0.000008,
+      0.000002
+    ],
+    [
+      0.00004,
+      0.00003,
+      0.000022,
+      0.000016,
+      0.000001
+    ]
+  ],
+  "parent_run": 46336333253,
+  "parent_job": 141577409466,
+  "fixed_hash": "b9aa1deeac204af28b94e7b4bbdce223f76744a541dbc7634cb0aca249afc6b6",
+  "parent_artifact": 15341115053,
+  "parent_archive_sha256": "25985bebcfde269990829abb78e67839a1458b99d6296ff622cc9281e91a61fb"
+}
