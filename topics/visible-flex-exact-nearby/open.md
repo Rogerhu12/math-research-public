@@ -171,3 +171,5 @@ ASQ28原whole1.1994e259/false保；R177unitdisk全收finite77.317404711/whole86.
 PLANARPHASE/COLLAR/FIXEDMETRIC仅annulus，OPENSHAPE共值未必0/HOLONOMYBRIDGE仅scalar；RULED/FLATRIMS/CAPINVERSE/COLLISION未有共同闭面。所有ν/选高/第四Robin/Schur/mean/世界frame/period/双cap及最终一次冻结必须同解。held与含反射δE为像集Hausdorff，纯刚体相移δE=0；未达README，持续真正闭合。
 
 R207已付真cap全∞+mean无权dr-L²位移<5.17e−8；仍须同解moving强body及完整负匹配，不以该积分界替门。
+
+R205宏观双同轴握窗仍待真实闭模板、全reach和几何marker；静参考界或条件held不可替README完成。

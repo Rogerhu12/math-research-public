@@ -77,3 +77,7 @@
 ### 2026-11-30 09:53:21 UTC — R207 真全角物理能量
 
 完整secant与primitive通量保两场自身角、实际(1−t)源、mean和真实外端。原C.15–19/A.17/连续帽/R185/R141/R197/R202逐项核过；root独立重推两次IBP与二次型，并15项精确有理数比核gamma/ell/源矩阵/cut/mean/终flux/二次根，全部严格成立。得真cap原dr-L² pair<5.17e−8，未替强body门。两README在963034c966270fcac1d746f2fb2a1bd28c75743e无差异。
+
+### 2026-11-30 09:54:12 UTC — R205 条件握窗与实际静参考
+
+root通读planar闭合/同中心3moment消去、双hyperbolic静片、支持函数像集held和同余限制；独立14项有理三角界均过。整512×9/80bit半尺度静参考脚本核同源8c0651ba…及stdout f14f25a4…，源入库，生成输出不入。宏观闭模板仍待，非完成族。两README在e93fd8afc5b1cc80817869db2cc3a8dc81c01f59无差异。

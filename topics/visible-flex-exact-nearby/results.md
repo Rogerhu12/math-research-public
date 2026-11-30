@@ -285,3 +285,7 @@
 ### R207 — 真正正帽全角无权 L² 位移
 
 [完整证明](results/R207-actual-unweighted-full-angular-positive-cap-displacement.md)：原R195真支与Q_b在同physical角的全∞+独立mean、原dr体积L² pair<5.17e−8；有限secant/primitive通量及off-shell源IBP严格消去未知角导，真实cut/末端/mean全保。它是cap积分界，尚不授原moving C_r A1 body门。
+
+### R205 — 同轴双握窗与条件性宏观像集位移
+
+[完整证明](results/R205-two-disjoint-coaxial-grip-windows-at-the-degree-four-waist.md)：两条光滑严格凸四折平面腰的分离圆弧恰同中心；若同固定旋转metric闭模板实现且D≤2.6，静开片diamH>.684/.589、像集held>.134/.137。非微小腰曲率9/16或47/53的真实全闭实现未付；无marker相移仍δE=0。实际λ=.5静参考D<2.4、reach>1/6已整型interval核证，不转授到宏观模板。
