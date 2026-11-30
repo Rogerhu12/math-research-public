@@ -122,5 +122,5 @@ root于2026-11-30T14:54:33.344763+00:00在公共Actions临时partial sparse clon
 
 - **R1183。** 同R1165 g、两真µ2e−5活动帽及非刚全turn，Q>.98给全宽周期抛物续接，G/M两行和全period/六jet精确，整嵌入/held>1.9997/握≥2/δE付；.1D管未证。指定高度终浅环有δE<−.08E，不能靠精积分消末径差；R1189换真实角变高度。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 0d765ec8688fb341f674cd39c65351733ad73157
-<!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 2abba3fcf2a0d138587744f88c87500134e85042
 <!--run150-r1165-temporal-block-joint-cartesian-->150 [实测](notes/run150-r1165-temporal-block-joint-cartesian-46444205787-1.json) 双README真pull db81170c9c4fbb351e460325b7e90cc7fc9f99c5
+<!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 32d11ad85f57881c9d9a8a5f8245f8806e561941
