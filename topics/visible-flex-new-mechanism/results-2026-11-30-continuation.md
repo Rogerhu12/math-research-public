@@ -437,3 +437,7 @@ B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，�
 ### R935半径零向的实际高度与角势
 
 同一[半径二jet论文§5](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)新增真正的全环重建：把已选高度/角向共框分别投影到两真端迹的单值高度及绕1角势，容量常数为(<γ,dw>−J)/C，并实际移动外帽。未混合实体的三Gram相对谱误差由统一一阶场误差ρ给出2ρ+ρ²；积分小不冒全域sup，插值/端窗后的实体须另测。
+
+### R940C球向决定半径及真实路径界
+
+[由球向唯一决定半径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)：对真正球向P和k=P*γ，精确同g必须R²=λ_min(g,k)，并满足dλ⊗dλ=4λ(g−λk)。近g给(1−η)λ≤R²≤(1+η)λ及沿真实材料路径的端径差积分界，不微分C⁰误差。新实际径/球向联合拟合保两梯度支、重根零梯度及真C²空间六jet；本式不排可变P的一般族。
