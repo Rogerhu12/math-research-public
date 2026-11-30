@@ -491,3 +491,5 @@ R1084：在同一U的第一affine chart a单位、b任意，完整usual Selmer�
 R1082：在原K=√−33轴，19/p的完整split Fourier迹=Σε(−j1j2)1_Hom(Lj,Le2)，裸端真水平平移、有权端保全s−1分支。原bare母由真实torus重标去研究p，固定2/137全部测试仍保；四proper类由Gaussian selftwist逐点杀两类、余两类同Artin标相等，精确为2Σ全部ℓ+1个固定h_K(z_*g_u)[rec u]。h_K(z_*)=0，原二阶矩非零仍欠。 [完整证明](results/R1082-the-original-split-trace-and-one-fixed-unweighted-k-packet.md)。
 
 R1082：原−411六proper类及137种数分成两组三边p水平CM环，保全部type-I/2型/两取向/真实质量；Ad cocycle的tr(c(γ)γ)/(λ+−λ−)精确读原环。Tunnell a411=4付两半同一固定单位，原K_*非零恰S+/S−≢1 modp²。T3/7全垂支差仅单位倍原差；仍未证相对首位非零。 [完整证明](results/R1082-two-original-length-three-cm-cycles-at137.md)。
+
+R1084（已证明）：原全Artin积分F保每个wrap/face，真实系数轨A_B/(Z/p^B)N_G整split注入M_L/p^B，两个原secondary给双socle。单系数只下降有限cohom；xyw经全部usual局部条件、真实p n²整isogeny及饱和成为U点。整个mixed MW格恰原轨加U_sU_t z/n，唯一非单位Smith因子为n；与bad输入相容，原全Sha门未闭。 [完整证明](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)。
