@@ -183,6 +183,7 @@ def run(o):
         if not windows:
             if saved:raise ValueError("The recorded physical windows cannot be recovered")
             break
+        old_observations=obs
         choices=[]
         for name,direction in candidate_directions(observed_models,jets,obs,windows,saved["strategy"] if saved else None,priced=o.price_rows and saved is None):
             candidate=(exact_control_trial(observed_models,x,jets,obs,direction,float(saved["line"])) if saved else
@@ -199,7 +200,7 @@ def run(o):
         if release:
             if not all(q["violation"]==0 for q in obs):
                 raise ArithmeticError("Released support failed its actual exterior shape gates")
-            row.update(support_end="1",tail_observations=obs[4:]);opened=True
+            row.update(support_end="1",tail_input=old_observations[4:],tail_observations=obs[4:]);opened=True
         if saved and any(row[k]!=saved[k] for k in ("step","parent","strategy","line","field","coefficient")):
             raise ArithmeticError(("The actual scalar-control replay changed the coefficient or archive",step,row["field"],saved["field"]))
         source.emit("actual_additive_crown_accepted",**row)
