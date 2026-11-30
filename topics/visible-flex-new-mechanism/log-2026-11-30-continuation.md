@@ -396,3 +396,6 @@ Both phase-zero vertex diameters were 3.55453426644. The highest sampled surface
 
 [Public run 46405917567](https://github.com/Rogerhu12/math-research-public/actions/runs/46405917567), job 141804102668, head `1577cc18453dfcd47e5103bfbd392a68c7a66d76`, completed on 2026-11-30 at 11:06:47 UTC. The exclusive scientific times in ns were 35,405,162 for building both meshes, 83,096,024,374 for complete candidates, 13,810,574,250 for directional rows and 625,908,069 for bounded linear solves, totalling 97,567,911,855. The official 23,654-byte artifact 15373060210 has SHA-256 `364c013512e683e3d14d55b1ce05466c34fecccfbcd1e8bafe8cb486615afab3`. It contains the increment and physical coefficient states.
 
+## 2026-11-30｜R938 全标签法球的完整全局正结论
+
+results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md（6636f4dcff7cfeb7ce9080ddfd8a97ec935b830f）给出C²球面浸入的完整标签法球式→同点局部图相同→有限覆盖→Euler特征单层→唯一最近点reach的逐步证明。第二节把R938满足真实高度下界的全相物理问题归约到完整相0和底部距离，并给真实内球支撑函数的必要约束。没有把网格缺额当光滑反例；完整证明不依赖新增科学计算，未派重跑或独立注入性门。

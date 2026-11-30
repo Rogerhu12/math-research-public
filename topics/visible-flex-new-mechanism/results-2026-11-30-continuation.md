@@ -229,3 +229,5 @@
 - [R935 固定向量Laplacian及有限容差曲率测度](results/R935-the-fixed-vector-Laplacian-and-a-finite-tolerance-curvature-measure.md)：精确必要范数锥、真实切向分量及η误差的弱积分界，计算行仍为有限量。
 
 - [R938 全光滑宏观位移严格超过.3D](results/R938-a-certified-smooth-held-displacement-on-the-half-disk-world.md)：完整盘/袖0未解有向检验，真实δhold>6/5与D<4；同早标大Gram缺陷单列，reach未证。
+
+- [R938 全标签法球→球面嵌入与reach](results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md)：C²浸入、共同图及有限覆盖的完整证明；同域全相简化需真实高度前提，有限网无此授予。
