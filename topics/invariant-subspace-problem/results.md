@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整原图普通排除／HB零均值的六Hermite证书** — [R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md](results/R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md)。同一真实五次极式的R+B³+S²六条件全部回原P/N/mean与定义源；固定K逆和ellZ返回PB旧单位，显示原普通1，保全部nil/无穷远。只闭HBx0，未扩大至整个e2。数学0。
+
 - **完整普通付款／Jp及真实P13尺度一次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md)。三角逐边与特征式给完整最高P/N/Dmean身份；保非邻和矩误差支付Jp等头，真实δP/YP双向恢复，全部剩余原系数仍在。数学0，未闭整分歧面。
 
 - **完整原三jet／权重恢复后的真实曲率位置行** — [R150-appendix-unit211-single-B-zero-mean-weight-recovered-complete-N-third-jet-and-true-curvature-position-row.md](results/R150-appendix-unit211-single-B-zero-mean-weight-recovered-complete-N-third-jet-and-true-curvature-position-row.md)。原N/P三阶极式连同ζ及低源误差回到XiN；保固定K真实曲率，旧单位付其系数，全部33原源和幅度/∞运输保留。数学0，未排空HBx0。

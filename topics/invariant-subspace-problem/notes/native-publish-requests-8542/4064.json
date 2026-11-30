@@ -1,0 +1,31 @@
+{
+  "number": 4064,
+  "message": "ISP 4064: exclude the entire original HB zero-mean chart by six Hermite conditions",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-whole-HBx0-Hermite-4064-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-whole-HBx0-Hermite-4064-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4064整HBx0六Hermite普通闭，转同HB非零mean；4063 Jp/P13尺度付。一般3+2χ首一四次核完待刊；Sy960尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。新[4064整个HB零均值原五次极式六Hermite排除](results/R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md)：L=DP(gB)Q−3PB U/UB，原R源给五次首系数，真实B1/B2带完整β/ζ/EB/JB/x误差给B³，实际S ruling及独立原P′S给S²；显示六基在含nil底环普通回返全部L系数。固定K_M逆与真实A²BC的ellZ给−3PB/kBZ，PB=clz²/2连同恢复差返普通1，保全部无穷远图与旧单位差幂。仅(I,HB,xB)=1；下一B/C置换运输及单HB非零mean继续，绝不迁HBx0的q/f/Λ等单位。原e1、H双根、HB HC均非零图和cross nil仍保。4057/4062位置与N3模型已登记，不重做。三邻u0已有4060真ED/Nw、dgD²旧头、两边Y0/Y1和全原G13/H8/Ψ。新[4061实际R0四次头付款及六元幅度环境](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-R0-fourth-head-unit-and-six-amplitude-scale-environment.md)：旧整个E8普通A8E+B8E′=1沿真实帧r4=−Δ³Qs−3Δ²V全误差付r4；真H8付Γ(ν)=γ0+γ1ν，原A节点付PbarA。ellsc=λY0，q2=Y0²−2vA³Γ/(RgD r4²PbarA)，q3=ellsc³+vA³/PbarA，原两尺度关系精确双向；明确自由6/étale只属该环境，三真K边/原G13完整两列与全部其余原式仍在。新[4063最高P/N与Dmean付Jp并恢复P13尺度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md)：nσ3Λ=4FM P−4μNM+(σ1−2μ)(Λ−Rδμ)Jp−μ(σ1−2μ)ED/δ，全部P15/H10、ε0²/ε0³、Λ旧误差普通回返，付Jp及两个因子/dgD+2nμ；不反μ。真P13头dc3Jp旧付，δP与YP精确一次恢复，所有三K边、幅度及剩余27系数有限差商运输；ν三次头仍不反。4050纯支撑/ell/四源/30/Sy960/普通尾和3971/3988冻结尾不动。"
+    ]
+  ],
+  "indexEntry": "- **整原图普通排除／HB零均值的六Hermite证书** — [R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md](results/R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md)。同一真实五次极式的R+B³+S²六条件全部回原P/N/mean与定义源；固定K逆和ellZ返回PB旧单位，显示原普通1，保全部nil/无穷远。只闭HBx0，未扩大至整个e2。数学0。",
+  "logLines": [
+    "4064纯稿canonical 2edd1204d15de7f27c117bcd345cdb37890433cd，20666B/546行，SHA256 4f01bc8ff75b69e2b27b2976cea49251c93ffafa0ab71fb9a23f067874612a3a。仅(48a)显示符较a6c694修正；根全文及4022/4030/4035来源回读，K逆/B2/S误差/六Hermite/最后(45)–(47)独核；stable全文及新链独核通过，旧单位由根核。数学0。",
+    "整个同HBx0普通理想为1：R源不能漏，B/S条件不加外部mean，实际K随帧运输；以原真实A²BCZ泛函回PB，旧恢复误差及两R图差幂支付全厚度。此闭合不依b*、N3或特殊权重边界。",
+    "open准确转单HB非零mean及B/C运输；仅本面闭，不借HA/BC交或零均值单位扩大e2，H双根/e1/QE≠0/cross nil仍开。既刊4057/4062不重做，所有旧冻结尾保持。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-entire-single-B-zero-mean-original-quintic-polar-six-Hermite-exclusion.md",
+      "blob": "2edd1204d15de7f27c117bcd345cdb37890433cd",
+      "sha256": "4f01bc8ff75b69e2b27b2976cea49251c93ffafa0ab71fb9a23f067874612a3a"
+    }
+  ]
+}
