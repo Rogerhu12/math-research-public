@@ -1,5 +1,8 @@
 # 结论索引
 
+- **原十二虚单位的完整临界互反与同源反向行（已证明必要条件）**：[R1439](results/R1439-original-twelve-preimage-virtual-units-and-complete-critical-reciprocity.md)。同W/Θ的全部低h_t比与Mordell[p]挠差包皆全p虚；真好坏位、12位与外/内Frob给五型τ·(A)=0。Kη非零的12零轨证明、反向τΣB_j*/ξ_j、完整G(s)C(2s)、纯半有理核及[2]/π Norm尺度逐项实付。未证明五行指定值不能共同零，τ0/a1/全log0与变化r保；不是先前相消的A_d高槽。
+
+
 - **原物理参考之差与全部亚纯边界的纯返回消失（已证明）**：[R1438](results/R1438-original-physical-reference-difference-and-pure-cuspidal-return.md)。同Q-only模问题上物理有限核插值和pointed Miller系数均真有理亚纯截面，保Hodge/center/Weil/full-six规范。原U固定、V_m无U不变量与中央性给p e_Vm e_N严格杀两参考及其差，含全部node/pole principal parts；物理/Honda余式不混。含PS的E_m不被此论证杀，真实Ω/fixedP全图补偿和低位仍待。
 
 

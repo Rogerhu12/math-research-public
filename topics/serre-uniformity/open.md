@@ -10,6 +10,9 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1439](results/R1439-original-twelve-preimage-virtual-units-and-complete-critical-reciprocity.md)对同一12个W+t构造全p虚a_t=h_t(−pW)/h_t(W)及实际Mordell挠差包。2/3/d真好模型、全G0十二位、外字符先逆再Frob与τ/Γ号均付，得五型τ·(A)=0；Kη的12简单极/零轨排固定W的特征零零值，不代指定Fp读数。反向τΣB_j*/ξ_j=0精确为τ[s^p]G(s)C(2s)，G=(X²+2X−2)/(YY(2s))全保；原MT.2是τ[s^p]C(s)。纯半权有理核、[2]/π的α^(p+1)Norm均付。五行共同零及τ0整支仍待；继续互补高权两虚单位以消τ前提。
+
+
 本节R1003–1420的全部公式、来源、运行pins和边界逐字沿[本轮前态](open-archive-2026-11-29-before-lame-determinants.md)。一般D/U、n/B没有上界；固定四M_d真模6p/EDS双向不能代O0全覆盖。B_m=1 iff m1，指标下界/密度不给反向界；旧已登记窗口不重算。
 
 R1378仅排同指标c0；R1379变化r的c0须r²≫p²log max(p,r)、两分母及非单位，全部其它c/Wieferich/变化域保。R1387 c1未歧三除点商dim≫(loglogp)^(1/5)没有变化类群反向界。R1388–93混合3型Frey、负二中心、有限非CM目标与r1/fine6负号保；同指标四域p≡−1(12)，d67/163更−1(24/48)，一般r仅剩原±同余。原K₀ split仅在同指标由R1340排。
@@ -99,15 +102,9 @@ R1377六点迹Z与GR迹B任一aZ+bB挠关系（a≠0）须6|a|+2|b|≥1+√((p�
 
 ## O3：固定低权 cohomology 与原 Igusa 投影
 
-本节全部完整公式、全mask、角色、实际phase/carry、source/run/hash及范围，逐字保于[本轮完整前态](open-archive-2026-11-29-before-pure-critical.md)并沿既有归档链；这里仅缩短导航，不撤任何条件。R1076–79原primitive/短障碍仍优先，近p指定系数须保本原标签，不重开已成窗口。
+本节所有旧全式、角色、phase/carry、source/run/hash及范围逐字保于[本轮完整前态](open-archive-2026-11-30-before-twelve-virtual-rows.md)及各原文，不重开已成窗口。R1076–79的原primitive/短障碍优先；R1245–1291全二/三挠、Std相对Norm、原有向±p标记和AH自动相消，均保原量词、固定H/非零标量/Wieferich零支，不能以低维、非零radical或密度排点。
 
-R1245真三商trace、R1246奇部方差、R1250原二挠交比与S3标准模已付；新增支间差仍无全局消失。R1252的Std专化是实际三次域相对Norm零Kummer类，变化p类群/regulator未付。R1256全有序Hilbert行列式虽是必要式，Gaussian真包B_j=72(2δβ^(p+1)/Γ)^(p−8)A_j使其自动，不能排节点。
-
-R1260真有向r2仿射读数及−1分母筛，R1263全±p标记全部−1筛，R1265全部+1尖相位与精确比例，均只为依赖原E的必要Frobenius条件。R1267整j的全标记Hilbert和AH进位在Gaussian首lift自动；非零radical不排点。R1287/88固定H的共同单位c、Gaussian唯一quartic/至多一粗盘，b0及trace退化保；R1290第三位/Q₂和c₁0剩余筛，R1291固定K₄至多三粗盘均沿原量词，whole/变化域仍开。
-
-R1271/72/76/77/81–83全二挠/导子/小类群范围不扩大：p≡1(3)的C3支已关，任意j排h=2,3，h4仅(1012,43)不称存在；dyadic和q=p/Tate例外全保。h3完整十六域p≤8788的run46212590954/job141189401610、source c348e706987136d14068f26f1a3324dca4fa1938、survivors=[]见[回执](notes/2026-11-29-original-class-three-trace-check.md)，不得重跑/扩窗。S₄(D568,q11,a2)=82勘误仍有效。
-
-R1285五域同一有理扭F真辛F[2p]≅A_d[2p]，Δ_F=−d³B^(2p)、N_F=d²radB；正split分母原范数下界及模2奇偶保，非整j/惰性分母待。R1293/95全p≡1(3)的有效|D₂|≫p/√loglog(3p)，固定域大p只余五域，变化D₂仍开。R1297–99五域奇异常集primes(pg)、F[m]≅A_d[m] iff m|2pg及严格辛逐幂全保，g1待。R1300 h(j)=(2p+O(logp))logB、c0主分母权≤(1+o(1))/p、c₁0后非主ℓ≡χ_Kℓ modp²；B无上界。
+R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic例外沿逐字前态；h3十六域至8788已于run46212590954完成，h4(1012,43)不称存在；S₄(D568,q11,a2)=82勘误保留。p≡1(3)的有效|D₂|下界与五固定域的全部m|2pg同模范围不扩大到变化D₂。B与原n无上界，首/次标量退化仍保。
 
 ## O4：同一actual格、完整MW与指定CM盘
 
