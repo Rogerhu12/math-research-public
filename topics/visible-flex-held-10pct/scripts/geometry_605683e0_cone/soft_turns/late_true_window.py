@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 
@@ -86,6 +87,13 @@ def branch(a):
         r=previous.read(prior);l=r["protection_homotopy"]
         if l==1.:return
         dd=a.out/("direction-"+r["raw_sha256"][:14])
+        if i==1 and a.first_direction and not dd.exists():
+            saved=json.loads((a.first_direction/"fixed-direction.json").read_text())
+            with np.load(a.first_direction/"fixed-direction.npz",allow_pickle=False) as cert:
+                if saved["seed"]!=r["raw_sha256"] or cert["source"].item()!=saved["seed"] or not np.array_equal(cert["x"],warm.read(prior)[1]):
+                    raise ValueError("Recovered complete material-window tangent has a different physical source")
+            dd.mkdir();shutil.copy2(a.first_direction/"fixed-direction.json",dd/"fixed-direction.json");shutil.copy2(a.first_direction/"fixed-direction.npz",dd/"fixed-direction.npz")
+            (dd/"direction-ready").write_text(saved["seed"]+"\n")
         if not (dd/"direction-ready").exists():
             args=[sys.executable,"-u",__file__,"--source",a.source,"--restart",prior,"--out",dd,"--derive"]
             if i==1 and a.prior:args+=["--prior",a.prior]
@@ -119,7 +127,7 @@ if __name__=="__main__":
     for k in ("source","out"):p.add_argument("--"+k,type=Path,required=True)
     for k in ("initial","restart","prior"):p.add_argument("--"+k,type=Path)
     p.add_argument("--sample",choices=("width","curvature"));p.add_argument("--value",type=float)
-    p.add_argument("--derive",action="store_true");a=p.parse_args()
+    p.add_argument("--first-direction",type=Path);p.add_argument("--derive",action="store_true");a=p.parse_args()
     if a.sample is not None:
         r=previous.read(a.restart);np.save(a.out,native(a.source,a.restart,r["protection_homotopy"],**{a.sample:a.value})[0])
     elif a.derive:derivative(a)

@@ -91,11 +91,11 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/initial
-      - name: Recover both previously independently checked complete physical tangent vectors
+      - name: Recover the already verified width and curvature directions without recomputing them
         uses: actions/download-artifact@v4
         with:
-          artifact-ids: 15388074966
-          run-id: 46438215915
+          artifact-ids: 15391400333
+          run-id: 46442898268
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/support-tangent
@@ -108,7 +108,7 @@ jobs:
             const owner=path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/geometry_605683e0_cone/soft_turns');
             const recovery=path.join(temp,'turn-native/bundle/topics/visible-flexible-closed-surface');
             const client=new (require(path.join(temp,'cone-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
-            const child=spawn('python',['-u',path.join(owner,'late_true_window.py'),'--source',recovery,'--out',work,'--initial',path.join(temp,'initial'),'--prior',path.join(temp,'support-tangent')],{stdio:'inherit'});
+            const child=spawn('python',['-u',path.join(owner,'late_true_window.py'),'--source',recovery,'--out',work,'--initial',path.join(temp,'initial'),'--first-direction',path.join(temp,'support-tangent')],{stdio:'inherit'});
             const outcome=new Promise(resolve=>child.once('exit',(code,signal)=>resolve({code,signal})));
             const seen=new Set();
             async function upload() {

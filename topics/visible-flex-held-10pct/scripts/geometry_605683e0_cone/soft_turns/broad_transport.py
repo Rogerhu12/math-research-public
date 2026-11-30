@@ -13,8 +13,11 @@ from solve import model,digest,write
 
 def read(packet):
     meta=json.loads((packet/"summary.json").read_text())
-    if not meta["solver_success"] or meta["config_sha256"]!=broad.DISK.sha256 or meta["material_halfwidth"]!=broad.HALFWIDTH:
-        raise ValueError("Expected an accepted broad field on the chosen R=.52 disk")
+    if not meta["solver_success"] or meta["config_sha256"]!=broad.DISK.sha256:
+        raise ValueError("Expected an accepted physical field on the chosen R=.52 disk")
+    width=float(meta["material_halfwidth"]);curvature=float(meta["target_curvature"])
+    if not (0<width<np.pi/2 and curvature>0 and np.isfinite(curvature)):
+        raise ValueError("The recorded source material window is invalid")
     for n,k in (("physical.npz","quintic_sha256"),("state.npz","raw_sha256")):
         if digest(packet/n)!=meta[k]:raise ValueError("Changed bound field")
     with np.load(packet/"state.npz",allow_pickle=False) as z:x,y,p,sc=z["x"],z["y"],z["p"],z["pscale"]
