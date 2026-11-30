@@ -43,9 +43,9 @@ short原13b共同跨赤道图：固定六点放角单步完整赤道.01725224→
 
 ## 5. 规则、宿主与保存
 
-最新规则核对：2026-11-30 22:52 UTC，公开runner实际公pull/rebase 419c2b87370ea1f86935617afde100b765f90f3d；私成功pull 8f41c2d8a0e4d756da356d3c584ec46e96b2ab63。三README blob无差异；run46530358833，私仓输出已捕获。
+最新规则核对：2026-11-30 22:53 UTC，公开runner实际公pull/rebase 9dd217e795ce13a96ba39f0cf6f13379a9529f0f；私成功pull 8f41c2d8a0e4d756da356d3c584ec46e96b2ab63。三README blob无差异；run46530358833，私仓输出已捕获。
 
-已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull立即比对、只读变化照做；双仓至少每小时，runner40min。下一≤23:47 UTC。22:44 API再核三blob未变，不冒literal pull；其他同轮真读提交在前H/各run。非FF立即pull --rebase再推到成功。
+已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次pull立即比对、只读变化照做；双仓至少每小时，runner40min。下一≤23:48 UTC。22:44 API再核三blob未变，不冒literal pull；其他同轮真读提交在前H/各run。非FF立即pull --rebase再推到成功。
 
 21:58执行器transport断开，22:42再实测仍No usable execution environment。仅依根§8用API保小文本；恢复立即回正常Git，先保本地未推/未追踪再pull/rebase、核规。令牌仅临时CLI环境。/tmp/3f95-current-public/private指持久git-current-public/private；旧git-public是源。21:53仅替换自己干净私clone缓存388→75MB，科学输入未删。
 
