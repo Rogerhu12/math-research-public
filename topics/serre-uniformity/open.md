@@ -54,6 +54,8 @@ R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的�
 
 ## O1：原两jet及真实p进位
 
+[R1509](results/R1509-original-fourth-source-two-Dixon-primitives-and-physical-Gauss-system.md)原D_L半步在同盖由两个真实Eβ点P₁/P₂的规范Dixonτ精确给出；所有2/3分歧和∞极全计，差下降E*:R²=y(y−1)(y+3)且pth根仅可一单极，属1迫零。原f经单位1/12的两个Darboux乘子双向运到u=1/z的实际物理Gauss；严格次数、g首漏和所有整源边界保持，未把同ODE或两个端值当末Beta非零。
+
 [R1507](results/R1507-original-fourth-source-Dixon-difference-Hodge-characters-and-doubling-trace.md)原L₄两完整项在同有向属7盖上恰为原Ψ(H+Q)−Ψ(H)的仿射式；两个η所有负Cartier槽逐点消，两个一维全纯角色的系数严格E_A和−2E_A/ρ，非两独立障碍。同一属1商及actual[2]迹给(x+2x₂)A(16(x−x₂)³/27)的全读取；首端保六个真极和g截尾，top偶j单位不代原配对非零，旧R1372单矩不重记。
 
 [R1504](results/R1504-original-fourth-source-directed-three-torsion-and-supersingular-phase.md)原S_j准确等于同L₄的Euler衍生canonical Gram；失败迫G(T_A,F)≠0和15984G(T_A,θF)=2137G(T_A,F)，仍须真正槽像判据。实际[2]半点给物理三挠(x_H,Y_H)=(3t²/y,W)、W²=y，中央盖Q₈/属3全付。整晶体两Frob列锁y^((p²−1)/2)=K_β^(p−1)，在全部四半点与真w^p重标逐点消相位；两项高尾/附加B0全保，不用Gram正性。

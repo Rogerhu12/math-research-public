@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原第四半步的两个Dixon原函数与实际Gauss运输（已证明）**：[R1509](results/R1509-original-fourth-source-two-Dixon-primitives-and-physical-Gauss-system.md)原D_L半步在同盖由两个真实Eβ点P₁/P₂的规范Dixonτ精确给出；所有2/3分歧和∞极全计，差下降E*:R²=y(y−1)(y+3)且pth根仅可一单极，属1迫零。原f经单位1/12的两个Darboux乘子双向运到u=1/z的实际物理Gauss；严格次数、g首漏和所有整源边界保持，未把同ODE或两个端值当末Beta非零。
+
 - **同四半点的三真斜率及τ非零支的反迹单位（已证明）**：[R1508](results/R1508-original-three-reciprocal-slopes-on-the-four-half-points.md)真实∂^(p−1)X的整常数归一给Λ(X³)=原D_p(X)/2；三全k斜率同零iffΛ(X³)+X^p mod原D_A为常数，两个Q±及实际双/三同源锁全部常数并接K_p(P)。R1439原纯半点行给τ(ρ₁−ρ₂)=0；τ≠0时反迹斜率准确−1/n_p，唯一M与旧两偶行共享。τ0保四点余式、K_p及完整两扭行，未得统一排除。
 
 - **原第四源的Dixon差、Hodge角色与倍二迹（已证明）**：[R1507](results/R1507-original-fourth-source-Dixon-difference-Hodge-characters-and-doubling-trace.md)原L₄两完整项在同有向属7盖上恰为原Ψ(H+Q)−Ψ(H)的仿射式；两个η所有负Cartier槽逐点消，两个一维全纯角色的系数严格E_A和−2E_A/ρ，非两独立障碍。同一属1商及actual[2]迹给(x+2x₂)A(16(x−x₂)³/27)的全读取；首端保六个真极和g截尾，top偶j单位不代原配对非零，旧R1372单矩不重记。

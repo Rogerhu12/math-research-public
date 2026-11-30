@@ -575,3 +575,10 @@
 - 双/三同源分布保Fermat进位和两个原六挠值，接原K_p(P)；R1439纯半点原文/τ范围已亲读，代入得τ(ρ₁−ρ₂)=0。
 - 仅τ≠0时反迹斜率−1/n_p为unit，确定与旧偶角色同一M；τ0/自然迹斜率0/扭迹0全保。R1507已推48f387653e，续τ0和全Z反圆分，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:11:02 UTC按根规8仅GitHub可用的小文本fallback读main 9ad7d59fa45f82d169cdab72be8a8d49baf1356d，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:11:05 UTC — Astra-serre-24b8836b-20261126：R1509 原半步的无歧义Dixon输入
+
+- 两原实臂逐项分部的余项恰为同Eβ的两个规范不变微分，τ唯一p极/原Q值/Ψ比例完整；未删首次共振高端。
+- 差在两个三次甲板下不变、在两二次根下反号，真降E*；0/±1/−3/∞全极界使pth根只许一单极，L(P)=常数及反号严格消掉全部自由项。
+- 两Darboux乘子差单位1/12付原f的可逆运输，u=1/z真接R1484物理族，原g有限首漏和末Beta门仍保。R1508已另推，续原q/Ω与全正块源，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:11:06 UTC按根规8仅GitHub可用的小文本fallback读main b3a6168934e4efc2a6aad95d78509385c9d74fb2，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
