@@ -200,3 +200,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：直接作用于有限严格 Selmer 类的 faithful 范数障碍（2026-11-30）
 
 实际差映射 σ^{p^{j−1}}−1 把 usual finite strict 类送入真实 A_j 的点格；非零 residual corestriction 强制该点为 O_j 生成元。degree p 时直接得 (p−1)B≤e，免去先提升 compact 类及 base 有限 Sha 商的成本。完整 Heegner 特征和与 monic 整特征线进一步在非例外层给 B≤d′。更基本地，全部辅助素的实际全分歧局部范数已强制 min(B,j,m)≤d′，故高于 d′ 的层不能供应更深 strict 顶；仅余低层，且它们可能全是 Newton 例外。没有据此证明原全 Sha 有限。 [完整证明](results/R1084-direct-finite-strict-norm-obstruction-on-faithful-factors.md)。
+
+### R1082：原中间周期的双分歧 Gaussian 框与完整 11 Fourier 展开（2026-11-30）
+
+同一 Q(ζ₈) 下降框在 p 和 11 同时给实际整旗标，物理多项式评估带精确指数 j+1。完整十二个 11 邻点的真实 T₁₁=0 消去常数 Fourier 列；原有理标记及 Gauss 归一保证系数在物理 F_p，真实共轭为 (k,j)↦(7k,p−1−j)。双二次格的两个局部符号之积精确等于原 χ−4 种数乘 (x/p)(x/11) 及固定基点号。该计算保留其余全部角格与数字项，未证明原完整投影周期非零。 [完整证明](results/R1082-simultaneous-gaussian-frames-and-complete-eleven-fourier-reader.md)。
