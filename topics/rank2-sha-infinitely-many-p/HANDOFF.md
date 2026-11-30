@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 ab69089755f30fb4b809737cc1aea18fc8504e1b；私库 5fd3c89067a7a813d4069bf1ba83d82d80839100；2026-11-30 16:56:58 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:56:57 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 c210034e02895265c43fb64068839e90c3d02218；私库 df552d9e6b3a1d8b2b2e7e16a99c6aac6c8d3a85；2026-11-30 16:59:37 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:58:34 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：两个原物理源
@@ -31,7 +31,7 @@ API读取（非pull）：公开 ab69089755f30fb4b809737cc1aea18fc8504e1b；私�
 
 **p³ proper。** 原L=√−2、参考√−274；双支R/O′、M=R²、两middle箭和proper p²极化、137完整D†D单位、参考K′√−959与Nek/GZ已付（细节前档）。原Heegner首位1才给原目标；[有限两位界](results/R1082-finite-two-digit-heegner-bound-at-the-wild-level-prime.md) bad⇒原B=0；[真p线](results/R1082-reference-fixes-the-actual-residual-kummer-line-at-p3.md)由实际RM全正极化/CT偶维/PT使新finite=旧finite。
 [Betti判据](results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)：136尖点完整w137的B_(p−4)非零⇔全部原P_t指数1；前两恒0、第四随第三零。仍保Iwahori/两p框。
-[全ray单handle](results/R1082-one-fixed-handle-and-the-full-ray-cubic-winding-test.md)、[实际惯性投影](results/R1082-actual-inertia-projector-and-an-original-winding-cochain.md)、[136真群字](results/R1082-fixed-tame-group-words-for-the-complete-137-winding.md)：原四trace2/t1/t3/t5的三次Hecke投影，固定raw一个handle；W_Nw137=−w137、W32=−1；完整四壳保全原标。**完整总和非零未付。** [指定路径的Weil式](results/R1082-absolute-weil-pairing-of-the-original-marked-cusp-paths.md)：完整V=N^(p−3)=Σ((ab)²/4−3ab/4+7/24)τ_ab；真C阶p²、指定D0阶p³，原B_(p−4)非零当且仅当e_p(Dχ,P(J+J⁻¹)V(JD0−J⁻¹D0))≠1。保留所有原路径分支。负四尖点绝对cycle及全crossing卷积续审；新固定权2/4/6 Rankin–Cohen解释须先投原m再处理p²，不能由单独carry或单权非零代全值。locally ordinary但globally irreducible变化p块不能冒充固定Eisenstein或先丢。
+[全ray单handle](results/R1082-one-fixed-handle-and-the-full-ray-cubic-winding-test.md)、[实际惯性投影](results/R1082-actual-inertia-projector-and-an-original-winding-cochain.md)、[136真群字](results/R1082-fixed-tame-group-words-for-the-complete-137-winding.md)：原四trace2/t1/t3/t5的三次Hecke投影，固定raw一个handle；W_Nw137=−w137、W32=−1；完整四壳保全原标。**完整总和非零未付。** [指定路径的Weil式](results/R1082-absolute-weil-pairing-of-the-original-marked-cusp-paths.md)：完整V=N^(p−3)=Σ((ab)²/4−3ab/4+7/24)τ_ab；真C阶p²、指定D0阶p³，原B_(p−4)非零当且仅当e_p(Dχ,P(J+J⁻¹)V(JD0−J⁻¹D0))≠1。保留所有原路径分支。[两绝对cycle](results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)：w−=Σχ−8(a){a/8,∞}真闭，两middle推前均固定E1负周期s；原eVDχ=ι_p T_p位于真实old底，ι_p=(δ1*+δ2*)φ*，故原判据⇔T_p≠0。另一侧读数为固定2sγ−/p；T_p仍是完整原wχ的未知值。全crossing卷积续审；新固定权2/4/6 Rankin–Cohen解释须先投原m再处理p²，不能由单独carry或单权非零代全值。locally ordinary但globally irreducible变化p块不能冒充固定Eisenstein或先丢。
 
 ## E389：旧非core完整点与全Sha
 

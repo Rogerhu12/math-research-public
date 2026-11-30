@@ -549,3 +549,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：原完整尖点判据等价于两个指定路径分点的绝对 Weil 配对（2026-11-30）
 
 原完整矩形给V=N^(p−3)=Σ_ab((ab)²/4−3ab/4+7/24)τ_ab，未删一次与常数项。原X₀(32p³)上C=[∞]−[0]的p阶恰p²，由显式eta商和Yoo必要整指数证明；沿原geodesic唯一指定的D₀满足pD₀=C。全部136原路径给Dχ∈Jac[p]。同一有限Galois图像的实际J及原三次投影，将B_(p−4)≠0精确改写为e_p(Dχ,P(J+J⁻¹)V(JD₀−J⁻¹D₀))≠1。证明使用全主极化与原M/Q的j=N·unit，无受限极化的逆；C阶本身不决定这个指定值。 [完整证明](../results/R1082-absolute-weil-pairing-of-the-original-marked-cusp-paths.md)。
+
+### R1082：完整原 winding 对应一个确定的旧椭圆 p 阶坐标（2026-11-30）
+
+四条χ−8加权路径在X₀(32p³)逐对消去边界，是真绝对cycle；两middle箭各自将其送到同一固定E₁负周期sγ₋，s≠0由原E₂中央值给出。原wχ的前两位零使完整eV Dχ落在实际old底ι_p E₁[p]，其中ι_p=(δ₁*+δ₂*)φ*是原饱和包含，故存在唯一T_p∈E₁(R)[p]。全主极化配对把原B_(p−4)非零精确化为e_p(T_p,2sγ₋/p)≠1，即T_p≠0。T_p仍由所有136条原路径决定，尚未证明是某个固定非零整数的约化。 [完整证明](../results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)。
