@@ -19,6 +19,8 @@ function sources(src){
        'b[1]>.1062&&b[2]>.348&&b[3]>.1062&&b[4]<1.707571&&b[5]<3.634859');
  m=once(m,'const identity={field:full.actual','const identity={short_arm_certificate:mountedIdentity,field:full.actual');
  m=once(m,"const pi=prior.identity,keys=['field'","const pi=prior.identity,keys=['short_arm_certificate','field'");
+ m=once(m,".map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),",
+    ".map(n=>n==='arch_bounds'?mountedIdentity.modified_arch:n==='curvature_residual'?mountedIdentity.modified_residual:hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),");
  return {arch:a,residual:r,main:m};
 }
 function evaluate(name,code,modules={},prelude=''){
@@ -66,7 +68,8 @@ function run(){
  evaluate(names.main,adjusted.main,replacements,'"use strict";const mountedIdentity='+JSON.stringify(mounted)+';\n');
  if(!['both','geometry','pilot'].includes(mode))return;
  const out=JSON.parse(fs.readFileSync(path.join(work,'final.json')));
- if(JSON.stringify(out.identity.short_arm_certificate)!==JSON.stringify(mounted)||out.identity.packet!==hash(cb)||
+ if(out.identity.modules[0]!==mounted.modified_arch||out.identity.modules[4]!==mounted.modified_residual||
+     JSON.stringify(out.identity.short_arm_certificate)!==JSON.stringify(mounted)||out.identity.packet!==hash(cb)||
      out.identity.field!==full.actual||out.identity.coefficient!==full.final_coefficient)throw Error('Different coverage / scaled-arm physical position');
  console.log(JSON.stringify({stage:'actual_62ea_shortened_shape_whole_geometry',complete_metric:mounted.metric,complete_family:mounted.family,
     geometry_budget:mounted.budget,actual:full.actual,coefficient:full.final_coefficient,position_packet:hash(cb),
