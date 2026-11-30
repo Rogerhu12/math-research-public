@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[完整open前态](open-archive-2026-11-30-before-critical-analytic-finite-part.md)保全本次压缩前全部原式、边界、来源及运行记录。
+
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
 ## 原最低型：准确未付入口
@@ -126,9 +128,11 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
+
 [R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
 
-[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
+[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)原W/p² normal form保(e,e)进位，old仅ν₀而无支撑fixed-P读中层；字面H0、根下一位、f₂旧槽0、实际u/v与完整Γ均由同参考锁定。原全式保于完整open前态及原文，未以ordinary代总共链。
 
 [R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)正PP商给唯一actual Ω*∈P+/p²，νΩ*=T̃_e+pR̃_PP；真实正则模使e*=ue,u∈1+pAev，全部N≤12p实际核重构P/p²并读负regular商。whole同步Φ*/ϑ*/x/y，逐r原行不变、I*=I且z*j−zj∈pI，不借I/pI→R/p；裸T1仍按固定参考，原末列非包含未付。
 

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1567 原首p解析源的两临界normal及完整有限部（已证明）**：[R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
+
 - **R1566 同一实际参考差值的两个Fermat商闭式（已证明）**：[R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
 
 - **R1565 三条实际二同源、无权母式及原正Miller三次下降（已证明）**：[R1565](results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md)同一Y₀′=P²的真theta经三个实际二核给全两臂式；第二类移权锁唯一2β²ρ·bsP补项。原D_M必降到g₀=k/2维母空间，真实j287496行及j54000处两导数与P2构成同一两未知的四行。B0/B1和母端值全保，尚未证全p秩失配。

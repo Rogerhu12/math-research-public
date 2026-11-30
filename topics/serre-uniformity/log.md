@@ -328,3 +328,11 @@
 - 复用既有current-exact workflow，仅新增小脚本/方法并更新请求；run待触发，结果不先宣称，未改共享workflow。
 - 继续R1567原全解析有限部及R1568全部S_j三次迹/左核；有限探针不代统一不相容。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:45:40 UTC读2400cfc357fe304a4088a87789b731fdfe6baa79，完整compare无两README/本题变化；终端unavailable按根8小文本非force。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1567两临界源及完整解析有限部
+
+- 同参考κΔ代回old/top消u/v及γ lift，第一项R̂_h坚持原整数提升；原未改β的+h只计一次。
+- N=p与p−1的真pure像给h=m+1,m+2两非可删边界；其余高p-unit源严格为零，非次数猜测。
+- SS Laurent系数与literal H0锁有限kernel的常数mλm+1及一次λm+2；regular RC直接延伸会错−1/8。
+- root回读FP.10并修清精度：h≤m用p²，m<h<p只用p；继续全部p分母/CM/twister/原I/pI。
+- 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:50:24 UTC读631d73146afa19f8cc295af2d81945c44b28e6d1，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

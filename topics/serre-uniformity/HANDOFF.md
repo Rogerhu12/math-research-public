@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：2400cfc357fe304a4088a87789b731fdfe6baa79**（2026-11-30 17:45:40 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull为bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e，2026-11-30 17:29:59 UTC，本地部分clone/rebase记录已CLI推5983e86b0330d5376e8525a7e54f77b1fb327339。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；每次pull只读差异并立即遵守，至少每小时。
+**公开两README已读提交：631d73146afa19f8cc295af2d81945c44b28e6d1**（2026-11-30 17:50:24 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull为bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e，2026-11-30 17:29:59 UTC，本地部分clone/rebase记录已CLI推5983e86b0330d5376e8525a7e54f77b1fb327339。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；每次pull只读差异并立即遵守，至少每小时。
 
 执行环境：17:36 UTC执行环境再次unavailable，apply_patch报exec-server transport closed，显式/tmp终端亦无可用环境；R1565本地修改未提交。按根8恢复GitHub集成仅小文本、期望HEAD/非force，拒绝即读新HEAD重基；保全原提交。恢复即CLI部分pull/push。root独占main、代理给blob，PAT仅CLI不落文件；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-reference-Fermat-quotients.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-critical-analytic-finite-part.md)、[完整open前态](open-archive-2026-11-30-before-critical-analytic-finite-part.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -46,9 +46,11 @@ R1512–R1525全BP/P3、Miller/O与原sharp源按open及前态；固定前缀、
 
 ### O4：实际两投影、全共链及整格
 
+[R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
+
 [R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
 
-[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
+[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一整normal form、实际old槽及固定P中层均保；字面pH0、根下一位、全部Γ和未改β的+h已经同参考读取，详原文与open。
 
 [R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)唯一actual正Ω*及e*=ue,u≡1modp、全部N≤12p核重构P/p²与负regular商已付；whole同运Φ/ϑ，逐r原行不变、I*=I、z*j−zj∈pI。裸T1保固定参考，末列仍开。
 
@@ -72,4 +74,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1566已完全求值同参考κ₀−b₀；global把它代回R1563，合并h=m+1,m+2两真临界源，再付实际SS/CM/∞及原I/pI。R1565母二同源四行与全部S_j的三次迹继续统一不相容；新公开探针固定47,59,71,83,107,131,167,227,1019，只读原四行/母三行，run待；不重跑旧Gaussian。O2追原z′在共轭域的真实范数输入，所有全负/ρ0/c1/调节子零保。终端恢复即真实pull；O0–O6全OPEN。
+R1567已合并同参考old/top及全部h<p解析源，保两临界项与SS有限部；global继续把全SS真推到CM/O，核实际局部pth尾、p分母及原I/pI。R1565九素公开run46476907465/job142053401048已成功：原四行及母三行全rank2/aug3，p71须K″行；结果待单独登记，不能推广全p，不扩扫。O1优先原母三行一般行列式并继续R1568全S_j迹/左核。O2同Z全负/ρ0/c1/调节子零仍保，O0–O6全OPEN。
