@@ -55,5 +55,5 @@ root于2026-11-30T10:14:25.388022+00:00在公共Actions临时partial sparse clon
 <!--run142-thick-dwell-spatial-spheres-alternating-twist-->142 [实测](notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json) 双README真pull 93ed60f272735f521cd41df011545beafd08f8d9
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull ae1a0b522688a9a731c7f86c511f52540fff17d3
 <!--run142-thick-dwell-spatial-spheres-travelling-front-->142 [实测](notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json) 双README真pull 9ce6bc4bde655dccdc79c3d6da24faa3514eabf2
-<!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull bd8b61c8738fbab8acc03e1531e0112250d514dd
 <!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 0c322dbfb0a1955bfd4250a99b11a35397021984
+<!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 41c95f7c0603b61f6988e285f8d1fab071b00938
