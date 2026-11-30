@@ -398,3 +398,15 @@ Root read both original logs' literal partial clone/pull commands and complete r
 | 46369137425 / 141681677203 | 06:50:09 / 6c7d57f7ee622a303c3d65a25a3b5e70d2e48659 | 06:51:01 / b0916b1d6a4c56c4731e687127f875f57caaa7d5 |
 
 Root independently read QUEUE at both exact private HEADs, blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c. This topic remains in progress under the current session. The first run completes the original903c geometry and the new6f55 full proof. The h24 run measures actual c70/f674/2d9/91bc input and creates a new initial bridge metric f7a12548; it is distinct from canonical acd/648b/fda. No raw regenerated output was committed. Latest fully read dual pulls: **06:50:09/06:51:01 UTC**, next deadline **07:50 UTC**.
+
+## 2026-11-30 — b33 whole proof and actual time64/time96 runs
+
+Root read the original literal sparse partial-clone/pull commands, public diff and private root gates in all three completed logs. Public root/topic/private root README blobs remain 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615 / 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a; no rule diff was present.
+
+| Actual run / job | Public pull UTC / HEAD | Private pull UTC / HEAD |
+|---|---|---|
+| 46349906961 / 141620802905 | 03:54:35 / f0c7b0bb27b09a44cdc7a8548b4a69375c0862d2 | 03:55:26 / eda87c7e5eb52d69d0f66b7ab4c5ec57e51ecb9d |
+| 46370845197 / 141687050823 | 07:03:52 / bcca110d91af46636e39e72530ee61bb1cc0dc20 | 07:04:42 / e2b2303f0d9dedf0646233a5902adeb9dd190b18 |
+| 46371936508 / 141690542876 | 07:12:36 / 342e64324d42b48a4fde033b53f15755848166ee | 07:13:13 / 7f126fa5547a98a1c2d7fae2163458327dae52a4 |
+
+Root separately fetched QUEUE at all exact private HEADs. The older blob is d324b893fc70c6936316ca49fb86466113ca1a40, both newer blobs are95e01020221a67599ce9f4cc46b38d1e1f8c2b4c; the topic remains in progress under the current session. The b33 proof succeeds completely. The first time run accepts its f7 input's actual64 group before a96 evaluation error; the corrected next run accepts its own9b input's32/64/96 sequence. Their fixed metrics are different and are not merged into one refinement claim. Latest fully read actual dual pulls: **07:12:36/07:13:13 UTC**, next deadline **08:12 UTC**.
