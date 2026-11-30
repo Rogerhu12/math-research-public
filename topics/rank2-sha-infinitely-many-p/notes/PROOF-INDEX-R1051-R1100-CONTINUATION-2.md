@@ -557,3 +557,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：原完整点轨的单Frobenius首二系数检测已证明**：C₀=NP/p真下降，P°=P−C₀，饱和DVR模M=kerN上D=p/X、D₂=p(p−1)/(2X)−pσ/X²，故首二类同时零⇔P°∈X²M。Fr_r=σ、Jbar秩一幂零、vdetJ=1时Nr=pV、上层p群(p,p²)、kerN=E[p]，且首导零时Jbar b₂(Fr_r)=P°(r)_p。必须读真实p主点而非上层modp Kummer。−7通常桥另需原whole norm/FS与负Sel一维；分子非零仍缺。 [完整证明](../results/R1082-single-frobenius-point-test-for-two-primitive-coefficients.md)。
+
+
+**R1082：真split Shimizu整张量与完整norm修正已证明**：两det shells与所有真实forward lifts给普适球面格的算子；用(q+1)(1−x²)=q(1−c)逐生成元验证，完全不倒Gram，再特化任何a_q。primitive两端为ne⊗w/(q+1)、no⊗w/(q+1)；全R直接计算S=mN_C的两额外整张量，trivial角色保删𝔮 Euler旧向量。低二阶仅modp可删N，p²保留。局部p单位不代全球饱和、period或非零。 [完整证明](../results/R1082-split-shimizu-integral-tensor-and-full-norm-correction.md)。

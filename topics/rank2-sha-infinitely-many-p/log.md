@@ -164,3 +164,6 @@
 
 - 2026-11-30 03:19:01 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表整Hilbert–90/DVR首二系数与单r真实有限域点测试。root核NP/p的固定下降、binom(p,2/3)、M饱和、两个分式及cochain p carry、Nr/p单位、(p,p²)群、局部cocycle和原odd-second最后仅需一条liftable正test；明确−7条件及whole源未闭。H逐字归档后压为当前原缺口，保全部旧证明链。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开f7e63744f09913d1902a668f94bec3b64492e6d0、私库9ecb609591c50bf2e796ab24e5852168ed919f6a，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 03:17:50 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 03:28:50 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表真split两shell普适整Shimizu及root独立补出的全R norm修正，geometry再次逐项复核。核K(1)全轨递推、唯一球面关系、p′双顶点质量、T₀/T₁/C₁所有生成元、tensor整先写再特化；禁止p非单位Gram逆。全R用S=mN_C而非primitive角色比较，保trivial old Euler和p² carry。直接读CFJ与YZZ原局部/几何规范；global非零仍缺。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开aec53afe89164a24cf82b08334207ce853857c81、私库bf320038c6564b09e1389cd847903c9b38e2ffdd，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 03:28:37 UTC；执行端均不可用，未执行成功。
