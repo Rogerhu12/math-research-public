@@ -1,0 +1,35 @@
+{
+  "run": 46339739008,
+  "job": 141588305187,
+  "head": "41ff1a8219f01aa7de20769d6982a53229fbcb5d",
+  "input_actual_steps": 17,
+  "dense_labels": 44672,
+  "input_dense": {
+    "eta": 0.8802606944669473,
+    "ball_defect": 0.20890408043412267,
+    "curvature_ratio": 0.924216947826498
+  },
+  "directed_angular_necessary_witness": {
+    "radial_label": "15671/307200",
+    "angular_turn": "1/256",
+    "necessary_eta_lower": "16627632575802995030713/18889465931478580854784",
+    "scope": "All angular registrations of this same spatial seventeen-step shape preserving its radial foliation; not a different spatial shape or a radial coordinate change."
+  },
+  "actual_new_local_spatial_steps": [
+    0.0078125,
+    0.015625,
+    0.0078125
+  ],
+  "output_actual_steps": 20,
+  "output_dense": {
+    "eta": 0.8749575821008273,
+    "ball_defect": 0.19388506937983663,
+    "curvature_ratio": 0.9318936880610323
+  },
+  "artifact": {
+    "id": 15342010767,
+    "bytes": 13755,
+    "sha256": "83edddb6086371c3f2ce4dbbe6c61ef53cdfdf873c5c46fbef78e0e5aa8b43b0"
+  },
+  "interpretation": "The seventeen-step run reports directed rejection of that shape's reach. The three new steps improve the dense metric and physical defect but do not eliminate the defect and are not a feasible-family certificate. Continue actual spatial correction from their actual coefficients. The earlier seventeen-step angular/joint branch had already been launched; it is a separate recorded branch."
+}
