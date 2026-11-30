@@ -40,3 +40,4 @@ root于2026-11-30T00:32:36.326882+00:00在公共Actions临时partial sparse clon
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 5e6122ef173cd475f5265219c36ccf7b4cbaaff7
 <!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 289379d999319242709f60adfaf6202f6ddf723d
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull 98f8c1ecc26909bde5d89a9e790c8c14f3916a11
+<!--run132-phase-dependent-fixed-initial-spheres-metric-interior-->132 [实测](notes/run132-phase-dependent-fixed-initial-spheres-metric-interior-46324843741-1.json) 双README真pull 0ca5c403d98700b40eeef42a046103faa2b235f3
