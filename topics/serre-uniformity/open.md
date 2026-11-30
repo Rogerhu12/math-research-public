@@ -128,6 +128,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1546](results/R1546-original-pure-normal-supersingular-first-p-principal-parts.md)同一pure格的全部normal逐层先界极，再由N=p−2无纯像及N=p−1/p比例2/1锁T₁的SS二阶/简单极；两物理系数保实际B_s、L_s、θ_s及字面H(B_s(0))/p。正kA、全部Weil/六标记、whole只改V_M与I/pI保，CM/cusp/regular/最后配对未付。
+
 [R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)原pure格P/p²P经同一ordinary trace单射；完整首中心V=bk[B]≤n⊕ker c，正kA不删。真根点比、Weil/六层返回给首p Hecke源−2Sℓ，字面H乘子吸尽该源，成weight 2p+2 ordinary截面；Teich因子锁原Jacobian递推。whole-MW允许首p改动精确为原饱和M的V_M，非全部环境V。SS/CM/尖点极部、fixed-P及I/pI末行仍OPEN。
 
 R1511 两分量首p主部、actual CM H/p/b₁/Λ₀及display首高共振保持；R1477 true top v_N、R1473未改β参考κ₀和old u_N的不同来源不可合并或选零。R1516已付实际base/η列，R1491完整Vélu的核/O主部始终带回。

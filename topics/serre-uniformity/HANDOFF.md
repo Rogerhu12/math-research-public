@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：8a7808f7dc130efbe3f5d0c6796f25397c01c12b**（2026-11-30 15:46:06 UTC；实际pull后完整远端compare无规则/本题变化）。最后成功真实pull为 **e619e8e3f725bcf6965b49833a6c21804d6da3c5，2026-11-30 15:44:10 UTC**，由公开rules-sync run 46429182677 / job 141970833306 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：10d3b4737cd9b96b6942a2e877116c6a5ba7d8e5**（2026-11-30 16:04:31 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **e619e8e3f725bcf6965b49833a6c21804d6da3c5，2026-11-30 15:44:10 UTC**，由公开rules-sync run 46429182677 / job 141970833306 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 执行环境：14:46 UTC终端再次unavailable，R1541 CLI推送及R1543集成推送均确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；已有rules-sync在终端中断期间每小时实际部分clone/pull，根逐次读取全部README diff；本地恢复再真实pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-hourly-rules-pull-1544.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-full-non-CM-first-p-principal-parts.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -40,19 +40,15 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 [R1549](results/R1549-original-bounded-physical-zeta-Verschiebung-charts-and-positive-supersingular-phase.md)同f/g唯一Ψ及全GM/弦切/同源成立，V真AS二图跨SS锁−g^(p−1)；Baker实尺度给全Kβ∈Fp×/正相位，未选modp² lift，P2/P3仍待。
 
-[R1547](results/R1547-original-dual-Gauss-Lobatto-rules-and-physical-two-period-convolution.md)真P/H双求积保∞留数与Bᵖ端carry；反序两Hasse行接同物理双周期，D_b=−W0共振及全H和保留，未排P3。
-
-[R1545](results/R1545-original-Lame-critical-divisor-and-complete-marked-Cauchy-transport.md)真Df₁除子H′=−P/12给两原平方同权；完整Cauchy保P根/B0、反射三重carry、线性Frob及分歧权，不假H根在Fp²或由搬运排零。
-
-[R1544](results/R1544-original-full-Miller-Legendre-cycle-and-two-specified-square-traces.md)全G/TS²及Bézout循环；旧e0令U,V∈W₀，d≥2另迫同V两平方0，全端保。
-
-[R1541](results/R1541-original-Legendre-projections-full-supersingular-trace-and-resonant-degree-derivative.md)两投影锁K₄/全SS迹，高矩j=4k真p极给末源，P3两商/B0保。
+R1541/44/45/47的全原Legendre/Miller、H临界双求积与Cauchy运输均在open及逐字前态；B0/B1/∞、Bᵖcarry、两物理周期、第p共振与全部平方和保持，未由有限域Gram推出正性或非零。
 
 R1521/23/25的actual sharp首p导数/源、全SS/B0/∞与三CM常数均保，P3后r_T不假非零；Q真p²+p+1极和O的p−1极不代原门不相容。
 
 R1512/13/17/19全BP、P3带/正反Frob矩、同μ及Miller/O补偿皆保；P_bT_Z=1须含B0。P2/∞/wᵖ/整除/固定前缀/Λ≠0仍同立，Dixon同P*不作独立单位；旧有限域Gram无正性。
 
 ### O4：实际两投影、全共链及整格
+
+[R1546](results/R1546-original-pure-normal-supersingular-first-p-principal-parts.md)同一pure格的全部normal逐层先界极，再由N=p−2无纯像及N=p−1/p比例2/1锁T₁的SS二阶/简单极；两物理系数保实际B_s、L_s、θ_s及字面H(B_s(0))/p。正kA、全部Weil/六标记、whole只改V_M与I/pI保，CM/cusp/regular/最后配对未付。
 
 [R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)ordinary P/p²单射及真实V，字面H吸收全Hecke首p源，weight2p+2/Teich保；whole改动仅V_M，主部/I/pI待。
 
@@ -76,4 +72,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1550 935a8b6dad5e及R1551本条已登记。O1续R1552同full-six固定weight4源及A(ph)=0消原全部p倍积分常数，须证全cusps/phase后接指定S₂/S₃比例与完整e/K4。O2续R1553真有理相邻比在同Z的反向标量读数，不由全局非零推出指定不裂。global R1546主文+simple补段根审中，CM/cusp/regular/fixed-P/whole保。较旧O1各段逐字在本次H前态和open；终端恢复即真实pull核两README，O0–O6全OPEN。
+R1546本条已锁非CM SS完整主部；global续三个CM支撑与真实cusp界，保同一V_M及最后I/pI行，不任选regular补。O1续R1552固定weight4/A(ph)全p倍槽和R1554真正CM companion及两固定外函数，须保全Γ6 cusp/phase并排指定S₂/S₃比例。O2续R1553同Z相邻比和两真CM方向，不由全局非零推出指定不裂。较旧各段逐字在H前态和open；每小时实际rules-sync pull，终端恢复即本地pull；O0–O6全OPEN。

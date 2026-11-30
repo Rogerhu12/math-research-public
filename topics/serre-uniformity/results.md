@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1546 原纯 normal 的完整非 CM SS 首 p 主部（已证明，末门仍开）**：[R1546](results/R1546-original-pure-normal-supersingular-first-p-principal-parts.md)同一pure格的全部normal逐层先界极，再由N=p−2无纯像及N=p−1/p比例2/1锁T₁的SS二阶/简单极；两物理系数保实际B_s、L_s、θ_s及字面H(B_s(0))/p。正kA、全部Weil/六标记、whole只改V_M与I/pI保，CM/cusp/regular/最后配对未付。
+
 - **原一次留数的乘法Cartier、完整P3及真实Tate正则块（已证明）**：[R1551](results/R1551-original-multiplicative-Cartier-full-positive-Miller-and-Tate-weight-block.md)全Kβ固定使α=dB/(ZP)=dlogG，真实D^p=D及S(F)^p=(1−D^(p−1))F；完整P3含B0/B1等价S(M)=χrem(X^aW)+BP/A1，并锁单一真实J、末槽W0。原Tate框给α=c^kΔ^g dQ/Q，U_p保系数时须反射B↦1−B，全权p+1正则块平方一。全部Ev的j尾及第p槽保；母η²由两实际theta格得整数A(pn)=A(n/p)，不代指定卷积非零。
 
 - **原割线Klein四次型的完整分母平方与同一标记单位（已证明）**：[R1550](results/R1550-original-marked-secant-Klein-quartic-and-exact-double-denominator.md)全部(r,6)=1,r>3的原相邻倍点割线给本原(u,v)，F=u⁴−6au²v²−8buv³−3a²v⁴=B_r²且v=B_m+ B_m−，2/3/d因子全付。原r=p时u−vα的理想恰c^(2p)，同Ψ复合将剩余有理单位定成±1，保全部U_i指数。BD协变量回原x_r/y_r和同j，明规范只差±24扭；F(1,0)=1阻其无解推论，未排完幂。

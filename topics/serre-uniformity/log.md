@@ -184,3 +184,11 @@
 - 亲读已有serre-rules-sync.yml全文后重跑同一只读job；公开run46429182677第二次尝试/job141970833306/source969be89895cb8adce7354df7dd7b05edd976c8a4成功，15:44:10 UTC真实部分clone并git pull --rebase main至e619e8e3f725bcf6965b49833a6c21804d6da3c5。
 - 根读取完整日志，README_DIFF_BEGIN/END之间为空；filter=blob:none、clean，根/课题blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7及原SHA256一致；较14:45实际pull未过一小时。终端仍unavailable；未重跑数学输入。
 - H前态逐字归档，实际pull和远端compare分别记录；继续R1546全SS主部、R1552固定源与R1553同Z反向读数，O0–O6全OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1546 原非CM SS完整首p主部
+
+- 全部ordinary分量先逐层界极；实际W[G]Ω纯组成因子在N=p−2排空，在p−1/p确定下降e的比例2/1，T₁在非CM SS至多二阶。
+- 第p−1/p物理Hasse–Honda行准确给二阶/简单系数；同一Moore尺度、真实CM lift的字面H/p及所有框常数保留，root逐式核对原来源。
+- 乘H仅局部正则，不代全纯Sturm或whole末配对；允许改动仍V_M，I/pI、全部正侧kA/inactive/六标记不删；O0–O6全OPEN。
+- 纯纸证未跑数学程序、未重跑已登记窗口；完整H前态归档，当前摘要压缩不撤旧端项和零支。
+- 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:04:31 UTC读10d3b4737cd9b96b6942a2e877116c6a5ba7d8e5，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
