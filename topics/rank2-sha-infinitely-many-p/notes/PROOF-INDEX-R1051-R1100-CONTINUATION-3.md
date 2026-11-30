@@ -313,3 +313,7 @@
 ### R1082：同一物理两旗 theta 的精确 Fourier 与唯一反旗（2026-11-30）
 
 原 ξ 的高斯和精确为 pζp²，三维 Fourier 支撑给真 level p² 与原始、非原始两种整尺度。每个原始 norm-p²b 的 Y 恰选唯一 cyclic A，反向真 p 边还原成单邻点 w_(Xe)。全旧常数项消后，实际 Fricke 首位是 −Σh(w_(Xe))q_p(t_Xe)，框的 unit 和全 tame/Pic 运输俱在。标准尖点额外 ϖ 不自动传到该式；单个 Schwartz 生成元的真实成本已明确。 [完整证明](../results/R1082-physical-two-cusp-fourier-and-unique-reverse-flag.md)。
+
+### R1082：三个真实尖点的 Teich 精度与中间 Igusa 根（2026-11-30）
+
+eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclotomic 差与中间唯一 stationary a 给完整常数、线性和二次旗矩。真实 unit-diamond 变化由全旧质量消掉。Kling 的逐 supersingular 交数和 Frob²/Igusa 顺序给远端 Ha^p、bad 下 Ha^(p+1)；bad 下原未中心化中间首格处处正则，并由 Q^{pn} 取得真实 tame 半权 3p/2、U_p=0 的 p 次根。尚未据此断定原全周期非零。 [完整证明](../results/R1082-physical-three-cusp-teich-and-igusa-root.md)。

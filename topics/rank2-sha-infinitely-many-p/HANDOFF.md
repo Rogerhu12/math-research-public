@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 095b1127ec37d9f4e44de114c789174454e494c9；私库 b7e6e4eeba23e47c1d866b29b80d6741bf21d804；2026-11-30 13:14:42 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 160713e9947a7ae873f5f058c1be6792a4bb00ab；私库 9644960856158f388e6f9f26721ba0a710271b8f；2026-11-30 13:18:59 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 13:14:41 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 13:18:47 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -33,7 +33,9 @@ API读取（非pull）：公开 095b1127ec37d9f4e44de114c789174454e494c9；私�
 
 [原Fricke物理纤维](results/R1082-physical-two-cusp-fourier-and-unique-reverse-flag.md)同Schwartz ξ(q_p l_A)，G(ξ)=pζp²；真双尖点level p²。除√p后原始双支是唯一A∈P¹(Z/p²)，反步归到真邻点w_(Xe)，全旧常数消后首位=−Σh(w_(Xe))q_p(t_Xe)，所有框unit/tame保全。标准尖点bad额外ϖ不自动跨到此处；局部整格逆未付。
 
-K稿20efe43ac23bd4299189aaeb5d0ad90091366434：eω/g把∞提升至整p、中间真实μ₂与逐SS半权下降；L稿000a0a82f5eef7a9e23d0d30e25f0a40c0fca5dd的θ-cycle/真实Shimura排权正在根核原典，尚未登记。far全U_p稿47f8159537bece1bdb8d560028e91a519cec6bf1待审；不能仅凭filtration+U_p排fixed全母。
+[三尖点真Teich/Igusa](results/R1082-physical-three-cusp-teich-and-igusa-root.md)eω/g给∞无分歧整系数，bad⇒整p。远端U=eωζp²/g有v_p=−1/p、差读−q_p(t)，全旧质量消后f|S≥−1；中间a=−n/l唯一，完整真实常数+μ₁+μ₂，全部unit diamond由旧全质量消而不变。逐SS交数1/p²及真实Frob²/Igusa给far无条件Ha^p、bad Ha^(p+1)；bad时middle全SS正则且原Q^{pn}真p次根，得tame半权3p/2、U_p=0。未把一般双cusp格当同格。
+
+L稿000a0a82f5eef7a9e23d0d30e25f0a40c0fca5dd的θ-cycle/真Shimura排权待原典末核；far U_p稿47f8159537bece1bdb8d560028e91a519cec6bf1待审，filtration+U_p不足排fixed全母。
 
 ## E389：原完整源、群环迹与多导子
 
