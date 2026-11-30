@@ -5,7 +5,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
-from types import ModuleType, SimpleNamespace
+from types import CellType, FunctionType, MethodType, ModuleType, SimpleNamespace
 
 import numpy as np
 
@@ -24,11 +24,16 @@ def provider(lam):
     mod=ModuleType("twofold_R53_core")
     exec(compile(text.replace(gate,"if self.base_mode < 2:"),str(SOURCE),"exec"),mod.__dict__)
     def install(obj):
-        scope=obj.initial.__func__.__globals__
-        reference=scope["PlanarSupportCore"]
+        original=obj.initial.__func__
+        index=original.__code__.co_freevars.index("PlanarSupportCore")
+        cells=list(original.__closure__)
+        reference=cells[index].cell_contents
         factory=mod.make_factory(reference,dict(homotopy=lam,halfwidth=.70,transition=.25,
             target_curvature=.55,curvature_blend=1.,arc_nodes=1024,quadrature_order=10,integration_cells=48,transition_cells=16))
-        scope["PlanarSupportCore"]=factory
+        cells[index]=CellType(factory)
+        bound=FunctionType(original.__code__,original.__globals__,original.__name__,original.__defaults__,tuple(cells))
+        bound.__kwdefaults__=original.__kwdefaults__
+        obj.initial=MethodType(bound,obj)
         def physical_statistics():
             c=obj._core
             edge=c.evaluate(np.array([0.,np.pi/2]))["F"]

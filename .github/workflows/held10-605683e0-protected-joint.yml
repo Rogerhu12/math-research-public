@@ -1,4 +1,4 @@
-name: Held10 actual R138 twofold protected-core homotopy with the full nonlinear disk
+name: Held10 R138 protected core through the native bound inlet and full nonlinear disk
 on:
   workflow_dispatch:
   push:
