@@ -71,7 +71,7 @@ def interpolate(values):
     for k in range(1,J+1):
         # Physical h_j=−jπ/(3J), hence sin(3k h_j)=−sin(2πkj/(2J)).
         out[3*k,"cos"]=(1. if k==J else 2.)*ft[k].real.copy()
-        if k<J:out[3*k,"sin"]=2.*ft[k].imag.copy()
+        out[3*k,"sin"]=2.*ft[k].imag.copy() if k<J else np.zeros_like(ft[k].real)
     error=0.
     for j,real in enumerate(values):
         h=-j*np.pi/(3*J)
@@ -93,6 +93,8 @@ def solve_phase_nodes(data,old,n,m,J,iterations,ratio=12.,damp=.004):
     states=[np.zeros(field.shape)]
     for j in range(1,J+1):
         h=-j*np.pi/(3*J)
+        # The final node -pi/3 extends beyond -eta0 by about .0122.
+        # It guides a trigonometric interpolant; acceptance uses only actual phases.
         roll=j*(nu//(6*J))
         tv,tw=[np.roll(v,roll,axis=1) for v in baseline]
         dv,du=C.times(cache,h);v,w=baseline[0]+dv,baseline[1]+du
@@ -141,6 +143,8 @@ def supported(data,old,direction,obs,n,m,J):
     full=P.clock(np.array([v[3] for v in rows]),direction[2])
     ds=np.stack([v.ravel() for v in direction[2].values()]).T
     holder.r=holder.r+np.sum((holder.spatial.reshape(len(rows),-1)@ds)*full,axis=1)
+    if float(holder.r.max())<=1e-15:
+        return None,dict(reason="All estimated affine supports already nonpositive on this physical proposal")
     adjusted,diag=holder.propose(5.)
     return combine(direction,adjusted),diag
 
@@ -217,6 +221,7 @@ def main(o):
         z,oplog=supported(data,groups,d,obs,n,m,J)
         candidates=[]
         for name,p in (("phase-node",d),("phase-node-and-priced-sites",z)):
+            if p is None:continue
             actual,receipt=ray(data,groups,p,obs)
             T.emit("phase-resolved-full-physical-observation",step=i,branch=name,chosen=actual is not None,**receipt)
             if actual is not None:candidates.append((max(receipt["all_after"]),name,actual,receipt))
