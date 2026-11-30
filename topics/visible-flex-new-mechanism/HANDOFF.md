@@ -26,7 +26,7 @@
 
 H15由45加2至独立47（官档15394865201）；H17三层三径因g−dr²非正为0候选/0实体步，仍47（官档15395573763，1339602906488ns）；H16原42上5试0接受（15394039279）。完整帽姿、费用和独网都沿原notes，均未全门，不重算或跨支相加。
 
-[固定g两个仿射谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)给全XYZ凸修形；H19本次直接恢复H17真47，双翼独立空间场/帽位姿，两构造网加独立45×57/七相。真实共同轴边界面积、内弦与全三维谱块方向先量完整实体，帽yaw有限复合后的两块另实取；再联合全三Gram/曲率/两序球/整像。Gauss/Codazzi与全reach另需，不据近g排除；不与H18的42父相加。
+[H19实际末态](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md) run46462617352/job142002647726自47加1至48，4试/9720unit/2980433298061ns；官档15404345530/23162B/SHA c0bb155a…。48两工作η.8953826062/.8947674549、κτ2.42163037/2.42245430、球−.05104430/−.05018589；唯一独网仍属47。H21直接恢复真48，从全腰至实际折帽的一整场先实测，再在自身真实切/协H上解全肩非平面响应；两谱峰y=.566111和Gram峰y=.299444保留，末51×63/七相。与H20独立43不相加。
 
 [H18实返](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md) run46456479616/job141980773130自42加1至43、8试、2949796477771ns/13091unit；官档15401340910/21249B/SHA c09b3f9f…。原打印独网仍属42，不能充43。H20直接恢复43的两物理场/帽姿并打印真入选trial，以[实际腰逆曲率演化和三Gram修正](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)构造整中央并C²回肩；固定材料角锚、共框/拟合框两响应都实测，再全XYZ/帽位姿改形。51×63/七相留出、535s末预算；不与H19独立47相加。[边界面积与位移尺](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)沿用完整前提。
 
@@ -52,7 +52,7 @@ C5及独立C8的原实返/坏峰沿notes；C8旧部分已实读0新增、κτ1.1
 
 [十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md) run46469560338/job142027421511为34节点更新/43试/0整轨，139079840347ns；官档15403125923/143345B/SHA1d0434c1…。真base408f763c…/node5838f87e…保留。独末η75.87845/κτ46.93941/球7.39628；曲盘相反中心穿.22339590、外缘弦1.93751>1.488，中点t=.98125 κτ61.61389，宏比.33823656。
 
-[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。下一用该真大姿和宽肩/抬外缘，保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。
+[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。该姿态仅p0径已通；对径p=π新必要约束迫继续改大姿态，再接宽肩/抬外缘。保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。
 
 [全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已证全三Gram<1e−11、下盘+领含全部自对的两序两号.28。限定共同连续五阶残量精确障碍不排一般C²；实际finite原函数和未接完整肩仍另做。
 
