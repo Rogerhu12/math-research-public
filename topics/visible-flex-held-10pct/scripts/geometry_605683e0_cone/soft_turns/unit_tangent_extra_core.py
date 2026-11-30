@@ -54,7 +54,37 @@ def main(a):
     Dk=np.asarray((dT[:,:,0]*U[:,1]+T[:,0]*dU[:,:,1]-dT[:,:,1]*U[:,0]-T[:,1]*dU[:,:,0]).real.T*norm,float)
     # The selection metric is the full material H1 norm of the true tangent phase.
     K=np.vstack((Dt/np.sqrt(Nu),Dk/np.sqrt(Nu),1e-7*np.diag(sp)))
-    Zp=np.vstack((Vp,np.eye(ex)));S=K@Zp;low=np.r_[base[-m:],np.zeros(ex)]
+    Zp=np.vstack((Vp,np.eye(ex)));low=np.r_[base[-m:],np.zeros(ex)]
+    design_trials=[]
+    if a.hybrid:
+        # Keep the chart of the underlying true convex normal-support curve admissible.
+        # Its high added material-phase parameters never enter the raw support radius.
+        modes=np.arange(1,m+1);coef=np.r_[obj.support_amplitude,p[1:m]*obj.pscale[:m-1]]
+        coef[0]-=np.sum(coef[2::2]);dc=np.zeros((m,L));dc[0,0]=obj.support_amplitude
+        for j in range(1,m):
+            dc[j,j]=obj.pscale[j-1]
+            if j%2==0:dc[0,j]=-obj.pscale[j-1]
+        cos=np.cos(2*u[:,None]*modes)*(1-4*modes**2);rho=1+cos@coef
+        if min(rho)<=0:raise ValueError("Recovered old raw support radius is nonpositive")
+        raw=np.vstack((cos@dc/rho[:,None]/np.sqrt(Nu),np.eye(1,L)))
+        K0=K.copy();best=None;orig=np.linalg.norm(F0)
+        for price in (0.,.02,.08,.25,1.):
+            metric=K0 if price==0 else np.vstack((K0,price*raw))
+            hh=np.linalg.lstsq(metric@Zp,-metric@low,rcond=5e-14)[0]
+            direction=np.r_[base+null@hh,hh];dy=direction[:-L].reshape(y.shape,order="F");dp=direction[-L:]
+            local=dict(radius_weight=price,predicted_raw_relative=float(abs(raw@dp).max()),trials=[])
+            for alpha in (1.,.3,.1,.03,.01,.003,.001):
+                try:
+                    ff=data(y+alpha*dy,p+alpha*dp)[0][:-ex];merit=float(np.linalg.norm(ff))
+                    ph,kap=actual_core(p+alpha*dp)
+                    local["trials"].append([alpha,merit,float(kap.min()),float(kap.max())])
+                    if best is None or merit<best[0]:best=(merit,metric,price)
+                except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:local["trials"].append([alpha,str(e)[:135]])
+            design_trials.append(local)
+        if best is None:raise FloatingPointError("No admissible domain point from the actual hybrid nullspace")
+        _,K,chosen=best
+        print(json.dumps({"observed_raw_radius_chart":dict(chosen_weight=chosen,initial=orig,trials=design_trials)}),flush=True)
+    S=K@Zp
     U,singular,vt=np.linalg.svd(S,full_matrices=False)
     if singular[-1]<1e-14*singular[0]:raise ArithmeticError("Unresolved physical kernel singular values "+repr(singular))
     h=vt.T@(-(U.T@(K@low))/singular)
@@ -95,10 +125,10 @@ def main(a):
                 tries.append(dict(fraction=scale,native=float(abs(ff).max()),l2=float(np.linalg.norm(ff)),
                          actual_phase_change=float(abs(ph-phase0).max()),actual_curvature_change=float(abs(ka-kap0).max()),
                          actual_curvature_range=[float(ka.min()),float(ka.max())]))
-            except (FloatingPointError,ValueError,np.linalg.LinAlgError) as e:tries.append(dict(fraction=scale,domain=str(e)[:180]))
+            except (ArithmeticError,ValueError,np.linalg.LinAlgError) as e:tries.append(dict(fraction=scale,domain=str(e)[:180]))
         reports[name]=dict(max_state=float(abs(dy).max()),max_core=float(abs(dp).max()),
                            scaled_core_norm=float(np.linalg.norm(sp*dp)),physical_phase_sup=float(abs(Dt@dp).max()),
-                           physical_curvature_sup=float(abs(Dk@dp).max()),physical_phase_H1=float(np.linalg.norm(K[:-L]@dp)),
+                           physical_curvature_sup=float(abs(Dk@dp).max()),physical_phase_H1=float(np.linalg.norm(np.r_[Dt@dp,Dk@dp])/np.sqrt(Nu)),
                            actual_coefficient_sup=float(abs(norm*dp).max()),physical_trials=tries)
     info=dict(source=row["raw_sha256"],lambda_core=row["protection_homotopy"],angular_modes=m,physical_core_modes=L,
         native_dimension=len(F0),native_F=float(abs(F0).max()),native_l2=float(np.linalg.norm(F0)),
@@ -106,7 +136,7 @@ def main(a):
         added_chart=("compact physical phase controls retaining the complete native low block" if a.hybrid else "native support"),
         added_material_columns=ex,added_column_rank=int(np.linalg.matrix_rank(S)),column_fd=fd,
         native_parameter_response_singular_values=np.linalg.svd(sp[:m,None]*Vp,compute_uv=False).tolist(),
-        independent_bordered_direction_relative_error=dj,full_direction=reports)
+        independent_bordered_direction_relative_error=dj,full_direction=reports,raw_chart_trials=design_trials)
     write(a.out/"actual-extra-core.json",info)
     np.savez_compressed(a.out/"actual-extra-core.npz",hybrid=bool(a.hybrid),source=row["raw_sha256"],x=x,y=y,p=p,pscale=obj.pscale,
                         anchor=anchor,native=old,minimum=d,lambda_core=row["protection_homotopy"])

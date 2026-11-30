@@ -99,7 +99,7 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/rings
-      - name: Verify the orthogonal physical H1 chart and solve the unforced whole BVP
+      - name: Verify the true protected phase and choose an admissible raw radius chart from actual physical trial residuals
         uses: actions/github-script@v8
         with:
           script: |
