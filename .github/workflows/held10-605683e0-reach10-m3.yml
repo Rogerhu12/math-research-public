@@ -55,6 +55,18 @@ jobs:
           run-id: '46363198090'
           name: held10-605683e0-g-gauge-005-M24-G0.0508483577-46363198090-1
           path: ${{ runner.temp }}/g005
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46401039531'
+          artifact-ids: '15370015597'
+          path: ${{ runner.temp }}/reach10-first-pre
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46401039531'
+          artifact-ids: '15370360401'
+          path: ${{ runner.temp }}/reach10-first-terminal
       - name: Recover the original fixed-profile prefix source
         run: |
           s="$TOPIC/scripts"

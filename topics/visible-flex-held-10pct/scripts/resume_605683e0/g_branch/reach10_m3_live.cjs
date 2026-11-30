@@ -7,7 +7,8 @@ async function run(){
  const heads=path.join(tmp,'pure3-rule-heads.txt');
  const client=new (require(path.join(tmp,'resume-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
  const options=['--kill-after=20s','300m','python','-u',path.join(repo,topic,'scripts/resume_605683e0/g_branch/reach10_m3_run.py'),
-   '--archive',path.join(tmp,'g005'),'--physics',path.join(tmp,'pure3-source'),'--work',work,'--save',save];
+   '--archive',path.join(tmp,'g005'),'--physics',path.join(tmp,'pure3-source'),'--work',work,'--save',save,
+   '--resume-first',path.join(tmp,'reach10-first-pre'),'--saved-terminal',path.join(tmp,'reach10-first-terminal')];
  const env=Object.fromEntries(Object.entries(process.env).filter(([key])=>!/token|password|secret/i.test(key)));
  const child=cp.spawn('timeout',options,{cwd:repo,env,detached:true,stdio:['ignore','pipe','inherit']});
  const end=new Promise((resolve,reject)=>{child.once('error',reject);child.once('close',resolve)});

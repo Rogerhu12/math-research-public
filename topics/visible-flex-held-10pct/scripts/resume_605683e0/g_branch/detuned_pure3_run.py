@@ -49,7 +49,7 @@ def prepare_init(prior,previous,g,raw):
     np.savez_compressed(raw,x=x,y=y,p=p,pscale=ps)
 
 
-def original_stage(stage,out,common,options,raw,g):
+def original_stage(stage,out,common,options,raw,g,runner=None):
     core=stage/'core.json';write(core,dict(homotopy=0.,gauge_design=g,q_scale=.012))
     cmd=stage/'command.json';opts=options.copy()
     opts[opts.index('--core-config')+1]=str(core)
@@ -75,7 +75,7 @@ def original_stage(stage,out,common,options,raw,g):
             snapshot(out,f'{prefix}-{r["checkpoint_ordinal"]:04d}',stage,g,[src,*shared],r)
             seen.add(src.name)
     with (stage/'solver-stdout.log').open('wb') as log:
-        proc=subprocess.Popen([sys.executable,'-u',SCRIPTS/'resume_f9f458c8_gauge_run.py',cmd,raw,local],
+        proc=subprocess.Popen([sys.executable,'-u',runner or SCRIPTS/'resume_f9f458c8_gauge_run.py',cmd,raw,local],
                               stdout=log,stderr=subprocess.STDOUT)
         try:
             while proc.poll() is None:

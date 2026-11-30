@@ -61,16 +61,31 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ('archive', 'physics', 'work', 'save'):
         parser.add_argument('--' + key, type=Path, required=True)
+    parser.add_argument('--resume-first', type=Path)
+    parser.add_argument('--saved-terminal', type=Path)
     args = parser.parse_args()
+    if bool(args.resume_first) != bool(args.saved_terminal):
+        raise ValueError('Need both archived physical inputs and the last full pre-J field')
+    def unique(folder, pattern):
+        matches=list(folder.rglob(pattern))
+        if len(matches)!=1: raise ValueError('Ambiguous archived '+pattern)
+        return matches[0]
     archive, source, work, out = [getattr(args, k).resolve() for k in ('archive','physics','work','save')]
     if any(p.is_relative_to(REPO) or p.exists() for p in (work, out)):
         raise ValueError('Choose two unused destinations outside the checkout')
     work.mkdir()
     out.mkdir()
     tail = work / 'low-curvature-tail'
-    subprocess.run(['node', HERE/'reach10_m3_port.mjs', source/'recovered-source', tail], check=True)
     design = work/'physical-branches.json'
-    subprocess.run(['node', HERE/'reach10_m3_design.mjs', tail, design], check=True)
+    if args.resume_first:
+        saved=unique(args.saved_terminal, 'linear-port.json').parent
+        shutil.copytree(saved,tail)
+        shutil.copyfile(unique(args.saved_terminal, 'physical-branches.json'),design)
+        if digest(tail/'solver-port.json')!='4066bda18fd7e33a996cc7d722f75279ec272f208d45e3b8a03a7310a7ddb0b7':
+            raise ValueError('Different native Linux physical 24-mode port')
+    else:
+        subprocess.run(['node', HERE/'reach10_m3_port.mjs', source/'recovered-source', tail], check=True)
+        subprocess.run(['node', HERE/'reach10_m3_design.mjs', tail, design], check=True)
     level = load(design)['levels'][-1]
     if (level['N'] != 15360 or abs(level['rays'][0]) > 1e-10
             or min(abs(k) for k in level['rays'][1:]) < .004
@@ -104,16 +119,33 @@ def main():
         options[options.index('--'+key)+1] = str(value)
     sys.path.insert(0, str(SCRIPTS))
     from resume_f9f458c8_newton import make_model
-    model = make_model(options)
-    x, y, p, ps, r = generate_seed(model, level, port)
     initial, report = seed/'initial.npz', seed/'seed-report.json'
+    if args.resume_first:
+        saved=unique(args.resume_first,'*.npz')
+        evidence=load(unique(args.resume_first,'return.json'))
+        if (evidence['kind']!='pre-j-0001' or evidence['G']!=.0004
+                or evidence['sha256'][saved.name]!=digest(saved)
+                or evidence['details']['sha256']!=digest(saved)):
+            raise ValueError('Different complete original first pre-J field')
+        shutil.copyfile(saved,initial)
+        with np.load(initial,allow_pickle=False) as data:
+            x,y,p,ps=(data[k].copy() for k in ('x','y','p','pscale'))
+        r=load(unique(args.saved_terminal,'seed-report.json'))
+        if r['initial_sha256']!='ed959ff1ad3daebb88b198336672b3455eabcdb1abf47b327064e4aa46f29517':
+            raise ValueError('Different archived original seed')
+        r['resumed_raw_sha256']=digest(initial)
+        r['resumed_from_run']=46401039531
+    else:
+        model = make_model(options)
+        x,y,p,ps,r = generate_seed(model, level, port)
+        np.savez_compressed(initial, x=x, y=y, p=p, pscale=ps)
     if y.shape != (73,len(x)) or p.shape != (24,) or ps.shape != (23,):
         raise ValueError('Incomplete original small-amplitude field')
-    np.savez_compressed(initial, x=x, y=y, p=p, pscale=ps)
     rms = r['radial_refinement']['final_max_rms']
     bc, phys = r['original_weighted_boundary_97'], r['physical_terminal_rows']
-    r.update(scope='Original low-curvature M24 initial field', initial_sha256=digest(initial),
+    r.update(scope='Original low-curvature M24 initial field', active_raw_sha256=digest(initial),
              profile_sha256=digest(PROFILE), port_sha256=digest(port))
+    r.setdefault('initial_sha256',digest(initial))
     write(report, r)
     print('Original 73-state seed', len(x), rms, max(map(abs,bc)), max(map(abs,phys)), flush=True)
     common = [chart, port, PROFILE, design, report, tail/'config.json', tail/'summary.json']
@@ -132,7 +164,7 @@ def main():
             shutil.copyfile(initial, raw)
         else:
             first_predictor(prior, previous, g, raw, level['delta2'])
-        z=original.original_stage(stage, out, common, options, raw, g)
+        z=original.original_stage(stage, out, common, options, raw, g, runner=HERE/'reach10_m3_native_stage.py')
         for folder in (stage/'solve').glob('linear-[0-9][0-9][0-9]'):
             (folder/'all-arrays.bin').unlink(missing_ok=True)
             for factor in (folder/'qr').glob('pair-*.npz'):
