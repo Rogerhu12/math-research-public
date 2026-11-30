@@ -397,3 +397,5 @@
 - [R1189](R1189-a-full-period-spatial-crossing-of-the-R1183-hard-station-with-its-entire-outer-return.md)：同R1165全空间过零环与完整外回转，内盘/径行/宏管仍欠。
 
 - [R1190](R1190-a-physical-expansion-restores-the-original-area-form-of-the-entire-thick-shell-with-two-finite-moving-caps.md)：真厚闭实体恢复总/逐点面积，.94管/宏held同场，完整三源，余剪切。
+
+- [R1192](R1192-a-physical-axial-perturbation-pays-both-original-signed-curvature-budgets-with-the-full-time-area-form-and-thick-tube.md)：真实轴势在厚全闭场支付末相原±Gauss量和全相面积，余全metric。
