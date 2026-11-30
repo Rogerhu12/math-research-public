@@ -162,3 +162,8 @@
 ### R1082：原整旧新幂等与完整三壳首项（2026-11-30）
 
 真实G/T上eτ−(p−1)e1核为C=(K−1)/p，eτ+e1为整rank p幂等；整个C行sum=−(p−1)，normalizer值0，Dickson公式包括scalar/unipotent两奇异项。按全部真实补谱的惯性2/ζ³+ζ⁻³与原ζ+ζ⁻¹分离，二次R(Tq)在预付深整Hecke序指数后给任定精度整投影；实际Γ平均原h及完整CM/全tame/1,q,q²壳保留。全K→1项严格是原旧L周期0，故全部C有号和精确给原P_L/p；单个局部行非零不推出此全局和非零。 [完整证明](../results/R1082-integral-old-new-projector-first-carry.md)。
+
+
+### R1082：原 cuspidal 首项精确等于有限对数（2026-11-30）
+
+在真实物理τ与原T线上，C(g)=(Tr(τ(g)eT)−1)/p，若完整frame后的Hamilton元g=a+bj，则C(g)=ℒ₁(Na/(Na+Nb))。Reduzzi的det⁻¹Sym^(p+1)/D Sym²真约化格给T归一非零cocycle；H¹到循环Sylow的单维限制付唯一性，Teich行列式提升差被真实D Sym²消；高极端矩除p是−ℒ₁/2，原全G/T行sum=1唯一把比例校成1。全部端点、原tame权重、稳定子和三壳符号保留，split测试取真实全D平均。全局指定和的无穷非零尚未证明。 [完整证明](../results/R1082-actual-cuspidal-first-carry-finite-logarithm.md)。
