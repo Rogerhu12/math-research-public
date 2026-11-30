@@ -1,0 +1,96 @@
+{
+  "taper_start": 0.46,
+  "bridge_cells": 11,
+  "return_cells": 8,
+  "angular_order": 4,
+  "active": 24,
+  "staged_settings": {
+    "bridge_with_original_entire_turn": {
+      "grids": [
+        [
+          4,
+          23
+        ],
+        [
+          6,
+          31
+        ],
+        [
+          9,
+          43
+        ]
+      ],
+      "phases": 3,
+      "trust": 0.004,
+      "iterations": 4
+    },
+    "both_material_arclengths": {
+      "grids": [
+        [
+          5,
+          23
+        ],
+        [
+          7,
+          35
+        ],
+        [
+          9,
+          43
+        ]
+      ],
+      "phases": 5,
+      "trust": 0.002,
+      "iterations": 5
+    },
+    "original_six_accepts_with_free_global_arclength": {
+      "grids": [
+        [
+          4,
+          23
+        ],
+        [
+          6,
+          31
+        ],
+        [
+          9,
+          43
+        ]
+      ],
+      "phases": 5,
+      "trust": 0.0025,
+      "iterations": 5
+    }
+  },
+  "validation": [
+    [
+      8,
+      37
+    ],
+    [
+      10,
+      47
+    ]
+  ],
+  "scales": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625
+  ],
+  "scope": "Use the actual 15-accept shape and accepted 1/32 contact increment. Deliberately contract this shape on t>.46 to the complete original meridional return at t=.8. Solve on the real bridge then release the second positive arclength at the same frozen target, with complete physical curvature and both ordered all-time contacts on the finite sites. The absence of a C0 continuum proof is reported explicitly. At the second stage put an exact canonical unit radial vector normal to the angular tangent at the middle physical circle. A third clamped chart then releases both sides of this interior circle together, leaving the two true hard collars fixed. Start from the completed six additional full-rotation physical steps of run46329390440. Also retain a third entirely uncontracted branch starting on its exact real geometry. Compare every final branch against that same accepted original in both validation grids.",
+  "cross_seam": [
+    0.73,
+    0.813
+  ],
+  "cross_seam_cells": 8,
+  "exact_middle_widths": [
+    0.11,
+    0.012
+  ],
+  "global_cells": 14
+}

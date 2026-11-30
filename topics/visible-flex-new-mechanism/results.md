@@ -497,3 +497,7 @@
 ## R935：真实两硬口之间的完整材料路径必要式
 
 [完整推导](results/R935-hard-port-lengths-on-the-circumference-protected-material.md)把同一固定M化成正交形式，按Clairaut参数给真实端点角漂移与全部路径长度，得到仅用相对Gram上界的空间弦必要式；精确等距时另有端切向和reach的转角预算。公开首测采用两套正径积分和真非圆/折圆端点完整框，保有限最坏证据；没有把浮点积分差当严格排除，也不以此阻塞全空间求解。
+
+## R937：整返回三Gram及真实六步继续
+
+[完整证明](results/R937-uniform-three-Gram-control-on-the-whole-meridional-return.md)对原实体整个 $t\in[.8,.82]$、全角全相给原固定8角g的三Gram误差 $<.00752$；内部圈原交项 $>.0017$ 不能被两侧独立clamp消去，正文给真实紧支C²空间修正使该圈三Gram精确。实际后继保run46329390440宽拼分支的6次接受态，三种完整空间支都对照这一真父；随后解两侧及跨缝物理弧长列。旧15加1/32的2400胞空间核已严格证明全时动静两序±球，[简明真实回执](notes/2026-11-30-r937-actual-mixed-reach-and-six-swept-steps.json)明确不把它授给后来6步。旧输入的尖锐held核只读原位移表。

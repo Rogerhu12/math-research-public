@@ -1,0 +1,53 @@
+{
+  "scope": "Only the original 15-accept physical state plus the actual 1/32 contact increment; not the later six-accept shape.",
+  "run": 46329390379,
+  "job": 141555447926,
+  "head": "d0df7ad833277a1e8a50a375cac43d9248333dfd",
+  "terminal": {
+    "complete_radial_angular_cover": true,
+    "canonical": true,
+    "actual_shape_displacement_upper": "1218866849259789620609/75557863725914323419136",
+    "whole_motion_diameter_upper": "13937090234842043937226749/4722366482869645213696000",
+    "global_required_radius_upper": "41811270704526131811680247/472236648286964521369600000",
+    "mixed_squared_distance_lower": "215133270119307127089701925164874732614738862169/5575186299632655785383929568162090376495104000000",
+    "full_mixed_both_signs_both_orders_all_times": true,
+    "held_lower": "8291088800025376083640323/9444732965739290427392000",
+    "original_move_gate": false,
+    "entire_moving_to_moving_verified": false,
+    "whole_shell_metric_verified": false,
+    "source_cartesian_15_accepts": "46321831598",
+    "source_contact_scale_1_over_32": "46326928039",
+    "cell_count": 2400,
+    "cells_sha256": "1c41a413cd9ac677d1c1a5e2e6e71307e6b2c1f0ad9092ff2a8a762283da0cbd"
+  },
+  "artifact": {
+    "id": 15337825392,
+    "bytes": 96167,
+    "sha256": "d99003aa488826c520d74dd42d737bb38757f98157d6f5269ee977934877f763"
+  },
+  "later_six_step_state": {
+    "run": 46329390440,
+    "job": 141555448124,
+    "branch": "wide_physical_join_to_exact_2a_data",
+    "accepted": 6,
+    "validation_gram": [
+      "0.88118667195",
+      "0.87558738286"
+    ],
+    "validation_curvature_ratio": [
+      "0.82514476",
+      "0.96849860"
+    ],
+    "validation_signed_ball_clearance": [
+      "5.1188e-13",
+      "1.10265e-13"
+    ],
+    "continuous_certificate_inherited": false,
+    "artifact": {
+      "id": 15337667498,
+      "bytes": 101805,
+      "sha256": "4a13b239943f119929fded62190999b2538d017fc75c8f2d985489cee6edde4c"
+    },
+    "summary_sha256": "fba8ca1276e59153e0afec7ab19f5ab630292953889434a2c62897a7c4f4c056"
+  }
+}
