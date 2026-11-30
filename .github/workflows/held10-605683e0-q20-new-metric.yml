@@ -1,73 +1,133 @@
-name: Held10 actual M2 polar Cauchy data and certified nonlinear mean at the planar patch exterior
+name: Held10 true high-frequency two-turn amplitude continuation from the fully accepted q120 coupled sphere
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: [.github/workflows/held10-605683e0-q20-new-metric.yml]
-  workflow_dispatch:
 permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-m2-q120-true-polar-data
+  group: held10-q20-true-highfreq-amplitude
   cancel-in-progress: false
 jobs:
-  continuous-cap:
+  full-source:
     runs-on: ubuntu-24.04
-    timeout-minutes: 175
+    timeout-minutes: 320
     env:
       TOPIC: topics/visible-flex-held-10pct
-      DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
+      RULES_READ: 8c12f704c534b565e6393ee39e7c1bbb2d8d20e2
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
       PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
           filter: blob:none
-          persist-credentials: false
           sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Restore numerical dependencies and published source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/cone-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Materialize all original physical and prefix sources from pinned manifests
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          for fn in manifests:
+              for row in json.loads(fn.read_text())['files']:
+                  p=dest/row['target']
+                  data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',row['revision']+':'+row['path']])
+                  if len(data)!=row['bytes'] or hashlib.sha256(data).hexdigest()!=row['sha256']:
+                      raise ValueError('Different source for '+row['target'])
+                  if not p.exists():
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      p.write_bytes(data)
+          PY
+          python -m py_compile "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/"*.py
+          echo "6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b  $TOPIC/scripts/geometry_605683e0_cone/reach_tenth_tail.json" | sha256sum -c -
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15373097099'
-          run-id: 46408240999
+          artifact-ids: '15372449277'
+          run-id: 46409292685
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/tensor
+          path: ${{ runner.temp }}/seed
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15370794055'
+          artifact-ids: '15370719165'
           run-id: 46404846129
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/joint
-      - uses: actions/download-artifact@v4
+          path: ${{ runner.temp }}/old
+      - name: Continue through the actual nonlinear regular disk and upload each complete accepted field
+        uses: actions/github-script@v8
         with:
-          artifact-ids: '15375255230'
-          run-id: 46410973518
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/base
-      - name: Read all physical modes and certify the nonlinear turning mean at three actual radii
-        run: |
-          python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
-          python - <<'PY'
-          import os,sys,subprocess,hashlib
-          from pathlib import Path
-          t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
-          one=lambda p,n:next((t/p).rglob(n));sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
-          ten=one("tensor","tensor.npz");cap=one("joint","cap-field.npz");base=one("base","cartesian-cap-basis.npz")
-          assert sha(ten)=="e55a88b006cbad2151355b8c86744fde1715eb0367efa243f09c29c1a902b414"
-          assert sha(cap)=="7786c3683b8bd4d0239301bfb96e02361f25985c4426448dd5bbeb6a1ac3d0ce"
-          assert sha(base)=="00a659fa155441bfcaa777e8419d7a7a3144d8c84cad9a0515fb7a781f7a386d"
-          subprocess.run([sys.executable,d/"regular_flat_inputs.py","--tensor",ten,"--field",cap,"--basis",base,"--out",t/"true-polar-inputs.json"],check=True)
-          PY
+          script: |
+            const fs=require('node:fs'), path=require('node:path'), {spawn,spawnSync}=require('node:child_process');
+            const temp=process.env.RUNNER_TEMP, work=path.join(temp,'turn-fields'), rules=path.join(temp,'q20-rules');
+            const owner=path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20');
+            const recovery=path.join(temp,'turn-native/bundle/topics/visible-flexible-closed-surface');
+            const client=new (require(path.join(temp,'cone-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const child=spawn('python',['-u',path.join(owner,'regular_large_phase.py'),'--source',recovery,'--out',work,'--seed',path.join(temp,'seed'),'--old',path.join(temp,'old')],{stdio:'inherit'});
+            const outcome=new Promise(resolve=>child.once('exit',(code,signal)=>resolve({code,signal})));
+            const seen=new Set();
+            async function upload() {
+              if(!fs.existsSync(work))return;
+              for(const name of fs.readdirSync(work).sort()){
+                const dir=path.join(work,name);
+                if(!/^design-[0-9]+$|^frozen-q145$/.test(name)||seen.has(name)||!fs.existsSync(path.join(dir,'accepted-ready')))continue;
+                const files=['summary.json','state.npz','physical.npz','response.json','cap-field.npz'].map(f=>path.join(dir,f));
+                await client.uploadArtifact('regular-highfreq-'+name+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT,files,dir,{retentionDays:14});
+                seen.add(name);
+              }
+            }
+            let lastCheck=Date.now();
+            while(child.exitCode===null&&child.signalCode===null){
+              await upload();
+              if(Date.now()-lastCheck>50*60*1000){
+                for(const args of [['pull','--rebase','origin','main'],['diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md']]){
+                  const rc=spawnSync('git',['-C',rules,...args],{stdio:'inherit'}).status;
+                  if(rc!==0){child.kill('SIGTERM');throw Error('Repository rules changed during continuation');}
+                }
+                lastCheck=Date.now();
+              }
+              await Promise.race([outcome,new Promise(r=>setTimeout(r,3000))]);
+            }
+            await upload();
+            const result=await outcome;
+            if(result.code!==0)throw Error('Finite two-turn continuation stopped at '+JSON.stringify(result));
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-physical-polar-inputs-q120-${{ github.run_id }}
-          path: ${{ runner.temp }}/true-polar-inputs.json
-          retention-days: 10
+          name: original-high-frequency-trials-${{ github.run_id }}
+          path: ${{ runner.temp }}/turn-fields
+          retention-days: 14
