@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:25:28 UTC。
+会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:25:46 UTC。
 **未达 README 完成标准；持续真正闭合，不等用户回复，不以阶段报告收尾。**
 [压缩前逐字H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/a7226bb0df838fe46d2d4add693d7b24cc3c280a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧域、数值球、单位、端口、mean、失败/lost/unknown及未付义务；本摘要不撤任何条件。open §1–8及各原proof仍有效。
 
 ## 执行、规则、授权
 
-已部分克隆。公开最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，10:20复试仍不可用。根规8允许小文本GitHub接口，最新远端规则检查56535c5c0fd62ea33e9dee5ead1d3c585df6e99d，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每1790秒pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变化只读diff立即遵守。拒推即重取head重放循环，不force。
+已部分克隆。公开最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，10:20复试仍不可用。根规8允许小文本GitHub接口，最新远端规则检查d997eef4408fe4676dc82b6b57793f1a88dfb5fc，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每1790秒pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变化只读diff立即遵守。拒推即重取head重放循环，不force。
 私库最后本地pull7a07832a48d7e75ace2736e62503a247d5454519；10:20 API核2eb0d448ad545d5d5a92ed1e8295f7bd0ad31c6c，根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无变，QUEUE仍本会话/2026-11-30进行中（原认领55170193ecd37366867d3c54dd0566f38c55d5ff）。11:20前复试执行并核私库。令牌只临时CLI，未落盘。
 旧成功科学目标禁重；只准同字节carrier恢复/只读完整log。只入源/参数/run/SHA，不入可重算输出/artifact/release。topic<200000000B、H<10000B、open<30000B、MD<100000B。9:48完整树199949788B；已普通删4份pilot 676837B和两旧weight摘要119066B，全部原身份/false状态及历史链接保notes两份history，另普通删三旧regular trial摘要224708B，完整历史见notes/2026-11-30-three-regular-trial-summaries-history.md；negative-window实际输入不动，继续核余量。
 
@@ -26,7 +26,7 @@ R154五负根PN>.6707159/graph<.072028；R169两负particular消五腰/双densit
 R151/R159真实(1−t)支/两pin局部族；R178去旧端A3门保mean/shooting/六阶紧性；R185消terminal退出；R195保同selected全94步/Nash，扩cap8.5e−8/bulk3.5e−6自动付hybrid cut<7.82e−8及高窗，真Z<5.70e−10。仅原s=0 body893A0+80A0φ+4500mean≤8e−4退出，t1/s>0/负匹配未付。
 R184/R186全部小三强/物理γ/Z值只属signed trial，四真tangent区间含0。R189真误差T−Q_b−tU的E<4.966e−9t/mean<3.078e−9t/wholeweakroot<1.505e−8t，真总weakroot<1.604e−8t。原DC/Robin/height费用及所有失败身份保proof。
 R202真四cut reader46385217391/1，canonical f5c7cfec…16815B已主核；双sign A0<5.82411e−10未授旧cut门。R197 wholemean46389799890/1 job141749105844，canonical a99cec19…1746B已主核，全rmean<6.667889e−9、5393费用<3.595993e−5，body若退出nonmean须>.0007640400。
-R207真同physical角全∞+mean原dr cap-L² pair<5.17e−8；primitive通量与source IBP严格消角导。R214全body1–12 run46390775056/1三组全收，三canonical ea24b684/87d52f49/ea5e851b主核：whole low<.000393884、cap low<.000271190；与mean/R213合得整[19/8,11/4]全body<.000698210严格不退出；R213三角导46395362800/1 job141767892951全收、20830B bebb00a1…主核：15闭窗全部∞moving H2.5；[19/8,11/4]高>12费<.000391060，[5/2,21/8]<.000247871；两端另付。R216已付真实R端k=1,2,3分数通量≤A_s²/1.96：labelled平方零/双倍背景证明真Hs值界，完整mean/选高/残差保留；terminal bulk新目标待。继续原moving强body。
+R207真同physical角全∞+mean原dr cap-L² pair<5.17e−8；primitive通量与source IBP严格消角导。R214全body1–12 run46390775056/1三组全收，三canonical ea24b684/87d52f49/ea5e851b主核：whole low<.000393884、cap low<.000271190；与mean/R213合得整[19/8,11/4]全body<.000698210严格不退出；R213三角导46395362800/1 job141767892951全收、20830B bebb00a1…主核：15闭窗全部∞moving H2.5；[19/8,11/4]高>12费<.000391060，[5/2,21/8]<.000247871；两端另付。R216已付真实R端k=1,2,3分数通量≤A_s²/1.96：labelled平方零/双倍背景证明真Hs值界，完整mean/选高/残差保留；R219新terminal bulk入口已发，34真闭区间[i/16,25/8]、光程cutoff及低模ellipsoid联合，原source/mean/端Robin全保，实际输出待收。继续原moving强body。
 R179直接对全96⊕∞真齐次root列付height<2^-31223140、unscaled腰<2^-31223168、joint两field/两mean<2^-31223167；只免选高列，其余径向/∞不免。
 
 ## 实际完整192与负高频

@@ -1,0 +1,86 @@
+name: Continuous all-frequency positive body control through the genuine Robin endpoint
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-exact-selected-cap-terminal-bulk.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: selected-cap-terminal-bulk
+  cancel-in-progress: false
+jobs:
+  true-terminal-bulk:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    container: python@sha256:4d1caded1f729ae443eb803f26ffde7b61e696aeaef62f099abb6dd6b14257c7
+    env:
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      BLIS_NUM_THREADS: '1'
+      VECLIB_MAXIMUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - name: Install the original Git transport
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git ca-certificates
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_negative_root_five_columns.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_whole_cayley_waist.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_positive_primitive_receipt.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_positive_primitive_math.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_charged_root_tent.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_global_mean_exact_audit.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_signed_unbounded_positive_energy.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_free_root_mean_gram.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_charged_selected_ordinary_source.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_newton_strong_direction.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_newton_physical_observations.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_nonlinear_cut_adjoint.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_body_mean.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_cap_third_angular.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_cap_terminal_bulk.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_original_native_input_exchange.py
+            /topics/visible-flex-exact-nearby/notes/2026-11-29-R150-finite-native-received-inputs.json
+            /topics/visible-flex-exact-nearby/notes/2026-11-30-selected-cap-terminal-bulk-contract.md
+            /.github/workflows/visible-exact-selected-cap-terminal-bulk.yml
+      - uses: actions/checkout@v4
+        with:
+          ref: 35c012f749d84448a64ddfa8ac15a34e3fa7cd20
+          path: finite-original
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-exact-nearby/notes/2026-11-28-true-root-trial-complete2677-inputs.json
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_root_parallel_vector_public_worker.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_root_parallel_trial_public_worker.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_true_root_trial_public_worker.py
+      - name: Trust both read-only checkouts and install the fixed runtime
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git config --global --add safe.directory "$GITHUB_WORKSPACE/finite-original"
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.9.0 scipy==1.17.0 sympy==1.14.0 mpmath==1.3.0 ijson==3.4.0.post0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Measure the genuine nonlinear endpoint, complete high tail and original whole body norm
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_READ_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_cap_terminal_bulk.py
