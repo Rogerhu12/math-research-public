@@ -29,9 +29,10 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [H25两独立帽轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)七件直接接真49，开放两帽倾/三平移和两翼XYZ；同一个双手性配准报材料滑移。其未标像δE≤5/4096+3e−15，标距变化只证严格正，不冒宏观像幅。跨群全β二阶谐法球仍只有限空间点。
 
+[精确两帽圈minimax](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)提供真大幅目标：中心(±r,0,±2r/√15)及全初壳盒(2.1r,1.1r,.6r)给δmat/D≥30/√8970>.3，平领跨圈法球有余；完整同g环带/reach仍开。
+
 ## R940B：真11、原g与新的固定初相g
 
-[原真11空间/3图](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md)是两新分支共同父，官档15408949691；旧宏数不是δmat。
 
 六件新源真实恢复全部邻条场，保原B g另走空间系数。另一新分支 **R940B11-once-frozen-true-source-metric-46483652941-and-phase-dependent-closed-sphere-v1** 一次选定真实B11 F0全部诱导三Gram；新增真实周期时间空间场，F0逐点不变，原静帽也可真动，仍保持完整开领。不是原单体相位律改g；R892原量词仍保。[实际run46494160368](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)原g加2空间、新g独支加1，112832352084ns，官档15411849296；末104角η各.23934829145/.62662589142，球缺陷各.013008557/.002832771，均失败。有限材料下界除采样初D约.09787/.09625，不授连续幅度上下界。后继分别从各真末态、真实坏对继续。新三源分别接这两个真末态，作相0恒等的整个闭体单位速弯曲及全XYZ修正；104角真实坏对原标签参与新物理行，末104角×26相。旧.37未选提案不转授新支。
 
@@ -43,7 +44,6 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 ## R938：同一λ4初g，完整早铰肩
 
 [共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已证数学及有限初D0<2.682；run46483520697实际624有理控制全正、30559990ns，原19端量复用。足够reach目标.2682、材料幅度.8046。
-[早铰父run46484735485](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md)为25时点/100试/0工作，610290953490ns，四数组接下述真实19工作末态；具体旧姿排除不能转授新输入。
 
 [材料双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给两手性权下界及有理PSD，真实位置误差另扣。[run46491812342实际返回](notes/2026-11-30-r938-nineteen-meridian-steps-and-both-rigid-material-parities.md)：25时点/44试/19工作/0全门，514719137704ns，官档15411414290。末材料双手性有限区间[.24360618,.25871260]，独末[.24268477,.25807109]；末η2.939542497、κτ6.419215013，独时.98125 κτ7.946814322。有限上界不授连续上界，.8046目标未获；同一真系数SHA7bd069e0…保留。
 [全空间嵌入延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)接两硬片二jet并严格δE>0；数学新unit turn与finite真速度分清。[有限三矩原函数](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)同位置给六迹及真端债；精确g的κg预算不能由C⁰近Gram继承。已刊全角径速仅授g_ss，不授横Gram/秩/曲率。全肩同g、厚度、材料幅度及所有时间仍须真正求解。
