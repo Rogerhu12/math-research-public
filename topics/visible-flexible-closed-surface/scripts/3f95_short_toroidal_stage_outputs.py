@@ -104,8 +104,12 @@ def cover(work, seen=None):
         pending = prior["remaining_children"]
     paid = []
     missing = []
+    expected_nt = ident["start"]
     for entry in end["history"]:
         nt, nu = entry["nt"], entry["nu"]
+        if nt != expected_nt:
+            raise ValueError("Radial refinement does not double its actual preceding grid")
+        expected_nt = 2 * nt
         source = work / f"rows-{nt}-{nu}.jsonl"
         with source.open() as stream:
             rows = [json.loads(line) for line in stream if line.strip()]
@@ -137,8 +141,8 @@ def cover(work, seen=None):
         pu = max((r["upper"] for _, _, r in paid), default=None)
         if pu != end["paid_gram_upper"]:
             raise ValueError("Paid metric maximum differs")
-        values = [v for v in [pu] + [r["upper"] for r in missing] if v is not None]
-        if not values or not all(math.isfinite(v) for v in values):
+        values = ([] if pu is None else [pu]) + [r["upper"] for r in missing]
+        if not values or not all(isinstance(v, (float, int)) and math.isfinite(v) and v >= 0 for v in values):
             raise ValueError("Invalid complete metric enclosure")
         metric = max(values)
     child = compact([r["i"] for r in missing], nt)
