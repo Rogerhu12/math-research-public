@@ -15,8 +15,17 @@ from resume_f9f458c8_newton import make_model
 from audit_full_relative_metric import load_physical
 
 
-def prefix_arrays(model,sol,n=768):
-    flow=model.flow(sol.p[0]);knots=np.linspace(sol.x[0],sol.x[-1],2049)
+def prefix_arrays(model,sol,radial,n=768):
+    flow=model.flow(sol.p[0])
+    # Preserve every piece boundary, including the short flat ramp shoulders.
+    # Split each genuine physical interval evenly; no nearly coincident knot is added.
+    cuts=np.unique(np.r_[sol.x[0],flow.breaks,sol.x[-1]])
+    cuts=cuts[(cuts>=sol.x[0])&(cuts<=sol.x[-1])]
+    tol=1e-13
+    cuts=np.r_[cuts[:-1][np.diff(cuts)>tol],cuts[-1]]
+    nominal=sol.x[-1]/radial
+    parts=[np.linspace(a,b,max(1,int(np.ceil((b-a)/nominal)))+1)[:-1] for a,b in zip(cuts[:-1],cuts[1:])]
+    knots=np.r_[np.concatenate(parts),cuts[-1]]
     psi=2*np.pi*np.arange(n)/n
     B,B1,B2=flow.basis(n);_,M1,M2=flow.basis(1168)
     C=np.empty((3,len(knots),161,3),complex);means=np.empty((len(knots),2))
@@ -53,12 +62,17 @@ def sample(data,i,u,N):
     return values(a,N),values(b,N),values(a,N,1),values(c2,N),values(b,N,1),values(a,N,2)
 
 
-def audit(data,metric,N):
-    r=data[0];sup=0.;curve=0.;worst=None;worst_metric=None;minct=1.
+def audit(data,metric,N,pole_xy,orientation):
+    r=data[0];sup=0.;curve=0.;worst=None;worst_metric=None;minct=1.;azmin=np.inf;zmin=np.inf
     for i in range(len(r)-1):
         for u in (.1127016653792583,.5,.8872983346207417):
             x=(1-u)*r[i]+u*r[i+1];E,radius=metric(x)
-            _,p,t,pp,pt,tt=sample(data,i,u,N)
+            xyz,p,t,pp,pt,tt=sample(data,i,u,N)
+            ax=xyz[:,0]-pole_xy[0];ay=xyz[:,1]-pole_xy[1]
+            at=ax*t[:,1]-ay*t[:,0];ar=ax*p[:,1]-ay*p[:,0]
+            azmin=min(azmin,float(np.min(at/radius**2)))
+            z_fixed=orientation*(p[:,2]-ar*t[:,2]/at)
+            zmin=min(zmin,float(z_fixed.min()))
             p=p/np.sqrt(E);t=t/radius
             norm=lambda a,b:np.sum(a*b,axis=1)
             e=norm(p,p);f=norm(p,t);g=norm(t,t);det=e*g-f*f
@@ -71,7 +85,8 @@ def audit(data,metric,N):
             if k.max()>curve:curve=float(k.max());worst=[i,float(x),int(np.argmax(k))]
             minct=min(minct,float(det.min()))
     return dict(relative_metric=sup,max_principal_curvature=curve,worst_curvature=worst,
-                worst_metric=worst_metric,min_normalized_metric_det=minct,angles=N,radial_samples=3*(len(r)-1))
+                worst_metric=worst_metric,min_normalized_metric_det=minct,min_horizontal_angular_area_over_radius2=azmin,
+                min_oriented_height_speed_at_fixed_azimuth=zmin,angles=N,radial_samples=3*(len(r)-1))
 
 
 def disk_metric(r):
@@ -128,7 +143,7 @@ def main(a):
         opt+=['--'+k,cmd[cmd.index('--'+k)+1]]
     model=make_model(opt);sol=load_physical(joint/'physical.npz');model.initial(sol.p)
 
-    flow,s,C,z0=prefix_arrays(model,sol)
+    flow,s,C,z0=prefix_arrays(model,sol,a.radial)
     with np.load(capfile) as f:cap=(f['r'].copy(),*[f[k].copy() for k in ('position','first','second')])
     cap[1][:,0,2]+=z0
     F,Fs,Fss=C
@@ -144,9 +159,10 @@ def main(a):
     np.savez_compressed(field,s=s,position=F,first=Fs,second=Fss,cap_vertical_translation=z0)
     mesh_report=mesh(pre,cap,a.out/'closed-threefold-G5.npz')
     print(json.dumps(dict(event='closed_mesh',mesh=mesh_report)),flush=True)
-    p=audit(pre,lambda x:(1.,float(flow.profile(np.array([x]))[0][0])),384);d=audit(cap,disk_metric,384)
+    pole=cap[1][0,0,:2].real
+    p=audit(pre,lambda x:(1.,float(flow.profile(np.array([x]))[0][0])),384,pole,1);d=audit(cap,disk_metric,384,pole,-1)
     result=dict(G=jr['G'],delta=jr['frozen_profile']['delta'],cap=dn.hashfile(capfile),prefix=sol.source_sha256,
-        whole_prefix_field_sha256=dn.hashfile(field),equatorial_parity_adjustments=equator,
+        whole_prefix_field_sha256=dn.hashfile(field),prefix_nodes=len(s),metric_breaks=flow.breaks.tolist(),equatorial_parity_adjustments=equator,
         rim_arclength_adjustments=rim,cap_vertical_translation=z0,prefix_metric=p,disk_metric=d,mesh=mesh_report,
         exact_finite_C2_conditions='Common trigonometric rim value and first two radial jets, fixed reflection parity at the equator, smooth Cartesian two-jet at either pole.',
         fixed_open_marker=False,continuous_noncongruent_family=False,reach_lower_bound_certified=False,
@@ -159,4 +175,5 @@ def main(a):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for n in ('joint','cap','physics','out'):p.add_argument('--'+n,type=Path,required=True)
+    p.add_argument('--radial',type=int,default=2048)
     main(p.parse_args())

@@ -1,4 +1,4 @@
-name: Held10 closed single M3 state with the genuine matched caps and prefix
+name: Held10 original M3 sphere reconstructed at all exact shoulder and bridge breaks
 on:
   workflow_dispatch:
   push:
@@ -74,7 +74,10 @@ jobs:
           python "$s/resume_m3/multistage_flat_profile.py" --source-topic "$b/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$b/multistage-source"
       - name: Build the C2 reflected sphere with both regular poles and audit its physical metric
         run: |
-          python "$TOPIC/scripts/resume_605683e0/g_branch/reach10_m3_closed_one.py" --joint "$RUNNER_TEMP/actual-prefix" --cap "$RUNNER_TEMP/actual-disk" --physics "$RUNNER_TEMP/pure3-source" --out "$RUNNER_TEMP/closed-one"
+          for k in 2048 4096
+          do
+            python "$TOPIC/scripts/resume_605683e0/g_branch/reach10_m3_closed_one.py" --radial "$k" --joint "$RUNNER_TEMP/actual-prefix" --cap "$RUNNER_TEMP/actual-disk" --physics "$RUNNER_TEMP/pure3-source" --out "$RUNNER_TEMP/closed-one-$k"
+          done
       - name: Record final repository rules
         if: always()
         run: |
@@ -86,6 +89,8 @@ jobs:
         with:
           name: held10-m3-closed-one-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/closed-one
+            ${{ runner.temp }}/closed-one-*/return.json
+            ${{ runner.temp }}/closed-one-4096/prefix-cartesian-quintic.npz
+            ${{ runner.temp }}/closed-one-4096/closed-threefold-G5.npz
             ${{ runner.temp }}/pure3-rule-heads.txt
           retention-days: 7
