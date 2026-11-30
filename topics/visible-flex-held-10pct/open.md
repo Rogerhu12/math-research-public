@@ -14,6 +14,8 @@
 
 [R136](results/R136-low-curvature-twofold-cores-and-tail-tubes.md)已付新的连续背景与全图法管工具。真实两转弯肩目前q=.14125，软肩q=.155仍仅约.09558条件握持比例且metric超门；可展平台改用真实直母线端条件，原新g深谷放大也正通过新外cell/正规极盘方向处理。正规帽没有原固定开区，须独立构造H和非全等机制；不能把成功填极点冒成完成。
 
+[R137](results/R137-regular-pole-disk-continuous-metric.md)已对指定q=.145旧线性肩的真H24完成整盘连续metric与嵌入；[R138](results/R138-fixed-marker-on-protected-cylinder-with-two-regular-poles.md)给二重准确保护核+固定柱窗鼓包的条件几何，避免把正规极点当原固定帽。当前真实原肩+整盘联解已有q120/q145分别接受，但六jet仍未一致；准确保护核λ=.005→1已另起真实homotopy。继续同场精化、准确C²接缝与全域reach，不把局部盘/条件参数冒完成。11:10双仓实际部分克隆/pull成功，规则无差异、QUEUE准确，详见H。
+
 ## 本轮接手的晚返回（2026-11-30）
 
 原作业最终返回与已回收完整场见[接手记录](notes/2026-11-30-605683e0-resume-and-late-returns.md)及[全精度原回执](notes/2026-11-30-605683e0-g-lambda-returns.json)。slow36双锚已至G=.018477190625，S58转S36至λ=.09375，mixed15至G=.00565901596246；后者更高G的metric/M64 RMS失败保持。直接续G=.0207192073/J1、S36 .125/J9与q20 4×16的.01完整末态，不重做已接受点。原本地S36 .375最高记录保持，旧host字节当前不可取，不把新低点冒更高进展。

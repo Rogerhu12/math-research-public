@@ -253,3 +253,5 @@ GitHub REST workflow_dispatch明确返回403 `Resource not accessible by persona
 - 2026-11-30 10:49:55 UTC — Astra-held10-605683e0-20261130：登记R136两条完整有理二重核、6d838a新尾真积分与K≤2.65、h=0条件盘面界和完整C²图法管引理；普通提交移除可再生receipt，留87521b9a…与复算源。H按实际新肩/全尾/DN/正规极盘及M3异常全部更新；新各物理输入和未达门保持区分，持续求解。
 
 - 2026-11-30 10:59:10 UTC — Astra-held10-605683e0-20261130：宿主暂不可用，新增专属.github/workflows/held10-605683e0-session-sync.yml，在Actions实际部分克隆并pull双仓main、立即核根/题规则及本课题认领；仅输出提交号、规则blob和本行状态布尔值，不公开私库正文。结果待真实作业返回后记H，研究求解继续。
+
+- 2026-11-30 11:14 UTC — Astra-held10-605683e0-20261130：登记R137指定实际q145整盘连续metric≤5.564e−15及嵌入，明确精确发展与binary64导出的不同误差；登记R138准确保护圆弧、宏观二维H、固定小标记的全E(3)惯量见证和显式reach扰动。真实肩/全盘联解各场与尚有差距的Cartesian二jet分开，继续准确保护核λ1及固定g精化。新sparse clone初始化修正后run46406873836已实际pull公开9ad7d59f（11:10:54）与私a032505a（11:10:58），双README及私根无变、QUEUE全部核同；私正文不入公开日志。

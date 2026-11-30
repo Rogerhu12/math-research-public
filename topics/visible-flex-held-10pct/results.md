@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R138：两端正规极点与准确保护圆柱窗的固定标记](results/R138-fixed-marker-on-protected-cylinder-with-two-regular-poles.md)：已证明同一完整未标记输入D≤3.03/reach≥.31时，固定开H自身diam>.62684、整像held>.33694、鼓包后reach>.307和全E(3)非全等；真实准确保护核闭面仍在求解。
+
+- [R137：实际紧肩端口的完整光滑极盘](results/R137-regular-pole-disk-continuous-metric.md)：已证明指定M64×32实际整盘的全域Darboux界、精确径向发展metric≤5.564e−15及整盘嵌入；浮点导出误差另列。新联解场须各自验证，共同二jet及闭族仍待完成。
+
 - [R136：低曲率新尾、二重核与完整图法管](results/R136-low-curvature-twofold-cores-and-tail-tubes.md)：已证明两条有理二重核、指定K≤2.65背景的连续归一化/高度与h=0条件支持、完整C²图曲率界推出全局reach。全时实际新肩尾的曲率/支持和固定握持仍待付清。
 
 - [R135：原 q20 固定 g 的有限误差 reach 障碍](results/R135-q20-fixed-metric-finite-error-reach-obstruction.md)：已证明原前缀 C⁰≤.0105、度量算子误差≤2e−6时，正曲率带的两次小球面积比较仍排除 reach≥.1D₀；严格差>7.09e−7 πT²。仅排指定输入与邻域，新低曲率设计继续。
