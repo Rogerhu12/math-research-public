@@ -53,10 +53,10 @@ root于2026-11-30T10:23:36.086041+00:00在公共Actions临时partial sparse clon
 - **143实际原生产。** source90c13716b9d9222fb86383c2a5c08f17d86018f6/run46397440638/1，三job141774936835/7278/7481，PID3225/3851/4753。原18训练实际回调重复optimization键TypeError；冻结的初场非拟合成功，全部原18/9+9/207/21仍自然续完，science退出待读。[全部源参](computations/run143-r1152-moving-parallel-thick-spheres-complete-delivery.json)；同g全预算145只修回调，尚准备。
 <!--run142-thick-dwell-spatial-spheres-alternating-twist-->142 [实测](notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json) 双README真pull c227fa5f86ebec6809ef1190d954023dd4ad835b
 <!--run142-thick-dwell-spatial-spheres-travelling-front-->142 [实测](notes/run142-thick-dwell-spatial-spheres-travelling-front-46397415599-1.json) 双README真pull bac1cb2cca5b1cfd3c329a15f3d5fc7b00155aed
-<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 8f41cbc875482ae8ba3ab633b5fd15ea54a1d8d5
 
 - **R1154有界曲率整圈。** 同R1151真实负K圈以有限N双驻波和真六回闭合，所有相位整2×2形算子<.91、真±1正常乘积；正宽c/(1+N)带上<.95，完整Gram误差≤C(1+N)d²。N一次固定；宽度和常数不冒整3.11肩或百万分之一收敛，继续付整个返回。
 - **R1155同g真中性轨。** 直接在同R1152整个F₀用真实ζ及单位速轨，全部相完整算子<.394但站>.38；两含角行精确、全材料欧弦不增，全reach≥.94、held>1.75、开握/δE同场。五图六jet源随稿；剩余径行要真实补，不把两行当全度量。
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 27559a1be8ed36dde42d7466e0df3128cd0e9a1d
 <!--run142-thick-dwell-spatial-spheres-distributed-corrugation-->142 [实测](notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json) 双README真pull 25b0b21f28a6040dffeead8ddbab371be395b941
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull f557576db2d7fe0a24e0a528b5a4fed3d8510430
+<!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 57bd56acdbeb836e96a6f2bf6c6fd46e783dd0aa
