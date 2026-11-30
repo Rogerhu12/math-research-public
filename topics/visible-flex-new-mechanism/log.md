@@ -753,3 +753,7 @@ R938实际compact run46363767014/job141664599264于06:16:44成功：9429新单�
 ## 2026-11-30 07:10:35 UTC｜R935独立五场真40的原账完整回读
 
 B实际run46360562783的原summary423680B/SHAa8ae75fddce93ec95a1fdcc5eb39d6f0ef99f363add27f9a7a4e0b8dac8a9f84，由D仅回读job141684533651直接恢复：440267新科学单位、4068295245330 exclusive ns。真选1步5列均非零；两个可选整环参数0。weighted20不合格/4可，spectral22不合格/2可，仅周长2拒。A/B是各自网的不同40分支，不称相同网相对39变坏。短note原位补齐账，D科学job141684533380从A40真实继续，未重跑B。
+
+## 2026-11-30 07:11:34 UTC｜R935真实height的二维物质图与原g有限锥
+
+canonical R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md §6续：在中央0<y<29/50用原H的单调height S=H(y)+u，同时变角P和空间XYZ；h*>0、u_y/Pθ/交叉导数界给全域正Jac与逐条单调逆。原材料a(S),d(S)区间上下框的两列Gram有Loewner夹逼，沿原两有限锥给真同g充分约束，信域收紧可降低包络代价。真逆二jet含H''目标项；旧几何伙伴沿两坐标实际推送。没有新g或空间接受。§1–5数学内容不改，两个早先损坏的矩阵TeX换行原位修复，不再全局改inline括号。E实际计算待C/D自然父，现非已运行。
