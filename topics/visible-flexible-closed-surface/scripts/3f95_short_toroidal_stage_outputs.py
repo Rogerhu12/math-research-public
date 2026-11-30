@@ -74,13 +74,34 @@ def position(path):
                 reported_stages=len(ancestors), stage_receipt=sha(path), terminal_receipt=sha(audit))
 
 
-def cover(work):
+def cover(work, seen=None):
+    work = work.resolve()
+    seen = set() if seen is None else seen
+    if work in seen:
+        raise ValueError("A geometric coverage receipt refers to itself")
+    seen.add(work)
     path = work / "final.json"
     end = read(path)
     ident = read(work / "identity.json")
     if end["identity"] != ident or ident["mode"] not in ("metric", "geometry", "both"):
         raise ValueError("A completed full-domain proof attempt is required")
-    pending = list(range(ident["start"]))
+    previous = None
+    base_units, base_cells = 0, 0
+    nt, nu = ident["start"], ident["angles"]
+    pending = list(range(nt))
+    if ident.get("prior_geometry_sha256"):
+        prior_dir = (work / end["prior_geometry_work"]).resolve()
+        previous = cover(prior_dir, seen)
+        prior = read(prior_dir / "final.json")
+        if (prior["identity"]["mode"] not in ("geometry", "both")
+                or previous["receipt"] != ident["prior_geometry_sha256"]
+                or previous["receipt"] != end["prior_geometry_receipt"]
+                or any(previous[key] != ident[key] for key in ("field", "coefficient", "target", "packet"))
+                or ident["start"] != 2 * prior["finest"]):
+            raise ValueError("Different original physical partition in the geometry continuation")
+        base_units, base_cells = prior["units"], prior["cells"]
+        nt, nu = prior["finest"], previous["angular"]
+        pending = prior["remaining_children"]
     paid = []
     missing = []
     for entry in end["history"]:
@@ -98,11 +119,11 @@ def cover(work):
         paid.extend((nt, nu, r) for r in yes)
         pending = [2*r["i"]+b for r in missing for b in (0, 1)]
     if (pending != end["remaining_children"] or nt != end["finest"]
-            or sum(nt // n for n, _, _ in paid) != end["units"]
-            or sum(a for _, a, _ in paid) != end["cells"]
+            or base_units * (nt // previous["finest"] if previous else 1) + sum(nt // n for n, _, _ in paid) != end["units"]
+            or base_cells + sum(a for _, a, _ in paid) != end["cells"]
             or end["units"] + len(missing) != nt or end["whole"] != (not pending)):
         raise ValueError("Claimed leaf partition is incomplete")
-    metric = None
+    metric = previous["full_gram_upper"] if previous else None
     if ident["mode"] != "geometry":
         pu = max((r["upper"] for _, _, r in paid), default=None)
         if pu != end["paid_gram_upper"]:
@@ -115,7 +136,8 @@ def cover(work):
     return dict(field=ident["field"], coefficient=ident["coefficient"], target=ident["target"],
                 packet=ident["packet"], receipt=sha(path), finest=nt, angular=nu,
                 paid_units=end["units"], remaining=len(missing), whole=end["whole"],
-                reported_point_lower=end["point_lower"], point_cell=end["point_cell"],
+                reported_point_lower=previous["reported_point_lower"] if previous else end["point_lower"],
+                point_cell=previous["point_cell"] if previous else end["point_cell"],
                 full_gram_upper=metric, remaining_leaf_rows=child)
 
 
