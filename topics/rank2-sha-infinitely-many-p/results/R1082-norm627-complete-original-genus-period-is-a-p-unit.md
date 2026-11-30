@@ -1,0 +1,73 @@
+# A nonzero complete genus period of the original E137 Brandt vector modulo the study prime
+
+**会话核验：2026-11-30。** 接续[真实中间两极](R1082-ramified-middle-poles-and-fixed-eleven-edge-transport.md)与[Gaussian 分歧标记](R1082-simultaneous-gaussian-frames-and-complete-eleven-fourier-reader.md)，但本稿重新选择并核验 627 的进程，尤其改变了 (p/137) 的符号。根核原实际测试的完整 Picard 和、逐行 Monsky 核、所引秩零 converse 与 Waldspurger 局部条件；未把新种数权的非零和声称为原 bad 必杀的和。
+
+Write $E_D:y^2=x^3-D^2x$ and $\pi=\pi(E_{137})$. Keep $h$, the scalar weight-two realization of $\pi$ on $B^\times$, $B=(-1,-1)$, with the original toric line at $2$, complete split test at $137$ and spherical tests at the good primes. The same object can be presented on $E_1$ after the entire $\chi_{137}\circ\mathrm{nrd}$ twist and its complete $137$ Gauss sum. All assertions below concern the full proper ideal-class sum. We take its unaveraged normalization to discuss reduction modulo $p$.
+
+**I1. A compatible different ramified norm.** Set $b=627=3\cdot11\cdot19$. Take sufficiently large study primes on the progression
+$$
+ p\equiv b \pmod {2^{a}7^{c}137^{e}},\qquad
+ p\equiv1\pmod {3d},
+ \tag{I1}
+$$
+where $a\ge3$, $c,e\ge1$ may be increased to keep the actual fixed oriented tame ray, and $d$ is the fixed positive fundamental discriminant of the original primitive genus comparison. That $d$ is odd, squarefree, and locally square at $2,7,137$, so it is prime to all three. The two moduli are coprime; a factor $3$ of $d$ is harmless. We omit $p\mid 2\cdot3\cdot7\cdot11\cdot19\cdot137d$ and the original finite exceptions. Dirichlet gives a positive-density progression. Any additional exceptional set may be removed here only if its density-zero statement was proved on an ambient original study-prime family containing this progression; a statement restricted to the earlier narrower single-11 ray is not transferred. The nonvanishing and integer bound below themselves hold for all sufficiently large primes on (I1). Here $627=11\bmod56$, $p=1\bmod3$, $\chi_d(p)=1$, and $bp$ is a unit square at each fixed place $2,7,137$. In particular this input is in the original fundamental norm ray for the complete necessary middle-cusp vanishing, with its own compatible square-root chart. But $(p/137)=-1$ here, whereas it was $+1$ on the earlier single-$11$ ray. The one-edge formula for $11$ has not been transferred to this progression.
+
+Put $L=\mathbf Q(\sqrt{-bp})$, of fundamental discriminant $-4bp$ since $bp=1\bmod8$. Define the genus character $\vartheta_{33}=\chi_{33}\circ N_{L/\mathbf Q}$, with $33=(-3)(-11)$ a positive fundamental discriminant. It is unramified on the units of every local quadratic order of this maximal packet, including at $3,11$ where norms on residual units are squares. Its value on an integral ideal prime to the discriminant is $\chi_{33}(N\mathfrak a)$. The two quadratic characters over $\mathbf Q$ inducing this genus are $\chi_{33}$ and $\chi_{-4bp}\chi_{33}$. Base change of the fixed $\pi$ against the genus accordingly factors, at the central point, as
+$$
+           L(E_{137\cdot3\cdot11},1)\;L(E_{137\cdot19p},1).
+                                                               \tag{I2}
+$$
+One can see the signs directly from $E_D^{(c)}=E_{D|c|}$ up to rational isomorphism for either choice of the sign of $c$. The second primitive quadratic twist here comes from $-4\cdot19p$.
+
+**I2. A uniform usual $2$-descent and central nonvanishing.** Consider three primes $(137,u,v)$ with $u=v=3\bmod8$, with $u$ a quadratic nonresidue and $v$ a residue at $137$. Let $A_{ij}=[p_j/p_i]$ for $i\ne j$ in additive Legendre notation, and choose diagonal entries to give zero row sums. Put $\delta_2=\mathrm{diag}(0,1,1)$ and $s=[v/u]$. Quadratic reciprocity gives
+$$
+ A=\begin{pmatrix}1&1&0\\1&1+s&s\\0&s+1&s+1\end{pmatrix},
+ \qquad D_{-2}=0.
+$$
+Monsky's odd squarefree descent gives the dimension of the usual $2$-Selmer group modulo the rational $2$-torsion as the nullity of
+$$
+             \begin{pmatrix}A&\delta_2\\\delta_2&A+\delta_2\end{pmatrix}.
+$$
+The two blocks have been simultaneously interchanged relative to the order $(a,b)$ in the local equations of Monsky's appendix. In its kernel write the coordinates $x_0,x_1,x_2,y_0,y_1,y_2$. The index-zero rows give $x_0=x_1$, $y_0=y_1$. With $\Delta=x_1+x_2$, the upper two remaining rows give $y_1=s\Delta$ and $y_2=(s+1)\Delta$. The lower two remaining rows are $x_1+(s+1)y_1+s y_2=0$ and $x_2+(s+1)y_1+s y_2=0$. Their two common terms cancel, so $x_1=x_2=0$, and then all six entries vanish. The assertion holds for either value of $s$.
+
+For the fixed twist take $(u,v)=(3,11)$: $(3/137)=-1$ since $137=5\bmod12$, and $(11/137)=(5/11)=1$. For the moving twist take $(u,v)=(p,19)$: $(19/137)=(4/19)=1$ and $(p/137)=(627/137)=(3/137)(11/137)(19/137)=-1$. For each of the two curves, full rational $2$-torsion and the Kummer sequence now give rank zero and $\Sha[2]=0$, hence $\Sha[2^\infty]=0$. Burungale–Tian, *A rank zero $p$-converse to a theorem of Gross–Zagier, Kolyvagin and Rubin*, Theorem 1.1, applied at the descent prime **two** to these Gaussian CM curves defined over $\mathbf Q$, proves that both factors in (I2) are nonzero. This is a pointwise conclusion for every $p$ on the indicated ray; no density theorem about the thin family of twists $137\cdot19p$ is being invoked. Alternatively the pointwise conclusion is immediate from Tian–Yuan–Zhang, Corollary 1.3, after the same descent since both twists are $1\bmod 8$.
+
+For the exact descent see P. Monsky's appendix to D. R. Heath-Brown, *The size of Selmer groups for the congruent number problem, II*, (30) and the immediately following local $\phi_q$, Oxford author copy pp. 38–39. The local columns $(1,D)$ and $(D,1)$ give the diagonal corrections $D_{-2},D_2$. The odd block matrix with signs displayed can also be read in Watkins–Donnelly–Elkies–Fisher–Granville–Rogers, §4.1. Burungale–Tian Theorem 1.1 expressly includes all primes of the CM curve, even those dividing the number of CM units, and its proof gives the descent to $\mathbf Q$.
+Sources: https://ora.ox.ac.uk/objects/uuid%3Ae494535c-67cd-4022-9042-f3e3f5363f78/files/m2c3a3a5b5a27021819e9f98078a124fc ; https://www.dpmms.cam.ac.uk/~taf1000/papers/rankcongr.pdf ; https://arxiv.org/pdf/2506.03465 ; https://web.math.princeton.edu/~shouwu/publications/cn.pdf .
+
+**I3. Local tests for the same scalar vector.** Use the definite embedding of $L$ and the marked test with maximal order at every unmarked finite place. At the marked places transport the original test and its full finite data to the normalized embedding. This makes sense since $bp$ is a square in the fixed local ray. The local factors of the Waldspurger formula for $\vartheta_{33}$ with this actual $h$ are nonzero, as follows.
+
+* At $2$ the field is $\mathbf Q_2(i)$, and the local character $\chi_{33,2}$ is trivial since $33=1\bmod8$. Thus the complete toric invariant line of the original fixed division-algebra type is unchanged.
+* At $7$, $-bp$ has the square class of $-1$. The extension is inert unramified and $\chi_{33,7}$ is unramified, so its composition with the norm is trivial on the whole torus. Any original $7$-mark is transported as before.
+* At $137$ the torus is split. In the original quadratic-twisted representation the Kirillov test on its diagonal coordinate is a nonzero fixed scalar times the indicator of $\mathbf Z_{137}^{\times}$. Indeed the full quadratic sum of translated spherical vectors in the untwisted model is precisely its quadratic Gauss sum times $\chi_{137}(y)\mathbf1_{\mathbf Z_{137}^{\times}}(y)$, and twisting back removes the unit character. This is the original integral-test computation in the two-complete-packets proof. Here $\chi_{33,137}$ is unramified with $\chi_{33}(137)=-1$. Multiplication by a torus element of nonzero valuation displaces the support of the Kirillov function from itself, giving zero matrix coefficient. On units $\chi_{33,137}$ is one. Thus the actual local toric integral is unchanged and nonzero. This argument keeps all $136$ terms of the original test. If a Gauss-sum normalization is desired, it is a common fixed unit at the study place, even on the present ray where $\sqrt{137}$ need not reduce in $\mathbf F_p$.
+* At $v=3,11,19,p$ the quadratic field is ramified, the local quaternion algebra is split, and the original local vector is spherical. Take a maximal order with the embedded $\mathcal O_{L_v}$ integral. Its vertex is an endpoint of the torus edge. Modulo the center there are two equal-mass cosets of the integral units, exchanged by the ramified uniformizer; it moves that vertex by exactly one edge (its determinant has valuation one). On the units $\vartheta_{33}$ is trivial. The spherical matrix coefficient on the other coset is $a_v(E_{137})/(v+1)=0$, since all four primes are $3\bmod4$ and are good, Gaussian-inert primes of $E_{137}$. Hence the unnormalized unitary local matrix-coefficient average with projective torus total mass one is exactly $1/2$, for either possible sign of the genus on its uniformizer.
+* At all remaining finite good primes the pair of the character and the test is unramified; the standard normalized toric factor is one. At infinity the scalar weight and the toric norm character on the definite compact quotient are trivial.
+
+Waldspurger's factorization with these local tests (Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, §2, (2.1), and the test-vector variation in Theorems 1.8–1.9) and (I2) give a nonzero full toric integral. Only its nonvanishing is used; no operation reduces a local Euler denominator at the study prime. Source: https://arxiv.org/pdf/1408.1733 .
+
+**I4. The whole signed integer is a unit.** For the corresponding actual fixed-level tensor write
+$$
+     P_{33}(p)=\sum_{[\mathfrak a]\in\operatorname{Pic}(\mathcal O_L)}
+           \vartheta_{33}(\mathfrak a)\,
+            h\big(\iota(\mathfrak a)g\big),                       \tag{I3}
+$$
+where $g$ includes the marked local positions just described. The original $2$ and $137$ finite linear combinations can equivalently be kept inside each evaluation. In the compact-unit quotient $h$ is invariant under the local torus units. At $2$ this follows from the invariant line, at split $137$ from the unit annulus, and at the remaining places from the optimal spherical data. Thus (I3) is a nonzero scalar multiple (by a nonzero measure factor) of the full toric integral; no one class has been substituted for its sum. The field has only the units $\pm1$. A local orientation convention changes the corresponding full vector by its actual transported marking and, for this quadratic character, inversion preserves the character.
+
+Use the fixed rational Brandt realization, before making any optional division by the Gauss sum. The full fixed $137$ translations have rational coefficients $\pm1$ and the $2$-toric average can be taken over a finite quotient of fixed order. Prime-to-$p$ fixed ray data are also finite. There is a common fixed positive integer $A$ and a real bound $C$ such that every summand of $A P_{33}(p)$ is an integer of absolute value at most $C$, uniformly in $p$. This follows equally from the finiteness of the fixed tame double quotient after choosing the original rational vector; no growing level at the study prime has been introduced for this scalar packet. By the imaginary quadratic class-number formula and the elementary $L(1,\chi_D)\ll \log |D|$ bound,
+$$
+           0<|A P_{33}(p)|\le C h(-4bp)\ll_b\sqrt p\log p<p
+$$
+for all sufficiently large primes on (I1). Therefore the complete signed period is a unit at the *original* study prime. Restoring any fixed rational denominator or the original common $137$ Gauss-sum normalization preserves its valuation. The conclusion uses the ordinary integer above, not a height estimate at one embedding of a varying coefficient field.
+
+**I5. What the new packet measures on the actual ramified lines.** At the fixed Gaussian-inert primes $v=3,11$ the simultaneous frame and proof of (H1),(H4) apply verbatim: both are $3\bmod8$, the trace coefficient $x$ is a unit, and $v_v(Q(Y))=1$ on the primitive norm $bp$. In the same Hurwitz model let $s_v$ be the norm-one kernel coordinate and $\bar Y=\beta_vc_w$. The two quadratic line labels satisfy
+$$
+ \chi_{T_3}(s_3)\chi_{T_{11}}(s_{11})
+       =\chi_{33}(x)\,(\beta_3/3)(\beta_{11}/11)
+       =C_{\mathrm{base}}\,\chi_{33}(x)\,
+                                 \vartheta_{33}(\mathfrak a).    \tag{I4}
+$$
+Here $(x/3)(x/11)=\chi_{33}(x)$ for any rational $x$ that is a unit at these two places, with their natural Dirichlet normalization. For the second equality choose the ideal prime to the discriminant, principalize its extension to the fixed Hurwitz order as in (H5), and conjugate the embedded $Y$ by the inverse generator. Its norm is $N\mathfrak a$ and thus the two nilpotent scalar signs change by $(N\mathfrak a/3)(N\mathfrak a/11)=\chi_{33}(N\mathfrak a)$. All initial constants are fixed per full packet. Formula (I4) realizes (I3) with its auxiliary weight using the two true stable lines and the fixed scalar residue $x\bmod33$.
+
+On (I1) the original bad implication (K1)–(L3), when evaluated at the appropriate ray and with the original simultaneous projection, still kills its complete **untwisted** middle array at $n=627$ and its good-square transforms. At the three new ramified primes the norm transport $Y/p$ goes through the three prescribed edges, since its determinant has valuation one at each; if the good-square projector is evaluated, keep every extra even path as in (R5) and choose its Hecke primes away from $627$. This follows from the elementary divisors separately at each place. The previous special single-$11$ sum is not the present array.
+
+In particular, (I4) by itself does not make the extra scalar residue $\chi_{33}(x)$ part of the original untwisted reader, and neither (I3) nor (I4) is asserted to vanish under bad. The limitation can already be checked on the unramified compact group at $v=3$ or $11$. A first-neighbor array factors through the stable projective line; the nilpotent scalar sign changes under $Y_v\mapsto uY_v$ for a nonsquare unit although that line is unchanged. Equivalently the permutation representation on the first neighbors, $\operatorname{Ind}_{B(\mathbf F_v)}^{\mathrm{GL}_2(\mathbf F_v)}1$, has no determinant-Legendre quotient, since the latter is nontrivial on the diagonal subgroup of $B(\mathbf F_v)$. Nor does restriction to the augmentation subspace change this at these large study primes. This identifies the remaining global comparison while (I3) supplies an unconditional nonzero residue of a complete signed original scalar period.

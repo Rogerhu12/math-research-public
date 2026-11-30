@@ -212,3 +212,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：远端首格的真实水平导子 p³ 新测试（2026-11-30）
 
 两个原水平 eigenline 修正在实际三边路径的中央边上给 h_a·rk，模去两端 p² 旧测试后仍保留双变量矩形差。Teich 整提升及真反向平均给 Z，两端遗忘迹在特征零中严格为零、Atkin–Lehner 号为正，因此完整投影 PZ 属于真正导子 p³ 新空间。其 mixed symbol 为 (h(w)+h(w_a))/2，经过全 good-away 投影仍非零。原 bad 下 far 首格恰为同一完整 L 水平周期 T_L,3(PZ) mod p；该完整周期仍待求，未以函数非零替代。 [完整证明](results/R1082-genuine-horizontal-p3-new-test-for-the-opposite-cusp.md)。
+
+### R1082：新 627 进程上，原 h 的完整种数周期为物理 p 单位（2026-11-30）
+
+固定 b=3·11·19，并重新核原 2/7/137 平方射线及 (p/137)=− 的 CRT。L=Q(√−627p) 的 χ33 种数周期使用原 h 和完整局部测试；两个三素 Monsky 矩阵满秩，CM 的真 2-converse 给两中心 L 值非零，实际局部因子皆非零。未除 Gauss 的固定有理归一使全 Pic 和为非零整数，且统一 O(√p log p)<p，故全部充分大进程素数处为单位。两真实 3/11 稳定线读出此种数时还需 χ33(x)；该权未成为原 bad 的必要读数，未宣称主矛盾。 [完整证明](results/R1082-norm627-complete-original-genus-period-is-a-p-unit.md)。
