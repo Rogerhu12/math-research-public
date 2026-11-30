@@ -81,3 +81,41 @@ def search(fixed,models,x,base,field,coefficient,target,length,out,steps=10,span
     fixed.source.emit("selected_true_ascending_angular_chart",**result)
     out.with_suffix(".json").write_text(json.dumps(result,allow_nan=False)+"\n")
     return result
+
+
+def main(o):
+    # Reuse the original complete model grid constructor and historical ninth
+    # model. This command consumes a real, already selected physical position.
+    import importlib.util
+    p=Path(__file__).with_name("3f95_r262_ascending_released_curvature_repair.py")
+    spec=importlib.util.spec_from_file_location("original_crown",p)
+    guard=importlib.util.module_from_spec(spec);spec.loader.exec_module(guard)
+    doc=json.loads((o.work/"guarded-result.json").read_bytes())
+    if doc["base"]!=guard.BASE or len(doc["history"])<13:raise ValueError("Missing true 32+64 physical history")
+    rows=[v for v in doc["history"] if v["field"]==o.physical and v["coefficient"]==o.coefficient]
+    if len(rows)!=1:raise ValueError("Expected one exact physical position")
+    row=rows[0];x,_=guard.load_row(o.work,row);base_path=Path(doc["base_path"])
+    if guard.quad.digest(base_path)!=doc["base"]:raise ValueError("Different genuine 32-span position")
+    with np.load(base_path,allow_pickle=False) as z:base_x=z["x"].copy()
+    _,meta,models,_=guard.quad.inspect_source(o.manifest,o.warm,True)
+    L=meta["design"][3];guard.quad.set_space(models,(32,16),L)
+    for m in models:m["base"]=guard.fixed.physical(m,base_x)
+    guard.quad.set_space(models,guard.SPACE,L)
+    models+=guard.tail.exterior_models(models)
+    family=guard.fixed.family(o.manifest,None)
+    models.append(guard.latitude_grid(family,meta,base_x,doc["history"][:13]))
+    expected=row["observations"]+row["tail_observations"]+[row["dense_latitudes"]]
+    actual=guard.observed(models,x)
+    if len(expected)!=9 or max(abs(a["gram"]-b["gram"]) for a,b in zip(expected,actual,strict=True))>1e-13:
+        raise ArithmeticError("The nine physical material grids differ")
+    search(guard.fixed,models,x,doc["base"],row["field"],row["coefficient"],row["target"],L,
+           o.out,steps=o.steps,spans=o.spans,modes=o.modes)
+
+
+if __name__=="__main__":
+    import argparse
+    p=argparse.ArgumentParser(description=__doc__)
+    for n in ("manifest","warm","work","out"):p.add_argument("--"+n,required=True,type=Path)
+    p.add_argument("--steps",default=10,type=int);p.add_argument("--spans",default=16,type=int)
+    p.add_argument("--modes",default=10,type=int);p.add_argument("--physical",required=True)
+    p.add_argument("--coefficient",required=True);main(p.parse_args())
