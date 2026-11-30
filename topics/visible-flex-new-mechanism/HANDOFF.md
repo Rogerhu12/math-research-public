@@ -46,7 +46,7 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 [十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md) run46469560338/job142027421511为34节点更新/43试/0整轨，139079840347ns；官档15403125923/143345B/SHA1d0434c1…。真base408f763c…/node5838f87e…保留。独末η75.87845/κτ46.93941/球7.39628；曲盘相反中心穿.22339590、外缘弦1.93751>1.488，中点t=.98125 κτ61.61389，宏比.33823656。
 
-[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。该姿态仅p0径已通；[对径证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以L−<1.954、初切−e_x迫U−,x<.136，排该姿的>.51。两径端向投影共同选择新大姿，再接宽肩/抬外缘。保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。新源保19真父，6刚姿先两径/硬盘有限筛，再186空间/姿态列宽肩及相邻节点/中点共同LSMR；.94375/.98125保留，全部新实体门同体读，选择失败也落真费用。
+[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。该姿态仅p0径已通；[对径证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以L−<1.954、初切−e_x迫U−,x<.136，排该姿的>.51；同文实际最短线逐出口证明也排该具体姿的径Gram1e−6，不控近g连接。两径端向投影共同选择新大姿，再接宽肩/抬外缘。保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。新源保19真父，6刚姿先两径/硬盘有限筛，再186空间/姿态列宽肩及相邻节点/中点共同LSMR；.94375/.98125保留，全部新实体门同体读，选择失败也落真费用。
 
 [全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已证全三Gram<1e−11、下盘+领含全部自对的两序两号.28。限定共同连续五阶残量精确障碍不排一般C²；实际finite原函数和未接完整肩仍另做。
 
