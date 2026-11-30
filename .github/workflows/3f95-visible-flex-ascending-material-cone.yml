@@ -1,4 +1,4 @@
-name: 3f95 recentered two-sign nonlinear crown continuation from the exact 6514 field
+name: 3f95 repay three 903c cells and solve independent physical hotspot displacements
 on:
   push:
     branches: [main]
@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: 3f95-visible-flex-ascending-material-cone
   cancel-in-progress: false
@@ -112,7 +113,23 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_r262_ascending_selected_32.py" --scripts "$S" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --out "$RUNNER_TEMP/direct-local"
-      - name: Rebuild every selected scalar control and optimize the complete affine material tensors
+      - name: Authenticate the previous actual 903c output and build a finer true angular frame
+        shell: bash
+        env:
+          READ_JOB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          curl --fail --silent --show-error --location --retry 2 --header "Authorization: Bearer $READ_JOB_TOKEN" "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141666043939/logs" --output "$RUNNER_TEMP/903c-original-job.log"
+          python - <<'PY'
+          import hashlib,json,os,pathlib,re
+          r=pathlib.Path(os.environ["RUNNER_TEMP"]);sha="0938770ea81ff22f0ee7744157859c4676cb865dd022720bb2c29870faf6e14c"
+          found=[]
+          for line in (r/"903c-original-job.log").read_text().splitlines():
+              if sha not in line or '"strict_same_target_decrease"' not in line:continue
+              obj=line[line.index("{"):]
+              if json.loads(obj).get("receipt")!=sha:continue
+              output=re.sub(r',\s*"receipt"\s*:\s*"[0-9a-f]{64}"\s*}\s*
         shell: bash
         id: released
         run: |
@@ -124,7 +141,7 @@ jobs:
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           request=json.loads((r/"ascending-nested-request.json").read_bytes())
-          if request["kind"]!="recenter_crown_6514" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
+          if request["kind"]!="marked_hotspots_903c" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
               raise ValueError("The actual physical task is unspecified")
           if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",request["recipe"]):
               raise ValueError("The replay must be a recorded scalar-control JSON")
@@ -151,7 +168,7 @@ jobs:
               raise ValueError("Different actual released 8333 lineage")
           guarded=s.parent/"notes"/"2026-11-30-3f95-r262-4878-repair-and-four-cone-controls.json"
           append=s.parent/"notes"/"2026-11-30-3f95-r262-08e4-eight-verified-material-controls.json"
-          latitude=s.parent/"notes"/"2026-11-30-3f95-r262-6514-eight-latitude-controls.json"
+          latitude=s.parent/"notes"/"2026-11-30-3f95-r262-903c-twenty-latitude-controls.json"
           import hashlib
           if hashlib.sha256(latitude.read_bytes()).hexdigest()!=req["latitude_sha256"]:
               raise ValueError("Different actual 6514 latitude controls")
@@ -161,10 +178,13 @@ jobs:
               raise ValueError("Different four actual guarded controls")
           cmd=[sys.executable,"-u",s/"3f95_r262_ascending_released_curvature_repair.py","--manifest",r/"g07fine/manifest.json",
                "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json","--replay",r/"released64",
-               "--out",r/"guarded64","--guarded-recipe",guarded,"--append-recipe",append,"--append-sha",req["append_sha256"],"--latitude-cone","--latitude-recipe",latitude,"--latitude-sha",req["latitude_sha256"],"--tangent-majorant","--steps",req["steps"]]
+               "--out",r/"guarded64","--guarded-recipe",guarded,"--append-recipe",append,"--append-sha",req["append_sha256"],"--latitude-cone","--latitude-recipe",latitude,"--latitude-sha",req["latitude_sha256"],"--tangent-majorant","--material-hotspots","--bracket-wall",
+               "--three-903c-original",r/"903c-original-checked.json","--three-903c-frame",r/"crown-frame-8192.json",
+               "--three-903c-out",r/"903c-residual-coverage.json","--steps",req["steps"]]
           subprocess.run(list(map(str,cmd)),check=True)
           p=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=p["history"][-1]
-          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=20 or
+          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=32 or
+              p["history"][32]["field"]!=req["marked_parent"] or p["history"][32]["coefficient"]!=req["marked_coefficient"] or
               p["history"][20]["field"]!=req["latitude_parent"] or p["history"][20]["coefficient"]!=req["latitude_coefficient"] or
               p["history"][12]["field"]!=req["actual_parent"] or p["history"][12]["coefficient"]!=req["actual_coefficient"] or
               p["history"][4]["field"]!=req["guarded_parent"] or p["history"][4]["coefficient"]!=req["guarded_coefficient"] or
@@ -187,9 +207,9 @@ jobs:
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           p=r/"guarded64";data=json.loads((p/"guarded-result.json").read_bytes())
-          fixed=pathlib.Path(data["base_path"]);old=data["history"][20];cur=data["history"][-1]
-          if old["field"]!="6514c47b6ffa040df0a345a7f8c4e3a5fd73cb57b0487e51bf96a97c65af5d96":
-              raise ValueError("The actual 6514 position was not restored")
+          fixed=pathlib.Path(data["base_path"]);old=data["history"][32];cur=data["history"][-1]
+          if old["field"]!="903c0ed8f61d45eb646f112188f2e5aa869d12ea8169dae8765f869a303e5328":
+              raise ValueError("The actual 903c position was not restored")
           if data["new_steps"]==0:
               print(json.dumps(dict(stage="no_new_guarded_child",field=old["field"],coefficient=old["coefficient"])))
               sys.exit(0)
@@ -206,4 +226,122 @@ jobs:
           for v in old["observations"]+old["tail_observations"]+cur["observations"]+cur["tail_observations"]+[old["dense_latitudes"],cur["dense_latitudes"]]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
           for v in (15/16,121/128,61/64,31/32,63/64,1.):cmd.extend(["--parent-probe-t",v,"--compare-latitude",v])
           subprocess.run(list(map(str,cmd)),check=True)
+          PY
+,"}",obj)+"\n"
+              if hashlib.sha256(output.encode()).hexdigest()!=sha:raise ValueError("The original actual output bytes differ")
+              found.append(output)
+          if len(found)!=1:raise ValueError("The original actual 903c job receipt was not obtained exactly once")
+          (r/"903c-original-checked.json").write_text(found[0])
+          PY
+          node -e 'const fs=require("node:fs"),n=8192;fs.writeFileSync(process.argv[1],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$RUNNER_TEMP/crown-queries-8192.json"
+          node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-queries-8192.json" "$RUNNER_TEMP/crown-frame-8192.json"
+          python -m py_compile "$S/3f95_r262_ascending_903c_three_cells.py" "$S/3f95_r262_ascending_material_hotspots.py"
+      - name: Rebuild the exact 903c, pay its three outstanding cells, and solve true marked position directions
+        shell: bash
+        id: released
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_r262_ascending_material_cone.py" "$S/3f95_r262_ascending_tail_continue.py" "$S/3f95_r262_ascending_child_directed.py" "$S/3f95_r262_ascending_released_curvature_repair.py" "$S/3f95_r262_ascending_guarded_latitude_cone.py"
+          python - <<'PY'
+          import hashlib,json,os,pathlib,re,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"])
+          s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          request=json.loads((r/"ascending-nested-request.json").read_bytes())
+          if request["kind"]!="marked_hotspots_903c" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
+              raise ValueError("The actual physical task is unspecified")
+          if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",request["recipe"]):
+              raise ValueError("The replay must be a recorded scalar-control JSON")
+          recipe=s.parent/"notes"/request["recipe"]
+          if hashlib.sha256(recipe.read_bytes()).hexdigest()!=request["recipe_sha256"]:
+              raise ValueError("Different literal parent controls")
+          controls=json.loads(recipe.read_bytes())
+          if (controls["base"]!=request["base"] or controls["rows"][-1]["field"]!=request["parent"] or
+              controls["rows"][-1]["coefficient"]!=request["coefficient"] or controls["rows"][-1].get("support_end")!="1"):
+              raise ValueError("The released parent archive, coefficients or base differs")
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_tail_continue.py","--manifest",r/"g07fine/manifest.json",
+               "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json",
+               "--out",r/"released64","--replay-recipe",recipe,"--expect-parent",request["parent"],request["coefficient"],
+               "--release-tail","--price-rows","--steps",0]
+          subprocess.run(list(map(str,cmd)),check=True)
+          PY
+          python - <<'PY'
+          import json,os,pathlib,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"]);s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          req=json.loads((r/"ascending-nested-request.json").read_bytes())
+          p=json.loads((r/"released64/additive-receipt.json").read_bytes())
+          if (p["replayed_steps"]!=10 or p["new_steps"] or len(p["history"])!=10 or
+              p["history"][-1]["field"]!=req["parent"] or p["history"][-1]["coefficient"]!=req["coefficient"]):
+              raise ValueError("Different actual released 8333 lineage")
+          guarded=s.parent/"notes"/"2026-11-30-3f95-r262-4878-repair-and-four-cone-controls.json"
+          append=s.parent/"notes"/"2026-11-30-3f95-r262-08e4-eight-verified-material-controls.json"
+          latitude=s.parent/"notes"/"2026-11-30-3f95-r262-903c-twenty-latitude-controls.json"
+          import hashlib
+          if hashlib.sha256(latitude.read_bytes()).hexdigest()!=req["latitude_sha256"]:
+              raise ValueError("Different actual 6514 latitude controls")
+          if hashlib.sha256(append.read_bytes()).hexdigest()!=req["append_sha256"]:
+              raise ValueError("Different eight actual 08e4 physical controls")
+          if hashlib.sha256(guarded.read_bytes()).hexdigest()!=req["guarded_recipe_sha256"]:
+              raise ValueError("Different four actual guarded controls")
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_released_curvature_repair.py","--manifest",r/"g07fine/manifest.json",
+               "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json","--replay",r/"released64",
+               "--out",r/"guarded64","--guarded-recipe",guarded,"--append-recipe",append,"--append-sha",req["append_sha256"],"--latitude-cone","--latitude-recipe",latitude,"--latitude-sha",req["latitude_sha256"],"--tangent-majorant","--material-hotspots","--bracket-wall",
+               "--three-903c-original",r/"903c-original-checked.json","--three-903c-frame",r/"crown-frame-8192.json",
+               "--three-903c-out",r/"903c-residual-coverage.json","--steps",req["steps"]]
+          subprocess.run(list(map(str,cmd)),check=True)
+          p=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=p["history"][-1]
+          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=32 or
+              p["history"][32]["field"]!=req["marked_parent"] or p["history"][32]["coefficient"]!=req["marked_coefficient"] or
+              p["history"][20]["field"]!=req["latitude_parent"] or p["history"][20]["coefficient"]!=req["latitude_coefficient"] or
+              p["history"][12]["field"]!=req["actual_parent"] or p["history"][12]["coefficient"]!=req["actual_coefficient"] or
+              p["history"][4]["field"]!=req["guarded_parent"] or p["history"][4]["coefficient"]!=req["guarded_coefficient"] or
+              any(q["guard"]["K"]>p["prescribed_curvature_cap"] or q["guard"]["violation"] for q in p["history"])):
+              raise ValueError("Different curvature-repaired parent or angular guard")
+          print(json.dumps(dict(stage="verified_released_dense_curvature_chain",chosen=last["field"],coefficient=last["coefficient"],
+                          further_steps=p["new_steps"],replayed_guarded=p["replayed_guarded_steps"],guard=last["guard"],base=p["base"],from_archive=p["replayed_parent"])),flush=True)
+          PY
+      - name: Cover the entire physical child and compare the old and new marked outer latitudes
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          for n in 181 4096; do
+            node -e 'const fs=require("node:fs"),n=Number(process.argv[1]);fs.writeFileSync(process.argv[2],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$n" "$RUNNER_TEMP/crown-queries-$n.json"
+            node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-queries-$n.json" "$RUNNER_TEMP/crown-frame-$n.json"
+          done
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"])
+          s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          p=r/"guarded64";data=json.loads((p/"guarded-result.json").read_bytes())
+          fixed=pathlib.Path(data["base_path"]);old=data["history"][32];cur=data["history"][-1]
+          if old["field"]!="903c0ed8f61d45eb646f112188f2e5aa869d12ea8169dae8765f869a303e5328":
+              raise ValueError("The actual 903c position was not restored")
+          if data["new_steps"]==0:
+              print(json.dumps(dict(stage="no_new_guarded_child",field=old["field"],coefficient=old["coefficient"])))
+              sys.exit(0)
+          parent=p/old["path"];child=p/cur["path"]
+          def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+          if (sha(fixed)!=data["base"] or sha(parent)!=old["field"] or sha(child)!=cur["field"] or old["field"]==cur["field"]):
+              raise ValueError("Incomplete actual additive physical pair")
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_child_directed.py","--manifest",r/"g07fine/manifest.json",
+               "--field",child,"--expected-field",cur["field"],"--expected-coefficient",cur["coefficient"],
+               "--parent-field",parent,"--expected-parent-field",old["field"],"--expected-parent-coefficient",old["coefficient"],
+               "--require-parent-decrease","--additive-base-field",fixed,"--frame",r/"crown-frame-4096.json",
+               "--reference-frame",r/"crown-frame-181.json","--angles",4096,"--max-depth",14,"--goal",.048,
+               "--allow-recomputed-child","--out",r/"released-whole.json"]
+          for v in old["observations"]+old["tail_observations"]+cur["observations"]+cur["tail_observations"]+[old["dense_latitudes"],cur["dense_latitudes"]]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
+          for v in (15/16,121/128,61/64,31/32,63/64,1.):cmd.extend(["--parent-probe-t",v,"--compare-latitude",v])
+          subprocess.run(list(map(str,cmd)),check=True)
+          PY
+      - name: Record the independent result on the original three curvature cells
+        if: always() && steps.released.outcome == 'success'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,pathlib
+          f=pathlib.Path(os.environ["RUNNER_TEMP"])/"903c-residual-coverage.json";d=json.loads(f.read_bytes())
+          print("903c residual certificate",hashlib.sha256(f.read_bytes()).hexdigest(),d["field"],d["minimum_sylvester"],d["failed"])
+          if d["failed"] or not d["whole_original_radius_point115"]:raise ValueError("The three original curve cells remain unresolved")
           PY
