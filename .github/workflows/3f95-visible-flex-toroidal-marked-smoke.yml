@@ -66,5 +66,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/142033476553/logs" > "$RUNNER_TEMP/previous-signed-heights.log"
+          gh api --allow-escape-sequences "repos/$GITHUB_REPOSITORY/actions/jobs/142033476553/logs" > "$RUNNER_TEMP/previous-signed-heights.log"
           python -u "$S/3f95_short_cooriented_conditioned_height.py" --old-log "$RUNNER_TEMP/previous-signed-heights.log" --correct 1
