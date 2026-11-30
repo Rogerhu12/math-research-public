@@ -137,7 +137,7 @@ def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods,sh
     names=[]
     vectors=[]
     variations=[[] for _ in models]
-    use_major="majorant" in methods
+    use_major="majorant" in methods and recorded is None
     radial=[[] for _ in models];angular=[[] for _ in models]
     for seed_name,seed in seeds:
         if seed is None:continue
@@ -161,12 +161,13 @@ def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods,sh
     if not vectors:return [(method,None,dict(columns=names,exchange=[])) for method in methods]
     basis=np.stack(vectors,axis=1)
     if recorded is not None:
-        if tuple(methods)!=("affine",) or names!=recorded["columns"]:
+        if (len(methods)!=1 or methods[0] not in ("affine","majorant") or names!=recorded["columns"] or
+            recorded["choice"].endswith("-majorant")!=(methods[0]=="majorant")):
             raise ArithmeticError("The normalized physical columns differ from the original accepted solver")
         z=np.array(recorded["coordinates"],dtype=np.float64)
         if z.shape!=(len(names),) or not np.isfinite(z).all():
             raise ValueError("The recorded physical coordinate vector is incomplete")
-        return [("affine",basis@z,dict(columns=names,coordinates=z.tolist(),replayed_without_exchange=True))]
+        return [(methods[0],basis@z,dict(columns=names,coordinates=z.tolist(),replayed_without_exchange=True))]
     jac=[np.stack(k,axis=2) for k in variations]
     groups=[(curvature.loads(m,j),curvature.RESERVE) for m,j in zip(models,jets,strict=True)]
     groups.extend((curvature.loads(m,j),reserve) for m,j,reserve in shape_pairs)
