@@ -66,7 +66,7 @@ class Space(B.Space):
                     improper_circle_lower=improper, triple_lower=old['material_lower'],
                     singular_values=singular.tolist(), diameter_control=old['diameter_control'],
                     ratio_conservative=lower / old['diameter_control'],
-                    diameter_search=self.diameter_search,
+                    diameter_search=self.diameter_search, offset_search=self.offset_search,
                     ratio_search=lower / self.diameter_search,
                     material_floor=self.material_floor, C0_bound=bound, directed=False)
 
@@ -154,7 +154,7 @@ def geometry_ok(s, rows, material):
             and material['improper_circle_lower'] > s.material_floor
             and max(r['K'] for r in rows) < 2.69
             and min(r['support'] for r in rows) > .373
-            and max(r['offset'] for r in rows) < .12
+            and max(r['offset'] for r in rows) < s.offset_search
             and min(r['rho_min'] for r in rows) > .40
             and max(r['diameter_sample'] for r in rows) < s.diameter_search)
 
@@ -167,6 +167,7 @@ def main():
         p.add_argument('--' + name, type=int, default=default)
     p.add_argument('--material-floor', type=float, default=.1855)
     p.add_argument('--diameter-search', type=float, default=3.70)
+    p.add_argument('--offset-search', type=float, default=.12)
     p.add_argument('--warm', type=Path)
     p.add_argument('--observe', type=Path)
     p.add_argument('--fixture', action='store_true')
@@ -175,6 +176,9 @@ def main():
         raise ValueError('search material floor must exceed five percent of search diameter')
     s = Space(o.spans, o.modes, o.time_degree)
     s.material_floor, s.diameter_search = o.material_floor, o.diameter_search
+    if not 0 < o.offset_search < 2:
+        raise ValueError('normal-offset comparison must remain below two')
+    s.offset_search = o.offset_search
     c = np.zeros(s.shape)
     path = o.observe or o.warm
     if path:
