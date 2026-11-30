@@ -470,3 +470,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1084：研究p野环类的原全域Sha充分判据已证明**：保全部h_K及唯一p′子群真迹，N_p X_pn=(a_p−1)X_n；bad下旧≤2惰导数零使D_p混合类真下降。实际余循环保d_ℓ并给原CR9奇异值；两惰测试与正strict全局互反推出坏通常全Sha⇒D_p X_p∈pE(F_p)。此处没有把p作惰辅助素，也未证明原D_p X_p非可除。 [完整证明](../results/R1084-research-prime-wild-ring-class-sha-criterion.md)。
+
+
+**R1084：研究p野层完整局部对数判据已证明**：N P=0在nonanomalous ordinary情形杀全首项，cP=−P再给ord≥3；JY=logP有整C_j，真e=p对数格modz²为Fp·(HA+z)。不同理想给c₁…c_(h−1)=0、c_h单位，Newton得D_p P∉pE(L) iff W=Σ_{j≤h+1}j c_(p−j)C_j−HA C₁≠0；输入为原完整log至p+2阶，尚未给其非零。 [完整证明](../results/R1084-research-prime-wild-full-logarithmic-test.md)。
