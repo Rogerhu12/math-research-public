@@ -1,0 +1,179 @@
+{
+  "identity": "R935-H36-upright-tilted-disk-and-separately-descending-circular-annulus-with-a-new-frozen-material",
+  "body": {
+    "radii": [
+      1.02,
+      1.78
+    ],
+    "side_arclength": 2.32,
+    "side_ramp": 0.14,
+    "open_fraction": 0.06,
+    "modes": 6,
+    "radial_polynomials": 7,
+    "flat_frequencies": [],
+    "seed_flat_amplitudes": [],
+    "marks": [
+      [
+        -0.48,
+        -0.28,
+        0.185,
+        0.0007,
+        0.25
+      ],
+      [
+        0.55,
+        -0.31,
+        0.181,
+        0.0007,
+        0.375
+      ],
+      [
+        -0.17,
+        0.52,
+        0.176,
+        0.0007,
+        0.5
+      ],
+      [
+        0.33,
+        0.27,
+        0.172,
+        0.00135,
+        0.675
+      ]
+    ],
+    "angular_turn": [
+      0.06,
+      0.46
+    ],
+    "height_return": [
+      0.48,
+      0.94
+    ]
+  },
+  "seed_weights": [
+    0.85,
+    1.1,
+    0.8,
+    6
+  ],
+  "objectives": [
+    [
+      1.22,
+      1.25,
+      1.18,
+      4.3
+    ],
+    [
+      1.8,
+      1.05,
+      1.18,
+      3.85
+    ],
+    [
+      1.35,
+      1.85,
+      1.15,
+      4.6
+    ],
+    [
+      2.3,
+      1.1,
+      1.4,
+      3.9
+    ]
+  ],
+  "training": [
+    [
+      21,
+      33,
+      0.16
+    ],
+    [
+      26,
+      38,
+      0.51
+    ]
+  ],
+  "validation": [
+    54,
+    83,
+    0.59
+  ],
+  "phases": [
+    0.25,
+    0.5,
+    0.755,
+    1,
+    1.37,
+    1.73
+  ],
+  "validation_phases": [
+    0.103,
+    0.27,
+    0.437,
+    0.55,
+    0.732,
+    0.91,
+    1,
+    1.136,
+    1.36,
+    1.55,
+    1.8,
+    1.957
+  ],
+  "rows": 19,
+  "registration_rounds": 17,
+  "spatial_trust": 0.14,
+  "pose_trust": [
+    0.12,
+    0.16,
+    0.16,
+    0.2
+  ],
+  "pose_ranges": [
+    [
+      0.8,
+      1.568
+    ],
+    [
+      -0.6,
+      0.6
+    ],
+    [
+      -0.6,
+      0.6
+    ],
+    [
+      1,
+      2.1
+    ]
+  ],
+  "step_one_norm": 20,
+  "ridge": 0.12,
+  "cost_per_unit": 0.00065,
+  "minimum_drop": 1e-7,
+  "design_steps": 24,
+  "refinement_steps": 20,
+  "steps": [
+    1,
+    0.61,
+    0.31,
+    0.13,
+    0.055,
+    0.019
+  ],
+  "seconds": 2850,
+  "final_reserve": 120,
+  "saved_radial_count": 193,
+  "seed": [
+    1.54,
+    0,
+    0,
+    1.39
+  ],
+  "chord_nodes": 360,
+  "chord_rows": 18,
+  "chord_weight": 2.1,
+  "desired_eta": 0.000001
+}
