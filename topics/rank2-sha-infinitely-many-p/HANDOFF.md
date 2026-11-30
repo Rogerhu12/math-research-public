@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 c3a075d9b5ae7cf0d0cced9034e4a2f7218e7fd2；私库 6ca52952d83f8180885c399a2ce3be02c97be102；2026-11-30 14:11:52 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 e9b12afb78ba67e18ead9196939ca23c8d4eb97f；私库 295bfeb1d60cfe5826c2d7ae7eb856ec61010fd8；2026-11-30 14:14:14 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 14:11:51 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 14:13:52 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -29,7 +29,7 @@ API读取（非pull）：公开 c3a075d9b5ae7cf0d0cced9034e4a2f7218e7fd2；私�
 
 [物理两尖点](results/R1082-physical-two-cusp-fourier-and-unique-reverse-flag.md)唯一真reverse flag给far首位−Σh(w_Xe)q_p(t_Xe)，frame/tame不删。[三尖点Teich/Igusa](results/R1082-physical-three-cusp-teich-and-igusa-root.md)eω/g使∞无分歧整，bad⇒整p；真中间常数+μ₁+μ₂及原Q^{pn}、逐SS交数/Frob²给tame半权3p/2根。[θ-cycle真排权](results/R1082-middle-cusp-theta-cycle-and-actual-weight-exclusion.md)付全部tame角色/整Shimura/Gross全权ordinary线，bad迫完整middle0、真实Φ(ζp)精度使far Ha^(p+2)。[完整far U_p](results/R1082-full-opposite-cusp-up-zero-with-original-incidence.md)nilpotent全p线与真Iwahori两old给U_pB=0；这些界仍容许非零边界模形式。
 
-[真两极与固定11箭](results/R1082-ramified-middle-poles-and-fixed-eleven-edge-transport.md)完整中间项=h(q_pβ−q_p n)+∂²_VH/(2n)，等于真ramified两极/det的整p差。n=11时(Y/p)J_p=J_11；137全136标签a↦−a、Gauss+，p框det11使先除p后的slash modp为1。全P的n=11r²只增真实偶长辅助路，原权全保。Gaussian genus只选半包，未给独立第二式。S稿db63/G稿6a7ced正在根核，不能提前按其全和非零。
+[真两极与固定11箭](results/R1082-ramified-middle-poles-and-fixed-eleven-edge-transport.md)完整中间项=h(q_pβ−q_p n)+∂²_VH/(2n)，等于真ramified两极/det的整p差。n=11时(Y/p)J_p=J_11；137全136标签a↦−a、Gauss+，p框det11使先除p后的slash modp为1。全P的n=11r²只增真实偶长辅助路，原权全保。Gaussian genus只选半包，未给独立第二式。[两固定Eisenstein框](results/R1082-two-fixed-eisenstein-frames-for-the-complete-middle-reader.md)用无共同特征线的u₀/u₁预选真flags、稳定子全运输与共同P；两chart的标量合为真Tr(Yu)数字且双Hessian保全。n11底层大p由11-adic范数奇偶排fallback，给固定Q√−3二次范数切片。未添独立周期；Gaussian合成G稿随后登记。
 
 [固定d8全重标](results/R1082-fixed-minus-two-complete-far-generator-change.md)只在同一真实tame scalar模块/完整136权：三old全Pic0，g_D系数至多损p、完整split torus内和为原P_L的unit倍；bad迫所有合规far首格相同，未证明共同值0。[双Cartan整返回](results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)真R=pI+J−BᵗB，去端点后R−p(p−1)/2=p(3−p)Π_g/2；(g_D−h₀)/p实际整格读非零socle，一p损失sharp。不是两个不同全局Pic之和。[实际scalar sharp探针](results/R1082-fixed-minus-two-physical-generator-change-attains-one-p.md)在固定U_L收缩真2-torus及全137 Gauss后，norm字符在原p边全+、Deligne给大p真返回边；一个真实pair orbit重标使mid Gram及g_D坐标精确损p。完整原周期变化阶=vλt−1。未付未收缩coarse frame同时实现，亦未给∞p。
 

@@ -188,3 +188,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：固定负二完整包中，实际 scalar 生成元变换达到恰一次 p 损失（2026-11-30）
 
 在真实 U_L scalar 实现中，固定 dyadic toric 线及全 137 Gauss 向量的 norm 条件令原 p 邻接的所有字符项取正值；固定水平 Ramanujan 界给充分大 p 的实际返回边。选择一个真实 ordered-pair 稳定子轨道重标，完整 old Gram 的中点项和 companion 坐标都精确有阶 −1，故原完整周期变化精确有阶 vλ(t_p)−1。这里已证明该 scalar 模型的可实现探针；未证明未收缩各 tame 分量上同一 coarse frame 的额外相容，也未产生所需的无穷素数。 [完整证明](results/R1082-fixed-minus-two-physical-generator-change-attains-one-p.md)。
+
+### R1082：完整中间读数的两套固定 Eisenstein 旗标（2026-11-30）
+
+在兼容的固定素数进程上，用 u₀=i+j+k 与 u₁=i−j−k 的无公共特征线性质，为输入之前的全部实际循环旗标选定两套 transverse 框。完整有限标记与测试一同运输后，同一投影使原 bad 蕴含两中间数组的必要消失。两套标量项合成有理 Tr(Yu) 的 Fermat 商，两实际 11 端点的 Hessian 项保持完整；底层 n=11 的范数奇偶排除退化方向，给出固定 Eisenstein 二次范数切片。没有从坐标变换获得额外独立周期或非零结论。 [完整证明](results/R1082-two-fixed-eisenstein-frames-for-the-complete-middle-reader.md)。
