@@ -1,6 +1,6 @@
 # 交接：新 reach/D≥.1 下的真实闭曲面求解
 
-**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。正式到R393，下一R394。root管H/open/log/results，代理管独有源/notes。持续至全部完成，不等用户续令。
+**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。正式到R394，下一R395。root管H/open/log/results，代理管独有源/notes。持续至全部完成，不等用户续令。
 
 完成标准：连通闭C²、C²连续且全时嵌入；固定有内H、diamH/D≥.2；完整像held/D≥.05、含反射δE>0；全时reach/D≥.1；同一完整g全部归一E/F/G全域全相≤1e−6；固定几何/度量/时间真实精化到容差；多真STL各<5MB。D为完整初像直径。作者11月30日把reach/D由.03提高至.1；所有原长臂/短臂输入只为中间结果，不再为它们开无止境微下降生产。
 
@@ -18,17 +18,13 @@ root真实32/12全XYZ在18f69b03材料图和同g下，接受9ac2be54→66d78272�
 
 root同旧g的整盘真实Cartesian XYZ先在7b6图接受3107→86fb两场，三网峰.04491162，之后方向无下降；eca图全方向LP受内存杀死，0接受。另一个完整新g设计在真实XYZ上已4接受至00b328aa，三网峰.04081680、held样点.17014；这是逐步设计g，不算原g精化，冻结后才有新固定问题。源和真实采样限制待下一记录。strong新mast已独立整几何，初g误差1/129；另探局部圆柱六包与小条H。short新真实夹持共g双端仅证明有限对，不把它当连续族；继续实际全相位问题。
 
+**[R394空间两准确袖](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)**：同一完整g三次直接父子严格改善，末全域U<.108，自己reach/D>.102384、held/D>.05114379、H/D>.20472、含反射δE/D>.00595。任意保纬线图误差>.012；对这个固定pulse实际终像，任意二维重标也>.000375（严格负K圆盘面积比较），必须改真肩像。恢复代理继续真正新XYZ与原R262。
+
 ## 2. 接近结束的旧记录与明确的R262恢复
 
-[R387](results/R387-three-actual-torus-steps-and-complete-strong-geometry.md)：37adc/181参考335e5471，真实6774→3步→bbf9/5b38e71f；49801216闭胞全过，U .0007348779761511275<父L .0007423466288284793，子L>.00066756917；自己旧r.115。run46374306877/job141698109880，receipt6f1136b8。偏移比较量取上界<.02554885<1，已勘正R381同字。
+R387/R388/R389已完整入results及前H，各真实严格下降和自己的旧r.115证保留，但都不满足新.1D。旧Q run46382825596/job141725779313仅收原终录，不重复。R369谱带同a3da七网末.000910775尚非完整连续证；35父/c218等原旧厚度输入不开新无止境微下降。
 
-[R388](results/R388-four-bd7f-position-steps-and-four-curvature-roots.md)：31b→bd7f四真实步，同g U .03040154867161014<父L .030425940287817005；4根146余叶已补574×8192，合7188480曲率胞全0。repair46389644506/job141748581281，receipt069b9b0f。仍旧r.115。
-
-[R389](results/R389-marked-real-position-and-continuous-descent.md)：固定56a9图，9b69真XYZ/coef267f50fd、c4b3底不变，4333568闭胞全过；U .030373009830567437<带图父L .030382984347769。run46386806598/job141739082763，receipt39c3dfa0。不可与bd7f恒等图交换身份。
-
-旧Q run46382825596/job141725779313只如实接收原已运行输出；R369谱带同a3da的8ec5→6d01→0680→2399→0801仅七网末.000910775，自己的连续证未完整。35父764d新workflow在新README门停止未推，不重开。c218、R382完整g、R384自由盘和所有旧来源都在前H，勿重生同一七输入或重跑已超时慢LP。
-
-原R262必须恢复真实原场与三网格：24 raw已逐SHA，G6真实18552跨度规范SHA9e52284f已匹配。冷H47628/47628列实重生，分离224MB LAPACK与观察避免旧OOM；宿主重置后再次恢复断点，原步及原观察继续。G12规范SHA568d2e7d全已匹配；原重生stage1/2因末位实际差异有独立SHA，stage2三真STL已生成，stage3前31Schur块已全完、逆组继续。R342曾生成不等于当前文件。recovery独管，不把它变成新.1解。
+原R262必须恢复真实原场与三网格：24 raw已逐SHA，G6真实18552跨度规范SHA9e52284f已匹配。冷H47628/47628列实重生，分离224MB LAPACK与观察避免旧OOM；宿主重置后再次恢复断点，原步及原观察继续。G12规范SHA568d2e7d全已匹配；原重生stage1/2因末位实际差异有独立SHA，stage2三真STL已生成，stage3前31Schur块已全完、逆组25/31已完且耐久保存，主机恢复从余6组继续。R342曾生成不等于当前文件。recovery独管，不把它变成新.1解。
 
 ## 3. 执行、权限与已读规则
 
@@ -36,7 +32,7 @@ root同旧g的整盘真实Cartesian XYZ先在7b6图接受3107→86fb两场，三
 
 最新根直接读的双partial/sparse clone+literal pull：**11:22:24 UTC public462f4d59695b09ec9f95647ed8b6d633188703ff，private2cd49ee5fb9619f0dc4dda3ece13c6109f3deb4f**；该轮两仓pull均正常退出，三README逐blob核不变；随后的第五次push遇远端同时更新的ref锁竞争退出。精确私QUEUE仍本会话进行中。下次最迟**12:22 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
-11:28 UTC执行环境不可用，根按§8仅通过集成保全小文本。最后失败push已上传的aa61a3f14801f3351f61663ab4e943bf55567b25对象仍可读，保留其历史为合并第二亲；首亲始终取新main且只快速前进。集成最新读取2026-11-30 11:35:17 UTC public 3a08cbfd2690e96dac4c3e27da2514514f0c2f1b、private 16f2b467ebeb8e414d7665a5d0c875bb87c45921，三规则blob不变、QUEUE本会话进行中；这不冒充literal pull。终端恢复后立即正常pull --rebase并复核。R394空间袖正式稿已完成待登记；R395新单外壁全相厚族完整证已入notes，16/32/64实际同g末采样.00298828，后继自己的全域证继续。
+11:28 UTC执行环境不可用，根按§8仅通过集成保全小文本。最后失败push已上传的aa61a3f14801f3351f61663ab4e943bf55567b25对象仍可读，保留其历史为合并第二亲；首亲始终取新main且只快速前进。集成最新读取2026-11-30 11:39:34 UTC public 61c24f586b8cdba17f9eb18ca099cc67cec51450、private b3197855fa1d662cd6cf3e0d61f106490880b1c0，三规则blob不变、QUEUE本会话进行中；这不冒充literal pull。终端恢复后立即正常pull --rebase并复核。R394空间袖已正式登记；R395新单外壁全相厚族完整证已入notes，16/32/64实际同g末采样.00298828，后继自己的全域证继续。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异；先pull再推，非快进立刻pull --rebase再推至成功。令牌只瞬时命令。H<10KB、md<100KB、topic<200MB，不写根LOG；§15可再生数组/mesh/完整证/Actions输出不入Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存回执已7ac1c25c删除。新代理遵§16。继续实际任务。
 

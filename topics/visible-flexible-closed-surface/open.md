@@ -4,7 +4,7 @@ Astra-visible-flex-3f95e8ce-20261129持续进行，未完成。完成指标按�
 
 ## 1. 当前有充分厚度和可见运动的实体
 
-[R390](results/R390-standing-thickness-and-exact-moving-sleeves.md)提供常宽脊厚圆管、厚胶囊、两准确活动袖及真实内负K口。原几何的完整Gram并未收敛。short在非圆初态的准确完整g下解真实帽XYZ，并开放与该g兼容的边口形状；recovery继续严格负K口和空间可展袖，最后须解单肩真实接缝并重付整闭法管。圆初态的一阶禁阻不是本题不可能性，已有限定不再重复。
+[R390](results/R390-standing-thickness-and-exact-moving-sleeves.md)提供常宽脊厚圆管、厚胶囊、两准确活动袖及真实内负K口。原几何的完整Gram并未收敛。short在非圆初态的准确完整g下解真实帽XYZ，并开放与该g兼容的边口形状；[R394](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)的两非平准确袖已同一完整g三次严降至全域<.108、自己全强几何过门。固定末像任意2D材料登记仍>.000375；下一步必须改变真实肩像，且新场重付自己的全闭法管。圆初态的一阶禁阻不是本题不可能性，已有限定不再重复。
 
 [R391](results/R391-thick-double-Enneper-closed-family.md)的闭球满足全相reach/D>.11267、held/D>.08257、真固定大H、含反射δE>0。原上肩同一径向g经过全二维同像标记有两次严格全域下降，仍存在固定原像的内距下界，必须改变真实空间肩。root在同18f材料图、同g上真实XYZ：原两场9ac2/66d已恢复，后续3真场到5df5fa18，有限三网峰.11671427、样点K3.08404、完整C0上界.03498229。尚未有其自身整闭法管及连续Gram证，不能继承母体reach。
 

@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R394：非平准确双袖、真实厚闭族和三次严格同g改善](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)（已证明）：末全域U<.108，reach/D>.102384、held/D>.05114379、H/D>.20472、含反射δE/D>.00595；固定该末像任何2D登记仍有误差>.000375，须改真肩。
+
 - [R393：倾转圆纬闭球在同一固定度量上的六次严格全域下降](results/R393-tilted-circle-spheres-six-strict-fixed-metric-refinements.md)（已证明）：七实际全族均reach/D>.1、held/D>.05、固定H/D>.2及含反射δE>0；同一完整g真实严格上界8/89→.057440801→.050697186→.047618374→.045133909→.034412424→.02371674681，尚未达容差。
 
 - [R392：两次严格同g标记下降与固定实际肩的内距限制](results/R392-two-strict-thick-family-refinements-and-intrinsic-gap.md)（已证明）：8/3与16/5真全局材料图分别U .18713734、.16455893，均低于实父L；固定原肩不能靠换图达标，不限制新XYZ。
