@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-e4c2051d-20261130；更新 2026-11-30 10:06:00 UTC。
+会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:11:02 UTC。
 **未达 README 完成标准；持续真正闭合，不等用户回复，不以阶段报告收尾。**
 [压缩前逐字H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/a7226bb0df838fe46d2d4add693d7b24cc3c280a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧域、数值球、单位、端口、mean、失败/lost/unknown及未付义务；本摘要不撤任何条件。open §1–8及各原proof仍有效。
 
 ## 执行、规则、授权
 
-已部分克隆。公开最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍不可用。根规8允许小文本GitHub接口，最新远端规则检查a7226bb0df838fe46d2d4add693d7b24cc3c280a，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每1790秒pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变化只读diff立即遵守。拒推即重取head重放循环，不force。
+已部分克隆。公开最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍不可用。根规8允许小文本GitHub接口，最新远端规则检查85b5be3b5ab7badc2a69aa81d6a6c579dff1ff4b，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每1790秒pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变化只读diff立即遵守。拒推即重取head重放循环，不force。
 私库最后本地pull7a07832a48d7e75ace2736e62503a247d5454519；09:20 API核a8d5fc086366f63533dd5b7c566d7ddec64b57f5，根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无变，QUEUE仍本会话/2026-11-30进行中（原认领55170193ecd37366867d3c54dd0566f38c55d5ff）。10:20前复试执行并核私库。令牌只临时CLI，未落盘。
 旧成功科学目标禁重；只准同字节carrier恢复/只读完整log。只入源/参数/run/SHA，不入可重算输出/artifact/release。topic<200000000B、H<10000B、open<30000B、MD<100000B。9:48完整树199949788B；已普通删4份pilot 676837B和两旧weight摘要119066B，全部原身份/false状态及历史链接保notes两份history，继续核余量。
 
@@ -35,7 +35,7 @@ R175/R183/R191原双末端、旧128真root、新192旧3040局部均全收；R183
 R200 mixed192 producer46383399073/1 job141727666083、reader46387338519/1全success：同共根4655正/3073负无reset，全865阵296962048B；canonical db562b7e…6368B主核。新W>.000016724476/S>.00013580074699；129–192两组<6.665e−18/.000359749205，真端腰<1.131960e−16/1.146100e−35；旧D差upper .000161341310317非lower。
 R210原true192 root46387338490/1双侧及reader46394675869/1 job141765538470全收65格、63个7×385×128顶点，6549B canonical14ca3cb6…主核。两组unscaled root upper<.001703590857/.000566738377仍不足8e−6；主费正ordinary dual非tent，源lower不作Schur lower。新七域partial/regular只读分费入口已发；commonδ与midpoint未拆，整径向及∞仍待。
 R177原unitdisk46375852718/1 job141703060017全收，canonical72d327ac…6058B；finite77.317404711/whole86.284148259 false，R187/R188换费45.302240630亦false。ASQ28原1.1994e259/false保。R187任意preJ8.553825；R199真physical≥12/24/40/64费4.451603/4.083652/4.030121/4.028063；R203真P97全支preJ4.394308。postJ/独立mean不混费。
-R188 high+∞<2.633882607；R206 P97强低tail换费<2.347571329。R209 sparse46391264819/1 job141753993565及reader46394332244/1 job141764366115全收：455655B科学流/18prefix/30组合，6324B canonical193e9562…主核。m64,d32有限<7.386493595744，R206后whole<9.734064924744仍false；危险列signed联合继续。R211新原输入joint high草稿待主核，不先授门。
+R188 high+∞<2.633882607；R206 P97强低tail换费<2.347571329。R209 sparse46391264819/1 job141753993565及reader46394332244/1 job141764366115全收：455655B科学流/18prefix/30组合，6324B canonical193e9562…主核。m64,d32有限<7.386493595744，R206后whole<9.734064924744仍false；危险列signed联合继续。R211原输入190/其余97:2^20/完整>2^20三正交域联合，真high+∞<1.151452957；与R209全local<8.537946552744仍false。完整93/123候选及2^34∞、单190真Q泄漏已主核；danger signed矩阵继续。
 原PRIMITIVE4656/4650及所有旧successful/lost/failed链保各proof和历史；所有source/mean/positive/nonlocal/∞必须同算子同解。
 
 ## 独立有限闭构造与下一工作

@@ -164,7 +164,7 @@ R200完整192同共根trial W>.000016724476/S>.00013580074699；原96even+32stab
 
 R195保持原94步/Nash/实际height，同selected真支hybrid cut<7.82e−8和Z<5.70e−10自动支付，仅body893A0+80A0φ+4500mean≤8e−4退出。R189真实非线性误差E<4.966e−9t/总weakroot<1.604e−8t；R202真四cut A0<5.82411e−10；R197全rmean<6.667889e−9；R207同physical角全∞+mean原dr-L² cap<5.17e−8。新1–12三组及15窗三角导/无限高尾正在收；t1、其余body、s>0和全负匹配仍待。R184/R186小三强值仅trial。
 
-R177完整unitdisk finite77.317404711/whole86.284148259 false；ASQ28原false保。R187全支preJ8.553825，R199下cut费、R203真P97全支4.394308已付；R188 high+∞2.633882607、R206强低tail换费2.347571329。R209 sparse原全输入18prefix/30组合已实收，finite<7.386493595744、R206后whole<9.734064924744仍false，危险列signed联合待；独立mean/postJ/positive/nonlocal/∞不可漏收。R194 turning额外1/6阶仅定性C，不能替数字门。
+R177完整unitdisk finite77.317404711/whole86.284148259 false；ASQ28原false保。R187全支preJ8.553825，R199下cut费、R203真P97全支4.394308已付；R188 high+∞2.633882607、R206强低tail换费2.347571329；R211原输入三域再收至1.151452957。R209 sparse原全输入18prefix/30组合已实收，finite<7.386493595744、R206后whole<9.734064924744、R211后<8.537946552744仍false，危险列signed联合待；独立mean/postJ/positive/nonlocal/∞不可漏收。R194 turning额外1/6阶仅定性C，不能替数字门。
 
 独立闭构造：R176/R198真finite-Sobolev单帽/镜像aux全系统含双mean/真实pole/唯一连续；aux incoming不是physical prescribed bank。R180只在两bank先匹配后消剩余腰mean；R201反射range Fix(UR)和s=(I+UR)s_o已付。R192/R196各真静参考reach/D、R193实际小ε四访gap、R204两真中性四轨及八访gap均已付；R208三O(ε²)控制同解再消物理odd腰16行，其他无限腰行/短支onto及全闭合未付。R205双同轴握窗的Hdiam/像集held仅条件于宏观闭模板，λ.5静参考D<2.4/reach>1/6不能转授。
 

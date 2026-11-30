@@ -99,3 +99,7 @@ root从reader原job141764366115完整log独立取6324B canonical，SHA193e95620c
 root自原reader job141765538470完整log取6549B canonical并核SHA14ca3cb6fba93a158474167683f0d415e3bd6c16b8835576d69efe65428c7016，核43项有理比较及所有负lower=0。全物理partial root/原dr/mean/primitive units保留；输出索引j384是角频4j1536。新readonly分费源逐行核同115987107B原流/SHA/33row链并回算原whole，分七区域，不伪造未储δ拆分。两README在a7226bb0df838fe46d2d4add693d7b24cc3c280a无变。
 
 H本次压缩前完整逐字见父a7226bb0df838fe46d2d4add693d7b24cc3c280a，所有原约束保留。
+
+### 2026-11-30 10:11:02 UTC — R211 原输入联合高费
+
+root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整ω/μ球及Machinπ；独立BigInt筛97..2^20全部与262128大块，93近候选唯一190例外、123大候选全部严格过新阈，原2^34无限尾保留。独立256bit向外根得两费.859975122919372/.276477833994001，总1.151452956913373<1.151452957。仅新阈算术，不重旧科学目标；两README在85b5be3b5ab7badc2a69aa81d6a6c579dff1ff4b无变。

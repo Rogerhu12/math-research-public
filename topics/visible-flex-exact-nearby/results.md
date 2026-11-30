@@ -301,3 +301,7 @@
 ### R210 — 新192共真根完整双侧后验
 
 [完整证明与原记录](results/R210-first-bilateral-true-root-residuals-of-the-mixed-192-trial.md)：33正/32负物理格、63个完整signed顶点packet、全128列8band和独立mean全实收，两group unscaled root上界<.001703590857/.000566738377，仍不足8e−6；主要收费在正ordinary dual，非tent。源lower不是Schur error lower；quarter-index和真实4j单位已明确，继续核partial/ordinary及共同δ依赖。
+
+### R211 — 原输入三域联合付两自然高带
+
+[完整证明](results/R211-three-original-input-windows-for-the-high-natural-bands.md)：完整原signed divisor整数筛给除190外g<.317，原>2^20加1/3权<.001505；保真实Q T_F位置、190 contour泄漏、完整wrong-sign/alpha。两自然高带加∞<1.151452957，合R209<8.537946552744仍false；不把natural截当physical支撑。
