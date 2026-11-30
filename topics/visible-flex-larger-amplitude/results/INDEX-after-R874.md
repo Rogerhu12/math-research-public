@@ -281,3 +281,5 @@
 - [R1133](results/R1133-the-physical-thin-cell-limit-its-spherical-half-turn-and-a-bounded-curvature-nonrigid-scan.md): 实际薄堆mixed/半转曲率障碍；真Frenet-binormal新scan固定正宽全三Gram精确、非刚末六jet，闭回程未付。
 
 - [R1131](results/R1131-the-actual-variable-Gram-periodic-adjoint-and-exact-range-on-the-macroscopic-torus.md): 真宏非圆Γ全变Gram/周期adjoint/exact range与独立位移period；mixed实阈约2.5e−8，未冒线性为闭柔。
+
+- [R1134](results/R1134-an-axially-descending-mount-contracts-every-pair-on-both-nonrigid-endcaps-and-has-whole-metric-error-below-point29.md): 真轴降/非刚帽全任材对弦兼容，厚宏几何/面积已付；同体full算子<.29，径/mixed仍欠。
