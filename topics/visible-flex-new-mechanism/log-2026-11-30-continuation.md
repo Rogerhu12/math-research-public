@@ -436,3 +436,9 @@ R940B S132实际run46410896763/job141821210549自然2接受事件（1空间+2图
 ## 2026-11-30 11:52:59 UTC｜R935两条完整周期Cauchy路线在真实新材料上推进
 
 实际母态为H5 run46408006661的16空间更新，固定g800ba02b…。新source adapter读真实R/R_y/R_yy/m/m_y、两端全部六迹，按原R937周期Frenet或Gauss–Codazzi实现计算；真轨迹差通过共同C²五次表接回上下硬领。两网/独立网三Gram、曲率、双序法球、缝与整像宏动均实际计算。原通用推进证明不重做，有限射击不授等距。[范围和具体实现](notes/2026-11-30-r935-advancing-two-periodic-circle-fields-on-the-retimed-material.md)。map383a2e39a1ba10e7b3c2b99775a01c2b00e6753b仅共用entry改为978fe5ebe01ea73665e09b4a79eb891c1e63da6e：保留原64胞fallback计费，H7复用真实已有预算，无重复科学核。新实际运行另记返回。
+
+## 2026-11-30 11:55:11 UTC｜R938中圈三步的真实返回与69列联合空间续算
+
+R938中圈57自然3工作/0全门（run46411120650，11候选/324方向，62642763362ns）的真实末态已接69列新场：两展宽冠顶、两侧各五个弯平面系数、同一真实正角钟及完整圈位置/两jet，81角/左右48径；投影或Frenet Cauchy只能控制圈上条件。每trial重求两端矩，两个全网、四相及两序完整目标面的宏观/内外球联合行均重读，阈值用D0而各内域直径用对应目标相；有限D不冒连续上界。末次根/表可能重算也明确入总实际费用。
+
+[实际57返回](notes/2026-11-30-r938-three-closed-endpoint-moment-steps-on-the-middle-lobe.md)，[新同一空间构造](results/R938-registered-middle-data-and-the-empty-witness-ball.md)。最终源码map129272718f65500c8643abafbbf35403f7ed1ee2；原69草案未运行，计费修正只把最后控制表读纳入原公共任务，无额外科学前置。

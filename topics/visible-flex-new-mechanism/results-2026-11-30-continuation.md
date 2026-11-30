@@ -247,3 +247,7 @@
 ### R935：两条完整周期圈的实际新材料应用
 
 [H7具体应用](notes/2026-11-30-r935-advancing-two-periodic-circle-fields-on-the-retimed-material.md)从同g真实16步恢复腰圈全六jet，以已有Frenet/GC推进与真实共同位置场闭合；这里登记的是新物理输入和求解，原通用理论不重复，连续全壳要求仍未完成。
+
+### R938：真实中圈数据、两弯平面与同一见证的目标法球
+
+[具体全圈构造](results/R938-registered-middle-data-and-the-empty-witness-ball.md)在固定半盘g上复用R921/R937的已刊工具，将69个真实空间参数接入完整两端矩及闭壳。有限正角钟的两导来自同一原函数；宏观与目标滚球条件使用共同见证和对应目标相的直径。原57的三工作步仍0全门。

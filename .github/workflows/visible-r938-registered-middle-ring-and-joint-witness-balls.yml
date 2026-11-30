@@ -1,0 +1,73 @@
+name: R938 registered middle curve and both sides of the moving-witness ball
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-registered-middle-ring-two-bending-planes-and-ordered-empty-balls-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  registered-physical-steps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-registered-middle-ring-two-bending-planes-and-ordered-empty-balls-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py
+            /topics/visible-flex-new-mechanism/scripts/r938_marked_half_disk_mesh_and_the_interior_ball_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_mesh_spatial_steps_with_interior_and_exterior_ball_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r938_embedded_half_disk_overhang_and_51_physical_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resume_the_half_disk_with_actual_hull_faces_and_local_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_unit_tangent_bridges_through_a_middle_angular_lobe.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_both_middle_lobe_endpoint_moments_on_the_whole_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_normalized_middle_curve_and_two_independent_meridian_bending_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_macro_ball_and_registered_middle_curve_steps.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the actual program and completed middle-ring state identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/runs/46411120650 > "$RUNNER_TEMP/r938-real-middle-parent.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15375200499 > "$RUNNER_TEMP/r938-real-middle-artifact.json"
+          python - <<'PY'
+          from pathlib import Path
+          import os,hashlib,json
+          f=Path('topics/visible-flex-new-mechanism/computations/request-r938-registered-middle-ring-two-bending-planes-and-ordered-empty-balls-20261130.json');s=json.loads(f.read_bytes())
+          assert hashlib.sha256(f.read_bytes()).hexdigest()=='f3f0480fc135506f9c03205ca314cd7c6e6f71a1c228d7caa06b8673a021adeb'
+          for k,v in s['source_sha256'].items():assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+          root=Path(os.environ['RUNNER_TEMP'])
+          r=json.loads((root/'r938-real-middle-parent.json').read_bytes());a=json.loads((root/'r938-real-middle-artifact.json').read_bytes())
+          assert r['id']==s['parent_run']==a['workflow_run']['id'] and r['head_sha']==s['parent_head'] and r['conclusion']=='success'
+          assert a['id']==s['parent_artifact'] and a['size_in_bytes']==14461 and a['digest']==s['parent_artifact_digest']
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46411120650
+          name: r938-middle-lobe-two-endpoint-moments-46411120650
+          path: actual-parent
+      - name: Normalize the physical middle curve and measure whole ordered target contacts
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_joint_macro_ball_and_registered_middle_curve_steps.py' 'topics/visible-flex-new-mechanism/computations/request-r938-registered-middle-ring-two-bending-planes-and-ordered-empty-balls-20261130.json' actual-parent/state.json registered-body
+      - name: Keep measured new states, all root domains and actual candidate outcomes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-registered-middle-and-two-whole-witness-orders-${{ github.run_id }}
+          path: registered-body/
+          if-no-files-found: warn
