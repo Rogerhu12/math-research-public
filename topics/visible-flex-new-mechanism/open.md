@@ -12,7 +12,7 @@
 
 ### R935：新0.1D静盘及长转弯完整物质
 
-[固定隆起与短turn完整排除](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)已给出原R926两静盘主半径<.21、固定弦使D/10≥.235的矛盾；该静片原样保留的R935/R937完整族全部不合新reach。即使改浅隆起，原5c34的解析短turn也被整圈法向/总曲率阻碍排；原96片binary表的精确弧长、正K和小D_s对应条件由新公开小核求，尚未返回前只作条件结论。
+[固定隆起与短turn完整排除](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)已给出原R926两静盘主半径<.21、固定弦使D/10≥.235的矛盾；该静片原样保留的R935/R937完整族全部不合新reach。即使改浅隆起，原5c34的解析短turn也被整圈法向/总曲率阻碍排；原96片binary表在run46393786757/job141762518455实际11/11全真，完整弧长、正K和小D_s等对应条件均已闭合，故原5c34即使更换浅帽仍被短turn排除。
 
 旧门的G43与F42自然结果见[真实回放](notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md)：G由C42接受1XYZ，三η .576584/.576584/.575033、曲率与球仍未过，1599135新调用；F五完整提案/0接受、保持C42，1632280新调用。两官方末态和费用已登记，不把旧3%门改称10%通过。
 
