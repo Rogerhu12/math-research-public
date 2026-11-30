@@ -115,7 +115,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 全t reach≥.1D、同一g全relative Gram≤1e−6、固定源参/全t的实际空间频率时间精化至原容差、多时刻整mesh仍未齐。此前本节和全部旧链逐字保[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/6f4bfc17a5a90dbf9c71e33655594f54a34ea7ac/topics/visible-flex-larger-amplitude/open.md)（29281B、Git `d07366f59d86c01285870aa4cad1696acc3fbeaf`、SHA256 `10f518caef4c9dec22ce17e37c353e6386822719c507c0fb0ee1f532c63ebbd7`）；§1–7原字保持，原results/notes/完整源参/真父/预算/唯一未知原位。所有局部/全域、有限jet/实宽、条件/已证边界继续按原稿，不重做登记结论。
 
-148/150/151均按自己原g执行完整18训练/9冻结/9refit和207相21整网；151实际run46468074047、三PID2751/2767/2772，stage00全五原GN接受且未用新bundle，尚无谱恢复改善结论。148 cap与其它两家初始target SHA差仍未知，150 signed PID未返责任保原note。134/136退出未知与141 source-only未启动不变。
+148/150/151均按自己原g执行原完整18训练/9冻结/9refit和207相21整网。151 run46468074047三PID2751/2767/2772；cap stage03六步全接受、首三bundle，stage04八步全接受其中五bundle，doubled g=.011389341895280361/II1.0426688347344204仍未达。148 cap初target SHA差仍未知；150 joint原note仍只有入口，signed PID未返，宿主in_progress不填其科学。134/136退出未知与141 source-only未启动继续。
 
 R1165原g、R1176有限g及R1191–1200的全部解析几何、全径/mixed/面积/两Gauss/帽距与实际数值界，保前完整open和[逐条索引](results/INDEX-after-R874.md)。R1193解析.141管/宏held与当前任fixed-g误差floor>.0008分清；R1197新152固定独立g，放开全非握和F0，包含实际全谱/双signed/位置norm模型。131前五条已刊，152全包尚未刊/未起；新有限节点envelope不冒连续管或全域metric，所有实际结论待完整返回。
 
