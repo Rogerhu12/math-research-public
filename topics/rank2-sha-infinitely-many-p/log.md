@@ -233,3 +233,6 @@
 
 - 2026-11-30 05:50:03 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表ray传递及Artin/短degree严界。根核含重复degree的整ray modulus、原Hodge scalar、p|h纤维、BP target SS范围及maximal i unit index；实读HK section5/Remark5.3，纠正原稿不存在的Th1.1标签，保全Weil/adelic分量及真实integral trace-lift限定。未给允许非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开f07e102c8e1b3596c0ebb4ce29c955ea598a3d13、私库79221500fc98ad8601ee3be1c750175057bc5245，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:50:02 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:51:35 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表原Hodge全SS迹比较。根核上J/下S_(p+2)准确线丛、真实Cartier/Serre residue配对、FL原4.4/5.3全广义块排除、canonical Fp²/KS系数及全q退化下β^p=−apα；ordinary范围保已列条件。全局允许diagonal trace可能恒零另审，不当已付非零。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开3f1ac29f8d5571c551da1567760bc6d7241d62c9、私库0a6e1b5cebbffd20ca04e8039fe81b2c5ec117a4，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:51:25 UTC；执行端均不可用，未执行成功。

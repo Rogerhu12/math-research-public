@@ -443,3 +443,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：完整标记ray传递及可提升Artin测试边界**：原全Hecke链和Hodge闭路权通过ray→Pic等重纤维传递，无类数分母；研究target可SS，maximal i保真实unit index。全adelic反伴随weight1乘积的实际整trace-lift全部E-old推送零，不扩称任意H不变量；短degree原d21支被q分裂排除。 [完整证明](results/R1084-marked-ray-transport-and-artin-boundaries.md)。
+
+
+**R1084：原Hodge边界到指定广义Hecke块的完整SS迹**：真L=ω⁻¹(−2D)和AF Fr*保上/下两层；S3,m=0在整个块成立，真实Cartier对偶和规范Fp²框给β^p=−apα。坏通常Sha迫(1−ap)倍的原完整SS迹零，SS时下层全消。未宣存在非零允许迹，单点/任意q双陪集/单Weil分量不可替。 [完整证明](results/R1084-native-hodge-one-full-supersingular-trace.md)。
