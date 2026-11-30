@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T10:58:01.624819+00:00在公共Actions临时partial sparse clone真实git pull --rebase至779d7e833cd7aee856cb4374a09fa5c13745e354；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T11:11:25.000320+00:00在公共Actions临时partial sparse clone真实git pull --rebase至17571efc8fdcf54486d8bbd3f6b22cd07550345b；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -12,13 +12,13 @@ root于2026-11-30T10:58:01.624819+00:00在公共Actions临时partial sparse clon
 
 完整既有结论、源参/预算、所有退出未知/未返及恢复责任见[完整历史H](https://github.com/Rogerhu12/math-research-public/blob/fe2979838c3deb340076e215a4f1f2ee4f027bbd/topics/visible-flex-larger-amplitude/HANDOFF.md)、[完整索引](results/INDEX-after-R874.md)及各原终态。历史H的既有更早H/open链接全部保留，不重做已登记结论。
 
-- **完整历史。** 全部旧解析/数值的原g、源参/预算、每个PID/未知退出/未返、真实pull记录与所有保护链逐字保[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/9b67f9db69da8ce0ef9dfac7694cbebdcfb28670/topics/visible-flex-larger-amplitude/HANDOFF.md)及各原results/notes，不重做。36拒删且37实用，46/48/49/旧R48、全部真输入/父/唯一状态保护。
+- **完整历史。** 全部旧解析/数值的原g、源参/预算、每个PID/退出未知/未返和所有实际pull逐字保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/edaa4db5d3d3576e2259bb293c7f3840a2ba9221/topics/visible-flex-larger-amplitude/HANDOFF.md)及其全部旧链、各原results/notes；36拒删且37实用，46/48/49/旧R48、真输入/父/唯一状态继续保护。
 
 
 
-- **解析主线。** 旧.03D输入全留中间限定，不作新达标。R1150旧R1148真lip排.1D；R1151厚双道及R1152真平行壳已各给全.1D几何，但同g完整误差仍未付；R1153给新双道一个真空间闭材料圈、全六jet及Gauss出生兼容，不能冒整肩。更早R1104–1148精确范围和真实余项全保本次前H与原稿。
+- **解析主线。** R1151厚双道和R1152真平行壳各有全.1D几何，完整1ppm未付。R1153–1157所有环/有限宽、误差、同g极限障碍的准确范围完整保原稿及本次前H；不能将局部带或未量化下降冒全肩、全闭体或收敛。
 
-- **容量保全。** 所有旧表示、源参/run/SHA/逆恢复证据完整保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/5b61c95f2fc1993b55f193c9be011e68830141fd/topics/visible-flex-larger-amplitude/HANDOFF.md)、原主件和checkpoint；科学源参/父/唯一结果不动。本次6个已结束Fejér发起行政旁本仅同字成员共享未动完整参数/binding，净47527B，复用已刊完整恢复器。109未刊R1158，不冒推送成功。
+- **容量保全。** 36已结束notes源对照以60个不可变整源/参/工作流标准unified_diff逐字恢复，完整原Git/SHA与命令原位保；含1477B读者净396468B，四个scripts父补丁排除，科学原件不动。旧所有组证据保本次前H/原主件/checkpoint。109因199977761+23822超200MB真实失败，[原记录](notes/2026-11-30-publication109-original-capacity-failure.json)保整log身份/真pull；完成稿逐条重刊。
 
 
 
@@ -52,10 +52,10 @@ root于2026-11-30T10:58:01.624819+00:00在公共Actions临时partial sparse clon
 - **142原三科学终态。** source735be5e0f282b9c422b814938237eea3eeeccd75/run46397415599/1，三PID2666/3537/2601各exit0；18+9+9全拟合失败，207相/21网仅初场，g最大.0172880672864。完整原数值、源参/argv/每相与整网/三原pull保[原终态](notes/2026-11-30-run142-three-original-thick-sphere-terminal-returns.json)。144是同g原预算的真后继。
 - **143实际原生产。** source90c13716b9d9222fb86383c2a5c08f17d86018f6/run46397440638/1，三job141774936835/7278/7481，PID3225/3851/4753。原18训练实际回调重复optimization键TypeError；冻结的初场非拟合成功，全部原18/9+9/207/21仍自然续完，science退出待读。[全部源参](computations/run143-r1152-moving-parallel-thick-spheres-complete-delivery.json)；同g全预算145只修回调，源参请求已普通main刊入。
 
-- **R1154有界曲率整圈。** 同R1151真实负K圈以有限N双驻波和真六回闭合，所有相位整2×2形算子<.91、真±1正常乘积；正宽c/(1+N)带上<.95，完整Gram误差≤C(1+N)d²。N一次固定；宽度和常数不冒整3.11肩或百万分之一收敛，继续付整个返回。
-- **R1155同g真中性轨。** 直接在同R1152整个F₀用真实ζ及单位速轨，全部相完整算子<.394但站>.38；两含角行精确、全材料欧弦不增，全reach≥.94、held>1.75、开握/δE同场。五图六jet源随稿；剩余径行要真实补，不把两行当全度量。
 
-- **R1157全宽极限约束。** 对同初g、共同正reach及全域误差趋零，真测地弦与法球给C1,1等距极限；整平面二次吹起证asymptotic站|V|≤√−K。R1154实中相P/8站|V|>.30而√−K<.0002，故排其这个固定宽度极限；不排单一有限N或定量1ppm，继续改真实非平面极限环。
+
+
+
 <!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull e25a9287a61a239f0caca0c79a3bdb691c863c85
 
 - **144实际科学。** source d548bc172f0c322adc9f49edb280539dcb1ad66c/run46402860968/1；alternating job141793545107/PID3276、distributed job141793545683/PID2780、travelling job141793545630/PID3789，10:45:17–31真起。仅scan四返修复，完整[源参预算](computations/run144-thick-dwell-spatial-spheres-delivery.json)，同g原18/9+9/207/21自然续，退出/终态未知。

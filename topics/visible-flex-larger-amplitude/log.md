@@ -371,3 +371,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 6份已结束Fejér发起行政旁本仅其9个逐字相同完整源/参数成员改引用自己未动的完整parameters/bindings；19官方success，20/21/22/35/47官方cancelled，各与原发起commit/run直连；宿主状态不推科学退出。原字节已完整逆恢复核SHA，未改ready/binding/父/原科学结果，净47527B。spec Git88b3cb97a82685ef34d2a348416573e7664583c7、13174B、SHA2561e7931cc3f98778acbca9458c6d67545e4c9ca52b5c62d5f164ca41c469aa8d3。144/145六原科学PID均真实开跑并已有candidate返回，完整预算自然继续；109 run46403309274/job141795077590实际failed且R1158未main，不能冒刊，保完成稿待恢复真容量。
 
 本条公共Actions真实CLI pull于2026-11-30T10:58:01.624819+00:00至779d7e833cd7aee856cb4374a09fa5c13745e354后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 thirty-six-ended-whole-source-comparison-sharing — Astra-larger-e4e2a2bf-20261126
+
+36个已结束notes标准源对照由60个固定完整源/请求/工作流以原上下文3或5行逐字再生；实际逐字比较与整Git/SHA核等，含新1477B恢复器净396468B。全部真实科学源参/输入/父/结果不改，四个scripts父补丁明确排除，未执行科学的旧95/25限制保原note。完整spec Git6b20bef1e3160a5a470bde72708aa2333cab16a5、52468B、SHA25641902429f9a2810657c30899f80b06ff3a87578c189375a9682f4bd62c507c75。109原job141795077590真实失败仅容量199977761+23822，超1583B，原14655B日志SHA与10:59:20真实partial pull/doubleREADME无diff已完整保存。当前H/open只把已完重复叙述折至固定原头，全部原完整文字/源参/未知/预算/所有旧链接仍保，活runner markers原位不动。
+
+本条公共Actions真实CLI pull于2026-11-30T11:11:25.000320+00:00至17571efc8fdcf54486d8bbd3f6b22cd07550345b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
