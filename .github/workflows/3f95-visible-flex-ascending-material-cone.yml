@@ -1,4 +1,4 @@
-name: 3f95 solve both missed crown spans and enclose the same-image angular chart
+name: 3f95 solve the complete crown position Jacobian and test normalized angular length
 on:
   push:
     branches: [main]
@@ -113,7 +113,7 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_r262_ascending_selected_32.py" --scripts "$S" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --out "$RUNNER_TEMP/direct-local"
-      - name: Restore 6f55 and solve on both missed spans with a genuine tenth material grid and an 8.64 numerical guard
+      - name: Replay the selected physical parent and solve its complete 3150-dimensional position Jacobian
         shell: bash
         id: released
         run: |
@@ -166,9 +166,13 @@ jobs:
                "--out",r/"guarded64","--guarded-recipe",guarded,"--append-recipe",append,"--append-sha",req["append_sha256"],"--latitude-cone","--latitude-recipe",latitude,"--latitude-sha",req["latitude_sha256"],"--tangent-majorant","--material-hotspots","--bracket-wall",
                "--absolute-peak",req["absolute_policy"],"--steps",0]
           subprocess.run(list(map(str,cmd)),check=True)
-          subprocess.run(list(map(str,[sys.executable,"-u",s/"3f95_r262_ascending_exchanged_peak.py",
-                         "--manifest",r/"g07fine/manifest.json","--warm",r/"crown-selected/fixed",
-                         "--work",r/"guarded64","--released",r/"released64","--steps",req["steps"]])),check=True)
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_exchanged_peak.py",
+               "--manifest",r/"g07fine/manifest.json","--warm",r/"crown-selected/fixed",
+               "--work",r/"guarded64","--released",r/"released64","--steps",req["steps"],"--sparse-physical"]
+          if req.get("exchange_recipe"):
+              if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",req["exchange_recipe"]):raise ValueError("Bad true ten-grid controls path")
+              cmd.extend(["--recipe",s.parent/"notes"/req["exchange_recipe"],"--recipe-sha",req["exchange_sha"]])
+          subprocess.run(list(map(str,cmd)),check=True)
           p=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=p["history"][-1]
           if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=req["guarded_steps"] or
               p["history"][req["guarded_steps"]]["field"]!=req["marked_parent"] or p["history"][req["guarded_steps"]]["coefficient"]!=req["marked_coefficient"] or
@@ -195,8 +199,8 @@ jobs:
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           p=r/"guarded64";data=json.loads((p/"guarded-result.json").read_bytes())
           req=json.loads((r/"ascending-nested-request.json").read_bytes())
-          fixed=pathlib.Path(data["base_path"]);old=data["history"][req["guarded_steps"]];cur=data["history"][-1]
-          if (old["field"],old["coefficient"])!=(req["marked_parent"],req["marked_coefficient"]):
+          fixed=pathlib.Path(data["base_path"]);old=data["history"][data["exchanged_comparison_step"]];cur=data["history"][-1]
+          if (old["field"],old["coefficient"])!=(req["exchange_parent"],req["exchange_coefficient"]):
               raise ValueError("The real parent of this absolute objective was not restored")
           if data["new_steps"]==0:
               print(json.dumps(dict(stage="no_new_guarded_child",field=old["field"],coefficient=old["coefficient"])))
@@ -213,7 +217,9 @@ jobs:
                "--allow-recomputed-child","--out",r/"released-whole.json"]
           for v in old["observations"]+old["tail_observations"]+cur["observations"]+cur["tail_observations"]+[old["dense_latitudes"],cur["dense_latitudes"]]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
           for v in data["parent_peak_proposals"]["radial_proposals"]:cmd.extend(["--parent-probe-t",v])
-          if "exchange_latitudes" in cur:cmd.extend(["--parent-probe-t",cur["exchange_latitudes"]["gram_at"][0]])
+          for z in (old,cur):
+              if "exchange_latitudes" in z:cmd.extend(["--parent-probe-t",z["exchange_latitudes"]["gram_at"][0]])
+          for v in req.get("additional_parent_radials",[]):cmd.extend(["--parent-probe-t",v])
           for v in (15/16,121/128,61/64,31/32,63/64,1.):cmd.extend(["--parent-probe-t",v,"--compare-latitude",v])
           subprocess.run(list(map(str,cmd)),check=True)
           PY
@@ -232,7 +238,7 @@ jobs:
           def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
           certificate=r/"released-whole.json"
           report=json.loads(certificate.read_bytes()) if certificate.is_file() else {}
-          fresh=(report.get("strict_against_actual_nested_parent") and report.get("field")==last["field"] and report["summary"]["failed"]==0)
+          fresh=(report.get("strict_against_actual_nested_parent") and report.get("field")==last["field"] and report["summary"]["failed"]==0 and report["summary"]["geometry_failed"]==0)
           if fresh:
               row=last;receipt=sha(certificate)
           else:
@@ -258,7 +264,7 @@ jobs:
           if sha(base)!=d["base"] or sha(field)!=row["field"]:raise ValueError("Missing physical chart input")
           def run(args):subprocess.run([str(v) for v in args],check=True)
           run([sys.executable,"-u",s/"3f95_r262_ascending_angular_chart.py","--manifest",r/"g07fine/manifest.json",
-               "--warm",r/"crown-selected/fixed","--work",w,"--out",out,"--steps",10,"--physical",row["field"],"--coefficient",row["coefficient"]])
+               "--warm",r/"crown-selected/fixed","--work",w,"--out",out,"--steps",10,"--normalized-length","--exchange-grid","--physical",row["field"],"--coefficient",row["coefficient"]])
           chart=json.loads(out.with_suffix(".json").read_bytes())
           if chart["chart_sha"]!=sha(out) or chart["physical"]!=row["field"]:raise ValueError("The selected physical chart changed")
           if not chart["steps"]:
@@ -266,9 +272,10 @@ jobs:
           cmd=[sys.executable,"-u",s/"3f95_r262_ascending_angular_certificate.py","--manifest",r/"g07fine/manifest.json",
                "--field",field,"--base",base,"--physical-receipt",certificate,"--receipt-sha",receipt,
                "--chart",out,"--chart-sha",chart["chart_sha"],"--frame",r/"crown-frame-4096.json",
-               "--reference-frame",r/"crown-frame-181.json","--max-depth",14,"--out",r/"angular-whole.json"]
+               "--reference-frame",r/"crown-frame-181.json","--max-depth",14,"--measure-circumference","--out",r/"angular-whole.json"]
           if not chart["steps"]:cmd.append("--points-only")
           for v in row["observations"]+row["tail_observations"]+[row["dense_latitudes"]]:
               cmd.extend(["--parent-probe-t",v["gram_at"][0]])
+          for v in req.get("additional_parent_radials",[]):cmd.extend(["--parent-probe-t",v])
           run(cmd)
           PY
