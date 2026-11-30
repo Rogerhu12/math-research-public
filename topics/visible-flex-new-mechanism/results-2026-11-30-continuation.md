@@ -185,3 +185,5 @@
 [完整应用证明](results/R938-a-retained-planar-latitude-too-long-for-every-angular-registration.md)以真实128边有向弦多边形证明水平周长/目标周长>53/50，从而排除保持此材料纬线平面像的所有正角度配准和高度。新空间位移会改变其输入，不能继承该排除。
 
 - [R938整首桥正高度归一化与精确角度量](results/R938-vertical-length-normalization-and-a-regular-entire-first-bridge.md)：在明确全径圈长余量条件下，构造保真硬端、水平嵌入且角Gram精确为原D²的完整首桥；余量的真实公开区间任务另行返回，其余两Gram、reach与整像宏观仍未解。
+
+- [R938同一两缓冲度量上的完整首桥精确角等距](results/R938-a-complete-angular-isometric-first-bridge-for-the-measured-two-buffer-metric.md)：实际全径334次区间访问付清正圈长容量和第二高度模式下界；唯一正高度根与正弧长角标给全桥G=D²、嵌入及两端硬领六迹。E/F、整壳reach与宏观继续。
