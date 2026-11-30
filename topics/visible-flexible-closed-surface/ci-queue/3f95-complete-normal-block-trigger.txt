@@ -1,0 +1,4 @@
+Actual complete physical metric preconditioner comparison.
+All original training points and complete Jacobian remain. Exact time/angular/Cartesian blocks for each meridian control are compared against the original normal action on three literal blocks. Then both original diagonal CG and block-preconditioned CG run for up to 360 iterations at relative tolerance 2e-9.
+The field is the actual six-chart original cooriented13b with a specified nonzero Cartesian correction. No continuous proof is asserted by this experiment.
+2026-11-30 22:51:39 UTC
