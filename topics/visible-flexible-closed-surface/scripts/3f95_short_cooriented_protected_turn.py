@@ -32,17 +32,24 @@ def grip_conditioned_data():
         ('wd,xd=self.native(t)[1:]','wd,xd,native_turn=native_arrays_fn(self,t)'),
         ('vb,vyb=N.turning(self,t)', '''vb,vxb,vxxb,vyb=native_turn
         ih=self.ordered+np.searchsorted(self.knots,self.seed.H_CENTER)
-        vh=vb[:,[ih]]
-        vb=vb-vh*self.kh
-        vxb=vxb-vxb[:,[ih]]*self.kh
-        vxxb=vxxb-vxxb[:,[ih]]*self.kh
-        vyb=vyb-vh*self.khy
-        angle_goal=1.003*self.seed.THETA*np.cos(t)
-        base=self.a[:,None]*angle_goal*self.kh
-        basex=self.ap[:,None]*angle_goal*self.kh
-        basexx=self.app[:,None]*angle_goal*self.kh
-        basey=self.a[:,None]*angle_goal*self.khy'''),
+        vh,vhx,vhxx=vb[:,[ih]],vxb[:,[ih]],vxxb[:,[ih]]
+        central=vb-vh+np.cos(t)
+        bc=central*self.kh;bcx=(vxb-vhx)*self.kh;bcxx=(vxxb-vhxx)*self.kh
+        theta=self.seed.THETA;a0=self.a[:,None];pa=self.ap[:,None];da=self.app[:,None]
+        base=theta*a0*bc
+        basex=theta*(pa*bc+a0*bcx)
+        basexx=theta*(da*bc+2*pa*bcx+a0*bcxx)
+        basey=theta*a0*(vyb*self.kh+central*self.khy)
+        vyb=(1-self.kh)*vyb-vb*self.khy
+        vb=(1-self.kh)*vb
+        vxb=(1-self.kh)*vxb
+        vxxb=(1-self.kh)*vxxb'''),
         ('vx=a(1,1,self.turn);vxx=a(1,2,self.turn)','vx=vxb+a(1,1,self.turn);vxx=vxxb+a(1,2,self.turn)'),
+        ('for j in range(12):','for j in range(25):'),
+        ('dz=np.linalg.solve(mat,rr);z0-=dz', '''dz=np.linalg.solve(mat,rr)
+                step=1.
+                while step>1/128 and np.linalg.norm(residual(z0-step*dz)[0])>=np.linalg.norm(rr):step/=2
+                z0-=step*dz'''),
         ('p=ai*(z0[0]*vi+z0[1]*hi)','p=base[i,:k]+ai*(z0[0]*vi+z0[1]*hi)'),
         ('psi=lam*v+chi*h','psi=base+lam*v+chi*h'),
         ('part=lam*vx','part=basex+lam*vx'),
@@ -150,7 +157,12 @@ def fit(n):
         d=C.W.P.exchange(a,j);del a,j
         qualified=[]
         for scale in (1.,.5,.25,.125,.0625):
-            c=co+scale*d;v=obs(c);supp=end_support(seed,c)
+            c=co+scale*d
+            try:
+                v=obs(c);supp=end_support(seed,c)
+            except (ArithmeticError,np.linalg.LinAlgError) as exc:
+                print(json.dumps(dict(stage='protected_trial_unclosed',step=i,scale=scale,reason=str(exc))),flush=True)
+                continue
             print(json.dumps(dict(stage='protected_trial',step=i,scale=scale,obs=v,held=supp['held_support'])),flush=True)
             if all(z['peak']<p['peak']-1e-13 and z['K']<9.03 and z['G']<2e-12 for z,p in zip(v,old)) and supp['held_support']>.055288557:
                 qualified.append((max(z['peak'] for z in v),scale,v,c))
