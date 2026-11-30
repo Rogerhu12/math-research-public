@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: 3f95-visible-flex-toroidal-marked-smoke
+  group: 3f95-actual-waist-full-shapes
   cancel-in-progress: false
 jobs:
   port:
@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
           mkdir "$RUNNER_TEMP/r395"
-          git archive 101234376dda69a43c31e42e3c34f83ea4c281d5 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive db596a625c9a56cf994e3cbf6152e75a9df1a774 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -73,7 +73,9 @@ jobs:
           eddcbc13c3335148bb78acae87a6082de3c83ace1b28829ad791411b3008c1b8  3f95_strong_waist_cooriented_full_seed.py
           7a262c8004f060b6fff130fb1821ecefc1aaa0873f2866cab4993a49f3ed737c  3f95_short_waist_exact_parallel_metric.py
           4a3f92bf73cccc29ad96820769eba49248b022e86726a2b5e38889547e1daf8e  3f95_short_waist_parallel_metric_refinement.py
-          ecd18e915ff90e5b7f0ac7021b10d97278342f3133ced179cd6731e696963ff8  3f95_short_waist_parallel_metric_cover.py
+          55f7bf4beeee3e02c4acb1195f63feeb90a92c22d9c9ad6c53b7a63483965e02  3f95_short_waist_sixfold_parallel_refinement.py
+          77cca5869322674c65703a7b8c003838b4e7a9ceba48dabfb7e4f00b78337808  3f95_short_waist_free_parallel_shapes.py
+          a35aad9d73a2bd62efa3c1d05bba12ac479ac7120767379c6f60bd73d394de38  3f95_short_waist_exact_parallel_meshes.py
           CHECK
           python -u 3f95_strong_waist_cooriented_full_seed.py
       - name: Evaluate all six actual jets, the original full metric, curvature and marked equator
@@ -84,20 +86,22 @@ jobs:
         run: |
           set -euo pipefail
           python -u "$S/3f95_short_waist_parallel_metric_refinement.py" "$RUNNER_TEMP/parallel14.npz" --spans 14 --steps 8 --rad 39 --angles 47
-      - name: Pay the parent witness and the final actual position on the full continuum
+      - name: Export the actual three closed meshes and check their oriented decimal facets
+        run: |
+          set -euo pipefail
+          field="$RUNNER_TEMP/parallel14.npz"
+          coefficient=$(python -c 'import hashlib,numpy as n,sys; print(hashlib.sha256(n.load(sys.argv[1])["c"].tobytes()).hexdigest())' "$field")
+          python -u "$S/3f95_short_waist_exact_parallel_meshes.py" "$field" "$RUNNER_TEMP/three-physical-frames" --expected "$coefficient"
+      - name: Add two sixfold physical channels on the actual preceding position
         run: |
           set -euo pipefail
           field="$RUNNER_TEMP/parallel14.npz"
           coefficient=$(python -c 'import hashlib,numpy as n,sys; print(hashlib.sha256(n.load(sys.argv[1])["c"].tobytes()).hexdigest())' "$field")
           if test "$coefficient" = 396261e43ff1bbf386623c465be99bc3566519ad2f346b830776fbdbc3a36cb0; then echo recovered_396261e4; else echo independent_actual_field="$coefficient"; fi
-          proof="$S/3f95_short_waist_parallel_metric_cover.py"
-          last="$RUNNER_TEMP/parallel-cover-0.json"
-          python -u "$proof" "$field" "$last" --expected "$coefficient" --rad 400 --angles 192 --goal .0148
-          for level in 1 2 3 4 5 6; do
-            if python -c 'import json,sys; sys.exit(not json.load(open(sys.argv[1]))["complete"])' "$last"; then break; fi
-            next="$RUNNER_TEMP/parallel-cover-$level.json"
-            n=$((192 * 2 ** level))
-            python -u "$proof" "$field" "$next" --expected "$coefficient" --rad 400 --angles "$n" --split 2 --prior "$last" --goal .0148
-            last="$next"
-          done
-          python -c 'import json,sys; v=json.load(open(sys.argv[1])); print("terminal",v["identity"]["coeff"],v["paid_mass"],len(v["pending"]),v["parent_point_lower"],v["paid"],flush=True); sys.exit(not v["complete"])' "$last"
+          python -u "$S/3f95_short_waist_sixfold_parallel_refinement.py" "$field" "$RUNNER_TEMP/sixfold.npz" --expected "$coefficient" --rad 37 --angles 47 --steps 8
+      - name: Add independent radial shape modes and ninefold physical motion
+        run: |
+          set -euo pipefail
+          field="$RUNNER_TEMP/sixfold.npz"
+          coefficient=$(python -c 'import hashlib,numpy as n,sys; print(hashlib.sha256(n.load(sys.argv[1])["c"].tobytes()).hexdigest())' "$field")
+          python -u "$S/3f95_short_waist_free_parallel_shapes.py" "$field" "$RUNNER_TEMP/full-shape.npz" --expected "$coefficient" --rad 41 --angles 51 --steps 10
