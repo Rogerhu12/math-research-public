@@ -13,6 +13,7 @@ import numpy as np
 
 HERE=Path(__file__).resolve().parent
 SOURCES={
+ "3f95_strong_99958_d1_controls":"fd507910ec0bd9f360a04804e04073772547ca07c8333a8fa9aab18bf98d922e",
  "3f95_strong_shortened_continuation":"a5df3a48c95115336abff3e671872957573ee33f63cdb853f42e77a7de202345",
  "3f95_strong_99958_sobolev_continuation":"c0a95ad6ea047c631994ae3978a13f0068307e3fd3646a0976e43f5ba5474cfc",
  "3f95_strong_original_collar_receipt":"eba5dad143e8001383c80f9bd25e1556eca1d1a3142c7d9e70eab6a7fc20307e",
@@ -174,8 +175,25 @@ def main(o):
     T=trace(o.original_job)
     short=load("3f95_strong_shortened_continuation");S=load("3f95_strong_99958_sobolev_continuation")
     load("3f95_strong_original_collar_receipt").install(S,o.log)
+    # This authenticated job includes the earlier 641-dimensional d1 response.
+    # Its full controls stay in the temporary Actions log.  The adapter checks
+    # the six regenerated source files, direction tensor and both final SHAs.
+    decisions=load("3f95_strong_99958_d1_controls")
+    d1=decisions.get_record(o.original_job)
+    if (d1["adapter"]!=digest(decisions.__file__) or d1["mode"] not in ("record","replay") or
+        d1["basis"]["total"]!=641 or d1["control"]["count"]!=d1["basis"]["total"]):
+        raise ValueError("Unexpected historic d1 recorded solver or decision space")
+    decisions.decode(d1["control"],d1["basis"]["total"])
     old=short.module
-    short.module=lambda name:(S if name=="3f95_strong_99958_sobolev_continuation" else old(name))
+    def replay_ancestor(name):
+        if name=="3f95_strong_99958_sobolev_continuation":return S
+        if name=="3f95_strong_99958_d1_controls":
+            def response(solver,current):
+                if current is not None:raise ValueError("Conflicting original ancestor records")
+                return decisions.attach(solver,d1)
+            return NS(attach=response)
+        return old(name)
+    short.module=replay_ancestor
     o.work.mkdir(parents=True,exist_ok=False)
     first=o.work/"regenerated-base.json"
     short.restore(NS(log=o.log,receipt=o.receipt,frame_source=o.frame_source,legacy_source=o.legacy_source,
