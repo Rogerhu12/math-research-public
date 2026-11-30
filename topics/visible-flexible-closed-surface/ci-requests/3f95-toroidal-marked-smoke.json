@@ -1,9 +1,8 @@
 {
-  "source": "101234376dda69a43c31e42e3c34f83ea4c281d5",
-  "workflow": "737d13a71f6b06bd6516648c9f68c20471ccbfad",
-  "previous_run": 46531474091,
-  "previous_failure": "H.one opposite zero must have three coordinates; prior kernel stopped before any certified cell",
-  "target": "R395-original-angular-mean-and-original-inner-marks",
-  "task": "Compute the actual parent point and all final moving cells with untampered normal, diameter and material tests",
-  "request_utc": "2026-11-30 22:57:19 UTC"
+  "case": "export-free-parallel-shapes",
+  "source": "db596a625c9a56cf994e3cbf6152e75a9df1a774",
+  "workflow": "7765b7270adfbe0bb5ed42752f613b99eace70fc",
+  "parent": "actual original R395 fixed metric, 14/3 then 14/6 from this run",
+  "steps": 10,
+  "artifacts": false
 }
