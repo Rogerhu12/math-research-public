@@ -78,8 +78,8 @@ def restoring_namespace(repo,head,spec,p):
     try:
         for dep in spec.get("decoder_dependencies",[]):
             name=PurePosixPath(dep["path"]).stem
-            if name!="restore_guide_rows" or name in saved:
-                raise ValueError("only the immutable independent base decoder may be imported")
+            if name not in ("restore_guide_rows","restore_recursive_result_tables") or name in saved:
+                raise ValueError("only the immutable lexical and recursive base decoders may be imported")
             if p.file_at(repo,head,dep["path"])!=dep["git_blob_sha"]:
                 raise ValueError("current immutable base decoder identity differs")
             module=types.ModuleType(name)
@@ -106,6 +106,9 @@ def install_guide_rows(repo,item,head,when,p):
     baseline=json.loads(p.source(spec["baseline"]))
     rows,scopes,pools=complete_identities(table,baseline)
     recursive="exact_json_pointers" in table["columns"]
+    keyed=spec.get("member_kind")=="keyed-measurement"
+    if keyed and not recursive:
+        raise ValueError("explicit keyed member pointers absent")
     if len(rows)!=spec["expected_count"] or sum(r[1]-r[4] for r in rows)!=spec["expected_gross_bytes"]:
         raise ValueError("complete original and columnar table group differs")
     if len({r[0] for r in rows})!=len(rows):
@@ -184,11 +187,13 @@ def install_guide_rows(repo,item,head,when,p):
             for pointer in scopes[path]:
                 original_member=json_pointer(original,pointer)
                 encoded=json_pointer(document,pointer)
-                if type(original_member) is not list or not original_member:
+                if type(original_member) is not (dict if keyed else list) or not original_member:
                     raise ValueError("original named member is not a complete scientific table")
                 count=len(original_member)
-                if encoded["schema"]!="recursive-row-columns-v3" or encoded["count"]!=count:
-                    raise ValueError("complete recursive row scope differs")
+                actual_count=len(encoded["row_keys"]) if keyed else encoded["count"]
+                expected_schema="keyed-measurement-columns-v4" if keyed else "recursive-row-columns-v3"
+                if encoded["schema"]!=expected_schema or actual_count!=count:
+                    raise ValueError("complete recursive or keyed row scope differs")
                 counts.append(count)
             if sum(counts)!=phases:
                 raise ValueError("all original recursive rows differ from the complete census")
@@ -201,7 +206,7 @@ def install_guide_rows(repo,item,head,when,p):
             if named and len(document["fitted"]["shared_scalar_tokens"])!=pools[path]:
                 raise ValueError("complete scalar pool differs")
         restored.append([path,oldgit,oldsha,oldsize,newgit,newsha,newsize,phases])
-    report=dict(schema="complete-scientific-row-columns-actual-restoration-v3" if recursive else "complete-scientific-row-columns-actual-restoration-v2",
+    report=dict(schema="complete-scientific-row-columns-actual-restoration-v4" if keyed else ("complete-scientific-row-columns-actual-restoration-v3" if recursive else "complete-scientific-row-columns-actual-restoration-v2"),
         actual_pull_head=head,actual_pull_utc=when,baseline=spec["baseline"],identities=spec["table"],
         decoder=decoder,decoder_dependencies=spec.get("decoder_dependencies",[]),count=len(restored),original_bytes=sum(r[3] for r in restored),
         columnar_bytes=sum(r[6] for r in restored),complete_original_rows=sum(r[7] for r in restored),
