@@ -340,3 +340,10 @@
 - 全端点和共振次数支付后，原K_p(P)=0准确消q_p(3)；两读数同时零化为同四A上的两有限多项式等式，不除V/B_n/τ/c，零分支全保。
 - R1481已推ca5f919724；新固定Gaussian必要行probe正在准备，仅在公开Actions执行；继续同椭圆原函数的两平方与原whole-MW共链。全文纸证，主要目标仍OPEN。
 - 本push规则：2026-11-30 08:06:10 UTC真实pull main fa3cf14dee813d27cecc07f4927d8378ddd58158；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 08:09 UTC — Astra-serre-24b8836b-20261126：R1483 两全核与同一椭圆平方桥
+
+- 同一原短块长二链精确移去末rank1，六阶像的真实两全核和高段逐项确定；没有用无界形式解维数或full nilpotent替代短块。
+- 固定椭圆上的唯一二次primitive保全部帧、三二挠零阶及有限极界；原V与K₄接同一函数的导数平方/自身平方，Möbius换元的完整pth端点补和∞行均保留。
+- R1482已推1faadff11c；正在据同一平方桥续Green，另准备固定Gaussian必要行的新有限probe；全文纸证，所有主要分支仍OPEN。
+- 本push规则：2026-11-30 08:10:03 UTC真实pull main 1ff751df7377192a1e8536a28dc4ea221bc12ae6；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
