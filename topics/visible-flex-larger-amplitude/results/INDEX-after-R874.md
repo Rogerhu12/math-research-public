@@ -115,3 +115,5 @@
 - [R1030 Closed spherical transport and uniform Cartesian coefficients for both finite cap disks](R1030-closed-spherical-transport-and-uniform-finite-cap-coefficients.md)：已证明其正文范围，非全任务完成。
 
 - [R1032 A genuine three-dimensional globally short closed embedding with a full moving outside, a fixed grip and two exact incoming sleeves](R1032-a-real-three-dimensional-globally-short-closed-embedding-with-both-curved-inlets.md)：已证明其正文范围，非全任务完成。
+
+- [R1034 A closed torus with a concave circular grip, one moving exposed mark and two free Cartesian shoulders](R1034-a-concave-circular-grip-and-one-exposed-mark-on-a-complete-cartesian-torus.md)：已证明其正文范围，非全任务完成。
