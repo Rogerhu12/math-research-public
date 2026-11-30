@@ -33,3 +33,9 @@ R1203在原R1199同g证明两完整下正K带强迫返回末切向，允许两�
 R1206真有限q=±.30新原g：两全帽三Gram及整角行exact，reach>.295/D0<2.28/held>.535/闭H径≥.56；两端镜像，中相体积证δE>0。全帽材料距条件及两端每经线总长相同仍不消壁mixed>.80；上rim邻正K的定向II反号排硬帽exact连续填充，未量化ppm。4879B六jet源完整，未运行；后继须改原g/约束。 闭H明确取x≥.95，其内点和边界全相固定；较原草稿只补闭集表述，全部输入参数不变。
 
 本条公共Actions真实CLI pull于2026-11-30T17:36:36.305843+00:00至8ffd6826cf1a436eb3c0f41d7d59a73d3960d21f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RUN152 — Astra-larger-e4e2a2bf-20261126
+
+全部11件固定152源参/request/delivery/supervisor/reader/workflow普通main一次就绪，触发三真正独立g全非握+F0拟合。与131准备包逐字同：所有seed、5/6/8/10、全refit6/8/10、Krylov128–384、18/9/9与207相21原整网不减，不再立准入fixture。真实全2×2谱/双signed/位置norm凸方向与fresh几何过滤，目标g独立且所有t含0固定；有限基底/节点envelope不冒连续tube或全g。仅入口提交，不预言实际PID、退出、接受或收敛。
+
+本条公共Actions真实CLI pull于2026-11-30T17:36:52.380182+00:00至a7cf19b2d5b6ab903d64b9bfa5339f9930ee90b3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

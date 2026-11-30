@@ -117,7 +117,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 148/150/151均按自己原g执行原完整18训练/9冻结/9refit和207相21整网。151 run46468074047三PID2751/2767/2772；cap stage03六步全接受、首三bundle，stage04八步全接受其中五bundle，doubled g=.011389341895280361/II1.0426688347344204仍未达。148 cap初target SHA差仍未知；150 joint原note仍只有入口，signed PID未返，宿主in_progress不填其科学。134/136退出未知与141 source-only未启动继续。
 
-R1165原g、R1176有限g及R1191–1200的全部解析几何、全径/mixed/面积/两Gauss/帽距与实际数值界，保前完整open和[逐条索引](results/INDEX-after-R874.md)。R1193解析.141管/宏held与当前任fixed-g误差floor>.0008分清；R1197新152固定独立g，放开全非握和F0，包含实际全谱/双signed/位置norm模型。131前五条已刊，152全包尚未刊/未起；新有限节点envelope不冒连续管或全域metric，所有实际结论待完整返回。
+R1165原g、R1176有限g及R1191–1200的全部解析几何、全径/mixed/面积/两Gauss/帽距与实际数值界，保前完整open和[逐条索引](results/INDEX-after-R874.md)。R1193解析.141管/宏held与当前任fixed-g误差floor>.0008分清；R1197新152固定独立g，放开全非握和F0，包含实际全谱/双signed/位置norm模型。131前五条已刊；152完整新源/参数/控制入口现同次普通CLI刊入触发，真实run/PID另记；新有限节点envelope不冒连续管或全域metric，所有实际结论待完整返回。
 
 - R1199给同一闭场的两整准确moulding盘、单位横向速度闭返回及全.265管，D0<2.63/held≥.58/闭握>.616/E3；上帽R1193 g准确、下帽另一固定g准确，整壁角向仍>1.64且mixed未付。原转向符号和真返回主曲率分清，几何齐不冒全g。
 
