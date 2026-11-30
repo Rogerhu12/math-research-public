@@ -199,3 +199,5 @@
 - **R1078** [完整证明及其适用范围](R1078-a-rotating-positive-curvature-path-excludes-rigid-inner-sleeves-and-the-free-cuff-preserves-the-macroscopic-sphere.md)。
 
 - **R1079** [完整证明及其适用范围](R1079-positive-tolerance-horizontal-slice-width-and-all-broad-translation-clocks-force-an-incompatible-cap-chord.md)。
+
+- **R1080** [完整证明及其适用范围](R1080-one-sided-flat-cuff-uniqueness-and-nonplanar-isometric-rim-sectors.md)。
