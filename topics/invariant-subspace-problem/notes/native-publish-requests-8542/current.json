@@ -1,31 +1,43 @@
 {
-  "number": 3970,
-  "message": "ISP 3970: recover complete general unit211 N and mean through the true six-Gram inverse",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-unit211-general-N-mean-3970-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-unit211-general-N-mean-3970-8542.md",
+  "number": 3971,
+  "message": "ISP 3971: register complete true thirteen-source free-fourteen ninety-eight-column z14 first",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u-zero-free14-z14-first-3971-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u-zero-free14-z14-first-3971-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1闭，H5余五分拆从3+2继续；211/1⁴余线：[3970全Nmean](results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md)六真Gram逆/十三线性式与全余差已刊；3968u0真PN/98列z14输入静备。"
+      "- 外均值5：3969全4+1闭；3970一般R全Nmean已刊；H5余五分拆从3+2继续。3968u0七源→[3971全98列z14 FIRST](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)唯一120s/1GiB已登记待返，0预跑；全部13原回填后才认必要参数覆盖。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭。3965一般u0真free7/14与3968稀疏真PN全7源98列已刊；全QQ(n,β)固定z14新source c970160c/32976B/967行root完整静读，待input齐后唯一预算登记，尚0执行。3966一般R全16最高恢复后，[3970完整原N/mean](results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md)九个N坐标对六真Gram普通逆、完整三compat差、四活动mean极化（含双点一次）及EZ全部返原；九维二次乘法保整个H/全余式，化同χ的13线性式且九头单位组合消元不倒单头。真实nil Hessian付单位，但所有几何J/JN、六S、固定K/germ/尺度/位置仍需共同处理，一般e2未闭；双差七值/其它分拆继续。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3965真free14与3968真PN→[3971全部13原/7源/98列z14 FIRST](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)源码967行/32976B和input378行/16106B全静读0预跑；先全13 RAW/actualDEN与λ/J ordinary差商，再全7与98原商，最后固定QQ(n,β)字面z14，仅在全13末乘子/真实分母/共同内容完整返回后登记必要C(n,β)。仅剥旧ndRhz；不factor、不续fields、不换目标；120s/1GiB/外135唯一调用待实际。3970一般R全N/mean六真Gram逆、同χ13式和全JN/EZ已刊；所有原最高J/六S、固定K/germ/位置仍须共同处理，一般e2未闭。双差七值及其它分拆继续。"
     ]
   ],
-  "indexEntry": "- **完整纯原模型／一般R的全N、六真Gram逆与十三线性mean相容式** — [R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md](results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md)：九个N坐标给仅用旧d/b/c的六实际Gram普通左逆，三个线性compat与完整未取商误差精确；四个活动mean含双点真一次项皆为N极化，原五列左逆及EZ恢复全六mean。真正九维二次乘法保H双根和全除法余式，所有十一N/六mean等价于同χ的十三线性式与完整JN/EZ；九个χ头由λQ(Q)=1显式付款，保每个零头及同代表换图普通逆。nil Hessian的3AB det−2CΓ²=2ΓS2−2BS1²给新的真实几何单位；尚不排空一般e2，0数学执行。",
+  "indexEntry": "- **FIRST完整登记／一般u0十三真原值、七源十四基全九十八列与固定z14** — [2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)：source c970160c/32976B/967行、input9a378ceb/16106B/378行全静读，0导入/AST/试跑。全部真实RAW/actualDEN、λ/J有限差商先完成；4条monic规则全ordinary回3原定义，7源各14基倍先全形成，固定列序QQ(n,β)只尝试z14。全13原末乘子合并后actual-den/common-content清算，只剥ndRhz旧支持，未知参数零面留必要C(n,β)；无projection/factor/fields尾。唯一120s/1GiB/外135，结论严格依实际返回。",
   "logLines": [
-    "3970原稿172f563d38987051464985c6eb3dfd38e78c039f/20324B/568行，SHA256 af9121daf83d6ae44c4633603e7090ae31178db1bb16c7b9a7dbf3ebb7c87cd7；root全文手核九N坐标/六Gram逆/三余差、四mean、二次左逆/全余式、χ单位组合及Hessian。",
-    "root final a5be88d5ad766175a70d02ef6157b602a98308e7/21216B/591行，fetch逐字同；取读e335原mean§1–4后补一般导数权d的五列β→h→E普通逆、y=τw及EZ。补同代表ΔL的B−B′=ΔL JN、JN′=(1+mΔL)JN和平方零逆；0数学执行。",
-    "完整原十一N/六mean在真实固定K上等价于同χ十三线性式加全JN/EZ；九χ头普通单位组合不反未知单头，零a/半权、H二重、位置厚度与所有原最高J/六S均保。nil Hessian单位只在实际nil方向，不冒全三次判别式。",
-    "3969全4+1已推3b5cbd2e，rankH5余五分拆从3+2继续新原u0链；u0全14×98固定z14源全文967行已静读0预跑，等待完整input后唯一120s/1GiB调用，泛域失败尾不重放。"
+    "3971 source c970160c46e593774e381d441002518a8b4e449d，32976B/967行，SHA256 26d90d760877c9e91f043823209f007f31c981769ce6169bed8277d46ab51139；input9a378ceb4c45abd2d0225b5405239845c5771555，16106B/378行，SHA256 75a25a9f780eca42424484fb91f1c7f1c9aba8cdecc88a825951ecdff6742d2a。root全部静读0数学/导入/AST/试跑。",
+    "完整13 RAW/actualDEN先成，λ/J有限差商和稀疏6P/10N逐系数返回，7真源→4monic规则/3原定义→全部98列原普通商。固定完整列序消元完才尝试z14；没有目标1试探、选择子矩阵或旧冻结尾重放。",
+    "末端全13乘子合并才清actual NUM/DEN、共同内容、剥ndRhz旧支持，普通目标Uold C(n,β)两形式都实际返回才记必要cover；不投影、不分解、不追加参数域/目标/预算。资源失败只记真实checkpoint；实现修复按根12保原事实登记，不自造永久禁修门。",
+    "唯一调用 ISP-8542-20261130-three-neighbor-u0-seven-free14-z14-3971-first，内120s/1GiB/外135，全部定义/导入计入绝对时钟。3970全Nmean已推f7c959d8；新3+2基点零面完整纯稿交root核，后续研究并行继续。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md",
-      "blob": "a5be88d5ad766175a70d02ef6157b602a98308e7"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542.py",
+      "blob": "c970160c46e593774e381d441002518a8b4e449d",
+      "sha256": "26d90d760877c9e91f043823209f007f31c981769ce6169bed8277d46ab51139"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md",
+      "blob": "9a378ceb4c45abd2d0225b5405239845c5771555",
+      "sha256": "75a25a9f780eca42424484fb91f1c7f1c9aba8cdecc88a825951ecdff6742d2a"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542",
+    "invocation": "ISP-8542-20261130-three-neighbor-u0-seven-free14-z14-3971-first",
+    "sourceSha256": "26d90d760877c9e91f043823209f007f31c981769ce6169bed8277d46ab51139",
+    "inputSha256": "75a25a9f780eca42424484fb91f1c7f1c9aba8cdecc88a825951ecdff6742d2a"
+  }
 }
