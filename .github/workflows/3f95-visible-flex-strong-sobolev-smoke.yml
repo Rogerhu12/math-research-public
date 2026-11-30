@@ -1,4 +1,4 @@
-name: 3f95 actual increasing rotational tail with exact corrected mouth
+name: 3f95 actual noncircular latitude closure and full metric tail
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code 494627fda598b0a0844a2728cd910805ee6bc4b8 HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive fcdd8146cf691c514b44bf56afa0acdcb42931cb "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive dd9bc393c390826163ecfd9e755f90749bdc6922 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -66,10 +66,10 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
-          python -m py_compile "$S/3f95_strong_terminal_mean_position.py" "$S/3f95_strong_terminal_revolution.py"
-      - name: Construct and measure actual positive-meridian positions and the true two-jet cuff
+          python -m py_compile "$S/3f95_strong_terminal_mean_position.py" "$S/3f95_strong_terminal_revolution.py" "$S/3f95_strong_terminal_latitude_positions.py"
+      - name: Verify the latitude derivative and evaluate actual noncircular closed-ring positions
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_terminal_revolution.py" "$RUNNER_TEMP/positive-rev" \
+          python -u "$S/3f95_strong_terminal_latitude_positions.py" "$RUNNER_TEMP/noncircular-latitude" \
             --legacy-source "$RUNNER_TEMP/legacy_curvature.py"
