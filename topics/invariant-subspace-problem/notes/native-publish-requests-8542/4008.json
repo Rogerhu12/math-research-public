@@ -1,0 +1,32 @@
+{
+  "number": 4008,
+  "message": "ISP 4008: exclude the entire ramification eta-head zero face by all six physical recurrence rows",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-eta-head-zero-six-row-4008-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-eta-head-zero-six-row-4008-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3991全3+2 p0、4004 e2整HA闭；4005–4007 t0四面/原头；4008整η双头零面六行闭，4000真δsc/3998全27；3971尾冻结。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端闭。三邻u0分歧3994整E8/首一ω二次，3990三阶unit、3992邻θ尺度、3998全27/六mean/真γD、4000真δsc、4003两η头理想=(2b+Rα)已成。[4008整个η双头零面六原行普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md)用旧U*/C4完整误差给两个同点四重极式；保全部三实际邻点及无穷远，以支持G(1,s)=(s−ρ)^3和15子式伴随接原源。全部E8根经模3非零位置及零剩余三阶det/27≡2证明满秩；整8维固定有理CCᵀ伴随返原1，故仅准确分歧上f*与2b+Rα付unit、两η头理想1，单头仍可零。已交整个η位置商≤16及真D列ηunit两纯稿待核，尚未闭全分歧；3971尾冻结。4004固定K/e2整HA原闭（真jet→QH，完整四维7整node伴随），单HB/HC保真实x0入口、无活动余根/外部H重根、双差七值和其它分拆继续；未称一般211/ISP完成。"
+    ]
+  ],
+  "indexEntry": "- **完整原普通排除／三邻u0准确分歧的整个η双头零面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md)：以真实三邻共同三次支持完整作用两个同点四重极式，保六行十五子式和无穷远。全E8各特征零根由完整模3/零剩余三阶论证覆盖，整八维固定有理伴随给普通原1；因此仅准确分歧上两η头共同生成1，未支付任何单头或排空全分歧。",
+  "logLines": [
+    "4008 final93fe6a387adb735e051585434b3db5b84ea5bcf6/16467B/572拆行/SHA256 d8de05a2c6015523657230148a9b2339ddbf931f46857088ca2ec30126d2a580。root全文核原来源/K逆/六行/全常数返回，lit独核§6–8全部算术；旧793仅补明确Sym5逆将t误差返原齐次系数，0程序。",
+    "旧U*/C4直接给t4/t5的完整I+(f*)误差，不先倒ΘA；三个真实邻点支持G保原无穷远，字面G(1,s)=(s−ρ)^3。原K逆两完整极式向量形成6×4矩阵，15个adj都返同一六原值与旧支持单位。",
+    "模3所有x≠0满列秩（保x1例外）；全E8/5首一3整及L≡2保全部根。ρ余0时s=3u、ρ=3c且u/c余1，固定四行det/27≡1+c²=2，无根丢失。全部15子式在整八维代数生成1，以8×120列矩阵CCᵀ固定有理正det/adj定义普通证书。",
+    "完整E8/Rρ/帧逆/低jet差商逐层返原1，付准确分歧f*=−d(2b+Rα)/H*和两η头共同理想1；单头/全分歧/未知θ尺度仍保。整个η位置商与真D列η单位已交待核；既刊3988所有非零余式及3971冻结尾状态不变。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md",
+      "blob": "93fe6a387adb735e051585434b3db5b84ea5bcf6",
+      "sha256": "d8de05a2c6015523657230148a9b2339ddbf931f46857088ca2ec30126d2a580"
+    }
+  ]
+}
