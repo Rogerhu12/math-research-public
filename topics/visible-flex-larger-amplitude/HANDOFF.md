@@ -174,9 +174,9 @@ root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clon
 - **153完整新运行入口。** 六新文件全刊触发，真实run/PID须看原note；17项完整科学闭包直接复用152的19568B原参数，g/几何/种子/全18训练9冻结9refit/207相21网及线性预算逐值不变。只在三角化前统一64eps尺度物质别名，所有不同保留侧角/共rim和原collision/全signed pair守卫仍在；报实际mesh历史整身份与真实碰撞两标签。准备和采样修复不冒数值或连续管。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 8c3aede8c58910abd34bb45ebedf842cf95bd803
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 5fba9d3093bc13c007167adb2d958f3470c758f6
-<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 498fe3e6a9f949c1d1a9c3118f4318d4869a8da4
 <!--run153-r1193-whole-fixed-metric-signed-sheets-->153 [实测](notes/run153-r1193-whole-fixed-metric-signed-sheets-46484021258-1.json) 双README真pull 2e6024b217200621a750d323b526da5ff9f02b21
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull fb32bc706dad9c28ca188e3ab74546f93d0cf1cc
 <!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 0c9bb3d258af5422fd97d1c18a0ea509c360c874
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 238242e5c8fa128c58d7768dc328d43939e14964
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull 283a4904ac7b0eb2f93e6d2e5b7f4417e3d63aab
+<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull a4167387cb8c5e63d6d4e2dfc21f4a9708d2fe7d
