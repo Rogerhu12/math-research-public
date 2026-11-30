@@ -1,0 +1,140 @@
+{
+  "identity": "R935 wider physical quarter-turn and whole-image restoration on precisely the actual M+ descriptor",
+  "output": "r935-rounded-physical-turn",
+  "seconds": 5300,
+  "cache_mb": 1900,
+  "warm_physical": [
+    [
+      0.3,
+      0.34,
+      0,
+      "fixed"
+    ],
+    [
+      0.36,
+      0.4,
+      0.15,
+      "fixed"
+    ],
+    [
+      0.42,
+      0.34,
+      0.25,
+      "spatial"
+    ],
+    [
+      0.32,
+      0.4,
+      0.2,
+      "spatial"
+    ],
+    [
+      0.3,
+      0.3,
+      0.3,
+      "fixed"
+    ],
+    [
+      0.46,
+      0.48,
+      0.2,
+      "fixed"
+    ]
+  ],
+  "restoration_fractions": [
+    1,
+    0.4,
+    0.16,
+    0.05,
+    0.012
+  ],
+  "level_overrides": [
+    {
+      "iterations": 3,
+      "radial_intervals": 10,
+      "angular_modes": 8,
+      "repair_weights": [
+        [
+          0.25,
+          5,
+          8,
+          36,
+          0.01
+        ],
+        [
+          0.75,
+          3,
+          6,
+          18,
+          0.006
+        ],
+        [
+          1,
+          1.5,
+          2,
+          5,
+          0.004
+        ]
+      ],
+      "displacement": 0.04
+    },
+    {
+      "iterations": 4,
+      "radial_intervals": 18,
+      "angular_modes": 16,
+      "repair_weights": [
+        [
+          0.25,
+          5,
+          8,
+          36,
+          0.01
+        ],
+        [
+          0.75,
+          3,
+          6,
+          18,
+          0.006
+        ],
+        [
+          1,
+          1.5,
+          2,
+          5,
+          0.004
+        ]
+      ],
+      "displacement": 0.03
+    },
+    {
+      "iterations": 4,
+      "radial_intervals": 30,
+      "angular_modes": 24,
+      "repair_weights": [
+        [
+          0.25,
+          5,
+          8,
+          36,
+          0.01
+        ],
+        [
+          0.75,
+          3,
+          6,
+          18,
+          0.006
+        ],
+        [
+          1,
+          1.5,
+          2,
+          5,
+          0.004
+        ]
+      ],
+      "displacement": 0.025
+    }
+  ]
+}

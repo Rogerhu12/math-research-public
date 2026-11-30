@@ -1,0 +1,69 @@
+name: R935 restore whole-body geometry on the fixed Mplus with a rounded turn
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-rounded-physical-turn.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-rounded-physical-turn.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 108
+    env:
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-explicit-actual-full-wing.json
+            /topics/visible-flex-new-mechanism/computations/run-r935-rounded-physical-turn.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install scientific dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the exact public material and the upstream scientific state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api 'repos/Rogerhu12/math-research-public/actions/artifacts/15341115053/zip' > "$RUNNER_TEMP/material.zip"
+          echo "25985bebcfde269990829abb78e67839a1458b99d6296ff622cc9281e91a61fb  $RUNNER_TEMP/material.zip" | sha256sum --check
+          gh api 'repos/Rogerhu12/math-research-public/actions/artifacts/15340983664/zip' > "$RUNNER_TEMP/previous.zip"
+          echo "1b50cf58c52b579a7bd7416bc3ca1c75317ae7c09149f8a4de970d59ee203015  $RUNNER_TEMP/previous.zip" | sha256sum --check
+          python - "$RUNNER_TEMP" <<'PY'
+          import pathlib,sys,zipfile
+          temp=pathlib.Path(sys.argv[1])
+          for name in ('material','previous'):
+              file=temp/(name+'.zip')
+              if not file.exists():raise FileNotFoundError(file)
+              with zipfile.ZipFile(file) as z:
+                  items=[v for v in z.namelist() if pathlib.Path(v).name=='summary.json']
+                  if len(items)!=1:raise ValueError('one scientific summary required in '+name)
+                  pathlib.Path(name+'.json').write_bytes(z.read(items[0]))
+          PY
+      - name: Actual complete two-track spatial and material search
+        run: |
+          python "$PROJECT/scripts/r935_wide_turn_physical_restoration_on_the_same_complete_material.py" --config "$PROJECT/computations/run-r935-rounded-physical-turn.json" --old-config "$PROJECT/computations/run-r935-explicit-actual-full-wing.json" --parent material.json --previous previous.json
+          sha256sum r935-rounded-physical-turn/summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Export real sampled data
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r935-rounded-physical-turn-${{ github.run_id }}-${{ github.run_attempt }}
+          path: r935-rounded-physical-turn/
+          retention-days: 7
+          if-no-files-found: warn
