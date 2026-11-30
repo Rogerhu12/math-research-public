@@ -61,7 +61,7 @@ def candidate_directions(models,jets,observations,windows,selected=None,priced=F
         del packs
         base=SimpleNamespace(physical=lambda m,_:m["original_jets"])
         choices=[]
-        use_cone=(wanted=="material-cone" or (wanted is None and material_cone))
+        use_cone=(wanted in ("material-cone","material-majorant") or (wanted is None and material_cone))
         if wanted=="priced" or (wanted is None and priced and not use_cone):
             pricing=fixed.load("3f95_r262_ascending_priced_support")
             proposed,exchange=pricing.physical(curvature,local,jets,observations,raw,jac)
@@ -97,9 +97,10 @@ def candidate_directions(models,jets,observations,windows,selected=None,priced=F
                 if wanted is None or wanted==name:choices.append((name,d))
         if use_cone:
             optimizer=fixed.load("3f95_r262_ascending_material_cone")
-            proposed,record=optimizer.physical(fixed,curvature,local,jets,observations,seeds,rows,spans)
-            source.emit("actual_all_material_affine_eigen_exchange",angular_limit=limit,**record)
-            choices.append(("material-cone",proposed))
+            methods=("affine","majorant") if wanted is None else (("affine",) if wanted=="material-cone" else ("majorant",))
+            for method,proposed,record in optimizer.physical_options(fixed,curvature,local,jets,observations,seeds,rows,spans,methods):
+                source.emit("actual_all_material_eigen_exchange",angular_limit=limit,method=method,**record)
+                choices.append(("material-cone" if method=="affine" else "material-majorant",proposed))
         for name,d in choices:
             if d is None or (wanted is not None and name!=wanted):continue
             delta=np.zeros((spans-1)*channels)
