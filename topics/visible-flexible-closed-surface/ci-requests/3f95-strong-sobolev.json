@@ -1,25 +1,25 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_commit": "7446ef949d6ed0d161104b9bcf0ee7161eec4a43",
-  "workflow_commit": "511149331b6e49f39174730008da2115ae451b3d",
-  "shared_cartesian_kernel_commit": "65f70c644c116a5869cd6c54b21a12991a214de3",
-  "shared_cartesian_kernel_sha256": "704ada15d37ded895fe24e8cafd20be644b7a1ffbd954fb1ab2f7cf6dbb660a5",
+  "source_commit": "21c542b4e089e9c8aac27e9166ae44f68fdd6837",
+  "workflow_commit": "90da9a90ae41aca412dcb139ec8cae95d175c3a0",
   "original_control_jobs": [
+    141625119717,
     141581772703,
     141540923098
   ],
-  "purpose": "Regenerate one actual six-input parent, replay only its verified own history or prove its actual zero start, mount the fixed shorter complete rigid arms, solve genuine full positions with actual E/EF tail and inverse-marked full Cartesian directions, and export three actual same-runner meshes plus an independent whole Gram cover.",
-  "steps": 3,
-  "actual_rigid_terminal_lengths": [
-    0.86,
-    0.76
-  ],
+  "shared_cartesian_kernel_commit": "65f70c644c116a5869cd6c54b21a12991a214de3",
+  "shared_cartesian_kernel_sha256": "704ada15d37ded895fe24e8cafd20be644b7a1ffbd954fb1ab2f7cf6dbb660a5",
+  "physical_mount_compiler_sha256": "13ad08d7026a734c846d7fa6261bb1a3d6c75288ad6f5ab205b70c0c1dadf192",
+  "purpose": "Authenticate the 3+1 terminal control lineage, recover the verified actual shortened input or a separately proved true alternate, generate its missing three native meshes, then recompute early and late full-position controls on this same fixed problem. Consume the separate actual speed-normalized circular receiver, changed terminal meshes and whole Gram independently in the same runner.",
+  "steps": 2,
+  "exchanges": 2,
+  "full_position": true,
   "own_continuous_geometry": true,
   "whole_gram": {
     "angles": 256,
     "radial": 500,
     "depth": 4
   },
-  "independent_mesh_and_gram_terminal_steps": true,
+  "alternate_complete_family_is_distinct": true,
   "no_artifacts": true
 }
