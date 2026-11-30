@@ -311,3 +311,5 @@
 - [R1145](R1145-two-genuine-off-axis-radial-disks-give-a-full-amplitude-held-conformal-sphere-and-the-exact-cost-of-its-transported-peak.md) 两偏心径盘的全幅共形闭球、真实峰值和单调移丘子类的最优代价。
 
 - [R1146](R1146-the-actual-displaced-endcaps-force-a-Gauss-direction-box-beyond-the-fixed-central-curvature-budget.md) 指定两帽末姿的Gauss方向盒超过固定中央与左翼的曲率面积。
+
+- [R1144](R1144-the-coupled-conformal-and-area-operator-its-complete-cylinder-range-and-the-physical-quadratic-remainder.md) 同真实体的共形与面积联立算子、整柱精确范围和全二次Gram费用。
