@@ -40,7 +40,10 @@ def setup(a,work,events,old_port,initial_H):
         ar=dn.read(annulus/'annulus-return.json');sr=ar['stages'][-1]
         complete=read_physical_packet(native,design,connector)
         dr=dn.read(full_DN.parent/'return.json')
-        if (ar['connector_sha256']!=connector or ar['requested_outer_height']!=H or not sr['accepted']
+        # The original 1806-node archive stores the complete outer H in the hashed
+        # annulus-2.npz; newer returns additionally duplicate that vector in JSON.
+        if (ar['connector_sha256']!=connector or ('requested_outer_height' in ar and ar['requested_outer_height']!=H)
+                or not sr['accepted']
                 or sr['field_sha256']!=dn.hashfile(f) or interface['source_annulus']!=sr['field_sha256']
                 or interface['source_fixed_connector']!=connector or interface['source_shooting']!=dn.hashfile(native)
                 or not interface['same_requested_height_exact'] or dr['source_annulus']!=sr['field_sha256']

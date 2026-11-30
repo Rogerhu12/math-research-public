@@ -94,7 +94,7 @@ jobs:
           for old in (full,full.parent/'return.json',only(tmp/'micro-check','actual-interface.json')):
               (combined/old.name).hardlink_to(old)
           PY
-      - name: Solve all 97 original outer conditions with a fresh full physical annulus and 1152-span response at each height
+      - name: Read the literal 1806-node outer height then solve the 97 original conditions with both complete operators
         uses: actions/github-script@v8
         with:
           script: |
