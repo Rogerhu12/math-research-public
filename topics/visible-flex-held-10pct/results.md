@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R140：两个实际新肩的连续完整Cartesian几何](results/R140-regular-shoulder-complete-cartesian-geometry.md)：已证共享C²表示及准确中心提升的全部468992/567296盒，实际主曲率<3.2、support>.5165885/.4646505、镜射环带D<2.988724/2.993488及嵌入；是开放完整肩，尚无固定H或闭面reach结论。
+
 - [R139：正则切环总转角与完整共同二jet](results/R139-rim-turning-mean-slope-and-complete-cartesian-jet.md)：已证明全角非零高度/径坡模、正Darboux切向因子与同绕数锁定平均坡，进而决定完整Cartesian二jet；实际截断的高模和端点Darboux误差仍保，未被置零。
 
 - [R138：两端正规极点与准确保护圆柱窗的固定标记](results/R138-fixed-marker-on-protected-cylinder-with-two-regular-poles.md)：已证明同一完整未标记输入D≤3.03/reach≥.31时，固定开H自身diam>.62684、整像held>.33694、鼓包后reach>.307和全E(3)非全等；另已付Ω=.735、wH=.655的D≤3.25/reach≥.33条件预算。真实准确保护核闭面仍在求解。
