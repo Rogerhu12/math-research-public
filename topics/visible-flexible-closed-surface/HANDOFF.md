@@ -8,15 +8,17 @@
 
 ## 1. 当前正在真实计算的完整输入
 
-**根run46459172755/job141990352016进行中。** 新真实父为strong的有限振幅多项式闭翼，源3f95_strong_unequal_packet_cooriented_polynomial.cjs@6d7145d51415363c6152629fad8f4ce5e964e25c，SHA1483a7b2c312b24854e846fbcf36cbf5b2d9f8644370487901ae381a0ed9f0ff；degree4/order5，六jet由此实际位置解析求导，不能混此前5c9d有限差分实体。其父依赖first_moment SHA4973f98798a7c269d8697cd0e30d32a3aa7915dfbf43205a737113eb65fcd2c2。原69d准确48相完整g未改。
+**根run46459172755/job141990352016已全部成功，实际六次接受；细化run46465623185/job142013368700进行中。** 新真实父为strong的有限振幅多项式闭翼，源3f95_strong_unequal_packet_cooriented_polynomial.cjs@6d7145d51415363c6152629fad8f4ce5e964e25c，SHA1483a7b2c312b24854e846fbcf36cbf5b2d9f8644370487901ae381a0ed9f0ff；degree4/order5，六jet由此实际位置解析求导，不能混此前5c9d有限差分实体。其父依赖first_moment SHA4973f98798a7c269d8697cd0e30d32a3aa7915dfbf43205a737113eb65fcd2c2。原69d准确48相完整g未改。
 
 新父完整95×845×17观察：444278个K_g>1e−9材料点×相均保持预选符号，完整峰约6.0652e−6、K样点8.94068、support样点.1123233。**12个开斜段只用11个符号标签，不是11个连通片。** 这是观察，不冒全域或准确等距。保原(n,b)时有172点的Gauss纵曲率要求超9.033，且taper内握持纬带的负K不能一直锁Pyy=0；根完整XYZ可改这些量。strong另取floor=.008的新实体消掉样点超曲率，未偷换当前父。
 
-根源3f95_root_cooriented_free_grip_pose.py@ea7c80e302394672c3a3b827d7b63db6ac535a8c，配cooriented_multigrid_pricing；workflow2b0af52c6c6897ea2fb93f91a6da84354d3d0df2。两张全跨网fit，6请求步/24交换轮，第三独立网；当前尚未读到接受日志，不报假步数。真实H外所有signed x/y、XYZ、常/cos/sin时槽开放；x结含全部原taper/七次样条结，横网含512新曲线单元中点。只锁真正H，不锁其外延纬带。
+根源3f95_root_cooriented_free_grip_pose.py@ea7c80e302394672c3a3b827d7b63db6ac535a8c，配cooriented_multigrid_pricing。73089自由、两fit76×661×20/130×767×34，确有6接受，末6ed422dbaaad04068707dc31e512fb5c669531d33a466c8c183f42c861660981。第三独立150×791×41从6.07192487e−6逐步降到5.352252558e−6；末样K8.943589、C0增量2.422645337e−6，未付全域Gram/法管。所有六SHA/全参数/真峰见[六真步](notes/2026-11-30-3f95-root-cooriented-six-actual-steps.md)。只锁真正H；signed x/y、XYZ、全时间槽及所有原结已开放。
 
-另有共平移hkT：整个H上恒T、全外界两jet为零；最终先减T，再按本父真实握心/−θcos t注册。壳相对H因此真实移动，R411指定端弦不再硬夹。T窗扩至全横宽，C0控制门5e−4，曲率实际观察门9.025；这些不冒全域法管。新真实远底点(.0,.70960,−2h)给held线性下界，接下来也纳入实际接受条件。
+细化源3f95_root_cooriented_refinement.py@51f70032c3f75d77c1dec128a53ff3a411da175a，以Boehm插结准确保持末场，x24/y32/modes6、三fit/第四observer，4请求步尚无接受终录；workflow0a5e629499b309db609fdedbb1b2cf794fc8ec73。真实held支撑门.05530已加入，法曲率门仍9.025。
 
-short独立以同新多项式父的真系数作准确G+双矩闭合、真实X/角控制；不用旧FD导数。首350全步E约6.05→5.28e−6但曲率9.0717，半步K9.0028；旧保守held门拒，未报接受。最新受保护角和真实远点守卫运行继续。前R412双矩991df8三个真步、第4网9.45381e−7的身份和失败均在[实际观测稿](notes/2026-11-30-3f95-short-nonreflected-longitudinal-turning-observations.md)。
+另有共平移hkT：整个H上恒T、全外界两jet为零；最终先减T，再按本父真实握心/−θcos t注册。壳相对H因此真实移动，R411指定端弦不再硬夹。T窗扩至全横宽，C0控制门5e−4，曲率实际观察门9.025；这些不冒全域法管。新真实远底点(.0,.70960,−2h)给held线性下界，细化已纳入实际接受条件。
+
+short同新父准确G双矩的3接受末a946f2d5，独立窄窗实际K13.79252，不能当强几何通过。现独立正密度/真实空间切向方向保持8个端矩及G，首真6jet和闭合已检，尚不报全域。strong非直纹真宽握纬带独立峰4.61e−8，但原Pxx差分及C²内部结问题正修，不冒完整闭翼；recovery完整空间剪翼准确G/嵌入、全E/F仍待。
 
 ## 2. 已付有限族和纠正后的完整直径
 
@@ -46,6 +48,6 @@ workspace=/workspace/scratch/3f95e8cefdcd，正常clones=/tmp/visible-3f95-clone
 
 恢复立即两仓literal pull --rebase，检查3README差异；认证Git可用一律正常Git，每次推前实际pull，非FF立即pull--rebase重推直到成功，不force。私本地重复QUEUE候选由正常rebase处理。当前API每文件SHA比较并在409后重新读/合并再推，不能覆盖他人。
 
-最新根直接读的双partial/sparse clone+literal pull：本地公14:43:53 UTC 6f1a634914c28a7a95ebcf71701ba380e190f2b9、私14:43:15 UTC ea22f56e73bdec12eef90c63759cd38bda31b997。**Actions15:49:26 UTC真双pull**：公e8ba367667bfaef83a8bb68ff02b60073924592a、私87c2deeee2131a7c45447e3e6fcb388a277ab81c，3规则实检不变。新run46459172755也已真实双pull/规则步骤success，确切HEAD待完结日志，不能冒API同步。旧已读HEAD在[正常账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)、[故障API账](notes/2026-11-30-3f95-api-fallback-read-heads.md)，至少每小时真pull并读变更。
+最新根直接读的双partial/sparse clone+literal pull：本地公14:43:53 UTC 6f1a634914c28a7a95ebcf71701ba380e190f2b9、私14:43:15 UTC ea22f56e73bdec12eef90c63759cd38bda31b997。**Actions16:12:34 UTC真双pull**：公d7648ba73a97848bd12cb304b063a74cba75e520、私d60e31f996b60e4b8f9009c984b213c8181ce76c，3规则实检不变。细化run46465623185也已真双pull/规则步骤success，确切HEAD待终录，不冒API同步。旧已读HEAD见[正常账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)、[故障API账](notes/2026-11-30-3f95-api-fallback-read-heads.md)；至少每小时真pull并读变更。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。若变只读差异立即照办。继续实际任务。
