@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R136：低曲率新尾、二重核与完整图法管](results/R136-low-curvature-twofold-cores-and-tail-tubes.md)：已证明两条有理二重核、指定K≤2.65背景的连续归一化/高度与h=0条件支持、完整C²图曲率界推出全局reach。全时实际新肩尾的曲率/支持和固定握持仍待付清。
+
 - [R135：原 q20 固定 g 的有限误差 reach 障碍](results/R135-q20-fixed-metric-finite-error-reach-obstruction.md)：已证明原前缀 C⁰≤.0105、度量算子误差≤2e−6时，正曲率带的两次小球面积比较仍排除 reach≥.1D₀；严格差>7.09e−7 πT²。仅排指定输入与邻域，新低曲率设计继续。
 
 - [R134：新 reach 门下三组完整有理支撑核](results/R134-reach-tenth-rational-support-cores.md)：已证明 G=.1422/.145/.150 核的全角 rho>.320/.317/.310、准确平面直径、全相位直柱 reach 及第九谐波矩限制。完整闭图 reach 已付时 R118 可免新增柱；实际新肩尾、完整 D 与闭族仍待构造。
