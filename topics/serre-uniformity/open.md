@@ -46,6 +46,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1539](results/R1539-original-two-Lame-arms-and-physical-Legendre-Hasse-primitive.md)完整第四读数是同一J的整数/半整数两臂严格三角和；负臂Lagrange把它接R1334原C22，但新输入x不冒充旧ξ。旧ξ恰为Legendre L，原e准确等于有界I(1)；原六次盖两真椭圆商经相同b(−s)给字面Hasse。真b_h反回文保完整截尾；I→W微分保(t+1)^p及两∞帧，e0只锁一个端常数，不代原P3全门。
+
 [R1537](results/R1537-original-fourth-grid-Joukowski-sum-and-complete-Lame-adjacent-arms.md)真实全Φ经Joukowski/Kummer与有限Saalschütz后，只读同一last-safe C的0…N段；第四值准确为(4)/(7)的全两尾。D有k个结构零和N+1个指定负臂值，R=n!D/(t+k)_k满足单位有源一阶式(6)，二阶式(8)保真r=k边界。e0下R1单位不代完整外和非零，正块商项仍保。
 
 [R1535](results/R1535-original-complete-Pearson-forcing-and-two-positive-Cartier-inputs.md)同一G、H的全强迫降到N个整数平方；原端t0与末z_k保留，e0 iff整格总和零，第四值恰为(8)的全G_mΦ伴随读数。两真T_i的有限I_i给P2转置，完整B⁻ᵖ不得全局换1；正块中两个V_i由真实低两槽证独立，P3关系(10)仍含两个商L_i，未据独立性排共零。

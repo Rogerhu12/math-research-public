@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Lamé两臂的同一输入与Cauchy核的物理Hasse族（已证明完整运输）**：[R1539](results/R1539-original-two-Lame-arms-and-physical-Legendre-Hasse-primitive.md)完整第四读数是同一J的整数/半整数两臂严格三角和；负臂Lagrange把它接R1334原C22，但新输入x不冒充旧ξ。旧ξ恰为Legendre L，原e准确等于有界I(1)；原六次盖两真椭圆商经相同b(−s)给字面Hasse。真b_h反回文保完整截尾；I→W微分保(t+1)^p及两∞帧，e0只锁一个端常数，不代原P3全门。
+
 - **同一原生成元的全分母相位与固定域必要式（已证明同位约束）**：[R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)同一F_p=f(G_d)在全部原位的相位恰ζ_p^(2δn)，消去范数段的剩余高标签。奇CM提升给固定D₀反共轭类Y_p，其正负原理想处分别读4Y_p=±[p⁴/27]；偶提升给真有理r_p，正一位pth iff ρS_K=0，系数/选位号全定。固定q₀ CRT可令r_p全球非零且独立[2],[3]，但其它支持、高度与ρ0未消，未证同Z不相容。
 
 - **原普通全层的整惯性下降及实际首p Cartier伴随（已证明同一微分身份）**：[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。各SS/CM/cusp极、pointed差、fixed-P配对和whole I/pI仍未付。
