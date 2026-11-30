@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 a46a2d4cb0b373a311d74f862c94da279f1bfe9f；私库 dd905c7c9639735c5cba52d695776881b6bf2bd3；2026-11-30 04:38:20 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 d4c39f8bfd56263ef60c7fdecdfb23a1ff930a57；私库 f5d9aeb588fe10a504f2bbe0e9642b028371662a；2026-11-30 04:47:01 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 04:38:15 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 04:47:00 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -48,4 +48,4 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 
 
 ### R1082新增：研究p²本身的单位starter
-[真p²单位面](results/R1082-classical-study-prime-squared-unit-starter.md)：同固定K−7，p为E389超奇异，conductor p²全p(p−χ)树、每中点唯一反边给N_C P_np²=−(p−χ)P_n，包含全部驯H；不把p在旧tester环层的Artin当平凡。starter=p处测试strict0，wild R₂局部仍零复形，原bad迫完整P∈X²kerN。当地Cp全分歧break1，SS高度2log在e=p合法；[深四与split两矩](results/R1082-classical-wild-depth-four-split-two-moments.md)：A=kerTr(mL)自由O_F[ζp]一维，A⊂m²、XA=A∩m³、X²A=A∩m⁴。split p的完整p−1 ST轨用B=G0+p⁻¹G2(x^{p²}−1)真整depletion及零质量测度；原bad等价当地两整除p²|D^{p−2}g0、p³|(D^{2p−3}−2D^{p−2})g0。无限失败仍缺，φ′单位不能替两矩。
+[真p²单位面](results/R1082-classical-study-prime-squared-unit-starter.md)：同固定K−7，p为E389超奇异，conductor p²全p(p−χ)树、每中点唯一反边给N_C P_np²=−(p−χ)P_n，包含全部驯H；不把p在旧tester环层的Artin当平凡。starter=p处测试strict0，wild R₂局部仍零复形，原bad迫完整P∈X²kerN。当地Cp全分歧break1，SS高度2log在e=p合法；[深四与split两矩](results/R1082-classical-wild-depth-four-split-two-moments.md)：A=kerTr(mL)自由O_F[ζp]一维，A⊂m²、XA=A∩m³、X²A=A∩m⁴。split p的完整p−1 ST轨用B=G0+p⁻¹G2(x^{p²}−1)真整depletion及零质量测度；原bad等价当地两整除p²|D^{p−2}g0、p³|(D^{2p−3}−2D^{p−2})g0。无限失败仍缺，φ′单位不能替两矩。[惰p两系数](results/R1082-classical-inert-quasi-canonical-two-coefficients.md)：Gross真level2全p(p+1)轨，endpoint389旗不丢，真tame线性u、z=t^{p+1}为Cp uniformizer；全logP modm⁴=g_p z+g_{2p+1}z²/2+g_{3p+2}z³/3，高分母尾已估。首格由N=0自动消，后二系数modp同时零恰当地X²；∞非零仍缺。

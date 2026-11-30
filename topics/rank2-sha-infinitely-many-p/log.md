@@ -197,3 +197,6 @@
 
 - 2026-11-30 04:38:20 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表当地X²=深四及split完整两矩。根独推inverse-different全traceideal、两个OF[ζp]指数、SS Cartier系数/压缩log；亲读Katz2.1(iv)，核三真ST框、Frob²=[−p]修正整性、完整T_p depletion、全部p−1轨与η真uniformizer、两Fermat矩及p²/p³精度。补无bad假设的原低一阶整除，未以φ′单位补非零。旧H逐字归档并压缩已登记旧野塔路线。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开a46a2d4cb0b373a311d74f862c94da279f1bfe9f、私库dd905c7c9639735c5cba52d695776881b6bf2bd3，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 04:38:15 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 04:47:01 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表惰p完整准典范两系数。根亲读Gross5.3(2–3)原文，核endpoint Frobenius²/389旗、O_p单位变frame与tame idempotent真实线性化、全level2轨及uniformizer、SS Cartier的所有高分母尾估值和迹零首格。与已发split两矩合覆全部大SS候选p；未证明指定读者无穷非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开d4c39f8bfd56263ef60c7fdecdfb23a1ff930a57、私库f5d9aeb588fe10a504f2bbe0e9642b028371662a，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 04:47:00 UTC；执行端均不可用，未执行成功。

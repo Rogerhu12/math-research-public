@@ -590,3 +590,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：研究p²点的精确局部深四及分裂CM两矩**：break1的迹零格A满足XA=A∩m³、X²A=A∩m⁴，高度2log在e=p为过滤同构。原全p−1 ST迹以真Frobenius整修正B和零质量单位支测度展开，X²当地条件精确为p²|D^{p−2}g0及p³|(D^{2p−3}−2D^{p−2})g0；保全所有tame点和非线性修正。原无穷p非零仍未证明。 [完整证明](../results/R1082-classical-wild-depth-four-split-two-moments.md)。
+
+
+**R1082：惰性研究p的完整准典范两系数判据**：Gross level2全p(p+1)轨与endpoint实际389旗给真tame参数u，z=t^{p+1}为原Cp层uniformizer；完整log迹至m⁴严格为g_p z+g_{2p+1}z²/2+g_{3p+2}z³/3，含p幂分母的全部高尾仍在m⁴。N=0杀首格，后二系数modp同时零当且仅当当地X²；不以φ的线性项替全驯迹，非零仍待证。 [完整证明](../results/R1082-classical-inert-quasi-canonical-two-coefficients.md)。
