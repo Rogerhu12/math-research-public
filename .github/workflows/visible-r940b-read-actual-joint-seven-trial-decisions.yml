@@ -1,0 +1,42 @@
+name: R940B read the existing seven-body joint physical and radial decision
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r940b-read-actual-joint-seven-trial-decisions.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  saved-decision:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read only the official saved trial table from the completed B job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15404732005/zip" -o joint.zip
+          echo 'b0a71d2b685161242880c0cd5b8127f43f05d9aee62d7d06ea34ae306e8cfdab  joint.zip' | sha256sum -c -
+          python - <<'PY'
+          import json,zipfile
+          with zipfile.ZipFile('joint.zip') as z:
+              names=[n for n in z.namelist() if n.endswith('summary.json') and 'fixed/' not in n]
+              if len(names)!=1:raise ValueError(names)
+              s=json.loads(z.read(names[0]))
+          assert s['complete'] and s['source_run']==46469808465 and s['exclusive_scientific_ns']==481953109882
+          print(json.dumps(dict(route='B7',initial=s['initial']['design'],original=s['initial']['original'],updates=s['accepted_design_updates'],
+              rounds=len(s['rounds']),selected=s['accepted_new_target_for_separate_fixed_metric_followup'],source_artifact=15404732005),separators=(',',':')))
+          for j,r in enumerate(s['rounds']):
+              cases=[]
+              for i,v in enumerate(r['physical']):
+                  geo=v['geometry'];other=v['alternate'];cc=v['curvature']
+                  cases.append(dict(trial=i,eta=v['eta'],gains=[v['spatial_gain'],v['material_gain']],
+                      replay_error=v['replay_error'],physical=geo,alternate=other,selected=v['selected'],original=v['original'],
+                      target_curvature=cc['curvature_times_current_tau_squared']))
+              print(json.dumps(dict(route='B7-trial',round=j,reason=r.get('reason'),ranked_head=r['ranked'][:8],
+                  sampled_models=r['model'],physical=cases),separators=(',',':')))
+          PY
