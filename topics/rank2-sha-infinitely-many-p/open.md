@@ -353,3 +353,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：ramified最大轨的split旧因子与真p线统一可逆已证明**：真实split系数为Tw/[ℓ(ℓ−1)]·((ℓ−2)ℓ⁻ʰaℓ+2Hℓ)、Hℓ²=1。对移动ℓ|(mp+1)，小ℓ固定非零整数、大ℓ转(1−2k)aℓ±2k的Hasse界统一排p整除；p线为ap−Hp单位。惯性因素可用Elkies πss≪x³⁄⁴和BT正密度避开，但须逐项核固定字段局部相容。仅轨内结论，不取消原single测量消失或证明全和非零。 [完整证明](results/R1082-uniform-split-old-units-and-ramified-p-line.md)。
+
+
+**R1084：固定属二θ核的完整水平代表类和已证明**：以未改的四元Hom格两列编码真r水平箭，Gram判别−pt，有限乘子层级独立r,t；两Lie/389及Aut质量全保。p∤h时，各proper类取good水平素首项代表的模pb系数和=4εhαᵇΛlocZ₀；各父radial不逐项杀，而由全类求和相消。该系数只在所定义good代表间独立，不宣称任意SL₂基变换下不变或普通Bessel-period非零。bad使全和零；原非零仍缺。 [完整证明](results/R1084-fixed-siegel-kernel-and-horizontal-proper-class-trace.md)。

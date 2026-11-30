@@ -143,3 +143,6 @@
 
 - 2026-11-30 02:49:19 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表全部split旧因子统一单位、最大ramified p线及条件明确的惯性筛。root核精确旧线质量、水平平方1、两种整数的统一Hasse界、p行无除p，以及BT小尾/大尾X^7/8+X^3/4；直接读Elkies原Theorem B，校正页码为131。保固定局部相容假设及完整测量仍可为零的范围。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开5a0f8ee672c09649dd16959efa5c4fdd338fcee5、私库71f228e8c43fc445c7abc1eaac998a4ccf09d53b，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 02:49:18 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 02:58:48 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表固定属二Hom² θ核与完整水平good代表类和。root逐项核Gram—真实水平箭双向、kernel/quotient两个特征根、Aut质量、有限乘子层级、λ角及全类radial抵消；明确补入good代表限制，防止把高层局部测试函数系数误称全SL₂不变Bessel period。此前H逐字归档并保全部旧链。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开aba36f4f2d6887f3617e72dee5dc2a203c6f39e9、私库31f21367ca1720bdd5ac643ed582b20f6b8e678c，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 02:58:37 UTC；执行端均不可用，未执行成功。
