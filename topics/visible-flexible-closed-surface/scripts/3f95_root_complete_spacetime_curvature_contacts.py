@@ -214,8 +214,15 @@ class Contacts:
         bias = np.asarray([x[1] for x in entries])
         n = len(bias)
         diagonal = np.broadcast_to(scale[..., None], self.c.shape).ravel()
-        whitened = jac.multiply(diagonal)
-        gram = (whitened@whitened.T).toarray()
+        context = getattr(S.solve_direction, 'contact_riesz', None)
+        if context is None:
+            whitened = jac.multiply(diagonal)
+            gram = (whitened@whitened.T).toarray()
+            combine = lambda weights: diagonal**2*np.asarray(jac.T@weights).ravel()
+            riesz_method = 'original-scalar-diagonal'
+        else:
+            gram, combine = context.contact_map(jac, self.c, scale)
+            riesz_method = 'actual-complete-normal-meridian-blocks'
         error = np.max(abs(gram-gram.T))/max(1., np.max(abs(gram)))
         if error > 3e-11:
             raise ArithmeticError(('actual Riesz Gram symmetry', error))
@@ -229,7 +236,7 @@ class Contacts:
         objective = np.r_[np.full(2*n, 1e-5), 0., 1.]
         bounds = [(0., None)]*(2*n)+[(-1., 1.), (0., None)]
         R.emit('actual-complete-contact-pricing', rows=n, metric_rows=nmetric,
-               unknowns=self.c.size, gram_symmetry=error)
+               unknowns=self.c.size, gram_symmetry=error, riesz_method=riesz_method)
 
         def propose(radius):
             out = linprog(objective, A_ub=A, b_ub=np.r_[-bias/peak, radius],
@@ -240,7 +247,7 @@ class Contacts:
                 return None
             z = out.x
             weights = (z[:n]-z[n:2*n])*normalizer
-            correction = (diagonal**2*np.asarray(jac.T@weights).ravel()).reshape(self.c.shape)
+            correction = combine(weights).reshape(self.c.shape)
             correction += float(z[-2])*newton
             return correction, float(z[-1]), float(z[-2])
         return propose

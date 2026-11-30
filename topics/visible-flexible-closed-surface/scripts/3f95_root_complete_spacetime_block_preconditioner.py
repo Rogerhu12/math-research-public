@@ -120,11 +120,61 @@ class BlockInverse:
         return np.moveaxis(out.reshape((self.nr,self.shape[0],self.shape[2],3)),0,1).ravel()
 
 
+class PhysicalContactRiesz:
+    """Use D (blockdiag(D H D))^{-1} D for physical contact covectors.
+
+    Each contact is local in the meridian basis.  Gram assembly visits only
+    the nonzero rows of each literal meridian block; it never allocates a
+    global dense matrix of physical representers.  The final combination is
+    applied through the same stored Cholesky factors.
+    """
+    def __init__(self,s,c,scale,inverse):
+        self.shape = s.shape
+        self.field = B.sha(c)
+        self.scale = np.broadcast_to(scale[...,None],s.shape).ravel().copy()
+        self.inverse = inverse
+        self.indices = np.moveaxis(np.arange(s.size).reshape(s.shape),1,0).reshape(
+            inverse.nr,inverse.block_size)
+
+    def apply(self,rhs):
+        return self.scale*self.inverse(self.scale*np.asarray(rhs).ravel())
+
+    def contact_map(self,jac,c,scale):
+        actual_scale = np.broadcast_to(scale[...,None],self.shape).ravel()
+        if c.shape != self.shape or B.sha(c) != self.field or not np.array_equal(actual_scale,self.scale):
+            raise ValueError('contact Riesz map belongs to another physical field or normal weights')
+        if jac.shape[1] != c.size:
+            raise ValueError('contact covectors use a different physical unknown space')
+        start = time.monotonic()
+        gram = np.zeros((jac.shape[0],jac.shape[0]))
+        nonzero_blocks = 0
+        for indices,factor in zip(self.indices,self.inverse.factors,strict=True):
+            local = jac[:,indices].tocsr()
+            active = np.flatnonzero(np.diff(local.indptr))
+            if not len(active):
+                continue
+            nonzero_blocks += 1
+            white = local[active].multiply(self.scale[indices]).toarray()
+            solved = cho_solve(factor,white.T,check_finite=False)
+            gram[np.ix_(active,active)] += white@solved
+        symmetry = float(np.max(abs(gram-gram.T))/max(1.,float(np.max(abs(gram)))))
+        if symmetry > 3e-11:
+            raise ArithmeticError(('physical block Riesz contact Gram symmetry',symmetry))
+        R.emit('actual-complete-block-riesz-contact-gram',field=self.field,
+               rows=jac.shape[0],unknowns=c.size,nonzero_meridian_blocks=nonzero_blocks,
+               symmetry=symmetry,elapsed_seconds=time.monotonic()-start,
+               dense_global_representers=False,whole_continuous_proof=False)
+        def combination(weights):
+            return self.apply(jac.T@weights)
+        return gram,combination
+
+
 def solve_direction(gs,obs,c,regularization,hot,iterations):
     s = gs[0].s
     weights,scale = weights_and_scale(gs,obs,regularization,hot)
     blocks = exact_blocks(gs,obs,weights,scale,regularization)
     inverse = BlockInverse(s,blocks)
+    solve_direction.contact_riesz = PhysicalContactRiesz(s,c,scale,inverse)
     del blocks
     gc.collect()
     ell = (s.registration(c,True)[1]*scale[...,None]).ravel()
@@ -148,6 +198,79 @@ def solve_direction(gs,obs,c,regularization,hot,iterations):
         return S.solve_direction(gs,obs,c,regularization,hot,iterations)
     finally:
         S.cg = original_cg
+
+
+def contact_fixture():
+    """Check physical units and localized assembly on real complete jets."""
+    Contacts = module('3f95_root_complete_spacetime_curvature_contacts')
+    from scipy.sparse import vstack
+    s = R.C.Space(12,5,2)
+    s.material_floor,s.diameter_search,s.offset_search = .1855,3.70,.12
+    rng = np.random.default_rng(4301201)
+    c = rng.normal(size=s.shape)*.00001
+    gs = [B.Grid(s,rad,angle,phase,off,label)
+          for rad,angle,phase,off,label in ((8,29,4,.5,'contact-block0'),
+                                           (11,38,5,.231,'contact-block1'),
+                                           (15,47,6,.137,'contact-block2'))]
+    obs = [g.evaluate(c,True) for g in gs]
+    weights,scale = weights_and_scale(gs,obs,.001,24.)
+    blocks = exact_blocks(gs,obs,weights,scale,.001)
+    inverse = BlockInverse(s,blocks)
+    del blocks
+    context = PhysicalContactRiesz(s,c,scale,inverse)
+    rows,functions,sites = [],[],[]
+    for j in range(6):
+        g = gs[j%len(gs)]
+        x = min((abs(v-.37),k) for k,(chart,v) in enumerate(g.labels) if chart==j)[1]
+        for ih in (0,len(g.h)-1):
+            at = (ih,x,(5*j+3*ih)%len(g.u))
+            six = Contacts.actual_six(g,c,at)
+            metric = Contacts.reference_metric(six,g,at)[0]
+            mv,md = np.linalg.eigh(metric)
+            kv,kd = Contacts.principal(six)
+            for k in range(2):
+                sign = 1. if mv[k]>=0 else -1.
+                w = md[:,k].copy()
+                cov,_ = Contacts.metric_covectors(six,g,at,w,sign)
+                rows.append(Contacts.coefficient_row(g,at,cov))
+                functions.append(lambda y,g=g,at=at,w=w,sign=sign: sign*float(w@Contacts.reference_metric(y,g,at)[0]@w))
+                sites.append((g,at))
+                sign = 1. if kv[k]>=0 else -1.
+                cov,_,pq = Contacts.curvature_covectors(six,kd[:,k],sign)
+                rows.append(Contacts.coefficient_row(g,at,cov))
+                functions.append(lambda y,pq=pq.copy(),sign=sign: Contacts.curvature_functional(y,pq,sign))
+                sites.append((g,at))
+    jac = vstack(rows,format='csr')
+    gram,combine = context.contact_map(jac,c,scale)
+    column_errors = []
+    for index in (0,1,19,len(rows)-1):
+        column = np.asarray(jac[index].toarray()).ravel()
+        independent = np.asarray(jac@context.apply(column)).ravel()
+        error = float(np.linalg.norm(independent-gram[:,index])/max(1.,np.linalg.norm(independent)))
+        column_errors.append(error)
+    z = rng.normal(size=len(rows))
+    d = combine(z).reshape(s.shape)
+    combined_error = float(np.linalg.norm(jac@d.ravel()-gram@z)/max(1.,np.linalg.norm(gram@z)))
+    positive = float(z@gram@z)
+    differential_errors = []
+    for index in (0,1,19,len(rows)-1):
+        g,at = sites[index]
+        six = Contacts.actual_six(g,c,at)
+        dy = Contacts.actual_six(g,c+d,at)-six
+        eps = 2e-6/max(1.,float(np.max(abs(dy))))
+        finite = (functions[index](six+eps*dy)-functions[index](six-eps*dy))/(2*eps)
+        exact = float((jac[index]@d.ravel())[0])
+        differential_errors.append(abs(finite-exact)/max(1.,abs(finite),abs(exact)))
+    if max(column_errors+[combined_error])>3e-10 or positive<=0 or max(differential_errors)>2e-6:
+        raise ArithmeticError(('actual physical block Riesz fixture',column_errors,combined_error,positive,differential_errors))
+    R.emit('actual-complete-physical-riesz-contact-fixture',
+           source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+           physical_parent='original-complete-cooriented-13b',field=B.sha(c),
+           unknowns=s.size,actual_points=sum(g.npoints for g in gs),
+           metric_rows=24,curvature_rows=24,column_relative_errors=column_errors,
+           combined_action_relative_error=combined_error,positive_quadratic=positive,
+           physical_differential_relative_errors=differential_errors,
+           whole_continuous_proof=False)
 
 
 def fixture():
@@ -211,6 +334,9 @@ def fixture():
 
 
 if __name__ == '__main__':
+    if '--contact-fixture' in sys.argv:
+        contact_fixture()
+        raise SystemExit(0)
     if '--fixture' not in sys.argv:
         raise ValueError('Use this preconditioner through the complete solver, or --fixture --out PATH.')
     fixture()

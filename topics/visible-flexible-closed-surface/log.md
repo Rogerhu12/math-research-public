@@ -13,3 +13,5 @@
 - 宿主23:11:58实际公/私双pull与三份README无差异，private QUEUE仍本会话进行中；恢复正常Git。非FF即rebase再推，root和agents分别维护index。
 
 - 2026-11-30 23:35 UTC：原93a零校正及三实际场各完成707200点/16时间片原独立观察，末峰.00451072271169/K2.71002566729；下降和未付.370管均按自身字节登记，见[四场独立](notes/2026-12-01-3f95-original-93a-four-independent-spacetime-fields.md)。新 `.github/workflows/3f95-r262-waist-material-archive-replay.yml` 仅重生原R400/R406/R410位置并核新六标，为现完成标准查材料门；私Git输出隔离，只输出允许的私HEAD/README哈希，原档四SHA相同才引旧整证。
+
+- 2026-11-30 23:39 UTC：物理接触方向改用D B^-1 D，真实1188变量/144592点、48接触的局部Gram/全变量作用差≤1.28e−15，实际物理微分差≤2.76e−10；不是曲面整证。四原93a场独立结论已推e5d57c206f；从a65真场保原三网且加入原独立网继续完整1307750点求解，详[分块接触](notes/2026-12-01-3f95-physical-block-riesz-contacts.md)。

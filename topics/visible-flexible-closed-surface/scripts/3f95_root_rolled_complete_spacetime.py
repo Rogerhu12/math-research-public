@@ -161,6 +161,11 @@ def main():
     p.add_argument('--warm', type=Path)
     p.add_argument('--observe', type=Path)
     p.add_argument('--inspect', action='store_true')
+    p.add_argument('--include-independent-fit', action='store_true',
+                   help='Also fit the former complete independent grid; future observers must use different nodes.')
+    p.add_argument('--exchange-radial', type=int, default=43)
+    p.add_argument('--exchange-angles', type=int, default=115)
+    p.add_argument('--exchange-phases', type=int, default=15)
     o = p.parse_args()
     if not (o.material_floor > .05*o.diameter_search and 0 < o.offset_search < 2
             and 0 < o.curvature_search < 1/(.1*o.diameter_search)):
@@ -189,6 +194,13 @@ def main():
           for j, k, l, off, label in ((0, 0, 0, .5, 'fit0'),
                                      (5, 13, 2, .231, 'fit1'),
                                      (11, 25, 4, .137, 'fit2'))]
+    if o.include_independent_fit:
+        gs.append(B.Grid(s, o.exchange_radial, o.exchange_angles, o.exchange_phases, .137,
+                         'exchange-former-independent'))
+        emit('former-independent-grid-added-to-complete-fit',
+             radial=o.exchange_radial,angles=o.exchange_angles,phases=o.exchange_phases,
+             actual_points=gs[-1].npoints,original_training_grids_removed=False,
+             now_training_not_independent=True,whole_continuous_proof=False)
     emit('complete-rolled-spacetime-start', field=sha(c), unknowns=s.size,
          rows=[g.evaluate(c) for g in gs], material=s.material(c), **s.identity(),
          source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
