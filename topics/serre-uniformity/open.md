@@ -24,6 +24,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1578](results/R1578-original-marked-quadratic-character-and-odd-valuation-radical-bound.md)原TU.4全排序把两曲线二根导数比真降到C中的δ_jδ_k平方类；S₄四循环迫好q≥9p²，两个固定三次Hecke角色导子Norm≈R₂²。用同Z全部坏位的O(X^(1+ε)logX/p)误差、Dixit与Wu/7⁄64得到R₂=∏奇vℓZ ℓ≫p^(256/103−η)，含全负及全p进零；固定square支已有限。与logZ=O(p)仍相容，未排原完幂。
+
 [R1574](results/R1574-original-two-cover-Brauer-reciprocity-and-odd-support-mask.md)真六标记将δ₂U_d运到原F的投影二覆盖，所有ℓ|Z的局部值精确为vℓ(Z)bℓ/2，2/d/∞及其余位均零，故Σvℓ(Z)bℓ=0 mod2。负位bℓ为原半U的S₄四循环/[(ℓ+1)/2]Ū非零；负掩码奇总和迫同Z一个奇指数正位。真C中Ψ_p/c_p理想给同Artin标签；未强迫实际掩码奇。
 
 [R1572](results/R1572-original-all-negative-denominator-two-Selmer-groups-and-three-Sha-classes.md)以固定CM真生成元U_d和同一原F/F^(−d)，负位条件准确为互补未歧/分歧线；同一Poitou–Tate交替型给dim Sel_p=1+|S|−2r_S−rank T|Ann，另一条用S补。局部检测为[(ℓ+1)/j]Ū。两负位各一split且p检测非零给K上rank0/Sha[p]0；再有两3检测零才得Sha[3]维≥2，不视为矛盾。

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原标记二次角色与奇指数根基下界**：[R1578](results/R1578-original-marked-quadratic-character-and-odd-valuation-radical-bound.md)原TU.4全排序把两曲线二根导数比真降到C中的δ_jδ_k平方类；S₄四循环迫好q≥9p²，两个固定三次Hecke角色导子Norm≈R₂²。用同Z全部坏位的O(X^(1+ε)logX/p)误差、Dixit与Wu/7⁄64得到R₂=∏奇vℓZ ℓ≫p^(256/103−η)，含全负及全p进零；固定square支已有限。与logZ=O(p)仍相容，未排原完幂。
+
 - **原母函数固定四阶源与三共轭消元**：[R1577](results/R1577-original-fourth-order-mother-source-and-three-conjugate-elimination.md)原两自由槽经(θ+1/2)(θ+3/2)D=D(U)+6m₀(θ+a)P+6m₁P保完整偏置。每支真四阶ODE含实际首项补；特征零两支八解惯性独立，固定8×8矩阵除有限坏p外可逆，显式重建唯一F并给三支源相容。原总极阶3g−2使常项/三次项两核准充分；尚未证实际源失配。
 
 - **原 CM 静态两端及临界 normal 的整角**：[R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1完整Dickson角仍三维/纯核两维，终端的全Cartan字符另核。实际CM μ₃及p共轭靶框给Sξ(0)=H_F(0)=0，仅限三支持支。先施Δ₂再限C，两个端点锁static纯核u_m+3v_m/2及S₀=−32aξ(2c_m−2^m)𝔞^L；同reference old/top给完整该normal式，参考首p和whole FP仍保。

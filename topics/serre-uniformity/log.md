@@ -424,3 +424,11 @@
 - 以真总极阶3g−2及四个指标证明常项/三次项核准充分，得到原母下降的等价源检验；实际r₀仍未排。
 - root核除法、分支、有限矩阵与极界；R1576已推fd4f595abf9ac3db223cee73f30695548c07d930，全部O仍OPEN。
 - 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:54:52 UTC读fd4f595abf9ac3db223cee73f30695548c07d930，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：同一 Z 的真实 S4 角色及奇指数根基下界
+
+- R1578：TU.4反向标记的全部根差比例准确下降固定三次域；平方因子被换位固定，无额外−d扭。
+- 真S4四循环的局部半点判据给好q≥9p²；导子Norm≈R₂²，全部偶指数Z位亦入误差。
+- 亲读Dixit Th3.2、Wu Th1.1、Blomer–Brumley Th1与ERS Th0.1后得R₂≫p^(256/103−η)，不假设GRH或非零调节子。
+- root独核角色、导子、幂Euler、留数与Mellin估计；旧H逐字存档，现有logZ上界仍容许该下界，O0–O6全OPEN。
+- 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:57:37 UTC读d31d8f6fc58481c00bfa763420e5268f3cc9efba，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
