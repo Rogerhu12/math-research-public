@@ -83,8 +83,8 @@ root于2026-11-30T12:01:15.033069+00:00在公共Actions临时partial sparse clon
 
 - **146完整后继。** 同R1152初g/原网/频率空间/时钟/完整18训练+9冻结+9refit、207相21网；改真R1155中性轨载体并加入真实逆向−E终支撑的held残差，固定初g不变，拟合后几何不继承基场。完整源参/closure/身份在run146 complete-delivery。
 
-<!--run146-r1155-neutral-rail-signed-sheets--> Run146 signed-sheets原完整预算已随独立request提交；实际run/PID/数值/退出待原返回，未以提交冒开跑。
 <!--run146-r1155-neutral-rail-cap-and-rim--> Run146 cap-and-rim原完整预算已随独立request提交；实际run/PID/数值/退出待原返回，未以提交冒开跑。
 
 - **145原峰地址。** 三doubled最大曲率均在lower_face握边：cap(0.99512449,.03237280,t1)72.159，joint(−.99512449,−.03237280,t.953125)18.900，signed(.46034229,.03319597,t1)5.830；最坏法弦亦跨|y|≈.03。完整native/doubled原地址补入唯一总note，支持检查窄过渡的真实曲率费用，未冒因果已证。
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull 203c62931aeb22063338360eb6b6edad9ec6f65a
+<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 32047ec32b5872d7b08273d57592b7421821e266
