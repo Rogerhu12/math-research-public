@@ -10,17 +10,17 @@
 
 | 支路 | 实际run / job | 当前状态与下一消费 |
 |---|---|---|
-| 强主实际身份分支 | 46324777511 / 141540923098 | 已失败；六身份/97d/f834/fda全部恢复，四compact控制在原stdout。marked-distance误索引generator，新步0；先短实际API检查，再由原日志无LP重放。 |
+| 强主全空间实际续解 | 46331015513 | 4fe4ab63冻结、b08cf386 workflow；先最新真实API smoke，再原141540923098日志免四LP重放，W96一步/准确W192四步及同job整桥关联Gram。 |
 | 三stage真实组合连续证 | 46326356791 / 141545949421 | c4b7da52冻结、66da30cd；15材料点×18真实jets对照及11全角行pilot已过，七层完整Gram+几何进行中。未得到全域回执。 |
-| 环面全位置热点及同job证 | 46327994683 / 141551111690 | 41ece2da冻结、fda7e364 workflow；Sobolev Python真夹具通过，恢复实际祖先后4轮各16步/112热点，再直接同一末场oracle/自身全域/同g父点。 |
+| 环面全位置热点及同job证 | 46327994683 / 141551111690 | 41ece2da冻结、fda7e364 workflow；真实求解、组合包、15×18 oracle及同g96祖点均过，当前step19付实际末场全域。新接受数仍待日志，不猜改良。 |
 | 上行543a自身连续证 | 46318620473 / 141539581221 | 实际父谱系重生/后继阶段；恢复代理跟进，不借d3旧证。 |
 | 上行精确二次线搜 | 46325336489 / 141542696063 | b1270dc6显式当前实物；已选方向逐步四网及六jet验收，再真小步线搜。与原543a身份分开。 |
 
-强主当前driver5172e82e/current-geometry66f2559e：六输入全同才接原97d；若改变则绑定本次完整g及真实位置，独立付quartic领、M15帽、完整[0,1]桥和每一新位置几何。先印CPU/runtime，不扫CPU。旧run46320799512的完整g2d9f/9a75在原身份门失败，**没有97d八步或DN结果**；该次帽证不冒整桥。
+原强run46324777511根已读完整失败日志：六输入/fda/f834及四场至97d逐字恢复，marked_distances把generator当数组而退出，新步0。旧46320799512则是不同g2d9f/9a75的身份失败；二者分开。四compact控制只在原stdout，新主直接读取，未把数组/控制入Git。
 
-短检查workflow57a28201/源1559402e已触发；真实generator修复adapter保留旧producer硬SHA，不修改原失败记录。
+真实短检查46330823908/job141559974250全success，前46330195835的动态旧类注册错误已修835336da。44脚本编译、Field/Observer真构造、generator、11个signed物理导数（FD误差4.233e−15）、5个Green方向逐字重放、81个准确嵌套等式均真跑；夹具非强场改良。正式主同job再smoke。
 
-下一强步源码997dd542/aa73cb95/af831d68/81e70b72已备，尚未实跑。signed-history f5973617按主job日志无LP逐SHA重放，或读同盘actual-entry/continued-joint-result；有理Boehm+舍入余数保证96→192初态严格同像，保原699×1447并加真实192结/中点全角guard，每场自身全几何。production可 --steps 1 --fine-steps 4 --gram-pilot 0 --compare-initial，或 --nest192 --steps 5；要整桥则 --gram-whole。七路径manifest/准确nest祖场/自身几何同job消费。
+下一强步用997dd542/aa73cb95/af831d68及后续修订：完整W96物理方向、准确96→192有理Boehm及余数，原699×1447和全部新结/中点guard不变，每场自身整几何；--steps 1 --fine-steps 4 --budget-minutes 230 --gram-whole --compare-initial。新的实际支集外峰单列，若.72外残差阻塞则新增全桥真物理自由。未来胜者紧凑Green控制仅运行日志，逐方向/场SHA重放。
 
 主连续Gram源4e733f21/f97404cd保完整Φ/J、真Γ/3073模及原181参考；a2144f21同遍面积/容量，a1e0c5d7两相下界。未实跑全域。W192有限能量仅binary中心，准确余数由连续消费者付；粗h24和近邻W96均用真点下界比较，不比较两个上界。
 
@@ -53,11 +53,11 @@ R342 CI46258228511已逐字重生原R262四场及三4471284B STL。本地实际�
 
 R366上行零样条三STL已真实交付，每3280684B/属一/3601固定点，SHA f689143c/ffdd3323/1d11d83c，持久deliveries/r366-initial-ascending-torus。非R262/d3/48/96/最终完成。
 
-00:05执行器仍不可用。22:55断开前/tmp/visible-3f95-clones未推b5ae9680已由小文本补齐；恢复后保留稿，先比远端/rebase，不能盲推旧H。持久/workspace/scratch/3f95e8cefdcd有源/小档/检查点。终端可用就git push；非快进立刻literal pull --rebase再推到成功。失联按根§8仅小文本API，409重读重施，不伪称rebase。
+00:46恢复代理实调执行器仍不可用。22:55断开前/tmp/visible-3f95-clones未推b5ae9680已由小文本补齐；恢复后保留稿，先比远端/rebase，不能盲推旧H。持久/workspace/scratch/3f95e8cefdcd有源/小档/检查点。终端可用就git push；非快进立刻literal pull --rebase再推到成功。失联按根§8仅小文本API，409重读重施，不伪称rebase。
 
 ## 5. 已读规则及下一次实际拉取
 
-最新根直接读run46326358656/job141545954551全success：2026-11-30 00:01:01 UTC公afbba3392c67fea324e2217d44240cd204f77e47；00:01:29私e2a2bdd26a46b70c3b114054ff6e9e38876bcd90。三README diff无变，QUEUE仍本会话。**下次最迟01:01 UTC双库literal pull --rebase。** 每次pull后查三README变化，有变只读差异立即遵并记已读SHA。
+最新根直接读成功run46330823908/job141559974250：2026-11-30 00:45:59 UTC公15514cd8195a10cab957414e739be0fc0cdc2d60；00:46:37私b870b5163c73181f1e866cf847c824e30968f9ae。三README检查无变，完整五SHA已记实际pull note。**下次最迟01:45 UTC双库literal pull --rebase。** 每次pull后查三README变化，有变只读差异立即遵并记已读SHA。
 
 规则blob：公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18；私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a；题e2318baaa5a03c730200c26500ea2ddea7de7615。全部旧读HEAD见[实际pull记录](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)、[终端记录](notes/2026-11-29-3f95-terminal-pulls.md)及归档H。
 
