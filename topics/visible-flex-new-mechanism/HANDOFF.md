@@ -26,7 +26,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，$E(3)$�
 
 同g800ba02b…、96片turn、中央弧长6/5。H19/H21的48与H18/H20的43独立，不合并接受数。
 [真48首次独网](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)：run46475341987在0提案缺replay_scales失败，4059新/1231588183468ns；η.89542746、κτ2.4408195、球−.0524403。修复run46482911485直接复用已付独网、原峰和真实两翼/帽姿。
-[原43的周长/空间高度真实返回](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md)：run46480590697/job142066508483于18:55:58自然结束，0接受/8试/11555新unit/2939659094980ns，仍43；官档15412345580/13613B/SHA740e441f…。整圈水平支撑图两翼均在正投影条件失败，真实替代图仍给8空间试步；.105步首网η .8955354418，却κτ2.525598823/球平方−.04831583868，未改善整体。原g及物理坏点继续保留；新δmat和δE没有测，旧宏动门只记历史。
+[真43周长/高度返回](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md)：run46480590697为0/8/11555unit/2939659094980ns，官档15412345580/SHA740e441f…。支撑图失正后真替代图有8试，η下降但曲率变坏，保43；新δmat/δE未测。
 
 [完整Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)有原腰解析精确g正宽初领、首项修正和任意幅保自旋球扭；不授完整肩。H23 run46485032592从真48构造完整两折翼及其XYZ修复。后继以真实Cauchy全腰/有限球扭、完整端矩和共同Cartesian原函数推进，并用新δmat两端导；所有原物理谱峰保留。整体同g、曲率/双序球和材料幅度仍开。
 
@@ -52,7 +52,9 @@ run46485861287直接从真16求 [全自由盘Dirichlet](results/R940C-the-full-f
 [全角径速](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)给全p/t原F0、完整硬二jet及精确g_ss；原长>1.72/弦<1.65，早时三矩IFT、后时正四矩及真反标。解析单位turn与有限五次真速度分清；没有横Gram、秩二、曲率或嵌入结论。实际用低频方向和真实曲率/全球，不以高曲率存在网充数。
 
 [早铰完整肩实返](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md)：run46484735485，25节点/100试/0工作/0全门，610290953490ns；官档15410895985/214024B/SHAdaff2810…。η3.521255426/κτ9.577661681/球比1.561534284，硬盘余正但肩侵+.0325919493；新δmat未测。真实四数组恢复后继低频三矩/双手性。
-[同标签双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给任意概率权的proper/improper两下界、分别拟合的有限上界、精确binary四元数PSD及真实位置误差扣除；D0<2.682时足够材料下界.8046，δE另用真实弦长增量。七个新科学文件从早铰真实四数组恢复，完整肩三端矩低频空间方向、原材料反图及两手性同解；新全角/时间节点与中点的三Gram、曲率、全序球继续实量，不再使用H/旧tip接受门。finite comparison和连续完成明确分开，旧tip只保历史。
+[材料双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给两手性权下界、有限上界和binary有理PSD，须扣真实位置误差；足够δmat .8046，δE另证。七源已由35fe0fc8…实际推送，从真实四数组做低频三矩/全肩/原材料反图与新配准，连续仍开。
+
+[两硬运动的完整嵌入环境延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)：在上盘同动坐标用真实新铰(h,f)，水平h_x>0、固定X的f_v=sec(θ−β)≥1，径向饱和与单调竖直剪切给全R³的C²微分同胚，原F0逐点起、全下盘和上盘开领二jet精确匹配。三独指数mark的非水平/非竖直圆心面及水平切平面排除镜像，保δE>0。数学新turn取单位速度；finite新五次仍须实际测其速度/逆图，旧mild按真初形允许。该证明给完整嵌入的种，不授同g、reach或δmat下界；后继整体XYZ修正另读全物理量。
 
 原强制正径/对径排除只限旧下盘及原具体上姿；原全角解析领宽1/4096/三Gram<1e−11不转授新铰或finite原函数。旧半幂障碍不排一般C²。
 
