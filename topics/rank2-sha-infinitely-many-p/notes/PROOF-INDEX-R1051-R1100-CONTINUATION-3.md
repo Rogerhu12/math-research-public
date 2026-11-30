@@ -481,3 +481,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：真正 p³ companion 的残余 finite Kummer 线等于原 usual 线（2026-11-30）
 
 参考 Heegner 迹及偶层 Nekovář 给参考 A/Q 的 rank0 与 whole Sha 有限。对真实全实 Hecke 作用，在全部 p 素位同时最大阶化后，用全正弱逼近调 inverse different，再用真实 [p^b] 因解清分母，得到供 CT 使用的 prime-to-p 极化；原 proper p² 极化仍用于原高度比较。有限 O-平衡交替配对给参考残余 Sel 偶维。旧 E1 的零 usual 群和 Poitou–Tate 双曲平面于是强制新旧 p-Kummer 线相同；实际单位 twist 传给 E137 与 E959，识别整个 usual 残 Sel。原正 Sel 的上界仍待证明。 [完整证明](../results/R1082-reference-fixes-the-actual-residual-kummer-line-at-p3.md)。
+
+### R1082：完整 137 尖点和的一个确切 Betti 非零判据（2026-11-30）
+
+在实际 X0(32p³) proper 正 Betti 格，固定 w0={0,∞} 与 w137=Σχ137(a){a/137,∞}。非 Eisenstein 相对提升整且唯一，w0 的真实两旧箭读数为单位。完整 Gauss 比给 w137 在物理 eigenclass 上的估值恰 2vλP_t(L)。G_t 的前四项在原 Z_p 系数中展开，故 B_(p−2)、B_(p−3) 恒为0 modp，而 B_(p−4)≠0 等价于所有真 t 的 Heegner 指数1；由已证两位界即得原 usual Sha 有限。该值可在总 fiber degree≤4 的三维 localized proper 子层读取，但必须保中央 Iwahori、两 p 框与全部136尖点；无限素数的非零尚待证明。 [完整证明](../results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)。
