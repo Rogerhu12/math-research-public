@@ -93,5 +93,12 @@ const hashes = {
   graph: save('linear-graph.json', {graphs, gains}),
   port: save('linear-port.json', {cut, linearSlope}),
 };
+const parameters = {...physical.parameters, modes: cfg.modes, spacing: cfg.spacing,
+  depth: stages.cells.length, physicalDepth: stages.rawDepth, shootingParts: stages.parts,
+  steps: cfg.steps, quadrature: cfg.quadrature, linearFar: cfg.linearFar, linearSteps: cfg.linearSteps,
+  linearMethod: 'stable-momentum-cusp-subdivision', projectionFloor: cfg.projectionFloor,
+  farPadding: cfg.linearFar - stages.rawDepth, nodeIndex: 0, rhsEvaluation: 'split-linear-flux-v1'};
+hashes.solver_port = save('solver-port.json', {modes, parameters, cut, linearSlope,
+  source: {config_sha256: hashes.cfg, graph_sha256: hashes.graph, linear_port_sha256: hashes.port}}, 2);
 save('summary.json', {scope: 'New finite M3/M24 linear physical tail', hashes, stats: physical.stats}, 2);
 console.log(JSON.stringify(hashes));
