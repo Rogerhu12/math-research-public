@@ -207,3 +207,9 @@
 - root全481并08eb §2–5/10–12定点核同B权Rb/n、CF/k/λ/γ；完整奇部四极式及TH0/H0 monic恢复、全部ε2/Ev迹误差、det双负号、nK/iK付款和原双点adj trace/det、2nK4及有限尾逐式手核。geometry全481另08eb §1–2/4–5/10–12独审一致。
 - stable只独立核显示终端31从两立方差/PT/Pδ推出，不扩大为全文审。完整h/恢复/基/旧逆/nil/∞两图原源返回，未反a/A/D/ξ/χ，不宣全Φ0空；0程序/import/AST/pilot。root另已全读δ0新source1452/input771，等待geometry独审，尚无注册或执行。
 - 4151实际pushb9924e94d0331e72e6614c17f4d7646b31b2516c于23:35:52.945983，真pull/read1a0502d56a3d9b919d0817dfb7ce0d982efe88e5于23:35:49.610340，两README未变。本次exec仍不可用；23:39私库API只读README1cc6a185不变，QUEUE会话状态准确，明确不算实际pull，21:33后的缺口未虚填；旧尾全冻。
+
+2026-12-01 07:45 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4153全新固定输入事前登记：sourcecf9cbedd9238f01421d1e9a4b98dd86ef3f4e23b 56536B/1452换行 SHA256d335f88b70c011944a8f03bd2f7ef6c7fd9f469b60e1f81f00970efde05f9284；input2e7d4dce961db85d401a9b955407c71a96413706 27715B/771 SHA256fd29a9f64f4322c685aac98524120d7c94c696ce2aa5d4eda4dc01f4f01f1289。原未执行bfb源码仅补未成员φ^e输入返回成cf9c；旧input7147仅两文案改成2e7d。所有草稿0执行/import/AST/pilot。
+- root全源1452/输入771并755通用BRat/CF/DAG/API静读，geometry全1452/771及c5d/a2e定点独审均通过。真实D/Fa=F*+RM/2与E0/N0/weightedE/P全桥、RM²和RMqB、N2两曲率、所有κ权和I45–54原有限差逐手核；canonical两文案差回读同。
+- 全15+RM实际64乘积先成→一次完整QQfactor/全部37模数商；S0字段只S=φq原支持/原幂，valid字段所有64模型余商/64scan后唯一1。member全model/RM→15actual NUM/DEN/κ实际expanded回乘；nonmember全必要商矩阵及φ^e全37厚输入保。完整inverse Bezout、old支持付款、原幂/闭积/PMATH/实际DENκ有限DAG先定，不删未知因子或nil，不迁任何冻结尾。
+- 唯一ISP-8542-20261130-unit311-equal-delta-zero-finite-m-all-fields-full16-free4-one-first；Python3.12.14/flint0.9.0，单START全部导入/构造/因式/字段/输出120s，RLIMIT_AS1GiB/外135。原生流程先实际pull核两README、准确main登记后同SHA唯一执行。4152实际pushf09c031fd2aed2b69cf3ed4be646ab723d682ae4、read6f6b7a91bb40345a2dea36637c3a31e427540dac于23:41:56.882684；private缺口照录。当前不预报成功/δ0空，结果待真receipt。

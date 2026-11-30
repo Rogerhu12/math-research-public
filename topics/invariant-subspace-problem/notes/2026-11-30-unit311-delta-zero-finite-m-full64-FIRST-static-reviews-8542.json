@@ -1,0 +1,43 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registration": 4153,
+  "source": {
+    "blob": "cf9cbedd9238f01421d1e9a4b98dd86ef3f4e23b",
+    "bytes": 56536,
+    "newlines": 1452,
+    "sha256": "d335f88b70c011944a8f03bd2f7ef6c7fd9f469b60e1f81f00970efde05f9284"
+  },
+  "input": {
+    "blob": "2e7d4dce961db85d401a9b955407c71a96413706",
+    "bytes": 27715,
+    "newlines": 771,
+    "sha256": "fd29a9f64f4322c685aac98524120d7c94c696ce2aa5d4eda4dc01f4f01f1289"
+  },
+  "root": {
+    "source": "cf9cbedd9238f01421d1e9a4b98dd86ef3f4e23b",
+    "sourceNewlines": 1452,
+    "input": "2e7d4dce961db85d401a9b955407c71a96413706",
+    "inputNewlines": 771,
+    "result": "passed",
+    "mathExecution": 0,
+    "review": "完整源1452/输入771逐行静读；重手推actualF=F*+RM/2、E0/N0/weightedE与完整weightedP含RMqB，四ordinary model tags回15；κ完整Laurent/weights不可bare1。paidpurem支持与37桥先于逆/支持零wholeφ；validfree4的全64构造后全64scan/唯一1；双monic所有余商，field所有inverse Bezout与实际polylift；RM/qb/qB回15 actualDEN/RAW，baseclear仅旧支持。nonmember完整理想商及φ^e全37厚输入不冒thickquotient。原重数有限和、全积公式、factorcontent/Pmath替换、最终κ DEN DAG全部无额外逆。time120包括newinput/onefactor/fields/output，1GiB/outer135不重启。原物理I45–54所有δn/F/Sell/C/trace/D/kappa v费用纯证明完整。定点755 110–175 BRat、1080API、1107–1185CF Euclid、1330–1385DAG静态核复用，无旧数学entry。只待input两文案修正与独审，不先登记。",
+    "inputCanonicalBytes": 27715,
+    "inputSha256": "fd29a9f64f4322c685aac98524120d7c94c696ce2aa5d4eda4dc01f4f01f1289",
+    "inputDeltaRead": "旧全771已审，canonical只line395去两backslash及412对→项，根fetch全字符串精确比对，无数学变化",
+    "readyToRegister": true,
+    "independentFullReviewReceived": true
+  },
+  "independent": {
+    "agent": "r150_open_geometry",
+    "source": "cf9cbedd9238f01421d1e9a4b98dd86ef3f4e23b",
+    "sourceNewlines": 1452,
+    "input": "2e7d4dce961db85d401a9b955407c71a96413706",
+    "inputNewlines": 771,
+    "result": "passed",
+    "mathExecution": 0,
+    "review": "全文1452源与771输入，canonical两文案精确差核同；trueD DV/Factual/RM E0、N0→qb/weightedE→qB含RM²及weightedP→FP含RMqB手核；N2两曲率/fulltrace。全15+64先成、一次factor/37桥、支持零仅S=phi q、valid全64/唯一1、所有inverse/余商方向；member NUM/phi/models→actual15 DEN/kappa，nonmember完整乘法商及37phi^e原输入无冒thickquotient。原幂/闭积/Pmath/实际DEN κDAG精确、标签快照；I45–54全部原差/同delta支持/payment scope。定点c5d§1–2/4–5/7/9–10、a2e§1–4、此前已审b4a/e75，未冒旧库复审。0程序/import/AST/pilot/改源"
+  },
+  "preparationMathExecutions": 0,
+  "invocation": "ISP-8542-20261130-unit311-equal-delta-zero-finite-m-all-fields-full16-free4-one-first",
+  "oldSourcesNeverInvoked": true
+}

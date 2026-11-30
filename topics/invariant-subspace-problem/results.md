@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／等边δ0完整有限m、全字段16行64列唯一 FIRST 登记** — [r150-unit311-equal-delta-zero-finite-m-whole-fields-full16-free4-target1-first-8542-input.md](notes/r150-unit311-equal-delta-zero-finite-m-whole-fields-full16-free4-target1-first-8542-input.md)。全15真来源及RM原桥、κ全Laurent；支持零普通返回，所有有效域全64扫描/唯一1，expanded15原base和原重数/全积；结果待真实回执。
+
 - **unit211／真实中心残余二次 h 整零面的普通排除** — [R150-appendix-unit211-marked-cubic-entire-zero-centered-residual-linear-coefficient-zero-original-odd-cubic-dual-rest-exclusion.md](results/R150-appendix-unit211-marked-cubic-entire-zero-centered-residual-linear-coefficient-zero-original-odd-cubic-dual-rest-exclusion.md)。全最高梯度奇部保P(v2)，从真实双点rest的三迹和基行列式回2nK4，再用旧逆误差返1；只付款合法中心h，保全nil和两R图。
 
 - **四邻总和二／真实 K 全系数的首一二次理想模及相对尺度六次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-K-quadratic-neighbor-full-coefficient-module-and-relative-scale-sextic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-K-quadratic-neighbor-full-coefficient-module-and-relative-scale-sextic.md)。保同一邻值根的全27和四mean 2×54/62呈示，primitive四列全零斜率厚度，以及真实尺度首一二次—三次塔和六次必要式。
