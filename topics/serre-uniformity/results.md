@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原半点单位的显式立方与九次圆分方向**：[R1588](results/R1588-original-fixed-halfpoint-cube-roots-and-marked-ninth-cyclotomic-direction.md)原U₁/U₂给显式整立方根，U₀在D₃深1/2故唯一非零立方线。原Li类变为−zi加a₀U₀；原a₀有三处首位读取，允许零。固定Δ_R类准确为ζ，域为H(μ₉)；交比与真Weil方向独锁−αs=1，所有实际Z位的Frob为(ℓ^f−1)/3。全负k1时同一原zi当地满二维，未排所有支。
+
 - **原模九全部三个Miller商与同步立方检测**：[R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
 
 - **原三处整标记与精确三角色导子**：[R1581](results/R1581-original-integral-three-adic-mark-and-oriented-cubic-conductor.md)同a₃=0经实际晶体全忠实、剩余不可约唯一格及局部中心化子，整T₃同构提升原指定mark，故Θ在所有3位恒1。d处联合驯惯性至多4阶，Norm condΘ=R₃²。固定C=E=H₂^ι；负ℓ的𝔷侧二次惰且为唯一分歧度二位，原Ξ的S=O度一位未歧，Θ(Fr)=ζ₃^(−(ℓ+1)/3)。未得全局排除。

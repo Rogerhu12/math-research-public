@@ -24,6 +24,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1588](results/R1588-original-fixed-halfpoint-cube-roots-and-marked-ninth-cyclotomic-direction.md)原U₁/U₂给显式整立方根，U₀在D₃深1/2故唯一非零立方线。原Li类变为−zi加a₀U₀；原a₀有三处首位读取，允许零。固定Δ_R类准确为ζ，域为H(μ₉)；交比与真Weil方向独锁−αs=1，所有实际Z位的Frob为(ℓ^f−1)/3。全负k1时同一原zi当地满二维，未排所有支。
+
 [R1585](results/R1585-original-signed-denominator-three-adic-depth-and-marked-cubic-Frobenius.md)原两ψ值与三处真好盘偶导数给Z_*=(Z/3)Z、k=v₃(p+1)时v₃(Z_*−1)=k且首位为−(p+1)/3ᵏ。全负同一实际ℓ满足v₃(mℓ)+v₃(ℓ+1)≤k；其H_w原F射影模3^(k+2)已非交换。k1时原三个L_i当地张满二维，固定Δ_R非立方；高k低模九全零保留，未排全负。
 
 [R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
