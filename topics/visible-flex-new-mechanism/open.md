@@ -34,7 +34,7 @@ H16 run46444238840/job141937211032运行：仅接真42/15387458588，以容量�
 
 C5后继同时释放真平方距和球向，同一位置微分六jet；固定g的b²与真实支持分记。首名误5019714625ns/0更新已刊，原表复用。
 
-[修后真实返回](notes/R940C-squared-distance-and-spherical-direction-zero-additional-update.md) run46449482980/job141955755154成功但0新增，仍C5；新7636760408ns，官档15392918290/86806B/SHA3d70317f…。97×227η.1565139644，103角D9.967113902/κτ.96546720/宏比.33302661/partner+.57009558/球4.44e−16，仅同体新网。当前读已存方向FD/试步记录定位0接受原因，不重算原科学量。
+[修后真实返回](notes/R940C-squared-distance-and-spherical-direction-zero-additional-update.md) run46449482980/job141955755154成功但0新增，仍C5；新7636760408ns，官档15392918290/86806B/SHA3d70317f…。97×227η.1565139644，103角D9.967113902/κτ.96546720/宏比.33302661/partner+.57009558/球4.44e−16，仅同体新网。[原72试步决策](notes/R940C-the-four-true-direction-checks-and-the-first-curvature-rejections.md)已从官档实读：四FD均≤9.46e−10、72预览皆超曲率，0进整图；最小正gain.035的κτ仍≥1.11916，零步在新偏移标签原未测。新后继接15392918290，先同点零步与17×17开邻域，再持真实P反消径、真半径仿射四主曲率锥及峰处三Hess修复；回溯至.0004。若原形已坏只登记真实改善，不授全门；113×251与111角新整像/全yaw双序球保全部旧峰。
 
 原独立1步run46441058353的η.08679更小但κτ3.64596/球+.06127失败；首binary端点故障另记419527652ns。完整[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)都须其全域条件。原8空间3图供体链与本5步链不混：run46437125506的η.406397/κτ1.035187、两真峰已刊，双峰后继run46441688379仍待返。[精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)reach≥1.08/D<10.8且宏动0，不代此5步形。
 
