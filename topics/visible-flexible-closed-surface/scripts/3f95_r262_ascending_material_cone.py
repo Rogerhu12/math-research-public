@@ -117,7 +117,7 @@ def variation(model,jets,d,precomputed=None):
                      2*dot(u,du)/G[:,None]),axis=-1).reshape(-1,3)
 
 
-def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods):
+def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods,shape_pairs=()):
     """Split the actual weighted directions into disjoint physical radial blocks.
 
     Every returned vector is an element of the original (unreparameterized)
@@ -161,9 +161,10 @@ def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods):
     if not vectors:return [(method,None,dict(columns=names,exchange=[])) for method in methods]
     basis=np.stack(vectors,axis=1)
     jac=[np.stack(k,axis=2) for k in variations]
-    groups=[curvature.loads(m,j) for m,j in zip(models,jets,strict=True)]
-    cut=np.concatenate([c for c,_,_ in groups])@basis
-    slack=np.maximum(0.,curvature.RESERVE-np.concatenate([k for _,k,_ in groups]))
+    groups=[(curvature.loads(m,j),curvature.RESERVE) for m,j in zip(models,jets,strict=True)]
+    groups.extend((curvature.loads(m,j),reserve) for m,j,reserve in shape_pairs)
+    cut=np.concatenate([a[0] for a,_ in groups])@basis
+    slack=np.maximum(0.,np.concatenate([reserve-a[1] for a,reserve in groups]))
     quadratic=[(np.stack(v,axis=2),np.stack(u,axis=2)) for v,u in zip(radial,angular,strict=True)] if use_major else None
     result=[]
     for method in methods:
