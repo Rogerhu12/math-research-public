@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T18:39:36.216562+00:00在公共Actions临时partial sparse clone真实git pull --rebase至6eb9cab9eab51d7a0615b2fdbcb39ac48002ee16；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T18:43:39.191265+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ad8b5afd40adca5bee691c746d3bc476539bc252；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -170,7 +170,7 @@ root于2026-11-30T18:39:36.216562+00:00在公共Actions临时partial sparse clon
 
 - **R1210。** R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带上不可exact延拓，允许下帽/整空间壁自由；同任正reach下连误差→0序列亦排。用实际g_j最短路的空间曲率界先取uniform极限，再二差得C¹,¹，不假定g_j导数受控；非量化正floor不冒1ppm。关键帽小开片在握区外，继续释放帽或换真实g。
 
-- **153完整实际入口。** source8c3aede8c58910abd34bb45ebedf842cf95bd803/run46484021258；cap/joint/signed真PID3884/2564/2729（18:25:38/16/23Z）。三个原小note均实返17项完整源绑定；原152参数/g/几何/种子/全部18训练9冻结9refit及207相21网逐值共享。仅三角化前统一舍入别名，原collision/全法球守卫保；尚无本批已读完整科学阶段，不能冒修复成功。
+- **153完整实际运行。** source8c3aede8c58910abd34bb45ebedf842cf95bd803/run46484021258；cap/joint/signed真PID3884/2564/2729。cap18:39:32原27873B/Gitb7c51f1d50d893917a38d5ebf8c99f3a0d53c0d0：stage00五步四接受，doubled g=.0025020124924792298/II7.122148925937901；实际末网22347顶点/euler2/单连通且边关联方向0错。完整原152参数/g/源/预算共享，首阶段越过collision不冒ppm/全管，原后缀继续。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 037422276d5a7479bceee636265a900f7bf7afdc
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull 7e16622fb080b258409b283a64c0b789972807e1
 

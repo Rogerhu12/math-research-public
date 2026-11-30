@@ -53,3 +53,5 @@ R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带
 153 六件完整新源/control包：`computations/run153-r1193-whole-fixed-metric-request.json`和`run153-r1193-whole-fixed-metric-complete-delivery.json`绑定17项完整科学源。原152完整参数19568B/Git207bd7644666a4dd99edb8b244e58ef64fe95ecd原样共享，全部fixed_geometry/settings/三家预算不变；显式Mesh factory修原scalar及三角化前二维舍入重复，命名节点优先且不同保留rim/侧角不按短弦删。原所有Rows/法球/空间目标/幅值检查与完整native/doubled/refit终端均复用；异常只补真实非self最近pair。原内层152返回格式公开复用，外层153真source/run/PID及实际构造whole SHA区分。待实际全量返回，再按真实瓶颈继续；原148/150/151/152仍按各自完整后缀执行。
 
 R1209在R1205真实整.625纵区间与完整两侧返回中，以两真实肩窗解非线性两端射击；同场两单位速度、真帽开领六jet/完整经线位置架返回准确。给真实空间mixed非零响应及两导数代价；全mixed与纵向被动封口/宏tube未付，不能冒全g。 详见[完整R1209](results/R1209-a-nonlinear-two-rim-shooting-problem-on-the-full-R1205-meridian-and-its-actual-spatial-mixed-response.md)；继续解剩余混合行与两个纵向join，不能继承R1205宏管给尚未闭的扰动。
+
+153原cap 18:39:32完整27873B/Gitb7c51f1d50d893917a38d5ebf8c99f3a0d53c0d0真实stage00五步四接受，doubled g=.0025020124924792298、II7.122148925937901、ordered6.85580553734623；相1held=.23462558916265328/握=.20759100077629603。实际六种mesh末网22347顶点/44690面/euler2/单连通、错误边关联及方向皆0，原collision保留。仍非1ppm/全t连续管证，原全部后缀继续。

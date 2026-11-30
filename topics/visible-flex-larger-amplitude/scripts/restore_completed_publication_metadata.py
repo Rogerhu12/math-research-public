@@ -148,14 +148,51 @@ def encode_delivery(original, identities, inputs):
     return serialize(out) + b"\n"
 
 
+# The original public request already contains these complete protocol declarations.
+# Resolve this outer representation before applying the prior delivery layout.
+SHARED_DECLARATIONS = "$original_request_summary_fields"
+SHARED_NAMES = {"scientific_budget_source", "scientific_protocol", "direct_input_lineage",
+                "compact_readout", "budget", "family_execution", "fixed_analytic_target"}
+
+
+def restore_request_summary(root, sources):
+    declaration = json.loads(serialize(root[-1][1]))
+    if declaration["schema"] != "closed-original-request-summary-v1":
+        raise ValueError("unknown original request-summary layout")
+    fields = set(declaration["fields"])
+    if not fields or not fields <= SHARED_NAMES or "request" not in sources:
+        raise ValueError("unexpected original request-summary fields")
+    restored = ObjectPairs()
+    recovered = set()
+    for name, key, value in steps(ObjectPairs(root[:-1])):
+        if name in fields:
+            marker = json.loads(serialize(value))
+            if not isinstance(marker, dict) or list(marker) != ["complete_original_request_field"]:
+                raise ValueError("invalid complete request field")
+            value = at(sources["request"], marker["complete_original_request_field"])
+            recovered.add(name)
+        restored.append((key, value))
+    previous = serialize(restored) + b"\n"
+    oid = hashlib.sha1(b"blob " + str(len(previous)).encode() + b"\0" + previous).hexdigest()
+    identity = [len(previous), hashlib.sha256(previous).hexdigest(), oid]
+    if recovered != fields or identity != declaration["previous"]:
+        raise ValueError("the previous complete delivery differs")
+    return restored
+
+
 def restore_delivery(data, identities, inputs, table_paths):
     root = tree(data)
+    sources = None
+    if isinstance(root, ObjectPairs) and root and root[-1][0] == compact(SHARED_DECLARATIONS):
+        sources = check_dependencies(identities, inputs)
+        root = restore_request_summary(root, sources)
     if not isinstance(root,ObjectPairs) or not root or root[-1][0] != compact(LAYOUT):
         raise ValueError("final layout declaration absent")
     meta = json.loads(serialize(root[-1][1]))
     if meta != {"schema":SCHEMA,"dependencies":identities}:
         raise ValueError("external source identities differ from document")
-    sources = check_dependencies(identities, inputs)
+    if sources is None:
+        sources = check_dependencies(identities, inputs)
     used = set()
     touched = set()
     count = 0
