@@ -53,3 +53,5 @@
 - [134完整原预算交付](../computations/run134-positive-clamped-mast-spheres-delivery.json)：三家真实有限初g，原18/9+9/207/21全保。
 
 - [R1061](R1061-a-nonround-closed-torus-with-elliptic-sign-preservation-and-a-free-terminal-slab.md)：同一厚闭体全几何及自由末slab，原全g误差.544375。
+
+- [R1072](R1072-both-diagonal-rows-on-the-entire-thick-torus-and-the-parallel-slice-shear-obstruction.md)：同g整闭体两对角exact；大mixed/真实面积亏及精确平行片子类阻碍范围完整。
