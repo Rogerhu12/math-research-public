@@ -195,3 +195,7 @@ GitHub REST workflow_dispatch明确返回403 `Resource not accessible by persona
 ## 2026-11-30 07:55 UTC — R133同一真g的实际前缀/准确短领C²接缝
 
 [R133](results/R133-q20-actual-prefix-exact-collar-splice.md)对原完整张量终端三项Cartesian差用整数加权Wiener代数严包，再在真实最后跨度作准确五次两jet修补：位置<2.535e−12、一导<3.899e−8、二导<.000505，整图相对原真g误差<1.376e−7、实际主曲率<8.001、support>.34899。根全文独审Wiener误差传播、残差逆/平方根、Hermite控制列及几何运输；补读TruePrefix固定切口坐标全部源码，统一原rCut/wCut的binary atlas，消除名义/导出端口混用。原宽未量化的准确短领可缩短拼入，整个开放环带嵌入和完整像旋转距离仍保持；没有推成全t固定前缀、闭帽或完成。小回执SHA eaeed4cd…保全部严格分数。
+
+## 2026-11-30 08:17 UTC — 原完整q20同输入24→32模与真实审计入口
+
+[原全深频率输入](notes/2026-11-30-605683e0-q20-full-frequency-input.md)绑定.06375完整packet SHA2a28cb52…、全1153点/原物理g/384角；M24只补原来未付的全DN/audit，M32用原Q/L remesh解新momentum后真实73792行Newton，不给旧π补零。首完整F及1152流J块逐项SHA、原远界和原门保，真接受/失败全态即时远存。根实装及代理独审通过；尚无新升模接受。此前“首F/J逐位”准确含义是完整源状态不变、实际全F/J重算及范数/原域读回逐位；旧包未保存全J，不能理解为与旧J每项逐位对比。此新入口另存完整F/J指纹。

@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`58b5cb154b60b2b0ac5cc495355a0386042b9ffa`（2026-11-30 07:56 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`5fcef874d28cecbe545e7a70ab3af96978c1a336`（2026-11-30 08:18 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`dff12067fde201b488d4a481adc2847fa00620c6`（2026-11-30 07:49 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后旧本地字节丢失，双仓已重克隆/真pull；按原Actions ID恢复所需完整场到`/tmp/held10-605683e0-artifacts/`，未取回者不得冒路径仍可用。
@@ -25,7 +25,7 @@
 
 实际新续算：G run46363198090已新增7档原接受，[最新完整G006](notes/2026-11-30-605683e0-slow36-G006-field.md)为G=.06284835774662056/M24/1325点，RMS1.9935002e−7/metric9.6307185e−7，artifact15352787103全场已回收；它仍继续，前档15351763865也保完整。S36 run46363198290尚无新接受回执。二者源`1eedcedfc`；q20原4×16 run46363534336（`f30ddb59`）仍续算。mixed64 run46364730029/job141667663757（`0fe13c815`）从真post-Newton场接新J，max_nodes=12000而原门不变，暂无新接受。
 
-q20 [16×4真实返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)：run46365317566/job141669560549将原289状态保留并以原RK插到1153点，原每段64步不变；.01全部55344行一次全Newton后4.063023479999366e−11过门。旧4×16收缩13872行却2.7590008145e−8未过，非精化收敛证明。官方artifact15352856727/fine-response SHA0bba09f2…已实取；新run46366984180（源2d533bda7）直接接此原场，逐位全F/J已本地复现，继续后续倍率/真DN/固定前缀耦合。
+q20 [16×4实际原返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)首次.01全55344行4.06302348e−11通过，旧4×16收缩仍2.759e−8未过，非收敛证明。run46366984180继续同源全高度倍率；[当前.06375完整场的24→32模入口](notes/2026-11-30-605683e0-q20-full-frequency-input.md)已绑定15355836649/完整SHA2a28cb52…，实际Q/L升模及全DN/audit进行中，初场/首全F/J指纹逐一远存。
 
 新恢复代码集中`scripts/resume_605683e0/`；q20、G/λ和几何/文献代理并行，根统一提交/推送/Actions。代码入口不算求解结果。新真接受须立即保完整场，避免只依宿主退出上传。
 
