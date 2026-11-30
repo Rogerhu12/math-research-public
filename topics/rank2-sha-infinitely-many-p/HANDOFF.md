@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 aba36f4f2d6887f3617e72dee5dc2a203c6f39e9；私库 31f21367ca1720bdd5ac643ed582b20f6b8e678c；2026-11-30 02:58:48 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 7dabfee791b0324ab47f20e2de3bbd5779b49178；私库 161f6d51cb2fa704a2a468d4e2b78b9f9f65570d；2026-11-30 03:02:13 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 02:58:37 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 03:02:08 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -43,7 +43,7 @@ zero/even-U det=qᵃ389r用正号c；single用旧c11且属号χF(389)=−。全p
 [原完整塔](results/R1084-full-wild-anticyclotomic-tower-and-simple-zero.md)：bad只需正可除余秩≥3，各b真Kolyvagin/CT4给D_bY_b∈p^b，Y=IZ唯一，bad⇒Z0=0⇔Y∈I²；不假H²消失。
 [真ordinary点](results/R1084-positive-ordinary-point-of-full-first-derivative.md)付整Kummer饱和、restriction单射、c号/Qp下降、m logQp^der/p=−α⁻¹W；Qp非零即可，不局限首位单位。
 [真AS/LT坐标](results/R1084-research-prime-wild-physical-as-lt-coordinate.md)付v^p−v=1/√−p、d=w+w^p及真实389运输；[双真实截面与jet](results/R1084-two-actual-ideal-sections-and-finite-steinberg-jet.md)付全pb消相位、旧Kummer augmentation与B-trivial底独立、canonical nilpotent jet。小范数ideal含389时重建目标本征线，不能推被杀旗。
-[固定5/2权首系数](results/R1084-full-ramified-jet-and-weight-five-halves-coefficient.md)已根核真格Q=−pa²−vw、norm1线性化、4ε的全方向质量；只首系数内在，非任意Hecke本征。[全精度双旗harmonic](results/R1084-paired-flags-all-precision-and-harmonic-theta.md)已核：真质量1两旗、λ角/原上一层、单权n=p²ʳ或2p²ʳ−1给全pb；所有系数同b内在。附全b Cheb同时杀旧父并保Z0完整阶，非只残余。新b1坐标有硬联络项a·m_s，调参考只动v·m_s；不能由首窗/Sturm自动推出所需非零。[固定属2核](results/R1084-fixed-siegel-kernel-and-horizontal-proper-class-trace.md)已核：真Gram [r,b,c]、η=(1+x)/2、两Lie/389及Aut质量；有限乘子层级独立r,t。p∤h时各proper类取good水平素首项的模pb系数和=4εhαᵇΛlocZ₀，保全部radial且全类相消。只在这些good代表间独立；不是任意SL₂基变换不变的通常Bessel period。尚缺该完整和非零；全类数扩展根审中。
+[固定5/2权首系数](results/R1084-full-ramified-jet-and-weight-five-halves-coefficient.md)已根核真格Q=−pa²−vw、norm1线性化、4ε的全方向质量；只首系数内在，非任意Hecke本征。[全精度双旗harmonic](results/R1084-paired-flags-all-precision-and-harmonic-theta.md)已核：真质量1两旗、λ角/原上一层、单权n=p²ʳ或2p²ʳ−1给全pb；所有系数同b内在。附全b Cheb同时杀旧父并保Z0完整阶，非只残余。新b1坐标有硬联络项a·m_s，调参考只动v·m_s；不能由首窗/Sturm自动推出所需非零。[固定属2核](results/R1084-fixed-siegel-kernel-and-horizontal-proper-class-trace.md)已核：真Gram [r,b,c]、η=(1+x)/2、两Lie/389及Aut质量；有限乘子层级独立r,t。p∤h时各proper类取good水平素首项的模pb系数和=4εhαᵇΛlocZ₀，保全部radial且全类相消。只在这些good代表间独立；不是任意SL₂基变换不变的通常Bessel period。[全类数扩展](results/R1084-all-class-numbers-horizontal-proper-class-trace.md)已核：Γ保未分歧e层，Tf全迹；先在全局无p挠MW模除pᵉ，再约化，系数4ε(h/pᵉ)αᵇΛlocZ₀，h/pᵉ不强称单位。实际βᵢ根域付全aux分裂与共尾精度Cheb；bad⇒所有允许D的完整good代表和零。仍缺其中一个全和非零。
 
 ## 计算与继续
 

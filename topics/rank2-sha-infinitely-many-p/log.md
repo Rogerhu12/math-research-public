@@ -146,3 +146,6 @@
 
 - 2026-11-30 02:58:48 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表固定属二Hom² θ核与完整水平good代表类和。root逐项核Gram—真实水平箭双向、kernel/quotient两个特征根、Aut质量、有限乘子层级、λ角及全类radial抵消；明确补入good代表限制，防止把高层局部测试函数系数误称全SL₂不变Bessel period。此前H逐字归档并保全部旧链。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开aba36f4f2d6887f3617e72dee5dc2a203c6f39e9、私库31f21367ca1720bdd5ac643ed582b20f6b8e678c，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 02:58:37 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 03:02:13 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表无类数限制的水平good代表全和。root核I_w∩Tf=0、实际未分歧e层、全全球CM点同有限solvable字段、ν角同余及无p挠取消顺序；核辅助βᵢ根关系给相容真直积分裂、-I在额外solvable/congruence层上的平凡作用和仅共尾精度需求。保持h/pᵉ非单位可能性与proper代表限制，未宣称非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开7dabfee791b0324ab47f20e2de3bbd5779b49178、私库161f6d51cb2fa704a2a468d4e2b78b9f9f65570d，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 03:02:08 UTC；执行端均不可用，未执行成功。

@@ -356,3 +356,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：固定属二θ核的完整水平代表类和已证明**：以未改的四元Hom格两列编码真r水平箭，Gram判别−pt，有限乘子层级独立r,t；两Lie/389及Aut质量全保。p∤h时，各proper类取good水平素首项代表的模pb系数和=4εhαᵇΛlocZ₀；各父radial不逐项杀，而由全类求和相消。该系数只在所定义good代表间独立，不宣称任意SL₂基变换下不变或普通Bessel-period非零。bad使全和零；原非零仍缺。 [完整证明](results/R1084-fixed-siegel-kernel-and-horizontal-proper-class-trace.md)。
+
+
+**R1084：固定属二水平代表全和推广到所有类数已证明**：真Γ=G/Tf保初始未分歧e层，C_b→Γ_(b+e)核大小h/pᵉ；全局无p挠MW模中先消pᵉ，得到完整good代表类和=4ε(h/pᵉ)αᵇΛlocZ₀。以真实类关系βᵢ根域构造相容aux群分裂，并只在共尾大精度合并Kummer/Cheb条件，故usual bad同时杀所有允许D的全和。h/pᵉ可含p，不在有限约化模内除p，不以individual coefficient代全和非零。 [完整证明](results/R1084-all-class-numbers-horizontal-proper-class-trace.md)。
