@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整原普通排除／3+2准确t0整个v0与真N极化误差** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-v-zero-ordinary-exclusion-and-Npolar-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-v-zero-ordinary-exclusion-and-Npolar-recovery.md)：原E0统一真mean符号，六条完整polar给L−2vB；v0真实P/mean/RB组合先支付局部g/x/σ，再付整Q4/Q3，显示三条Euclid返−225。仅同t0支付v，完整N2的T1平方和全部正E0误差保留。修正未刊初稿后逐式核毕，0数学执行。
+
 - **完整原普通排除／3+2准确t0的三个B临界整面与原F恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md)：真实T1非零保二阶项，D0由E2=6p²闭；Dhalf两普通j分量保完整N0/P2及固定非零常数；W0再由真实原P0/E0/N0/P2/PB返回304。仅同t0支付D/2D−1/Z/W，真NB1及完整EB误差恢复F并保七剩源；不称t0整空，0数学执行。
 
 - **完整原普通排除／固定K/e2整个单HA及平方厚分量闭合** — [R150-appendix-unit211-entire-single-A-residual-original-jet-quadratic-core-and-full-node-trace-unit-exclusion.md](results/R150-appendix-unit211-entire-single-A-residual-original-jet-quadratic-core-and-full-node-trace-unit-exclusion.md)：保一般a的真A喷射/mean普通给νhalf，完整五迹付整常数二次QH；真实m=τU消源给无NB/NC逆的Tnode。整个四维双二次代数保全部根，7整原G/D八迹表及重复j根平方厚度证明乘法det≡1，再QQ adj、明确多项式逆替代差和原source返回普通1。只同e2 HA整面闭；0数学执行。
