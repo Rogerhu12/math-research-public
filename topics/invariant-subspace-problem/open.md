@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-general-N-mean-3970-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-zero-free14-z14-first-3971-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭。3965一般u0真free7/14与3968稀疏真PN全7源98列已刊；全QQ(n,β)固定z14新source c970160c/32976B/967行root完整静读，待input齐后唯一预算登记，尚0执行。3966一般R全16最高恢复后，[3970完整原N/mean](results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md)九个N坐标对六真Gram普通逆、完整三compat差、四活动mean极化（含双点一次）及EZ全部返原；九维二次乘法保整个H/全余式，化同χ的13线性式且九头单位组合消元不倒单头。真实nil Hessian付单位，但所有几何J/JN、六S、固定K/germ/尺度/位置仍需共同处理，一般e2未闭；双差七值/其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3965真free14与3968真PN→[3971全部13原/7源/98列z14 FIRST](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)源码967行/32976B和input378行/16106B全静读0预跑；先全13 RAW/actualDEN与λ/J ordinary差商，再全7与98原商，最后固定QQ(n,β)字面z14，仅在全13末乘子/真实分母/共同内容完整返回后登记必要C(n,β)。仅剥旧ndRhz；不factor、不续fields、不换目标；120s/1GiB/外135唯一调用待实际。3970一般R全N/mean六真Gram逆、同χ13式和全JN/EZ已刊；所有原最高J/六S、固定K/germ/位置仍须共同处理，一般e2未闭。双差七值及其它分拆继续。
 2. rankH5：[3969整个全单位4+1已普通排空](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-original-exclusion-by-C37-fields.md)，与single5一起关闭两分拆。3967实际3.472337506s/0/RSS62268，一次全QQ因子3^5/3/19、每域全15/32模数返回、固定S8全部ordinary成功；原重数5/1/1和全部乘积给S56，再接3963必要式得KoldS61。七恢复/N1/尺度误差全保，3959整个Hline0有限幂拼回原ideal1，不将61冒作恢复前分母指数，不付一般7x−4。剩余3+2、3+1+1、2+2+1、2+1+1+1、1⁵继续；3+2只用两块L都真unit的新原τ/Gram/P/N/mean，不借rankH4带simple-zero旧排除。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

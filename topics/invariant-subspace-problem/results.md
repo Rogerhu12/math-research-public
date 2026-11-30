@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **FIRST完整登记／一般u0十三真原值、七源十四基全九十八列与固定z14** — [2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)：source c970160c/32976B/967行、input9a378ceb/16106B/378行全静读，0导入/AST/试跑。全部真实RAW/actualDEN、λ/J有限差商先完成；4条monic规则全ordinary回3原定义，7源各14基倍先全形成，固定列序QQ(n,β)只尝试z14。全13原末乘子合并后actual-den/common-content清算，只剥ndRhz旧支持，未知参数零面留必要C(n,β)；无projection/factor/fields尾。唯一120s/1GiB/外135，结论严格依实际返回。
+
 - **完整纯原模型／一般R的全N、六真Gram逆与十三线性mean相容式** — [R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md](results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md)：九个N坐标给仅用旧d/b/c的六实际Gram普通左逆，三个线性compat与完整未取商误差精确；四个活动mean含双点真一次项皆为N极化，原五列左逆及EZ恢复全六mean。真正九维二次乘法保H双根和全除法余式，所有十一N/六mean等价于同χ的十三线性式与完整JN/EZ；九个χ头由λQ(Q)=1显式付款，保每个零头及同代表换图普通逆。nil Hessian的3AB det−2CΓ²=2ΓS2−2BS1²给新的真实几何单位；尚不排空一般e2，0数学执行。
 
 - **完整原分支排除／rank H5同L全单位4+1整个闭** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-original-exclusion-by-C37-fields.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-original-exclusion-by-C37-fields.md)：3967实际全C37三QQ常数域（3^5、3、19）、每域全15真源/actualDEN/32模数返回与固定S8普通cofactor全部成功；原5/1/1厚度及累计乘积给S56，接旧必要C37身份得KoldS61。全部七恢复/N1/原尺度误差返回，3959整个头零面普通1再以有限幂清分母拼合，整个4A+B原ideal1；没有一般7x−4、选根或删厚度。执行3.472337506秒/exit0/RSS62268，最终原证书057a0e1b…、DAG97/32/14；完整无长系数[实际metadata](notes/2026-11-30-four-plus-one-C37-whole-fields-first-actual-8542-metadata.json)。余五长度五分拆及普通ISP继续。

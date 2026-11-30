@@ -1,0 +1,43 @@
+{
+  "number": 3971,
+  "message": "ISP 3971: register complete true thirteen-source free-fourteen ninety-eight-column z14 first",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u-zero-free14-z14-first-3971-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u-zero-free14-z14-first-3971-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1闭；3970一般R全Nmean已刊；H5余五分拆从3+2继续。3968u0七源→[3971全98列z14 FIRST](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)唯一120s/1GiB已登记待返，0预跑；全部13原回填后才认必要参数覆盖。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3965真free14与3968真PN→[3971全部13原/7源/98列z14 FIRST](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)源码967行/32976B和input378行/16106B全静读0预跑；先全13 RAW/actualDEN与λ/J ordinary差商，再全7与98原商，最后固定QQ(n,β)字面z14，仅在全13末乘子/真实分母/共同内容完整返回后登记必要C(n,β)。仅剥旧ndRhz；不factor、不续fields、不换目标；120s/1GiB/外135唯一调用待实际。3970一般R全N/mean六真Gram逆、同χ13式和全JN/EZ已刊；所有原最高J/六S、固定K/germ/位置仍须共同处理，一般e2未闭。双差七值及其它分拆继续。"
+    ]
+  ],
+  "indexEntry": "- **FIRST完整登记／一般u0十三真原值、七源十四基全九十八列与固定z14** — [2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)：source c970160c/32976B/967行、input9a378ceb/16106B/378行全静读，0导入/AST/试跑。全部真实RAW/actualDEN、λ/J有限差商先完成；4条monic规则全ordinary回3原定义，7源各14基倍先全形成，固定列序QQ(n,β)只尝试z14。全13原末乘子合并后actual-den/common-content清算，只剥ndRhz旧支持，未知参数零面留必要C(n,β)；无projection/factor/fields尾。唯一120s/1GiB/外135，结论严格依实际返回。",
+  "logLines": [
+    "3971 source c970160c46e593774e381d441002518a8b4e449d，32976B/967行，SHA256 26d90d760877c9e91f043823209f007f31c981769ce6169bed8277d46ab51139；input9a378ceb4c45abd2d0225b5405239845c5771555，16106B/378行，SHA256 75a25a9f780eca42424484fb91f1c7f1c9aba8cdecc88a825951ecdff6742d2a。root全部静读0数学/导入/AST/试跑。",
+    "完整13 RAW/actualDEN先成，λ/J有限差商和稀疏6P/10N逐系数返回，7真源→4monic规则/3原定义→全部98列原普通商。固定完整列序消元完才尝试z14；没有目标1试探、选择子矩阵或旧冻结尾重放。",
+    "末端全13乘子合并才清actual NUM/DEN、共同内容、剥ndRhz旧支持，普通目标Uold C(n,β)两形式都实际返回才记必要cover；不投影、不分解、不追加参数域/目标/预算。资源失败只记真实checkpoint；实现修复按根12保原事实登记，不自造永久禁修门。",
+    "唯一调用 ISP-8542-20261130-three-neighbor-u0-seven-free14-z14-3971-first，内120s/1GiB/外135，全部定义/导入计入绝对时钟。3970全Nmean已推f7c959d8；新3+2基点零面完整纯稿交root核，后续研究并行继续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542.py",
+      "blob": "c970160c46e593774e381d441002518a8b4e449d",
+      "sha256": "26d90d760877c9e91f043823209f007f31c981769ce6169bed8277d46ab51139"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md",
+      "blob": "9a378ceb4c45abd2d0225b5405239845c5771555",
+      "sha256": "75a25a9f780eca42424484fb91f1c7f1c9aba8cdecc88a825951ecdff6742d2a"
+    }
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542",
+    "invocation": "ISP-8542-20261130-three-neighbor-u0-seven-free14-z14-3971-first",
+    "sourceSha256": "26d90d760877c9e91f043823209f007f31c981769ce6169bed8277d46ab51139",
+    "inputSha256": "75a25a9f780eca42424484fb91f1c7f1c9aba8cdecc88a825951ecdff6742d2a"
+  }
+}
