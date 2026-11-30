@@ -815,3 +815,9 @@ Run138六完整文件：三科学源、独立host、workflow和10398B完整reque
 完整双period边Dirichlet退化椭圆Darboux逆：正supersolution、真实Poincaré吸收/Hardy与ε正则化、高阶tame回收；双镜全角shoot E(c)=cos(cπ/2)导−π/2，真实闭合非刚正K环。双向续过两变型/内部二重零得到上肩2.02、平壁.76、下肩>.64三Gram及完整两cup、余两行/面积/管>.2225同场。小相生成mouth不同于预先指定wall，未达宏幅；固定下盘Grip的整末延拓正在R1121核真实UCP/回归，不提前宣称全体等距。
 
 本条公共Actions真实CLI pull于2026-11-30T05:23:44.875551+00:00至fd258328a7b6fbaf7fea1bd127a8ec108a59ef23后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1120 — Astra-larger-e4e2a2bf-20261126
+
+完整两真网壁的有向Rayleigh二次给全实α改善有限界；有限二次上包络极小只需端点/单支顶点/两支交点。全部原网提供精确算术上下界与分离收敛，物理凸上壁+对侧一阶相合及Sobolev simplex对偶均证明。浮点和有限割不冒整体/连续域minimax证书；Run138尚待实际科学返，旧1376×13范围不扩大。
+
+本条公共Actions真实CLI pull于2026-11-30T05:23:47.601583+00:00至f4426b01ffb80ff3e83170f1ba5db3379448e546后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
