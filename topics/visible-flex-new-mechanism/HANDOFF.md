@@ -24,10 +24,10 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 同800ba02b…e89bb、96片turn、中央弧长6/5。旧H21/H22来源、费用/拒因在open，不重做。
 H23/H24为同48各自独立49（官档15412154533/15421020005），H25为0/6仍H23真49；完整note沿open，不能合步/平均异点误差。
-[H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051真4/40，官档15420469364；费用/完整hash见note。独η.738491/κτ1.613903/球−.0600161/有限材料比.129347，全幅约.40因κτ>32拒；δE条件沿note。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)已[真8/122至61](notes/2026-11-30-r935-eight-spatial-updates-from-the-measured-gauss-normal-and-tangent-phase.md)：run46512167374/官档15424541033，独η.2608024/κτ2.77759/球−.04138573/有限材料比.08401417。另两工作大幅修复比.3072/.3091但κτ25.60/15.62被拒，供独立真大幅修形锚，不与61合计。
+H26真53父官档15420469364，全部费用/失败范围沿open原note。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)已[真8/122至61](notes/2026-11-30-r935-eight-spatial-updates-from-the-measured-gauss-normal-and-tangent-phase.md)：run46512167374/官档15424541033，独η.2608024/κτ2.77759/球−.04138573/有限材料比.08401417。另两工作大幅修复比.3072/.3091但κτ25.60/15.62被拒，供独立真大幅修形锚，不与61合计。
 Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。[双O3有限宏幅凸门](results/R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md)对全部旋转/反射舍非负平方、两4×4PSD并随真实初D；坏幅锚只供坐标。全同g/reach/材料幅仍开。
 
-[H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[实返真52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：run46511175521，3/19、772unit/201616848263ns，官档15423102728。独η.65045994/κτ1.569396/球−.06348672，有限材料/采样D=.10790278；.46物理步η.5788但κτ25.76而拒。H24只供方向，H26真53另支。[有限曲率锥](results/R935-finite-cartesian-curvature-with-the-measured-tangent-plane.md)五源接此真52；旧框角锥/仿射新g下界、全方向2×2锥与真坏点，18轮完整物理重分离，slack不冒资格。
+[H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)以真52（官档15423102728）为父，全部初始失败沿原note；H24只供方向，H26真53另支。[有限曲率锥](results/R935-finite-cartesian-curvature-with-the-measured-tangent-plane.md)已[真5/10至57](notes/2026-11-30-r935-five-finite-cartesian-curvature-steps-on-the-registered-shell.md)：run46514197228/官档15424721248，独η.44114524/κτ1.169427/球−.00556237/有限材料比.11190587。工作η触设定.44目标，下一收紧，非数学地板；57与61各续。
 
 ## R940B：真初g的首个空间弧及原两g支
 
