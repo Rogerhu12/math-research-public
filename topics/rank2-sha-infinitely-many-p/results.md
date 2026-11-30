@@ -428,3 +428,5 @@ R1084：同一plane域可使R0、R1、R皆原noncore；Wsmall冻结配合P/Q真�
 R1084：对同一全源P_R的非零局部Artin指数，以真实整多项式逐个去因子；在所有高阶根的Euler误差受控后按monic Φ下降，精确付每级一p，得H(1)∈M_C+p^(j−max vp(a))M_L。故原mixed Y的该阶Sha类在同C消。遗漏首标时，原H1在点商非零，其完整缺标特征值价恰Σ其它p^h；不能将其当C中点。 [完整证明](results/R1084-removing-each-original-unequal-artin-factor-before-descent.md)。
 
 R1082：对同一改正源H^M及全部Euler/depletion，证明每个原辅助变量独立倒置不变。证明保3/11/19/p全primitive twist、原dyadic两相同PS的共同J和真γ³平移，未以prime-to-conductor系数代全源。中央period0与独立倒置使一次、混合二次全消；原二格只余纯L/K两轴，非零未付。 [完整证明](results/R1082-two-separate-involutions-on-the-corrected-original-endpoint.md)。
+
+R1082：原ℓ端点的三种非中央局部值由实际Kirillov与全部flags算出，各价−b，原非平均index ℓ(ℓ+1)消尽；未断言全局ratio单位。固定137全Gauss与全tame trace、正确old Gram落一维S2(32)，把原P0^M换成四个真tilde Fourier系数，保χ137(p)=−1及全部标。限定所有B为cuspidal，原应用满足。 [完整证明](results/R1082-compact-normalized-original-endpoint-and-the-genus-one-trace.md)。
