@@ -404,3 +404,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1084：原旧循环域的整个有限 usual Selmer corestriction 恰为混合 radical 线（2026-11-30）
 
 真实整数算子L=Dσ−(n−1)N/2从Res E到D=kerNorm，满足xL=n−N、x²L=nx；它与下箭x给[n]与x²的实际Kummer交换方块，所以整个有限usual Sel_n被送入Sel_(x²)(D)，再乘x恰负corestriction。已证原MS像线与compact v的实际norm共同给cor Sel_(p^b)(E/C)=(Z/p^b)Y_b，全部b≤j；其全usualSha像恰Y_b的Sha像。近塔Y=P−p^h tX时norm像阶p^max(b−h,0)，而restriction核∩Sha[p^b]阶p^min(b,max(j−h,0))，只在b=j必相同。没有省任何有限非divisible Selmer部分。 [完整证明](results/R1084-whole-finite-selmer-corestriction-on-the-original-cyclic-field.md)。
+
+### R1082：原两个高权贡献是指定平方；在明确子列上不能互相抵消（2026-11-30）
+
+完整Sym^(2r)det^(−r)路径标签给原d_r的绝对交数；L∩wL的实际middle格使两个untwisted参考c_r°模p分别为−C_p、+C_p，同一C_p单位。两参考中央值因此非零。Sirolli–Tornaría在真正level32p、原W32=−1/Wp=(−1)^r、全部dyadic及p type-II权上比较D=1,137，给同一真实系数比u_r∈Q_p，u_r²=137^r d_r/c_r°；前条p²整除使u_r∈pZ_p。限制p≡67(mod168)、(137/p)=+1，原(d₂+3d₁)/p²模p为C_p(137⁻²z₂²−3·137⁻¹z₁²)，z_r=u_r/p；因(3·137/p)=−1，该二次型各向异性。原目标门等价于两个指定u_r至少一个p价1，尚未证明此事发生于无穷p。 [完整证明](results/R1082-decorated-central-windings-and-two-original-square-roots.md)。
