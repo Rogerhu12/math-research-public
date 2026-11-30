@@ -92,7 +92,6 @@ root于2026-11-30T13:11:36.434705+00:00在公共Actions临时partial sparse clon
 
 
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull de37d80212fc93996c1fb70cd3670d45b970d60a
-<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 5aa431647a87d81461a4224d6419a7ca36b3a8bd
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 56b2c03b92cb9e33be0d1e4dfbaa92047671480f
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 753bbefab16ddd1a754d787fb132bb9070866411
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull 44518be5d844d2c93dc3f5c4f8bc9c6c51e4d5a4
@@ -103,3 +102,4 @@ root于2026-11-30T13:11:36.434705+00:00在公共Actions临时partial sparse clon
 
 - **R1178。** 同R1176有限g，真积分放开上帽平移；同一整闭场的完整负Y侧（全高/横宽2.08）与两整非刚帽及两开重叠三Gram全exact。该场全reach≥.935、D<9.17、握>2、held>2.01、δE>0；正Y真站仍误差>.60，继续同场正侧/其余曲肩全角。
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull f1a76afe3874d7fe1ecc16f649b44e74eeec0a38
+<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull fc673ddcae9bd41c7597958262bc2756587436b9
