@@ -569,3 +569,9 @@
 [R935-a-necessary-radial-span-for-a-reach-limited-quarter-turn.md](results/R935-a-necessary-radial-span-for-a-reach-limited-quarter-turn.md)：任何径向单增的真实旋转四分之一转若reach≥τ，径向跨度必须≥τ。实际全幅窄肩跨度<.024，而两固定盘给要求τ≥141/2000，所以排除该具体候选，未排整个b9aa固定材料。
 
 [R935-wider-physical-turns-and-whole-image-restoration-on-the-same-fixed-material.md](results/R935-wider-physical-turns-and-whole-image-restoration-on-the-same-fixed-material.md) 保留实际完整返翼和同一g，接宽物理弧、全像Hausdorff有号变分及分别保留的可行/恢复轨。实父46338432454的返翼独立误差<1.3e−14，但整壳未合格；新网、相位及真实形状均继续求解。
+
+### R937｜固定形状的精确角登记凸条件
+
+[R937-convex-angular-registration-and-a-one-dimensional-twist-condition.md](results/R937-convex-angular-registration-and-a-one-dimensional-twist-condition.md) 将全部正角登记的完整相对三Gram约束写成同一势梯度上的Lorentz锥与椭球交；每个端扭整数内是凸问题。显式归一弧长子类进一步只余一维扭速区间及其积分条件，含边界退化、周期、硬领和C²正则性说明。
+
+[真实十七步有向失败及三次实修](notes/2026-11-30-r937-directed-seventeen-step-failure-and-three-actual-local-repairs.json)：44672标签揭露旧稀网遗漏；原17形的纯角登记严格不能到1e−6。3真实局部空间修正成20步，dense eta=.87496、接触缺陷.19389仍未合格，继续真空间修正。
