@@ -105,3 +105,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1084：保持原非零 p-Artin 指数的真正 strict Selmer 单步提升（2026-11-30）
 
 全杯积余链以 S单位规范后 b′_w=b−t_w cup z 在两 p位皆为Kummer unit。实际SS惯性−I把所有自然V坐标与中心μp分开，故原p-ideal norm-one radical的非零valuation不能落入治理字段；再用G_M中翻转K的元素证明与全真实modular数据的联合独立。可保原双侧 q、深Hecke、389指数0而任取非零p-Artin。MS局部真lift d(t_w,0)的完整项为χ cup b′_w，未分歧/单位配对0，故新类仍严格于p。只证明本固定K及明示标签的实际单步。 [完整证明](results/R1084-strict-selmer-lift-with-nonzero-physical-artin-index.md)。
+
+
+### R1084：原非零 Artin 标记下的真实 multiaffine Selmer 网格（2026-11-30）
+
+逐步先固定 parent cochains 再选新 q，得到 usual Sel(K_r) 内严格于全部 p/389 位的真实 2^r 维 k[X_i]/(X_i²)矩形；混合底差分为 (−1)^r res y，各符号和各 q 惯性消失逐处保全。fresh 检测处的完整配对是所有 multiaffine 相对矩及其低阶项。r=p−1 时任意全非零方向的真实对角 Cp 上有 length-p string，其基域为 K_r^Δ，仍有 p^(r−1) 相对标签；未取得 K 上单一 q 的完整轨道测试。 [完整证明](results/R1084-actual-multiaffine-strict-selmer-grid.md)。

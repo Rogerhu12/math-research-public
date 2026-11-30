@@ -13,10 +13,10 @@
 - 公开2026-11-30 07:01:12 UTC，main d637b87fd661081dc78e33ff925a9f869e068eae。
 - 私库2026-11-30 07:01:12 UTC，main e005a848210358d5e5275a67e97e729ef05cf341。
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
-06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
+06:57执行短暂恢复，旧scratch丢失；两库重建blob:none/单main/depth1024/cone+sparse-index后真pull成功，07:01:12是双回执接收UTC。07:01:50再次断连。现worktrees为/dev/shm/rank2-public-worktree-20261130-0657及/dev/shm/rank2-private-worktree-20261130-0657。API从不计pull，恢复即原生补拉/核README并转CLI，后续不截浅历史，令牌仅临时进程。
 
-API读取（非pull）：公开 d4c1df70354a2113bb4d033fd8e9ebec2fad963b；私库 bc8a6fdb2cc1c74330243ffa9fc327ed369d0c22；2026-11-30 12:16:23 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 12:16:21 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 4b617bfb126f144dac8ac0e715fe3170345f2320；私库 37167be78f613255ea57417c58486ce2b8d5f051；2026-11-30 12:19:29 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 12:19:24 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原完整首项与同一物理位
 
@@ -39,7 +39,7 @@ API读取（非pull）：公开 d4c1df70354a2113bb4d033fd8e9ebec2fad963b；私�
 [old/new真交](results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)E[p^B]经α(i,−si)嵌入old∩new、Uq=s；dual new[n]→E[n]在全J点上恰读ψ_s旧两箭头。限制极化杀交，不许可插任意K_i；全N_G/p的−(aq/p)S_K项保留，几何unit未获算术额外p。
 
 [任意多原导子](results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)先固定全部正Selmer仿射字段，planned q的Fr=c使全tester严格0；自然V不损principal/adjoint/CM约束。完整signed tame/wild面、fresh≤2预算给每S实际D_p∏D_qY∈pE及两全Pic读数。[共同非零λ](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)全V^dimY在全部有限modular/solvable核仍满，planned局部行可全同λ；DD p-parity bad⇒usual corank≥4，kerλ≥3，可令全部q检测同一非零MW类。
-[任意长真Tate列](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)逐factor用固定∞的affine差分令v_i(∞)=0，精确消全部mixed乘法支；同n=∏q_i尺度、CRT非零频率和最小d_p给每m≥2原C^m(H_(⊗I)f*)≠0。仍只是原算子的非零列，未付全迹。[真被动一阶tester](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)在固定治理字段选Q-Frq=c/K-Fr=1，χ_q在p/389全0；MS真有限模配对逐处0付lift，得usual Sel(K′)中p-strict的cx=−x、(σ−1)x=−res y。实际fresh-local配对恰读Σs_j和Σj s_j，两者已杀则仍不隔离orbit。[真非零p-Artin Selmer lift](results/R1084-strict-selmer-lift-with-nonzero-physical-artin-index.md)把各b−t_w cup z用S单位规范为两p位unit；惯性−I将V坐标与中心µp分开，原norm-one p-radical仍独立；τ∈G_M非平凡于K付全modular compositum兼容。MS真正局部lift d(t_w,0)给χcup(b−t_w cup z)，因χ未分歧/unit而0，故top仍p-strict而p-Artin可非零。多prime网格根已审待独立推；完整相对迹还欠，不用小q未付输入或V-Hasse注入。
+[任意长真Tate列](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)逐factor用固定∞的affine差分令v_i(∞)=0，精确消全部mixed乘法支；同n=∏q_i尺度、CRT非零频率和最小d_p给每m≥2原C^m(H_(⊗I)f*)≠0。仍只是原算子的非零列，未付全迹。[真被动一阶tester](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)在固定治理字段选Q-Frq=c/K-Fr=1，χ_q在p/389全0；MS真有限模配对逐处0付lift，得usual Sel(K′)中p-strict的cx=−x、(σ−1)x=−res y。实际fresh-local配对恰读Σs_j和Σj s_j，两者已杀则仍不隔离orbit。[真非零p-Artin Selmer lift](results/R1084-strict-selmer-lift-with-nonzero-physical-artin-index.md)把各b−t_w cup z用S单位规范为两p位unit；惯性−I将V坐标与中心µp分开，原norm-one p-radical仍独立；τ∈G_M非平凡于K付全modular compositum兼容。MS真正局部lift d(t_w,0)给χcup(b−t_w cup z)，因χ未分歧/unit而0，故top仍p-strict而p-Artin可非零。[实际多prime Selmer网格](results/R1084-actual-multiaffine-strict-selmer-grid.md)每次先定parent治理后选新q，得usual p/389-strict的2^r维k[X_i]/(X_i²)矩形，底=(-1)^r res y、c号按次数。全fresh配对读全部真实multiaffine矩含低项。r=p−1时真实对角Δ有length-p string，但基域是K_r^Δ，p^(r−1)相对标签仍留，不能转作K上单q全轨。
 
 ## 旧门与执行
 
