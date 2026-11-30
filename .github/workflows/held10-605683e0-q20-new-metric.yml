@@ -1,4 +1,4 @@
-name: Held10 continuous disk metric and radial development for the actual compact shoulder
+name: Held10 complete 4096-angle physical join and continuous metric of the two true coupled cap fields
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-regular-cap-certificate
+  group: held10-605683e0-q20-regular-cap-joint
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 12a31bc6a5be533372c32ee92dbd229872efaf33
+  RULES_READ: e8b4fe19f3878a78ab3225300b3eb88a342f9767
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -21,6 +21,14 @@ env:
 
 jobs:
   cartesian-disk:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - level: q120
+            joint: '15370794055'
+          - level: q145
+            joint: '15370719165'
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -43,25 +51,45 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15371273674'
-          run-id: 46404764126
+          artifact-ids: ${{ matrix.joint }}
+          run-id: 46404846129
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/full-disk
-      - name: Enclose the continuous polar field and its Cartesian metric with outward rounding
+          path: ${{ runner.temp }}/joint
+      - name: Certify this exact coupled full disk continuously
+        run: |
+          mkdir "$RUNNER_TEMP/closed-component"
+          python "$DIR/regular_cap_certify.py" --field "$RUNNER_TEMP/joint/cap-field.npz" --out "$RUNNER_TEMP/closed-component/certificate.json"
+      - uses: actions/github-script@v8
+        env:
+          CUT: joint-physical-cut-joint-${{ matrix.level }}-46406351160
+        with:
+          script: |
+            for(let i=0;i<30;i++){
+              const a=await github.rest.actions.listWorkflowRunArtifacts({...context.repo,run_id:46406351160,per_page:20});
+              if(a.data.artifacts.some(x=>x.name===process.env.CUT))return;
+              await new Promise(r=>setTimeout(r,10000));
+            }
+            throw new Error('Independently reconstructed physical cut not available');
+      - uses: actions/download-artifact@v4
+        with:
+          name: joint-physical-cut-joint-${{ matrix.level }}-46406351160
+          run-id: 46406351160
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/actual-cut
+      - name: Independently develop the accepted disk and check all Cartesian endpoint jets at 4096 angles
         run: |
           python - <<'PY'
-          import os,sys,hashlib,subprocess
+          import os,sys,subprocess
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);field,=(t/'full-disk').rglob('field.npz')
-          assert hashlib.sha256(field.read_bytes()).hexdigest()=='61c98d27340a7b6da463336725e2be2842863c2f6f19bb3ef7b6eb2b876088b4'
-          subprocess.run([sys.executable,d/'regular_cap_certify.py','--field',field,'--out',t/'cap-certificate.json'],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);p,=(t/'actual-cut').rglob('cut-cartesian.npz')
+          subprocess.run([sys.executable,d/'regular_cap_join.py','--joint',t/'joint','--port',p.parent,'--out',t/'closed-component'],check=True)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-cap-continuous-certificate-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-actual-joint-continuous-${{ matrix.level }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/cap-certificate.json
+            ${{ runner.temp }}/closed-component
             ${{ runner.temp }}/new-tail-rules.txt
           retention-days: 7
