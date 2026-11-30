@@ -329,3 +329,5 @@
 - [Run140原科学终态](../notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)：真实rank6、16二次谱、八步与完整连续Gram边界。
 
 - [R1154](R1154-closed-spatial-incidence-reversal-with-a-subunit-full-shape-operator-and-a-signed-unit-normal-product.md) 真实闭空间圈的完整形算子小于1与有正宽的单位正常乘积。
+
+- [R1155](R1155-a-unit-speed-neutral-rail-on-the-R1152-sphere-improves-the-whole-metric-with-a-signed-tenth-diameter-tube.md) 同R1152原度量上的完整中性轨改进及真实全相厚度。
