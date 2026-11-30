@@ -85,3 +85,5 @@ R1084（已证明）：同一原xw真点给primitive z0=x⁻¹N_tz，N_t kerN_s=
 R1082（已证明）：在原Φ同一晶体框，两个真实结构CM点的w±=(pC±s)/barE；GM的(p,w)^4 PD厚化与Gaussian形式群给原L模p²三次jet，反不变性补s⁴到s⁵。原E modp精确为Tr(J_A barE+A0C+D1 C²/barE+2D2 CE/barE+D3 E²/barE)，第二Witt标消去、D1逐点unit。全2/137有号和仍原g′137/p²；真Hecke切差的完整平均0，不能推出非零。 [完整证明](results/R1082-the-original-crystalline-cubic-cm-coefficient.md)。
 
 R1082（已证明）：原Y²=−685p、Y′²=−5p碰撞给Z=YY′/p整、j²≡97 mod128及|j|<59，只有±15/±49；−2在p分裂排±15，只余Gaussian Z=±49±32i。每轨奇split处唯一、p两标、2共同公寓长8含8个定向32段；真type-II/137权使两轨同加，完整对角绝对值3136。该raw单位尚非h1投影。 [完整证明](results/R1082-the-full-two-packet-gaussian-diagonal.md)。
+
+R1084（已证明）：原Q=UsUtZ/n与纯轴g=yv1的完整C0 t-bottom同单位X2标，故P=(Q−cg)/y是同U真点，NsP=−cn g/y、xP=nZ/y²。n∈y^(p−1)使其底s-fixed并唯一下降K；usual时全Sha平面、R1点gauges及真unit pairing只留Xi，两个标均由真mixed点供应，可再除。否则留下实际R0/R1奇异WC类；不认作Sha。 [完整证明](results/R1084-the-original-mixed-two-axis-division-and-fixed-bottom.md)。

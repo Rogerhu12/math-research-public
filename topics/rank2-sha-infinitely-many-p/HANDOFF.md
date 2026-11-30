@@ -17,7 +17,7 @@
 原生工作树/dev/shm/rank2-{public,private}-worktree-20261130-1757，blob:none/单main/depth1024/cone+sparse-index，不再截浅。
 执行状态：18:36原division/CM结论b62465ccaafc414815bbcc2f897f5b9dde5bfe44已真推；之后exec-server transport disconnected且45s恢复超时，18:45重试No usable execution environment。此后不能执行新pull，研究继续并按根8保存小文本。
 最近失败pull尝试：2026-11-30 18:48:49 UTC，两库均No usable execution environment，不计成功pull。首次API ref更新报错后回读确认未写入且main前移，已立即尝试上述pull；后续沿新main作非force小文本提交。
-本次API只读快照（**非pull**）：公开2258aceabc4ee39a6f69685fe786fc22d0499b20、私库41ba4d6409b591765eb04b13e8cd36d576e5f023，2026-11-30 18:59:20 UTC；四README未变，QUEUE保持。恢复后立即补两库pull/README差异。
+本次API只读快照（**非pull**）：公开05b9f2c86d9a6060b18e5c913b5caa09c244f9ce、私库7f4ede201ad4d4d89acb8911577ff7c79c5053ac，2026-11-30 19:01:30 UTC；四README未变，QUEUE保持。恢复后立即补两库pull/README差异。
 
 ## E137：同一原完整系数非零
 
@@ -42,4 +42,4 @@
 [原完整积分轨](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)：F保全部整数Artin/wrap/face，A_B/(Z/p^B)NG split注入；w仅先有限cohom，xyw经真usual、p n²整isogeny及饱和成U点，mixed格唯一index n新增UsUt z/n。
 [一侧全格](results/R1084-the-original-one-sided-integrated-axis-and-full-point-lattice.md)：全低根Fourier付m使Nt w在C0点至任意预定深度；R1 singular真降层、xw成U点。kerNs全格唯一index n新增UsNt z/n。coaugmentation模型与bad相容，不据维数称矛盾。
 [真norm与全有限tests](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)：primitive z0=x⁻¹Nt z、Nt kerNs=xM_C0^0、缺口Z/n，δ(z0)属通常Sha。R1 switch不扩第一Ds的有限Selmer；全actual t-bottom∈W+s-fixed，保R0的−χs∪B及原X2/Z unit pair。s不变/对称/c反号使Bt(W,W)=0，原z0对全部tests首障碍0。全norm仍需高步。
-后续mixed两轴除法与高步稿保每步K下降的R0/R1真实奇异替代；即完整norm也可与coaug相容。继续比较不同真实Heegner供应者、原群环迹额外约束。**真正完成以前持续研究。**
+[原两轴真除点](results/R1084-the-original-mixed-two-axis-division-and-fixed-bottom.md)：mixed新增Q与纯轴g的完整t底同一X2标，P=(Q−cg)/y是U真点，xP=nZ/y²；其底s-fixed唯一下降K。usual支由全Sha平面/R1 gauges/原unit cup只余Xi，可减真mixed标再除；否则保R0/R1奇异WC，不称Sha。高步稿继续；完整norm也可与coaug相容。继续原群环迹与独立真实供应者。**真正完成以前持续研究。**
