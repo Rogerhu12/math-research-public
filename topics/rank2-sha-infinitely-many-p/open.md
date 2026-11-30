@@ -40,7 +40,7 @@ $$
 
 [两组三边 CM 环](results/R1082-two-original-length-three-cm-cycles-at137.md)在 $-411$ 的 class-order-three 正密度子射线上保全部 proper 类、2 型、137 type-I、两方向和质量。真实 adjoint cocycle 的迹精确读环；Tunnell $a(411)=4$ 给两半同一固定单位。$K_*\ne0$ 恰为 $S_+/S_-\not\equiv1\bmod p^2$。完整 $T_3,T_7$ 垂支仍只给原差的单位倍。
 
-正在接续另一真实表示：改用 $B_{p,\infty}$ 的 level-32 supersingular 标，把首 radical 坐标与固定 $f_1$ 微分逐点对应，继而用 ramified CM 两 lift 的真正对数差扣除已知旧 genus 零项。其下一整位必须保全原 137/2 权与质量；尚未证明原完整残余和非零。固定 $-3$ 父 torus 的 137-conductor 全包是另一个接续输入，不与 ramified $-5p$ 包混为一物。
+[原 division 表示与 ramified CM 下一位](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)已把 $B_{p,\infty}$ 上同一 $h_1$ 的首 radical 坐标逐标对应到 $H'b_\Phi^p=c f_1$。真实两结构 CM lift 的归一对数差 $\mathscr L$ 精确抵消首位，完整 137-genus 点由 GZ 为 torsion，故其全对数和精确零。原整残余 $\mathscr E_\Phi$ 的全和恰为 $g'_{137}(-5p)/p^2$；其模 $p$ 非零即可给原 $v_p(u_1)=1$。**该完整残余和仍未知。** 正继续其晶体三次式与真实有号全交点；固定 $-3$ 父 torus 的 137-conductor 全包是另一个输入，不与 ramified $-5p$ 包混为一物。
 
 ## 三、E389：原完整积分点的反向纯轴
 
@@ -75,3 +75,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 R1082（已证明）：原potentially-good companions在任意未分歧扩张的Néron恒等norm与formal trace满、p′分量给whole usual local下降；保真实old Artin平移，不改原study变形方向。j0²=−2在原137与2真toric线符号皆+，固定母行u↦d/u，奇p商整定中心后二阶恰Σh log²；其非零仍欠。 [完整证明](results/R1082-unramified-usual-descent-and-the-fixed-row-reflection.md)。
 
 R1082（已证明）：固定一次p0的真实G*及N*，保原137全Gauss/tame迹和全部Artin标；原order-p^b quotient毋须精确v_p(ell+1)，同时付ell inert K/Lp/L0。one-active特征零P1*=0、P2*=−ellP0*；genus1迹给C*aellP0*≡χ137(ell)(F̃ell³−F̃ell)。companion固定整单位，故真读原Θ同一二阶；两指数仍动，非零仍欠。 [完整证明](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)。
+
+R1082（已证明）：同一h1转B_{p,∞}、同l1/137，真整Φ先入radical，Hasse/KS和Serre-dual惯性排除给H′bΦ^p=c f1逐SS标。两真实ram CM结构lift的L满足traceΦY/p≡−Tr(cL)；完整−685p/137 genus点由GZ为tors，故全L=0。整余差E的原有号全和恰g′137(−5p)/p²，非零足够原u1价1；全和非零未证。 [完整证明](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)。

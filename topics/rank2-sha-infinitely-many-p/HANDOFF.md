@@ -10,8 +10,8 @@
 [此前9953B完整H逐字归档](HANDOFF-before-original-fixed-k-packet-20261130.md)，含9754/9780B及此前全部逐字链、原输入与旧门。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
 
 最近成功实际pull --rebase：
-- 公开2026-11-30 18:27:57 UTC，main 1dd7491338520e4e76f7a4ad11b8b3b28d16892b。
-- 私库2026-11-30 18:28:02 UTC，main d6bfb7d523f96bd68c7e18e034b887d28a1820bc。
+- 公开2026-11-30 18:36:20 UTC，main 26dfb3ca1dc19ba7f5dea076d7c5c33f95e0ea18。
+- 私库2026-11-30 18:36:25 UTC，main 687268e58d49d14ec5c8041be78e7eb1f2964a41。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 17:56恢复后重建两库blob:none/单main/depth1024/cone+sparse-index，现/dev/shm/rank2-{public,private}-worktree-20261130-1757；之后不截浅历史。
 故障期最后API读取（非pull）：公开 8f56986089e700b49118dc10cf5713a2820e8121；私库 5bbebfade18e099bd1d6b644d01be6258b75f87a；2026-11-30 17:55:39 UTC；四README blob未变、QUEUE保持。
@@ -29,7 +29,7 @@
 
 **proper：同一137相对首差。** bad⇒原B_(p−4)=0；原完整Betti/Weil、两middle箭、全部137×4 crossing/∞/分歧/ℓ减项已连到[原三权整投影](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)。真实r1/2各p-new线，d0=0、d1,d2各p²；真Sym/2/p权给u_r²=137^r d_r/c_r°，c_r°=(−1)^rC_p。
 [原共同K_*](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)：p67mod168且(137/p)=+1，同φ的l1/137、D−3全部proper包；−3基准H_*单位、−411原加权恒定0，全部真实Hecke路径mid=1+p r(r+1)bc/ad，(d2+3d1)/p²=24C_p(K_*/H_*)²。未以单路径或任意trace切向量代原包。[全短权](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)1≤r≤p−2均同K_*，r与p−1−r归一GQ模p²同构；旧Dickson²的C首格相消。
-[两原三边CM环](results/R1082-two-original-length-three-cm-cycles-at137.md)：取−411 class order3的正密度subray，137全type-I/两p方向/全部质量保留；原Ad cocycle trace真读两组三边环。Tunnell a411=4付两旧半包同一固定单位，K_*≠0恰S+/S−不等1 modp²；T3/7完整垂支仅单位倍原差。**相对首差仍欠。** 同固定−3父torus的137 conductor46整包稿待审。
+[两原三边CM环](results/R1082-two-original-length-three-cm-cycles-at137.md)：取−411 class order3的正密度subray，137全type-I/两p方向/全部质量保留；原Ad cocycle trace真读两组三边环。Tunnell a411=4付两旧半包同一固定单位，K_*≠0恰S+/S−不等1 modp²；T3/7完整垂支仅单位倍原差。**相对首差仍欠。** [原division/两ram CM lift](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)：改B_{p,∞}同h1/两l，真Φ全值radical；Hasse/KS及Serre对偶惯性排除给H′bΦ^p=c f1于全部SS标。真实Y²=dp两结构lift给L=d/(2ms)log(φP+−φP−)，traceΦY/p≡−Tr(cL)。D=−5p、l137完整genus点由GZ为tors，故全L精确0；每标E=(traceΦY/p+Tr(c̃L))/p整，其全和=g′137(−5p)/p²，非零即可回原v(u1)=1。未证全和非零。固定−3/137 conductor46整包与新晶体三次式继续。
 
 ## E389：保持原源，检验真余增广格
 
