@@ -1,0 +1,31 @@
+{
+  "number": 4060,
+  "message": "ISP 4060: derive original D-mean Nw unit head and true two-edge model",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Dmean-two-edges-4060-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Dmean-two-edges-4060-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4060真Dmean/Nw旧单位头、三边两参；4059整J0闭，一般χ四次续。HB真位置N3/幅度六元纯核续；Sy960尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0有Λ/α/(2b±1)/(1+b)/标记S，4037 A/C四位置、4041有序RZ真K与4055负单位权排除沿用。新[4057真实二三jet+mean的全位置权重线性恢复](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)：Tpos由原t/c付，r=T/q；W→qW=b²−Bpos，Bpos=1+z²[2r−l(3−z)]/r²；真EN*/E2*/scalar/Φ余式与fhat差返e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r。字面2(b−b*)=e2−2qW−qb，b*=Jb/2−Bpos+(Hb−1/2)Ω/2，无Hb/未知头逆；(qb,qW,e2)=(b−b*,FW,FP)保厚度。真权重/θA/fhat/EG及完整33原源沿有限差商双向替代，保原amplitude/支撑像/全部∞运输；不把纯位置必要式称有限或空，HBx0仍开，真N3位置行核续。三邻u0新增[4060真Dmean/Nw与两边原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md)：ED/δ=2Lp−RδJp，2zδMD=zdgD ED+δJp(Emom−4Nw)；三边Vandermonde给固定旧单位头dgD²，精确两坐标Y0/Y1并保全部三K边定义。真P13/H8含r4²及λ，经同一节点得到G13与Ψ；旧幅度Y0不设1，头零全保。完整原恢复/双向理想、y新必要式degree≤11均核完，数学0，未宣整图空。继续原r4付款/真实幅度六元与Jp原单位稿；4050纯支撑/ell/四源/30/Sy960/普通尾及3971/3988冻结尾不动。"
+    ]
+  ],
+  "indexEntry": "- **完整原模型／Dmean、Nw 的旧单位头与三边两参** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md)。全误差给MD，Vandermonde后头dgD²旧付；三真K边/真实幅度/原G13/H8/Ψ双向保留，新增y≤11必要式。数学0，整图未闭。",
+  "logLines": [
+    "4060纯稿93b3b20fb570381bab51fc07c49ddfc4f4f5d1b7，21605B/730行，SHA256 649495eb8353667ed0968d52bce6d84d7d95fcbbbc0e8b6e54e585213fb2145c。根全读手核；literature独核§2–12通过，根另核§13(60)/degree11。数学0。",
+    "真ED/Nw全矩/非邻平方给MD，旧dgD²头普通消Y2，完整三K边和Y0幅度保。G13/H8含λ³、r4²、ε0/εm；同原节点Ψ双向，原Ω关系及所有零头保；不以两元环境称原图自由或空。r4/幅度和Jp付款续，Sy960尾保持冻结。",
+    "本次只读完整树未截断：课题13909文件/181254380B，全部Markdown<100000B，HANDOFF9760B；实际根/本题README继续由发布时pull核差并记准确提交。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md",
+      "blob": "93b3b20fb570381bab51fc07c49ddfc4f4f5d1b7",
+      "sha256": "649495eb8353667ed0968d52bce6d84d7d95fcbbbc0e8b6e54e585213fb2145c"
+    }
+  ]
+}

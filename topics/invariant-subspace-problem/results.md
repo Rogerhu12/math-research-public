@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **完整原模型／Dmean、Nw 的旧单位头与三边两参** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md)。全误差给MD，Vandermonde后头dgD²旧付；三真K边/真实幅度/原G13/H8/Ψ双向保留，新增y≤11必要式。数学0，整图未闭。
+
 - **整个原面普通排除／J0 的完整 C57 全字段与原重数** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md)，[实际元数据](notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json)。唯一4.223140213s/exit0；C57完整不可约57次/m1，全31cofactor及8gcd3,1,0,0,0,0,0,0。实际全15 NUM/DEN/RAW/Quad base、原m/全积235节点4规则普通拼成Kpaid7，回原得1∈(I,J0)，J0成为一般3+2单位；一般3+2仍开，专属面单位未迁。
 
 - **新 FIRST 登记／整 J0 的 C57 全 QQ 因子、真分母及原重数** — [完整输入](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first-input.md)，[源码](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first.py)。源1742行/输入748行根静态全审，旧必要前缀逐字同且仍计入唯一120s/1GiB/135；一次全因式、每域31模数返回/全8/唯一目标，真NUM/DEN/RAW/Quad base后原m与全积有限ordinary DAG。准备阶段数学0，不预宣字段或整J0闭。
