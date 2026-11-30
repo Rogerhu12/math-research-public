@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／2+2单同块零差面的实际三邻值与完整二次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-three-value-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-three-value-original-model.md)：x=vA=vB，Δx=4x²−4x+9与全部Qω原误差齐；C/D保完整二次，两差乘积−1/2、Δx原unit，权双向恢复。真实H平均将x固定为(Jn0+9BTN)/(2JTN)，全部FQ厚度/七原低值/同尺度三根保。1ad47234/10086B/SHA236fcae6，0程序，不合并A/B物理点、不宣空。
+
 - **纯证明／unit211 e2原normal极式消失与实际单位截面三阶接触** — [R150-appendix-unit211-one-four-double-contact-original-normal-polar-vanishing-and-third-order-unit-section-contact.md](results/R150-appendix-unit211-one-four-double-contact-original-normal-polar-vanishing-and-third-order-unit-section-contact.md)：整H二次含重根上用F²真inverse，两次普通短除与完整误差给原p11=0及E=a2p10+mτ²(2ζ+1)p22+3τ³b2=0；两式加六低系数双向等价全P。真y4 jet再付U−ζτa_RF被a_R³普通整除，完整相位/∞/原尺度保。b70bc071/11993B/SHA66b3ae19，0程序，不施外部mean、不宣整e2空。
 
 - **实际完成／u=α=0整图十二原来源的纯n三次必要覆盖** — [2026-11-30-three-neighbor-u-alpha-zero-twelve-first-pure-n-cubic-8542.md](notes/2026-11-30-three-neighbor-u-alpha-zero-twelve-first-pure-n-cubic-8542.md)：3908唯一FIRST run46341418244/job141593727131，0.41492669s/0/RSS45144；全12原值/24列/276固定对/最终3次普通乘回齐，GEN25只剥paid22得C3（SHA db452112），字面普通目标(53,7)/322项SHAa15b5b37。全部实际分母付款，完整面含未知头零保；C3仅必要，未作常数域、未排空。源码/输入/实际元数据齐。
