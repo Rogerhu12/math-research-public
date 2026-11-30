@@ -1,12 +1,11 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_commit": "835336daf55dd5bda76d6e7ef6f74e7b8854b287",
-  "workflow_commit": "57a28201658b73a9644f89983a04c1c7993a0451",
-  "purpose": "Exercise registered legacy Field and Observer source extraction, the real marked generator API, full PhysicalTrials shape derivatives, exact rational nesting and physical Green replay before reconstructing the same original field.",
-  "failed_run": 46324777511,
-  "failed_job": 141540923098,
+  "source_reference": "immutable GITHUB_SHA of this triggering commit",
+  "workflow_commit": "cd1fd166a41fbc99c49ad44490edda5a94a84bd0",
+  "source_commit": "281f7d8d",
+  "purpose": "Validate only the new original joint-source acquisition and exact binary control serialization for a future necessary physical regeneration. This does not reconstruct or certify d1/f834 and does not alter the running production job.",
+  "actual_production_run_unchanged": 46331015513,
+  "previous_successful_physical_api_run": 46330823908,
   "no_field_reconstruction": true,
-  "no_artifacts": true,
-  "previous_smoke_run": 46330195835,
-  "requested_at_utc": "2026-11-30 00:48 UTC"
+  "no_artifacts": true
 }
