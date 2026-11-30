@@ -155,6 +155,15 @@ def replay(models,x,meta,out,parent,current):
         ancestry.append(row);source.emit("verified_single_physical_direction",**row)
         x=trial;parent=got
     (out/"verified-route.json").write_text(json.dumps(ancestry,separators=(",",":"))+"\n")
+    if not ancestry or ancestry[-1]["space"] != [32,16]:
+        if not current:
+            raise ArithmeticError("The recorded route has no fine-space accepted field")
+        transfer = out/"actual-final-nested-transfer-32-16.npz"
+        snapshot(transfer,x,(32,16),meta)
+        fine_parent=digest(transfer)
+        source.emit("actual_fine_nested_transfer_identity",ancestor=parent,field=fine_parent,
+                    coefficient=source.digest(x),space=[32,16],new_nonlinear_step=False)
+        parent=fine_parent;exact_chain=False
     return x,parent,bool(exact_chain)
 
 
@@ -235,6 +244,9 @@ def read_successor(report, initial, meta):
     if data["history"]:
         row = data["history"][-1]
         path = report.parent / row["path"]
+    elif data.get("initial_state"):
+        row = data["initial_state"]
+        path = report.parent / row["path"]
     else:
         route = json.loads((report.parent/"verified-route.json").read_bytes())
         row = route[-1]
@@ -282,7 +294,7 @@ def main():
     if exact_chain and source.digest(x)!=HISTORICAL[-1][6]:raise ValueError("Wrong 32/16 starting coefficients")
     set_space(models,(32,16),meta["design"][3])
     starting_parent=parent
-    history=[];validated=False
+    history=[];validated=False;initial_state=None
     for step in range(1,o.steps+1):
         jets,obs,raw,jac=current_data(models,x)
         peak=max(q["gram"] for q in obs)
@@ -291,6 +303,10 @@ def main():
                                     for o,q in zip(obs,previous_row["observations"],strict=True)):
                 raise ArithmeticError("The retained physical parent changed on its original four observer grids")
             if exact_chain and abs(peak-.029222790137660163)>3e-12:raise ArithmeticError(("Physical parent changed",peak))
+            initial_file=o.out/"actual-starting-field-32-16.npz"
+            snapshot(initial_file,x,(32,16),meta)
+            initial_state=dict(field=digest(initial_file),coefficient=source.digest(x),path=initial_file.name,
+                               source_parent=parent,space=[32,16],observations=obs)
             source.emit("actual_quadratic_starting_field",field=parent,coefficient=source.digest(x),historical_543a=exact_chain,observations=obs)
         dirs=[]
         curvature=fixed.load("3f95_r262_ascending_curvature_exchange")
@@ -320,7 +336,8 @@ def main():
                  strategy=name,line=a,observations=obs,space=[32,16],step=step,path=archive.name)
         parent=row["field"];history.append(row);source.emit("actual_quadratic_full_grid_successor",**row)
     f=o.out/"quadratic-receipt.json"
-    f.write_text(json.dumps(dict(parent=starting_parent,initial_8=initial,historical_543a=exact_chain,target=nested.TARGET,history=history,
+    f.write_text(json.dumps(dict(parent=starting_parent,initial_8=initial,initial_state=initial_state,
+        historical_543a=exact_chain,target=nested.TARGET,history=history,
         steps=len(history),source=digest(Path(__file__)),candidate_directions=o.candidate_directions),separators=(",",":"))+"\n")
     source.emit("quadratic_search_finished",accepted=len(history),final=parent,receipt=digest(f))
 
