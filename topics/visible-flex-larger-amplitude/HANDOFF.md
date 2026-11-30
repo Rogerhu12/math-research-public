@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T22:19:54.197354+00:00在公共Actions临时partial sparse clone真实git pull --rebase至91ecddccd6ce7523976ea8a48dfb27a2542c66df；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T22:19:57.884539+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1c4c7acdbbc8d0ff34f83106bccac33f22608492；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；逐结论普通CLI推，NFF即时rebase重推；至少每小时真pull、核双README，只读新diff。科学仅公开Actions；不增fixture/AST/准入，不减预算。先metadata后单件整读<100KB且非binary；题≤200MB、文件<5MB、MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份必保；活输入、prepared、真父和唯一未知原件不退。
 
 完成须同一个连通闭C²嵌入场、全t强C²、一个固定SPD g；D=diam整F0，含反射E(3)商后的δmat≥.2D且δE>0，材料滑移计入；全t reach≥.1D及全域relative Gram≤1e−6；同g/参数/全t真实精化到原solver或机器容差，多个真实整mesh。作者a6af41f5已删H/δhold；有限点、局部曲率或旧held不代全条件。
@@ -41,3 +41,5 @@ root于2026-11-30T22:19:54.197354+00:00在公共Actions临时partial sparse clon
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
 
 - **R1225。** L1.25真空间全环带完整3Gram exact，ellipse→circle法角时钟真Jac>0；同ODE给两非平口位置/全二jet/周期，全宽嵌入、D<4.60、材料>.992、局部曲率半径>.47。整带图像不变，帽/不同脚全signed tube/δE仍未付，继续实际边界连接。
+
+- **R1226。** 新L3同一平g的全幅真空间族，完整normal-product r=.467/D<4.64、环带材料>.2D/δE>0；A=(-y,x,-z)真配两非平口全部二jet，降为一帽BVP。全1000区间/2000有理比较在原run46524890123实际全正，682419B原表保artifact15429730126；工人22:13:48.802628UTC真pull92e933013c97ab68b55c614bf32f97054c8d5bf6双README未变。仍无闭帽/闭面全reach/闭形状证，继续。
