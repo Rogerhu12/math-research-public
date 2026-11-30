@@ -158,7 +158,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 会话Astra-exact-e4c2051d-20261130，QUEUE进行中。[压缩前完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/6d9b7d1de3748b030898c303f3c2eb38bb1b178d/topics/visible-flex-exact-nearby/open.md)保全部域/常数/单位/mean/ports/失败/unknown；§1–8原文不动，旧成功科学禁重。
 
-主门仍为Cphys≤5.5、完整96⊕∞物理腰Schur、真正正侧延拓及全同解匹配。R200整192共根新W>.000016724476/S>.00013580074699；R210全65根格两group upper<.001703590857/.000566738377，R218定位首positive ordinary。R225保持原P*共同z/δ新角点首run只在准入前失败，已修复运行；其余全径向/∞不免，8e−6只统一充分门。R191四块小仅旧3040局部，所有宽upper非singularity。
+主门仍为Cphys≤5.5、完整96⊕∞物理腰Schur、真正正侧延拓及全同解匹配。R200整192共根新W>.000016724476/S>.00013580074699；R210全65根格两group upper<.001703590857/.000566738377，R218定位首positive ordinary。R225同P*真角点全收首正格<.000013116546/.000004357706，双侧65格whole128<.000018610242571仍未过W；其余全径向/∞不免，8e−6只统一充分门。R191四块小仅旧3040局部，所有宽upper非singularity。
 
 R195保同94步/Nash/height，hybrid cut<7.82e−8与Z<5.70e−10自动付，仅body893A0+80A0φ+4500mean≤.0008退出。R189实际误差/mean，R202真四cut，R197全rmean<6.667889e−9，R207全角raw dr-L² cap<5.17e−8已付。R213真15窗高尾+R214低1–12+mean严格排除整[19/8,11/4]body contact，L<.000698210；中央<.000555021。R216真实k1–3Robin分数通量已付；R219实收整[37/16,R]全L<.000742427，真实外端一并排除，退出只能r<37/16。R223有向secant主核；R224新连通延拓三门raw A0=8e−7、hybrid cut=8e−8、Z_R=6e−10，旧R195支严格在内。新域已重验R197全部输入，未转用R214；component不是唯一t图。
 

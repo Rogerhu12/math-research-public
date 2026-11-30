@@ -365,3 +365,8 @@
 ### R217 — 全签名物理Gram实际收回，disk预算未过门
 
 [完整证明](results/R217-actual-signed-physical-row-Gram-on-original-inputs.md)：16全slab、18全组合和双方原输入已完整收回。最小finite<10.443158778289，R222合计<11.053261257107，仍false；同一次积分central<.000034279390593、uncertainty<.973811186329。这是上界拆项，不是实际算子下界；R209较小独立上界仍保。
+
+
+### R225 — 共同根/参数首正格真实改进与双侧完整重费
+
+[完整证明](results/R225-actual-common-parameter-first-positive-source-and-root-unions.md)：首正ordinary同P*两组费用<.000013116545716/.000004357705710；原正33+负32格完整同128列联合<.000018610242571，仍高于R200门。原source、所有partial桥和端接口均留；最大共同根位置角点是当前证书主项，lambda二次小，不当真实根误差下界。

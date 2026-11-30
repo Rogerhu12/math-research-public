@@ -185,3 +185,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:58:05 UTC — R217
 
 根完整读408099B原science与完整reader日志，重哈原stream4178e718…、4470B canonical783df85e…，16×18完整性、原source/两HEAD/chain/未重做成功目标均核。18表/finite/center/disk/whole的22个exact有理上包全部通过。disk合计是当前证书误差，不给任一参数因子低界；保留较好R209，不提前声称Cphys通过。 规则核于43600f0233316a62542e83b961c899bcbbf05ff3，root/topic两blob无变。
+
+### 2026-11-30 10:58:21 UTC — R225
+
+根完整读423048B新provider与完整reader，原stream e44da70c…、3304B canonical a285f2b5…、全128列8band packet/32prefix/7真原vertices source身份重核。首格6角点、正33/负32/同列联合及whole128共21项exact有理比较通过。source/contract及whole旧log重组reader先前已完整主审；最大z角费用不是lower，输入许可需继续缩真root或改真实trial，不将小lambda二次误当全误差。 规则核于be93b6edb2da37acdee05a97daa65ebb5ddfe8dc，root/topic两blob无变。
