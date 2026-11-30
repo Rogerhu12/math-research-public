@@ -1,32 +1,32 @@
 {
-  "number": 4013,
-  "message": "ISP 4013: exclude the entire HB-zero x-zero q-zero face by true immersion and original dual jets",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-HBxq-zero-4013-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-HBxq-zero-4013-8542.md",
+  "number": 4014,
+  "message": "ISP 4014: exclude the entire HB-zero x-zero f-zero face with three complete original means",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-HBx-total-scalar-4014-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-HBx-total-scalar-4014-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39待全域；4011整η商≤16/4012真η付；4013 e2 HBx0整q0闭；3971尾冻。"
+      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39待全域；4011整η商≤16/4012真η付；4013/14 e2 HBx0整q0/f0闭；3971尾冻。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧4008整f*0六行/全E8伴随闭，4011包含η的整个两行位置商≤16，4012真D列/Fi/γ全误差付η；3998全27、4000真δsc及θ/三邻排序/共同尺度保，3971尾不动。[4013单HB0、真实x=τgB=0的整个q=G(A,C)=0原排除](results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md)由原JB/完整PB先付p/l/l−p，真四列Wronskian普通单位在q0付t；三完整mean及差商唯一恢复有理G，实际D/dual P1N1全值保，四原源返回567/32。故仅HBx0付q（HC对称）；未借旧W单位，不称x0或HB整空。f0另稿已完整核待独立推；无活动余根/外部H重根/双差七值及其它分拆继续。全θ三polar/原27稿已核、D最高五源待核；普通ISP未完成。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧4008整f*0六行/全E8伴随闭，4011整个η两行位置商≤16、4012真D/Fi/γ普通付η；3998全27、4000真δsc与θ/三邻排序/共同尺度保，3971尾不动。单HB0真实x=τgB=0上4013整q0原四源返567/32，现[4014整f0的三完整mean普通排除](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)不依赖q0闭：真实Wronskian先付(w,t)理想1，t0仅本面付w后W恢复z3；原EC−16EA=16bw(9−q)、EA+1完整差式直接返1，条件w逆按有限差幂回t。故HBx0可用q/f单位（HC对称），仍未付x或闭HB整图。两个完整三polarθ/full27及D最高五值纯稿都已核待独立推；无活动余根/外部H重根/双差七值和其它分拆继续；普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **完整原普通排除／unit211单HB0且x0的整个q0面** — [R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md)：原JB/PB支付p/l/l−p，真实四列Wronskian在q0支付总标量改记t；三原mean完整恢复同一有理G，实际D及双点真jet的四源组合返567/32。仅准确HBx0支付q，保所有位置/余二次厚度，未闭整个HB或x0。",
+  "indexEntry": "- **完整原普通单位／unit211单HB0且x0的整个总标量f0排除** — [R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)：三个真实mean全二次式及真四列Wronskian给(w,t)普通cover；整个t0内依次付w、恢复z3，再两条完整mean恒等式返1，所有条件逆和nil厚度回原。独立于q0排除，仅准确HBx0支付f，未关闭整个x0或HB。",
   "logLines": [
-    "4013纯稿671832adf19e39cc920a992dbfcfc94c7e70fba2/12547B/440拆行/SHA256 a096fe36242cb54e58daf63921725b06a3df804efebf569bde031446bae7c561；root全文手核含全部前置恢复/mean/原尺度，stable只独核末端给定G的四P/N值/jet/常数，0程序。",
-    "原HB→JB/UB完整一次来源及PB先付p/l/l−p，p/d真实规范化保原梯度。JB给四mixed恢复含正确误差；真实ruling四列(TF,F,TH,H)的两个Wronskian与无基点式立方普通付楔积，q0中子式理想=(t)，故t只在该面付款。",
-    "三个完整mean保dual项，用显示B0/D0/C0/C1及两条身份恢复z−2/3,c9/2,t1/2和全部G/D，不选根/取radical。真PA−3,NA−9/8,P1−45/8,N1−27/8逐项保持D末项，四真正P/N来源普通组合返回567/32。",
-    "所以(I,HB,x,q)=1，q仅同HBx0付（HC交换对称），不移用旧W头；原rho/U/m与所有恢复差均回填，不称HB或x0整闭。另有独立f0普通排除已核待推，所有旧失败尾保。"
+    "4014纯稿b1f1743b6e2242862a9e40d7a052d9e249749e1b/7933B/272拆行/SHA256 d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4；root全文手核，完整EA/EC系数从实际D独立重展，0程序。",
+    "保同HB→JB/UB与PB旧单位顺序，mixed恢复保四JB误差。完整EA/EC及W=(aEA+E1+cEC)/2全项保3−z/1+b/1+cz零头；真实A楔积经Wronskian贝祖给(r,kA)=(w,t)理想1，只付共同cover。",
+    "t0面先由cover付w，W给z3；原EC−16EA=16bw(9−q)及EA+1=c(q−9)[(1−10c)(q+9)−12b]精确合成普通1。w条件逆以1−Cw w=Ct t有限幂差返原，不反q−9或新头。",
+    "所以(I,HB,x,f)=1，独立于4013 q0；HBx0的q/f现均可用，HC交换对称，x0整体/HB一般/所有余根厚度仍保。全θ/最高D五值已核待逐条推，新C39全域FIRST源码已全文静审完成但尚未执行，旧尾不变。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md",
-      "blob": "671832adf19e39cc920a992dbfcfc94c7e70fba2",
-      "sha256": "a096fe36242cb54e58daf63921725b06a3df804efebf569bde031446bae7c561"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md",
+      "blob": "b1f1743b6e2242862a9e40d7a052d9e249749e1b",
+      "sha256": "d02294435fc06845507bae4abc445a2a32b2dc9220bccce4"
     }
   ]
 }
