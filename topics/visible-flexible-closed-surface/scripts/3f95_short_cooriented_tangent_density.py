@@ -138,6 +138,13 @@ def fit_wing(R,c,a,p,g,t,side,amp):
     mo=contract(weights,g/(sqrtg+1))
     # The normalized moments have finite limits as a_x or a tend to zero.
     target=[mo+np.sum(weights),-jump(gx),jump(gz),jump(gy)-mo/ac]
+    if hasattr(amp,'pose'):
+        # A raw H translation is tapered by a^2 to both static x rims.
+        # The normalized end coordinates are Z/a, (Y-y)/a^2.
+        dy,dz=amp.pose(t)
+        sg=1 if side==0 else -1
+        target[2]=target[2]+sg*a*dz
+        target[3]=target[3]+sg*dy
     ref=speed+density_addition(amp,yy,w,h,t,a,side)
     scales=[np.sqrt(np.sum(weights*win*z.v*z.v)/np.sum(weights*win)) for z in basis]
     if min(scales)<=1e-20:raise ArithmeticError(('zero row',scales))
