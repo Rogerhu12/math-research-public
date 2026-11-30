@@ -509,3 +509,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：一个整 norm-compatible 圆单位类精确切出原研究 p 环类塔（2026-11-30）
 
 以固定 χ2508 和真实根链定义 a_r=cor κ_(p^r)(1−ξ_rζ_r)⊗ζ_r∨⊗λ，完整 norm 给逐层精确兼容。原残余全乘积只作次数 k=(p+1)/2<p 的整形式展开，首位为 G(χ2508)h_L/k!；原 Kubota–Leopoldt 整测度明确证明所需 Bernoulli modp 同余，h_L<p 排 p 次幂。全局 class group 的 p 部分0后，反型类域商为 π_L Zp，此同一个 a 是整生成元，每 a_r 切出原 conductor p^r 的完整 proper 环类 p-商。塔的识别与仅第一层椭圆点 norm 的结论保持各自范围。 [完整证明](../results/R1082-normalized-circular-class-for-the-actual-ramified-ring-tower.md)。
+
+### R1082：完整 137 winding 的 136 个固定 tame 群字与精确 cusp correction（2026-11-30）
+
+在真实 centered Γc（b≡0 modp、c≡0 modp²），每个原 pa/137 路径由 T^kγβL^n 给出，其中 γβ 为固定136个 Γ0(32)矩阵。适当真 parabolic normalization 后，完整值是 Σχ(β){C(γβ)(xβ)+v∞(xβ)−v∞(x0)}，xβ=x0T^(−β/137)。后项的完整二次矩精确含固定非零−274L(−1,χ137)，但其系数与全部 C(γβ) 仍属于同一个 actual localized 类，不能仅凭该固定因子宣布原值非零。 [完整证明](../results/R1082-fixed-tame-group-words-for-the-complete-137-winding.md)。
