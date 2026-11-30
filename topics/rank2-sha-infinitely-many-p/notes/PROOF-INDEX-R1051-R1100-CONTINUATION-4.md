@@ -103,3 +103,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原L充分裂且椭圆Frobenius为真transvection的单个split辅助素数，给完整H¹(U,E[n]) Heegner源并能指定原正Sha核心制限制。完整奇异数组可恰为两相邻素差；其xy混合差分有六个非零项，不能冒称usual。实际totram Kummer消失使每个零奇异项同时全local零；两处符号给精确交叉公式。 [完整证明](../results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)。
 
 已证明：对同一SS CM Miller函数逐项取唯一深p根，全部正向矩严格零；反向矩精确落原有理点R/p的通常有限Kummer线上，非零当且仅当(log R/p²)(b_p−b1^p)非零。Teich权筛选、深度p(p+1)−1、break1及真实点除p均逐项证明；未将局部根当全域p²提升。 [完整证明](../results/R1082-the-second-local-miller-moment-and-the-actual-usual-kummer-line.md)。
+
+已证明：在每个真实unram SS标，用唯一p′torsion lift和完整Hecke迹消去旧Kummer坐标的逐vertex常数，得到同原h1的二位整误差多项式；每个vertex三次齐次项非零，而原g′137(−5q)/p²是完整divF加权和。保原CM全包与实际旧对数和精确零，没有用单点非零替代周期。 [完整证明](../results/R1082-pointwise-old-kummer-subtraction-and-the-complete-unramified-cubic-error.md)。
