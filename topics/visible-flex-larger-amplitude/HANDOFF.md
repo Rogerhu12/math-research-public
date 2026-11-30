@@ -166,4 +166,4 @@ root于2026-11-30T17:36:52.380182+00:00在公共Actions临时partial sparse clon
 - **R1206。** R1206真有限q=±.30新原g：两全帽三Gram及整角行exact，reach>.295/D0<2.28/held>.535/闭H径≥.56；两端镜像，中相体积证δE>0。全帽材料距条件及两端每经线总长相同仍不消壁mixed>.80；上rim邻正K的定向II反号排硬帽exact连续填充，未量化ppm。4879B六jet源完整，未运行；后继须改原g/约束。
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull ed0c3f0ca6cf114fa9e9afb0467397d91f3f8f0e
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull fc5d79c386a851fbb929de63ed8b1d7fc8ee7164
-<!--run152-r1193-whole-fixed-metric-signed-sheets-->152 [实测](notes/run152-r1193-whole-fixed-metric-signed-sheets-46475288499-1.json) 双README真pull 0d8f1af8c6b7762c3189d5948c67a001c83f48a3
+<!--run152-r1193-whole-fixed-metric-signed-sheets-->152 [实测](notes/run152-r1193-whole-fixed-metric-signed-sheets-46475288499-1.json) 双README真pull 0fa3135f528559d38995b9a3f0a768de80dd0b27
