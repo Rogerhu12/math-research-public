@@ -49,3 +49,11 @@ python 3f95_short_unequal_nonreflected_position.py --sample 35 71 32
 ~~~
 
 The fixed-metric root construction is in `notes/2026-11-30-3f95-short-unequal-exact-transverse-metric.md` at `76a57a9cc3552fd8f389d8a078d8056360a958ef`. The modified true position, closure and held/volume bounds are in `notes/2026-11-30-3f95-short-nonreflected-elliptic-witness.md` at `3816ff509fb55ddb0f9f9b201f1c940255bf721a`. The normal-tube proof is in `notes/2026-11-30-3f95-short-nonreflected-whole-normal-tube.md` at `e07d50e8d213564c48a4d15b2fecc379b0c5b107`, using integer source `97a9db472626f671b4b8abbe9f1385728dc0d213`.
+
+## A neighboring material point
+
+At $x=.252$, $y=.009594=4797/500000$, the same frozen metric satisfies $.01511106<K_g<.03584078$. The directed R409 source gives this enclosure with twelve subdivisions per original subpiece by replacing the two literal evaluations `q(96,10000)` with `q(4797,500000)`. The new point lies $6\,10^{-6}$ below $y=.0096$, beyond the entire lower edge of the compact $2.425\,10^{-6}$ half-width. Here $T'=0$ and the original turn slope is $-k/w$ at $t=0$ and $+k/w$ at $t=\pi$. The uniform error estimate for the signed second form above and $a(.252)\ge .240433$ prove opposite endpoint signs. This nearby elliptic region explains why preserving the sign at the designated R409 point does not settle exact compatibility of the whole surface. The following command reproduces its metric enclosure from the unmodified R409 source.
+
+~~~sh
+node -e "const fs=require('fs'),s=fs.readFileSync('3f95_r262_unequal_elliptic_patch.cjs','utf8'),p='q(96,10000)';if(s.split(p).length!==3)throw Error('unexpected source');const obj={};Function('module',s.replaceAll(p,'q(4797,500000)'))(obj);console.log(obj.exports.run(12).target_K)"
+~~~
