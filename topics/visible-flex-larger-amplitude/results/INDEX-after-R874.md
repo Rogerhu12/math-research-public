@@ -271,3 +271,5 @@
 - [R1127](R1127-an-active-upper-wall-blocks-null-rays-and-a-physical-parabola-has-a-whole-real-quartic-search.md)：活上壁null直线全实阻碍、上壁dual全affine floor；真抛物谱二阶/重根/共同加速度和全实四次交换，实值仍待求。
 
 - [R1130](R1130-a-finite-bent-mount-preserves-the-whole-signed-tube-and-lowers-all-three-metric-errors-with-nonplanar-material-sections.md)：真宏弯闭体全signed reach>.222/held>1.62/握>1.99与E3；实出平面标号全Gram<.84而站>.740，继续改实体。
+
+- [R1126](R1126-a-held-thick-spherical-cone-torus-and-the-full-period-nonlinear-characteristic-return.md)：真R=2宏闭torus全强几何/开握/E3；一角metric及实际第二deck/mixed尚欠，整cut两真速度只近相。
