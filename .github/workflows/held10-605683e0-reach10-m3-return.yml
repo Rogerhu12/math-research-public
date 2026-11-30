@@ -34,8 +34,14 @@ jobs:
         with:
           github-token: ${{ github.token }}
           run-id: '46403442768'
-          artifact-ids: '15372140200'
+          artifact-ids: '15373516402'
           path: ${{ runner.temp }}/prefix
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46406506634'
+          artifact-ids: '15372386100,15372926864'
+          path: ${{ runner.temp }}/bounded-cut
       - name: Read actual full artifacts
         shell: python
         run: |
@@ -49,3 +55,15 @@ jobs:
           p=next((tmp/'prefix').rglob('run.json'));rec=json.loads(p.read_bytes());raw=rec['raw_return']
           a=raw['core_summary']['coefficients']
           print('REAL-PREFIX',raw['sha256'],raw['nodes'],raw['rms'],rec['prefix_audit']['metric_l1'],rec['prefix_audit'].get('physical_bc_max'),rec['frozen_profile']['delta'],sum(a[::2]),a,flush=True)
+          for p in (tmp/'bounded-cut').rglob('linear-growth.json'):
+              rec=json.loads(p.read_bytes()); print('ACTUAL-H',rec['request']['height'])
+              for row in rec['selected']:
+                  if row['n'] in (0,160,192,203,204,205,206,256,512,768,1024,1152):
+                      ans=[]
+                      for key in ('height','momentum'):
+                          vec=row[key]; j=max(range(24),key=lambda j:abs(vec[j]))
+                          ans.append((key,vec[0],3*(j+1),vec[j]))
+                      print('RADIAL-GRAPH-GROWTH',row['n'],ans)
+          for p in (tmp/'bounded-cut').rglob('packet.json.gz'):
+              rec=json.loads(gzip.decompress(p.read_bytes()))
+              print('TRUE-SHOOTING-ITERATE',rec['row'],len(rec['checkpoint']['states']),len(rec['checkpoint']['states'][0]))
