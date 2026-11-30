@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T09:51:07.430927+00:00在公共Actions临时partial sparse clone真实git pull --rebase至29ac0b8c94e1486a768238cd5867ab6d6817d946；已读并执行作者f6dc4bfb0030c53b4450fd2dc01eb3d42aab4395的实际差异：reach下限.03D→.1D。根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变，本题新Git9800ba3be6e2f7d45518aa8b46b385e759be8e53；其他标准不变。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。API快照不冒真实pull；本地exec仍不可用。
+root于2026-11-30T09:51:13.667847+00:00在公共Actions临时partial sparse clone真实git pull --rebase至c14b2187dddd738aa3fbc339f203033778e66bba；已读并执行作者f6dc4bfb0030c53b4450fd2dc01eb3d42aab4395的实际差异：reach下限.03D→.1D。根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变，本题新Git9800ba3be6e2f7d45518aa8b46b385e759be8e53；其他标准不变。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。API快照不冒真实pull；本地exec仍不可用。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -41,3 +41,5 @@ root于2026-11-30T09:51:07.430927+00:00在公共Actions临时partial sparse clon
 <!--run140-original-rule-reads--> Run140 46368412898/1 双README实读 2026-11-30T06:44:18Z@d617c35d4632fa611af07d5824c51bab05729523 2026-11-30T07:24:26Z@36ef23b4f6eee57769725d7cf76ef407a83a075a 2026-11-30T08:04:31Z@eae03ae0469efab28b45761a672fb128eb1fc271 2026-11-30T08:44:35Z@54096d3da65938f25dadc5aace088c77df3b6c2c
 
 已结束r780/134/135/137/138的10条原规则读取导航、全部head/UTC/原note链接逐字保[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/190bda9b8f52d40507d7a0e010f0bc8bb416aafb/topics/visible-flex-larger-amplitude/HANDOFF.md)及各原note；真实未返/失败边界不变，136/139已按各原终态保全，140原marker作为已结束宿主的实际读取史原位保留。
+
+- **R1150旧输入完成结论。** 同R1148唯一初g释放真末帽轴倾，whole算子从>.27降至<.165，仍有真实站>.10。原零相完整lip主半径<.242且D₀≥6.75，故该初体reach/D₀<.036，排新.1D目标；旧143所有prepared源参保留，换真厚初体继续。

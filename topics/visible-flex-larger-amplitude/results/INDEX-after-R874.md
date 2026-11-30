@@ -317,3 +317,5 @@
 - [R1148](R1148-a-three-wave-curvature-reserve-supplies-the-full-cap-shadow-on-a-thick-macroscopic-closed-mount.md) 三波真实曲率储备、五图六jet及自由末帽的新完整实体。
 
 - [R1147](R1147-ten-travelling-bends-spend-meridional-arclength-already-present-in-one-thick-closed-sphere.md) 真实十道预曲宏球、完整算子界与同位置六jet源码。
+
+- [R1150](R1150-a-floating-terminal-frame-lowers-the-whole-metric-error-and-the-original-lip-fails-the-revised-thickness.md) 同初g的浮动末帧完整误差改进与原lip违反新厚度门槛。
