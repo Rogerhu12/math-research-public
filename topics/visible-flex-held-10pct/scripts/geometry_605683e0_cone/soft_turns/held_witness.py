@@ -15,7 +15,7 @@ def main(a):
     out=a.out
     out.mkdir(parents=True,exist_ok=False)
     N=2048
-    s=np.unique(np.r_[np.linspace(0,flow.end,1401),sol.x])
+    s=np.unique(np.r_[np.linspace(0,sol.x[-1],1401),sol.x])
     h=flow.height_integral(sol,s,max(384,32*obj.M),6)
     B,_,_=flow.basis(N)
     # At the quarter-turn the two reflected halves have the same rotated set because their

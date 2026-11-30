@@ -39,12 +39,24 @@ def read_field(src, packet):
         x,y,par=p["x"],p["y"],p["p"]
     with np.load(packet/"physical.npz",allow_pickle=False) as p:
         s,coeff,saved_H=p["s"],p["coeff"],p["H"]
+        if not np.array_equal(p["p"],par):
+            raise ValueError("The raw and physical parameter arrays differ")
     if coeff.shape!=(6,len(s)-1,3*meta["modes"]+1) or not np.isfinite(coeff).all() or not np.all(np.diff(s)>0):
         raise ValueError("Invalid physical polynomial")
     obj=model(cls,source_port(meta),meta["requested_q"],meta["modes"],meta["fixed"],meta["reference_peak"],meta.get("turn_caps",(1.5,1.9)))
     f=obj.flow(par[0])
-    if not np.array_equal(obj.chart(x,par[0])[0],s):
-        raise ValueError("The raw and physical mesh bindings differ")
+    rebuilt=obj.chart(x,par[0])[0]
+    if rebuilt.shape!=s.shape or not np.isfinite(rebuilt).all() or not np.all(np.diff(rebuilt)>0):
+        raise ValueError("Invalid recalled native physical chart")
+    diff=abs(rebuilt-s)
+    ulps=diff/np.spacing(np.maximum(1.,abs(s)))
+    mesh_check=dict(bitwise=bool(np.array_equal(rebuilt,s)),maximum_absolute=float(diff.max()),
+                    maximum_scaled_ulps=float(ulps.max()),location=int(ulps.argmax()),
+                    start_rebuilt=float(rebuilt[0]),start_saved=float(s[0]),end_rebuilt=float(rebuilt[-1]),end_saved=float(s[-1]))
+    print(json.dumps({"recalled_physical_mesh":mesh_check}),flush=True)
+    if ulps.max()>8 or s[0]!=0 or abs(float(f.end)-s[-1])>8*np.spacing(max(1.,abs(s[-1]))):
+        raise ValueError("The original quintic mesh and independently recalled chart differ beyond their binary64 allowance")
+    meta["recalled_physical_mesh"]=mesh_check
     sol=SimpleNamespace(x=s,y=y,p=par,sol=PPoly.construct_fast(coeff,s,extrapolate=False,axis=1))
     if not np.array_equal(saved_H,np.asarray(meta["H"])):
         raise ValueError("Different represented signed cut height")
@@ -82,7 +94,7 @@ def audit(a):
     basis=f.basis(N)
     guard_N=1024
     _,BG1,BG2=f.basis(guard_N)
-    s=np.unique(np.r_[np.linspace(0,f.end,241),sol.x,(sol.x[:-1]+sol.x[1:])/2])
+    s=np.unique(np.r_[np.linspace(0,sol.x[-1],241),sol.x,(sol.x[:-1]+sol.x[1:])/2])
     minimum=float("inf")
     worst=None
     for start in range(0,len(s),8):
@@ -122,7 +134,7 @@ def audit(a):
         den=E*G-F*F;tr=(L*G+Z*E-2*M*F)/den;det=(L*Z-M*M)/den
         kmax=max(kmax,float(np.max((abs(tr)+np.sqrt(np.maximum(0,tr*tr-4*det)))/2)))
     Ncut=4096
-    end=np.array([f.end])
+    end=np.array([sol.x[-1]])
     hh=h[-1:]
     X,Xs,Xt,Xss,Xst,Xtt=[u[0] for u in jets(obj,f,sol,end,hh,Ncut,f.basis(Ncut))]
     _,ap,app=f.profile(end)
@@ -142,7 +154,7 @@ def audit(a):
     if err>1e-13:
         raise ValueError("The full physical-angle readback differs from the native port")
     np.savez_compressed(out/"cut-cartesian.npz",theta=2*np.pi*np.arange(Ncut)/Ncut,X=X,Xr=Xr,Xt=Xt,Xrr=Xrr,Xrt=Xrt,Xtt=Xtt)
-    port=dict(source_cfg_sha256=meta["config_sha256"],source_port_sha256=meta["port_file_sha256"],source_state_sha256=meta["raw_sha256"],source_quintic_sha256=meta["quintic_sha256"],
+    port=dict(recalled_physical_mesh=meta["recalled_physical_mesh"],source_cfg_sha256=meta["config_sha256"],source_port_sha256=meta["port_file_sha256"],source_state_sha256=meta["raw_sha256"],source_quintic_sha256=meta["quintic_sha256"],
               source_metadata_sha256=digest(a.packet/"summary.json"),source_modes=obj.M,cut_r=obj.port["cut"]["radius"],cut_w=obj.port["cut"]["backgroundSlope"],
               source_q=meta["requested_q"],actual_primary=meta["actual_primary"],source_peak=meta["peak"],fixed=meta["fixed"],
               physical_angle_count=Ncut,orders=frequencies.tolist(),H=H.tolist(),Hr=Hr.tolist(),Hrr=Hrr.tolist(),
