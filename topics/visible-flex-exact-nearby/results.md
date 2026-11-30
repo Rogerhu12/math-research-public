@@ -209,3 +209,5 @@
 - [R163：真三次线性频率项严格消失与光滑转点](results/R163-vanishing-cubic-linear-symbol-and-smooth-turns.md)：实际polarization、两symbol级与真实Legendre范数无1/m项，反射迫c1=0；smooth interior principal及compact H1 moments付全三阶，v0=0且turn邻域不变。有限fixedmetric族仍待。
 
 - [R169：两个真实普通负particular的五腰条件](results/R169-five-exact-waist-conditions-on-the-two-ordinary-particulars.md)：五自由根精确消元，Newton/参数源完整体及有序高输出已付，两density mean严格零；保正selected图、正body与全反馈未付。
+
+- [R171：真实selected正侧延拓切向与完整根位移](results/R171-actual-selected-positive-continuation-tangent-and-whole-root-displacement.md)：实际非线性支含全even、Robin、独立mean及真height，whole弱根<7.38e−8|t|；原强图紧差商唯一识别真正Newton切向，仍保三门和负侧匹配。
