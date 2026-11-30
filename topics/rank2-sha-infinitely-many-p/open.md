@@ -515,3 +515,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：同一原全读数模p⁴只需三个短PF系数区间，原点由正角色临界值精确消去**：Rσ(0)=σ(4fL(barψ,1)/(h0Ω))=0保inert共轭ε；外环带vλ=1/[5(p+1)]保所有原根和Teich角，j≥5的完整尾及j=4的整系数均入p⁴。唯一组合的三段截止p+1、2p+2、3p+3，首B/B0 modp=真实Hasse H/(H′(0)λ)。尚缺后二格和首格高Witt提升的跨p上界。 [完整证明](results/R1082-three-picard-fuchs-ranges-original-trace.md)。
+
+
+**R1084：原第二mixed矩的tame Hasse修正、真实q边AS坐标与固定层整cusp form**：H=J−2LF0下降，原M0=0时逐父点M1=H_I；真边K_i=κ_i/A有简单SS极点，ΣK_i=−qj(q)单位，原ΣI_iK_i/[qj(q)]给H-torsor坐标。相对K_i必须留在原index内。固定G_q∈S_(p+1)(389,Z_p)支付ΣK_i d_i*f=G_q/A，任意物理KS单位b给最高极系数−b^(−(p−2))G_q。仍缺与原完整Pic读数的非零识别。 [完整证明](results/R1084-tame-hasse-counterterm-actual-edges.md)。

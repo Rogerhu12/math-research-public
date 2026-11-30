@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 fe520e323fa8be11499b1357a9a8e6f6530b7e73；私库 3d363251a2926910a3b8737d30d8c12463fabbde；2026-11-30 07:40:52 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 07:40:47 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 4b6be6755d9f6b82ffb75d9d9124f87dae7cf4fb；私库 71024c43b89791937271f943b84fe9463d724031；2026-11-30 07:49:54 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 07:49:49 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 主攻一：固定E137的同一完整c0
 
@@ -42,7 +42,7 @@ E:y²=x³−137²x，rank≥2已证明。双惰strict/FS、K−7的SS/ordinary�
 
 [真away-Hecke与全wild迹](results/R1084-away-hecke-igusa-derivative-and-trace.md)：x_L=ψx时Q_L=Q^r，raw T_r Θ^mF=a_r r^(−m−1)Θ^mF；(T_r−a_r)J=−a_r j(r)F0，可选原Frob diag(1,1+p)令系数单位。同原Serre配对非零。但与γ交换的完整ordinary固定旗全p轨ΣJ=0；仿射权亦0，不能用此迹读该单位。
 
-central正核Hasse counterterm H=J−2LF0、q边K_i=L_i−L与固定权p+1的G_q，原proper Pic加权修正/实际p精度还需补，不预认完整非零。
+[Hasse修正与真q边](results/R1084-tame-hasse-counterterm-actual-edges.md)：L=(E_(p−1)−1)/[p(p−1)]，H=J−2LF0真下降；同一父点M0=0时原M1=H_I。K_i=L_i−L=κ_i/A真简单SS极点，ΣK_i=−qj(q)、K_i+K_i^∨=−j(q)，ΣI_iK_i/[qj(q)]是原H-torsor AS坐标。原H_I逐边保(j(q)+2K_i)h_f(B_i)。固定level G_q=[q^(1−p)T_q(E_(p−1)f)−a_qE_(p−1)f]/[p(p−1)]整cusp，ΣK_i d_i*f=G_q/A；物理KS=e0²↦b dt给最高极系数−b^(−(p−2))G_q。G_q分量/最高极本身不等于完整Pic非零，继续补。
 
 ## 已封路与继续
 
