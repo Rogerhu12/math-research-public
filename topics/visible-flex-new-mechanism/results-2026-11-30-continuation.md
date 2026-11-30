@@ -678,3 +678,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 - [厚圆壳的大材料位移、正像变化与定量度量障碍](results/R935-a-rounded-shell-with-large-material-displacement-and-a-quantitative-metric-obstruction.md)：三个连续几何条件可同时成立，仍由真同标签弦排η≤.998及指定小邻域修补。
 
 - [一个刚性右帽与左下材料点已阻碍精确平移转弯](results/R938-one-rigid-right-cap-and-the-lower-left-witness-obstruct-the-translating-turn.md)：整平尾Cauchy传播给严格弦/内路矛盾；当前整帽已放开。
+
+- [两种完整转弯在任意材料登记下的Gauss曲率区别](results/R938-gaussian-curvature-distinguishes-both-complete-turns-under-every-material-registration.md)：负曲率质量与曲率水平集内距各排指定两端母像，保留真实空间修形自由。
