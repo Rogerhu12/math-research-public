@@ -29,3 +29,15 @@ At the final phase the sample spectral errors were $6.135076916482377\,10^{-6}$ 
 ## Dense curvature check on the earlier constant-turn input
 
 This is a different input, with slope floor $.0025$, a prescribed central tilt and 420 longitudinal/turn coefficients. Real run 46464853095, job 142010628617, independently restored the a946f2d5fd25dce537fdfb7578b91630df12a8b380fadc616451176d33f80939 coefficients from run 46462726598. At 25 longitudinal stations, 234 angular coordinates chosen to resolve each of the seven narrow turns, and 25 phases, the original sample maximum absolute curvature was 8.940079. The quarter, half, three-quarter and full coefficient scales gave 10.101673, 11.307470, 12.542164 and 13.792518. All four violate the design's sampled curvature limit. The positive scales gave respective sampled Gram maxima $5.70444,5.35090,5.01604,5.04930$ in units of $10^{-6}$ versus the parent $6.05968$ in the same units. Their maximum curvatures lay at $(x,y)=(.111,.014528175)$, at phases close to $2.97666$ or $\pi$. These actual values rule out using the earlier sparse geometric observations to certify this candidate.
+
+## Two actual optimized densities
+
+Run 46467152561, job 142018847815, used `3f95_short_cooriented_density_positions.py` at d7f86f3406f7e476ad2d9b688c79d3a3c95fc535. Three radial functions, six smooth material modes and five phase coefficients on each wing supply 180 physical coordinates. Every mode is projected against the moving four-moment matrix, including its longitudinal derivative. A simultaneous nonconstant test direction gave a true metric-Jacobian signal $5.21904\,10^{-6}$ and centered error $1.111\,10^{-10}$. Both signs of the whitened Gram eigenvalues entered the linear position step. Two separate fitting meshes selected the new coefficients. A third mesh re-integrated the actual positions independently.
+
+| Coefficients | First fit, ppm | Second fit, ppm | Independent, ppm | Largest sampled curvature over the three grids |
+|---|---:|---:|---:|---:|
+| Zero density controls | 6.135112011 | 6.133792542 | 6.072535598 | 9.01215004 |
+| baf74ea9, quarter step | 6.134479815 | 6.133151211 | 6.072045206 | 9.01327394 |
+| 578d31eb, subsequent eighth step | 6.134166213 | 6.132833195 | 6.071803402 | 9.03042026 |
+
+The job printed the complete 180 little-endian binary64 controls for both SHA-256 identities, baf74ea922ad79cd640a2a012610f554a0209c1f5135401b4fab92f8ab24778a and 578d31eb96560dc9475e174a713a4b8e3ea583e364b4fcd343c40a11b986370e. The final sampled density was above $.97717$, the complete set of wing moments closed within $1.39\,10^{-17}$, and the largest transverse metric error was below $1.34\,10^{-15}$. The actual endpoint poses on each mesh gave the far-bottom support scalar $.05618759078$ using the R407 corrected point $y=.70960$. A uniform solve of the moments, full phase curvature and whole-domain spectral estimates remain open for these finite fields. The small absolute decrease on the third mesh motivates changing the spatial tangent directions as well.
