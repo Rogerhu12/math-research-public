@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-neighbour-fibre-detection.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-global-cusp-reference.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -152,6 +152,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1622](results/R1622-original-global-cusp-reference-and-first-p-Hecke-polynomial-quotient.md)完整整weight p+3 cusp格恰Cent(W̃_poly)，三CM z²和∞次数全付。原K⁰=G/R、Kact=GR使bare +ν与外−2ν合为−ν；真ΔG属于W_poly。ν由全部AS主部与实际Tate −q_p(a)唯一恢复。负regular商c(ΔG)由同尖含返回相位的a_(pN)/p整差读取，并代入R1560实际κ_pol；whole V/V_M、meromorphic主部及R1608全总行仍保，末非包含未付。
+
 [R1608](results/R1608-original-complete-fixed-P-first-p-contraction-and-common-period-row.md)真实pP深层log中合并全Čech；section1/链/三CM两接口/cusp全覆盖。整trace先保1/(2e)、1/(6e)，原换基保物理核且全e节点同值，才精确化½/⅙。R1595全analytic与R1602完整static给同一actual F的全W/p²行；公共κΔ恰乘L₀，单位归一保I/Msat及z_j modpI，余δC=−3q₂/2−15/8+1/(4binom(r,L)²)。全有限Hecke输入已接回；实际V_M/高Γ、全部inactive与末列非包含仍开。
 
 R1595/1597/1602原全analytic高源、actual S₂=−48aξ(3c_m−2^m)𝔞^L、CM/static两接口及全Weil有限étale迹均保于逐字前态和原文；R1608已按同actual F作总读取。R1611再付普通首p类单射；simple/regular、高源与原总迹仍可在fixed-P指定收缩抵消，尚须真实对偶比较。
@@ -166,13 +168,7 @@ R1560/63/66/67原全局参考、normal进位、old/top、actual u/v和κ₀−b�
 
 [R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)同一整有界χ的scalar运输给u_b=z u_F、ν_F=−z²ν_b/b²；原good fine节点使三个CM仅simple并锁准确系数，literal H0由T_F(0)=0消。真靶Tate/holomorphic迹给∞极≤m−1，完整proper部的分母rA²次数p。余多项式正侧属V+，负侧只剩原𝔠一维商；whole仍须保V/V_M和原末配对。
 
-[R1546](results/R1546-original-pure-normal-supersingular-first-p-principal-parts.md)原非CM两阶/简单PP及pure极化比例2/1已付；字面H0、实际B_s/L_s/θ_s与全Weil/六标记保于原文和完整前态。whole仅改V_M，CM/尖及原I末配对仍保。
-
-[R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)同一pure格经ordinary trace单射，首中心仍含正kA；实际weight2p+2 Hecke/Teich/Hasse与全部全局界保于原文及完整前态。whole首p仅V_M非环境V，不能用ordinary替原I/pI。
-
-R1511两分量首p主部/actual CM H/p/b₁/Λ₀与高共振、R1473未改β参考与R1477真top的不同来源、R1491完整Vélu主部全保。R1467参考UΩ_ref=pΩ_ref仅所定参考；actual首p old/top两维由后继读取，R1459有权普通补偿不代未加权fixed-P。R1453/56真connected-line整低矩和Teich carry仍按原同一格及全轨使用。
-
-R1442/46的原CM ram3/node6/full12ma与两个接口、R1447全Frob/附加端点、R1425的Γ∩imQ范围，及全部旧Honda/KS/pointed Picard/偶Hecke/低digits均沿逐字前态保留；R1423纯型/R1438单Q不扩到full E_m。原whole-MW与I/pI仍须最后非包含。
+R1542/46原pure格/ordinary trace、全部非CM两阶及CM/simple PP、实际B_s/L_s/θ_s/字面H0、全Weil/六标记和modp²参考沿逐字前态保留。R1511高共振、R1473未改β与R1477 top不同来源、全部node/CM ramification及两接口不撤；R1425只给Γ∩imQ，R1423/1438不扩whole。现R1611/22给普通主部检测及整cusp运输，原whole V_M和末I/pI总配对仍开放。
 
 ## O5：原固定 Y 的有效断点
 

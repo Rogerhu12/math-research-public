@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全局cusp参考与actual首p Hecke负多项式商**：[R1622](results/R1622-original-global-cusp-reference-and-first-p-Hecke-polynomial-quotient.md)完整整weight p+3 cusp格恰Cent(W̃_poly)，三CM z²和∞次数全付。原K⁰=G/R、Kact=GR使bare +ν与外−2ν合为−ν；真ΔG属于W_poly。ν由全部AS主部与实际Tate −q_p(a)唯一恢复。负regular商c(ΔG)由同尖含返回相位的a_(pN)/p整差读取，并代入R1560实际κ_pol；whole V/V_M、meromorphic主部及R1608全总行仍保，末非包含未付。
+
 - **同一非实邻元零纤维与有理除点的原始支撑**：[R1625](results/R1625-original-complex-neighbour-fibre-and-the-common-primitive-support.md)原非实邻元b₀=(p+ζ)/π的零纤维质量φ(u)ĥG不需单位标量1；真三标记付v_q(c)=e_q。若β_p=0，原除点落形式核的全部邻位质量≪p^(4/3)，余≫p²/loglogp质量皆偶深且该除点约化阶p。split与inert两CM比较均迫同q≫p³；再β_U=0时这些原始q在固定Q(A[p],p⁻¹U)中Fr_q²=1。无反向偶深质量界，不以密度代支撑。
 
 - **两实际点的完整相对Kummer塔与原分母正规闭包**：[R1623](results/R1623-original-joint-integral-Kummer-translations-and-normal-closure-at-an-actual-denominator-prime.md)同一p位联合幂极限给真实中央λI，固定两二塔/扭根；Sah与奇m位的−I/I区别两模，付P_A及P_*的相对整Kummer群Z_p⁴。β零时P_*=R，原P_F坐标第二列仍为pT_pF，指数p²保留。任一真实B位的纯p惯性与中央提升交换，保(I−G)b项，正规闭包含整第二平移塔；不将此当无限底上当地惯性或指定Selmer值。

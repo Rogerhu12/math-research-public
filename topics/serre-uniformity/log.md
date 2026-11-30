@@ -63,3 +63,10 @@
 - β零时同一R的奇邻深迫形式核；全部形式邻位在统一Fejér中贡献Mt_q/4，余亏O(p²+M)，给总质量≪p^(4/3)。余原始主质量仍≫p²/loglogp，偶深且真实R约化阶p，首分母深e_q/2。
 - 实际CM split一特征向量迫εI，inert仅给q=−1；小范数分别按六单位/−3处理，均q≫p³。再β_U零以实际好仿射模型付固定p⁻¹U的Fr不动点，从ρ²=I得同q的Fr²=1。
 - R1623已推33ece60c42209761acdcae801ddbe77fc618a928；H/open前态逐字归档，未从偶深或Frobenius密度推出原支撑为空。全文纸证，无数学程序，主门继续。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1622 真实整cusp格与首p核
+
+- 根回读R1397/1555/1560及CF全同尖公式；CM整稳定子与∞极界给整cusp格恰Cent(W̃_poly)，与实际P的秩差明确保留。全局p-flat差商才得真ΔG多项式。
+- 字面H逐因子核K⁰=G/R、Kact=GR，bare的+ν不可遗漏；三个scalar中心的Teich首p及真实−q_p(a) cusp常数均核。完整AS简单/p极及proper组件常数唯一重构ν，保全trace与odd return。
+- Cartier只留b^(p−1)槽，正/负字符分别给0/c；同η_A首项−c∞/12和ε相位付真正a_(pN)/p整差。R1560实际Ω_*代入后全PP先消，才得到κ_pol的有限有源式。
+- R1625已推2edba6cf5cb8c6074c556bc32a79e51c7704843f；H/open逐字归档守限。whole V/V_M、高Γ、CM/static及全部inactive仍参与R1608原总行；无末非包含宣告，全文纸证，无数学程序。
