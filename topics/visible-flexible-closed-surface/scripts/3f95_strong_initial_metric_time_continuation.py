@@ -51,10 +51,26 @@ def all_six(field,c):
     return tuple(field.synth(z) for z in (x,v,angular(x),a,angular(v),angular(angular(x))))
 
 
+def evaluation_shapes(n,m,t,u,L):
+    if len(u)>6*m:
+        return T.Shapes(n,m,t,u,L)
+    # These are fixed validation nodes. Evaluation is possible at any chosen
+    # angles, including a grid too sparse to reconstruct the complete control series.
+    resolved=2*np.pi*np.arange(6*m+3)/(6*m+3)
+    field=T.Shapes(n,m,t,resolved,L)
+    field.u,field.nu=np.asarray(u),len(u)
+    columns=np.empty((len(u),1+2*m))
+    columns[:,0]=1
+    arg=np.asarray(u)[:,None]*field.freq[None,:]
+    columns[:,1::2],columns[:,2::2]=np.cos(arg),np.sin(arg)
+    field.synth=lambda a:np.einsum("uk,tkc->tuc",columns,a,optimize=True)
+    return field
+
+
 def increments(data,groups,t,u,six=False):
     cache={}
     for n,m,controls in groups:
-        basis=T.Shapes(n,m,t,u,data.L)
+        basis=evaluation_shapes(n,m,t,u,data.L)
         for key,c in controls.items():
             jets=all_six(basis,c) if six else basis.jets(c)
             if key in cache:
@@ -242,6 +258,21 @@ def fixture():
     R2=Residual(obj,[exact],t,u,24,8)
     vanish=max(float(abs(R2.harmonic(k)).max()) for k in (0,3,6))
     if gap>1e-14 or vanish>1e-14:raise ArithmeticError(("Wrong coupled residual time Fourier convolution",gap,vanish))
+    # Full high modes at sparse, shifted inherited points must use direct
+    # evaluation. They may not be discarded, folded as an assumed low mode,
+    # or used to infer coefficients by underresolved FFT.
+    ss=2*np.pi*(np.arange(144)+.371)/144
+    direct=evaluation_shapes(16,32,t,ss,obj.L)
+    high=np.zeros(direct.shape);high[4,63,0]=.017;high[4,64,1]=-.023
+    P,V,U,A,B,D=all_six(direct,high)
+    c0,s0=np.cos(96*ss),np.sin(96*ss)
+    f0=np.stack((.017*c0,-.023*s0,0*c0),axis=1)
+    f1=np.stack(((-96*.017+.023)*s0,(-96*.023+.017)*c0,0*c0),axis=1)
+    f2=np.stack(((-96**2*.017+2*96*.023-.017)*c0,(96**2*.023-2*96*.017+.023)*s0,0*c0),axis=1)
+    rs=[T.basis(16,t,j)[:,4,None,None]/obj.L**j for j in range(3)]
+    checks=[np.max(abs(x-r*y)) for x,r,y in zip((P,V,U,A,B,D),(rs[0],rs[1],rs[0],rs[2],rs[1],rs[0]),(f0,f0,f1,f0,f1,f2))]
+    if max(checks)>1e-12:raise ArithmeticError(("Incorrect high spatial modes on inherited validation sites",checks))
+    T.emit("actual-finite-high-mode-sparse-observer-jet-fixture",spatial_frequency=96,angles=144,errors=list(map(float,checks)))
     T.emit("true-current-Fourier-quadratic-fixture",nonzero_parent_convolution=gap,exact_group_residual=vanish)
 
 
