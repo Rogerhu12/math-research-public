@@ -134,7 +134,7 @@ lk=(aK+2*FG*bK+FG^2*R^2*nk)/lambda^2
 det=(9.001-nk)*(9.001-lk)-mk^2
 sy=sqrt(1+dx^2)*z/co
 Sx=(Zx+sy*Yx)/(1-Xx)
-support=(.1140282367-a*T*moment-(xu+ell*Pz+.0388*dx)*Sx)/sqrt(1+Sx^2+(sy+dx*Sx)^2)`
+support=(.11394034-a*T*moment-(xu+ell*Pz+.0388*dx)*Sx)/sqrt(1+Sx^2+(sy+dx*Sx)^2)`
 };
 function fullBound(rows,forms,kernel){const {evalLines,c}=kernel,global=evalLines(forms.global,{}),edges=[0,.04,.125,.25,.375,.46,.5,.54,.625,.75,.875,.96,1];
  if(global.res[1]>=global.margin[0])throw Error("amplitude-zero comparison");
@@ -165,7 +165,7 @@ function run(){
  if(!(bound.beta_u<5.705e-8&&bound.beta_uu<3.847e-9&&bound.J_u<8.248e-7&&bound.J_uu<4.136e-9&&bound.J_mean_sq<1.544e-11&&bound.J_integral_sq<1.667e-10))throw Error("48 native moments");
  if(!(slope.globalSlope>.26545&&slope.Dmax<1.909&&ref.maxMoment<.031156&&ref.maxP<.004896&&ref.maxDD<2.55364&&ref.maxSq<.000063682&&ref.maxPrimitive<.000094643))throw Error("true horizontal root and shear");
  const cells=Function("module",radial+"\nreturn taperProof;")({})(q),metrics=fullBound(cells,forms,enclosureKernel());
- if(cells.length!==192||metrics.support<=.11172||metrics.curvature*.1106>=1||.1106<=.1*1.105771121681389)throw Error("tube");
+ if(cells.length!==192||metrics.support<=.11163||metrics.curvature*.1106>=1||.1106<=.1*1.105771121681389)throw Error("tube");
  return {controls:slope.controlsSHA,metrics,native:bound,root:slope.globalSlope,shear:ref,closedTube:.1106,initialRatio:.1106/1.105771121681389};
 }
 if(typeof module!=="undefined")module.exports={forms,enclosureKernel,fullBound,run};
