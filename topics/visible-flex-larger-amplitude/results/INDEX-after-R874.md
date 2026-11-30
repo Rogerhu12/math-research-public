@@ -347,3 +347,5 @@
 - [R1162 — one angular shooting parameter and a reversible spatial flow recover both diagonal rows on the whole thick sphere](R1162-one-angular-shooting-parameter-and-a-reversible-spatial-flow-recover-both-diagonal-rows-on-the-whole-thick-sphere.md)：一套全角λ+可逆空间流使整个同g闭体两对角精确，独立reach≥.870/held>1.769；真实mixed>.345。需从实体修第三行和全部端位回归，不能把两行当全g。
 
 - [R1164 — quantitative cap-pose obstruction and real meridian return](R1164-a-four-percent-obstruction-for-translating-caps-and-two-full-angle-meridian-returns-to-rotating-caps.md)：旧纯平移帽全类>4%，新转动帽经线/六jet真返而角行/全管未付。
+
+- [R1165 — long flat grip and eight exact spatial cap passages on a new thick sphere](R1165-a-long-flat-grip-two-exact-spatial-caps-and-eight-negative-curvature-passages-in-one-thick-sphere.md)：一次g*全reach≥1/held>1.990，两帽与8出口精确；全g未付，完整比较/六jet源保。
