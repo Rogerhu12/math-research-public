@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：8be9cf3b74c30c97622b6762781c7e6a5d794bdd**（2026-11-30 21:47:54 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：c2c4ee6fd756304def88051882e732903e6684ad**（2026-11-30 21:49:16 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本c2c4ee6fd756304def88051882e732903e6684ad /21:48:07，run46520502566/job142207648483；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
-执行环境：20:32不可用，21:37:58重置后原生pwd仍报无可用环境；21:28:03到期的真实小时pull因此无法执行，恢复即补；本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：原生自20:32不可用，21:37:58重置后复查同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic107915323字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
 [完整H前态](handoff-archive-2026-11-30-before-all-prime-Hecke-window.md)、[完整open前态](open-archive-2026-11-30-before-all-prime-Hecke-window.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
@@ -71,4 +71,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，R1599已将原P3双向化为同一球谐theta的完整有限原函数，继续指定χ与全部前缀/P2失配，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删；R1597修正静态两核与R1602完整参考已付，继续全部支持权/ordinary/analytic及同一whole V_M/I总收缩。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
+O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，R1599已将原P3双向化为同一球谐theta的完整有限原函数，继续指定χ与全部前缀/P2失配，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删；R1597修正静态两核与R1602完整参考已付，继续全部支持权/ordinary/analytic及同一whole V_M/I总收缩。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。Actions真实pull21:48:07，原本地恢复即合并；O0–O6全OPEN持续。
