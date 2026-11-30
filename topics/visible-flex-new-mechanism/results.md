@@ -593,3 +593,7 @@
 [R937-an-ordered-pair-excludes-the-seventeen-and-twenty-step-physical-shapes.md](results/R937-an-ordered-pair-excludes-the-seventeen-and-twenty-step-physical-shapes.md) 列出两条具体原材料点对和严格有理正下界，排除这两张真实形状的要求reach及它们的一切纯重标；没有排原g或其他空间形状。
 
 [R937-finding-the-limiting-rolling-ball-on-a-sampled-shell.md](results/R937-finding-the-limiting-rolling-ball-on-a-sampled-shell.md) 证明逐源两符号的有限半径下降、初次无侵入的正确范围和提前停止界。下一入口直接接4新空间接受后的24态，原导数失败保留并在同方向核查。[24实态与全原g K结果](notes/2026-11-30-r937-retained-twenty-four-step-shape-and-complete-original-curvature-comparison.json) 记录原run/hash；全K必要门通过未授全reach。
+
+### R938｜同一真实材料点的有限三Gram纠正与60列完整壳
+
+[R938-finite-Cartesian-corrections-at-registered-marks-of-the-whole-bridge.md](results/R938-finite-Cartesian-corrections-at-registered-marks-of-the-whole-bridge.md) 给出保持两真硬领及指定点位置的有限空间场，能把该点的两个实际归一列直接改为正交帧；每个正的分数步都严格降低该点的非零谱应变。两点同时纠正须核实际矩阵秩，系数盒可能给零可行步，不推全域下降。实入口含36个空间拼接权和24个独立Cartesian方向，先两原网/实际有号方向，再四完整壳；旧仅w请求未启动。
