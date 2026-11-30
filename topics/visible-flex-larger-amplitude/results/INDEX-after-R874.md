@@ -323,3 +323,5 @@
 - [R1151](R1151-a-two-channel-sphere-with-a-vertical-dwell-and-a-full-signed-normal-tube-above-one-tenth-of-its-initial-diameter.md) 新厚双道球、真实竖直dwell及全相超过.1D₀的有向正常管。
 
 - [R1152](R1152-a-moving-normal-parallel-has-whole-reach-above-one-tenth-diameter-and-macroscopic-held-motion.md) 真实移动平行壳的全相.1D厚度、宏观held与完整尚欠Gram。
+
+- [R1153](R1153-a-real-negative-curvature-material-circle-reverses-incidence-through-space-with-exact-period-metric-jets-and-compatible-characteristic-births.md) 同真实负K材料圈的全相空间回归、完整度量jets及兼容的特征出生。
