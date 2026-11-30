@@ -1,32 +1,32 @@
 {
-  "number": 3939,
-  "message": "ISP 3939: prove both entire endpoint position algebras finite of rational length at most forty",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-e2-entire-position-finiteness-3939-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-e2-entire-position-finiteness-3939-8542.md",
+  "number": 3940,
+  "message": "ISP 3940: reduce the missing zero difference chart to two entire original curves",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-xi-zero-missing-chart-two-curves-3940-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-xi-zero-missing-chart-two-curves-3940-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；[3939 e2两端位置有限](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)各全K长度≤20/QQ≤40，真E0/E1互素+内容ordinary1保降头/幂零，未计trace/尺度/标记。3937 h0新FIRST实返C52必要覆盖待单条登记；c0全4×2新96列、ξ0缺图两曲线与一般4+1续，冻尾保索引。"
+      "- 外均值5余211/1⁴与rankH5六分拆；[3940 ξ0缺图两整曲线](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md)v+0给t=2/D、ρ=D/2或4/D²−D/2，Fc/D²单位CRT保厚度，全权/7同点值/17原标签恢复；新FIRST待登记。3937 h0实返C52待记；c0全4×2与e2有限位置/trace、一般4+1续，冻尾保索引。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；[3939 e2原R0/∞两端整位置有限](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)真E0/E1的五阶矩阵非零与完整内容ordinary1，所有降头/重数保；各QQ长度≤40，仅未标记规范位置。3935同点全mean/trace接；3937 h0实返C52未闭，3938 c0全4×2/96新源与ξ0缺图准备，冻尾保索引。"
+      "1. rankH4余211/1⁴；[3940 ξ0缺图两整曲线](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md)已闭v+≠0图之外精确t=2/D、两ρ互素CRT，原四元权/七同点源/17标签/分量单位差商全保；两曲线若闭再有限幂接旧图及块交换，尚0执行。h0C52与c0全4×2、e2两端全有限位置/mean续，冻尾保索引。"
     ]
   ],
-  "indexEntry": "- **纯证明／e2原R=0,∞两端全规范位置代数有限，各QQ长度≤40** — [R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)：真前两位置源P/Q总次≤5/4；∞的C,B及0的C0,B0各有显式非零常数整数组合，排全竖直内容。各固定5×5 Sylvester在合法mod13 η特殊化短除互素只证非零，结合内容付款得全K[s,d]或K[s,D]互素；齐次Koszul长度≤20，完整相位二次域给QQ≤40，含全部幂零/降头。只计未标记规范位置，完整trace两矩+首一Λ²环境在QQ[μ1,μ2]上秩≤80，最终商/开放不误称自由；未计尺度/标记也未排空e2。96cb3b9f/12048B/SHAa1102834，0执行。",
+  "indexEntry": "- **纯证明／ξ0剩余缺图精确CRT两条完整一参数原曲线** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md)：3939前已刊3929关闭的ε+ξ0和ε−y0是重叠开图范围；精确缺图v+=0给t=2/D及ρ1=D/2、ρ2=4/D²−D/2，差Fc/D²已付，普通Qρ误差显示并给全厚度CRT。原完整四元权、Gram、十五来源+ξ/J0及同一点七值/17DAG保；每个分量支持只由实际旧单位像与有限差商付款，不冒称全局单位。若两个分量普通闭，以有限幂接旧开图再真实块交换；当前未执行/未称全ξ0空。f840c2ea/12776B/SHA2d9149d6，0程序。",
   "logLines": [
-    "3939全文读核；∞原K表手展开P∞四项，C+(d+1)(8d−17)=−25与B+46C=80(d+1)准确，内容全单位；0的5B0−1339C0与常数−1063449600逐项核。",
-    "两个mod13短除仅为固定五阶矩阵非零证明：∞η11,d1和0η5,D1的真实最高系数均非零，未把单有限域或单相位根空图升级QQ普通1。",
-    "generic互素加完整内容排除所有竖直共同因子；正确齐次化仍互素，5×≤4 Koszul给全概形长度≤20/相位域，故各QQ≤40，所有重根/降头/局部化保。",
-    "96cb3b9f/12048B/SHAa1102834，0数学程序；只未标记规范位置，QQ[μ1,μ2]×Λ²秩≤80在trace开放前，实际标签/尺度/全P/N/mean继续保。h0真实新C52必要覆盖将另条登记。"
+    "3940全文读核conic缺图：Qρ−Dδ1δ2=(t−2/D)[−2ρ+D²(t+2/D)/4]，ρ1−ρ2=Fc/D²单位；两幂等元及v−−v+=4/D准确，既闭图不是互不相交分量。",
+    "root手核两分量的X,Y,H全部有理展开；完整h/k四元权、四mean、真P/N十五源加ξ/J0仍在，七值沿原ξ0定义，N(v)=ΩF6/q和F7误差回升未倒Ω。",
+    "每个实际旧单位的分量像只给分量普通逆，t/ρ差商完整回原；若两曲线普通闭，CRT后用1=AΣ(Bv+)^j+(Bv+)^r接既成开图，保所有厚度，再块交换。",
+    "f840c2ea/12776B/SHA2d9149d6，0数学执行；新两QQ[D]目标不再生C26/不动旧冻结泛域，完整源与输入读核后另条登记；当前尚未预称任一曲线空。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md",
-      "blob": "96cb3b9f4ad98a2a4be1f3bbe9904cfb843f834c",
-      "sha256": "a110283413f39e2263da4fee0db89c77fa73ca6d302b861d518f14c158f5935d"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md",
+      "blob": "f840c2eaed366ad2de45b7900f51c6d6a552fe39",
+      "sha256": "2d9149d6302e67ff72c049d460e3931e92e547fd6b184c61057cdc24526f7054"
     }
   ]
 }
