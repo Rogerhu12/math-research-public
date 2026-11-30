@@ -155,3 +155,9 @@ Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方
 run46324843741/1三家全原18训练/9冻结+9固定初g refit/207末相/21整网、三exit0。原donor完整重建后rawcoeff SHA实测e8db6e664abd156db344830ef71ed1288263ebc550f2c146a0007ba0bf0d9115与125观察值同。末全g=.0600638919352875/.06299796708583691/.061481798521982226，实测整F0 D0=9.597336211503956，三有限II/法弦比均<.03。有限无接触不授连续reach、全时强C²或1e−6。
 
 本条公共Actions真实CLI pull于2026-11-30T01:04:34.851878+00:00至a19a8414be62131c3754dd2e552e699cc398374a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 run124-original-budget-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+run46296788551于00:47:54Z自然官方cancelled。标准正向监督3133/科学3157最终exit未知，只首层5报告7网公开返；次层末18/18求解与66/70回放。另三家success/科学exit0全三级15/21；合50/60报70/84网。每家原主note全身份、真实IEEE初校正、全部最后g/II及未返完整保。初小g不外推非零相；末doubled全g62.763471/98.676863/81.466413/79.368099，厚度失败。
+
+本条公共Actions真实CLI pull于2026-11-30T01:04:38.910268+00:00至a3ad7e25352215bf66b8c407f773c0e567898d25后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

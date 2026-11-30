@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T01:04:34.851878+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a19a8414be62131c3754dd2e552e699cc398374a，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T01:04:38.910268+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a3ad7e25352215bf66b8c407f773c0e567898d25，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -19,15 +19,11 @@ root于2026-11-30T01:04:34.851878+00:00在公共Actions临时partial sparse clon
 - **解析。** R975–991原范围保稿；R1036/37/38/43/46/50及R1062完整已刊：宽球真实物理两行修正、全角极值/方差响应、两负K带完整GC与SE(3)返回和静态两片全时法球。均保严格局部/带域边界，尚欠同一整闭实体全g与连续全管、统一精化。R1060/61/63/67/1070–80等待逐篇核刊，不当完成。
 - **保全。** 科学源/证明/数据和唯一状态完整保；36拒绝删除取消、46/48/49及旧R48保护。六旧open原位导航至完整公开同路径历史；Nelder全277history与Git维护账仅去串外空白，全部token留当前。Run36确被Run37按旧字节绑定，保持原件。完整22文件86地址审计及实际pull增量核已随本条刊。
 
-- **124。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551；4家3层60/84继续。4job/8PID/15源及两组IEEE初身份保log/原note；初独立g*≈2.5e−11、II<.988143，有限初法球0不授全tube，非零全g/强C²欠。
+- **124终态。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551于00:47:54Z cancelled；[完整终态](notes/2026-11-30-run124-fixed-analytic-guide-four-modes-official-terminal.json)保50/60报70/84网。三家全15/21且exit0；标准正向只首5/7，level1末18/18 solve与66/70回放、两进程最终exit未知。末doubled全g62.7635/98.6769/81.4664/79.3681，全部失败。
 
 ## 各原runner真实规则读取与实际运行
 
 <!--r780-publish-->R780 [每次双README真读](notes/r780-exact-crowns-normalized-rolls-46183309461-1-reads.json) e2007954fc771545c4d93ef45e219ee079f3d55f
-<!--run124-fixed-analytic-guide-complete-spheres-standard-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-forward-46296788551-1.json) 双README真pull 99c6a4779d853fd7422ba8e08dc4919a4c8a7145
-<!--run124-fixed-analytic-guide-complete-spheres-standard-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-standard-reverse-46296788551-1.json) 双README真pull 15045a4366a97f659df769e95c45b4eb8b3d2385
-<!--run124-fixed-analytic-guide-complete-spheres-enriched-reverse-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-reverse-46296788551-1.json) 双README真pull 286c486952316d8f3c80a4ef4aa0c11a470a7396
-<!--run124-fixed-analytic-guide-complete-spheres-enriched-forward-->124 [实测](notes/run124-fixed-analytic-guide-complete-spheres-enriched-forward-46296788551-1.json) 双README真pull e962d1af5fd3eb43225f723a85e1ac1bcf627bd0
 
 - **125。** source df04d8ca30c062ea1990ee8da3f406cae061da2d/run46314558856官方23:02:18Z success；[完整终态](notes/2026-11-29-run125-two-height-spheres-official-terminal-and-normalized-radii.json)保18训练、9冻结+9原g refit、207相21网和3 science exit0。末g三家=.0535432/.0622700/.0687393，全部失1e−6。normal有限法弦/II用D上界9.6768482得.0300430/.0300678，连续全管未证；原末系数仅身份返；132原预算独立重建后实际rawcoeff SHA相同，不预设NPZ相同。126/127具体冲突未跑，129/130独立prepared。
 

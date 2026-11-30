@@ -47,3 +47,5 @@
 - [128四原进程终态](../notes/2026-11-30-run128-concave-grip-and-cartesian-closed-torus-official-terminal.json)：四exit1，0/60报告0/84网，原错误全保。
 
 - [132完整原终态](../notes/2026-11-30-run132-phase-dependent-fixed-initial-spheres-official-terminal.json)：18/9+9/207/21全返，三家全g和有限厚度失败。
+
+- [124四模式官方终态](../notes/2026-11-30-run124-fixed-analytic-guide-four-modes-official-terminal.json)：50/60报告70/84网，三科学exit0/一末退出未知，全部已返非零场失败。
