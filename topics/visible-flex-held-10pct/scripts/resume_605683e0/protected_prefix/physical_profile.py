@@ -66,7 +66,7 @@ class Plateau(reference.TrueTurns):
             a=sum(abs(H0[j])*math.prod(range(j-d+1,j+1)) for j in range(d,len(H0)))
             b=sum(abs(H1[j])*math.prod(range(j-d+1,j+1)) for j in range(d,len(H1)))
             return high(v(bound(self.shift))*a/self.width**d+v(bound(self.delta))*b/self.width**(d-1))
-        eps=derivative_bound(1);self.hp=iv.mpf([1-eps,1+eps])
+        eps=derivative_bound(1);self.hp=v(1)+iv.mpf([-eps,eps])
         assert low(self.hp)>0
         self.hbounds=[None,v(bound(self.hp))]+[v(derivative_bound(d)) for d in range(2,7)]
         self.canonical=dict(radius=float(DISK.radius),slope=float(DISK.slope),peak=meta["peak"],
