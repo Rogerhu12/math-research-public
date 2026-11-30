@@ -19,11 +19,14 @@ B,D=N.B,N.design
 def parent(o):
     rr=json.loads((o.spectral_work/"actual-torus-spectral-96.json").read_text())
     specs=[s for s in parents.CASES.values() if s["target"]==rr["target"]]
-    if len(specs)!=1 or not rr["all_five_geometry_and_decrease"]:
-        raise ValueError("Unregistered or unverified starting position")
-    spec=specs[0]
-    if [rr[k] for k in ("target_packet","child","child_coefficient")]!=[spec[k] for k in ("reference","spectral","spectral_coefficient")]:
-        raise ValueError("Physical ancestor does not match its complete reference and field")
+    if not rr["all_five_geometry_and_decrease"]:
+        raise ValueError("The starting position did not pass its five physical comparisons")
+    if specs:
+        spec=specs[0]
+        if [rr[k] for k in ("target_packet","child","child_coefficient")]!=[spec[k] for k in ("reference","spectral","spectral_coefficient")]:
+            raise ValueError("Registered ancestor does not match its complete reference and position")
+    elif not o.allow_independent_target:
+        raise ValueError("Independent immutable metric requires explicit selection")
     matched=[p for p in (o.spectral_work/"spectral-96").glob("step-*.npz") if N.sha(p)==rr["child"]]
     if len(matched)!=1:raise ValueError("Missing actual 96 coefficients")
     with np.load(matched[0],allow_pickle=False) as q:
@@ -43,7 +46,7 @@ def parent(o):
     frozen=B.Frozen(B.Modal(donor,opt,refshape,{}),space,ref,selected,o.out)
     if (frozen.identity,frozen.packet["sha"])!=(rr["target"],rr["target_packet"]):
         raise ValueError("The complete immutable analytic metric did not reproduce")
-    return SimpleNamespace(port=port,frozen=frozen,x=x,shape=shape),rr
+    return SimpleNamespace(port=port,frozen=frozen,x=x,shape=shape,registered=bool(specs)),rr
 
 
 def field(p,t,u):
@@ -100,6 +103,7 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     for k in ("manifest","data","base-work","spectral-work","out"):ap.add_argument("--"+k,required=True,type=Path)
     ap.add_argument("--iterations",type=int,default=96)
+    ap.add_argument("--allow-independent-target",action="store_true",help="Accept a fresh locally authenticated 96 field on its own newly frozen metric")
     o=ap.parse_args();o.out.mkdir(parents=True,exist_ok=False)
     p,rr=parent(o)
     leaf=SimpleNamespace(A=peak.A,D=peak.D,X=SimpleNamespace(field=field,eval_delta=peak.X.eval_delta))
@@ -130,10 +134,10 @@ def main():
         out=out["sha"]
     rec=dict(source=N.sha(Path(__file__)),core=N.sha(Path(core.__file__)),donor=B.DONOR,parent=rr["child"],
              parent_coeff=rr["child_coefficient"],metric=rr["target"],reference=rr["target_packet"],
-             history=history,observations=[dict(method=k[0],factor=k[1],seven=v) for k,v in observed.items()],
+             historical_metric=p.registered,history=history,observations=[dict(method=k[0],factor=k[1],seven=v) for k,v in observed.items()],
              grids=[s[0] for s in sets],selected=list(winner),field=out,strict_seven=bool(valid))
     path=o.out/"physical-probe.json";path.write_bytes(B.canonical(rec)+b"\n")
-    B.emit("actual_full_position_frame_probe",parent=rr["child"],metric=rr["target"],winner=winner,field=out,
+    B.emit("actual_full_position_frame_probe",parent=rr["child"],metric=rr["target"],winner=winner,field=out,historical_metric=p.registered,
            base=base,final=observed[winner],strict_seven=bool(valid),receipt=N.sha(path))
 
 
