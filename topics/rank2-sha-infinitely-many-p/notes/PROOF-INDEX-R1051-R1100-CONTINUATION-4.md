@@ -131,3 +131,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：每个原未分歧标的p(p+1)个循环目标组成Eisenstein分支，和唯一回边的整合同理想恰为(p)。两分支交数除以实际回边导数后，恢复原CM坐标；带原四元数截面的全和给出g′137/p²模p。 [完整证明](../results/R1082-marked-second-hecke-isogeny-and-weight-four-intersection.md)。
 
 已证明：在 Fp[C_n²] 上剥去单位双曲对，原有符号 Morgan–Smith 读数确定整个奇异矩阵的正规形。两条 n−2 阶源的新惯性为 −N_t、−N_s，混合差分处处 usual。 [完整证明](../results/R1084-exact-alternating-matrix-and-high-mixed-heegner-jets.md)。
+
+已证明：整标签用局部 Tor 序列和实际 Frobenius 零反射，允许局部 p 挠。原三保护类使增广矩阵字面为零，两条真实 norm 行在新增素处全有限；反向轴于旧第二块降 m 位后整局部为零。 [完整证明](../results/R1084-integral-three-slot-matrix-and-reverse-axis-old-singular-row.md)。
