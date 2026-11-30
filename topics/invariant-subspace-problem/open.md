@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-Hline-nonzero-fifteen-first-3960-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-two-original-endpoints-entire-3961-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0已闭，e2两端首算实返固定目标待刊。3958[一般u0真双首一4元原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：q_b=(M0−4nM1)/(−2h)系数仅z一次，q_z=2PD/(nR)，八余源/32列与十二原组合精确双向；真ND−PD的Lz z+α²K及纯Cn、首一b4均普通保Lz/Hb零面。物理单位最后取实际像，固定(n,α,β)核心长≤4，不称全基有限；一般图仍开。全16P相对迹、双差非零七值继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0已闭。[3961 e2固定原R0/∞两整面普通排除](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-entire-original-exclusion.md)由3954唯一102.217274113s完整5输入/30基/40ordinary九原加Φ边给q²S20；两未局部化必要位置商各长1，不误称原五源理想含1。实际首边q²S只四位置标签非零，仍完整执行20步；真实pencil Res(H,V)及全相位/定义/权重尺度保厚度，不能Möbius搬端点到一般R。3958一般u0双首一4元8余源32列、真ND−PD一次/纯Cn均已刊，全α5/20元新稿已静核；一般图、全16P相对迹和双差非零七值继续。
 2. rankH5：single5、4+1 q0/p0及3959整个Hline0已闭，同图Hline全局unit。3960[一般Hline非零全十五原值FIRST](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)完整源码742行/输入静读，真EB返回≤5次z源，全部actualDEN先成、固定0…14带标签QQ(x)[z]gcd、唯一S5目标。所有QQ(x)求解分母清回必要纯x覆盖，仅剥四旧x因子；7x−4及未知头仍不付。120s/1GiB/外135唯一调用待真实返回，未宣称整4+1；其它分拆和普通ISP继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

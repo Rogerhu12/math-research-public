@@ -1,0 +1,311 @@
+{
+  "schema": "unit211-two-original-endpoints-position-discriminant-actual-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "result": "both_original_R_zero_and_R_infinity_exact_double_contact_faces_excluded",
+  "scope": "Fixed original K; smooth (1,4), Q(E)=0, true unit point on the curve, exact double contact, all original activity/scale/open conditions. General R and other contact layers remain outside this result.",
+  "registration": {
+    "number": 3954,
+    "commit": "82c8382cda2ca837102a3ad98dc142bb39e14e05",
+    "actionsRunId": "46358768025",
+    "actionsJobId": "141648907277",
+    "actionsRunAttempt": 1
+  },
+  "source": {
+    "leaf": "2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542.py",
+    "blob": "8b514bde76b82beed304af9d188a054befad3c7f",
+    "bytes": 27805,
+    "sha256": "8c5a6e46b11a123f44953c8df46c0bd7230491107174de1744eef9b962f7dee7"
+  },
+  "input": {
+    "leaf": "2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md",
+    "blob": "93470eec0103752015c9069b30438fe88572d50c",
+    "bytes": 13686,
+    "sha256": "5ed2c570e0cfc2c659a7edcffaf6915f342e9e687ad630c429b44afcafdf03e4",
+    "priorInputBlob": "9aaeefcac9d9e58bd1bd46de68af61389a3eaaf2",
+    "priorInputChange": "Failure-policy wording only before the unique run; source unchanged."
+  },
+  "proof": {
+    "leaf": "R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-entire-original-exclusion.md",
+    "blob": "3fc59265dd5c8991b5602356fdd700fbc4e61081",
+    "bytes": 17004,
+    "sha256": "bddf557a93fb19172770b2715c262e60d3dd114d244755a057c03e179768a5e4"
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261130-unit211-two-endpoints-position-discriminant-3954-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "82c8382cda2ca837102a3ad98dc142bb39e14e05",
+    "sourceSha256": "8c5a6e46b11a123f44953c8df46c0bd7230491107174de1744eef9b962f7dee7",
+    "sourceBytes": 27805,
+    "inputSha256": "5ed2c570e0cfc2c659a7edcffaf6915f342e9e687ad630c429b44afcafdf03e4",
+    "inputBytes": 13686,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-30T05:19:21.960576+00:00",
+    "endUTC": "2026-11-30T05:21:04.178022+00:00",
+    "elapsedSeconds": 102.217274113,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 25120,
+    "stdoutBytes": 119085,
+    "stdoutSha256": "29bd883d17ba6fa3567d2bc1ecca5deb5e78cef7ce317d4fafa955627c62bbaa",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "receipt": {
+    "boundedMetadataBlob": "7cf40aac86e9399900253404101739cd53317eaa",
+    "boundedMetadataBytes": 90618,
+    "mathematicalRecords": 78,
+    "allRecordsRead": true,
+    "zeroMultiplierProfilesCompactedToIndices": true,
+    "coefficientPayloadPersisted": false
+  },
+  "algorithm": {
+    "coefficientAlgebra": "QQ[eta]/(eta^2-3eta+3)",
+    "variablesByEndpoint": {
+      "R_infinity": [
+        "s",
+        "d"
+      ],
+      "R_zero": [
+        "s",
+        "D"
+      ]
+    },
+    "bothFiveInputsBuiltBeforeAnyIdealComputation": true,
+    "seedOrder": [
+      "q*E0",
+      "q*E1",
+      "q*E2",
+      "q*E3",
+      "Disc(G)"
+    ],
+    "fixedTerminalTarget": "q^2*S^20",
+    "fixedPower": 20,
+    "q": "w^2",
+    "support": "w*G(z_Z)*Res(H,V)",
+    "parameterHeadInversions": 0,
+    "rootSelection": false,
+    "allOriginalMultiplicityRetained": true,
+    "sourceRuntimeMathematicalPreflights": 0
+  },
+  "endpoints": [
+    {
+      "name": "R_infinity",
+      "inputsCompleteSeconds": 1.2016149570000039,
+      "fixedKRowsVerified": 12,
+      "originalPositionRows": 4,
+      "doubleFactorDefinitionLabels": 5,
+      "etaPhaseSource": true,
+      "seeds": {
+        "totalDegrees": [
+          5,
+          4,
+          5,
+          5,
+          21
+        ],
+        "terms": [
+          14,
+          10,
+          16,
+          13,
+          129
+        ],
+        "profilesSha256": "acd887a5e9ff07da0777306db6e1f73a59854769b2dee4aa77ca91845b0022df"
+      },
+      "discriminant": {
+        "axisDegrees": [
+          9,
+          16
+        ],
+        "maximumCoefficientBits": 60,
+        "sha256": "67ff185de2eb5ce096739e5e4bfb7ae4222fea1680e4199d71043222e7964e34",
+        "terms": 129,
+        "totalDegree": 21,
+        "variables": 2
+      },
+      "support": {
+        "axisDegrees": [
+          4,
+          8
+        ],
+        "maximumCoefficientBits": 20,
+        "sha256": "83dad816f870292afe8131dddac718d16d384cacc4ed613264a54205b7c1c973",
+        "terms": 33,
+        "totalDegree": 9,
+        "variables": 2
+      },
+      "wholeIdealCompleteSeconds": 33.872800612000006,
+      "basisCount": 15,
+      "basisProfilesSha256": "0138c9f1c0539339a9a659c80afc1c4936f1991a507072e83c0e555bc71f6e85",
+      "wholeUnlocalizedQuotientLengthOverKeta": 1,
+      "firstOrdinaryNinePlusPhiSeconds": 34.606667371,
+      "firstEdgeNonzeroOriginalMultiplierIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "firstEdgeOriginalMultiplierTerms": [
+        26,
+        29,
+        19,
+        24
+      ],
+      "firstEdgeZeroOriginalMultiplierIndices": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "firstEdgeMultiplierProfilesSha256": "5bb93691692a0d937ed48ca0816a0ce35066f53b8cd7f6ffe657387cd5610943",
+      "firstEdgePhiMultiplier": {
+        "axisDegrees": [
+          9,
+          12,
+          0,
+          0,
+          0
+        ],
+        "maximumCoefficientBits": 3557,
+        "sha256": "be6a04f7d62b3f86d38ac0da4308b7a8f12a1c5fca4b9134d6ecc73a0eab8033",
+        "terms": 65,
+        "totalDegree": 16,
+        "variables": 5
+      },
+      "edgesTwoThroughTwentyHaveZeroTargetsAndMultipliers": true,
+      "actualVerifiedEdgeCount": 20,
+      "terminalSeconds": 34.630842602,
+      "fixedTargetReturned": true,
+      "certificateDagProtocol": "ordinary-fixed-twenty-step-telescope-v1",
+      "certificateDagSha256": "d1664dff38f20e4f32eec6c87057c31f4528ceb7a49d0cf1244d006e9c13be7a",
+      "lastRemainderZero": true,
+      "ordinarySourceCount": 9,
+      "extraOrdinaryPhaseSource": true,
+      "targetIsLiteralOldUnit": true,
+      "strongerFirstEdgeIdentity": "q^2*S lies in the four actual position rows and Phi; inferred from the verified ordinary first edge, zero subsequent edges and zero last remainder, without any new execution."
+    },
+    {
+      "name": "R_zero",
+      "inputsCompleteSeconds": 2.4553559300000103,
+      "fixedKRowsVerified": 12,
+      "originalPositionRows": 4,
+      "doubleFactorDefinitionLabels": 5,
+      "etaPhaseSource": true,
+      "seeds": {
+        "totalDegrees": [
+          5,
+          4,
+          5,
+          5,
+          22
+        ],
+        "terms": [
+          14,
+          10,
+          16,
+          13,
+          145
+        ],
+        "profilesSha256": "ce99f5794fbb3a987e8d29b915d896be903623968cd6ed0d1f7362860d197048"
+      },
+      "discriminant": {
+        "axisDegrees": [
+          10,
+          17
+        ],
+        "maximumCoefficientBits": 74,
+        "sha256": "c2046b2a0f18d098b4ae33f4920de68b4e93ca1b65dba9098c7f1b350ba2d0a7",
+        "terms": 145,
+        "totalDegree": 22,
+        "variables": 2
+      },
+      "support": {
+        "axisDegrees": [
+          4,
+          8
+        ],
+        "maximumCoefficientBits": 28,
+        "sha256": "f382dc7e96bbc3120da9285ed1a566c1b58ca2cb10656b77b7d3221ba698c7dc",
+        "terms": 33,
+        "totalDegree": 9,
+        "variables": 2
+      },
+      "wholeIdealCompleteSeconds": 100.70645526700001,
+      "basisCount": 15,
+      "basisProfilesSha256": "4ca26a90f88f2d4d52f3480d4d3a8134b416a4f970a5c9af2cc3a12a98208f7a",
+      "wholeUnlocalizedQuotientLengthOverKeta": 1,
+      "firstOrdinaryNinePlusPhiSeconds": 102.151241208,
+      "firstEdgeNonzeroOriginalMultiplierIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "firstEdgeOriginalMultiplierTerms": [
+        26,
+        29,
+        19,
+        24
+      ],
+      "firstEdgeZeroOriginalMultiplierIndices": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "firstEdgeMultiplierProfilesSha256": "01726499c5704ce5a8568de2b13062d5fe5a2fef2802399d17c9bd9704ab56cc",
+      "firstEdgePhiMultiplier": {
+        "axisDegrees": [
+          9,
+          12,
+          0,
+          0,
+          0
+        ],
+        "maximumCoefficientBits": 5879,
+        "sha256": "f69ee3b119540a9d0221850df953cc3a989f2e9562962571e3a75da43843aa79",
+        "terms": 65,
+        "totalDegree": 16,
+        "variables": 5
+      },
+      "edgesTwoThroughTwentyHaveZeroTargetsAndMultipliers": true,
+      "actualVerifiedEdgeCount": 20,
+      "terminalSeconds": 102.17509332800002,
+      "fixedTargetReturned": true,
+      "certificateDagProtocol": "ordinary-fixed-twenty-step-telescope-v1",
+      "certificateDagSha256": "46e66f65726119126b2ac56051677a7b90a50125459d1999211eb25d955cf34c",
+      "lastRemainderZero": true,
+      "ordinarySourceCount": 9,
+      "extraOrdinaryPhaseSource": true,
+      "targetIsLiteralOldUnit": true,
+      "strongerFirstEdgeIdentity": "q^2*S lies in the four actual position rows and Phi; inferred from the verified ordinary first edge, zero subsequent edges and zero last remainder, without any new execution."
+    }
+  ],
+  "counts": {
+    "basis_insertions": 30,
+    "coprime_pairs_skipped": 30,
+    "five_source_returns": 240,
+    "fixed_power_edges": 40,
+    "ordinary_nine_plus_phase_returns": 40,
+    "polynomial_reduction_steps": 3786,
+    "spairs_processed": 180
+  },
+  "final": {
+    "sourceElapsedSeconds": 102.175498614,
+    "bothOriginalEndpointFacesExcluded": true,
+    "stillOpenBeyondTheseEndpoints": true,
+    "unlocalizedFiveSourceIdealClaimedUnit": false,
+    "allUnreturnedHistoricalWorkFrozen": true,
+    "newMathematicalExecutionsWhileWritingThisReport": 0
+  }
+}

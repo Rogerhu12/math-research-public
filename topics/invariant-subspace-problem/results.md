@@ -52,6 +52,8 @@
 
 ## 新增结论
 
+- **完整原排除／unit211精确二重接触的固定原R=0、∞两整面** — [R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-entire-original-exclusion.md](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-entire-original-exclusion.md)：3954唯一FIRST在全Kη[s,w]上同时形成两端全五输入，真实K/ReverseK十二行、四原位置行及五个A²BC定义误差全返。固定q²(wG(Z)Res(H,V))20，经40条九原加Φ ordinary边和全实际旧unit付款排空两端全部厚度；两未局部化位置商各长1，不是普通五源理想1。首边已仅四位置乘子非零但固定20步完成；102.217274113s/0/RSS25120、完整有界metadata。一般R/其它层/ISP仍开，不能搬固定K的端点结论。
+
 - **FIRST完整登记／一般全单位4+1真N1线性头非零图的全十五来源与固定五次支持** — [r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)：source1e78ceff/23598B、input60ab7b10/13830B，全静读0预执行。真七源及N1恢复后所有15物理值/实际分母先成，真EB五次源保N1普通差；完整固定源序gcd与字面(z·numHline)^5，未知QQ(x)费用全清必要x覆盖，仅四旧x因子可剥。120s/1GiB/外135，单次原生调用；结果只按实际返回，未关闭一般图。
 
 - **完整原排除／全单位4+1整个N1线性头零面** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md): 3956唯一FIRST实际完成15真原值、135条含qX/qW余商的普通列、九维目标1及全部actualNUM/DEN回代；非零最终原标签N1、EB、E2。Dclear纯x度17/14项仅五个已付因子，七源与z−z*误差及原尺度全返，故1∈(Ioriginal,Hline)。只在同一4+1图支付Hline，保全九维厚度；一般4+1/其余分拆/普通ISP仍开。实际0.314545198s/0/RSS39508，metadata与唯一源码齐全，无复跑。

@@ -1,0 +1,3476 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registrationCommit": "82c8382cda2ca837102a3ad98dc142bb39e14e05",
+  "actionsRunId": "46358768025",
+  "actionsJobId": "141648907277",
+  "actionsRunAttempt": 1,
+  "execution": {
+    "invocation": "ISP-8542-20261130-unit211-two-endpoints-position-discriminant-3954-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "82c8382cda2ca837102a3ad98dc142bb39e14e05",
+    "sourceSha256": "8c5a6e46b11a123f44953c8df46c0bd7230491107174de1744eef9b962f7dee7",
+    "sourceBytes": 27805,
+    "inputSha256": "5ed2c570e0cfc2c659a7edcffaf6915f342e9e687ad630c429b44afcafdf03e4",
+    "inputBytes": 13686,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-30T05:19:21.960576+00:00",
+    "endUTC": "2026-11-30T05:21:04.178022+00:00",
+    "elapsedSeconds": 102.217274113,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 25120,
+    "stdoutBytes": 119085,
+    "stdoutSha256": "29bd883d17ba6fa3567d2bc1ecca5deb5e78cef7ce317d4fafa955627c62bbaa",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPulls": [
+    {
+      "actual_pull": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "kind": "actual-actions-publication-git-pull-rebase",
+        "before": "ecaf432901e6c8e89f82e69c38e854b0f17f735a",
+        "after": "ecaf432901e6c8e89f82e69c38e854b0f17f735a",
+        "afterLocalHead": "ecaf432901e6c8e89f82e69c38e854b0f17f735a",
+        "utc": "2026-11-30T05:19:11.631412+00:00",
+        "rules": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+        },
+        "rulesUnchanged": true,
+        "partialCloneFilter": "blob:none",
+        "actionsRunId": "46358768025",
+        "actionsRunAttempt": "1",
+        "publisherPin": "893e5472599bd602eacd32a7acd42612935ba130"
+      }
+    },
+    {
+      "kind": "actual-actions-git-pull-rebase-rules-read",
+      "after": "18ee6d1dc75e8fc4071ea447a5e4cdeadc7a378f",
+      "utc": "2026-11-30T05:19:21.794488+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true
+    }
+  ],
+  "publicationReceipt": {
+    "status": "pushed",
+    "commit": "82c8382cda2ca837102a3ad98dc142bb39e14e05",
+    "utc": "2026-11-30T05:19:13.833718+00:00",
+    "attempts": 1,
+    "number": 3954,
+    "lastRulesReadCommit": "ecaf432901e6c8e89f82e69c38e854b0f17f735a",
+    "files": 11,
+    "Hbytes": 9703,
+    "Obytes": 30238
+  },
+  "outputReceipts": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1099,
+      "sha256": "2f338ca483ec9bc4a9e58ccb97c8a18fa3e7e1b74300792413d619c22440a924"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 119085,
+      "sha256": "29bd883d17ba6fa3567d2bc1ecca5deb5e78cef7ce317d4fafa955627c62bbaa"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "stages": [
+    {
+      "caseOrder": [
+        "R_infinity",
+        "R_zero"
+      ],
+      "elapsedSeconds": 0.013603119000009656,
+      "event": "first_start",
+      "externalCoefficientDependencies": 0,
+      "fixedPower": 20,
+      "innerBudgetSeconds": 120,
+      "mathematicalPreflights": 0,
+      "memoryBytes": 1073741824,
+      "sourceProtocol": "unit211-rends-position-discriminant-first-v1"
+    },
+    {
+      "actualQuartic": {
+        "count": 5,
+        "profiles": [
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 11,
+            "sha256": "f383c9bcae9102245cb618a9007442f61d44113bb06ec19e0c5d5c5c0aae942f",
+            "terms": 9,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 11,
+            "sha256": "d056d734eabf4fdfea15f3c1c922512a182969a782aa1f9ae0390b08abbc4fdb",
+            "terms": 9,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 11,
+            "sha256": "36b0a003c5fafc8a3386f87066e977d4088add49e02a0d598978670332e3a1ad",
+            "terms": 10,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              1,
+              2
+            ],
+            "maximumCoefficientBits": 6,
+            "sha256": "a24e40c49bf5fd52d411910d2c48334899d4216b500e8b849c23f329218c86d3",
+            "terms": 4,
+            "totalDegree": 3,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              0,
+              2
+            ],
+            "maximumCoefficientBits": 1,
+            "sha256": "65836b30a0d91f5c505c74dec1bac4fb3d517eeda90b8d271e488c8859a6a734",
+            "terms": 1,
+            "totalDegree": 2,
+            "variables": 2
+          }
+        ],
+        "profilesSha256": "dabc95704d6c586a2a5227a3ced8489744765d505a2f2c67240e15a839741bab"
+      },
+      "bezoutAdjugate": {
+        "count": 4,
+        "profiles": [
+          {
+            "axisDegrees": [
+              6,
+              15
+            ],
+            "maximumCoefficientBits": 35,
+            "sha256": "5957a6b10922b7c522af40c0ca0987e3a90a38f3e5881be5fb16f884f2136123",
+            "terms": 58,
+            "totalDegree": 18,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              6,
+              15
+            ],
+            "maximumCoefficientBits": 35,
+            "sha256": "72fe7b8c8b26cc44aa8df74748575ea9f53ff45ba97a7452f57d348c0be34961",
+            "terms": 57,
+            "totalDegree": 18,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              6,
+              15
+            ],
+            "maximumCoefficientBits": 37,
+            "sha256": "0a10089c8761e4840ec1c4120abf1c35cdeb673fde90d5db6369b15543b7a719",
+            "terms": 57,
+            "totalDegree": 18,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              6,
+              15
+            ],
+            "maximumCoefficientBits": 39,
+            "sha256": "6e0e88720584f71d51dea808a65525c47c7b74813c9ea5c4d67b8065f13e8ead",
+            "terms": 64,
+            "totalDegree": 18,
+            "variables": 2
+          }
+        ],
+        "profilesSha256": "a69f17f90df4f4aa4500a03bb3b0b9daa5ad2e882210f525878dd5a52f3f0ef7"
+      },
+      "case": "R_infinity",
+      "coefficientAlgebra": "QQ[eta]/(eta^2-3eta+3)",
+      "discriminant": {
+        "axisDegrees": [
+          9,
+          16
+        ],
+        "maximumCoefficientBits": 60,
+        "sha256": "67ff185de2eb5ce096739e5e4bfb7ae4222fea1680e4199d71043222e7964e34",
+        "terms": 129,
+        "totalDegree": 21,
+        "variables": 2
+      },
+      "elapsedSeconds": 1.2016149570000039,
+      "event": "all_five_original_inputs_and_support_complete",
+      "fixedKRows": 12,
+      "maximumAllowedOrdinaryQuotientLengthOverKeta": 20,
+      "originalDefinitionCoefficients": 5,
+      "originalKernelRows": 4,
+      "seedOrder": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "Disc(G)"
+      ],
+      "seeds": {
+        "count": 5,
+        "profiles": [
+          {
+            "axisDegrees": [
+              3,
+              3
+            ],
+            "maximumCoefficientBits": 11,
+            "sha256": "dcdde5f756152a0a450da9357ea38ba7c5d7993eade3e9ce26cfd6b24eaf4fd2",
+            "terms": 14,
+            "totalDegree": 5,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 11,
+            "sha256": "7feb49251aa6465f8ef4c30dcd372c0945039a848c602ff5e769a7b0553d5675",
+            "terms": 10,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              3,
+              4
+            ],
+            "maximumCoefficientBits": 16,
+            "sha256": "b982532afe53fd8692f601d6ae3d66a5afeeff694e5114ced9b944fe71c5290f",
+            "terms": 16,
+            "totalDegree": 5,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              3,
+              3
+            ],
+            "maximumCoefficientBits": 16,
+            "sha256": "4b405f175fe1718ab85f8317311b6473364c995b3f74bff9341761c7545a8c8e",
+            "terms": 13,
+            "totalDegree": 5,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              9,
+              16
+            ],
+            "maximumCoefficientBits": 60,
+            "sha256": "67ff185de2eb5ce096739e5e4bfb7ae4222fea1680e4199d71043222e7964e34",
+            "terms": 129,
+            "totalDegree": 21,
+            "variables": 2
+          }
+        ],
+        "profilesSha256": "acd887a5e9ff07da0777306db6e1f73a59854769b2dee4aa77ca91845b0022df"
+      },
+      "support": {
+        "axisDegrees": [
+          4,
+          8
+        ],
+        "maximumCoefficientBits": 20,
+        "sha256": "83dad816f870292afe8131dddac718d16d384cacc4ed613264a54205b7c1c973",
+        "terms": 33,
+        "totalDegree": 9,
+        "variables": 2
+      },
+      "supportAtoms": {
+        "G_at_Z": {
+          "axisDegrees": [
+            2,
+            3
+          ],
+          "maximumCoefficientBits": 11,
+          "sha256": "56a727283239955d82a058e9217cc55fc1cdf8af45f72e4d7e9bb50851783ed3",
+          "terms": 10,
+          "totalDegree": 4,
+          "variables": 2
+        },
+        "Res_H_V": {
+          "axisDegrees": [
+            2,
+            4
+          ],
+          "maximumCoefficientBits": 11,
+          "sha256": "b9dc442a76997c7e3431e3de94ad773ba9b141e4dd8b8014cdc96a1c93de256d",
+          "terms": 12,
+          "totalDegree": 4,
+          "variables": 2
+        },
+        "w": {
+          "axisDegrees": [
+            0,
+            1
+          ],
+          "maximumCoefficientBits": 1,
+          "sha256": "90812dcc23ee3da9dd6e725a5cfb34679e58405fde27ca591e8f8641fc86a0c0",
+          "terms": 1,
+          "totalDegree": 1,
+          "variables": 2
+        }
+      },
+      "target": "q^2*S^20",
+      "variables": [
+        "s",
+        "d"
+      ]
+    },
+    {
+      "actualQuartic": {
+        "count": 5,
+        "profiles": [
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 13,
+            "sha256": "6ed94d8d873ee64bccb38a3fd737c8b21ee13f5767103d59b7b42552c5701ad3",
+            "terms": 9,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 11,
+            "sha256": "81bcd03cb66f0c213c63c53f1f8739bf128ce29513ebb3cd14164b158b0fa25f",
+            "terms": 9,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 13,
+            "sha256": "050493742a79e80abaca607baaa65b5ae89582d68fc38486036a36f4ce721a5e",
+            "terms": 10,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              1,
+              2
+            ],
+            "maximumCoefficientBits": 7,
+            "sha256": "f3dc5fdd65f7026f3ce4f96681b24e4059a09b6c1784865e85e8432bb093e34e",
+            "terms": 4,
+            "totalDegree": 3,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              0,
+              2
+            ],
+            "maximumCoefficientBits": 1,
+            "sha256": "65836b30a0d91f5c505c74dec1bac4fb3d517eeda90b8d271e488c8859a6a734",
+            "terms": 1,
+            "totalDegree": 2,
+            "variables": 2
+          }
+        ],
+        "profilesSha256": "046262c9dfd65ef91e920dc5a08d0c45e03683406111e0d9942b0dcd73633a3c"
+      },
+      "bezoutAdjugate": {
+        "count": 4,
+        "profiles": [
+          {
+            "axisDegrees": [
+              6,
+              15
+            ],
+            "maximumCoefficientBits": 45,
+            "sha256": "f0cafb7eed7aa7e51e95115cdb3c79a13bca70e4577cec37b8860c8fd10da43e",
+            "terms": 58,
+            "totalDegree": 18,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              6,
+              15
+            ],
+            "maximumCoefficientBits": 41,
+            "sha256": "e44b6e53862fa4e36a96c4fc0672c9aa655af8e5e76a2e3c188e4c260e06bbdb",
+            "terms": 57,
+            "totalDegree": 18,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              6,
+              15
+            ],
+            "maximumCoefficientBits": 41,
+            "sha256": "b09f2e80e25d5b70360a8cbc3862a0fb495ad84f16b7076f5db8fa1ef5f0a391",
+            "terms": 57,
+            "totalDegree": 18,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              7,
+              15
+            ],
+            "maximumCoefficientBits": 49,
+            "sha256": "b910a54d0585f6c9b31e7df2dc2abb02cbb7b888cb970a9d38703b4e6cc4ae97",
+            "terms": 75,
+            "totalDegree": 19,
+            "variables": 2
+          }
+        ],
+        "profilesSha256": "a6ea1c4d28cdabe3294eea7ed70f0328da888903146f6e38c0b274f566b2da8c"
+      },
+      "case": "R_zero",
+      "coefficientAlgebra": "QQ[eta]/(eta^2-3eta+3)",
+      "discriminant": {
+        "axisDegrees": [
+          10,
+          17
+        ],
+        "maximumCoefficientBits": 74,
+        "sha256": "c2046b2a0f18d098b4ae33f4920de68b4e93ca1b65dba9098c7f1b350ba2d0a7",
+        "terms": 145,
+        "totalDegree": 22,
+        "variables": 2
+      },
+      "elapsedSeconds": 2.4553559300000103,
+      "event": "all_five_original_inputs_and_support_complete",
+      "fixedKRows": 12,
+      "maximumAllowedOrdinaryQuotientLengthOverKeta": 20,
+      "originalDefinitionCoefficients": 5,
+      "originalKernelRows": 4,
+      "seedOrder": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "Disc(G)"
+      ],
+      "seeds": {
+        "count": 5,
+        "profiles": [
+          {
+            "axisDegrees": [
+              3,
+              3
+            ],
+            "maximumCoefficientBits": 20,
+            "sha256": "b48615f8c01f51767d8657f47a77157bcf16d2bcbeed77474c12b54da50f30e9",
+            "terms": 14,
+            "totalDegree": 5,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              2,
+              3
+            ],
+            "maximumCoefficientBits": 17,
+            "sha256": "c59700aa0764ed7830190c56a6c3182d26114c7ded2c83f1cc8e6e4c05ba07fd",
+            "terms": 10,
+            "totalDegree": 4,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              3,
+              4
+            ],
+            "maximumCoefficientBits": 24,
+            "sha256": "8bae78f863eb827b38dcf035325f3537f7a4896ee91d8a90fb7738d24c327be4",
+            "terms": 16,
+            "totalDegree": 5,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              3,
+              3
+            ],
+            "maximumCoefficientBits": 22,
+            "sha256": "e45f50940f569d4c6355cbfeae5ef6711ffe2c654150a03fbd207eb50f623fb3",
+            "terms": 13,
+            "totalDegree": 5,
+            "variables": 2
+          },
+          {
+            "axisDegrees": [
+              10,
+              17
+            ],
+            "maximumCoefficientBits": 74,
+            "sha256": "c2046b2a0f18d098b4ae33f4920de68b4e93ca1b65dba9098c7f1b350ba2d0a7",
+            "terms": 145,
+            "totalDegree": 22,
+            "variables": 2
+          }
+        ],
+        "profilesSha256": "ce99f5794fbb3a987e8d29b915d896be903623968cd6ed0d1f7362860d197048"
+      },
+      "support": {
+        "axisDegrees": [
+          4,
+          8
+        ],
+        "maximumCoefficientBits": 28,
+        "sha256": "f382dc7e96bbc3120da9285ed1a566c1b58ca2cb10656b77b7d3221ba698c7dc",
+        "terms": 33,
+        "totalDegree": 9,
+        "variables": 2
+      },
+      "supportAtoms": {
+        "G_at_Z": {
+          "axisDegrees": [
+            2,
+            3
+          ],
+          "maximumCoefficientBits": 18,
+          "sha256": "f072b9bd68380b6b4bccf41ff5cba0a5cacbc6e2dfb985dd72ebe7a5f2a01376",
+          "terms": 10,
+          "totalDegree": 4,
+          "variables": 2
+        },
+        "Res_H_V": {
+          "axisDegrees": [
+            2,
+            4
+          ],
+          "maximumCoefficientBits": 16,
+          "sha256": "51d0b1ae827dbf2f2f11546a5894574cbcd16e17c7bbb5ac64dcbe3f7839266a",
+          "terms": 12,
+          "totalDegree": 4,
+          "variables": 2
+        },
+        "w": {
+          "axisDegrees": [
+            0,
+            1
+          ],
+          "maximumCoefficientBits": 1,
+          "sha256": "90812dcc23ee3da9dd6e725a5cfb34679e58405fde27ca591e8f8641fc86a0c0",
+          "terms": 1,
+          "totalDegree": 1,
+          "variables": 2
+        }
+      },
+      "target": "q^2*S^20",
+      "variables": [
+        "s",
+        "D"
+      ]
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.4571561010000096,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 0,
+      "pendingPairs": 0,
+      "polynomial": {
+        "axisDegrees": [
+          3,
+          3
+        ],
+        "maximumCoefficientBits": 8,
+        "sha256": "cec2a703f57ded8a7701f838b977452c7808e2f30aabfe895639a6892db0760e",
+        "terms": 14,
+        "totalDegree": 5,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.458217523000002,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 1,
+      "pendingPairs": 1,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 17,
+        "sha256": "51d4afba7b1e40f8b578f17a8889469d13749509741ecf1c825c0eb4a3ce4957",
+        "terms": 10,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.4612546839999965,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 2,
+      "pendingPairs": 3,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          4
+        ],
+        "maximumCoefficientBits": 31,
+        "sha256": "3b0f907492617809ce7446ddc092cde0ae5e8eaedf97f9656d9248bea9e80564",
+        "terms": 11,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.4646727860000084,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 3,
+      "pendingPairs": 6,
+      "polynomial": {
+        "axisDegrees": [
+          3,
+          4
+        ],
+        "maximumCoefficientBits": 40,
+        "sha256": "95edcc396658f574e1068cf1bc86b35ac8b06d610f1652aba28180af7a8862c4",
+        "terms": 12,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.5735553570000036,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 4,
+      "pendingPairs": 10,
+      "polynomial": {
+        "axisDegrees": [
+          6,
+          17
+        ],
+        "maximumCoefficientBits": 299,
+        "sha256": "7631aa533d98f35cd114e946cb7483854bae72162754ace5d9e9381244d8230c",
+        "terms": 27,
+        "totalDegree": 17,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.5775638519999973,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 5,
+      "pendingPairs": 14,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          4
+        ],
+        "maximumCoefficientBits": 46,
+        "sha256": "d4573db7402bef8690063144033f8ce0562721492379e6385b50f01295b4c32f",
+        "terms": 10,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.583410298000004,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 6,
+      "pendingPairs": 19,
+      "polynomial": {
+        "axisDegrees": [
+          3,
+          3
+        ],
+        "maximumCoefficientBits": 60,
+        "sha256": "38b269c77a8378ff43624be7e4e6fa6a3ee22cea54a91d6581be4f760f7788a2",
+        "terms": 10,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.5909405880000094,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 7,
+      "pendingPairs": 25,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 112,
+        "sha256": "9273d4251a5d1af43ccfde1ece72c1662b01abe44c8cf8571ec47c3c7ed978ce",
+        "terms": 9,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.603658815000003,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 8,
+      "pendingPairs": 32,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 229,
+        "sha256": "1969b1cb4ea4859144cc8563e2a8cc2cbf93d4a4c579e22f3c06acd7ff912372",
+        "terms": 8,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.624636804000005,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 9,
+      "pendingPairs": 39,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 309,
+        "sha256": "0434c65cb6784b635dc3520b3f8e4cd927d594bcd6ea56310b3e54937b8e4ef0",
+        "terms": 7,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.6499052249999977,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 10,
+      "pendingPairs": 48,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          2
+        ],
+        "maximumCoefficientBits": 419,
+        "sha256": "ef21e6f030293d2bbb2b73d1ee4984748ee64be6d829ab7611b0cb59ed8d258c",
+        "terms": 6,
+        "totalDegree": 2,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.6955175300000036,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 11,
+      "pendingPairs": 58,
+      "polynomial": {
+        "axisDegrees": [
+          1,
+          2
+        ],
+        "maximumCoefficientBits": 865,
+        "sha256": "caba80f31e461e6be2a14d949e19b760347324d91af38ecb2b95ce61de836859",
+        "terms": 5,
+        "totalDegree": 2,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.7697858710000105,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 12,
+      "pendingPairs": 69,
+      "polynomial": {
+        "axisDegrees": [
+          1,
+          2
+        ],
+        "maximumCoefficientBits": 1306,
+        "sha256": "d21ba5fd7dd9ae4a92e1f7e2354499b5147ad9ca546cccdda5d954202aca6cd9",
+        "terms": 4,
+        "totalDegree": 2,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 2.9067586400000067,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 13,
+      "pendingPairs": 81,
+      "polynomial": {
+        "axisDegrees": [
+          1,
+          1
+        ],
+        "maximumCoefficientBits": 1743,
+        "sha256": "4914d798981aa0ee80b503f03c7acd2d0f5b05f22dcea7a239a5ec3207fc30fa",
+        "terms": 3,
+        "totalDegree": 1,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 3.2514050900000058,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 14,
+      "pendingPairs": 94,
+      "polynomial": {
+        "axisDegrees": [
+          0,
+          1
+        ],
+        "maximumCoefficientBits": 1,
+        "sha256": "90812dcc23ee3da9dd6e725a5cfb34679e58405fde27ca591e8f8641fc86a0c0",
+        "terms": 1,
+        "totalDegree": 1,
+        "variables": 2
+      }
+    },
+    {
+      "basis": {
+        "count": 15,
+        "profilesSha256": "0138c9f1c0539339a9a659c80afc1c4936f1991a507072e83c0e555bc71f6e85",
+        "completeProfilesListedByBasisInsertions": true
+      },
+      "case": "R_infinity",
+      "elapsedSeconds": 33.872800612000006,
+      "etaDegree": 2,
+      "event": "whole_bivariate_ideal_complete",
+      "fixedTarget": "q^2*S^20",
+      "parameterHeadInversions": 0,
+      "quotientLengthOverKeta": 1,
+      "rootSelection": false
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.606667371,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "5bb93691692a0d937ed48ca0816a0ce35066f53b8cd7f6ffe657387cd5610943",
+        "nonzeroProfiles": [
+          {
+            "index": 0,
+            "axisDegrees": [
+              6,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 3544,
+            "sha256": "8589b989ce53ad22d5def4e8855e97b6f0886e572660e1cbb5d5261108967519",
+            "terms": 26,
+            "totalDegree": 11,
+            "variables": 5
+          },
+          {
+            "index": 1,
+            "axisDegrees": [
+              6,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 3546,
+            "sha256": "adb1ddd687fa8ea47d49862ca852460cde16b90ce9f73120a15e4ad1fd452232",
+            "terms": 29,
+            "totalDegree": 12,
+            "variables": 5
+          },
+          {
+            "index": 2,
+            "axisDegrees": [
+              5,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 3540,
+            "sha256": "aa79a4351f4cc74c3fb9d2a61099f07869438fc1d3c11f3584d5b4fb4f008972",
+            "terms": 19,
+            "totalDegree": 10,
+            "variables": 5
+          },
+          {
+            "index": 3,
+            "axisDegrees": [
+              5,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 3541,
+            "sha256": "1a6be9bb8b24191a1594008dcf0290a5183855dcebe297a72851f41e740c654f",
+            "terms": 24,
+            "totalDegree": 11,
+            "variables": 5
+          }
+        ],
+        "zeroIndices": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          9,
+          12,
+          0,
+          0,
+          0
+        ],
+        "maximumCoefficientBits": 3557,
+        "sha256": "be6a04f7d62b3f86d38ac0da4308b7a8f12a1c5fca4b9134d6ecc73a0eab8033",
+        "terms": 65,
+        "totalDegree": 16,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_1",
+      "target": {
+        "axisDegrees": [
+          4,
+          12,
+          0,
+          0,
+          0
+        ],
+        "maximumCoefficientBits": 20,
+        "sha256": "4af2bf5fc7afaf09b39df50d2e8e8b92dae8cae20855c29affc840c68a8ea50a",
+        "terms": 33,
+        "totalDegree": 13,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.608171315999996,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_2",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.609451584,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_3",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.610747802000006,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_4",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.612039581000005,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_5",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.61329888,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_6",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.614549032,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_7",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.61579230000001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_8",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.617029719,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_9",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.618274621,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_10",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.61952724700001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_11",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.62076642800001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_12",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.621994949,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_13",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.623228440000005,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_14",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.624473162,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_15",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.625720188,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_16",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.62696807500001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_17",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.628207367,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_18",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.62946162600001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_19",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_infinity",
+      "elapsedSeconds": 34.630705496000004,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_20",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "actualVerifiedEdgeCount": 20,
+      "allPositionMultiplicityRetained": true,
+      "case": "R_infinity",
+      "certificateDagProtocol": "ordinary-fixed-twenty-step-telescope-v1",
+      "certificateDagSha256": "d1664dff38f20e4f32eec6c87057c31f4528ceb7a49d0cf1244d006e9c13be7a",
+      "elapsedSeconds": 34.630842602,
+      "event": "endpoint_terminal",
+      "extraOrdinaryPhaseSource": true,
+      "fixedTarget": "q^2*S^20",
+      "fixedTargetReturned": true,
+      "lastRemainder": {
+        "axisDegrees": [
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "a0732d02e23bbd49ebf559fb1aaa0d591518bad6ab85f15e5dbc8cacb127c712",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 2
+      },
+      "ordinarySourceCount": 9,
+      "quotientLengthOverKeta": 1,
+      "retainedWholeQuotient": false,
+      "support": {
+        "axisDegrees": [
+          4,
+          8
+        ],
+        "maximumCoefficientBits": 20,
+        "sha256": "83dad816f870292afe8131dddac718d16d384cacc4ed613264a54205b7c1c973",
+        "terms": 33,
+        "totalDegree": 9,
+        "variables": 2
+      },
+      "targetIsLiteralOldUnit": true,
+      "wholeEtaAlgebraRetained": true
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.632709433,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 0,
+      "pendingPairs": 0,
+      "polynomial": {
+        "axisDegrees": [
+          3,
+          3
+        ],
+        "maximumCoefficientBits": 18,
+        "sha256": "78e0e6ca487f621d7bdbf49269f2f69a02c1c66c8d33ef9372872c8995edbfc6",
+        "terms": 14,
+        "totalDegree": 5,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.63377769600001,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 1,
+      "pendingPairs": 1,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 23,
+        "sha256": "496ee9c3a3d3a73225440f1a8123e9d771010744f05c932e548d52b270b67672",
+        "terms": 10,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.636971413,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 2,
+      "pendingPairs": 3,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          4
+        ],
+        "maximumCoefficientBits": 65,
+        "sha256": "18967d67fb3821c8dc0dc02f0004a0246e685e4510f254780666a669478f5c5a",
+        "terms": 11,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.640755501,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 3,
+      "pendingPairs": 6,
+      "polynomial": {
+        "axisDegrees": [
+          3,
+          4
+        ],
+        "maximumCoefficientBits": 79,
+        "sha256": "d45b89d28fd02a4bd986b8f8b7aad77ce76fdfbb9069585d213c3ba8cb18691c",
+        "terms": 12,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.78232006900001,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 4,
+      "pendingPairs": 10,
+      "polynomial": {
+        "axisDegrees": [
+          6,
+          17
+        ],
+        "maximumCoefficientBits": 837,
+        "sha256": "a32c206f5384ee3bf1168bd9f7fa28a35ff441a3018da28293de36037776009b",
+        "terms": 27,
+        "totalDegree": 17,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.786674351,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 5,
+      "pendingPairs": 14,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          4
+        ],
+        "maximumCoefficientBits": 65,
+        "sha256": "433f6567c064051dbb8e2e5c0b8cfc6af2f59c28e94fd1d9f3de8eaa1580457c",
+        "terms": 10,
+        "totalDegree": 4,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.793047347,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 6,
+      "pendingPairs": 19,
+      "polynomial": {
+        "axisDegrees": [
+          3,
+          3
+        ],
+        "maximumCoefficientBits": 95,
+        "sha256": "4c6d9b45b7aa8cefc8fb15eed0e8045b0a5804bf127cb88bb0d9c73d099c84b0",
+        "terms": 10,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.801129081,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 7,
+      "pendingPairs": 25,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 191,
+        "sha256": "2edc857428785796ff6761e513f88ecf591166e7fc1c8188ec32a643b7f4e797",
+        "terms": 9,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.815732188,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 8,
+      "pendingPairs": 32,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 379,
+        "sha256": "d86da70fafaa8214443d4d78324baf1eaa15754003e0ef0383ab0b77d157d57d",
+        "terms": 8,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.841013962000005,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 9,
+      "pendingPairs": 39,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          3
+        ],
+        "maximumCoefficientBits": 515,
+        "sha256": "01387a8ec0ddbd87740539900756624c8c4f4330adb8a90ceac9ca723fac3ca4",
+        "terms": 7,
+        "totalDegree": 3,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.874551284000006,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 10,
+      "pendingPairs": 48,
+      "polynomial": {
+        "axisDegrees": [
+          2,
+          2
+        ],
+        "maximumCoefficientBits": 713,
+        "sha256": "5abbabb45168ebf3bd02c642bda920aada2368d9c4f47d3a73caa52d03006a73",
+        "terms": 6,
+        "totalDegree": 2,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 34.943820492,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 11,
+      "pendingPairs": 58,
+      "polynomial": {
+        "axisDegrees": [
+          1,
+          2
+        ],
+        "maximumCoefficientBits": 1437,
+        "sha256": "d0dbc56b80f6c2214982a2c973f3c121082e814228587f69509c151252dbdc73",
+        "terms": 5,
+        "totalDegree": 2,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 35.069337248,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 12,
+      "pendingPairs": 69,
+      "polynomial": {
+        "axisDegrees": [
+          1,
+          2
+        ],
+        "maximumCoefficientBits": 2173,
+        "sha256": "43d2f5ae17821f745d7f331a166c43be0b647292eb705735da39e0273bb5a557",
+        "terms": 4,
+        "totalDegree": 2,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 35.326555789,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 13,
+      "pendingPairs": 81,
+      "polynomial": {
+        "axisDegrees": [
+          1,
+          1
+        ],
+        "maximumCoefficientBits": 2894,
+        "sha256": "d03dd19f3b0974868d8c60485df7d31393e5f59218e6411a220e927fad5e1b06",
+        "terms": 3,
+        "totalDegree": 1,
+        "variables": 2
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 36.052648479,
+      "event": "fixed_buchberger_basis_insert",
+      "index": 14,
+      "pendingPairs": 94,
+      "polynomial": {
+        "axisDegrees": [
+          0,
+          1
+        ],
+        "maximumCoefficientBits": 1,
+        "sha256": "90812dcc23ee3da9dd6e725a5cfb34679e58405fde27ca591e8f8641fc86a0c0",
+        "terms": 1,
+        "totalDegree": 1,
+        "variables": 2
+      }
+    },
+    {
+      "basis": {
+        "count": 15,
+        "profilesSha256": "4ca26a90f88f2d4d52f3480d4d3a8134b416a4f970a5c9af2cc3a12a98208f7a",
+        "completeProfilesListedByBasisInsertions": true
+      },
+      "case": "R_zero",
+      "elapsedSeconds": 100.70645526700001,
+      "etaDegree": 2,
+      "event": "whole_bivariate_ideal_complete",
+      "fixedTarget": "q^2*S^20",
+      "parameterHeadInversions": 0,
+      "quotientLengthOverKeta": 1,
+      "rootSelection": false
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.151241208,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "01726499c5704ce5a8568de2b13062d5fe5a2fef2802399d17c9bd9704ab56cc",
+        "nonzeroProfiles": [
+          {
+            "index": 0,
+            "axisDegrees": [
+              6,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 5863,
+            "sha256": "0533ed8588ba4dfea49e140cf7d13e435464ea8637122b81f9b065a0ba3a2d1a",
+            "terms": 26,
+            "totalDegree": 11,
+            "variables": 5
+          },
+          {
+            "index": 1,
+            "axisDegrees": [
+              6,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 5860,
+            "sha256": "956e04800af98a246532fb9dec69f2d1d576f3e014c1ef1da37e6ca119e0010a",
+            "terms": 29,
+            "totalDegree": 12,
+            "variables": 5
+          },
+          {
+            "index": 2,
+            "axisDegrees": [
+              5,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 5856,
+            "sha256": "4eb2544988842e368d82f3b331ed997abe093c451124a1e979c0391053b6323d",
+            "terms": 19,
+            "totalDegree": 10,
+            "variables": 5
+          },
+          {
+            "index": 3,
+            "axisDegrees": [
+              5,
+              8,
+              0,
+              0,
+              0
+            ],
+            "maximumCoefficientBits": 5852,
+            "sha256": "a86768ade627da8cf7852de2203c8e59853527400b2eddea6721650f50d4edd5",
+            "terms": 24,
+            "totalDegree": 11,
+            "variables": 5
+          }
+        ],
+        "zeroIndices": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          9,
+          12,
+          0,
+          0,
+          0
+        ],
+        "maximumCoefficientBits": 5879,
+        "sha256": "f69ee3b119540a9d0221850df953cc3a989f2e9562962571e3a75da43843aa79",
+        "terms": 65,
+        "totalDegree": 16,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_1",
+      "target": {
+        "axisDegrees": [
+          4,
+          12,
+          0,
+          0,
+          0
+        ],
+        "maximumCoefficientBits": 28,
+        "sha256": "3b7e3db0fe554bb261a5aa8cd49bf3f5f95415a8d4d8903d7c018fa74a345664",
+        "terms": 33,
+        "totalDegree": 13,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.15281908300001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_2",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.154079194,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_3",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.155328375,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_4",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.15655188800001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_5",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.15778077099999,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_6",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.15899770200001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_7",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.16023696500001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_8",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.16146564700001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_9",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.162695954,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_10",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.16391820400001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_11",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.16513764,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_12",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.166378145,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_13",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.167587732,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_14",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.16881193600001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_15",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.170028236,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_16",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.171256297,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_17",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.17249825500001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_18",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.17372348100001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_19",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "case": "R_zero",
+      "elapsedSeconds": 102.17495151300001,
+      "event": "ordinary_nine_plus_phase_return",
+      "ordinaryNineMultipliers": {
+        "count": 9,
+        "profilesSha256": "865ed7c2c4b8718dbd61cc0d92e84e436227e93d78745ef5eb1adaa8a3d88cbd",
+        "nonzeroProfiles": [],
+        "zeroIndices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ordinaryPhiMultiplier": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      },
+      "ordinaryQQReturn": true,
+      "sources": "four_actual_position_rows_and_five_G_minus_q_double_factor_coefficients",
+      "stage": "fixed_power_edge_20",
+      "target": {
+        "axisDegrees": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "c7bbcf148e0acb087a49c4a0fc1f5659a24305b88051d52abeaf404a3a37d95a",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 5
+      }
+    },
+    {
+      "actualVerifiedEdgeCount": 20,
+      "allPositionMultiplicityRetained": true,
+      "case": "R_zero",
+      "certificateDagProtocol": "ordinary-fixed-twenty-step-telescope-v1",
+      "certificateDagSha256": "46e66f65726119126b2ac56051677a7b90a50125459d1999211eb25d955cf34c",
+      "elapsedSeconds": 102.17509332800002,
+      "event": "endpoint_terminal",
+      "extraOrdinaryPhaseSource": true,
+      "fixedTarget": "q^2*S^20",
+      "fixedTargetReturned": true,
+      "lastRemainder": {
+        "axisDegrees": [
+          -1,
+          -1
+        ],
+        "maximumCoefficientBits": 0,
+        "sha256": "a0732d02e23bbd49ebf559fb1aaa0d591518bad6ab85f15e5dbc8cacb127c712",
+        "terms": 0,
+        "totalDegree": -1,
+        "variables": 2
+      },
+      "ordinarySourceCount": 9,
+      "quotientLengthOverKeta": 1,
+      "retainedWholeQuotient": false,
+      "support": {
+        "axisDegrees": [
+          4,
+          8
+        ],
+        "maximumCoefficientBits": 28,
+        "sha256": "f382dc7e96bbc3120da9285ed1a566c1b58ca2cb10656b77b7d3221ba698c7dc",
+        "terms": 33,
+        "totalDegree": 9,
+        "variables": 2
+      },
+      "targetIsLiteralOldUnit": true,
+      "wholeEtaAlgebraRetained": true
+    },
+    {
+      "allUnreturnedWorkFrozen": true,
+      "bothOriginalEndpointFacesExcluded": true,
+      "closedEndpoints": {
+        "R_infinity": true,
+        "R_zero": true
+      },
+      "counts": {
+        "basis_insertions": 30,
+        "coprime_pairs_skipped": 30,
+        "five_source_returns": 240,
+        "fixed_power_edges": 40,
+        "ordinary_nine_plus_phase_returns": 40,
+        "polynomial_reduction_steps": 3786,
+        "spairs_processed": 180
+      },
+      "elapsedSeconds": 102.175498614,
+      "event": "final",
+      "stillOpenBeyondTheseEndpoints": true
+    }
+  ],
+  "zeroMultiplierProfilesCompactedToIndices": true,
+  "coefficientPayloadPersisted": false
+}
