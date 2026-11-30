@@ -1,4 +1,4 @@
-name: Held10 full threefold outer annulus with fixed metric and physical Dirichlet data
+name: Held10 inspect recorded fixed microtail physics and accepted annular endpoint
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-threefold-nonlinear-annulus
+  group: held10-605683e0-q20-threefold-true-return-readback
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 3df4730b8ee15337d33b6504de0fe12e1cfc07aa
+  RULES_READ: fcbf70fee04ca7da9a07346a538ade74f40c9857
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -43,24 +43,39 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15375295329'
-          run-id: 46410833304
+          artifact-ids: '15376780816'
+          run-id: 46415051989
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/disk-event
+          path: ${{ runner.temp }}/actual
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15376217600'
-          run-id: 46414295009
+          artifact-ids: '15376705888'
+          run-id: 46415051989
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/design
-      - name: Refine the original annular Darboux operator at a physically frozen microtail linear end
-        run: |
-          python "$DIR/threefold_micro_annulus.py" --disk "$RUNNER_TEMP/disk-event" --design "$RUNNER_TEMP/design" --out "$RUNNER_TEMP/annulus"
-      - uses: actions/upload-artifact@v4
-        if: always()
+          path: ${{ runner.temp }}/trace
+      - uses: actions/download-artifact@v4
         with:
-          name: held10-nonlinear-annulus-initial-linear-end-${{ github.run_id }}-${{ github.run_attempt }}
+          artifact-ids: '15377360239'
+          run-id: 46415563296
+          github-token: ${{ github.token }}
+          merge-multiple: true
           path: ${{ runner.temp }}/annulus
-          retention-days: 7
+      - name: Read complete nonlinear response, first actual failure and physical annulus source
+        run: |
+          python - <<'PY'
+          import os,json,gzip,hashlib
+          from pathlib import Path
+          import numpy as np
+          t=Path(os.environ['RUNNER_TEMP']);f,=(t/'actual').rglob('packet.json.gz');rec=json.loads(gzip.decompress(f.read_bytes()))
+          assert hashlib.sha256(f.read_bytes()).hexdigest()=='be07dd920d2b6b84a01e9d4b1721074f5d108910d2d1dca6cd8005276c1ca677'
+          r=rec['response'];print(json.dumps(dict(failed=r.get('failed'),last=r.get('lastIteration'),checkpoint=r.get('checkpoint') is not None,keys=list(r))))
+          trace,=(t/'trace').rglob('worker-trace.jsonl')
+          for line in trace.read_text().splitlines():
+              q=json.loads(line)
+              if q['event'] not in ['request','warm_initial_state']:print(json.dumps(q)[:3500])
+          state,=(t/'annulus').rglob('annulus-2.npz');source=json.loads(next((t/'annulus').rglob('annulus-return.json')).read_text())
+          with np.load(state) as z:actual=z['inner_H'];assert len(actual)==24 and np.isfinite(actual).all()
+          old=np.asarray(rec['request']['height']);print(json.dumps(dict(old_H3=old[0],new_H3=actual[0],absolute_max=float(abs(old-actual).max()),new_field=source['stages'][-1]['field_sha256'])))
+          PY
