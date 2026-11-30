@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **全单位3+1+1原三边覆盖／两个曲率双厚度与P0三次提升** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-base-edge-ideal-and-curvature-thickness-cover.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-base-edge-ideal-and-curvature-thickness-cover.md)。同L真p缩放、四曲率面/全部∞普通拼合先付(p,u,v,ell)，实际P0的p³再给1∈(I,u,v,ell)。仅理想覆盖，保全部nil，不付全局单边或判空，数学0。
+
 - **整marked三次零面：H(z)原单位与B处完整P/N梯度比例** — [R150-appendix-unit211-marked-cubic-entire-zero-original-H-direction-unit-and-complete-B-gradient-proportion.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-H-direction-unit-and-complete-B-gradient-proportion.md)。Δ平方差保全n误差，付H(z)/B−z；真实未归一化B一jet/A²隔离及全p11/Taylor给四基返3UB DN−2m DP=0，并回真实D四坐标二次式，EB/JB全保。增广Jacobian秩1，整Φ仍开，数学0。
 
 - **整κ：真P13/H8消第三行、三K边比例与共同尺度三次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-jet-P13-H8-third-row-elimination-true-K-edge-ratios-and-common-scale-cubic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-jet-P13-H8-third-row-elimination-true-K-edge-ratios-and-common-scale-cubic.md)。完整Fi/ED及R0³/R0²误差返λ³Jκ8−r4²，三真边双向变为Sδ/ΓB/ΓC，旧实边付款W、全原头付款L8，再保λ首一3。原A节点消两尺度而全源可逆；4080使其适用整个余图，未判空，数学0。
