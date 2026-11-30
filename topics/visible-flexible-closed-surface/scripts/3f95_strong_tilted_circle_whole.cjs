@@ -38,3 +38,4 @@ function proof(n=512){
 if(typeof module!=='undefined')module.exports={proof,S,lo,hi,mn,mx,q,add,neg,sub,mul,div,abs,sq,sqrtI,Z,O,pi,trig,B,L,Y,disk};
 if(typeof require!=='undefined' && require.main===module) process.stdout.write(JSON.stringify(proof())+'\n');
 
+
