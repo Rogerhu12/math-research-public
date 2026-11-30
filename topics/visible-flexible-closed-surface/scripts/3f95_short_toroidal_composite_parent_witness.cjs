@@ -36,7 +36,7 @@ if(!(x.lower>0)||!x.lower_cell||!ids.has(x.lower_cell[0]))throw Error('No genuin
 const tw=require('./3f95_short_toroidal_two_time_witness.cjs');
 // In addition to the real observer's radius choices, keep the exact R369
 // contact radius, which is a valid probe for every annular fit of this family.
-const anyMetric=tw.bounds(K,make(nt,2048),nt,2048,new Set([...ids,611]));
+const anyMetric=tw.bounds(K,make(nt,2048),nt,2048,new Set([...ids,250,611]));
 const receipt={two_times_same_material_vector:anyMetric,kind:fit.kind,target:fit.target,reference:fit.reference_archive,
  field:fit.fitted_archive,coefficient:fit.fitted_coefficient,fitted_packet:sha(fr),spectral_receipt:sha(sr),
  donor:sha(bytes),spectrum_grid:[nt,nu],sampled_radii:[...ids],certified_point:x.lower_cell,
