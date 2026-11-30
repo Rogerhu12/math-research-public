@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-c-zero-whole-four-times-two-model-3938-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-e2-entire-position-finiteness-3939-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；[3938一般u0/c0完整八维原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)z0唯一真源恢复、qα=PD/24与qb=−Ew/(12z0)全普通误差，QQ[β]全4×2自由环境，原12源/物理支持保，0执行。新96列S⁸正在准备；3937 h0双参FIRST待实返；e2两端与ξ0缺图续，冻尾保索引。
+1. rankH4余211/1⁴；[3939 e2原R0/∞两端整位置有限](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)真E0/E1的五阶矩阵非零与完整内容ordinary1，所有降头/重数保；各QQ长度≤40，仅未标记规范位置。3935同点全mean/trace接；3937 h0实返C52未闭，3938 c0全4×2/96新源与ξ0缺图准备，冻尾保索引。
 2. rankH5六余分拆保；[3934全单位4+1整p0闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)P0/P1/P2/P3/N0/E0六真源给显示10Ax单位，所有f误差/三角幂差及A条件逆有限清回；合3931整q0后p/q均可用。一般4+1余完整原式及其余五分拆续，未称整层空。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
