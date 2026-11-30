@@ -581,3 +581,5 @@ B11真实非恒首弧后继：scripts/r940b_continue_the_accepted_full_sphere_qu
 [固定一个全局材料坐标的路径刚性与定性正隙](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)：完整C²及低正则证明；非数值1e−6障碍，完整XYZ路线仍开。
 
 [逆Gauss图的切相、闭环与真实空间恢复](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)：完整等价条件与真53上新宽肩，十源真实求解；失败全幅只借帽姿，不继承其内部或资格。
+
+[原λ4两U真实181/202次工作更新](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)：run46505863929两官档/数组/实际费用，独验仍失败，两支分别续。
