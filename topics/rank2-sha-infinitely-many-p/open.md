@@ -566,3 +566,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原全q框的质量1、所有torus分量与独立CM Frobenius索引**：Tr_H(1−y^(p−1))=1无除p，真实j在整Pic/水平边恒定，完整校正迹可按j在全frame读取且横项用来源质量。p处估值字符正交使所有α_K及ζp独立，相对g核sl2保持所有solvable标签，因此非零j可隔离目标K；小scalar-level增标可再隔离exact order，仍保其全Pic。尚无完整原迹非零。 [完整证明](results/R1084-full-frames-cm-frobenius-index-separation.md)。
+
+
+**R1084：真实补Hecke包在任意整精度下的adjoint隔离**：所有系数嵌入End无V；PGL2/二次扭及GLS本地HT{0,p}排除重复，Faber残余正常核与逐层End子商保持V。H¹(GL2(Z/p^a),V)从p²inflate，保E深层及solvable标签仍满相对g tangent；实际整Hecke order有限指数用更高坐标精度支付。尚不推原完整mixed读数非零。 [完整证明](results/R1084-adjoint-isolation-all-integral-precisions.md)。

@@ -94,3 +94,6 @@
 
 - 2026-11-30 09:02:43 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表全frame与原CM索引分离。根全读78e7，逐项手核q>4p排scalar、g=1/2方向、自逆双包、AS多项式真实质量1、来源/靶质量区别、全部p估值字符（允许D处decomposition使行重复）、ζp²独立、relative group末导出子群含sl2、惯性/模q范数一torus投影及各order scalar条件、GL2(ℓ^e)质量primep。未把单类/抽象非零或mass1当主结论。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开bdf388f75c60399429c5ecb2a4876c25aa088c98、私库f4e1de561e40467bb68b47ac0342d31341c764fa，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 09:02:42 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 09:05:27 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表9b710的唯一必要ad隔离/任意深核/整序引理，省略将被单q覆盖的双q应用。根全读9b并手核等adjoint经SO3到二次扭、389与p惯性排除、所有系数embedding和正常核的G_Q作用、第一合同核p次幂含第二核及实际order lattice指数。亲读Faber B/C、GLS局部4.1.3–4.1.6替代未亲读Edix原刊；geometry独立复核通过。未用互不相关其余包的独立性假设。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开36d565e007791dcfeec9a2ae74fb202e8a536987、私库7a6a0351e49984d528c5b7caf7511ef8f853f091，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 09:05:26 UTC；执行端均不可用，未执行成功。
