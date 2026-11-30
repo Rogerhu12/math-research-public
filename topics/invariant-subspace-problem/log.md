@@ -427,3 +427,8 @@
 - 去重由实际query three-plus-one-plus-one one-base-edge（0）、3+1+1 u=0 v p=0（原一般/uv0）及最新results树9d10a16...2510项/notes树619072c...7752项均truncated=false的全部相关题名核；再原e75/1303/95964全文准确范围，未见同原u0/vunit/p0既刊结论。旧303只作真实曲线来源，不冒新分类或迁条件单位。
 - 4111实际push fde9ec8ef82fe29992320ab8b875188070e3f6c3；19:28:00.969158真pull/read a8e4f4961e6d4ee17719a732940f8cb133a0f600，两README未变。stable另全文核ba001与冻结d8228来源依赖，确认7/8/9-only identity直回全uv0 C11及≤66，不按hash去重，C22机器记录仍保。
 - 原scratch工作区消失导致18:48/19:12进程创建失败；改从根目录后确认并重建tree:0 root-cone。私库19:41:26.900341真实pull2a561227...→6ad38801ddeb766f0289189fabd2cbbcbe06a68f，README1cc6a185...未变、QUEUE目标1行/状态准确、worktree clean。无令牌入文件/提交；未复制私库内容到公开稿。
+
+2026-12-01 03:56 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4113 canonical1d8f409cd1fecb9e998728b66004c48968c4b03f，18828B/590行，SHA256 8f60d89dac132871a4572f8cfa306991a197ad39dfa7bbaec2fb8d2b0ad2b353。根全文读并独立手展真实J_B与p²l ordinary1、无开根缩放、两value mean/加权第三mean、整l1恢复差、三个hatted二次、两正乘余式与常数10；U12分母计数及有限12项逆、全图较低接口全部核合，数学0。
+- r150_open_geometry另全文591 split行只读，定点回核08eb/631/4ea/8bfd/359实际来源，独立重建原D两迹、所有24–31差与系数及U11足/U12固定返回，未见阻断；限定为新证明全审及旧源定点复核。去重25b3为旧p=q基边等值，671832只在HB/x0付l−p，与本当前xunit整图不同；不重登记已知几何闭面或迁条件逆。
+- 4112实际push a68ec86a4ec0a330c7f3525fa6c49e724e0daea3；19:43:51.721402真pull/read 170b69d69648ce0208e8c2a73f62261ee2bcfd1d，两README未变。末metadata 185394619B/14180文件、markdown0超限。后继两原trace-value头纯稿和新Norm→全η字段/新K0全Q[n]输入静审在途，均未数学执行；旧4110完成后不重启。
