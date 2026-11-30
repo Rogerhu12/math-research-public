@@ -279,3 +279,7 @@
 ### R940B：原S种形任意登记仍有正度量误差
 
 [完整证明](results/R940B-the-negative-curvature-ball-excludes-every-registration-of-the-initial-S-bend.md)用真负曲率内在球、无cut论证和目标可达球面积比较得到η>1/5000，适用于保固定盘的所有重新登记，仅排初始物理S；已接受的不同空间形状需另行判断。
+
+### R935：原开腰Cauchy带的真实最终返回
+
+[两次空间更新及实际成本](notes/2026-11-30-r935-two-cauchy-band-changes-on-the-original-long-shoulder.md)登记原65f8输入自然终止的三网失败值与2341725382351ns真实费用；该保开腰类已有严格排除，不继续此输入，也不并入新材料的接受数。
