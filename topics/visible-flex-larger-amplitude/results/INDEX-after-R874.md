@@ -45,3 +45,5 @@
 - [R1191](R1191-a-translating-curved-packet-pays-the-thick-closed-sphere-geometry-and-has-a-real-mixed-metric-cost.md)：真曲握移动波包全几何比例与整.133管；全metric真余差。
 
 - [R1194](R1194-a-calibrated-cap-to-cap-distance-obstruction-and-two-full-intrinsic-rectangles-restored-by-one-physical-shoulder-profile.md)：真实捷径量化障碍及新单肩两整二维带/全壳内距恢复。
+
+- [R1193](R1193-an-axially-compensated-six-packet-sphere-at-finite-angle-with-whole-error-below-point0036.md)：六包真实纵补偿、全厚宏闭球与全metric<.0036；固定标号下界仍需实物/材料修正。
