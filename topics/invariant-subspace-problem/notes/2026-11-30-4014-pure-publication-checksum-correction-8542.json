@@ -1,0 +1,34 @@
+{
+  "kind": "pure-publication-manifest-transcription-correction",
+  "failedHelperCommit": "bd258eb270e34c73e6068506effaf4df2ead6400",
+  "actionsRunId": 46396941276,
+  "jobId": 141773248576,
+  "actualPullRecords": [
+    {
+      "actual_pull": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "kind": "actual-actions-publication-git-pull-rebase",
+        "before": "374ce456c528a1f8b6252057399dd911d3a8aec8",
+        "after": "374ce456c528a1f8b6252057399dd911d3a8aec8",
+        "afterLocalHead": "374ce456c528a1f8b6252057399dd911d3a8aec8",
+        "utc": "2026-11-30T10:07:15.046183+00:00",
+        "rules": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+        },
+        "rulesUnchanged": true,
+        "partialCloneFilter": "blob:none",
+        "actionsRunId": "46396941276",
+        "actionsRunAttempt": "1",
+        "publisherPin": "bd258eb270e34c73e6068506effaf4df2ead6400"
+      }
+    }
+  ],
+  "immutableProofBlob": "b1f1743b6e2242862a9e40d7a052d9e249749e1b",
+  "expectedProofBytes": 7933,
+  "incorrectManifestSha256": "d02294435fc06845507bae4abc445a2a32b2dc9220bccce4",
+  "correctSha256": "d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4",
+  "refetchedProofExactlyMatchesReviewedText": true,
+  "mathematicalInvocationCount": 0,
+  "failedBeforeProofMutationAndCommit": true
+}

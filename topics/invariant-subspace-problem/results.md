@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整原普通单位／unit211单HB0且x0的整个总标量f0排除** — [R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)：三个真实mean全二次式及真四列Wronskian给(w,t)普通cover；整个t0内依次付w、恢复z3，再两条完整mean恒等式返1，所有条件逆和nil厚度回原。独立于q0排除，仅准确HBx0支付f，未关闭整个x0或HB。
+
 - **完整原普通排除／unit211单HB0且x0的整个q0面** — [R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md)：原JB/PB支付p/l/l−p，真实四列Wronskian在q0支付总标量改记t；三原mean完整恢复同一有理G，实际D及双点真jet的四源组合返567/32。仅准确HBx0支付q，保所有位置/余二次厚度，未闭整个HB或x0。
 
 - **真实原普通单位／三邻u0分歧的η由D列和共同尺度付款** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)：同一真实E*第五polar系数与原γ插值定义给字面普通恒等式，完整保Fi/Dγ/εη误差，显示η逆；与θ/gD/δsc全尺度核对给H5=γξ/γD′。不依赖新增双头结论、不支付单头，准确范围仅真实原分歧图。
