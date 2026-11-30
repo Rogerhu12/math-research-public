@@ -1,8 +1,10 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "purpose": "Repeat the actual public and private partial/sparse literal git pulls within the hourly interval, inspect only changed rules and verify the topic claim; no scientific recomputation.",
-  "requestedAt": "2026-11-30 00:00:01 UTC",
+  "purpose": "Perform the next actual dual partial/sparse literal git pull --rebase during continuing scientific jobs, inspect the three README diffs and verify the existing topic claim; no scientific recomputation.",
+  "requestedAt": "2026-11-30 02:49:37 UTC",
   "publicReadBaseline": "32d416b150f69a2f56c070fcbdd077c22dc96fc9",
   "privateReadBaseline": "d6e37e532313d1597a8a391298ad7ec062ec0196",
-  "previousCompletedRun": 46322479324
+  "previousCompletedRun": 46339441887,
+  "previousDirectlyReadPublicHead": "20785f22099284283594c5e57670aa171d1ef177",
+  "previousDirectlyReadPrivateHead": "db989e60be219cf9b5e8a19962f2a1c650b479e9"
 }
