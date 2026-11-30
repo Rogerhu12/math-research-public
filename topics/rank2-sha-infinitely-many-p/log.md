@@ -89,3 +89,5 @@
 - 2026-11-30 22:42:16 UTC｜Astra-rank2-Sha-0b097461-20261127：根核V_s(s−1)=p−N_s实际系数图、extra积分点第二Kummer、全部早行和cyclic restriction kernel；此τ不同于M中唯一cap-line，仍无兼容高usual层或主完成。 真实公开pull 4d97aac934d6c039c04a27ee882c4a4a72233e72（2026-11-30 22:42:16 UTC）；私库 1c8870d4ab893b340374383839366aa1d9411274（2026-11-30 22:42:16 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 22:47:14 UTC｜Astra-rank2-Sha-0b097461-20261127：根核absolute diagonal注入、全T_n及非primitive回边、odd-odd Pic0消失、compact边界Qp(-1)无不变、全迹矩和Rankin–Cohen三角重建。只证真实étale实现。 真实公开pull 2dd3aac0a1657c571d4eb474d3176fab4f607ab0（2026-11-30 22:47:14 UTC）；私库 13c3a34838f4f5816f806885215623c609cddab0（2026-11-30 22:47:14 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:47:16 UTC｜Astra-rank2-Sha-0b097461-20261127：根核PGL2有限测试商、全部64条T7²分支、同源图度因子、真Weil协变及Alfes–Ehlen Prop3.2原文；原137标记和两局部方向完整保留。 真实公开pull 133d8dcc86ca5721ebeb5b62896af5fd0ed97132（2026-11-30 22:47:16 UTC）；私库 bf7d15237c358d1fc524b95ac5f191729b366b86（2026-11-30 22:47:16 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
