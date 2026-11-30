@@ -24,6 +24,7 @@ sp.loader.exec_module(raw)
 I=raw.I
 M=raw.M
 I2=I.pt(2.)
+NEST_BOUNDS=None
 iv.dps=45
 
 
@@ -68,7 +69,9 @@ def normalized_spectral(vals,e,g):
 
 
 def repair(jets):
-    return {k:[raw.angular.widen(x,2e-12) for x in v] for k,v in jets.items()}
+    def padding(k):
+        return 2e-12 if NEST_BOUNDS is None else I.hi(2e-12+NEST_BOUNDS[f"{k[0]},{k[1]}"])
+    return {k:[raw.angular.widen(x,padding(k)) for x in v] for k,v in jets.items()}
 
 
 def exact_point_lower(physical,target,t):
@@ -168,6 +171,11 @@ def main(o):
     accepted_moments=moments.Integral() if moments is not None else None
     F,ids=M.energy.input_field(o)
     F.ids=ids
+    global NEST_BOUNDS
+    sp=importlib.util.spec_from_file_location("exact_w192",ROOT/"3f95_strong_99958_exact_nesting.py")
+    nesting=importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(nesting)
+    NEST_BOUNDS=nesting.validate(o.physical,o.nest_parent,F.L)
     if F.L!=1.23 or F.frozen[0]!=F.L or min(F.seed[2],F.frozen[2],F.core[1],F.M)<0 or max(F.seed[2],F.frozen[2],F.core[1],F.M)>80:
         raise ValueError("The R330 repair and low modes require the registered bridge length and frequencies")
     with np.load(o.core,allow_pickle=False) as core:
@@ -302,7 +310,8 @@ def main(o):
     success=whole and previous_count==0
     out=dict(schema="R362-whole-actual-canonical-correlated-Gram-v1",identities=ids,
              chart=M.energy.canon.digest(o.chart),source=M.energy.canon.digest(Path(__file__)),
-             compact_incoming=incoming,current_disk_proof=disk,positive_chart=positive,whole_domain=whole,initial_cells=base,
+             exact_nest_ancestor=M.energy.canon.digest(o.nest_parent) if o.nest_parent is not None else None,
+             exact_nest_jet_error=NEST_BOUNDS,compact_incoming=incoming,current_disk_proof=disk,positive_chart=positive,whole_domain=whole,initial_cells=base,
              threshold=stop,remaining=previous_count,passed_upper=passed_upper,true_point_lower=true_lower,
              rigorous_upper=max(passed_upper,records[-1]["current_upper"]) if whole else None,
              coarse_h24_point_lower=coarse_witness,strict_whole_descent=success and passed_upper<coarse_witness[0],
@@ -321,6 +330,7 @@ if __name__=="__main__":
     p.add_argument("--depth",type=int,default=2)
     p.add_argument("--coarse-samples",type=int,default=100)
     p.add_argument("--threshold",type=float)
+    p.add_argument("--nest-parent",type=Path,help="Exact 96-span ancestor of a refined 192-span physical tensor")
     p.add_argument("--incoming-sha",help="Bind the actual emitted low-mode entrance for a different backend or field")
     p.add_argument("--moments",action="store_true",help="Integrate the actual signed area and radial Dirichlet/flux responses on the same cells")
     p.add_argument("--pilot-span",type=int)

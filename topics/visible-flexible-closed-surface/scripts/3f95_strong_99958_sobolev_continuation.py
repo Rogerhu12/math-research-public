@@ -29,6 +29,7 @@ read=module("3f95_strong_99958_signed_history")
 prod=read.prod
 legacy=prod.legacy
 ring=module("3f95_strong_99958_ring_centers")
+nest=module("3f95_strong_99958_exact_nesting")
 kernel=prod.load("3f95_strong_99958_sobolev_exchange","d73536eca14d37fc568f3fd13a71840427b1598a6875babb66af00386b9a455d")
 digest=prod.digest
 emit=prod.say
@@ -38,6 +39,16 @@ def actual_field(o):
     source=inspect.getsource(legacy.Field)
     source=prod.once(source,'str(z["physicalSHA"])!=self.ids[5]',
         '(str(z["physicalSHA"])!=self.ids[5] and str(self.meta.get("fixedMaterialChartSHA",""))!=self.ids[6])')
+    source=prod.once(source,'half=np.pi/3;n=self.nw;seed=self.seed;',
+                     'half=np.pi/3;n=96;seed=self.seed;')
+    marker='        out.append(tuple(np.asarray(HOT).T));return out'
+    fine='''        if self.nw>96:
+            if self.nw!=192:
+                raise ValueError("Unsupported fine physical order")
+            extra=np.unique(np.r_[np.linspace(0.,cap,193),cap*(np.arange(192)+.5)/192])
+            out.append(tensor(extra,angles))
+'''
+    source=prod.once(source,marker,fine+marker)
     env=dict(legacy.__dict__)
     exec(compile(source,str(legacy.__file__),"exec"),env)
     return env["Field"](o,o.physical,o.chart)
@@ -65,7 +76,7 @@ def certify(o,physical,path):
         subprocess.run(["node",str(ROOT/"3f95_strong_material_frenet.cjs"),str(fr)],check=True)
     args=SimpleNamespace(collar=o.collar,port=o.port,seed=o.seed,frenet=fr,local=o.core,overlap=physical,
         out=path,height=1.55,kappa=8.84,inlet_only=False,angles=320,radial=2000,batch=160,depth=5,collar_modes=320)
-    result=prod.cg.whole_bridge(args)
+    result=nest.certify_all(prod.cg,args,o.nest_parent,o.rational_bounds)
     if (result["checkedAxis"]!=[0,1] or result["overlapSHA"]!=digest(physical)
         or result["actual_inputs"][:3]!=[digest(v) for v in (o.collar,o.port,o.seed)]):
         raise ArithmeticError("The complete geometry was applied to another physical input")
@@ -95,6 +106,19 @@ def solve(o):
     o.work.mkdir(parents=True,exist_ok=True)
     prod.verify_disk(o.port)
     current_collar(o)
+    if o.nest192:
+        if o.nest_parent is not None:
+            raise ValueError("The selected parent has already been declared as nested")
+        o.nest_parent=o.physical
+        path=o.work/"same-position-exact-W192.npz"
+        o.rational_bounds=nest.create(o.physical,o.chart,1.23,path)
+        o.physical=path
+    else:
+        o.rational_bounds=nest.validate(o.physical,o.nest_parent,1.23)
+    if o.rational_bounds is not None:
+        emit("exact-W192-physical-convention",ancestor=digest(o.nest_parent),selected=digest(o.physical),
+             exact_embedding_of_ancestor_now=o.nest192,
+             residual_jet_bounds=o.rational_bounds,total_geometry_padding=nest.proof_padding(o.rational_bounds))
     F=actual_field(o)
     D=prod.independent_observer(F)
     selected=o.physical
@@ -110,6 +134,7 @@ def solve(o):
         q=legacy.components(D.V,D.U)
         old,oldsites=D.scores(q)
         base=max(old)
+        spectral_margin=nest.spectral_roundoff(D,o.rational_bounds,base)
         if level==0:
             emit("Sobolev-independent-ring-target-diagnostic",**ring.measure(D,q))
         prior,_=meter.prepare(W)
@@ -135,7 +160,10 @@ def solve(o):
             trials+=1
             path=o.work/f"sobolev-{level+1}-{trials}.npz"
             proof=o.work/f"sobolev-{level+1}-{trials}-geometry.json"
-            read.history.save_exact(F,path,C,digest(selected),digest(Path(__file__)))
+            if o.rational_bounds is None:
+                read.history.save_exact(F,path,C,digest(selected),digest(Path(__file__)))
+            else:
+                nest.save_child(F,path,C,digest(selected),digest(Path(__file__)),o.nest_parent)
             ok=certify(o,path,proof)
             emit("Sobolev-real-entire-geometry",field=digest(path),whole=ok,receipt=digest(proof),
                  level=level+1,alpha=alpha,parameters=desc)
@@ -149,12 +177,13 @@ def solve(o):
             score,site=D.scores(legacy.components(V,U))
             if np.max(abs(np.array(score)-peaks))>3e-12:
                 raise ArithmeticError("The saved actual position does not reproduce its full spectral line")
-            if score[0]>=old[0]*(1-1e-8) or max(score)>=base*(1-1e-8):
+            if score[0]+2*spectral_margin>=old[0]*(1-1e-8) or max(score)+2*spectral_margin>=base*(1-1e-8):
                 continue
             row=dict(level=level+1,position=digest(path),previous=digest(selected),chart=F.ids[-1],frozen=F.ids[2],
                      geometry=digest(proof),source=digest(Path(__file__)),basis_source=digest(Path(kernel.__file__)),
                      candidate=i,parameters=desc,external_alpha_hex=alpha.hex(),peaks=score,sites=site,
-                     actual_signed_observations=now.tolist())
+                     actual_signed_observations=now.tolist(),rational_vs_nominal_spectral_bound=spectral_margin,
+                     exact_nest_parent=digest(o.nest_parent) if o.nest_parent is not None else None)
             emit("Sobolev-true-accepted-field",**row)
             accepted.append(row)
             D.V,D.U=V,U
@@ -183,7 +212,7 @@ def main(o):
     if o.mode!="production":
         return solve(o)
     def dispatched(args):
-        for k in ("steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
+        for k in ("nest192","nest_parent","steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
                   "energy_angles","energy_modes","marker_angles","momenta","mark_limit","minimum_violation"):
             setattr(args,k,getattr(o,k))
         phase=args.work
@@ -239,6 +268,8 @@ if __name__=="__main__":
     c.add_argument("--new-physical",action="store_true")
     c.set_defaults(continuation_steps=0)
     for pars in (a,b,c):
+        pars.add_argument("--nest192",action="store_true",help="Start at the same exact position in the 192-span space")
+        pars.add_argument("--nest-parent",type=Path,help="Original 96-span ancestor of an already nested physical field")
         pars.add_argument("--steps",type=int,default=5)
         pars.add_argument("--budget-minutes",type=float,default=220.)
         pars.add_argument("--active",type=int,default=240)
