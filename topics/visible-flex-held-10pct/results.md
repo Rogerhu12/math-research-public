@@ -2,7 +2,9 @@
 
 ## 新增结论
 
-- [R138：两端正规极点与准确保护圆柱窗的固定标记](results/R138-fixed-marker-on-protected-cylinder-with-two-regular-poles.md)：已证明同一完整未标记输入D≤3.03/reach≥.31时，固定开H自身diam>.62684、整像held>.33694、鼓包后reach>.307和全E(3)非全等；真实准确保护核闭面仍在求解。
+- [R139：正则切环总转角与完整共同二jet](results/R139-rim-turning-mean-slope-and-complete-cartesian-jet.md)：已证明全角非零高度/径坡模、正Darboux切向因子与同绕数锁定平均坡，进而决定完整Cartesian二jet；实际截断的高模和端点Darboux误差仍保，未被置零。
+
+- [R138：两端正规极点与准确保护圆柱窗的固定标记](results/R138-fixed-marker-on-protected-cylinder-with-two-regular-poles.md)：已证明同一完整未标记输入D≤3.03/reach≥.31时，固定开H自身diam>.62684、整像held>.33694、鼓包后reach>.307和全E(3)非全等；另已付Ω=.735、wH=.655的D≤3.25/reach≥.33条件预算。真实准确保护核闭面仍在求解。
 
 - [R137：实际紧肩端口的完整光滑极盘](results/R137-regular-pole-disk-continuous-metric.md)：已证明指定M64×32实际整盘的全域Darboux界、精确径向发展metric≤5.564e−15及整盘嵌入；浮点导出误差另列。新联解场须各自验证，共同二jet及闭族仍待完成。
 
