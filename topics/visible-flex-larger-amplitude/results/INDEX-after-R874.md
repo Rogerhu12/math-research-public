@@ -285,3 +285,5 @@
 - [R1134](results/R1134-an-axially-descending-mount-contracts-every-pair-on-both-nonrigid-endcaps-and-has-whole-metric-error-below-point29.md): 真轴降/非刚帽全任材对弦兼容，厚宏几何/面积已付；同体full算子<.29，径/mixed仍欠。
 
 - [R1135](results/R1135-a-thick-closed-return-between-two-nonrigid-Frenet-bands-with-real-circumferential-reserve-on-both-curved-walls.md): 同厚宏闭torus两整非刚flat带全g/四圈6jet与曲壁真实周长余量；全壁方程/period未解。
+
+- [R1138](R1138-two-full-finite-negative-curvature-passages-from-the-moving-Frenet-face-to-nonrigid-flat-cone-exits.md) 两真Frenet唇各接.21整周负K带及.04非刚平锥，全相三Gram和六jet精确；两条圆滑返回环及锥端全迹匹配待解。
