@@ -46,4 +46,4 @@ root于2026-11-30T05:33:35.266858+00:00在公共Actions临时partial sparse clon
 
 - **138实跑。** source984eff5e0a4812fd23eb23845e96b55032a305db/run46359284378/1/job141650536700，05:23:43Z原任务起、05:24:01Z科学步in_progress；真实PID/退出待返。完整5网双谱分离+全实正负α，原fda33/f834/同物理7901父、96/M20/M40→192/M80；4+4步、8交换×24割/步、5整几何/步、260min全保。R1120给精确数学范围，浮点有限割非连续全域证书。
 <!--run138-original-rule-reads--> Run138 46359284378/1 双README实读 2026-11-30T05:24:02Z@6022794f40233d95f82dd8ed94d8637c21c65c9f
-<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull b29347a1c5926633da79eb8c9c8f7b52fd7ae3f6
+<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 8cfc059fbe6a1ddc54ed791dd25ee9f38c8039f3
