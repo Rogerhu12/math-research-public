@@ -1,6 +1,6 @@
 {
-  "source": "545954ed36d0b3e9cd2cff5192f802a4e0e33699",
-  "purpose": "Run only two physical fixtures: prescribed-speed full-80-mode receiver and implicit nonlinear radial ring steps; no original physical reconstruction",
+  "source": "ed0ae18242f9784b1049ad3e7981953d04794edf",
+  "purpose": "Only the nonzero-marked actual C2 spline polar-frame fixture, including Cartesian finite differences and exact endpoint jets; no physical prefix regeneration",
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "nonce": "2026-11-30T05:58:receiver-implicit"
+  "nonce": "2026-11-30-polar-fixture"
 }
