@@ -485,3 +485,5 @@ R1082：原纯L轴的真实Schwartz函数有两整恒等式：3/11/19/p full Eic
 R1082：原纯L轴以真C=UV⁻¹,D=UbarV⁻¹及active反线性residue给两同向#；保4·16质量、2⁴真实端点、−1/ℓ邻域全迹。原2/137局部测试与CFJ未平方seesaw给P0,L^M=−2⁴/(4·16ℓ)c[g]Θϑ^#Θ1^#，c属固定有限非零尺度。原Θϑ augmentation为unit，故原P0,L与bareΘ1生成同一整理想；bare二阶非零未证。 [完整证明](results/R1082-the-marked-original-pure-l-axis-and-its-two-integral-periods.md)。
 
 R1082：原整格/真实共同Hecke投影扩到1≤r≤p−2，各号仍唯一p-new线；所有原l=1/137、D=−3系数比首项均由同K_*乘r(r+1)给出。全好素trace满足a_v(h_r)/v^r≡a_v(E1)+p r(r+1)A_v，故r与p−1−r真G_Q模p²表示同构。r=p+1旧Dickson²的C首格相消。增加权数并未证明原K_*非零。 [完整证明](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)。
+
+R1084：在同一U的第一affine chart a单位、b任意，完整usual Selmer冻结于后选R1，实际旧faithful Ai的全源派生在每一低根给usual、乘π为真点。付两非零因子与全部Euler faces后，monic法降原H(1)到同C模n；该C整个WC核恰〈aξ1−bξ2〉且均usual。未交换先后块，另一partial chart仍欠。 [完整证明](results/R1084-all-partial-characters-on-the-first-original-affine-chart.md)。

@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 3b1b466738151e533161e358aba7fde9ebaed7ec；私库 7d1f1e1d52ba88a35880405b715239fe1ada8eaa；2026-11-30 17:51:17 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:51:09 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 116f935eeadf07ca74e7ed94238b18030d614b64；私库 470c408e7f88edecdf4f1dc4dc3c8ddae41b3eb9；2026-11-30 17:54:57 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:54:56 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：保持两条不同原ray
@@ -40,4 +40,4 @@ API读取（非pull）：公开 3b1b466738151e533161e358aba7fde9ebaed7ec；私�
 [两原Sha方向/全部中间域](results/R1084-two-original-sha-directions-and-all-intermediate-fields.md)：bad正TateSha的原饱和X1,X2，在同一两轴U/K=(Z/p^m)²的全usual核恰〈ξ1,ξ2〉，全WC核杀于p^m。冻结真regular W及全剩余Selmer探测；F=U^H所杀平面嵌(G/H)^∨、大小≤[F:K]，全平面仅U消，亦下降实嵌Q域。
 [双原axis/全循环成本](results/R1084-both-original-axis-fields-and-the-exact-total-cyclic-cost.md)：R0/R1/R三顶皆原noncore；Wsmall=Rv+res〈X2,Z〉冻结，真P/Q校准迫所有探测共享T0∈p^mM^+。全部char含遗漏/partial真rank1；每循环阶d有NM_C=dM_K、全WC核阶d。m1全部p+1核恰原usual线；高层partial仅阶数，不冒认usual。
 [逐原Artin因子下降](results/R1084-removing-each-original-unequal-artin-factor-before-descent.md)：真G(T)=Σ∏[t_k]_(T^a_k)gP_R、H=(G−G(1))/(T−1)，全a非零、h=maxvp(a)，monic Φ高到低真除且Φ高(ζ低)=p，给H(1)∈M_C+p^(j−h)M_L，Y该阶在同C消。遗漏q1的原H1在点商非零，真缺标源价Σ其它p^h，不可静默投影进C。
-待审全部partial第一chart低根补足；反向chart与原F(Z)真下降继续。三代理只给ref-free源，根每条核完立即推。**主目标未完成，持续，不等回复。**
+[第一chart全真低根](results/R1084-all-partial-characters-on-the-first-original-affine-chart.md)：R1真冻结全部旧忠实A_i usual Sel_(p^B)，有限余项π杀/点部分在Wsmall；split坐标整retract付Ai局部检测。原(s^(p^(i−1))−1)TrP_(R0S)经全部D_S给usual，乘π成Ai(K)点；两非零因子及r0+3分母预算付低根，monic法给同C全n下降。a单位、b任意的wholeWC核恰〈aξ1−bξ2〉且usual；反向partial chart未付，继续原F(Z)真下降。三代理只给ref-free源，根每条核完立即推。**主目标未完成，持续，不等回复。**
