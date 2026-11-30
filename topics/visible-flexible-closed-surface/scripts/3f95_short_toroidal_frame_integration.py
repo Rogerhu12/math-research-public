@@ -85,7 +85,7 @@ def iterate(project,iterations,method):
     q,r=polar(v,u)
     norm=lambda a,b:float(np.mean(project.w[:,:,0]*(dot(a,a)+dot(b,b))))
     old=norm(v-q,u-r);starting=float(upper(v,u).max())
-    best=(starting,np.zeros(j.shape),0);samples=[]
+    best=(starting,np.zeros(j.shape),0,0.);samples=[]
     for n in range(1,iterations+1):
         aim_v,aim_u=(q,r) if method=="alternating" else (2*q-v,2*r-u)
         c=project.solve(aim_v-bv,aim_u-bu)
@@ -93,8 +93,12 @@ def iterate(project,iterations,method):
         xv,xu=bv+dv,bu+du
         pq,pr=polar(xv,xu)
         score=float(upper(xv,xu).max());energy=norm(xv-pq,xu-pr)
-        if score<best[0]:best=(score,c.copy(),n)
-        if n&(n-1)==0 or n==iterations:samples.append([n,score,energy])
+        if score<best[0]:best=(score,c.copy(),n,1.)
+        if n&(n-1)==0 or n==iterations:
+            samples.append([n,score,energy])
+            for factor in (.0625,.125,.25,.5,1.5):
+                trial=float(upper(bv+factor*dv,bu+factor*du).max())
+                if trial<best[0]:best=(trial,factor*c,n,factor)
         if method=="alternating":
             if energy>old*(1+2e-9)+1e-23:raise ArithmeticError("The exact frame projection increased its fixed-weight energy")
             v,u,q,r,old=xv,xu,pq,pr,energy
@@ -102,7 +106,7 @@ def iterate(project,iterations,method):
             v,u=v+.8*(xv-q),u+.8*(xu-r)
             q,r=polar(v,u)
         else:raise ValueError("Unknown frame projection")
-    return best[1],dict(method=method,initial=starting,best=best[0],best_iteration=best[2],
+    return best[1],dict(method=method,initial=starting,best=best[0],best_iteration=best[2],best_factor=best[3],
                          observations=samples,coefficient=hashlib.sha256(best[1].astype("<f8").tobytes()).hexdigest())
 
 
