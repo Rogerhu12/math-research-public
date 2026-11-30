@@ -52,6 +52,8 @@ jobs:
           node --version
           cd public
           git fetch --filter=blob:none --depth=1 origin ea7c80e302394672c3a3b827d7b63db6ac535a8c
+          git fetch --filter=blob:none --depth=1 origin 51f70032c3f75d77c1dec128a53ff3a411da175a
+          git show 51f70032c3f75d77c1dec128a53ff3a411da175a:topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_refinement.py > topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_refinement.py
           git show ea7c80e302394672c3a3b827d7b63db6ac535a8c:topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_free_grip_pose.py > topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_free_grip_pose.py
           git show ea7c80e302394672c3a3b827d7b63db6ac535a8c:topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_multigrid_pricing.py > topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_multigrid_pricing.py
           git fetch --filter=blob:none --depth=1 origin 6d7145d51415363c6152629fad8f4ce5e964e25c
@@ -59,14 +61,21 @@ jobs:
           git show 6d7145d51415363c6152629fad8f4ce5e964e25c:topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs > topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs
           sha256sum topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_free_grip_pose.py topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_multigrid_pricing.py topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs
           ../numerics/bin/python -m py_compile topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_free_grip_pose.py
+          ../numerics/bin/python -m py_compile topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_refinement.py
           node topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs --fixture
       - name: Actual complete XYZ and shell translation on two full-span grids
         shell: bash
         run: |
           set -euo pipefail
           numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_free_grip_pose.py --out "$RUNNER_TEMP/3f95-cooriented-pose" --x 12 --y 16 --modes 4 --steps 6 --sites 18 --rounds 24 --fit-indices 0 1
-      - name: Third independent full-span observation of accepted cooriented positions
+      - name: Refine the actual sixth field in space and time
         shell: bash
         run: |
           set -euo pipefail
-          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_free_grip_pose.py --out "$RUNNER_TEMP/3f95-cooriented-pose-observer" --observe-dir "$RUNNER_TEMP/3f95-cooriented-pose" --observe-index 2 --x 12 --y 16 --modes 4
+          sha256sum "$RUNNER_TEMP/3f95-cooriented-pose/position-06.npz"
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_refinement.py --current "$RUNNER_TEMP/3f95-cooriented-pose/position-06.npz" --out "$RUNNER_TEMP/3f95-cooriented-refined" --x 24 --y 32 --modes 6 --steps 4 --sites 24 --rounds 24 --fit-indices 0 1 2 --minimum-held .05530
+      - name: Fourth independent grid for the actual coarse parent and every refined child
+        shell: bash
+        run: |
+          set -euo pipefail
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_refinement.py --current "$RUNNER_TEMP/3f95-cooriented-pose/position-06.npz" --out "$RUNNER_TEMP/3f95-cooriented-refined-observer" --observe-dir "$RUNNER_TEMP/3f95-cooriented-refined" --observe-index 3 --x 24 --y 32 --modes 6
