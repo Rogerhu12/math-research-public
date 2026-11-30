@@ -356,3 +356,6 @@
 
 - **R940C 真实上肩和两个开放接口**：C当前六步态的真实上肩后继已提交：7宽×5幅混合精确参照肩，统一ξ=ρ−1.15+1.24−Z的C²空间场贯穿上平带/肩/中央，6个Gauss目标同时放开全部接口并重测跨片球/宏观；67×173独立网与81角整像。另圆截面大形仍独立，只作非圆全域场起点，不固定旋转Cauchy圈。 公开visible-r940c-actual-upper-shoulder-and-full-spatial-release.yml。
 - **R938 全闭非共顶正域与最新实际失败**：[两单位速翼的完整嵌入球面](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)有全E=1/中央三Gram/D<4但宏动不足；[717八新工作步与外肩新近退化](notes/2026-11-30-r938-eight-coupled-central-and-wing-changes-and-the-new-outer-shoulder-collapse.md)完整记录0全门和真实费用。
+
+- **R938 非共顶整带与真实两端角**：公开visible-r938-nonconical-oval-and-both-attached-wings.yml，真实711空间方向，384末母线重新读本态有限D。**R940C 独立大形**：公开visible-r940c-tilted-latitudes-and-free-spatial-shoulder.yml，从零单独计数，有限倾圈后同run释放非圆全域。
+- **R935 两条实际可积高度**：[H10真实44+2=46](notes/2026-11-30-r935-two-integrable-axis-height-changes-on-the-retimed-waist.md)，1451540982678ns、0全门，单轴有限下界不排一般三维。

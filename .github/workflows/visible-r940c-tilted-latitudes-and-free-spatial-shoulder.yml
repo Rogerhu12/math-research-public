@@ -1,0 +1,44 @@
+name: R940C independent tilted latitude branch with whole spatial release
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_budgeted_plane_tilts_and_actual_spatial_meridian_integrals.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940c_independent_tilted_sleeve_and_noncircular_whole_spatial_release.py'
+      - '.github/workflows/visible-r940c-tilted-latitudes-and-free-spatial-shoulder.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Measure the tilted C shoulders and solve the noncircular global spatial fields
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940c_independent_tilted_sleeve_and_noncircular_whole_spatial_release.py "$RUNNER_TEMP/r940c-independent-tilt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940c-independent-tilt-and-full-spatial-C-material-state
+          path: ${{ runner.temp }}/r940c-independent-tilt
+          if-no-files-found: warn
+          retention-days: 7
