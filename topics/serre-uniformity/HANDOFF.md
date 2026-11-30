@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：1a88f9bd1670bfe93c6194b81bfd1ca736e06452**（2026-11-30 22:46:55 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：c2acc8fdf06d8d010c13d5248b62846d6bf41957**（2026-11-30 22:48:47 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，22:35复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108243180字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
@@ -16,7 +16,7 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
-[R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。无#N限制；所有必要界仍可能相容，不把β非零或两strict类当排原Z。
+[R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。同一唯一有理p原像的±分量标签亦至少≫p^(2/5)，零标签总质量≪p^(1/3)。无#N限制；未排全部相容支。
 
 R1614原两Möbius非挠扭点二Kummer同γ，L=Q(√D_AD_F)由同Z奇赋值分歧。原p标记逐处运输PF；p定位非零恰s1/2，E=A^(D_A)在L的两字符张满p有限条件，p-relaxed=ordinary。s≥3保strict α，#N有界另保β；未给原F/K四提升或同模相反类。
 

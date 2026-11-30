@@ -18,7 +18,7 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
-[R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。无#N限制；所有必要界仍可能相容，不把β非零或两strict类当排原Z。
+[R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。同一唯一有理p原像的±分量标签亦至少≫p^(2/5)，零标签总质量≪p^(1/3)。无#N限制；未排全部相容支。
 
 [R1614](results/R1614-original-Mobius-twist-points-and-complete-local-Selmer-conditions.md)原二根标记的唯一Möbius变换给两个真实非挠扭点，二Kummer同为γ；L=Q(√(D_AD_F))由原Z奇赋值分歧。原F[p]逐处运输P_F的p类，负split位实际Tate参数赋值3pm使该类零。p处两点深s/2，定位非零恰s=1、2；此时E=A^(D_A)在L的两相反字符张满全部p有限条件，p-relaxed=ordinary。s≥3保非零strict α，#N有界另保β；无同模反向奇异类/strict上界，尚不排原Z。
 
