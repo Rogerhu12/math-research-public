@@ -329,3 +329,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：真实 proper 极化的精确 p² 与同一 Heegner 点指数（2026-11-30）
 
 在两个实际 tame 层的 proper 整格上，new kernel 到 old quotient 的映射额外贡献一次 λ0，单个特征格的全部根差贡献 p−2 次，因此限制极化均精确为 p² 乘完美配对。真实 137 全 Gauss twisting 对应的 D†D 是物理单位，并保持 p 处路径数据。Nekovář Theorem 3.2 的偶层应用通过 7 处排除相应 CM 诱导，确定共同负号点空间的一维有理结构；其有限指数不用于整比较。随后两套原 GZ 与完整 Waldspurger 因子给 vλ(b_t)=vλ(P_t(L))=vλ(H_L(x_t))。首位周期非零因此等价于这个实际 Heegner 点的指数恰为一次 λ，但首位的数值尚未确定。 [完整证明](results/R1082-exact-proper-polarization-and-common-heegner-index-at-p3.md)。
+
+### R1082：研究素数整除真实新层级时的有限两位 Heegner 约束（2026-11-30）
+
+对原 proper Tate 商逐处构造 cartesian、自对偶的真实 finite 局部条件；辅助 ℓ 同时满足深矩阵条件并让所有 2、137、p 位在实际 p^h 环类层全裂。完整 prime-to-p 迹的因子 cℓ 保证范数及减模关系准确，先除真实 p^h 再降 λ^j 的有限—奇异两读由 Frobenius 特征多项式精确相差 −ℓFℓ⁻¹ 单位。Howard 的有限 1、2、3 层归纳因此适用。若原 E137 的 usual p-Sha 无限，至少三个正号 strict 类与一个真实负号本原类迫使 stub 杀掉原 y mod λ²；连已付共同点指数，全部真正 p³ 周期首位及原完整反向尖点 B(L) 必为零。仍需证明独立非零，不能把必要消失当作主定理。 [完整证明](results/R1082-finite-two-digit-heegner-bound-at-the-wild-level-prime.md)。
