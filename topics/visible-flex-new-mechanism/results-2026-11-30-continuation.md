@@ -433,3 +433,7 @@ B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，�
 ### R938收敛半幂硬端与完整左弦矛盾
 
 [收敛半幂硬端排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)：完整右肩的收敛√x高度展开被Darboux最低项锁成旋转领；旧负K整圈唯一性及已刊仿射环直纹延拓锁全中带。真左硬材料对的弦长超过1.25，故该精确类不能闭合。仅限收敛半幂或正宽理想旋转领，不排一般C²/非解析尾，也未给1e−6定量界。733原领源不派；改用真实弯折硬端和新的完整参考g。
+
+### R935半径零向的实际高度与角势
+
+同一[半径二jet论文§5](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)新增真正的全环重建：把已选高度/角向共框分别投影到两真端迹的单值高度及绕1角势，容量常数为(<γ,dw>−J)/C，并实际移动外帽。未混合实体的三Gram相对谱误差由统一一阶场误差ρ给出2ρ+ρ²；积分小不冒全域sup，插值/端窗后的实体须另测。

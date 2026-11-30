@@ -69,3 +69,24 @@ For the frozen six-fifths central metric, the physical source defines $D(s)=R_0+
 For a candidate $r$, evaluate $H$ in a $g$-orthonormal frame on the actual material band. Choose a trial $k$-unit angular covector $q$ and form $S=(H-qq^T/r)/\sqrt d$ in this frame. At a valid point its two principal values have product $K_g$ and lie in $[-1/\tau,1/\tau]$. Project them to that set using the existing bounded principal-pair minimization, allowing both signs and both orderings. If $|K_g|>1/\tau^2$ the set is empty. Multiplying the projected matrix by $\sqrt d$ and restoring $qq^T/r$ yields a target for the Hessian of one scalar radius. Selection of $q$ is part of the fit. A finite angular search over covectors can generate targets. Such a search can miss a feasible direction, especially at coincident eigenvalues.
 
 A common periodic scalar correction with two radial derivatives clamped at both hard ports can fit these tensors on the full band. Its columns are the covariant Hessians of the actual scalar basis functions, including the original Christoffel terms. Recompute $r$, $dr$, $H$, $d$, the null lines and the two primitive residuals after a finite step. Choosing independent two-jets at isolated points does not give the Hessian of an integrable radius. The full physical test still reconstructs a single spatial band, places the actual static caps and measures every Gram and all body constraints on that new entity.
+
+## 5. Projecting the selected directions directly onto one spatial annulus
+
+Fix a positive radius and choose a continuous oriented direction $U$, or a separated finite approximation to one. With the coframe $\alpha,\beta$ of Section 2 the target satisfies $\alpha^2+r^2\beta^2=k$ at each sampled or continuous point. One can produce true potential fields even when the selected directions fail a closure test. For height minimize
+$$
+\int r^{-1}|dz-\alpha|_k^2\,dA_k
+$$
+over periodic functions with the two actual height traces and a free upper additive constant. Independently minimize $\int r|d\theta-\beta|_k^2\,dA_k$ over degree-one angular lifts with the true two angular traces and a free upper constant. Restrict that angular constant when its physical rotation about the chosen axis cannot be continued by the specified exterior motion.
+
+For either weight, let $w$ be its homogeneous capacitary solution with boundary values $0,1$, and let $u_0$ be its unforced harmonic solution with the prescribed unshifted traces. Put $C=\langle dw,dw\rangle$, $J=\langle du_0,dw\rangle$ in the corresponding weighted inner product. For prescribed covector $\gamma=\alpha$ or $\beta$, the correction with zero boundary values solves the weak Dirichlet equation $\langle dv,d\varphi\rangle=\langle\gamma,d\varphi\rangle$ for every zero-boundary test function. Since $\langle dv,dw\rangle=0$, the optimal upper constant is
+$$
+c=\frac{\langle\gamma,dw\rangle-J}{C}.
+$$
+Both equations use the same original stiffness matrices as their corresponding unforced equations. This projects the algebraically chosen height direction and its oriented perpendicular onto gradients. In the angular equation the degree-one lift is already present in $u_0$. A continuous integrated height has zero angular period, and this integrated angle has one full turn. The attained errors, including both periods of the input forms, determine how closely the resulting frame realizes the selected directions. The actual outer cap displacement must still be applied to the physical object.
+
+For the unblended reconstructed annulus, let $E$ have rows $dz-\alpha$ and $r(d\theta-\beta)$. Its true metric is $g_{\rm new}=dr^2+dz^2+r^2d\theta^2$. At every point put $\rho=\|E g^{-1/2}\|_{\rm op}$ in an arbitrary fixed coordinate frame. The matrix $T$ with rows $\alpha,r\beta$ satisfies $T^TT=k\preceq g$, so direct expansion yields
+$$
+\left\|g^{-1/2}(g_{\rm new}-g)g^{-1/2}\right\|_{\rm op}
+\le 2\rho+\rho^2.
+$$
+This supplies all three relative Gram entries from one uniform estimate, without differentiating the selected null branch. The complete clamped physical reconstruction is measured separately wherever its numerical interpolation or a collar window changes the immersion. Weighted integral misfit can be small while its supremum is large.
