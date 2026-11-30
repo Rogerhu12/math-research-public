@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 b17eef43d81c85f256edadbafdc6c618c227a76c；私库 f4dc0bcf43eb931e7bd34811012ef76ca70d02ae；2026-11-30 02:25:03 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 a4f6c38977c3429a2ebbb677017f4cd9dcd6ff61；私库 14e10eeb335268d67f51bc1dfcab76649406cd34；2026-11-30 02:28:32 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 02:25:02 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 02:28:31 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -27,7 +27,7 @@ API读取（非pull）：公开 b17eef43d81c85f256edadbafdc6c618c227a76c；私�
 ### R1081：固定CM−7
 固定E78400v1 rank2、B=X₀(49)^5 rank0、16中心及√2F/norm-circle全部保。BH用真实s_rat；坏全Sha迫原Θ∈I³，尚缺原S₂非零。
 [完整Fay三角](results/R1081-complete-fay-triangle-and-mixed-boundary.md)付A*=−192A8≠0、C₁=C₁⁄₈=q(q+1)A*/8、144角/不本原层/第三边。[全混合补偿](results/R1081-complete-mixed-compensation-and-fourier-dual-fay.md)给bad下实际两平移norm-log混合和为明确单位；第二三角是Fourier对偶，碰极恢复A*/8，未给独立零。
-[split定四元父点](results/R1081-split-definite-two-five-parent-and-full-euler-factor.md)已根核：level9800新母π、真2/5/7框、q真邻边与全部2-Euler；bad仅给Θ²和首矩valuation≥b/2，非Θ同阶。[固定E57单3邻](results/R1081-fixed-e57-single-three-neighbour-and-integral-square.md)已根核：显式2下降付两独立点，A=E0^-19秩一，原3四角仅余二次。bad给Θ²∈I⁶，首两项v≥b/2、2b/5；不能从整平方擅自开根。新K19导3单点非挠/四次角及真同q范数正在冻结，尚未接到原二次邻packet。
+[split定四元父点](results/R1081-split-definite-two-five-parent-and-full-euler-factor.md)已根核：level9800新母π、真2/5/7框、q真邻边与全部2-Euler；bad仅给Θ²和首矩valuation≥b/2，非Θ同阶。[固定E57单3邻](results/R1081-fixed-e57-single-three-neighbour-and-integral-square.md)已根核：显式2下降付两独立点，A=E0^-19秩一，原3四角仅余二次。bad给Θ²∈I⁶，首两项v≥b/2、2b/5；不能从整平方擅自开根。[K19实际Heegner四邻](results/R1081-e57-actual-heegner-tetrad-and-complete-split-trace.md)已根核：19形式群强制非零19点e≥360，所有H_c挠被20杀；导3仅四次两分量活且两横向独立，同q全norm为(a_q∓2)单位×固定点。仍未接到K−7原二次邻packet。
 
 ### R1082：完整移动头与算术全图
 固定13头、移动Pell头、惰导子扩展已付全FL=0/全R及真正四项norm。Iwaniec密度不能添加任意非阿贝尔筛。

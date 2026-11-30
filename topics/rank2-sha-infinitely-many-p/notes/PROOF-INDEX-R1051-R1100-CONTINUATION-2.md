@@ -515,3 +515,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：固定E0^57的rank≥2、单3邻及整平方桥已证明**：159201bi1两点用dual-isogeny的−3/−19/−7平方类证独立；CLTZ付A=E0^-19秩一。真实C4导3全四角中0/1/3对所有even-q字符中央值零，单邻只余E57二次分量。原usual s_rat与真split-q全norm给bad⇒Θ²∈I⁶，首两系数v≥b/2、2b/5。尚未证明原系数非零；K19真Heegner母源与K−7原Euler源不可混同。 [完整证明](../results/R1081-fixed-e57-single-three-neighbour-and-integral-square.md)。
+
+
+**R1081：K19实际非挠四邻及全split-q横迹已证明**：X₀49自身的导3点j正常闭包含19分歧；19好超奇异点赋值1/360排19挠，prime-to-19挠域不分歧，故点非挠；各H_c挠统一被20杀。真C4中常数/二次分量零，两个原四次分量非零、两异划分给独立2(Y±σY)。在E57原q射线，全q−1横枝norm=(a_q∓2)×固定横向，完整pᵇ商不除kernel。原CM Euler系数非零仍须真实跨源对应。 [完整证明](../results/R1081-e57-actual-heegner-tetrad-and-complete-split-trace.md)。
