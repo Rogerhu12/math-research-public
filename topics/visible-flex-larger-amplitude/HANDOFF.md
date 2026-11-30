@@ -97,7 +97,6 @@ root于2026-11-30T13:29:52.263423+00:00在公共Actions临时partial sparse clon
 - **R1176。** 一次固定有限三腰最大深.12015，真实全角∫K⁺及∫K⁻各>1.83；两整帽三Gram与比较整壳reach≥.94/D<9.17/握与held>2.05/δE同付。另两整二维接帽侧虽exact却κ>10，不把其场混入比较管；完整六jet源同刊，余全侧/全肩继续。
 
 - **R1178。** 同R1176有限g，真积分放开上帽平移；同一整闭场的完整负Y侧（全高/横宽2.08）与两整非刚帽及两开重叠三Gram全exact。该场全reach≥.935、D<9.17、握>2、held>2.01、δE>0；正Y真站仍误差>.60，继续同场正侧/其余曲肩全角。
-<!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull b839bd867be9fa7b152d62f1dae7e4a308dd6774
 
 - **148完整新输入。** 实际R1165 order22/terms8/µ2e−5初六jet一次定义g，五图3D订正、真开握、真实+1轴终增量t²钟。旧18+9+9/207相21网不减；另测current front/prebend三Gram/II，上pole到全初PL求距，E3独立。D9.90/.990仅设计未冒连续证书；全源参/request/closure在148 complete-delivery，待原run身份自然返回。
 
@@ -110,3 +109,4 @@ root于2026-11-30T13:29:52.263423+00:00在公共Actions临时partial sparse clon
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull cb613724b7b2bc8ef6f3b433f57a656b1c2f7d88
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 48c44c7ff1f040849583fbf3cdcdc7c7b8c57c4c
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 8186676473c62bd852bad0c6e5073f2d1af9dd69
+<!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull 62569d545c9e23144f87ab6ae0b3081bf13df98e
