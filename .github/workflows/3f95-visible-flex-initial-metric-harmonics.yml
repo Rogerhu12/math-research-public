@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 75
     env:
       OPENBLAS_NUM_THREADS: "1"
+      OPENBLAS_CORETYPE: Haswell
+      NPY_DISABLE_CPU_FEATURES: "AVX512F,AVX512CD,AVX512_KNL,AVX512_KNM,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL,AVX512_SPR"
       OMP_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
       NUMEXPR_NUM_THREADS: "1"
@@ -32,7 +34,7 @@ jobs:
           git diff --exit-code e7e2f7934b96f869cc47fa309ad0fe77d7a139dd HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 6af8507bf4077a6e80ae4ab51af053fbc9c1cf07 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive de965bd95f3edf0eb2d768db1f6c5b5f9f7404b2 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -66,6 +68,8 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
+          grep -m1 -E "^flags.* avx2( |$)" /proc/cpuinfo >/dev/null
+          python -u "$S/3f95_strong_complete_initial_metric_rank.py" --fixture
           python -m py_compile "$S/3f95_strong_fixed_prefix_pair.py" "$S/3f95_strong_complete_initial_metric_rank.py"
           python -c "import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__); numpy.show_runtime()"
       - name: Reconstruct the same seven physical input files once
