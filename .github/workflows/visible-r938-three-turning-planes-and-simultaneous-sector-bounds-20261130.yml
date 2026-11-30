@@ -1,0 +1,51 @@
+name: R938 three-plane end closure and simultaneous sector constraints
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-three-turning-planes-and-simultaneous-sector-bounds-20261130.json'
+      - '.github/workflows/visible-r938-three-turning-planes-and-simultaneous-sector-bounds-20261130.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sector:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r938_verified_spatial_three_plane_root_and_transverse_length_budget.py
+            /topics/visible-flex-new-mechanism/computations/request-r938-three-turning-planes-and-simultaneous-sector-bounds-20261130.json
+            /.github/workflows/visible-r938-three-turning-planes-and-simultaneous-sector-bounds-20261130.yml
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the finite displacement root and fixed-material transverse budget
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          for path,digest in json.loads(Path('topics/visible-flex-new-mechanism/computations/request-r938-three-turning-planes-and-simultaneous-sector-bounds-20261130.json').read_bytes())['source_sha256'].items():
+              assert hashlib.sha256(Path(path).read_bytes()).hexdigest()==digest,path
+          PY
+          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python topics/visible-flex-new-mechanism/scripts/r938_verified_spatial_three_plane_root_and_transverse_length_budget.py
+      - name: Preserve every tried physical root and interval test
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r938-three-plane-spatial-root-${{ github.run_id }}
+          path: three-plane-results/
+          if-no-files-found: warn
+          retention-days: 30
