@@ -21,15 +21,11 @@ COEF="4465d6609e10d66ef1934dbfe9658969fa2c43d2ceb707fb4945609913773ea0"
 CAP=8.61
 
 
-def grid(family,meta,base_x):
+def physical_grid(family,meta,base_x,t,u):
     ports=family.at(meta["cut"],0)
     if ports.payload_sha!=source.EXPECTED:raise ValueError("Different genuine R358 donor")
     mid=source.MID;lm=source.left(ports,mid)
     d=source.Design(meta["design"],tuple(float(lm[0,0,:,j].mean()) for j in (0,2)))
-    t=np.unique(np.r_[np.linspace(57/64,1,113),np.arange(16092,16160.5,.5)/16384,
-                      np.linspace(15/16,1,101),.9841494252873563,1.])
-    u=np.unique(np.r_[0.,np.pi/3,(np.arange(513)+.5)*np.pi/(3*513),.193158978526112,
-                      np.linspace(.175,.210,57)])
     target=source.metric(ports,t,source.physical(lm,None,t,mid,d),d)
     native=source.physical(source.left(ports,u),None,t,u,d)
     md=meta["modal"]
@@ -42,6 +38,25 @@ def grid(family,meta,base_x):
     m["base"]=fixed.physical(m,base_x)
     quad.set_space([m],SPACE,d[3])
     return m
+
+
+def grid(family,meta,base_x):
+    t=np.unique(np.r_[np.linspace(57/64,1,113),np.arange(16092,16160.5,.5)/16384,
+                      np.linspace(15/16,1,101),.9841494252873563,1.])
+    u=np.unique(np.r_[0.,np.pi/3,(np.arange(513)+.5)*np.pi/(3*513),.193158978526112,
+                      np.linspace(.175,.210,57)])
+    return physical_grid(family,meta,base_x,t,u)
+
+
+def latitude_grid(family,meta,base_x,history):
+    # These 22 material rows were probed in the original all-angle certificate.
+    # An additional uniform mesh does not change the 181-angle reference metric.
+    historical=["0x1.54db2d840886cp-1","0x1.5832a0c6f83b7p-1","0x1.58f6728b76e9bp-1","0x1.58fcea8e0aaffp-1","0x1.5f4e1dd7a0096p-1","0x1.5ca47fc6c00a8p-2","0x1.c0cb7b7eeedb6p-1","0x1.5ccf74f518854p-1","0x1.2b0f6c35aa7c5p-1","0x1.6869a6077c5cfp-2","0x1.437aec476fc08p-1","0x1.64499494dbb54p-2","0x1.e724521651ab6p-1","0x1.e058227680636p-1","0x1.e104c4e4f9993p-1","0x1.e2937e2ec0e18p-1","0x1.e000000000000p-1","0x1.e400000000000p-1","0x1.e800000000000p-1","0x1.f000000000000p-1","0x1.f800000000000p-1","0x1.0000000000000p+0"]
+    marked=[z["gram_at"][0] for v in (history[0],history[-1])
+            for z in v["observations"]+v["tail_observations"]]
+    t=np.unique(np.r_[0.,1.,(np.arange(64)+.5)/64.,[float.fromhex(v) for v in historical],marked])
+    u=np.r_[0.,(np.arange(2048)+.5)*np.pi/(3*2048),np.pi/3]
+    return physical_grid(family,meta,base_x,t,u)
 
 
 def load_row(work,row):
@@ -173,7 +188,8 @@ def run(o):
     for m in models:m["base"]=fixed.physical(m,base_x)
     quad.set_space(models,SPACE,L)
     models+=tail.exterior_models(models)
-    guard=grid(fixed.family(o.manifest,None),meta,base_x)
+    family=fixed.family(o.manifest,None)
+    guard=grid(family,meta,base_x)
     recipe=control_recipe(o.guarded_recipe)
     if recipe is None:
         (name,x,obs,g),protected=repair(models,guard,o.replay,records)
@@ -196,7 +212,17 @@ def run(o):
             if any(row[k]!=saved[k] for k in ("coefficient","field","choice")):
                 raise ArithmeticError(("Recorded physical outcome differs",row["step"],row["field"],saved["field"]))
         identity(history[0],recipe["repair"])
-        for saved in recipe["controls"]:
+        more=[]
+        if o.append_recipe is not None:
+            if not o.append_sha or quad.digest(o.append_recipe)!=o.append_sha:
+                raise ValueError("The appended actual numerical lineage differs")
+            ext=json.loads(o.append_recipe.read_bytes())
+            if (ext["scheme"]!="ascending-subsequent-guarded-controls-v1" or ext["target"]!=tail.nested.TARGET or
+                ext["base"]!=BASE or ext["parent"]!=recipe["controls"][-1]["field"] or
+                ext["previous_recipe"]!=quad.digest(o.guarded_recipe) or not ext["controls"]):
+                raise ValueError("Different continuation problem or physical parent")
+            more=ext["controls"]
+        for saved in recipe["controls"]+more:
             if saved["parent"]!=history[-1]["field"] or saved["step"]!=len(history):
                 raise ValueError("Nonconsecutive recorded physical controls")
             jets=[fixed.physical(m,x) for m in models]
@@ -209,9 +235,27 @@ def run(o):
             row=save(len(history),x,history[-1]["field"],saved["choice"],alpha,obs,g)
             identity(row,saved)
             history.append(row)
-        source.emit("actual_four_guarded_controls_replayed",field=history[-1]["field"],coefficient=history[-1]["coefficient"],
+        source.emit("actual_four_guarded_controls_replayed",field=history[4]["field"],coefficient=history[4]["coefficient"],
                     repair=history[0]["field"],recipe=quad.digest(o.guarded_recipe),original_cone_exchanges=0)
+        if more:
+            source.emit("additional_guarded_controls_replayed",count=len(more),field=history[-1]["field"],
+                        coefficient=history[-1]["coefficient"],recipe=quad.digest(o.append_recipe),original_cone_exchanges=0)
     replayed=len(history)-1
+    latitude=None
+    if o.latitude_cone:
+        lowrank=fixed.load("3f95_r262_ascending_guarded_latitude_cone")
+        source.emit("additional_latitude_displacement_fixture",**lowrank.fixture())
+        if recipe is None:raise ValueError("The complete repaired true parent is required")
+        root,_=load_row(o.replay,records[3]);full,_=load_row(o.replay,records[-1])
+        first,_=load_row(o.out,history[0])
+        relief=first-full
+        if source.digest(full)==source.digest(root) or not np.any(relief):
+            raise ArithmeticError("Missing original localized physical repair")
+        latitude=latitude_grid(family,meta,base_x,history)
+        dense=fixed.observation(latitude,fixed.physical(latitude,x))
+        source.emit("actual_initial_dense_latitudes",target=tail.nested.TARGET,base=BASE,field=history[-1]["field"],
+                    observation=dense,shape=[len(latitude["t"]),len(latitude["u"])])
+        history[-1]["dense_latitudes"]=dense
     for step in range(1+replayed,1+replayed+o.steps):
         old=obs
         jets=[fixed.physical(m,x) for m in models]
@@ -219,13 +263,32 @@ def run(o):
         windows,info=tail.compact.interior_supports(fixed,models,jets,old,SPACE[0],end=1)
         if not windows:break
         choices=[]
-        for label,d in tail.candidate_directions(models,jets,old,windows,priced=True,material_cone=True,
-                                                  guard_jet_pairs=[(guard,guard_jets,CAP)]):
-            trial=guarded_trial(models,x,jets,old,guard,guard_jets,d)
-            if trial:choices.append((*trial,label))
+        if latitude is not None:
+            label="latitude16-affine"
+            chosen=list(tail.candidate_directions(models,jets,old,windows,selected="overlay-16-rms22"))
+            if len(chosen)!=1:raise ArithmeticError("The registered full sixteen-mode RMS seed is missing")
+            dense_jets=fixed.physical(latitude,x)
+            all_models=models+[latitude];all_jets=jets+[dense_jets];all_old=old+[dense]
+            direction,record=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,all_old,guard,guard_jets,
+                                             CAP,chosen[0][1],controls(),relief)
+            source.emit("actual_independent_latitude_displacement",field=history[-1]["field"],**record)
+            if direction is not None:
+                trial=guarded_trial(all_models,x,all_jets,all_old,guard,guard_jets,direction)
+                if trial:choices.append((*trial,label))
+        else:
+            for label,d in tail.candidate_directions(models,jets,old,windows,priced=True,material_cone=True,
+                                                      guard_jet_pairs=[(guard,guard_jets,CAP)]):
+                trial=guarded_trial(models,x,jets,old,guard,guard_jets,d)
+                if trial:choices.append((*trial,label))
         if not choices:break
         _,alpha,x,obs,g,label=min(choices,key=lambda c:c[0])
-        history.append(save(step,x,history[-1]["field"],label,alpha,obs,g))
+        if latitude is not None:
+            dense=obs[-1];obs=obs[:-1]
+        row=save(step,x,history[-1]["field"],label,alpha,obs,g)
+        if latitude is not None:
+            row["dense_latitudes"]=dense
+            source.emit("actual_selected_dense_latitudes",field=row["field"],coefficient=row["coefficient"],observation=dense)
+        history.append(row)
     result=dict(base=BASE,base_path=str(base_path.resolve()),replayed_parent=RELEASED,
                 protected_parent=PARENT,protected_observations=protected,accepted=len(history)-1,history=history,
                 source=quad.digest(Path(__file__)),dense_guard_shape=[len(guard["t"]),len(guard["u"])],
@@ -239,5 +302,8 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("manifest","warm","report","replay","out"):p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--guarded-recipe",type=Path)
+    p.add_argument("--append-recipe",type=Path)
+    p.add_argument("--append-sha")
+    p.add_argument("--latitude-cone",action="store_true")
     p.add_argument("--steps",type=int,default=4)
     run(p.parse_args())
