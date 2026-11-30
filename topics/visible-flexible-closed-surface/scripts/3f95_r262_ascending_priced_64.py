@@ -17,7 +17,9 @@ PARENT="c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d"
 COEF="3d2731f7418ef866c1a3429dcd56e4c3b8da7c49bea1af7037ab2f997a865587"
 
 
-def directions(models,jets,observations,windows):
+def directions(models,jets,observations,windows,selected=None):
+    if selected is not None:
+        raise ValueError("This independent bounded-price search starts from the actual 32-span parent")
     spans,modes=base.SPACE
     channels=3*modes+2
     rows=np.unique(np.concatenate([base.compact.support_rows(fixed,spans,a,b) for a,b in windows]))
@@ -53,6 +55,11 @@ def run(o):
     if ((last["field"],last["coefficient"])!=(PARENT,COEF) or start["selected_control_replay"]["verified_steps"]!=12
             or quad.digest(o.report.parent/last["path"])!=PARENT):
         raise ValueError("The actual twelve-step c4b3 position has not been restored")
+    if quad.digest(Path(base.__file__))!="3940ac0e92589f9800f21e92544cdf852379b73d451a8b98fa5392eca1ae3700":
+        raise ValueError("Different physical additive replay interface")
+    o.replay_recipe=None
+    if base.controls(o.replay_recipe,last)!=[]:
+        raise ValueError("The independent group must start from a literal zero increment")
     base.candidate_directions=directions
     base.run(o)
     p=o.out/"additive-receipt.json"
