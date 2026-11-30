@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **唯一新数学目标登记／准确t0全十五原源与固定七源普通投影** — [完整输入](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-input.md)；[完整源码](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542.py)。808行source、324行input全文静核，0预执行。完整真乘法/D/T1及P/N/mean先形成，固定七源带全十五标签，唯一S^deg(g)目标；成功必须清全QQ(x)分母及回所有RAW来源，仅剥已付c并保未知x纤维。内120秒/1GiB/外135，当前不预报结果。
+
 - **完整原普通排除／三邻u0准确分歧的整个η双头零面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md)：以真实三邻共同三次支持完整作用两个同点四重极式，保六行十五子式和无穷远。全E8各特征零根由完整模3/零剩余三阶论证覆盖，整八维固定有理伴随给普通原1；因此仅准确分歧上两η头共同生成1，未支付任何单头或排空全分歧。
 
 - **完整原普通单位／3+2准确t0的B、半权头与N2–Bfirst两向替换** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md)：未取零商的原P差给B显示逆；整个1−2v闭面保真实mean和式，经两条恒等式返640。原B第一jet给QB逆，完整N2保T1平方与正确E0误差，和2vZ²B−QB CN互相普通返回。单位仅限t0，未闭全部七源。
