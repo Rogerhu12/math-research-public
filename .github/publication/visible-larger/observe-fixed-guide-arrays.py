@@ -7,8 +7,8 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-job=141605692797
-out={"schema":"completed-original-administration-publication67-log-v1","publication_run":46345178249,"publication_job":job,"control":"3a32cf13ca871935ffb1aaf842162abeeda73aa3"}
+job=141606993226
+out={"schema":"completed-original-administration-publication67-log-v1","publication_run":46345588484,"publication_job":job,"control":"5c1c09a7aabe02b7f39ef0ea2020be89aa1139a6"}
 with tempfile.TemporaryFile() as buf:
     done=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
     buf.seek(0,2); n=buf.tell(); buf.seek(0)
