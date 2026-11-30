@@ -124,6 +124,19 @@ def main():
 }
 if(cfg.initialCheckpoint){"""
         code=original.once(code,"if(cfg.initialCheckpoint){",same_grid)
+        literal="""const closeMicro=last&&!process.env.M3_MICRO_EXTENDED&&!process.env.M3_MICRO_SPECTRAL
+   &&last.jets.height.length===M&&req.height.length===M
+   &&Math.max(...req.height.map((v,j)=>Math.abs(v-last.jets.height[j])))<=1e-12*Math.max(1e-250,...last.jets.height.map(Math.abs));
+  if(closeMicro){
+   initial=last.states.map(row=>Float64Array.from(row));
+   const r4=zero.radius**4,old=Float64Array.from(initial[0].slice(0,M));let changed=0;
+   for(let j=0;j<M;j++){initial[0][j]=req.height[j]/r4;if(initial[0][j]!==old[j])changed++;}
+   trace({event:'literal_physical_field_new_exact_cut',changedCutHeightCoordinates:changed,interiorStagesUnchanged:initial.length-1});
+  }
+  if(last&&!closeMicro){"""
+        code=original.once(code,"if(last){",literal)
+        code=original.once(code,"if(initial&&cfg.correctInitialBoundary!==false){",
+                            "if(initial&&!closeMicro&&cfg.correctInitialBoundary!==false){")
     worker.write_text("import {scaledMicroTail} from './threefold_micro_scale.mjs';\n"+code)
     ext=SCRIPTS/"resume_n4_tail/native_extended"
     subprocess.run([sys.executable,ext/"prepare_recovered_native.py","--source-topic",chord,"--dest",native,
