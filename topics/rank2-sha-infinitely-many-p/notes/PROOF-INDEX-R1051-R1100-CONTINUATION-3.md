@@ -317,3 +317,7 @@
 ### R1082：三个真实尖点的 Teich 精度与中间 Igusa 根（2026-11-30）
 
 eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclotomic 差与中间唯一 stationary a 给完整常数、线性和二次旗矩。真实 unit-diamond 变化由全旧质量消掉。Kling 的逐 supersingular 交数和 Frob²/Igusa 顺序给远端 Ha^p、bad 下 Ha^(p+1)；bad 下原未中心化中间首格处处正则，并由 Q^{pn} 取得真实 tame 半权 3p/2、U_p=0 的 p 次根。尚未据此断定原全周期非零。 [完整证明](../results/R1082-physical-three-cusp-teich-and-igusa-root.md)。
+
+### R1082：中间尖点的 θ-cycle 与原残系统排权（2026-11-30）
+
+坏假设下真实中间根若非零，半权 θ-cycle 强迫其导数 filtration 为 p/2+3；整 Shimura 给固定 tame level 的 weight p+5 残系统。CM Clifford 比较保留全部 tame 角色，Gross 的全权普通局部定理排除 a_p≠0，再以 Katz 精确 filtration 2p+4 得矛盾。因此完整原中间常数、线性和二次旗矩合项为零；其真实系数域使远端 Hasse 下界提高至 Ha^(p+2)。尚未证明原 CM 周期非零。 [完整证明](../results/R1082-middle-cusp-theta-cycle-and-actual-weight-exclusion.md)。
