@@ -1,6 +1,6 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "9736838776858334c4955874570de04780604515",
-  "workflow": "21faed12436d0004e9d5c287bb08d99c31f39bfb",
-  "purpose": "New full nonorthogonal phase Jacobian, physical adjoint, nonlinear inverse step and zero-initial trigonometric position interpolation; no ancestral physical replay"
+  "source": "711b8e64edc7a60749366ff8f982b561bf838814",
+  "workflow": "64e8880963db7a52451c49f725c5a9211603dfed",
+  "purpose": "New full odd/even Cartesian position, actual marked derivative and six directed whole-domain jet radii fixture; no ancestral reconstruction"
 }
