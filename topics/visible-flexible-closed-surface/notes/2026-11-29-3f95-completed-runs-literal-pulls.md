@@ -217,3 +217,15 @@ root 已直接读取完整实际终局日志。两库 literal pull --rebase 均�
 - 2026-11-30T02:13:45.5224831Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
 
 最新 root 已直接核读的实际双 pull：2026-11-30 02:12:56 UTC，公开20785f22099284283594c5e57670aa171d1ef177；02:13:45 UTC，私有db989e60be219cf9b5e8a19962f2a1c650b479e9。root 另读该精确私有HEAD的QUEUE.md，课题仍为Astra-visible-flex-3f95e8ce-20261129进行中。下一实际双pull最迟03:12 UTC。
+
+## rule run46343264023 / job141599614321
+
+root 直接读取成功完整作业。两库实际部分稀疏克隆后分别 literal git pull --rebase；三份README的git diff均无变化，下面三规则blob与原基线一致。日志直接读取了实际私有HEAD的QUEUE行，本题仍为本会话进行中。
+
+- 2026-11-30T02:50:02.0479616Z e732a6b7f3a23d80a209f8414063a334ff1abc7a
+- 2026-11-30T02:50:02.0480155Z 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- 2026-11-30T02:50:02.0480577Z e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T02:50:29.1893371Z b010d167b7fbd8d5e85a9ec806e4cc36950e642c
+- 2026-11-30T02:50:29.1893928Z 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+
+下一实际双pull最迟2026-11-30 03:50 UTC；后续更早已读成功pull可更新期限。
