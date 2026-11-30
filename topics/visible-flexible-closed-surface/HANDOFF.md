@@ -54,7 +54,7 @@ strong管短臂/时空/自由盘，recovery管升冠真XYZ及角图，short管�
 
 当前轻浅部分/稀疏clone为/tmp/visible-3f95-clones/{public,private}；持久小checkpoint在/workspace/scratch/3f95e8cefdcd。/tmp曾重置，旧5e59aa00未push未冒成功；已在R386重施。原R262恢复24块/18552跨度已完成且G6规范数值SHA9e52284f逐字匹配，低RAM真场及三STL继续恢复。原R342曾生成不等于当前文件仍存在。
 
-最新根直接读的双partial/sparse clone+literal pull：**09:36:53 UTC public5f8ac9a1dd2d1a1a209cd2d317a76d465273220d，privateaf1a4609c576941329cb2bb0cabc30a50dae29f9**，推送前/非快进后的两仓真rebase。三README当前已读blob不变，精确私QUEUE本题不变。下次最迟**10:36 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
+最新根直接读的双partial/sparse clone+literal pull：**09:37:10 UTC publicd7ba061c22cd5952ae1cd0a63c4a5ef0c14536f2，privatec4145b246f62805968e7f4f390416c284ad47a96**，推送前/非快进后的两仓真rebase。三README当前已读blob不变，精确私QUEUE本题不变。下次最迟**10:37 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异；先pull再推，非快进立刻pull --rebase再推至成功。令牌只瞬时命令。H<10KB、md<100KB、topic<200MB，不写根LOG；§15可再生数组/mesh/完整证/Actions输出不入Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存回执已7ac1c25c删除。新代理遵§16。继续实际任务。
 
