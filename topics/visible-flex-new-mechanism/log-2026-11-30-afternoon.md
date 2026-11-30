@@ -151,3 +151,9 @@ B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，�
 源bda09d61/285ae1f7，公开visible-r940b-select-new-radial-material-on-the-retained-physical-world.yml；三SPD控制矩阵、上谱分离与下谱平方切面均基于同一实际空间场。有限角均值不授精确轴对称度量。
 
 C[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)从真实位置导出2×2形算子，θ″只在第一对角仿射；两Schur补交所有角区间，含|c|=k及θ″系数零支。准确度量预算约束θ′，同一真中心积回；改基后非圆场全六迹须重测，局部曲率不代替实际τ=.1D的全域法球。独立1步note已真推91b0e955… /14:46:23 UTC，两轮README不变。
+
+## 2026-11-30 14:51:15 UTC｜真实分数幂平口及全部硬配对法球
+
+[右真平口分数幂接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)：完整负K环的Gauss图塌边degree给δ(h)²≥2A S5(h)/m，排仅精确C^{2,α>1/2}原硬端类，不排C²或1e−6近g。显式1/32宽C^{2,1/2}接片三Gram精确且取m=1等号；两旋向与自身/全真实静体/Enneper硬盘的双序和互补.4球已证。D>4候选不得借此授.1D；将真位置原函数及六迹接入实际715后继。
+
+证明blob d63e30db…，真实常数A=1−w∈(1.35,1.40)、d′=1−A S5；J的sqrt变量积分给稳定同位置原函数。图像Hess界、静侧R_i水平余量以及Enneper中心的完整分区同时给两序，不将局部/硬集结果转授未知两翼。原注册失败仍真实失败。上一B选择/双主曲率论文已真推80f2f02a… /14:49:16 UTC，1轮规则不变。
