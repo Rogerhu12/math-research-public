@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原恢复／三邻u0分歧三点位置后的一个邻值参数与共同尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-one-neighbor-parameter-and-full-original-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-one-neighbor-parameter-and-full-original-scale.md)：真实极式三系数与原三矩给ai ei p′(vi)=ξ及全误差；θ邻值差图上显示普通单位证书付J/L，再恢复全部vi、权和实际γi′。不可省的L²=Cphys J保同一个E*而非任意倍；vi−1/n/d/R整像与全部位置根/幂零保留。反向精确限三矩/邻值/E*接口，其余完整原P/H/mean仍须施加。0数学执行。
+
 - **完整原普通排除／全单位3+2整个曲率p0面闭合，p获原单位付款** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md)：3989一次全C43分解恰1次/42次各m1，两整域全部实际NUM/DEN、普通base、原重数与全积返回；完整59节点/10规则将原必要C43消掉，字面目标仅已付Kold。原恢复1=J*+KT与K²身份有限提升给整个p0普通1，再撤原κ/η/u尺度并取完整自由二次常数系数。保零头与幂零厚度，只闭p0；一般p非零3+2和其它分拆继续。
 
 - **完整纯原单位付款／三邻u0真实分歧面三阶行列式与线性位置头** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md)：完整P/H四五阶含误差配方，五极式满射右逆与真实中心核给删列单位det；精确因式付(x2r3−x3r2)²再付Jcusp，尺度恒等式付Kbar11(η+ω)−4Kbar12。保η0/所有原位置厚度，不外推任意候选两行；0数学执行。附3989全C43两域完整普通1实际metadata，等待原K²整合排除稿。

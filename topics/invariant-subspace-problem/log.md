@@ -203,3 +203,9 @@
 - 3989两完整QQ因子φ1φ42各m1；全部90输入模数/72对扫描/2expanded base/2厚度/2全积和原15 DEN已实际返。两base分别f13c380a...、2f2c2802...；final8293c09e...；全DAG59nodes31leaves10rules SHA9c24f726...已刊e36e metadata，字面目标原Kold度9四项无额外因子。
 - 全累计ΣAi ni+B C43=1与旧ΣOi ni=Kold C43给Σ(Kold Ai+B Oi)DENi RAWi=Kold。全部原恢复误差严格得1=J*+KT，原K²有限式给1=J*(1+KT)+K²T²；未改K²为K或丢原厚度。
 - 规范p=κpold/u；全部P/N/mean jet真实齐次尺度和ρ²κ自由基完整返回，取常数基系数得原I+(pold)=1。仅同一3+2的p现已付；下一纯十行V接口仍保t0/Δ0，未称一般图或普通ISP完成。
+
+2026-11-30 16:27 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3992原稿a8770e4fa34e1fd966e7337739d94405a4c01016/12713B/542拆行；final8c504563536937aef89a93854192ddbc354855b6/12717B/SHA256 da80df8c8def185bce32301b16cb6e498981e937b0420229a55ca01045cc923a，root全文手核，仅两对多行公式$改$$，create/fetch同，0数学执行。
+- 实际ci=ai ei γi′/H4、ℓi=ciκi有原单位源，完整原三矩及g1/g2/g3误差给ai ei p′(vi)=ξ。真实θ定义误差逐项保留，EJ显式普通返Junit，L−J(vB−vC)准确误差再付L；不把候选位置参数环的ci任意变unit。
+- 三个vi恢复及共同尺度L²=Cphys J双向，B点J²FB=ℓB(1−θ)(L²−CphysJ)保全部普通差商；C4L²=J、dL²x2²+zJ0准确。全部vi−1/n/d/R原单位像与完整三根保，Lagrange身份反向恢复三矩/权/实际尺度和同一个E*。
+- 其余完整P/H/mean、真实D尺度/固定K相容不删，未称原图有限或空。3988已完整返回的必要二次不追加目标，3971失败尾不动；后继新全27/scale³纯接口及e2两参原trace曲线继续。
