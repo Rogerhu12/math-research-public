@@ -311,3 +311,8 @@
 ## 2026-11-30 12:42 UTC — R397 complete fixed-metric six-packet descendant
 
 Registered the bare thick six-packet sphere and actual 8be two-step XYZ child with their own complete normal tubes, whole-image held bounds, fixed open H, volume noncongruence including reflections, and exact same 48-phase complete metric. Child continuous U<8.1624600e−6 is below bare achieved L>8.92110149e−6; child true point L>5.61196467e−6 records the missed finite-grid peak. Full mathematical notes and seven executable proof/mesh sources retained, no generated arrays or receipts. Archived prior handoff and continued actual42c Newton plus H-exterior support; task remains incomplete.
+
+
+## 2026-11-30 12:46 UTC — R398 two whole-domain refinements and real embedded meshes
+
+Registered exact original R395 complete g, actual16 coefficient87a31215 and64 coefficientfb668176. Their complete Gram upper bounds .00355545586 and .00314444613 are strictly below the respective actual parents; each changed physical family has its own full reach .370, held and fixed-H/Euclidean-noncongruence proof. Three16-stage ASCII STL each<3.63MB retain all four tiny true markers, with exact-integer mesh embedding proof; the actual ZIP has already been provided to the user. Corrected the outward bare lower bound to >.01725203818, as .01725203819 rounded inward. Continued same-g packet Newton and independent thick-waist physical refinements; final tolerance remains open.

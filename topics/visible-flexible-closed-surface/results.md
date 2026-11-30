@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R398：同一完整厚腰度量的两次真实精化及三个嵌入STL](results/R398-two-fixed-metric-thick-waist-refinements-and-embedded-STLs.md)（已证明）：原零场真L>.01725203818，16全U .00355545586；16真L>.00319736129，64全U .00314444613。两个真实后继各自全时reach≥.370、D<3.687930与完整held/H/含反射δE过门；16三实STL各<3.63MB且精确整数证嵌入。
+
 - [R397：六包厚闭球与同一完整度量的首个真实位置精化](results/R397-thick-six-packet-sphere-and-first-real-refinement.md)（已证明）：裸场真点L>8.92110149e−6，真8be后继全域U<8.1624600e−6且自己reach≥.107、D<1.060346368、held>.05376372415、真H与含反射δE>0；后继自身真点仍>5.61196467e−6，继续固定g求解。
 
 - [R396：三个同g真实倾盘后继和两族新厚刚壳](results/R396-three-tilted-descendants-and-two-thick-rigid-domes.md)（已证明）：全域严降c909→3170→39ec末.01934744；独立高顶/外刚壳各自新.1几何及同g严格链，外刚壳末0ce全域U .00128743，均未达容差。
