@@ -601,3 +601,7 @@
 ### R935：完整旧返回翼排除后，一个新的完整宽转肩材料
 
 [宽肩构造及固定三Gram](results/R935-a-complete-wide-circular-shoulder-with-a-small-flat-return.md)先以真实弧长.32完成整个转肩，R=.90、半径增量>.16；三个空间中心日程共享一个目标，两硬帽和静盘并集保留。完整三网/整壳求解随源参数启动。[旧第三材料的实际全可展排除](notes/2026-11-30-r935-complete-return-exclusion-and-new-broad-shoulder.md)记录46343228957所有有理比较成功；精确排除不冒有限1e−6定量界。
+
+### R937：当前28步的真实两带、任意登记内距与短段曲率
+
+[实际28步与两个严格有向违例](notes/2026-11-30-r937-twenty-eight-real-steps-and-two-strict-contact-bands.md)保留46343576372四实更新，记录原门下补偿导数、真实有理两点对及新同g空间后继。[任意二维登记的完整两端距离与法测地坐标](results/R937-boundary-normal-coordinates-and-two-ended-distance-tests.md)给内部路径必要界和精确全覆盖条件；[短有向球违例与曲率](results/R937-what-a-short-ordered-ball-violation-forces-between-its-endpoints.md)给真实短路径下的局部曲率结论及整段二jet积分空间行。两带修形、当前28诊断和原R894容量完整二维登记随源启动，有限FE和单一必要门均不冒连续解。
