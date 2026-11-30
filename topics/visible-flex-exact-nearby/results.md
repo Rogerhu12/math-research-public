@@ -310,3 +310,8 @@
 ### R216 — 真正外端分数阶Robin通量
 
 [完整证明](results/R216-fractional-physical-Robin-flux-on-the-actual-positive-branch.md)：在R195实际Z≤5.70e−10与原selected height上，以labelled Fourier背景/平方零Hilbert fibre重证完整非线性Hs值界；同physical端k=1,2,3有P_k≤−1.96‖Y‖²+2A_s‖Y‖≤A_s²/1.96。独立mean、真实非零残差及全部高度不删，可供不在R处消失的真实能量cutoff。
+
+
+### R213 — 原正帽三角导与连续全高尾
+
+[完整证明](results/R213-actual-third-angular-positive-cap-energy-and-continuous-high-body-spending.md)：原1347格全真实参数/源，三重physical cutoff与实际moving转换给15闭窗全∞H2.5。实际[19/8,11/4]高>12 body费<.000391060、[5/2,21/8]<.000247871；低模、两端与whole body仍另付。原log全读、20830B canonical及78项有理表核验通过。
