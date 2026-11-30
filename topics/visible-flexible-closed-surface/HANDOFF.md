@@ -18,8 +18,10 @@
 2. 完整Jacobian另支run46472265129/job142036985682实际3步到59f1c9d73ff7d701c77f96134842be6289a5cfa6093f5cc16b302cc10ed4c8c5，第三独立5.45486758e−6/K9.02178684。CG60各触上限、线性相对残差约.66… .70，未冒求解容差；3次更好全步因真实K略超9.025而缩至.7。完整源/SHA/位姿与拒绝原因见[耦合三步](notes/2026-11-30-3f95-root-coupled-metric-three-actual-steps.md)。
 3. **当前run46475625221/job142048870190继续原细四步末3cb25ab3。** workflow c93d60884a3182f65e1fbaed660e6837be912805，先精确重生6+4，再接完整Jacobian240迭代及新曲率峰约束，2请求步、三fit/第四独立；源码e5008e6c，定价35955626把LP目标留至9.0249，实际守卫仍9.025。6+4实际重生已success，重生后干净双pull/3规则核也success，现进真正CG240续解，未报新增接受。长作业在重生后另做干净双partial/sparse clone+literal pull与3规则读，不能因冻结源码工作树有改动跳过同步。
 
-4. **原69d完整g整Hess搜索run46480172186/job142065037934**：root源67b47d29（SHA8965bd030647b8101391691eb2a97ec3b2aaa682e4a527a14b46b5d5073e39fa），定价e202e3bc（SHA59cba2447dd779f82ee61d69c21c3604f9307b466f1ce24bf4dbe7862232b5d1），workflow fe4f1d45。原48六jet直接算Γ/K_g，不差分g；同6d71父初相定每材料σ，加入整协变高度Hess最小方向与sqrt(1−|dZ|²_g)接触仿射上界。3请求步、两fit/第三observer，已实际开始，未报接受。新目标max(Gram,固定scale×椭圆违约)可暂使Gram涨，逐项报告，不冒旧严格链。
-5. **独立初g实际run46481018029**：source eaa4904f（SHAacda28c48618a29284b1144e0232d62115e7fe645a4aa16fe34d38c13af34ec6），workflow0a2f101e。目标是R414/R416真实t=0诱导完整g，非69d平均；API56663882/核心32de42da真6jet。H外终态XYZ全自由，按该初相Γ/K/σ真改两反号翼，2请求步/第三独立网。固定原双端类已有[开矩形证](notes/2026-11-30-3f95-r262-initial-metric-opposite-elliptic-components.md)44368f67；本支不锁原末形。自身几何/准确收敛仍待，换g不计旧问题精化。
+4. **原69d完整g整Hess搜索run46480172186/job142065037934**：root源67b47d29，定价e202e3bc，workflow fe4f1d45。原48六jet直接算Γ/K_g，不差分g；同6d71父初相定每材料σ，加入整协变高度Hess最小方向与sqrt(1−|dZ|²_g)接触仿射上界。已3真接受末f0ea85fb161eca8a8ae51fd46a0e54fbc6fc7f5676d525e7a17043ad58f9f52b。第三独立Hess违约.228644→.215797；Gram6.07192→6.49883→6.32321→6.24316 ppm，末K8.99728。原g同点差≤2.23e−16。新目标max(Gram,固定scale×椭圆违约)可暂使Gram涨，逐项报告，不冒旧严格链。
+5. **独立初g**：首run46481018029于精确taper结访问失败、0接受。已换同数学场闭结接口2638b8bf（有理共同0…3阶、精确dyadic），root源153e3e26/workflow6923cdf2，新run46483136997/job142075527817已完成求解步、独立观察中，未报接受。目标是R414/R416真实t=0诱导完整g，非69d平均；闭结API2638b8bf/核心32de42da真6jet。H外终态XYZ全自由，按该初相Γ/K/σ真改两反号翼，2请求步/第三独立网。固定原双端类已有[开矩形证](notes/2026-11-30-3f95-r262-initial-metric-opposite-elliptic-components.md)44368f67；本支不锁原末形。自身几何/准确收敛仍待，换g不计旧问题精化。
+
+6. **同一原时间函数空间白化run46483588076/job142077112562**在跑，主源0d44c4e5、时间核d564f712、workflowaba1f192。完整半周期Gram m6条件约4.035e8；按其可逆坐标做CG并报正规残差，真实场幅用区间Taylor估计处理系数抵消，g/原三角函数空间/时间范围不变。3请求纯Gram下降步、两fit/第三独立；全部源SHA、真三步及失败明细见[完整记录](notes/2026-11-30-3f95-full-elliptic-height-and-initial-metric-search.md)。
 
 所有根后继均只锁真H，整个signed x/y/XYZ/常cos/sin时间槽开放。原全部taper/样条结在基底；横网含512新曲线单元中点。另有全握片平移hkT，H恒T、外界全二jet零；最终减T再按本父真实握心/−θcos t注册，壳相对H真实移动。实际C0门5e−4、K样门9.025，新增held真支撑门.05530。真实底点(0,.70960,−2h)的下界用**本场**两端握心，且须全终像在底支撑上方。新场全域证明不能借母体。
 
@@ -47,6 +49,6 @@ workspace=/workspace/scratch/3f95e8cefdcd；正常clones=/tmp/visible-3f95-clone
 
 恢复立即两仓literal pull --rebase并核3README差异；Git可用一律正常Git，每次推前实际pull，非FF立即rebase再推直到成功，不force。私本地重复QUEUE由正常rebase处理。当前API每目标SHA比较，409立刻重读合并再推，不能覆盖他人。workflow课题外改动仅为这几个真实同g求解及规则同步，记log。
 
-最新根直接读的双partial/sparse clone+literal pull：本地公14:43:53 UTC 6f1a634914c28a7a95ebcf71701ba380e190f2b9、私14:43:15 UTC ea22f56e73bdec12eef90c63759cd38bda31b997。**Actions16:46:01 UTC**公0a5e629499b309db609fdedbb1b2cf794fc8ec73、私0ac48330328d22ced164fead3543f47b97411f34；**17:20:55 UTC**公94b40c43cb40f8011d3997d68782f14f35ed7073、私7ef1fdf78bd1b6890e3bcb9393d19ebb8de72525。3规则均不变。新46475625221初始及重生后干净双pull/规则均success；46480172186双pull/规则success，准确HEAD待终录。18:05 API另核3blob不变，不冒literal pull。旧HEAD见前H与[正常账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)/[API账](notes/2026-11-30-3f95-api-fallback-read-heads.md)；至少每小时真pull读变更，不冒API同步。
+最新根直接读的实际双pull：宿主最后公14:43:53 UTC 6f1a634914c28a7a95ebcf71701ba380e190f2b9、私14:43:15 ea22f56e73bdec12eef90c63759cd38bda31b997。Actions **18:08:42 UTC** 公0a2f101e673d65414f9e156b63df29f0f815eef5、私32bb651109877a391fe36153fa737281ae187aee，3规则不变；18:04:03公fe4f1d4557dd9d05e149d7f91df33c9e7a302159/私21117db7e34338e589b17cc6de9d3a1f48d6434b同。46475625221重生后、46483136997及46483588076实际双pull/规则都success，准确HEAD待终录。旧HEAD存前H/拉取账；至少每小时真pull核差异，不冒API同步。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题612306433cb794ac70a51af85982b308e990c43a、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。变更只读差异立即照办。继续实际任务。
