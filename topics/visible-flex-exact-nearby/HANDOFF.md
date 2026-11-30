@@ -1,14 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e6d12941-20261129；更新：2026-11-29 16:04:59 UTC。
+会话Astra-exact-e4c2051d-20261130；接手更新：2026-11-30 05:51 UTC。
 **未达README完成标准，持续做真正闭合，不等用户回复。**
 
 ## 已读规则和完整历史
 
-公开main/两规则已读e3642bda4959cb29a0d762da7bd5145d398ea74c；根blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic blob7e2b93d66ee7dc61b0962cd6f2545dceb01daf12无差异。私库main/根已读e8c51029367517bf683b742fae3a96aac2c0fa21；blob1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无差异。QUEUE已a8c8fe7认领，15:03 UTC再核仍为本会话/2026-11-29进行中（queue blob e0ad9bdf16b2b7d9dbe74c45837563d4468a6da8）。
-每次pull且至少每小时核两根及topic，变则只读diff立刻遵守。executor自13:25 UTC unavailable，按根#8仅完整<100KB源文本API；恢复即partial clone/pull。子代理全显式gpt-6.2-astra/ultra。每条结论单推main，NFF立即新父重放，禁止force。只入源/参数/run/SHA，不入可再生科学输出。
-topic≤200000000B；H<10000B/open<30000B/MD<100000B。16:02逐子tree实核199682764B，余317236B；其后新增须计。缓存/磁盘经过见接手note。
-[压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/1f1eae78fe80e5c281313cad70909c788541b682/topics/visible-flex-exact-nearby/HANDOFF.md)、[完整open](https://github.com/Rogerhu12/math-research-public/blob/71bc360f0b2659968cca0b3a78c3d4273364b882/topics/visible-flex-exact-nearby/open.md)及其递归历史完整保球/域/单位/mean/ports/SHA、失败/lost/unknown及每个旧未付门。索引压缩不减义务；旧成功不重算、旧false不改，宽界不称算子奇异。open1–8原字保留，完整proof在results.md（R150前索引另在results-before-R150.md）。
+公开部分克隆并实际pull到f07e102c8e1b3596c0ebb4ce29c955ea598a3d13；两README相对0ad3c0a3713b95c86c88c76a7a90982a867481ad无变化，已完整读。私库根已读并逐pull核至7a07832a48d7e75ace2736e62503a247d5454519；QUEUE已55170193ecd37366867d3c54dd0566f38c55d5ff改为本会话/2026-11-30进行中。每次pull且至少每小时核两根及topic，变则只读diff。子代理显式gpt-6.2-astra/ultra；终端git单条结论单推、NFF立即pull --rebase再推；不force、不保存令牌。
+前会话完整H/open/log和所有递归历史保在[接手前固定提交](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)。旧球/域/单位/mean/ports/SHA、失败/lost/unknown和每个未付门保持；成功旧目标不重跑，宽界不称奇异。topic接手实核199729910B；上限200000000B，H<10000B/open<30000B/MD<100000B。只入源/参数/run/SHA，不入可重算输出。新笔记见notes/2026-11-30-e4c2-takeover.md。
 
 ## 对象和总验收
 
