@@ -96,6 +96,50 @@ def solve(grids,c,dirs,obs,mat,rhs,trust,emit,rounds=5):
     return original
 
 
+def mixed_fixture():
+    # An affine Cartesian patch whose two tangent columns and two displacement
+    # fields are independently prescribed. At the only material sample these
+    # are the derivatives of P(s,u)=sV+uU, not independently fitted metric entries.
+    V=np.array([1.14,.12,.13]);U=np.array([.08,1.17,.06])
+    dv=np.array([[-.21,.09,.31],[.04,-.11,.18]]).T
+    du=np.array([[.17,-.13,.08],[-.21,-.05,.17]]).T
+    metric=np.array([1.31,1.23])
+    class Patch:
+        name="nonorthogonal-parent-tangents"
+        t=np.array([.42]);u=np.array([.63]);g=metric[None,:]
+        fac={(1,0):(np.ones((1,1)),dv[None,:,:]),(0,1):(np.ones((1,1)),du[None,:,:])}
+        def vals(self,c,keys):
+            return {(1,0):V[None,None,:],(0,1):U[None,None,:]}
+    patch=OriginalGrid(Patch(),np.zeros((1,2)),1.)
+    dirs=np.eye(2)[None,:,:]
+    z=np.array([.41,-.23]);other=np.array([-.17,.22])
+    scales=(1.,.5,.125)
+    curve,rows=patch.priced(z[None,:],z,dirs,scales)
+    B=np.column_stack((V,U))/np.sqrt(metric)
+    def dB(v):return np.column_stack((dv@v,du@v))/np.sqrt(metric)
+    def blocks(v):
+        C=dB(v);aff=B.T@B-np.eye(2)+B.T@C+C.T@B
+        return aff+C.T@C,-aff
+    if len(rows)!=2:raise ArithmeticError("Expected both physical spectral branches")
+    worst=0.
+    for value,a in zip(curve,scales,strict=True):
+        pos,neg=blocks(a*z)
+        direct=np.linalg.eigvalsh(pos)
+        exact=max(np.linalg.eigvalsh(pos)[-1],np.linalg.eigvalsh(neg)[-1])
+        if max(abs(direct))>value+2e-14:raise ArithmeticError("Convex envelope missed the actual physical spectrum")
+        worst=max(worst,abs(exact-value))
+    for slope,intercept,value,_,_,_,sign in rows:
+        mat=blocks(z)[0 if sign==1 else 1]
+        ev,Q=np.linalg.eigh(mat);q=Q[:,-1]
+        base=B+dB(z) if sign==1 else B
+        authentic=np.array([2*sign*((base@q)@(dB(h)@q)) for h in np.eye(2)])
+        worst=max(worst,abs(value-ev[-1]),abs(intercept+slope@z-value),float(max(abs(authentic-slope))))
+        max_other=np.linalg.eigvalsh(blocks(other)[0 if sign==1 else 1])[-1]
+        if intercept+slope@other>max_other+2e-14:raise ArithmeticError("A retained spectral cut excluded the convex epigraph")
+    if worst>2e-13:raise ArithmeticError(("Wrong nonorthogonal physical cut",worst))
+    return worst
+
+
 def fixture():
     # A genuine Cartesian patch P=(1.2s,u,0), with affine displacement dP=s(-.3,0,1).
     # Its largest stretch is exactly .44-.72z+1.09z² in the neighborhood of its minimum.
@@ -108,6 +152,7 @@ def fixture():
         def vals(self,c,keys):
             v=np.array([1.2,0.,0.]);u=np.array([0.,1.,0.])
             return {key:np.broadcast_to(x,(2,3,3)) for key,x in zip(keys,(v,u),strict=True)}
+    mixed=mixed_fixture()
     mesh=Mesh();c=np.zeros((1,1));dirs=np.ones((1,1,1))
     score=.44
     mat=np.array([[-.72/score,-1.],[.72/score,-1.],[0.,-1.]])
@@ -119,7 +164,7 @@ def fixture():
         raise ArithmeticError(("Wrong true nonlinear physical minimizer",z,exact,minimum,hist))
     import json
     print(json.dumps(dict(stage="physical_quadratic_signed_exchange_fixture",z=z,physical=exact,
-                          explicit_minimum=minimum,retained_rounds=len(hist[0]["history"])),separators=(",",":")))
+                          explicit_minimum=minimum,mixed_two_column_error=mixed,retained_rounds=len(hist[0]["history"])),separators=(",",":")))
 
 
 if __name__=="__main__":fixture()
