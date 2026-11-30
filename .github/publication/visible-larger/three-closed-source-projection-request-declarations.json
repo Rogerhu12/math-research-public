@@ -1,0 +1,141 @@
+{
+  "schema": "three-closed-source-projection-receipts-reuse-independent-original-published-requests-v1",
+  "basis": "2ac52be62b5941b4570cc0a8dcdbd052f9dd1532",
+  "scope": "The three original finished source-projection administrative publication receipts (15, 24, 26 rows) duplicated the exact producer identifier, fixed source commit, request path, byte size, Git and SHA-256 in separately committed clerical ledgers. All record counts stay literal; four unmatched records stay entirely literal. No scientific records, requests, returned outputs or true input dependencies change; the official status of any worker is outside this administrative transformation.",
+  "rows": [
+    {
+      "old_note": {
+        "name": "2026-11-30-15-closed-source-requests-identity-projection-group-2.json",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-15-closed-source-requests-identity-projection-group-2.json",
+        "git_blob_sha": "577d8c7e4aa363e56775a5b1287c99d8bb1859c3",
+        "bytes": 6916,
+        "sha256": "5215c18300bbb1978ba905b05a5be0be1a400bc912e54dca4af7b3ae0af01269"
+      },
+      "new_note": {
+        "role": "Closed source-projection administrative receipt",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-15-closed-source-requests-identity-projection-group-2.json",
+        "name": "2026-11-30-15-closed-source-requests-identity-projection-group-2.json",
+        "bytes": 4114,
+        "sha256": "8968df7d7dc32200f1b62186eb34a0ccface1411e87b9bc5fefae3924b70266d",
+        "git_blob_sha": "dbf3262bd31bc939eb42dd048a4f16b3e080bf68"
+      },
+      "bytes_saved": 2802,
+      "matched_rows": 14,
+      "literal_rows": 1,
+      "original_complete_receipt": {
+        "bytes": 12741,
+        "git_blob_sha": "cb34c2d6c4ced6ed012b3fa02472ab01025e3339",
+        "sha256": "91dae9c5e59de7ec5c31ef7c747a6c364d0015b605b78f85537c8922cff25d61"
+      },
+      "independent_source_publications": [
+        {
+          "commit": "cb20954e4b84d868cec5cf70551f19c95b926f55",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+          "bytes": 50586,
+          "git_blob_sha": "4f868e5cdfcaa45e9247920a6a6575d16c73bd84",
+          "sha256": "9d21c225acd4795204620b79d2a74099c4f56f53089d7414417276723db8f802"
+        },
+        {
+          "commit": "f552ff2ce1588d0206f8b5493b6850053013d389",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+          "bytes": 21821,
+          "git_blob_sha": "c84c2cf2471ff6c48a901b527986d4aa42fd3f80",
+          "sha256": "99cf01cb3bed24e23fdb78f7efc6c6de0940d75b385fbe1209da4e1858a1197a"
+        }
+      ]
+    },
+    {
+      "old_note": {
+        "name": "2026-11-30-24-closed-source-requests-identity-projection-group-3.json",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-24-closed-source-requests-identity-projection-group-3.json",
+        "git_blob_sha": "c1ebd1c3ddf5405d0060503a7efbdbcd2a72ade6",
+        "bytes": 9262,
+        "sha256": "c9236a26ad0231a73609db2b6644fb5337e4c3e261491d54edb660a06f529235"
+      },
+      "new_note": {
+        "role": "Closed source-projection administrative receipt",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-24-closed-source-requests-identity-projection-group-3.json",
+        "name": "2026-11-30-24-closed-source-requests-identity-projection-group-3.json",
+        "bytes": 4781,
+        "sha256": "d61ef6db9fa3d7e9991296193086ed561495a2d603f3a2d5343c89a1a295294a",
+        "git_blob_sha": "67f96af66da4969a11903930febdc1e4db8c8c0b"
+      },
+      "bytes_saved": 4481,
+      "matched_rows": 21,
+      "literal_rows": 3,
+      "original_complete_receipt": {
+        "bytes": 18759,
+        "git_blob_sha": "da3e39146449ca406bb4d1b399879dbbf0fde694",
+        "sha256": "9f43241c2b1f35943deee08c0d3fb5af7e736e9cea0f358c405a8a8e5c11707f"
+      },
+      "independent_source_publications": [
+        {
+          "commit": "f552ff2ce1588d0206f8b5493b6850053013d389",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+          "bytes": 21821,
+          "git_blob_sha": "c84c2cf2471ff6c48a901b527986d4aa42fd3f80",
+          "sha256": "99cf01cb3bed24e23fdb78f7efc6c6de0940d75b385fbe1209da4e1858a1197a"
+        },
+        {
+          "commit": "cb20954e4b84d868cec5cf70551f19c95b926f55",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+          "bytes": 50586,
+          "git_blob_sha": "4f868e5cdfcaa45e9247920a6a6575d16c73bd84",
+          "sha256": "9d21c225acd4795204620b79d2a74099c4f56f53089d7414417276723db8f802"
+        }
+      ]
+    },
+    {
+      "old_note": {
+        "name": "2026-11-30-26-closed-source-requests-identity-projection-group-1.json",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-26-closed-source-requests-identity-projection-group-1.json",
+        "git_blob_sha": "8c540f60006ca8130557b410adccae70dac95138",
+        "bytes": 10109,
+        "sha256": "f09593f8bfb8233b0e3fb4b0d2572b7dc8d3103cdeafd8ee545a08e235dc4880"
+      },
+      "new_note": {
+        "role": "Closed source-projection administrative receipt",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-26-closed-source-requests-identity-projection-group-1.json",
+        "name": "2026-11-30-26-closed-source-requests-identity-projection-group-1.json",
+        "bytes": 3721,
+        "sha256": "3cc9f79e41c0e2406be869a3dd2f9a43c737d9f084f361ed005e128b4ddf35c8",
+        "git_blob_sha": "21b6e88d475e70a6f939fd4686f830171cec53f3"
+      },
+      "bytes_saved": 6388,
+      "matched_rows": 26,
+      "literal_rows": 0,
+      "original_complete_receipt": {
+        "bytes": 20911,
+        "git_blob_sha": "49a8aa8ac5a04e38f5d5bd29ec774f0f843d3c35",
+        "sha256": "da6403dd04fe8f12bd0c9be1e1de980bbd357389d7077405f156518913028672"
+      },
+      "independent_source_publications": [
+        {
+          "commit": "cb20954e4b84d868cec5cf70551f19c95b926f55",
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+          "bytes": 50586,
+          "git_blob_sha": "4f868e5cdfcaa45e9247920a6a6575d16c73bd84",
+          "sha256": "9d21c225acd4795204620b79d2a74099c4f56f53089d7414417276723db8f802"
+        }
+      ]
+    }
+  ],
+  "old_reader": {
+    "role": "Compatible reader for exact historical format-change receipts",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_format_change_receipt.mjs",
+    "name": "restore_completed_format_change_receipt.mjs",
+    "bytes": 5378,
+    "sha256": "fd32df56cbbd96432ef522df9c3a8200d915b2bf269d087cd7ff622bb9a6020f",
+    "git_blob_sha": "8854708284e6cb8d9743fe8b23b8fc0f3f5a6f85"
+  },
+  "new_reader": {
+    "role": "Compatible reader for six finished unchanged-source publication receipts",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_format_change_receipt.mjs",
+    "name": "restore_completed_format_change_receipt.mjs",
+    "bytes": 7058,
+    "sha256": "802e950a2d2347d1afa16ed855dd052c7f80dcf909cf2caee7f102b5e0b6a580",
+    "git_blob_sha": "6612306ab1ecf13ae7aafeca8c063e6c026b64ef"
+  },
+  "net_topic_if_all": 11991,
+  "whole_inverse": "The full original 15/24/26 publications were independently read below 100,000 bytes and verified by full byte count and SHA-256. Each recovered seven-value suffix was checked against the raw original whole administrative table. All 61 matched rows reuse six fully equal roles from one of two separately committed 23/44 catalogs by exact whole commit, path, Git, byte count and SHA-256. All three transformed documents decoded to the previous complete represented bytes exactly. The extended common reader checks their whole previous Git, SHA-256 and size, then the earlier original reverse operation and final raw identity. Install after three-closed-format-receipt-delivery-dependencies.json because it extends that exact reader; neither of the two donors depends on the other current representation."
+}

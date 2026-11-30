@@ -20,8 +20,8 @@ TOPIC = "topics/visible-flex-larger-amplitude/"
 CONTROL = ".github/publication/visible-larger/"
 HANDOFF = TOPIC + "HANDOFF.md"
 RULES = {"README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
-         TOPIC + "README.md": "9800ba3be6e2f7d45518aa8b46b385e759be8e53"}
-ACKNOWLEDGED_RULE_CHANGES = {}
+         TOPIC + "README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"}
+ACKNOWLEDGED_RULE_CHANGES = {TOPIC + "README.md": {"previous": "9800ba3be6e2f7d45518aa8b46b385e759be8e53", "current": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e", "author_commit": "a6af41f58d0ea9aecc3ccd4c0bc8ac6623cdd6e0"}}
 ACKNOWLEDGED_RULES_PRINTED = set()
 MAX_FILE = 100000
 env = dict(os.environ)

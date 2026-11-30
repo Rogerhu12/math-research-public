@@ -1,0 +1,123 @@
+{
+  "schema": "closed-format-change-receipts-sharing-complete-delivery-declarations-v1",
+  "basis": "2ac52be62b5941b4570cc0a8dcdbd052f9dd1532",
+  "scope": "Only three finished clerical source-format publications that recorded old/new complete byte identities change. Their 23/44/51 rows and every original worker status, timestamps, run, attempt, prior file ID, scope and reports remain exact. Only 111 repeated dependency objects come from separately published whole administrative deliveries at verified immutable directory trees. Seven unmatched cells in the 51-row receipt remain literal. The files named in the receipts, scientific results, original deliveries, worktree scripts, requests, parameter sets and prepared/unknown states are untouched.",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+        "name": "2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 11569,
+        "git_blob_sha": "64488ea983e649cd85bbb473b904ee872ce0869a",
+        "sha256": "43765b6e3961692bbb1893a5f4133e688b00a9d4c7e708f4cc68c7b0d3fdba1c"
+      },
+      "new_note": {
+        "role": "Completed administrative format-change identity receipt",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+        "name": "2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 6306,
+        "sha256": "5bacbf36032d538c0d34eff185ba48c0e38170d580099b7f152e4d62e5172ab4",
+        "git_blob_sha": "4f6541e9d552b2e9b4e3e0e704f1261b8247785b"
+      },
+      "bytes_saved": 5263,
+      "matched_rows": 23,
+      "literal_rows": 0,
+      "matched_original_dependency_bytes": 5932,
+      "original_full_receipt": {
+        "bytes": 21821,
+        "git_blob_sha": "c84c2cf2471ff6c48a901b527986d4aa42fd3f80",
+        "sha256": "99cf01cb3bed24e23fdb78f7efc6c6de0940d75b385fbe1209da4e1858a1197a"
+      },
+      "source_directories": [
+        {
+          "commit": "f552ff2ce1588d0206f8b5493b6850053013d389",
+          "path": "topics/visible-flex-larger-amplitude/computations",
+          "tree": "53b00343208bf3f295f116cf7e5aec3a9070674b"
+        }
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+        "name": "2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 26887,
+        "git_blob_sha": "94ffdd5a3fa69e2a16e0aed1d42b3aaf480597ba",
+        "sha256": "2fe146edfaea221f195466d2aff287b47b92271ad00be82d48bc37f0880e4f00"
+      },
+      "new_note": {
+        "role": "Completed administrative format-change identity receipt",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+        "name": "2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+        "bytes": 9344,
+        "sha256": "a0cc0168bd827c5f01b61a5fcf2b8407974bb0ae21ba6467679ae041f314634d",
+        "git_blob_sha": "09d7e9313e8ce98f502ed9136895a2ccc6b92658"
+      },
+      "bytes_saved": 17543,
+      "matched_rows": 44,
+      "literal_rows": 0,
+      "matched_original_dependency_bytes": 18447,
+      "original_full_receipt": {
+        "bytes": 50586,
+        "git_blob_sha": "4f868e5cdfcaa45e9247920a6a6575d16c73bd84",
+        "sha256": "9d21c225acd4795204620b79d2a74099c4f56f53089d7414417276723db8f802"
+      },
+      "source_directories": [
+        {
+          "commit": "cb20954e4b84d868cec5cf70551f19c95b926f55",
+          "path": "topics/visible-flex-larger-amplitude/computations",
+          "tree": "98379b2cff0f49eae87f82dfe2987d8422c09a18"
+        }
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json",
+        "name": "2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json",
+        "bytes": 22915,
+        "git_blob_sha": "7ff15433589706ea4d344ad61a5fe602b690efa7",
+        "sha256": "045a462f8848bd79c9bba492b361b821edd6d6b3692e00fa2e5aeeb9558ba531"
+      },
+      "new_note": {
+        "role": "Completed administrative format-change identity receipt",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json",
+        "name": "2026-11-30-51-ended-primary-sources-exact-original-byte-identities.json",
+        "bytes": 11794,
+        "sha256": "d024edfce7459c92e290c3256902db5fdbc8d2518c982788159917b004c76937",
+        "git_blob_sha": "f70d6cab366cace22e2f4a4db9fd10718d541e99"
+      },
+      "bytes_saved": 11121,
+      "matched_rows": 44,
+      "literal_rows": 7,
+      "matched_original_dependency_bytes": 12000,
+      "original_full_receipt": {
+        "bytes": 46486,
+        "git_blob_sha": "f674841cc50cd7c14247c45a667588dc920c117e",
+        "sha256": "d62f237354ebe8b29c84797df1979b2d87ffb754adb9b019b5579d4ba7deb774"
+      },
+      "source_directories": [
+        {
+          "commit": "cb20954e4b84d868cec5cf70551f19c95b926f55",
+          "path": "topics/visible-flex-larger-amplitude/computations",
+          "tree": "98379b2cff0f49eae87f82dfe2987d8422c09a18"
+        }
+      ]
+    }
+  ],
+  "old_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_format_change_receipt.mjs",
+    "name": "restore_completed_format_change_receipt.mjs",
+    "git_blob_sha": "5747e3871f9bb001adf9119974fee91b8f69878d",
+    "bytes": 2823,
+    "sha256": "9988de11fdeb91d31bab00187e00e643804e0d6dfae023f096a469c4f587fbfc"
+  },
+  "new_reader": {
+    "role": "Compatible reader for exact historical format-change receipts",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_format_change_receipt.mjs",
+    "name": "restore_completed_format_change_receipt.mjs",
+    "bytes": 5378,
+    "sha256": "fd32df56cbbd96432ef522df9c3a8200d915b2bf269d087cd7ff622bb9a6020f",
+    "git_blob_sha": "8854708284e6cb8d9743fe8b23b8fc0f3f5a6f85"
+  },
+  "net_topic_if_all": 31372,
+  "whole_inverse": "For all 118 rows, each previous represented dependency cell was compared to column 12 of the original whole clerical receipt (21,821, 50,586 and 46,486 bytes; complete byte counts and SHA-256 checked). For the 111 shared rows the actual separately committed delivery, under its pinned whole directory tree/name and with size below 100,000, was read in full. Every selected request/parameter declaration and key order was identical in full serialized JSON. All three new receipts have been reversed to the entire previous public representation byte for byte. The same-path reader now checks that whole previous Git and SHA-256 before applying the unchanged earlier algorithm and checking the original complete receipt independently. Its CLI and other receipt inputs remain compatible."
+}
