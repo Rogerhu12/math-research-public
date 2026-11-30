@@ -28,15 +28,13 @@
 
 旧R937主44与独立43的[两份最终返回](notes/2026-11-30-r937-last-two-original-fixture-returns.md)分别保原真实谱系及实际登记。原完整帽已被新reach排除，不继续旧world。R937点上两形、路径和原g一阶框等已刊工具可用于新输入，各自的局部/有限范围保持不变。
 
-### R938：半径1/2硬盘的新完整布局
+### R938：同一半径1/2材料的真实改形与已证宏观分支
 
-原窄肩、旧两缓冲g、短锥/rim及47/40首桥排除见已刊[完整障碍](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)。Zt=−11/10布局被[互补法球](results/R938-complementary-balls-exclude-the-minus-eleven-tenths-wall.md)直接排除；不启动这些旧输入。
+旧窄肩/两缓冲g/短rim和两个R=.75新静体高度的完整排除均见已刊results。特别[两内球直径](results/R938-two-interior-balls-exclude-the-lowered-three-quarters-disk-layout.md)对Zt−29/20含两全局方向，旧3.25/3.75空间包没有运行，不继续已排布局。
 
-下移到Zt=−29/20的R=.75布局虽有[实际全硬互补盒通过](notes/2026-11-30-r938-opposed-hard-center-cover-and-the-interior-diameter-exclusion.md)，仍被[同内侧两球直径](results/R938-two-interior-balls-exclude-the-lowered-three-quarters-disk-layout.md)排除：D>4.1与静肩D<4.05矛盾，完整证明涵盖两种全局有界侧方向。两份3.25/3.75旧51空间包均未运行，科学0。[下移布局的硬片与种子正结论](results/R938-complementary-centers-and-a-diameter-budget-for-the-lower-wall.md)只保自身范围。
+[新半径1/2整布局](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)固定15/4活动g、rim1.37、Zt−1.30和S=.4。首51方向四工作接受后，[246空间方向的实际四步](notes/2026-11-30-r938-four-local-shell-steps-with-all-hull-face-supports.md)仍0全网资格，细η12.58112、κτ114.13675、最低Gram .00029160；最高采样z.304419低于硬内球要求.398009。每网凸包支撑只作修形残差。两次实际计数分别保留，继续用真实单位切场/端点矩修复切向塌缩和支撑。
 
-现改硬Enneper盘半径1/2、rim1.37、上平端−1.30、静平行半径.4、赤道加深1/32，固定新活动材料长度15/4。[新硬片、内球预算与完整回折种子](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)已刊：全部硬内球并直径<3.68，种子与硬内球并D<4，活动|K|<4.7。[51方向实际返回](notes/2026-11-30-r938-half-disk-overhang-first-51-spatial-directions.md)已刊：17整trial/284扰动/4工作接受/0整网合格，81373882080ns，两网误差8.48863/14.45750，宏动比约.188，细网曲率与近切严重。后继246真空间方向保这份实q和同g，加入195局部样条及每网全凸包面/显式+z内球支撑，按实际最坏标继续修形。同一g的整闭壳三Gram、两号曲率、两序滚球及互补球、所有内球与全表面直径、未配准宏动仍须实际空间求解和连续证明。旧首桥角G等正结论只属旧开桥，不拼接成新全壳。
-
-[同g高瓣的完整光滑距离构造](results/R938-a-smooth-angular-lobe-with-a-full-surface-displacement-test.md)另起真实空间种子，五组参数均已证闭嵌入和D<4；全硬盘/全袖有向盒比较真实源的6/5距离，返回前无宏观通过。该陡瓣仍须整reach及三Gram，不能与246状态拼接。
+[高瓣全光滑宏观正结论](results/R938-a-certified-smooth-held-displacement-on-the-half-disk-world.md)已经公开有向核严格证明δhold>6/5>.3D，且同一完整种子C²闭嵌入、D<4、有固定H；0未解。其早标u=.16强制大Gram缺陷，reach也未证明，不能据此关闭同g任务。后继把实高圈移至中段，左右三维端点矩共同守真硬开领/中间切迹，实际E/F/G、全壳reach及宏观仍须同时达到。
 
 ### 其他已启动与保留输入
 

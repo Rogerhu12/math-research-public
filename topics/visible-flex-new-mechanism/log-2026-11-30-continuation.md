@@ -361,3 +361,38 @@ R940B的完整新种子已证全时闭C²嵌入、reach≥1.13、D<11.25、H径2
 H5新完整材料已提交：中央D(s)=R0+dS5(s/(6/5))、真正钟/共享96片turn两jet及浅帽，源/参数冻结为新ID。三维单位切场的三个端点矩有完整局部正定根构造，实际径角表给共同C²空间曲面与真实六迹；两横Gram和全reach仍需解。visible-r935-retimed-waist-and-three-endpoint-moments.yml从H3真实七步只取空间q，新g接受从0计；两训练网/新留出、三Gram/κ/两序球/初态D/π整像和固定Laplacian、有限η曲率测度行一并重算，64新材料有理胞纳真实独占计费。
 
 子代理最终八件map d35a6944b6cf5b0ee189bcde067563d5852352d7，根在实际entry 775d58de8cdd743da86aed19f038dc4018b2e54f 把64新材料分数胞包进已有PublicRun独占账，数学/参数未改。原map f1c305…的import裸逗号在发布前修正，未运行，不计虚构科学。附完整固定Laplacian/有限η测度证明dc6253b18f56a120fa35b0bca1614e8b10e6a4c5。所有实接受/失败/独立网/新g descriptor由新公开run输出，未返回不预报数值。
+
+## 2026-11-30｜R938 全光滑宏观有向证与246真四步
+
+# A complete smooth held displacement larger than three tenths of the diameter
+
+Use the [angular-lobe cap and the complete stationary half-disk world](R938-a-smooth-angular-lobe-with-a-full-surface-displacement-test.md) with $k=16$, $\mu=11/10$, radial factor $999/1000$ and witness $u_*=4/25$. The formula gives a regular embedded $C^2$ family of closed surfaces, with the whole engraved stationary patch fixed, two genuine hard openings and $D<4$. The true quarter-turn image contains $(0,R,Z)$. In the public run its squared distance to every point of the original smooth surface exceeded $36/25$. Consequently
+$$
+  \delta_{\rm hold}>6/5>3D/10 .
+$$
+
+The integer denominator was $N=4722366482869645213696$. The certified source intervals have numerators $[7057026715193177392248,7057026715193177393261]$ for $R$ and $[1926039045809319306843,1926039045809319307468]$ for $Z$. The entire Enneper disk and true open extension used 293 visited rectangles, 147 positive leaves and depth at most 12. Their minimum squared-distance lower numerator was $6800263894503114975203$. The remaining moving sleeve used 4539 visited rectangles, 2270 positive leaves and depth at most 18, with minimum lower numerator $6800317232330936900962$. Both lists of unresolved and unvisited cells were empty. The whole stationary component and all points with nonpositive second coordinate satisfy the strict bound by the height and horizontal tests of the construction.
+
+This witness also quantifies a metric defect of this particular spatial realization. The material radial distance from its aligned $T=1/2$ disk boundary is $1/200+(15/4)(4/25)=121/200$. At that boundary the first horizontal coordinate is $1/2-(1/2)^3/3=11/24$, whereas the certified $R$ exceeds $149/100$. The radial material curve thus has a spatial chord longer than $1$. If its relative upper Gram error is $\eta$, its length is at most $(121/200)\sqrt{1+\eta}$. This forces $\eta>(200/121)^2-1$. More generally, retaining this early label, family and hard disk while changing the free surface to satisfy $\eta\le10^{-6}$ puts its quarter-turn point within $1/2+(121/200)\sqrt{1+10^{-6}}<6/5$ of the original surface: the two hard points at angles $0,\pi/2$ have identical horizontal position after the quarter turn and opposite heights $\pm1/4$. This last comparison only concerns this one material witness. The global reach requirement remains open for the constructed family.
+
+[Public run 46406366081](https://github.com/Rogerhu12/math-research-public/actions/runs/46406366081), job 141805647214, head `029b8929c92d5391af156535c6b2d77380e155d2`, completed on 2026-11-30 at 11:07:49 UTC. One candidate was evaluated at a scientific cost of 1,597,093,911 ns. The 515-byte official artifact 15373420118 has SHA-256 `e8cefbe52d9c96587591db17533a293ec5432a7fa9776e0ccee7d4ee9891c539`.
+
+
+# Four bounded spatial steps with the support of every sampled interior ball
+
+The public half-disk solver used the actual 51-coefficient endpoint from run 46404532739, extended by 195 local Cartesian coefficients. All original hard collars, the marked stationary body and the fixed radial metric were retained. Across four bounded blocks it evaluated 19 complete candidates, 1176 positive or negative directional perturbations, and no failed domains. Four steps decreased the joint working merit. No candidate passed the complete finite requirements.
+
+| Measurement | Coarse mesh | Fine mesh |
+|---|---:|---:|
+| Relative strain | 7.88617 | 12.58112 |
+| Maximum absolute principal curvature times the required reach | 180.39237 | 114.13675 |
+| Largest ordered normal-ball ratio | 33.06514 | 87.26214 |
+| Largest complementary-center ratio | 694.26312 | 3790.48191 |
+| Phase-zero interior-diameter ratio | 1.00000 | 1.02566 |
+| Sampled displacement divided by diameter | .19059 | .19823 |
+| Smallest relative Gram eigenvalue | .00019166 | .00029160 |
+
+Both phase-zero vertex diameters were 3.55453426644. The highest sampled surface point was at $z=.30441900938635624$. The true hard normals on these same finite meshes require vertical support of at least $.398009357776287$ for the mesh-based radius. The largest sampled deficits over all convex-hull face normals were $.36347792338364115$ and $.3517182462772713$, both attained by prescribed-ball sources. The fine grid's smallest relative Gram eigenvalue was at $s=.436875$, $\phi=7\pi/16$, with companion eigenvalue $.3184016310329297$. The convex hull of sampled vertices can have smaller support than the smooth surface.
+
+[Public run 46405917567](https://github.com/Rogerhu12/math-research-public/actions/runs/46405917567), job 141804102668, head `1577cc18453dfcd47e5103bfbd392a68c7a66d76`, completed on 2026-11-30 at 11:06:47 UTC. The exclusive scientific times in ns were 35,405,162 for building both meshes, 83,096,024,374 for complete candidates, 13,810,574,250 for directional rows and 625,908,069 for bounded linear solves, totalling 97,567,911,855. The official 23,654-byte artifact 15373060210 has SHA-256 `364c013512e683e3d14d55b1ce05466c34fecccfbcd1e8bafe8cb486615afab3`. It contains the increment and physical coefficient states.
+
