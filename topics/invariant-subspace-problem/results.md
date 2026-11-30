@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整个原面普通排除／J0 的完整 C57 全字段与原重数** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md)，[实际元数据](notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json)。唯一4.223140213s/exit0；C57完整不可约57次/m1，全31cofactor及8gcd3,1,0,0,0,0,0,0。实际全15 NUM/DEN/RAW/Quad base、原m/全积235节点4规则普通拼成Kpaid7，回原得1∈(I,J0)，J0成为一般3+2单位；一般3+2仍开，专属面单位未迁。
+
 - **新 FIRST 登记／整 J0 的 C57 全 QQ 因子、真分母及原重数** — [完整输入](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first-input.md)，[源码](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first.py)。源1742行/输入748行根静态全审，旧必要前缀逐字同且仍计入唯一120s/1GiB/135；一次全因式、每域31模数返回/全8/唯一目标，真NUM/DEN/RAW/Quad base后原m与全积有限ordinary DAG。准备阶段数学0，不预宣字段或整J0闭。
 
 - **完整普通恢复／HB 零均值真二三 jet 与 mean 给全位置 b 线性式** — [R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)。原W、qb与精确二jet e2固定相减得2(b−b*)，只除原单位，无新头；完整理想等式保所有厚度。全33原源、真实fhat/EG、幅度、支撑及ordered RZ/∞按普通差商双向运输；数学0，删除b二次变量而未宣称位置有限或空。
