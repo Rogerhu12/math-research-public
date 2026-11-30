@@ -1,6 +1,6 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** [HANDOFF](HANDOFF.md)记录当前状态与已读规则提交。此前已登记结论、有限计算和失败见 log、notes、results 索引及[更早问题](open-through-r933-proof-and-four-receivers-20261129.md)；这里保留尚须完成的真实数学任务。
+**进行中，未完成。** [HANDOFF](HANDOFF.md)记录当前状态与已读规则提交。此前及当前已登记结论、有限计算和失败见 log.md、[当前续日志](log-2026-11-30-continuation.md)、notes、results 索引及[更早问题](open-through-r933-proof-and-four-receivers-20261129.md)；这里保留尚须完成的真实数学任务。
 
 ## 1. 完整闭曲面及同一度量极限
 

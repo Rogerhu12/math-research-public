@@ -1,0 +1,47 @@
+name: R935 stored result of two Cartesian secant steps
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-read-two-calibrated-secant-steps.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  result:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Read the cost ledger and decisions from the completed solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15354982132/zip" > "$RUNNER_TEMP/steps.zip"
+          python - "$RUNNER_TEMP/steps.zip" <<'PY'
+          import collections
+          import hashlib
+          import json
+          import pathlib
+          import sys
+          import zipfile
+          path = pathlib.Path(sys.argv[1])
+          assert path.stat().st_size == 854544
+          assert hashlib.sha256(path.read_bytes()).hexdigest() == "1ecf4f35b05a421b9d9cc9db1683ed4e0723cfdf077cd4a81eb65b4d9b98b70b"
+          with zipfile.ZipFile(path) as archive:
+              members = [m for m in archive.namelist() if m.rsplit("/", 1)[-1] == "summary.json"]
+              assert len(members) == 1
+              source = archive.read(members[0])
+          s = json.loads(source)
+          def method(st):
+              v = st.get("method")
+              return v.get("method") if isinstance(v, dict) else v
+          c = collections.Counter((method(t), t.get("eligible"), t.get("error")) for t in s["trials"])
+          print("R935_COMPACT_ACCOUNT", json.dumps({
+              "summary_bytes": len(source), "summary_sha256": hashlib.sha256(source).hexdigest(),
+              "calls": sum(s["calls"].values()), "exclusive_ns": sum(s["costs"].values()),
+              "other_timing": s.get("new_operator_times", s.get("operator_timing", {})),
+              "retained_updates": [[method(t), t.get("factor"), t.get("scene")] for t in s["accepted"]],
+              "decisions": [[*key, count] for key, count in c.items()],
+              "status": s["status"]}, separators=(",", ":")))
+          PY
