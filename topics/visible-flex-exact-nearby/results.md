@@ -221,3 +221,5 @@
 - [R167：算术平极的真实非线性圆盘图](results/R167-arithmetic-flat-pole-exact-nonlinear-disk-chart.md)：完整半无限weighted CR逆保两mean，以analytic IFT给固定metric全频C²嵌入极帽，并由极点真极限消rotation/translation周期。中部与闭合仍待。
 
 - [R173：四次算术度数的极端正则与三阶设计](results/R173-degree-four-polar-regularity-and-cubic-designs.md)：权重1/2将真实全频极帽降至d4，并以正cap Dirichlet唯一性将全局H0→H1补解识别为物理衰减解；保全部三阶tensor极限，不授有限闭族。
+
+- [R176：有限Sobolev入射数据的真实全非线性半球](results/R176-full-nonlinear-hemisphere-for-finite-Sobolev-incoming-data.md)：d4全mixed区与真极帽同解；uniform coercive入射边界估计、独立均值及有限shooting degree后去截断，给实际固定metric C²嵌入半球。仍须两银行闭合及最终定量条件。

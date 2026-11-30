@@ -165,7 +165,7 @@ R151/R159真(1−t)残差支，g_b≠0；三低门为charged体预算8e−4、�
 
 独立闭平极路线R152形式mean、R153真三阶metric设计、R157有限主特征四周期、R160 subprincipal实增益已付。R163真三次线性频率项c1=0，smooth内部principal+H1 compact moment修正、v0=0并保turn邻域不变。完整finite closed fixedmetric族、全返回逆、≥.05D held和全族reach仍待；三阶设计metric不能冒充沿族fixedmetric。RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
 
-R167/R173已付d4全半无限真实非线性极帽图及完整cubic球面H0→H1/polar weighted匹配及两mean/holonomy/translation，含全部频率和固定metric；不代中部mixed/腰/闭族。
+R167/R173已付d4全半无限真实非线性极帽图及完整cubic球面H0→H1/polar weighted匹配及两mean/holonomy/translation，含全部频率和固定metric；R176已给真实全mixed上半球单incoming小Hs数据、固定metric/真pole/两mean，完整无截断；两银行闭合和静开片、有限可见族仍未付。
 
 R169已付两普通负particular的五腰零值/双mean0及负body<.000152719，正selected根约束仍未合。
 
