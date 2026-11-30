@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive "$GITHUB_SHA" "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive bc2462007defd39ba2c8863f0803f1a38f6c77ff "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -67,8 +67,8 @@ jobs:
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
           git show 5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b:topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_frame.py > "$RUNNER_TEMP/frame5af.py"
           python -m py_compile "$S/3f95_strong_99958_adaptive_production.py" "$S/3f95_strong_99958_current_geometry.py" "$S/3f95_strong_99958_signed_trial_step.py" "$S/3f95_strong_99958_two_rim_shape.py" "$S/3f95_strong_99958_marked_distances.py" "$S/3f95_strong_99958_directed_meridian.py" "$S/3f95_strong_99958_boundary_energies.py" "$S/3f95_strong_99958_resume_joint.py" "$S/3f95_strong_99958_fixed_chart_step.py" "$S/3f95_strong_99958_schur_exchange.py" "$S/3f95_strong_99958_joint_schur.py" "$S/3f95_strong_99958_replay.py" "$S/3f95_strong_99958_frame.py" "$S/3f95_r262_full_gram_frame.py"
-      - name: Check the original joint source acquisition and exact control serialization
+      - name: Check the actual four-group full bridge, marked Jacobian and continuous consumers
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          OPENBLAS_NUM_THREADS=1 python -u "$S/3f95_strong_99958_d1_controls.py" fixture
+          python -u "$S/3f95_strong_99958_full_group_fixture.py"
