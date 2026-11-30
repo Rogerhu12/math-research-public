@@ -340,3 +340,8 @@
 ### R215 — 完整reference线性腰与静开窗联合右逆
 
 [完整证明](results/R215-full-reference-waist-and-open-grip-right-inverse.md)：取p=π/20的两四轨power尾，五剩余类cos(mp)一致非零，Schwarz静窗插值和smooth尾修正给真实参考seed。保径向×seed的准确混合列、原H1 weighted moment零action右逆、非共振standing的Gamma一致gap，任意H^P mixed腰及H^P握窗可同时赋值。只在旋转reference线性层，不授非零背景的全导数逆。
+
+
+### R219 — 真实外端闭区间的全频体门严格通过
+
+[完整证明](results/R219-actual-whole-positive-body-spending-through-the-regular-endpoint.md)：原1347格完整新计算/42313B实际canonical主核，34个真闭区间包含外端值、全部∞moving模及独立mean。整个[37/16,25/8] L<.000742427、[5/2,R]<.000463019、[3,R]<.000190370；原R195退出只能在r<37/16。前一长窗upper>.0008不作contact证据。

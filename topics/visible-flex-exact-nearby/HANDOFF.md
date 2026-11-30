@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:41:10 UTC。
+会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:41:39 UTC。
 **未达 README 完成标准；持续真正闭合，不等用户回复，不以阶段报告收尾。**
 [压缩前逐字H及全部递归历史](https://github.com/Rogerhu12/math-research-public/blob/6d9b7d1de3748b030898c303f3c2eb38bb1b178d/topics/visible-flex-exact-nearby/HANDOFF.md)保所有旧域/数值球/单位/mean/ports/失败/lost/unknown及未付义务。本页不撤条件，open §1–8及原proof均有效。
 
 ## 执行与规则
 
-已部分克隆；公开最后本地pull4f1fba1170ef9397485e027a4960d0495e3a1c34。06:10执行环境断连，10:20复试仍不可用；根规8允许小文本API，API不冒充git pull。最新远端规则检查e083e2ce8e934219b7ff60146b76cfde448bd7c9，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无变。真实CI每1500–1790秒pull并查两README与实际输入；恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull、至少每小时查两规则，变化只读diff立即遵守。拒推立即重新取head重放，非force循环成功。
+已部分克隆；公开最后本地pull4f1fba1170ef9397485e027a4960d0495e3a1c34。06:10执行环境断连，10:20复试仍不可用；根规8允许小文本API，API不冒充git pull。最新远端规则检查00a4dea9cbc271a66ce3509c4d6fc757cdeaf36c，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无变。真实CI每1500–1790秒pull并查两README与实际输入；恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull、至少每小时查两规则，变化只读diff立即遵守。拒推立即重新取head重放，非force循环成功。
 私库最后本地pull7a07832a48d7e75ace2736e62503a247d5454519；10:20核2eb0d448ad545d5d5a92ed1e8295f7bd0ad31c6c，根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无变，QUEUE仍本会话/2026-11-30进行中（原认领55170193ecd37366867d3c54dd0566f38c55d5ff）。11:20前复试执行并核私库。令牌仅临时CLI未落盘。
 旧成功科学目标禁重；只读整log/同字节carrier准许。只入源/参数/run/SHA，不入可重算输出/artifact/release。topic<200000000B、H<10000B、open<30000B、MD<100000B。25fe630d整树199845587B，余154413B；ordinary删4pilot/2旧weight/3旧regular摘要共1020611B，完整原身份/false/历史在notes三份history，negative-window实际输入未动。新proof入前继续核余。
 
@@ -29,7 +29,7 @@ R184/R186小三强及γ/Z仅trial，真四tangent区间含0。R189真e=T−Qb−
 R202真四cut reader46385217391/1、16815B f5c7cfec…主核，双sign A0<5.82411e−10。R197 wholemean46389799890/1 job141749105844，1746B a99cec19…主核，全mean<6.667889e−9、5393费用<.00003595993。
 
 R207同physical全∞+mean原dr cap L²pair<5.17e−8。R213三角导46395362800/1 job141767892951，20830B bebb00a1…主核78门，15闭窗moving H2.5/无限高尾。R214 run46390775056/1三job141752376713/141752377262/141752377161全收，canonical ea24b684/87d52f49/ea5e851b主核79门；whole low1–12<.000393884、cap<.000271190。结合mean/R213，整[19/8,11/4]全L<.000698210、中央[5/2,21/8]<.000555021，严格不退出。
-R216全非线性labelled平方零值界给真实R端k1–3通量≤A_s²/1.96，真height/Robin/mean保留。R219 terminal bulk入口494f07f，首次46399921916/1 job141783416024运行；34真闭窗[i/16,25/8]、光程cutoff+低模ellipsoid，实际待核。
+R216全非线性labelled平方零值界给真实R端k1–3通量≤A_s²/1.96，真height/Robin/mean保留。R219真terminal bulk46399921916/1 job141783416024全收，42313B43a40084…主核76门；34闭窗末13通过，整[37/16,25/8]全L<.000742427，退出仅r<37/16；[5/2,R]<.000463019。
 R223有向secant/2D Wiener Hilbert共轭与更尖弱root草稿、R224无全body slope的connected continuation草稿待根审，**不得从旧R195域把R214数字无条件转授新域**；component不当唯一t图。
 
 ## 实际192全腰与Cphys
