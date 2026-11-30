@@ -1,0 +1,9 @@
+# The actual opposed-center return for the lowered radius-three-quarters layout
+
+Public run [46401319558](https://github.com/Rogerhu12/math-research-public/actions/runs/46401319558), job 141788239049, head 1db53c1d3e315fd5e89f85471ab2308bbb47d927, completed successfully on 2026-11-30 at 10:34:56 UTC. This was the hard-piece rational cover, not a spatial connector solve.
+
+The disk-inner to wall-outer cover visited 73 boxes, resolved 37 positive leaves, had zero unresolved boxes, and reached depth 10. The disk-to-disk complementary cover visited 257 boxes, resolved 96 positive leaves, discarded 33 outside the domain, had zero unresolved boxes, and reached depth 14. Both signs and all labels in the stated domains are covered. The exact minimum margins are in the native output; the table SHA-256 is `9ddff518c820bd7aeb5b66d21bfbddfe87c1158ff96e6712db9a1ce5e51137b3`.
+
+The new exclusive scientific duration was **9,974,407 ns**. The official artifact is **15370335460**, **5432 bytes**, SHA-256 `4c194efd6af8e461b4a059e11f7cac631bba16c84cba727bfe40bd21480acede`. The source is `scripts/r938_complementary_center_clearance_for_the_lower_parallel_wall.py` as identified in the workflow; the run and artifact preserve the exact executed source even if a filename later changes.
+
+This positive necessary check coexists with the [complete two-interior-ball diameter obstruction](../results/R938-two-interior-balls-exclude-the-lowered-three-quarters-disk-layout.md). The two opposite-side balls checked here and the two same-interior balls used there impose different requirements. No complete 51-direction run for the lowered radius-three-quarters layout was started. The next full input changes the hard disk to radius one half, the rim to 1.37, the upper plane to −1.30, and the equatorial added depth to 1/32.

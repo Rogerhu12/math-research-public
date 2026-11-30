@@ -211,3 +211,6 @@
 [R940：同一固定标记度量上的大幅支持变化](results/R940-large-support-variations-at-the-same-fixed-marked-metric.md)以三个全域仿射正不等式保持全凸基及其完整滚动半径、宏观和握持；直接用于已真实接受1空间+1图的首态，同g35维support与正子午钟公开求解已启动。
 
 [R938：互补球排除Zt=−11/10的任何闭完成](results/R938-complementary-balls-exclude-the-minus-eleven-tenths-wall.md)；另保[全水平图须回折](results/R938-two-prescribed-normal-balls-force-an-overhang-on-the-long-sleeve.md)这一较弱结论。原逐点球正结果不足以闭壳，直接改外端高度到−29/20并公开求全硬互补覆盖。
+
+- [R938 两同内侧球排除下移的大硬盘](results/R938-two-interior-balls-exclude-the-lowered-three-quarters-disk-layout.md)：D>4.1 与实际静肩 D<4.05 冲突，含反向有界侧；不受新g/袖长/回折影响。
+- [R938 下移布局硬片与种子预算](results/R938-complementary-centers-and-a-diameter-budget-for-the-lower-wall.md)：完整局部正证明，明确整个硬布局已被上项排除；实际全硬盒返回见新note。
