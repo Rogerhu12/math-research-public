@@ -1,32 +1,43 @@
 {
-  "number": 4008,
-  "message": "ISP 4008: exclude the entire ramification eta-head zero face by all six physical recurrence rows",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-eta-head-zero-six-row-4008-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-eta-head-zero-six-row-4008-8542.md",
+  "number": 4009,
+  "message": "ISP 4009: register the unique full-original t-zero seven-source ordinary projection FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-tzero-full15-fixed7-first-4009-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-tzero-full15-fixed7-first-4009-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3991全3+2 p0、4004 e2整HA闭；4005–4007 t0四面/原头；4008整η双头零面六行闭，4000真δsc/3998全27；3971尾冻结。"
+      "- 外均值5：3969全4+1、3991全3+2 p0、4004 e2整HA、4008η双头零面闭；4005–4007 t0头已付，4009全15/固定7唯一FIRST登记待返；3971尾冻结。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端闭。三邻u0分歧3994整E8/首一ω二次，3990三阶unit、3992邻θ尺度、3998全27/六mean/真γD、4000真δsc、4003两η头理想=(2b+Rα)已成。[4008整个η双头零面六原行普通排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md)用旧U*/C4完整误差给两个同点四重极式；保全部三实际邻点及无穷远，以支持G(1,s)=(s−ρ)^3和15子式伴随接原源。全部E8根经模3非零位置及零剩余三阶det/27≡2证明满秩；整8维固定有理CCᵀ伴随返原1，故仅准确分歧上f*与2b+Rα付unit、两η头理想1，单头仍可零。已交整个η位置商≤16及真D列ηunit两纯稿待核，尚未闭全分歧；3971尾冻结。4004固定K/e2整HA原闭（真jet→QH，完整四维7整node伴随），单HB/HC保真实x0入口、无活动余根/外部H重根、双差七值和其它分拆继续；未称一般211/ISP完成。"
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0原闭、u/A/c/p已付；3993十V、4001 Δ两头、4002一般I4原cover保。t0的3996双参、4005整D0/Dhalf/W0闭及RB真恢复、4006整v0、4007 B/半权/QB原头和N2两向合成均成。[4009完整15源/固定7源唯一FIRST](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-input.md)冻结source dcbf188/input7f8d24：真实ε³⊕δ²乘法、完整D/T1/P/N/Eraw先形成，7字面恢复零及NB1依赖准确区分；七源固定次序在QQ(x)[D]带全15标签gcd，只测一次S^deg(g)，S仅旧c/gD/D/(2D−1)/T及实际p/A/Z/W分子。全部QQ(x)分母清到Dx，必须NUM/DEN及全15 RAW回乘才给必要C(x)，只剥旧c，未知x全保。120秒/1GiB/135含imports/定义，已全文静核、0预执行，当前仅登记待返；不提前称t0或一般3+2空，未续旧资源尾。"
     ]
   ],
-  "indexEntry": "- **完整原普通排除／三邻u0准确分歧的整个η双头零面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md)：以真实三邻共同三次支持完整作用两个同点四重极式，保六行十五子式和无穷远。全E8各特征零根由完整模3/零剩余三阶论证覆盖，整八维固定有理伴随给普通原1；因此仅准确分歧上两η头共同生成1，未支付任何单头或排空全分歧。",
+  "indexEntry": "- **唯一新数学目标登记／准确t0全十五原源与固定七源普通投影** — [完整输入](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-input.md)；[完整源码](notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542.py)。808行source、324行input全文静核，0预执行。完整真乘法/D/T1及P/N/mean先形成，固定七源带全十五标签，唯一S^deg(g)目标；成功必须清全QQ(x)分母及回所有RAW来源，仅剥已付c并保未知x纤维。内120秒/1GiB/外135，当前不预报结果。",
   "logLines": [
-    "4008 final93fe6a387adb735e051585434b3db5b84ea5bcf6/16467B/572拆行/SHA256 d8de05a2c6015523657230148a9b2339ddbf931f46857088ca2ec30126d2a580。root全文核原来源/K逆/六行/全常数返回，lit独核§6–8全部算术；旧793仅补明确Sym5逆将t误差返原齐次系数，0程序。",
-    "旧U*/C4直接给t4/t5的完整I+(f*)误差，不先倒ΘA；三个真实邻点支持G保原无穷远，字面G(1,s)=(s−ρ)^3。原K逆两完整极式向量形成6×4矩阵，15个adj都返同一六原值与旧支持单位。",
-    "模3所有x≠0满列秩（保x1例外）；全E8/5首一3整及L≡2保全部根。ρ余0时s=3u、ρ=3c且u/c余1，固定四行det/27≡1+c²=2，无根丢失。全部15子式在整八维代数生成1，以8×120列矩阵CCᵀ固定有理正det/adj定义普通证书。",
-    "完整E8/Rρ/帧逆/低jet差商逐层返原1，付准确分歧f*=−d(2b+Rα)/H*和两η头共同理想1；单头/全分歧/未知θ尺度仍保。整个η位置商与真D列η单位已交待核；既刊3988所有非零余式及3971冻结尾状态不变。"
+    "4009冻结source dcbf188e1b17724f81f6205c2ac29e4608f22832/26987B/808拆行/SHA256 e0e296d0dcf2b83c995e9b4644fd309b3188d5529fda384a98050ef98f5fbd19；input7f8d24e7b5461506577baf17120a71bc0a2dc44a/11749B/324拆行/SHA256 6831ff080369175d5d1f2e3de45de19cc6a26791e99dfe4269c9cfbd0c99370b。root逐字全静审，未改未预执行。",
+    "全部15实际P/N/mean由ε³⊕δ²真乘法/D/T1生成；E0直接完整Eraw而非手写简化。七字面零indices0/1/3/5/6/10/11，NB1保真实依赖；固定七剩源indices2/4/7/8/12/13/14按原序带15标签全扫。",
+    "唯一目标S^deg(全gcd)只作一次普通除法，S完全来自旧准确t0付款c/gD/D/(2D−1)/T/p/A/Z/W的actual NUM，分母限c/gD。成功才清全部QQ(x)分母Dx并验证全15 NUM/DEN和RAW原普通回乘；只剥全局c，未知x纤维全保，无因式/换幂/换源补算。",
+    "唯一invocation ISP-8542-20261130-unit32-tzero-full15-fixed7-4009-first；内120秒1GiB外135覆盖导入/全部定义/形成/返回。此前全t和p0不是本入口，未调用旧数学函数或续冻结尾；结果只按实际已完成checkpoint解释，普通ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-head-zero-six-row-physical-exclusion.md",
-      "blob": "93fe6a387adb735e051585434b3db5b84ea5bcf6",
-      "sha256": "d8de05a2c6015523657230148a9b2339ddbf931f46857088ca2ec30126d2a580"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542.py",
+      "blob": "dcbf188e1b17724f81f6205c2ac29e4608f22832",
+      "sha256": "e0e296d0dcf2b83c995e9b4644fd309b3188d5529fda384a98050ef98f5fbd19"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542-input.md",
+      "blob": "7f8d24e7b5461506577baf17120a71bc0a2dc44a",
+      "sha256": "6831ff080369175d5d1f2e3de45de19cc6a26791e99dfe4269c9cfbd0c99370b"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-unit32-zero-odd-jet-full15-fixed7-first-8542",
+    "invocation": "ISP-8542-20261130-unit32-tzero-full15-fixed7-4009-first",
+    "sourceSha256": "e0e296d0dcf2b83c995e9b4644fd309b3188d5529fda384a98050ef98f5fbd19",
+    "inputSha256": "6831ff080369175d5d1f2e3de45de19cc6a26791e99dfe4269c9cfbd0c99370b"
+  }
 }
