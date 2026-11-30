@@ -206,5 +206,15 @@
       ]
     },
     "continuum_held_over_D_status": "The terminated original run does not provide a completed whole-geometry or smooth-family held/D certificate for this exact terminal field. Report any endpoint STL ratio separately with its polygonal scope."
+  },
+  "browser_verification": {
+    "run": 46385353860,
+    "job": 141734258247,
+    "published_commit": "12c793a0e56c2c78936a897cef7253ecd0fcc1da",
+    "html_sha256": "75280976291b4ae5d4fcd0437927f857cb36a1f2243927e516d25f3131139116",
+    "verification_script": "topics/visible-flexible-closed-surface/Astra-render-5240f468-20261130/renders/verify_viewer.py",
+    "report": "topics/visible-flexible-closed-surface/Astra-render-5240f468-20261130/renders/torus/37adc-seven-grid/viewer-check.json",
+    "screenshot": "topics/visible-flexible-closed-surface/Astra-render-5240f468-20261130/renders/torus/37adc-seven-grid/viewer-check.png",
+    "scope": "Actual offline Chromium playback of this exact self-contained HTML; all 17 true samples and controls checked. No external requests or browser errors."
   }
 }

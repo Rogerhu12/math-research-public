@@ -1,0 +1,457 @@
+{
+  "scope": "Actual delivered artifacts read back from disk. Mesh checks are finite numerical checks; physical held/D and full Gram certificates remain those in each README and provenance.json.",
+  "auditor_sha256": "94afdc686f1cdb86edec720d8cc0e9c5cecd763a5f96d660ca89f463e9f1971d",
+  "camera": {
+    "azimuth_degrees": 95,
+    "elevation_degrees": 48,
+    "orthographic_half_height": 2.8,
+    "focal_point": [
+      0.25,
+      0.4,
+      0.0
+    ],
+    "viewport": "Square PNG panels; HTML preserves this field of view along the shorter canvas axis"
+  },
+  "entities": {
+    "torus/r372-cartesian": {
+      "physical_identity": "b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73",
+      "frozen_reference_identity": "62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5",
+      "original_science_run": 46349906961,
+      "original_science_commit": "698e07baa6cf46ed1944ac39b8be601d9503d370",
+      "render_reconstruction": {
+        "run_id": "46373430066",
+        "run_attempt": "1",
+        "source_commit": "2432c5166b8a48635deb883856d33535b037c029",
+        "branch": "torus-a",
+        "geometry_sha256": "31f28970ab044062e50270ce6d90826282c7dd43b660e74d9f8b5b31829c1646"
+      },
+      "original_published_animation_commit": "0e9b7c3c414842ade60725975fea8bd0c340157f",
+      "all_original_position_payload_bytes_unchanged": true,
+      "provenance_file": "torus/r372-cartesian/provenance.json",
+      "actual_position_payload_sha256": "78dcd50d3d2d3b654184038ffdadc0db1cba6d1b755ea2fc37ec4253560ab6c9",
+      "all_17_H_frames_byte_identical": true,
+      "held_vertices": 2401,
+      "all_phase_projection_bounds_xy": [
+        [
+          -1.0789165800726284,
+          -1.9308269182472646
+        ],
+        [
+          2.3612968259676417,
+          1.941719434512169
+        ]
+      ],
+      "minimum_square_viewport_margin": 0.43870317403235815,
+      "all_phase_depth_range": [
+        -1.9357705560831815,
+        1.7504373359741723
+      ],
+      "serialized_STL_readback": {
+        "t0.stl": {
+          "vertices_from_serialized_coordinates": 14268,
+          "triangles": 28536,
+          "edges": 42804,
+          "Euler_characteristic": 0,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 2.1145805019118977e-05
+        },
+        "t1.stl": {
+          "vertices_from_serialized_coordinates": 14268,
+          "triangles": 28536,
+          "edges": 42804,
+          "Euler_characteristic": 0,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 2.1145090284759566e-05
+        }
+      },
+      "current_viewer_checked_offline": true,
+      "files": [
+        {
+          "path": "torus/r372-cartesian/README.md",
+          "bytes": 4305,
+          "sha256": "6627978366ae243f1a715244d6ee937f7ac037547b851ed1cfe1bf23f86d1794"
+        },
+        {
+          "path": "torus/r372-cartesian/animation.html",
+          "bytes": 1043944,
+          "sha256": "152a6ae3000694dbfd9945960fc6a74183bbad485a0c1a87acca046c9fec5bdf"
+        },
+        {
+          "path": "torus/r372-cartesian/mesh-diagnostic.json",
+          "bytes": 1645,
+          "sha256": "bf702aa04d281a774132bf7a9a2b4c921988a2316371925651c2a6414256f4e0"
+        },
+        {
+          "path": "torus/r372-cartesian/preview.png",
+          "bytes": 54830,
+          "sha256": "939f4490e5c3db8b9495f34d3a6eaa7b37185bcd6b20e0101a9c04ef66c43ed6"
+        },
+        {
+          "path": "torus/r372-cartesian/provenance.json",
+          "bytes": 23690,
+          "sha256": "9a510f143d37eded46f9cca1f2d731830646aba571b58ea244c3e4c0bfc51948"
+        },
+        {
+          "path": "torus/r372-cartesian/render-report.json",
+          "bytes": 2817,
+          "sha256": "3af44d19e609449dbbffd51688085a8a465669822ec20c443e54ef56251cfaa7"
+        },
+        {
+          "path": "torus/r372-cartesian/surface.png",
+          "bytes": 189619,
+          "sha256": "e725b216e5a1fcf076764587036436c2e7647bb9020ee779361c9bbf24ee6c2b"
+        },
+        {
+          "path": "torus/r372-cartesian/t0.stl",
+          "bytes": 1426884,
+          "sha256": "7060fde917076e8463f0698dcd67a3c22a8747188093aebad1352df97d63d844"
+        },
+        {
+          "path": "torus/r372-cartesian/t1.stl",
+          "bytes": 1426884,
+          "sha256": "69aaeb6404340d73017d4cf9cde13d7c16b330ddb5b6793cfdc6686ae5352af2"
+        },
+        {
+          "path": "torus/r372-cartesian/viewer-check.json",
+          "bytes": 1139,
+          "sha256": "e4f59677f1b363005d4a4ab26ae22773278d84eeb881a55c3b34df196fcaee4b"
+        },
+        {
+          "path": "torus/r372-cartesian/viewer-check.png",
+          "bytes": 46479,
+          "sha256": "346cfb64520fe42cd5a1a793fd88c064cf9ea116f443c1e3645f1c931cf2a524"
+        }
+      ]
+    },
+    "torus/37adc-seven-grid": {
+      "physical_identity": "3cb0f7ee942db69e29468c0e483865adbc06f182f877ca94915b572260e9f982",
+      "frozen_reference_identity": "37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
+      "original_science_run": 46341709794,
+      "original_science_commit": "0bbb386e1531a504fc3a3d0c4a7b2da61d02c514",
+      "render_reconstruction": {
+        "run_id": "46373430066",
+        "run_attempt": "1",
+        "source_commit": "2432c5166b8a48635deb883856d33535b037c029",
+        "branch": "torus-b",
+        "geometry_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387"
+      },
+      "original_published_animation_commit": "f6b326f3cdcd7dbe001924ce99b2f960dfd448eb",
+      "all_original_position_payload_bytes_unchanged": true,
+      "provenance_file": "torus/37adc-seven-grid/provenance.json",
+      "actual_position_payload_sha256": "60e7644de1083e0f3f54f17617869b81c1f13fe3431f91cbf29dbdc6fa260158",
+      "all_17_H_frames_byte_identical": true,
+      "held_vertices": 2401,
+      "all_phase_projection_bounds_xy": [
+        [
+          -1.0789165800726284,
+          -1.9308269182472646
+        ],
+        [
+          2.3612968259676417,
+          1.941719708499905
+        ]
+      ],
+      "minimum_square_viewport_margin": 0.43870317403235815,
+      "all_phase_depth_range": [
+        -1.9357708363180703,
+        1.7504373359741723
+      ],
+      "serialized_STL_readback": {
+        "t0.stl": {
+          "vertices_from_serialized_coordinates": 14268,
+          "triangles": 28536,
+          "edges": 42804,
+          "Euler_characteristic": 0,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 2.1145805019118977e-05
+        },
+        "t1.stl": {
+          "vertices_from_serialized_coordinates": 14268,
+          "triangles": 28536,
+          "edges": 42804,
+          "Euler_characteristic": 0,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 2.1145090284759566e-05
+        }
+      },
+      "current_viewer_checked_offline": true,
+      "files": [
+        {
+          "path": "torus/37adc-seven-grid/README.md",
+          "bytes": 5469,
+          "sha256": "d3fac57e6378694d52fafabbbea12e5b4e527fcf9a0c5718ad9589a2df30c23a"
+        },
+        {
+          "path": "torus/37adc-seven-grid/animation.html",
+          "bytes": 1043774,
+          "sha256": "75280976291b4ae5d4fcd0437927f857cb36a1f2243927e516d25f3131139116"
+        },
+        {
+          "path": "torus/37adc-seven-grid/mesh-diagnostic.json",
+          "bytes": 1645,
+          "sha256": "ac75daf37a9cd7002b84eb11d535c06fd163e0221b3ddb1805daf2b8742e2883"
+        },
+        {
+          "path": "torus/37adc-seven-grid/preview.png",
+          "bytes": 54283,
+          "sha256": "49e6dc7f32ba3665b93a22d48f5c223ac6339bcc6a171d5424d8191aefe93aa5"
+        },
+        {
+          "path": "torus/37adc-seven-grid/provenance.json",
+          "bytes": 10528,
+          "sha256": "37a68516315d7f4fe05b3dd85d28cd39f7c874adc341c19d6233f4420b7f26af"
+        },
+        {
+          "path": "torus/37adc-seven-grid/render-report.json",
+          "bytes": 2808,
+          "sha256": "f35e5223b451e584cefb163728d635dba04a1eb8388438e4fa277f18e20c87bd"
+        },
+        {
+          "path": "torus/37adc-seven-grid/surface.png",
+          "bytes": 188806,
+          "sha256": "c5cf583e0084a0231bea91a8674d1ae760d767e42d38f0fa0fb40a7d93794420"
+        },
+        {
+          "path": "torus/37adc-seven-grid/t0.stl",
+          "bytes": 1426884,
+          "sha256": "f109426144e9fb974ced9b6fdd130d984e1f3a9b0b546c692fad72a266e5482a"
+        },
+        {
+          "path": "torus/37adc-seven-grid/t1.stl",
+          "bytes": 1426884,
+          "sha256": "4ec0f5ed1d7d6e9e95f995aa6b14c6524c78348d82e0ad666624137c1c59f948"
+        },
+        {
+          "path": "torus/37adc-seven-grid/viewer-check.json",
+          "bytes": 1139,
+          "sha256": "aa65274bdfb8d65533001cbc0bbbd3eac177a65a87a2f72325ab0f0db1c96010"
+        },
+        {
+          "path": "torus/37adc-seven-grid/viewer-check.png",
+          "bytes": 45855,
+          "sha256": "bf20defbbbaef0a6e12c561486ebd15d6696af14305aae2e80e0026678675eb9"
+        }
+      ]
+    },
+    "strong": {
+      "physical_identity": "b02ccbaa1406977ae113346c0a226e5ff16d886ec9f94032d44182392866a0d4",
+      "frozen_reference_identity": "2d9f977409cb05cb7c4e91ac0dccdb6b7476e13b1af783653e4e46ea27c2938c",
+      "original_science_run": 46337706569,
+      "original_science_commit": "9325f0563c7193430c038175ebf45067763282dd",
+      "render_reconstruction": {
+        "run_id": "46372104906",
+        "run_attempt": "1",
+        "source_commit": "1554dd999b904f8e0c44b1d5ebde80df56ade0f9",
+        "branch": "strong",
+        "geometry_sha256": "08fcf79ae241a6bdc0277c1aeb34ea19073bb069e88cdd71bd4b26b8b2db2450"
+      },
+      "original_published_animation_commit": "bba8fe80c58a9ead02545beb06f677d9ae239237",
+      "all_original_position_payload_bytes_unchanged": true,
+      "provenance_file": "strong/provenance.json",
+      "actual_position_payload_sha256": "db5ea864bceb1bace037baf074ac8e8ce34fd2aca83a5cdcd9194afbe88c8631",
+      "all_17_H_frames_byte_identical": true,
+      "held_vertices": 2401,
+      "all_phase_projection_bounds_xy": [
+        [
+          -2.5013453810595667,
+          -1.3989061138716865
+        ],
+        [
+          1.649437369554577,
+          1.9161500853874534
+        ]
+      ],
+      "minimum_square_viewport_margin": 0.2986546189404331,
+      "all_phase_depth_range": [
+        -1.9377868182345952,
+        1.4720336226861346
+      ],
+      "serialized_STL_readback": {
+        "t0.stl": {
+          "vertices_from_serialized_coordinates": 12883,
+          "triangles": 25762,
+          "edges": 38643,
+          "Euler_characteristic": 2,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 3.848666048980598e-07
+        },
+        "t1.stl": {
+          "vertices_from_serialized_coordinates": 12883,
+          "triangles": 25762,
+          "edges": 38643,
+          "Euler_characteristic": 2,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 3.8462652973692e-07
+        }
+      },
+      "current_viewer_checked_offline": true,
+      "files": [
+        {
+          "path": "strong/README.md",
+          "bytes": 5470,
+          "sha256": "1f99b5000c9ba4a45191e1b0d95d18e339b1ab1cbd7a9c820b374ffaa7008ad0"
+        },
+        {
+          "path": "strong/animation.html",
+          "bytes": 1092442,
+          "sha256": "43578b28f1fd3020a1ff29a2d95af48a3571232299224110104de82ac6bb0878"
+        },
+        {
+          "path": "strong/controls.json",
+          "bytes": 86293,
+          "sha256": "eb142b1802f6d7ff6982074533c361fdc0d3c6b844d56fa21924af6bcad595ee"
+        },
+        {
+          "path": "strong/display-quadrature.md",
+          "bytes": 2951,
+          "sha256": "8aa8f9a0cb1953adca5d1e7e9d96f71291971d035477dba4b78f835f4e3f16d3"
+        },
+        {
+          "path": "strong/preview.png",
+          "bytes": 70350,
+          "sha256": "5453678c978b5f5a39407fee5e922bb32d818fdc370d17ef1771434ed81875fe"
+        },
+        {
+          "path": "strong/provenance.json",
+          "bytes": 7719,
+          "sha256": "d57d4cc9ab82496422564780eb4049d33cee6bfdcb00e4441d46c9f508760f0a"
+        },
+        {
+          "path": "strong/render-report.json",
+          "bytes": 2763,
+          "sha256": "a90a036d2b5cd8035886314f17e17c513fe85654b95e1d72819e0e4b0b54db46"
+        },
+        {
+          "path": "strong/surface.png",
+          "bytes": 329326,
+          "sha256": "15c41efa17c11f841059a891a68f944e0da9f6f7169fad1e91689c2708c4b450"
+        },
+        {
+          "path": "strong/t0.stl",
+          "bytes": 1288184,
+          "sha256": "45d1407925396f6e30de7397090ad3eacf362ce4034ccfb5bbd42eb515093414"
+        },
+        {
+          "path": "strong/t1.stl",
+          "bytes": 1288184,
+          "sha256": "e8573d8fbebe5bdcd650443ea3b99e4109c0f0033400c4239befabcaf321336e"
+        },
+        {
+          "path": "strong/viewer-check.json",
+          "bytes": 1140,
+          "sha256": "b9a83d9b9bc86a9bc4def7bd9787dcb73b21fbd18e9fc663e865277f587f32eb"
+        },
+        {
+          "path": "strong/viewer-check.png",
+          "bytes": 67962,
+          "sha256": "658a7fea64850b8c1e5947ea0fd427e5c1c32ea39496a68b454ce5437aab172b"
+        }
+      ]
+    },
+    "crown": {
+      "physical_identity": "97ee90654c9fb86399956ab7e970631eadfc8aa340d5d8247b7eae7e88a61942",
+      "frozen_reference_identity": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
+      "original_science_run": 46353209359,
+      "original_science_commit": "77dd03521454f34d2d34e00fef27d042c91b4ff6",
+      "render_reconstruction": {
+        "run_id": "46371838297",
+        "run_attempt": "1",
+        "source_commit": "9547a32e38e92a0bcaefdf76531df92f82aa3111",
+        "branch": "crown",
+        "geometry_sha256": "8c3ea17a06eba7495c98d3a1d52e16a237f60cf8c847f74cdc420bb2eebbe05c"
+      },
+      "original_published_animation_commit": "cd0c766061c2388f3f41c5811ddcdbc0f60924bb",
+      "all_original_position_payload_bytes_unchanged": true,
+      "provenance_file": "crown/provenance.json",
+      "actual_position_payload_sha256": "b6880f6268576b8fc6ce2aef713194f58de4257bc792cfe9ceb6669657d4cefd",
+      "all_17_H_frames_byte_identical": true,
+      "held_vertices": 2401,
+      "all_phase_projection_bounds_xy": [
+        [
+          -1.0789165800726284,
+          -1.9308269182472646
+        ],
+        [
+          2.3612968259676417,
+          1.9988130782127103
+        ]
+      ],
+      "minimum_square_viewport_margin": 0.43870317403235815,
+      "all_phase_depth_range": [
+        -2.0063297524445813,
+        1.8077218220002167
+      ],
+      "serialized_STL_readback": {
+        "t0.stl": {
+          "vertices_from_serialized_coordinates": 14704,
+          "triangles": 29408,
+          "edges": 44112,
+          "Euler_characteristic": 0,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 8.78968488236416e-06
+        },
+        "t1.stl": {
+          "vertices_from_serialized_coordinates": 14704,
+          "triangles": 29408,
+          "edges": 44112,
+          "Euler_characteristic": 0,
+          "closed_oriented_after_coordinate_welding": true,
+          "minimum_double_triangle_area": 8.789672854225045e-06
+        }
+      },
+      "current_viewer_checked_offline": true,
+      "files": [
+        {
+          "path": "crown/README.md",
+          "bytes": 4645,
+          "sha256": "ecc4e4aa206b0fb5478fd52ce3d144d71456dfbba6d685154f491b8a6957a09a"
+        },
+        {
+          "path": "crown/animation.html",
+          "bytes": 1042998,
+          "sha256": "f6a540e310928b6dbc97a332b3617940f8f9abf2a40d8260c754321e65331b53"
+        },
+        {
+          "path": "crown/preview.png",
+          "bytes": 61460,
+          "sha256": "84590ca610ed0ed11ac330968eae30034c1caca632297796976778751c40e567"
+        },
+        {
+          "path": "crown/provenance.json",
+          "bytes": 7088,
+          "sha256": "1947401a5c7b2d68360aa8b0dca65dafa96266750032fa35d1341df7a4ed0a1b"
+        },
+        {
+          "path": "crown/render-report.json",
+          "bytes": 2759,
+          "sha256": "22d496acae1c502b3eaa6e6ef6b759eea2a5a776af2ad1904b1e2038d0948251"
+        },
+        {
+          "path": "crown/surface.png",
+          "bytes": 232215,
+          "sha256": "22f5ad4e0fb3a0bc6cfe2c70524c16787aa9e5e2106f11dc9ce2dd61514eca9a"
+        },
+        {
+          "path": "crown/t0.stl",
+          "bytes": 1470484,
+          "sha256": "aad620eb6b019f8455b9441e6684700120faedcf880cdb6d51bcce603f8cc75a"
+        },
+        {
+          "path": "crown/t1.stl",
+          "bytes": 1470484,
+          "sha256": "7c512d821d99dbdc9a4845d87d2c7da439999d6accfa053d156fa1ee74d15dc2"
+        },
+        {
+          "path": "crown/viewer-check.json",
+          "bytes": 1140,
+          "sha256": "75c7e591a6c4d05f7b81f0721fd509594655180f6de6c7aeca2fe3fb846c0f1e"
+        },
+        {
+          "path": "crown/viewer-check.png",
+          "bytes": 52188,
+          "sha256": "866909b17abd296e2955aa2e55519b4ba20bb189a2e976751ebe1e7af12f13c8"
+        }
+      ]
+    }
+  }
+}
