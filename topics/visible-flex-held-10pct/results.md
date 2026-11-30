@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R148：两固定平帽中四个可辨认Hölder点](results/R148-four-distinct-holder-markers-on-two-fixed-planar-caps.md)：严格证明不同正则指数、仿射独立四点排除全部E(3)同余，并给共同g与支撑/reach/整像位移扰动预算。须真实固定平帽和同场全局几何，不替代完整族。
+
+- [R147：保留完整材料曲线的共享C²表示及连续整肩界](results/R147-complete-material-core-and-continuous-shoulder.md)：严格保Γ−P及全角导数；真实λ=.77571875的404480闭盒证K<3.1、support>.4361888、位置范数<1.5363854。实际metric仍超门，闭帽/准确λ1/全族另付。
+
 - [R145：真实三重联解闭球面的全域几何与原g](results/R145-threefold-joint-closed-sphere-and-normal-tube.md)：已证同一C²嵌入单态reach≥2/7、D<2.85460及连续全域原g误差<1.960e−7，准确实数端口与极点均已付。全族、固定宏观H与10%变化继续。
 
 - [R144：准确宽圆弧与真实G=.34的完整核心](results/R144-broad-exact-material-arc-with-interval-support-and-angular-projection.md)：已证k=.72/S=.83、整圈κ∈(.685,1.88704)、唯一材料控制与同场握持预算D≤3.5252。其实际原肩投影显著减小；完整3D联解和reach仍另付。

@@ -42,6 +42,7 @@ def read_field(source,packet):
         if digest(packet/name)!=meta[key]:raise ValueError("Different full field "+name)
     with np.load(packet/"state.npz",allow_pickle=False) as z:
         rawx,rawy,p=z["x"],z["y"],z["p"]
+        saved_pscale=np.asarray(z["pscale"],float).copy() if "pscale" in z.files else None
     with np.load(packet/"physical.npz",allow_pickle=False) as z:
         s,coeff,H=z["s"],z["coeff"],z["H"]
         if not np.array_equal(z["p"],p):raise ValueError("Different physical parameters")
@@ -53,6 +54,10 @@ def read_field(source,packet):
     if digest(path)!=meta["port_file_sha256"]:raise ValueError("Different actual disk port")
     obj=model(cls,port,meta["requested_q"],meta["modes"],meta["fixed"],
               meta["reference_peak"],meta["turn_caps"])
+    if saved_pscale is not None:
+        if saved_pscale.shape!=obj.pscale.shape or not np.isfinite(saved_pscale).all():
+            raise ValueError("Invalid saved full parameter normalization")
+        obj.pscale=saved_pscale.copy();obj._core_key=None
     lam=float(meta["protection_homotopy"]);mu=float(meta["true_inlet_lift"])
     broad_protected.GROWTH=float(meta.get("support_gap_lambda_derivative",.18))
     broad_protected.TRANSITION=float(meta.get("broad_outer_transition",.65))
@@ -60,7 +65,10 @@ def read_field(source,packet):
     if "complement_core_anchor" in meta:
         from broad_complement_basis import install as install_complement
         install_complement(meta["complement_core_anchor"])
-    install_core(lam,mu,tuple(meta["turn_caps"]))(obj)
+    fixed_gap=meta.get("frozen_core_gap")
+    if fixed_gap is not None and not meta["fixed"]:
+        raise ValueError("The saved fixed physical gap requires the original fixed metric")
+    install_core(lam,mu,tuple(meta["turn_caps"]),fixed_gap=fixed_gap)(obj)
     obj.initial(p);flow=obj.flow(p[0])
     for key,attribute in (("intermediate_cone_length","intermediate_duration"),("final_cone_length","final_duration")):
         if abs(float(meta[key])-float(getattr(flow.actual_turns,attribute)))>2e-12:

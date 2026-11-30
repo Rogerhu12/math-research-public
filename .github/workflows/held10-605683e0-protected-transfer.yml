@@ -93,6 +93,7 @@ jobs:
       - name: Transfer the same complete tensor to its frozen original physical metric
         run: |
           python -m py_compile "$TOPIC/scripts/resume_605683e0/protected_prefix/physical_profile.py"
+          # The canonical cap factory lives in resume_605683e0/q20.
           python -u "$TOPIC/scripts/resume_605683e0/protected_prefix/physical_profile.py" --data "$RUNNER_TEMP/initial/protected-prefix/protected-tensor.npz" --provenance "$RUNNER_TEMP/initial/protected-prefix/provenance.json" --auxiliary "$RUNNER_TEMP/initial/protected-prefix/metric-auxiliary.json" --out "$RUNNER_TEMP/metric-physical.json"
       - name: Preserve the complete new field and actual readback
         if: always()
