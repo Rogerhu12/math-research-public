@@ -1,24 +1,29 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested_at_utc": "2026-11-30 02:34:22 UTC",
-  "purpose": "Continue the exact actual 9085 whole composite through six full seven-grid physical solves, compare against its own directed parent point, and pay the selected field's whole metric and remaining geometry.",
-  "workflow_commit": "84a5fbb7c1f5ec058d35bf98940eeac7acd05273",
-  "new_source": "0bbb386e1531a504fc3a3d0c4a7b2da61d02c514",
-  "historical_numeric_source": "41ece2da3582003af3ae0e95dc9f68c4fe2c63e8",
-  "original_parent_source": "66b39787205ac2f17f7c48d1939b286f95d42bf0",
-  "required_parent": {
-    "target": "37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
-    "field": "9085d7e73c3d4498965d35737fc2024789a40c23f217941d4a276a2a867598f5",
-    "coefficient": "cefb5e8ae0b7fbda67df131f05f658e6148228a3219f59cfc054ca8611caf56a"
+  "requested_at_utc": "2026-11-30 08:34:08 UTC",
+  "workflow_commit": "be4375d0b7c0c0868bbb9134f52c13989d2d07b3",
+  "scientific_source": "1a23e3c2af2a081c42ac9b57c37cd960c593a60a",
+  "physical_fixture": {
+    "run": 46379553786,
+    "job": 141715094176,
+    "source": "9faf083af2ec5de1cb44336d3c6e77fad8068f86"
   },
-  "new_rounds": 6,
-  "maximum_inner_steps": 16,
-  "peak_sites": 112,
-  "complete_original_grids": 6,
-  "extra_staggered_grid": true,
-  "marked_energies": true,
-  "coupled_material_and_normal_position_directions": true,
-  "continuation_geometry_angular": 32768,
-  "continuation_geometry_levels": 3,
-  "claim": "A requested actual computation. No new field, improvement or completed geometry is asserted before its own output."
+  "registered_inputs": [
+    {
+      "target": "37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
+      "terminal_whole_archive_sha256": "bbf9bbecd0ff8d700a8f107eb1b0a7934148086192b41902762d78005f98ff94",
+      "coefficient": "Read from the authenticated archive and recompute on the complete little-endian binary64 position tensor."
+    },
+    {
+      "target": "62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5",
+      "terminal_whole_archive_sha256": "b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73",
+      "coefficient": "1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8"
+    }
+  ],
+  "purpose": "Four successive actual Cartesian position stages with positive nonlinear and affine negative stretch pricing on the seven original grids.",
+  "maximum_physical_stages": 4,
+  "maximum_updates_each": 12,
+  "direct_parent_criterion": true,
+  "compact_frontier_stdout": true,
+  "no_artifacts": true
 }
