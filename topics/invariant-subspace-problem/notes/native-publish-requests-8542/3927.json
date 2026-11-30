@@ -1,0 +1,51 @@
+{
+  "number": 3927,
+  "message": "ISP 3927: register complete C26 constant fields and ordinary original multiplicities first",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-xi-zero-C26-whole-fields-FIRST-3927-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-xi-zero-C26-whole-fields-FIRST-3927-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 03:55 UTC终端再次不可用；暂用本题Actions真实部分pull/rebase逐条push与登记后唯一FIRST，恢复即回本地。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0已闭。[ξ0 C26全字段FIRST](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md)3927登记：完整QQ域/同s七源/17原标签、实际正单位与原重数DAG；仅ε+ξ0及交换ε−y0，待实返。3926的4+1单位后续q0纯闭链、uβ0 C27整字段、u0两头/e2同位置续；冻尾保索引。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；[3927 ξ0 C26全字段FIRST](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md)唯一120s/1GiB含必要参数重建，固定七序/原重数/17原标签全返，待实测；其余两chart零差保。3922 uα0闭，uβ0 C27字段、3925一般u0两首一mean图/e2同K位置续；闭面/冻尾保索引。"
+    ]
+  ],
+  "indexEntry": "- **FIRST登记／ξ0 C26全部QQ常数域与原重数普通回返** — [2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md)及[完整源码](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542.py)：既有七源必要C26在同预算内定义并匹配SHA，完整QQ因式/原重数乘回；每整域先形成七原分子和实际den，固定七序gcd，非恒gcd仅以实际旧atom正幂付款，全未付s因子保。每成功域真七原式加φ回乘，再按原重数有限差幂/乘积DAG回17原标签。29419ad9/68212B/SHAafbf8bdb，输入8756cd1a/23149B/SHA49458e68；0数学预跑，120s/1GiB/135含全部定义。仅ε+ξ0/交换ε−y0，未预报空性。",
+  "logLines": [
+    "3927新C26完整QQ字段输入全文与全部新增代码已读；此前成功七源C26只作同120秒内必要参数定义，匹配26次/27项/74056804，不重放冻结泛域尾。",
+    "每完整QQ[D]/φ保同s全根/降次/零源，七原分子及actual den先成；固定七序extended gcd后只可用原atom字面正幂，未付gcd整保，实际七原式+φ逐项返回。",
+    "29419ad9/68212B/SHAafbf8bdb与8756cd1a/23149B/SHA49458e68，恢复期已AST静查0数学执行；原φ重数经显示有限差幂DAG接17原标签，不宣称巨大全局展开或另两chart面。",
+    "03:55 UTC终端再次失效，复用本题原生runner真实pull/README差异检查/逐条push，唯一新调用在本登记发布后开始；私库03:41状态核相符，本次不重触发任一旧FIRST。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542.py",
+      "blob": "29419ad9da0933b0d28a331fdadd73675e9abf8d",
+      "sha256": "afbf8bdb04438ee63c7331cc70d30fa202f8d1e82cc6f4a2a7cae43836c67cd2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md",
+      "blob": "8756cd1a569d6d53bc74e7ee9ac30814dba0395b",
+      "sha256": "49458e68e78e621e2c46ca44695983f4da2efdf3680e1da2365b952447373763"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-two-pair-xi-zero-C26-whole-fields-first-request-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-two-pair-xi-zero-C26-whole-fields-3927-first\",\n  \"source\": \"2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542.py\",\n  \"input\": \"2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md\",\n  \"sourceBlob\": \"29419ad9da0933b0d28a331fdadd73675e9abf8d\",\n  \"sourceBytes\": 68212,\n  \"sourceSha256\": \"afbf8bdb04438ee63c7331cc70d30fa202f8d1e82cc6f4a2a7cae43836c67cd2\",\n  \"inputBlob\": \"8756cd1a569d6d53bc74e7ee9ac30814dba0395b\",\n  \"inputBytes\": 23149,\n  \"inputSha256\": \"49458e68e78e621e2c46ca44695983f4da2efdf3680e1da2365b952447373763\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": true,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"priorSuccessfulNecessaryCover\": {\n    \"degree\": 26,\n    \"terms\": 27,\n    \"sha256\": \"740568041a4acc788bf907c1e71e80c849ccbe82dc4b22259cd8db38ee4f9c93\",\n    \"run\": \"46344511467\",\n    \"job\": \"141603574164\"\n  },\n  \"completeOriginalSourceCount\": 7,\n  \"originalGeneratorCount\": 17,\n  \"wholeQQFields\": true,\n  \"originalFactorMultiplicities\": true,\n  \"fieldVariable\": \"s\",\n  \"fixedSourceOrder\": [\n    \"n1A\",\n    \"p1A\",\n    \"LA\",\n    \"LBN\",\n    \"LBP\",\n    \"LN\",\n    \"FQ\"\n  ],\n  \"fieldTarget\": \"literal original-unit support raised to complete source-gcd degree, or unit gcd; unresolved whole fields retained\",\n  \"globalOrdinaryPowerDifferenceDAG\": true,\n  \"unknownSOrNormInverses\": false,\n  \"scope\": \"epsilon-plus xi-zero and exact block-swap epsilon-minus y-zero only\",\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsDefinitionsAndNecessaryCoverReconstructionIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
+    }
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542",
+    "invocation": "ISP-8542-20261130-two-pair-xi-zero-C26-whole-fields-3927-first",
+    "sourceSha256": "afbf8bdb04438ee63c7331cc70d30fa202f8d1e82cc6f4a2a7cae43836c67cd2",
+    "inputSha256": "49458e68e78e621e2c46ca44695983f4da2efdf3680e1da2365b952447373763"
+  }
+}
