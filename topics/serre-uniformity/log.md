@@ -256,3 +256,11 @@
 - whole Φ/ϑ与原complete period及Abel列同运，逐r向量不变、I保持且各z*j−zj∈pI；保不饱和与inactive，不用I/pI嵌入环境。
 - root回读R1268/R1273并独核实际存在、各运输和参考依赖；全文纸证、H归档，原末列非包含仍OPEN。
 - 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 16:49:45 UTC读550b93f76b3a522134916ef7bf996f345a860c6e，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1561 真三同源与全标记Hecke–Cartier
+
+- 有向flex的保微分Tate形给字面Legendre Hasse；σ置换完整SS加两端，属四盖和Vélu总尺度锁到原物理三同源。
+- 原指数二权p+1 good T3 的二级标记由真实Tate尖锁定，全部有理函数上与Cartier交换，两无穷支及正确无乘子伴随均保。
+- Klein商Λ3的全部留数固定；两原S行的完整迹含特殊CM、B1、z0高极和z∞零输入，无有限域正性推论。
+- root逐式纸核全部尺度、迹/分歧与两无穷支；终端重试仍无可用process，根8文本路径继续，H归档，O0–O6全OPEN。
+- 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 16:55:51 UTC读f2860be3e45700a0cd62917bb141d6d6e52f76ea，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

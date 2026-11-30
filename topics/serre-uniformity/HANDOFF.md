@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：550b93f76b3a522134916ef7bf996f345a860c6e**（2026-11-30 16:49:45 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **a12f673a1dbbe03fa5ded9dc548442f6e1064884，2026-11-30 16:36:38 UTC**，由公开rules-sync run 46429182677 / job 142007019943 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：f2860be3e45700a0cd62917bb141d6d6e52f76ea**（2026-11-30 16:55:51 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **a12f673a1dbbe03fa5ded9dc548442f6e1064884，2026-11-30 16:36:38 UTC**，由公开rules-sync run 46429182677 / job 142007019943 / source 969be89895cb8adce7354df7dd7b05edd976c8a4 完成部分clone及pull；两README diff为空，filter=blob:none且clean。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 执行环境：14:46 UTC终端再次unavailable，R1541 CLI推送及R1543集成推送均确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；已有rules-sync在终端中断期间每小时实际部分clone/pull，根逐次读取全部README diff；本地恢复再真实pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-global-pure-Hecke-reference.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-oriented-three-isogeny-Hecke.md)、[完整open前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -34,13 +34,15 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真flex Tate形给v^(3N)(h+1)(h−2)P(B)=−g^nD_n，属4盖上σh=h/v与Véluμ=d₀/z*²保全附加CM点。原权p+1好T3=Tr(v^−aF(Bσ))，全函数域与S交换；其一次权转置为无乘子U3。Klein商Λ3 Cartier固定，原S₂/S₃全迹含SS/B1及z0高极、z∞零输入，不推非零。
+
 [R1559](results/R1559-original-full-oriented-three-torsion-lifts-and-elliptic-Miller-Cartier.md)原b/s先降Fp²，物理EF的[p]首−1锁Fr²=[−p]；四半点与三线双向有理对应给每个内SS全部24个L升点在L[p+1]。全部简单极给Φ_j的完整部分分式；真dlog m_P=κ_P+G(P)^pω/γ₀，Cη_j=ΣR_P^p dlog m_P且C³=C，保全SS/B1及原O常数，不称两和非零。
 
 [R1557](results/R1557-original-two-elliptic-Cartier-tests-and-complete-six-point-pole-clearing.md)原S_j=(L_j/6)(C_L(C_jSα)/ω)(O)，两固定C_j与G的全CM p次补锁相；Tr_h/B(GC_j)=γ₀d_j/L_j含全部常数及三进位。h=−1六点以逐点ML精确项全清，余全SS/B1六三挠端决定Cartier；单端单位不排原两和抵消。
 
-[R1556](results/R1556-original-two-CM-characters-and-complete-quaternion-neighbor-readout.md)母η²在同K的真导子4λ、level144权一角色锁定；O_K+O_Kj,j²=−2的6(p+1)范数p元给全部p+1像线及i<p唯一整邻居分解。原AI_G全部pi槽保−1/(72r)、mod4/λ角色及β̄′²/β′耦合；仅二进标记投影rank2，不把完整算子降秩，原两指定S行仍待排。
+R1554/56原W=C_pH_p含全p次补，指定两p²槽保r_e^(p²)/59940；η²导子4λ与全部Norm p四元邻居保−1/(72r)和β̄′²/β′耦合，仅二进标记rank2。十二cusps、固定两外函数与原指定非零边界均保。
 
-[R1554](results/R1554-original-full-CM-Wronskian-and-two-fixed-outer-functions.md)同一满六上actual W=C_p·H_p，H_p为导子λ、infinity type2p−1的两真CM theta，全部p倍项由所有cusps极界及指数残类唯一消净。原S₂/S₃精确读取固定(P_j°)^pΦ的p²槽，保r_e^(p²)和真实59940比例；倍二四次支显式给两外函数。R1279旧exact不重复算新，原指定槽非零仍待。
+
 
 R1551/52固定G/Φ、十二cusps与完整短p²窗、D^p=D/S²、全P3和J末W0保持；B0/B1/绝对Frob根及Tate反射不省，母theta不代指定非零。
 
@@ -84,4 +86,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1560已在actual P/p²构造规范正生成元并有限重构全ordinary像；global继续fixed-P实际中层j=(m−1)/2的总残数/共链，ν0单射不可替代该槽，whole仍同I/pI末行。O1 R1557/59全内升点和Miller已推，R1561真实3邻居根审，R1562惰性好ℓ的实际CM本征邻居继续原两行不相容，保全相位/B0/B1。O2 R1558同Z二次spin根审，实号互反自动仍开，继续原内部或p²输入。每小时实际rules-sync pull，O0–O6全OPEN。
+R1561已付真实3邻居、全有理Cartier交织与Klein全标记折叠；O1 R1562以惰性好ℓ和分裂ℓ的原CM本征输入构造实际weight p+3模形式，须保Ha_mod真权和两步惰性carry，继续原P2/P3及两S行不相容。global R1563用R1560的actual ordinary全p位读取旧u_N，须含literal H0/原根/same-reference，随后回fixed-P完整中层配对。O2 R1558同Z二次spin根审，实号互反自动仍开，继续原内部或p²输入。每小时实际rules-sync pull，O0–O6全OPEN。
