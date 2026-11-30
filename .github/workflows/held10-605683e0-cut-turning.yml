@@ -1,0 +1,65 @@
+name: Held10 common-height angular turning in two actual nonlinear joint returns
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-cut-turning.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - branch: q120
+            field: 15370794055
+            cutrun: 46406887770
+            cut: 15372366600
+          - branch: q145
+            field: 15370719165
+            cutrun: 46406351160
+            cut: 15372029246
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Verify current root and topic rules against the read revision
+        run: |
+          git fetch --depth=1 --filter=blob:none origin 3a433e3b6753e1e95169ac96832405b1eeae28dd
+          git pull --rebase origin main
+          git diff --exit-code 3a433e3b6753e1e95169ac96832405b1eeae28dd HEAD -- README.md topics/visible-flex-held-10pct/README.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ matrix.field }}
+          run-id: 46404846129
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/field
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ matrix.cut }}
+          run-id: ${{ matrix.cutrun }}
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/cut
+      - name: Check common-height total turning and its finite centered remainder
+        run: |
+          python -u topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/soft_turns/turning_cut.py --field "$RUNNER_TEMP/field" --cut "$RUNNER_TEMP/cut/geometry" --out "$RUNNER_TEMP/turning.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r139-turning-${{ matrix.branch }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/turning.json
+          if-no-files-found: error
+          retention-days: 90
