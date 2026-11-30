@@ -294,6 +294,7 @@ def main():
         hist.append(row)
         print('actual moving-frame Cartesian step',it+1,best[0],row,flush=True)
         np.savez(o.out/'field.npz',c=c,spans=s.spans,ks=s.ks,eps=s.m.eps,roots=s.m.bs,equator_multiplicity=s.equator_mult)
+    np.savez(o.out/'field.npz',c=c,spans=s.spans,ks=s.ks,eps=s.m.eps,roots=s.m.bs,equator_multiplicity=s.equator_mult)
     out=dict(parent=parent,reference=L.sha(np.load(o.reference)['c']),field=L.sha(c),accepted=len(hist),history=hist,initial=initial,final=[z[0] for z in observe(c)])
     (o.out/'actual.json').write_text(json.dumps(out,default=float))
 
