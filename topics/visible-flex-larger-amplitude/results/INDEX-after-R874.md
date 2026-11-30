@@ -67,3 +67,5 @@
 - [R1202 — A thick moving bulge with identical two-cap distances and scattering](R1202-a-thick-moving-bulge-preserves-both-complete-marked-caps-distance-function-and-the-entire-annular-scattering-law.md)。R1202完整厚鼓包平移保持两整marked帽全部边界distance函数及全Clairaut散射，reach≥1/D0<9.7/held>2/握≥2.26/E3。距离球面积直接给当前像任固定帽标号eps>.10；不能由端距/散射或C0 Gram推出全g。6720B三图/三标号/六jet完整源同刊，尚未运行。
 
 - [R1204 — An eccentric half-turn with finite sub-ppm metric and a fixed-image floor](R1204-a-thick-eccentric-half-turn-with-two-open-grips-finite-sub-ppm-whole-metric-and-a-two-dimensional-fixed-image-twist-floor.md)。R1204固定正h=.30 exp(−1e8)、真实闭双开握、全reach≥1/D<7.26/held=3.2；完整有限扭场relative Gram<5.90e−8但任2D同像重标有eps>3e−8下界，故不能冒固定g精化完成。真空间radial geodesic另排指定硬π外迹的准确厚填充；下一步须释放真实外迹/高度，不继续缩h。5895B任意指数六jet源同刊，尚未运行。
+
+- [R1203 — Two forced lower elliptic strips and a changed cap shape](R1203-the-two-lower-elliptic-strips-force-an-impossible-marked-return-even-when-the-disk-poses-are-free.md)。R1203在原R1199同g证明两完整下正K带强迫返回末切向，允许两帽独立任SE3与整个空间壁仍不能接指定clock180形状；只排exact，无ppm下界。真改下帽clock90/整下半刚移后，下半三Gram和上盘准确，完整C²嵌入/held>.547/握>.616，宏管和上半两行尚欠，只证正tube。
