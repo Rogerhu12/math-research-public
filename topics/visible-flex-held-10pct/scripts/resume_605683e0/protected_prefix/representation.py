@@ -57,6 +57,9 @@ def read_field(source,packet):
     broad_protected.GROWTH=float(meta.get("support_gap_lambda_derivative",.18))
     broad_protected.TRANSITION=float(meta.get("broad_outer_transition",.65))
     if meta.get("lift_window",[.5,.9])!=[.5,.9]:raise ValueError("Different physical reference window")
+    if "complement_core_anchor" in meta:
+        from broad_complement_basis import install as install_complement
+        install_complement(meta["complement_core_anchor"])
     install_core(lam,mu,tuple(meta["turn_caps"]))(obj)
     obj.initial(p);flow=obj.flow(p[0])
     for key,attribute in (("intermediate_cone_length","intermediate_duration"),("final_cone_length","final_duration")):
