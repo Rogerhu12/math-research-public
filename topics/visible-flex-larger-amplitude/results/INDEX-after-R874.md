@@ -393,3 +393,5 @@
 - [R1187](R1187-exact-temporal-principal-blocks-for-the-complete-R1165-physical-linearization.md)：全物理行时间主块保持同一阻尼模型，Run150完整科学源/参数；实际解与全域证继续。
 
 - [R1183](R1183-periodic-parabolic-reconstruction-on-both-moving-caps-and-the-entire-closed-turn.md)：全活动帽/turn真实周期G/M恢复，规定高度实径差>8%，目标整管继续。
+
+- [R1189](R1189-a-full-period-spatial-crossing-of-the-R1183-hard-station-with-its-entire-outer-return.md)：同R1165全空间过零环与完整外回转，内盘/径行/宏管仍欠。
