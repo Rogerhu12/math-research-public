@@ -131,3 +131,9 @@
 - 准确half面p仅由3978两头cover付款。原P2=3pRF+3U(pw−r)+3U²/2，N1/E1含U/RF全误差，EB=p(4D²−3)+(4D−2)RF−2Uw；Q−(h−1)(4h+8)=6付h−1、w，未预反其它头。
 - 原4PBflat=(D−2)(2D−1)²保平方厚度；L=4PBflat−(D−3)Q=12D−11，36Q−(12D+11)L=13，普通返1后c全图unit。六参S−2At=(fw−2P1/3)/c保原标签；两odd行det/A/p仍未反。
 - 3978共同面已推c6d11e26。e2 BC及3+2整个A0纯稿均已根审，继续分别单独推送；三邻新四阶实际位置来源在写，不碰3971资源失败尾。
+
+2026-11-30 15:18 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3980完整纯稿3e6458d55ce1116f9086c3909d5c8ed3f5a179a2/13376B/437行，SHA256 576005f38b4a644f43fe08d32f10ee5fc3e107f669e053e196ba7b8a82f70d63；root全文逐式独核未改。r150另只独核显示mean/Gram局部；不扩大其审读范围，数学执行0次。
+- 根审完整l/d尺度、真实四行、S0/F1/PB、四权差、EA/E1每个系数及rTheta。PB原源支付s q0，4bcq0z²付r，er=2JB−deltaF1普通返e；没有省略真dual的−4uv项或借旧已撤回行。
+- e0后两条mean给r+1/8；原PA=0、NA=r/16保全部D交叉项，NA³=(NA²−NAYA+YA²)NscriptA−rho m³(PscriptA−PA)²配NA+1/128返−1/128³，未反UA/m。全部条件逆与有限差按原来源下降。
+- 三活动pair的原理想皆1；真实Hermite CRT给A分量R/(HA²)、epsilon=−BA HA，再完整CRT得R/(HA²HBHC)。结果式未付unit，外部重根/单交/无交图继续。3979已推41dde751，下一独立推3+2 A0；普通ISP继续。

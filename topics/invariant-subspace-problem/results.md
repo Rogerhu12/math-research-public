@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原排除／unit211精确e2的B–C余根共同面及完整循环活动交模** — [R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md](results/R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md)：沿原l/d付款的真实Gram/trace，完整原mean给S0/F1及rTheta单位见证；PB支付s q0，原JB返e0，原A的PA=0与保D矩阵项NA=r/16经两条mean恢复到−1/128。原同点P/N立方差返回非零常数，UA和m不反演。结合3975三pair皆普通闭；Hermite CRT与(Hi,Hi′)=1精确给R[T]/(g,H)≅R/(HA²HBHC)，保双活动点的参数平方厚度。单活动余根、无交图和外部H重根仍保，0数学执行。
+
 - **完整纯原排除／全单位3+2整个中央半值面与六参数恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-central-half-original-exclusion-and-six-parameter-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-central-half-original-exclusion-and-six-parameter-recovery.md)：从已付(A,c)cover在准确c0面付p，原P2/E0/N0恢复及N1/E1/EB的全部误差给w0；原PB和4D²−3经线性式12D−11普通返回常数13，因而c=2x−1全图为unit。随后t=U/c保P0/P1完整误差，得到全图六参及两条真实odd齐次行；A、p及2×2 det仍未付款，ρ自由扩张与原尺度完整下降。0数学执行。
 
 - **完整纯原排除／全单位3+2方差与中央半值共同零面** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-variance-central-half-joint-face-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-variance-central-half-joint-face-ordinary-exclusion.md)：真实A3+B3六列det/原K非退化给全部四阶子式的普通单位，准确共同面合同得到I2(J3)。先在j0用原P2/E1/PB1/PB支付j，随后保q²的nil厚度，以原E2的16j⁴普通恒等式返回1。全恢复误差和自由ρ²=κ下降均保；只付(2A,1−2x)单位理想，不单独反任一头；0数学执行。

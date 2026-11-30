@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-three-plus-two-central-half-3979-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-BC-residual-3980-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974三邻u0完整六jet付H*后，[3977真实二jet普通覆盖与整个E8分歧位置模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-jet-cover-ramification-and-whole-E8-position-model.md)：1∈(I,x1,x2)，准确分歧理想I+(x1)上x2unit；实际五点Lagrange左逆支付中心比例，再付自曲率/自极式二阶头。原非邻D满足完整E8(s)，保全八维代数与双根平方，rho=(9AD−BC)/(2Delta0)的所有逆由普通源支付；同omega的四次切向余因子及三个邻点全根保留。分歧面及x1开图都未排。3971 c970只返全13/7/4规则/56列，剩42列与泛域/z14/C尾冻结。3970一般R全Nmean后3975精确e2 AB/AC余根共同面闭；BC新完整纯稿已核待推，单H及外部双根仍保。全J/JN/EZ/六S/固定K位置和双差七值/其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974三邻u0付H*，3977二jet普通覆盖、准确分歧、实际中心/曲率及全E8位置恢复都保；分歧支和x1开图未排，四阶真Pjet位置输入在写。3971只返56/98列，余列/泛域/z14/C尾冻结。3970一般R全Nmean与3975 AB/AC碰撞闭后，[3980整个H(B)=H(C)=0普通排除及精确活动交模](results/R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md)：真l/d可逆运输，S0/F1/PB付s q0，完整EA/E1的rTheta身份付r而返e0，原A同点PA=0与NA=r/16配mean给NA+1/128原来源，原P/N立方差返常数；不倒UA/m。三pair均闭，活动交模精确R[T]/(g,H)=R/(HA²HBHC)，保A位置nil修正与平方厚度；不付结果式或单HA/HB/HC，外部H双根及单活动交/无交图继续。全J/JN/EZ/六S/固定K位置、双差七值/其它分拆继续。
 2. rankH5：3969全单位4+1与single5已闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3972全3+2 u0闭；3976七参/15真源及3978(A,c)普通覆盖后，[3979整个c=2x−1=0闭面普通排除及六参恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-central-half-original-exclusion-and-six-parameter-recovery.md)：在准确half面由已付cover付p=A，真P2含全部U误差恢复F；原N1/E1给(h−1)w，真EB给4D²−3并付h−1，原PB与mean经12D−11返回常数13。整个一般图c因此普通unit；t=U/c、S=2At保原P0/P1误差，六参(x,A,D,F,t,w)和余两odd真行完整，未付其det或A/p。A0整面新稿已逐式核原N二jet与两六次必要式，待独立推；其它四分拆及真实位置继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
