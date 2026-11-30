@@ -467,3 +467,9 @@
 - 两个原covariant P/N一jet↔(u,δ)↔两固定K位置式双向普通；A germ中kR导数完整保。全G4 Hermite余式给ell(B)unit而非任一系数单头；真实S的Q/U比例和完整五个confluent误差给V=ζf5。
 - 根逐项核Lagrange泛函ζ inverse、实际cross-kernel与B Wronskian，七行四列的单位首项原组合保全部行/下降头/双活动A；只推出子式有原标签，不把Fitting必要式说成等价。
 - 根由完整N平移直接核KS=r⁴KB+3r³σPBJ、S实际P/N一jet消源及J(Q′S)单位，两个polar系数矩阵行列式亦普通unit。没有S/R mean、kRS或ell(R)单头付款；A/C原三次恢复继续，HBx0未空。
+
+2026-11-30 19:31 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4036纯稿a554c15f70f1025d21072ab808dda7547ffdfb48/7217B/310拆行/SHA25668c5ad63a238d0b646014fcb6c1fec3553027eb3965e0f8807f7d3fa0eaf9d2d根全文核；0程序/导入/试跑。
+- 根独立在x²=1−x/2内重算全部p/A/v/b/a/K/F/e/M，核K差−Δ/(2cpA)+(2px−A)χ/(2c)及真实PB/EB。χ0仅给w0，U/S/q/r/ell/t和N的完整T1项未删。
+- 手工核F25中u逆、D²/D³、P余4D+2x、E(2x)=2及显示Bezout；保整个不可约q2二次域两共轭。固定E,DE,D²E,P,DP各乘1/x十列由互素及度界独立，QQ常数det非零，adj与完整q2商给ordinary常数。
+- 全部原P0/J0/Δ/奇偶误差回填，得1∈(I,J0,χ)，只付J0图χ及χ0图J0；不迁一般单头、不改Γ0固定支持。整C58新全字段与整χ0原恢复继续，旧冻结尾不动。
