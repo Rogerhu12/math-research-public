@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R135：原 q20 固定 g 的有限误差 reach 障碍](results/R135-q20-fixed-metric-finite-error-reach-obstruction.md)：已证明原前缀 C⁰≤.0105、度量算子误差≤2e−6时，正曲率带的两次小球面积比较仍排除 reach≥.1D₀；严格差>7.09e−7 πT²。仅排指定输入与邻域，新低曲率设计继续。
+
 - [R134：新 reach 门下三组完整有理支撑核](results/R134-reach-tenth-rational-support-cores.md)：已证明 G=.1422/.145/.150 核的全角 rho>.320/.317/.310、准确平面直径、全相位直柱 reach 及第九谐波矩限制。完整闭图 reach 已付时 R118 可免新增柱；实际新肩尾、完整 D 与闭族仍待构造。
 
 - [R116：固定双帽与无圆化的准确三重母核](results/R116-cap-held-column-and-rational-threefold-core.md)：22项有理支持的全角ρ/h/位置界已由全整数Bernstein证书支付；柱.572给完整像δhold≥.285919412，条件D≤2.84时比例>.100675。设计与fixed-g的G规范保原维数/全部导数，实际新完整场仍待求解。
