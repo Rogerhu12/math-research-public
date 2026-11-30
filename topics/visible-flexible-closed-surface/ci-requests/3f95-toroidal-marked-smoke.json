@@ -1,9 +1,8 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "workflow_commit": "daec34ff45a44edc4f47be76d779ce449ea1cc15",
-  "source_reference": "immutable GITHUB_SHA of this triggering commit",
-  "fixture_commit": "719eb719",
-  "purpose": "Exercise the actual 175 by 278 physical spline, marked two-rim energy matrix, physical weak derivatives, nested transfer and nonlinear candidate evaluation before the next real torus continuation.",
+  "workflow_commit": "fc849a609bc00c178f82e97b9f9a23aa6e41de6f",
+  "science_commit": "65f70c644c116a5869cd6c54b21a12991a214de3",
+  "purpose": "Test the full 175 by 278 Cartesian tensor Jacobian, its physical adjoint, the normalized three-component finite difference and nonlinear reduction on a reachable fixed metric.",
   "no_original_field_reconstruction": true,
   "no_artifacts": true
 }
