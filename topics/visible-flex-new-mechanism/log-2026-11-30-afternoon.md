@@ -169,3 +169,13 @@ C[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle
 H16本次提交：仅接真42/15387458588，以容量根实际移两帽，先对同新径固定/原限幅/自由根逐项对照，再真三维场与12帽列联合。世界轴才把角常数当共轴yaw；偏轴保持真实角迹。原窗仅截正解与已移动实体之差，49×61新网、全半转双序球/整像同候选重新付费；未授资格，与45的H15分开。
 
 [完整物理公式](results/R935-realizing-a-free-capacitary-height-in-the-stationary-cap-positions.md)与核心32540b3c/入口09eab86b/请求e6a89fbd及visible-r935-physical-cap-flux-and-integrable-weighted-height-on-the-complete-shell.yml本次提交。保持同800b，真实两端半径按原内禀弧长混合；同端弦区间只用于当前端曲线。原正性Bernstein界与实际Galerkin节点另记，不拿未证连续性作为有限尝试前置。C整母线前批已真推53e5669c… /14:53:20 UTC，两轮规则未变。
+
+## 2026-11-30 14:59:19 UTC｜C五步真实几何有限过门与R938空间圈实际失败
+
+**R940C：固定宽帽/收腰g，当前首选为独立倾圈链。** [最新5空间0图](notes/R940C-the-controlled-meridian-and-three-further-noncircular-spatial-steps.md) run46443983025/job141936285289在原1步非圆体上加完整母线控制/末端水平.45及3全域场（.105/.022/.049），新增4步/79129453412ns；官档15391666075/62654B/SHA7bbc7f6a…。末83×199独立η.15651422（峰tube .5548780488/4.278880768），全部旧/工作网η≤.15651802；89角实体D9.967035793/held3.319686611=.33306659D/κτ.96545963/双序全yaw有限球4.44e−16/partner+.57039137。有限几何均过，连续reach及同g精度未成。上肩真曲率峰(.525,0)κ.96865272。下一从这真实体解固定C平方距标量及真实XYZ，不回初圆管；b²须按原g算，不冒当前实体法向支持平方。
+
+原独立1步run46441058353的η.08679更小但κτ3.64596/球+.06127失败；首binary端点故障另记419527652ns。完整[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)都须其全域条件。原8空间3图供体链与本5步链不混：run46437125506的η.406397/κτ1.035187、两真峰已刊，双峰后继run46441688379仍待返。[精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)reach≥1.08/D<10.8且宏动0，不代此5步形。
+
+[715实际返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210/job141929145266已8工作0全门/368755855965ns，官档15389917664/76803B/SHA1d625b03…，q30c0a099…；Dmax4.264372403、独立η5.955828/κτ2509.663/联合宏比.0376427。384母线左弦1.612128>1.25、右.862241<1，但两turn超额.846052/.119567；外部新minλ.0004730199在(2.9448611111,3.5342917353)，另一坏点(3.205,.5890486)。仅中带三Gram约3e−15。下一从此末态接真分数幂硬端，中心平移与实际两翼宏源分字段，整壳重新测。
+
+H16真自由容量帽后继已实际推0d765ec8… /14:54:43 UTC，2轮规则未变。45/42的被钳腰原定义三Gram精确，H9已付开领误8.88e−16；其余最坏径Gram在中央y≈.52–.53，不新增腰自身纠错重跑。
