@@ -163,6 +163,34 @@ def fixture():
     if not(qerr<1e-6 and max(fd)<5e-5 and H<1e-12):raise ArithmeticError((qerr,fd,H))
     return dict(native=EXPECTED,orders_10_14=qerr,position_and_derivative_fd=fd,grip=H)
 
+def observe(nx,ny,nt):
+    source=Surface(12);seed=source.s
+    x=np.unique(np.r_[np.linspace(0,seed.END,nx),seed.FLAT,seed.FLAT+seed.LENGTH*np.arange(9)/8])
+    y=np.unique(np.r_[seed.Y_KNOTS,np.linspace(-4*seed.WIDTH,4*seed.WIDTH,ny),seed.H_CENTER])
+    rule=Rule(seed,x,y,12);gt=rule.target();target=seed.frozen_metric(x,y,12)
+    e,f,u=np.moveaxis(target,-1,0);b=f/e;d=u-b*f
+    peak=0.;orig=0.;mixed=0.;long=0.;trans=0.;curv=0.;where=None
+    for ti in np.unique(np.r_[0.,np.pi,(np.arange(nt)+.37)*np.pi/nt]):
+        new,_=rule.phase(ti,gt);old=seed._one(x,y,ti,12)
+        for loop,j in enumerate((new,old)):
+            E,F,G=np.moveaxis(seed.first_form(j)-target,-1,0)
+            A=E/e;B=(F-b*E)/np.sqrt(e*d);C=(G-2*b*F+b*b*E)/d
+            err=(abs(A+C)+np.hypot(A-C,2*B))/2
+            z=float(err.max())
+            if loop:orig=max(orig,z);continue
+            if z>peak:
+                peak=z;i,k=np.unravel_index(err.argmax(),err.shape);where=[float(x[i]),float(y[k]),float(ti)]
+            mixed=max(mixed,float(abs(F).max()));long=max(long,float(abs(E).max()));trans=max(trans,float(abs(G).max()))
+            E,F,G=np.moveaxis(seed.first_form(j),-1,0)
+            vv=np.cross(j[1],j[2]);nn=np.linalg.norm(vv,axis=-1);vv/=nn[:,:,None]
+            h,m,l=[np.einsum('...j,...j->...',Q,vv) for Q in j[3:]]
+            H=(h*G-2*m*F+l*E)/(2*nn*nn)
+            K=abs(H)+np.sqrt(np.maximum(0,H*H-(h*l-m*m)/(nn*nn)))
+            curv=max(curv,float(K.max()))
+    return dict(native=EXPECTED,grid=[len(x),len(y),nt+2],old=orig,new=peak,components=[long,mixed,trans],K=curv,site=where)
+
+
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--fixture',action='store_true');args=p.parse_args()
-    if args.fixture:print(json.dumps(fixture()))
+    p=argparse.ArgumentParser();p.add_argument('--fixture',action='store_true');p.add_argument('--sample',type=int,nargs=3);args=p.parse_args()
+    if args.fixture:print(json.dumps(fixture()),flush=True)
+    if args.sample:print(json.dumps(observe(*args.sample)),flush=True)
