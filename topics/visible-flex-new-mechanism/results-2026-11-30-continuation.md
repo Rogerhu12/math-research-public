@@ -695,3 +695,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 - [C24完整Green返回与168角实滚动伙伴](notes/2026-11-30-r940c24-complete-bipolar-green-return-and-the-168-angle-rolling-partner.md)：0新增、完整费用及真实新对；同官档直接续全球单法力/三位置。
 
 - [平移转弯释放两像径点后的145个新Cartesian更新](notes/2026-11-30-r938-two-mobile-diameter-labels-and-145-new-cartesian-updates-of-the-translating-turn.md)：同初g实返回、移动弦/双幅与独立曲率/测地峰、全费用。
+
+- [倾盘的真实圆滑子午线、三维自由转柄与径长预算](results/R935-rounded-meridians-and-a-radial-budget-for-a-tilted-disk.md)：完整宏几何与逐径κ界、裸竖带reach<.12的真双点反例、自由空间修形及独立新g。

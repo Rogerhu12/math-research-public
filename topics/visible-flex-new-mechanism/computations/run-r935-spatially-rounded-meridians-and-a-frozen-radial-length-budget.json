@@ -1,0 +1,213 @@
+{
+  "identity": "R935-H37-actual-rounded-rays-and-spatial-turn-handles-with-a-new-budgeted-material",
+  "body": {
+    "radii": [
+      0.832,
+      2
+    ],
+    "side_arclength": 1.584,
+    "side_ramp": 0.001,
+    "open_fraction": 0.0015,
+    "modes": 6,
+    "radial_polynomials": 7,
+    "flat_frequencies": [],
+    "seed_flat_amplitudes": [],
+    "marks": [
+      [
+        -0.48,
+        -0.28,
+        0.185,
+        0.0007,
+        0.25
+      ],
+      [
+        0.55,
+        -0.31,
+        0.181,
+        0.0007,
+        0.375
+      ],
+      [
+        -0.17,
+        0.52,
+        0.176,
+        0.0007,
+        0.5
+      ],
+      [
+        0.33,
+        0.27,
+        0.172,
+        0.00135,
+        0.675
+      ]
+    ],
+    "seed_pose": [
+      1.54,
+      0,
+      0,
+      1.6
+    ],
+    "meridian_radius": 0.505,
+    "curvature_ramp": 0.000244140625,
+    "gauss_order": 10,
+    "bearing_clock": [
+      0.42,
+      0.935
+    ],
+    "angular_modes_table": 385,
+    "radial_table_nodes": 267,
+    "radial_difference": 0.000009,
+    "material_angles": 89,
+    "budget_radius": 0.505,
+    "length_window": 0.12,
+    "handle_fit_angles": 137,
+    "handle_degrees": [
+      6,
+      12,
+      20
+    ],
+    "handle_fit_evaluations": 23,
+    "handle_goal": 0.009,
+    "handle_grid_limit": 4.8,
+    "handle_grid_count": 29
+  },
+  "seed_weights": [
+    0.85,
+    1.1,
+    0.8,
+    6
+  ],
+  "objectives": [
+    [
+      1.22,
+      1.25,
+      1.18,
+      4.3
+    ],
+    [
+      1.8,
+      1.05,
+      1.18,
+      3.85
+    ],
+    [
+      1.35,
+      1.85,
+      1.15,
+      4.6
+    ],
+    [
+      2.3,
+      1.1,
+      1.4,
+      3.9
+    ]
+  ],
+  "training": [
+    [
+      18,
+      29,
+      0.285
+    ],
+    [
+      23,
+      35,
+      0.52
+    ]
+  ],
+  "validation": [
+    47,
+    73,
+    0.647
+  ],
+  "phases": [
+    0.25,
+    0.5,
+    0.755,
+    1,
+    1.37,
+    1.73
+  ],
+  "validation_phases": [
+    0.103,
+    0.27,
+    0.437,
+    0.55,
+    0.732,
+    0.91,
+    1,
+    1.136,
+    1.36,
+    1.55,
+    1.8,
+    1.957
+  ],
+  "rows": 14,
+  "registration_rounds": 17,
+  "spatial_trust": 0.13,
+  "pose_trust": [
+    0.1,
+    0.14,
+    0.14,
+    0.15
+  ],
+  "pose_ranges": [
+    [
+      0.85,
+      1.568
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      1.1,
+      2.5
+    ]
+  ],
+  "step_one_norm": 20,
+  "ridge": 0.12,
+  "cost_per_unit": 0.00065,
+  "minimum_drop": 1e-7,
+  "design_steps": 17,
+  "refinement_steps": 18,
+  "steps": [
+    1,
+    0.61,
+    0.31,
+    0.13,
+    0.055,
+    0.019
+  ],
+  "seconds": 2690,
+  "final_reserve": 120,
+  "saved_radial_count": 193,
+  "seed": [
+    1.54,
+    0,
+    0,
+    1.6
+  ],
+  "material_definition": "positive named angular Gram cubature of the retained finite 3D shell, radial speed floored by the normalized two-open-end soft maximum and the full projection budget",
+  "screen": [
+    19,
+    33,
+    0.37
+  ],
+  "screen_phases": [
+    0.37,
+    0.73,
+    1,
+    1.33,
+    1.67
+  ],
+  "chord_nodes": 350,
+  "chord_rows": 16,
+  "chord_weight": 2,
+  "desired_eta": 0.000001
+}

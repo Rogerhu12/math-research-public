@@ -12,12 +12,12 @@ from r935_separated_upright_disk_and_swept_circular_annulus import Rotor,hard
 from r935_shared_material_chords_across_all_observed_rotations import extremal
 
 
-def main(cfg,out):
-    book=Ledger();R=Rotor(cfg['body']);initial=R.seed(cfg['seed']);q=initial.copy()
-    meshes=[Closed(R,g) for g in cfg['training']];hold=Closed(R,cfg['validation'])
+def main(cfg,out,*,surface=None,sampler=Closed,seed_info=None,seed_radius=2.85):
+    book=Ledger();R=Rotor(cfg['body']) if surface is None else surface;initial=R.seed(cfg['seed']);q=initial.copy()
+    meshes=[sampler(R,g) for g in cfg['training']];hold=sampler(R,cfg['validation'])
     phases=np.pi*np.array(cfg['phases']);hp=np.pi*np.array(cfg['validation_phases'])
-    doc=dict(identity=cfg['identity'],seed=q.tolist(),bounds_at_seed=dict(D_upper=5.70,material_lower=1.71,
-              inner_outer_collar_separation_lower=1.14,closed_embedding=True,positive_image_discrepancy=True),
+    doc=dict(identity=cfg['identity'],seed=q.tolist(),bounds_at_seed=(dict(D_upper=5.70,material_lower=1.71,
+              inner_outer_collar_separation_lower=1.14,closed_embedding=True,positive_image_discrepancy=True) if seed_info is None else seed_info),
               design=[],fixed=[],reference=None,qualified=False,continuous_qualification=False)
     out.mkdir(parents=True,exist_ok=True)
     def cp():
@@ -28,9 +28,9 @@ def main(cfg,out):
         def one():
             v,rows=measure(g,q,ref,ph,cfg,der)
             H=hard(R,q);lb=H['hard_registered_absolute_lower'];D=v['D']
-            dl=2.85+np.linalg.norm(q[1:4]-initial[1:4])+R.b*abs(q[0]-initial[0])+np.linalg.norm(q[4:].reshape(-1,3),axis=1).sum()
-            v['hard_pair']=H;v['actual_continuous_diameter_upper_model']=float(2*dl)
-            v['hard_lower_over_diameter_upper_model']=float(lb/(2*dl))
+            dl=None if seed_radius is None else seed_radius+np.linalg.norm(q[1:4]-initial[1:4])+R.b*abs(q[0]-initial[0])+np.linalg.norm(q[4:].reshape(-1,3),axis=1).sum()
+            v['hard_pair']=H;v['actual_continuous_diameter_upper_model']=None if dl is None else float(2*dl)
+            v['hard_lower_over_diameter_upper_model']=None if dl is None else float(lb/(2*dl))
             v['original_finite_sweep_lower_over_sampled_D']=v['registered_lower_over_sampled_D']
             if lb/D>v['registered_lower_over_sampled_D']:
                 v['registered_lower_over_sampled_D']=lb/D
@@ -83,7 +83,7 @@ def main(cfg,out):
             if not ok:break
         return q
     q=advance(q,None,'design',cfg['design_steps']);fixed=q.copy()
-    desc=dict(body=cfg['body'],definition='angular tangent Gram mean of the retained swept-circle and Cartesian field',
+    desc=dict(body=cfg['body'],definition=cfg.get('material_definition','angular tangent Gram mean of the retained swept-circle and Cartesian field'),
               coefficients_hex=[float(x).hex() for x in fixed])
     doc['reference']=dict(descriptor=desc,sha256=signature(desc));cp()
     q=advance(q,fixed,'fixed',cfg['refinement_steps'])
