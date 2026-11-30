@@ -22,6 +22,8 @@ def run(o):
     if (F.sha(o.field),coef,F.sha(o.base),tuple(shape))!=(FIELD,COEF,BASE,(64,16)):
         raise ValueError("Only the specific previously covered actual physical position is admissible")
     native,_,span=c.base.coefficients(o.manifest)
+    if F.sha(o.frame)!="5a642b771439799ec13dd279145de1e8d599dee6639d6c8418de88575f2ad304" or span!=344:
+        raise ValueError("The original covered angular frame or actual source span differs")
     right=c.base.crown();nu=4096;gamma=c.true_frame(o.frame,nu)
     df=F.DirectedDFT(2*nu);phase=df.phase(962,1,2*nu)
     cv=c.subcells(c.exact_radial_tables(native),6)
@@ -31,7 +33,7 @@ def run(o):
         nonlocal total,minimum
         l,h=Q(t,2**depth),Q(1,2**depth)
         jets=c.physical(reg,w,right,gamma,df,phase,nu,l,h)
-        k=c.G.raw_measure(jets,9.41)["raw_K_Sylvester_min"]
+        k=c.G.raw_measure(jets,float(np.nextafter(9.41,-np.inf)))["raw_K_Sylvester_min"]
         if k>0 or depth>=14:
             total+=nu;minimum=min(minimum,k)
             rows.append([t,depth,k])
