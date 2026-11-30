@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一分母二次域的中央四层及两原四挠表示之差**：[R1618](results/R1618-original-quadratic-field-central-four-division-layer-and-Mobius-difference.md)原L=Q(√−V₀)在奇m位分歧，而TP全部二次字符杀该位惯性，故TP·A[4]=TP·L且TP∩A[4]=H(i)；全二塔交为Hμ₂∞。原同Weil四挠差在sl(V)=F₂I⊕ιV中恰χ_V₀ I+ιγ，真实双Möbius扭后χ_−1 I+ιγ；四连接之差为其与指定类的作用杯积。自配γ自动消，未给R1613的Sel₄提升。
+
 - **原非分裂Tate扭点检测与三个固定四除单位**：[R1617](results/R1617-original-nonsplit-Tate-unit-and-three-fixed-projective-four-division-units.md)原CM射影四除域恰H(i)，三个指定w_i=(1+t_i)/(1−t_i)为反范数单位秩3，Galois循环负号全付。每个真实ℓ|Z、ℓ≡1 mod4处，原β_p定位零恰w_c^((ℓ+1)/p)=−1；全球β_p=0遂使这些ℓ≫_d p log p。ℓ≡3处仍总可除。固定单位惯性仅标量ω，不能直接构成同一E[p]所需奇异类。
 
 - **原完整二进像与联合p塔的准确交**：[R1616](results/R1616-original-full-2-adic-image-and-intersection-with-joint-p-tower.md)同Z一个奇赋值的纯二惯性给全部Γ₁（含−I）；原S₃及圆分行列式遂给GalQ(F[2∞])/Q=GL₂(Z₂)。2处惯性C₃×Z₂×与两原曲线好约化锁Q(F[2∞])∩Q(A[p∞],F[p∞])=K，联合群为准确纤维积。未迫另指定素因子或原Sel₄提升。

@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-fixed-four-division-units.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-central-four-division.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -19,6 +19,8 @@ R1538原实际σ不变与full ordinary trace、字面E/全部R_T和首p companio
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；原T₁/old u_N/actual γ下一位的指定输入及wholeΩ仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1618](results/R1618-original-quadratic-field-central-four-division-layer-and-Mobius-difference.md)原L=Q(√−V₀)在奇m位分歧，而TP全部二次字符杀该位惯性，故TP·A[4]=TP·L且TP∩A[4]=H(i)；全二塔交为Hμ₂∞。原同Weil四挠差在sl(V)=F₂I⊕ιV中恰χ_V₀ I+ιγ，真实双Möbius扭后χ_−1 I+ιγ；四连接之差为其与指定类的作用杯积。自配γ自动消，未给R1613的Sel₄提升。
 
 [R1617](results/R1617-original-nonsplit-Tate-unit-and-three-fixed-projective-four-division-units.md)原CM射影四除域恰H(i)，三个指定w_i=(1+t_i)/(1−t_i)为反范数单位秩3，Galois循环负号全付。每个真实ℓ|Z、ℓ≡1 mod4处，原β_p定位零恰w_c^((ℓ+1)/p)=−1；全球β_p=0遂使这些ℓ≫_d p log p。ℓ≡3处仍总可除。固定单位惯性仅标量ω，不能直接构成同一E[p]所需奇异类。
 
@@ -162,11 +164,7 @@ R1595/1597/1602原全analytic高源、actual S₂=−48aξ(3c_m−2^m)𝔞^L、C
 
 R1571/73全SS→CM、CM有限部、T₁正deck真简单极及两个critical、全ram6保原文/逐字前态；R1608接完整全共链。
 
-[R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
-
-[R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
-
-R1563原整normal form保(e,e)进位，old只ν₀，fixed-P实际读中层；字面H₀、根下一位、f₂旧槽0及actual u/v全保。R1560真全局参考Ω*、实际有限Hecke重构P/p²和负regular商已付；同一换基保I、Φ/ϑ、逐r行与z_j modpI，actual a首p不得丢。全部式见原文/本次逐字前态。
+R1560/63/66/67原全局参考、normal进位、old/top、actual u/v和κ₀−b₀闭式沿逐字前态和原文保留；SS双极/简单极有限kernel仍须原两项补偿，全p分母与CM/twister/I不删。R1611给普通双极检测，R1608的全源指定收缩仍须付对偶比较，不能以正则参考替原actual首p输入。
 
 [R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)同一整有界χ的scalar运输给u_b=z u_F、ν_F=−z²ν_b/b²；原good fine节点使三个CM仅simple并锁准确系数，literal H0由T_F(0)=0消。真靶Tate/holomorphic迹给∞极≤m−1，完整proper部的分母rA²次数p。余多项式正侧属V+，负侧只剩原𝔠一维商；whole仍须保V/V_M和原末配对。
 

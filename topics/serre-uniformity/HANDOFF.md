@@ -4,17 +4,19 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：763ba26dbb17808bdda74c76ec17fe77519c0136**（2026-11-30 23:10:21 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：106e053aff8889201832d7e7fe95d3ece21fb56c**（2026-11-30 23:11:16 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:03复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108243180字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-fixed-four-division-units.md)、[完整open前态](open-archive-2026-11-30-before-fixed-four-division-units.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-central-four-division.md)、[完整open前态](open-archive-2026-11-30-before-central-four-division.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1618](results/R1618-original-quadratic-field-central-four-division-layer-and-Mobius-difference.md)原L=Q(√−V₀)在奇m位分歧，而TP全部二次字符杀该位惯性，故TP·A[4]=TP·L且TP∩A[4]=H(i)；全二塔交为Hμ₂∞。原同Weil四挠差在sl(V)=F₂I⊕ιV中恰χ_V₀ I+ιγ，真实双Möbius扭后χ_−1 I+ιγ；四连接之差为其与指定类的作用杯积。自配γ自动消，未给R1613的Sel₄提升。
 
 [R1617](results/R1617-original-nonsplit-Tate-unit-and-three-fixed-projective-four-division-units.md)原CM射影四除域恰H(i)，三个指定w_i=(1+t_i)/(1−t_i)为反范数单位秩3，Galois循环负号全付。每个真实ℓ|Z、ℓ≡1 mod4处，原β_p定位零恰w_c^((ℓ+1)/p)=−1；全球β_p=0遂使这些ℓ≫_d p log p。ℓ≡3处仍总可除。固定单位惯性仅标量ω，不能直接构成同一E[p]所需奇异类。
 
@@ -26,13 +28,7 @@ R1614原两Möbius非挠扭点二Kummer同γ，L=Q(√D_AD_F)由同Z奇赋值分
 
 R1613同一α/γ的完整二Selmer与CT已付：两负位均奇、b≠0且各一split时，Sha(F/K)[2∞]=F₂²，CT(α,γ)=½、Sel₄→Sel₂像零。原完幂尚未给相反提升，详逐字前态与原文。
 
-R1606已付原偶倍Q与O在d六标记好模型的指定T₂整运输、各负ℓ全H¹回真实Tate线。固定Sel₂(A/Q)=〈δ₂U〉，严格维e₂；ωU给cor原像，Sel₂(F/K)=F₂^n⊕F₂[C₂]^e₂。同F的Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc，无变量Sha有限假设，详前态。
-
-R1605固定a的完幂有限非统一素指标界；R1603四标记扭高计数亦未排空，全部裸EDS例外见前态。
-
-[R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同Z_*的v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1。实际支撑/整塔约束保前态，两检测位可不同；仅原F[p]≅A[p]，无F[d]同构。
-
-R1592的53/8747原坐标与Miller三降给d19的2187|p+1、其它27|p+1（p>9000）；R1581–91全mark/深层零与R1572–79双Selmer/Brauer/radical界、R1529–58互反零支均沿逐字前态。深层和全部E仍开；四固定M_d不代主目标。
+R1606原全部负位Tate线、d处T₂整运输、Sel₂(F/K)=F₂^n⊕F₂[C₂]^e₂与同F的Sha维差保持。R1592的深三界、R1598同Z在2/d的真估值、固定a非统一完幂界及全部Miller/互反/本位零沿逐字前态；四固定M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
 
@@ -44,14 +40,7 @@ R1610高块坏槽为S(D)，真[Rᵖ]Φ_D=−cᴺS(D)/r；Θ²/负Cartier和Bézo
 
 R1607全SS半线性降权及Bernstein奇部给全部p>37、ℓ≤p−4唯一真线，完整母下降后可缩3g−2。R1604四CM线与整Eichler的+p²返回、N_w=T_A(1−B)及9ℒN_r=−χP全保。R1599/1601原级16全坏倍数、h_p=−54/h_3p=−27d₀、首k奇槽、m₂/m₁=27/32和χ/β1/β^p保前态，均不代原r₀/P2失配。
 
-R1596原判别式二整阶、左右邻居、V_F=D·P_F、全带权对合及T₃²=T₉−9I保前态；R₁全圆单零不代P_F(0)非零。
-
-[R1593](results/R1593-original-P2-full-tail-and-marked-finite-derivative-recurrence.md)原全尾/标记S(d_j)/两端及Δ₂=−185/8064已付；相邻C系数不共零，不代指定和与P2失配。
-
-R1575–89两尖唯一输入、母三CM、四阶非齐次源、双向式、Bézout逆/第32槽保前态；原r₀/β1/7019例外/f₂ₙ/f₄ₙ/P2皆保，失配未证。
-
-
-R1565–70全部母下降与原r₀/P2/P3保前态；九素四行run46476907465/job142053401048已DONE不扩扫，p71须K″。母端/十二尖和全modp²升不删。
+R1593/96原P2全尾、真带权邻居及R1575–89两尖唯一输入/第32槽完整保前态；r₀、7019、β1和全部低forcing不删。R1565九素四行run46476907465/job142053401048已DONE不扩扫，p71须K″；母端/十二尖和全modp²升保留。
 
 ### O4：实际两投影、全共链及整格
 
