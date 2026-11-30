@@ -4,21 +4,23 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：7c388916a9ce90102d039a4fd84b012aeb5c8de5**（2026-11-30 21:21:07 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：3b618adbf27a55b3158af6dd7a8b3180e1619191**（2026-11-30 21:22:54 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，21:09原生pwd复查仍报无可用环境；本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-second-bad-prime-and-P3-residues.md)、[完整open前态](open-archive-2026-11-30-before-second-bad-prime-and-P3-residues.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-all-integral-indices.md)、[完整open前态](open-archive-2026-11-30-before-all-integral-indices.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 R1594同指标及全部正指标的大素指数短区间界O((log2H)^(500/167+ε))已付，对3ᵏt−1一致；全部坏位/量词见原文。
 
-[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)ERS固定指数有限性与R1594合并，四EDS全部完幂在依H的有限尾之后有多对数短区间界；先T→∞再M→∞给对所有3ᵏt−1一致的上Banach密度零。原四标记分支的j与|n|单射且h(j)=6ĥ(G)n²+O(1)，故总j计数o(√T)，大指数有多对数界。N_d(H)不声称有效或独立H；稀疏不代有限/排空。
+R1600四EDS全部完幂在依H的尾后有多对数短区间界，全部3ᵏt−1进程的上Banach密度零；原j高度计数o(√T)。尾起点依H且未有效化，全部量词/有限支见原文；稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
 
-[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四个已标记域的每个非CM j有唯一(2,3)权既约短式，带号平方自由D给全部有理扭、H(E)=|D|⁶H_j。同一原分母den(j)=B_n⁶及q≥2p−1给一致Gaussian质量界，故p≥P的全部扭数为C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。C(P)>0恰原j存在，未证明其为零；仅原四标记分支。
+[R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
+
+R1603四标记域同j的全部有理扭有H=|D|⁶H_j，p≥P时计数C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。原分母/短式/全部尾项见原文；未证C(P)=0。
 
 [R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
 

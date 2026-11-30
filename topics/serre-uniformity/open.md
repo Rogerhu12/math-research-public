@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-second-bad-prime-and-P3-residues.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-all-integral-indices.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -17,6 +17,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；原T₁、old u_N、actual γ下一位、wholeΩ和全CM/twister/centre/SS总共链未付。两个base maps及de Rham列的可读性不代这一步。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
 
 [R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四个已标记域的每个非CM j有唯一(2,3)权既约短式，带号平方自由D给全部有理扭、H(E)=|D|⁶H_j。同一原分母den(j)=B_n⁶及q≥2p−1给一致Gaussian质量界，故p≥P的全部扭数为C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。C(P)>0恰原j存在，未证明其为零；仅原四标记分支。
 

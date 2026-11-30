@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **四裸EDS全部整指标与固定倍数的完幂有限性**：[R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
+
 - **原第二坏素数与P3完整Jacobi留数判据**：[R1601](results/R1601-original-second-bad-prime-and-complete-P3-Jacobi-residues.md)原第二坏p算子精确为−(1+x∂)全圆插值，h_p=−54、h_3p=−27d₀。完整Fermat Cartier给全BXP留数及原P3双向式，首k个奇槽已充分且由不含p邻居的固定有理格和读取；真χ首槽及m₂/m₁=27/32给全偏置必要行(9)。保β1/β^p、P2和全部前缀，单位高槽不代原低槽或失配。
 
 - **原四标记域全部有理扭的高度计数与指数尾界**：[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四个已标记域的每个非CM j有唯一(2,3)权既约短式，带号平方自由D给全部有理扭、H(E)=|D|⁶H_j。同一原分母den(j)=B_n⁶及q≥2p−1给一致Gaussian质量界，故p≥P的全部扭数为C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。C(P)>0恰原j存在，未证明其为零；仅原四标记分支。
