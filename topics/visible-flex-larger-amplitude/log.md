@@ -431,3 +431,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 已证明R1097同一真实g与四个完整指定边界在λ=2.2的二维协方差必要式：左端>.930，而η=1e−6允许的右端<.920，故任意C¹空间补面均不能达到该精度。结论只约束这些实际四边；exact展开传播不偷扩成正容差刚性。作者完整稿立即登记，正在改变真实接头或盘姿再求整场。
 
 本条公共Actions真实CLI pull于2026-11-30T03:22:32.521333+00:00至606bc37d9773eff56fc6ceaf62bd8944bcee8d42后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 ended-26-keyed-measurements-and-historical-source-records — Astra-larger-e4e2a2bf-20261126
+
+保26份原已终科学报告的全部原数值/状态/输入和原产生身份，仅对精确JSON pointers作透明keyed v4可逆表示，逐字逆还原全部原件；All 1481 complete returned members at the declared keyed JSON pointers, including originally recorded source identities. 毛释放138878B，固定源参/旧新完整身份表保main。原全树引用证据使用既有不可变blob，不另堆可再生扫描输出；实际原逆与增量引用报告只留本job log。题外guide_row_migration.py仅支持已钉29测量成员和772ed009实际退完51行政中本组明确3/5/4历史引用缺席；所有活科学消费者及其余原保护保持。
+
+本条公共Actions真实CLI pull于2026-11-30T03:23:55.980474+00:00至aa1769ca131065c12876fcb0951c88b32f2a5161后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
