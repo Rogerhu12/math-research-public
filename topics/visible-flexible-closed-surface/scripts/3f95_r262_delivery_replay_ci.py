@@ -51,14 +51,17 @@ def main():
     def git(repo, *args, capture=False):
         loc = root / repo.split('/')[-1]
         result = subprocess.run(['git', '-C', str(loc), *map(str, args)], check=True,
-                env=envs[repo], text=True, stdout=subprocess.PIPE if capture else None)
+                env=envs[repo], text=True, stdout=subprocess.PIPE if capture else (subprocess.DEVNULL if repo == PRIVATE else None),
+                stderr=subprocess.DEVNULL if repo == PRIVATE else None)
         return result.stdout.strip() if capture else None
 
     for repo in RULES:
         location = root / repo.split('/')[-1]
         subprocess.run(['git', 'clone', '--depth=2', '--filter=blob:none', '--sparse',
             '--single-branch', '--branch', 'main', 'https://github.com/' + repo + '.git',
-            str(location)], env=envs[repo], check=True)
+            str(location)], env=envs[repo], check=True,
+            stdout=subprocess.DEVNULL if repo == PRIVATE else None,
+            stderr=subprocess.DEVNULL if repo == PRIVATE else None)
         paths = ['/README.md', '/QUEUE.md'] if repo == PRIVATE else ['/README.md', '/' + TOPIC + '/README.md']
         git(repo, 'sparse-checkout', 'set', '--no-cone', *paths)
 
