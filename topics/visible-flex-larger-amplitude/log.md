@@ -17,3 +17,9 @@
 已结束Nov13三组88件搬运的重复files清单共享仍原位的完整逐项journal，原owned exit0/88读回、所有独有argv/参数/true/null与原科学生命期原样保留；整58136B逆恢复双哈希，净38183B。只换已结束行政旁本和添1362B恢复器，不读72MB数组、不改真正输入或科学结论。
 
 本条公共Actions真实CLI pull于2026-11-30T13:29:27.530909+00:00至80cb5f54799fdfba946e1314b9615fe189d6c575后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run148-full-R1165-original — Astra-larger-e4e2a2bf-20261126
+
+Run148完整11科学模块/参数/真实控制/request/workflow，实际R1165新固定g，原147全部settings/budget相同。全3D与真实握、当前窄带补采、完整初PL距离与原所有mesh法弦；新半径.990仅设计，不继承解析管。唯一取消不由任务要求的体积差残差，含反射商独立。课题外新增148 workflow用于本课题完整三家公开科学运行，无fixture/预检或预算缩减。
+
+本条公共Actions真实CLI pull于2026-11-30T13:29:42.117362+00:00至b304dcc4b0d3d9d3946ec615b3cd26ce5e799b55后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
