@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／共同N2新Norm、全部η字段与原重数、双曲率全20源唯一FIRST完整输入** — [r150-unit311-uv0-common-n2-norm-all-eta-fields-both-curvatures-full20-s6-first-input.md](notes/r150-unit311-uv0-common-n2-norm-all-eta-fields-both-curvatures-full20-s6-first-input.md)。新Norm/adj必要式及每整字段双240列、唯一S6、实际φ/DEN/RAW/原m和全积普通返回；共120s/1GiB/外135s，准确登记后唯一执行，尚无结果预告。
+
 - **unit211／两原mean产品的trace-value差单位与完整加权全迹相容** — [R150-appendix-unit211-marked-cubic-entire-zero-two-B-trace-value-difference-units-and-original-weighted-trace-compatibility.md](results/R150-appendix-unit211-marked-cubic-entire-zero-two-B-trace-value-difference-units-and-original-weighted-trace-compatibility.md)。整图支付l−2x/2x−p和同源q/r支持，原C梯度及实际三参Gram双向返回；真正τ(P−2N)保原三矩、节点、mean和五迹。纯手证明，剩余原相容仍开。
 
 - **整K0／全Q[n]双首一四元模型、全三十二列及唯一PID支持目标** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-K-zero-global-polynomial-free-four-and-whole-thirty-two-column-PID-static-target.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-K-zero-global-polynomial-free-four-and-whole-thirty-two-column-PID-static-target.md)。完整新坐标误差、八原源正乘和实际J/三角/三邻支持付款；完整PID商实际长度δ后唯一S^δ，保全n厚度。纯证明及静态方案，尚未新FIRST。

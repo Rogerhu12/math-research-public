@@ -442,3 +442,9 @@
 - 4115 canonicalbeafd81fa116074175a26b351f53c325230c3d64，12273B/395换行，SHA256 a2be3483157d146a3ac26d143ed3c963832a5da3f1d7fb308df35f48c860f5e1。根全文395行手审：从真实FA/FC/M展开两个产品、Er/Qg与Vret/ET、Zret/Eflat、全球ordinary1、(10)全GC反式及所有恢复差；由实际D=GBτ独立列举C3三圈并重展S3/AD/A2/A3，原N双迹逐项核Tred与全部mean费用，数学0。
 - 初稿4b236仅316行来源号误写(3)，根定点读a5be§2(9)后要求字面更正；canonical全文静态替换核相等，数学内容未变。旧q0/general-trace几何不重登记，l=p商的z逆未迁全图；全K/A²/原P/N/无穷远和尺度保。
 - 4114实际push c78e6bc9662b1ecb4cef8230cc1a1b4c6037e394；2026-11-30T20:00:28.677765+00:00真pull/read 2347cb2b66926f07be543d66f32a69e0c65585e4，两README未变。新311 source92f826...2045行根全文静审Norm/adj/实际20RAW、全部字段/双120、phi/模型/actualDEN、原重数差幂与closed积/Norm接回均过；inputb3a1...903行继续全文读，尚未新FIRST。
+
+2026-12-01 04:16 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4116根全文读源2045行及input903行，独立核N2六列/Laplace/adj e0的全部20RAW必要身份、实际η清算/旧unit；整字段104输入桥、240列前置/全120扫描、唯一S6与零余式厚度、实际phi模型/完整DEN/DAG、m次差幂/closed积/Norm终端及I29–35原环回填，数学0。r150_open_geometry独立全文核新源995–2045、定点480–538/571–646/662–994与input377–827全部新链，无阻断；不冒称旧前缀全体来源另重新独核。
+- final sourcec1a5187d9f1094bccc29004c81160f019002ef4a，84493B/2045，SHA256 3d3b7b4622966e1ac95d2aa949e8e0c02ee8936105295f5f850198e390da0d33；input0bc430ffc4630419abb429ea315a86cf4d275a1b，38905B/903，SHA256 69d8224c4fb9203885880652bd18e0cdf1e6c2a520248657cdc864d13fb1180b。未刊92f826/b3a1只在1079左NUM加显式BRat及input源metadata字面替换，根完整静态比对其余字节同；不作为已运行或算法更换。
+- 准确旧文本复用三段由根字节核全等，未复制旧泛ηGaussian/目标求解/旧关闹钟；factor(monic=True)根定点回读成功755084源1079–1093同API。唯一新调用ISP-8542-20261130-unit311-uv0-common-N2-Norm-all-eta-fields-4116-first，START包括imports/全部生成/Norm/因式/字段/输出120s、1GiB、外135s；源码/input此前均未import/AST/运行；所有结果只认实际新job receipt。
+- 4115实际pushad989b3b00c7663bbbe31151d352a80b05ed54b8；20:04:48.371932真pull/read3696ee737b5f1b8483af2834599e92014664809f，两README未变。后继整Φ0真实Tlow/一次行纯稿bce4已收，根已先核完整分块恒等式；单边311原六源新恢复及K0新全PID源码继续静写，旧冻结输入不续。
