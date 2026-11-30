@@ -1,0 +1,20 @@
+{
+  "identity": "R938-phase-uniform-hard-piece-empty-ball-location-two-branches-v1",
+  "actual_world_source": "topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_four_dimensional_hard_piece_empty_ball_locations.py": "babef7b4dc98a855291da1e40871231e8281e741df24d7494e0121941822b736",
+    "topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py": "3e5a7f303b3fb8818b9eb1411357b85703e03abfa6add6a3dba53acc86e341e7"
+  },
+  "nodes_per_branch": 110000,
+  "maximum_depth": 44,
+  "reach_ratio": "1/10",
+  "macro_ratio": "3/10",
+  "diameter_zero": [
+    "177/50",
+    "81/20"
+  ],
+  "other_phase_allowance": "twice exact binary bottom mark height",
+  "scope": "Every ordered pair for the rotating half-disk family. Source envelope uses only axisymmetric stationary circles. Passing samples are search locations, not qualified continuous shells.",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_four_dimensional_hard_piece_empty_ball_locations.py",
+  "workflow": ".github/workflows/visible-r938-hard-surface-empty-ball-locations.yml"
+}

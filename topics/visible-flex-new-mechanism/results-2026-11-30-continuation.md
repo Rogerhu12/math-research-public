@@ -271,3 +271,7 @@
 ### R938：全径的测地加速度与同一法向的六个有号端点矩
 
 [完整论证](results/R938-geodesic-acceleration-and-six-signed-end-moments-on-the-closed-shell.md)给两切向加速度、三Gram径漂移及两三维积分矩；固定连续法向的全部支持不等式精确描述可达矩域，不能代替周期曲面存在。702个同g真空间列接[69真实四步](notes/2026-11-30-r938-four-registered-middle-steps-and-the-actual-target-ball-allowance.md)继续完整壳求解。
+
+### R938：覆盖全部相差的硬片空球位置
+
+[完整证明](results/R938-phase-uniform-macroscopic-empty-ball-locations-for-the-hard-pieces.md)将每相直径差、固定肩曲率、源内球、目标异号球及真实旋转轨道弦联为Wxyz/D0的两支必要域；定向4D首核同时入库，尚无科学返回。严格通过的选定硬条件不等于完成曲面，只有两支全域排尽才可排该硬布局。
