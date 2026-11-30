@@ -1,6 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "science": "6193f8d4447e964bc6cd978c36853c23c8072087",
-  "workflow": "514e3f8434371e278da5255fa0ae377bf9a0c99a",
-  "operation": "two full clamped position-frame integrations from a verified frozen 96 parent and seven true physical comparisons"
+  "request": "Integrate actual physical tangent stretch bands and separately certify the selected seven-grid torus field on its own frozen metric",
+  "workflow": "5a5f43b687647dec0d7f7a1bf56de90956d57286",
+  "scientific_commit": "c7eed71a0d210a2bdc2a3d3301836712b4401f31",
+  "requested_at_utc": "2026-11-30 09:35:02 UTC"
 }
