@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **全标记Frobenius源的两条强迫行（已证明）**：[R1502](results/R1502-original-Hermite-affine-remainder-and-full-marked-Frobenius-forcing.md)把既有R1425/1447的Λ0排除在新T₀坐标校准为低Padé差−185/8064；新d_j零带读全部原w^p节点及附加s1，给ΛS₂=A₁u₂Δ₂≠0、14985S₃=30914S₂。S₂0可排，否则唯一Λ还须满足S₂T₀+A₁u₂Δ₂T₁=0；这些指定Frobenius行一般不相容仍待，未只凭低差或方程数下结论。
+
 - **原实际Miller首p全函数与靶坐标（已证明）**：[R1498](results/R1498-original-physical-Miller-first-p-cocycle-and-complete-supersingular-poles.md)真fine同源两微分节点给actual靶首p简单SS极；CM原ram3保p+1极界，Tate值及实际twist反号排尽L(Q+Q⁻)的pth补。整个με=ε{R_c/[P(BX)^a]+E_a}/6，两个原G精确读同Miller留数。进位给实际B_t模p²及u靶ν=z^pS(1/u)−C_p^u；不由Jacobian首层多除p猜Hodge下一位，wholeΩ/原整格仍待。
 
 - **固定扭参考的非零常数与完整当地比例（已证明）**：[R1501](results/R1501-fixed-split-prime-twisted-reference-packets-and-full-local-proportion.md)原K_i准确为固定𝔡挠域的Legendre二次商；真二/三良模与μ₃轨给v₂(C_T)=2，θ_i=2r_i/C_T∈K₀×。固定参考W与原h同二次反号，全部p外虚单位及两p位同号给交叉正交；浅层匹配后深J非退化迫完整当地h_i(b)=W(θ_i b)。真实CM配平的三临界保完整σ，非只TH3的迹；未排原四点。

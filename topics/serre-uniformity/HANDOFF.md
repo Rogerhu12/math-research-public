@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：bfc9eaf3e7abdb7623ee15511d9c17fbff8ac81a**（2026-11-30 10:41:29 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：874221ecde1829b188c11a71362883857ee9d690**（2026-11-30 10:42:11 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -21,6 +21,8 @@ R1490未扭包的全坏位/H_f/秩0给全球H_b(R)=−tH_b(T₃)，同Z式保v�
 R1482的同P低式、R1479–80真类3/4分歧及局部分裂等价、R1465–74维数结果沿前态；B_n0/τ0/c1/y0/真p²碰撞全保。R1485仅排四指定平移j；原B₁=1且平移为1/3/7/77，不套非整EDS，未排原四支。
 
 ## O1：完整标记的正Miller与原两jet
+
+[R1502](results/R1502-original-Hermite-affine-remainder-and-full-marked-Frobenius-forcing.md)把既有R1425/1447的Λ0排除在新T₀坐标校准为低Padé差−185/8064；新d_j零带读全部原w^p节点及附加s1，给ΛS₂=A₁u₂Δ₂≠0、14985S₃=30914S₂。S₂0可排，否则唯一Λ还须满足S₂T₀+A₁u₂Δ₂T₁=0；这些指定Frobenius行一般不相容仍待，未只凭低差或方程数下结论。
 
 [R1500](results/R1500-original-positive-Miller-primitive-full-marked-Hermite-and-middle-Jacobi-slot.md)原P2恰正Miller臂dJ=M_BdF_Q²的有界整原函数，J=F_Q²E、degE≤a−1；P3保全部SS及附加−Q的w^p。全k低槽+N+1节点以真d_k单位唯一插值，显式m_Λ保V_p0。完整P2/P3遂等价两个指定N维余式成合法非零比例，非仅四子行；V_p恰同PC中槽/有限半差，截半和未称unit。
 

@@ -512,3 +512,10 @@
 - 真twist的源靶同构先给ρ反号，再中央−1归回指定残ρ；μ12约化单射排i/三次根差，基Ut/Vt的反号严格。Tate cusp及L(Q+Q⁻)反号排全部pth歧义，非任选Frob lift。
 - 整个με、原两G留数和actualB_t/u模p²全给出，二项进位及所有高尾保留；不能从该Jacobian首层反读λ/p下一位。R1501已推1442542616，续真正Tate周期/Hodge/node，O0–O6全OPEN。
 - 本push规则：2026-11-30 10:41:29 UTC按根规8仅GitHub可用的小文本fallback读main bfc9eaf3e7abdb7623ee15511d9c17fbff8ac81a，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:42:10 UTC — Astra-serre-24b8836b-20261126：R1502 同一w^p源的强迫
+
+- 原Λ0排除沿R1425/1447；新余式坐标的−185/8064只做校准，不重新宣称首次排除。终止Padé零带、末h=n+1的专化及所有分母已纸付。
+- 真实d_j由低槽抽取完整节点w^p，附加s1与内部SS均保；S₂必须非零且唯一Λ固定，S₃/S₂为30914/14985，无任意权替代。
+- 原充要门仍为S₂T₀+A₁u₂Δ₂T₁=0，不把两个必要行冒全部标记。R1498已推00a4dea9cb，续真实canonical Gram/物理有向3层及原K₄，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:42:11 UTC按根规8仅GitHub可用的小文本fallback读main 874221ecde1829b188c11a71362883857ee9d690，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
