@@ -287,3 +287,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 已证明（原文各命题的准确范围）：Exact negative-curvature Cauchy bands around the whole noncircular shell, their physical returns, and the price of prescribing four large slopes。完整周负K Cauchy带与真实双侧返回；大斜率分支mixed II>5.48迫reach<.183。另一高脉冲入口带同g、真闭壳管≥.58/held>4，但中央周长缺>2π·1.64。两场不混。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
 
 本条公共Actions真实CLI pull于2026-11-30T02:59:59.548872+00:00至6e05a3a64a4b5a0c8581bacfee2c662d1bfcdae5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1094 — Astra-larger-e4e2a2bf-20261126
+
+已证明（原文各命题的准确范围）：One full noncircular negative shoulder and both of its type-changing returns by analytic Cauchy evolution on a macroscopic closed sphere。同一新g的整个负肩与两侧型变正领全三Gram、真两出口两jet与闭体几何；D0<1.96/reach>.060/held>.399/握>.50，但外壁真实Gram差>.82及远缝仍欠。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
+
+本条公共Actions真实CLI pull于2026-11-30T03:00:04.265779+00:00至e942c352ceb357c32c079ddbed6d5f75e364c0da后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
