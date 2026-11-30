@@ -22,11 +22,13 @@
 
 ## 当前真实计算与继续方向
 
-**R935，同g800ba02b…、中央真弧长6/5、共享96片turn。** H5十六步、H6十二步、H8九步为同一链，累计37；H7从H5独立九步不能混计。详细父链见[H6](notes/2026-11-30-r935-twelve-meridional-changes-on-the-fixed-retimed-surface.md)、[H7](notes/2026-11-30-r935-nine-cartesian-changes-after-the-retimed-cauchy-shooting.md)。[H8实返](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md) run46414869388/job141834879577：9工作/189trial/11154新/2028637188994ns，官档15378766146/1609336B/SHAfe08761d…。同独立网η.922296→.923511、κτ2.58746→2.64724反升，球−.0422390、π距.810010<.948960门。锚点精配不控制周边，0整壳资格。
+**R935，同g800ba02b…，中央弧长6/5、共享96片turn。** H5十六+H6十二+[H8九步](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md)同链37；H7另从H5九步不能混计。H8 run46414869388/2028637188994ns，官档15378766146/SHAfe08761d…；独立η.923511、κτ2.64724、球−.0422390、π距.810010<.948960，0整壳资格。
 
-H9已真推757c6d0523e730e5918112cd02a180544c761853，run46422122999/job141859674466实际科学中。[整腰与全相宏观](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)：37原场+10曲率谐波+角原点，完整开腰、上下两半壳和六接缝一起改变，旧保开腰障碍不能移用。真同弧长逆及两角导，原π保留、支撑只选额外相，两向完整三角和同见证双球/target D实测；49×55独立网、各代旧坏点保留。新接受/费待自然返。H10 [同一可积高度的有限精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)已成完整证明：Y=X+fu，B+wwᵀ的两下界符号支为凸二阶锥，上界椭圆/退化支齐全；同一标量的两导共用系数，不能用不可积点态最优代替曲面。任非负单位权给共同轴必要下界Σw_i(|a_i|²−1)−λmax(Σw_i a_i a_iᵀ)，选轴只提供候选；真有限谱、完整原标签和新独立网继续检验。H9真实归档尚未返，不冒后继已接受。
+H9真run46422122999/job141859674466仍在科学中。[整腰及全相](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)释放37原场+10整腰曲率谐波+角原点，完整两半壳/六缝一起变；49×55独立网与原坏点保留。新接受/费待真返。
 
-H11从同一H8真37步独立启动，六件源码/配置/公开入口见 [柱半径与整个材料圆的角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)。给定r，正余Gram分解后的共同角满足ψp=B、ψy=H；径积分使E精确，F/G误差由同一个角闭合残差积分控制，还须真周期与两端。实际共同C²位置、全部六导、两端二阶消失拼接与整壳测量，四级r/原37空间场共同试步；不混H9计数。800b的m≥min(V0,CV)、D≥WAIST来自同一6/5正钟和正半径律。尚无新实际接受。
+[H10可积高度精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)已刊6513058f：同一f的两导共系数，上界椭圆、下界双凸符号支与退化情形齐全；共同轴加权谱下界用于选真正倾斜轴，实际同g空间后继待H9真档。
+
+H11 [柱半径和共同角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)真推abb6611d…，run46426353242/job141874203378从H8真37独立科学中。ψp=B/ψy=H，径积分E精确而F/G由同一闭合残差控制；周期/两端/共同C²位置六导/整壳实测均保，正余Gram下界依同800b。新接受未返，不混H9。
 
 旧65f8保开腰类已排不续；H2及误触旧R937两运行的真实费用已逐项入notes，不算新成果。
 
@@ -51,3 +53,5 @@ R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-c
 [两序法球的全半转](results/R935-both-ordered-normal-balls-throughout-the-entire-physical-half-turn.md)及e31b9a53源码已刊。R935负yaw用min(w,0)，实际标签p0−β；反yaw换分支，R940B全2π直接用(r,z)。仅消有限空间对的时间变量，不冒材料全盖/缝同一性。全部成本与读过commit见实际receipt/notes，三个子代理均无下级，未完成持续推进。
 
 R938 首W在原中径m处的[全径母线锥排除](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)已完成到任意法向：左肩长度迫T·e>−.064；同一锥顶C=W+RT、R<4.32，整右硬圆必须落B(C,R−.174999)，其反向点迫相反严格不等式。只排首W/m/全径cone类；不同s*、不同W和非径母线仍开。
+
+R938 [同一测地线在宏观见证点的转向预算](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)已证明：允许三Gram各1e−6时，实际短测地线在见证纬度距W<.034；两端与穿过P的共同转向产生四段互不重叠角损失，内部代价2F(θ/2,h)，仅扣一次.034|u−v|。同一源相/两硬端同时使用；精确g可直接P=W，近等距不假定材料经线是测地线。

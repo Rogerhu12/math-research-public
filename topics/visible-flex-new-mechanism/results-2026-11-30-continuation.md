@@ -328,3 +328,5 @@
 - [R938：首外部见证点与两侧分别单位化的完整嵌入](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)：达实际首W/返回法向，正面积窗三Gram精确，整个E=1，D<4.10且未配准宏动>1.24；全壳F/G及.1D reach仍开。
 
 - [R938：首外见证点的整径母线锥对任意法向均不可能](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)：限定原m，左肩投影与共同锥顶包完整硬圆矛盾；一般可展带和其他径标不在排除内。
+
+- [R938：宏观见证处同一测地线的共同转向预算](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)：两端与内部四个不重叠角损失，近g只扣一个.034|u−v|；精确g的原经线给δ=0版本。
