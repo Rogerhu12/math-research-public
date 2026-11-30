@@ -265,3 +265,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：新 627 进程上，原 h 的完整种数周期为物理 p 单位（2026-11-30）
 
 固定 b=3·11·19，并重新核原 2/7/137 平方射线及 (p/137)=− 的 CRT。L=Q(√−627p) 的 χ33 种数周期使用原 h 和完整局部测试；两个三素 Monsky 矩阵满秩，CM 的真 2-converse 给两中心 L 值非零，实际局部因子皆非零。未除 Gauss 的固定有理归一使全 Pic 和为非零整数，且统一 O(√p log p)<p，故全部充分大进程素数处为单位。两真实 3/11 稳定线读出此种数时还需 χ33(x)；该权未成为原 bad 的必要读数，未宣称主矛盾。 [完整证明](results/R1082-norm627-complete-original-genus-period-is-a-p-unit.md)。
+
+### R1082：真实 p³ 全新谱的两物理 Galois 轨与精确 Gauss 归一（2026-11-30）
+
+原三边函数的两端 old 之和整饱和；完整多项式过滤及实际残余权给每个反向号的 exact p³-new 维数 p−1。每个非零 t 的真实 Kloosterman 纤维生成本原全 Hecke 线，局部 product-frequency 算子分离所有系统；物理 Galois 作用 t↦u²t 恰给两轨，各 (p−1)/2 维。完整原水平周期等于两正轨周期差的 ω² 分量乘 (p−1)/(2τ²)，τ 恰有阶 1/(p−1)，故精确成本 2/(p−1)。这是原完整周期的等式，没有抹去全球其他 p 位或证明周期差的首位非零。 [完整证明](results/R1082-full-horizontal-p3-spectrum-and-two-physical-galois-orbits.md)。

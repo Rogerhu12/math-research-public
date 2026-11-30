@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 1d1c45a855372caef0e5c01a2754d24bd0058a93；私库 638e3c765955ade0c76915e771d6f20364cd9932；2026-11-30 14:39:23 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 14:39:23 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 0dacc944e0b247bb6d6a0010ea2767d10215efd2；私库 a4722f80514f4326c50e7404ab5f49ddf6521968；2026-11-30 14:41:24 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 14:41:22 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原中间完整周期
@@ -32,7 +32,7 @@ API读取（非pull）：公开 1d1c45a855372caef0e5c01a2754d24bd0058a93；私�
 
 同实际L=Q√−2 scalar U_L（E274/真2-torus/全137 Gauss）。全生成元变换的old3项0、g_D坐标至多损p，bad只迫合法far首格相同。双Cartan整返回R=pI+J−BᵗB，真整格证明一次p损sharp；实际返回边探针达到阶vλt−1，但未付未收缩coarse frame同时实现。
 
-[完整尖点反射](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)l_e l_Xe≡b det² modp²；bad下指定d8全good-square包标准F0，far=B=D_forward。完整两跳lift/水平pair/非零nilpotent反边已付；带h_e的一跳D未消。[真正p³水平新测试](results/R1082-genuine-horizontal-p3-new-test-for-the-opposite-cusp.md)原水平修正为h_a rk模两端p² old，Teich Z→=h_a[r][k]及反向平均Z有特征零双trace0/Atkin+，原全P后mixed symbol=(h+h_a)/2非零。bad原B=T_L,3(PZ)，非零函数不代完整period。后续ea971全谱/两物理Gal轨与Gauss归一已根全文核，待独立登记；L₀参照和单轨λ首位仍由代理核，不提前结论。
+[完整尖点反射](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)l_e l_Xe≡b det² modp²；bad下指定d8全good-square包标准F0，far=B=D_forward。完整两跳lift/水平pair/非零nilpotent反边已付；带h_e的一跳D未消。[真正p³水平新测试](results/R1082-genuine-horizontal-p3-new-test-for-the-opposite-cusp.md)原水平修正为h_a rk模两端p² old，Teich Z→=h_a[r][k]及反向平均Z有特征零双trace0/Atkin+，原全P后mixed symbol=(h+h_a)/2非零。bad原B=T_L,3(PZ)，非零函数不代完整period。[p³全谱与双物理轨](results/R1082-full-horizontal-p3-spectrum-and-two-physical-galois-orbits.md)两端old之和整饱和，真实graded只留i=j=1..p−1，各反向号new维p−1。每t≠0的K_t=Σζ^{ar+tk/a}给原P后本原真Hecke线；局部product-frequency算子及newvector一维使谱两两异，σ_u:t→u²t给每号两轨±1，各(p−1)/2。τ=Σ[a]⁻¹ζ^a精确v=1/(p−1)，原T_L,3(PZ)=(p−1)e_ω²(P+,1−P+,−1)/(2τ²)，只损2/(p−1)。未界该全周期差；全球其他p位保留。574e独轨λ首位/固定L₀参照待审。
 
 ## E389：完整原Heegner源与低严格层
 
