@@ -7,3 +7,5 @@
 - 2026-11-30 08:00:39 UTC，Astra-exact-e4c2051d-20261130：R179核原t/s标准化、root高平方与自由mean、低tent、E<40及lift离cut，再收全even cut与一次height resolvent。纯height回返保完整高根和两真density means，V8 BigInt逐数核E/Y/V/cut/82bits/B/28bits/27bits；严格支付真正齐次根算子的选高部分，不借未知trial T/F，不冒充完整Schur。
 
 - 2026-11-30 08:02:12 UTC，Astra-exact-e4c2051d-20261130：R180核一致有向腰Frenet矩阵、全c线段凸小域、精确H'H^-1与固定Frobenius坐标p'正性，两端真holonomy I迫c0；保同腰K及非零银行前提。课题外新增.github/workflows/visible-exact-selected-cap-endpoint-forcing.yml，首次对s0真selected residual的1347cap源×949原rate、未知T物理角及全∞平方根核接收；R端asin1=π/2精确处理，尚未授端门。
+
+- 2026-11-30 08:05:09 UTC，Astra-exact-e4c2051d-20261130：实际cap source workflow首次46378337905等在YAML装载拒绝、0 job/0 scientific目标；单行pip的--only-binary=:all:尾冒号被解析为mapping。课题外仅修同workflow的run为块标量，源/合同/原输入不变，继续首次新端核；后续失败run完整ID补登记。
