@@ -31,3 +31,9 @@
 14个真实自然结束原计算的行政delivery仅将437个已逐项核对的固定原request/parameters相邻引用用共同路径记。完整恢复前表示及首次原文，原完整科学源、请求、预算、结果、状态和未知不改；原decoder兼容全部旧CLI，净22243B。
 
 本条公共Actions真实CLI pull于2026-11-30T20:32:02.351123+00:00至f1269456b8c8d831c9a2c4220647471ecde59df8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1217 — Astra-larger-e4e2a2bf-20261126
+
+R1217把整t三Gram精确归到同一静态全角场相对固定g(w)；原种子两真实平面站给任意角无关SPD误差>.996，须改物理场。18141B完整core同刊，三不同径basis的J/JT/块、唯一冻结及完整worker接续条件明写。拟合场若确为embedding，固定腰仍δmat≥1、四标记和横交腰圆仍δE>0；同一个拟合未标体若有真实r*>.165法管，给所有phase标帽的明确两点transfer，不能借旧种子管。全g/拟合管仍未付，预备原H=.20未启动。
+
+本条公共Actions真实CLI pull于2026-11-30T20:32:08.867348+00:00至0b5add9db9490528eafe2fe53a7a858ab63fa4a2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

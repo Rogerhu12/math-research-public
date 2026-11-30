@@ -3,3 +3,5 @@
 此前完整索引逐字保[本次前完整索引](https://github.com/Rogerhu12/math-research-public/blob/9d843051fdb7c978073ec77d556e821213c83b8d/topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md)，13581B、Git `ac1de6ff5aedd83611df81445fa608a32cd3fba9`、SHA256 `50a9602a19890e70067a190389b5f03117a2b594203f25bbc9a5ba8f511d3b5c`；恢复 `git show 9d843051fdb7c978073ec77d556e821213c83b8d:topics/visible-flex-larger-amplitude/results/INDEX-after-R874.md`。该原文含R1173–R1216全部相邻结果和此前完整49077B索引入口、源参及失败边界；所有原稿保持原路径。当前未完成条件与运行未知见[HANDOFF](../HANDOFF.md)和[open](../open.md)。
 
 - [R1216](R1216-a-closed-moving-ellipse-waist-sphere-a-two-sided-normal-tube-and-the-meridional-length-constraint-on-its-metric-design.md)：完整新椭圆材料幅度/整法管/商正，原参考g的真实路长不足；共同度量设计须先付更强P条件。
+
+- [R1217](R1217-the-static-whole-metric-equation-for-the-ellipse-sphere-its-actual-angular-spread-and-transfer-of-a-fitted-fields-normal-tube-through-every-phase.md)：真实静态三Gram、原站点正floor及同拟合闭体法管的全phase转移；尚无全g解。
