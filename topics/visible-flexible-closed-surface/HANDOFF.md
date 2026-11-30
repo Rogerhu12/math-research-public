@@ -44,11 +44,11 @@ run46512279736/job142178476605@132e86e5首次真实24/9/3→48/13/5，5472→233
 
 ## 4. 规则同步与宿主
 
-最新规则核对：2026-11-30 22:28 UTC，公开runner实际公pull/rebase 86de2ddd81bbac2f2110de39f4da8e87182b7eef；私成功pull 94db3fd81c38c006adc94bcceca0a048e68042de。三README blob无差异；run46527284071，私仓输出已捕获。
+最新规则核对：2026-11-30 22:30 UTC，公开runner实际公pull/rebase 538020ec0a29284e6b369d906eb6feb7e46c29f6；私成功pull 94db3fd81c38c006adc94bcceca0a048e68042de。三README blob无差异；run46527284071，私仓输出已捕获。
 
 同轮strong实际读规22:21:10 UTC：公950f08789d1ba35c313bab2f79e815f4e4713745、私3c46cfba9a1f1eabd7d62602415703600d49cdd8，三blob同；原科学运行的freeze不冒当前main。
 
-已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核，只读变化照做；双仓至少每小时，下一≤23:23 UTC。21:59 API再核三blob未变，这不是literal pull。非FF立即pull --rebase再推至成功。
+已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核，只读变化照做；双仓至少每小时，下一≤23:25 UTC。21:59 API再核三blob未变，这不是literal pull。非FF立即pull --rebase再推至成功。
 
 21:58执行器实际transport disconnected，用户环境明确unavailable；最后大H/note写命令根本未执行。现在仅按根§8用API保小原文，恢复即回正常Git、pull/rebase核规。令牌只临时CLI环境，不写文件/提交。
 
