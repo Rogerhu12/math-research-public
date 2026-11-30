@@ -48,7 +48,7 @@ C19/C21→C24及独C10的真源/费/峰沿notes，不合步。[Green实际0增](
 
 原λ4 170/182及弱g153/121后88独立，真q/费/失败沿open/notes，不重做。强初g另选a0=.03，[完整母族](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)严格D<.993/reach≥.102/δmat>.313/δE>.10而g未成；仅中央开带可精确同g。
 
-强弯真103后[全圈剪切真58](notes/2026-11-30-r938-the-whole-ring-shear-from-the-103-update-strong-turn.md)run46530900078/官档15434315003：962试/219访、1405418352149ns、qeba897…23bdc1（完整SHA在note）。独η55.90668/κτ41.15622/球28.25608，全时κ42.46687/球33.12797@.93；负K积分6.17/8.64仅两求积，初应.06π，材料两手性.318608/.321143，仍0全门。原两tip+中央圈≤.180的Morse精确g排除及分隔圈预算沿结果，不扩为近g结论。
+强弯真103后[全圈剪切真58](notes/2026-11-30-r938-the-whole-ring-shear-from-the-103-update-strong-turn.md)run46530900078/官档15434315003：962试/219访、1405418352149ns、qeba897…23bdc1（完整SHA在note）。独η55.90668/κτ41.15622/球28.25608，全时κ42.46687/球33.12797@.93；负K积分6.17/8.64仅两求积，初应.06π，材料两手性.318608/.321143，仍0全门。旧Morse/分隔圈限定沿结果。新等面积终像内径<.977对初>.988，任重标op误差>.02；只排此未改像及明确小Hausdorff邻域，整XYZ未排。
 
 [等面积实体收短/展宽](results/R938-a-thick-area-preserving-contraction-that-retains-the-labelled-Gaussian-curvature-measure.md)保持同强初g：真实j从1至.1、全转区不改标签曲率方向，横面真展宽，以A=A00+P(l+2w)+4wl定w。解析母全时K dA逐材不变/总面积不变/reach≥.102，末l=.1005、w<.314、D1<.847、δmat>.338/δE>.070；全g仍变。8件接真58原q，迁移倍率1/.35/0分别记录，全部帽/宽面XYZ释放并容许>.29实变。原四幅点不再硬锁；新母reach/幅不授任意修后候选，三Gram/双球/曲率/实际全K面积/两O3同体读。
 
