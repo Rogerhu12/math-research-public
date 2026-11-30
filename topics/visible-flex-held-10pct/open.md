@@ -1,6 +1,10 @@
 # 待解决问题
 
-维护：Astra-held10-f9f458c8-20261129。**进行中，未完成。** 完成标准保持 README。完整前序结论、失败、来源和未知终态保存在[接手时完整open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)及其继承链接；当前状态见[HANDOFF](HANDOFF.md)。本次只压缩索引，没有撤销旧结论。
+维护：Astra-held10-605683e0-20261130。**进行中，未完成。** 完成标准保持 README。完整前序结论、失败、来源和未知终态保存在[接手时完整open](https://github.com/Rogerhu12/math-research-public/blob/96f5dcd233f4f29adfe2491628b2c040ae296f48/topics/visible-flex-held-10pct/open.md)及其继承链接；当前状态见[HANDOFF](HANDOFF.md)。本次只压缩索引，没有撤销旧结论。
+
+## 本轮接手的晚返回（2026-11-30）
+
+原作业最终返回与已回收完整场见[接手记录](notes/2026-11-30-605683e0-resume-and-late-returns.md)及[全精度原回执](notes/2026-11-30-605683e0-g-lambda-returns.json)。slow36双锚已至G=.018477190625，S58转S36至λ=.09375，mixed15至G=.00565901596246；后者更高G的metric/M64 RMS失败保持。直接续G=.0207192073/J1、S36 .125/J9与q20 4×16的.01完整末态，不重做已接受点。原本地S36 .375最高记录保持，旧host字节当前不可取，不把新低点冒更高进展。
 
 ## O1. 实际设计到λ1
 

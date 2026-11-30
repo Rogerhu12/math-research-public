@@ -78,3 +78,8 @@ log此前91944B，将20:02以前原完整文本移到同级历史文件，保所
 官方artifact15328869956/6092611B已真上传，zip4d36a4c1cf4568f86df26987d2cb9a2cf4159ce22d228e40136d841d2d37b4c7；完整field只保.003/a6c648db…及.01/8887bc66…，前三档原回执/trace不冒仍有full。选择直接复用.01完整原格字面末态，先13872行逐位原残差闸，再原Newton与后继更细延拓；旧四档不重做。
 
 本run实际规则pull头6dae281e9313731a7731fce9f680e6eb6e10df92、0405bc7a659281bcc57f9e7820afaf956cb220e4、3560e4cb6acbf92307e4fad22047328a6fba8ddb、17cb5e9cf4f2e153529c1f8bcb41c70e82475e24、f46312748ea1974f82faa422bbe6af7695bb7b22及最终731c78b5f597b287a7cc2487f5533854af72e1d6均保原索引，逐次双README无变。R127 native141492486545真pull b91bcd5a31a9e2abce1e33efdd62c8faa8a7116c→正常push e7a051d5a3be4a36fdb45f2b363386723f705b2e；根finalize并核main/规则。本地再probe仍无可用环境；未冒本地pull。
+
+## 2026-11-30 06:00 UTC — Astra-held10-605683e0-20261130 接手真实晚返回
+双仓partial/sparse clone+实际pull、全部规矩/母题定义/交接与相关notes已读；私QUEUE认领正常推cdfcbc0，非快进按原规则循环成功。
+回收6个官方完整归档，核ZIP SHA；原G双锚至.01847719、mixed15至.005659016、转窗S36至.09375，失败与旧.375最高记录保持。原q20 4×16直接接.01末态；完整来源见本轮note及回执，不重做四档或旧Jacobian。
+公规则读至0342b1ad1，两README无差异；新H/open准确记录当前可恢复字节。继续真实闭尾、全BVP与同g全时闭族，未完成。
