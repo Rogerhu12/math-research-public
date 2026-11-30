@@ -124,3 +124,6 @@
 
 
 **R1084：原全 coset 的双线性 H-trace 与极化 Cartier 等式**：零 H-norm 给 Tr_H(yZ_H)=H_I、Tr_H(yZ_F)=F_I，实际横边的 invariant 坐标差严格消去而 target K 保留；真 C(Hνη+Hην)=−dU(hηhν)+2C(hηhνdL)，两次 Cartier 后仅 simple poles。输入 Z_H f_*+H_f T_U 两项全留，尚未付完整 corrected Picard 非零。 [完整证明](../results/R1084-full-coset-bilinear-cartier-trace.md)。
+
+
+**R1082：原 Gaussian Miller 读数的四 CM 点式与完整支撑**：split-only 整 Hecke 投影保整个原块；u=Norm(Ψℓ(jx))/conjNorm。两个137素位的水平与垂直贡献均严格为零；剩余 Gaussian 指数为真有号水平交。marked multiplier 导子 c_i 保全部 p/H 增长，c|ℓc_i 且4rNp²|49dc²−t²。完整 order-p 余值乘积仍须无穷非零。 [完整证明](../results/R1082-four-cm-values-complete-miller-support.md)。
