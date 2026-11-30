@@ -1,0 +1,317 @@
+"""Full Cartesian and relative-shell continuation of the cooriented polynomial.
+
+This is a new actual physical parent, with degree four in squared amplitude.
+The full target remains the original 69d 48-phase metric. The common raw grip
+translation is removed before this parent\'s own rigid grip registration.
+Every six-jet comes from the differentiated actual polynomial position, not
+from the previous finite-difference evaluator. Continuous certificates remain
+separate from the finite fitting and observation meshes.
+"""
+import argparse
+import hashlib
+import json
+import subprocess
+import tempfile
+import importlib.util
+from pathlib import Path
+
+import numpy as np
+from scipy.interpolate import BSpline
+
+HERE = Path(__file__).resolve().parent
+SEED = '69d46e4e2fed01107898f8d8c40547b06c911d81c83733b61d30fd2e83f97b41'
+KERNEL = 'c1f78499e0d33f08854a34a073cac0e2cd6eb121f64402e5f26717aed785cce7'
+BACKGROUNDS = []
+BASE_SHA = '1483a7b2c312b24854e846fbcf36cbf5b2d9f8644370487901ae381a0ed9f0ff'
+TRANSVERSE_SHA = '4973f98798a7c269d8697cd0e30d32a3aa7915dfbf43205a737113eb65fcd2c2'
+REPRESENTATION = 'cooriented degree4/order5 parent; full-width common grip translation before own registration'
+
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+
+def module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    result = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(result)
+    return result
+
+
+def bases(t, x):
+    f = BSpline(t, np.eye(len(t) - 6), 5, extrapolate=False)
+    return [np.nan_to_num(f(x, nu=d)[:, 3:-3]) for d in range(3)]
+
+
+def run(o):
+    seedpath = HERE / '3f95_strong_unequal_packet_seed.py'
+    kernelpath = HERE / '3f95_root_packet_full_xyz_v5.py'
+    if sha(seedpath) != SEED or sha(kernelpath) != KERNEL:
+        raise ValueError('changed physical input or kernel')
+    root = module('true_unequal_kernel', kernelpath)
+    native = module('unequal_native', seedpath)
+    native.HERE = HERE if sha(HERE / '3f95_strong_packet_physical_seed.py') == '391960258c8ba130031f325af3ae610e7a11c4ce49cc977decbbc0cd0929a070' else HERE.parent / 'strong-dev'
+    root.seed = native.build()
+    bp=HERE/'3f95_strong_unequal_packet_cooriented_polynomial.cjs'
+    tp=HERE/'3f95_strong_unequal_packet_cooriented_first_moment.cjs'
+    if sha(bp)!=BASE_SHA or sha(tp)!=TRANSVERSE_SHA:
+        raise ValueError('different actual non-reflected physical base')
+    E = module('elastic_held', HERE / '3f95_root_packet_whole_held_green_v2.py')
+    K = module('signed_unequal_price', HERE / '3f95_root_cooriented_multigrid_pricing.py')
+    K.progress = E.W.emit
+    # PoseElastic below includes the true relative-shell degree of freedom.
+    saved = []
+    for j, path in enumerate(o.background):
+        if sha(path) != BACKGROUNDS[j]:
+            raise ValueError('different actual physical parent')
+        with np.load(path, allow_pickle=False) as z:
+            if str(z['seed']) != SEED or list(map(str, z['background'])) != BACKGROUNDS[:j]:
+                raise ValueError('different marked background chain')
+            saved.append({k: z[k].copy() for k in ('C', 'tx', 'ty', 'modes')})
+    if saved:
+        raise ValueError('the non-reflected base is not an additive legacy field')
+
+    class Basis:
+        pass
+
+    b = Basis()
+    b.m = o.modes
+
+    def knots(lo, hi, n, joins, extra):
+        q = np.unique(np.round(np.r_[np.linspace(lo, hi, n + 1), extra], 15))
+        inner = [float(v) for v in q if lo < v < hi and v not in joins]
+        return np.r_[[lo] * 6, sorted(inner + list(joins) * 3), [hi] * 6]
+
+    b.tx = knots(-.420, .420, o.x, [-.111, .111], [0., -.25314, .25314])
+    b.ty = knots(-.0388, .0388, o.y, [.00464, .00506], np.r_[root.seed.Y_KNOTS,-.012,.022])
+    b.shape = (len(b.tx) - 12, len(b.ty) - 12, 2 * b.m + 1, 3)
+    # The previous XY-even/Z-odd mask forced reflected endpoint graphs.
+    # Release that artificial restriction while preserving the exact same g.
+    b.mask = np.ones((2 * b.m + 1, 3))
+    ix, iy = np.arange(b.shape[0]) + 3, np.arange(b.shape[1]) + 3
+    b.allowed = ((b.tx[ix + 6, None] <= -.111) | (b.tx[ix, None] >= .111)
+                 | (b.ty[None, iy + 6] <= .00464) | (b.ty[None, iy] >= .00506))
+    b.local_shape=b.shape
+    b.local_allowed=b.allowed.copy()
+    b.shape=(b.shape[0]+1,b.shape[1]+1,*b.shape[2:])
+    b.allowed=np.pad(b.allowed,((0,1),(0,1)),constant_values=False)
+    b.allowed[-1,-1]=True
+    mask = b.allowed[:, :, None, None] * b.mask[None, None, :, :]
+    project = lambda q: q * mask
+
+    def smooth(z):
+        u=np.clip(z,0.,1.);inside=(z>0)&(z<1)
+        return (u**3*(10-15*u+6*u*u),
+                inside*30*u*u*(1-u)**2,
+                inside*60*u*(1-u)*(1-2*u))
+
+    def grip_window(x,axis):
+        x=np.asarray(x)
+        if axis==0:
+            z=(.420-abs(x))/.309;sgn=-np.sign(x)/.309
+            v,d,dd=smooth(z)
+            return v,d*sgn,dd*sgn*sgn
+        out=[np.ones_like(x),np.zeros_like(x),np.zeros_like(x)]
+        for chosen,z,scale in [(x<.00464,(x+.0388)/.04344,1/.04344),
+                               (x>.00506,(.0388-x)/.03374,-1/.03374)]:
+            v,d,dd=smooth(z)
+            for k,q in enumerate((v,d*scale,dd*scale*scale)):
+                out[k][chosen]=q[chosen]
+        return tuple(out)
+
+    def augmented(t,x,axis):
+        ordinary=bases(t,x);special=grip_window(x,axis)
+        return [np.c_[a,z] for a,z in zip(ordinary,special)]
+
+    def field_bound(q):
+        return (root.field_bound(q[:-1,:-1])+
+                float(np.sum(np.linalg.norm(q[-1,-1],axis=-1))))
+
+    def grip_translation(q,t):
+        return root.time_basis(np.atleast_1d(t),b.m)@q[-1,-1]
+
+    class PoseElastic:
+        def __init__(self,basis,projection):
+            self.b=basis;self.project=projection
+            inner=Basis()
+            for name in ('tx','ty','m','mask'):
+                setattr(inner,name,getattr(basis,name))
+            inner.shape=basis.local_shape;inner.allowed=basis.local_allowed
+            localmask=inner.allowed[:,:,None,None]*inner.mask[None,None,:,:]
+            self.inner=E.Elastic(inner,lambda q:q*localmask)
+            self.tw=1/(1+.12*np.floor((np.arange(basis.shape[2])+1)/2)**2)
+        def make(self,row,weight):
+            r=self.project(row);d=np.zeros_like(r)
+            local=self.inner.make(r[:-1,:-1],1.)
+            if local is not None:d[:-1,:-1]=local
+            p=r[-1,-1];v=p*self.tw[:,None]*np.array([1.,1.,400.])
+            prod=float(np.sum(p*v))
+            if prod>1e-24:d[-1,-1]=v/prod
+            d=self.project(d);prod=float(np.sum(r*d))
+            if prod<=1e-20:return None
+            return d*(weight/prod)
+
+    K.Riesz=PoseElastic
+
+    c = np.zeros(b.shape)
+    if o.current:
+        with np.load(o.current, allow_pickle=False) as z:
+            if (str(z['seed']) != SEED or list(map(str, z['background'])) != BACKGROUNDS
+                    or str(z['base_source'])!=BASE_SHA or str(z['representation'])!=REPRESENTATION
+                    or not np.array_equal(z['tx'], b.tx) or not np.array_equal(z['ty'], b.ty)):
+                raise ValueError('different actual full-held problem')
+            c = z['C'].copy()
+        if c.shape != b.shape or np.any(c[~b.allowed]):
+            raise ValueError('held patch or mode shape')
+
+    def grid(which):
+        xx = np.unique(np.r_[b.tx, *[z['tx'] for z in saved],
+                             *[-z['tx'] for z in saved]])
+        yy = np.unique(np.r_[b.ty, *[z['ty'] for z in saved]])
+        x = np.unique(np.r_[np.linspace(-.42, .42, 61 + 20 * which),
+                            (xx[:-1] + xx[1:]) / 2, -.111, .111,
+                            root.seed.FLAT + root.seed.LENGTH * np.r_[.04, .46, .54, .96],
+                            -root.seed.FLAT - root.seed.LENGTH * np.r_[.04, .46, .54, .96]])
+        y = np.unique(np.r_[np.linspace(-.0388, .0388, 91 + 24 * which),
+                            (yy[:-1] + yy[1:]) / 2, root.seed.Y_KNOTS,
+                            .00485, -.00485, .0194, -.0194])
+        nt = 24 + 7 * which
+        t = np.unique(np.r_[np.pi * (np.arange(nt) + .193 * which) / nt,
+                            0., np.pi, 2.653433247750411])
+        if which == 0:
+            x = np.unique(np.r_[np.linspace(-.42,.42,61),-.111,.111,-.25314,.25314,
+                root.seed.FLAT+root.seed.LENGTH*np.r_[.04,.46,.54,.96],
+                -root.seed.FLAT-root.seed.LENGTH*np.r_[.04,.46,.54,.96]])
+            y = np.unique(np.r_[np.linspace(-.0388,.0388,81),root.seed.Y_KNOTS,
+                .00464,.00506,.00485,-.00485,.0194,-.0194])
+            t = np.unique(np.r_[np.pi*np.arange(18)/18,0.,np.pi,2.653433247750411])
+        added=np.array([u+l for u,w in [(96/97,1/4000),(19965/20000,1/800)] for l in (-w,0.,w)])*.0097
+        y=np.unique(np.r_[y,added,-added,-.012,.022,.0096,-.0096,
+                         -.0388+.0776*(np.arange(512)+.5)/512])
+        x=np.unique(np.r_[x,.252,-.252])
+        E.W.emit('prepare-unequal-full-held-grid', grid=which, axes=[len(x),len(y),len(t)])
+        # The target contains the OLD 48 native forms, not the new base.
+        g=object.__new__(root.Grid)
+        g.b,g.x,g.y,g.t,g.shape=b,x,y,t,b.shape
+        target=[]
+        for start in range(0,len(x),o.chunk):
+            xx=x[start:start+o.chunk]
+            target.append(root.seed.frozen_metric(xx,y,o.order))
+            E.W.emit('prepared-original-fixed-metric-chunk',grid=which,start=start,count=len(xx))
+        with tempfile.TemporaryDirectory(prefix='cooriented-physical-') as scratch:
+            spec=Path(scratch)/'material.json';data=Path(scratch)/'sixjets.bin'
+            spec.write_text(json.dumps(dict(x=x.tolist(),y=y.tolist(),t=t.tolist(),
+                degree=4,order=5)))
+            E.W.emit('begin-actual-polynomial-six-jets',grid=which,degree=4,order=5)
+            subprocess.run(['node',str(bp),'--batch',str(spec),str(data),'--binary'],check=True)
+            raw=np.fromfile(data,dtype='<f8')
+            expected=len(t)*len(x)*len(y)*18
+            if raw.size!=expected or not np.all(np.isfinite(raw)):
+                raise ArithmeticError('invalid actual polynomial six jets')
+            raw=raw.reshape(len(t),len(x),len(y),6,3)
+            actual=tuple(np.ascontiguousarray(raw[:,:,:,j,:]) for j in range(6))
+            del raw
+        E.W.emit('prepared-actual-polynomial-six-jets',grid=which)
+        g.target=np.concatenate(target,axis=0)
+        e,f,gg=np.moveaxis(g.target,-1,0);kk=f/e;zz=gg-f*f/e
+        if min(e.min(),zz.min())<=0:raise ArithmeticError('target not positive')
+        g.W=np.zeros((*e.shape,3,3));g.W[...,0,0]=1/e
+        g.W[...,1,0]=-np.sqrt(2)*kk/np.sqrt(e*zz);g.W[...,1,1]=np.sqrt(2)/np.sqrt(e*zz)
+        g.W[...,2,0]=kk*kk/zz;g.W[...,2,1]=-2*kk/zz;g.W[...,2,2]=1/zz
+        g.base=actual
+        frames = np.ones((len(x), 3))
+        frames[:, 0] = np.sign(x)
+        for z in saved:
+            g.X, g.Y = bases(z['tx'], abs(x)), bases(z['ty'], y)
+            g.T = root.time_basis(t, int(z['modes']))
+            g.base = tuple(p + g.component(z['C'], dx, dy) * frames[None, :, None, :]
+                           * np.sign(x)[None, :, None, None] ** dx
+                           for p, (dx, dy) in zip(g.base, ((0, 0), (1, 0), (0, 1), (2, 0), (1, 1), (0, 2))))
+        g.X,g.Y,g.T=augmented(b.tx,x,0),augmented(b.ty,y,1),root.time_basis(t,b.m)
+        return g
+
+    fit_indices=(o.fit_indices if o.fit_indices is not None else ((0,1) if o.joint_grids else (0,)))
+    if not len(fit_indices) or min(fit_indices)<0:raise ValueError('invalid actual fit grids')
+    gs=([grid(o.observe_index)] if o.observe_dir else [grid(j) for j in fit_indices])
+    if o.observe_dir:
+        candidates=[('unchanged-background',np.zeros(b.shape))]
+        for path in sorted(o.observe_dir.glob('position-*.npz')):
+            with np.load(path,allow_pickle=False) as z:
+                if (str(z['seed'])!=SEED or list(map(str,z['background']))!=BACKGROUNDS
+                    or str(z['base_source'])!=BASE_SHA or str(z['representation'])!=REPRESENTATION
+                    or not np.array_equal(z['tx'],b.tx) or not np.array_equal(z['ty'],b.ty)):
+                    raise ValueError('independent observer input')
+                q=z['C'].copy()
+            if q.shape!=b.shape or np.any(q[~b.allowed]):raise ValueError('independent held support')
+            candidates.append((sha(path),q))
+        for identity,q in candidates:
+            peak=gs[0].residual(q)[3];site=np.unravel_index(peak.argmax(),peak.shape)
+            E.W.emit('independent-full-span-position',field=identity,peak=float(peak.max()),
+                site=[float(gs[0].x[site[1]]),float(gs[0].y[site[2]]),float(gs[0].t[site[0]])],
+                geometry=gs[0].geometry(q),additional_C0=field_bound(q),
+                source=sha(__file__),whole_continuous_proof=False)
+        return
+    o.out.mkdir(parents=True, exist_ok=False)
+    previous = sha(o.current) if o.current else None
+    E.W.emit('actual-unequal-full-held-start', source=sha(__file__), seed=SEED,
+             background=BACKGROUNDS, current=previous, pricing=sha(K.__file__),
+             axes=[[len(g.x), len(g.y), len(g.t)] for g in gs],
+             free=int(b.allowed.sum() * np.count_nonzero(b.mask)),base_source=BASE_SHA,
+             grip_representation=REPRESENTATION)
+    for step in range(1, o.steps + 1):
+        before = [float(g.residual(c)[3].max()) for g in gs]
+        E.W.emit('begin-unrestricted-physical-step',step=step,before=before)
+        dirs, reports = K.proposals(root, b, gs, c, project, o.sites, o.rounds)
+        best = None
+        for j, d in enumerate(dirs):
+            for alpha in (1., .7, .5, .25, .125, .0625, .03125, .015625, .0078125, .00390625, .001953125):
+                z = c + alpha * d
+                if field_bound(z) > o.field_bound or np.any(z[~b.allowed]):
+                    continue
+                peaks = [float(g.residual(z)[3].max()) for g in gs]
+                if max(peaks) >= max(before) - 1e-14 or best and max(peaks) >= best[0]:
+                    continue
+                geo = [g.geometry(z) for g in gs]
+                if any(v['K'] > 9.025 or v['min_projection'] < .998 for v in geo):
+                    continue
+                best = max(peaks), z.copy(), peaks, geo, j, alpha
+        if best is None:
+            E.W.emit('no-accepted-unequal-full-held-step', step=step, before=before, exchange=reports)
+            break
+        _, c, peaks, geo, j, alpha = best
+        path = o.out / f'position-{step:02}.npz'
+        with path.open('xb') as f:
+            np.savez_compressed(f, C=c, tx=b.tx, ty=b.ty, modes=b.m,
+                allowed=b.allowed, seed=SEED, background=BACKGROUNDS,
+                previous=previous or '', source=sha(__file__),
+                base_source=BASE_SHA,representation=REPRESENTATION,
+                g_spec='native exact arithmetic mean at j*pi/48, j=0..47',
+                support='full signed x/y and unrestricted time; H fixed by its true common rigid registration')
+        previous = sha(path)
+        E.W.emit('accepted-unequal-full-held-step', step=step, field=previous,
+                 path=str(path), before=before, after=peaks, geometry=geo,
+                 C0=field_bound(c), direction=j, alpha=alpha,
+                 raw_grip_translation=grip_translation(c,[0.,np.pi/2,np.pi]).tolist(),
+                 exchange=reports, whole_continuous_proof=False)
+    E.W.emit('unequal-full-held-terminal', field=previous, source=sha(__file__))
+
+
+if __name__ == '__main__':
+    p = argparse.ArgumentParser()
+    p.add_argument('--background', type=Path, nargs='*', default=[])
+    p.add_argument('--current', type=Path)
+    p.add_argument('--out', type=Path, required=True)
+    p.add_argument('--observe-dir', type=Path)
+    p.add_argument('--field-bound', type=float, default=5e-4)
+    p.add_argument('--order',type=int,default=12)
+    p.add_argument('--chunk',type=int,default=8)
+    p.add_argument('--joint-grids',action='store_true')
+    p.add_argument('--fit-indices',type=int,nargs='+')
+    p.add_argument('--observe-index',type=int,default=2)
+    p.add_argument('--x', type=int, default=24)
+    p.add_argument('--y', type=int, default=32)
+    p.add_argument('--modes', type=int, default=6)
+    p.add_argument('--steps', type=int, default=8)
+    p.add_argument('--sites', type=int, default=18)
+    p.add_argument('--rounds', type=int, default=10)
+    run(p.parse_args())
