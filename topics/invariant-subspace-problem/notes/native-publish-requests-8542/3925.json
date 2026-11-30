@@ -1,0 +1,32 @@
+{
+  "number": 3925,
+  "message": "ISP 3925: exclude the complete common mean head face and retain a true two chart cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-general-u0-two-head-cover-3925-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-general-u0-two-head-cover-3925-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0已闭。[一般u0两头覆盖](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md)3925：完整原PD/ND/M0/M1给常数15，条件c逆全普通消回，只付(h,A2)=1与两张首一b二次图，单头零面保。uβ0 C27/ξ0 C26整字段新输入、e2同位置/4+1续，冻尾保索引。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；[3925一般u0两头](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md)整共同头面普通1，保h与A2两张首一b二次图，无单头全局inverse。3922整uα0闭，3924 uβ0 C27与3919 ξ0 C26全字段继续，e2同K/位置/三头续；闭面/冻尾保索引。"
+    ]
+  ],
+  "indexEntry": "- **纯证明／一般u0完整mean共同二次头整排与两张首一图** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md)：A0−4nA1=−2h使共同头理想=(h,A2)。真PD的(x+1)²(x−1)以旧κ普通恢复α，真ND给6d²−1；完整M0/M1给9d+4，15=81(6d²−1)−(54d−24)(9d+4)。c条件逆以cBc=1+Hc逐次消回，全部差商/精确E误差保nil。仅(h,A2)=1，真qh与q2两张完整b二次图，不倒任一单头、不借3922。ed390bc2/10659B/SHA52a5dc60，0程序。",
+  "logLines": [
+    "3925根新纯推导与代理独立手核给一般u0三mean公共二次头整闭；A0−4nA1=−2h，δβ=h/(4n)，δz全部原误差，cBc=1+A2/(2nRz)只作条件普通逆。",
+    "真PD=27dc³(x+1)²(x−1)/(256n⁵)，旧κ付x+1而式13直接无新逆恢复α；原ND以条件c逆有限三幂消回6d²−1，全λ/J/β/z/α差幂保实际来源。",
+    "完整M0/M1五个精确E误差与b恢复给9d+4，最后非零15常数原回填；未选二次根、未用α/β全局单位或C3新执行结论，保非约化商。",
+    "纯ed390bc2/10659B/SHA52a5dc60全文已核，0数学程序。只付(h,A2)整个理想，分别用(M0−4nM1)/(-2h)、M2/A2作两首一图；单头/重根/原物理条件全部保，C27/C26与4+1/e2继续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md",
+      "blob": "ed390bc260e68a8c78d6bc96b716d07bf8306637",
+      "sha256": "52a5dc60c62eb8682c9ff9af44ea047864bc84501319f84e12c3b58f27e62c3d"
+    }
+  ]
+}

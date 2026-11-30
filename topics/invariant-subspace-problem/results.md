@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／一般u0完整mean共同二次头整排与两张首一图** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md)：A0−4nA1=−2h使共同头理想=(h,A2)。真PD的(x+1)²(x−1)以旧κ普通恢复α，真ND给6d²−1；完整M0/M1给9d+4，15=81(6d²−1)−(54d−24)(9d+4)。c条件逆以cBc=1+Hc逐次消回，全部差商/精确E误差保nil。仅(h,A2)=1，真qh与q2两张完整b二次图，不倒任一单头、不借3922。ed390bc2/10659B/SHA52a5dc60，0程序。
+
 - **唯一FIRST实返／uβ0全八维/96列完整 ordinary 返回与必要C27** — [2026-11-30-three-neighbor-u-beta-zero-whole-eight-first-ordinary-C27-8542.md](notes/2026-11-30-three-neighbor-u-beta-zero-whole-eight-first-ordinary-C27-8542.md)及[完整有界metadata](notes/2026-11-30-three-neighbor-u-beta-zero-whole-eight-first-actual-8542-metadata.json)：run46347019127/job141611583086/attempt1，8.382140s/0/RSS132184KiB，2.175s全96原列，4.626s固定S⁸，7.404s实际413次n分母清回，8.302s十二原分母/DAG返。只剥旧paid386次得C27/28项/SHAd719851d，368节点17规则；全β0未排空、原重数和未知n零面保，未开字段。
 
 - **FIRST登记／整个uβ0真八维呈示、全部96原列与固定S⁸** — [r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_beta_zero_whole_eight_dimensional_support_eight_first_8542.py)：已付c后原ND−dPD首一四次与Ev首一二次，完整8维含重根；全12来源/96列逐式乘回，固定12真物理支持因子积S的8次经完整商项DAG返回。一次固定QQ(n)列序求解，最后清实际纯n分母及全部原den，未知n零纤维保。2fc0f765/38504B/SHA6a34b85a，输入684d8629/17018B/SHA4324b628；0预跑，120s/1GiB/135含导入，环境失效后本题原生runner唯一执行。
