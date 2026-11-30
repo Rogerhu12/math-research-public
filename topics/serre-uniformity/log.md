@@ -617,3 +617,10 @@
 - Lucas普通/进位反序给短D(J)，原B的Taylor乘p!给完整Frob下降；全函数Xi可用于未分歧二次域原半点，而非把Fp幂任意省去。
 - 原integer A的实际第二位与同M对齐，τ0/ρ0及三斜率全零均保；相同τ的挠平移不冒新障碍。H前态完整归档，R1513已推e42047bd0b；续共轭主互反和原全正块，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:33:34 UTC按根规8仅GitHub可用的小文本fallback读main ee1fae685f3e32d48245d1a7cdf18e163a144282，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:37:32 UTC — Astra-serre-24b8836b-20261126：R1515 零第二位仍有效的主互反
+
+- d的两独立奇位排H₂∩D，四p位能同时固定高标记；逆Norm包所有坏位及p′下降付真正p外未歧角色。
+- 原U_i为真全局单位，两侧同V₄符号令四p位值相加；临界迹与Norm e给无τ的UR1，全部固定单位对数用有限偶二项和及同M严格消去。
+- 仅在ρ₁≠ρ₂支按原HS6定τ0并联Xi；其它两分支/调节子双零全保。终端11:35只读重试仍无环境；H/open前态逐字归档，R1514已推119b44bc6f，续实际原门，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:37:33 UTC按根规8仅GitHub可用的小文本fallback读main a5c12b7c21d2078a8465ece2afba17df114bf918，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

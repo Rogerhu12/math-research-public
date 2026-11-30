@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **共轭半点逆Norm与固定单位的无τ主互反式（已证明必要式）**：[R1515](results/R1515-original-conjugate-half-norm-reciprocity-and-fixed-unit-regulators.md)两个共轭逆Norm包各下降H₂上p外未歧角色；与原真单位U_i在四p位同符号相乘，主互反无τ假设给ρ₁{Φ(S)+KΛ+M/t²}=ρ₂{Φ(S)^p+KΛ+M/t²}。ρ₁≠ρ₂时原行迫τ0，联Xi(A)得无未知第二位的短式；相等非零及两者全零另保，未证四点排空。
+
 - **原平方Frobenius的全仿射整坐标与椭圆第二位（已证明必要式）**：[R1514](results/R1514-original-square-Frobenius-coordinate-and-elliptic-second-digit.md)原[-p]在Z/p²仿射开集给真正Xi=(X∘[-p]−X^(p²))/p；3p²整截只一共振，由同六挠点校准。全函数B/Frob下降压为C Xi=−2WY^(p²)−H(X)^p+原常数X^(p²)，Fp点又有短D(J)式。原τ0准确等价D₁+2L₁=Xi(A)，联原两反迹行得不除斜率的乘积条件；未证四指定点统一互斥。
 
 - **第二个完整Cartier正块与两原Gaussian行的规范原函数（已证明）**：[R1513](results/R1513-original-second-full-Cartier-block-and-canonical-Lame-primitive.md)高输入PR的Cartier像恰rem_BP(X^(2a−1)T_Z((θ+a)R)^p)，在全BP为同构；三角Hermite回原低输入，其余核全列J=−3T_A(1/t)/P(1/t)。同一Z_can与真实Lamé受迫式锁全局原函数及O补偿，Q的p零槽可消失。两个原Gaussian行有指定全逆像S±并共用J；仍保P2/∞及同Λ≠0。

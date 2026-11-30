@@ -2,7 +2,7 @@
 
 **O0–O6全OPEN，未达README完成标准。** 须完整证明全部无CM E/Q的绝对Serre常数，或p→∞完整反例族。有限窗、条件、单盘或四固定点均不足。
 
-[完整前态](open-archive-2026-11-30-before-two-component-Hodge-and-full-positive-transfer.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
+[完整前态](open-archive-2026-11-30-before-zero-digit-conjugate-reciprocity.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
 
 ## 原最低型：准确未付入口
 
@@ -22,6 +22,8 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 ## O0：原一般p、固定四点与全局门
 
+[R1515](results/R1515-original-conjugate-half-norm-reciprocity-and-fixed-unit-regulators.md)两个共轭逆Norm包各下降H₂上p外未歧角色；与原真单位U_i在四p位同符号相乘，主互反无τ假设给ρ₁{Φ(S)+KΛ+M/t²}=ρ₂{Φ(S)^p+KΛ+M/t²}。ρ₁≠ρ₂时原行迫τ0，联Xi(A)得无未知第二位的短式；相等非零及两者全零另保，未证四点排空。
+
 [R1514](results/R1514-original-square-Frobenius-coordinate-and-elliptic-second-digit.md)原[-p]在Z/p²仿射开集给真正Xi=(X∘[-p]−X^(p²))/p；3p²整截只一共振，由同六挠点校准。全函数B/Frob下降压为C Xi=−2WY^(p²)−H(X)^p+原常数X^(p²)，Fp点又有短D(J)式。原τ0准确等价D₁+2L₁=Xi(A)，联原两反迹行得不除斜率的乘积条件；未证四指定点统一互斥。
 
 [R1510](results/R1510-original-inverse-norm-halfpoint-packet-and-anticyclotomic-ray.md)原R+V的逆Norm包以ωε_d角色真实下降至固定K的p外未歧反圆分线，临界迹与Norm e锁c_U=−4ejρv_R S_K/Γ^p。dp圆分单位给全球比例，不反除ρ；实际Weil下降首项锁δΓ=−πC。每个ℓ|Z保同v*/S、p/π和剩余次数；ρ0则全球pth，ρ非零仍不保证指定处不分裂。
@@ -38,23 +40,11 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 [R1499](results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md)原两扭倒数包全p外虚单位，四p位同二次符号给各包自正交，无新秩/Sha假设。真实CM [r_i]消浅，AH深J读数保σ；μp反号锁Trace条件。TH3为定向n_p的K₀有理三临界迹，n_p符号由真实Frob定；TH4与原χ₁/χ₂/χ₄共δ且不反除Jtw，全部零支保留。统一排原四点仍待。
 
-[R1496](results/R1496-original-reciprocal-slope-divided-derivative-and-joint-second-digit.md)原倒数斜率经真实二同源/倍法恰J_p(t)=1−S_p(A)，S_p为(X²−X+1)^m除原F₂=∂^(p−3)X的普通商；余式同实际P，F₂0/J0均不反除。Teich第二位与有限二项进位把自然χ₁及旧χ₂/χ₄给两条纯Fp共同方程，旧首偶行确定唯一第二位；指定整数还须有该位，原四支非零仍待。
+R1490/94/96保未扭rank0全球包、原三临界的严格整截及J_p=1−S_p(A)普通商；四指定整数须实际拥有其第二位，不由非恒或可唯一解第二位推原点违反。R1482全函数Frob下降的两个短多项式仍含所有Leibniz缺陷、B_n0与共同零支。R1479–80真实类3/4分歧和τ0局部分裂已付，未歧大群存在不矛盾；固定S₃秩、原谐权和全l谱沿完整前态。
 
-[R1494](results/R1494-original-reciprocal-differential-three-truncations-and-second-digit-slope.md)原八半点迹给单一有理W，归一不变时间唯一非整h槽a/p且a≡−1；原三临界条件严格等价三处整截断模p³。Jacobson付Q_m≡−x^p及J_p=1+Q_m′/p整，真实t↦t+pδ使深余数/p改变2δJ_p(t)。J_p非零时每余类恰一第二位过，零时整盘同读；四指定整数是否违反仍待，不由斜率多项式非恒推指定值非零。
+[自然三临界](notes/2026-11-30-original-balanced-odd-natural-critical-probe-outcome.md)run46390444755/job141751268552的p107/131八行DONE；p131,t9,d43真D/p0保留，固定全球例外未逐p支付。[PL](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)run46371323045/job141688574632至743停止；659无Fp点、743真Fp点，均非四A，一般SS互素已否。不重跑这些输入或旧R929/R1154。
 
-[三临界精确结果](notes/2026-11-30-original-balanced-odd-natural-critical-probe-outcome.md)：run46390444755/job141751268552成功；p107四t的D/p为63/45/17/11，p131为95/0/1/92。原惰性含p131,t9,d43真零；三处整性及Q_m全多项式身份均通过，未读J_p。固定全球例外未逐p支付，所有零支留作原三角色联立，有限窗不重跑。
-
-[R1490](results/R1490-original-rank-zero-reciprocal-torsion-packet-and-deep-integer-test.md)四半点的二挠符号配平将倒数v标记包H_b(R)真下降至未扭E₀/K₀自然模。全部坏位/原Z赋值及每p位浅1测量已付；H_f恰浅测量核，E₀秩0/Sha有限给全球H_b(R)=−tH_b(T₃)。参考平面维2，不假τ/c₀非零。原同Z位保v₀、ε_S、g(V)及p/π的完整Frob式；三真奇临界由整数Q_i递推，必要p b_(p²)−b_p−p b_(p²+p−1)≡0 modp²。未证四t在全部大p违反。
-
-[R1485](results/R1485-original-rational-two-torsion-translate-and-prime-five-obstruction.md)同一有理二挠平移给C_p=tD_p、B_p(G+T)=(t/3)D_p，t=3/9/21/231；D_p与Z及6dt互素，支撑阶2p/原Z阶p严格分离。除法多项式比例及真二同源分母Z^p(t/3)D_p完全付清，固定因子和新D_p不能借非整首项EDS结果消去。原六标记像落±G+2M(Q)，奇平移有二挠分量；更强地，所有四个指定平移j在5的迹集合与原A_d不交，排其任意twist的模p同构。原四完幂分支与全部E仍未排。
-
-[R1482](results/R1482-original-odd-Kummer-values-by-two-degree-n-polynomials.md)原H_e/H_l在全函数域作真正Frob下降，保B的全部Leibniz缺陷及μ₆极界，唯一降到次数n的S/L。原点K_p0消去q_p(3)，两读数同零iff 2L=A(J+1)B_n³、2CS=2B_nT−A(B_n+2L)，J=A³；B_n0仍保且迫L=S=0。全部系数仅有限调和和与向下递推，不用τ或c非零，四指定A同时满足仍待排。
-
-R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的类4在p恰读H(P)，OR.4双零等价局部分裂；未歧大群存在不矛盾。R1474同三原像的全中心/Norm和固定S₃秩2不代指定原谐权；R1469–70有向/奇平面的真实维数与同Z Frob不使偶关系核平移稳定。R1465rank≫p和R1466全l谱、近socle维5只按原范围消费。所有原τ0/c1/高B零支仍保。
-
-[PL有限共同根结果](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)已否一般SS互素：p659无Fp点、p743有真Fp点，均非四A；run46371323045/job141688574632至743停止。只能继续四个固定A及原PL.2，不能改输入为generic互素。旧R929/R1154与本probe不重跑。
-
-原四M_d/G的prime-index完幂、真正标记six-cover、Freyj和表示同构必须同时保；n/B和一般D/U无上界，不能以固定四点替全部E。外Selmer/Sha已付不代中间全球门；R1412¼+¾预算恰满、R1415高度7/6不足，JKP/Zhang立方CM排支撤回不恢复，bareψ/Robert/Heis自动式不包装新障碍。
+R1485只排四个指定二挠平移j；原Z支撑阶p、新D支撑阶2p及固定因子严格分开，不能借原B₁=1套非整EDS。一般D/U、n/B无界，四M_d不代全部E。外Selmer/Sha不代中间全球门；R1412¼+¾预算满、R1415高度7/6不足；JKP/Zhang立方CM排支撤回不恢复，bareψ/Robert/Heis自动式不包装新障碍。
 
 ## O1：原两jet及真实p进位
 
