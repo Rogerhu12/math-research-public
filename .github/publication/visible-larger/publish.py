@@ -1384,6 +1384,10 @@ def guard_remaining_zero_reference_formats(repo,item,head,when):
 
 
 def install(repo,item,head,when):
+    retired={}
+    if "retire_completed_administrative_outputs" in item:
+        from retire_completed_admin import check
+        retired=check(repo,item,head,when,sys.modules[__name__])
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(audit_historical_handoff_logs(repo,item,head,when))
@@ -1434,7 +1438,9 @@ def install(repo,item,head,when):
                                        and not any(x.startswith(m) for m in remove))
         if rows(old)-rows(changes[HANDOFF].decode()):
             raise ValueError("an upstream runner row would be changed without its named retirement")
-    delta=0
+    if set(changes)&set(retired):
+        raise ValueError("An administrative retirement overlaps a write")
+    delta=-sum(row[0] for row in retired.values())
     for name,data in changes.items():
         dest=safe_destination(repo,name)
         limit=5000000 if name in formatted_names else 10000 if name==HANDOFF else 30000 if name==TOPIC+"open.md" else MAX_FILE
@@ -1449,8 +1455,10 @@ def install(repo,item,head,when):
         dest=safe_destination(repo,name)
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_bytes(data)
-    if changes:
-        call(repo,"add","--",*changes)
+    for name in retired:
+        safe_destination(repo,name).unlink()
+    if changes or retired:
+        call(repo,"add","--",*changes,*retired)
     return n,delta
 
 
@@ -1489,6 +1497,10 @@ def main():
     paths=set(RULES)
     for item in items:
         prepare_formats(item)
+        if "retire_completed_administrative_outputs" in item:
+            from retire_completed_admin import prepare
+            prepare(item,sys.modules[__name__])
+            paths.update(item["_retired_admin_names"])
         paths.update(path_ok(e["path"]) for e in item.get("files",[])+item.get("edits",[]))
         paths.update(row[0] for row in item.get("_format_rows",[]))
         if "publication_job_log" in item:
