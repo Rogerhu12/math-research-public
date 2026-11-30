@@ -91,6 +91,6 @@ root于2026-11-30T12:01:49.567276+00:00在公共Actions临时partial sparse clon
 - **R1168。** 同R1152g两中心横矩逐全角真解，整中环/两转帽三Gram行与全径行精确，held>1.83；有限高频费用实付，小准备弯有.87管，宏场全II/reach与其余角行仍欠。
 
 - **R1170。** 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
-<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull ac5d5a4ed5a473201a17f274e77b0570a5e0e664
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull f357950eb0f276ea8d9ea57d9744da4228aa8e99
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull a497f7d3e167cd718fdfb76c64d086fdde74f599
+<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull e5e6b3a1078a916f81c39e51790b67559e579ad9
