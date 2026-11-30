@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 8f49afebb7d1169b941948fa6711cdef127af6e5；私库 86bdd91b2098bf635ecc0b367a5f2b9410fe600f；2026-11-30 13:34:24 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 61ec2957656196737ab2badf1cd3222928a61cba；私库 697d15181594345db770c046c19ee5d8c17b37bb；2026-11-30 13:35:54 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 13:34:23 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 13:35:52 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -47,7 +47,9 @@ API读取（非pull）：公开 8f49afebb7d1169b941948fa6711cdef127af6e5；私�
 
 [原Heegner单循环整数压缩](results/R1084-single-cyclic-whole-heegner-binomial-compression.md)ordinary用Zhang原raw本原δ=0；SS用Kim允许的389分歧K及有限δ，不能搬回旧389双旗。两号逐flip保指定正Y_m到真cyclic core；原Howard局部同长度+Zan刚性给raw=p^δ·unit·Y_m。全旧Pic含p部以实际class-relation radicals付掉，不除h_K；完整Artin纤维binom(s,t)压至一个C_{p^r}，r=b+δ+floor(log_p t)，无t!。E(L)[p]=0使p^δ整数除法在同C下降。ordinary b=1任意t已有degree p及每个全支χ的真ϖ^t单位首项。该q批杀其它Sel方向，不属原共λ bad族；upfield成点不等于原Q上成点。
 
-待根登记：同循环塔多数阶全Heegner非零/faithful全Sha=0稿eaeae0ff04d06921ea65f3db287ee49ad02301ed；真实p-log稿94b03a1ac6851cafc56d5b3ae511f6f3b7671d08；严格norm精确成本稿70b7552daf0c02e3f951c209290aaa908a0de2b2。各稿需保输入/局部假设，无变辅助A代主E。
+[同循环塔多数阶全非零](results/R1084-single-cyclic-tower-heegner-nonvanishing-and-faithful-sha.md)每个够深单C_{p^k}中至多δ个primitive阶全和为零：原整多项式低t项深p整除、第t项恰p^δ，Φ乘积常数p^(δ+1)给矛盾。其余各阶的真faithful A_j有O_j-MW rank1、通常全Sha[p∞]=0，由实际MR末层norm/两Witt线及Sel_π=ky兑现。A_j维数/域变，不代主E。
+
+待根登记：真实p-log稿94b03a1ac6851cafc56d5b3ae511f6f3b7671d08；严格norm精确成本稿70b7552daf0c02e3f951c209290aaa908a0de2b2。各稿保输入/局部假设。
 
 ## 旧门与执行
 

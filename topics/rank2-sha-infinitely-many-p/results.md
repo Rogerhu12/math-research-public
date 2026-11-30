@@ -152,3 +152,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：原完整 Heegner 点的单循环整数压缩（2026-11-30）
 
 任意指定本原正通常 compact Selmer 类，在实际 signed core 选素后，原 raw Kolyvagin 类具有固定有限 p-整除指数 δ；ordinary δ=0，SS 保留 Kim 的 389 分歧输入及 δ。对包含旧类群 p 部的完整环类群，真实关系根条件允许任意全单位循环方向。全 Artin 纤维的整数 binom(s,t) 权给同一循环域内的 p^δ 精确除法与指定类的 Kummer 实现，无阶乘、无归一化类数。ordinary b=1 任意 t 已可取 degree p，且每个全支角色的完整 Heegner 和有精确 ϖ^t 非零首项。未据上域成点推原通常 Sha 有限。 [完整证明](results/R1084-single-cyclic-whole-heegner-binomial-compression.md)。
+
+### R1084：同一循环塔中多数阶的原 Heegner 非零及 faithful 全 Sha 消失（2026-11-30）
+
+每个充分深的单一循环环类商 C_{p^k}，至多 δ 个 primitive 阶的完整原 Heegner 和为零；其余各阶所有共轭角色均非挠。证明以原点格的整多项式和 monic cyclotomic 乘积进行，旧类群及全 Artin 纤维均保留。MR 的真实最后一步局部范数把各层的通常 Sel_π 恰认作指定的一维 core，因此每个非零层的 faithful 因子具有 O-rank 1，通常全 Sha[p∞]=0。这些辅助因子的维数、域和导子可变，未证明原固定 E/Q 的全 Sha 结论。 [完整证明](results/R1084-single-cyclic-tower-heegner-nonvanishing-and-faithful-sha.md)。
