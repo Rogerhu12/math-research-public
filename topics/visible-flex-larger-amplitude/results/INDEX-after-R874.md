@@ -365,3 +365,5 @@
 - [R1174](R1174-two-entire-cap-to-cap-flat-sides-close-on-the-R1172-sphere-at-all-phases.md) — 同R1172固定g的前/后两整高平直侧带，真实两运动帽全框/两开collar、全三Gram及两jet同时闭合，正根强C²贯穿0。整闭patch仍嵌入/握>2/held>1.87/δE及跨帽弦成立，但实窄钟主曲率>16、reach≤1/16；必须加宽真实回程并换有限非凸输入，不能继承旧.94管。
 
 - [R1173](R1173-a-whole-sphere-short-macroscopic-motion-with-a-rank-one-deficit-and-the-full-normalized-tube.md)：整闭rank1短场/全管/真held，实际Gram .098–.101；配套五图源同刊。
+
+- [R1176](R1176-a-finite-nonconvex-waist-with-more-than-1-83-steradians-of-negative-curvature-two-complete-flexible-caps-and-a-tenth-diameter-normal-tube.md)：固定有限腰/全角Gauss量/两整帽/全管，独立exact窄侧曲率仍败。
