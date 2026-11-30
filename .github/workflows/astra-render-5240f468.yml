@@ -27,7 +27,7 @@ jobs:
           import json,os
           p='topics/visible-flexible-closed-surface/Astra-render-5240f468-20261130/renders/request.json'
           data=json.load(open(p))
-          allowed={'crown','strong','torus-a','torus-b'}
+          allowed={'crown','strong','torus-a','torus-b','refresh-crown'}
           assert data['targets'] and all(x in allowed for x in data['targets'])
           with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write('targets='+json.dumps(data['targets'])+'\n')
           PY
@@ -39,7 +39,7 @@ jobs:
         target: ${{ fromJson(needs.plan.outputs.targets) }}
     concurrency:
       group: astra-render-5240f468-${{ matrix.target }}
-      cancel-in-progress: false
+      cancel-in-progress: true
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:

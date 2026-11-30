@@ -10,17 +10,21 @@ def git(*args):return subprocess.check_output(["git",*args],text=True).strip()
 def h(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def main():
  p=argparse.ArgumentParser();p.add_argument("--branch",required=True);a=p.parse_args()
- if a.branch not in ("crown","strong","torus-a","torus-b"):raise ValueError("Unknown rendering branch")
+ if a.branch not in ("crown","strong","torus-a","torus-b","refresh-crown"):raise ValueError("Unknown rendering branch")
  repo=Path(git("rev-parse","--show-toplevel"));tmp=Path(os.environ["RUNNER_TEMP"])/("render-"+a.branch);tmp.mkdir(exist_ok=True)
  generated=tmp/"generated";shared=tmp/"shared"
- if a.branch=="crown":
+ if a.branch=="refresh-crown":
+  from refresh_render import recover
+  g=recover(repo/OWN/"crown",tmp/"actual-published.npz")
+  groups=[("crown",g,repo/OWN/"crown/provenance.json","R373 ascending crown | c4b3 + 97ee")]
+ elif a.branch=="crown":
   run(sys.executable,"-u",HERE/"crown/rebuild.py","--output",generated,"--frames","17","--shared-work",shared)
   groups=[("crown",generated/"geometry.npz",generated/"provenance.json","R373 ascending crown | c4b3 + 97ee")]
  elif a.branch=="strong":
   run(sys.executable,"-u",HERE/"strong/rebuild.py","--output",generated,"--frames","17","--work",tmp/"strong-work")
   groups=[("strong",generated/"mesh.npz",generated/"provenance.json","Strong branch | b02ccbaa, g = 2d9f9774")]
  else:
-  run(sys.executable,"-u",HERE/"torus/rebuild.py","--output",generated,"--frames","17","--work",tmp/"torus-replay","--shared-work",shared)
+  run(sys.executable,"-u",HERE/"torus/probe_dispatch.py","--branch",("r372-cartesian" if a.branch=="torus-a" else "37adc-seven-grid"),"--output",generated,"--frames","17","--work",tmp/"torus-replay","--shared-work",shared)
   groups=[]
   for name,title in [("r372-cartesian","R372 Cartesian successor | b33c43c9"),("37adc-seven-grid","37adc successor | 3cb0f7ee")]:
    if (generated/(name+".npz")).is_file():groups.append(("torus/"+name,generated/(name+".npz"),generated/(name+"-provenance.json"),title))
@@ -28,7 +32,9 @@ def main():
  paths=[]
  for relative,geometry,provenance,title in groups:
   dest=repo/OWN/relative;dest.mkdir(parents=True,exist_ok=True)
-  metadata=json.loads(provenance.read_text());metadata["render_reconstruction"]={"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"source_commit":os.environ["GITHUB_SHA"],"branch":a.branch,"geometry_sha256":h(geometry)}
+  metadata=json.loads(provenance.read_text())
+  if a.branch.startswith("refresh-"):metadata.setdefault("previous_render_reconstruction",metadata.get("render_reconstruction"))
+  metadata["render_reconstruction"]={"run_id":os.environ["GITHUB_RUN_ID"],"run_attempt":os.environ["GITHUB_RUN_ATTEMPT"],"source_commit":os.environ["GITHUB_SHA"],"branch":a.branch,"geometry_sha256":h(geometry)}
   if "STL" in metadata:metadata["intermediate_sampler_STL"]=metadata.pop("STL")
   (dest/"provenance.json").write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+"\n")
   run(sys.executable,"-u",HERE/"render.py","--geometry",geometry,"--output",dest,"--title",title)

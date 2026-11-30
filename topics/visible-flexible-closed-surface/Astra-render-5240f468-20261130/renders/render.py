@@ -49,7 +49,7 @@ def vtk_scene(p,f,h,wires,size=740):
     scalars=numpy_to_vtk(h.astype(np.uint8),deep=True);scalars.SetName("H");poly.GetPointData().SetScalars(scalars)
     normals=vtk.vtkPolyDataNormals();normals.SetInputData(poly);normals.ConsistencyOn();normals.AutoOrientNormalsOff();normals.SplittingOff()
     lut=vtk.vtkLookupTable();lut.SetNumberOfTableValues(2);lut.SetTableRange(0,1);lut.Build();lut.SetTableValue(0,.79,.79,.79,1);lut.SetTableValue(1,.20,.20,.20,1)
-    mapper=vtk.vtkPolyDataMapper();mapper.SetInputConnection(normals.GetOutputPort());mapper.SetLookupTable(lut);mapper.SetScalarRange(0,1)
+    mapper=vtk.vtkPolyDataMapper();mapper.SetInputConnection(normals.GetOutputPort());mapper.SetLookupTable(lut);mapper.SetColorModeToMapScalars();mapper.SetScalarRange(0,1)
     actor=vtk.vtkActor();actor.SetMapper(mapper);prop=actor.GetProperty();prop.SetInterpolationToPhong();prop.SetAmbient(.30);prop.SetDiffuse(.68);prop.SetSpecular(.16);prop.SetSpecularPower(35)
     renderer=vtk.vtkRenderer();renderer.SetBackground(.97,.97,.96);renderer.AddActor(actor)
     if len(wires):

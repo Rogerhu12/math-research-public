@@ -1,8 +1,8 @@
 {
-  "request": 3,
+  "request": 4,
   "targets": [
     "torus-a",
     "torus-b"
   ],
-  "purpose": "Recover original public M12 data via partial git history, preserving byte identity"
+  "purpose": "Select the exact arithmetic fingerprint for each distinct requested torus before full replay"
 }
