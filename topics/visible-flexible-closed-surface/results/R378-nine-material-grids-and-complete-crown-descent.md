@@ -80,6 +80,8 @@ root用binary64端点的准确整数分数复核 \(L_{\rm parent}-U_{\rm child}>
 
 实际公开run **46362568788**，job **141660814624**；科学冻结 dfd3947700ff1f244f8e8a94588bf4dbed9bfd7c，workflow 872fd3ea2034a160ca69399677795dd967193e48，trigger a585407d34744ffad8770f33ccb3680f92af1634。root独立读原终日志、物理方向与第九网构造源码，并核全覆盖、输入身份及严格端点比较。
 
+实际再生命令保存在上述workflow提交的 `.github/workflows/3f95-visible-flex-ascending-material-cone.yml`。物理求解入口为 `scripts/3f95_r262_ascending_released_curvature_repair.py`，独立11列入口为 `scripts/3f95_r262_ascending_guarded_latitude_cone.py`；完整证使用 `scripts/3f95_r262_ascending_child_directed.py` 的4096角、最大径深14、同实际父点严格下降及32跨底座叠加参数。原字段身份、前12真实控制和8个新步按该冻结workflow顺序重建。
+
 - 完整消费者：d3ee251382e100e7c95f8cbb6927c0002fd9a7c5f82a9ffb2fece6ad152528fc。
 - 基础有向核：a381a8b4dcbd3186e8f87cd6fe55733e25af262786743eef9116857f0a150b0c。
 - 相关核：e63ac3136feb2fd22e66d2adee9718914b350ea6c5ab54a86316c8ccc0b9f3c5。
