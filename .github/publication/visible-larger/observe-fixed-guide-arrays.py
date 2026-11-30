@@ -1,4 +1,4 @@
-"""Record the original completed administrative original Run137 science terminal and actual current main pull."""
+"""Record the original completed administrative publication 77 log and actual current main pull."""
 import hashlib,json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,29 +7,36 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-
-jobs=[141540923098,141511376674,141528232458,141378513864,141374497415,141616891703,141650536700]
-out={"schema":"original-reproducibility-receipts-native-host-and-first-collar","jobs":{}}
-for job in jobs:
-    with tempfile.TemporaryFile() as b:
-        run=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=b,stderr=subprocess.PIPE)
-        if run.returncode:
-            out["jobs"][str(job)]={"error":run.stderr.decode(errors="replace")[:250]};continue
-        b.seek(0);raw=b.read()
-    rec={"bytes":len(raw),"sha256":p.sha(raw),"git_blob_sha":p.gitsha(raw),"hardware":[],"upstream":[]}
-    for i,rawline in enumerate(raw.decode("utf8").splitlines(),1):
-        line=rawline.partition(" ")[2]
-        if i<32 and line.startswith(("Region:","Image:","Version:","Worker ID:")): rec["hardware"].append([i,line])
-        try: d=json.loads(line[line.index("{"):])
-        except (ValueError,TypeError): continue
-        if not isinstance(d,dict): continue
-        k=d.get("stage") or d.get("event") or next(iter(d),"")
-        if k=="actual-runtime-and-native-trace":
-            rec["hardware"].append([i,k,d.get("machine"),d.get("probe")])
-        if k in ("M15-feedback","M15-array-identities","M15-port-identity","replay-parent","physical-backend-branch") and len(rec["upstream"])<32:
-            if k=="replay-parent" and d.get("name") not in ("frozen","collar"): continue
-            rec["upstream"].append([i,k,{key:value for key,value in d.items() if key in ("independent","sha256","name","sha","identities","historical","historical_equal","accepted_steps")}])
-    out["jobs"][str(job)]=rec
+job=141660148421
+out={"schema":"completed-original-administration-publication77-log-v1","publication_run":46362360520,"publication_job":job,"control":"b2193ecb1562c31c7aebe9171b4c51c60cfdc938"}
+with tempfile.TemporaryFile() as buf:
+    done=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
+    buf.seek(0,2); n=buf.tell(); buf.seek(0)
+    if done.returncode:
+        out["capture_error"]={"returncode":done.returncode,"text":done.stderr.decode("utf-8",errors="replace")[:480]}
+    else:
+        h=hashlib.sha256(); gid=hashlib.sha1(("blob "+str(n)+"\0").encode())
+        commits=[];readouts=[];errors=[]
+        for raw in buf:
+            h.update(raw);gid.update(raw)
+            line=raw.decode("utf8",errors="replace").rstrip("\r\n")
+            offset=line.find("{")
+            try: obj=json.loads(line[offset:]) if offset!=-1 else {}
+            except (ValueError,TypeError): obj={}
+            event=obj.get("event") if isinstance(obj,dict) else None
+            if event=="published":
+                commits.append({k:obj[k] for k in ("item","source","parent","attempt","pull_utc","topic_before","topic_after")})
+            if event=="complete_original_tables_actual_restoration_receipt":
+                readouts.append({k:obj[k] for k in ("schema","count","actual_pull_head","complete_original_rows","gross_saved_bytes","all_original_bytes_equal_after_independent_python_restore","restored_identity_rows_sha256","complete_changed_non_markdown_paths") if k in obj})
+            if ("##[error]" in line or "Error:" in line or "Traceback " in line) and len(line)<1400:
+                errors.append(line[:750])
+        identity=dict(bytes=n,sha256=h.hexdigest(),git_blob_sha=gid.hexdigest())
+        if n<100000:
+            buf.seek(0)
+            published=put(buf.read())
+            if published!=identity: raise ValueError("complete administrative log identity mismatch")
+        out.update(whole_original_log=identity,original_blob_returnable=n<100000,
+                   published=commits,source_projection_receipts=readouts,errors=errors[-10:])
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
