@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 b93782a32a746cd5c3374796da0607ad5bd8904e；私库 fb0740591df1beadbf739ae88dceda4b6d0325a0；2026-11-30 03:52:35 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 6eb2cc1ccde22ce3821e6fbe5479c32b80bb1fc2；私库 fb73256dd6647b286bada59644c72e08804516a0；2026-11-30 03:56:46 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 03:51:05 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 03:56:10 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -30,7 +30,7 @@ API读取（非pull）：公开 b93782a32a746cd5c3374796da0607ad5bd8904e；私�
 固定E78400v1/B3136d1的16中心/Fay144角和补偿见前H；固定A*≠0但Fay对偶不补原S₂。
 [E57单3邻](results/R1081-fixed-e57-single-three-neighbour-and-integral-square.md)显式2下降给rank≥2，A=E0^-19 rank1；bad Θ²∈I⁶。[真自反/第二窗](results/R1081-e57-exact-symmetry-and-second-physical-window.md)付Θ#=Θ=(g+g⁻¹−2)Ξ，首矩无条件零、bad次矩v≥ceil(b/2)，真2三边窗乘−1+[r]+[r]⁻¹单位。3/19有20通道，16个order20不能删。
 [K19四邻](results/R1081-e57-actual-heegner-tetrad-and-complete-split-trace.md)、[双导/Miller](results/R1081-e57-two-horizontal-derivatives-and-fixed-miller-function.md)给真实L−19双本原D₂/rank≥2pᵇ，及固定Q√−399非根单位；K−7/L−19两p塔反演不交，moving Weil导数角色变χ−7且完整原点评价1，未接原Θ。原tame projector杀新增导数。
-[E225同深度完整平移](results/R1081-e225-same-field-cubic-companion-and-full-correlation.md)已付：χ15/χ45均90 conductor，后者rank1×rank0，原前者Rankin首导零；144点主除子B₅有χ5⁻¹，5 Jacobi=5、3深层=3给∏sU15(Z−Ss)^bs=U75(Z)^15，故完整Weil导数固定非零。原bad只控制O，尚未控制全144译。匹配KP上P=(−2∛25,5)，E225⊗Indχ5=E5625(rank0)⊕E9(rank1)；普通split p可取3-cycle。算术正核3处完整9+9轨和惰p的真实Hida剪切/六指数非零，不许把不同固定角色或refinement直接识别。
+[E225同深度完整平移](results/R1081-e225-same-field-cubic-companion-and-full-correlation.md)已付：χ15/χ45均90 conductor，后者rank1×rank0，原前者Rankin首导零；144点主除子B₅有χ5⁻¹，5 Jacobi=5、3深层=3给∏sU15(Z−Ss)^bs=U75(Z)^15，故完整Weil导数固定非零。原bad只控制O，尚未控制全144译。匹配KP上P=(−2∛25,5)，E225⊗Indχ5=E5625(rank0)⊕E9(rank1)；普通split p可取3-cycle。[真实Hida/固定点](results/R1081-e225-actual-hida-reader-fixed-points-and-sixth-germ.md)已付：惰p两±支的原offdiag DLR reader，S₃单位u=41+24∛5+14∛25；Siegel+2×3六指数给两预先固定nP至少一非零，原O盘严格六次首项由全标Eisenstein Euler积+Brumer。同一双根Euler式在−1/ℓ的二阶=−a′ℓ²，非零不补中央全BF=0；仍缺usual cone返回。算术集中真二阶global障碍，不再把局部reader当整源。
 
 ### R1082/1083：全移动图及新常权双ray
 旧Pell全头/FL=0、四norm、双腿HS/7型/平均及primitive carry见前H；zero/even-U正号c，single用c11；[全Pic/箭号](results/R1082-full-picard-return-parity-and-one-arrow-cancellation.md)已证明旧single全测量落固定E^F(Q)，可同H杀全部MW Kummer而消失，非bq本体零，勿重做该入口。旧split单位和惯性筛仅轨内、须固定局部相容。

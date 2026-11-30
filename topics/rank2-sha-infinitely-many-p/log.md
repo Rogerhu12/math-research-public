@@ -176,3 +176,6 @@
 
 - 2026-11-30 03:52:35 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原负七完整H_m轨的单p² Miller读出。根审真实r jointCheb、Ja=pw与F^p−1=pVJ、v有理/p²除点/Weil符号、f_v与g_v leading规范、非逐点k定义而是整div有理、任意有限域闭点移动及prime-to-p下降。此为原完整点精确乘积，未宣称全乘积非零；旧H逐字归档且连回旧链。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开b93782a32a746cd5c3374796da0607ad5bd8904e、私库fb0740591df1beadbf739ae88dceda4b6d0325a0，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 03:51:05 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 03:56:46 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表原三次单位的非CM Hida真实offdiag、两固定点六指数非零及原O严格六次项。根直接读DLR§2.2原矩阵/惯性符号/物理c、Serre1966原p-adic六指数Th1和Brumer规范，核Siegel有限映射整点推论、r_i全权6 Euler因子与unit有理独立、原ℓ两根整Euler式。明确两固定点与随p深形式点不同，中央BF全L乘积仍零，无rank0裸lift。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开6eb2cc1ccde22ce3821e6fbe5479c32b80bb1fc2、私库fb73256dd6647b286bada59644c72e08804516a0，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 03:56:10 UTC；执行端均不可用，未执行成功。

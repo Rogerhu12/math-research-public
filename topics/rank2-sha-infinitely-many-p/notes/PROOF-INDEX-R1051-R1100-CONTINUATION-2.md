@@ -569,3 +569,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：原负七Heegner点的全H_m单p² Miller乘积已证明**：同选环类Fr=σ及E[p²]矩阵[[1,1],[p,1]]，k=F(r^p)中v=a/p²有理，p²除点a/p³给精确carry Vw/p。完整H_m所有斜线的Miller商乘积，以闭点移动除子保整体有理，最终幂等于原p² Tate配对；首导零时恰检测完整Pq的主p点。无m/p/剩余次数除法；仅全q−1线norm会抹该信息。仍须证明此原相对乘积无穷p非单位值。 [完整证明](../results/R1082-classical-minus-seven-complete-miller-p2-product.md)。
+
+
+**R1081：原E225三次单位的真实Hida读出与固定非零已证明**：保ψ₃χ/ψ₃χ⁻¹两物理槽及DLR原offdiag，固定S₃单位使reader精确为½(logA−logA₀·logC/logC₀)。Siegel选两固定nP，真正p-adic六指数保证每充分大惰p至少一非零；同一原O盘全标Eisenstein Euler积与Brumer给严格六次首项。两任意走廊惰ℓ至少一真a′ℓ非零，完整双根Euler二阶=−a′ℓ²。均特征零，不给单位界；原bad usual Selmer到该全读出的global比较尚缺。 [完整证明](../results/R1081-e225-actual-hida-reader-fixed-points-and-sixth-germ.md)。
