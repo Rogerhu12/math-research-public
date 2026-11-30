@@ -16,6 +16,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1548](results/R1548-original-quartic-generator-of-the-marked-denominator-and-halfpoint-quadrics.md)同三真z_i经带号Hilbert90得Nη_i=εZ，3/d分歧余因子全消；除法复合锁Y_*平方类3^b，用固定D的ρ主化真实四次标记理想c=(Ξ)，所有|σΞ|≈Z^(1/4)。四共轭原2p次式保全部单位标量；实际相邻m±两有理投影向量行列式恰Z^p，在c^p同余格成整基，m−为充分大p的唯一最短本原向量。固定四d必要式，未得不相容。
+
 [R1543](results/R1543-original-divided-Mordell-norm-character-and-matched-two-field-Frobenius-sums.md)同一原X范数矩扣其唯一local-p圆分类后可全球整除p，得导子恰N、p处0的真实χ_M；各原位为mℓ/(2n)，与原χ_K方向[c_Ah_w:2]。两Mordell邻函数和Cartan函数的全部Frob和都读(Z²−1)/p，零和不换逐项零。真L⁺内唯一p次根及λ^(p+1)精度锁b modp²，读全good邻点不需p²∣q−1。全部支持和零支保，未排全Z。
 
 [R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)同一F_p=f(G_d)在全部原位的相位恰ζ_p^(2δn)，消去范数段的剩余高标签。奇CM提升给固定D₀反共轭类Y_p，其正负原理想处分别读4Y_p=±[p⁴/27]；偶提升给真有理r_p，正一位pth iff ρS_K=0，系数/选位号全定。固定q₀ CRT可令r_p全球非零且独立[2],[3]，但其它支持、高度与ρ0未消，未证同Z不相容。

@@ -4,19 +4,21 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：7e28283c721eb48c322234b0465631e315c626f4**（2026-11-30 15:13:35 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **33823054b1db3bbba946bf7a309d00b1562f2453，2026-11-30 14:45:19 UTC**，两README diff为空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：ba6c1f8e149c949566f4ae868a4bd848e59db727**（2026-11-30 15:24:49 UTC；远端完整compare无两README变化，未冒称实际pull）。最后成功真实pull为 **33823054b1db3bbba946bf7a309d00b1562f2453，2026-11-30 14:45:19 UTC**，两README diff为空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 执行环境：14:46 UTC终端再次unavailable，R1541 CLI推送及R1543集成推送均确认。按根8仅用现有GitHub集成提交<100KB证明文本，期望HEAD/非force保全main；恢复即部分clone/pull。PAT仅CLI不落文件。root独占main、代理给blob；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-physical-dual-Gauss-periods.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-quartic-marked-denominator.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1548](results/R1548-original-quartic-generator-of-the-marked-denominator-and-halfpoint-quadrics.md)同三真z_i经带号Hilbert90得Nη_i=εZ，3/d分歧余因子全消；除法复合锁Y_*平方类3^b，用固定D的ρ主化真实四次标记理想c=(Ξ)，所有|σΞ|≈Z^(1/4)。四共轭原2p次式保全部单位标量；实际相邻m±两有理投影向量行列式恰Z^p，在c^p同余格成整基，m−为充分大p的唯一最短本原向量。固定四d必要式，未得不相容。
+
 [R1543](results/R1543-original-divided-Mordell-norm-character-and-matched-two-field-Frobenius-sums.md)原D_A扣唯一local-p圆分类可整除p，χ_M导子恰N/p处0，同χ_K方向[c_Ah_w:2]。两域全部互反和读(Z²−1)/p；真L⁺实根读全邻点，零和不代逐项零。
 
-[R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)真F_p=f(G_d)在全部原位相位ζ_p^(2δn)；奇提升Y_p给定向±[p⁴/27]，偶提升真有理r_p正一位pth iff ρS_K=0。CRT可锁r_p全球非零，但其它支持、高度与ρ0均保。
+[R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)同F_p全位相位ζ^(2δn)；奇Y给±[p⁴/27]、偶r正位pth iff ρS_K0，其它支持/ρ0保。
 
 [R1536](results/R1536-original-shifted-norm-circle-and-two-oriented-ray-readouts.md)全Norm矩/碰撞和两域射线尺度已付；负一位角部0，正位高矩、q_p(2)=ρ0及剩余次数均保。
 
@@ -32,7 +34,7 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 ### O1：完整正块、原两jet与实际primitive
 
-[R1547](results/R1547-original-dual-Gauss-Lobatto-rules-and-physical-two-period-convolution.md)原P及Df₁的H给同一Beta的两真规则，完整差恰∞留数；首次漏槽−F_a/m，原P2的Bᵖ消导仍留−E_n/(3a)端项。反序P/H恰同一物理cubic的f/g两Hasse行，全部P3固定权之∞项为−[tᵇ]zᵇD/(fg)/m。D_b=−W(0)不可由Euler恢复，真双周期仅在b<p段替换；完整H根和/∞项、零支不略，尚无不相容。
+[R1547](results/R1547-original-dual-Gauss-Lobatto-rules-and-physical-two-period-convolution.md)真P/H双求积保∞留数与Bᵖ端carry；反序两Hasse行接同物理双周期，D_b=−W0共振及全H和保留，未排P3。
 
 [R1545](results/R1545-original-Lame-critical-divisor-and-complete-marked-Cauchy-transport.md)真Df₁除子H′=−P/12给两原平方同权；完整Cauchy保P根/B0、反射三重carry、线性Frob及分歧权，不假H根在Fp²或由搬运排零。
 
@@ -48,7 +50,7 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 [R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)同G/H经原U与分离半格给全第四通量；F′、B0和e0下Pearson缺项保，次首unit不代第四非零。
 
-[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)同C末安全槽、双primitive、两端dlog扣除锁D_C；CM端真测试0，源h单位不代共零排除。
+[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)末安全槽/两端dlog锁D_C；CM测试0，源h单位不排共零。
 
 [R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)同两HT全四次迹、t⁻ᵖ伴随及SS/CM配对保；T₂低k阶、四升点和原读数仍同源。
 
@@ -62,7 +64,7 @@ R1512/13/17/19全BP、P3带/正反Frob矩、同μ及Miller/O补偿皆保；P_bT_
 
 [R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)同一ordinary trace单射P/p²P，真V保正kA/负ker c。完整Hecke首p源被字面H乘子吸收，权2p+2且Teich递推全保；whole-MW允许改动仅V_M，主部和I/pI仍待。
 
-[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)实际σ靶/bounded u/全normal trace锁T₀,T₁；首p companion的Cσ=−η_JT，末项由原T字符消，T₁ exact消；删点极、pointed/P及whole I/pI全保。
+[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)actual ordinary trace锁T₀/T₁，Cσ=−η_JT、原字符杀末项；删点/pointed/whole I/pI保。
 
 [R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)同一bounded代表先在Γ₀整层付U_d∈xᵖ，raw深阶经除p仍超窗；pointed H_Q、字面H缺陷与三负槽保，非约化层不换约化点值。
 
@@ -82,4 +84,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-各push pins见log及逐字前态；R1545 5c9ecde4b806已推，R1547本条登记。O1继续同物理cubic的p阶有界原函数、实际GM及弦切carry，须接全P3/∞共同消元。O2 R1548四次真主元/原半点quadrics主稿待核，整基补段在写；global R1546继续完整SS尾/忘层trace下降，不以node pullback整推出base正则。全部零支保；终端恢复即真实pull并核两README，数学只公开Actions，O0–O6全OPEN。
+R1547 69f26cdaa32c及R1548本条已登记。O1 R1549实际p阶原函数/GM/加法/同源与SS整AS二图待根核，Baker相位须用原尺度；再接完整P3奇权留数。O2续R1550精确Klein完全幂及真实Frey，勿将同曲线重述当排除。global R1546用全normal角核SS极界及二极常数，不以node整推出base正则。全零支保；终端恢复即真实pull核两README，O0–O6全OPEN。
