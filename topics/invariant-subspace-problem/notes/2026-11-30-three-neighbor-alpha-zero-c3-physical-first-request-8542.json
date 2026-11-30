@@ -1,0 +1,35 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-three-neighbor-alpha-zero-c3-physical-3918-first",
+  "source": "r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542.py",
+  "input": "r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542-input.md",
+  "sourceBlob": "9e7d2f97bfccabf1675b51eb5832037e334d766b",
+  "sourceBytes": 53529,
+  "sourceSha256": "185c9991ae86a8207c896a3f5c052ebc7bd6fbe25639f527e1d3b8c5740aee4e",
+  "inputBlob": "5fd86ad992af1e0b28c5e62cf29692758d1b09d8",
+  "inputBytes": 15719,
+  "inputSha256": "0ae71edf7aa14bf98b5daa58e717b1c8f2155a024c45814fce66908b443a41ef",
+  "priorMathematicalInvocations": 0,
+  "staticASTOnly": true,
+  "knownInput": "3910 necessary C3; generation of its defining ordinary identity only as needed inside the new first budget",
+  "newOriginalPhysicalUnits": [
+    "Nv=-4*m^3",
+    "det of true internal operator A",
+    "norm of actual T over the three physical v nodes",
+    "discriminant of actual physical cubic"
+  ],
+  "completeOriginalSources": 12,
+  "allWholeQQFactorsAndOriginalMultiplicities": true,
+  "unknownBetaPolynomialInversesAllowed": false,
+  "betaConjugateNormInverse": false,
+  "physicalRootSelected": false,
+  "ordinaryActualBaseIdentitiesExpanded": true,
+  "originalMultiplicityAndGlobalReturn": "finite ordinary polynomial DAG from expanded source identities",
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsAndDefinitionsIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}

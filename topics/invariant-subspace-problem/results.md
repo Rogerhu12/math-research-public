@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **FIRST登记／uα0残C3全部字段与真物理单位** — [r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542-input.md](notes/r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542.py)：新增Nv=-4m³、真detA、真实三支持点NormT、三次disc的原单位付款；固定Sphys保全部β根。全12源及实际分母先成，全部QQ因子/原重数逐一普通base乘回，厚度与最终旧C3替换以有限多项式DAG返还；未付β-gcd或整字段保原重数。9e7d2f97/53529B/SHA185c9991，输入5fd86ad9/15719B/SHA0ae71edf；0预跑，120s/1GiB/135含导入和必要C3输入生成，不重跑旧冻结尾。
+
 - **纯证明／unit211固定K的活动四次矩阵与全部原pencil恢复** — [R150-appendix-unit211-smooth-one-four-fixed-K-activity-quartic-four-by-five-kernel-and-original-position-atlas.md](results/R150-appendix-unit211-smooth-one-four-fixed-K-activity-quartic-four-by-five-kernel-and-original-position-atlas.md)：R_g四行由K^-1(Yg/Xg)实际移位构成，整核准确是XF/YF落原W_q的四次空间；真(1,4)核恰两元，无nil遗漏。五个最大子式与40个三阶图普通伴随回填，实际无基点反向成立；R_gG=P23 R_Gg连接已成四重M(r)，不重跑K16。固定同一e2位置/两中心/相位而非自由Gram；b256b917/11559B/SHAb74f2f27，0程序。
 
 - **FIRST登记／2+2真实ε+∩ξ0的完整七低原值** — [2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542-input.md)及[完整源码](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542.py)：固定[n1A,p1A,LA,LBN,LBP,LN,FQ]全成，实际x*/整C/D二次及15原＋Xi/J0共17标签，四次有限投影全返。一次QQ(D)[s]七源联合、最终实际分母/全部乘子普通返回，止于未付纯D或完整s-gcd，不开字段尾。9275ecc0/47729B/SHAb59d3213，输入b20926c2/15490B/SHA3bd5331c；0数学预跑，120s/1GiB/135含导入。交换只给ε−y0，另两组合保。
