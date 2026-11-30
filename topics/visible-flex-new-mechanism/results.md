@@ -485,3 +485,7 @@
 ## R937：618非零场与真实1/32接触步的直接接续
 
 原run46321831598的15接受状态与run46326928039的实际1/32增量共同恢复，保留原signed数组，独立复数和中心longdouble核仍用原 $5\cdot10^{-4}$ 门。原失败9×43物理网进入实际约束，全相球和直径以解析相位消元进入LP，再作真全壳有限步检验。另一个公开核仅对这一固定已知输入作全径Bernstein×有向角的混对空间界；它不自动授给未来改形，也不授活动内部reach。源码入口r937_continue_real_contact_and_fold_with_time_eliminated.py及r937_entire_spatial_displacement_and_mixed_reach_for_actual_accepted_shape.py。
+
+## R938：真实Gauss约束的全长Darboux边值
+
+[完整方程与横向二阶结论](results/R938-a-Darboux-boundary-problem-with-the-true-Gauss-curvature.md)。真实R924固定曲率、两端Enneper完整开弧和位置/标架同时进入SE(3)边值；两主曲率受界，允许径向二型过零而不除它。由Gauss精确得到全轴三Gram、一阶角导及E二阶角导的正确横向jet。首算保粗网与4倍独立网的全部实际姿态/曲率/双球/邻角Gram误差，尚未授连续边值根或完整曲面。随同只读既有首整壳及三转面小官档，报告真实下一步与失败余量，不重算旧积分。
