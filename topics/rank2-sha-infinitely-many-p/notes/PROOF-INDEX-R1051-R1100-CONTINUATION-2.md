@@ -653,3 +653,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：原E137指定CM残余伴随的密度一中心非零**：对密度一p≡3(mod4)，η_p=[barψ_p/ψ_p]、g_p=θ(ψη_p)的完整中心值非零，level Np²/根号+。真实径向χ−4消、短向量、BT及Möbius给faithful平均，Galois回指定η；系数域仅一个p素位匹配原E，尚欠该位整除阶上界。 [完整证明](../results/R1082-canonical-cm-density-one-nonvanishing.md)。
+
+
+**R1082：原椭圆单位到指定CM伴随的整指标已精确比较**：实际T1=T0〈barψ/ψ〉，同Robert源平滑(5)因子20；JLK惰p非等变主猜想与Kato全Euler互反给非零z1，v_p(z1)=length H²(T1)，modp维数与原T0相同且≥s−1。≤2上界可推原通常Sha[p∞]有限，尚无无穷p上界；换Γ_n之jn由非平凡共轭范数费准确抵消。 [完整证明](../results/R1082-original-cm-companion-integral-index.md)。

@@ -260,3 +260,6 @@
 
 - 2026-11-30 06:35:20 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：逐篇发表指定CM伙伴密度一非零。根审原Hecke字符全部2/137/p根号、精确AFE、每line径向消无log损失、短大除子分拆/BT均值/Möbius及指定Galois返回，读Montgomery–Vaughan原Th2；保完整系数域与唯一原残余p位边界，不以复非零充整非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开99006a8d0253f2637e031d8190c9a99ef52a7346、私库c639432a86c663909f56658187cff2e3ed08d4c8，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 06:35:19 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:36:40 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原CM伴随的精确全局整指标。根读JLK原Th5.2全部p、Lem4.7/6.1真元素twist与Kato原15.9/15.9.1，核T1方向、(5)的20、全部坏Euler、2/137惯性无局部补项、完美二项complex/最大子式/Smith指标、strict维数及parity。没有用equivariant额外split假设或设周期为单位；换level费完整保留。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开580e6aef0105d537378e297fc86a048edc42fd76、私库6900f71547c3c33c8e91825ff60cdaa4014e4477，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:36:38 UTC；执行端均不可用，未执行成功。
