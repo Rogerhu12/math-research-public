@@ -6,6 +6,8 @@
 
 ## 原最低型：准确未付入口
 
+[R1506](results/R1506-original-actual-quotient-Tate-period-and-physical-Hodge-first-p-row.md)同一Tate物理residue锁实际λ/p，六次frame/定向ε/进位全保；ℓphys由R1484余项和R1498实际ν严格给出。整同源p槽付ρc_p−1=yG及ℓ=Ḡ/x，全部SS至多单极，压成K_p/P、degK≤N。真实Eisenstein整差给ℓ=q_p(−432)/12+(H_literal−E_{p−1})/(p h)，全p索引抵消，尖值不冒κ₀；未知T₁/wholeΩ/整I/pI均保。
+
 [R1498](results/R1498-original-physical-Miller-first-p-cocycle-and-complete-supersingular-poles.md)真fine同源两微分节点给actual靶首p简单SS极；CM原ram3保p+1极界，Tate值及实际twist反号排尽L(Q+Q⁻)的pth补。整个με=ε{R_c/[P(BX)^a]+E_a}/6，两个原G精确读同Miller留数。进位给实际B_t模p²及u靶ν=z^pS(1/u)−C_p^u；不由Jacobian首层多除p猜Hodge下一位，wholeΩ/原整格仍待。
 
 [R1491](results/R1491-original-physical-isogeny-second-kind-column-and-finite-frame-reader.md)实际p同源的cup/GM付J=λ²/p与η列(pη−S_xω−dR_C)/λ；原全部核及O主部保留。真Teich核和锁首K_p，Vélu权4/6和指定12根给有限target/Hodge读数；κ截止10e+6p+2<p³只需H_p/H_p²并保node精度。实际Honda display保Λ及v₂；一般g₁/wholeΩ、u_N及整I/pI仍待，非任意target单位。

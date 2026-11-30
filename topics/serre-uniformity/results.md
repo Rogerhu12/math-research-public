@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际Tate商的物理Hodge首p、node与Eisenstein整差（已证明）**：[R1506](results/R1506-original-actual-quotient-Tate-period-and-physical-Hodge-first-p-row.md)同一Tate物理residue锁实际λ/p，六次frame/定向ε/进位全保；ℓphys由R1484余项和R1498实际ν严格给出。整同源p槽付ρc_p−1=yG及ℓ=Ḡ/x，全部SS至多单极，压成K_p/P、degK≤N。真实Eisenstein整差给ℓ=q_p(−432)/12+(H_literal−E_{p−1})/(p h)，全p索引抵消，尖值不冒κ₀；未知T₁/wholeΩ/整I/pI均保。
+
 - **原twist的固定有理Coleman单位与整塔范数（已证明）**：[R1505](results/R1505-original-fixed-rational-Coleman-units-on-the-two-twisted-curves.md)固定𝔡挠点的h≤27多项式D_T=E+r_iZO₁给原E_i/K₀上的真实有理F̃_i，首导u_i/θ。其每个非零p^n挠值在全部有限位均为全局单位；支撑及O归一严格付坏2/3/d，不靠modp范数。第一逆标签投影恰原W/2；奇深槽全由Newton有限递推和不变时间读取。精确[-p]分布及原始点完整局部轨给整塔域Norm，不把范数相容代原ℓ|Z的非分裂。
 
 - **原第四源、实际有向三挠与SS相位（已证明）**：[R1504](results/R1504-original-fourth-source-directed-three-torsion-and-supersingular-phase.md)原S_j准确等于同L₄的Euler衍生canonical Gram；失败迫G(T_A,F)≠0和15984G(T_A,θF)=2137G(T_A,F)，仍须真正槽像判据。实际[2]半点给物理三挠(x_H,Y_H)=(3t²/y,W)、W²=y，中央盖Q₈/属3全付。整晶体两Frob列锁y^((p²−1)/2)=K_β^(p−1)，在全部四半点与真w^p重标逐点消相位；两项高尾/附加B0全保，不用Gram正性。

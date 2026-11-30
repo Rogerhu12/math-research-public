@@ -554,3 +554,10 @@
 - filter=blob:none、sparse仅根/课题README；与已读6bac902068bedf13670a9577467df5b89c1b5180的两README差异空，两个blob和SHA与既读版本一致，SYNC_COMPLETE=1。没有数学执行或artifact。
 - HANDOFF明确最后Actions真pull和最后本地pull分别记录；本地环境恢复仍要pull/rebase，API snapshot不冒pull。R1505已推86b85b82ce，继续R1506–09及各原零分支。
 - 本push规则：2026-11-30 10:58:35 UTC按根规8仅GitHub可用的小文本fallback读main 9d65e0aa506bee4a6d108c703bdb7387914a41ad，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:00:11 UTC — Astra-serre-24b8836b-20261126：R1506 实际Hodge首p与整node
+
+- 物理residue1/(2√3)及实际PF唯一regular支锁Tate微分；Katz原§1.3的p次商方向已亲核。六次Kummer frame、ε及真实Teichρ保全，R1484固定lift余项校正为actualν。
+- 真strict同源的c_p保字面Hasse槽，ρc_p−1=yG给每个SS的单极及实际整前像，CM ram3和B反射使额外极消去，K_p/P次数界由node/cusp付。
+- 全q索引的Δ商与Eisenstein首p项逐项相消，得到同Hodge格整差和真实尖值；未以其替κ₀或删T₁/wholeΩ/整格。真小时pull已推0f3b71fac3、R1505已推86b85b82ce；续相反分量/Honda及原Dixon强迫，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:00:17 UTC按根规8仅GitHub可用的小文本fallback读main b8948ca3319e7c0d6e8bef4a13074efaf33efbe0，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
