@@ -1,6 +1,6 @@
 'use strict';
 // Correlated Taylor enclosure of the fixed normalized Gram residual.
-function correlatedLevel(K,make,data,nt,nu,select=null,threshold=Infinity,batch=16){
+function correlatedLevel(K,make,data,nt,nu,select=null,threshold=Infinity,batch=16,directional=null){
  const {pt,dec,add,sub,mul,scale,div,hull,sq}=K,zero=pt(0),one=pt(1);
  const abs=q=>Math.max(-q[0],q[1]),grow=(q,r)=>K.ball(q[0]-r,q[1]+r),
  dot=(x,y)=>x.reduce((v,a,i)=>add(v,mul(a,y[i])),zero);
@@ -58,9 +58,14 @@ function correlatedLevel(K,make,data,nt,nu,select=null,threshold=Infinity,batch=
    for(let k=0;k<181;k++){
     const j=mids[k],neighbors=[Math.max(0,j-1),j,Math.min(nu-1,j+1)];
     const near=n=>neighbors.map(c=>d.full[c][n]).reduce(hull);
-    const diff=Math.abs((k+.5)/181-(j+.5)/nu)*K.U[1]+2e-14;
-    e0=add(e0,grow(d.center[j][0],diff*abs(near(1))*(1+1e-12)));
-    g0=add(g0,grow(d.center[j][1],diff*abs(near(3))*(1+1e-12)));
+    if(directional){
+     e0=add(e0,directional.meanSample(K,d.center[j][0],neighbors.map(c=>d.full[c][1]),k,j,nu));
+     g0=add(g0,directional.meanSample(K,d.center[j][1],neighbors.map(c=>d.full[c][3]),k,j,nu));
+    }else{
+     const diff=Math.abs((k+.5)/181-(j+.5)/nu)*K.U[1]+2e-14;
+     e0=add(e0,grow(d.center[j][0],diff*abs(near(1))*(1+1e-12)));
+     g0=add(g0,grow(d.center[j][1],diff*abs(near(3))*(1+1e-12)));
+    }
     es=add(es,near(0));gs=add(gs,near(2));ec=add(ec,near(4));gc=add(gc,near(5));
    }
    [e0,g0,es,gs,ec,gc]=[e0,g0,es,gs,ec,gc].map(q=>div(q,pt(181)));
@@ -84,7 +89,11 @@ function correlatedLevel(K,make,data,nt,nu,select=null,threshold=Infinity,batch=
      ccX=hull(ccX,sub(E,germ[0]));ccZ=hull(ccZ,sub(G,germ[1]));ce=hull(ce,germ[0]);cg=hull(cg,germ[1]);}
    const X=div(ex,ec),Y=div(fy,sqrt(mul(ec,gc))),Z=div(gz,gc);
    const tr=scale(.5,add(X,Z)),di=scale(.5,sub(X,Z));
-   const up=Math.min(K.ball(0,Math.max(abs(X),abs(Z))+abs(Y))[1],K.ball(0,abs(tr)+supRoot(add(sq(di),sq(Y))))[1]);
+   let up=Math.min(K.ball(0,Math.max(abs(X),abs(Z))+abs(Y))[1],K.ball(0,abs(tr)+supRoot(add(sq(di),sq(Y))))[1]);
+   if(!germ&&directional?.rotatedUpper){
+    const radial=[sub(d[0],es),d[2],sub(d[4],gs)],angular=[d[1],d[3],d[5]];
+    up=Math.min(up,directional.rotatedUpper(K,[ccX,F,ccZ],radial,angular,e0,g0,ec,gc,dS,dU));
+   }
    if(up>maxUpper){maxUpper=up;where=[i,j]}
    radialMax.set(i,Math.max(radialMax.get(i)||0,up));
    // Rigorous point witnesses at the actual cell centers. Signed test
