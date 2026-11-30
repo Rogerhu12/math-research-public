@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：92cc26f5b83a7edda8b8804326ba3806b56855c6**（2026-11-30 12:05:30 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **92cc26f5b83a7edda8b8804326ba3806b56855c6，2026-11-30 12:05:30 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：b2ee6a84a84580a84fa8cf1b95185132f45fc7d3**（2026-11-30 12:07:45 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **b2ee6a84a84580a84fa8cf1b95185132f45fc7d3，2026-11-30 12:07:45 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不在，已新clone filter=blob:none、depth1、非cone仅根README及本课题，11:40真实pull成功；课题137M<200MB；11:47工作挂载满，仅将本会话clone/文本移至/tmp空闲盘后续真实pull。历史Actions真pull为c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae/10:53:21，run46404138318/job141797941757。环境失效期间根规8小文本API检查从未冒称pull，恢复后已转回终端；非FF立即pull --rebase并再推，循环至成功，不force。root独占本课题main，代理只给未引用blob。PAT只CLI；数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -38,6 +38,8 @@ R1500的完整必要充分门仍T₀+ΛT₁=0、Λ≠0。R1502唯一Λ由原全�
 
 ### O4：两个真分量、actual Ω与整格
 
+[R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。
+
 R1511实际两分量按相反composition锁δ^p=−ρ，首p主部=(Dv₂/Dh)^p/h；同cusp给K_p的完整高度二rem。原Honda整同构以actual CM lift的H/p、b₁/Λ₀给C₀/C₁，display t^(p+1)支付R1477首高共振。初值未替Teich，有限可读不代指定组合非零。
 
 R1491/98/1506同Tate residue、六次frame、实际Miller/靶ν、cup/η列和Vélu已付；整node前像ρc_p−1=yG，真实Eisenstein差给ℓ=q_p(−432)/12+(H_literal−E)/(ph)。尖值不冒κ₀，也不能由Jacobian首层多除p猜下一位。
@@ -56,4 +58,4 @@ O2/O3保全good-mask、真实CM α/同源尺度、低forcing、Euler/Bernoulli�
 
 ## 接续
 
-R1510 daaba5ef6d、R1512 cda9f31fec、R1511 f6c0323687、R1513 e42047bd0b、R1514 119b44bc6f已推；R1515已推f1d529e28a。root/O1续整个positive与P2/前缀；O2续三斜率全零与原三同源；global续全Gbar对实际Ω/η列和整格。R1517已推54402fc1f5，R1518已推3ce97f4fab；R1519本条登记，R1516/20–24在推进。O0–O6全OPEN，继续，不等阶段回复。
+R1510 daaba5ef6d、R1512 cda9f31fec、R1511 f6c0323687、R1513 e42047bd0b、R1514 119b44bc6f已推；R1515已推f1d529e28a。root/O1续整个positive与P2/前缀；O2续三斜率全零与原三同源；global续全Gbar对实际Ω/η列和整格。R1517已推54402fc1f5，R1518已推3ce97f4fab；R1519已推ab4d72b2ca；R1516本条登记，R1520–24在推进。O0–O6全OPEN，继续，不等阶段回复。

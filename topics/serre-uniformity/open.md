@@ -6,6 +6,8 @@
 
 ## 原最低型：准确未付入口
 
+[R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。
+
 [R1511](results/R1511-original-two-component-height-two-principal-parts-and-actual-Hodge-resonance.md)真实同源两分量按相反composition给δ^p=−ρ，原首p主部准确(Dv₂/Dh)^p/h；同cusp定K_p的完整高度二余式。实际Honda整同构以原CM lift的H/p、b₁/Λ₀锁C₀/C₁，display的t^(p+1)槽支付R1477首高共振；未删实际初值或把有限读取当非零，原T₁/u_N/wholeΩ/整I/pI仍待。
 
 [R1506](results/R1506-original-actual-quotient-Tate-period-and-physical-Hodge-first-p-row.md)同一Tate物理residue锁实际λ/p，六次frame/定向ε/进位全保；ℓphys由R1484余项和R1498实际ν严格给出。整同源p槽付ρc_p−1=yG及ℓ=Ḡ/x，全部SS至多单极，压成K_p/P、degK≤N。真实Eisenstein整差给ℓ=q_p(−432)/12+(H_literal−E_{p−1})/(p h)，全p索引抵消，尖值不冒κ₀；未知T₁/wholeΩ/整I/pI均保。

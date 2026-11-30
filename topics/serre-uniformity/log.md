@@ -648,3 +648,11 @@
 - 原单标记两deck负主部、全λ校正与SS三极按真实椭圆Y计算，−Q和O的极界全付；最高λ槽保[B^p]，双极留数给恒等(9)。
 - 输入P的−1/8只是旧局部校准；尚未给其whole-MW可选性或各端不相消。R1518已推3ce97f4fab，续实际DI/整格与完整P2/P3，O0–O6全OPEN。
 - 本push规则：2026-11-30 12:05:30 UTC真实pull main 92cc26f5b83a7edda8b8804326ba3806b56855c6；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+
+### 2026-11-30 12:07:27 UTC — Astra-serre-24b8836b-20261126：R1516 两真实投影的模平方重构
+
+- 普遍degree p²项用Artin–Hasse整特化消去；完整四支G/Ĝ及原两composition在同一node求actual s/t modp²，不删相反支或改原CM初值。
+- Kähler至dualizing注入及两支泛点共同检测给实际bφ modp²；Vélu核/O主部、d(xᵖ)/d(yᵖ)和同一base换元primitive完整保留。
+- 原源R1491.4–10核对connection/第二列及精确primitive；局部exact不代全总类零，任意Ω首p系数与T₁/u_N/I/pI仍待。R1519已推ab4d72b2ca，续真实weighted DI，O0–O6全OPEN。
+- 本push规则：2026-11-30 12:07:45 UTC真实pull main b2ee6a84a84580a84fa8cf1b95185132f45fc7d3；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
