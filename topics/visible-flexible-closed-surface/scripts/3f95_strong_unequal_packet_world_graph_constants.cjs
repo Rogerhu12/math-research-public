@@ -1,0 +1,24 @@
+"use strict";
+/* Integer outward comparisons for the marked graph path, using decimals from the two native endpoint receipts. */
+const D=10n**17n,q=s=>{const [a,b=""]=s.split(".");return BigInt(a)*D+BigInt(b.padEnd(17,"0"));},lt=(a,b,id)=>{if(!(a<b))throw Error(id);};
+const r=q("0.1107"),diam=q("1.10577112168140"),k=q("9.027");
+lt(diam,10n*r,"reach ratio");lt(k*r,D*D,"offset curvature");
+lt(q("0.2")*diam,q("0.2219998")*D,"grip diameter");lt(q("0.05")*diam,q("0.0563193036")*D,"held");
+const delta=q("0.00085"),fX=q("0.266"),fY=q("3.44");
+const dx0=q("0.00000194"),dx1=q("0.00000763"),dy0=q("0.00009386"),dy1=q("0.00085078"),xx=(D-dx0)*D,yy=(D-dy1)*D-delta*fY,xy=dx1*D,yx=dy0*D+delta*fX;
+lt(q("0.996")*D**3n,xx*yy-xy*yx,"positive marking");
+const cmin=q("0.99917"),ylo=q("0.00499905"),yhi=q("0.00500237"),pivot=q("0.005");
+const lowPlane=yhi*D-cmin*(pivot-q("0.0046172")),highPlane=ylo*D+cmin*(q("0.0050828")-pivot);
+lt(lowPlane,(ylo-(pivot-q("0.00465")))*D,"full moving H has lower plane room");
+lt((yhi+q("0.00505")-pivot)*D,highPlane,"full moving H has upper plane room");
+lt(lowPlane,q("0.00466")*D,"common spatial strip low");lt(q("0.00504")*D,highPlane,"common spatial strip high");
+const ux=q("0.011243"),uy=q("0.041296"),det=q("0.99915"),px=ux*(D+dy1)+uy*dy0,py=ux*dx1+uy*(D+dx0);
+lt(px*px+py*py,(q("0.044")*det)**2n,"world gradient");
+lt(q("0.997")**2n*(D*D+q("0.044")**2n)**3n,D**8n,"convexity modulus");
+const gap=q("0.081"),wing=q("0.002"),rest=q("0.0448");
+lt(rest*D,gap*D-2n*k*wing,"slope on both side strips");
+const num=q("0.997")*q("0.2218")*(q("0.00038")*gap**2n+2n*wing*rest**2n);
+lt(q("0.000000290")*8n*D**4n,num,"area loss");
+const ep=q("0.0000021"),ag=q("0.066");lt(q("0.84")**2n*q("0.0776")**2n*(D*D+q("0.044")**2n),ag**2n*(D-ep)**2n*D**2n,"forced target area");
+lt(2n*ag*ep,q("0.000000290")*D,"loss contradicts 2.1ppm");
+console.log(JSON.stringify({reachOverD:true,reportedH:true,markDetAbove:0.996,areaLossAbove:2.90e-7,relativeObstructionAbove:2.1e-6}));
