@@ -66,19 +66,21 @@ class Discretization:
     def residual(self,b,H):
         F,fs,h=self.fields(b,H);modal=F@self.proj
         return np.stack([test@modal[:,k] for k,test in enumerate(self.test)]),F,fs,h
-    def jacobian(self,fields):
+    def jacobian(self,fields,*,boundary=False):
         a,b,c,fr,ft_r,D=fields;r=self.r;E=self.E
         coeff=[c,a/(E*r)-c*self.w*self.wp/E+2*self.k*fr/E,-a/r**2,
                2*b/r,-2*b/r**2-2*self.k*ft_r/r]
         f=[np.fft.rfft(v,axis=1)/self.angles for v in coeff]
-        ms=self.orders;J=np.empty((len(ms),self.n,len(ms),self.n));sc=np.where(ms,2.,1.)
+        ms=self.orders;cols=1 if boundary else self.n
+        J=np.empty((len(ms),self.n,len(ms),cols));sc=np.where(ms,2.,1.)
+        bases=[self.lift[:,2,:,None],self.lift[:,1,:,None],self.lift[:,0,:,None]] if boundary else [self.drr,self.dr,self.val]
         for j,m in enumerate(ms):
             plus=m+ms;minus=m-ms;d=abs(minus)
             cm=[(v[:,d].real+v[:,plus].real)*sc/2 for v in f[:3]]
             sm=[(-v[:,d].imag*np.sign(minus)-v[:,plus].imag)*sc/2 for v in f[3:]]
             radial=[cm[0],cm[1]+m*sm[0],m*m*cm[2]+m*sm[1]]
             for k,test in enumerate(self.test):
-                op=sum(w[:,k,None]*v[j] for w,v in zip(radial,[self.drr,self.dr,self.val]))
+                op=sum(w[:,k,None]*v[j] for w,v in zip(radial,bases))
                 J[k,:,j,:]=test@op
         return J.reshape(len(ms)*self.n,-1)
 

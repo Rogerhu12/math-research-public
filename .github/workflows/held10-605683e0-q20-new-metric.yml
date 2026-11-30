@@ -1,4 +1,4 @@
-name: Held10 physical Darboux disk with a smooth pole and measured two-turn rim
+name: Held10 complete Cartesian disk, higher modes and physical nonlinear boundary derivatives
 on:
   push:
     branches: [main]
@@ -8,19 +8,19 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-regular-cap
+  group: held10-605683e0-q20-regular-cap-development
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 9589b8e307d1606db5685dd499086edb5acda7de
+  RULES_READ: 2d8d5e118c44b301a9f9f745aef3ea4964d081e3
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
 
 jobs:
-  smooth-disk:
+  cartesian-disk:
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -57,43 +57,36 @@ jobs:
           p,=(t/'restore-cut').rglob('cut-cartesian.npz')
           (t/'cut-packet').symlink_to(p.parent,target_is_directory=True)
           PY
-      - name: Compute all 24 smooth-pole Jacobi derivatives
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15370602796'
+          run-id: 46403540982
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/accepted-cap
+      - name: Refine the actual full amplitude physical field through order 128
         run: |
-          mkdir "$RUNNER_TEMP/cap"
-          node "$DIR/regular_cap_jacobi.mjs" "$DIR/regular_cap_config.json" "$RUNNER_TEMP/cut-packet/port.json" "$RUNNER_TEMP/cap/linear.json"
-      - name: Solve full nonlinear physical disk at 24 angular and 12 radial modes
-        run: |
-          python "$DIR/regular_cap_darboux.py" --config "$DIR/regular_cap_config.json" --port "$RUNNER_TEMP/cut-packet" --out "$RUNNER_TEMP/cap/initial" --modes 24 --radial 12
+          python - <<'PY'
+          import hashlib,os,subprocess
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);base,=(t/'accepted-cap').rglob('state-1p0.npz')
+          assert hashlib.sha256(base.read_bytes()).hexdigest()=='9833745db712b65aa324988486d4135f205b43651748654040d833ade6ef4e0c'
+          subprocess.run(['python',d/'regular_cap_darboux.py','--config',d/'regular_cap_config.json','--port',t/'cut-packet','--out',t/'cap64','--modes','64','--radial','32','--parent',base],check=True)
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-new-regular-cap-initial-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/cap/initial
-            ${{ runner.temp }}/cap/linear.json
-            ${{ runner.temp }}/new-tail-rules.txt
+          name: held10-regular-cap64-field-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cap64
           retention-days: 7
-      - name: Solve full nonlinear physical disk at 24 angular and 24 radial modes
+      - name: Develop the full disk Cartesian coordinates and differentiate its actual nonlinear rim map
         run: |
-          python "$DIR/regular_cap_darboux.py" --config "$DIR/regular_cap_config.json" --port "$RUNNER_TEMP/cut-packet" --out "$RUNNER_TEMP/cap/radial" --modes 24 --radial 24 --parent "$RUNNER_TEMP/cap/initial/state-1p0.npz"
+          python "$DIR/regular_cap_develop.py" --field "$RUNNER_TEMP/cap64/state-1p0.npz" --port "$RUNNER_TEMP/cut-packet" --out "$RUNNER_TEMP/cap-development"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-new-regular-cap-radial-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-cap64-Cartesian-DN-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/cap/radial
-            ${{ runner.temp }}/cap/linear.json
-            ${{ runner.temp }}/new-tail-rules.txt
-          retention-days: 7
-      - name: Solve full nonlinear physical disk at 48 angular and 24 radial modes
-        run: |
-          python "$DIR/regular_cap_darboux.py" --config "$DIR/regular_cap_config.json" --port "$RUNNER_TEMP/cut-packet" --out "$RUNNER_TEMP/cap/angular" --modes 48 --radial 24 --parent "$RUNNER_TEMP/cap/radial/state-1p0.npz"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: held10-new-regular-cap-angular-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/cap/angular
-            ${{ runner.temp }}/cap/linear.json
+            ${{ runner.temp }}/cap-development
             ${{ runner.temp }}/new-tail-rules.txt
           retention-days: 7
