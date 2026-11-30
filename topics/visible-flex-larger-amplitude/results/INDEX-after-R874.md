@@ -243,3 +243,5 @@
 - [R1117](R1117-a-symmetric-nonlinear-Cauchy-system-solves-the-entire-first-negative-protector-through-its-second-parabolic-circle.md): 真实对称双曲系统以原不除零变量付入口W/u有限jets和差能量，过第一完整>.64负K肩及第二简单抛物圈；末−W/[2(u*−u)]耗散和1/a正跟踪均明证。小相同一闭体上三Gram全该分量、两真cup、后肩全guu/gsu/面积同付，控制移至第二ramp。全相仅固定正宽精确入口及真实整体面积比较/管>.2225，不把不同字段拼成宏相整肩解。
 
 - [R1118](R1118-fixed-world-radius-and-two-marked-gram-rows-preserve-the-complete-spherical-ring.md): 任意真空间环在固定世界球半径、精确角速及径向独立混行时，去真实material漂移后整个球曲率逐标号径向不变；非大圆弧锁整环，大圆边逼全大圆，毋需假定角圈平面。Run134有限真g双硬端给剩余径行界；全三行C0加reach与半径逼近的C1,1有限分支仅给定性正gap，未量化1e−6。不同R1116圆锥输入不套此特定边界。
+
+- [R1119](R1119-a-periodic-degenerate-elliptic-Dirichlet-inverse-closes-a-nonrigid-ring-and-continues-through-both-changes-of-type.md): 完整双period边Dirichlet退化椭圆Darboux逆：正supersolution、真实Poincaré吸收/Hardy与ε正则化、高阶tame回收；双镜全角shoot E(c)=cos(cπ/2)导−π/2，真实闭合非刚正K环。双向续过两变型/内部二重零得到上肩2.02、平壁.76、下肩>.64三Gram及完整两cup、余两行/面积/管>.2225同场。小相生成mouth不同于预先指定wall，未达宏幅；固定下盘Grip的整末延拓正在R1121核真实UCP/回归，不提前宣称全体等距。

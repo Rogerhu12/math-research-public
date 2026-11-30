@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T05:23:42.287934+00:00在公共Actions临时partial sparse clone真实git pull --rebase至3569faed2d45bdf4f6dbc6d4179929ef06c50606，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T05:23:44.875551+00:00在公共Actions临时partial sparse clone真实git pull --rebase至fd258328a7b6fbaf7fea1bd127a8ec108a59ef23，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,7 +16,7 @@ root于2026-11-30T05:23:42.287934+00:00在公共Actions临时partial sparse clon
 
 
 
-- **解析。** R1104–R1115全部原结论/实体/参数/范围保[此次前完整H](https://github.com/Rogerhu12/math-research-public/blob/ecaf432901e6c8e89f82e69c38e854b0f17f735a/topics/visible-flex-larger-amplitude/HANDOFF.md)及原论文。R1111必要材料弦条件不跨R1114的旧小正e精确全turn障碍，固定1e−6未排；改真R=2球面Bishop双帽R1116。R1107两真杯+100%唇、R1113整肩局部V/β/面积解仍欠末角行/宏相；全相面积像不当同g。R1108/R1115子类限制不跨自由空间圈。 R1112全空间精确预算2D−2V−2M揭示真Bishop参考V=D，非分离余项不得当免费幅度，初球面∮kg另算。 R1117小相完整首负K肩>.64至第二零三Gram精确且同场保杯/后肩两行；全相仅正宽入口与面积。 R1118固定世界径+正确两行锁全部球圈曲率，不预设平面；134真有限C0+reach只定性gap，不跨新输入。
+- **解析。** R1104–R1115全部原结论/实体/参数/范围保[此次前完整H](https://github.com/Rogerhu12/math-research-public/blob/ecaf432901e6c8e89f82e69c38e854b0f17f735a/topics/visible-flex-larger-amplitude/HANDOFF.md)及原论文。R1111必要材料弦条件不跨R1114的旧小正e精确全turn障碍，固定1e−6未排；改真R=2球面Bishop双帽R1116。R1107两真杯+100%唇、R1113整肩局部V/β/面积解仍欠末角行/宏相；全相面积像不当同g。R1108/R1115子类限制不跨自由空间圈。 R1112全空间精确预算2D−2V−2M揭示真Bishop参考V=D，非分离余项不得当免费幅度，初球面∮kg另算。 R1117小相完整首负K肩>.64至第二零三Gram精确且同场保杯/后肩两行；全相仅正宽入口与面积。 R1118固定世界径+正确两行锁全部球圈曲率，不预设平面；134真有限C0+reach只定性gap，不跨新输入。 R1119小相完整正环/两变型，生成上肩2.02+wall.76+下肩>.64三Gram、真两cup和余两行/面积/管>.2225；非原指定wall且未宏幅，整末握回归继续。
 - **137已终。** source08da3184f0dbbeab30044e039dd610e0d2f056dc/run46348673087/job141616891703，科学PID2814/exit0，03:41:53–04:52:29Z官方success，实际70.04853min。三层96/M20、96/M40、192/M80各两LSMR实跑220步；6方向×原13正步长无可接受联合下降，0新位置/0新几何筛，非所有步长或方向无解。原fda33/f834同g/chart精确嵌套保留，真连续下界.000326783219393>1e−6，U=.00589613424764；完整范围/原日志/2真pull/末场身份见[原终态](notes/2026-11-30-run137-full-gram-newton-official-terminal.json)。下一实际方法直接攻全域最坏误差及完整步长，不重跑原结论。
 - **保全。** 36拒删维持且37实用原件；46/48/49与旧R48、全部真输入/参数/源/父/唯一状态不退。既有保护和完整表示史保[此前H](https://github.com/Rogerhu12/math-research-public/blob/38673b35f3ae236ba99e2ae36a0b13ac103e152f/topics/visible-flex-larger-amplitude/HANDOFF.md)。依根§15仅退51已完可再生行政输出662918B；每件源/完整固定参数/run/旧Git+SHA与历史入口在[再生表](notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)，18真参数/独有诊断原件保。所有原科学记录与可逆表示原值不改。
 
