@@ -9,7 +9,7 @@ permissions:
   contents: read
 concurrency:
   group: 3f95-r395-twofold-large-shoulder-proof
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   larger_shoulders:
     if: github.repository == 'Rogerhu12/math-research-public'
@@ -24,7 +24,7 @@ jobs:
       - name: Read fixed physical and interval sources
         uses: actions/checkout@v4
         with:
-          ref: c5d99a26a1b763c654afa4bd182ad75c6a011ebd
+          ref: 167a04c6bd6c92ccc3443cbb95056ecff0dc207a
           fetch-depth: 1
           sparse-checkout-cone-mode: false
           sparse-checkout: /topics/visible-flexible-closed-surface/scripts/
@@ -41,5 +41,5 @@ jobs:
         run: |
           set -euo pipefail
           file=topics/visible-flexible-closed-surface/scripts/3f95_r262_waist_twofold_large_ci.py
-          echo '679a5d968f937565939c62191ef23fad409ac37e2eee2117f30a1cf7fa06701f  '"$file" | sha256sum --check
+          echo 'bebaff0ef6c3932512f689a35daf285233d92d35a31f1c4c5fd0a28b279d7fbd  '"$file" | sha256sum --check
           python -u "$file"
