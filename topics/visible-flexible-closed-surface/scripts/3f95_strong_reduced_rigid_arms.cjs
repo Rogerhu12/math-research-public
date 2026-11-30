@@ -160,7 +160,7 @@ function bind() {
   }
   const metric={schema:'R327-short-straight-sections-complete-fixed-g-v1',central_and_arms:sha(body),
     arms_terminal_arclengths:['0.86','0.76'],
-    nonarm_definition:'R362 R327 material coordinate; R339 quartic cuff, arithmetic 181-ring target with endpoint germ repair, flat R329 disks',
+    nonarm_definition:'R327 central belt; R334 quartic sleeve f=1+10s^4; R362 arithmetic 181-ring reference and both endpoint germs; R329 filled disk target a^2[(1+w^2)dR^2+R^2du^2] outside the flat R<=Rc disk, a=0.5',
     collar:fields.collar,corrected_disk_port:fields.port,frozen_reference:fields.frozen,phase:['1.035','0']};
   const image={schema:'R327-short-straight-sections-actual-closed-family-v1',complete_metric:sha(JSON.stringify(metric)),
     seed:fields.seed,core:fields.core,physical:fields.physical,chart:fields.chart,background:fields.background||null,exact_nest_parent:ancestor};
