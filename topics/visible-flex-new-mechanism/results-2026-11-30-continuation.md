@@ -107,3 +107,7 @@
 ## R937：固定双硬开领的全二维叶族
 
 [完整证明](results/R937-global-material-foliations-fixing-both-hard-open-collars.md)。R937新的全二维材料图完整构造：仅自由环带解双端常值调和问题，由经典无临界点定理和Hopf得到穿越场；原∂y缓冲、正时间密度及两端角lift修正给全局正diffeo，在两整个硬开领恒等。无需假定双端单位eikonal可解。完整物理二阶链保留Q项；新相族必须Q_{−β}XΦSβ，逐相整闭像与原族相同，但三Gram须按新图重测。纯重登记不算新空间形状；新g若设计须另立完整身份。 标准调和无临界点引用Adamowicz–Veronelli (2022) Lemma2.9，DOI10.1007/s00526-021-02109-z；具体双领恢复和R937相位共轭在本文逐步证明。
+
+## R935：同一有限域中的Cartesian和正角图
+
+[原有限Cartesian论文](results/R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md)保留§1–5并追加§6。原同g，raw框中B和目标拉回框T分别仿射；上界以T的正平方切域、下界以B的正平方切域给两个真实有限凸LMI。中心零阶/一阶一致，离中心只作充分域。完整逆角二jet和原raw几何标点须共同保留；纯角登记不算空间改变。
