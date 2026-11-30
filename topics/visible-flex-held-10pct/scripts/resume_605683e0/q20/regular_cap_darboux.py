@@ -32,7 +32,8 @@ def regular_basis(s,m,n):
     return [np.stack(v,axis=1) for v in cols]
 
 class Discretization:
-    def __init__(self,s,weights,modes,n,angles):
+    def __init__(self,s,weights,modes,n,angles,*,radius=R,slope=W):
+        R,W=radius,slope
         self.r=R*np.sqrt(s)[:,None];self.modes=modes;self.orders=2*np.arange(modes+1)
         self.n=n;self.angles=angles
         r=self.r[:,0];x=r/R;w=W*x*(15-10*x*x+3*x**4)/8;wp=(15*W/(8*R))*(1-x*x)**2
@@ -84,8 +85,8 @@ class Discretization:
                 J[k,:,j,:]=test@op
         return J.reshape(len(ms)*self.n,-1)
 
-def gauss(m,n,nr,na):
-    q,w=roots_legendre(nr);return Discretization((q+1)/2,w/2,m,n,na)
+def gauss(m,n,nr,na,*,radius=R,slope=W):
+    q,w=roots_legendre(nr);return Discretization((q+1)/2,w/2,m,n,na,radius=radius,slope=slope)
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

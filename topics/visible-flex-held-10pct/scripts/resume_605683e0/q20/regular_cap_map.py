@@ -10,15 +10,16 @@ from regular_cap_darboux import Discretization, METRIC, R, W, digest, gauss, wri
 
 class RegularCapDN:
     """The physical outward radial derivatives of the nonlinear disk with a fixed regular pole and cut."""
-    def __init__(self,modes=24,radial=12,input_modes=24):
+    def __init__(self,modes=24,radial=12,input_modes=24,*,radius=R,slope=W,metric_sha=METRIC):
+        self.radius,self.slope,self.metric_sha=radius,slope,metric_sha
         if not (modes>=input_modes>=1 and radial>=4):raise ValueError('Invalid radial or angular resolution')
         self.modes=modes;self.radial=radial;self.inputs=input_modes
-        self.dis=gauss(modes,radial,max(2*radial+2*modes+16,80),8*modes+8)
-        self.edge=Discretization(np.array([1.]),np.ones(1),modes,radial,8*modes+8)
+        self.dis=gauss(modes,radial,max(2*radial+2*modes+16,80),8*modes+8,radius=radius,slope=slope)
+        self.edge=Discretization(np.array([1.]),np.ones(1),modes,radial,8*modes+8,radius=radius,slope=slope)
         self.b=np.zeros((modes+1,radial));self.H=np.zeros(modes+1)
     def initialize(self,field):
         with np.load(field) as z:
-            if z['metric'].item()!=METRIC:raise ValueError('Incompatible smooth-pole metric')
+            if z['metric'].item()!=self.metric_sha:raise ValueError('Incompatible smooth-pole metric')
             old=z['b'];H=z['H'];m,n=old.shape
             if m>self.modes+1 or n>self.radial:raise ValueError('Parent resolution higher than target')
             self.b[:m,:n]=old;self.H[:m]=H
@@ -38,9 +39,9 @@ class RegularCapDN:
             else:raise RuntimeError('No admissible Newton step at requested H: '+str(history))
         else:raise RuntimeError('Cap Newton limit: '+str(history))
         e=self.edge;V,Vr,Vrr=[np.einsum('mj,mj->m',v[:,0,:],b)+e.lift[:,j,0]*H for j,v in enumerate([e.val,e.dr,e.drr])]
-        out=dict(metric_sha256=METRIC,radius=R,background_slope=W,orders=self.dis.orders.tolist(),
+        out=dict(metric_sha256=self.metric_sha,radius=self.radius,background_slope=self.slope,orders=self.dis.orders.tolist(),
             slope=Vr[1:].tolist(),second=Vrr[1:].tolist(),mean_slope_perturbation=float(Vr[0]),
-            mean_total_outward_slope=float(W+Vr[0]),mean_second=float(Vrr[0]),height=H[1:].tolist(),
+            mean_total_outward_slope=float(self.slope+Vr[0]),mean_second=float(Vrr[0]),height=H[1:].tolist(),
             projected_residual=norm,full_darboux_grid_max=float(abs(full).max()),history=history,
             min_horizontal_discriminant=float(fields[-1].min()),
             minimum_A=float((fields[2]*d.r*d.E/d.w).min()))

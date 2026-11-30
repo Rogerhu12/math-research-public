@@ -1,0 +1,10 @@
+{
+  "construction": "regular-polar-cap-v1",
+  "radius": 0.295,
+  "slope": 0.2,
+  "meridian": "w(r)=slope*(15*x-10*x^3+3*x^5)/8; x=r/radius",
+  "metric": "(1+w^2)dr^2+r^2 dtheta^2",
+  "center": "regular physical polar origin",
+  "height_sign": -1,
+  "cut_profile": "w_r=w_rr=0"
+}
