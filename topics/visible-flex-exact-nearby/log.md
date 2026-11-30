@@ -119,3 +119,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:24:12 UTC — R213
 
 根完整读取46395362800/1 job141767892951日志，逐字抽出20830B canonical并独立SHA256 bebb00a1dbff706327db94705289ce6988bb9ee265446189b9566a1ed6f0d214匹配；1347格chain、15窗/全部12阈值/四阶volume及radial fee保留。78个exact table/最小tested threshold/headline比较通过。原source/contract已逐式审过，三源最高未知项交替抵消/完整角变换与mean仍按原合同。结果不覆盖两端，不单独宣称whole body。同步修正上一条R216日志时间为实际10:21 UTC（数学内容不变）。 规则核于228188a8a9cdf4517822305a7293f6d84343cca6，root/topic两blob无变。
+
+### 2026-11-30 10:24:47 UTC — R214
+
+根读取46390775056/1三个完整原job日志，各canonical 3585/3615/3599B与SHA ea24b6840abedbb4367eb0d48db812d1530eb2ac6e0749b736db042b9e4722d7 / 87d52f49c06719d7d1ac596d58d64359c7c1068584b792323e3f96e83249ae8a / ea5e851be75be57628ab6e90a2f04ef91d84cf66e374354c80805eb3d12e5fcf匹配。79项exact单模表/24端区coefficient boxes/完整group和全频费用比较通过。原source/contract先前完整审阅的两个真实projective observations仍保unknown全∞/mean/δ与当前selected输入。只有整[19/8,11/4]新排除body contact；不向其余域外推。 规则核于86825fdfc08d062ffc43efaaa856f85a0df7e2e9，root/topic两blob无变。

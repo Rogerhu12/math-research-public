@@ -315,3 +315,8 @@
 ### R213 — 原正帽三角导与连续全高尾
 
 [完整证明](results/R213-actual-third-angular-positive-cap-energy-and-continuous-high-body-spending.md)：原1347格全真实参数/源，三重physical cutoff与实际moving转换给15闭窗全∞H2.5。实际[19/8,11/4]高>12 body费<.000391060、[5/2,21/8]<.000247871；低模、两端与whole body仍另付。原log全读、20830B canonical及78项有理表核验通过。
+
+
+### R214 — 真实前十二moving模与一整段全频退出排除
+
+[完整证明](results/R214-actual-twelve-moving-harmonics-and-exclusion-of-a-positive-body-contact.md)：4656原格/4650charged格、真源/Robin/root/mean/高度及两侧有向观察全实收。低1–12 whole<.000393884、cap<.000271190；含R197均值后与R213合得整[19/8,11/4]全body<.000698210，中央[5/2,21/8]<.000555021。其余内域/外端仍待，未宣称t=1。
