@@ -1,10 +1,6 @@
 name: Held10 continue the true broad protected field with the measured cap, gap and transition controls
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/held10-605683e0-steered-material-core.yml'
 permissions:
   contents: read
   actions: read
@@ -120,9 +116,9 @@ jobs:
                 if(/^step-[0-9]+$/.test(name)&&fs.existsSync(path.join(dir,'controlled-ready'))){
                   const row=JSON.parse(fs.readFileSync(path.join(dir,'summary.json'),'utf8'));
                   label=name+'-l'+row.protection_homotopy.toFixed(6).replace('.','p')+'-m'+row.modes;
-                  files=['summary.json','state.npz','physical.npz','response.json','cap-field.npz','warm-readback.json','steering.json','directions.npz'].map(f=>path.join(dir,f)).filter(f=>fs.existsSync(f));
+                  files=['summary.json','state.npz','physical.npz','response.json','cap-field.npz','warm-readback.json','physical-directions.json','physical-directions.npz'].map(f=>path.join(dir,f)).filter(f=>fs.existsSync(f));
                 }else if(/^direction-[0-9a-f]+$/.test(name)&&fs.existsSync(path.join(dir,'direction-ready'))){
-                  label=name;files=['steering.json','directions.npz'].map(f=>path.join(dir,f));
+                  label=name;files=['physical-directions.json','physical-directions.npz'].map(f=>path.join(dir,f));
                 }else continue;
                 await client.uploadArtifact('turn-broad-core-controlled-'+label+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT,files,dir,{retentionDays:90});
                 seen.add(name);
