@@ -178,3 +178,9 @@
 - 亲读NIST满二六变换/η变换及Huber等作者原稿Lemma2.2(2.15)，两平方惰性直接证整数A(pn)=A(n/p)。全部Ev多项式和H行第p槽保，未从母形式谱推出指定非零。
 - 全文纸证无数学程序；旧H逐字归档并以open保较早O1全部公式。R1546 SS完整主部、R1552固定源、R1553同Z继续，O0–O6全OPEN。
 - 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:43:12 UTC读e013cbb762ac94aee97c26ff0ceeb2cf5f39854a，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：15:44 真实规则同步
+
+- 亲读已有serre-rules-sync.yml全文后重跑同一只读job；公开run46429182677第二次尝试/job141970833306/source969be89895cb8adce7354df7dd7b05edd976c8a4成功，15:44:10 UTC真实部分clone并git pull --rebase main至e619e8e3f725bcf6965b49833a6c21804d6da3c5。
+- 根读取完整日志，README_DIFF_BEGIN/END之间为空；filter=blob:none、clean，根/课题blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7及原SHA256一致；较14:45实际pull未过一小时。终端仍unavailable；未重跑数学输入。
+- H前态逐字归档，实际pull和远端compare分别记录；继续R1546全SS主部、R1552固定源与R1553同Z反向读数，O0–O6全OPEN。
