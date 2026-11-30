@@ -515,3 +515,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R940B原实返](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)追加八个真试步：度量改善均失宏观分离，真实回放吻合；记录缺失的未接受系数，改新的空间构造。
 
 [R938：所有注册硬盘对的首次出口长度下界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)：实际开发、微小mark的全方向控制、重叠端弧的最优分配、出口inf及角胞下估；不依赖肩部连接。
+
+[R940B：在原管度量上整理一条真实空间纬圈](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)：真弧钟可展袖、变D误差、完整C²接带与真实宏支撑/内球微分；有限整体资格仍开。
