@@ -26,7 +26,10 @@ def group(physical,background):
         if tag is None or background is None or tag!=digest(background):
             raise ValueError("The actual fourth physical group or its frozen background is missing")
         deps=[str(x[k]) for k in ("seedSHA","frozenSHA","previousSHA","effectiveMouthSHA")]
-        if list(x["window"])!=[0.,1.] or x["overlapC"].shape!=(len(x["overlapC"]),len(desc(int(x["modes"])))):
+        C=x["overlapC"]
+        m=int(x["modes"])
+        if (list(x["window"])!=[0.,1.] or not 0<=m<=80 or len(C) not in (95,191) or
+            C.shape!=(len(C),len(desc(m))) or not np.isfinite(C).all()):
             raise ValueError("Expected a genuine full-length active position group")
     with np.load(background,allow_pickle=False) as b:
         if (list(b["window"])!=[0.,.72] or len(b["overlapC"])!=95 or

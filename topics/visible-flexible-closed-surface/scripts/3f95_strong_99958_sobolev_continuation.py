@@ -170,6 +170,7 @@ def solve(o):
         raise ArithmeticError("Current full physical parent failed its own whole geometry")
     meter=prod.step.PhysicalTrials(F,o)
     accepted=[]
+    last_geometry=o.work/"entire-parent.json"
     for level in range(o.steps):
         if (time.monotonic()-START)/60>o.budget_minutes:
             break
@@ -265,6 +266,7 @@ def solve(o):
             row["full_space_controls"]=packet
             emit("Sobolev-true-accepted-field",**row)
             accepted.append(row)
+            last_geometry=proof
             D.V,D.U=V,U
             W=C
             selected=path
@@ -288,6 +290,7 @@ def solve(o):
     out["comparison_parent"]={k:(str(v.resolve()) if v is not None else None) for k,v in cmp.items()}
     out["comparison_parent_sha256"]={k:(digest(v) if v is not None else None) for k,v in cmp.items()}
     out["exact_nest_parent_sha256"]=digest(o.nest_parent) if o.nest_parent is not None else None
+    out["terminal_geometry_path"]=str(last_geometry.resolve())
     out["terminal_common_grid_peak"]=float(D.scores(legacy.components(D.V,D.U))[0][0])
     out["terminal_accepted_count"]=len(accepted)
     (o.work/"sobolev-result.json").write_text(json.dumps(out,indent=2)+"\n")
