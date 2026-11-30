@@ -1,6 +1,6 @@
 # 交接：强比例闭曲面的共同度量继续
 
-**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。私QUEUE已认领，23:17:55私HEAD82a207b4仍本会话。root管H/open/log/results编号；代理写独有源/notes。正式到R369，下一号R370。持续至基础及强标准全达，不等回复，不因时长或局部失败停止。
+**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。私QUEUE已认领，2026-11-30 00:01:29 UTC私HEADe2a2bdd2仍本会话。root管H/open/log/results编号；代理写独有源/notes。正式到R369，下一号R370。持续至基础及强标准全达，不等回复，不因时长或局部失败停止。
 
 标准：连通闭C²连续嵌入族；逐点固定有内H且diamH/D≥.2；全像held/D≥.05及含反射欧氏商δE>0；全时非局部reach/D≥.03；同一完整g的归一全Gram含剪切全域全相位≤1e−6；固定g/域/物理设计/相位后的真实精化至容差；多STL各<5MB。强目标held/D≥.2、δE/D≥.05。**强几何已付，共同度量仍未达。**
 
@@ -29,7 +29,9 @@ R365全法管/整Γ内袖/原中央真臂预算、R366三个零样条强族已�
 **run46322137247两个job均成功，根已读全日志。** 实际pairs目标62eabb，96场0f85cb34自身4732928闭盒/20480单位0未决，回执bbe067ff；turning目标0db13，096cf77b自身1066496闭盒/5120单位0未决，回执8db35cfa。各自K<8.65及R365全部强几何。与旧37adc/c730和a3da严格分开。[两几何及物理后继](notes/2026-11-29-3f95-short-official-measured-torus-and-two-geometries.md)列所有完整身份。
 
 同62eabb实际三阶段210b→8eb651→856ada→7c7a907b，末coef9c28943c，三阶段六网最大.00084649708375→.00081508138015。选定末位置三项257×145积分绝对偏差均降，回执e3f5503f；真第三阶段只接受3步。新物理场未连续证明，不能借96。
-新独立pairs run46324920130、workflow190ac44d/triggerf4f1e0af运行，stress driver d6ccded1/solver3ca0070b。只恢复实际三阶段祖先一次，再两轮各12步，加入两个真实积分梯度位置方向和可行零进度β；末六原网和三积分全部真实重算。不同CPU祖先须独立绑定，不混比较。删除已付96几何和turning重复任务。代理继而做实际组合位置的连续消费者。
+**run46324920130/job141541375910已成功，根读全日志。** 本次实际g37adc59c、三stage父340edb2d/92fc61（非62ea/7c7a）；两真实后继6c80570f→6774fd6c6cfe8ecbc3a7f119e9b232620b6c25a552a0b6e17ad1240e1c2d7b3c、末coeff37ccca6。同六网最大.00079780835→.00076134576→.00074229035102；两末选因子1，末K采样8.555574。原257×145三积分最终−4.47555e−7/−8.71909e−7/−9.06362e−7均abs<1e−6，仅数值积分非全Gram门。末f83c1685/总d181335f，完整身份见[两实际stress后继](notes/2026-11-29-3f95-short-actual-two-integral-stress-successors.md)。继续全自由度H² Riesz真实谱热点方向；已小积分只守门，不强迫缩小。
+
+独立三stage组合证run46326356791/job141545949421运行，workflow66da30cd/triggerc4b7da52；完整native960模、24真atom、24×72局部和所有176×92真张量有理合并，先15真位置×18 jets原求解器对照及11整角闭行，再七层whole Gram+geometry。源ccfe40eb/829cbbb6经根/恢复代理审；尚无实际全域回执。该job的实际输入另绑，不能先假定7c7a或6774。后续新求解应同job接消费者，省再重生实体。
 
 ## 3. 上行冠及原R262实物
 
@@ -43,10 +45,10 @@ R366上行零样条三STL已交付，各3280684B、属一/3601固定点，SHA f6
 
 ## 4. 拉取、状态与执行
 
-最新根直接读完整literal pull run46322479324/job141533572467：公23:17:30 UTC为3636f7578379991aca1f105a06107faaec9bc01d，私23:17:55为82a207b436b93a74e919509361b0297563bd9b1c。三README diff无变；末rg缺失只影响QUEUE匹配，随后按实际私SHA读QUEUE仍进行中。轻量workflow0eaf8cc1已改python3。**下次最迟2026-11-30 00:17 UTC双库literal pull。** 至少每小时且每次pull后核两根/题README，变则只读差异立即遵并记已读SHA。
+最新根直接读完整literal pull run46326358656/job141545954551，全job成功：公2026-11-30 00:01:01 UTC为afbba3392c67fea324e2217d44240cd204f77e47，私00:01:29为e2a2bdd26a46b70c3b114054ff6e9e38876bcd90。三README diff无变，当前QUEUE行仍本会话进行中。**下次最迟2026-11-30 01:01 UTC双库literal pull。** 至少每小时且每次pull后核两根/题README，变则只读差异立即遵并记已读SHA。
 
 规则blob：公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18；私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a；题e2318baaa5a03c730200c26500ea2ddea7de7615。旧全部已读SHA见[真pull记录](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)、[终端记录](notes/2026-11-29-3f95-terminal-pulls.md)和前H。
 
-23:42执行器仍不可用；22:55断开前/tmp/visible-3f95-clones的未推b5ae9680已由小文本API补全，不盲推旧稿覆盖新H；恢复后保留并正常比对/rebase。持久/workspace/scratch/3f95e8cefdcd有小档/源/检查点。终端可用就git push，非快进立即literal pull --rebase再推至成功；失联按根§8仅小文本API，409重读重施，不伪称rebase。
+00:05执行器仍不可用；22:55断开前/tmp/visible-3f95-clones的未推b5ae9680已由小文本API补全，不盲推旧稿覆盖新H；恢复后保留并正常比对/rebase。持久/workspace/scratch/3f95e8cefdcd有小档/源/检查点。终端可用就git push，非快进立即literal pull --rebase再推至成功；失联按根§8仅小文本API，409重读重施，不伪称rebase。
 
 令牌只瞬时命令，不进文件/输出/提交。H<10KB、md<100KB、topic<200MB；不写根LOG；可重算数组/网格/长回执不入Git/LFS/Release/Actions artifact，图系数不冒参数。共享workflow用途记topic log。根§16新代理显式gpt-6.2-astra/ultra。一个实问题完成就推并接open下一个，持续达到真正完成。
