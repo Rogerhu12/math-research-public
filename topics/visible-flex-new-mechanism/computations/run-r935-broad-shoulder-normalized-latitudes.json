@@ -1,0 +1,507 @@
+{
+  "identity": "R935 complete registered per-latitude normalization, finite two-sided pose cuts and actual Cartesian equations, frozen broad shoulder",
+  "output": "r935-broad-shoulder-normalized-latitudes",
+  "panels": 96,
+  "seconds": 4800,
+  "cache_mb": 2100,
+  "previous_ys": [
+    0.40566993989130795,
+    0.40884615384615386,
+    0.4315384615384616
+  ],
+  "directions": [
+    935403,
+    935404
+  ],
+  "signed_step": 7e-7,
+  "jac_tol": 0.004,
+  "fractions": [
+    1,
+    0.4,
+    0.12,
+    0.035
+  ],
+  "levels": [
+    {
+      "work": [
+        4,
+        19
+      ],
+      "ind": [
+        4,
+        20
+      ],
+      "holdout": [
+        6,
+        29
+      ],
+      "phases": 3,
+      "iterations": 1,
+      "radial_intervals": 10,
+      "angular_modes": 8,
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.035,
+      "repair_weights": [
+        [
+          1,
+          1.1,
+          3,
+          8,
+          0.005
+        ],
+        [
+          0.4,
+          5,
+          9,
+          26,
+          0.01
+        ],
+        [
+          1,
+          0.2,
+          0.5,
+          1.5,
+          0.002
+        ]
+      ],
+      "chart_bending": [
+        0.03,
+        0.12
+      ],
+      "pose_witness": 6,
+      "pose_bend": 0.006,
+      "pose_trans": 0.07,
+      "pose_angle": 0.1,
+      "macro_trust": 0.028,
+      "macro_clearance": 0.006,
+      "macro_diameter_increments": [
+        0,
+        0.003
+      ],
+      "macro_widths": [
+        [
+          0.15,
+          0.7
+        ],
+        [
+          0.24,
+          1.1
+        ]
+      ],
+      "waist_windows": [
+        [
+          0.035,
+          0.47
+        ],
+        [
+          0.075,
+          0.58
+        ]
+      ],
+      "circle_weights": [
+        [
+          1,
+          0.32,
+          0.7,
+          0.11,
+          3,
+          10,
+          3,
+          0.004
+        ],
+        [
+          0.5,
+          0.9,
+          1,
+          0.35,
+          4,
+          16,
+          6,
+          0.009
+        ],
+        [
+          0.6,
+          0.12,
+          0.5,
+          0.6,
+          5,
+          22,
+          5,
+          0.007
+        ]
+      ],
+      "bend_trigger": 0.983,
+      "bend_goal": 0.942,
+      "bend_sites": 6,
+      "bend_widths": [
+        0.16,
+        0.27
+      ],
+      "fit": {
+        "radial": 14,
+        "panels": 32,
+        "gauss": 5,
+        "modes": 9
+      },
+      "restore_start": [
+        0.58,
+        0.66
+      ],
+      "projection_fractions": [
+        [
+          0.2,
+          0.2
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "axes": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "branch_axes": [
+        -1,
+        1
+      ],
+      "pose_fractions": [
+        1,
+        0.4
+      ],
+      "spatial_fractions": [
+        1,
+        0.35
+      ],
+      "reproject_shapes": 2,
+      "spatial_projection": [
+        [
+          0.3,
+          0.35
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "cones": {
+        "bisections": 6,
+        "separations": 14,
+        "cuts_per_sign": 40,
+        "cone_error": 1e-7,
+        "free_bounds": [
+          0.065,
+          0.055,
+          0.055,
+          0.15
+        ],
+        "axis_bounds": [
+          0.1,
+          0.06,
+          0.15
+        ]
+      }
+    },
+    {
+      "work": [
+        5,
+        24
+      ],
+      "ind": [
+        6,
+        33
+      ],
+      "holdout": [
+        7,
+        43
+      ],
+      "phases": 4,
+      "iterations": 2,
+      "radial_intervals": 16,
+      "angular_modes": 12,
+      "pairs_per_sign": 24,
+      "contact_band": -0.33,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.028,
+      "repair_weights": [
+        [
+          1,
+          1.1,
+          3,
+          8,
+          0.005
+        ],
+        [
+          0.4,
+          5,
+          9,
+          26,
+          0.01
+        ],
+        [
+          1,
+          0.2,
+          0.5,
+          1.5,
+          0.002
+        ]
+      ],
+      "chart_bending": [
+        0.03,
+        0.12
+      ],
+      "pose_witness": 6,
+      "pose_bend": 0.006,
+      "pose_trans": 0.07,
+      "pose_angle": 0.1,
+      "macro_trust": 0.022,
+      "macro_clearance": 0.006,
+      "macro_diameter_increments": [
+        0,
+        0.003
+      ],
+      "macro_widths": [
+        [
+          0.15,
+          0.7
+        ],
+        [
+          0.24,
+          1.1
+        ]
+      ],
+      "waist_windows": [
+        [
+          0.035,
+          0.47
+        ],
+        [
+          0.075,
+          0.58
+        ]
+      ],
+      "circle_weights": [
+        [
+          1,
+          0.32,
+          0.7,
+          0.11,
+          3,
+          10,
+          3,
+          0.004
+        ],
+        [
+          0.5,
+          0.9,
+          1,
+          0.35,
+          4,
+          16,
+          6,
+          0.009
+        ],
+        [
+          0.6,
+          0.12,
+          0.5,
+          0.6,
+          5,
+          22,
+          5,
+          0.007
+        ]
+      ],
+      "bend_trigger": 0.983,
+      "bend_goal": 0.942,
+      "bend_sites": 6,
+      "bend_widths": [
+        0.16,
+        0.27
+      ],
+      "fit": {
+        "radial": 24,
+        "panels": 48,
+        "gauss": 6,
+        "modes": 14
+      },
+      "restore_start": [
+        0.58,
+        0.66
+      ],
+      "projection_fractions": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "axes": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "branch_axes": [
+        -1,
+        1
+      ],
+      "pose_fractions": [
+        1,
+        0.4
+      ],
+      "spatial_fractions": [
+        1,
+        0.35
+      ],
+      "reproject_shapes": 2,
+      "spatial_projection": [
+        [
+          0.5,
+          0.55
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "cones": {
+        "bisections": 6,
+        "separations": 14,
+        "cuts_per_sign": 40,
+        "cone_error": 1e-7,
+        "free_bounds": [
+          0.065,
+          0.055,
+          0.055,
+          0.15
+        ],
+        "axis_bounds": [
+          0.1,
+          0.06,
+          0.15
+        ]
+      }
+    }
+  ],
+  "parent": {
+    "run": 46345534930,
+    "job": 141606824643,
+    "head": "3322acdf25cf343aa25c3e24522945bb7b683481",
+    "id": 15344380084,
+    "size": 6598895,
+    "sha256": "f58f005d6b24a59889c79e640d6f63469bf12481bb30df364a1d42355c3fdbe6",
+    "material": "5c34bc481cb0e49d647619d1a2c44b82974a53a7c1f94f913509ceef1daa0f04"
+  },
+  "free_waist_xy": [
+    [
+      0.006,
+      0
+    ],
+    [
+      0.015,
+      0
+    ],
+    [
+      0.035,
+      0
+    ],
+    [
+      -0.012,
+      0
+    ],
+    [
+      0,
+      0.009
+    ],
+    [
+      0,
+      -0.009
+    ]
+  ],
+  "waist_l1_trust": 0.08,
+  "pose": {
+    "run": 46347624077,
+    "job": 141613539083,
+    "head": "a0212deb5feecf8d63cd42eec6d41d0f0e065ad7",
+    "id": 15344833050,
+    "size": 1116931,
+    "sha256": "69a8e943f2b903d10861aa5a405c5e570f61c19a3f284fe484b65b92d9a0536f"
+  },
+  "named_curvature_y": [
+    0.5134238595162287,
+    0.5159238595162287,
+    0.5184238595162287,
+    0.8624999999999999
+  ],
+  "named_curvature_p": [
+    0.9297416096434654,
+    1.5166309362157622
+  ],
+  "curvature_sites_y": [
+    0.5134238595162287,
+    0.5159238595162287,
+    0.5184238595162287,
+    0.8624999999999999,
+    0.3626923076923077,
+    0.359,
+    0.366,
+    0.2857692307692308
+  ],
+  "curvature_sites_p": [
+    0.9297416096434654,
+    1.5166309362157622,
+    0.05746815829737427,
+    5.60506103927057
+  ],
+  "previous_grid": {
+    "work": [
+      5,
+      27
+    ],
+    "ind": [
+      6,
+      31
+    ],
+    "holdout": [
+      7,
+      41
+    ],
+    "phases": 5,
+    "radial_intervals": 26,
+    "angular_modes": 20
+  },
+  "latest": {
+    "run": 46350159314,
+    "job": 141621590795,
+    "head": "6eb2cc1ccde22ce3821e6fbe5479c32b80bb1fc2",
+    "id": 15346725157,
+    "size": 1196383,
+    "sha256": "f7febed8c21cba91c4aac32ff41ef4a4fc7f9f38e2f2d659c9e1a881c3066013"
+  }
+}

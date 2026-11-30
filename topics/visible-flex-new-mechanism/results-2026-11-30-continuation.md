@@ -13,3 +13,7 @@
 ## R938：同一双缓冲材料上的两个通用Cartesian原角场
 
 [实际入口和有限角钟的准确范围](notes/2026-11-30-r938-the-two-buffered-cartesian-registrations-and-what-the-arc-clock-certifies.md)直接消费R921与C²补充。46349344271真实完成两材料/传输后因旧R924字段初始化失败，885新单位/13.81036秒/0整壳接受；新参考入口复用其5553B回执。两桥各36个Cartesian raw控制及18中心列、真实第二Enneper开领与原锥六迹过渡，所有原物理门留在同一新g四全壳。正有限速度和真逆定义一个一致实体，选定径点给实际二进全角Laurent/G误差，有限理想等式不偷换。
+
+- [R935 finite commuting poses and simultaneous relative-Gram cones](results/R935-uniform-relative-Gram-cones-for-a-finite-commuting-latitude-motion.md): exact finite matrix, convex sufficient lower branch, imperfect angular ratio and hard-collar winding conditions.
+- [R935 actual 36 spatial changes and two registrations, and the next full-ring solve](results/R935-finite-full-latitude-poses-after-circumferential-normalization.md): run 46350159314 retains the same broad-shoulder metric; actual metric, curvature and ball failures remain.
+- [R937 actual 28-step winding, width and area](notes/2026-11-30-r937-actual-twenty-eight-step-winding-width-and-area.md): common winding zero survives; physical width upper bounds unresolved and area error lower bound zero.
