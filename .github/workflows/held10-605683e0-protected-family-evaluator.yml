@@ -1,0 +1,84 @@
+name: Held10 actual closed protected-field evaluator
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-protected-family-evaluator.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-protected-family-evaluator
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Get the actual full protected tensor
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15380468418
+          run-id: 46425741409
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/tensor
+      - name: Get its actual original nonlinear cap
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15379292858
+          run-id: 46421846673
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/joint
+      - name: Get the algebraically joined cap basis
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15382943094
+          run-id: 46429711437
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/cap
+      - name: Evaluate the same intermediate closed map and exact shared interfaces
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python - <<'PY'
+          import os,subprocess,sys
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          def one(folder,name):
+              paths=list((root/folder).rglob(name))
+              if len(paths)!=1:raise ValueError((folder,name,len(paths)))
+              return paths[0]
+          source=Path(os.environ['TOPIC'])/'scripts/resume_605683e0/protected_prefix/family.py'
+          subprocess.run([sys.executable,'-u',str(source),
+            '--tensor',str(one('tensor','protected-tensor.npz')),
+            '--capstate',str(one('joint','cap-field.npz')),
+            '--basis',str(one('cap','cartesian-cap-basis.npz')),
+            '--expected-tensor','f105e343850c2ee0c1dc4a17036dd2d6ef32d373f4225fafcb4609c960b0b451',
+            '--expected-capstate','e0b66a4e2c60ab7fc7b6ce7e08deb10ee609102ba58b6e368f0e925306f7f02a',
+            '--expected-basis','b4c185fbc7aa3f3950cc3189bbef28c684a128d458133c4071d7ee80d70448df',
+            '--static','--out',str(root/'evaluated')],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-closed-protected-evaluator-${{ github.run_id }}
+          path: ${{ runner.temp }}/evaluated
+          if-no-files-found: warn
+          retention-days: 90
