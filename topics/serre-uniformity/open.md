@@ -88,6 +88,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1473](results/R1473-original-unmodified-quotient-kernel-reference-first-p-readout.md)对同一真实未改β作N次整分部，全部参考读数为(h)_Nℓ̂₀/a_N·{1+p[κ₀−N+3/4(H_m−H_h)]}，ℓ₀=−4·3^(r/2)binom(r,r/2)。κ₀是唯一N0 actual E/N有限residue，未任定；中间B槽须再减h。实际Ω仍另含p·c₀⁻ʳ(u_N+9v_N/4)R_old及γ下一位，不与参考共用递推。
+
 [R1467](results/R1467-original-actual-normalizer-reference-and-one-p-lattice-extension.md)在原fixed-P_lev真参数A=α、B=β−pD_αβ上，以全部Borel低权除p格及完整N平均构造Ω_ref，UΩ_ref=pΩ_ref modp²；系数1仅对此规定参考。实际Ω先作全node/Weil运输再相减，首p核恰old/top两维，未加权行读u_N+9v_N/4。未改商根β的参考补偿另为+h·old。u_N、v_N、参考首p常数及整个fixed-P共链仍待，不以亚纯参考冒充实际Hodge整lift。
 
 [R1459](results/R1459-original-connected-source-first-p-contraction-and-pure-omega-compensation.md)在PF固定Q改元保全raw Jacobian/共轭level后，真实低Teich矩与Honda carry的完整普通源收缩为R_src=(1−A_N)R_old，A_N=Σ₀^⌊(N−1)/2⌋binom(m,l)binom(m,l+1)，A₀0。纯p e_Vm e_N自伴，连同Weil分支的N轨规模e=p²−1为单位，迫实际首p修正Res(S̄_h Ξ̄_N)=γ_N A_N R_old；A₁=A₂=−1/2、A₃=A₄=−11/16。物理γ/常Moore参考/真正Ω未混，未计算未加权Res(B^dh Ξ)、全fixed-P log或whole-MW/I/pI。
