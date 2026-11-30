@@ -587,3 +587,5 @@ B11真实非恒首弧后继：scripts/r940b_continue_the_accepted_full_sphere_qu
 [C19真实全时XYZ零新增及新有序肩接触](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)：run46507589884，实际费用/官档/120角峰及两个材料O(3)分支。
 
 C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at_the_measured_shoulder_pair_and_material_curvature_peak.py，原19体、最新120角坏点、64/120训练与136独验，真实旧D标签保留。
+
+原λ4真181/202两体后继：scripts/r938_jointly_reduce_the_two_returned_whole_spheres_with_local_frames_and_mobile_witnesses.py；真两数组、局部框/协变Hessian、全部旧真峰、完整XYZ及释放共同见证。
