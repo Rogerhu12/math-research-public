@@ -40,7 +40,7 @@ jobs:
           test "$(git -C private rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
       - uses: actions/setup-python@v6
         with:
-          python-version: '3.12.11'
+          python-version: '3.12'
           cache: ''
       - name: Fixed scientific source and actual six chart seed
         shell: bash
