@@ -18,7 +18,7 @@ H12从真实H9累计44态独立启动：固定800b材料，γ(y)/a(y)同时释�
 
 新源码9861098d/5118f1d1/ec7aa536，公开visible-r940c-true-inverse-radial-shape-and-normal-support.yml；只恢复C三步官档及原B物理供体，新增科学只在该公开运行。
 
-## 2026-11-30 13:59 UTC｜H11三新空间步、完整调和周期及H13/B共同二阶场
+## 2026-11-30 13:58 UTC｜H11三新空间步、完整调和周期及H13/B共同二阶场
 
 **R935：同g800ba02b…，中央真弧长6/5、共享96片turn。** H5十六+H6十二+H8九=同链37，H7独立不加。[H9真44态](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md) run46422122999：7新空间/23163新/2784578851291ns，官档15383177660/SHA1b6872cc…。独立η.926334、κτ2.535675、球−.05026345、最好整像.816764/D3.167015，所有全壳门未过。
 
@@ -31,3 +31,17 @@ H13从44直接求[有界Gauss二形和共同Cartesian二阶场](results/R935-bou
 B新后继同次提交：固定原B、实际4空间3图末态，复用H13局部Gauss核并在整袖周期Cartesian及完整下帽平移中实现，3曲率权×2法圈权；保旧137峰/上肩全径41组，新57×157工作/65×173留出、79角真实体和113角法圈，实际同D的双序球/宏动全部重测，未有新接受。
 
 H13源07bef4c0/9ce00f41、参数c47011d6，公开visible-r935-bounded-gauss-frames-and-the-global-cartesian-jet-fit.yml；B源6587f037/64417f28，公开visible-r940b-distributed-Gauss-and-normal-circle-shape.yml。H13用已有44，B用15384814333真实新态，两固定g和费用分别记录，父求解不重跑。
+
+## 2026-11-30 14:00:19 UTC｜整锥实际失败、全母线约束及非共顶正构造
+
+**R938：半径1/2真盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 全相内部宏观见证已排；外域run46420725066仍有1187过所选必要门/43828未访盒。两个R=.75布局、首W原m整径cone任意法向、前三旧法向全平带延拓的已刊排除均保持原范围，不外推其他s*/非径母线或1e−6。首W另一完整解析嵌入给全E=1/D<4.10/δhold>1.24，余F/G/reach仍开；短层8步实返见notes。
+
+[整锥实际返](notes/2026-11-30-r938-complete-spherical-clock-and-the-two-measured-opening-chords.md) run46430899010/job141890083856：3744姿位/168曲线/12全网对9独立、8工作0全门，182733474299ns；官档15382959580/90537B/SHA65e67589c631da5a22484b1d1020b9094324286309e72365b10b63781348616f，702SHA5938dee4…。第四W/s*=1.425中央E/F<4.5e−16、G≤5.79e−7；但真实两硬弦4.67095/4.24757超1.25/1，独立η89.4221/D5.80870/κτ30.9976、最低λ.006997，joint.00678。中央准确不授两翼资格。
+
+新717真实空间方向已投：仅原未试曲率反射支择种，中央6对谐波+3转框及原702两翼一起变，完整正角钟/真实二迹；[整母线半空间](results/R938-spherical-half-spaces-for-whole-rulings-between-the-two-hard-openings.md)精确消径后，将两硬口弦/真测地起向/全部硬球及同一宏观源加入，31×48新独立网/原坏点。旧168正支不原样重筛，仍须实测全闭体。
+
+[整1.5宽非共顶卵形](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)按原R283母线构造完整证明三Gram精确、真反标pθ>.98、J>.823、|κ|<1.23，包含边界法锥的整闭环带reach≥.405。不是全壳结论：正接真实双硬口和宏观源。原小谐波闭球面锥同样仅保证中带，两翼及全域持续求解。
+
+C精确标记参照已补[全法向管reach≥1.08](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：完整子午偏面单调、真实浅标的水平Id扰动、各片投影/高度分离与紧致区间的严格嵌套。参照宏动0；移动候选不能继承。
+
+新717源码40761f44/c804bc11/dcc4a786/588f54fb、请求8dae7f14、公开visible-r938-real-central-curvature-sign-and-two-spatial-wings.yml。直接恢复15382959580真实态；新物理计算与已付3744/168严格分开。

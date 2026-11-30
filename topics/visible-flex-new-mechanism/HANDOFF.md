@@ -28,21 +28,21 @@ H10真可积高度从44已推ebdb1d19…，run46431870778中；共同轴/同一f
 
 [H11真40态](notes/2026-11-30-r935-three-coupled-spatial-changes-after-the-cylindrical-coframe-search.md) run46426353242/job141874203378：37+3联合空间、44trial/7706新/2058645024490ns；官档15385144615/2079311B/SHA9f6e4434de3bb85eaa5badd7ea6906c48b6c057679fce9c91cb01d64ece98302。纯柱方向20/20未过，独立η.918258、κτ2.864362、球−.0421266、最大像距.816080/D3.155839，0全门。新[加权调和高与角](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)给同r的整环Dirichlet及两容量闭期、正耦合残量；还须λ=1、真实端角/全6迹。其后继将从40，不能与44混加。
 
-H13从44直接求[有界Gauss二形和共同Cartesian二阶场](results/R935-bounded-Gauss-principal-pairs-and-simultaneous-Cartesian-two-jet-recovery.md)：SO(3)标架、detS=K的完整四次分支、固定g连接下两切量/三协变Hessian在同一周期C²场一起实现；324/864空间系数、47×53新网及实际全壳球/宏观。局部目标不授Codazzi或连续全域。
+H13/B已实际推dab8fede… /13:58:56 UTC，3轮规则未变。H13从44直接求[有界Gauss二形和共同Cartesian二阶场](results/R935-bounded-Gauss-principal-pairs-and-simultaneous-Cartesian-two-jet-recovery.md)：SO(3)标架、detS=K的完整四次分支、固定g连接下两切量/三协变Hessian在同一周期C²场一起实现；324/864空间系数、47×53新网及实际全壳球/宏观。局部目标不授Codazzi或连续全域。
 
 **R940B：同一单硬帽/自由下端材料。** [真峰修复与三耦合步](notes/R940B-the-actual-whole-ring-curvature-repair-and-three-coupled-updates.md) run46426894514/job141876055618已成功：全圈宽.24/gain.65修复旧4.663峰，κτ1.37477→.86945；再三空间+图步.085/.085/.22，合4空间3图/1721470912236ns。官档15384814333/1973038B/SHA510b9870af577866a6731633cff7ddfd4513836760c8a02aa202073f0eb6ac88。8全网/149邻点η≤.30070201，D10.18818058、κτ.87003808、两序全时有限球−1.2310541e−8、held3.07136049、partner+.18395728。连续reach/度量仍未证；B新后继同次提交：固定原B、实际4空间3图末态，复用H13局部Gauss核并在整袖周期Cartesian及完整下帽平移中实现，3曲率权×2法圈权；保旧137峰/上肩全径41组，新57×157工作/65×173留出、79角真实体和113角法圈，实际同D的双序球/宏动全部重测，未有新接受。
 
-**R940C：独立宽帽和收腰固定新g。** [首实返](notes/R940C-first-three-physical-and-three-material-changes-on-the-new-fixed-metric.md) run46430081435/job141887193521：3空间3图/124547156377ns；官档15384133116/13533B/SHA3f1b6f2e968d92c25e9ef62020f13df9e5606a923b409d6488cbafe70dca32cf。49×101 η.492374，D10.19052343、held3.15853242=.309948D，κτ1.12145466、球+.0007575662，仍厚度失败。固定D(t)=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²；精确闭参照宏动0，新g不借B资格。下一倒数径向真实空间场已投：保旧49×101/137峰/上肩(.45,0)→(.35,0)真内球弦，新59×151；同中心支撑、二形矩阵/全部三Gram与本态D/宏动一起测。
+**R940C：独立宽帽和收腰固定新g。** [首实返](notes/R940C-first-three-physical-and-three-material-changes-on-the-new-fixed-metric.md) run46430081435/job141887193521：3空间3图/124547156377ns；官档15384133116/13533B/SHA3f1b6f2e968d92c25e9ef62020f13df9e5606a923b409d6488cbafe70dca32cf。49×101 η.492374，D10.19052343、held3.15853242=.309948D，κτ1.12145466、球+.0007575662，仍厚度失败。固定D(t)=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²；精确闭参照宏动0，新g不借B资格。C精确标记参照已补[全法向管reach≥1.08](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：完整子午偏面单调、真实浅标的水平Id扰动、各片投影/高度分离与紧致区间的严格嵌套。参照宏动0；移动候选不能继承。下一倒数径向真实空间场已投：保旧49×101/137峰/上肩(.45,0)→(.35,0)真内球弦，新59×151；同中心支撑、二形矩阵/全部三Gram与本态D/宏动一起测。
 
 [共同星心法向管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)已证明：C²浸入S²若全域h>r、r|κ|<1，径投影为单叶覆盖，平行壳径函数随s严格递增，故嵌入/reach≥r。真实Y=c+(X−c)/u有精确支撑SOC和二形仿射矩阵充分行；有限格仅其标签，不能授连续资格。
 
-**R938：半径1/2真盘、rim1.37、Zt−1.30、S=.4、15/4同g。** 全相内部宏观见证已排；实际外域1187过所选必要条件/43828未访，run46420725066/30444843713ns、官档15377489901/SHA12901b3f…。高度−2.35<z<1.05、共同材料角和同源两色球仅必要条件。原两种R=.75布局已排；旧51/246/57/69/702所有真实失败与费用已刊。
+**R938：半径1/2真盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 全相内部宏观见证已排；外域run46420725066仍有1187过所选必要门/43828未访盒。两个R=.75布局、首W原m整径cone任意法向、前三旧法向全平带延拓的已刊排除均保持原范围，不外推其他s*/非径母线或1e−6。首W另一完整解析嵌入给全E=1/D<4.10/δhold>1.24，余F/G/reach仍开；短层8步实返见notes。
 
-[最新短层/新法向](notes/2026-11-30-r938-the-matched-short-layer-and-a-changed-witness-plane-on-three-whole-shells.md) run46427213018：8工作0全门、19网对/9独立、134236672172ns；官档15380554388/84401B/SHAc3347ca6…，702SHAce19a18c…。真选首W另一反射/n_z=.45；独立D4.046347过10(S+c√2)硬肩门、η3.442977/κτ4.096474/联合.143652；径导峰s=.522241、−41.888，另一点(.913922,π2)minλ=.010857。旧第三W窗8工作/196580851169ns另计，不混两态。
+[整锥实际返](notes/2026-11-30-r938-complete-spherical-clock-and-the-two-measured-opening-chords.md) run46430899010/job141890083856：3744姿位/168曲线/12全网对9独立、8工作0全门，182733474299ns；官档15382959580/90537B/SHA65e67589c631da5a22484b1d1020b9094324286309e72365b10b63781348616f，702SHA5938dee4…。第四W/s*=1.425中央E/F<4.5e−16、G≤5.79e−7；但真实两硬弦4.67095/4.24757超1.25/1，独立η89.4221/D5.80870/κτ30.9976、最低λ.006997，joint.00678。中央准确不授两翼资格。
 
-本次[完整闭球面导线及整锥两序球](results/R938-closed-spherical-directrices-and-two-sided-balls-on-the-full-affine-component.md)已完整证明小二谐波|ε|≤1/1024的全1.5中带精确三Gram/嵌入/半径.405内部法球；两翼及全壳尚开。实际后继visible-r938-full-spherical-cone-and-two-actual-spatial-wings.yml从最新真实三代场构造，4W/10源径/8角/7导线、共同锥顶对整硬圆、两翼完整702、原低谱点和新独立网。只跳首W/m已排组合，不用有限筛判全类。有限正Hermite钟与其自身反函数给同一位置的六导，真实角Gram仍测；新接受/费待自然返。
+新717真实空间方向已投：仅原未试曲率反射支择种，中央6对谐波+3转框及原702两翼一起变，完整正角钟/真实二迹；[整母线半空间](results/R938-spherical-half-spaces-for-whole-rulings-between-the-two-hard-openings.md)精确消径后，将两硬口弦/真测地起向/全部硬球及同一宏观源加入，31×48新独立网/原坏点。旧168正支不原样重筛，仍须实测全闭体。
 
-R938原m处首W的任意法向整径cone已排，前三返回法向/第三W .57法向不能延全平带；不外推其他s*/W/非径母线，不冒1e−6下界。共同测地转向预算用真实近g测地线、四不交区间及单次.034|u−v|。另[首W完整解析嵌入](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)有全E=1、正面积三Gram精确窗、D<4.10/δhold>1.24；全壳F/G和.1D reach仍开，不是当前数值实体。
+[整1.5宽非共顶卵形](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)按原R283母线构造完整证明三Gram精确、真反标pθ>.98、J>.823、|κ|<1.23，包含边界法锥的整闭环带reach≥.405。不是全壳结论：正接真实双硬口和宏观源。原小谐波闭球面锥同样仅保证中带，两翼及全域持续求解。
 
 ## 全域工具与继续动作
 
