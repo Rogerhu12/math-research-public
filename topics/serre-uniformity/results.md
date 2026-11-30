@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原偶除法函数的挠平移及同Z有理Tate首单位（已证明必要条件）**：[R1457](results/R1457-original-even-division-translation-and-rational-Tate-residue.md)对偶除法函数f、任意k有理p挠V，由平移比常数类的加法性和偶性证明f(U+V)/f(U)是真pth，不须全p挠或µp。原每ℓ|Z仅在固定二次域唯一提升P̄得V、D=P−V，ψ_p(D)首项和Tate j首单位给[ψ_p(P)]=[2]+[3]/2；同一Q₆的DP.1给−[2]/3−[3]/4，所以2^16·3^9在Qℓ为pth。此为加号新零式，旧MJ.9差号右边不可直接置零。与两固定混合单位给真次数p³扩张全Z分裂；c₀0时2/3分别split而次数p⁴。负一位有理单位本已自动，未证明给定Z有违例素因子。
+
 - **原 connected-line 全低偶矩的精确首 p 位（已证明）**：[R1456](results/R1456-original-connected-line-low-moment-integral-lattice.md)在Mercuri–Schoof真实Borel模型构造原L₀⊂L=O[G]e₀⊂p⁻¹L₀，Weyl全轨给pL/pL₀=P_≤r/常数，恰低tame线1…r扩张一个p⁻¹。真实组成列η子/W_*商及e₀→X^rY^r锁尺度，精确M_j=p(p−1)a_(p−1−j)。原低偶2≤j≤r=m−1得M_j/p modp=b_m3^((r−j)/2)binom(r,(r−j)/2)/binom(r,j)单位；全部更高偶矩val0、低偶val1、零次/奇矩严格零。只求同一connected-line行，真实Teich carry、Ω/CM/两接口及完整收缩仍保。
 
 - **原 Shabat 两臂的完整 Gram 与中央尾和差（已证明必要式）**：[R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。

@@ -4,13 +4,15 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：83b5d0c46b67ddb53e29a9721ba8a1471cb30536**（2026-11-30 04:13:09 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11、03:58复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：979e016588d3b1d36aed9494933cf1f373ce1078**（2026-11-30 04:14:36 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11、03:58复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
 H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-Shabat-cross-pair.md)、[完整open前态](open-archive-2026-11-30-before-connected-three-preimages.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域、四固定序列和同尖单位
+
+[R1457](results/R1457-original-even-division-translation-and-rational-Tate-residue.md)对偶除法函数f、任意k有理p挠V，由平移比常数类的加法性和偶性证明f(U+V)/f(U)是真pth，不须全p挠或µp。原每ℓ|Z仅在固定二次域唯一提升P̄得V、D=P−V，ψ_p(D)首项和Tate j首单位给[ψ_p(P)]=[2]+[3]/2；同一Q₆的DP.1给−[2]/3−[3]/4，所以2^16·3^9在Qℓ为pth。此为加号新零式，旧MJ.9差号右边不可直接置零。与两固定混合单位给真次数p³扩张全Z分裂；c₀0时2/3分别split而次数p⁴。负一位有理单位本已自动，未证明给定Z有违例素因子。
 
 完整R1003–1454公式/source/run/hash及各零支沿[本轮前态](handoff-archive-2026-11-30-before-Shabat-cross-pair.md)和open，以下不撤条件。一般D/U与n/B无界，四固定M_d不代表全部E。R1433只排同指标c12=0；R1434变化r只给下界；R1435混合a1⇒τ0；R1436原固定Kummer包全Z split没有违例素因子结论。
 
@@ -48,4 +50,4 @@ R1442全部CM整支/Teich线、ram3/6/twister full12ma及R1446真Ñ/χ平均、
 
 O2/O3全部Gaussian mask、五域辛模2pg/carry沿open；h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。R1375六点迹非挠、R1377只排有界关系；full47八CM/4513 whole盘/41–47窗不重跑。O5 R907 artifact404不据摘要重造；O6须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019与全部未定零支永久保；已撤JKP/Zhang错误立方CM排支不恢复。
 
-R1455已推f80f4aa7，各前篇commit见log。root续R1447真实Frob双标量；O1续两Shabat臂/三次源上的真实K₄；O2续R1454明确圆分和R1457同Z实际除法平移；global续已付首p矩同原Ω的完整收缩。O0–O6全OPEN，继续不等阶段回复。
+R1456已推9df7d8c5，各前篇commit见log。root续R1447真实Frob双标量；O1续两Shabat臂/三次源上的真实K₄；O2续R1454明确圆分与R1457固定数分裂对原剩余标量的约束；global续已付首p矩同原Ω的完整收缩。O0–O6全OPEN，继续不等阶段回复。
