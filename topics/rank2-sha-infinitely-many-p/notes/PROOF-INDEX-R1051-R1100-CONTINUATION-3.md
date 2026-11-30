@@ -292,3 +292,8 @@
 ### R1082：分裂两特征枝的真实读者与整条平方 Hecke 投影（2026-11-30）
 
 原 V1 ray 的 split 输入必须排两水平 eigenbranches。四/六壳逐首箭的真函数由同整 away projector 落入原 weight2 Iwahori 两旧退化，完整 CM 理想平移分别令其全周期0。深二留下精确 A=−J+E_K，参考两枝不能直接删除；在整条 marked 系数数组施同 P(Tℓ²)，真实 low/high Hecke 三项模p一致，故 A=−P J。split D′j全角、resultant、imprimitive指标及两向tame缩放均随P保留；未给指定系数非零。 [完整证明](../results/R1082-split-two-edge-reader-and-actual-square-hecke-projection.md)。
+
+
+### R1082：同一真 CM 高线的反边次位恒等（2026-11-30）
+
+原 weight-p+1 CM 提升的球 Hecke 值严格0；展开到p²得到真实反边次位 A_a 与 St 切向 μ_a 的完整多项式关系。根对定义的特定低阶functional给原全梯度，∞项系数恰为1/2。用同一套实际初始lift遍历图表后，整V_b修正和单位(p+1−1/2)都保留，消去孤立μ∞；原scalar resultant仍须相加。逐边首位非零不提供原全收缩的valuation上界。 [完整证明](../results/R1082-actual-cm-lift-reverse-edge-next-digits.md)。

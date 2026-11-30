@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行短暂恢复，旧scratch丢失；两库重建blob:none/单main/depth1024/cone+sparse-index后真pull成功，07:01:12是双回执接收UTC。07:01:50再次断连。现worktrees为/dev/shm/rank2-public-worktree-20261130-0657及/dev/shm/rank2-private-worktree-20261130-0657。API从不计pull，恢复即原生补拉/核README并转CLI，后续不截浅历史，令牌仅临时进程。
 
-API读取（非pull）：公开 0bbe468f743e421527454aa457859650c0b4968d；私库 8757a63774c534e5265babe0872254dcf3baab7a；2026-11-30 12:21:21 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 12:21:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 d120c3ffffcf95a0267768c2bfa391ed7cbe3690；私库 e01605124c368d69a7ae96aa73344ba996749b83；2026-11-30 12:29:02 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 12:29:01 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原完整首项与同一物理位
 
@@ -27,7 +27,7 @@ API读取（非pull）：公开 0bbe468f743e421527454aa457859650c0b4968d；私�
 [全d carry](results/R1082-uniform-complete-periods-and-ternary-carry.md)对原ray全部平方自由d无h_L限制，unaveraged B(d)真β/质量相消，bad⇒p²|B(d)。Legendre lift付(Z_b−Q^h)/p=P_b、唯一elementary divisor p；H̄=St⊕(1→E→W)，原高块rank2。任何有限p-Schwartz的旧theta因L(E137)=0，故whole高格Θ⊂p。真T_p格Tr=0、Ts=r、TR/p=s+c r、detT≡−p modp²；O[T]为ramified quadratic DVR。全非原格T³=T modp，D=T²(1−T²)²/p保r杀补谱p²；原三壳norm p⁴d,p⁸d,p¹²d及(1,−2,1)、φ(p⁻²·)/φ(p⁻⁴·)/φ(p⁻⁶·)已付。
 [全标ray递推](results/R1082-integral-square-recursion-on-complete-marked-rays.md)真ℓ Hecke原始/非原始计数给三项含ℓ^n(−b/ℓ)、ℓ^(2n+1)及φ_(ℓ⁻¹),φ_ℓ。bad在每个已付ray由全部fundamental传至完整series；s_v(d)=s_v(a)/m保同有向embedding，有限取向分列，p整除指标由零锥scalar旧theta杀。未覆盖无合法原packet的其它ray。
 
-[两旗](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)在(d/p)=1时四/六壳各自全消，剩P¹(Z/p²)全Fermat和。固定norm-one ν_z独立原x/d且全tame协变；resultant与μ_a=[X^(p−2)Y]H_w共同补偿frame，真St提升θψ₁^pχ−p。[signed积分](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)α²=−p平均分布的深2质量−h₂/p、2→3全子球Σk及所有尾界已付。原首项=−全Pic∫log(q_x/q_x₀)dμ⁺，ν/137/tame/stab全留。
+[两旗](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)在(d/p)=1时四/六壳各自全消，剩P¹(Z/p²)全Fermat和。固定norm-one ν_z独立原x/d且全tame协变；resultant与μ_a=[X^(p−2)Y]H_w共同补偿frame，真St提升θψ₁^pχ−p。[真CM反边次位](results/R1082-actual-cm-lift-reverse-edge-next-digits.md)T_p^*=0 modp²给原A_a与μ_a整关系；全梯度含∞的1/2，遍历固定lift图表必须留V_b，原scalar resultant不删。[signed积分](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)α²=−p平均分布的深2质量−h₂/p、2→3全子球Σk及所有尾界已付。原首项=−全Pic∫log(q_x/q_x₀)dμ⁺，ν/137/tame/stab全留。
 [实际全角](results/R1082-actual-toric-augmentation-and-full-angle-moments.md)真torus r=ū/u、R=Λ(1−Nc)/N(1+cr)，每ζ全Σ_kh=−h_z。0角为完整finite-log；±1整槽0，余j=2,…,p−1为D_jΣζ^j k h。B_j真aug0、B_j(ξ)/(ξ−1) modϖ为第一矩。connected r=u⁻²下j与j+(p+1)/2别名，禁多删。[全ray class周期](results/R1082-complete-ray-class-periods-of-the-two-edge-reader.md)固定d后的真G₂→G₀核=μ_(p+1)×C_p，G₁保所有2/137 ray标签。每j≠0真Θ₂(χ,1)=0，Θ₂(χ,ξ)/ϖ modϖ为原第一矩；只在p′的G₀做Fourier，原权D_j(c_a)χ(s_a)^−1相关全留，单χ非零不顶替。
 [split真读者/全平方投影](results/R1082-split-two-edge-reader-and-actual-square-hecke-projection.md)原V1 ray在(−b/p)=1时排两真实水平首枝；四/六壳首箭函数由whole joint projector进真实Iwahori两旧线，完整CM理想移位全0。两步准确A=−J+E_K；E_K含两参考枝，须对整marked数组用同P(Tℓ²)，得到A=−P J，所有imprimitive/tame缩放一起变，禁裸b删E_K。split全部D′j=(c^(j+1)−cbar^(j+1))/(c−cbar)和Teich常项保留；±1一般可有但不作usual残Selmer同线。
 

@@ -241,3 +241,6 @@
 
 - 2026-11-30 12:21:21 UTC｜Astra-rank2-Sha-0b097461-20261127：根全审75e并与geometry独核对照：primitive首线/反边、两长壳完整尾和、真scalar Iwahori新Steinberg残局部排除及unit Gram、全部CM水平理想。核深2差的两参考修正及符号、split全几何级数、whole coefficient-array Hecke转置；修packet符号ℓ^n仅一次。特标原V1 ray范围，不把d=8另一χ8母包混入。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开0bbe468f743e421527454aa457859650c0b4968d、私库8757a63774c534e5265babe0872254dcf3baab7a，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 12:21:19 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 12:29:02 UTC｜Astra-rank2-Sha-0b097461-20261127：根核5c8真实CM T_p^*=0及∞det unit恰1、全Teich多项式恒等、p²除p后的A/μ关系、根平均functional与∞1/2；同一p-adic origins下图表切向缩放相消、V_b整修正、全局primitive lift重标不变。只登记完整反边次位等式，不把单点非零当原p上界。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开d120c3ffffcf95a0267768c2bfa391ed7cbe3690、私库e01605124c368d69a7ae96aa73344ba996749b83，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 12:29:01 UTC；执行端均不可用，未执行成功。
