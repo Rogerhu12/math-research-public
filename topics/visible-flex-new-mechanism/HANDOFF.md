@@ -59,9 +59,7 @@ Green四源读取完整三层真boost，半径与两个球角都由同一新全X
 
 强弯[真103/1089](notes/2026-11-30-r938-103-working-changes-on-the-direct-strong-turned-strip.md)官档15428856542/171671660376ns，独η1.11962/κτ1.09936/球1.03286，0全门。[上尾原硬锁长度矛盾](results/R938-releasing-the-two-upper-tail-patches-of-the-direct-turned-strip.md)后7源直接接真103、原71窗+71释放补窗，τ=.0993，同g保四真材料点，端切/弦全部导；不开旧硬锁族。弱1/4相位短路/.28限制已证，未运行。
 
-[整转平移的新初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)：L1/r.14/R.07/位移.27，完整同身新紧界D0<.600、母全时reach≥.066、δmat>.205/δE>.043；真两帽、双面和所有纵径精确，剩两侧显式f dh剪切须全XYZ解。不合原.03初g。七源真解5种纵钟后88个全XYZ窗+20真实滑移响应，全部帽/面/侧可动；原g各横环闭测地，精确τ=.066迫径<.185；新D界使后继τ=.0600充分，当前已启.066自然完成不复算。横环行仅精确形方向，非C⁰近g排除。
-
-[闭球两极Green消角](results/R940C-a-bipolar-Green-function-for-the-two-spatial-directions-of-a-closed-material-sphere.md)给正R/残度量k下全共形球图、真Gram残差及同LU径变分；离散实现仍需实际六迹，不承连续资格。
+[整转平移新g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)：D0<.600、母reach≥.066、母δmat>.205/δE>.043，同g全侧仍开。run46523153388[真123/988](notes/2026-11-30-r938-the-first-123-real-space-updates-of-the-translating-turn.md)，官档15429211465/642625446142ns，钟.5，末独η11.24028/κτ2.58689/球1.38167，0全门。旧两个像径硬点的材料短路<.636却末弦>.686，已排。10源接真q改τ=.0600，释放此二点只保下部材料幅二点；末真弦目标(.604,min(.635,route−.0006))，360侧路/所有新独峰和反角入口同读。非平面/非中心闭纬与全XYZ自由，真测地/Parseval仅精确设计条件，不冒近g证。
 
 [三初相已付读取](notes/2026-11-30-r938-stored-initial-geometry-of-three-completed-sphere-runs.md)run46514197071：原/宽初κτ.91286、weak .91719，已有单网球比<.905；无已测初相失败，非连续reach证明，0新科学。
 

@@ -1,0 +1,101 @@
+{
+  "identity": "R938-actual-123-translating-strip-with-two-released-diameter-labels-and-spatial-sections-v1",
+  "initial_reference": {
+    "full_length": "1",
+    "half_width": ".02",
+    "turn_radius": ".14",
+    "turn_ramp": ".008",
+    "rounding": ".07",
+    "sigma": "2^-30",
+    "initial_turn": "pi",
+    "translation": ".27 S(t)",
+    "four_tracked_labels": "Two inner end junctions retained; both extreme transverse-side labels move as material vertices within the complete shell."
+  },
+  "radius": 0.06,
+  "coefficient_radius": 0.95,
+  "grids": [
+    6,
+    9,
+    13
+  ],
+  "times": [
+    0,
+    0.18,
+    0.34,
+    0.53,
+    0.72,
+    0.86,
+    1
+  ],
+  "independent_times": [
+    0,
+    0.09,
+    0.26,
+    0.435,
+    0.625,
+    0.79,
+    0.93,
+    1
+  ],
+  "sweeps": 48,
+  "wall_seconds": 1370,
+  "trust": [
+    0.038,
+    0.069,
+    0.023
+  ],
+  "regularization": [
+    0.04,
+    0.08,
+    0.026
+  ],
+  "fractions": [
+    1,
+    0.5,
+    0.2,
+    0.07,
+    0.022
+  ],
+  "hot": 32,
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_continue_the_123_update_translating_turn_with_free_spatial_sections.py",
+  "workflow": ".github/workflows/visible-r938-translating-turn-with-free-spatial-geodesic-sections.yml",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py": "6f2f12392c3dcacd5b9657958c6b308aa574541ac417f9ad7d519558ac97edb3",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py": "7c7e0fe7606501fce93aa100509ed3e7c4a45f9220e33c5f0332d12d722ffc0e",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py": "48c22a4cce4b00db0af8ade9a1972a86eec62798fd35b46f3c0d0b0b10c7ed5f",
+    "topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py": "b465c8e204f696b641c4f2114f481037f62557f1022003a1f4c8af4d58e33e0f",
+    "topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py": "38f3971b61dafac3e5a5ade4e029511b7f37fc24a8d0e3e48aad80afce89b936",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py": "d76dd396d04dc8779952d153a74061c249c2e89089980ef5f890164af7743db0",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py": "54a84b6a042b2268b81f43fdc4909df26c367bc633fd3782f31875de4bbffdd2",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_complete_translating_turn_and_its_longitudinal_material_inverse.py": "382e0e9c0cfa9c07655c12ff496676ceede53df23a2f240a048881789ae0a52d",
+    "topics/visible-flex-new-mechanism/scripts/r938_complete_side_wall_and_longitudinal_fields_on_the_translating_strip.py": "a74b7693ab8c2f0ad958617c27a99e7c468833948c4afa59b5dcfc0f8ea6fb7d",
+    "topics/visible-flex-new-mechanism/scripts/r938_cartesian_gram_curvature_and_complete_transverse_chord_directions.py": "f57069b1e79b7d3c5de37ee1a6278fb24ddeb00b9128d23f176541f067aaba26",
+    "topics/visible-flex-new-mechanism/scripts/r938_fit_the_translating_closed_strip_with_free_caps_faces_and_side_walls.py": "6470a44d3fa645b5b2e5cacd773a4950e929e9e3842f07ba43da8b271942a658",
+    "topics/visible-flex-new-mechanism/scripts/r938_an_actual_noncentral_spatial_section_and_its_periodic_primitive.py": "580c6ab0396f79d719f515b0b723359a9afa076f7d9a0095d76659c47a62b8e4",
+    "topics/visible-flex-new-mechanism/scripts/r938_material_geodesic_rows_and_nonplanar_directions_on_the_full_sleeve.py": "ca9452e4f8da440338e2503fa17514582ebe3e92a7145eeb1d54965fc2292969",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_spatial_updates_from_transverse_geodesics_and_full_ordered_balls.py": "53a60aaab43102e0b63a794c3a11040661605a76d84ef28e3a0addf338e07737",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_123_update_translating_turn_with_free_spatial_sections.py": "a50b209aa6a42fa6188eec9142254a9b46a87a9d42eda679c97a146324307f7c"
+  },
+  "spatial_amplitudes": [
+    0,
+    0.16,
+    -0.16,
+    0.29,
+    -0.29
+  ],
+  "parent": {
+    "run": 46523153388,
+    "job": 142217049351,
+    "source": "c0890902134fbf33f2e3f9440439124f11ef1eb8",
+    "artifact": 15429211465,
+    "bytes": 68032,
+    "sha256": "c816545280e0813a0c7fef252512517c228ab5e1d16a2fc6361fdfe06c23651f",
+    "q": "77bb528362a6cc273030336099ebb4991c95d773409a9c4efd5e4e8e5fcd2c4a",
+    "exclusive_ns": 642625446142,
+    "identity": "R938-translating-full-turn-on-the-original-centered-pi-reference-with-released-transverse-sides-v1"
+  },
+  "scope": "The same original centered full-turn metric and whole prior field. Genuine donor peaks and both material preimages of the translated ramp enter the new held and working grids. Independent XYZ columns break transverse central symmetry, realize true geodesic accelerations and four-position midpoint bounds. Fixed initial diameter now has a proven upper bound .600. Both released working grids and separate measurements are finite. Only the two lower marked amplitude witnesses remain fixed. The two distinct diameter labels are released in independent Cartesian coordinates, with actual three-segment intrinsic upper bounds at all nodes and a final separation above .600. Their release is also available to every subsequent shape correction."
+}
