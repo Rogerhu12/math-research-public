@@ -159,3 +159,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:41:39 UTC — R219
 
 根完整读46399921916/1 job141783416024原log4011914B；逐字42313B canonical重哈43a40084c4ffbcbce6ad59aabfff31363a88a8cd733ca7a608b1a70f271a5a64，1347格optical chain及新source SHA匹配。76个interval/flag/表格上包exact核全部通过，末13个闭区间严格过原body门。完整source/contract/R216及24low boxes先前已主审，真正R端吸收unknown高norm，原mean/height/Robin未改。只在原R195假设授本表，不扩域。 规则核于00a4dea9cbc271a66ce3509c4d6fc757cdeaf36c，root/topic两blob无变。
+
+### 2026-11-30 10:49 UTC — R225完整原列只读收据入口
+
+根完整审reader：新source SHA256 c4cd2cca490846c283fcd17bfbd2940892d82643a1697d402769be8066cbe416，32次4列prefix、128列8band、全parameter证书逐项核；读取原positive115987107B/negative112757707B整log并核完整原hash/chain/65格/128列，旧总费用精确回归后，对同P*按每原列每band取两个独立上包之小再组装whole128。不得重跑已成功目标；输出仅运行日志，不入repo。真实CI开始pull两README并核原blob。规则核于62c8505de3d0da58b8fdaec99fdd38aca262ff3e，两blob未变。
