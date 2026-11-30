@@ -672,3 +672,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 - [同一对材料标签在多时相的厚曲面弦界](results/R935-the-same-material-chord-at-several-times-on-a-thick-closed-surface.md)：完整reach/内距必要界、两腿与径的联合方向，不替全Gram和球检验。
 
 - [R935直立中轴盘、分离硬领与大的两手性材料半转](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)：全闭种及D/材料/δE与硬片球界已证；整桥同g/曲率仍开，直接另选新g实算。
+
+- [C闭球的单标量法力与全部真实位置](results/R940C-a-scalar-normal-force-for-the-full-physical-position-on-the-fixed-material-sphere.md)：Poisson与Hopf的精确充分必要条件；有限应变下不求导的位置/配准误差界。
