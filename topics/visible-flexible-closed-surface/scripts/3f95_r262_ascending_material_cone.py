@@ -117,7 +117,7 @@ def variation(model,jets,d,precomputed=None):
                      2*dot(u,du)/G[:,None]),axis=-1).reshape(-1,3)
 
 
-def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods,shape_pairs=()):
+def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods,shape_pairs=(),recorded=None):
     """Split the actual weighted directions into disjoint physical radial blocks.
 
     Every returned vector is an element of the original (unreparameterized)
@@ -160,6 +160,13 @@ def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods,sh
                     angular[i].append((u/(size*np.sqrt(G*scale)[:,None,None])).reshape(-1,3))
     if not vectors:return [(method,None,dict(columns=names,exchange=[])) for method in methods]
     basis=np.stack(vectors,axis=1)
+    if recorded is not None:
+        if tuple(methods)!=("affine",) or names!=recorded["columns"]:
+            raise ArithmeticError("The normalized physical columns differ from the original accepted solver")
+        z=np.array(recorded["coordinates"],dtype=np.float64)
+        if z.shape!=(len(names),) or not np.isfinite(z).all():
+            raise ValueError("The recorded physical coordinate vector is incomplete")
+        return [("affine",basis@z,dict(columns=names,coordinates=z.tolist(),replayed_without_exchange=True))]
     jac=[np.stack(k,axis=2) for k in variations]
     groups=[(curvature.loads(m,j),curvature.RESERVE) for m,j in zip(models,jets,strict=True)]
     groups.extend((curvature.loads(m,j),reserve) for m,j,reserve in shape_pairs)
