@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯全厚度模型／唯一2+2整D³=4常数域与平方零恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-whole-constant-field-and-square-zero-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-whole-constant-field-and-square-zero-model.md)：冻结blob6f9fe513c5c45500dfe629df420e53294627b355，10517B/SHA26585475；仅添h0时序，0数学。准确σ²身份保整三次域与nil一次；r/d/H未取商误差、X/Y真有限逆及ell±支持、所有权平方/hkz同点相关全保。真ΨN付本面CN(t)，固定t核心≤48 QQ长度仅环境界，D³4未闭。
+
 - **纯整图排空／(1,4)三个半权ruling与Q(E)0的单位点限制** — [R150-appendix-unit211-one-four-three-half-weight-rulings-original-mean-exclusion.md](results/R150-appendix-unit211-one-four-three-half-weight-rulings-original-mean-exclusion.md)：最终blob1ffbc7eaf52c3b4fc355ebe7af8d3b693c2c44a1，10092B/SHA4f860635；仅统一会话名，0数学。真germ与完整四次除子给A1普通unit，完整未取E0/Δ商的16c³q³A1原返回闭第一半权，交换闭第二，原迹闭第三。有限型下降排整个Q(E)0且E∉C4；外部单位值根平方厚度仍保，不宣Q(E)unit。
 
 - **纯几何覆盖／光滑(1,4)的真实单位顶点quadric面** — [R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md](results/R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md)：原稿blob3081ef4497bce923bb46f377d91c0f630926a6d1，发表仅统一会话名，0数学。长度四限制秩与原全PN给三次锥奇方向，整三半权ruling及原N度约束全列；π0不从U²0删厚度。E落曲线只保外部残余根平方关系，原mean仍限活动节点/confluent，未宣Q(E)unit。
