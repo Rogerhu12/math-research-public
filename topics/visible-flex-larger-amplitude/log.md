@@ -143,3 +143,9 @@ Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方
 24份原fitted/intermediate完整双表各7+6行，共312行，原1293762B→902322B，毛节391440B。全部原标量token、数组/对象位置、数值及coeff身份均可逐字逆还原；168个coeff字段只为原bytes/SHA记录，不移走唯一向量或父。独立v2读器钉死旧v1词法解析，确定性正向编码器及逐件全身份一并发表，旧codec原件不动。全树审计中本组4非MD历史引用已全文核，当前新增引用再实际核；原失败结论保持。
 
 本条公共Actions真实CLI pull于2026-11-30T01:04:20.240964+00:00至06d41da3d8ade749701b90ec682bce65eaa0896a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 run128-four-original-process-errors-terminal — Astra-larger-e4e2a2bf-20261126
+
+原run46321068599/1官方failure，四实际科学进程均exit1且同整数负幂ValueError，0/60报告0/84整网。reverse完整原note现已实际返。135隔离修复已实跑且三家首层完成，不把新返回反填旧128；原异常不是科学阈值失败。
+
+本条公共Actions真实CLI pull于2026-11-30T01:04:31.351035+00:00至fa0c053d3302a68d82cf0eeae002211846779a5a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

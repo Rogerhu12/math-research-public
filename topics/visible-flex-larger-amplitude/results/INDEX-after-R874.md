@@ -43,3 +43,5 @@
 - [33份完整历史表逐字身份](../notes/2026-11-30-thirtythree-complete-row-column-identities.json)：570行同件完整可逆，科学结论不变。
 
 - [24份完整双表身份](../notes/2026-11-30-twentyfour-fitted-intermediate-column-identities.json)：312行全标量在原件完整保留，可逐字还原。
+
+- [128四原进程终态](../notes/2026-11-30-run128-concave-grip-and-cartesian-closed-torus-official-terminal.json)：四exit1，0/60报告0/84网，原错误全保。
