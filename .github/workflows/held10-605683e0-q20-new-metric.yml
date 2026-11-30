@@ -1,4 +1,4 @@
-name: Held10 real R52 ordinary convex equator and full regular disk to visible amplitude
+name: Held10 freeze the accepted R295 high-amplitude meridian and refine the whole shoulder and cap
 on:
   workflow_dispatch:
   push:
@@ -8,7 +8,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-q20-r052-ordinary-high-amplitude
+  group: held10-q20-r295-q151-frozen
   cancel-in-progress: false
 jobs:
   full-source:
@@ -76,8 +76,8 @@ jobs:
           echo "6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b  $TOPIC/scripts/geometry_605683e0_cone/reach_tenth_tail.json" | sha256sum -c -
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15376736794'
-          run-id: 46416363921
+          artifact-ids: '15387699461'
+          run-id: 46438971886
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/seed
@@ -90,7 +90,7 @@ jobs:
             const owner=path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20');
             const recovery=path.join(temp,'turn-native/bundle/topics/visible-flexible-closed-surface');
             const client=new (require(path.join(temp,'cone-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
-            const child=spawn('python',['-u',path.join(owner,'regular_r052_amplitude.py'),'--source',recovery,'--out',work,'--seed',path.join(temp,'seed')],{stdio:'inherit'});
+            const child=spawn('python',['-u',path.join(owner,'regular_lock_large_amplitude.py'),'--source',recovery,'--out',work,'--seed',path.join(temp,'seed')],{stdio:'inherit'});
             const outcome=new Promise(resolve=>child.once('exit',(code,signal)=>resolve({code,signal})));
             const seen=new Set();
             async function upload() {
@@ -99,7 +99,7 @@ jobs:
                 const dir=path.join(work,name);
                 if(!/^design-[0-9]+$|^frozen-[0-9]+$/.test(name)||seen.has(name)||!fs.existsSync(path.join(dir,'accepted-ready')))continue;
                 const files=['summary.json','state.npz','physical.npz','response.json','cap-field.npz'].map(f=>path.join(dir,f));
-                await client.uploadArtifact('regular-r052-ordinary-'+name+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT,files,dir,{retentionDays:14});
+                await client.uploadArtifact('regular-r295-q151-'+name+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT,files,dir,{retentionDays:14});
                 seen.add(name);
               }
             }
@@ -121,6 +121,6 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: r052-complete-ordinary-amplitude-${{ github.run_id }}
+          name: r295-complete-frozen-amplitude-${{ github.run_id }}
           path: ${{ runner.temp }}/turn-fields
           retention-days: 14
