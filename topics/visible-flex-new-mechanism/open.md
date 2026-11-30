@@ -1,179 +1,89 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** [HANDOFF](HANDOFF.md)记录当前状态与已读规则提交。此前及当前已登记结论、有限计算和失败见 log.md、[当前续日志](log-2026-11-30-afternoon.md)、notes、results 索引及[更早问题](open-through-r933-proof-and-four-receivers-20261129.md)；这里保留尚须完成的真实数学任务。
+**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-11-30-afternoon.md](log-2026-11-30-afternoon.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
 
-## 1. 完整闭曲面及同一度量极限
+## 1. 必须完成的完整闭族
 
-闭连通M，全时C²嵌入与C²连续族，同一g、参数及时域；有内点H逐点固定、diamH≥.2D，整像未对齐Hausdorff δhold≥.3D，严格δE>0，全时reach≥.1D。H可不连通，可用上下真静盘并集。全部三个相对Gram全时空≤1e−6后，仍须保持同g真实修正空间形状及加密径角/时间使误差降至机器或求解容差；几个<5MB网格给源码、参数、实际run与输出hash，并说明严格存在差距。达标后继续.5D及三个最大比例。没有合格族，任何局部存在、有限网、必要条件或同一q的重复采样都不关闭本节。
+构造闭连通材料 M 上全时 C² 嵌入且在 C² 拓扑连续的族，保持同一 g、参数和时间区间。有内点的 H 逐点固定，diam H≥.2D；H 可不连通，可用上下真静盘并集。整像不作刚体配准的 Hausdorff δhold≥.3D，严格刚体商 δE>0；全时 reach≥.1D，D 为整初相直径。
 
-**2026-11-30作者新规已应用**：题README把reach下限提高到0.1D，根README未变；只读差异的提交77e5230b9bbdc5a429c745cc8a02a1b07b6c9776。以下原.03D计算仅按历史门记，不授新标准；所有新物理方向与全壳验收以整F0直径的.1D为目标。
+全部三个相对 Gram 在全时空达到 1e−6 后，还须同 g 真实修正空间形状并加密径、角和时间，使误差下降到机器或求解精度。提交几份<5MB、可由源码/参数/run/hash重建的网格，并明确严格存在论证的差距。达标后继续 .5D 和三个最大比例。局部精确片、有限采样、必要条件以及同一坏实体的重采样都没有完成这些要求。
 
-## 2. 当前直接求解
+2026-11-30 题 README 的 reach 新门 .1D 已在提交 77e5230b9bbdc5a429c745cc8a02a1b07b6c9776 只读差异后应用。旧 .03D 结果仅按其历史范围使用。
 
-### R935：当前两条真实链上的完整空间求解
+## 2. R935：同一 800b 材料的两个真实分支
 
-**R935：同g800ba02b…，中央真弧长6/5，共享96片turn。** 真实分支不能相加：37→44后，H10至46、H12至47、H13至45/H15至47/H17零新增/H19至48；37→40/H14至42/H16零新增/H18至43。各次完整费用、三Gram、曲率、球及帽位姿沿实返notes和日志，不重做。当前48接H21完整肩，独立43接H20；旧纯柱/对称移帽试步均未给全门。
+固定材料 800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96 片 turn 和中央真弧长 6/5。两翼空间场及两个静帽位姿各自独立，完整腰、g 和相作用共用。分支接受数不能相加。
 
-[H15实际47](notes/2026-11-30-r935-periodic-frame-and-stationary-cap-steps-on-the-real-45-change-shell.md)、[H16零新增42](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md)、[H18实际43](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md)、[H19实际48](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md)保全部原空间场和帽状态。容量根+.560009517造成整接片κτ19.2663/25.6346，原端二阶债47.7881，故两翼真XYZ/帽姿分别释放；幅度.15不是数学限制。51×63等新网、原峰及两序全相球/整像始终接同一实际候选，800b固定。
+当前第一支由 H15 实际47、H17半径零候选、H19一步至48。[H19实返](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md) run46462617352/job142002647726，4试/9720新unit/2980433298061ns；官档15404345530，SHA c0bb155a…。48的两工作η约.89538/.89477、κτ约2.422且球负；唯一独网属47。正在运行的 H21（run46475341987）直接从这48恢复完整真实场/帽姿：全腰支持演化、中心真积分到实际帽轴、有限折帽与自身切/协H上的非平面三Gram响应。保谱峰 y=.566111 和 Gram 峰 y=.299444，末51×63/七相另读。
 
-[半径二jet消元](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J=Hess r+r(K_g−det_k Hess r)k须有k单位零方向；还须两真实闭形式/周期/端迹及主曲率盒。任意r(p)在整圈非零K带上精确不可能，仅限该径类；全二维r和三维场仍开，无1e−6定量排除。
+第二支由 H14实际42、H16零新增、H18一步至43。[H18实返](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md)的唯一独网属42；H20（run46468963129）直接接实际43做整个腰演化与空间修复。其自然末态及全部实际新费用按接收 note 更新，后继仍从真实实体恢复。H20/H21的各次有限更新须独立记录，不与另一分支相加。
 
-同一[半径二jet论文§5](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)新增真正的全环重建：把已选高度/角向共框分别投影到两真端迹的单值高度及绕1角势，容量常数为(<γ,dw>−J)/C，并实际移动外帽。未混合实体的三Gram相对谱误差由统一一阶场误差ρ给出2ρ+ρ²；积分小不冒全域sup，插值/端窗后的实体须另测。
+仍须解决的数学内容：
 
+- [完整腰至折帽](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)在实际 D≥D0 前提下保支持曲率正，全部中心积分、截高谐/角锚、倾圈/折帽与三Gram端债均已写全。不除水平端的竖直速度 b；完整非线性余项在实际新实体量取。严格凸平面纬圈的 D^{j²}|v_j| 守恒及有限混合误差界只限该类，促用全域非平面场，不能扩大为全部嵌入的排除。
+- [真实高度、支撑与周长单根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)以 h,z 构造闭非平面纬圈，严格单调常模根及真实弧长反标消 G，E/F、两支速率、整周角移和两端完整二jet仍要同时满足。实际根和支撑角矩的两径导只用六迹。有限正角多项式在拟合径结点的全角界不自动控制结点间整肩。
+- [半径二jet与全环重建](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：g−dr²正、Hess/K零向、两闭形式/周期/端迹和主曲率盒须同一真实半径满足。原仅 r(p) 的排除限整圈非零K带；完整 r(s,p) 与真实 XYZ 仍开。单值高度/绕1角势、容量根及 2ρ+ρ² 的一致误差结论保原前提。
+- [独立两翼与真实边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两个全协H谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)直接给空间改形方向。Gauss/Codazzi、全部材料二矩、真实边点位移与新直径的尺度不能由近g或单块谱盒替代。H16的对称容量移帽使接片κτ达19.27/25.63，原端二阶债47.7881；幅度.15不是数学上限，不重试同一个坏根。
 
-H17的半径正势候选均未成，保独立47；两翼独立空间求解不受该指定半径正势限制。Gauss/全二jet、两体法向与材料二矩、真实边界向量面积和位移必要尺度沿[完整独立两翼正文](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)，不作整壳解。H19实际48及H20真实43的最新后继见下。
+新的真实候选必须在完整两翼、静帽和接缝上读取三Gram、两主曲率、双序两号全相球及整像位移；旧物理峰、全腰材料锚和真实帽位姿都保留。没有该分支的合格闭族。
 
-### R940B/C：两固定材料的最新真实变化
+## 3. R940B：原七空间三图，直接保宏观位移的新构造
 
-**R940B：原单帽固定g，真7空间3图。** [原联合minimax](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md)0新增，D10.24277883/κτ.87483327/held3.17603378；仍是有限标签全yaw。[部分账和材料选择实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)已读两旧超时checkpoint，B曾仅变料1次、C8无新增；新B未选出合格固定新g。原完整同g仍开。[法圈式](results/R940B-a-normal-circle-test-independent-of-the-radial-metric.md)a=Ib限原纬叶精确类，不外推C⁰近g或换叶族。当前以真实空间和径向料联合步继续，见后文。
+[最新联合实际结果](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md) run46473206444/job142040303018为0新增，仍原7空间3图；原 .37 只是未选定的材料提案。新481953109882ns，官档15404732005/1891012B/SHA b0a71d2b…。原g独105×241 η.2572638551、候选g .2591386211，D10.242862399、κτ.874833416、宏3.175628118。未形成新固定g，也未进入其收敛阶段。
 
-**R940C：固定宽帽/收腰g，当前首选为独立倾圈链。** [最新5空间0图](notes/R940C-the-controlled-meridian-and-three-further-noncircular-spatial-steps.md) run46443983025/job141936285289在原1步非圆体上加完整母线控制/末端水平.45及3全域场（.105/.022/.049），新增4步/79129453412ns；官档15391666075/62654B/SHA7bbc7f6a…。末83×199独立η.15651422（峰tube .5548780488/4.278880768），全部旧/工作网η≤.15651802；89角实体D9.967035793/held3.319686611=.33306659D/κτ.96545963/双序全yaw有限球4.44e−16/partner+.57039137。有限几何均过，连续reach及同g精度未成。上肩真曲率峰(.525,0)κ.96865272。[平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)已补：引原R352/R356，非零Gauss–Codazzi缺陷、S²平坦秩3连接/曲率1球面q给全局真重建；固定g上的凸b>r/双主曲率门结合星心定理才授reach。近解沿真相容整圈重建的角导误有积分界；C5原实体框不自动为原g相容圈，实际b²与实体支持分记。
+实际只读run46476123044的8个整壳试步都降低训练η，却全部失宏分离≥.3D；前7又失相反内球余量，第2另超曲率。第8的中心余量已正，但宏3.02639165/D10.29599048，独网宏2.93485680，仍拒。实际有限三Gram重放吻合至6.67e−15。未接受方向没有写入原NPZ，不能当成已保存的新实体。两旧部分账/未落未知费用见 [原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)，不补成零。
 
-[由球向唯一决定半径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)：对真正球向P和k=P*γ，精确同g必须R²=λ_min(g,k)，并满足dλ⊗dλ=4λ(g−λk)。近g给(1−η)λ≤R²≤(1+η)λ及沿真实材料路径的端径差积分界，不微分C⁰误差。新实际径/球向联合拟合保两梯度支、重根零梯度及真C²空间六jet；本式不排可变P的一般族。
+当前从真7/3和原B固定g另取实际纬圈，构造宽可展袖、变D补偿和真实C²接带；宏支撑、真实直径、反相内球中心的变化直接进入空间方向。原模型和全部材料/物理坏点保留，最终整壳三Gram、两主曲率、全相双序球和宏动重新取自同一候选。不再重复旧稀疏LS。原 [法圈式](results/R940B-a-normal-circle-test-independent-of-the-radial-metric.md)只限指定纬叶精确类，不外推 C⁰近g或换叶族。
 
-C5的[真实零新增](notes/R940C-squared-distance-and-spherical-direction-zero-additional-update.md)和[72试步决策](notes/R940C-the-four-true-direction-checks-and-the-first-curvature-rejections.md)已刊：零步当时新峰遗漏，后继C9/C13明确保留真实峰及开邻域。球向/平方距的旧72步与固定半径四锥均不重试；实际全XYZ/半径/球向必须在同一新实体上重新读取全部三Gram与物理主曲率。
+## 4. R940C：真十三步的完整自由盘与物理修形
 
+固定宽帽/收腰材料：L6.5、D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²，H半径1.13。原 [精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)有 reach≥1.08、D<10.8、宏动0，不能代实际动族。
 
-原独立1步run46441058353的η.08679更小但κτ3.64596/球+.06127失败；首binary端点故障另记419527652ns。完整[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)都须其全域条件。原8空间3图供体链与本5步链不混：run46437125506的η.406397/κτ1.035187、两真峰已刊，双峰后继run46441688379仍待返。[精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)reach≥1.08/D<10.8且宏动0，不代此5步形。
+当前 [C13四整母线实步](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md) run46458281734/job141987165828自C9增4空间/0图至13/0；1467087629366ns，官档15399491928/227818B/SHA6b1c4e67…。独127×271 η.1313416707、D9.906506992/κτ1.059902304/held比.327474436。保真实上肩(.5208928571,5.1663580891)及全部旧峰。正在运行的run46468127147恢复其四真控制和C9原55方向，以真球面纬线扭曲/全XYZ球联络与正整盘材料图继续；三轮后139×293/123角。纯图保同一实体点法向云、原标签/反图峰；物理步重取全部量。
 
-[C9真实四步](notes/R940C-four-physical-updates-after-the-true-upper-shoulder-peak.md) run46452476486/job141966446677，原C5新邻域(.531984375,3.1456931675)发现κτ1.17440738，旧规则确有漏峰。新增4真空间/0图（.32/.08/.015/.08），当前独立链9/0；678223723657ns，官档15394913910/170008B/SHA3c259cbf…。113×251独立η.1550789628；111角整像并含保留坏邻域D9.966758804、κτ1.154682292、held/D.333022199、球4.22e−15。曲率仍不合格，不称连续reach。下一保真实9步并重新开放整母线和旧非圆场。
+[C10独立面积一步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)从C9另加1物理/0图，不与13相加。C5零步、原72试、C9开邻域漏峰与C8独立部分的完整结果保原notes；旧有限曲率通过不冒连续reach。新后继沿本次真实C13末态，不另从旧C9重做。
 
-**R938：保留的旧半径1/2、rim1.37/Zt−1.30/S=.4、15/4材料。** [715实返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md)8工作0全门，η5.955828/κτ2509.663/宏比.0376427；左硬弦仍1.612128>1.25，两turn超额及原塌秩峰详原note。外域run46420725066仍1187必要可行盒/43828未访；既有数值不重跑。原全相中带宏动必要式、半幂边界和整领唯一性各保原g及类范围；733原领输入不派，不扩大为全C²或1e−6排除。
+完整数学工具及剩余条件：
 
-[非共顶整带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)与[空间中圈](results/R938-a-spatial-middle-circle-and-two-hard-shoulders-on-the-half-radius-material.md)均有精确中带但完整翼/宏观未解。[宏动必要界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)的U>.441仅原D>3.54条件；不得移至新λ4。[收敛半幂排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)限收敛展开/正宽理想旋转领，一般C²非解析尾仍开。
+- [平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)与 [球向反消半径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)：真正兼容的三维连接/球面度量、两梯度支与重根、固定g的b²和真实支持必须分清。λ_min 及沿路径近g界不允许微分C⁰误差。有限框/非零Gauss–Codazzi缺陷不授相容整球。
+- [完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)：两正密度同总量、硬开领一致时给全自由盘正图；有限积分与有限图拟合不等于精确球面积。面积匹配后的剪切仍必须消除，极点与硬领完整二jet要保留。
+- [全盘双Dirichlet、整边通量及世界射线图](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)：固定R时J零加真球面积给三Gram；固定R近g下界需要真正能量下估。连续整硬边通量比k_b<1给单射和全盘角畸变，与真球面积上下界合成三Gram界。离散通量/原始能量上估仅作实际方向。真实δL与两坐标响应接当前物理形。
+- 世界射线环境图在原实体已有嵌入时保嵌入；零一jet的局部二阶法向修正要在真实曲率峰及其邻域重新量取。两主曲率、全部双序球、D和宏动均不能由环境单射代替。[全双主曲率](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与 [星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)保其全部全域前提。
 
-**当前新λ4完整弯盘。** [完整参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)证明全时理想C²嵌入、D0<2.8、diamH≥1.7、整初像宏距>.895及δE>0；固定实际完整初g含混合项。λ=1/2/4/8/64各为不同材料。原3步、1212零步、1644十步及十时间节点的全部源/费用/哈希见各实返note；当前按下方真实时间节点和短刚领继续。已证两硬盘及理想法向return球号，不授有自由控制的整肩。完整全时三Gram/肩部曲率/跨片双序球、同g加密收敛与直径仍必须解决。
+## 5. R938：固定 λ4 的全时硬盘、姿态和整个肩
 
-### 其他已启动与保留输入
+[完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、D0<2.8、diam H≥1.7、整初像宏距>.895及δE>0。实际选 λ4 后初相完整g含混合项固定，λ1/2/8/64各是不同材料。硬盘的绝对 .28 球不代整个自由肩；数学单位原函数的结论与实际Hermite原函数须分别符合前提。
 
-R933/R934旧零参考硬缝已排，不继续其精确不可能目标。R933两正面积原函数、R934能量/DN工具可用于明确新g；不把拟合正密度当真实面积。R931原46326124132已自然结束、0接受、全J未成；保留原462态和明确范围，原已付量不作其他分支前置。R929276、R906185及R930146/R932150的有限实际状态按log接续，不重做登记结论，不虚构已结束计划的下一项。所有新输入均固定后再计算其同g收敛。
+[最新十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md) run46469560338/job142027421511为34节点更新/43试/0整轨、139079840347ns；官档15403125923/143345B/SHA1d0434c1…。两真实数组base408f763c…/node5838f87e…保留。独末η75.87845/κτ46.93941/球7.39628，曲盘相反中心穿.22339590，外缘弦1.93751>1.488；中点t=.98125 κτ61.61389，宏比.33823656。更早715、1212零步、1644十步和十节点的原费用/实体均在原note，不重算或跨支相加。
 
-[所有标签法球推出球面嵌入与reach](results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md)已完整证明：要求C²浸入和全材料双因子，不把有限网变成全域。R938在明确高度下界下可把完整物理全相化为相0/底部高度，但真实宏观仍另验；不额外添加独立global-injectivity前置。
+新实际run46476801052/job142053034591从上述父恢复，释放上盘三轴旋转/平移、完整宽肩177原空间列加7新场与两个姿态列；两径真实端点/端向和硬盘有限球共同选姿，节点加入.94375/.98125。相邻节点和其中点共同LSMR，三维经线guide只作方向。所有全壳量在同一新实体取，末未参与时间/全部中点另读；选择失败也保真实费用。
 
-[两色法球与整像距离](results/R935-directed-image-distance-from-the-two-signed-rolling-ball-center-sets.md)给任意源点的精确有号距恒等式及内/外统一上包。接同一实际候选、同一源点的近/远/内/外伙伴行，联合改善宏观与reach；使用各目标相直径与固定D0阈值，有限行不授连续资格。
+已完成的边界工具与真正未解的连接：
 
-## 3. 其他保留的正向分支
+- [被迫正经线与大俯倾盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g的反射经线迫U_z<−.758；实际最短线已排原−.25/零内相至径Gram容差1e−6。Q_y(t),b=(.74t,0,−.62t)只通过全硬盘球及正向单经线的曲率/长度匹配。
+- [对径上盘约束](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以负径真长<1.954、初切−e_x给精确g的U−,x<.136；同文逐全下盘出口的实际最短线也排上述具体大姿到径Gram1e−6。不由C⁰近g控制连接，不扩大成一般刚姿排除。
+- [全部两硬盘标记对的首次出口长度界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)用实际开发速度及微小mark造成的真方向误差，对整个下盘出口取inf、每出口的测试方向取sup；端弧可重叠时按可用弦长分配比较区间。有限出口采样不是连续下界，角胞覆盖和任意姿态量词明确。
+- [全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已有全部三Gram<1e−11、下盘+领全部自对/两序两号.28。五阶残量障碍仅限共同连续可微五阶展开，不排一般C²或有限误差；实际finite原函数幂次和完整未接肩仍另核。
+- [所有有序法球推出嵌入与reach](results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md)要求C²浸入与完整材料对。四个有序号、实际生成框速度差、上盘R853角自同构和短外径的原证明沿results；有限标签不能代全域。原19个binary精确端比较仅授其已核初/终μ，中间μ不外推。
 
-R897共同锥环/两余翼、R903四补片二阶迹、R907两材料Volterra扇区、R908四非零缝补偿均只覆盖各自范围；未得完整宏观闭壳。R901165与R913175的实际失败、接受和谱保留，原计划结束后可引入明确新输入。R902新右转g与静体不含未解左桥/硬盘。R873六双向前沿和此前open其他未解子问题沿原科学定义保留，不继承附加流程。
+下一实体必须同时解决全部其他角、两剩横向Gram、完整肩自接触、双序跨片球及全时间轨道。允许改变实际大姿或明确换新输入；已排的具体姿态不再使用。
 
-R805/R811/R827/R850/R852/R856旧分支若有可用当前坐标、物质与峰值，则据实际记录接续；不强制递归下载所有已计算矩阵和祖档。R850265的科学正常return0但整个native上传失败，不能称有完整官方档；本轮只检查唯一4MB admin的35文件，实际无法恢复的部分明确缺失，任何再生另记新计算。R829状态按官方实际返回判断。自然job失败不推导数学不可能。
+旧半径1/2、rim1.37/Zt−1.30/S=.4及15/4材料的 [非共顶整带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)、[空间中圈](results/R938-a-spatial-middle-circle-and-two-hard-shoulders-on-the-half-radius-material.md)尚缺完整翼和宏观。[原宏动必要界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)的U>.441只限原D>3.54；[半幂排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)限收敛展开/正宽理想旋转领。733原领输入已排不派；一般C²非解析尾仍开。原外域run46420725066的1187必要可行盒/43828未访按实记录保留，不当完备排除。
 
-## 4. 已登记障碍的适用范围
+## 6. 其他保留的正向子问题与排除范围
 
-R875/R882/R886/R899/R905、R927完整中央/trim传播、R915完整R910高度指标、R928完整末翼正曲率法向矛盾及R914勘误/R917/R920/R924/R900等直接引用，不重证被排的原g/硬标识族。R917有指定.12阈值的1e−6定量排除；其他定性正间隙不冒此数值。R911完整边界证明已刊，直接引用；R909未登记的剩余部分按原范围补齐、核对原刊，不重复已登记的完整可展性应用。所有障碍都不算本题完成。
+R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
 
-## 5. 来源与执行
+R897共同锥环、R903四补片二阶迹、R907两材料Volterra扇区、R908四非零缝补偿均仅覆盖各自范围，未得完整宏观闭壳。R901165/R913175的失败保留后可换明确新输入；R902新右转g与静体不含未解左桥/硬盘。R873六双向前沿及 [更早open](open-through-r933-proof-and-four-receivers-20261129.md)的未解子问题沿其科学定义继续。
 
-公开Actions继续实际科学计算；保脚本、参数、run、SHA和简要真实结果，不提交可重算证书/整日志，也不上传Release。必要临时checkpoint只保继续所需；重建明确新计费，未知旧费用不补零。五次Actions外JS算术来源披露仍有效，后来的正式90/676是独立正式结果。每条新结论实际终端推送；每次pull核README差异并记commit，至少每小时；私QUEUE保持进行中，非快进即时rebase重推。按根README12停止审查/归档前置，把时间用于解上述完整数学任务。
+R805/R811/R827/R850/R852/R856在可用真实坐标、材料与峰值下接续。R850265的科学正常return0但native上传失败，唯一4MB admin中的35文件不等于完整官档；缺失部分须明说，再生另计新费。R829按官方实际返回判断。自然job失败不推导数学不可能。
 
-已完成的历次接受、失败、证明与官档均在log、notes和results两个索引保留；open只列仍须完成的当前任务。本次只更新本页当前状态，不新增历史归档。
+R875/R882/R886/R899/R905、R927中央/trim传播、R915原R910高度指标、R928末翼正曲率法向矛盾及R914勘误/R917/R920/R924/R900等直接引用原结果。R917有指定.12阈值的1e−6定量排除，其余定性正间隙不冒此数值。R911完整边界证明已刊；R909剩余部分按原范围补齐，已登记的可展性应用不重证。任何局部或限定类排除均未完成本题。
 
-### R940C：真十三步、独立面积十步及其实际后继（2026-11-30 16:58 UTC）
+[两色法球与整像距离](results/R935-directed-image-distance-from-the-two-signed-rolling-ball-center-sets.md)在同一实际候选、同一源点提供近/远/内/外伙伴行，直径取各真初相；全半转双序和星心法管保各自全部前提。
 
-[四整母线实步](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md) run46458281734/job141987165828从真C9增4空间/0图至13/0；1467087629366ns，官档15399491928/227818B/SHA6b1c4e67…。独127×271 η.1313416707、D9.906506992、κτ1.059902304、held/D.327474436，曲率仍超标。保全部旧材料峰和上肩(.5208928571,5.1663580891)。同父的[独立面积C10](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)只有1物理/0图，710707607174ns；官档15399708224/125959B/SHAc14b95cd…。η.1578069106、κτ1.154538932、held/D.333010187，不能相加。
+## 7. 执行与来源
 
-本次五源由15399491928恢复真C13，原C9固定方向库和四实际控制均保持。精确保球面积的纬线扭曲与全XYZ球联络残差共同改变实体；正整盘材料图单独计数，负向母线的混合Gram初值已用真实全局坐标更正。每次真物理步重取完整误差/曲率/双序球/整像；纯图则累计原物理点法向云及反图峰，防止标签稀释。三轮后139×293/123角独立网。有限拟合不授精确面积、同g收敛或连续reach；继续实际消除三Gram和峰值曲率。
+全部必要新科学量在公开Actions计算并如实记费；仓库保源码、参数、run/hash、短结论和必要小状态，完整日志/证书包不入库，不上传Release。五次早期Actions外JS算术的来源披露仍有效，正式90/676是独立正式结果。原已付量不重算作为前置，缺失费用不补零。
 
-### R935：边界面积对真实位移的必要尺度
-
-同名独立两翼正文补完整极化证明。若旧边多边形向量面积距许可区间Δ，则同g容差η与共同reach下限内的改形，至少一个边点移动2Δ/(L旧+√(1+η)Lg)。同时跟踪真实旧直径见证两端，可按τ(b)=max(τ*,(d0−2b)/10)保新直径变化，不误用旧候选直径作为不变尺度。直接用于H17/H18自然实返后的真实边界XYZ方向，不另立排除或前置运行。
-
-R938的1212零步及1644十步、两硬盘与上口必要运动均已实刊，完整真实父状态按下方节点note继续；19binary端项仅固定quarter及初/终μ，中间μ不外推。
-
-H17真实零半径候选保独立47；完整两仿射谱块可直接作用真实XYZ，其Gauss/Codazzi及同g连接前提沿正文。H19已取这个父态而不以前置半径正势限制全空间。
-
-### 2026-11-30 16:25:55 UTC｜R940C：真九步的全盘正角图与物理半径独立分支
-
-完整证明给Aλ(R)积分双界，真局部最大处紧支径场可校正小总面积差；两正密度同时相同于硬开领且总质量相同，构造全自由盘含极点的正图并全领恒等。面积匹配后Gram仍由剩余剪切控制，C¹密度/C²位形的正则界限明确。
-
-最终图3e4889777ea3b57ab5d6a052a82899840e03e00a恢复官档15394913910真9步，不与55列同父支相加。五片单调BPoly及逆图、真物理R/P六jet、两密度网/有限求根、双分量正Jac图与保面积生成流共同改形，保原材料峰和反图同球方向峰。每有限步量完整Gram/物理主曲率/全相双序球/整像，3轮后129×277/121角新网。有限拟合不授连续精确面积/同g/reach。
-
-### 2026-11-30 16:27:54 UTC｜R935：H19从实际47直接求全空间
-
-[H19真实48](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md)现已返回，完整双XYZ谱块/边界面积与全部旧峰按原note。唯一独网属47，新48接下方H21整个肩；固定800b及完整帽姿，跟H20独立43分开。
-
-R938原1644十步和十时间节点两实返、全quarter数学四有序号与R853上盘角自同构均已刊，实际附加自由场不继承；19binary端项只授原quarter初/终µ。当前按十九节点和新大姿态继续。
-
-### 2026-11-30 17:00 UTC｜R935：真实43末态的腰演化与三Gram整体修正
-
-[H18实返](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md) run46456479616/job141980773130自然成功，42→43、8试、2949796477771ns/13091unit，官档15401340910/21249B/SHA c09b3f9f5b404f02267b9df8545971750363a5125056ee45ebf9d74d79e3115c。标准输出唯一独网属42；43真入选方向/两帽/两构造网在原summary，接收器直接读出，不重新生成旧费用。
-
-[完整正文](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)给实际非圆腰的正向热演化，常量角锚保原材料；G=D²、F=0且径误差明确。对实际三Gram的有限Fourier方程同时恢复一个真实XYZ，保零模周期和腰二jet，最终非线性余项与原实际切框差全计。中央外肩以完整三迹Hermite同图回接；帽升/真倾心导数不隐藏。
-
-H20最终图366de0…直接接真实43两翼，各先实测一个全三Gram响应和一个修正热构形，再进行共同全XYZ/帽步及完整几何。终留535s；51×63/七相独网按场景hash标注。原800b、旧伙伴和分区真Gram都保持；没有因新中央公式关闭完整肩、全时reach或整像条件。H19沿独立47运行，分支不相加。
-
-
-### 2026-11-30 17:13:27 UTC｜R940C：整个自由盘的双Dirichlet与真实物理微分
-
-[完整正文](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)固定R和保护圆，把两球坐标唯一化为同一Q导电算子的两个Dirichlet解。J≥0、J零及正球面积密度共同给完整三Gram；边Cauchy–Riemann与Q的一jet给六迹焊合，正横截和全闭球覆盖保证嵌入。J的固定R近g界须真正能量下估，有限原始能量上估不得作排除。
-
-全δL双坐标响应、球面积密度微分和固定边半径驻值导数直接作实际方向。世界射线图在真实投影盘上紧支，以交叠圆组Σ2|a|/r<1保角图全局双Lipschitz，正半径指数保R³去中心微分同胚；避静帽全旋扫的视锥使每个真实相同一环境图作用。只有原实体已嵌入时才继承，定量reach/D/宏动/固定g仍同体重测。当前球扭/材料图仍接真C13，Dirichlet后继沿其实际末态，不另从C9重算。
-
-### R938：全角正宽领及限定五阶障碍
-
-[完整正文](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic参考以κμσ=κ0消两真切分量，角层宽x与H=O(x⁵)给全圈C²/三Gram O(x⁸)。现显式宽1/4096达<1e−11，完整下盘+领的全部有序两号.28；未接全肩。弯/平侧五阶法高不相容仅排共同连续可微五阶残量，不排一般C²或有限1e−6，实际数值原函数幂次另核。
-
-### 2026-11-30 17:20:01 UTC｜R935：完整转肩、真实折帽和非平面方向
-
-[同名完整正文](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)扩展至全肩。D≥D0的真共享Bernstein下界是条件，实际入口读取后才用；0≤w≤1保截面正凸，截高谐/角锚的U、V真代价明确。实际中心积分精确到帽轴，真末高/两帽位姿释放；先结束倾圈再从单位折切开始折，理想整G=D²，原10/9次有限折多项式及其六迹/截断债分开。
-
-不除b的两模系统跨完整肩及水平口，用同一C²空间表解全三Gram响应。新增严格凸平面纬圈D^{j²}|v_j|守恒：非圆腰不能在有限正D段变圆；保exact-G的有限混合误差积分界，未排一般非平面实体。因此下一全肩候选须在自己的真实切/协H上加入非平面W_j和XYZ，不只调截止函数；全时双序球/曲率/整像仍由新实体重取。
-
-### 2026-11-30 17:23:11 UTC｜R940B：真实七步的联合空间与正径向料
-
-run46469808465/job142028296260实返：两旧checkpoint分别B1材料设计0空间/52124326694ns、C8 0新增0完成轮/15937771180ns；未落工作费用未知。新纯料候选40630393315ns无合格目标、无固定料空间步，旧g89×211 η.2568858148。官档15402708341/1901031B/SHA b4c493b1082dc78cf2af4649ec288327607abdead607b5276c0109e65dc06bec。
-
-新三源图830221af…直接恢复该原档真7/3，联合真正XYZ两切、SPD三Gram广义谱、两个真物理主曲率和新目标K的全部三控制微分；有界稀疏LS替原未完大LP，K符号导数在同次科学中核。每有限候选读取同一新实体上原g与新g误差、双完整几何/全yaw球/整像。实际改善后才以全字段hash定料，紧接固定g真空间二jet与121×277独网，费用分开；未实返不登记新增空间/新料或合格闭族。
-
-### 2026-11-30 17:26:30 UTC｜R938：十九节点失败位置、全路径必要门与可用大姿态
-
-[十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md) run46469560338/job142027421511为34节点更新/43试/0整轨，139079840347ns；官档15403125923/143345B/SHA1d0434c1…。真base408f763c…/node5838f87e…保留。独末η75.87845/κτ46.93941/球7.39628；曲盘相反中心穿.22339590、外缘弦1.93751>1.488，中点t=.98125 κτ61.61389，宏比.33823656。
-
-[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。该姿态仅p0径已通；对径p=π新必要约束迫继续改大姿态，再接宽肩/抬外缘。保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。
-
-
-[全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)新增analytic宽1/4096：真角层和同位形二jet估得相对三Gram<1e−11、完整带mark下盘+领全部有序两号.28。纯卷盘任意弦有>.088L²球余，精确消源切线后真实二阶扰动损<.034L²；不是采样证书，不迁实际数值profile的幂次。
-
-新大姿态证明将确切g的反射Γ、仅径容差的实际全闭最短线和可控曲率终经线分开。最短线先在硬盘平展直走，按首次出界方向五段估长或先遇mark的已付长，排原quarter且无需近g连接假设。新Q_y(t)的旋转分离平面硬盘间隙>.59；两同向弧+共同外切线及三参数IFT给真实端germ/标量度量经线。完整两横向Gram、肩自接触、其他角及全时闭壳仍须实际构造，未得合格族。
-
-### 2026-11-30 17:34:42 UTC｜R935：真实48的完整肩后继
-
-[H19实际末态](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md) run46462617352/job142002647726自47加1至48；4试、9720新unit、2980433298061ns。官档15404345530/23162B/SHA c0bb155aca1ca85294ca48210f00847ff02dc6633469565f766000aaa3fa2dc7。两工作η.8953826061590541/.8947674549270885、κτ2.4216303698/2.4224543029、球−.0510442967/−.0501858904。独网读数仍属47，不能充48；完整note保持两谱峰和真实矩形面积不足。
-
-H21完整九件图d12518c5340d8cd02bebafe2cbaf33f28c9273e3按实际48和两真帽位姿续接，整个肩先用正支持热演化、中心真积分到帽轴及实际有限折帽构造，再在该真实非平面体的全六迹上求三Gram和曲率响应。不除水平端b，非线性有限步与共同XYZ/帽位姿联合，所有缺失端迹均报出。原物理峰、两构造网和51×63/七相独网/全相球/完整整像同体读取。固定800b，尚无合格族；原独立43的H20继续另记。
-
-### 2026-11-30 17:35:36 UTC｜R940C：整边通量与全盘三Gram
-
-[全盘双Dirichlet正文](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)新增整硬边通量：连续k_b=sup|F+J₀T|/|F−J₀T|<1，在正则Jordan边界给全自由盘单射及畸变K_b=(1+k_b)/(1−k_b)；真实正球面积密度界a_±给min(1,a_−/K_b)g≤Y*e≤max(1,a_+K_b)g。已从原论文和复函数绕数完整证明，非凸投影边亦可。原真实缝六迹条件照用。
-
-同一双Dirichlet变化δL给完整边界通量变化；离散刚度/鞋带恒等式直接给实际空间方向，但有限节点通量比不代表连续上界，有限能量上估不能作排除。C后继保持真C13及其运行末态，继续实际消除全部三Gram与原上肩曲率峰。
-
-### 2026-11-30 17:36:28 UTC｜R935：非平面完整纬圈的真实位置构造
-
-[真实高度、水平支撑和单个周长根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)以两个真正空间标量h,z构造非平面闭纬圈，单个水平常量严格单调根给G=D²；其余E=h_s²+W²+V²、F=DV和两支速率/整周角移/两端迹均保留。不是逐点挑根后就授整肩。
-
-对实际原形添加u(y)n并重定弧长，完整u_y/u_yy、真实位置变分及角原函数二阶量仅用六迹；整圈分部消去三阶。原XYZ在支撑角的Fourier矩的两径阶也给出无隐藏三导公式。正投影、正根导数/速度及端窗的条件明确，过渡段全部三Gram和两翼完整几何继续实测。直接供H20/H21真实末态的非平面空间构造，不另立诊断前置。
-
-### 2026-11-30 17:39:18 UTC｜R938：对径与两端真实方向
-
-[对径完整证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)沿p=π反射经线，真实未弯四片长度<.511+.952+.486+.005=1.954；固定下盘端初切−e_x、共同reach半径>.26094给U_−,x<.136。已刊大姿(.74t,0,−.62t)在终点使U_−,x>.51，故只解正径与两硬盘球，不能完成原g的整个肩。
-
-任意测试方向e的双端投影式e·(U−B)+r[f(e·T0)+f(e·T1)]≤L保留真实两端方向，f(z)=acos z−√(1−z²)，要求端比较区间不重叠。两径实长度足够时可同时用于所有旋转/平移选择。限定精确g；不能由C⁰近g推出旧材料经线仍为测地线。下一仍接十九真节点/原两数组与.98125，重新选择同时满足两径与全硬盘的姿态，再解宽肩全三Gram和完整几何。
-
-### 2026-11-30 17:39:47 UTC｜R940B：联合原实体和径向料实返
-
-[联合空间/径向料实际返回](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md) run46473206444/job142040303018自然成功但0新增，仍7空间3图，仅保原.37材料提案，没有选定新g/进入固定料续算。新481953109882ns；官档15404732005/1891012B/SHA b0a71d2b685161242880c0cd5b8127f43f05d9aee62d7d06ea34ae306e8cfdab。105×241/35186点旧g η.2572638551、候选g .2591386211，峰同在tube(3.75,4.2656049696)；真实D10.242862399、κτ.874833416、宏分离3.175628118、有限球−1.9911e−9。
-
-原trial已实读：8真试均降训练η却全失宏分离，前7也失内球余，第8宏3.0264/D10.296。未接受方向未存NPZ，不重跑原LS；新宽可展袖直接纳真实宏支撑/直径/内球导。C沿独立C13与其真后继继续。连续reach、三Gram精度与同g收敛均未完成。
-
-### 2026-11-30 17:44:45 UTC｜R938：两径筛姿、宽肩与邻时真空间联立
-
-完整七件真实科学源按图14401e6f4553e6cc5924c17569e6f3bbfbfe108c，直接恢复十九节点官档15403125923与原base408f763c…/node5838f87e…；原λ4初g、硬盘与静mark不变。新三轴刚姿态同时取两径实际端点/端切及全硬盘有限球，旧(.74,−.62)的全肩延拓已排。上端明确从初相硬盘刚移，下端取实际t；有限筛选不充连续必要充分条件，选择空集也落真费用及记录。
-
-空间输入为完整宽肩、原177方向及新增7个真实提升/角向场，原硬盘保持全部二jet，压缩角层只在指定解析/实际场的范围内使用。时间节点增加.94375/.98125，相邻两个节点连同其中点共同LSMR；三维guide只由真实两硬端曲率和原经线长作方向，不代真实壳。全部三Gram、曲率、两序曲盘球、上/下完整硬片、短弦/投影及整像同体读；末8个未参与时间和全部中点留出。新实际费用分项保存，未返回前无新增接受或合格闭族。
-
-### 2026-11-30 17:47:41 UTC｜R938：实际最短线的对径容差排除
-
-[对径正文新增近g末节](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)：原Q_y(1),b=(.74,0,−.62)、零内相下，即只假定原负径径向Gram相对误差≤1e−6，仍无满足reach的完整肩。实际最短线首次离完整下盘的所有出口分四段：左远投影损>.30，中段不变v给两弦>2.24，右终线J>.60；左近先排经过mark/折带的高成本，再以真实直线与两个互不相交端弧付>.148+.095。两硬端投影>1.722，故总长>1.954001，矛盾。
-
-不微分C⁰度量误差；真实数学端点和已登记Hermite端比较各有前提。本式也给其他姿态逐出口的可计算必要门，但此证明只排所示具体姿态，不冒一般全姿态排除。新实际两径多姿态和宽肩/邻时全壳源已推49cf5aa…，持续求解。
+每条结论实际终端push；非快进立刻pull --rebase再push至成功。至少每小时实际部分克隆/pull；每次pull的全部重试轮检查根/题README，变化只读差异立即执行，已读提交记HANDOFF。私QUEUE保持本会话进行中。H<10KB/open<30KB/md<100KB/topic<200MB。三个子代理均gpt-6.2-astra/ultra且无下级。达到全部标准前持续完成真实数学工作。
