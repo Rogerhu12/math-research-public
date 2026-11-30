@@ -135,3 +135,7 @@
 ### R937 任意登记的调和面积矩与空间方向
 
 [完整证明](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)给显式η界、两个conforming试场的能隙误差、含面积分母的双伴随及Cartesian梯度。[实际源](scripts/r937_normalized_harmonic_area_moments_and_two_spatial_adjoints.py)复用同一当前刚度；浮点矩未自动成为连续排除，新核未冒实际接受。
+
+### R938 两桥共同投影与实际有限锥
+
+[完整构造](results/R938-one-projection-from-the-hard-Enneper-disk-across-both-buffered-bridges-and-the-cone.md)采用同一高度相关径向投影连接盘、两桥、倾环和短锥。理想ruling已给严格界；实际有限FFT/Hermite有独立全胞程序，完整返回前保留该条件。外肩和全壳曲率、点对、三Gram及宏观仍开放。
