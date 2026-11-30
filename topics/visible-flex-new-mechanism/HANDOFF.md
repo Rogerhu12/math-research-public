@@ -44,7 +44,9 @@ R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-c
 
 [全仿射中带弦幂与切平面](results/R938-tangent-planes-and-chord-power-on-the-entire-affine-annulus.md)：精确C²平带在m、|W|≥1.60的切平面必须距整外硬圆≤1.000001；展开直母线的|X|²−r²为仿射，平分量用最大值原理。排前三返回法向及实际第三W/.57法向延成整带，不冒近Gram量化障碍，不排局部窗。
 
-后继 visible-r938-matched-inner-rings-and-admissible-witness-planes.yml 保同g、真69/旧702/最新702各自恢复；选择距外硬圆≤.975的新法向，[真实圆周Enneper短层](results/R938-a-circumference-matched-Enneper-layer-next-to-the-prescribed-opening.md)用r+r³=d给F=0/G=d²，E实际求解，完整六迹接两端并保留后续全部XYZ自由。两训练全壳/独立新短径网、旧峰、全时间两序球和实际D硬肩门继续；尚无新接受。另已证明[首外W的完整嵌入与两侧分别单位经线](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)：不同解析实体在真m达首W及返回法向，正面积窗三Gram精确；两个各自长度预算1.575/2.175由无改像的真实角剪切与弧长坐标补齐，整个E=1，D<4.10、未配准宏动>1.24>.3D。全壳F/G和reach≥.1D仍开，不与第三W数值实体混同。
+同g后继已将新法向和r+r³=d的真实Enneper短层用于全部六迹/完整XYZ变化；F=0、G=d²是初始短层身份，E和后续整个度量实际测量。
+
+R938 新短层/法向实返 [run46427213018](notes/2026-11-30-r938-the-matched-short-layer-and-a-changed-witness-plane-on-three-whole-shells.md)：8新工作/0三网全门、19工作网对/9独立、134236672172ns。官档15380554388/84401B/SHA c3347ca6…；末702 SHAce19a18c…。真选首W另一反射、n_z=.45、外硬圆平面距.95919445。独立D4.046347仍过10(S+c√2)硬肩门，η3.442977、κτ4.096474、全像.185648/联合.143652；原短径导峰移至s=.522241、−41.888，而(.913922,π2)的minλ=.010857为另一真实缺陷。继续实际全宽锥/自由源s*，不重测旧q冒新进步。另已证明[首外W的完整嵌入与两侧分别单位经线](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)：不同解析实体在真m达首W及返回法向，正面积窗三Gram精确；两个各自长度预算1.575/2.175由无改像的真实角剪切与弧长坐标补齐，整个E=1，D<4.10、未配准宏动>1.24>.3D。全壳F/G和reach≥.1D仍开，不与第三W数值实体混同。
 
 ## 全域工具与继续动作
 
