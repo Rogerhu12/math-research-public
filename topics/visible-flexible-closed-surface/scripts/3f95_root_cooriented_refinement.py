@@ -297,6 +297,7 @@ def run(o):
 
     if o.observe_dir:
         candidates=[('unchanged-background',np.zeros(b.shape))]
+        if o.current:candidates.append((sha(o.current),c.copy()))
         for path in sorted(o.observe_dir.glob('position-*.npz')):
             with np.load(path,allow_pickle=False) as z:
                 if (str(z['seed'])!=SEED or list(map(str,z['background']))!=BACKGROUNDS
