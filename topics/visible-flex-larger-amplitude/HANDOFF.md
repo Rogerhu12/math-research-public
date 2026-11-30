@@ -120,4 +120,4 @@ root于2026-11-30T16:29:54.535084+00:00在公共Actions临时partial sparse clon
 - **R1193新固定g。** 六相平衡波包加真纵流消旧mixed主项；整闭球reach≥.141/D0<1.365/held>.28/闭握>.2799/E3，连续全operator<.0036而本标号任固定g真下界>.0008。三完整finite源同刊，六jet来自同RK/Hermite位置、独立目标g非I0；尚未实算，不把解析管冒有限field证书。152全非握/可动F0正在完整接入。
 
 - **R1195/151准备。** 原150 cap03/04真trial目标降而几何升，完整2×2形算子Rayleigh最大与双signed当前nearest行给凸局部minimax；真可行dual及全model gap不代连续管。151完整源参/控制已准备，保原所有GN试步/预算后另试恢复方向，每步仍原全真实几何；尚无新run/PID/结果。
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull fd044905b313e6a5b51c55ea3f66a5af8b8750a7
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull ba57d22d089432fcb79ac8f00a5313d58287ab65
