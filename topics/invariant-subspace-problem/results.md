@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯原因式及普通单位／真实 D polar 的双重零、余单根和 c2/c3** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md)。原U/V误差完整，c3字面为Delta_pos²s²(s−2)(s+6)，c2由已付W回返；全余根分离由真实K4边支付，保2[w]+2[D]重数。P13未知方差头仍保，0数学执行。
+
 - **纯真实高阶原值／D 自极下的三个 P jet 与两个 H jet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md)。真实D polar至多三次，完整P15/P14同θ度≤10；P13/H10/H9保实际D尺度、全部未知头和epsilon0/epsilon_m误差。五个必要来源未替代完整27，0数学执行。
 
 - **纯普通付款／HB0、零均值整图的原梯度头 Lambda 与真实 B 切向** — [R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md](results/R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md)。三mean乘积保全部厚度；完整S3/2迹与真C节点经准确F、模5三重商单位和固定22列adj排整Lambda0；实际P/N一阶jets给tau(gB gBprime)=0。未刊错误尾保历史而不采用，完整HBx0仍未闭。

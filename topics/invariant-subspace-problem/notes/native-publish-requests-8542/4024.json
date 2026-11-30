@@ -1,0 +1,32 @@
+{
+  "number": 4024,
+  "message": "ISP 4024: pay the two true D polar heads with all original kernel errors",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-true-D-polar-units-4024-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-true-D-polar-units-4024-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4021/23全27及D高jet，4024真D c2/c3付；4022 HBx0 Λ/切向付；3971尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4021同θ全27、4023真D最高三P/两H后，[4024真实D极式两头普通付款](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md)给完整fD=Δpos⁴t²(W+Ht)+Δpos³U t(1−t)²+Δpos²V(1−t)³及Δpos²H=s²(s−2)(s+6)−ΔposU+V；c2保UV误差、c3字面等于Δpos²s²(s−2)(s+6)，二头真unit。原余单根rD=−W/H与0/1/∞及三个真实邻点均以原单位/真实K4边分离，零因子2[w]+2[D]+[rD]保重数。只付真c3，不付P13方差头或N未知一次头；四无δθ值/全27二次D尺度/P15≤960/y首一10诸纯稿根审待逐条推。HBx0 4013q/4014f/4022Λ与真B切向已成，真二jet新稿待审；其余x0/HB整图/无活动余根/外部H重根/双差七值/其它分拆继续，3971尾冻，普通ISP未完成。"
+    ]
+  ],
+  "indexEntry": "- **纯原因式及普通单位／真实 D polar 的双重零、余单根和 c2/c3** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md)。原U/V误差完整，c3字面为Delta_pos²s²(s−2)(s+6)，c2由已付W回返；全余根分离由真实K4边支付，保2[w]+2[D]重数。P13未知方差头仍保，0数学执行。",
+  "logLines": [
+    "4024纯稿cbf57f540bd5c882fd24b6898f39790485894bd5/6683B/220拆行/SHA256ca51bf0afb24c71f262062ed8c262df77128a662969b93e02ece87e4ff78dab9根全文静审，原帧barv5=−v(s)符号与齐次展开全核；0数学程序。",
+    "真实fD完整因式保U=QT(s,rho)、V=Q(s,rho)，不反t−1；Delta_pos²H=s²(s−2)(s+6)−Delta_pos U+V。c2保UV普通误差，c3的UV字面抵消为Delta_pos²s²(s−2)(s+6)。三E8评价常数/旧全W单位来源逐项核，非选根非泛域推断。",
+    "余rD=−W/H、rD−1及全部ti−rD均由原单位/三个真实K4边支付，完整齐次零因子2[w]+2[D]+[rD]保厚度。只新增真D两系数单位，不支付HD方差头或任一N未知头。",
+    "该纯增量接4023最高jet接口，完整27、三根排序、theta和尺度都保；后继已审四θ值/全27二次尺度/有限核心逐条推，一般分歧图及普通ISP仍未闭。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-polar-simple-residue-and-two-jet-head-units.md",
+      "blob": "cbf57f540bd5c882fd24b6898f39790485894bd5",
+      "sha256": "ca51bf0afb24c71f262062ed8c262df77128a662969b93e02ece87e4ff78dab9"
+    }
+  ]
+}
