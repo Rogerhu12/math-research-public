@@ -69,3 +69,7 @@
 ### 2026-11-30 09:51 UTC — 旧探针摘要预算维护
 
 核完整树后，普通删除两个119066B旧positive-weight生成摘要；保源/输入/证明及完整不可变历史、原false状态和SHA，详notes/2026-11-30-two-obsolete-positive-weight-summaries-history.md。未重算旧science。前一H/log的09:56误填时间已改为实际入口提交09:50/当前09:51。根/topic于469c10dfbc6a3195a64ac2f69fe36f3ac824b530无变。
+
+### 2026-11-30 09:52 UTC — 完整192真根双侧只读接收
+
+46387338490/1 两科学job141740871338/141740871753都success；新reader逐行核所有7×385×128 signed顶点packet、连续真物理根bracket/33正32负格、全部128列8band上下界及原384输出/288primitive/mean/正tent费用，独立重建两group；完整径向/∞仍待。此为原完整日志只读消费，非重跑旧目标；root已读全部receiver源/工作流，根/topic规则在6d779bb666e05784c61e28223752244a959d5736无差异。
