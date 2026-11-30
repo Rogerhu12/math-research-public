@@ -241,3 +241,5 @@
 - [R1112](R1112-an-exact-spatial-turn-budget-separates-intrinsic-reserve-from-angular-and-mixed-curvature-costs.md): 完整全空间Fermi/GC给精确(A²+B²)′=2D−2V−2M，真角分布V与混曲率M均非负；非分离内禀D并非免费幅度。真R=2球面Bishop参考V=D全部消耗，给固定gnomonic ellipse/全圈嵌入带及D≥128π²/84375的实际解析下界。初球面mouth A=∮kg，须另付真实完整SO3/平移/两jet回归；必要预算非闭帽存在或1e−6障碍。
 
 - [R1117](R1117-a-symmetric-nonlinear-Cauchy-system-solves-the-entire-first-negative-protector-through-its-second-parabolic-circle.md): 真实对称双曲系统以原不除零变量付入口W/u有限jets和差能量，过第一完整>.64负K肩及第二简单抛物圈；末−W/[2(u*−u)]耗散和1/a正跟踪均明证。小相同一闭体上三Gram全该分量、两真cup、后肩全guu/gsu/面积同付，控制移至第二ramp。全相仅固定正宽精确入口及真实整体面积比较/管>.2225，不把不同字段拼成宏相整肩解。
+
+- [R1118](R1118-fixed-world-radius-and-two-marked-gram-rows-preserve-the-complete-spherical-ring.md): 任意真空间环在固定世界球半径、精确角速及径向独立混行时，去真实material漂移后整个球曲率逐标号径向不变；非大圆弧锁整环，大圆边逼全大圆，毋需假定角圈平面。Run134有限真g双硬端给剩余径行界；全三行C0加reach与半径逼近的C1,1有限分支仅给定性正gap，未量化1e−6。不同R1116圆锥输入不套此特定边界。
