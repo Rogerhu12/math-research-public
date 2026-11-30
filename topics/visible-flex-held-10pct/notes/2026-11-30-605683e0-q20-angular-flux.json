@@ -1,0 +1,627 @@
+{
+  "source_artifact": 15355836649,
+  "scope": "Original full-depth .06375 field; sampled subwindow only. Compact 81-coefficient C2 Galerkin defect reduction and actual four-side boundary flux of the unblended pointwise angular patch.",
+  "boundary_flux": {
+    "defect": "det_g(Hess_g u)-K*(1-|grad_g u|^2), integrated against r sqrt(E) dr dtheta. The identity uses all four oriented edge contributions; a correction fixing all C2 boundary jets fixes their sum.",
+    "quadrature_checks": {
+      "3": {
+        "original": {
+          "area": 3.5000755714652152e-06,
+          "integral_R": 9.207543490756848e-12,
+          "mean_R": 2.6306699106220584e-06,
+          "Bochner_volume": 5.3290014886583243e-11,
+          "flux": {
+            "radial_low": -1.370555838932982e-09,
+            "radial_high": 1.3507793322704618e-09,
+            "angular_low": 9.115045593063589e-10,
+            "angular_high": -9.798929954353251e-10
+          },
+          "signed_identity_discrepancy": -8.313165156157928e-23,
+          "slopes_squared_max": 6.379042492323704e-07
+        },
+        "angular_unblended": {
+          "area": 3.5000755714652152e-06,
+          "integral_R": -2.782469498917375e-16,
+          "mean_R": -7.949741204452243e-11,
+          "Bochner_volume": 5.329001488560411e-11,
+          "flux": {
+            "radial_low": -1.4648218055626747e-09,
+            "radial_high": 1.5055525133587553e-09,
+            "angular_low": 9.115115059339241e-10,
+            "angular_high": -1.0588227999890022e-09
+          },
+          "signed_identity_discrepancy": -3.055294990041177e-21,
+          "slopes_squared_max": 6.383865440307875e-07
+        },
+        "flux_change": {
+          "radial_low": -9.426596662969267e-11,
+          "radial_high": 1.547731810882936e-10,
+          "angular_low": 6.946627565247988e-15,
+          "angular_high": -7.892980455367704e-11
+        }
+      },
+      "5": {
+        "original": {
+          "area": 3.500075571465216e-06,
+          "integral_R": 9.207543490835993e-12,
+          "mean_R": 2.63066991064467e-06,
+          "Bochner_volume": 5.3290014886583224e-11,
+          "flux": {
+            "radial_low": -1.3705558389329818e-09,
+            "radial_high": 1.3507793322704618e-09,
+            "angular_low": 9.115045593063506e-10,
+            "angular_high": -9.798929954353247e-10
+          },
+          "signed_identity_discrepancy": -1.4217166778255163e-25,
+          "slopes_squared_max": 6.379162614307015e-07
+        },
+        "angular_unblended": {
+          "area": 3.500075571465216e-06,
+          "integral_R": -2.7824388187870375e-16,
+          "mean_R": -7.949653548829637e-11,
+          "Bochner_volume": 5.329001488560408e-11,
+          "flux": {
+            "radial_low": -1.464821805562666e-09,
+            "radial_high": 1.5055525133587717e-09,
+            "angular_low": 9.115115059339232e-10,
+            "angular_high": -1.0588227999890011e-09
+          },
+          "signed_identity_discrepancy": 1.809457589959748e-25,
+          "slopes_squared_max": 6.384000336572827e-07
+        },
+        "flux_change": {
+          "radial_low": -9.42659666296842e-11,
+          "radial_high": 1.5477318108830993e-10,
+          "angular_low": 6.946627572589216e-15,
+          "angular_high": -7.892980455367641e-11
+        }
+      }
+    }
+  },
+  "fit": {
+    "degree": 8,
+    "source_sha256": "f9b29159a8e878476394488365ee6e8888337e3560aaf7cca40214f45a6666b3",
+    "correction_sha256": "8dccf4487619ed1a3a2ee372220debfec0261596f66c3d21971065159513dd70",
+    "iterations": [
+      {
+        "iteration": 0,
+        "working_points": 883,
+        "objective": 0.12680921191046135,
+        "accepted": false,
+        "inner": 2.6555518147090935
+      },
+      {
+        "iteration": 1,
+        "working_points": 923,
+        "objective": 0.19793907682142198,
+        "accepted": false,
+        "inner": 2.6555518147090935
+      },
+      {
+        "iteration": 2,
+        "working_points": 963,
+        "objective": 0.2870115686783654,
+        "accepted": true,
+        "inner": 2.581332824948892
+      },
+      {
+        "iteration": 3,
+        "working_points": 1003,
+        "objective": 0.3222153840682278,
+        "accepted": true,
+        "inner": 2.510398228345762
+      },
+      {
+        "iteration": 4,
+        "working_points": 1043,
+        "objective": 0.32910318507103575,
+        "accepted": false,
+        "inner": 2.510398228345762
+      },
+      {
+        "iteration": 5,
+        "working_points": 1083,
+        "objective": 0.9306316640006824,
+        "accepted": false,
+        "inner": 2.510398228345762
+      },
+      {
+        "iteration": 6,
+        "working_points": 1123,
+        "objective": 0.9788279393271101,
+        "accepted": true,
+        "inner": 2.451381486154108
+      },
+      {
+        "iteration": 7,
+        "working_points": 1163,
+        "objective": 0.9894308764600901,
+        "accepted": false,
+        "inner": 2.451381486154108
+      },
+      {
+        "iteration": 8,
+        "working_points": 1203,
+        "objective": 1.1111201405694828,
+        "accepted": false,
+        "inner": 2.451381486154108
+      },
+      {
+        "iteration": 9,
+        "working_points": 1243,
+        "objective": 1.2314841902954279,
+        "accepted": false,
+        "inner": 2.451381486154108
+      },
+      {
+        "iteration": 10,
+        "working_points": 1283,
+        "objective": 1.3531313258591866,
+        "accepted": true,
+        "inner": 2.4091214199032063
+      },
+      {
+        "iteration": 11,
+        "working_points": 1323,
+        "objective": 1.3572263133795337,
+        "accepted": false,
+        "inner": 2.4091214199032063
+      },
+      {
+        "iteration": 12,
+        "working_points": 1363,
+        "objective": 1.3742938856607552,
+        "accepted": true,
+        "inner": 2.3510286234322684
+      },
+      {
+        "iteration": 13,
+        "working_points": 1403,
+        "objective": 1.3739032685436185,
+        "accepted": true,
+        "inner": 2.296738872824054
+      },
+      {
+        "iteration": 14,
+        "working_points": 1443,
+        "objective": 1.380574581114063,
+        "accepted": false,
+        "inner": 2.296738872824054
+      },
+      {
+        "iteration": 15,
+        "working_points": 1483,
+        "objective": 1.3811228374944906,
+        "accepted": false,
+        "inner": 2.296738872824054
+      },
+      {
+        "iteration": 16,
+        "working_points": 1523,
+        "objective": 1.381861293430455,
+        "accepted": false,
+        "inner": 2.296738872824054
+      },
+      {
+        "iteration": 17,
+        "working_points": 1563,
+        "objective": 1.3930651126402713,
+        "accepted": false,
+        "inner": 2.296738872824054
+      },
+      {
+        "iteration": 18,
+        "working_points": 1603,
+        "objective": 1.3933520421151777,
+        "accepted": false,
+        "inner": 2.296738872824054
+      },
+      {
+        "iteration": 19,
+        "working_points": 1643,
+        "objective": 1.4354071310913303,
+        "accepted": true,
+        "inner": 2.109988741835159
+      },
+      {
+        "iteration": 20,
+        "working_points": 1683,
+        "objective": 1.4416979737210025,
+        "accepted": true,
+        "inner": 2.0751058191168807
+      },
+      {
+        "iteration": 21,
+        "working_points": 1723,
+        "objective": 1.442414133656003,
+        "accepted": true,
+        "inner": 2.0422520209988826
+      },
+      {
+        "iteration": 22,
+        "working_points": 1763,
+        "objective": 1.448377302999822,
+        "accepted": false,
+        "inner": 2.0422520209988826
+      },
+      {
+        "iteration": 23,
+        "working_points": 1803,
+        "objective": 1.450949179030678,
+        "accepted": false,
+        "inner": 2.0422520209988826
+      },
+      {
+        "iteration": 24,
+        "working_points": 1843,
+        "objective": 1.4603310434301775,
+        "accepted": true,
+        "inner": 2.0274099252394953
+      },
+      {
+        "iteration": 25,
+        "working_points": 1883,
+        "objective": 1.4600893983747745,
+        "accepted": false,
+        "inner": 2.0274099252394953
+      },
+      {
+        "iteration": 26,
+        "working_points": 1923,
+        "objective": 1.483669171476973,
+        "accepted": false,
+        "inner": 2.0274099252394953
+      },
+      {
+        "iteration": 27,
+        "working_points": 1963,
+        "objective": 1.4855389377082284,
+        "accepted": true,
+        "inner": 1.9935491199093696
+      },
+      {
+        "iteration": 28,
+        "working_points": 2003,
+        "objective": 1.4986302216826488,
+        "accepted": true,
+        "inner": 1.9626109708453066
+      },
+      {
+        "iteration": 29,
+        "working_points": 2043,
+        "objective": 1.4982236640615565,
+        "accepted": true,
+        "inner": 1.9335851333986647
+      },
+      {
+        "iteration": 30,
+        "working_points": 2083,
+        "objective": 1.5021656114684367,
+        "accepted": true,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 31,
+        "working_points": 2123,
+        "objective": 1.504480778343373,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 32,
+        "working_points": 2163,
+        "objective": 1.5047445644293491,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 33,
+        "working_points": 2203,
+        "objective": 1.5066348036463653,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 34,
+        "working_points": 2243,
+        "objective": 1.5070111961128347,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 35,
+        "working_points": 2283,
+        "objective": 1.519829540588184,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 36,
+        "working_points": 2323,
+        "objective": 1.52101105035023,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 37,
+        "working_points": 2363,
+        "objective": 1.523636708661205,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 38,
+        "working_points": 2403,
+        "objective": 1.5236666790357898,
+        "accepted": false,
+        "inner": 1.920103846377338
+      },
+      {
+        "iteration": 39,
+        "working_points": 2427,
+        "objective": 1.5248019408501676,
+        "accepted": true,
+        "inner": 1.7227279689302304
+      },
+      {
+        "iteration": 40,
+        "working_points": 2467,
+        "objective": 1.5235138394759073,
+        "accepted": true,
+        "inner": 1.6231632849944133
+      },
+      {
+        "iteration": 41,
+        "working_points": 2507,
+        "objective": 1.5228556873780656,
+        "accepted": true,
+        "inner": 1.610625871970424
+      },
+      {
+        "iteration": 42,
+        "working_points": 2547,
+        "objective": 1.5231881074251197,
+        "accepted": true,
+        "inner": 1.5669257776639163
+      },
+      {
+        "iteration": 43,
+        "working_points": 2570,
+        "objective": 1.5229052679261335,
+        "accepted": true,
+        "inner": 1.5449188128055296
+      },
+      {
+        "iteration": 44,
+        "working_points": 2610,
+        "objective": 1.5227813685487144,
+        "accepted": true,
+        "inner": 1.53938445676246
+      },
+      {
+        "iteration": 45,
+        "working_points": 2640,
+        "objective": 1.5226547031675608,
+        "accepted": true,
+        "inner": 1.5310185927339675
+      },
+      {
+        "iteration": 46,
+        "working_points": 2662,
+        "objective": 1.5224402659987433,
+        "accepted": true,
+        "inner": 1.5267287056283025
+      },
+      {
+        "iteration": 47,
+        "working_points": 2669,
+        "objective": 1.5222932821882469,
+        "accepted": true,
+        "inner": 1.5245108738615638
+      },
+      {
+        "iteration": 48,
+        "working_points": 2687,
+        "objective": 1.522230213000215,
+        "accepted": true,
+        "inner": 1.5239407315144726
+      },
+      {
+        "iteration": 49,
+        "working_points": 2688,
+        "objective": 1.5222188462891675,
+        "accepted": true,
+        "inner": 1.5222225794067172
+      },
+      {
+        "iteration": 50,
+        "working_points": 2691,
+        "objective": 1.5221645698253665,
+        "accepted": true,
+        "inner": 1.5221937316402978
+      },
+      {
+        "iteration": 51,
+        "working_points": 2691,
+        "objective": 1.5221440852501318,
+        "accepted": true,
+        "inner": 1.5221442174449697
+      },
+      {
+        "iteration": 52,
+        "working_points": 2691,
+        "objective": 1.522106090669538,
+        "accepted": true,
+        "inner": 1.52210620203819
+      },
+      {
+        "iteration": 53,
+        "working_points": 2693,
+        "objective": 1.5220693526597426,
+        "accepted": true,
+        "inner": 1.522069440759356
+      },
+      {
+        "iteration": 54,
+        "working_points": 2693,
+        "objective": 1.5220336410507103,
+        "accepted": true,
+        "inner": 1.5220336442045952
+      },
+      {
+        "iteration": 55,
+        "working_points": 2693,
+        "objective": 1.5219987291406674,
+        "accepted": true,
+        "inner": 1.5219988081924665
+      },
+      {
+        "iteration": 56,
+        "working_points": 2695,
+        "objective": 1.521964212613013,
+        "accepted": true,
+        "inner": 1.5219815121950087
+      },
+      {
+        "iteration": 57,
+        "working_points": 2695,
+        "objective": 1.5219474611672803,
+        "accepted": true,
+        "inner": 1.521947465026347
+      },
+      {
+        "iteration": 58,
+        "working_points": 2695,
+        "objective": 1.5219143009768512,
+        "accepted": true,
+        "inner": 1.5219143001649327
+      },
+      {
+        "iteration": 59,
+        "working_points": 2695,
+        "objective": 1.5218822503211982,
+        "accepted": true,
+        "inner": 1.5218822548268085
+      }
+    ],
+    "returns": [
+      {
+        "grid": [
+          49,
+          257
+        ],
+        "old_all": 4.399633487832271e-06,
+        "new_all": 4.399633549307738e-06,
+        "old_core": 2.65552315861185e-06,
+        "new_core": 1.519967205438835e-06,
+        "geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007817560286266272
+        },
+        "original_geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.0077804715754110545
+        }
+      },
+      {
+        "grid": [
+          97,
+          513
+        ],
+        "old_all": 4.399633487832271e-06,
+        "new_all": 4.399633549307738e-06,
+        "old_core": 2.6555518147090936e-06,
+        "new_core": 1.519967205438835e-06,
+        "geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007817560286266272
+        },
+        "original_geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.0077804715754110545
+        }
+      },
+      {
+        "grid": [
+          193,
+          1025
+        ],
+        "old_all": 4.399633487832271e-06,
+        "new_all": 4.399633549307738e-06,
+        "old_core": 2.6555518147090936e-06,
+        "new_core": 1.5218822548268085e-06,
+        "geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007844857777229106
+        },
+        "original_geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007805741033923508
+        }
+      }
+    ]
+  },
+  "independent": {
+    "degree": 8,
+    "independent_line_factor": 0.475,
+    "source_sha256": "f9b29159a8e878476394488365ee6e8888337e3560aaf7cca40214f45a6666b3",
+    "correction_sha256": "9d4e3b003a9dc20e5f1d3047f94696c4796ad8b2cc8acc227753126147da2bb8",
+    "iterations": [],
+    "returns": [
+      {
+        "grid": [
+          241,
+          1281
+        ],
+        "old_all": 4.399633487832271e-06,
+        "new_all": 4.399633487832271e-06,
+        "old_core": 2.6555507686943758e-06,
+        "new_core": 2.0969444235635963e-06,
+        "geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007808297244459881
+        },
+        "original_geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.0078071642119375406
+        }
+      },
+      {
+        "grid": [
+          257,
+          1537
+        ],
+        "old_all": 4.399633487832271e-06,
+        "new_all": 4.399633487832271e-06,
+        "old_core": 2.6555518147090936e-06,
+        "new_core": 2.1066379012775316e-06,
+        "geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007807533314917663
+        },
+        "original_geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007806501977342799
+        }
+      },
+      {
+        "grid": [
+          289,
+          1665
+        ],
+        "old_all": 4.424862743917907e-06,
+        "new_all": 4.424862743917907e-06,
+        "old_core": 2.6555516982377477e-06,
+        "new_core": 2.1046870916379503e-06,
+        "geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007807849338714398
+        },
+        "original_geometry": {
+          "metric": 2.726127537766968e-10,
+          "curvature": 0.007806616168988539
+        }
+      }
+    ]
+  }
+}

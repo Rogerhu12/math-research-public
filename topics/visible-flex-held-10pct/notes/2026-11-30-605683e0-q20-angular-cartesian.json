@@ -1,0 +1,339 @@
+{
+  "scope": "Original full-domain q20 accepted finite tail at 0.06375, small local rectangular chart only. The C2 compact Cartesian difference vanishes with all second jets at its four supported edges. The pointwise transition Darboux maximum increases and the old 1152-stage shooting solve has not been repeated with this Cartesian difference.",
+  "source_artifact": 15355836649,
+  "source_sha256": "2a28cb5299c4e237f519ce28578efb36ca94dd3938641a3e8af6065fbe578241",
+  "switched_angular_subpatch": {
+    "complete_cartesian_sha256": "f9b29159a8e878476394488365ee6e8888337e3560aaf7cca40214f45a6666b3",
+    "shape": [
+      3,
+      49,
+      257
+    ],
+    "alignment": "One common base point and horizontal angle at the center radius and starting angular time.",
+    "original_angular_holonomy": 2.220446049250313e-16,
+    "original_mean_planar_tangent": 2.6168207644729584e-17,
+    "canonical_384_to_768_position": 2.779024842816778e-16,
+    "canonical_768_to_1536_position": 2.787728152484798e-16,
+    "phase_cross_partial_defect_inner": 8.10602894114651e-08,
+    "original_384_to_768_heldout_six_jet": {
+      "X": 2.779024842816778e-16,
+      "Xr": 1.9515299372806206e-11,
+      "Xt": 7.413739083846967e-12,
+      "Xrr": 2.122005469585019e-06,
+      "Xrt": 4.1807573553508017e-07,
+      "Xtt": 2.5588029427492116e-07
+    },
+    "edges": {
+      "theta_start": {
+        "cartesian_six_jet_euclidean_gaps": {
+          "X": 6.566520636208713e-12,
+          "Xr": 1.6643412132373837e-08,
+          "Xt": 2.600153968213294e-11,
+          "Xrr": 0.000721933098714719,
+          "Xrt": 9.831486417728281e-06,
+          "Xtt": 2.662731246879036e-05
+        },
+        "original_actual_metric": 1.617104417560083e-10,
+        "new_actual_metric": 4.0915450499817813e-11
+      },
+      "theta_end": {
+        "cartesian_six_jet_euclidean_gaps": {
+          "X": 1.9986384618193182e-10,
+          "Xr": 4.1723354074438924e-07,
+          "Xt": 9.860757715172445e-08,
+          "Xrr": 0.0013575849047539742,
+          "Xrt": 0.00010567950063423107,
+          "Xtt": 2.5732301183060703e-05
+        },
+        "original_actual_metric": 1.3358563659128487e-10,
+        "new_actual_metric": 7.017650159901308e-10
+      },
+      "radius_low": {
+        "cartesian_six_jet_euclidean_gaps": {
+          "X": 4.7896902448292535e-11,
+          "Xr": 3.03659124414497e-07,
+          "Xt": 2.8216796880233345e-08,
+          "Xrr": 0.0005525336607567585,
+          "Xrt": 8.295425372745462e-05,
+          "Xtt": 7.745693688936906e-06
+        },
+        "original_actual_metric": 2.1376007802724294e-10,
+        "new_actual_metric": 5.588614494865755e-10
+      },
+      "radius_high": {
+        "cartesian_six_jet_euclidean_gaps": {
+          "X": 1.036398058966994e-10,
+          "Xr": 4.1723354074438924e-07,
+          "Xt": 4.932534460982693e-08,
+          "Xrr": 0.001092328754113959,
+          "Xrt": 0.00011555484625582537,
+          "Xtt": 1.3219219132255705e-05
+        },
+        "original_actual_metric": 2.928849488500409e-10,
+        "new_actual_metric": 7.017650159901308e-10
+      },
+      "heldout": {
+        "cartesian_six_jet_euclidean_gaps": {
+          "X": 1.6736920142876944e-10,
+          "Xr": 2.9561896920979354e-08,
+          "Xt": 8.489458775645219e-08,
+          "Xrr": 7.048118982646892e-05,
+          "Xrt": 1.0358374851337771e-05,
+          "Xtt": 2.235717205360519e-05
+        },
+        "original_actual_metric": 1.3012104055396693e-10,
+        "new_actual_metric": 7.631939090241112e-12
+      },
+      "heldout_theta_end": {
+        "cartesian_six_jet_euclidean_gaps": {
+          "X": 1.6736920142876944e-10,
+          "Xr": 2.9561896920979354e-08,
+          "Xt": 8.489458775645219e-08,
+          "Xrr": 7.048118982646892e-05,
+          "Xrt": 1.0358374851337771e-05,
+          "Xtt": 2.235717205360519e-05
+        },
+        "original_actual_metric": 1.1561211352686336e-10,
+        "new_actual_metric": 6.316880384193906e-12
+      }
+    }
+  },
+  "blended_cartesian_subpatch": {
+    "candidate": "Compact C2 Cartesian correction supported inside the physical .06375 tail window, multiplied by independent quintic endpoint factors in both variables. Native source outside the support is kept by formula.",
+    "input_sha256": "f9b29159a8e878476394488365ee6e8888337e3560aaf7cca40214f45a6666b3",
+    "complete_blended_sha256": "3559043e64ffba63413d992c6d4e17eab3c60255bc298dbecb039816aad594fd",
+    "returns": [
+      {
+        "grid": [
+          49,
+          257
+        ],
+        "all_six_native_array_edge_differences_zero": true,
+        "maximum_Cartesian_correction_by_order": [
+          7.633557720768756e-11,
+          1.1902506016840667e-07,
+          1.2960529775855132e-07,
+          0.0009685176522547189,
+          0.00020255961773702803,
+          0.0003811986173791101
+        ],
+        "regions": {
+          "entire": {
+            "original": {
+              "metric": 2.726127537766968e-10,
+              "curvature": 0.0077804715754110545,
+              "abs_unprojected": 4.399633487832271e-06,
+              "signed_unprojected": [
+                1.6430339742353576e-06,
+                4.399633487832271e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 2.726127537766968e-10,
+              "curvature": 0.008088662863288958,
+              "abs_unprojected": 4.998842107868353e-05,
+              "signed_unprojected": [
+                -4.685586827428607e-05,
+                4.998842107868353e-05
+              ]
+            }
+          },
+          "retained": {
+            "original": {
+              "metric": 1.324167113715948e-10,
+              "curvature": 0.007533452118658774,
+              "abs_unprojected": 2.65552315861185e-06,
+              "signed_unprojected": [
+                2.530574145270129e-06,
+                2.65552315861185e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 6.103482953130097e-12,
+              "curvature": 0.007530747707278777,
+              "abs_unprojected": 1.022254944903074e-09,
+              "signed_unprojected": [
+                -1.022254944903074e-09,
+                1.0167704908913584e-09
+              ]
+            }
+          },
+          "transition": {
+            "original": {
+              "metric": 1.451534348961982e-10,
+              "curvature": 0.00777398744752733,
+              "abs_unprojected": 4.2471043061056645e-06,
+              "signed_unprojected": [
+                1.8932014636384183e-06,
+                4.2471043061056645e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 2.1278678827020866e-10,
+              "curvature": 0.008088662863288958,
+              "abs_unprojected": 4.998842107868353e-05,
+              "signed_unprojected": [
+                -4.685586827428607e-05,
+                4.998842107868353e-05
+              ]
+            }
+          }
+        }
+      },
+      {
+        "grid": [
+          97,
+          513
+        ],
+        "all_six_native_array_edge_differences_zero": true,
+        "maximum_Cartesian_correction_by_order": [
+          7.64666641337609e-11,
+          1.1931309584933873e-07,
+          1.2960529775855132e-07,
+          0.0010183052774362222,
+          0.00020260589185705326,
+          0.0003811986173791101
+        ],
+        "regions": {
+          "entire": {
+            "original": {
+              "metric": 2.726127537766968e-10,
+              "curvature": 0.0077804715754110545,
+              "abs_unprojected": 4.399633487832271e-06,
+              "signed_unprojected": [
+                1.6430339742353576e-06,
+                4.399633487832271e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 2.726127537766968e-10,
+              "curvature": 0.008088662863288958,
+              "abs_unprojected": 5.027419505951417e-05,
+              "signed_unprojected": [
+                -4.685586827428607e-05,
+                5.027419505951417e-05
+              ]
+            }
+          },
+          "retained": {
+            "original": {
+              "metric": 1.4258159926889676e-10,
+              "curvature": 0.007533452118658774,
+              "abs_unprojected": 2.6555518147090936e-06,
+              "signed_unprojected": [
+                2.530574145270129e-06,
+                2.6555518147090936e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 8.74309815385508e-12,
+              "curvature": 0.007530747707278777,
+              "abs_unprojected": 1.026512082388481e-09,
+              "signed_unprojected": [
+                -1.026512082388481e-09,
+                1.0167704908913584e-09
+              ]
+            }
+          },
+          "transition": {
+            "original": {
+              "metric": 1.6498613571283064e-10,
+              "curvature": 0.007775087480224161,
+              "abs_unprojected": 4.250026223573614e-06,
+              "signed_unprojected": [
+                1.8881915620439344e-06,
+                4.250026223573614e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 2.310917476212196e-10,
+              "curvature": 0.008088662863288958,
+              "abs_unprojected": 5.027419505951417e-05,
+              "signed_unprojected": [
+                -4.685586827428607e-05,
+                5.027419505951417e-05
+              ]
+            }
+          }
+        }
+      },
+      {
+        "grid": [
+          193,
+          1025
+        ],
+        "all_six_native_array_edge_differences_zero": true,
+        "maximum_Cartesian_correction_by_order": [
+          7.647310474337194e-11,
+          1.1931309584933873e-07,
+          1.2991567503810285e-07,
+          0.0010540507301564294,
+          0.00020315712856823433,
+          0.0003811986173791101
+        ],
+        "regions": {
+          "entire": {
+            "original": {
+              "metric": 2.726127537766968e-10,
+              "curvature": 0.007805741033923508,
+              "abs_unprojected": 4.399633487832271e-06,
+              "signed_unprojected": [
+                1.5057290616330111e-06,
+                4.399633487832271e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 2.726127537766968e-10,
+              "curvature": 0.008088662863288958,
+              "abs_unprojected": 5.0318908821568113e-05,
+              "signed_unprojected": [
+                -4.7135905654468454e-05,
+                5.0318908821568113e-05
+              ]
+            }
+          },
+          "retained": {
+            "original": {
+              "metric": 1.431217368130673e-10,
+              "curvature": 0.007533668814720012,
+              "abs_unprojected": 2.6555518147090936e-06,
+              "signed_unprojected": [
+                2.530574145270129e-06,
+                2.6555518147090936e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 8.964115602426778e-12,
+              "curvature": 0.007530849649543654,
+              "abs_unprojected": 1.0283145818077952e-09,
+              "signed_unprojected": [
+                -1.0283145818077952e-09,
+                1.017692603373107e-09
+              ]
+            }
+          },
+          "transition": {
+            "original": {
+              "metric": 1.6526487409970203e-10,
+              "curvature": 0.007800346423644435,
+              "abs_unprojected": 4.292182496659449e-06,
+              "signed_unprojected": [
+                1.7777476164760845e-06,
+                4.292182496659449e-06
+              ]
+            },
+            "switched_blend": {
+              "metric": 2.3175248100604083e-10,
+              "curvature": 0.008088662863288958,
+              "abs_unprojected": 5.0318908821568113e-05,
+              "signed_unprojected": [
+                -4.7135905654468454e-05,
+                5.0318908821568113e-05
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}
