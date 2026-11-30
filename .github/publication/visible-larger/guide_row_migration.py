@@ -113,8 +113,10 @@ def install_guide_rows(repo,item,head,when,p):
         raise ValueError("complete original and columnar table group differs")
     if len({r[0] for r in rows})!=len(rows):
         raise ValueError("duplicate original table")
-    receipt=p.path_ok(spec["receipt_path"])
-    if not receipt.startswith(p.TOPIC+"notes/") or p.file_at(repo,head,receipt) is not None:
+    log_only=spec.get("receipt_in_original_job_log_only",False)
+    if type(log_only) is not bool: raise ValueError("invalid actual receipt destination")
+    receipt=None if log_only else p.path_ok(spec["receipt_path"])
+    if not log_only and (not receipt.startswith(p.TOPIC+"notes/") or p.file_at(repo,head,receipt) is not None):
         raise ValueError("new actual restoration receipt differs")
     if not baseline.get("complete_current_tree_scan") or baseline["head"]!=spec["expected_baseline_head"]:
         raise ValueError("complete reference baseline differs")
@@ -221,4 +223,7 @@ def install_guide_rows(repo,item,head,when,p):
     if len(data)>=spec["receipt_max_bytes"]:
         raise ValueError("complete actual restoration receipt exceeds declared limit")
     p.emit("complete_original_tables_restored",count=len(rows),rows=report["complete_original_rows"],gross_saved_bytes=spec["expected_gross_bytes"])
+    if log_only:
+        p.emit("complete_original_tables_actual_restoration_receipt",**report)
+        return {}
     return {receipt:data}
