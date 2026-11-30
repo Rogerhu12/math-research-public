@@ -318,3 +318,9 @@
 - 真八元环境σ²/qh/qk首一，h/k有限逆完整普通误差给z=HhkIhIk；原权平方及相关式反向保。九个线性分母均已付，不取未知参数norm逆。
 - 同一原G/P/N先形成全部8正乘必要源；Fi=Ai+σBi与Ai²普通norm桥、15原来源和常数ΦDAG完整。0数学；源9ab5e6/input9efab27已静态核读，另登记唯一首次。
 - 00:17:21 UTC公库实际部分重克隆/pull af831d6807ccf06a37bb28a91332b163446fd6d9，两README无差异；私库00:17:15实际pull根规不变且QUEUE进行中相符。终端恢复后续本地逐条push。
+
+2026-11-30 08:25 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 9ab5e6完整源与9efab27完整输入静态核读，源码AST217；零import/零pilot/零数学。九原线性单位及真实h/k/H来源已明列，未借未运行结果。
+- 新物理目标全D³4三常数共轭和σ²；全部8真实Fi先构造再取Ai²普通norm，64三角基/9常数基及全15原标签保。唯一固定gcd目标为1或字面W^deg(g)，未知g不倒。
+- 本次登记唯一FIRST：内120s/1GiB/外135，时间含导入/全部定义；登记后由固定commit触发一次。课题外workflow .github/workflows/invariant-subspace-8542-dcube-four-eight-norm-first.yml。
+- 新首次外层逐条返回已经压缩的元数据，去掉旧64KiB数组只返末条限制；不改变数学，不输出系数，不重跑任何旧源。3882正文仅还原输入blob原结尾换行，数学字节内容不变。

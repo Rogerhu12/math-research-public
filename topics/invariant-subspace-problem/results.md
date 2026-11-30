@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **唯一首次登记／D³4 全 K/σ² 八个真实原 norm** — [2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md)：源9ab5e6c9/25738B/SHA504ebfb1，输入9efab279/11000B/SHA090ead4a；root全文核读及AST217，登记前数学0。全部三共轭、双重厚度、8实际源、15原标签/64+9基回乘、唯一字面旧支持幂目标；120s/1GiB/135。实际结果待本唯一run，尚不宣布排空。
+
 - **纯证明／D³4 全常数域与平方零厚度的真八元原 norm 模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-eight-original-norm-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-eight-original-norm-model.md)：a771c643，8873B/SHA36cfe83a。既成h/k/H付款普通推出2t±θ单位，以σ/h/k三角首一关系及完整有限逆恢复z；全部三个常数共轭与σ²厚度保。八必要正乘源的Ai²由Fi(Ai−σBi)+Bi²σ²原返回，全部15原来源及常数Φ有限DAG明确。0数学，整个D³4未宣布排空。
 
 - **纯原jets／唯一2+2奇异直线的两个N截点与simple-R精确接触** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-singular-line-and-original-simple-polar-root-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-singular-line-and-original-simple-polar-root-jets.md)：blobada06944bb7a2441c3ae2fbffdcc92caebb0b14b，10523B/SHA806d892d，0数学。完整N=2μ(λ+tμ)，pt真H一次头2给双向局部式；实际P二/三阶系数显示普通返回ξ1/υ1单位与曲率J2，精确两branch CRT接触(2,1)/(1,2)。p只保方向理想unit，重根/基点/非直线点与整体空性均未外推。
