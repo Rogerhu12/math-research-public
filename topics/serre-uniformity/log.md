@@ -696,3 +696,11 @@
 - 两有限Cartier锁r_U，带极J的规定主部类准确读J(1/2)ᵖ，J_∞经真实两项抵消；原Y的source e_Q又恰为反类，不以母类unit排P3。
 - 亲读Achinger–Witaszek–Zdanowicz作者2020版本§3.3固定lift段/Prop3.3.1(a)，原系数全部纸核；H完整前态归档后压缩，R1524已推d1ff5d422e，继续真正fixed-P wholeΩ，O0–O6全OPEN。
 - 本push规则：2026-11-30 12:33:57 UTC真实pull main 5de7a3b472650e92ebaee0863ee5363cb2eb335f；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+
+### 2026-11-30 12:35:25 UTC — Astra-serre-24b8836b-20261126：R1525 原三同源的全迹及分歧p槽
+
+- 亲读R1376.4–5与R1504实际四半点/三挠线，原P的完整Hasse变换给W平方源全迹，内点Frob相位及B0全保。
+- B1两臂完整留数锁9/128真常数和p/2p局部槽，无穷读取不丢uᵖ；原J_M的全部极界及伴随P2原函数同框运输。
+- 原三个有理节点共χ给式(8)，未从固定CM已知超奇性或一个unit推出两jet非零。R1520已推64ea525f51，续短二项式/wholeΩ/变化权原门，O0–O6全OPEN。
+- 本push规则：2026-11-30 12:41:16 UTC真实pull main a7b484fb3fdcf757150a9f2a00f7868abed25a40；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

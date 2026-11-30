@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：5de7a3b472650e92ebaee0863ee5363cb2eb335f**（2026-11-30 12:33:57 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **5de7a3b472650e92ebaee0863ee5363cb2eb335f，2026-11-30 12:33:57 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：a7b484fb3fdcf757150a9f2a00f7868abed25a40**（2026-11-30 12:41:16 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **a7b484fb3fdcf757150a9f2a00f7868abed25a40，2026-11-30 12:41:16 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不在，已新clone filter=blob:none、depth1、非cone仅根README及本课题，11:40真实pull成功；课题137M<200MB；11:47工作挂载满，仅将本会话clone/文本移至/tmp空闲盘后续真实pull。历史Actions真pull为c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae/10:53:21，run46404138318/job141797941757。环境失效期间根规8小文本API检查从未冒称pull，恢复后已转回终端；非FF立即pull --rebase并再推，循环至成功，不force。root独占本课题main，代理只给未引用blob。PAT只CLI；数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -25,6 +25,8 @@ R1515 两共轭逆Norm包与真单位的四p位互反给无τ的UR1；ρ₁≠ρ
 R1510 原逆Norm包沿同Weil标记锁δΓ=−πC并与固定K反圆分线成确切比例；ρ0则全球pth，ρ非零不代指定ℓ|Z不分裂。R1501/03/05 两真𝔡扭参考、坏位、非零L值、Rubin惰性p范围及完整挠点Norm已付，未排所有原包同立。一般D/U、n/B无界，四M_d不代全部无CM曲线。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1525](results/R1525-original-physical-three-isogeny-traces-and-ramified-p-slots.md)同一物理三同源的四次迹F为degree2p−1整多项式，全部Hasse权与Fricke相位保真。B1的p槽保不分歧/三分歧两臂及9/128真CM常数；原M同迹给全P3节点，伴随迹运输P2有界primitive。三个有理原节点共χ消W(β±)得式(8)，未证一般不相容。
 
 [R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。
 
@@ -60,4 +62,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521 ec038110b9已推，R1522 6eef3bcf6e已推，R1523 c3f3da0394已推，R1524 d1ff5d422e已推，R1520本条登记。global转R1528原fixed-P完整Ω/未加权old行，R1520已付抵消不重复作排除；O1继续全Cartier后的原条件、O2的R1526变化权及全分母排空、O1的R1525实际3对应在推进。O0–O6全OPEN，继续原全门，不等阶段回复。
+R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521 ec038110b9已推，R1522 6eef3bcf6e已推，R1523 c3f3da0394已推，R1524 d1ff5d422e已推，R1520 64ea525f51已推，R1525本条登记。global转R1528原fixed-P完整Ω/未加权old行，R1520已付抵消不重复作排除；O1继续全Cartier后的原条件、O2的R1526变化权及全分母排空、O1继续R1527的真三对应短二项式与原P2/P3，O2续R1529全Z定向在推进。O0–O6全OPEN，继续原全门，不等阶段回复。

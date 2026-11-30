@@ -30,6 +30,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1525](results/R1525-original-physical-three-isogeny-traces-and-ramified-p-slots.md)同一物理三同源的四次迹F为degree2p−1整多项式，全部Hasse权与Fricke相位保真。B1的p槽保不分歧/三分歧两臂及9/128真CM常数；原M同迹给全P3节点，伴随迹运输P2有界primitive。三个有理原节点共χ消W(β±)得式(8)，未证一般不相容。
+
 [R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。
 
 [R1521](results/R1521-original-actual-quotient-first-p-cochain-of-the-CM-interpolant.md)同一原Y施actual sharp商所得y₁/H_Yᵖ完整含R_E、γ与立方根补偿；P3恰等价减χZ_can后全部SS和−Q主部消去，独立整提升。Q的真最高极p²+p+1系数γ²/(κP₀²)固定为unit，O恰p−1极；这与R1517构造函数区分，未以两端非零代完整原门不相容。
