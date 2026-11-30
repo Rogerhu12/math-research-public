@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：708764dcb0a8206d5c1ebecd55ce38599b775528**（2026-11-30 19:03:54 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
+**公开两README已读提交：708764dcb0a8206d5c1ebecd55ce38599b775528**（2026-11-30 19:03:54 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull 5cb1606cee8b00f5ec0d95a461874a86a440fe24 / 2026-11-30 19:04:08 UTC，公开rules-sync run46491127776/job142103687284，源e20f074246b5970a519b091c1ae00219ff92798b；已逐读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
 
 执行环境：17:36 UTC本地终端再次unavailable（exec-server transport closed）；按根8用集成小文本、期望HEAD/非force，拒绝即读新HEAD重基；恢复即CLI。root独占main、代理交blob；PAT仅CLI，数学仅公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
@@ -56,4 +56,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1逐审R1580固定权真实D块全奇Hecke唯一线和12(p+2)整Sturm窗；继续R1577实际源与R1575偏置，新的坏U₂式须先核真实old/mark。global继续R1576后X^p/p实际二p Cartier项及完整reference/FP。O2继续原模九diag与全三类的同Z全球Kummer包；R1578/79仅下界，原Ξ主互反逐位抵消不重报。新rules-sync已随本次提交请求，须读完成run并记实际pull；所有O0–O6全OPEN持续。
+O1逐审R1580固定权真实D块全奇Hecke唯一线和12(p+2)整Sturm窗；继续R1577实际源与R1575偏置，新的坏U₂式须先核真实old/mark。global继续R1576后X^p/p实际二p Cartier项及完整reference/FP。O2继续原模九diag与全三类的同Z全球Kummer包；R1578/79仅下界，原Ξ主互反逐位抵消不重报。19:04:08真实部分clone/pull已成功，完整两README差异为空并已读；下一小时之前继续同步，O0–O6全OPEN持续。

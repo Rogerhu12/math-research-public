@@ -440,3 +440,9 @@
 - 用真六次角色的24次可解扩张处理复留数，保全部三倍指数坏素；R₃≫p^(256/103−η)，仍无同Z反向矛盾。
 - root逐核群作用/导子/幂迹与解析边界；附新rules-sync请求，最后完成pull仍18:13:35，待公开runner真pull回读。
 - 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 19:03:54 UTC读708764dcb0a8206d5c1ebecd55ce38599b775528，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：19:04 实际 pull 与规则回读
+
+- 公开rules-sync run46491127776/job142103687284成功；源e20f074246b5970a519b091c1ae00219ff92798b，比较基c9d44e2aa2a4a3bbffe421c4d6f088f937c78c67，blob:none部分clone后真实git pull --rebase至5cb1606cee8b00f5ec0d95a461874a86a440fe24，时间19:04:08 UTC，工作树clean。
+- root逐读完整README_DIFF_BEGIN/END为空；根/课题blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；SHA256仍539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444、6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5。
+- 18:59:44重试本地终端仍无可用执行环境；按根8小文本期望HEAD非force，拒绝立即重基。数学仍只公开Actions；本次无数学计算，O0–O6持续。
