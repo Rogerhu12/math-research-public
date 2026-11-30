@@ -353,3 +353,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：两完整 Cartan 发生与恰一 p 的整格返回（2026-11-30）
 
 在同一真实顶点，完整 split/nonsplit projective involution 的发生矩阵满足整数恒等式 A_sᵗA_s+A_nᵗA_n=pI+J−BᵗB。去掉单位 Gram 的两端 old 后，返回算子恰为 p(3−p)/2 乘真实 companion 投影。由 primitive g_D≡h₀ 得实际整向量 (g_D−h₀)/p，其归约读出非零 socle，因此这里的一 p 损失确实不可去。此为完整局部算子恒等式，未把不同二次域的全局 Picard 周期相加。 [完整证明](../results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)。
+
+### R1084：匹配最后两素后的完整原 Heegner 双有限域读数（2026-11-30）
+
+普通坏假设给本原非 MW 严格类 X。保 X_m 与 P_m 选旧导子 R 至 signed 维数 (2,1)，在固定浅全纤维域 U_h 的全部 MW 除点字段上，可令最后 q、q′ 的真实 Frobenius 完全匹配，而 core 线 X_m−b_qP_m 的斜率差精确有 p^a 阶，a=rh<m。两固定惰性测试素在全部相关环类域全裂，所以两完整原导数点的双有限域读数行列式精确有阶 a。这里仅匹配浅旧全纤维数据，未抹去高导数余项或得到主矛盾。 [完整证明](../results/R1084-matched-last-primes-and-two-complete-finite-field-readings.md)。
