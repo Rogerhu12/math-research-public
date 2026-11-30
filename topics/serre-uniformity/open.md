@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
+O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
 ## 原最低型：准确未付入口
 
@@ -52,6 +52,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1552](results/R1552-original-fixed-weight-four-source-and-full-pre-p-squared-convolution.md)原全标记S_j准确化为同一固定Φ=(E4/s)∫η²的pi槽，actual W=η^(4p)w/b^p在全部满六cusps整且θW=C_pE4/s。两真二元theta格使0<h<p²的全部p倍A_h为整数零，消尽整个读数窗中未定积分槽；固定theta相位、B1端和绝对Frob根保。仍须排S₂≠0且14985S₃=30914S₂。
+
 [R1551](results/R1551-original-multiplicative-Cartier-full-positive-Miller-and-Tate-weight-block.md)全Kβ固定使α=dB/(ZP)=dlogG，真实D^p=D及S(F)^p=(1−D^(p−1))F；完整P3含B0/B1等价S(M)=χrem(X^aW)+BP/A1，并锁单一真实J、末槽W0。原Tate框给α=c^kΔ^g dQ/Q，U_p保系数时须反射B↦1−B，全权p+1正则块平方一。全部Ev的j尾及第p槽保；母η²由两实际theta格得整数A(pn)=A(n/p)，不代指定卷积非零。
 
 [R1549](results/R1549-original-bounded-physical-zeta-Verschiebung-charts-and-positive-supersingular-phase.md)同一短框的c^m=ξ^pR+S给唯一奇Ψ=YR，dΨ=(g−fξ)ω；完整GM、弦切f s−s^p及全可分核trace成立。实际V的T^p−fT=−Ψ经O图粘成跨SS真正规化，锁[p]首槽−g^(p−1)。原Δ=−432及Baker实尺度给E_(p+1)=12g=−24H，全部Kβ∈Fp×，原有向三挠相位统一+1。没有改选modp² lift或令节点本身Fp；原P2/P3共零仍待。
@@ -64,33 +66,7 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 [R1541](results/R1541-original-Legendre-projections-full-supersingular-trace-and-resonant-degree-derivative.md)R1334全原尺度给U=Π_N(yⁿL)、V=Π_N(yᵃU)，e0时K₄恰为unit·μ(V²)。真实节点插值消尽P′权，完整内部迹另保准确c²/n；中央双计、两P3反射商及附加B0全保。μ_j低段为L²系数的阶乘倍，高段由同次数形变的有限闭路径导数确定；j=4k的唯一p极给真末外unit，非首共振的假零边界。仍未排原共零。
 
-[R1539](results/R1539-original-two-Lame-arms-and-physical-Legendre-Hasse-primitive.md)完整第四读数是同一J的整数/半整数两臂严格三角和；负臂Lagrange把它接R1334原C22，但新输入x不冒充旧ξ。旧ξ恰为Legendre L，原e准确等于有界I(1)；原六次盖两真椭圆商经相同b(−s)给字面Hasse。真b_h反回文保完整截尾；I→W微分保(t+1)^p及两∞帧，e0只锁一个端常数，不代原P3全门。
-
-[R1537](results/R1537-original-fourth-grid-Joukowski-sum-and-complete-Lame-adjacent-arms.md)真实全Φ经Joukowski/Kummer与有限Saalschütz后，只读同一last-safe C的0…N段；第四值准确为(4)/(7)的全两尾。D有k个结构零和N+1个指定负臂值，R=n!D/(t+k)_k满足单位有源一阶式(6)，二阶式(8)保真r=k边界。e0下R1单位不代完整外和非零，正块商项仍保。
-
-[R1535](results/R1535-original-complete-Pearson-forcing-and-two-positive-Cartier-inputs.md)同一G、H的全强迫降到N个整数平方；原端t0与末z_k保留，e0 iff整格总和零，第四值恰为(8)的全G_mΦ伴随读数。两真T_i的有限I_i给P2转置，完整B⁻ᵖ不得全局换1；正块中两个V_i由真实低两槽证独立，P3关系(10)仍含两个商L_i，未据独立性排共零。
-
-[R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)原P、C的完整Lamé留数给互异半格真权及单位总质量；指定对角U同时搬运原G、H，首列每格为有符号二项式，两个原零条件共用同一G乘法。全F′给实际第四读数的完整通量式(10)。e0下真密度Pearson缺项锁下一系数为单位；它与每个通量分母非零均不排第四读数为零。
-
-[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)两原读数恰取同一last-safe C的N槽，反序H给无p次歧义的双primitive。ω_C两端真余数±h且h为unit；扣完整(h/k)dlogF_Q后唯一有界R_C给全局D_C，必须保源补hB^kXⁿ。两指定配对为−e₀/2[Bᴺ]D_C F̄_i；原测试在两CM端皆零使对数余数贡献恰消，h单位不排两槽共零。
-
-[R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)原HT₁=J_n、HT₂=Z经同一四次迹落物理Jacobi的N/N−2两层，非齐次top为unit；两单边伴随以完整t⁻ᵖ原函数与两端严格锁定。一般乘积保持四升点之迹，给两个指定配对的全部SS与两CM公式(6)，并保T₂的真实低端k阶。独立像和额外测试单位均不证明两原读数不共零。
-
-[R1527](results/R1527-original-three-isogeny-short-binomial-square-and-five-marked-nodes.md)原三对应Hasse平方精确为J₀Σbinom(n,h)²s²ʰ；同一D的Laurent支撑两边均短于p，真实端D(−1)=0锁唯一常数。完整p槽化为短正部的三个读数，η±确由Frob对换。原固定前缀/P2与五个P3节点给含χ≠0的精确商空间判据；三阶子式非零足以排原门，未证全p必非零。
-
-[R1525](results/R1525-original-physical-three-isogeny-traces-and-ramified-p-slots.md)同一物理三同源的四次迹F为degree2p−1整多项式，全部Hasse权与Fricke相位保真。B1的p槽保不分歧/三分歧两臂及9/128真CM常数；原M同迹给全P3节点，伴随迹运输P2有界primitive。三个有理原节点共χ消W(β±)得式(8)，未证一般不相容。
-
-[R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。
-
-[R1521](results/R1521-original-actual-quotient-first-p-cochain-of-the-CM-interpolant.md)同一原Y施actual sharp商所得y₁/H_Yᵖ完整含R_E、γ与立方根补偿；P3恰等价减χZ_can后全部SS和−Q主部消去，独立整提升。Q的真最高极p²+p+1系数γ²/(κP₀²)固定为unit，O恰p−1极；这与R1517构造函数区分，未以两端非零代完整原门不相容。
-
-[R1519](results/R1519-original-positive-Miller-elliptic-contact-and-complete-Mobius-p-slots.md)原P2的Miller原函数在指定椭圆标架成为Y=E/(κBⁿU)，保I_Q的真实接触与首漏Δ。全部Möbius两deck在原单支下降；SS三极、反标记和simple校正全保。最高λ³ᴺ行准确读取−Q的p槽，输入P给同全域恒等(9)；−1/8仅旧局部校准，未证whole-MW可选该输入或剩余项不能抵消。
-
-[R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
-
-[R1513](results/R1513-original-second-full-Cartier-block-and-canonical-Lame-primitive.md)高输入PR的Cartier像恰rem_BP(X^(2a−1)T_Z((θ+a)R)^p)，在全BP为同构；三角Hermite回原低输入，其余核全列J=−3T_A(1/t)/P(1/t)。同一Z_can与真实Lamé受迫式锁全局原函数及O补偿，Q的p零槽可消失。两个原Gaussian行有指定全逆像S±并共用J；仍保P2/∞及同Λ≠0。
-
-[R1512](results/R1512-original-Dixon-rational-endpoint-and-full-Jacobi-adjoint-inverse.md)原D_L(1)两实臂严格对应固定非挠P*=(6,−18)及其倍二/√−3同源，含消极后的高端常数，非两个独立单位。物理Jacobi伴随P_b与T_Z在完整BP代数满足P_b T_Z=1，保B0；原Ω=−P_bq−BPf/12及Ω′=−P_b g_X/B锁真实常数与全部平方权配对。仍须排原whole-MW共同零。
+R1512–39的完整Lamé/三同源/Cartier/Miller输入逐条在[本次完整前态](open-archive-2026-11-30-before-fixed-weight-four-source.md#o1原两jet及真实p进位)，源文件保持原位：同一last-safe C、全两臂/截尾、两∞帧及(t+1)^p、全部BP与B0/B1、两CM端、p槽/反射分歧、固定前缀/P2/Λ≠0及所有商项均保。真实exact首p补偿与J∞抵消不许删；r_T、Q的p零槽可为零，指定平方/通量总和在有限域无正性。R1512端点同一P*、R1521高极单位、R1532余数单位和R1535独立输入均不代原两行非共零。
 
 R1500原P2/P3+固定前缀/原可整除条件严格等价两个指定N维余式成合法非零比例，附加B0及全部wᵖ必带。R1502 S₂锁唯一Λ、14985S₃=30914S₂仅必要；R1425/1447已排Λ0。R1495/97全Z₀/R_c尾、共同β₀和首p谐和不反除V_p；R1504原Q₈/属3/SS相位及平方权没有正性捷径。
 

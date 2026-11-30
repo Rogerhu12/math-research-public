@@ -192,3 +192,11 @@
 - 乘H仅局部正则，不代全纯Sturm或whole末配对；允许改动仍V_M，I/pI、全部正侧kA/inactive/六标记不删；O0–O6全OPEN。
 - 纯纸证未跑数学程序、未重跑已登记窗口；完整H前态归档，当前摘要压缩不撤旧端项和零支。
 - 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:04:31 UTC读10d3b4737cd9b96b6942a2e877116c6a5ba7d8e5，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1552 固定权四源及全部短p²槽
+
+- 原全标记S_j经同一Tate/满六框化为固定Φ=G∫A的指定pi槽；actual W在全部十二cusps与有限点整，θW=C_pG的尺度/相位已锁。
+- 两真二元theta格给整数A(pn)=A(n/p)，在全部所需p²以下槽消去未知p倍积分常数；B1端、绝对Frob根及θ权四真实相位保留。
+- root核对R1502/R1486与NIST原恒等式；只证明全部原输入，不证明S₂/S₃指定比例失配或whole共同零排除；O0–O6全OPEN。
+- 纯纸证未跑数学程序；完整H/open前态逐字归档，压缩旧结果索引而保全部端项、零支、运行pins与可追溯来源。
+- 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:08:01 UTC读ee690ae56af8097a007fea29551f8e2c25a1e29b，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
