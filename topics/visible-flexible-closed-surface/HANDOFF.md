@@ -35,9 +35,9 @@
 
 根真正释放完整XYZ、所有cos/sin/常时间槽及原壳相对H平移。共同紧支hkT在整个H恒T，最终先减T再按真实握片注册，故H逐点固定、外壳实际相对移动，原g不变。run46451245400/job141962057324实际只接受1场e29eab65c471e9aec2cc10bb8aea56fb85ef855ae65673525ae5524fb309e611；两fit峰降到9.62743036e−7，但独立第三网从9.65250905e−7升到9.68395427e−7，在(−.3276,.0005623188405797092,π)。不能登记全域下降；第二请求步0接受。源6cbb6f8d与全身份/真双pull见[实际首轮](notes/2026-11-30-3f95-root-full-cartesian-pose-first-actual.md)。
 
-后续源3f95_root_unequal_free_grip_pose.py@4f751ce34136b418e04cbda67d2a48b1b1ebd2da明确用三个全跨网共同fit，所有fit网都生成真实梯度列；24轮交换、4请求步，第四网独立观察。workflow e8ba367667bfaef83a8bb68ff02b60073924592a已触发，尚未核实新接受。保持原ff1实际底与原69d目标；新位置逐件重付连续证。旧staged f547仅初始化、旧全网137及unrestricted6ff未接受等完整事实保前交接。
+后续源3f95_root_unequal_free_grip_pose.py@4f751ce34136b418e04cbda67d2a48b1b1ebd2da明确用三个全跨网共同fit，所有fit网都生成真实梯度列；24轮交换、4请求步，第四网独立观察。run46454703512/job141974373142实际求解已结束，第四网观察中；接受数待日志核实。保持原ff1实际底与原69d目标；新位置逐件重付连续证。旧staged f547仅初始化、旧全网137及unrestricted6ff未接受等完整事实保前交接。
 
-strong继续全部正K半包一起定号的实际闭矩角场，当前49振幅×65相根已成，仍须付真II及整度量。short沿精确G的真实X+角自由、全宽两个闭合矩推进；旧175X四网0步、此前三拟合接受但独立网升峰均如实保留。recovery同一个中央准确场已同时解除R411指定弦、使非握三包全时|v|>.0880486并给24条原g准确C²外肩；全相位|IIyy|>.7860207，但统一肩宽尚未定量，未贯通整翼。详[同场弦释放及CK片](notes/2026-11-30-3f95-r262-exact-release-of-unequal-grip-shell-chord.md)和相邻原CK稿。所有这些仍服务完整问题。
+strong继续全部正K半包一起定号的实际闭矩角场，当前49振幅×65相根已成，仍须付真II及整度量。short沿精确G的真实X+角自由、全宽两个闭合矩推进；旧175X四网0步、此前三拟合接受但独立网升峰均如实保留。recovery同一个中央准确场已同时解除R411指定弦、使非握三包全时|v|>.0880486并给24条原g准确C²外肩；全相位|IIyy|>.7860207，[R413](results/R413-exact-released-strip-and-quantitative-shoulders.md)已付24肩宽3e−6，未贯通整翼。详[同场弦释放及CK片](notes/2026-11-30-3f95-r262-exact-release-of-unequal-grip-shell-chord.md)和相邻原CK稿。所有这些仍服务完整问题。
 
 ## 3. 其它固定问题与原R262
 
