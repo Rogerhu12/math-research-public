@@ -34,7 +34,7 @@ Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE
 
 旧原B/真F0 g*两相移支分别加2/1，官档15411849296；整壳弯曲run46499257699零新增，原104角侵球对保留，细节在[B/C返回](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)。
 [静止g*首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077为独立1空间0图，官档15421001792；费用/hash见note。整时浮点η.00418056、κτ.875195、球3.14e−15，有限材料比仅.000329879。
-[二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)已给有限η位移界，固定段数不能宏幅收敛；三源已推：接官档15421001792真首步，先2再4段独立XYZ关键帧，整段四次Gram与104旧伙伴/136新网；分段不计空间步。g*身份沿原paper，不与旧两支合并。
+[二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)已给有限η位移界，固定段数不能宏幅收敛；[四段真1+1](notes/R940B11-the-real-return-from-four-refinable-spatial-time-sections.md)run46511613293/官档15423367684：新1空间0图，136角η.00669604，有限材料比.000808。后继[两非交换材料率](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)三源承真4段中/末框，以任意实时间直接XYZ投影，全物理同测；g*独立。
 
 ## R940C：固定C的完整19体
 
