@@ -579,3 +579,7 @@
 ### R938｜同一真轴的特征兼容修复与完整周期壳
 
 [R938-characteristic-repair-endpoint-submersion-and-a-periodic-Gauss-field.md](results/R938-characteristic-repair-endpoint-submersion-and-a-periodic-Gauss-field.md) 给出保持Gauss与原k零集的剪切修复、非零k段的端点六自由满秩、沿完整轴同时匹配两Codazzi的周期SL₂角场。高阶零、材料拼接正则、射出吸引范围均明列条件；不把有限测量当精确射出根。七件实际后继直接接原正轴32参数，增加真窄角层并保留两网所有原标签，重新检验实际四份全壳数据。
+
+### R938｜全角联络与实际校正三Gram
+
+[R938-angular-connection-error-and-the-registered-Cartesian-metric.md](results/R938-angular-connection-error-and-the-registered-Cartesian-metric.md) 给出完整材料角上的框联络/位置误差传播、端点刚性校正的准确导数及相对三Gram上界；旋转失配项以平方计入，允许真正依角度的空间拼接。有限CF4/Hermite实体另用其真实矩阵误差，不借未证连续积分精度。还证明固定点的单标量拼接最优误差由横向矩阵最大奇异值确定，说明何时必须增加真正横向空间场；不宣称已有完整同g曲面。
