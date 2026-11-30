@@ -488,3 +488,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原伴随完整值等于真实conductor-p循环商的norm框全迹**：全部H≤E[p]的y_H=Norm_φH(s)为整参数，φ_H*ω_H=−ρ_Hω且ρ_H^(p+1)=p精确；全原标记norm U_H给C_p/s1^(p−1)=−Tr F_H(O)/(p²−1)=−c0/(p−1)。这保p+1所有marked商及原CW全和；bad迫同一c0∈p⁴，尚需上界。 [完整证明](results/R1082-actual-cyclic-quotient-norm-trace.md)。
+
+
+**R1084：原开放径向的End(τ)非中央整回返已付**：实际split-normalizer等变i′、r′使r′i′/p在原A⁻上为可逆对称卷积，正确质量U=(p−1)³/2。原D⁻与全q/389/Artin Heegner λ给λ(r′i′D⁻)/p²≡−U M1 modm。裸局部单位不够；所欠是这同一原λ外向量的独立非零。 [完整证明](results/R1084-original-radial-noncentral-return.md)。
