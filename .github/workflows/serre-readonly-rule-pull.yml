@@ -1,0 +1,73 @@
+name: Serre read-only pull and rule differences
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-readonly-rule-pull.yml"
+      - "topics/serre-uniformity/ci/rule-sync-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-readonly-rule-pull
+  cancel-in-progress: false
+jobs:
+  actual-pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Partial sparse clone, actual pull, and README differences
+        shell: bash
+        env:
+          SERRE_RULE_GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          SERRE_RULE_SYNC_DIR="$RUNNER_TEMP/serre-rule-sync"
+          export SERRE_RULE_SYNC_DIR
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git "$SERRE_RULE_SYNC_DIR"
+          git -C "$SERRE_RULE_SYNC_DIR" sparse-checkout set --no-cone '/README.md' '/topics/serre-uniformity/README.md' '/topics/serre-uniformity/ci/rule-sync-request.json'
+          git -C "$SERRE_RULE_SYNC_DIR" checkout --quiet main
+          git -C "$SERRE_RULE_SYNC_DIR" -c merge.stat=false pull --rebase --no-stat --quiet origin main
+          python3 - <<'PY'
+          import datetime, json, os, pathlib, subprocess, urllib.request
+          root = pathlib.Path(os.environ["SERRE_RULE_SYNC_DIR"])
+          def git(*args):
+              return subprocess.check_output(["git", "-C", str(root), *args], text=True).strip()
+          request = json.loads((root / "topics/serre-uniformity/ci/rule-sync-request.json").read_text())
+          head = git("rev-parse", "HEAD")
+          baseline = request["last_rules_read"]
+          subprocess.run(["git", "-C", str(root), "fetch", "--filter=blob:none", "--depth=1", "--quiet", "origin", baseline], check=True)
+          paths = ["README.md", "topics/serre-uniformity/README.md"]
+          diff = git("diff", "--no-ext-diff", "--no-renames", baseline, head, "--", *paths)
+          receipt = {
+              "kind": "serre_actual_ci_git_pull",
+              "actual_git_pull_success": True,
+              "utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
+              "head": head,
+              "last_rules_read": baseline,
+              "request_id": request["request_id"],
+              "readme_blobs": {path: git("rev-parse", head + ":" + path) for path in paths},
+              "rules_changed": bool(diff),
+              "scope": "read-only sparse public Actions checkout; original local workspace remains separate"
+          }
+          print("SERRE_RULE_PULL_RECEIPT " + json.dumps(receipt, ensure_ascii=False))
+          if diff:
+              print("SERRE_RULE_DIFF_BEGIN")
+              print(diff)
+              print("SERRE_RULE_DIFF_END")
+          api = "https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/"
+          def tree(sha, recursive=False):
+              req = urllib.request.Request(api + sha + ("?recursive=1" if recursive else ""), headers={"User-Agent": "serre-readonly-rule-sync", "Accept": "application/vnd.github+json", "Authorization": "Bearer " + os.environ["SERRE_RULE_GITHUB_TOKEN"]})
+              with urllib.request.urlopen(req, timeout=45) as response:
+                  data = json.load(response)
+              if data.get("truncated"):
+                  raise RuntimeError("Tree inventory truncated")
+              return data["tree"]
+          top = tree(head)
+          topics_sha = next(item["sha"] for item in top if item["path"] == "topics")
+          topic_sha = next(item["sha"] for item in tree(topics_sha) if item["path"] == "serre-uniformity")
+          entries = [item for item in tree(topic_sha, True) if item["type"] == "blob"]
+          oversized_md = [{"path": item["path"], "bytes": item["size"]} for item in entries if item["path"].endswith(".md") and item["size"] >= 100000]
+          inventory = {"kind": "serre_topic_text_inventory", "head": head, "tree": topic_sha, "blob_count": len(entries), "total_bytes": sum(item["size"] for item in entries), "limit_bytes": 200000000, "oversized_markdown": oversized_md}
+          print("SERRE_TOPIC_INVENTORY " + json.dumps(inventory, ensure_ascii=False))
+          PY
