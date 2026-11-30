@@ -4,6 +4,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## 原最低型：准确未付入口
 
+[R1520](results/R1520-original-actual-Frobenius-obstruction-weighted-CM-source-compensation.md)原sharp商的全部regular-lift差主部恰为Z₀/(A₁²f₁)，Serre trace=−1/δ。完整CM regular余项的Cartier为dlogV/(3δ)，故规定加权类W(J)=J(1/2)ᵖDI，J_∞实抵消。原Y自身的e_Q恰给反类，weighted DI与source总迹为零；母类unit不能关闭P3/wholeΩ/I/pI。
+
 [R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。
 
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；原T₁、old u_N、actual γ下一位、wholeΩ和全CM/twister/centre/SS总共链未付。两个base maps及de Rham列的可读性不代这一步。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。

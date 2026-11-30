@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原实际Frobenius障碍的指定加权与CM源补偿（已证明精确抵消）**：[R1520](results/R1520-original-actual-Frobenius-obstruction-weighted-CM-source-compensation.md)原sharp商的全部regular-lift差主部恰为Z₀/(A₁²f₁)，Serre trace=−1/δ。完整CM regular余项的Cartier为dlogV/(3δ)，故规定加权类W(J)=J(1/2)ᵖDI，J_∞实抵消。原Y自身的e_Q恰给反类，weighted DI与source总迹为零；母类unit不能关闭P3/wholeΩ/I/pI。
+
 - **原Frey倒Norm包的全部同Z Tate读数与零调节子分支（已证明必要式）**：[R1524](results/R1524-original-inverse-norm-Frey-packet-at-every-Tate-denominator.md)原Frey六标记倒Norm包在每个同Z位精确为24σν⁻¹C₂及非连通差零；全部b≠0行用完整两矩与三倍半系调和恒等相消。真∂Λ=B X给δ₃P_F=P_A+2κZ_i，κ⇔τ沿原模型。D0迫每个Z位在真次数p的C₂扩张全裂；D≠0/τ0保非零b_F及有向三标记卷积，未证至少一处分裂失败。
 
 - **实际商首p函数的导数与完整两次Cartier像（已证明）**：[R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。

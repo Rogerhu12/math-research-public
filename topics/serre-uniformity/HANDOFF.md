@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：f1fc2f0b1380d5894f242a232f16dfa55f24827f**（2026-11-30 12:27:17 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **f1fc2f0b1380d5894f242a232f16dfa55f24827f，2026-11-30 12:27:17 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：5de7a3b472650e92ebaee0863ee5363cb2eb335f**（2026-11-30 12:33:57 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **5de7a3b472650e92ebaee0863ee5363cb2eb335f，2026-11-30 12:33:57 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-20261130g/repo；11:37执行环境恢复但原磁盘不在，已新clone filter=blob:none、depth1、非cone仅根README及本课题，11:40真实pull成功；课题137M<200MB；11:47工作挂载满，仅将本会话clone/文本移至/tmp空闲盘后续真实pull。历史Actions真pull为c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae/10:53:21，run46404138318/job141797941757。环境失效期间根规8小文本API检查从未冒称pull，恢复后已转回终端；非FF立即pull --rebase并再推，循环至成功，不force。root独占本课题main，代理只给未引用blob。PAT只CLI；数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-actual-interpolant-first-p.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-weighted-DI-source-compensation.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -30,17 +30,19 @@ R1510 原逆Norm包沿同Weil标记锁δΓ=−πC并与固定K反圆分线成确
 
 [R1521](results/R1521-original-actual-quotient-first-p-cochain-of-the-CM-interpolant.md)同一原Y施actual sharp商所得y₁/H_Yᵖ完整含R_E、γ与立方根补偿；P3恰等价减χZ_can后全部SS和−Q主部消去，独立整提升。Q的真最高极p²+p+1系数γ²/(κP₀²)固定为unit，O恰p−1极；这与R1517构造函数区分，未以两端非零代完整原门不相容。
 
-[R1519](results/R1519-original-positive-Miller-elliptic-contact-and-complete-Mobius-p-slots.md)原P2的Miller原函数在指定椭圆标架成为Y=E/(κBⁿU)，保I_Q的真实接触与首漏Δ。全部Möbius两deck在原单支下降；SS三极、反标记和simple校正全保。最高λ³ᴺ行准确读取−Q的p槽，输入P给同全域恒等(9)；−1/8仅旧局部校准，未证whole-MW可选该输入或剩余项不能抵消。
+R1519 同一椭圆Y保原I_Q接触、首漏Δ、全Möbius两deck与SS/−Q完整留数，最高λ槽保真[B^p]；−1/8为旧局部校准，whole-MW输入可选性未付。
 
-[R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
+R1517 全P3的连续带、全BP正/反Frob普通矩及同actual μ消极严格等价；Q两高极分支均保，未由重写判原门排空。
 
-R1513 全BP上的高Cartier同构、J=−3T_A(1/t)/P(1/t)、同Z_can的Lamé受迫式及O的Uᵖ补偿保持；Q的p槽可零。R1512 原两Dixon端同属固定非挠P*及其倍二/√−3同源，不是独立单位；P_bT_Z=1保B0。R1507/09同向盖/Gauss归一/高尾沿前态。
+R1513 全BP高Cartier/J/T_A及同Z_can全Lamé受迫式、O补偿保持，Q p槽可零；R1512两Dixon端同属固定非挠P*及其倍二/同源，P_bT_Z=1保B0，完整高尾沿前态。
 
-R1500 完整必要充分门仍T₀+ΛT₁=0、Λ≠0；所有P2/∞/附加B0/真实wᵖ/可整除/固定前缀必须同立。R1502 S₂锁唯一Λ、14985S₃=30914S₂仅必要；Λ0已由R1425/1447排除，不重复登记首排。R1495/97全部Z₀/R_c尾及β₀/首p谐和不除V_p；有限域Gram平方和没有可假正性。
+R1500 原门仍T₀+ΛT₁=0、Λ≠0，P2/∞/B0/wᵖ/可整除/固定前缀全保。R1502 S₂锁唯一Λ与指定三行只必要；Λ0早由R1425/1447排除。R1495/97全尾/β₀/p谐和不除V_p，有限域Gram无可假正性。
 
 ### O4：实际两投影、全共链及整格
 
-[R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。
+[R1520](results/R1520-original-actual-Frobenius-obstruction-weighted-CM-source-compensation.md)原sharp商的全部regular-lift差主部恰为Z₀/(A₁²f₁)，Serre trace=−1/δ。完整CM regular余项的Cartier为dlogV/(3δ)，故规定加权类W(J)=J(1/2)ᵖDI，J_∞实抵消。原Y自身的e_Q恰给反类，weighted DI与source总迹为零；母类unit不能关闭P3/wholeΩ/I/pI。
+
+R1516 Artin–Hasse特化与四完整分支锁actual s/t及完整η列modp²，保Vélu核/O主部与base局部primitive；任意Ω首p系数仍待。
 
 R1511 两真实分量给δᵖ=−ρ，首p主部=(Dv₂/Dh)ᵖ/h；原Honda实际CM lift的H/p、b₁、Λ₀定C₀/C₁，display首高共振已付，不换Teich。R1491/98/1506 同Tate residue、六次frame、Miller/靶ν、cup/η/Vélu和整Eisenstein差已付。
 
@@ -58,4 +60,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521 ec038110b9已推，R1522 6eef3bcf6e已推，R1523 c3f3da0394已推，R1524本条登记。global+O1继续R1520的实际DI及weighted原共链；O1继续全Cartier后的原条件、O2的R1526变化权及全分母排空、O1的R1525实际3对应在推进。O0–O6全OPEN，继续原全门，不等阶段回复。
+R1510/11/12/13/14/15/17/18已推见前态；R1519 ab4d72b2ca、R1516 8108e2cda8已推，R1521 ec038110b9已推，R1522 6eef3bcf6e已推，R1523 c3f3da0394已推，R1524 d1ff5d422e已推，R1520本条登记。global转R1528原fixed-P完整Ω/未加权old行，R1520已付抵消不重复作排除；O1继续全Cartier后的原条件、O2的R1526变化权及全分母排空、O1的R1525实际3对应在推进。O0–O6全OPEN，继续原全门，不等阶段回复。

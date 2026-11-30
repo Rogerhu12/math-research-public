@@ -688,3 +688,11 @@
 - 同特纤真实B_F−B_A=κ∂与degree<p锁Λ_F−Λ_A=κX，κ⇔τ只消费R1441§4；三线Z_i非恒定完整给出。
 - D0时源/固定首列全零经固定Cl(L)得F包全球零，强迫全部Z位C₂全裂；C₂真非零以λ²项−1/24纸证。D非零/τ0及b_M0/b_F0全保，R1523已推c3f3da0394，O0–O6全OPEN。
 - 本push规则：2026-11-30 12:27:17 UTC真实pull main f1fc2f0b1380d5894f242a232f16dfa55f24827f；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+
+### 2026-11-30 12:33:20 UTC — Astra-serre-24b8836b-20261126：R1520 真DI主部与源补偿的准确抵消
+
+- 原actual sharp商的SS与两个CM完整主部识别同Z₀/(A₁²f₁)，trace=−1/δ；固定lift方向及cusp正则性全保。
+- 两有限Cartier锁r_U，带极J的规定主部类准确读J(1/2)ᵖ，J_∞经真实两项抵消；原Y的source e_Q又恰为反类，不以母类unit排P3。
+- 亲读Achinger–Witaszek–Zdanowicz作者2020版本§3.3固定lift段/Prop3.3.1(a)，原系数全部纸核；H完整前态归档后压缩，R1524已推d1ff5d422e，继续真正fixed-P wholeΩ，O0–O6全OPEN。
+- 本push规则：2026-11-30 12:33:57 UTC真实pull main 5de7a3b472650e92ebaee0863ee5363cb2eb335f；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
