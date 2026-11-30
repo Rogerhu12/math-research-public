@@ -4,37 +4,33 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：06c93310184a3f09ad7f3d22302f842447443c55**（2026-11-30 21:43:28 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：6d394d24cd6a3aa38137c4c36b6cd93338c9ab0a**（2026-11-30 21:45:48 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
-执行环境：20:32不可用，21:27:55原生pwd复查仍报无可用环境；21:28:03到期的真实小时pull因此无法执行，恢复即补；本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
+执行环境：20:32不可用，21:37:58重置后原生pwd仍报无可用环境；21:28:03到期的真实小时pull因此无法执行，恢复即补；本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-complete-static-reference.md)、[完整open前态](open-archive-2026-11-30-before-complete-static-reference.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-all-prime-Hecke-window.md)、[完整open前态](open-archive-2026-11-30-before-all-prime-Hecke-window.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
-R1594同指标及全部正指标的大素指数短区间界O((log2H)^(500/167+ε))已付，对3ᵏt−1一致；全部坏位/量词见原文。
-
-R1600四EDS全部完幂在依H的尾后有多对数短区间界，全部3ᵏt−1进程的上Banach密度零；原j高度计数o(√T)。尾起点依H且未有效化，全部量词/有限支见原文；稀疏不代有限。
+R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
 
-[R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
-
-R1603四标记域同j的全部有理扭有H=|D|⁶H_j，p≥P时计数C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。原分母/短式/全部尾项见原文；未证C(P)=0。
+R1605四裸EDS的B_n=1恰n1，d19另n2；固定a>1除(19,2)以Reynolds Th1.4得a|n完幂有限。各a阈值不统一，变动素指标/d19两倍奇指标仍开。R1603四标记j全部扭的H=|D|⁶H_j、指数尾与高度计数保原文，未证C(P)=0。
 
 [R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
 
 [R1592](results/R1592-original-deeper-three-adic-index-witnesses-at-53-and-8747.md)同指标p>9000时，原q53的真[9]坐标及d67两个Hasse非零值给d43/67/163的27|p+1；原q8747的Miller三降与两D₂六D₃精确给d19的2187|p+1。四固定线的k2全排、d19另排k3…6；仍须处理d19的k≥7及另三线k≥3，绝非主目标完成。
 
-R1590真PA[9]/K₀和PF三根的度数27/81保原文/前态，a₀=−1及本位零不删。R1591同q17已排四线k1，R1592给当前更深界。
-
-R1581/82/85/88的原三进整mark、定向导子、完整Miller差及U₀/Δ_R唯一非零类均保原文/前态；k1由R1591排，深层全cube、本位零和标量二次行不删。
+R1581/82/85/88/90原三进整mark、定向导子、完整Miller差、U₀/Δ_R及PA[9]/PF三根度数27/81保原文；k1由R1591排，更深界见R1592。a₀=−1、深层全cube、本位零和标量二次行不删。
 
 R1572/74/78/79原双Selmer、Brauer掩码及R₂/R₃≫p^(256/103−η)保open/原文；导子、全部Z坏位、全负及p进零都保，仍与logZ=O(p)相容。
 
 R1529–1558真Ξ主互反抵消及全部零支保open/前态；B₁=1不得套非整EDS，四M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1607](results/R1607-original-all-prime-Hecke-short-window-and-unweighted-mother-primitive.md)原高列经全SS含两端的半线性双射降至权p−1；真实逐邻居μ式把split/inert条件双向化为纯Hecke本征。Bernstein奇部、反演偶阶与Vandermonde给全部p≡11mod12、p>37的奇良素ℓ≤p−4唯一真线，移除R1580有限例外。无权母Y₁及三二边与旧母全下降双向；已付整母下降内窗可缩ℓ≤3g−2。保原r₀/P2、χ≠0及全部前缀，未证偏置必失配。
 
 [R1604](results/R1604-original-four-CM-lines-full-Eichler-primitive-and-literal-TA.md)第二坏p的齐次多项式全分成四条CM线，原2/λ标记整格给固定源G的二次Eichler原函数；全p整化必须保+J₂(R^(p²))/p。全节点Wronskian和单位双对角把真实N_w字面锁T_A(1−B)，尺度全消得J₂^[p]=T_A(1−B)/(sP)。原P3双向等价9ℒN_r=−χP且χ=−m₁；完整偏置/P2仍未排。
 

@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-complete-static-reference.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-all-prime-Hecke-window.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -46,13 +46,15 @@ R1581/82原整T₃与指定mark、定向三/六次导子、全部Miller差及联
 
 R1572/74原双Selmer与Brauer掩码的完整局部式、同Z全部正负位和Sha三类条件保原文/逐字前态；未迫实际奇掩码或局部非零，不能以这些条件排全负支。
 
-R1529–1558 的同Z定向分母、真主元、两实二次射线、四次Ξ/四共轭2p式、实际相邻倍点割线与全部2/3/d尺度，均逐字保于[本次完整前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)及原结果。保同𝔷的−ε_i,S定向、z₀=−η/η̄、真实θ范数−p和D4闭包、|T|≪√p Z与全部原位符号；主互反sgn(z₀)=−(Z modp)是已满足恒等式。Q_adj正位检测modp²标量，负位自动可除；两CM迹差为p²(dB²−3b²)，ρ0、等深抵消及无小正位均不删。F(u,v)=B_r²无S因子且r=p保c^(2p)及单位±1；F(1,0)=1和BD同j/±24扭均不排完幂。原四次格、唯一最短相邻向量及halfpoint深度3/5、2/3界未给不相容。
+R1529–1558同Z定向分母、真主元、两射线、四次Ξ/共轭2p式、相邻倍点与全部2/3/d尺度逐字保本次完整前态及各原文。同𝔷/Γ/−ε_i,S、θ范数−p、D4及|T|≪√pZ全保；主互反已满足。Q_adj负位自动，正位仍需非零；两CM迹差p²(dB²−3b²)、ρ0/等深抵消/无小正位全保。F(u,v)=B_r²无S因子，r=p保c^(2p)/±1；单位输入与BD同j/±24扭不排完幂。原最短相邻向量、halfpoint深度3/5和2/3界未给不相容。
 
 R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三像单位线、两反射与全p位尺度。R1518实际Tr(wD)=Tr(wΛD)=0、D0/τ0/调节子零、R1515共同互反的ρ₁=ρ₂及全零、R1522 Robert单位整格、R1524 D0每个Z位全裂、R1526 Pell零支仍未排。非零全球类不迫指定Z位不分裂；所有固定/变化权量词、Γ相位、全k及相邻原函数来源见上述逐字前态，压缩不撤条件。
 
 新扭迹/自然三临界/Gaussian/PL全部DONE不重跑，run/hash见HANDOFF及outcome；p131,t9自然D/p0与p1019旧解保，p743真Fp点已否一般SS互素。一般D/U与n/B无界，固定四M_d不代全部E；R1485仅四平移j，B₁=1不得套非整EDS。R1412满预算、R1415不足、外Selmer/中间门区别与JKP/Zhang撤回保持。全负、τ0/c1/调节子/Bernoulli/Wieferich及全部p进零继续OPEN。
 
 ## O1：原两jet及真实p进位
+
+[R1607](results/R1607-original-all-prime-Hecke-short-window-and-unweighted-mother-primitive.md)原高列经全SS含两端的半线性双射降至权p−1；真实逐邻居μ式把split/inert条件双向化为纯Hecke本征。Bernstein奇部、反演偶阶与Vandermonde给全部p≡11mod12、p>37的奇良素ℓ≤p−4唯一真线，移除R1580有限例外。无权母Y₁及三二边与旧母全下降双向；已付整母下降内窗可缩ℓ≤3g−2。保原r₀/P2、χ≠0及全部前缀，未证偏置必失配。
 
 [R1604](results/R1604-original-four-CM-lines-full-Eichler-primitive-and-literal-TA.md)第二坏p的齐次多项式全分成四条CM线，原2/λ标记整格给固定源G的二次Eichler原函数；全p整化必须保+J₂(R^(p²))/p。全节点Wronskian和单位双对角把真实N_w字面锁T_A(1−B)，尺度全消得J₂^[p]=T_A(1−B)/(sP)。原P3双向等价9ℒN_r=−χP且χ=−m₁；完整偏置/P2仍未排。
 
@@ -68,7 +70,7 @@ R1587十个无共振Euler逆和真实H⁻³高于k截尾、J/E全部边界保原
 
 R1583完整母下降的双向二进式已付，保三Tate边全部相位、f₂ₙ/f₄ₙ及检验窗；第32槽固定核的真实和未证非零，全文见原文/逐字前态。
 
-[R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
+R1580旧固定权变形给全部奇好Hecke的真线和ℓ≤12(p+2)窗；R1607现已在原完整块无条件覆盖全部p>37并缩窗p−4。旧证明的有限例外不再限制此结论；实际r₀/P2失配仍须证明。
 
 [R1577](results/R1577-original-fourth-order-mother-source-and-three-conjugate-elimination.md)原两自由槽经(θ+1/2)(θ+3/2)D=D(U)+6m₀(θ+a)P+6m₁P保完整偏置。每支真四阶ODE含实际首项补；特征零两支八解惯性独立，固定8×8矩阵除有限坏p外可逆，显式重建唯一F并给三支源相容。原总极阶3g−2使常项/三次项两核准充分；尚未证实际源失配。
 
