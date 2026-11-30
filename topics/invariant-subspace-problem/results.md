@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／非零纯m覆盖与全nil规范核心≤132** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-nonzero-parameter-cover-and-full-nil-core-132.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-nonzero-parameter-cover-and-full-nil-core-132.md)。全7×7伴随普通返回、完整模7Bézout非零证、系数共同unit和Artin有限生成保全部厚度；界只计规范两参/trace/Gram，不计物理位置与w尺度。纯手证明。
+
 - **unit311／单基边真两参数Gram、八恢复差与七原余源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-two-parameter-actual-Gram-recovery-and-original-compatibilities.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-two-parameter-actual-Gram-recovery-and-original-compatibilities.md)。PB/EB恢复实际S,b；同一ξ运输保全十五源；NB/P2给完整三次/四次相容，PC/EC普通付m+1，未知头和物理位置均保。纯手证明。
 
 - **整K0／全QQ[n] FIRST真实资源边界** — [2026-11-30-Kzero-whole-Qn-FIRST-resource-boundary-8542.md](notes/2026-11-30-Kzero-whole-Qn-FIRST-resource-boundary-8542.md)。全八源、全32列与两个主元返回后内存退出；完整H/δ/Sδ/普通终端未返并冻结，不据此闭图。
