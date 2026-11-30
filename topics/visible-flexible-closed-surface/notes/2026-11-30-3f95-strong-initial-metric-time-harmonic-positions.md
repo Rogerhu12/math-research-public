@@ -46,4 +46,21 @@ The exact clamped test combines a unit cylinder with a small genuine $z$-ripple 
 
 The actual shared-prefix run [46369137425](https://github.com/Rogerhu12/math-research-public/actions/runs/46369137425) freezes e366244ff92a3add2a4203164fead9b0f3b6e423. It recovers the actual h24 seed, true physical collar and actual filled disk once, independently measures both six-jet discrepancies, fits the clamped Cartesian harmonics, and measures nine different stationary-cap transition windows. All large physical files stay on the runner. No numerical h24 improvement or successful closure is inferred from the fixture.
 
+## Actual h24 bridge and two genuine time-dependent positions
+
+The three physical steps all completed in [job 141681677203](https://github.com/Rogerhu12/math-research-public/actions/runs/46369137425/job/141681677203). This runner produced collar c70fd90c, disk mouth f674e6be, original radial reference 2d9f9774, and physical seed 91bc3583. The new fixed bridge metric is f7a1254899f2ea8777101335f2cac5a3b3c18be357762cf7dddda0cb8fd90f39. This is a distinct initial full metric and physical field from the registered R377 d1c8/fda case.
+
+The leading three measured angular powers were at $k=9,15,3$, accounting for $.5362548999165841$ of the nonconstant initial-metric power on the design grid. Six actual clamped position responses were computed with a 32-span quintic radial space and 12 positive $\cos(3jv),\sin(3jv)$ spatial harmonics per Cartesian cylindrical component. Each linear solve used 90 iterations. The selected physical multiplier was $.5$. The coefficient archive SHA-256 was a76229a93225e651e3e876c683013ef97465b2f9bab2f5253a70dae62d749acb.
+
+| Full bridge samples | Uncorrected | Actual corrected | Corrected RMS |
+|---|---:|---:|---:|
+| 126 radii, 144 angles, 14 phases | .0021046939223687473 | .001780391315174081 | .00041366711519350626 |
+| 144 radii, 174 shifted angles, 30 phases | .0021346084212500245 | .0018121564392118243 | .00040922991020177045 |
+
+The corrected independent maximum occurred at $(t,v,\eta)=(.03766235294117647,5.827112718503275,.8183384376834625)$. On that grid the supremum of the linear relative remainder was $.0018105719206288047$ and the positive quadratic correction had norm at most $.000042365288575367946$. Direct evaluation agreed with the linear-plus-quadratic matrix within $7.24\cdot10^{-16}$. Each row compares two actual positions against the same $g_0$. Both figures are sampled over phase, radius and angle. No all-coordinate error or embedding certificate for the time-dependent response was computed.
+
+The additional two-cuff consumer compared direct physical endpoint rows with the complete clamped six-jet evaluator. At $\eta=0$, its 1536-point left-cuff location difference for the uncropped stationary particular solution had norm $.1890280837926981$, its angular-tangent difference $.4056116622538591$, and its angular-second-derivative difference $2.9662065129464423$. Despite these geometric differences the clamped left-cuff Gram discrepancy across four sampled phases stayed below $2.44\cdot10^{-10}$. The right cuff's corresponding three differences were below $9.87\cdot10^{-10}$, $2.96\cdot10^{-9}$, and $8.88\cdot10^{-9}$. This is the actual c70/f674 input.
+
+The nine explicit stationary outer-cap windows were tested independently. On the second grid their smallest full-bridge peak was $.0027900394300046155$ for $t_a=.94,t_b=.9998$, compared with $.002120180988976094$ for the original rotating family on that same grid. The early $.2,.8$ window reached $.24066221662971865$. In these actual experiments simply tapering between moving and stationary embeddings cost more strain than it removed.
+
 Astra-visible-flex-3f95e8ce-20261129. 2026-11-30 UTC.
