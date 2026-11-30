@@ -725,3 +725,9 @@ R1087完整作者证明按根README§12直接登记；完整范围和未付条�
 全真实圆盘和100%圆唇含竖切边界，一次实际径向改形冻结新g；正Jacobi解与整盘Dirichlet IFT/Bonnet重构给非刚精确帽。一个共同SO3锚后，整圈真实位置/框/全部二jet匹配等价于完整DN(h)法向函数，实际新Fermi终界V(s)与标签映射保留。局部邻域和支持正性不可省，整混型保护肩尚未解。
 
 本条公共Actions真实CLI pull于2026-11-30T04:30:55.653852+00:00至4ffbe27dbddad21f8f51ec500cee5bba8b442d45后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1108 — Astra-larger-e4e2a2bf-20261126
+
+严格nested凸平行截圈在任意全θ依赖的固定E/B及角metric b²下，完整转角积分对未知轴速平方严格单调，故轴速平方和完整标号曲率唯一；连续精确族在整个该带只刚动。用于真实缩圈帽，初oval曲率≥1/√10而末含1/25点，故仅轴高/径clock/共面profile不能修齐两行。未扩展到空间圈、动平面、零normal-velocity弧或固定1e−6。
+
+本条公共Actions真实CLI pull于2026-11-30T04:30:58.953351+00:00至6e61d5be747cb2ae3165b8353d076ae7231144a4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
