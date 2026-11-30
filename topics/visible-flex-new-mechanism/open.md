@@ -24,17 +24,15 @@
 
 **R940C：独立宽帽/收腰同g。** [最新3逆径空间步](notes/R940C-three-inverse-radial-spatial-steps-and-the-positive-sampled-center.md) run46433694003/job141899878405接首3空间3图，再3纯空间0图（.60/.28/.28），119336691394ns；官档15385732287/11346B/SHAa3e9fded76ab663c75936615b481943788ca3149d7108cc0c73571d20b00fb0d。59×151 η.49477686、全组.49619405、D10.19067623/held3.15793355/partner+.27183212，κτ1.04026339/球+.0004812244仍厚度失败。星心c=(.704934,−.002900,−2.841950)有限支持裕+.09404547；[全法管星心定理](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)要求全域h>r/r|κ|<1，不能继承有限格。
 
-C固定D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²。[精确标记参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)已证reach≥1.08、D<10.8、H直径2.26，宏动0，不能借给移动形。[圆截面倾斜的退化界](results/R940C-tilted-latitude-initializers-and-their-vanishing-macro-limit.md)给全圈F=0/G精确及E预算，但δhold≤2(A+R)J√ε，所以只用有限大形起步；下一场同时释放上自由肩及整个袖的非圆变化，不固定整段旋转Cauchy圈。
+C固定D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²。[精确标记参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)已证reach≥1.08、D<10.8、H直径2.26，宏动0，不能借给移动形。[圆截面倾斜的退化界](results/R940C-tilted-latitude-initializers-and-their-vanishing-macro-limit.md)给全圈F=0/G精确及E预算，但δhold≤2(A+R)J√ε，所以只用有限大形起步；C当前六步态的真实上肩后继已提交：7宽×5幅混合精确参照肩，统一ξ=ρ−1.15+1.24−Z的C²空间场贯穿上平带/肩/中央，6个Gauss目标同时放开全部接口并重测跨片球/宏观；67×173独立网与81角整像。另圆截面大形仍独立，只作非圆全域场起点，不固定旋转Cauchy圈。
 
-### R938：完整中央与真实双硬口的共同空间实现
+### R938：从真实中央两翼返态继续非共顶完整壳
 
-**R938：半径1/2真盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 全相内部宏观见证已排；外域run46420725066仍有1187过所选必要门/43828未访盒。两个R=.75布局、首W原m整径cone任意法向、前三旧法向全平带延拓的已刊排除均保持原范围，不外推其他s*/非径母线或1e−6。首W另一完整解析嵌入给全E=1/D<4.10/δhold>1.24，余F/G/reach仍开；短层8步实返见notes。
+**R938：半径1/2真盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 全相内部宏观见证已排，外域run46420725066保留1187必要可行盒/43828未访。原R=.75两布局、首W原m整径cone任意法向/前三旧法向整平带已排，仅各自原类；其他W/s*/非共顶和量化近g仍开。
 
-[整锥实际返](notes/2026-11-30-r938-complete-spherical-clock-and-the-two-measured-opening-chords.md) run46430899010/job141890083856：3744姿位/168曲线/12全网对9独立、8工作0全门，182733474299ns；官档15382959580/90537B/SHA65e67589c631da5a22484b1d1020b9094324286309e72365b10b63781348616f，702SHA5938dee4…。第四W/s*=1.425中央E/F<4.5e−16、G≤5.79e−7；但真实两硬弦4.67095/4.24757超1.25/1，独立η89.4221/D5.80870/κτ30.9976、最低λ.006997，joint.00678。中央准确不授两翼资格。
+[最新717真实返](notes/2026-11-30-r938-eight-coupled-central-and-wing-changes-and-the-new-outer-shoulder-collapse.md) run46434640896/job141903230651：真实反射支、12角系数+3框+702两翼，共8工作0全门、11网对9独立/293714802618ns；官档15385593715/80451B/SHA23bd9f35288c83f367f8787f1f29fcd514389251356083fde70a1d0a8b5c6a2f，翼q9f782719…。独立η10.33784/D4.244918/κτ1107.274/点球100.174/伴球21812.90；外肩(3.1755645161,4.9741883682)minλ.00181158、joint.0781608。原正支整锥run46430899010中央精确但两硬弦超预算的失败已刊；chosen旧筛数字不作新末弦再测。
 
-新717真实空间方向已投：仅原未试曲率反射支择种，中央6对谐波+3转框及原702两翼一起变，完整正角钟/真实二迹；[整母线半空间](results/R938-spherical-half-spaces-for-whole-rulings-between-the-two-hard-openings.md)精确消径后，将两硬口弦/真测地起向/全部硬球及同一宏观源加入，31×48新独立网/原坏点。旧168正支不原样重筛，仍须实测全闭体。
-
-[整1.5宽非共顶卵形](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)按原R283母线构造完整证明三Gram精确、真反标pθ>.98、J>.823、|κ|<1.23，包含边界法锥的整闭环带reach≥.405。不是全壳结论：正接真实双硬口和宏观源。原小谐波闭球面锥同样仅保证中带，两翼及全域持续求解。
+[非共顶全1.5带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)已证精确三Gram/含边界reach≥.405。[完整嵌入球面与两单位速翼](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)真接两硬开放领、全域E=1、中央三Gram精确/D<4；但该居中姿态整像宏动<.54<.3D，翼F/G与整壳reach未解，不是宏观合格输入。新711实际方案直接接717末态，用4真W/非共顶母线的6系数+3姿和702两翼，保原及新亏秩点，末两硬端全标签真正再读。
 
 ### 其他已启动与保留输入
 
