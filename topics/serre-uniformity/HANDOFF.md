@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：77866e0976be5abf86bcde88f016316c93f85cbb**（2026-11-30 08:54:12 UTC；真实pull后两README差异为空）。最后成功真实pull为 **77866e0976be5abf86bcde88f016316c93f85cbb，2026-11-30 08:54:12 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：8eca849a785ca8bfa178ec32aed2a68b4493d214**（2026-11-30 08:55:10 UTC；真实pull后两README差异为空）。最后成功真实pull为 **8eca849a785ca8bfa178ec32aed2a68b4493d214，2026-11-30 08:55:10 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01环境丢失，07:05从main重建，原未发布小文本已恢复，06:54旧pull成功但请求尚未写入。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。恢复细节沿log。
 
@@ -30,6 +30,8 @@ R1474真[π]/[2]原像W乘积与三低种子≥2非零；τ非零时固定S₃�
 
 ## O4：实际首p、Cartier像及整I/pI
 
+[R1484](results/R1484-original-physical-elliptic-Gauss-Manin-and-first-p-period-source.md)同一E_u/E_b的字面方程、物理微分、两exact primitive及整GM全付；节点周期尺度为1/(2√3)。literal H_p模p恰原f，P H_p/p最高系数−4h_d为真单位。固定u↦u^p的首p周期余项B保完整Frob微分列，并由Dwork两dash周期的p²截断给有限有理式，全部SS的p阶分母及z=0边界仍保。此lift不冒充actual Honda商，源单位不代u_N/Ω收缩。
+
 [R1487](results/R1487-original-fixed-Gaussian-Cauchy-rows-and-Jacobi-resonance-derivative.md)原Cauchy函数给完整有理方程、反演和所有moment；首p共振严证[z^a]((1−z)Q²)⁻¹=A₁²，P2右端为0仍保U0=1。新T1/Tzᵃ两行精确化为K₀/K₁端值及H_s系数，K₁全部负幂/∞/唯一χ槽保留；共振Gaussian值等于同Q有限Jacobi参数导数Ξ′(a)，反向lc变形全消其整比例，不假导数非零或四行无解。
 
 [R1477](results/R1477-original-actual-normalizer-top-pole-and-centre-Hodge-readout.md)完整g/E筛得同一actual-N参考最高p极t_N=(N+3)(H_(N+2)−11/6)，不与κ₀混同。原靶t=ϑ_sWᵐ至所需高精度，真实Hasse–KS保Δ_H及L^(p+3)；first-centre高行Γ_(N+p+1),s给v_N=γ̃_N(H_(N+2)−11/6)−c₀ʳΓ/(N+3)，独立于actual p-lift。低jet以R1198.6/HT22完整换元支付；高Hodge仅一固定共振标量，未选零。u_N、κ₀、whole-MW和I/pI仍待。
@@ -50,4 +52,4 @@ O2/O3全部good-mask、CM α/isogeny尺度、低forcing、Euler/Bernoulli零因�
 
 **永久边界：**一般D/U及n/B无界，四M_d不代全部E。R1433仅c12=0，R1434仅指标下界；R1412¼+¾预算满，R1415高度7/6不足；bareψ/Robert/Heis不包装新障碍。外Selmer/Sha已付不代中间全球门；JKP/Zhang立方CM排支撤回不恢复。全部τ0/c1/Bernoulli/Wieferich/本位全零保留；固定m不外推增长m。
 
-R1486已推df7a8e3086，R1487已推064aea8690，R1485本提交；历史沿log。root续四Gaussian条件与固定点全球共同零，O1续同一Q的两branch-log余数/真实平方，O2续原高B幂与固定四点，global续实际物理首p及整形式坐标/actual Ω。O0–O6全OPEN，继续。
+R1486已推df7a8e3086，R1487已推064aea8690，R1485已推8eca849a78，R1484本提交；历史沿log。root续四Gaussian条件与固定点全球共同零，O1续同一Q的两branch-log余数/真实平方，O2续原高B幂与固定四点，global续实际物理首p及整形式坐标/actual Ω。O0–O6全OPEN，继续。

@@ -382,3 +382,10 @@
 - 原六标记像与更强的五处真实迹分别排指定平移族，潜在好到真好的惯性论证覆盖所有twist；没有排原四支或把四点当全部曲线。
 - R1487已推064aea8690；H完整前态归档后压缩旧登记来源，继续原四行、实际首p与固定四点的全球输入。全文纸证，主目标仍OPEN。
 - 本push规则：2026-11-30 08:54:12 UTC真实pull main 77866e0976be5abf86bcde88f016316c93f85cbb；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 08:55 UTC — Astra-serre-24b8836b-20261126：R1484 实际周期与有限首p余项
+
+- 原cubic的完整GM、两个exact primitive、物理节点尺度和literal Hasse逐项对齐；首p forcing最高系数严格为单位，但尚未收缩到原Ω/old行。
+- Dwork原1969与Asakura原研究文两dash公式已直接核对；有限p²比值的Kummer因子、分子整除p及所有SS/退化边界保留，不混原actual quotient与固定算术lift。
+- R1485已推8eca849a78；整Cartier严格典型化和两actual isogeny读数已成下一独立结论，继续原whole-MW/node运输。全文纸证，主目标仍OPEN。
+- 本push规则：2026-11-30 08:55:10 UTC真实pull main 8eca849a785ca8bfa178ec32aed2a68b4493d214；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

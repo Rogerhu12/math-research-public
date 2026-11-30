@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原物理周期的整连接与真实首p源（已证明）**：[R1484](results/R1484-original-physical-elliptic-Gauss-Manin-and-first-p-period-source.md)同一E_u/E_b的字面方程、物理微分、两exact primitive及整GM全付；节点周期尺度为1/(2√3)。literal H_p模p恰原f，P H_p/p最高系数−4h_d为真单位。固定u↦u^p的首p周期余项B保完整Frob微分列，并由Dwork两dash周期的p²截断给有限有理式，全部SS的p阶分母及z=0边界仍保。此lift不冒充actual Honda商，源单位不代u_N/Ω收缩。
+
 - **原二挠平移分母与四个指定平移参数的五处迹（已证明）**：[R1485](results/R1485-original-rational-two-torsion-translate-and-prime-five-obstruction.md)同一有理二挠平移给C_p=tD_p、B_p(G+T)=(t/3)D_p，t=3/9/21/231；D_p与Z及6dt互素，支撑阶2p/原Z阶p严格分离。除法多项式比例及真二同源分母Z^p(t/3)D_p完全付清，固定因子和新D_p不能借非整首项EDS结果消去。原六标记像落±G+2M(Q)，奇平移有二挠分量；更强地，所有四个指定平移j在5的迹集合与原A_d不交，排其任意twist的模p同构。原四完幂分支与全部E仍未排。
 
 - **原两固定行的无节点式与真实首共振（已证明）**：[R1487](results/R1487-original-fixed-Gaussian-Cauchy-rows-and-Jacobi-resonance-derivative.md)原Cauchy函数给完整有理方程、反演和所有moment；首p共振严证[z^a]((1−z)Q²)⁻¹=A₁²，P2右端为0仍保U0=1。新T1/Tzᵃ两行精确化为K₀/K₁端值及H_s系数，K₁全部负幂/∞/唯一χ槽保留；共振Gaussian值等于同Q有限Jacobi参数导数Ξ′(a)，反向lc变形全消其整比例，不假导数非零或四行无解。
