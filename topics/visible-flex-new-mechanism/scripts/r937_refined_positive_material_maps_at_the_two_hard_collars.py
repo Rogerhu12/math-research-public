@@ -4,7 +4,7 @@ from fractions import Fraction
 import numpy as np
 from scipy.interpolate import BSpline
 
-from r937_two_positive_material_maps_and_their_full_frozen_metric_variations import Basis,Chart,LEFT,RIGHT,SPAN,mesh
+from r937_two_positive_material_maps_and_their_full_frozen_metric_variations import Basis,Chart,LEFT,RIGHT,SPAN,mesh,pullback
 
 
 class CollarBasis(Basis):
