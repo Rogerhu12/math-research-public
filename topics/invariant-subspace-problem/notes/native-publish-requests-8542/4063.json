@@ -1,0 +1,30 @@
+{
+  "number": 4063,
+  "message": "ISP 4063: pay Jp from original highest P N and D mean and recover the P13 scale",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Jp-unit-P13-scale-4063-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Jp-unit-P13-scale-4063-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4063真P15/H10/ED付Jp，P13尺度一次；4062真N3；4059 J0闭。HB整面Hermite、一般χ首一四次核续；Sy960尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0有Λ/α/(2b±1)/(1+b)/标记S，4037 A/C四位置、4041有序RZ真K与4055负单位权排除沿用。新[4057真实二三jet+mean的全位置权重线性恢复](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)：Tpos由原t/c付，r=T/q；W→qW=b²−Bpos，Bpos=1+z²[2r−l(3−z)]/r²；真EN*/E2*/scalar/Φ余式与fhat差返e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r。字面2(b−b*)=e2−2qW−qb，b*=Jb/2−Bpos+(Hb−1/2)Ω/2，无Hb/未知头逆；(qb,qW,e2)=(b−b*,FW,FP)保厚度。真权重/θA/fhat/EG及完整33原源沿有限差商双向替代，保原amplitude/支撑像/全部∞运输；不把纯位置必要式称有限或空，HBx0仍开。新[4062完整N三jet与真实曲率位置行](results/R150-appendix-unit211-single-B-zero-mean-weight-recovered-complete-N-third-jet-and-true-curvature-position-row.md)保完整三阶极式/ζ/E2*/EN*误差，随b=b*回得XiN；χ始终是实际K的∂T²k(B,B)比值，系数K0(1−b*)由旧单位支付，未反χ/2z+3/新位置头。XiN及其真曲率行双向普通回返，全部33源/EG/幅度/∞运输保留；整HBx0 Hermite消去核续。三邻u0已有4060真ED/Nw、dgD²旧头、两边Y0/Y1和全原G13/H8/Ψ。新[4061实际R0四次头付款及六元幅度环境](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-R0-fourth-head-unit-and-six-amplitude-scale-environment.md)：旧整个E8普通A8E+B8E′=1沿真实帧r4=−Δ³Qs−3Δ²V全误差付r4；真H8付Γ(ν)=γ0+γ1ν，原A节点付PbarA。ellsc=λY0，q2=Y0²−2vA³Γ/(RgD r4²PbarA)，q3=ellsc³+vA³/PbarA，原两尺度关系精确双向；明确自由6/étale只属该环境，三真K边/原G13完整两列与全部其余原式仍在。新[4063最高P/N与Dmean付Jp并恢复P13尺度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md)：nσ3Λ=4FM P−4μNM+(σ1−2μ)(Λ−Rδμ)Jp−μ(σ1−2μ)ED/δ，全部P15/H10、ε0²/ε0³、Λ旧误差普通回返，付Jp及两个因子/dgD+2nμ；不反μ。真P13头dc3Jp旧付，δP与YP精确一次恢复，所有三K边、幅度及剩余27系数有限差商运输；ν三次头仍不反。4050纯支撑/ell/四源/30/Sy960/普通尾和3971/3988冻结尾不动。"
+    ]
+  ],
+  "indexEntry": "- **完整普通付款／Jp及真实P13尺度一次恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md)。三角逐边与特征式给完整最高P/N/Dmean身份；保非邻和矩误差支付Jp等头，真实δP/YP双向恢复，全部剩余原系数仍在。数学0，未闭整分歧面。",
+  "logLines": [
+    "4063纯稿399de54313590a7c3339b06689ed4e71255c4541，14918B/485行，SHA256 92274e533d1fb7379cffdec8c08b8da7846367258afe338be11793564eeafc12。根全文与三角迹/逐边/core(19)独立手核，P15/H10完整ε误差、Λ付款、全部单位和δP/YP双向差核完；数学0。",
+    "只用旧nσ3Λ付款Jp与显示因子，不除μ/新位置范数。P13旧单位头精确恢复两兼容尺度，保所有实际K4边/27系数/γ与m，ν三次头不预付；冻结Sy960尾保持。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-highest-PN-D-mean-Jp-unit-and-P13-linear-scale-recovery.md",
+      "blob": "399de54313590a7c3339b06689ed4e71255c4541",
+      "sha256": "92274e533d1fb7379cffdec8c08b8da7846367258afe338be11793564eeafc12"
+    }
+  ]
+}
