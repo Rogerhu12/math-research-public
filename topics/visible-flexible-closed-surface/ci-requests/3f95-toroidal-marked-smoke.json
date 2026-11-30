@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "experiment": "Thick waist original and independently frozen targets: actual 128-span positions, verified new geometry, and an original-metric all-grid exchange",
-  "scientific_commit": "191fe915ebc1093ab3cde88623b2e716560287ed",
-  "workflow": "5e5952822c591187e315bacce8376ad9a9752763",
+  "experiment": "R395 actual threefold physical Newton, independent 64 design, 128-span same-target refinement and both whole-field proofs",
+  "scientific_commit": "6f4bce94abc0abb2fa7cc0e23c1c9561458f9443",
+  "workflow": "ef8422b4ef774837bacbdfb5f625b52b50818988",
   "artifacts": false
 }
