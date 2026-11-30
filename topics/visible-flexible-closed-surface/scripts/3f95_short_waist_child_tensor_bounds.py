@@ -76,7 +76,7 @@ class Coeff:
             mid=(lo+hi)/2;dw=I(S.D.up(max(hi-mid,mid-lo)))/self.n
             for i,(c,der) in enumerate(zip(*self.bez[j])):
                 z=c
-                while len(z.l)>1:z=(1-mid)*z[:-1]+mid*z[1:]
+                while len(z.l)>1:z=(I(1)-mid)*z[:-1]+I(mid)*z[1:]
                 v=z[0]+I(-dw.h,dw.h)*der
                 if len(out)<=i:out.append(v)
                 else:out[i]=I(np.minimum(out[i].l,v.l),np.maximum(out[i].h,v.h))
