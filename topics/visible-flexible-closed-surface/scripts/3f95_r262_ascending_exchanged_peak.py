@@ -67,6 +67,7 @@ def run(o):
              peaks=absmod.peaks(before).tolist(),independent=before[-1],guard=true_g,new_training_reserve=GUARD,
              physical_continuous_budget=8.69,extra_shape=[len(extra["t"]),len(extra["u"])],
              guard_shape=[len(gt),len(gu)])
+    sparse_solver=module("3f95_r262_ascending_sparse_physical") if o.sparse_physical else None
     active=origin;recorded=[]
     if o.recipe is not None:
         if not o.recipe_sha or quad.digest(o.recipe)!=o.recipe_sha:raise ValueError("Different selected exchange controls")
@@ -78,32 +79,40 @@ def run(o):
         recorded=saved["controls"]
     for i in range(len(recorded)+o.steps):
         jets=[fixed.physical(m,x) for m in models];gj=fixed.physical(dense_guard,x)
-        windows,_=tail.compact.interior_supports(fixed,hist[:8],jets[:8],before[:8],guard.SPACE[0],end=1)
-        rms=list(tail.candidate_directions(hist[:8],jets[:8],before[:8],windows,selected="overlay-16-rms22"))
-        if len(rms)!=1:raise ArithmeticError("Missing actual physical RMS direction")
-        top=float(absmod.peaks(before).max())
-        extras,audit=sites.directions(fixed,models,jets,before,limit=14,common_peak=top)
-        src.emit("actual_exchanged_ray_columns",field=active["field"],sites=audit)
-        choices=[]
         given=recorded[i] if i<len(recorded) else None
-        if given is not None:
-            label=given["choice"]
-            if (given["parent"]!=active["field"] or given["step"]!=45+i or label not in ("exchange10-affine","exchange10-tangent")):
-                raise ValueError("The ten-grid physical ancestry changed")
-            d,_=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
-                            GUARD,rms[0][1],guard.controls(),relief,recorded=given,anchored=label.endswith("-tangent"),extra_seeds=extras)
-            trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,absolute=absmod,policy="union",only_line=given["line"])
-            if trial is None:raise ArithmeticError("The actual ten-grid replay failed its former nonlinear gates")
-            choices.append((*trial,label))
-        else:
-            for tangent in (False,True):
-                label="exchange10-"+("tangent" if tangent else "affine")
-                d,record=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
-                                     GUARD,rms[0][1],guard.controls(),relief,anchored=tangent,extra_seeds=extras)
-                src.emit("actual_exchanged_cone_columns",field=active["field"],method=label,**record)
+        choices=[]
+        if given is None and o.sparse_physical:
+            if i==len(recorded):src.emit("two_signed_sparse_physical_fixture",**sparse_solver.fixture())
+            for label,d,report in sparse_solver.model_directions(fixed,tail.curvature,opt,models,jets,before,dense_guard,gj,GUARD):
+                src.emit("actual_full_physical_LSMR_direction",field=active["field"],method=label,**report)
                 if d is None:continue
                 trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,refine_wall=True,absolute=absmod,policy="union")
                 if trial:choices.append((*trial,label))
+        else:
+            windows,_=tail.compact.interior_supports(fixed,hist[:8],jets[:8],before[:8],guard.SPACE[0],end=1)
+            rms=list(tail.candidate_directions(hist[:8],jets[:8],before[:8],windows,selected="overlay-16-rms22"))
+            if len(rms)!=1:raise ArithmeticError("Missing actual physical RMS direction")
+            top=float(absmod.peaks(before).max())
+            extras,audit=sites.directions(fixed,models,jets,before,limit=14,common_peak=top)
+            src.emit("actual_exchanged_ray_columns",field=active["field"],sites=audit)
+            if given is not None:
+                label=given["choice"]
+                if (given["parent"]!=active["field"] or given["step"]!=45+i or label not in ("exchange10-affine","exchange10-tangent")):
+                    raise ValueError("The ten-grid physical ancestry changed")
+                d,_=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
+                                GUARD,rms[0][1],guard.controls(),relief,recorded=given,anchored=label.endswith("-tangent"),extra_seeds=extras)
+                trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,absolute=absmod,policy="union",only_line=given["line"])
+                if trial is None:raise ArithmeticError("The actual ten-grid replay failed its former nonlinear gates")
+                choices.append((*trial,label))
+            else:
+                for tangent in (False,True):
+                    label="exchange10-"+("tangent" if tangent else "affine")
+                    d,record=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
+                                         GUARD,rms[0][1],guard.controls(),relief,anchored=tangent,extra_seeds=extras)
+                    src.emit("actual_exchanged_cone_columns",field=active["field"],method=label,**record)
+                    if d is None:continue
+                    trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,refine_wall=True,absolute=absmod,policy="union")
+                    if trial:choices.append((*trial,label))
         if not choices:break
         _,alpha,x,new,gg,label=min(choices,key=lambda c:c[0])
         num=45+i;name=f"genuine-exchanged-{num:03d}.npz"
@@ -128,6 +137,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for n in ("manifest","warm","work","released"):p.add_argument("--"+n,required=True,type=Path)
     p.add_argument("--steps",default=12,type=int)
+    p.add_argument("--sparse-physical",action="store_true",help="Use all 3150 clamped XYZ coefficients on fresh steps")
     p.add_argument("--recipe",type=Path);p.add_argument("--recipe-sha")
     o=p.parse_args()
     if not 0<=o.steps<=20 or (not o.steps and o.recipe is None):raise ValueError("Unexpected number of physical iterations")
