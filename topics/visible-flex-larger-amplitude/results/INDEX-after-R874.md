@@ -109,3 +109,5 @@
 - [R1027 The two complete cardinal caps meet the required diameter-scaled signed normal radius](R1027-diameter-scaled-normal-radius-on-both-complete-cardinal-caps.md)：已证明其正文范围，非全任务完成。
 
 - [R1028 A narrow physical two-mode joint, exact finite serial assembly, and a whole-image support estimate with the disk held](R1028-a-narrow-physical-two-mode-joint-exact-finite-serial-assembly-and-a-whole-image-support-estimate-with-the-disk-held.md)：已证明其正文范围，非全任务完成。
+
+- [R1029 A true oblique obstruction to the slipped small shoulder and a new closed metric passing all prescribed two-point tests](R1029-a-real-oblique-obstruction-and-a-new-wavy-closed-metric-passing-every-prescribed-pair.md)：已证明其正文范围，非全任务完成。
