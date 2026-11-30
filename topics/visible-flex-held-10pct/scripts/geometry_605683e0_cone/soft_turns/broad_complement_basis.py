@@ -35,7 +35,7 @@ def basis(t,L,U,m):
     return np.where(left,s0,-s0),s1,np.where(left,s2,-s2),s3
 
 
-def supplement(obj,anchor):
+def supplement(obj,anchor,fixed_gap=None):
     original=obj.initial.__func__;factory=get_cell(original,"PlanarSupportCore")
     lam=factory.flattening_settings["homotopy"]
     def core(q,corrections=(),base_mode=2):
@@ -64,7 +64,8 @@ def supplement(obj,anchor):
         c._bound_provider=guard
         c.additional_gap_breaks=[U*(1.-.22)]
         c._integration_grid=np.unique(np.r_[c._integration_grid,U*(1.-.22),2*L-U*(1.-.22)])
-        c=compensate(c,broad.target(q,lam),broad.ETA,broad.GROWTH)
+        c=(compensate(c,broad.target(q,lam),broad.ETA,broad.GROWTH) if fixed_gap is None
+           else compensate(c,float(fixed_gap),broad.ETA,0.,0.))
         c.local_material_anchor=anchor;c.local_material_coefficients=delta.copy()
         return c
     obj.initial=MethodType(replace_cell(original,"PlanarSupportCore",core),obj)

@@ -42,7 +42,7 @@ def tent(theta,L,U,eta=.06):
     return np.where(upper,-v,v),np.where(right,-p,p),np.where(upper,-d,d),np.where(right,-dd,dd)
 
 
-def compensate(c,target,eta=.06,target_lambda_derivative=None):
+def compensate(c,target,eta=.06,target_lambda_derivative=None,target_primary_derivative=2.):
     L=c.halfperiod;U=L-c.halfwidth
     old=c._phase_fields
     breaks=U*np.array([0.,eta,.5-eta,.5,.5+eta,1.-eta,1.])
@@ -60,7 +60,7 @@ def compensate(c,target,eta=.06,target_lambda_derivative=None):
         if abs(residual)<2e-14:break
         c0-=residual/J
     else:raise FloatingPointError("Gap normalization failed at the actual material angle")
-    control=(np.r_[2.,np.zeros(c._p-1)]-base["phi_p"]@(q*(sn+co)))/J
+    control=(np.r_[float(target_primary_derivative),np.zeros(c._p-1)]-base["phi_p"]@(q*(sn+co)))/J
     def phase(t):
         p=old(t);v,dp,d2,d3=tent(t,L,U,eta)
         p["phi"]+=c0*v;p["phi_p"]+=control[:,None]*v

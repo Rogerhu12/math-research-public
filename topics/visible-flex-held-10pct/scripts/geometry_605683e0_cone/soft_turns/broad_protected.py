@@ -28,7 +28,7 @@ PROFILE=Path(__file__).with_name("plateau_profile.py")
 def target(q,lam):
     return 2*q+GROWTH*lam
 
-def core_control(obj):
+def core_control(obj,fixed_gap=None):
     native=obj.initial.__func__;factory=get_cell(native,"PlanarSupportCore")
     lam=factory.flattening_settings["homotopy"]
     def core(q,corrections=(),base_mode=2):
@@ -45,12 +45,13 @@ def core_control(obj):
                 f[name][2::2]-=f[name][0]
             return f
         c._phase_fields=covariant
-        return compensate(c,target(q,lam),ETA,GROWTH)
+        return compensate(c,target(q,lam),ETA,GROWTH) if fixed_gap is None else compensate(c,fixed_gap,ETA,0.,0.)
     obj.initial=MethodType(replace_cell(native,"PlanarSupportCore",core),obj)
 
-def install(lam,level,control):
+def install(lam,level,control,fixed_gap=None):
     factory=partial(provider,halfwidth=HALFWIDTH,transition=TRANSITION,curvature=K)
-    setup=adapter(lam,level,control,core_control,factory)
+    material=core_control if fixed_gap is None else partial(core_control,fixed_gap=float(fixed_gap))
+    setup=adapter(lam,level,control,material,factory)
     def attach(obj):
         setup(obj);prior=obj.physical_core_statistics
         def measure():
@@ -60,6 +61,8 @@ def install(lam,level,control):
                            complement_window_fraction=.22,complement_source_sha256=__import__("solve").digest(Path(__file__).with_name("broad_complement_basis.py")))
             row.update(broad_outer_transition=TRANSITION,material_tent_transition=ETA,support_gap_lambda_derivative=GROWTH,
                        support_gap_q_derivative=2.,tent_control_lambda_derivative=c.tent_lambda_derivative)
+            if fixed_gap is not None:
+                row.update(frozen_core_gap=float(fixed_gap),support_gap_q_derivative=0.,actual_gap_lambda_derivative=0.)
             if lam==1 and (row["material_halfwidth"]!=HALFWIDTH or row["target_curvature"]!=K or row["core_arc_curvature_residual"]>1e-11):
                 raise ValueError("The accurate broad protected arc failed its independent return")
             return row
