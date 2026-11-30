@@ -554,3 +554,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：同一原J中的真实genus Heegner本原比较点及精确原点指数比例**：固定正d在2/7/137局部平方且L(E^d,1)≠0由Ono–Skinner Cor3直接给出；k0=−7d的完整genus除子经真实middle push到固定非挠旧Q0，真共同Kummer商使其新像Qχ,λ本原，Fricke付全−7负分量。原P=t_pQχ，GZ同J同极化及未平均class sums消全部h因子，得t_p²=L(g,1)/(√d L(gχd,1))。vλ(t_p)恰原整指数，现仅知≥1。 [完整证明](results/R1082-primitive-genus-heegner-comparison.md)。
+
+
+**R1082：原完整CW读数与真实原Heegner指数平方的精确等式**：固定正扭曲E′的真周期/导子为Ω/√d、df，严格Honda同构使(s′1/s1)^(p−1)=1；两个原完整(C)与同J GZ给t_p²=d Cnorm/Cnorm′。保全部p+1商的norm cotangent及真实Frobenius外相位，Cnorm′还原为固定非零4f′L(barψ′,1)/Ω′的单位倍。因此v(Cnorm)=2vλ(t_p)，原bad迫P至少二次λ可除；仍需∞p的一次精确性。 [完整证明](results/R1082-original-cw-heegner-index-square.md)。
