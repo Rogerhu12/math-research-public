@@ -1,0 +1,50 @@
+name: R395 two-harmonic material-moving shoulder
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/3f95-r395-dual-harmonic-whole-shoulder.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  physical_and_continuous:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ba5c34768ebe38dd22061c31c14826fdb04e4a0
+          sparse-checkout: topics/visible-flexible-closed-surface/scripts
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Enclose the true inlet, material orbit, and entire flat collar
+        working-directory: topics/visible-flexible-closed-surface/scripts
+        run: |
+          set -euo pipefail
+          echo '13e5d4d034e4d96eda0391a9e1e3bd91ad0dd4d2bc76bbcc631b9cf4d70c48a7  3f95_r262_waist_dual_harmonic_cuff.cjs' | sha256sum --check
+          node 3f95_r262_waist_dual_harmonic_cuff.cjs 4096 | tee "$RUNNER_TEMP/inlet.json"
+          echo '91d933bb91397196a9f367147c396082d580edcd85437d5be90ee4de581a93cb  '"$RUNNER_TEMP/inlet.json" | sha256sum --check
+      - name: Generate the fixed two-harmonic shoulder and evaluate its physical jets
+        working-directory: topics/visible-flexible-closed-surface/scripts
+        run: |
+          set -euo pipefail
+          echo '28d024b27841fc78208fb0222a4e35a8c177750ccd51b781fa569f0d40cbab4f  3f95_r262_waist_dual_harmonic_shoulder.py' | sha256sum --check
+          mkdir "$RUNNER_TEMP/twoharm"
+          python -u 3f95_r262_waist_dual_harmonic_shoulder.py --out "$RUNNER_TEMP/twoharm" --modes 72 --angles 304 --step .00032 --cells 144 --observation 289 457 | tee "$RUNNER_TEMP/physical.jsonl"
+          sha256sum "$RUNNER_TEMP/physical.jsonl" "$RUNNER_TEMP/twoharm/compensated-m72.npz"
+      - name: Certify all 144 radial spans and the complete material circle of that archive
+        working-directory: topics/visible-flexible-closed-surface/scripts
+        run: |
+          set -euo pipefail
+          echo '8d08883e0ca2e91a6539eaf9acd70863ccd681b90003b3fbc02ea814d80e32a5  3f95_r262_waist_dual_harmonic_gram.py' | sha256sum --check
+          python -u 3f95_r262_waist_dual_harmonic_gram.py "$RUNNER_TEMP/twoharm/compensated-m72.npz" | tee "$RUNNER_TEMP/complete-gram.json"
+          sha256sum "$RUNNER_TEMP/complete-gram.json"
