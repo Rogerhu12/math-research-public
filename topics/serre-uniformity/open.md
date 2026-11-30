@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1462](results/R1462-original-quartic-norm-translation-and-same-cusp-cyclotomic-ratio.md)原Norm平方函数的全五阶差零给真实总次数≤4，CM旋转及全部有限赋值锁L_u²[F₂]=48N(u)²[Ψ_p/c_p]。原D盘值遂为N(u)Λ；真倍二除子式保2D首项与γ(0)=[2]−3[t]，原[2]/[π]分布确定Λ=−2H₁。中心全球[F₂(P)]=β₂C_−2，在每个同Z位β₂C_−2=−6nH₁（N(b)=3n）。故QM.3化为3M_(p−3;cj)=(4β₂/3−26/(9δ²))C_−2+8n²[2]。β₂0或β_P非零皆迫C^(3)_−1在全Z分裂；β_P0、β₂非零及各局部全零仍保。
+
 [R1460](results/R1460-original-quadratic-norm-translation-and-full-denominator-splitting.md)对原Norm一次权函数F付L_u[F]=4N(u)[Ψ_p/c_p]；除p后的偶p挠除子为主，CM旋转把常数二次型降N(u)K₁，全部2/3/p赋值锁K₁=4[2]/3+[3]=−4[c_p]。同一DP.1使全部P+V的值为仿射Fp线性；每个原ℓ|Z处全部p²点的类同时为零。中心全球[F(P)]=β_P C^(3)_−1，原N.3与满3p奇Bernoulli首层给(β_P−1/(3δ))(−3πB_(p−2,ε)/2)=eΓ_M^(−s)d_s^M(A)，s=p−2。未除β_P、Bernoulli或τ；β_P0支与局部全零均保，未证仿射三方向独立。
 
 [R1457](results/R1457-original-even-division-translation-and-rational-Tate-residue.md)对偶除法函数f、任意k有理p挠V，由平移比常数类的加法性和偶性证明f(U+V)/f(U)是真pth，不须全p挠或µp。原每ℓ|Z仅在固定二次域唯一提升P̄得V、D=P−V，ψ_p(D)首项和Tate j首单位给[ψ_p(P)]=[2]+[3]/2；同一Q₆的DP.1给−[2]/3−[3]/4，所以2^16·3^9在Qℓ为pth。此为加号新零式，旧MJ.9差号右边不可直接置零。与两固定混合单位给真次数p³扩张全Z分裂；c₀0时2/3分别split而次数p⁴。负一位有理单位本已自动，未证明给定Z有违例素因子。

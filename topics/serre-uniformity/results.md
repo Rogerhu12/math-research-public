@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Norm平方的四阶平移与同尖圆分比（已证明必要式）**：[R1462](results/R1462-original-quartic-norm-translation-and-same-cusp-cyclotomic-ratio.md)原Norm平方函数的全五阶差零给真实总次数≤4，CM旋转及全部有限赋值锁L_u²[F₂]=48N(u)²[Ψ_p/c_p]。原D盘值遂为N(u)Λ；真倍二除子式保2D首项与γ(0)=[2]−3[t]，原[2]/[π]分布确定Λ=−2H₁。中心全球[F₂(P)]=β₂C_−2，在每个同Z位β₂C_−2=−6nH₁（N(b)=3n）。故QM.3化为3M_(p−3;cj)=(4β₂/3−26/(9δ²))C_−2+8n²[2]。β₂0或β_P非零皆迫C^(3)_−1在全Z分裂；β_P0、β₂非零及各局部全零仍保。
+
 - **同一移位核与原标记对数行单位（已证明）**：[R1461](results/R1461-original-shifted-kernel-and-marked-logarithmic-unit.md)同一偶窗的L_λ左核p_j=(λ−n)_j(λ+j+1)_(n−j)无基点，K_eh=−a₀C把e0准确改Q(−k)=0。P=∏₀ⁿ(X−a−r)，Π=pol∞((X^p−X)/P²)给Q=a(n!)³Π及完整Pearson常数。导真实核并锁J_−(1)的p槽得[t^p](p*J_−+n!H_+H_−)=−a²β²(n!)³/P(−k)²单位，亦为整Cartier对数行。属四源上的差因子确为(sw)^−p w²/(aβs)；这是标记log输入，尚无到ΣT_j²非零的接口。
 
 - **原Norm一次权的全挠平移与同分母处同时消失（已证明必要条件）**：[R1460](results/R1460-original-quadratic-norm-translation-and-full-denominator-splitting.md)对原Norm一次权函数F付L_u[F]=4N(u)[Ψ_p/c_p]；除p后的偶p挠除子为主，CM旋转把常数二次型降N(u)K₁，全部2/3/p赋值锁K₁=4[2]/3+[3]=−4[c_p]。同一DP.1使全部P+V的值为仿射Fp线性；每个原ℓ|Z处全部p²点的类同时为零。中心全球[F(P)]=β_P C^(3)_−1，原N.3与满3p奇Bernoulli首层给(β_P−1/(3δ))(−3πB_(p−2,ε)/2)=eΓ_M^(−s)d_s^M(A)，s=p−2。未除β_P、Bernoulli或τ；β_P0支与局部全零均保，未证仿射三方向独立。
