@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **FIRST登记／2+2真实ε+∩ξ0的完整七低原值** — [2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542-input.md)及[完整源码](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542.py)：固定[n1A,p1A,LA,LBN,LBP,LN,FQ]全成，实际x*/整C/D二次及15原＋Xi/J0共17标签，四次有限投影全返。一次QQ(D)[s]七源联合、最终实际分母/全部乘子普通返回，止于未付纯D或完整s-gcd，不开字段尾。9275ecc0/47729B/SHAb59d3213，输入b20926c2/15490B/SHA3bd5331c；0数学预跑，120s/1GiB/135含导入。交换只给ε−y0，另两组合保。
+
 - **纯证明／unit211 e2第二原中心、整相位下降与三阶接触位置式** — [R150-appendix-unit211-one-four-double-contact-second-original-center-phase-descent-and-third-contact-position-model.md](results/R150-appendix-unit211-one-four-double-contact-second-original-center-phase-descent-and-third-contact-position-model.md)：实际四列的完整湮灭模K^-1(f4·H0O1)，第二ν=K^-1(Yf4)以νU真实单位付款dν；相位由同位置整环唯一恢复，QR/KR/JR均给完整原误差。实际quartic pencil由V/H/位置恢复，ν/n逐列反向保true Ajet、∞、H重根与尺度。c43abc1d/11647B/SHA6d8a1b59，0程序，未宣整e2空。
 
 - **纯证明／rankH5单五重原三角恢复与完整mean双曲线** — [R150-appendix-essential-four-local-five-unit-rank-five-original-triangular-recovery-and-mean-conic.md](results/R150-appendix-essential-four-local-five-unit-rank-five-original-triangular-recovery-and-mean-conic.md)：同一τ/K核的真实P0/P1/P2/E0/E1/P3/E2在已付κ/p/h局部化双向等价于完整系数恢复与F=24ρ²+69ρχ+42χ²+40ρ+2χ+18；AB=27F−2774付两个线性单位，整F曲线以Aunit双向参数化，81Aq²+ph(A²+296A+22192)=0保q0。11666B/SHA c6b467c4，0数学程序；仅七源等价，余原梯度/固定K仍开。

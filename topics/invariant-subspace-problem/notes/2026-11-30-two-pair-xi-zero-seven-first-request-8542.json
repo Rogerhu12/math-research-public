@@ -1,0 +1,43 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-two-pair-xi-zero-seven-3916-first",
+  "scope": "epsilon plus intersect xi zero",
+  "blockSwapScope": "epsilon minus intersect y zero",
+  "otherChartAndZeroFaceCombinationsRetained": true,
+  "source": "2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542.py",
+  "input": "2026-11-30-unit-four-unique-two-pair-xi-zero-seven-low-original-values-first-8542-input.md",
+  "sourceBlob": "9275ecc05a12c1d4669fe11b0147e97621f20330",
+  "sourceBytes": 47729,
+  "sourceSha256": "b59d3213657c535bbadd238da5f96bb427b2b8abe242a48f108a8840a80b6ea5",
+  "inputBlob": "b20926c2c4edfeda94add1dc7c4c1e6493790084",
+  "inputBytes": 15490,
+  "inputSha256": "3bd5331ce8b76f81330e2be82c86afb16e856b754e95d0c637a2211140056cdb",
+  "priorMathematicalInvocations": 0,
+  "staticASTOnly": true,
+  "fixedSevenSourceOrder": [
+    "n1A",
+    "p1A",
+    "LA",
+    "LBN",
+    "LBP",
+    "LN",
+    "FQ"
+  ],
+  "completeOriginalLabels": 15,
+  "addedActualXiFaceAndJ0Definition": true,
+  "originalTagCount": 17,
+  "ordinaryProjectionSteps": 4,
+  "completeWeightAlgebraDimension": 4,
+  "completeCDQuadraticAndOriginalScale": true,
+  "newFaceUnitJWithOrdinaryWitness": true,
+  "genericSameBlockDifferenceUnit": false,
+  "oldFailedSixSourceTargetReplayed": false,
+  "actualFinalScope": "ordinary seven-source necessary pure D cover or whole unpaid bivariate gcd; no factorization or fields",
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsAndDefinitionsIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}
