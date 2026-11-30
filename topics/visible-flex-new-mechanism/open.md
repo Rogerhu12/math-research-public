@@ -109,3 +109,7 @@ R875/R882/R886/R899/R905、R927中央/trim传播、R915原R910高度指标、R92
 ### 完整肩的原径速度与剩余横向条件
 
 [新早铰链完整肩的原径速度](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)对真实R=1.005/E=.505两圈证全p/t弦<1.65与原L>1.72。由原F0逐点起，早时异支三向IFT闭合、后时完整四个正指数矩及真弧长反标，构造全角/全时周期C²位置图，匹配两硬片二jet且精确g_ss。新turn在该存在证明中为解析单位速度，保留初微弯可用其真速度；有限新五次不自动授精确g_ss。积分分部给C²正则而不假定三阶。细方向网可高曲率，未证横Gram、秩二、嵌入或reach；实际后继只用低频真实方向和全曲率/球，不把该存在网当数值合格。
+
+### 新材料配准下的完整早铰肩
+
+[同标签双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给任意概率权的proper/improper两下界、分别拟合的有限上界、精确binary四元数PSD及真实位置误差扣除；D0<2.682时足够材料下界.8046，δE另用真实弦长增量。七个新科学文件从早铰真实四数组恢复，完整肩三端矩低频空间方向、原材料反图及两手性同解；新全角/时间节点与中点的三Gram、曲率、全序球继续实量，不再使用H/旧tip接受门。finite comparison和连续完成明确分开，旧tip只保历史。

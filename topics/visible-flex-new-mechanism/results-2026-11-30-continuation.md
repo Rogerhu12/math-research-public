@@ -543,3 +543,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R940C：两材料速度与真实空间步](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)：Lie_h、原物理双曲率、完整有限应力和全盘正图；仍须新实体全门。
 
 [R938：全角全时原径速度](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)：原F0、真两硬圈与C²二jet，精确g_ss；横Gram/秩/曲率/嵌入仍开。
+
+[R938：两手性同标签配准](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)：加权全刚体下界、有限显式拟合上界、两分支有理PSD及真正几何误差扣除；新完整肩源同步实际启动。

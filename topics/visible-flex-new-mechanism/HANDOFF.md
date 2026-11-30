@@ -32,7 +32,6 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，$E(3)$�
 
 ## R940B：原B固定g，真11空间3图
 
-[真9袖片](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md)：run46480009836从7加2至9空间3图，158821076306ns；官档15406483707/SHA3f6d3eec…。独119×269 η.2526861320，D10.242891829、κτ.874831225。旧宏3.17547935不等于新δmat。
 [真实第十一空间体](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md)：run46483652941/job142077337736从9加2至11空间3图；996130603290新ns，官档15408949691/19188310B/SHAced85b5d…。独127×281/47489标签η.24367692828047716，RMS.1924881743731961，峰(2.4246031746031744,4.656399314871602)；D10.242913910879034、κτ.8748452197231259、有限球4.440892098500626e−16。旧未配准宏3.1753644623341297、伙伴+.17355387954668355只记旧规则，新δmat与δE未测。保真实两组邻条系数及原固定g，后继从该11体和新谱峰继续。
 [完整可展袖](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)保其原全正角lift前提，全部六迹与变D误差实取。
 
@@ -48,12 +47,13 @@ run46485861287直接从真16求 [全自由盘Dirichlet](results/R940C-the-full-f
 ## R938：同一λ4初g、新早铰链和完整肩
 
 [共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)：完整数学及实际有限F0有D0<2.682。run46483520697的624有理控制全正，30559990ns；官档15409141793/SHA10486121…，原19端量复用。足够reach目标.2682，足够新材料幅度.8046。
-[旧18步父](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md)：run46476801052为18工作/0全门、570293873531ns；真base23335548…/nodea2c9b69d…，原中时曲率峰保留。
 
 [新早铰链](results/R938-an-earlier-lower-disk-hinge-and-two-length-controlled-terminal-meridians.md)保真F0及两迹，A−.40/r.32/角.78；上盘Ry(.65t)+(.10t,0,−.36t)。原静片只是本输入选择；解析硬盘/两球余>.577，两对径各有真长/端迹/曲率界，不授共同肩。
 [全角径速](results/R938-prescribed-radial-speed-over-the-entire-earlier-hinge-shoulder.md)给全p/t原F0、完整硬二jet及精确g_ss；原长>1.72/弦<1.65，早时三矩IFT、后时正四矩及真反标。解析单位turn与有限五次真速度分清；没有横Gram、秩二、曲率或嵌入结论。实际用低频方向和真实曲率/全球，不以高曲率存在网充数。
 
 [早铰完整肩的实际返回](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md)：run46484735485/job142081141250为25时点/100试/0工作/0全门，610290953490新ns；真0/.4/1种中选0，官档15410895985/214024B/SHAdaff2810…。原材料末η3.521255426、角Gram3.412863904，κτ9.577661681、球比1.561534284。硬盘相互侵量−.1456756435改善，但肩对下盘+.0325919493，未成完整族；旧tip比.337076813仅历史，新δmat未测。真实increment f0815423…/clock9df21b83…与原两数组完整保存；后继用该实际父的全肩低频矩与真正双手性配准。
+[同标签双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给任意概率权的proper/improper两下界、分别拟合的有限上界、精确binary四元数PSD及真实位置误差扣除；D0<2.682时足够材料下界.8046，δE另用真实弦长增量。七个新科学文件从早铰真实四数组恢复，完整肩三端矩低频空间方向、原材料反图及两手性同解；新全角/时间节点与中点的三Gram、曲率、全序球继续实量，不再使用H/旧tip接受门。finite comparison和连续完成明确分开，旧tip只保历史。
+
 原强制正径/对径排除只限旧下盘及原具体上姿；原全角解析领宽1/4096/三Gram<1e−11不转授新铰或finite原函数。旧半幂障碍不排一般C²。
 
 ## 仍须完成
