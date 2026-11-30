@@ -56,7 +56,7 @@ try:
     out={"schema":"two-complete-production-logs-first-field-difference","jobs":logs,"normalization":"Only run137-host/run138-host in path strings normalized before comparing each original decoded JSON field. Terminal arrays never read from a SHA.","environment_lines":[meta_a,meta_b],"before_first_delta":[],"differing_events":[],"unaligned":[],"matched_labels":[],"n":[len(a),len(b)]}
     for tag,i,j,s,t in SequenceMatcher(None,[x[1] for x in a],[x[1] for x in b],autojunk=False).get_opcodes():
         if tag!="equal":
-            out["unaligned"].append([tag,[(r[0],r[1]) for r in a[i:j]],[(r[0],r[1]) for r in b[s:t]]); continue
+            out["unaligned"].append([tag,[(r[0],r[1]) for r in a[i:j]],[(r[0],r[1]) for r in b[s:t]]]); continue
         for x,y in zip(a[i:j],b[s:t]):
             ds=list(differences(clean(x[2]),clean(y[2])))
             out["matched_labels"].append([x[0],y[0],x[1],len(ds)])
