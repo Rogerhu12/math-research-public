@@ -127,3 +127,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：真coaugmentation负号wedge虽在每个循环子群消失，却由原B_t(X1,Z)单位检出于H¹(G,Sel∞U)，不能推出额外有限负Sha。 [完整证明](results/R1084-the-essential-negative-wedge-survives-in-infinite-selmer-cohomology.md)。
 
 已证明：真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。 [完整证明](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)。
+
+已证明：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。 [完整证明](results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)。

@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:02:45 UTC，main 30323ba09d56ab4966fec246a886b9ac18aef839。
-私库：2026-11-30 23:02:45 UTC，main 961da89469232d079c850f71abcf375d84e4f398。
+公开：2026-11-30 23:02:47 UTC，main 56890ebf02460b08c6a967a8d03f211a166183f7。
+私库：2026-11-30 23:02:47 UTC，main 961da89469232d079c850f71abcf375d84e4f398。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -55,3 +55,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 ## 本轮已核并逐条发表
 
 [old-plane-finite-sha-order](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)：真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。
+
+[signed-brauer](results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。
