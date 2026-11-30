@@ -195,3 +195,5 @@
 - **R1076** [完整证明及其适用范围](R1076-lorentz-closed-spatial-rings-with-the-true-mast-angular-metric.md)。
 
 - **R1077** [完整证明及其适用范围](R1077-opposite-signed-angular-velocities-close-both-diagonal-walls-with-zero-mean-shear-and-both-real-end-frames.md)。
+
+- **R1078** [完整证明及其适用范围](R1078-a-rotating-positive-curvature-path-excludes-rigid-inner-sleeves-and-the-free-cuff-preserves-the-macroscopic-sphere.md)。
