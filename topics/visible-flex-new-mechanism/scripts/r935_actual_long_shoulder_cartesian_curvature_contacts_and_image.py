@@ -132,14 +132,46 @@ def gram(report,C,reference):
             lambda k,i:dict(C.labels(k),spectrum=w[i].tolist(),actual_G=C.g[k].tolist(),fixed_M=M[i].tolist()))
 
 
+def inner_ball_diameter(R,C,D0,dD0,phase0_pair):
+    # Upper annulus cross(y,p) points toward the bounded body, opposite on its mirror.
+    # The static disks use Cartesian x,y with upward cross product on both components.
+    exterior_start=(2*C.nr-1)*C.np;ntop=len(C.full['caps'][0]['six'])
+    inward=np.ones(len(C.Y));inward[C.nr*C.np:exterior_start]=-1.
+    inward[exterior_start:exterior_start+ntop]=-1.
+    n=C.normal*inward[:,None];tau=RATIO*D0;center=C.Y[:,0]+tau*n
+    width,ends=diameter_pair(center);i,j=ends
+    if not width>0:raise ValueError('coincident sampled inward centers')
+    if C.beta==0.:
+        D=D0;outer=phase0_pair;dD=dD0
+    else:
+        D,outer=diameter_pair(C.Y[:,0]);dD=np.zeros(C.basis.count)
+        if R.gradient:
+            J=C.columns(outer);a,b=outer
+            dD=(J[0,:,0]-J[1,:,0])@((C.Y[a,0]-C.Y[b,0])/D)
+    def grad(_):
+        indices=np.asarray(ends);J=C.columns(indices)
+        dn=C.normal_jac(indices,J)*inward[indices,None,None]
+        dc=J[:,:,0]+tau*dn+n[indices,None]*(RATIO*dD0[None,:,None])
+        dw=(dc[0]-dc[1])@((center[i]-center[j])/width)
+        return ((dw+2*RATIO*dD0)/D-(width+2*tau)*dD/D**2)[None]
+    R.add('inner_diameter',[(width+2*tau)/D-1.],[i],grad,
+          lambda *_:dict(phase=C.beta,reference_diameter=D0,phase_diameter=D,source=C.labels(i),target=C.labels(j),
+             inward_center_diameter=width,endpoint_normals=[n[i].tolist(),n[j].tolist()],
+             outer_extrema=[C.labels(outer[0]),C.labels(outer[1])],necessary_span=width+2*tau))
+
+
 def evaluate(S,grid,phases,screen,*,derivatives):
     clouds=[Mesh(S,grid,b) for b in phases];C0=clouds[0]
     if phases[0]!=0 or phases[-1]!=np.pi:raise ValueError('both genuine endpoint phases required')
-    D,pair=diameter_pair(C0.Y[:,0]);i,j=pair;J=C0.columns(pair)
-    dD=(J[0,:,0]-J[1,:,0])@((C0.Y[i,0]-C0.Y[j,0])/D)
+    D,pair=diameter_pair(C0.Y[:,0]);i,j=pair
+    dD=np.zeros(C0.basis.count)
+    if derivatives:
+        J=C0.columns(pair)
+        dD=(J[0,:,0]-J[1,:,0])@((C0.Y[i,0]-C0.Y[j,0])/D)
     R=Report(screen['active_per_group'],derivatives);M=S.base.reference(grid.y)['M']
     for C in clouds:
         gram(R,C,M);geometry(R,C,D,dD)
+        if screen.get('inner_center_diameter',False):inner_ball_diameter(R,C,D,dD,pair)
     # True vertex-to-whole-triangulation distance in both orders at phase pi.
     Cpi=clouds[-1];q=separation(C0.full,Cpi.full,.30*D)
     source=q['witness']

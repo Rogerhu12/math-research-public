@@ -119,9 +119,10 @@ def evaluate(S,grid,phases,screen,*,derivatives):
     return out,rows+R.rows
 
 
-def verify_rows(S,cfg,grid):
+def verify_rows(S,cfg,grid,*,rebuild=None):
     """Two independent centered controls at fixed labels; all weak patches use their own actual curvature."""
     from r935_spatial_splines_across_the_long_shoulder_and_free_waist import SpatialSurface
+    if rebuild is None:rebuild=lambda q:SpatialSurface(S.parent,S.basis,q)
     rules=cfg['extra_rows'];ph=.71
     class Probe:
         def __init__(self,deriv,direction):
@@ -144,8 +145,8 @@ def verify_rows(S,cfg,grid):
         d=np.cos(seed+np.arange(len(S.q))*np.sqrt(2.))+np.sin(seed*np.arange(len(S.q)))
         d/=np.linalg.norm(d);eps=cfg['jacobian_step']
         p=probe(S,d,True)
-        hi=probe(SpatialSurface(S.parent,S.basis,S.q+eps*d),d,False)
-        lo=probe(SpatialSurface(S.parent,S.basis,S.q-eps*d),d,False)
+        hi=probe(rebuild(S.q+eps*d),d,False)
+        lo=probe(rebuild(S.q-eps*d),d,False)
         fd=(np.asarray(hi.value)-np.asarray(lo.value))/(2*eps)
         analytic=np.asarray(p.diff);error=abs(fd-analytic)/np.maximum(1.,np.maximum(abs(fd),abs(analytic)))
         groups={}

@@ -235,3 +235,7 @@
 - [R940B 同g S弯、等长经线与自由全肩](results/R940B-equal-length-meridians-on-a-returned-vertical-spine.md)：全中央E精确、完整初形.1D reach/宏动/H/刚体商，F/G保留；原98冻结点>1e−6障碍已完整说明。
 
 - [R938 两段单位切场、三维端点矩与真实中圈](results/R938-two-unit-speed-meridional-bridges-through-a-middle-angular-lobe.md)：同一连续场守两真实开口/中间开段及径E，有限公共六jet及整壳剩余条件直接求解。
+
+### R935：真实三维端点矩的有限空间变化
+
+[原结果§4](results/R935-a-retimed-waist-and-three-spatial-endpoint-moments.md)给出同时变速度、方向和腰位置时的三矩隐式导数，并对同一个公共位置场微分；有限节点范数不等同连续E等距。[新材料16步](notes/2026-11-30-r935-sixteen-spatial-changes-on-the-retimed-meridian-material.md)仍未达到全门，H6接其真实末态继续。
