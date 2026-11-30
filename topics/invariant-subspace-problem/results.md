@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **实际 FIRST 完整返回／整 Gamma0 的普通 C58 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md)。run46407488773/job141809498242/1，0.264770063s、exit0，14记录全成；全15真实Quad/八固定来源及全部实际DEN回返D64，剥仅已付K6后保整C58原重数。不是Gamma0空；无本次失败尾，后继须独立整C58输入。
+
 - **新 FIRST 登记／整 Gamma0 的全十五来源与固定八源普通纯 x 覆盖** — [4031登记](notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-registration-8542.md)。854行源/463行输入全文根审，登记前0调用；固定一次S^deg(g)，实际分母全清回15个原标签，未知纯x因子全保。120s/1GiB/135，待实际结果。
 
 - **纯普通二 jet／单 B 零均值图的负半权排除与 marked 根单位** — [R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md](results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md)。同固定K的真实Q/U与自极一jet付H′(B)和真实φQ″；完整covariant二jet付2b+1及真实切向alpha。精确e2旧尺度与Z−R差来源保全部厚度，H另一marked根S与A/B/C/Z/R全分离，当前图判别式付；未称HBx0整空，0数学执行。

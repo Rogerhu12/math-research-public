@@ -1,0 +1,35 @@
+{
+  "number": 4032,
+  "message": "ISP 4032: record the completed Gamma-zero first and entire ordinary C58 cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Gamma0-C58-FIRST-result-4032-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Gamma0-C58-FIRST-result-4032-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4032 Γ0仅整C58必要；4031前读25f440608c510983d26a988019978669a2546a25；4016/4020 t,v−p付/Δ入I；4028同y原27/六mean，4030 HB二jet/S；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2原p0整C43已闭；4016整t0全C39闭付t并给Δ入I，4020整v=p闭付一般v−p。4029整Γ0两参数恢复后，现[4032唯一FIRST实际得到整C58普通必要覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md)：run46407488773/job141809498242/1，0.264770063s/exit0/RSS35032，14数学记录全成，无失败或未返回目标。全部15自由Quad原值先成、15奇/7零恢复实返；固定8源gcd度3,0,0,0,0,0,0,0，唯一S^0=1。真实未知分母全清为D64，15 NUM/实际DEN/RAW/Rat/Quad返回同目标；只剥五已付x支持的Kpaid6，保C58/59项全重数，hash70dfc1579799c44eb90699cecc618906dd933398e5701d522048efdb53f5e1ee。最终非零原标签PB/PB1，cert7082e7c4151148ea5a65fe12e63b7268c963e5276fb173e226c4da1369f4f431。没有称Γ0闭；新整C58全部字段/原重数输入静态准备，禁止预因式。Γ非零/J0恢复纯稿根已核待推；旧资源尾仍冻，其它分拆及普通ISP开放。"
+    ]
+  ],
+  "indexEntry": "- **实际 FIRST 完整返回／整 Gamma0 的普通 C58 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md)。run46407488773/job141809498242/1，0.264770063s、exit0，14记录全成；全15真实Quad/八固定来源及全部实际DEN回返D64，剥仅已付K6后保整C58原重数。不是Gamma0空；无本次失败尾，后继须独立整C58输入。",
+  "logLines": [
+    "4032记录4031唯一实际run46407488773/job141809498242/attempt1，注册main25f440608c510983d26a988019978669a2546a25；数学前11:14:55.588617真实pull读该提交、两README无差异。实际11:14:55.755400–11:14:56.020355，0.264770063s/exit0/RSS35032，stdout66617B hashadbf70dca1f9e68fec439a63d5d16ed29e2bae0c7f3216b964c7cfb80f3d5a60，stderr0，14数学记录全成。",
+    "全15原Quad值、15奇零和7恢复零先返；固定8源K-gcd度3,0,0,0,0,0,0,0，后六源仍真实扫描。唯一目标S^0=1，真实QQ(x)清算D64/62项 hash95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1，15 NUM/实际DEN/RAW/Rat/Quad全部返。",
+    "只剥五已付x支持的Kpaid6/4项 hash61577682a946a6aed56f19a0d498476883cc8653ee33641429b5f14e54b7e4f2，整C58/59项 hash70dfc1579799c44eb90699cecc618906dd933398e5701d522048efdb53f5e1ee全重数保；最终非零PB/PB1标签，cert7082e7c4151148ea5a65fe12e63b7268c963e5276fb173e226c4da1369f4f431。",
+    "本次无失败/未返回尾，只有必要C58，未称Γ0空；新整C58全部字段/原重数FIRST须完整静审/独立登记且成功输入重建全计新预算，严禁预因式。完整元数据0f5078247000a032506e26c9cc1ea5c6f3e3e0e1保存14记录；旧冻结尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md",
+      "blob": "b25434f45c51c5da09e39443e73c6f6cd5e47a8e"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-metadata-8542.json",
+      "blob": "0f5078247000a032506e26c9cc1ea5c6f3e3e0e1"
+    }
+  ]
+}

@@ -1,0 +1,4069 @@
+{
+  "conclusion": 4031,
+  "runId": 46407488773,
+  "jobId": 141809498242,
+  "attempt": 1,
+  "registrationCommit": "25f440608c510983d26a988019978669a2546a25",
+  "helperCommit": "8fa87d963ff823be473a1bdd53df5d9cbc95e3ad",
+  "preMathPull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "25f440608c510983d26a988019978669a2546a25",
+    "utc": "2026-11-30T11:14:55.588617+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261130-unit32-entire-gamma-zero-fixed8-4031-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "25f440608c510983d26a988019978669a2546a25",
+    "sourceSha256": "826fcb6c3433b4f5e58e6a5b5708d1e252e30545682a556c1a56511b0e2bdffb",
+    "sourceBytes": 29516,
+    "inputSha256": "28458772b49291db554af830fd24700c5f192c16ab3b21d5eb3bee009526dbda",
+    "inputBytes": 15523,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-30T11:14:55.755400+00:00",
+    "endUTC": "2026-11-30T11:14:56.020355+00:00",
+    "elapsedSeconds": 0.2647700630000003,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 35032,
+    "stdoutBytes": 66617,
+    "stdoutSha256": "adbf70dca1f9e68fec439a63d5d16ed29e2bae0c7f3216b964c7cfb80f3d5a60",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "temporaryFiles": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1091,
+      "sha256": "81a88a2ee143392ed162c26d8b7774a37d25cdb8339bf9244db9fe51dcb97b97"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 66617,
+      "sha256": "adbf70dca1f9e68fec439a63d5d16ed29e2bae0c7f3216b964c7cfb80f3d5a60"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "returnedRecordCount": 14,
+  "allMathRecords": [
+    {
+      "activeSourceCount": 8,
+      "addressSpaceBytes": 1073741824,
+      "baseParameter": "x",
+      "coefficientOutput": false,
+      "dependency": "python-flint",
+      "exactDeltaSource": "published original Delta*t source plus entire t-zero closure",
+      "exactQuadraticAlgebra": "QQ(x)[K,t]/(t^2-VGamma(x,K))",
+      "face": "ORIGINAL_RANK_FIVE_ALL_UNIT_THREE_PLUS_TWO_GAMMA_ZERO",
+      "innerSeconds": 120,
+      "mathematicalInvocation": 1,
+      "newGoal": "FULL_FIFTEEN_FREE_QUADRATIC_VALUES_FIXED_EIGHT_QQX_K_ORDINARY_COVER",
+      "noChosenSquareRoot": true,
+      "noOldMathematicalEntryInvoked": true,
+      "noPreExecutionOrPilot": true,
+      "originalSourceCount": 15,
+      "outerSeconds": 135,
+      "polynomialParameter": "K",
+      "python": "3.12.14",
+      "seconds": 0.009140501000000967,
+      "stage": "START",
+      "target": "literal S^degree(whole fixed eight-source gcd in QQ(x)[K])"
+    },
+    {
+      "VGamma": {
+        "denominator": {
+          "degree": 5,
+          "sha256": "8d056991bdb53a29c118d4770aa2eca00417242a81d0efcd7e03c496ffcaa7fb",
+          "terms": 6
+        },
+        "numerator": {
+          "degree": [
+            6,
+            1
+          ],
+          "sha256": "62aa409a36a8254933899cc7e81ffbdd7dbae1efe2e64ca383e184517c20d590",
+          "terms": 13
+        }
+      },
+      "actualP2OverThreeLeadingCoefficient": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            3,
+            0
+          ],
+          "sha256": "f8de67df65670fa914820a162eba1e8a579bcf4fd76e380f0d8c907eac4952e6",
+          "terms": 3
+        }
+      },
+      "allTrueOddJetsAndT1SquareRetained": true,
+      "exactCoefficientAlgebra": "QQ(x)[K,t]/(t^2-VGamma(x,K))",
+      "exactPhysicalAlgebra": "epsilon^3=0 TIMES delta^2=0",
+      "noChosenRootOrTInverseInPhysicalFormation": true,
+      "seconds": 0.10588148600000125,
+      "sourceCount": 15,
+      "sourceOrder": [
+        "P0",
+        "P1",
+        "P2",
+        "P_at_B",
+        "P_B_first",
+        "N0",
+        "N1",
+        "N2",
+        "N_at_B",
+        "N_B_first",
+        "E0",
+        "E1",
+        "E2",
+        "E_at_B",
+        "E_B_first"
+      ],
+      "sourceProfiles": [
+        {
+          "constant": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          "index": 0,
+          "label": "P0",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          "index": 1,
+          "label": "P1",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          "index": 2,
+          "label": "P2",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 14,
+              "sha256": "58d2c712710d780e9c90ce7997480f61f5cb111431e4a891b9c25d86b3a940fa",
+              "terms": 13
+            },
+            "numerator": {
+              "degree": [
+                17,
+                3
+              ],
+              "sha256": "ed521877a9b047452383d99773271252061b1cf7bc16556c2e33a5ba1a2c869f",
+              "terms": 60
+            }
+          },
+          "index": 3,
+          "label": "P_at_B",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 12,
+              "sha256": "0fdbac15413864f2b77bbfcc66cc7d3e7c52ce8c61fa02f28b94d0ba8908182a",
+              "terms": 12
+            },
+            "numerator": {
+              "degree": [
+                17,
+                4
+              ],
+              "sha256": "479836c1dae1297d84651f59dcc72bb9bb9a829c6890b156101852668b5035ca",
+              "terms": 72
+            }
+          },
+          "index": 4,
+          "label": "P_B_first",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          "index": 5,
+          "label": "N0",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          "index": 6,
+          "label": "N1",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 8,
+              "sha256": "738dff60349dd9bbc4915bdcb29dabe00bddac59e34b17039b1913ae0a1f3f6c",
+              "terms": 9
+            },
+            "numerator": {
+              "degree": [
+                13,
+                3
+              ],
+              "sha256": "953fa39e70ebea389c5868caf5e557f01a961eb8b8b49b6823f9f7f1131a2009",
+              "terms": 48
+            }
+          },
+          "index": 7,
+          "label": "N2",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 14,
+              "sha256": "58d2c712710d780e9c90ce7997480f61f5cb111431e4a891b9c25d86b3a940fa",
+              "terms": 13
+            },
+            "numerator": {
+              "degree": [
+                18,
+                4
+              ],
+              "sha256": "7f64d310d434420f998115553d16b5c491dc2e45f138857f55633c0da92ee435",
+              "terms": 76
+            }
+          },
+          "index": 8,
+          "label": "N_at_B",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 13,
+              "sha256": "e8b5f289d6e67e548f8186646d361450cb9bf2ae0e7f235fd3b904b6993dca1d",
+              "terms": 13
+            },
+            "numerator": {
+              "degree": [
+                19,
+                4
+              ],
+              "sha256": "b2c724e3e9686e5cc9928082f431ae1b77b71fcef82d515468bcdf6fbeaebdd3",
+              "terms": 81
+            }
+          },
+          "index": 9,
+          "label": "N_B_first",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          "index": 10,
+          "label": "E0",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          "index": 11,
+          "label": "E1",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 10,
+              "sha256": "7dbd553753748dfe588d96045545ed18b31ae6705adb9e9ff5613b4fe656eebf",
+              "terms": 10
+            },
+            "numerator": {
+              "degree": [
+                14,
+                3
+              ],
+              "sha256": "6ac3895e15f93daebdad2a5fa65d587f8cce8789585e29a089fcc83636985461",
+              "terms": 51
+            }
+          },
+          "index": 12,
+          "label": "E2",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 10,
+              "sha256": "f3477c611592a66dfa37360074572b36f1f4e2f9d47863ad1bb3f33a350decf9",
+              "terms": 9
+            },
+            "numerator": {
+              "degree": [
+                13,
+                3
+              ],
+              "sha256": "6dc03129113364fb30d09dddc88c5f7bd0ec6143ba8d9b5e088253ac152b47af",
+              "terms": 44
+            }
+          },
+          "index": 13,
+          "label": "E_at_B",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        },
+        {
+          "constant": {
+            "denominator": {
+              "degree": 10,
+              "sha256": "7dbd553753748dfe588d96045545ed18b31ae6705adb9e9ff5613b4fe656eebf",
+              "terms": 10
+            },
+            "numerator": {
+              "degree": [
+                15,
+                3
+              ],
+              "sha256": "a1956ed0b8578e39d06a2a4ae862e48a372ed6ad2ad8a5a38e35b3c6ebdcd07f",
+              "terms": 52
+            }
+          },
+          "index": 14,
+          "label": "E_B_first",
+          "tCoefficient": {
+            "denominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "numerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        }
+      ],
+      "stage": "ALL_FIFTEEN_ACTUAL_FREE_QUADRATIC_ORIGINAL_VALUES_FORMED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 12821,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 0,
+        "ordinaryNumeratorReturns": 11,
+        "ordinaryPolynomialDivisions": 0,
+        "originalOddCoefficientReturns": 0,
+        "originalRawReturns": 0,
+        "originalSourceScans": 0,
+        "paidDenominatorReturns": 23,
+        "physicalDefinitionReturns": 15,
+        "restoredZeroReturns": 0
+      }
+    },
+    {
+      "VNumeratorPaidOnlyByOriginalTUnitAndP2Restoration": true,
+      "activeCount": 8,
+      "activeOrder": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14
+      ],
+      "actualVDenominator": {
+        "degree": 5,
+        "sha256": "8d056991bdb53a29c118d4770aa2eca00417242a81d0efcd7e03c496ffcaa7fb",
+        "terms": 6
+      },
+      "actualVNumerator": {
+        "degree": [
+          6,
+          1
+        ],
+        "sha256": "62aa409a36a8254933899cc7e81ffbdd7dbae1efe2e64ca383e184517c20d590",
+        "terms": 13
+      },
+      "literalPaidSupport": {
+        "degree": [
+          12,
+          1
+        ],
+        "sha256": "7bdf6953652ce30c145c4484b45eb4c69067b33267b0669a209194c0692f580c",
+        "terms": 23
+      },
+      "maxActiveKDegree": 4,
+      "noExtraSourceOrHead": true,
+      "oddCoefficientReturnCount": 15,
+      "physicalDenominatorSupportOnlyPaidFiveXFactors": true,
+      "pureXPaidSupport": {
+        "degree": 6,
+        "sha256": "de16bb1d8c4bced44fc8c3ad01cb97b6645147aaa7e258f2dbce10104a7147e8",
+        "terms": 6
+      },
+      "recoveredZeroIndices": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        10,
+        11
+      ],
+      "seconds": 0.10993540999999851,
+      "sourceCount": 15,
+      "sourceProfiles": [
+        {
+          "actualDenominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "actualNumerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          },
+          "index": 0,
+          "label": "P0"
+        },
+        {
+          "actualDenominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "actualNumerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          },
+          "index": 1,
+          "label": "P1"
+        },
+        {
+          "actualDenominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "actualNumerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          },
+          "index": 2,
+          "label": "P2"
+        },
+        {
+          "actualDenominator": {
+            "degree": 14,
+            "sha256": "58d2c712710d780e9c90ce7997480f61f5cb111431e4a891b9c25d86b3a940fa",
+            "terms": 13
+          },
+          "actualNumerator": {
+            "degree": [
+              17,
+              3
+            ],
+            "sha256": "ed521877a9b047452383d99773271252061b1cf7bc16556c2e33a5ba1a2c869f",
+            "terms": 60
+          },
+          "index": 3,
+          "label": "P_at_B"
+        },
+        {
+          "actualDenominator": {
+            "degree": 12,
+            "sha256": "0fdbac15413864f2b77bbfcc66cc7d3e7c52ce8c61fa02f28b94d0ba8908182a",
+            "terms": 12
+          },
+          "actualNumerator": {
+            "degree": [
+              17,
+              4
+            ],
+            "sha256": "479836c1dae1297d84651f59dcc72bb9bb9a829c6890b156101852668b5035ca",
+            "terms": 72
+          },
+          "index": 4,
+          "label": "P_B_first"
+        },
+        {
+          "actualDenominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "actualNumerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          },
+          "index": 5,
+          "label": "N0"
+        },
+        {
+          "actualDenominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "actualNumerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          },
+          "index": 6,
+          "label": "N1"
+        },
+        {
+          "actualDenominator": {
+            "degree": 8,
+            "sha256": "738dff60349dd9bbc4915bdcb29dabe00bddac59e34b17039b1913ae0a1f3f6c",
+            "terms": 9
+          },
+          "actualNumerator": {
+            "degree": [
+              13,
+              3
+            ],
+            "sha256": "953fa39e70ebea389c5868caf5e557f01a961eb8b8b49b6823f9f7f1131a2009",
+            "terms": 48
+          },
+          "index": 7,
+          "label": "N2"
+        },
+        {
+          "actualDenominator": {
+            "degree": 14,
+            "sha256": "58d2c712710d780e9c90ce7997480f61f5cb111431e4a891b9c25d86b3a940fa",
+            "terms": 13
+          },
+          "actualNumerator": {
+            "degree": [
+              18,
+              4
+            ],
+            "sha256": "7f64d310d434420f998115553d16b5c491dc2e45f138857f55633c0da92ee435",
+            "terms": 76
+          },
+          "index": 8,
+          "label": "N_at_B"
+        },
+        {
+          "actualDenominator": {
+            "degree": 13,
+            "sha256": "e8b5f289d6e67e548f8186646d361450cb9bf2ae0e7f235fd3b904b6993dca1d",
+            "terms": 13
+          },
+          "actualNumerator": {
+            "degree": [
+              19,
+              4
+            ],
+            "sha256": "b2c724e3e9686e5cc9928082f431ae1b77b71fcef82d515468bcdf6fbeaebdd3",
+            "terms": 81
+          },
+          "index": 9,
+          "label": "N_B_first"
+        },
+        {
+          "actualDenominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "actualNumerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          },
+          "index": 10,
+          "label": "E0"
+        },
+        {
+          "actualDenominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "actualNumerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          },
+          "index": 11,
+          "label": "E1"
+        },
+        {
+          "actualDenominator": {
+            "degree": 10,
+            "sha256": "7dbd553753748dfe588d96045545ed18b31ae6705adb9e9ff5613b4fe656eebf",
+            "terms": 10
+          },
+          "actualNumerator": {
+            "degree": [
+              14,
+              3
+            ],
+            "sha256": "6ac3895e15f93daebdad2a5fa65d587f8cce8789585e29a089fcc83636985461",
+            "terms": 51
+          },
+          "index": 12,
+          "label": "E2"
+        },
+        {
+          "actualDenominator": {
+            "degree": 10,
+            "sha256": "f3477c611592a66dfa37360074572b36f1f4e2f9d47863ad1bb3f33a350decf9",
+            "terms": 9
+          },
+          "actualNumerator": {
+            "degree": [
+              13,
+              3
+            ],
+            "sha256": "6dc03129113364fb30d09dddc88c5f7bd0ec6143ba8d9b5e088253ac152b47af",
+            "terms": 44
+          },
+          "index": 13,
+          "label": "E_at_B"
+        },
+        {
+          "actualDenominator": {
+            "degree": 10,
+            "sha256": "7dbd553753748dfe588d96045545ed18b31ae6705adb9e9ff5613b4fe656eebf",
+            "terms": 10
+          },
+          "actualNumerator": {
+            "degree": [
+              15,
+              3
+            ],
+            "sha256": "a1956ed0b8578e39d06a2a4ae862e48a372ed6ad2ad8a5a38e35b3c6ebdcd07f",
+            "terms": 52
+          },
+          "index": 14,
+          "label": "E_B_first"
+        }
+      ],
+      "stage": "ALL_FIFTEEN_ODD_ZERO_SEVEN_RECOVERY_ROWS_EIGHT_TRUE_K_SOURCES_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 13404,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 0,
+        "ordinaryNumeratorReturns": 24,
+        "ordinaryPolynomialDivisions": 0,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 0,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "supportFactorProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "label": "x",
+          "numerator": {
+            "degree": [
+              1,
+              0
+            ],
+            "sha256": "c2db7cea5ba14c7a21b1768479a5847a02ff198217355a6a3e5547bee3ce04d6",
+            "terms": 1
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "label": "c",
+          "numerator": {
+            "degree": [
+              1,
+              0
+            ],
+            "sha256": "ad33aef0c05d1c7abf7fbfd7e6c687c0844ff05d684d93a4fd03fffec021d14a",
+            "terms": 2
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "label": "three_x_minus_one",
+          "numerator": {
+            "degree": [
+              1,
+              0
+            ],
+            "sha256": "7c6850b65256e2e3f3ed82a03e54afc72e05b0fb4eb00f229f2db192c55f4fa2",
+            "terms": 2
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "label": "R2",
+          "numerator": {
+            "degree": [
+              2,
+              0
+            ],
+            "sha256": "7adf61c3f3a490edf31aeb715d92154b6924cfafa312fbf8d8d7b5cd7a9128bf",
+            "terms": 3
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "label": "six_x_minus_five",
+          "numerator": {
+            "degree": [
+              1,
+              0
+            ],
+            "sha256": "5da2cfe169aa7b92e0f6f1e70713b705215962b1a22d504b84159c596a8e9f67",
+            "terms": 2
+          }
+        }
+      ]
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 13,
+            "sha256": "d84de93b34a4e03f4ed58f568584e9287e73db8eb39c29aed6ef84a8d06c3293",
+            "terms": 14
+          },
+          "numerator": {
+            "degree": [
+              0,
+              0
+            ],
+            "sha256": "db8e91472d16bfd224604716fddfffde53ab9e9fc57b0c87e2569f706c429101",
+            "terms": 1
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          17,
+          3
+        ],
+        "sha256": "ed521877a9b047452383d99773271252061b1cf7bc16556c2e33a5ba1a2c869f",
+        "terms": 60
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 3,
+      "scanPosition": 0,
+      "seconds": 0.11119702199999892,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 13493,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 1,
+        "ordinaryNumeratorReturns": 26,
+        "ordinaryPolynomialDivisions": 0,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 1,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 13,
+          "sha256": "d84de93b34a4e03f4ed58f568584e9287e73db8eb39c29aed6ef84a8d06c3293",
+          "terms": 14
+        },
+        "numerator": {
+          "degree": [
+            17,
+            3
+          ],
+          "sha256": "3b269071f220b3d62349b3b0d50bb9e143076cf1ddab84096a514203f32b7f29",
+          "terms": 60
+        }
+      }
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              3
+            ],
+            "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+            "terms": 181
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              2
+            ],
+            "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+            "terms": 138
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          17,
+          4
+        ],
+        "sha256": "479836c1dae1297d84651f59dcc72bb9bb9a829c6890b156101852668b5035ca",
+        "terms": 72
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 4,
+      "scanPosition": 1,
+      "seconds": 0.13929541899999975,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 14546,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 2,
+        "ordinaryNumeratorReturns": 29,
+        "ordinaryPolynomialDivisions": 5,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 2,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              3
+            ],
+            "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+            "terms": 181
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              2
+            ],
+            "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+            "terms": 138
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          13,
+          3
+        ],
+        "sha256": "953fa39e70ebea389c5868caf5e557f01a961eb8b8b49b6823f9f7f1131a2009",
+        "terms": 48
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 7,
+      "scanPosition": 2,
+      "seconds": 0.1463729090000001,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 14893,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 3,
+        "ordinaryNumeratorReturns": 32,
+        "ordinaryPolynomialDivisions": 6,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 3,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              3
+            ],
+            "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+            "terms": 181
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              2
+            ],
+            "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+            "terms": 138
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          18,
+          4
+        ],
+        "sha256": "7f64d310d434420f998115553d16b5c491dc2e45f138857f55633c0da92ee435",
+        "terms": 76
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 8,
+      "scanPosition": 3,
+      "seconds": 0.15347115999999872,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 15254,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 4,
+        "ordinaryNumeratorReturns": 35,
+        "ordinaryPolynomialDivisions": 7,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 4,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              3
+            ],
+            "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+            "terms": 181
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              2
+            ],
+            "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+            "terms": 138
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          19,
+          4
+        ],
+        "sha256": "b2c724e3e9686e5cc9928082f431ae1b77b71fcef82d515468bcdf6fbeaebdd3",
+        "terms": 81
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 9,
+      "scanPosition": 4,
+      "seconds": 0.16034686100000073,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 15615,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 5,
+        "ordinaryNumeratorReturns": 38,
+        "ordinaryPolynomialDivisions": 8,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 5,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              3
+            ],
+            "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+            "terms": 181
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              2
+            ],
+            "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+            "terms": 138
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          14,
+          3
+        ],
+        "sha256": "6ac3895e15f93daebdad2a5fa65d587f8cce8789585e29a089fcc83636985461",
+        "terms": 51
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 12,
+      "scanPosition": 5,
+      "seconds": 0.16707910899999945,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 15962,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 6,
+        "ordinaryNumeratorReturns": 41,
+        "ordinaryPolynomialDivisions": 9,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 6,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              3
+            ],
+            "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+            "terms": 181
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              2
+            ],
+            "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+            "terms": 138
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          13,
+          3
+        ],
+        "sha256": "6dc03129113364fb30d09dddc88c5f7bd0ec6143ba8d9b5e088253ac152b47af",
+        "terms": 44
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 13,
+      "scanPosition": 6,
+      "seconds": 0.17387215699999814,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 16309,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 7,
+        "ordinaryNumeratorReturns": 44,
+        "ordinaryPolynomialDivisions": 10,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 7,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "allFifteenOriginalLabelsRetained": true,
+      "completeMultiplierProfiles": [
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              3
+            ],
+            "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+            "terms": 181
+          }
+        },
+        {
+          "denominator": {
+            "degree": 64,
+            "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+            "terms": 62
+          },
+          "numerator": {
+            "degree": [
+              47,
+              2
+            ],
+            "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+            "terms": 138
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        },
+        {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0
+          }
+        }
+      ],
+      "currentSource": {
+        "degree": [
+          15,
+          3
+        ],
+        "sha256": "a1956ed0b8578e39d06a2a4ae862e48a372ed6ad2ad8a5a38e35b3c6ebdcd07f",
+        "terms": 52
+      },
+      "noFactorizationOrSelectedXOrK": true,
+      "originalIndex": 14,
+      "scanPosition": 7,
+      "seconds": 0.18056180199999972,
+      "stage": "FIXED_EIGHT_QQX_K_GCD_ALL_FIFTEEN_ORIGINAL_TAGS_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 16656,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 8,
+        "ordinaryNumeratorReturns": 47,
+        "ordinaryPolynomialDivisions": 11,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 8,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "actualTarget": {
+        "degree": [
+          0,
+          0
+        ],
+        "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+        "terms": 1
+      },
+      "fixedExponent": 0,
+      "literalSupport": {
+        "degree": [
+          12,
+          1
+        ],
+        "sha256": "7bdf6953652ce30c145c4484b45eb4c69067b33267b0669a209194c0692f580c",
+        "terms": 23
+      },
+      "noAlternativeExponentHeadOrSource": true,
+      "quotient": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      },
+      "remainder": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            -1,
+            -1
+          ],
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        }
+      },
+      "seconds": 0.18089750000000038,
+      "stage": "ONE_FIXED_LITERAL_PAID_SUPPORT_TO_GCD_DEGREE_TARGET_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 0,
+        "exactPolynomialProducts": 16700,
+        "fixedTargetReturns": 0,
+        "labelledGcdReturns": 8,
+        "ordinaryNumeratorReturns": 49,
+        "ordinaryPolynomialDivisions": 12,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 0,
+        "originalSourceScans": 8,
+        "paidDenominatorReturns": 27,
+        "physicalDefinitionReturns": 37,
+        "restoredZeroReturns": 7
+      },
+      "wholeGcd": {
+        "denominator": {
+          "degree": 0,
+          "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+          "terms": 1
+        },
+        "numerator": {
+          "degree": [
+            0,
+            0
+          ],
+          "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+          "terms": 1
+        }
+      }
+    },
+    {
+      "certificate": {
+        "VGamma": {
+          "denominator": {
+            "degree": 5,
+            "sha256": "8d056991bdb53a29c118d4770aa2eca00417242a81d0efcd7e03c496ffcaa7fb",
+            "terms": 6
+          },
+          "numerator": {
+            "degree": [
+              6,
+              1
+            ],
+            "sha256": "62aa409a36a8254933899cc7e81ffbdd7dbae1efe2e64ca383e184517c20d590",
+            "terms": 13
+          }
+        },
+        "activeOrder": [
+          3,
+          4,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14
+        ],
+        "actualClearingPolynomial": {
+          "degree": 64,
+          "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+          "terms": 62
+        },
+        "actualP2OverThreeLeadingCoefficient": {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              3,
+              0
+            ],
+            "sha256": "f8de67df65670fa914820a162eba1e8a579bcf4fd76e380f0d8c907eac4952e6",
+            "terms": 3
+          }
+        },
+        "allOddTCoefficientsReturnedZero": true,
+        "clearingFactorIdentity": "DCLEAR=KPAID*COVER; only five paid x factors removed",
+        "exactFreeQuadraticIdentity": "same identity in QQ(x)[K,t]/(t^2-VGamma)",
+        "exactIdentity": "sum Li*NUMi=DCLEAR(x)*S(x,K)^degree(gcd_K)",
+        "exactRawIdentity": "sum (Li*DENi)*RAWi=same literal target",
+        "fixedExponent": 0,
+        "literalOrdinaryTarget": {
+          "degree": [
+            64,
+            0
+          ],
+          "sha256": "843f39f1ffbd3f2955eec3d2b10c74498fc68c220c73d88697638e77e62899aa",
+          "terms": 62
+        },
+        "literalPaidSupport": {
+          "degree": [
+            12,
+            1
+          ],
+          "sha256": "7bdf6953652ce30c145c4484b45eb4c69067b33267b0669a209194c0692f580c",
+          "terms": 23
+        },
+        "modelRestoration": "full original f/Gamma/Delta/odd/even/P2 errors retained",
+        "necessaryPureXCover": {
+          "degree": 58,
+          "sha256": "70dfc1579799c44eb90699cecc618906dd933398e5701d522048efdb53f5e1ee",
+          "terms": 59
+        },
+        "pureXPaidSupport": {
+          "degree": 6,
+          "sha256": "de16bb1d8c4bced44fc8c3ad01cb97b6645147aaa7e258f2dbce10104a7147e8",
+          "terms": 6
+        },
+        "recoveredZeroIndices": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          10,
+          11
+        ],
+        "removedOnlyPaidPureXFactor": {
+          "degree": 6,
+          "sha256": "61577682a946a6aed56f19a0d498476883cc8653ee33641429b5f14e54b7e4f2",
+          "terms": 4
+        },
+        "sourceCount": 15,
+        "sourceProfiles": [
+          {
+            "actualOriginalDenominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "index": 0,
+            "label": "P0",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "index": 1,
+            "label": "P1",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "index": 2,
+            "label": "P2",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 14,
+              "sha256": "58d2c712710d780e9c90ce7997480f61f5cb111431e4a891b9c25d86b3a940fa",
+              "terms": 13
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                17,
+                3
+              ],
+              "sha256": "ed521877a9b047452383d99773271252061b1cf7bc16556c2e33a5ba1a2c869f",
+              "terms": 60
+            },
+            "index": 3,
+            "label": "P_at_B",
+            "nonzero": true,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                47,
+                3
+              ],
+              "sha256": "5091d043a060936172aedb46c9e3c3bc877860524ef0f9b05a8af66e92bf6d68",
+              "terms": 181
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                61,
+                3
+              ],
+              "sha256": "83b02e3197256ce9d95e3d49e47af5b279786a4d00060daa079a2ed1447bce39",
+              "terms": 229
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 12,
+              "sha256": "0fdbac15413864f2b77bbfcc66cc7d3e7c52ce8c61fa02f28b94d0ba8908182a",
+              "terms": 12
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                17,
+                4
+              ],
+              "sha256": "479836c1dae1297d84651f59dcc72bb9bb9a829c6890b156101852668b5035ca",
+              "terms": 72
+            },
+            "index": 4,
+            "label": "P_B_first",
+            "nonzero": true,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                47,
+                2
+              ],
+              "sha256": "a25234638782fa3c5104f0b49c85f72b572b3ab7404b2c93c7f37108b08224c1",
+              "terms": 138
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                59,
+                2
+              ],
+              "sha256": "9187351f64601324e62883aaa384dbbb913514c39c867c0cdf73b8dff4ca930f",
+              "terms": 171
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "index": 5,
+            "label": "N0",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "index": 6,
+            "label": "N1",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 8,
+              "sha256": "738dff60349dd9bbc4915bdcb29dabe00bddac59e34b17039b1913ae0a1f3f6c",
+              "terms": 9
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                13,
+                3
+              ],
+              "sha256": "953fa39e70ebea389c5868caf5e557f01a961eb8b8b49b6823f9f7f1131a2009",
+              "terms": 48
+            },
+            "index": 7,
+            "label": "N2",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 14,
+              "sha256": "58d2c712710d780e9c90ce7997480f61f5cb111431e4a891b9c25d86b3a940fa",
+              "terms": 13
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                18,
+                4
+              ],
+              "sha256": "7f64d310d434420f998115553d16b5c491dc2e45f138857f55633c0da92ee435",
+              "terms": 76
+            },
+            "index": 8,
+            "label": "N_at_B",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 13,
+              "sha256": "e8b5f289d6e67e548f8186646d361450cb9bf2ae0e7f235fd3b904b6993dca1d",
+              "terms": 13
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                19,
+                4
+              ],
+              "sha256": "b2c724e3e9686e5cc9928082f431ae1b77b71fcef82d515468bcdf6fbeaebdd3",
+              "terms": 81
+            },
+            "index": 9,
+            "label": "N_B_first",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "index": 10,
+            "label": "E0",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 0,
+              "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+              "terms": 1
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "index": 11,
+            "label": "E1",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 10,
+              "sha256": "7dbd553753748dfe588d96045545ed18b31ae6705adb9e9ff5613b4fe656eebf",
+              "terms": 10
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                14,
+                3
+              ],
+              "sha256": "6ac3895e15f93daebdad2a5fa65d587f8cce8789585e29a089fcc83636985461",
+              "terms": 51
+            },
+            "index": 12,
+            "label": "E2",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 10,
+              "sha256": "f3477c611592a66dfa37360074572b36f1f4e2f9d47863ad1bb3f33a350decf9",
+              "terms": 9
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                13,
+                3
+              ],
+              "sha256": "6dc03129113364fb30d09dddc88c5f7bd0ec6143ba8d9b5e088253ac152b47af",
+              "terms": 44
+            },
+            "index": 13,
+            "label": "E_at_B",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          },
+          {
+            "actualOriginalDenominator": {
+              "degree": 10,
+              "sha256": "7dbd553753748dfe588d96045545ed18b31ae6705adb9e9ff5613b4fe656eebf",
+              "terms": 10
+            },
+            "actualOriginalNumerator": {
+              "degree": [
+                15,
+                3
+              ],
+              "sha256": "a1956ed0b8578e39d06a2a4ae862e48a372ed6ad2ad8a5a38e35b3c6ebdcd07f",
+              "terms": 52
+            },
+            "index": 14,
+            "label": "E_B_first",
+            "nonzero": false,
+            "ordinaryNumeratorMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            },
+            "ordinaryRawMultiplier": {
+              "degree": [
+                -1,
+                -1
+              ],
+              "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+              "terms": 0
+            }
+          }
+        ],
+        "wholeGcd": {
+          "denominator": {
+            "degree": 0,
+            "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+            "terms": 1
+          },
+          "numerator": {
+            "degree": [
+              0,
+              0
+            ],
+            "sha256": "398a4bfd58b29e0e70cc948b8ac1a6fe11ea357fa17399f38462280363ce79d8",
+            "terms": 1
+          }
+        }
+      },
+      "certificateSha256": "7082e7c4151148ea5a65fe12e63b7268c963e5276fb173e226c4da1369f4f431",
+      "fullUnknownPureXFactorRetained": true,
+      "noChiDMinusOneUnknownKHeadInvertedInPhysicalModel": true,
+      "paidPureXRemovalSteps": [
+        {
+          "degree": 4,
+          "sha256": "efc37068b269cef425536a558688395a431ad633b7f96a962edc60de1ff4e4e9",
+          "terms": 4
+        },
+        {
+          "degree": 1,
+          "sha256": "3c56bb853945a5fb85e1734dba3f20b6e0e6c7188ff8884815f4a3ff126acbcb",
+          "terms": 1
+        },
+        {
+          "degree": 1,
+          "sha256": "3c56bb853945a5fb85e1734dba3f20b6e0e6c7188ff8884815f4a3ff126acbcb",
+          "terms": 1
+        }
+      ],
+      "physicalDenominatorsPaidBeforeQQXGcd": true,
+      "seconds": 0.19808969600000026,
+      "stage": "ALL_FIFTEEN_ACTUAL_DEN_PURE_X_CLEARING_AND_QUADRATIC_RAW_RETURNED",
+      "statistics": {
+        "actualPureXClearingReturns": 1,
+        "exactPolynomialProducts": 17910,
+        "fixedTargetReturns": 1,
+        "labelledGcdReturns": 8,
+        "ordinaryNumeratorReturns": 52,
+        "ordinaryPolynomialDivisions": 12,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 1,
+        "originalSourceScans": 8,
+        "paidDenominatorReturns": 28,
+        "physicalDefinitionReturns": 38,
+        "restoredZeroReturns": 7
+      }
+    },
+    {
+      "activeOrder": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14
+      ],
+      "activeSourceCount": 8,
+      "actualClearingPolynomial": {
+        "degree": 64,
+        "sha256": "95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1",
+        "terms": 62
+      },
+      "actualOrdinaryTarget": {
+        "degree": [
+          64,
+          0
+        ],
+        "sha256": "843f39f1ffbd3f2955eec3d2b10c74498fc68c220c73d88697638e77e62899aa",
+        "terms": 62
+      },
+      "allActualDenominatorsAndFifteenTagsReturned": true,
+      "allOriginalRecoveryErrorsAndFreeRhoDescentRetained": true,
+      "allUnknownXFibresAndMultiplicitiesRetained": true,
+      "certificateSha256": "7082e7c4151148ea5a65fe12e63b7268c963e5276fb173e226c4da1369f4f431",
+      "exactFace": "Gamma=0 in the original all-unit rank-five 3+2 graph",
+      "fixedExponent": 0,
+      "generalGammaZeroNotDeclaredEmpty": true,
+      "generalThreePlusTwoStillOpen": true,
+      "literalSupport": {
+        "degree": [
+          12,
+          1
+        ],
+        "sha256": "7bdf6953652ce30c145c4484b45eb4c69067b33267b0669a209194c0692f580c",
+        "terms": 23
+      },
+      "necessaryWholePureXCover": {
+        "degree": 58,
+        "sha256": "70dfc1579799c44eb90699cecc618906dd933398e5701d522048efdb53f5e1ee",
+        "terms": 59
+      },
+      "noFactorizationOrFieldEvaluation": true,
+      "ordinaryISPStillOpen": true,
+      "removedOnlyPaidFactor": {
+        "degree": 6,
+        "sha256": "61577682a946a6aed56f19a0d498476883cc8653ee33641429b5f14e54b7e4f2",
+        "terms": 4
+      },
+      "seconds": 0.19883977900000005,
+      "sourceCount": 15,
+      "stage": "FINAL_NEW_GAMMA_ZERO_NECESSARY_PURE_X_ORDINARY_COVER",
+      "statistics": {
+        "actualPureXClearingReturns": 1,
+        "exactPolynomialProducts": 17910,
+        "fixedTargetReturns": 1,
+        "labelledGcdReturns": 8,
+        "ordinaryNumeratorReturns": 52,
+        "ordinaryPolynomialDivisions": 12,
+        "originalOddCoefficientReturns": 15,
+        "originalRawReturns": 1,
+        "originalSourceScans": 8,
+        "paidDenominatorReturns": 28,
+        "physicalDefinitionReturns": 38,
+        "restoredZeroReturns": 7
+      }
+    }
+  ]
+}
