@@ -129,3 +129,5 @@
 - [R1042 The shortened cap gap reverses the Cauchy curvature on a genuine elliptic shoulder of R1035](R1042-the-shortened-cap-gap-reverses-the-Cauchy-curvature-on-a-genuine-elliptic-shoulder.md)：已证明其正文范围，非全任务完成。
 
 - [R1044 Both complete caps bend isometrically and the two nonrigid outside lips admit all original unit meridians](R1044-two-exact-bent-caps-and-all-original-unit-meridians-through-the-nonrigid-outside-lips.md)：已证明其正文范围，非全任务完成。
+
+- [R1045 A uniform terminal diameter gap for the complete R1035 surface](R1045-meridian-length-and-the-prescribed-ends-give-a-quantitative-whole-image-diameter-gap.md)：已证明其正文范围，非全任务完成。
