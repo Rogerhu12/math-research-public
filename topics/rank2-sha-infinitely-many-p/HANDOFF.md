@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:50:10 UTC，main b72b6b52d7eae7f2882e3016ac22bcfa94450fa5。
-私库：2026-11-30 23:50:14 UTC，main 5247835c9e3503075ec9ad0a0dbcbd1052809e18。
+公开：2026-11-30 23:50:29 UTC，main d56ff3219ba49d24a03b799db1cf746a30a5cfad。
+私库：2026-11-30 23:50:34 UTC，main 21076c820c32b16ce764ffb225becdf31319f39d。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -42,7 +42,7 @@ n=p同一适深导子上，原整个w在旧标降一层成全usual，全部faith
 
 rank-two负分歧核与transvection正usual核不可混；单循环p^a全WC核=Z/p^v⊕Z/p^(a−v)，小M/K全usual核=Z/p²X1⊕Z/pX2。原U的τ=res e非零usual且在M存活；j=0时它是原div的p²限制。Ω有限补项不可删。设d为基域可除余秩、g=dim S_K[p]、r为原标记数，真全平面给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K、I^p Sha(U)=0。所有混合C有同一WC源L及完整CT配对；两pure源的真实交叉秩δ给dim(pS_U)[p]=d+2g+2δ、dim S_U[p]=2pr−3d−2g−2δ。 新全strict群及整深提升给原U上xyα usual即原p^b精度为真point；双整norm饱和只花一位。先定B≥exp_p(S_K)+2再选U，xy杀整个usual Sha(U)[p∞]。当前继续寻找与此实际消子不相容的具名usual来源，或付新三标签整点格；非仅换名同一局部门。
 
-三标签新输入：实际每个faithful字符的完整Wχ有精确π阶|Rχ|+dχ，原点binomial系数按p/π与真实normvar对角标架比较。可令唯一全导中性ν=(a,b,1)具有偶二阶、radical=负Z；同一原F在L的残轨维p³−2，dual余格k[ε]/ε²；neutral cyclic的全WC核0，norm/pM_K恰Z。F目前在D仅为有限cohom；全域真点、两束遗漏旧块的finite行及其后真实矛盾仍须付，不能从各字符点性代替整格。
+三标签新输入：实际每个faithful字符的完整Wχ有精确π阶|Rχ|+dχ，原点binomial系数按p/π与真实normvar对角标架比较。可令唯一全导中性ν=(a,b,1)具有偶二阶、radical=负Z；同一原F在L的残轨维p³−2，dual余格k[ε]/ε²；neutral cyclic的全WC核0，norm/pM_K恰Z。F目前在D仅为有限cohom；全域真点、两束遗漏旧块的finite行及其后真实矛盾仍须付，不能从各字符点性代替整格。 同时真冻旧T=Q_U+v0+v1+Z后，完整Nu w已在每个预定精度为真U点，所有R2完整local行另降一位为0；剩active新标签而漏R0或R1的两束。
 
 ## 其它未闭输入
 
@@ -63,3 +63,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 ## 本轮已核并逐条发表
 
 - 已证[full-conductor-neutral-quadratic](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)：第三标签首向量定为−aL0−bL1后，唯一全导中性ν=(a,b,1)具有非零偶二阶、radical为真负点Z；同一全P_R的integrated F两正一次及真Z二次使dual理想余商k[ε]/ε²，原orbit维p³−2。中性C的全WC核0、norm/pM_K恰Z，F仍只在L真point及D有限cohom。
+
+- 已证[three-label-old-plane-norm](results/R1084-the-old-plane-norm-of-the-three-label-coefficient-is-a-genuine-point.md)：选R2时真冻整T=Q_U+v0+v1+Z，其base交恰保护三维；对全部χ(R2)=0分支保每遗漏Dq并使整个faithful usual Sel局部零，双Artin因子/所有π费用/p² Fourier已付，Nu w在预定深度是真U点，随后w的每个R2完整local行另降一位为0。两束active新标签而漏旧块仍未付。

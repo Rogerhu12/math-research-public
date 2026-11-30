@@ -223,3 +223,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：真三标签域包含原U；四支持同时finite/transverse翻转，固定三槽Boolean目标仅添16(p−1)标且先定计数再定深度。全部degree-p子域真faithful点、norm=pM_K、指定正usual一线WC核；唯一中性角色π³双short项，其余π双short。不宣称全三维整coaug格。 [完整证明](../results/R1084-a-three-label-extension-with-a-prescribed-cubic-neutral-character-and-all-cyclic-kernels.md)。
 
 已证明：第三标签首向量定为−aL0−bL1后，唯一全导中性ν=(a,b,1)具有非零偶二阶、radical为真负点Z；同一全P_R的integrated F两正一次及真Z二次使dual理想余商k[ε]/ε²，原orbit维p³−2。中性C的全WC核0、norm/pM_K恰Z，F仍只在L真point及D有限cohom。 [完整证明](../results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)。
+
+已证明：选R2时真冻整T=Q_U+v0+v1+Z，其base交恰保护三维；对全部χ(R2)=0分支保每遗漏Dq并使整个faithful usual Sel局部零，双Artin因子/所有π费用/p² Fourier已付，Nu w在预定深度是真U点，随后w的每个R2完整local行另降一位为0。两束active新标签而漏旧块仍未付。 [完整证明](../results/R1084-the-old-plane-norm-of-the-three-label-coefficient-is-a-genuine-point.md)。
