@@ -679,3 +679,10 @@
 - 原生环境仍不可用，公开只读稀疏工作副本实际clone/pull --rebase成功；run46520502566/job142207648483于21:48:07取得c2c4ee6fd756304def88051882e732903e6684ad。
 - 两README对先前已读22f936c9a623b8f9b05324327d6ef29041e1740f差异空，blob不变；H记录实际执行位置及本地旧副本仍待合并。
 - topic完整树12862blob/107915323字节，无超100KB Markdown；回执和脚本落库，无数学程序或重复探针。持续推导R1608 whole总式与原偏置门。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：完整fixed-P总式 R1608
+
+- 原pP深层J³=0后才取有限log/全类/投影/p；全部section1、正则链、三CM两接口和cusp穷尽，常数res零先在原商树证再拉回。
+- root发现并补裸reader的式外trace：显式整分母2e/6e，真实换基保Q=Sℓ的物理核，全e节点同值后才约为½/⅙，未漏p+1下一位。
+- 全analytic/static源及normal给actual F的完整W/p²行；公共κΔ恰乘整个L₀，单位归一保I/Msat/z modpI，余δC及全部高Γ保留。
+- 原有限Hecke输入已接回，但actual V_M/Γ∩imQ、inactive/低digits和末列非包含仍OPEN。H/open逐字归档，无数学程序或重复探针。

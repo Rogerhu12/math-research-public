@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-all-prime-Hecke-window.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-full-fixed-P-reader.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -136,7 +136,9 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-[R1602](results/R1602-original-complete-static-reference-and-CM-first-p-difference.md)同一支持节点的两接口先在原相对复形合并，完整VN与未改β给真静态参考；全Weil有限étale迹以2e个CM零/e个节点锁−2Z_CM。actual二p全极界和Cartier支付余项，实际根微分给κ_CM−b₀=3q₂/2−3q₃/4−11/4。整首系数及R1597修正S₂同代，完整式26–27消全部参考常数；保actual B_m/高Γ，full→UV仅除二。该节点接口已付，全部支持权/analytic/ordinary及whole I/pI仍待总收缩。
+[R1608](results/R1608-original-complete-fixed-P-first-p-contraction-and-common-period-row.md)真实pP深层log中合并全Čech；section1/链/三CM两接口/cusp全覆盖。整trace先保1/(2e)、1/(6e)，原换基保物理核且全e节点同值，才精确化½/⅙。R1595全analytic与R1602完整static给同一actual F的全W/p²行；公共κΔ恰乘L₀，单位归一保I/Msat及z_j modpI，余δC=−3q₂/2−15/8+1/(4binom(r,L)²)。全有限Hecke输入已接回；实际V_M/高Γ、全部inactive与末列非包含仍开。
+
+R1602原两接口完整静态参考、全Weil有限étale迹、actual二p余项和κ_CM−b₀全式26–27已付；保原B_m/高Γ及full→UV一次除二。R1608现按同一actual F作完整全源求和，末门不变。
 
 R1597已更正完整静态σ的+2aξx^(p+1)遗漏：S₀不变，actual S₂=−48aξ(3c_m−2^m)𝔞^L；R1576.19–20同步改为S₀u+S₂v。全部ram2/3/6及零系数保原文/前态；参考值由R1602接续。
 
@@ -148,17 +150,13 @@ R1595完整analytic的p与全部p+j高源及整数FP高尾截止已付，CM仅�
 
 [R1576](results/R1576-original-CM-static-two-endpoint-readout-and-full-critical-normal.md)原N=m,m+1整角/纯核、三CM实际零段及old/top保留；两端3/2仅属近似σ。完整静态两核已由R1597更正为S₀u_m+S₂v_m，S₀与原全部范围不变。
 
-R1573原T₁正deck真简单极及同J/全ram6已付，CM临界和两deck合式仍保；原static/FP/两接口未合完，全部系数见原文及逐字前态。
-
-R1571完整SS→CM与CM有限部已付，保两ram3、simple/double极和actual critical；未完成wholeFP/p，全部原尺度与余项见原文/逐字前态。
+R1571/73全SS→CM、CM有限部、T₁正deck真简单极及两个critical、全ram6保原文/逐字前态；R1608接完整全共链。
 
 [R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。
 
 [R1566](results/R1566-original-actual-reference-difference-and-two-Fermat-quotient-formula.md)同一未改β/old两端与完整E_m e_T给κ₀−b₀=3q_p(2)−3q_p(3)/4−7/8−1/(4·binom((p−3)/2,(p−3)/4)²)。逐N陪集先可除p；双类型权化偶多项式，仅最高矩活；真实Cartan两槽、−pt^d两端及整数3进位全保。闭式不先判单位，原F/CM/全Γ与I/pI不替换。
 
-[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)原W/p² normal form保(e,e)进位，old仅ν₀而无支撑fixed-P读中层；字面H0、根下一位、f₂旧槽0、实际u/v与完整Γ均由同参考锁定。原全式保于完整open前态及原文，未以ordinary代总共链。
-
-[R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)正PP商给唯一actual Ω*∈P+/p²，νΩ*=T̃_e+pR̃_PP；真实正则模使e*=ue,u∈1+pAev，全部N≤12p实际核重构P/p²并读负regular商。whole同步Φ*/ϑ*/x/y，逐r原行不变、I*=I且z*j−zj∈pI，不借I/pI→R/p；裸T1仍按固定参考，原末列非包含未付。
+R1563原整normal form保(e,e)进位，old只ν₀，fixed-P实际读中层；字面H₀、根下一位、f₂旧槽0及actual u/v全保。R1560真全局参考Ω*、实际有限Hecke重构P/p²和负regular商已付；同一换基保I、Φ/ϑ、逐r行与z_j modpI，actual a首p不得丢。全部式见原文/本次逐字前态。
 
 [R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)同一整有界χ的scalar运输给u_b=z u_F、ν_F=−z²ν_b/b²；原good fine节点使三个CM仅simple并锁准确系数，literal H0由T_F(0)=0消。真靶Tate/holomorphic迹给∞极≤m−1，完整proper部的分母rA²次数p。余多项式正侧属V+，负侧只剩原𝔠一维商；whole仍须保V/V_M和原末配对。
 
@@ -166,9 +164,7 @@ R1571完整SS→CM与CM有限部已付，保两ram3、simple/double极和actual 
 
 [R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)同一pure格经ordinary trace单射，首中心仍含正kA；实际weight2p+2 Hecke/Teich/Hasse与全部全局界保于原文及完整前态。whole首p仅V_M非环境V，不能用ordinary替原I/pI。
 
-R1511 两分量首p主部、actual CM H/p/b₁/Λ₀及display首高共振保持；R1477 true top v_N、R1473未改β参考κ₀和old u_N的不同来源不可合并或选零。R1516已付实际base/η列，R1491完整Vélu的核/O主部始终带回。
-
-R1467 Ω_ref的UΩ_ref=pΩ_ref modp²只适用所定参考，实际Ω差的首p核恰old/top两维；未加权行读u_N+9v_N/4。R1459真实source普通收缩给(1−A_N)R_old及有权补偿，不决定未加权fixed-P全log。R1453/56完整connected-line投影及低权p⁻¹整格已定：低偶矩val1、高偶val0、零次/奇矩零；真实Teich carry、完整CM/两接口/Ω仍需一起收缩。
+R1511两分量首p主部/actual CM H/p/b₁/Λ₀与高共振、R1473未改β参考与R1477真top的不同来源、R1491完整Vélu主部全保。R1467参考UΩ_ref=pΩ_ref仅所定参考；actual首p old/top两维由后继读取，R1459有权普通补偿不代未加权fixed-P。R1453/56真connected-line整低矩和Teich carry仍按原同一格及全轨使用。
 
 R1442/46实际CM ram3、node6、full12ma、V_N=V_HU_N和两个接口保持；仅规定node单位log的三次以上超窗，不能删除centre或SS整个类。R1447原双标量Cartier条件保X→Xᵖ、全部SS/额外B0/∞及CM三相位。R1425只给ambient Γ，原门是Γ∩imQ；R1423纯型/R1438单Q不可扩大到full E_m中的PS或全部connected-line包。
 

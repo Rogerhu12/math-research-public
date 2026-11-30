@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原fixed-P完整首p总收缩与同I公共行消去**：[R1608](results/R1608-original-complete-fixed-P-first-p-contraction-and-common-period-row.md)真实pP深层log中合并全Čech；section1/链/三CM两接口/cusp全覆盖。整trace先保1/(2e)、1/(6e)，原换基保物理核且全e节点同值，才精确化½/⅙。R1595全analytic与R1602完整static给同一actual F的全W/p²行；公共κΔ恰乘L₀，单位归一保I/Msat及z_j modpI，余δC=−3q₂/2−15/8+1/(4binom(r,L)²)。全有限Hecke输入已接回；实际V_M/高Γ、全部inactive与末列非包含仍开。
+
 - **原全部素数的好Hecke短窗与无权母原函数**：[R1607](results/R1607-original-all-prime-Hecke-short-window-and-unweighted-mother-primitive.md)原高列经全SS含两端的半线性双射降至权p−1；真实逐邻居μ式把split/inert条件双向化为纯Hecke本征。Bernstein奇部、反演偶阶与Vandermonde给全部p≡11mod12、p>37的奇良素ℓ≤p−4唯一真线，移除R1580有限例外。无权母Y₁及三二边与旧母全下降双向；已付整母下降内窗可缩ℓ≤3g−2。保原r₀/P2、χ≠0及全部前缀，未证偏置必失配。
 
 - **原完整静态参考与CM首p差的全消元**：[R1602](results/R1602-original-complete-static-reference-and-CM-first-p-difference.md)同一支持节点的两接口先在原相对复形合并，完整VN与未改β给真静态参考；全Weil有限étale迹以2e个CM零/e个节点锁−2Z_CM。actual二p全极界和Cartier支付余项，实际根微分给κ_CM−b₀=3q₂/2−3q₃/4−11/4。整首系数及R1597修正S₂同代，完整式26–27消全部参考常数；保actual B_m/高Γ，full→UV仅除二。该节点接口已付，全部支持权/analytic/ordinary及whole I/pI仍待总收缩。

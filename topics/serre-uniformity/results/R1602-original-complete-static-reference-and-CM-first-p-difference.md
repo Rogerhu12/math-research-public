@@ -563,3 +563,8 @@ o2_gaussian_resume 独立纸核 §2 全 $\mathcal W_2$ 的 determinant/JH，
 (1602.1) 闭式；所有范围均保 actual target、full node、whole-MW 和未定末配对。O2 另独核 (1602.22–27) 的完整 leading/首 p 归一、同参考 $b_0$ 消去、合并后的两个 Fermat 商与中央二项式系数，以及 full→UV 的唯一除二。
 
 **root 核对。** 亲读 R1442/46 的原 twister 与两接口、R1566 完整最高矩及整进位，回核 R1597 原范围；独核 $N=m$ 的实际 $K'$ 算式、原 restricted 图的两步有限 étale 提升、全 CM/node 轨与 $-2$ 比，逐式核未改 $\beta$ 递推、CM 根的 Lagrange 导数、Moore 首位、两个 old 零槽、全部 Teich/整数进位、$\widehat S$ 的 leading 与 full/UV 尺度及式 (26–27)。尤其保留整 $\widehat S$，不以其任意模 $p$ 提升替换。无数学程序；完整总配对及 $I/pI$ 未关闭。
+
+
+## 完整全源的后续
+
+[R1608](R1608-original-complete-fixed-P-first-p-contraction-and-common-period-row.md) 已在原深层 Picard 复形合并本文两接口与 R1595 的全部解析源，显式保整轨 trace 后给同一实际 $F$ 的完整模 $p^2$ 总式，并在原 $I/pI$ 中作公共行单位归一。本文所有 literal lifts、静态两核和高 $\Gamma$ 原样保留；实际 whole-MW 末列非包含仍未证明。
