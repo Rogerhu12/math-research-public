@@ -555,3 +555,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R935完整Gauss运输新增§§6–8](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)：独立两分支球扭、保六端迹共同Cartesian投影、修订材料配准及四标记/非圆开柱非全等证明；H24十二源接实际修复真48。
 
 [原λ4新早铰的有向曲率排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)：取真rim标签R cos p=−.25，初相外侧未受旧mild影响，原quarter正K/正II；引用R922定向连续性及已付19速度控，精确同g/C²全时迫rim IIpp≥0。锁完整.78早铰或U第二阶段却有IIpp=−νβ′R²sin²p<0，故这两个理想硬锁输入不能精确延拓。此结论不排一般释放转区、近Gram1e−6或已有完整环境嵌入；后继固定g只保真尾点/旧mark并释放整转区。
+
+[完整U形嵌入与大材料幅度](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从原初形先平旧微弯、再作总π/r=.28转弯；真实横截图及凸支持的法线投影证全闭壳全时C²嵌入。解析quarter的两真标点初弦>2.303、末弦<.665给δmat≥.819>.3×2.682，另初终直径给δE>.020；实际binaryquarter需自己的5/32两值，未冒已测。恢复原g必须释放整个转区及上片，仍可锁两真尾点/旧mark；若上直径见证释放，三个独标的镜像排除+真下U点仍证δE>0。全肩同g/reach未获。
