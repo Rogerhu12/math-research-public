@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-Dcube-eight-norm-first-3883-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-kappa-C65-all-fields-first-3884-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；已闭面/未付头/冻尾保索引与归档。新[D³4全K/σ²八norm FIRST](notes/2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md)：9ab5e6与9efab27静态全文核读，AST217，登记前0数学；固定120s/1GiB/135，全部8实际源先成，64三角基/9常数基回乘，全15原来源、Ai²普通norm及实际分母，唯一目标1或字面W^deg(g)。D³4未闭。另续C65全部整域和unit211外部单位值根。
+1. rankH4余211/1⁴；已闭面/未付头/冻尾保索引。新[C65全域FIRST](notes/2026-11-30-three-neighbor-nzero-kappa-zero-C65-all-forward-constant-fields-first-8542-input.md)：90eae73与3d0de34全文核读+AST359，登记前0数学；调用6/新目标1，固定120s/1GiB/135含已成正向C65输入。唯一全QQ分解，全部原重数/整域，每域先16实际原分子分母与14列；基证书完整原模数/实际分母回乘，厚化全合成有限DAG，字面Kold*Copen*Uacc*S^E；未付g保全f^m。旧C51资源尾不重放。D³4唯一八norm首次及unit211外部单位值根/2+2全conic继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

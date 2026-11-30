@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **唯一首次登记／新正向 C65 全常数域、十六原来源及原重数** — [2026-11-30-three-neighbor-nzero-kappa-zero-C65-all-forward-constant-fields-first-8542-input.md](notes/2026-11-30-three-neighbor-nzero-kappa-zero-C65-all-forward-constant-fields-first-8542-input.md)：源90eae73f/63401B/SHA4fa8165a，输入3d0de343/25668B/SHA2b1a109f；全文核读+AST359，数学0。家族调用6、新目标1；120s/1GiB/135包含成功前缀；一次全QQ分解、每域全16真实来源/14列、实际原模数及分母、全重数DAG，字面Kold*Copen*Uacc*S^E。仅实际完整返回后计整域闭合，旧C51尾不重跑。
+
 - **唯一首次登记／D³4 全 K/σ² 八个真实原 norm** — [2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md)：源9ab5e6c9/25738B/SHA504ebfb1，输入9efab279/11000B/SHA090ead4a；root全文核读及AST217，登记前数学0。全部三共轭、双重厚度、8实际源、15原标签/64+9基回乘、唯一字面旧支持幂目标；120s/1GiB/135。实际结果待本唯一run，尚不宣布排空。
 
 - **纯证明／D³4 全常数域与平方零厚度的真八元原 norm 模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-eight-original-norm-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-eight-original-norm-model.md)：a771c643，8873B/SHA36cfe83a。既成h/k/H付款普通推出2t±θ单位，以σ/h/k三角首一关系及完整有限逆恢复z；全部三个常数共轭与σ²厚度保。八必要正乘源的Ai²由Fi(Ai−σBi)+Bi²σ²原返回，全部15原来源及常数Φ有限DAG明确。0数学，整个D³4未宣布排空。

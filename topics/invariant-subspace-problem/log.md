@@ -324,3 +324,9 @@
 - 新物理目标全D³4三常数共轭和σ²；全部8真实Fi先构造再取Ai²普通norm，64三角基/9常数基及全15原标签保。唯一固定gcd目标为1或字面W^deg(g)，未知g不倒。
 - 本次登记唯一FIRST：内120s/1GiB/外135，时间含导入/全部定义；登记后由固定commit触发一次。课题外workflow .github/workflows/invariant-subspace-8542-dcube-four-eight-norm-first.yml。
 - 新首次外层逐条返回已经压缩的元数据，去掉旧64KiB数组只返末条限制；不改变数学，不输出系数，不重跑任何旧源。3882正文仅还原输入blob原结尾换行，数学字节内容不变。
+
+2026-11-30 08:26 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 90eae73源与3d0de34输入完整静态核读：与已读916b的1114不变行及全部新增尾逐段核对；AST359，无import/pilot/数学执行。调用6只为新C65全域目标，原成功证书保留。
+- 每域先完整16实际分子/分母和14原列，固定lex minors；未付g完整原回代后保整个f^m。展开基身份与实际分母/模数项必须完成，随后完整有限DAG普通厚化与全合成。
+- 最终固定字面Kold*Copen*Uacc*S^E；未知θ/T′/t头不倒，不重建旧N逆/C51/C41冻结字段，不为日志重跑。120s/1GiB/135含成功前缀，无中途重置。
+- 登记后唯一commit触发首次；课题外workflow .github/workflows/invariant-subspace-8542-kappa-c65-all-forward-fields-first.yml。全部已压缩记录逐条返，无可重算系数落库。整体κ与一般ISP结论待实际证据。
