@@ -1,4 +1,4 @@
-name: 3f95 integrate spectral tubes and price true torus stretch
+name: 3f95 R395 thick marked waist fixed metric continuation
 on:
   push:
     branches: [main]
@@ -14,22 +14,12 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - kind: pairs
-            receiver: pairs
+    timeout-minutes: 230
     env:
-      ASTRA_TORUS_DIRECTIONAL_GRAM: "1"
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
       NUMEXPR_NUM_THREADS: "1"
-      ASTRA_FIXED_FRAME_STEPS: "6"
-      ASTRA_FIXED_STRETCH_LINE: "1"
-      ASTRA_FIXED_HOTSPOT_SPECTRUM: "16384"
     steps:
       - name: Pull public main, inspect its rules, freeze the source
         shell: bash
@@ -37,16 +27,14 @@ jobs:
           set -euo pipefail
           topic=topics/visible-flexible-closed-surface
           git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
-          git sparse-checkout set "$topic"
+          git sparse-checkout set --no-cone '/README.md' "/$topic/README.md"
           git pull --quiet --rebase origin main
-          git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
-          mkdir "$RUNNER_TEMP/toroidal-true-frozen"
-          git archive 41ece2da3582003af3ae0e95dc9f68c4fe2c63e8 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-true-frozen"
-          mkdir "$RUNNER_TEMP/frame-probe"
-          git archive c7eed71a0d210a2bdc2a3d3301836712b4401f31 "$topic" | tar -xC "$RUNNER_TEMP/frame-probe"
-          mkdir "$RUNNER_TEMP/toroidal-original"
-          git archive 66b39787205ac2f17f7c48d1939b286f95d42bf0 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-original"
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
+          mkdir "$RUNNER_TEMP/r395"
+          git archive 3afc4698365364b299d321c250e111ff9f98cfdb "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -72,90 +60,29 @@ jobs:
           python-version: "3.12.14"
       - name: Install the recorded host package versions
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "24.22.3"
-      - name: Authenticate the complete clamped frame projection on a known position
+      - name: Validate the tensor contractions with the original Kronecker map and its adjoint
+        run: python -u "$S/3f95_short_waist_tensor_maps.py"
+      - name: Solve the original fixed physical metric on sixteen radial spans
+        id: coarse
         run: |
           set -euo pipefail
-          S="$RUNNER_TEMP/frame-probe/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_short_toroidal_frame_integration.py" "$S/3f95_short_toroidal_frame_integration_probe.py"
-          python -u "$S/3f95_short_toroidal_spectral_tube_integration.py" --fixture
-          python -m py_compile "$S/3f95_short_toroidal_price_tube.py"
-          node --check "$S/3f95_short_toroidal_frame_family_cover.cjs"
-      - name: Reconstruct the identical complete fine inlet and its physical prefix
-        id: source
-        env:
-          M12_RECOVERY_TOKEN: ${{ github.token }}
-        run: |
-          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
-          node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
-          python -u "$S/3f95_short_r349_early_cuts.py" --work "$RUNNER_TEMP/nativecap" --out "$RUNNER_TEMP/early-cap.json"
-      - name: Reconstruct the actual original two-level physical parent from its unchanged historical source
-        id: base
-        if: ${{ always() && steps.source.outcome == 'success' }}
-        run: |
-          S="$RUNNER_TEMP/toroidal-original/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_toroidal_true_solve.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --out "$RUNNER_TEMP/torus-true" --kind ${{ matrix.kind }} --tau .4 --first-steps 14 --design-steps 20 --fixed-steps 24
-      - name: Continue the actual physical 48 field on its complete immutable metric and compare five true grids
-        id: spectral
-        if: ${{ always() && steps.base.outcome == 'success' }}
-        run: |
-          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_short_toroidal_spectral_96.py"
-          python -u "$S/3f95_short_toroidal_spectral_96.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --kind ${{ matrix.kind }} --out "$RUNNER_TEMP/torus-spectral96" --steps-48 18 --steps-96 26 --top 4 --dense 4096 --allow-new-target
-      - name: Integrate clamped Cartesian positions inside the actual spectral tube
-        id: initial
+          python -u "$S/3f95_short_waist_outer_rotating_solve.py" --spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out "$RUNNER_TEMP/r395-16"
+          sha256sum "$RUNNER_TEMP/r395-16/field.npz"
+          printf 'field=%s\npeak=%s\n' "$(jq -r .coeff "$RUNNER_TEMP/r395-16/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/r395-16/actual.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Refine the actual sixteen-span field ${{ steps.coarse.outputs.field }} with sampled peak ${{ steps.coarse.outputs.peak }}'
+        id: medium
         run: |
           set -euo pipefail
-          S="$RUNNER_TEMP/frame-probe/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_toroidal_spectral_tube_integration.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --out "$RUNNER_TEMP/tube-first" --iterations 96 --allow-independent-target
-          if test -f "$RUNNER_TEMP/tube-first/integrated-position.npz"; then echo 'accepted=true' >> "$GITHUB_OUTPUT"; else echo 'accepted=false' >> "$GITHUB_OUTPUT"; fi
-      - name: Continue the saved tube and remeasure all seven physical grids
-        if: steps.initial.outputs.accepted == 'true'
+          python -u "$S/3f95_short_waist_outer_rotating_solve.py" --spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm "$RUNNER_TEMP/r395-16/field.npz" --out "$RUNNER_TEMP/r395-32"
+          sha256sum "$RUNNER_TEMP/r395-32/field.npz"
+          printf 'field=%s\npeak=%s\n' "$(jq -r .coeff "$RUNNER_TEMP/r395-32/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/r395-32/actual.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Refine the actual thirty-two-span field ${{ steps.medium.outputs.field }} with sampled peak ${{ steps.medium.outputs.peak }}'
+        id: fine
         run: |
           set -euo pipefail
-          S="$RUNNER_TEMP/frame-probe/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_toroidal_spectral_tube_continue.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --out "$RUNNER_TEMP/tube-more" --prior "$RUNNER_TEMP/tube-first" --levels 4 --iterations 128 --angles 173 --allow-independent-target
-      - name: Couple the genuine signed stretch gradients of all seven observers
-        if: steps.initial.outputs.accepted == 'true'
-        id: price
+          python -u "$S/3f95_short_waist_outer_rotating_solve.py" --spans 64 --degree 19 --sample 66 --angles 108 --steps 20 --warm "$RUNNER_TEMP/r395-32/field.npz" --out "$RUNNER_TEMP/r395-64"
+          if test -f "$RUNNER_TEMP/r395-64/field.npz"; then sha256sum "$RUNNER_TEMP/r395-64/field.npz"; fi
+          printf 'field=%s\npeak=%s\n' "$(jq -r .coeff "$RUNNER_TEMP/r395-64/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/r395-64/actual.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Record the final true fixed-metric field ${{ steps.fine.outputs.field }} at sampled peak ${{ steps.fine.outputs.peak }}'
         run: |
-          set -euo pipefail
-          S="$RUNNER_TEMP/frame-probe/topics/visible-flexible-closed-surface/scripts"
-          prior="$RUNNER_TEMP/tube-first"
-          for d in "$RUNNER_TEMP"/tube-more/level-*; do if test -f "$d/integrated-position.npz"; then prior="$d"; fi; done
-          for j in 1 2 3; do
-            out="$RUNNER_TEMP/priced-frame-$j"
-            python -u "$S/3f95_short_toroidal_price_tube.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --data "$RUNNER_TEMP/nativecap/m12-prefix-data.npz.gz" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --out "$out" --prior "$prior" --steps 12 --sites "$((96+24*j))" --allow-independent-target
-            if test -f "$out/integrated-position.npz"; then prior="$out"; else break; fi
-          done
-          echo "selected=$prior" >> "$GITHUB_OUTPUT"
-      - name: Extract the exact controls of this actual field and its unchanged target
-        if: steps.initial.outputs.accepted == 'true'
-        env:
-          FIELD: ${{ steps.price.outputs.selected }}
-        run: |
-          set -euo pipefail
-          S="$RUNNER_TEMP/frame-probe/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_short_toroidal_fitted_packet.py" --base-work "$RUNNER_TEMP/torus-true" --spectral-work "$RUNNER_TEMP/torus-spectral96" --out "$RUNNER_TEMP/frame-parent.json"
-          python -u "$S/3f95_short_toroidal_frame_proof_packet.py" --base "$RUNNER_TEMP/frame-parent.json" --spectral-work "$RUNNER_TEMP/torus-spectral96" --update "$FIELD/integrated-position.npz" --report "$FIELD/physical-probe.json" --out "$RUNNER_TEMP/frame-selected.json"
-          node --max-old-space-size=1100 "$S/3f95_short_toroidal_compact_frame_cover.cjs" compare "$RUNNER_TEMP/g07fine/manifest.json" "$RUNNER_TEMP/frame-selected.json"
-      - name: Enclose the entire selected position and compare with its actual parent point
-        if: steps.initial.outputs.accepted == 'true'
-        env:
-          FIELD: ${{ steps.price.outputs.selected }}
-        run: |
-          set -uo pipefail
-          S="$RUNNER_TEMP/frame-probe/topics/visible-flexible-closed-surface/scripts"
-          m="$RUNNER_TEMP/g07fine/manifest.json"
-          p="$RUNNER_TEMP/frame-selected.json"
-          node --max-old-space-size=1900 "$S/3f95_short_toroidal_compact_frame_cover.cjs" geometry "$m" "$p" "$RUNNER_TEMP/frame-geometry" - 9 32768 > "$RUNNER_TEMP/frame-geometry.log" 2>&1 &
-          geo_pid=$!
-          node --max-old-space-size=2200 "$S/3f95_short_toroidal_frame_family_cover.cjs" "$m" "$p" "$RUNNER_TEMP/frame-metric" "$RUNNER_TEMP/frame-parent.json" "$FIELD/physical-probe.json" > "$RUNNER_TEMP/frame-metric.log" 2>&1 &
-          gram_pid=$!
-          wait "$geo_pid"; g_rc=$?
-          cat "$RUNNER_TEMP/frame-geometry.log"
-          wait "$gram_pid"; m_rc=$?
-          cat "$RUNNER_TEMP/frame-metric.log"
-          if test "$g_rc" != 0 || test "$m_rc" != 0; then exit 1; fi
+          for level in 16 32 64; do jq -c '{source,roots,eps,coeff,accepted,start:.seed.peak,last:.final.peak,K:.final.K,comparison}' "$RUNNER_TEMP/r395-$level/actual.json"; done
