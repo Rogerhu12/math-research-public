@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211整Φ0／真实Y混合矩单位与三内部Gram的原N恢复** — [R150-appendix-unit211-marked-cubic-entire-zero-actual-Y-mixed-moment-units-and-internal-Gram-affine-recovery.md](results/R150-appendix-unit211-marked-cubic-entire-zero-actual-Y-mixed-moment-units-and-internal-Gram-affine-recovery.md)。两个实际det付Cg，B mean和三矩付两个混合矩；dual差商及真实N/J/JB给三内部Gram唯一仿射恢复，保全部差与低源双向。三剩余mean明示二次式、全N与同K仍保，数学0。
+
 - **全单位311／整个节点线性退化面普通排除与真实三参数恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-node-linear-degeneracy-exclusion-and-three-parameter-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-node-linear-degeneracy-exclusion-and-three-parameter-recovery.md)。五行det−4tΘ；整Θ0由Cramer、两原N二次及E1完整差商返1750/243，保二次共轭和厚度。只在u=v0支付Θ，以原adj恢复同(B,C,t)数据，全K/N3仍保，数学0。
 
 - **全单位311／真实第三N、两K低次相容与两完整双头cover** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md)。完整σ/T0误差返回第三N；同实际f上真两K给二次与首一三次，普通降次不反未知头；PB一次恢复f及两个整双头排除均保厚度，未闭整体，数学0。
