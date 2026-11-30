@@ -656,3 +656,11 @@
 - Kähler至dualizing注入及两支泛点共同检测给实际bφ modp²；Vélu核/O主部、d(xᵖ)/d(yᵖ)和同一base换元primitive完整保留。
 - 原源R1491.4–10核对connection/第二列及精确primitive；局部exact不代全总类零，任意Ω首p系数与T₁/u_N/I/pI仍待。R1519已推ab4d72b2ca，续真实weighted DI，O0–O6全OPEN。
 - 本push规则：2026-11-30 12:07:45 UTC真实pull main b2ee6a84a84580a84fa8cf1b95185132f45fc7d3；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+
+### 2026-11-30 12:12:39 UTC — Astra-serre-24b8836b-20261126：R1521 原插值的实际商首p共链
+
+- 在同一整三次式上构造Bᵖ参考点，真实立方根及κ/γ/E提升补偿全保，实际sharp quotient一次Taylor给y₁/H_Yᵖ全函数式。
+- 完整P3 iff SS与−Q主部消去，不除任何w值；Q真极p²+p+1与O的p−1极由真实CM/Tate分别读取，未混R1517另造函数。
+- H/open完整前态逐字归档后缩短入口，保持全部原门与零支；R1516已推8108e2cda8，续DI/全Cartier/同Z反射和Tate，O0–O6全OPEN。
+- 本push规则：2026-11-30 12:13:50 UTC真实pull main 961fd315d99747218c1f1153c97cb2b7d23f6afc；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

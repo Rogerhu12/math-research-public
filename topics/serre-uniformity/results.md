@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **实际商作用于原CM插值的首p函数与全标记主部（已证明等价式）**：[R1521](results/R1521-original-actual-quotient-first-p-cochain-of-the-CM-interpolant.md)同一原Y施actual sharp商所得y₁/H_Yᵖ完整含R_E、γ与立方根补偿；P3恰等价减χZ_can后全部SS和−Q主部消去，独立整提升。Q的真最高极p²+p+1系数γ²/(κP₀²)固定为unit，O恰p−1极；这与R1517构造函数区分，未以两端非零代完整原门不相容。
+
 - **原高度二节点的两个真实投影与完整第二类列（已证明）**：[R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。
 
 - **原正Miller的实际椭圆接触与完整Möbius首p槽（已证明必要式）**：[R1519](results/R1519-original-positive-Miller-elliptic-contact-and-complete-Mobius-p-slots.md)原P2的Miller原函数在指定椭圆标架成为Y=E/(κBⁿU)，保I_Q的真实接触与首漏Δ。全部Möbius两deck在原单支下降；SS三极、反标记和simple校正全保。最高λ³ᴺ行准确读取−Q的p槽，输入P给同全域恒等(9)；−1/8仅旧局部校准，未证whole-MW可选该输入或剩余项不能抵消。
