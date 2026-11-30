@@ -524,3 +524,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原三个短窗精确合为同一Cayley原函数的一个系数，保完整换参误差**：Z=λ(B/(B0A))^(1/(p+1))、W=V/A、I′=G，Cnorm modp⁴是−h0b_pd0(3m+1)(p/B0)³[Z^(3m+1)]I(W/(1+B0Z^m/p))/(p²−1)。W/Z≡1 modp至3m，真实二阶p/64不可无证删除；Gauss scaling给v(g_n)≥−floor((n−2)/m)，确定全部可存活的一次、二次补偿。尚未证明完整读数的∞p上界。 [完整证明](results/R1082-one-cayley-primitive-original-trace.md)。
+
+
+**R1082：完整非对角换参补偿模p⁴共同消失，原读数只剩三个固定临界值的规定组合**：真实Wronskian使D=4λ′/((4−λ²)A²)整，B1=WRA阶3，每引B0/p提高m阶，至3m+1最多损两次p；完整Taylor差∈p后乘P³落p⁴。故Cnorm≡−h0b_pd0/(p²−1)[P³g_(3m)−(3m+1)P²g_(2m)+(3m+1)(m+2)P g_m/2]。保实际phase、b_p、d0；仍待该同一组合在∞p的独立上界。 [完整证明](results/R1082-three-fixed-critical-values-original-trace.md)。
