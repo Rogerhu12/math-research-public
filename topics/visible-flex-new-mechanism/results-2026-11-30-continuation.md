@@ -603,3 +603,5 @@ C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at
 单谐全文[五完整材料面的定性正隙](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)新增：固定g、reach比例/宏幅固定，复用曲率紧性；没有1e−6阈值，当前非交换族继续。
 
 [C19→C21两真实时空更新与136角新坏点](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：真实旧D两材料标签已恢复，官档15424335788，厚度/全同g/宏幅继续。
+
+[B11非交换率的真实零新增和两条较大有限候选](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)：官档15425130058，原1+1不合步，未接受真实候选可另立修形支。
