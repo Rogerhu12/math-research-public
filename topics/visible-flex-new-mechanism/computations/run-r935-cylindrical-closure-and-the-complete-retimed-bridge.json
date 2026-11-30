@@ -1,0 +1,485 @@
+{
+  "identity": "R935 full periodic cylindrical closure and complete spatial steps from the actual H8 body on the original 6/5 arclength metric",
+  "panels": 96,
+  "seconds": 2600,
+  "terminal_reserve": 190,
+  "cache_mb": 320,
+  "interior_knots": [
+    0,
+    0.14,
+    0.25,
+    0.335,
+    0.46,
+    0.58,
+    0.7,
+    0.78,
+    0.85
+  ],
+  "active_per_group": 10,
+  "merit": [
+    2.8,
+    3.1,
+    2.2,
+    3.3,
+    0.45,
+    0.042,
+    0.044,
+    0.4,
+    0.8,
+    1.6
+  ],
+  "regularize": 0.055,
+  "minimum_decrease": 1e-8,
+  "seam_limit": 1e-7,
+  "holdout_phases": [
+    0,
+    0.16,
+    0.32,
+    0.49,
+    0.77,
+    0.89,
+    1
+  ],
+  "jacobian_step": 2e-7,
+  "jacobian_tolerance": 0.0004,
+  "extra_rows": {
+    "eta_for_weak_necessary_rows": 0.000001,
+    "compact_tests": [
+      [
+        0.075,
+        0.068,
+        0,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        1.5,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        3.1,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        4.7,
+        1.4
+      ],
+      [
+        0.24,
+        0.19,
+        0,
+        1.8
+      ],
+      [
+        0.24,
+        0.19,
+        3.1,
+        1.8
+      ],
+      [
+        0.36,
+        0.19,
+        1.25,
+        1.65
+      ],
+      [
+        0.36,
+        0.19,
+        4.35,
+        1.65
+      ],
+      [
+        0.62,
+        0.18,
+        0.25,
+        1.7
+      ],
+      [
+        0.62,
+        0.18,
+        2.9,
+        1.7
+      ],
+      [
+        0.7,
+        0.14,
+        1.5,
+        1.8
+      ],
+      [
+        0.7,
+        0.14,
+        4.4,
+        1.8
+      ]
+    ],
+    "inner_center_diameter": true
+  },
+  "actual_parent": {
+    "source_family": "retimed selected source and sixteen complete Cartesian changes",
+    "run": 46408006661,
+    "job": 141811268332,
+    "artifact": 15374067903,
+    "size": 1409711,
+    "sha256": "71e02d31a43e7cbc7edbe5feadc8cb33f1bbefc069af446841b88678a7e0890e",
+    "material": "800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb",
+    "accepts": 16,
+    "trials": 224,
+    "charged": [
+      9703,
+      626454500053
+    ]
+  },
+  "branch_parent": {
+    "kind": "implicit",
+    "run": 46412127330,
+    "job": 141825460591,
+    "artifact": 15375382032,
+    "size": 1478020,
+    "sha256": "9924230a34e9732c6f631484fa095f62d709b312869f5f9d68a8e88f9d094768",
+    "accepts": 12,
+    "charged": [
+      7897,
+      360410498609
+    ]
+  },
+  "local_parent": {
+    "run": 46414869388,
+    "job": 141834879577,
+    "head": "a497f7d3e167cd718fdfb76c64d086fdde74f599",
+    "artifact": 15378766146,
+    "size": 1609336,
+    "sha256": "fe08761ddb345adb5ab2a8f49c26aa0e4cb2de063e53d53d833efaf89289accd",
+    "accepts": 9,
+    "charged": [
+      11154,
+      2028637188994
+    ]
+  },
+  "support_modes": [
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "holdout": [
+    49,
+    55,
+    0.44,
+    0.83
+  ],
+  "chart_levels": [
+    {
+      "radius": {
+        "panels": 26,
+        "nangle": 33,
+        "end": 0.47,
+        "origin_offset": [
+          0,
+          0
+        ],
+        "blend": 0,
+        "substeps": 2,
+        "fade_in": 0.11,
+        "fade_out": 0.32
+      },
+      "grids": [
+        [
+          23,
+          27,
+          0.21,
+          0.36
+        ],
+        [
+          26,
+          31,
+          0.63,
+          0.75
+        ]
+      ],
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "objectives": [
+        [
+          2.9,
+          3,
+          2.2,
+          3.2,
+          0.5,
+          0.04,
+          0.04,
+          0.4,
+          0.7,
+          1.2
+        ],
+        [
+          2.2,
+          2.3,
+          2.6,
+          4,
+          0.6,
+          0.03,
+          0.03,
+          0.3,
+          1.05,
+          3
+        ]
+      ],
+      "trust": 0.055,
+      "fractions": [
+        1,
+        0.38,
+        0.1,
+        0.025
+      ]
+    },
+    {
+      "radius": {
+        "panels": 32,
+        "nangle": 43,
+        "end": 0.58,
+        "origin_offset": [
+          0,
+          0
+        ],
+        "blend": 0.12,
+        "substeps": 2,
+        "fade_in": 0.11,
+        "fade_out": 0.39,
+        "fit": {
+          "signed_step": 0.0002,
+          "ridge": 0.013,
+          "trust": 0.025,
+          "fractions": [
+            1,
+            0.35,
+            0.1
+          ]
+        }
+      },
+      "grids": [
+        [
+          31,
+          37,
+          0.23,
+          0.12
+        ],
+        [
+          37,
+          41,
+          0.74,
+          0.59
+        ]
+      ],
+      "phases": [
+        0,
+        0.2,
+        0.5,
+        0.8,
+        1
+      ],
+      "objectives": [
+        [
+          3.1,
+          3.3,
+          2.8,
+          2.7,
+          0.5,
+          0.04,
+          0.04,
+          0.45,
+          1,
+          1.5
+        ],
+        [
+          2.7,
+          3,
+          2.8,
+          4,
+          0.5,
+          0.03,
+          0.03,
+          0.3,
+          0.9,
+          2.8
+        ]
+      ],
+      "trust": 0.033,
+      "fractions": [
+        1,
+        0.5,
+        0.16,
+        0.045
+      ]
+    },
+    {
+      "radius": {
+        "panels": 38,
+        "nangle": 51,
+        "end": 0.58,
+        "origin_offset": [
+          -0.13,
+          0.035
+        ],
+        "blend": 0.24,
+        "substeps": 2,
+        "fade_in": 0.11,
+        "fade_out": 0.39,
+        "fit": {
+          "signed_step": 0.0002,
+          "ridge": 0.013,
+          "trust": 0.025,
+          "fractions": [
+            1,
+            0.35,
+            0.1
+          ]
+        }
+      },
+      "grids": [
+        [
+          31,
+          37,
+          0.23,
+          0.12
+        ],
+        [
+          37,
+          41,
+          0.74,
+          0.59
+        ]
+      ],
+      "phases": [
+        0,
+        0.2,
+        0.5,
+        0.8,
+        1
+      ],
+      "objectives": [
+        [
+          3.1,
+          3.3,
+          2.8,
+          2.7,
+          0.5,
+          0.04,
+          0.04,
+          0.45,
+          1,
+          1.5
+        ],
+        [
+          2.7,
+          3,
+          2.8,
+          4,
+          0.5,
+          0.03,
+          0.03,
+          0.3,
+          0.9,
+          2.8
+        ]
+      ],
+      "trust": 0.033,
+      "fractions": [
+        1,
+        0.5,
+        0.16,
+        0.045
+      ]
+    },
+    {
+      "radius": {
+        "panels": 38,
+        "nangle": 51,
+        "end": 0.58,
+        "origin_offset": [
+          0.11,
+          -0.025
+        ],
+        "blend": 0,
+        "substeps": 2,
+        "fade_in": 0.11,
+        "fade_out": 0.39,
+        "fit": {
+          "signed_step": 0.0002,
+          "ridge": 0.013,
+          "trust": 0.025,
+          "fractions": [
+            1,
+            0.35,
+            0.1
+          ]
+        }
+      },
+      "grids": [
+        [
+          31,
+          37,
+          0.23,
+          0.12
+        ],
+        [
+          37,
+          41,
+          0.74,
+          0.59
+        ]
+      ],
+      "phases": [
+        0,
+        0.2,
+        0.5,
+        0.8,
+        1
+      ],
+      "objectives": [
+        [
+          3.1,
+          3.3,
+          2.8,
+          2.7,
+          0.5,
+          0.04,
+          0.04,
+          0.45,
+          1,
+          1.5
+        ],
+        [
+          2.7,
+          3,
+          2.8,
+          4,
+          0.5,
+          0.03,
+          0.03,
+          0.3,
+          0.9,
+          2.8
+        ]
+      ],
+      "trust": 0.033,
+      "fractions": [
+        1,
+        0.5,
+        0.16,
+        0.045
+      ]
+    }
+  ]
+}

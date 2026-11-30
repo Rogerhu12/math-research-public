@@ -26,9 +26,11 @@
 
 H9已真推757c6d0523e730e5918112cd02a180544c761853，run46422122999/job141859674466实际科学中。[整腰与全相宏观](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)：37原场+10曲率谐波+角原点，完整开腰、上下两半壳和六接缝一起改变，旧保开腰障碍不能移用。真同弧长逆及两角导，原π保留、支撑只选额外相，两向完整三角和同见证双球/target D实测；49×55独立网、各代旧坏点保留。新接受/费待自然返。后继H10准备同一可积高度的固定符号支精确Gram凸约束，不重复旧点态最优。
 
-旧65f8 [H2自然记录](notes/2026-11-30-r935-two-cauchy-band-changes-on-the-original-long-shoulder.md)2空间/2341725382351ns、η.967401/κτ5.03429，保原开腰已排不续；弱核10/10真/6315200ns，旧H4未跑。[误触旧R937两实费](notes/2026-11-30-r937-two-collateral-shooting-runs-and-their-original-costs.md)9017730882/77534674338ns已从原summary只读回收，不算新成果，后继独立适配。
+H11从同一H8真37步独立启动，六件源码/配置/公开入口见 [柱半径与整个材料圆的角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)。给定r，正余Gram分解后的共同角满足ψp=B、ψy=H；径积分使E精确，F/G误差由同一个角闭合残差积分控制，还须真周期与两端。实际共同C²位置、全部六导、两端二阶消失拼接与整壳测量，四级r/原37空间场共同试步；不混H9计数。800b的m≥min(V0,CV)、D≥WAIST来自同一6/5正钟和正半径律。尚无新实际接受。
 
-**R940B，同一单硬帽、自由下帽g。** 原98及[原S种形任意保H登记](results/R940B-the-negative-curvature-ball-excludes-every-registration-of-the-initial-S-bend.md)已排各自范围，不排不同真实形状。S132、42参、有限公共位置修正与失败费用已刊原notes。宽.025 [真实一空间零图](notes/2026-11-30-r940b-the-broadened-reversal-and-the-retained-metric-defect.md) run46416643913/79929054872ns，前失败22011298795ns另计；官档15377855742/SHAaae08821…；κτ.8717077而五η仍>.35。
+旧65f8保开腰类已排不续；H2及误触旧R937两运行的真实费用已逐项入notes，不算新成果。
+
+**R940B，同一单硬帽、自由下帽g。** 原98及原S保H任意登记已排各自类，原正宽修复的实际费用与全Gram失败已刊notes；不排不同真实形状。
 
 [原两正上翼幅的端符号障碍](results/R940B-the-two-terminal-fold-signs-in-the-accepted-upper-cap.md)排冻结Cauchy类，H外真实折弯可释放；[整C³圈强制II](results/R940B-the-second-form-forced-by-a-complete-spatial-latitude.md)给两横迹及sharp曲率门，退化点不除零。32列真推22642263…，run46421225413/job141856615196已自然2空间0图：两端四折幅全零后field8=.225，新增94920301389ns，官档15379171938/1791561B/SHAb47e1816…。六η最坏.325506、D10.180274、κτ.869455、宏动3.071488仅稍过.3D；全29邻圈Hermite/Simpson RMS .232010/.231966，有限全2π动静球过、连续空间未证。[两步实返](notes/R940B-released-cap-and-adjacent-ring-physical-transport-actual-return.md)已刊。[法圈矢量面积完整公式](results/R940B-vector-area-of-the-normal-circles-on-the-fixed-central-sleeve.md)给精确g的全袖变化<.04及正图边界变分；不由C0近Gram冒Gauss界。后继visible-r940b-two-ended-meridional-clock-and-normal-flux-spatial-fit.yml已提交：真实末态两种正径钟纯图另计，实际通量/5段SE3/4组可积极梯度XYZ场联合改形；新47×137及旧峰，末65/89角法圈重读；同一实际D/宏动/全2π球，未有新接受。
 
