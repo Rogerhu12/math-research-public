@@ -1,47 +1,32 @@
 {
-  "number": 3937,
-  "message": "ISP 3937: register h zero whole two parameter twelve original source FIRST",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-u-h-zero-two-parameter-FIRST-3937-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-u-h-zero-two-parameter-FIRST-3937-8542.md",
+  "number": 3938,
+  "message": "ISP 3938: derive whole c zero original constant monic four times two algebra",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u-c-zero-whole-four-times-two-model-3938-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u-c-zero-whole-four-times-two-model-3938-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；[3937 h0全12 FIRST](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md)完整双参/真四点/同m/实际支持先成，固定3,5,6,7,8,9,10,11,0,1,2,4求QQ(x)[y]带标签1，全部实分母回纯x；唯一120s待实返。3936模型已纯证；c0全4×2、e2有限位置/全mean、ξ0缺图两曲线及一般4+1续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；[3938 u0/c0全4×2](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)真ND/PD付z=z0，PD/24首一α4与−Ew/(12z0)首一b2，完整12源/所有β纤维保；新96列S⁸待登记。3937 h0双参12源FIRST待实返；e2有限位置/trace、ξ0缺图两曲线及一般4+1续，已闭/冻尾保索引。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；[3937一般u0/h0全12新FIRST](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md)全真实来源/分母/支持先成，固定QQ(x)[y]标签gcd目标1后清全实际x分母，仅剥同S真实已付因子，所有未知x纤维保；0预跑，发布后唯一120s。3936双参纯证、3933 uβ0/3922 uα0闭；c0/e2两端/ξ0缺图续，冻尾保索引。"
+      "1. rankH4余211/1⁴；[3938一般u0/c0完整八维原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)z0唯一真源恢复、qα=PD/24与qb=−Ew/(12z0)全普通误差，QQ[β]全4×2自由环境，原12源/物理支持保，0执行。新96列S⁸正在准备；3937 h0双参FIRST待实返；e2两端与ξ0缺图续，冻尾保索引。"
     ]
   ],
-  "indexEntry": "- **FIRST登记／一般u0/h0完整双参数十二原来源必要纯x覆盖** — [r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542.py)：全12真实四点N/P/mean、同m与实际分母先成；PD→d、M0/B0→b及Theta原ND桥核完整；10基+4物理支持只除真已付因子。固定3,5,6,7,8,9,10,11,0,1,2,4的QQ(x)[y]十二标签目标1，清全部实际x分母后以有限普通正乘法DAG返全部12NUM/DEN；只去同S已付纯x因子，所有未知零纤维保。源1bfc3683/30710B/SHA6ab2efd0，输入44dd9029/13365B/SHA57fd3b78，0数学预跑。",
+  "indexEntry": "- **纯证明／一般u0/c0整个原图的常数首一四次乘二次模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)：c0给n=3/2,d=−1/2,R=2，Z=(4ND+2PD)/z唯一恢复z0=(β²+2α−36α²−24αβ)/9。真PD/24为首一α4，真−Ew/(12z0)为首一b2；恢复前ND/PD/ED/Nw/c误差逐项保。完整QQ[β]八维环境含全部根及厚度，真四点末行(α+β)/2、同m与12来源/物理单位准确保。f6f2a0fa/8561B/SHAa26b4f86，0数学执行，未称整个c0空。",
   "logLines": [
-    "3937完整源码1016行及输入全文已静读；依赖3936完整h0模型已先提交，全部真实十二源先成后才桥核与投影，末行(α+β)/2、同Nv=−4m³、四物理单位准确保。",
-    "固定支持剥离普通NUMi=UiPi全12实际乘回；固定源序QQ(x)[y]十二标签目标1即止，正次/零gcd只保未决；全部实际系数分母lcm清回ΣAiPi=Dx，不付临时未知头。",
-    "正乘子DAG全返12原NUM与DEN；Dx仅剥同一已付S实际gcd，未知纯x因子全重数保；无factor/字段/旧入口。零真实物理支持只按已形成全源及完整恢复给ordinary零单位结论。",
-    "源1bfc3683/30710B/SHA6ab2efd0，输入44dd9029/13365B/SHA57fd3b78；无import/AST/pilot，0数学执行，唯一120s/1GiB/外135含定义与来源。发布后runner真实pull、查两README并执行一次，未预报结果。"
+    "3938全文静读并手核一般c0的n/d/R常值、(4ND+2PD)/z线性Z、PD比例4/3与z差商；z0头−4α²使qα真正常数首一，无β参数倒数。",
+    "三完整mean恢复中M2/z=−6b²+(4β−1)b+z+12α²+8αβ−5α/3+(β²−β)/2，故qb=−Ew/(12z0)；恢复前qα的ND/PD误差、qb的Z误差及ED/Nw/c标签全部显示。",
+    "全4×2环境保任何β纤维/重根；实际z0仍原单位支持，未反判别式/norm或挑根。四点全12来源先形成，PD/ND仍各保标签，第三mean不能偷换旧β0的M0桥。",
+    "f6f2a0fa/8561B/SHAa26b4f86，完整纯证明0运行；新全12×8=96列固定S⁸来源正在准备，登记后方唯一执行。3937 h0新FIRST已登记，无预报其结果。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542.py",
-      "blob": "1bfc3683b7acdcd1f23b5ed5566ba211d5740650",
-      "sha256": "6ab2efd04a242e8f035af9622d8fad314e848313f79794fa734e7ded2e6fabf6"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md",
-      "blob": "44dd902976e01ab25872ec85542eca3b0bfee9a9",
-      "sha256": "57fd3b78daf1a1797d83198293c5be1725c6b3dfea46feee5304aacbbe745231"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-h-zero-two-parameter-twelve-source-first-request-8542.json",
-      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-u-h-zero-two-parameter-twelve-source-3937-first\",\n  \"source\": \"r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542.py\",\n  \"input\": \"r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md\",\n  \"sourceBlob\": \"1bfc3683b7acdcd1f23b5ed5566ba211d5740650\",\n  \"sourceBytes\": 30710,\n  \"sourceSha256\": \"6ab2efd04a242e8f035af9622d8fad314e848313f79794fa734e7ded2e6fabf6\",\n  \"inputBlob\": \"44dd902976e01ab25872ec85542eca3b0bfee9a9\",\n  \"inputBytes\": 13365,\n  \"inputSha256\": \"57fd3b78daf1a1797d83198293c5be1725c6b3dfea46feee5304aacbbe745231\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"modelProofBlob\": \"024dea47a3198e8a49a2650222a5ab85dfa1efa1\",\n  \"scope\": \"entire original u=0 and h=4*n*beta-c=0 K4 face\",\n  \"fixedSourceCount\": 12,\n  \"allOriginalSourcesBeforeProjection\": true,\n  \"fixedSourceOrder\": [\n    3,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    0,\n    1,\n    2,\n    4\n  ],\n  \"temporaryCoefficientField\": \"QQ(x)[y]\",\n  \"fixedGcdTarget\": \"1\",\n  \"stopOnTargetOne\": true,\n  \"actualPureXDenominatorsCleared\": true,\n  \"allOriginalDenominatorsReturned\": true,\n  \"unknownXZeroFibresRetained\": true,\n  \"factorizationStarted\": false,\n  \"constantFieldStarted\": false,\n  \"oldMathematicalEntryPointsCalled\": false,\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsDefinitionsAndOriginalSourceConstructionIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md",
+      "blob": "f6f2a0fa7a75f280c92ddbf8c5cbe6f917d64e67",
+      "sha256": "a26b4f86956b96c74a23c20d5ca9668c4791fcd654258b84b5013559018df20b"
     }
-  ],
-  "firstRun": {
-    "stem": "r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542",
-    "invocation": "ISP-8542-20261130-u-h-zero-two-parameter-twelve-source-3937-first",
-    "sourceSha256": "6ab2efd04a242e8f035af9622d8fad314e848313f79794fa734e7ded2e6fabf6",
-    "inputSha256": "57fd3b78daf1a1797d83198293c5be1725c6b3dfea46feee5304aacbbe745231"
-  }
+  ]
 }
