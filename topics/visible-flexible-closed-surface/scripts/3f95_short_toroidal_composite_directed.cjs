@@ -21,6 +21,8 @@ if(hash(mb)!=='7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e'
 const levels=Number(nl),start=Number(nr),angles=Number(na),goal=Number(goalText),cap=Number(capText);
 if(!['oracle','cachecheck','currentpoint','pilot','geometry','metric','both'].includes(mode)||!Number.isInteger(levels)||levels<1||levels>10||start<32||!Number.isInteger(start)||
  !Number.isInteger(angles)||angles<512||(angles&(angles-1))||!Number.isInteger(cap)||cap<angles||cap>32768||(cap&(cap-1))||!(goal>0))throw Error('Invalid physical coverage options');
+const useDirectional=process.env.ASTRA_TORUS_DIRECTIONAL_GRAM==='1';
+const directional=useDirectional?{...require('./3f95_short_toroidal_directional_gram.cjs'),rotateAtOrAbove:goal}:null;
 const sj=man.s.findIndex((r,i)=>r<=base.phys.cut&&man.s[i+1]>base.phys.cut),raw=man.s.slice(sj,sj+2);
 const get=(i,a,x,k)=>bytes.readDoubleLE(8*(i*8649+(3*a+x)*961+k));
 for(const i of [sj,sj+1])raw.push(Array.from({length:8649},(_,k)=>bytes.readDoubleLE(8*(i*8649+k))));
@@ -30,6 +32,7 @@ const passes=b=>b.every(Number.isFinite)&&b[0]>.015&&b[1]>.115&&b[2]>.348&&b[3]>
 const identity={field:full.actual,coefficient:full.final_coefficient,target:full.target,donor:full.donor,base:hash(fb),packet:hash(cb),native:full.native,local:full.local,
  charts:full.chart.map(x=>x.field),source:hash(read(__filename)),modules:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','curvature_residual','donor_jets','composite_jets','shared_row'].map(n=>hash(read(require.resolve('./3f95_short_toroidal_'+n+'.cjs')))),
  mode,start,angles,goal,cap,size_kernel:hash(read(require.resolve('./3f95_short_toroidal_size_rows.cjs')))};
+if(directional)identity.directional_gram_kernel=hash(read(require.resolve('./3f95_short_toroidal_directional_gram.cjs')));
 if(mode==='currentpoint')identity.suggestion_sha256=supportSHA;
 let prior=null;
 if(priorWork||priorSHA){
@@ -82,10 +85,10 @@ if(mode==='currentpoint'){
       !z.at.every(Number.isFinite))||Math.max(...sites.sites.map(z=>z.gram))!==sites.peak)
   throw Error('The actual composite position differs from its six original physical observers');
  const lower=require('./3f95_short_toroidal_current_point.cjs').lower;
- const witness=lower(K,make,base,start,angles,sites.sites.map(z=>z.at[0]));
+ const witness=lower(K,make,base,start,angles,sites.sites.map(z=>z.at[0]),directional);
  const receipt={stage:'true_current_composite_parent_point',target:full.target,reference:full.reference,field:full.actual,
   coefficient:full.final_coefficient,packet:hash(cb),fitted:hash(fb),site_source:supportSHA,stage_receipt:sites.stage_receipt,
-  physical_receipt:sites.terminal_receipt,parent_sampled_maximum:sites.peak,witness,oracle:chk,
+  physical_receipt:sites.terminal_receipt,parent_sampled_maximum:sites.peak,witness,oracle:chk,directional_gram_kernel:identity.directional_gram_kernel,
   source:hash(read(__filename)),kernel:hash(read(require.resolve('./3f95_short_toroidal_current_point.cjs')))};
  const result=JSON.stringify(receipt)+'\n',out=path.join(work,'point.json');
  if(fs.existsSync(out)&&read(out).toString()!==result)throw Error('A different actual parent witness already exists');
@@ -113,7 +116,7 @@ for(let lev=0;lev<last&&pending.length;lev++){
     if(!b){okay=false;return}if(!(b[6]>0))b[6]=Math.max(b[6],R.sylvester(K,lastJ));box=outer(box,b);okay=okay&&passes(b)};
    K.prove(nt,nu,m.actual.kind,actual);if(count!==nu)throw Error('incomplete angular geometry');m.clear();
   }
-  if(metric){const r=C.correlatedLevel(wrapped,()=>m,base,nt,nu,new Set([i]),goal,1);upper=r.upper;low=r.lower;lowcell=r.lower_cell;if(!Number.isFinite(upper)||!Number.isFinite(low))throw Error('invalid directed metric');okay=okay&&upper<goal}
+  if(metric){const r=C.correlatedLevel(wrapped,()=>m,base,nt,nu,new Set([i]),goal,1,directional);upper=r.upper;low=r.lower;lowcell=r.lower_cell;if(!Number.isFinite(upper)||!Number.isFinite(low))throw Error('invalid directed metric');okay=okay&&upper<goal}
   const q={i,pass:okay,bounds:geom?box:null,size:size?size.finish(nu):null,upper,lower:low,lower_cell:lowcell};known.set(i,q);fs.appendFileSync(file,JSON.stringify(q)+'\n');m.clear();if(m.releaseRow)m.releaseRow();
  }
  const rows=pending.map(i=>known.get(i)),yes=rows.filter(q=>q.pass),no=rows.filter(q=>!q.pass);
