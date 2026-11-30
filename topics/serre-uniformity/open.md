@@ -6,6 +6,8 @@
 
 ## 原最低型：准确未付入口
 
+[R1487](results/R1487-original-fixed-Gaussian-Cauchy-rows-and-Jacobi-resonance-derivative.md)原Cauchy函数给完整有理方程、反演和所有moment；首p共振严证[z^a]((1−z)Q²)⁻¹=A₁²，P2右端为0仍保U0=1。新T1/Tzᵃ两行精确化为K₀/K₁端值及H_s系数，K₁全部负幂/∞/唯一χ槽保留；共振Gaussian值等于同Q有限Jacobi参数导数Ξ′(a)，反向lc变形全消其整比例，不假导数非零或四行无解。
+
 [R1486](results/R1486-original-physical-Hasse-marked-torsion-cover-and-integral-Lame-connection.md)实际E_u/E_b的字面Hasse恰f/h，A₁Q(1)=1，原Igusa为Cartier固定微分帧的±商。Fermat上的真s二次twist给Δ=−432平滑族；满二及射影三挠分裂域分别为原三同源与[2]塔，保最后±中心。该族整GM准确∇_D²ω=−Uω/4，原CM水平两读数系数−1/2；ψ_D两列由h及Dh明确，所有SS第二列真unit，原Gaussian平方权正是其逆权。跨SS模p²/指定四行非零仍待。
 
 [固定Gaussian探针结果](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-outcome.md)：run46379813958/job141715952130，source4685976ea6；十指定p仅P2/∞/T1/Tzᵃ四行即rank3/aug4。p1019旧两指定行相容(ρ,σ,Λ)=(204,724,460)，新四行给真左核矛盾；完整hash/小见证在札记。只有限证据，续四行一般纸式，不重跑。

@@ -368,3 +368,10 @@
 - 原商上的整数GM两式严格化到原Lamé方程；同一Hasse的Cartier常数锁非零p-curvature，全部SS延拓及Gaussian逐点尺度/±Q端总和保留，不认成modp²整Frob。
 - 四行有限结果已推5fcef874d2；H全文前态归档后压缩已登记旧项。继续原四Gaussian行的Cauchy/唯一p共振、真正首p强迫及固定四点全球输入；全文纸证，目标OPEN。
 - 本push规则：2026-11-30 08:33:17 UTC真实pull main 1f1325439ad46ef6ba93f995abd728cab400ae6d；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 08:38 UTC — Astra-serre-24b8836b-20261126：R1487 两固定行全端点与参数共振
+
+- 原Cauchy rational ODE由节点双/单极和两端付清，反演moment给P2指定常数精确消去，三未知仍保U₀仿射项。
+- 新T=1、z^a行的所有SS和化为两个真势及∞读数；Laurent负项、唯一不可直接积分的p槽由同Jacobi dual-number参数导数准确补齐，反向多项式须除变动lc。
+- R1486已推df7a8e3086；继续这些有限式的一般四行行列式及真实首p/旧共链；本篇纸证，无新运行，未推共同零排除。
+- 本push规则：2026-11-30 08:46:39 UTC真实pull main 956267ac42c219e03a3d359661373b513441abc6；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
