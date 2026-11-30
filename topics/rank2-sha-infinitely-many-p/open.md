@@ -159,3 +159,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：固定−55完整属包、实际四分之一平移β与原−7包给kerN²内真实有限Tate测试点U；Λ0=[NU,D−]为本原p次根，原−959完整属读数Λ=[U,4YDη]=Λ0^(4H′)。原p射线另加χ−11(p)=−，保所有Pic标及剩余域norm；本原性仅属于比较分母，无无限p分子非零宣称。 [完整证明](results/R1082-two-fixed-horizontal-cm-packets-detect-the-original-first-coefficient.md)。
 
 已证明：实际H=A⊕(O/π^d)^2且M>|R|+d时，完整Wχ的精确π阶为|R|+d；同一新core处两finite方向给strict长d，切换群循环，真FS及同一primitive点检测给等式。d+1≤p−1时原全binomial系数P_d modp真实非零，含完整c标架与对角p/π比较。 [完整证明](results/R1084-exact-faithful-heegner-index-and-primitive-full-binomial-value.md)。
+
+已证明：真三标签域包含原U；四支持同时finite/transverse翻转，固定三槽Boolean目标仅添16(p−1)标且先定计数再定深度。全部degree-p子域真faithful点、norm=pM_K、指定正usual一线WC核；唯一中性角色π³双short项，其余π双short。不宣称全三维整coaug格。 [完整证明](results/R1084-a-three-label-extension-with-a-prescribed-cubic-neutral-character-and-all-cyclic-kernels.md)。
