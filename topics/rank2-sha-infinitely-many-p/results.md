@@ -407,3 +407,6 @@
 
 
 **R1084：原Hodge边界到指定广义Hecke块的完整SS迹**：真L=ω⁻¹(−2D)和AF Fr*保上/下两层；S3,m=0在整个块成立，真实Cartier对偶和规范Fp²框给β^p=−apα。坏通常Sha迫(1−ap)倍的原完整SS迹零，SS时下层全消。未宣存在非零允许迹，单点/任意q双陪集/单Weil分量不可替。 [完整证明](results/R1084-native-hodge-one-full-supersingular-trace.md)。
+
+
+**R1084：完整索引源存在实际整系数old-orth微分且Serre配对为单位**：积分像含全部augmentation格，真实H商etale且f块O[H]自由；一维Tate障碍δe_i由整t提升，s=π_*t对所有q线E-old在char0正交，同时〈e_F,s〉≠0。未把此独立矩阵元充作原允许对角Hecke迹。 [完整证明](results/R1084-integral-old-orthogonal-differential.md)。

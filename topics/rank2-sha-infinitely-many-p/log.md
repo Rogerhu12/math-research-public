@@ -236,3 +236,6 @@
 
 - 2026-11-30 05:51:35 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表原Hodge全SS迹比较。根核上J/下S_(p+2)准确线丛、真实Cartier/Serre residue配对、FL原4.4/5.3全广义块排除、canonical Fp²/KS系数及全q退化下β^p=−apα；ordinary范围保已列条件。全局允许diagonal trace可能恒零另审，不当已付非零。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开3f1ac29f8d5571c551da1567760bc6d7241d62c9、私库0a6e1b5cebbffd20ca04e8039fe81b2c5ec117a4，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:51:25 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:04:38 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表真正整old-orth微分。核全曲线H-etale、k[P1]/常数的非分裂置换结构、整P像/Nakayama、全f块排Eisenstein后O[H]自由、Tate边界δe_i及整投影公式；没有1/p平均或假定任意微分均来自Artin乘积。原允许读数返回仍欠。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开8310d95eab498951e87ea08e827ece3266c165e2、私库b2c544da4f3ad33f3b5754cb5f3686ab98e58cb7，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:04:37 UTC；执行端均不可用，未执行成功。
