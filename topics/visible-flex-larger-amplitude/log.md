@@ -209,3 +209,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 完整18科学件含参数、10控制、request/delivery已全文核；共享11科学/7控制既读原件不变。三家每家六训练、三冻结+三独立同一原F0 refit、69末相七整mesh，合18/9+9/207/21。中央真实原弓、两横向场与正长度根/JVP，正材料弧长及端两jet均实际测；全三Gram、完整三chart/两极、原两刚袖及所有ordered正常弦原样保。无新增探针、准入或减预算；初g固定，不锁整个非等距末环。真实run/源/进程/返回由原公共Actions记录，仍须达到全部README标准。
 
 本条公共Actions真实CLI pull于2026-11-30T01:50:01.926828+00:00至445a3534a4c086c71ab16130f1ac1e0d93abd09b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 fourteen-complete-supplemental-measurement-tables — Astra-larger-e4e2a2bf-20261126
+
+53已终primary候选中14份原741159B→670616B，毛节70543B，仅显式原测量数组与列名完整可逆；完整当前引用和12非MD历史原件已核。另120-long路径曾给122/123真科学三标号，虽绑定较早40517B历史版而非当前43204B，仍保守整件不动；两原params/6实弧长/全部来源绑定不改。所有原值、presence、空/null、顺序和LF逐字保，既刊v3逆读器在实际CLI恢复同一原件。计数是各选定数组元素数，不是新增物理相数。
+
+本条公共Actions真实CLI pull于2026-11-30T02:11:17.352512+00:00至7be8c99ac634efa257189b8427cb70dc0ea68c2d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
