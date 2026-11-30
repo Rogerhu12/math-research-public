@@ -1,47 +1,35 @@
 {
-  "number": 4031,
-  "message": "ISP 4031: register the entire Gamma-zero full15 fixed8 unique first computation",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-Gamma0-fixed8-FIRST-4031-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-Gamma0-fixed8-FIRST-4031-8542.md",
+  "number": 4032,
+  "message": "ISP 4032: record the completed Gamma-zero first and entire ordinary C58 cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-Gamma0-C58-FIRST-result-4032-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-Gamma0-C58-FIRST-result-4032-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4016/4020 t,v−p付/Δ入I；4031整Γ0全15固定8唯一FIRST登记，120s/1GiB/135待实际返回；4028同y原27/六mean；4030 HB真二jet/markedS；旧尾冻。"
+      "- 外均值5：4032 Γ0仅整C58必要；4031前读25f440608c510983d26a988019978669a2546a25；4016/4020 t,v−p付/Δ入I；4028同y原27/六mean，4030 HB二jet/S；旧尾冻。"
     ]
   ],
   "openLines": [
     [
       "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2原p0整C43已闭；4016整t0全C39闭付t并给Δ入I，4020整v=p闭付一般v−p。4029整Γ0两参数真实恢复已发布，现[4031整Γ0固定八源唯一FIRST登记](notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-registration-8542.md)：源码854/输入463全根审且登记前0执行，全部15真自由二次源先成、15奇/7恢复零实返，再固定[3,4,7,8,9,12,13,14]在QQ(x)[K]扫描；仅一次字面S^deg(g)，S仅原五x单位乘4016 t单位支付的真Vnum。所有泛域新分母清到Dclear，全部15 NUM/实际DEN/RAW/Rat/Quad同一目标，剥已付五x因素后未知C全重数保。预算120s/1GiB/135，实际结果待返，不能预称Gamma0闭。一般Γ非零和整J0新纯恢复均已全根审待逐条推，旧C29/C65/泛域等资源尾全部冻结；其它分拆及普通ISP仍开放。"
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2原p0整C43已闭；4016整t0全C39闭付t并给Δ入I，4020整v=p闭付一般v−p。4029整Γ0两参数恢复后，现[4032唯一FIRST实际得到整C58普通必要覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md)：run46407488773/job141809498242/1，0.264770063s/exit0/RSS35032，14数学记录全成，无失败或未返回目标。全部15自由Quad原值先成、15奇/7零恢复实返；固定8源gcd度3,0,0,0,0,0,0,0，唯一S^0=1。真实未知分母全清为D64，15 NUM/实际DEN/RAW/Rat/Quad返回同目标；只剥五已付x支持的Kpaid6，保C58/59项全重数，hash70dfc1579799c44eb90699cecc618906dd933398e5701d522048efdb53f5e1ee。最终非零原标签PB/PB1，cert7082e7c4151148ea5a65fe12e63b7268c963e5276fb173e226c4da1369f4f431。没有称Γ0闭；新整C58全部字段/原重数输入静态准备，禁止预因式。Γ非零/J0恢复纯稿根已核待推；旧资源尾仍冻，其它分拆及普通ISP开放。"
     ]
   ],
-  "indexEntry": "- **新 FIRST 登记／整 Gamma0 的全十五来源与固定八源普通纯 x 覆盖** — [4031登记](notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-registration-8542.md)。854行源/463行输入全文根审，登记前0调用；固定一次S^deg(g)，实际分母全清回15个原标签，未知纯x因子全保。120s/1GiB/135，待实际结果。",
+  "indexEntry": "- **实际 FIRST 完整返回／整 Gamma0 的普通 C58 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md)。run46407488773/job141809498242/1，0.264770063s、exit0，14记录全成；全15真实Quad/八固定来源及全部实际DEN回返D64，剥仅已付K6后保整C58原重数。不是Gamma0空；无本次失败尾，后继须独立整C58输入。",
   "logLines": [
-    "4031新FIRST源1ec2effdff563ae4b38207f34b6932251bf58d53/29516B/854行/SHA256826fcb6c3433b4f5e58e6a5b5708d1e252e30545682a556c1a56511b0e2bdffb，输入091e2cbe69d1f76c83d2d6315b7ae51d57a9edb5/15523B/463行/SHA25628458772b49291db554af830fd24700c5f192c16ab3b21d5eb3bee009526dbda，0预执行。",
-    "根读全部新增1–454/583–854和输入463行，逐字符确认旧4019 Rat79–145=新84–150、完整Loc/物理315–442=新455–582；旧631行源已全文核。4029全部恢复真误差、P2/3 CV和实际五支持正确，全部15自由Quad先成再固定8扫描。",
-    "唯一目标S^deg(g)，S=x c g R2(6x−5)num(VGamma)，Vnum仅凭4016真t单位付款；所有未知QQ(x)清算因子Dclear保，15 NUM及实际DEN/RAW/Rat/Quad逐项返，非恒C只必要覆盖。无chi/D−1/新K头或未知x逆。",
-    "一次120s/1GiB、外135，START后导入/定义/物理/扫描/返回全计时，发布后再实际pull检查两README再入口；待run/job实际记录，任何资源未返回尾冻结，普通ISP未完成。"
+    "4032记录4031唯一实际run46407488773/job141809498242/attempt1，注册main25f440608c510983d26a988019978669a2546a25；数学前11:14:55.588617真实pull读该提交、两README无差异。实际11:14:55.755400–11:14:56.020355，0.264770063s/exit0/RSS35032，stdout66617B hashadbf70dca1f9e68fec439a63d5d16ed29e2bae0c7f3216b964c7cfb80f3d5a60，stderr0，14数学记录全成。",
+    "全15原Quad值、15奇零和7恢复零先返；固定8源K-gcd度3,0,0,0,0,0,0,0，后六源仍真实扫描。唯一目标S^0=1，真实QQ(x)清算D64/62项 hash95491d886659650208f0984c100ba115701430033b7583900a53acb68fb43fb1，15 NUM/实际DEN/RAW/Rat/Quad全部返。",
+    "只剥五已付x支持的Kpaid6/4项 hash61577682a946a6aed56f19a0d498476883cc8653ee33641429b5f14e54b7e4f2，整C58/59项 hash70dfc1579799c44eb90699cecc618906dd933398e5701d522048efdb53f5e1ee全重数保；最终非零PB/PB1标签，cert7082e7c4151148ea5a65fe12e63b7268c963e5276fb173e226c4da1369f4f431。",
+    "本次无失败/未返回尾，只有必要C58，未称Γ0空；新整C58全部字段/原重数FIRST须完整静审/独立登记且成功输入重建全计新预算，严禁预因式。完整元数据0f5078247000a032506e26c9cc1ea5c6f3e3e0e1保存14记录；旧冻结尾不动。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-gamma-zero-full15-fixed8-QQxK-ordinary-first.py",
-      "blob": "1ec2effdff563ae4b38207f34b6932251bf58d53",
-      "sha256": "826fcb6c3433b4f5e58e6a5b5708d1e252e30545682a556c1a56511b0e2bdffb"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-full-fifteen-fixed-eight-first-ordinary-C58-cover.md",
+      "blob": "b25434f45c51c5da09e39443e73c6f6cd5e47a8e"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-gamma-zero-full15-fixed8-QQxK-ordinary-first-input.md",
-      "blob": "091e2cbe69d1f76c83d2d6315b7ae51d57a9edb5",
-      "sha256": "28458772b49291db554af830fd24700c5f192c16ab3b21d5eb3bee009526dbda"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-registration-8542.md",
-      "content": "# 4031：整 Gamma0 的全十五真值与固定八源 QQ(x)[K] 唯一 FIRST 登记\n\n日期：2026-11-30 UTC。会话 Astra-ISP-8542378f-20261127。AI-assisted GPT-6 Astra Pro。\n\n## 精确新输入\n\n本次处理原 rankH5 全单位 3+2 的整个 Gamma=0 面。4029纯恢复已经实际发布于 4c89e0593749f83afe30463cf4b2e4497cf1b7eb；本次不重跑旧t0、p0、v=p或任何冻结尾。\n\n- 源：R150-unit32-entire-gamma-zero-full15-fixed8-QQxK-ordinary-first.py；blob 1ec2effdff563ae4b38207f34b6932251bf58d53；29516 bytes / 854拆行；SHA256 826fcb6c3433b4f5e58e6a5b5708d1e252e30545682a556c1a56511b0e2bdffb。\n- 输入：R150-unit32-entire-gamma-zero-full15-fixed8-QQxK-ordinary-first-input.md；blob 091e2cbe69d1f76c83d2d6315b7ae51d57a9edb5；15523 bytes / 463拆行；SHA256 28458772b49291db554af830fd24700c5f192c16ab3b21d5eb3bee009526dbda。\n- 唯一调用名：ISP-8542-20261130-unit32-entire-gamma-zero-fixed8-4031-first。\n- 登记前实际数学调用数：0；无pilot、import、AST、预因式、数学预探或旧入口调用。\n\n## 根线程全文静态审核\n\n根全文读取新源码1–454与583–854和输入1–463；原4019源码1b4efb342d3843183158d6f79b77d1e9ffd2d225的全文631拆行曾根审。此次又逐字符确认旧Rat79–145等于新84–150，旧Loc/全部物理315–442等于新455–582。全部新段和复用段都被覆盖，未以自称相同代替比较。\n\n已独立核对Gamma0完整P0/Gamma/Delta/奇偶/P2原恢复；CV准确为P2/3而非P2的V系数。全五行和完整D/P/N/mean先形成十五个自由二次值，才核全部15奇系数与7个恢复零。\n\n## 唯一目标与实际分母\n\n固定来源索引3,4,7,8,9,12,13,14。唯一目标是字面的 S^deg(g)，其中g为这八源在QQ(x)[K]完整gcd，S=x*c*(3x−1)*R2*(6x−5)*num(VGamma)。不改来源顺序、不升幂搜索、不追加源、不选择x/K根。全部15个原标签始终保留。\n\n物理构造只除五个已付x因子。Vnum仅在完整十五源形成后凭4016原t单位和真实P2恢复支付目标支持；物理自由二次先保V0。QQ(x) Euclid生成的所有真实分母乘回Dclear，逐15项NUM及实际DEN/RAW/Rat/Quad返回同一 Dclear*S^deg(g)。\n\n只从Dclear剥五个已付x支持，保完整必要纯x因子C及原重数；若C非恒数，只登记必要覆盖，绝不称Gamma0空。若g不整除固定目标，则保持全部未知纤维并准确登记未解决。\n\n## 一次资源边界与后续记录\n\n唯一预算120秒 / 1 GiB address space，外包装135秒。源码START后全部imports、定义、参数恢复、物理形成、分母支付、全扫描、普通返回和输出都计同一绝对deadline。Python3.12.14与python-flint0.9.0依赖安装在数学预算前，数学源只调用一次。\n\n执行前再次真实pull --rebase并检查两README；若变化先停数学入口、读取差异。结束后原样记录实际run/job/attempt、时长、退出状态、输出身份、每个实际checkpoint和未返回范围。任何资源失败后的未返回尾冻结，不以更改算法或预算重开。\n\n一般3+2、其它分拆和普通ISP没有完成，本登记不预断言计算结果。\n"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-metadata-8542.json",
+      "blob": "0f5078247000a032506e26c9cc1ea5c6f3e3e0e1"
     }
-  ],
-  "firstRun": {
-    "stem": "R150-unit32-entire-gamma-zero-full15-fixed8-QQxK-ordinary-first",
-    "invocation": "ISP-8542-20261130-unit32-entire-gamma-zero-fixed8-4031-first",
-    "sourceSha256": "826fcb6c3433b4f5e58e6a5b5708d1e252e30545682a556c1a56511b0e2bdffb",
-    "inputSha256": "28458772b49291db554af830fd24700c5f192c16ab3b21d5eb3bee009526dbda"
-  }
+  ]
 }
