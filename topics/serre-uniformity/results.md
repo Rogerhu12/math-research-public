@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1560 原全局纯格首p参考、实际Hecke重构及同一period理想运输（已证明）**：[R1560](results/R1560-original-global-pure-first-p-reference-and-actual-Hecke-period-transport.md)正PP商给唯一actual Ω*∈P+/p²，νΩ*=T̃_e+pR̃_PP；真实正则模使e*=ue,u∈1+pAev，全部N≤12p实际核重构P/p²并读负regular商。whole同步Φ*/ϑ*/x/y，逐r原行不变、I*=I且z*j−zj∈pI，不借I/pI→R/p；裸T1仍按固定参考，原末列非包含未付。
+
 - **R1559 原两椭圆外测试的全有向三挠升点与完整 Miller–Cartier（已证明）**：[R1559](results/R1559-original-full-oriented-three-torsion-lifts-and-elliptic-Miller-Cartier.md)原b/s先降Fp²，物理EF的[p]首−1锁Fr²=[−p]；四半点与三线双向有理对应给每个内SS全部24个L升点在L[p+1]。全部简单极给Φ_j的完整部分分式；真dlog m_P=κ_P+G(P)^pω/γ₀，Cη_j=ΣR_P^p dlog m_P且C³=C，保全SS/B1及原O常数，不称两和非零。
 
 - **R1557 原两外测试的椭圆 Cartier 值、完整函数迹与六点清极（已证明）**：[R1557](results/R1557-original-two-elliptic-Cartier-tests-and-complete-six-point-pole-clearing.md)原S_j=(L_j/6)(C_L(C_jSα)/ω)(O)，两固定C_j与G的全CM p次补锁相；Tr_h/B(GC_j)=γ₀d_j/L_j含全部常数及三进位。h=−1六点以逐点ML精确项全清，余全SS/B1六三挠端决定Cartier；单端单位不排原两和抵消。

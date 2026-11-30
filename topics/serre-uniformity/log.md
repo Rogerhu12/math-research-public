@@ -248,3 +248,11 @@
 - 真实L[p+1] Miller微分的全纯补为G(P)^p/γ₀；两次Cartier完整保p根与周期二，不推指定非零。
 - root独核来源、双向下降和O端残数，H完整归档；没有数学程序或旧探针重跑，O0–O6全OPEN。
 - 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 16:48:19 UTC读258475ffc344b595bc1b986c1b10b42c9f1eeb6f，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1560 actual全局首p参考与同I/pI运输
+
+- 正侧全PP商为零在真正全局P内唯一校正Ω*；原自伴Hecke正则模给e*=ue,u≡1modp，未用任意局部ML拼接代替实际格。
+- N≤12p的全部原物理Hecke核重构P/p² ordinary像，负一维regular商有完整有限读数；裸T1按固定参考格系数提升。
+- whole Φ/ϑ与原complete period及Abel列同运，逐r向量不变、I保持且各z*j−zj∈pI；保不饱和与inactive，不用I/pI嵌入环境。
+- root回读R1268/R1273并独核实际存在、各运输和参考依赖；全文纸证、H归档，原末列非包含仍OPEN。
+- 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 16:49:45 UTC读550b93f76b3a522134916ef7bf996f345a860c6e，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
