@@ -29,13 +29,9 @@
 
 新的真实候选必须在完整两翼、静帽和接缝上读取三Gram、两主曲率、双序两号全相球及整像位移；旧物理峰、全腰材料锚和真实帽位姿都保留。没有该分支的合格闭族。
 
-### 真43周长与高度返回
+### 原43/48实际零增保留
 
-[原43的周长/空间高度真实返回](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md)：H22 run46480590697为0/8、11555unit/2939659094980ns，仍43；两翼正水平投影失败、真实替代图的Gram改善伴曲率恶化。官档15412345580；新δmat与δE未测。
-
-### 真48修复后全肩返回
-
-[真48修复后的完整两网返回](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md)：H21修复run46482911485为0/3、10463unit/2439640237671ns，仍48；第三步改善Gram却恶化曲率/球，官档15410019377。已付原独网复用；新材料量留给H24，不跨支相加。
+[真43周长/空间高度](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md)：H22实0/8，官档15412345580；[真48修复](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md)：H21实0/3，官档15410019377。两支原峰/全费及限定失败范围见notes，不重做；已付独网复用，新增材料量按实际后继，不能跨支相加。
 
 ### 修复后真48的完整Cauchy/空间/材料后继
 
@@ -112,7 +108,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 [单一可加密Cartesian完整盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)保原完整材料、真极点、开领和五次位置精确加密；六迹同位微分，系数细化不授等距收敛。其原11源run46493814983已真实0新增，结果见B/C返回note。
 
-C19全时XYZ已实际返回，完整时变位置及六迹、初末两腿材料导、旧有序峰保[原note](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)；C24 Green/单法力空间后继沿HANDOFF，有限读数不授全域。
+C19全时XYZ已实际返回，完整时变位置及六迹、初末两腿材料导、旧有序峰保[原note](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)；C24 Green真0后接单法力全XYZ，168坏对保留，有限读数非全域。
 
 B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)；B真H1后的全材料登记帽反径续算，续接实态沿HANDOFF。旧.32232非δmat，有限样本非连续证。
 
