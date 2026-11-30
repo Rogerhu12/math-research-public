@@ -398,3 +398,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：经典条件判据适用于固定E389的所有充分大超奇异p**：p在K−7分裂或惰均可，H⁰=0、usual semilocal负singular维1给负strict H²≤2；实际R₂ strict局部零复形不需要环类层在p分裂。usual p∞ parity及随后Cassels–Tate把d≤2转成原全Sha[p∞]=0。Elkies保无限SS候选集，仍须原完整导数或指定点测试非零。 [完整证明](results/R1082-classical-supersingular-usual-local-conditions.md)。
+
+
+**R1081：固定CM−7秩至少二曲线的真实四次属权一支及单固定点非零读者**：全16平移平方及两个2核返回为128fV(O)；D8四次角色给p惰K−7和Q√2时真实DLR reader=±½log局部norm。原曲线上一预先固定nP的R值在K′−14为非根单位，对所有充分大候选p读数非零，固定二阶germ亦非零。principal-idele有限支撑返回严格保留；没有把该函数值识别为原BF类。 [完整证明](results/R1081-cm7-quartic-genus-deformation-fixed-point-reader.md)。

@@ -188,3 +188,6 @@
 
 - 2026-11-30 04:20:43 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表经典判据全部大超奇异p扩展。根审a_p=0时Fp/Fp²点数与形式log、通常Kummer自对偶、负semilocal维数、R₂ strict零复形对真p-Frobenius作用、两水平箭的ordinary是在测试t而非研究p。直接核DD Th4.19及Elkies原1989开篇定理。∞SS候选不冒充∞非零；继续实际原源。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开4d60faecada0ff43ff5f39348edcab09e15054c9、私库2e6b5882bba6ecad4c9fbeaa0f4e81cfc10b3ee7，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 04:20:41 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 04:23:49 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表CM−7四次属真实变形与单固定Mordell点读者。根独核16平移算子平方、两真实2核norm、B=A5的CLTZ Th1.2原文、χ模16导子/三二次域、DLR归一范数、R拉回除子不交/固定n存在、物理s/c作用、原差分微分因子√2及全principal-idele返回。原Selmer/BF比较未付；继续实际有界两signed源。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开ffc6782afd625c28ab099f31a91cff6c0b6c236d、私库b22081fc0188801b3b89f128eb5897033f105104，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 04:23:48 UTC；执行端均不可用，未执行成功。
