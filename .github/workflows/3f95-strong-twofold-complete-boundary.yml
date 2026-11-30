@@ -15,6 +15,7 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
+      PUBLIC_READ_TOKEN: ${{ github.token }}
       MR_TOKEN: ${{ secrets.MR_TOKEN }}
     steps:
       - name: Literal partial sparse dual pulls and current author rules
@@ -22,11 +23,14 @@ jobs:
         run: |
           set -euo pipefail
           helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f'
-          git clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research-public.git public
+          auth="$(printf 'x-access-token:%s' "$PUBLIC_READ_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          public_git() { git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" "$@"; }
+          public_git clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research-public.git public
           git -C public sparse-checkout init --cone --sparse-index
           git -C public sparse-checkout set topics/visible-flexible-closed-surface/scripts
           git -C public checkout main
-          git -C public -c merge.stat=false pull --rebase origin main
+          public_git -C public -c merge.stat=false pull --rebase origin main
           private_git() {
             if ! git "$@" >"$RUNNER_TEMP/private-sync-output" 2>&1; then
               echo 'Private rule synchronization failed' >&2
@@ -54,8 +58,10 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          git -C public fetch --filter=blob:none --depth=1 origin c2924c45650691e2ffddc9b2f0f5ee65370dd695
-          git -C public restore --source=c2924c45650691e2ffddc9b2f0f5ee65370dd695 -- topics/visible-flexible-closed-surface/scripts
+          auth="$(printf 'x-access-token:%s' "$PUBLIC_READ_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" fetch --filter=blob:none --depth=1 origin c2924c45650691e2ffddc9b2f0f5ee65370dd695
+          git -C public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" restore --source=c2924c45650691e2ffddc9b2f0f5ee65370dd695 -- topics/visible-flexible-closed-surface/scripts
           S=public/topics/visible-flexible-closed-surface/scripts
           python -m py_compile "$S/3f95_strong_waist_twofold_closed_wall.py" "$S/3f95_strong_waist_twofold_closed_boundary.py"
           python -u "$S/3f95_r262_waist_dual_harmonic_shoulder.py" --out "$RUNNER_TEMP/shoulder" --modes 72 --angles 304 --step .00032 --cells 144 --observation 57 99
