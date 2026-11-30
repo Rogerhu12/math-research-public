@@ -448,3 +448,10 @@
 - 真典型参数的Teich核和给首K_p；同核Vélu权4/6及原指定12次根支付真实target/Hodge读取，κ截止10e+6p+2<p³只需既有两log槽且保原node损失。
 - 真实Honda display保Λ/v₂/全部高位，原g₁、overlap、CM/twister、wholeΩ与整I/pI不因finite reader消失。R1494已推94d5405eba，继续原Miller全基曲线接口及actual old，全文纸证、O0–O6全OPEN。
 - 本push规则：2026-11-30 09:47:27 UTC真实pull main b10a95e256e134faa95c1c94c511673655cd8e44；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 09:50 UTC — Astra-serre-24b8836b-20261126：R1495 原G₂下降及两个Miller高槽
+
+- 同一属四G₂严格下降原CM E₀，−Q唯一p极恰γ^pH₂(1)；指定Ψ平移保真正尺度，减后属L((p−3)O)。δ由独立S1测试与有限Beta准确锁定。
+- deg≤a−1的de Rham均值等全部物理SS逆导数和，±Q端点全保；次数a遇p共振，不外推一般函数。原G0/G1是F_Q⁰/F_Q⁻²的指定−Q槽，非任意测试。
+- R_c=PI−e₀C−BᵃD_*付整2a−1高尾与同Lamé首漏源，不把最后安全C当全原函数。R1491已推8fd8b644ca，续原Z₀桥/共同仿射常数和P2/∞联立；全文纸证，O0–O6全OPEN。
+- 本push规则：2026-11-30 09:51:42 UTC真实pull main 249c6e98dac853311cb5ba2de6d84b01451ec220；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

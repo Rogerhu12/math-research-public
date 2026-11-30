@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：b10a95e256e134faa95c1c94c511673655cd8e44**（2026-11-30 09:47:27 UTC；真实pull后两README差异为空）。最后成功真实pull为 **b10a95e256e134faa95c1c94c511673655cd8e44，2026-11-30 09:47:27 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：249c6e98dac853311cb5ba2de6d84b01451ec220**（2026-11-30 09:51:42 UTC；真实pull后两README差异为空）。最后成功真实pull为 **249c6e98dac853311cb5ba2de6d84b01451ec220，2026-11-30 09:51:42 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-live-20261130d，08:57临时FS回收后08:59从main重建depth1/tree:0非cone；root独占main，终端git push，非FF立即pull --rebase重推至成功，不force。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -23,6 +23,8 @@ R1479–80真类3/4除点群、分歧角色和高跳全部已付；τ0类4在p�
 R1485真平移分母C_p=tD_p、B_p(G+T)=(t/3)D_p和二同源比例全付；新D_p与Z互素且支持阶2p。原six像与5处迹排四指定平移j，未排原四支；B₁为1/3/7/77，不能套非整EDS。
 
 ## O1：同源两jet与四必要行
+
+[R1495](results/R1495-original-three-torsion-de-Rham-mean-and-Miller-negative-two-boundary.md)同一G₂下降原E₀，唯一−Q的p极系数恰原K₄；减指定Ψ后进L((p−3)O)。δ=3/(κ²β₀)，deg≤a−1的de Rham均值等完整物理SS和，下一共振不外推。T1/Tzᵃ右端是真F_Q⁰/F_Q⁻²的−Q高槽；R_c=PI−e₀C−BᵃD_*和有界源完整保2a−1补项，四行矛盾未付。
 
 [R1492](results/R1492-original-six-marked-Dixon-slots-and-bounded-Hasse-primitives.md)同一属四盖b³+r⁶=1的六个原标记，H₁(1)=c_S q_N(0)/(48k)、K₄=−6c_phys H₂(1)均保原尺度。e0给唯一G₁=r⁷bS，K₄0等价G₂无六标记p极；所有角色/极界排尽pth补。同一平方恰为物理SS Petri和，端点±Q完整消去；H₂−18H₁²/7在三起点恰零20阶，∞的BᵃH₂/H₁²=−6。两真实原槽的共同非零仍待。
 
@@ -56,4 +58,4 @@ O2/O3全部good-mask、CM α/isogeny尺度、低forcing、Euler/Bernoulli零因�
 
 **永久边界：**一般D/U及n/B无界，四M_d不代全部E。R1433仅c12=0，R1434仅指标下界；R1412¼+¾预算满，R1415高度7/6不足；bareψ/Robert/Heis不包装新障碍。外Selmer/Sha已付不代中间全球门；JKP/Zhang立方CM排支撤回不恢复。全部τ0/c1/Bernoulli/Wieferich/本位全零保留；固定m不外推增长m。
 
-R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494已推94d5405eba，R1491本提交；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。
+R1490已推e0a8ecf8a7，R1492已推d7ba061c22，三临界outcome已推a450f80305，R1494已推94d5405eba，R1491已推8fd8b644ca，R1495本提交；历史沿log。root续三个角色同第二位与Cartier四行；O2续原早槽商/同Z Frob；O1续原G₂下降与Miller高端；global续实际Vélu两列/原Ω。O0–O6全OPEN，继续。
