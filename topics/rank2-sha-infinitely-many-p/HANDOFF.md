@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:36:05 UTC，main 9cf673193ceec38a6afd14986918ffa06edc9de4。
-私库：2026-11-30 23:36:10 UTC，main 076d97e25c39d46db9ba7b6b1445e3028776e1c9。
+公开：2026-11-30 23:40:10 UTC，main 2edba6cf5cb8c6074c556bc32a79e51c7704843f。
+私库：2026-11-30 23:40:14 UTC，main 43254cc26ba3efc271f0fef7f7d8a9dde9c4bdd0。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -59,3 +59,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 - 已证[plane-full-strict-selmer](results/R1084-the-full-ordinary-selmer-subgroup-strict-at-every-original-mark-of-the-plane.md)：原真平面 Strict_p=W⊕kv0⊕kv1⊕kZ、维p²+2；原完全split transvection对全部实际λ的双纤维二次恒等式给正商两条Bockstein，整essential wedge排除负余线。W旧处完整零由U内两norm及额外一位证明；兼容负Sha的全部旧finite读取为同构。
 
 - 已证[specified-old-positive-p2](results/R1084-two-usual-order-p-squared-classes-and-the-exact-tester-norm.md)：同一原U上两条正usual p²类满足pΘ=res b′，在旧两块对真P/Q有指定相反partial charges；纯轴最高循环差有限非零，但实际residual顶属于NtTq、整个点格、紧v0及原保护类，冻结后没有额外独立Frobenius自由。
+
+- 已证[plane-strict-integral-depth](results/R1084-strict-selmer-through-each-prescribed-integral-depth-on-the-original-plane.md)：先定B再选原U，所有1≤b≤B真Strict_p^b=(Q/p^b)⊕(Z/p^b){v0,v1,Z}自由秩p²+2；U内双norm付一位给完整旧零，全global coefficient单射及WCusual反射完成上界，无固定导子无限精度断言。

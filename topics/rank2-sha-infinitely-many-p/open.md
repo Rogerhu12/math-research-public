@@ -151,3 +151,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：原真平面 Strict_p=W⊕kv0⊕kv1⊕kZ、维p²+2；原完全split transvection对全部实际λ的双纤维二次恒等式给正商两条Bockstein，整essential wedge排除负余线。W旧处完整零由U内两norm及额外一位证明；兼容负Sha的全部旧finite读取为同构。 [完整证明](results/R1084-the-full-ordinary-selmer-subgroup-strict-at-every-original-mark-of-the-plane.md)。
 
 已证明：同一原U上两条正usual p²类满足pΘ=res b′，在旧两块对真P/Q有指定相反partial charges；纯轴最高循环差有限非零，但实际residual顶属于NtTq、整个点格、紧v0及原保护类，冻结后没有额外独立Frobenius自由。 [完整证明](results/R1084-two-usual-order-p-squared-classes-and-the-exact-tester-norm.md)。
+
+已证明：先定B再选原U，所有1≤b≤B真Strict_p^b=(Q/p^b)⊕(Z/p^b){v0,v1,Z}自由秩p²+2；U内双norm付一位给完整旧零，全global coefficient单射及WCusual反射完成上界，无固定导子无限精度断言。 [完整证明](results/R1084-strict-selmer-through-each-prescribed-integral-depth-on-the-original-plane.md)。
