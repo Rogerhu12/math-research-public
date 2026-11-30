@@ -1,0 +1,814 @@
+{
+  "schema": "two-ended-domain-audit-url-prefix-sharing-v1",
+  "basis": "61b01b505dd0317b1c9946043765e6a64798266f",
+  "dependency": {
+    "role": "Ended historical navigation index; exact repeated URL prefix representation",
+    "path": ".github/publication/visible-larger/ended-historical-navigation-url-prefix-sharing.json",
+    "name": "ended-historical-navigation-url-prefix-sharing.json",
+    "bytes": 25485,
+    "sha256": "4355dc3e7fd1ad5986ee28826ff196e08aebb8850a37629f7cb5c40fdf81a473",
+    "git_blob_sha": "255d05642b0c543487b3b7aa8b0fdc904a081de5"
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Share repeated fixed administrative source URL prefix; every other byte unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "name": "2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "bytes": 56423,
+      "sha256": "a03a6db5cdd349afe948d047c4e1f74046ec2d63a6187d27c6c6a7f25eec3034",
+      "git_blob_sha": "cd2b5a86d0c64269ccde1b1a95b602d31b145de8",
+      "expected_sha": "5d52f9c97b01a612d9100f8d689cf8d60db5afb4"
+    },
+    {
+      "role": "Share repeated fixed administrative source URL prefix; every other byte unchanged",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+      "name": "2026-11-16-two-twenty-five-domain-manifest-retention.md",
+      "bytes": 51116,
+      "sha256": "4aac2f83b2f0aa7468ed977e86c7214b85afa52b620334e8c9f34224e114bde0",
+      "git_blob_sha": "6a4d8de6cab5098bbd0c37fe5ac497f628071ffb",
+      "expected_sha": "ce5e9526d06d9d07841c6b7d58383289800fc27d"
+    },
+    {
+      "role": "Backward compatible restoration of repeated fixed directory URLs only",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs",
+      "name": "restore_ended_admin_url_prefixes.mjs",
+      "bytes": 2654,
+      "sha256": "cd8a695c24a461d7ee43f1f9d8b825f57be11495e2565e60ebe2370ee1ed18ce",
+      "git_blob_sha": "f1774c2bd9021e77e363f533714967552f7bb814",
+      "expected_sha": "61b92f2b3b7e39bfa30a6e24fe0ec93eab22b031"
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "bytes": 64558,
+      "sha256": "303625b39a7c899296faea9236a07d2d628c573d042b5096d47f2ce4817d8c57",
+      "git_blob_sha": "5d52f9c97b01a612d9100f8d689cf8d60db5afb4",
+      "name": "2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "role": "Complete independent unchanged original ended administrative source-reference audit; all original prose and identity rows retained"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+      "bytes": 56651,
+      "sha256": "dae6b696efd5749e1b9ecc5da55038cc7a3e15e9d7c9c8196a10738b155dd4a3",
+      "git_blob_sha": "ce5e9526d06d9d07841c6b7d58383289800fc27d",
+      "name": "2026-11-16-two-twenty-five-domain-manifest-retention.md",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+      "role": "Complete independent unchanged original ended administrative source-reference audit; all original prose and identity rows retained"
+    },
+    {
+      "role": "Complete original1973-byte table-prefix reader; the new reader retains its exact original table branch",
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/restore_ended_admin_url_prefixes-v1.mjs",
+      "name": "restore_ended_admin_url_prefixes-v1.mjs",
+      "bytes": 1973,
+      "sha256": "134d1760274db660c286cb278b1a69ceceefa86848742ff888622659fc6e3fc5",
+      "git_blob_sha": "61b92f2b3b7e39bfa30a6e24fe0ec93eab22b031",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs"
+    }
+  ],
+  "original_notes": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "bytes": 64558,
+      "sha256": "303625b39a7c899296faea9236a07d2d628c573d042b5096d47f2ce4817d8c57",
+      "git_blob_sha": "5d52f9c97b01a612d9100f8d689cf8d60db5afb4"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+      "bytes": 56651,
+      "sha256": "dae6b696efd5749e1b9ecc5da55038cc7a3e15e9d7c9c8196a10738b155dd4a3",
+      "git_blob_sha": "ce5e9526d06d9d07841c6b7d58383289800fc27d"
+    }
+  ],
+  "scope": "Only118 literal angle-bracket administrative source/reference URLs in two completed retention audits share their identical fixed directory prefixes. Every suffix/path, file byte count, Git identity, whole SHA, scientific parameter, mathematical statement, producer/consumer interpretation, result, limitation and all other non-URL bytes stay unchanged in topic. No source, array, scientific record or true recovery parent is retired.",
+  "role_proof": {
+    "24": "The64558-byte current note's section11 records completed ordinary main publication8d1cfb2062e40c08ffd1334ea28fc0aab07f4f46 and successful administrative publisher43898233580/job133407510586. Its two original listed domain-manifest candidates are absent at the fresh basis. Only69 full fixed-address strings in source/identity/reference tables change representation. All preserved-sibling paths and hashes remain literal and the sibling files themselves remain untouched.",
+    "25": "The56651-byte current note's section11 records completed ordinary main publication80840b54e7a2fc8cf5051bffde9a9035556cbb88 and successful administrative publisher43888077632/job133371519083. Its two original listed candidates are absent at the fresh basis. Only49 full fixed-address strings change representation. Current parameter scopes, complete historical decisions, all original source pins, failures and unknowns remain verbatim.",
+    "prefix_semantics": "Each H0/path token denotes exactly the same full path beneath the explicitly linked immutable GitHub directory. The complete suffix remains visible, with no omitted basename or collapsed source/run identity. No source URL is substituted with another version.",
+    "existing_recovery": "Each current note already contains older exact source-address and link-label recovery metadata. Those older markers, full data and readers are byte-identical. First reverse this new URL-prefix layer to obtain the complete current original note, then use any earlier reader.",
+    "read_boundary": "Only complete known small original administrative Markdown bodies and repo tree metadata were used. None of the linked historical arrays, large domain manifests, binary siblings or actual scientific producer bodies was fetched or executed."
+  },
+  "verified": [
+    {
+      "path": "notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "old": {
+        "bytes": 64558,
+        "sha256": "303625b39a7c899296faea9236a07d2d628c573d042b5096d47f2ce4817d8c57",
+        "git_blob_sha": "5d52f9c97b01a612d9100f8d689cf8d60db5afb4"
+      },
+      "prefix": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/",
+      "changes": [
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "line": 16
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "line": 17
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json",
+          "line": 142
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "line": 142
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_four_query_condensed_warm.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_condensed_warm.py",
+          "line": 163
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_four_query_collocation_observer_warm.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_collocation_observer_warm.py",
+          "line": 164
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_four_query_condensed_response.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_condensed_response.py",
+          "line": 165
+        },
+        {
+          "path": "computations/exact_20261114_fetch_pinned_public_artifact.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/exact_20261114_fetch_pinned_public_artifact.py",
+          "line": 166
+        },
+        {
+          "path": "computations/root_20261114_read_completed_twenty_four_prefix.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_four_prefix.py",
+          "line": 199
+        },
+        {
+          "path": "notes/2026-11-15-actual76-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual76-primary-identity-readback.json",
+          "line": 200
+        },
+        {
+          "path": "notes/2026-11-15-actual79-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual79-primary-identity-readback.json",
+          "line": 201
+        },
+        {
+          "path": "notes/2026-11-15-actual84-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-primary-identity-readback.json",
+          "line": 202
+        },
+        {
+          "path": "notes/actual76-completed-reader-addendum.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/actual76-completed-reader-addendum.json",
+          "line": 203
+        },
+        {
+          "path": "notes/actual76-completed-reader-route-static.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/actual76-completed-reader-route-static.json",
+          "line": 204
+        },
+        {
+          "path": "notes/actual79-completed-reader-addendum.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/actual79-completed-reader-addendum.json",
+          "line": 205
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "line": 206
+        },
+        {
+          "path": "notes/public-actions-43662815323-1-receipts/completed-readback-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43662815323-1-receipts/completed-readback-request-identity.json",
+          "line": 207
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "line": 208
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/parent76/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/parent76/restore-identity.json",
+          "line": 209
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "line": 210
+        },
+        {
+          "path": "notes/public-actions-43665645276-1-receipts/completed-readback-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43665645276-1-receipts/completed-readback-request-identity.json",
+          "line": 211
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json",
+          "line": 212
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json",
+          "line": 213
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json",
+          "line": 214
+        },
+        {
+          "path": "notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json",
+          "line": 215
+        },
+        {
+          "path": "computations/geometry_20261114_constrained_collocation.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_constrained_collocation.py",
+          "line": 225
+        },
+        {
+          "path": "computations/geometry_20261114_hermite_domain_constraints.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_hermite_domain_constraints.py",
+          "line": 226
+        },
+        {
+          "path": "computations/geometry_20261114_full_angle_domain_direction_probe.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_direction_probe.py",
+          "line": 227
+        },
+        {
+          "path": "computations/geometry_20261114_full_dn_augmented.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_dn_augmented.py",
+          "line": 228
+        },
+        {
+          "path": "computations/geometry_20261114_fft_frenet.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_fft_frenet.py",
+          "line": 229
+        },
+        {
+          "path": "computations/geometry_20261114_r225_free_core_bvp.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_r225_free_core_bvp.py",
+          "line": 230
+        },
+        {
+          "path": "computations/geometry_20261114_full_angle_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_operator.py",
+          "line": 231
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_three_query_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_three_query_domain_operator.py",
+          "line": 232
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_four_query_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_domain_operator.py",
+          "line": 233
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "line": 234
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json",
+          "line": 235
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/T112-config.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/T112-config.json",
+          "line": 236
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/parent74/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/parent74/restore-identity.json",
+          "line": 237
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "line": 238
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "line": 239
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "line": 240
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "line": 241
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/T112-config.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/T112-config.json",
+          "line": 242
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/parent76/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/parent76/restore-identity.json",
+          "line": 243
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "line": 244
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "line": 245
+        },
+        {
+          "path": "computations/root_20261114_read_completed_twenty_four_prefix.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_four_prefix.py",
+          "line": 246
+        },
+        {
+          "path": "notes/2026-11-15-actual76-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual76-primary-identity-readback.json",
+          "line": 247
+        },
+        {
+          "path": "notes/2026-11-15-actual79-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual79-primary-identity-readback.json",
+          "line": 248
+        },
+        {
+          "path": "notes/2026-11-15-actual84-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-primary-identity-readback.json",
+          "line": 249
+        },
+        {
+          "path": "notes/actual76-completed-reader-addendum.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/actual76-completed-reader-addendum.json",
+          "line": 250
+        },
+        {
+          "path": "notes/actual76-completed-reader-route-static.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/actual76-completed-reader-route-static.json",
+          "line": 251
+        },
+        {
+          "path": "notes/actual79-completed-reader-addendum.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/actual79-completed-reader-addendum.json",
+          "line": 252
+        },
+        {
+          "path": "notes/public-actions-43662815323-1-receipts/completed-readback-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43662815323-1-receipts/completed-readback-request-identity.json",
+          "line": 253
+        },
+        {
+          "path": "notes/public-actions-43665645276-1-receipts/completed-readback-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43665645276-1-receipts/completed-readback-request-identity.json",
+          "line": 254
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json",
+          "line": 255
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json",
+          "line": 256
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json",
+          "line": 257
+        },
+        {
+          "path": "notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json",
+          "line": 258
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/T112-config.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/T112-config.json",
+          "line": 420
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json",
+          "line": 421
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/parent74/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/parent74/restore-identity.json",
+          "line": 422
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "line": 423
+        },
+        {
+          "path": "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "line": 424
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/T112-config.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/T112-config.json",
+          "line": 425
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json",
+          "line": 426
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/parent76/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/parent76/restore-identity.json",
+          "line": 427
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/condensed-array-manifest.json",
+          "line": 428
+        },
+        {
+          "path": "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/optimization-intent.json.gz",
+          "line": 429
+        }
+      ],
+      "url_count": 69,
+      "new_bytes": 56423,
+      "note_saving": 8135,
+      "every_non_url_byte_identical": true,
+      "non_url_bytes": 50143,
+      "non_url_sha256": "756031603bc574392b61689468210f60f78c11bf1dec674c5560fe709b8c3e2a",
+      "exact_full_inverse": true,
+      "scope": {
+        "basis": "61b01b505dd0317b1c9946043765e6a64798266f",
+        "retired_candidate_paths": [
+          "notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json",
+          "notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json"
+        ],
+        "current_candidates_remaining": 0,
+        "current_original_note": {
+          "bytes": 64558,
+          "git_blob_sha": "5d52f9c97b01a612d9100f8d689cf8d60db5afb4"
+        }
+      }
+    },
+    {
+      "path": "notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+      "old": {
+        "bytes": 56651,
+        "sha256": "dae6b696efd5749e1b9ecc5da55038cc7a3e15e9d7c9c8196a10738b155dd4a3",
+        "git_blob_sha": "ce5e9526d06d9d07841c6b7d58383289800fc27d"
+      },
+      "prefix": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/",
+      "changes": [
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "line": 15
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "line": 16
+        },
+        {
+          "path": "computations/geometry_20261114_constrained_collocation.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_constrained_collocation.py",
+          "line": 113
+        },
+        {
+          "path": "computations/geometry_20261114_hermite_domain_constraints.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_hermite_domain_constraints.py",
+          "line": 114
+        },
+        {
+          "path": "computations/geometry_20261114_full_angle_domain_direction_probe.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_direction_probe.py",
+          "line": 115
+        },
+        {
+          "path": "computations/geometry_20261114_full_dn_augmented.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_dn_augmented.py",
+          "line": 116
+        },
+        {
+          "path": "computations/geometry_20261114_fft_frenet.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_fft_frenet.py",
+          "line": 117
+        },
+        {
+          "path": "computations/geometry_20261114_r225_free_core_bvp.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_r225_free_core_bvp.py",
+          "line": 118
+        },
+        {
+          "path": "computations/geometry_20261114_full_angle_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_operator.py",
+          "line": 119
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_four_query_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_domain_operator.py",
+          "line": 120
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_five_query_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_five_query_domain_operator.py",
+          "line": 121
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_five_query_condensed_warm.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_five_query_condensed_warm.py",
+          "line": 127
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_five_query_collocation_observer_warm.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_five_query_collocation_observer_warm.py",
+          "line": 128
+        },
+        {
+          "path": "computations/geometry_20261114_condensed_projection_warm.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_condensed_projection_warm.py",
+          "line": 129
+        },
+        {
+          "path": "computations/geometry_20261114_constrained_collocation.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_constrained_collocation.py",
+          "line": 166
+        },
+        {
+          "path": "computations/geometry_20261114_hermite_domain_constraints.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_hermite_domain_constraints.py",
+          "line": 167
+        },
+        {
+          "path": "computations/geometry_20261114_full_angle_domain_direction_probe.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_direction_probe.py",
+          "line": 168
+        },
+        {
+          "path": "computations/geometry_20261114_full_dn_augmented.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_dn_augmented.py",
+          "line": 169
+        },
+        {
+          "path": "computations/geometry_20261114_fft_frenet.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_fft_frenet.py",
+          "line": 170
+        },
+        {
+          "path": "computations/geometry_20261114_r225_free_core_bvp.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_r225_free_core_bvp.py",
+          "line": 171
+        },
+        {
+          "path": "computations/geometry_20261114_full_angle_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_operator.py",
+          "line": 172
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_four_query_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_domain_operator.py",
+          "line": 173
+        },
+        {
+          "path": "computations/geometry_20261114_twenty_five_query_domain_operator.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_five_query_domain_operator.py",
+          "line": 174
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "line": 175
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json",
+          "line": 176
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/T112-config.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/T112-config.json",
+          "line": 177
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/parent84/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/parent84/restore-identity.json",
+          "line": 178
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json",
+          "line": 179
+        },
+        {
+          "path": "notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/optimization-intent.json.gz",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/optimization-intent.json.gz",
+          "line": 180
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "line": 181
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json",
+          "line": 182
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/T112-config.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/T112-config.json",
+          "line": 183
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json",
+          "line": 184
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json",
+          "line": 185
+        },
+        {
+          "path": "notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/optimization-intent.json.gz",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/optimization-intent.json.gz",
+          "line": 186
+        },
+        {
+          "path": "computations/root_20261114_read_completed_twenty_five_prefix.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_five_prefix.py",
+          "line": 187
+        },
+        {
+          "path": "computations/root_20261115_read_actual89_complete_receipt_bytes.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/root_20261115_read_actual89_complete_receipt_bytes.py",
+          "line": 188
+        },
+        {
+          "path": "notes/2026-11-15-actual84-completed-reader-primary-byte-crosswalk.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-completed-reader-primary-byte-crosswalk.json",
+          "line": 189
+        },
+        {
+          "path": "notes/2026-11-15-actual84-completed-reader-root-static.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-completed-reader-root-static.json",
+          "line": 190
+        },
+        {
+          "path": "notes/2026-11-15-actual84-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-primary-identity-readback.json",
+          "line": 191
+        },
+        {
+          "path": "notes/2026-11-15-actual86-complete-reader-literal-scope.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual86-complete-reader-literal-scope.json",
+          "line": 192
+        },
+        {
+          "path": "notes/2026-11-15-actual86-primary-identity-readback.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual86-primary-identity-readback.json",
+          "line": 193
+        },
+        {
+          "path": "notes/public-actions-43668049680-1-receipts/completed-readback-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668049680-1-receipts/completed-readback-request-identity.json",
+          "line": 194
+        },
+        {
+          "path": "notes/public-actions-43671332524-1-receipts/completed-readback-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671332524-1-receipts/completed-readback-request-identity.json",
+          "line": 195
+        },
+        {
+          "path": "notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json",
+          "line": 196
+        },
+        {
+          "path": "notes/public-actions-43671882961-1-condensedqp/parent86/restore-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/parent86/restore-identity.json",
+          "line": 197
+        },
+        {
+          "path": "notes/public-actions-43674854261-1-condensedqp/followup-request-identity.json",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43674854261-1-condensedqp/followup-request-identity.json",
+          "line": 198
+        },
+        {
+          "path": "notes/read_actual86_complete_receipt_bytes.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/read_actual86_complete_receipt_bytes.py",
+          "line": 199
+        },
+        {
+          "path": "notes/read_actual89_primary_bytes.py",
+          "whole_original_url": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/read_actual89_primary_bytes.py",
+          "line": 200
+        }
+      ],
+      "url_count": 49,
+      "new_bytes": 51116,
+      "note_saving": 5535,
+      "every_non_url_byte_identical": true,
+      "non_url_bytes": 46620,
+      "non_url_sha256": "0f77c9baafe153ae1cd58b0e04b903516d79c5cd317dd3c6cef8673f5ebbcb33",
+      "exact_full_inverse": true,
+      "scope": {
+        "basis": "61b01b505dd0317b1c9946043765e6a64798266f",
+        "retired_candidate_paths": [
+          "notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json",
+          "notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json"
+        ],
+        "current_candidates_remaining": 0,
+        "current_original_note": {
+          "bytes": 56651,
+          "git_blob_sha": "ce5e9526d06d9d07841c6b7d58383289800fc27d"
+        }
+      }
+    }
+  ],
+  "reconstruction": {
+    "reader": {
+      "role": "Backward compatible restoration of repeated fixed directory URLs only",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs",
+      "name": "restore_ended_admin_url_prefixes.mjs",
+      "bytes": 2654,
+      "sha256": "cd8a695c24a461d7ee43f1f9d8b825f57be11495e2565e60ebe2370ee1ed18ce",
+      "git_blob_sha": "f1774c2bd9021e77e363f533714967552f7bb814"
+    },
+    "description": "The new URL-token branch requires an exact immutable repository/topic prefix, exact tag and occurrence count, then restores each original angle-bracket URL. It removes only the explicitly tagged directory notice. Whole original bytes/SHA256/Git validate the entire recovered Markdown. All code for the previously installed95-row index mode is retained verbatim, and its new branch is skipped when links is absent.",
+    "commands": [
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md"
+    ],
+    "backward_compatibility": {
+      "predecessor": {
+        "role": "Restore only repeated fixed URL prefixes in ended administrative identity tables",
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs",
+        "name": "restore_ended_admin_url_prefixes.mjs",
+        "bytes": 1973,
+        "sha256": "134d1760274db660c286cb278b1a69ceceefa86848742ff888622659fc6e3fc5",
+        "git_blob_sha": "61b92f2b3b7e39bfa30a6e24fe0ec93eab22b031"
+      },
+      "new_branch_bytes": 681,
+      "prior_table_branch_text_identical": true,
+      "previous95_row_index_schema_unchanged": true
+    },
+    "full_inverse_count": 2,
+    "administrative_url_tokens": 118,
+    "every_non_url_byte_identical": true
+  },
+  "accounting": {
+    "notes": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "old": 64558,
+        "new": 56423,
+        "saved": 8135
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "old": 56651,
+        "new": 51116,
+        "saved": 5535
+      }
+    ],
+    "note_bytes_saved": 13670,
+    "reader_before": 1973,
+    "reader_after": 2654,
+    "additional_reader_bytes": 681,
+    "net_topic_bytes_saved_before_H_log": 12989,
+    "not_recounted": "No part of the prior10366-byte prefix package, the three older Markdown packages, NAV, or other capacity is counted."
+  },
+  "protected_unchanged": [
+    "36/37/46/48/49/oldR48/RET63/75",
+    "All actual scientific sources, parameters, inputs, arrays, original reports, unique unknown states and true recovery parents",
+    "All three retention65 original recovery-parent volumes",
+    "All Run156 original science and all prepared sources including155",
+    "Every linked source/file and both current independent original audit readers",
+    "All mathematical and non-URL prose; all current ledgers; all historical publication facts",
+    "H/open/log/index are left to root"
+  ],
+  "operation": "After applying the prior prefix package, root retains these complete original control attachments and replaces only the two listed Markdown files and the existing1973-byte reader with its backward-compatible2654-byte extension, through ordinary terminal git with exact expected_sha guards. Root alone publishes refs/main and H/log.",
+  "not_done": [
+    "No ref/QUEUE mutation",
+    "No scientific execution, fixture, AST, compilation, preflight or replay",
+    "No whole body at or above100000 bytes, binary body, new splitting or scientific re-encoding",
+    "No scientific text moved out of the topic",
+    "No parent/source/output or protected-file modification"
+  ]
+}

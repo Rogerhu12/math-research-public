@@ -1,0 +1,579 @@
+{
+  "schema": "ended-historical-navigation-url-prefix-sharing-v1",
+  "basis": "df2dfe3ae04f814ce0e5cfbdff16d354280a5b5d",
+  "ordinary_cli_files": [
+    {
+      "role": "Share only the repeated fixed URL prefix of95 ended historical navigation identities",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-historical-checkpoints-index.md",
+      "name": "2026-11-16-historical-checkpoints-index.md",
+      "bytes": 18276,
+      "sha256": "465d4f0e4dc43f4bd32013f5446357167569f582401059eda0a24c7d9848ea8c",
+      "git_blob_sha": "8158317ffc2ca98535c320a51fba9ab3bb1aa682",
+      "expected_sha": "7d39c0e36d4a5a18268083b383eb8308dcd8d842"
+    },
+    {
+      "role": "Restore only repeated fixed URL prefixes in ended administrative identity tables",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs",
+      "name": "restore_ended_admin_url_prefixes.mjs",
+      "bytes": 1973,
+      "sha256": "134d1760274db660c286cb278b1a69ceceefa86848742ff888622659fc6e3fc5",
+      "git_blob_sha": "61b92f2b3b7e39bfa30a6e24fe0ec93eab22b031"
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-16-historical-checkpoints-index.md",
+      "name": "2026-11-16-historical-checkpoints-index.md",
+      "bytes": 30615,
+      "sha256": "c7811259a37d4d6c9b92d4a0ba1073e64c992afa9c880310090bdd9b46d4f601",
+      "git_blob_sha": "7d39c0e36d4a5a18268083b383eb8308dcd8d842",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-historical-checkpoints-index.md",
+      "role": "Complete unchanged independent original historical navigation index; all95 records and entire prose retained"
+    }
+  ],
+  "original_note": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-historical-checkpoints-index.md",
+    "bytes": 30615,
+    "sha256": "c7811259a37d4d6c9b92d4a0ba1073e64c992afa9c880310090bdd9b46d4f601",
+    "git_blob_sha": "7d39c0e36d4a5a18268083b383eb8308dcd8d842"
+  },
+  "scope": "Only the identical fixed GitHub URL prefix repeated95times in one ended administrative historical HANDOFF/open index is shared. All95 original filenames, stored byte lengths, whole SHA256 values and row order remain literal in the same topic table. Every other original byte remains unchanged.",
+  "role_proof": {
+    "original_document_role": "The note explicitly says it only catalogs historical document copies and references; its95 old HANDOFF/open copies had already been retired from main. The current metadata contains none of those95 paths. The note separately preserves migration, legacy recovery, active checkpoints, scientific source, inputs, mathematical conclusions and logs.",
+    "changed_tokens": "The original table has95 full URLs sharing exactly one139-character prefix. The replacement keeps every filename and identity tuple and records that prefix once as a binding, with a visible link to the same fixed complete historical directory. Only redundant administrative URL text is represented.",
+    "unchanged_protected_scope": "The adjacent two actual array-manifest identities and the note's refusal to retire true scientific inputs remain verbatim. No original historical note body is read, modified or synthesized. The complete30615-byte current index is attached unchanged by its existing full Git object.",
+    "independent_source": "The shared prefix is printed independently in every one of the95 original rows. This is a lossless lexical representation of repeated address text, not removal of a unique source/identity row or mathematical fact."
+  },
+  "verified": {
+    "original_table": {
+      "bytes": 25291,
+      "sha256": "df183b2f765afb20319c4e4cf3a1ee13bf1e99a6eb76e841dd4ac3f786925a32",
+      "rows": 95,
+      "prefix": "https://github.com/Rogerhu12/math-research-public/blob/2e85e46cf5771a4764d1ac15a25da806e3e1f36d/topics/visible-flex-larger-amplitude/notes/"
+    },
+    "original_identity_rows": [
+      {
+        "filename": "2026-11-12-HANDOFF-before-cut-schur-checkpoint.md",
+        "bytes": 9884,
+        "sha256": "3549e60330c44312f423c28b173a5da9b99440751e9853103cf35b1f42b4f6ce"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R391.md",
+        "bytes": 9929,
+        "sha256": "c9c9f8259086a4c08620413ce63982aae5f19fab7d23c77a74b50b881d75ab3c"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R396.md",
+        "bytes": 9897,
+        "sha256": "2ce08cedae92f1cfe5be56a5ebe961d6ed0fb826b82059f2ef65a04940e59eb5"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R399.md",
+        "bytes": 9853,
+        "sha256": "285bce1c5c1a33195b726768b35cc35534026f854b3e4732fac954950b98f9eb"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R400.md",
+        "bytes": 9582,
+        "sha256": "ccf4435f0056332a7a17c05129161c358d99069076bb8742f1357fd50cc89be2"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R404.md",
+        "bytes": 9597,
+        "sha256": "9ab5f6703736bc0a632522edf1ec0999ecf60dc828f25a1803b5a668aa26bed6"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R409.md",
+        "bytes": 9793,
+        "sha256": "4f654a4947058e61bbe03f4744d9b428f577d2191fc8fcb1a0c47abc26fabfaa"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R410.md",
+        "bytes": 9439,
+        "sha256": "6c03db57e3b4c645c6a02ebf2914f3da08b5f6cb0fdbfa9de725ef1eb1273143"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R413.md",
+        "bytes": 9704,
+        "sha256": "986416c816ad71b13c7b864b11422d48a637c04174e41a2b8efe0033be878751"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R415.md",
+        "bytes": 9782,
+        "sha256": "f6e99762320c266f0066a7c5e959fa9bea5e2e2ab41ad569482cf3c6d38e7eac"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R416.md",
+        "bytes": 9779,
+        "sha256": "0057b45f7e96fd31951c0c4ea20f3f5f32b36bdf8726ba71092426baf1bae5ff"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R417.md",
+        "bytes": 9722,
+        "sha256": "c985cb22914f0f552f191997f860b72be353775074232f368ac71198e2702de7"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R418.md",
+        "bytes": 9990,
+        "sha256": "19d94fb05fa290ee00389d2c5af9cfe5e984d90b95bf7c544391ee141019c025"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R419.md",
+        "bytes": 9708,
+        "sha256": "287f39d46c5f8ed6393551d67cab1694d2618c232daa83b0de4d9dbe6355efcc"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-R422.md",
+        "bytes": 9795,
+        "sha256": "22a0e94a16f5036d89abbcc4b4a038a7bc09e41b2d8dc4cdb0b6e12a919edbe0"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request190.md",
+        "bytes": 9709,
+        "sha256": "d22f1b41c355538517c99552507cd8a77b8aab4537840c62c879dda235657a1f"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request193.md",
+        "bytes": 9698,
+        "sha256": "3b0aa85c6a55fe4c5a88b2874746888df82512dd91dd79e737b90e1b93cd8c90"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request194.md",
+        "bytes": 9591,
+        "sha256": "ddd4d4395261d30a181ef252adc7409c038e62e8331c3cc66dc0ede4bf416f07"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request195.md",
+        "bytes": 9578,
+        "sha256": "ce614bc8f0eba2cb9904f8f93c5567f5989125d62aec5eea2a76aa2557b10426"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request196.md",
+        "bytes": 9292,
+        "sha256": "48c64bf5a657e90e435f4d8ebe4e7d3daf04391c574fe6dc73e01f34f10a0266"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request197.md",
+        "bytes": 9836,
+        "sha256": "93a8d6d098a35379393018218f9a3e67dc767dcffad81e8d2b58dfa22eddc048"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request198.md",
+        "bytes": 9744,
+        "sha256": "375bd8d24c62cc51a02224e81fc4edc2f4f563dbcb353010f0dee9ded8acc2f8"
+      },
+      {
+        "filename": "2026-11-15-handoff-checkpoint-before-request199.md",
+        "bytes": 9416,
+        "sha256": "9e13a25c5415a906986104fa0400d2905544cc6a64401525652db2a9edea99d0"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R368.md",
+        "bytes": 29960,
+        "sha256": "bfbccca32cf69313ec4633aad0bdbdf9e2311c394ac0dd0c7014c6c13f37d331"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R372.md",
+        "bytes": 29871,
+        "sha256": "8b62aa19a99364eadcdb32be67197f525b3e8bbc775808667d2fb5a584fb90d6"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R377.md",
+        "bytes": 29372,
+        "sha256": "498d2bec96c8f8343f83b22777053672766f44447e4977484a4984e20fce6f0d"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R385.md",
+        "bytes": 29908,
+        "sha256": "01539069df66f6342d799803e8d8f948d1b058030d52c580a2fbe7670360c33c"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R387.md",
+        "bytes": 29918,
+        "sha256": "521e723cf1a77ce0f20c1250d255b1c0d9ee095565899f85c52949f8d0142b45"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R389.md",
+        "bytes": 29953,
+        "sha256": "8e3493750cb0bdc3547c197ac6455bd40b03b867bccc305a8671903cf27a720f"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R390.md",
+        "bytes": 29832,
+        "sha256": "30221b6399eb36dad601eb886edc728ac10135fef59e5e4f84adcb8afb6a148b"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R396.md",
+        "bytes": 29593,
+        "sha256": "365912be3968520da7e3ae639e91bc6c36cc7fc8334fa14bd52701a6c8fe2980"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R399.md",
+        "bytes": 28760,
+        "sha256": "8ad7b881b1d08048037e1aa1b919e52f0c9b437ec731a6d68197cabc6c7e04cf"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R404.md",
+        "bytes": 29619,
+        "sha256": "46ff6dcfe7a1f7ac0bcb0b975055ee9ee8d81979c9f7474e48227958f9cd7f5a"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R409.md",
+        "bytes": 29002,
+        "sha256": "26e205f3e02dbd567c9832178c5ff24cd3ef36be95798f141cc2a63f72effdd4"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R415.md",
+        "bytes": 29963,
+        "sha256": "7c143465b62460f8a76dd02ed0533323c81edba864a2f5b83403f38f66b3c778"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R416.md",
+        "bytes": 29905,
+        "sha256": "b6f38ed4b72f6866b6a67f316952fcd66cbe0c26688ca3f756d5bb4d78cab4e0"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R417.md",
+        "bytes": 29050,
+        "sha256": "ac944076ba51e2b2c276b0bfb528db71f322ffe1e2d15c1b61c89208d5f45931"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R418.md",
+        "bytes": 28614,
+        "sha256": "522d8f82a05cc412a0b84748edf54a20025ee650e024fa6b6d87ea80c3382bba"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-R422.md",
+        "bytes": 29847,
+        "sha256": "e14af216d875e2da71309110a320a42e215895b417a057e9e0da1f5559174ef9"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request174.md",
+        "bytes": 30036,
+        "sha256": "2e12e5541effefcc3634a2ebad41982c95ab67b3f68da7a9f011bebe33731ba3"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request175.md",
+        "bytes": 30155,
+        "sha256": "e2ea71b515d29d7f121bf577decaf5a91846f32297fdda7f1def26967534bcc7"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request178.md",
+        "bytes": 29933,
+        "sha256": "0b580bb9e49d54b3389e4d1040bf489ed72bccc2cf510b184610f774d73bb4af"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request182.md",
+        "bytes": 29815,
+        "sha256": "cfe67a9f6a72eb1223711b43e213007ae49ce98d8c7a784db7ef05ebd2e0c7c5"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request183.md",
+        "bytes": 29771,
+        "sha256": "8b025f80ffb8ee0f160d0244f1459f4a4c5818cabc31ffcc91877ba373aeeac2"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request184.md",
+        "bytes": 29933,
+        "sha256": "6820a6d695911da00fb86d4d2ff0194027d49534bcd90c5e1bb7d5b0b7e371b6"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request192.md",
+        "bytes": 29121,
+        "sha256": "cf8abb73cac0bfbc0dfb1ffa08e19d9aaeab58ab8f38a55d3f8885e94431ba5f"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request193.md",
+        "bytes": 29318,
+        "sha256": "f6b2c2f774211a94d4d39e43a75dbb0bf06197900ff1e11aa1e6f1f05b0f3420"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request194.md",
+        "bytes": 29567,
+        "sha256": "1d5c7b923300c491b530f879904f371b19c081f65347acd5a96b1e32f17fcb81"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request195.md",
+        "bytes": 28727,
+        "sha256": "2331112149a3d36d25c84e98d7fe13e9032f7b0188a8f5e9a68d64e61dcc8182"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request196.md",
+        "bytes": 29217,
+        "sha256": "93af08f53b87144af4e69f7c30cb76985ddca3b64ecfbf18a7d1eb8b9b41c12d"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request197.md",
+        "bytes": 29048,
+        "sha256": "3d86ae3318da209f1b7b1513c74366f9e76ef3cdf9ad4c85618e54b6bc3a633a"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-request199.md",
+        "bytes": 29632,
+        "sha256": "893a6995877b6f484e48f2139514424197297a8c086e7a5e0582a251aa063468"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-requests185-187.md",
+        "bytes": 29985,
+        "sha256": "39d108930c5ad03fcf257f91483d52db789186db25f962ddfbffd4c491398968"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-requests186-188.md",
+        "bytes": 29664,
+        "sha256": "0f05a9dfed3e3ab1a48d61f7010c7370e65dfe2b856da87fcd5ecd462292ae80"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-before-requests190-191.md",
+        "bytes": 28731,
+        "sha256": "f61f664d55ef37ec1e5e815ff9669209d08f62e6b966fc3ed8afd4c21e882afa"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-through-R355.md",
+        "bytes": 28620,
+        "sha256": "5826b1cc3b20792d2e167fbb525fd26f9011285512400366bb0ea57da5f3656e"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-through-R370.md",
+        "bytes": 30175,
+        "sha256": "2a812f07fa74a6884e94eded6a2a95170c97bbd6e948245a891f8decd006f3df"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-through-R371-and-173.md",
+        "bytes": 30223,
+        "sha256": "f3dcb047e1a61c8e89ba34819bc5ad914984c256c7ec2d4e136053465d79b4c5"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-through-R373.md",
+        "bytes": 30319,
+        "sha256": "e929227688a4d51f793b3807496fd9da4f3b2d81fe92ee367c029adea4bb575d"
+      },
+      {
+        "filename": "2026-11-15-open-checkpoint-through-request168.md",
+        "bytes": 29846,
+        "sha256": "21fc2ab91a8f2bb9ddf1dccb883d037fb06e53c758a9166b414c6255ef51a0f9"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R397.md",
+        "bytes": 9892,
+        "sha256": "a3824c4be16972074489b5068456de0c371f6702f88c616ed7a61e5c00050348"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R420.md",
+        "bytes": 9948,
+        "sha256": "30116abbb41c1aef7bfb6da56b704fd66a1f564c35568709ba71bea2525ee290"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R421.md",
+        "bytes": 9630,
+        "sha256": "33606101482ce1b9709f33b0c456398329ef1d4fb79db219a9e6804c9aa0140d"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R425.md",
+        "bytes": 9825,
+        "sha256": "77fbd9780154b45150f27ed99da7e115f8a870cb26500092e80f4638ae8b7778"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R426.md",
+        "bytes": 9655,
+        "sha256": "457c23d20b5a49635202bc5d77de039f86b11a36e8903637e6185a8763f40b8d"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R427.md",
+        "bytes": 9351,
+        "sha256": "79fd31341ec631b2d374af820b8e9d13d02118e971fff6cda6d14d8168751132"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R429.md",
+        "bytes": 9793,
+        "sha256": "3d3d6dbc77133e56013fe761de3487b3f0277e612f16f46d04bf0e325c18822e"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R430.md",
+        "bytes": 9787,
+        "sha256": "5912d87b2e65ca17b106fa0ae93ae09b8ff15225764a880c32e1bd69b57654b0"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R431.md",
+        "bytes": 9928,
+        "sha256": "be8001debf6dd054f7fde5102b0fbe34e1ef173724adfc648b4178d5e0dd102c"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R432.md",
+        "bytes": 9764,
+        "sha256": "8ffb785b0b6893edc12199d62269dbda1dc035bbf2f9f05799cd503726d44ec5"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R434.md",
+        "bytes": 9513,
+        "sha256": "db4592bc73f1b1114d395c5a9ee068333eed7392de913bbc44026c0fe33aef48"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R437.md",
+        "bytes": 9933,
+        "sha256": "6bb1c88ad290da9c18d5394da7ffbc4428c2fcfb8c3506511e484ff0dd435bc4"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R443.md",
+        "bytes": 9864,
+        "sha256": "a782faa5412a9e8e328e59c537ceb4b95cadec8e940bacdf666c873270f6f6c2"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R457.md",
+        "bytes": 9276,
+        "sha256": "34ee3937159d9ea2b3d585a004b50083f0d8bfc972f8c0b104f011f5cff1e774"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-R459.md",
+        "bytes": 9927,
+        "sha256": "e02db05a7b59448278cec48aed60883e4b739afbb46127260d1818225d212a70"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-request201.md",
+        "bytes": 9807,
+        "sha256": "6ff53997e320979993a45ad54125196969ab03f5c37a22c7e66d2def349a615f"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-request202.md",
+        "bytes": 9590,
+        "sha256": "9aa9772b440f008c3067b7e72fe1c76e305a44db4d7722cf8658a7fdaee3e347"
+      },
+      {
+        "filename": "2026-11-16-handoff-checkpoint-before-request203.md",
+        "bytes": 9705,
+        "sha256": "d2c7217d7f48d9a21916d34f5cb151f405af9d8ee84847f68337deb09ce37436"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R397.md",
+        "bytes": 29332,
+        "sha256": "6b1ce37e7a28ef8ddab1eaf4d78a9dac86d547968d1172d50d02c0bb25072f46"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R421.md",
+        "bytes": 28590,
+        "sha256": "248a0e0dc69322d140d879f42f5f0d005ea1a5f6e8a8041c68325ff9f2164784"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R425.md",
+        "bytes": 28504,
+        "sha256": "9845cb413d1637724d2b36dcb681017cd4f69c8e64d59797746fe58f8aabf6da"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R426.md",
+        "bytes": 29928,
+        "sha256": "ce8349d1d73dd99b0b13b05307a1cdf92b91846d9275f3a4de1a928747c6199d"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R429.md",
+        "bytes": 29652,
+        "sha256": "b3fa731da573f5987abb4ef7b78fde9245f746e7d735b107955871ee8d873da5"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R430.md",
+        "bytes": 29549,
+        "sha256": "bd5e663d48dcfde866a7e95797009621830bf810dfa06eba07aceb51669ac95e"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R431.md",
+        "bytes": 28841,
+        "sha256": "be53c968baca51b09be7c4eaf13a93296d11f03f2438879d592c5bce7b81341f"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R434.md",
+        "bytes": 29527,
+        "sha256": "df00dd297506c69138a660cc6b1b3f32af422d26fc5ca11f19cc76c48ac7b7dd"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R437.md",
+        "bytes": 29164,
+        "sha256": "7a0321153c4cc88360e73219988921388d8ae9b112e44eb22270fc603331dc36"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-R443.md",
+        "bytes": 28666,
+        "sha256": "55ccf6fcfa0673763d32163c4c917e7d807a7fad7aab8cb10de9792bc3626ff6"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-request201.md",
+        "bytes": 28942,
+        "sha256": "19d45907d440d6df02dedd9c7dd06b520b28a8d18530c840335815a08ff13360"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-request202.md",
+        "bytes": 29119,
+        "sha256": "11584751e4bd2af92c5a7899395f870277a808435845d05a12b5ff3ab2646dfd"
+      },
+      {
+        "filename": "2026-11-16-open-checkpoint-before-request203.md",
+        "bytes": 29302,
+        "sha256": "164acd3b5dd073f01930bdf73fb746d0d82ea841e9552495d21c6c0325d3021d"
+      },
+      {
+        "filename": "open-checkpoint-through-request137-2026-11-15.md",
+        "bytes": 30158,
+        "sha256": "3c0383c505c27e43824eb7f74c9a24863a8ed2811640ed06503046cc6d345356"
+      },
+      {
+        "filename": "open-checkpoint-through-request139-2026-11-15.md",
+        "bytes": 29789,
+        "sha256": "f6b5dc7a1350ed5303dda4ebcf23d1da2e0e68677fc4ce25b292cbdcb118e0fd"
+      },
+      {
+        "filename": "open-checkpoint-through-request142-2026-11-15.md",
+        "bytes": 29766,
+        "sha256": "1a074ce35472cb94797d5da4a08127c505d705f6d98c0db3a5bd45d88d3f5cc4"
+      },
+      {
+        "filename": "open-checkpoint-through-request99-2026-11-15.md",
+        "bytes": 29573,
+        "sha256": "d4106c050b191527fa20b6d355a65a896f182372143bd1c98f5294d4e57003b6"
+      }
+    ],
+    "rows": 95,
+    "every_identity_tuple_literal": true,
+    "whole_original_inverse": true,
+    "every_non_table_byte_identical": true,
+    "non_table_bytes": 5324,
+    "non_table_sha256": "2c384934758b4302e0ae8ceabbe59fdd3d745f8cf5c07d12d758ba248bc8681b",
+    "old_bytes": 30615,
+    "new_bytes": 18276,
+    "reader_bytes": 1973,
+    "current_candidate_count": 0,
+    "candidate_paths_checked": 95
+  },
+  "reconstruction": {
+    "reader": {
+      "role": "Restore only repeated fixed URL prefixes in ended administrative identity tables",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs",
+      "name": "restore_ended_admin_url_prefixes.mjs",
+      "bytes": 1973,
+      "sha256": "134d1760274db660c286cb278b1a69ceceefa86848742ff888622659fc6e3fc5",
+      "git_blob_sha": "61b92f2b3b7e39bfa30a6e24fe0ec93eab22b031"
+    },
+    "command": "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_url_prefixes.mjs topics/visible-flex-larger-amplitude/notes/2026-11-16-historical-checkpoints-index.md",
+    "description": "The small reader checks current file size before its complete UTF-8 read, restores the95 exact URI strings by prefix concatenation, verifies the table's bytes/SHA256 and whole original Markdown bytes/SHA256/Git. It imports only filesystem/crypto and never opens or executes a scientific source, parent, report, historical payload or array.",
+    "earlier_layers": "The current complete historical index is restored exactly. It does not recreate or access the95 historical document bodies."
+  },
+  "accounting": {
+    "note_bytes_saved": 12339,
+    "new_reader_bytes": 1973,
+    "net_topic_bytes_saved_before_H_log": 10366,
+    "not_recounted": "All earlier JSON, Markdown table-sharing and NAV capacity is excluded."
+  },
+  "protected_unchanged": [
+    "36/37/46/48/49/oldR48/RET63/75",
+    "All scientific source, parameters, arrays, original reports, true recovery parents and unique unknown state",
+    "All three original retention65 recovery-parent volumes",
+    "Run156 all inputs/source/budgets and its future original outputs",
+    "All prepared sources including Run155",
+    "Every current independent ledger and source/input registry",
+    "H/open/log/index and all scientific mathematical text outside the eight identity-only tables"
+  ],
+  "operation": "Root preserves the attached complete original and installs this exact small reader plus complete Markdown through its ordinary terminal-git publisher, with the exact expected_sha guard. Root alone updates refs/main/H/log. No new original historical documents or scientific files are placed outside the topic.",
+  "not_done": [
+    "No ref/QUEUE mutation",
+    "No scientific execution, fixture, AST, compilation, preflight or replay",
+    "No whole body at or above100000 bytes, binary body, new splitting or scientific re-encoding",
+    "No scientific text moved out of the topic",
+    "No parent/source/output or protected-file modification"
+  ]
+}

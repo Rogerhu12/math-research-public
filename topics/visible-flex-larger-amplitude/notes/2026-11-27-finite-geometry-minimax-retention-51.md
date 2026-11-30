@@ -20,25 +20,8 @@ The package has no overlap with the exact deletion sets from retention 48, 49 or
 
 Paths below are relative to `topics/visible-flex-larger-amplitude/notes`. Full repository paths, original scratch aliases where recorded, Git blobs, read scopes, original manifest identities and exact restoration commands are in the provenance file.
 
-| No. | Original generated file | Bytes | Complete original SHA-256 |
-|---:|---|---:|---|
-| 1 | `2026-11-13-geometry-m28-fullmean-minimax-r1.json` | 75038 | `77ed66b6101d481aa7c18de8d34231db6674d9c68ba8bf8a73960a1877657f13` |
-| 2 | `2026-11-13-geometry-m28-q096-r1-grid.json` | 80177 | `686f5262aa33bdd5f57fe5563462eda72f15f6af0f03668af9e430bd561ab291` |
-| 3 | `2026-11-13-geometry-saved-minimax-r2.json` | 49614 | `efd500bc35a5c68c7a8615a4f79e3342f388a2465d0bd9800ada4d5c369900b1` |
-| 4 | `2026-11-13-root-fine-core-tail-proxy-minimax-t256-tail2-r1.json` | 99736 | `11e98f8beb7d75aa14f37764ed727ce03ae4ab9e9cd77ef3509d297eef3c74b3` |
-| 5 | `2026-11-13-strong-current-nine-expanded-frontload-model-r3.json` | 173909 | `def40bc132d44c3d3f9517b3cae0f3c3d5eb2a3e2b2f61b67dffa38106fec4d3` |
-| 6 | `2026-11-13-strong-current-nine-gap-preserving-uncapped-model-r2.json` | 170266 | `f5293449124b7dd2ef0a627e6c663c66212c53bc8bdfd3c162d33ef79905ca25` |
-| 7 | `2026-11-13-strong-current-nine-gap-release-first-box-r1-tail1.json` | 135783 | `05d71def6835d77ef02bdfb84a3799464fdfed41a4dc30dc72c3d6591e7a5404` |
-| 8 | `2026-11-13-strong-current-nine-gap-release-first-box-r1-tail2.json` | 135780 | `e4ae530a653c2d4ba85902650818b19745e73f2fc28cd4c282552ec035d3b04f` |
-| 9 | `2026-11-13-strong-currentA-positive-gap-tail1-r1.json` | 168481 | `35cea63413e93182ae66745badaaed366b4447b9f884320b3bd24a4e3bddfc6b` |
-| 10 | `2026-11-13-strong-q098-geometry-grid.json` | 80215 | `4c517eb266fc40dd044bdaa3f263f211e0a221d41af5fb7c939569c38e85ea0d` |
-| 11 | `2026-11-13-strong-q098-six-control-minimax-t1.json` | 84143 | `ed33186d8be27d7daa5ab9100017d96437d53062c5fb8967b768e4a4b4e99fda` |
-| 12 | `2026-11-13-strong-q098-six-control-minimax-t16.json` | 95095 | `1f554a24aa13cb4429aec60e57a14a41f1e27a36e36ce94a60b565e304c45c0c` |
-| 13 | `2026-11-13-strong-q098-six-control-minimax-t32.json` | 96017 | `7d6cb37f53867e19cc3a37ab57e3a993ff3f9e83e6198a1486f9da45b812d7c9` |
-| 14 | `2026-11-13-strong-q098-six-control-minimax-t4.json` | 89532 | `b8e067ca411a347efa4ced332d565e9cb0fbc9ff9a278e5762ea5674fabc98fa` |
-| 15 | `2026-11-13-strong-q098-six-control-minimax-t8.json` | 96533 | `3dc10192d7eaddd2c94c2b1cf88f5cc4fcb7a90cf255c7cae13e26021a940efd` |
-| 16 | `2026-11-13-strong-q122-partial-six-minimax-r1-T128.json` | 146986 | `0d56fb0ad3122d14263420afe194829c5f0e83a47f58a605dcb558f16001d5c1` |
-| 17 | `2026-11-13-strong-q122-partial-six-minimax-r1-T256.json` | 122310 | `5fbe5de7437dfacbb02154c3f0383926797fbeafe71d903dc50c798e87982f60` |
+<!-- ended-admin-table 0 -->
+完整 17 项行政身份表与[原账本](../computations/legacy-finite-geometry-retention-51-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 These names and hashes identify the exact complete old objects. A basename, count, resampled mesh, similar source, or approximate recomputation is not an alternative identity.
 
@@ -119,3 +102,5 @@ No active Fejer input, current full point, seed, immutable packet, checkpoint, t
 The complete delivery manifest records every new file's final whole SHA-256, bytes and remote blob, the 1,899,615-byte exact deletion set, total new preservation bytes and the resulting net reclaim. Every new file is below 100,000 bytes. Two complete JSON records use compact serialization only to stay below that single-file boundary; no parameters or record fields have been dropped.
 
 Root may publish the complete preservation package and retire only the still-matching seventeen old objects atomically. Any changed candidate blob or size must be left intact. No source, plan, port, compact note, original resource record, gzip recipe or current material is included in the deletion list. The full capacity calculation is administrative and creates no numerical or mathematical conclusion.
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-finite-geometry-retention-51-provenance.json","bytes":42397,"sha256":"c2a170b422ed4147e241cbc877ca4cf66a3b68656ba5877d2dbdbbca2815c36f","git_blob_sha":"e18bbbad4490d8af68a3a8f2117584fef7c37408"}],"original":{"bytes":16728,"sha256":"2206a7b3de659a07476c67ef793ec2a4b42adf3dbd63a7c1afd9abed5ef9bceb","git_blob_sha":"aab17d1d237070fc7755072d0a6020543a3b0db5"},"tables":[{"groups":[[0,"candidates"]],"header":"| No. | Original generated file | Bytes | Complete original SHA-256 |\n|---:|---|---:|---|\n","row":"| {ordinal} | `{path:base}` | {bytes} | `{sha256}` |\n"}]} -->

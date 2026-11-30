@@ -1,0 +1,282 @@
+{
+  "schema": "two-more-ended-administrative-markdown-table-sharing-v1",
+  "basis": "df2dfe3ae04f814ce0e5cfbdff16d354280a5b5d",
+  "dependency": {
+    "role": "Three ended administrative Markdown explanations; exact independent ledgers and all original prose preserved",
+    "path": ".github/publication/visible-larger/three-ended-administrative-markdown-tables-exact-sharing.json",
+    "name": "three-ended-administrative-markdown-tables-exact-sharing.json",
+    "bytes": 17376,
+    "sha256": "253ab57296fe48a32cf04ccd8aef199e8f7e82eb8878a0c2fa2a2678c057dc16",
+    "git_blob_sha": "0a01b4d9124b3057962d21485329af9d029a2066"
+  },
+  "required_existing_reader": {
+    "role": "Reconstruct only ended administrative Markdown identity tables from complete unchanged independent ledgers",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs",
+    "name": "restore_ended_admin_markdown_tables.mjs",
+    "bytes": 2828,
+    "sha256": "db6955a051a19a48d06b3f9db4e678b984e225a6fca09593908cd350c1bc926c",
+    "git_blob_sha": "939e156bde6c44af2aa8e0995488d9d725f9221d"
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Exact ended administrative identity table sharing; every non-table byte preserved",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md",
+      "name": "2026-11-27-standalone-optimization-intents-retention39.md",
+      "bytes": 14528,
+      "sha256": "3c08c5696bea3c5eda899e4fc464926648ce7810012e95c6b297346793c7d099",
+      "git_blob_sha": "2aa2f2c4b205b59c8cd274d334769107278ffadd",
+      "expected_sha": "21342f01f745c6e2f69da2ab19ca99d61c4594f2"
+    },
+    {
+      "role": "Exact ended administrative identity table sharing; every non-table byte preserved",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+      "name": "2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+      "bytes": 14341,
+      "sha256": "4a8e58a8f7808bcde546f9f89f09d42263c829b3793b4617d560389a1061e49b",
+      "git_blob_sha": "ce8b285fa8a4c3e6f5d324bd4641ef3895a4c28c",
+      "expected_sha": "3384812f22531de23799782bacb71d2501e8f7ea"
+    }
+  ],
+  "required_control_attachments": [
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-27-standalone-optimization-intents-retention39.md",
+      "bytes": 17168,
+      "sha256": "f1349a9f513dca89a5040e59d473be648be1a4ad3f78b1345767303ef3bbcf41",
+      "git_blob_sha": "21342f01f745c6e2f69da2ab19ca99d61c4594f2",
+      "role": "Complete unchanged original Markdown; all original scientific and documentary text retained",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md",
+      "name": "2026-11-27-standalone-optimization-intents-retention39.md"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+      "bytes": 14660,
+      "sha256": "4ac15765b3455d361cf459fbbcd67242aa1c5d4167fdfe8f52abdb9e3214adee",
+      "git_blob_sha": "3384812f22531de23799782bacb71d2501e8f7ea",
+      "role": "Complete unchanged original Markdown; all original scientific and documentary text retained",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+      "name": "2026-11-27-legacy-derived-grid-recovery-retention-52.md"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/legacy-standalone-intents-retention39-provenance.json",
+      "bytes": 45471,
+      "sha256": "837b69cca22ddf656fe93cde3ce22dbb259f8fa8d2cada00da086b6646b10888",
+      "git_blob_sha": "0534ac02ad667f0f0771846726469e1bb2c8c5d0",
+      "role": "Complete independent original ledger, unchanged in topic; never a new source fragment",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/computations/legacy-standalone-intents-retention39-provenance.json",
+      "name": "legacy-standalone-intents-retention39-provenance.json"
+    },
+    {
+      "path": ".github/publication/visible-larger/original-ended-admin-markdown-tables/legacy-derived-grid-recovery-retention-52-provenance.json",
+      "bytes": 58506,
+      "sha256": "150e80909f4bdafd6c178930268adfe95ef5d47660f278e5b28f52fe97c3b237",
+      "git_blob_sha": "10b3d93b66a11a4c67b5d87edc7761a68064b9c6",
+      "role": "Complete independent original ledger, unchanged in topic; never a new source fragment",
+      "original_topic_path": "topics/visible-flex-larger-amplitude/computations/legacy-derived-grid-recovery-retention-52-provenance.json",
+      "name": "legacy-derived-grid-recovery-retention-52-provenance.json"
+    }
+  ],
+  "original_notes": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md",
+      "bytes": 17168,
+      "sha256": "f1349a9f513dca89a5040e59d473be648be1a4ad3f78b1345767303ef3bbcf41",
+      "git_blob_sha": "21342f01f745c6e2f69da2ab19ca99d61c4594f2"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+      "bytes": 14660,
+      "sha256": "4ac15765b3455d361cf459fbbcd67242aa1c5d4167fdfe8f52abdb9e3214adee",
+      "git_blob_sha": "3384812f22531de23799782bacb71d2501e8f7ea"
+    }
+  ],
+  "complete_independent_original_ledgers": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-standalone-intents-retention39-provenance.json",
+      "bytes": 45471,
+      "sha256": "837b69cca22ddf656fe93cde3ce22dbb259f8fa8d2cada00da086b6646b10888",
+      "git_blob_sha": "0534ac02ad667f0f0771846726469e1bb2c8c5d0"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-derived-grid-recovery-retention-52-provenance.json",
+      "bytes": 58506,
+      "sha256": "150e80909f4bdafd6c178930268adfe95ef5d47660f278e5b28f52fe97c3b237",
+      "git_blob_sha": "10b3d93b66a11a4c67b5d87edc7761a68064b9c6"
+    }
+  ],
+  "scope": "Only three administrative identity tables in two ended retention explanations are represented by complete unchanged independent ledger rows. All original mathematical reasoning, scientific parameters, true parent roles, results, uncertainties, restoration duties and every non-table byte remain verbatim in the topic.",
+  "role_proof": {
+    "39": "Section1's14 original run/request/path/byte/Git rows and section3's12 complete source filename/byte/SHA rows repeat fields in the independent complete45471-byte current ledger. Display request suffix labels are checked against the final component of each complete original_request.request_id. All14 former candidates are absent from current metadata. Section4's complete original input table and section5's actual parent warm/status table remain verbatim, along with all other prose. No original source, parameter, parent or scientific record is replaced.",
+    "52": "Only section1's14 filename/byte/Git-prefix rows are shared with the independent complete58506-byte current ledger. The twelve-character labels are exactly the first12 characters of each already recorded complete Git identity and remain literal in the binding. All14 former paths are absent. The original finite-grid mathematics, original limitations, original full recipes, parameter meanings, consumer caveats, restoration responsibilities and all non-table bytes remain verbatim."
+  },
+  "verified_original_tables_and_unchanged_text": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md",
+      "tables": [
+        {
+          "header": "| 实际 run / request | 原路径 | 字节 | 原 Git blob |\n|---|---|---:|---|\n",
+          "rows": 14,
+          "bytes": 2447,
+          "sha256": "8e0e9942caa57f798693dff9ed40a3bcd329aeb3ec39941faf3b84e2effdd40e",
+          "source_record_paths": [
+            [
+              0,
+              "entries"
+            ]
+          ],
+          "format": "| {actual_run.id} / {$label} | `{path}` | {bytes} | `{git_blob}` |\n",
+          "original_identity_display_labels": [
+            "17",
+            "18",
+            "20",
+            "22",
+            "26",
+            "27",
+            "29",
+            "30",
+            "32",
+            "35",
+            "37",
+            "39",
+            "40",
+            "42"
+          ],
+          "exact_independent_table_render": true
+        },
+        {
+          "header": "| 完整主源 | 字节 | SHA256 |\n|---|---:|---|\n",
+          "rows": 12,
+          "bytes": 1624,
+          "sha256": "874ba68da184932e34bfb3f47948e15903c472887049a33d66030af7a5b3a778",
+          "source_record_paths": [
+            [
+              0,
+              "primary_source_catalog"
+            ]
+          ],
+          "format": "| `{$key}` | {bytes} | `{sha256}` |\n",
+          "exact_independent_table_render": true
+        }
+      ],
+      "whole_inverse": true,
+      "every_non_table_byte_identical": true,
+      "non_table_bytes": 13097,
+      "non_table_sha256": "ad8287a63870f35cc30a1fdf4afab62d140dc779b372bf83a985865f80dbc978"
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+      "tables": [
+        {
+          "header": "| 序号 | 相对于 notes 的完整文件名 | 字节 | Git blob 前缀 |\n|---:|---|---:|---|\n",
+          "rows": 14,
+          "bytes": 1509,
+          "sha256": "fb0d36d3a323fa7d00964bc675ade944af018cab077c24fdb773fd23fb96cf67",
+          "source_record_paths": [
+            [
+              0,
+              "candidates"
+            ]
+          ],
+          "format": "| {$n} | `{path:base}` | {bytes} | `{$label}` |\n",
+          "original_identity_display_labels": [
+            "b4a4145046b4",
+            "eca635fbddc8",
+            "c0eb9e222131",
+            "0f4fb3534c3c",
+            "5850a8ffa77a",
+            "d7d63c0dee17",
+            "982a9f4f65ef",
+            "552832f3d1d4",
+            "2faad4aed414",
+            "621debb9cb0e",
+            "a53d23da194b",
+            "fbc09f453e43",
+            "3825647f1f0e",
+            "611c8da57e17"
+          ],
+          "exact_independent_table_render": true
+        }
+      ],
+      "whole_inverse": true,
+      "every_non_table_byte_identical": true,
+      "non_table_bytes": 13151,
+      "non_table_sha256": "084663e952c5091767148763b55009a3fe7a8c05e9ee0ae771bf1b094be2e328"
+    }
+  ],
+  "ended_scope_metadata": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md",
+      "retired_candidate_count": 14,
+      "current_candidates_remaining": 0,
+      "sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/legacy-standalone-intents-retention39-provenance.json",
+          "original_git_blob_sha": "0534ac02ad667f0f0771846726469e1bb2c8c5d0",
+          "original_bytes": 45471,
+          "current_topic_git_blob_sha": "0534ac02ad667f0f0771846726469e1bb2c8c5d0",
+          "current_topic_bytes": 45471,
+          "original_is_current": true
+        }
+      ]
+    },
+    {
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+      "retired_candidate_count": 14,
+      "current_candidates_remaining": 0,
+      "sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/legacy-derived-grid-recovery-retention-52-provenance.json",
+          "original_git_blob_sha": "10b3d93b66a11a4c67b5d87edc7761a68064b9c6",
+          "original_bytes": 58506,
+          "current_topic_git_blob_sha": "10b3d93b66a11a4c67b5d87edc7761a68064b9c6",
+          "current_topic_bytes": 58506,
+          "original_is_current": true
+        }
+      ]
+    }
+  ],
+  "reconstruction": {
+    "reader": "topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs",
+    "sources": "The unchanged2828-byte reader first checks each complete original metadata size below100000 and full SHA256/Git identity, then renders the specified identity-only rows from the complete immutable original JSON. It performs no imports or execution of those scientific sources, no reconstruction of scientific payloads and no scientific calculation.",
+    "whole_original_markdown_inverses_verified": 2,
+    "tables_verified": 3,
+    "metadata_identity_rows_verified": 40,
+    "every_non_table_byte_identical": true,
+    "commands": [
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md",
+      "node topics/visible-flex-larger-amplitude/scripts/restore_ended_admin_markdown_tables.mjs topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md"
+    ],
+    "earlier_layers": "The exact complete original note is reconstructed before any older historical reader or documentary recovery layer."
+  },
+  "accounting": {
+    "note_savings": [
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md",
+        "bytes": 2640
+      },
+      {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+        "bytes": 319
+      }
+    ],
+    "net_topic_bytes_saved_before_H_log": 2959,
+    "new_reader_bytes": 0,
+    "not_recounted": "The prior7245-byte and7937-byte packages, NAV changes and all older capacity publications are not counted here."
+  },
+  "protected_unchanged": [
+    "36/37/46/48/49/oldR48/RET63/75",
+    "All scientific source, parameters, arrays, original reports, true recovery parents and unique unknown state",
+    "All three original retention65 recovery-parent volumes",
+    "Run156 all inputs/source/budgets and its future original outputs",
+    "All prepared sources including Run155",
+    "Every current independent ledger and source/input registry",
+    "H/open/log/index and all scientific mathematical text outside the three identity-only tables"
+  ],
+  "operation": "Retain all four complete original/control attachments and apply only these two complete Markdown replacements through the normal ordinary terminal-git publisher, with exact expected_sha guards. The939e156 reader already exists at2828bytes and is not added or counted again. Root alone handles refs/main, actual pull and H/log.",
+  "not_done": [
+    "No ref/QUEUE mutation",
+    "No scientific execution, fixture, AST, compilation, preflight or replay",
+    "No whole body at or above100000 bytes, binary body, new splitting or scientific re-encoding",
+    "No scientific text moved out of the topic",
+    "No parent/source/output or protected-file modification"
+  ]
+}

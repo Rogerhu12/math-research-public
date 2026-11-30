@@ -16,16 +16,8 @@ For every entry, the directory metadata at that fixed commit independently match
 
 All paths below are under `topics/visible-flex-larger-amplitude/notes/`. The complete repository-relative paths are present in the ledger and its `exact_delete_entries`.
 
-| Entry | Published directory run | File | Stored bytes | Exact Git blob |
-|---|---:|---|---:|---|
-| 1 | 43650386882 | `original-artifact-fetch-receipt.json` | 108272 | `d8fc5a3eebd155eca9deea8a76287048c3bf4007` |
-| 2 | 43650856568 | `original-artifact-fetch-receipt.json` | 108272 | `630d986684f76b473def68df8c141be78ddfc2fb` |
-| 3 | 43655003971 | `actual61-selected-fetch-receipt.json` | 183835 | `8841216b560cec92f8b66d5f5cb2d334fe6b03ca` |
-| 4 | 43656059206 | `_pinned_public_artifact_receipt.json` | 136180 | `a6245aa1e131795ab0764a5b404887ea4402cc79` |
-| 5 | 43656397000 | `actual61-selected-fetch-receipt.json` | 183835 | `d1a77c9278d2a65e456d55db88cddc9f33242834` |
-| 6 | 43657001633 | `_pinned_public_artifact_receipt.json.gz` | 277411 | `f9558f06a8c4db0b4e7433b248941f41a2a5665f` |
-| 7 | 43657001633 | `actual61-selected-fetch-receipt.json` | 183835 | `f3e5e4551876d78365b3eb2581268ca84cbe1234` |
-| 8 | 43668743706 | `actual73-selected-fetch-receipt.json` | 257433 | `9ed086d031170ac7a9b541302471410eab5d1336` |
+<!-- ended-admin-table 0 -->
+完整 8 项行政身份表与[原账本](../computations/legacy-artifact-fetch-receipts-retention-38-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 The two actual73 entries are different records: the named `actual61-selected-fetch-receipt.json` belongs to the original actual73 input selection; the `_pinned_public_artifact_receipt.json.gz` belongs to a later full-artifact readback and recovery. They must not be conflated merely because both were published under the original run directory.
 
@@ -35,21 +27,8 @@ For entry 6, 277,411 is the stored gzip length. The uncompressed byte count and 
 
 The reviewed producer chain consists of the common complete pinned transport, two explicitly different actual63 adapters, the actual61 and actual73 selected extractors, two full completed-artifact readers, the actual73 packet route, the public source restorer, and four exact publication-source versions. Their full text was retrieved and whole-file hashed. Source review covered receipt creation, original source/PIN validation, selected/full extraction semantics, receipt consumption and publication. It was not a new review or execution of the scientific body of each diagnostic.
 
-| Complete source version | Bytes | SHA256 |
-|---|---:|---|
-| pinned_fetch | 28006 | `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859` |
-| selected61 | 14501 | `4853becf379f5db5594b62b2ec6b4266fd6853694fb19b19f56f11330db9f208` |
-| selected73 | 17288 | `51f865285ab348792842a3d1419135fd1c9ae8ece5c853d13776f252e43d4056` |
-| actual63_v1 | 57165 | `10aeaa14b20651d87cecca67db6acb6bb3fd78663aa6dfe07897aa9c04ca1e6a` |
-| actual63_v2 | 57166 | `5033b8866dcc1fd158a7affda7305e1af90ece588ab1eca7d56dba4612ecb742` |
-| publisher_10454 | 10454 | `5cc3de2699c3585961c86a37d718011c1d5d0829047e9eb7eec620e65c6c86f1` |
-| publisher_12620 | 12620 | `627393d1ba77b5e13dcf34da64204d0554a7c009770a2d80a1353c3f16b007fe` |
-| publisher_14433 | 14433 | `5a0216d00c8ca732b03886904ca232bc9453bc12d47a697d9384e4871c594de9` |
-| publisher_14455 | 14455 | `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca` |
-| resume | 13907 | `11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5` |
-| root_20261114_read_completed_twenty_one_lambda27_prefix_py | 49810 | `42fb5d0f97c2cee619e2ac1b7e6ee2b9249ee42a518a23cdc9d4c462e0d3c3fa` |
-| exact_20261115_read_noj_primal_current576_artifact_py | 76963 | `c062117765addc2acf7b82ca1aa6ad87027ebab8d32c75673af382d24dd26f06` |
-| exact_20261115_actual73_readback_packets_py | 11509 | `d97eb11b51ff621f10d31a4da5aa942bca405ec36a64dd298e551eddc1d0e9d7` |
+<!-- ended-admin-table 1 -->
+完整 13 项行政身份表与[原账本](../computations/legacy-artifact-fetch-receipts-retention-38-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 The ledger gives each full path and its actual source commit. For old versions whose Git blob was not separately exposed by the small source record, the actual source commit, full path, exact length and SHA256 remain the complete recovery locator. A current publisher file is not substituted for an older one.
 
@@ -59,17 +38,8 @@ The complete original request objects include the original input tuples, all sou
 
 The following two SHA columns have different meanings. The first is the SHA of the **original raw request file**, as recorded by its actual run. The second is the SHA of the **saved identity JSON** read in this review. Parsing and embedding the complete request does not reproduce the first file's original whitespace or hash.
 
-| Actual run | Original raw request SHA256 | Saved request-identity SHA256 |
-|---|---|---|
-| 43650386882 | `36596d2e9f1276b323f047f008f4d43e9932ad1ab25729aa1675808a4dd9243b` | `166a79a041d89c731cd17b3bde35440be3baf9e3fc2213db63f70b1366b68195` |
-| 43650856568 | `8096ddefaf4e069d75d1d13d1459e244cf53067acce013b303382101cd465a8f` | `62b5d4a1602e3dd784b399a72df79c0d560bb0161c9874c07ef247b8daf72afe` |
-| 43655003971 | `c0dcd04ec91df9ba8147a591602eb0f0b56707825f36fbcd6986276329ec280f` | `2bce448f09c37ddf1a6e771cd0ace95265c8e7dfd0bd7a60cd7106a366fc1145` |
-| 43656059206 | `478a9bd116ed46504a9354424191f00fc9061655d9d7ebebc35abeef81cc1fd4` | `09342593c67b6104e771e9cd6e4c7b72bd24b15698b8d355a3088f3c36247727` |
-| 43656397000 | `46150710b03b5286cca2469ab1d846eaa8f60e52953647911f9285cb6df07080` | `0946b082e6251cbbdbe13b1a24619b486d7764286aa793743e46a76ff28d5016` |
-| 43657001633 | `1823b6908d875f7e30975704f2182d9f2b0a34af83c6026b0e813ffaca199acc` | `e7a93c179ab394b251fe6b214cea9350d48c6064e1ec827e40cd07e866c6be27` |
-| 43668743706 | `90da387ca0e9fa57b22e89bce34a8692f1e4e1ffa993542d5b38be9f175c68b8` | `9427241f066d5595b51a1131cc5b8fe34abc8ed4fe35f120964502ba2834dbd1` |
-| 43657876708 | `3b721367e23311f5901f2b97c9536cf9224be906c339def5bdaaa345cceaabf7` | `a682eb9d9af037a04df877c51439d8b21274174d0ee7809785dfefcf63fcb8e7` |
-| 43664753410 | `60097d6734c8847436454b4248056a983ea668e98b9f3443f598a249cfc9284d` | `ec6feff74234062cdba1d241ec0ad466c263a59308269b4585aa71117049a9ff` |
+<!-- ended-admin-table 2 -->
+完整 9 项行政身份表与[原账本](../computations/legacy-artifact-fetch-receipts-retention-38-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 The original request path and its actual source commit are retained in every run record. Restoring an original raw request requires those original bytes; hashing the ledger's JSON rendering does not satisfy that guard. The full saved identity files, including their complete verified-source/input records, remain retained as separate pinned files.
 
@@ -164,3 +134,5 @@ The recorded Git blob can also be read directly with `git cat-file blob`. Match 
 Original scientific requests are restored from their own actual source commits and exact original request paths, rather than assuming all historical request versions coexist at the retention snapshot. The ledger preserves each original raw request SHA separately from its saved identity-file SHA.
 
 Root may implement only the ledger's eight `exact_delete_entries`, together with this complete provenance record and note. The construction agent has not deleted files, changed refs, changed a queue, run science, rerun an artifact fetch or altered any source/parameter/result. The proposed gross removal is 1,439,073 bytes; net capacity must subtract the actual new ledger and note sizes. The separate group of eight actual41 gzip files belongs to retention37 and is outside this proposal.
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json","bytes":55418,"sha256":"1ee15eea3fba553d884937c273de47936a256822daddff7a28eab7513a1ec933","git_blob_sha":"491f816fbd86a94d0e57e9c0e92af590c48751e4"}],"original":{"bytes":20851,"sha256":"301ec997ffc56430ddb398ab327d66872e252d060c3f644055495d255855a6ce","git_blob_sha":"ace4aeb3b3aee753e08d80daacc1e5e3e55670ca"},"tables":[{"groups":[[0,"candidates"]],"header":"| Entry | Published directory run | File | Stored bytes | Exact Git blob |\n|---|---:|---|---:|---|\n","row":"| {$n} | {origin} | `{path:base}` | {stored_bytes} | `{git_blob_sha}` |\n"},{"groups":[[0,"complete_receipt_producer_sources"]],"header":"| Complete source version | Bytes | SHA256 |\n|---|---:|---|\n","row":"| {$key} | {bytes} | `{sha256}` |\n"},{"groups":[[0,"complete_original_scientific_requests"],[0,"complete_original_recovery_requests"]],"header":"| Actual run | Original raw request SHA256 | Saved request-identity SHA256 |\n|---|---|---|\n","row":"| {id} | `{original_request_sha256}` | `{saved_request_identity.sha256}` |\n"}]} -->

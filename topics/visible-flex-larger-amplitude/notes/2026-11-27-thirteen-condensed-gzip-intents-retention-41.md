@@ -21,21 +21,8 @@ All paths are relative to `topics/visible-flex-larger-amplitude/` and have the e
 
 The two `lambda27` directory names below are literal. No other file in any of these directories is included.
 
-| Request | Actual run / attempt | Output directory | Compressed bytes | Exact Git blob |
-| --- | --- | --- | --- | --- |
-| 64 | 43648987661/1 | `nineteen-condensed-warm` | 144782 | `a51552c184051ec76178afb92cc40a2249ba759a` |
-| 66 | 43651436427/1 | `twenty-condensed-warm` | 156164 | `890cfe27e291ad329e169d3c2afc3e1bcae7caf3` |
-| 67 | 43652955632/1 | `twenty-lambda27-condensed-warm` | 157594 | `4d3fb8dfb9022f6c3e07b41803bacd289a5f6765` |
-| 68 | 43653811809/1 | `twenty-one-condensed-warm` | 167568 | `163642881f425f6a5f6ba79b6ccefe224d799269` |
-| 70 | 43656059206/1 | `twenty-one-lambda27-condensed-warm` | 169119 | `8c8d56fd03b3ce246956c93e7bf77987ec079eb0` |
-| 72 | 43656584956/1 | `twenty-two-condensed-warm` | 179601 | `eb5233c835a2eb83569e318103a758bef58a7e3b` |
-| 74 | 43659610548/1 | `twenty-three-condensed-warm` | 191691 | `d5a7156800d93e92a2daf8819a25101aa7b61097` |
-| 76 | 43661532089/1 | `twenty-four-condensed-warm` | 204185 | `59d371236c4cb331cace44d5da422b58093d7619` |
-| 79 | 43663293492/1 | `twenty-four-condensed-warm` | 216641 | `1eb89f23feb5b61e8a2334088e66489b41ecb646` |
-| 84 | 43666177645/1 | `twenty-five-condensed-warm` | 229574 | `2225d8fe16f1c24556bb48c9cd742707a5ea781b` |
-| 86 | 43668743515/1 | `twenty-five-condensed-warm` | 245056 | `e8c98964a080f12f57618e3bed852e3795f0b884` |
-| 89 | 43671882961/1 | `twenty-six-condensed-warm` | 260060 | `15caf63607d90c33258270c5b3bbbd0e455047a6` |
-| 94 | 43674854261/1 | `twenty-eight-condensed-warm` | 273988 | `6ad7e94d709f3f3011f18dd89d5d53e08c63e872` |
+<!-- ended-admin-table 0 -->
+完整 13 项行政身份表与[原账本](../computations/legacy-condensed-gzip-intents-retention-41-part-a.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 The whole SHA256 of each candidate gzip is **null** in the ledgers because no reliable small record supplying that particular whole hash was used. Its fixed historical Git blob and byte count are known. No hash has been fabricated, inferred from a different JSON serialization, or confused with the uncompressed identity. No new Actions run, scan or scientific replay is proposed to fill a missing hash.
 
@@ -72,21 +59,8 @@ The original request wrappers are retained at
 
 Every field, source pin and nested original request remains in those whole files. The following table provides the whole wrapper hash and the retained complete parameter-context file. The ledgers additionally preserve each wrapper's bytes/Git blob, the original raw request SHA, its original source commit, and the complete original condensed-manifest recovery record. No reduced list of numeric options substitutes for the original parameter context.
 
-| Request | Whole request-wrapper SHA256 | Complete retained parameter-context file | Parameter-context SHA256 |
-| --- | --- | --- | --- |
-| 64 | `061c30961af2cb90b6bd8c68c99eab30badd66e503273f1ae87aa02fe1e06d32` | `computations/legacy-condensed-source-parameters-run43648987661-retention30.json` | `c3fbeced265f400cd636e38cdbe86182d16da4558a7988bd54ec87b76336e18e` |
-| 66 | `6b16ba14a06aa972129f5568c07b883525d2858315e1479a347fb66ef1cc338e` | `computations/legacy-condensed-source-parameters-run43651436427-retention30.json` | `ebebd65ced8fbcab256f80db4ff19964b32dd4a8870449e1adb9f4eb290d7a04` |
-| 67 | `d1a3ece70ae231e6cea481daa8f912f05a86b5eff2f488c1a87041acd2e4be1e` | `computations/legacy-condensed-source-parameters-run43652955632-retention30.json` | `fbaa14e44417580634744766e8ebd19cf4c54c98ab7c9524f7b4fb70b50bc85b` |
-| 68 | `d66e762d349a9f38097cfdb748bdc1b8adf2b274d533ab206ee819d681ed1bd2` | `computations/legacy-condensed-source-parameters-run43653811809-retention30.json` | `6b115f712f1b388b3b697aa9c96f110824dc0b76de6721f823626a6388368834` |
-| 70 | `09342593c67b6104e771e9cd6e4c7b72bd24b15698b8d355a3088f3c36247727` | `computations/legacy-condensed-source-parameters-run43656059206-retention30.json` | `4d1ae572cb9eecdc9bde6f148bf6282a2fd23a6cfe1cce3f3a4995d99e84eb7c` |
-| 72 | `9954937addf1a71cb144a9f4f249e64df26958ea067456f07b4580a395f1e066` | `computations/legacy-condensed-source-parameters-run43656584956-retention30.json` | `08c48a2805b76fff34b5d5efbe38ee2e4c400dfc0c2d737024bcf1ab1ba0bf69` |
-| 74 | `68904da796b9faffda4e2ed91db8776d189def971d5a509ea4e0f89152ba5e7e` | `computations/legacy-condensed-source-parameters-run43659610548-retention30.json` | `08d227af0c3dc41a4300ed5d350a3706dc2634fcafb6bfd0bdc8e3ca94e29080` |
-| 76 | `d51f3a4e321f33b777ee435b9de59d12ce09e4741a3ecff4edd1d037474d7a3f` | `computations/legacy-condensed-source-parameters-run43661532089-retention30.json` | `a5498939d8e97ae0b25b33734d281b477beb082b94d86aae7a4d322e77080ec1` |
-| 79 | `816dabdcdfe43c8c4f36de9e68fa99c896bfff925444f2e4becead7788fa809f` | `computations/legacy-condensed-source-parameters-run43663293492-retention30.json` | `ac406a51e3dc4c5de668bd725a2201e0bcf93c479be68b6c8bca4c88cb6797bd` |
-| 84 | `afba5a8235f844ff1a4742048041265b069016d732017667dff082d047ef4992` | `computations/legacy-condensed-source-parameters-run43666177645-retention30.json` | `54900c06bfb80bb105b418672590807ea646c658a0b16059cac77d90a07ea811` |
-| 86 | `b279bdf3a20cf129b4d35b98e4d2b97d18cd436f7794841648151199bb218531` | `computations/legacy-condensed-source-parameters-run43668743515-retention30.json` | `59b70214959ae8afb5db627006a04d5dddea4d1090c3ac8f59e4699b9f80fef5` |
-| 89 | `26e828589423cf91040e972c535aff7bba96fe7576ebbe9eb148a6ced2c874f5` | `computations/legacy-condensed-source-parameters-run43671882961-retention30.json` | `d71dc6364e39f6fa207b4d4c5d4d34f00ca58a3d8956a95e0fa9136c7837be39` |
-| 94 | `81c457b58c777b6678badfd1043d0c1a542563cb92c472fdf019aaa0e98563c8` | `computations/legacy-condensed-source-parameters-run43674854261-retention30.json` | `b169ba3c36919a32e0176fef36e2ef136d6a87ad4e7be5a6241d054bd75c8ace` |
+<!-- ended-admin-table 1 -->
+完整 13 项行政身份表与[原账本](../computations/legacy-condensed-gzip-intents-retention-41-part-a.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 All 610 source-pin occurrences in these thirteen complete requests match the complete retention-30 source-version catalog. The per-run ledgers keep every occurrence, its actual source identity, the observer entry, the mathematical producer and the complete historical workflow record. The original science command and physical-response command are preserved verbatim for every run, including all original budgets, line-search limits, damping, angular sampling, workers, recovery reserves and stored-root options. The remaining setup, input restoration and publication commands are available in each whole original workflow at its actual source commit.
 
@@ -104,21 +78,8 @@ Each original parent warm/status pair was checked by directory metadata at the a
 
 The parent relationships are not a single chronological chain. Request 66 and request 67 both start from actual request 64. Request 68 and request 70 both start from actual request 66. Request 72 continues request 68, not request 70. The later sequence is 72, 74, 76, 79, 84, 86, 89 and 94. All actual run identifiers and source commits are preserved below.
 
-| Request | Actual scientific source commit | Actual parent request / run | Output recovery commit |
-| --- | --- | --- | --- |
-| 64 | `d625bb293e07541b4bf717524e14a45392be03aa` | 63 / 43646179305 | `cf3a8ff94fae3f7009f85047c69db3aeb8eb320a` |
-| 66 | `cf3a8ff94fae3f7009f85047c69db3aeb8eb320a` | 64 / 43648987661 | `9ad4c5d56a85ba952d6e9a538c49fbd3aae4fa14` |
-| 67 | `721edbfcacb28d6e7cfd4d139cc9bb6c939786b4` | 64 / 43648987661 | `f4277e28ea531f64e8eed8e8877a5a8ae208fcdf` |
-| 68 | `9ad4c5d56a85ba952d6e9a538c49fbd3aae4fa14` | 66 / 43651436427 | `eff90c141df410e83e273d568e4b707903bf8df2` |
-| 70 | `ab974f19df95e509346fa15d0cefc037780434fd` | 66 / 43651436427 | `71278605f92a76280f3f9405dbd07cfb331d5c80` |
-| 72 | `eff90c141df410e83e273d568e4b707903bf8df2` | 68 / 43653811809 | `145d7a53ec05a64d39d0a36ac3e441e3475cb9bf` |
-| 74 | `145d7a53ec05a64d39d0a36ac3e441e3475cb9bf` | 72 / 43656584956 | `1377826d89317b491f75036cafd63c3ea5bea5f1` |
-| 76 | `1377826d89317b491f75036cafd63c3ea5bea5f1` | 74 / 43659610548 | `31d2ad909638aa3eb3211a9ea0feed632c0e9a2b` |
-| 79 | `31d2ad909638aa3eb3211a9ea0feed632c0e9a2b` | 76 / 43661532089 | `39799fc1a52b91629b3deed3b4fb45e29ae7b6e7` |
-| 84 | `39799fc1a52b91629b3deed3b4fb45e29ae7b6e7` | 79 / 43663293492 | `8d199eda5c1f1df162ded244e8dfd012e0c8d127` |
-| 86 | `8d199eda5c1f1df162ded244e8dfd012e0c8d127` | 84 / 43666177645 | `032c513ab5db8aff98a6efca2070375418846098` |
-| 89 | `032c513ab5db8aff98a6efca2070375418846098` | 86 / 43668743515 | `b75f41fa32b8ead9bb5121b725a0afe1a2f5ae5c` |
-| 94 | `b75f41fa32b8ead9bb5121b725a0afe1a2f5ae5c` | 89 / 43671882961 | `55e800dc20289501a96146010247dc48d32e29b9` |
+<!-- ended-admin-table 2 -->
+完整 13 项行政身份表与[原账本](../computations/legacy-condensed-gzip-intents-retention-41-part-a.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 For normal continuation outputs, the following actual continuation's complete parent-restore receipt provides independent evidence of the previous warm/status bytes that were consumed. The two comparison branches and the last run have no such next-run link in this set, so their outputs use their actual publication commits:
 
@@ -263,3 +224,5 @@ Only the two ledgers' thirteen exact `delete_entries` are proposed for removal f
 The gross removal is **2,596,023 bytes**. The two complete ledgers add **179,612 bytes**; this complete note adds its separately recorded actual byte count. Root can report the final net tree reduction from those exact three new file sizes when publishing. There is no need to trim a scientific source, shorten a parameter list or discard an original conclusion to obtain this space.
 
 No independent rerun, scan, fixture or approval step is introduced. Root may publish the complete retention record and the precisely bounded deletion set by ordinary commit, preserving all immutable restoration identities above. This note records preparation and evidence; it does not assert that the deletion has already happened.
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-condensed-gzip-intents-retention-41-part-a.json","bytes":80384,"sha256":"2f3e4598abc09ec9d9f7d5a462626d1816e32715f4caef8e3c90ef98a249ea25","git_blob_sha":"57119b23328bdb6976a199aa1e3dce79e38ff30b"},{"path":"topics/visible-flex-larger-amplitude/computations/legacy-condensed-gzip-intents-retention-41-part-b.json","bytes":72712,"sha256":"b0eb965217e9bad3635a1669c2b8b188918bc1f128745594adb4febeaf330adb","git_blob_sha":"9bf659711f1e49c8119fc92af3b1f01d20fdfefb"}],"original":{"bytes":36193,"sha256":"64282d8a4314d705ef48d4b9ff4363974bcb0cdea8793a85f632322ca559994a","git_blob_sha":"e86aeac5bde273e4df78c0058159ff51332a32c8"},"tables":[{"groups":[[0,"runs"],[1,"runs"]],"labels":["nineteen-condensed-warm","twenty-condensed-warm","twenty-lambda27-condensed-warm","twenty-one-condensed-warm","twenty-one-lambda27-condensed-warm","twenty-two-condensed-warm","twenty-three-condensed-warm","twenty-four-condensed-warm","twenty-four-condensed-warm","twenty-five-condensed-warm","twenty-five-condensed-warm","twenty-six-condensed-warm","twenty-eight-condensed-warm"],"header":"| Request | Actual run / attempt | Output directory | Compressed bytes | Exact Git blob |\n| --- | --- | --- | --- | --- |\n","row":"| {request} | {run_id}/{attempt} | `{$label}` | {candidate.bytes} | `{candidate.git_blob_sha}` |\n"},{"groups":[[0,"runs"],[1,"runs"]],"header":"| Request | Whole request-wrapper SHA256 | Complete retained parameter-context file | Parameter-context SHA256 |\n| --- | --- | --- | --- |\n","row":"| {request} | `{complete_original_request.sha256}` | `{complete_original_parameter_context.path:relative}` | `{complete_original_parameter_context.sha256}` |\n"},{"groups":[[0,"runs"],[1,"runs"]],"labels":["63","64","64","66","66","68","72","74","76","79","84","86","89"],"header":"| Request | Actual scientific source commit | Actual parent request / run | Output recovery commit |\n| --- | --- | --- | --- |\n","row":"| {request} | `{actual_scientific_source_commit}` | {$label} / {actual_parent.actual_parent_run} | `{actual_output.restore_commit}` |\n"}]} -->

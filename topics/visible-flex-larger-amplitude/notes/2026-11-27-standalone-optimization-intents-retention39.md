@@ -10,22 +10,8 @@
 
 下表路径相对 `topics/visible-flex-larger-amplitude`。这些大小与 Git blob 已分别从该固定提交的真实目录元数据核对。范围精确到十四个文件，不包括同目录任何其他文件。
 
-| 实际 run / request | 原路径 | 字节 | 原 Git blob |
-|---|---|---:|---|
-| 43598917532 / 17 | `notes/public-actions-43598917532-1-coupling112trust/constrained-warm/optimization-intent.json` | 2999 | `eac64056a266a083bbfa61bd7f24ab0253d438ca` |
-| 43602070499 / 18 | `notes/public-actions-43602070499-1-trustresume/constrained-warm/optimization-intent.json` | 3043 | `6404481242a4b1ae9d5d3562a08113fd530b21ce` |
-| 43603477207 / 20 | `notes/public-actions-43603477207-1-trustprotected/protected-warm/optimization-intent.json` | 10417 | `1d9cf499a44a6f77e760b9f3a5182e0f40b67231` |
-| 43604874829 / 22 | `notes/public-actions-43604874829-1-trustmultiline/multiline-warm/optimization-intent.json` | 18746 | `bfa842128c2e52995fd44774cbe2ca383836b2b7` |
-| 43608931469 / 26 | `notes/public-actions-43608931469-1-angleprojection/full-angle-warm/optimization-intent.json` | 27981 | `9e2e597442ec6a2109fc2d04f9742b601ac99ba0` |
-| 43610469627 / 27 | `notes/public-actions-43610469627-1-sevenprojection/seven-angle-warm/optimization-intent.json` | 44702 | `871c8ce48ce5f25dded0f2a9fb0e5578864eb91c` |
-| 43612331803 / 29 | `notes/public-actions-43612331803-1-observedseven/observed-seven-warm/optimization-intent.json` | 63195 | `59a944996043c6d2e5ed324a91991b41a79f3fb6` |
-| 43614132961 / 30 | `notes/public-actions-43614132961-1-fullhprojection/full-H-warm/optimization-intent.json` | 83771 | `909a6a854c5af624e1d3cf55c9eca1304be2d25b` |
-| 43614990381 / 32 | `notes/public-actions-43614990381-1-mixedquery/mixed-query-warm/optimization-intent.json` | 85625 | `23864a3d32466a8138f6e508806b7034dfd94a2b` |
-| 43616658549 / 35 | `notes/public-actions-43616658549-1-tenquery/ten-query-warm/optimization-intent.json` | 116417 | `13d03526a4227b3c9313b5d30c3730a9457d0944` |
-| 43618014985 / 37 | `notes/public-actions-43618014985-1-elevenquery/eleven-query-warm/optimization-intent.json` | 151073 | `fa0a22f520bf312d89ddc1b20c075978954ba5a2` |
-| 43620111146 / 39 | `notes/public-actions-43620111146-1-twelvequery/twelve-query-warm/optimization-intent.json` | 189804 | `f6f3a7269343d6ac5a8e55ecaae6592a0e193022` |
-| 43621054216 / 40 | `notes/public-actions-43621054216-1-twelvequeryqr/twelve-query-qr-warm/optimization-intent.json` | 195828 | `115d2eea06671ce72dfc2808ffc681e0d430d148` |
-| 43623850723 / 42 | `notes/public-actions-43623850723-1-twelvequeryqr/twelve-query-qr-warm/optimization-intent.json` | 243850 | `0d9883994065a8df26b0d45c915c01c8f025bf76` |
+<!-- ended-admin-table 0 -->
+完整 14 项行政身份表与[原账本](../computations/legacy-standalone-intents-retention39-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 前四份为 2,999、3,043、10,417、18,746 字节的小 JSON，本次已完整读取并核完整 SHA256。后十份的全 SHA256 直接复用已刊 retention28 provenance，且其路径、Git blob 与长度逐项相同；没有把旧全 SHA 说成本次重新读取大体所得。其中五份超过 100,000 字节，均未取正文。其余六位数父 warm/status 与二进制输入同样只读目录元数据。
 
@@ -55,20 +41,8 @@
 
 全部主写入源的真实身份如下。其其他依赖仍由上述完整 catalog 和每项 source-map 指针恢复，不把默认值换成新的简表。
 
-| 完整主源 | 字节 | SHA256 |
-|---|---:|---|
-| `geometry_20261114_constrained_trust_warm.py` | 19341 | `5378b7d732dc768f154849a1138ea59a2571f1128cc507932d38d4f8bfb115f2` |
-| `geometry_20261114_protected_tangent_warm.py` | 23355 | `b126ba6a203cbf97c4c9658abe70e9bf38ad259b2eab89bfed4c6e03f4d97fad` |
-| `geometry_20261114_multiline_tangent_warm.py` | 25563 | `84318d97b5ce05282890710f71ffe0794896c2e88c498e8618a41625884aa359` |
-| `geometry_20261114_full_angle_projection_warm.py` | 36439 | `7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152` |
-| `geometry_20261114_seven_query_projection_warm.py` | 7431 | `f6598a5e4738f6c2c310eccc9fd791b68c3731ad3fc3adfd83414450d95c8394` |
-| `geometry_20261114_observed_seven_projection_warm.py` | 13822 | `94395d54fcf58941180de23731fc2b5bb41fed8608dbda4c17903fffc862e228` |
-| `geometry_20261114_full_metric_projection_warm.py` | 30576 | `8fb6411e7b876713725a80c2dbe9e322cc277001b0692ccc59e0edd59ec4e8b0` |
-| `geometry_20261114_mixed_query_projection_warm.py` | 10173 | `d74d7a1c86cb131d262025cffa079a1a01a1ed7e5128ea339744c61cf4cfeac6` |
-| `geometry_20261114_ten_query_projection_warm.py` | 13061 | `90e22ebbd0089970a77986f1be9352a1ec1581346a2fe2ef25478720136f6941` |
-| `geometry_20261114_eleven_query_projection_warm.py` | 13402 | `6aed0dda5515945c73413884fb98d1719eb23fc40ff6b7388805f6108816c298` |
-| `geometry_20261114_twelve_query_projection_warm.py` | 15035 | `10ed25405930f3775d8fb88f007aa50be4a53f4b3421904be959f1890ed67477` |
-| `geometry_20261114_twelve_query_qr_projection_warm.py` | 29331 | `4b768828f754f75d760980d596f198984e92f5ceac79832123c74e42985a5c67` |
+<!-- ended-admin-table 1 -->
+完整 12 项行政身份表与[原账本](../computations/legacy-standalone-intents-retention39-provenance.json)共用；[原表及全文逐字恢复](../scripts/restore_ended_admin_markdown_tables.mjs)。
 
 共同原科学环境为 Python 3.12.14、Node 24.22.1、NumPy 2.3.5、SciPy 1.17.0，均出现在十四份原 workflow。原 source restoration 实际调用 `exact_20261114_public_resume.prepare_public_source`；其完整恢复器、91 项原 source-dependencies 账本及对应恢复链继续引用 retention34/35/36 的已刊完整记录。
 
@@ -130,3 +104,5 @@
 配套 provenance 的 `delete_entries` 精确列出上述十四路径，使用普通 tree 删除条目；本说明没有执行它们。独立小 delete-entries JSON 仅便于 root 操作，可不重复入库。净空间应由 1,237,451 字节减去实际入库的新清单与本说明计算，不把保留历史 Git blob 说成仓库历史已被物理清除。
 
 本次工作限于完整小文本/原 workflow/request 读取、目录元数据、已有 SHA 比对及内存 JSON/文本检查。没有读取后十份 intent 正文，没有拉取大型 warm/status/二进制原件，没有本地科学计算、AST/compile 或新科学返回。原 sources/requests/config、全部原参数和真实结论原样保留，当前 actual10 研究继续推进。
+
+<!-- ended-admin-table-bindings {"schema":"ended-admin-identity-tables-v1","sources":[{"path":"topics/visible-flex-larger-amplitude/computations/legacy-standalone-intents-retention39-provenance.json","bytes":45471,"sha256":"837b69cca22ddf656fe93cde3ce22dbb259f8fa8d2cada00da086b6646b10888","git_blob_sha":"0534ac02ad667f0f0771846726469e1bb2c8c5d0"}],"original":{"bytes":17168,"sha256":"f1349a9f513dca89a5040e59d473be648be1a4ad3f78b1345767303ef3bbcf41","git_blob_sha":"21342f01f745c6e2f69da2ab19ca99d61c4594f2"},"tables":[{"groups":[[0,"entries"]],"labels":["17","18","20","22","26","27","29","30","32","35","37","39","40","42"],"header":"| 实际 run / request | 原路径 | 字节 | 原 Git blob |\n|---|---|---:|---|\n","row":"| {actual_run.id} / {$label} | `{path}` | {bytes} | `{git_blob}` |\n"},{"groups":[[0,"primary_source_catalog"]],"header":"| 完整主源 | 字节 | SHA256 |\n|---|---:|---|\n","row":"| `{$key}` | {bytes} | `{sha256}` |\n"}]} -->
