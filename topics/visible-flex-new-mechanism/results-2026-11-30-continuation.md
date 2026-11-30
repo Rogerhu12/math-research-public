@@ -61,3 +61,9 @@
 ## R935：同固定宽肩的径向运输与有序周长匹配
 
 [完整五场构造](results/R935-radial-transport-of-normalized-physical-latitudes-in-one-material.md)给正径钟、角移与XYZ平移的真实六迹、固定材料三Gram导和共动曲率。径向运输保整域角Gram误差上确界；真质心版本在实际尺度Λ=1时只是原世界像的登记。相应周长有序匹配不假定存在，有限单峰isotonic最优误差、正钟样条拟合和实际三网检验分开。短同侧材料弧的法向投影约束只在真实长度/曲率前提下定位曲率，数值求积不冒严格证。当前g SHA5c34…保持固定，下一实算绑定自然完整Jac返回。
+
+## R937：多自由位置与两硬端共同向量平衡
+
+[完整证明](results/R937-vector-flow-bounds-from-both-hard-rims-and-their-normal-balls.md)把真实材料路径弦上界与两号硬法球给出的线性条带放在同一组未知空间位置上。非负有理行权且全部内点力精确平衡时，硬端功不得超过各边真实支撑之和；浮点余力用到硬端的额外真弦精确补偿并计支撑。可用于任意二维登记的必要界及真实clamped空间方向初始化，不从有限图可行推全壳存在。
+
+[34实际区间返回](notes/2026-11-30-r937-thirty-four-step-positive-width-curvature-and-normal-chord-products.md)：5个正宽曲率胞和8个真实点对产品通过；全动环364胞尝试后仍0已证、1044未决、面积39/50。r=.09尚未结合全D上界，未得到整壳reach。
