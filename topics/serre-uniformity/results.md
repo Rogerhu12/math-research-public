@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全二次型挠平移及非范数两高槽（已证明必要条件）**：[R1463](results/R1463-original-harmonic-quadratic-translation-and-two-supersingular-layers.md)把L_b[F_Q]=4Q(b)[Ψ_p/c_p]付到全部Fp二次型。非Norm v²/v^(2p)分Fp基用真整数幂，常数只降K₀，PID和全部素位赋值锁−4[c_p]；全P+V在每个同Z位消失。中心harmonic像或0或真实维2，非零时给p²全分裂，和非零Norm中心独立。外/内W张量的真首层I_−=e−2p、I_+=e−2（2I_−>e）由原B^(p−3)D^(p−3)X及B^(p−1)D^(p−5)X在P减T=(0,1)的差检测，系数均−4e。未认定指定A至少一层非零，也不把两层零代全球像零。
+
 - **原Norm平方的四阶平移与同尖圆分比（已证明必要式）**：[R1462](results/R1462-original-quartic-norm-translation-and-same-cusp-cyclotomic-ratio.md)原Norm平方函数的全五阶差零给真实总次数≤4，CM旋转及全部有限赋值锁L_u²[F₂]=48N(u)²[Ψ_p/c_p]。原D盘值遂为N(u)Λ；真倍二除子式保2D首项与γ(0)=[2]−3[t]，原[2]/[π]分布确定Λ=−2H₁。中心全球[F₂(P)]=β₂C_−2，在每个同Z位β₂C_−2=−6nH₁（N(b)=3n）。故QM.3化为3M_(p−3;cj)=(4β₂/3−26/(9δ²))C_−2+8n²[2]。β₂0或β_P非零皆迫C^(3)_−1在全Z分裂；β_P0、β₂非零及各局部全零仍保。
 
 - **同一移位核与原标记对数行单位（已证明）**：[R1461](results/R1461-original-shifted-kernel-and-marked-logarithmic-unit.md)同一偶窗的L_λ左核p_j=(λ−n)_j(λ+j+1)_(n−j)无基点，K_eh=−a₀C把e0准确改Q(−k)=0。P=∏₀ⁿ(X−a−r)，Π=pol∞((X^p−X)/P²)给Q=a(n!)³Π及完整Pearson常数。导真实核并锁J_−(1)的p槽得[t^p](p*J_−+n!H_+H_−)=−a²β²(n!)³/P(−k)²单位，亦为整Cartier对数行。属四源上的差因子确为(sw)^−p w²/(aβs)；这是标记log输入，尚无到ΣT_j²非零的接口。
