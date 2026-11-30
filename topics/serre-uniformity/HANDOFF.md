@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：708764dcb0a8206d5c1ebecd55ce38599b775528**（2026-11-30 19:03:54 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull 5cb1606cee8b00f5ec0d95a461874a86a440fe24 / 2026-11-30 19:04:08 UTC，公开rules-sync run46491127776/job142103687284，源e20f074246b5970a519b091c1ae00219ff92798b；已逐读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
+**公开两README已读提交：36ae2fcee818e6424559f5f2d6170ab61d65c1d9**（2026-11-30 19:17:17 UTC；非快进后真实pull --rebase，已检查两README完整diff为空）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。此前公开run46491127776/job142103687284于19:04:08真pull5cb1606cee8b00f5ec0d95a461874a86a440fe24亦成功。每次pull立即读差异、至少每小时，下一次须在本次真实pull一小时内。
 
-执行环境：17:36 UTC本地终端再次unavailable（exec-server transport closed）；按根8用集成小文本、期望HEAD/非force，拒绝即读新HEAD重基；恢复即CLI。root独占main、代理交blob；PAT仅CLI，数学仅公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
+执行环境：19:09终端恢复但旧clone及临时状态已消失；同路径重新blob:none部分clone、sparse本题/工作流，恢复CLI。root独占main、代理交blob；PAT只CLI临时credential helper、不入文件；拒绝即pull --rebase、查两README再推。数学仅公开Actions，本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-cubic-valuation-radical.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-good-Hecke-unique-line.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -26,15 +26,13 @@ R1529–1558保同Z主元、两实二次射线、真四次Ξ/2p整式、全部�
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
+
 [R1577](results/R1577-original-fourth-order-mother-source-and-three-conjugate-elimination.md)原两自由槽经(θ+1/2)(θ+3/2)D=D(U)+6m₀(θ+a)P+6m₁P保完整偏置。每支真四阶ODE含实际首项补；特征零两支八解惯性独立，固定8×8矩阵除有限坏p外可逆，显式重建唯一F并给三支源相容。原总极阶3g−2使常项/三次项两核准充分；尚未证实际源失配。
 
 [R1575](results/R1575-original-two-cusp-elimination-unique-affine-candidate-and-three-terminating-moments.md)同一母函数在0/∞给l₀=ω/48、l₁=233ω/3072；原两自由列2×2 det为−300·11·7019/(2¹⁷·7²·13)，大p除明示有限例外可解唯一u₁/u₂。完整r₀进入真实偏置；三CM减两尖后为三个明确F_ℓ的终止矩，保i=0,N及SS三极/B1的−1。尚未证某矩非零。
 
-[R1570](results/R1570-original-Miller-three-columns-and-single-Euler-primitive.md)原D(r)有可直接求导的截断整商；全部列精确为6c_(a−i)E_(2a+1−i)，两自由列为E₃/₂/E₁/₂，偏置r₀全保。Gauss相邻式使三CM行只读同E₁/₂及真实P′；K″保非齐次源，物理拉回为−6Ha·du/(2y)。尚未证一般增广det非零。
-
-R1565–69保原三二边母下降、全伴随矩/缺两低槽、真邻居谱及指定三CM行。固定九素四行与母三行均rank2/aug3，run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e；p71须K″，DONE不扩扫。R1564以实际T7差30单位证真inert良ℓ<p的cℓ≠0；R1562完整12尖/两角色、R1561全T3仍保。全矩满秩或逐项unit不代实际偏置非零；全部原式/来源见逐字前态及结果。
-
-R1478/R1500–62的原前缀、整除、P2/∞/wᵖ/Λ≠0、全BP标记、GM/V整图、Miller/O补偿、Bᵖcarry、两周期、Frob根/p共振/D^p=D/S²、十二尖/B0/B1/∞/端点母值及全modp²升均保原文与前态。原S₂≠0且14985S₃=30914S₂仍须与完整P3同排，母非零或有限域平方和不代该门。
+R1565–70保原三二边母下降、全伴随矩/缺两低槽、真实邻居谱，以及D(r)=6Σc_(a−i)r_iE_(2a+1−i)的全部r₀和两自由Euler列。物理Gauss相邻式、K″非齐次源/全P′、B1与母端不能删。九素四行及独立母三行均rank2/aug3，run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e，p71须K″；DONE不扩扫。R1564真inert良ℓ<p有cℓ≠0，但原S₂≠0且14985S₃=30914S₂仍须与P2/P3同排。R1478/R1500–62的前缀、整除、Λ≠0、全BP/GM/V、Miller/O、Bᵖcarry/共振、十二尖及全modp²升均保原文/逐字前态；full矩满秩不代偏置失配。
 
 ### O4：实际两投影、全共链及整格
 
@@ -56,4 +54,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1逐审R1580固定权真实D块全奇Hecke唯一线和12(p+2)整Sturm窗；继续R1577实际源与R1575偏置，新的坏U₂式须先核真实old/mark。global继续R1576后X^p/p实际二p Cartier项及完整reference/FP。O2继续原模九diag与全三类的同Z全球Kummer包；R1578/79仅下界，原Ξ主互反逐位抵消不重报。19:04:08真实部分clone/pull已成功，完整两README差异为空并已读；下一小时之前继续同步，O0–O6全OPEN持续。
+O1沿R1580真实唯一线及R1577三支源继续原R1575唯一偏置；R1583待核整个2-adic系数律，f8旧尖重复，优先新f32实际失配。global继续X^p/p的pure二p Cartier低角与完整reference/FP，不能由lift独立猜共同值0。O2待审R1581真T3/四次导子与R1582全三Miller/projective9包，同三个全局数贯穿全部小q，原Ξ互反逐位抵消不重报。最后实际pull19:17:17，O0–O6全OPEN持续。

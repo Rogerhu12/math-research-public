@@ -446,3 +446,11 @@
 - 公开rules-sync run46491127776/job142103687284成功；源e20f074246b5970a519b091c1ae00219ff92798b，比较基c9d44e2aa2a4a3bbffe421c4d6f088f937c78c67，blob:none部分clone后真实git pull --rebase至5cb1606cee8b00f5ec0d95a461874a86a440fe24，时间19:04:08 UTC，工作树clean。
 - root逐读完整README_DIFF_BEGIN/END为空；根/课题blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；SHA256仍539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444、6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5。
 - 18:59:44重试本地终端仍无可用执行环境；按根8小文本期望HEAD非force，拒绝立即重基。数学仍只公开Actions；本次无数学计算，O0–O6持续。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1580 原全良算子唯一线与有限窗口
+
+- 固定权四h及S={2,3,∞}用Weston、Rouquier、全局Euler给唯一非对角切向；保完整真伪迹、固定det和split迹消去，不向变化权形式套固定有限例外。
+- 原全部D块以SS两角色/非p倍极阶证明切向单射；母级9另用真正好T2与首指数<p。特别纤维Hecke像的完美配对、同级去2/3倍及一次θ给12(p+2)充分窗口。
+- root亲读Weston Th1/5.4、Rouquier5.1、MilneI.5.1并回读R1562整段，保原r₀/P2和有限坏p；此为真线充要刻画，未证实际偏置违反。
+- 19:09终端恢复、旧clone消失，重新blob:none部分clone并恢复CLI；19:11已收70bb2704真pull完成，19:13:03再实际pull至a1dcc8481b8f88faee6b8cd9266beb5782294ef5，从a089f721两README完整diff为空已读。H前态逐字存档；无数学程序，O0–O6全OPEN。
+- 本条CLI同步：首次push非快进后立即pull --rebase至38dd04b56ccb4698e4c0e130b252d99930bf5dbe / 19:16:04 UTC，两README完整diff为空；读过SHA已记H，继续非force推送。 再次非快进已立即rebase至04997fec255f18600fc138d35622b6eef4865885 / 2026-11-30 19:17:06 UTC，两README差异为空，继续推送。 再次非快进已立即rebase至36ae2fcee818e6424559f5f2d6170ab61d65c1d9 / 2026-11-30 19:17:17 UTC，两README差异为空，继续推送。

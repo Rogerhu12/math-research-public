@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全部奇好Hecke唯一真线与有限窗口**：[R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
+
 - **原模九仿射角色与三非整除指数根基**：[R1579](results/R1579-original-marked-mod-nine-character-and-cubic-valuation-radical.md)同一模六标记的模九真差投到W=F₉φ，像W⋊D₄；原Tate非零幂零锁Nw=1。固定四次底的真三/六次Hecke角色在每个3∤vℓZ位恰两驯标签，导子Norm≈R₃²；两类反射的全Euler幂及全部Z坏位给R₃≫p^(256/103−η)。不要求与R₂支持相交，不假设p进非零，仍未排原Z。
 
 - **原标记二次角色与奇指数根基下界**：[R1578](results/R1578-original-marked-quadratic-character-and-odd-valuation-radical-bound.md)原TU.4全排序把两曲线二根导数比真降到C中的δ_jδ_k平方类；S₄四循环迫好q≥9p²，两个固定三次Hecke角色导子Norm≈R₂²。用同Z全部坏位的O(X^(1+ε)logX/p)误差、Dixit与Wu/7⁄64得到R₂=∏奇vℓZ ℓ≫p^(256/103−η)，含全负及全p进零；固定square支已有限。与logZ=O(p)仍相容，未排原完幂。
