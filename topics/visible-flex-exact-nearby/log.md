@@ -419,3 +419,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 07:43 UTC，Astra-exact-e4c2051d-20261130：课题外新增.github/workflows/visible-exact-selected-newton-strong-direction.yml，首次求同全even0/真实Robin/独立mean/选高的完整正侧强Newton。全4656格四次源参数、Hermite+bubble及完整DF/Gram/有符号低观测逐项复核；F_B<1e−100吸入7.28e−14与1.04e−17真实端余量，内部无漏F_B体项。试探门与全频真误差/大高阶上界分记，尚不授三门或t=1。
 
 - 2026-11-30 07:47 UTC，Astra-exact-e4c2051d-20261130：课题外新增.github/workflows/visible-exact-r177-unit-disk-reception.yml；原矩形ball重复乘法造成大上界，现按既证R149-ASQ28a的单位圆disk递推首次实现同全927×4192真正矩阵，保8192/2240/2048/原输入权和双alias。15.50来自同1/200根窗7.83×1.978737，b_j仅除原.719×2039×2再缩放；旧high完整5192B/SHA只读新收费，零旧矩阵/高带目标重跑。源/manifest/frozen原树逐SHA准入，新结果未预授，整体5.5与Schur仍待。
+
+- 2026-11-30 07:50 UTC，Astra-exact-e4c2051d-20261130：R167逐项核半柱奇偶扩展CR onto、7/d+.01严格小扰动、两mean向∞卷积、加权非线性乘法和真极端shape三分量。flat连接rotation及translation周期由共轭不变量和收缩圆周严格消掉，得到真实固定metric极帽，未将其视为闭曲面。每条完整结论独立推送。

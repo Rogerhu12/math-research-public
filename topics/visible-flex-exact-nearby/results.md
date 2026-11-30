@@ -217,3 +217,5 @@
 - [R174：真实正侧分支双向charged通量实收](results/R174-actual-two-sided-charged-flux-on-the-positive-continuation.md)：46371354701/1全4664交段和五窗完整SHA核，实际端/切口raw及局部energy界已证；强A3/cutH1/body三门继续。
 
 - [R175：实际双侧共同列残差与正侧末端收费](results/R175-actual-bilateral-common-column-residuals-and-terminal-positive-charge.md)：原两端science与整log双链完整接收；正侧费用<3.63e−14，负侧旧插值真残差下界与未付矩阵门明确，继续新连续192模试探。
+
+- [R167：算术平极的真实非线性圆盘图](results/R167-arithmetic-flat-pole-exact-nonlinear-disk-chart.md)：完整半无限weighted CR逆保两mean，以analytic IFT给固定metric全频C²嵌入极帽，并由极点真极限消rotation/translation周期。中部与闭合仍待。
