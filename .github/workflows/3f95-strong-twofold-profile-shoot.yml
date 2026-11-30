@@ -55,8 +55,8 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          git -C public fetch --filter=blob:none --depth=1 origin 0ccb7b023e03a7c7b89aeaa28daf8463426bc781
-          git -C public restore --source=0ccb7b023e03a7c7b89aeaa28daf8463426bc781 -- topics/visible-flexible-closed-surface/scripts
+          git -C public fetch --filter=blob:none --depth=1 origin 623a1c07459531d7698a4fea8f2b90c902322cc0
+          git -C public restore --source=623a1c07459531d7698a4fea8f2b90c902322cc0 -- topics/visible-flexible-closed-surface/scripts
           S=public/topics/visible-flexible-closed-surface/scripts
           python -m py_compile "$S/3f95_strong_waist_twofold_outer_shoot.py"
           python -u "$S/3f95_r262_waist_dual_harmonic_shoulder.py" --out "$RUNNER_TEMP/shoulder" --modes 72 --angles 304 --step .00032 --cells 144 --observation 57 99
@@ -67,10 +67,3 @@ jobs:
           set -euo pipefail
           S=public/topics/visible-flexible-closed-surface/scripts
           python -u "$S/3f95_strong_waist_twofold_outer_shoot.py" "$RUNNER_TEMP/physical-outer" --registered-shoulder "$RUNNER_TEMP/shoulder/compensated-m72.npz" --check-modes 20 36 56
-      - name: Search the true angular inlet family and reconstruct shortlisted XYZ fields
-        if: ${{ always() && steps.prepare.outcome == 'success' }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          S=public/topics/visible-flexible-closed-surface/scripts
-          python -u "$S/3f95_strong_waist_twofold_outer_shoot.py" "$RUNNER_TEMP/physical-shooting" --rank-mode 14 --check-modes 20 36 56 --keep 3 --shapes .18,0,0 .23,0,0 .265,.004,0 .27,.006,0 .29,.006,0 .3,.0075,0 .3,.005,0 .3,.009,0 .3,.011,0 .3,.0075,.0003 .3,.0075,-.0003 .3,.0075,.0008 .3,.0075,-.0008 .31,.008,.0003 .32,.010,0
