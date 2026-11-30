@@ -1,0 +1,39 @@
+name: R938 horizontal perimeter for variable angular registration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-r938-horizontal-perimeter-under-variable-angular-registration-20261130.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  perimeter:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Enclose the complete image ring and its chord perimeter
+        run: |
+          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15356607476/zip > retained-original.zip
+          python topics/visible-flex-new-mechanism/scripts/r938_outward_horizontal_circumference_for_arbitrary_new_angular_registrations.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r938-actual-horizontal-circumference-${{ github.run_id }}
+          path: horizontal-ring-comparison.json
+          if-no-files-found: warn
+          retention-days: 30
