@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **实际首次边界／一般2+2完整六原来源已成而总返回超时** — [2026-11-30-two-pair-general-six-first-five-checkpoints-and-timeout-8542.md](notes/2026-11-30-two-pair-general-six-first-five-checkpoints-and-timeout-8542.md)：run46335029892/job141573273319，120.073913966s/−14/RSS243416，stdout14618B/SHA2ae0e30c。全真G/P/N/四mean、六来源及15原DAG、6普通分子桥/21旧单位LCM已返；仅FA0通用前缀(s18,Dnum35/Dden26)返回。全六普通返=0，无pureD或终gcd/空性；全部未返尾冻结，不通过改算法资源补跑。
+
 - **完整排空／unit211精确四重ruling整层与普通五系数合成** — [R150-appendix-unit211-one-four-entire-exact-quadruple-ruling-fixed-K-original-exclusion.md](results/R150-appendix-unit211-one-four-entire-exact-quadruple-ruling-fixed-K-original-exclusion.md)：唯一K16 run46333349827/job141567977009，3.220544996s/0/RSS38200，全部32乘法列先成、rank16，普通Ξ/h/h′/D证书实际等于1。原K逆与全100 Cramer身份给各g_j^6∈I；真实活动四次primitive、(Ση_jg_j)^26普通合成返1，nil全保。e3既闭，e1/e2/Q(E)≠0保，非跨层拆分；本登记0新数学执行。
 
 - **全新首次预登记／唯一2+2一般图全部六原来源及普通纯D覆盖** — [2026-11-30-unit-four-unique-two-pair-general-six-original-pure-D-cover-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-general-six-original-pure-D-cover-first-8542-input.md)：sourceeeec94/35389B/SHAb9a3273a，inputb57f20/14472B/SHAff80d1c4，AST261且数学0。固定ε+真4权、全G/P/N和15原DAG，全部六值先成；真实n_i逆/Λ两桥与所有旧单位来源保。固定QQ(D)[s]全六Bézout后清实际D分母、全six common、actualden普通返，止于必要纯D或整未付gcd。120s/1GiB/135，不预报空性、无因子/域尾。

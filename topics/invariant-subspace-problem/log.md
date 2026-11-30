@@ -407,3 +407,9 @@
 - 固定真实K给4×5 M、五个c_j和100个Cramer行；D=4I³−J²真二次判别式来源。普通Ξ/h/h′/D证书与g_j^6D(c)−c_j^6Δ(g)全普通DAG将全部五个g_j^6送回同一原理想，不选择余子式或系数为单位。
 - 真实g=a_A²a_Ba_C primitive，五系数生成1，固定26次multinomial普通合成给原1。继3891 nil抬升和全部∞图，整个精确e4排空；只此接触层，不越过e1/e2/Q(E)≠0或跨层非平坦厚度。
 - 纯正文2b2b3ed6/18527B/SHAea023c6e；小元数据9bd8afde/8566B/SHA5309720f。新数学0次，3897全六源首试已实际结束，接读原日志和其余原图。
+
+2026-11-30 09:40 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3897唯一run46335029892/job141573273319实际120.073913966s/−14/RSS243416、外135未触发、stderr0；stdout14618B/SHA2ae0e30c，5条metadata逐条已收；workflow成功不等于数学成功。
+- 1.1085s真4权/16基乘法/四mean/完整P/N成；3.254s六来源先齐、15原标签/J0定义/实际ni逆与Λ两桥成；3.579s 21旧support LCM、六普通分子桥及全部度/SHA已返，未倒未知norm/F。
+- 唯一通用前缀index0/FA0于3.62735s返回，s18/D分子35分母26；后FA1及全six ordinary/pureD/终gcd均未返，末ordinarySixSourceReturns=0；全尾冻结，不改资源算法补跑。
+- 执行前01:27:59实际pull读f7102cd08b1a585ad8bd22abb3dfa34dc0466624，两README同blob已读。3830同块Ui差仅U0不泛用；另继续真零节点PN覆盖、一般n及unit211余接触，新数学0。

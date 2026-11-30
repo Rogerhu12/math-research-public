@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** b06683bacaca01437e99a0f8466339d10350ca7f（2026-11-30T01:37:00.592084+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** fa5c075ca4d5d7ed3f859a5faeb5a768f7645ebc（2026-11-30T01:40:28.105771+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-30 01:17:46 UTC真实部分pull，根规则未变、状态相符；私库来源不入公库。
 - **执行环境：** 01:16 UTC终端恢复并真实部分重克隆/pull；逐条本地原生push，拒推立即rebase再推，已成数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-entire-quadruple-ruling-3898-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-general-six-first-actual-3899-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5余211/1⁴；一般n模型/n0与D³4/块共轭保索引。[unit211整个精确e4已闭](results/R150-appendix-unit211-one-four-entire-exact-quadruple-ruling-fixed-K-original-exclusion.md)：K16唯一实测全32列/两普通1，五系数幂与26次普通合成，nil全保；e1/e2及Q(E)≠0续。2+2六源FIRST已执行，原日志待登记；一般n余式续。
+- 外均值5余211/1⁴；n0/D³4与unit211精确e4整层已闭。[2+2六源实际超时](notes/2026-11-30-two-pair-general-six-first-five-checkpoints-and-timeout-8542.md)：120.0739s/−14/RSS243416，六源/原桥已成，仅FA0通用前缀；无全六普通返/pureD，尾冻结。续保零差的原PN两图、一般n余式与e1/e2/Q(E)≠0。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

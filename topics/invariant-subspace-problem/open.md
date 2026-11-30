@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-quadruple-ruling-3898-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-general-six-first-actual-3899-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；一般n原模型/已闭n0与D³4/块共轭保索引。[unit211精确四重ruling整层闭](results/R150-appendix-unit211-one-four-entire-exact-quadruple-ruling-fixed-K-original-exclusion.md)：唯一K16实测全32列及普通1=AΞΞ+Ahh+Ah′h′+ADD，真K/M/Cramer五图将每g_j^6返原理想；primitive g与26次普通合成返1，全部nil保。e1/e2/Q(E)≠0及跨层非平坦厚度不外推。2+2全六源首次run46335029892完成，待原数学日志登记；一般n/u0余式续。
+1. rankH4余211/1⁴；n0/D³4与unit211精确e4整层闭保索引。[一般2+2六源首次实际](notes/2026-11-30-two-pair-general-six-first-five-checkpoints-and-timeout-8542.md)：120.073913966s/−14/RSS243416；全部真G/P/N/四mean、六来源/15原DAG与Λ桥在3.254s成，六普通分子桥/old-support在3.579s成。仅FA0通用前缀3.627s返回；FA1后尾、全六普通返、pureD及终gcd无返回全部冻结。续不同原输入：保ξ/υ零差的零节点PN两图、一般n/u0原兼容、unit211 e1/e2/Q(E)≠0；3830同块Ui差仅U0，禁泛用。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
