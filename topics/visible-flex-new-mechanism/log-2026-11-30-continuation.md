@@ -281,3 +281,34 @@ The [weak Codazzi bound](../results/R935-a-weak-Codazzi-reach-bound-out-of-a-cyl
 
 
 完整定理d0021c7bd530c73b209fdeff0ed0d73e8da2a33a已读，并实际读R875质量坐标38e8b715e449786061f62124781b67b70150f5fc依赖。实际首胞应用的分数核增加exclusive_science_ns计时，源blob 6c9c35db5c185b609002897634bec9f0f4e10af3；尚未返回，未宣称具体常数全过。新中央真材料继续准备。
+
+## 2026-11-30｜R940 完整双硬口误差下界与真实最后返回
+
+# Last fixed-target support fit before the hard-port obstruction
+
+[Run 46400027508, job 141783775534](https://github.com/Rogerhu12/math-research-public/actions/runs/46400027508/job/141783775534) continued the actual R940 parent shape and map. It accepted the full positive meridian clock and two physical support updates, with ridge 0.3 at scale 1/16 and ridge 0.08 at scale 1/64. The lineage totals three physical updates and two registrations. All three marked grids participated in the physical model.
+
+| Angular samples | Starting maximum relative error | Final maximum relative error |
+| --- | ---: | ---: |
+| 32 | 1.354368 | 0.982445 |
+| 48 | 1.427802 | 0.983164 |
+| 73 | 1.518228 | 0.981818 |
+
+On the 48-angle grid the worst marked site was $(t,\phi)=(0.8533333333,3.1664635954)$ with generalized eigenvalues $0.0168362287$ and $0.9376920957$. All three support inequalities and the inherited all-time reach, fixed-grip and displacement bounds passed. The fixed metric failed. The western path and eastern hard-port distance give a positive error floor even under unrestricted registration of that two-port annulus.
+
+The job recorded 159,251,810,156 exclusive scientific nanoseconds. Artifact 15369009092 has 27,578 bytes and SHA-256 `a60bc225a99b40ef7f73cffeb679b493dc0b5ec86d33e4ee97a7fc0ef1f0ccb8`.
+
+
+# Last two historical R937 returns under the original rolling-radius test
+
+| Actual job | New spatial steps | New material registrations | Final errors on the five material grids |
+| --- | ---: | ---: | --- |
+| [Main 44, job 141748895378](https://github.com/Rogerhu12/math-research-public/actions/runs/46389737616/job/141748895378) | 0 | 0 | .628346, .629456, .629227, .633391, .633493 |
+| [Independent 43, job 141749771926](https://github.com/Rogerhu12/math-research-public/actions/runs/46389997958/job/141749771926) | 0 | 2 | .622117, .623097, .622601, .625638, .625910 |
+
+Both jobs finished successfully. The main job retained its original map. Each accepted map on the independent branch used inverse scale .07, bending weight .00003, and degree 6. The two physical shapes remain distinct. The fixed R926 cap inherited by both violates the revised reach requirement of one tenth of the diameter. These records close the two old-fixture runs.
+
+The main archive is 15363713009, 17,083 bytes, SHA-256 `02982fd9e444721527146326a7f97a3f057dcfed012484bb1f3c9e2a84fbfd43`. The independent archive is 15368591339, 88,555 bytes, SHA-256 `49bc6abf891b775558d2b59c339131da8d27ffdf781b3d3bf30fd7b9be008fd9`.
+
+
+完整障碍 b616701098dac43a5ff4b9ce2c3528eaa2d7f385 已读；固定原gη>1/5、任意圈不变gη>.13只对所述嵌套support/原ambient预算和双硬口类。继续独立R940B，上单固定盘与下倾盲帽；根手推发现保原新下帽位姿仍有>7.69对<7.09端距离矛盾，已交子代理纳入实际位姿自由或明确新材料，不把该原seed当接近等距。

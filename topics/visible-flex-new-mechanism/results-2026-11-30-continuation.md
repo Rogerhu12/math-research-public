@@ -218,3 +218,5 @@
 - [R938 半径1/2硬盘、新宽静体与两类内球预算](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)：全硬互补球/内球直径与完整种子嵌入及D<4，固定新15/4材料；整袖等距、reach和宏动继续实际求解。
 
 - [R935 由原柱腰出发的弱Codazzi reach约束](results/R935-a-weak-Codazzi-reach-bound-out-of-a-cylindrical-waist.md)：仅C²连续II下的质量坐标/线性特征比较及逐纬主曲率下界；具体65f8材料应用由公开分数核实际检查。
+
+- [R940 西路径与东硬端距](results/R940-the-western-shortcut-and-the-opposite-hard-port-distance.md)：完整嵌套support类在任意保边登记下原gη>1/5，任意圈不变gη>.13；原全时reach正证明不变。
