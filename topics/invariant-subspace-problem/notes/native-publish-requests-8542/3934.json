@@ -1,0 +1,31 @@
+{
+  "number": 3934,
+  "message": "ISP 3934: exclude complete four plus one p zero by six original sources and an explicit unit identity",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-rank-five-four-plus-one-p-zero-3934-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-rank-five-four-plus-one-p-zero-3934-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；单五重/uα0/uβ0及3929两零差面闭。[3934整4+1 p0闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)：P0付A、三原jet精确恢复Δr/Δt/Δv，N0/E0给10Ax原单位，六原源ordinary1；合3931付p/q。一般4+1三参续；u0 h0全12新源、e2完整mean/ξ0缺图双曲线续，冻尾保索引。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5六余分拆保；[3934全单位4+1整p0闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)P0/P1/P2/P3/N0/E0六真源给显示10Ax单位，所有f误差/三角幂差及A条件逆有限清回；合3931整q0后p/q均可用。一般4+1余完整原式及其余五分拆续，未称整层空。"
+    ]
+  ],
+  "indexEntry": "- **纯证明／rankH5全单位4+1整个p0排除与p全图单位** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)：root新推、代理独核真jet/N0/E0/F比例。A=x²−b/2以AA†=1+f/[2x²(2x−1)]原付；三个真实jet完整f/Δr²/ΔrΔt/Δr³差项恢复r/t/v。真N0/u²=A R+fδ/2、E0/u²=4AZ+f+4xR/u；实际QC−(x/2+1+b)=−5x/2+f/(2A)给10Ax=3f−E0/u²+(4x/u−8A/(κq))R+4AκΔv/q，回六原式ordinary1。A有限负幂以明确逆误差清回，p0厚度全保。d54a2463，0程序；合q0只付p/q，整4+1仍开。",
+  "logLines": [
+    "3934 root在真4+1 p0面新纯推，代理由完整P/N/mean独立纸核通过；只用3931全局q及3926 u/x/2x−1，a/b一般保，没有原位置选根或rankH4单位借用。",
+    "P0的f=2P0/u³支付A=x²−b/2；完整m=xξ+e三次展开明确P1/P2/P3的全部f项及Δr²、ΔrΔt、Δr³项，三个同单位头返回Δr/Δt/Δv，不做radical删除。",
+    "原N0完整含fδ/2，E0是实际mean常数系数；两个原恒等及QC短式给10Ax=3f−E0/u²+(4x/u−8A/(κq))R+4AκΔv/q，所有右项回P0..P3/N0/E0六源；A逆用显示AA†原误差有限清回。",
+    "完整纯稿d54a2463已create/fetch相符，0数学程序；整p0关闭、合3931付p/q，仍不称一般4+1空。下一按一般x/z/w完整原源恢复，h0新源/ξ0缺图两曲线/e2全mean继续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md",
+      "blob": "d54a2463d86f0d5f70fb55c408776b718b6c73cd"
+    }
+  ]
+}
