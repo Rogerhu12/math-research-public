@@ -44,7 +44,7 @@ run46512279736/job142178476605@132e86e5首次真实24/9/3→48/13/5，5472→233
 
 ## 4. 规则同步与宿主
 
-最新规则核对：2026-11-30 22:30 UTC，公开runner实际公pull/rebase 538020ec0a29284e6b369d906eb6feb7e46c29f6；私成功pull 94db3fd81c38c006adc94bcceca0a048e68042de。三README blob无差异；run46527284071，私仓输出已捕获。
+最新规则核对：2026-11-30 22:30 UTC，公开runner实际公pull/rebase b27a50272b9c7d7d73b6b27f32beef060aaf1d84；私成功pull ccefdbacbcfa33ef20329359ca467129b37d33b2。三README blob无差异；run46527284071，私仓输出已捕获。
 
 同轮strong实际读规22:21:10 UTC：公950f08789d1ba35c313bab2f79e815f4e4713745、私3c46cfba9a1f1eabd7d62602415703600d49cdd8，三blob同；原科学运行的freeze不冒当前main。
 
