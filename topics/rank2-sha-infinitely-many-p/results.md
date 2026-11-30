@@ -65,3 +65,5 @@
 已证明：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。 [完整证明](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)。
 
 已证明：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。 [完整证明](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)。
+
+已证明：两组原 $32p^3$ 水平旗的端元在同一阶 $p^3$ 循环群上交换，由此给出良 Hecke 短范围内全部有限水平交数为零的界。 [完整证明](results/R1082-short-hecke-separation-of-the-two-horizontal-cm-packets.md)。

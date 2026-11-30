@@ -13,12 +13,12 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:15:07 UTC，main 30cee1a5626047ca10c686c949705aa684ddb09d。
-私库：2026-11-30 23:15:07 UTC，main 702fbb8eb6d746cb50f4977e06a5305e4af0e213。
+公开：2026-11-30 23:22:25 UTC，main 54c9a72678345e6499e594f2e0c10047eb2f5f3a。
+私库：2026-11-30 23:22:30 UTC，main b7c8850ae6eae1025764681647d31c3ea16738cf。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
-本地/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}均为blob:none/单main/depth1024/cone+sparse-index。2026-11-30 22:00 UTC再次观测本地执行端离线，原73153重推已由API核实成功提交593fb048132b7a382e7ddebcca38d2db670c1e72。只读API不称pull。根8故障期用小文本建立本课题Actions终端发表入口，随后每个结论由CI真实两库pull、README比较、commit/push；分别记实际作用域，不冒称本地工作树同步。恢复后补本地pull。根工具稿在scratch，代理新稿另有不可变小文本blob。
+本地/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}为blob:none/单main/depth1024/cone+sparse-index。22:00 UTC起执行端离线时，根8的小文本入口经Actions真实两库pull/rebase/commit/push，非API读冒称pull；上述scope和每条回执保log及归档。本地现已恢复，两库已补真pull并核四README、QUEUE。后续恢复本地原生CLI逐条发表；故障期不可变blob稿与CI提交均已核，不重发表。
 
 ## E137：完整周期门仍未付
 
@@ -65,3 +65,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [cyclic-signed-smith](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。
 
 [negative-elementary-old](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。
+
+[geometry-short-hecke-cm-separation](results/R1082-short-hecke-separation-of-the-two-horizontal-cm-packets.md)：两完整水平CM包经真T_n的有限碰撞强制qp³整除正数26852n²−t²；保全部长Hecke及垂直、无穷项。

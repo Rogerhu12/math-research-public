@@ -1,0 +1,34 @@
+# Separation of the two horizontal CM packets under short Hecke correspondences
+
+**已证明。** 在原始 $X_0(32p^3)$ 上，原 $-7$ 与 $-959$ 两个完整水平 CM 包经良 Hecke $T_n$ 后的有限水平约化若相交，则 $p^3\le 26852 n^2$。在两 CM 域均分裂的坏素数 $2,p$，两包在 $j$ 线上即不相交。在其余潜在碰撞素数 $q$，还有 $q p^3\le 26852 n^2$。每一条原 $32$ 标记、两种复共轭方向与完整理想类均计入这个界。它控制短路径的实际交数，未控制完整 Hecke 投影后的长路径、垂直分量或原 $H'(0)$。
+
+Keep the two actual maximal-order Heegner divisors of [the three-edge Jacobian](R1082-the-divided-weight-four-graph-on-the-three-edge-jacobian.md) and the genus, sign and period conventions of [the integral Heegner ratio](R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md). The groups have full $\Gamma_0(32p^3)$ level. The prime $p$ splits in both $K=\mathbf Q(\sqrt{-7})$ and $D=\mathbf Q(\sqrt{-959})$. Call the full geometric supports $\mathcal P_K,\mathcal P_D$, including the sign conjugates. Their $p$-part is a cyclic subgroup of order $p^3$ consisting of three consecutive horizontal edges for the relevant full CM order. In particular the single subgroup of order $p^3$ is preserved by this order. Fix $n\ge1$ with $(n,32p)=1$ and use the actual scalar good Hecke correspondence $T_n$, on either packet. Each of its geometric branches in characteristic zero is a degree-$n$ isogeny whose quotient transports both original level subgroups by direct image. This description includes all the subgroups in the standard $T_n$ convention, including imprimitive isogenies for nonsquarefree $n$. Passing to a subsum defined by the cyclic correspondence gives the same bound.
+
+Suppose that at a finite prime $q$ one of these branches and the other packet have the same geometric specialization on a proper integral model carrying the original modular map. Geometric points in question have potentially good reduction. One can use a common finite extension on which their elliptic curves have good reduction, their isogenies extend, and their CM endomorphisms are defined. Indeed CM $j$-invariants are integral, potential good reduction is characterized by integral $j$, and isogenies extend on the resulting abelian schemes. Any asserted coincidence already implies equality on the $j$-line. In characteristic $q$ the reduction of a CM elliptic curve at a place over a split prime of its CM field is ordinary, and at a nonsplit prime it is supersingular (Deuring's reduction theorem). The ordinary case cannot give a coincidence: ordinary geometric endomorphism algebras are imaginary quadratic fields, and passing through an isogeny does not change them. Two distinct imaginary quadratic fields $K,D$ could not act on the same ordinary elliptic curve. In particular $q=2$ and $q=p$ are excluded because both split in both fields. This part continues to apply on resolutions or after a finite extension of the base, by the common $j$-map. The CM supports also have no horizontal cusps in their closures.
+
+Now $q\nmid32p$. The actual finite prime-to-$q$ level groups specialize, and geometric equality on the modular curve gives an isomorphism preserving the cyclic level subgroup. It suffices to treat $T_n$ on $\mathcal P_K$; the dual argument treats $T_n$ on $\mathcal P_D$. On the reduced elliptic curve $A$ of the original $K$-packet let $a$ be the transported $\sqrt{-7}$. Write $\phi:A\to A'$ for the specialization of the actual degree-$n$ Hecke branch followed by the marked isomorphism onto the reduced $D$-point. It need not be separable when $q\mid n$, but it still has degree $n$ and $\phi^\vee\phi=[n]$. Let $b$ act on $A'$ by its marked $\sqrt{-959}$, and put $b'=\phi^\vee b\phi$. Then
+$$
+ a^2=-7,\qquad (b')^2=-959 n^2,\qquad
+   \operatorname{Trd}(a)=\operatorname{Trd}(b')=0 .
+$$
+The cyclic subgroup $C\subset A[p^3]$ specializes with its full order. The maps $a$ and $b'$ each preserve $C$: $\phi$ carries $C$ isomorphically onto the other level subgroup, $b$ preserves that subgroup, and $\phi^\vee$ carries it back since $(n,p)=1$. Their commutator $w=ab'-b'a$ kills $C$, because $\operatorname{End}(C)=\mathbf Z/p^3$ is commutative. In the supersingular quaternion algebra the centralizer of a noncentral element is its quadratic field. The fields $\mathbf Q(a)\simeq K$ and $\mathbf Q(b')\simeq D$ are distinct, so $w\ne0$. It is a genuine endomorphism, and factoring through $A/C$ gives
+$$
+             p^3\mid \deg(w)=\operatorname{Nrd}(w).
+$$
+This factor is $p^3$ even for a single oriented path: it uses the entire stable cyclic subgroup, not merely its first line. Root choices, reversal and class permutations do not alter the divisibility.
+
+For completeness set $t=\operatorname{Trd}(ab')\in\mathbf Z$. Since $ab'+b'a=t$ and $\operatorname{Nrd}(ab')=7\cdot959 n^2$, the quadratic polynomial of $ab'$ yields
+$$
+           0<\operatorname{Nrd}(w)=4\cdot7\cdot959 n^2-t^2
+                         \le 26852 n^2.                 \tag{1}
+$$
+There is also a factor $q$. The supersingular endomorphism order at $q$ is contained in the maximal order in the quaternion division algebra over $\mathbf Q_q$. Modulo its unique maximal ideal the latter has the commutative residue field $\mathbf F_{q^2}$. Thus $w$ belongs to that maximal ideal. The reduced norm of this ideal is divisible by $q$. Since $q\ne p$,
+$$
+       q p^3\mid 26852 n^2-t^2,\qquad
+       n\ge\frac{p^{3/2}\sqrt q}{\sqrt{26852}}.        \tag{2}
+$$
+Equivalently, the possible norm in (2) is the negative of the norm of $t+14n\sqrt{137}$ from the fixed real quadratic field. This is a necessary condition on every individual genuine Hecke path and finite place before the Picard and genus summations. In particular if $n<p^{3/2}/\sqrt{26852}$ all finite local horizontal intersection multiplicities of these two complete packets vanish, and the same holds for any signed sums with those supports. If good Hecke operators $T_{n_1},T_{n_2}$ are applied to both supports, composition with the dual of the second branch gives the identical conclusion with $n=n_1 n_2$.
+
+The result concerns horizontal supports. Computing a height of their classes still requires the metric or Green function at the infinite places, the appropriate vertical corrections, and the action of the full specified Hecke projector. In particular a good Hecke polynomial used to isolate the original system may include indices outside (2)'s short range. No removal of those terms and no assertion on the first nonzero coefficient of the original genus point follows from (1).
+
+For the modular interpretation and CM reduction statements see Gross–Zagier, *Heegner points and derivatives of $L$-series*, I §§1–2 and III §§1–2, [original paper](https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1007/BF01388809/fulltext.pdf).
