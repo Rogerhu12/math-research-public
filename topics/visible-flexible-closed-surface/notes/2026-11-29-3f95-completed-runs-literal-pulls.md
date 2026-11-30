@@ -371,3 +371,15 @@ Root read the actual partial-clone/literal-pull commands, public README diff che
 | 46362992444 / 141662160488 | 05:57:39 / 9191313341b4d3fdcddef1ca5175c2261c3a7ffb | 05:58:30 / 29486dfdb7f2247d052605f79272a40cd627ab43 |
 
 Root separately read this topic's QUEUE entry at both exact private HEADs; it remains in progress under the current session. The earlier QUEUE blob was d324b893fc70c6936316ca49fb86466113ca1a40; the later is 95e01020221a67599ce9f4cc46b38d1e1f8c2b4c, with this topic entry unchanged. Other QUEUE entries were not overwritten. The 7446 main physical search and independent Gram computation completed; its separate mesh step failed on a missing receipt-binding field. Both new light fixtures completed successfully, without a real h12 receiver solve. Latest fully read actual dual pulls: **05:57:39/05:58:30 UTC**. Next dual literal-pull deadline: **06:57 UTC**.
+
+## 2026-11-30 — 6514, nonzero-anchor successor and multisite polar fixture
+
+Root read the original partial-clone/literal-pull commands and rule gates in all three completed logs. Public root/topic/private root README blobs remain respectively 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615 / 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a; no rule diff was present.
+
+| Actual run / job | Public literal pull UTC / HEAD | Private literal pull UTC / HEAD |
+|---|---|---|
+| 46362568788 / 141660814624 | 05:53:33 / a585407d34744ffad8770f33ccb3680f92af1634 | 05:54:12 / 054d0bfdb240fa8ce0066c8622e2e5aa2cea3555 |
+| 46364220906 / 141666043939 | 06:08:27 / 5853f84d81a3f7ce09e907cae84de22adcb7716d | 06:09:04 / 3d9564c02c3bae768fc880c748129cdd50ea8035 |
+| 46365613602 / 141670500897 | 06:20:46 / e7e2f7934b96f869cc47fa309ad0fe77d7a139dd | 06:21:36 / 12b4fbaf82dc6d1b2c0f389a47987f5784b5d1bc |
+
+Root separately fetched QUEUE at all three exact private HEADs. This topic remains in progress under Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29; QUEUE blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c. Other entries were not overwritten. The 6514 complete proof and polar fixture succeeded. The nonzero-anchor run completed its whole Gram bound but ended with three explicitly unpaid curvature cells; it is not yet a complete-geometric successor. Latest fully read actual dual pulls: **06:20:46/06:21:36 UTC**. Next dual literal-pull deadline: **07:20 UTC**.
