@@ -28,6 +28,8 @@ def main():
     ap.add_argument("--levels",type=int,default=2)
     ap.add_argument("--steps",type=int,default=12)
     ap.add_argument("--sites",type=int,default=112)
+    ap.add_argument("--marked-energies",action="store_true")
+    ap.add_argument("--expected-origin",nargs=3,metavar=("TARGET","FIELD","COEFFICIENT"))
     ap.add_argument("--allow-new-ancestry",action="store_true")
     o=ap.parse_args()
     if not 1<=o.levels<=4:ap.error("Request one to four real successive positions")
@@ -60,10 +62,11 @@ def main():
     if not r["final_integrals"]["strict_with_floor"] or r["final_integrals"]["checked_position_coefficient"]!=r["coefficient"]:
         raise ValueError("Initial physical integral audit differs")
     origin=(target,fields[-1],r["coefficient"])
-    if origin!=HISTORICAL and not o.allow_new_ancestry:raise ValueError(("Different actual terminal position",origin))
+    expected=tuple(o.expected_origin) if o.expected_origin else HISTORICAL
+    if origin!=expected and not o.allow_new_ancestry:raise ValueError(("Different actual terminal position",origin,expected))
     o.out.mkdir(parents=True,exist_ok=False)
     emit("actual_peak_stress_start",target=target,field=fields[-1],coefficient=r["coefficient"],
-         previous_receipt=sha(start),matches_46324920130=origin==HISTORICAL,integrals=r["final_integrals"]["selected"])
+         previous_receipt=sha(start),matches_46324920130=origin==HISTORICAL,matches_expected=origin==expected,expected=expected,integrals=r["final_integrals"]["selected"])
     args=["--archive",base,"--manifest",o.manifest,"--data",o.data]
     def run(name,*words):
         cmd=[sys.executable,"-u",str(HERE/("3f95_short_toroidal_"+name+".py")),*map(str,words)]
@@ -74,12 +77,13 @@ def main():
         root=o.out/("level-%d"%num);root.mkdir()
         prior=root/"ancestry.json";prior.write_text(json.dumps(chain)+"\n")
         mix=root/"search";audit=root/"audit"
-        run("peak_stress",*args,"--chain",prior,"--out",mix,"--steps",o.steps,"--sites",o.sites)
+        run("marked_peak_solve" if o.marked_energies else "peak_stress",*args,"--chain",prior,"--out",mix,"--steps",o.steps,"--sites",o.sites)
         if not (mix/"accepted.npz").is_file():
             emit("no_sampled_peak_stress_successor",level=num,target=target,field=fields[-1],search=sha(mix/"result.json"))
             break
         run("chart_clock_continue","six",prior,"chain",*args,"--out",audit,
-            "--position",mix/"accepted.npz","--searched",mix/"result.json")
+            "--position",mix/"accepted.npz","--searched",mix/"result.json",
+            *(["--signed-energy-audit",mix/"marked-factors.json"] if o.marked_energies else []))
         r=read(audit/"result.json");pos=audit/"selected.npz"
         if r["target"]!=target or r["parent"]!=fields[-1] or r["field"]!=sha(pos):
             raise ValueError("Final selected physical position changed")
@@ -92,10 +96,16 @@ def main():
         row=dict(level=num,parent=r["parent"],field=r["field"],coefficient=r["coefficient"],target=target,
                  factor=r["factor"],peaks=[z["gram"] for z in r["after"]],sampled_K=max(z["K"] for z in r["after"]),
                  sampled_W=min(z["W"] for z in r["after"]),integrals=v["selected"],receipt=sha(audit/"result.json"))
+        if o.marked_energies:
+            marked=r["final_marked_energies"]
+            if not marked["passed"] or marked["checked_position_coefficient"]!=r["coefficient"]:
+                raise ArithmeticError("The final true two-rim energy gate did not select this coefficient")
+            row["marked_energies"]=marked
         fields.append(r["field"]);chain.append([str((audit/"result.json").resolve()),str(pos.resolve())])
         accepted.append(row);emit("selected_true_peak_stress_successor",**row)
     report=dict(target=target,reference=reference,fields=fields,ancestors=chain,starting=list(origin),
-                source=sha(Path(__file__)),matches_46324920130=origin==HISTORICAL,accepted=accepted)
+                source=sha(Path(__file__)),matches_46324920130=origin==HISTORICAL,expected=list(expected),matches_expected=origin==expected,
+                marked_energies=o.marked_energies,accepted=accepted)
     out=o.out/"complete-stress-continuation.json";out.write_text(json.dumps(report,separators=(",",":"))+"\n")
     emit("complete_actual_position_for_composite",target=target,last=fields[-1],accepted=len(accepted),receipt=sha(out),
          interval_consumer_stress_work=str(o.out.resolve()))
