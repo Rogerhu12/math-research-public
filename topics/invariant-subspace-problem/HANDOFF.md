@@ -7,7 +7,7 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 7375949a2dc1f60960e10f276d6d3866579a9a11（2026-11-30T00:41:25.308699+00:00，本地终端真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** d48fa3f779cefedeaf3b44d529603595e03abfb4（2026-11-30T00:43:17.019828+00:00，本地终端真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-30 00:17:15 UTC真实部分pull，根规则未变、状态相符；私库来源不入公库。
 - **执行环境：** 00:17 UTC终端恢复并真实部分重克隆/pull；逐条本地git push，拒推立即pull --rebase再推，已成数学不重跑。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。

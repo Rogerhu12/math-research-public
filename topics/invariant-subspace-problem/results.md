@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **已闭κ支的历史纯来源补充／theta0真Nw二次与j=−2整子面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-theta-zero-original-node-quadratic-and-minus-two-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-theta-zero-original-node-quadratic-and-minus-two-face-exclusion.md)：冻结23ff7e43/12722B/SHA3f3913c6，0数学；完整四点N短式、Nw/T/Q全普通误差，θ0整QQ二次给qN及真实因子单位，j−2两真mean四次组合为5阶整数adj、det mod7=2普通返1。完成于3887整κ关闭前，现仅保存来源，不重开θ任务或改C65源。
+
 - **原理想等价／唯一2+2六同点标量与完整共同立方尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-six-original-node-scalars-and-cubic-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-six-original-node-scalars-and-cubic-scale-recovery.md)：41ed0fed/11620B/SHA3ac8ee6f，0数学。真TN*M2+τR²S与TN*M3+τR²VS−Λ³Etr/4普通零；六值+M³+TN/2及四线性u恢复与完整节点/定义/矩/Nw子系统双向等价。全部原差幂误差、M三根、真实权交换保；纯(D,s)基上的12元环境不冒称临界长度/空性，完整物理附加仍保。
 
 - **完整参数覆盖／唯一2+2原conic的两图与有理恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-original-conic-two-chart-rational-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-original-conic-two-chart-rational-model.md)：冻结纯稿fa1c7e35/8219B/SHA1cebde75，0数学。v±差4/D普通覆盖、Q=vE全误差、sunit；F0完整double及σ单位换元；F补图精确(D,s)恢复与全重叠Möbius。刊入时仅加历史状态说明：3885已实际全闭F0，因此两图覆盖当前剩余原图。未知原单位实际像/全物理方程保持。
