@@ -92,12 +92,15 @@ class Box:
         return Box(down(np.maximum(np.maximum(self.l,-self.h),0.)**2),up(np.maximum(abs(self.l),abs(self.h))**2))
 def box(x):return x if isinstance(x,Box) else Box(x)
 
-def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--field',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
-    args=p.parse_args()
-    with np.load(args.field) as z:
-        b=z['b'];H=z['H'];assert z['metric'].item()==METRIC and z['scale'].item()==1.;cut=z['cut'].item()
-    cfg=hashlib.sha256(args.field.read_bytes()).hexdigest();M=len(H)-1;n=b.shape[1];assert b.shape==(M+1,n)
+def certificate(field,out,*,radius=R,slope=W,metric_sha=METRIC,expected_field=None):
+    R,W=radius,slope
+    cfg=hashlib.sha256(field.read_bytes()).hexdigest()
+    if expected_field is not None and cfg!=expected_field:raise ValueError('Different supplied physical disk field')
+    with np.load(field) as z:
+        b=z['b'];H=z['H'];assert z['metric'].item()==metric_sha
+        if expected_field is None:assert z['scale'].item()==1. and 'cut' in z
+        cut=z['cut'].item() if 'cut' in z else None
+    M=len(H)-1;n=b.shape[1];assert b.shape==(M+1,n) and np.isfinite(b).all() and np.isfinite(H).all()
     coef,err=plane(b,H);raddeg=coef.shape[-1]-1;ms=2*np.arange(M+1);N=2048
     c0,s0=trig(N);i=np.arange(N//2+1);j=np.arange(N//4+1);rad=c0[np.outer(i,np.arange(raddeg+1))%N]
     cc=c0[np.outer(ms,j)%N];ss=s0[np.outer(ms,j)%N];margins=[]
@@ -141,11 +144,26 @@ def main():
     Kformal=float(up(up(max(an['absolute'],cn['absolute'])+bn['absolute'])/down(math.sqrt(D))))
     Kh=float(up(fbound['absolute']/down(D*D)));error=float(up(up(Ep*up(R*R))*Kh/6))
     metric=float(up(3*error+up(error*error)))
-    result=dict(field_sha256=cfg,source_cut_sha256=cut,metric_sha256=METRIC,mode_count=M,radial_count=n,
+    result=dict(field_sha256=cfg,source_cut_sha256=cut,metric_sha256=metric_sha,mode_count=M,radial_count=n,
         grid_size=N,precision_binary_bits=BITS,field_rounding_slacks=margins,continuous_darboux_abs=fbound['absolute'],
         F_numerator=fbound,ED_minus1=ddelta,minimum_D=D,minimum_A=A,A_shift=apos,formal_principal_curvature_ceiling=Kformal,
         horizontal_gauss_curvature_abs=Kh,normalized_angular_development_error=error,
         continuous_developed_metric_operator_error=metric,
         scope='Finite smooth polar height polynomial and its continuous Cartesian radial development. Actual second fundamental form, live shoulder join and all-family nonlocal reach are independent.')
-    args.out.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n');print(json.dumps(result))
+    out.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
+    return result
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    for name in ('field','out'):p.add_argument('--'+name,type=Path,required=True)
+    p.add_argument('--config',type=Path);p.add_argument('--expected-field-sha')
+    args=p.parse_args()
+    if args.config is None:
+        result=certificate(args.field,args.out,expected_field=args.expected_field_sha)
+    else:
+        from regular_cap_factory import RegularDiskMetric
+        if not args.expected_field_sha:raise ValueError('Bind the complete physical field to this metric')
+        m=RegularDiskMetric.read(args.config,hashlib.sha256(args.config.read_bytes()).hexdigest())
+        result=certificate(args.field,args.out,radius=m.radius,slope=m.slope,metric_sha=m.sha256,expected_field=args.expected_field_sha)
+    print(json.dumps(result))
 if __name__=='__main__':main()
