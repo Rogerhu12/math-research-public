@@ -138,7 +138,7 @@ def main(a):
     if low_memory:
         import reach10_m3_fixed_storage as keep
         if M!=40 or not a.affine or not a.terminal:raise ValueError('Missing full 40-mode affine center or failure trace')
-        actual,Disk=keep.state(low_memory,a.affine,a.terminal,req,Disk,events,(x,y,p,new.pscale))
+        actual,Disk=keep.state(low_memory,a.affine,a.terminal,req,Disk,events,(x,y,p,new.pscale),advanced=a.advanced_j)
         x,y,p,scale=actual
         np.savez_compressed(raw,x=x,y=y,p=p,pscale=scale)
     staged=restored_portable(work,chart,height if resume_info or low_memory else None);field=work/'prefix'
@@ -232,4 +232,5 @@ if __name__=='__main__':
     parser.add_argument('--memory-restart',type=Path)
     parser.add_argument('--terminal',type=Path)
     parser.add_argument('--balanced-qr',action='store_true')
+    parser.add_argument('--advanced-j',action='store_true')
     main(parser.parse_args())

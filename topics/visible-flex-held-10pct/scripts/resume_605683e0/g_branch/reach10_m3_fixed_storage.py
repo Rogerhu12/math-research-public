@@ -16,25 +16,28 @@ sys.path.insert(0,str(DESIGN))
 import direct_csc_collocation as direct
 
 
-def state(root,affine,terminal,req,live,events,expected):
+def state(root,affine,terminal,req,live,events,expected,advanced=False):
     meta=dn.unique(root,'return.json');tail=dn.unique(affine,'state.npz').parent
     report=dn.read(meta);rr=report['complete_original_step'];file=meta.parent/rr['file']
     previous=dn.unique(terminal,'run.json')
     rec=dn.read(previous)
     print(json.dumps(dict(event='archived_exact_memory_failure',trace=rec.get('traceback'),raw=rr)),flush=True)
-    if (rec.get('error')!='MemoryError()' or dn.hashfile(file)!=rr['sha256'] or rr['checkpoint_ordinal']!=1
+    if (rec.get('error')!='MemoryError()' or dn.hashfile(file)!=rr['sha256'] or rr['checkpoint_ordinal']!=(2 if advanced else 1)
             or report['scientific_source']!=req):raise ValueError('Different original frozen 40-mode J base')
     with np.load(file,allow_pickle=False) as z:
         actual=[z[k].copy() for k in ('x','y','p','pscale')]
-    if (rr['sha256']!='0d0c95a23b4f4ea68c78ca085450b01911d7814368ac6cf78e86c98603c282a9'
-            or [v.shape for v in actual]!=[(2641,),(121,2641),(40,),(39,)]
-            or any(not np.isfinite(v).all() for v in actual)
-            or not np.array_equal(actual[3],expected[3]) or np.min(np.diff(actual[0]))<=0
-            or (-.012*actual[1][81:,-1]).tolist()!=req['height']):
-        raise ValueError('The original accepted-lineage pre-J base or its full height and parameters changed')
-    print(json.dumps(dict(event='archived_base_against_regenerated_initializer',
-        delta_by_x_y_p_scale=[float(np.max(abs(a-b))) for a,b in zip(actual,expected,strict=True)],
-        restored_exact_checkpoint=rr['sha256'])),flush=True)
+    x,y,p,scales=actual
+    if (not advanced and rr['sha256']!='0d0c95a23b4f4ea68c78ca085450b01911d7814368ac6cf78e86c98603c282a9'
+            or rr['nodes']!=len(x) or len(x)<2641 or y.shape!=(121,len(x)) or p.shape!=(40,) or scales.shape!=(39,)
+            or any(not np.isfinite(v).all() for v in actual) or not np.array_equal(scales,expected[3])
+            or x[0]!=0 or x[-1]!=1 or np.min(np.diff(x))<=0
+            or (not advanced and (-.012*y[81:,-1]).tolist()!=req['height'])):
+        raise ValueError('The actual complete 121-state Jacobian base or its physical lineage changed')
+    # A later mesh and H belong to the same old affine DN through this inner BVP.
+    # Do not reset the new nodal H or establish a new affine center at it.
+    print(json.dumps(dict(event='literal_frozen_J_restored',checkpoint_ordinal=rr['checkpoint_ordinal'],
+        nodes=len(x),cut_H3=float(-.012*y[81,-1]),affine_H3=req['height'][0],
+        previous_sha256=rr['sha256'],advanced=advanced)),flush=True)
     ar=dn.read(tail/'return.json');pkt=tail/'packet.json.gz'
     raw=json.loads(gzip.decompress(pkt.read_bytes()))
     if (dn.hashfile(tail/'state.npz')!=ar['state_sha256'] or dn.hashfile(pkt)!=ar['packet_sha256']

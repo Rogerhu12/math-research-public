@@ -54,7 +54,7 @@ jobs:
         with:
           script: |
             const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
-            for(const [id,run,folder] of [[15373699727,46410833304,'actual-joint'],[15375295329,46410833304,'actual-disk'],[15379291058,46420741471,'fine-joint'],[15378901727,46420741471,'fine-disk'],[15378888303,46421958653,'memory-newton'],[15379477412,46421958653,'memory-affine'],[15379188072,46421958653,'memory-terminal']]){
+            for(const [id,run,folder] of [[15373699727,46410833304,'actual-joint'],[15375295329,46410833304,'actual-disk'],[15379291058,46420741471,'fine-joint'],[15378901727,46420741471,'fine-disk'],[15383942315,46426535489,'memory-newton'],[15379477412,46421958653,'memory-affine'],[15379188072,46421958653,'memory-terminal']]){
               const key={...context.repo,artifact_id:id};
               const {data:meta}=await github.rest.actions.getArtifact(key);
               if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
@@ -73,7 +73,7 @@ jobs:
           python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$b/recovered-source"
           python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$b/recovered-source" --dest "$b/runtime-source"
           python "$s/resume_m3/multistage_flat_profile.py" --source-topic "$b/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$b/multistage-source"
-      - name: Restore the literal J1 and solve its full 319601 original equations by balanced pivoted QR
+      - name: Continue the actual second adaptive Jacobian and preserve its original disk center
         uses: actions/github-script@v8
         with:
           script: |
@@ -83,7 +83,7 @@ jobs:
             const client=new(require(path.join(tmp,'resume-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
             const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
             const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/g_branch/reach10_m3_disk_fixed.py');
-            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--joint',path.join(tmp,'actual-joint'),'--disk',path.join(tmp,'actual-disk'),'--physics',path.join(tmp,'pure3-source'),'--work',work,'--fine-input',path.join(tmp,'fine-joint'),'--fine-disk',path.join(tmp,'fine-disk'),'--memory-restart',path.join(tmp,'memory-newton'),'--affine',path.join(tmp,'memory-affine'),'--terminal',path.join(tmp,'memory-terminal'),'--balanced-qr'],{env,detached:true,stdio:['ignore','pipe','inherit']});
+            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--joint',path.join(tmp,'actual-joint'),'--disk',path.join(tmp,'actual-disk'),'--physics',path.join(tmp,'pure3-source'),'--work',work,'--fine-input',path.join(tmp,'fine-joint'),'--fine-disk',path.join(tmp,'fine-disk'),'--memory-restart',path.join(tmp,'memory-newton'),'--affine',path.join(tmp,'memory-affine'),'--terminal',path.join(tmp,'memory-terminal'),'--balanced-qr','--advanced-j'],{env,detached:true,stdio:['ignore','pipe','inherit']});
             const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
             let ruleError=false;
             const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});
