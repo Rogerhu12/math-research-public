@@ -14,6 +14,17 @@ from r935_area_on_the_shared_r937_open_wings import LEFT,RIGHT,LENGTH,PORT_PARAM
 CORE_WIDTH=SPAN*LENGTH
 
 
+def lower_pose_translation(W,beta):
+    # The gripped disks stay fixed when the complete cylindrical waist translates.
+    xy=np.zeros(2);node=W
+    while node is not None:
+        if hasattr(node,'own_waist_translation'):
+            xy+=np.asarray(node.own_waist_translation,float)
+        node=getattr(node,'parent',None)
+    c,s=np.cos(beta),np.sin(beta)
+    return np.array([c*xy[0]+s*xy[1],-s*xy[0]+c*xy[1],0.])
+
+
 def parts(W,p,n,beta):
     key=[ID,list(PORT_PARAMETERS),n,p.tolist(),float(beta)]
     def read():
@@ -26,7 +37,14 @@ def parts(W,p,n,beta):
             tt,pp=np.meshgrid(t,p+beta,indexing='ij')
             rings.append(rotate(W.original(patch,tt,pp),beta))
         return dict(low=np.concatenate([low,rings[0]]),high=np.concatenate([rings[1],high]))
-    return W.book.unit('R937_both_true_analytic_open_wings_at_the_same_phase',key,read)
+    known=W.book.unit('R937_both_true_analytic_open_wings_at_the_same_phase',key,read)
+    shift=lower_pose_translation(W,beta)
+    if not np.any(shift):return known
+    def translated():
+        low=known['low'].copy();low[:,:,0,:]+=shift
+        return dict(low=low,high=known['high'])
+    return W.book.unit('same R937 hard material with the specified rigid waist translation',
+                       [key,shift.tolist()],translated)
 
 
 def rim_jets(W,p,beta,core):
@@ -39,6 +57,8 @@ def rim_jets(W,p,beta,core):
     inner=wings(pk,4,0.,np.zeros(3))[0][0].copy()
     inner[:,0,2]+=.26+START+SPAN*LEFT
     start=push(inner,I,H,beta)
+    shift=lower_pose_translation(W,beta)
+    if np.any(shift):start[:,0,:]+=shift
     upper=W.original('plate',np.full(n,.8-float(rho.value)),pk)
     I[:,0,0]=-CORE_WIDTH*rho.at(1,0);H[:,0,0,0]=-CORE_WIDTH**2*rho.at(2,0)
     end=push(upper,I,H,beta)
