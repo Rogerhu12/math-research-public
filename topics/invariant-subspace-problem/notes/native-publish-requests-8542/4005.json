@@ -1,0 +1,32 @@
+{
+  "number": 4005,
+  "message": "ISP 4005: exclude all three original B-critical faces on the zero odd-jet branch",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-tzero-B-critical-faces-4005-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-tzero-B-critical-faces-4005-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3991全3+2 p0、4004 e2整HA闭；4005 t0三整面闭/真F恢复，4003η头/4000真δsc/3998全27；3971尾冻结。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0闭，u/A/c/p已付；3993全二阶与十V、4001 Δ0两真头和4002一般I4三头原误差均保。3996整个t0双参基础上，[4005 t0的D0/Dhalf/W0三个完整原面排除及真F恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md)：D0由真E2=6p²闭；Dhalf保真实s=−p，NB1给j(p−j)两普通分量，完整P2/N0两尾返−88128/−259848；PB再付Z。W0由PB1/EB1先给k/v0，原E0/N0付D=x/2，完整P2/PB尾返304，故D/2D−1/Z/W只在t0已付。真NB1含EB(W+k)/2普通给RB0，F=(1−D)x+Z+p/2；剩七源固定P2/PB1/N2/NB/E2/EB/EB1全保。后继v0与B/半权稿原E0符号发现需统一，未刊/无执行；静态全七源新首次包准备中，所有未知x纤维与旧失败尾保留。"
+    ]
+  ],
+  "indexEntry": "- **完整原普通排除／3+2准确t0的三个B临界整面与原F恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md)：真实T1非零保二阶项，D0由E2=6p²闭；Dhalf两普通j分量保完整N0/P2及固定非零常数；W0再由真实原P0/E0/N0/P2/PB返回304。仅同t0支付D/2D−1/Z/W，真NB1及完整EB误差恢复F并保七剩源；不称t0整空，0数学执行。",
+  "logLines": [
+    "4005 0e45ac3e8208426b07d354c570e0c9767fd02c03/9436B/380拆行/SHA256 d98cee8441d2047f84e3d42509d8681f69e66962425f6436d7171ad12ffd4ed7；root全文核三个B-jet完整身份、所有恢复/原N0-P2、固定尾及原尺度，正文未改，0数学执行。",
+    "D0原PB/EB/NB/PB1顺次a/M/s/j0，完整E2含T1²给6p²。Dhalf真实s=−p且RB=p−j，NB1=j(p−j)；两完整原P2/N0分别给普通−88128/−259848，逆乘积保全部厚度。PB身份随后付Z。",
+    "W0由Z和原B-first给k/v0；P0付gx/x/(x−1)只限该面，E0/N0明确普通式恢复D=x/2。全P2给已付倍7x−2，PB和T给三次，343C3−(3L²+39L−468)L=304，故整个W0闭。",
+    "仅t0付D/2D−1/Z/W；NB1−2vNB=RB W+EB(W+k)/2显示恢复F，完整PB1给k误差但不自由化k。七剩源保全，后继724/3557原E0符号已指出并修订中，未刊且FIRST未执行；本稿真E0约定与原mean一致。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md",
+      "blob": "0e45ac3e8208426b07d354c570e0c9767fd02c03",
+      "sha256": "d98cee8441d2047f84e3d42509d8681f69e66962425f6436d7171ad12ffd4ed7"
+    }
+  ]
+}

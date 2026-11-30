@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整原普通排除／3+2准确t0的三个B临界整面与原F恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md)：真实T1非零保二阶项，D0由E2=6p²闭；Dhalf两普通j分量保完整N0/P2及固定非零常数；W0再由真实原P0/E0/N0/P2/PB返回304。仅同t0支付D/2D−1/Z/W，真NB1及完整EB误差恢复F并保七剩源；不称t0整空，0数学执行。
+
 - **完整原普通排除／固定K/e2整个单HA及平方厚分量闭合** — [R150-appendix-unit211-entire-single-A-residual-original-jet-quadratic-core-and-full-node-trace-unit-exclusion.md](results/R150-appendix-unit211-entire-single-A-residual-original-jet-quadratic-core-and-full-node-trace-unit-exclusion.md)：保一般a的真A喷射/mean普通给νhalf，完整五迹付整常数二次QH；真实m=τU消源给无NB/NC逆的Tnode。整个四维双二次代数保全部根，7整原G/D八迹表及重复j根平方厚度证明乘法det≡1，再QQ adj、明确多项式逆替代差和原source返回普通1。只同e2 HA整面闭；0数学执行。
 
 - **完整纯原理想识别／三邻u0分歧两η头恰为真实内部线性面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-head-ideal-and-entire-internal-linear-face.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-head-ideal-and-entire-internal-linear-face.md)：全部原低jet给ΘA−f*TA为已付单位，真实ann行给正向包含；完整g/tg/t²g三角右逆与Lagrange残差，再取真实0/2/4/5系数给反向普通成员。保εD、中间行、三个支持及η误差，准确(Brow,Drow)=(2b+Rα)。开图共同恢复η，整零面保真实span(Bpol,t4,t5)与全部方程；不倒单头，0数学执行。
