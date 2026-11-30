@@ -28,7 +28,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051真4/40，官档15420469364；费用/完整hash见note。独η.738491、κτ1.613903、球−.0600161、有限材料比.129347，三标距有理区间严格负但δE仍须嵌入/正则。全幅材料约.40候选因η>1.69/κτ>32拒。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)十源接此真53：法向相r=B+iC、闭环spin/向量期/真端债独列；宽S5肩只借被拒大幅试的两帽SE3，重建全肩，字面开尾二jet同体另测。H27由两个真49同点六迹另成体。
 Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。全同g/reach/材料幅仍开。
 
-[H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[实返真52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：run46511175521，3/19、772unit/201616848263ns，官档15423102728。独η.65045994/κτ1.569396/球−.06348672，有限材料/采样D=.10790278；.46物理步η.5788但κτ25.76而拒。H24只供方向，不叠其步，H26真53另支。
+[H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[实返真52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：run46511175521，3/19、772unit/201616848263ns，官档15423102728。独η.65045994/κτ1.569396/球−.06348672，有限材料/采样D=.10790278；.46物理步η.5788但κτ25.76而拒。H24只供方向，H26真53另支。[有限曲率锥](results/R935-finite-cartesian-curvature-with-the-measured-tangent-plane.md)五源接此真52；旧框角锥/仿射新g下界、全方向2×2锥与真坏点，18轮完整物理重分离，slack不冒资格。
 
 ## R940B：真初g的首个空间弧及原两g支
 
