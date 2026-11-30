@@ -171,3 +171,9 @@
 - 完整E2坐标与weighted mean给RE，合原JN得χ=1−2n=−(m+1)hm²/g；m−1的KE237/16、KN−807/32、W213/4独核，有限有理差商给whole-thick普通1且不借Λ逆。两坐标S/ell及BC恢复费全正反；完整PB/PC与weighted三次矩给LP，FP的两个有限差乘子显式，不倒差或新头。
 - Dm=m³hm4(m+1)(7m−2)，Λχ=−Dm/(3g³)，Lm/Sm度≤9/10；明确g²Dm²FP真Q[m]多项式，六项度界26/25/24/25/26/26。m2真手表FP=−727201/18225非零；零维全nil一元基≤26、两独立monic2初始free4≤104。pureArtin支持先局部化、再加κ±与商的界准确；任意κ依赖支持/额外几何不迁有限界，全部七原源与weightedM匹配保。
 - 4145已实际push751ceed502acb2f2c073d23b9d8b664a51d73fe1于22:58:58.275375；两次NFF均立即真pull/rebase，最后22:58:56.239896/read03be790f5fbfe3e7eebcaba806251c42a14585b4，两README未变。23:00:54 exec仍无可用环境，private实际pull仍21:33:37.556358/read555c9ab，超时缺口如实保，API不代pull。公开真pull与新来源继续，旧全部冻结尾不动。
+
+2026-12-01 07:15 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4147 canonical49ee82393d31dc65abc486932d9eeef2251641ad，17542B/517换行，create→fetch逐字同；原f8ec24f3ec8c461896b6ceeca37762a73ed45dc0为15431B/452换行，SHA256d2b32f71e0773814f0657350b30937e0fdd55fd18f1b5132cc538c3a929f5a60。canonical修原431展示开符/inline定界，并合入64行直接线性VB行§5.1；未另拆微稿。
+- root全452核AF转置/首一差商res对偶、r4/r3/r2、全部EF value/一阶、B mean/Z只U(Z)、A真Mf′−σA Mf、三系数普通双向、θ0 CE n及EF全符号与两R图权。geometry全文452独审通过；全部原PN/A²C/EZ/相位及旧mean来源费用保，不自由化位置。
+- 新增§5.1由root独立手展E=I−Fvec e5^t、T=ES与T²，geometry对最终49ee第207–269行独立补审，全部反馈项抵消准确，Rj=zg rj在未取Cn/EF/mean商字面成立；Fvec始终几何F，§9 fvec仍物理f。只用旧zg和对角1变换给同三个真实mean，0数学/import/AST/pilot，不报新的unit或图空。
+- 4146已实际push621465a84868fb27f0a1f4209a540905af5a5261于23:08:24.926921；真pull/read8d35ec970d5652e015372ac2a92322d0416e10a1于23:08:21.502144，两README未变。当前δ0有限新输入仅静写，尚未注册/执行FIRST；旧成功源不重播、失败尾全冻，私库真实pull缺口仍按HANDOFF准确保留。

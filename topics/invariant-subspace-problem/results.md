@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／余下真实均值的三伴随迹与三条线性位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-remaining-original-means-three-companion-traces-and-complete-position-return.md](results/R150-appendix-unit211-marked-cubic-entire-zero-remaining-original-means-three-companion-traces-and-complete-position-return.md)。完整首一差商与五维伴随矩阵给普通双向返回；同一三点五次系数的三条一次组合无需挑 A/C，保真实双点 germ、B/Z 原来源及全部恢复误差。
+
 - **311 等基边交差零面／原 E₂ 恢复与非零次数至多 26 的必要式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-original-E2-recovery-and-nonzero-degree-26-necessary-polynomial.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-original-E2-recovery-and-nonzero-degree-26-necessary-polynomial.md)。完整原 E₂/N₂ 支付 m+1 并恢复 S、ℓ；加权原 P 给显式非零一元必要多项式，保全幂零的归一 Gram 必要环境至多 104 生成元，完整物理图与余源另保。
 
 - **311 等基边交差零面／完整 N₂ 单位与真实两简单点首一四次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-complete-N2-unit-and-actual-simple-position-quartics.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-complete-N2-unit-and-actual-simple-position-quartics.md)。整厚度普通返回支付本面的 7m−2、Λ、ℓ；同一真实 K 与 germ 给覆盖无穷远的两个首一四次及全二阶差，七原余源与物理支持继续保留。
