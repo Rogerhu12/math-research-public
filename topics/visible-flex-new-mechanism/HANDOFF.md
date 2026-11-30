@@ -54,7 +54,9 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，$E(3)$�
 [早铰完整肩实返](notes/2026-11-30-r938-the-earlier-hinge-first-full-shoulder-and-the-two-bend-contact-return.md)：run46484735485，25节点/100试/0工作/0全门，610290953490ns；官档15410895985/214024B/SHAdaff2810…。η3.521255426/κτ9.577661681/球比1.561534284，硬盘余正但肩侵+.0325919493；新δmat未测。真实四数组恢复后继低频三矩/双手性。
 [材料双刚体分支](results/R938-both-rigid-parities-on-the-labelled-scale-four-bending-sphere.md)给两手性权下界、有限上界和binary有理PSD，须扣真实位置误差；足够δmat .8046，δE另证。七源已由35fe0fc8…实际推送，从真实四数组做低频三矩/全肩/原材料反图与新配准，连续仍开。
 
-[两硬运动的完整嵌入环境延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)：在上盘同动坐标用真实新铰(h,f)，水平h_x>0、固定X的f_v=sec(θ−β)≥1，径向饱和与单调竖直剪切给全R³的C²微分同胚，原F0逐点起、全下盘和上盘开领二jet精确匹配。三独指数mark的非水平/非竖直圆心面及水平切平面排除镜像，保δE>0。数学新turn取单位速度；finite新五次仍须实际测其速度/逆图，旧mild按真初形允许。该证明给完整嵌入的种，不授同g、reach或δmat下界；后继整体XYZ修正另读全物理量。
+[完整环境嵌入](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)以水平/竖直单调三角图接两硬片，含镜像的严格δE>0；数学单位turn与实际finite真速度分开，未授同g/reach/δmat。
+
+[有限三矩与真实经线曲率预算](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)给一个同位置六迹的Hermite/Fourier整肩。精确g的κg预算仅作方向，近Gram不授曲率；端债补偿后的三Gram/曲率/全球实取。
 
 原强制正径/对径排除只限旧下盘及原具体上姿；原全角解析领宽1/4096/三Gram<1e−11不转授新铰或finite原函数。旧半幂障碍不排一般C²。
 

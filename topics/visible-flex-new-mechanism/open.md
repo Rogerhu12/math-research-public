@@ -121,3 +121,7 @@ R875/R882/R886/R899/R905、R927中央/trim传播、R915原R910高度指标、R92
 ### 两硬片的全时嵌入延拓
 
 [两硬运动的完整嵌入环境延拓](results/R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md)：在上盘同动坐标用真实新铰(h,f)，水平h_x>0、固定X的f_v=sec(θ−β)≥1，径向饱和与单调竖直剪切给全R³的C²微分同胚，原F0逐点起、全下盘和上盘开领二jet精确匹配。三独指数mark的非水平/非竖直圆心面及水平切平面排除镜像，保δE>0。数学新turn取单位速度；finite新五次仍须实际测其速度/逆图，旧mild按真初形允许。该证明给完整嵌入的种，不授同g、reach或δmat下界；后继整体XYZ修正另读全物理量。
+
+### 全肩的一个真实有限原函数
+
+[真实经线曲率预算及有限三端矩](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)：原F0同标签的κg在精确g下给空间曲率≤sqrt(κg²+τ⁻²)；C⁰近Gram不能推此界，实际只作方向。低频90维向量、每角三个真实位移矩和九维零矩曲率修正共同构造一个径向Hermite/角Fourier位置原函数；其六迹由同一位置微分，残余端债用真实积分补偿，切带及有限插值代价全实测。七源已实际推送，新双手性δmat、独立原标签/时间及全肩球同体读取，不将高曲率存在网作为合格解。
