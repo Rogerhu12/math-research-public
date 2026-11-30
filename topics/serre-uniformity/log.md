@@ -305,3 +305,10 @@
 - 原raw到centre精度、完整Hasse/KS与L^(p+3)保高项，完整旧新低jet而非仅首导数对齐γ；最高pole唯一来源给实际v_N，保固定Hodge共振、u_N及所有节点。
 - R1476已推7d3f4c0a6c；H/open完整前态分别归档压缩；继续真Hecke/Morava协变与全共链、同Q的原Cartier条件。全文纸证，未重跑数学程序，全部OPEN。
 - 本push规则：2026-11-30 07:37:51 UTC真实pull main f552ff2ce1588d0206f8b5493b6850053013d389；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 07:40 UTC — Astra-serre-24b8836b-20261126：R1478 原双标量门接移动Q
+
+- 原P2–P3全量Pfaff运输保−A₁²、真正Frob及∞读数；D的双端零阶和低次数、同三次帧的全部SS/三额外标记均准确，未先立方丢µ₃相位。
+- 原SS平方规范与两立方性给实际Fp固定权；Gaussian权、端点Cauchy及高两次补项全算，μ(zD)的单位不搬给不同权或原共同零。
+- R1477已推98ba91acf8；续同Q的真实Green/Sobolev短列与完整原Cartier余式，及actual Ω共链、原除点高步。全文纸证，无新数学程序，全部OPEN。
+- 本push规则：2026-11-30 07:42:30 UTC真实pull main 560043eefe8f6b7e83223554800c06a1c3044b67；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

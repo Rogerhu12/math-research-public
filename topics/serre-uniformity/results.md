@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Cartier三次帧及两条固定Frobenius求积行（已证明）**：[R1478](results/R1478-original-Cartier-criterion-cubic-frame-and-two-Frobenius-fixed-Gaussian-rows.md)将R1447原P2–P3双向送到同Q的U/M/V；原−1为−A₁²，B0为∞的M_a=−ΛV_p。V=z^(a+1)(1−z)^aD、degD≤2N及实际t³=z/(1−z)把全部标记合为一次Frob余式，保三次相位和额外三点。真实平方权加两立方性给两行可撤Frob的Gaussian等式，端点Cauchy和高两次补项全保；μ(zD)单位只对其指定权，不代μ(D)、两原jet或Cartier无解。
+
 - **原actual-N最高p极及实际中心top行（已证明）**：[R1477](results/R1477-original-actual-normalizer-top-pole-and-centre-Hodge-readout.md)完整g/E筛得同一actual-N参考最高p极t_N=(N+3)(H_(N+2)−11/6)，不与κ₀混同。原靶t=ϑ_sWᵐ至所需高精度，真实Hasse–KS保Δ_H及L^(p+3)；first-centre高行Γ_(N+p+1),s给v_N=γ̃_N(H_(N+2)−11/6)−c₀ʳΓ/(N+3)，独立于actual p-lift。低jet以R1198.6/HT22完整换元支付；高Hodge仅一固定共振标量，未选零。u_N、κ₀、whole-MW和I/pI仍待。
 
 - **原形式Cartier、Legendre共振与SS留数全消（已证明）**：[R1476](results/R1476-original-formal-Cartier-pair-Legendre-resonance-and-supersingular-residue-cancellation.md)原X0有标记盘的两Cartier系数给E=−2(Π⋆D_L)/pb₀，Legendre整差(PL−PN)/p保强迫的xᵖ/n边界。实际Q的全部双极留数逐点零；有界B_geo与Q互素，原E完整化为(n+1)Q(1)⁻²∫yⁿP(x/y)Q(y)dy。两原行遂为同一Q与反向P的真实Beta矩，第四行仍限e0及≤N前缀；不称全球晶体分裂或共同零已排。
