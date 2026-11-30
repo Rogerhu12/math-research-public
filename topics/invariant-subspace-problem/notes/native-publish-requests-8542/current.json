@@ -1,32 +1,32 @@
 {
-  "number": 4027,
-  "message": "ISP 4027: prove primitive P15 and the entire theta core length bound",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-primitive-P15-length960-4027-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-primitive-P15-length960-4027-8542.md",
+  "number": 4028,
+  "message": "ISP 4028: give reciprocal-L monic ten and the full original presentation",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-reciprocal-L-monic10-4028-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-reciprocal-L-monic10-4028-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4027全θ核心≤960且P15本原；4026完整27二次D尺度；4022 HBx0 Λ/切向；3971尾冻。"
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4028同y首一10/完整27与六mean/30列；4027全θ≤960；4022 HBx0 Λ/切向；3971尾冻。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四个无D尺度真θ值、4026全27二次D尺度已成。现[4027本原P15与整个theta核心长度≤960](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md)保全部首一三次再二次的六个有序根基，原位置商B长度≤96；Φ15在θ0=−b/a的值Kθ=−576b⁵c⁵η³/a⁵为旧unit，完整Eell/Eeta差项给系数理想1。有限Artin基的全部因子/幂零用有限普通Weierstrass步骤保留，故整个Φ15商长度≤960；真实λ三次环境≤2880，γw仍自由。没有倒未知θ最高头或挑根，不称空。y首一10及原全27/六mean呈示已全文根审待推；HBx0 4013q/4014f/4022Λ切向、真实二jet后继继续。其余分拆与x0/HB整图开放，3971等旧尾冻，普通ISP未完成。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四个无D尺度真θ值、4026全27二次D尺度、4027全θ核心≤960已成。现[4028倒L坐标的首一十次和完整原呈示](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md)令y=a/L，完整Xi/Eell/Eeta差给全基环首一qy10；保全有序根基B≤96、所有零最高头/幂零，另三真θ源固定y^k余式形成完整10×30呈示。真实vi、权、M交叉块、δ和全部旧支持在同y表达；全部27、六mean及U/V原错误保，Uy^12仅清原值，最终cofactor分母须另实返。未倒未知norm、未算矩阵秩、未称空；新全B/全30列固定S_y^960 FIRST只在静态准备。HBx0 4013q/4014f/4022Λ切向及真二jet后继继续，Γ0完整输入已根审待首次登记。其余分拆与x0/HB整图开放，3971等旧尾冻，普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **纯普通有限性／本原 P15 与整个 theta 核心长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md)。全六个有序根基及原位置长度≤16给B长度≤96；真Φ15的旧单位评价支付完整系数理想，保全部零头/幂零的有限普通Weierstrass步骤给整个theta商长度≤960。真实lambda三次环境≤2880且gamma_w自由，未称空，0数学执行。",
+  "indexEntry": "- **纯普通呈示／倒 L 坐标的首一十次与完整原方程** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md)。同y=a/L把本原Φ15变为全基环首一qy10，完整Xi/Eell/Eeta回返；三个其它真源给固定10×30呈示。全部27、六mean、同M/δ/λ及旧支持逐项恢复，Uy^12只清原值，不代最终cofactor分母；未称空，0数学执行。",
   "logLines": [
-    "4027纯稿65ae0498531865415e6e7a5345fde93b064006dd/13365B/408拆行/SHA256feef0a7a60d099157a8371503ee3e8f63deb27a34849120a5696f89c0bba2d9d根全文核；0程序/导入/试跑。",
-    "全原位置环≤16上首一三次再首一二次保完整六个有序根及旧差局部化，得实际B长度≤96，不假设平坦或逐点根。真Φ15在θ0=−b/a的精确Kθ=−576b⁵c⁵η³/a⁵已付，完整Eell/Eeta普通差乘子逐项保，系数理想1。",
-    "每个完整Artin局部因子按残余次数e≤10取实际单位系数；逐幂零层有限首一除法构造u*g，明确新误差−(u−1)r−qr升层，保所有幂零和最高头零因子。全商长度Σe·dimBν≤960，无未知最高头整体求逆。",
-    "实际节点lambda三次给≤2880环境，gamma_w仍自由；这仅有限原核心，未计算矩阵秩/空性，全部27及mean继续施加，旧资源失败尾不动。"
+    "4028纯稿106da07984a9919a1e7bda2f5eb186fb9520437d/21770B/626拆行/SHA256d2e0b9501316b2e0a03d2885b822a0d381c37f393da511f54c22390d062ade28根全文核；0程序/导入/试跑。",
+    "y=a/L=1/(θ−θ0)是旧支持坐标；逐次有限差商保Xi和全部Eell/Eeta，Kθ旧unit给literal monic qy10。全B≤96上自由10基，另三原θ源全部30个y^k余式/普通首一商给精确10×30呈示，未挑根或删零头/幂零。",
+    "实际vi/vi−1/差、权πi、J、δ、全部M矩阵项以及Ny/Dy/Ry/Ty整个旧unit像逐项保；同y恢复全部16P/11H及六mean，使用真实五列左逆而非不存在的五Gram逆。真实εm和ε0全误差保。",
+    "Uy^12清全部原值；mean向量界用aiui中πi与dδ的实际消项，未挪为最终证书分母界。首一lambda三次环境≤2880、gamma_w自由，不称原图空；全B完整30列新FIRST仅静态准备，旧失败尾不动。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-primitive-P15-and-entire-theta-core-length-960.md",
-      "blob": "65ae0498531865415e6e7a5345fde93b064006dd",
-      "sha256": "feef0a7a60d099157a8371503ee3e8f63deb27a34849120a5696f89c0bba2d9d"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md",
+      "blob": "106da07984a9919a1e7bda2f5eb186fb9520437d",
+      "sha256": "d2e0b9501316b2e0a03d2885b822a0d381c37f393da511f54c22390d062ade28"
     }
   ]
 }
