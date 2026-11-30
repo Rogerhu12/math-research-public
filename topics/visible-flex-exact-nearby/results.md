@@ -253,3 +253,5 @@
 - [R190：真实旋转场通量与完整腰主振幅](results/R190-on-shell-rotational-flux-and-principal-waist-amplitude.md)：div(wṼ−w̃V)=0穿过真K0 turn；δN本征银行通量同权r⁴√−K|η|⁻³，真实单图返回的振幅绝对值=(Φ′)²。只定主幅值，不定Maslov/余项或多图全逆。
 
 - [R177：完整复圆盘自然频率接收的实际结果](results/R177-complete-unit-disk-natural-reception-and-still-false-local-gate.md)：46375852718/1三target全收，6058B canonical独立重哈；节点幂半径4.554387e−76，但finite77.317404711/whole86.284148259仍false，R187/R188换费后45.302240630仍未过5.5。
+
+- [R195：同一真实正侧支只剩体内退出](results/R195-actual-selected-positive-continuation-to-a-single-body-exit.md)：由原body门自动得全频物理hybrid cut<7.82e−8；扩大完整cap并逐一重付M/O/S/HL、保原94步和同Nash选择，末端Z<5.70e−10。仅s=0；t=1和负匹配未付。
