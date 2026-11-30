@@ -137,3 +137,6 @@
 
 - 2026-11-30 02:42:28 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原q生成元核与第二腿真forward-Uq。root逐式核两帧的平方类覆盖/两重计数、各semisimple/Jordan/scalar以及rank-one/零迹分支、真实λ与dual关系、kn1 carry、q-adic最大order两horizontal；直接核Mar §2.3 adjunction。所有returns先真实存在才取modq影，未以局部δτ非零替整图。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开5b9cfcbcddf4989369d5f8d80719ceb0c7cc282f、私库33b1a55bf9367dbf9be6374dd9ba82bc55c9d97d，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 02:42:18 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 02:48:39 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表真实迭代U、完整p-old和全部普通返回Pic/genus拆解；root逐段核循环核/实际degree表、p-projective逆与稳定单位、SS trace0、两q-horizontal全Pic负号、导子最大深度/下降边/全质量、c号与Q扭曲空间，以及在同一δ/H上增加有限Kummer域仍保原响应的取消。明确只关闭旧c11 single测量，非宣原bq本体零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开8074d2d84d971103223bc6c3a349d87ee4505e6d、私库ec973955ee93ec22ccce6d67772d747361179bfc，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 02:48:38 UTC；执行端均不可用，未执行成功。
