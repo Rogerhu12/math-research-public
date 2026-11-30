@@ -20,10 +20,10 @@
 
 仍须解决的数学内容：
 
-- [完整腰至折帽](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)在实际 D≥D0 前提下保支持曲率正，全部中心积分、截高谐/角锚、倾圈/折帽与三Gram端债均已写全。不除水平端的竖直速度 b；完整非线性余项在实际新实体量取。严格凸平面纬圈的 D^{j²}|v_j| 守恒及有限混合误差界只限该类，促用全域非平面场，不能扩大为全部嵌入的排除。
-- [真实高度、支撑与周长单根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)以 h,z 构造闭非平面纬圈，严格单调常模根及真实弧长反标消 G，E/F、两支速率、整周角移和两端完整二jet仍要同时满足。实际根和支撑角矩的两径导只用六迹。有限正角多项式在拟合径结点的全角界不自动控制结点间整肩。
-- [半径二jet与全环重建](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：g−dr²正、Hess/K零向、两闭形式/周期/端迹和主曲率盒须同一真实半径满足。原仅 r(p) 的排除限整圈非零K带；完整 r(s,p) 与真实 XYZ 仍开。单值高度/绕1角势、容量根及 2ρ+ρ² 的一致误差结论保原前提。
-- [独立两翼与真实边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两个全协H谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)直接给空间改形方向。Gauss/Codazzi、全部材料二矩、真实边点位移与新直径的尺度不能由近g或单块谱盒替代。H16的对称容量移帽使接片κτ达19.27/25.63，原端二阶债47.7881；幅度.15不是数学上限，不重试同一个坏根。
+- [完整腰至折帽](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)：在实际D≥D0前提下支持曲率正及完整中心积分/折帽二jet已成；凸平面纬圈守恒只限该类。继续全域非平面场，真实三Gram端债与完整非线性余项必须同实体消除。
+- [真实高度、支撑与周长单根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)：全角常模单根和弧长反标给G；E/F、两翼速率、整周角移与两端完整二jet仍须同体满足，拟合结点正性不授结点间整肩。
+- [半径二jet与全环重建](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：固定g−dr²正、Hess/K零向、两闭形式周期、端迹与主曲率盒须同一真实r满足。r(p)排除仅限整圈非零K带；完整r(s,p)/XYZ仍开，单值高度与绕1角势的原前提保留。
+- [独立两翼与真实边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两个全协H谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：两个谱块提供空间方向；Gauss/Codazzi、材料二矩、真实边点与新D尺度不能由近g/单块谱盒替代。H16坏根κτ19.27/25.63及端债47.7881不重试，.15不是数学上限。
 
 [H23原腰Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)以双正lift/空间倾转保真自旋与面积，X由同一P积分，∫cN是实际偏量；整角接帽的三Gram代价必须实读。首阶解析系统已给同原非圆腰的正宽精确g初领与d^(5/2)首项修正，有限Q_a(f′)Q_N(f−qf′)严格保自旋/面积。初领不授整肩，球扭后仍有真实端矩/横Gram/曲率。实际run46485032592/job142082173290直接从已付真48及原峰/伙伴起，用两网完整折翼及自身XYZ修复；不与H21修复或真43相加。
 
@@ -61,6 +61,10 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 [B11两固定输入的真实时间空间返回](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)：run46494160368/job142114410235，112832352084新ns；官档15411849296/91329B/SHAe7df8d0d…。原B g新增2空间/0图，104角η.23934829144988168、κτ.9081459693、球缺陷.01300855697；一次固定真F0 g独支新增1空间/0图，104角η.6266258914168357、κτ.9608914769、球缺陷.00283277115。72角通过的球在104角均失败，后继携带这些真坏对。有限材料下界除采样初D各.0978662794/.0962482355，非连续比例下界或上界，δmat≥.3D未定；原F0角广义比1.6334774018。两支的末态/系数独立，不能相加。
 
+### 两真实末态的整壳单位速弯曲
+
+三源分别接run46494160368两个真实末态，按真实长轴作单位速完整环境弯曲，β=0逐点固定；整3D微分在弯曲面基下为((1−κv)T,N,k)，同一位置给六迹。将原104角每相真正坏对/最大对保留到新实体雅可比及接受条件，粗筛大弯/幅度与全XYZ修正后再做104角×26相。原B g和新F0 g独立延续，0或1真实新空间步各自记录，未有新通过声明。
+
 ## 4. R940C：真十九步的完整自由盘与物理修形
 
 固定宽帽/收腰材料：L6.5、D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²，H半径1.13。原 [精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)有 reach≥1.08、D<10.8、宏动0，不能代实际动族。
@@ -73,10 +77,10 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 完整数学工具及剩余条件：
 
-- [平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)与 [球向反消半径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)：真正兼容的三维连接/球面度量、两梯度支与重根、固定g的b²和真实支持必须分清。λ_min 及沿路径近g界不允许微分C⁰误差。有限框/非零Gauss–Codazzi缺陷不授相容整球。
-- [完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)：两正密度同总量、硬开领一致时给全自由盘正图；有限积分与有限图拟合不等于精确球面积。面积匹配后的剪切仍必须消除，极点与硬领完整二jet要保留。
-- [全盘双Dirichlet、整边通量及世界射线图](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)：固定R时J零加真球面积给三Gram；固定R近g下界需要真正能量下估。连续整硬边通量比k_b<1给单射和全盘角畸变，与真球面积上下界合成三Gram界。离散通量/原始能量上估仅作实际方向。真实δL与两坐标响应接当前物理形。
-- [轴心全盘与全相嵌入](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)给真实固定帽的圆靶、全局正角图、极点和完整C²领；正半径使全相闭嵌入，薄领不授小度量/曲率。世界射线环境图在原实体已有嵌入时保嵌入；零一jet的局部二阶法向修正要在真实曲率峰及其邻域重新量取。两主曲率、全部双序球、D和宏动均不能由环境单射代替。[全双主曲率](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与 [星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)保其全部全域前提。
+- [平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)、[球向反消半径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)：真正相容的三维连接/球度量、两梯度支/重根及固定g的b²必须保留。C⁰近g不可微分；有限框或非零Gauss–Codazzi缺陷不授整球相容。
+- [完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)：正密度同总量、硬开领一致时全盘正图已成；有限积分/拟合不是精确面积，匹配后剪切、极点与硬领二jet仍须同体解决。
+- [全盘双Dirichlet、整边通量及世界射线图](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)：固定R时J零加真实球面积给三Gram；近g下界需能量下估。全边连续通量比k_b<1才给单射/全角畸变，离散通量与能量上估只作方向，δL/两坐标响应接真实当前形。
+- [轴心全盘与全相嵌入](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)、[全双主曲率](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)、[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)：圆靶正角图/正半径及完整C²领给全相嵌入，薄领不授同g/低曲率；世界射线图只从已有嵌入起。局部二阶修曲率后仍查邻域、两谱、全部双序球/D/材料幅，星心法管保其全域前提。
 
 ### R940C两速度与真实空间改形
 
@@ -94,11 +98,11 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 已完成的边界工具与真正未解的连接：
 
-- [被迫正经线与大俯倾盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g的反射经线迫U_z<−.758；实际最短线已排原−.25/零内相至径Gram容差1e−6。Q_y(t),b=(.74t,0,−.62t)只通过全硬盘球及正向单经线的曲率/长度匹配。
-- [对径上盘约束](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以负径真长<1.954、初切−e_x给精确g的U−,x<.136；同文逐全下盘出口的实际最短线也排上述具体大姿到径Gram1e−6。不由C⁰近g控制连接，不扩大成一般刚姿排除。
-- [全部两硬盘标记对的首次出口长度界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)用实际开发速度及微小mark造成的真方向误差，对整个下盘出口取inf、每出口的测试方向取sup；端弧可重叠时按可用弦长分配比较区间。有限出口采样不是连续下界，角胞覆盖和任意姿态量词明确。
-- [全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已有全部三Gram<1e−11、下盘+领全部自对/两序两号.28。五阶残量障碍仅限共同连续可微五阶展开，不排一般C²或有限误差；实际finite原函数幂次和完整未接肩仍另核。
-- [所有有序法球推出嵌入与reach](results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md)要求C²浸入与完整材料对。四个有序号、实际生成框速度差、上盘R853角自同构和短外径的原证明沿results；有限标签不能代全域。原19个binary精确端比较仅授其已核初/终μ，中间μ不外推。
+- [被迫正经线与大俯倾盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确反射经线迫U_z<−.758；原−.25/零内相已排至径Gram1e−6。Q_y(t)+(.74t,0,−.62t)仅通过硬盘和正向单经线，未解决完整肩。
+- [对径上盘约束](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)：负径真长<1.954迫U−,x<.136，实际下盘出口最短线排上述具体大姿至径Gram1e−6；不从C⁰近g控制连接，不扩成任意刚姿排除。
+- [全部两硬盘标记对的首次出口长度界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)：全下盘出口inf/方向sup及重叠弦长分配已给；有限出口采样不授连续下界，角胞覆盖和任意姿态仍按原量词。
+- [全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)：原解析1/4096领的三Gram<1e−11/自身.28球只授该领。五阶障碍仅限共同C¹五阶展开，不排一般C²或有限误差；实际finite原函数与完整未接肩仍另核。
+- [所有有序法球推出嵌入与reach](results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md)：必须先有C²浸入及完整材料对，四个有序号/真实速度差/R853上盘自同构保原证明。有限标签不授全域，19个binary端比较只授已核初/终μ。
 
 [共同初相球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)已给数学及实际finite的D0<2.682，固定目标.2682。实际run46483520697/job142076877087的624有理控制全正，30559990新ns，官档15409141793/34713B/SHA10486121…；旧19端量直接复用，不以终相D替初D。
 
