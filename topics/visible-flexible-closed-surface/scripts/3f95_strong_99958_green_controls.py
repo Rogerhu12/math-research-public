@@ -83,7 +83,11 @@ def recover_chain(solver, D, initial, records, directory, nest_parent=None):
         P = recover(solver.kernel,D,q,row["full_space_controls"])
         W = W + float.fromhex(row["external_alpha_hex"])*P
         path = directory / f"green-replay-{index}.npz"
-        if nest_parent is None:
+        if "frozenSpatialCorrectionSHA" in F.meta:
+            if row.get("frozen_spatial_group")!=str(F.meta["frozenSpatialCorrectionSHA"]):
+                raise ArithmeticError("Different frozen physical background in the controls")
+            solver.full.save_child(F,path,W,row["previous"],row["source"],nest_parent,solver.nest)
+        elif nest_parent is None:
             solver.read.history.save_exact(F,path,W,row["previous"],row["source"])
         else:
             solver.nest.save_child(F,path,W,row["previous"],row["source"],nest_parent)

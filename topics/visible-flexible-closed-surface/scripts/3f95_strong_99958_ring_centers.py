@@ -15,7 +15,7 @@ def measure(D,q):
     # The legacy canonical full circle is a tensor product; the other observer
     # grids have separate hotspot roles and do not define new degrees of freedom.
     T=np.unique(D.t[:D.bounds[1]])
-    n=D.bounds[1]//len(T)
+    n=int(D.bounds[1])//len(T)
     if n*len(T)!=D.bounds[1] or not np.all(D.t[:D.bounds[1]].reshape(len(T),n)==T[:,None]):
         raise ArithmeticError("The complete canonical rings are not a tensor grid")
     Q=q[:D.bounds[1]].reshape(len(T),n,3)

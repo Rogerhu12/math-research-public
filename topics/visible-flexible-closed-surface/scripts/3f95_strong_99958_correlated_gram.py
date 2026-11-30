@@ -176,7 +176,12 @@ def main(o):
         moments=importlib.util.module_from_spec(sp)
         sp.loader.exec_module(moments)
     accepted_moments=moments.Integral() if moments is not None else None
+    sp=importlib.util.spec_from_file_location("physically_complete_group",ROOT/"3f95_strong_99958_full_group.py")
+    full=importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(full)
+    full.install_gram(M)
     F,ids=M.energy.input_field(o)
+    F.background_group=full.group(o.physical,o.background)
     F.ids=ids
     global NEST_BOUNDS
     sp=importlib.util.spec_from_file_location("exact_w192",ROOT/"3f95_strong_99958_exact_nesting.py")
@@ -236,6 +241,14 @@ def main(o):
     print(json.dumps(dict(stage="actual-coarse-h24-point-lower",bound=h24_witness[0],
                           normalized_t=h24_witness[1],angle_index=h24_witness[2],nodes=181,
                           h24=ids[3],frozen=ids[2])),flush=True)
+    outside_t=Q(float(.9821476091476091))
+    if Q(float(F.core[0][1]))<=Q(.72) and cap<=Q(.72) and (F.background_group is None or Q(float(F.background_group[0][1]))<=Q(.72)):
+        outside_value,outside_index=exact_point_lower(coarse_state,target,outside_t)
+        exterior=dict(lower=outside_value,normalized_t=str(outside_t),angular_index=outside_index,half_sector_nodes=181,
+                      applies_to="h24 with the indicated core, chart and any C2 position corrections supported in [0,.72]")
+        print(json.dumps(dict(stage="compact-support-exterior-point-witness",**exterior)),flush=True)
+    else:
+        exterior=None
     del coarse_state
     coarse_witness=h24_witness
     predecessor=None
@@ -246,6 +259,7 @@ def main(o):
         opt.physical=o.coarse_physical
         opt.chart=o.coarse_chart
         prior,pids=M.energy.input_field(opt)
+        prior.background_group=full.group(opt.physical,o.coarse_background)
         if pids[:5]!=ids[:5]:
             raise ValueError("Different actual sources in the predecessor comparison")
         prior.ids=pids
@@ -266,7 +280,7 @@ def main(o):
             j=int(np.argmax(lower))
             if lower[j]>coarse_witness[0]:
                 coarse_witness=float(lower[j]),str(t),j
-        predecessor=dict(physical=pids[5],chart=M.energy.canon.digest(opt.chart),frozen=pids[2],
+        predecessor=dict(frozen_spatial_group=M.energy.canon.digest(o.coarse_background) if o.coarse_background else None,physical=pids[5],chart=M.energy.canon.digest(opt.chart),frozen=pids[2],
                          lower=coarse_witness,half_sector_nodes=o.coarse_angles,
                          exact_nest_jet_error=NEST_BOUNDS,checked_material_map=pos)
         print(json.dumps(dict(stage="actual-input-marked-predecessor-point-lower",**predecessor)),flush=True)
@@ -370,11 +384,13 @@ def main(o):
     success=whole and previous_count==0
     out=dict(schema="R362-whole-actual-canonical-correlated-Gram-v1",identities=ids,
              chart=M.energy.canon.digest(o.chart),source=M.energy.canon.digest(Path(__file__)),
+             frozen_spatial_group=M.energy.canon.digest(o.background) if o.background else None,
+             actual_group_source=M.energy.canon.digest(Path(full.__file__)),
              exact_nest_ancestor=M.energy.canon.digest(o.nest_parent) if o.nest_parent is not None else None,
              exact_nest_jet_error=NEST_BOUNDS,compact_incoming=incoming,current_disk_proof=disk,positive_chart=positive,whole_domain=whole,initial_cells=base,
              all_common_metrics_marked_pair=phase_best,threshold=stop,remaining=previous_count,passed_upper=passed_upper,true_point_lower=true_lower,
              rigorous_upper=max(passed_upper,records[-1]["current_upper"]) if whole else None,
-             coarse_h24_point_lower=h24_witness,additional_actual_predecessor=predecessor,
+             coarse_h24_point_lower=h24_witness,compact_support_exterior_point=exterior,additional_actual_predecessor=predecessor,
              strict_h24_descent=whole and max(passed_upper,records[-1]["current_upper"])<h24_witness[0],
              strict_whole_descent=whole and max(passed_upper,records[-1]["current_upper"])<coarse_witness[0],
              levels=records,bridge_upper_at_most_one_part_per_million=success and passed_upper<=1e-6)
@@ -391,11 +407,13 @@ if __name__=="__main__":
     p.add_argument("--radial",type=int,default=500)
     p.add_argument("--depth",type=int,default=2)
     p.add_argument("--coarse-samples",type=int,default=100)
+    p.add_argument("--background",type=Path)
+    p.add_argument("--coarse-background",type=Path)
     p.add_argument("--coarse-physical",type=Path)
     p.add_argument("--coarse-chart",type=Path)
     p.add_argument("--coarse-nest-parent",type=Path)
     p.add_argument("--coarse-angles",type=int,default=181)
-    p.add_argument("--witness-t",type=float,nargs="*",default=[.005016632016632016,.016416494845360823,.023969620253164556,.027885654885654886,.0871875,.08817671517671517,.3542889812889813])
+    p.add_argument("--witness-t",type=float,nargs="*",default=[.005016632016632016,.016416494845360823,.023969620253164556,.027885654885654886,.0871875,.08817671517671517,.3542889812889813,.9821476091476091,.8802765072765073,.7721683991683992,.10272972972972973,.0525,.38755301455301455])
     p.add_argument("--threshold",type=float)
     p.add_argument("--nest-parent",type=Path,help="Exact 96-span ancestor of a refined 192-span physical tensor")
     p.add_argument("--incoming-sha",help="Bind the actual emitted low-mode entrance for a different backend or field")

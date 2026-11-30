@@ -32,13 +32,10 @@ def main():
         subprocess.run([sys.executable, str(ROOT / ("3f95_strong_99958_" + name + ".py")), "--help"], check=True)
     # Exercise the same dynamically assembled class source as the live physical
     # path. Returning the class instead of constructing it avoids loading any PVA.
-    source = inspect.getsource(continuation.actual_field)
-    patch = 'return env["Field"](o,o.physical,o.chart)'
-    if source.count(patch) != 1:
-        raise ArithmeticError("The terminal field construction has changed")
-    space = dict(continuation.__dict__)
-    exec(compile(source.replace(patch, 'return env["Field"]'), __file__, "exec"), space)
-    field = space["actual_field"](None)
+    field = continuation.physical_class()
+    global_field = continuation.physical_class(True)
+    if not callable(global_field.original_jets):
+        raise ArithmeticError("Missing whole-bridge position evaluator")
     observer_source = inspect.getsource(continuation.prod.independent_observer)
     end = 'return env["Observer"](F)'
     if observer_source.count(end) != 1:

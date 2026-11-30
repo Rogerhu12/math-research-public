@@ -38,32 +38,52 @@ if (Path(legacy.__file__).resolve()!=ROOT/"3f95_strong_99958_fixed_chart_step.py
         or legacy.Field.__module__!=legacy.__name__ or legacy.Observer.__module__!=legacy.__name__):
     raise ValueError("Unexpected historical Field or Observer class source")
 sys.modules[legacy.__name__]=legacy
+full=module("3f95_strong_99958_full_group")
 ring=module("3f95_strong_99958_ring_centers")
 nest=module("3f95_strong_99958_exact_nesting")
 kernel=prod.load("3f95_strong_99958_sobolev_exchange","d73536eca14d37fc568f3fd13a71840427b1598a6875babb66af00386b9a455d")
-green=prod.load("3f95_strong_99958_green_controls","8c876f989b5603ed0f31f67e76731913c29573a476f19ebc28525190d59be60a")
+green=prod.load("3f95_strong_99958_green_controls","574248dafbc9c8e6902f01e85b6715b9136b8aa72f2bdce1b04e5fa3006492af")
 recorded_kernel=green.recorded(kernel)
 digest=prod.digest
-emit=prod.say
+def emit(event,**payload):
+    def convert(x):
+        if isinstance(x,np.generic):
+            return x.item()
+        if isinstance(x,np.ndarray):
+            return x.tolist()
+        raise TypeError("Nonserializable scientific output: "+type(x).__name__)
+    prod.say(event,**json.loads(json.dumps(payload,allow_nan=False,default=convert)))
 
 
-def actual_field(o):
+
+def physical_class(background=None):
     source=inspect.getsource(legacy.Field)
     source=prod.once(source,'str(z["physicalSHA"])!=self.ids[5]',
         '(str(z["physicalSHA"])!=self.ids[5] and str(self.meta.get("fixedMaterialChartSHA",""))!=self.ids[6])')
     source=prod.once(source,'half=np.pi/3;n=self.nw;seed=self.seed;',
                      'half=np.pi/3;n=96;seed=self.seed;')
     marker='        out.append(tuple(np.asarray(HOT).T));return out'
+    if background is not None:
+        source=prod.once(source,"seed=self.seed;frozen=self.frozen;cap=self.cap","seed=self.seed;frozen=self.frozen;cap=.72")
     fine='''        if self.nw>96:
             if self.nw!=192:
                 raise ValueError("Unsupported fine physical order")
             extra=np.unique(np.r_[np.linspace(0.,cap,193),cap*(np.arange(192)+.5)/192])
             out.append(tensor(extra,angles))
 '''
+    if background is not None:
+        fine='''        extra=np.unique(np.r_[np.linspace(0.,1.,self.nw+1),(np.arange(self.nw)+.5)/self.nw])
+        out.append(tensor(extra,angles))
+'''
     source=prod.once(source,marker,fine+marker)
     env=dict(legacy.__dict__)
     exec(compile(source,str(legacy.__file__),"exec"),env)
-    return env["Field"](o,o.physical,o.chart)
+    return env["Field"]
+
+
+def actual_field(o):
+    field=physical_class(getattr(o,"background",None))(o,o.physical,o.chart)
+    return full.augment_field(field,getattr(o,"background",None),module("3f95_strong_local_bridge"))
 
 
 def current_collar(o):
@@ -88,7 +108,10 @@ def certify(o,physical,path):
         subprocess.run(["node",str(ROOT/"3f95_strong_material_frenet.cjs"),str(fr)],check=True)
     args=SimpleNamespace(collar=o.collar,port=o.port,seed=o.seed,frenet=fr,local=o.core,overlap=physical,
         out=path,height=1.55,kappa=8.84,inlet_only=False,angles=320,radial=2000,batch=160,depth=5,collar_modes=320)
-    result=nest.certify_all(prod.cg,args,o.nest_parent,o.rational_bounds)
+    if getattr(o,"background",None) is None:
+        result=nest.certify_all(prod.cg,args,o.nest_parent,o.rational_bounds)
+    else:
+        result=full.geometry(prod.cg,args,o.background,nest,o.nest_parent,o.rational_bounds)
     if (result["checkedAxis"]!=[0,1] or result["overlapSHA"]!=digest(physical)
         or result["actual_inputs"][:3]!=[digest(v) for v in (o.collar,o.port,o.seed)]):
         raise ArithmeticError("The complete geometry was applied to another physical input")
@@ -116,6 +139,13 @@ def candidate_lines(D,q,base,old,proposals):
 
 def solve(o):
     o.work.mkdir(parents=True,exist_ok=True)
+    if getattr(o,"open_full",False) and getattr(o,"background",None) is None:
+        o.background=o.physical
+        o.physical=o.work/"same-image-zero-full-group.npz"
+        full.create(o.background,o.chart,o.physical)
+        emit("exactly-same-parent-with-full-group",background=digest(o.background),active_zero=digest(o.physical),frozen=digest(o.frozen),chart=digest(o.chart))
+    if getattr(o,"background",None) is not None:
+        full.group(o.physical,o.background)
     prod.verify_disk(o.port)
     current_collar(o)
     if o.nest192:
@@ -152,21 +182,29 @@ def solve(o):
             # marked position whose original coordinate lies beyond that support.
             # The last block also controls that the cylindrical endpoint is retained.
             w=kernel.wall(q)
-            full=np.arange(D.bounds[0],D.bounds[1])
+            main_rows=np.arange(D.bounds[0],D.bounds[1])
             profile=[]
             for left,right in ((0.,.095),(.095,.36),(.36,.72),(.72,.82),(.82,.92),(.92,1.00001)):
-                ix=full[(D.t[full]>=left)&(D.t[full]<right)]
+                ix=main_rows[(D.t[main_rows]>=left)&(D.t[main_rows]<right)]
                 if len(ix):
                     i=int(ix[np.argmax(w[ix])])
                     profile.append(dict(t_range=[left,min(right,1.)],peak=float(w[i]),t=float(D.t[i]),u=float(D.u[i]),
                                         radial_and_derivative_zero=not bool(np.any(D.r[i]) or np.any(D.dr[i]))))
-            fixed=full[~(np.any(D.r[full]!=0,axis=1)|np.any(D.dr[full]!=0,axis=1))]
+            fixed=main_rows[~(np.any(D.r[main_rows]!=0,axis=1)|np.any(D.dr[main_rows]!=0,axis=1))]
             if len(fixed):
                 i=int(fixed[np.argmax(w[fixed])])
                 emit("actual-physical-position-fixed-outside-the-optimization-support",
                      peak=float(w[i]),t=float(D.t[i]),u=float(D.u[i]),window=[0.,F.cap],
                      actual_input=digest(selected),normalized_components=q[i].tolist(),
                      full_canonical_profile=profile,qualification="point observation on the nominal finite field")
+            if getattr(o,"background",None) is not None:
+                tail=main_rows[D.t[main_rows]>.72]
+                i=int(tail[np.argmax(w[tail])])
+                grad=D.gradient(i,1 if (q[i,0]+q[i,2])>=0 else -1,q)
+                slope=float(np.linalg.norm(grad))
+                if not slope>0:
+                    raise ArithmeticError("The new true full-length position cannot move the measured exterior peak")
+                emit("new-active-exterior-physical-row",xi=float(D.t[i]),angle=float(D.u[i]),peak=float(w[i]),shape_gradient=slope,profile=profile)
             emit("Sobolev-independent-ring-target-diagnostic",**ring.measure(D,q))
         prior,_=meter.prepare(W)
         emit("Sobolev-actual-parent",level=level+1,field=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
@@ -192,7 +230,9 @@ def solve(o):
             trials+=1
             path=o.work/f"sobolev-{level+1}-{trials}.npz"
             proof=o.work/f"sobolev-{level+1}-{trials}-geometry.json"
-            if o.rational_bounds is None:
+            if getattr(o,"background",None) is not None:
+                full.save_child(F,path,C,digest(selected),digest(Path(__file__)),o.nest_parent,nest)
+            elif o.rational_bounds is None:
                 read.history.save_exact(F,path,C,digest(selected),digest(Path(__file__)))
             else:
                 nest.save_child(F,path,C,digest(selected),digest(Path(__file__)),o.nest_parent)
@@ -212,6 +252,7 @@ def solve(o):
             if score[0]+2*spectral_margin>=old[0]*(1-1e-8) or max(score)+2*spectral_margin>=base*(1-1e-8):
                 continue
             row=dict(level=level+1,position=digest(path),previous=digest(selected),chart=F.ids[-1],frozen=F.ids[2],
+                     frozen_spatial_group=digest(o.background) if getattr(o,"background",None) is not None else None,
                      geometry=digest(proof),source=digest(Path(__file__)),basis_source=digest(Path(kernel.__file__)),
                      candidate=i,parameters=desc,external_alpha_hex=alpha.hex(),peaks=score,sites=site,
                      actual_signed_observations=now.tolist(),signed_observation_domain="finite quadrature of the nominal binary center" if o.rational_bounds is not None else "finite quadrature of the binary field",
@@ -236,9 +277,19 @@ def solve(o):
              chart_sha=F.ids[-1],chart=str(o.chart.resolve()),history=accepted)
     files={k:str(getattr(o,k).resolve()) for k in ("collar","port","frozen","seed","core","chart")}
     files["physical"]=str(selected.resolve())
+    if getattr(o,"background",None) is not None:
+        files["background"]=str(o.background.resolve())
     out.update(files=files,sha256={k:digest(Path(v)) for k,v in files.items()},
                exact_nest_parent=str(o.nest_parent.resolve()) if o.nest_parent is not None else None,
                rational_vs_nominal_jets=o.rational_bounds,terminal_whole_geometry=accepted[-1]["geometry"] if accepted else digest(o.work/"entire-parent.json"))
+    pred=o.nest_parent if o.nest192 else o.physical
+    cp=o.nest_parent if o.nest_parent is not None and pred!=o.nest_parent else None
+    cmp=dict(physical=pred,chart=o.chart,background=getattr(o,"background",None),nest_parent=cp)
+    out["comparison_parent"]={k:(str(v.resolve()) if v is not None else None) for k,v in cmp.items()}
+    out["comparison_parent_sha256"]={k:(digest(v) if v is not None else None) for k,v in cmp.items()}
+    out["exact_nest_parent_sha256"]=digest(o.nest_parent) if o.nest_parent is not None else None
+    out["terminal_common_grid_peak"]=float(D.scores(legacy.components(D.V,D.U))[0][0])
+    out["terminal_accepted_count"]=len(accepted)
     (o.work/"sobolev-result.json").write_text(json.dumps(out,indent=2)+"\n")
     emit("Sobolev-actual-result",**out)
     if o.fine_steps and o.rational_bounds is None:
@@ -258,6 +309,8 @@ def solve(o):
         cmd=[sys.executable,"-u",str(ROOT/"3f95_strong_99958_correlated_gram.py"),
              *[files[k] for k in ("collar","port","frozen","seed","core","physical","chart")],str(gram),
              "--angles",str(o.gram_angles),"--radial",str(o.gram_radial),"--depth",str(o.gram_depth),"--moments","--phase-witness"]
+        if getattr(o,"background",None) is not None:
+            cmd+=["--background",str(o.background)]
         if not o.gram_whole:
             cmd+=["--pilot-span",str(o.gram_pilot)]
         if o.nest_parent is not None:
@@ -265,6 +318,8 @@ def solve(o):
         if o.compare_initial:
             pred=o.nest_parent if o.nest192 else o.physical
             cmd+=["--coarse-physical",str(pred),"--coarse-chart",str(o.chart),"--coarse-angles",str(o.gram_angles)]
+            if getattr(o,"background",None) is not None:
+                cmd+=["--coarse-background",str(o.background)]
             if o.nest_parent is not None and pred!=o.nest_parent:
                 cmd+=["--coarse-nest-parent",str(o.nest_parent)]
         emit("actual-composed-direct-consumer",physical=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
@@ -277,6 +332,11 @@ def solve(o):
 def main(o):
     if o.mode=="manifest":
         data=json.loads(o.manifest.read_text())
+        if data["files"].get("background"):
+            fp=Path(data["files"]["background"])
+            if digest(fp)!=data["sha256"]["background"]:
+                raise ValueError("The immutable spatial correction differs")
+            o.background=fp
         if o.nest_parent is None and data.get("exact_nest_parent"):
             o.nest_parent=Path(data["exact_nest_parent"])
         for k in ("collar","port","frozen","seed","core","physical","chart"):
@@ -287,7 +347,7 @@ def main(o):
     if o.mode!="production":
         return solve(o)
     def dispatched(args):
-        for k in ("compare_initial","fine_steps","gram_whole","gram_pilot","gram_angles","gram_radial","gram_depth","nest192","nest_parent","steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
+        for k in ("open_full","background","compare_initial","fine_steps","gram_whole","gram_pilot","gram_angles","gram_radial","gram_depth","nest192","nest_parent","steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
                   "energy_angles","energy_modes","marker_angles","momenta","mark_limit","minimum_violation"):
             setattr(args,k,getattr(o,k))
         phase=args.work
@@ -360,6 +420,8 @@ if __name__=="__main__":
     c.add_argument("--new-physical",action="store_true")
     c.set_defaults(continuation_steps=0)
     for pars in (a,b,c):
+        pars.add_argument("--open-full",action="store_true",help="Freeze the current compact position and add a true full-length physical group")
+        pars.add_argument("--background",type=Path,help="The immutable compact group for an existing full-length position")
         pars.add_argument("--nest192",action="store_true",help="Start at the same exact position in the 192-span space")
         pars.add_argument("--nest-parent",type=Path,help="Original 96-span ancestor of an already nested physical field")
         pars.add_argument("--fine-steps",type=int,default=0,help="After 96 spans continue this actual winner at 192 on the same runner")
