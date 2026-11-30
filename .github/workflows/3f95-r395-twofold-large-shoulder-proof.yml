@@ -1,0 +1,45 @@
+name: R395 entire larger-amplitude twofold shoulders
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/3f95-r395-twofold-large-shoulder-proof.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-r395-twofold-large-shoulder-proof
+  cancel-in-progress: false
+jobs:
+  larger_shoulders:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - name: Read fixed physical and interval sources
+        uses: actions/checkout@v4
+        with:
+          ref: c5d99a26a1b763c654afa4bd182ad75c6a011ebd
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /topics/visible-flexible-closed-surface/scripts/
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - name: Install original numerical versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - name: Rebuild three larger physical inputs and prove each entire annulus
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+          M12_RECOVERY_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=topics/visible-flexible-closed-surface/scripts/3f95_r262_waist_twofold_large_ci.py
+          echo '679a5d968f937565939c62191ef23fad409ac37e2eee2117f30a1cf7fa06701f  '"$file" | sha256sum --check
+          python -u "$file"
