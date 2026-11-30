@@ -43,11 +43,53 @@ def physical_mesh(peak,p,t,u,shape,name):
     return m
 
 
+def coupled(peak,p,shape):
+    # This solve supplies position proposals. The original tensors, target and
+    # final six-grid/measure audit are used unchanged by the receiving search.
+    X=peak.X
+    clock=module("3f95_short_toroidal_chart_clock_continue")
+    saved_init,saved_matrices=X.Strain.__init__,X.Strain.matrices
+    prior_power,prior_ridge=getattr(X,"POWER",None),getattr(X,"RIDGE",None)
+    ps=np.asarray([q["peak"] for q in p.result["after"]])
+    u0=np.remainder(ps[:,1],2*np.pi/3)
+    t=np.unique(np.r_[0.,1.,(np.arange(151)+.379)/151,np.linspace(.02,.23,70),ps[:,0]])
+    u=np.unique(np.r_[(np.arange(115)+.417)*np.pi/(3*115),np.minimum(u0,2*np.pi/3-u0)])
+    try:
+        clock.clock(X)
+        X.POWER,X.RIDGE=1.75,.004
+        model=X.Strain(p,t,u,40,27)
+        c,audit=model.solution(250)
+        fit=X.correction(p,model,c,shape[0]+1,(shape[1]-2)//3)
+    finally:
+        X.Strain.__init__,X.Strain.matrices=saved_init,saved_matrices
+        for key,v in (("POWER",prior_power),("RIDGE",prior_ridge)):
+            if v is None:delattr(X,key)
+            else:setattr(X,key,v)
+    if fit.shape!=shape or not np.all(np.isfinite(fit)):
+        raise ArithmeticError("The projected coupled physical displacement is invalid")
+    m=(shape[1]-2)//3
+    mode=np.array([k for k in range(m+1) for ax in range(3) if k or ax!=1])
+    # Four disjoint frequency bands sum to the unscaled fitted position.
+    # Clamped endpoint two-jets are inherited by each column.
+    columns=[]
+    for lo,hi in ((0,4),(5,14),(15,35),(36,m)):
+        mask=(mode>=lo)&(mode<=hi)
+        q=np.zeros(shape);q[:,mask]=fit[:,mask]
+        mag=np.max(abs(q))
+        if mag>1e-14:columns.append(q*min(1.,2e-4/mag))
+    peak.emit("actual_coupled_material_and_normal_proposal",parent=p.result["selected_field"],
+              target=p.frozen.identity,coefficients=X.D.arrsha(fit),material_coefficients=X.D.arrsha(c),
+              physical_space=list(shape),columns=len(columns),samples=[len(t),len(u)],diagnostic=audit)
+    return columns
+
+
 def run():
     ap=argparse.ArgumentParser(add_help=False)
     ap.add_argument("--archive",type=Path,required=True)
     ap.add_argument("--with-marked-energies",action="store_true")
+    ap.add_argument("--coupled-strain",action="store_true")
     opt,_=ap.parse_known_args()
+    if opt.coupled_strain:sys.argv.remove("--coupled-strain")
     if opt.with_marked_energies:
         sys.argv.remove("--with-marked-energies")
         solver=module("3f95_short_toroidal_marked_peak_solve")
@@ -56,6 +98,7 @@ def run():
         peak=solver=module("3f95_short_toroidal_peak_stress")
     six=module("3f95_short_toroidal_chart_measure_six")
     original=peak.grids_for
+    original_columns=peak.stress.integral_directions
 
     def matched(p,shape):
         sd=opt.archive/"spectral-pairs"
@@ -81,10 +124,13 @@ def run():
         return meshes
 
     peak.grids_for=matched
+    if opt.coupled_strain:
+        peak.stress.integral_directions=lambda p,shape,inv:original_columns(p,shape,inv)+coupled(peak,p,shape)
     try:
         solver.main()
     finally:
         peak.grids_for=original
+        peak.stress.integral_directions=original_columns
 
 
 if __name__=="__main__":
