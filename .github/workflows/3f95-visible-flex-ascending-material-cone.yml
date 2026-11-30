@@ -1,4 +1,4 @@
-name: 3f95 physical latitude blocks and terminal curvature from the exact 08e4 crown
+name: 3f95 recentered two-sign nonlinear crown continuation from the exact 6514 field
 on:
   push:
     branches: [main]
@@ -124,7 +124,7 @@ jobs:
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           request=json.loads((r/"ascending-nested-request.json").read_bytes())
-          if request["kind"]!="latitude_crown_08e4" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
+          if request["kind"]!="recenter_crown_6514" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
               raise ValueError("The actual physical task is unspecified")
           if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",request["recipe"]):
               raise ValueError("The replay must be a recorded scalar-control JSON")
@@ -151,17 +151,21 @@ jobs:
               raise ValueError("Different actual released 8333 lineage")
           guarded=s.parent/"notes"/"2026-11-30-3f95-r262-4878-repair-and-four-cone-controls.json"
           append=s.parent/"notes"/"2026-11-30-3f95-r262-08e4-eight-verified-material-controls.json"
+          latitude=s.parent/"notes"/"2026-11-30-3f95-r262-6514-eight-latitude-controls.json"
           import hashlib
+          if hashlib.sha256(latitude.read_bytes()).hexdigest()!=req["latitude_sha256"]:
+              raise ValueError("Different actual 6514 latitude controls")
           if hashlib.sha256(append.read_bytes()).hexdigest()!=req["append_sha256"]:
               raise ValueError("Different eight actual 08e4 physical controls")
           if hashlib.sha256(guarded.read_bytes()).hexdigest()!=req["guarded_recipe_sha256"]:
               raise ValueError("Different four actual guarded controls")
           cmd=[sys.executable,"-u",s/"3f95_r262_ascending_released_curvature_repair.py","--manifest",r/"g07fine/manifest.json",
                "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json","--replay",r/"released64",
-               "--out",r/"guarded64","--guarded-recipe",guarded,"--append-recipe",append,"--append-sha",req["append_sha256"],"--latitude-cone","--steps",req["steps"]]
+               "--out",r/"guarded64","--guarded-recipe",guarded,"--append-recipe",append,"--append-sha",req["append_sha256"],"--latitude-cone","--latitude-recipe",latitude,"--latitude-sha",req["latitude_sha256"],"--tangent-majorant","--steps",req["steps"]]
           subprocess.run(list(map(str,cmd)),check=True)
           p=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=p["history"][-1]
-          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=12 or
+          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=20 or
+              p["history"][20]["field"]!=req["latitude_parent"] or p["history"][20]["coefficient"]!=req["latitude_coefficient"] or
               p["history"][12]["field"]!=req["actual_parent"] or p["history"][12]["coefficient"]!=req["actual_coefficient"] or
               p["history"][4]["field"]!=req["guarded_parent"] or p["history"][4]["coefficient"]!=req["guarded_coefficient"] or
               any(q["guard"]["K"]>p["prescribed_curvature_cap"] or q["guard"]["violation"] for q in p["history"])):
@@ -183,9 +187,9 @@ jobs:
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           p=r/"guarded64";data=json.loads((p/"guarded-result.json").read_bytes())
-          fixed=pathlib.Path(data["base_path"]);old=data["history"][12];cur=data["history"][-1]
-          if old["field"]!="08e4f74d2b4c6a132a333749ffece7af848de72dc557405bb2606a62c1ffc055":
-              raise ValueError("The actual 08e4 position was not restored")
+          fixed=pathlib.Path(data["base_path"]);old=data["history"][20];cur=data["history"][-1]
+          if old["field"]!="6514c47b6ffa040df0a345a7f8c4e3a5fd73cb57b0487e51bf96a97c65af5d96":
+              raise ValueError("The actual 6514 position was not restored")
           if data["new_steps"]==0:
               print(json.dumps(dict(stage="no_new_guarded_child",field=old["field"],coefficient=old["coefficient"])))
               sys.exit(0)
