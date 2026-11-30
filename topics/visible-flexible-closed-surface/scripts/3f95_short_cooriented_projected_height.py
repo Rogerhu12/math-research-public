@@ -88,7 +88,7 @@ def normstep(M,rhs):
     return scale*np.linalg.solve(M*scale[:,None]*scale[None,:]+1e-6*np.eye(len(scale)),rhs*scale)
 
 
-def candidates(grid,j,c,J):
+def candidates(grid,j,c,J,return_system=False):
     m=grid.m;g=grid.g;p=grid.position(j,c);_,V,U=p[:3]
     # The plane solve is differentiated about the same old in-plane tangent at
     # every height, so its value and its derivative form one fixed proposal map.
@@ -119,6 +119,8 @@ def candidates(grid,j,c,J):
     mah=D.combine(m[1:],list(grad)+list(q))
     Gma=(mah.T@mah).toarray();rma=np.asarray(mah.T@ma).ravel()
     curvature=(m[3].T@m[3]+.5*(m[4].T@m[4])+m[5].T@m[5]).toarray()
+    if return_system:
+        return mat,rhs,Gma,rma,curvature,dc,W
     out=[]
     for gain,reg in [(0.,2e-5),(2e-5,2e-5),(8e-5,6e-5)]:
         A=mat.copy();rr=rhs.copy();A[:-1,:-1]+=gain**2*Gma+reg**2*curvature;rr[:-1]-=gain**2*rma
