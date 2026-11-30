@@ -1,0 +1,122 @@
+name: R937 radial harmonic area transport and physical strip updates on the independent 42-step shell
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r937_true_stripwise_affine_spatial_steps_from_the_independent_harmonic_moment_shape.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r937_measure_and_vary_the_radial_distribution_of_harmonic_area.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r937_follow_the_radial_harmonic_area_distribution_on_the_independent_forty_two_step_surface.py'
+      - '.github/workflows/visible-r937-harmonic-radial-area-distribution-and-physical-strip-updates-from-independent-forty-two.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fixed-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/r937-global-cartesian-projection-from-seven-actual-steps-20261130.json
+            /topics/visible-flex-new-mechanism/computations/r937-complete-controlled-return-and-two-sided-arclength-descent-20261130.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Receive the retained first contact update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15342010767/zip > "$RUNNER_TEMP/twenty.zip"
+          echo '83edddb6086371c3f2ce4dbbe6c61ef53cdfdf873c5c46fbef78e0e5aa8b43b0  twenty.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Install scientific runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the accepted contact increment and both physical derivative probes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15336363104/zip > "$RUNNER_TEMP/previous-contact.part"
+          echo 'c378495b95fe237d371e856c92bf08d6ab788e651db57ce92527a6328eb2d31b  previous-contact.part' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          mv "$RUNNER_TEMP/previous-contact.part" "$RUNNER_TEMP/previous-contact.zip"
+      - name: Receive the actual accepted Cartesian shape
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15334528170/zip > "$RUNNER_TEMP/accepted-cartesian.part"
+          echo '83c0f5d05d5f2561533b8f5c7a5cf60c1733a89dc229bac6131fa4f8c1921494  accepted-cartesian.part' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          mv "$RUNNER_TEMP/accepted-cartesian.part" "$RUNNER_TEMP/accepted-cartesian.zip"
+      - name: Receive the six accepted physical sweeps
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15337667498/zip > "$RUNNER_TEMP/six-swept.zip"
+          echo '4a13b239943f119929fded62190999b2538d017fc75c8f2d985489cee6edde4c  six-swept.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Receive the actual accepted global-arclength continuation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15338533848/zip > "$RUNNER_TEMP/arclength.zip"
+          echo '18cff53b10b50c41ce2829b90f0069c8f4c2133b8411b617f7b723bae4bcbb64  arclength.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Receive both accepted full spatial updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15339798287/zip > "$RUNNER_TEMP/twelve.zip"
+          echo 'e25fb525b97e5b637d3c245fc03b7b2f09c9302fb766dbe3f8aa5ca9e9b329c8  twelve.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Receive all five newer accepted physical updates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15340214403/zip > "$RUNNER_TEMP/seventeen.zip"
+          echo '4f0d8140dd02255fde9fcf58c84b97246c40c7ca7b6518f9b8bb39d8e9ca120f  seventeen.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Receive the four actual physical increments and the fifth unsuccessful derivative record
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15342259130/zip > "$RUNNER_TEMP/twenty-four.zip"
+          echo '0e2e0902aa691512babe5b8a3c57330b540123e7b1f1a5ea801b38bad913dd1b  twenty-four.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Restore four accepted limiting-radius corrections at the actual two contact bands
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15343887029/zip > "$RUNNER_TEMP/limiting-radius.zip"
+          echo 'dd7622d807c5083e0c17fd87fd1cc05492425773567b2eec525a87037ba08ec6  limiting-radius.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Restore the two accepted descendants of the common spatial iterate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15344351442/zip > "$RUNNER_TEMP/true-peaks.zip"
+          echo 'dda13d19da2048ab2d6ffd48577ca1262f215482d4c3726f91baf755ffc1b8c5  true-peaks.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15345914072/zip > "$RUNNER_TEMP/spatial.zip"
+          echo 'e53bd700af70a0661e333036bb0a58243576c020792a845f8a2bdc7459053f2a  spatial.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15346082150/zip > "$RUNNER_TEMP/thomson.zip"
+          echo '8eef67116b273be8fc332840830f0276a2e47cef72282844a66d60b6bd3abe0c  thomson.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15352769221/zip > "$RUNNER_TEMP/actual41.zip"
+          echo '01efc6b2ee8ba8e35094da1d270a7e10fb1d6559d95b73d1ce818a679d938316  actual41.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+          unzip -p "$RUNNER_TEMP/actual41.zip" summary.json | jq -c '{base_spatial_steps,accepted,complete,error}'
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15356213173/zip > "$RUNNER_TEMP/harmonic-pair.zip"
+          echo '09f04ac7624f1763b35a56384678b47a7f4e88c32c54d8feff71583a84b99d59  harmonic-pair.zip' | (cd "$RUNNER_TEMP" && sha256sum -c -)
+      - name: Measure the radial area mismatch and try complete spatial strip deformations on the independent 42-step shape
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r937_follow_the_radial_harmonic_area_distribution_on_the_independent_forty_two_step_surface.py
+          topics/visible-flex-new-mechanism/computations/r937-complete-controlled-return-and-two-sided-arclength-descent-20261130.json
+          "$RUNNER_TEMP/accepted-cartesian.zip" "$RUNNER_TEMP/previous-contact.zip"
+          "$RUNNER_TEMP/six-swept.zip" "$RUNNER_TEMP/arclength.zip"
+          "$RUNNER_TEMP/twelve.zip" "$RUNNER_TEMP/seventeen.zip" "$RUNNER_TEMP/twenty.zip" "$RUNNER_TEMP/twenty-four.zip" "$RUNNER_TEMP/limiting-radius.zip" dd7622d807c5083e0c17fd87fd1cc05492425773567b2eec525a87037ba08ec6 "$RUNNER_TEMP/true-peaks.zip" "$RUNNER_TEMP/spatial.zip" "$RUNNER_TEMP/thomson.zip" 8eef67116b273be8fc332840830f0276a2e47cef72282844a66d60b6bd3abe0c "$RUNNER_TEMP/actual41.zip" "$RUNNER_TEMP/harmonic-pair.zip" "$RUNNER_TEMP/r937-independent-forty-two-physical-step-for-radial-area-distribution"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r937-independent-forty-two-physical-step-for-radial-area-distribution
+          path: ${{ runner.temp }}/r937-independent-forty-two-physical-step-for-radial-area-distribution
+          if-no-files-found: warn
+          retention-days: 7

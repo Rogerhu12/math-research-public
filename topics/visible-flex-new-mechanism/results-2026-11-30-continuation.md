@@ -151,3 +151,7 @@
 ## R937：调和矩的目标残差后验
 
 [原调和矩完整论文](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)新增一般C²径向权的双势残差后验：真实伴随带号交项、周期H(div)共边通量、源/通量残差与混合二阶余项；具体P1采用精确turn周期。新公开Actions仅在真实41形状上作有向三角积分，尚无严格排除或完成声明。
+
+## R937：固定度量的调和径向面积分布
+
+[完整证明](results/R937-the-radial-area-distribution-of-harmonic-measure-on-a-fixed-annulus.md)给任意保端登记下物理调和测度的径向W1界、归一TV锐常数、试势误差和一个Cartesian伴随。新真实42广支空间计算据此选方向；尚无连续排除或合格族。
