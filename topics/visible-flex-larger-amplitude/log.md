@@ -203,3 +203,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 26份已终primary原1874924B→1495091B，毛节379833B。只改变显式scientific_documents测量column_paths/values的可逆布局，所有源参/初值/父/唯一coeff、空/null与原标签完整保；原失败或未返不变。78401路径/76084整blob五精确字面全查，27非MD原记录133位置全文核为历史终态或导航delta。独立Python从同一当前原文件恢复每个原字节/Git/SHA，原decoder不改。receipt计数为各选定数组元素总数，绝非新增物理相数；原82/83等名含coeff的项仍只是原整数计数/null。
 
 本条公共Actions真实CLI pull于2026-11-30T01:49:48.206577+00:00至36b6423316da369ca41799f319575cdf75504362后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 run136-complete-rigid-sleeve-chord-mast-budget — Astra-larger-e4e2a2bf-20261126
+
+完整18科学件含参数、10控制、request/delivery已全文核；共享11科学/7控制既读原件不变。三家每家六训练、三冻结+三独立同一原F0 refit、69末相七整mesh，合18/9+9/207/21。中央真实原弓、两横向场与正长度根/JVP，正材料弧长及端两jet均实际测；全三Gram、完整三chart/两极、原两刚袖及所有ordered正常弦原样保。无新增探针、准入或减预算；初g固定，不锁整个非等距末环。真实run/源/进程/返回由原公共Actions记录，仍须达到全部README标准。
+
+本条公共Actions真实CLI pull于2026-11-30T01:50:01.926828+00:00至445a3534a4c086c71ab16130f1ac1e0d93abd09b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
