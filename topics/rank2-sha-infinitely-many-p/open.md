@@ -209,3 +209,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：完整 Heegner 和在同一物理 p 位的对数界（2026-11-30）
 
 实际旧类关系的根条件可同时使单循环商的两个 p 位全裂。对固定真正有理点 P，保留 d=v_p(p⁻¹log P)，原整多项式的精确首项给除至多 δ+d 个阶以外的完整角色对数上界 δ+d+t/φ(p^j)。普通分支可用弱逼近选辅助 K 和实际负点，使两 p 位的归一对数为单位，从而每一阶都精确等于 t/φ(p^j)。根补入 M0≥m，所有整数除法先在同 C_j 内下降；没有对大环类域局部饱和或有理点非 Wieferich 作假设。t 仍取决于 Selmer 维数，主命题未闭。 [完整证明](results/R1084-single-physical-p-adic-logs-of-full-heegner-sums.md)。
+
+### R1084：严格单循环 Selmer 范数的精确局部成本（2026-11-30）
+
+在明确的 degree-p、局部无 p-torsion、Sel_ϖ(A)=ky 及 faithful 真 MW 非零假设下，实际范数核的饱和 O-格给所有 exact compact 范数提升相同局部深度 floor((e−1)/(p−1))，因此没有整 p-strict 范数提升。通常 Sha 的有限非整除商指数满足 e_C≤e_K+1，遂给任意 finite strict 范数层数上界 e_K+2+floor((e−1)/(p−1))。这里 e_K 只量 Sha/Div，不假定原全 Sha 有限；已有一阶 strict 网格也未因此自动提升到任意整深度。 [完整证明](results/R1084-exact-local-cost-of-a-strict-cyclic-selmer-norm.md)。
