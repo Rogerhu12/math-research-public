@@ -15,7 +15,7 @@ def diff(v):
     return np.fft.ifft((1j*k)[:,None]*np.fft.fft(v,axis=0),axis=0).real
 
 
-def propagate(obj,flow,s,y,dy,N,r,mean_height=0.,project_modes=None):
+def propagate(obj,flow,s,y,dy,N,r,mean_height=0.,project_modes=None,with_ruling_rate=False):
     B,B1,B2=flow.basis(N)
     fr,sp,_=flow.velocity_s(np.array([s]),y[:,None],dy[:,None],B1,B2)
     g=fr["geo"]
@@ -86,6 +86,11 @@ def propagate(obj,flow,s,y,dy,N,r,mean_height=0.,project_modes=None):
     def circle(val):
         interp=CubicSpline(np.r_[unwrapped,2*np.pi],np.vstack((val,val[0])),axis=0,bc_type="periodic")
         return interp(np.mod(psi-th[0],2*np.pi))
+    if with_ruling_rate:
+        # d(theta)/dr on this same generator in the unrolled cone with R=r*sqrt(E).
+        vr0=-strip*R/np.sqrt(disc)
+        theta_r=strip*R0*t*vr0/R**2
+        return (circle(X),circle(Xr),circle(theta_r[:,None])[:,0]),stats
     return (circle(X),circle(Xr)),stats
 
 
