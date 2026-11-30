@@ -1,5 +1,9 @@
 # 结论索引
 
+- [R429：逐纬准确G的完整闭族及真实严格精化](results/R429-exact-parallel-metric-and-closed-physical-refinement.md)（已证明、未达1ppm）：同原R395 g，真实3962全域U<.014799055<父真L .015002131，自己reach≥.37、D<3.691074、δmat/D>.05641、δE>0；三实际STL各<3.63MB逐面整数核且已交付。
+
+- [R430：固定大幅双谐整个原肩的三次全域严格精化](results/R430-three-strict-fixed-metric-refinements-of-the-large-motion-shoulder.md)（已证明的带边输入）：同原g/入口/144径片，72→96→108→144三次严格分离到U<9.105897e−13；末自己K<2.283416870和水平单叶，联合内领K<2.324427、全O3材料下界>.208422878。整闭返回带仍须另证。
+
 
 > 2026-11-09：下列R1/R2的δ均为δ_E。新版基础目标改为δ_hold≥.05D且δ_E>0，旧定理仍成立。
 
