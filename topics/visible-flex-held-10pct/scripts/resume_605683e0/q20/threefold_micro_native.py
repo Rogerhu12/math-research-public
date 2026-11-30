@@ -23,6 +23,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("original","design","work"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--annulus",type=Path)
+    p.add_argument("--warm-manifest",type=Path,help="Native manifest of the archived warm response")
     p.add_argument("--warm",type=Path,help="Accepted identical-metric full native response packet")
     a=p.parse_args();work=a.work.resolve();events=work/"events";events.mkdir()
     graph=original.unique(a.original,"linear-graph.json");port=graph.parent/"solver-port.json";cfgfile=graph.parent/"config.json"
@@ -42,7 +43,11 @@ def main():
     assert len(H)==24 and max(map(abs,H))>0 and all(math.isfinite(x) for x in H)
     warm_sha=None
     if a.warm:
-        read_physical_packet(a.warm,d,original.hashfile(designfile))
+        prior=read_physical_packet(a.warm,d,original.hashfile(designfile))
+        old_manifest=a.warm_manifest or a.warm.parent/"native-manifest.json"
+        old_digest=original.hashfile(old_manifest)
+        if prior["response"]["checkpoint"]["parameters"]["nativeBatchManifestSHA256"]!=old_digest:
+            raise ValueError("Archive manifest and original returned state differ")
         warm_sha=original.hashfile(a.warm)
     original.instrument(chord/"scripts")
     worker=chord/"scripts/950f-tail-stage-port-v3.mjs"
@@ -55,7 +60,7 @@ def main():
     if a.warm:
         same_grid="""if(process.env.M3_MICRO_WARM){
  const raw=fs.readFileSync(process.env.M3_MICRO_WARM),cp=JSON.parse(zlib.gunzipSync(raw)).response.checkpoint;
- const current={...dn.tail.parameters,shootingAlgorithm:'bounded-chord-v1',chordMaxCorrections:cfg.chordMaxCorrections,finalStageJacobian:'fresh-original'};
+ const current={...dn.tail.parameters,nativeBatchManifestSHA256:process.env.M3_MICRO_WARM_MANIFEST,shootingAlgorithm:'bounded-chord-v1',chordMaxCorrections:cfg.chordMaxCorrections,finalStageJacobian:'fresh-original'};
  const keys=new Set([...Object.keys(current),...Object.keys(cp.parameters)]);
  const diff=[...keys].filter(k=>k!=='traceFile'&&JSON.stringify(cp.parameters[k])!==JSON.stringify(current[k]));
  if(diff.length||JSON.stringify(cp.rawNode)!==JSON.stringify(dn.tail.rawNode)){
@@ -77,6 +82,17 @@ if(cfg.initialCheckpoint){"""
     cfg.update(microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
                maxIterations=12,solveTolerance=min(cfg.get("solveTolerance",2e-10),1e-9),traceFile=str(work/"worker-trace.jsonl"))
     config=work/"runtime.json";original.dump(config,cfg);manifest=native/"native-manifest.json";root=native/"repro/source-root"
+    if a.warm:
+        old=original.read(old_manifest);fresh=original.read(manifest)
+        if old["fixed_scope"]!=fresh["fixed_scope"] or old["installer"]["sha256"]!=fresh["installer"]["sha256"]:
+            raise ValueError("Different native arithmetic or installation algorithm")
+        for key in ("executable","cpp","header","parallel_wrapper"):
+            if old["native_files"][key]["sha256"]!=fresh["native_files"][key]["sha256"]:
+                raise ValueError("Different native scientific solver binary/source: "+key)
+        for name in ("950f-tail-stage-core.mjs","950f-tail-stage-split.mjs","950f-tail-subdivision.mjs","threefold_micro_scale.mjs"):
+            def hashes(doc):
+                return sorted(v["sha256"] for v in doc["owned_sources"] if Path(v["path"]).name==name)
+            if not hashes(old) or hashes(old)!=hashes(fresh):raise ValueError("Different physical kernel: "+name)
     source=work/"actual-binding.json"
     original.dump(source,dict(template_config=CONFIG,template_port=PORT,template_graph=GRAPH,covariance="mu'=gamma*h^8*mu",
          source_true_regular_field=d["actual_regular_field"],fixed_connector=original.hashfile(designfile),
@@ -87,7 +103,7 @@ if(cfg.initialCheckpoint){"""
         VISIBLE_FLEX_NATIVE_RUN_DIR=str(work/"native-fields"),VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
         VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(SCRIPTS/"nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py"),
         M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=GRAPH,M3_FULL_EVENTS=str(events),M3_FULL_SOURCE=str(source))
-    if a.warm:env.update(M3_MICRO_WARM=str(a.warm.resolve()),M3_MICRO_WARM_SHA=warm_sha)
+    if a.warm:env.update(M3_MICRO_WARM=str(a.warm.resolve()),M3_MICRO_WARM_SHA=warm_sha,M3_MICRO_WARM_MANIFEST=old_digest)
     for key in ("LD_LIBRARY_PATH","LD_PRELOAD"):env.pop(key,None)
     with subprocess.Popen(["node","--max-old-space-size=9000",native/"scripts/950f-tail-stage-port-v3.mjs",config],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
         ready=json.loads(proc.stdout.readline());c=ready["cut"];par=ready["parameters"]
@@ -107,6 +123,7 @@ if(cfg.initialCheckpoint){"""
             if response.get("event")!="saved_original_iteration":break
             original.publish(Path(response["folder"]))
         folder=events/"full-return";folder.mkdir()
+        shutil.copyfile(manifest,folder/"native-manifest.json")
         packet=dict(config=cfg,request=req,response=response,source=original.read(source))
         checkpoint=folder/"packet.json.gz";checkpoint.write_bytes(gzip.compress(json.dumps(packet,separators=(",",":"),allow_nan=False).encode(),mtime=0))
         accepted=response.get("converged") is True

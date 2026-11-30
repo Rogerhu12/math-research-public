@@ -23,8 +23,9 @@ def script(name,*args):
 
 class NativeMicroShooting:
     """Reuses an installed, pristine chord tree and executable; only the full physical field changes."""
-    def __init__(self,original_artifact,prepared):
+    def __init__(self,original_artifact,prepared,warm_manifest=None):
         self.original=Path(original_artifact).resolve()
+        self.first_manifest=Path(warm_manifest).resolve() if warm_manifest else None
         self.prepared=Path(prepared).resolve()
         if not (self.prepared/"frozen_flow_batch").is_file() or not (self.prepared/"chord-source/scripts/950f-tail-stage-port-v3.mjs").is_file():
             raise ValueError("Provide the source installation directly before original.instrument")
@@ -32,8 +33,11 @@ class NativeMicroShooting:
         destination.mkdir()
         shutil.copytree(self.prepared/"chord-source",destination/"chord-source",symlinks=True)
         (destination/"frozen_flow_batch").symlink_to(self.prepared/"frozen_flow_batch")
+        manifest=previous.parent/"native-manifest.json"
+        if not manifest.is_file():manifest=self.first_manifest
+        if manifest is None:raise ValueError("The first legacy seed requires its published native manifest")
         script("threefold_micro_native.py","--original",self.original,"--design",design,"--annulus",annulus,
-               "--warm",previous,"--work",destination)
+               "--warm",previous,"--warm-manifest",manifest,"--work",destination)
         return destination/"events/full-return/packet.json.gz"
 
 class MicroAnnularDN:
