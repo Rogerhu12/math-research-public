@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **完整纯证明／真 P13、H8 的 D 尺度一次两行与共同尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md)。真M△+δ(peᵀ+epᵀ)极化使δ²按原P13普通倍消去；完整FP/FH含r4²、ε0、εm和λ。给两行A0+A1δ/B0+B1δ及无新头Ω原节点返回，所有零头/实际K位置/尺度仍保；数学0，未宣称原图空，未重开Sy960冻结尾。
+
 - **实际普通必要覆盖／整个 J0 全十五来源的 C57 首次返回** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-full-fifteen-first-ordinary-C57-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-full-fifteen-first-ordinary-C57-cover.md)，[完整元数据](notes/2026-11-30-Jzero-full15-fixed8-FIRST-metadata-8542.json)。唯一0.214356407s/exit0，固定八序gcd为3,0,0,0,0,0,0,0；Dclear64=Kpaid7·C57及全部15真实DEN/RAW/Quad实际返回。只PB/PB1乘子非零，仅剥既付纯x支撑，所有未知纤维与原重数保留；得到C57∈(I,J0)，尚未排空J0。
 
 - **新 FIRST 登记／整个 J0 原面全十五来源与固定八序的普通清算** — [完整输入](notes/R150-unit32-entire-Jzero-full15-fixed8-QxD-original-ordinary-first-input.md)，[源码](notes/R150-unit32-entire-Jzero-full15-fixed8-QxD-original-ordinary-first.py)。根全文审933+728行；完整原五行/Quad/15真NUMDEN、原PB1/EB头核对后固定八序与唯一S^deg(gD)，物理五因子，纯x仅剥Sphys·J3，不借新x付款。120s/1GiB/135含全部，数学执行前0次；本次覆盖/排空尚待实际返回。

@@ -1,0 +1,32 @@
+{
+  "number": 4054,
+  "message": "ISP 4054: derive true P13 H8 linear D-scale pair with all scale errors",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-P13-H8-pure-4054-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-P13-H8-pure-4054-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4054真P13/H8消δ²、保r4²与原尺度；4053 J0 C57待全域；前读996028376dbfd9fb20a3b40986e7d41eb2be5fcd；Sy960尾冻。HB负权/真位置线性及3+2双头纯核续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0已有Λ/α/(2b±1)/标记S，4037 A/C四位置和4041有序RZ真K运输沿用；[4051真B23首一b二次与33源66列](results/R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md)保fhat−f=−c²EG/2、全原amplitude/支撑，HBx0仍开，负单位权与无新头b线性纯核续。三邻u0分歧4050实际eta16、全纯支撑/ell/四源/30列/Sy960/普通尾冻结。新[4054真P13/H8全误差两行δ一次模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md)：M=M△+δ(peᵀ+epᵀ)真极化，P13=3(A+B)+(3/2)βδ，N8=n8+dδ(2A+B+c3Lp)+(d−1/2)βδ²；减2(2d−1)δ/3·FP13消FH8的δ²，得A0+A1δ/B0+B1δ，零头面全保、不倒β/C。Ξ=2C(A+B)−βn8，原ε0/M1零时只得2λ³Ξ=βr4²；与整原节点EA给Ω=2vA³Ξ+βPA r4²及完整普通回返。原RH8的r4²/共λ/γ/D恢复全留，数学0；继续新Dmean/Nw旧单位头与真实K边，不重开3971/3988/4049尾。"
+    ]
+  ],
+  "indexEntry": "- **完整纯证明／真 P13、H8 的 D 尺度一次两行与共同尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md)。真M△+δ(peᵀ+epᵀ)极化使δ²按原P13普通倍消去；完整FP/FH含r4²、ε0、εm和λ。给两行A0+A1δ/B0+B1δ及无新头Ω原节点返回，所有零头/实际K位置/尺度仍保；数学0，未宣称原图空，未重开Sy960冻结尾。",
+  "logLines": [
+    "4054完整纯稿blob168a3ac8e2f610038325980feceeb245f3283872，11700B/426行，SHA256 6f005ddd4ca110dfea96fb14cbb0717e32c9be33029f00fd14f0af5889be31ee。根全文与三条实际极化、半极化系数、δ²三角消去、εm/RH8/r4²及Ω原节点回返独立核完；数学程序执行0次。",
+    "同原M△+δ(peᵀ+epᵀ)，P3(p,p,e)=dJp/2，2N△,B(p,e)=dLp，2N*,B(p,e)=d(d−1/2)Jp。β=dc3Jp，C=A+(1−d)B+dc3Lp，P13=3(A+B)+(3/2)βδ，Z8=N8−(2d−1)δP13/3=n8+δC；无β/C/零头逆。",
+    "原FP13/FH8全保ε0、M1、εm=M1+dδε0和λ；RH8=r4²+2ε0r3不可删。H8new=FH8−2(2d−1)δFP13/3给两条δ一次；Ξ=2C(A+B)−βn8的完整原身份给商上2λ³Ξ=βr4²，非Ξ=0。与EA=λ³PA+vA³合成Ω=2vA³Ξ+βPA r4²，全文列ε0/εm误差，未倒PA/λ/新头。",
+    "4050资源失败的全纯位置支撑/ell/四源/30列/Sy960/普通回填尾仍冻结；本篇是真更低原系数输入，不重复该目标。原γD、尺度、moment/ED及同Sym15/Sym10全部差由有限多项式差商回填；整图未闭。下一真Dmean/Nw可望用旧单位dgD²头回真实边，不作程序试算。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P13-H8-original-linear-D-scale-pair.md",
+      "blob": "168a3ac8e2f610038325980feceeb245f3283872",
+      "sha256": "6f005ddd4ca110dfea96fb14cbb0717e32c9be33029f00fd14f0af5889be31ee"
+    }
+  ]
+}
