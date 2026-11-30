@@ -187,3 +187,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一M的每个循环D_i/F使有限Sha的全部既有Smith指数恰升一且不添p块；M/U既有指数升一，全部新p块由原标记数R和可除余秩d精确计数，完整Brauer比p^{(p−1)(d+2)}。 [完整证明](../results/R1084-the-complete-finite-smith-comparison-in-the-same-compositum.md)。
 
 已证明：原完整负959权四图的首个整商等于实际J0(32p³)双端加权完整导子p属轨的Kummer；全旧主除子与模p²系数包含均付，非零精确检测v_p(t_p)=1。 [完整证明](../results/R1082-the-divided-weight-four-graph-on-the-three-edge-jacobian.md)。
+
+已证明：同一真双支整代数R有Heegner比H∈R，完整Betti比W=4H²；原t_p/p=−2(m_D/m7)H′(0) modp。局部模p变形与原第三Betti读数同一非零门。 [完整证明](../results/R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md)。
