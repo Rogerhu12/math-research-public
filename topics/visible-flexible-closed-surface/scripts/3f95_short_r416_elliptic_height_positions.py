@@ -107,10 +107,10 @@ def elliptic(g,j,c,sense):
 
 
 def main(args):
-    N.Fixed=Material;tab=None;phase_grid=np.linspace(0,np.pi,2*args.phases-1)
+    N.Fixed=Material;N.PARENT=TABLE;args.parent_name='R416_actual_closed_parent';args.parent_parameters={'native_quadrature':5,'full_true_six_jets':True};tab=None;phase_grid=np.linspace(0,np.pi,2*args.phases-1)
     def read(t,grids):
         nonlocal tab
-        if tab is None:tab=Table(grids,phase_grid,tmp.name)
+        if tab is None:tab=Table(grids,phase_grid,folder)
         return tab.read(t,grids)
     def directions(a,j,c,P,b,jb):
         mat,rhs,ma,rma,curv,dc,W=H.candidates(a,j,c,P,True)
@@ -135,14 +135,9 @@ def main(args):
                 rho=peak*gain/med;w,_,_=E.dual(Q,bb,rho)
                 out.append(('elliptic-'+str((branch,gain)),-rho*(w@inv)))
         return out,dc
-    with tempfile.TemporaryDirectory(prefix='r416-full-heights-') as d:
-        tmp=SimpleFolder(d);N.read_fields=read;N.directions=directions
-        try:N.main(args)
-        finally:N.read_fields=None
-
-
-class SimpleFolder:
-    def __init__(self,name):self.name=name
+    with tempfile.TemporaryDirectory(prefix='r416-full-heights-') as folder:
+        N.read_fields=read;N.directions=directions
+        N.main(args)
 
 
 if __name__=='__main__':
