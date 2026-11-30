@@ -163,7 +163,6 @@ root于2026-11-30T18:02:34.588431+00:00在公共Actions临时partial sparse clon
 - **R1206。** R1206真有限q=±.30新原g：两全帽三Gram及整角行exact，reach>.295/D0<2.28/held>.535/闭H径≥.56；两端镜像，中相体积证δE>0。全帽材料距条件及两端每经线总长相同仍不消壁mixed>.80；上rim邻正K的定向II反号排硬帽exact连续填充，未量化ppm。4879B六jet源完整，未运行；后继须改原g/约束。
 
 - **R1208。** R1208对R1206原g/闭H给任意C²精确等距浸入的全像held<.160≤.080D，允许两帽和全部界面自由，连embedding/reach都无需假设。真上下K>0连通肩从H同位延拓，固定直线段，再用两条真实近弦控制剩余负K盘；不外推ppm。该原g/Grip已被排，继续换输入。
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 7886560b81775e8bc0b5e59acb040b8478b17b9f
 <!--run152-r1193-whole-fixed-metric-cap-and-rim-->152 [实测](notes/run152-r1193-whole-fixed-metric-cap-and-rim-46475288499-1.json) 双README真pull 32453f962477ecb71b477d601541161f385570ba
 <!--run152-r1193-whole-fixed-metric-signed-sheets-->152 [实测](notes/run152-r1193-whole-fixed-metric-signed-sheets-46475288499-1.json) 双README真pull 1cfb2d42dbf76917a7c7643055b12f76d975a306
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 43f4bc5da0a2abf8780ccb74da5ac3fc576ba8c8
@@ -171,3 +170,4 @@ root于2026-11-30T18:02:34.588431+00:00在公共Actions临时partial sparse clon
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull 35bad3df15dba8d8c7e773c2391ff47186ed8db3
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull c11b2016b7094b61b511d2caef287a8ac97848c8
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 67b47d29a13186d3eedb510d2cde95d815336ae5
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull d65d361da4baaf77e7cfd6dce221485e40e3d84a
