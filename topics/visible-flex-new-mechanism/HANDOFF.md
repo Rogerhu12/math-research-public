@@ -54,6 +54,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [完整U嵌入](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从同一初形构造解析quarter的δmat≥.819与δE>.020；凸投影证完整嵌入种，未授同g/reach。实际有限新原函数与后续空间修正须另查。六件释放源只锁两quarter点、下端一点及旧marks；其余上下片/外壁/转区全XYZ可动。
 [U真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md) run46499498762为20工作/25试/31563349686新ns，官档15415966457，真数组047e667b…。末双点下界.8329863、两手性binary下界1.011177；η18.0104/独18.1852，工作κτ20.219945在(.4208333333,2.8256223816)，独网漏峰。真5/32比较通过，所有实际坏点/邻点进入后继；同g/reach未获。
 
+R938五件真实多轮后继直接读U20官档15415966457/047e667b…：原U保原三点与真修正；宽U仅把新运动半径/入口改11/40、1/20，换7/32两quarter点并将真实父修正投到新三点零空间。两支保持原λ4 F0/g，原profile EPS不变；各28 sweep/1300秒，所有实际工作/独立峰及邻点进三网。全XYZ增加窄宽Gaussian与U−F0真实六迹列，全部Gram/两谱/双序球同解；只是新科学源，尚未返回。
+
 ## 持续工作
 
 所有新实体必须全体读三Gram、两主曲率、双序两号全相球、同标配准和独立像非全等；有限点结果不冒连续界。原证明、拒绝、费账、未解子问题及范围在open/results/notes保持，不重做。根/题README每次实际pull全部轮次核对，逐结论真push，非快进循环rebase。解决一项接下一项，不以时限、中间结果或某个输入失败结束。
