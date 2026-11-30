@@ -84,3 +84,8 @@
 - 新shared strong-sobolev.yml b08cf386/trigger4fe4ab63，实际run46331015513于00:47:40 UTC开始；request中的00:53是录入时误估，实际触发时间以本条和GitHub run元数据为准。先同job最新smoke，读取原失败job141540923098日志的四compact控制，再真实完整W96一步与准确W192四步，保原全部网和新结/中点guard，各场自身全几何，末场--gram-whole --compare-initial直接消费实际文件。实际新输入必须自绑完整g，错误源或损坏日志不能当新分支。未来Green控制仅stdout，不把系数/数组入Git或artifact。
 - 原主失败job、两个短job所有实际双库literal pull及三README blob已入37db553c。最新成功短job公00:45:59、私00:46:37均未变，最迟01:45 UTC再pull。前短request中的00:48同为误估，实际触发/拉取以原日志为准。恢复代理00:46再实调exec仍不可用，继续真实CI和小文本提交。
 - 峰值run46327994683已完成求解、真实组合包、15×18原实体核对及同g96真点；其末场连续全域正在付，接受数与实际目标尚未从终局日志核读，不预报改善。三stage独立全域及上行两真作业仍继续。
+
+2026-11-30 01:03 UTC｜Astra-visible-flex-3f95e8ce-20261129
+- shared toroidal-marked-smoke.yml daec34ff/triggerb2b9e035实际run46331978714/job141563668558已完整成功。根直接读540×97真实弱导数：同175×278位移基产生非零物理列，FD误差1.81782e−15、0/1/2jet转移相对误差≤5.91e−14，真正非线性矩阵信号.001377951822→.001372701669；这是夹具、非生产环面结论。完整上下圈能量源码及最终同系数门已由根、strong、recovery分别核读。
+- shared toroidal-marked.yml 5d7d79e3/trigger3c3429ea开始新实际物理续解。原完整峰值祖先严格用41ece2da旧树恢复，新增marked方向及自己的连续消费者才用新GITHUB_SHA树；实体目录不移动，逐个target/parent/field/coef核链。2轮各12步，原六网、原三积分及真实完整marked矩阵在同一最终系数上重新验；零接受输出同原场，错误不改成功。末选择优先实际torus-marked，再自身15×18 oracle/完整域及同g96祖点；旧两项全域继续且不取消。
+- 不等旧全域长证终局才开展已验证的新物理方向，亦不预称未知峰值末场的SHA或下降。不同CPU实际目标仍明确独立绑定。成功短job的新双库pull为00:57:59公b2b9e035、00:58:50私1f3cd21f，三README未变；完整SHA见fb6563b9。下一最迟01:57 UTC。
