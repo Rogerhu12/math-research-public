@@ -1,6 +1,6 @@
 # 原首共振行在 Γ∩im Cartier 上的固定检验方法
 
-日期：2026-11-30。会话 Astra-serre-24b8836b-20261126。**计算计划；尚无运行结果。** 本次只问 R1425 已证非零的首共振行在同一 Γ∩im Q 上是否仍非零。固定 p=59,71,83；不是旧 R1233 成对轨道、原 CM jets、cross-Gram 或完整窗口的重跑。数学代码仅在本公开仓库 Actions 执行。
+日期：2026-11-30。会话 Astra-serre-24b8836b-20261126。**精确有限证据；2026-11-30 01:49 UTC 公开 Actions 已成功。** 本次只问 R1425 已证非零的首共振行在同一 Γ∩im Q 上是否仍非零。固定 p=59,71,83；不是旧 R1233 成对轨道、原 CM jets、cross-Gram 或完整窗口的重跑。数学代码仅在本公开仓库 Actions 执行。
 
 ## 1. 两个原泛函
 
@@ -38,3 +38,24 @@ $$
 - 复用现成 .github/workflows/serre-current-exact-research.yml，只更新本课题的 current-exact-research-request.json；不改共享 workflow。
 
 运行成功只能给上述三个 p 的有限证据。它不证明一般 p 的非零、实际 whole-MW 可达、I/pI 的指定商类，或共同根处低 digits 的非零。若 f 只测 CM 余核，继续换原输入或求更高真行；不据此结束课题。
+
+
+## 4. 已完成的公开回执与明确见证
+
+实际源提交：`607aeb8913cb1a78adb29e0a1cf23cbd6f691dcf`。公开 [run 46337147785](https://github.com/Rogerhu12/math-research-public/actions/runs/46337147785)，job `141580001401`，全部步骤 success；数学运行用时 0.046 秒，固定三素数已全部完成，不扩窗。两个原读取逐项一致，完整 Frobenius 始终保留。此处每个 h|Γ 的秩为 1，而两行 (h,f)|Γ 的联合秩为 2。
+
+| p | dim Γ | 原 Γ∩im Q 输入 | h 值 | f 值 |
+|---|---:|---|---:|---:|
+| 59 | 9 | 15 T₂ + 47 T₃ | 0 | 42 |
+| 71 | 11 | 45 T₂ + 42 T₃ | 0 | 50 |
+| 83 | 13 | 40 T₂ + 9 T₃ | 0 | 9 |
+
+系数和读数都在各自 Fp，T₂/T₃ 就是 §1 的同一 R1425 Γ 图，未换原 b=1 标记或两 deck 尺度。因此这三例直接排除了“新增 f 只在 Γ 的 Cartier 余核方向非零”；没有推到一般 p。
+
+脚本 SHA-256：`30f133e4aed1e21e9625a6bb67716c4ba1927a92237c206081422777e6fdfd85`。三个有限数组的 canonical JSON 哈希依次为：
+
+- p59：`e1597ccf8fda15302f7cbf928373832945392e7e8629770f0f0bcd52c5306808`。
+- p71：`13954b407524ca604e9ef0e5e32d058de879a34d2770fb7fe57d0a498a8d28e7`。
+- p83：`db660c45c4e7f11ad74ed0a527d60b01fada5c693707eb047b475b14668b563d`。
+
+三条结果摘要合并 SHA-256：`ba3d4be653dfddbfb1e16e154c00fb7251e16b5b7ee7c33cf03cfbb969b315b8`。仅保源、参数、回执和哈希；未保存可重算数组或 artifact。原一般 p 证明、实际 whole-MW 可达、I/pI 和共同根处 low digits 继续，O0–O6 仍 OPEN。

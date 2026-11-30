@@ -111,7 +111,7 @@ R1285五域同一有理扭F真辛F[2p]≅A_d[2p]，Δ_F=−d³B^(2p)、N_F=d²ra
 
 ## O4：同一actual格、完整MW与指定CM盘
 
-[原首共振/Cartier像固定检验](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)已提交公开Actions请求：仅p59/71/83，用原R1425行和R1244含全B→B^p的余核核Γ∩imQ；尚无结果，不重跑旧paired/CM窗。不保存数组/artifact，run/job/digest待记。
+[原首共振/Cartier像固定检验](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)已于run46337147785/job141580001401成功：p59/71/83的(h,f)|Γ均秩2；实际(15T2+47T3,45T2+42T3,40T2+9T3)各在imQ且f=42/50/9。全B→B^p保，两路Cartier逐项一致。仅此三p有限证据；统一Γ∩imQ、whole-MW/I/pI和低digits仍待，旧paired/CM窗未重跑。
 
 
 [raw Cartier/节点札记](notes/2026-11-30-original-raw-Cartier-coefficient-and-node-residue-bound.md)在原R_full先由finite-flat唯一degree<p代表和Q=0的整个scheme得a♯∈yR_full。跨Weil支γ1/ĉ0共同为κIg，齐次初始形在C=c0不恒零把径向精度提升成a♯/y−κIg∈m^N，N=(p−1)(p²−1)。真实node zw=varpi^t仅需m→(z,w,varpi)，全部整dualizing系数保留；第j项留数阶≥Nj/2−e v_p(j)>Mraw=2(m²+2e0+1)，e0=m(p+1)=e/2。因此这个规范比值不进入原fixed-P的完整下一p窗口；Poincaré off-kernel代表/一般Ω及pλ差仍未被删除。

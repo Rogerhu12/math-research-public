@@ -1,5 +1,8 @@
 # 结论索引
 
+- **原新临界行在Γ∩im Cartier的精确有限证据**：[固定检验回执](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)，源607aeb8913cb1a78adb29e0a1cf23cbd6f691dcf、公开run46337147785/job141580001401成功。p59/71/83联合行秩均2，两个Γ基向量组合给h0、f42/50/9；真实B→B^p保，两路新行读取一致。仅固定三例，不重跑旧paired/Gram/CM窗，不推出全p或whole-MW/I/pI；哈希与见证见回执。
+
+
 - **原 Miller 中段插值、Rodrigues 与指定单块实现（已证明）**：[中段札记](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)。同原对称张量在每个w中段唯一，二挠单独核；原两Cartier槽锁全部t/v尺度，三binomial块消元得φ̄=−wL(I+w³N)⁻¹t*。所有w可逆给N单个k阶幂零块，真实末坐标给t*循环；原e与10ve+δ²K4准确读Lt*、LNt*。非空全序列不代两首项不能同零，继续指定低配对；无数学程序执行。
 
 

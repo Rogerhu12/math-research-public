@@ -541,3 +541,10 @@
 - 已备自包含脚本/方法/固定59,71,83请求；R1425新临界行两路读，R1244全Frob余核以有限商环留数读，包含b0。接受比例/零支；不重跑旧paired/CM/Gram窗口，不在本地/V8执行数学。
 - 复用现成serre-current-exact-research workflow，不改共享文件；只保源/参数/hash及待收run/job/摘要，零raw/artifact。尚无结果，继续纸证及真实whole-MW/I/pI。
 - 本push规则：2026-11-30 01:49:20 UTC预写读取main b6988a6db0ded81664bc507bbd19b57effaaeebc；本次依次比较37提交/61文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：新Γ∩Cartier像检验完成
+
+- 源607aeb8913cb1a78adb29e0a1cf23cbd6f691dcf，run46337147785/job141580001401全部success；p59/71/83的(h,f)|Γ秩均2，真实两列见证h0、f42/50/9；完整Frob及新f两读法通过，未重跑旧窗口。
+- 脚本/方法/固定参数已在主树；结果摘要SHA256 ba3d4be653dfddbfb1e16e154c00fb7251e16b5b7ee7c33cf03cfbb969b315b8，各源hash/见证已记；不保存raw/artifact。有限证据不代统一证明，继续一般Γ∩imQ及whole-MW/I/pI。
+- 本push规则：2026-11-30 01:52:39 UTC预写读取main ecd3ae35570aa3bf508fd1ec226e9cd6f874c10d；本次依次比较35提交/75文件、1提交/1文件、1提交/2文件、1提交/1文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
