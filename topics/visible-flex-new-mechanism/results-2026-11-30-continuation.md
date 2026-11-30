@@ -155,3 +155,7 @@
 ## R937：固定度量的调和径向面积分布
 
 [完整证明](results/R937-the-radial-area-distribution-of-harmonic-measure-on-a-fixed-annulus.md)给任意保端登记下物理调和测度的径向W1界、归一TV锐常数、试势误差和一个Cartesian伴随。新真实42广支空间计算据此选方向；尚无连续排除或合格族。
+
+## R938：有限高度步对整目标网与完整直径
+
+[完整证明](results/R938-finite-height-changes-against-every-opposing-triangle-and-every-diameter-pair.md)把所有目标三角的支持平面和全顶点对直径同时放入有限高度约束，并给两个顺序各自正确的变换与整数有向检验。尚无新宏观合格形状；光滑转移条件独立保留。

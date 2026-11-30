@@ -49,3 +49,7 @@ F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394ed
 完整新证明直接入[固定g调和径向分布](results/R937-the-radial-area-distribution-of-harmonic-measure-on-a-fixed-annulus.md)：归一面积TV的锐界(k−1)/(k+1)、全径W1=CDF差积分、conforming U裁剪/能量误差及一个真实空间伴随。原R933两面积坐标、R935总面积及R934能量结果只引用，不重刊。
 
 新4件绑定独立42官方15356213173及accepted-child-harmonic-pair.npz，先在42刚度核原两式。7广支径带×3平移/9仿射给84真实空间维，最大试幅.05、两硬领C³零；固定每轮由两个CDF选的1-Lipschitz见证，两有号方向检查，新试形重解物理势并真实比较W1/五网/九相/旧有向球曲率。此分支和主43分别保存；全部有限量仍不授连续完成。
+
+## 2026-11-30｜R938有限高度步的整目标面宏观门
+
+[完整证明](results/R938-finite-height-changes-against-every-opposing-triangle-and-every-diameter-pair.md)直接入results：每面自身最近点方向在旧场给紧的支持平面，下界约束全目标面的3顶点，有限变化可换最近面/边/顶点。参考整三角并的直径等于最大顶点对距离；固定水平高度族在给定Dcap下两类行线性，所有对/面最终完整检查后才有效。反序另取源与每面动/静旋转，任何单序下界仅授Hausdorff最大值。给binary坐标的整数舍入、精确有理yaw、2/S误差和全对直径有向版本；连续曲面仍须原插值/reach条件，不冒有限LP为完成。
