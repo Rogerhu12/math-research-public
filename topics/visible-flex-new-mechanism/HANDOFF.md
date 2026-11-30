@@ -32,11 +32,13 @@ H15已真推6be0d2aa…，science46441688536运行：唯一父45官档1538834622
 
 固定D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²。[精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)reach≥1.08/D<10.8/H2.26而宏动0；[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)须全域严格界。独立[倾圈支](results/R940C-tilted-latitude-initializers-and-their-vanishing-macro-limit.md)仅有限大形起步，27初形后同run释放非圆全域；圆截面O(√ε)宏动退化已证。首run46437880379因binary端点NaN失败，0选择/0步/419527652ns；[同端多项式续算](notes/R940C-independent-tilt-first-endpoint-failure-and-the-same-polynomial-continuation.md)不钳位原标签。修复已真推d47d11c2…，[独立倾圈1空间0图实返](notes/R940C-the-independent-tilted-initializer-and-one-noncircular-spatial-change.md) run46441058353/job141925871051：预算.09/stop5.6/倾角.2994384，71×179独立η.08679055，D9.74018177/held3.14678440=.32307245D；κτ3.64595853/球缺+.06126555仍失败。新65809885870ns、官档15389496619/27453B/SHAb7c0f479…。后继保该真非圆场，依[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)交全角θ″区间并积同一中心；圆基有限门不授非圆增量或全reach。不与原8步支相加。
 
-**R938：半径1/2真盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 全相内部宏观见证已排；外域run46420725066保1187必要可行盒/43828未访。原R=.75两布局、首W原m径cone和前三旧法向整平带的排除各限原类。717实返已刊，8工作0全门；不再以旧筛数字当末态弦长。
+**R938：半径1/2硬盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 原R=.75两布局、首W原径cone与三旧法向整带仅各原类已排；全相内域宏观见证已排，外域1187必要盒/43828未访沿open保留。
 
-[711真实返](notes/2026-11-30-r938-the-nonradial-oval-and-the-two-measured-opening-chord-deficits.md) run46437880949/job141914651809，8工作0全门/287133235212ns；官档15388801651/77219B/SHAecb09bd8…，翼q9ef692b3…/形664421a7…。全中央三Gram≤2.45e−15；两真硬弦1.813728/1.117874超过1.25/1。384母线用实际三网D最大4.379678076，不用旧hint；独立η9.22135/κτ899.131/联合宏动.0362644，外肩(3.157,π/12)minλ8.49134e−5。715本次提交：真711末态翼q、7空间中圈系数+3旋转+3真平移+702翼，目标W随真源点同步；两真实端角/两侧turn/同当期D全壳及48角独立网保外肩坏点，末384母线另报，新增接受待返。
+[711实返](notes/2026-11-30-r938-the-nonradial-oval-and-the-two-measured-opening-chord-deficits.md) run46437880949，8工作0全门/287133235212ns、官档15388801651/SHAecb09bd8…，q9ef692b3…/shape664421a7…。中带三Gram≤2.45e−15，但硬弦1.813728/1.117874>1.25/1，独立η9.22135/κτ899.13，外肩(3.157,π/12)minλ8.49134e−5。715已真推1157fbab…，science46441972210运行：7空间圈+3旋转+3真平移+702翼，W随源点走；两真端角/两turn/实际三网D及384母线全报，保外肩峰。
 
-[非共顶整带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)已证三Gram精确及含边界reach≥.405；[完整单位速翼球面](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)有全E=1/D<4但居中宏动不足。[空间中圈](results/R938-a-spatial-middle-circle-and-two-hard-shoulders-on-the-half-radius-material.md)新增精确闭有限原函数、真实扭率母线及不同两硬端角，明确有既非平面又非共球的全宽精确带。小系数邻域继承reach≥.405及完整嵌入球面，仍仅居中δhold<.55、翼F/G和整壳reach未解。真实715后继接711末态及保留外肩新坏点。 [完整中带宏动必要界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)：任意两翼径Gram≤1+1e−6且本材料D>3.54时，达宏动必有某相对方向的整中带到目标硬集∪中带距离U>.441；双向离共同旋转集≤.2205的中带不可能由两翼补成，最终见证可在翼。
+精确非共顶及非平面中带、完整E=1闭球面均已刊，居中宏动不足；[完整中带宏动界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)允许任意两翼但要求某方向U>.441。最终见证可在翼；不要把中带钉成宏观尖点。
+
+[右真平口分数幂接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)：完整负K环的Gauss图塌边degree给δ(h)²≥2A S5(h)/m，排仅精确C^{2,α>1/2}原硬端类，不排C²或1e−6近g。显式1/32宽C^{2,1/2}接片三Gram精确且取m=1等号；两旋向与自身/全真实静体/Enneper硬盘的双序和互补.4球已证。D>4候选不得借此授.1D；将真位置原函数及六迹接入实际715后继。
 
 ## 全域工具与继续动作
 

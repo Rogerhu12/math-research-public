@@ -405,3 +405,7 @@
 [完整曲率区间及度量预算](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)含退化分支，全域reach另需证明。
 
 B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，原B历史保留。全纬分别读原η/角均η/两点下界、a−Ib及点q；径向三SPD分量与共同XYZ联合，保旧物理峰/双序球/宏动。89×211新网及97角实体实际下降后才另定新g，接固定新g的真实空间加密；本次不称已有同g收敛。
+
+### R938真硬端的必要正则性与正向精确接片
+
+[右真平口分数幂接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)：完整负K环的Gauss图塌边degree给δ(h)²≥2A S5(h)/m，排仅精确C^{2,α>1/2}原硬端类，不排C²或1e−6近g。显式1/32宽C^{2,1/2}接片三Gram精确且取m=1等号；两旋向与自身/全真实静体/Enneper硬盘的双序和互补.4球已证。D>4候选不得借此授.1D；将真位置原函数及六迹接入实际715后继。

@@ -34,6 +34,8 @@ C固定D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²。[精确�
 
 [非共顶整带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)已证三Gram精确及含边界reach≥.405；[完整单位速翼球面](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)有全E=1/D<4但居中宏动不足。[空间中圈](results/R938-a-spatial-middle-circle-and-two-hard-shoulders-on-the-half-radius-material.md)新增精确闭有限原函数、真实扭率母线及不同两硬端角，明确有既非平面又非共球的全宽精确带。小系数邻域继承reach≥.405及完整嵌入球面，仍仅居中δhold<.55、翼F/G和整壳reach未解。真实715后继接711末态及保留外肩新坏点。 [完整中带宏动必要界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)：任意两翼径Gram≤1+1e−6且本材料D>3.54时，达宏动必有某相对方向的整中带到目标硬集∪中带距离U>.441；双向离共同旋转集≤.2205的中带不可能由两翼补成，最终见证可在翼。
 
+[右真平口分数幂接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)：完整负K环的Gauss图塌边degree给δ(h)²≥2A S5(h)/m，排仅精确C^{2,α>1/2}原硬端类，不排C²或1e−6近g。显式1/32宽C^{2,1/2}接片三Gram精确且取m=1等号；两旋向与自身/全真实静体/Enneper硬盘的双序和互补.4球已证。D>4候选不得借此授.1D；将真位置原函数及六迹接入实际715后继。
+
 ### 其他已启动与保留输入
 
 R933/R934旧零参考硬缝已排，不继续其精确不可能目标。R933两正面积原函数、R934能量/DN工具可用于明确新g；不把拟合正密度当真实面积。R931原46326124132已自然结束、0接受、全J未成；保留原462态和明确范围，原已付量不作其他分支前置。R929276、R906185及R930146/R932150的有限实际状态按log接续，不重做登记结论，不虚构已结束计划的下一项。所有新输入均固定后再计算其同g收敛。
