@@ -544,3 +544,7 @@ R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-c
 ## 2026-11-30 13:18 UTC｜R938 整仿射带障碍与改变的实际短层
 
 实际第三W平窗8工作0全门之后，用全平带弦幂证明排其原切平面；继续改源法向、真实Enneper圆周匹配短层及完整702空间场。新法向按整外圆切平面距≤.975选；r+r³=d的同g短层F=0、G=d²，E不冒精确。原13:00官档/原实际新费用保留，所有资格须依新的完整网实际返回。 原run46423462719/job141864284558新增196580851169ns，官档15379863810/101622B/SHA420e4eac…。新源码833b48ab/34c7bdb6、参数9017b37e；公开入口 visible-r938-matched-inner-rings-and-admissible-witness-planes.yml。不复跑父优化，8次计划不当接受数。
+
+## 2026-11-30 13:20 UTC｜R935 可积高度的整个有限Gram可行支
+
+H10 [同一可积高度的有限精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)已成完整证明：Y=X+fu，B+wwᵀ的两下界符号支为凸二阶锥，上界椭圆/退化支齐全；同一标量的两导共用系数，不能用不可积点态最优代替曲面。任非负单位权给共同轴必要下界Σw_i(|a_i|²−1)−λmax(Σw_i a_i a_iᵀ)，选轴只提供候选；真有限谱、完整原标签和新独立网继续检验。H9真实归档尚未返，不冒后继已接受。 文稿6513058f，未重跑旧点态最优公式；实际空间后继另从H9真实末态进入。

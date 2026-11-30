@@ -24,7 +24,7 @@
 
 **R935，同g800ba02b…、中央真弧长6/5、共享96片turn。** H5十六步、H6十二步、H8九步为同一链，累计37；H7从H5独立九步不能混计。详细父链见[H6](notes/2026-11-30-r935-twelve-meridional-changes-on-the-fixed-retimed-surface.md)、[H7](notes/2026-11-30-r935-nine-cartesian-changes-after-the-retimed-cauchy-shooting.md)。[H8实返](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md) run46414869388/job141834879577：9工作/189trial/11154新/2028637188994ns，官档15378766146/1609336B/SHAfe08761d…。同独立网η.922296→.923511、κτ2.58746→2.64724反升，球−.0422390、π距.810010<.948960门。锚点精配不控制周边，0整壳资格。
 
-H9已真推757c6d0523e730e5918112cd02a180544c761853，run46422122999/job141859674466实际科学中。[整腰与全相宏观](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)：37原场+10曲率谐波+角原点，完整开腰、上下两半壳和六接缝一起改变，旧保开腰障碍不能移用。真同弧长逆及两角导，原π保留、支撑只选额外相，两向完整三角和同见证双球/target D实测；49×55独立网、各代旧坏点保留。新接受/费待自然返。后继H10准备同一可积高度的固定符号支精确Gram凸约束，不重复旧点态最优。
+H9已真推757c6d0523e730e5918112cd02a180544c761853，run46422122999/job141859674466实际科学中。[整腰与全相宏观](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)：37原场+10曲率谐波+角原点，完整开腰、上下两半壳和六接缝一起改变，旧保开腰障碍不能移用。真同弧长逆及两角导，原π保留、支撑只选额外相，两向完整三角和同见证双球/target D实测；49×55独立网、各代旧坏点保留。新接受/费待自然返。H10 [同一可积高度的有限精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)已成完整证明：Y=X+fu，B+wwᵀ的两下界符号支为凸二阶锥，上界椭圆/退化支齐全；同一标量的两导共用系数，不能用不可积点态最优代替曲面。任非负单位权给共同轴必要下界Σw_i(|a_i|²−1)−λmax(Σw_i a_i a_iᵀ)，选轴只提供候选；真有限谱、完整原标签和新独立网继续检验。H9真实归档尚未返，不冒后继已接受。
 
 H11从同一H8真37步独立启动，六件源码/配置/公开入口见 [柱半径与整个材料圆的角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)。给定r，正余Gram分解后的共同角满足ψp=B、ψy=H；径积分使E精确，F/G误差由同一个角闭合残差积分控制，还须真周期与两端。实际共同C²位置、全部六导、两端二阶消失拼接与整壳测量，四级r/原37空间场共同试步；不混H9计数。800b的m≥min(V0,CV)、D≥WAIST来自同一6/5正钟和正半径律。尚无新实际接受。
 
