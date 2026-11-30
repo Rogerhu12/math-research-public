@@ -68,3 +68,30 @@ $$
              \frac{d_t}{d_{t_1}}\frac{R'(x)}{B_x(t_1)}\right]>0 .
 $$
 The bounds on $\lambda$ and the endpoint trace therefore hold simultaneously on every circle. With $W=0$ and the compatible drift on open hard intervals the full prescribed maps there follow from ODE uniqueness. For the speed allowance obtained from the projected Gram constraint, this smooth argument applies where that allowance has the stated regularity. A smooth larger allowance gives a necessary reachability test, and a smooth smaller one gives feasible shear under the original allowance. The realized angular derivative and the full three Gram entries must be checked separately. The construction preserves each physical image and cannot remove a physical reach violation.
+
+## 4. What the finite edge flow differentiates
+
+For a graph with oriented physical edges $e:i\to j$, positive lengths $\ell_e$ and sampled costs $c_e(X)$ from (1), solve
+$$
+ T(X)=\min_{f,\tau}\ \tau,\qquad f_j-f_i-c_e(X)\le\ell_e\tau
+$$
+with both hard boundary values fixed. Linear-program duality writes $T$ as the maximum over $w_e\ge0$ with $\sum \ell_e w_e=1$ and zero net inflow at every free vertex, of
+$$
+ \sum_{v\in\partial A} h(v)\,\operatorname{inflow}_w(v)-\sum_e w_ec_e(X).
+$$
+Here net inflow is incoming minus outgoing edge mass. This formula applies to the specified graph and edge quadrature. When a fixed finite graph and tolerance are used on a strict pointwise Schur domain, any optimizer gives a supporting objective with variation $-\sum w_e\delta c_e$. At a unique differentiable optimizer this is the optimized derivative. With several active flows, the one-sided directional derivative is the maximum of their variations where the edge derivatives exist, by maximizing continuous differentiable functions over a fixed compact polytope. A negative derivative on just one active flow still requires a new solve on the actual trial.
+
+For clarity, at a quadrature point fix $(T,Q)$ as in (1). Write $U=X_t,V=X_\theta$, $e_0=(U+bV)/\mu$, $M=v(Q-bT)/D$, $N=|T|\mu/D$, and denote the support maximum before subtracting $Q+cT$ by $H(M,N,k)$. At the winning smooth arc of §1, $H_M=x$, $H_N=|y|$. Both quantities can also be read at a junction. The $k$ derivative of the junction value is
+$$
+ -M x_*/k+N(-k+ad/k^3)/|y_*|,
+ \qquad |y_*|^2=(k^2-a)(d-k^2)/k^2 .
+$$
+The left interior and right interior values are respectively $-\sqrt a\sqrt{M^2-N^2 c_1^2}$ and $\sqrt d\sqrt{M^2+N^2 c_2^2}$, giving their $k$ derivatives directly; the two endpoint values have zero $k$ derivative. With $A=(H_N|T|/D-H_k k/\mu)e_0$ and $B=H_M T/(Dv)$ one obtains
+$$
+ \delta c=(A+B V)\cdot\delta U+
+ \left[bA+\frac{H_M(Q-bT)}{Dv}V+B(U+2bV)\right]\cdot\delta V .
+$$
+This follows from $\delta\mu=e_0\cdot(\delta U+b\delta V)$ and
+$\delta b=-[V\cdot\delta U+(U+2bV)\cdot\delta V]/v^2$. It uses the actual tangents after applying the retained material map. Signed changes of the sampled costs at the same active flow test this derivative independently of changes in the graph optimizer.
+
+If a finite graph has $T>0$, every edge carrying positive dual mass obeys $f_j-f_i-c_e=\ell_e T$. Decompose the finite conserved flow into directed boundary-to-boundary paths and directed cycles, subtracting the minimum edge mass on each extracted walk. Some path or cycle has positive violation; indeed the displayed equality telescopes along every such walk. Its geometric vertices and lifted angular increments specify a candidate curve for (2). A continuous exclusion requires upper bounds on the true oriented segment costs, or some other independent proof of the violated path inequality. The edge flow also supplies a physical shape objective when those bounds are unavailable.

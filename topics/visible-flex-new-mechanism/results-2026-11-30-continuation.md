@@ -171,3 +171,7 @@
 ### R937：全边界路径刻画角登记
 
 [完整证明](results/R937-angular-registration-as-a-boundary-path-problem.md)把固定径叶的凸逐点约束化为所有有向边界路径条件，构造周期Lipschitz势，并在任意严格放宽误差下保完整硬领获得C²正角图；还给漂移两极流间的全圈正导端射。有限网络不等于连续可行证书。
+
+### R937：守恒边流指导真实空间变化
+
+[边界路径正文§4](results/R937-angular-registration-as-a-boundary-path-problem.md)新增完整有限图对偶和空间导数推导，明确多个活动流的方向导与坏路提取范围；后续真实空间候选须重新求解图并通过整壳条件。
