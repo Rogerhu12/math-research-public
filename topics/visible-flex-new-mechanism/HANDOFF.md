@@ -24,21 +24,23 @@
 
 **R935：同g800ba02b…，96片turn、中央弧长6/5。** 44分H10至46/H12至47/H13至45，40分H14至42；各父沿实返note，不跨支相加。
 
-[H15实返](notes/2026-11-30-r935-periodic-frame-and-stationary-cap-steps-on-the-real-45-change-shell.md) run46441688536自45加2至独立47；43试/2948589600099ns，官档15394865201。独η.907452942/κτ2.445025055/球−.0507044654，D3.173907098/整像.811245802；完整帽位姿随真父保持。局部框不闭，未成同g全门。
+[H15实返](notes/2026-11-30-r935-periodic-frame-and-stationary-cap-steps-on-the-real-45-change-shell.md) run46441688536自45加2至独立47；官档15394865201。独η.907452942/κτ2.445025055/球−.0507044654，未成同g全门；完整帽位姿随实际父保持，费用与全数据见note。
 
-H17 run46453473780首次取档HTTP503、科学跳过/0新增；15:45:02仅重试失败job；attempt2/job141971585247已进入科学。H17接这个真实47及完整帽位姿：同一二维半径Hess作积分修复，整周期零向接真高度/绕1角势，容量根实移帽，再与共同XYZ/帽列联合；完整旧峰、51×63新网、各真实半转双序球/整像同体重测。两个显式材料解释的节点四分圆只精确检验该指定半径，不代完整g；局部曲率cap若放宽会单列，整壳仍用.1D。
+[H17真实零候选](notes/2026-11-30-r935-the-open-rim-radius-test-on-the-actual-47-step-shell.md) run46453473780/attempt2/job141971585247完成；1339602906488ns/5387unit，官档15395573763/1803335B/SHA15557cb8…。三层各三半径种因取样g−dr²非正，未进双势/实体trial；不是整壳球拒或所有半径排除，仍47。独η.90743719/κτ2.39441935/球−.05104380/D3.17353847/宏.81507352。
 
-[H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md) run46444238840为5试0接受/2849961989746ns，官档15394039279；仍独立42、η.922571391/κτ2.449257。真容量+.56001的接片κτ25.63，下一释放两翼独立形与帽位姿；不与H17分支合计。
+[固定g两个仿射谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)联合真T和Hess_g X，c±=τ⁻¹±τK_g；含零块/切向饱和/全对称测试最优支撑，有限XYZ步是凸约束。Gauss/Codazzi及全局球另需，不据近g排除；接H17/H18真父改形。
+
+[H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md) run46444238840为5试0接受、官档15394039279；仍独立42，η.922571391/κτ2.449257。真容量根接片失败，下一放开两翼独立形与帽位姿；不与47父相加。
 
 H18 run46456479616/job141980773130接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽位姿，共用完整同腰与800b固定g。合壳D0、两翼各三Gram、两序跨翼/动静全相球及整三角像同候选重测。[完整构造与边界面积式](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)给C²接缝、固定高真平面步、双体法向与材料二矩必要界、有限边多边形误差、真实位移全二次项及必须移动边点的量尺；并跟踪旧直径两端，以τ(b)=max(τ*,(d0−2b)/10)允许真实新直径改变。用于实体边界修形，不授整壳解。H17独立47父继续，谱系不合并。
 
 [半径二jet与双势](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J须有单位零向，还须真实闭形式/周期/端迹。任意r(p)在整圈非零K带精确不可能；一般二维r仍开，无1e−6排除。§5全局势投影给未混合三Gram谱≤2ρ+ρ²，积分小不冒全域sup。
 
-**R940B：原单帽g。** [实际7空间3图](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md)的联合minimax run46438956185为0新增/232916937310ns，官档15389730098/SHA5eec5cb0…。77×193η.25638951、D10.24277883/κτ.87483327/held3.17603378/partner+.17408364/球−2.456e−10，有限标签全yaw，未成连续全g/reach。新径向三SPD材料与共同XYZ选择run46443231206运行：恢复该真父，保旧物理峰、89×211新网及97角整像/双序球；若实际选新g，另接同一新g的真实空间加密。精确法圈必要式$a=Ib$已刊，不能冒C⁰近g排除。
+**R940B：原单帽g。** [实际7空间3图](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md) run46438956185为0新增；官档15389730098。独η.25638951/D10.24277883/κτ.87483327/held3.17603378/partner+.17408364，未成连续全g/reach。新径向三SPD材料与共同XYZ选择run46443231206运行，旧物理峰和89×211/97角全像球保留；若选新g，另做同新g真空间加密。精确法圈必要式$a=Ib$已刊，不冒C⁰近g排除。
 
 **R940C：固定宽帽/收腰g，当前真实独立链C9。** [C9真实四步](notes/R940C-four-physical-updates-after-the-true-upper-shoulder-peak.md) run46452476486/job141966446677，原C5新邻域(.531984375,3.1456931675)发现κτ1.17440738，旧规则确有漏峰。新增4真空间/0图（.32/.08/.015/.08），当前独立链9/0；678223723657ns，官档15394913910/170008B/SHA3c259cbf…。113×251独立η.1550789628；111角整像并含保留坏邻域D9.966758804、κτ1.154682292、held/D.333022199、球4.22e−15。曲率仍不合格，不称连续reach。本次续接官档15394913910真实9步：55个有限物理方向含四旧Cartesian场的36分量混合、整母线率/终倾角及上肩割线修复；保原漏峰和两条密上肩带，4轮至127×271/119角整像。仅新实际接受才计步，仍须全部三Gram/两序球/真实曲率。
 
-C5平方距首名误5019714625ns和修后0新增7636760408ns已刊；四FD均≤9.46e−10，72预览真曲率失败（不是FD故障）。[平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)、[球向反消径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)、[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)各有全域条件，不把固定g标量支持当实体支持。原8空间3图供体链不与C9相加，双峰后继46441688379仍求解；精确参照宏动0，不代当前形。
+C5平方距首名误与修后0新增已刊，四FD≤9.46e−10；[全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)、[反消径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)、[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)均保全域前提。原8空间3图供体链独立，双峰后继46441688379运行，不与C9相加。
 
 **R938：旧输入与新λ4不混淆。** [旧715](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md)是8工作0全门、η5.955828/κτ2509.663/宏比.0376427；原分数幂与整领排除仍限各自类，733未派，不扩成全C²或1e−6。原盒与各完整支系见open/notes。
 

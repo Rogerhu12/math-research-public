@@ -452,3 +452,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 
 - [R938：λ4原单径迫使上硬口运动](results/R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md)：原径<1.960与末竖差>1.96491给降>.0049；原向/小转角的曲率转向代价加强下界。binary端项公开核待实际返回，严格全时不越出数学原函数范围。
 - [R938：保全部两硬盘球的上盘口运动](results/R938-upper-cap-motions-that-clear-both-whole-hard-disks.md)：无倾降≤.30或倾≤.25降≤.19，全硬对双序/两互补球分离；−t/4还清已知单径预算。整肩同g/reach仍继续求解。
+
+- [R935：固定g的切向量与协二阶导的两个仿射谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：完整3×3/3×4算子范数、零块、真等距切向饱和与全对称测试尖支撑；可对同一有限三维场作凸修形，Gauss/Codazzi与全局reach另需。
