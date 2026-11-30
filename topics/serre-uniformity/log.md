@@ -99,3 +99,10 @@
 - 中间系数次数r=m−1，全Teich矩M0/odd严格零，前m个正矩模p零且m+1首unit；低M_j/p仍是下一p实际输入，三个支持CM和Ω总类未被替代。
 - 03:58:21终端复试仍无环境，真实pull仍11-29 17:30:15Z；随后本push按完整compare查两README。R1452已推a3a839b4；继续低除p矩、原Cartier双标量及同尖圆分，全部OPEN。
 - 本push规则：2026-11-30 03:59:57 UTC预写读取main b7d213eeccc027746ab1f8d34db5cb934da4aa5d；本次依次比较12提交/45文件均无本课题及两README变化。11-30 03:58:21 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1454 全球圆分精确常数
+
+- 根核c7e685全文，亲读NIST Hurwitz/Dirichlet/Gamma原式；Poisson/Mellin留数π/area、ΔK=4π/area及原X零极给−1/2，完整Euler因子6和偶L′/奇L0符号齐全。
+- 全部无穷嵌入、整数单位格p局部化与µp角色消去逐项付，未从单个局部log反除。重标H_j与C_j尺度一致，原Miller sigma/Legendre得δ=N(b)/a；明确1/2、13/9及奇权逆Weil号全保。
+- H前态逐字留存并压缩入口，R1453已推41cc5c14；继续同尖已知圆分类的真实排零、O1交叉两臂及Ω低矩，未作数学程序，全部OPEN。
+- 本push规则：2026-11-30 04:01:53 UTC预写读取main 7446ef949d6ed0d161104b9bcf0ee7161eec4a43；本次依次比较1提交/1文件均无本课题及两README变化。11-30 03:58:21 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

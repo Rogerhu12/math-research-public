@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1454](results/R1454-exact-cyclotomic-coefficients-of-two-Mordell-norm-moments.md)在原E₀、原Weil发生元及δ=logζ e_p(V₁,[ζ₃]V₁)下付全球H₁=C^(3)_−1/(2δ)、H₂=13 C_−2/(9δ²)。移位格Green核由Poisson/Mellin定标，原X除子给精确−1/2；完整Norm特征Epstein分解为6p^(2s)L(s,θ)L(s,εθ)。全部复嵌入同角色、Dirichlet单位格单射与p整性/根单位投影把比例送回真正全球Kummer类，未除任何局部对数。两个有限和给−1/12和−2/9，原sigma/Legendre锁奇权Weil号；同Z的(QM.3)/(SX.5)可直接代明确常数，指定局部全零仍保。
+
 [R1452](results/R1452-original-signed-six-torsion-and-the-reverse-weight-two-row.md)用原F[6]≅A[6]及三线签σ_L=N_F9/F3(S)，角色ε₀ε_d，构造真满导子6p高包；Rubin/固定K₂给原A包生成，全球同b′_M/b′_F允许零。全部Tate六深度逐层付F6_(p−2;cj)=2σνC_−2/3；低F6_2的非连通差逐因子为pth，完整六位sign/Frob/Γ补真权2反向det。与R1448同尖h=3nν消元成C_−2,C_−4,[2]三类(SX.5)。同特纤维两组签只差共同号，B_F−B_A=κD给(κJ+3κ²S)∧W=0；原三除法四次分解付S的显式非恒定列。W=0、S∥W、κ0及全Z局部split均未排。
 
 [R1448](results/R1448-original-connected-three-preimage-norms-at-the-same-Tate-cusp.md)在同一原Z位以三同源图锁唯一p挠原像Q_c=V_u+D和真实Frey连通二标记c；j(F)t(D)^6给[t(D)]=[2/p]。先在特征零去极再作µ3平均，付非连通M_(p−2;jk)=M_(p−3;jk)=0和完整两行3M_(p−2;cj)=−2H₁+8n[2]、3M_(p−3;cj)=−2H₂−8nH₁+8n²[2]。原权3反向六位临界det已付，权2此证明仍缺号。固定Mordell H₁/H₂由满导子p的Robert指数生成非零，H₂=ρ_p C_−2且ρ_p≠0；同尖h=3nν给实际跨行(QM.5)，所有全球比例/本位零与τ0保留。
