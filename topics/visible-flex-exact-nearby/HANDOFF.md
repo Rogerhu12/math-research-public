@@ -5,7 +5,7 @@
 
 ## 已读规则、授权及完整历史
 
-公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查18ccec043dc6d41aaf29d687e24055b60167260f，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
+公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查17b697b52af94a483df05b2b0c67730ff7672a6d，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
 私库根已逐pull核至7a07832a48d7e75ace2736e62503a247d5454519；QUEUE认领提交55170193ecd37366867d3c54dd0566f38c55d5ff，本会话/2026-11-30进行中。子代理显式gpt-6.2-astra/ultra。令牌仅临时CLI，未入文件。
 [接手前全部H/open/log及递归历史](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)与[R152后的完整H](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧球/域/单位/mean/ports/SHA、失败/lost/unknown及未付义务。此摘要不撤任何原条件。旧成功科学目标不重跑；宽界false不称奇异。接手topic199729910B，上限200000000B；H<10000B/open<30000B/MD<100000B，只入源/参数/run/SHA，不入可重算输出。
 
@@ -26,6 +26,8 @@ C129/ROOTGRAPH/WAISTCOER/SIGNEDWAIST/H65/MEANACT/FARHIGH/FARLOW/ROBIN64/POSWORLD
 PLANARPHASE/COLLAR同真场平腰/fullrotation穿全变型领圈；FIXEDMETRIC同κ̄给真非恒定内annulus。OPENSHAPE仅有限实际ports共值，公共偏差未知，外body/caps未接。HOLONOMYBRIDGE只删除一scalar余维：腰exact+regular端迫relaxedmean0，其余函数/phase/world待。
 POSNEIGHBOUR原全频A1≤2e−9/A3≤1e−7/端A3≤9e−10全正chart/准入height逆，POSREGULARITY/ENDPOINTTAME保。POSSECANT两真物理角、原selectedheight，λ>.428与真实末端负flux；PCONT真实原残差(1−t)局部族且g_b≠0，统一Galerkin及cut8196阶已付，t=1未付。
 R151真实残差分支可到t=1或三实际低门：893A0+80角导A0+4500mean≤1.10e−5、端A3≤9e−10、真cutγA0≤1e−9/128。全段高cut解析/H8193和高导compactness已付；尚须保持三门到1及负腰/全闭合。
+
+R158：真全even cut含mean≤2e18F+2.5e10B，原selectedheight整次回授≤.22e9·2^-31223222(T+2e18F+2.5e10B)，不再留未知纠正cut门；T仍须同trial实付，原height→腰8.4e−7只计一次。
 
 ## 实际输入、已成与待成接收
 

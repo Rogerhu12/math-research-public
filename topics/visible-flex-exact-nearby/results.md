@@ -191,3 +191,5 @@
 - [R153：静开握片的真实三次共振与几何径向控制](results/R153-cubic-resonance-design-with-open-grip-and-geometric-controls.md)：全非零算术seed和实际三次商c₂m²+c₁m+O(1)，连续主/有界additive控制来自真实双极参考面，R152闭合mean；仅三阶设计jet，非有限fixedmetric族。
 
 - [R157：实际有限幅度主特征四周期](results/R157-finite-arithmetic-characteristic-four-cycle.md)：真实metric scalar IFT、turn和反演给四site精确闭合及第四导数1，不需εm小；尚不授wave振幅、全算子或有限等距族。
+
+- [R158：全体源与真实端误差到原selectedheight的完整接收](results/R158-complete-selected-cut-from-volume-and-true-terminal.md)：全even cut含独立mean及无限尾≤2e18F+2.5e10B，原一次回授实际闭合；同trial的T、F、B数值及负/高matching仍另付。
