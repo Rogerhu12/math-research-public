@@ -79,3 +79,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：研究素数真实高 harmonic Hecke 格为分歧二次格（2026-11-30）
 
 经典权2p的真实T_p在完整tame Brandt图逐边为F_w(pγ⁻¹xγ)，约化由反边nilpotent全旗评价确定，ker评价被T严格杀。原rank2块以r=hQ^h和真实old opposite St向量s为基，Tr=0、Ts=r；实际zonal lift逐项有TR/p=s+c r，来源为d_(p−1)/p≡−1及完整a_p(h)=0。故traceT∈p、detT≡−p modp²、T²R/p≡r，O[T]是ramified quadratic DVR、整块其上rank1，两高权根slope1/2。此处没有移植权2的两p稳定根，也没有据格非退化推原theta非零。 [完整证明](results/R1082-actual-research-prime-harmonic-hecke-lattice.md)。
+
+
+### R1082：无需辅助素数的全整投影与三个原 primitive 范数壳（2026-11-30）
+
+真实全旗 incoming trace 的目标只有原scalar h，故每个非原块整个格有T³=T modp；平方T(1−T²)直接给p²成本，未对角化余格。D=T²(1−T²)²/p作用固定zonal R₀保原radial并使所有补块∈p²。以真正unique nilpotent反边逐次计数和完整稳定子质量，Theta(T^jF)对应norm乘p^(2j)，误差≥p^(p−1)；原除p读者遂为norm p⁴d,p⁸d,p¹²d的(1,−2,1)全原始壳/p²。各自有限test必须为φ(p⁻²·),φ(p⁻⁴·),φ(p⁻⁶·)。只在完整primitive壳上消掉原old theta常数后，得到全部有号Fermat q_p((y,b))和；指定全和的无穷非零仍待证。 [完整证明](results/R1082-integral-p-filter-and-three-primitive-shells.md)。
