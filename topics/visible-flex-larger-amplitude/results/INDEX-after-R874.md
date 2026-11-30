@@ -65,3 +65,5 @@
 - [R1201 — A spatial return with exact angular metric and both wall areas](R1201-a-spatial-return-with-the-prescribed-angular-metric-closed-ring-circulation-and-both-wall-areas.md)。R1201沿R1199同一g保持两整帽与所有角向，真实双壁各自面积根与闭圈mixed积分准确；全活动侧经线非平面。全程只得统一tube>7.8e−7，.1D仅初相邻域；逐圈刚体无法支付真实mixed余项，整径行和宏管仍欠。
 
 - [R1202 — A thick moving bulge with identical two-cap distances and scattering](R1202-a-thick-moving-bulge-preserves-both-complete-marked-caps-distance-function-and-the-entire-annular-scattering-law.md)。R1202完整厚鼓包平移保持两整marked帽全部边界distance函数及全Clairaut散射，reach≥1/D0<9.7/held>2/握≥2.26/E3。距离球面积直接给当前像任固定帽标号eps>.10；不能由端距/散射或C0 Gram推出全g。6720B三图/三标号/六jet完整源同刊，尚未运行。
+
+- [R1204 — An eccentric half-turn with finite sub-ppm metric and a fixed-image floor](R1204-a-thick-eccentric-half-turn-with-two-open-grips-finite-sub-ppm-whole-metric-and-a-two-dimensional-fixed-image-twist-floor.md)。R1204固定正h=.30 exp(−1e8)、真实闭双开握、全reach≥1/D<7.26/held=3.2；完整有限扭场relative Gram<5.90e−8但任2D同像重标有eps>3e−8下界，故不能冒固定g精化完成。真空间radial geodesic另排指定硬π外迹的准确厚填充；下一步须释放真实外迹/高度，不继续缩h。5895B任意指数六jet源同刊，尚未运行。
