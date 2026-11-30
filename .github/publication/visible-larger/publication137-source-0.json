@@ -1,0 +1,195 @@
+{
+  "schema": "three-concluded-original-static-byte-readbacks-v1",
+  "basis": "9b21a7db78d4f8ec4a17f383c0c04330cd867519",
+  "reader": {
+    "role": "Full historic static readback inverse",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_source_byte_readbacks.mjs",
+    "name": "restore_ended_source_byte_readbacks.mjs",
+    "bytes": 2146,
+    "sha256": "d14c7b23ef859851642ff7f1f04cce77b59b81d1e0b917be9eed38551f5daf4d",
+    "git_blob_sha": "a1f56e712a661c34112e94c846562216838b7112"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request94-root-static-readback.json",
+        "name": "2026-11-15-request94-root-static-readback.json",
+        "bytes": 29944,
+        "git_blob_sha": "58363cbfe2d29a4a123e18a9cbc8e932e47d69cd",
+        "sha256": "2d2953248c94446d4966ea030a6721dba2d2807a106b9fa0d2903a058349de5e"
+      },
+      "new_note": {
+        "role": "Ended independent source-byte readback with original receipts shared",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request94-root-static-readback.json",
+        "name": "2026-11-15-request94-root-static-readback.json",
+        "bytes": 5141,
+        "sha256": "1e1023563e8660a9ee4bb31ae8b44238a4dd25428ad915e3ebb6455baa7f9294",
+        "git_blob_sha": "1432014d01ce3ae1c881cdd19a2aeffa3098ca01"
+      },
+      "bytes_saved": 24803,
+      "original_complete_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/twenty-eight-source-static-check.json",
+          "name": "twenty-eight-source-static-check.json",
+          "bytes": 8476,
+          "git_blob_sha": "a5c3a08f95f44f7fb1bb0434e3f80533fc32a18b",
+          "sha256": "ef25196760533cf545849857afebcbe7497e179ba37150c040fe9d148d3b8248"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/request94-static-check.json",
+          "name": "request94-static-check.json",
+          "bytes": 15960,
+          "git_blob_sha": "a15d1d7b82fdd98083cca9a0d22a56126f076ce0",
+          "sha256": "606dabceccbc3326b43c2d77f30fc29ea93fe52bc5317c5c33eca5b93727745e"
+        }
+      ],
+      "source_commit": "537710e6531a4edc1704b93698dd1897670a2fb7",
+      "scope": "Two complete contemporaneous external static contracts equal the two independent body members. The first 63 checks exactly restate the source name and affirmative result in the original workflow-contract order. All subsequent checks and the original parent references remain literal. The Nov 16 domain-retention fixed-history audit calls this clerk record a reference to temporary parent identities, not a read of a candidate manifest."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request95-root-static-readback.json",
+        "name": "2026-11-15-request95-root-static-readback.json",
+        "bytes": 21036,
+        "git_blob_sha": "5a7111121870f70e52369447af6c19a433b7d236",
+        "sha256": "e3c46e37ada475be2959f49248cdf52c97b72a7e7491ba64fb7e0968fe70dcd7"
+      },
+      "new_note": {
+        "role": "Ended independent source-byte readback with original receipts shared",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request95-root-static-readback.json",
+        "name": "2026-11-15-request95-root-static-readback.json",
+        "bytes": 3065,
+        "sha256": "6cf81248dc801c3da0cd1aaacad2f5b62771181ba757bfe6b534fa5c636c4bdf",
+        "git_blob_sha": "24fc247682e9e8fac524340774d515927574833b"
+      },
+      "bytes_saved": 17971,
+      "original_complete_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request95-source-and-byte-static-check.json",
+          "name": "2026-11-15-request95-source-and-byte-static-check.json",
+          "bytes": 10071,
+          "git_blob_sha": "8b5ea9ac2fc00552ee6d26bc54868d536293203d",
+          "sha256": "d3fe581286ff152cd8fc86e7545c2b9634849c6b17fd7dc23aeb0fe7ce252e76"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request95-workflow-static-check.json",
+          "name": "2026-11-15-request95-workflow-static-check.json",
+          "bytes": 12748,
+          "git_blob_sha": "db458fd83f00747d8bf9bf519e3bb3b6ec74b67f",
+          "sha256": "3bad4890a33c4daac3a919a16498b143fe17fca6ca4ef0fcfe52441d0495493c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request95-pure-source-roundtrip.json",
+          "name": "2026-11-15-request95-pure-source-roundtrip.json",
+          "bytes": 1215,
+          "git_blob_sha": "149273b41d1d6b094d3537867c5e7945280f6378",
+          "sha256": "5549fb71511d0c65fc1844e01880007982b5187348601fa935bc470773204e22"
+        }
+      ],
+      "source_commit": "c01336362e2c19f6e427f6802d717714b314cbc0",
+      "scope": "The source contract, workflow contract and roundtrip are three independently published whole sibling documents, each matched as a complete structure in exact original order. The published interface identifies the root note as a separate administrative readback of the three named reports. The actual corrections, input, source, run and readback source files remain untouched."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request98-root-independent-static-readback.json",
+        "name": "2026-11-15-request98-root-independent-static-readback.json",
+        "bytes": 17614,
+        "git_blob_sha": "d7ff4d52ea4275c26a3c32c72bcac0dc0344821b",
+        "sha256": "e054deb4201ef9cdb5ecfbe02f3312e79192edd21d9117a7bc5b5780a7dd6131"
+      },
+      "new_note": {
+        "role": "Ended independent source-byte readback with original receipts shared",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request98-root-independent-static-readback.json",
+        "name": "2026-11-15-request98-root-independent-static-readback.json",
+        "bytes": 2270,
+        "sha256": "f6a1e58b46b95a874be14c9f779297d5d9299c9015116c3aa364fc28d12fed49",
+        "git_blob_sha": "4620674e3c61bd6adf3b750289f21fa836048fcc"
+      },
+      "bytes_saved": 15344,
+      "original_complete_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request98-request98-static-check.json",
+          "name": "2026-11-15-request98-request98-static-check.json",
+          "bytes": 28343,
+          "git_blob_sha": "f35f79986bf633e0da238572ecdca4a432719975",
+          "sha256": "b8f9708411bb9d06165c5df5115b3cda6f5a7c35d49b0b22109137ec8ea0183a"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request98-source-frozen-files.json",
+          "name": "2026-11-15-request98-source-frozen-files.json",
+          "bytes": 2602,
+          "git_blob_sha": "f4fed4cae060c03f44de11e1343decf2af17c97a",
+          "sha256": "86fb5383054a6e8871e0d572b5f71128112e2963751ae5a82333a0ba376610b5"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-request98-config-frozen-files.json",
+          "name": "2026-11-15-request98-config-frozen-files.json",
+          "bytes": 1379,
+          "git_blob_sha": "5d08a1e0cb42c45992495d8684adc1e340db8adc",
+          "sha256": "d11bfa9a2e25b834a9ad53dc73eadd6d142a5ba13f87372c2da51b4bf9d83361"
+        }
+      ],
+      "source_commit": "f6082859b884d2fba16f39cc0ddf9c2481726c74",
+      "scope": "The original independent checker writes the completed note as its output. All 67 actual source items match the original exact workflow check in order, bytes, filename and SHA. The original first 63 and last four origin labels are preserved. The 20 frozen rows equal the two original complete source/config manifests in their original order. All original literal counts and outcome fields remain."
+    }
+  ],
+  "dependency_scope": "These are three Nov 15 historical source-only reviewer outputs. Every donor is the independently published contemporaneous source report in its original immutable commit. The prior format-only registry records the file identities. The retained Nov 16 audit, topic interface and the output-producing checker are the inspected direct citations. Exact requests #137/#139/#140 and #148/#150/#151/#152 source/request/delivery closures retain their original input sets; the three outputs supply none of those inputs. No historical raw resource, input, parent, request, computation or exit row is removed. Only the duplicate fields named in rows are shared.",
+  "active_closures_checked": [
+    [
+      "run137-full-gram-newton-request.json",
+      "55285c398ced8b2c96c22e53f368e7d4cad52554",
+      5430
+    ],
+    [
+      "run139-exact-parent-spectral-minimax-request.json",
+      "ec75d1cd24e97f5c0b12f3c23fbeed8fe605c571",
+      16582
+    ],
+    [
+      "run140-exact-parent-spectral-minimax-request.json",
+      "1845442bbd77cae925e80be61547601021f0f180",
+      18144
+    ],
+    [
+      "run148-r1165-full-cartesian-complete-delivery.json",
+      "8e22aab89c5af3e66a5f90bf8ec121d5061ba94f",
+      19922
+    ],
+    [
+      "run148-r1165-full-cartesian-request.json",
+      "dda395f4591c2172f96429b3d4673777acac9590",
+      23869
+    ],
+    [
+      "run150-r1165-temporal-block-complete-delivery.json",
+      "2f39b18379f13dfaaeb03fffa27fdaafed3bc09b",
+      22975
+    ],
+    [
+      "run150-r1165-temporal-block-request.json",
+      "89fdaa2855f842cede75f1254f0f24f903911488",
+      26709
+    ],
+    [
+      "run151-r1165-geometry-bundle-complete-delivery.json",
+      "c3657c96f1a9d8bef411c3719d4dd12c81cf5681",
+      29754
+    ],
+    [
+      "run151-r1165-geometry-bundle-request.json",
+      "1445d3c8d6c3680fbe3b6d20c95e7ae0cd060f85",
+      33226
+    ],
+    [
+      "run152-r1193-whole-fixed-metric-complete-delivery.json",
+      "5cec36f2e88780e1d9ab9a2141f0e92a1bd8585f",
+      25993
+    ],
+    [
+      "run152-r1193-whole-fixed-metric-request.json",
+      "83cde2560251d332ff99f3bb32ca2662fff9f413",
+      32852
+    ]
+  ],
+  "net_topic_if_all": 55972
+}

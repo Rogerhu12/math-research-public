@@ -1,0 +1,47 @@
+{
+  "schema": "ended-git-transport-administrative-performance-duplicate-v1",
+  "basis": "9b21a7db78d4f8ec4a17f383c0c04330cd867519",
+  "existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_administrative_companions.py",
+    "name": "restore_ended_administrative_companions.py",
+    "bytes": 2467,
+    "git_blob_sha": "bee7a11e76c8eec8f36731bfbda3fb61724c5b21",
+    "sha256": "96ad88e0f85bf0f6ab66111ff3f92e9a1547eb21ee9235e814637f68363dffe5"
+  },
+  "existing_reader_dependency": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_guide_rows.py",
+    "name": "restore_guide_rows.py",
+    "bytes": 5052,
+    "git_blob_sha": "886e91dbe9fbebe91917d873e13d420facdd2562",
+    "sha256": "182994d913bfbb383eaeca3b887b202cbec53a226dcfe2b70b86d629b2516702"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-git-readonly-transport-r1.json",
+        "name": "2026-11-13-strong-git-readonly-transport-r1.json",
+        "bytes": 14798,
+        "git_blob_sha": "3424652b2ee41b8fe261c36a4c6ccbe3520dbc15",
+        "sha256": "dfaf5ac31c3b427f17bc1caff21200d1edaccbfbd644bbee1c24b99e7a71ea30"
+      },
+      "new_note": {
+        "role": "Ended saved Git transport administrative report with one exact source member shared",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-git-readonly-transport-r1.json",
+        "name": "2026-11-13-strong-git-readonly-transport-r1.json",
+        "bytes": 3493,
+        "sha256": "443a2a8ef6a9f27fadffb5e044a4b90a6fc8584b872316ab9cb4d693fba1ebb6",
+        "git_blob_sha": "11e61a09af5e5c4a47b6d4f4517242858adb08d2"
+      },
+      "bytes_saved": 11305,
+      "original_input": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-git-readonly-transport-r1-inputs.json",
+        "name": "2026-11-13-strong-git-readonly-transport-r1-inputs.json",
+        "bytes": 21594,
+        "git_blob_sha": "7e60fc9dc799d01fcac65df438ca5df3aa325dfe",
+        "sha256": "1dc4b8f0c65224b96fa259858b6b9ce1a3c98b2bdf422beb9edfb591ffc34aa3"
+      },
+      "scope": "Original finished saved-evidence transport consumer and original wait4 exit 0 are unchanged. Its resource records this target as --out and the separate intact input file as --inputs. All 94 complete pull/push records, counts, UTC, exitcode and lexical numeric spelling are kept in its exact original complete same-directory administrative input. All protocol evidence, qualifications, hashes and outcomes remain in the output. The only shared member is performance_observations and lexical inversion reproduces the raw target. No Git operation is run by the existing file reader."
+    }
+  ],
+  "net_topic_if_all": 11305
+}
