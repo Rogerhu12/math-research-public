@@ -1,0 +1,27 @@
+name: Read the first actual R938 complete-shell state
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-read-first-complete-shell-state-20261130.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_first_complete_shell_state.py
+      - name: Display the finalized physical state and unpaid frontier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_read_the_first_complete_shell_state.py'
