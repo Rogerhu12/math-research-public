@@ -320,3 +320,11 @@
 - 两条静态二项式p进位解析为3q₂−3q₃/4−7/8−1/(4b²)，b为指定非零二项式；非零性不冒称。
 - root核全S₀/S_h、p²整数3与两调和同余；继续临界源、CM及原I/pI，不停于闭式。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:39:53 UTC读1d6657ab970774c3a55086f0ae7b0ace0ae6fbbb，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：提交原二同源四行的新公开探针
+
+- 仅R1565原P2/两个CM标记三行的真实两参数系统，固定47,59,71,83,107,131,167,227,1019九素；未重跑旧Gaussian或Frob窗。
+- root读全源码及依赖，保canonical余式、二阶导数2!、原前缀/端点及独立母三行秩；仅公共Actions运行。
+- 复用既有current-exact workflow，仅新增小脚本/方法并更新请求；run待触发，结果不先宣称，未改共享workflow。
+- 继续R1567原全解析有限部及R1568全部S_j三次迹/左核；有限探针不代统一不相容。
+- 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:45:40 UTC读2400cfc357fe304a4088a87789b731fdfe6baa79，完整compare无两README/本题变化；终端unavailable按根8小文本非force。

@@ -3,30 +3,26 @@
     "root": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444",
     "topic": "6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5"
   },
-  "rules_last_read_commit": "6a7bd02e2cd3016a595671ed5e561f9954983637",
-  "execution_attempt": "NEW R1499 oriented twisted-half-point trace and new slopes at the previously recorded natural zero p131,t9. Do not recompute the old natural critical residue or repeat/extend any completed window.",
+  "rules_last_read_commit": "49cf5aa4530e621aaa6e209948876fc4d6cc7923",
+  "execution_attempt": "NEW R1565 actual two-isogeny four-row pencil at nine fixed primes; do not rerun prior Gaussian systems or Frobenius windows.",
   "computations": [
     {
-      "name": "original-twisted-halfpoint-trace-at-natural-zero",
-      "script": "original_twisted_halfpoint_trace_probe.py",
-      "script_sha256": "2b455fd8cb334c9f511c036beb266981ab06eccab0ddaff5a98cb3824b99752b",
-      "arguments": [
-        "--p",
-        "131",
-        "--t",
-        "9"
-      ],
-      "wrapper_timeout_seconds": 1200
+      "name": "original-two-isogeny-four-row-pencil",
+      "script": "original_miller_two_isogeny_four_rows_probe.py",
+      "script_sha256": "820299b46c146846c5339fd2444a369d926dc92b8f95a63aea66a2f1fec496cf",
+      "arguments": [],
+      "wrapper_timeout_seconds": 600
     }
   ],
-  "source_sha256": {},
+  "source_sha256": {
+    "scripts/original_cartier_fixed_rows_probe.py": "b790eb7b480952b89e640b9f9f5821ea0d801f6062740c621df298299834d7b4"
+  },
   "mathematical_sources": [
-    "results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md",
-    "results/R1496-original-reciprocal-slope-divided-derivative-and-joint-second-digit.md",
-    "notes/2026-11-30-original-twisted-halfpoint-trace-probe-method.md"
+    "results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md",
+    "notes/2026-11-30-original-two-isogeny-four-row-probe-method.md"
   ],
-  "runtime": "Standard CPython exact quadratic-ring integer recurrence; public GitHub Actions only, refusing execution unless GITHUB_ACTIONS=true.",
-  "acceptance": "Return the actual Frobenius-oriented norm, all required integrality checks, exact twisted residue mod p squared, and both genuinely new slopes. Preserve every zero, nonzero and degeneracy.",
-  "storage": "No arrays, raw polynomial coefficients, artifacts or Releases; retain script, parameters, run/job/source pins, exact-summary SHA-256 and necessary small witnesses.",
-  "mathematical_boundary": "One new necessary-congruence diagnostic at an actual inert natural zero; not a uniform theorem. Fixed global exceptions are not separately resolved here."
+  "runtime": "Standard CPython exact finite-field operations; public GitHub Actions only; refusing execution unless GITHUB_ACTIONS=true.",
+  "acceptance": "Return every original affine row, prefix rank, normalized inconsistency combination or actual solution, and separate mother-three-row rank; preserve compatible and degenerate cases.",
+  "storage": "No arrays, artifacts or Releases; preserve script, fixed parameters, run/job/source pins, exact-summary SHA-256 and necessary small witnesses.",
+  "mathematical_boundary": "Nine-prime diagnostic of four new necessary conditions only. Mother-only rank must not be inferred from a rank relying on P2. No all-prime or Serre conclusion."
 }
