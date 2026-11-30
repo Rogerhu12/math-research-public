@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:42:11 UTC，main 6062fa7db222f3aff4732a6f6c6d32c5f6c172d0。
-私库：2026-11-30 22:42:11 UTC，main d75b1c580efd575448452cbc9a4f116decf79dd9。
+公开：2026-11-30 22:42:13 UTC，main 634b19b3b7cc3aa374eb9a2093722fc1b6009e36。
+私库：2026-11-30 22:42:14 UTC，main d75b1c580efd575448452cbc9a4f116decf79dd9。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -55,3 +55,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [one-cyclic-field-two-usual-directions](results/R1084-one-cyclic-field-capitulating-both-original-protected-usual-directions.md)：原primitive transvection的单循环p^a域全WC核恰为两条通常方向Z/p^v⊕Z/p^{a−v}；每个高忠实因子真π-Selmer一维且Sha全零，点性只付a层。
 
 [actual-order-p-squared-root](results/R1084-actual-order-p-squared-root-in-the-compositum-of-the-two-splitting-fields.md)：小合成域Γ=Cp²×Cp的实际norm-kernel点格、真正Res身份和Sha消失给出一条阶p²全WC根；此篇保留全部分歧usual检验给下一条。
+
+[actual-usual-root-and-unequal-depth-kernel](results/R1084-the-actual-usual-root-and-complete-unequal-depth-original-sha-kernel.md)：保强whole-C0 freeze和旧标p²局部层后，全部ramified评价零理想为(y^{p−1})；小M/K全usual核恰Z/p²·X1⊕Z/p·X2，原根确实usual。
