@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import importlib.util
 from pathlib import Path
 import subprocess
 import sys
@@ -13,7 +14,10 @@ HISTORICAL=("37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
  "f37ccca61e714fa2b295cd23a8996ac2cfa0d67ebb78d7b44bc3331acbae6a29")
 
 def sha(p):
-    with Path(p).open("rb") as f:return hashlib.file_digest(f,"sha256").hexdigest()
+    h=hashlib.sha256()
+    with Path(p).open("rb") as f:
+        for piece in iter(lambda:f.read(1<<20),b""):h.update(piece)
+    return h.hexdigest()
 def read(p):return json.loads(Path(p).read_bytes())
 def emit(stage,**items):print(json.dumps(dict(stage=stage,**items),separators=(",",":")),flush=True)
 
@@ -39,6 +43,8 @@ def main():
         sha(o.manifest.parent/donor["payload_file"])!="5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90" or
         sha(o.data)!="359d491cd592962d467fdd538013977ee9a92070346de41c227d9ca3e1ef3bd0"):
         raise ValueError("Different actual frozen moving donor")
+    sp=importlib.util.spec_from_file_location("torus_field_digest",HERE/"3f95_short_toroidal_chart_strain.py")
+    physical=importlib.util.module_from_spec(sp);sp.loader.exec_module(physical)
     for j,(rp,fp) in enumerate(prev["ancestors"]):
         home=(o.chart_work/("stage-%d-audit"%(j+1))) if j<3 else (o.from_stress/("level-%d"%(j-2))/"audit")
         if (home/"selected.npz").is_file():rp,fp=home/"result.json",home/"selected.npz"
@@ -48,7 +54,7 @@ def main():
         with np.load(fp) as z:
             c=np.ascontiguousarray(z["c"],dtype="<f8")
             if (str(z["target"])!=target or str(z["parent"])!=r["parent"] or str(z["coef"])!=r["coefficient"] or
-                hashlib.sha256(c.tobytes()).hexdigest()!=r["coefficient"]):
+                physical.D.arrsha(c)!=r["coefficient"]):
                 raise ValueError("Physical coefficient bytes differ")
         chain.append([str(Path(rp).resolve()),str(Path(fp).resolve())])
     if not r["final_integrals"]["strict_with_floor"] or r["final_integrals"]["checked_position_coefficient"]!=r["coefficient"]:
