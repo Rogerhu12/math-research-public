@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一原生成元的全分母相位与固定域必要式（已证明同位约束）**：[R1540](results/R1540-original-same-generator-phase-and-oriented-real-quadratic-residue.md)同一F_p=f(G_d)在全部原位的相位恰ζ_p^(2δn)，消去范数段的剩余高标签。奇CM提升给固定D₀反共轭类Y_p，其正负原理想处分别读4Y_p=±[p⁴/27]；偶提升给真有理r_p，正一位pth iff ρS_K=0，系数/选位号全定。固定q₀ CRT可令r_p全球非零且独立[2],[3]，但其它支持、高度与ρ0未消，未证同Z不相容。
+
 - **原普通全层的整惯性下降及实际首p Cartier伴随（已证明同一微分身份）**：[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。各SS/CM/cusp极、pointed差、fixed-P配对和whole I/pI仍未付。
 
 - **原移位和的完整范数圆及两个同位定向射线（已证明精确分解）**：[R1536](results/R1536-original-shifted-norm-circle-and-two-oriented-ray-readouts.md)原裸挠全权矩以完整奇L值整化给δ^k b_k C_k；k1读同K₀反圆分线及q_p(2)，平凡矩精确为−[p]−[3]/4。真实移位和的Norm一平均覆盖全部k1…p−1，碰撞常数合成−3[3]/4n；同Z两射线分别保定向和剩余次数。负一位实际角部分为零，正一位的全高矩/角部分及q_p(2)=ρ=0均保，未排全分母。

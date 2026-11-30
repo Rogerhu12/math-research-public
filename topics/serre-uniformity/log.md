@@ -82,3 +82,11 @@
 - 根回读R1307完整J/真实s^p，逐项核首p缺陷的simple pole残数及1/(2m)=−1；∞次数≤2p−2只留p−1槽，原T的mod3角色杀该槽。T₁ rational exact只在指定完整差除p后被Cartier杀，未扩到原P/whole-MW。
 - R1536已CLI推aa0bbe0af338bd2c5dbbc967279a1f7e7af19d03，多次非FF均即时pull/rebase后成功；H前态逐字保留。继续R1539/40/41及实际Hecke全门，全文纸证，O0–O6全OPEN。
 - 本push规则：2026-11-30 14:16:28 UTC 非FF后立即真实pull --rebase至e969018195de45915c33c8c743ef460f7bd45147；两README diff为空，两blob与已读相同，重新记录并继续CLI推至成功。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1540 原生成元统一相位与全分母类
+
+- 根回读R1412 NP.3–4及§4深同余，Pbar=−2V_a把同一个F_p锁为ζ_p^(2δn)；重标C_d,p及全部Norm矩按原同位读取，未以同j代有向标记。R1510 RA.2–5的碰撞/Artin/Γ^p号与R1531 z₀定向逐项对齐。
+- 奇CM CRT提升的真实g₀平移常数给J+[π]/2；全Galois变号和p′限制/范数付D₀反共轭下降，4Y_p的正负号等于v_wz₀号。其它好位的支持分别由CM倍点分母及F_p^b阶d控制，未称全局单位。
+- 偶提升以实际l_t P给唯一有理下降；先除共同剩余次数再换F_p基得(1540.4)，ρ非零下零读数等价同A_d的modp²标量Frob。固定q₀全CRT给v_q₀r_p=2e₀ modp，全球非零不代指定原位非零，ρ0全保。
+- R1538已CLI推f2f98fe03492563a0898bff6c908f02afa8956e4；H前态逐字归档，方程编号统一。继续R1539/41与实际全门，全文纸证，O0–O6全OPEN。
+- 本push规则：2026-11-30 14:20:11 UTC 非FF后立即真实pull --rebase至dbc7fb63d594a5505ef61a560c46dce3dc60f193；两README diff为空，两blob与已读相同，重新记录并继续CLI推至成功。
