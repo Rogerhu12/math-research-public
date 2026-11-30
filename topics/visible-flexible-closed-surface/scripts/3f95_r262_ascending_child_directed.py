@@ -209,7 +209,7 @@ def relative(jets,target,lower=False):
 def field_data(path):
     with np.load(path,allow_pickle=False) as z:
         x=z["x"].copy();md=json.loads(str(z["modal"]));shape=tuple(map(int,z["space"]))
-        if shape not in ((8,8),(16,12),(32,16)):
+        if shape not in ((8,8),(16,12),(32,16),(64,16)):
             raise ValueError("Unknown spline space")
         n,m=shape
         coeff=hashlib.sha256(np.asarray(x,dtype="<f8").tobytes()).hexdigest()
@@ -220,6 +220,67 @@ def field_data(path):
             x.dtype!=np.dtype("float64") or x.shape!=((n-1)*(3*m+2),)):
             raise ValueError("Different physical design, modal rule, target label, or coefficient shape")
         return x,shape,coeff,observer,(shape==(8,8) and coeff==COEF)
+
+
+def complete_spline_tables(path,x,shape,base_path=None):
+    """Compose the actual binary64 fields in interval Bernstein form on common cells."""
+    spans=shape[0]
+    tables=spline_tables(x,shape)
+    with np.load(path,allow_pickle=False) as z:
+        attached="additive_base_field" in z or "additive_base_coefficient" in z
+        if spans!=64:
+            if attached:raise ValueError("Unexpected additive ancestry on a plain position")
+            return tables,None
+        if not attached or base_path is None:
+            raise ValueError("A 64-span increment requires its actual 32-span base position")
+        base_x,old_shape,base_coef,_,_=field_data(base_path)
+        base_sha=F.sha(base_path)
+        if (old_shape!=(32,16) or str(z["additive_base_field"])!=base_sha or
+            str(z["additive_base_coefficient"])!=base_coef):
+            raise ValueError("The additive base archive or its coefficient payload differs")
+        with np.load(base_path,allow_pickle=False) as p:
+            for key in ("source","cut","design","modal","target_sha"):
+                if not np.array_equal(z[key],p[key]):raise ValueError("Mixed physical source or frozen metric")
+            if "additive_base_field" in p or "additive_base_coefficient" in p:
+                raise ValueError("The retained 32-span parent is not a plain physical field")
+    knots=nested.knot_vector(spans)
+    controls=x.reshape(spans-1,-1)
+    forbidden=[i for i in range(spans-1) if knots[i+9]>Q(15,16)]
+    if np.any(controls[forbidden]):
+        raise ValueError("An active increment crosses the protected late segment")
+    original=spline_tables(base_x,old_shape)
+    halves=[part for segment in original for part in split(segment)]
+    combined=[F.add(a,b) for a,b in zip(halves,tables,strict=True)]
+    comparisons=check_additive_controls(base_x,x,combined)
+    return combined,dict(
+        field=base_sha,coefficient=base_coef,base_space=old_shape,additive_space=shape,
+        protected_begin="15/16",unchanged_outer_radial_control_rows=len(forbidden),
+        exact_scalar_comparisons=comparisons)
+
+def check_additive_controls(original,increment,combined):
+    """Compare the composed Bernstein ranges with independent literal dyadic de Boor data."""
+    modes=16
+    harmonic=[(axis,k) for k in range(modes+1) for axis in range(3) if k or axis!=1]
+    sources=[]
+    for spans,x in ((32,original),(64,increment)):
+        zero=[Q(0)]*len(harmonic)
+        c=[zero[:],zero[:],zero[:]]+[list(map(nested.rational,v)) for v in x.reshape(spans-1,-1)]+[zero[:],zero[:],zero[:]]
+        sources.append((nested.knot_vector(spans),c))
+    points=(Q(0),Q(27,200),Q(9,25),Q(16,25),Q(87,100),Q(15,16),Q(63,64),Q(1))
+    comparisons=0
+    for order in range(3):
+        for t in points:
+            seg=min(63,int(64*t))
+            lo,hi=evaluate_control(combined[seg],64*t-seg)
+            parts=[spline_value(ks,5-order,cs,t) for ks,cs in sources]
+            for j,(axis,k) in enumerate(harmonic):
+                value=(parts[0][j]+parts[1][j])/L**order
+                if not Q(float(lo[0,order,axis,k]))<=value<=Q(float(hi[0,order,axis,k])):
+                    raise ArithmeticError(("True additive coefficient escaped the directed interval",order,t,axis,k))
+                comparisons+=1
+        if order<2:sources=[nested.lower_derivative(ks,cs,5-order) for ks,cs in sources]
+    return comparisons
+
 
 def evaluate_control(c,t):
     if not 0<=t<=1:raise ValueError("Outside Bernstein segment")
@@ -274,7 +335,7 @@ def go(o):
     bare_witness=witness
     effective=min(o.goal,.99*witness)
     print(json.dumps(dict(stage="ascending_parent_directed_lower",witness=witness,working_goal=effective)),flush=True)
-    cv=exact_radial_tables(raw);sv=spline_tables(x,shape)
+    cv=exact_radial_tables(raw);sv,additive=complete_spline_tables(o.field,x,shape,getattr(o,"additive_base_field",None))
     prior=None
     if o.parent_field:
         parent_x,p_shape,pc,_,_=field_data(o.parent_field)
@@ -284,7 +345,7 @@ def go(o):
                 raise ValueError("The independently specified physical parent differs")
         elif parent_sha not in (ARCHIVE,"d3e20f1267d0152ed419de4f4a0f5839afbcc180baedb8f3cb187040a95af6be"):
             raise ValueError("An independently recomputed parent needs its archive and coefficient SHA")
-        pp=spline_tables(parent_x,p_shape);cg=centers if centers is not None else true_frame(o.frame,nu,True)
+        pp,_=complete_spline_tables(o.parent_field,parent_x,p_shape,getattr(o,"additive_base_field",None));cg=centers if centers is not None else true_frame(o.frame,nu,True)
         lower=0.
         probes=(.665734693877551,.6722612612612612,.6737552447552447,.6738045977011494)
         if getattr(o,"parent_probe_t",None):
@@ -349,7 +410,7 @@ def go(o):
         print(json.dumps(dict(stage="directed_crown_child_segment",segment=t,leaves=totals["leaves"],failures=totals["failed"],peak=totals["gram"])),flush=True)
     out=dict(source=F.sha(Path(__file__)),kernel=F.sha(Path(base.__file__)),historical_numerical_parent=PARENT,observer_target=observer,historical_coefficients_and_target=historical,coefficient=coeff,field=F.sha(o.field),
              numerical_archive_equal=F.sha(o.field)==ARCHIVE,halfsector_angular=nu,source_span=idx,frame=F.sha(o.frame),
-             parent_lower=bare_witness,actual_space=shape,nested_parent=prior,reference_frame=F.sha(o.reference_frame) if o.reference_frame else None,
+             parent_lower=bare_witness,actual_space=shape,additive_position=additive,nested_parent=prior,reference_frame=F.sha(o.reference_frame) if o.reference_frame else None,
              correlated_source=F.sha(Path(correlated.__file__)) if correlated else None,correlated_usage=usage,goal=effective,failed_examples=first,summary=totals,
              strict_against_actual_nested_parent=(not totals["failed"] and totals["gram"]<prior["witness"]) if prior is not None else None,
              strict_same_target_decrease=(not totals["failed"] and totals["gram"]<witness))
@@ -364,6 +425,7 @@ if __name__=="__main__":
     p.add_argument("--angles",type=int,default=2048);p.add_argument("--max-depth",type=int,default=11)
     p.add_argument("--goal",type=float,default=.056);p.add_argument("--allow-recomputed-child",action="store_true")
     p.add_argument("--reference-frame",type=Path,help="Directed R351 frame at the 181 exact reference angles")
+    p.add_argument("--additive-base-field",type=Path,help="The exact retained 32-span position beneath a 64-span independent correction")
     p.add_argument("--parent-field",type=Path)
     p.add_argument("--expected-parent-field");p.add_argument("--expected-parent-coefficient")
     p.add_argument("--parent-probe-t",type=float,action="append",help="Add a true physical radial point for the independently directed parent lower bound")
