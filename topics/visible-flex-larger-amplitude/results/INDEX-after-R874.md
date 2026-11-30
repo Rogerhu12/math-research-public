@@ -395,3 +395,5 @@
 - [R1183](R1183-periodic-parabolic-reconstruction-on-both-moving-caps-and-the-entire-closed-turn.md)：全活动帽/turn真实周期G/M恢复，规定高度实径差>8%，目标整管继续。
 
 - [R1189](R1189-a-full-period-spatial-crossing-of-the-R1183-hard-station-with-its-entire-outer-return.md)：同R1165全空间过零环与完整外回转，内盘/径行/宏管仍欠。
+
+- [R1190](R1190-a-physical-expansion-restores-the-original-area-form-of-the-entire-thick-shell-with-two-finite-moving-caps.md)：真厚闭实体恢复总/逐点面积，.94管/宏held同场，完整三源，余剪切。
