@@ -137,9 +137,9 @@ root于2026-11-30T16:57:09.250538+00:00在公共Actions临时partial sparse clon
 
 
 <!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 0b5271178697de02d9de9d37aa067240765ca836
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull f78f2ec034bf4b169798a5148725b163ab6d020b
 
 
 
 
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull b70601c432a96f00694f69553a98455f6dbaaccb
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 988c31932ff27500015f0dc50478b32e453d2b55
