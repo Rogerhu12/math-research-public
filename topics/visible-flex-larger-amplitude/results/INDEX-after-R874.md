@@ -375,3 +375,5 @@
 - [R1180](R1180-one-two-cap-sphere-returns-every-radial-metric-row-and-both-full-flat-sides-under-an-even-axial-bend.md)：全角径行/两整侧/两非刚帽闭合；局部焦半径付，整宏管及余角行未付。
 
 - [R1177](R1177-two-prescribed-rigid-collars-disagree-at-a-real-parabolic-arc-and-an-exact-spatial-return-crosses-the-sector.md)：真实C²双刚领冲突/短场重排面积floor，另非刚全turn负V半周精确；自由全场仍续。
+
+- [R1182](R1182-uniform-star-support-reduces-the-returning-two-cap-sphere-to-its-true-focal-curvatures.md)：同场全相star支持>.94，整signed tube归结实际全II；mixed与曲率数值结论仍待。
