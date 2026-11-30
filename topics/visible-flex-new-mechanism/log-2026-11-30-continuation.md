@@ -63,3 +63,7 @@ F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394ed
 ## 2026-11-30｜R935原D40零试步的已存LP决策
 
 [原同名note](notes/2026-11-30-r935-the-coupled-longitude-and-cartesian-search-on-the-forty-operation-shoulder.md)补入只读receiver实际所取465504B summary/SHA6789a76094d5b970dc92e16c90abf0e84737a679181fef2b3bea3724a77eee73：纯角两网有限必要下估.54710124/.54698296、数值可行上估.60105976/.60095557；联合分离LP返回success，但模型最大残差未低于原值，所以0非零候选进入完整试步。不是LP进程失败，不是二维登记/空间变形不可能。原23949新调用/520930174982ns不变；此次没有重算科学量。
+
+## 2026-11-30｜R938已知rank-one下界的真实首极图应用
+
+[应用说明](notes/2026-11-30-r938-apply-the-existing-rank-one-obstruction-to-the-retained-horizontal-field.md)直接引用已有R938-angular-connection-error第末节，不重复一般证明。当前同世界144高度把真实水平P固定，任意新高度只能给水平归一Gram加rank-one；必要误差|λmax−1|适用于任意高度函数。新4件只读原708445B：binary六迹另标，解析真31控首桥中部26轴点通过真正角逆、两Enneper单调半径根、两角速度、σ的v/ψ导和同一D的有向界新算。科学结果尚未返回，不能预断排除；若排则结束固定XY优化、改水平/62输入。全目标面/全直径宏观方法保其原适用范围。

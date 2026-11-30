@@ -1,0 +1,16 @@
+{
+  "source_run": 46376159383,
+  "source_head": "c46816ac9eb1c47c304e12ffb0a40e46f71539f2",
+  "archive_id": 15356607476,
+  "archive_bytes": 708445,
+  "archive_sha256": "998f07e47522bac90918eb7fa6ef327528ff993c4f32f8cb0d5303ac93208ead",
+  "fixed_material": "R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_actual_horizontal_rank_one_obstruction_at_registered_axis_roots.py",
+  "workflow": ".github/workflows/visible-r938-actual-fixed-horizontal-rank-one-witnesses-20261130.yml",
+  "quantity": "R938 published pointwise rank-one residual on fixed horizontal positions",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_actual_horizontal_rank_one_obstruction_at_registered_axis_roots.py": "f04b8052548fc33559e360be38a9a013fd9b5d95c9018b102b8a084b78c47f21",
+    "topics/visible-flex-new-mechanism/notes/2026-11-30-r938-apply-the-existing-rank-one-obstruction-to-the-retained-horizontal-field.md": "757830f6ed340d76ea78faba59f73d78c050d4707559361548ace6aeb5346dc7",
+    ".github/workflows/visible-r938-actual-fixed-horizontal-rank-one-witnesses-20261130.yml": "b0416e0de1b21644e299085a2015825cf632047d162277d57d320f4ab5cd6872"
+  }
+}
