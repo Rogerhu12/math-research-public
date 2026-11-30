@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 a2fa9520c9a37b40940342be766f7f560d9f9624；私库 243698cf816e91e7686c5cd4a877ade490299b13；2026-11-30 13:54:33 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 106d440d3aba6b89f3aaa2c5111de991eba92f90；私库 d796b1b2ddcfb01a3535172603ac1c8d231dbc65；2026-11-30 13:55:49 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 13:54:32 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 13:55:39 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -51,7 +51,9 @@ API读取（非pull）：公开 a2fa9520c9a37b40940342be766f7f560d9f9624；私�
 [物理p-log](results/R1084-single-physical-p-adic-logs-of-full-heegner-sums.md)真类关系根使双p位全裂，正P保d=v_pλP；除至多δ+d阶外真log≤δ+d+t/φ(p^j)。ordinary实际负P弱逼近使λP unit，各阶精确t/φ；t仍随Sel维，根已补M0≥m。
 [严格norm成本](results/R1084-exact-local-cost-of-a-strict-cyclic-selmer-norm.md)仅在degree p/局部E(C_w)[p]=0/Sel_ϖ=ky/faithful真MW非零下，norm核O·u饱和；locu∈ϖ^eΛ，所有exact top局部深度恰floor((e−1)/(p−1))、无整strict解。Sha/Div有限商e_C≤e_K+1，finite strict层≤e_K+2+floor((e−1)/(p−1))，不假定whole base Sha有限。原bad族深strict供给未付。
 
-待根登记双Cartan整发生4b758d与d8 sharp同原scalar实验20248a；E389双原有限域读数3d1b64及物理log159214待审，浅旧迹和深余项分开。
+[双Cartan真整发生](results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)全split/nonsplit involution对无序双线有R=pI+J−BᵗB；去端点old后R−p(p−1)/2=p(3−p)Π_g/2。真g_D≡h₀ modp给L=(g_D−h₀)/p整，返回在L读非零socle，精确一p。不是两个不同全局Pic的和。
+
+待审d8 sharp同原scalar实验20248a、E389双原有限域读数3d1b64及物理log159214；浅旧迹和深余项分开。
 
 ## 旧门与执行
 

@@ -172,3 +172,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：固定负二完整包的远端生成元变化（2026-11-30）
 
 真实两步 cyclic generator 的变化给完整有序异邻发生算子。保原 2-type、137 全 Gauss 权及全部同平方类投影后，三条 old 的全周期精确为零；唯一 companion 的系数至多损失一个 p，而其完整发生周期是原 P_L^τ 的单位倍。因此 vλ(t_p)≥2 时所有合规变化都有相同的 far 首格。未把共同值说成零，未允许逐孤立 137 权改标，也未扩到未经核验的 V1 平方类。 [完整证明](results/R1082-fixed-minus-two-complete-far-generator-change.md)。
+
+### R1082：两完整 Cartan 发生与恰一 p 的整格返回（2026-11-30）
+
+在同一真实顶点，完整 split/nonsplit projective involution 的发生矩阵满足整数恒等式 A_sᵗA_s+A_nᵗA_n=pI+J−BᵗB。去掉单位 Gram 的两端 old 后，返回算子恰为 p(3−p)/2 乘真实 companion 投影。由 primitive g_D≡h₀ 得实际整向量 (g_D−h₀)/p，其归约读出非零 socle，因此这里的一 p 损失确实不可去。此为完整局部算子恒等式，未把不同二次域的全局 Picard 周期相加。 [完整证明](results/R1082-two-full-cartan-incidences-and-sharp-integral-return.md)。
