@@ -1,9 +1,12 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "7be8c99ac634efa257189b8427cb70dc0ea68c2d",
-  "workflow": "09a21ea94a0ba77efb74865f25788d44383f8700",
-  "purpose": "Run two independent actual-operator fixtures: exterior principal Riesz block with exact 12/24-to-96 transfer, and complete Lie/normal strain with chart Hessian, inverse marking and full-circle physical projection. This does not regenerate a production field.",
-  "independent_results_preserve_failures": true,
+  "requested_at_utc": "2026-11-30 03:10:48 UTC",
+  "source": "2824240525c909c69daacca4fc25f00557c0800d",
+  "workflow": "0d82baa0f2fb8d8f6f99e7b08c22faeda2a6ba9a",
+  "purpose": "Run the actual new complete-family geometry assembly and regenerate the genuine shortened-arm direction/phase bounds. This is a fixture, not a new production field.",
+  "complete_metric": "2a0921d0855d0b640f73a933ff6eaa504f84e0e6d9b8ba450341174074a641cc",
+  "absolute_reach": 0.105,
+  "principal_curvature_budget": 9.52,
   "actual_main_run_unchanged": 46337706569,
   "no_artifacts": true
 }
