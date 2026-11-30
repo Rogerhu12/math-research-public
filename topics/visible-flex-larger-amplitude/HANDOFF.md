@@ -163,7 +163,6 @@ root于2026-11-30T18:39:36.216562+00:00在公共Actions临时partial sparse clon
 
 
 
-<!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull 35bad3df15dba8d8c7e773c2391ff47186ed8db3
 <!--run152-r1193-whole-fixed-metric-signed-sheets-->152 [实测](notes/run152-r1193-whole-fixed-metric-signed-sheets-46475288499-1.json) 双README真pull e524d1a04078605a3f868488cb64c09c1edfe3c4
 <!--run152-r1193-whole-fixed-metric-cap-and-rim-->152 [实测](notes/run152-r1193-whole-fixed-metric-cap-and-rim-46475288499-1.json) 双README真pull fe4f1d4557dd9d05e149d7f91df33c9e7a302159
 
@@ -182,3 +181,4 @@ root于2026-11-30T18:39:36.216562+00:00在公共Actions临时partial sparse clon
 <!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 745cf1d56885e7e36a2bef669b9061c13f312918
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull ff9f55fbf33bc214872230407a67b98fa74ae6ed
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 4e8511427c6ebd47533014a79fb58bc6ee225c6c
+<!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull f39a9fe97b030a573fdf58086d7517ebe3816288
