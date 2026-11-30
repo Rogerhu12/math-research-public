@@ -1,31 +1,31 @@
 {
-  "number": 4040,
-  "message": "ISP 4040: recover the entire chi-zero face without a Gamma inverse",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-chi0-recovery-4040-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-entire-chi0-recovery-4040-8542.md",
+  "number": 4041,
+  "message": "ISP 4041: transport the true HB four-position model over the complete ordered R-Z atlas",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-HB-ordered-RZ-atlas-4041-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-HB-ordered-RZ-atlas-4041-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4040整χ0无Γ逆两参数/15源已刊；4039整Γ0闭付一般Γ；4038前读dc93840463889c81529267a79ed07b2cc3fae05d；4037 HB四位置、4028同y全27；旧尾冻。"
+      "- 外均值5：4041 HB有序RZ完整图/真实四位置运输；4040整χ0两参数/15源，4039整Γ0闭付Γ；4038前读dc93840463889c81529267a79ed07b2cc3fae05d；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t/Δ，4020整v=p闭付v−p，4039整Γ0闭付一般Γ。现[4040整个χ0的无Γ逆原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)由4036的1∈(I,J0,χ)在χ0支付J0，准确K−Kχ=−pχ、2pAJ0(D−Dχ)=Δ−pAΓχ，先保P0四差再得x/A两参数。物理定位只c A p* J0(xc−2A)，完整t²=Vχ自由二次/全部15真P/N/E，7恢复零和固定8余源；w0但完整T1及U=ct/S=2At保留，真实PB/EB/NB及完整N2有普通回源。仅必要模型，χ0尚未排空；其新FIRST静态准备中，未执行。4033一般x/γ/D恢复、4034整J0恢复可续；4037 HB四位置及其真约束续，所有旧资源尾冻结。"
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4已闭，e2原R0/∞及HA整面已闭，HB/HC交已闭。当前HB且τgB0保真B一/二jet、Λ/α/(2b+1)单位和标记S；4037真C3普通恢复A/C降四位置。现[4041原有序RZ双三次的完整二次图与真实四位置运输](results/R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md)给a=R0Z0/δ,u=(R0Z1+Z0R1)/δ,v=R1Z1/δ，Q=u²−4av−1、L=(u²−5)a+2u(u²−3)+4(8−3u²)v；3Au+Bu=−7和p/q显示逆图全保幂零及0/∞。六次平方环境须准确删除两组共轭共四个无lift点，三逆图完整返回；真实K_M、双jet value项、全16P/11N及活动mean同点运输，R∞/Z0后真C3和B位置式续。此为原图坐标等价接口，非HB排空/有限性；不得交换R/Z角色、添加R/S mean或倒单参数头。旧资源尾冻结。"
     ]
   ],
-  "indexEntry": "- **纯证明／整个 chi0 的无 Gamma 逆两参数原恢复与全部十五来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)。由既刊(J0,chi)普通覆盖支付该面的J0；给K/D精确取商前差、完整奇jet及t二次扩张、七恢复零/八余源和PB/EB/NB/N2原表达。没有排空chi0；新数学执行0次。",
+  "indexEntry": "- **纯证明／HB 单 B 零均值图的完整有序 R/Z 双三次图及真实四位置运输** — [R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md](results/R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md)。显式Q/L双向普通图、两头单位理想、六次平方环境的四个无提升点和三个全逆图，保全部0/∞及非约化底环；真实K、germ value项、全16P/11N/mean和真C3同点运输。没有排空HB；数学执行0。",
   "logLines": [
-    "4040根全文审d29dad3d866120dfbb033d60fbc3ea2cef4f9570（10661B/439行，SHA256 d4c88ee7719890b9990501a35fb08c44fff9a24f8fc0e8e8a43c56da4b402f47）；独立核P0四差、v−p=xc−2A、K−Kχ=−pχ和2pAJ0(D−Dχ)=Δ−pAΓχ。整χ0仅由4036普通覆盖反J0，恢复不反Γ或任何未知参数头。",
-    "完整原E0/N0/P1/N1误差、P2/3=E+c(v−p)t²−ctε+2wP1/3+f(h−w²)/2均保；w0只消w，q=(c−2A)t/r=2At/ell=ct和真实T1仍在。全15在Rχ[t]/(t²−Vχ)形成，7零/固定8余源，Vχ零纤维先全保，回原图才由t单位支付其实际分子。",
-    "真PB/EB/NB三式及完整N2的Delta误差和CV N2−Rχ P2/3普通组合已列；全部恢复差可按有限乘积/逆差返回(I,χ)，自由t/rho尺度保基系数下降。仅共同必要模型，不主张存在或排空χ0。数学执行0；下一固定FIRST仍等源/input全审。"
+    "4041根全文核394ab47f22ba38224dde9e81e7227b3410bb6d2e，16911B/451行，SHA256 e8d51fd328685b31f274d9fb937948fcb79a600c1c7c8c9cac5e3a7dd76bcd9c；同一固定原K，h=−旧q，准确4h/δ³=L+(-5a−6u+32v)Q，不重记旧核/光滑性结论。当前2446项results/7574项notes已定向去重。",
+    "原有序非对角图与Q=u²−4av−1的两张p/q逆图等价；L两头3Au+Bu=−7全覆盖。16(Y²−P6)=L(L−2Cu)+4AuBuQ，三逆图逐项含H余项；平方环境准确删u²=5,Y=−u及u²=8/3,Y=−u/6的四个无提升点，所有0/∞有序位置保留，未倒Y或未知头。",
+    "真实K_M=Sym5(M)^T K Sym5(M)、完整germ导数value项、全16P/11N/活动mean可逆运输。R∞/Z0后的Vhat修正负号、真C3/A-C恢复及B两位置式保原误差；未添加S/R mean或把位置接口称全原图有限/空。纯手证明，0数学执行；继续同一四位置全部真约束。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md",
-      "blob": "d29dad3d866120dfbb033d60fbc3ea2cef4f9570",
-      "sha256": "d4c88ee7719890b9990501a35fb08c44fff9a24f8fc0e8e8a43c56da4b402f47"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md",
+      "blob": "394ab47f22ba38224dde9e81e7227b3410bb6d2e",
+      "sha256": "e8d51fd328685b31f274d9fb937948fcb79a600c1c7c8c9cac5e3a7dd76bcd9c"
     }
   ]
 }
