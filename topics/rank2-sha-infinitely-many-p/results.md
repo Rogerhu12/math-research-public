@@ -350,3 +350,6 @@
 
 
 **R1081：原E225三次单位的真实Hida读出与固定非零已证明**：保ψ₃χ/ψ₃χ⁻¹两物理槽及DLR原offdiag，固定S₃单位使reader精确为½(logA−logA₀·logC/logC₀)。Siegel选两固定nP，真正p-adic六指数保证每充分大惰p至少一非零；同一原O盘全标Eisenstein Euler积与Brumer给严格六次首项。两任意走廊惰ℓ至少一真a′ℓ非零，完整双根Euler二阶=−a′ℓ²。均特征零，不给单位界；原bad usual Selmer到该全读出的global比较尚缺。 [完整证明](results/R1081-e225-actual-hida-reader-fixed-points-and-sixth-germ.md)。
+
+
+**R1084：两个固定圆分输入给所有大p的完整p纤维定向有限和非零**：原Σx∈AΣz ind(z+δ)χq(x−z)精确化R(w)，每个真±根保留；两固定单位及norm拉回λ使p纤维仅j=0贡献，正c Kummer包与μp²解耦，同选原E[p²]矩阵和v_p(q+1)=1。根双母ζ8/ζ16的失败类互斥，导子≤112固定，全部大p皆有相容alternating q3mod4。实际K=i全Aut4、首层1/2、exact Weil分量normalizer均保，平移只modp杀a_q。仍未识别全局coherent标量或原period非零。 [完整证明](results/R1084-oriented-full-p-fibre-gauss-two-fixed-inputs.md)。

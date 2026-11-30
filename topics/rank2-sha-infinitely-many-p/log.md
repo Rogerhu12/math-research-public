@@ -179,3 +179,6 @@
 
 - 2026-11-30 03:56:46 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表原三次单位的非CM Hida真实offdiag、两固定点六指数非零及原O严格六次项。根直接读DLR§2.2原矩阵/惯性符号/物理c、Serre1966原p-adic六指数Th1和Brumer规范，核Siegel有限映射整点推论、r_i全权6 Euler因子与unit有理独立、原ℓ两根整Euler式。明确两固定点与随p深形式点不同，中央BF全L乘积仍零，无rank0裸lift。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开6eb2cc1ccde22ce3821e6fbe5479c32b80bb1fc2、私库fb73256dd6647b286bada59644c72e08804516a0，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 03:56:10 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 04:02:50 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表完整p纤维定向有限和及root双固定圆分母改进。根独核R(w)真实平方符号、有限序单位依赖/饱和例外、norm定义λ的全关系相容、c正负与μp²分离、SL₂ perfect jointCheb；提出ζ8/ζ16坏p类互斥去全部research同余限制，central独立复核。并审K=i两倍物理线/Aut4/首层1/2和同Weil分量det1 normalizer，修正文Fq只modp不变。原global SS配对标量未付；不由finite row冒充全局。H逐字归档，全部旧链保留。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开6cd91d37a3ee22aeb294e8a2fe05902bce697e5e、私库b48b61e801cbc2ec26508ff789560da1b2c55e2b，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 04:02:44 UTC；执行端均不可用，未执行成功。
