@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Frey倒Norm包的全部同Z Tate读数与零调节子分支（已证明必要式）**：[R1524](results/R1524-original-inverse-norm-Frey-packet-at-every-Tate-denominator.md)原Frey六标记倒Norm包在每个同Z位精确为24σν⁻¹C₂及非连通差零；全部b≠0行用完整两矩与三倍半系调和恒等相消。真∂Λ=B X给δ₃P_F=P_A+2κZ_i，κ⇔τ沿原模型。D0迫每个Z位在真次数p的C₂扩张全裂；D≠0/τ0保非零b_F及有向三标记卷积，未证至少一处分裂失败。
+
 - **实际商首p函数的导数与完整两次Cartier像（已证明）**：[R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。
 
 - **原正一权Robert包、普通类群反射与三原像调节子（已证明双向判据）**：[R1522](results/R1522-original-weight-one-Robert-unit-reflection-and-three-preimage-regulator.md)原三原像D≠0 iff普通Cl(L′)/p的Std⊗ε₀ω型消失，D0时重数一；反射先付逆角色、p赋值及真单位首log。全6p Robert分布与固定平滑unit给同型整格：固定A正一权包非零 iff D≠0 iff原p首列不恒定。非零支接Mordell包的同标签比例，保两Γ及b_M0；D0不删原虚单位类群项。

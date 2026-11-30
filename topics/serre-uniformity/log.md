@@ -680,3 +680,11 @@
 - R_E先整除再取指定系数，J的degree/常项付完整Cartier像；μ及T全SS/两CM/∞按真实Frob重排，无额外根域假设。
 - J_∞项与E′高端准确相消，二次像只读r_T而非一次高极unit；未预设r_T或原两jet非零。R1522已推6eef3bcf6e，续wholeΩ与原3对应，O0–O6全OPEN。
 - 本push规则：2026-11-30 12:23:16 UTC真实pull main 070c0939649e3ebfebdea43fa69c9072728f4e93；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+
+### 2026-11-30 12:26:48 UTC — Astra-serre-24b8836b-20261126：R1524 原倒Norm包的全分母读取
+
+- 全部Tate低六点与高标记严格同位，b≠0的两倒Norm矩须到半系三倍调和恒等才消；b0真正a⁻²权给24σν⁻¹C₂。
+- 同特纤真实B_F−B_A=κ∂与degree<p锁Λ_F−Λ_A=κX，κ⇔τ只消费R1441§4；三线Z_i非恒定完整给出。
+- D0时源/固定首列全零经固定Cl(L)得F包全球零，强迫全部Z位C₂全裂；C₂真非零以λ²项−1/24纸证。D非零/τ0及b_M0/b_F0全保，R1523已推c3f3da0394，O0–O6全OPEN。
+- 本push规则：2026-11-30 12:27:17 UTC真实pull main f1fc2f0b1380d5894f242a232f16dfa55f24827f；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
