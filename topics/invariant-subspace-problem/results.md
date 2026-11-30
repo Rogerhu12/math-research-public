@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **实际全域普通证书／整个准确 t=0 面排除及原 Delta 关系** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md)；[完整45记录与执行回执](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-metadata.json)。12.993032888秒、exit0，C39四域包括二重线性因子全部普通回返，完整十五RAW目标Kold*S²；整t0闭，t在原商可逆，旧Δt来源给Δ属于原理想。一般3+2仍开，无本次未返目标。
+
 - **唯一新数学目标登记／必要C39的全部常数域、原重数与十五原源普通回返** — [完整输入](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-input.md)；[完整源码](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542.py)。1627行source/492行input全静审，成功旧输入仅在同一次120秒内构造；全部QQ因子/重数、每域31个原模数返回、固定七源与唯一S^deg(g)，成功后expanded普通基证书/厚度/全积DAG/全部15 RAW。内120秒/1GiB/外135，0预执行，未预报结果。
 
 - **完整原普通单位／unit211单HB0且x0的整个总标量f0排除** — [R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)：三个真实mean全二次式及真四列Wronskian给(w,t)普通cover；整个t0内依次付w、恢复z3，再两条完整mean恒等式返1，所有条件逆和nil厚度回原。独立于q0排除，仅准确HBx0支付f，未关闭整个x0或HB。

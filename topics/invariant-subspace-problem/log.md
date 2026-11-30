@@ -347,3 +347,9 @@
 - root完整静审覆盖：旧flint至RAW返回24246字符与已全文读的4009逐字相同，新header及791–1627逐行全文核，492输入全文读；r150独核全部新尾/输入与边界段且准确限定范围。0导入/AST/试跑/因式预探/数学执行。
 - 同预算重建成功C39必要输入后，只一次完整QQ factor；每域15NUM+15DEN+S共31个actual模数cofactor，固定七源全扫/唯一S^deg(g)。成功才expanded sum AiNi+Bφ=S^e，原m完整差幂/累计DAG；整零gcd或余非0保整φ^m，不换目标/幂/源。
 - 唯一invocation ISP-8542-20261130-unit32-tzero-C39-all-fields-4015-first，120秒/1GiB/135含全部imports/定义/输入构造。最终严格Kold·λfac·Fopen·S^(E+e0)与全15实际RAW，保旧e0=0不额外膨胀Kold；结果待实际回执。旧失败尾均冻结，一般3+2/普通ISP未完。
+
+2026-11-30 18:24 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4016保存4015唯一FIRST实际run46398972303/job141780168350/attempt1，10:20:12.437470–10:20:25.430726 UTC，12.993032888s/exit0/RSS69900KiB/stderr0；45数学记录全部完成。stdout217172B SHAab441dac207e0280907138b8a304666123b0d9b02e91336a953f001f4fbf13bf，execution1088B SHA9ba18c33580a91dbb7639b0ed4d2bae2fddabf41e2349dab5074589f8182d6a0。
+- 完整C39一次QQ分解全积返：四因子次数1/1/1/35，原重数1/2/1/1，基目标幂0/1/0/0；每域31个NUM/DEN/S实际cofactor共124、固定七源共28扫描，唯一目标余式全0。四expanded普通基证书+原m差幂+完整累计，闭积C39，Fopen字面1。
+- 最终103节点/48多项式叶/16规则DAG与全15RAW普通回返目标Kold*S²，cert7bd14fc325f82701c8719b27aa93598c163db491dda59f3dfb805cd319c335b2。完整恢复误差/原已付单位和自由二次尺度下降给整t0普通1；t付后旧Δt原身份给Δ入原I，非radical推断，不付仅t0上的一般头。
+- 登记发布遇NFF已立即pull/rebase二推成功；首算前10:20:12.175916实际又pull/read7afb86997d27fe50a43b5e367380a7b40269726f，双README无变另写H。所有本次目标已返，驱动通用freeze标记不表示失败；一般3+2/普通ISP未完，接Δ0原两chart，旧失败尾保。

@@ -1,0 +1,35 @@
+{
+  "number": 4016,
+  "message": "ISP 4016: close the entire t-zero original face by all C39 fields and multiplicities",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-tzero-entire-closure-4016-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-tzero-entire-closure-4016-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4016真C39四域/重数全返，整t0普通闭、t付/Δ入原I；H5余图/3971冻尾保。首算前10:20:12实读7afb86997d27fe50a43b5e367380a7b40269726f双规无变。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0原闭、u/A/c/p已付；3993十V、4001 Δ两头、4002一般I4原cover保。t0 3996/4005–07全部恢复付款接4010必要C39后，[4016实际全部四域与原重数普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md)已完成：4015 run46398972303/job141780168350/1，12.993032888s/exit0/RSS69900KiB，45记录全返、无本次失败尾；C39全因子次数/重数1/1,1/2,1/1,35/1，原支持幂0,1,0,0按厚度拼成2，124实际模数回返/28扫描/4基证书/103节点完整DAG和全15RAW，目标Kold*S²、Fopen1，整t0原理想普通1。故一般图t付，旧Δt原来源给Δ入I；没有顺便支付仅t0头。下一接口是原Δ0两chart及v=p整面；2751/5e923纯恢复与PB头已根审待逐条发表，新七源单x FIRST仅静态待审，未运行。一般3+2和普通ISP未闭，旧资源尾全冻。"
+    ]
+  ],
+  "indexEntry": "- **实际全域普通证书／整个准确 t=0 面排除及原 Delta 关系** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md)；[完整45记录与执行回执](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-metadata.json)。12.993032888秒、exit0，C39四域包括二重线性因子全部普通回返，完整十五RAW目标Kold*S²；整t0闭，t在原商可逆，旧Δt来源给Δ属于原理想。一般3+2仍开，无本次未返目标。",
+  "logLines": [
+    "4016保存4015唯一FIRST实际run46398972303/job141780168350/attempt1，10:20:12.437470–10:20:25.430726 UTC，12.993032888s/exit0/RSS69900KiB/stderr0；45数学记录全部完成。stdout217172B SHAab441dac207e0280907138b8a304666123b0d9b02e91336a953f001f4fbf13bf，execution1088B SHA9ba18c33580a91dbb7639b0ed4d2bae2fddabf41e2349dab5074589f8182d6a0。",
+    "完整C39一次QQ分解全积返：四因子次数1/1/1/35，原重数1/2/1/1，基目标幂0/1/0/0；每域31个NUM/DEN/S实际cofactor共124、固定七源共28扫描，唯一目标余式全0。四expanded普通基证书+原m差幂+完整累计，闭积C39，Fopen字面1。",
+    "最终103节点/48多项式叶/16规则DAG与全15RAW普通回返目标Kold*S²，cert7bd14fc325f82701c8719b27aa93598c163db491dda59f3dfb805cd319c335b2。完整恢复误差/原已付单位和自由二次尺度下降给整t0普通1；t付后旧Δt原身份给Δ入原I，非radical推断，不付仅t0上的一般头。",
+    "登记发布遇NFF已立即pull/rebase二推成功；首算前10:20:12.175916实际又pull/read7afb86997d27fe50a43b5e367380a7b40269726f，双README无变另写H。所有本次目标已返，驱动通用freeze标记不表示失败；一般3+2/普通ISP未完，接Δ0原两chart，旧失败尾保。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md",
+      "blob": "ed1a953b4647eed65a4a80da178a1708c81878c2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-metadata.json",
+      "blob": "27378941492ae51d7e71c4c2b88303e95403b3fd"
+    }
+  ]
+}
