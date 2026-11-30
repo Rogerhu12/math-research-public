@@ -61,7 +61,7 @@ class Boundary:
         return np.asarray((obj.q*dy[obj.iz:]-np.asarray(out["slope"][:obj.M])/self.scale)/obj.bcweights,float)
 
 
-def solve_step(a):
+def solve_step(a,core_adapter=None):
     if digest(CAP/"regular_cap_config.json")!=METRIC:
         raise ValueError("Canonical regular disk metric has changed")
     recorded=json.loads((a.freeze/"summary.json").read_text())
@@ -73,6 +73,8 @@ def solve_step(a):
     a.q=recorded["requested_q"]
     owners=[]
     def install(obj):
+        if core_adapter is not None:
+            core_adapter(obj)
         owners.append(Boundary(obj,a.cap_modes,a.radial))
     obj,physical,meta=run(a,provider,install)
     root=owners[0]

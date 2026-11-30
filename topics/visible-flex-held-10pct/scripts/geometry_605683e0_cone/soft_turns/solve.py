@@ -178,6 +178,9 @@ def run(a, port_provider=None, boundary_factory=None):
                  raw_sha256=digest(raw),quintic_sha256=digest(quintic),parent=None if not a.restart else digest(a.restart/"state.npz"),
                  profile_sha256=digest(HERE/"turn_profile.py"),solver_sha256=digest(__file__),audit=stat,
                  scope="Finite nonlinear prefix on its specified linear port. Nonlinear closure, final all-phase geometry and fixed-metric closure remain open.")
+    if hasattr(obj,"physical_core_statistics"):
+        summary.pop("central_support")
+        summary.update(obj.physical_core_statistics())
     write(out/"summary.json",summary)
     print(json.dumps({k:summary[k] for k in ("solver_success","peak","requested_q","actual_primary","modes","nodes","rms","axis_support_gap","rho_sample")}),flush=True)
     if not good:
