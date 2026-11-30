@@ -1,0 +1,47 @@
+name: Serre rules sync
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-rules-sync.yml"
+      - "topics/serre-uniformity/notes/current-readme-sync-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-rules-sync
+  cancel-in-progress: false
+jobs:
+  readme_sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Partially clone, pull main, and report only README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          sync_repo="$RUNNER_TEMP/serre-rules-$GITHUB_RUN_ID"
+          sync_request="$RUNNER_TEMP/serre-rules-request-$GITHUB_RUN_ID.json"
+          git clone --filter=blob:none --depth=1 --no-checkout https://github.com/Rogerhu12/math-research-public.git "$sync_repo"
+          cd "$sync_repo"
+          git sparse-checkout init --no-cone
+          git sparse-checkout set --no-cone /README.md /topics/serre-uniformity/README.md
+          git checkout main
+          git fetch --no-tags --filter=blob:none --depth=1 origin "$GITHUB_SHA"
+          git show "$GITHUB_SHA:topics/serre-uniformity/notes/current-readme-sync-request.json" > "$sync_request"
+          last_read=$(python3 -c 'import json,re,sys; d=json.load(open(sys.argv[1])); s=d["last_read_commit"]; assert d["repository"]=="Rogerhu12/math-research-public" and re.fullmatch("[0-9a-f]{40}",s); print(s)' "$sync_request")
+          git fetch --no-tags --filter=blob:none --depth=1 origin "$last_read"
+          git pull --rebase origin main
+          test -z "$(git status --porcelain)"
+          printf 'SYNC_SOURCE_COMMIT=%s\n' "$GITHUB_SHA"
+          printf 'SYNC_BASE_READ_COMMIT=%s\n' "$last_read"
+          printf 'SYNC_PULL_COMMIT=%s\n' "$(git rev-parse HEAD)"
+          date -u '+SYNC_PULL_UTC=%Y-%m-%d %H:%M:%S UTC'
+          printf 'SYNC_PARTIAL_FILTER=%s\n' "$(git config remote.origin.partialclonefilter)"
+          printf 'README_DIFF_BEGIN\n'
+          git diff --no-ext-diff --unified=8 "$last_read" HEAD -- README.md topics/serre-uniformity/README.md
+          printf 'README_DIFF_END\n'
+          printf 'ROOT_README_BLOB=%s\n' "$(git rev-parse HEAD:README.md)"
+          printf 'TOPIC_README_BLOB=%s\n' "$(git rev-parse HEAD:topics/serre-uniformity/README.md)"
+          sha256sum README.md topics/serre-uniformity/README.md
+          printf 'SYNC_COMPLETE=1\n'
