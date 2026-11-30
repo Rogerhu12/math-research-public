@@ -485,3 +485,9 @@ R1166先实证R1164两固定x射击分支：一支终中心法曲率>1.23，另�
 九份已结束原primary readback仅共享verified_sources：553行中538与仍原位Actual84同字来源相同，15独异完整保留，94实际临时路径和所有原键序保持；原宿主success/failure、科学数字、父、未知及外层完整字段不动。完整reader逐字回原Git/SHA，净省163562B。原所有当前恢复/科学输入已核，此项不冒科学进展。
 
 本条公共Actions真实CLI pull于2026-11-30T12:00:59.880008+00:00至10ecbad76a9e29bce0039d08d772eb194cc70ed8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 five-ended-static-readback-source-sharing — Astra-larger-e4e2a2bf-20261126
+
+五份11/15已结束静态行政表359行中358来自原位93 aggregate，唯一新源原字保；92历史布尔项、96真临时路径、99原完整范围和所有旧数字照存。这是旧行政记录的透明重用，不新设任何fixture/AST/验收门槛。完整逆字节/SHA/Git成立，含reader净省48157B；真实源参、输入和科学原件不改。
+
+本条公共Actions真实CLI pull于2026-11-30T12:01:11.540895+00:00至c5fceeb26763e7eca55060cb62432b8e7b0020dc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
