@@ -218,3 +218,6 @@
 
 
 **R1082：原完整首导的两个非平凡加性坐标已证明**：真q-complement torsor的e_n只除q单位；完整p轨给K0=H0=0，原augmentation给K1+K−1=0，故全部log-Gauss carry真消。Uq(1)〈a,bq(Frr²)〉=(H1+H−1)/2，保两θ槽、两389箭头与原有限平面；两加性局部系统的存在不证明该全域和非零。 [完整证明](results/R1082-two-additive-whittaker-coordinates-of-original-derivative.md)。
+
+
+**R1081：以辅助特征精确恢复原整二阶矩已证明**：真inert-q LT坐标给全部原norm-circle Fourier；固定特0a_m在m<q²无坐标修正，GK定相位及q²首补偿均付。Manin短路径界与一个q²对称整数代表恢复原全S₂ modp^b，不把特征q当p。固定a_m非零/实同号都不推出研究p非整除。 [完整证明](results/R1081-opposite-characteristic-native-second-moment.md)。
