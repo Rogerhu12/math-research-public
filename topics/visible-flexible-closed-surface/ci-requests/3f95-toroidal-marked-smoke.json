@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 18:20:08 UTC",
-  "source": "25ef23453a3221469e3069f59b3261eaab1e3b85",
-  "purpose": "Compute the real R416 height and reconstructed planar positions on the original 48-phase metric with all material taper knots included",
-  "reason": "The first physical run stopped at an exact taper knot before the first of its height steps. The replacement evaluates the original C3 taper from matching exact one-sided coefficients."
+  "requested": "2026-11-30 18:37:55 UTC",
+  "source": "64952e1a7ee710fcb1b42c2ee4d3347045718e80",
+  "purpose": "Interpolate the complete seventeen physical 73be positions on the fixed original metric, holding the whole material grip exactly",
+  "reason": "All seventeen anchor peaks stayed below 60 ppm. Interpolating corrections over the nonlinear baseline had produced a 345 ppm spurious intermediate peak and a previously unseen curvature of 9.085. Direct physical interpolation permits a full-time variance estimate at every audited material point."
 }
