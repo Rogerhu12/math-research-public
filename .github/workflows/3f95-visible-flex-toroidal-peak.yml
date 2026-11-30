@@ -157,6 +157,12 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
           node --max-old-space-size=1600 "$S/3f95_short_toroidal_composite_directed.cjs" "$RUNNER_TEMP/g07fine/manifest.json" "$RUNNER_TEMP/fitted96.json" "$RUNNER_TEMP/composite/position.json" "$RUNNER_TEMP/composite-pilot" pilot 1 320 512 .001 16384
+      - name: Obtain a true point lower witness on this same target's actual 96-span ancestor
+        if: ${{ always() && steps.pilot.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/toroidal-true-frozen/topics/visible-flexible-closed-surface/scripts"
+          node --max-old-space-size=1400 "$S/3f95_short_toroidal_composite_parent_witness.cjs" "$RUNNER_TEMP/g07fine/manifest.json" "$RUNNER_TEMP/fitted96.json" "$RUNNER_TEMP/torus-chart/archive/spectral-pairs/actual-torus-spectral-96.json" "$RUNNER_TEMP/peak-ancestor-witness.json"
       - name: Prove the actual selected composite on the continuous whole domain
         if: ${{ always() && steps.pilot.outcome == 'success' }}
         run: |
