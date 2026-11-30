@@ -103,7 +103,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 §1–6逐字保留，70/73和所有旧原恢复责任继续。此前全部原词、源参/预算、已完/失败/未返、prepared但未跑输入及历史链保[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/da02b4f526f236f4601243eb992cf953b9c9b5c6/topics/visible-flex-larger-amplitude/open.md)、[同头HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/da02b4f526f236f4601243eb992cf953b9c9b5c6/topics/visible-flex-larger-amplitude/HANDOFF.md)与[完整索引](results/INDEX-after-R874.md)。不重做已登记结论；局部、short、必要预算、有限表或换输入变小均不充完成。
 
-**优先实际137。** source08da3184f0dbbeab30044e039dd610e0d2f056dc，run46348673087/1，job141616891703，03:41:53Z实起；原固定g/chart/背景的全三Gram位置Newton，4粗+4细、96→192、M20/40/80、LSMR220及260min科学预算不改。每接受实际新场均过原全网和本场完整连续几何，再做同一场全Gram；最终强C²、原固定g误差精化、全时reach/握/held/E3仍必须共同交付。最终选场文件与科学日志保在原runner，未返回PID、收敛或终态不编造。源脚本/完整request已main，40min真pull核双README累记HANDOFF。
+**137原生产已自然终。** source08da3184f0dbbeab30044e039dd610e0d2f056dc/run46348673087/job141616891703，科学PID2814/exit0，03:41:53–04:52:29Z；全部6个原LSMR方向均实跑220轮，原13正步长无可接受首网/全网联合下降，0接受。保同fda33固定g/f834 chart精确96→192嵌套，末真实连续下界.000326783219393>1e−6。原whole-domain覆盖U=.00589613424764，未证明严格全域下降；完整原source/参数/读规则/每阶段/所有场身份见[终态](notes/2026-11-30-run137-full-gram-newton-official-terminal.json)，181840B原日志仅原host全读。本结论只限六方向十三步，不排其他尺度/组合。下一步在同一真实固定g上直接求最坏误差下降及完整一维步长可行区间，或更换真正新输入；不能把源码成功退出或换表示算收敛。
 
 **其余原任务。** 134原三家18训练/9冻结+9同g refit/207相21网继续；136原三家同预算继续，其真自由径向场在弧长重参后又加端二jet quintic，实际径速偏差>.22，不能把理想正长度根当整Gram证明。后继须先在真实裸曲线付端切向/曲率二jet，再对同一真实速度反积分，不沿用修补后的单位速假设。135四家原60报84网已有三家45报63网真实exit0，全相g约.01024/.01047/.01040仍失败，enriched反家继续。实际末退出/原身份以HANDOFF及原run为准。118、120–125、128、132等全部真实未返、退出未知和旧源/参数留上述完整历史；不可用旧删父SHA造可续场。
 

@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T05:14:36.170329+00:00在公共Actions临时partial sparse clone真实git pull --rebase至86527fde592ddbde04ba3afdfb83ca62e1aeb4d3，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T05:14:39.803524+00:00在公共Actions临时partial sparse clone真实git pull --rebase至347ac6f31e91dea76a1974a594c897bd9816a87f，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -17,7 +17,7 @@ root于2026-11-30T05:14:36.170329+00:00在公共Actions临时partial sparse clon
 
 
 - **解析。** R1106把R1104精确环带接成全角Gram正确的强C²闭球，D<2.325/reach≥.073/开握.50/held>.469/反射差>.0035；R1110原rim–握弦排旧帽1e−6，换真内退双回程和握台后全rim–握余>.10，R1111新Fermi领全rim–rim所有路径与rim–握余>.70已付，D<2.343/reach≥.073/held>.469/握.48；R1114完整首turn排旧小正e帽精确全族+题定reach，固定1e−6未排，改真空间Bishop双曲率领。R1108完整转角排严格nested平行凸圈只调径clock修两行，空间圈可逃。R1107全真实disk+100%lip获得固定新g下局部椭圆非刚解及完整DN(h)单边条件，R1109已把同一整闭体原径行逐点恢复，整两峰肩余两角行/墙Cauchy/DN联立仍未闭。所有旧范围保稿，部分行/必要式不充全题。
-- **137原任务。** source08da3184f0dbbeab30044e039dd610e0d2f056dc/run46348673087/1/job141616891703于03:41:53Z实起；03:42:15Z真pull65f70c644c116a5869cd6c54b21a12991a214de3，原production仍运行，未冒实际科学PID/终态。固定初g/chart/背景，4+4步、96→192及M20/40/80、LSMR220、科学260min/host360min，原全网及每新场完整连续几何后再全Gram；40min真pull累计H，科学raw只原runner/log。
+- **137已终。** source08da3184f0dbbeab30044e039dd610e0d2f056dc/run46348673087/job141616891703，科学PID2814/exit0，03:41:53–04:52:29Z官方success，实际70.04853min。三层96/M20、96/M40、192/M80各两LSMR实跑220步；6方向×原13正步长无可接受联合下降，0新位置/0新几何筛，非所有步长或方向无解。原fda33/f834同g/chart精确嵌套保留，真连续下界.000326783219393>1e−6，U=.00589613424764；完整范围/原日志/2真pull/末场身份见[原终态](notes/2026-11-30-run137-full-gram-newton-official-terminal.json)。下一实际方法直接攻全域最坏误差及完整步长，不重跑原结论。
 - **保全。** 36拒删维持且37实用原件；46/48/49与旧R48、全部真输入/参数/源/父/唯一状态不退。既有保护和完整表示史保[此前H](https://github.com/Rogerhu12/math-research-public/blob/38673b35f3ae236ba99e2ae36a0b13ac103e152f/topics/visible-flex-larger-amplitude/HANDOFF.md)。依根§15仅退51已完可再生行政输出662918B；每件源/完整固定参数/run/旧Git+SHA与历史入口在[再生表](notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)，18真参数/独有诊断原件保。所有原科学记录与可逆表示原值不改。
 
 
