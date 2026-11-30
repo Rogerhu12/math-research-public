@@ -12,6 +12,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1529](results/R1529-original-oriented-denominator-norm-and-two-real-quadratic-rays.md)原半点整数Legendre包给同Z的定向主理想𝔷_M和本原b²−dpc²=4 sign(Z modp)Z、b≡±2。两个普通实二次类数奇性自证。原射影Frey包与三线包分别给6e及4e/3的真理想幂，所有方向以同尖h_w/ε₀,S连接。τ0/Pell零支在实际二次域推出本位pth及非零反共轭射线中的整Z关系；未证这些关系迫Z不存在。
+
 [R1526](results/R1526-original-half-norm-three-line-packet-and-quadratic-reflections.md)变化权t=(p+1)/2的真三线包属于εωᵗ；两个反射分别读−3dp虚二次与3p实二次域，固定A包非零 iff p∤基本单位系数y_p。圆分生成元首项g(ε)h(−3dp)/t!为unit；实际整窗给k_F/k_A的τ0比例。每个同Z位真Tate读数为8σν⁻ᵗC₂；保Pell零支及两独立线同时全裂，未证与原Z矛盾。
 
 [R1524](results/R1524-original-inverse-norm-Frey-packet-at-every-Tate-denominator.md)原Frey六标记倒Norm包在每个同Z位精确为24σν⁻¹C₂及非连通差零；全部b≠0行用完整两矩与三倍半系调和恒等相消。真∂Λ=B X给δ₃P_F=P_A+2κZ_i，κ⇔τ沿原模型。D0迫每个Z位在真次数p的C₂扩张全裂；D≠0/τ0保非零b_F及有向三标记卷积，未证至少一处分裂失败。

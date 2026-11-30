@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全分母的定向本原范数表示与两条实二次射线（已证明必要式）**：[R1529](results/R1529-original-oriented-denominator-norm-and-two-real-quadratic-rays.md)原半点整数Legendre包给同Z的定向主理想𝔷_M和本原b²−dpc²=4 sign(Z modp)Z、b≡±2。两个普通实二次类数奇性自证。原射影Frey包与三线包分别给6e及4e/3的真理想幂，所有方向以同尖h_w/ε₀,S连接。τ0/Pell零支在实际二次域推出本位pth及非零反共轭射线中的整Z关系；未证这些关系迫Z不存在。
+
 - **原三同源的短二项式原函数与五节点完整判据（已证明必要子系统）**：[R1527](results/R1527-original-three-isogeny-short-binomial-square-and-five-marked-nodes.md)原三对应Hasse平方精确为J₀Σbinom(n,h)²s²ʰ；同一D的Laurent支撑两边均短于p，真实端D(−1)=0锁唯一常数。完整p槽化为短正部的三个读数，η±确由Frob对换。原固定前缀/P2与五个P3节点给含χ≠0的精确商空间判据；三阶子式非零足以排原门，未证全p必非零。
 
 - **原变化半Norm权的两种二次反射及全部分母读数（已证明双向零支）**：[R1526](results/R1526-original-half-norm-three-line-packet-and-quadratic-reflections.md)变化权t=(p+1)/2的真三线包属于εωᵗ；两个反射分别读−3dp虚二次与3p实二次域，固定A包非零 iff p∤基本单位系数y_p。圆分生成元首项g(ε)h(−3dp)/t!为unit；实际整窗给k_F/k_A的τ0比例。每个同Z位真Tate读数为8σν⁻ᵗC₂；保Pell零支及两独立线同时全裂，未证与原Z矛盾。

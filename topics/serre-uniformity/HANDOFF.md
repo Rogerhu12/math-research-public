@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：3e8be85d1f11f90be2c3332d9734b27a8aa92339**（2026-11-30 12:49:59 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **3e8be85d1f11f90be2c3332d9734b27a8aa92339，2026-11-30 12:49:59 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：e59a0603f9823bcf15f776ad7c1ea3fee4c970c6**（2026-11-30 12:55:27 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **e59a0603f9823bcf15f776ad7c1ea3fee4c970c6，2026-11-30 12:55:27 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /tmp/serre-24b8836b-20261130g/repo：新部分clone仅根README/本课题；工作挂载满后仅移本会话文本与clone到/tmp。现终端真实pull，每次至少逐小时；非FF立即pull --rebase再推至成功。历史环境失效与API检查详见前态，API从不冒称pull。root独占main，代理只给blob；PAT只CLI；数学只公开Actions。本地/V8仅文本/git/metadata，新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
 
@@ -13,6 +13,8 @@ CLI /tmp/serre-24b8836b-20261130g/repo：新部分clone仅根README/本课题；
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1529](results/R1529-original-oriented-denominator-norm-and-two-real-quadratic-rays.md)原半点整数Legendre包给同Z的定向主理想𝔷_M和本原b²−dpc²=4 sign(Z modp)Z、b≡±2。两个普通实二次类数奇性自证。原射影Frey包与三线包分别给6e及4e/3的真理想幂，所有方向以同尖h_w/ε₀,S连接。τ0/Pell零支在实际二次域推出本位pth及非零反共轭射线中的整Z关系；未证这些关系迫Z不存在。
 
 [R1526](results/R1526-original-half-norm-three-line-packet-and-quadratic-reflections.md)变化权t=(p+1)/2的真三线包属于εωᵗ；两个反射分别读−3dp虚二次与3p实二次域，固定A包非零 iff p∤基本单位系数y_p。圆分生成元首项g(ε)h(−3dp)/t!为unit；实际整窗给k_F/k_A的τ0比例。每个同Z位真Tate读数为8σν⁻ᵗC₂；保Pell零支及两独立线同时全裂，未证与原Z矛盾。
 
@@ -58,5 +60,5 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-本轮已推R1519 ab4d72b2ca、R1516 8108e2cda8、R1521 ec038110b9、R1522 6eef3bcf6e、R1523 c3f3da0394、R1524 d1ff5d422e、R1520 64ea525f51、R1525 efddf32c03、R1526 ce546d6908；R1527本条登记。此前pins见逐字前态。
-global续R1528原fixed-P wholeΩ，实付同一frame；O1 R1530真两核迹/有限伴随/两原全SS行待根核，续R1532同一last-safe C及不相消；O2 R1529同Z定向与两实二次射线待根核，续R1531固定第三域的实际下一p读数。O0–O6全OPEN，继续原全门，不等阶段回复。
+本轮已推R1519 ab4d72b2ca、R1516 8108e2cda8、R1521 ec038110b9、R1522 6eef3bcf6e、R1523 c3f3da0394、R1524 d1ff5d422e、R1520 64ea525f51、R1525 efddf32c03、R1526 ce546d6908；R1527 09ff5edccf已推，R1529本条登记。此前pins见逐字前态。
+global续R1528原fixed-P wholeΩ，实付同一frame；O1 R1530真两核迹/有限伴随/两原全SS行待根核，续R1532同一last-safe C及不相消；O2续R1531固定第三域与真除点根的同Z互反/下一p读数。O0–O6全OPEN，继续原全门，不等阶段回复。
