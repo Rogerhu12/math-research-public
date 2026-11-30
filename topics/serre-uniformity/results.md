@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原完整Miller循环、两Padé行及指定双平方迹（已证明）**：[R1544](results/R1544-original-full-Miller-Legendre-cycle-and-two-specified-square-traces.md)原Miller矩阵补真零log行，三残类给G的完整(u_x,v_x,f_x)及det(1−xTS²)=S(x)/S(0)。原Bézout锁真实循环列/行，并将全log矩送入同一TS²；三二挠整边界给两全参数分部式。e0迫U,V∈W₀且degU=N−1，消最高修正是旧接触；d≥2另迫同一V的μ(V²)=μ(yᵃV²)=0，两者全SS迹/尺度已付，尚未排共零。
+
 - **原纯整格的首p类及实际高权Hecke运输（已证明）**：[R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)原pure格P/p²P经同一ordinary trace单射；完整首中心V=bk[B]≤n⊕ker c，正kA不删。真根点比、Weil/六层返回给首p Hecke源−2Sℓ，字面H乘子吸尽该源，成weight 2p+2 ordinary截面；Teich因子锁原Jacobian递推。whole-MW允许首p改动精确为原饱和M的V_M，非全部环境V。SS/CM/尖点极部、fixed-P及I/pI末行仍OPEN。
 
 - **原Mordell整除p特征、两CM域同整数读数及全邻点有限实根（已证明）**：[R1543](results/R1543-original-divided-Mordell-norm-character-and-matched-two-field-Frobenius-sums.md)同一原X范数矩扣其唯一local-p圆分类后可全球整除p，得导子恰N、p处0的真实χ_M；各原位为mℓ/(2n)，与原χ_K方向[c_Ah_w:2]。两Mordell邻函数和Cartan函数的全部Frob和都读(Z²−1)/p，零和不换逐项零。真L⁺内唯一p次根及λ^(p+1)精度锁b modp²，读全good邻点不需p²∣q−1。全部支持和零支保，未排全Z。

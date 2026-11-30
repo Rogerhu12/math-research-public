@@ -122,3 +122,11 @@
 - 回读R1220实际Hodge图/完美型和R1273.4–6；imQ与Msat两层饱和经过真实h,D，故允许首p改动恰V_M。所有SS/CM/尖点/pointed极部及原I/pI末行均未据ordinary单射消去。
 - R1543已推13a5fc205787842995343e7c6cb86816584cd720。全文纸证，无数学程序；原H归档，继续R1544/45/46和同Z，O0–O6 OPEN。
 - 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 14:55:36 UTC读e251fa6576c04274d075d247badc0f50eb4972d0，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1544 原Miller全循环及同V的两平方
+
+- 回读R1333零常数log/余因子、R1341原第二Padé对及Bézout、R1326三二挠整行；补r0只给−c²S/v²。三残类Schur保完整G0/G1/G2、真实det比例及Q/P顶槽尺度。
+- 同一Bézout付TL循环与L可观测，b*=t(J)TL将原F全部安全log矩送回J=TS²。全参数端点式和普通导数式保两端；不存在只由单项端值推循环或删谱根。
+- 旧e0接触已迫U,V∈W0，真实相邻Legendre矩给degU=N−1；d≥2再由u1,v1双列得μ(V²)=μ(yᵃV²)=0。两指定SS迹保中央重纤维、全部Jacobi权、原非零Λ与额外标记，未用有限域正性。
+- R1542已推c18f629f80f9a774beb100d6b1151314f4957b86；H前态完整归档。R1545/46及同Z继续，全文纸证，全部O0–O6 OPEN。
+- 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:00:41 UTC读632c2f239a6dfbe21f4a50089d496c7483319f0d，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
