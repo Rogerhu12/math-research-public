@@ -27,8 +27,12 @@ def physical_port(active_modes=24):
     if active_modes<24 or active_modes>40:raise ValueError('Unsupported active rim dimension')
     if active_modes>24:
         from threefold_cap_jacobi import solve
+        from types import FunctionType
+        # The proved contraction estimate exceeds .9 at N=1200 for m>=114.
+        # Keep the original recurrence and tail test with a longer exact series.
+        large=FunctionType(solve.__code__,dict(solve.__globals__,N=1600,P=6144,ONE=1<<6144))
         for m in range(75,3*active_modes+1,3):
-            bounds=solve(m)
+            bounds=(large if m>=114 else solve)(m)
             slopes.append((bounds['lower']+bounds['upper'])/2)
     return dict(parameters=read(CONFIG),modes=list(range(3,3*active_modes+1,3)),linearSlope=slopes,
         cut=dict(radius=cap.R,backgroundSlope=w,backgroundSecond=wp,E=1+w*w,Ep=2*w*wp),
