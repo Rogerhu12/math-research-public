@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **等基边／另一奇因子的整零交边面与全图交边单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-cross-edge-zero-and-global-cross-edge-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-cross-edge-zero-and-global-cross-edge-unit.md)。三个真实原源的固定五次/四次常数证书闭 Ψ=ell=0，再与原 Ψδ 及 δ=0 证书普通拼合，付款整个等基边图的 ell/Λ/L，保全部厚度。
+
 - **四邻总和二／真实六条 K 边、共同尺度与四次—六次相容** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-six-K-edges-common-scale-and-quartic-sextic-compatibilities.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-six-K-edges-common-scale-and-quartic-sextic-compatibilities.md)。六实际边与全部五尺度同时恢复，完整 27 系数及全部原均值/节点双向返回；共同尺度与整个三次保留，未付高头及所有无穷远覆盖完整。
 
 - **unit211／余下真实均值的三伴随迹与三条线性位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-remaining-original-means-three-companion-traces-and-complete-position-return.md](results/R150-appendix-unit211-marked-cubic-entire-zero-remaining-original-means-three-companion-traces-and-complete-position-return.md)。完整首一差商与五维伴随矩阵给普通双向返回；同一三点五次系数的三条一次组合无需挑 A/C，保真实双点 germ、B/Z 原来源及全部恢复误差。

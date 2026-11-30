@@ -183,3 +183,9 @@
 - 作者自查发现旧raw节点≤6过低，正确C≤9/H≤8，只有付ν后的C/ν³、H/ν²各≤6；literature承认初次笼统度界审漏此句并对更正段独核。root最终618全读，手核所有度数及六边/四尺度/Enorm负号、qfrak/三次t/payment、qeta全极化、全部27和实际J0 epsilon_m。
 - 完整四mean/Ew/Pw/Nw/八节点/命名面/omega恢复行及其全D-d-f随动核合；F4/F6的8/16常数、Gamma41、反向eta三根和五实际列、射影代表及∞图尺度全手核。root全618、literature全610加更正段覆盖最终文本；不迁裸参数单位、不宣原商free3/非零/有限，0数学/import/AST/pilot。
 - 4147已实际pushca9c029d0a3dfb5a8ea1fdc5ab38abdb9b31dd2e于2026-11-30T23:15:12.712116+00:00；最后真pull/read80c32daa766f687bc6bd59128636362b6aa799c2于2026-11-30T23:15:10.533932+00:00，两README未变。δ0新全因子4维64列方案仅静写，未注册/未执行；当前所有成功源不重播、失败尾仍冻，private实际pull缺口继续如实保留。
+
+2026-12-01 07:30 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4149 canonical a035029a7073854ab35d4730d8b829419a56d161，11931B/425换行，SHA256 ddda6dd2c738d9a691e4361307f03dab2667c4be248f2a6b103eff906d055d79；root全文425手核与literature全文425独审一致，无数学修订。
+- root逐项重展TB全部六迹及完整D、PB/EB/NB的D系数，2gE*/8gP*/C5及七次2g²[4N*−2(n−F)E*]=2m³R4全系数手核；模11保5/4次的Euclid与fixed9 adj完整，普通恢复及1=A0+δr0B0+δΨr0s1全核。
+- 本稿不依赖待刊c4d8九源模型，先闭(Ψ,ell)厚面再原产品拼合付款整个等边ell/Λ/L；δ/Ψ不单独付款，不迁一般311，不称整等边或ISP完成。0数学/import/AST/pilot，所有已成FIRST不重播/失败尾冻结。
+- 4148已实际push463dc5438d41ee8365a93ac6ba0bec3fd4a5749f于2026-11-30T23:19:16.180132+00:00；最后真pull/readc991e1301be4f439328f8868d945497a1cfbd6a8于23:19:13.273356，两README未变。private实际pull缺口如HANDOFF如实保留；新δ0全原15+RM/每字段固定64列仅静写。
