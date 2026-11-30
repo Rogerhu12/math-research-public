@@ -1,6 +1,6 @@
 """Reconstruct the true cooriented polynomial with the original R407 transverse metric."""
 import argparse
-import copy
+from types import SimpleNamespace
 import functools
 import hashlib
 import importlib.util
@@ -116,7 +116,7 @@ class Rule(W.Rule):
     data=replace_data()
 
     def __init__(self, seed, x,y,order):
-        cfg=copy.copy(seed)
+        cfg=SimpleNamespace(**vars(seed))
         cfg.Y_KNOTS=np.unique(np.r_[seed.Y_KNOTS,joins()])
         super().__init__(cfg,x,y,order)
 
