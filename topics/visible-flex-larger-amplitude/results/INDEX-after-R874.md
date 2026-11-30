@@ -193,3 +193,5 @@
 - **R1075** [完整证明及其适用范围](R1075-oblique-projected-arclength-gives-spatial-circles-and-a-strict-area-gain-with-both-diagonal-rows-exact.md)。
 
 - **R1076** [完整证明及其适用范围](R1076-lorentz-closed-spatial-rings-with-the-true-mast-angular-metric.md)。
+
+- **R1077** [完整证明及其适用范围](R1077-opposite-signed-angular-velocities-close-both-diagonal-walls-with-zero-mean-shear-and-both-real-end-frames.md)。
