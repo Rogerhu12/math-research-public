@@ -120,3 +120,7 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1082：同一真 CM 高线的反边次位恒等（2026-11-30）
 
 原 weight-p+1 CM 提升的球 Hecke 值严格0；展开到p²得到真实反边次位 A_a 与 St 切向 μ_a 的完整多项式关系。根对定义的特定低阶functional给原全梯度，∞项系数恰为1/2。用同一套实际初始lift遍历图表后，整V_b修正和单位(p+1−1/2)都保留，消去孤立μ∞；原scalar resultant仍须相加。逐边首位非零不提供原全收缩的valuation上界。 [完整证明](results/R1082-actual-cm-lift-reverse-edge-next-digits.md)。
+
+### R1082：split 水平极点与真实 CM 除 p 值差（2026-11-30）
+
+实际 split signed 分布的 r^N 读 −N M_j；同一 CM 高线在两个真实原始向量 p e_± 上的值差除 p 给第一切向矩，det 线与尺度不能略去。完整极点展开保留全部角度和 scalar logΛ/p+q_p(Nb)−ℒ₁(b)，其中 Fermat 项不可删。六 norm-one 参考平均的 ±1 系数恰为固定有理函数 F 的两个根方向对数梯度。原标记与全平方投影仍保留；某角的非零系数不等于原全周期非零。 [完整证明](results/R1082-split-horizontal-poles-and-actual-divided-cm-evaluations.md)。

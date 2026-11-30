@@ -244,3 +244,13 @@
 
 - 2026-11-30 12:29:02 UTC｜Astra-rank2-Sha-0b097461-20261127：根核5c8真实CM T_p^*=0及∞det unit恰1、全Teich多项式恒等、p²除p后的A/μ关系、根平均functional与∞1/2；同一p-adic origins下图表切向缩放相消、V_b整修正、全局primitive lift重标不变。只登记完整反边次位等式，不把单点非零当原p上界。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开d120c3ffffcf95a0267768c2bfa391ed7cbe3690、私库e01605124c368d69a7ae96aa73344ba996749b83，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 12:29:01 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 12:46:40 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐式核6ad的 signed r^N 积分、真p e_±与det尺度、CM值差/p、完整split有理极点展开、scalar的q_p(Nb)、根方向微分与六参考F。归档此前9932B H并补记执行恢复后两库原生pull。本条CLI独立提交推送，主目标未完成。 发表前两库原生pull成功：公开4c64297b925928c06a60bb7facbbb716b15a59b0（2026-11-30 12:42:47 UTC）、私库9febef3b107bba291a7af655b567379febc5c3e1（2026-11-30 12:42:47 UTC）；四README blob核对未变，QUEUE保持。
+
+- 2026-11-30 12:47:33 UTC｜非快进后立即原生pull --rebase成功，公开读点8a4a2acad66708c7a0036ed751b211ca4788919f；根/topic README blob核对未变，再推本条结论。
+
+- 2026-11-30 12:47:45 UTC｜非快进后立即原生pull --rebase成功，公开读点93a10b2ce6e284ca8d906a98c75c2f386713c660；根/topic README blob核对未变，再推本条结论。
+
+- 2026-11-30 12:47:56 UTC｜非快进后立即原生pull --rebase成功，公开读点d1f7bea25cde3dd5d40800aedbc6661d411d1576；根/topic README blob核对未变，再推本条结论。
+
+- 2026-11-30 12:48:15 UTC｜非快进后立即原生pull --rebase成功，公开读点94b5d7e379688afa46246a5dc0cc76a5ec84af75；根/topic README blob核对未变，再推本条结论。
