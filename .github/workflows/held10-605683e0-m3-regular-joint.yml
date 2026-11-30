@@ -49,18 +49,22 @@ jobs:
           git -C "$RUNNER_TEMP/rules-worktree" pull --rebase origin main
           git -C "$RUNNER_TEMP/rules-worktree" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
           git -C "$RUNNER_TEMP/rules-worktree" rev-parse HEAD > "$RUNNER_TEMP/pure3-rule-heads.txt"
-      - uses: actions/download-artifact@v4
+      - name: Retrieve the two full predecessor archives directly by immutable ID
+        uses: actions/github-script@v8
         with:
-          github-token: ${{ github.token }}
-          run-id: '46403442768'
-          artifact-ids: '15370539386'
-          path: ${{ runner.temp }}/actual-prefix
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: '46408797555'
-          artifact-ids: '15372358764'
-          path: ${{ runner.temp }}/actual-disk
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+            for(const [id,run,folder] of [[15370539386,46403442768,'actual-prefix'],[15372358764,46408797555,'actual-disk']]){
+              const key={...context.repo,artifact_id:id};
+              const {data:meta}=await github.rest.actions.getArtifact(key);
+              if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
+              const {data}=await github.rest.actions.downloadArtifact({...key,archive_format:'zip'});
+              const bytes=Buffer.from(data),sha=crypto.createHash('sha256').update(bytes).digest('hex');
+              if(meta.digest!=='sha256:'+sha)throw Error('Different original ZIP');
+              const up=path.join(process.env.RUNNER_TEMP,folder),zip=up+'.zip';
+              fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
+              console.log(id,run,sha);
+            }
       - name: Recover the original fixed-profile prefix source
         run: |
           s="$TOPIC/scripts"
