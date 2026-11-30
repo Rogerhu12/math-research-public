@@ -159,4 +159,13 @@ def fixture():
             k=0 if sign<0 else 1
             gap=max(gap,float(np.max(abs(np.einsum("nj,nj->n",w,a)-spectrum(a)[0][k]))))
     if gap>2e-14:raise ArithmeticError(("Rayleigh sign or mixed coefficient changed",gap))
-    return dict(samples=[len(v) for v in raw],full_peak=exact,rounds=len(trace),ray_error=gap)
+    # M(t)=[[1-t,t],[t,0]] has a unique minimizer t=2/5 and norm=4/5.
+    # Keeping the parent's eigenvectors would instead predict 0 at t=1.
+    p=[np.array([[1.,0.,0.]])]
+    j=[np.array([[[-1.],[1.],[0.]]])]
+    t,cuts=minimize(p,j,np.empty((0,1)),np.empty(0))
+    numerical=oracle(p,j,t,1,np.inf)[0] if t is not None else np.inf
+    if t is None or abs(t[0]-.4)>.001 or abs(numerical-.8)>2e-7:
+        raise ArithmeticError(("Freshly rotated eigenvectors were lost",t,numerical))
+    return dict(samples=[len(v) for v in raw],full_peak=exact,rounds=len(trace),ray_error=gap,
+                rotating_sample=[float(t[0]),numerical,len(cuts)])
