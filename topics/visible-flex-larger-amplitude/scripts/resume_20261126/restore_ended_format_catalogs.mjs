@@ -96,11 +96,49 @@ async function restoreV1(catalog, before, after) {
   return original;
 }
 
+function expandReviewedScope(catalog, before) {
+  const history = catalog.closed_scope_tables;
+  if (!history) return catalog;
+  const directories = history.directories.map(directory => {
+    const prefix = topic + directory + '/';
+    return Array.from(before.keys())
+      .filter(path => path.startsWith(prefix) && !path.slice(prefix.length).includes('/')).sort();
+  });
+  for (const field of history.fields) {
+    const table = catalog[field];
+    catalog[field] = table.rows.map(([directory, ordinal, ...values]) => {
+      const path = directories[directory][ordinal];
+      const entry = before.get(path);
+      if (!entry) throw Error('Invalid historical scope-file ordinal');
+      let i = 0;
+      function member(key) {
+        if (key === 'path') return path;
+        if (key === 'bytes') return entry.size;
+        if (key === 'sha' || key === 'git_blob_sha') return entry.sha;
+        if (key === 'original') return Object.fromEntries(table.original_fields.map(k => [k, member(k)]));
+        if (Object.hasOwn(table.constants, key)) return table.constants[key];
+        if (key === 'reason' && table.reasons) return table.reasons[values[i++]];
+        return values[i++];
+      }
+      const record = Object.fromEntries(table.keys.map(key => [key, member(key)]));
+      if (i !== values.length) throw Error('Unexpected original scope-file values');
+      return record;
+    });
+  }
+  delete catalog.closed_scope_tables;
+  return catalog;
+}
+
 export async function historicalFormatBytes(bytes, intermediate = false) {
   const catalog = JSON.parse(bytes.toString('utf8'));
   const map = catalog.complete_file_map;
   if (![mapV1, mapV2].includes(map?.schema)) return bytes;
   const [before, after] = await Promise.all([treeMetadata(map.original_topic_tree), treeMetadata(map.published_topic_tree)]);
+  if (catalog.closed_scope_tables) {
+    const historical = catalog.closed_scope_tables.previous;
+    expandReviewedScope(catalog, before);
+    checkWhole(Buffer.from(JSON.stringify(catalog) + '\n'), historical);
+  }
   const first = map.schema === mapV2 ? await restoreV1(catalog, before, after) : catalog;
   if (intermediate) return Buffer.from(JSON.stringify(first) + '\n');
   const original = Buffer.from(JSON.stringify(expandCatalog(first, before, after)) + '\n');
