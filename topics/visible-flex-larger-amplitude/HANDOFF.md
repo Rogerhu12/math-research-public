@@ -118,5 +118,5 @@ root于2026-11-30T14:43:29.307828+00:00在公共Actions临时partial sparse clon
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 1157fbabfaa3fcd004d165036c5721030e61776d
 
 - **R1187/150已备科学源。** 实际每残差行（法弦先合双端）组成每空间模式/分量的全时间JᵀJ主块；Cholesky右变换并显式物理阻尼保持原子问题/全部交叉耦合。Krylov增128–256、原非线性/几何线搜及18/9/9/207/21全保。完整逆/driver/参已刊，未冒实际启动或收敛；同冻结初始源，每家自身target固定。
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull ef320082646ffa05802c30d66935eb86d2053748
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 09b0bcf3d3ae50539707c05a5fa601896db65be0
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 33823054b1db3bbba946bf7a309d00b1562f2453
