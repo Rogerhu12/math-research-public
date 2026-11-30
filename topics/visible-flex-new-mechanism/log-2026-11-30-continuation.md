@@ -159,3 +159,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 ## 2026-11-30 09:26:01 UTC｜R935共享圈真实平移的完整解析式
 
 原[results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)前三节逐字保留，追加完整证明：径五次位移为三次Hermite速度的原函数加R_i S5，S5'''与线性正交且平方积分720，故角平均相关能量恰1440π Σ|mean(R_i)+b_{i+1}−b_i|²/h_i^5。两端b=0下唯一最优差分为h_i^5 Σmean(R_j)/Σh_j^5−mean(R_i)。圈位置真实改变、其他五个微分迹不变；结论只针对新增位移的逐格径三导，不对仅C²父形索取三导，不声称整壳曲率下降。本条纯解析，未作新科学数值。H后继可直接使用该方向，仍按实际整个壳接收。
+
+## 2026-11-30 09:29:27 UTC｜R938新首桥、真实外桥和完整圈姿态求解
+
+[notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md](notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md)登记run46384974017/job141732915864自然四stage、22995新单位/1135.5000372149866独占秒、0新增工作或whole接受，官档15362800011/4736828B/SHAa51224a9afd0caf4084ceb4f7dfce1d8195190b0555e08c5f08440a1d21d7614。新完整求解直接接其真实外桥，内桥换为run46389398714已付正全径容量的角归一场；90个圈姿态和90外XYZ，原两网E/F/G、全壳四图及两轨道、所有对面面片/直径对、曲率/球均取同一真实场。新[results/R938-positive-circle-poses-and-the-finite-angular-clock-on-the-entire-marked-shell.md](results/R938-positive-circle-poses-and-the-finite-angular-clock-on-the-entire-marked-shell.md)区分精确解析G与192/Jackson90有限误差。发布前修好EXTENSION显式导入及对应源码hash；无科学重跑。同q同配置若全部拒绝即接不同方向，不重复同提案。

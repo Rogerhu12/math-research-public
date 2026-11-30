@@ -189,3 +189,5 @@
 - [R938同一两缓冲度量上的完整首桥精确角等距](results/R938-a-complete-angular-isometric-first-bridge-for-the-measured-two-buffer-metric.md)：实际全径334次区间访问付清正圈长容量和第二高度模式下界；唯一正高度根与正弧长角标给全桥G=D²、嵌入及两端硬领六迹。E/F、整壳reach与宏观继续。
 
 - [R935闭圈Cauchy数据新增：共享圈最优常平移](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)：给定两径迹和夹紧端点，显式解唯一最小的Hermite位移径三导平方积分；圈位真变而五个微分迹不变，整壳几何另验。
+
+- [R938完整首桥的空间圈姿态与有限正角钟](results/R938-positive-circle-poses-and-the-finite-angular-clock-on-the-entire-marked-shell.md)：解析逐圈刚体姿态保G，完整六迹控制E/F；有限192样本/Jackson90正密度的实际G误差保留在逐网度量内，新整壳求解接自然返回的真实第二桥。

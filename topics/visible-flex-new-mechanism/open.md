@@ -34,9 +34,9 @@ E的7次真实完整试步已经自然结束，0接受；较大步改善Gram却�
 
 固定原水平图的任意高度已由[真解析标上的严格误差>1/2](results/R938-an-outward-height-independent-strain-on-the-retained-first-bridge.md)排除；旧144高度已普通取消。最后原件保存3工作步/0whole、21053单位/732.7214714589966独占秒，取消间隙费用未知，见[最后保存状态](notes/2026-11-30-r938-last-saved-state-of-the-cancelled-vertical-search.md)。只读取原档，不续该族。新[完整圈长应用证明](results/R938-a-retained-planar-latitude-too-long-for-every-angular-registration.md)已由run46386195179的128有向弦多边形给出Lxy/(2πD)>53/50，连任意正角钟/任意高度但保原水平纬线像的扩大族也已排。该障碍不能迁给可变水平P；继续真正改变水平纬线。
 
-原共投影有限锥已完整3192盒/1756正叶、0未决；右边界64/64严格正，原共投影凸域条件已付。两次接口错误后，[真实双桥62](notes/2026-11-30-r938-a-retained-two-bridge-horizontal-step-and-remaining-curvature.md) run46380000924自然得1工作步/0whole，档15360490042；24645新单位/1023.170372独占秒。四η约6.19，首桥密径κτ约230、第二桥约25.38，原最坏物理门97.318，仍未过。
+原共投影有限锥3192盒/1756正叶和右圈64/64正继续复用；它们只授原未变锥/边界。原62的run46380000924保1工作步/0whole；从该实态出发的180XYZ+62投影run46384974017已自然完成四stage，0新工作步/0whole，22995新单位/1135.500037215独占秒。官档15362800011保同一真实外桥，四η仍约6.19、密径κτ230，见[四stage真实结果](notes/2026-11-30-r938-four-complete-directional-stages-on-the-two-projected-shoulders.md)。
 
-当前run46384974017从这份真实保留态交替180独立XYZ与62投影方向；宽/局部C²径支持覆盖实际坏点，全部原四网、两完整轨道及真六迹继续。宏观条件对每个真实源点和相位检查所有目标三角三顶点及所有直径对，非线性候选重新构造并给整数舍入界。[完整宏观门](results/R938-finite-height-changes-against-every-opposing-triangle-and-every-diameter-pair.md)已刊；双序PL到光滑的误差和实际reach仍须付清。
+当前将已证正圈长容量的新第一桥接这份实际第二桥与整外壳，15×6=90个纬圈平移/旋转和90个外桥XYZ求E/F及全壳。新[空间姿态与有限角钟说明](results/R938-positive-circle-poses-and-the-finite-angular-clock-on-the-entire-marked-shell.md)给出全六迹控制和同一正primitive的反标；192角样本/90次Jackson密度的G误差仍逐网实际测量。所有原四图、两完整轨道、全部对面三角及直径对、曲率和两序球都在新整体上重建并逐试步测，纯工作下降不记全壳达标。
 
 独立XYZ会改变桥的正投影/图性，不能继承旧桥嵌入或共投影球结论；未变锥和边界继续复用原证。零水平控基场的1/47下伸长只属原场，共投影跨片双序球的积分/L01充分界也须由当前真实数据满足。新[完整首桥归一化构造](results/R938-vertical-length-normalization-and-a-regular-entire-first-bridge.md)的全径容量现已由run46389398714实际证成：h=1/8，w=v/32+31v^10/32，334次区间访问完整覆盖原径区间。两统一正下界和[完整首桥角等距推论](results/R938-a-complete-angular-isometric-first-bridge-for-the-measured-two-buffer-metric.md)已刊，给出同一原g的解析G=D²、正水平嵌入及真两端硬开领六迹。接下来将该明确新物理输入连接真实第二桥，逐圈空间旋转/平移保解析G并修正E/F；192样本/Jackson90的有限实现还需在原两网实测自身G误差，整壳reach与宏观独立验证。
 
