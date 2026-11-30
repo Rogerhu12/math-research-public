@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：ecd3ae35570aa3bf508fd1ec226e9cd6f874c10d**（2026-11-30 01:52:39 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：0179fa8af30001b185b3753ed3fca3aebf8dc618**（2026-11-30 01:56:56 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -45,6 +45,8 @@ R1425在ambient Γ以三点二差−37/98付f=((Q−1)T)(1)的明确单位输入
 [原pointed提升与raw改元](notes/2026-11-30-original-pointed-Poincare-lift-and-raw-parameter-transport.md)以ψ*L_Q的唯一刚化section锁ρ_V^p u_V∘ψ=1、aPoi=u′_V/cφ及与有界代表差−ρ^(p−1)H_Q(0)。真实物理系数=cψ/Y_Q·(5br−b²X_Q+2c/X_Q−r dX_Q/db)，同原division polynomial可给导数；物理/Honda frame差不删。固定±Q的奇raw参数Z_y实现α†=α−pDβ，完整unit比1−p²ΔR、根/overlap、raw Jacobian及Teich level共轭均付。仅原椭圆系数来源；一般Ω和modular fixedP整共链箭头仍待。
 
 [原首共振/Cartier像固定检验](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)已于run46337147785/job141580001401成功：p59/71/83的(h,f)|Γ均秩2；实际(15T2+47T3,45T2+42T3,40T2+9T3)各在imQ且f=42/50/9。全B→B^p保，两路Cartier逐项一致。仅此三p有限证据；统一Γ∩imQ、whole-MW/I/pI和低digits仍待，旧paired/CM窗未重跑。
+
+[R1438](results/R1438-original-physical-reference-difference-and-pure-cuspidal-return.md)在遗忘P的真实K_Q以物理t_+核插值/刚化Miller付两个Q-only亚纯系数，物理Weierstrass余式与Honda代表分开。U固定及V_m^U=0使原p e_Vm e_N严格杀两参考差，central次序/e_Z/全部Weil和full-six/κ₄保；零遍及所有极/node主部。完整E_m含PS故不能同消。实际Ω=参考+补偿中纯返回全来自补偿；其全Picard/CM/twister下一p位继续求，不能据Q-only输入反推Ω。
 
 ## 其它分支和永久边界
 

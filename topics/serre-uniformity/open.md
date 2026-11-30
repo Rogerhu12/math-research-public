@@ -111,6 +111,9 @@ R1285五域同一有理扭F真辛F[2p]≅A_d[2p]，Δ_F=−d³B^(2p)、N_F=d²ra
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1438](results/R1438-original-physical-reference-difference-and-pure-cuspidal-return.md)在遗忘P的真实K_Q以物理t_+核插值/刚化Miller付两个Q-only亚纯系数，物理Weierstrass余式与Honda代表分开。U固定及V_m^U=0使原p e_Vm e_N严格杀两参考差，central次序/e_Z/全部Weil和full-six/κ₄保；零遍及所有极/node主部。完整E_m含PS故不能同消。实际Ω=参考+补偿中纯返回全来自补偿；其全Picard/CM/twister下一p位继续求，不能据Q-only输入反推Ω。
+
+
 [原首共振/Cartier像固定检验](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)已于run46337147785/job141580001401成功：p59/71/83的(h,f)|Γ均秩2；实际(15T2+47T3,45T2+42T3,40T2+9T3)各在imQ且f=42/50/9。全B→B^p保，两路Cartier逐项一致。仅此三p有限证据；统一Γ∩imQ、whole-MW/I/pI和低digits仍待，旧paired/CM窗未重跑。
 
 

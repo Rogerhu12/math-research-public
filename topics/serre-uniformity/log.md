@@ -548,3 +548,10 @@
 - 源607aeb8913cb1a78adb29e0a1cf23cbd6f691dcf，run46337147785/job141580001401全部success；p59/71/83的(h,f)|Γ秩均2，真实两列见证h0、f42/50/9；完整Frob及新f两读法通过，未重跑旧窗口。
 - 脚本/方法/固定参数已在主树；结果摘要SHA256 ba3d4be653dfddbfb1e16e154c00fb7251e16b5b7ee7c33cf03cfbb969b315b8，各源hash/见证已记；不保存raw/artifact。有限证据不代统一证明，继续一般Γ∩imQ及whole-MW/I/pI。
 - 本push规则：2026-11-30 01:52:39 UTC预写读取main ecd3ae35570aa3bf508fd1ec226e9cd6f874c10d；本次依次比较35提交/75文件、1提交/1文件、1提交/2文件、1提交/1文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1438 物理参考差与纯返回
+
+- root全核05ad139bfaf88dd1b82ac9a7db28483fccfb8ac1，回读R1195/1203/1257原算子和KS；物理generic Vandermonde、有理下降、Q-only Hodge线性化、center e_Z与中央次序齐备。补非恒零的raw/物理Weierstrass首阶证明及F明确在靶族。
+- 全亚纯零在统一极除子无底挠模中延至全部node主部；仅纯U_m，不删完整E_m的PS，更不把reference当实际Ψ_T。继续原Picard完整类/CM-twister补偿与低digits。Gamma有限回执已推0e0a937，三次ref UNKNOWN均立即新头重建后成功。
+- 本push规则：2026-11-30 01:56:56 UTC预写读取main 0179fa8af30001b185b3753ed3fca3aebf8dc618；本次依次比较29提交/22文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
