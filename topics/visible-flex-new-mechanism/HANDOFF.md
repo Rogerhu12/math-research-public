@@ -54,7 +54,7 @@ C5零步/旧漏峰及各实返沿notes；[全闭方程](results/R940C-squared-di
 
 [上口必要运动](results/R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md)给降>.0049，无倾需>.0685。[真可用运动](results/R938-upper-cap-motions-that-clear-both-whole-hard-disks.md)给无倾降≤.30、倾≤.25降≤.19的全硬盘双序/两互补球；严格全μ只指原函数/数学Hermite，binary端项19/19已实核通过，未授中间μ。
 
-[1644真实十步](notes/2026-11-30-r938-ten-whole-shoulder-changes-and-a-contact-with-the-terminal-planar-disk.md) run46459500823为10工作/13试/0全门，官档15397822079；独末η11.117808/κτ12.01550、硬底→肩球36.21509，宏比.33823656。继承真q95fa46da…接整下法向return/R853上盘材料角，六起形实测后10时间节点及C²三次，九中点和七新时相另验。[法向接片](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)已证下盘→return两号、反向内号、上盘全号，附加自由场/return自对/全肩仍开。
+[1644真实十步](notes/2026-11-30-r938-ten-whole-shoulder-changes-and-a-contact-with-the-terminal-planar-disk.md) run46459500823为10工作/13试/0全门，官档15397822079；独末η11.117808/κτ12.01550、硬底→肩球36.21509，宏比.33823656。继承真q95fa46da…接整下法向return/R853上盘材料角，六起形实测后10时间节点及C²三次，九中点和七新时相另验。[法向接片](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)已证整下盘↔整return全部四有序号及上盘全号；实际附加自由场、return自对/全肩/度量仍开。
 
 ## 全域工具与继续动作
 
