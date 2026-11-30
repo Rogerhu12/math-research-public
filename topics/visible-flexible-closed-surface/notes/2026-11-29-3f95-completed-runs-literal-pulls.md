@@ -463,3 +463,9 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 每行三规则blob均仍为公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。根逐一读取准确私HEAD的QUEUE：前三行blob4825faff6c584e471bd39e6e24e4b9b8c804bf41，第四95e01020221a67599ce9f4cc46b38d1e1f8c2b4c，第五d324b893fc70c6936316ca49fb86466113ca1a40；本题全部仍本会话/2026-11-29进行中。最新小时期限**09:23 UTC**，旧拉取不倒退期限。root08:16实际本机pwd仍无执行器，按已授权§8小文本API续写；回环境后仍须保稿/rebase/push。
 
 两轻夹具只验证算子：constantXYZ导数差1.734723475976807e−18，严格六jet界包含实际值；radial新完整矩阵与整圈投影两伴随<6.22e−15、插值4.44e−16、端位0。它们未产生新的真实全族结果。
+
+## recovered-local-pulls-and-thin-checkout-0904
+
+根原本地真实partial/sparse clone后的pull记录：08:49:02.482834 UTC public65351c33b00e05653020b00952b182b1c4c4c9ec；08:49:10.076268 private85163741855ab2a58d034fc829376f05b5a1c39d。三README仍原blob、私QUEUE4825faff仍本题进行中。根本地5e59aa00提交后push被非快进拒，已立即literal pull --rebase，但fetch被signal9中断，随后/tmp卷丢失；没有成功推送，也未用API称git rebase。本文恢复那些仅涉及执行的未推记录。
+
+为减少历史对象/索引内存与持久盘占用，根重新depth1+filter=blob:none+sparse clone两main，迁至/tmp独有clones，启用稀疏索引；随后两库再次真实pull --rebase。09:04:10.468120 UTC public4646ef43f72d0f350e27b6ee2b87f114e0917407，09:06:49.467925 private765b5fe75eff33465c3039267c92f4e1c9030c1a。公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a，三准确blob均与已读规则相同；无新差异要读。根读准确私QUEUE blob4825faff6c584e471bd39e6e24e4b9b8c804bf41，本题仍本会话/2026-11-29进行中。下次最迟10:04 UTC。原令牌只瞬时CLI/helper环境，未写文件或配置。

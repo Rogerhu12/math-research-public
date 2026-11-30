@@ -1,17 +1,17 @@
 # 交接：固定完整度量的真实位置续算
 
-**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。正式到R385；下一R386。root管H/open/log/results，代理管独有源/notes。继续至全部完成，不等用户续令。
+**Astra-visible-flex-3f95e8ce-20261129，进行中，未完成。** 接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。正式到R386；下一R387。root管H/open/log/results，代理管独有源/notes。继续至全部完成，不等用户续令。
 
 标准：连通闭C²、C²连续、全时嵌入；固定有内H、diamH/D≥.2；全像held/D≥.05、含反射δE>0；全时reach/D≥.03；同一完整g全部归一E/F/G含剪切全域全相≤1e−6；固定问题真实精化到容差；多真STL各<5MB。强目标held/D≥.2、δE/D≥.05。D是完整紧初相直径。**已有完整强几何，完整同g容差仍未达。**
 
-旧身份/失败/保护文件见[前H至R384](notes/2026-11-30-3f95-handoff-through-r384.md)及其前链。私QUEUE准确HEAD88a47d4624d0e82dbf73b0d837270bd3dc79138b已根读，blob4825faff仍本会话/2026-11-29进行中。
+旧身份/失败/保护文件见[前H至R384](notes/2026-11-30-3f95-handoff-through-r384.md)及其前链。私QUEUE准确HEAD765b5fe75eff33465c3039267c92f4e1c9030c1a已根读，blob4825faff仍本会话/2026-11-29进行中。
 
 ## 1. 最新实际生产
 
 | 任务 | run / job | 当前真实状态 |
 |---|---|---|
 | 32组真实各相Jac | 46381866167 / 141722644677 | 科学904904e0d9bfab1aac2fdfdc2e2d05424e322b82、workflow9eaf16fcb6ab9faff1298460ef2632321afdb74f、triggerb7c242148e82d276e0a9671fba8765ba94131b93。紧控制逐SHA复放32组27e2，再3层72/24/12、96/32/18、128/40/24全相真实Jac各300LSMR，粗层无降仍试细层。 |
-| 31b实体自身K与全3150维 | 46382789554 / 141725664024 | 科学b88d080a，workflowe1cd588e，triggerb23ad86e63bc8ed38772163d0df42bb8d998d1f5。逐12控制复原31b，8192角真切投影II交集诊断5坏根、实点K下限；再5步全部3150XYZ稀疏J，十网真实二次线搜+自身8.69全证。首46382300588只旧请求kind误配而退出，未新科学；已仅修workflow。 |
+| 31b真位置与原角图真位置 | 46386679324 / 141738646792；46386806598 / 141739082763 | 31b已R386全证；前者同恒等标记按8.66真守卫继续，后者固定R385的56a9全局图后改实体，两者各自付原8.69/.115和完整g。 |
 | bbf9自身全证 | 46374306877 / 141698109880 | 科学7277b02f、workflowde0b0433、trigger04b00a53。真实37adc支自己的6774→3真IRLS步→bbf9bbecd0ff8d700a8f107eb1b0a7934148086192b41902762d78005f98ff94；六网.0006676602508053512，父真L .0007423466288284793，完整证门.0007348779910261664，step22在算。 |
 | 同真父七网Q分离 | 46382825596 / 141725779313 | 科学1a23e3c2af2a081c42ac9b57c37cd960c593a60a、workflowbe4375d0b7c0c0868bbb9134f52c13989d2d07b3、trigger596f006029ebca1a64d921be91d71a595e6c43ff。已知双前缀各自身：37adc接bbf9、62ea接b33；整包SHA+真实coef/父/目标三处硬核，4×12真凸二次分离、七网与自身完整证。逐层紧掩码只stdout，零新步不重证。 |
 
@@ -23,7 +23,7 @@ R379原903c的3个曲率余片已8192角原深14全付，R380真6f55自己的777
 
 [R385](results/R385-same-image-angular-descent-and-Schur-floor.md)5c471894：run46375402500/job141701632151、科学b7817ac4、workflow323661f8、trigger12b36d72。真正四步同像角图56a94933/系数da2285eb；精确row-l1=108823266711803153/36893488147419103232<.00295，故Jac>.99705、全局同胚且端两jet恒等。1432×4096=5865472闭胞全0，U .030460479403780903<父直接L .030460595545284623、差>1.16e−7；完整像相同继承全部强几何。任意保径向的光滑角重标记都保Schur=|V×U|²/|U|²，t=105/128真点给ε>.03030438799567，因此不能仅加角模到容差。源/实际SHA见正式文。
 
-同run另一12真位置步到31b34f347273c8d3e2ba9f523ee547c59f9eb705637734a5d266acf2d6e49034，coef4f61977e…。2250×4096=9216000胞Gram全过，U .030549374957741834<6f55另一真L .030549446399144236；但曲率120径片未付，根57/60/61/62/63分别34/27/1/38/20，Sylvester下界−.310263。它不继承角图几何，未决不等真超限。控制41c14f0b/文件0735ff3c、独稿2fdb489c。新生产针对这五段实际诊断后修实体；若旧材料峰限制，允许冻结R385角图再改真实位置，须与重标父自己比。
+[R386](results/R386-five-root-curvature-repair-and-complete-strong-successor.md)：同31b3/4f61977e、原g的9216000胞Gram U .030549374957741834<6f55真L .030549446399144236。新run46382789554的626×8192胞把五根120余片全付清；与其余1733×4096合12226560曲率胞，余量>.00038659674844。31b自己恢复原.115/全部强比例。真实K点下界>8.64558798568，旧8.64门已挡父；新run46386679324按8.66数值守卫续3150XYZ，科学8.69不动。另R385固定56a9角图动真位置run46386806598独立在跑，两支不混。
 
 6673全几何/相对祖父严格降、直接父53余片；原64独立run46338101900于07:49:48达350min取消，底88a5/末d4e5无连续证。两者详前H，不重跑慢LP。
 
@@ -54,9 +54,9 @@ root新run46376615386/job141705519488已失败：c218两步按真实控制逐SHA
 
 ## 6. 执行与最新规则
 
-根08:16实际pwd仍无执行器；本机/tmp/visible-3f95-clones未推b5ae9680小文本已API补远端。恢复先保稿/比远端/rebase，不能盲推旧H。可用即git push，非快进literal pull --rebase再推至成功；断线按根§8已授权小文本API，409 fresh main重施，不称git rebase。
+08:47执行曾恢复，根真clone/pull后本地commit5e59aa00推送被非快进拒；立即pull --rebase时fetch被SIGKILL，新卷又失去/tmp。无成功push冒报，文本由本次恢复。当前是depth1+filter blob:none+sparse的轻clone /tmp/visible-3f95-clones/{public,private}；持久root-dev留小量未推文本，生成大物只tmp。三代理各自计算目录，不共main索引。新结论立即git push；非快进literal pull --rebase、核三规则再推至成功。
 
-最新根直接读的双partial/sparse clone+literal pull：**08:23:17 UTC public9453329d64d468bdffc44f7a58674d14d27d5df1，08:24:13 private88a47d4624d0e82dbf73b0d837270bd3dc79138b**，源run46381194988。三README无变化，精确私QUEUE已读。下次最迟**09:23 UTC**。其它实际拉取含08:17、07:52、07:39及旧02:34均入[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)，不倒退期限。
+最新根直接读的双partial/sparse clone+literal pull：**09:04:10 UTC public4646ef43f72d0f350e27b6ee2b87f114e0917407，09:06:49 private765b5fe75eff33465c3039267c92f4e1c9030c1a**。三README与已读准确blob相同，无新差异；准确私QUEUE仍本会话。下次最迟**10:04 UTC**。其它真实HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异立即遵；令牌只瞬时命令，不写文件/输出/提交。H<10KB、md<100KB、topic<200MB，不写根LOG。§15再生数组/mesh/证书/Actions输出不存Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存完整回执已7ac1c25c删，原stdout临时提取。新代理遵§16。
 
