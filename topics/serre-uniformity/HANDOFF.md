@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：ce21dc82f359f72ccc063bfa5c2dce5d302e2369**（2026-11-30 03:56:08 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：b7d213eeccc027746ab1f8d34db5cb934da4aa5d**（2026-11-30 03:59:57 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11、03:58复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -40,7 +40,7 @@ R1440同一Miller谱π_k、真实三字符、H=−F₁、F₁²=−J、TF₀=F�
 
 实际fixedP下一p有限Picard reader、Honda源/靶/KS/对偶、pointed Poincaré及raw参数全沿[前态](handoff-archive-2026-11-30-before-connected-three-preimages.md)所列札记。完整g^p共链须先H¹/dE再除p；e₀=e/2、M′=m²+2e₀+1，原靶首p、J_s与actualCM常数保。ρ^p u∘ψ=1、physical/Honda差−ρ^(p−1)H0不删除一般Ω。
 
-R1438只付Q-only参考差被pure p eVm eN杀；完整E_m含PS，实际Ω的pure返回仍由未付补偿。不同ordinary分量使用各自connected-line ℓ与F_(Sℓ)，不能将piecewise全包误作单个U固定F_Q而删全部SS。
+[R1453](results/R1453-original-connected-line-Cech-projector-and-first-unit-moment.md)保原无支撑SS的connected-line包h_ℓ=log(F_(Sℓ)/F_s)，真实g作用双索引给N固定。纯U_m第∞行系数c(q)=1/(p+1)Σ_(gSg⁻¹∞=q)χ_m(g⁻¹)；原纤维=n_qTC，故=(p−1)Tr(e_Ce_Tπ(n_−q))。模p准确为−b_m[X^rY^r](Y²+3(X−qY)²)^r，r=m−1、b_m单位，次数r。真实Teich矩M₀/奇矩精确零，1≤j≤m时M_j∈pW，首unit是M_(m+1)，不是M₂；低M_(2j)/p、三个支持CM及完整Ω/I/pI仍待。 R1438的单个Q-only消去不适用于该piecewise包；完整E_m含PS。
 
 R1442原CM整因子、全部Teich线、raw源unit界及horizontal ram3/node ram6、twister full12ma沿前态。R1446真实Ñ/χ平均得V_N=V_H U_N、U_N∈1+m^e；同一Weil c1的det角色给X_N=(varpi^(p−1)V_N/c1)^6跨分支不变。源改元δ=−S+uz^(p−1)S modm^(3e+1)、静态κ_g/χ_g首p和二次项全保。两个line接口同时运输，节点res≥Lj−e vp(j)只让此unit截二次log；w可逆为tail，centre不能据此取I-log。完整Ω/centre/SS Picard补偿与pure/whole区分继续。
 
@@ -48,4 +48,4 @@ R1442原CM整因子、全部Teich线、raw源unit界及horizontal ram3/node ram6
 
 O2/O3原Gaussian全部mask、五域辛模2pg与CM carry沿open及前态；h3十六域全8788/run46212590954已付，h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377只排有界系数关系。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不据摘要重造；O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019及所有未定零支永久保；JKP/Zhang错误立方CM排支已撤，不恢复。
 
-R1451已推87239067；此前各篇commit沿log。root续双标量Frobenius同余；O1续原两删行/第四Wronskian及完整全域Cartier；O2续真实六层标记、r2反向行和同Z单位；global续connected-line索引下原Ω整共链。R1451全域Cartier已付；R1452六层已付；R1453实际connected-line及R1454真圆分比例正在推进。全部OPEN，不等阶段回复。
+R1451/52已推87239067/a3a839b4；此前各篇commit沿log。root续双标量Frobenius同余；O1续原两删行/第四Wronskian及完整全域Cartier；O2续真实六层标记、r2反向行和同Z单位；global续connected-line索引下原Ω整共链。R1451全域Cartier已付；R1452六层已付；R1453实际connected-line已付；R1454真圆分比例正代回同尖。全部OPEN，不等阶段回复。

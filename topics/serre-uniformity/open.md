@@ -84,6 +84,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1453](results/R1453-original-connected-line-Cech-projector-and-first-unit-moment.md)保原无支撑SS的connected-line包h_ℓ=log(F_(Sℓ)/F_s)，真实g作用双索引给N固定。纯U_m第∞行系数c(q)=1/(p+1)Σ_(gSg⁻¹∞=q)χ_m(g⁻¹)；原纤维=n_qTC，故=(p−1)Tr(e_Ce_Tπ(n_−q))。模p准确为−b_m[X^rY^r](Y²+3(X−qY)²)^r，r=m−1、b_m单位，次数r。真实Teich矩M₀/奇矩精确零，1≤j≤m时M_j∈pW，首unit是M_(m+1)，不是M₂；低M_(2j)/p、三个支持CM及完整Ω/I/pI仍待。
+
 [R1447](results/R1447-original-CM-principal-parts-two-scalar-Cartier-image-test.md)把f在原G=Γ∩imQ上恒零严格等价为双标量同余：X=1−B、q=Q(1−X)、w=−⅓∫₀ˣt^(2k)q²，R=[B⁻¹q⁻³]_<k+ρX^k+σX^(k+1)满足原常数补偿，再[B^(2k)qR]_≤2k≡λX^(2k)w^p modBq，λ≠0。三CM相位1/3、全部SS含b0及∞保真；SS简单u⁻¹主部单射已证。S=B⁻¹/³q的Gauss递推付s_k/s_(k−1)不双零，ρ/σ只一自由。完整X→X^p保；同余无解、whole-MW/I/pI及低digits仍待，未据方程数排除。
 
 [R1446](results/R1446-original-normalizer-eigen-CM-frame-and-two-level-terms.md)在原full环以真实Ñ、χ有限平均得V_N=V_H U_N，U_N∈1+m^e且V_N严格χ型；同一Weil c1的det角色给全分支不变量X_N=(varpi^(p−1)V_N/c1)^6，原μ3/γ1各支同搬。实际tail/node两个line接口已写，源raw换基δ=−S+uz^(p−1)S modm^(3e+1)，静态κ_g/χ_g首p及二次项全保。节点res界Lj−e vp(j)使j≥3和m^3e误差超fixedP窗；只付此完整unit的有限输入，Ω/centre/SS总类及E_m/pure区分继续。

@@ -92,3 +92,10 @@
 - 同Fp纤维的反射固定两线/交换两线迫两套σ仅差共同号；原B差给κJ+3κ²S。逐项用f(e)=−g²/3及f′(e)=0核(SX.7)，线性项24Ul(1−5A₀)真非零，不据此断S∧W非零。
 - R1451已推87239067；继续精确Mordell圆分常数与同尖消元、原全域Cartier和Ω piecewise输入；无数学运行，所有OPEN。
 - 本push规则：2026-11-30 03:56:08 UTC预写读取main ce21dc82f359f72ccc063bfa5c2dce5d302e2369；本次依次比较3提交/6文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1453 原connected-line与纯矩
+
+- 根核1cc6da全文并回读R1018、R1195原商及组成因子；双索引实际作用给h的N固定，fiber n_qTC、trace次序及p dim/|G|准确。contragredient两fixed lines和唯一幂和给b_m。
+- 中间系数次数r=m−1，全Teich矩M0/odd严格零，前m个正矩模p零且m+1首unit；低M_j/p仍是下一p实际输入，三个支持CM和Ω总类未被替代。
+- 03:58:21终端复试仍无环境，真实pull仍11-29 17:30:15Z；随后本push按完整compare查两README。R1452已推a3a839b4；继续低除p矩、原Cartier双标量及同尖圆分，全部OPEN。
+- 本push规则：2026-11-30 03:59:57 UTC预写读取main b7d213eeccc027746ab1f8d34db5cb934da4aa5d；本次依次比较12提交/45文件均无本课题及两README变化。11-30 03:58:21 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
