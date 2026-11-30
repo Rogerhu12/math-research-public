@@ -32,7 +32,7 @@
 
 [H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md) run46444238840为5试0接受、官档15394039279；仍独立42，η.922571391/κτ2.449257。真容量根接片失败，下一放开两翼独立形与帽位姿；不与47父相加。
 
-H18 run46456479616/job141980773130接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽位姿，共用完整同腰与800b固定g。合壳D0、两翼各三Gram、两序跨翼/动静全相球及整三角像同候选重测。[完整构造与边界面积式](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)给C²接缝、固定高真平面步、双体法向与材料二矩必要界、有限边多边形误差、真实位移全二次项及必须移动边点的量尺；并跟踪旧直径两端，以τ(b)=max(τ*,(d0−2b)/10)允许真实新直径改变。用于实体边界修形，不授整壳解。H17独立47父继续，谱系不合并。
+H18 run46456479616/job141980773130独立接H16真42：两翼各自XYZ/紧支平面场及帽姿，共用完整腰和800b固定g；合壳自己的D0、双侧三Gram、全相跨翼两序球与整像重测。[双翼构造与边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)含C²焊接和真实边点位移尺；不与H19的47父相加。
 
 [半径二jet与双势](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J须有单位零向，还须真实闭形式/周期/端迹。任意r(p)在整圈非零K带精确不可能；一般二维r仍开，无1e−6排除。§5全局势投影给未混合三Gram谱≤2ρ+ρ²，积分小不冒全域sup。
 
@@ -53,10 +53,10 @@ C5平方距首名误与修后0新增已刊，四FD≤9.46e−10；[全闭方程]
 
 [自由上盘实返](notes/2026-11-30-r938-an-upper-rigid-cap-measured-against-the-complete-frozen-reference.md) run46455053475/job141975632847为55试0新工作0全门/166132691098ns，官档15396132418/12663B/SHA6bb7d12a…；1212q66c754e1…仍原594嵌入。末路径有限缺口+.109965807，.92已有κτ167.5702。
 
-[上口必要运动](results/R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md)给降>.0049，无倾需>.0685。[真可用运动](results/R938-upper-cap-motions-that-clear-both-whole-hard-disks.md)给无倾降≤.30、倾≤.25降≤.19的全硬盘双序/两互补球；严格全μ只指原函数/数学Hermite，binary端项另实核。
+[上口必要运动](results/R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md)给降>.0049，无倾需>.0685。[真可用运动](results/R938-upper-cap-motions-that-clear-both-whole-hard-disks.md)给无倾降≤.30、倾≤.25降≤.19的全硬盘双序/两互补球；严格全μ只指原函数/数学Hermite，binary端项19/19已实核通过，未授中间μ。
 
-本次真1212父接1644场：显式上盘−t/4与LS位姿先各量完整工作/独立网再择，起形不计接受；36局部XYZ用原非轴Γ/K协二阶共同改肩，10步后全新39角8层/六时相。全初相g、下盘/H及宏观初像目标保持；每候选完整曲率/两序球/整像复测。binary小核与整肩求解互不阻塞。
+[1644真实十步](notes/2026-11-30-r938-ten-whole-shoulder-changes-and-a-contact-with-the-terminal-planar-disk.md) run46459500823/job141991521681：10工作/13试/0全门，157673474131ns，官档15397822079/33162B/SHAec8e28c8…；q95fa46da…。未选39角末ηop11.117808/κ×.28=12.01550/最小λ.109903；原硬端缺口已为−.115815。球比36.21509在硬下直段(2.8538822312,.3490658504)→肩(1.7277026075,.1611073156)，宏比.33823656。下一保真父，改整个下return与其完整硬片接触；所有混合g/初像/H保持。
 
 ## 全域工具与继续动作
 
-两色圆心距离恒等式、全标签两序法球推S²嵌入/reach已刊，均须同源/同候选/所有空间材料对。[全半转两序算子](results/R935-both-ordered-normal-balls-throughout-the-entire-physical-half-turn.md)的R935负yaw用min(w,0)、标签p0−β；反yaw换分支，R940B/C全2π用(r,z)。这些只消有限空间对的时间变量，不授连续盖或接缝同一性。原已登记的局部/有限/定性范围保持不变；全部真实运行、源参数与费用见notes/日志/两个结果索引。三子代理均无下级，未完成持续求完整同g闭族。
+已刊两色球心、全半转双序、星心法管等完整工具与全部旧结论见open/notes/results及两个结果索引，均保各自全域前提。有限标签消时间不授连续空间覆盖，单局部谱块不授reach，改实体后所有物理量重取。三个子代理均无下级，继续同一真实父态与固定g的完整闭族求解，未完成持续工作。
