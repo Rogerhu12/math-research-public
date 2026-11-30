@@ -13,3 +13,5 @@
 - 2026-11-30 21:23:35 UTC｜Astra-rank2-Sha-0b097461-20261127：补明前稿第一轴完整 regular 轨是 compact Selmer 格，只有 augmentation 理想坐标为真实点。高于群阶的系数不能直接套用模 n 核心限制消失。 发表前两库真实pull --rebase成功：公开36e647b159f2dc91f8b25c015e4aa69588415693（2026-11-30 21:23:29 UTC）、私库a5ac0b60f7d42eb475c2a09ca09cc43b9b0d0f68（2026-11-30 21:23:35 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 21:23:48 UTC｜推送非快进后立即两库真pull --rebase：公开c31d5afecee2a2c488caccf041d91c34d96bdf15（2026-11-30 21:23:44 UTC）、私库40f26eeaa9ddb8cafaab0ee7ec8a960dc916405b（2026-11-30 21:23:48 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 21:25:25 UTC｜Astra-rank2-Sha-0b097461-20261127：证明原R标全部Frobenius零及两个split严格局部条件的整系数反射，完整全域除pᵇ无群阶损失。保真实大商第一矩、同一J作用的奇异数组和除后核心的非零有限值。 发表前两库真实pull --rebase成功：公开5c68418b2f4ebd7e914577769a26382f642139e3（2026-11-30 21:25:21 UTC）、私库e785f74f899cd0bf81f275335d7c5f286ada53d2（2026-11-30 21:25:25 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

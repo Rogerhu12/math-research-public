@@ -117,3 +117,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原实际范数Miller类的h1格Bockstein中，Gaussian对角投影由类数一及真实Weber射线域包含在全域消去。剩余反线型在每个实际非零额外残数处非零即满秩，因此物理β为零恰等于该完整支撑全部分裂真实h1二阶系数域；BHN逐坐标保所有地方，不存在不同素数间抵消替代。 [完整证明](../results/R1082-the-off-diagonal-obstruction-on-the-actual-normed-miller-support.md)。
 
 已证明：在同一 n=p^m 的 U 上，a=res(v₀ mod pᴮ) 满足 (t−1)a=0，而 cor a=nX₁ 在 B>m 时阶为 p^(B−m)。给出环关系 I/I² 及 Frobenius 条件边界。 [完整证明](../results/R1084-exact-coefficient-bound-for-mixed-usual-corestriction.md)。
+
+已证明：同一rank-two split Frobenius在两个素位联检全部保护方向，逐理想系数正合给完整原Heegner类唯一除pᵇ。真实全域核心、单位有限数组及未消奇异数组在同一位同时读出。 [完整证明](../results/R1084-integral-division-of-the-entire-rank-two-split-frobenius-class.md)。

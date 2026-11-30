@@ -11,8 +11,8 @@
 [前9639B完整H逐字归档](HANDOFF-before-off-diagonal-and-whole-class-division-20261130.md)，含全部前档、真实读点、旧来源与未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open保[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 21:23:44 UTC，main c31d5afecee2a2c488caccf041d91c34d96bdf15。
-- 私库2026-11-30 21:23:48 UTC，main 40f26eeaa9ddb8cafaab0ee7ec8a960dc916405b。
+- 公开2026-11-30 21:25:21 UTC，main 5c68418b2f4ebd7e914577769a26382f642139e3。
+- 私库2026-11-30 21:25:25 UTC，main e785f74f899cd0bf81f275335d7c5f286ada53d2。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -37,7 +37,7 @@
 
 固定389a1/K√−7、ordinary split nonanomalous/full-image大p。bad usual corank≥4；正TateSha X1/X2、负点Z、正MW P/Q。原R0/R1/R真noncore且末κ=0，两secondary单位标固定。U=(C_n)²、n=p^m；whole usual核Xi平面，whole WC核杀n；第一chart已付，反向partial仍欠先选R0全局部。
 [原完整积分轨](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)保整数Artin/wrap/face；w先只finite cohom，xyw经usual及pn²真整同源为U点，M_mix=Zp[G]Z+ZpQ、nQ=UsUtZ。[全一侧格](results/R1084-the-original-one-sided-integrated-axis-and-full-point-lattice.md)Nt w和xw真点、唯一index n缺口；coaug模型相容。z0有限norm全部实际t测试零，高步除法到p−2仍需所列下降usual，未付时留下真实R0/R1奇异。
-[无损低jet](results/R1084-lossless-low-jets-of-every-original-mixed-usual-class.md)及完整深度供应者：系数E[n]上任意实际A且xyA全usual⇒cor A=0、两原ordered secondary同一标量；全Shapiro、R tame、p/389及三带号cup均付，不需点lift或coaug。
+[无损低jet](results/R1084-lossless-low-jets-of-every-original-mixed-usual-class.md)及完整深度供应者：系数E[n]上系数E[n]上任意实际A且xyA全usual⇒cor A=0、两原ordered secondary同一标量；全Shapiro、R tame、p/389及三带号cup均付，不需点lift或coaug。
 原完整parent FS保所有old标、φ=0；R1冻结全零。两块后新r已读各整parent及y^(n−3)差分恰p^m，并以NsW=nW−Q−NtW付NsW modn仅U点；未付C1下降、原先选R0或新增r usual，完整证明链接保前档。
 [真split三jet](results/R1084-the-split-ring-class-three-jets-and-the-independent-negative-point.md)Fr_U=s时在I³商给first=(u_r Z,0)，但全群Ns惯性像0，不能lift全群；两split的完整FS与Darmon原文保。
 [全群split transvection](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)r充分裂L、Fr_E=1+N，完整D_r给H¹(U,E[n])，cor=CλZ(λX2·X1−λX1·X2)。sing可恰e1(s−1)相邻两素差，xy后六处非零；零sing项全local零。不能同时冻mixed格并保单位cor。weak-new及intrinsic新商点未闭门保前档。
@@ -53,3 +53,5 @@
 [原物理β只余Gaussian off](results/R1082-the-off-diagonal-obstruction-on-the-actual-normed-miller-support.md)：diag在I上为只ram p的加法char，经Cl_I(p²)⊂I(X[p²])，故全域diag cup Z^N=0。实际额外支撑a_v≠0处off是x↦b_v bar x，非零即可逆；β_h=0恰全部这些v再split物理h1二阶域。2/137 H²、p strict、q unram及BHN均保，尚未付支撑分裂/物理lift。
 
 原同双轴的混合 usual 核心限制在模 n 消失。系数加深后，第一轴紧 Selmer 生成元给出精确余阶。
+
+[整除完整split类](results/R1084-integral-division-of-the-entire-rank-two-split-frobenius-class.md)：F=1+pᵇJ，两处严格检测保护三类。原全类唯一除pᵇ；除后核心有限值为Cω(A,B)Jz，奇异JP仍保留。
