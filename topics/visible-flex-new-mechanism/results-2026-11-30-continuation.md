@@ -9,3 +9,7 @@
 ## R935：21次真实空间更新、两次登记后的曲率与完整宏观修复
 
 [实际23操作返回](notes/2026-11-30-r935-twenty-one-spatial-updates-two-registrations-and-curvature-repair.md)记录46347624077三网误差下降及有限宏观门通过，同时留出曲率/有号球失败，绝不混合计数或称合格。[完整纬圈曲率方程、有限整像修正和定点主曲率校正](results/R935-full-latitude-curvature-and-a-finite-whole-image-correction.md)给真六迹列、PL充分条件及连续片误差范围，并允许H外腰端真正刚移而不改变5c34目标。9件从真23操作继续，同一新g、全部真实H与独立新第三网保留。
+
+## R938：同一双缓冲材料上的两个通用Cartesian原角场
+
+[实际入口和有限角钟的准确范围](notes/2026-11-30-r938-the-two-buffered-cartesian-registrations-and-what-the-arc-clock-certifies.md)直接消费R921与C²补充。46349344271真实完成两材料/传输后因旧R924字段初始化失败，885新单位/13.81036秒/0整壳接受；新参考入口复用其5553B回执。两桥各36个Cartesian raw控制及18中心列、真实第二Enneper开领与原锥六迹过渡，所有原物理门留在同一新g四全壳。正有限速度和真逆定义一个一致实体，选定径点给实际二进全角Laurent/G误差，有限理想等式不偷换。
