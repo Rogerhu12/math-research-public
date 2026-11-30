@@ -114,6 +114,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)原pure格P/p²P经同一ordinary trace单射；完整首中心V=bk[B]≤n⊕ker c，正kA不删。真根点比、Weil/六层返回给首p Hecke源−2Sℓ，字面H乘子吸尽该源，成weight 2p+2 ordinary截面；Teich因子锁原Jacobian递推。whole-MW允许首p改动精确为原饱和M的V_M，非全部环境V。SS/CM/尖点极部、fixed-P及I/pI末行仍OPEN。
+
 R1511 两分量首p主部、actual CM H/p/b₁/Λ₀及display首高共振保持；R1477 true top v_N、R1473未改β参考κ₀和old u_N的不同来源不可合并或选零。R1516已付实际base/η列，R1491完整Vélu的核/O主部始终带回。
 
 R1467 Ω_ref的UΩ_ref=pΩ_ref modp²只适用所定参考，实际Ω差的首p核恰old/top两维；未加权行读u_N+9v_N/4。R1459真实source普通收缩给(1−A_N)R_old及有权补偿，不决定未加权fixed-P全log。R1453/56完整connected-line投影及低权p⁻¹整格已定：低偶矩val1、高偶val0、零次/奇矩零；真实Teich carry、完整CM/两接口/Ω仍需一起收缩。
