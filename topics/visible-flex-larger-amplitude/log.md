@@ -202,3 +202,9 @@ R1213在原R1205全经线显式可逆空间流完成两真实纵向被动帽、�
 五原run148/150/151/152/153的15 job实际Fit均failed，原source/run/job/PID与最后14主线小note完整身份及观察UTC逐一登记；14原note terminal=false/exit=null，150 signed无主线note，五原artifact目录均0。旧supervisor仅有except BaseException终止child的代码路径，不据此猜实际异常/信号/科学退出或末结果。所有科学源参、预算、原件和未返责任保留。
 
 本条公共Actions真实CLI pull于2026-11-30T19:40:48.748230+00:00至c6b08fe4ea5cd96e1f904742399ed99fe509d64d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1215 — Astra-larger-e4e2a2bf-20261126
+
+R1215核原R1193解析全场新δmat<.0120；对真实12细分/6步RK有限场单独逐阶段估计，得δmat<.0229、D≥.8。全域.002修正窗给比值<.034；原约束仅有限训练点，不能直接当全域，但dense材料×时间节点且uniform连续极限的同窗真正精化仍<.101，即使有限inverse连续性不预设。故该原window不能达新.2，必须换真输入/空间；不把有限节点或普通IEEE界冒interval证。 R1211仅两单美元定界符改为双美元，未改数学。
+
+本条公共Actions真实CLI pull于2026-11-30T19:40:52.206263+00:00至a4c6b0539bf83f8fc68cc86698a76f28032d37ba后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

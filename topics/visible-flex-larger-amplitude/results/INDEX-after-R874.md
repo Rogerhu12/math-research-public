@@ -87,3 +87,5 @@
 - [R1211](R1211-an-eccentric-circular-grip-on-a-noncircular-periodic-waist-and-two-static-functions-for-the-whole-moving-metric.md)：新δmat>.9597、D<4.70/全.55管/商正，精确面积和两静态角函数，未全g。
 
 - [R1213](R1213-a-spatial-full-meridian-reversal-closes-both-passive-ends-and-a-free-rectifying-strip-realizes-all-three-rows-on-the-original-flat-cylinder.md)：原完整纵向返回和独立全周期flat三行；新材料位移<.027D排当前小控制。
+
+- [R1215](R1215-the-registered-six-packet-sphere-and-its-position-window-under-the-revised-material-displacement-criterion.md)：原六包真实新材料幅度及dense固定位置窗极限均不足，换完整输入继续。

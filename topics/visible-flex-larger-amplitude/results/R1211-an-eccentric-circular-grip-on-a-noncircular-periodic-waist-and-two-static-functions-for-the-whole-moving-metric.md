@@ -125,11 +125,11 @@ Sufficiency follows from (2), including its last entry. Necessity follows becaus
 ## 6. Material displacement after best registration, the shorter held subpath and the full Euclidean quotient
 
 The perimeter is $B=\int_0^{2\pi}\rho\,d\theta=2\pi+4$. Reflection symmetry about the two axes through $O$ gives exactly $B/4$ arclength in every normal-angle quadrant. At $y=0$ the area marking is the identity and the waist is exactly $\gamma$. Take the material labels $p_+,p_-$ at the two horizontal extreme points. Initially their chord is horizontal of length $2+l$. At $t=1$ these same labels land, before the common spatial rotation, on the two extreme points with vertical planar normals $\pm e_y$. They have the same horizontal $x$ coordinate by reflection; their separation is at most $2.08$. Registration cannot change either chord length. For every $A\in E(3)$,
-$
+$$
  2\max_{p\in M}|F_1(p)-A F_0(p)|\ \ge\
  |F_0(p_+)-F_0(p_-)|-|F_1(p_+)-F_1(p_-)|
  \ \ge\ 2+l-2.08 .
-$
+$$
 Thus the minimum over all registrations, even at this single phase, exceeds $.9597$. This exceeds $.2D_0$ because $D_0<4.70$. The proof uses paired material points, with no restriction on the axis used by the best registration.
 
 For comparison with the earlier held-frame criterion, restrict the same physical family to $0\le\tau\le1.1$. Choose a closed grip with $\theta\in[1.75,2.95]$ on the waist and $|y|\le w_H$ for a fixed $0<w_H<w$ in the domain of circular agreement of Section 3. It has interior. The area marking is the identity there, and the actual shift stays within the exact sector $[1.75,4.05]$ for every phase of this shorter subpath. Since $\theta_s=1$, $L_\tau$ cancels this shift at every point of $H$, also in the two-dimensional strip. Waist endpoints in $H$ are at distance $2\sin(.60)>1.12>.2D_0$.
