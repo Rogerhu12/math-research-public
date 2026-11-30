@@ -1,5 +1,8 @@
 # 结论索引
 
+- **原 Miller 中段插值、Rodrigues 与指定单块实现（已证明）**：[中段札记](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)。同原对称张量在每个w中段唯一，二挠单独核；原两Cartier槽锁全部t/v尺度，三binomial块消元得φ̄=−wL(I+w³N)⁻¹t*。所有w可逆给N单个k阶幂零块，真实末坐标给t*循环；原e与10ve+δ²K4准确读Lt*、LNt*。非空全序列不代两首项不能同零，继续指定低配对；无数学程序执行。
+
+
 - **指定 Poincaré 提升与固定原 Q 的 raw 参数运输（已证明所述来源）**：[原pointed札记](notes/2026-11-30-original-pointed-Poincare-lift-and-raw-parameter-transport.md)。同ψ*L_Q刚化section锁ρ^p u∘ψ=1、aPoi=u′/cφ及与有界character差−ρ^(p−1)H0；实际物理系数为cψ/YQ·(5br−b²XQ+2c/XQ−rXQ′)，由同Miller、完整GM原函数和torsion log得到，物理/Honda差保。固定±Q的raw奇Z_y实现α†并同搬p² unit、根/overlap、完整Jacobian及Teich level action。未把系数line coboundary代modular fixedP，也未删除一般Ω或低digits。
 
 

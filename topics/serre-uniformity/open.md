@@ -44,6 +44,9 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 ## O1：原两jet及真实p进位
 
+[原Miller中段/幂零块](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)从同R1061对称张量付rem_(u^p−w)(h^mP)=h(w)J的全部w唯一性（含二挠）。真实Rodrigues与最高Cartier槽同相位给三binomial块A/B/C、N=S A⁻¹CB⁻¹CA⁻¹C和指定t*/L，φ̄=−wL(I+w³N)⁻¹t*。N确为单k块，t*末1使其循环；原e=2vt^(m−1)Lt*、10ve+δ²K4=96v⁴t^(m−4)LNt*。这两个低配对不能同零仍待，单块或Gram非退化不代此门。
+
+
 [原固定十三阶Lamé札记](notes/2026-11-30-original-fixed-thirteen-order-Lame-kernel.md)把同一A=αU^m的q≥7精确读成A∈D⁷S_(p−7),χ；Artin最高项与apolar配对给ker(L⁶D)，等价于(D²−30U)(D²−20U)(D²−12U)(D²−6U)(D²−2U)D³的指定字符核。整个核为D^(p−4)α²与C_hD^(p−7)α²两条，中央值准确是−I₂/2、20c^(p+1)I₂/(120δ³)+I₅/120。全部pth修正与尺度付清后，两个读数仍回到原左右Dixon谱，不是新的独立障碍；有界第一原函数在β0的固定单位与α0零槽另有真归一，但未排q≥7。
 
 [R1432](results/R1432-original-finite-Pade-Riccati-and-terminal-Dixon-Lame-system.md)的原Hankel/Padé全谱Riccati、真实有限尾、全部尺度/阶乘/符号与末端Db_(m−1)=b²+4a逐字沿本轮前态。安全jet≤p−2，不造H_(m+1)；两端首极仍容q≥7。下札记继续真实原输入，非将整谱非零代指定中央槽。

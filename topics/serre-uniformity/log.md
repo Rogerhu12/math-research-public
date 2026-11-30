@@ -525,3 +525,12 @@
 - H/open前态逐字归档后压已登记长入口；R1437已推f7102cd08b1a585ad8bd22abb3dfa34dc0466624，先两次UNKNOWN即新头重建至成功。终端01:27:25仍无环境，真实pull仍11-29 17:30:15Z，API不冒记pull。
 - 继续指定Ω、modular fixedP的原整共链及低digits，O1实际三块/低pairing，O2真实12核/Hasse；O0–O6 OPEN，未作阶段收尾。全文纸证。
 - 本push规则：2026-11-30 01:34:39 UTC预写读取main 7232ac37f98b6f53a40e87a963fe28de6b60e577；本次依次比较30提交/30文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：原 Miller 中段与实际幂零块
+
+- root完整独核d15ff782a6a1171b3fd543319623490a1b07b7d9，重读R1061.70–85；同tensor首一、范数和R=−FT图的v^p符号保，未新选Miller常数。
+- 中段齐次解若h(w)非零，其p阶零/至多p极迫非零几何p挠点，矛盾；二挠单独按根阶核。无采样推全w。Rodrigues与另一个最高槽全部标度核，补奇项次数p−2故Cartier直接为零。
+- A/B/C的三个中段起点及加p移列、d末列、w³号、齐次回代、N像=末坐标零和t*循环逐项核。准确读取原e/K4，不把全块可逆、循环性或Gram非退化当两低项非零。
+- pointed PF已推5222d49805028d8c0c4a0e8563eaff19ef98cf61；其全Ω/fixedP接口另由global继续。O1续同一矩阵的原两低pairing，O2续十二虚单位，root续原Γ∩imQ。全部仍OPEN，全文纸证。
+- 本push规则：2026-11-30 01:40:48 UTC预写读取main 05c3ee5f2b3f50dfcec46286854b78c04390b7b3；本次依次比较24提交/81文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

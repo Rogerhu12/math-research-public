@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：7232ac37f98b6f53a40e87a963fe28de6b60e577**（2026-11-30 01:34:39 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：05c3ee5f2b3f50dfcec46286854b78c04390b7b3**（2026-11-30 01:40:48 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -25,6 +25,8 @@ R1433只排四M_d同指标c12=0（c0/所有log任意），R1434变化r给r≫p�
 R1194–1432原Dixon/Padé/Cartier/双盖/Atiyah/三旗/θ及全部规范沿本轮逐字前态与open。保q=1+3d、目标q≤4；旧Wr全非零只付原旗，R1401仅根号界，R1422 s=p−1−2q。R1432真实有限Riccati/终端Db_(m−1)=b²+4a及两端首极仍容q≥7，不造H_(m+1)，不以相邻unit代e/K4。
 
 [固定十三阶Lamé](notes/2026-11-30-original-fixed-thirteen-order-Lame-kernel.md)把q≥7读成A∈D⁷S_(p−7),χ及ker(L⁶D)；真实十三阶因子、两核D^(p−4)α²/C_hD^(p−7)α²和全部pth修正付清。两个中央值仍回原左右Dixon谱，不是独立新障碍；第一原函数在β0的单位/α0零槽已锁，但未排q≥7。
+
+[原Miller中段/幂零块](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)从同R1061对称张量付rem_(u^p−w)(h^mP)=h(w)J的全部w唯一性（含二挠）。真实Rodrigues与最高Cartier槽同相位给三binomial块A/B/C、N=S A⁻¹CB⁻¹CA⁻¹C和指定t*/L，φ̄=−wL(I+w³N)⁻¹t*。N确为单k块，t*末1使其循环；原e=2vt^(m−1)Lt*、10ve+δ²K4=96v⁴t^(m−4)LNt*。这两个低配对不能同零仍待，单块或Gram非退化不代此门。
 
 ## O4：原I/pI与完整周期
 
