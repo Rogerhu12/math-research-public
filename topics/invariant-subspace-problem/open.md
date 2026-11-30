@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-external-unit-contact-3891-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-three-neighbor-nzero-3892-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；κ/D³4整闭、2+2六值与全部冻尾见索引。新[外部单位R三接触型](results/R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md)：e1整étale余三次；e2primitive斜率/真简单U根；e3整空。e4普通nil提升真h=hR′=0，完整Ξ8/首一2及∞给位置核≤16。各层余物理条件、跨层厚度/Q(E)≠0与一般三邻/2+2仍开。
+1. rankH4余211/1⁴；新[三邻整个零权和n0普通排空](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-zero-weight-sum-exclusion-and-global-delta-units.md)：完整QκL身份保n及ED/ND/PD误差，已闭μ0/Q0/κ0/L0以两普通逆式有限合成返1，无选根/漏nil。全图付n、Δ、Rμ−2f；一般n≠0的μ/Q/κ/f零面仍保。2+2真两图六同点值/D³4已闭、unit211外部R三接触型及所有冻结尾见索引；续原一般节点与物理附加。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

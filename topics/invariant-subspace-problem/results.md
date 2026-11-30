@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **整面排空／三邻完整K4的整个n=1−d=0及一般Δ两单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-zero-weight-sum-exclusion-and-global-delta-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-zero-weight-sum-exclusion-and-global-delta-units.md)：3bd7dd63/8488B/SHA53719a09，0新数学。四已闭面范围/μ规范逐项核；完整QκL=n(fW+2μκQ)+(μκ/2)ED+2μND−2FPD，两个完整面逆与Q0普通合成保全部厚度返1。一般原商中n、Δ、Rμ−2f现在付为unit；一般μ/Q/κ/f各零头不删，三邻全图仍开。
+
 - **完整原几何／unit211 (1,4) 外部单位值R的接触三型与双根位置核** — [R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md](results/R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md)：最终4f4261aa/18621B/SHA3d427429，0数学。真实最高/第二梯度给e1整étale余三次、e2 primitive斜率和简单U根、e3整空；e4两高jet可逆线性部+幂零有限逆提升真h=hR′=0。全Ξ8及首一二次给位置核≤16，所有∞/原重数保；非整个临界长度，跨层厚度与三余物理层仍开。
 
 - **已闭κ支的历史纯来源补充／theta0真Nw二次与j=−2整子面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-theta-zero-original-node-quadratic-and-minus-two-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-theta-zero-original-node-quadratic-and-minus-two-face-exclusion.md)：冻结23ff7e43/12722B/SHA3f3913c6，0数学；完整四点N短式、Nw/T/Q全普通误差，θ0整QQ二次给qN及真实因子单位，j−2两真mean四次组合为5阶整数adj、det mod7=2普通返1。完成于3887整κ关闭前，现仅保存来源，不重开θ任务或改C65源。
