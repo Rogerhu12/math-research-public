@@ -1,0 +1,132 @@
+{
+  "identity": "R938-complete-scale-four-bending-sphere-with-an-independent-upper-pose-v1",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_shell_with_an_independent_upper_pose.py",
+  "workflow": ".github/workflows/visible-r938-independent-upper-rigid-pose-on-the-bending-sphere.yml",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py": "6f2f12392c3dcacd5b9657958c6b308aa574541ac417f9ad7d519558ac97edb3",
+    "topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py": "2460ce18860349397cc9fceca068132830393f962e8680dc40f91042e4524ec8",
+    "topics/visible-flex-new-mechanism/scripts/r938_an_independent_upper_rigid_motion_inside_the_full_shoulder.py": "c935c12836976f741cf17a3b2d868cda6052c9fe256e79df5ab455cfeca0b587",
+    "topics/visible-flex-new-mechanism/scripts/r938_registered_short_paths_between_both_physical_hard_caps.py": "ac12a821536228e34561ed30166dab59f5e54e8fb800e55ea6e5d4d7a7b6f95d",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_time_pose_and_space_rows_on_the_same_initial_metric.py": "ca96c99d6686a04aaac90e8e918e7f4eb6899b2de5bb16195ef1b1cd677577d8",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_shell_with_an_independent_upper_pose.py": "6ed5b8875801e9ddbaab5e44b91485d289345b6f32ffadbc0b43631582fc7bb6"
+  },
+  "absolute_trial_radius": 0.28,
+  "working_meshes": [
+    {
+      "nr": 4,
+      "na": 20
+    },
+    {
+      "nr": 5,
+      "na": 24
+    }
+  ],
+  "independent_mesh": {
+    "nr": 7,
+    "na": 36
+  },
+  "working_times": [
+    0.2,
+    0.44,
+    0.6666666666666666,
+    0.86,
+    1
+  ],
+  "independent_times": [
+    0,
+    0.16,
+    0.36,
+    0.46,
+    0.63,
+    0.78,
+    0.92,
+    1
+  ],
+  "steps": 10,
+  "trust": 0.075,
+  "regularizer": 0.069,
+  "active_count": 18,
+  "line_search": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625
+  ],
+  "scope": "Actual 594-coefficient state at the selected scale four, twelve new SE(3) pose entries on the first two time profiles, and two more complete time profiles for both shape and pose, total 1212 variables. Each instant applies one rigid motion to the unaltered upper hard disk, a C2 transition to the same material shoulder, and preserves the whole bending disk. The initial full metric is unchanged. New registered path estimates use quadrature and a discrete graph. The independent whole mesh evaluates moving–moving and moving–held ordered contacts, both signs, curvature, both metric eigenvalues and distance to the entire initial triangle surface. All finite and work acceptance are recorded separately. No smooth whole acceptance is implied.",
+  "parent": {
+    "run": 46452894374,
+    "job": 141967912334,
+    "head": "7a4e3f10f19eb00d23ee2f3d3ebd521abac5e9da",
+    "artifact": 15394653570,
+    "bytes": 11405,
+    "sha256": "a6a3dc59bdadf5a977e9ab59b40381f575cf8b643ff6fc8ead7da01358a5725e",
+    "identity": "R938-one-frozen-metric-on-the-marked-bending-disk-and-its-entire-shoulder-v1",
+    "q_sha256": "4315b03f380a353f6a22db2eff9f5471a1011e388c4839beb99d0d6e05bdb4c0"
+  },
+  "first_pose_trials": [
+    [
+      [
+        0,
+        0.13,
+        0
+      ],
+      [
+        -0.04,
+        0,
+        -0.09
+      ]
+    ],
+    [
+      [
+        0,
+        -0.13,
+        0
+      ],
+      [
+        -0.04,
+        0,
+        -0.09
+      ]
+    ],
+    [
+      [
+        0,
+        0.23,
+        0
+      ],
+      [
+        -0.14,
+        0,
+        -0.2
+      ]
+    ],
+    [
+      [
+        0,
+        -0.23,
+        0
+      ],
+      [
+        -0.14,
+        0,
+        -0.2
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        -0.09,
+        0,
+        -0.13
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+name: R938 independent upper rigid pose on the complete bending sphere
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-independent-upper-rigid-pose-on-one-complete-reference-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve-complete-sphere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-independent-upper-rigid-pose-on-one-complete-reference-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py
+            /topics/visible-flex-new-mechanism/scripts/r938_an_independent_upper_rigid_motion_inside_the_full_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_registered_short_paths_between_both_physical_hard_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_time_pose_and_space_rows_on_the_same_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_shell_with_an_independent_upper_pose.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the complete physical inputs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-independent-upper-rigid-pose-on-one-complete-reference-20261130.json')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='34f7129de1f68c0d1c82ff04113d0828a85f04f2d82d5f250503427ade7ad309'
+          for n,h in json.loads(p.read_bytes())['source_sha256'].items():
+              assert hashlib.sha256(Path(n).read_bytes()).hexdigest()==h,n
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read the actual complete scale-four state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15394653570/zip" > "$RUNNER_TEMP/r938-parent.zip"
+      - name: Move the upper hard cap and both complete shoulders at the frozen initial metric
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_shell_with_an_independent_upper_pose.py' 'topics/visible-flex-new-mechanism/computations/request-r938-independent-upper-rigid-pose-on-one-complete-reference-20261130.json' "$RUNNER_TEMP/r938-parent.zip" actual-pose-shell
+      - name: Keep the attained full state and separate scientific times
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-independent-upper-pose-${{ github.run_id }}
+          path: actual-pose-shell/
+          if-no-files-found: warn
