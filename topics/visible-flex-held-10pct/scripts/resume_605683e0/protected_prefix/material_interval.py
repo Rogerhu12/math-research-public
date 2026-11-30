@@ -8,6 +8,7 @@ its exact two reflections, never by a sampled closure condition.
 from fractions import Fraction as Q
 from pathlib import Path
 import argparse
+import hashlib
 import json
 import math
 import sys
@@ -164,7 +165,7 @@ def main():
     # Both the closed centered curve and the odd finite polynomial obey
     # R(psi+pi)=-R(psi). Integrating R' on that half-circle proves this.
     position=high(iv.pi*v(first)/2)
-    out=dict(scope=__doc__,quarter_boxes=N,phase_segments=phase.N,
+    out=dict(scope=__doc__,data_sha256=hashlib.sha256(args.data.read_bytes()).hexdigest(),quarter_boxes=N,phase_segments=phase.N,
              exact_circular_arc=phase.arc,curvature_interval=[outward(phase.kmin,-1),outward(phase.bounds[0])],
              curvature_first_upper=outward(phase.bounds[1]),curvature_second_upper=outward(phase.bounds[2]),
              support_gap_interval=[outward(low(phase.gap),-1),outward(high(phase.gap))],

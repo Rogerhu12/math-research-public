@@ -1,0 +1,105 @@
+name: Held10 complete geometry of the retained material-core shoulder
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/held10-605683e0-protected-geometry.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-protected-geometry
+  cancel-in-progress: false
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: broad-lambda-partial
+            run: 46417230882
+            packet: 15378091705
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      VARIANT: ${{ matrix.variant }}
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 961fd315d99747218c1f1153c97cb2b7d23f6afc
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical dependencies and published source revisions
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD | tee "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Materialize all original physical and prefix sources from pinned manifests
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          for fn in manifests:
+              for row in json.loads(fn.read_text())['files']:
+                  p=dest/row['target']
+                  data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',row['revision']+':'+row['path']])
+                  if len(data)!=row['bytes'] or hashlib.sha256(data).hexdigest()!=row['sha256']:
+                      raise ValueError('Different source for '+row['target'])
+                  if not p.exists():
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      p.write_bytes(data)
+          PY
+          python -m py_compile "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/"*.py
+          echo "6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b  $TOPIC/scripts/geometry_605683e0_cone/reach_tenth_tail.json" | sha256sum -c -
+      - name: Recover the actual complete phase-defined shoulder and its material enclosure
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15379727492
+          run-id: 46422936278
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/input
+      - name: Complete continuous Cartesian geometry with the material remainder included
+        run: |
+          python -u "$TOPIC/scripts/resume_605683e0/protected_prefix/geometry.py" --data "$RUNNER_TEMP/input/protected-prefix/protected-tensor.npz" --material "$RUNNER_TEMP/input/protected-prefix/material-interval.json" --out "$RUNNER_TEMP/geometry.json" --expected-sha f5cf7591df3641437029e739079432e5b136d1e2549d362b45a66b6924fe8dcb --angular-quadrant 1024 --curvature 3 --support .45 --diameter 3.2
+      - name: Preserve the complete actual geometry response
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: protected-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/geometry.json
+            ${{ runner.temp }}/q20-rules-heads.txt
+          if-no-files-found: warn
+          retention-days: 90

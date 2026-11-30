@@ -19,6 +19,7 @@ SCRIPTS=Path(__file__).resolve().parents[2]
 SOFT=SCRIPTS/"geometry_605683e0_cone/soft_turns"
 sys.path[:0]=[str(SOFT),str(SCRIPTS)]
 import turn_profile
+import broad_protected
 from broad_protected import install as install_core
 from plateau_profile import PlateauTurns
 from regular_cap_factory import FIXED_R052_W030 as DISK
@@ -53,6 +54,9 @@ def read_field(source,packet):
     obj=model(cls,port,meta["requested_q"],meta["modes"],meta["fixed"],
               meta["reference_peak"],meta["turn_caps"])
     lam=float(meta["protection_homotopy"]);mu=float(meta["true_inlet_lift"])
+    broad_protected.GROWTH=float(meta.get("support_gap_lambda_derivative",.18))
+    broad_protected.TRANSITION=float(meta.get("broad_outer_transition",.65))
+    if meta.get("lift_window",[.5,.9])!=[.5,.9]:raise ValueError("Different physical reference window")
     install_core(lam,mu,tuple(meta["turn_caps"]))(obj)
     obj.initial(p);flow=obj.flow(p[0])
     for key,attribute in (("intermediate_cone_length","intermediate_duration"),("final_cone_length","final_duration")):
