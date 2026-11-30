@@ -1,0 +1,250 @@
+{
+  "schema": "completed-ret100o-p-q-existing-recovery-administrative-inventories-v1",
+  "basis": "903d0f1b04531b6e8744df3a55a146bb2c947651",
+  "reader": {
+    "role": "complete historical audit reconstruction",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_archive_dependency_audits.mjs",
+    "name": "restore_closed_archive_dependency_audits.mjs",
+    "bytes": 1391,
+    "sha256": "21ea292c63f317bc1914c32db2f5b3e2ec4d2b64aea15059ead8a4d7fb6e00cd",
+    "git_blob_sha": "203ac1c7e54f1459f690e306ee8c8335139c7444"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-existing-recovery-dependencies.json",
+        "name": "ret100o-existing-recovery-dependencies.json",
+        "bytes": 47280,
+        "git_blob_sha": "c5d9f57c02b008128eb8e25e3b5bb93738f47592",
+        "sha256": "4d13f01a0feef24cbb2fcf4f858de537c71e1fcc05c3c929406df783f721046d"
+      },
+      "new_note": {
+        "role": "same concluded archive audit with original tree identity rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-existing-recovery-dependencies.json",
+        "name": "ret100o-existing-recovery-dependencies.json",
+        "bytes": 8108,
+        "sha256": "4b3c4f0397166e261d7312ce376cf157967d062e3a2c87ea8201f9116fd3e12e",
+        "git_blob_sha": "c7c97c32437d7f997749b499d5cbb1e7d2d999c9"
+      },
+      "canonical_source": {
+        "commit": "1af8c420955300695dabace31a240a2aa76efc7c",
+        "directories": [
+          [
+            "computations",
+            "3556fbe254ecdfc633de93af82a2fc58e4a76208"
+          ],
+          [
+            "computations/ret100c-archived-metadata",
+            "b52e4a84634fbaa6af5f8ff4fae9e7d40d044610"
+          ],
+          [
+            "computations/retention50-fast-original",
+            "b3f91c7a966a5bb4844cba16726f0c126b71fe31"
+          ],
+          [
+            "computations/retention50-original",
+            "5484185f5d3f671ec3f4b5d1d414ebfae146a085"
+          ],
+          [
+            "computations/retention61-original",
+            "3e4a58f30f7a81460db1ccaf585320b591603044"
+          ],
+          [
+            "notes/2026-11-14-exact-resume-source-cusp-retention-r1",
+            "485ae7ecaa7c28cf55192c90bd4a87a0d26e2fd2"
+          ],
+          [
+            "notes",
+            "646b5c441ce045fe8840e17c7d119877184e8484"
+          ],
+          [
+            "scripts/resume_20261126",
+            "23c6cf2d39fcd35b863b872ef6c2ceec9bfd1a05"
+          ]
+        ]
+      },
+      "full_lexical_inverse_report_bytes": 47280,
+      "original_note_inverse_sha256": "4d13f01a0feef24cbb2fcf4f858de537c71e1fcc05c3c929406df783f721046d",
+      "verified_original_rows": 376,
+      "bytes_saved": 39172
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-existing-recovery-dependencies.json",
+        "name": "ret100p-existing-recovery-dependencies.json",
+        "bytes": 54615,
+        "git_blob_sha": "a3d74520674413c2e4d26156d764965dbe430691",
+        "sha256": "2e02236ac287ab4c8fe42e27bb3550e7bd56249b2a204349e0a046fc5734332b"
+      },
+      "new_note": {
+        "role": "same concluded archive audit with original tree identity rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-existing-recovery-dependencies.json",
+        "name": "ret100p-existing-recovery-dependencies.json",
+        "bytes": 9639,
+        "sha256": "76e4ad5773294ad877cc237b6f5973832fd0b156942cafae32a2e4be6c3c72e8",
+        "git_blob_sha": "da6785353c53ff069ce9e1d1299ce6f4d4266c84"
+      },
+      "canonical_source": {
+        "commit": "092d4d9834744ad0e853df76a7ac30656876f71b",
+        "directories": [
+          [
+            "computations",
+            "9008131926f36d6a279f5edf08b9427ff796f41b"
+          ],
+          [
+            "computations/ret100c-archived-metadata",
+            "b52e4a84634fbaa6af5f8ff4fae9e7d40d044610"
+          ],
+          [
+            "computations/retention50-fast-original",
+            "b3f91c7a966a5bb4844cba16726f0c126b71fe31"
+          ],
+          [
+            "computations/retention50-original",
+            "5484185f5d3f671ec3f4b5d1d414ebfae146a085"
+          ],
+          [
+            "computations/retention61-original",
+            "3e4a58f30f7a81460db1ccaf585320b591603044"
+          ],
+          [
+            "notes/2026-11-14-exact-resume-source-cusp-retention-r1",
+            "485ae7ecaa7c28cf55192c90bd4a87a0d26e2fd2"
+          ],
+          [
+            "notes",
+            "50c9b1e5136173a5f5c705a25c4213f32eed1229"
+          ],
+          [
+            "scripts/resume_20261126",
+            "8f800de74990244d1cef581945889625b08017a7"
+          ]
+        ]
+      },
+      "full_lexical_inverse_report_bytes": 54615,
+      "original_note_inverse_sha256": "2e02236ac287ab4c8fe42e27bb3550e7bd56249b2a204349e0a046fc5734332b",
+      "verified_original_rows": 431,
+      "bytes_saved": 44976
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-earlier-recovery-inputs-1.json",
+        "name": "ret100q-earlier-recovery-inputs-1.json",
+        "bytes": 32107,
+        "git_blob_sha": "537ce6160839796f75767992d939e94800ad583b",
+        "sha256": "d206401e12741b334580167d218c40a6ed94362692150b3badc35801417d4cf2"
+      },
+      "new_note": {
+        "role": "same concluded archive audit with original tree identity rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-earlier-recovery-inputs-1.json",
+        "name": "ret100q-earlier-recovery-inputs-1.json",
+        "bytes": 4581,
+        "sha256": "6a1716c61d03ead34f4f61dcda4d368359615d06978c76dec8d14b21d719fd65",
+        "git_blob_sha": "e8e07a1db9548ce50c46806fcead876d14bca78d"
+      },
+      "canonical_source": {
+        "commit": "b395bd32f13c2748d84ba6e8a245ec5749e62de2",
+        "directories": [
+          [
+            "computations",
+            "38dde4dea490c9939f8f5ad7fd7abd171fc57c41"
+          ]
+        ]
+      },
+      "full_lexical_inverse_report_bytes": 32107,
+      "original_note_inverse_sha256": "d206401e12741b334580167d218c40a6ed94362692150b3badc35801417d4cf2",
+      "verified_original_rows": 250,
+      "bytes_saved": 27526
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-earlier-recovery-inputs-2.json",
+        "name": "ret100q-earlier-recovery-inputs-2.json",
+        "bytes": 29314,
+        "git_blob_sha": "5e85b009926b51792d3dd6ccaa74115b9adaa906",
+        "sha256": "3ac49c2d128f3eb2c3e4d28947dc89a26f4f6b15753b020e7994763e1a09b024"
+      },
+      "new_note": {
+        "role": "same concluded archive audit with original tree identity rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-earlier-recovery-inputs-2.json",
+        "name": "ret100q-earlier-recovery-inputs-2.json",
+        "bytes": 5056,
+        "sha256": "d33bedbe246c8c313277e5ecfd7b2e35286690b34248c61ea83b60c8afd61640",
+        "git_blob_sha": "888c57b3a802a107423c73243922f4dceaa838e6"
+      },
+      "canonical_source": {
+        "commit": "b395bd32f13c2748d84ba6e8a245ec5749e62de2",
+        "directories": [
+          [
+            "computations",
+            "38dde4dea490c9939f8f5ad7fd7abd171fc57c41"
+          ],
+          [
+            "computations/ret100c-archived-metadata",
+            "b52e4a84634fbaa6af5f8ff4fae9e7d40d044610"
+          ],
+          [
+            "computations/retention50-fast-original",
+            "b3f91c7a966a5bb4844cba16726f0c126b71fe31"
+          ],
+          [
+            "computations/retention50-original",
+            "5484185f5d3f671ec3f4b5d1d414ebfae146a085"
+          ],
+          [
+            "computations/retention61-original",
+            "3e4a58f30f7a81460db1ccaf585320b591603044"
+          ],
+          [
+            "notes/2026-11-14-exact-resume-source-cusp-retention-r1",
+            "485ae7ecaa7c28cf55192c90bd4a87a0d26e2fd2"
+          ],
+          [
+            "notes",
+            "3346f4223d3aa974b0a8c8c7a1784dd0c437c4e0"
+          ]
+        ]
+      },
+      "full_lexical_inverse_report_bytes": 29314,
+      "original_note_inverse_sha256": "3ac49c2d128f3eb2c3e4d28947dc89a26f4f6b15753b020e7994763e1a09b024",
+      "verified_original_rows": 250,
+      "bytes_saved": 24258
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-earlier-recovery-inputs-3.json",
+        "name": "ret100q-earlier-recovery-inputs-3.json",
+        "bytes": 3700,
+        "git_blob_sha": "a93c5589518a1a88ed6d6cbf36643703b6cf3dc7",
+        "sha256": "96113731e1c116d2ca262fa5867f158508ec8f83a3788b739d931d1889bf8493"
+      },
+      "new_note": {
+        "role": "same concluded archive audit with original tree identity rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-earlier-recovery-inputs-3.json",
+        "name": "ret100q-earlier-recovery-inputs-3.json",
+        "bytes": 1442,
+        "sha256": "32a414c182d3a27c762429dc9527face99bda445f1371d982ecb1ccd23cd53a0",
+        "git_blob_sha": "f5b4da06ef6773a3a0c9163d76e41c0745cc4c7e"
+      },
+      "canonical_source": {
+        "commit": "b395bd32f13c2748d84ba6e8a245ec5749e62de2",
+        "directories": [
+          [
+            "notes",
+            "3346f4223d3aa974b0a8c8c7a1784dd0c437c4e0"
+          ],
+          [
+            "scripts/resume_20261126",
+            "437d418cf6f765b0c4e234da22bfe30602fdd6cf"
+          ]
+        ]
+      },
+      "full_lexical_inverse_report_bytes": 3700,
+      "original_note_inverse_sha256": "96113731e1c116d2ca262fa5867f158508ec8f83a3788b739d931d1889bf8493",
+      "verified_original_rows": 31,
+      "bytes_saved": 2258
+    }
+  ],
+  "net_topic_if_all": 136799,
+  "scope": "Only five archived inventory outputs from the completed RET100O/P/Q checks. All 1338 ordered path/size/Git identity rows were independently matched to the actual original immutable directory trees. No listed source, recovery parent, protected body, current science scope or prepared record changes. The original O/P/Q reconstructors read their own full source parents and actual edit documents, not these inventory outputs. The original manifests and their historical whole-file hashes remain unchanged. The reader emits exactly each entire original inventory, including all its independent narrative, unknowns and review metadata, and checks both hashes."
+}
