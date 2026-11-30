@@ -59,3 +59,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：原低权首项与指定高 CM 线的完整 mod p² 比较（2026-11-30）
 
 真实X=Sym^(p+1)det^−((p+1)/2)(det/p)的整dual格约化为1/W/U三因子；U的FL惯性±3与原±1不同，故固定tame原块仍整rank1，确为θ(ψ₁^(p+2))χ−p，其2处ur−1由χ−p(2)=−1恢复。实际每一frame的矩系数Kτ≡3−2KX modp²，用同一个深全谱二次Hecke筛保全部tame/稳定子/三壳后，标量旧左周期0，得P_Lτ/P_Iτ≡−2P_LX/P_IX modp²。两个右周期单位；split −2测试真e_D E_i=(p+1)(X^pY−XY^p)、L_i(E_i)=2^(p−1)。因此原一次可除精确等价这个指定高比一次可除，尚无其无穷非零。 [完整证明](results/R1082-low-high-complete-period-mod-p-squared.md)。
+
+
+### R1082：两条指定高 toric 方向及真实有限相位（2026-11-30）
+
+在同右L基(1,i)内，实际2正常化子符号与137中间Kirillov壳Weyl符号均+，给Φ_L(E_D)=2(p+1)Φ_L(X^pY)、Φ_I(E_i)=Φ_I((X+iY)^(p+1))/i；并非删除一个原端点。χ−p必须在表示及两toric字符同时移除；真实ramified 2-uniformizer两匹配角色均−1。左原始base-change为Qζ8单degree4 Hecke L，角2p+1和3；右因子为E274及Gaussian角2p+3，Gamma比1/(p+1)与真中间binomial均p单位。高周期原physical valuation上界仍未付。 [完整证明](results/R1082-actual-high-toric-directions-and-phases.md)。

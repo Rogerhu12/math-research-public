@@ -1,0 +1,52 @@
+# The two actual algebraic torus directions and their relative phases
+
+**会话核验：2026-11-30。** 接续 [完整低/高周期 mod p² 比较](R1082-low-high-complete-period-mod-p-squared.md) 与 [−2/I 真实完整测试](R1082-two-class-one-actual-split-nonsplit-packets.md)。以下把高线上的两个指定有限测试精确对应到 archimedean 坐标及原始 L 因子；所有相位、137 中间壳和成对 norm twists 留在同一比较里。
+
+Continue with the fixed two class-number-one fields $I=\mathbf Q(i)$ and $L=\mathbf Q(u)$ where $u=j+k$ inside the Hamilton algebra, $u^2=-2$, and the study primes $p=11\bmod56$, $m=p+1$. Write $F=IL=\mathbf Q(\zeta_8)$. This note gives the test and character calculation for the high-weight polynomial comparison. It uses that comparison only when transferring back to the low-weight index.
+
+**One common fixed polynomial frame.** The Hamilton algebra as a right $L$-space has basis $(1,i)$. Left multiplication by $u,i,j$ gives the matrices
+$$
+ \begin{pmatrix}u&0\\0&-u\end{pmatrix},\qquad
+ \begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+ \frac u2\begin{pmatrix}1&-1\\-1&-1\end{pmatrix}.
+$$
+Indeed $j=(1-i)u/2$ and $ji=-(1+i)u/2$. The reduced norms of $i,j$ are one. These are integral good frames at every odd prime over which the indicated quadratic field splits. In particular choose an actual embedding $L\hookrightarrow\mathbf Q_p$, possible since $p=3\bmod8$. The integral realization is maximal at $p$: the four Hurwitz coordinates span the matrix algebra after inverting 2, since $u$ and 2 are units at $p$ and the displayed diagonal and antidiagonal generators give the matrix units. The nonreal pair fixed by the $I$-torus in this very frame is $(i,-i)$ and these are Teichmüller lifts in the unramified quadratic extension of $\mathbf Q_p$.
+
+Use the action on the basis vectors $X,Y$ of the displayed standard representation. The normalized high polynomial action uses $\operatorname{Sym}^{m}(g)/\det(g)^{m/2}$, with the same Legendre factor $(\det g\bmod p\mid p)$ on the integral coefficient. For the nonsplit pair use the fixed vector and functional
+$$
+ E_i=\frac{(X+iY)^m-(X-iY)^m}{2i},\qquad
+ L_i(P)=\frac{P(i,1)-P(-i,1)}{-4i}.
+$$
+Then $L_i(E_i)=-(2i)^{m-2}=2^{p-1}$, a unit. The compact split-Teichmüller average of $E_i$ is exactly
+$$
+                  E_D=m(X^pY-XY^p).
+$$
+In fact on a diagonal Teichmüller pair $x,y$ the Legendre factor is $(xy)^{(p-1)/2}$. After the determinant normalization the denominator is $xy$. Thus precisely the monomials at exponents $1,p$ survive the whole average, and their coefficients in $E_i$ are $-m,m$. The right seed functional is normalized by its genuine unit $L_i(E_i)$; it is common to the two evaluations. These formulas involve fixed algebraic vectors and their actual powers, not only their reductions.
+
+**Choosing the genuine local weight at 137.** Return temporarily to the automorphic model twisted by $\chi_{274}=\chi_{137}\chi_8$ on norms. Either torus splits at $137$. In its own specified diagonal frame the true twisted newvector has Kirillov function $\mathbf1_{\mathbf Z_{137}^\times}$ up to a common nonzero scalar (the complete quadratic Gauss sum on the untwisted unipotent translates). Translate this vector by the torus element $\mathrm{diag}(137,1)$. Its function is now supported in valuation $-1$. On the original low-weight total period the change is exactly harmless, since the global toric character is trivial and the element is on that actual local torus. All test translates, including their full $137$-weights, must be changed together. On the high-weight comparison retain the resulting translated vector as its own local test. For this translate the *ordinary unit Weyl element* acts as $+1$. Conjugating it by $\mathrm{diag}(137,1)$ gives the level-$137^2$ Atkin–Lehner operator up to center and diagonal units. The local newform sign of the ramified quadratic twist of the unramified trivial-central-character principal series is $( -1\mid137)=1$: the two ramified degree-one Gauss factors multiply to this sign, and the two unramified Satake characters cancel. The compact unit factors act trivially on the translated twisted Kirillov vector. The same sign holds for the high-weight representation since its two untwisted characters at $137$ are again unramified with product one. A common unramified quadratic norm twist does not alter this determinant-square sign.
+
+At $2$ the sign of $i$ on the actual $L_2$-toric line, and of $j$ on the $I_2$-toric line, is $+1$. Here is an independent way to determine them. Use the fixed form of $E_2$ on the definite Hamilton algebra at level supported only at $2$. Its complete trivial toric periods for $I,L$ are both nonzero by Waldspurger and the nonzero central values of $E_2,E_1$: the $L$-base change factors are those of $E_2$ and $E_2\otimes\chi_{-8}\simeq E_1$, and the $I$-base change is the $E_2$ square. The local dichotomy gives the toric nonzero lines in the division algebra at $2$; at all other finite places take the spherical vector. Both $i$ (normalizing $L$) and $j$ (normalizing $I$) are rational units at all odd places, and the archimedean action is trivial. Their action therefore fixes the complete period under the change of integration variable induced by the normalizer. A negative scalar at $2$ would make the corresponding nonzero period vanish. The $2$-type of $E_{274}$ is this same type since $137$ is a square in $\mathbf Q_2$. In the high-weight setting the extra unramified quadratic determinant twist described below is trivial on $i,j$ and yields the matching toric line.
+
+Consequently, for any of the actual normalized high-weight automorphic dual coefficient functionals $\Phi_L,\Phi_I$ at these class-number-one marks (and with the genuine characters described below), the rational normalizer acts on the polynomial coefficient as follows. At every odd finite place it fixes the corresponding test: at $137$ the marks were just chosen for precisely this property, and elsewhere the high representation may be written with the common determinant twist removed, giving spherical vectors at the research prime as well. Its determinant is one. In the $L$-frame the action of $i$ interchanges $X^pY,XY^p$ with a minus sign. In the $I$-frame
+$$
+ j(X+iY)=\frac u2(1-i)(X-iY),\qquad
+ j(X-iY)=\frac u2(1+i)(X+iY).
+$$
+The two scalar squares are $i,-i$. Since $m=4\bmod8$, their $m$th powers are both $-1$. Automorphic invariance under the rational elements and the finite signs just proved give
+$$
+       \Phi_L(E_D)=2m\,\Phi_L(X^pY),\qquad
+       \Phi_I(E_i)=\frac{1}{i}\Phi_I\big((X+iY)^m\big).
+$$
+This keeps both original endpoints before using the genuine Weyl relations. In particular the apparent subtraction does not impose a fixed-prime Fermat-quotient factor on the left. In the unshifted $137$-mark one must instead transport the two different valuations by a torus uniformizer: writing $\varpi=3+8u$ of norm $137$, the normalizer uses $(\varpi/\bar\varpi)^{\pm1}i$ on the $L$-side. Its phase may not simply be suppressed in that convention.
+
+**Primitive infinity types.** Put $n=p+2$. In the unitary automorphic model the high representation before fixed $274$ twist is the induction of the $n$th power of the unitary character of $E_1$. Equivalently include the extra common finite twist $\chi_{-p}$ on the representation and $\chi_{-p}\circ N_K$ on *both* toric characters. This convention is the one corresponding to the genuine Legendre factor on the polynomial coefficient. The two twists cancel on the torus at every place, including the ramified research-prime character; one must make or remove both changes. At $2$ the ratio of the unitary $n$th-power local induction to the weight-two $2$-type is the unramified quadratic determinant character: the tame finite unit character is unchanged for $n=1\bmod4$, and the phase of the inducing character on $1+i$ raised to $n-1=p+1=4\bmod8$ is $-1$. In the twisted convention $\chi_{-p}(2)=-1$ compensates this in the representation. In the untwisted convention the same quadratic is present on both the toric vector and its matching character.
+
+For a principal ideal $(a)$ of $L$, the anticyclotomic ideal character $\lambda_L((a))=a/\bar a$ is well-defined since all units are $\pm1$. For $I$ only its $(p+1)/2$th power is needed; it too is well-defined since $(p+1)/2$ is even. Use the corresponding unitary Hecke characters with the reciprocal infinity components, putting the $274$ twist on the representation, or equivalently on the torus by its full norm. The $L$-extremes have characters $\lambda_L^{\pm (p-1)/2}$, and the $I$-extremes have characters $\lambda_I^{\pm (p+1)/2}$. These are unramified at the finite places as ideal characters. On the ramified uniformizer $u$ at $2$ the two $L$-values are $-1$, since $(p-1)/2$ is odd. On the $I$-uniformizer $1+i$ the two $I$-values are also $-1$, because $i^{(p+1)/2}=-1$. Thus the same compact vectors as above satisfy the actual $2$-toric transformation rule. The two opposite extrema on a given field have conjugate global characters. The real normalizers above relate their actual marked values including the finite data.
+
+The right primitive $I$-factorization has constituents $E_{274}$ at its center and the Gaussian Hecke character $\psi_1^{\,2p+3}(\chi_{274}\circ N_I)$ at its center. Indeed writing $\psi_1((a))=a/\epsilon(a)$ with $\epsilon(a)\in\mu_4$ gives $(\epsilon/\bar\epsilon)^{(p+1)/2}=1$; the two unitary exponents are therefore $n-(p+1)=1$ and $n+(p+1)=2p+3$. On $L$ the primitive base change is the single degree-four Hecke $L$-function over $F=IL$. In unitary notation its character is
+$$
+    (\psi_1/|\psi_1|)^n\circ N_{F/I}\ \cdot\
+    \lambda_L^{\pm (p-1)/2}\circ N_{F/L}\ \cdot\
+    \chi_{274}\circ N_{F/\mathbf Q}.
+$$
+Its two complex angular weights in the CM type induced from $I$ are $2p+1$ and $3$, interchanged on reversing the $L$-orientation. These are complete base-change factors, not a replacement of one complex quadratic field by the other. At the center the ratio of the archimedean gamma factors on the $L$-side to the $I$-side is $\Gamma(p+1)\Gamma(2)/[\Gamma(p+2)\Gamma(1)]=1/(p+1)$, a $p$-unit. The binomial coefficient for the next-to-extreme symmetric-power coordinate is $m=p+1$, also a $p$-unit. This identifies the actual primitive $L$-sources of the two normalized marked periods. It does not give the required upper bound on the physical valuation of the degree-four period.
