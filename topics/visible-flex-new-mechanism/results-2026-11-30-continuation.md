@@ -332,3 +332,5 @@
 - [R938：宏观见证处同一测地线的共同转向预算](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)：两端与内部四个不重叠角损失，近g只扣一个.034|u−v|；精确g的原经线给δ=0版本。
 
 - [R938：新短层与新切平面的三完整壳实返](notes/2026-11-30-r938-the-matched-short-layer-and-a-changed-witness-plane-on-three-whole-shells.md)：8新工作0全门，134236672172ns；径向峰移位减小，独立近退化与曲率仍失败，继续真实改形。
+
+- [R935：同一旋转轴上释放两块静帽的初始布置](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)：同800b的全六迹、精确G、自由端pose及新双内球直径门；全部目标和静帽伙伴须按同一新实体计算。
