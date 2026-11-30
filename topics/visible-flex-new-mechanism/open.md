@@ -59,3 +59,7 @@ R875/R882/R886/R899/R905、R927完整中央/trim传播、R915完整R910高度指
 公开Actions继续实际科学计算；保脚本、参数、run、SHA和简要真实结果，不提交可重算证书/整日志，也不上传Release。必要临时checkpoint只保继续所需；重建明确新计费，未知旧费用不补零。五次Actions外JS算术来源披露仍有效，后来的正式90/676是独立正式结果。每条新结论实际终端推送；每次pull核README差异并记commit，至少每小时；私QUEUE保持进行中，非快进即时rebase重推。按根README12停止审查/归档前置，把时间用于解上述完整数学任务。
 
 已完成的历次接受、失败、证明与官档均在log、notes和results两个索引保留；open只列仍须完成的当前任务。本次只更新本页当前状态，不新增历史归档。
+
+### R938：完整球面导线和两翼共同实体
+
+完整非圆锥中带的精确三Gram/嵌入/两序.405球已证明；固定15/4同g，真实源径/角与导线自由、左右翼完整接回当前实际短层末态并继续702XYZ变化。只跳首W/m已排组合，原近退化点进入独立网和最低谱恢复行；内部中带结论不授两翼与全壳资格。 完整证明见 [整锥与两序球](results/R938-closed-spherical-directrices-and-two-sided-balls-on-the-full-affine-component.md)，公开入口visible-r938-full-spherical-cone-and-two-actual-spatial-wings.yml；新实际结果待返。
