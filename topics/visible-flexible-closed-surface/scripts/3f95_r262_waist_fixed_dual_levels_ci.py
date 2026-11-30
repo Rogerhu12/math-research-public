@@ -5,7 +5,7 @@ import inspect
 from pathlib import Path
 
 HERE=Path(__file__).resolve().parent
-RULE_DRIVER='bebaff0ef6c3932512f689a35daf285233d92d35a31f1c4c5fd0a28b279d7fbd'
+RULE_DRIVER='1d25e89646dcd09063c5420381ddb20944004179b663ab8e4b1157506f8f2be5'
 source=HERE/'3f95_r262_waist_twofold_large_ci.py'
 if hashlib.sha256(source.read_bytes()).hexdigest()!=RULE_DRIVER:
     raise ValueError('Rule-check driver changed')
