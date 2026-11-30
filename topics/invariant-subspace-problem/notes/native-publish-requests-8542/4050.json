@@ -1,0 +1,35 @@
+{
+  "number": 4050,
+  "message": "ISP 4050: record S960 FIRST eta prefix and freeze the timed-out support tail",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-S960-resource-boundary-4050-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-S960-resource-boundary-4050-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4050全B/Sy960首次120s资源界，实返eta16而支撑/四源/30列/目标尾冻；前读d1f7bea25cde3dd5d40800aedbc6661d411d1576；整χ0闭，J0首算/B3与新P13H8续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0已有Λ/α/(2b±1)单位/标记S，4037真C3恢复A/C四位置、4041有序RZ二次图及同K运输、4045正半权原mean/trace排除；整HBx0仍开，真B二/三jet同点首一b二次纯稿根审续。三邻u0孤立零点分歧[4050全B四源Sy960 FIRST实际边界](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md)及[完整回执](notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json)：run46422036019/job141859377610，唯一121.614352463s/return1/内120s TimeoutError/RSS428736KiB，仅3记录；1.278600246s原两行/omega、21.077704177s整个eta维16/e0实际返/relations11。line1166全纯支撑积→906最小多项式→872下一幂/NF时限到，最终B/ell/四源/30列/唯一Sy960/普通回返全未返且冻结。无已识别实现错误，不换资源或局部化算法重试；现转真P13/H8含r4²/共同尺度的新纯输入。3971/3988旧目标及其余冻结尾不动。"
+    ]
+  ],
+  "indexEntry": "- **实际资源边界／全 B 四源 Sy960 FIRST 的 eta16 前缀** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md)，[完整元数据](notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json)。唯一121.614352463s/return1/内120s TimeoutError/RSS428736KiB，实际仅3记录：原两行/omega与21.077704177s eta维16/e0普通返回；全纯支撑积最小多项式中断。最终B、ell、四源、30列、Sy960及普通尾全部未返冻结；未宣称排空或非空，转新P13/H8原输入。",
+  "logLines": [
+    "4050登记4049实际运行：主d1f7bea25cde3dd5d40800aedbc6661d411d1576，run46422036019/job141859377610/attempt1。前实际pull12:47:57.193578读取同主，两README不变。唯一数学12:47:57.474113–12:49:59.088615，121.614352463s/return1/TimeoutError absolute120/外超时false/RSS428736KiB，无重启；Actions成功只是回执返回。",
+    "stdout1496B SHA404df48a6a418086f722b553a274f770fa4afe5fb42216138f7b09cddbe106c4；stderr3152B SHA4802282079e81556192d28fbc2f154ae9bd20d255b82da3b1b9f77c7e9f8afb9。只有3数学记录，1.278600246s原两行（110矩阵/6rho桥/已成omegaSHA），21.077704177s eta维16/e0MembershipRank0/relations11/DAG2199，未返回最终B。",
+    "准确栈1166 localized_product(B6,SUPPORT)→906 minimal_polynomial→872 A.mul→712 nf→525 coeffs触发120s。全纯位置支撑局部化、ell、四原分子/实际分母、30列、Sy960及全部末普通回填均未返，整尾冻结；没有已识别实现错误，不改算法/资源重跑此目标。源68d22/inputbdc169永久保持实际身份。",
+    "根核完整回执并作131行范围稿blob851c9e090a7b7eab2fa0bdecec95e61ce4f4d7f4，metadata455801623b460c1891d73821c9e083087e86e672。本条不再数学执行，不据前缀宣称原图排空/非空。后继改真P13/H8、r4²及共同尺度普通输入；独立整J0静态933+728已根全审，随后新FIRST。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md",
+      "blob": "851c9e090a7b7eab2fa0bdecec95e61ce4f4d7f4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json",
+      "blob": "455801623b460c1891d73821c9e083087e86e672"
+    }
+  ]
+}

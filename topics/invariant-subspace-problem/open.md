@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-whole-B-S960-FIRST-4049-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-S960-resource-boundary-4050-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0保真B一/二jet、Λ/α/(2b±1)单位/标记S，4037真C3恢复A/C四位置、4041有序RZ二次图与真实K运输、4045正半权整面原mean/trace排除已刊；当前HBx0全图仍开，真B三jet/同K位置完整相容续。三邻u0孤立零点分歧支线新增[4049全位置B、同三根、四真原源与倒数首一十次 Sy^960 FIRST输入](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542-input.md)，根全审68d22d0130f8de6851c0d9f29a378f7d7ea1b6d9(76639B/1889行)与bdc16950fb49a686412ab32505cb27ec6e5f28c6(27509B/730行)：全E8/omega/eta两头Fitting/e0普通回返、全6排序、B≤96、qy自由10、四源/30列先全形成，唯一Sy960/120s1GiB135。真实Ni/Di和四分子/分母完整普通桥、真HEAD正乘、一般NS960与首次零底环独立W运输齐；旧973/e53执行前运输缺口已静态改完，旧稿0次未登记失败。当前只有新首算登记，无维数/成员/排空断言；3971/3988旧目标及全部失败尾不重开。
+1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0已有Λ/α/(2b±1)单位/标记S，4037真C3恢复A/C四位置、4041有序RZ二次图及同K运输、4045正半权原mean/trace排除；整HBx0仍开，真B二/三jet同点首一b二次纯稿根审续。三邻u0孤立零点分歧[4050全B四源Sy960 FIRST实际边界](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md)及[完整回执](notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json)：run46422036019/job141859377610，唯一121.614352463s/return1/内120s TimeoutError/RSS428736KiB，仅3记录；1.278600246s原两行/omega、21.077704177s整个eta维16/e0实际返/relations11。line1166全纯支撑积→906最小多项式→872下一幂/NF时限到，最终B/ell/四源/30列/唯一Sy960/普通回返全未返且冻结。无已识别实现错误，不换资源或局部化算法重试；现转真P13/H8含r4²/共同尺度的新纯输入。3971/3988旧目标及其余冻结尾不动。
 2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0已闭，原p/t/v−p/Γ付、Δ入I。新增[4048整χ0/C54全部字段与原重数普通排除](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md)及[完整4046实返](notes/2026-11-30-chi0-whole-C54-all-fields-FIRST-metadata-8542.json)：唯一16.061615353s/exit0/RSS67220KiB/66数学记录，全4因子(deg,m)=(1,12),(2,5),(3,1),(29,1)，各31模数余商、全8源与真15二变量DEN/RAW/Quad。e=2,2,0,0，原m有限差幂与全产品DAG得E34/Fopen1；最终Σ(K26 Ai+Bacc Oi)di RAWi=K26 S^34，640节点13规则，整χ0闭，χ在一般原3+2付。未借4043xunit筛任何因子；χ0局部J0/x不升一般单位。4047独立J0x0纯闭，仅整J0面x付；整J0全15/固定8新输入续，物理Sphys和字面Sphys·J3·numV不变，纯x仅剥Sphys·J3不加x。一般3+2与其他分拆仍开，旧冻结尾不动。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

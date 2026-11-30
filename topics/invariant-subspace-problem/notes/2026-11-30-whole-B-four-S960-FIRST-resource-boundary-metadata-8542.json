@@ -1,0 +1,199 @@
+{
+  "kind": "bounded-complete-actual-FIRST-resource-boundary",
+  "number": 4049,
+  "actionsRunId": 46422036019,
+  "actionsJobId": 141859377610,
+  "actionsRunAttempt": 1,
+  "publishedCommit": "d1f7bea25cde3dd5d40800aedbc6661d411d1576",
+  "records": [
+    {
+      "actual_pull": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "kind": "actual-actions-publication-git-pull-rebase",
+        "before": "41b87831ad706b1d9429eec06514ff65cf97a580",
+        "after": "93a10b2ce6e284ca8d906a98c75c2f386713c660",
+        "afterLocalHead": "93a10b2ce6e284ca8d906a98c75c2f386713c660",
+        "utc": "2026-11-30T12:47:44.469758+00:00",
+        "rules": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+        },
+        "rulesUnchanged": true,
+        "partialCloneFilter": "blob:none",
+        "actionsRunId": "46422036019",
+        "actionsRunAttempt": "1",
+        "publisherPin": "00ecf2e05ec7fea5f8911272096cc82235132583"
+      }
+    },
+    {
+      "status": "pushed",
+      "commit": "d1f7bea25cde3dd5d40800aedbc6661d411d1576",
+      "utc": "2026-11-30T12:47:49.401696+00:00",
+      "attempts": 1,
+      "number": 4049,
+      "lastRulesReadCommit": "93a10b2ce6e284ca8d906a98c75c2f386713c660",
+      "files": 16,
+      "Hbytes": 9730,
+      "Obytes": 31430
+    },
+    {
+      "kind": "actual-actions-git-pull-rebase-rules-read",
+      "after": "d1f7bea25cde3dd5d40800aedbc6661d411d1576",
+      "utc": "2026-11-30T12:47:57.193578+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true
+    },
+    {
+      "invocation": "ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first",
+      "kind": "unique-native-first-invocation",
+      "publishedCommit": "d1f7bea25cde3dd5d40800aedbc6661d411d1576",
+      "sourceSha256": "4809ba824006d13876e8291c3f812c6ea4564e1dfdf0772985b88029db2de3dc",
+      "sourceBytes": 76639,
+      "inputSha256": "1e0878cc1d3af517fa5e2098ec63262272596d68e7451786d2119287698a5f9e",
+      "inputBytes": 27509,
+      "python": "3.12.14",
+      "pythonFlint": "0.9.0",
+      "innerWallLimitSeconds": 120,
+      "addressSpaceLimitBytes": 1073741824,
+      "outerWallLimitSeconds": 135,
+      "attempt": 1,
+      "rawOutputsTemporaryOnly": true,
+      "startUTC": "2026-11-30T12:47:57.474113+00:00",
+      "status": "running"
+    },
+    {
+      "execution": {
+        "invocation": "ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first",
+        "kind": "unique-native-first-invocation",
+        "publishedCommit": "d1f7bea25cde3dd5d40800aedbc6661d411d1576",
+        "sourceSha256": "4809ba824006d13876e8291c3f812c6ea4564e1dfdf0772985b88029db2de3dc",
+        "sourceBytes": 76639,
+        "inputSha256": "1e0878cc1d3af517fa5e2098ec63262272596d68e7451786d2119287698a5f9e",
+        "inputBytes": 27509,
+        "python": "3.12.14",
+        "pythonFlint": "0.9.0",
+        "innerWallLimitSeconds": 120,
+        "addressSpaceLimitBytes": 1073741824,
+        "outerWallLimitSeconds": 135,
+        "attempt": 1,
+        "rawOutputsTemporaryOnly": true,
+        "startUTC": "2026-11-30T12:47:57.474113+00:00",
+        "endUTC": "2026-11-30T12:49:59.088615+00:00",
+        "elapsedSeconds": 121.614352463,
+        "returncode": 1,
+        "externalTimeout": false,
+        "peakRSSKiB": 428736,
+        "stdoutBytes": 1496,
+        "stdoutSha256": "404df48a6a418086f722b553a274f770fa4afe5fb42216138f7b09cddbe106c4",
+        "stderrBytes": 3152,
+        "stderrSha256": "4802282079e81556192d28fbc2f154ae9bd20d255b82da3b1b9f77c7e9f8afb9",
+        "noRestart": true,
+        "unreturnedWorkFrozen": true
+      },
+      "temporaryStdout": "/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/first.stdout",
+      "temporaryStderr": "/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/first.stderr",
+      "receipt": "/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/execution.json"
+    },
+    {
+      "stderrTail": "Traceback (most recent call last):\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 1166, in <module>\n    B,SUPPORT_INV=localized_product(B6,SUPPORT,\"all literal pure support units\")\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 1152, in localized_product\n    out,iv=localize_old(A,total.p,label,\"true old-unit numerator with full clearing bridge\",\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 906, in localize_old\n    mu,mpf=minimal_polynomial(A,actual,\"old unit \"+label)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 872, in minimal_polynomial\n    powers0.append(A.mul(powers0[-1],ar))\n                   ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 662, in mul\n    def mul(self,a,b):return self.red(fm(a)*fm(b))\n                             ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 661, in red\n    def red(self,p):return self.nf(fm(p),False)[0]\n                           ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 712, in nf\n    assert all(j<self.degree for j in coeffs(r,self.var))\n                                      ^^^^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 525, in coeffs\n    for ee,c in fm(p).to_dict().items():\n                ^^^^^^^^^^^^^^^\n  File \"/tmp/isp-8542-first-runs/ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py\", line 15, in stop_budget\n    raise TimeoutError(\"absolute 120 second mathematical budget\")\nTimeoutError: absolute 120 second mathematical budget\n"
+    },
+    {
+      "actionsRunId": "46422036019",
+      "actionsRunAttempt": "1",
+      "invocation": "ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first"
+    },
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1101,
+      "sha256": "631253c328f890bc105a265d28976d98bdafa2864b4602f14a4e0e859d2a9b4b"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 1496,
+      "sha256": "404df48a6a418086f722b553a274f770fa4afe5fb42216138f7b09cddbe106c4"
+    },
+    {
+      "returnedRecordCount": 3
+    },
+    {
+      "addressSpaceBytes": 1073741824,
+      "allFourThenThirtyColumns": true,
+      "fixedTarget": "literal S_y**960",
+      "invocation": "ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first",
+      "mathematicalInvocation": 1,
+      "outerSeconds": 135,
+      "prior3971Or3988TargetRepeated": false,
+      "python": "3.12.14",
+      "seconds": 0.039329604999998935,
+      "secondsBudget": 120,
+      "stage": "START",
+      "wholeK8": true,
+      "wholeOrderedRootAlgebra": true
+    },
+    {
+      "anyRootSelected": false,
+      "etaInverted": false,
+      "matrixIdentities": 110,
+      "necessaryMonicOmega": {
+        "degrees": [
+          7,
+          0,
+          2
+        ],
+        "sha256": "cb86b66c908238975136430b6db18e2c8f8cbcd21ca3a7963c86b8128dcf6508",
+        "terms": 17,
+        "totalDegree": 8
+      },
+      "oldH2TestPerformed": false,
+      "oldSupportDenominators": 4,
+      "ordinaryRhoBridges": 6,
+      "originalRowsActualDenominator": {
+        "degrees": [
+          32,
+          32,
+          0
+        ],
+        "sha256": "4b10350fcee4c24b5c9cfec3774476749fecca6594c7c87675c488f5ee15d4e4",
+        "terms": 33,
+        "totalDegree": 32
+      },
+      "seconds": 1.2786002459999963,
+      "stage": "RAW_POSITION_AND_TWO_ORIGINAL_ROWS"
+    },
+    {
+      "allFittingIdentitiesReturned": true,
+      "dagNodes": 2199,
+      "dimension": 16,
+      "e0ActualMembershipReturned": true,
+      "e0MembershipRank": 0,
+      "nilpotentPower": 31,
+      "omegaEnvironment": 16,
+      "relations": 11,
+      "seconds": 21.077704177,
+      "stage": "ENTIRE_ETA_POSITION_ALGEBRA",
+      "statistics": {
+        "derivedRelations": 7,
+        "fittingReturns": 0,
+        "globalBPivots": 0,
+        "localPolynomialIdentities": 3116,
+        "minimalPolynomialReturns": 6,
+        "normalForms": 12293,
+        "oldUnitLocalizations": 2,
+        "ordinaryEliminations": 0,
+        "quotientBasisProducts": 32,
+        "rationalPivots": 0,
+        "thirtyColumns": 0,
+        "wholeAlgebraInverses": 4
+      },
+      "twoIndividualHeadsInverted": false
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 3152,
+      "sha256": "4802282079e81556192d28fbc2f154ae9bd20d255b82da3b1b9f77c7e9f8afb9"
+    }
+  ]
+}

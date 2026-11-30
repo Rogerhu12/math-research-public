@@ -105,3 +105,9 @@
 - 执行前修订只补真实普通运输：ell真Ni/Di与实际分母误差全保；工作四分子由真root Expr和实际DEN正乘派生；HEAD为−576 NB^5NC^5eta³，保DB^5DC^5桥。一般目标用NS−DS工作Sy完整差幂返NS960，零底环先独立首次NF1反向返原位置真单位W再乘NS960。末端真DEN Expr不是规范.p，完整反向乘子同时乘目标/待处理/已返标签。
 - 数学对象固定全K8/omega、两头Fitting/e0/31阶几何和、同三根全部6排序、全旧支撑，四真来源全形成后30列，全B单位主元且非单位不删，剩余完整QQ基列，唯一Sy960。源前484行和完整矩阵求解段与旧稿逐字一致；120s1GiB外135含所有定义与必要前缀。旧3971/3988目标不重开，无本次actual断言。
 - invocation ISP-8542-20261130-ramification-whole-base-reciprocal-ten-four-S960-first。注册后真实pull核两README及源码/input SHA再唯一执行。附静态运输说明7d1ff625c99500e4d5e327a2ec10e0ff7a0ebb69。同步修正4047/4048完整证明的目录落点至results，旧notes保兼容指向；4048仅修改其三条notes相对链接，数学正文不改。
+
+2026-11-30 20:54 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4050登记4049实际运行：主d1f7bea25cde3dd5d40800aedbc6661d411d1576，run46422036019/job141859377610/attempt1。前实际pull12:47:57.193578读取同主，两README不变。唯一数学12:47:57.474113–12:49:59.088615，121.614352463s/return1/TimeoutError absolute120/外超时false/RSS428736KiB，无重启；Actions成功只是回执返回。
+- stdout1496B SHA404df48a6a418086f722b553a274f770fa4afe5fb42216138f7b09cddbe106c4；stderr3152B SHA4802282079e81556192d28fbc2f154ae9bd20d255b82da3b1b9f77c7e9f8afb9。只有3数学记录，1.278600246s原两行（110矩阵/6rho桥/已成omegaSHA），21.077704177s eta维16/e0MembershipRank0/relations11/DAG2199，未返回最终B。
+- 准确栈1166 localized_product(B6,SUPPORT)→906 minimal_polynomial→872 A.mul→712 nf→525 coeffs触发120s。全纯位置支撑局部化、ell、四原分子/实际分母、30列、Sy960及全部末普通回填均未返，整尾冻结；没有已识别实现错误，不改算法/资源重跑此目标。源68d22/inputbdc169永久保持实际身份。
+- 根核完整回执并作131行范围稿blob851c9e090a7b7eab2fa0bdecec95e61ce4f4d7f4，metadata455801623b460c1891d73821c9e083087e86e672。本条不再数学执行，不据前缀宣称原图排空/非空。后继改真P13/H8、r4²及共同尺度普通输入；独立整J0静态933+728已根全审，随后新FIRST。

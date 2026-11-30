@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **实际资源边界／全 B 四源 Sy960 FIRST 的 eta16 前缀** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md)，[完整元数据](notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json)。唯一121.614352463s/return1/内120s TimeoutError/RSS428736KiB，实际仅3记录：原两行/omega与21.077704177s eta维16/e0普通返回；全纯支撑积最小多项式中断。最终B、ell、四源、30列、Sy960及普通尾全部未返冻结；未宣称排空或非空，转新P13/H8原输入。
+
 - **新 FIRST 登记／全位置底环、同三根、倒数首一十次和四真来源的固定 Sy^960** — [完整输入](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542-input.md)，[源码](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py)。全E8/两eta头/同三根全排序、B≤96与自由十次、全四源30列及唯一Sy960，原Ni/Di、真头/真DEN、一般差幂与零底环独立W普通回填齐。旧1683+596行全审后，834行精确diff全审并两文件文本重建一致；当前0数学次，注册后一次120s/1GiB/135。另将4047/4048完整结论置于results，旧notes链接保留指向。
 
 - **完整普通排除／整 chi 零面 C54 全字段及原重数** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md](notes/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-C54-all-fields-original-multiplicities-ordinary-exclusion.md)，[4046完整元数据](notes/2026-11-30-chi0-whole-C54-all-fields-FIRST-metadata-8542.json)。唯一16.061615353s实际完成66数学记录，4因子(deg,m)=(1,12),(2,5),(3,1),(29,1)，全124模数余商/32扫描/4实际二变量DEN-RAW-Quad base；原m差幂与全产品返K26 S^34，Fopen=1。640节点13普通规则给1∈(I,χ)，χ一般3+2付；J0/x局部付款不外推，其他余项继续。
