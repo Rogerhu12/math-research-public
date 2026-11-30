@@ -227,3 +227,5 @@
 - **R1110** [完整论证与实际适用范围](R1110-a-rim-to-grip-chord-excludes-the-unrecessed-cap-and-two-recessed-returns-pay-all-corresponding-endpoint-costs.md)。
 
 - **R1109** [完整原径行恢复及剩余两角方程](R1109-the-entire-protector-recovers-its-original-radial-row-with-both-whole-moving-cups-and-the-signed-tube.md)。
+
+- **R1111** [完整rim材料距离与实际空间GC推进](R1111-a-whole-rim-distance-comparison-and-a-spatial-Gauss-Codazzi-advance-on-two-recessed-Fermi-caps.md)。
