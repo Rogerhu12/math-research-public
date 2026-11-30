@@ -12,7 +12,7 @@ import time
 TOPIC = 'topics/visible-flexible-closed-surface'
 PUBLIC = 'Rogerhu12/math-research-public'
 PRIVATE = 'Rogerhu12/math-research'
-SCIENCE = '7404c311c0a044c35ecea006fd861a7ccbcea529'
+SCIENCE = '9d3db71cc527d67951a62e55340e713330d62521'
 RULES = {
     PUBLIC: {'README.md': '99c5ad8d06e939e6cfbbab1afdeffa5463f15f18',
              TOPIC + '/README.md': '0fcd0958b4c11d310601a8add083087d6c038b90'},
@@ -86,7 +86,7 @@ def main():
     verifier = scripts/'3f95_r262_waist_twofold_large_whole.py'
     if sha(producer)!='dbbaf30fbe6517745cc8b9093190248510d11e9b5803ea6b48871eeb4e7c24c1':
         raise ValueError('Changed field producer')
-    if sha(verifier)!='a206694812fd7279e7f3df6ad8fa4e8926178c6ea1e1e17b3802f03da0ce4b17':
+    if sha(verifier)!='d0fb215854f7e93547cb9bebdd391dc40c5ca6899ba4f346d8584b348984a560':
         raise ValueError('Changed continuous verifier')
     historical = {
         '2/25':'a78bebddb9f7519cd66e1d6f593d2531864eea1de17b493a68cba1fd535c6baa',
