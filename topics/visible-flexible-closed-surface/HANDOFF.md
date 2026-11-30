@@ -38,7 +38,7 @@ run46507918587粗24/9/3真实0接受、细化前浅pull错误跳过；已修普�
 
 此H前的全部故障/各读提交在前H。21:11为释放RAM把三个/tmp克隆迁磁盘，/tmp/3f95-current-public→/workspace/scratch/3f95e8cefdcd/git-current-public，private同理；旧source也保symlink。正常Git元数据现持久；原git-public是旧源别名，勿在那里提交。生成研究场和收据仅本地/用户交付，根§15禁它们进Git、Release、Actions artifact/cache。只推源码、有限控制、参数、run、SHA。
 
-最新规则核对：2026-11-30 21:42 UTC，公普通pull/rebase c8679fd6782edf31091678283fa924faa130f31a；私最近成功pull 8dc8c1f2278098cb11d93bfa79183931c64f6488。三README blob无差异。
+最新规则核对：2026-11-30 21:52 UTC，公普通pull/rebase e488f41df530b34984664c2c556b24e125a90509；私最近成功pull 8dc8c1f2278098cb11d93bfa79183931c64f6488。三README blob无差异。
 
 已读三README blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18；本题0fcd0958b4c11d310601a8add083087d6c038b90；私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull核三者，只读新差异立即执行；双仓至少每小时，私最近成功约21:00，下一不晚22:00。非FF立即pull --rebase再推，循环成功。root-full-waist/push-current.sh会逐次读规则并更新本页，不含令牌；令牌只临时命令环境。API仅实际执行器不可用时用，现正常Git。H<10KB、md<100KB、topic<200MB；不加独审/审批门。
 
