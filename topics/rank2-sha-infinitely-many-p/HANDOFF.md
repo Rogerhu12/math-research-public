@@ -9,8 +9,8 @@
 [前H逐字归档](HANDOFF-before-integral-horizontal-and-source-obstructions-20261129.md)保所有旧结论、来源、排除和归档链；[open](open.md)、[results](results.md)、[索引续二](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步，已登记不重做。
 
 最新成功实际 pull --rebase：
-- 公开2026-11-30 00:04:07 UTC，main cfa16fe6c14c0a00b05fffc06edfc4c3f58edd22。
-- 私库2026-11-30 00:03:56 UTC，main 2851fefb6da8fd60f10ed72f76bdd2b131457d6c。
+- 公开2026-11-30 00:04:55 UTC，main 7a2d4216cdafa71094cf6ed60c6f25452647b8fe。
+- 私库2026-11-30 00:04:50 UTC，main 863265a3155071a6dcc5250eb3951a4784141ca4。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；均未变，QUEUE正确。
 23:48执行器恢复；旧tmpfs树已失，23:52重新部分克隆两库（blob:none/单main/depth1024/cone+sparse-index）并实际pull。当前各.git在 /dev/shm/rank2-public-worktree-20261129-2352、rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接。后续pull不截短浅历史。22:54–23:48故障期API小文本提交已由本次真pull接回；API记录保前H。根checkpoints保sync/push-retry/register-v2脚本及source/config，令牌不落文件。
 
@@ -51,3 +51,6 @@ R1079全Cartan、固定有限族、E17 m_p∈p³、R295 S、E63八阶见前H/ope
 
 
 [R1081：全十六平移中心与原秩二槽的区别](results/R1081-cm7-sixteen-centers.md)：全16中心自相关给16(2−c+[2]⁻¹)(2−c−[2]⁻¹)P_B的单位增广，读的是rank0母B。八个order4中心逐一为零/±原槽/±rank1负扭槽；1/8 Fourier和回母B。没有得到原E=78400v1的二阶非零。
+
+
+[R1080：同regular素多来源二阶至多一维及r1反向限制](results/R1080-multiple-second-sources.md)：逐source真norm/FS并同P时，strict d=3全二阶span≤1；用cP dual cone提升与undivided tester全配对，无除T。更强r=1使所有二阶在W，两独立将迫d=1自相矛盾，因此此两source入口在通常局部非零处不可能；右属数值独立不替全类。

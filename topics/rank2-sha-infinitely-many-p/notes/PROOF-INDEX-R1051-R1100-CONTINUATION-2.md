@@ -419,3 +419,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：全十六平移中心与原秩二槽的区别已证明**：全16中心自相关给16(2−c+[2]⁻¹)(2−c−[2]⁻¹)P_B的单位增广，读的是rank0母B。八个order4中心逐一为零/±原槽/±rank1负扭槽；1/8 Fourier和回母B。没有得到原E=78400v1的二阶非零。 [完整证明](../results/R1081-cm7-sixteen-centers.md)。
+
+
+**R1080：同regular素多来源二阶至多一维及r1反向限制已证明**：逐source真norm/FS并同P时，strict d=3全二阶span≤1；用cP dual cone提升与undivided tester全配对，无除T。更强r=1使所有二阶在W，两独立将迫d=1自相矛盾，因此此两source入口在通常局部非零处不可能；右属数值独立不替全类。 [完整证明](../results/R1080-multiple-second-sources.md)。

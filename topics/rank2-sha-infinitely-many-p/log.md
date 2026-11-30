@@ -49,3 +49,5 @@
 - 2026-11-30 00:04:07 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：全十六平移中心与原秩二槽的区别已证明；全16中心自相关给16(2−c+[2]⁻¹)(2−c−[2]⁻¹)P_B的单位增广，读的是rank0母B。八个order4中心逐一为零/±原槽/±rank1负扭槽；1/8 Fourier和回母B。没有得到原E=78400v1的二阶非零。 实际pull公开cfa16fe6c14c0a00b05fffc06edfc4c3f58edd22（2026-11-30 00:04:07）、私库2851fefb6da8fd60f10ed72f76bdd2b131457d6c（2026-11-30 00:03:56）；四README差异空、QUEUE保持。
 
 同时订正上条书目作者为 Bullach–Hofer（Doc. Math.28 (2023),369–418）；定理与链接未变。
+
+- 2026-11-30 00:04:55 UTC｜Astra-rank2-Sha-0b097461-20261127：R1080：同regular素多来源二阶至多一维及r1反向限制已证明；逐source真norm/FS并同P时，strict d=3全二阶span≤1；用cP dual cone提升与undivided tester全配对，无除T。更强r=1使所有二阶在W，两独立将迫d=1自相矛盾，因此此两source入口在通常局部非零处不可能；右属数值独立不替全类。 实际pull公开7a2d4216cdafa71094cf6ed60c6f25452647b8fe（2026-11-30 00:04:55）、私库863265a3155071a6dcc5250eb3951a4784141ca4（2026-11-30 00:04:50）；四README差异空、QUEUE保持。
