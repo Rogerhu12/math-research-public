@@ -19,3 +19,6 @@
 
 
 **R1082：同一原全迹的primitive整杯积等于真实有限Sha分量长度，并完整匹配通常残余Selmer**：t^(p+1)=p及原η⁻¹ Kummer lattice=t^p O使J(z)=5i(p+1)c0/f；PT+原整minor给v(c0)=length_O eη⁻¹Sha(E/Lη)[p∞]。该有限分量的O elementary divisors成对，原Honda division以Y=X^p+小量精确识别有限Kummer cocycles，故其p阶生成元数=dim_Fp Sel_p(E/Q)。生成元≤2或v(c0)≤3足以Sha(E/Q)[p]=0；跨p上界仍未付。 [完整证明](../results/R1082-primitive-cup-finite-sha-residual-condition.md)。
+
+
+**R1082：原四阶标记固定全conductor-p商的Jacobi坐标及真实二边**：u=h0(−x/y)、u(T4)=1，v_H=Norm_Hu使h(E/H,ωV)=h0Δ_H；真实(1+i)箭满足c_H⁴=λ_H²−4、λ′c_H²=−2λ_H。原代数/Honda差δ_H=−ρ_H e_H的首ρ_H²系数由Lagrange算为显式p单位，故λ_H为真实uniformizer；不替代完整c0上界。 [完整证明](../results/R1082-marked-global-jacobi-coordinate.md)。
