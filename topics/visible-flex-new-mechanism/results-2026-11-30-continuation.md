@@ -657,3 +657,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [全S²唯一Codazzi算子、单H Gauss方程及完整SO3/位置恢复](results/R940B11-one-mean-curvature-field-on-the-fixed-material-sphere-and-recovery-of-the-full-position.md)；附全闭C² rank-one二型差刚性，精确线性插II不可代非线性真实路径。
 
 [两点/八点锚真实完整零新增](notes/2026-11-30-r940b11-completed-two-site-anchor-and-eight-site-anchor-returns.md)：两套9真帧直接接四件全S² H源，新160网，旧已付proposals不重扫。
+
+[真实第66个注册壳](results/R935-nine-accepted-adaptive-cartesian-steps-on-the-registered-shell.md)：57+9/80，各费用/官档，独η.42247、κτ1.07980、法球仍坏，原65/高4独立。
