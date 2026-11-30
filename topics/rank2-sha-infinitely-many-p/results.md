@@ -239,3 +239,6 @@
 
 
 **R1083：完整双角的有号线性比较与整首导下降已证明**：局部A端例外ξ=χ±¹因子−1/q，B端恒1；未平方seesaw、389真单项相位及primitive旧两图给共同有理p单位标量。原完整Fourier卷积整，−(q+1)/q清两例外轴分母；χ≠1行足以迫差为实际整N_C常行，首矩模p^a为零。因此全passive切片未提供除p增益，仍须原Heegner首导非零。 [完整证明](results/R1083-signed-full-angular-comparison-and-integral-derivative.md)。
+
+
+**R1082：移动split导子的完整最小theta头已证明**：11(473p+1)/4=ds²给显式norm-one Pell单位，其p处真反不变类非零；GS短Euler例外界、genus与随机Selberg筛消两p-class群，Iwaniec给≫X/log³ᐟ²X不同p。真实singleton FL线横截两Qp二次线，故最小B=O、两theta头在完整O[Cp]上rank2；新背景最终原首导非零未付。 [完整证明](results/R1082-moving-split-pell-minimal-theta-head.md)。

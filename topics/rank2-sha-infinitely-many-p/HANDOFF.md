@@ -7,53 +7,48 @@
 固定E/Q且rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线均非完成。每条完整结论单独提交立即推。根独占refs/H/open/log/index；非FF立即真实pull --rebase、核规则再推，禁force。两库发表前且至少每小时pull，四README有变只读差异，读点记H。根8仅执行端真故障时API小文本备份，API不算pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅命令行进程，不落文件。
 数学执行只准公开Actions，4CPU/16GB/≤6h、全账户≤20未完jobs。根15不入可重算输出；H<10000B、MD<100KB、topic<200MB。私库QUEUE已是“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[前H逐字归档](HANDOFF-before-green-and-fixed-cm-certificate-20261130.md)保全部旧结论、来源和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记条目。
+[前H逐字归档](HANDOFF-before-moving-conductor-and-wild-prime-20261130.md)保全部旧结论、来源和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记条目。
 
 最新成功实际pull --rebase：
 - 公开2026-11-30 00:10:03 UTC，main bd3e71950e37601726c599fcda9333932ae2d28e。
 - 私库2026-11-30 00:09:54 UTC，main c02cde04d6c0d4d25bef1f4b445861c9c45f99bf。
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
-23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21、00:25、00:28实际命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
+23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 4b40785d66b3a2c3fc7e700c76edfb11bcf00d86；私库 0b33cd84504f172c22a6f6bd27e427b279e863ce；2026-11-30 00:56:56 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 5d7d79e39401b7aefa3c2017034f164b5ea7b1eb；私库 3faac597e2f8651600bf91b5e6ecf7c92ae17ab6；2026-11-30 01:03:34 UTC；四README blob未变、QUEUE保持。
 
-## R1080：已封闭的多来源入口
+## 已付结论与不能重做的入口
 
-原首导、regular二阶与奇部Sha桥已登记。真整晶体平面P与cP横截；strict d≥4迫原b₂=0，d=3仅在单线W。两个独立strict R₃ lifts迫全二阶0，19真方向只给零方向。同regular q、同P的多source在d=3 span≤1；usual局部rank r=1时两独立二阶事实上不可能。完整usual维2+t+2a允许t=2，不能用奇偶删去。详见前H及R1080系列；不再追这个已否定非零入口。
+### R1080
 
-## R1081：原CM−7完整二阶
+原首导、regular二阶与奇部全Sha桥见前H完整链。P与cP真整横截；strict d≥4原b₂=0，d=3仅单线W。两独立strict R₃ lifts亦迫二阶零；同regular q多source在d=3 span≤1，usual局部r1时两独立二阶不可能。完整usual维允许t2，不能用奇偶删去。
 
-固定E=78400v1、rank2，B=X₀(49)^5秩零，原16标、√2F和全部norm-circle保留。原S0,S1恒0，所需为S2。整finite-ray determinant/Bullach–Hofer输入必须用s_rat=dim_Qp Sel(VpE)，有限Sha[p]不等于整零行；原LT Coleman与实际Γ扭给坏全Sha⇒所有q,h=p^b上的Θ∈I³。只要原S2非零modh即可，不必为p单位；尚未提供。
-[辅助特征真读法](results/R1081-opposite-characteristic-native-second-moment.md)保原formal系数与真LT/GK相位，单q²整数代表还原原S2；正性不排除另一素p整除。[16中心](results/R1081-cm7-sixteen-centers.md)的单位增广属于rank0母B，不能代替原E。
-根已全文审Green四阶平方读法及rank0 companion全精度混合读法，逐条发表。G丢平方精度，C保全p^b；两者消全部Gauss相位，仍须真原加权和非消。arithmetic正在用Sczech/Fay完整权cocycle读该和；已找到固定真实尖点周期及单u项，必须核绝对号和完整~q²项，不准以单项非零代替全和。
+### R1081：原CM−7二阶
 
-## R1082：真三叉、两frame与新固定三次背景
+固定E78400v1 rank2、B=X₀(49)^5 rank0；全部16中心、原√2F和norm-circle保留。原S0,S1恒0；Bullach–Hofer须s_rat=dim Sel(VpE)，坏全Sha⇒所有q,h上的Θ∈I³，所需原S2非零modh尚缺。
+本轮已发[Green平方](results/R1081-original-fourth-green-pairing.md)、[rank0混合全精度](results/R1081-rank-zero-companion-native-second-moment.md)、[完整Sczech循环](results/R1081-complete-norm-cycle-sczech-parabolic.md)。J≡2D_ED_B augΘB S2 modh；同一Sczech同态读全部u。现代cocycle取KL–T–W §2.1(2.1)整体负号；Fay独立核C₁⁄₈=+q(q+1)A*/8、L(gT₂₈₀g⁻¹)=−280A*，A*=−192A8，固定Q×比例。单项非零不替完整加权和。
+arithmetic当前推进完整Fay三角与split理想Hecke传递；已找到p单位尖点spike，但其增广与原Θ不符，尚无真实原源映射，不能把spike当S2非零。
 
-同edge本原重配在所有首腿向量上为零。真projective tripod的完整Euler比det(1−Frq|T0)在regular处为单位，仍为同一原source。两真symplectic-frame给−½Σ(i−j)Iij，全部q轨/θ槽/389双箭头保留；两additive Whittaker坐标保同一个原first coefficient，未证明非零。原−43右属M129=M5单位不替左Θ''与rank-one log本原。
-[固定13三次背景](results/R1082-fixed13-cubic-full-integral-theta-head.md)已根全文复核并发表：相对Reg_F≫logp、固定Artin二阶矩和capitulation有界给密度一的整个U类群消失。真实FL切≤1，p处ramified方向未删；先Dirichlet twist-minimal用DFG，再两个整Gauss/13⁄12新向量映射回原13²。完整R=O[Cp]上A=R[Z]/P，真Mar模块满射与socle P/Z均付，包含X-carry，不给原contract非零。movingκ的Pell单位和两quadratic类群版本正在根审；更换背景后全两头trace须重算。
+### R1082：原几何与完整theta头
 
-## R1083：全局Chow–Heegner比较与固定CM常数
+同edge本原配对恒零；真tripodEuler单位、两symplectic-frame及两additive Whittaker均保同原首导，未给非零。旧−43右属M129=M5单位不替左Θ''/rank-one log。
+[固定13三次背景](results/R1082-fixed13-cubic-full-integral-theta-head.md)已根全文审，9dc970ee：Reg_F≫logp、固定S₃ Artin二阶矩和capitulation界消密度零后整个U类群；真实FL切≤1，DFG先twist-minimal再整Gauss/13⁄12回原13²。完整R=O[Cp]上A=R[Z]/P，真Mar模块满射，theta转置为R·P/Z，含全部X-carry；未给收缩非零。
+movingκ用显式Pell单位和两个二次类群杀整个FL切，split-only及惰导子完整modulus扩展正在发表。换背景后η₂=χ_d，不能沿用旧右属；全global idempotent、原两轴、389双箭及最后三杯都要保。
 
-[全局比较](results/R1083-fixed-good-cm-global-chow-heegner-comparison.md)、[全ray自相关](results/R1083-full-ray-global-autocorrelation-and-original-derivative.md)已发表：以固定zB≠0为明确前提，真未平均点满足Xmid,ρ=(q+1)UρHρ、Xend,ρ=a_qUρHρ，Uρ全研究p单位。真Hodge自相关W∈Zp[C]×及tensor恒等式保原低阶；未给原Heegner first derivative非零。
-Chen arXiv:1412.2827 Def1.5、§5 Table2已由根核清：固定disc−16的全部j纤维无f389零点，原zB非零已付。另在做原双theta全η的unsquared Whittaker/Shimizu比较，必须付全局同号和真old两图；不以平方猜线性相位。所有原own-q深度零、旧Darmon二阶/第四jet已登记，禁止重做。
+### R1083：固定CM、原全局比较与双角
 
-## 计算与下个动作
+[Chen精确非零](results/R1083-fixed-minus16-cm-nonzero-critical-polynomial.md)已付原disc−16 zB≠0：critical j polynomial=H₋19²F60，后者Q不可约度60，排整个有理j纤维。原[全局比较](results/R1083-fixed-good-cm-global-chow-heegner-comparison.md)、[全ray tensor](results/R1083-full-ray-global-autocorrelation-and-original-derivative.md)固定前提现解除，原Heegner首导仍缺。
+[完整双角](results/R1083-signed-full-angular-comparison-and-integral-derivative.md)deed98f0：真Shimizu tensor、A端例外−1/q/B端1、未平方seesaw共同号、β(barπ)及primitive旧两图均付。c1有理仅从ξ1 middle原W和MW坐标取；全部逆Fourier整，差为真N_C常行，其首矩模p^a零。没有p分母增益。
+所有own-q深度常权零、旧Darmon二阶/四阶jet已登记，勿重做。
 
-固定CM Arb源SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20。00:20:33全15库五状态全分页，13runs/16未完jobs、0错；仅启动run46328398479/job141552352658，源commit1e670860bd618aa2582b5b3e795a36e24cf44c13。00:22:18数学步返回“No strict positive lower bound”，**无数值证书**，非超时；没有重跑。Chen精确文献现已独立付zB非零；该数值失败不影响证明，不原样重跑。输出仅Actions，不入git。
-v22 run46267290603/job141360000052于19:15:07 timeout，2255商链/306边界、B160/306，未过终门，禁原样重跑。
-下一步持续审并发表上述完成条目；真正未付仍是原二阶/首导的非零或新的全Sha控制。执行端恢复即两实际pull、只看README差异、记新读点；未完成不收尾。
+## 正在核：研究p本身的野环类层
 
+K=Q√−p、389split，完整h_K及prime-to-p子群真迹。central已写原D_p混合≤2惰测试的通常全Sha桥和实际local W测试，根在审；单CM形阶1的首项在完整类群迹被N P=0强制消掉，不能冒充非零。后续AS/LT坐标必须连接原同源核与全class迹，并真正支付W非零。
 
-[R1081：原四阶Green配对与完整Gauss相位消去](results/R1081-original-fourth-green-pairing.md)：原ΘΘ#的整四阶权给K≡−24D₀²S₂² modp^b；完整正Fourier核和q³的真LT补偿保实际整数。平方会损失精度，实正性不证明研究p非整除。
+## 计算、同步与继续
 
-
-[R1081：秩零伴槽保原二阶矩的全部p幂精度](results/R1081-rank-zero-companion-native-second-moment.md)：保原E与固定B的完整模符号，P_E#P_B=q c_Ec_B[64]Θ_EΘ_B#；混合整数J≡2D_ED_B aug(Θ_B)S₂(E) modp^b，外因全p单位。双Gauss相位消去，q³恢复真有号整数；有限实正表达式的同余不证明J非零modp^b。
-
-
-[固定CM非零](results/R1083-fixed-minus16-cm-nonzero-critical-polynomial.md)：根直接核Chen Def1.5、§5 Table2的精确H₋₁₉²F₆₀不可约分解，排整个原disc−16有理j纤维，故zB≠0、rB∈Q×。原比较和tensor的固定前提现已付清，未给原首导非零。Arb作业失败没有被用作证据。
+固定CM Arb run46328398479/job141552352658于00:22:18失败：No strict positive lower bound；源SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20。无数值证书，不重跑；Chen独立已解决该固定量。v22 run46267290603/job141360000052已timeout，2255商链306边界B160/306，未过终门，禁原样重跑。计算输出不入git；每次新启动前重扫全账户jobs。
+继续做真正原导数非零及全Sha控制，不收尾。执行端恢复立即两真实pull --rebase、只读README差异并记新读点；目前API不计pull。
 
 
-[完整Sczech循环](results/R1081-complete-norm-cycle-sczech-parabolic.md)已根全文审及独立手核：J为固定Γ(F_E)同态在原全部u上的二次权和。共同Φ取+1/c两核系数；Weierstrass加法独立核C₁⁄₈=+q(q+1)A*/8、L(gT₂₈₀g⁻¹)=−280A*，A*=−192A₈且A*/(c_Ec_B)∈Q×。单项权可Kummer指定单位，未控制其余~q²项；下一步必须给全和非消。
-
-
-[完整双角比较](results/R1083-signed-full-angular-comparison-and-integral-derivative.md)已审发表：Shimizu真局部tensor M G⁻¹=diag(1/2,1−1/q)，原unit-line修正A端−1/q、B端1。未平方全局seesaw付共同号与β(barπ)，dominant β=1逐条保primitive旧两图/完整Ad_q因子。c₁有理性仅由ξ=1 middle原W和MW坐标取；全ξ卷积整且差为真N_C常行，无需χ=1行。其首矩模p^a零，未得到新非零。central正核研究p真野层原D_p的完整迹与混合Selmer桥；单CM首阶自动在full h_K迹相消。
+[移动split-Pell头](results/R1082-moving-split-pell-minimal-theta-head.md)已根全文审发表：Pell局部单位、GS例外的多重计数、genus及Selberg权D^o(1)、Iwaniec真不同素数、CEGM两singleton线、DFG返回与完整q环均核。数量仅含已实施同余/trace条件；不能把任意额外非阿贝尔Frobenius筛选塞入Iwaniec计数。
