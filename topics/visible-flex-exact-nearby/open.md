@@ -160,7 +160,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 POSALL全正/独立mean/96even/∞stable/Robin/准入选高、ROOTCHARTS及RAW96 wholehigh真换行已付；R164/R162自然DtN coercive onto/逆61375及纯F WPL152.406970已付。**Cphys≤5.5和全high反馈96物理腰Schur未付。**R154五真负根消元不付正图；R155真128 trial finite W>.0000168085/S>.00013648315，完整四块3e−6/8e−6后验待。R169两普通负particular五腰/双mean0/负body已付，正约束未合。
 
-R175双末端全收：正体/端unscaled<3.622183e−14/1.134310e−16；负旧插值source lower>.002286360，joint上界.000232630819未付门，非算子奇异。新N192 run46375374573/1逐33格保全385×128连续态，真实残差/新signed腰中心待收；真根46371777585/1两job已success，新whole-log receiver接同隐式a/H*全128/统一Lagrange fee，数值待收。R158保一般trial的T/F/B接收；R179已直接付真实全96⊕∞齐次root列的selectedheight<2^-31223140、unscaled腰回返<2^-31223168，不再以该部分未知trial T/F作门，其他径向/∞feedback仍待。
+R175两末端全收：正unscaled<3.63e−14；负旧trial source lower>.002286360、joint upper.000232630819，非奇异。R183同隐式a/H*原root128 trial正33/负32格全收，原两组unscaled upper .689528/2.184137，128列129+源lower>.01391895/.00460967；源下界不当matrix误差下界。真cut八点Lebesgue<1.444475/T<14.387522。负N192 run46375374573/1全33格science success，385×128完整接收首次发。R179全96⊕∞齐次选高<2^-31223140/腰<2^-31223168已付；全体源/∞反馈仍待。
 
 R151/R159真实(1−t)残差支与两pin共同局部族；R178三门body8e−4、真端Z A0≤9e−11、cutγA0 1e−9/128；旧端A3门已去，端even斜率≤2.8e−9足够。R168实J(g_b)≤1.149889912e−8只授特定fixedheight线性费；R171实际支weak根7.38e−8|t|和非零Newton切向、R174两flux已付但强门未付。R184真强Newton46375549267/1全成：trial L2.069765e−6/cutH1 9.690572e−13/端A3 4.337015e−16，Jerr1.906340e−9/真Eerr3.812679e−9；真强下界0、上c2002。新同trial实际physical gamma/Z全∞观察已发，不授真t1；新s=0 cap forcing端核1347×949只读原源且含未知T角变换，值待收。
 

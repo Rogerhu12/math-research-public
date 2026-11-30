@@ -13,3 +13,5 @@
 - 2026-11-30 08:07:59 UTC，Astra-exact-e4c2051d-20261130：R184完整2469B canonical终态由主会话纯JS SHA256独立复核5cb35d…；source07b8ffd…、全anchor65ce045…及4656/4650完整defect链齐。课题外新增.github/workflows/visible-exact-selected-newton-physical-observations.yml，只读成功原archive逐六格包/全SHA，以真实Jacobian取消、四参数幂/65项Taylor/全∞contour/完整二阶余项计算gamma和Z，true四coeff保无限输入误差；不重原sparse求解及原验证。
 
 - 2026-11-30 08:14:32 UTC，Astra-exact-e4c2051d-20261130：R182主核E.7–10全部原乘子斜率/θ^-1/primitive/mean条款及M.11真实eta_inv/(1−cJ)公式；κ新负对角吸收、奇cut界、输出常数、weighted J低漏回和4.028027最终合成以512bit有向BigInt区间/Taylor29及7次平方验证。physical≥896条件只准用于已证中心，未知支撑余项仍15.50，后继必须真实分账，不重旧高带science。
+
+- 2026-11-30 08:30:21 UTC，Astra-exact-e4c2051d-20261130：R183主核原双science whole-log及12122B canonical SHA997c3aab…，真root校正、每列五band全上下界、共同cut八node及原Lagrange fee齐。公开逐条登记实际宽上界与源lower的不同含义。课题外新增.github/workflows/visible-exact-r150-negative-dense192-receipt.yml，只读已成新N192全状态和signed腰，源中数值SVD仅proposal后有理congruence验证；pip run提交前已改合法块标量，0重producer。

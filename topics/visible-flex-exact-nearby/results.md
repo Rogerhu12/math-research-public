@@ -235,3 +235,5 @@
 - [R184：实际全even选高Newton试探与完整charged误差](results/R184-actual-full-even-selected-newton-trial-and-whole-charged-defect.md)：46375549267/1科学及独立收据success，三个trial强值均小，真J缺陷<1.906340e−9/完整energy误差<3.812679e−9；真强下界均0，不以trial授门或t1。
 
 - [R182：高物理标量源的真实负转点接收](results/R182-high-physical-scalar-negative-turning-receiver.md)：κ≤5的全频带权signed能量及原J完整两种对角共轭给odd≥12费4.224655、preJ physical≥896费4.028027；低漏回/mean全保，未授完整natural band或Schur门。
+
+- [R183：共同真根处双侧128列试探的实际体源接收](results/R183-actual-bilateral-common-root-volume-receipt.md)：原正33/负32格完整收据和同truea校正、全高泄漏/mean/统一cut已核；两组unscaled上界.689528/2.184137未付矩阵门，源lower不冒充误差lower，保原正高stable端口。
