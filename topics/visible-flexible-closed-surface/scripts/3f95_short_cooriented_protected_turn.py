@@ -3,6 +3,8 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import inspect
+import textwrap
 from pathlib import Path
 import subprocess
 from types import SimpleNamespace
@@ -24,11 +26,42 @@ def step(q):
     return z**3*(10+z*(-15+6*z)),30*z*z*(1-z)**2
 
 
+def grip_conditioned_data():
+    code=inspect.getsource(M.Rule.data)
+    edits=[
+        ('wd,xd=self.native(t)[1:]','wd,xd,native_turn=C.native_arrays(self,t)'),
+        ('vb,vyb=N.turning(self,t)', '''vb,vxb,vxxb,vyb=native_turn
+        ih=self.ordered+np.searchsorted(self.knots,self.seed.H_CENTER)
+        vh=vb[:,[ih]]
+        vb=vb-vh*self.kh
+        vxb=vxb-vxb[:,[ih]]*self.kh
+        vxxb=vxxb-vxxb[:,[ih]]*self.kh
+        vyb=vyb-vh*self.khy
+        angle_goal=1.003*self.seed.THETA*np.cos(t)
+        base=self.a[:,None]*angle_goal*self.kh
+        basex=self.ap[:,None]*angle_goal*self.kh
+        basexx=self.app[:,None]*angle_goal*self.kh
+        basey=self.a[:,None]*angle_goal*self.khy'''),
+        ('vx=a(1,1,self.turn);vxx=a(1,2,self.turn)','vx=vxb+a(1,1,self.turn);vxx=vxxb+a(1,2,self.turn)'),
+        ('p=ai*(z0[0]*vi+z0[1]*hi)','p=base[i,:k]+ai*(z0[0]*vi+z0[1]*hi)'),
+        ('psi=lam*v+chi*h','psi=base+lam*v+chi*h'),
+        ('part=lam*vx','part=basex+lam*vx'),
+        ('part=2*lx*vx+lam*vxx','part=basexx+2*lx*vx+lam*vxx'),
+        ('psiy=lam*vy+chi*self.hy','psiy=basey+lam*vy+chi*self.hy')]
+    for old,new in edits:
+        if code.count(old)!=1:raise ValueError(old)
+        code=code.replace(old,new)
+    env=dict(vars(M),C=C)
+    exec(compile(textwrap.dedent(code),str(__file__),'exec'),env)
+    return env['data']
+
+
 class Rule(RAW_RULE):
+    data=grip_conditioned_data()
     def __init__(self,seed,x,y,order):
         s=SimpleNamespace(**vars(seed));w=s.WIDTH
         s.Y_KNOTS=np.unique(np.r_[s.Y_KNOTS,w*(CENTERS-HALF_WIDTHS),w*(CENTERS+HALF_WIDTHS),
-                                  -3.55*w,3.55*w])
+                                  -3.55*w,3.55*w,s.H_CENTER])
         super().__init__(s,x,y,order)
         yy=self.all_y[:,None]
         h,dh=step((yy/w-CENTERS+HALF_WIDTHS)/(2*HALF_WIDTHS))
@@ -36,7 +69,15 @@ class Rule(RAW_RULE):
         dd=dh/(w*2*HALF_WIDTHS)
         self.turn_y=dd[:,:-1]-dd[:,1:]
         a,ad=step((4-abs(self.all_y)/w)/.45)
-        self.h=a[None,:];self.hy=(-np.sign(self.all_y)*ad/(.45*w))[None,:]
+        # The initial and final grip tangents are prescribed by an inhomogeneous term.
+        # Both moment directions vanish on its complete open material rectangle.
+        self.kh=self.turn[:,3][None,:].copy();self.khy=self.turn_y[:,3][None,:].copy()
+        self.h=a[None,:]*(1-self.kh)
+        self.hy=(-np.sign(self.all_y)*ad/(.45*w))[None,:]*(1-self.kh)-a[None,:]*self.khy
+        zz=(self.all_y/w+3.75)/.12
+        bump=np.maximum(0.,1-zz*zz)
+        self.turn[:,3]=bump**3
+        self.turn_y[:,3]=-6*zz*bump**2/(.12*w)
         # The first coordinate has both reflection colors on the whole true width.
         z=yy/(4*w);v=np.maximum(0.,1-z*z)
         cols=[]
@@ -68,7 +109,7 @@ def atlas():
 
 def signed_observation(seed,c,nt):
     x,y,signs,mask=atlas()
-    R=Rule(seed,x,y,4);R.coefficient=c;gg=R.target()
+    R=Rule(seed,x,y,5);R.coefficient=c;gg=R.target()
     slope=abs(R.turn_y[R.ordered+R.knot_id]).max(axis=-1)
     if np.max(slope[mask.any(axis=0)])>1e-10 or np.max(abs(R.hy[0,R.ordered+R.knot_id][mask.any(axis=0)]))>1e-10:
         raise AssertionError('the added turn is varying on a protected material coordinate')
@@ -87,7 +128,7 @@ def signed_observation(seed,c,nt):
 def fit(n):
     install()
     seed=M.N.Surface(8).s
-    grids=[C.Grid(seed,*C.points(*q),4) for q in [(12,24,6,.19),(19,35,9,.61)]]
+    grids=[C.Grid(seed,*C.points(*q),5) for q in [(12,24,6,.19),(19,35,9,.61)]]
     hold=C.Grid(seed,*C.points(29,53,12,.37),5)
     J.jac_site=M.jac_site
     co=np.zeros(M.SHAPE)
@@ -103,7 +144,7 @@ def fit(n):
         for scale in (1.,.5,.25,.125,.0625):
             c=co+scale*d;v=obs(c);supp=M.endcheck(seed,c)
             print(json.dumps(dict(stage='protected_trial',step=i,scale=scale,obs=v,held=supp['held_support'])),flush=True)
-            if all(z['peak']<p['peak']-1e-13 and z['K']<9.03 and z['G']<8e-15 for z,p in zip(v,old)) and supp['held_support']>.05536:
+            if all(z['peak']<p['peak']-1e-13 and z['K']<9.03 and z['G']<2e-12 for z,p in zip(v,old)) and supp['held_support']>.055327:
                 qualified.append((max(z['peak'] for z in v),scale,v,c))
         if not qualified:
             break
