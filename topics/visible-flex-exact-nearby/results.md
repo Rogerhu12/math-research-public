@@ -335,3 +335,8 @@
 ### R212 — 任意固定有限腰块与两真中性四轨同解
 
 [完整证明](results/R212-finite-waist-blocks-on-neutral-degree-four-disks.md)：真实全polar解析参数chart、有限radial duals、非共振普通校正/共振混合列/四轨三个真正IFT；m36与m4的真pole强制二阶|D36,4|>.003676保证所有有限共振seed均非零。仅固定N，ε_N和逆不一致，不能从有限块宣称完整闭腰。
+
+
+### R215 — 完整reference线性腰与静开窗联合右逆
+
+[完整证明](results/R215-full-reference-waist-and-open-grip-right-inverse.md)：取p=π/20的两四轨power尾，五剩余类cos(mp)一致非零，Schwarz静窗插值和smooth尾修正给真实参考seed。保径向×seed的准确混合列、原H1 weighted moment零action右逆、非共振standing的Gamma一致gap，任意H^P mixed腰及H^P握窗可同时赋值。只在旋转reference线性层，不授非零背景的全导数逆。

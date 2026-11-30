@@ -151,3 +151,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:38:47 UTC — R212 finite actual joint matching
 
 根逐字审全proof/160bit有向Taylor脚本，真实polar analytic chart与smooth径向参数全依赖、turn/pole、Wronskian有限独立、三次IFT的ε除法/无交叉阶均核；独立精确多项式代入验证Y36及完整tail不等式。成功证书源SHAe78533e5bb694e540430f2844753b881f7addbf0c94b0e991bf3d2a2ea9f8468与stdout782268722a5d56ae7c299efe2ae654b505317c7449e6dd13beeb625d4afad483相符，没有重跑旧成功目标。数学界限保ε_N非一致，不取极限。H及open§9压缩前全文用本parent永久链接保，§1–8逐字不动；两规则核于6d9b7d1de3748b030898c303f3c2eb38bb1b178d无变。
+
+### 2026-11-30 10:41:10 UTC — R215
+
+根全读proof及相移后的80bit证书，逐项核原R150 weighted moment完整证明、μ=0与零action等价、elliptic修补有限cokernel、direct moment同阶有界；独立推Legendre waist Gamma比值/非共振gap、真实incoming下mixed radial b列准确0、全z列与H^P单位。静窗Schwarz实系数插值/五余类power尾/所有finite coefficient去零皆核。源SHA755b271527b75c2e47949be109bdf0511960779eef72f25de324f1a09079ef8e；已成功证书stdout4fbc82b4bbd55efd7118bef59e7482ffc2adf4aeb6dd3576ef158521b575d7e6按原记录，不重旧科学。限制为reference混合线性逆，非finite background/全闭面。 规则核于e083e2ce8e934219b7ff60146b76cfde448bd7c9，root/topic两blob无变。
