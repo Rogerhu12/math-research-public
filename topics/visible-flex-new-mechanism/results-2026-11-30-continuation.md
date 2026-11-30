@@ -349,3 +349,5 @@
 
 - **R938 完整中央和两真实翼**：[整锥实际结果](notes/2026-11-30-r938-complete-spherical-clock-and-the-two-measured-opening-chords.md)、[整母线半空间及三行精确可行性](results/R938-spherical-half-spaces-for-whole-rulings-between-the-two-hard-openings.md)、[整闭非共顶卵形环带的精确三Gram及reach≥.405](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)。717真实方向直接继续；全壳尚未合格。
 - **R940C 精确参照全reach**：C精确标记参照已补[全法向管reach≥1.08](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：完整子午偏面单调、真实浅标的水平Id扰动、各片投影/高度分离与紧致区间的严格嵌套。参照宏动0；移动候选不能继承。
+
+- **R935 真40态整环边值后继**：H14从实际H11真40态独立提交：[同真实r的双加权Dirichlet](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)，双口完整真角lift/两容量/λ与共轭误差，新五半径参数和分片有理正定下界；共同Hermite-Fourier空间六迹在两开放接合区恢复原壳，47×59新独立全壳和全半转有限球重读，不借H12真实静帽释放。新接受待返。附近Gram⇒σ1−σ2能量上界，有限Ritz大值不能作不存在证明。 公开visible-r935-weighted-dirichlet-height-angle-and-the-whole-retimed-body.yml，实际新结果待返。

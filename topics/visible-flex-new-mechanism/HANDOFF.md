@@ -26,7 +26,7 @@
 
 H10真可积高度从44已推ebdb1d19…，run46431870778中；共同轴/同一f六导/精确Gram双支/全半转有限球及原坏点、50×57新网。H12双静帽初始pose从同44已真推f5a2450e…/13:53:50 UTC，三轮规则未变；γ(y)/a(y)保逐t固定H，真帽点/法向/D、两内球必要预算及全6迹一起读，不沿用旧GRIP/RSTAR。两者新接受均待返。
 
-[H11真40态](notes/2026-11-30-r935-three-coupled-spatial-changes-after-the-cylindrical-coframe-search.md) run46426353242/job141874203378：37+3联合空间、44trial/7706新/2058645024490ns；官档15385144615/2079311B/SHA9f6e4434de3bb85eaa5badd7ea6906c48b6c057679fce9c91cb01d64ece98302。纯柱方向20/20未过，独立η.918258、κτ2.864362、球−.0421266、最大像距.816080/D3.155839，0全门。新[加权调和高与角](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)给同r的整环Dirichlet及两容量闭期、正耦合残量；还须λ=1、真实端角/全6迹。其后继将从40，不能与44混加。
+[H11真40态](notes/2026-11-30-r935-three-coupled-spatial-changes-after-the-cylindrical-coframe-search.md) run46426353242/job141874203378：37+3联合空间、44trial/7706新/2058645024490ns；官档15385144615/2079311B/SHA9f6e4434de3bb85eaa5badd7ea6906c48b6c057679fce9c91cb01d64ece98302。纯柱方向20/20未过，独立η.918258、κτ2.864362、球−.0421266、最大像距.816080/D3.155839，0全门。H14从实际H11真40态独立提交：[同真实r的双加权Dirichlet](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)，双口完整真角lift/两容量/λ与共轭误差，新五半径参数和分片有理正定下界；共同Hermite-Fourier空间六迹在两开放接合区恢复原壳，47×59新独立全壳和全半转有限球重读，不借H12真实静帽释放。新接受待返。附近Gram⇒σ1−σ2能量上界，有限Ritz大值不能作不存在证明。
 
 H13/B已实际推dab8fede… /13:58:56 UTC，3轮规则未变。H13从44直接求[有界Gauss二形和共同Cartesian二阶场](results/R935-bounded-Gauss-principal-pairs-and-simultaneous-Cartesian-two-jet-recovery.md)：SO(3)标架、detS=K的完整四次分支、固定g连接下两切量/三协变Hessian在同一周期C²场一起实现；324/864空间系数、47×53新网及实际全壳球/宏观。局部目标不授Codazzi或连续全域。
 
