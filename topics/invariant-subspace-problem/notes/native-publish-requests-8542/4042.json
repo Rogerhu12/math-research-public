@@ -1,0 +1,44 @@
+{
+  "number": 4042,
+  "message": "ISP 4042: register the entire chi-zero real-bivariate full15 fixed8 first",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-chi0-bivariate-FIRST-4042-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-chi0-bivariate-FIRST-4042-8542.md",
+  "archiveLog": "notes/2026-11-30-log-before-entire-chi0-bivariate-FIRST-4042-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4042整χ0真二变量15/8 FIRST已登记待实返；4041 HB有序RZ四位置，4039整Γ0闭付Γ；4038前读dc93840463889c81529267a79ed07b2cc3fae05d；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0、t0、v=p、Γ0整面已闭，原p/t/v−p/Γ付，Δ入I。4040整χ0无Γ逆两参数真恢复已刊。现[4042整χ0真二变量全15/固定8 FIRST输入](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md)根全文审source48394a1ae8f25d873349c4f74cbd46edab287a5c/35343B/1009行与input893807c5a086b48da61ea235d62844edb79edb62/16761B/595行，执行前0次。实际QQ[x,A] BRat先成全15/7零，物理DEN仅c A p* J0 L；S再乘已付Γ*及真numV。固定8序[3,4,7,8,9,12,13,14]在QQ(x)[A]全扫描，单S^deg(g)，实际清纯x分母及15 NUM/DEN/RAW/Quad，纯x仅剥c；120s/1GiB/135，含全部定义输入。仅已登记唯一调用，未报告gcd/覆盖/排空；独立χ=x=0新纯稿不加入本次支持，不改源。所有旧冻结尾不动。"
+    ]
+  ],
+  "indexEntry": "- **新 FIRST 登记／整个 chi0 真二变量十五原来源与固定八源普通纯 x 目标** — [R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md)，[完整源码](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first.py)。完整物理QQ[x,A]分母先支付，七恢复零/八固定扫描、单S^deg、QQ(x)新分母全部清回十五NUM/DEN/RAW/Quad；纯x只剥c。根全文审1009+595行，执行前0次，唯一120s/1GiB/135；实际结果待回。",
+  "logLines": [
+    "4042根全文审新source48394a1ae8f25d873349c4f74cbd46edab287a5c，35343B/1009行，SHA256 e2ecce8a6d8ec7da6f377b16cb651d7f6964fa03a5d4b6b2da2a0aa33ef94fa3；input893807c5a086b48da61ea235d62844edb79edb62，16761B/595行，SHA256 83f486d04a50106a394ba58eaf44d205a6cf51068b4ffb43d5084076b86d4e20。注册前0数学、0 import/AST/pilot；此前全部日志完整归档并保最近10条。",
+    "同4040整χ0原恢复，实际二变量BRat形成全部15真Quad来源，完整T1²保留；物理DEN仅c A p* J0(xc−2A)。S固定乘4039原Γ单位像及真P2/t单位给numV，模型形成不反二者。四段旧纯算术/物理定义静态复用列明，无旧入口/旧目标/字段尾调用。",
+    "唯一固定8序在QQ(x)[A]全扫描、全部15标签与实际分母保，单S^deg(g)；若可除则全清QQ(x)分母成D(x)，15 NUM/DEN/RAW/自由Quad实际回乘，只剥c保其它x因子原重数。独立χ=x=0纯证明未加入支持，未倒A首项或未知x头。",
+    "唯一invocation ISP-8542-20261130-chi0-whole-bivariate-fixed8-4042-first，120s/1GiB/外135含全部导入/生成/消元/回乘。主注册后驱动先真实pull并核两README，再核固定源码/input字节执行一次；当前仅登记，无本次gcd/纯x覆盖/排空/数学成功结论。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first.py",
+      "blob": "48394a1ae8f25d873349c4f74cbd46edab287a5c",
+      "sha256": "e2ecce8a6d8ec7da6f377b16cb651d7f6964fa03a5d4b6b2da2a0aa33ef94fa3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md",
+      "blob": "893807c5a086b48da61ea235d62844edb79edb62",
+      "sha256": "83f486d04a50106a394ba58eaf44d205a6cf51068b4ffb43d5084076b86d4e20"
+    }
+  ],
+  "firstRun": {
+    "stem": "R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first",
+    "invocation": "ISP-8542-20261130-chi0-whole-bivariate-fixed8-4042-first",
+    "sourceSha256": "e2ecce8a6d8ec7da6f377b16cb651d7f6964fa03a5d4b6b2da2a0aa33ef94fa3",
+    "inputSha256": "83f486d04a50106a394ba58eaf44d205a6cf51068b4ffb43d5084076b86d4e20"
+  }
+}

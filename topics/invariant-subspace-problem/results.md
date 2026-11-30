@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **新 FIRST 登记／整个 chi0 真二变量十五原来源与固定八源普通纯 x 目标** — [R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md)，[完整源码](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first.py)。完整物理QQ[x,A]分母先支付，七恢复零/八固定扫描、单S^deg、QQ(x)新分母全部清回十五NUM/DEN/RAW/Quad；纯x只剥c。根全文审1009+595行，执行前0次，唯一120s/1GiB/135；实际结果待回。
+
 - **纯证明／HB 单 B 零均值图的完整有序 R/Z 双三次图及真实四位置运输** — [R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md](results/R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md)。显式Q/L双向普通图、两头单位理想、六次平方环境的四个无提升点和三个全逆图，保全部0/∞及非约化底环；真实K、germ value项、全16P/11N/mean和真C3同点运输。没有排空HB；数学执行0。
 
 - **纯证明／整个 chi0 的无 Gamma 逆两参数原恢复与全部十五来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)。由既刊(J0,chi)普通覆盖支付该面的J0；给K/D精确取商前差、完整奇jet及t二次扩张、七恢复零/八余源和PB/EB/NB/N2原表达。没有排空chi0；新数学执行0次。
