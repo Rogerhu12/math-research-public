@@ -10,13 +10,15 @@
 
 | 支路 | 实际run / job | 当前状态与下一消费 |
 |---|---|---|
-| 强主实际身份分支 | 46324777511 / 141540923098 | 269ca489冻结，298566cb workflow；实际20步/275分钟预算运行，新Python全部编译成功。先读终态，不假定原fda/97d命中。 |
+| 强主实际身份分支 | 46324777511 / 141540923098 | 已失败；六身份/97d/f834/fda全部恢复，四compact控制在原stdout。marked-distance误索引generator，新步0；先短实际API检查，再由原日志无LP重放。 |
 | 三stage真实组合连续证 | 46326356791 / 141545949421 | c4b7da52冻结、66da30cd；15材料点×18真实jets对照及11全角行pilot已过，七层完整Gram+几何进行中。未得到全域回执。 |
 | 环面全位置热点及同job证 | 46327994683 / 141551111690 | 41ece2da冻结、fda7e364 workflow；Sobolev Python真夹具通过，恢复实际祖先后4轮各16步/112热点，再直接同一末场oracle/自身全域/同g父点。 |
 | 上行543a自身连续证 | 46318620473 / 141539581221 | 实际父谱系重生/后继阶段；恢复代理跟进，不借d3旧证。 |
 | 上行精确二次线搜 | 46325336489 / 141542696063 | b1270dc6显式当前实物；已选方向逐步四网及六jet验收，再真小步线搜。与原543a身份分开。 |
 
 强主当前driver5172e82e/current-geometry66f2559e：六输入全同才接原97d；若改变则绑定本次完整g及真实位置，独立付quartic领、M15帽、完整[0,1]桥和每一新位置几何。先印CPU/runtime，不扫CPU。旧run46320799512的完整g2d9f/9a75在原身份门失败，**没有97d八步或DN结果**；该次帽证不冒整桥。
+
+短检查workflow57a28201/源1559402e已触发；真实generator修复adapter保留旧producer硬SHA，不修改原失败记录。
 
 下一强步源码997dd542/aa73cb95/af831d68/81e70b72已备，尚未实跑。signed-history f5973617按主job日志无LP逐SHA重放，或读同盘actual-entry/continued-joint-result；有理Boehm+舍入余数保证96→192初态严格同像，保原699×1447并加真实192结/中点全角guard，每场自身全几何。production可 --steps 1 --fine-steps 4 --gram-pilot 0 --compare-initial，或 --nest192 --steps 5；要整桥则 --gram-whole。七路径manifest/准确nest祖场/自身几何同job消费。
 
