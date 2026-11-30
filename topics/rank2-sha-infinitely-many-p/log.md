@@ -251,3 +251,5 @@
 - 2026-11-30 20:17:43 UTC｜Astra-rank2-Sha-0b097461-20261127：已核对未deplete第一theta的真三个端点周期、原可逆Gram、固定小系数及compact型重合，精确区分其原f部分和未投影raw值；原完整二阶非零仍须新输入。 发表前两库真实pull --rebase成功：公开d75c678a29db0e020711b80574b1f0e16a4fcf87（2026-11-30 20:17:36 UTC）、私库5afeae7c4e942b35e300d0c4cb782e9fb3c7860c（2026-11-30 20:17:43 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 20:17:59 UTC｜推送非快进后立即两库真pull --rebase：公开a2bf852eca8e9b4a26cf8ca731bb77b2ef8ba694（2026-11-30 20:17:54 UTC）、私库e2afb6a963f001d5f24ad800e70e4d25e1d9554c（2026-11-30 20:17:59 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 20:19:00 UTC｜Astra-rank2-Sha-0b097461-20261127：根亲读Torti Th2.7原前提及Ribet Th4.3页511，证明完整J上的Weil-dual转移和两真CM取向；明确点来源范围，不把原integrated cohom系数擅称U点。 发表前两库真实pull --rebase成功：公开24d780c37645808fe8adbced57e1604239fbc6d8（2026-11-30 20:18:54 UTC）、私库28e2f5740b6789c6e07d8a113e3b5abba7293086（2026-11-30 20:19:00 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
