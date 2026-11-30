@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原模型／全单位3+2曲率零面的K平方厚度与九条线性二次坐标来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-original-square-thickness-and-nine-linear-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-original-square-thickness-and-nine-linear-sources.md)：在整个p0上P0、P1/E1的普通恢复只使用已付c(c+1)(3c−1)，全部odd为同U倍。原N1付KU，原N2=KW+U²RN及P2的完整U²误差配真实I4子式给(U,W)普通覆盖，返K²而不删K。准确K0的全15来源中九余式唯一为Ai+BiU²，整个U²=V扩张保全部根与V0，三十六二行消去保原标签；未来单位证书须有限提升越过K²，当前p0未闭，0数学执行。
+
 - **完整纯原来源／三邻u0分歧的四阶最高jet、同三支撑与整个E8上的两行位置必要式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md)：完整最高式给C0..3=0、C4=−d x2²/z为unit且保C5；真实E*极式的四重零与同一组三邻张成条件，精确给2×2 M(ω)(1,η)=0。未取商保εD及全部低H项，中间Hankel行仅在原误差商恒零；两余行及det=DL0−BL2都有普通原标签。位置差在全K8由三个E8常数与Q有限差商付款，保全部八分量、旧尺度、η0及所有退化头；只得det次数≤2，未证明其非零或排分歧。0数学执行，旧3971尾未触。
 
 - **完整纯原排除／全单位3+2整个方差零面，由原N二阶jet与两条六次必要式返1** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-variance-zero-original-N-second-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-variance-zero-original-N-second-ordinary-exclusion.md)：准确A0上先用真六列子式/E1/E2关闭x0，再由已付两头cover与三odd原式付全部奇坐标零。原P2付条件Z/g；原N2完整保BN(T0,T2)+N(T1)，五项trace/中间式显式给D线性恢复。原PB/PB1及该恢复的全部RD误差产生真正六次Q6/R6，完整纸面模5短除证明固定十二阶Sylvester det非零，伴随返回有理普通1。一般图因此付A，与3979的c合用；条件x/p/v/Z/g/b不外推，全部厚度和rho自由下降保留，0数学执行。
