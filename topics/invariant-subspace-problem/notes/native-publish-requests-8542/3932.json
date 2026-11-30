@@ -1,0 +1,32 @@
+{
+  "number": 3932,
+  "message": "ISP 3932: pay the first mean linear head on the complete u zero common head face",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u0-h0-linear-mean-unit-3932-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u0-h0-linear-mean-unit-3932-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0/3929两零差面/3931 q0已闭。[3932 u0/h0的B0单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md)：原M0/PD/ND普通恢复与两二次常数69696，整h0线性恢b、h/B0真覆盖；不称h0空。C27实返全闭待完整刊、e2同位置/另两零差与4+1 p0续，冻尾保索引。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；[3932一般u0/h0的B0单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md)原PD/ND/M0给常数69696、全条件逆普通消回，整h0线性b=−C0/B0；h/B0覆盖，未称h0空。C27整域成功待完整刊；3929两零差面已闭、余缺图面保；e2原两端位置/完整mean续，冻尾保索引。"
+    ]
+  ],
+  "indexEntry": "- **纯证明／一般u0的h0整图第一mean一次头单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md)：旧β0c0证以β=(h+c)/(4n)普通付本图c，3925付A2；真M0=K0T0+B0L0，B0=−3RcU/(4n²)，cT0−U=d(x+1)(3cx+6d−1)。B0零面全误差恢复d,y，真Fcal=−2048n⁵PD/(9Rc³)、Hcal=2048n⁵(ND−2dPD)/(9Rc³)，两个二次11Q2−29Q1=2(321x+13)、321²Q1−(31779x+2565)(321x+13)=69696。原条件逆/差商全回，故(h,B0)=1；h0完整线性b恢复，未称该图空。ef15e64a/10152B/SHA8c226769，0程序。",
+  "logLines": [
+    "3932 ef15e64a全文已读，代理另对§2–5完整原mean/PD/ND比例及末两有理式独立纯手核；先用旧β0c0 ordinary1在h0付c，再以3925两头付A2，不用未刊C27结论。",
+    "完整M0=K0T0+B0L0，B0缩放U；cT0−U=d(x+1)(3cx+6d−1)，y−1真单位使条件x+1/3x−1可付，所有δd/δy及星号n/R/c误差逐式保原厚度。",
+    "原PD给Fcal，原ND−2dPD给Hcal；恢复后完整比例给99x²+12x+1和261x²+90x+5，两个显示整数组合给69696≠0，所有条件单位以原1误差消回，0数学执行。",
+    "ef15e64a/10152B/SHA8c226769只支付u0/h0的B0，真b+C0/B0=M0/B0，(h,B0)=1；单头不迁一般u0，h0仍需余原式。C27整27次域新FIRST成功已收到，下一完整实返刊3933；4+1 q0/e2/缺图面续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md",
+      "blob": "ef15e64a76269f63f64c1b0ed6d2f6bb5a3cde37",
+      "sha256": "8c22676999f69f6f2f71bd24b5ab02d021722d3c7e56fc140e1e6450a7ddd44e"
+    }
+  ]
+}
