@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **实际返回／h0全十二真来源的普通必要C52覆盖，未闭整面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md)及[实际元数据](notes/2026-11-30-u-h-zero-two-parameter-twelve-source-first-actual-8542-metadata.json)：run46353937249/job141633529229/1，2.019327907s/0/RSS49624；0.9632s全12真实源/同m/DEN先成，1.0664s14真支持桥回。固定ND→Ev在1.8553s得gcd1；1.8679s实际清Dx71/54项/SHA7cda84d7，12普通返回以U3U5正乘，剥已付纯x19保C52/35项/SHA69f552dc。1.9337s FINAL未闭，28节点/4规DAG71790057；无factor/字段/重启，所有未知x零纤维和重数保。
+
 - **纯证明／ξ0剩余缺图精确CRT两条完整一参数原曲线** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-difference-missing-chart-two-entire-curves.md)：3939前已刊3929关闭的ε+ξ0和ε−y0是重叠开图范围；精确缺图v+=0给t=2/D及ρ1=D/2、ρ2=4/D²−D/2，差Fc/D²已付，普通Qρ误差显示并给全厚度CRT。原完整四元权、Gram、十五来源+ξ/J0及同一点七值/17DAG保；每个分量支持只由实际旧单位像与有限差商付款，不冒称全局单位。若两个分量普通闭，以有限幂接旧开图再真实块交换；当前未执行/未称全ξ0空。f840c2ea/12776B/SHA2d9149d6，0程序。
 
 - **纯证明／e2原R=0,∞两端全规范位置代数有限，各QQ长度≤40** — [R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)：真前两位置源P/Q总次≤5/4；∞的C,B及0的C0,B0各有显式非零常数整数组合，排全竖直内容。各固定5×5 Sylvester在合法mod13 η特殊化短除互素只证非零，结合内容付款得全K[s,d]或K[s,D]互素；齐次Koszul长度≤20，完整相位二次域给QQ≤40，含全部幂零/降头。只计未标记规范位置，完整trace两矩+首一Λ²环境在QQ[μ1,μ2]上秩≤80，最终商/开放不误称自由；未计尺度/标记也未排空e2。96cb3b9f/12048B/SHAa1102834，0执行。
