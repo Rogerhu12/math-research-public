@@ -31,6 +31,8 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 [R1431](results/R1431-original-denominator-excludes-simultaneously-zero-half-point-scalars.md)：同一原B_p=Z^p的四半点两标量(c₀,c₁₂)不能同零，独立于三同源c和单位对数非零。真U_j类给H₂内两唯一pth根，固定α=−ζ、β=−ζ²，h(u)+h(v)=O(p)。对每个原ℓ由D4四x轨选择固定R的一个实际位，深度准确2vℓB_p=2p vℓZ；每ℓ只一线，零标签恒等处理，不添μp也不要求完全split。R1400原循环商与RR整小核给每线原质量O(p√logp)，David原项总质量≫p²迫ω(Z)≫p/√logp；Z≥ω!及logZ=O(p)给相反O(p/logp)。故双零剩支全部排，τ_R=0的其它标量/普通Wieferich、一般c及不同指标不删除。下一步消费同Z剩余真标量，不能用相邻B_m无上界的支撑替代。
 
+[R1433](results/R1433-original-denominator-excludes-zero-conjugate-half-scalar.md)已严格加强R1431：同四M_d、原B_p=Z^p、p≡5(6)与(−d/p)=−1下，c12≠0，不要求c0、三同源标量或单位/椭圆p对数非零。反设c12=0得一个真根v^p=β(x(pR)−e1)/(x(pR)−e2)。正(1−v)位深2p·vℓZ，由h(1−v)=O(p)只能落固定有限集，原素指标分母最终避开；2/3/d及p直接单位。D4保持e2并换真实位，每ℓ|Z给负深−2vℓZ。David固定椭圆对数控制全部复位的上下界为polylogp，乘积公式迫logZ=polylogp，与logB_p=p²hhatG+polylogp矛盾。所有c12≠0、不同指标及一般O0保留；不以本四域结论代绝对一致性。
+
 ## O1：原两jet及真实p进位
 
 [R1432](results/R1432-original-finite-Pade-Riccati-and-terminal-Dixon-Lame-system.md)：实际两Lamé解的安全J-jet经移动基点归一，w^(−r)B_r=(−1)^(r(r−1)/2)Π_(i<2r)i! H_r。全部H_r非零给唯一(m,m)Padé分式；原PDE残差分子次数≤p−1且被z^p整除，所以ℒR=−1+2UR²在全谱直线上严格成立。有限Jacobi尾的两近邻式及S_r=DlogH_r/(2r)、b_r=S_(r+1)−S_r均精确；末端a_m=0，Db_(m−1)=b²+4a，不使用第p阶或H_(m+1)。两原点b_(m−j)留数−(q+2j²)/(4j²−1)，a的二阶系数−(q−j)(q+j+1)/(4(2j+1)²)，j=q时a至少q阶零。首极体系仍容d≥2，继续原高阶相容与最高z边界；它不替代e/K4非同零。

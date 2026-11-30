@@ -1,5 +1,8 @@
 # 结论索引
 
+- **原同指标完幂的共轭半点标量非零（已证明）**：[R1433](results/R1433-original-denominator-excludes-zero-conjugate-half-scalar.md)已严格加强R1431：同四M_d、原B_p=Z^p、p≡5(6)与(−d/p)=−1下，c12≠0，不要求c0、三同源标量或单位/椭圆p对数非零。反设c12=0得一个真根v^p=β(x(pR)−e1)/(x(pR)−e2)。正(1−v)位深2p·vℓZ，由h(1−v)=O(p)只能落固定有限集，原素指标分母最终避开；2/3/d及p直接单位。D4保持e2并换真实位，每ℓ|Z给负深−2vℓZ。David固定椭圆对数控制全部复位的上下界为polylogp，乘积公式迫logZ=polylogp，与logB_p=p²hhatG+polylogp矛盾。所有c12≠0、不同指标及一般O0保留；不以本四域结论代绝对一致性。
+
+
 - **原物理 Hodge 单位与 Honda 坐标的精确 KS 联锁（已证明；来源札记）**：[物理Hodge/KS札记](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)由原特征零连接锁Λ²/Λ0²=r0 B′/(B′0 r(B)Δ_H)，全部原点为实际提升。整体Δ的首项给靶不可删的1+(p/2)ψ^(p+1)，source模p²无此项；两端真实J及相位保全。原Ω/cochain/节点继续。
 
 - **原商同源的准确 Honda 靶参数与非射影微分乘子（已证明；来源札记）**：[Honda靶标札记](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)以真标记、统一log分母和完整周期尾给u′=−εψ、norm→Honda导数1，到p^(p−1)精度；不除source参数或target周期，所有零支保。原物理b/微分/Ω及节点运输继续，不把坐标归一误作全部首p修正零。
