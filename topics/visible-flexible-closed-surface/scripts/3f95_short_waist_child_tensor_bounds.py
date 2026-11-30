@@ -44,7 +44,24 @@ class Arc:
                 if not group:continue
                 v=S.rows([box(l,h) for l,h in group]);phys=S.physical(v,I(0),I(0),True,early)
                 speed=(phys[1].square()+phys[4].square()).sqrt()
-                s=speed*S.rows([rat(h-l) for l,h in group]);zl.extend(s.l.ravel());zh.extend(s.h.ravel())
+                step=S.rows([rat(h-l) for l,h in group])
+                mid=S.rows([rat((l+h)/2) for l,h in group])
+                center=S.physical(mid,I(0),I(0),True,early)
+                vm=(center[1].square()+center[4].square()).sqrt()
+                # The composite midpoint error uses the actual third positional derivatives.
+                w=(2-v.square()).sqrt();y=v*w;yv=2*(1-v.square())/w
+                yvv=-4*v/w+2*v*(1-v.square())/S.powi(w,3)
+                yvvv=-4/w-4*v.square()/S.powi(w,3)+2*(1-3*v.square())/S.powi(w,3)+6*v.square()*(1-v.square())/S.powi(w,5)
+                b=box(S.F.lo,S.F.hi)
+                r3=(rat(S.a)+6*b*S.powi(y,5))*yvvv+90*b*S.powi(y,4)*yv*yvv+120*b*S.powi(y,3)*S.powi(yv,3)
+                x=v/rat(S.d)
+                z3=-rat(60*S.c/S.d)*x.square()*(1-x).square() if early else I(0)
+                v2=(phys[2].square()+phys[5].square()+phys[1]*r3+phys[4]*z3)/speed-(phys[1]*phys[2]+phys[4]*phys[5]).square()/S.powi(speed,3)
+                bound=I(np.maximum(np.abs(v2.l),np.abs(v2.h)))*S.powi(step,3)/24
+                m=vm*step+I(-bound.h,bound.h);q=speed*step
+                s=I(np.maximum(q.l,m.l),np.minimum(q.h,m.h))
+                if np.any(s.l>s.h):raise ArithmeticError('incompatible true meridian integrals')
+                zl.extend(s.l.ravel());zh.extend(s.h.ravel())
         # The simple accumulation error is bounded by gamma_n sum |terms|, all summands nonnegative.
         n=len(zl);gamma=rat(Q(2*n,2**52))
         self.lo=np.maximum(0,S.D.down(np.r_[0,np.cumsum(zl)]*(1-gamma.h)))
