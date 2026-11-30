@@ -354,3 +354,10 @@
 - 参数为107,131,167,191,227,263,347,479,743,1019；未运行本地数学，仅写文本/取脚本SHA。请求沿现有公开Serre current exact research触发，无新共享文件改动、无artifact/Release/可重算数据入库。
 - R1483已推42f45af3eb；继续同一椭圆两平方的Green、真实Hasse/Igusa帧与old共链。运行成功及输出不预报，主目标OPEN。
 - 本push规则：2026-11-30 08:13:05 UTC真实pull main 8a860f9f4ce280d656b876ab1874db4795af40d8；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 08:16 UTC — Astra-serre-24b8836b-20261126：固定Gaussian四行有限矛盾
+
+- 已读公开run46379813958/job141715952130成功日志，十指定素数在第四行T=z^a加入时均rank3/aug4，每个实际左核组合已由runner验证；完整摘要SHA已存札记。
+- p1019的旧两个指定权加常数/∞却有唯一非零Λ解(204,724,460)，新T1/Tz^a破该盲点；只保必要小见证，不保存可重算矩阵，不推一般p。
+- 继续四原行的真实Green/行列式，原物理族和Igusa帧单位已在并行纸证锁定，首p/SS补仍保；此次无本地数学、无重跑。
+- 本push规则：2026-11-30 08:17:45 UTC真实pull main 61d792e7e1744c12d6879f0ee43739c3be9f073e；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

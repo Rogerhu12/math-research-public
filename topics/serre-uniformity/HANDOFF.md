@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：8a860f9f4ce280d656b876ab1874db4795af40d8**（2026-11-30 08:13:05 UTC；真实pull后两README差异为空）。最后成功真实pull为 **8a860f9f4ce280d656b876ab1874db4795af40d8，2026-11-30 08:13:05 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：61d792e7e1744c12d6879f0ee43739c3be9f073e**（2026-11-30 08:17:45 UTC；真实pull后两README差异为空）。最后成功真实pull为 **61d792e7e1744c12d6879f0ee43739c3be9f073e，2026-11-30 08:17:45 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01环境丢失，07:05从main重建，原未发布小文本已恢复，06:54旧pull成功但请求尚未写入。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。恢复细节沿log。
 
@@ -42,7 +42,7 @@ R1465原完幂单因子独占及rank≫p、R1466各l的Norm圆≫logp谱，不�
 
 [R1477](results/R1477-original-actual-normalizer-top-pole-and-centre-Hodge-readout.md)完整g/E筛得同一actual-N参考最高p极t_N=(N+3)(H_(N+2)−11/6)，不与κ₀混同。原靶t=ϑ_sWᵐ至所需高精度，真实Hasse–KS保Δ_H及L^(p+3)；first-centre高行Γ_(N+p+1),s给v_N=γ̃_N(H_(N+2)−11/6)−c₀ʳΓ/(N+3)，独立于actual p-lift。低jet以R1198.6/HT22完整换元支付；高Hodge仅一固定共振标量，未选零。u_N、κ₀、whole-MW和I/pI仍待。
 
-R1473原未改β整分部的参考读数为(h)_Nℓ̂₀/a_N·{1+p[κ₀−N+3/4(H_m−H_h)]}，ℓ₀=−4·3^(r/2)binom(r,r/2)；κ₀仍是唯一N0 actual E/N有限residue，中间B槽再减h。实际Ω另含p·c₀⁻ʳ(u_N+9v_N/4)R_old及γ下一位，未套参考递推。
+R1473参考读数为(h)_Nℓ̂₀/a_N·{1+p[κ₀−N+3/4(H_m−H_h)]}，ℓ₀及κ₀的原N0 residue沿R1473，中间B槽再减h。实际Ω另含p·c₀⁻ʳ(u_N+9v_N/4)R_old及γ下一位，未套参考递推。
 
 [R1467](results/R1467-original-actual-normalizer-reference-and-one-p-lattice-extension.md)在原fixed-P_lev真参数A=α、B=β−pD_αβ上，以全部Borel低权除p格及完整N平均构造Ω_ref，UΩ_ref=pΩ_ref modp²；系数1仅对此规定参考。实际Ω先作全node/Weil运输再相减，首p核恰old/top两维，未加权行读u_N+9v_N/4。未改商根β的参考补偿另为+h·old。v_N已由R1477真高中心行支付；u_N、κ₀及整个fixed-P共链仍待，不以亚纯参考冒充实际Hodge整lift。
 
@@ -56,7 +56,7 @@ R1459真实R_src及γ、R1456完整整E_m与PF.21共轭缺陷沿前态；参考�
 
 ## 其它分支与正在推进的输入
 
-[新固定Gaussian行探针](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-method.md)只核R1478原常数、∞及14个真实Fp固定权，三未知ρ/σ/Λ；p107,131,167,191,227,263,347,479,743,1019，等待公开Actions实际结果。非旧full-Cartier窗，不外推一般p；脚本/参数/hash见方法。
+[固定Gaussian探针结果](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-outcome.md)：run46379813958/job141715952130，source4685976ea6；十指定p仅P2/∞/T1/Tzᵃ四行即rank3/aug4。p1019旧两指定行相容(ρ,σ,Λ)=(204,724,460)，新四行给真左核矛盾；完整hash/小见证在札记。只有限证据，续四行一般纸式，不重跑。
 
 O2/O3原Gaussian全good-mask、CM α/isogeny尺度、全低forcing、Euler/Bernoulli零因子及两twist共同纤维沿open；p1019/K₂/K₈/3511/1093保。h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。full47八CM、4513 whole盘、41–47窗DONE不重跑。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq−1、aq≠0。
 
