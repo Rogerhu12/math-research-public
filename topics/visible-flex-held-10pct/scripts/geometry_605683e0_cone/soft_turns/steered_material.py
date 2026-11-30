@@ -53,6 +53,10 @@ def install_direction(a):
 
 def stage(a):
     broad.GROWTH,broad.TRANSITION=a.growth,a.width
+    prior=meta(a.restart)
+    if "complement_core_anchor" in prior:
+        from broad_complement_basis import install as use_material_anchor
+        use_material_anchor(prior["complement_core_anchor"])
     class ActualTurns(PlateauTurns):intermediate_angle=a.angle
     if a.freeze is not None and (meta(a.freeze)["intermediate_cone_angle"]!=a.angle or
         meta(a.freeze)["support_gap_lambda_derivative"]!=a.growth or meta(a.freeze).get("broad_outer_transition",.65)!=a.width):
@@ -95,7 +99,7 @@ def branch(a):
             inc=attempt(lam,angle,growth,width,nominal)
             if inc is None:continue
             prior=inc;m=nominal
-        stride=.05
+        stride=a.initial_step
         while lam<1. and serial<70:
             r=meta(prior)
             initial_dir=json.loads((a.probe/"physical-directions.json").read_text())
@@ -132,6 +136,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("source","out"):p.add_argument("--"+k,required=True,type=Path)
     for k in ("initial","probe","direction","restart","freeze"):p.add_argument("--"+k,type=Path)
+    p.add_argument("--initial-step",type=float,default=.05)
     p.add_argument("--growth",type=float);p.add_argument("--width",type=float)
     p.add_argument("--lam",type=float);p.add_argument("--angle",type=float);p.add_argument("--q",type=float)
     p.add_argument("--modes",type=int);p.add_argument("--tol",type=float,default=4e-6);a=p.parse_args()

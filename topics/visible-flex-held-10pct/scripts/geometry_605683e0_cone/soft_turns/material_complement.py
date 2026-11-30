@@ -46,7 +46,7 @@ def compensate(c,target,eta=.06,target_lambda_derivative=None):
     L=c.halfperiod;U=L-c.halfwidth
     old=c._phase_fields
     breaks=U*np.array([0.,eta,.5-eta,.5,.5+eta,1.-eta,1.])
-    grid=np.unique(np.r_[np.linspace(0,L,97),breaks,U-c.transition,U,L])
+    grid=np.unique(np.r_[np.linspace(0,L,97),breaks,U-c.transition,U,L,getattr(c,"additional_gap_breaks",())])
     gx,gw=np.polynomial.legendre.leggauss(12)
     x=((grid[1:,None]+grid[:-1,None])+(grid[1:,None]-grid[:-1,None])*gx)/2
     q=((grid[1:,None]-grid[:-1,None])*gw/2).ravel()

@@ -62,6 +62,7 @@ def supplement(obj,anchor):
             low,high=prior_bound(raw)
             return low+extra,high
         c._bound_provider=guard
+        c.additional_gap_breaks=[U*(1.-.22)]
         c._integration_grid=np.unique(np.r_[c._integration_grid,U*(1.-.22),2*L-U*(1.-.22)])
         c=compensate(c,broad.target(q,lam),broad.ETA,broad.GROWTH)
         c.local_material_anchor=anchor;c.local_material_coefficients=delta.copy()

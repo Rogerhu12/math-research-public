@@ -26,6 +26,9 @@ def native(source,seed,lam,angle=None,turn_caps=None,core_controls=None):
     res=json.loads((seed/"response.json").read_text())
     shape=(meta.get("support_gap_lambda_derivative",.18),meta.get("broad_outer_transition",.65)) if core_controls is None else core_controls
     broad.GROWTH,broad.TRANSITION=map(float,shape)
+    if "complement_core_anchor" in meta:
+        from broad_complement_basis import install as use_material_anchor
+        use_material_anchor(meta["complement_core_anchor"])
     controls=meta["turn_caps"] if turn_caps is None else turn_caps
     selected=meta["intermediate_cone_angle"] if angle is None else angle
     class PhysicalAngle(PlateauTurns):
