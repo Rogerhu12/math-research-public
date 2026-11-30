@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive d7648ba73a97848bd12cb304b063a74cba75e520 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 263deb67db6f390e15c512a90e348041c52a3fd8 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -61,18 +61,8 @@ jobs:
           python-version: "3.12.14"
       - name: Install the recorded host package versions
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-      - name: Check the finite cooriented amplitude polynomial against the independently constructed degree-six parent
-        run: node "$S/3f95_strong_unequal_packet_cooriented_polynomial.cjs" --fixture
-      - id: coupled_fixture
-        name: Check cooriented amplitude derivatives, both closure moments and the nonzero physical Gram Jacobian
-        run: python -u "$S/3f95_short_cooriented_exact_transverse.py" --fixture
-      - if: ${{ !cancelled() }}
-        name: Read the archived 243d real control and verify its corrected negative-x six jets
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api --allow-escape-sequences "repos/$GITHUB_REPOSITORY/actions/jobs/141967979366/logs" > "$RUNNER_TEMP/243d-original-job.log"
-          python -u "$S/3f95_short_unequal_replay_coupled_243d.py" "$RUNNER_TEMP/243d-original-job.log"
-      - if: ${{ !cancelled() && steps.coupled_fixture.outcome == 'success' }}
-        name: Fit original full 48-phase metric by two-moment cooriented positions and check a third mesh
-        run: python -u "$S/3f95_short_cooriented_exact_transverse.py" --steps 2
+      - id: derivatives
+        name: Check the six cooriented jets and the two nonzero physical directions with a fixed grip orientation
+        run: python -u "$S/3f95_short_cooriented_protected_turn.py" --fixture
+      - name: Preserve and independently remeasure the transverse curvature on the complete 13-phase elliptic probe
+        run: python -u "$S/3f95_short_cooriented_protected_turn.py" --steps 3
