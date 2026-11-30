@@ -563,3 +563,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [两个平行帽圈的精确材料半转幅度](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)给等半径r、水平/竖直中心距a,b的精确O(3) minimax L=(√((a+2r)²+b²)−√((a−2r)²+b²))/2；两点弦差下界由共同过中点半转严格取到。取中心(±r,0,±2r/√15)，若全初壳在|x|≤2.1r,|y|≤1.1r,|z|≤.6r，则D≤r√598/5、δmat/D≥30/√8970>.3，两个平领圈的全部跨圈±法球也有严格余量。这是同g连接的明确帽位姿目标，未构造环带/完整reach，未标像仍须独立δE论证；真实位置误差和整曲面盒覆盖不可省。
 
 - [两圈精确材料幅度](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修正当前800b箱条件不可用，新增不假设中心对称的实际腰帽弦及完整位置导。
+
+- [B11静止真初g的二次空间启动](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)：完整Gauge/二阶Gram/曲率与法球时间多项式、新有限η材料位移上界及多段接续条件；三件源直接作公共新科学计算。
