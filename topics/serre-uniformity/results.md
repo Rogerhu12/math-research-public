@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1564 原坏p完整Cartier与小于p的真实非零惰性补项（已证明）**：[R1564](results/R1564-original-bad-p-Cartier-and-nonzero-inert-Hecke-prime-below-p.md)全D块真U_p=d^(p−1)𝓑(D)η⁸s，分次保Ha_mod；𝓑为原P加权Beta/全XP矩，含B1。属一dJ预算先给ℓ≤3p+2；全ℓ<p为零等价唯一显式Jacobi–Padé线，但该线f14/f2=50而实际split T7要求20，差30单位，故真有inert良ℓ<p使cℓ≠0。原P2/两S比例仍未排。
+
 - **R1563 原普通分子的整old槽及固定P首p补偿（已证明）**：[R1563](results/R1563-original-integral-old-normal-reader-and-fixed-P-first-p-contraction.md)同一W/p²节点normal form保(e,e)进位，权−2仅ν₀读q^{Nd}w²；显式G_s(F)含literal pH₀、τ̂原根、真实F的p位及[t^{N+1}]修正。f₂旧槽0、同参考整数递推锁实际u_N，代回未改β的u_N+9v_N/4保+ h与全Γ。无支撑fixed-P本身读中层ℓ=(m−1)/2，CM/两接口/原I/pI全保，总和未付。
 
 - **R1562 原正Miller列的实际CM伴随权及非零惰性Hecke补项（已证明）**：[R1562](results/R1562-original-CM-companion-weight-and-nonzero-inert-Hecke-carry.md)同一真θ良ℓ/全部物理子群与g=−2H给weight p+3的F*=η^{2(p+3)}b²rem_XP(gw^p/B)，SS非零。全满六两角色和12尖锁split Tℓ=Aℓ(g3)，inert Tℓ=cℓ Ha_mod η⁸s且任意两inert复合0；真权零函数非p倍极阶证至少一个cℓ≠0。P3仅令F_M=χF*，原P2/两S指定比例仍待排。

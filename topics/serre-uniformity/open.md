@@ -56,6 +56,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1564](results/R1564-original-bad-p-Cartier-and-nonzero-inert-Hecke-prime-below-p.md)全D块真U_p=d^(p−1)𝓑(D)η⁸s，分次保Ha_mod；𝓑为原P加权Beta/全XP矩，含B1。属一dJ预算先给ℓ≤3p+2；全ℓ<p为零等价唯一显式Jacobi–Padé线，但该线f14/f2=50而实际split T7要求20，差30单位，故真有inert良ℓ<p使cℓ≠0。原P2/两S比例仍未排。
+
 [R1562](results/R1562-original-CM-companion-weight-and-nonzero-inert-Hecke-carry.md)同一真θ良ℓ/全部物理子群与g=−2H给weight p+3的F*=η^{2(p+3)}b²rem_XP(gw^p/B)，SS非零。全满六两角色和12尖锁split Tℓ=Aℓ(g3)，inert Tℓ=cℓ Ha_mod η⁸s且任意两inert复合0；真权零函数非p倍极阶证至少一个cℓ≠0。P3仅令F_M=χF*，原P2/两S指定比例仍待排。
 
 [R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真flex Tate形给v^(3N)(h+1)(h−2)P(B)=−g^nD_n，属4盖上σh=h/v与Véluμ=d₀/z*²保全附加CM点。原权p+1好T3=Tr(v^−aF(Bσ))，全函数域与S交换；其一次权转置为无乘子U3。Klein商Λ3 Cartier固定，原S₂/S₃全迹含SS/B1及z0高极、z∞零输入，不推非零。

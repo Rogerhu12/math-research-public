@@ -288,3 +288,11 @@
 - 代回未改β的原u_N+9v_N/4，+h不重复，R1477高Γ/共振保；CM/两接口/全源和原Msat/I/pI输入不删。
 - root回读R1467/R1473/R1477/R1546并独核全部尺度及整除次序；H归档，全文纸证，总配对和原末类仍OPEN。
 - 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 17:09:49 UTC读c46dbfc6f8097fa926c2deb9ecafba9cbb60934b，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1564 坏p全Cartier与ℓ<p的真实非零补项
+
+- Fermat三尖Cartier及两角色给完整坏p行，绝对p根/系数Frob/Ha_mod权全保；原Beta矩以全部XP节点含B1读取。
+- 属一dJ零极预算给有限ℓ≤3p+2；原所有inert良ℓ<p为零与唯一Jacobi–Padé线严格双向。
+- 该规范线f14/f2=50，实际分裂T7母CM本征值20，差30对全p>37单位；故原某inert良ℓ<p的cℓ非零，非有限探针。
+- root独核所有尺度、次数、Padé满性和Q⁴纸展开；H归档，原P2/P3与两指定S比例仍OPEN。
+- 规则：最后真实pull a12f673a1dbbe03fa5ded9dc548442f6e1064884 /16:36:38 UTC（公开rules-sync run46429182677/job142007019943）；2026-11-30 17:14:28 UTC读c7cf51b73d8b247708b1dacbddc24663ec431dce，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
