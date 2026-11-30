@@ -7,7 +7,7 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-out={"schema":"completed-fixed-guide-arrays-whole-current-reference-audit-v1","scope":"Read-only classification. No scientific file is changed, retired, reconstructed or deleted."}
+out={"schema":"completed-surface-and-guide-tables-whole-current-reference-audit-v1","scope":"Read-only classification. No scientific file is changed, retired, reconstructed or deleted."}
 q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/141540908505/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 if q.returncode==0:
     out["publication58_original_log"]={"bytes":len(q.stdout),"sha256":p.sha(q.stdout)}
@@ -16,7 +16,11 @@ else: out["publication58_original_log"]={"returncode":q.returncode,"diagnostic":
 inp={"path":"control-only/r771-r774-uncorrected-chart-array-and-r766-derived-output-identities.json","bytes":12140,"git_blob_sha":"11df4341ac24c564b7532e10ec30c66932015a17","sha256":"5cdd0f241494e2988e74a445f5d8842aab0a77138c168f25932ea257ed4ecdc6"}
 manifest=json.loads(p.source(inp))
 targets=[r for g in manifest["groups"][:2] for r in g["paths"]]
-if len(targets)!=12 or sum(r[1] for r in targets)!=496050: raise ValueError("complete twelve original group")
+extra_desc={"path":"control-only/r766-twelve-post-fit-finite-surface-table-candidates.json","bytes":6081,"git_blob_sha":"d3ee52a22b6d84e9614a20e57a09c1a6efbe89aa","sha256":"71bed935bddd75e5a3d1be4d314aa821fec3e612c12c8cdd07edef5e738f6ded"}
+extra=json.loads(p.source(extra_desc))
+targets.extend([r[0],r[1],r[3],r[4],"R766",str(i),[]] for i,r in enumerate(extra["rows"]))
+out["additional_original_classification"]=extra_desc
+if len(targets)!=24 or sum(r[1] for r in targets)!=1077279: raise ValueError("complete twenty-four original group")
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
