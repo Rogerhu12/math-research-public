@@ -1,4 +1,4 @@
-name: Held10 closed Cartesian representative meshes under five megabytes
+name: Held10 real coupled threefold disk, Cartesian physical jets and continuous metric
 on:
   push:
     branches: [main]
@@ -8,31 +8,19 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-closed-mesh
+  group: held10-605683e0-q20-threefold-joint-disk
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 58e9a165e597df7cef928ff93292fc18c090d1f5
+  RULES_READ: 162616b5a9519e1e620ac1b9a639b0b1bd2013f5
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
 
 jobs:
-  cartesian-disk:
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - variant: q120
-            joint: '15370794055'
-            tensor: '15372314318'
-            basis: '15375255230'
-          - variant: q145
-            joint: '15370719165'
-            tensor: '15374012368'
-            basis: '15373849428'
+  joint-disk:
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -55,37 +43,24 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ matrix.joint }}
-          run-id: 46404846129
+          artifact-ids: '15375295329'
+          run-id: 46410833304
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/joint
+          path: ${{ runner.temp }}/disk-event
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ matrix.tensor }}
-          run-id: 46408890898
+          artifact-ids: '15373699727'
+          run-id: 46410833304
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/tensor
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: ${{ matrix.basis }}
-          run-id: 46410973518
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/basis
-      - name: Sample the certified regular disk, its exact common rim and the complete lifted shoulder
+          path: ${{ runner.temp }}/joint-event
+      - name: Enclose the full regular scalar polynomial and reconstruct its Cartesian disk
         run: |
-          python - <<'PY'
-          import os,sys,subprocess
-          from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR'])
-          tensor,=(t/'tensor').rglob('tensor.npz');basis,=(t/'basis').rglob('cartesian-cap-basis.npz')
-          subprocess.run([sys.executable,d/'regular_closed_mesh.py','--tensor',tensor,'--capstate',t/'joint/cap-field.npz','--basis',basis,'--case','${{ matrix.variant }}','--out',t/'mesh'],check=True)
-          PY
+          python "$DIR/threefold_joint_cartesian.py" --disk "$RUNNER_TEMP/disk-event" --joint "$RUNNER_TEMP/joint-event" --out "$RUNNER_TEMP/threefold-disk"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-closed-static-mesh-${{ matrix.variant }}-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/mesh
+          name: held10-genuine-threefold-joint-disk-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/threefold-disk
           retention-days: 7
