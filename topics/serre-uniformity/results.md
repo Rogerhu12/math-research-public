@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原第四整格的全Joukowski求和与同一Lamé短段两臂（已证明精确读数）**：[R1537](results/R1537-original-fourth-grid-Joukowski-sum-and-complete-Lame-adjacent-arms.md)真实全Φ经Joukowski/Kummer与有限Saalschütz后，只读同一last-safe C的0…N段；第四值准确为(4)/(7)的全两尾。D有k个结构零和N+1个指定负臂值，R=n!D/(t+k)_k满足单位有源一阶式(6)，二阶式(8)保真r=k边界。e0下R1单位不代完整外和非零，正块商项仍保。
+
 - **实际第四强迫的整数格全伴随及两个原正块测试（已证明同一读数）**：[R1535](results/R1535-original-complete-Pearson-forcing-and-two-positive-Cartier-inputs.md)同一G、H的全强迫降到N个整数平方；原端t0与末z_k保留，e0 iff整格总和零，第四值恰为(8)的全G_mΦ伴随读数。两真T_i的有限I_i给P2转置，完整B⁻ᵖ不得全局换1；正块中两个V_i由真实低两槽证独立，P3关系(10)仍含两个商L_i，未据独立性排共零。
 
 - **原物理有界Igusa框、全部节点深比较及首p三负槽（已证明整身份）**：[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)原finite-flat有界Cartier代表在同一物理strict框给精确全节点式(12)，κcyc≡(p−1)! modp²。下降Γ₀整x=0及完整低于p²递推付U_d∈xᵖ，raw误差阶p(p−1)²；原全部Sℓ≠ℓ节点的Kummer单位差即使除p也超窗口。指定pointed差H_Q不删；同字面H的PS微分缺陷与三个负槽(27–31)全保，未求原Ω/T₁/u_N及whole I/pI。
