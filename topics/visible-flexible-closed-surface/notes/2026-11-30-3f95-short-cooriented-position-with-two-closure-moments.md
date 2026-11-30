@@ -42,3 +42,16 @@ $$
 Thus the reduced function is strictly concave on any branch with $|\psi|<\pi/4$ and nonzero $q$ in positive measure. A useful choice takes the horizontal scale direction to be $h v_0$, with the unperturbed angle $a\theta v_0$. For $d\mu=Lh\cos(a\theta v_0)\,dy/M$, $M=\int Lh\cos(a\theta v_0)$, the reduced first derivative at the unperturbed angle is $-aM\,\mathrm{Cov}_\mu(v_0,\tan(a\theta v_0))$. Its absolute value is at least $a^2\theta M\,\mathrm{Var}_\mu(v_0)$, by applying monotonicity to two independent copies of $v_0$.
 
 The next physical construction retains the original fixed grip angle. It keeps the true cooriented profile throughout its own central band, and scales the outer wings. A 99-point amplitude/phase diagnostic of those directions before optimization gave a vertical root of absolute value below $3.11\cdot10^{-17}$, a normalized horizontal residual below $7.00\cdot10^{-18}$ and a magnitude of the reduced derivative above $.000381$. The endpoint estimate now uses the genuine shell point $(0,.70960,-2h)$ and the directed diameter bound $D\le1.105771121681388554$ from `4d7727f2cc7f3b4df42187e01c5de0a85e9f7bd2`. Each new position must still have its own true endpoint poses, remain in the original shell projection, and stay above the bottom supporting plane.
+
+## Measured refinements with the held band retained
+
+Run [46462726598](https://github.com/Rogerhu12/math-research-public/actions/runs/46462726598), job 142003025963, used `390c54d51e6cea5e2d91e94a1f9b6e90f683ca3f`. The nonzero physical Jacobian fixture reproduced its two columns to $1.12\cdot10^{-13}$ and $5.67\cdot10^{-14}$, and its own transverse discrepancy was below $5.0\cdot10^{-16}$. The original and final grip tangents were exactly $.0406$ and $-.0406$ numerically. The true starting positions of their centers in the hull frame were $(0,.00485158818131,-.00022047861699)$ and $(0,.00484803012008,.00000393711816)$. With the farther bottom point the measured initial support estimate was $.0561875916$.
+
+| Raw physical control SHA-256 | Step | First peak | Second peak | Least signed transverse curvature on the original 13-phase probe |
+| --- | ---: | ---: | ---: | ---: |
+| Zero | 0 | $6.053218\cdot10^{-6}$ | $6.023851\cdot10^{-6}$ | .00541063 |
+| `fa669ad1ccc4a63bab9bc4f8de239e70d131742545cb86145f8de20471306d52` | 1 | $5.343202\cdot10^{-6}$ | $5.346567\cdot10^{-6}$ | .00525665 |
+| `0c024d189625d37d4e327ac5a625dcd4bef1f0660fe9ead084b5681d515e0aab` | .5 | $4.907889\cdot10^{-6}$ | $4.959578\cdot10^{-6}$ | .00527915 |
+| `a946f2d5fd25dce537fdfb7578b91630df12a8b380fadc616451176d33f80939` | .5 | $4.667963\cdot10^{-6}$ | $4.710728\cdot10^{-6}$ | .00526593 |
+
+Every one of the 12,636 positive-curvature sample comparisons retained its prescribed orientation at each of the listed states. On the independent $39\times67\times14$ comparison the metric peak decreased from $6.05967471\cdot10^{-6}$ to $4.94869891\cdot10^{-6}$. Its maximum curvature rose from $8.937111$ to $11.255756$, above the required curvature budget, despite the two selection meshes reporting $8.935160$ and $8.932713$. That independent observation excludes treating a946 as a reach-certified refinement. Its actual raw coefficient bytes can be recovered from the independent observation row and SHA above. The mathematical curvature and rank of the original 34a2 position are separate.
