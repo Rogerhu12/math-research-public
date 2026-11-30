@@ -1,5 +1,8 @@
 # 结论索引
 
+- **原 Tate 参数及固定混合单位包在全部分母位同时分裂（已证明）**：[R1436](results/R1436-original-Tate-parameter-and-splitting-of-the-fixed-mixed-unit-packet.md)在同四M_d、B_p=Z^p的全部原ℓ|Z上，用F[p]≅A_d[p]的prime-to-p局部像使真实Tate序列split；q_T与j都在Qℓ为pth，≤2扩域由Norm下传。共同W盘的精确常数j t^6≡−1728/(2π)^6=1给t当地pth。于是同位c0U0=c12U1=c12U2=−3[3]、cλ*=cμ*=−4[2]；小域Norm注入保。结合R1435和a≠0，固定混合g0,g1,g2在每个原ℓ的全部L位均pth，真rank2 Kummer扩张L(ζp,g_j^(1/p))/Lζp次数p²且全部Z素位split。c0=0额外3∈Qℓ^p及U1/U2全位pth。所用新固定Std⊗κ包与旧变化full-p权积/纯Std包不同；未给违反分裂的原素因子，余标量和一般r仍待。
+
+
 - **实际对偶挠点与有界 Cartier 特征的首 p 整代表（已证明；来源札记）**：[原Honda对偶点与有限character札记](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)付整个norm→Honda同构在缩放半径上的Jrad=Id modp²，证明由raw整权及带单位线性项的唯一方程，非analytic log单射。actual R=φP的Γ=Nβ(α)，其收敛挠点log迫βΓ=ĉ0 modp^(p−1)。χ_Q的唯一degree<p整代表由显式Gauss和给，c1/varpi^(p+1)=γ1∈W×，物理导数=(γ1/ĉ0)varpiβ/Λ_t(−εψ)；必须包含KS首p项、真实常数和jets。ordinary φ=V、dual F与R1200相同，但一般Hodge lift仍差−ρ^(p−1)H(0)。仅在原raw整、相同权1且只依Q三个条件下，首p差压为常数·p varpiβ；这些条件未授予全部Ω。继续原刚化Poincaré/Čech off-kernel frame单位及两节点，不能由finite character唯一性删掉。
 
 

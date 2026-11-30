@@ -469,3 +469,12 @@
 - root亲读R1200 blob5d32ad547c08c908a20533e18194663eb751a73e §1–3，φ=V、dual F与1200.2/.15一致；旧CM节点更正仍保。增加raw满framing可换Weil支的说明，ĉ0/γ1只在选定支读，未当满作用不变常数。
 - lift差−ρ^(p−1)H0明确留在账；仅raw整、weight1、Q-only三条件同时成立时Borel首degree p压常数p varpiβ，未给全部Ω这些假设。R1435已推80f4f0437316752710f7a29ba29cd61a6c60d4f8；H完整前态归档，下一步真实Poincaré/Čech及node/低digits。
 - 本push规则：2026-11-30 00:30:21 UTC预写读取main ca8362044977b55c79de620860402fc1a7b927c0；本次依次比较22提交/62文件均无本课题及两README变化。11-30 00:02:00 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1436 原 Tate 首单位与固定混合包全位分裂
+
+- root全文独核da0f0f86f9c332bb125896991fa323d8ad3d9e89。原G_M有限像prime-to-p使完整Tate扩张split；末坐标1的不动提升代表ζ^j q_T^(1/p)与q_T^Z之交逐项核，Norm≤2下传，不仅用判别式p倍赋值。
+- 同实际t、同j(F)=−1728X(pP)^3的首常数恰−1728/(2π)^6=1，主单位Hensel及p∤6给tpth。原U/λ首常数、c0额外3、所有小域Norm均核；把p不整除B_p的引文明确改用已付R1433 §2。
+- MJ1与a非零消全部三混合单位，Galois轮换/倒数使所选位提升为每一个L位。固定秩二格/饱和指数与Norm[Lζp:L]保Kummer次数p²，不把密度或约束数量充作原支集排空。
+- Honda对偶札记已推79f8c1314d429c9b7ea93153368c8bdbd7ac4e20；00:32:15 CLI额外复试仍无环境。H/open前态逐字归档，原公式保；继续非零纯标量、原Poincaré实际frame、原两系数，O0–O6 OPEN。
+- 本push规则：2026-11-30 00:42:44 UTC预写读取main dd31213a475d38eab3ee7086b1e88aa4d68a41dc；本次依次比较74提交/119文件均无本课题及两README变化。11-30 00:32:15 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

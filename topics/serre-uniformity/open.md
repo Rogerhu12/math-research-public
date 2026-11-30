@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-mixed-six-fibre.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-30-before-Tate-mixed-splitting.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -35,7 +35,9 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 [R1434](results/R1434-varying-index-half-scalar-and-smallest-prime-factor.md)对gcd(r,6)=1的B_r=Z^p付：c12(r,p)=0⇒r≫p√log(2P⁻r)；r≤p²更r²≫p²log(2P⁻Z)，素指标r≫p√log(2p)。两个纤维全无正位则比真全单位，固定相位/Baker+David迫p≤polylogr。p位深度扣一与全坏位实付，无需p惰或p∤B_r；没有r上界。
 
-[R1435](results/R1435-original-mixed-six-isogeny-units-and-same-prime-coupling.md)给同W=−Q−πR、S=φhatW的真实混合单位f=(V+2X′)/(X′+3)：精确(1−f)^6=16 f³μ²/λ，三移积为−1及−4；二处1−f深2/3、三处f≡2。固定L=S₃×C₂的唯一Std⊗κ反射线给[a]，单根正/负质量排a=0。每个原ℓ|Z在同L位有a[g2]=0、c[λ*]=c[μ*]、3a[g0]−c[λ*]=4[2]。只再升二次H₂H₃/L、同翻r1,r2使pW→O而保该L位，得到全部j的3c_j[U_j]−4c[λ*]=16[2]−9[3]；原局参的值和首单位同时消，Norm保两小域Kummer注入。a≠1给同实际三次式t³−st²+(s−6)t+1（s=3−2πk）的有限对数条件，保逆Frob及ℓ(4)；a=1只迫椭圆二位零。继续用这些同Z/同位的真实耦合，不能从密度、方程数或新单位独立推出排空。
+[R1435](results/R1435-original-mixed-six-isogeny-units-and-same-prime-coupling.md)付共同六同源f、精确16函数桥、全坏位、唯一非零混合a和同位两纯标量2^16/3^9联锁；完整MJ1–9沿本轮前态。c0/c12/三同源c保持独立，a1只迫椭圆二位零；同三根有限对数保逆Frob与ℓ4。
+
+[R1436](results/R1436-original-Tate-parameter-and-splitting-of-the-fixed-mixed-unit-packet.md)在同四M_d、B_p=Z^p的全部原ℓ|Z上，用F[p]≅A_d[p]的prime-to-p局部像使真实Tate序列split；q_T与j都在Qℓ为pth，≤2扩域由Norm下传。共同W盘的精确常数j t^6≡−1728/(2π)^6=1给t当地pth。于是同位c0U0=c12U1=c12U2=−3[3]、cλ*=cμ*=−4[2]；小域Norm注入保。结合R1435和a≠0，固定混合g0,g1,g2在每个原ℓ的全部L位均pth，真rank2 Kummer扩张L(ζp,g_j^(1/p))/Lζp次数p²且全部Z素位split。c0=0额外3∈Qℓ^p及U1/U2全位pth。所用新固定Std⊗κ包与旧变化full-p权积/纯Std包不同；未给违反分裂的原素因子，余标量和一般r仍待。
 
 ## O1：原两jet及真实p进位
 
