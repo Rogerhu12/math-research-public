@@ -561,3 +561,10 @@
 - 真strict同源的c_p保字面Hasse槽，ρc_p−1=yG给每个SS的单极及实际整前像，CM ram3和B反射使额外极消去，K_p/P次数界由node/cusp付。
 - 全q索引的Δ商与Eisenstein首p项逐项相消，得到同Hodge格整差和真实尖值；未以其替κ₀或删T₁/wholeΩ/整格。真小时pull已推0f3b71fac3、R1505已推86b85b82ce；续相反分量/Honda及原Dixon强迫，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:00:17 UTC按根规8仅GitHub可用的小文本fallback读main b8948ca3319e7c0d6e8bef4a13074efaf33efbe0，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:06:42 UTC — Astra-serre-24b8836b-20261126：R1507 同有向盖的原第四读取
+
+- 原L₄两完整项在属7共同cover变为同一三挠Dixon平移差的一阶式；高共振项完整保留，φ/真实point均未替换。
+- η±在0/∞及所有分歧点的负Cartier槽逐个消掉，μ₃²×μ₂各一维角色精确给同E_A的固定比例；不得计作两个独立障碍。
+- 实际属1商与[2]四点迹把全部有限极合并，首端仍保六个真极/g截尾；原R1372单矩已有不重记，顶偶j单位不代指定配对非零。H完整前态归档后重写当前入口，R1506已推ad76ff449b；续原全正块，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:06:52 UTC按根规8仅GitHub可用的小文本fallback读main b5ae5bca5d447c9fd37184535296b01ae33a7e01，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原第四源的Dixon差、Hodge角色与倍二迹（已证明）**：[R1507](results/R1507-original-fourth-source-Dixon-difference-Hodge-characters-and-doubling-trace.md)原L₄两完整项在同有向属7盖上恰为原Ψ(H+Q)−Ψ(H)的仿射式；两个η所有负Cartier槽逐点消，两个一维全纯角色的系数严格E_A和−2E_A/ρ，非两独立障碍。同一属1商及actual[2]迹给(x+2x₂)A(16(x−x₂)³/27)的全读取；首端保六个真极和g截尾，top偶j单位不代原配对非零，旧R1372单矩不重记。
+
 - **实际Tate商的物理Hodge首p、node与Eisenstein整差（已证明）**：[R1506](results/R1506-original-actual-quotient-Tate-period-and-physical-Hodge-first-p-row.md)同一Tate物理residue锁实际λ/p，六次frame/定向ε/进位全保；ℓphys由R1484余项和R1498实际ν严格给出。整同源p槽付ρc_p−1=yG及ℓ=Ḡ/x，全部SS至多单极，压成K_p/P、degK≤N。真实Eisenstein整差给ℓ=q_p(−432)/12+(H_literal−E_{p−1})/(p h)，全p索引抵消，尖值不冒κ₀；未知T₁/wholeΩ/整I/pI均保。
 
 - **原twist的固定有理Coleman单位与整塔范数（已证明）**：[R1505](results/R1505-original-fixed-rational-Coleman-units-on-the-two-twisted-curves.md)固定𝔡挠点的h≤27多项式D_T=E+r_iZO₁给原E_i/K₀上的真实有理F̃_i，首导u_i/θ。其每个非零p^n挠值在全部有限位均为全局单位；支撑及O归一严格付坏2/3/d，不靠modp范数。第一逆标签投影恰原W/2；奇深槽全由Newton有限递推和不变时间读取。精确[-p]分布及原始点完整局部轨给整塔域Norm，不把范数相容代原ℓ|Z的非分裂。
