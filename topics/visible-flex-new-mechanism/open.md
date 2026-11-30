@@ -36,6 +36,8 @@
 
 [高瓣全光滑宏观正结论](results/R938-a-certified-smooth-held-displacement-on-the-half-disk-world.md)已经公开有向核严格证明δhold>6/5>.3D，且同一完整种子C²闭嵌入、D<4、有固定H；0未解。其早标u=.16强制大Gram缺陷，reach也未证明，不能据此关闭同g任务。[两段真实单位切矩与中间高圈](results/R938-two-unit-speed-meridional-bridges-through-a-middle-angular-lobe.md)的[57实参真实三步](notes/2026-11-30-r938-three-closed-endpoint-moment-steps-on-the-middle-lobe.md)细径/混/角为.0390314/1.94266/3.89762，η4.62611、κτ5.21133、宏动比.261164，0全门。[同g全圈数据与空白球](results/R938-registered-middle-data-and-the-empty-witness-ball.md)已接其真实末态的69列，展宽冠顶并分别改变左右弯平面，以同一正角钟和投影/Frenet切向修圈F/G及真实两端矩。每次真实全网同时读三Gram、曲率、双序法球及同一宏观见证的内/外目标中心，不把圈上局部条件或有限目标直径授全壳结论。
 
+[完整嵌入、精确径Gram和严格宏动](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)已证同一全盘族的E=1、真开领/H、D<4和δhold>6/5。自由平翼仅材料扭转补足经线长度，不改变形状；F/G及reach≥.1D仍须解决。旧母长核未启动。
+
 ### 其他已启动与保留输入
 
 R933/R934旧零参考硬缝已排，不继续其精确不可能目标。R933两正面积原函数、R934能量/DN工具可用于明确新g；不把拟合正密度当真实面积。R931原46326124132已自然结束、0接受、全J未成；保留原462态和明确范围，原已付量不作其他分支前置。R929276、R906185及R930146/R932150的有限实际状态按log接续，不重做登记结论，不虚构已结束计划的下一项。所有新输入均固定后再计算其同g收敛。
