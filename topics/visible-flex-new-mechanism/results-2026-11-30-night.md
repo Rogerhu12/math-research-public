@@ -9,3 +9,6 @@
   同稿公式(4)另覆盖任意已知材料球图和非共形目标tensor，以真实div/trace差替代未求的共形规。
 
 - [B完整材料球登记在真实帽反解修复后的返回](notes/2026-11-30-r940b11-complete-whole-sphere-registration-after-the-physical-meridian-inverse-repair.md)：两真支0+0、176独网与真实费用；五源直接全闭位置/材料Jac。
+
+- [R935圆弧真10与独立横向失败](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)：实际5+5、冻结f2ee、费用和全缺口。
+- [倾斜中段/正末圈与固定度量的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)：真实三维转柄/截面二迹与闭球力的明确专门化，8件直接接真10。

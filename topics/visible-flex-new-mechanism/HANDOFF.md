@@ -24,13 +24,13 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 同800ba02b…e89bb全部H23–H33源/费/真q/排除沿open/结果索引。H30低65独η.26568/κτ1.43146，另高4独η.87299/κτ1.60688/材料比.29379，球均坏；H33各0保这两真态。H31从57真加9至66独η.42247/κτ1.07980，H32真57零增。不能混支/重做，有限平均Gram非合格实体。
 
-## R935新静环：同g真实47态与独立中轴新种
+## R935新静环：真实10态同f2ee的斜直线/全局力续算
 
-原静环14共设计+11同g步的缺失独读已补，g SHA2192937abe8a5decdee767f109ad73aae6b213261fc774903b391692544d609e。[同材再22/131至47](results/R935-restoring-an-independent-annulus-measurement-and-changing-the-whole-field-on-its-fixed-metric.md)，run46528908028/官档15432040264，640新/237711300778ns；独η.98093326/κτ155.49294/球−.26546455/材料比.29193124。同一对实弦.46072→1.05059，必要短腿.87783，浮点冲突非连续证。原25独η1.09242/κτ646.955，恢复3/2419074081ns；原账474/126367400328ns后未知费明记，接缝<3e−16。
+此前两个独立材料2192937a的真47（独η.98093/κτ155.49）及2b9680a的真44（独η.77212/κτ6.2572），真实q/费/跨时弦失败沿前册索引及各note，未合步/未成全体。原偏心硬球/大角滑标η>.998/裸竖带reach<.12均已限定证明，不重扫。
 
-共享弦/径向中心界及凸方向沿索引；原偏心.45/.85侵硬片及厚壳大滑标η>.998已证，不重扫坏种。
+[真圆弧10态](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310：5共同设计后5同g，冻SHAf2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883，有限材料比.47201/Dsample5.30917；同对.03113→1.66857、应短≥1.06183。初比较4/3208065154ns、主175/167582158486ns；空间把手只点格正而独圈失败，未混进母优化。
 
-[中轴直立种](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)的连续宏界仅属原种。[实际24共设计+20同g至44](results/R935-the-upright-annulus-on-its-frozen-metric-and-a-long-shared-chord-violation.md)，新g SHA2b9680a6891c6480fb38e79d2fed9c4d8d9ad25222c6f0d32acec857947d41cf，run46529156942/官档15430703758，551/202897388051ns。独η.77212055/κτ6.25722/球−.26545652；有限材料比.331742，但真硬下/保守全D仅.06443。实弦.51240→1.62626、必要短腿1.03067；0全门。[真正低κ整径/三维把手](results/R935-rounded-meridians-and-a-radial-budget-for-a-tilted-disk.md)另a=.832/b2/ρ=.505/h1.60，完整裸种D<5.02/材料>1.51/δE>0且逐径κ≤1/.505；共同竖带真法球却迫reach<.12（需≥.4），不冒全reach。七源保该五角/49径标签，三维双转柄放开中段，径长预算共选新g后真实全XYZ；裸种负结论不冻新g/修形。
+[斜中段及固定g的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)8件接真实10/同f2ee：两真实水平斜率、正整末圈钟/两转弧、原q与独峰局部XYZ同算；三Gram/两序球/两O3/双腿+D仍实读。固定tensor的迹及真切向力用原一阶g/同位二迹，仿射空间线的全四次目标实选。随后弧长钟仍对固定G读L/(2π√G)，不换材料；全g/reach未成。
 
 ## R940B：同固定B11初g的两个独立真路径
 

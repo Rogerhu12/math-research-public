@@ -184,7 +184,8 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 [整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，同强弯剪切续103；平移123再145接协变二迹；独立螺旋保K/面积但剪切待全XYZ解，各g独立。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
 
-新静环同g2192937a…真25+22至47，独η.98093/κτ155.49及两时弦冲突，详实返。独立中轴种真24+20至44，另g2b9680a，独η.77212/κτ6.2572，原种宏界不传末态。厚圆壳大滑标η>.998；另真圆弧径有κ界而竖带reach<.12，三维把手/全XYZ接着实解，不重扫旧0。
+新静环独立2192937a真47、2b9680a真44均未成，见实返。新圆弧f2ee真10独η114.95/κτ180.92，接真实斜中段/全XYZ与round迹力，不重造父q；弧长钟仍读真L对固定G，三材料独立。裸竖带reach<.12、大角滑标η>.998旧类不重扫。
+
 
 ## 6. 其他保留的正向子问题与排除范围
 

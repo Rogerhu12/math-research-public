@@ -69,9 +69,10 @@ class MeridianField:
 
 
 class NumericMeridians:
-    def __init__(self,body):
+    def __init__(self,body,*,restored=None):
         self.body=body
-        if body['route']=='bearing':self.exact=MeridianField(body)
+        if restored is not None:self.exact=restored
+        elif body['route']=='bearing':self.exact=MeridianField(body)
         else:
             from r935_two_positive_spatial_turn_handles_between_the_actual_material_endpoint_frames import SpatialTurns
             self.exact=SpatialTurns(body)
@@ -118,8 +119,8 @@ class NumericMeridians:
 
 
 class Rotor(Original):
-    def __init__(self,body):
-        super().__init__(body);self.table=NumericMeridians(body)
+    def __init__(self,body,*,restored=None):
+        super().__init__(body);self.table=NumericMeridians(body,restored=restored)
         self.template=super().seed(body['seed_pose'])
         self.spatial={}
     def field(self,kind,x,p,q,columns=False):

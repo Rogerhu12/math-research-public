@@ -1,0 +1,193 @@
+{
+  "identity": "R935-H38-real-downward_middle_lines_on_the_retained_H37_metric",
+  "parent_identity": "R935-H37-actual-rounded-rays-and-spatial-turn-handles-with-a-new-budgeted-material",
+  "parent_run": 46533288314,
+  "parent_head": "9b7bfb68801f9293f6566325998e5e3741e0b3eb",
+  "table_settings": {
+    "slope_clock_nodes": 1024,
+    "clock_difference": 0.000002,
+    "slope_angles": 257,
+    "slope_radii": 175,
+    "slope_difference": 0.000012,
+    "repair_height": 0.56,
+    "repair_radius": 1.13,
+    "inverse_width": 0.035
+  },
+  "slopes": [
+    0.01,
+    0.055,
+    0.14,
+    0.31,
+    0.53,
+    0.77
+  ],
+  "radial": [
+    -0.25,
+    -0.11,
+    -0.035,
+    0,
+    0.055
+  ],
+  "twist": [
+    -0.045,
+    0,
+    0.045
+  ],
+  "flatten": [
+    0.018,
+    0.075,
+    0.18,
+    0.35,
+    0.6,
+    0.85
+  ],
+  "spread": [
+    0.04,
+    0.14,
+    0.32,
+    0.56,
+    0.8
+  ],
+  "extra_straight": 0.00018,
+  "heights": [
+    0.525,
+    0.56,
+    0.595,
+    0.68,
+    0.84,
+    1.05,
+    1.35,
+    1.65
+  ],
+  "plane_count": 257,
+  "second_plane_count": 653,
+  "number_tables": 5,
+  "separation": 0.134,
+  "training": [
+    [
+      19,
+      31,
+      0.352
+    ],
+    [
+      24,
+      39,
+      0.591
+    ]
+  ],
+  "validation": [
+    50,
+    77,
+    0.773
+  ],
+  "phases": [
+    0.25,
+    0.5,
+    0.755,
+    1,
+    1.37,
+    1.73
+  ],
+  "validation_phases": [
+    0.103,
+    0.27,
+    0.437,
+    0.55,
+    0.732,
+    0.91,
+    1,
+    1.136,
+    1.36,
+    1.55,
+    1.8,
+    1.957
+  ],
+  "rows": 16,
+  "chord_nodes": 376,
+  "chord_rows": 19,
+  "desired_eta": 0.000001,
+  "registration_rounds": 19,
+  "pose_trust": [
+    0.085,
+    0.115,
+    0.115,
+    0.125
+  ],
+  "spatial_trust": 0.105,
+  "slope_trust": 0.72,
+  "pose_ranges": [
+    [
+      0.85,
+      1.568
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      1.1,
+      2.5
+    ]
+  ],
+  "step_one_norm": 22,
+  "ridge": 0.14,
+  "iterations": 36,
+  "steps": [
+    1,
+    0.64,
+    0.32,
+    0.14,
+    0.065,
+    0.023,
+    0.007
+  ],
+  "objectives": [
+    [
+      1.35,
+      1.34,
+      1.25,
+      4.3,
+      2
+    ],
+    [
+      1.9,
+      0.98,
+      1.21,
+      3.9,
+      2.3
+    ],
+    [
+      1.27,
+      1.84,
+      1.4,
+      4.5,
+      1.85
+    ]
+  ],
+  "seconds": 3220,
+  "reserve": 120,
+  "force_grids": [
+    [
+      13,
+      27,
+      0.352
+    ],
+    [
+      17,
+      31,
+      0.691
+    ]
+  ],
+  "force_holdout": [
+    49,
+    81,
+    0.813
+  ],
+  "force_ridge": 0.15,
+  "frozen_target": "f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1",
+  "parent_accepted": 10
+}
