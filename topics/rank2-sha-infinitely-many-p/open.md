@@ -449,3 +449,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：完整索引源存在实际整系数old-orth微分且Serre配对为单位**：积分像含全部augmentation格，真实H商etale且f块O[H]自由；一维Tate障碍δe_i由整t提升，s=π_*t对所有q线E-old在char0正交，同时〈e_F,s〉≠0。未把此独立矩阵元充作原允许对角Hecke迹。 [完整证明](results/R1084-integral-old-orthogonal-differential.md)。
+
+
+**R1084：原允许的完整对角Brandt迹无条件恒零，检测支路关闭**：真正极系数α=−b0f有raw特征a_l；整T轨提升的每伙伴p局部根号+、q局部−、389−、∞−，故L(Π,1/2)=0。全Fr/Hecke保global packet，HK逐矩阵元消完整迹，包括广义块。此不消两个指定输入的整Serre配对；不能把单分量/任意额外乘法加入原允许tests。 [完整证明](results/R1084-full-native-diagonal-brandt-vanishing.md)。
