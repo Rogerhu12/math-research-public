@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **311 等基边交差零面／原 E₂ 恢复与非零次数至多 26 的必要式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-original-E2-recovery-and-nonzero-degree-26-necessary-polynomial.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-original-E2-recovery-and-nonzero-degree-26-necessary-polynomial.md)。完整原 E₂/N₂ 支付 m+1 并恢复 S、ℓ；加权原 P 给显式非零一元必要多项式，保全幂零的归一 Gram 必要环境至多 104 生成元，完整物理图与余源另保。
+
 - **311 等基边交差零面／完整 N₂ 单位与真实两简单点首一四次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-complete-N2-unit-and-actual-simple-position-quartics.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-zero-cross-difference-complete-N2-unit-and-actual-simple-position-quartics.md)。整厚度普通返回支付本面的 7m−2、Λ、ℓ；同一真实 K 与 germ 给覆盖无穷远的两个首一四次及全二阶差，七原余源与物理支持继续保留。
 
 - **311 等基边／完整奇项乘积与一阶交差零面的首一二次** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-original-odd-product-and-zero-cross-difference-monic-quadratic-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-original-odd-product-and-zero-cross-difference-monic-quadratic-recovery.md)。全六低源普通等价五个恢复差及完整 Ψδ；δ=0 整面保曲率两项恢复 F，真实加权均值给首一二次，完整七个原余源与全部物理关系继续保留。

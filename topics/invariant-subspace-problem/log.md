@@ -165,3 +165,9 @@
 - 完整N2与weighted mean全系数手核，m2/7的CE/CN四项/KN0=−115320/7^6逐项独立计算；RK有限有理差商是QQ[m,g^-1]元素，(13)整7m−2面ordinary1，不将非零代入冒充厚度证明。Λ/ell只在δ0付款，所有前恢复差/旧逆/trace-D随动保。
 - 原p曲率单位→A有限图合法；真q的mu差完整，Qalpha两展开及Qpos全部五coef手核，∂alpha k−lambda0 k=D G、齐次degree4准确给D5原标签。全(27)两边sigma³gamma³gammaB gammaC lambda²f尺度及u/v/δ/theta_h项独核，(29)方向一致；原quartic首头零面与∞全保，初始free16不迁后继物理商，全七来源续。
 - 4144已实际push8b004793b197168827d608722fa5f7a1b4da0aab于22:49:33.985923；真pull/readb25441f6e834c601fe274acd1bf9473ed79448a8于22:49:30.135836，两README未变。当前纯新E2/weightedP及其它同K新源继续；成功源不重播、旧失败尾全冻。私库环境阻塞与有效pull缺口保持准确记录。
+
+2026-12-01 07:08 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4146 canonicalc5d935ae8306bccceb010b7c78ea1105bd803c07，14316B/518换行，create→fetch逐字同；初稿2469719b322980d43900810e308a1ec5b9d53400为13943B/516换行。root全文纯手推；stable全文516独审。唯一canonical变化为收窄κ依赖局部化范围，核心公式/两手表/度界均不变；数学/import/AST/pilot0。
+- 完整E2坐标与weighted mean给RE，合原JN得χ=1−2n=−(m+1)hm²/g；m−1的KE237/16、KN−807/32、W213/4独核，有限有理差商给whole-thick普通1且不借Λ逆。两坐标S/ell及BC恢复费全正反；完整PB/PC与weighted三次矩给LP，FP的两个有限差乘子显式，不倒差或新头。
+- Dm=m³hm4(m+1)(7m−2)，Λχ=−Dm/(3g³)，Lm/Sm度≤9/10；明确g²Dm²FP真Q[m]多项式，六项度界26/25/24/25/26/26。m2真手表FP=−727201/18225非零；零维全nil一元基≤26、两独立monic2初始free4≤104。pureArtin支持先局部化、再加κ±与商的界准确；任意κ依赖支持/额外几何不迁有限界，全部七原源与weightedM匹配保。
+- 4145已实际push751ceed502acb2f2c073d23b9d8b664a51d73fe1于22:58:58.275375；两次NFF均立即真pull/rebase，最后22:58:56.239896/read03be790f5fbfe3e7eebcaba806251c42a14585b4，两README未变。23:00:54 exec仍无可用环境，private实际pull仍21:33:37.556358/read555c9ab，超时缺口如实保，API不代pull。公开真pull与新来源继续，旧全部冻结尾不动。
