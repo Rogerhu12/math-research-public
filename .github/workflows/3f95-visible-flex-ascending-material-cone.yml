@@ -1,4 +1,4 @@
-name: 3f95 solve the complete crown position Jacobian and test normalized angular length
+name: 3f95 continue the proven crown using its full position Jacobian
 on:
   push:
     branches: [main]
@@ -174,6 +174,22 @@ jobs:
           if req.get("exchange_recipe"):
               if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",req["exchange_recipe"]):raise ValueError("Bad true ten-grid controls path")
               cmd.extend(["--recipe",s.parent/"notes"/req["exchange_recipe"],"--recipe-sha",req["exchange_sha"]])
+          if req.get("reuse_31b_curvature"):
+              if req.get("check_31b"):raise ValueError("Choose one source for the same curvature proof")
+              job="141725664024";digest="2c6e203170faab978ad7328c1bc68752dbbb5bbec9836b05ba8ba0cbf51d6ad7"
+              logfile=r/"whole-31b3-five-roots.log";proof=r/"whole-31b3-five-roots.json"
+              subprocess.run(["curl","--fail","--silent","--show-error","--location","--retry","2","--config","-",
+                              "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/"+job+"/logs","--output",str(logfile)],
+                             input='header = "Authorization: Bearer '+os.environ["READ_JOB_TOKEN"]+'"\n',text=True,check=True)
+              found=[]
+              for line in logfile.read_text().splitlines():
+                  if 'Z {"stage": "whole_31b3_projected_physical_curvature",' not in line or digest not in line:continue
+                  obj=json.loads(line[line.index("{"):]);del obj["stage"]
+                  if obj.pop("receipt")!=digest:continue
+                  data=json.dumps(obj,allow_nan=False)+"\n"
+                  if hashlib.sha256(data.encode()).hexdigest()==digest:found.append(data)
+              if len(found)!=1:raise ValueError("The original 31b3 prepared curvature witness cannot be authenticated")
+              proof.write_text(found[0]);cmd.extend(["--paid-root-receipt",proof])
           if req.get("check_31b"):
               job="141701632151";receipt="da68de42367e803446feaffa9129058242e1a400bb249f314a77bbf3b502a587"
               log=r/"physical31b-original.log";proof=r/"physical31b-original.json"
