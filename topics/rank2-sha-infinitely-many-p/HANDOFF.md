@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:32:52 UTC，main 76664bf96467a163c55f46aac0932f2a7caced0f。
-私库：2026-11-30 23:32:56 UTC，main 88abe0acd5e69a40d399e8241ab3afa247418a49。
+公开：2026-11-30 23:33:52 UTC，main 06e491406c243ea98bbdf27c1692f2460fcd000f。
+私库：2026-11-30 23:33:57 UTC，main 1b1b9a10c224040cafa2441f51d05d90cb96715e。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -52,20 +52,8 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-old-plane-finite-sha-order-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前完整交接与已推结论](HANDOFF-before-native-plane-full-strict-selmer-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-[old-plane-finite-sha-order](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)：真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。
-
-[signed-brauer](results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md)：两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。
-
-[r1082-actual-two-lift-difference](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。
-
-[old-common-cassels-tate](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。
-
-[cyclic-signed-smith](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。
-
-[negative-elementary-old](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。
-
-[geometry-short-hecke-cm-separation](results/R1082-short-hecke-separation-of-the-two-horizontal-cm-packets.md)：两完整水平CM包经真T_n的有限碰撞强制qp³整除正数26852n²−t²；保全部长Hecke及垂直、无穷项。
-
-- 已证[高阶字符的真实父Heegner点](results/R1084-a-primitive-adjacent-core-detects-the-actual-point-of-a-higher-selmer-character.md)：实际 A⊕(O/π^k)^2 且 M>|R|+2k 时，一枚新相邻ordinary core强迫完整 Wχ≠0，vπ≤|R|+2k。须先付该实际导数的标记数/深度，尚非三标签整点格。
+- 已证[plane-full-strict-selmer](results/R1084-the-full-ordinary-selmer-subgroup-strict-at-every-original-mark-of-the-plane.md)：原真平面 Strict_p=W⊕kv0⊕kv1⊕kZ、维p²+2；原完全split transvection对全部实际λ的双纤维二次恒等式给正商两条Bockstein，整essential wedge排除负余线。W旧处完整零由U内两norm及额外一位证明；兼容负Sha的全部旧finite读取为同构。
