@@ -20,26 +20,24 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 闭连通M，全时C²嵌入及C²连续；同g/参数/时域三个相对Gram≤1e−6后仍须真实修形、加密网格/频率/时间至机器或求解精度，几份<5MB可重建网格及严格存在缺口。达标继续.5D及三个最大比例。有限点拟合上端不冒连续上界；有理binary材料下界须扣真实位置误差，δE另证。时限、坏输入和中间结果均不停止。
 
-## R935：固定800b，真49／真48／真43独立
+## R935：固定800b的独立真实分支
 
-固定800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96片turn、中央弧长6/5。H21修复0/3保48，H22周长/高度0/8保43；原费用/坏点/官档沿[open](open.md)，不跨支相加。
-[H23真49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md) run46485032592为1/3、11471unit/2953164966769ns，官档15412154533；独η.77442333、κτ1.56325384、球−.07182818。
+固定800ba02b…e89bb、96片turn、中央弧长6/5。H21修复仍48、H22仍43，旧费用/全部真实坏点沿open及notes，不重做、不跨支相加。
+[H23独立49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md) 46485032592为1/3、11471unit/2953164966769ns、官档15412154533；独η.77442333、κτ1.56325、球−.0718282。
+[H24另一49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md) 46494784416为1/4、12757unit/3263573172813ns、官档15421020005；独η.77160830、κτ2.01833、球−.03423934、有限材料比.13093445。两真49可在共同材料点作新实体，不能平均异点残量。
+[H25从H23的六候选](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns、官档15419541074；仍H23真49，有限材料比.10479856；全步虽约.32但η18.4/κτ>10⁵，真实拒。
 
-[全腰Gauss/Cauchy](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md) §§6–8的完整前提保留，局部初领不授全环带。
-[H24独立49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md) run46494784416为1/4、12757unit/3263573172813ns，官档15421020005；独η.77160830、κτ2.01833、球−.03423934、有限材料比.13093445。与H23/H25不同49，双列低Gram高曲率试拒，同g/reach仍开。
+[Gauss全腰初领](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)不授完整肩；球扭/端矩/共同六迹/四仿射独立mark条件保留。[两帽独轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)给有限空间跨群全β球和同标签两腿导，δE≤5/4096+3e−15；当前标距区间含零未证正。
+[两圈精确幅与真腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修：原box放不下当前800b凸平腰。真非中心对称腰帽弦/整个真实D可引导位姿，同g/全曲率/reach和δE均仍须同体成立。
 
-[H25两帽独立轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)七件actual main48eb8e093a4082c54592de5a8ac5fc7f1bcbe8b3，科学run46500863283从真49开始，允许两帽倾/三平移和两翼XYZ。跨群法球对β二阶谐式给有限空间全时界/实反例；一个共同O(3)配准才是材料量。其未标像δE≤5/4096+3e−15，标距变化只证严格正，不冒宏观像幅。
-[两圈精确幅度/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已纠正：原小帽box放不下当前800b凸平腰。精确两圈O(3)公式仍对；新增真实非中心对称γ(p)/γ(p+π)与帽点的半弦长差及完整导，真实D和全几何同体。
+[自由帽终姿的六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)以U′=U[ω]×、a′=Uv直接作用完整翼，无错误的终姿闭合约束；同纬原cone连同XYZ/全相真伙伴导、真实腰帽弦、两手性材料和实际初D同解。七件H26直接接H23→H25真49，有限归一四元数/五次平移六迹实际求值并报告ODE差，二元有理Bernstein排零不代全g；费用新付，独网及全几何仍须真实返回。
 
-[H25真实六候选](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) run46500863283为0/6、608unit/117757835682ns，官档15419541074；仍H23真49。独材料下界/采样D=.10479856、η.77506、κτ1.56325、球−.071546；大幅全步有η18.4/κτ>10⁵而拒，标距区间含零未证δE。
+## R940B：两个真实g与新的静止起步
 
-## R940B：两个真实固定输入及完整时空弯曲
-
-共同父真11空间/3图官档15408949691。原B g与另一次固定真F0 g分别延续；新g身份R940B11-once-frozen-true-source-metric-46483652941-and-phase-dependent-closed-sphere-v1，不是旧.37提案。
-[run46494160368两支实返](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)原g加2空间、新g独加1，112832352084ns，官档15411849296。104角η各.23934829145/.62662589142；球缺陷.013008557/.002832771，72角漏球。有限材料下界除采样初D约.09787/.09625，不授连续比例上下界。
-三件整壳单位速弯曲源actual main0925219ca03d1ffad57d684e9aa9ac96998e96f4，科学run46499257699；相0逐点不变，两个真末态/104角原坏对分别进入全XYZ修形及末104角×26相。全g/曲率/法球/材料幅未过。R892原单体相位排除量词不扩大。
-
-[B11真F0度量的静止起步与二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)：固定同g*、F0逐点不变，从静止族作真实全壳U/V启动，六刚体Gauge/真实二阶补偿、四次整时Gram和两手性材料界。精确多项式刚性引用R1073；新增有限η界δmat≤N Rg B(η)，固定二次段数不能宏幅收敛，后继须增长真实时间段或用非多项式框。三件科学源只作低能非零起步，旧两g支不相加。
+共同父11空间/3图，官档15408949691。原B g与真F0诱导g*各固定，g*身份R940B11-once-frozen-true-source-metric-46483652941-and-phase-dependent-closed-sphere-v1。
+[两支真返回](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md) 46494160368原g加2/新g加1，112832352084ns，官档15411849296；104角η.239348/.626626、侵球.0130086/.00283277。72角漏球，旧宏值不冒δmat。
+[整壳弯曲零步](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md) 46499257699两支0新增、122623845705ns，保原侵球对，无连续材料上界。
+[静止g*的二次空间起步](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)从同真F0、同g*零动族作全壳U/V，真实Gauge/二阶Gram/四次整时比较。引用R1073，有限η新界表明固定N二次段不能宏幅收敛；三源仅作启动，后继需增加真时间段或非多项式框。原两g历史不合并。
 
 ## R940C：固定宽帽/收腰g，完整真实19体
 

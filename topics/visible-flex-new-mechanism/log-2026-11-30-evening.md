@@ -71,3 +71,7 @@ R938五件真实多轮后继直接读U20官档15415966457/047e667b…：原U保�
 ## B11：固定真初g的全壳二次空间启动
 
 [B11真F0度量的静止起步与二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)：固定同g*、F0逐点不变，从静止族作真实全壳U/V启动，六刚体Gauge/真实二阶补偿、四次整时Gram和两手性材料界。精确多项式刚性引用R1073；新增有限η界δmat≤N Rg B(η)，固定二次段数不能宏幅收敛，后继须增长真实时间段或用非多项式框。三件科学源只作低能非零起步，旧两g支不相加。
+
+## R935：自由帽终姿的完整体速度与全相真伙伴
+
+[自由帽终姿的六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)以U′=U[ω]×、a′=Uv直接作用完整翼，无错误的终姿闭合约束；同纬原cone连同XYZ/全相真伙伴导、真实腰帽弦、两手性材料和实际初D同解。七件H26直接接H23→H25真49，有限归一四元数/五次平移六迹实际求值并报告ODE差，二元有理Bernstein排零不代全g；费用新付，独网及全几何仍须真实返回。

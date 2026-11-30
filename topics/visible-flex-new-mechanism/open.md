@@ -57,6 +57,8 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 
 [H25六候选真实返回](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns，仍H23真49。独材料下界/采样D=.10479856；大幅全步η18.4/κτ>10⁵而拒。官档15419541074；标距区间含零、全时空同g/reach/幅度与δE仍开。
 
+[自由帽终姿的六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)以U′=U[ω]×、a′=Uv直接作用完整翼，无错误的终姿闭合约束；同纬原cone连同XYZ/全相真伙伴导、真实腰帽弦、两手性材料和实际初D同解。七件H26直接接H23→H25真49，有限归一四元数/五次平移六迹实际求值并报告ODE差，二元有理Bernstein排零不代全g；费用新付，独网及全几何仍须真实返回。
+
 ## 3. R940B：原十一空间三图与完整邻条接合
 
 原7空间/3图的[联合零步返回](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md)保原B g；.37只是未选定材料提案。随后run46476123044八试均拒，真实未接受方向未存入NPZ；[原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)中的未知费用不补零。[两次袖片更新](notes/2026-11-30-r940b-two-physical-rectifying-strip-updates-on-the-original-material.md) run46480009836从7加2至9。原数值/费用/拒因保各note，不重新读其科学量作前置。

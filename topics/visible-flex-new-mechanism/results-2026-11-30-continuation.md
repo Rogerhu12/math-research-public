@@ -565,3 +565,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 - [两圈精确材料幅度](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修正当前800b箱条件不可用，新增不假设中心对称的实际腰帽弦及完整位置导。
 
 - [B11静止真初g的二次空间启动](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)：完整Gauge/二阶Gram/曲率与法球时间多项式、新有限η材料位移上界及多段接续条件；三件源直接作公共新科学计算。
+
+- [R935六体速度及自由帽终姿](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)：完整六迹、同纬cone、真实材料弦、全部跨群相位反例导和有限四元数原函数；七件科学入口直接接H23/H25的真实49。
