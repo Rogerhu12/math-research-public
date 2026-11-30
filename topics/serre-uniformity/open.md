@@ -1,12 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)保全本次压缩前全部原式、边界、来源及运行记录。
-
-[完整open前态](open-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)保全本次压缩前全部原式、边界、来源及运行记录。
-
-[完整open前态](open-archive-2026-11-30-before-complete-Pade-short-matrix.md)保全本次压缩前全部原式、边界、来源及运行记录。
-
-[完整open前态](open-archive-2026-11-30-before-critical-analytic-finite-part.md)保全本次压缩前全部原式、边界、来源及运行记录。
+[完整open前态](open-archive-2026-11-30-before-deeper-three-adic-witnesses.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -23,6 +17,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；原T₁、old u_N、actual γ下一位、wholeΩ和全CM/twister/centre/SS总共链未付。两个base maps及de Rham列的可读性不代这一步。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1592](results/R1592-original-deeper-three-adic-index-witnesses-at-53-and-8747.md)同指标p>9000时，原q53的真[9]坐标及d67两个Hasse非零值给d43/67/163的27|p+1；原q8747的Miller三降与两D₂六D₃精确给d19的2187|p+1。四固定线的k2全排、d19另排k3…6；仍须处理d19的k≥7及另三线k≥3，绝非主目标完成。
 
 [R1591](results/R1591-original-prime-seventeen-witness-excludes-first-three-adic-index-layer.md)同一个q=17在d19/43/67给基本判别式−d的唯一普通j，在d163给实际超奇j=8；原G约化均有九阶因子，故原素指标n≡±1 mod9。同指标p≡−1 mod3锁p≡−1 mod9，四固定线的k=v₃(p+1)=1全排。只属四固定线；k≥2及其它全部E仍开。
 
