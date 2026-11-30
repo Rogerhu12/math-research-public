@@ -197,3 +197,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 19候选中14份已终测量表原312672B→203326B，毛节109346B。22非MD完整原引用逐处核为完成inventory、原输出--out或原格式身份；q003高度、outer双胞adjoint、fine53、hybrid叶与mean-height桥等5件真实输入全部保持原字节。原q095全9组24维值及其原child身份完整可逆，科学结论不改。显式表指针、原始各标量及键顺序保留，实际独立还原receipt随本条写入。
 
 本条公共Actions真实CLI pull于2026-11-30T01:38:18.299950+00:00至aa788665d10ca0112171f31e44d114a5b7932327后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 twentysix-complete-ended-primary-measurement-tables — Astra-larger-e4e2a2bf-20261126
+
+26份已终primary原1874924B→1495091B，毛节379833B。只改变显式scientific_documents测量column_paths/values的可逆布局，所有源参/初值/父/唯一coeff、空/null与原标签完整保；原失败或未返不变。78401路径/76084整blob五精确字面全查，27非MD原记录133位置全文核为历史终态或导航delta。独立Python从同一当前原文件恢复每个原字节/Git/SHA，原decoder不改。receipt计数为各选定数组元素总数，绝非新增物理相数；原82/83等名含coeff的项仍只是原整数计数/null。
+
+本条公共Actions真实CLI pull于2026-11-30T01:49:48.206577+00:00至36b6423316da369ca41799f319575cdf75504362后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

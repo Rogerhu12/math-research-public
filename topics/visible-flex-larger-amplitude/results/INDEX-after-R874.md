@@ -61,3 +61,5 @@
 - [17份递归结果表完整身份](../notes/2026-11-30-seventeen-recursive-result-complete-identities.json)：原全字节同路径保留，可独立恢复；真实科学输入不变。
 
 - [14份递归结果表完整身份](../notes/2026-11-30-fourteen-recursive-result-complete-identities.json)：原全字节同路径保留，可独立恢复；真实科学输入不变。
+
+- [26已终primary完整测量身份](../notes/2026-11-30-twentysix-ended-primary-measurement-complete-identities.json)：原全字节同件可逆，源参、状态与原结论完整保持。
