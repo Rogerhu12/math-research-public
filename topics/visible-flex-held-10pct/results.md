@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R145：真实三重联解闭球面的全域几何与原g](results/R145-threefold-joint-closed-sphere-and-normal-tube.md)：已证同一C²嵌入单态reach≥2/7、D<2.85460及连续全域原g误差<1.960e−7，准确实数端口与极点均已付。全族、固定宏观H与10%变化继续。
+
+- [R144：准确宽圆弧与真实G=.34的完整核心](results/R144-broad-exact-material-arc-with-interval-support-and-angular-projection.md)：已证k=.72/S=.83、整圈κ∈(.685,1.88704)、唯一材料控制与同场握持预算D≤3.5252。其实际原肩投影显著减小；完整3D联解和reach仍另付。
+
 - [R143：同一完整q120闭球面的原固定物理指标](results/R143-closed-q120-original-physical-metric.md)：已证R140同张量与R141同帽全域相对metric<7.582e−7，并继承同像D<2.988724/reach≥5/16；准确逆角因子展开和原解析剖面传递均已付。仍为单态，准确保护窗、可见族和最终同g精化继续。
 
 - [R142：准确圆弧与真实支撑差的材料控制](results/R142-monotone-physical-gap-outside-the-exact-circle-arc.md)：已证固定k=.55、半宽S=.70的准确圆弧和G=.16同时存在，全角曲率在(.447,2.55)；互补材料控制的导数>.126。附录用同场真实G给|O|>.906121、H弦>.689794、整像位移>.344747，握持预算容D≤3.4474，三维reach仍另付。
