@@ -454,3 +454,11 @@
 - root亲读Weston Th1/5.4、Rouquier5.1、MilneI.5.1并回读R1562整段，保原r₀/P2和有限坏p；此为真线充要刻画，未证实际偏置违反。
 - 19:09终端恢复、旧clone消失，重新blob:none部分clone并恢复CLI；19:11已收70bb2704真pull完成，19:13:03再实际pull至a1dcc8481b8f88faee6b8cd9266beb5782294ef5，从a089f721两README完整diff为空已读。H前态逐字存档；无数学程序，O0–O6全OPEN。
 - 本条CLI同步：首次push非快进后立即pull --rebase至38dd04b56ccb4698e4c0e130b252d99930bf5dbe / 19:16:04 UTC，两README完整diff为空；读过SHA已记H，继续非force推送。 再次非快进已立即rebase至04997fec255f18600fc138d35622b6eef4865885 / 2026-11-30 19:17:06 UTC，两README差异为空，继续推送。 再次非快进已立即rebase至36ae2fcee818e6424559f5f2d6170ab61d65c1d9 / 2026-11-30 19:17:17 UTC，两README差异为空，继续推送。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1581 三处整T3与原负位导子
+
+- 相同a₃=0先给真滤过晶体同构，再按剩余不可约调整整格、按含外Frob的中心化子对齐原指定模三mark；不只采用无标记有理同构。
+- 真三角色Θ在3位恒1，d处联合惯性至多四阶；精确Norm condΘ=R₃²，六次角色固定因子仍保。
+- 原E/D负位的𝔷侧惰、Ξ侧裂；同(+++)Tate线锁b=−sℓ及Ξ位Θ(Fr)=ζ₃^(−(ℓ+1)/3)。分歧位未伪取Frob。
+- root亲读Bosco Prop4.1/§5.2并回读原四根札记与R1548全标记；全文纸证，原全负及零支仍保，O0–O6全OPEN。
+- 本条CLI同步：2026-11-30 19:24:25 UTC实际pull至c2cea707b6cfc18044c5c0b805ef8b822179b70d，两README完整diff为空已读；R1580已推36d78a6aca0cf83c0b90549fea00d93cf17cd1aa，拒绝继续立即rebase再推。
