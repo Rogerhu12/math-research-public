@@ -20,7 +20,9 @@ TOPIC = "topics/visible-flex-larger-amplitude/"
 CONTROL = ".github/publication/visible-larger/"
 HANDOFF = TOPIC + "HANDOFF.md"
 RULES = {"README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
-         TOPIC + "README.md": "bff8aea253a9e6a7a4fac28d810ac454c5499fec"}
+         TOPIC + "README.md": "9800ba3be6e2f7d45518aa8b46b385e759be8e53"}
+ACKNOWLEDGED_RULE_CHANGES = {}
+ACKNOWLEDGED_RULES_PRINTED = set()
 MAX_FILE = 100000
 env = dict(os.environ)
 api_token = env["ROOT_PUBLICATION_METADATA_TOKEN"]
@@ -163,6 +165,24 @@ def read_rules(repo, revision):
         if observed!=expected:
             changed.append((name,expected,observed))
     if not changed:
+        for name, note in ACKNOWLEDGED_RULE_CHANGES.items():
+            if name in ACKNOWLEDGED_RULES_PRINTED:
+                continue
+            if name not in RULES or note["current"] != RULES[name]:
+                raise ValueError("acknowledged README change is not the actual reviewed rule")
+            old=api("git/blobs/"+note["previous"])
+            before=base64.b64decode(old["content"])
+            after=call(repo,"show",revision+":"+name).stdout
+            if max(len(before),len(after))>=MAX_FILE or gitsha(before)!=note["previous"] or gitsha(after)!=note["current"]:
+                raise ValueError("reviewed README difference has inconsistent original identities")
+            diff=list(difflib.unified_diff(before.decode().splitlines(keepends=True),
+                after.decode().splitlines(keepends=True),fromfile=note["previous"]+"/"+name,
+                tofile=revision+"/"+name))
+            emit("author_readme_difference_applied_after_true_pull",head=revision,
+                 pull_utc=timestamp(),path=name,author_commit=note["author_commit"],
+                 previous=note["previous"],current=note["current"],diff=diff)
+            rows[name]["applied_author_change_from"]=note["previous"]
+            ACKNOWLEDGED_RULES_PRINTED.add(name)
         return rows
     for name,expected,observed in changed:
         namepath=PurePosixPath(name)
@@ -1487,9 +1507,11 @@ def previous(repo,base,head,key):
 
 
 def main():
+    global ACKNOWLEDGED_RULE_CHANGES
     control=Path(os.environ["GITHUB_WORKSPACE"])
     batch=control/CONTROL/"batch.json"
     plan=json.loads(batch.read_bytes())
+    ACKNOWLEDGED_RULE_CHANGES=plan.get("acknowledged_readme_changes",{})
     base=plan["base_main"]
     if not re.fullmatch("[0-9a-f]{40}",base):
         raise ValueError("batch needs its actual main baseline")
