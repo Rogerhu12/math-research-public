@@ -245,6 +245,7 @@ def run(o):
     if o.latitude_cone:
         lowrank=fixed.load("3f95_r262_ascending_guarded_latitude_cone")
         source.emit("additional_latitude_displacement_fixture",**lowrank.fixture())
+        if o.tangent_majorant:source.emit("nonzero_tangent_majorant_fixture",**opt.tangent_fixture())
         if recipe is None:raise ValueError("The complete repaired true parent is required")
         root,_=load_row(o.replay,records[3]);full,_=load_row(o.replay,records[-1])
         first,_=load_row(o.out,history[0])
@@ -266,7 +267,7 @@ def run(o):
                 raise ValueError("The fixed material target or true incoming position differs")
             for saved in lr["controls"]:
                 if (saved["step"]!=len(history) or saved["parent"]!=history[-1]["field"] or
-                    saved["choice"]!="latitude16-affine"):
+                    saved["choice"] not in ("latitude16-affine","latitude16-tangent")):
                     raise ValueError("Incomplete marked-latitude lineage")
                 jets=[fixed.physical(m,x) for m in models]
                 windows,_=tail.compact.interior_supports(fixed,models,jets,obs,SPACE[0],end=1)
@@ -274,7 +275,7 @@ def run(o):
                 if len(chosen)!=1:raise ArithmeticError("Original full physical RMS seed is absent")
                 all_models=models+[latitude];all_jets=jets+[fixed.physical(latitude,x)]
                 d,_=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,obs+[dense],guard,
-                                    fixed.physical(guard,x),CAP,chosen[0][1],controls(),relief,recorded=saved)
+                                    fixed.physical(guard,x),CAP,chosen[0][1],controls(),relief,recorded=saved,anchored=saved["choice"]=="latitude16-tangent")
                 _,alpha,x,fresh=tail.exact_control_trial(all_models,x,all_jets,obs+[dense],d,saved["line"])
                 obs,dense=fresh[:-1],fresh[-1]
                 g=fixed.observation(guard,fixed.physical(guard,x))
@@ -294,17 +295,18 @@ def run(o):
         if not windows:break
         choices=[]
         if latitude is not None:
-            label="latitude16-affine"
             chosen=list(tail.candidate_directions(models,jets,old,windows,selected="overlay-16-rms22"))
             if len(chosen)!=1:raise ArithmeticError("The registered full sixteen-mode RMS seed is missing")
             dense_jets=fixed.physical(latitude,x)
             all_models=models+[latitude];all_jets=jets+[dense_jets];all_old=old+[dense]
-            direction,record=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,all_old,guard,guard_jets,
-                                             CAP,chosen[0][1],controls(),relief)
-            source.emit("actual_independent_latitude_displacement",field=history[-1]["field"],**record)
-            if direction is not None:
-                trial=guarded_trial(all_models,x,all_jets,all_old,guard,guard_jets,direction)
-                if trial:choices.append((*trial,label))
+            for anchored in ((False,True) if o.tangent_majorant else (False,)):
+                label="latitude16-tangent" if anchored else "latitude16-affine"
+                direction,record=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,all_old,guard,guard_jets,
+                                                 CAP,chosen[0][1],controls(),relief,anchored=anchored)
+                source.emit("actual_independent_latitude_displacement",field=history[-1]["field"],method=label,**record)
+                if direction is not None:
+                    trial=guarded_trial(all_models,x,all_jets,all_old,guard,guard_jets,direction)
+                    if trial:choices.append((*trial,label))
         else:
             for label,d in tail.candidate_directions(models,jets,old,windows,priced=True,material_cone=True,
                                                       guard_jet_pairs=[(guard,guard_jets,CAP)]):
@@ -337,5 +339,6 @@ if __name__=="__main__":
     p.add_argument("--latitude-cone",action="store_true")
     p.add_argument("--latitude-recipe",type=Path)
     p.add_argument("--latitude-sha")
+    p.add_argument("--tangent-majorant",action="store_true")
     p.add_argument("--steps",type=int,default=4)
     run(p.parse_args())
