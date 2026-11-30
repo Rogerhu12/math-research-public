@@ -28,7 +28,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [全腰Gauss/Cauchy](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md) §§6–8的局部领、有限球扭/端矩、共同Cartesian原函数和有理材料界保持全部前提。H24科学run46494784416直接从修复真48独立，真实同标两端导/双手性配准另付新量；整肩同g、曲率/全球仍开。
 
 [H25两帽独立轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)七件actual main48eb8e093a4082c54592de5a8ac5fc7f1bcbe8b3，科学run46500863283从真49开始，允许两帽倾/三平移和两翼XYZ。跨群法球对β二阶谐式给有限空间全时界/实反例；一个共同O(3)配准才是材料量。其未标像δE≤5/4096+3e−15，标距变化只证严格正，不冒宏观像幅。
-[精确两圈minimax](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)给真帽目标中心(±r,0,±2r/√15)及全初壳盒(2.1r,1.1r,.6r)：δmat/D≥30/√8970>.3，平领跨圈球有余；完整同g环带/reach仍未构造。
+[两圈精确幅度与真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)保精确两圈O(3)式，但原(2.1r,1.1r,.6r)盒**放不下当前800b凸平腰**：腰diam≥2WAIST，当前r=.305，盒上界更小，不能称本材料可行靶。追加实际γ(p)/γ(p+π)与一帽同标签弦：m=(γ0+γ1)/2、d=(γ0−γ1)/2、q=c−m、w=d−v，δmat≥||q+w|−|q−w||/2，含完整位置导；无需腰中心对称，真实D/同g/全reach另求。
 
 [H25真实六候选](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) run46500863283为0/6、608unit/117757835682ns，官档15419541074；仍H23真49。独材料下界/采样D=.10479856、η.77506、κτ1.56325、球−.071546；大幅全步有η18.4/κτ>10⁵而拒，标距区间含零未证δE。
 
@@ -43,7 +43,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [C19实返](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md) run46485861287从16加3空间至19/0图，1657888395091ns；官档15411233184。独η.120276487699633、κτ1.04039139128837、D9.88854786774；独C10不相加，新δmat未测。
 [单一Cartesian盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)保原材料/真极点/开领及五次样条精确细化。后继科学run46493814983直接从真19做稀疏XYZ与Schur空间/材料步，δFt−QδF0、两手性和全序球同体，末157×331/96角×16相。有限能量/通量不授连续同g/reach。
 
-[B整体弯曲与C19真实材料比较](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)：B run46499257699两个原g/真F0g*分支均0新更新，122623845705新ns，官档15416676010；104角原两个侵球对继续保留，26相有限拟合上端1.00510/.99847。C19 run46493814983为0新更新、2351966868375新ns，官档15419175590；65538标签η.12307519、κτ1.04039139，5187同标签×16相的半转O(3)有限区间[.52648313,.52882814]，下界/采样D=.05324170。均无连续时空上界或合格族，旧.32232不可作δmat。
+[B/C真实零新增与材料比较](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)：B run46499257699两g支皆0增、122623845705ns；C run46493814983保19、2351966868375ns。C独η.12307519、κτ1.04039139、有限O(3)半转幅[.52648313,.52882814]，下界/采样D=.05324170；旧.32232不是δmat。B原104角侵球对保留，无连续时空上界。
 
 ## R938：原λ4及完整释放U输入
 
@@ -54,7 +54,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [完整U嵌入](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从同一初形构造解析quarter的δmat≥.819与δE>.020；凸投影证完整嵌入种，未授同g/reach。实际有限新原函数与后续空间修正须另查。六件释放源只锁两quarter点、下端一点及旧marks；其余上下片/外壁/转区全XYZ可动。
 [U真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md) run46499498762为20工作/25试/31563349686新ns，官档15415966457，真数组047e667b…。末双点下界.8329863、两手性binary下界1.011177；η18.0104/独18.1852，工作κτ20.219945在(.4208333333,2.8256223816)，独网漏峰。真5/32比较通过，所有实际坏点/邻点进入后继；同g/reach未获。
 
-R938五件真实多轮后继直接读U20官档15415966457/047e667b…：原U保原三点与真修正；宽U仅把新运动半径/入口改11/40、1/20，换7/32两quarter点并将真实父修正投到新三点零空间。两支保持原λ4 F0/g，原profile EPS不变；各28 sweep/1300秒，所有实际工作/独立峰及邻点进三网。全XYZ增加窄宽Gaussian与U−F0真实六迹列，全部Gram/两谱/双序球同解；只是新科学源，尚未返回。
+R938两支多轮源直接接U20官档15415966457/047e667b…：原U保原三点和真修正；宽U新turn半径11/40、入口1/20、7/32两quarter点，父修正投新零空间。两支同原λ4 F0/g、旧EPS不变；各28 sweep/1300秒，三网含全部旧真峰/邻点，完整XYZ/Gram/曲率/球同解，费用/接受数独立。
 
 ## 持续工作
 

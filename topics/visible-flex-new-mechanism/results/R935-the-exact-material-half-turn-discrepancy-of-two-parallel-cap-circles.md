@@ -1,6 +1,6 @@
 # The exact material half-turn discrepancy of two parallel cap circles
 
-The [two independently placed cap axes](R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md) permit a concrete large-material-motion target. This result concerns the actual material correspondence on two complete flat collar circles. It supplies an exact finite-dimensional minimax value and a sufficient enclosing box for the required amplitude and the comparisons between those two flat collars. It does not construct the intervening fixed-metric annulus, prove its embedding, or bound its reach.
+The [two independently placed cap axes](R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md) give a setting for an exact material-motion calculation. This result concerns the actual material correspondence on two complete flat collar circles. It supplies an exact finite-dimensional minimax value and a sufficient enclosing box for the required amplitude and the comparisons between those two flat collars. It does not construct the intervening fixed-metric annulus, prove its embedding, or bound its reach.
 
 ## Exact minimax on the two complete circles
 
@@ -84,9 +84,19 @@ $$
 $$
 The normals of a flat collar are $\pm e_z$, so (5) is exactly the squared distance from its signed sphere center to the comparison point minus $\tau^2$. The inequality holds in both source orders and at every phase, as each circle keeps its spatial image. The same proof applies to planar disks in those planes. It does not cover the nonplanar reliefs, a collar-to-annulus pair, two points of the annulus, or the local principal curvatures of that annulus. These remain part of the full physical calculation.
 
+## Scope of the box for the actual 800b waist
+
+The box (3) is a conditional geometric example. It cannot contain the current retained convex planar 800b waist at the existing collar radius. The statement in the first version that these parameters were a target for that existing material was too strong.
+
+The actual waist uses `WAIST=.825` in [the broad-shoulder source](../scripts/r935_actual_broad_shoulder_and_shared_closed_material.py), and [its registered support-coordinate source](../scripts/r935_release_all_arclength_waist_harmonics_on_the_same_metric.py) has $|\gamma_p|=\mathrm{WAIST}$ on the entire $2\pi$ period. Its positive support radius makes this a convex planar curve. Its perimeter is $2\pi\,\mathrm{WAIST}$. For a convex planar curve, the perimeter is the integral over $[0,\pi]$ of its directional width; each width is at most its diameter. Consequently its diameter is at least $2\,\mathrm{WAIST}$.
+
+The actual flat collar has radius `HARD=.305` in [the displaced circular meridian](../scripts/r912_displaced_circular_meridian_and_folded_sheet.py); the unbent interval extends to $31/100$, and the [stationary relief](../scripts/r935_shallow_stationary_relief_for_reach_one_tenth.py) ends before that collar. At the stated rational parameters the waist diameter is at least $33/20$, whereas (3) would give $D\le61\sqrt{598}/1000<61/40<33/20$. The distinction between written decimal constants and their binary representations cannot reverse this: $\mathrm{WAIST}>4/5$, $r<31/100$ and $\sqrt{598}<25$ already give a waist diameter greater than $8/5$ and a box diameter less than $31/20$.
+
+This excludes using (3) for this actual retained planar waist and these cap radii. It does not exclude other poses, another full-shell enclosure, a change of the waist class, or a new explicitly identified metric with different radii. Formula (1) remains valid at the actual radius, but the original box example is not a feasible target for the current shell.
+
 ## Use in a fixed-metric spatial step
 
-The parameters above specify target cap poses for the existing metric; they do not replace the metric by one induced after a successful geometric arrangement. Along a moving wing the full radial and mixed Gram entries still contain the actual pose derivatives and the Cartesian correction field. The final cap pose comes from that same wing. A cap cannot simply be moved independently of its connecting material.
+The exact minimax and its derivatives can be used at actual cap poses without imposing the inapplicable box. The metric remains the one fixed for that branch. Along a moving wing the full radial and mixed Gram entries still contain the actual pose derivatives and the Cartesian correction field. The final cap pose comes from that same wing. A cap cannot simply be moved independently of its connecting material.
 
 For $a>0$ and $B>0$ the exact lower witness has derivatives
 $$
@@ -99,3 +109,39 @@ They can guide real endpoint-pose directions together with all three Gram, curva
 A corresponding point-evaluation allowance $e_0$ at phase zero and $e_\pi$ at phase $\pi$ reduces the two-label lower bound by at most $e_0+e_\pi$. With a certified complete initial diameter upper bound $\overline D$, the sufficient comparison is $L-e_0-e_\pi\ge 0.3\overline D$. Enclosing the true cap pose and radius must likewise be included when they are known only approximately.
 
 Finally, these circles have unchanged unmarked images. Equations (1)–(4) give material sliding after a single best rigid alignment; they do not establish image noncongruence. The distinct-relief-circle argument in the independent-axis result supplies a separate conditional strict $\delta_E>0$ for an embedded full shell. Its absolute bound $\delta_E\le 5/4096+3\cdot10^{-15}$ remains unchanged. No full closed flexible family meeting the metric and reach requirements is asserted by this result.
+
+## An actual noncircular-waist and cap material pair
+
+For the current small caps a waist-to-cap pair uses the larger actual waist chord. Let two positions of one waist material point over a half period be $\gamma_0=\gamma(p)$ and $\gamma_1=\gamma(p+\pi)$, at the same waist height. No central symmetry is assumed. Set
+$$
+m=\frac{\gamma_0+\gamma_1}{2},\qquad
+d=\frac{\gamma_0-\gamma_1}{2}.
+$$
+Let a cap label have positions $c+v$ and $c-v$ at the same two phases, where $v$ is its actual radius vector in the cap plane. With $q=c-m$ and $w=d-v$, the two actual cross-piece chord lengths are $|q-w|$ and $|q+w|$. Hence the already established two-label inequality gives
+$$
+\delta_{\rm mat}\ \ge\
+\frac12\bigl||q+w|-|q-w|\bigr|. \tag{6}
+$$
+The label on the waist is the same material point at both times; the two different spatial waist positions are not two interchangeable labels. The same holds for the cap point. Thus (6) holds after a single arbitrary rigid alignment, including reflections, of the complete material surface.
+
+For a horizontal cap, take $d\ne0$, $e=d/|d|$ and the actual rim vector $v=-re$. If its center is placed so that $c-m=ae+be_z$ with $a\ge0$, then $w=(|d|+r)e$. Writing $S=|d|+r$ gives
+$$
+L_{\rm waist,cap}
+=\frac{\sqrt{(a+S)^2+b^2}-\sqrt{(a-S)^2+b^2}}2. \tag{7}
+$$
+This uses the true noncircular waist chord. Replacing it by an assumed central radius is unnecessary. Neither the second cap nor the rest of the shell has to satisfy the symmetric two-circle target above.
+
+The general vector form is useful when the cap tilts. At a configuration where $A=|q+w|>0$, $B=|q-w|>0$ and $A>B$, put $u_+=(q+w)/A$ and $u_-=(q-w)/B$. Then
+$$
+dL=\tfrac12(u_+-u_-)\cdot dq+
+    \tfrac12(u_++u_-)\cdot dw,
+$$
+where
+$$
+dq=dc-\tfrac12(d\gamma_0+d\gamma_1),\qquad
+dw=\tfrac12(d\gamma_0-d\gamma_1)-dv.
+$$
+If $A<B$, reverse the sign of this differential. At equality use the two signed chord inequalities rather than a nonexistent derivative of the absolute value. These are derivatives of actual positions on the complete candidate, including both reference and terminal legs; a cap-pose derivative must include its radius-vector rotation.
+
+Equations (6)–(7) are lower witnesses and a usable spatial direction. They assert no exact whole-surface minimax, no compatible annulus, and no feasible large-amplitude box. The complete true initial diameter remains the denominator, with any enclosing and position allowances handled as above. All metric, curvature and ordered normal-ball conditions still concern that same full candidate.
+
