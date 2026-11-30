@@ -418,3 +418,5 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 改用唯一H^M=G_L(Mz)G_K(z)、M=8·137²。Dimitrov–Nyssen真实最小三元组在2的(2,2,5)、137的(0,0,2)分别给γ³、γ²；3/11/19/p的(0,1,1)保真newvector，固定局部常数仅排有限p。原p第二尖点明确为κ²η(M)G_L†(Mz)G_K†，κ²=η(M)=−1；完整Mx+y=pn逐项给Tr_p H^M=W^M+U_pH^M=Tr_pW^M。相同原向量的ℓ两个匹配对角与两坐标轴给精确norm式，低augmentation旧投影仅中间−P0^M f₁/aℓ。真(Uℓ²−1)Uℓ再降到固定tame，给原P0^M的四个完整ideal-pair系数总和；其非零和另一个BF整本原问题均仍未解决。 [完整证明](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)。
 
 R1082：原两平方的ST辅助可取−3；在同一真实φ_r互换l=1/137、保D=−3得到g_(r,137)(D)²=u_r²g_(r,1)(D)²，g_(r,1)(−3)整单位。所有原proper类、2/p权、137 type-I及norm标均保留；固定删4/137²后，原u_r∈p²等价该真实全series∈p²。研究p处两真实递推已付，非零仍欠。 [完整证明](results/R1082-reciprocal-fixed-parameters-for-the-two-original-half-integral-maps.md)。
+
+R1082：同一个实际整Hecke投影的全部Iwahori路径给midρ_r(g)(XY)^r=1+p r(r+1)bc/ad modp²；原−411完整137加权包的恒定项精确0、原−3包H_*为单位。两个真实首平方共同由K_*控制，原(d2+3d1)/p²≡24C_p(K_*/H_*)²；原判据恰K_*≠0，尚未证明。不得替换成单路径Fermat商或任意Galois切向量。 [完整证明](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)。
