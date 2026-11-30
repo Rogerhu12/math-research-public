@@ -153,3 +153,5 @@
 - [R1054. A diagonal through the whole circular shoulder excludes its old end poses; one rotation satisfies every marked cross-shoulder path](R1054-a-full-diagonal-a-markwise-compatible-rotation-and-spatial-three-lobed-shoulder-circles.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1055. A circular cross ratio forces a genuinely noncircular angular slice between the two actual S boundaries](R1055-a-four-point-cross-ratio-forces-a-noncircular-angular-slice-between-the-real-cap-and-center.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1056. A free nonplanar angular Cauchy field closes both whole angular metric equations on a thick, macroscopically moving torus](R1056-a-free-periodic-spatial-shoulder-on-one-thick-macroscopically-moving-closed-torus.md)：已证明正文明确范围，非课题全标准完成。
