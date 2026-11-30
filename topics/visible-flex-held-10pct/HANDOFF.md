@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`c60809baab774a606b837df0cebc8ac34b0f0efa`（2026-11-30 06:23 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`d953021d302d308583712507e3a0543b5b3905d4`（2026-11-30 06:29 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`1f105a24f780b42980d806d3cd72cda9f93fb946`（2026-11-30 06:20 UTC核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，已回收完整归档`../recovered-artifacts/<artifactID>/`。前会话旧host目录在本机不存在，不能冒原路径字节可用。
@@ -52,6 +52,6 @@ mixed15/M64 新诊断：[完整计数](notes/2026-11-30-605683e0-mixed15-m64-mes
 
 ## 当前继续
 
-1. q20直接接.01完整末态，保原24H/mean/物理port/1e−9门，实际首全残差复现后Newton并自适应缩步到倍率1，再真DN重配前缀。高度使用原coupler完整输入；独立角投影仅近似，不能替换原逐位数。
+1. q20满幅外领实际4种RK网格过第一物理段。原下一段默认根初猜失败可由同状态相邻L真修，继续固定Cauchy斜率仍会失败，见[完整回执](notes/2026-11-30-605683e0-q20-full-cut-inward.md)。现在并行原.01幅值续行和满24H的空间BVP（切口斜率自由），最后须抵完整深尾并真DN重配前缀；不把短截断或单个根当全尾。高度始终用原coupler全部输入，独立角投影仅近似。
 2. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
 3. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。

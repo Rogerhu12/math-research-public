@@ -1,0 +1,285 @@
+{
+  "scope": "Finite full-height Cauchy propagation; no far boundary or coupled BVP. Default and seeded comparisons on the same physical grid.",
+  "source_run": 46289401719,
+  "source_artifact": 15328869956,
+  "cut_reference": "R129",
+  "physical_normalization": 161.27721826272244,
+  "rows": [
+    {
+      "inward_steps": 113,
+      "minA_at_step_endpoints": 0.6846156032254541,
+      "minD_at_step_endpoints": 0.9906873982923904,
+      "max_one_step_return_48_components_in_local_height_scale": 0.3091329557943783,
+      "stop": {
+        "kind": "backward-step",
+        "n": 0,
+        "j": 7,
+        "x": 0.234375,
+        "error": "Error: momentum branch D/S/A rejected"
+      },
+      "algorithm": "native",
+      "steps": 64,
+      "source_result_sha256": "5ee4c414d6aca69e892dfe64a4a9b2ea6fa65865610b79474b32d76006f18f98",
+      "port_endpoint": {
+        "n": 0,
+        "j": 8,
+        "x": 0,
+        "r": 0.29963550656408056,
+        "minA": 0.9134167479690605,
+        "minD": 0.9927827787729628,
+        "minS": 0.9997510366708439,
+        "relative_root": 4.857481459428485e-16,
+        "height_l1": 0.002585149895491122,
+        "height_2": -0.0024319756012149392,
+        "height_48": -2.573425936514955e-12,
+        "mean_path_height": -3.008090164344899e-05,
+        "forward_then_cut_units": 1.832569267741252e-12
+      }
+    },
+    {
+      "inward_steps": 226,
+      "minA_at_step_endpoints": 0.6844300075142947,
+      "minD_at_step_endpoints": 0.990685752809773,
+      "max_one_step_return_48_components_in_local_height_scale": 0.005444955401138898,
+      "stop": {
+        "kind": "backward-step",
+        "n": 0,
+        "j": 7,
+        "x": 0.234375,
+        "error": "Error: momentum branch D/S/A rejected"
+      },
+      "algorithm": "native",
+      "steps": 128,
+      "source_result_sha256": "5702bb47df7b25d5d81bd4a6eb98de58cf2f6360f0f965b1aa04afaabe8489b1",
+      "port_endpoint": {
+        "n": 0,
+        "j": 8,
+        "x": 0,
+        "r": 0.29963550656408056,
+        "minA": 0.9134167479685519,
+        "minD": 0.992782778772972,
+        "minS": 0.9997510366708439,
+        "relative_root": 1.942992583771802e-16,
+        "height_l1": 0.002585149895490962,
+        "height_2": -0.0024319756012147215,
+        "height_48": -2.573425937236518e-12,
+        "mean_path_height": -3.0080901639284444e-05,
+        "forward_then_cut_units": 7.021112912866795e-13
+      }
+    },
+    {
+      "inward_steps": 453,
+      "minA_at_step_endpoints": 0.6607537726878493,
+      "minD_at_step_endpoints": 0.9906854019037327,
+      "max_one_step_return_48_components_in_local_height_scale": 9.011425743004528e-05,
+      "stop": {
+        "kind": "backward-step",
+        "n": 0,
+        "j": 7,
+        "x": 0.23046875,
+        "error": "Error: momentum branch D/S/A rejected"
+      },
+      "algorithm": "native",
+      "steps": 256,
+      "source_result_sha256": "038eec5b526ddfbb71277925449e0b8948f4c770b9c70169112c5e3b10e2a959",
+      "port_endpoint": {
+        "n": 0,
+        "j": 8,
+        "x": 0,
+        "r": 0.29963550656408056,
+        "minA": 0.9134167479685199,
+        "minD": 0.9927827787729726,
+        "minS": 0.9997510366708439,
+        "relative_root": 1.9429925837718264e-16,
+        "height_l1": 0.002585149895490951,
+        "height_2": -0.002431975601214707,
+        "height_48": -2.573425937277016e-12,
+        "mean_path_height": -3.0080901639024154e-05,
+        "forward_then_cut_units": 5.410246351069562e-13
+      }
+    },
+    {
+      "inward_steps": 907,
+      "minA_at_step_endpoints": 0.6483654857803076,
+      "minD_at_step_endpoints": 0.9906852803813347,
+      "max_one_step_return_48_components_in_local_height_scale": 1.4498363015215918e-06,
+      "stop": {
+        "kind": "backward-step",
+        "n": 0,
+        "j": 7,
+        "x": 0.228515625,
+        "error": "Error: momentum branch D/S/A rejected"
+      },
+      "algorithm": "native",
+      "steps": 512,
+      "source_result_sha256": "819a4019999a2559775845a445079c8988e6e39ba8506ce539fc9834ccb70668",
+      "port_endpoint": {
+        "n": 0,
+        "j": 8,
+        "x": 0,
+        "r": 0.29963550656408056,
+        "minA": 0.9134167479685177,
+        "minD": 0.9927827787729726,
+        "minS": 0.9997510366708439,
+        "relative_root": 9.714962918859176e-17,
+        "height_l1": 0.002585149895490945,
+        "height_2": -0.0024319756012147007,
+        "height_48": -2.5734259372834826e-12,
+        "mean_path_height": -3.0080901639007864e-05,
+        "forward_then_cut_units": 2.2122536879354046e-13
+      }
+    },
+    {
+      "inward_steps": 233,
+      "minA_at_step_endpoints": 0.14843399890960754,
+      "minD_at_step_endpoints": 0.990685752809773,
+      "max_one_step_return_48_components_in_local_height_scale": 0.005444955401138898,
+      "stop": {
+        "kind": "backward-step",
+        "n": 0,
+        "j": 7,
+        "x": 0.1796875,
+        "error": "Error: momentum Newton line search failed"
+      },
+      "algorithm": "seeded",
+      "steps": 128,
+      "source_result_sha256": "3366ecff4ca6c2cb2439e81a88de6e0aa286c3cd370f064108b49ee2b2e78456",
+      "port_endpoint": {
+        "n": 0,
+        "j": 8,
+        "x": 0,
+        "r": 0.29963550656408056,
+        "minA": 0.9134167479685519,
+        "minD": 0.992782778772972,
+        "minS": 0.9997510366708439,
+        "relative_root": 1.942992583771802e-16,
+        "height_l1": 0.002585149895490962,
+        "height_2": -0.0024319756012147215,
+        "height_48": -2.573425937236518e-12,
+        "mean_path_height": -3.0080901639284444e-05,
+        "forward_then_cut_units": 7.021112912866795e-13
+      },
+      "root": {
+        "recovered": 60,
+        "maxRecoveredRelative": 7.316220114504543e-14,
+        "firstRecovered": {
+          "x": 0.2265625,
+          "r": 0.28709769534846463,
+          "default": "Error: momentum branch D/S/A rejected",
+          "default_guess": {
+            "A": -0.007591042780052651,
+            "D": 0.9978984436732756,
+            "S": 0.9997971398203509
+          },
+          "trueMinA": 0.6356725709455279,
+          "trueMinD": 0.9960226195417603,
+          "trueMinS": 0.9997971398203509,
+          "rootRelativeResidual": 2.3150632334944755e-16,
+          "iterations": 3
+        },
+        "firstUnrecovered": {
+          "x": 0.171875,
+          "default": "Error: momentum branch D/S/A rejected",
+          "seeded": "Error: momentum Newton line search failed",
+          "default_guess": {
+            "A": -0.9867742378072519,
+            "D": 0.9979282625961403,
+            "S": 0.9997993311692638
+          },
+          "r": 0.2865239539342241
+        }
+      },
+      "last_accepted": {
+        "n": 0,
+        "j": 7,
+        "x": 0.1796875,
+        "r": 0.28658823568995334,
+        "minA": 0.14843399890960754,
+        "minD": 0.9961933010661288,
+        "minS": 0.9997991251280798,
+        "relative_root": 4.600228451908386e-16,
+        "height_l1": 0.0021451256823781916,
+        "height_2": -0.0020575427824519607,
+        "height_48": 1.1293923985748917e-07,
+        "mean_path_height": -0.0009874396786739683,
+        "forward_then_cut_units": 0.0033165491813113204
+      }
+    },
+    {
+      "inward_steps": 935,
+      "minA_at_step_endpoints": 0.02928754439000905,
+      "minD_at_step_endpoints": 0.9906852803813347,
+      "max_one_step_return_48_components_in_local_height_scale": 9.582160463456534e-06,
+      "stop": {
+        "kind": "backward-step",
+        "n": 0,
+        "j": 7,
+        "x": 0.173828125,
+        "error": "Error: momentum Newton line search failed"
+      },
+      "algorithm": "seeded",
+      "steps": 512,
+      "source_result_sha256": "4dccf24968320e3108839cc5387f8cd55dc0680c8ce978db9abda8cb8c657cf4",
+      "port_endpoint": {
+        "n": 0,
+        "j": 8,
+        "x": 0,
+        "r": 0.29963550656408056,
+        "minA": 0.9134167479685177,
+        "minD": 0.9927827787729726,
+        "minS": 0.9997510366708439,
+        "relative_root": 9.714962918859176e-17,
+        "height_l1": 0.002585149895490945,
+        "height_2": -0.0024319756012147007,
+        "height_48": -2.5734259372834826e-12,
+        "mean_path_height": -3.0080901639007864e-05,
+        "forward_then_cut_units": 2.2122536879354046e-13
+      },
+      "root": {
+        "recovered": 251,
+        "maxRecoveredRelative": 7.683608553870676e-14,
+        "firstRecovered": {
+          "x": 0.2275390625,
+          "r": 0.2871107860746658,
+          "default": "Error: momentum branch D/S/A rejected",
+          "default_guess": {
+            "A": 0.005350979802297472,
+            "D": 0.9978955750476486,
+            "S": 0.9997970868414489
+          },
+          "trueMinA": 0.6420312610502786,
+          "trueMinD": 0.9960178018627259,
+          "trueMinS": 0.9997970868414489,
+          "rootRelativeResidual": 2.976224736405524e-16,
+          "iterations": 3
+        },
+        "firstUnrecovered": {
+          "x": 0.1728515625,
+          "default": "Error: momentum branch D/S/A rejected",
+          "seeded": "Error: momentum Newton line search failed",
+          "default_guess": {
+            "A": -0.9644095527303717,
+            "D": 0.997929858331054,
+            "S": 0.9997993066295711
+          },
+          "r": 0.2865316969438336
+        }
+      },
+      "last_accepted": {
+        "n": 0,
+        "j": 7,
+        "x": 0.173828125,
+        "r": 0.28653952252270987,
+        "minA": 0.02928754439000905,
+        "minD": 0.9962078883754261,
+        "minS": 0.9997992823653804,
+        "relative_root": 4.577301579352048e-16,
+        "height_l1": 0.0021441789379365896,
+        "height_2": -0.002056254785458509,
+        "height_48": 1.2626063542874494e-07,
+        "mean_path_height": -0.0009888733806161412,
+        "forward_then_cut_units": 9.582160463456534e-06
+      }
+    }
+  ]
+}
