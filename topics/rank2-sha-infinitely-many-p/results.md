@@ -348,3 +348,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：所有原 last-prime Heegner 类具有同一个真实单位归一（2026-11-30）
 
 Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ−aℓ；统一真实全 circle 的 tame 根框后，Lℓ(y,z)=inv(Uℓy∪z) 无未定逐素数单位。对两个校准 core 的原双末类作两地全互反，先得原 κ_R=0，再得共同 c_R∈(Z/p^m)×。对任意其它深惰 ℓ，包括非 core 与局部读数0的情形，完整 raw 类严格为 c_R{Lℓ(P,Z)X−Lℓ(X,Z)P}。在单个真实旧 C 全 MW 除点匹配族中，Lℓ(P,Z)亦固定；保全部原 Artin fibers，但没有预设 varying-ℓ 几何只通过旧域。 [完整证明](results/R1084-one-normalization-for-all-genuine-last-prime-heegner-classes.md)。
+
+### R1082：真实 Kato 补角可整 norm 提升，原剩余杯积有唯一局部 Picard 读数（2026-11-30）
+
+第一 wild 层真实 formal 点包含 m_L⊂m_M 为 Z_p 饱和；全 usual0 的 PT 因而给完整 relaxed corestriction 满射，使原负 Kato z1 可沿整个 C_p 提升，故 a∪z1=0。对原 E 的任意 strict residual P，同一个 z2 的全局杯在 μ_pλ 中为边界：所用 Sha² 由 Cl_L[p]=0 消掉，是 torus 的群。负 S-unit 的完整 valuation 唯一消去全部固定坏位，保留规范 b(P)∈(L_p×/p)^−。实际 compact cone 计算得 <a∪z2,P_c>=½a_L(rec b(P))，等于已规范单位乘 log b(P)/π_L modp。这个原值的非零尚未证明，也未将普通全局连接零等同新单侧局部 cone 的提升。 [完整证明](results/R1082-one-kato-norm-lift-and-the-canonical-original-picard-cup.md)。

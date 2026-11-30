@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 f1bfe4de722c2fc66c6cd3ad99c637204cf6ba6a；私库 648e8988571f38157b3f09d93431077dfea460b0；2026-11-30 16:39:32 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:39:31 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 d87467662ddf27ab30f2783d608e5cf1cdaf8ca1；私库 533ab6131866fe8e69526c4fbb8d6192f57af65c；2026-11-30 16:40:33 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:40:31 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：全物理源的两个主方向
@@ -29,6 +29,7 @@ API读取（非pull）：公开 f1bfe4de722c2fc66c6cd3ad99c637204cf6ba6a；私�
 [两固定Kato](results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)：B_i=E_(137·19),E_(137·627)固定负Betti框；原η=χ−p全sum及真twist给exp*z_i=A_iω_(pn_i)。移动加性local log=Zp、usual0的整PT使同一z_i本原；Z=A2z1(1,1)+δA1z2′(1,−1)真一槽0另一2A1A2=固定常数·S(p)²单位。未冒称完整mixed源。
 原627/fullHall/p² companion诸完整首位详档。[wild第一层真控制](results/R1082-actual-wild-study-prime-axis-and-finite-kummer-control.md)：e=2p<p²−1使全部formal m的log等距；different 2(p−1)给Tr m_M=m_L及整normal generator。所有坏位真norm满，原usual0经p群下降使D/M及M·M_L wholeSel0，不宣L-wild ordinary或更高层。
 [整圆单位坐标](results/R1082-normalized-circular-class-for-the-actual-ramified-ring-tower.md)：真cor κ(1−ξ_rζ_r)⊗ζ_r∨⊗λ整norm兼容；有限k=(p+1)/2展开首位G(χ2508)h_L/k!单位，原KL整测度给同余。class group p′使此a生成反型整字符线，a_r精确切原conductor p^r proper环类p层；不外推椭圆点norm。
+[原杯的真读数](results/R1082-one-kato-norm-lift-and-the-canonical-original-picard-cup.md)：a∪z1=0；原strict P的唯一负S-unit归一b(P)给< a∪z2,P_c>=½a_L(rec b(P))，非零未付。
 **原study连接读数或真正mixed原E高阶源未付。**
 
 **p³ proper方向。** 原L=Q√−2、参考L0=√−274、原全137Gauss；P_t/λ0≡−tB。双支R沿O′/p粘、conductor pO′²、参考全期生成dual。真proper M=R²、M[t]=G_t(N)M饱和、两middle旧箭；f′/K′=√−959完整Pic迹残2P_old单位，共负L′非零。[原极化/点指数](results/R1082-exact-proper-polarization-and-common-heegner-index-at-p3.md)保两proper配对恰p²perfect、137 D†D单位、偶层Nek、GZ/Waldspurger全局部，得vλb_t=vλP_t=vλH_L。
