@@ -4,15 +4,17 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：d9e2fd50b8bd5275f3fe7b47898d6b4766ccc39c**（2026-11-30 13:49:40 UTC；API compare 30提交/79文件，两README无差异；不计pull）。最后成功真实pull为 **e12d64afff6ad7344e062d3475251befb2090088，2026-11-30 13:31:07 UTC**，公开Actions run46429182677/job141884030749日志确认；两README无差异，API读取不计pull。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：a14866c9b191d7d2be55a0e10bde2b4bfb648067**（2026-11-30 14:09:42 UTC；非FF后真实pull --rebase，两README diff为空）。最后成功真实pull为 **a14866c9b191d7d2be55a0e10bde2b4bfb648067，2026-11-30 14:09:42 UTC**，终端输出确认；两README无差异。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-执行环境：13:07后终端断开且复试无可用环境；原/tmp/serre-24b8836b-20261130g/repo的失联状态待恢复核对；R1530已由API推351c29ca4a，恢复后先核该提交再真实pull，防止重复。按根规8仅传小文本。非FF立即读新头、核规则差异并重建到成功，force=false；API不冒称pull。root独占main、代理只给blob，PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
+执行环境：已恢复CLI；新filter=blob:none/depth1部分clone在/tmp/serre-24b8836b-20261130h/repo，旧g目录随环境消失。R1530和R1537远端已确认，R1536失败调用未落main后才重建。每条结论立即commit/push；非FF立即pull --rebase、只读两README差异再推，循环到成功。root独占main、代理只给blob，PAT只CLI且不落文件；数学只公开Actions，本地仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-fourth-grid-Lame-arms.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-complete-norm-circle.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1536](results/R1536-original-shifted-norm-circle-and-two-oriented-ray-readouts.md)原裸挠全权矩以完整奇L值整化给δ^k b_k C_k；k1读同K₀反圆分线及q_p(2)，平凡矩精确为−[p]−[3]/4。真实移位和的Norm一平均覆盖全部k1…p−1，碰撞常数合成−3[3]/4n；同Z两射线分别保定向和剩余次数。负一位实际角部分为零，正一位的全高矩/角部分及q_p(2)=ρ=0均保，未排全分母。
 
 [R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
 
@@ -30,13 +32,13 @@ R1501/03/05/08/10/14/15的两真𝔡扭、坏位、全挠Norm、实际Weil尺度
 
 [R1535](results/R1535-original-complete-Pearson-forcing-and-two-positive-Cartier-inputs.md)同一G、H的全强迫降到N个整数平方；原端t0与末z_k保留，e0 iff整格总和零，第四值恰为(8)的全G_mΦ伴随读数。两真T_i的有限I_i给P2转置，完整B⁻ᵖ不得全局换1；正块中两个V_i由真实低两槽证独立，P3关系(10)仍含两个商L_i，未据独立性排共零。
 
-[R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)原P、C的完整Lamé留数给互异半格真权及单位总质量；指定对角U同时搬运原G、H，首列每格为有符号二项式，两个原零条件共用同一G乘法。全F′给实际第四读数的完整通量式(10)。e0下真密度Pearson缺项锁下一系数为单位；它与每个通量分母非零均不排第四读数为零。
+[R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)同一G、H经指定U与真实分离半格给全第四通量。全部F′、B0行及e0下Pearson缺项保；次首unit不代原第四非零。
 
-[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)两原读数恰取同一last-safe C的N槽，反序H给无p次歧义的双primitive。ω_C两端真余数±h且h为unit；扣完整(h/k)dlogF_Q后唯一有界R_C给全局D_C，必须保源补hB^kXⁿ。两指定配对为−e₀/2[Bᴺ]D_C F̄_i；原测试在两CM端皆零使对数余数贡献恰消，h单位不排两槽共零。
+[R1532](results/R1532-original-last-safe-Lame-input-and-globally-regularized-adjoint.md)同C的N槽、双primitive和完整两端dlog扣除给唯一D_C；保hB^kXⁿ源。两真测试在CM端为零，余数h单位不排共零。
 
-[R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)原HT₁=J_n、HT₂=Z经同一四次迹落物理Jacobi的N/N−2两层，非齐次top为unit；两单边伴随以完整t⁻ᵖ原函数与两端严格锁定。一般乘积保持四升点之迹，给两个指定配对的全部SS与两CM公式(6)，并保T₂的真实低端k阶。独立像和额外测试单位均不证明两原读数不共零。
+[R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)两原HT的四次物理迹与完整t⁻ᵖ伴随给全部SS/CM配对；T₂低k阶和四升点迹保，独立像不代原读数非零。
 
-[R1527](results/R1527-original-three-isogeny-short-binomial-square-and-five-marked-nodes.md)原三对应Hasse平方精确为J₀Σbinom(n,h)²s²ʰ；同一D的Laurent支撑两边均短于p，真实端D(−1)=0锁唯一常数。完整p槽化为短正部的三个读数，η±确由Frob对换。原固定前缀/P2与五个P3节点给含χ≠0的精确商空间判据；三阶子式非零足以排原门，未证全p必非零。
+[R1527](results/R1527-original-three-isogeny-short-binomial-square-and-five-marked-nodes.md)原三对应Hasse平方、D两侧短窗和真实D(−1)=0给全p槽；原P2前缀、五P3节点及χ≠0全保，未证三阶子式全p非零。
 
 R1521/23/25的actual sharp首p导数/源、全SS/B0/∞与三CM常数均保，P3后r_T不假非零；Q真p²+p+1极和O的p−1极不代原门不相容。
 
@@ -62,5 +64,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-各push完整pins见log及逐字前态；R1533 969be89895、R1534 8f49afebb7、R1528 7fcb246306、R1535 4fb2a8a835已推；R1537本条登记。
-global续R1538实际σ下降、全ordinary角色和原Ω首p分子；O1 R1539续同J两臂、旧ξ的真实物理同源/清极，不把Cauchy可逆代两个指定值；O2 R1536同Z真Norm一平均待核，R1540续共同f(G)标签的全球消元/高度。最近真实rules-sync run46429182677/job141884030749两README无差异，至少每小时续查。O0–O6全OPEN。
+各push完整pins见log及逐字前态；R1537 74c244c62b已推，R1536本条登记。global R1538实际σ下降、全ordinary角色和原Ω首p分子全文待核；O1 R1539同J两臂、旧ξ物理同源及真W两∞帧全文待核；O2 R1540共同f(G)相位、实二次/有理全局类全文待核并续实际同Z不相容性。新部分clone在/tmp/serre-24b8836b-20261130h/repo，已恢复终端真实pull；旧g环境消失，不存在待重推的本地提交。O0–O6全OPEN。
