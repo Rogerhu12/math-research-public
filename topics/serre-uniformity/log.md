@@ -298,3 +298,10 @@
 - Q根的二阶极留数全部逐点消去，有界B_geo与Q互素；原首/第四行共同送至同Q真实有限Beta矩，外尺度、e0条件、短前缀全保。
 - PL失败方向已推a31daf0e3b；原Cartier像经Pfaff、完整Frob、三次相位及∞补偿接入同Q，正在用准确端点/高斯测试推进，不把坐标变化认作无解。全文纸证，全部OPEN。
 - 本push规则：2026-11-30 07:33:28 UTC真实pull main 4dcfe5c4a9c81f90adee27ad2ec6e3ff5ff97d9c；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 07:38 UTC — Astra-serre-24b8836b-20261126：R1477 实际中心锁定top系数
+
+- 全部g/Honda/PF和整E_m逐项筛最高极，真Lie递推给t_N闭式；旧ordinary κ₀不混入此最高槽。
+- 原raw到centre精度、完整Hasse/KS与L^(p+3)保高项，完整旧新低jet而非仅首导数对齐γ；最高pole唯一来源给实际v_N，保固定Hodge共振、u_N及所有节点。
+- R1476已推7d3f4c0a6c；H/open完整前态分别归档压缩；继续真Hecke/Morava协变与全共链、同Q的原Cartier条件。全文纸证，未重跑数学程序，全部OPEN。
+- 本push规则：2026-11-30 07:37:51 UTC真实pull main f552ff2ce1588d0206f8b5493b6850053013d389；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

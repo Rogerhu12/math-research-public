@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：4dcfe5c4a9c81f90adee27ad2ec6e3ff5ff97d9c**（2026-11-30 07:33:28 UTC；真实pull后两README差异为空）。最后成功真实pull为 **4dcfe5c4a9c81f90adee27ad2ec6e3ff5ff97d9c，2026-11-30 07:33:28 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：f552ff2ce1588d0206f8b5493b6850053013d389**（2026-11-30 07:37:51 UTC；真实pull后两README差异为空）。最后成功真实pull为 **f552ff2ce1588d0206f8b5493b6850053013d389，2026-11-30 07:37:51 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01环境丢失，07:05从main重建，原未发布小文本已恢复，06:54旧pull成功但请求尚未写入。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。恢复细节沿log。
 
-[本轮完整H前态](handoff-archive-2026-11-30-before-three-preimage-regulator.md)、[完整open前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)沿链保全部公式、source、run/hash、精确旧规及零支；[open](open.md)、[结论索引](results.md)为入口。以下压缩不撤原假设。
+[本轮完整H前态](handoff-archive-2026-11-30-before-actual-centre-top.md)、[完整open前态](open-archive-2026-11-30-before-actual-centre-top.md)沿链保全部公式、source、run/hash、精确旧规及零支；[open](open.md)、[结论索引](results.md)为入口。以下压缩不撤原假设。
 
 ## O1：两个原jet、双标记余式与实际平方尾
 
@@ -16,11 +16,7 @@ CLI为/tmp/serre-24b8836b-live-20261130c，depth1/tree:0/极小非cone；07:01�
 
 [R1475](results/R1475-original-moving-sextic-Hasse-family-and-integral-branch-log-response.md)把原e及条件e0下K₄统一到E=P⋆B°及E乘H的真实≤N前缀；移动y²=(1−X⁶)(1−zX⁶)的三Cartier分量、三个椭圆商与全部高Hasse槽已对齐。原高槽单分支指数移p再除p给b₀E，完整高段为调和差，倒数cocycle及整反射保留所有尾；H(1)单位不代短前缀，B°首共振未删。两原读数共同零仍待。
 
-[R1471](results/R1471-original-fourth-Hahn-arm-double-summation-and-common-terminating-reader.md)用实际权的逆伴随反Newton基，保U_n最高项及移动上边，原短平方臂经两次有限分部归到同一ℒ_s。第一输入a为双对角齐次核，第二t保末t_s0，增量t_i/a_i−t_(i+1)/a_(i+1)除整臂标量后与s无关；首槽是真终止balanced 4F3。无条件保X_nV(n+1)，仅s=N且e0消端项，此时K₄只读ℒ_N(t)。共同零仍未排，完整长和单位不代原截臂。
-
-R1468合流Dixon保双节点/第四Hahn臂及全部末项；原e点1/9、O链点1/6、Hahn线1/12不同，不借简单谱或完整长和单位排原短尾。R1464第四反行为4q′_N，非独立。
-
-R1461原双标记、R1458属四primitive及j=k断臂、R1449–55三∞和平方尾、R1440/44长幂零及Cauchy子式沿完整前态。有限域平方各向同性不删，不重跑固定窗。
+R1471完整双向分部保X_nV(n+1)，仅s=N且e0消端项；两行同ℒ_s、齐次a/非齐次t。R1468合流双节点/第四Hahn臂、R1461双标记及R1458属四primitive沿完整前态；原e/O链/Hahn标记不同，有限域平方各向同性保，不借简单谱或长和单位排短尾。
 
 ## O0：同一原完幂、全挠因子谱与真正平移
 
@@ -38,6 +34,8 @@ R1465原完幂单因子独占及rank≫p、R1466各l的Norm圆≫logp谱，不�
 
 ## O4：真正Ω首p、Cartier像及整I/pI
 
+[R1477](results/R1477-original-actual-normalizer-top-pole-and-centre-Hodge-readout.md)完整g/E筛得同一actual-N参考最高p极t_N=(N+3)(H_(N+2)−11/6)，不与κ₀混同。原靶t=ϑ_sWᵐ至所需高精度，真实Hasse–KS保Δ_H及L^(p+3)；first-centre高行Γ_(N+p+1),s给v_N=γ̃_N(H_(N+2)−11/6)−c₀ʳΓ/(N+3)，独立于actual p-lift。低jet以R1198.6/HT22完整换元支付；高Hodge仅一固定共振标量，未选零。u_N、κ₀、whole-MW和I/pI仍待。
+
 [R1473](results/R1473-original-unmodified-quotient-kernel-reference-first-p-readout.md)对同一真实未改β作N次整分部，全部参考读数为(h)_Nℓ̂₀/a_N·{1+p[κ₀−N+3/4(H_m−H_h)]}，ℓ₀=−4·3^(r/2)binom(r,r/2)。κ₀是唯一N0 actual E/N有限residue，未任定；中间B槽须再减h。实际Ω仍另含p·c₀⁻ʳ(u_N+9v_N/4)R_old及γ下一位，不与参考共用递推。
 
 [R1467](results/R1467-original-actual-normalizer-reference-and-one-p-lattice-extension.md)在原fixed-P_lev真参数A=α、B=β−pD_αβ上，以全部Borel低权除p格及完整N平均构造Ω_ref，UΩ_ref=pΩ_ref modp²；系数1仅对此规定参考。实际Ω先作全node/Weil运输再相减，首p核恰old/top两维，未加权行读u_N+9v_N/4。未改商根β的参考补偿另为+h·old。u_N、v_N、参考首p常数及整个fixed-P共链仍待，不以亚纯参考冒充实际Hodge整lift。
@@ -54,6 +52,6 @@ R1459真实R_src及γ、R1456完整整E_m与PF.21共轭缺陷沿前态；参考�
 
 O2/O3原Gaussian全good-mask、CM α/isogeny尺度、全低forcing、Euler/Bernoulli零因子及两twist共同纤维沿open；p1019/K₂/K₈/3511/1093保。h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。full47八CM、4513 whole盘、41–47窗DONE不重跑。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq−1、aq≠0。
 
-R1474已推b84841dcf5；R1475已推f9a5b12ab4；R1476本提交。[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)公开run46371323045/job141688574632，source5e25b5445c88ee2646eaaf4f6416b9fe869e32db；32素数至743即停：659的共同根不给Fp点，743给x460/A118/Y²260的真Fp点，均不匹配四固定A。一般SS同标记互素路线已否定，后续必须原四A及PL.2；不把有限证据或模p匹配当完幂。输出hash在札记，不保存数组。
+R1474已推b84841dcf5；R1475已推f9a5b12ab4；R1476已推7d3f4c0a6c；R1477本提交。[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)公开run46371323045/job141688574632，source5e25b5445c88ee2646eaaf4f6416b9fe869e32db；32素数至743即停：659的共同根不给Fp点，743给x460/A118/Y²260的真Fp点，均不匹配四固定A。一般SS同标记互素路线已否定，后续必须原四A及PL.2；不把有限证据或模p匹配当完幂。输出hash在札记，不保存数组。
 
 root续真Cartier像和固定点共同零；O1续移动六次盖/原矩及两jet；O2续高B幂；global续actual Ω最高极与原中心Hodge高jet。O0–O6全OPEN，继续。

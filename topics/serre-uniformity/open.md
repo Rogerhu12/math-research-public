@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)逐字保全部旧公式、来源、运行 pins、零支及历史链；[HANDOFF](HANDOFF.md)记同步。已登记项不重算，以下压缩不撤任何条件。
+[完整前态](open-archive-2026-11-30-before-actual-centre-top.md)逐字保全部旧公式、来源、运行 pins、零支及历史链；[HANDOFF](HANDOFF.md)记同步。已登记项不重算，以下压缩不撤任何条件。
 
 ## 原最低型：准确未付入口
 
@@ -26,25 +26,7 @@
 
 [谐二次双平移临界札记](notes/2026-11-30-original-harmonic-double-translation-and-two-critical-normalizations.md)完整核v²z⁻²的e层及v²N(z)⁻¹的p(p−1)、e+p−1两层。绝对B^(p−1)D^(p−3)X(P)=0已由原Ψ(P)/Ψ(T₆)和6G_e(T₆)=(2^e−1)(π^e−1)G_e(O)支付；G_e(O)至多一重p分母。后两层为4e²F^p、4e²F，恰匹配(1+bϖ^(p−1))^p；不能孤取晚层迫F0，亦未处理更深层。
 
-[R1466](results/R1466-original-norm-circles-short-augmented-relations-and-spectrum.md)同原𝒜_t=∏_(Nv=t)u_v（±计二）降全实循环J、[J:Q]=p−1，pth根亦降J。圆加法能量≤3(p+1)²及Norm一频轨给均匀Fourier O(p^3/4)，矩形误差O(p^3/4log²p)；仅删O(1)异常圆避对数奇点，原圆均值误差O_d(p^31/32log³p)。增广零的非零整数pth关系须ℓ¹>c_dlogp，U²−1乘积公式保有限/实坏位总高度。每个l|p−1分别迫≫logp条l-primary满阶Norm角色，与R1465忠实谱不交；不保证同一组全满阶、指定两低权或全Zsplit。
-
-[R1465](results/R1465-original-torsion-factor-height-gap-and-faithful-Cartan-spectrum.md)同原B_p=Z^p>1的u_v=(A−X(V_v))/(2−X(V_v))均虚单位；一个原ℓ的共轭位逐标签独占，故任意非零整数乘积非根单位。固定7的一个K位Frob及逆元处理给所有非根U∈D高度≥((log7)/2−log2)/8；单挠因子高度有界，真pth关系ℓ¹≥c_dp。子集计数给rank≫p；整数筛子E=∏_(l|m)(1−g^(m/l))、不交支集及2^ω(m)=p^o(1)给≥p^(1−o(1))个忠实Δ角色。f_v同界，不保证指定harmonic角色或全M在Z分裂，不与单位秩臆比。
-
-[R1463](results/R1463-original-harmonic-quadratic-translation-and-two-supersingular-layers.md)把L_b[F_Q]=4Q(b)[Ψ_p/c_p]付到全部Fp二次型。非Norm v²/v^(2p)分Fp基用真整数幂，常数只降K₀，PID和全部素位赋值锁−4[c_p]；全P+V在每个同Z位消失。中心harmonic像或0或真实维2，非零时给p²全分裂，和非零Norm中心独立。外/内W张量的真首层I_−=e−2p、I_+=e−2（2I_−>e）由原B^(p−3)D^(p−3)X及B^(p−1)D^(p−5)X在P减T=(0,1)的差检测，系数均−4e。未认定指定A至少一层非零，也不把两层零代全球像零。
-
-[固定一次收缩](notes/2026-11-30-fixed-mixed-derivative-and-signed-six-point-linear-contraction.md)已在特征零证原混合导数h_j与真六标记一次列s_i的同S₃配对Σh_js_i=0：两三根的中心不变量J_h+J_s=1/6，唯一正交配对必为原等变标号。只封闭这条r1形变差路线，不消SX.6–7平方横坐标条件，也不排τ0/混合a=1。
-
-[R1462](results/R1462-original-quartic-norm-translation-and-same-cusp-cyclotomic-ratio.md)原Norm平方函数的全五阶差零给真实总次数≤4，CM旋转及全部有限赋值锁L_u²[F₂]=48N(u)²[Ψ_p/c_p]。原D盘值遂为N(u)Λ；真倍二除子式保2D首项与γ(0)=[2]−3[t]，原[2]/[π]分布确定Λ=−2H₁。中心全球[F₂(P)]=β₂C_−2，在每个同Z位β₂C_−2=−6nH₁（N(b)=3n）。故QM.3化为3M_(p−3;cj)=(4β₂/3−26/(9δ²))C_−2+8n²[2]。β₂0或β_P非零皆迫C^(3)_−1在全Z分裂；β_P0、β₂非零及各局部全零仍保。
-
-[R1460](results/R1460-original-quadratic-norm-translation-and-full-denominator-splitting.md)对原Norm一次权函数F付L_u[F]=4N(u)[Ψ_p/c_p]；除p后的偶p挠除子为主，CM旋转把常数二次型降N(u)K₁，全部2/3/p赋值锁K₁=4[2]/3+[3]=−4[c_p]。同一DP.1使全部P+V的值为仿射Fp线性；每个原ℓ|Z处全部p²点的类同时为零。中心全球[F(P)]=β_P C^(3)_−1，原N.3与满3p奇Bernoulli首层给(β_P−1/(3δ))(−3πB_(p−2,ε)/2)=eΓ_M^(−s)d_s^M(A)，s=p−2。未除β_P、Bernoulli或τ；β_P0支与局部全零均保，未证仿射三方向独立。
-
-[R1457](results/R1457-original-even-division-translation-and-rational-Tate-residue.md)对偶除法函数f、任意k有理p挠V，由平移比常数类的加法性和偶性证明f(U+V)/f(U)是真pth，不须全p挠或µp。原每ℓ|Z仅在固定二次域唯一提升P̄得V、D=P−V，ψ_p(D)首项和Tate j首单位给[ψ_p(P)]=[2]+[3]/2；同一Q₆的DP.1给−[2]/3−[3]/4，所以2^16·3^9在Qℓ为pth。此为加号新零式，旧MJ.9差号右边不可直接置零。与两固定混合单位给真次数p³扩张全Z分裂；c₀0时2/3分别split而次数p⁴。负一位有理单位本已自动，未证明给定Z有违例素因子。
-
-[R1454](results/R1454-exact-cyclotomic-coefficients-of-two-Mordell-norm-moments.md)在原E₀、原Weil发生元及δ=logζ e_p(V₁,[ζ₃]V₁)下付全球H₁=C^(3)_−1/(2δ)、H₂=13 C_−2/(9δ²)。移位格Green核由Poisson/Mellin定标，原X除子给精确−1/2；完整Norm特征Epstein分解为6p^(2s)L(s,θ)L(s,εθ)。全部复嵌入同角色、Dirichlet单位格单射与p整性/根单位投影把比例送回真正全球Kummer类，未除任何局部对数。两个有限和给−1/12和−2/9，原sigma/Legendre锁奇权Weil号；同Z的(QM.3)/(SX.5)可直接代明确常数，指定局部全零仍保。
-
-R1433–52同原高Norm/六标记/固定混合单位与全部当前公式逐字保于[本轮前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)。R1433仅排四固定域同指标c12=0；R1434仅r下界，一般D/U和n/B仍无界。R1435–36真混合rank2 Kummer全Z split尚无违例素因子；a1只迫τ0，c₀/c12/三同源c分开。R1437原全单挠因子同Z虚单位及指定四A系数未付非零。R1439十二源五迹、R1441全部B/κ与无τ高权、R1443固定偶权真实生成均保，固定权阈值不外推增长权。R1445固定L_d与最高κ^(2r)恒消不排实际κ；R1448原Qc/P范数不同，h=3nν，全部两行常数、非连通零和Weil号保。R1452真6p/σ_L得(κJ+3κ²S)∧W=0且S非恒定，W0/S∥W/κ0与本位全零仍开。
-
-原一般射线/类群/Heisenberg和高度边界同沿前态：R1412的¼+¾预算恰满，R1415权34常数不足；R1426自动sl₂/Robert不添障碍。全部τ0、Bernoulli/Wieferich、变化域及原两twist共同纤维保留，未把四固定M_d代全部E。
+R1465原完幂给rank≫p但不指定谐权；R1466各ℓ的Norm谱不保证全Z分裂。一般D/U、n/B无界，四固定M_d不代表全部E；R1412的¼+¾预算已满，R1415高度不足，裸ψ/Robert/Heisenberg不另成障碍。全部固定m限制、局部全零、class/Selmer/Sha中间门及撤回的JKP/Zhang立方CM断言，逐字保在[完整前态](open-archive-2026-11-30-before-actual-centre-top.md)。
 
 ## O1：原两jet及真实p进位
 
@@ -97,6 +79,8 @@ R1377六点迹Z与GR迹B任一aZ+bB挠关系（a≠0）须6|a|+2|b|≥1+√((p�
 R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic例外沿逐字前态；h3十六域至8788已于run46212590954完成，h4(1012,43)不称存在；S₄(D568,q11,a2)=82勘误保留。p≡1(3)的有效|D₂|下界与五固定域的全部m|2pg同模范围不扩大到变化D₂。B与原n无上界，首/次标量退化仍保。
 
 ## O4：同一actual格、完整MW与指定CM盘
+
+[R1477](results/R1477-original-actual-normalizer-top-pole-and-centre-Hodge-readout.md)完整g/E筛得同一actual-N参考最高p极t_N=(N+3)(H_(N+2)−11/6)，不与κ₀混同。原靶t=ϑ_sWᵐ至所需高精度，真实Hasse–KS保Δ_H及L^(p+3)；first-centre高行Γ_(N+p+1),s给v_N=γ̃_N(H_(N+2)−11/6)−c₀ʳΓ/(N+3)，独立于actual p-lift。低jet以R1198.6/HT22完整换元支付；高Hodge仅一固定共振标量，未选零。u_N、κ₀、whole-MW和I/pI仍待。
 
 [R1473](results/R1473-original-unmodified-quotient-kernel-reference-first-p-readout.md)对同一真实未改β作N次整分部，全部参考读数为(h)_Nℓ̂₀/a_N·{1+p[κ₀−N+3/4(H_m−H_h)]}，ℓ₀=−4·3^(r/2)binom(r,r/2)。κ₀是唯一N0 actual E/N有限residue，未任定；中间B槽须再减h。实际Ω仍另含p·c₀⁻ʳ(u_N+9v_N/4)R_old及γ下一位，不与参考共用递推。
 
