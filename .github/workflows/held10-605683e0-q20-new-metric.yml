@@ -1,4 +1,4 @@
-name: Held10 full joint Cartesian cap fields and continuous actual curvature and normal-chord reach
+name: Held10 true q120 six-jet join and both coupled physical-height seam spectra
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-regular-cap-chords
+  group: held10-605683e0-q20-regular-cap-join-spectrum
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: b6e650e05c0c5006f3cef3efa36a97599bfbf1a2
+  RULES_READ: 5cceb292bb5fee0e0349824da66d0244fae5e1d3
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -26,11 +26,15 @@ jobs:
       matrix:
         include:
           - level: q120
-            joint: '15370794055'
-            cert: '15371624947'
+            cut: '15372366600'
+            cut_run: 46406887770
+            packet: '15370794055'
+            packet_run: 46404846129
           - level: q145
-            joint: '15370719165'
-            cert: '15372029397'
+            cut: '15372029246'
+            cut_run: 46406351160
+            packet: '15372029397'
+            packet_run: 46406555565
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -53,35 +57,46 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ matrix.joint }}
-          run-id: 46404846129
+          artifact-ids: ${{ matrix.cut }}
+          run-id: ${{ matrix.cut_run }}
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/joint
+          path: ${{ runner.temp }}/cut
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ matrix.cert }}
-          run-id: 46406555565
+          artifact-ids: ${{ matrix.packet }}
+          run-id: ${{ matrix.packet_run }}
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/joint-cert
-      - name: Bind the continuous certificate to the submitted joint field and prove its true curvature and all same-cap pairs
+          path: ${{ runner.temp }}/packet
+      - name: Bind the true 4096 physical positions and jets
         run: |
           python - <<'PY'
-          import os,hashlib,json,sys,subprocess
+          import os
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);f,=(t/'joint-cert').rglob('certificate.json');out=t/'complete'
-          out.mkdir();assert json.loads(f.read_text())['field_sha256']==hashlib.sha256((t/'joint/cap-field.npz').read_bytes()).hexdigest()
-          subprocess.run([sys.executable,d/'regular_cap_chords.py',f,out/'actual-curvature-and-chords.json'],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);p,=(t/'cut').rglob('cut-cartesian.npz');(t/'port').symlink_to(p.parent,target_is_directory=True)
           PY
-      - name: Develop the complete 1025 by 768 Cartesian pole disk of this same coupled pair
+      - if: matrix.level == 'q120'
+        name: Independently compute the true q120 same-material six-jet discrepancy
         run: |
-          python "$DIR/regular_cap_component.py" --joint "$RUNNER_TEMP/joint" --out "$RUNNER_TEMP/complete"
+          python "$DIR/regular_cap_join.py" --joint "$RUNNER_TEMP/packet" --port "$RUNNER_TEMP/port" --out "$RUNNER_TEMP/jet"
+      - if: matrix.level == 'q145'
+        name: Restore the previous complete q145 discrepancy
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP']);p,=(t/'packet').rglob('verified-join.json');(t/'jet').symlink_to(p.parent,target_is_directory=True)
+          PY
+      - name: Measure mean, all nonconstant height modes, Cartesian normal and tangential discrepancies
+        run: |
+          python "$DIR/regular_cap_seam_modes.py" --join "$RUNNER_TEMP/jet" --port "$RUNNER_TEMP/port" --out "$RUNNER_TEMP/seam-modes.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-actual-joint-disk-chords-${{ matrix.level }}-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-full-coupled-seam-${{ matrix.level }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/complete
+            ${{ runner.temp }}/jet
+            ${{ runner.temp }}/seam-modes.json
             ${{ runner.temp }}/new-tail-rules.txt
           retention-days: 7
