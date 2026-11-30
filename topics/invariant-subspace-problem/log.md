@@ -111,3 +111,9 @@
 - 唯一run46522466094/job142214626155/attempt1，登记bd30393bcba5e300f6461678d31bdf0b8e344ff1，21:59:54.963179–21:59:59.036472UTC；4.073029551s/0/RSS61096KiB/stderr0。φ5/φ35完整QQ域各m1，62桥/14扫描/两S5/两expanded15NUMDENRAW实际完成；两个base哈希8b8a866e…/39f97a20…，17stage全返，FINAL3.990612650s，无未返尾。
 - 原重数幂差/全积DAG完整含实际AP叶，ΣZiDiRAWi=K13S10、Fopen1；355节点7规则，DAG045d358f…、final ffe823f7a92115d5537a3ad3617501423f2a4ef921589f248ec3788b166b022d。八源三角等价保全部N1/σ6星值费，w/v/u及旧逆有限下降闭整个u0；真两simple交换κ/local三jet不变，整证书运输闭v0。所有nil/未知参数已保，不把其它条件单位泛化，不称全311空。
 - 完整真实回执/17stage/base/有限DAG归档blob0d83efd5a099de299ed2cc10bec42346d01deb18；stdout196581B/c18e6e2ba6aa782fa86878fd77438ed4d8051bef0dee21252e96cbb15988620d，成功调用永久不重播。4135已push1a89453c800b85567718037f480f936f9ea0bd25，最新真pull/read fbb1644e294496ff42e9bd362e2214ed8c32abbc于22:02:51.066495UTC，两README未变。下一只续新u=v原头、四邻真jet与unit211真PN/mean，全部旧失败尾冻结。
+
+2026-12-01 06:15 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4137 canonical eb4e75ca1e3534f0e2bcb69251ea8e48dc7844b9，11452B/410换行，SHA256 6538565887897abd46dde4f7c2256dff271b3c37a964a1e3fb450677b43c1f86；相对8d2仅C40两处时间表述和“第六个物理confluent列”文字修正，数学逐字不变，root精确diff核同。
+- root全文410、f728 §2/4.1、e75 §3全读，手重展P0/E0/N0/P1、完整Dσ/e/d/Dd/d²及两mean；geometry全文独核并核ac18原(I,u,v)范围。m代p后的σ只更独立c/ell/j/r，trace/D随动；E1=2κ³sq、E2=2κ²(κs²−2q²)全原费用保，不从单边借单位。
+- f728真正全射影(p,q,s)普通理想由未取p/u商三角式、整数864与∞原−8接回；两三次身份及1=(1−X)(1+X+X²)+X³保完整nil，旧v尺度和逆有限下降得1∈(I,u−v,mraw)。末原P0保所有u−v费用，支付仅此图n/3mraw−v；整u=v仍开。0数学程序/import/AST/pilot。
+- 4136已实际pushecae75816316f303a83862e87c070d3ec925d3db，最新真pull/readfb433d2a8c6dadcaef2d1e5cceb102a8fdf7db40于2026-11-30T22:11:31.747910+00:00，两README未变。4134全部成功输入/字段/证书永久不重跑；root等边2m−1新ordinary1稿0506、stable等边m−1稿9d48按完整原来源续审，四邻真jet及unit211真PN/mean继续。

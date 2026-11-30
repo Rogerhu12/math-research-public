@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／等基边整零首均值头 ordinary 排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-zero-first-mean-head-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-zero-first-mean-head-ordinary-exclusion.md)。完整两个mean给(q,s)三次理想，旧全射影三jet普通单位接明确立方终端；等边mraw、b+c和3mraw−v付款，全厚度保留。
+
 - **unit311／整个单基边零面及真实交换面 ordinary 排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-one-base-edge-zero-C40-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-one-base-edge-zero-C40-all-fields-original-multiplicities-ordinary-exclusion.md)。全C40两完整常数域、原重数与十五原值证书给K13 S10，经完整恢复/尺度/旧逆下降闭u0，再真实B/C交换闭v0；u、v各为原单位。
 
 - **unit211／真 A² jet 的三中心行共同头与 B 三图恢复** — [R150-appendix-unit211-marked-cubic-entire-zero-true-A-square-jet-center-row-linear-head-cover-and-B-recovery.md](results/R150-appendix-unit211-marked-cubic-entire-zero-true-A-square-jet-center-row-linear-head-cover-and-B-recovery.md)。实际值及一阶jet给共轭行ordinary1，再返三一次头的单位理想；每图B及其它全条件同点恢复，未判空。
