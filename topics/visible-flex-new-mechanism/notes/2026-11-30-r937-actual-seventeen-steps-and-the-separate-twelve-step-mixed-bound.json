@@ -1,0 +1,70 @@
+{
+  "source_runs": {
+    "twelve_remaining_mixed": {
+      "run": 46337777238,
+      "job": 141581993846,
+      "head": "119366adc7164028cff26232af026487205cd68c",
+      "shape_run": 46335265441,
+      "complete_cover": 2592,
+      "previously_passed": 2585,
+      "newly_tested": 7,
+      "newly_passed": 7,
+      "unresolved": 0,
+      "all_times_both_orders_and_signs": true,
+      "held_macro": true,
+      "grip": true,
+      "artifact": {
+        "id": 15340123435,
+        "bytes": 1153,
+        "sha256": "db18d5ca34b6e3a4a68f67a4b408c1de01d415382b9ff603516a37b26b8b754f"
+      }
+    },
+    "actual_seventeen": {
+      "run": 46337777503,
+      "job": 141581994787,
+      "head": "119366adc7164028cff26232af026487205cd68c",
+      "actual_new_spatial_updates": 5,
+      "actual_total": 17,
+      "eta": [
+        0.7057044523527316,
+        0.736223446624668
+      ],
+      "rms": [
+        0.32467775034658686,
+        0.3436883769773724
+      ],
+      "sampled_curvature_radius_ratio": [
+        0.8852061464696865,
+        0.980313466087569
+      ],
+      "sampled_signed_ball_slack": [
+        5.118414372895508e-13,
+        1.101957067262127e-13
+      ],
+      "artifact": {
+        "id": 15340214403,
+        "bytes": 74861,
+        "sha256": "4f0d8140dd02255fde9fcf58c84b97246c40c7ca7b6518f9b8bb39d8e9ca120f"
+      }
+    },
+    "original_metric_gauss": {
+      "run": 46337105175,
+      "job": 141579860958,
+      "head": "22dc8a5518309fefd92590897b76696d71c8bd7c",
+      "points": 36,
+      "examined": 1032,
+      "passed": 301,
+      "pending": 442,
+      "witness": null,
+      "exact_excluded": false,
+      "whole_upper": false,
+      "near_excluded": false,
+      "artifact": {
+        "id": 15340782851,
+        "bytes": 18872,
+        "sha256": "e9d9ed0748128100083c307b1db9f7bc8349e9d179a020f7e6fef58ee3f4646c"
+      }
+    }
+  },
+  "scope": "The twelve-step all-time mixed result applies only to that physical shape. It is not transferred to the seventeen-step shape. The seventeen-step metric numbers and moving self-contact checks remain finite sampled measurements. No qualified closed isometric family, complete reach proof, or original-metric exclusion follows. New physical work continues from the actual seventeen-step state. The intrinsic Gauss continuation consumes only the 442 unfinished radial cells."
+}
