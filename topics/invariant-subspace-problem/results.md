@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整κjet／真实邻值加权的η一次普通等价与完整四mean同点参数式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-neighbor-weighted-eta-recovery-and-full-mean-scalar.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-neighbor-weighted-eta-recovery-and-full-mean-scalar.md)。旧单位头一次恢复η，真实Vandermonde反回三κ行；全四mean之一准确变为显示Eκ，完整矩/非邻/尺度费用回原，另三mean及同m/K节点全保。无新计算、未知头或空性断言。
+
 - **全单位3+1+1两基边零面／两个普通单位头、完整三参数恢复与固定K两关系** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-three-parameter-recovery-and-fixed-Gram-relations.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-three-parameter-recovery-and-fixed-Gram-relations.md)。付w−r及实际F恢复头，Λ用全τE/已付V恢复，保EB/EC的ν交项；实际六余式与两个完整曲率的K关系均带原普通误差。未刊漏项已纠，未报空/有限或自由参数可实现，数学0。
 
 - **整marked三次零面／唯一实际二次N、J的R²BS²除子与三个剩余原mean位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-unique-original-N-J-double-root-divisor-and-three-remaining-mean-position-rows.md](results/R150-appendix-unit211-marked-cubic-entire-zero-unique-original-N-J-double-root-divisor-and-three-remaining-mean-position-rows.md)。真实B一jet唯一恢复N交叉，九系数与三mean/EZ双向返回原方程；支付真实Hessian、JA/JC并保first-germ value费用，未报空性或新增外部mean，数学0。
