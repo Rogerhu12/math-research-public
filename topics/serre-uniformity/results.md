@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原自然零处的新扭迹与两个斜率（数值证据）**：[新扭迹精确结果](notes/2026-11-30-original-twisted-halfpoint-trace-probe-outcome.md)：run46398975769/job141780181213成功；实际惰性p131,t9的TH3余数262、E/p=2，Jnat93/Jtw114，定向n_p15130和全部整性通过。旧自然D/p0未重算；仅此新必要式有限见证，固定全球例外未逐p支付，不外推或重跑。
+
 - **原扭半点包的Hilbert配对与定向Frobenius迹（已证明）**：[R1499](results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md)原两扭倒数包全p外虚单位，四p位同二次符号给各包自正交，无新秩/Sha假设。真实CM [r_i]消浅，AH深J读数保σ；μp反号锁Trace条件。TH3为定向n_p的K₀有理三临界迹，n_p符号由真实Frob定；TH4与原χ₁/χ₂/χ₄共δ且不反除Jtw，全部零支保留。统一排原四点仍待。
 
 - **两个原Miller仿射行与第二类原函数的首p共振（已证明）**：[R1497](results/R1497-original-two-Miller-affine-rows-and-second-kind-first-p-slot.md)原R_c/(3κUP)=Z₀/(A₁²f₁)+V/(δU)，全部SS主部及真−Q留数保留；两个指定G均有共同−β₀/A₁²，可联∞行且不除V_p。真正补原函数首p槽为δ(3H_a−2H_N)/(3κγ^(p+1))，在G₁恰贡献χ(3H_a−2H_N)、G₀无；完整Ξ′还保指定C/P槽−6及全部高尾，不以调和和预设单位。

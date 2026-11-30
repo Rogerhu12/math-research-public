@@ -484,3 +484,10 @@
 - n_p首位精确u^((p+1)/2)，按该位Hensel到p²；新Jnat/Jtw由同Q_m′/p!读取。旧自然D只引用已发表run的零值，明标未重算，未扩任何窗口。
 - 脚本2b455fd8cb334c9f511c036beb266981ab06eccab0ddaff5a98cb3824b99752b已在环境失效前仅写文本/取哈希；没有本地数学执行。R1499已推9483099eb6，沿既有公开workflow触发，不存数组/artifact，固定全球例外未逐p支付。
 - 本push规则：2026-11-30 10:19:48 UTC按根规8仅GitHub可用的小文本fallback读main 6efe357cc925c135e09e791ad3fa4db8a9153427，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:33 UTC — Astra-serre-24b8836b-20261126：原自然零处的新扭迹结果
+
+- run46398975769/job141780181213真实success；source0c322dbfb0及脚本/数学SHA完整入outcome，全部整性与低Q_m身份通过。
+- p131,t9,d43原惰性点，真实范数15130，TH3两项2763/2501给余数262、E/p2；Jnat93/Jtw114。旧自然零只引用未重算，不混两个读数。
+- 只排该点两个算术同余同立，固定全球例外未逐p支付，未宣布uniform或原曲线排除。H完整前态归档后缩短旧入口；继续全源Hermite、固定扭参考及actualHodge，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:31:08 UTC按根规8仅GitHub可用的小文本fallback读main 89130e01b878d7f487bb31367e4805eac2815d51，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
