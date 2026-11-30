@@ -1,8 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "science": "4cb34501e48218a65f0844d33079b6e22c31ac8e",
-  "workflow": "d03b9c57044c9ff0f8ecd501b18b15afda5a155a",
-  "predecessor": "46370845197/141687050823",
-  "purpose": "Retain the actual f7/a762/edd843 lineage when reproduced. The previous 96-span direction was not validated. Run the sparse-site k96 six-jet fixture before reproducing the additive 64/96 same-input nonlinear continuation. No arrays uploaded.",
-  "utc": "2026-11-30 07:12:14 UTC"
+  "science": "6af8507bf4077a6e80ae4ab51af053fbc9c1cf07",
+  "workflow": "20e4602944d29fa10eb80a318bfcf0f64a71a2e0",
+  "purpose": "Compute a positive directed eigenvalue bound of the entire h24 initial bridge metric over its exact radial pieces and all angular sectors. Bind both reflected collars and disks, shortened arms and complete true initial material source. No harmonic solver or ancestral LP.",
+  "utc": "2026-11-30 07:17:27 UTC"
 }
