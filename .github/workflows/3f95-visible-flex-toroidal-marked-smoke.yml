@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
           mkdir "$RUNNER_TEMP/r395"
-          git archive db596a625c9a56cf994e3cbf6152e75a9df1a774 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 6d363ba24b15f18adbc88f79ca84fcca0b860666 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -75,7 +75,7 @@ jobs:
           4a3f92bf73cccc29ad96820769eba49248b022e86726a2b5e38889547e1daf8e  3f95_short_waist_parallel_metric_refinement.py
           55f7bf4beeee3e02c4acb1195f63feeb90a92c22d9c9ad6c53b7a63483965e02  3f95_short_waist_sixfold_parallel_refinement.py
           77cca5869322674c65703a7b8c003838b4e7a9ceba48dabfb7e4f00b78337808  3f95_short_waist_free_parallel_shapes.py
-          a35aad9d73a2bd62efa3c1d05bba12ac479ac7120767379c6f60bd73d394de38  3f95_short_waist_exact_parallel_meshes.py
+          7607f717cc52adb4978cca6c14a34afcbf8f21879f8ed626d79a846ddfa67df2  3f95_short_waist_exact_parallel_meshes.py
           CHECK
           python -u 3f95_strong_waist_cooriented_full_seed.py
       - name: Evaluate all six actual jets, the original full metric, curvature and marked equator
@@ -87,6 +87,8 @@ jobs:
           set -euo pipefail
           python -u "$S/3f95_short_waist_parallel_metric_refinement.py" "$RUNNER_TEMP/parallel14.npz" --spans 14 --steps 8 --rad 39 --angles 47
       - name: Export the actual three closed meshes and check their oriented decimal facets
+        id: closed_meshes
+        continue-on-error: true
         run: |
           set -euo pipefail
           field="$RUNNER_TEMP/parallel14.npz"
@@ -105,3 +107,6 @@ jobs:
           field="$RUNNER_TEMP/sixfold.npz"
           coefficient=$(python -c 'import hashlib,numpy as n,sys; print(hashlib.sha256(n.load(sys.argv[1])["c"].tobytes()).hexdigest())' "$field")
           python -u "$S/3f95_short_waist_free_parallel_shapes.py" "$field" "$RUNNER_TEMP/full-shape.npz" --expected "$coefficient" --rad 41 --angles 51 --steps 10
+      - name: Report the independent three-frame verification status
+        if: always()
+        run: test "${{ steps.closed_meshes.outcome }}" = success
