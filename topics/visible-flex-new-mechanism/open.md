@@ -130,3 +130,7 @@ H10 [同一可积高度的有限精确Gram带](results/R935-finite-single-axis-G
 ### R938：首W和指定中径上的任意法向整锥排除
 
 R938 首W在原中径m处的[全径母线锥排除](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)已完成到任意法向：左肩长度迫T·e>−.064；同一锥顶C=W+RT、R<4.32，整右硬圆必须落B(C,R−.174999)，其反向点迫相反严格不等式。只排首W/m/全径cone类；不同s*、不同W和非径母线仍开。
+
+### R938：同一实际测地线的见证处共同转向
+
+R938 [同一测地线在宏观见证点的转向预算](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)已证明：允许三Gram各1e−6时，实际短测地线在见证纬度距W<.034；两端与穿过P的共同转向产生四段互不重叠角损失，内部代价2F(θ/2,h)，仅扣一次.034|u−v|。同一源相/两硬端同时使用；精确g可直接P=W，近等距不假定材料经线是测地线。
