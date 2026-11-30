@@ -1,0 +1,31 @@
+{
+  "number": 4098,
+  "message": "ISP 4098: return the true third N and fixed K low-degree identities with complete two-head exclusions",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-unit311-N3-node-K-4098-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-unit311-N3-node-K-4098-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4098 unit311新N3/两真K低式、f一次恢复及两个完整双头cover；Θ整退化新稿审中。4097κ精确β54头/整48异常/270纤维界，K=L0原八值续。4095Φ零Y四基，真实N/内部Gram新稿审中。旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：余3+2、3+1+1、2+2+1、2+1+1+1、1⁵继续；single5/4+1已闭。3+2的u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面已闭，真Δ入I；条件x/y/B/R2等单位不泛化。4070真首一χ3、QN/QB/QE全原误差保，只给相对45环境；Hnorm/Hmean非恒零不付独立性或det。4075唯一全45 FIRST已[4076冻结](notes/2026-11-30-general-full45-FIRST-return-and-freeze-8542.md)：run46452388423、120.108132614s/−14、RSS340012KiB；15实际NUM/DEN及45列已返，Hermite行/酉模返还0；δ、(S Vbar)^δ、成员判定、纯x与原普通尾均未返，不重跑。全单位311保τ=(a,0,κ;b,c)，a可零。4079全十五来源/六维相对环境保；4083普通付(I,u,v,ell)并保真实曲率0/∞平方厚度。仅u=v0中，4084付ν，4087付V1且以P1/P2真实组合精确消p；q/w/r/ell等只此条件付款。4089再付w−r/H，三参y,t,V恢复全坐标及Λ，完整EB/EC保−2Λy/−2Λyt；未刊8eb8漏项已更正，不能沿用。两整个A2/−6曲率的真实K关系、共同L/参数差保，无自由三参实现性结论。4092已普通闭整个条件F0，保原六源/两K与P3/Q4、模11保次数七列adj及nil；F仅在u=v0内为单位。最新[4094真公共因子/完整13P9N与高jet](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md)由Q(A)=L(A)T0普通除线性因子，原右逆保实际quartic五列基；新增N_A3及头det−3κ²V1²的PA5/NA4恢复T3两坐标。含T0和actual→σ(p,u,v0)两类全部有限差商保，所有更高固定系数仍只来自有限原13P/9N，不把曲线自由化。续N3/F单位后同三参相容、真固定K/全mean与其它两个基边图；整个311及ISP未闭。各精确来源、付款、全部nil/∞、历史结论与失败身份保本次完整快照。 新[4098第三N/两真K低式及完整双头cover](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md)：bcD0的原六节点/N/E组合给D0=2f+L0−Λt，PB一次恢复实际f并付B/C；N_A3含全σ与T0费用，T+zM=Ay y+Cy、Nf=2f(T+zM)−AyE。两实际K精确化Kf二次/Hf首一三次，2tNf−mHf降二次、不倒m或二次头；保全部E差。两整双头(1−3B,1−3C)与(1−2B,1−2C)分别以136/81、−4Λt排空，只付头理想。所有来源仍在同原参数/尺度上，未称独立、有限或整个u=v0空。"
+    ]
+  ],
+  "indexEntry": "- **全单位311／真实第三N、两K低次相容与两完整双头cover** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md)。完整σ/T0误差返回第三N；同实际f上真两K给二次与首一三次，普通降次不反未知头；PB一次恢复f及两个整双头排除均保厚度，未闭整体，数学0。",
+  "logLines": [
+    "4098纯稿50820c33e71d709f9a8e1197a4732566a97d94b3，13452B/451行，SHA256 de4ef666a765c52e9ac8a16b41aab7e35a4a4f71caeb6346b8aaf91784ccc39f；根完整读451行并独立手核全部节点/第三N组合、两K的E误差及两双头普通终端，数学执行0。",
+    "新增bcD0=SP+SE−2SN+ΛN−ΛyE和PB一次f恢复；Nf三次与Hf首一三次、Kf二次在同原f上，2tNf−mHf二次保m0/二次头0，不宣称独立来源。全未取p,u,v商的σ及原T0费回填，两个实际曲率及CRT厚度保。",
+    "两个整双头以136/81和−4Λt普通返回单位；只付头理想，不能反个别1−3B/1−3C/1−2B/1−2C。整个u=v0、311与ISP仍开，下一从新Θ线性退化及全部真实K/N3继续；所有旧FIRST尾冻结。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md",
+      "blob": "50820c33e71d709f9a8e1197a4732566a97d94b3",
+      "sha256": "de4ef666a765c52e9ac8a16b41aab7e35a4a4f71caeb6346b8aaf91784ccc39f"
+    }
+  ]
+}
