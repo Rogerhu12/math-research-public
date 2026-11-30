@@ -96,6 +96,8 @@ if(mode==='currentpoint'){
 }
 if(mode==='cachecheck'){
  const nt=1280,nu=1024,rows=[3,94,615];
+ const fit=F.compareFittedAngles(K,[['actual',base.actual],['reference',base.reference],['combined',full.correction]],base.phys.length,nt,nu,94);
+ console.log(JSON.stringify({stage:'same_actual_packed_fitted_angles',actual:full.actual,coefficient:full.final_coefficient,target:full.target,packet:hash(cb),fitted:hash(fb),...fit}));
  const result=shared.compare(K,C,base,make,nt,nu,rows,R.sylvester);
  console.log(JSON.stringify({stage:'same_actual_composite_full_row_bit_check',actual:full.actual,target:full.target,nt,nu,rows:result}));
  process.exit(0);
