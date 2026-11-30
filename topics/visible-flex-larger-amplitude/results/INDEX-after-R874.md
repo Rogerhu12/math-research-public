@@ -391,3 +391,5 @@
 - [R1188](R1188-a-full-smooth-meridian-return-on-the-thick-finite-cap-image-and-its-unavoidable-area-deficit.md)：同一厚像全经线返回，真实面积floor排一切重标ppm；继续空间形变。
 
 - [R1187](R1187-exact-temporal-principal-blocks-for-the-complete-R1165-physical-linearization.md)：全物理行时间主块保持同一阻尼模型，Run150完整科学源/参数；实际解与全域证继续。
+
+- [R1183](R1183-periodic-parabolic-reconstruction-on-both-moving-caps-and-the-entire-closed-turn.md)：全活动帽/turn真实周期G/M恢复，规定高度实径差>8%，目标整管继续。
