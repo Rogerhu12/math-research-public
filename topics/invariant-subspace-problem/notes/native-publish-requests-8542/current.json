@@ -1,32 +1,32 @@
 {
-  "number": 4034,
-  "message": "ISP 4034: recover the entire J-zero boundary with monic original PB cubic",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-J0-monic-PB-4034-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-entire-J0-monic-PB-4034-8542.md",
+  "number": 4035,
+  "message": "ISP 4035: recover the two true B-jet position equations and marked-S polar",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-B-jet-marked-S-position-4035-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-B-jet-marked-S-position-4035-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4032 Γ0仅整C58必要；4033 Γ非零原三参数，4034整J0原两参数/PB首一三次；4016/4020 t,v−p付/Δ入I；4028同y原27/六mean，4030 HB二jet/S；旧尾冻。"
+      "- 外均值5：4032 Γ0仅C58，4033 Γ非零/4034 J0原恢复；4035 HBx0两真Bjet位置式、markedS五次/七行四列及S真jet；4028同y原27/六mean；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029/4031/4032整Γ0仅C58普通必要覆盖，14记录全成且无失败尾；新全部字段/原重数FIRST静态准备。4033一般Γ非零x/γ/D、真LB/N2低次源已成。现[4034整个J0边界的原两参数与首一PB三次](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)保完整P0/J0/Δ差，旧两头cover付Γ、真Δ恢复K=BH4/(2yR2)且D自由，χ=−2J3/(yR2)只依x；真实P2/3恢复V仿射D，Q3/5x−4头未倒。系数环仅反c,y,B,R2,3x−2，无x/g/χ/D逆。全部15/八真来源保，PB真首一三次，N2和三mean D度≤2，其它P/N≤3；整J0仍未称空。J0/χ0十阶常数adj纯排除根已核待推；其余分拆与普通ISP开放，所有旧资源尾冻结。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；4004固定K/e2整HA、3980HBHC交面已闭。三邻u0分歧4008整f*0闭，4011η位置≤16/4012η付，4024D两头、4025四θ真值、4026全27二次D、4027θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ切向、4030真二jet付2b+1/α及markedS后，现[4035两真B一jet位置式与markedS极式](results/R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md)用真实κ²/θ_A/ωB及两个可逆普通矩阵，原covariant P/N一jet与EApos/ECpos双向等价。完整G4/f5 Hermite余式保A二重/全nil，V=ζf5的ζ以真实Lagrange泛函付款；同K七行四列保实际单位首系数组合，不以Fitting必要式代等价。真实S的原P/N一jet付J(Q′S)及两极式基，未增Smean或付kRS/ell(R)单头。A/C三次原恢复后继全根审待推，HBx0整图与其余分拆/交层nil仍开放；3971等旧尾冻，普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **纯普通恢复／整个 J0 边界与首一 PB 三次** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md)。P0/J0/Delta全差保真实D自由，K和chi仅依x，P2恢复仿射V；只除c,y,B,R2,3x−2，PB对D真首一三次，N2/mean度≤2。保x/chi/D等零面与自由二次，未称J0空，0数学执行。",
+  "indexEntry": "- **纯普通位置接口／两个真实 B 一 jet 与 marked S 五次极式** — [R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md](results/R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md)。同固定K的两个可逆原矩阵给两位置式，完整G4/f5 Hermite回返及Lagrange证书支付zeta；七行四列保真实原组合，S处仅用完整P/N一jet支付两个真实极式基。未称有限或空，0数学执行。",
   "logLines": [
-    "4034纯稿653560e9ec8a8ad5de58227378e047949e311f86/8837B/375拆行/SHA256ccd73030bf2a97a3f437c7e4f26b88975e791e29f994bf820f6c84062cc406aa根全文核；0程序/导入/试跑。",
-    "根从P0/J0定义重推四坐标完整误差、Γ−c²R2=9c²J0+2gf与v−p=c(3x−2)+2J0；已刊两头cover和4016/4020实际普通排除分别付Γ与v−p，不迁一般单头。",
-    "真Δ保2pAJ0D；根逐式核Ho/Lo、H4四次全系数及H4+cgR2=4cJ3，恢复K=BH4/(2yR2)、χ=−2J3/(yR2)，D自由。独立由真实e/k/j/M/s推E_D/c²=−Q3、E_K/c²=−(5x−4)、常数P5全部五次系数与等价未展开式。",
-    "PB的w²校正仅D≤2故真实三次头1；完整N2平方及Delta误差给D≤2，三mean亦≤2，八源全部保。只用c,y,B,R2,3x−2旧支持，未倒x/chi/D/新头；没有新FIRST或整J0空性结论。"
+    "4035纯稿378c4f3b783767d417447091d25bb8c29ba2afe1/18205B/551拆行/SHA256b7b6d9a1e7a41bb7c3cc63f9c522ccb7795db0e2af06aa0c5917b9a1e484e77e根全文核；0程序/导入/试跑。根实际核两可逆矩阵的行列式和κ²/θ_A/ωB全部真实尺度。",
+    "两个原covariant P/N一jet↔(u,δ)↔两固定K位置式双向普通；A germ中kR导数完整保。全G4 Hermite余式给ell(B)unit而非任一系数单头；真实S的Q/U比例和完整五个confluent误差给V=ζf5。",
+    "根逐项核Lagrange泛函ζ inverse、实际cross-kernel与B Wronskian，七行四列的单位首项原组合保全部行/下降头/双活动A；只推出子式有原标签，不把Fitting必要式说成等价。",
+    "根由完整N平移直接核KS=r⁴KB+3r³σPBJ、S实际P/N一jet消源及J(Q′S)单位，两个polar系数矩阵行列式亦普通unit。没有S/R mean、kRS或ell(R)单头付款；A/C原三次恢复继续，HBx0未空。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-two-parameter-original-recovery-and-monic-PB-cubic.md",
-      "blob": "653560e9ec8a8ad5de58227378e047949e311f86",
-      "sha256": "ccd73030bf2a97a3f437c7e4f26b88975e791e29f994bf820f6c84062cc406aa"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md",
+      "blob": "378c4f3b783767d417447091d25bb8c29ba2afe1",
+      "sha256": "b7b6d9a1e7a41bb7c3cc63f9c522ccb7795db0e2af06aa0c5917b9a1e484e77e"
     }
   ]
 }
