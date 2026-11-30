@@ -1,32 +1,32 @@
 {
-  "number": 4029,
-  "message": "ISP 4029: recover the entire Gamma-zero face with two original parameters",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-Gamma0-recovery-4029-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-entire-Gamma0-recovery-4029-8542.md",
+  "number": 4030,
+  "message": "ISP 4030: pay the true B second jet and marked-root discriminant units",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-true-B-two-jet-4030-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-true-B-two-jet-4030-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4029整Γ0两参数/八真源已恢复，FIRST全根审待登记；4028同y完整27/六mean；4022 HBx0 Λ/切向；旧尾冻。"
+      "- 外均值5：4016/4020 t,v−p付/Δ入I；4029 Γ0两参数FIRST待登记；4028同y原27/六mean；4030 HBx0真二jet付2b+1/α、markedS分离；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5与4+1已整闭，原3+2的p0整C43闭，4016整t0全C39闭付t并由真Δt给Δ入I，4020整v=p闭付一般v−p。现[4029整Γ0的两参数原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)由P0/Γ的全部普通差给p=x/9、A=2x(3x−1)/9等，旧两头覆盖付R2；真Δ给D=xN3/[2(3x−1)R2]且K自由。6x−5整零面由真实PB/EB常数−47440953/10628820直接闭；真实P2/3给VΓ，保全部偶/奇/ε/Δ原错误和自由t²VΓ，系数环只反x,c,3x−1,R2,6x−5。全15先形成，7恢复零后8真源K≤4，Γ0仍未称空。新的854行源/463行输入已全文根审、0执行，待唯一120s/1GiB/135 FIRST；同Γ非零x/γ/D及J0边界新纯输入待逐条核推。旧C29/C65/泛域等资源尾全部冻结，不能换名重跑；其它分拆和普通ISP仍开放。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四θ真值、4026全27二次D、4027全θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ与真B切向后，现[4030真实B二jet与marked根判别式单位](results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md)从同K真实Q/U及自极一jet付H′(B)，真φQ″单位；完整covariant二jet给ΛφZ2+2bflz(2b+1)α²∈I，故整个b=−1/2面闭且2b+1、α付，未倒2b−1。原exacte2的H(R)及Y(Z)差单位来源逐条核，首一H的另一marked根S=−h1−B与A/B/C/Z/R全分离，H与同根三次判别式只在本HB图付。未称HBx0整图空；同K/S及真实位置式继续，Γ0首次输入全根审。其余分拆/交层nil开放，3971等旧尾冻，普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **纯普通恢复／整个 Gamma 零面的两参数真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)。保完整P0/Gamma/Delta及奇偶恢复误差，D由真Delta恢复、K自由；真实PB/EB常数闭6x−5面，再用实际P2/3恢复自由平方V。全十五原值保留，八剩余来源K度≤4，无chi/D−1/未知头逆；未称Gamma0空，0数学执行。",
+  "indexEntry": "- **纯普通二 jet／单 B 零均值图的负半权排除与 marked 根单位** — [R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md](results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md)。同固定K的真实Q/U与自极一jet付H′(B)和真实φQ″；完整covariant二jet付2b+1及真实切向alpha。精确e2旧尺度与Z−R差来源保全部厚度，H另一marked根S与A/B/C/Z/R全分离，当前图判别式付；未称HBx0整空，0数学执行。",
   "logLines": [
-    "4029纯稿2c57cf06763787f06a1e160a51cfd71c5c658521/11278B/416拆行/SHA2565375079b971f761801b8da25cdf825bff4e2bb701d7f0c758c33ab1a7e6d98f7根全文核；0程序/导入/试跑。",
-    "P0和Gamma完整四坐标差给p=x/9、A=2xg/9等，原p/A支付x/g，已刊两头cover支付R2。Delta完整−AGammaK项保留后，D=xN3/(2gR2)，K自由；完整奇epsilon和偶E0/N0符号逐项保。",
-    "6x−5面真实PB/EB组合直接给−47440953/10628820非零常数，根逐项核所有恢复分数；实际P2/3的CV=c(v−p)已付后恢复VΓ，不反其K头、chi、D−1或1−x。自由t²VΓ先保V0，全部15原源/7恢复零/8实际K来源精确。",
-    "新的固定8源QQ(x)[K] FIRST源码854行/输入463行已完整根静审，尚0调用；将以真实4016 t单位支付目标Vnum，未知QQ(x)清算因子全保。不得把本纯恢复记为Gamma0闭，也未动旧冻结尾。"
+    "4030最终纯稿1b0069b757eb0aefdfa7c5939a9d76d33deb3bd0/12476B/354拆行/SHA256912d5e78d36366483671f536ea4a81014285c0e9dc3a14a68908cc334144fefb根全文核。旧bbbf353行数学全文已核，新稿逐行仅新增两处精确旧来源引用，0程序/试跑。",
+    "根实际读取4f426§2(8)(13)的exact e2 H(R)单位、3da§4(7)的U=YV和c43§2式5前的Y(Z)原Z−R差单位。固定K随markedR适配frame同时运输，原B常数列尺度求导不漂移；自极一jet及真实trace给H′(B)、φQ″原单位。",
+    "完整二阶covariant P/N含U二jet及所有一jet误差，N(1−eB)=bf(2b+1)/2、D²P(gB)[e,e]=0，真Lambda factor给ΛφZ2+2bflz(2b+1)α²∈I。逐原单位只支付2b+1/α，2b−1等未知头仍保。",
+    "首一H的S=−h1−B保完整H(B)误差，原HA/HBHC/无基点与Y(Z)单位付S对A/B/C/Z/R全部差；H和同根三次判别式仅当前HB图付。下一同K/S真实位置兼容继续，未称HBx0全空或普通ISP完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md",
-      "blob": "2c57cf06763787f06a1e160a51cfd71c5c658521",
-      "sha256": "5375079b971f761801b8da25cdf825bff4e2bb701d7f0c758c33ab1a7e6d98f7"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md",
+      "blob": "1b0069b757eb0aefdfa7c5939a9d76d33deb3bd0",
+      "sha256": "912d5e78d36366483671f536ea4a81014285c0e9dc3a14a68908cc334144fefb"
     }
   ]
 }
