@@ -1,0 +1,49 @@
+{
+  "number": 3948,
+  "message": "ISP 3948: preregister first whole C52 fields with all twelve original sources and multiplicities",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-h-zero-C52-whole-fields-first-3948-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-h-zero-C52-whole-fields-first-3948-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 05:03 UTC终端仍不可用；Actions真pull/push续，每次核两README；恢复即回本地。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；整Xi0/Y0已闭。3948登记[h0C52全域首次](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)，0先算；全12/14支持、原重数、NUM/DEN及phi误差，120s/1GiB。c0C22全域静读；真H七值、e2两端及4+1接。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；整Xi0/Y0已ordinary1，全非零差仍开。3948新[h0C52完整常数域FIRST](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)先登记0执行，全12原值、14真支持、每个完整QQ因子及原重数，必须实际返NUM/DEN/phi再计闭；C52必要已刊[R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md)。c0C22整8维全域静读，e2两端完整新5源及真H七值接。"
+    ]
+  ],
+  "indexEntry": "- **新FIRST登记／三邻h0 C52全部完整QQ因子域及原重数** — [完整输入](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)与[源码](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542.py)：源52934B/SHA38a44790，输入15997B/SHA4b192f3d；数学0次登记。原C52必要输入在同一120s/1GiB预算自含匹配，再全QQ分解保原重数，固定12值顺序与14真单位；每域先实际NUM/DEN/phi普通返回，再有限乘积拼回旧身份。未返回域保原幂，不预记因子数或空性。",
+  "logLines": [
+    "3948首次登记h0C52全常数域source273d1895/input114772ee；完整源码及输入root逐段静读，数学0次，无import/AST/pilot。",
+    "唯一新目标全QQ因子域Kphi[y]及每个原重数；旧C52必要参数仅同一预算自含定义，匹配degree52/35/SHA69f552dc，不另跑旧目标。",
+    "每域全12 NUM/DEN和全部14真支持先成；普通域误差实际除phi回返，固定来源顺序及真实支持幂，Li=ΣAiNUM+Biphi后按原幂与旧身份拼接；未付零纤维全保。",
+    "120s/1GiB/外135s含imports/定义/旧必要输入/所有域；只元数据，不预报闭合；终端05:03仍不可用，真Actions pull/rules回执随首次运行记录。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542.py",
+      "blob": "273d1895d0f662881d223d6719f47be8a20be072"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md",
+      "blob": "114772eed6cf313e43114e87e2fdfa303874039a"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-h-zero-C52-whole-fields-first-request-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-u-h-zero-C52-whole-fields-twelve-source-3948-first\",\n  \"source\": \"2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542.py\",\n  \"input\": \"2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md\",\n  \"sourceBlob\": \"273d1895d0f662881d223d6719f47be8a20be072\",\n  \"sourceBytes\": 52934,\n  \"sourceSha256\": \"38a44790ecaf3d97e64d92e67beff1042073e21812a8df6cb23c12ff717188f1\",\n  \"inputBlob\": \"114772eed6cf313e43114e87e2fdfa303874039a\",\n  \"inputBytes\": 15997,\n  \"inputSha256\": \"4b192f3d92036c7732964941bdbd80ad82938a62a54070f3fcd23cbb5a4174b5\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"scope\": \"entire original h=4*n*beta-c=0 face through all complete C52 constant fields and all original multiplicities\",\n  \"necessaryInput\": {\n    \"runId\": \"46353937249\",\n    \"jobId\": \"141633529229\",\n    \"pureDegree\": 52,\n    \"terms\": 35,\n    \"sha256\": \"69f552dca65ec91baa364a427f9d938c8980eecee1c5b922f50e6d003587f5d7\",\n    \"regeneratedOnlyAsNecessaryInputInsideSingleNewBudget\": true\n  },\n  \"fixedSourceCount\": 12,\n  \"fixedSourceOrder\": [\n    3,\n    5,\n    6,\n    7,\n    8,\n    9,\n    10,\n    11,\n    0,\n    1,\n    2,\n    4\n  ],\n  \"factorization\": \"complete QQ factorization with every original multiplicity\",\n  \"coefficientAlgebra\": \"entire QQ[x]/(phi)[y]\",\n  \"allSourcesAndDenominatorsBeforeProjection\": true,\n  \"allFactorCofactorsActuallyReturned\": true,\n  \"actualOldSupportOnly\": true,\n  \"unknownFactorsRetainOriginalPowers\": true,\n  \"noOldEntryPointInvoked\": true,\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsDefinitionsNecessaryInputAndWholeFieldReturnsIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
+    }
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542",
+    "invocation": "ISP-8542-20261130-u-h-zero-C52-whole-fields-twelve-source-3948-first",
+    "sourceSha256": "38a44790ecaf3d97e64d92e67beff1042073e21812a8df6cb23c12ff717188f1",
+    "inputSha256": "4b192f3d92036c7732964941bdbd80ad82938a62a54070f3fcd23cbb5a4174b5"
+  }
+}
