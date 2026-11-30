@@ -18,18 +18,23 @@ assert mass>val(".126")
 
 def ant(t):return t**4*(val("2.5")-3*t+t*t)
 
+def before(a,b):
+    if a<b:return True
+    if a>=b:return False
+    raise ArithmeticError("An interval crosses a piece boundary")
+
 def sleeve(u):
     s=u/U
-    if s>1:return val(0)
-    if s>val(".5"):s=1-s
-    if s<eta:return U*eta*ant(s/eta)
-    if s<val(".5")-eta:return U*(s-eta/2)
+    if before(val(1),s):return val(0)
+    if before(val(".5"),s):s=1-s
+    if before(s,eta):return U*eta*ant(s/eta)
+    if before(s,val(".5")-eta):return U*(s-eta/2)
     z=(s-val(".5")+eta)/(2*eta)
     return U*(val(".5")-val("1.5")*eta+2*eta*(z-2*ant(z)))
 
 def base_angle(u):
-    if u<U-width:return kc*u
-    if u>U:return L-k*(L-u)
+    if before(u,U-width):return kc*u
+    if before(U,u):return L-k*(L-u)
     t=(u-U+width)/width
     prim=t**6*(21+t*(-60+t*(val("67.5")+t*(-35+7*t))))
     return kc*u-(kc-k)*width*prim
