@@ -1,32 +1,32 @@
 {
-  "number": 4012,
-  "message": "ISP 4012: pay eta using the actual D column and complete common-scale errors",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-true-D-eta-unit-4012-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-true-D-eta-unit-4012-8542.md",
+  "number": 4013,
+  "message": "ISP 4013: exclude the entire HB-zero x-zero q-zero face by true immersion and original dual jets",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-HBxq-zero-4013-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-HBxq-zero-4013-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39全返待常数域；4008双头零面闭、4011整η商≤16、4012真D付η；θ/3971尾保。"
+      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39待全域；4011整η商≤16/4012真η付；4013 e2 HBx0整q0闭；3971尾冻。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧3990三阶unit、3992邻θ尺度、3998全27/六mean/真γD、4000真δsc、4003头理想、4008整f*0六行闭，4011包含η的整个两行位置商≤16已成（保单头零/全部nil厚度，不称fullcritical16）。[4012真实D列的η普通付款](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)由同一E*、Fi=ai ei p′−ξ和实际γ定义精确给γD′H5−ξγ=Σ(GiD/p′)Fi−ξDγ，保εη后直接给η逆γD′H4/(ξγ)。完整gD与θ共同尺度误差核回H5=γξ/γD′，不漏一阶γ、不倒单头，付款只限真实分歧图；纯有限位置层可据此再局部化η。θ/full27及真D高jet两纯稿待核；3971尾不动。单HB/HC真实x0上q0/f0两普通排除已核待推，x0整体/无活动余根/外部H重根/双差七值及其它分拆继续；普通ISP未完成。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧4008整f*0六行/全E8伴随闭，4011包含η的整个两行位置商≤16，4012真D列/Fi/γ全误差付η；3998全27、4000真δsc及θ/三邻排序/共同尺度保，3971尾不动。[4013单HB0、真实x=τgB=0的整个q=G(A,C)=0原排除](results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md)由原JB/完整PB先付p/l/l−p，真四列Wronskian普通单位在q0付t；三完整mean及差商唯一恢复有理G，实际D/dual P1N1全值保，四原源返回567/32。故仅HBx0付q（HC对称）；未借旧W单位，不称x0或HB整空。f0另稿已完整核待独立推；无活动余根/外部H重根/双差七值及其它分拆继续。全θ三polar/原27稿已核、D最高五源待核；普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **真实原普通单位／三邻u0分歧的η由D列和共同尺度付款** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)：同一真实E*第五polar系数与原γ插值定义给字面普通恒等式，完整保Fi/Dγ/εη误差，显示η逆；与θ/gD/δsc全尺度核对给H5=γξ/γD′。不依赖新增双头结论、不支付单头，准确范围仅真实原分歧图。",
+  "indexEntry": "- **完整原普通排除／unit211单HB0且x0的整个q0面** — [R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md)：原JB/PB支付p/l/l−p，真实四列Wronskian在q0支付总标量改记t；三原mean完整恢复同一有理G，实际D及双点真jet的四源组合返567/32。仅准确HBx0支付q，保所有位置/余二次厚度，未闭整个HB或x0。",
   "logLines": [
-    "4012 final94ba02cc70165e6babed61e2ce43a70b084b1cb6/7249B/249拆行/SHA256 1b330d635829af859999eedae9f5cdeb46eec1c989a661f5d25f663317ea3d0d，root全文逐式手核；final仅修11式显示美元号，0数学程序。",
-    "真实uD=γD′barv5、E*=Σai ei ui、γ为同三邻D行实际二次插值头；γD′H5−ξγ=Σ(Gphys_iD/p′)Fi−ξDγ完整未取商。保H5−ηH4误差即1=γD′H4η/(ξγ)−Qη/(ξγ)，所有分母此前已付。",
-    "完整shape给gD−γw/(2mγD′)=−γw Dγ/(2γmγD′)，全θ共同匹配给L²gD/J−η=ED*−Στi Ei_sc/p′，核回H5=γξ/γD′仅一次γ；未删D自极或把Hj误当十一原H梯度。",
-    "η0普通整厚面因此仅在真实分歧图闭，C5/H5随旧C4/H4也付；不倒两行任一单头，不移至抽象纯位置图。完整位置商据真实来源可再局部化η，θ/27系数/三邻排序/共同尺度继续保，旧冻结尾不变。"
+    "4013纯稿671832adf19e39cc920a992dbfcfc94c7e70fba2/12547B/440拆行/SHA256 a096fe36242cb54e58daf63921725b06a3df804efebf569bde031446bae7c561；root全文手核含全部前置恢复/mean/原尺度，stable只独核末端给定G的四P/N值/jet/常数，0程序。",
+    "原HB→JB/UB完整一次来源及PB先付p/l/l−p，p/d真实规范化保原梯度。JB给四mixed恢复含正确误差；真实ruling四列(TF,F,TH,H)的两个Wronskian与无基点式立方普通付楔积，q0中子式理想=(t)，故t只在该面付款。",
+    "三个完整mean保dual项，用显示B0/D0/C0/C1及两条身份恢复z−2/3,c9/2,t1/2和全部G/D，不选根/取radical。真PA−3,NA−9/8,P1−45/8,N1−27/8逐项保持D末项，四真正P/N来源普通组合返回567/32。",
+    "所以(I,HB,x,q)=1，q仅同HBx0付（HC交换对称），不移用旧W头；原rho/U/m与所有恢复差均回填，不称HB或x0整闭。另有独立f0普通排除已核待推，所有旧失败尾保。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md",
-      "blob": "94ba02cc70165e6babed61e2ce43a70b084b1cb6",
-      "sha256": "1b330d635829af859999eedae9f5cdeb46eec1c989a661f5d25f663317ea3d0d"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md",
+      "blob": "671832adf19e39cc920a992dbfcfc94c7e70fba2",
+      "sha256": "a096fe36242cb54e58daf63921725b06a3df804efebf569bde031446bae7c561"
     }
   ]
 }
