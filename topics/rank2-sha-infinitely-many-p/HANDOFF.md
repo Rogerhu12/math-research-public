@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 88463b344e66e21d96d7a463216f6666c214ea9b；私库 a313db5819ca41cf959283662fff759c36098914；2026-11-30 16:33:23 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:33:22 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 3a790fed960b9097efa632b69d31d92e3b9cabe2；私库 e5cc6170b1f547d813ac3bb0f2b7d79560b01307；2026-11-30 16:33:29 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:33:26 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：全物理源的两个主方向
@@ -35,6 +35,7 @@ API读取（非pull）：公开 88463b344e66e21d96d7a463216f6666c214ea9b；私�
 [有限两位界](results/R1082-finite-two-digit-heegner-bound-at-the-wild-level-prime.md)：真T/finite线与深ℓ完整FS，Howard有限1/2/3层归纳给bad⇒y modλ²0⇒B=0。
 [真p线](results/R1082-reference-fixes-the-actual-residual-kummer-line-at-p3.md)：真实RM最大阶/全正极化给CT偶维，PT迫新finite=旧finite，真twist识别E137/E959整个usual残Sel。
 [完整Betti判据](results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)：B_(p−4) modp非零⇔全部原P_t指数1；前两恒0，第四随第三零。低四次三维proper层仍保Iwahori/两p框/136尖点。**无限p完整非零未付。**
+[全ray单handle](results/R1082-one-fixed-handle-and-the-full-ray-cubic-winding-test.md)：取u阶p+1，四trace2/t1/t3/t5相异仍三次投影；固定raw仅一handle非零且L/T为0。逐路径W_Nw137=−w137、W32=−1，转置全三壳后只剩该handle的r²k²有号总计，完整非零仍欠。
 [实际惯性投影](results/R1082-actual-inertia-projector-and-an-original-winding-cochain.md)：p11mod168，真p′ J的矩形四trace 2/√3/0/−√3，GLS及中央X0(32p)排其它非普通。Chebot真Tℓ=J+J⁻¹给三次整投影；自由Γ上raw=r²k²b/4且N²raw=b，经真投影/双正得原test。
 [136真群字](results/R1082-fixed-tame-group-words-for-the-complete-137-winding.md)：centered Γc 的T^kγβL^n给全部原尖点，完整校正含固定−274L(−1,χ137)乘同一cocycle系数；不以非零carry代全值。 新固定群字、真实惯性/三次Hecke投影、单handle与两指定division-point Weil读数在根审，不能拿独立carry或单壳非零替全值。
 

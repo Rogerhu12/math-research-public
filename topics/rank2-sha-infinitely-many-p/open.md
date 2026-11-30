@@ -389,3 +389,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：一个真正惯性元素给完整矩形的三次 Hecke 投影与显式原 cocycle（2026-11-30）
 
 在 p≡11 mod168 子射线，实际 p′ 惯性元 J 的六个非普通特征值为 ζ12^±1、ζ12^±3、ζ12^±5，普通与 boundary 为1。GLS e=f=1 权公式和真实 X0(32p) 中央 grade 说明 ±1 两值只属于 E1 系统。J 在整个有限像半单，Chebotarev 与真 Eichler–Shimura 恒等式给一个 Tℓ，其三次多项式是完整 m 投影，包含 extensions。自由 Γ 的真实原 cocycle 在各生成元取 r²k²b/4，N²精确送到旧 b；经该投影及双正得到原 winding 判据的实际 lift。未将投影或某个值的存在当作非零。 [完整证明](results/R1082-actual-inertia-projector-and-an-original-winding-cochain.md)。
+
+### R1082：原完整射线、一个固定 handle 和全部三次 Hecke 壳的实际读数（2026-11-30）
+
+取真惯性相位 u 阶 p+1，四个 trace 2、t1、t3、t5 对大 p 相异，三次投影适用于原全部射线。Γ0(32) 固定自由基可含实际 L/T，原正 elliptic homomorphism 仅在一固定 handle 取1；raw cocycle 因而只在该字取 r²k²/4。逐路径计算 W_Nw137=−w137，与完整 localized W32=−1 一起保原 reversal 正号。把投影转置到全136路径，其 1/Tℓ/Tℓ²/Tℓ³ 四真壳给该 handle 的完整有号计数；两端 parabolic 项在这个 raw 上确为0。没有删任何壳或把个别计数当成原非零。 [完整证明](results/R1082-one-fixed-handle-and-the-full-ray-cubic-winding-test.md)。
