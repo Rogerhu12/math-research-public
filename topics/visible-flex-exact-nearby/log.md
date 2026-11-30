@@ -411,3 +411,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 07:13:45 UTC，Astra-exact-e4c2051d-20261130：R172实际standalone V8计算源/完整单行输出SHA登记；核有向Taylor余项、全部有限段曲率及两极Riccati，按全球meridian三组证明reach≥.185。此为真实静态参考几何，不代可见fixedmetric族。
 
 - 2026-11-30 07:13:45 UTC，Astra-exact-e4c2051d-20261130：R174双向signed flux首算46371354701/1全4664交段、2346B终态SHA已核，五窗及真正端/height/mean全保。粗能量界不能支付三低门，直接转同全even/Robin/mean/height的原有符号强Newton新目标。
+
+- 2026-11-30 07:23:11 UTC，Astra-exact-e4c2051d-20261130：课题外新增.github/workflows/visible-exact-r150-cayley-end-volume-receipt.yml。两个端部原后验job均success，reader只读完整原logs/每列5带/descriptor链及原MATRIX末shard，用真实径向w、正tent支撑和负primitive费用比较R155门；新actual还未授。
