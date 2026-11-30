@@ -169,3 +169,5 @@ ASQ28原whole1.1994e259/false保；R177unitdisk全收finite77.317404711/whole86.
 平极R152/R153/R157/R160/R163已付形式/三阶/四周期/主下阶；R167/R173真非线性极帽，R176任意小Hs单incoming真mixed半球/固定metric/mean/C²；R180只在两bank先匹配后消剩余腰mean。R172仅d4静参考reach；R181q与预补k主散射重复，R190真flux给单图|a|=(Φ′)^2，不授多图逆。R192d6/d8真静参考reach/D>.0354/.0449及五独立径向支集已付，非控制逆。R193实际小ε四访gap>.05ε/.02ε；R196三轴向参考reach/D>.0358/.0646/.0473、gainλ⁻²。R198真镜像cap/双mean/唯一连续已付，aux incoming与physical分开；R201真反射range Fix(UR)和s=(I+UR)s_o已付；R204 d4真cap两中性四轨/八访gap已付，m16与odd腰联合、短支onto/静片/有限振幅仍待。
 
 PLANARPHASE/COLLAR/FIXEDMETRIC仅annulus，OPENSHAPE共值未必0/HOLONOMYBRIDGE仅scalar；RULED/FLATRIMS/CAPINVERSE/COLLISION未有共同闭面。所有ν/选高/第四Robin/Schur/mean/世界frame/period/双cap及最终一次冻结必须同解。held与含反射δE为像集Hausdorff，纯刚体相移δE=0；未达README，持续真正闭合。
+
+R207已付真cap全∞+mean无权dr-L²位移<5.17e−8；仍须同解moving强body及完整负匹配，不以该积分界替门。

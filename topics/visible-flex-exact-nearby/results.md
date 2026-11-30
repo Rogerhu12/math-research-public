@@ -281,3 +281,7 @@
 - [R206：高natural两带的真投影低尾接收](results/R206-projected-strong-low-tail-of-the-high-natural-bands.md)：对原非紧Laurent tail的同一显式HS majorant换strong物理权，第一带<1.715329067、第二<.617242262，含∞共<2.347571329；无两个upper相减和科学重跑。
 
 - [R204：两条真中性四轨与单绕八访差](results/R204-two-neutral-four-cycles-and-eight-visit-radial-gap.md)：真实finite cap唯一连续、两参数Brouwer、pole regular m16与1024有向格；只钉八点，不假设全圈G⁴=Id，不授全部腰匹配或可见幅值。
+
+### R207 — 真正正帽全角无权 L² 位移
+
+[完整证明](results/R207-actual-unweighted-full-angular-positive-cap-displacement.md)：原R195真支与Q_b在同physical角的全∞+独立mean、原dr体积L² pair<5.17e−8；有限secant/primitive通量及off-shell源IBP严格消去未知角导，真实cut/末端/mean全保。它是cap积分界，尚不授原moving C_r A1 body门。
