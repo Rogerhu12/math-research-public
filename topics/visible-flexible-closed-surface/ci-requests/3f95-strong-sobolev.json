@@ -1,17 +1,21 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested_at_utc": "2026-11-30 00:53 UTC",
-  "source_reference": "immutable GITHUB_SHA of this triggering commit",
-  "workflow_commit": "b08cf386de702c3f48ac222c977a9d0a7ebfdc62",
-  "actual_predecessor_run": 46324777511,
-  "actual_predecessor_job": 141540923098,
-  "successful_real_api_run": 46330823908,
-  "successful_real_api_job": 141559974250,
-  "expected_same_family_final": "97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad",
-  "purpose": "Replay accepted original controls from the original failed job log, apply full-space real physical directions at 96 and exact nested 192 spans on the unchanged complete metric, and consume the same terminal files in their own whole correlated Gram and geometry proof.",
+  "source_commit": "9325f0563c7193430c038175ebf45067763282dd",
+  "workflow_commit": "fcff02d1d9ed381588a215b573a1b43d8823da4c",
+  "successful_actual_fixture_run": 46337319622,
+  "successful_actual_fixture_job": 141580545699,
+  "purpose": "Freeze the actual original 97d compact correction and add a separate true full-[0,1] zero-start clamped displacement; solve at 96 and exact nested 192, record the original d1 controls only in runtime stdout, then independently prove the identical retained terminal files and their true comparison parent.",
+  "original_controls_job": 141540923098,
+  "steps": 2,
   "fine_steps": 4,
-  "whole_continuous_gram": true,
-  "compare_actual_parent_point": true,
-  "explicitly_separate_different_actual_inputs": true,
+  "global_active_window": [
+    0,
+    1
+  ],
+  "frozen_background_window": [
+    0,
+    0.72
+  ],
+  "separate_production_and_same_file_proof": true,
   "no_artifacts": true
 }
