@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 4b5fb2e1db0086ba4558806a4988f6c5906477fa；私库 47e1c48493dac9f0c0956f6c1036cc90770c024e；2026-11-30 02:35:20 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 9393794800e49e6568b7fd0f335d34244176ab84；私库 a2192495a0800de6749dc261b6a14b6c67f66879；2026-11-30 02:37:17 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 02:35:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 02:37:16 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -45,7 +45,7 @@ API读取（非pull）：公开 4b5fb2e1db0086ba4558806a4988f6c5906477fa；私�
 [原完整塔](results/R1084-full-wild-anticyclotomic-tower-and-simple-zero.md)：bad只需正可除余秩≥3，各b真Kolyvagin/CT4给D_bY_b∈p^b，Y=IZ唯一，bad⇒Z0=0⇔Y∈I²；不假H²消失。
 [真ordinary点](results/R1084-positive-ordinary-point-of-full-first-derivative.md)付整Kummer饱和、restriction单射、c号/Qp下降、m logQp^der/p=−α⁻¹W；Qp非零即可，不局限首位单位。
 [真AS/LT坐标](results/R1084-research-prime-wild-physical-as-lt-coordinate.md)付v^p−v=1/√−p、d=w+w^p及真实389运输；[双真实截面与jet](results/R1084-two-actual-ideal-sections-and-finite-steinberg-jet.md)付全pb消相位、旧Kummer augmentation与B-trivial底独立、canonical nilpotent jet。小范数ideal含389时重建目标本征线，不能推被杀旗。
-[固定5/2权首系数](results/R1084-full-ramified-jet-and-weight-five-halves-coefficient.md)已根核真格Q=−pa²−vw、norm1线性化、4ε的全方向质量；只首系数内在，非任意Hecke本征。6aba92e全精度两旗harmonic限制待发表。新b1坐标有硬联络项a·m_s，调参考只动v·m_s；不能由首窗/Sturm自动推出所需非零。双水平端点可改为四元Hom格²的属2 Fourier指标，仍在核全Bessel和与原类，未有非零。
+[固定5/2权首系数](results/R1084-full-ramified-jet-and-weight-five-halves-coefficient.md)已根核真格Q=−pa²−vw、norm1线性化、4ε的全方向质量；只首系数内在，非任意Hecke本征。[全精度双旗harmonic](results/R1084-paired-flags-all-precision-and-harmonic-theta.md)已核：真质量1两旗、λ角/原上一层、单权n=p²ʳ或2p²ʳ−1给全pb；所有系数同b内在。附全b Cheb同时杀旧父并保Z0完整阶，非只残余。新b1坐标有硬联络项a·m_s，调参考只动v·m_s；不能由首窗/Sturm自动推出所需非零。双水平端点可改为四元Hom格²的属2 Fourier指标，仍在核全Bessel和与原类，未有非零。
 
 ## 计算与继续
 

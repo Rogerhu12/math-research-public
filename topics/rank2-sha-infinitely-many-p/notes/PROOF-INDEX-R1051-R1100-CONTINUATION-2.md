@@ -521,3 +521,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1084：全原jet的固定5/2权theta首系数已证明**：实际L_M上Q=−pa²−vw，norm1给v⁻¹=−w，使canonical Steinberg jet化为真实harmonic线性权。几何全SS点、两Lie嵌入、两389旗与2/|R×|质量得a₁=−4ε(t0)α·λ(locℓZ0) modp；p-primary discriminant指数p。其它系数依线性lift可变，非Hecke本征/非零定理。 [完整证明](../results/R1084-full-ramified-jet-and-weight-five-halves-coefficient.md)。
+
+
+**R1084：双实际旗的全精度harmonic theta比较已证明**：真Hecke参考质量1，保φ_b−α⁻¹φ_b−1与每父真相位，λ(L)/λ(1)为实际ramified Artin角。A_k递推和Q*负p-adic值的真实正有理逼近给单权n+3/2、n=p²ʳ或2p²ʳ−1的全部modpᵇ系数内在，首系数=4εαᵇλ(1)Λ(locℓZ0)。全b实际Kummer域/共同−I分离保证杀各旧父仍保原类完整阶。没有独立全系数非零。 [完整证明](../results/R1084-paired-flags-all-precision-and-harmonic-theta.md)。
