@@ -187,3 +187,6 @@
 
 - 2026-11-30 11:19:26 UTC｜Astra-rank2-Sha-0b097461-20261127：根独立核fa8：Legendre全部二项系数及Δ符号、真锥限制snake/ΔQ唯一p elementary divisor、全binary评估与St投射、原Iwahori旧格及所有有限p-Schwartz的全theta零；与geometry独审一致，准确区分无条件第一p与原bad要求第二p。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开e56f8fb85ba09eb758009d61fbe502c48e2666c7、私库0d1b106157ee107c2256a557e49e94252547ac64，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 11:19:25 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 11:22:27 UTC｜Astra-rank2-Sha-0b097461-20261127：根全审18c的T1–T2，逐式核研究位classical p^n归一、全p+1边/反边/稳定子、nilpotent评价、两原格基及每项可整除p的zonal提升，得真实det−p与DVR。geometry独立核同一树箭通过；H压缩已归档旧E389细节并保明确证明路由。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开462f4d59695b09ec9f95647ed8b6d633188703ff、私库41ceee70c45eed400c91e68568793ec85ce18f2c，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 11:22:26 UTC；执行端均不可用，未执行成功。

@@ -25,3 +25,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1082：原有限对数的 Legendre 调和提升及完整整块（2026-11-30）
 
 真实Z_b=Q^h P_(p−1)((x,b)/√Q)调和且(Z_b−Q^h)/p≡P_b系数wise，原完整三壳/全tame形成单一weight p+1/2 theta/p；所有p奇异系数无条件0 modp。真harmonic格限制到锥的余核恰一p，leading d_n/p≡−1，不能无损套二元格；约化含St和1→E→W，原tame块rank2。W由实际惯性排除，St真来自权2原Iwahori旧向量；其projective整评价可提为全有限p-Schwartz，原E137整个old theta因中央值0逐系数灭。故原rank2格全Θ⊂p，除p图只依模p源，原radial第二p是否消失仍未决；未误认单一CM高线。 [完整证明](results/R1082-legendre-harmonic-lift-and-full-integral-block.md)。
+
+
+### R1082：研究素数真实高 harmonic Hecke 格为分歧二次格（2026-11-30）
+
+经典权2p的真实T_p在完整tame Brandt图逐边为F_w(pγ⁻¹xγ)，约化由反边nilpotent全旗评价确定，ker评价被T严格杀。原rank2块以r=hQ^h和真实old opposite St向量s为基，Tr=0、Ts=r；实际zonal lift逐项有TR/p=s+c r，来源为d_(p−1)/p≡−1及完整a_p(h)=0。故traceT∈p、detT≡−p modp²、T²R/p≡r，O[T]是ramified quadratic DVR、整块其上rank1，两高权根slope1/2。此处没有移植权2的两p稳定根，也没有据格非退化推原theta非零。 [完整证明](results/R1082-actual-research-prime-harmonic-hecke-lattice.md)。
