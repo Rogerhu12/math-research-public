@@ -16,13 +16,13 @@ function bind(K,P,F,N,base,full,raw,nodes,read){
       div(scale(-60,mul(mul(x,y),sub(one,scale(2,x)))),sq(width))];
  }
  function make(nt,nu){
-  const states=[null,null];
+  const states=[null,null],angles=F.fittedAngles(K,nu);
   function get(c){
    if(!states[c])states[c]={inlet:P.prefixProvider(K,raw,base.phys.cut,{...base.phys,nu,centerOnly:!!c},base.kind),
       memo:new Map(),domain:new Map(),spline:{}};
    return states[c];
   }
-  function correction(state,which,c,i){if(!state.spline[which])state.spline[which]=F.fittedSpline(K,which==='all'?full.correction:base[which],base.phys.length,nu,!!c);return state.spline[which](i,nt)}
+  function correction(state,which,c,i){if(!state.spline[which])state.spline[which]=F.fittedSpline(K,which==='all'?full.correction:base[which],base.phys.length,nu,!!c,angles);return state.spline[which](i,nt)}
   function original(i,c,which){
    const state=get(c);if(!state.memo.has(i))state.memo.set(i,state.inlet(i,nt,nu));const inlet=state.memo.get(i),ss=correction(state,which,c,i);
    return inlet?ss.map((row,a)=>row.map((col,x)=>col.map((v,j)=>add(v,inlet[a][x][j])))):ss;
