@@ -33,6 +33,8 @@ legacy=prod.legacy
 ring=module("3f95_strong_99958_ring_centers")
 nest=module("3f95_strong_99958_exact_nesting")
 kernel=prod.load("3f95_strong_99958_sobolev_exchange","d73536eca14d37fc568f3fd13a71840427b1598a6875babb66af00386b9a455d")
+green=prod.load("3f95_strong_99958_green_controls","8c876f989b5603ed0f31f67e76731913c29573a476f19ebc28525190d59be60a")
+recorded_kernel=green.recorded(kernel)
 digest=prod.digest
 emit=prod.say
 
@@ -142,7 +144,8 @@ def solve(o):
         prior,_=meter.prepare(W)
         emit("Sobolev-actual-parent",level=level+1,field=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
              peaks=old,sites=oldsites,signed_observations=prior.tolist())
-        proposals=kernel.coordinated(D,q,base,emit,limit=o.active,probes=o.probes)
+        packets={}
+        proposals=recorded_kernel(D,q,base,emit,o.active,o.probes,packets)
         lines=candidate_lines(D,q,base,old,proposals)
         success=False
         attempted={}
@@ -187,6 +190,11 @@ def solve(o):
                      actual_signed_observations=now.tolist(),signed_observation_domain="finite quadrature of the nominal binary center" if o.rational_bounds is not None else "finite quadrature of the binary field",
                      rational_vs_nominal_spectral_bound=spectral_margin,
                      exact_nest_parent=digest(o.nest_parent) if o.nest_parent is not None else None)
+            packet=packets[desc["smoothing"],desc["exchange"],desc["trust"]]
+            restored=green.recover(kernel,D,q,packet)
+            if green.array_sha(restored)!=green.array_sha(P):
+                raise ArithmeticError("The full accepted direction cannot be replayed from its compact controls")
+            row["full_space_controls"]=packet
             emit("Sobolev-true-accepted-field",**row)
             accepted.append(row)
             D.V,D.U=V,U
