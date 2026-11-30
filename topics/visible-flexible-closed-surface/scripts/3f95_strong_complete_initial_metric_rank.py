@@ -33,15 +33,31 @@ def cross(a,b):
     return [I.sub(I.mult(a[(j+1)%3],b[(j+2)%3]),I.mult(a[(j+2)%3],b[(j+1)%3])) for j in range(3)]
 
 
+def arm_model():
+    source=HERE/"2ecf-r327-material-curvature-two-arms.cjs"
+    if T.sha(source)!="25f177678620c57338c52b84568b8ac2f08e8e35d904827b84bec311f52d0cfd":
+        raise ValueError("The original R327 two-arm source differs")
+    entry="if(typeof require==='function' && require.main===module){"
+    old="const specs=[[1.45,true,1.15],[1.45,true,1.05]];"
+    new="const specs=[[1.45,true,.86],[1.45,true,.76]];"
+    text=source.read_text()
+    if text.count(entry)!=1 or text.count(old)!=1:
+        raise ValueError("Unexpected original two-arm source")
+    formula=text.split(entry)[0].replace(old,new)
+    h=hashlib.sha256(formula.encode()).hexdigest()
+    if h!="ef25962a20ad1049ba30d6e08602152df3f3689cb4565f22e3653be0965beb56":
+        raise ValueError("The shortened R327 material model differs")
+    return h
+
+
 def body(inp):
     fields={k:v for k,v in inp.identity.items() if k in ("collar","port","frozen","seed","native_grid","native_coeff","native_certificate")}
     if len(fields)!=7:
         raise ValueError("The initial metric requires the complete seven actual input files")
-    if T.sha(HERE/ARM)!="ef25962a20ad1049ba30d6e08602152df3f3689cb4565f22e3653be0965beb56":
-        raise ValueError("The shortened R327 material domain changed")
+    arm=arm_model()
     return dict(definition="first fundamental form of the complete actual material position at its registered initial phase",
         surface="R327 height .350 two circular shoulders; mirrored upper and lower actual quartic + h24 + physical filled R329 disks",
-        arms={"generator_sha256":T.sha(HERE/ARM),"root_straight":[.24,.24],"bend_angle":[1.45,1.45],
+        arms={"material_model_sha256":arm,"wrapper_sha256":T.sha(HERE/ARM),"root_straight":[.24,.24],"bend_angle":[1.45,1.45],
               "terminal_straight":[.86,.76],"law":"short","held":"entire upper rigid arm"},
         initial_phase_binary64=T.ETA0.hex(),phase_paths=[T.ETA0.hex(),float(0).hex()],mark="identity on h24, material angle u and true u-eta",
         both_bridge_charts="s=1.23*t; t=0 quartic end, t=1 true raised M15 rim; lower by its registered reflection",
@@ -50,7 +66,7 @@ def body(inp):
 
 
 def main(o):
-    if o.spans<128 or o.angles<64:
+    if o.spans<128 or o.angles<64 or not np.isfinite(o.floor) or o.floor<0:
         raise ValueError("Insufficient starting cover")
     data=T.Actual(None,o.prefix)
     d=body(data)
@@ -61,7 +77,11 @@ def main(o):
     # that the correlated consumer uses to reach the exact R330 native disk trace.
     info=json.loads(o.prefix.read_text())
     port=json.loads(Path(info["port"]["path"]).read_text())
-    disk=json.loads(Path(info["native_certificate"]["path"]).read_text())
+    cert=Path(info["native_certificate"]["path"])
+    actual_cert=Path(info["native_grid"]["path"]).parent/"r332-r330-candidate-proof.json"
+    if cert.resolve()!=actual_cert.resolve() or T.sha(cert)!=data.identity["native_certificate"]:
+        raise ValueError("The registered seven-file receipt and native disk use different certificates")
+    disk=json.loads(cert.read_text())
     if (not disk["Gram_certified_less_than_2e_9"] or disk["rational_R_mouth"]!="27/20" or
             np.max(np.asarray(disk["true_minus_printed_mouth_upper"],dtype=float))>=1e-14):
         raise ValueError("No matching uniformly directed exact right cuff repair")
@@ -129,10 +149,21 @@ def main(o):
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser()
-    ap.add_argument("--prefix",type=Path,required=True)
-    ap.add_argument("--work",type=Path,required=True)
+    ap.add_argument("--fixture",action="store_true")
+    ap.add_argument("--prefix",type=Path)
+    ap.add_argument("--work",type=Path)
     ap.add_argument("--spans",type=int,default=512)
     ap.add_argument("--angles",type=int,default=256)
     ap.add_argument("--depth",type=int,default=5)
     ap.add_argument("--floor",type=float,default=.005)
-    main(ap.parse_args())
+    o=ap.parse_args()
+    if o.fixture:
+        v=[I.pt(z) for z in (1.,0.,1.)]
+        u=[I.pt(z) for z in (0.,2.,1.)]
+        a=I.normsq(cross(v,u));b=I.add(I.normsq(v),I.normsq(u))
+        if not a[0]>8.99 or not b[1]<7.01:raise ArithmeticError("The directed rank fixture failed")
+        T.emit("two-arms-model-and-directed-rank-fixture",model=arm_model(),wrapper=T.sha(HERE/ARM),area=a[0],trace=b[1])
+    elif o.prefix and o.work:
+        main(o)
+    else:
+        ap.error("Supply --fixture or both --prefix and --work")
