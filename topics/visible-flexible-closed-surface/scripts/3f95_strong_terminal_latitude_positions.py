@@ -36,6 +36,15 @@ def primitive(f):
     return p-p[:,:1]
 
 
+def angular_derivative(f):
+    modes=np.fft.rfft(f,axis=1)
+    k=np.arange(modes.shape[1])
+    shape=(1,len(k))+(1,)*(f.ndim-2)
+    scaled=modes*(1j*k).reshape(shape)
+    if f.shape[1]%2==0:scaled[:,-1]=0.
+    return np.fft.irfft(scaled,n=f.shape[1],axis=1)
+
+
 def close_radius(r,rs,ru,rsu,zu,zsu,g,gs):
     speed2=g[:,None]-ru**2-zu**2
     if np.min(speed2)<=0:raise ValueError("No positively winding latitude at some true angular samples")
@@ -68,8 +77,12 @@ def fixture():
     (r,rs,p,ps,v),ru,zu,g=data(s);a=data(s+h)[0];b=data(s-h)[0]
     errors=[np.max(abs((a[i]-b[i])/(2*h)-j)) for i,j in ((0,rs),(2,ps))]
     metric=np.max(abs(ru**2+zu**2+(r*v)**2-g[:,None]))
-    if max(errors)>3e-9 or metric>2e-14:raise ArithmeticError((errors,metric))
-    B.emit("actual-latitude-closure-operator-fixture",radial_and_phase_derivative_fd=errors,angular_gram=metric)
+    cart=np.stack((r*np.cos(u+p),r*np.sin(u+p),(.017-.01*s)*np.cos(3*u)[None,:]),axis=-1)
+    angular=angular_derivative(cart)
+    measured=np.max(abs(B.dot(angular,angular)-g[:,None]))
+    if max(errors)>3e-9 or metric>2e-14 or measured>2e-11:raise ArithmeticError((errors,metric,measured))
+    B.emit("actual-latitude-closure-operator-fixture",radial_and_phase_derivative_fd=errors,
+           prescribed_speed_identity=metric,actual_Cartesian_sample_interpolant_angular_gram=measured)
 
 
 def profile(F):
@@ -90,6 +103,7 @@ def profile(F):
     shapes={h:np.empty((len(xx),len(R.desc(F.mo)))) for h in FRACTIONS}
     mean_height=np.empty(len(xx));vel={h:np.empty(len(all_t)) for h in FRACTIONS}
     discs={h:np.empty(len(all_t)) for h in FRACTIONS}
+    observed={h:np.zeros(3) for h in FRACTIONS}
     modes=R.desc(F.mo)
     fourier=np.stack([(2 if k else 1)*(np.sin(k*u) if a==1 else np.cos(k*u))/len(u) for a,k in modes])
     engine=F.rp.Replay(F.br,F.real_ends,u)
@@ -118,7 +132,17 @@ def profile(F):
             discs[hr,hz][start:end]=disc
             w=.000055*((.675+F.L*(1-t))/.5)**(-17)
             h=R.smooth((t-.99)/.009)
-            vel[hr,hz][start:end]=(1-h)*np.sqrt(np.maximum(0,disc))-h*w
+            b=(1-h)*np.sqrt(np.maximum(0,disc))-h*w
+            vel[hr,hz][start:end]=b
+            # An even-grid Nyquist sine primitive vanishes at every node.
+            # Measure the derivative of the interpolant of the stored angles;
+            # its derivative can differ from the prescribed speed by that mode.
+            vu=1+angular_derivative(angle)
+            ug=(hr*ru)**2+(hz*zu)**2+(rho*vu)**2
+            mixed=(dr*(hr*ru)+rho**2*dangle*vu+(fluct+b[:,None])*(hz*zu))
+            report=np.array([np.max(abs(vu-v)),np.max(abs(ug/g[:,None]-1)),
+                             np.max(abs(mixed[:,a181])/np.sqrt(e*g)[:,None])])
+            observed[hr,hz]=np.maximum(observed[hr,hz],report)
             if len(local):
                 new=np.stack((rho[read]*np.cos(angle[read]),rho[read]*np.sin(angle[read]),
                               zm[read]+hz*(z[read]-zm[read])),axis=-1)
@@ -136,7 +160,9 @@ def profile(F):
         stop=np.flatnonzero(neg&~np.r_[neg[1:],False])
         B.emit("actual-latitude-angular-metric-and-mean-axial-branch",rho_and_height_fractions=h,
                min_mean_square_speed=discs[h].min(),negative_or_zero_sample_runs=[[all_t[i],all_t[j]] for i,j in zip(begin,stop)],
-               exact_winding_samples=len(u),fixed_E_average_samples=len(a181),taper=[.99,.999])
+               positive_winding_samples=len(u),fixed_E_average_samples=len(a181),taper=[.99,.999],
+               max_sampled_speed_derivative_difference=observed[h][0],max_preprojection_angular_gram=observed[h][1],
+               max_preprojection_181_cross_after_axial_taper=observed[h][2])
         vel[h]=z[iedge]-mean_height
     return ix,xx,left,shapes,vel
 
