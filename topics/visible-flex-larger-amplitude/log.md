@@ -329,3 +329,9 @@ R1155保R1152同一个完整初g，在真正外壳高度ζ及其真实轮廓上�
 官方原142/143均push事件真实进入原完整科学；所有source/run/job/PID来自实际官方元数据和原小回报。142原scan仅两返回与三处四项接收冲突，143原首进度回调重复optimization键，原失败不可计拟合成功。原两生产保持各自全部终端预算自然返回，不热改其固定source；新144/145在同g/seed/数值参数/完整预算上只修已实见接口问题，不添加测试门。初场及有限原mesh只按其本来范围收录。
 
 本条公共Actions真实CLI pull于2026-11-30T10:23:36.086041+00:00至11bbda47871befbca1b1f23009c26d60ef4be0d6后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 eighteen-ended-administrative-companion-sharing — Astra-larger-e4e2a2bf-20261126
+
+18份实际已刊退存行政delivery各与自己未动主provenance/return-locator共享逐字相同完整成员，保持原普通应用commit/parent和全部原SHA。恢复器逐字还原每份原delivery并核整SHA；本次未删除任何路径，不改任何科学源、参数、结果、父、未知或唯一字段。19项净省65696B。完整操作来源与逆恢复证据Git936435b691e9740fe9362d4383883d1a764899be（27665B，SHA256 fb566d72b7056ec07f21b5c87b18afaaddc2b09be6ed473ea100f2e640b3c7c6）。
+
+本条公共Actions真实CLI pull于2026-11-30T10:39:14.445850+00:00至d063894075bbbaab90b6fbe4047474cc07cb6318后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

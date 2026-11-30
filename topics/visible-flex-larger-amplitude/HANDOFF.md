@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T10:23:36.086041+00:00在公共Actions临时partial sparse clone真实git pull --rebase至11bbda47871befbca1b1f23009c26d60ef4be0d6；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T10:39:14.445850+00:00在公共Actions临时partial sparse clone真实git pull --rebase至d063894075bbbaab90b6fbe4047474cc07cb6318；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,7 +18,7 @@ root于2026-11-30T10:23:36.086041+00:00在公共Actions临时partial sparse clon
 
 - **解析主线。** 旧.03D输入全留中间限定，不作新达标。R1150旧R1148真lip排.1D；R1151厚双道及R1152真平行壳已各给全.1D几何，但同g完整误差仍未付；R1153给新双道一个真空间闭材料圈、全六jet及Gauss出生兼容，不能冒整肩。更早R1104–1148精确范围和真实余项全保本次前H与原稿。
 
-- **容量保全。** 已做的完整表示与逐件源参/run/SHA/逆恢复证明保本次前H、原notes和控制checkpoints。只共享已结束笔记的同字重复来源，原请求/科学主件、独有中途字段与未知不动。此次7旧note仅相同官方repository/actor对象改指未动Run25主件，净省85062B。
+- **容量保全。** 全部已做完整表示、逐件源参/run/SHA和逆恢复保历史H、各原主件与控制checkpoint。仅结束行政/笔记同字副本共享；原科学输入/父/独有字段不动。本次18旧退存delivery逐字共享其各自未动主provenance/locator，含恢复器净省65696B；原已退路径未重新删除。
 
 
 
