@@ -325,3 +325,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：同一个真实辅助素数上的两条环类轴与完整 usual Selmer 下降（2026-11-30）
 
 任取 b，以真正 Gaussian ray 条件选同一个 ℓ，使其 split Q(i)、inert 两诱导域、ℓ≡−1 mod p^b 且 aℓ 为单位；所有固定 S-理想幂的 Kummer 根通过 p′ 次数提升，保证两条实际 C_p^b 环类层在旧坏位及 p 全裂。经共同双二次域，两层的 V4 共轭符号不同，故真不交。三个已消掉的伴随角在相应整层仍有 usual Sel_p=0：旧处局部条件原样，新 ℓ 的 Frobenius 平方无特征值一，局部 H¹ 为零，再用 p 群不动子下降。两条全 proper toric 群环母的 augmentation 恰为 aℓ 乘原完整单位，因而均为单位；没有据此推断混轴原曲线角。 [完整证明](results/R1082-simultaneous-actual-auxiliary-ring-class-axes.md)。
+
+### R1082：真实 proper 极化的精确 p² 与同一 Heegner 点指数（2026-11-30）
+
+在两个实际 tame 层的 proper 整格上，new kernel 到 old quotient 的映射额外贡献一次 λ0，单个特征格的全部根差贡献 p−2 次，因此限制极化均精确为 p² 乘完美配对。真实 137 全 Gauss twisting 对应的 D†D 是物理单位，并保持 p 处路径数据。Nekovář Theorem 3.2 的偶层应用通过 7 处排除相应 CM 诱导，确定共同负号点空间的一维有理结构；其有限指数不用于整比较。随后两套原 GZ 与完整 Waldspurger 因子给 vλ(b_t)=vλ(P_t(L))=vλ(H_L(x_t))。首位周期非零因此等价于这个实际 Heegner 点的指数恰为一次 λ，但首位的数值尚未确定。 [完整证明](results/R1082-exact-proper-polarization-and-common-heegner-index-at-p3.md)。
