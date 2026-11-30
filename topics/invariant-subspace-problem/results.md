@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原排除／全单位3+2整个方差零面，由原N二阶jet与两条六次必要式返1** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-variance-zero-original-N-second-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-variance-zero-original-N-second-ordinary-exclusion.md)：准确A0上先用真六列子式/E1/E2关闭x0，再由已付两头cover与三odd原式付全部奇坐标零。原P2付条件Z/g；原N2完整保BN(T0,T2)+N(T1)，五项trace/中间式显式给D线性恢复。原PB/PB1及该恢复的全部RD误差产生真正六次Q6/R6，完整纸面模5短除证明固定十二阶Sylvester det非零，伴随返回有理普通1。一般图因此付A，与3979的c合用；条件x/p/v/Z/g/b不外推，全部厚度和rho自由下降保留，0数学执行。
+
 - **完整纯原排除／unit211精确e2的B–C余根共同面及完整循环活动交模** — [R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md](results/R150-appendix-unit211-exact-double-ruling-B-C-residual-original-exclusion-and-cyclic-active-intersection-module.md)：沿原l/d付款的真实Gram/trace，完整原mean给S0/F1及rTheta单位见证；PB支付s q0，原JB返e0，原A的PA=0与保D矩阵项NA=r/16经两条mean恢复到−1/128。原同点P/N立方差返回非零常数，UA和m不反演。结合3975三pair皆普通闭；Hermite CRT与(Hi,Hi′)=1精确给R[T]/(g,H)≅R/(HA²HBHC)，保双活动点的参数平方厚度。单活动余根、无交图和外部H重根仍保，0数学执行。
 
 - **完整纯原排除／全单位3+2整个中央半值面与六参数恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-central-half-original-exclusion-and-six-parameter-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-central-half-original-exclusion-and-six-parameter-recovery.md)：从已付(A,c)cover在准确c0面付p，原P2/E0/N0恢复及N1/E1/EB的全部误差给w0；原PB和4D²−3经线性式12D−11普通返回常数13，因而c=2x−1全图为unit。随后t=U/c保P0/P1完整误差，得到全图六参及两条真实odd齐次行；A、p及2×2 det仍未付款，ρ自由扩张与原尺度完整下降。0数学执行。
