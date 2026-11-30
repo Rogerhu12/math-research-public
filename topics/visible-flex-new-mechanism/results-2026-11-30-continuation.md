@@ -75,3 +75,7 @@
 ## R938：固定材料Cartesian层的有限曲率与球约束
 
 [完整三节证明](results/R938-finite-curvature-and-two-sided-normal-ball-tests-for-registered-Cartesian-steps.md)用固定旧主方向与切联络系数把二型余量变成有限仿射场，固定ρ的polar下界及外切square四个SOC给新实体该点真实双主曲率界；ρ=1在原点准确达到原最大主曲率。沿一个有限空间方向，正则条件L>0下双曲率界等价一个2×2多项式PSD，其主子式/行列式度≤10/20；每个有序对的两号法球等价度≤8多项式并另排不同材料点零弦。配套小源保存精确多项式/有向Bernstein检查，未决不冒整步段证明，也不作原试形额外审批门。仍须真正新空间形状及全部原全壳验证。
+
+## R935：内部标定路径与真正全壳内距
+
+[完整证明](results/R935-calibrated-interior-geodesics-and-finite-spatial-chord-constraints.md)在当前固定宽肩材料上用余范数1的闭形式标定斜向路径，再用全局1-Lipschitz径标控制离带路径，得到min(L,E)≤d≤L及E≥L时的准确最短距。采用已核出版原文BLW2019 Section2 Lemma3和既有R919，将η与reach转成内部点对必要弦界。有限postregistered Cartesian形变使同一组弦对同一全空间系数精确仿射，可加入凸上弦球和有方向下弦充分域。双求积数据不冒有向证、不同标签零弦单独保留；真正整壳/全时及固定g极限仍待求解。
