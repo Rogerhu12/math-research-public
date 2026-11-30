@@ -49,3 +49,5 @@
 - [132完整原终态](../notes/2026-11-30-run132-phase-dependent-fixed-initial-spheres-official-terminal.json)：18/9+9/207/21全返，三家全g和有限厚度失败。
 
 - [124四模式官方终态](../notes/2026-11-30-run124-fixed-analytic-guide-four-modes-official-terminal.json)：50/60报告70/84网，三科学exit0/一末退出未知，全部已返非零场失败。
+
+- [134完整原预算交付](../computations/run134-positive-clamped-mast-spheres-delivery.json)：三家真实有限初g，原18/9+9/207/21全保。

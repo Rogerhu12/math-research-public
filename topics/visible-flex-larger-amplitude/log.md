@@ -161,3 +161,9 @@ run46324843741/1三家全原18训练/9冻结+9固定初g refit/207末相/21整�
 run46296788551于00:47:54Z自然官方cancelled。标准正向监督3133/科学3157最终exit未知，只首层5报告7网公开返；次层末18/18求解与66/70回放。另三家success/科学exit0全三级15/21；合50/60报70/84网。每家原主note全身份、真实IEEE初校正、全部最后g/II及未返完整保。初小g不外推非零相；末doubled全g62.763471/98.676863/81.466413/79.368099，厚度失败。
 
 本条公共Actions真实CLI pull于2026-11-30T01:04:38.910268+00:00至a3ad7e25352215bf66b8c407f773c0e567898d25后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 run134-positive-clamped-mast-complete-original-budget — Astra-larger-e4e2a2bf-20261126
+
+完整14科学件含参数、10控制、request与delivery逐文件已读。positive-density/azimuthal-correction/normal-reserve三家使用同一真实有限quaternion初F0与固定g，真两端clamp/隐式逆/JVP、全三Gram/II/双符号整法球/整网保持。每家六训练、三冻结+三独立同g refit、69末相七整mesh，合18/9+9/207/21；native/doubled、整image及反射全部原样，无增probe或减预算。实际source/run/PID/返回由原公共Actions记录，离散观察不充连续reach或强C²。
+
+本条公共Actions真实CLI pull于2026-11-30T01:05:00.913451+00:00至4d17c4638b80bd4e189fee65adb0e0d4d6eb047c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
