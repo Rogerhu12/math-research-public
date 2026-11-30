@@ -37,3 +37,6 @@
 
 
 **R1082：固定Jacobi PF系统在全部真实商上给原c0的精确指定角色留数**：同marked Frobenius的完整晶体矩阵保共同单位b_p，固定超几何U/V满足U(λ_H)=0及Δ_H=b_pV(λ_H)；Newton首盘恰p+1个原marked根，规范解析D_p在各根为λ_H/ρ_H。全原f标记按真实有限Frobeniusσ运输，c0=4h0b_p/(p+1)·ΣRes RσD_p/[λ(4−λ²)U]。原点项与inert共轭ε均保，跨p上界未证。 [完整证明](../results/R1082-fixed-jacobi-picard-fuchs-weighted-residue.md)。
+
+
+**R1082：同一原全读数模p⁴只需三个短PF系数区间，原点由正角色临界值精确消去**：Rσ(0)=σ(4fL(barψ,1)/(h0Ω))=0保inert共轭ε；外环带vλ=1/[5(p+1)]保所有原根和Teich角，j≥5的完整尾及j=4的整系数均入p⁴。唯一组合的三段截止p+1、2p+2、3p+3，首B/B0 modp=真实Hasse H/(H′(0)λ)。尚缺后二格和首格高Witt提升的跨p上界。 [完整证明](../results/R1082-three-picard-fuchs-ranges-original-trace.md)。
