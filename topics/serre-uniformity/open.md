@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-29-before-lame-determinants.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-30-before-mixed-six-fibre.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -31,9 +31,11 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 [R1431](results/R1431-original-denominator-excludes-simultaneously-zero-half-point-scalars.md)：同一原B_p=Z^p的四半点两标量(c₀,c₁₂)不能同零，独立于三同源c和单位对数非零。真U_j类给H₂内两唯一pth根，固定α=−ζ、β=−ζ²，h(u)+h(v)=O(p)。对每个原ℓ由D4四x轨选择固定R的一个实际位，深度准确2vℓB_p=2p vℓZ；每ℓ只一线，零标签恒等处理，不添μp也不要求完全split。R1400原循环商与RR整小核给每线原质量O(p√logp)，David原项总质量≫p²迫ω(Z)≫p/√logp；Z≥ω!及logZ=O(p)给相反O(p/logp)。故双零剩支全部排，τ_R=0的其它标量/普通Wieferich、一般c及不同指标不删除。下一步消费同Z剩余真标量，不能用相邻B_m无上界的支撑替代。
 
-[R1433](results/R1433-original-denominator-excludes-zero-conjugate-half-scalar.md)已严格加强R1431：同四M_d、原B_p=Z^p、p≡5(6)与(−d/p)=−1下，c12≠0，不要求c0、三同源标量或单位/椭圆p对数非零。反设c12=0得一个真根v^p=β(x(pR)−e1)/(x(pR)−e2)。正(1−v)位深2p·vℓZ，由h(1−v)=O(p)只能落固定有限集，原素指标分母最终避开；2/3/d及p直接单位。D4保持e2并换真实位，每ℓ|Z给负深−2vℓZ。David固定椭圆对数控制全部复位的上下界为polylogp，乘积公式迫logZ=polylogp，与logB_p=p²hhatG+polylogp矛盾。所有c12≠0、不同指标及一般O0保留；不以本四域结论代绝对一致性。
+[R1433](results/R1433-original-denominator-excludes-zero-conjugate-half-scalar.md)已排四域原同指标c12=0，c0及所有单位/椭圆对数任意。一个真根的正位最终消失，全部坏位/p直接付；D4负质量与David复位两端和logZ∼p hhatG矛盾。完整式沿本轮前态。
 
-[R1434](results/R1434-varying-index-half-scalar-and-smallest-prime-factor.md)把零半点标量推进到gcd(r,6)=1的变化指标B_r=Z^p：c12(r,p)=0迫r≫p√log(2P⁻r)；r≤p²时更r²≫p²log(2P⁻Z)，素指标因而r≫p√log(2p)。不预设p惰、p≡5(6)或p∤B_r。所有好位含p的真实U_j虚单位和原D4角色先付；两相位正赋值至少p·vℓZ。若全无正位，ξ=(1−v)/(1−v/η)真全单位，David先压hξ，变号嵌入逼固定μ12相位，精确相等迫原点挠；固定单位Baker得p≤polylogr，与r≤p²冲突。仍无r反向界，非零c12、一般域及对数退化都保留。
+[R1434](results/R1434-varying-index-half-scalar-and-smallest-prime-factor.md)对gcd(r,6)=1的B_r=Z^p付：c12(r,p)=0⇒r≫p√log(2P⁻r)；r≤p²更r²≫p²log(2P⁻Z)，素指标r≫p√log(2p)。两个纤维全无正位则比真全单位，固定相位/Baker+David迫p≤polylogr。p位深度扣一与全坏位实付，无需p惰或p∤B_r；没有r上界。
+
+[R1435](results/R1435-original-mixed-six-isogeny-units-and-same-prime-coupling.md)给同W=−Q−πR、S=φhatW的真实混合单位f=(V+2X′)/(X′+3)：精确(1−f)^6=16 f³μ²/λ，三移积为−1及−4；二处1−f深2/3、三处f≡2。固定L=S₃×C₂的唯一Std⊗κ反射线给[a]，单根正/负质量排a=0。每个原ℓ|Z在同L位有a[g2]=0、c[λ*]=c[μ*]、3a[g0]−c[λ*]=4[2]。只再升二次H₂H₃/L、同翻r1,r2使pW→O而保该L位，得到全部j的3c_j[U_j]−4c[λ*]=16[2]−9[3]；原局参的值和首单位同时消，Norm保两小域Kummer注入。a≠1给同实际三次式t³−st²+(s−6)t+1（s=3−2πk）的有限对数条件，保逆Frob及ℓ(4)；a=1只迫椭圆二位零。继续用这些同Z/同位的真实耦合，不能从密度、方程数或新单位独立推出排空。
 
 ## O1：原两jet及真实p进位
 
