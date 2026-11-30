@@ -15,16 +15,16 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 aec53afe89164a24cf82b08334207ce853857c81；私库 bf320038c6564b09e1389cd847903c9b38e2ffdd；2026-11-30 03:28:50 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 f49d3e19c0f7c564e3d86415c4d5b8a5753f2612；私库 cbaf3c75217a40f0a3e4714c0105e822ef124930；2026-11-30 03:40:32 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 03:28:37 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 03:40:22 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
 ### 通常Selmer原桥（R1080）
 固定E389 rank2。原底已由共同p标记的全CM轨证明零，勿重做非零入口。bad通常全Sha给strict正维d≥3；原首导零、regular二阶奇部零，d≥4给全二阶零，d=3仅一线。同regular q多来源span≤1，不可用独立局部种子代原类。
 [奇二阶原证明](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)保真p² FS、全部usual条件与R₂ strict lift；最后只需一条非零可提升正test。
-[单Frobenius新测试](results/R1082-single-frobenius-point-test-for-two-primitive-coefficients.md)：给定整个原轨P，C₀=NP/p真下降、P°=P−C₀；M=kerN在MW内p饱和且Zp[ζp]自由，b₁=b₂=0⇔P°∈X²M。Fr_r=σ、Jbar rank1 nilpotent、v_pdetJ=1时Nr=pV、上层Fp群型(p,p²)，kerN=E[p]；若b₁=0则Jbar b₂(Fr_r)=P°(r)_p。必须读实际p主点，modp上层Kummer会漏。−7扩展另需全norm/FS及负usual Sel=1，只把H²负界放宽至2即可留d≥3一test。未给分子非零。
+[单Frobenius新测试](results/R1082-single-frobenius-point-test-for-two-primitive-coefficients.md)：给定整个原轨P，C₀=NP/p真下降、P°=P−C₀；M=kerN在MW内p饱和且Zp[ζp]自由，b₁=b₂=0⇔P°∈X²M。Fr_r=σ、Jbar rank1 nilpotent、v_pdetJ=1时Nr=pV、上层Fp群型(p,p²)，kerN=E[p]；若b₁=0则Jbar b₂(Fr_r)=P°(r)_p。必须读实际p主点，modp上层Kummer会漏。[经典−7整输入](results/R1082-classical-minus-seven-split-heegner-single-test.md)已付真全split norm、两named horizontal约化、保剩余迹因子的p² FS。R136基层P₁=O，R230负usual Sel=1，H²负≤2仍留d≥3一test；原一/二导皆零时整Pq∈X²kerN。因此单r的实际Pq主p点非零⇒通常全Sha[p∞]=0。d≤2只用rank≥2、usual parity/Cassels，不偷用目标有限。仍缺∞p的完整Pq非零。
 
 ### R1081：固定CM rank2输入
 固定E78400v1/B3136d1与16中心、完整Fay144角/不本原层/混合补偿均保于前H。A*=−192A8≠0但第二Fay只是Fourier对偶，仍缺原S₂。
@@ -36,7 +36,7 @@ API读取（非pull）：公开 aec53afe89164a24cf82b08334207ce853857c81；私�
 前H保固定/移动Pell全头、全FL=0、真四norm、双腿HS/7型、a₀A²属平均及两primitive根carry。原zero/even-U用正号c，single用c11；[全Pic/箭号](results/R1082-full-picard-return-parity-and-one-arrow-cancellation.md)已证明旧single全测量落固定E^F(Q)，可同H杀全部MW Kummer而消失，非bq本体零，勿重做该入口。旧split单位和惯性筛仅轨内、须固定局部相容。
 R1083 Chen精确−16CM量zB≠0、全Chow–Heegner/Shimizu及双角已付；原首导仍缺。own-q旧Darmon jets已闭。
 [新split两ray真下降](results/R1082-split-single-ray-anticyclotomic-descent-and-odd-second-readout.md)：δχq=−(s₊+s₋)与共同Weil框相抵，对角C_p逐点固定，不取p次迹；全W(i−j)双框因子−1/2。相反389箭与conjugate-transpose给s↦δ389−s、总负，首导正/二阶负。K−7的389可水平；须另付整个原源的Gysin/period单位比较，不由单腿LLZ推单位。
-[真split Shimizu整张量](results/R1082-split-shimizu-integral-tensor-and-full-norm-correction.md)已核：两det shell在普适自由球面箭格，逐生成元多项式验证后特化，primitive两端ne⊗w/(q+1)、no⊗w/(q+1)。全R直接保S=mN_C：Ae多S(no−Tne/q)⊗no/(q+1)，Ao多−Sne⊗no/[q(q+1)]；p²不删norm。无Gram逆，global饱和/参考周期仍待付。几何正核单r的p² Tate全图和经典split Heegner整FS。固定负rank1分母可Cheb非零，真正待付仍是同一完整P°分子。
+[真split Shimizu整张量](results/R1082-split-shimizu-integral-tensor-and-full-norm-correction.md)已核：两det shell在普适自由球面箭格，逐生成元多项式验证后特化，primitive两端ne⊗w/(q+1)、no⊗w/(q+1)。全R直接保S=mN_C：Ae多S(no−Tne/q)⊗no/(q+1)，Ao多−Sne⊗no/[q(q+1)]；p²不删norm。无Gram逆，global饱和/参考周期仍待付。经典split Heegner整FS已付；几何正核单r的p² Tate全图。固定负rank1分母可Cheb非零，真正待付仍是同一完整P°分子。
 
 ### R1084：野塔和完整类迹
 [原全野塔](results/R1084-full-wild-anticyclotomic-tower-and-simple-zero.md)：bad正可除余秩≥3给各b真D_bY_b∈pᵇ，Y=IZ唯一，Z₀=0⇔Y∈I²；不假H²消失。真ordinary Qp点、AS/LT坐标、两真实ideal截面、全pb phase、两389方向及旧Kummer-AugB分离均已付。

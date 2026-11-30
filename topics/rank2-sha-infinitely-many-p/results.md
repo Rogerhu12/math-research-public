@@ -338,3 +338,6 @@
 
 
 **R1082：真split Shimizu整张量与完整norm修正已证明**：两det shells与所有真实forward lifts给普适球面格的算子；用(q+1)(1−x²)=q(1−c)逐生成元验证，完全不倒Gram，再特化任何a_q。primitive两端为ne⊗w/(q+1)、no⊗w/(q+1)；全R直接计算S=mN_C的两额外整张量，trivial角色保删𝔮 Euler旧向量。低二阶仅modp可删N，p²保留。局部p单位不代全球饱和、period或非零。 [完整证明](results/R1082-split-shimizu-integral-tensor-and-full-norm-correction.md)。
+
+
+**R1082：固定负七的完整经典Heegner整输入已证明**：真实所有split下降邻给NℓP=(aℓ−Fr𝔩−Frbar𝔩)P，R136基层P₁=O，故NPq=0；两split位命名水平约化、p² Shapiro cochain、adjugate单次除det和相反惯性同时保留，得到完整finite–singular关系。负usual Sel=1、负H²≤2仍留d≥3一条strict lift；原一/二导皆零。故单Frobenius处完整Pq的主p点非零⇒通常全Sha[p∞]=0。低d分支只从rank≥2经usual parity与Cassels推出结论。尚缺无穷p全Pq非零。 [完整证明](results/R1082-classical-minus-seven-split-heegner-single-test.md)。
