@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／rankH5全L单位4+1的原配对、均值与半根单位** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-base-pairing-mean-and-half-root-units.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-base-pairing-mean-and-half-root-units.md)：原τ规范/真实五Gram/全部mean、P、N固定；u0=0给q³、再q0给p³，原p=q0的A0/∞两位置及完整E1/N2/EB/E3使真Gram违detK单位，经两次三阶普通提升付u0。原P0再付d(A)、3x−1；2x−1面保p²并用真实P2常数单位整排。仅(p,q)共同unit，q0的准确余式仍开放，不借rankH4。7fe86788/14944B/SHAe5b96fe9，0程序。
+
 - **纯证明／一般u0完整mean共同二次头整排与两张首一图** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md)：A0−4nA1=−2h使共同头理想=(h,A2)。真PD的(x+1)²(x−1)以旧κ普通恢复α，真ND给6d²−1；完整M0/M1给9d+4，15=81(6d²−1)−(54d−24)(9d+4)。c条件逆以cBc=1+Hc逐次消回，全部差商/精确E误差保nil。仅(h,A2)=1，真qh与q2两张完整b二次图，不倒任一单头、不借3922。ed390bc2/10659B/SHA52a5dc60，0程序。
 
 - **唯一FIRST实返／uβ0全八维/96列完整 ordinary 返回与必要C27** — [2026-11-30-three-neighbor-u-beta-zero-whole-eight-first-ordinary-C27-8542.md](notes/2026-11-30-three-neighbor-u-beta-zero-whole-eight-first-ordinary-C27-8542.md)及[完整有界metadata](notes/2026-11-30-three-neighbor-u-beta-zero-whole-eight-first-actual-8542-metadata.json)：run46347019127/job141611583086/attempt1，8.382140s/0/RSS132184KiB，2.175s全96原列，4.626s固定S⁸，7.404s实际413次n分母清回，8.302s十二原分母/DAG返。只剥旧paid386次得C27/28项/SHAd719851d，368节点17规则；全β0未排空、原重数和未知n零面保，未开字段。

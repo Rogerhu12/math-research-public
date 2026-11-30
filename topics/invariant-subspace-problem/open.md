@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-general-u0-two-head-cover-3925-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-rank-five-four-plus-one-units-3926-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4余211/1⁴；[3925一般u0两头](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-mean-quadratic-head-exclusion-and-two-chart-cover.md)整共同头面普通1，保h与A2两张首一b二次图，无单头全局inverse。3922整uα0闭，3924 uβ0 C27与3919 ξ0 C26全字段继续，e2同K/位置/三头续；闭面/冻尾保索引。
-2. rankH5：准确单五重单位支撑已由[3920完整原P4/E3/E4](results/R150-appendix-essential-four-local-five-unit-rank-five-entire-single-quintuple-original-P4-E3-E4-exclusion.md)普通1整排，保非约化底环和q0；其余六分拆4+1、3+2、3+1+1、2+2+1、2+1+1+1、1⁵继续开放。下一准确全L单位4+1从自身实际4jet/单点P与mean继续，不搬用rankH4缺陷支撑的半权结论；跨分拆闭包/厚度并未自动分解。
+2. rankH5：单五重单位块3920已普通整排。余六分拆4+1、3+2、3+1+1、2+2+1、2+1+1+1、1⁵开放；[3926准确全L单位4+1](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-base-pairing-mean-and-half-root-units.md)已付真基点配对与原均值、3x−1/2x−1、(p,q)，排A0/∞。q0尚保x=b1,a0、punit、r=−4p²/u0；继续完整原P/N/mean/位置，不借rankH4孤立零点结论。跨分拆厚度未自动分解。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

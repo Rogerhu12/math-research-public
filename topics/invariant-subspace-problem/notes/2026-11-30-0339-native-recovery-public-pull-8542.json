@@ -1,0 +1,13 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "kind": "actual-local-recovery-partial-clone-and-pull",
+  "utc": "2026-11-30T03:39:30.371941+00:00",
+  "before": "dee55f639ba0d01e29aceb5055078c1e3148912c",
+  "after": "dee55f639ba0d01e29aceb5055078c1e3148912c",
+  "rules": {
+    "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  },
+  "rulesUnchanged": true,
+  "partialCloneFilter": "blob:none"
+}
