@@ -459,3 +459,8 @@
 - 4118 canonicalbce4f96a31e18eac7ec187d6757603ddf5cc6f4d，14424B/448换行，SHA2564eda797d4bd5cc3ce0192c7dd40e7d7f051ccf9cd2dbb656114827ec5d8b4889。根全文手审，独立从完整分块五迹消Es/Eg回Tlow，再由actual dual rest矩阵逐项核S2/S3/SAs/trA²/trA³/K3/Kgg和特征两式；FT的s²/ω³取消与AT/BT全部系数核合，数学0。
 - 原8bfd§2–3只读点核确认Rg是更大kernel呈示的定义差，在本实际G字面为0；保其扩大呈示误差。ΠT、ΠM两精确差、星坐标所有Qg/RΛ/G0差与固定二次消元全核，不倒AT，也不把resultant单行冒等价原理想。
 - 4117实际push fc2c12a5462964fcedc8c164af65e04f2d3ae6af；2026-11-30T20:24:42.132735+00:00真pull/read eefb14472b632ec3ea350d83465a2a784a72730b，两README未变。stable另全文222 split行核ac18实际完成范围及(u,v)单位理想→u0对边逆→4112 p有限普通接合，无阻断，不冒称另重读全部metadata。新单边682全文449行已根逐式手核包括N1完整23式，后继w0及整Φ0 x=p/半权面续审；无新数学执行。
+
+2026-12-01 04:39 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4119 canonical68235610a28fa1e0283d3f04c9239192a1ac61c4，15161B/449行。根全文逐式手核原P0/E0/N0、所有ordinary单位、C/F恢复三差、P1/E1全差与真实BN(T0,T1)；特别N1−νE0/2的完整23式、六源理想双向及余十五来源均核合，无数学执行。
+- 本图只用其实际旧单位；F、w、L、m−B未被倒置。w0仍T1=−2pε且N(T1)=2κp²(c−F)，该非零自项保在原N2。4117的(u,v)单位理想与4112的p付款把本v单位开图接到整个u0，未迁旧uv0的ν/F/V1条件单位。
+- 4118实际push f18d04887baefe5576959fdd6c8545cecb0a0a56；2026-11-30T20:30:05.270154+00:00真pull/read a320dbb05496b947f5ab0e82f87db69adfcd2e29，两README未变。私库20:24尝试超时，未计成功；连接刚恢复后重试中，远端QUEUE仍为本会话进行中。完整w0、x=p、半权面新证明待根核，K0全Q[n]新source/input已收、尚0执行。
