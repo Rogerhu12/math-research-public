@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用；01:09两库实际pull、01:18及本条发表前重试仍报No usable execution environment，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 c6562d5b9c401cc8b6b6e5ceff91920efe1bbf56；私库 d8ccec128f0228d6722ad3da5c485030dbad4661；2026-11-30 01:35:29 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 e57d32427bb7a15c1e436be3a4923c025599dcfb；私库 130caffe767cf9a3b58df4d1ab1500b88103856d；2026-11-30 01:38:02 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -62,3 +62,6 @@ c11,p≡3 mod389给(d/389)=−1，两新属E^D±根数−，不可作非零中�
 
 
 R1081 mixed稿已全文审发表；独立核M1/M2全部有限Fourier归一、C₁=C₁⁄₈定绝对标量、反射删点恰两项、M5全支撑及P=0碰极。新π_A两组2角色/真7向量路线仍向实际原首矩非零推进。
+
+
+[R1082整双腿HS](results/R1082-full-two-leg-compact-lift-and-common-frobenius.md)已根全文审：不用逐腿不变，整个真compact tensor唯一提升并回原有限图；全z_n及共同δ的good-r读数精确。此只提升已存在compact tensor；geometry固定7型稿另付普通图的compact代表，全谱平均和最终非零继续。

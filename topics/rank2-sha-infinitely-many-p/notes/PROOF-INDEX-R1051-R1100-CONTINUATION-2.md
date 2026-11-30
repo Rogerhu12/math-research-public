@@ -494,3 +494,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：完整混合补偿与Fourier对偶已证明**：联合有限Fourier保全部tame标，给C_t=C_(1/(8bar t))；反射矩恒等在原bad⇒native S₂=0时，迫完整两平移norm-log混合和等于−2(q+1)A*ell(8)²/(8c_Ec_B)，在真Kummer选择为单位。第二Fay三角是同一全数据的symplectic Fourier对偶，P=0碰极恢复A*/8，不能另称独立零。实际混合和的独立零尚缺。 [完整证明](../results/R1081-complete-mixed-compensation-and-fourier-dual-fay.md)。
+
+
+**R1082：完整双腿Hc²及共同δ响应已证明**：两仿射腿Hc⁰=0使product Hc¹=0，整体Frr²不变张量有唯一算术Hc²；沿真实有限j_u与原e_n首腿回原三杯，不要求逐腿固定。全仿射Gysin的HS首边给原z_n，p′节同一coboundary下z_n((δg)²)=(1+g)z_n(δ)，所有允许good-r读同一δ。保完整signed/unsigned；compact图存在和最终非零另付。 [完整证明](../results/R1082-full-two-leg-compact-lift-and-common-frobenius.md)。
