@@ -1,0 +1,62 @@
+# Serre 一致性交接
+
+## 目标、认领、规则与同步
+
+绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
+
+**公开两README已读提交：452ef9c8d15da45a0e05cf35bf343a95c528c7f0**（2026-11-30 11:24:07 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，2026-11-30 10:53:21 UTC**，在公开Actions run46404138318/job141797941757执行；部分filter=blob:none、仅检出两README、差异空。最后本地pull仍为b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7/10:04:36，终端恢复仍须本地pull。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+
+CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。终端重试仍无环境；serre-rules-sync公开只读workflow已真实partial clone/pull成功，继续按至多一小时的间隔发新baseline请求。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
+
+[本轮完整H前态](handoff-archive-2026-11-30-before-original-Dixon-and-three-slopes.md)、[完整open前态](open-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)逐字保存全部已读规程、原公式、来源、运行 pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为入口。
+
+## 已登记的当前入口
+
+### O0：固定四点、同分母与深行
+
+[R1510](results/R1510-original-inverse-norm-halfpoint-packet-and-anticyclotomic-ray.md)原R+V的逆Norm包以ωε_d角色真实下降至固定K的p外未歧反圆分线，临界迹与Norm e锁c_U=−4ejρv_R S_K/Γ^p。dp圆分单位给全球比例，不反除ρ；实际Weil下降首项锁δΓ=−πC。每个ℓ|Z保同v*/S、p/π和剩余次数；ρ0则全球pth，ρ非零仍不保证指定处不分裂。
+
+[R1508](results/R1508-original-three-reciprocal-slopes-on-the-four-half-points.md)真实∂^(p−1)X的整常数归一给Λ(X³)=原D_p(X)/2；三全k斜率同零iffΛ(X³)+X^p mod原D_A为常数，两个Q±及实际双/三同源锁全部常数并接K_p(P)。R1439原纯半点行给τ(ρ₁−ρ₂)=0；τ≠0时反迹斜率准确−1/n_p，唯一M与旧两偶行共享。τ0保四点余式、K_p及完整两扭行，未得统一排除。
+
+R1505在固定E_i/K₀构造真有理F̃_i，h≤27的D_T给全部奇深槽；各p^n挠值是全局单位，[-p]分布和真实原始点轨给精确域Norm。原W恰两倍逆标签投影；范数相容不代原Z处非分裂。
+
+R1501付K_i的真实𝔡挠二次商、v₂(C_T)=2、θ_i=2r_i/C_T∈K₀×及完整当地h_i=W_T(θ_i·)。R1503由同T+T₀的原E₁*和给非零L值，RubinTh10.8适用惰性p；真实单位线一重数使等式全球成立，每个ℓ|Z保同v₀/S/pπ。尚未排实际全球式同立。
+
+R1499的TH3定向Norm迹和TH4同δ、R1490未扭rank0全球包、R1494三临界截断、R1496实际早槽商J_p=1−S_p(A)均保持。所有F₂(A)0/J_p0、原τ0/c₀0保留；指定四整数不是任意第二位。R1482两同P低式、R1479–80类3/4分歧及局部分裂、R1465–74维数结果沿前态。
+
+### O1：全标记、原两jet与物理Dixon
+
+[R1512](results/R1512-original-Dixon-rational-endpoint-and-full-Jacobi-adjoint-inverse.md)原D_L(1)两实臂严格对应固定非挠P*=(6,−18)及其倍二/√−3同源，含消极后的高端常数，非两个独立单位。物理Jacobi伴随P_b与T_Z在完整BP代数满足P_b T_Z=1，保B0；原Ω=−P_bq−BPf/12及Ω′=−P_b g_X/B锁真实常数与全部平方权配对。仍须排原whole-MW共同零。
+
+[R1509](results/R1509-original-fourth-source-two-Dixon-primitives-and-physical-Gauss-system.md)原D_L半步在同盖由两个真实Eβ点P₁/P₂的规范Dixonτ精确给出；所有2/3分歧和∞极全计，差下降E*:R²=y(y−1)(y+3)且pth根仅可一单极，属1迫零。原f经单位1/12的两个Darboux乘子双向运到u=1/z的实际物理Gauss；严格次数、g首漏和所有整源边界保持，未把同ODE或两个端值当末Beta非零。
+
+[R1507](results/R1507-original-fourth-source-Dixon-difference-Hodge-characters-and-doubling-trace.md)原L₄两完整项在同有向属7盖上恰为原Ψ(H+Q)−Ψ(H)的仿射式；两个η所有负Cartier槽逐点消，两个一维全纯角色的系数严格E_A和−2E_A/ρ，非两独立障碍。同一属1商及actual[2]迹给(x+2x₂)A(16(x−x₂)³/27)的全读取；首端保六个真极和g截尾，top偶j单位不代原配对非零，旧R1372单矩不重记。
+
+R1504真实有向3挠由[2]半点和W²=y给出，Q₈/属3/完整分歧已付；两整Frob列锁各SS中心符号εβ=Kβ^(p−1)，重标w^p时逐点抵消。原L₄经Euler旗给canonical Gram，失败迫G(T_A,F)≠0和15984G(T_A,θF)=2137G(T_A,F)，不借普通算子像或Gram正性。
+
+R1500正Miller有界原函数与全w^p节点双向等价T₀+ΛT₁=0、Λ≠0，d_k单位给唯一全节点插值；不混R1489四个必要子行。R1502在新坐标校准既有R1425/1447零比例排除；新全源读数ΛS₂=A₁u₂Δ₂≠0、14985S₃=30914S₂，唯一候选仍须过全部余式，Δ₂=−185/8064不单独代矛盾。
+
+R1495/97的G₂下降、R_c=PI−e₀C−BᵃD_*全尾及Z₀桥保持；两G共同−β₀/A₁²不除V_p。首p谐和3H_a−2H_N只进G₁，Ξ′的C/P槽−6和高尾全保。R1492同六标记H₁/H₂与全部pth端点补、旧Hahn/Beta/Pearson/三极有界primitive沿open前态；旧有限矩不重算。
+
+### O4：actual Hodge、完整Picard与整格
+
+R1498从真fine两微分节点、原CM ram3、Tate值和物理反号排尽pth歧义，得整个με=ε{R_c/[P(BX)^a]+E_a}/6及两原G留数；actualB_t模p²和u靶ν=z^pS(1/u)−C_p^u已定，非任意Frob lift。
+
+R1506同Tate物理residue锁实际λ/p；六次frame/ρ/ε/进位给完整ℓphys。真整p槽ρc_p−1=yG给全部SS单极和node前像，ℓ=K_p/P、degK≤N；全q抵消得ℓ=q_p(−432)/12+(H_literal−E_{p−1})/(p h)。尖值不冒κ₀，原Frob/Weil运输及未知T₁仍保。R1491实际cup/η列/Vélu及κ截止10e+6p+2<p³、R1488整typ/v₂继续同框。
+
+**真未付门：**一般g₁/wholeΩ、CM twister/overlap/原u_N和完整E_m/PS。I=(x₀,y)，I/pI不嵌R/p；必须证z₁∉Σ其它行+pI，保每λ≠0、低digits/inactive/socle和全部Hecke偶j。R1438只单Q-only，R1423只pureβ；R1442/46保CM ram3/node6/full12ma及V_N=V_HU_N，仅node单位log可截二次，不删centre/SS/Ω。R1467/73原u_N+9v_N/4、γ下一位及R1477最高p极Γ未被新Hodge式自动支付。
+
+## 已完成输入、其它open及永久边界
+
+[新扭迹](notes/2026-11-30-original-twisted-halfpoint-trace-probe-outcome.md)run46398975769/job141780181213，source0c322dbfb0：原惰性p131,t9的E/p2、Jnat93/Jtw114，定向n_p15130，整性通过。旧自然D/p0明确未重算；固定全球例外未逐p支付。
+[自然三临界](notes/2026-11-30-original-balanced-odd-natural-critical-probe-outcome.md)run46390444755/job141751268552全部八行/真零及hash保原札记。两输入DONE，不外推、不重跑。
+
+[固定Gaussian](notes/2026-11-30-original-Cartier-fixed-Gaussian-rows-probe-outcome.md)run46379813958/job141715952130十p四行rank3/aug4；p1019旧两行解(204,724,460)保。[PL](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)run46371323045/job141688574632至743停：659无Fp点，743真Fp点非四A，generic互素已否。旧59/71/83全Cartier、full47八CM、4513whole、41–47窗均DONE；source/hash沿札记，不重跑。
+
+O2/O3保全good-mask、真实CM α/isogeny尺度、低forcing、Euler/Bernoulli零因子、两twist共同纤维；p1019/K₂/K₈/3511/1093保。h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。O5 R907artifact404不据摘要重造。O6仍需导子无关q<p²/4、εq=−1、a_q≠0。
+
+一般D/U及n/B无界，四M_d不代全部E。R1485只排四指定平移j，原B₁=1，不套非整EDS。R1412¼+¾预算满、R1415高度7/6不足；bareψ/Robert/Heis不包装新障碍。外Selmer/Sha不代中间全球门，JKP/Zhang立方CM排支撤回不恢复。所有τ0/c1/Bernoulli/Wieferich/本位全零及固定m与增长m的区别保留。
+
+## 接续与文件
+
+结果新文件和[results.md](results.md)、[open.md](open.md)、[log.md](log.md)为入口，完整旧态沿档案链。R1506已推ad76ff449b，真实小时同步记录0f3b71fac3；R1507已推48f387653e。root续原全正块；O2续三斜率反迹/τ0与同Z反圆分；O1续两个Dixon原函数/实际Gauss全源；global续两个分量/真实v₂与R1477共振。R1508/1509已推，R1510已推daaba5ef6d，R1512本条登记，R1511/13–17在推进。O0–O6全OPEN，继续。

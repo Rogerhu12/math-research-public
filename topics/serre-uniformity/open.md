@@ -2,15 +2,15 @@
 
 **O0–O6全OPEN，未达README完成标准。** 须完整证明全部无CM E/Q的绝对Serre常数，或p→∞完整反例族。有限窗、条件、单盘或四固定点均不足。
 
-[完整前态](open-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
+[完整前态](open-archive-2026-11-30-before-two-component-Hodge-and-full-positive-transfer.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
 
 ## 原最低型：准确未付入口
 
+[R1511](results/R1511-original-two-component-height-two-principal-parts-and-actual-Hodge-resonance.md)真实同源两分量按相反composition给δ^p=−ρ，原首p主部准确(Dv₂/Dh)^p/h；同cusp定K_p的完整高度二余式。实际Honda整同构以原CM lift的H/p、b₁/Λ₀锁C₀/C₁，display的t^(p+1)槽支付R1477首高共振；未删实际初值或把有限读取当非零，原T₁/u_N/wholeΩ/整I/pI仍待。
+
 [R1506](results/R1506-original-actual-quotient-Tate-period-and-physical-Hodge-first-p-row.md)同一Tate物理residue锁实际λ/p，六次frame/定向ε/进位全保；ℓphys由R1484余项和R1498实际ν严格给出。整同源p槽付ρc_p−1=yG及ℓ=Ḡ/x，全部SS至多单极，压成K_p/P、degK≤N。真实Eisenstein整差给ℓ=q_p(−432)/12+(H_literal−E_{p−1})/(p h)，全p索引抵消，尖值不冒κ₀；未知T₁/wholeΩ/整I/pI均保。
 
-[R1498](results/R1498-original-physical-Miller-first-p-cocycle-and-complete-supersingular-poles.md)真fine同源两微分节点给actual靶首p简单SS极；CM原ram3保p+1极界，Tate值及实际twist反号排尽L(Q+Q⁻)的pth补。整个με=ε{R_c/[P(BX)^a]+E_a}/6，两个原G精确读同Miller留数。进位给实际B_t模p²及u靶ν=z^pS(1/u)−C_p^u；不由Jacobian首层多除p猜Hodge下一位，wholeΩ/原整格仍待。
-
-[R1491](results/R1491-original-physical-isogeny-second-kind-column-and-finite-frame-reader.md)实际p同源的cup/GM付J=λ²/p与η列(pη−S_xω−dR_C)/λ；原全部核及O主部保留。真Teich核和锁首K_p，Vélu权4/6和指定12根给有限target/Hodge读数；κ截止10e+6p+2<p³只需H_p/H_p²并保node精度。实际Honda display保Λ及v₂；一般g₁/wholeΩ、u_N及整I/pI仍待，非任意target单位。
+R1491/98已付实际第二类cup/η列/Vélu及κ有限窗口；真fine节点/CM ram3/Tate反号锁完整Miller με、两G及actual靶u的ν，不能由Jacobian首位多除p猜Hodge。实际典型Λ/v₂和所有原Hecke/整格边界沿完整前态；原T₁/wholeΩ继续求证。
 
 [R1489](results/R1489-original-four-Cartier-rows-common-coefficient-and-branch-remainders.md)原P2、∞及T1/Tzᵃ四行全化为同一β=[zᵃ](1−z)^(−a)读数；F₋=QC和F₊=z^(−a)(F₋−QC_<a)均低次，后者准确保原2a高截断。它们恰为同一B_geo的两指定余式，未丢QL补。两k槽用有限Vandermonde严证为unit，以g_k无条件消∞行，余下三行保仿射输入和Λ≠0，给包含所有降秩的双向判据。一般三行列式非零仍待。
 

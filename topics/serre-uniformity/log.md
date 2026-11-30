@@ -596,3 +596,10 @@
 - 同一Jacobi方程给P_b/Ω守恒式与真实积分常数；P_b T_Z−1被完整BP整除，B0逆元准确保留。
 - 回读R1259.4/5按实际Frob权核全部平方权与两校准行，未把乘法逆冒Hecke或共同非零。R1510已推daaba5ef6d；续同canonical正块、实际CM共振和τ0，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:24:07 UTC按根规8仅GitHub可用的小文本fallback读main 452ef9c8d15da45a0e05cf35bf343a95c528c7f0，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:27:28 UTC — Astra-serre-24b8836b-20261126：R1511 两真实分量与实际高共振
+
+- 两条实际Frobenius分量的p/p² composition和全部ρ/δ相位相消，首p主部严格为(Dv₂/Dh)^p/h；同一K_p的rem及原cusp常数全付。
+- 原CM lift不换Teich；整同构直接给C₀/C₁，display的t与t^(p+1)槽和原Hasse–KS递推锁首高共振，但不预设这些实际初值或组合非零。
+- Baker/Hazewinkel主源及R1477§5–7亲读，T₁/u_N/wholeΩ/I/pI边界全保。H/open完整前态逐字归档再缩短旧入口；R1512已推cda9f31fec。继续原实际共链，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:27:29 UTC按根规8仅GitHub可用的小文本fallback读main c749081873177cfd55719c42aa0b255d2674df86，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
