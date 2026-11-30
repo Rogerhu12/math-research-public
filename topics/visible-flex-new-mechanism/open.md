@@ -165,7 +165,7 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 [同一个完整平滑闭族的厚度与两位移](results/R938-a-smooth-closed-turned-strip-with-uniform-reach-and-large-material-and-image-displacements.md)：显式共同材料M和真位置，端锥/距离投影、短弦Hessian/长弦转移证明全过程reach≥.102，D0<.993，δmat>.313、δE>.10。新g为a0=.03初形诱导，σ=2⁻³⁰的C⁴全域hinge；不继承原λ4/weak任何数值或费用。原母形三Gram误差>1.1，须真实空间修形并在同g继续至完成精度；几何三条件已证不等于等距完成。
 
-[整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，强弯剪切真58仍坏，接同初g等面积收短/展宽且帽全放；该未改终像内径<.977对初>.988，任注册的近g失败，真实整像修形仍开；平移123再145接协变二迹；独立螺旋真6后接两有限非平面旋场/稳定短弦，K/面积母性质不授修后全g，各g独立。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
+[整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，强弯剪切真58仍坏，接同初g等面积收短/展宽且帽全放；该未改终像内径<.977对初>.988，任注册的近g失败，真实整像修形仍开；平移123→另145→另118真实接续后四幅标全放，保真实弦增量、动态像径和双谱球，不合分支；独立螺旋真6后接两有限非平面旋场/稳定短弦，K/面积母性质不授修后全g，各g独立。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
 
 新静环独立2192937a真47、2b9680a真44均未成，见实返。新圆弧f2ee真10后斜中段实加36至46，独η30.89/κτ19.43/球仍坏；原真q/固定g保留，同f2ee正纬钟/真实周长另接真10，固定G与两个锚相真标签不变，三材料独立。裸竖带reach<.12、大角滑标η>.998旧类不重扫。双环面积必要式直接涵盖η=1e−6/reach，重构有限系数与原未存表/解析前形明分；有向排除才缩相应输入类，H38/H39继续。
 

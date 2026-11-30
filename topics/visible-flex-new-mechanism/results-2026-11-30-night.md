@@ -38,3 +38,5 @@
 - [等面积终像在任何材料注册下的内径缺口](results/R938-the-intrinsic-diameter-of-the-terminal-equal-area-strip-under-any-registration.md)：全截线/真实折回路径给终<.977、初>.988，有限容差与小像邻域明确；不排已释放的整XYZ。
 
 - [B正框真实1/0返回](notes/2026-11-30-r940b-positive-spatial-frames-on-the-two-saved-b11-motions.md)：各真q/P与完整费用、208独网缺口；6件保原整段接联合材料弦及实际全域幅上包。
+
+- [整转平移的118新增真实返回](notes/2026-11-30-r938-the-118-changes-of-the-translating-turn-with-bounded-gauss-principal-pairs.md)：η下降而曲率/球仍坏，完整真q和费用；6件把四个幅标签都释放并保真正动态弦条件。

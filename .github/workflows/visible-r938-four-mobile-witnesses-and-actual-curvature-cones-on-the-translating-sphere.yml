@@ -1,0 +1,95 @@
+name: R938 four mobile witnesses and principal curvature cones on the actual translating turn
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-mobile-amplitude-witnesses-and-affine-curvature-cones-on-the-118-change-sphere-20261201.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-mobile-amplitude-witnesses-and-affine-curvature-cones-on-the-118-change-sphere-20261201.json
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_complete_translating_turn_and_its_longitudinal_material_inverse.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_side_wall_and_longitudinal_fields_on_the_translating_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_cartesian_gram_curvature_and_complete_transverse_chord_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_translating_closed_strip_with_free_caps_faces_and_side_walls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_an_actual_noncentral_spatial_section_and_its_periodic_primitive.py
+            /topics/visible-flex-new-mechanism/scripts/r938_material_geodesic_rows_and_nonplanar_directions_on_the_full_sleeve.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_spatial_updates_from_transverse_geodesics_and_full_ordered_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_123_update_translating_turn_with_free_spatial_sections.py
+            /topics/visible-flex-new-mechanism/scripts/r935_gauss_principal_pairs_and_joint_cartesian_jet_recovery.py
+            /topics/visible-flex-new-mechanism/scripts/r935_whole_core_sparse_cartesian_spline_differential.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r932_common_closed_phase_flow_and_visible_stationary_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r912_displaced_circular_meridian_and_folded_sheet.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_time_flow_and_actual_metric_at_fixed_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_marked_shell_and_both_ordered_phase_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r926_stationary_nonaxisymmetric_cap_and_both_normal_partners.py
+            /topics/visible-flex-new-mechanism/scripts/r932_released_two_hard_ports_and_whole_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r912_two_whole_caps_and_one_free_connector_at_fixed_material.py
+            /topics/visible-flex-new-mechanism/scripts/r925_nonrigid_mixed_harmonic_waist_and_asymmetric_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r912_entire_displaced_and_folded_closed_shell_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r912_original_three_component_material_on_the_whole_connector.py
+            /topics/visible-flex-new-mechanism/scripts/r885_whole_closed_shell_and_budget_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r885_true_parallel_cap_world_and_polar_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r938_covariant_cartesian_two_jets_from_the_actual_145_change_translating_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_local_gauss_frames_and_global_shoulder_fit_on_the_translating_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_translating_sphere_with_the_actual_transverse_geodesic_peaks.py
+            /topics/visible-flex-new-mechanism/scripts/r938_free_both_material_witnesses_on_the_actual_118_change_translating_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_active_cartesian_curvature_cones_with_moving_material_and_image_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_118_change_translating_sphere_with_four_free_witnesses.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Receive the common material and both spatial inputs
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          req=Path('topics/visible-flex-new-mechanism/computations/request-r938-mobile-amplitude-witnesses-and-affine-curvature-cones-on-the-118-change-sphere-20261201.json')
+          assert hashlib.sha256(req.read_bytes()).hexdigest()=='33affdcc45316d675fa049041535fce274e76d651ec380b2ba5fc1438e028713'
+          for name,digest in json.loads(req.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Receive the latest retained field and its complete basis centers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15435486127/zip > actual-118.zip
+      - name: Fit the whole closed sphere
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_continue_the_118_change_translating_sphere_with_four_free_witnesses.py' 'topics/visible-flex-new-mechanism/computations/request-r938-mobile-amplitude-witnesses-and-affine-curvature-cones-on-the-118-change-sphere-20261201.json' actual-118.zip actual-four-mobile
+      - name: Retain the actual spatial coefficients, source labels and exclusive costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-four-mobile-from-118-${{ github.run_id }}
+          path: actual-four-mobile/
+          if-no-files-found: warn
