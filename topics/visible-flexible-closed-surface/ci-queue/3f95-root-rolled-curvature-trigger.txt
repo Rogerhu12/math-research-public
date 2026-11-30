@@ -1,0 +1,4 @@
+Actual restart after run46526769290/job142229755154.
+The six-chart physical differential fixture passed: 24 metric functionals, maximum 9.60968271103424e-11; 24 curvature functionals, maximum 2.371518847184978e-10.
+Failure was git add of a new bounded summary outside the sparse checkout cone, before the shoulder producer.
+Use explicit git add --sparse. Mathematical sources unchanged.
