@@ -94,8 +94,7 @@ jobs:
       - name: Check the complete original nonlinear field and its short-window perturbations
         run: |
           python -u "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/nested_window_test.py" --source "$RUNNER_TEMP/turn-native/bundle/topics/visible-flexible-closed-surface" --seed "$RUNNER_TEMP/initial" --out "$RUNNER_TEMP/nested-circle"
-      - if: always()
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: true-nested-circle-rings-${{ github.run_id }}-${{ github.run_attempt }}
