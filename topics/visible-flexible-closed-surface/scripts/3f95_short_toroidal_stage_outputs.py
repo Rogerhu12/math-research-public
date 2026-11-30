@@ -75,6 +75,40 @@ def position(path):
                 reported_stages=len(ancestors), stage_receipt=sha(path), terminal_receipt=sha(audit))
 
 
+def complete_sizes(ident, paid, missing, nu, previous):
+    # Old passed rows had all eight tests at every angle. A failed old row may
+    # contain a null normal callback which omitted that angle's original box.
+    if ident["mode"] == "metric":
+        return None, None, None
+    def row_size(row, angles):
+        v = row.get("size")
+        if v is not None:
+            if (ident.get("size_kernel") != "8d618559af67518e6043065e995f251e7763de553c6f3c3f72b7876797404c18" or len(v) != 3
+                    or type(v[0]) is not int or v[0] != angles
+                    or not all(type(a) in (float, int) and math.isfinite(a) and a >= 0 for a in v[1:])):
+                raise ValueError("Invalid independently counted whole-angular position bounds")
+            return tuple(v[1:])
+        if row["pass"]:
+            b = row["bounds"]
+            return b[4], b[5]
+        return None
+
+    def join(items):
+        return tuple(map(max, zip(*items))) if items else None
+
+    completed = [row_size(r, a) for _, a, r in paid]
+    if previous and previous["paid_size_bounds"] is not None:
+        completed.append(previous["paid_size_bounds"])
+    paid_bounds = join(completed)
+    outstanding = [row_size(r, nu) for r in missing]
+    incomplete = sum(v is None for v in outstanding)
+    full_bounds = None if incomplete else join(completed + outstanding)
+    inherited = previous["full_size_bounds"] if previous else None
+    if inherited is not None:
+        full_bounds = tuple(map(min, zip(inherited, full_bounds))) if full_bounds is not None else inherited
+    return paid_bounds, full_bounds, incomplete
+
+
 def cover(work, seen=None):
     work = work.resolve()
     seen = set() if seen is None else seen
@@ -146,13 +180,17 @@ def cover(work, seen=None):
         if not values or not all(isinstance(v, (float, int)) and math.isfinite(v) and v >= 0 for v in values):
             raise ValueError("Invalid complete metric enclosure")
         metric = max(values)
+    paid_size, full_size, unknown_sizes = complete_sizes(ident, paid, missing, nu, previous)
     child = compact([r["i"] for r in missing], nt)
     return dict(field=ident["field"], coefficient=ident["coefficient"], target=ident["target"],
                 packet=ident["packet"], receipt=sha(path), finest=nt, angular=nu,
                 paid_units=end["units"], remaining=len(missing), whole=end["whole"],
                 reported_point_lower=previous["reported_point_lower"] if previous else end["point_lower"],
                 point_cell=previous["point_cell"] if previous else end["point_cell"],
-                full_gram_upper=metric, remaining_leaf_rows=child)
+                full_gram_upper=metric, remaining_leaf_rows=child,
+                size_labels=["norm_upper", "mixed_at_2_194_upper"],
+                paid_size_bounds=paid_size, full_size_bounds=full_size,
+                final_rows_without_independent_size=unknown_sizes)
 
 
 def main():
