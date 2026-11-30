@@ -123,3 +123,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：原完整负959权四图的首个整商等于实际J0(32p³)双端加权完整导子p属轨的Kummer；全旧主除子与模p²系数包含均付，非零精确检测v_p(t_p)=1。 [完整证明](results/R1082-the-divided-weight-four-graph-on-the-three-edge-jacobian.md)。
 
 已证明：同一真双支整代数R有Heegner比H∈R，完整Betti比W=4H²；原t_p/p=−2(m_D/m7)H′(0) modp。局部模p变形与原第三Betti读数同一非零门。 [完整证明](results/R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md)。
+
+已证明：真coaugmentation负号wedge虽在每个循环子群消失，却由原B_t(X1,Z)单位检出于H¹(G,Sel∞U)，不能推出额外有限负Sha。 [完整证明](results/R1084-the-essential-negative-wedge-survives-in-infinite-selmer-cohomology.md)。

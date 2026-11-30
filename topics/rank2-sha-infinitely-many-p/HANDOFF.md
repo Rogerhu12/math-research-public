@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:02:40 UTC，main e6db9d1d439577f08615fd911d0c7892ed7e2284。
-私库：2026-11-30 23:02:40 UTC，main ec6979294a51eac4ec5366aeab57e5fd66d238e5。
+公开：2026-11-30 23:02:43 UTC，main ca30c8d0a40a014da1e6d1731058ec2f1ddd9740。
+私库：2026-11-30 23:02:43 UTC，main ec6979294a51eac4ec5366aeab57e5fd66d238e5。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -61,3 +61,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [r1082-divided-graph-three-edge](results/R1082-the-divided-weight-four-graph-on-the-three-edge-jacobian.md)：原完整负959权四图的首个整商等于实际J0(32p³)双端加权完整导子p属轨的Kummer；全旧主除子与模p²系数包含均付，非零精确检测v_p(t_p)=1。
 
 [r1082-integral-heegner-winding-root](results/R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md)：同一真双支整代数R有Heegner比H∈R，完整Betti比W=4H²；原t_p/p=−2(m_D/m7)H′(0) modp。局部模p变形与原第三Betti读数同一非零门。
+
+[essential-negative-wedge](results/R1084-the-essential-negative-wedge-survives-in-infinite-selmer-cohomology.md)：真coaugmentation负号wedge虽在每个循环子群消失，却由原B_t(X1,Z)单位检出于H¹(G,Sel∞U)，不能推出额外有限负Sha。
