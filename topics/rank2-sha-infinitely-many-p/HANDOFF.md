@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 a67387567c10409d5131224f1dc448a4e1c325a5；私库 a331e8a4df5dc006e1ebbe47aa9343abd0809e4e；2026-11-30 17:39:34 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:39:28 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 76c674115afd66a1905aa1ec712e3ad8620fe967；私库 8ff2c743231dacbc90bd777870bd1ebf8efca373；2026-11-30 17:40:56 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:40:55 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：分别保持两条原ray
@@ -38,4 +38,4 @@ API读取（非pull）：公开 a67387567c10409d5131224f1dc448a4e1c325a5；私�
 [原完整D/compact格](results/R1084-full-norm-kernel-finite-quotient-and-compact-norm.md)给S_D/div=(Z/p^j)²、x杀，T_C=Zp[G]v⊕resT′、Nv=Y；P型wholeWC注入仅对应域。[统一双末](results/R1084-one-normalization-for-all-genuine-last-prime-heegner-classes.md)保κ_R=0及全last类共单位；[旧r+1/逐circle](results/R1084-individual-full-circle-secondary-heegner-points.md)给真实h1=−λresX、h2=λresP、其余0，同λ，仅为L中真点。[不同惯性](results/R1084-unequal-inertia-in-the-original-old-character-points.md)付全非零坐标点价Σp^h_i+1、最低p与rank1；真局部e_iHf+d_iHtr，omitted q1/a2单位仅保原ξ，不泛化wholeWC。
 [同低层两塔](results/R1084-equal-lower-fields-and-the-exact-whole-restriction-kernel.md)：同R/P_R，mixed两行(1,−1)/(1,0)，两向量a2=1与1−p^h t；j≤h同域。Y=P−p^h tX,n=p^j,k=max(0,j−h)，真实饱和M_C是J_k的图格a↦av+(p^h t/n)aug(a)resX，加resM′，J_k={aug∈p^k}。norm=p^kP+nM′，wholeWC核恰< p^hξ_j >，P型塔核0。复合U/C各阶p^(j−h)、处处未分歧且R/S裂；嵌U再norm差为−p^j tX，不能少相对次数。
 
-双循环原完整B0已付p²kerNorm⊂Zp[G]B0⊂kerNorm；深P型全usualSha注入U_D仅旧假设范围，D>1部分惯性不能自动推广。[整个finite cor](results/R1084-whole-finite-selmer-corestriction-on-the-original-cyclic-field.md)：真整数L=Dσ−(n−1)N/2有x²L=nx，Kummer交换方块给xL=−N；所有b≤j的cor Sel_(p^b)(E/C)=<Y_b>，cor全usualSha[p^b]=<image Y_b>。近塔为<p^hξ_b>，与restriction核在b<j的阶不同。[两原Sha方向/全部中间域](results/R1084-two-original-sha-directions-and-all-intermediate-fields.md)：bad正TateSha可选X1,X2原饱和平面；同一R两轴U/K=(Z/p^m)²全usual核精确〈ξ1,ξ2〉，wholeWC核杀于p^m。冻结真regular W、探测全剩余Selmer及原中央余链均付；F=U^H所杀平面嵌入(G/H)^∨，大小≤[F:K]，全平面仅U消，亦下降实嵌Q域。未给Q点或矛盾。原circle降阶/双原axis稿待审，代理继续原F(Z)下降。三代理只给ref-free源，根每条核完立即推。**主目标未完成，持续，不等回复。**
+双循环原完整B0已付p²kerNorm⊂Zp[G]B0⊂kerNorm；深P型全usualSha注入U_D仅旧假设范围，D>1部分惯性不能自动推广。[整个finite cor](results/R1084-whole-finite-selmer-corestriction-on-the-original-cyclic-field.md)：真整数L=Dσ−(n−1)N/2有x²L=nx，Kummer交换方块给xL=−N；所有b≤j的cor Sel_(p^b)(E/C)=<Y_b>，cor全usualSha[p^b]=<image Y_b>。近塔为<p^hξ_b>，与restriction核在b<j的阶不同。[两原Sha方向/全部中间域](results/R1084-two-original-sha-directions-and-all-intermediate-fields.md)：bad正TateSha可选X1,X2原饱和平面；同一R两轴U/K=(Z/p^m)²全usual核精确〈ξ1,ξ2〉，wholeWC核杀于p^m。冻结真regular W、探测全剩余Selmer及原中央余链均付；F=U^H所杀平面嵌入(G/H)^∨，大小≤[F:K]，全平面仅U消，亦下降实嵌Q域。未给Q点或矛盾。[双原axis/全循环成本](results/R1084-both-original-axis-fields-and-the-exact-total-cyclic-cost.md)：R0/R1/R三顶皆同noncore；冻结Wsmall=Rv+res〈X2,Z〉，真P/Q探测强制所有探测共享T0∈p^mM^+。全部非平凡chars含遗漏/部分惯性真rank1；每循环C阶d有NM_C=dM_K、wholeWC核阶d。m1全部p+1核恰对应usual线；高层partial仅阶数已付，不冒认usual。原circle降阶稿待审，代理继续原F(Z)下降。三代理只给ref-free源，根每条核完立即推。**主目标未完成，持续，不等回复。**

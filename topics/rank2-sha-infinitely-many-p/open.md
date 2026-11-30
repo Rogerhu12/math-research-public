@@ -471,3 +471,5 @@ R1082：原两平方的ST辅助可取−3；在同一真实φ_r互换l=1/137、�
 R1082：同一个实际整Hecke投影的全部Iwahori路径给midρ_r(g)(XY)^r=1+p r(r+1)bc/ad modp²；原−411完整137加权包的恒定项精确0、原−3包H_*为单位。两个真实首平方共同由K_*控制，原(d2+3d1)/p²≡24C_p(K_*/H_*)²；原判据恰K_*≠0，尚未证明。不得替换成单路径Fermat商或任意Galois切向量。 [完整证明](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)。
 
 R1084：在原bad p的正TateSha选两原饱和方向X1,X2，同一实际R两轴U/K=(Z/p^m)²的整个usual Sha核恰〈ξ1,ξ2〉，整个WC核杀于p^m。真实regular W冻结及完整Selmer探测保所有点/余链条件。对任意H≤G，F=U^H杀的平面子群嵌入(G/H)^∨，故大小≤[F:K]、全平面只在U消；亦给原Q实嵌度p^(2m)域的完整usual核。未从capitulation推出Q点。 [完整证明](results/R1084-two-original-sha-directions-and-all-intermediate-fields.md)。
+
+R1084：同一plane域可使R0、R1、R皆原noncore；Wsmall冻结配合P/Q真实校准，迫所有探测共享的norm基点T0可整除，保精确全usual核。每个非平凡原char（含遗漏/partial）faithful真点rank1；任意循环C阶d均NM_C=dM_K、整个WC核阶d。m=1全部p+1核恰原usual线；高层partial仍需核实际局部奇异项。 [完整证明](results/R1084-both-original-axis-fields-and-the-exact-total-cyclic-cost.md)。
