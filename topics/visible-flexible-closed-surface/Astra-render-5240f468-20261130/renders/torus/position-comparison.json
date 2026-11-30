@@ -1,0 +1,21 @@
+{
+  "schema": "registered-material-position-comparison-v1",
+  "method": "Euclidean differences of float32 positions with the same material vertex and time label in the common holding frame",
+  "fields": [
+    "b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73",
+    "3cb0f7ee942db69e29468c0e483865adbc06f182f877ca94915b572260e9f982"
+  ],
+  "frames": 17,
+  "vertices_per_frame": 14268,
+  "max_euclidean": 9.814894352203017e-05,
+  "rms_euclidean": 1.3591695888448007e-05,
+  "max_abs_coordinate_component": 9.495019912719727e-05,
+  "rms_coordinate_component": 7.847169279938987e-06,
+  "max_frame": 0,
+  "max_t": 0.0,
+  "max_vertex": 8652,
+  "held_max_euclidean": 0.0,
+  "initial_max_euclidean": 9.814894352203017e-05,
+  "final_max_euclidean": 9.792772862262348e-05,
+  "different_time_vertex_samples": 64600
+}

@@ -26,7 +26,7 @@
     "scripts/3f95_r262_ascending_torus_meshes.py",
     "scripts/2ecf-r299-actual-thick-arms-and-tapered-central-belt-v3.py"
   ],
-  "proof_status_source": "HANDOFF.md at 068ed5d2d6d9115d6171cd64f847c46d95da9504",
+  "proof_status_source": "Original run 46341709794/job141594667036 final log ending 2026-11-30T08:24:42.9199613Z, read together with the frozen 0bbb386e interval source",
   "material_phase": "eta=1.15*(1-t)",
   "fixed_patch": "Original second R317 physical arm, root ring through its tip. One prescribed held frame.",
   "num_frames": 17,
@@ -132,12 +132,79 @@
   },
   "held_max_before_roundoff_rounding": 1.1102230246251565e-15,
   "output_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387",
-  "geometry_note": "Final six-grid audit for the 37adc descendant. Any numerical whole-domain or reach statement requires its own terminal receipt.",
+  "geometry_note": "This exact physical field and its six-grid audit were produced successfully. The subsequent original continuous joint-geometry cover was cancelled with 133 unresolved geometry rows in the last completed layer. Its wider Gram enclosure can be inferred from completed interval layers; a smooth-family held/D certificate is not supplied by that incomplete joint run. Endpoint polygonal diagnostics are recorded separately.",
   "render_reconstruction": {
     "run_id": "46373430066",
     "run_attempt": "1",
     "source_commit": "2432c5166b8a48635deb883856d33535b037c029",
     "branch": "torus-b",
     "geometry_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387"
+  },
+  "display_refresh": {
+    "renderer_source_commit": "b8e56be793a9d483e6c0b89c04f131797bc78dbc",
+    "renderer_sha256": "3a3b077f6250e7db0430b85927fdea602109d5a6234ab522b5622ef116ff0d3e",
+    "viewer_template_sha256": "a6b222e2319bd984524327c2a73708bfc91c36ce4a73fef982aa754388f40e86",
+    "refresh_script_sha256": "5d9867dbbe8c95d74e7705f4fd13b8a7855d3fa13d4d6e176dc450861f5a000d",
+    "camera_sha256": "6eb577768b72df151bbb97a426cc877f93ba855dc2aa05f0234b5681521a6d56",
+    "camera": {
+      "azimuth_degrees": 95,
+      "elevation_degrees": 48,
+      "orthographic_half_height": 2.8,
+      "focal_point": [
+        0.25,
+        0.4,
+        0.0
+      ],
+      "viewport": "Square PNG panels; HTML preserves this field of view along the shorter canvas axis"
+    },
+    "previous_animation_sha256": "77ebf265ff74b9eeb470ff0495fa8acca182f6482901d63ef528761980ba6d44",
+    "previous_render_report_sha256": "3ab47093e892b872c2ce5e049b5f66d0ac0e767f5df78f645b7aa54a2f4650ad",
+    "unchanged_position_payload_sha256": "60e7644de1083e0f3f54f17617869b81c1f13fe3431f91cbf29dbdc6fa260158",
+    "STL_files_byte_identical": {
+      "t0.stl": "f109426144e9fb974ced9b6fdd130d984e1f3a9b0b546c692fad72a266e5482a",
+      "t1.stl": "4ec0f5ed1d7d6e9e95f995aa6b14c6524c78348d82e0ad666624137c1c59f948"
+    },
+    "verification": "All original actual time samples, faces, material edges and held labels are byte identical. Only lighting, camera and viewer presentation changed. Both STL endpoint arrays also matched bitwise before re-rendering."
+  },
+  "original_science_terminal_status": {
+    "run": 46341709794,
+    "job": 141594667036,
+    "scientific_commit": "0bbb386e1531a504fc3a3d0c4a7b2da61d02c514",
+    "conclusion": "cancelled",
+    "terminal_log_utc": "2026-11-30T08:24:42.9199613Z",
+    "terminal_log_text": "The operation was canceled.",
+    "termination_cause_scope": "This is the literal terminal log. It does not identify the actor or cause of cancellation.",
+    "full_position_packet_sha256": "e7ba78ba270dd485c687666c37b337a311241662a856ac19650b40bf9f2325a4",
+    "full_position_tensor_count": 15,
+    "terminal_coefficient_sha256": "4899a44d59a3cb833601a2462c60220d2f2ab1f2a911acc62c0c2d98f61917c4",
+    "six_grid_physical_receipt_sha256": "f726cbe2678a72969e779a27510ac3ed7465377bcf604dab270944639b6149b3",
+    "six_grid_maximum": 0.000686688341113052,
+    "complete_joint_certificate_produced": false,
+    "last_completed_cover_layer": {
+      "completed_utc": "2026-11-30T07:26:14.0081508Z",
+      "radial": 10240,
+      "angular": 16384,
+      "checked_rows": 3098,
+      "paid_rows": 993,
+      "remaining_rows": 2105,
+      "geometry_unpaid_rows": 133,
+      "maximum_row_gram_upper": 0.0007293147397544208
+    },
+    "derived_gram_interval_from_completed_layers": {
+      "lower": 0.0006579333329895707,
+      "upper": 0.0007293147397544208,
+      "lower_source": {
+        "stage": "same_actual_composite_full_row_bit_check",
+        "radial": 1280,
+        "angular": 1024,
+        "row": 94
+      },
+      "inference": "Every previously paid radial row has upper < 0.0006958538181343053. The last completely evaluated pending layer covers all remaining rows and evaluates every angular metric cell even where a geometry test fails; its maximum is 0.0007293147397544208. Taking the maximum gives this wider bridge bound. It is derived from completed interval logs and source control flow, not an emitted final joint-certificate receipt.",
+      "source_paths": [
+        "scripts/3f95_short_toroidal_composite_directed.cjs",
+        "scripts/3f95_short_toroidal_correlated_gram.cjs"
+      ]
+    },
+    "continuum_held_over_D_status": "The terminated original run does not provide a completed whole-geometry or smooth-family held/D certificate for this exact terminal field. Report any endpoint STL ratio separately with its polygonal scope."
   }
 }

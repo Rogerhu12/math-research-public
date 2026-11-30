@@ -1,8 +1,10 @@
 {
-  "request": 7,
+  "request": 8,
   "targets": [
     "verify"
   ],
-  "viewer_targets": ["crown", "strong", "torus/r372-cartesian"],
-  "purpose": "Verify the three published final viewers with a common camera and translucent actual material lines while the last independent field completes"
+  "viewer_targets": [
+    "torus/37adc-seven-grid"
+  ],
+  "purpose": "Verify the final independent 37adc actual viewer, with identical recovered phase data, common camera and grayscale material lines"
 }

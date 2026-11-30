@@ -27,46 +27,66 @@
   ],
   "coordinate_frame": "original registered holding frame; no per-frame alignment or rescaling",
   "camera": {
-    "azimuth_degrees": -55,
-    "elevation_degrees": 23,
-    "orthographic_half_height": 2.65,
+    "azimuth_degrees": 95,
+    "elevation_degrees": 48,
+    "orthographic_half_height": 2.8,
     "focal_point": [
-      0,
-      0,
-      0
-    ]
+      0.25,
+      0.4,
+      0.0
+    ],
+    "viewport": "Square PNG panels; HTML preserves this field of view along the shorter canvas axis"
   },
   "title": "37adc successor | 3cb0f7ee",
-  "source_geometry_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387",
+  "source_geometry_sha256": "8bb8151a0308e5286c03b19a22ba2840d5a46e40c96a7631770ff054f1052053",
   "stl": [
     {
       "file": "t0.stl",
       "bytes": 1426884,
       "sha256": "f109426144e9fb974ced9b6fdd130d984e1f3a9b0b546c692fad72a266e5482a",
       "triangles": 28536,
-      "additional_float32_error_from_input_samples": 1.1912032160665831e-07
+      "additional_float32_error_from_input_samples": 0.0
     },
     {
       "file": "t1.stl",
       "bytes": 1426884,
       "sha256": "4ec0f5ed1d7d6e9e95f995aa6b14c6524c78348d82e0ad666624137c1c59f948",
       "triangles": 28536,
-      "additional_float32_error_from_input_samples": 1.1917911812986404e-07
+      "additional_float32_error_from_input_samples": 0.0
     }
   ],
   "viewer": {
     "file": "animation.html",
-    "bytes": 1043183,
-    "sha256": "77ebf265ff74b9eeb470ff0495fa8acca182f6482901d63ef528761980ba6d44",
+    "bytes": 1043774,
+    "sha256": "75280976291b4ae5d4fcd0437927f857cb36a1f2243927e516d25f3131139116",
     "compression": "lossless temporal XOR and byte shuffle, then gzip, of little-endian float32 positions; no inferred frames",
-    "raw_position_float32_max_coordinate_error": 1.1919235154422836e-07
+    "raw_position_float32_max_coordinate_error": 0.0
   },
   "surface.png": {
-    "sha256": "72f240459d5116743da253a2107eaa99dd162f3a0803e290b7702f91498e6972",
-    "bytes": 159708
+    "sha256": "c5cf583e0084a0231bea91a8674d1ae760d767e42d38f0fa0fb40a7d93794420",
+    "bytes": 188806
   },
   "preview.png": {
-    "sha256": "51f5ca968a2702fd825fec67d303165b58df2e58a46a8247208d656949a31cdc",
-    "bytes": 50018
+    "sha256": "49e6dc7f32ba3665b93a22d48f5c223ac6339bcc6a171d5424d8191aefe93aa5",
+    "bytes": 54283
+  },
+  "initial_export_rounding": {
+    "stl": [
+      {
+        "file": "t0.stl",
+        "additional_float32_error_from_input_samples": 1.1912032160665831e-07
+      },
+      {
+        "file": "t1.stl",
+        "additional_float32_error_from_input_samples": 1.1917911812986404e-07
+      }
+    ],
+    "viewer_raw_position_float32_max_coordinate_error": 1.1919235154422836e-07
+  },
+  "original_sampler_geometry_sha256": "f9fedd6b7327a1ea0f6df84b98f909444e449266e332a44e8ac2ca32b5fd1387",
+  "position_payload_sha256": "60e7644de1083e0f3f54f17617869b81c1f13fe3431f91cbf29dbdc6fa260158",
+  "source_float32_rounding_bound": {
+    "absolute_coordinate_bound": 1.1920928955078125e-07,
+    "scope": "Conservative IEEE nearest-float32 coordinate rounding bound at this data magnitude; excludes physical evaluator, quadrature, cap truncation and triangle approximation errors."
   }
 }
