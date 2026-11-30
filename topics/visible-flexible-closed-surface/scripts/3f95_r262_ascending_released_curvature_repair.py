@@ -336,6 +336,20 @@ def run(o):
             replayed=len(history)-1
             source.emit("all_original_latitude_coordinates_replayed",count=len(lr["controls"]),recipe=quad.digest(o.latitude_recipe),
                         field=history[-1]["field"],coefficient=history[-1]["coefficient"],observation=dense)
+    if o.three_903c_original is not None:
+        if o.three_903c_frame is None or o.three_903c_out is None:raise ValueError("Missing actual 903c angular frame or proof output")
+        check=fixed.load("3f95_r262_ascending_903c_three_cells")
+        if history[-1]["field"]!=check.FIELD or history[-1]["coefficient"]!=check.COEF:
+            raise ValueError("The exact 903c position is absent before its three-cell curvature check")
+        fields=SimpleNamespace(manifest=o.manifest,frame=o.three_903c_frame,original=o.three_903c_original,
+                               field=o.out/history[-1]["path"],base=base_path,out=o.three_903c_out)
+        try:check.run(fields)
+        except ArithmeticError:
+            if not o.three_903c_out.is_file():raise
+            old_proof=json.loads(o.three_903c_out.read_bytes())
+            if old_proof["field"]!=check.FIELD or not old_proof["failed"]:raise
+            source.emit("original_903c_unresolved_after_refinement",remaining=old_proof["remaining"],
+                        continue_with_independent_physical_children=True)
     for step in range(1+replayed,1+replayed+o.steps):
         old=obs
         jets=[fixed.physical(m,x) for m in models]
@@ -396,5 +410,7 @@ if __name__=="__main__":
     p.add_argument("--tangent-majorant",action="store_true")
     p.add_argument("--material-hotspots",action="store_true")
     p.add_argument("--bracket-wall",action="store_true")
+    for n in ("three-903c-original","three-903c-frame","three-903c-out"):
+        p.add_argument("--"+n,type=Path)
     p.add_argument("--steps",type=int,default=4)
     run(p.parse_args())
