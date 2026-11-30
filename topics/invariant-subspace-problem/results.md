@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **完整原几何／unit211 (1,4) 外部单位值R的接触三型与双根位置核** — [R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md](results/R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md)：最终4f4261aa/18621B/SHA3d427429，0数学。真实最高/第二梯度给e1整étale余三次、e2 primitive斜率和简单U根、e3整空；e4两高jet可逆线性部+幂零有限逆提升真h=hR′=0。全Ξ8及首一二次给位置核≤16，所有∞/原重数保；非整个临界长度，跨层厚度与三余物理层仍开。
+
 - **已闭κ支的历史纯来源补充／theta0真Nw二次与j=−2整子面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-theta-zero-original-node-quadratic-and-minus-two-face-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-theta-zero-original-node-quadratic-and-minus-two-face-exclusion.md)：冻结23ff7e43/12722B/SHA3f3913c6，0数学；完整四点N短式、Nw/T/Q全普通误差，θ0整QQ二次给qN及真实因子单位，j−2两真mean四次组合为5阶整数adj、det mod7=2普通返1。完成于3887整κ关闭前，现仅保存来源，不重开θ任务或改C65源。
 
 - **原理想等价／唯一2+2六同点标量与完整共同立方尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-six-original-node-scalars-and-cubic-scale-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-six-original-node-scalars-and-cubic-scale-recovery.md)：41ed0fed/11620B/SHA3ac8ee6f，0数学。真TN*M2+τR²S与TN*M3+τR²VS−Λ³Etr/4普通零；六值+M³+TN/2及四线性u恢复与完整节点/定义/矩/Nw子系统双向等价。全部原差幂误差、M三根、真实权交换保；纯(D,s)基上的12元环境不冒称临界长度/空性，完整物理附加仍保。

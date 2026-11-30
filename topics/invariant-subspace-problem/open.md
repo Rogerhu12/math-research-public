@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-two-pair-six-scalars-3889-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-external-unit-contact-3891-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；κ与D³4已闭/冻尾见索引。新[六同点节点值与立方尺度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-six-original-node-scalars-and-cubic-scale-recovery.md)：两完整普通冗余使M2/M3由四Si及真Etr生成；余4节点标量/M1/N(V)，同M³+TN/2与线性u恢复给15原节点/定义/矩/Nw的双向理想等式。h/k真实标签交换使六值下降纯(D,s)，原T_N/Λ实际像付款；四权×三尺度环境12只为已列基环，全部完整H/P/物理方程及附加单位仍保。续两图完整同构、新一般输入、一般三邻与unit211外部单位值根。
+1. rankH4余211/1⁴；κ/D³4整闭、2+2六值与全部冻尾见索引。新[外部单位R三接触型](results/R150-appendix-unit211-one-four-external-unit-point-ruling-contact-classification-and-double-residual-position-core.md)：e1整étale余三次；e2primitive斜率/真简单U根；e3整空。e4普通nil提升真h=hR′=0，完整Ξ8/首一2及∞给位置核≤16。各层余物理条件、跨层厚度/Q(E)≠0与一般三邻/2+2仍开。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
