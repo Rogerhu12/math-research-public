@@ -1,0 +1,207 @@
+name: 3f95 all-material Rayleigh cones from a replayed released crown
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-ascending-material-cone.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-ascending-material-cone
+  cancel-in-progress: false
+jobs:
+  port:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 260
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - name: Pull public main, inspect its rules, freeze the source
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$topic"
+          git pull --quiet --rebase origin main
+          git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          git show HEAD:README.md | sha256sum
+          git show "HEAD:$topic/README.md" | sha256sum
+          mkdir "$RUNNER_TEMP/ascending-certificate-frozen"
+          request="$RUNNER_TEMP/ascending-nested-request.json"
+          git show "$GITHUB_SHA:$topic/ci-requests/3f95-ascending-material-cone.json" > "$request"
+          pin=$(python -c 'import json,re,sys; s=json.load(open(sys.argv[1]))["source"]; assert re.fullmatch("[0-9a-f]{40}",s); print(s)' "$request")
+          git cat-file -e "$pin:$topic/scripts/3f95_r262_ascending_priced_64.py"
+          git archive "$pin" "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
+      - name: Pull private main and check its current rules
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if test -z "$PRIVATE_READ_TOKEN"; then
+            echo "MR_TOKEN is unavailable; private literal pull has not occurred."
+            exit 1
+          fi
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/ascending-certificate-private"
+          git -C "$RUNNER_TEMP/ascending-certificate-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          git -C "$RUNNER_TEMP/ascending-certificate-private" rev-parse HEAD HEAD:README.md
+          git -C "$RUNNER_TEMP/ascending-certificate-private" show HEAD:README.md | sha256sum
+          expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          actual=$(git -C "$RUNNER_TEMP/ascending-certificate-private" rev-parse HEAD:README.md)
+          if test "$actual" != "$expected"; then
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
+            exit 1
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install the recorded host package versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+      - name: Bind the known AVX2-only numerical baseline of the exact c4b3 job
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,os,pathlib
+          import numpy as np
+          from threadpoolctl import threadpool_info
+          info=pathlib.Path("/proc/cpuinfo").read_text().split("\n\n")[0].splitlines()
+          cpu={k.strip():v.strip() for line in info if ":" in line for k,v in [line.split(":",1)]}
+          flags=set(cpu["flags"].split())
+          if not {"avx2","fma"}.issubset(flags):raise ValueError("This runner cannot reproduce the recorded AVX2/FMA hardware")
+          print("native runner", cpu.get("model name"), json.dumps(threadpool_info(),default=str));np.show_runtime()
+          if "avx512f" in flags:
+              groups="AVX512F,AVX512CD,AVX512_KNL,AVX512_KNM,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL,AVX512_SPR"
+              with open(os.environ["GITHUB_ENV"],"a") as f:
+                  print("NPY_DISABLE_CPU_FEATURES="+groups,file=f)
+                  print("OPENBLAS_CORETYPE=Zen",file=f)
+              print("Using the recorded no-AVX512 NumPy feature set and an AVX2/FMA BLAS kernel. Actual hashes still decide.")
+          else:
+              print("Keeping the native AVX2-only backend; actual hashes still decide.")
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Reconstruct the original finite donor, selected replay inputs and exact angular frames
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_r262_ascending_selected_replay.py" "$S/3f95_r262_ascending_direct_transfer.py" "$S/3f95_r262_ascending_local_support.py" "$S/3f95_r262_ascending_quadratic_continue.py" "$S/3f95_r262_ascending_child_directed.py"
+          python -m py_compile "$S/3f95_r262_ascending_selected_32.py" "$S/3f95_r262_ascending_priced_64.py" "$S/3f95_r262_ascending_priced_support.py"
+          python -c 'import numpy as np; import scipy.linalg; np.show_runtime()'
+          python -u "$S/3f95_r262_ascending_priced_support.py"
+          node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
+      - name: Replay the single physical placement and actual 8/8 field on the frozen metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_r262_ascending_selected_replay.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --out "$RUNNER_TEMP/crown-selected"
+      - name: Rebuild c4b3 using its twelve selected scalar controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_r262_ascending_selected_32.py" --scripts "$S" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --out "$RUNNER_TEMP/direct-local"
+      - name: Rebuild every selected scalar control and optimize the complete affine material tensors
+        shell: bash
+        id: released
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_r262_ascending_material_cone.py" "$S/3f95_r262_ascending_tail_continue.py" "$S/3f95_r262_ascending_child_directed.py"
+          python - <<'PY'
+          import hashlib,json,os,pathlib,re,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"])
+          s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          request=json.loads((r/"ascending-nested-request.json").read_bytes())
+          if request["kind"]!="material_ray_subspace" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
+              raise ValueError("The actual physical task is unspecified")
+          if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",request["recipe"]):
+              raise ValueError("The replay must be a recorded scalar-control JSON")
+          recipe=s.parent/"notes"/request["recipe"]
+          if hashlib.sha256(recipe.read_bytes()).hexdigest()!=request["recipe_sha256"]:
+              raise ValueError("Different literal parent controls")
+          controls=json.loads(recipe.read_bytes())
+          if (controls["base"]!=request["base"] or controls["rows"][-1]["field"]!=request["parent"] or
+              controls["rows"][-1]["coefficient"]!=request["coefficient"] or controls["rows"][-1].get("support_end")!="1"):
+              raise ValueError("The released parent archive, coefficients or base differs")
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_tail_continue.py","--manifest",r/"g07fine/manifest.json",
+               "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json",
+               "--out",r/"released64","--replay-recipe",recipe,"--expect-parent",request["parent"],request["coefficient"],
+               "--release-tail","--price-rows","--material-cone","--steps",request["steps"]]
+          subprocess.run(list(map(str,cmd)),check=True)
+          PY
+          python - <<'PY'
+          import hashlib,json,os,pathlib
+          import numpy as np
+          r=pathlib.Path(os.environ["RUNNER_TEMP"]);work=r/"released64"
+          p=json.loads((work/"additive-receipt.json").read_bytes())
+          def sha(q): return hashlib.sha256(q.read_bytes()).hexdigest()
+          request=json.loads((r/"ascending-nested-request.json").read_bytes())
+          replayed=p["replayed_steps"]
+          if (replayed<=4 or p["new_steps"]!=len(p["history"])-replayed or p["base"]!=request["base"] or
+              p["history"][replayed-1]["field"]!=request["parent"] or p["history"][replayed-1]["coefficient"]!=request["coefficient"]):
+              raise ValueError("The recorded released physical parent was not restored")
+          prior=p["base"];old=p["base_observations"];outer=None
+          for row in p["history"]:
+              f=work/row["path"]
+              if sha(f)!=row["field"] or row["parent"]!=prior or row["target"]!=p["target"] or row["space"]!=[64,16]:
+                  raise ValueError("Broken field archive chain")
+              with np.load(f,allow_pickle=False) as z:
+                  if (hashlib.sha256(np.ascontiguousarray(z["x"],dtype="<f8").tobytes()).hexdigest()!=row["coefficient"] or
+                      str(z["additive_base_field"])!=p["base"] or str(z["additive_base_coefficient"])!=p["base_coefficient"] or
+                      ("physical_support_end" in z)!=(row["step"]>4) or (row["step"]>4 and str(z["physical_support_end"])!="1")):
+                      raise ValueError("The binary physical position or permitted support differs")
+              pairs=list(zip(row["observations"],old,strict=True))
+              if row["step"]>4:
+                  if len(row["tail_input"])!=4 or len(row["tail_observations"])!=4 or row["support_end"]!="1":
+                      raise ValueError("Missing actual exterior observations")
+                  if outer and any(abs(x["gram"]-y["gram"])>1e-12 for x,y in zip(outer,row["tail_input"],strict=True)):
+                      raise ValueError("Different exterior parent on the next real material grid")
+                  pairs+=list(zip(row["tail_observations"],row["tail_input"],strict=True));outer=row["tail_observations"]
+              if not all(a["gram"]<b["gram"] and a["violation"]==0 for a,b in pairs):
+                  raise ArithmeticError("A physical full or exterior nonlinear objective failed")
+              prior=row["field"];old=row["observations"]
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:print("accepted="+str(p["new_steps"]),file=f)
+          print(json.dumps(dict(stage="actual_released_parent_and_eight_grid_chain",parent_32=p["base"],parent_64=p["history"][replayed-1]["field"],terminal=prior,accepted=p["new_steps"],new_exterior=outer)),flush=True)
+          PY
+      - name: Cover the entire physical child and compare the old and new marked outer latitudes
+        if: steps.released.outputs.accepted != '0'
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          for n in 181 4096; do
+            node -e 'const fs=require("node:fs"),n=Number(process.argv[1]);fs.writeFileSync(process.argv[2],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$n" "$RUNNER_TEMP/crown-queries-$n.json"
+            node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-queries-$n.json" "$RUNNER_TEMP/crown-frame-$n.json"
+          done
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"])
+          s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          p=r/"released64";data=json.loads((p/"additive-receipt.json").read_bytes())
+          fixed=pathlib.Path(data["base_path"]);old=data["history"][data["replayed_steps"]-1];cur=data["history"][-1]
+          parent=p/old["path"];child=p/cur["path"]
+          def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+          if (sha(fixed)!=data["base"] or sha(parent)!=old["field"] or sha(child)!=cur["field"] or old["field"]==cur["field"]):
+              raise ValueError("Incomplete actual additive physical pair")
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_child_directed.py","--manifest",r/"g07fine/manifest.json",
+               "--field",child,"--expected-field",cur["field"],"--expected-coefficient",cur["coefficient"],
+               "--parent-field",parent,"--expected-parent-field",old["field"],"--expected-parent-coefficient",old["coefficient"],
+               "--require-parent-decrease","--additive-base-field",fixed,"--frame",r/"crown-frame-4096.json",
+               "--reference-frame",r/"crown-frame-181.json","--angles",4096,"--max-depth",14,"--goal",.048,
+               "--allow-recomputed-child","--out",r/"released-whole.json"]
+          for v in old["observations"]+cur["observations"]+cur["tail_observations"]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
+          for v in (15/16,121/128,61/64,31/32,63/64,1.):cmd.extend(["--parent-probe-t",v,"--compare-latitude",v])
+          subprocess.run(list(map(str,cmd)),check=True)
+          PY
