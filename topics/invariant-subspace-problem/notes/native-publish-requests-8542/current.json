@@ -1,32 +1,32 @@
 {
-  "number": 4056,
-  "message": "ISP 4056: derive two true B rows and exclude their common cubic heads",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-two-B-heads-4056-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-two-B-heads-4056-8542.md",
+  "number": 4057,
+  "message": "ISP 4057: recover the HB weight globally from actual jets and mean with old units",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-HB-position-linear-4057-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-HB-position-linear-4057-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4056真B两行消V且共同三次头普通闭；4053 J0 C57待全域；前读afb134ed1786927d0b221df0d39fafdeb9e6bed6；HB负权闭，真位置线性/Dmean边模型核续；Sy960尾冻。"
+      "- 外均值5：4057 HBx0真jet/mean全位置b线性，33原源全保；4056双头闭、C57全域包审毕；前读28e6c08e840b58fe7d59d316a518c113b5b6c757；Dmean边模型续，Sy960尾冻。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0/χ0闭，p/t/v−p/Γ/χ原付、Δ入I。4053整J0首算0.214356407s/全15真源8gcd给Dclear64=Kpaid7·C57普通必要覆盖，未知全因子/原m仍保；新全C57源ec710bf2/input2722a221尚静态根审未登记执行，全部实际分母/31cofactor/8扫描/唯一S^deg及原m必须全回。新[4056真PB/PB1/EB两行消V和共同头整面排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md)：保ε/ζ全原误差，R0、R1−(p−A)R0真D³头4c(2χ+1)、4c(3A−xc)，不反J0。共同头原恢复χ−1/2,p=A=xc/3及L=4(3−4x)D+x(34x−29)，原F2/G3二次不反δ普通组合为两五次；全模5短除/固定10列adj非零常数给(2χ+1,3A−xc)=(1)。只付头理想，不付任一单头/J0一般；χ首一四次仅J0开图纸推。4047x单位仅J0面，所有冻结尾不动。"
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0有Λ/α/(2b±1)/(1+b)/标记S，4037 A/C四位置、4041有序RZ真K与4055负单位权排除沿用。新[4057真实二三jet+mean的全位置权重线性恢复](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)：Tpos由原t/c付，r=T/q；W→qW=b²−Bpos，Bpos=1+z²[2r−l(3−z)]/r²；真EN*/E2*/scalar/Φ余式与fhat差返e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r。字面2(b−b*)=e2−2qW−qb，b*=Jb/2−Bpos+(Hb−1/2)Ω/2，无Hb/未知头逆；(qb,qW,e2)=(b−b*,FW,FP)保厚度。真权重/θA/fhat/EG及完整33原源沿有限差商双向替代，保原amplitude/支撑像/全部∞运输；不把纯位置必要式称有限或空，HBx0仍开，真N3位置行核续。三邻u0分歧4054真P13/H8/Ω续93b3真Dmean/Nw旧dgD²头/边两参；4050仅eta16，其纯支撑/ell/四源/30/Sy960/普通尾冻结，3971/3988尾不动。"
     ]
   ],
-  "indexEntry": "- **完整普通覆盖／两个真实 B 行消平方坐标及共同三次头排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md)。原PB/PB1/EB保ε/ζ，得R0/R1及两真实D³头；完整共同头面由原Delta线性式和两二次式，不反其δ头生成两五次，模5固定10列adj常数回原，证明(2χ+1,3A−xc)=(1)。数学0，只付头理想、未付单头或一般J0。",
+  "indexEntry": "- **完整普通恢复／HB 零均值真二三 jet 与 mean 给全位置 b 线性式** — [R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)。原W、qb与精确二jet e2固定相减得2(b−b*)，只除原单位，无新头；完整理想等式保所有厚度。全33原源、真实fhat/EG、幅度、支撑及ordered RZ/∞按普通差商双向运输；数学0，删除b二次变量而未宣称位置有限或空。",
   "logLines": [
-    "4056纯稿blob3c1cc304d2ba9942823c049d5e410bd7ee58a9be，11564B/501行，SHA256 f2f350cf9ac3dc5d49f357b0e7b7de5a090625df569a7302502d8513c245334d。根全文及真PB/PB1六trace/EB、εζ、全部共同头恢复差、F2/G3系数、两五次模5与固定10列adj独立手核；数学程序0。",
-    "R0=2c(χ+2)P+6χ(1−D)E，R1=c(χ+2)Q+2C1E，分别精确返PB/PB1/EB加εζ原标签；不反χ+2或未知头。真D³头为4c(2χ+1)、4c(3A−xc)；2J0D+c(p−3x+2A+2pxc/A)+2A(1+x)+Γχ=Δ/(pA)在f前字面成立。",
-    "共同头hχ=hA=0原商p=A=xc/3、v2A、b2x(1−x)、K−2A；L=4δD+x(34x−29)=6Δ/(cpA)，δ(32D−44+17δ)−8L=21。真R0=(c/2)F2、R1=(cA/6)G3，全文列原二次；16δ²普通消D组合生成Fbar/Gbar，全程无δ逆亦保零面。",
-    "Fbar模5=3x5+4x4+4x+4，Gbar=2x4+3x3+4x²+4x+4；完整短除余2x(x−1)(x+1)，g(0/1/−1)=2/1/4。固定10列adj非零QQ常数逐层回原1∈(I,2χ+1,3A−xc)，非radical/非选根。头理想成为单位但任一单头/J0未泛化；全C57包静态核续，冻结尾不动。"
+    "4057纯稿blob5bd2eeee50fc28a2a70f4b48213a8e791bbac0b2，14062B/474行，SHA256 3fded15c6e4a563c36baff297c2a2df0344eec9aa349e3d8c01cc29fc6c35a67。根全文与W的δc/δw/δt、E47的EN/E2/PBscalar/Φ余式、δf及e2确切倍率、全理想双向逐项手核；数学程序0。",
+    "原Tpos由t/c付、r=Tpos/q。qW=b²−Bpos=z²W*/(c²T²)+z²(1+b)δc；全W−W*差显示。真实E47减A47δf=(1−b)²α²T/(3z)·e2，e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r；所有倍率均已有原unit来源，保真实fhat−f=−c²EG/2。",
+    "b*=Jb/2−Bpos+(Hb−1/2)Ω/2；2(b−b*)=e2−2qW−qb，精确(qb,qW,e2)=(b−b*,b*²−Bpos,b*²−Hb b*+Jb)。不除Hb/Jb/判别式，不挑二次根，a0及一切nil厚度全保；本稿不依赖4055负权付款。",
+    "全部16P+11N+CB+4mean+EZ共33原源在b*普通代换，θA/c/a/t/fhat和EG全差保留，原幅度FPB及m定义、每个旧物理unit位置像、真实K/Sym5/无穷远全部双向运输。位置是否有限/空仍未决；后继真N3位置行与Dmean边模型独立核续，全冻结尾不动。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md",
-      "blob": "3c1cc304d2ba9942823c049d5e410bd7ee58a9be",
-      "sha256": "f2f350cf9ac3dc5d49f357b0e7b7de5a090625df569a7302502d8513c245334d"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md",
+      "blob": "5bd2eeee50fc28a2a70f4b48213a8e791bbac0b2",
+      "sha256": "3fded15c6e4a563c36baff297c2a2df0344eec9aa349e3d8c01cc29fc6c35a67"
     }
   ]
 }
