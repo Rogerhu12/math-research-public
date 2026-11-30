@@ -1,0 +1,47 @@
+name: R938 initial enclosing ball for the fixed scale-four target
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-true-initial-diameter-from-the-correlated-quarter-coordinates-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-physical-coefficients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-true-initial-diameter-from-the-correlated-quarter-coordinates-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_the_actual_quarter_turn_in_the_complete_initial_enclosing_sphere.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify inputs and compare all stored polynomials
+        run: |
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-true-initial-diameter-from-the-correlated-quarter-coordinates-20261130.json')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='898032a1d8e8083e48a465bf74329a5e869078d09fab0b4e83370eae6b21f704'
+          for n,h in json.loads(p.read_bytes())['source_sha256'].items():
+              assert hashlib.sha256(Path(n).read_bytes()).hexdigest()==h,n
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python 'topics/visible-flex-new-mechanism/scripts/r938_bound_the_actual_quarter_turn_in_the_complete_initial_enclosing_sphere.py' real-comparison
+      - name: Keep every strict comparison
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-initial-diameter-envelope-${{ github.run_id }}
+          path: real-comparison/
+          if-no-files-found: warn
