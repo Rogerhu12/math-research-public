@@ -26,7 +26,11 @@ class RegularDiskMetric:
         path=Path(path);data=json.loads(path.read_text())
         if digest(path)!=expected or data["construction"]!="regular-polar-cap-v1" or data["cut_profile"]!="w_r=w_rr=0":
             raise ValueError("Different polar metric or cut derivatives")
-        if not (data["radius"]>0 and data["slope"]>0 and data["height_sign"]==-1):
+        if (data["meridian"]!="w(r)=slope*(15*x-10*x^3+3*x^5)/8; x=r/radius"
+                or data["metric"]!="(1+w^2)dr^2+r^2 dtheta^2" or data["center"]!="regular physical polar origin"):
+            raise ValueError("Different meridian or material metric")
+        if not (math.isfinite(data["radius"]) and math.isfinite(data["slope"])
+                and data["radius"]>0 and data["slope"]>0 and data["height_sign"]==-1):
             raise ValueError("Unexpected regular-pole chart or height convention")
         return cls(data["radius"],data["slope"],expected,path)
 
