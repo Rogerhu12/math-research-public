@@ -36,7 +36,7 @@ R408原源码phase_newton（72a1946b）、mesh_frames（983b5717）、local_gram
 
 [R412](results/R412-exact-transverse-nonreflected-packet-sphere.md)的G、中央完整g和自身全法管已付，但(.252,.009594)仍端曲率反号。根新三fit源4f751ce3在该父实际4步至1ad706f1bfa7356022114dff5d91483e00793a312da147075257d8f7aee68dd1，前三网末9.50556005e−7，第四9.56150196e−7；第3次在第四网有反弹，不称逐步全域下降。完整真SHA/命令在[根实际首轮及四后继](notes/2026-11-30-3f95-root-full-cartesian-pose-first-actual.md)。不以这一小幅有限改善冒准确收敛，主解已转全支新父。
 
-[R413](results/R413-exact-released-strip-and-quantitative-shoulders.md)同原g准确中央、24肩宽3e−6/K<8.785728，旧首包仍阻贯通。[R414](results/R414-cooriented-exact-shoulders-and-closed-transverse-metric-wings.md)新33量化模板在12斜段全时定号，原握纬弦松弛>2.17055e−9；两个**不同**延展：744准确肩宽2e−6/K<8.997623，及整个空间剪闭图全G准确。后者自己投影Jac>.998721、height<.00221，真实握点Z=0及远底支撑给held/D>.0510038、H/D>.20076469；完整E/F、reach、δE尚待，独立峰1.04438e−5。正文f726e347及原6源全SHA齐，根已全文读及补证。
+[R413](results/R413-exact-released-strip-and-quantitative-shoulders.md)同原g准确中央、24肩宽3e−6/K<8.785728，旧首包仍阻贯通。[R414](results/R414-cooriented-exact-shoulders-and-closed-transverse-metric-wings.md)新33量化模板在12斜段全时定号，原握纬弦松弛>2.17055e−9；两个**不同**延展：744准确肩宽2e−6/K<8.997623，及整个空间剪闭图全G准确。后者自己投影Jac>.998721、height<.00221，真实握点Z=0及远底支撑给held/D>.0510038、H/D>.20076469；完整E/F和reach尚待，独立峰1.04438e−5；含反射δE>0已付。正文7ca6845a及原6源全SHA齐，根已全文读及补证。
 
 [R415](results/R415-through-ruled-band-and-free-rigid-shell-held-obstruction.md)只排贯通横向直纹小带+一个自由共壳：Gram≤2e−15时整像位移<.054588<.05D，准确时<.054000。根完整读并实跑有向整数核。全XYZ非直纹路线不受限。strong继续实际非直纹握纬宽带及全纬接续，旧差分版本不能冒解析C²新源。
 
