@@ -91,5 +91,12 @@
       "actualBinaryReadbackEqual": true,
       "t": 1.0
     }
-  ]
+  ],
+  "static_render_revision": {
+    "renderer_source_commit": "2432c5166b8a48635deb883856d33535b037c029",
+    "renderer_sha256": "236d8c278aaf6645a1ed017416878af65b05696f6b2121eebcba6b96c9a7cd15",
+    "renderer": "VTK 9.5.2; explicit scalar lookup table; offscreen EGL",
+    "source_animation_sha256": "2f8c283598b70cd3ebb1bec9cf618e3894636d8ea65e9aeeb7dbd7c8ab0e53b3",
+    "verification": "Losslessly decoded all 17 published float32 frames; both endpoint STL arrays matched bitwise before re-rendering. No physical source, time, geometry, or held frame changed."
+  }
 }

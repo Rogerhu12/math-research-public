@@ -37,7 +37,7 @@
     ]
   },
   "title": "R373 ascending crown | c4b3 + 97ee",
-  "source_geometry_sha256": "8c3ea17a06eba7495c98d3a1d52e16a237f60cf8c847f74cdc420bb2eebbe05c",
+  "source_geometry_sha256": "e6942aeed0db63365fca52faa319c9c1fd513f10e05d769290313129cbd6e6e2",
   "stl": [
     {
       "file": "t0.stl",
@@ -62,11 +62,11 @@
     "raw_position_float32_max_coordinate_error": 0.0
   },
   "surface.png": {
-    "sha256": "960d17658a7734255e0ee2f5b4604ee02f1352d790c0f8c445eccc057ec7aa3c",
-    "bytes": 91686
+    "sha256": "507127101dbce9548ace23cb56369a8a56ce730a2efe2ef549f78e85b8c09f9f",
+    "bytes": 203219
   },
   "preview.png": {
-    "sha256": "c0c84f001972e5e749ba07e580b57dfc25c1edf18e17adfebb8a7cb8fa7ce5ec",
-    "bytes": 41392
+    "sha256": "5a60488cc2e6b64025a86817e144df5f132d97ffc45120823dff46b0e2942f7a",
+    "bytes": 62979
   }
 }
