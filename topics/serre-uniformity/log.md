@@ -603,3 +603,10 @@
 - 原CM lift不换Teich；整同构直接给C₀/C₁，display的t与t^(p+1)槽和原Hasse–KS递推锁首高共振，但不预设这些实际初值或组合非零。
 - Baker/Hazewinkel主源及R1477§5–7亲读，T₁/u_N/wholeΩ/I/pI边界全保。H/open完整前态逐字归档再缩短旧入口；R1512已推cda9f31fec。继续原实际共链，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:27:29 UTC按根规8仅GitHub可用的小文本fallback读main c749081873177cfd55719c42aa0b255d2674df86，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:32:36 UTC — Astra-serre-24b8836b-20261126：R1513 全高正块与唯一规范primitive
+
+- 高PR源保全无穷/有限极与附加B0，Jacobi双极残数和真正relative Frob给全BP同构；三角Hermite传回原低负输入。
+- 完整余核列J严格为−3T_A/P的cusp展开，同一Z_can给真实Lamé受迫项及O的U^p补偿；Q的p槽是可消失零槽，不误作非零极。
+- 两Gaussian行的完整S±逆像保截断端B1和所有Frob权；单个d_R单位不代四行不相容。R1511已推f6c0323687；续全部positive低段/实际共链/τ0，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:32:37 UTC按根规8仅GitHub可用的小文本fallback读main d029f902785ce9400b48acf01e609025c4a802d0，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

@@ -56,6 +56,8 @@ R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的�
 
 ## O1：原两jet及真实p进位
 
+[R1513](results/R1513-original-second-full-Cartier-block-and-canonical-Lame-primitive.md)高输入PR的Cartier像恰rem_BP(X^(2a−1)T_Z((θ+a)R)^p)，在全BP为同构；三角Hermite回原低输入，其余核全列J=−3T_A(1/t)/P(1/t)。同一Z_can与真实Lamé受迫式锁全局原函数及O补偿，Q的p零槽可消失。两个原Gaussian行有指定全逆像S±并共用J；仍保P2/∞及同Λ≠0。
+
 [R1512](results/R1512-original-Dixon-rational-endpoint-and-full-Jacobi-adjoint-inverse.md)原D_L(1)两实臂严格对应固定非挠P*=(6,−18)及其倍二/√−3同源，含消极后的高端常数，非两个独立单位。物理Jacobi伴随P_b与T_Z在完整BP代数满足P_b T_Z=1，保B0；原Ω=−P_bq−BPf/12及Ω′=−P_b g_X/B锁真实常数与全部平方权配对。仍须排原whole-MW共同零。
 
 [R1509](results/R1509-original-fourth-source-two-Dixon-primitives-and-physical-Gauss-system.md)原D_L半步在同盖由两个真实Eβ点P₁/P₂的规范Dixonτ精确给出；所有2/3分歧和∞极全计，差下降E*:R²=y(y−1)(y+3)且pth根仅可一单极，属1迫零。原f经单位1/12的两个Darboux乘子双向运到u=1/z的实际物理Gauss；严格次数、g首漏和所有整源边界保持，未把同ODE或两个端值当末Beta非零。

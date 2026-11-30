@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **第二个完整Cartier正块与两原Gaussian行的规范原函数（已证明）**：[R1513](results/R1513-original-second-full-Cartier-block-and-canonical-Lame-primitive.md)高输入PR的Cartier像恰rem_BP(X^(2a−1)T_Z((θ+a)R)^p)，在全BP为同构；三角Hermite回原低输入，其余核全列J=−3T_A(1/t)/P(1/t)。同一Z_can与真实Lamé受迫式锁全局原函数及O补偿，Q的p零槽可消失。两个原Gaussian行有指定全逆像S±并共用J；仍保P2/∞及同Λ≠0。
+
 - **实际两分量的高度二主部及原CM首jet定高Hodge共振（已证明）**：[R1511](results/R1511-original-two-component-height-two-principal-parts-and-actual-Hodge-resonance.md)真实同源两分量按相反composition给δ^p=−ρ，原首p主部准确(Dv₂/Dh)^p/h；同cusp定K_p的完整高度二余式。实际Honda整同构以原CM lift的H/p、b₁/Λ₀锁C₀/C₁，display的t^(p+1)槽支付R1477首高共振；未删实际初值或把有限读取当非零，原T₁/u_N/wholeΩ/整I/pI仍待。
 
 - **原Dixon固定非挠端与完整Jacobi伴随逆元（已证明）**：[R1512](results/R1512-original-Dixon-rational-endpoint-and-full-Jacobi-adjoint-inverse.md)原D_L(1)两实臂严格对应固定非挠P*=(6,−18)及其倍二/√−3同源，含消极后的高端常数，非两个独立单位。物理Jacobi伴随P_b与T_Z在完整BP代数满足P_b T_Z=1，保B0；原Ω=−P_bq−BPf/12及Ω′=−P_b g_X/B锁真实常数与全部平方权配对。仍须排原whole-MW共同零。

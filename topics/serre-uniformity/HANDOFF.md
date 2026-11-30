@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：c749081873177cfd55719c42aa0b255d2674df86**（2026-11-30 11:27:29 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，2026-11-30 10:53:21 UTC**，在公开Actions run46404138318/job141797941757执行；部分filter=blob:none、仅检出两README、差异空。最后本地pull仍为b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7/10:04:36，终端恢复仍须本地pull。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：d029f902785ce9400b48acf01e609025c4a802d0**（2026-11-30 11:32:37 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，2026-11-30 10:53:21 UTC**，在公开Actions run46404138318/job141797941757执行；部分filter=blob:none、仅检出两README、差异空。最后本地pull仍为b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7/10:04:36，终端恢复仍须本地pull。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。终端重试仍无环境；serre-rules-sync公开只读workflow已真实partial clone/pull成功，继续按至多一小时的间隔发新baseline请求。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -21,6 +21,8 @@ CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/�
 R1501/03/05已付两个固定扭参考的全部坏位、真实𝔡二次商、v₂(C_T)=2、非零L值、RubinTh10.8的惰性p及全球h_i=W_T(θ_i·)；每个原Z保同v₀/S/pπ。固定有理F̃_i的全部p^n挠值为真单位，[-p]分布及完整原始点轨给实际域Norm，不能代指定处非分裂。R1490/94/96/99的三临界、同δ/定向Norm及J_p=1−S_p(A)保全部F₂0/J0/τ0/c₀0；四指定整数不是任意第二位。完整式沿本轮前态，不重做。
 
 ### O1：全标记、原两jet与物理Dixon
+
+[R1513](results/R1513-original-second-full-Cartier-block-and-canonical-Lame-primitive.md)高输入PR的Cartier像恰rem_BP(X^(2a−1)T_Z((θ+a)R)^p)，在全BP为同构；三角Hermite回原低输入，其余核全列J=−3T_A(1/t)/P(1/t)。同一Z_can与真实Lamé受迫式锁全局原函数及O补偿，Q的p零槽可消失。两个原Gaussian行有指定全逆像S±并共用J；仍保P2/∞及同Λ≠0。
 
 [R1512](results/R1512-original-Dixon-rational-endpoint-and-full-Jacobi-adjoint-inverse.md)原D_L(1)两实臂严格对应固定非挠P*=(6,−18)及其倍二/√−3同源，含消极后的高端常数，非两个独立单位。物理Jacobi伴随P_b与T_Z在完整BP代数满足P_b T_Z=1，保B0；原Ω=−P_bq−BPf/12及Ω′=−P_b g_X/B锁真实常数与全部平方权配对。仍须排原whole-MW共同零。
 
@@ -55,4 +57,4 @@ O2/O3保全good-mask、真实CM α/isogeny尺度、低forcing、Euler/Bernoulli�
 
 ## 接续与文件
 
-结果新文件和[results.md](results.md)、[open.md](open.md)、[log.md](log.md)为入口，完整旧态沿档案链。R1506已推ad76ff449b，真实小时同步记录0f3b71fac3；R1507已推48f387653e。root续原全正块；O2续三斜率反迹/τ0与同Z反圆分；O1续两个Dixon原函数/实际Gauss全源；global续两个分量/真实v₂与R1477共振。R1508/1509已推，R1510已推daaba5ef6d，R1512已推cda9f31fec，R1511本条登记，R1513–17在推进。O0–O6全OPEN，继续。
+结果新文件和[results.md](results.md)、[open.md](open.md)、[log.md](log.md)为入口，完整旧态沿档案链。R1506已推ad76ff449b，真实小时同步记录0f3b71fac3；R1507已推48f387653e。root续原全正块；O2续三斜率反迹/τ0与同Z反圆分；O1续两个Dixon原函数/实际Gauss全源；global续两个分量/真实v₂与R1477共振。R1508/1509已推，R1510已推daaba5ef6d，R1512已推cda9f31fec，R1511已推f6c0323687，R1513本条登记，R1514–17在推进。O0–O6全OPEN，继续。
