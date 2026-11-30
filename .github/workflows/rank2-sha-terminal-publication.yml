@@ -173,6 +173,10 @@ jobs:
              archive_once(path,name)
              write(path,heading+"\n\n[此前完整记录]("+name+")。正常分卷，保全部相对证明链接。\n")
            write(target,proof)
+           for change in item.get("handoff_replace",[]):
+            hs=h.read_text()
+            if hs.count(change["old"])!=1: raise RuntimeError("Handoff paragraph no longer matches reviewed text")
+            write(h,hs.replace(change["old"],change["new"],1))
            entry="已证明："+item["summary"]+" [完整证明]("+item["path"]+")。"
            append(base/"results.md",entry)
            append(base/"open.md",entry)
