@@ -89,3 +89,7 @@ root通读完整合同与源：逐阶Gauss余、普通源最高导反对称抵�
 ### 2026-11-30 10:00:29 UTC — R208 三个有限真实控制联合
 
 root逐项审完整forced Neumann源符号、全pole尾、八腿复合相位/实cos归一、非共振二次抵消、R198真差估计三阶余与1/ε Brouwer盒；100bit有向脚本源cbeba0a6…和stdout4ab805e3…独立核同。只授真实第16腰行加两中性轨，其余无限匹配保留。H/open压缩前完整逐字在父80819419d644229441a3a2955a981d11831ad503，§1–8不动；两README无差异。
+
+### 2026-11-30 10:03:19 UTC — R209 完整30费实收
+
+root从reader原job141764366115完整log独立取6324B canonical，SHA193e95620c82890b58141035094f1435c8878fc29bfd58a68fc866611bbcafbc，并核内5452B科学actual SHA7305ebe5…。独立256bit有理向外根重组30项，最优m64/d32，同原finite球误差<1e−60；原whole与R206换费均false如实保留。根/topic在53157ab561811ec097ec60a77dac29d213c717e1无变。

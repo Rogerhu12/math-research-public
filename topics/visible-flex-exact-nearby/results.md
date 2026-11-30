@@ -293,3 +293,7 @@
 ### R208 — 双中性四轨与真实第16腰行同时消去
 
 [完整证明](results/R208-joint-neutral-four-cycles-and-sixteenth-physical-waist-row.md)：λ=.5真R198 cap，以α/m16/m20三个O(ε²)控制同解钉±.16两中性四轨并消物理混合腰sin16行；强制Neumann二阶完整pole积分/八ray legs给|K|>.0285，三阶真余和ε⁻¹逆用Brouwer盒支付。其余无限腰行与宏观闭模板未付。
+
+### R209 — 实收原全输入稀疏物理频移
+
+[完整证明与运行身份](results/R209-sparse-physical-lags-on-the-full-original-input.md)：原16 slab/257 lag/927自然行/全原输入及strip/dJ/alpha全付，18原prefix全收、30组合独立精确比较。最优m64,d32得finite<7.386493595744；R206后whole<9.734064924744仍超过5.5，只是未过的upper，不作operator lower。继续危险列signed联合。
