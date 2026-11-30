@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-three-plus-two-pzero-first-3984-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-single-A-zero-Gram-96-3985-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,8 +20,8 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974三邻u0 H*unit、3977准确分歧/二jet cover及全E8后，[3982原四阶最高jet与完整2×2位置来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-fourth-highest-jet-and-original-two-by-two-position-source.md)：在x1=0全闭面C0..3=0、C4=−d x2²/z真unit，C5保全部原误差。E*=Σai ei ui的真实极式四重零；真w0/D∞坐标中同三根全取，以原D单重/中心比例付切向余三次头，三Hankel行的中间行仅在保εD误差后恒零。余两行M(ω)(1,η)=0各有完整H0..3/εD源，det=DL0−BL2且degω≤2，只是必要式，未称非零/首一/头unit/分歧闭。全E8位置差由E8(0/2/−6)及固定Q有限差商普通付款。3971余42列/泛域/z14/C资源尾冻结。3980 e2三活动pair闭，交模R/(HA²HBHC)保平方与nil位置修正；单交/无交/外部H双根及全部J/JN/EZ/六S/固定K位置继续，双差七值/其它分拆同。
-2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3981付全3+2 u/A/c；3983整个p0原K²与准确K0三参九来源后，[3984完整新唯一FIRST输入](notes/R150-three-plus-two-pzero-Kzero-nine-linear-full-fifteen-thirtysix-pairs-first-input.md)登记source789bb777/input8aff9c83：同(c,D,U)全15真P/N/mean先形成，九余式完整U偶二次、actual NUM/DEN归一，所有36普通二行字典序→QQ(c)[D]全扫描固定target1，最后全15真实来源回乘并只剥S0=c(c+1)(3c−1)，未知C全部保。内120秒/1GiB外135覆盖导入/构造/全部阶段，0预执行；此登记不表示任何结果已返。精确K0若1须原K²有限提升；若C非恒仅原p0必要C²，不把泛域1或单头当全图unit。c−1/a/b/v/D/U与一般物理位置、其它四分拆继续；旧3971等资源尾不动。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974/77/82三邻u0 H*unit、二jet/准确分歧/全E8及原四阶两行保全部εD/H0..3来源，det次数≤2尚未声明非零/排空；新整K8两行hω² FIRST全source/input已交待审，3971剩42列/泛域/z14/C尾冻结。3980 e2三pair普通闭/HA²交模后，[3985单HA余根且真实Gram r=0的完整标记位置环境≤96](results/R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-complete-ninety-six-position-model.md)：dual在R双零的原来源独立给两固定四次，实际quartic-pencil上的普通Sylvester链付A0/∞排除再保A2/−6两CRT；全四次R、全三次Z、全相位二次及有序B/C二次保厚度，H另一根由primitive线性式恢复不倒最高头；实际frame/Vandermonde支付活动monic四次恢复，全部∞/旧支持局部化保留。只约束规范位置，物理尺度/完整P/N/mean及HA/r非零、其它单交/无交/外部H重根继续；双差七值/其它分拆同。
+2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3981付全3+2 u/A/c；3983 p0原K²与准确K0三参九来源→3984唯一FIRST实际完整返回：run46375719302/job141702640145/1，0.565554655s/exit0/RSS39664KiB；全15真源/九whole NUM/DEN/全36普通对及36扫描、全部实际原乘子回乘皆返。DC52只剥已付9次支持，余完整C43（44项）SHA a8cba3f92982574dbe7229a7837a96521aedb64b97dd4d33fb0accfa4cd93b80；普通乘子仅P2/PB/PB1非零而15标签全保。精确K0只得必要C43，原p0需K²有限提升给必要C43²；未排p0、未反C/未知c纤维。完整实际metadata已刊，C43/C43²正式证明待核推，再准备全C43所有域/原重数/九源新目标，无独立回放。一般物理位置及其它四分拆继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

@@ -161,3 +161,9 @@
 - input原4b3abc8d全文295拆行；final8aff9c830445c9e5b0e441cefd4a12171cb54866/11017B/SHA256 c9e7b48f6f77037d9b997f9130f6790175fcc535128aa86ee6cc63cdcf382f61，fetch逐字同，仅补一个公式结束符和修证明相对链接，目标/来源未改。
 - 全15先实际构造→九whole V行→全36字典序普通对→全36带15标签QQ(c)[D]gcd扫描固定1；成功才清actual乘子分母与逐行NUM/DEN完整回乘，仅剥c(c+1)(3c−1)。未知C/厚度保留；精确K0证书须K²有限提升，不预称p0空。
 - 唯一新invocation ISP-8542-20261130-three-plus-two-pzero-Kzero-nine-3984-first，120秒/1GiB/135含导入/定义/构造及所有返回，未预执行。runner发布驱动只同步全pull记录/H链接，不改数学预算或旧失败事实；三邻新FIRST与e2单交位置证明并行静态工作。
+
+2026-11-30 15:54 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3985完整纯稿499d774cd3303f83e31da738724709b693ec4d82/16235B/422拆行，SHA256 f77efefda19e2ec7bf8ef05cc718c619e929a8980d20ce034ef5aa7322c7a93d；root全文核完未改，数学执行0次。新dual普通来源与旧双尖点不同，只引用固定K四次身份，不搬旧B/C恢复。
+- A0/∞的新普通链在任意含nil系数环先模X³付Delta0，再只取消单项式，固定互素二次4×4 Sylvester返回1；真实曲率保完整CRT。余线Lambda原unit付款，R+1由179/817付款，原Z三次/全eta二次及真frame/Vandermonde付monic g、全B/C二次；所有旧支持只局部化有限基。
+- 附3984唯一实际metadata75ea67c6680dad74970e4861f2a4101d0bf199ad：注册main99558c88；07:42:11.491447–12.057201 UTC，0.565554655s/exit0/RSS39664KiB；42数学records、全15/九/36/全部ordinary终端已返，stderr0，无预执行或重启。
+- 3984实际DC52/剥付9/剩C43，只得精确K0必要覆盖；cert324ae7a3902ac71914ba620ef95825bac8f0ed94eb38f1a096dd5428409944c3。C43²原厚度正式稿已交待核，全部C43域新目标仅静备；三邻wholeK8新source/input同待审，旧失败尾均不动。
