@@ -113,6 +113,33 @@ def repair(models,guard,replay,record):
                 strictly_below_unrepaired=[z["gram"]<p["gram"] for z,p in zip(obs,prior,strict=True)])
     return winner,observations
 
+def control_recipe(path):
+    if path is None:return None
+    if quad.digest(path)!="692e7d5dbeaa3d837ec68f9cf8f066530491ba686835831ad8943b124ef73245":
+        raise ValueError("Different accepted ascending-crown control recipe")
+    c=json.loads(path.read_bytes())
+    if (c["scheme"]!="ascending-guarded-physical-columns-v1" or c["base"]!=BASE or
+        c["target"]!=tail.nested.TARGET or c["protected_parent"]!=PARENT or
+        c["released_parent"]!=RELEASED or c["guard_cap"]!=CAP or len(c["controls"])!=4):
+        raise ValueError("Different complete physical problem or parent")
+    return c
+
+
+def exact_repair(models,guard,work,rows,c):
+    protected,_=load_row(work,rows[3]);released,_=load_row(work,rows[-1])
+    delta=(released-protected).reshape(63,-1)
+    left,right=c["repair"]["greville_window"]
+    fraction=c["repair"]["attenuation"]
+    p=np.clip((controls()-left)/(right-left),0.,1.)
+    mask=p**3*(10+p*(-15+6*p))
+    x=released-(fraction*mask[:,None]*delta).ravel()
+    old=observed(models,protected)
+    new=observed(models,x)
+    g=fixed.observation(guard,fixed.physical(guard,x))
+    if not acceptable(new,old) or not shape(g):
+        raise ArithmeticError("Original local repair lost its physical gates")
+    return (c["repair"]["choice"],x,new,g),old
+
 
 def guarded_trial(models,x,jets,old,guard,guard_jets,d):
     changes=[quad.delta_jets(m,d) for m in models]
@@ -147,7 +174,13 @@ def run(o):
     quad.set_space(models,SPACE,L)
     models+=tail.exterior_models(models)
     guard=grid(fixed.family(o.manifest,None),meta,base_x)
-    (name,x,obs,g),protected=repair(models,guard,o.replay,records)
+    recipe=control_recipe(o.guarded_recipe)
+    if recipe is None:
+        (name,x,obs,g),protected=repair(models,guard,o.replay,records)
+    else:
+        if [len(guard["t"]),len(guard["u"])]!=recipe["guard_grid"]:
+            raise ArithmeticError("Different independent terminal curvature grid")
+        (name,x,obs,g),protected=exact_repair(models,guard,o.replay,records,recipe)
     def save(step,x,ancestor,choice,alpha,obs,g):
         path=o.out/f"guarded-position-{step:03d}.npz"
         tail.save_increment(path,x,meta,origin,True)
@@ -158,7 +191,28 @@ def run(o):
         source.emit("actual_guarded_released_field",**q)
         return q
     history=[save(0,x,RELEASED,name,None,obs,g)]
-    for step in range(1,o.steps+1):
+    if recipe is not None:
+        def identity(row,saved):
+            if any(row[k]!=saved[k] for k in ("coefficient","field","choice")):
+                raise ArithmeticError(("Recorded physical outcome differs",row["step"],row["field"],saved["field"]))
+        identity(history[0],recipe["repair"])
+        for saved in recipe["controls"]:
+            if saved["parent"]!=history[-1]["field"] or saved["step"]!=len(history):
+                raise ValueError("Nonconsecutive recorded physical controls")
+            jets=[fixed.physical(m,x) for m in models]
+            windows,_=tail.compact.interior_supports(fixed,models,jets,obs,SPACE[0],end=1)
+            only=list(tail.candidate_directions(models,jets,obs,windows,selected=saved["choice"],recorded_cone=saved))
+            if len(only)!=1 or only[0][0]!=saved["choice"]:raise ArithmeticError("Missing genuine material-cone direction")
+            _,alpha,x,obs=tail.exact_control_trial(models,x,jets,obs,only[0][1],saved["line"])
+            g=fixed.observation(guard,fixed.physical(guard,x))
+            if not shape(g):raise ArithmeticError("The replayed trial breaks its original physical guard")
+            row=save(len(history),x,history[-1]["field"],saved["choice"],alpha,obs,g)
+            identity(row,saved)
+            history.append(row)
+        source.emit("actual_four_guarded_controls_replayed",field=history[-1]["field"],coefficient=history[-1]["coefficient"],
+                    repair=history[0]["field"],recipe=quad.digest(o.guarded_recipe),original_cone_exchanges=0)
+    replayed=len(history)-1
+    for step in range(1+replayed,1+replayed+o.steps):
         old=obs
         jets=[fixed.physical(m,x) for m in models]
         guard_jets=fixed.physical(guard,x)
@@ -175,7 +229,7 @@ def run(o):
     result=dict(base=BASE,base_path=str(base_path.resolve()),replayed_parent=RELEASED,
                 protected_parent=PARENT,protected_observations=protected,accepted=len(history)-1,history=history,
                 source=quad.digest(Path(__file__)),dense_guard_shape=[len(guard["t"]),len(guard["u"])],
-                prescribed_curvature_cap=CAP)
+                prescribed_curvature_cap=CAP,replayed_guarded_steps=replayed,new_steps=len(history)-1-replayed)
     (o.out/"guarded-result.json").write_text(json.dumps(result,allow_nan=False,separators=(",",":"))+"\n")
     source.emit("actual_guarded_crown_terminal",receipt=quad.digest(o.out/"guarded-result.json"),field=history[-1]["field"],
                 coefficient=history[-1]["coefficient"],accepted=result["accepted"],guard_shape=result["dense_guard_shape"])
@@ -184,5 +238,6 @@ def run(o):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("manifest","warm","report","replay","out"):p.add_argument("--"+name,type=Path,required=True)
+    p.add_argument("--guarded-recipe",type=Path)
     p.add_argument("--steps",type=int,default=4)
     run(p.parse_args())
