@@ -251,3 +251,7 @@
 ### R938：真实中圈数据、两弯平面与同一见证的目标法球
 
 [具体全圈构造](results/R938-registered-middle-data-and-the-empty-witness-ball.md)在固定半盘g上复用R921/R937的已刊工具，将69个真实空间参数接入完整两端矩及闭壳。有限正角钟的两导来自同一原函数；宏观与目标滚球条件使用共同见证和对应目标相的直径。原57的三工作步仍0全门。
+
+### 两色法球心的精确距离恒等式与宏观空间约束
+
+[完整结果](results/R935-directed-image-distance-from-the-two-signed-rolling-ball-center-sets.md)对全空间源点（含多最近足点）证明d(P,C_±)=|σ(P)∓τ|，由此恢复有号距与整面距离。有限真中心、源覆盖和目标直径上界给两序Hausdorff上包；条件未证的数值曲面只将这些行与原reach共同求解。
