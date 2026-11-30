@@ -557,3 +557,9 @@
 ### R938｜原实际正轴、逐点Gauss与完整双Codazzi积分
 
 [R938-pointwise-Gauss-and-two-integral-Codazzi-equations-on-the-measured-ray.md](results/R938-pointwise-Gauss-and-two-integral-Codazzi-equations-on-the-measured-ray.md)：对同一R924材料严格给出 $|K|<66$，以两个有界主曲率和旋角构造全角逐点Gauss输入，直接使用原32参数正轴，两个前缀积分残差等价于完整Codazzi。角向非线性不截为有限Fourier实体；两硬端姿态与经校正后的真实三Gram/全壳接触仍必须实际求解。附完整新入口及8→16→36变量的实际续算参数，未声称已有闭壳或收敛。
+
+### R937｜全局角登记与真实十七步
+
+[R937-a-global-closed-form-test-for-angular-registration-and-physical-shape-correction.md](results/R937-a-global-closed-form-test-for-angular-registration-and-physical-shape-correction.md) 给出固定物理纬线族的全局充要条件：Schur速度、闭一形式、角周期及两硬领相对整数；给出任意正登记下的有限应变必要界与真空间二jet变分。纯登记保持同一形状的全时像；不算形动。
+
+[实际十二/十七步的各自结论](notes/2026-11-30-r937-actual-seventeen-steps-and-the-separate-twelve-step-mixed-bound.json)：十二步2592胞混对全过；十七步新增五个实空间步，两网eta=.70570445/.73622345。继续十七步自己的两序接触/曲率，原g内禀K仅续442未解胞；没有把旧几何或精确K必要条件转授近似度量。
