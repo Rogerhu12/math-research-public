@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 31865c11f1fd5ad67556c39a011062289e473ebe（2026-11-30T18:36:12.876481+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4105.json)。
+- **最近实际 pull / 已读规则提交：** d5be8d7e70631a35c36aa2ebc88fda680adbaa55（2026-11-30T18:57:13.330445+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4106.json)。
 - 私库QUEUE本会话进行中；2026-11-30 14:07:32 UTC真实部分clone/pull，根规则未变、状态精确相符；私库来源不入公库。
-- **执行环境：** 18:22 UTC本地恢复且私库实际pull/QUEUE已核；私库规矩未变，read b79c030ad8974a996519c2e3f943a0eed4534ee2。公开原生pull/回写有效；数学旧失败尾冻。
+- **执行环境：** 18:48 UTC通知可用但实际exec进程创建失败；私库最后真pull18:22/read b79c030ad8974a996519c2e3f943a0eed4534ee2，QUEUE/规矩已核。公开原生pull/回写有效；旧数学尾冻。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-unit311-scale-twenty-4105-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-kappa-K0-global-free-four-4106-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4105 unit311旧单位尺度运输/真20源固定，4103全六维输入静态准备，未新运行；泛η必要式不越报整图。4104整K0非零R_K、有限核心保余八值。4102Φ零Λcirc/Hg/三Gram/三mean续。旧尾冻。
+- 外均值5：4106整K0以W=x²z给全n双首一初始free4及八原值32列，保实际支持，非全nS4证书。4104非零R_K有限核心续。4105 unit311全20/双曲率120列静态，未新运行。Φ零新共同头稿核中，旧尾冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

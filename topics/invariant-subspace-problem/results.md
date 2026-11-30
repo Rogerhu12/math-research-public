@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整κjet的K0／W=x²z的全基双首一初始free4与八原值32列** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-K-zero-global-initial-free-four-positive-xW-and-eight-original-sources.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-K-zero-global-initial-free-four-positive-xW-and-eight-original-sources.md)。旧单位坐标正乘产生第二真首一，完整定义差/DE/DF/正反原源及八值差幂保；全n初始四基与32列为真模呈示，实际支持不迁为Norm或全基自由/统一幂，数学0。
+
 - **全单位311／无开根的实际尺度运输与完整二十来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-unit-scale-transport-and-twenty-original-sources.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-unit-scale-transport-and-twenty-original-sources.md)。旧w/ell单位代数换元、原K表达及D/d/F/mean全运输；15+3高物理系数+2真K标签固定，T0与σ误差均回原。后继泛域有限目标严格保未知参数零纤维，数学0。
 
 - **整κjet的K0／新Eκ与真实N0的非零必要n式及有限参数核心** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-K-zero-new-mean-true-N0-nonzero-parameter-cover-and-finite-core.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-K-zero-new-mean-true-N0-nonzero-parameter-cover-and-finite-core.md)。全八列普通清头/伴随返回整个K0，完整模13四维CRT及QQ平方和证明多项式非零；结合倒坐标模型得核心≤4degR_K，保H∞整零/厚度/全部原尺度，不宣排空，数学0。
