@@ -175,6 +175,7 @@ def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods):
         d=basis@best
         discrepancy=0.
         whole=0.
+        by_sign=[]
         for k,(m,j,o,v) in enumerate(zip(models,jets,obs,jac,strict=True)):
             dv,du=velocities(m,d)
             linear=variation(m,j,d,(dv,du))/o["gram"]
@@ -183,12 +184,16 @@ def physical_options(fixed,curvature,models,jets,obs,seeds,rows,spans,methods):
             vv=(dv/np.sqrt(E*o["gram"])[:,None,None]).reshape(-1,3)
             uu=(du/np.sqrt(G*o["gram"])[:,None,None]).reshape(-1,3)
             q=outer_product(vv,uu)
-            whole=max(whole,float(spectrum(raw[k]+linear+q)[0].max()))
+            signed=spectrum(raw[k]+linear+q)[0].max(axis=1)
+            tangent_negative=float(spectrum(raw[k]+linear)[0][0].max())
+            by_sign.append([float(signed[0]),float(signed[1]),tangent_negative])
+            whole=max(whole,float(signed.max()))
             if method=="majorant":
                 V,U=quadratic[k]
                 discrepancy=max(discrepancy,float(np.max(abs(vv-V@best))),float(np.max(abs(uu-U@best))))
         if discrepancy>3e-11:raise ArithmeticError(("Actual physical variation changed",discrepancy))
-        out.update(same_position_derivative=discrepancy,unit_nonlinear_peak=whole,coordinates=list(map(float,best)))
+        out.update(same_position_derivative=discrepancy,unit_nonlinear_peak=whole,coordinates=list(map(float,best)),
+                   actual_negative_positive_and_negative_tangent=by_sign)
         if method=="majorant":
             envelope,_=oracle(raw,jac,best,1,np.inf,quadratic)
             if whole>envelope+3e-11 or envelope>=1:
