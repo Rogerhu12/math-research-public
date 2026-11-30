@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：0c2f61339839c366ff19ac6901e29a0eb4720cb1**（2026-11-30 18:18:05 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
+**公开两README已读提交：41ae6e3279850d5a403b73f11aaedfcead91e5d6**（2026-11-30 18:21:16 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
 
 执行环境：17:36 UTC本地终端再次unavailable（exec-server transport closed）；按根8用集成小文本、期望HEAD/非force，拒绝即读新HEAD重基；恢复即CLI。root独占main、代理交blob；PAT仅CLI，数学仅公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
@@ -13,6 +13,8 @@
 ## 当前原门
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1572](results/R1572-original-all-negative-denominator-two-Selmer-groups-and-three-Sha-classes.md)以固定CM真生成元U_d和同一原F/F^(−d)，负位条件准确为互补未歧/分歧线；同一Poitou–Tate交替型给dim Sel_p=1+|S|−2r_S−rank T|Ann，另一条用S补。局部检测为[(ℓ+1)/j]Ū。两负位各一split且p检测非零给K上rank0/Sha[p]0；再有两3检测零才得Sha[3]维≥2，不视为矛盾。
 
 [R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。
 
@@ -60,4 +62,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1继续R1570全r₀/两自由列的三CM一般det，16点两导不能因逐点单位推增广矛盾；九素窗口DONE。R1571已完成原RC部分的全SS→CM，global继续两actual critical、CM analytic/static、含p分母整Picard源及两接口/I。O2 R1572同Z条件Selmer/Sha待root核；真实二theta/Brauer约束另核来源，保全部零支。最后实际pull18:13:35，本地恢复即CLI；O0–O6全OPEN并持续。
+O1从R1570原r₀及两自由列继续一般母条件；真两尖提供固定2×2消元，仍须偏置失配，九素窗口不扩扫。R1571后global继续正deck的B0极、两actual critical及CM analytic/static/FP整类与I。R1572条件Selmer已付，O2继续同一原Z的实际二theta/Brauer约束，保所有局部偏移与零支，不以Sha类存在当矛盾。最后实际pull18:13:35，恢复即CLI；O0–O6全OPEN。

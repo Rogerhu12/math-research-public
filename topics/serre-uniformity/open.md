@@ -22,6 +22,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1572](results/R1572-original-all-negative-denominator-two-Selmer-groups-and-three-Sha-classes.md)以固定CM真生成元U_d和同一原F/F^(−d)，负位条件准确为互补未歧/分歧线；同一Poitou–Tate交替型给dim Sel_p=1+|S|−2r_S−rank T|Ann，另一条用S补。局部检测为[(ℓ+1)/j]Ū。两负位各一split且p检测非零给K上rank0/Sha[p]0；再有两3检测零才得Sha[3]维≥2，不视为矛盾。
+
 [R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。
 
 [R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)同一原Q_adj=Ψ_m+/Ψ_m−的2/3/d尺度全定，在每个正ℓ|Z其幂剩余为F^(2S_M)，准确检测M的modp²标量；负位自动可除。两真CM迹差非零且(tM−tA)(tM+tA)=p²(dB²−3b²)，给深度/大小界；ρ≠0时固定Q±之指数乘积=−4(tM−tA)/(3p²)。无小正位、ρ0及等深抵消均保，未排原完幂。

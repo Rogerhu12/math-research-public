@@ -376,3 +376,11 @@
 - root核源常数、无穷界、两ram3及Vandermonde；F/G只按m+2<p−1的合法有限窗解释，不添无限水平解。
 - 本小时rules-sync run46481914840/job142071229727成功；18:13:35真实部分pull e9b07bb，已读完整空差异，两README blob/hash均不变。
 - 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:18:05 UTC读0c2f61339839c366ff19ac6901e29a0eb4720cb1，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1572 同一全负 Z 的两条 Selmer 精确式
+
+- 核固定四CM真实模型/生成元与严格rank1/有限Sha来源；未预设A_d的Sha[3]或变量F的Sha界。
+- 原F及其−d扭共享同一全负支集与模p/3标记；全部本位和d处条件保，负位给两条互补线。
+- 同一全球自正交像锁交替型和两条精确维数式；两素数条件下再由真模六运输得两个独立三阶Sha类。
+- 结果仅条件性限制同一实际Z，未强迫检测/支集，不关闭全负或任何零支；继续实际二theta/Brauer输入。
+- 规则：最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc /2026-11-30 18:13:35 UTC；2026-11-30 18:21:16 UTC读41ae6e3279850d5a403b73f11aaedfcead91e5d6，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

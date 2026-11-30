@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1572：同一全负 Z 的两条真实 Selmer 维数与模六三阶类**：[R1572](results/R1572-original-all-negative-denominator-two-Selmer-groups-and-three-Sha-classes.md)以固定CM真生成元U_d和同一原F/F^(−d)，负位条件准确为互补未歧/分歧线；同一Poitou–Tate交替型给dim Sel_p=1+|S|−2r_S−rank T|Ann，另一条用S补。局部检测为[(ℓ+1)/j]Ū。两负位各一split且p检测非零给K上rank0/Sha[p]0；再有两3检测零才得Sha[3]维≥2，不视为矛盾。
+
 - **R1571：原亚纯 RC 的完整 SS 收缩与实际 CM 有限部**：[R1571](results/R1571-original-meromorphic-RC-complete-SS-contraction-and-CM-finite-part.md)原T₁负deck双极来源用同一J_S及E₀原函数全局移到CM；全SS权/两个ram3保，∞由真次数界无留数。Σ_RC=A₁⁻² CT𝒞_m(K₁,Ê_S)允许CM t⁻¹，新增4mc_mνℓ_(n+1)e₋₁/A₁；actual critical另留9(λ_(m+2)e₋₂−λ_(m+1)e₋₁/2)。全FP/p、static和I仍未结算。
 
 - **R1570：原三列的完整截断商与单一 Euler 原函数**：[R1570](results/R1570-original-Miller-three-columns-and-single-Euler-primitive.md)原D(r)有可直接求导的截断整商；全部列精确为6c_(a−i)E_(2a+1−i)，两自由列为E₃/₂/E₁/₂，偏置r₀全保。Gauss相邻式使三CM行只读同E₁/₂及真实P′；K″保非齐次源，物理拉回为−6Ha·du/(2y)。尚未证一般增广det非零。
