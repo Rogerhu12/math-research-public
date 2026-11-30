@@ -229,7 +229,7 @@ def cover(M,edges,elements,radial=7000):
     z=rb(Q(31,20));dr=zero
     worst=dict(relative_Gram=0.,curvature=0.,norm=0.,mixed=0.,support=np.inf,height=np.inf,
                radius=np.inf,area=np.inf)
-    graph_hessian=0.;strict_graph=True
+    graph_hessian=0.;strict_graph=True;control_length=0.
     largest={};rejected=0;accepted=0;begin=None;end=None
     stack=[(l,r,0) for l,r in cells]
     while stack:
@@ -262,6 +262,7 @@ def cover(M,edges,elements,radial=7000):
             mid=(l+r)/2
             stack.extend(((l,mid,dep+1),(mid,r,dep+1)));rejected+=1
             continue
+        if l>=A and r<=B:control_length=add(P(control_length),mul(ds,st.v))[1]
         if st.x[1]>=0.:
             strict_graph=False
         else:
@@ -287,6 +288,8 @@ def cover(M,edges,elements,radial=7000):
         accepted+=1
     return dict(start=str(START),end="1",area_elements=len(cells),accepted=accepted,bisected=rejected,
                 full_cover=(accepted==len(cells)+rejected),bounds=worst,worst_cells=largest,left_meridian=begin,right_meridian=end,
+                two_end_control_window_arclength_upper=control_length,
+                any_speed_preserving_two_end_curvature_952_position_change_upper=mul(rb(Q(952,200)),sq(P(control_length)))[1],
                 full_receiver_is_vertical_graph=strict_graph,graph_hessian_upper=max(6.356000000000002,graph_hessian) if strict_graph else None,
                 disk_and_annulus_reach_lower=I.lo(1/max(6.356000000000002,graph_hessian)) if strict_graph else None)
 
@@ -319,17 +322,19 @@ def proof(paths,radial,manifest):
         for a,idx in ((m.e,0),(m.g,1),(m.es,2),(mul(two,mul(m.r,m.rs)),3),(m.disc,5)):
             value=float(old[idx][0]);d=max(d,max(a[0]-value,value-a[1],0.))
     if d>2e-11:raise ArithmeticError(("The exact 181-angle reference or one of its physical derivatives changed",d))
-    result=cover(ref,[x for row in model.rows for x in (row[0],row[0]+row[1])],model.rows,radial)
-    result.update(stage="real-fixed-181-mean-speed-normalized-round-receiver",source=digest(__file__),
-                  four_files=[digest(paths[k]) for k in roles],cap_radius="27/40",cap_height="31/20",
-                  frozen_reference=f.ids[2],parseval_to_181_point_checks=len(check),floating_crosscheck_excess=d,
-                  full_azimuth=True,physical_support="P dot outward normal",shared_closed_bridge_included=False)
     rotation=common.load("3f95_strong_terminal_revolution")
     if manifest is not None:
         shown=rotation.collect(NS(manifest=manifest,work=None,legacy_source=None))
     else:
         shown=f;shown.n=192;shown.mo=42;shown.active=[];shown.parent=f.ids[3]
-    result["independent_sampled_and_inlet"]=sampled(shown,common,rotation)
+    observed=sampled(shown,common,rotation)
+    print(json.dumps(dict(stage="independent-real-circular-receiver-and-inlet-observer",**observed),allow_nan=False),flush=True)
+    result=cover(ref,[x for row in model.rows for x in (row[0],row[0]+row[1])],model.rows,radial)
+    result.update(stage="real-fixed-181-mean-speed-normalized-round-receiver",source=digest(__file__),
+                  four_files=[digest(paths[k]) for k in roles],cap_radius="27/40",cap_height="31/20",
+                  frozen_reference=f.ids[2],parseval_to_181_point_checks=len(check),floating_crosscheck_excess=d,
+                  full_azimuth=True,physical_support="P dot outward normal",shared_closed_bridge_included=False)
+    result["independent_sampled_and_inlet"]=observed
     return result
 
 
@@ -370,6 +375,7 @@ def sampled(f,common,rotation):
         integ=f.L*dt*(v[np.searchsorted(t,gauss)]@weights)/2
         return endpoint-np.r_[np.cumsum(integ[::-1])[::-1],0.]
     R=backward(x,float(RIM));Z=backward(y,1.55);ix=np.searchsorted(t,cuts)
+    xall,yall=x,y
     x,y,xp,dy=(v[ix] for v in (x,y,xp,dy))
     E=x*x+y*y
     er,gr=abs(E/e[ix]-1),abs(R*R/g[ix]-1)
@@ -378,7 +384,21 @@ def sampled(f,common,rotation):
     true=rotation.Tensor(f,np.array([float(START)]),u,rotation.ALL,False)
     target=[(R[0],0.,Z[0]),(x[0],0.,y[0]),(0.,R[0],0.),(xp[0],0.,dy[0]),(0.,x[0],0.),(-R[0],0.,0.)]
     errors=[float(np.linalg.norm(true.X[key][0]-np.asarray(row),axis=1).max()) for key,row in zip(rotation.ALL,target,strict=True)]
+    mean_ring=np.asarray([np.linalg.norm(true.X[(0,0)][0,:,:2],axis=-1).mean(),true.X[(0,0)][0,:,2].mean()])
+    want=mean_ring-np.asarray([R[0],Z[0]])
+    zeta=np.clip((gauss-float(A))/float(B-A),0,1)
+    bump=64*zeta**3*(1-zeta)**3
+    idx=np.searchsorted(t,gauss)
+    signed=[]
+    for shape in (bump,bump*(2*zeta-1)):
+        signed.append([f.L*np.sum(dt*((shape*yall[idx])@weights))/2,-f.L*np.sum(dt*((shape*xall[idx])@weights))/2])
+    jac=np.array(signed).T
+    coef=np.linalg.lstsq(jac,want,rcond=None)[0]
+    marc=dict(requested_mean_radius_height_shift=want.tolist(),rotation_control_moment_J=jac.tolist(),
+              singular_values=np.linalg.svd(jac,compute_uv=False).tolist(),unconstrained_linear_weights=coef.tolist(),
+              adjusted_position_accepted=False)
     return dict(method="full mean at 181 independent true angles, 8-point radial quadrature and a separate 421-angle inlet",
+                two_ended_tangent_controls=marc,
                 sampled_radial=len(cuts),all_quadrature_nodes=len(t),E=float(er.max()),F=0.,G=float(gr.max()),
                 peak=float(np.maximum(er,gr).max()),curvature=float(kap.max()),peak_location=float(cuts[np.argmax(np.maximum(er,gr))]),
                 receiver_left_six_jets=target,parent_at_left=f.parent,position_and_five_derivative_inlet_discrepancies=errors,
