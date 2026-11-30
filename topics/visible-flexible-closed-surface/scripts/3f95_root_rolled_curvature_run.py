@@ -15,6 +15,7 @@ import signal
 import subprocess
 import sys
 import threading
+import time
 import numpy as np
 
 TOPIC='topics/visible-flexible-closed-surface'
@@ -86,6 +87,40 @@ class Run:
              readme_blobs=got,private_output='captured')
         return TOPIC+'/HANDOFF.md'
 
+    def pull_public(self):
+        """Rebase own bounded notes; only our rule line is regenerated on conflict."""
+        failures=0
+        while True:
+            p=self.git(self.pub,'pull','--quiet','--rebase','origin','main',check=False)
+            if p.returncode==0:
+                self.identities()
+                return
+            while True:
+                conflicts=self.git(self.pub,'diff','--name-only','--diff-filter=U',
+                                   check=False).stdout.splitlines()
+                if not conflicts:
+                    break
+                if conflicts != [TOPIC+'/HANDOFF.md']:
+                    emit('public-rebase-other-conflict',paths=conflicts)
+                    raise RuntimeError('public scientific text conflict requires exact resolution')
+                # During rebase, stage 2 is current main; all scientific changes
+                # there survive. This runner edits only the latest rule record.
+                target=self.pub/TOPIC/'HANDOFF.md'
+                target.write_text(self.git(self.pub,'show',':2:'+TOPIC+'/HANDOFF.md').stdout)
+                self.handoff()
+                self.git(self.pub,'add','--sparse','--',TOPIC+'/HANDOFF.md')
+                q=self.git(self.pub,'-c','core.editor=true','rebase','--continue',check=False)
+                if q.returncode==0:
+                    self.identities()
+                    emit('actual-public-rebase-rule-conflict-resolved',
+                         preserved='current main scientific content',force=False)
+                    return
+                p=q
+            failures+=1
+            emit('public-pull-retry',attempt=failures,status=p.returncode,
+                 diagnostic=p.stderr.splitlines()[-1][:300] if p.stderr else '')
+            time.sleep(min(2*failures,10))
+
     def commit(self,paths,message):
         self.git(self.pub,'add','--sparse','--',*paths)
         if self.git(self.pub,'diff','--cached','--quiet',check=False).returncode==0:return
@@ -94,14 +129,14 @@ class Run:
             p=self.git(self.pub,'push','--quiet','origin','HEAD:main',check=False)
             if p.returncode==0:
                 emit('actual-small-result-pushed',commit=self.git(self.pub,'rev-parse','HEAD').stdout.strip());return
-            self.git(self.pub,'pull','--quiet','--rebase','origin','main')
+            self.pull_public()
             rule_path=self.handoff()
             self.git(self.pub,'add','--sparse','--',rule_path)
             self.git(self.pub,'commit','--amend','--no-edit','--quiet')
 
     def refresh(self):
         with self.lock:
-            self.git(self.pub,'pull','--quiet','--rebase','origin','main')
+            self.pull_public()
             self.git(self.priv,'pull','--quiet','--rebase','origin','main')
             self.commit([self.handoff()],'Record literal dual rule pulls for the actual curvature run')
 
