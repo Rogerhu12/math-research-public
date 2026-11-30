@@ -92,7 +92,6 @@ root于2026-11-30T12:26:34.129764+00:00在公共Actions临时partial sparse clon
 
 - **147完整几何约束后继。** 同146初g/载体/完整原18+9+9及207相21网；仅放宽握外C²过渡为(.50,.50,.75)，原零集不变。两signed .865球心最近非自身点检索覆盖每训练时网全部点对，配真主曲率作步长约束；.90内buffer/20倍原几何权引导方向。全部迭代/LSMR保持，细化发现违反则实际恢复下降。有限可行不冒连续reach。
 
-<!--run147-r1155-finite-geometry-joint-cartesian--> Run147 joint-cartesian完整独立request随本条提交；实际run/PID/科学退出待原返回。
 <!--run147-r1155-finite-geometry-signed-sheets--> Run147 signed-sheets完整独立request随本条提交；实际run/PID/科学退出待原返回。
 <!--run147-r1155-finite-geometry-cap-and-rim--> Run147 cap-and-rim完整独立request随本条提交；实际run/PID/科学退出待原返回。
 
@@ -101,3 +100,4 @@ root于2026-11-30T12:26:34.129764+00:00在公共Actions临时partial sparse clon
 - **R1169。** R1165同初g剪钟d=.50以整像证held≥2；真实双cap/整turn经线两jet和shape<.96已付。新精确全纵带实接固定下帽到同一刚外块/上帽并真转.40，两个开接缝完整。原两近刚径l=2.14和另反面端口均有实材路障碍；继续释放另一侧整圆函数，未称全闭三行。
 
 - **R1174。** 同R1172固定g的前/后两整高平直侧带，真实两运动帽全框/两开collar、全三Gram及两jet同时闭合，正根强C²贯穿0。整闭patch仍嵌入/握>2/held>1.87/δE及跨帽弦成立，但实窄钟主曲率>16、reach≤1/16；必须加宽真实回程并换有限非凸输入，不能继承旧.94管。
+<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull e5fbd4e588d4219d6d6c4aa3df1e19206bb1ed8a
