@@ -68,6 +68,7 @@ def run(o):
              physical_continuous_budget=8.69,extra_shape=[len(extra["t"]),len(extra["u"])],
              guard_shape=[len(gt),len(gu)])
     sparse_solver=module("3f95_r262_ascending_sparse_physical") if o.sparse_physical else None
+    fresh_guard=GUARD
     active=origin;recorded=[]
     if o.recipe is not None:
         if not o.recipe_sha or quad.digest(o.recipe)!=o.recipe_sha:raise ValueError("Different selected exchange controls")
@@ -84,15 +85,25 @@ def run(o):
         if given is None and o.sparse_physical:
             if i==len(recorded):
                 src.emit("two_signed_sparse_physical_fixture",**sparse_solver.fixture())
-                if o.fine_frame:
+                if o.fine_frame or o.paid_root_receipt:
                     from types import SimpleNamespace
                     calc=module("3f95_r262_ascending_31b_projected_curvature")
                     if active["field"]!=calc.FIELD:raise ValueError("The refined guard needs the exact 31b3 increment")
                     result=o.work/"31b3-five-curvature-roots.json"
-                    calc.main(SimpleNamespace(original=o.original_proof,log=o.original_log,
-                              field=o.work/active["path"],base=bp,manifest=o.manifest,frame=o.fine_frame,
-                              out=result,depth=16))
+                    if o.paid_root_receipt:
+                        result=o.paid_root_receipt
+                        if quad.digest(result)!="2c6e203170faab978ad7328c1bc68752dbbb5bbec9836b05ba8ba0cbf51d6ad7":
+                            raise ValueError("Different original whole-curvature proof")
+                    else:
+                        calc.main(SimpleNamespace(original=o.original_proof,log=o.original_log,
+                                  field=o.work/active["path"],base=bp,manifest=o.manifest,frame=o.fine_frame,
+                                  out=result,depth=16))
                     finer=json.loads(result.read_bytes())
+                    if o.paid_root_receipt:
+                        if (finer["field"]!=active["field"] or finer["coefficient"]!=active["coefficient"] or
+                            finer["base"]!=quad.digest(bp) or finer["target"]!=active["target"] or
+                            not finer["original_whole_paid"] or finer["coverage"]!={"paid":626,"open":0,"over-budget":0}):
+                            raise ValueError("The paid parent and its curvature guard differ")
                     witness=list(finer["root_lower"].values())
                     if witness:
                         ts=np.array([float.fromhex(z[1]) for z in witness])
@@ -101,9 +112,15 @@ def run(o):
                         ngu=np.unique(np.r_[gu,np.clip((us[:,None]+np.arange(-3,4)*np.pi/(3*finer["nu"])).ravel(),0.,np.pi/3)])
                         dense_guard=guard.physical_grid(family,meta,base_x,ngt,ngu)
                         gj=fixed.physical(dense_guard,x)
-                    src.emit("true_31b3_guard_with_projected_witnesses",proof=quad.digest(result),signed=witness,
+                    if o.paid_root_receipt:
+                        fresh_guard=8.66
+                        guard.CAP=fresh_guard
+                        actual_guard=fixed.observation(dense_guard,gj)
+                        if actual_guard["violation"] or not GUARD<actual_guard["K"]<fresh_guard:
+                            raise ArithmeticError(("Restored physical curvature witness differs",actual_guard))
+                    src.emit("true_31b3_guard_with_projected_witnesses",training_cap=fresh_guard,physical_budget=8.69,proof=quad.digest(result),signed=witness,
                              full=guard.fixed.observation(dense_guard,gj),all_five_roots=finer["coverage"])
-            for label,d,report in sparse_solver.model_directions(fixed,tail.curvature,opt,models,jets,before,dense_guard,gj,GUARD):
+            for label,d,report in sparse_solver.model_directions(fixed,tail.curvature,opt,models,jets,before,dense_guard,gj,fresh_guard):
                 src.emit("actual_full_physical_LSMR_direction",field=active["field"],method=label,**report)
                 if d is None:continue
                 trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,refine_wall=True,absolute=absmod,policy="union")
@@ -147,7 +164,7 @@ def run(o):
         rows.append(row);active=row;before=new
     doc.update(history=rows,replayed_exchanged=len(recorded),new_steps=len(rows)-45-len(recorded),
                accepted=len(rows)-1,exchanged_start=PARENT,exchanged_comparison_step=44+len(recorded),
-               prescribed_curvature_cap=GUARD,continuous_curvature_budget=8.69)
+               prescribed_curvature_cap=fresh_guard,continuous_curvature_budget=8.69)
     path.write_text(json.dumps(doc,allow_nan=False,separators=(",",":"))+"\n")
     src.emit("actual_exchanged_terminal",field=active["field"],coefficient=active["coefficient"],
              steps=doc["new_steps"],receipt=quad.digest(path))
@@ -160,6 +177,8 @@ if __name__=="__main__":
     p.add_argument("--sparse-physical",action="store_true",help="Use all 3150 clamped XYZ coefficients on fresh steps")
     p.add_argument("--recipe",type=Path);p.add_argument("--recipe-sha")
     for name in ("original-proof","original-log","fine-frame"):p.add_argument("--"+name,type=Path)
+    p.add_argument("--paid-root-receipt",type=Path,help="Reuse the directed whole-curvature closure of the exact 31b3 parent. Fresh steps use 8.66 and the same 8.69 scientific budget.")
     o=p.parse_args()
+    if o.paid_root_receipt and (not o.sparse_physical or o.fine_frame or not o.recipe):raise ValueError("Select one exact parent method")
     if not 0<=o.steps<=20 or (not o.steps and o.recipe is None):raise ValueError("Unexpected number of physical iterations")
     run(o)
