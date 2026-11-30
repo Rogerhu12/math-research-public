@@ -16,7 +16,7 @@
 
 - 148 run46428978826/sourcefbdb82d0三原家与150 run46444205787/sourceb0df92a40均按原R1165各自g跑完整后缀。148 cap冻结g=.01168233、首refit .01193512；joint冻结.01220779，signed冻结.01873704。cap实际target SHA52259a84…异于另外两家9d8b9328…，差量/原因仍未知。150 cap stage03六步全拒、04仅两接受且doubled g=.01451121/II1.08834033。150 joint原PID2600记录目前只有入口，signed PID未返；官方in_progress不补科学状态。
 
-- 151 run46468074047/source2daf5e9683da298ee0b1f499b6f2e0bd8f9187bf，PID2751/2767/2772。R1195的完整Rayleigh谱、双signed当前最近点局部凸minimax保所有原GN候选和实际fresh几何接收。cap原17:24:51记录显示stage03六步全接受，首三bundle；stage04八步全接受其中五bundle，doubled g=.011389341895280361/II1.0426688347344204仍失败。全部18训练/9冻结/9refit及207相21整网不减；不能将一次训练改善冒全g或全管。
+- 151 run46468074047/source2daf5e9683da298ee0b1f499b6f2e0bd8f9187bf，PID2751/2767/2772。R1212核三个完整原note：cap/joint六训练全返，stage05各10/10接受，doubled g=.011075898102247288/.01230202308215594、II1.0803339376630752/1.0977562460706103；cap首冻结.011066803004126971，首完整refit六接受后误差升.015002026973895178、II1.0884577102152504。原192步线性预算耗尽，最后bundle仍未收敛；完整原后缀继续，见[完整R1212](results/R1212-the-first-complete-Run151-fixed-metric-refit-is-not-a-convergent-thick-surface-refinement.md)，不能把接收或小局部gap冒固定g真精化。
 
 - 152 run46475288499/source0485ee0a95a0535ea769ea09f1db8a30a7a82fb9，cap/joint/signed真PID3050/2826/2983。cap前三及joint前四初始Rows collision；joint18:02:41原39294B记录在stage04 iter1真正接受bundle16，g=.002544646475792116、II6.984815892359198、position departure4.68749537276137e−6；完整该阶段尚未返，不能称152整个零迭代。三家原18/9/9及207相21网继续，原原件保留；153另修物质采样，原source和正在跑的后缀不变。
 

@@ -81,3 +81,5 @@
 - Run153：同R1193固定g/全部原152参数和预算，修三角化前物质舍入别名；完整源/请求/交付为run153-r1193-whole-fixed-metric，科学成败由真实run/PID原返回判。
 
 - [R1209](R1209-a-nonlinear-two-rim-shooting-problem-on-the-full-R1205-meridian-and-its-actual-spatial-mixed-response.md)：真实全侧非线性两rim射击与混合空间响应；全mixed/纵向封口仍欠。
+
+- [R1212](R1212-the-first-complete-Run151-fixed-metric-refit-is-not-a-convergent-thick-surface-refinement.md)：151实际全训练及首完整refit；六接受后误差升.015，原g/全预算继续。
