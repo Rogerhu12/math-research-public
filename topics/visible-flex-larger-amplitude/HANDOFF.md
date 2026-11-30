@@ -113,4 +113,4 @@ root于2026-11-30T14:13:52.783825+00:00在公共Actions临时partial sparse clon
 - **R1179。** 同R1165原g，真实横向面积根λ>.9969+保护原开握的全材料流给det(g*⁻¹g_t)=1全点全相；同场reach>.9938/D<9.90/held>1.9855/握≥2/含反射δE>0，允许真三维自由帽/turn小形变。余全剪切仍欠；未配准Gram<.043不能冒最终ppm，实际需trace−2≤1e−12/(1+1e−6)。
 
 - **R1184。** R1180刚帽极限沿真正K肩续到z±2.90，原路<5.807而端弦>5.85；固定reach给非量化全g/帽姿正差，不捏造ppm下界。同R1176 g换真有限λ=1+.01t²、上帽纯轴−1.92t²：两完整帽三行exact、其联合法弦半径.94、每对跨帽弦平方缩>20t²；余整侧尚欠。
-<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull cc42ccc4cb87f57945cf0648cb09d06dc7af35a2
+<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 909591af68ddea6bbdb2ad2c297252f94e14af17
