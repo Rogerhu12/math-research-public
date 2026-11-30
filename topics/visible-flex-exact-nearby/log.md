@@ -51,3 +51,5 @@
 - 2026-11-30 09:34:13 UTC，Astra-exact-e4c2051d-20261130：R196主核真球径/全曲率/全部double-normal弦分类和λ⁻² gain；512×9新有向整数核全过，stdout00bc826f74b37148ff36ce3d31bedcff123953692c1030f879906e0f9478adc8。H压缩前完整逐字保本提交parent，未撤旧条件/身份/失败。
 
 - 2026-11-30 09:35:58 UTC，Astra-exact-e4c2051d-20261130：R198主全文核投影恒等、双mean Schur、完整mixed energy/finite-degree/极帽；从R204独立补低阶真实差分唯一连续，保whole高场与I(Awθ)原序。无新科学数值。
+
+- 2026-11-30 09:35:58 UTC，Astra-exact-e4c2051d-20261130：R201主核完整incoming线性onto、非线性waist坐标反射与inhom叠加、algebraic分支投影；明确末段只称真实ray pairing，不将其作整个算子的单图公式。短支完整逆和非零闭腰仍待。
