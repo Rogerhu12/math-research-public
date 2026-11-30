@@ -348,3 +348,12 @@ da420944…科学/参数/workflow已全读。接官档15397822079真实10工作�
 [完整正文](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)给实际非圆腰的正向热演化，常量角锚保原材料；G=D²、F=0且径误差明确。对实际三Gram的有限Fourier方程同时恢复一个真实XYZ，保零模周期和腰二jet，最终非线性余项与原实际切框差全计。中央外肩以完整三迹Hermite同图回接；帽升/真倾心导数不隐藏。
 
 H20最终图366de0…直接接真实43两翼，各先实测一个全三Gram响应和一个修正热构形，再进行共同全XYZ/帽步及完整几何。终留535s；51×63/七相独网按场景hash标注。原800b、旧伙伴和分区真Gram都保持；没有因新中央公式关闭完整肩、全时reach或整像条件。H19沿独立47运行，分支不相加。
+
+### 2026-11-30 17:03 UTC｜R938：真实十节点后释放外缘，保短刚领和完整下盘接触
+
+[十节点实返](notes/2026-11-30-r938-ten-time-node-changes-and-the-remaining-upper-return-defect.md) run46464552299/job142009558089为138试/10节点更新/0整轨，119218444579ns；官档15398828808/57408B/SHA27a55f98…。两数组base82f219c2…/node7f569ffc…均保。独末η27.00437/κτ2.94735/球2.82683/宏比.33823656；完整硬末平片仅终态过，中点t=.25仍穿.00678227，t=.9625曲率21.09061。
+
+[真刚框](results/R938-two-rigid-open-parts-of-the-return-and-the-exact-strip-metric.md)给两开直区真等距与弯带完整误差恒等式，binary不同速度残项不省；[外缘必要与短领](results/R938-the-outer-lower-rim-forces-further-upper-motion-but-a-short-rigid-collar-clears-the-meridian-test.md)证明锁全外缘迫上点z<−.710，排该锁法配−.25；仅1/32短领过所述径的必要门。新源释放外缘/上盘，保两真数组，原10节点+9实中点变19节点，42新热点联合XYZ/姿态/协H、完整曲直及mark下盘所有序球；另18中点。新热点支撑严格止于k3之前，完整硬盘零六迹。四号[法向接片](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)只授理想构形，实际整肩/同g/全时reach仍开。
+
+
+最终图f13d4868b571635ab6ef4a03c00c0f67a9e890d3。新窗最右2.34<真实k3（已刊quarter界给k3>2.344），最左>.505，故新自由场与上盘姿态完整保硬片。曲段最近点化为u的一维问题，真实Bezier速度/法向速度给连续距离Lipschitz下比较；直片闭投影和三真实mark分别处理。浮点上下比较不称有向严格证书。真实旋转Jac的行序已按(n,jet,空间)核对。全初相g不改，受测半径.28仍用完整D0核门。

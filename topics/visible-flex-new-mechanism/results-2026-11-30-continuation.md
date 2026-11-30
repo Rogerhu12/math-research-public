@@ -471,3 +471,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ### R935：实际43与完整腰演化
 
 [H18实际一次两翼更新](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md)保留43，旧打印独网只属42。[完整腰演化与三Gram响应](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)给非圆正热曲线、常角锚、空间修正和全三迹回肩；有限同体步骤继续检验完整闭壳。
+
+### R938：实十节点、真刚框与短领
+
+[节点实返](notes/2026-11-30-r938-ten-time-node-changes-and-the-remaining-upper-return-defect.md)如实记录两数组、10节点更新/0整轨及新中点曲率21.09061。[刚框完整恒等式](results/R938-two-rigid-open-parts-of-the-return-and-the-exact-strip-metric.md)与[外缘运动必要条件、短领通过单径门](results/R938-the-outer-lower-rim-forces-further-upper-motion-but-a-short-rigid-collar-clears-the-meridian-test.md)直接入正文。实际后继保1/32领、释放外缘和上盘，继续整个固定g闭族。

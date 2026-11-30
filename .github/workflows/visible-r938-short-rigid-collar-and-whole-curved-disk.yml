@@ -1,0 +1,93 @@
+name: R938 free outer return with true generator frames and the whole marked disk
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-a-short-rigid-collar-with-the-curved-disk-and-a-free-outer-rim-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve-complete-sphere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-a-short-rigid-collar-with-the-curved-disk-and-a-free-outer-rim-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py
+            /topics/visible-flex-new-mechanism/scripts/r938_an_independent_upper_rigid_motion_inside_the_full_shoulder.py
+            /topics/visible-flex-new-mechanism/scripts/r938_registered_short_paths_between_both_physical_hard_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_time_pose_and_space_rows_on_the_same_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_shell_with_an_independent_upper_pose.py
+            /topics/visible-flex-new-mechanism/scripts/r938_material_connection_and_compact_spatial_patches_for_the_scale_four_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_frozen_nondiagonal_metric_frames_and_global_curved_time_fit.py
+            /topics/visible-flex-new-mechanism/scripts/r938_select_an_upper_pose_by_full_physical_port_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_whole_bending_sphere_after_a_measured_upper_pose_change.py
+            /topics/visible-flex-new-mechanism/scripts/r935_gauss_principal_pairs_and_joint_cartesian_jet_recovery.py
+            /topics/visible-flex-new-mechanism/scripts/r935_whole_core_sparse_cartesian_spline_differential.py
+            /topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py
+            /topics/visible-flex-new-mechanism/scripts/r932_common_closed_phase_flow_and_visible_stationary_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r912_displaced_circular_meridian_and_folded_sheet.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_time_flow_and_actual_metric_at_fixed_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r925_complete_marked_shell_and_both_ordered_phase_balls.py
+            /topics/visible-flex-new-mechanism/scripts/r926_stationary_nonaxisymmetric_cap_and_both_normal_partners.py
+            /topics/visible-flex-new-mechanism/scripts/r932_released_two_hard_ports_and_whole_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r912_two_whole_caps_and_one_free_connector_at_fixed_material.py
+            /topics/visible-flex-new-mechanism/scripts/r925_nonrigid_mixed_harmonic_waist_and_asymmetric_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r912_entire_displaced_and_folded_closed_shell_observations.py
+            /topics/visible-flex-new-mechanism/scripts/r912_original_three_component_material_on_the_whole_connector.py
+            /topics/visible-flex-new-mechanism/scripts/r885_whole_closed_shell_and_budget_rows.py
+            /topics/visible-flex-new-mechanism/scripts/r885_true_parallel_cap_world_and_polar_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r938_intrinsic_upper_material_phase_and_time_interpolation.py
+            /topics/visible-flex-new-mechanism/scripts/r938_both_hard_endpoint_frames_after_intrinsic_upper_rotation.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_lower_return_transported_by_the_disk_normal.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_planar_end_segment_and_both_orders_of_shoulder_contact.py
+            /topics/visible-flex-new-mechanism/scripts/r938_time_node_second_form_and_complete_planar_contact_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_measured_shoulder_with_the_complete_normal_return_and_loading_nodes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_generator_frames_and_two_short_rigid_sectors_at_the_lower_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_all_three_pieces_of_the_actual_bent_disk_against_each_return_label.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_pose_and_space_fit_with_the_curved_disk_and_both_ball_orders.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_time_nodes_with_a_free_outer_lower_rim.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the complete physical inputs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-a-short-rigid-collar-with-the-curved-disk-and-a-free-outer-rim-20261130.json')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='0004a8a08bfb6f8ce0436af8528d159efc022ca0da2a824cd2d168d3ead8b88e'
+          for n,h in json.loads(p.read_bytes())['source_sha256'].items():
+              assert hashlib.sha256(Path(n).read_bytes()).hexdigest()==h,n
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Read the actual complete scale-four state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15398828808/zip" > "$RUNNER_TEMP/r938-parent.zip"
+      - name: Move the upper hard cap and both complete shoulders at the frozen initial metric
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_time_nodes_with_a_free_outer_lower_rim.py' 'topics/visible-flex-new-mechanism/computations/request-r938-a-short-rigid-collar-with-the-curved-disk-and-a-free-outer-rim-20261130.json' "$RUNNER_TEMP/r938-parent.zip" actual-pose-shell
+      - name: Keep the attained full state and separate scientific times
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-short-true-frames-and-complete-disk-${{ github.run_id }}
+          path: actual-pose-shell/
+          if-no-files-found: warn
