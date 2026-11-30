@@ -21,7 +21,10 @@ export function attachSpan(t,target,prior,budget,report,save){
       step=(test-lambda)/2;
       if(step<2**(-15))return {last:lambda,error};
     }else{
-      states=sol.states;lambda=test;result=sol;step=Math.min(1-lambda,2*step);
+      states=sol.states;lambda=test;result=sol;
+      save({scope:"accepted temporary interface continuation",active,depth,lambda:test,states,
+        residual:sol.normalizedResidual,minA:sol.minA,minD:sol.minD,history:sol.history},`accepted-offset-${active}-${test}.json.gz`);
+      step=Math.min(1-lambda,2*step);
     }
   }
   return {last:1,solution:result};

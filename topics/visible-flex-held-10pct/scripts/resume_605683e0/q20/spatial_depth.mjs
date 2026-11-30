@@ -76,7 +76,7 @@ export function runSpatial(dn,zero,cfg,H,limit,out,budget,restartFile,restartHas
       if(sol)save('last-unaccepted.json.gz',{...event,H,states:sol.states,history:sol.history,normalizedResidual:sol.normalizedResidual});
       if(depth-active>1){increment=Math.max(1,Math.floor((depth-active)/2));continue;}
       if(!useOffset)break;
-      const result=t.tryAttach(target,field,budget,writeEvent,v=>save('last-offset-iteration.json.gz',{...v,H}));
+      const result=t.tryAttach(target,field,budget,writeEvent,(v,name)=>save(name??'last-offset-iteration.json.gz',{...v,H}));
       if(!result.solution){writeEvent({event:'incomplete_spatial_offset',depth,lambda:result.last,error:result.error});break;}
       sol=result.solution;
     }
