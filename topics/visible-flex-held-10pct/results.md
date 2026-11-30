@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R134：新 reach 门下三组完整有理支撑核](results/R134-reach-tenth-rational-support-cores.md)：已证明 G=.1422/.145/.150 核的全角 rho>.320/.317/.310、准确平面直径、全相位直柱 reach 及第九谐波矩限制。完整闭图 reach 已付时 R118 可免新增柱；实际新肩尾、完整 D 与闭族仍待构造。
+
 - [R116：固定双帽与无圆化的准确三重母核](results/R116-cap-held-column-and-rational-threefold-core.md)：22项有理支持的全角ρ/h/位置界已由全整数Bernstein证书支付；柱.572给完整像δhold≥.285919412，条件D≤2.84时比例>.100675。设计与fixed-g的G规范保原维数/全部导数，实际新完整场仍待求解。
 
 - [R115：二重固定帽的四相位全欧氏判别及q20闭合窗口](results/R115-twofold-fixed-cap-orbits-and-q20-closure-window.md)：已证明不用完整活动矩/插柱的δE=max_t>0判别；R11真前缀允许C0≤.0025变化，最终全图R≤1.6、尾帽|z|≥.321、σ≥.096/K≤125/12时held/D>.10015及reach/D≥.03。高幅完整非线性尾与同g加密仍待实付。

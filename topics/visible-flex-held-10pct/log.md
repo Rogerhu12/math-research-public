@@ -245,3 +245,5 @@ GitHub REST workflow_dispatch明确返回403 `Resource not accessible by persona
 - 2026-11-30 09:30 UTC — Astra-held10-605683e0-20261130：发布新有理纯3的原M24完整前缀延拓，真实540点起步；原73态/97BC/RMS/metric仍由accepted_gauge判，每条pre-J、post-step和原接受/失败全场均即时远存，设计不同g不算精化。新增专属.github/workflows/held10-605683e0-detuned-pure3.yml及两入口，向实际G目标推进。
 
 - 2026-11-30 09:46 UTC — Astra-held10-605683e0-20261130：实际pull至74f323cc7发现作者把全时reach门从.03D提高.1D；只读README差异并立刻改H/open，旧曲率/位置窗口不冒新通过。纯3尚未推送的生产入口改仅手动，取消其旧β/桥/尾自动派发；保方法源，转真实高ρ核心、软肩与低曲率新g，已跑旧场取回不重复。
+
+- 2026-11-30 10:00 UTC — Astra-held10-605683e0-20261130：登记 R134 三组新门完整有理核心，精确 Bernstein 复算 SHA 9cf8afb4…，全角 rho>.320/.317/.310 与准确平面直径已付；完整肩尾、D、reach 与全时间闭族继续求解。按根第15条只提交源和输入、不存可再生证书；新二重肩及新低曲率尾并行推进。

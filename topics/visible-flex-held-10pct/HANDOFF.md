@@ -4,8 +4,8 @@
 
 ## 同步、授权与完成门
 
-- 公开规则已读提交：`2bf68f2fe579e8f1143a1f666c678dcb2e990557`（2026-11-30 09:46 UTC实际pull）；根README未变，题README仅reach门及对应中间进展行改为.1D。根/题blob：`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18` / `79a7ff04ae92757da510032e0ad48881c385a5db`。
-- 私库最新已完成pull：`b2205a51b0e6f3194acbd4dbf8f50a8fca3097aa`（09:13 UTC，README无差异）；QUEUE状态仍“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。原认领`cdfcbc018a079404d1acba128ae25e9aedbbeaab`。09:37的新pull尚在等待返回，不冒已完成。
+- 公开规则已读提交：`a3c14ad003e4d8738f666ede768184d9ac556b5e`（2026-11-30 10:02 UTC实际pull）；根README未变，题README仅reach门及对应中间进展行改为.1D。根/题blob：`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18` / `79a7ff04ae92757da510032e0ad48881c385a5db`。
+- 私库最新已完成pull：`b2205a51b0e6f3194acbd4dbf8f50a8fca3097aa`（09:13 UTC，README无差异）；QUEUE状态仍“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。原认领`cdfcbc018a079404d1acba128ae25e9aedbbeaab`。09:37 pull 因 index-pack 失败未完成；10:00 起修复浅克隆边界并继续实际 pull，不冒已完成。
 - 每次pull检查公根/题README差异并记录SHA，双仓至少每小时实际pull。结论立即终端commit/push；非快进立即pull --rebase再推至成功，不force。令牌只命令行；不写根LOG；MD<100KB/H<10KB；可再生数据不进Git/Release，原大场存Actions，脚本/参数/SHA入库。
 - 同一连通闭C² M、固定g、全t连续C²嵌入；固定H有内点且diam H≥.2D；整像不对齐δhold≥.1D、全E(3)含反射δE>0；**全时reach≥.1D**；全域全时metric≤1e−6，并固定g/参数/t域作径向、频率、时间精化至机器或求解地板；多t源生成网格各<5MB，说明严格存在差距。达标后继续提高比例。
 - [09:16旧H完整恢复点](https://github.com/Rogerhu12/math-research-public/blob/1b368eb7468afad901aacc87967e059c1aa32c23/topics/visible-flex-held-10pct/HANDOFF.md)保此前全部原场/SHA、R126–133数值和来源；[初接完整H](https://github.com/Rogerhu12/math-research-public/blob/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-held-10pct/HANDOFF.md)保前会话其余资料。已登记结论不重做。
@@ -15,7 +15,7 @@
 
 1. 全场重新付曲率与非局部法管分离，不能只把旧reach数乘常数。实际D下界与法曲率若满足D_low |k_n|>10，保留该嵌入片的闭面即不达门；同固定g若D_low²|K_g|>100，可排该直径范围内的任何等距嵌入。曲率上界不足以作不可能性依据。
 2. 几何代理已在R11/R130未改核心找到真实法曲率>6.6207、两点距>2.52637的有理见证，给保留该核reach/D<.0598；严格小证书正在归档。因此只换原尾或加柱不够。新软肩/较小实际曲率的前缀必须实际重求，R128的C0 .037窗口不能继承reach。
-3. G代理改选全48真实核心：原R119-B半径下界.1047不够新门；新G≈.1422有理候选正付连续ρ>.32及同一全图D预算。纯3旧β≈6.5、桥曲率4和原tail均是历史输入，生产入口暂只手动，不自动沿旧目标跑。原G尾K≈15.937的点仅作相应输入的筛选，不混原q20 g。
+3. [R134](results/R134-reach-tenth-rational-support-cores.md)已证全48真实核G=.1422/.145/.150的连续ρ>.320/.317/.310与准确平面直径；闭图D*=2.84/2.90/3.00仍是待付预算。纯3旧β≈6.5、桥曲率4和原tail均是历史输入，生产入口暂只手动，不自动沿旧目标跑。原G尾K≈15.937的点仅作相应输入的筛选，不混原q20 g。
 4. q20代理严证原q20 g的实际高斯曲率单点与R127直径窗口；几何代理另证旧.003-cuff g的K>18.616及原R11外核。三种输入分开。新低曲率背景、G核心、实际肩/尾必须最终合成同一g/闭族。
 
 ## 已有严格工具（均不代替新闭族）
