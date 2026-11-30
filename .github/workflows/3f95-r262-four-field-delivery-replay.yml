@@ -9,7 +9,7 @@ permissions:
   contents: read
 concurrency:
   group: 3f95-r262-four-field-delivery-replay
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   physical_recovery:
     if: github.repository == 'Rogerhu12/math-research-public'
@@ -24,7 +24,7 @@ jobs:
       - name: Read the fixed replay driver
         uses: actions/checkout@v4
         with:
-          ref: c03916a56baa779de9f1c87df9fccfb6e27749b0
+          ref: 74b5626a9c0cf9984bac6015eba79a3d0fabed7d
           fetch-depth: 1
           sparse-checkout-cone-mode: false
           sparse-checkout: /topics/visible-flexible-closed-surface/scripts/3f95_r262_delivery_replay_ci.py
@@ -41,5 +41,5 @@ jobs:
         run: |
           set -euo pipefail
           file=topics/visible-flexible-closed-surface/scripts/3f95_r262_delivery_replay_ci.py
-          echo '2ff0a118e4c0617baee900e0e6a075f2b4813f75751a3130b173a48d9dad2a3e  '"$file" | sha256sum --check
+          echo '5304a7f50784fe1c73de4ff6044dd6107fd91a28409bb87aa0bc523fa4ec1576  '"$file" | sha256sum --check
           python -u "$file"
