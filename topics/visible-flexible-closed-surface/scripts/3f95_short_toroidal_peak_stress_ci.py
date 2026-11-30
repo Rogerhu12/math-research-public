@@ -36,6 +36,7 @@ def main():
     ap.add_argument("--allow-new-ancestry",action="store_true")
     o=ap.parse_args()
     if not 1<=o.levels<=8:ap.error("Request one to eight real successive positions")
+    if o.common_inward and not o.full_matched_grids:ap.error("Common inward progress requires all seven physical grids")
     if o.coupled_strain and not o.full_matched_grids:ap.error("Coupled strain columns are available on the full matched grids")
     chart=read(o.chart_work/"complete-chart-continuation.json");base=o.chart_work/"archive"
     start=o.from_stress/"complete-stress-continuation.json";prev=read(start)
@@ -91,7 +92,8 @@ def main():
             break
         run("chart_clock_continue","six",prior,"chain",*args,"--out",audit,
             "--position",mix/"accepted.npz","--searched",mix/"result.json",
-            *(["--signed-energy-audit",mix/"marked-factors.json"] if o.marked_energies else []))
+            *(["--signed-energy-audit",mix/"marked-factors.json"] if o.marked_energies else []),
+            *(["--with-final-staggered"] if o.common_inward else []))
         r=read(audit/"result.json");pos=audit/"selected.npz"
         if r["target"]!=target or r["parent"]!=fields[-1] or r["field"]!=sha(pos):
             raise ValueError("Final selected physical position changed")
@@ -104,6 +106,11 @@ def main():
         row=dict(level=num,parent=r["parent"],field=r["field"],coefficient=r["coefficient"],target=target,
                  factor=r["factor"],peaks=[z["gram"] for z in r["after"]],sampled_K=max(z["K"] for z in r["after"]),
                  sampled_W=min(z["W"] for z in r["after"]),integrals=v["selected"],receipt=sha(audit/"result.json"))
+        if o.common_inward:
+            final=r["final_staggered"]
+            if not final["passed"] or final["checked_position_coefficient"]!=r["coefficient"] or len(r["after"])!=6:
+                raise ArithmeticError("The final seventh actual grid did not select this coefficient")
+            row["seventh_grid"]=final["selected"]
         if o.marked_energies:
             marked=r["final_marked_energies"]
             if not marked["passed"] or marked["checked_position_coefficient"]!=r["coefficient"]:
