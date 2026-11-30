@@ -1,0 +1,1759 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "registrationCommit": "3c68cc829a24200766a066c4b946e38d0cea4d0d",
+  "actionsRunId": "46357576175",
+  "actionsJobId": "141645150591",
+  "actionsRunAttempt": 1,
+  "execution": {
+    "invocation": "ISP-8542-20261130-u-c-zero-C22-whole-eight-fields-3950-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "3c68cc829a24200766a066c4b946e38d0cea4d0d",
+    "sourceSha256": "fc6af665825109e5a297c9d2062cce7b7ff9bc9e98ce6d6e20d9060d1e0a0ede",
+    "sourceBytes": 64680,
+    "inputSha256": "18d4a68546bbc6f42db32a00be4e100fcc1bb1b984d739703347f25a98a15378",
+    "inputBytes": 14424,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-30T05:08:32.881858+00:00",
+    "endUTC": "2026-11-30T05:08:36.505387+00:00",
+    "elapsedSeconds": 3.6233670410000016,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 66292,
+    "stdoutBytes": 28571,
+    "stdoutSha256": "ab73053f90ea4f5fb8480cd61fec63aef44a81b4a11a47261952e798a65d695b",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "actualPulls": [
+    {
+      "actual_pull": {
+        "session": "Astra-ISP-8542378f-20261127",
+        "kind": "actual-actions-publication-git-pull-rebase",
+        "before": "484f13d238fa05528c903e7d7439beb1a718ab7e",
+        "after": "484f13d238fa05528c903e7d7439beb1a718ab7e",
+        "afterLocalHead": "484f13d238fa05528c903e7d7439beb1a718ab7e",
+        "utc": "2026-11-30T05:08:21.303776+00:00",
+        "rules": {
+          "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+          "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+        },
+        "rulesUnchanged": true,
+        "partialCloneFilter": "blob:none",
+        "actionsRunId": "46357576175",
+        "actionsRunAttempt": "1",
+        "publisherPin": "7c9d217e3e60291fd2b7826e3c02e0759cdbe540"
+      }
+    },
+    {
+      "kind": "actual-actions-git-pull-rebase-rules-read",
+      "after": "3c68cc829a24200766a066c4b946e38d0cea4d0d",
+      "utc": "2026-11-30T05:08:32.657379+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true
+    }
+  ],
+  "publicationReceipt": {
+    "status": "pushed",
+    "commit": "3c68cc829a24200766a066c4b946e38d0cea4d0d",
+    "utc": "2026-11-30T05:08:24.123423+00:00",
+    "attempts": 1,
+    "number": 3950,
+    "lastRulesReadCommit": "484f13d238fa05528c903e7d7439beb1a718ab7e",
+    "files": 13,
+    "Hbytes": 9665,
+    "Obytes": 30203
+  },
+  "outputReceipts": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1091,
+      "sha256": "9e0e0172b2117c13e368d8df2fe6117941f95232d3b055e7daf24abef2d9de6a"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 28571,
+      "sha256": "ab73053f90ea4f5fb8480cd61fec63aef44a81b4a11a47261952e798a65d695b"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "stages": [
+    {
+      "addressSpaceBytes": 1073741824,
+      "coefficientOutput": false,
+      "dependency": "python-flint",
+      "face": "U_ZERO_AND_C_ZERO",
+      "fixedAlgebraDimension": 8,
+      "fixedColumnCount": 96,
+      "fixedSourceCount": 12,
+      "innerSeconds": 120,
+      "mathematicalInputsImported": false,
+      "newTargetInvocation": 1,
+      "oldFrozenTargetsReplayed": false,
+      "outerSeconds": 135,
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "python": "3.12.14",
+      "seconds": 0.008146168000003229,
+      "stage": "START",
+      "target": "WHOLE_C22_FIELDS_AND_ORIGINAL_MULTIPLICITIES"
+    },
+    {
+      "allSameMNodesFormed": true,
+      "commonMRelation": "M+Nv=0, M=4*m^3",
+      "flintVersion": "0.9.0",
+      "fullFourthPoint": true,
+      "originalSupport": {
+        "degrees": [
+          3,
+          2,
+          0
+        ],
+        "sha256": "7d09750ceb5c599d72ac7cf8df1721527802d4a554c61c57d7ee11ef4dd10b96",
+        "terms": 4,
+        "totalDegree": 3
+      },
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "projectionStarted": false,
+      "seconds": 0.15846797100000032,
+      "sources": [
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 0,
+          "name": "Nw_original_zero_node",
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 1,
+          "name": "ED_original_fourth_mean",
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 2,
+          "name": "PD_original_D_cubic",
+          "numerator": {
+            "degrees": [
+              4,
+              4,
+              0
+            ],
+            "sha256": "2ef1df711625961a702798ca177eb9eff1c379c7ab8a2f2e9668e90a996656b2",
+            "terms": 11,
+            "totalDegree": 4
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 3,
+          "name": "ND_original_D_quadratic",
+          "numerator": {
+            "degrees": [
+              4,
+              4,
+              0
+            ],
+            "sha256": "fced6ff3a6831de616aefc1b988a1b4f9c6ddeabc09bc74b4bbaa5348901eb7a",
+            "terms": 11,
+            "totalDegree": 4
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 4,
+          "name": "E0_original_internal_mean",
+          "numerator": {
+            "degrees": [
+              4,
+              4,
+              2
+            ],
+            "sha256": "3ca2e7ca507370f5f38d9cc2438b644901fd07b3bad92a74f14f04448173dc31",
+            "terms": 21,
+            "totalDegree": 4
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 5,
+          "name": "Ev_original_internal_mean",
+          "numerator": {
+            "degrees": [
+              4,
+              4,
+              2
+            ],
+            "sha256": "d0ff418e50cddd83c6c680a7d45fb3d288ee87ebca72db546ddcffb2ef5e0150",
+            "terms": 22,
+            "totalDegree": 4
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 6,
+          "name": "Ew_original_internal_mean",
+          "numerator": {
+            "degrees": [
+              4,
+              4,
+              2
+            ],
+            "sha256": "126b08f21025d0e322330ea267dc00f6e80b1ef13e4e6534325bdd8f125b658b",
+            "terms": 22,
+            "totalDegree": 4
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 7,
+          "name": "N0_same_m",
+          "numerator": {
+            "degrees": [
+              7,
+              6,
+              3
+            ],
+            "sha256": "d2231e955eaa1d87b227df82d5ae6302f5d39228b1d1f57132934a5abad4bd1f",
+            "terms": 87,
+            "totalDegree": 7
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              2,
+              0
+            ],
+            "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+            "terms": 4,
+            "totalDegree": 2
+          },
+          "index": 8,
+          "name": "Nv_minus_Ne_same_m",
+          "numerator": {
+            "degrees": [
+              9,
+              8,
+              3
+            ],
+            "sha256": "056e4db386dbe45d4ac8f44ac732ca0cb355dc5ec804b8bf4dc1f4f978850c08",
+            "terms": 145,
+            "totalDegree": 9
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 9,
+          "name": "P0_minus_2zNv_same_m",
+          "numerator": {
+            "degrees": [
+              9,
+              8,
+              3
+            ],
+            "sha256": "9342366c6e39101a0d7efbed321a1ec4b0008abfc501964c7564416e8631564c",
+            "terms": 153,
+            "totalDegree": 9
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 10,
+          "name": "Pv_minus_2(1-2zn)Nv_same_m",
+          "numerator": {
+            "degrees": [
+              9,
+              8,
+              3
+            ],
+            "sha256": "e860db555a0e0fc6f5b19750499e4b345d4b2ec1cb86ae5cde85fc215843cc82",
+            "terms": 152,
+            "totalDegree": 9
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              2,
+              0
+            ],
+            "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+            "terms": 4,
+            "totalDegree": 2
+          },
+          "index": 11,
+          "name": "Pe_minus_2Nv_same_m",
+          "numerator": {
+            "degrees": [
+              10,
+              10,
+              3
+            ],
+            "sha256": "3796efc74220dc493dc0052eeca0ec03c0429c0efdcbac1e110338b400bdd8e9",
+            "terms": 179,
+            "totalDegree": 10
+          }
+        }
+      ],
+      "stage": "ALL_TWELVE_ACTUAL_ORIGINAL_SOURCES_FORMED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 0,
+        "exactPhysicalPolynomialProducts": 24713,
+        "moduleColumnReturns": 0,
+        "monicDivisionReturns": 0,
+        "ordinaryOriginalReturns": 0,
+        "originalColumnReturns": 0,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 20,
+        "targetProductReturns": 0
+      }
+    },
+    {
+      "actualPhysicalUnits": [
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "name": "Q: actual already-paid D invariant on the entire u=0 graph",
+          "numerator": {
+            "degrees": [
+              2,
+              2,
+              0
+            ],
+            "sha256": "9003de7bdc7359c3d2b51731261a123d6ec963a021c2835f86b067a8738c4e77",
+            "terms": 4,
+            "totalDegree": 2
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              2,
+              0
+            ],
+            "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+            "terms": 4,
+            "totalDegree": 2
+          },
+          "name": "Nv=-4*m^3: actual same-m H nodes, m unit",
+          "numerator": {
+            "degrees": [
+              9,
+              8,
+              3
+            ],
+            "sha256": "b4899f6685d5b564c7b07d3219185c8a8fa898494a2a08d7f0b91265b08aaf08",
+            "terms": 142,
+            "totalDegree": 9
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              2,
+              0
+            ],
+            "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+            "terms": 4,
+            "totalDegree": 2
+          },
+          "name": "det(A)=2*a1*a2*a3*G12*G13*G23: actual K4 edges",
+          "numerator": {
+            "degrees": [
+              4,
+              6,
+              3
+            ],
+            "sha256": "43d1b954afc1fd5d60ae1a200677b7d038a538cf1a2d3bda0fe921951efd065b",
+            "terms": 54,
+            "totalDegree": 6
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "name": "det(M_T)=T(v1)*T(v2)*T(v3): actual D edges",
+          "numerator": {
+            "degrees": [
+              5,
+              5,
+              0
+            ],
+            "sha256": "8e7a7a19fe175a2701cb8800e9c8bad05c3d12d8bf955f85d8b0037563cb1243",
+            "terms": 17,
+            "totalDegree": 5
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "name": "disc(v cubic)=product (vi-vj)^2: original distinct neighbors",
+          "numerator": {
+            "degrees": [
+              6,
+              6,
+              0
+            ],
+            "sha256": "f9496cd19231e7efc7926bd45084f0fba77359b92d10e9e6392c9f5aa1899de7",
+            "terms": 24,
+            "totalDegree": 6
+          }
+        }
+      ],
+      "allBetaFibresKeptInWholeMonicAlgebra": true,
+      "allTwelveOriginalSourcesAlreadyFormed": true,
+      "bQuadratic": {
+        "denominator": {
+          "degrees": [
+            0,
+            0,
+            0
+          ],
+          "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+          "terms": 1,
+          "totalDegree": 0
+        },
+        "numerator": {
+          "degrees": [
+            2,
+            2,
+            2
+          ],
+          "sha256": "44c71cab0a1fd02c2074a9f43c273fb9c39766759699f9c183c6668e102ef5d5",
+          "terms": 8,
+          "totalDegree": 2
+        }
+      },
+      "literalSupportFactorCount": 7,
+      "meanOriginalTags": [
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 0,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 1,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 2,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 3,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 4,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 5,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              2,
+              2,
+              0
+            ],
+            "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+            "terms": 4,
+            "totalDegree": 2
+          },
+          "index": 6,
+          "numerator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "180873cadcb4b904d3c571c4c2e8217f3fa143743ea1d78fa86fce5f616c015c",
+            "terms": 1,
+            "totalDegree": 0
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 7,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 8,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 9,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 10,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 11,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        }
+      ],
+      "noConjugateNormDenominator": true,
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "quartic": {
+        "denominator": {
+          "degrees": [
+            0,
+            0,
+            0
+          ],
+          "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+          "terms": 1,
+          "totalDegree": 0
+        },
+        "numerator": {
+          "degrees": [
+            4,
+            4,
+            0
+          ],
+          "sha256": "2360719fed30bfea45dcabc3fa505199e4552f47d63f82d0e599d7f9ca7dba52",
+          "terms": 11,
+          "totalDegree": 4
+        }
+      },
+      "quarticOriginalTags": [
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 0,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 1,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 2,
+          "numerator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "b8711068a90d5df7f319a777c4d7d07b3e43f3f3fa60169b54c555a0d90dbe62",
+            "terms": 1,
+            "totalDegree": 0
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 3,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 4,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 5,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 6,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 7,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 8,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 9,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 10,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        },
+        {
+          "denominator": {
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "sha256": "09fd7f6e6c63e50501a1908da4fbe0997357fdc3fd593638e578e4d221140236",
+            "terms": 1,
+            "totalDegree": 0
+          },
+          "index": 11,
+          "numerator": {
+            "degrees": [
+              -1,
+              -1,
+              -1
+            ],
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "terms": 0,
+            "totalDegree": -1
+          }
+        }
+      ],
+      "seconds": 0.16526700300000385,
+      "stage": "TRUE_MONIC_BRIDGES_AND_ACTUAL_PHYSICAL_SUPPORT_FORMED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 0,
+        "exactPhysicalPolynomialProducts": 25953,
+        "moduleColumnReturns": 0,
+        "monicDivisionReturns": 0,
+        "ordinaryOriginalReturns": 0,
+        "originalColumnReturns": 0,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 39,
+        "targetProductReturns": 0
+      },
+      "targetPowerFixedBeforeExecution": 8,
+      "zeroActualPaidUnitNames": []
+    },
+    {
+      "allColumnIdentitiesActuallyExpandedAndMultipliedBack": true,
+      "allColumnProfilesSha256": "ae1086ad57600fda9c542d626a49bd10e08ce858b67d50adfd26aa72e123c1d7",
+      "allZeroMultipliersRetained": true,
+      "basisOrder": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "columnCount": 96,
+      "eachOriginalTagCount": 12,
+      "noConjugateNormInverse": true,
+      "noTargetSolveStarted": true,
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "seconds": 0.583363281000004,
+      "sourceOrder": [
+        "Nw_original_zero_node",
+        "ED_original_fourth_mean",
+        "PD_original_D_cubic",
+        "ND_original_D_quadratic",
+        "E0_original_internal_mean",
+        "Ev_original_internal_mean",
+        "Ew_original_internal_mean",
+        "N0_same_m",
+        "Nv_minus_Ne_same_m",
+        "P0_minus_2zNv_same_m",
+        "Pv_minus_2(1-2zn)Nv_same_m",
+        "Pe_minus_2Nv_same_m"
+      ],
+      "stage": "ALL_NINETY_SIX_COLUMNS_ORDINARY_RETURNED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 119460,
+        "exactPhysicalPolynomialProducts": 28305,
+        "moduleColumnReturns": 0,
+        "monicDivisionReturns": 96,
+        "ordinaryOriginalReturns": 0,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 0
+      }
+    },
+    {
+      "allNinetySixColumnsAlreadyReturned": true,
+      "fixedPower": 8,
+      "normalForm": {
+        "alphaDegree": 3,
+        "bDegree": 1,
+        "maxDenominatorBetaDegree": 0,
+        "maxNumeratorBetaDegree": 248,
+        "nonzeroCoordinates": 8,
+        "sha256": "3dbad306c729197b34f0d0345a1b0974cb0250f8fb935fb117a26c295f9d9c75"
+      },
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "seconds": 0.7959882660000019,
+      "stage": "FIXED_SUPPORT_EIGHT_WHOLE_ALGEBRA_TARGET_FORMED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 133125,
+        "exactPhysicalPolynomialProducts": 28399,
+        "moduleColumnReturns": 0,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 0,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "supportFactorCount": 7,
+      "supportNode": 55,
+      "targetNode": 82,
+      "targetQuotientsHaveOnlyActualPaidDenominators": true,
+      "targetRepresentationBaseReturns": 10
+    },
+    {
+      "actualPureBetaClearing": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "allUnknownPureBetaFactorsRetained": true,
+      "exactClearedEightRowIdentityReturned": true,
+      "fixedTargetPower": 8,
+      "nonzeroColumnMultipliers": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "originalColumnCount": 96,
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "rank": 8,
+      "seconds": 1.7341186089999994,
+      "sourceCount": 12,
+      "stage": "FIXED_TARGET_SOLVED_WITH_ACTUAL_PURE_BETA_DENOMINATORS",
+      "statistics": {
+        "exactBetaPolynomialProducts": 211259,
+        "exactPhysicalPolynomialProducts": 28399,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 0,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      }
+    },
+    {
+      "actualClearing": {
+        "degrees": [
+          2,
+          2,
+          0
+        ],
+        "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+        "terms": 4,
+        "totalDegree": 2
+      },
+      "actualPureBetaClearing": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "allBaseDivisionsAndNinetySixOriginalReturnsExpanded": true,
+      "allZeroTagsRetained": true,
+      "certificateSha256": "c11e401b5d646201cbe152533a7a0acdad180fa174e9d115cd9a8cacfb3363c4",
+      "dagNodeCount": 204,
+      "necessaryPureBeta": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "noConjugateNormInverted": true,
+      "paidRemovedBeta": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      },
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "proofRuleCount": 13,
+      "seconds": 1.8794046989999984,
+      "sourceCount": 12,
+      "stage": "ORDINARY_TWELVE_SOURCE_FINITE_DAG_RETURNED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 211260,
+        "exactPhysicalPolynomialProducts": 28451,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "target": "ACTUAL_CLEAR * SOLVE_DEN * S^8",
+      "targetAndGlobalTagsRepresentedByFiniteOrdinaryDag": true,
+      "targetPolynomialExpanded": false
+    },
+    {
+      "columnCount": 96,
+      "fixedTargetPower": 8,
+      "knownInputStatus": "NECESSARY_PURE_BETA_COVER_ON_ENTIRE_U_C_ZERO_FACE",
+      "necessaryPureBeta": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "notANewMathematicalConclusion": true,
+      "ordinaryCertificateSha256": "c11e401b5d646201cbe152533a7a0acdad180fa174e9d115cd9a8cacfb3363c4",
+      "phase": "KNOWN_C22_NECESSARY_INPUT_GENERATION",
+      "seconds": 1.879538410000002,
+      "sourceCount": 12,
+      "stage": "KNOWN_C22_NECESSARY_INPUT_COMPLETE",
+      "statistics": {
+        "exactBetaPolynomialProducts": 211260,
+        "exactPhysicalPolynomialProducts": 28451,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      }
+    },
+    {
+      "fixedSupportPower": 8,
+      "knownC22": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "oldFrozenTargetOrExecutionEntryCalled": false,
+      "oldOrdinaryK": {
+        "degrees": [
+          2,
+          2,
+          0
+        ],
+        "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+        "terms": 4,
+        "totalDegree": 2
+      },
+      "originalColumnCount": 96,
+      "originalOrdinaryInputReusedWithinSameBudget": true,
+      "originalSourceCount": 12,
+      "phase": "NEW_WHOLE_C22_CONSTANT_FIELDS",
+      "seconds": 1.8797003950000004,
+      "stage": "KNOWN_C22_ORDINARY_INPUT_MATCHED_NEW_TARGET_READY",
+      "statistics": {
+        "exactBetaPolynomialProducts": 211260,
+        "exactPhysicalPolynomialProducts": 28451,
+        "fieldBaseOrdinaryReturns": 0,
+        "fieldCoefficientReductions": 0,
+        "fieldColumnConstantReturns": 0,
+        "fieldCumulativeOrdinaryReturns": 0,
+        "fieldInverseReturns": 0,
+        "fieldModuleColumnReturns": 0,
+        "fieldThickOrdinaryReturns": 0,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "wholeAlgebraDimension": 8
+    },
+    {
+      "complexRootOrEmbeddingChosen": false,
+      "factorCount": 1,
+      "factors": [
+        {
+          "degree": 22,
+          "index": 0,
+          "multiplicity": 1,
+          "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+          "terms": 23
+        }
+      ],
+      "fullOriginalDegree": 22,
+      "fullProductMultipliedBack": true,
+      "originalC22": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "phase": "NEW_WHOLE_C22_CONSTANT_FIELDS",
+      "seconds": 1.8803226389999992,
+      "stage": "COMPLETE_C22_QQ_FACTORIZATION_RETURNED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 211260,
+        "exactPhysicalPolynomialProducts": 28451,
+        "fieldBaseOrdinaryReturns": 0,
+        "fieldCoefficientReductions": 0,
+        "fieldColumnConstantReturns": 0,
+        "fieldCumulativeOrdinaryReturns": 0,
+        "fieldInverseReturns": 0,
+        "fieldModuleColumnReturns": 0,
+        "fieldThickOrdinaryReturns": 0,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      }
+    },
+    {
+      "actualDenominatorCount": 12,
+      "actualInputProfilesSha256": "33ebf7bda1b757739c4112a16ff3573af7d5361fe07b1c4ee6ca1f37c4d48dfa",
+      "actualSupportFactorCount": 7,
+      "factor": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "fieldIndex": 0,
+      "noAlphaOrBPolynomialInverse": true,
+      "noConjugateNormInverse": true,
+      "originalMultiplicity": 1,
+      "phase": "NEW_WHOLE_C22_CONSTANT_FIELDS",
+      "seconds": 1.889515711999998,
+      "sourceCount": 12,
+      "stage": "WHOLE_CONSTANT_FIELD_ALL_TWELVE_ORIGINALS_AND_SUPPORT_FORMED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 211799,
+        "exactPhysicalPolynomialProducts": 28451,
+        "fieldBaseOrdinaryReturns": 0,
+        "fieldCoefficientReductions": 1121,
+        "fieldColumnConstantReturns": 0,
+        "fieldCumulativeOrdinaryReturns": 0,
+        "fieldInverseReturns": 1,
+        "fieldModuleColumnReturns": 0,
+        "fieldThickOrdinaryReturns": 0,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "wholeAlgebraDimension": 8
+    },
+    {
+      "allAlgebraicMultiplicitiesInAlphaAndBRetained": true,
+      "allOldTwelveSourceColumnIdentitiesRetained": true,
+      "columnProfilesSha256": "2eea20cd658865cd172c673f83f86fc40cdb2c35a7fd4214b1621cc7d3194a74",
+      "eachActualFactorCofactorMultipliedBack": true,
+      "fieldIndex": 0,
+      "originalColumnCount": 96,
+      "phase": "NEW_WHOLE_C22_CONSTANT_FIELDS",
+      "seconds": 1.9854388000000043,
+      "stage": "WHOLE_FIELD_ALL_NINETY_SIX_ORDINARY_BASE_CHANGES_RETURNED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 214817,
+        "exactPhysicalPolynomialProducts": 28451,
+        "fieldBaseOrdinaryReturns": 0,
+        "fieldCoefficientReductions": 3705,
+        "fieldColumnConstantReturns": 96,
+        "fieldCumulativeOrdinaryReturns": 0,
+        "fieldInverseReturns": 1,
+        "fieldModuleColumnReturns": 0,
+        "fieldThickOrdinaryReturns": 0,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "target": {
+        "alphaDegree": 3,
+        "bDegree": 1,
+        "maxConstantFieldDegree": 21,
+        "nonzeroCoordinates": 8,
+        "sha256": "fabc77d17b852d09355daa0af0ff427c062df3d32ef4010f518fd4f5ee065054"
+      },
+      "targetActualFactorCofactor": {
+        "alphaDegree": 3,
+        "bDegree": 1,
+        "maxDenominatorBetaDegree": 0,
+        "maxNumeratorBetaDegree": 226,
+        "nonzeroCoordinates": 8,
+        "sha256": "102775f1affeb74616bdef523713bec920119b210d2b8717c83d6a6ba3b30f36"
+      },
+      "targetPower": 8
+    },
+    {
+      "actualClearing": {
+        "degrees": [
+          2,
+          2,
+          0
+        ],
+        "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+        "terms": 4,
+        "totalDegree": 2
+      },
+      "actualFactorCofactor": {
+        "degrees": [
+          228,
+          5,
+          1
+        ],
+        "sha256": "339feed1351d1cf6c930106d8c0d06409f1b6bbadcc1abe73a0f145c5fd9ffa2",
+        "terms": 2700,
+        "totalDegree": 228
+      },
+      "allZeroOriginalMultipliersRetained": true,
+      "factor": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "fieldIndex": 0,
+      "fixedTargetPower": 8,
+      "nonzeroColumnCoefficients": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40
+      ],
+      "ordinaryTargetNode": 307,
+      "originalMultiplicity": 1,
+      "phase": "NEW_WHOLE_C22_CONSTANT_FIELDS",
+      "rank": 8,
+      "seconds": 3.384764175000001,
+      "sourceCount": 12,
+      "sourceTagCount": 12,
+      "stage": "WHOLE_FIELD_ORDINARY_TWELVE_SOURCE_AND_MODULUS_BASE_RETURNED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 215525,
+        "exactPhysicalPolynomialProducts": 28506,
+        "fieldBaseOrdinaryReturns": 1,
+        "fieldCoefficientReductions": 31492,
+        "fieldColumnConstantReturns": 96,
+        "fieldCumulativeOrdinaryReturns": 0,
+        "fieldInverseReturns": 9,
+        "fieldModuleColumnReturns": 96,
+        "fieldThickOrdinaryReturns": 0,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "target": "BASE_CLEAR * S^8"
+    },
+    {
+      "actualSupportExponentAccumulated": 8,
+      "baseClearing": {
+        "degrees": [
+          2,
+          2,
+          0
+        ],
+        "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+        "terms": 4,
+        "totalDegree": 2
+      },
+      "closedProduct": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "factor": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "fieldIndex": 0,
+      "multiplicity": 1,
+      "ordinaryDagNodeCount": 326,
+      "originalSourceCount": 12,
+      "phase": "NEW_WHOLE_C22_CONSTANT_FIELDS",
+      "rank": 8,
+      "seconds": 3.3853048639999983,
+      "stage": "WHOLE_FIELD_ORIGINAL_MULTIPLICITY_AND_ALL_CLOSED_GLUE_RETURNED",
+      "statistics": {
+        "exactBetaPolynomialProducts": 215525,
+        "exactPhysicalPolynomialProducts": 28506,
+        "fieldBaseOrdinaryReturns": 1,
+        "fieldCoefficientReductions": 31492,
+        "fieldColumnConstantReturns": 96,
+        "fieldCumulativeOrdinaryReturns": 1,
+        "fieldInverseReturns": 9,
+        "fieldModuleColumnReturns": 96,
+        "fieldThickOrdinaryReturns": 1,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "status": "ENTIRE_FIELD_AND_ORIGINAL_MULTIPLICITY_CLOSED"
+    },
+    {
+      "actualOriginalDenominatorsAndAllFactorCofactorsReturned": true,
+      "allOriginalFactorsAndMultiplicitiesProcessed": true,
+      "allZeroMultipliersRetained": true,
+      "broaderUzeroNotClaimed": true,
+      "closedFieldIndices": [
+        0
+      ],
+      "closedProduct": {
+        "degree": 22,
+        "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+        "terms": 23
+      },
+      "dagNodeCount": 354,
+      "factorCount": 1,
+      "finalActualSupportExponent": 16,
+      "fixedPerFieldSupportPower": 8,
+      "literalTarget": "Kold * factorConstant * Copen * Uacc * S^(8+8*sum closed multiplicities)",
+      "necessaryOpenProduct": {
+        "degree": 0,
+        "sha256": "85fae5e177f47513884bdb96a42e89b7013be92bdb10c77bc793c9e160798cbc",
+        "terms": 1
+      },
+      "noAlphaOrBPolynomialInverse": true,
+      "noAlternativeTargetOrSelectedFieldTail": true,
+      "noConjugateNormInverse": true,
+      "ordinaryCertificateSha256": "bb713356b8896304385c783c0950852e8fd2c6622e3e7161be33bc94784f2025",
+      "ordinaryTagCount": 12,
+      "originalColumnCount": 96,
+      "originalPaidK": {
+        "degrees": [
+          2,
+          2,
+          0
+        ],
+        "sha256": "cd378789225cf817db6ef440d7e46f23b134b9ef96d7ad6be180ef4baa34e362",
+        "terms": 4,
+        "totalDegree": 2
+      },
+      "paidAccumulatedUnitNode": 325,
+      "phase": "NEW_WHOLE_C22_CONSTANT_FIELDS",
+      "proofRuleCount": 17,
+      "seconds": 3.5642133050000027,
+      "sourceCount": 12,
+      "stage": "FINAL",
+      "statistics": {
+        "exactBetaPolynomialProducts": 215525,
+        "exactPhysicalPolynomialProducts": 28506,
+        "fieldBaseOrdinaryReturns": 1,
+        "fieldCoefficientReductions": 31492,
+        "fieldColumnConstantReturns": 96,
+        "fieldCumulativeOrdinaryReturns": 1,
+        "fieldInverseReturns": 9,
+        "fieldModuleColumnReturns": 96,
+        "fieldThickOrdinaryReturns": 1,
+        "moduleColumnReturns": 96,
+        "monicDivisionReturns": 113,
+        "ordinaryOriginalReturns": 1,
+        "originalColumnReturns": 96,
+        "paidDenominatorReturns": 2,
+        "paidPureBetaDivisions": 0,
+        "physicalDefinitionReturns": 135,
+        "targetProductReturns": 10
+      },
+      "status": "ENTIRE_U_C_ZERO_ORIGINAL_K4_FACE_ORDINARY_UNIT",
+      "unresolvedFieldIndices": [],
+      "wholeAlgebraDimension": 8,
+      "wholeCZeroFaceClosed": true
+    }
+  ],
+  "coefficientPayloadPersisted": false
+}

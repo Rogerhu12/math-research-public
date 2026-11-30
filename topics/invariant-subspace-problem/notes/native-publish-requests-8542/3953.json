@@ -1,0 +1,35 @@
+{
+  "number": 3953,
+  "message": "ISP 3953: exclude entire three neighbor c zero through complete C22 field and ordinary twelve source product",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-three-neighbor-c-zero-exclusion-3953-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-three-neighbor-c-zero-exclusion-3953-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；[3953整c0闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)run46357576175/job141645150591，3.623s/0，QQ22全4×2/96列/12实际den+phi，354DAG/S16，c仅u0全局unit；h0已闭。真H七值已刊；e2新5源/4+1九维与一般u0首一4环境续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；整Xi0/Y0与三邻h0已闭。[3953整个u=c=0原排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)唯一QQ22/m1完整域，原alpha4×b2/96列全厚度，12 NUM/DEN+真实phi余商回返；旧C22式和新S8式合Kold U S16普通unit，故c仅同一般u0内unit。一般u0仍开，真hunit首一4环境续；全非零差真H七值已刊仍开，e2两端新5源待首派。"
+    ]
+  ],
+  "indexEntry": "- **整面实际排除／三邻一般u0的整个c=3−2n=0原闭面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)及[实际元数据](notes/2026-11-30-u-c-zero-C22-whole-fields-first-actual-8542-metadata.json)：run46357576175/job141645150591/1，3.623367041s/0/RSS66292。完整唯一QQ22/m1，真首一alpha4×b2全部厚度，全96基变换和原12+DEN+phi回返；实际B度(228,5,1)/2700项。旧ΣOiNUM=Kold C22 S8和新ΣAiNUM+B C22=U S8合普通Kold U S16；354DAG/17规则/SHA bb713356，整c0闭，c单位仅同u0图，一般u0未闭。",
+  "logLines": [
+    "3953登记3950唯一实际run46357576175/job141645150591/1，05:08:32.881858—36.505387，3.623367041s/0/RSS66292，stdout28571B/SHAab73053f，stderr0，无重启。",
+    "全QQ因子唯一degree22/m1，完整alpha4×b2；1.985439全96基变换/phi差，rank8、解列32–38及40，3.384764实际12 NUM/DEN+模数基式，B度(228,5,1)/2700项。",
+    "3.385305原重数/全积回返，FINAL3.564213全部闭Copen1，354DAG/17rules/SHAbb713356；old×new给Kold U S16真unit，整c0闭，仅同u0的c付款。",
+    "纯结果1cef19ff全文及全部实际profiles root核读；执行前05:08:32.657379真pull读3c68cc82，两README无异。所有恢复误差/原m保，不外推一般u0或ISP。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md",
+      "blob": "1cef19ff7d8891fd8bb9c78266afd9bebe8907d2"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-c-zero-C22-whole-fields-first-actual-8542-metadata.json",
+      "blob": "09a82f0f36fb01071d301752a30018938a9d4c1c"
+    }
+  ]
+}
