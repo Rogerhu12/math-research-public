@@ -1,0 +1,264 @@
+{
+  "identity": "R935 circumference protected frozen R937 material with positive charts and full physical shape steps",
+  "output": "r935-circumference-material",
+  "seconds": 4760,
+  "cache_mb": 1400,
+  "direction_seeds": [
+    1953,
+    3768
+  ],
+  "fd_step": 0.0001,
+  "jacobian_tolerance": 0.00005,
+  "spatial_fractions": [
+    1,
+    0.45,
+    0.18,
+    0.06,
+    0.015
+  ],
+  "levels": [
+    {
+      "work": [
+        2,
+        11
+      ],
+      "ind": [
+        3,
+        15
+      ],
+      "holdout": [
+        4,
+        22
+      ],
+      "phases": 3,
+      "iterations": 3,
+      "goal": 0.000001,
+      "centers": 5,
+      "rings": 4,
+      "spatial_centers": 3,
+      "global_modes": [
+        1,
+        1
+      ],
+      "support_widths": [
+        [
+          0.13,
+          0.88
+        ],
+        [
+          0.05,
+          0.5
+        ]
+      ],
+      "map_fractions": [
+        1,
+        0.4
+      ],
+      "spatial_shortlist": 5,
+      "cut_seconds": 45,
+      "cut_iterations": 8,
+      "replay": 10,
+      "cuts_per_sign": 15,
+      "normal_centers": 1,
+      "contact_rows": 6,
+      "curvature_angles": 24,
+      "contact_seconds": 65
+    },
+    {
+      "work": [
+        3,
+        19
+      ],
+      "ind": [
+        4,
+        21
+      ],
+      "holdout": [
+        5,
+        26
+      ],
+      "phases": 4,
+      "iterations": 4,
+      "goal": 2.5e-7,
+      "centers": 9,
+      "rings": 6,
+      "spatial_centers": 5,
+      "global_modes": [
+        2,
+        2
+      ],
+      "support_widths": [
+        [
+          0.09,
+          0.64
+        ],
+        [
+          0.025,
+          0.42
+        ]
+      ],
+      "map_fractions": [
+        1,
+        0.55,
+        0.2
+      ],
+      "spatial_shortlist": 6,
+      "cut_seconds": 65,
+      "cut_iterations": 10,
+      "replay": 10,
+      "cuts_per_sign": 15,
+      "normal_centers": 1,
+      "contact_rows": 6,
+      "curvature_angles": 24,
+      "contact_seconds": 65
+    },
+    {
+      "work": [
+        5,
+        23
+      ],
+      "ind": [
+        6,
+        28
+      ],
+      "holdout": [
+        7,
+        33
+      ],
+      "phases": 5,
+      "iterations": 4,
+      "goal": 5e-8,
+      "centers": 10,
+      "rings": 6,
+      "spatial_centers": 6,
+      "global_modes": [
+        3,
+        3
+      ],
+      "support_widths": [
+        [
+          0.065,
+          0.54
+        ],
+        [
+          0.012,
+          0.28
+        ]
+      ],
+      "map_fractions": [
+        1,
+        0.45,
+        0.15
+      ],
+      "spatial_shortlist": 6,
+      "cut_seconds": 80,
+      "cut_iterations": 12,
+      "replay": 10,
+      "cuts_per_sign": 15,
+      "normal_centers": 1,
+      "contact_rows": 6,
+      "curvature_angles": 24,
+      "contact_seconds": 65
+    }
+  ],
+  "circumference_nodes": 96,
+  "minimum_radius": 0.2,
+  "base_rule": {
+    "degrees": [
+      1,
+      2,
+      2
+    ],
+    "harmonics": 3,
+    "angle_count": 23,
+    "radial_order": 2,
+    "edge_exponents": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "delta": 0.015625,
+    "edge_window": 0.0009765625,
+    "angle_offset": 0,
+    "target_angles": 27,
+    "winding": 0,
+    "physical_area_rule": [
+      4,
+      96,
+      0
+    ],
+    "calibration_window": 0.015625,
+    "strict_physical": {
+      "amplitude_width": "1/100000",
+      "difference_width": "1/100000000",
+      "reference_width": "1/4",
+      "derivative_width": "1/100",
+      "max_depth": 26
+    },
+    "area_windows": []
+  },
+  "previously_observed_material_points": [
+    [
+      0.999949869661119,
+      4.426789648240163
+    ],
+    [
+      0.999949869661119,
+      1.832595714594046
+    ],
+    [
+      0.999949869661119,
+      1.8188167994467221
+    ],
+    [
+      0.999949869661119,
+      4.470728007031628
+    ],
+    [
+      0.999949869661119,
+      1.8017957866176744
+    ],
+    [
+      0.0005948051865845377,
+      4.71238898038469
+    ],
+    [
+      0.999949869661119,
+      4.481389520561911
+    ],
+    [
+      0.0005948051865845377,
+      1.5707963267948966
+    ],
+    [
+      0.00011229560125983494,
+      1.8180513041607593
+    ],
+    [
+      0.0004777128962807295,
+      4.637589155299219
+    ],
+    [
+      0.00011229560125983494,
+      1.8535396656179781
+    ],
+    [
+      0.999949869661119,
+      1.8241505730521368
+    ]
+  ],
+  "previous_run": {
+    "parent_run_for_physical_locations": 46323929284,
+    "receiver_run": 46325000670,
+    "old_summary_sha256": "c4b5a3a3a4109eaeddb24d070fd106d21df53a52e909f1209d41f6c2d0fa5216",
+    "source_of_new_state": "independent explicit zero-coefficient R937 physical seed; old material is not reused"
+  }
+}
