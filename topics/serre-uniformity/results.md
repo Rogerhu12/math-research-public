@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原四维高度排斥及四个指定Kummer类择一**：[R1626](results/R1626-original-four-dimensional-height-exclusion-and-four-specified-Kummer-classes.md)同一原分母的四维Fejér格给：有界次数域上不可能有四个独立有界高度点。原X_A(6)→X_A(2)非尖étale，x(U),x(2U),x(3U)的七个固定分歧双盖经Faltings只留有限参数，故真实三个扭平方类独立。P_F及这三个指定伴随点的β至少一条非零且各属真CM Sel_p；β_F=β_U=0时新类在次数16域的另字符且p-strict，未放回原L。两点同时可除又排任何ℓ≡1 mod4且bℓ=0。未指定哪一β非零，全部其它支撑保留。
+
 - **原全局cusp参考与actual首p Hecke负多项式商**：[R1622](results/R1622-original-global-cusp-reference-and-first-p-Hecke-polynomial-quotient.md)完整整weight p+3 cusp格恰Cent(W̃_poly)，三CM z²和∞次数全付。原K⁰=G/R、Kact=GR使bare +ν与外−2ν合为−ν；真ΔG属于W_poly。ν由全部AS主部与实际Tate −q_p(a)唯一恢复。负regular商c(ΔG)由同尖含返回相位的a_(pN)/p整差读取，并代入R1560实际κ_pol；whole V/V_M、meromorphic主部及R1608全总行仍保，末非包含未付。
 
 - **同一非实邻元零纤维与有理除点的原始支撑**：[R1625](results/R1625-original-complex-neighbour-fibre-and-the-common-primitive-support.md)原非实邻元b₀=(p+ζ)/π的零纤维质量φ(u)ĥG不需单位标量1；真三标记付v_q(c)=e_q。若β_p=0，原除点落形式核的全部邻位质量≪p^(4/3)，余≫p²/loglogp质量皆偶深且该除点约化阶p。split与inert两CM比较均迫同q≫p³；再β_U=0时这些原始q在固定Q(A[p],p⁻¹U)中Fr_q²=1。无反向偶深质量界，不以密度代支撑。

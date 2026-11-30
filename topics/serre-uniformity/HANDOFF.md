@@ -4,17 +4,19 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：83c03b55e364846e3cdb48b65a49ef816e30546a**（2026-11-30 23:51:53 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本33f64a846d1c5846794d0b83b6a1924df0d7aa0f /23:10:36，run46534166365/job142255587159；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：10ffcd40f6bcc812420dfe84ac8eb24fc01e3e63**（2026-11-30 23:53:59 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本ddb7674d0bb617289815b5e86ab535cf925f483c /23:52:06，run46540352667/job142277094352；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
-执行环境：原生自20:32不可用，23:18复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108474224字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
+执行环境：原生自20:32不可用，23:50复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108760835字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-global-cusp-reference.md)、[完整open前态](open-archive-2026-11-30-before-global-cusp-reference.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-four-point-Kummer-detection.md)、[完整open前态](open-archive-2026-11-30-before-four-point-Kummer-detection.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1626](results/R1626-original-four-dimensional-height-exclusion-and-four-specified-Kummer-classes.md)同一原分母的四维Fejér格给：有界次数域上不可能有四个独立有界高度点。原X_A(6)→X_A(2)非尖étale，x(U),x(2U),x(3U)的七个固定分歧双盖经Faltings只留有限参数，故真实三个扭平方类独立。P_F及这三个指定伴随点的β至少一条非零且各属真CM Sel_p；β_F=β_U=0时新类在次数16域的另字符且p-strict，未放回原L。两点同时可除又排任何ℓ≡1 mod4且bℓ=0。未指定哪一β非零，全部其它支撑保留。
 
 [R1625](results/R1625-original-complex-neighbour-fibre-and-the-common-primitive-support.md)原非实邻元b₀=(p+ζ)/π的零纤维质量φ(u)ĥG不需单位标量1；真三标记付v_q(c)=e_q。若β_p=0，原除点落形式核的全部邻位质量≪p^(4/3)，余≫p²/loglogp质量皆偶深且该除点约化阶p。split与inert两CM比较均迫同q≫p³；再β_U=0时这些原始q在固定Q(A[p],p⁻¹U)中Fr_q²=1。无反向偶深质量界，不以密度代支撑。
 
@@ -24,23 +26,13 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 [R1619](results/R1619-original-Mobius-companion-point-and-the-fixed-generator-on-the-same-support.md)同一M作用原U给真实P_U∈F^(D_U)，D_U=D_F(x_U−x_A)，二下降γ+α；其负位split由同(ℓ mod4,bℓ)锁。s≥2时本位β_U零恰固定A上[p+1]U≡O modp²。β_p=β_U=0必s≥3且该Wieferich成立，并使Σ_(ℓ≡1(4)或bℓ=1)mℓlogℓ≪p^(1/3)。有bℓ=1时第三类属真实双二次扩域另一字符，不冒充原L上第三类。
 
-R1616–18原二进全GL₂、联合p塔交K、中央A[4]交H(i)与同L二层均付。原四差χ_V₀ I+ιγ，真实双扭后χ_−1 I+ιγ；self-cup自动消不提供Sel₄提升。三个固定反范数单位秩3，真non-split检测w_c^((ℓ+1)/p)=−1及β零时ℓ≫p log p保持，不能把标量单位模代原E[p]。详逐字前态和三篇原文。
-
-R1614/15原同Z双Möbius点、s1/2两字符张满p有限条件、s≥3 strict α、Fejér全质量/标签界均保前态，现R1620已给β零的实际N奇异类。R1613原CT(α,γ)=½与Sel₄像零只在指定两负mask成立，仍无相反提升；R1606完整二Selmer/整mark及R1592/98深位估值、全部互反零支不撤。四固定M_d不代全部E。
+R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/反范数单位及CT条件均见逐字前态与对应原文；R1613的指定Sel₄像零不代相反提升。四固定M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
 
 [R1621](results/R1621-original-full-H-inverse-cube-two-sided-Frobenius-and-one-parameter-tail.md)原M=[Hr]≤a的全P3等价R/D在k+2…a槽全零，实际d₂行排χ0。真三极给双侧Frob换位；M=XP(1+λB)/P₀−BJ_-U/2唯一、degU≤2N，两个补项全部原标记零。P3遂等价z_(a−1−i)=z_(a−1)g_i的k槽尾；指定母尾为单位且逆式(10)明确。原P2是同U的(11)，全H⁻³低段经整Y(12)化简单极；仍待原两尖偏置的指定失配。
 
-[R1612](results/R1612-original-infinity-readout-and-full-P2-bad-prime-shell.md)原仿射坏槽直接为V(r)=[tᴺ]L_r#W#/((1−t)P#²)，保全r₀且无SS求和/Frob；原母范数同由三∞留数、p²→p两分部给3n+2j=p的真实六维标记壳。原P2/全前缀⇔同一b(d₂)非零、全部幂基行及b(δ₂Π+C_Hd₂)=0；仍须证明指定失配。V(r)与母范数的比例不除零支，R1601的h_p不在该壳内。
-
-R1610高块坏槽为S(D)，真[Rᵖ]Φ_D=−cᴺS(D)/r；Θ²/负Cartier和Bézout全尺度给S(D(r))=−Iℓ_r(N_w)/P₀、S(D_*)=−IG(T_A,T_A)/(6m²)。Saalschütz所付I为单位，母范数未必非零；原η零支/P2/偏置保，不能混用R1601的−54。
-
-R1609原全低块一次U_p的核〈N_w〉、全负像和P3的N个真实p槽/外Frob相位保前态；R1610母自配比例和所有η零支均未反除。R1621处理同一完整输入，未替P2/偏置失配。
-
-R1607全SS半线性降权及Bernstein奇部给全部p>37、ℓ≤p−4唯一真线，完整母下降后可缩3g−2。R1604四CM线与整Eichler的+p²返回、N_w=T_A(1−B)及9ℒN_r=−χP全保。R1599/1601原级16全坏倍数、h_p=−54/h_3p=−27d₀、首k奇槽、m₂/m₁=27/32和χ/β1/β^p保前态，均不代原r₀/P2失配。
-
-R1593/96原P2全尾、真带权邻居及R1575–89两尖唯一输入/第32槽完整保前态；r₀、7019、β1和全部低forcing不删。R1565九素四行run46476907465/job142053401048已DONE不扩扫，p71须K″；母端/十二尖和全modp²升保留。
+R1607/09–12原good窗唯一线、低Up核N_w、完整坏槽/∞六维壳、母范数零支、P2全部幂基行及原偏置仍须同时满足；R1621未替这些指定失配。R1575–89两尖唯一输入/第32槽、r₀、7019及全低forcing均保逐字前态。R1565九素探针已DONE，不重跑扩扫。
 
 ### O4：实际两投影、全共链及整格
 
@@ -60,4 +52,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1沿R1621同U的完整P3一参数尾与P2短式，实用全H⁻³和原两尖求指定端差；R1612/1609及母范数零支不删。global沿R1611普通单射和R1622整cusp参考，继续原完整收缩/Hecke轨与PP对偶的有源比较；R1608总式及whole V_M/I的高Γ、actual偏置、全部CM/接口/inactive不删。O2沿R1620实际η及全Selmer对偶行求指定局部值，兼用R1619伴随点、R1618四差及R1613原CT/四提升；不以奇异类存在或稀疏界排空。所有原p进零保留。Actions真实pull23:10:36，已读回执及两README空差异。原本地恢复即合并；O0–O6全OPEN持续。
+O1沿R1621同U的完整P3一参数尾与P2短式，实用全H⁻³和原两尖求指定端差；R1612/1609及母范数零支不删。global沿R1611普通单射和R1622整cusp参考，继续原完整收缩/Hecke轨与PP对偶的有源比较；R1608总式及whole V_M/I的高Γ、actual偏置、全部CM/接口/inactive不删。O2沿R1620实际η及全Selmer对偶行求指定局部值，兼用R1619伴随点、R1618四差及R1613原CT/四提升；不以奇异类存在或稀疏界排空。所有原p进零保留。Actions真实pull23:52:06，已读回执及两README空差异。原本地恢复即合并；O0–O6全OPEN持续。
