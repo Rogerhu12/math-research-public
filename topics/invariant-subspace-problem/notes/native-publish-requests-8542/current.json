@@ -1,32 +1,32 @@
 {
-  "number": 4036,
-  "message": "ISP 4036: exclude the entire J-zero chi-zero face by true PB and EB",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-J0-chi0-exclusion-4036-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-entire-J0-chi0-exclusion-4036-8542.md",
+  "number": 4037,
+  "message": "ISP 4037: recover the true double activity from a cubic over four positions",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-true-cubic-four-position-4037-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-true-cubic-four-position-4037-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4032 Γ0仅C58，整字段源已根读未跑；4033 Γ非零/4034 J0恢复，4036整J0χ0闭；4035 HB两真Bjet/markedS，4028同y全27/六mean；旧尾冻。"
+      "- 外均值5：4032 Γ0仅C58，整字段源/输入已根读未跑；4033 Γ非零/4034 J0恢复，4036整J0χ0闭；4037 HB真三次唯一A/C恢复到四位置；4028同y全27；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029/4031/4032整Γ0仅C58普通必要覆盖，14记录全成且无失败尾；新整C58字段源码1639行已全文根静读、数学0次，完整input待读后唯一登记。4033 Γ非零x/γ/D及4034整个J0两参数/PB首一三次已成。现[4036整J0与χ0交面的真实PB/EB常数adj排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md)保U/S/t等奇坐标，仅w=0；完整q2/2自由二次商上真实PB三次与EB二次手工mod5全F25互素，固定十阶QQ常数矩阵伴随给普通非零常数，全部恢复差及共轭/厚度回填。故1∈(I,J0,χ)，χ仅在J0图付（等价J0在χ0图付），不付一般单头或称整个J0空。新整χ0不反Γ的原恢复纯稿继续；旧资源尾冻结，其它分拆与普通ISP开放。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；4004固定K/e2整HA、3980HBHC交面已闭。三邻u0分歧4008整f*0闭，4011η位置≤16/4012η付，4024D两头、4025四θ真值、4026全27二次D、4027θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ切向、4030真二jet/markedS、4035两真Bjet位置式与V=ζf5后，现[4037真实三次双活动恢复与四位置原模型](results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md)先用kRZ真误差修V再按(T−B)(T−Z)普通短除，c3=ζ已付。原A−C差付Δ=p²−3q，A*=(9r−pq)/(2Δ)、C*=−p−2A*带全部普通误差；D三差商及完整反向因式保非约化厚度，精确恢复真实A²C。MR/Sym5同时运固定K，原位置仅余R/B/S/Z；全部16P/11N、活动/Z mean、原weights/scales/germ逐差保，不把四必要式说成全临界或有限/空。当前HBx0整图和其它分拆/交层nil仍开放；3971等旧尾冻，普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **纯普通整面排除／J0 与 chi 同零由真实 PB/EB 十阶常数伴随关闭** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md)。保完整奇jet与自由二次，q2全域上手工mod5互素给固定10×10 QQ常数矩阵非零行列式，伴随及普通q2商回真实原源。仅1∈(I,J0,chi)，未称J0或一般图空，0数学执行。",
+  "indexEntry": "- **纯普通位置恢复／真三次唯一恢复双活动 A 与简单 C** — [R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md](results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md)。kRZ误差修正后完整短除，旧zeta及A−C来源付首一化/subdiscriminant；A*/C*全部差、判别式三差商与全厚度反向因式双向保原A²C。固定K随MR/Sym5运输，全部原条件回四位置，未称有限或空，0数学执行。",
   "logLines": [
-    "4036纯稿a554c15f70f1025d21072ab808dda7547ffdfb48/7217B/310拆行/SHA25668c5ad63a238d0b646014fcb6c1fec3553027eb3965e0f8807f7d3fa0eaf9d2d根全文核；0程序/导入/试跑。",
-    "根独立在x²=1−x/2内重算全部p/A/v/b/a/K/F/e/M，核K差−Δ/(2cpA)+(2px−A)χ/(2c)及真实PB/EB。χ0仅给w0，U/S/q/r/ell/t和N的完整T1项未删。",
-    "手工核F25中u逆、D²/D³、P余4D+2x、E(2x)=2及显示Bezout；保整个不可约q2二次域两共轭。固定E,DE,D²E,P,DP各乘1/x十列由互素及度界独立，QQ常数det非零，adj与完整q2商给ordinary常数。",
-    "全部原P0/J0/Δ/奇偶误差回填，得1∈(I,J0,χ)，只付J0图χ及χ0图J0；不迁一般单头、不改Γ0固定支持。整C58新全字段与整χ0原恢复继续，旧冻结尾不动。"
+    "4037纯稿ff2d4fc57858419e68e2ccc890ff1ad204869e8a/13949B/368拆行/SHA25614428380a13f095ddd8fbe4044fbc0cac950c7b6124873356e0281651f06ba89根全文核；0程序/导入/试跑。",
+    "根核Vhat的kRZ修正使B/Z字面同零、两个首一因子的完整普通短除、最高c3=ζ及度≤2原余式；Δ−(A−C)²和A*/C*两个误差逐项重推，全部旧位置差原支持随替换保。",
+    "判别式D的三有限差商逐项核；根用depressed cubic独立核完整反向factor两D误差与K3²−4Δ³=−27D，所有nil厚度保，A双点与C简单点不交换/选根。只给真实因子关联双向，不代全临界理想。",
+    "明确MR=[[r,1],[1,0]]/det−1与Sym5同时运输固定K，旧无穷点保。原16P/11N、活动/Z mean、真实A derivative、weights/scales全按有限差商运输；S/R不加mean，不付未知kRS/ell(R)/新头。四位置相容继续，未称有限或空。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md",
-      "blob": "a554c15f70f1025d21072ab808dda7547ffdfb48",
-      "sha256": "68c5ad63a238d0b646014fcb6c1fec3553027eb3965e0f8807f7d3fa0eaf9d2d"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md",
+      "blob": "ff2d4fc57858419e68e2ccc890ff1ad204869e8a",
+      "sha256": "14428380a13f095ddd8fbe4044fbc0cac950c7b6124873356e0281651f06ba89"
     }
   ]
 }
