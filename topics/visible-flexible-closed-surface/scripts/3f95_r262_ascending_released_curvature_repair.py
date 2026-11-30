@@ -313,7 +313,7 @@ def run(o):
         if o.latitude_recipe is not None:
             if not o.latitude_sha or quad.digest(o.latitude_recipe)!=o.latitude_sha:
                 raise ValueError("Different low-dimensional latitude displacement recipe")
-            lr=json.loads(o.latitude_recipe.read_bytes())
+            lr=absolute.latitude_history(o.latitude_recipe)
             if (lr["scheme"]!="ascending-latitude-displacement-controls-v1" or lr["target"]!=tail.nested.TARGET or
                 lr["base"]!=BASE or lr["parent"]!=history[-1]["field"] or lr["coefficient"]!=history[-1]["coefficient"] or
                 lr["previous_recipe"]!=quad.digest(o.append_recipe) or not lr["controls"]):
