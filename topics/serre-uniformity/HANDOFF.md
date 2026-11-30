@@ -4,17 +4,19 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：7000f6031743acfb8853d509b859f114d1f18432**（2026-11-30 23:06:33 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：504af9e95b109af9be74fe83036be8241e92ec27**（2026-11-30 23:08:40 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:03复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108243180字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-height-two-double-pole.md)、[完整open前态](open-archive-2026-11-30-before-height-two-double-pole.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-fixed-four-division-units.md)、[完整open前态](open-archive-2026-11-30-before-fixed-four-division-units.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1617](results/R1617-original-nonsplit-Tate-unit-and-three-fixed-projective-four-division-units.md)原CM射影四除域恰H(i)，三个指定w_i=(1+t_i)/(1−t_i)为反范数单位秩3，Galois循环负号全付。每个真实ℓ|Z、ℓ≡1 mod4处，原β_p定位零恰w_c^((ℓ+1)/p)=−1；全球β_p=0遂使这些ℓ≫_d p log p。ℓ≡3处仍总可除。固定单位惯性仅标量ω，不能直接构成同一E[p]所需奇异类。
 
 [R1616](results/R1616-original-full-2-adic-image-and-intersection-with-joint-p-tower.md)同Z一个奇赋值的纯二惯性给全部Γ₁（含−I）；原S₃及圆分行列式遂给GalQ(F[2∞])/Q=GL₂(Z₂)。2处惯性C₃×Z₂×与两原曲线好约化锁Q(F[2∞])∩Q(A[p∞],F[p∞])=K，联合群为准确纤维积。未迫另指定素因子或原Sel₄提升。
 
@@ -30,13 +32,7 @@ R1605固定a的完幂有限非统一素指标界；R1603四标记扭高计数亦
 
 [R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同Z_*的v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1。实际支撑/整塔约束保前态，两检测位可不同；仅原F[p]≅A[p]，无F[d]同构。
 
-[R1592](results/R1592-original-deeper-three-adic-index-witnesses-at-53-and-8747.md)p>9000时q53/8747真坐标与Miller三降给d19的2187|p+1、另三域27|p+1。全部阈值/mark保原文；更深层及全部E仍开。
-
-R1581/82/85/88/90原三进整mark、定向导子、完整Miller差、U₀/Δ_R及PA[9]/PF三根度数27/81保原文；k1由R1591排，更深界见R1592。a₀=−1、深层全cube、本位零和标量二次行不删。
-
-R1572/74/78/79原双Selmer、Brauer掩码和R₂/R₃≫p^(256/103−η)保前态；同Z全坏位/本位零都保，仍兼容logZ=O(p)。
-
-R1529–1558真Ξ主互反抵消及全部零支保open/前态；B₁=1不得套非整EDS，四M_d不代全部E。
+R1592的53/8747原坐标与Miller三降给d19的2187|p+1、其它27|p+1（p>9000）；R1581–91全mark/深层零与R1572–79双Selmer/Brauer/radical界、R1529–58互反零支均沿逐字前态。深层和全部E仍开；四固定M_d不代主目标。
 
 ### O1：完整正块、原两jet与实际primitive
 

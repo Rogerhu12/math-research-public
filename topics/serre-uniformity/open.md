@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-height-two-double-pole.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-fixed-four-division-units.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -19,6 +19,8 @@ R1538原实际σ不变与full ordinary trace、字面E/全部R_T和首p companio
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；原T₁/old u_N/actual γ下一位的指定输入及wholeΩ仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1617](results/R1617-original-nonsplit-Tate-unit-and-three-fixed-projective-four-division-units.md)原CM射影四除域恰H(i)，三个指定w_i=(1+t_i)/(1−t_i)为反范数单位秩3，Galois循环负号全付。每个真实ℓ|Z、ℓ≡1 mod4处，原β_p定位零恰w_c^((ℓ+1)/p)=−1；全球β_p=0遂使这些ℓ≫_d p log p。ℓ≡3处仍总可除。固定单位惯性仅标量ω，不能直接构成同一E[p]所需奇异类。
 
 [R1616](results/R1616-original-full-2-adic-image-and-intersection-with-joint-p-tower.md)同Z一个奇赋值的纯二惯性给全部Γ₁（含−I）；原S₃及圆分行列式遂给GalQ(F[2∞])/Q=GL₂(Z₂)。2处惯性C₃×Z₂×与两原曲线好约化锁Q(F[2∞])∩Q(A[p∞],F[p∞])=K，联合群为准确纤维积。未迫另指定素因子或原Sel₄提升。
 
@@ -174,9 +176,7 @@ R1563原整normal form保(e,e)进位，old只ν₀，fixed-P实际读中层；�
 
 R1511两分量首p主部/actual CM H/p/b₁/Λ₀与高共振、R1473未改β参考与R1477真top的不同来源、R1491完整Vélu主部全保。R1467参考UΩ_ref=pΩ_ref仅所定参考；actual首p old/top两维由后继读取，R1459有权普通补偿不代未加权fixed-P。R1453/56真connected-line整低矩和Teich carry仍按原同一格及全轨使用。
 
-R1442/46实际CM ram3、node6、full12ma、V_N=V_HU_N和两个接口保持；仅规定node单位log的三次以上超窗，不能删除centre或SS整个类。R1447原双标量Cartier条件保X→Xᵖ、全部SS/额外B0/∞及CM三相位。R1425只给ambient Γ，原门是Γ∩imQ；R1423纯型/R1438单Q不可扩大到full E_m中的PS或全部connected-line包。
-
-原Honda源/靶、KS、pointed Picard reader及raw Cartier/节点res界沿逐字前态：原gᵖ先取H¹/dE再除p，e₀=e/2，actual CM常数和靶首p不消。R1275/79两个非齐次Lamé周期、R1307的−A及R1394/97同尖余行保j≤3p−1与全偶j。全部盘λ≠0、低1…n下一digits、whole-MW及I/pI仍开放。
+R1442/46的原CM ram3/node6/full12ma与两个接口、R1447全Frob/附加端点、R1425的Γ∩imQ范围，及全部旧Honda/KS/pointed Picard/偶Hecke/低digits均沿逐字前态保留；R1423纯型/R1438单Q不扩到full E_m。原whole-MW与I/pI仍须最后非包含。
 
 ## O5：原固定 Y 的有效断点
 
