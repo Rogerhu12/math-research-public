@@ -456,3 +456,6 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 - [R935：固定g的切向量与协二阶导的两个仿射谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：完整3×3/3×4算子范数、零块、真等距切向饱和与全对称测试尖支撑；可对同一有限三维场作凸修形，Gauss/Codazzi与全局reach另需。
 
 - [R940C：材料半径的球面积与含极点的完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)：积分双界、紧支面积校正、全自由盘正密度图且整硬领恒等、C¹/C²范围及剩余剪切；实际九步父态后继单独量全Gram、曲率与全相球/整像。
+
+- [R938：保持真实初g的完整法向下return](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)：完整quarter对整个硬下盘的三种有序号以及上硬盘全对，明确原初弯修正/法向损失与有限场范围；同片/剩余全肩仍开。
+- [R938：上硬盘原材料相与全肩六端迹](results/R938-the-upper-disk-material-rotations-and-the-registered-shoulder-ends.md)：引用已刊R853，仅增加λ4原盘自同构分类与新下盘的完整接法，不把该上盘重新注册当新宏动。
