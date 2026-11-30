@@ -18,17 +18,13 @@
 
 新完整输入采用18/25长turn、正中央高度钟和h=1/1024两浅静盘，完整新g另立身份，G43只用零或.2幅的物理差作为试种。真实闭圈Cauchy的角向增益、两侧法向分支和常平移同次求，全部相位/历史云、整F0采样直径、两序球、主曲率和整像位移联立；两训练网及第三独立网，目标τ=.1D。公开工作流visible-r935-long-turn-shallow-caps-one-tenth.yml已提交启动，另同次求新g整径|K|/必要直径界；未返回不预报过关，有限直径不授连续D。完整定义见results/R935-a-longer-turn-and-two-shallow-grips-for-one-tenth-diameter-reach.md。
 
-### R937：新0.1D静体与原8角活动桥
+### R940：大圆角完整闭壳与同一新度量
 
-新目标要求更平缓的固定静片和明确的新全物质标识，原两run自然返回仅供活动桥试种。[点上有限指定两基本形式](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)已证明任意正T与任意对称二形可由一个标量位移乘固定环境仿射场实现；紧支撑之间的固定g误差、reach与整像宏观仍须实际控制，点上任意可解不替代全域解。
+[新完整几何](results/R940-a-large-rounded-closed-shell-at-one-tenth-of-its-diameter.md)给出凸支持曲面+.36平行体、微小负K腰带、两真非环境硬口和共同浅帽。整球面族全时C²嵌入、reach≥.335、D<3.31、固定有内点H且diamH>.2D、未配准整像δhold>1.09>.3D、四异Hölder圆心保严格δE>0均有完整证明。它尚未与指定固定g等距，不能关闭完成标准。
 
-目标g始终原未改种子的8角平均。主线真实44在run46383333525仅接受1次扩展径重标，0XYZ，见[真44新登记](notes/2026-11-30-r937-another-radial-registration-on-the-actual-44-step-shell.md)。官档15361697340保唯一真实current-material-map；五η .628346/.629456/.629227/.633391/.633493，两密网最坏转t=.408125压缩。49射线Jacobi宽度只是有限测量，240XYZ试步受实际曲率限制。当前从这份已接受图联立两个材料方向和240真实空间方向，原g的一阶框/有限余项保定义；在各原物理支撑及原观测纬线加入四角曲率约束，纯材料不作曲率形变。5网、9相与全部旧有向球/曲率坏点继续。
+新固定g来自中心超椭圆的完整平行子午线（轴高1.05），在物理肩标签用明确正钟接回同一硬腰和终平翼的二jet，再接真静盘图度量。所有空间与材料步骤保这一个g。当前直接把198完整Cartesian空间方向及正径钟/角剪送入三网格真实Gram求解，每个空间步保全域几何预算并重验13相两序球。需要进一步求三Gram全时空≤1e−6后同g真实加密至机器精度，几何余量随新步真实计算。
 
-独立线保持自己的43步物理形和W1 .02413582614。run46384207064自然接受旧主44径系数×1.6登记，0空间，见[真实重标结果](notes/2026-11-30-r937-a-transferred-meridian-chart-on-the-independent-43-step-shell.md)，官档15361756857。五η .623486/.625606/.624593/.628091/.628276，峰转t=.408125；32904边的有限图slack已负，连续可行/排除均无结论。当前保真q、实际登记与自身调和U/W，使用原角谱锥的正全域密度图和84真实空间列；空间方向在整个实际图重求、验有号对偶导及全部物理门。有限负slack只需保持非正，不追求更负；新空间步重新求真实调和分布，两条物理谱系继续分开。
-
-[完整边界路径判据](results/R937-angular-registration-as-a-boundary-path-problem.md)已对固定径叶与Dehn整数给全有向边界路径⇔正Lipschitz角势，并在任意严格放宽η′下保硬领平滑为C²；漂移两极流给全圈正导端射。§4给有限图守恒对偶流与真实两切向的空间代价导。另有[严格一阶双材料框](results/R937-a-first-order-sharp-frozen-frame-for-simultaneous-material-and-spatial-steps.md)，把原g的径移首阶纳入仿射T₁，以导数模和乘积余项付有限Gram债；全域收缩条件给真C²双硬领逆图，复用R935§6原LMI。下一步用自然出态重求图、检有号方向并推动实际空间；多最优流时单流负导不保证整图下降。有限网络/求积周长只是模型，连续全圈极值与真周长才是不变量。
-
-所有候选保原5网/9相位、原真有向曲率/两序球和正确Registered反标；纯登记保每相整像，空间变化仍需整像与reach验证。真41的[部分调和后验](notes/2026-11-30-r937-harmonic-moments-and-partial-flux-enclosures-on-the-41-step-shape.md)仅12/1458根、1446未请求，strict_exclusion=null，不排任何登记或新形，无须重跑旧41补账。独立36及其坏纬/径拟合、旧34与28容量/Thomson结论仅属原物理形，见原notes，不转授当前两支。
+R937原8角物质及其旧完整静片已在新.1D标准下受排，不继续旧整壳优化；旧主44和独立43的自然返回仅作为已付历史几何。此前[真44登记](notes/2026-11-30-r937-another-radial-registration-on-the-actual-44-step-shell.md)、[独立43登记](notes/2026-11-30-r937-a-transferred-meridian-chart-on-the-independent-43-step-shell.md)及实际官档保持各自谱系。[点上指定两基本形式](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)、[完整边界路径](results/R937-angular-registration-as-a-boundary-path-problem.md)、[严格一阶双材料框](results/R937-a-first-order-sharp-frozen-frame-for-simultaneous-material-and-spatial-steps.md)可供新输入复用，各自的局部/有限范围不提升为整壳结论。
 
 ### R938：新的厚静体、硬圈布局与活动度量
 

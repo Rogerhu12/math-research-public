@@ -199,3 +199,5 @@
 - [R938新reach排除新增：真硬件球与1e−6首长度](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)：原rim—锥直接违反法球（不依赖g），原首桥长度在要求的有限容差下已排；新完整物理输入须改变硬件布局及长度。
 
 [R935：长turn和两浅握持盘的完整新物质](results/R935-a-longer-turn-and-two-shallow-grips-for-one-tenth-diameter-reach.md)定义新g、真开缝和完整闭壳，旧G43只为物理试种；首次公开同g整壳求解同时控制新.1D采样球门，连续全域资格仍未证明。
+
+[R940：在直径十分之一滚动半径下的大圆角完整闭壳](results/R940-a-large-rounded-closed-shell-at-one-tenth-of-its-diameter.md)完整证明全时reach≥.335、D<3.31、宏观δhold>1.09及固定标记严格δE>0；同时给出明确新冻结g，尚需真正解出整自由环上的三Gram等距方程。
