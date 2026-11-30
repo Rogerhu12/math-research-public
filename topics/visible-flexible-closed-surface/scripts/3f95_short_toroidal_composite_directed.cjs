@@ -126,6 +126,21 @@ for(let lev=0;lev<last&&pending.length;lev++){
  for(const q of rows)if(metric&&q.lower>lower){lower=q.lower;lowerCell=[nt,nu,...q.lower_cell]}
  good.push(...yes.map(q=>({...q,nt,nu})));history.push({nt,nu,checked:rows.length,paid:yes.length,remaining:no.length,
   upper:metric?Math.max(...rows.map(x=>x.upper)):null,geometry_unpaid:geom?rows.filter(x=>!x.bounds||!passes(x.bounds)).length:null});
+ if(process.env.ASTRA_TORUS_COMPACT_FRONTIER==='1'&&mode==='both'&&!prior){
+  // Every preceding accepted interval already passed both constituent checks.
+  // Save the exact current radial indexing even if the next long level times out.
+  const signedBits=list=>{const b=Buffer.alloc(Math.ceil(nt/8));for(const q of list)b[q.i>>3]|=1<<(q.i&7);return b.toString('base64')};
+  const badGeometry=rows.filter(q=>!q.bounds||!passes(q.bounds)),badMetric=rows.filter(q=>q.upper>=goal);
+  const earlier=good.slice(0,good.length-yes.length),allUpper=rows.reduce((v,q)=>Math.max(v,q.upper),earlier.reduce((v,q)=>Math.max(v,q.upper),0));
+  const record={stage:'complete_composite_level_frontier',field:full.actual,coefficient:full.final_coefficient,
+   target:full.target,reference:full.reference,packet:hash(cb),fitted:hash(fb),source:hash(read(__filename)),
+   nt,nu,goal,checked:rows.length,completed_evaluations:history.reduce((v,x)=>v+x.checked*x.nu,0),
+   whole_gram_upper:allUpper,geometry_missing:badGeometry.length,metric_above_goal:badMetric.length,
+   joint_remaining:no.length,bit_format:'base64 bytes; bit (i mod 8) of byte floor(i/8) marks row i',
+   checked_bits:signedBits(rows),missing_geometry_bits:signedBits(badGeometry),
+   metric_above_goal_bits:signedBits(badMetric),joint_remaining_bits:signedBits(no)};
+  console.log(JSON.stringify({...record,checkpoint_sha256:hash(JSON.stringify(record)+'\n')}));
+ }
  console.log(JSON.stringify({stage:'true_composite_directed_level',...history.at(-1)}));pending=no.flatMap(x=>[2*x.i,2*x.i+1]);
 }
 const finest=history.at(-1)?.nt??prior?.finest;
