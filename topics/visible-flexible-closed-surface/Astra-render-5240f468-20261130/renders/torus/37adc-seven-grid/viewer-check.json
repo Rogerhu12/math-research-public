@@ -1,0 +1,57 @@
+{
+  "viewer": "animation.html",
+  "html_sha256": "75280976291b4ae5d4fcd0437927f857cb36a1f2243927e516d25f3131139116",
+  "browser": "159.0.8154.6",
+  "webgl": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "shaderversion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "renderer": "WebKit WebGL",
+    "lost": false
+  },
+  "offline": true,
+  "external_requests": [],
+  "errors": [],
+  "frame_count": 17,
+  "all_slider_times": [
+    0.0,
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.3125,
+    0.375,
+    0.4375,
+    0.5,
+    0.5625,
+    0.625,
+    0.6875,
+    0.75,
+    0.8125,
+    0.875,
+    0.9375,
+    1.0
+  ],
+  "play_advances": true,
+  "pause_holds": true,
+  "grid_off_colors": {
+    "held_dark_pixels": 3445,
+    "free_light_pixels": 54266,
+    "nonlegend_pixels": 431368
+  },
+  "different_pixels": {
+    "endpoint": 49141,
+    "drag": 50779,
+    "zoom": 44888,
+    "camera_reset": 0,
+    "grid": 5334
+  },
+  "screenshot": {
+    "file": "viewer-check.png",
+    "bytes": 45855,
+    "size": [
+      900,
+      840
+    ],
+    "sha256": "bf20defbbbaef0a6e12c561486ebd15d6696af14305aae2e80e0026678675eb9"
+  }
+}
