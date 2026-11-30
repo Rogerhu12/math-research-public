@@ -31,3 +31,5 @@
 - [Run125完整官方终态与真实归一化半径](../notes/2026-11-29-run125-two-height-spheres-official-terminal-and-normalized-radii.json)：原全预算齐；normal有限几何部分过线，三家固定g仍失败。
 
 - [Run123完整官方终态](../notes/2026-11-30-run123-strong-end-affine-annuli-official-terminal.json)：三job取消、九粗已起；原预算各项未返及科学退出未知完整保。
+
+- [R1038完整证明](R1038-a-nonlinear-two-row-retraction-on-the-whole-wide-sphere-strictly-decreases-its-worst-full-metric-error.md)：在R1036同一宽球的实际两行与真实周期/均值约束上给非线性局部回缩：从真实off-shell有界右逆经带约束小响应，严格降低一次worst全metric，同时保该小邻域几何。完整周期返回、位置、函数空间及导数损失均留全文；不推出有限大步或可迭代至1e−6。

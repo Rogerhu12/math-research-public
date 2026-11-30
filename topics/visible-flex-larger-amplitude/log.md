@@ -107,3 +107,9 @@ Run132的17科学件、10控制、完整request/parameters/delivery已逐文件�
 Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方job141439718857/141439719168/141439719174于00:05:15–16Z取消。最后完整primary中三coordinator及九coarse PID真实，但只有summary.json，0/18、0/9、0/207、0/21公开返回；全十二最终退出均未观察。保原96源/原预算/首读/三整note身份，不从host cancelled推导science exit或数值。旧运行footer撤下，真实最后读取仍保原primary与本终态。
 
 本条公共Actions真实CLI pull于2026-11-30T00:34:09.301480+00:00至e2e385df54c21e1f187595ecc7e4daac35b46134后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1038 — Astra-larger-e4e2a2bf-20261126
+
+在R1036同一宽球的实际两行与真实周期/均值约束上给非线性局部回缩：从真实off-shell有界右逆经带约束小响应，严格降低一次worst全metric，同时保该小邻域几何。完整周期返回、位置、函数空间及导数损失均留全文；不推出有限大步或可迭代至1e−6。
+
+本条公共Actions真实CLI pull于2026-11-30T00:34:13.019311+00:00至de9d14e26710fcc7def50fd587310cdd3805642c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
