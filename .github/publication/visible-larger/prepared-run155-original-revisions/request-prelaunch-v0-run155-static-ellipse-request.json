@@ -1,0 +1,104 @@
+{
+  "schema": "run155-original-tall-static-ellipse-launch-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "original_run_name": "Run155",
+  "status_at_request": "Prepared original full-budget scientific task; no PID or numerical outcome presumed",
+  "theory": "R1220 independent tall closed sphere; R1217 actual static all-angle metric equation; R1218 angular endpoint correction",
+  "driver": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+  "parameters": {
+    "role": "Run155 complete original fixed geometry, all256 iterations and exact continuation parameters",
+    "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+    "name": "run155-static-ellipse-parameters.json",
+    "bytes": 6413,
+    "sha256": "069ed080b8c9d8b48e8f82db35b1e649c9eca75a3e280b83f1f67006b7c1634c",
+    "git_blob_sha": "ee782075170e97a0dceeb873c2b76a3d2d1ab05f"
+  },
+  "complete_sources": [
+    {
+      "kind": "seed",
+      "role": "complete R1220 genuinely taller physical seed",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py",
+      "name": "r1220_tall_ellipse_static_seed.py",
+      "bytes": 9513,
+      "git_blob_sha": "ed226f478dc1b59fec4077a64844c86cae913b6c",
+      "sha256": "be302a070c7363498552eebc9676060fcb1b558b4a01a2d6be4f9ebfef584f01"
+    },
+    {
+      "kind": "model",
+      "role": "Run155 complete original static Gram model, with unchanged physical derivative and full original budget",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_gram_model.py",
+      "name": "r1220_static_gram_model.py",
+      "bytes": 18146,
+      "sha256": "89537158afb28dd444fa41857da54ea75dd7dc46958e46059cced2b7b7a07851",
+      "git_blob_sha": "b2615e4019e82216d48e426a63d28493818b0153"
+    },
+    {
+      "kind": "geometry",
+      "role": "Run155 original full geometry, all actual candidate phases and independent complete target-profile diagnostics",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "name": "r1220_static_geometry_reports.py",
+      "bytes": 16065,
+      "sha256": "e5d96f62218faf1e3d55c408ccf1efb11be0ee0712e30387a76dd832acbea5b8",
+      "git_blob_sha": "137c517e583e10d193741d7dd45d9f41bead7949"
+    },
+    {
+      "kind": "driver",
+      "role": "Run155 complete original driver with exact full-state continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+      "name": "r1220_run155_static_ellipse.py",
+      "bytes": 12173,
+      "sha256": "c39608dc4c8c0e0fa53499f364db613c7c0af5b91555bb2f10891379db96b082",
+      "git_blob_sha": "588dcb2cba657e68a9a09b1566949d21a46d623a"
+    },
+    {
+      "kind": "supervisor",
+      "role": "Run155 complete original supervisor, preserving actual parent artifacts and all true pulls without terminating science on transient publication errors",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "name": "observe_run155_static_ellipse.py",
+      "bytes": 18041,
+      "sha256": "effdb1cfc71b5f6e5ea6147a65f2a3c39d6e3902b16bb48e0dc166718fae455a",
+      "git_blob_sha": "2c32a5a4e0e23aa753182453d6bc44de1d218905"
+    },
+    {
+      "kind": "after-upload",
+      "role": "Run155 complete original after-upload with exact full-state continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run155_after_upload.py",
+      "name": "run155_after_upload.py",
+      "bytes": 4279,
+      "sha256": "3eaa899548db38a802f9cdef030c38e804aa4033bb66663ce6976ea9dddb908a",
+      "git_blob_sha": "108312d02b4f4c0ba3022a48cc2dffa28ff76638"
+    },
+    {
+      "kind": "workflow",
+      "role": "Run155 complete original workflow and immutable exact-state subsequent workers",
+      "path": ".github/workflows/visible-larger-run155-static-ellipse.yml",
+      "name": "visible-larger-run155-static-ellipse.yml",
+      "bytes": 5785,
+      "sha256": "091bf9b718ac2ae247663af1b7dee917e8dc771248ac2bae5787b5e74bf29152",
+      "git_blob_sha": "f2f89ea21a7205eaa270a743969885851286b0c9"
+    },
+    {
+      "kind": "parameters",
+      "role": "Run155 complete original fixed geometry, all256 iterations and exact continuation parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+      "name": "run155-static-ellipse-parameters.json",
+      "bytes": 6413,
+      "sha256": "069ed080b8c9d8b48e8f82db35b1e649c9eca75a3e280b83f1f67006b7c1634c",
+      "git_blob_sha": "ee782075170e97a0dceeb873c2b76a3d2d1ab05f"
+    }
+  ],
+  "scientific_budget": {
+    "design_stages": 3,
+    "fixed_stages": 6,
+    "refit_stages": 3,
+    "total_physical_iterations": 256,
+    "whole_doubled_reports": 12,
+    "full_actual_meshes": 21
+  },
+  "fixed_input": "The R1220 seed and geometry constants are this independent run's immutable original input. Original low Run154 was never launched and is excluded by R1219.",
+  "same_target": "Exactly one jointly designed metric is frozen after all3 original design stages, then all6 fixed and3 refit stages use identical original metric coefficient bytes. No geometry shrinking, target replacement or reduced budget is permitted.",
+  "complete_worker_continuation": "Each real handoff saves every field/metric coefficient, original source and parameters, exact next stage/iteration/damping, all raw iteration lineage and whole reports in a complete immutable original artifact. A next worker executes precisely the unfinished suffix.",
+  "proof_scope": "Seed macro displacement and whole normal tube are not certificates for a fitted field. All finite metric/reach/diameter/topology/profile measurements are explicitly distinct from continuous whole-surface proof.",
+  "publication": "All main changes use ordinary git CLI partial clone/pull/rebase/commit/push. Check actual root/topic README after each pull; a real change records only the actual diff and stops the old-rule worker for root to apply the new rules.",
+  "no_fixture_preflight_ast_or_reduced_budget": true
+}

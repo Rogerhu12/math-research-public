@@ -1,0 +1,105 @@
+{
+  "schema": "run155-original-tall-static-ellipse-launch-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "original_run_name": "Run155",
+  "status_at_request": "Prepared original full-budget scientific task; no PID or numerical outcome presumed",
+  "theory": "R1220 independent tall closed sphere; R1217 actual static all-angle metric equation; R1218 angular endpoint correction",
+  "driver": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+  "parameters": {
+    "role": "Run155 complete original all256 iteration parameters, with the same actual initial diameter used in every sampled tube ratio",
+    "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+    "name": "run155-static-ellipse-parameters.json",
+    "bytes": 6869,
+    "sha256": "e9163bf58df0584c6a461e3bf022f5067ae775b050cf2e9cec466a9a27fedd62",
+    "git_blob_sha": "b41ae6d3cacbcf6b4003a7c2b7cfd745ca7a0acb"
+  },
+  "complete_sources": [
+    {
+      "kind": "seed",
+      "role": "complete R1220 genuinely taller physical seed",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py",
+      "name": "r1220_tall_ellipse_static_seed.py",
+      "bytes": 9513,
+      "git_blob_sha": "ed226f478dc1b59fec4077a64844c86cae913b6c",
+      "sha256": "be302a070c7363498552eebc9676060fcb1b558b4a01a2d6be4f9ebfef584f01"
+    },
+    {
+      "kind": "model",
+      "role": "Run155 complete original static Gram model, with unchanged physical derivative and full original budget",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_gram_model.py",
+      "name": "r1220_static_gram_model.py",
+      "bytes": 18146,
+      "sha256": "89537158afb28dd444fa41857da54ea75dd7dc46958e46059cced2b7b7a07851",
+      "git_blob_sha": "b2615e4019e82216d48e426a63d28493818b0153"
+    },
+    {
+      "kind": "geometry",
+      "role": "Run155 complete whole geometry with the same candidate's phase-zero diameter and explicit zero-curvature handling",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_static_geometry_reports.py",
+      "name": "r1220_static_geometry_reports.py",
+      "bytes": 17232,
+      "sha256": "0519dce66b9e6c90f85afebfcbbb4b9b656ebfa83ee38dbcc17b7bb021dac9dc",
+      "git_blob_sha": "45ccea1c26acc5f55628255a644b14424fc2d5d4"
+    },
+    {
+      "kind": "driver",
+      "role": "Run155 full original driver and same-state continuation with complete scalar target-profile reporting",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_run155_static_ellipse.py",
+      "name": "r1220_run155_static_ellipse.py",
+      "bytes": 12256,
+      "sha256": "82f1c2067edef226868d46a17e7afd27eaf1b44007e081324c3a97aa7f1c190e",
+      "git_blob_sha": "198b2575662ac266f1a9732fb24bd67b4f83dbb3"
+    },
+    {
+      "kind": "supervisor",
+      "role": "Run155 complete original supervisor preserving parent lineage and true same-D and target-profile scalar observations",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run155_static_ellipse.py",
+      "name": "observe_run155_static_ellipse.py",
+      "bytes": 18230,
+      "sha256": "4337528b792c50bca706d5e408dfded2fc001e56737138acdad4c14ba81a16b5",
+      "git_blob_sha": "c980f21d8e7cb3be586a1ecfb8b2337acbaa1e3e"
+    },
+    {
+      "kind": "after-upload",
+      "role": "Run155 complete original after-upload with exact full-state continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run155_after_upload.py",
+      "name": "run155_after_upload.py",
+      "bytes": 4279,
+      "sha256": "3eaa899548db38a802f9cdef030c38e804aa4033bb66663ce6976ea9dddb908a",
+      "git_blob_sha": "108312d02b4f4c0ba3022a48cc2dffa28ff76638"
+    },
+    {
+      "kind": "workflow",
+      "role": "Run155 complete original workflow and immutable exact-state subsequent workers",
+      "path": ".github/workflows/visible-larger-run155-static-ellipse.yml",
+      "name": "visible-larger-run155-static-ellipse.yml",
+      "bytes": 5785,
+      "sha256": "091bf9b718ac2ae247663af1b7dee917e8dc771248ac2bae5787b5e74bf29152",
+      "git_blob_sha": "f2f89ea21a7205eaa270a743969885851286b0c9"
+    },
+    {
+      "kind": "parameters",
+      "role": "Run155 complete original all256 iteration parameters, with the same actual initial diameter used in every sampled tube ratio",
+      "path": "topics/visible-flex-larger-amplitude/computations/run155-static-ellipse-parameters.json",
+      "name": "run155-static-ellipse-parameters.json",
+      "bytes": 6869,
+      "sha256": "e9163bf58df0584c6a461e3bf022f5067ae775b050cf2e9cec466a9a27fedd62",
+      "git_blob_sha": "b41ae6d3cacbcf6b4003a7c2b7cfd745ca7a0acb"
+    }
+  ],
+  "scientific_budget": {
+    "design_stages": 3,
+    "fixed_stages": 6,
+    "refit_stages": 3,
+    "total_physical_iterations": 256,
+    "whole_doubled_reports": 12,
+    "full_actual_meshes": 21
+  },
+  "fixed_input": "The R1220 seed and geometry constants are this independent run's immutable original input. Original low Run154 was never launched and is excluded by R1219.",
+  "same_target": "Exactly one jointly designed metric is frozen after all3 original design stages, then all6 fixed and3 refit stages use identical original metric coefficient bytes. No geometry shrinking, target replacement or reduced budget is permitted.",
+  "complete_worker_continuation": "Each real handoff saves every field/metric coefficient, original source and parameters, exact next stage/iteration/damping, all raw iteration lineage and whole reports in a complete immutable original artifact. A next worker executes precisely the unfinished suffix.",
+  "proof_scope": "Seed macro displacement and whole normal tube are not certificates for a fitted field. All finite metric/reach/diameter/topology/profile measurements are explicitly distinct from continuous whole-surface proof.",
+  "publication": "All main changes use ordinary git CLI partial clone/pull/rebase/commit/push. Check actual root/topic README after each pull; a real change records only the actual diff and stops the old-rule worker for root to apply the new rules.",
+  "no_fixture_preflight_ast_or_reduced_budget": true,
+  "actual_initial_diameter_rule": "For each candidate field, compute its own actual phase-zero sampled diameter D0 once. Every declared phase uses that same D0 in the curvature and all-ordered-normal-pair radius comparison r_sample>=.1 D0. The separate D0<=4.94 design guard is sufficient room for the fixed material chord lower bound1. These finite measurements are not continuous proofs and never replace actual initial D with a phase-dependent diameter."
+}
