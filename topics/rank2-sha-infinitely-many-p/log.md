@@ -37,3 +37,5 @@
 - 2026-11-30 21:43:53 UTC｜推送非快进后立即两库真pull --rebase：公开7ca036898b1f5fc67c106cd86891a3e25e72ad29（2026-11-30 21:43:46 UTC）、私库119e6824c5d7eb195c82dac71993f12d22845e58（2026-11-30 21:43:53 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-11-30 21:44:11 UTC｜Astra-rank2-Sha-0b097461-20261127：保留 I/I² 的群阶扭及 cor=nX 的真实系数界。整模型不将更早 R0 的零 Frobenius 误作通常 Kummer 条件。 根核局部Tor序列的注入反射、整增广零及I/(pI+I²)，保B>m反例与未付旧R0逐位数组。 发表前两库真实pull --rebase成功：公开63ca56126a69a93ed2e24448511c58bfae29abc9（2026-11-30 21:44:06 UTC）、私库5eabac6b1f0409d5a15e8ecfa7c7043cba8bb02c（2026-11-30 21:44:11 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:44:32 UTC｜Astra-rank2-Sha-0b097461-20261127：核两split局部实际π-Kummer横截、双符号Poitou–Tate维数、完整旧标及新D₂非零χ点、真范数指数。将整个WC限制核识别为原D₂负分歧类，原usual Sha无cap。 根核真实π除法坐标、负投影全旧face、完整norm/Herbrand核，保usual与分歧核区别。 发表前两库真实pull --rebase成功：公开8564704fc542220fce01ff7e26bb8dbbce563a84（2026-11-30 21:44:23 UTC）、私库a2cf47dc8c4bd71a449d616dcbf0bcf97824bfb0（2026-11-30 21:44:30 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
