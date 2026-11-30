@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原四标记域全部有理扭的高度计数与指数尾界**：[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四个已标记域的每个非CM j有唯一(2,3)权既约短式，带号平方自由D给全部有理扭、H(E)=|D|⁶H_j。同一原分母den(j)=B_n⁶及q≥2p−1给一致Gaussian质量界，故p≥P的全部扭数为C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。C(P)>0恰原j存在，未证明其为零；仅原四标记分支。
+
 - **全部完幂的尾部短区间与原j高度计数**：[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)ERS固定指数有限性与R1594合并，四EDS全部完幂在依H的有限尾之后有多对数短区间界；先T→∞再M→∞给对所有3ᵏt−1一致的上Banach密度零。原四标记分支的j与|n|单射且h(j)=6ĥ(G)n²+O(1)，故总j计数o(√T)，大指数有多对数界。N_d(H)不声称有效或独立H；稀疏不代有限/排空。
 
 - **原级十六球谐theta与完整Fermat原函数**：[R1599](results/R1599-original-level-sixteen-harmonic-theta-and-full-Fermat-primitive.md)原完整坏p和降为级16权p的真球谐尖形式，所有p倍槽及秩零分解均付；同X(12)全部尖极阶<p锁唯一Fermat有限原函数。全XP含β1的Bézout核把指定χ下原P3双向化为该整条恒等，保实际r全前缀/P2/整除，未把圆点单位代首槽非零。

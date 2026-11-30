@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-all-perfect-power-density.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-rational-twist-height-count.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -17,6 +17,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；原T₁、old u_N、actual γ下一位、wholeΩ和全CM/twister/centre/SS总共链未付。两个base maps及de Rham列的可读性不代这一步。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四个已标记域的每个非CM j有唯一(2,3)权既约短式，带号平方自由D给全部有理扭、H(E)=|D|⁶H_j。同一原分母den(j)=B_n⁶及q≥2p−1给一致Gaussian质量界，故p≥P的全部扭数为C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。C(P)>0恰原j存在，未证明其为零；仅原四标记分支。
 
 [R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
 
@@ -40,9 +42,7 @@ R1581/82原整T₃与指定mark、定向三/六次导子、全部Miller差及联
 
 [R1578](results/R1578-original-marked-quadratic-character-and-odd-valuation-radical-bound.md)原TU.4全排序把两曲线二根导数比真降到C中的δ_jδ_k平方类；S₄四循环迫好q≥9p²，两个固定三次Hecke角色导子Norm≈R₂²。用同Z全部坏位的O(X^(1+ε)logX/p)误差、Dixit与Wu/7⁄64得到R₂=∏奇vℓZ ℓ≫p^(256/103−η)，含全负及全p进零；固定square支已有限。与logZ=O(p)仍相容，未排原完幂。
 
-[R1574](results/R1574-original-two-cover-Brauer-reciprocity-and-odd-support-mask.md)真六标记将δ₂U_d运到原F的投影二覆盖，所有ℓ|Z的局部值精确为vℓ(Z)bℓ/2，2/d/∞及其余位均零，故Σvℓ(Z)bℓ=0 mod2。负位bℓ为原半U的S₄四循环/[(ℓ+1)/2]Ū非零；负掩码奇总和迫同Z一个奇指数正位。真C中Ψ_p/c_p理想给同Artin标签；未强迫实际掩码奇。
-
-[R1572](results/R1572-original-all-negative-denominator-two-Selmer-groups-and-three-Sha-classes.md)以固定CM真生成元U_d和同一原F/F^(−d)，负位条件准确为互补未歧/分歧线；同一Poitou–Tate交替型给dim Sel_p=1+|S|−2r_S−rank T|Ann，另一条用S补。局部检测为[(ℓ+1)/j]Ū。两负位各一split且p检测非零给K上rank0/Sha[p]0；再有两3检测零才得Sha[3]维≥2，不视为矛盾。
+R1572/74原双Selmer与Brauer掩码的完整局部式、同Z全部正负位和Sha三类条件保原文/逐字前态；未迫实际奇掩码或局部非零，不能以这些条件排全负支。
 
 R1529–1558 的同Z定向分母、真主元、两实二次射线、四次Ξ/四共轭2p式、实际相邻倍点割线与全部2/3/d尺度，均逐字保于[本次完整前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)及原结果。保同𝔷的−ε_i,S定向、z₀=−η/η̄、真实θ范数−p和D4闭包、|T|≪√p Z与全部原位符号；主互反sgn(z₀)=−(Z modp)是已满足恒等式。Q_adj正位检测modp²标量，负位自动可除；两CM迹差为p²(dB²−3b²)，ρ0、等深抵消及无小正位均不删。F(u,v)=B_r²无S因子且r=p保c^(2p)及单位±1；F(1,0)=1和BD同j/±24扭均不排完幂。原四次格、唯一最短相邻向量及halfpoint深度3/5、2/3界未给不相容。
 
