@@ -121,3 +121,9 @@ R1220真正换H1.255/R.498/e.0001/F.005的同一闭体：严格D0<4.911、全pha
 只共享一份已结束51行政输出的39501B再生导航表；独立80355B完整分类原件Gite67813b124a9bdbfc1e5368fb6cc3646c7e4cf30现明确保控制树original-admin51-classification.json，未编造旧历史路径。新3271B地图及1928B透明inverse逐字还原全51行、33producer及全部recipes；root整原bytes/SHA及逆像全相等。净腾34302B（log前），18排除件和36/37/46/48/49/旧R48/RET63/75/原科学与活父全不动。
 
 本条公共Actions真实CLI pull于2026-11-30T21:53:35.119958+00:00至24628b0cfef7c0775eb68783db1506ad57cea1a4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1223 — Astra-larger-e4e2a2bf-20261126
+
+完整11728B稿和4900B六jet源；root逐项核真实周期反解、d积分和二jet、16整角区间及两侧算子Schur、旧实际下界，严格同g从>.292到<.290。几何像不变故原全管和材料证同场适用；仍非ppm，不缩活跃156预算、不替其g。措辞明确为previously fixed mathematical comparison metric。
+
+本条公共Actions真实CLI pull于2026-11-30T21:53:38.792769+00:00至daa96072ff0e1fe8ae9b2ba7ae306c8c7b1aada2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

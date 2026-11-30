@@ -15,3 +15,5 @@
 - R1221 — [R1221-equal-perimeter-rounding-realizes-both-complete-returns-of-the-tall-ellipse-sphere-and-retains-a-global-two-sided-normal-tube.md](R1221-equal-perimeter-rounding-realizes-both-complete-returns-of-the-tall-ellipse-sphere-and-retains-a-global-two-sided-normal-tube.md)；真等周长圆化完整两返回、独立全管>.429/D<4.28、材料≥1，整reference<.48/另预选target<.33，剩长颈全g。
 
 - R1222 — [R1222-a-flat-round-cuff-on-a-C2-surface-cannot-be-followed-immediately-by-a-complete-collar-of-strictly-negative-Gaussian-curvature.md](R1222-a-flat-round-cuff-on-a-C2-surface-cannot-be-followed-immediately-by-a-complete-collar-of-strictly-negative-Gaussian-curvature.md)；一般C²真平圆领紧邻整圈严格负K的全域障碍，不外推数值ppm或弱极限。
+
+- [R1223：同一固定度量的全域严格Gram改善](R1223-one-periodic-material-angle-strictly-reduces-the-whole-gram-error-on-the-same-fixed-ellipse-sphere-metric.md) — 真实材料角/完整六jet/全三Gram；非ppm。
