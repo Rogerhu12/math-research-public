@@ -1,0 +1,126 @@
+name: 3f95 direct eight-span crown with compact physical displacements
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flexible-closed-surface/ci-requests/3f95-ascending-direct-local.json
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: 3f95-visible-flex-ascending-direct-local
+  cancel-in-progress: false
+jobs:
+  port:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - name: Pull public main, inspect its rules, freeze the source
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
+          git sparse-checkout set "$topic"
+          git pull --quiet --rebase origin main
+          git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
+          git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+          mkdir "$RUNNER_TEMP/ascending-certificate-frozen"
+          request="$RUNNER_TEMP/ascending-nested-request.json"
+          git show "$GITHUB_SHA:$topic/ci-requests/3f95-ascending-direct-local.json" > "$request"
+          pin=$(python -c 'import json,re,sys; s=json.load(open(sys.argv[1]))["source"]; assert re.fullmatch("[0-9a-f]{40}",s); print(s)' "$request")
+          git cat-file -e "$pin:$topic/scripts/3f95_r262_ascending_quadratic_continue.py"
+          git archive "$pin" "$topic" | tar -xC "$RUNNER_TEMP/ascending-certificate-frozen"
+      - name: Pull private main and check its current rules
+        shell: bash
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if test -z "$PRIVATE_READ_TOKEN"; then
+            echo "MR_TOKEN is unavailable; private literal pull has not occurred."
+            exit 1
+          fi
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/ascending-certificate-private"
+          git -C "$RUNNER_TEMP/ascending-certificate-private" -c credential.helper="$credential" pull --quiet --rebase origin main
+          git -C "$RUNNER_TEMP/ascending-certificate-private" rev-parse HEAD HEAD:README.md
+          expected=1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          actual=$(git -C "$RUNNER_TEMP/ascending-certificate-private" rev-parse HEAD:README.md)
+          if test "$actual" != "$expected"; then
+            echo "PRIVATE RULES CHANGED: the root must read their diff through the private connector before continuing."
+            exit 1
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install the recorded host package versions
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.3"
+      - name: Reconstruct the original finite donor, selected replay inputs and exact angular frames
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -m py_compile "$S/3f95_r262_ascending_selected_replay.py" "$S/3f95_r262_ascending_direct_transfer.py" "$S/3f95_r262_ascending_local_support.py" "$S/3f95_r262_ascending_quadratic_continue.py" "$S/3f95_r262_ascending_child_directed.py"
+          node "$S/3f95_short_arc_gentle_donor.cjs" gentle07 6144 960 128 "$RUNNER_TEMP/g07fine"
+      - name: Replay the single physical placement and actual 8/8 field on the frozen metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_r262_ascending_selected_replay.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --out "$RUNNER_TEMP/crown-selected"
+      - name: Insert both knot levels from the actual eight-span curve and solve in 250 local columns
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_r262_ascending_quadratic_continue.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --direct-nesting --candidate-directions tracked-local --steps 12 --out "$RUNNER_TEMP/direct-local"
+      - name: Certify the actual final field on the whole continuous metric and all geometry
+        shell: bash
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          for n in 181 4096; do
+            node -e 'const fs=require("node:fs"),n=Number(process.argv[1]);fs.writeFileSync(process.argv[2],JSON.stringify(Array.from({length:n},(_,j)=>({pi:[2*j+1,6*n]}))))' "$n" "$RUNNER_TEMP/crown-queries-$n.json"
+            node "$S/3f95_r262_r351_point_frame.cjs" "$RUNNER_TEMP/crown-queries-$n.json" "$RUNNER_TEMP/crown-frame-$n.json"
+          done
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,sys
+          r=pathlib.Path(os.environ["RUNNER_TEMP"])
+          s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
+          out=r/"direct-local"
+          record=json.loads((out/"quadratic-receipt.json").read_text())
+          transfer=record["direct_transfer"]
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          base=r/"crown-selected/fixed/space8-8-step008.npz"
+          initial=out/"direct-8-to-32.npz"
+          if (record["historical_543a"] or record["candidate_directions"]!="tracked-local" or
+              transfer["nonlinear_ancestors_replayed"]!=0 or sha(base)!=record["initial_8"] or
+              sha(initial)!=record["parent"] or record["parent"]!=transfer["nested_32"]):
+              raise ValueError("This is not the direct genuine branch from its eight-span parent")
+          if not record["history"]:raise ArithmeticError("No new actual compact-support field was accepted")
+          parent=record["parent"]
+          before=transfer["nested_observations"]
+          for row in record["history"]:
+              if (row["parent"]!=parent or sha(out/row["path"])!=row["field"] or row["target"]!=record["target"] or
+                  not all(q["gram"]<p["gram"] and q["violation"]==0 for q,p in zip(row["observations"],before,strict=True))):
+                  raise ValueError("Broken physical archive or four-grid lineage")
+              parent=row["field"];before=row["observations"]
+          cmd=[sys.executable,"-u",s/"3f95_r262_ascending_child_directed.py","--manifest",r/"g07fine/manifest.json",
+               "--field",out/row["path"],"--expected-field",row["field"],"--expected-coefficient",row["coefficient"],
+               "--parent-field",base,"--expected-parent-field",record["initial_8"],
+               "--expected-parent-coefficient",transfer["initial_coefficient"],"--require-parent-decrease",
+               "--frame",r/"crown-frame-4096.json","--reference-frame",r/"crown-frame-181.json",
+               "--angles",4096,"--max-depth",14,"--goal",.048,"--allow-recomputed-child","--out",r/"direct-local-whole.json"]
+          for v in transfer["input_observations"]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
+          subprocess.run(list(map(str,cmd)),check=True)
+          PY
