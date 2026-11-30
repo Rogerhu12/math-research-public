@@ -1,0 +1,31 @@
+{
+  "number": 3952,
+  "message": "ISP 3952: recover nonzero two block differences by true H odd source and seven original parameter values",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-two-pair-H-linear-seven-values-3952-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-two-pair-H-linear-seven-values-3952-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；整h0已刊/c0首算实闭待结果；[3952双差非零真H七值](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-nonzero-differences-original-H-linear-recovery-and-seven-three-parameter-values.md)以系数1恢复omega，保FQ+两H+三PN+完整N及全qM三根，不称空。e2新5源/4+1九维静读，一般u0全首一4环境续。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；整Xi0/Y0已闭。[3952双非零差真H七值](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-nonzero-differences-original-H-linear-recovery-and-seven-three-parameter-values.md)由C/D完整H奇差系数1恢复omega，保原二次残留FQ、两A-H、三Ri=Ci−2viHi及完整Nzero；B均值按真实weighted H/PN普通返回，qM全三根/全物理unit像保，一般图未闭。三邻h0已整闭，c0C22实闭结果待刊；一般u0新全4环境、e2两端新5源继续。"
+    ]
+  ],
+  "indexEntry": "- **纯原式推进／唯一2+2全非零差真H单位线性恢复与七纯三参数原值** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-nonzero-differences-original-H-linear-recovery-and-seven-three-parameter-values.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-nonzero-differences-original-H-linear-recovery-and-seven-three-parameter-values.md)：承3947整Xi/Y单位，用真C/D H奇差以系数1恢复omega=Omega，完整J0、LP、qomega、qM误差保。FQ+两A-H+三真实Ri=Ci−2viHi+完整Nzero七值正反返回全15条件及原三次尺度；B均值由τH、τ(vH)和Etr原身份付，不倒单个node或未知norm。3901原二次明确只作依赖，0程序/不续3897冻结六源。",
+  "logLines": [
+    "3952纯稿19d24238全545行root静读，Eq4/12/18/24–33/38/44逐式核；最终3d5abba2只补3947真实链接，数学内容不变，0程序。",
+    "新ω=ky、r=hξ/(ky)，原E单位运输；Ω=2k²n1B/TN−(1−2ell)9E²/C，Ω−ω完整H奇差/J0/LP/qω误差的普通式系数1，未倒新H头。",
+    "七值FQ/FH0/FH1/FR0/FR1/FR2/FN全纯(D,s,r)，保全部qM根和同一物理点；两B均值真实τH/τR返回，裸块交换Ω误差2h²FH1/TN保。",
+    "仅新原恢复模型，不把3901换坐标重报、不续run46335029892六源冻结尾，也不称七值空或有限；c0实际全域结果另登记。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-nonzero-differences-original-H-linear-recovery-and-seven-three-parameter-values.md",
+      "blob": "3d5abba20337ae9128e0a995d44d42207e92c39e"
+    }
+  ]
+}
