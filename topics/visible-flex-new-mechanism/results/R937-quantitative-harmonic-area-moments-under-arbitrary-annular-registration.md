@@ -120,3 +120,47 @@ $$
        +\left(\sqrt{C_h}-\lambda\,\frac{2\pi}{\sqrt{C_h}}\right)^2 .
 $$
 Thus an upper enclosure of the single positive integral supplies both gap bounds in the trial-moment test, one directly and the other after division by $\lambda^2$. For exact trial energies the minimizing constants for $G_\lambda$ and $G_\lambda/\lambda^2$ are respectively $2\pi/E_a$ and $E_U/(2\pi)$. Different globally constant positive values can be used for the two bounds. Choosing or rounding a positive rational value from a preliminary computation leaves the identity valid. Assigning different values on different cells would discard the boundary identity used here. When the trial forms are close to scaled conjugates, enclosing the squared residual on each cell avoids cancellation between two large independently enclosed energies. A certified upper bound requires coverage of the entire annulus.
+
+## A goal-dependent upper bound for the trial errors in the measured moment
+
+The squared residual controls the two trial energy errors. An adjoint trial and a continuous normal flux allow one to bound their effect on a particular moment.
+
+Fix a proposed relative tolerance $0\le\eta<1$, and suppose a boundary-preserving registration puts its metric $h$ between $(1-\eta)g$ and $(1+\eta)g$. Write $k=\sqrt{(1+\eta)/(1-\eta)}$, let $\mathsf A=\sqrt{\det h}\,h^{-1}$ in oriented material coordinates $x$, and put $\omega=\sqrt{\det h}/A_h$. Thus $\int\omega\,dx=1$. All test functions and fluxes below live in the available physical material coordinates. The hypothesized registration enters only in the upper bounds for two Poincaré constants and the final comparison with the axial target.
+
+Take a real $C^2$ profile $f$ with bounded value and first two derivatives, an integer $n\ne0$ and a real phase $\gamma$. The trial $U$ has the exact two Dirichlet traces. The trial $a$ takes values modulo $2\pi$ with winding one. Write $d_1=u_h-U$, $d_2=\alpha_h-a$ with a single-valued lift and the free additive constant chosen to give $\int d_2\omega\,dx=0$. Let $e_1,e_2$ be any certified upper bounds for their squared $h$-energy errors, for example from the single-square formula above. The $L^2(\omega\,dx)$ errors obey
+$$
+ D_1^2=\frac{k^3R^2e_1}{\pi^2 C_g},\qquad
+ D_2^2=\frac{k^3R^2\max(1,B/\pi)^2e_2}{E_{\alpha,g}},
+ \qquad \int d_j^2\omega\,dx\le D_j^2.                         \tag{3}
+$$
+Indeed $\omega\,dx\le k^2 dA_g/A_g$ in the target coordinates and $E_g(d_j)\le kE_h(d_j)$. The Dirichlet and periodic Neumann Poincaré inequalities used above give (3) on the flat target cylinder. For $d_2$, its physical mean is the minimizing constant in the physical norm, so its squared physical norm is bounded by the norm obtained after subtracting its flat mean. This argument does not require knowing the registration to evaluate the two trial errors.
+
+Set $s=na-\gamma$ and use $\langle v\rangle=\int v\omega\,dx$. The two derivative sources are
+$$
+ c_1=f'(U)\cos s,\qquad c_2=-nf(U)\sin s,\qquad
+ F_1=\omega c_1,\qquad F_2=\omega(c_2-\langle c_2\rangle).
+$$
+For each $j$ choose a real single-valued $H^1$ trial $P_j$ and a square-integrable flux $\sigma_j$ with square-integrable distributional divergence. For $j=1$ require $P_1=0$ at both rims. For $j=2$ require $\sigma_2\cdot\nu=0$ at both rims. All fluxes have matching normal traces on internal chart edges, including the periodic seam. Define
+$$
+ b_j^2=\int (F_j+\operatorname{div}\sigma_j)^2/\omega\,dx,\qquad
+ t_j^2=\int(\sigma_j-\mathsf A\nabla P_j)^{\mathsf T}
+                 \mathsf A^{-1}(\sigma_j-\mathsf A\nabla P_j)\,dx .
+$$
+Use $p_1=U$, $p_2=a$, with the latter occurring only through its globally defined differential in $a_h(P_2,a)$. Then the following quantity is a lower bound for the magnitude of the true area moment:
+$$
+ \langle f(U)\cos s\rangle-\sum_{j=1}^2
+       \left[a_h(P_j,p_j)+b_jD_j+t_j\sqrt{e_j}\right]
+ -\tfrac12\left(\|f''\|_\infty D_1^2+
+       2|n|\|f'\|_\infty D_1D_2+n^2\|f\|_\infty D_2^2\right).          \tag{4}
+$$
+To prove this, differentiate $f(U)\cos(na-\gamma)$ on the straight segment in the two potential variables from their trial to their exact values. Taylor's formula and Cauchy–Schwarz bound the integrated quadratic remainder by the final parenthesis in (4). The modulus of the exact complex integral bounds its real projection at the chosen phase, including the choice of gauge made for $d_2$. For each linear term, integration by parts gives
+$$
+ \langle c_jd_j\rangle
+ =a_h(P_j,d_j)+\int(F_j+\operatorname{div}\sigma_j)d_j\,dx
+                 +\int(\sigma_j-\mathsf A\nabla P_j)\cdot\nabla d_j\,dx .
+$$
+The boundary contribution vanishes by the zero trace of $d_1$ or the zero normal trace of $\sigma_2$. The centered term has the same action on $d_2$ because it has physical mean zero. Exact stationarity gives $a_h(P_j,d_j)=-a_h(P_j,p_j)$ for each admissible $P_j$. Applying the two weighted Cauchy–Schwarz inequalities proves (4). For $f=1$ the radial terms can all be set to zero.
+
+If the certified lower bound (4) exceeds the upper bound from the original target moment inequality for the true harmonic moment, the proposed tolerance fails for every allowed registration of this physical shape. The signed term $a_h(P_j,p_j)$ cannot be dropped on the assumption that a discrete solve used exact integration. A periodic Raviart–Thomas trial of order zero can use one signed flux per common edge and zero boundary flux on the angular problem. This gives a computable $H(\mathrm{div})$ field even if its discrete divergence solve was approximate. A floating residual, a partially integrated cell cover or a failure to separate these bounds leaves the test undecided.
+
+For a concrete conforming trial from stored finite-element nodal values, use the angular turn $v\in\mathbb R/\mathbb Z$ with physical angle $2\pi v$. On an equally spaced mesh with $n_a$ angular nodes, choose exact turns $j/n_a$ and identify $v=0,1$. Put $a=2\pi(v+b)$ where $b$ is a single-valued periodic piecewise affine function with the chosen binary-rational nodal corrections expressed in turns. Let $U$ be the linear lift from zero to one plus a piecewise affine correction with exact zero trace. The radial end cuts have their exact material values; distinct interior cuts can be defined by the stored binary rationals. These are specified conforming functions on the mathematical annulus. Directed integrals use their actual slopes with the exact $2\pi$ coordinate factors. Their triangle gradients and energies are computed anew, so neither binary trigonometric periods nor floating stiffness stationarity are required for the bounds.
