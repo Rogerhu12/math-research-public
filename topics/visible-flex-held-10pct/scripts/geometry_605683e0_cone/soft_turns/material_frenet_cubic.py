@@ -14,14 +14,17 @@ from protected_profile import ProtectedTurns
 from solve import digest, model, setup, write
 
 
-def check(source,packet,output):
+def check(source,packet,output,profile=ProtectedTurns,port_source=None,core_builder=None):
     meta=json.loads((packet/"summary.json").read_text())
     if not meta.get("material_complement_gauge") or meta["raw_sha256"]!=digest(packet/"state.npz"):
         raise ValueError("Different material gauge or raw complete solver state")
-    turn_profile.Turns=ProtectedTurns
+    turn_profile.Turns=profile
     _,cls=setup(source)
-    obj=model(cls,source_port(meta),meta["requested_q"],meta["modes"],meta["fixed"],meta["reference_peak"],meta["turn_caps"])
-    adapter(meta["protection_homotopy"],meta["true_inlet_lift"],meta["turn_caps"],material_complement.material_complement)(obj)
+    full_port=(source_port if port_source is None else port_source)(meta)
+    obj=model(cls,full_port,meta["requested_q"],meta["modes"],meta["fixed"],meta["reference_peak"],meta["turn_caps"])
+    lam,level,control=meta["protection_homotopy"],meta["true_inlet_lift"],meta["turn_caps"]
+    attach=adapter(lam,level,control,material_complement.material_complement) if core_builder is None else core_builder(lam,level,control)
+    attach(obj)
     with np.load(packet/"state.npz",allow_pickle=False) as z:
         x,y,p=z["x"],z["y"],z["p"]
     obj.initial(p);f=obj.flow(p[0]);yp=obj.fun(x,y,p)
