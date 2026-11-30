@@ -11,3 +11,9 @@
 旧81154B完整log及29466B open全部旧字、各历史链和未知责任由固定main及准确Git/SHA续读。仅续研究导航，所有科学原输入/结果/实际父不变，§1–6原字保留；继续原146/147和新148完整科学。
 
 本条公共Actions真实CLI pull于2026-11-30T13:29:22.414661+00:00至3f621a1b56d95c047bace2b0e6e9facaaaf6188d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 completed-old-relocation-inventory — Astra-larger-e4e2a2bf-20261126
+
+已结束Nov13三组88件搬运的重复files清单共享仍原位的完整逐项journal，原owned exit0/88读回、所有独有argv/参数/true/null与原科学生命期原样保留；整58136B逆恢复双哈希，净38183B。只换已结束行政旁本和添1362B恢复器，不读72MB数组、不改真正输入或科学结论。
+
+本条公共Actions真实CLI pull于2026-11-30T13:29:27.530909+00:00至80cb5f54799fdfba946e1314b9615fe189d6c575后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
