@@ -197,3 +197,5 @@
 - [R938宽rim、静肩与两个原缓冲度量在0.1D下的排除](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)：给一般两端法向/全径下界；旧静肩排任何容差，保原rim时两旧活动g各无精确根，需明确新完整输入。
 
 - [R938新reach排除新增：真硬件球与1e−6首长度](results/R938-the-stationary-shoulder-the-widened-rim-and-both-buffers-at-one-tenth-diameter.md)：原rim—锥直接违反法球（不依赖g），原首桥长度在要求的有限容差下已排；新完整物理输入须改变硬件布局及长度。
+
+[R935：长turn和两浅握持盘的完整新物质](results/R935-a-longer-turn-and-two-shallow-grips-for-one-tenth-diameter-reach.md)定义新g、真开缝和完整闭壳，旧G43只为物理试种；首次公开同g整壳求解同时控制新.1D采样球门，连续全域资格仍未证明。
