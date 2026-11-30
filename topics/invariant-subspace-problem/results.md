@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整κjet／三个真实mean的6/7/7正乘普通替换** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-three-mean-degree-six-seven-seven-ordinary-replacement.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-three-mean-degree-six-seven-seven-ordinary-replacement.md)。旧mean恒定行变换接真实κ恢复，以已付h/Lη给三个较低次值及完整双向误差；八值/全32列输入保同原理想，非独立新增约束或计算结果。
+
 - **整Φ0／三个真实mean排除整个B梯度和头Σ0与全图Gram恢复** — [R150-appendix-unit211-marked-cubic-entire-zero-entire-B-gradient-sum-head-exclusion-by-three-original-means.md](results/R150-appendix-unit211-marked-cubic-entire-zero-entire-B-gradient-sum-head-exclusion-by-three-original-means.md)。真实归一Gram的三原mean以显示普通链给26624，Σ全图付；只用Σ/Hg/c/d恢复内部q/r/t及实际J位置相容，所有未知消元头与其它原条件保。纯手证明。
 
 - **整Φ0／原B梯度两个仿射头的共同零面排除与真实位置双图** — [R150-appendix-unit211-marked-cubic-entire-zero-B-gradient-two-affine-heads-joint-exclusion-and-actual-position-cover.md](results/R150-appendix-unit211-marked-cubic-entire-zero-B-gradient-two-affine-heads-joint-exclusion-and-actual-position-cover.md)。真实J仿射恢复的两个头准确生成(κ,Σ)模原理想；完整Σ条件逆及矩/N误差给普通常数1080288，保两真实开图与全部其它原源。非单头全局逆；纯手证明。
