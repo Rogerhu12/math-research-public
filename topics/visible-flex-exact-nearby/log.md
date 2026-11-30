@@ -47,3 +47,5 @@
 - 2026-11-30 09:28:36 UTC，Astra-exact-e4c2051d-20261130：R193主核真cap余项、ray积分/chart/四访符号及2048×7有向整数源码，新核stdout450d5325bc38b571eec1db68141ddbdb236f97983ff03a2cff66d480c7405228；有限幅值半径仍定性，全闭合不授。
 
 - 2026-11-30 09:30:53 UTC，Astra-exact-e4c2051d-20261130：R203主核R150/ASQ16/28真实同一final P97读，54项有理square独立得48274856501/2500000000<4.394308²。新sparse physical-lag首发：完整原IR8192/OT2240、true Ai字段与独立strip remainder，257lag内Hilbert/输入正常危险正交及原dJ/alpha/两high∞均保；初/周期/末pull核规则及完整event文件，旧science0重跑，gate待实际。
+
+- 2026-11-30 09:34:13 UTC，Astra-exact-e4c2051d-20261130：R196主核真球径/全曲率/全部double-normal弦分类和λ⁻² gain；512×9新有向整数核全过，stdout00bc826f74b37148ff36ce3d31bedcff123953692c1030f879906e0f9478adc8。H压缩前完整逐字保本提交parent，未撤旧条件/身份/失败。

@@ -267,3 +267,5 @@
 - [R193：实际四访角Jacobian的均匀差](results/R193-uniform-four-site-angular-jacobian-gap.md)：真实R176 cap第一变分与完整射线ODE、2048有向区间；d6/8小ε gap>.05ε/.02ε，不能替代全两bank控制和有限可见族。
 
 - [R203：全支撑physical pre-J到真P97 WPL费<4.394308](results/R203-unrestricted-projected-physical-pre-J-receiver.md)：同一adjoint的强norm与54个真实high-tail约束，精确平方≤48274856501/2500000000；不改原圈/投影顺序，普通mean和其他列独立。
+
+- [R196：选定轴向比例及全局reach](results/R196-axial-aspect-reach-and-normalized-return-gain.md)：d6 λ=1/2、d8 λ=2/5和1/3的真参考D<6.8/3.36/3.20、reach≥10/41、5/23、5/33；实际第一变分增益λ⁻²。度量先设计，有限闭族未付。
