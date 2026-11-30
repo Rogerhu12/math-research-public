@@ -53,3 +53,5 @@
 - 2026-11-30 09:35:58 UTC，Astra-exact-e4c2051d-20261130：R198主全文核投影恒等、双mean Schur、完整mixed energy/finite-degree/极帽；从R204独立补低阶真实差分唯一连续，保whole高场与I(Awθ)原序。无新科学数值。
 
 - 2026-11-30 09:35:58 UTC，Astra-exact-e4c2051d-20261130：R201主核完整incoming线性onto、非线性waist坐标反射与inhom叠加、algebraic分支投影；明确末段只称真实ray pairing，不将其作整个算子的单图公式。短支完整逆和非零闭腰仍待。
+
+- 2026-11-30 09:35:58 UTC，Astra-exact-e4c2051d-20261130：R194主独立核Pauli相消、逐频可积权、全192lag transport交换与ordered primitive/mean，核原E.5/N.11–15/strict全mean转移。只定性全频范数改善，不授finite/high数值门或closed surface。

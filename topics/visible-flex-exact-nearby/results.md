@@ -273,3 +273,5 @@
 - [R198：任意小Sobolev驻波的真镜像半球](results/R198-finite-longitude-reflecting-sobolev-hemispheres.md)：用完整辅助局部系统与exact parity projection构造、双backward mean、同极端与低阶唯一连续；物理incoming是输出，非零闭腰/振幅未付。
 
 - [R201：真反射值域与两径向分支的完整因式](results/R201-exact-reflected-range-and-radial-branch-factorization.md)：在同真实线性cap/极端上证明RUR=U⁻¹和s=(I+UR)s_o，保mean及长支；给实际两bank方程值域身份，不授控制逆。
+
+- [R194：全真实负转折的分数阶增益](results/R194-fractional-negative-turning-layer-gain.md)：G=I+bσy精确消外层logΛ项，逐频θ与全drift/primitive/mean保；root H^-5/6⊕H^-7/6、任意插入H^-5/6⊕H^-1，数值常数另付。
