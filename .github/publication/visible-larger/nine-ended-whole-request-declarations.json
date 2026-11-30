@@ -1,0 +1,575 @@
+{
+  "schema": "ended-publication-protocol-and-input-lineage-members-v1",
+  "basis": "037422276d5a7479bceee636265a900f7bf7afdc",
+  "scope": "Nine dated actually returned scientific workers or groups with original process/terminal evidence; only separately published administrative delivery summaries are represented. No original numerical input, request, parameters, terminal note, observer, early failure, prepared or unknown lineage object, original or returned source is changed. Old direct references to prepared predecessors, true runtime state and all conclusions are left as literals. This reuse is separate from the 44-completed-deliveries administrative source roster published in cb20954e4b84d868cec5cf70551f19c95b926f55.",
+  "registry": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-44-ended-deliveries-exact-original-byte-identities.json",
+    "git_blob_sha": "4f868e5cdfcaa45e9247920a6a6575d16c73bd84",
+    "bytes": 50586,
+    "sha256": "9d21c225acd4795204620b79d2a74099c4f56f53089d7414417276723db8f802"
+  },
+  "rows": [
+    {
+      "n": 74,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run74-complete-full-angular-codazzi-shell-delivery.json",
+        "name": "run74-complete-full-angular-codazzi-shell-delivery.json",
+        "bytes": 12173,
+        "git_blob_sha": "2eadab3bbc3b0d85ff923cc11b53c83c83830996",
+        "sha256": "feb594592cfa165fac3d008b9abad81ff53f9a78da113c5bd8c5c612affd8318"
+      },
+      "bytes_saved": 4847,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run74-full-angular-codazzi-shell-request.json",
+        "bytes": 27943,
+        "git_blob_sha": "00dc24517f402e2bcc3aadc6bee5411d3189d3c9",
+        "sha256": "d5dad650305643a79599cdfae88c1bb080dd4cb7087ec26f6f855d57fe696ed1"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 24726,
+        "sha256": "241a300ea760550b8c1220c789db41e93afbb24370d52469acab13d79708135c",
+        "git_blob_sha": "681567beb6101a0a549f8ea4925ab1ee486b5334"
+      },
+      "run": "46209779968",
+      "attempt": 1,
+      "source_commit": "5a36b446a953325fab21a13f0e17879a66c8e21e",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          320
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          540
+        ],
+        [
+          "/fixed_analytic_target",
+          "/direct_input_lineage",
+          4525
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run74-three-shells-continuous-support-and-finite-terminals.md",
+        "name": "2026-11-29-run74-three-shells-continuous-support-and-finite-terminals.md",
+        "bytes": 11646,
+        "git_blob_sha": "65737510830dc0114167afae01e2ac43ae167bb5",
+        "sha256": "8e81b75062a05555a08932a52398f132ef19390f10f8d75018625c37dc9ba699",
+        "process": "Original scientific PID 2834 returned 0 at 2026-11-29T01:34:13Z."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run74-complete-full-angular-codazzi-shell-delivery.json",
+        "name": "run74-complete-full-angular-codazzi-shell-delivery.json",
+        "bytes": 7326,
+        "sha256": "5723c7ce93b65f8ca0e7d9c0ba7c2787ff2de5b73ae3017d7e698bc8748d94d0",
+        "git_blob_sha": "42f487dea8e8c8b6295575745c0c886d52656416"
+      }
+    },
+    {
+      "n": 75,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "name": "run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "bytes": 13503,
+        "git_blob_sha": "d67bb0f8c0ead5889185767850a3e6c5ad04c159",
+        "sha256": "24abc173c63041ebe3f0c3d7a248f2105c8a3afd5c1792d5557c8c8f0d49889e"
+      },
+      "bytes_saved": 5999,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run75-parity-gauss-kernel-shell-request.json",
+        "bytes": 30327,
+        "git_blob_sha": "d727544c61784137378491832d91bcfce4f1e19a",
+        "sha256": "135b43a822033e936c00b536037569450aa5155d5170b9da72286d200cb6577f"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 27128,
+        "sha256": "e2369dac5628dac6f8fccdee7c73445085e2d2e4263e1ed70181cb6ed24e6657",
+        "git_blob_sha": "786e76b8c3c0b8577c92a58236620e63904b6a62"
+      },
+      "run": "46210425774",
+      "attempt": 1,
+      "source_commit": "45c94cb162943e50cbcf6acefd7c8ef76b5b37de",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          322
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          646
+        ],
+        [
+          "/fixed_analytic_target",
+          "/direct_input_lineage",
+          5569
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run75-three-shells-continuous-support-and-finite-terminals.md",
+        "name": "2026-11-29-run75-three-shells-continuous-support-and-finite-terminals.md",
+        "bytes": 12946,
+        "git_blob_sha": "fcc6fd4ec251866e99c09722e4879678ff02aa1c",
+        "sha256": "42da512709884762a562cb6a1c6b1a344e3db2ded4868ae216a0f446a4884535",
+        "process": "Original scientific PID 2798 returned 0 at 2026-11-29T01:42:08Z."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "name": "run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "bytes": 7504,
+        "sha256": "e8ea6ee65630184c4d83ccbf840306d948bcacf7c0fa969f0e68ffb76a66d5c9",
+        "git_blob_sha": "7903c5f98424f123f12ac0bd51ed440530ea8607"
+      }
+    },
+    {
+      "n": 76,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run76-complete-conformal-inverse-shell-delivery.json",
+        "name": "run76-complete-conformal-inverse-shell-delivery.json",
+        "bytes": 6715,
+        "git_blob_sha": "0037bf057ca23248bc4389f2008178338751b1c7",
+        "sha256": "c7fe465137057bbfdefb9646ac51f5fdb87347d5b02e7f2b37118e210f353c99"
+      },
+      "bytes_saved": 583,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run76-conformal-inverse-shell-request.json",
+        "bytes": 32075,
+        "git_blob_sha": "6e41c1acf84c71cf05638c356817d1d6dd862893",
+        "sha256": "fb17c560b129b3fc4bc5c8e241b1d3dccbbbcdd3281e6628bc97c2522afa4f32"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 22598,
+        "sha256": "c92c8a051689ad11d4297d1d8b0821bc7986dbf24ac0d532f83a30454057cc66",
+        "git_blob_sha": "a9b8f16371cfa6b29dfa25288a9b0485ad94b2f7"
+      },
+      "run": "46212626407",
+      "attempt": 1,
+      "source_commit": "610c7e7a716f2f05ff7506e1b1d046fcecd6f2aa",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          314
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          723
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run76-full-conformal-shell-terminal-conclusions.md",
+        "name": "2026-11-29-run76-full-conformal-shell-terminal-conclusions.md",
+        "bytes": 18141,
+        "git_blob_sha": "96dee9c07efba839d66d84e4bcda9a3230788d3e",
+        "sha256": "510ef2103a1b47a88c5e51b59a1f532bba54286d189e1345014f0deda7edb075",
+        "process": "Original scientific PID 2797 returned 0 at 2026-11-29T02:08:47Z."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run76-complete-conformal-inverse-shell-delivery.json",
+        "name": "run76-complete-conformal-inverse-shell-delivery.json",
+        "bytes": 6132,
+        "sha256": "5f6d59e496ce81af759504a0dfe559d35d4cea83d89dad005c2668c3d75c4350",
+        "git_blob_sha": "99ee6b4b6ae2731f0c07bd7590229e51cdadccb8"
+      }
+    },
+    {
+      "n": 79,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run79-complete-conformal-spectral-shell-delivery.json",
+        "name": "run79-complete-conformal-spectral-shell-delivery.json",
+        "bytes": 19502,
+        "git_blob_sha": "b6e4fead28713b7dfb3679dbad6bb19a762d20bd",
+        "sha256": "20e6b2de4dc2d65a3faad64b19accaecd9c6eeed1585d343510490b978df97c2"
+      },
+      "bytes_saved": 7643,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run79-conformal-spectral-shell-request.json",
+        "bytes": 38024,
+        "git_blob_sha": "2f158ac42d40e87ec03fda21dccb2492b0a8c2f8",
+        "sha256": "9ff91fffb135cd938ecca918d39549f472372ac61065b842240eb4157af831f8"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 38105,
+        "sha256": "25a0206221115b045f7e4f23624cc36e01bb3e0c2cb01326efa2a22a1878f34e",
+        "git_blob_sha": "c0bb27707eec24d36ca19eba577debc281abdd0a"
+      },
+      "run": "46219071745",
+      "attempt": 1,
+      "source_commit": "624bb403ec039f62f20462df2d6f52cf7c271ea7",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          316
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          778
+        ],
+        [
+          "/direct_input_lineage",
+          "/direct_input_lineage",
+          6573
+        ],
+        [
+          "/compact_readout",
+          "/compact_readout",
+          585
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run79-complete-endpoint-restoration-failure-and-shell-outcomes.md",
+        "name": "2026-11-29-run79-complete-endpoint-restoration-failure-and-shell-outcomes.md",
+        "bytes": 5595,
+        "git_blob_sha": "52ab448b824ef3a95453fa5185b757f9e256fcd1",
+        "sha256": "7ceef1ff955e7eee5d7bc33d6f4f3fbb79cbca00d8200694762e21c114acf97b",
+        "process": "Original scientific PID 2706 returned 0 at 03:12:51Z."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run79-complete-conformal-spectral-shell-delivery.json",
+        "name": "run79-complete-conformal-spectral-shell-delivery.json",
+        "bytes": 11859,
+        "sha256": "c26d891d6a10de15bd6a692c9ada1283c2f9d69182c9a11ea44e1f4bfb42a38d",
+        "git_blob_sha": "32e883dc6fcbd3cca10c16c971ffbae47d2dc7c7"
+      }
+    },
+    {
+      "n": 99,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-delivery.json",
+        "name": "run99-safe-five-arc-physical-torus-delivery.json",
+        "bytes": 10641,
+        "git_blob_sha": "31b4e80d137291189f1a8487ee89d9925636c954",
+        "sha256": "444f97b3bea44da71230e4e13e4966d20f66ccbf4ac36ef9fbd7689a6a054602"
+      },
+      "bytes_saved": 1917,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-request.json",
+        "bytes": 44310,
+        "git_blob_sha": "33078602b46f51ce227238f0d63a0d3dd77984b3",
+        "sha256": "d62834bcd0ae7028dbf30a409c3a7b7863f3650a4e46eed84a125df67ffc1ce0"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 38475,
+        "sha256": "f619d6040bd0435b8cbf8652351aa00f29cc1acaac9517debc9baa9a28d4ee41",
+        "git_blob_sha": "ba5e0e4ae0f121cd881fe67434a067d3be4af403"
+      },
+      "run": "46232275499",
+      "attempt": 1,
+      "source_commit": "d32b06c52bf963244eeef63477653e13911d5d93",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          416
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          530
+        ],
+        [
+          "/direct_input_lineage",
+          "/direct_input_lineage",
+          995
+        ],
+        [
+          "/compact_readout",
+          "/compact_readout",
+          585
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run99-actual-three-terminal-returns-and-safe-moment-loss.json",
+        "name": "2026-11-29-run99-actual-three-terminal-returns-and-safe-moment-loss.json",
+        "bytes": 5136,
+        "git_blob_sha": "077463afe1a871ef7f558cb0b03edc8bec2ca4d1",
+        "sha256": "a470f77077bbeddf842366e605b7aded054f8ef946bf27e7d0863ea1e128d7a8",
+        "process": "Official original report records child PID 2561, exit 0, and finished 2026-11-29T07:06:52Z."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-delivery.json",
+        "name": "run99-safe-five-arc-physical-torus-delivery.json",
+        "bytes": 8724,
+        "sha256": "d6cf56fcb93bca6a9591713b465b7d30457373b25fc282d208e35e5a49b1d7f8",
+        "git_blob_sha": "8fea893494e2e67677e429b5705803bbc91e6e74"
+      }
+    },
+    {
+      "n": 105,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-delivery.json",
+        "name": "run105-finite-polynomial-core-torus-delivery.json",
+        "bytes": 9484,
+        "git_blob_sha": "8bd81d22cce23d0e197877bf7c5f1b0bfc2df0f1",
+        "sha256": "1c5bda64da920579bc5cccb117e64646d4fdb8d2ab3a40e04fc7690c40588df5"
+      },
+      "bytes_saved": 1016,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-request.json",
+        "bytes": 44144,
+        "git_blob_sha": "08862e9592299d6768a15662e42ea04d345d2599",
+        "sha256": "e6e68ed1ea881d74316c04cf7559b4646191607c6d9f389423a52240124f0259"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 39059,
+        "sha256": "55e1c93c1c11915d8755fe9364f3339f6820c33a3f58c9c0f72adf139b3c5f85",
+        "git_blob_sha": "407a564c278ae7c94cfcb62a86cfc7c9e5bc7450"
+      },
+      "run": "46235375156",
+      "attempt": 1,
+      "source_commit": "8843adab72f1790ce4c4e9fc157dec3d72c0456e",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          343
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          614
+        ],
+        [
+          "/compact_readout",
+          "/compact_readout",
+          585
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run105-natural-polynomial-core-and-whole-torus-terminal-conclusions.json",
+        "name": "2026-11-29-run105-natural-polynomial-core-and-whole-torus-terminal-conclusions.json",
+        "bytes": 6779,
+        "git_blob_sha": "5fe88a1e0e309bf8ee7eb90daa44347aa05060c3",
+        "sha256": "eb7674c203256ccd4ff93e17e4dc7ee027f34fa3d4608139691025f34cdd9866",
+        "process": "Original terminal scope explicitly records natural return and successful worker and publisher; incomplete terminal phase coverage remains as documented."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-delivery.json",
+        "name": "run105-finite-polynomial-core-torus-delivery.json",
+        "bytes": 8468,
+        "sha256": "174aa265584d13211132191a969354f1f9fb7c3583cd974f48effaeb4ed82402",
+        "git_blob_sha": "68c99158cdd4f472ebfe63c73433c710f9e7aebc"
+      }
+    },
+    {
+      "n": 108,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-delivery.json",
+        "name": "run108-retained-four-mass-torus-delivery.json",
+        "bytes": 9810,
+        "git_blob_sha": "eae0c5a1a0a30294bc9ab9735cdad8a22d9ab094",
+        "sha256": "d4621c22411ed6f2453f794ee4a23921966fa7eff82c6e95f8b216706fef1f0b"
+      },
+      "bytes_saved": 2287,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-request.json",
+        "bytes": 47327,
+        "git_blob_sha": "5412703f0f4837d35e8f81624de5e7f6642c0fcd",
+        "sha256": "f43b2533a1e4654fc2c7908309a50c07b1139181151d43f3862269f6239202b3"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 42043,
+        "sha256": "cf8e600e0c8e20b2b7ad8431a86c35f3144cc89b9fa9b9bacdae99943f1efa2c",
+        "git_blob_sha": "47577ce7ff5ceec53aeae2f56de373520bd69567"
+      },
+      "run": "46240685107",
+      "attempt": 1,
+      "source_commit": "9063fb65d7cc905f13ec79fddccd51ca1f828cd5",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          401
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          834
+        ],
+        [
+          "/direct_input_lineage",
+          "/direct_input_lineage",
+          1075
+        ],
+        [
+          "/compact_readout",
+          "/compact_readout",
+          585
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run108-official-end-and-physical-results.json",
+        "name": "2026-11-29-run108-official-end-and-physical-results.json",
+        "bytes": 8505,
+        "git_blob_sha": "c3c08598a4d494b112e204665030e11329405118",
+        "sha256": "b9ad76522d008bf7ec4995b593d1f57499925e7f58cbf891857189d4c2c4e49b",
+        "process": "Original scientific_entry PID 2818 exit 0."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-delivery.json",
+        "name": "run108-retained-four-mass-torus-delivery.json",
+        "bytes": 7523,
+        "sha256": "a980bbf2d3f963b4b3c2380d0e11d86cdddee331e8a70fff3a10de5a44251998",
+        "git_blob_sha": "96b507ff821a981b8104f320891a930cd032afc7"
+      }
+    },
+    {
+      "n": 109,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-delivery.json",
+        "name": "run109-true-anchor-covariance-torus-delivery.json",
+        "bytes": 10391,
+        "git_blob_sha": "ad67b4aa478d2820c4900f250202d3d3ed00c8d0",
+        "sha256": "ea7289d6d33a154ef85ea9bb606ca2947e06d5c6876fbb87e69e5e69c998d395"
+      },
+      "bytes_saved": 2647,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-request.json",
+        "bytes": 49420,
+        "git_blob_sha": "ccca762afe4ad6ae8836ae9767055c114f6f0682",
+        "sha256": "3418c3e914081171a25d77a8d980feb13f8ac2dcd509748e0bfc540174572e75"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 43880,
+        "sha256": "abbb508d9d17936b5deb13b4ed1ed1bb3530d812abb77afd4d8e1b2e6dce71fa",
+        "git_blob_sha": "2c82be6b5ca3527c1fb9552ac4365fc8ee2ab00c"
+      },
+      "run": "46240787162",
+      "attempt": 1,
+      "source_commit": "d2f7383a022f0e36d3ad2427e29a77eef96f3386",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          424
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          1148
+        ],
+        [
+          "/direct_input_lineage",
+          "/direct_input_lineage",
+          1099
+        ],
+        [
+          "/compact_readout",
+          "/compact_readout",
+          585
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run109-official-end-and-physical-results.json",
+        "name": "2026-11-29-run109-official-end-and-physical-results.json",
+        "bytes": 8581,
+        "git_blob_sha": "19433d6469ad1a2f54ee8f6315714a4030db183b",
+        "sha256": "a957d0f3b19c5249263343c7b55b26c4fe83cbdd6b857eaf2816c2767303239f",
+        "process": "Original scientific_entry PID 2577 exit 0."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-delivery.json",
+        "name": "run109-true-anchor-covariance-torus-delivery.json",
+        "bytes": 7744,
+        "sha256": "cfb04a49884991c925aea2f83f09b9375ce800b4b9adc7873a54d890cdb220ca",
+        "git_blob_sha": "78ab066f5aff41fbfe29711d8d17a249188dc440"
+      }
+    },
+    {
+      "n": 116,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-delivery.json",
+        "name": "run116-signed-area-normal-spheres-delivery.json",
+        "bytes": 7881,
+        "git_blob_sha": "175ca0f06a23e49a8271fcfa197c5f0e26fdc190",
+        "sha256": "bb9fadfd70739076b78b6cc8dc9ce423077a4685fe0d64f8f030fbbdfaefeea9"
+      },
+      "bytes_saved": 645,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-request.json",
+        "bytes": 14387,
+        "git_blob_sha": "8e92ae1ef0869310ff91aba497c70f7c1adc6db4",
+        "sha256": "1da602746ca55e55b0c6d0114fc09ab87e2a19a3d2db2cc16ad5de6ac50cdb9d"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 15347,
+        "sha256": "8604623fbb2b0efca7fc66ad26b0e09c1163a7e214277225b7e79dda52c62045",
+        "git_blob_sha": "c50b9152979fefe77dbbf0233e470dfb4438a967"
+      },
+      "run": "46255233533",
+      "attempt": 1,
+      "source_commit": "db4bac3027e797730b23ecc8b96e46d49ff136c3",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          334
+        ],
+        [
+          "/budget",
+          "/original_budget",
+          748
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run116-repaired-signed-sphere-natural-terminal.json",
+        "name": "2026-11-29-run116-repaired-signed-sphere-natural-terminal.json",
+        "bytes": 4711,
+        "git_blob_sha": "f9e067651e9d3d91a18fed871e63ac39d4388163",
+        "sha256": "34e27e8d40e7f30d579b81d0d10c934228e308f997b9efaa9c030f170feb1698",
+        "process": "The repaired run original official.scientific_child.returncode is 0; the earlier separate failed run is unchanged."
+      },
+      "new_note": {
+        "role": "Concluded administrative delivery protocol members supplied by complete original request",
+        "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-delivery.json",
+        "name": "run116-signed-area-normal-spheres-delivery.json",
+        "bytes": 7236,
+        "sha256": "90f6d84317be65261e9266076879bf0eb8e29ed346cda8893336c2e718b1bb9c",
+        "git_blob_sha": "fde89ba517b8d77e76a621b12e54a2ffad77f0a5"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+        "name": "restore_completed_publication_metadata.py",
+        "bytes": 12545,
+        "git_blob_sha": "91bf423b37b027a6c49d9222eaeb69c09efdbee8",
+        "sha256": "89141c45750e5009c7cf138d287221611f12b705478a4bde21d73cf1b1daa9d8"
+      },
+      "new_note": {
+        "role": "Compatible previous and original delivery protocol declaration reader",
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+        "name": "restore_completed_publication_metadata.py",
+        "bytes": 14502,
+        "sha256": "4708cbf07816942ceeac4053827c6b2f0ee590711c54a0156b464ec516759c60",
+        "git_blob_sha": "331f79cd727961c45e94fcbd42051bc92ddeb7e6"
+      },
+      "bytes_saved": -1957,
+      "scope": "Retains the old optional member-pointer scope and original external registry. The new outer step verifies all bytes and both hashes of the previous full representation first, then performs the original reader unchanged."
+    }
+  ],
+  "net_topic_if_all": 25627,
+  "complete_original_inverse": "For each full-protocol scope, direct token-identical values were compared in the independently hash-verified original scientific request. The new representation decoded to the entire prior public compact delivery, then the outside-original 44-report source/subtree references were independently decoded using all original complete request/parameters: all nine complete originally registered UTF-8 byte lengths and SHA-256s matched. The reader checks the intermediate SHA256 and Git and preserves the old typed pointer argument interface."
+}

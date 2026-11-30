@@ -1,0 +1,435 @@
+{
+  "schema": "seven-earlier-naturally-ended-delivery-declarations-v1",
+  "required_prior_spec_git_blob_sha": "e844c85c75cc6218afd2f8b22540f2efbcef00ff",
+  "basis": "037422276d5a7479bceee636265a900f7bf7afdc",
+  "registry": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json",
+    "commit": "f552ff2ce1588d0206f8b5493b6850053013d389",
+    "bytes": 21821,
+    "git_blob_sha": "c84c2cf2471ff6c48a901b527986d4aa42fd3f80",
+    "sha256": "99cf01cb3bed24e23fdb78f7efc6c6de0940d75b385fbe1209da4e1858a1197a"
+  },
+  "scope": "Only the completed independent clerical delivery copies of Run50,51,65,66,67,68,71. All seven have both official successor completion metadata and original actual zero-exit or full natural child evidence. Source requests, old scientific artifacts, numerical and status data, prepared/unknown members and all actual source/parameter files remain literal and unchanged. Run IDs here are the original production runs, not numbered historical retention registries. Both whole inverses were verified separately against each previously public byte string and its recorded original hash and size.",
+  "rows": [
+    {
+      "n": 50,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run50-complete-short-tube-source-and-launch-delivery.json",
+        "name": "run50-complete-short-tube-source-and-launch-delivery.json",
+        "bytes": 10050,
+        "git_blob_sha": "e9a8b6a5870489c56296bef978e7382a9dde09ed",
+        "sha256": "986c6eebbb684ad5c58ecab1b9e3985c2b09dbde7b60def17365307a56ef06f1"
+      },
+      "bytes_saved": 2070,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run50-short-tube-request.json",
+        "bytes": 25116,
+        "git_blob_sha": "88015da9c4acdc5ffe4e35e14caffc5c1b22ced6",
+        "sha256": "7910c856e05ca46dc95705b1ffb9a0072ab0d722bbc15a3a06b197b07bc2469c"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 27294,
+        "git_blob_sha": "571a6e453fd0147de3466795fcab5f206651fa68",
+        "sha256": "249f5b39dc3dd818f8d0dcddfa07a3c492062cbf2787ab568458dd7355514f9c"
+      },
+      "run": "46176264056",
+      "attempt": 1,
+      "source_commit": "9e39ae795946bff651e68b576291512e8c7a2028",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/mathematics",
+          "/direct_input_lineage",
+          2428
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/run50-short-tube-46176264056-1.json",
+        "name": "run50-short-tube-46176264056-1.json",
+        "git_blob_sha": "605c7250e2d95716840c047e9136719e8ed6a1d7",
+        "bytes": 14670,
+        "sha256": "d34d759d2e44ae735aec6b57ce73c2a136843398d1b94e47be506019521f8192",
+        "process": {
+          "child_pid": 2576,
+          "child_returncode": 0,
+          "child_returned_utc": "2026-11-28T21:06:01Z"
+        }
+      },
+      "new_note": {
+        "role": "Closed original administrative delivery with exact request protocol copies shared",
+        "path": "topics/visible-flex-larger-amplitude/computations/run50-complete-short-tube-source-and-launch-delivery.json",
+        "name": "run50-complete-short-tube-source-and-launch-delivery.json",
+        "bytes": 7980,
+        "sha256": "dbfdf7cea1c9c0befa903b45b6999bffdc2e3f5bf945edd9565411ebf8d25789",
+        "git_blob_sha": "d3b7938c4b99c2ba16fc18ce8094ea4df326dab8"
+      }
+    },
+    {
+      "n": 51,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run51-complete-circular-free-ring-source-and-launch-delivery.json",
+        "name": "run51-complete-circular-free-ring-source-and-launch-delivery.json",
+        "bytes": 10176,
+        "git_blob_sha": "f3071174bcffbbdeca3ae9b36babd71f2e5df484",
+        "sha256": "32927c9b27950a879097fcbdfdd5241e5b325e4482b4a96a474cc8e9cf30f394"
+      },
+      "bytes_saved": 2077,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run51-circular-free-ring-request.json",
+        "bytes": 25490,
+        "git_blob_sha": "0c1ac0f8315aeefcbb8760ac730971f1fe01b581",
+        "sha256": "4970e3a9642a4d5d17421f96ea52811447d244de51d534d06aca9426099397ee"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 27157,
+        "git_blob_sha": "4c0eaf7c7af1659f9c575eba47b3b47249a8ee1c",
+        "sha256": "7294b065cf473f976913b9cbabcc67fc33e2aae00347de9ce898f5d6b25f4f6b"
+      },
+      "run": "46178008636",
+      "attempt": 1,
+      "source_commit": "a1ada65fca2f77740f7021e4337c6a2840f211e7",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/mathematics",
+          "/direct_input_lineage",
+          2435
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/run51-circular-free-ring-46178008636-1.json",
+        "name": "run51-circular-free-ring-46178008636-1.json",
+        "git_blob_sha": "990d4c0feee29a0724fd25922dc3b32f5668b986",
+        "bytes": 15285,
+        "sha256": "9ae0c28dca2fa48914850326d26819876e5d73539b7b8eec79a0c502880788db",
+        "process": {
+          "child_pid": 2857,
+          "child_returncode": 0,
+          "child_returned_utc": "2026-11-28T21:45:21Z"
+        }
+      },
+      "new_note": {
+        "role": "Closed original administrative delivery with exact request protocol copies shared",
+        "path": "topics/visible-flex-larger-amplitude/computations/run51-complete-circular-free-ring-source-and-launch-delivery.json",
+        "name": "run51-complete-circular-free-ring-source-and-launch-delivery.json",
+        "bytes": 8099,
+        "sha256": "63d46333704c768fa391cf20ff3f856d219424ef0b9de931876a697c024a0508",
+        "git_blob_sha": "41a9aeafea6d5a19540217a039d70ca9b1d90e82"
+      }
+    },
+    {
+      "n": 65,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run65-complete-balanced-crowns-negative-waist-delivery.json",
+        "name": "run65-complete-balanced-crowns-negative-waist-delivery.json",
+        "bytes": 4436,
+        "git_blob_sha": "8ba05978025030e9463da9ccde3256aebb2e03b3",
+        "sha256": "3b71e5a1f5d4a650268293c0ae56bc4b5ae7de8b4d427528a308fe6b557e1c48"
+      },
+      "bytes_saved": 423,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run65-balanced-crowns-negative-waist-request.json",
+        "bytes": 22335,
+        "git_blob_sha": "5bbdcec2adafc836b24f1905d48df10f4e51e625",
+        "sha256": "e4078c59f37ea142628ecd7a70be4537b8662195cdc55e5c647becd50b0f4e43"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 15350,
+        "git_blob_sha": "5672bd29a5a47c3831c35e5c363f28f7c23652e3",
+        "sha256": "30c457871d15287fcc5d16654df6e15af7889e784626584925c68b8281fa1642"
+      },
+      "run": "46201968538",
+      "attempt": 1,
+      "source_commit": "9d544cc07a7ec469c51199efaea80001f2381a01",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          342
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          535
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md",
+        "name": "2026-11-29-run65-balanced-crowns-whole-sphere-terminal.md",
+        "git_blob_sha": "ed2899a422418f93ebe7d76b525d9ae71f7e9950",
+        "bytes": 3006,
+        "sha256": "79f10a5948a255a8629e8f896ff70bb3198af80ae890c1cb8d88f6ffa5705fc7",
+        "process": "The original receipt records wrapper PID 3824 exit zero and terminal returns for all four child families."
+      },
+      "new_note": {
+        "role": "Closed original administrative delivery with exact request protocol copies shared",
+        "path": "topics/visible-flex-larger-amplitude/computations/run65-complete-balanced-crowns-negative-waist-delivery.json",
+        "name": "run65-complete-balanced-crowns-negative-waist-delivery.json",
+        "bytes": 4013,
+        "sha256": "62900959d194dbd95276c64c5003247391b707b9a9cdb649b886e9d52eff5023",
+        "git_blob_sha": "da8ba7384ff4e822f24c97c2fa854c3054903697"
+      }
+    },
+    {
+      "n": 66,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run66-complete-halfturn-darboux-delivery.json",
+        "name": "run66-complete-halfturn-darboux-delivery.json",
+        "bytes": 5441,
+        "git_blob_sha": "77fecd979bb48a27ac92a0ae2f03f953fdc65a5f",
+        "sha256": "1a978bf7f779b897add2edc312ca1f842fbea4d089c2ed89ed92e19756f5cb72"
+      },
+      "bytes_saved": 2076,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run66-halfturn-darboux-request.json",
+        "bytes": 19812,
+        "git_blob_sha": "c295170ecbee27c939e0b29ee08f559cd68fd2a5",
+        "sha256": "3390088417102353a44f6b5b5bebfb923cb613a0495a81c79efe3c9e7af6c5ac"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 16279,
+        "git_blob_sha": "a266c48314efc602316276b063ed36c593beb18a",
+        "sha256": "3af55ba3c5c75ac55a1e9415078e69e98afc45f67d854efab518c294515a9c55"
+      },
+      "run": "46200027573",
+      "attempt": 1,
+      "source_commit": "17b2cfba2ead8c3d1beb5c345cc8759d90151d04",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          300
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          401
+        ],
+        [
+          "/fixed_analytic_target",
+          "/direct_input_lineage",
+          1912
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/run66-halfturn-darboux-46200027573-1.json",
+        "name": "run66-halfturn-darboux-46200027573-1.json",
+        "git_blob_sha": "aee1f3465dd3a14bc7d7a138b0cbcc3a309346a6",
+        "bytes": 5730,
+        "sha256": "4a67481508968ff600063abbcf3034be9c920e841af34336ba84dd9a0e52b3ef",
+        "process": {
+          "child_pid": 2696,
+          "child_returncode": 0,
+          "child_returned_utc": "2026-11-28T23:22:57Z"
+        }
+      },
+      "new_note": {
+        "role": "Closed original administrative delivery with exact request protocol copies shared",
+        "path": "topics/visible-flex-larger-amplitude/computations/run66-complete-halfturn-darboux-delivery.json",
+        "name": "run66-complete-halfturn-darboux-delivery.json",
+        "bytes": 3365,
+        "sha256": "2c3595a7ea0b034e47945b7d91cd7293bb496dfcb8922c88083abf8892884411",
+        "git_blob_sha": "ed2f820e0029d5b74194329a7fef8915c5af385c"
+      }
+    },
+    {
+      "n": 67,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run67-complete-longitude-transport-delivery.json",
+        "name": "run67-complete-longitude-transport-delivery.json",
+        "bytes": 5849,
+        "git_blob_sha": "984f5ae662a340965aeeda499c17b880b8ceebaf",
+        "sha256": "3ed367961bd06e5b2a2a74794e1d1cd4adcc45f75c8ec2f6c2bc030f4f90edcb"
+      },
+      "bytes_saved": 1958,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run67-longitude-transport-request.json",
+        "bytes": 22275,
+        "git_blob_sha": "224a1e084ef6e1226f16034ab4085505a2489498",
+        "sha256": "60341829bd91f378172951cc603818252decf932f898d28df0f0b815215e0b8b"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 19390,
+        "git_blob_sha": "8159051951407350b9fbabfb25c6856d95a038cd",
+        "sha256": "37d6794be3cfd454d85b62c5b7026692a1b51126a3533ce6517043e7d46f1ef8"
+      },
+      "run": "46202078993",
+      "attempt": 1,
+      "source_commit": "f646e9c0ee41d47bb8428e9990209a2c9ffa7d89",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          306
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          514
+        ],
+        [
+          "/fixed_analytic_target",
+          "/direct_input_lineage",
+          1675
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run67-three-longitude-transport-tori-terminal.md",
+        "name": "2026-11-29-run67-three-longitude-transport-tori-terminal.md",
+        "git_blob_sha": "b7dff1fc54ce440fe5903dfad413850fc4e36542",
+        "bytes": 7132,
+        "sha256": "3811dc0a372f68029f8cb16c8ad22765a593b16e43fcab48a515878c33349bdc",
+        "process": "The original scientific PID 3112 exited zero at 2026-11-29T01:08:22Z."
+      },
+      "new_note": {
+        "role": "Closed original administrative delivery with exact request protocol copies shared",
+        "path": "topics/visible-flex-larger-amplitude/computations/run67-complete-longitude-transport-delivery.json",
+        "name": "run67-complete-longitude-transport-delivery.json",
+        "bytes": 3891,
+        "sha256": "aa150cffa07b00db2f65de80397f46ac369c709fe6837fb94519a9587b3c19fa",
+        "git_blob_sha": "6aa0a88def046b9efd88cbab18e0c4d11ec089c5"
+      }
+    },
+    {
+      "n": 68,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run68-complete-joint-periodic-quarters-delivery.json",
+        "name": "run68-complete-joint-periodic-quarters-delivery.json",
+        "bytes": 7126,
+        "git_blob_sha": "ae8c783b0deacf6f88e1a3711efce15f45671e49",
+        "sha256": "34e354356b709c37ff8cfade5c179e6acaebb135373078a9a433f781362a162a"
+      },
+      "bytes_saved": 2993,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run68-joint-periodic-quarters-request.json",
+        "bytes": 30265,
+        "git_blob_sha": "4da0bb6d35f85ed56c90a1e1ee99bdbb70c33883",
+        "sha256": "71a4816a63780c17bb9a979dffc33fd9c33567488058102a55001749a4ccdd74"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 23004,
+        "git_blob_sha": "20168e54626e80df2c0133d4d1a10a6aed6b5feb",
+        "sha256": "02b15c47e1ca639ac82b8fee875f9d482e4a272e7020d51f15b7c8a88c1c211e"
+      },
+      "run": "46203673392",
+      "attempt": 1,
+      "source_commit": "1f76f9b90902814d6884d57f986b56df4156e08a",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          350
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          649
+        ],
+        [
+          "/direct_input_lineage",
+          "/direct_input_lineage",
+          2530
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-R810-run68-whole-natural-receipt-and-finite-results.json",
+        "name": "2026-11-29-R810-run68-whole-natural-receipt-and-finite-results.json",
+        "git_blob_sha": "ccf73b036bb53053a5fce27648785e57d0a09635",
+        "bytes": 4296,
+        "sha256": "6c66d431740502d620dfa79016c716f0bc9a255044a3893ff81cd4be3e689ae0",
+        "process": "The original supervisor PID 2799 returned 0 at 2026-11-29T04:21:37Z and original scientific step succeeded."
+      },
+      "new_note": {
+        "role": "Closed original administrative delivery with exact request protocol copies shared",
+        "path": "topics/visible-flex-larger-amplitude/computations/run68-complete-joint-periodic-quarters-delivery.json",
+        "name": "run68-complete-joint-periodic-quarters-delivery.json",
+        "bytes": 4133,
+        "sha256": "a4c9c8d62a2f3dd141c806bf0c2b62ae6bac05ec228146d4db442dcaf7677736",
+        "git_blob_sha": "643c533d7dc94f5fc41a2564f13544ce2b747c68"
+      }
+    },
+    {
+      "n": 71,
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run71-complete-darboux-finite-shell-delivery.json",
+        "name": "run71-complete-darboux-finite-shell-delivery.json",
+        "bytes": 10881,
+        "git_blob_sha": "6e7d0b81897954353a1eca7fa1afc7f7878e9d14",
+        "sha256": "acff6f4b5c76f95b7a1eb2d22e29753f5e0c169634f4ef14a77a4113d54c302c"
+      },
+      "bytes_saved": 4101,
+      "original_request": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run71-darboux-finite-shell-request.json",
+        "bytes": 24696,
+        "git_blob_sha": "e0dd3a65532b30031e60d1908b1f08fadfa9c9b6",
+        "sha256": "921f0b7742dab64841db5b4b65eb1b888b6ec46365ce17e2ea5d4c712bd377ca"
+      },
+      "full_original_delivery_before_any_source_sharing": {
+        "bytes": 22132,
+        "git_blob_sha": "2ce74d4d93584eeb43f0c11f898462672e538a3b",
+        "sha256": "1b40a03a61c69b3e7e84f23d95248d60d2132d7e7f051802e1710c4da8de8119"
+      },
+      "run": "46208926705",
+      "attempt": 1,
+      "source_commit": "6ac52b2dbf8090320a8f6d86548c44e16a53a578",
+      "host_conclusion": "success",
+      "source_members": [
+        [
+          "/scientific_budget_source",
+          "/scientific_budget_source",
+          308
+        ],
+        [
+          "/scientific_protocol",
+          "/scientific_protocol",
+          643
+        ],
+        [
+          "/fixed_analytic_target",
+          "/direct_input_lineage",
+          3688
+        ]
+      ],
+      "original_terminal_evidence": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run71-three-original-finite-darboux-shell-terminals.md",
+        "name": "2026-11-29-run71-three-original-finite-darboux-shell-terminals.md",
+        "git_blob_sha": "af04ca51af3b01ca0cbb0b8f1d22427a80150126",
+        "bytes": 8578,
+        "sha256": "a31218b02f18acd2aaf5ab8332bb8d14084793c8d7e216a7623c8f177fc3667e",
+        "process": "Original child PID 3138 exited zero at 2026-11-29T01:19:13Z."
+      },
+      "new_note": {
+        "role": "Closed original administrative delivery with exact request protocol copies shared",
+        "path": "topics/visible-flex-larger-amplitude/computations/run71-complete-darboux-finite-shell-delivery.json",
+        "name": "run71-complete-darboux-finite-shell-delivery.json",
+        "bytes": 6780,
+        "sha256": "5e246cbdc2dbc448bc4749469ebba28381feed3d18d60207bb32889e9cb64c52",
+        "git_blob_sha": "fed92db178f23572ce59899e69b0645e18f656a3"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+        "name": "restore_completed_publication_metadata.py",
+        "bytes": 14502,
+        "git_blob_sha": "331f79cd727961c45e94fcbd42051bc92ddeb7e6",
+        "sha256": "4708cbf07816942ceeac4053827c6b2f0ee590711c54a0156b464ec516759c60"
+      },
+      "new_note": {
+        "role": "Extend closed publication protocol inverse to one original historic field name",
+        "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+        "name": "restore_completed_publication_metadata.py",
+        "bytes": 14517,
+        "sha256": "771c677fa5e7bb23bcda87e01b4d0373ba10b3b229385ab7b26f83c9f013eaff",
+        "git_blob_sha": "10cf02ef7b7d7445ac90ffc7a714a2e6f4c1524d"
+      },
+      "bytes_saved": -15,
+      "scope": "The same already-defined reader adds the original historical mathematics field to the allowed top-level names. No other logic changes."
+    }
+  ],
+  "net_topic_if_all": 15683
+}
