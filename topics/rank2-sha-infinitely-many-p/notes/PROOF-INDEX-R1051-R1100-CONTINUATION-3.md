@@ -305,3 +305,7 @@
 ### R1082：固定 L=Q(√−2) 的完整 137 下降包与 odd 端角（2026-11-30）
 
 136 个非零 Gauss 标记恰为 Pic(O137) 的全部元素。六参考的两根梯度在每个真实下降格均非零，因而除固定有限 p 后同时为单位；其 odd Fourier 系数配真正 λ_L^±1，恰补原 dyadic 均匀元符号。真实 normalizer 使 ±1 两个完整贡献相等。χ8 母的旧周期消失只用同一 L 平方类；梯度单位、某个 Fourier 系数单位仍不证明全投影周期非零。 [完整证明](../results/R1082-fixed-minus-two-complete-137-packet-and-odd-gradients.md)。
+
+### R1084：单一真实循环环类商中的指定整数 Selmer 范数（2026-11-30）
+
+在原 proper Heegner 输入上，逐 prime 的两号自对偶 Witt 平面与 Poitou–Tate 给真实升降，并以指定正线 y 留到 faithful Sel_π(Aχ)=ky。MR7.1 给 O-corank 恰1；实际 Tate 格的 Nu=0、X^(p−2)u≡res y，结合 p v=resY−X^(p−2)u，严格得到 cor(v)=Y，mod p 生成完整自由 k[Cp] 轨。顶端满足 usual 条件，但不自动 p-strict；此处 q 族未证明满足此前 common-λ 导数消失条件，亦未认定 v 是原 Heegner 点。 [完整证明](../results/R1084-single-cyclic-ring-character-and-integral-usual-selmer-norm.md)。

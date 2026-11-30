@@ -7,13 +7,19 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异、读点记H。根8仅执行端真故障时许可API小文本备份，API不计pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户；根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9932B完整H逐字归档](HANDOFF-before-native-recovery-and-split-poles-20261130.md)，其中保留marked-ray/two-edge/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
+[此前9737B完整H逐字归档](HANDOFF-before-single-cyclic-integral-norm-20261130.md)，其中保留marked-ray/two-edge/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-single-cyclic-integral-norm-20261130.md)。
 
 最近成功实际pull --rebase：
-- 公开2026-11-30 12:54:26 UTC，main 68f4cbe86e2c67f3e99cc8fe3592f9b4a7ec9416。
-- 私库2026-11-30 12:52:45 UTC，main 61b1dbaa3f03f392b4a269eca2abf99c062b6f70。
+- 公开2026-11-30 12:59:55 UTC，main b4edd87c226bab95205f52050fa73d9b0803178a。
+- 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
+
+API读取（非pull）：公开 02fdbbf82aa494e227cbdbf89a6982bb944ab743；私库 4545f49cad86267ef837148b63b4e695d10e02ed；2026-11-30 13:11:13 UTC；四README blob未变、QUEUE保持。
+
+最新实际两库pull尝试：2026-11-30 13:11:01 UTC，均因执行端No usable execution environment失败；不计成功pull。
+
+执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原完整首项与同一物理位
 
@@ -40,10 +46,13 @@ old/new整格、finite-log、低高modp²、全部2/137真相位、Gaussian548/2
 [单侧实际源](results/R1084-one-sided-actual-source-and-integral-hasse-correction.md)ρFrq=s diag(1,q) modp^B、aq=s(q+1)，全父点Kummer sing=(F−a)(F²−1)X′，F−a仍unit，不能删q严格条件。原fresh双侧t/v保全；G_q=cg−aq ξ/(p(p−1))含第二digit补项、whole R_q=c e_f modp。
 [old/new真交](results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)E[p^B]经α(i,−si)嵌入old∩new、Uq=s；dual new[n]→E[n]在全J点上恰读ψ_s旧两箭头。限制极化杀交，不许可插任意K_i；全N_G/p的−(aq/p)S_K项保留，几何unit未获算术额外p。
 
-[任意多原导子](results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)先固定全部正Selmer仿射字段，planned q的Fr=c使全tester严格0；自然V不损principal/adjoint/CM约束。完整signed tame/wild面、fresh≤2预算给每S实际D_p∏D_qY∈pE及两全Pic读数。[共同非零λ](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)全V^dimY在全部有限modular/solvable核仍满，planned局部行可全同λ；DD p-parity bad⇒usual corank≥4，kerλ≥3，可令全部q检测同一非零MW类。
-[任意长真Tate列](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)逐factor用固定∞的affine差分令v_i(∞)=0，精确消全部mixed乘法支；同n=∏q_i尺度、CRT非零频率和最小d_p给每m≥2原C^m(H_(⊗I)f*)≠0。仍只是原算子的非零列，未付全迹。[真被动一阶tester](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)在固定治理字段选Q-Frq=c/K-Fr=1，χ_q在p/389全0；MS真有限模配对逐处0付lift，得usual Sel(K′)中p-strict的cx=−x、(σ−1)x=−res y。实际fresh-local配对恰读Σs_j和Σj s_j，两者已杀则仍不隔离orbit。[真非零p-Artin Selmer lift](results/R1084-strict-selmer-lift-with-nonzero-physical-artin-index.md)把各b−t_w cup z用S单位规范为两p位unit；惯性−I将V坐标与中心µp分开，原norm-one p-radical仍独立；τ∈G_M非平凡于K付全modular compositum兼容。MS真正局部lift d(t_w,0)给χcup(b−t_w cup z)，因χ未分歧/unit而0，故top仍p-strict而p-Artin可非零。[实际多prime Selmer网格](results/R1084-actual-multiaffine-strict-selmer-grid.md)每次先定parent治理后选新q，得usual p/389-strict的2^r维k[X_i]/(X_i²)矩形，底=(-1)^r res y、c号按次数。全fresh配对读全部真实multiaffine矩含低项。r=p−1时真实对角Δ有length-p string，但基域是K_r^Δ，p^(r−1)相对标签仍留，不能转作K上单q全轨。
+[任意多原导子](results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)全Selmer仿射字段先定、全planned q严格，完整signed tame/wild与fresh≤2给每S原D_p∏D_qY∈pE及两全Pic读数。[共同非零λ](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)可让各q同λ检测MW；DD bad⇒usual corank≥4、kerλ≥3。[任意长Tate列](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)真affine差分消全部mixed支，完整卷积给每m≥2原Cartier列非零；仍未付全迹。
 
-待审单一复合环χ的MR逐flip及完整整数norm：其q未证明在原common-λ bad族；usual整数norm顶端不自动p-strict；真class-group V-cosocle或原完整Heegner非零不能由抽象群代数补出。
+[被动tester](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)MS真配对给usual p-strict一阶lift；[非零p-Artin lift](results/R1084-strict-selmer-lift-with-nonzero-physical-artin-index.md)用两p位S-unit规范及惯性−I分离，实际p-Artin非零而top仍p-strict。[多prime网格](results/R1084-actual-multiaffine-strict-selmer-grid.md)每步先定治理再选q，真usual strict 2^r维k[X_i]/Xi²，全部低项/号保全；r=p−1对角length-p仍在K_r^Δ上，相对p^(r−1)标签不能删。
+
+[单一循环环χ的整数norm](results/R1084-single-cyclic-ring-character-and-integral-usual-selmer-norm.md)两号PT真Witt平面逐flip，保指定正y，以n=max(d+−1,d−)步到Sel_π(Aχ)=ky。MR7.1的faithful O-corank恰1；真Tate格Nu=0、X^(p−2)u≡res y，p v=resY−X^(p−2)u给cor(v)=Y整式及modp全长p真轨。未套不适用7.3；该q批未属原common-λ bad族，usual top不自动p-strict，未把v当原Heegner点。
+
+继续审核真Heegner本原/刚性与单循环整数压缩；389分裂/分歧两输入分开，upfield成点不等于原Q上成点。
 
 ## 旧门与执行
 
