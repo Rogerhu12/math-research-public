@@ -94,3 +94,6 @@
 
 
 **R1084：真实补Hecke包在任意整精度下的adjoint隔离**：所有系数嵌入End无V；PGL2/二次扭及GLS本地HT{0,p}排除重复，Faber残余正常核与逐层End子商保持V。H¹(GL2(Z/p^a),V)从p²inflate，保E深层及solvable标签仍满相对g tangent；实际整Hecke order有限指数用更高坐标精度支付。尚不推原完整mixed读数非零。 [完整证明](../results/R1084-adjoint-isolation-all-integral-precisions.md)。
+
+
+**R1084：一个原辅助q的完整整Hasse section及原框质量1**：任意a,c可保p||q+1、E的实际Frobenius及全部CM标签，使整个Gq≡cg modp^a S。GLS/Katz/Fricke排所有Eis，归一det核与全深adjoint变形保完整整序；Kummer域的D字符排所有额外交。r_i由原边与源f给真Tr_H质量1，极点必须含全部尖点/椭圆分歧；选定完整普通包避开它们。完整原mixed非零仍待。 [完整证明](../results/R1084-single-q-unprojected-integral-hasse-section.md)。
