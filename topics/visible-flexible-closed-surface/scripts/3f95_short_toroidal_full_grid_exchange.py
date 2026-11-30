@@ -88,8 +88,10 @@ def run():
     ap.add_argument("--archive",type=Path,required=True)
     ap.add_argument("--with-marked-energies",action="store_true")
     ap.add_argument("--coupled-strain",action="store_true")
+    ap.add_argument("--full-metric-lsmr",action="store_true")
     opt,_=ap.parse_known_args()
     if opt.coupled_strain:sys.argv.remove("--coupled-strain")
+    if opt.full_metric_lsmr:sys.argv.remove("--full-metric-lsmr")
     if opt.with_marked_energies:
         sys.argv.remove("--with-marked-energies")
         solver=module("3f95_short_toroidal_marked_peak_solve")
@@ -123,8 +125,19 @@ def run():
         return meshes
 
     peak.grids_for=matched
-    if opt.coupled_strain:
-        peak.stress.integral_directions=lambda p,shape,inv:original_columns(p,shape,inv)+coupled(peak,p,shape)
+    if opt.coupled_strain or opt.full_metric_lsmr:
+        def physical_columns(p,shape,inv):
+            cols=original_columns(p,shape,inv)
+            if opt.coupled_strain:cols+=coupled(peak,p,shape)
+            if opt.full_metric_lsmr:
+                full=module("3f95_short_toroidal_full_metric_lsmr")
+                actual,audits=full.directions(peak,p,shape)
+                peak.emit("actual_full_space_nonlinear_metric_proposals",parent=p.result["selected_field"],
+                          target=p.frozen.identity,source=peak.A.sha(Path(full.__file__)),
+                          columns=[peak.D.arrsha(v) for v in actual],audit=audits)
+                cols+=actual
+            return cols
+        peak.stress.integral_directions=physical_columns
     try:
         solver.main()
     finally:
