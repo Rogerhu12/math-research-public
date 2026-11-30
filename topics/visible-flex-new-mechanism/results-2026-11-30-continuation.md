@@ -609,3 +609,5 @@ C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at
 [两手性全刚体群的有限材料幅凸门](results/R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md)：真实双端/变D、四元数PSD、连续覆盖预算，坏幅实体只作坐标锚。
 
 [逆Gauss法向/切相真实8步至61](notes/2026-11-30-r935-eight-spatial-updates-from-the-measured-gauss-normal-and-tangent-phase.md)：全独网及真正被拒大幅体，官档15424541033，真61和大幅修复锚范围各自保留。
+
+[全R³可逆ambient变形与精确三Gram更新](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)：三源接真实C21/官档15424335788，136真坏点三网与152独验，严格reach公式保其原reach前提。
