@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **FIRST登记／一般u0/h0完整双参数十二原来源必要纯x覆盖** — [r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542.py)：全12真实四点N/P/mean、同m与实际分母先成；PD→d、M0/B0→b及Theta原ND桥核完整；10基+4物理支持只除真已付因子。固定3,5,6,7,8,9,10,11,0,1,2,4的QQ(x)[y]十二标签目标1，清全部实际x分母后以有限普通正乘法DAG返全部12NUM/DEN；只去同S已付纯x因子，所有未知零纤维保。源1bfc3683/30710B/SHA6ab2efd0，输入44dd9029/13365B/SHA57fd3b78，0数学预跑。
+
 - **纯证明／u0/h0整图的真实双参数恢复与全十二原来源** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md)：F=2df−y(y−1)原PD付f，d/n/R/c全部误差显示；Theta=Y²W−2f²q(x+y)=2f²H−(2df+Y)WF返ND，Theta(−1,y)=−2y²(y−1)³付x+1。完整M0给b=cE/(32Rn²U)及误差M0/B0。真三点H/全四点D含(α+β)/2，12原N/P/mean、同Nv=−4m³与实际4物理支持全保。可选p=x+1,t=(y−1)/p两二次源也完整手核。024dea47/9890B/SHA160cd505，0程序、未称h0空。
 
 - **纯证明／e2原两端的全尺度、一般trace、完整五mean与二元52列** — [R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)：真实q(R)=κ1的value/一阶germ恢复全部L；两端KZ/ℓ分别为常数单位三次头−5/−800，μ1/μ2/Λ准确换全trace，hτ monic余式给逆及Norm=−εA²bc支撑单位。真E2给首一qΛ，完整四活动mean与其四余一次等理想；真P最高12次付ρ=γ³/κ³且保整σ³，完整N不删f，原6mean/16P/11N回26一次源与全52列。0执行，不称最终商自由/有限/空；2cfe0a39/16229B/SHA677d3a45。
