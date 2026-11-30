@@ -336,3 +336,11 @@
 - SS Laurent系数与literal H0锁有限kernel的常数mλm+1及一次λm+2；regular RC直接延伸会错−1/8。
 - root回读FP.10并修清精度：h≤m用p²，m<h<p只用p；继续全部p分母/CM/twister/原I/pI。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:50:24 UTC读631d73146afa19f8cc295af2d81945c44b28e6d1，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：原二同源九素探针完成
+
+- run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e成功；原九素四行及母三行均rank2/aug3，所有仿射/jet/规范矛盾检查通过。
+- p71前三行相容(37,40)，必须K″；p1019母三行规范权(766,383,1009)给(0,0,1)，保存必要小见证。
+- 总摘要hash 2cbdcd5b071dc9b03a90674d584b6c64ab38e25762290e7c89caa5a120b30766；不存可重算raw/artifact；此新窗口DONE，不重跑或扩扫。
+- 继续一般母3×3行列式、R1568全S_j与原低段；有限失配不作统一结论，O0–O6仍OPEN。
+- 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:54:44 UTC读99515210dc6a6f3d91752c9c5b605c1ab9b42073，完整compare无两README/本题变化；终端unavailable按根8小文本非force。

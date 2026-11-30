@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：631d73146afa19f8cc295af2d81945c44b28e6d1**（2026-11-30 17:50:24 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull为bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e，2026-11-30 17:29:59 UTC，本地部分clone/rebase记录已CLI推5983e86b0330d5376e8525a7e54f77b1fb327339。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；每次pull只读差异并立即遵守，至少每小时。
+**公开两README已读提交：99515210dc6a6f3d91752c9c5b605c1ab9b42073**（2026-11-30 17:54:44 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull为bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e，2026-11-30 17:29:59 UTC，本地部分clone/rebase记录已CLI推5983e86b0330d5376e8525a7e54f77b1fb327339。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；每次pull只读差异并立即遵守，至少每小时。
 
 执行环境：17:36 UTC执行环境再次unavailable，apply_patch报exec-server transport closed，显式/tmp终端亦无可用环境；R1565本地修改未提交。按根8恢复GitHub集成仅小文本、期望HEAD/非force，拒绝即读新HEAD重基；保全原提交。恢复即CLI部分pull/push。root独占main、代理给blob，PAT仅CLI不落文件；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
@@ -74,4 +74,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1567已合并同参考old/top及全部h<p解析源，保两临界项与SS有限部；global继续把全SS真推到CM/O，核实际局部pth尾、p分母及原I/pI。R1565九素公开run46476907465/job142053401048已成功：原四行及母三行全rank2/aug3，p71须K″行；结果待单独登记，不能推广全p，不扩扫。O1优先原母三行一般行列式并继续R1568全S_j迹/左核。O2同Z全负/ρ0/c1/调节子零仍保，O0–O6全OPEN。
+R1567已合并同参考old/top及全部h<p解析源，保两临界项与SS有限部；global继续把全SS真推到CM/O，核实际局部pth尾、p分母及原I/pI。R1565九素公开run46476907465/job142053401048已成功：原四行及母三行全rank2/aug3，p71须K″行；[有限结果已登记](notes/2026-11-30-original-two-isogeny-four-row-probe-outcome.md)，不能推广全p，不扩扫。O1优先原母三行一般行列式并继续R1568全S_j迹/左核。O2同Z全负/ρ0/c1/调节子零仍保，O0–O6全OPEN。

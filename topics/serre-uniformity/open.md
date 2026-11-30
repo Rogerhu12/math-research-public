@@ -58,7 +58,7 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
-[新R1565四行探针方法](notes/2026-11-30-original-two-isogeny-four-row-probe-method.md)仅固定九素的同一两参数，保完整余式/Hasse补及母三行单列秩；等待公开Actions，不能把有限失配推广全p，亦不能把P2参与的rank2代母三行rank2。不重跑旧Gaussian窗口。
+[新R1565四行有限结果](notes/2026-11-30-original-two-isogeny-four-row-probe-outcome.md)：run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e，固定九素原四行及独立母三行均rank2/aug3；p71必须K″行。窗口已DONE不扩扫，继续母三行一般det；不把有限失配推广全p或四行rank代母rank。
 
 [R1565](results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md)同一Y₀′=P²的真theta经三个实际二核给全两臂式；第二类移权锁唯一2β²ρ·bsP补项。原D_M必降到g₀=k/2维母空间，真实j287496行及j54000处两导数与P2构成同一两未知的四行。B0/B1和母端值全保，尚未证全p秩失配。
 
