@@ -43,4 +43,4 @@ root于2026-11-30T04:13:16.969506+00:00在公共Actions临时partial sparse clon
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-reverse-46329533400-1.json) 双README真pull 8fde2d8064e7595eebace48b9e54a78cd6c2c58c
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull 07f6f6d2a8a19a9e762360dfc676ceab94282fd9
 <!--run137-original-rule-reads--> Run137 46348673087/1 双README实读 2026-11-30T03:42:15Z@65f70c644c116a5869cd6c54b21a12991a214de3
-<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 754b1390a41813f6f9bedc45bebc66c02afdea88
+<!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 3a31c003f7309717c36cc3e9fcea0b04b6bf73fe
