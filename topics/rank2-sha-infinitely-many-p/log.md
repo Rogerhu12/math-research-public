@@ -182,3 +182,6 @@
 
 - 2026-11-30 04:02:50 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表完整p纤维定向有限和及root双固定圆分母改进。根独核R(w)真实平方符号、有限序单位依赖/饱和例外、norm定义λ的全关系相容、c正负与μp²分离、SL₂ perfect jointCheb；提出ζ8/ζ16坏p类互斥去全部research同余限制，central独立复核。并审K=i两倍物理线/Aut4/首层1/2和同Weil分量det1 normalizer，修正文Fq只modp不变。原global SS配对标量未付；不由finite row冒充全局。H逐字归档，全部旧链保留。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开6cd91d37a3ee22aeb294e8a2fe05902bce697e5e、私库b48b61e801cbc2ec26508ff789560da1b2c55e2b，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 04:02:44 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 04:18:32 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表标量Frobenius中央化全物理Heegner轨。根复核完整环类q−1点、实际全p²分点域、Schur–Zassenhaus调整不改已选固定点Kummer值、Fr^p−1=p²U与逐点相等、m个真长度p轨的分点和恰Pq,p。受限非零仍缺，未把零总迹除p或把单点无约束非零当完成。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开cc20ac3596cae09c71ba20ec7f87d22ce28fcdd3、私库ecff7789962763669fcb5f1447aec09eb9bd7573，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 04:18:30 UTC；执行端均不可用，未执行成功。

@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 6cd91d37a3ee22aeb294e8a2fe05902bce697e5e；私库 b48b61e801cbc2ec26508ff789560da1b2c55e2b；2026-11-30 04:02:50 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 cc20ac3596cae09c71ba20ec7f87d22ce28fcdd3；私库 ecff7789962763669fcb5f1447aec09eb9bd7573；2026-11-30 04:18:32 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 04:02:44 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 04:18:30 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -36,7 +36,7 @@ API读取（非pull）：公开 6cd91d37a3ee22aeb294e8a2fe05902bce697e5e；私�
 旧Pell全头/FL=0、四norm、双腿HS/7型/平均及primitive carry见前H；zero/even-U正号c，single用c11；[全Pic/箭号](results/R1082-full-picard-return-parity-and-one-arrow-cancellation.md)已证明旧single全测量落固定E^F(Q)，可同H杀全部MW Kummer而消失，非bq本体零，勿重做该入口。旧split单位和惯性筛仅轨内、须固定局部相容。
 R1083 Chen精确−16CM量zB≠0、全Chow–Heegner/Shimizu及双角已付；原首导仍缺。own-q旧Darmon jets已闭。
 [split两ray真下降](results/R1082-split-single-ray-anticyclotomic-descent-and-odd-second-readout.md)：共同Weil框抵δχq，对角Cp逐点固定、无p次迹；全双框因子−1/2。相反389箭/conjugate-transpose给s↦δ389−s，总负，首正二负；global Gysin/period单位尚缺。
-[整Shimizu](results/R1082-split-shimizu-integral-tensor-and-full-norm-correction.md)：两shell普适自由箭格先整后特化，无Gram逆；primitive端ne/no⊗w/(q+1)，全R保S=mN_C的Ae/Ao修正、p²不删norm。global饱和/参考周期尚缺。[原H_m全p² Miller图](results/R1082-classical-minus-seven-complete-miller-p2-product.md)已付：Fr_r=[[1,1],[p,1]] modp²、k=F(r^p)、v=a/p²、Ja=pw；全U=∏u f_v(Yu+S)/f_v(S)，U^((r^p−1)/p²)=e(v,κp²(Pq)(Fr^p))。若b₁=0，正是ζp^(λdet(a,w))，检测原整Pq主p点；闭点移动保全轨，无1/m或1/p。global原乘积非零仍缺，几何继续scalar Fr=(1+p)I及相对norm整计数。
+[整Shimizu](results/R1082-split-shimizu-integral-tensor-and-full-norm-correction.md)：两shell普适自由箭格先整后特化，无Gram逆；primitive端ne/no⊗w/(q+1)，全R保S=mN_C的Ae/Ao修正、p²不删norm。global饱和/参考周期尚缺。[原H_m全p² Miller图](results/R1082-classical-minus-seven-complete-miller-p2-product.md)已付：Fr_r=[[1,1],[p,1]] modp²、k=F(r^p)、v=a/p²、Ja=pw；全U=∏u f_v(Yu+S)/f_v(S)，U^((r^p−1)/p²)=e(v,κp²(Pq)(Fr^p))。若b₁=0，正是ζp^(λdet(a,w))，检测原整Pq主p点；闭点移动保全轨，无1/m或1/p。global原乘积非零仍缺。[标量全轨](results/R1082-classical-scalar-centralizer-full-physical-orbit.md)：Fr=(1+p)I modp⁴，所有Yg的p²分点域中Schur–Zassenhaus选中央化H的真lift，逐点Yg,p=m⁻¹Pq,p∈E[p]。全q−1条线取相容p分点的整和恰Pq,p；受限任一Yg,p非零即首导非零，但无约束单点不可代。
 
 ### R1084：野塔和完整类迹
 [原全野塔](results/R1084-full-wild-anticyclotomic-tower-and-simple-zero.md)：bad给真D_bY_b∈pᵇ、Y=IZ，Z₀=0⇔Y∈I²；ordinary点、AS/LT、两ideal截面/pb phase/389方向及Kummer-AugB分离已付，不假H²消失。

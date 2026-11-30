@@ -575,3 +575,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1084：两个固定圆分输入给所有大p的完整p纤维定向有限和非零**：原Σx∈AΣz ind(z+δ)χq(x−z)精确化R(w)，每个真±根保留；两固定单位及norm拉回λ使p纤维仅j=0贡献，正c Kummer包与μp²解耦，同选原E[p²]矩阵和v_p(q+1)=1。根双母ζ8/ζ16的失败类互斥，导子≤112固定，全部大p皆有相容alternating q3mod4。实际K=i全Aut4、首层1/2、exact Weil分量normalizer均保，平移只modp杀a_q。仍未识别全局coherent标量或原period非零。 [完整证明](../results/R1084-oriented-full-p-fibre-gauss-two-fixed-inputs.md)。
+
+
+**R1082：标量Frobenius下原完整Heegner轨的整分点和**：在全部实际Yg的p²分点域选中央化驯H的真lift，Fr=(1+p)I modp⁴给E(F(r^p))p=E[p²]、每个Yg,p=m⁻¹Pq,p∈E[p]；全q−1条原线逐p-Frobenius轨取相容p分点，整和严格等于Pq,p。受限单点非零可检测原首导；不以无约束单点不可除性替该非零。 [完整证明](../results/R1082-classical-scalar-centralizer-full-physical-orbit.md)。
