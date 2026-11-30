@@ -35,3 +35,17 @@ The three scientific trees were `1616dd47d8d63a40e18ad80799be7c5e3338df85`, `62b
 The field and reference identifiers, actual NPZ hashes, original commands and directed geometric certificates are given in [R400](R400-rich-angular-thick-waist-and-strict-frozen-metric-refinement.md), [R406](R406-closed-waist-04b6-refinement.md) and [R410](R410-fixed-796a-waist-strict-refinement.md). The run/job pairs are respectively 46420703580/141854817061, 46428712070/141882374140 and 46432809838/141896744560. All four complete positions retain their original full-time $.370$ normal tube, positive image distance and complete metric interval at their stated $g$. The two 796a rows share the same complete metric and the strict descent proved in R410. A changed descendant requires its own estimates.
 
 The [scalar checker](../scripts/3f95_r262_waist_registered_six_bounds.py) independently verifies $d^2<q$, that the tabulated ratio times $D_{\rm upper}$ is below $d$, and that each ratio exceeds $1/20$, by exact rational arithmetic. The [direct material-point consumer](../scripts/3f95_short_waist_material_rigid_witness.py) can additionally read any recovered archive, evaluate the six actual labels by rational de Boor and enclose the proper quaternion maximum directly. The [position-replay source](../scripts/3f95_r262_waist_material_archives.py) binds such a direct measurement to the original only after both field and reference archive and coefficient hashes match. The present proof uses the original scientific sources and their pre-existing geometric inequalities.
+
+## Fourteen labels for a future freely moving surface
+
+There is also a finite witness for improper motions. On each of the two stationary circles use just the four materials at angles $0,\pi/2,\pi,3\pi/2$. Their joint projected width for the unit vector $w$ above is
+$$
+2\max(|w_x|,|w_y|)+2H|w_z|\ \ge\ \sqrt2.
+$$
+Indeed $\max(|w_x|,|w_y|)\ge\sqrt{1-w_z^2}/\sqrt2$, $H\ge1$ and $\sqrt{1-w_z^2}+|w_z|\ge1$. The six equator points together with these eight circle labels form one fixed set of fourteen materials witnessing every row of the table against all orthogonal transformations.
+
+Let a later complete position $Y$ contain these same material labels. At initial and final time let $\eta_0$ and $\eta_1$ bound their respective largest positional changes from the row's parent $X$. The two endpoint estimates may each use its own Euclidean frame. For any rigid registration $A$ of $Y$, compose it with these two frames to obtain a registration of $X$. Applying the triangle inequality at the fourteen labels gives
+$$
+\delta_{\mathrm{mat}}(Y)\ \ge\ d(X)-\eta_0-\eta_1,
+$$
+where $d(X)$ is the tabulated absolute lower bound. The new position may move its inner wall and break the parent's threefold symmetry. For example, a 1547 successor with $\eta_0+\eta_1\le.010$ and its own $D\le3.69772$ still exceeds $.05D$, since $.19488642294936-.010>.05\times3.69772$. The original diameter, reach and metric estimates remain specific to $X$.
