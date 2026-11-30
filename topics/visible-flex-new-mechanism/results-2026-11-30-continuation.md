@@ -503,3 +503,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R935：两个全空间谱块的一次实际形状更新](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md)：真47→48；独网未读新48，曲率/同g均未过。完整肩实际源直接续此父态。
 
 [R940C：全盘双Dirichlet正文](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)新增连续整边通量的单射/畸变定理及与真球面积密度合成的全部度量界；离散通量仅作真实方向。
+
+[R935：真实高度、水平支撑及单个周长根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)：两真实标量的全纬圈度量公式、实际根与角矩的全二阶微分均完整证明；全肩与几何门仍开。
