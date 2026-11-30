@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Resume the two measured torus stress stages and retain the exact composite for its own proof."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+import numpy as np
+HERE=Path(__file__).resolve().parent
+HISTORICAL=("37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
+ "6774fd6c6cfe8ecbc3a7f119e9b232620b6c25a552a0b6e17ad1240e1c2d7b3c",
+ "f37ccca61e714fa2b295cd23a8996ac2cfa0d67ebb78d7b44bc3331acbae6a29")
+
+def sha(p):
+    with Path(p).open("rb") as f:return hashlib.file_digest(f,"sha256").hexdigest()
+def read(p):return json.loads(Path(p).read_bytes())
+def emit(stage,**items):print(json.dumps(dict(stage=stage,**items),separators=(",",":")),flush=True)
+
+def main():
+    ap=argparse.ArgumentParser(description=__doc__)
+    for name in ("chart-work","from-stress","data","manifest","out"):
+        ap.add_argument("--"+name,type=Path,required=True)
+    ap.add_argument("--levels",type=int,default=2)
+    ap.add_argument("--steps",type=int,default=12)
+    ap.add_argument("--sites",type=int,default=112)
+    ap.add_argument("--allow-new-ancestry",action="store_true")
+    o=ap.parse_args()
+    if not 1<=o.levels<=4:ap.error("Request one to four real successive positions")
+    chart=read(o.chart_work/"complete-chart-continuation.json");base=o.chart_work/"archive"
+    start=o.from_stress/"complete-stress-continuation.json";prev=read(start)
+    target=prev["target"];fields=list(prev["fields"]);reference=prev["reference"];chain=[]
+    if (sha(base/"base-pairs/complete-frozen-metric.npz")!=reference or chart["reference"]!=reference or
+        chart["target"]!=target or fields[:4]!=chart["fields"] or len(prev["ancestors"])!=len(fields)-1 or len(fields)<5 or
+        sha(base/"local72/local-spectral-selected.npz")!=fields[0]):
+        raise ValueError("Incomplete or different original chart reference or true position ancestry")
+    donor=read(o.manifest)
+    if (sha(o.manifest)!="7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e" or
+        sha(o.manifest.parent/donor["payload_file"])!="5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90" or
+        sha(o.data)!="359d491cd592962d467fdd538013977ee9a92070346de41c227d9ca3e1ef3bd0"):
+        raise ValueError("Different actual frozen moving donor")
+    for j,(rp,fp) in enumerate(prev["ancestors"]):
+        home=(o.chart_work/("stage-%d-audit"%(j+1))) if j<3 else (o.from_stress/("level-%d"%(j-2))/"audit")
+        if (home/"selected.npz").is_file():rp,fp=home/"result.json",home/"selected.npz"
+        r=read(rp)
+        if r["target"]!=target or r["parent"]!=fields[j] or r["field"]!=fields[j+1] or sha(fp)!=r["field"] or not r["unchanged_six_grids_decrease"]:
+            raise ValueError("Incomplete original six-grid position record")
+        with np.load(fp) as z:
+            c=np.ascontiguousarray(z["c"],dtype="<f8")
+            if (str(z["target"])!=target or str(z["parent"])!=r["parent"] or str(z["coef"])!=r["coefficient"] or
+                hashlib.sha256(c.tobytes()).hexdigest()!=r["coefficient"]):
+                raise ValueError("Physical coefficient bytes differ")
+        chain.append([str(Path(rp).resolve()),str(Path(fp).resolve())])
+    if not r["final_integrals"]["strict_with_floor"] or r["final_integrals"]["checked_position_coefficient"]!=r["coefficient"]:
+        raise ValueError("Initial physical integral audit differs")
+    origin=(target,fields[-1],r["coefficient"])
+    if origin!=HISTORICAL and not o.allow_new_ancestry:raise ValueError(("Different actual terminal position",origin))
+    o.out.mkdir(parents=True,exist_ok=False)
+    emit("actual_peak_stress_start",target=target,field=fields[-1],coefficient=r["coefficient"],
+         previous_receipt=sha(start),matches_46324920130=origin==HISTORICAL,integrals=r["final_integrals"]["selected"])
+    args=["--archive",base,"--manifest",o.manifest,"--data",o.data]
+    def run(name,*words):
+        cmd=[sys.executable,"-u",str(HERE/("3f95_short_toroidal_"+name+".py")),*map(str,words)]
+        emit("physical_peak_stress_command",command=cmd);subprocess.run(cmd,check=True)
+    accepted=[]
+    for it in range(o.levels):
+        num=len(fields)-3
+        root=o.out/("level-%d"%num);root.mkdir()
+        prior=root/"ancestry.json";prior.write_text(json.dumps(chain)+"\n")
+        mix=root/"search";audit=root/"audit"
+        run("peak_stress",*args,"--chain",prior,"--out",mix,"--steps",o.steps,"--sites",o.sites)
+        if not (mix/"accepted.npz").is_file():
+            emit("no_sampled_peak_stress_successor",level=num,target=target,field=fields[-1],search=sha(mix/"result.json"))
+            break
+        run("chart_clock_continue","six",prior,"chain",*args,"--out",audit,
+            "--position",mix/"accepted.npz","--searched",mix/"result.json")
+        r=read(audit/"result.json");pos=audit/"selected.npz"
+        if r["target"]!=target or r["parent"]!=fields[-1] or r["field"]!=sha(pos):
+            raise ValueError("Final selected physical position changed")
+        if not r["unchanged_six_grids_decrease"]:
+            emit("no_six_grid_peak_stress_successor",level=num,parent=r["parent"],audit=sha(audit/"result.json"))
+            break
+        v=r["final_integrals"]
+        if not v["strict_with_floor"] or v["checked_position_coefficient"]!=r["coefficient"]:
+            raise ArithmeticError("Final nonlinear integral selection is missing")
+        row=dict(level=num,parent=r["parent"],field=r["field"],coefficient=r["coefficient"],target=target,
+                 factor=r["factor"],peaks=[z["gram"] for z in r["after"]],sampled_K=max(z["K"] for z in r["after"]),
+                 sampled_W=min(z["W"] for z in r["after"]),integrals=v["selected"],receipt=sha(audit/"result.json"))
+        fields.append(r["field"]);chain.append([str((audit/"result.json").resolve()),str(pos.resolve())])
+        accepted.append(row);emit("selected_true_peak_stress_successor",**row)
+    report=dict(target=target,reference=reference,fields=fields,ancestors=chain,starting=list(origin),
+                source=sha(Path(__file__)),matches_46324920130=origin==HISTORICAL,accepted=accepted)
+    out=o.out/"complete-stress-continuation.json";out.write_text(json.dumps(report,separators=(",",":"))+"\n")
+    emit("complete_actual_position_for_composite",target=target,last=fields[-1],accepted=len(accepted),receipt=sha(out),
+         interval_consumer_stress_work=str(o.out.resolve()))
+if __name__=="__main__":main()
