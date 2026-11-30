@@ -114,4 +114,4 @@ root于2026-11-30T14:22:25.949784+00:00在公共Actions临时partial sparse clon
 
 - **R1186。** 同R1176原g取真实有限λcap=1+.01t²、上端轴压1.92t²，单一五图全角闭场全reach≥.94/D0<9.17/握>2/整held≥1.92/含反射δE>.625。所有纬向行及两整帽全三行精确；真核心径差>.61、mixed有明确式，完整源六jet同刊未执行，未把管证移给浮点评估。
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull ab9e78035f1530c9fee300b6697c59903bfb97c3
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 842cf0561cbe25bcb69e10f910c1f450ca15fedc
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull bc78fa52244df14030ebae089af6a170dac7de6d
