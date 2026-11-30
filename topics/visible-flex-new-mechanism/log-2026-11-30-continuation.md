@@ -399,3 +399,18 @@ Both phase-zero vertex diameters were 3.55453426644. The highest sampled surface
 ## 2026-11-30｜R938 全标签法球的完整全局正结论
 
 results/R938-whole-sphere-embedding-from-all-ordered-normal-balls.md（6636f4dcff7cfeb7ce9080ddfd8a97ec935b830f）给出C²球面浸入的完整标签法球式→同点局部图相同→有限覆盖→Euler特征单层→唯一最近点reach的逐步证明。第二节把R938满足真实高度下界的全相物理问题归约到完整相0和底部距离，并给真实内球支撑函数的必要约束。没有把网格缺额当光滑反例；完整证明不依赖新增科学计算，未派重跑或独立注入性门。
+
+## 2026-11-30｜R940B 真S弯、整径Gram与132真实自由度
+
+# R940B. First tilted-cap solve on the original fixed material
+
+[Run 46407266484](https://github.com/Rogerhu12/math-research-public/actions/runs/46407266484), job 141808738261, completed successfully. Its 98-coordinate solve recorded 68,607,445,440 exclusive scientific nanoseconds. The 11,887-byte result archive has SHA-256 `304f7e192719232478614ae935f217fe9d372c941582de88ba6e28cef4559210` and artifact ID 15372496673.
+
+Four updates passed the finite gates. In order they were a spatial update, a pure registration, and two joint updates. This gives three spatial updates and three registration updates in one lineage. The three sampled relative metric errors decreased from 0.725500, 0.726046 and 0.726111 to 0.555526, 0.556042 and 0.556119. All three grids contributed to the model. The final sampled diameter was 9.737750, the sampled curvature times one tenth of that diameter was 0.970610, and the stationary-frame support difference was 3.096306. Both continuous completion flags were false.
+
+The fixed curved-shoulder fold of this finite family gives an error greater than $9.99\,10^{-6}$ at an unchanged upper material point. The argument is in the equal-meridian construction. The released-shoulder S bend uses the same target and its own spatial starting state.
+
+
+R940B原98首算run46407266484/job141808738261已自然4接受（3空间+3图，含2联合），三η .555526/.556042/.556119、采样D9.73775/κτ.970610/π支撑3.09631；68607445440ns，官档15372496673/11887B/SHA304f7e19…。原98有固定帽点误差>9.99e−6，停止此具体类。新同g S弯把两端轴恢复竖直，以严格正的真经线钟使整个中央E=E_g；F/G仍真实非零。全初形C²闭嵌入、reach≥1.13、D<10.72、δhold>3.35、H/严格δE已证。visible-r940b-s-bend-and-fully-released-curved-shoulders.yml提交132实参：去掉optional帽折，整个两肩/两平翼、真两圈/下姿/非圆袖均可动；有限接受重新测全几何，不沿用原seed连续证。
+
+完整三件mapbd1be0c118aa2d193e41f2d857295ce8f8cdd6fd；正文a1cb68e2baf552ab236a5ed90b5ee47262e27cc7给原98固定点反证、完整真正经线图、S几何与全局支撑宏观。初形理论E精确与实际浮点三Gram另记；全位姿后继仍保同一MATERIAL R940B-tilted-blind-cap-mildly-nonflat-fixed-cylinder-v1。
