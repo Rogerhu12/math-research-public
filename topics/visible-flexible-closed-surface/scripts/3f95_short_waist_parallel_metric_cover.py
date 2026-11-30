@@ -254,7 +254,7 @@ def main(o):
             phys,ex=data(field,[(a,b)],kind,span)
             jets,m,mean,hm,target=ex
             raw=[*jets[0],*jets[1],*scaled(I(1)/rat(S.eps),jets[2]),*scaled(I(1)/rat(S.eps),jets[3])]
-            stats=H.one(raw,-1,th,point,zero,zero)
+            stats=H.one(raw,-1,th,point,zero,zero[0])
             stats[5]=metrics(phys,jets,m,mean,hm,target,th,tables)
             if not np.isfinite(stats).all():
                 raise ArithmeticError(("nonfinite interval result",kind,a,b,stats))
