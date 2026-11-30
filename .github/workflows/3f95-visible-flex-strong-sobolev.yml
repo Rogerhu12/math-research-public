@@ -1,4 +1,4 @@
-name: 3f95 restore and advance the actual shortened strong geometry
+name: 3f95 c218 true polar-position continuation with complete geometry
 on:
   push:
     branches: [main]
@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 360
     env:
       OPENBLAS_NUM_THREADS: "1"
+      OPENBLAS_CORETYPE: "Haswell"
+      NPY_DISABLE_CPU_FEATURES: "AVX512F,AVX512CD,AVX512_KNL,AVX512_KNM,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL,AVX512_SPR"
       OMP_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
       NUMEXPR_NUM_THREADS: "1"
@@ -30,10 +32,10 @@ jobs:
           git clone --filter=blob:none --sparse --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_WORKSPACE"
           git sparse-checkout set "$topic"
           git pull --quiet --rebase origin main
-          git diff --exit-code 494627fda598b0a0844a2728cd910805ee6bc4b8 HEAD -- README.md "$topic/README.md"
+          git diff --exit-code bac0503c7614c422766394645875f1b46715c2e4 HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 21c542b4e089e9c8aac27e9166ae44f68fdd6837 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive eb16f3a307b076e8ca2934004157cb7ecbe89b8c "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -42,7 +44,7 @@ jobs:
           set -euo pipefail
           if test -z "$PRIVATE_READ_TOKEN"; then
             echo "MR_TOKEN is unavailable; private literal pull has not occurred."
-            exit 0
+            exit 1
           fi
           credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
           git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/strong-closest-private"
@@ -83,16 +85,16 @@ jobs:
               if got!=want:raise SystemExit(("Different frozen mathematical source",name,got))
               py_compile.compile(str(path),doraise=True)
               print(name,got)
-          for name in ("3f95_strong_actual_mount_fixture.py","3f95_strong_shortened_terminal_history.py","3f95_strong_marked_ring_continuation.py","3f95_strong_speed_normalized_receiver.py"):
+          for name in ("3f95_strong_actual_mount_fixture.py","3f95_strong_shortened_terminal_history.py","3f95_strong_marked_ring_continuation.py","3f95_strong_marked_polar_positions.py","3f95_strong_c218_ring_replay.py"):
               py_compile.compile(str(p/name),doraise=True)
               print(name,hashlib.sha256((p/name).read_bytes()).hexdigest())
           PY
-      - name: Read the three authentic ancestral and terminal histories
+      - name: Read authentic ancestral controls and the certified c218 history
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for job in 141540923098 141581772703 141625119717; do
+          for job in 141540923098 141581772703 141625119717 141665944471; do
             curl --fail --location --silent --show-error --retry 3 --max-time 120 \
               -H "Authorization: Bearer $GH_TOKEN" \
               -H "Accept: application/vnd.github+json" \
@@ -103,6 +105,7 @@ jobs:
       - name: Record actual CPU and numerical runtime before physical reconstruction
         run: |
           lscpu
+          python -c 'from pathlib import Path; flags=Path("/proc/cpuinfo").read_text().split(); assert "avx2" in flags, "The registered Haswell backend requires AVX2."'
           python -c 'import sys,numpy as np,scipy; print(sys.version); print("numpy",np.__version__,"scipy",scipy.__version__); np.show_runtime()'
       - name: Check the mounted proof compiler, original terminal control chain and new physical direction solver
         run: |
@@ -110,7 +113,8 @@ jobs:
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_strong_actual_mount_fixture.py"
           python -u "$S/3f95_strong_shortened_terminal_history.py" --inspect-original "$RUNNER_TEMP/actual-141625119717.log"
-          python -u "$S/3f95_strong_marked_ring_continuation.py" --fixture
+          python -u "$S/3f95_strong_marked_polar_positions.py" --fixture
+          python -u "$S/3f95_strong_c218_ring_replay.py" inspect --original "$RUNNER_TEMP/actual-141665944471.log"
       - name: Reconstruct only the previously accepted controls or verify a current complete alternate position
         id: restore
         run: |
@@ -127,38 +131,39 @@ jobs:
           print('field='+m['physical_sha'])
           print('exact='+str(m['exact_7446_terminal']).lower())
           PY
-      - name: "Render and read back the three true frames of restored field ${{ steps.restore.outputs.field }}"
-        id: original_mesh
+      - name: Replay the two authenticated c218 controls without the original optimization
+        id: c218
         if: ${{ !cancelled() && steps.restore.outcome == 'success' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_shortened_continuation.py" meshes \
-            --manifest "$RUNNER_TEMP/bound.json" --work "$RUNNER_TEMP/restored-mesh"
-      - name: Advance true early and late full-position controls on the same complete metric
+          python -u "$S/3f95_strong_c218_ring_replay.py" replay \
+            --original "$RUNNER_TEMP/actual-141665944471.log" --manifest "$RUNNER_TEMP/bound.json" \
+            --work "$RUNNER_TEMP/compact-c218" --output "$RUNNER_TEMP/c218.json"
+          python - "$RUNNER_TEMP/c218.json" >> "$GITHUB_OUTPUT" <<'PY'
+          import json,sys
+          m=json.load(open(sys.argv[1]))
+          print('field='+m['physical_sha'])
+          PY
+      - name: Apply new full polar-frame displacements at the actual c218 Rayleigh pair and peaks
         id: search
-        if: ${{ !cancelled() && steps.restore.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.c218.outcome == 'success' }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_marked_ring_continuation.py" --manifest "$RUNNER_TEMP/bound.json" \
-            --work "$RUNNER_TEMP/actual-rings" --out "$RUNNER_TEMP/selected.json" --steps 2 --exchanges 2 --github-output "$GITHUB_OUTPUT"
-      - name: Enclose the separate speed-normalized circular receiver on the actual frozen target
-        id: receiver
-        if: ${{ !cancelled() && steps.restore.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_speed_normalized_receiver.py" --manifest "$RUNNER_TEMP/bound.json" --output "$RUNNER_TEMP/receiver.json"
+          python -u "$S/3f95_strong_c218_ring_replay.py" continue \
+            --original "$RUNNER_TEMP/actual-141665944471.log" --manifest "$RUNNER_TEMP/c218.json" \
+            --work "$RUNNER_TEMP/new-polar" --out "$RUNNER_TEMP/selected.json" \
+            --steps 3 --exchanges 2 --github-output "$GITHUB_OUTPUT"
       - name: "Render the changed terminal field ${{ steps.search.outputs.field }} · accepted ${{ steps.search.outputs.accepted }}"
-        if: ${{ !cancelled() && steps.search.outcome == 'success' && steps.search.outputs.field != steps.restore.outputs.field }}
+        if: ${{ !cancelled() && steps.search.outcome == 'success' && steps.search.outputs.field != steps.c218.outputs.field }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_strong_shortened_continuation.py" meshes \
             --manifest "$RUNNER_TEMP/selected.json" --work "$RUNNER_TEMP/selected-mesh"
       - name: "Whole Gram of actual selected ${{ steps.search.outputs.field }} · peak ${{ steps.search.outputs.peak }} · fixed metric ${{ steps.search.outputs.metric }}"
-        if: ${{ !cancelled() && steps.search.outcome == 'success' && (steps.search.outputs.field != steps.restore.outputs.field || steps.restore.outputs.exact != 'true') }}
+        if: ${{ !cancelled() && steps.search.outcome == 'success' && (steps.search.outputs.field != steps.c218.outputs.field || steps.c218.outputs.field != 'c2189df230d20487ef093139a3cdc6211e6ff86615685f3a4a4d36a0ed7970c9') }}
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
