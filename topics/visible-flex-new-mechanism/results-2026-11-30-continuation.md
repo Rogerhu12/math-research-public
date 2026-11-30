@@ -663,3 +663,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [强弯真103更新](notes/2026-11-30-r938-103-working-changes-on-the-direct-strong-turned-strip.md)后[两上尾长度障碍及释放](results/R938-releasing-the-two-upper-tail-patches-of-the-direct-turned-strip.md)：原71+71补窗接真q/τ.0993；[弱g另加88实返](notes/2026-11-30-r938-88-further-cartesian-updates-and-the-final-supported-ring-comparison.md)独立保留，全部未达全体门。
 
 [平移真123返回](notes/2026-11-30-r938-the-first-123-real-space-updates-of-the-translating-turn.md)后的10源：释放已证两像径硬点、保两材料幅点、τ.0600。[非平面/非中心必要性](results/R938-planar-or-centrally-symmetric-transverse-sections-force-the-original-fold.md)与[真实空间横纬/中点径预算](results/R938-opposite-material-midpoints-and-real-spatial-transverse-geodesics.md)同包，固定g全侧继续解。
+
+[B单H真新增1](notes/2026-11-30-r940b11-one-closed-mean-field-update-on-the-second-physical-path.md)后五源接真实两九帧；[全S²共形材料流、面积居中及任意近等距登记定量界](results/R940B11-whole-sphere-material-registration-by-conformal-transport-and-area-centering.md)，全XYZ/全物理继续。

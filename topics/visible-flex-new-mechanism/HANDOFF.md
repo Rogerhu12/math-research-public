@@ -32,11 +32,11 @@ H29真57官档15424721248（52+5/10），独η.44114524/κτ1.169427/球−.0055
 
 [完整新静环](results/R935-a-free-rotational-metric-and-a-statically-tilted-inner-disk-on-a-closed-shell.md)六源不借800b：6种真斜盘/235控制、两真平开领+完整静外体，先共求三角均Gram，再保存真实descriptor冻结唯一g；后续每次dM=0。全相跨体两序球用真(r,z)最近伙伴，双O3/新独网/三闭网格同体。大偏心.45与.85姿虽材料/D已证，却各侵底盘/上圈，解析排除后不扫描。尚无全g/reach完成。
 
-## R940B：同真实g*的两套八段空间末态
+## R940B：同g*的真闭球H步与完整材料配准
 
-原B/真F0 g*两相移支与四段1+1的全部费用/范围沿open。两非交换真proposal官档15425130058保独立，不加原接受史。锚首次自设三点停（47255416893ns/15426413966）后，两点/八点[完整实返](notes/2026-11-30-r940b11-completed-two-site-anchor-and-eight-site-anchor-returns.md)run46522027566官档15428077393/156392330866ns，0+0新增；两完整九帧真数组已存，136角全时η.01863173/.07438571、有限材料下.04225660/.08318990，均未达全体门。
+原B/真F0 g*相移支、四段1+1、两个非交换proposal和锚0+0全部实史/费用沿open。闭球H run46525836522已[支0零增、支1真1空间](notes/2026-11-30-r940b11-one-closed-mean-field-update-on-the-second-physical-path.md)，官档15429228058/297698458178ns。支1实际#5三网η.04603/.05113/.04899，κτ.9827/.9682/.9575、序球约3.9e−15，材料下.27187/.27276/.27567（长度，采D10.24291），0全门；两套9真帧与H系数保留。
 
-[单H/全S²位置](results/R940B11-one-mean-curvature-field-on-the-fixed-material-sphere-and-recovery-of-the-full-position.md)含完整Codazzi/Gauss、真SO3和位置积分、rank1二型差刚性及真同g的全O3 H差上界。四科学件直接接上述两真九帧，首0同g*，全闭圈/两极/极间链接、104/136旧序点及新160、整段g与三网物理同体读。平凡小H方向不是宏幅解，有限G/回路误差不能冒真实全g。
+[全闭球材料共形流/面积居中](results/R940B11-whole-sphere-material-registration-by-conformal-transport-and-area-centering.md)及原单H完整位置证明沿索引。五科学源直接接origin_0/真实accepted_1，全部真实h各相两极Green+面积三boost居中/三旋转、8轴正图和全XYZ联动，保原104坏对；不重扫旧H候选，有限标幅/几何不授连续证。
 
 ## R940C：同原g的真正24体
 
