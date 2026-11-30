@@ -34,7 +34,7 @@ def save_increment(path,x,meta,origin,release=False):
             additive_base_coefficient=origin["coefficient"],**({"physical_support_end":"1"} if release else {}))
 
 
-def candidate_directions(models,jets,observations,windows,selected=None,priced=False):
+def candidate_directions(models,jets,observations,windows,selected=None,priced=False,material_cone=False):
     spans,modes=SPACE
     channels=3*modes+2
     rows=np.unique(np.concatenate([compact.support_rows(fixed,spans,a,b) for a,b in windows]))
@@ -61,7 +61,8 @@ def candidate_directions(models,jets,observations,windows,selected=None,priced=F
         del packs
         base=SimpleNamespace(physical=lambda m,_:m["original_jets"])
         choices=[]
-        if wanted=="priced" or (wanted is None and priced):
+        use_cone=(wanted=="material-cone" or (wanted is None and material_cone))
+        if wanted=="priced" or (wanted is None and priced and not use_cone):
             pricing=fixed.load("3f95_r262_ascending_priced_support")
             proposed,exchange=pricing.physical(curvature,local,jets,observations,raw,jac)
             source.emit("actual_priced_signed_support_rows",angular_limit=limit,iterations=exchange)
@@ -84,13 +85,21 @@ def candidate_directions(models,jets,observations,windows,selected=None,priced=F
                 curvature.linprog=solve
             if len(calls)!=4:raise ArithmeticError("The four registered signed-curvature search directions changed")
         if wanted=="spectral" or (wanted is None and not priced):choices.append(("spectral",fixed.exchange(raw,jac,peak)))
-        powers=(8,22,48) if len(models)>4 and priced and wanted is None else (22,)
+        powers=(8,22,48) if use_cone or (len(models)>4 and priced and wanted is None) else (22,)
         if wanted is not None and wanted.startswith("rms"):
             powers=(int(wanted.removeprefix("rms")),)
+        seeds=[]
         for power in powers:
             name=f"rms{power}"
-            if wanted is None or wanted==name:
-                choices.append((name,fixed.propose(raw,jac,peak,power)))
+            if wanted is None or wanted==name or use_cone:
+                d=fixed.propose(raw,jac,peak,power)
+                seeds.append((name,d))
+                if wanted is None or wanted==name:choices.append((name,d))
+        if use_cone:
+            optimizer=fixed.load("3f95_r262_ascending_material_cone")
+            proposed,record=optimizer.physical(fixed,curvature,local,jets,observations,seeds,rows,spans)
+            source.emit("actual_all_material_affine_eigen_exchange",angular_limit=limit,**record)
+            choices.append(("material-cone",proposed))
         for name,d in choices:
             if d is None or (wanted is not None and name!=wanted):continue
             delta=np.zeros((spans-1)*channels)
@@ -141,6 +150,8 @@ def exact_control_trial(models,x,jets,obs,direction,alpha):
 def run(o):
     o.out.mkdir(parents=True,exist_ok=False)
     quad.check_fixture()
+    if getattr(o,"material_cone",False):
+        source.emit("nonzero_all_material_eigen_exchange_fixture",**fixed.load("3f95_r262_ascending_material_cone").fixture())
     if o.price_rows:source.emit("nonzero_signed_exchange_fixture",**fixed.load("3f95_r262_ascending_priced_support").fixture())
     _,meta,models,initial=quad.inspect_source(o.manifest,o.warm,True)
     parent_x,origin,path=retained_origin(o.report,initial,meta)
@@ -185,7 +196,7 @@ def run(o):
             break
         old_observations=obs
         choices=[]
-        for name,direction in candidate_directions(observed_models,jets,obs,windows,saved["strategy"] if saved else None,priced=o.price_rows and saved is None):
+        for name,direction in candidate_directions(observed_models,jets,obs,windows,saved["strategy"] if saved else None,priced=o.price_rows and saved is None,material_cone=getattr(o,"material_cone",False) and saved is None):
             candidate=(exact_control_trial(observed_models,x,jets,obs,direction,float(saved["line"])) if saved else
                        quad.trial_on_direction(observed_models,x,jets,obs,direction))
             if candidate is not None:choices.append((*candidate,name))
@@ -226,6 +237,7 @@ if __name__=="__main__":
     for k in ("manifest","warm","report","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--steps",type=int,default=12,help="Additional new physical optimization steps after any exact replay")
     p.add_argument("--price-rows",action="store_true",help="Use row-exchange and weighted least squares for new directions; recorded ancestors retain their selected method")
+    p.add_argument("--material-cone",action="store_true",help="Price fresh signed Rayleigh rays on all genuine grids within explicit physical displacement directions")
     p.add_argument("--release-tail",action="store_true",help="Allow new true position increments through t=1 after a protected-parent replay")
     p.add_argument("--replay-recipe",type=Path,help="Small controls with original per-step source and coefficient SHA values")
     p.add_argument("--expect-parent",nargs=2,metavar=("FIELD","COEFFICIENT"),help="Require the literal reconstructed starting group before any new physical step")
