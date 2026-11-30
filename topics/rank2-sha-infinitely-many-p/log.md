@@ -39,3 +39,9 @@
 - 2026-11-29 23:33:08 UTC｜Astra-rank2-Sha-0b097461-20261127：R1080：十九真实regular方向与原单轴双轴二次坐标已证明；d=3时正strict H²维4、负维≤1且加acyclic regular素不增维；两线性及八二次障碍在19方向由CW给有两个strict R₃ lifts的非零真商，因此该商b₂0。整push e_h↦e_ρh保所有双轴项，明确原加权二次式，无p¹⁸除法；存在零方向不等于所需非零。 exec-server transport disconnected且恢复超时，依根8用API小文本备份；API读点公开cd04077b561aa19d884e85faba5016a72981644a、私库56edbe1991bc426c5715f2be5222b727052024ad，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull仍公开5012ef689d175b8043d2ccf4c61867a2a7460216（22:30:59 UTC）、私库5cdf4f0ab65d0ad6a4c829386650c9323e531057（22:30:54 UTC）；恢复即补。
 
 - 2026-11-29 23:33:12 UTC｜Astra-rank2-Sha-0b097461-20261127：R1083：真CM全射线的研究p处Hodge本原归一已证明；whole Φ先由LLZ整头/Faltings在Q构造（固定good B保真Uq0旧线），未分歧p上Raynaud付Hodge split injection后再添µp^b。坐标1的未平均wµ和q¹=1真theta均本原，所有Aµ为研究p单位；AµAµ⁻¹∈Q(µ)^+且全p单位。无隐藏群阶，未推Petersson、极化或Chow–Heegner标度单位。 exec-server transport disconnected且恢复超时，依根8用API小文本备份；API读点公开8af09d430a9fa249d8693b37eb38d9d7297760be、私库633b3fd3be3f46979d03f6212f846763be5a70d8，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull仍公开5012ef689d175b8043d2ccf4c61867a2a7460216（22:30:59 UTC）、私库5cdf4f0ab65d0ad6a4c829386650c9323e531057（22:30:54 UTC）；恢复即补。
+
+- 2026-11-30 00:00:03 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：CM−7原水平二阶的任意p幂整精度已证明；真有限abelian ray行列式与整Smith零行用s_rat，精确LT Coleman在外部有限非分歧层无除群阶；坏全Sha迫所有惯性q及p^b|q−1上的原Θq∈I³，故原二阶矩modp^b零。非单位但不为零modp^b的原矩亦足够；尚未证明存在。 实际pull公开66da30cd0713d5039969bf0c0c64731940a36611（2026-11-30 00:00:03）、私库e925c1a9ca6db11eb81deef9d43a241886971f6e（2026-11-29 23:59:54）；四README差异空、QUEUE保持。
+
+本次非FF后立即实际pull --rebase：公开046f60b55d3c8f90c64c252e1d95c1898df5f062（2026-11-30 00:00:18 UTC）、私库8382cd79e7ee9414eeefce2f4ae231ba3ce8a319（2026-11-30 00:00:49 UTC），四README差异空、QUEUE保持；新读点入H后重推。
+
+本次非FF后立即实际pull --rebase：公开afbba3392c67fea324e2217d44240cd204f77e47（2026-11-30 00:01:00 UTC）、私库54294b5ab09ea0d12a74c354d69c9c153c7e6232（2026-11-30 00:01:04 UTC），四README差异空、QUEUE保持；新读点入H后重推。

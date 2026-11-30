@@ -413,3 +413,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1083：真CM全射线的研究p处Hodge本原归一已证明**：whole Φ先由LLZ整头/Faltings在Q构造（固定good B保真Uq0旧线），未分歧p上Raynaud付Hodge split injection后再添µp^b。坐标1的未平均wµ和q¹=1真theta均本原，所有Aµ为研究p单位；AµAµ⁻¹∈Q(µ)^+且全p单位。无隐藏群阶，未推Petersson、极化或Chow–Heegner标度单位。 [完整证明](../results/R1083-cm-ray-research-prime-hodge-normalization.md)。
+
+
+**R1081：CM−7原水平二阶的任意p幂整精度已证明**：真有限abelian ray行列式与整Smith零行用s_rat，精确LT Coleman在外部有限非分歧层无除群阶；坏全Sha迫所有惯性q及p^b|q−1上的原Θq∈I³，故原二阶矩modp^b零。非单位但不为零modp^b的原矩亦足够；尚未证明存在。 [完整证明](../results/R1081-cm7-integral-horizontal.md)。
