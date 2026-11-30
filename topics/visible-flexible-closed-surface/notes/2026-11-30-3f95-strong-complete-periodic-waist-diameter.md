@@ -1,0 +1,7 @@
+# Initial diameter of the complete periodic waist
+
+The 5472 literal binary64 Cartesian coefficients in `4c449691fb440d917fe0ce3ffebb79ad16cbca0ed086042dc1996de4c2520d1c` use the original R395 metric, true normalized meridian arclength, rational periodic knots at $i/24$ and time coordinate $2h/(\pi/3)-1$. Run 46495265520, job 142118345346, generated this field with two parent steps and five continuation steps. The independent material triple radius difference was $.19246396379885455$ and the sampled diameter bound was $3.687399$.
+
+The diameter consumer integrates the true meridian speed by intervals on each of the six charts. A rational de Boor evaluation at a nearby rational arclength and an upper bound for the full periodic spline derivative enclose the correction. The native position and all world Cartesian correction modes are combined at each angular node before taking their norm. At an angular maximum the maximizing unit vector gives a scalar trigonometric polynomial of degree at most nine. The second-derivative Bernstein estimate gives the factor $1-81\pi^2/(2N^2)$. The height of the static marker is added after angular norming. The material triple is evaluated separately at the two exact endpoint times.
+
+Run `python 3f95_strong_waist_complete_field_diameter.py field.npz --radial 2048 --angles 1024`. The default identity gate compares the entire coefficient SHA-256. This calculation concerns the initial diameter and the two marked triples. A full normal-tube calculation additionally requires curvature and global separation for all times.
