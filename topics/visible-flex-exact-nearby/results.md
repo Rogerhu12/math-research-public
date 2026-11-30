@@ -195,3 +195,5 @@
 - [R158：全体源与真实端误差到原selectedheight的完整接收](results/R158-complete-selected-cut-from-volume-and-true-terminal.md)：全even cut含独立mean及无限尾≤2e18F+2.5e10B，原一次回授实际闭合；同trial的T、F、B数值及负/高matching仍另付。
 
 - [R159：两条完整pin桥上的真实正侧降残差邻域及扩大延拓域](results/R159-charged-positive-continuation-through-both-pinned-bridges.md)：charged预算8e−4、λ>.768，所有起点有共同ε的真实(s,t)族；三低门首次接触或t=1，试探桥与真实降残差方向明确分开。
+
+- [R161：共同128列真实外端及selectedheight输入实付](results/R161-actual-Cayley-outer-and-selected-height-inputs.md)：46365663573/1全149锚，原D/mean/B及物理腰端费用已严核；T界限于明定单调cut插值，真实全体残差/无限反馈仍须支付。
