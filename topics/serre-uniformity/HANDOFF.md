@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：d6fa08332085f081c7386350a859b7f5881e33db**（2026-11-30 18:54:12 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
+**公开两README已读提交：fd4f595abf9ac3db223cee73f30695548c07d930**（2026-11-30 18:54:52 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull e9b07bb35dc5ca9098c9be63c8073765ee8517fc / 2026-11-30 18:13:35 UTC，公开rules-sync run46481914840/job142071229727，源5de368e420c763040ff891387ca44d36dc5ff75a；已读完整空差异。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7，hash见日志。每次pull立即读差异，至少每小时；本地恢复即CLI。
 
 执行环境：17:36 UTC本地终端再次unavailable（exec-server transport closed）；按根8用集成小文本、期望HEAD/非force，拒绝即读新HEAD重基；恢复即CLI。root独占main、代理交blob；PAT仅CLI，数学仅公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
@@ -23,6 +23,8 @@
 R1529–1558同Z定向主元、两实二次射线、真四次Ξ/四共轭2p式/Z^p整格、全坏位Q_adj及modp²标量检测、两半点/割线、两真CM迹差与p²(dB²−3b²)均保于open/原文/前态。原F(u,v)=B_r²对(r,6)=1无S因子、r=p保c^(2p)单位±1；F(1,0)=1和BD同j/±24扭不排四d。全负、无小正位、ρ0、等深抵消、τ0/Pell/c1/调节子与全p进零仍开，固定四M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1577](results/R1577-original-fourth-order-mother-source-and-three-conjugate-elimination.md)原两自由槽经(θ+1/2)(θ+3/2)D=D(U)+6m₀(θ+a)P+6m₁P保完整偏置。每支真四阶ODE含实际首项补；特征零两支八解惯性独立，固定8×8矩阵除有限坏p外可逆，显式重建唯一F并给三支源相容。原总极阶3g−2使常项/三次项两核准充分；尚未证实际源失配。
 
 [R1575](results/R1575-original-two-cusp-elimination-unique-affine-candidate-and-three-terminating-moments.md)同一母函数在0/∞给l₀=ω/48、l₁=233ω/3072；原两自由列2×2 det为−300·11·7019/(2¹⁷·7²·13)，大p除明示有限例外可解唯一u₁/u₂。完整r₀进入真实偏置；三CM减两尖后为三个明确F_ℓ的终止矩，保i=0,N及SS三极/B1的−1。尚未证某矩非零。
 
@@ -56,4 +58,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1继续R1575唯一真偏置及三终止矩；R1577固定四阶母消元已核，待立即发布并读实际源相容。global依R1576继续真正X^p/p的p² Cartier项、参考首p及FP全接口，不从modp exactness任择删高项。O2两标记的实际S4角色/R₂导子与mod9/R₃新稿待逐条核准，仍须同Z反向约束；四曲线不代全部E。最后实际pull18:13:35，下一小时之前执行；全O0–O6持续OPEN。
+O1用R1577从两支实际D(U)源重建母候选，接R1575唯一u₁/u₂及三CM终止矩；R1580固定权真实D块全奇Hecke一维稿待逐审，仍须消费原r₀偏置。global依R1576继续X^p/p的p² Cartier残余、参考首p及FP全接口。O2的R1578实际S4/R₂与R1579真mod9/R₃导子稿逐核中；解析下界不代同Z排除。下一真实pull须19:13:35前，O0–O6全OPEN继续。
