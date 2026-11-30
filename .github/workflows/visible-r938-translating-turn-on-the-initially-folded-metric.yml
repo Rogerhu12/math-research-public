@@ -1,0 +1,64 @@
+name: R938 translating full turn on the initially folded sphere
+on:
+  push:
+    branches: [main]
+    paths: ['topics/visible-flex-new-mechanism/computations/request-r938-translating-full-turn-and-transverse-loops-on-the-initially-folded-metric-20261130.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-translating-full-turn-and-transverse-loops-on-the-initially-folded-metric-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_complete_translating_turn_and_its_longitudinal_material_inverse.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_side_wall_and_longitudinal_fields_on_the_translating_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r938_cartesian_gram_curvature_and_complete_transverse_chord_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_translating_closed_strip_with_free_caps_faces_and_side_walls.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Receive the common material and both spatial inputs
+        run: |
+          python - <<'PY'
+          import ast,hashlib,json
+          from pathlib import Path
+          req=Path('topics/visible-flex-new-mechanism/computations/request-r938-translating-full-turn-and-transverse-loops-on-the-initially-folded-metric-20261130.json')
+          assert hashlib.sha256(req.read_bytes()).hexdigest()=='f9c60ef6b4373a6bf5a879623d8fe44e98e6cb3a29d4f51e8dbba9c89b7ca103'
+          for name,digest in json.loads(req.read_bytes())['source_sha256'].items():
+              raw=Path(name).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==digest,name
+              ast.parse(raw,filename=name)
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Fit the whole closed sphere
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_fit_the_translating_closed_strip_with_free_caps_faces_and_side_walls.py' 'topics/visible-flex-new-mechanism/computations/request-r938-translating-full-turn-and-transverse-loops-on-the-initially-folded-metric-20261130.json' actual-translating-turn
+      - name: Retain the actual spatial coefficients, source labels and exclusive costs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-translating-turn-and-side-walls-${{ github.run_id }}
+          path: actual-translating-turn/
+          if-no-files-found: warn
