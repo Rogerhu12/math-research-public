@@ -1,35 +1,45 @@
 {
-  "number": 3953,
-  "message": "ISP 3953: exclude entire three neighbor c zero through complete C22 field and ordinary twelve source product",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-three-neighbor-c-zero-exclusion-3953-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-entire-three-neighbor-c-zero-exclusion-3953-8542.md",
+  "number": 3954,
+  "message": "ISP 3954: preregister first two original endpoints with four position sources and double activity discriminant",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-unit211-two-endpoints-discriminant-first-3954-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-unit211-two-endpoints-discriminant-first-3954-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；[3953整c0闭](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)run46357576175/job141645150591，3.623s/0，QQ22全4×2/96列/12实际den+phi，354DAG/S16，c仅u0全局unit；h0已闭。真H七值已刊；e2新5源/4+1九维与一般u0首一4环境续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；h0/c0、Xi0/Y0已闭。[3954 e2两端新FIRST](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md)0次登记，全4位置+真双活动Disc，九原+Phi，唯一q²S20，两端同120s/1GiB。4+1九维纯稿已读/源静读，一般u0四维继续。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；整Xi0/Y0与三邻h0已闭。[3953整个u=c=0原排除](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)唯一QQ22/m1完整域，原alpha4×b2/96列全厚度，12 NUM/DEN+真实phi余商回返；旧C22式和新S8式合Kold U S16普通unit，故c仅同一般u0内unit。一般u0仍开，真hunit首一4环境续；全非零差真H七值已刊仍开，e2两端新5源待首派。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0已整闭，一般u0/双非零差仍开。3954[exact-e2原R∞后R0新五源FIRST](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md)0次登记；全四位置+真G=q(T−A)²(T−B)(T−C)判别，完整Kη[s,w]保所有降头和厚度，固定q²S20返九原+Phi；两端同120s/1GiB，不借未知参数逆、不续冻结Hcal。一般u0真free4、全非零差七值续。"
     ]
   ],
-  "indexEntry": "- **整面实际排除／三邻一般u0的整个c=3−2n=0原闭面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md)及[实际元数据](notes/2026-11-30-u-c-zero-C22-whole-fields-first-actual-8542-metadata.json)：run46357576175/job141645150591/1，3.623367041s/0/RSS66292。完整唯一QQ22/m1，真首一alpha4×b2全部厚度，全96基变换和原12+DEN+phi回返；实际B度(228,5,1)/2700项。旧ΣOiNUM=Kold C22 S8和新ΣAiNUM+B C22=U S8合普通Kold U S16；354DAG/17规则/SHA bb713356，整c0闭，c单位仅同u0图，一般u0未闭。",
+  "indexEntry": "- **新FIRST登记／unit211 exact-e2原两端四位置与真实双活动判别源** — [完整输入](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md)、[源码](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542.py)：27805B/SHA8c5a6e46；输入13686B/SHA5ed2c570（仅README12修补边界文本修正），0数学。两端全5源先成，固定R∞→R0，整Kη[s,w]带五标签GB不反参数；固定q²S20经真Bezout/adj返九原+Phi。两端共120s/1GiB/外135，已证明完整商K长≤20保证固定充分幂，未预报空性。",
   "logLines": [
-    "3953登记3950唯一实际run46357576175/job141645150591/1，05:08:32.881858—36.505387，3.623367041s/0/RSS66292，stdout28571B/SHAab73053f，stderr0，无重启。",
-    "全QQ因子唯一degree22/m1，完整alpha4×b2；1.985439全96基变换/phi差，rank8、解列32–38及40，3.384764实际12 NUM/DEN+模数基式，B度(228,5,1)/2700项。",
-    "3.385305原重数/全积回返，FINAL3.564213全部闭Copen1，354DAG/17rules/SHAbb713356；old×new给Kold U S16真unit，整c0闭，仅同u0的c付款。",
-    "纯结果1cef19ff全文及全部实际profiles root核读；执行前05:08:32.657379真pull读3c68cc82，两README无异。所有恢复误差/原m保，不外推一般u0或ISP。"
+    "3954新首源8b514bde与修正输入93470eec全部root静读，734行源码/349行输入，0import/AST/pilot；旧输入9aae仅文字历史。",
+    "两端各全4真实位置及G=q(T−A)²(T−B)(T−C)判别先成；独立原K/反序K各12行、Bezout正号det=q²DiscG和全部5定义标签明确。",
+    "唯一q²S20；整Kη[s,w]固定五标签GB，不反非恒定头；普通九原+Phi实际回返后才记闭，全部根/重数与w0保，支持仅w/GZ/真实pencil Res(H,V)。",
+    "两端共同120s/1GiB/外135，资源尾冻结；已识别实现错误按根README12保失败和修补计数，不借修补改数学算法/次序/预算。普通ISP及一般e2仍开。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-entire-c-zero-ordinary-exclusion.md",
-      "blob": "1cef19ff7d8891fd8bb9c78266afd9bebe8907d2"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542.py",
+      "blob": "8b514bde76b82beed304af9d188a054befad3c7f"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-c-zero-C22-whole-fields-first-actual-8542-metadata.json",
-      "blob": "09a82f0f36fb01071d301752a30018938a9d4c1c"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md",
+      "blob": "93470eec0103752015c9069b30438fe88572d50c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit211-two-endpoints-position-discriminant-first-request-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-unit211-two-endpoints-position-discriminant-3954-first\",\n  \"source\": \"2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542.py\",\n  \"input\": \"2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md\",\n  \"sourceBlob\": \"8b514bde76b82beed304af9d188a054befad3c7f\",\n  \"sourceBytes\": 27805,\n  \"sourceSha256\": \"8c5a6e46b11a123f44953c8df46c0bd7230491107174de1744eef9b962f7dee7\",\n  \"inputBlob\": \"93470eec0103752015c9069b30438fe88572d50c\",\n  \"inputBytes\": 13686,\n  \"inputSha256\": \"5ed2c570e0cfc2c659a7edcffaf6915f342e9e687ad630c429b44afcafdf03e4\",\n  \"previousUnexecutedInputBlob\": \"9aaeefcac9d9e58bd1bd46de68af61389a3eaaf2\",\n  \"inputOnlyRevision\": \"README12 implementation repair boundary; no mathematical source, target, order or budget change\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"scope\": \"actual exact-e2 unit211 original R=infinity then R=0 endpoint faces\",\n  \"endpointOrder\": [\n    \"R_infinity\",\n    \"R_zero\"\n  ],\n  \"allFiveSourcesForBothEndpointsBeforeIdealComputation\": true,\n  \"coefficientRing\": \"entire QQ[eta]/(eta^2-3eta+3)[s,w]\",\n  \"fixedSeeds\": [\n    \"qE0\",\n    \"qE1\",\n    \"qE2\",\n    \"qE3\",\n    \"Disc(G)\"\n  ],\n  \"genuineNewSource\": \"G=q*(T-A)^2*(T-B)*(T-C) double-activity defining coefficients and full Bezout discriminant return\",\n  \"fixedTerminalTarget\": \"q^2*S^20 with q=w^2 and S=w*G(Z)*Res(H,V)\",\n  \"fixedSourceReturn\": \"nine original rows plus actual Phi cofactor\",\n  \"nonconstantCoefficientInverses\": 0,\n  \"allOriginalPositionMultiplicityRetained\": true,\n  \"oldFrozenMathematicalEntryPointsCalled\": false,\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"bothEndpointsImportsDefinitionsAndAllReturnsIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542",
+    "invocation": "ISP-8542-20261130-unit211-two-endpoints-position-discriminant-3954-first",
+    "sourceSha256": "8c5a6e46b11a123f44953c8df46c0bd7230491107174de1744eef9b962f7dee7",
+    "inputSha256": "5ed2c570e0cfc2c659a7edcffaf6915f342e9e687ad630c429b44afcafdf03e4"
+  }
 }
