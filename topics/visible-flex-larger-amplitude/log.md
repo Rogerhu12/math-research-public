@@ -521,3 +521,9 @@ R1166先实证R1164两固定x射击分支：一支终中心法曲率>1.23，另�
 原114 run46417141126/job141842600496在Publish步骤以ValueError: invalid runner marker退出，主线尚无本批任何新件/147触发。原log14952B/SHA eeca5a2e41dc1389d9ed9dea8399a0597aa280e731c44ff1baadb1630241ce33；只读原观察46418031292确取行151/161–163，并真实partial pull于12:22:49.302378到3c32abfa4f6082422c8e7552e9ca786d916811ec、双README未变。根误用只准HTML标记的remove_marker删除普通旧文字；现改明确全文replace，不修改publisher限制。147原科学尚未启动，146不重跑。完整原诊断见同名note。
 
 本条公共Actions真实CLI pull于2026-11-30T12:26:12.404156+00:00至603db611f717c8f0a5440b4fd12ec7191dfe7144后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 two-ended-whole-primary-report-duplicates — Astra-larger-e4e2a2bf-20261126
+
+R742/R751两个已自然success原科学的launch旁笔记，完整44726/36595B报告与仍原位主报告按原字面量恢复后逐字等同。仅将两份重复报告替换为准确整份主报告链接、恢复命令及原Git/SHA；主报告及独立真实固定历史版本完全不动，所有科学数字/地址/源参/父保全。两note全文也可逆原字节，净省80049B。114此前发布在首条前失败；本批用明确普通文本替换修复错误的runner-marker操作，不改权限、原科学预算或任何真实输入。
+
+本条公共Actions真实CLI pull于2026-11-30T12:26:15.834214+00:00至e56aa72aeca0a87c775120f964b070c250860f2c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
