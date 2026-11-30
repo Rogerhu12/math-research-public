@@ -1,32 +1,32 @@
 {
-  "number": 3938,
-  "message": "ISP 3938: derive whole c zero original constant monic four times two algebra",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-u-c-zero-whole-four-times-two-model-3938-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-u-c-zero-whole-four-times-two-model-3938-8542.md",
+  "number": 3939,
+  "message": "ISP 3939: prove both entire endpoint position algebras finite of rational length at most forty",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-e2-entire-position-finiteness-3939-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-e2-entire-position-finiteness-3939-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；[3938 u0/c0全4×2](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)真ND/PD付z=z0，PD/24首一α4与−Ew/(12z0)首一b2，完整12源/所有β纤维保；新96列S⁸待登记。3937 h0双参12源FIRST待实返；e2有限位置/trace、ξ0缺图两曲线及一般4+1续，已闭/冻尾保索引。"
+      "- 外均值5余211/1⁴与rankH5六分拆；[3939 e2两端位置有限](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)各全K长度≤20/QQ≤40，真E0/E1互素+内容ordinary1保降头/幂零，未计trace/尺度/标记。3937 h0新FIRST实返C52必要覆盖待单条登记；c0全4×2新96列、ξ0缺图两曲线与一般4+1续，冻尾保索引。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；[3938一般u0/c0完整八维原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)z0唯一真源恢复、qα=PD/24与qb=−Ew/(12z0)全普通误差，QQ[β]全4×2自由环境，原12源/物理支持保，0执行。新96列S⁸正在准备；3937 h0双参FIRST待实返；e2两端与ξ0缺图续，冻尾保索引。"
+      "1. rankH4余211/1⁴；[3939 e2原R0/∞两端整位置有限](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)真E0/E1的五阶矩阵非零与完整内容ordinary1，所有降头/重数保；各QQ长度≤40，仅未标记规范位置。3935同点全mean/trace接；3937 h0实返C52未闭，3938 c0全4×2/96新源与ξ0缺图准备，冻尾保索引。"
     ]
   ],
-  "indexEntry": "- **纯证明／一般u0/c0整个原图的常数首一四次乘二次模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)：c0给n=3/2,d=−1/2,R=2，Z=(4ND+2PD)/z唯一恢复z0=(β²+2α−36α²−24αβ)/9。真PD/24为首一α4，真−Ew/(12z0)为首一b2；恢复前ND/PD/ED/Nw/c误差逐项保。完整QQ[β]八维环境含全部根及厚度，真四点末行(α+β)/2、同m与12来源/物理单位准确保。f6f2a0fa/8561B/SHAa26b4f86，0数学执行，未称整个c0空。",
+  "indexEntry": "- **纯证明／e2原R=0,∞两端全规范位置代数有限，各QQ长度≤40** — [R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md](results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md)：真前两位置源P/Q总次≤5/4；∞的C,B及0的C0,B0各有显式非零常数整数组合，排全竖直内容。各固定5×5 Sylvester在合法mod13 η特殊化短除互素只证非零，结合内容付款得全K[s,d]或K[s,D]互素；齐次Koszul长度≤20，完整相位二次域给QQ≤40，含全部幂零/降头。只计未标记规范位置，完整trace两矩+首一Λ²环境在QQ[μ1,μ2]上秩≤80，最终商/开放不误称自由；未计尺度/标记也未排空e2。96cb3b9f/12048B/SHAa1102834，0执行。",
   "logLines": [
-    "3938全文静读并手核一般c0的n/d/R常值、(4ND+2PD)/z线性Z、PD比例4/3与z差商；z0头−4α²使qα真正常数首一，无β参数倒数。",
-    "三完整mean恢复中M2/z=−6b²+(4β−1)b+z+12α²+8αβ−5α/3+(β²−β)/2，故qb=−Ew/(12z0)；恢复前qα的ND/PD误差、qb的Z误差及ED/Nw/c标签全部显示。",
-    "全4×2环境保任何β纤维/重根；实际z0仍原单位支持，未反判别式/norm或挑根。四点全12来源先形成，PD/ND仍各保标签，第三mean不能偷换旧β0的M0桥。",
-    "f6f2a0fa/8561B/SHAa26b4f86，完整纯证明0运行；新全12×8=96列固定S⁸来源正在准备，登记后方唯一执行。3937 h0新FIRST已登记，无预报其结果。"
+    "3939全文读核；∞原K表手展开P∞四项，C+(d+1)(8d−17)=−25与B+46C=80(d+1)准确，内容全单位；0的5B0−1339C0与常数−1063449600逐项核。",
+    "两个mod13短除仅为固定五阶矩阵非零证明：∞η11,d1和0η5,D1的真实最高系数均非零，未把单有限域或单相位根空图升级QQ普通1。",
+    "generic互素加完整内容排除所有竖直共同因子；正确齐次化仍互素，5×≤4 Koszul给全概形长度≤20/相位域，故各QQ≤40，所有重根/降头/局部化保。",
+    "96cb3b9f/12048B/SHAa1102834，0数学程序；只未标记规范位置，QQ[μ1,μ2]×Λ²秩≤80在trace开放前，实际标签/尺度/全P/N/mean继续保。h0真实新C52必要覆盖将另条登记。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md",
-      "blob": "f6f2a0fa7a75f280c92ddbf8c5cbe6f917d64e67",
-      "sha256": "a26b4f86956b96c74a23c20d5ca9668c4791fcd654258b84b5013559018df20b"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-original-R-zero-infinity-entire-finite-position-algebras-and-forty-length-bound.md",
+      "blob": "96cb3b9f4ad98a2a4be1f3bbe9904cfb843f834c",
+      "sha256": "a110283413f39e2263da4fee0db89c77fa73ca6d302b861d518f14c158f5935d"
     }
   ]
 }
