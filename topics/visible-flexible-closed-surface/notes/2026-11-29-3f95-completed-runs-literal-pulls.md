@@ -422,4 +422,16 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 - private root README 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
 - 根另直接读取这个准确private HEAD的QUEUE.md，blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c；本题仍Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29进行中。
 
-三README与已读规则相同，故无新差异要读。最新小时期限推进到2026-11-30 08:23 UTC。根07:39再次实际尝试本机pwd，仍返回No usable execution environment；没有把API读取冒充literal git。继续原§8已授权的小文本API路线。
+三README与已读规则相同，故无新差异要读。最新小时期限推进到2026-11-30 08:23 UTC。根07:37–07:41核读期间再次实际尝试本机pwd，仍返回No usable execution environment；没有把API读取冒充literal git。继续原§8已授权的小文本API路线。
+
+## actual-spacetime-and-c218-and-absolute-union-pulls
+
+根直接下载并读timePeak93881字符/123单行JSON、c218228625字符/337记录及absoluteunion564808字符/267记录。三者均在真实runner对两库执行partial/sparse clone和literal pull --rebase，并有三README无变化检查。
+
+| run/job | public UTC / HEAD | private UTC / HEAD |
+|---|---|---|
+| 46374705837 / 141699404590 | 2026-11-30 07:34:24 / bac0503c7614c422766394645875f1b46715c2e4 | 07:35:11 / 192dc7616f42565882bb05809f73d5477396b8ab |
+| 46364189019 / 141665944471 | 2026-11-30 06:08:19 / 5853f84d81a3f7ce09e907cae84de22adcb7716d | 06:09:10 / 8688d8fbf05411eb6df5668797fcb0d4811489ec |
+| 46370433465 / 141685753581 | 2026-11-30 07:00:41 / f0bf9d1fb3219f76695d51c728e97df8a5d1dab6 | 07:01:32 / a53dcf74fb581618ad6333efcdc38627a1e9a68a |
+
+每行实际规则blob仍为public根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、topic e2318baaa5a03c730200c26500ea2ddea7de7615、private根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。根逐个读取三准确private HEAD的QUEUE.md；均blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c，本题仍本会话/2026-11-29进行中。最新小时期限08:34 UTC；旧作业拉取不倒退期限。
