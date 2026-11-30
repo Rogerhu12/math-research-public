@@ -48,7 +48,7 @@ root于2026-11-30T06:43:36.981300+00:00在公共Actions临时partial sparse clon
 <!--run138-original-rule-reads--> Run138 46359284378/1 双README实读 2026-11-30T05:24:02Z@6022794f40233d95f82dd8ed94d8637c21c65c9f
 
 - **139实跑。** 原sourcef7de30e211a972f0b0b784141b13cc447d4e49f4/run46365051426/1于06:15:28Z起；[完整8件源/请求](computations/run139-exact-parent-spectral-minimax-request.json)保原138两核。6个needs串行宿主+1行政account，最多1正式优化。首collar匹配后原PID/模块/目录续全6上游+4物理身份；原260min、4+4步、8×24轮、5全网/5整几何、256×500 depth2全保，优化入场即封后槽。真实匹配/PID/接受待返。
-<!--run139-original-rule-reads--> Run139 46365051426/1 双README实读 2026-11-30T06:15:53Z@f7de30e211a972f0b0b784141b13cc447d4e49f4 2026-11-30T06:16:50Z@9ae66e97104db7e190d3964a700c5b355977c797 2026-11-30T06:17:55Z@5724d21f4ec8e50dcb28990e403e20e3b1c2b47f
+<!--run139-original-rule-reads--> Run139 46365051426/1 双README实读 2026-11-30T06:15:53Z@f7de30e211a972f0b0b784141b13cc447d4e49f4 2026-11-30T06:16:50Z@9ae66e97104db7e190d3964a700c5b355977c797 2026-11-30T06:17:55Z@5724d21f4ec8e50dcb28990e403e20e3b1c2b47f 2026-11-30T06:58:03Z@068ed5d2d6d9115d6171cd64f847c46d95da9504
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 787d9fad7dd738ba4e454aa0374310540e8a4bf7
 
 - **140已备。** [完整12件源/请求](computations/run140-exact-parent-spectral-minimax-request.json)，7科学模块含原138两核。独立同137父/g/chart：六真实未白化材料Riesz行、全格正负活谱/重根临界核、共同加速度、真W+αP+α²A和全实四次；保存后原5网重读/整几何/末wholeGram。原4+4、8/24/5、260min及6串行宿主/最多1正式优化全保，139继续。实际source/run/接受未返，不冒准备已运行。
