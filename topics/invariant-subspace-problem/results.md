@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／unit211精确e2同根三次与全部PN首一五次模型** — [R150-appendix-unit211-one-four-double-contact-same-root-cubic-and-complete-PN-quintic-model.md](results/R150-appendix-unit211-one-four-double-contact-same-root-cubic-and-complete-PN-quintic-model.md)：真实T(n)四余子式给C_n(R)=Θ_R，primitive全四图保∞；e2完整核给C_n=unit·a_RH2、marked导数unit，与h(Z,R)同R保两根。全N短除付χ并恢复F/H；全P的普通差商精确给T(z,L)，L五次头m²τ²原unit，保全部11系数，固定−1/0/1评价仅给自由125环境。3da43c86/14558B/SHA2737be74，0程序，不宣e2空或全临界长度。
+
 - **纯证明／唯一2+2单同块零差的七低原值与完整双向节点恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-seven-low-original-values.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-seven-low-original-values.md)：新增真实ξ0面，由原Pw/Ew支付J=1+2B，仅本面；A两H平均用已付TN头恢复ω=3Z/(2JTN)，保FQ。完整FQ/LA/两A奇差/两B奇差/Nzero七值与qM三次精确等价于全部真零点及八节点；普通qy/J0/qM误差、B均值和全部Ui单位像齐全。未使用旧Si六源或重启其尾，240e8ef9/13865B/SHAd35f2a58，0程序，未称此面空。
 
 - **纯证明／rankH5单五重原均值和对角曲率双单位** — [R150-appendix-essential-four-local-five-unit-rank-five-actual-mean-and-diagonal-curvature-units.md](results/R150-appendix-essential-four-local-five-unit-rank-five-actual-mean-and-diagonal-curvature-units.md)：同原L/τ全局部规范，无根式；六原mean完整返E。固定K付(p,q,h)=1，h0上pP2−3p²E0/4+7qP1=27κp⁴/4；p=h0用原P4/P5/E2返−9κq³/4，有限四次几何级数合成保p幂零。P0再付h/p，实际均值unit，原支撑0/2/−6/∞全部排；一般单五重仍开。12720B/SHAb3a9fca3，0数学执行。
