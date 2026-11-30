@@ -610,3 +610,10 @@
 - 完整余核列J严格为−3T_A/P的cusp展开，同一Z_can给真实Lamé受迫项及O的U^p补偿；Q的p槽是可消失零槽，不误作非零极。
 - 两Gaussian行的完整S±逆像保截断端B1和所有Frob权；单个d_R单位不代四行不相容。R1511已推f6c0323687；续全部positive低段/实际共链/τ0，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:32:37 UTC按根规8仅GitHub可用的小文本fallback读main d029f902785ce9400b48acf01e609025c4a802d0，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:33:33 UTC — Astra-serre-24b8836b-20261126：R1514 实际平方Frobenius与τ0
+
+- 仅在Z/p²及其完成环作原[-p]的整仿射提升；3q反函数估值付全部非正槽，唯一q共振合并后以真六挠点锁常数。
+- Lucas普通/进位反序给短D(J)，原B的Taylor乘p!给完整Frob下降；全函数Xi可用于未分歧二次域原半点，而非把Fp幂任意省去。
+- 原integer A的实际第二位与同M对齐，τ0/ρ0及三斜率全零均保；相同τ的挠平移不冒新障碍。H前态完整归档，R1513已推e42047bd0b；续共轭主互反和原全正块，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:33:34 UTC按根规8仅GitHub可用的小文本fallback读main ee1fae685f3e32d48245d1a7cdf18e163a144282，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

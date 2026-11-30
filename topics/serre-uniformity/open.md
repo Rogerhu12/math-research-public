@@ -22,6 +22,8 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 ## O0：原一般p、固定四点与全局门
 
+[R1514](results/R1514-original-square-Frobenius-coordinate-and-elliptic-second-digit.md)原[-p]在Z/p²仿射开集给真正Xi=(X∘[-p]−X^(p²))/p；3p²整截只一共振，由同六挠点校准。全函数B/Frob下降压为C Xi=−2WY^(p²)−H(X)^p+原常数X^(p²)，Fp点又有短D(J)式。原τ0准确等价D₁+2L₁=Xi(A)，联原两反迹行得不除斜率的乘积条件；未证四指定点统一互斥。
+
 [R1510](results/R1510-original-inverse-norm-halfpoint-packet-and-anticyclotomic-ray.md)原R+V的逆Norm包以ωε_d角色真实下降至固定K的p外未歧反圆分线，临界迹与Norm e锁c_U=−4ejρv_R S_K/Γ^p。dp圆分单位给全球比例，不反除ρ；实际Weil下降首项锁δΓ=−πC。每个ℓ|Z保同v*/S、p/π和剩余次数；ρ0则全球pth，ρ非零仍不保证指定处不分裂。
 
 [R1508](results/R1508-original-three-reciprocal-slopes-on-the-four-half-points.md)真实∂^(p−1)X的整常数归一给Λ(X³)=原D_p(X)/2；三全k斜率同零iffΛ(X³)+X^p mod原D_A为常数，两个Q±及实际双/三同源锁全部常数并接K_p(P)。R1439原纯半点行给τ(ρ₁−ρ₂)=0；τ≠0时反迹斜率准确−1/n_p，唯一M与旧两偶行共享。τ0保四点余式、K_p及完整两扭行，未得统一排除。
