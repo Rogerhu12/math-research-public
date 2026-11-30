@@ -79,3 +79,7 @@
 ## R935：内部标定路径与真正全壳内距
 
 [完整证明](results/R935-calibrated-interior-geodesics-and-finite-spatial-chord-constraints.md)在当前固定宽肩材料上用余范数1的闭形式标定斜向路径，再用全局1-Lipschitz径标控制离带路径，得到min(L,E)≤d≤L及E≥L时的准确最短距。采用已核出版原文BLW2019 Section2 Lemma3和既有R919，将η与reach转成内部点对必要弦界。有限postregistered Cartesian形变使同一组弦对同一全空间系数精确仿射，可加入凸上弦球和有方向下弦充分域。双求积数据不冒有向证、不同标签零弦单独保留；真正整壳/全时及固定g极限仍待求解。
+
+## R937：真实折盘邻正K环的法向图面积
+
+[完整条件证明](results/R937-the-normal-image-of-a-positive-curvature-collar-at-a-folded-disk.md)对单调C²柱折盘，利用真实硬法向角、曲率半径和一个更宽的正K条带先给全局水平图。外圈半径保证包含窄条带的圆盘；整个圆盘上的图Hess同半号、在端点邻域严格同号，故窄正K环的Gauss图单射。其面积2π(1−D′(s))受硬边界法向大圆弧的s/r邻域面积限制，并有单连续角弧版本。只是带全部明示条件的精确g必要式，没有R937新数值排除；不从零阶Gram近似推出曲率面积近似。
