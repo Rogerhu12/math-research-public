@@ -128,7 +128,8 @@ def fit_wing(R,c,a,p,g,t,side,amp):
     h=R.seed.H_CENTER;w=R.seed.WIDTH;yy=R.all_y;k=R.ordered
     inside=(R.yn<h) if side==0 else (R.yn>h)
     weights=np.r_[R.w0*inside,np.zeros(len(yy)-k)]
-    win=window(yy,w,h)
+    selected_window=getattr(amp,"quadrature_window",window)
+    win=selected_window(yy,w,h)
     basis,tan,ty,speed=native(c,a,p);ac=a*a
     mh=R.ordered+np.searchsorted(R.knots,h)
     lo,hi=(R.ordered,mh) if side==0 else (mh,len(yy)-1)
@@ -161,7 +162,7 @@ def fit_wing(R,c,a,p,g,t,side,amp):
     co=[Jet(*row) for row in zip(z,dz,ddz)]
     def density(y,b,speed):
         d=speed+density_addition(amp,y,w,h,t,a,side)
-        return d+sum((v*z/scale for v,z,scale in zip(b,co,scales)),Jet(0.))*window(y,w,h)
+        return d+sum((v*z/scale for v,z,scale in zip(b,co,scales)),Jet(0.))*selected_window(y,w,h)
     f=density(yy,basis,speed)
     err=max(abs((contract(weights,f*b)-goal).v) for b,goal in zip(basis,target))
     minf=float(f.v[:k][inside].min());cond=np.linalg.cond(G)
