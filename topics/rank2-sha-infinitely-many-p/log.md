@@ -148,3 +148,6 @@
 
 - 2026-11-30 10:30:47 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：独立发表2481末节。根核全weight 2+b(p−1) lifts的真实r型、残E Frobenius的level-raising条件、Hasse与(r+1)²<p排除、有限群p′精确性、1/St真实Jordan character及双空间；原全bad迹不据此自动投m。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开7d8e61f3c3d5f9cf49b32eb74193c7c8f246273d、私库8156e14a93ba1d91be5b14ecdad995ff37094753，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 10:30:41 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 10:36:55 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表3998。根亲读DR fine版本和Ribet原图格/monodromy/away-Hecke；全核饱和edge lattice、char0提升与whole D_p不可约矛盾、free H下残数注入、heart/Borel Fourier、M projective-injective与socle及真正t_i。修用整个D_p可约而非误比单独inertia，并保Fp半线性限制。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开1442542616f97b2f8923011308b60329fa321a1b、私库0ab328f9728183bfacc3b0e8c38e26019d041451，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 10:36:54 UTC；执行端均不可用，未执行成功。

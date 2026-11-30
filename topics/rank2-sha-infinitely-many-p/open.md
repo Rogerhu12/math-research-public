@@ -620,3 +620,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：额外 Jordan 标记在原 Hecke 块上的迹精确回原层**：全部提升的m包在所选小r均unram，p′有限惯性排类型、Hasse界排Steinberg congruence；实际K(r)表示为1⊕St，非标量Jordan的迹分别1、0。故与新群交换的真算子在指定块加标记后，其迹等未加级不变部分；仍须合法从完整算术关系选块。 [完整证明](results/R1084-squarefree-jordan-trace-original-block.md)。
+
+
+**R1084：全标记层真实 residue 排除与 holomorphic 置换直和**：fine Deligne–Rapoport 图格含完整标记和Hecke，残普通Steinberg的whole D_p稳定线排原超奇异E[p]，故整个Ω(SS)_m已全纯。真t_i=e_m(K_i f_i)之和cf_*非零，唯一socle使k[P¹(F_q)]注入且分裂；实际Cartier式为e_mC²Ω(f_i)=b₀f_i+2C²t_i，仅对原Fp系数作同式线性推广，未假C保持该副本。 [完整证明](results/R1084-full-level-residues-and-actual-permutation-summand.md)。
