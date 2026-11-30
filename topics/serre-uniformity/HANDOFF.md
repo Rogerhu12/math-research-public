@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：7caa279a5c75615393451c2e51ceda3e09a7714e**（2026-11-30 11:20:57 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，2026-11-30 10:53:21 UTC**，在公开Actions run46404138318/job141797941757执行；部分filter=blob:none、仅检出两README、差异空。最后本地pull仍为b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7/10:04:36，终端恢复仍须本地pull。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：452ef9c8d15da45a0e05cf35bf343a95c528c7f0**（2026-11-30 11:24:07 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，2026-11-30 10:53:21 UTC**，在公开Actions run46404138318/job141797941757执行；部分filter=blob:none、仅检出两README、差异空。最后本地pull仍为b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7/10:04:36，终端恢复仍须本地pull。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。终端重试仍无环境；serre-rules-sync公开只读workflow已真实partial clone/pull成功，继续按至多一小时的间隔发新baseline请求。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
@@ -25,6 +25,8 @@ R1501付K_i的真实𝔡挠二次商、v₂(C_T)=2、θ_i=2r_i/C_T∈K₀×及�
 R1499的TH3定向Norm迹和TH4同δ、R1490未扭rank0全球包、R1494三临界截断、R1496实际早槽商J_p=1−S_p(A)均保持。所有F₂(A)0/J_p0、原τ0/c₀0保留；指定四整数不是任意第二位。R1482两同P低式、R1479–80类3/4分歧及局部分裂、R1465–74维数结果沿前态。
 
 ### O1：全标记、原两jet与物理Dixon
+
+[R1512](results/R1512-original-Dixon-rational-endpoint-and-full-Jacobi-adjoint-inverse.md)原D_L(1)两实臂严格对应固定非挠P*=(6,−18)及其倍二/√−3同源，含消极后的高端常数，非两个独立单位。物理Jacobi伴随P_b与T_Z在完整BP代数满足P_b T_Z=1，保B0；原Ω=−P_bq−BPf/12及Ω′=−P_b g_X/B锁真实常数与全部平方权配对。仍须排原whole-MW共同零。
 
 [R1509](results/R1509-original-fourth-source-two-Dixon-primitives-and-physical-Gauss-system.md)原D_L半步在同盖由两个真实Eβ点P₁/P₂的规范Dixonτ精确给出；所有2/3分歧和∞极全计，差下降E*:R²=y(y−1)(y+3)且pth根仅可一单极，属1迫零。原f经单位1/12的两个Darboux乘子双向运到u=1/z的实际物理Gauss；严格次数、g首漏和所有整源边界保持，未把同ODE或两个端值当末Beta非零。
 
@@ -57,4 +59,4 @@ O2/O3保全good-mask、真实CM α/isogeny尺度、低forcing、Euler/Bernoulli�
 
 ## 接续与文件
 
-结果新文件和[results.md](results.md)、[open.md](open.md)、[log.md](log.md)为入口，完整旧态沿档案链。R1506已推ad76ff449b，真实小时同步记录0f3b71fac3；R1507已推48f387653e。root续原全正块；O2续三斜率反迹/τ0与同Z反圆分；O1续两个Dixon原函数/实际Gauss全源；global续两个分量/真实v₂与R1477共振。R1508/1509已推，R1510本条登记，R1511–17在推进。O0–O6全OPEN，继续。
+结果新文件和[results.md](results.md)、[open.md](open.md)、[log.md](log.md)为入口，完整旧态沿档案链。R1506已推ad76ff449b，真实小时同步记录0f3b71fac3；R1507已推48f387653e。root续原全正块；O2续三斜率反迹/τ0与同Z反圆分；O1续两个Dixon原函数/实际Gauss全源；global续两个分量/真实v₂与R1477共振。R1508/1509已推，R1510已推daaba5ef6d，R1512本条登记，R1511/13–17在推进。O0–O6全OPEN，继续。

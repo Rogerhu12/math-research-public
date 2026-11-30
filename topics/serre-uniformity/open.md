@@ -56,6 +56,8 @@ R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的�
 
 ## O1：原两jet及真实p进位
 
+[R1512](results/R1512-original-Dixon-rational-endpoint-and-full-Jacobi-adjoint-inverse.md)原D_L(1)两实臂严格对应固定非挠P*=(6,−18)及其倍二/√−3同源，含消极后的高端常数，非两个独立单位。物理Jacobi伴随P_b与T_Z在完整BP代数满足P_b T_Z=1，保B0；原Ω=−P_bq−BPf/12及Ω′=−P_b g_X/B锁真实常数与全部平方权配对。仍须排原whole-MW共同零。
+
 [R1509](results/R1509-original-fourth-source-two-Dixon-primitives-and-physical-Gauss-system.md)原D_L半步在同盖由两个真实Eβ点P₁/P₂的规范Dixonτ精确给出；所有2/3分歧和∞极全计，差下降E*:R²=y(y−1)(y+3)且pth根仅可一单极，属1迫零。原f经单位1/12的两个Darboux乘子双向运到u=1/z的实际物理Gauss；严格次数、g首漏和所有整源边界保持，未把同ODE或两个端值当末Beta非零。
 
 [R1507](results/R1507-original-fourth-source-Dixon-difference-Hodge-characters-and-doubling-trace.md)原L₄两完整项在同有向属7盖上恰为原Ψ(H+Q)−Ψ(H)的仿射式；两个η所有负Cartier槽逐点消，两个一维全纯角色的系数严格E_A和−2E_A/ρ，非两独立障碍。同一属1商及actual[2]迹给(x+2x₂)A(16(x−x₂)³/27)的全读取；首端保六个真极和g截尾，top偶j单位不代原配对非零，旧R1372单矩不重记。

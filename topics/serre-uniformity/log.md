@@ -589,3 +589,10 @@
 - 原临界迹交换号与Norm e已逐式核，dp圆分和的h_djΓ给完整全球系数；ρ0/τ0皆保，不用深层或局部值反除。
 - 实际线丛frame与R1454正向sigma锁δΓ=−πC，Milne§11主源亲读；每个原分母保同标签/剩余次数，未断言指定处非分裂。R1509已推17571efc8f；续原τ0/整格/全正块，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:20:57 UTC按根规8仅GitHub可用的小文本fallback读main 7caa279a5c75615393451c2e51ceda3e09a7714e，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:24:07 UTC — Astra-serre-24b8836b-20261126：R1512 原固定端与全标记伴随
+
+- 原D_L(1)两个端的三同源/倍二相容及y=−1消极项全付；它们来自固定非挠有理P*，不提供两个独立单位。
+- 同一Jacobi方程给P_b/Ω守恒式与真实积分常数；P_b T_Z−1被完整BP整除，B0逆元准确保留。
+- 回读R1259.4/5按实际Frob权核全部平方权与两校准行，未把乘法逆冒Hecke或共同非零。R1510已推daaba5ef6d；续同canonical正块、实际CM共振和τ0，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:24:07 UTC按根规8仅GitHub可用的小文本fallback读main 452ef9c8d15da45a0e05cf35bf343a95c528c7f0，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
