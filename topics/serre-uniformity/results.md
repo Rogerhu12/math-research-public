@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原有向一次平移与两个奇权本位（已证明）**：[R1469](results/R1469-original-oriented-linear-translation-and-odd-local-layers.md)原F_v²/F_N/F_v²p的奇平移部严格只经H/H♮：L₂(b)=2bH、L_N(b)=bH♮+b^pH、L₂p(b)=2b^pH♮，且T_bH−H=2b[Ψ/cp]。四个除子p倍组合经Pic[p]的a/a^p角色与几何反转杀常数而全零；不是全偶关系核平移稳定。原DP.1付H(P+V)=H(P)全球相等，所有同Z位全split。真两首层为(e−2,1)/(e−2p,p)，实际系数−2eB^(p−1)∂^(p−4)X(P)、+2eB^(p−2)∂^(p−3)X(P)，总深e−1/e−p；任一非零给全球真维2奇平面。两系数同零和全平面零仍保。
+
 - **原双标记余式与第四Hahn整臂（已证明恒等式）**：[R1468](results/R1468-original-half-Dixon-confluent-remainders-and-fourth-Hahn-arm.md)以同一三参数截和𝒰建立b=N的双节点余式与b=n的简单节点余式，二对角J_b及全部H_s(J_b)逐项闭式，保合流一导。有限Dixon清母恰Ω Z_N；原e位于u=1/9，原O最小缺口的D²链位于1/6，第四行并非这个O导数。简单线把原e送1/12，e0下K₄为原r=1..k−1整臂Σ(3r−1)Z_n(−r(n+r))²乘全已锁单位。整平方圆、Cauchy留数及Newton平方端项准确，三参数任意反向平移有完整末项；不从简单谱、邻格单位或初面单位推短尾非零。
 
 - **原范数圆的短增广关系与增长谱（已证明必要下界）**：[R1466](results/R1466-original-norm-circles-short-augmented-relations-and-spectrum.md)同原𝒜_t=∏_(Nv=t)u_v（±计二）降全实循环J、[J:Q]=p−1，pth根亦降J。圆加法能量≤3(p+1)²及Norm一频轨给均匀Fourier O(p^3/4)，矩形误差O(p^3/4log²p)；仅删O(1)异常圆避对数奇点，原圆均值误差O_d(p^31/32log³p)。增广零的非零整数pth关系须ℓ¹>c_dlogp，U²−1乘积公式保有限/实坏位总高度。每个l|p−1分别迫≫logp条l-primary满阶Norm角色，与R1465忠实谱不交；不保证同一组全满阶、指定两低权或全Zsplit。

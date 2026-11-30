@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1469](results/R1469-original-oriented-linear-translation-and-odd-local-layers.md)原F_v²/F_N/F_v²p的奇平移部严格只经H/H♮：L₂(b)=2bH、L_N(b)=bH♮+b^pH、L₂p(b)=2b^pH♮，且T_bH−H=2b[Ψ/cp]。四个除子p倍组合经Pic[p]的a/a^p角色与几何反转杀常数而全零；不是全偶关系核平移稳定。原DP.1付H(P+V)=H(P)全球相等，所有同Z位全split。真两首层为(e−2,1)/(e−2p,p)，实际系数−2eB^(p−1)∂^(p−4)X(P)、+2eB^(p−2)∂^(p−3)X(P)，总深e−1/e−p；任一非零给全球真维2奇平面。两系数同零和全平面零仍保。
+
 [实际除点域与平移理想边界](notes/2026-11-30-original-division-fibre-and-even-Kummer-relation-kernel.md)证明原偶单因子的Kummer关系核在D、Dk和真[p]除点域中相同，核纯奇/原族逐项偶。完整[p]拉回只在各纤维内平移，不使原v平移；原偶评价若平移稳定则像≤1，与R1465原完幂分支大p的rank≫p矛盾。原v²/v^(2p)权实际为a⁻²/a⁻²p，在增广代数对应两个近socle单项，生成理想仅维5；即使另有有向稳定评价，也不产生先前低次数平方理想的维数矛盾。带方向子因子及其原偶返回箭头仍待。
 
 [谐二次双平移临界札记](notes/2026-11-30-original-harmonic-double-translation-and-two-critical-normalizations.md)完整核v²z⁻²的e层及v²N(z)⁻¹的p(p−1)、e+p−1两层。绝对B^(p−1)D^(p−3)X(P)=0已由原Ψ(P)/Ψ(T₆)和6G_e(T₆)=(2^e−1)(π^e−1)G_e(O)支付；G_e(O)至多一重p分母。后两层为4e²F^p、4e²F，恰匹配(1+bϖ^(p−1))^p；不能孤取晚层迫F0，亦未处理更深层。

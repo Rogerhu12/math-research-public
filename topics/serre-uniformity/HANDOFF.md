@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：ea125b11a25041b7f73c64d29b03b853625b41cc**（2026-11-30 06:04:56 UTC；真实pull后两README差异为空）。最后成功真实pull为 **ea125b11a25041b7f73c64d29b03b853625b41cc，2026-11-30 06:04:56 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：0fe13c815b4546ffa761e4228224248c0a898c63**（2026-11-30 06:12:57 UTC；真实pull后两README差异为空）。最后成功真实pull为 **0fe13c815b4546ffa761e4228224248c0a898c63，2026-11-30 06:12:57 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone；04:26环境丢失后04:30已重建。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，绝不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。旧R1405已发布，旧环境rebase完成与否未冒称，详log。
+CLI为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone；04:26丢失后04:30已重建，06:08短断线后原repo保留、临时publisher已恢复。root独占main；终端可用必git push，非FF立即pull --rebase重推至成功，绝不force；PAT只CLI。数学只公开Actions，本地/V8仅文本/git/metadata；新代理显式gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB，不存可重算raw/artifact/Release，不写根LOG。旧R1405已发布，旧环境rebase完成与否未冒称，详log。
 
 [本轮完整H前态](handoff-archive-2026-11-30-before-half-Dixon-original-marks.md)、[完整open前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)沿链保全部公式、source、run/hash、精确旧规及零支；[open](open.md)、[结论索引](results.md)为入口。以下压缩不撤原假设。
 
@@ -21,6 +21,8 @@ CLI为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极�
 R1449–55的全部真实三∞支、𝒲平方、P¹三极、Chebyshev forcing、两尾和/差仍保；R1440/44整窗单长幂零/常det/Cauchy子式不代指定小Pf。所有旧Lamé/Pell/Rodrigues/carry边界沿完整前态，不重跑固定窗口。
 
 ## O0：同一原完幂、全挠因子谱与真正平移
+
+[R1469](results/R1469-original-oriented-linear-translation-and-odd-local-layers.md)原F_v²/F_N/F_v²p的奇平移部严格只经H/H♮：L₂(b)=2bH、L_N(b)=bH♮+b^pH、L₂p(b)=2b^pH♮，且T_bH−H=2b[Ψ/cp]。四个除子p倍组合经Pic[p]的a/a^p角色与几何反转杀常数而全零；不是全偶关系核平移稳定。原DP.1付H(P+V)=H(P)全球相等，所有同Z位全split。真两首层为(e−2,1)/(e−2p,p)，实际系数−2eB^(p−1)∂^(p−4)X(P)、+2eB^(p−2)∂^(p−3)X(P)，总深e−1/e−p；任一非零给全球真维2奇平面。两系数同零和全平面零仍保。
 
 [R1465](results/R1465-original-torsion-factor-height-gap-and-faithful-Cartan-spectrum.md)同原B_p=Z^p>1的单挠因子有独占位、统一单因子高度和7-Frob正高度间隙；非零pth整关系ℓ¹≥c_dp，真rank≫p、忠实Cartan角色≥p^(1−o(1))。[R1466](results/R1466-original-norm-circles-short-augmented-relations-and-spectrum.md)原Norm圆降全实J；能量/Norm频轨给p^3/4和式界，有限异常圆隔离奇点，增广零pth整关系ℓ¹>c_dlogp，每个l|p−1分别≫logp条l-primary满阶Norm角色。未保证指定两低权、同时全满阶或全Zsplit。
 
@@ -50,4 +52,4 @@ R1456真实Borel整格L₀⊂L⊂p⁻¹L₀付低偶矩除p单位、高偶val0�
 
 O2/O3原Gaussian全good-mask、CM α/isogeny尺度、全低forcing、Euler/Bernoulli零因子及两twist共同纤维沿open；p1019/K₂/K₈/3511/1093保。h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。full47八CM、4513 whole盘、41–47窗DONE不重跑。O5 R907 artifact404不据摘要重造；O6仍需导子无关q<p²/4、εq−1、aq≠0。
 
-真除点域札记已推e272eb263；本提交登记R1468。root续原R1447双标量并核Dixon谱/低属横截文献的真实接口；O1续三参数二维平移对原平方尾的约束；O2续真有向一次函数、原P高奇槽与返回偶关系；global续fixed-P_lev Borel延格、actual-N参考及实际Ω减参考的old/top未加权读数。所有未证候选不冒充结论。O0–O6仍OPEN，继续。
+R1468已推4f1fba117；本提交登记R1469。root续原R1447双标量并核Dixon谱/低属横截文献的真实接口；O1续三参数二维平移对原平方尾的约束；O2续原P两个指定奇槽、真除点有向因子及准确偶返回；global续fixed-P_lev Borel延格、actual-N参考及实际Ω减参考的old/top未加权读数。所有未证候选不冒充结论。O0–O6仍OPEN，继续。
