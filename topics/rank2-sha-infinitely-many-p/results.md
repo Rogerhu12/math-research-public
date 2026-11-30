@@ -254,3 +254,6 @@
 
 
 **R1084：原野p层AS/LT与完整微分读取已证明**：v^p−v=1/√−p给真实唯一反圆分p场，w=1/v且σw=w/(1+w)至p+2阶；真CM核为X^p+dX、d=w+w^p，全部p′理想等距运输原389旗号。完整W=l_(p+2)−(H+2)l₃/2，并等于真实Ω两个系数的组合；分母log项、共同相位及d坐标修正均保。未给实际W非零。 [完整证明](results/R1084-research-prime-wild-physical-as-lt-coordinate.md)。
+
+
+**R1081：完整Fay三角与混合边界已证明**：真E分布因子α/barα、全部原标加法式及固定边界A*/8逐式核；第二边实际为混合两norm-log权。其unit-unit变换有144个Jacobi角，另保全部不本原层和第三边；真49a1/3136d1分量系数−1/144及5-depletion−6已辨认，未以此分量取代完整原二阶矩。 [完整证明](results/R1081-complete-fay-triangle-and-mixed-boundary.md)。

@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用；01:09两库实际pull、01:18及本条发表前重试仍报No usable execution environment，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 af00c08aa1f2cdf60ea9a76de49c1984157e9cd3；私库 f7e625c371652ffc4cc9c7e3599be2f49bc745d9；2026-11-30 01:20:28 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 f95cad05731a43f0adc5afbf3a488f478a7ab2dd；私库 1bc6144d4cfb3e6a00989e84e0900850e6a06f4f；2026-11-30 01:24:24 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -64,3 +64,6 @@ K=Q√−p、389split，完整h_K及prime-to-p子群真迹。central已写原D_p
 
 
 [R1084真AS/LT弧](results/R1084-research-prime-wild-physical-as-lt-coordinate.md)已根全文逐式核：唯一反圆分场v^p−v=1/√−p，真正核d=w+w^p；全p′类群原旗号通过同一LT坐标运输。2W=[w^(p+1)]Ω−(H+2)[w²]Ω/3，d坐标为+(4−H)/3；单弧系数不能替全迹非零。全塔I²及ordinary原点关系继续审。
+
+
+[R1081完整Fay三角](results/R1081-complete-fay-triangle-and-mixed-boundary.md)已根逐式核：E分布α/barα及整边界A*/8，三条相关边全保。第二边含两norm-log，144个Jacobi角及四不本原层皆保；单rank0分量不代原S₂。mixed compensation/Fourier-dual续稿待核。
