@@ -1,0 +1,226 @@
+{
+  "schema": "archived-completed-format-review-only-scope-tables-v1",
+  "basis": "3111aa0d36d9b64983e8f833ed1a83a6786b6da1",
+  "scope": "Eight concluded Nov 28 formatting audit receipts, specifically their unchanged-file and explicit-exclusion tables. No original/after scientific object is read or changed here. Each changed row matches its catalog own original preformat commit and exact original topic tree for path, Git blob and size. All source SHA256 values, exclusion reasons and row order remain in the table. The in-topic-only tables leave all workflow/outside records literal.",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-archival-metadata-json-lexical-format-delivery.json",
+        "name": "complete-archival-metadata-json-lexical-format-delivery.json",
+        "bytes": 10820,
+        "git_blob_sha": "88a8bd35d6662f55fed99351a90092a6cd688519",
+        "sha256": "065a48275c0775f6094f3b5b79945d4ed7da6d41390f78eb0f26db961cb21b0f"
+      },
+      "bytes_saved": 379,
+      "fields": [
+        "unchanged_file_records"
+      ],
+      "rows": 4,
+      "basis": "78010fa1368c31e733d2f8cdacfc53537de2c225",
+      "immutable_before_topic_tree": "0f98d0c21a2f7c2c0dc7e0dbf59ba7ff4bb42eb0",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-archival-metadata-json-lexical-format-delivery.json",
+        "name": "complete-archival-metadata-json-lexical-format-delivery.json",
+        "bytes": 10441,
+        "sha256": "0cd2ab95f91ab002e70ac9b321f485f44ab6a9b4a8af3fa2a29e6f003b8997a6",
+        "git_blob_sha": "5b690226073ab8fe0a715969c83e8d30644177fe"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-delivery-json-lexical-format-delivery.json",
+        "name": "complete-delivery-json-lexical-format-delivery.json",
+        "bytes": 15066,
+        "git_blob_sha": "d5eb03832cb97a7192f8761da055c95f64baf19b",
+        "sha256": "80fb84b84c1d4c88f1ab9853a1f1cdaf14448b1ea995471bad2dea8123af66e1"
+      },
+      "bytes_saved": 5837,
+      "fields": [
+        "unchanged_file_records"
+      ],
+      "rows": 30,
+      "basis": "2d6b45da12fe0deb1809bc0c8e0fc22435cc4390",
+      "immutable_before_topic_tree": "a06a577d22cd4a978db1aee2a0b921d9b91b392a",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-delivery-json-lexical-format-delivery.json",
+        "name": "complete-delivery-json-lexical-format-delivery.json",
+        "bytes": 9229,
+        "sha256": "2bbb6b48ba63e48860c7bbccecd0c05949cbc88b7fdf233db9fe480cc73aad91",
+        "git_blob_sha": "27d6cfa8f9d6c52e841a753a44a30dfb059e7a7e"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-ready-json-lexical-format-delivery.json",
+        "name": "complete-ready-json-lexical-format-delivery.json",
+        "bytes": 28602,
+        "git_blob_sha": "26e1c332f22eba32de4b63440250cbdb83dfb494",
+        "sha256": "fb9ea242a631339e1feb2e2ee0b8524003a647c4fda9e6a188cfa90c8db6273d"
+      },
+      "bytes_saved": 20815,
+      "fields": [
+        "unchanged_examined_files",
+        "excluded_complete_metadata_records"
+      ],
+      "rows": 86,
+      "basis": "6c07ca019af58f0102a40a00c63027948ee0332a",
+      "immutable_before_topic_tree": "29714e85050b9486f1ec59165acb9105f1910246",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/complete-ready-json-lexical-format-delivery.json",
+        "name": "complete-ready-json-lexical-format-delivery.json",
+        "bytes": 7787,
+        "sha256": "c6cce93e76c5f523b8dfadf77a33f3f57daf17b874b0352d1223a6757f19132d",
+        "git_blob_sha": "38f6d522fb59f6e0cb9d965aca61e12a5fd447db"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-notes-complete-json-lexical-format-delivery.json",
+        "name": "historical-notes-complete-json-lexical-format-delivery.json",
+        "bytes": 5568,
+        "git_blob_sha": "60f587c632f5762d665b4848401cea88f031a3da",
+        "sha256": "afaf4a280bea1223958e092a758df13eb00854291a595eb255aadfb833abc8a2"
+      },
+      "bytes_saved": 746,
+      "fields": [
+        "unchanged_examined_files"
+      ],
+      "rows": 6,
+      "basis": "9eb3fd8d960b61be6ea2440a47580f15923ac0ed",
+      "immutable_before_topic_tree": "f45748457b25f267fa8a00ecdaeea7ea49e9f48d",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-notes-complete-json-lexical-format-delivery.json",
+        "name": "historical-notes-complete-json-lexical-format-delivery.json",
+        "bytes": 4822,
+        "sha256": "2167fe2f17090784d1b5c3355273c716164857ac86cbc755655b17ea242252a0",
+        "git_blob_sha": "3d88e47cfd79cd6eb2a3f06f9173ab59916fb379"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-numerical-results-json-lexical-format-delivery.json",
+        "name": "historical-numerical-results-json-lexical-format-delivery.json",
+        "bytes": 15989,
+        "git_blob_sha": "9d44c5968ac22b4e80a7fa2a962d73afacac995d",
+        "sha256": "a7046dbee08f1f1c065ca48af71950beb0964444782e186085c6e5f08ca7c5d0"
+      },
+      "bytes_saved": 7500,
+      "fields": [
+        "unchanged_complete_file_records",
+        "excluded_complete_file_records"
+      ],
+      "rows": 33,
+      "basis": "f020f0a86ce3bce9d15f3cc1ab10edf45f3b2c13",
+      "immutable_before_topic_tree": "7d5b23d019c8c62a69fb4f30938b62462133f03b",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-numerical-results-json-lexical-format-delivery.json",
+        "name": "historical-numerical-results-json-lexical-format-delivery.json",
+        "bytes": 8489,
+        "sha256": "1dcab82371f730dcd4e34cd2c8e3e11889065a937322a443a501035693ac36af",
+        "git_blob_sha": "813c5ac4c4d1875b56231bd562573ad17b27673f"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-report-readback-json-lexical-format-delivery.json",
+        "name": "historical-report-readback-json-lexical-format-delivery.json",
+        "bytes": 19811,
+        "git_blob_sha": "78e83f1669034e9a4c6c931a10b85f9accd63232",
+        "sha256": "55c0d2de9f9b6680a3b1a73c40ebcaa4877630a6d72eb8da69dc69fc0120a7a0"
+      },
+      "bytes_saved": 7408,
+      "fields": [
+        "retained_input_exclusions"
+      ],
+      "rows": 34,
+      "basis": "1584d5762c3ed81725a2d3cfb5e1d3f6e233af56",
+      "immutable_before_topic_tree": "dc1ae79484f754a2ffc62c1ba56329d34d61543d",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/historical-report-readback-json-lexical-format-delivery.json",
+        "name": "historical-report-readback-json-lexical-format-delivery.json",
+        "bytes": 12403,
+        "sha256": "419e4a73984d5bde2725e782dc3fa587df0b90d845f8ca596fe1ac8350bdbe6c",
+        "git_blob_sha": "f432f981497aa5c21f91cd5f3b984e9c39ac7428"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 14935,
+        "git_blob_sha": "a954764fb70cf46b6943ed9a40e7e6c1e485efde",
+        "sha256": "8120e22d8bf57ed5809d62f66b779c286b3a3d330da9306ad9b09b0fb9c701aa"
+      },
+      "bytes_saved": 3760,
+      "fields": [
+        "unchanged_file_records",
+        "unchanged_request_records",
+        "unchanged_controller_records"
+      ],
+      "rows": 23,
+      "basis": "57bbee6ddee60445db5209074809f2269a9703c3",
+      "immutable_before_topic_tree": "89ea5cf2d2c98905c8b8ecb52140405925df128f",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal01-18-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 11175,
+        "sha256": "e788009bb3852dbe51cff0db7d15cca936d98054c3e2c99df19952c2a2669ff6",
+        "git_blob_sha": "02f2243117b12d72e4ce9a005c599d157b98c088"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 12755,
+        "git_blob_sha": "b6f85840f641891a52d3da7a9f72be604475e5f8",
+        "sha256": "f2be35a0d15ccde75bf509c2566496656226b7ff6c4098002bb4c243089fd506"
+      },
+      "bytes_saved": 2310,
+      "fields": [
+        "unchanged_request_records",
+        "unchanged_controller_records"
+      ],
+      "rows": 12,
+      "basis": "b9c4fbd6d0a109177f6d66d1973ee5a3eeed4e8e",
+      "immutable_before_topic_tree": "61e1e5ee6b837da39a9cc11cebe9dbf6614510a5",
+      "new_note": {
+        "role": "Closed historical formatting scope ledger with complete original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "name": "terminal19-24-complete-followup-json-lexical-format-delivery.json",
+        "bytes": 10445,
+        "sha256": "963e9caf5b25737e9865471c111667537530c24ef7919630b1d5e5ebbc40bd42",
+        "git_blob_sha": "1630ccc5a3f774ac68cb1945b0dce1b07fe2325e"
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/restore_ended_format_catalogs.mjs",
+        "name": "restore_ended_format_catalogs.mjs",
+        "bytes": 6474,
+        "git_blob_sha": "810bd8f8d90833d35702300823d1d2b8475e20fb",
+        "sha256": "d31a8fd94f286e56ddd74a0dba9861f912f3e1a860576ebb56717cebdaf4d4da"
+      },
+      "new_note": {
+        "role": "Historical formatting catalog reader with compatible scope-table inverse",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/restore_ended_format_catalogs.mjs",
+        "name": "restore_ended_format_catalogs.mjs",
+        "bytes": 8146,
+        "sha256": "ff3886cc4a3b47fcb253daef28b7f7004312e5e9252abb8b0482559ab8ee9a2a",
+        "git_blob_sha": "4b7f3d2011da265ee9927e08aac9a5676a2a5690"
+      },
+      "bytes_saved": -1672,
+      "scope": "Compatibility for the existing full and intermediate catalog reader. It reconstructs and verifies the whole previous compact catalog before entering the unchanged existing v2->v1->original map routine. The six original reproducer entry points already import this module."
+    }
+  ],
+  "net_topic_if_all": 47083,
+  "total_independently_recovered_previous_rows": 228,
+  "lexical_evidence": "Re-expanded original stored outer scope against each actual original directory listing, based on its preformat commit; the resulting complete UTF-8 text equals the previous public whole catalog, including its unchanged complete_file_map. All eight actual current old receipts and old common reader were confirmed on basis. Check old+new descriptor bytes on publication. Ordinary compatible reader verifies whole previous bytes/Git/SHA before prior scientific-format readback. No scientific fixture or run."
+}
