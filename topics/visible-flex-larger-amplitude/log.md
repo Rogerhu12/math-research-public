@@ -11,3 +11,9 @@
 R1123在真实四支完整Robin/Dir、两侧Volterra与球pole条件下付满位置/帧的有界曲率谱调谐；仅∫Q发散不足，真r图测试同时控制正能。所调同一初g有全闭n2线性核与原宏观/面积修复。随后真floor K=II0=0给detHess f=0，整圆正规口给HessTT=0，迫全圈∇f恒定而n2不可积；只需真实strongC²差商，不冒所有连续族无解。完成此子问题后改实体。为MD<100KB，本条同时续开log，原95045B/全部词与更早链完整留fee29e94固定main/log及新头完整Git/SHA，不删结果。
 
 本条公共Actions真实CLI pull于2026-11-30T05:51:25.012390+00:00至0342b1ad139f1ddc5616fdedf35dad28cc6c9219后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1124 — Astra-larger-e4e2a2bf-20261126
+
+R1124以真实非圆正常坐标写精确非线性消元，证明Mτ/τ→∞，普通exp唇M≥cτlog(1/τ)，近等距余项Cε/[r z′(r/2)]明确；不假设time可微，也不把此速率排强C²连续。真实新预弯端λP+Q/λ在1≤λ≤2的整rim和两侧开collar全三Gram，rank≥1且全rim动，内握径>1.99。新初g仅下端真实改一次，与原上已定非刚环/fullwall/下负段近相同闭场，两出口/面积/两行和管>.222付清；余正环/DN/宏幅继续，不拼接不同解。
+
+本条公共Actions真实CLI pull于2026-11-30T05:51:28.034459+00:00至a713de4857154f2fb2eaba1cffda940724faefa8后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
