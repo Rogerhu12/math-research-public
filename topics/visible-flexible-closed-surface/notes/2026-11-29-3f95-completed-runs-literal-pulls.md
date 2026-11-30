@@ -337,3 +337,14 @@ The root directly read both complete original job logs and their actual public R
 | 46354927347 / 141636702626 | 04:42:34 / 36b219691bf78a1c8e324433b221ec00b28eac2f | 04:43:16 / 86035d51feb3ea6d09e1b4d68c1a234ee0c1ef48 |
 
 Root separately fetched QUEUE.md at both exact private HEADs; this topic remains in progress under Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29, QUEUE blob d324b893fc70c6936316ca49fb86466113ca1a40. The first run completed its own strict full-domain descent and strong geometry (R373). The second passed the actual cap fixture but failed the original 1e-9 coupled spectral fixture before reconstructing any actual bridge input. These scientific outcomes do not change either successful literal pull. The latest fully read actual public/private pulls are 04:42:34/04:43:16 UTC; next dual literal-pull deadline: **05:42 UTC**.
+
+## 2026-11-30 04:48–05:02 UTC — open-tail proof and three physical branches
+
+The root read both original job logs and checked the actual clone, literal pull, public rule-diff and private rule-identity commands and outputs. All three rule blobs remain 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615 / 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a.
+
+| Actual run / job | Public literal pull UTC / HEAD | Private literal pull UTC / HEAD |
+|---|---|---|
+| 46355568879 / 141638739034 | 04:48:48 / 3628f9737a372d3e827b9cf8c5904defc93d944f | 04:49:29 / 7bbe7a8ec6db151c0e76e682a096da8afdca293b |
+| 46356907603 / 141643011885 | 05:02:10 / 19411161d67f8e547bf9db5efe202ba5e5ca96d1 | 05:02:55 / 85731a1e5708cdc226c7815831758cc8406215b0 |
+
+Root separately read this topic's QUEUE entry at each exact private HEAD; both remain in progress under the current session, with the same QUEUE blob d324b893fc70c6936316ca49fb86466113ca1a40. The open-tail joint proof exited 1 with 0 metric and 27 geometric unresolved leaves; the three independent physical experiments succeeded as finite observations. Neither status is a full topic completion. Latest root-read actual dual pulls are 05:02:10/05:02:55 UTC; next dual literal-pull deadline: **06:02 UTC**.
