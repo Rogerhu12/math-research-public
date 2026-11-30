@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 e0464824a91f65ebfc8baed6652706c0ac8bfab5；私库 702e3b41ebb8ca1b9b6c80d68c36d7c5db8e5aa1；2026-11-30 06:28:12 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 99006a8d0253f2637e031d8190c9a99ef52a7346；私库 c639432a86c663909f56658187cff2e3ed08d4c8；2026-11-30 06:35:20 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 06:28:10 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 06:35:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前已付原桥与缺口
 
@@ -43,7 +43,7 @@ E:y²=x³−137²x，[双惰第二除法](results/R1081-cm137-double-inert-integ
 
 ## 继续工作及旧记录
 
-三代理只建ref-free blobs，根逐篇审核后独立推送。待审：指定CM p²伙伴复非零385cb5a及原cohomological整比较23529f6；新CW完整norm、真正深1全orbit及同调比较在写。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
+三代理只建ref-free blobs，根逐篇审核后独立推送。[指定CM伙伴](results/R1082-canonical-cm-density-one-nonvanishing.md)已付：对密度一p≡3(mod4)，g_p=θ(ψη_p)、η_p=[barψ_p/ψ_p]、level Np²、L(g_p,1)≠0。原χ−4径向消给每实际line≪λ⁻¹+p⁻¹/²，BT+Möbius排不faithful角，Galois回指定η。系数域Q(ζ_(p+1))⁺恰一个p位残余等于E，不能全位norm捷径。待审23529f6原整比较、89e7fd5完整CW、320d383奇quartic、8fec949双wild；深1原返回仍在做。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
 更早CM−7 signed BF bad⇒0..5阶零、D8/−14 fixed reader、E225全译、E5625⊕E9、六指数、E57/K19、Chen固定zB等，均在前H/results及索引，勿重做；原返回缺口保留。
 Arb run46328398479失败、v22 run46267290603超时，未过终门，勿原样重跑；run/job/源hash/2255边界在前H。新数学执行先扫全账户jobs，输出不入git。
 执行端恢复立即两库真实pull并核README差异。**主目标未完成，继续研究，不等用户回复。**

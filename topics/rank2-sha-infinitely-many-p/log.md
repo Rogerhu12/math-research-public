@@ -257,3 +257,6 @@
 
 - 2026-11-30 06:28:12 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表真正three-vertical。根核Gaussian两奇完整计数及2V2、实际CM半权/137方向/原BDP坐标、RV原Th4.1范围；补Jacobi直接DFT证明d⁻¹标签/odd额外χ−4而不冒称已读Shimura原页。保Gaussian split两isotropic线及inert双p删除，非Hecke伙伴已知非零不充原低导非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开e0464824a91f65ebfc8baed6652706c0ac8bfab5、私库702e3b41ebb8ca1b9b6c80d68c36d7c5db8e5aa1，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 06:28:10 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:35:20 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：逐篇发表指定CM伙伴密度一非零。根审原Hecke字符全部2/137/p根号、精确AFE、每line径向消无log损失、短大除子分拆/BT均值/Möbius及指定Galois返回，读Montgomery–Vaughan原Th2；保完整系数域与唯一原残余p位边界，不以复非零充整非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开99006a8d0253f2637e031d8190c9a99ef52a7346、私库c639432a86c663909f56658187cff2e3ed08d4c8，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:35:19 UTC；执行端均不可用，未执行成功。

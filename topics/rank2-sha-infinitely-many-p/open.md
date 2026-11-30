@@ -467,3 +467,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：原theta源三个实际竖向参数的完整恒等式**：F1=f274、2F2−F1=f137、F0−F1=2V2f137；真CM水平2箭给F0−2F2=(〈κ/barκ〉^s−1)B137。一般theta测度/直接Jacobi全DFT保137标签、全部p单位域及同一物理伸缩；二阶等于2log〈t〉B′，尚未独立证非零。仅用2,7,137支撑的真实极化/heat相似不能交换两半格。 [完整证明](results/R1082-physical-three-vertical-theta.md)。
+
+
+**R1082：原E137指定CM残余伴随的密度一中心非零**：对密度一p≡3(mod4)，η_p=[barψ_p/ψ_p]、g_p=θ(ψη_p)的完整中心值非零，level Np²/根号+。真实径向χ−4消、短向量、BT及Möbius给faithful平均，Galois回指定η；系数域仅一个p素位匹配原E，尚欠该位整除阶上界。 [完整证明](results/R1082-canonical-cm-density-one-nonvanishing.md)。
