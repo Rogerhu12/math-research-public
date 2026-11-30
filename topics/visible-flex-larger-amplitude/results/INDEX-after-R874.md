@@ -185,3 +185,5 @@
 - **R1068** [完整证明及其适用范围](R1068-all-angle-rigid-boundary-material-lengths-and-proven-fixed-input-sectors.md)。
 
 - **R1069** [完整证明及其适用范围](R1069-two-complete-nonplanar-periodic-belts-cross-the-parabolic-circle-on-one-thick-torus-entering-the-free-terminal-slab.md)。
+
+- **R1071** [完整证明及其适用范围](R1071-a-full-antipodal-band-pays-the-all-phase-rigid-rim-length-on-the-actual-closed-shell.md)。
