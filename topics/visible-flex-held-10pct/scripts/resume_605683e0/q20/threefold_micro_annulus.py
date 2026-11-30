@@ -15,19 +15,24 @@ from threefold_micro_connector import Connector,bernstein,f as exact_float
 
 class Annulus:
     def __init__(self,design,source_state,physical_H,inner_packet=None,angles=384):
-        self.M=24;M=self.M;self.n=angles
+        self.M=len(physical_H);M=self.M;self.n=max(angles,16*M)
+        if M not in (24,32):raise ValueError("Expected 24 or 32 physical heights")
+        angles=self.n
         self.connector=Connector(ro=exact_float(design["r_outer"]));self.ri=design["r_inner"];self.wi=design["scaled_template_cut_w"]
         self.H=np.asarray(physical_H,dtype=float);self.ms=3*np.arange(M+1)
-        if self.H.shape!=(M,) or not np.isfinite(self.H).all():raise ValueError("Provide all 24 finite nonconstant physical cut heights")
+        if self.H.shape!=(M,) or not np.isfinite(self.H).all():raise ValueError("Provide all finite nonconstant physical cut heights")
         th=2*np.pi*np.arange(angles)/angles
         self.co=np.cos(np.outer(self.ms,th));self.si=np.sin(np.outer(self.ms,th))
         self.dt=-self.ms[:,None]*self.si;self.dtt=-(self.ms**2)[:,None]*self.co
         self.project=self.co*np.r_[1,np.full(M,2)][:,None]/angles
         D=np.array([r["old_stable_D"] for r in design["rows"]])
-        self.U0=np.zeros(M);self.P0=np.zeros(M+1);self.J0=np.vstack([np.zeros(M),np.diag(R*D)])
+        self.U0=np.zeros(M);self.P0=np.zeros(M+1);self.J0=np.zeros((M+1,M))
+        if M==24:self.J0[1:]=np.diag(R*D)
+        elif inner_packet is None:raise ValueError("The 32-mode annulus requires a full 32-mode nonlinear inner response")
         self.native=None
         if inner_packet is not None:
             rec=read_physical_packet(inner_packet,design,design["_connector_sha256"]);resp=rec["response"]
+            if len(rec["request"]["height"])!=M:raise ValueError("The annulus and actual native physical response must have the same modes")
             self.native=resp["jets"]
             self.U0=np.asarray(rec["request"]["height"])/(self.ri*self.wi)
             self.P0=np.r_[resp["jets"]["meanSlopeCorrection"],resp["jets"]["slope"]]/self.wi
@@ -35,7 +40,7 @@ class Annulus:
             self.J0=self.ri*np.vstack([J[2*M],J[:M]])
         with np.load(source_state) as z:
             self.b=z["b"].copy();self.old_height=z["H"].copy()
-            assert np.array_equal(self.old_height[1:M+1],[r["actual_cut_H"] for r in design["rows"]])
+            assert np.array_equal(self.old_height[1:25],[r["actual_cut_H"] for r in design["rows"]])
 
     def background(self,t):
         r=np.clip(self.ri*np.exp(t),self.ri,R)
@@ -50,7 +55,7 @@ class Annulus:
         r,w,A=self.background(t)
         g=ThreefoldGrid((r/R)**2,np.ones(len(r)),36,30,12)
         v,vr,_=radial(g,self.b,self.old_height)
-        return np.vstack([(v[:,1:25]/(r*w)[:,None]).T,(vr[:,:25]/w[:,None]).T])
+        return np.vstack([(v[:,1:self.M+1]/(r*w)[:,None]).T,(vr[:,:self.M+1]/w[:,None]).T])
 
     def point(self,t,y):
         r,w,A=self.background(t);E=1+w*w;M=self.M
@@ -128,9 +133,9 @@ class RadialUnits:
         s=self.units(t)
         return self.base.jac(t,s*y)-np.eye(y.shape[0])[:,:,None]
     def bc(self,lo,hi):
-        raw=self.base.bc(lo*self.lo,hi);return raw/np.r_[np.ones(24),np.full(25,self.lo)]
+        raw=self.base.bc(lo*self.lo,hi);return raw/np.r_[np.ones(self.base.M),np.full(self.base.M+1,self.lo)]
     def bc_jac(self,lo,hi):
-        a,b=self.base.bc_jac(lo*self.lo,hi);d=np.r_[np.ones(24),np.full(25,self.lo)][:,None]
+        a,b=self.base.bc_jac(lo*self.lo,hi);d=np.r_[np.ones(self.base.M),np.full(self.base.M+1,self.lo)][:,None]
         return a*self.lo/d,b/d
     def physical(self,sol):
         from types import SimpleNamespace
@@ -144,7 +149,7 @@ class RadialUnits:
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("design","disk","out"):p.add_argument("--"+k,type=Path,required=True)
-    p.add_argument("--height",type=Path,help="JSON array of 24 physical outer heights on this same frozen metric")
+    p.add_argument("--height",type=Path,help="JSON array of 24 or 32 physical outer heights on this same frozen metric")
     p.add_argument("--packet",type=Path);p.add_argument("--restart",type=Path);p.add_argument("--radial-normalization",action="store_true");a=p.parse_args()
     designfile,=a.design.rglob("microtail-linear-design.json");state,=a.disk.rglob("state.npz");d=json.loads(designfile.read_text())
     d["_connector_sha256"]=digest(designfile)
@@ -160,12 +165,17 @@ def main():
             raise ValueError("The restart is not the accepted field on this fixed metric")
         with np.load(a.restart) as prev:
             t,Y=prev["t"].copy(),prev["states"].copy()
-            old_H=prev["outer_H"].copy()
-            if not (float(prev["r_inner"])==ann.ri and old_H.shape==(ann.M,) and np.isfinite(old_H).all()
-                    and Y.shape==(49,len(t)) and np.isfinite(Y).all() and np.all(np.diff(t)>0)
+            old_H=prev["outer_H"].copy();old_M=len(old_H)
+            if not (float(prev["r_inner"])==ann.ri and old_M in (24,32) and old_M<=ann.M and old_H.shape==(old_M,) and np.isfinite(old_H).all()
+                    and Y.shape==(2*old_M+1,len(t)) and np.isfinite(Y).all() and np.all(np.diff(t)>0)
                     and t[0]==0. and t[-1]==tip):
                 raise ValueError("Invalid physical restart coordinates or outer height")
-        if not np.array_equal(old_H,H):
+        if old_M<ann.M:
+            # U and P store the physical height and physical radial derivative series, including the mean P.
+            # Their direct trigonometric embedding preserves both old functions at every angular point.
+            extra=np.zeros((ann.M-old_M,len(t)))
+            Y=np.vstack([Y[:old_M],extra,Y[old_M:],extra])
+        elif not np.array_equal(old_H,H):
             tangent=a.restart.parent/"full-DN"/"full-outer-dn.npz"
             if tangent.is_file():
                 report=json.loads((tangent.parent/"return.json").read_bytes())
@@ -173,7 +183,7 @@ def main():
                     raise ValueError("Different annular predictor tangent")
                 with np.load(tangent) as data:
                     X=data["all_state_derivatives"]
-                    if X.shape!=(len(t),49,24) or not np.array_equal(data["t"],t):
+                    if X.shape!=(len(t),2*old_M+1,old_M) or not np.array_equal(data["t"],t):
                         raise ValueError("Different derivative mesh")
                     scale=RadialUnits(ann).units(t) if bool(data["radial_units"]) else 1.
                     Y=Y+(X@(np.asarray(H)-old_H)).T*scale
