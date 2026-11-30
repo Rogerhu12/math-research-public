@@ -605,3 +605,7 @@
 ### R937：当前28步的真实两带、任意登记内距与短段曲率
 
 [实际28步与两个严格有向违例](notes/2026-11-30-r937-twenty-eight-real-steps-and-two-strict-contact-bands.md)保留46343576372四实更新，记录原门下补偿导数、真实有理两点对及新同g空间后继。[任意二维登记的完整两端距离与法测地坐标](results/R937-boundary-normal-coordinates-and-two-ended-distance-tests.md)给内部路径必要界和精确全覆盖条件；[短有向球违例与曲率](results/R937-what-a-short-ordered-ball-violation-forces-between-its-endpoints.md)给真实短路径下的局部曲率结论及整段二jet积分空间行。两带修形、当前28诊断和原R894容量完整二维登记随源启动，有限FE和单一必要门均不冒连续解。
+
+### R938：全周精确闭角之后，去掉四重类的完整mixed障碍
+
+[全周闭角与规定周长](results/R938-an-exactly-closed-angular-coordinate-with-the-prescribed-circumference.md)给真无限角原函数及两个硬开领；[四重协变的mixed-metric障碍](results/R938-a-mixed-metric-obstruction-for-fourfold-covariant-closed-rings.md)从四字符及解析直线矛盾证明精确F=0迫静质心/固定轴，故不连真实两硬轴。该类10件搜索没有派发，也不授有限η排除。[三角向矩及正材料登记](results/R938-three-angular-moments-and-positive-material-registration-on-every-circle.md)以三个乘子校正真单位切均值，证明整域正密度、精确闭合/G=D²、全隐式六迹与硬领；一般6/2/1旋轴场越出前一类。剩余E/F和所有完整几何继续实求。
