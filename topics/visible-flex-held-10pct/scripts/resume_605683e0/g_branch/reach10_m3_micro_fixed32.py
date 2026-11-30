@@ -111,7 +111,7 @@ def main(a):
     pkt=json.loads(gzip.decompress(fp.read_bytes()));resp=pkt['response']
     Hfinal=(-q*sol.sol(sol.x[-1])[2*M+1:]).tolist()
     if (pkt['request']!=dict(height=Hfinal,jacobian=True,audit=True) or len(resp['heightJetJacobian'])!=3136 or
-            resp['jets']['height']!=Hfinal or not np.isfinite(np.asarray(resp['heightJetJacobian'])).all()):
+            resp['jets']['height']!=Hfinal or not np.isfinite(np.asarray(resp['heightJetJacobian'],dtype=float)).all()):
         raise ValueError('Different final physical 32-height cut or incomplete original derivative')
     ok=(z['success'] and z['status']==0 and 0<=z['rms']<=gates['tol']
         and 0<=got['actual_outer_checks'][-1]['actual_bc']<=gates['bc_tol']

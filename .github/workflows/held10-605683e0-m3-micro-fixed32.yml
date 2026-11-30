@@ -54,7 +54,7 @@ jobs:
         with:
           script: |
             const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
-            for(const [id,run,folder] of [[15373699727,46410833304,'actual-design'],[15375295329,46410833304,'actual-disk'],[15378311454,46417969421,'micro-design'],[15370360401,46401039531,'micro-original'],[15384188770,46428897010,'micro-joint24'],[15383886535,46428897010,'micro-initial24'],[15383029397,46431116998,'micro-annulus32'],[15384657759,46427248856,'micro-native32'],[15387030932,46433462569,'micro-zero32'],[15380449385,46427248856,'micro-graph32']]){
+            for(const [id,run,folder] of [[15373699727,46410833304,'actual-design'],[15375295329,46410833304,'actual-disk'],[15378311454,46417969421,'micro-design'],[15370360401,46401039531,'micro-original'],[15384188770,46428897010,'micro-joint24'],[15383886535,46428897010,'micro-initial24'],[15387425779,46434200382,'micro-annulus32'],[15384657759,46427248856,'preceding-native32'],[15388910292,46434200382,'micro-native32'],[15387030932,46433462569,'micro-zero32'],[15380449385,46427248856,'micro-graph32']]){
               const key={...context.repo,artifact_id:id};
               const {data:meta}=await github.rest.actions.getArtifact(key);
               if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
@@ -82,6 +82,36 @@ jobs:
           python "$s/resume_n4_tail/install_periodic_quadrature.py" --source-topic "$w/periodic-source" --manifest "$w/periodic.json"
           python "$s/resume_m3/install_bounded_chord_tail.py" --copy-from "$w/periodic-source" --source-topic "$w/chord-source" --manifest "$w/chord.json"
           g++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off -fexcess-precision=standard -frounding-math -DVF_BUILD_MAIN "$s/resume_n4_tail/native_extended/frozen_flow_production.cpp" -o "$w/frozen_flow_batch" -lm
+      - name: Recover the genuine updated 65-state annulus and 1152 by 64 accepted native field at the actual refined first cut
+        run: |
+          t="$RUNNER_TEMP"
+          q="$TOPIC/scripts/resume_605683e0/q20"
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])
+          def only(folder,file):
+              f,=(t/folder).rglob(file);return f
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          ann=only('micro-annulus32','annulus-2.npz');native=only('micro-native32','packet.json.gz')
+          assert sha(ann)=='3ccb57a02446bd007a444eb1e51b026777cd8c590e526c9d85a13e1ca2038309'
+          assert sha(native)=='5129764170dc9a59e361a6e1706fb5674736f875673815aae44f28acc30e5ede'
+          for name in ['matched32','pre-dn32']:(t/name).mkdir()
+          (t/'annulus-path.txt').write_text(str(ann.parent))
+          (t/'current-native-path.txt').write_text(str(native))
+          (t/'old-native-path.txt').write_text(str(only('preceding-native32','packet.json.gz')))
+          PY
+          ann="$(cat "$t/annulus-path.txt")"
+          cur="$(cat "$t/current-native-path.txt")"
+          prev="$(cat "$t/old-native-path.txt")"
+          python -u "$q/threefold_micro_crosscheck.py" --disk "$t/actual-disk" --design "$t/micro-design" --annulus "$ann" --packet "$cur" --out "$t/matched32/actual-interface.json"
+          python -u "$q/threefold_annulus_dn.py" --disk "$t/actual-disk" --design "$t/micro-design" --annulus "$ann" --packet "$prev" --matched-packet "$cur" --out "$t/pre-dn32/calculated"
+          cp "$t/pre-dn32/calculated/full-outer-dn.npz" "$t/pre-dn32/calculated/return.json" "$t/matched32/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-micro32-first-actual-affine-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/matched32
+          retention-days: 7
       - name: Start the true 97-state shoulder with the complete physical 32-mode internal two-sided operator
         uses: actions/github-script@v8
         with:
@@ -92,7 +122,7 @@ jobs:
             const client=new(require(path.join(tmp,'resume-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
             const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
             const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/g_branch/reach10_m3_micro_fixed32.py');
-            const inputs={'joint':'micro-joint24','initial':'micro-initial24','original-design':'actual-design','zero32':'micro-zero32','graph':'micro-graph32','disk':'actual-disk','design':'micro-design','annulus':'micro-annulus32','native':'micro-native32','original':'micro-original','prepared':'micro-prepared','physics':'pure3-source'};
+            const inputs={'joint':'micro-joint24','initial':'micro-initial24','original-design':'actual-design','zero32':'micro-zero32','graph':'micro-graph32','disk':'actual-disk','design':'micro-design','annulus':'micro-annulus32','native':'micro-native32','matched':'matched32','original':'micro-original','prepared':'micro-prepared','physics':'pure3-source'};
             const args=Object.entries(inputs).flatMap(([key,folder])=>['--'+key,path.join(tmp,folder)]);
             const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,...args,'--work',work],{env,detached:true,stdio:['ignore','pipe','inherit']});
             const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
