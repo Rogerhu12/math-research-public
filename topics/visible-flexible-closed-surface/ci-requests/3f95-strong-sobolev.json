@@ -1,21 +1,25 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_commit": "9325f0563c7193430c038175ebf45067763282dd",
-  "workflow_commit": "fcff02d1d9ed381588a215b573a1b43d8823da4c",
-  "successful_actual_fixture_run": 46337319622,
-  "successful_actual_fixture_job": 141580545699,
-  "purpose": "Freeze the actual original 97d compact correction and add a separate true full-[0,1] zero-start clamped displacement; solve at 96 and exact nested 192, record the original d1 controls only in runtime stdout, then independently prove the identical retained terminal files and their true comparison parent.",
-  "original_controls_job": 141540923098,
-  "steps": 2,
-  "fine_steps": 4,
-  "global_active_window": [
-    0,
-    1
+  "source_commit": "7446ef949d6ed0d161104b9bcf0ee7161eec4a43",
+  "workflow_commit": "511149331b6e49f39174730008da2115ae451b3d",
+  "shared_cartesian_kernel_commit": "65f70c644c116a5869cd6c54b21a12991a214de3",
+  "shared_cartesian_kernel_sha256": "704ada15d37ded895fe24e8cafd20be644b7a1ffbd954fb1ab2f7cf6dbb660a5",
+  "original_control_jobs": [
+    141581772703,
+    141540923098
   ],
-  "frozen_background_window": [
-    0,
-    0.72
+  "purpose": "Regenerate one actual six-input parent, replay only its verified own history or prove its actual zero start, mount the fixed shorter complete rigid arms, solve genuine full positions with actual E/EF tail and inverse-marked full Cartesian directions, and export three actual same-runner meshes plus an independent whole Gram cover.",
+  "steps": 3,
+  "actual_rigid_terminal_lengths": [
+    0.86,
+    0.76
   ],
-  "separate_production_and_same_file_proof": true,
+  "own_continuous_geometry": true,
+  "whole_gram": {
+    "angles": 256,
+    "radial": 500,
+    "depth": 4
+  },
+  "independent_mesh_and_gram_terminal_steps": true,
   "no_artifacts": true
 }
