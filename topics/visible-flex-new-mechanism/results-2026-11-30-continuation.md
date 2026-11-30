@@ -670,3 +670,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 
 - [R935真实25态与11步冻结材料修形](results/R935-a-finite-tilted-disk-and-eleven-steps-on-its-frozen-metric.md)：独网序列化失败与真实保存状态；九源同g续接。
 - [同一对材料标签在多时相的厚曲面弦界](results/R935-the-same-material-chord-at-several-times-on-a-thick-closed-surface.md)：完整reach/内距必要界、两腿与径的联合方向，不替全Gram和球检验。
+
+- [R935直立中轴盘、分离硬领与大的两手性材料半转](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)：全闭种及D/材料/δE与硬片球界已证；整桥同g/曲率仍开，直接另选新g实算。
