@@ -1,0 +1,7 @@
+{
+  "azimuth_degrees": 95,
+  "elevation_degrees": 48,
+  "orthographic_half_height": 2.8,
+  "focal_point": [0.25, 0.4, 0.0],
+  "viewport": "Square PNG panels; HTML preserves this field of view along the shorter canvas axis"
+}

@@ -5,6 +5,7 @@ import argparse, base64, gzip, hashlib, json, struct
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 HERE = Path(__file__).resolve().parent
+CAMERA = json.loads((HERE/"camera.json").read_text())
 def digest(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 def stl(path, p, f, title):
     q=np.asarray(p,dtype="<f4"); tri=q[f]; edge=np.cross(tri[:,1].astype(float)-tri[:,0],tri[:,2].astype(float)-tri[:,0])
@@ -39,7 +40,7 @@ def load(path):
         "edges":len(uni),"Euler_characteristic":int(p.shape[1]-len(uni)+len(f)),
         "closed_oriented_edges":True,"frames":len(t),"times":t.tolist(),
         "coordinate_frame":"original registered holding frame; no per-frame alignment or rescaling",
-        "camera":{"azimuth_degrees":-55,"elevation_degrees":23,"orthographic_half_height":2.65,"focal_point":[0,0,0]}}
+        "camera":CAMERA}
 def vtk_scene(p,f,h,wires,size=740):
     import vtk
     from vtk.util.numpy_support import numpy_to_vtk,numpy_to_vtkIdTypeArray,vtk_to_numpy
@@ -57,16 +58,21 @@ def vtk_scene(p,f,h,wires,size=740):
         wp=vtk.vtkPolyData();wp.SetPoints(points);wp.SetLines(lines)
         wm=vtk.vtkPolyDataMapper();wm.SetInputData(wp);wm.SetResolveCoincidentTopologyToPolygonOffset();wm.SetRelativeCoincidentTopologyLineOffsetParameters(0,-2)
         wa=vtk.vtkActor();wa.SetMapper(wm);wa.GetProperty().SetColor(.20,.20,.20);wa.GetProperty().SetLineWidth(.7);wa.GetProperty().SetOpacity(.42);renderer.AddActor(wa)
-    az=np.deg2rad(-55);el=np.deg2rad(23)
-    camera=renderer.GetActiveCamera();camera.SetPosition(10*np.cos(el)*np.cos(az),10*np.cos(el)*np.sin(az),10*np.sin(el));camera.SetFocalPoint(0,0,0);camera.SetViewUp(0,0,1);camera.ParallelProjectionOn();camera.SetParallelScale(2.65)
+    az=np.deg2rad(CAMERA["azimuth_degrees"]);el=np.deg2rad(CAMERA["elevation_degrees"])
+    focal=np.array(CAMERA["focal_point"]);eye=focal+10*np.array([np.cos(el)*np.cos(az),np.cos(el)*np.sin(az),np.sin(el)])
+    camera=renderer.GetActiveCamera();camera.SetPosition(*eye);camera.SetFocalPoint(*focal);camera.SetViewUp(0,0,1);camera.ParallelProjectionOn();camera.SetParallelScale(CAMERA["orthographic_half_height"])
     window=vtk.vtkRenderWindow();window.SetOffScreenRendering(1);window.SetSize(size,size);window.SetMultiSamples(4);window.AddRenderer(renderer)
     window.Render();renderer.ResetCameraClippingRange();window.Render()
     capture=vtk.vtkWindowToImageFilter();capture.SetInput(window);capture.SetInputBufferTypeToRGB();capture.ReadFrontBufferOff();capture.Update()
     out=capture.GetOutput();img=vtk_to_numpy(out.GetPointData().GetScalars()).reshape(size,size,3)[::-1].copy()
-    point=np.mean(p[h],axis=0);renderer.SetWorldPoint(*point,1);renderer.WorldToDisplay();anchor=renderer.GetDisplayPoint()
+    # All four actual producers retain the ordered material rings of the same
+    # held arm. This mean lies inside its distal straight segment in projection;
+    # the centroid of the whole bent arm lies outside that arm's silhouette.
+    hp=p[h];point=hp[int(.68*len(hp)):int(.72*len(hp))].mean(axis=0)
+    renderer.SetWorldPoint(*point,1);renderer.WorldToDisplay();anchor=renderer.GetDisplayPoint()
     window.Finalize()
     im=Image.fromarray(img)
-    draw=ImageDraw.Draw(im);font=font_for(22);x,y=int(anchor[0]),int(size-anchor[1]);lx=max(20,min(size-205,x-180));ly=max(40,min(size-80,y-95))
+    draw=ImageDraw.Draw(im);font=font_for(22);x,y=int(anchor[0]),int(size-anchor[1]);lx=size-180;ly=size-80
     draw.line((lx+55,ly+28,x,y),fill=(25,25,25),width=2);draw.ellipse((x-3,y-3,x+3,y+3),fill=(255,255,255),outline=(20,20,20),width=2)
     draw.rounded_rectangle((lx-8,ly-6,lx+135,ly+31),radius=5,fill=(250,250,248),outline=(90,90,90))
     draw.text((lx,ly),"H  fixed",font=font,fill=(20,20,20))
@@ -82,7 +88,7 @@ def html(p,f,h,t,wires,title,out):
     raw=struct.pack("<4I",len(t),p.shape[1],len(f),len(wires))+np.asarray(t,dtype="<f4").tobytes()+shuffled+f32.tobytes()+w32.tobytes()+h.astype(np.uint8).tobytes()
     blob=base64.b64encode(gzip.compress(raw,compresslevel=9,mtime=0)).decode()
     template=(HERE/"viewer.html.in").read_text()
-    html=template.replace("__TITLE__",title).replace("__DATA__",blob)
+    html=template.replace("__TITLE__",title).replace("__DATA__",blob).replace("__CAMERA_JSON__",json.dumps(CAMERA))
     out.write_text(html)
     if out.stat().st_size>=5_000_000:raise ValueError("Standalone viewer exceeds 5 MB; reduce true time samples or mesh sampling")
     return {"file":out.name,"bytes":out.stat().st_size,"sha256":digest(out),"compression":"lossless temporal XOR and byte shuffle, then gzip, of little-endian float32 positions; no inferred frames",

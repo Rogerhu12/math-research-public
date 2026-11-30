@@ -26,9 +26,10 @@ try{
  const wires=new Uint32Array(buffer,offset,W*2);offset+=4*W*2;
  const held=new Uint8Array(buffer,offset,N);
  slider.max=T-1;
+ const camera=__CAMERA_JSON__,homeYaw=camera.azimuth_degrees*Math.PI/180,homePitch=camera.elevation_degrees*Math.PI/180,homeScale=camera.orthographic_half_height;
  const gl=canvas.getContext("webgl2",{antialias:true,alpha:false});
  if(!gl)throw new Error("WebGL2 is unavailable.");
- const vertex="#version 300 es\nin vec3 p;in vec3 n;in float h;uniform mat3 view;uniform float scale;uniform float aspect;out vec3 normal;out float hold;void main(){vec3 q=view*p;gl_Position=vec4(q.x/(scale*aspect),q.y/scale,-q.z/20.0,1.0);normal=n;hold=h;}";
+ const vertex="#version 300 es\nin vec3 p;in vec3 n;in float h;uniform mat3 view;uniform vec3 center;uniform float scale;uniform float aspect;out vec3 normal;out float hold;void main(){vec3 q=view*(p-center);gl_Position=vec4(q.x/(scale*aspect),q.y/scale,-q.z/20.0,1.0);normal=n;hold=h;}";
  const fragment="#version 300 es\nprecision highp float;in vec3 normal;in float hold;uniform bool wire;out vec4 color;void main(){if(wire){color=vec4(.15,.15,.15,1.0);return;}vec3 n=normalize(normal);float d=max(0.,dot(n,normalize(vec3(-.4,-.7,.9))));float d2=max(0.,dot(n,normalize(vec3(.6,.3,.3))));float base=mix(.80,.23,step(.5,hold));float s=base*(.45+.45*d+.10*d2);color=vec4(vec3(s),1.0);}";
  function shader(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(s));return s;}
  const prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,vertex));gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,fragment));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(prog));gl.useProgram(prog);
@@ -38,8 +39,9 @@ try{
  attribute("h",1,held,gl.UNSIGNED_BYTE);
  const facebuf=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,facebuf);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,faces,gl.STATIC_DRAW);
  const wirebuf=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,wirebuf);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,wires,gl.STATIC_DRAW);
- const locView=gl.getUniformLocation(prog,"view"),locScale=gl.getUniformLocation(prog,"scale"),locAspect=gl.getUniformLocation(prog,"aspect"),locWire=gl.getUniformLocation(prog,"wire");
- let yaw=-55*Math.PI/180,pitch=23*Math.PI/180,scale=2.65,frame=0,lastFrame=-1,playing=true,direction=1,grid=true,previous=0;
+ const locView=gl.getUniformLocation(prog,"view"),locCenter=gl.getUniformLocation(prog,"center"),locScale=gl.getUniformLocation(prog,"scale"),locAspect=gl.getUniformLocation(prog,"aspect"),locWire=gl.getUniformLocation(prog,"wire");
+ gl.uniform3fv(locCenter,new Float32Array(camera.focal_point));
+ let yaw=homeYaw,pitch=homePitch,scale=homeScale,frame=0,lastFrame=-1,playing=true,direction=1,grid=true,previous=0;
  const normalCache=new Map();
  function normals(k){
   if(normalCache.has(k))return normalCache.get(k);
@@ -56,14 +58,14 @@ try{
   gl.viewport(0,0,w,h);gl.clearColor(.973,.973,.961,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);
   const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
   gl.uniformMatrix3fv(locView,false,new Float32Array([-sy,-sp*cy,cp*cy,cy,-sp*sy,cp*sy,0,cp,sp]));
-  gl.uniform1f(locScale,scale);gl.uniform1f(locAspect,w/h);
+  gl.uniform1f(locScale,scale/Math.min(1,w/h));gl.uniform1f(locAspect,w/h);
   if(lastFrame!==frame){gl.bindBuffer(gl.ARRAY_BUFFER,posbuf);gl.bufferSubData(gl.ARRAY_BUFFER,0,positions.subarray(frame*N*3,(frame+1)*N*3));gl.bindBuffer(gl.ARRAY_BUFFER,norbuf);gl.bufferSubData(gl.ARRAY_BUFFER,0,normals(frame));lastFrame=frame;}
   gl.uniform1i(locWire,0);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1,1);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,facebuf);gl.drawElements(gl.TRIANGLES,F*3,gl.UNSIGNED_INT,0);gl.disable(gl.POLYGON_OFFSET_FILL);
   if(grid){gl.uniform1i(locWire,1);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,wirebuf);gl.drawElements(gl.LINES,W*2,gl.UNSIGNED_INT,0);}
   slider.value=frame;status.textContent="t = "+times[frame].toFixed(4);
  }
  document.getElementById("play").onclick=function(){playing=!playing;this.textContent=playing?"Pause / 暂停":"Play / 播放";};
- document.getElementById("reset").onclick=function(){yaw=-55*Math.PI/180;pitch=23*Math.PI/180;scale=2.65;draw();};
+ document.getElementById("reset").onclick=function(){yaw=homeYaw;pitch=homePitch;scale=homeScale;draw();};
  document.getElementById("grid").onclick=function(){grid=!grid;this.textContent=grid?"Grid: on / 网格":"Grid: off / 网格";draw();};
  slider.oninput=function(){frame=Number(this.value);playing=false;document.getElementById("play").textContent="Play / 播放";draw();};
  let drag=null;canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);};
