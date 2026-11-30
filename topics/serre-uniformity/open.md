@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-variable-Cassels-Tate.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-infinity-bad-prime-reader.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。全部旧式/来源/运行pins沿上述逐字前态链保留；正文压缩不撤原量词、例外、零支或完整整格要求。旧结论不重做，有限输入不重跑。
 
@@ -24,13 +24,13 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 [R1605](results/R1605-original-all-integral-indices-and-fixed-divisor-finiteness-for-bare-Mordell-powers.md)沿旧R1343素于6整性，补全四裸EDS的B_n=1恰n=1，d19另n=2；真B₂/B₃/B₄小好位已纸付。每个固定a>1、除(d,a)=(19,2)，取非整aG后Reynolds原Th1.4给a|n的全部裸完幂有限，指数不固定。各a阈值不统一；变动素指标及d19的2倍奇指标仍开。
 
-[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四个已标记域的每个非CM j有唯一(2,3)权既约短式，带号平方自由D给全部有理扭、H(E)=|D|⁶H_j。同一原分母den(j)=B_n⁶及q≥2p−1给一致Gaussian质量界，故p≥P的全部扭数为C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。C(P)>0恰原j存在，未证明其为零；仅原四标记分支。
+[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四标记j全部有理扭的H=|D|⁶H_j、Gaussian质量及C(P)X^(1/6)主项/一致误差保原文。C(P)>0恰原j存在，未证C(P)=0，只属四标记分支。
 
 [R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同一个Z_*在二/分歧d处精确深度v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1；真三挠/二挠好盘和四个非零费马商已付。各迫一个实际ℓ的估值界，原F在相应模2/d整塔非交换；部分p类另迫F[d]的射影半单阶含7/11/3幂。两检测位可不同；原假设无F[d]≅A[d]，只新增同Z支撑约束。
 
 R1594原四列全正指标的O((log2H)^(500/167+ε))短区间界对3ᵏt−1一致；固定坏位、q=p损失及θ=.667全量词保前态。
 
-[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)ERS固定指数有限性与R1594合并，四EDS全部完幂在依H的有限尾之后有多对数短区间界；先T→∞再M→∞给对所有3ᵏt−1一致的上Banach密度零。原四标记分支的j与|n|单射且h(j)=6ĥ(G)n²+O(1)，故总j计数o(√T)，大指数有多对数界。N_d(H)不声称有效或独立H；稀疏不代有限/排空。
+[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)固定指数有限性与R1594给依H的多对数尾窗、统一3ᵏt−1上Banach密度零及原j的o(√T)计数。N_d(H)仍无效且可依H，稀疏不代有限/排空；原j与|n|单射及高度归一保原文。
 
 R1592同指标p>9000时q53/8747原真坐标、Hasse与Miller三降分别给d43/67/163的27|p+1、d19的2187|p+1；更深层及全部E仍开。完整八次迹递推、素性余数与阈值保原文/逐字前态。
 
@@ -52,11 +52,13 @@ R1572/74原双Selmer与Brauer掩码的完整局部式、同Z全部正负位和Sh
 
 R1529–1558同Z全部定向分母/主元/射线/Ξ/共轭2p/相邻倍点及2/3/d尺度逐字保前态。同𝔷/Γ/−ε_i,S、Normθ=−p、D4、|T|≪√pZ和两CM迹差全保；主互反已满足。Q_adj负位自动，ρ0/等深抵消/无小正位不删；F(u,v)=B_r²无S因子，r=p保c^(2p)/±1。BD同j/±24扭、halfpoint深度3/5与2/3仍不排完幂。
 
-R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三像单位线、两反射与全p位尺度。R1518实际Tr(wD)=Tr(wΛD)=0、D0/τ0/调节子零、R1515共同互反的ρ₁=ρ₂及全零、R1522 Robert单位整格、R1524 D0每个Z位全裂、R1526 Pell零支仍未排。非零全球类不迫指定Z位不分裂；所有固定/变化权量词、Γ相位、全k及相邻原函数来源见上述逐字前态，压缩不撤条件。
+R1490–1526同两CM参考/坏位/逆Norm包/两反射/全p尺度保前态。R1518两Tr零、D0/τ0/调节子零、ρ₁=ρ₂/全零、Robert整格、D0各Z位全裂及Pell零支皆未排；非零全球类不迫指定Z位不分裂。全部固定/变化权量词、Γ/全k/相邻源不撤。
 
 新扭迹/自然三临界/Gaussian/PL全部DONE不重跑，run/hash见HANDOFF及outcome；p131,t9自然D/p0与p1019旧解保，p743真Fp点已否一般SS互素。一般D/U与n/B无界，固定四M_d不代全部E；R1485仅四平移j，B₁=1不得套非整EDS。R1412满预算、R1415不足、外Selmer/中间门区别与JKP/Zhang撤回保持。全负、τ0/c1/调节子/Bernoulli/Wieferich及全部p进零继续OPEN。
 
 ## O1：原两jet及真实p进位
+
+[R1612](results/R1612-original-infinity-readout-and-full-P2-bad-prime-shell.md)原仿射坏槽直接为V(r)=[tᴺ]L_r#W#/((1−t)P#²)，保全r₀且无SS求和/Frob；原母范数同由三∞留数、p²→p两分部给3n+2j=p的真实六维标记壳。原P2/全前缀⇔同一b(d₂)非零、全部幂基行及b(δ₂Π+C_Hd₂)=0；仍须证明指定失配。V(r)与母范数的比例不除零支，R1601的h_p不在该壳内。
 
 [R1610](results/R1610-original-high-block-bad-prime-slot-and-CM-self-pairing.md)原高Φ_D的完整坏像由单行S(D)读取，真[Rᵖ]Φ_D=−cᴺS(D)/r。原负块Θ²与绝对Cartier逐点给同一S核/母正交超平面；Bézout首系数和整终止Saalschütz锁单位I，S(D(r))=−Iℓ_r(N_w)/P₀，S(D_*)=−IG(T_A,T_A)/(6m²)。这只识别同一坏槽，η零支/P2及实际偏置保留，不混用R1601另一theta的−54。
 

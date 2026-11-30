@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：c591064c78156c376415e17248a9f883d143512b**（2026-11-30 22:27:12 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本c2c4ee6fd756304def88051882e732903e6684ad /21:48:07，run46520502566/job142207648483；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：fd821db0d0c651d128eb67a48d92e033986aad75**（2026-11-30 22:31:19 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本c2c4ee6fd756304def88051882e732903e6684ad /21:48:07，run46520502566/job142207648483；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，22:11复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic107915323字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-variable-Cassels-Tate.md)、[完整open前态](open-archive-2026-11-30-before-variable-Cassels-Tate.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-infinity-bad-prime-reader.md)、[完整open前态](open-archive-2026-11-30-before-infinity-bad-prime-reader.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -33,6 +33,8 @@ R1572/74/78/79原双Selmer、Brauer掩码和R₂/R₃≫p^(256/103−η)保前�
 R1529–1558真Ξ主互反抵消及全部零支保open/前态；B₁=1不得套非整EDS，四M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1612](results/R1612-original-infinity-readout-and-full-P2-bad-prime-shell.md)原仿射坏槽直接为V(r)=[tᴺ]L_r#W#/((1−t)P#²)，保全r₀且无SS求和/Frob；原母范数同由三∞留数、p²→p两分部给3n+2j=p的真实六维标记壳。原P2/全前缀⇔同一b(d₂)非零、全部幂基行及b(δ₂Π+C_Hd₂)=0；仍须证明指定失配。V(r)与母范数的比例不除零支，R1601的h_p不在该壳内。
 
 [R1610](results/R1610-original-high-block-bad-prime-slot-and-CM-self-pairing.md)原高Φ_D的完整坏像由单行S(D)读取，真[Rᵖ]Φ_D=−cᴺS(D)/r。原负块Θ²与绝对Cartier逐点给同一S核/母正交超平面；Bézout首系数和整终止Saalschütz锁单位I，S(D(r))=−Iℓ_r(N_w)/P₀，S(D_*)=−IG(T_A,T_A)/(6m²)。这只识别同一坏槽，η零支/P2及实际偏置保留，不混用R1601另一theta的−54。
 
@@ -77,4 +79,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1609原坏素全核/真实尾继续原非零χ全前缀与P2失配；R1593/99全尾及球谐原函数保留。global的R1586/95/97/1602/08全源总式与公共行已付；继续同一whole V_M/I的高Γ、actual偏置及最后非包含，全部CM/接口/inactive不删。O2沿R1606/13的同F、α/γ与CT障碍寻找原完幂的真四Selmer提升；旧稀疏界不代排空。所有原p进零保留。Actions真实pull21:48:07，原本地恢复即合并；O0–O6全OPEN持续。
+O1沿R1612的实际V(r)/原P2组合求指定失配，R1609全核、R1593/99全尾及球谐源保留。global的R1586/95/97/1602/08全源总式与公共行已付；继续同一whole V_M/I的高Γ、actual偏置及最后非包含，全部CM/接口/inactive不删。O2沿R1606/13的同F、α/γ与CT障碍寻找原完幂的真四Selmer提升；旧稀疏界不代排空。所有原p进零保留。Actions真实pull21:48:07；本次另触发新只读pull，待回执再改已拉头。原本地恢复即合并；O0–O6全OPEN持续。
