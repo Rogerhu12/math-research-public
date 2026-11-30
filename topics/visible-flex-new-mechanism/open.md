@@ -14,7 +14,7 @@
 
 目标仍为中央真实弧长6/5的800ba02b…材料及共享96片turn。旧65f8保原开腰Cauchy类的弱Codazzi排除已刊，H2已自然返回，H4没有运行；不得续旧已排类或把定性障碍冒1e−6下界。原H5十六/H6十二/[H8九](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md)是同一37步链，H7独立九步不能加进来。H8独立η.923511、κτ2.64724，原π完整距离.810010低于.948960门，所有资格仍开。
 
-H9 run46422122999已实际改变完整开腰的自由曲率谐波、角原点及两半壳/六缝；H11 run46426353242独立从真37步求[同一柱半径与全周期角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)。两者等待各自自然实际返回，不重跑父优化，不混接受计数。H11径积分E精确不能替代F/G闭合、两个周期和完整硬端连接。
+[H9已自然7新空间步至44态](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md)，κτ改善而η/滚球/宏动未过；H11 run46426353242独立从真37步求[同一柱半径与全周期角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)。H11仍等自己的自然返回，不重跑父优化、不混接受计数。H11径积分E精确不能替代F/G闭合、两个周期和完整硬端连接。
 
 [H10同一可积高度的精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)及共同轴权谱必要下界已刊。后继须依真实H9末态，用同一标量的两导、真倾斜轴、真实旧坏点和新独立全壳进行空间求解。[H12释放两个静帽的初始位置](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)保持800b和逐t固定H，允许共同轴yaw与相反z移；完整六迹和全部静帽伙伴同时改，旧GRIP/RSTAR常数不可沿用。有限凸行、锚点精配、全时间有限球都不代替空间全域与同g收敛。
 
@@ -63,3 +63,7 @@ R875/R882/R886/R899/R905、R927完整中央/trim传播、R915完整R910高度指
 ### R938：完整球面导线和两翼共同实体
 
 完整非圆锥中带的精确三Gram/嵌入/两序.405球已证明；固定15/4同g，真实源径/角与导线自由、左右翼完整接回当前实际短层末态并继续702XYZ变化。只跳首W/m已排组合，原近退化点进入独立网和最低谱恢复行；内部中带结论不授两翼与全壳资格。 完整证明见 [整锥与两序球](results/R938-closed-spherical-directrices-and-two-sided-balls-on-the-full-affine-component.md)，公开入口visible-r938-full-spherical-cone-and-two-actual-spatial-wings.yml；新实际结果待返。
+
+### R935：真44态的同一可积高度空间后继
+
+H10实际入口已从H9真44态提交：同800b、50×57独立新网，两个经过全采样重读的真倾斜轴、同一C²标量高度及其全部六导，精确上/下Gram支共同用系数；两序法球将有限空间对的负yaw全半转精确消去，原坏点和同见证两色/全像继续真测。新空间接受尚未返回。
