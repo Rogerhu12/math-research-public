@@ -159,3 +159,5 @@
 - [R1057. An exactly isometric registered annulus between tilted circles must contain a nonplanar angular curve](R1057-an-exact-registered-annulus-between-tilted-circles-must-have-a-nonplanar-angular-curve.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1058. Two exact noncongruent macroscopic ends on one thick closed torus, and a sharp radial bound on the round interpolation problem](R1058-two-exact-noncongruent-macroscopic-ends-and-the-sharp-round-radial-interpolation-bound.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1059. A real finite-angle Enneper annulus, the obstruction for both rotating three-harmonic cuffs, and a clamped physical escape from its two mixed constraints](R1059-a-finite-Enneper-core-the-two-full-cuff-obstruction-and-clamped-physical-mixed-mode-controls.md)：已证明正文明确范围，非课题全标准完成。
