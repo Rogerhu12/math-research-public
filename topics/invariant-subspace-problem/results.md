@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **四邻总和二／真实五 P jet 与三 H jet 的普通位置接口** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-physical-five-P-three-H-jets-and-ordinary-position-interface.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-physical-five-P-three-H-jets-and-ordinary-position-interface.md)。完整实际幅度/J0/极化误差回原；五P有限三角恢复、三H无新头转换，所有真实K位置、未知L*零面与余高系数保留。
+
 - **unit311／等基边整共同首均值头排除与原曲率单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-common-edge-first-mean-head-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-common-edge-first-mean-head-ordinary-exclusion.md)。三个完整原源直接返p/q/s及e，再接全射影jet给ordinary1；结合独立零/半均值面，原未等边身份显示整个等边p逆。
 
 - **unit311／等基边整半首均值头 ordinary 排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-half-first-mean-head-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-entire-half-first-mean-head-ordinary-exclusion.md)。完整P2/N1/E1恢复h/j，两simple原最高式与mean显式组合回Δ并给ordinary1；两次恢复、所有nil和原尺度完整回填。

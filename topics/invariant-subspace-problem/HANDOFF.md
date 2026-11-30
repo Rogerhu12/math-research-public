@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** fca22ea33c1a329ad3a16022a0ff2cf3d1b9394b（2026-11-30T22:22:24.748413+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4139.json)。
+- **最近实际 pull / 已读规则提交：** cac0b57c5d1cc0c0386d816c4c365bbe7b18ba06（2026-11-30T22:28:14.932373+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4140.json)。
 - 私库QUEUE本会话进行中；2026-11-30 14:07:32 UTC真实部分clone/pull，根规则未变、状态精确相符；私库来源不入公库。
-- **执行环境：** 无数学运行；4134成功源不重播。本地exec不可用，私库只读Actions真pull接续中；上次21:33:37.556358UTC/read555c9ab63aa2dde5eb3c4a1e75fadcf0fbbc76c5，README未变、QUEUE精确进行中。公开每次真pull核两README并记提交。
+- **执行环境：** 无数学运行；4134成功源不重播。本地exec不可用，私库只读run46526258157在step前失败且logs404，未有新pull；有效仍21:33:37/read555c9ab63aa2dde5eb3c4a1e75fadcf0fbbc76c5。QUEUE只读核准确；公开每次实际pull核两README并记提交。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-unit311-equal-base-common-mean-4139-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-four-neighbor-fiveP-threeH-4140-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4139等边m−1整面闭，接4137/4138三头给p原逆；u/v全图已付，余等边odd/高源继续。四邻真5P/3H与unit211真PN/mean两新稿全审中。全部K0/PID等旧尾冻。
+- 外均值5：4140四邻总和二真5P/3H普通接口已付，未知L*整面保；全27剩原系数续。311等边三mean头/p与u/v已付，余odd续。unit211真PN/三mean24a42全审中；全部旧尾冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

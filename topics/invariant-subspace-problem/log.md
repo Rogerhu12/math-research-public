@@ -129,3 +129,9 @@
 - 实际全trace/D给F=az+κ²s/2+M−bc ell；未取m1商的δ=2V−1、完整P0/P1/N0三条差直接返p/q/s。root手展开(5)(9)–(13)、全射影jet代入(18)及未取等边raw P0(20)，不倒g/2V/F/odd头，不选点或删厚度，旧v尺度与全部u−v/trace费用有限下降。
 - 接4137零首均值头和4138半头（后者不依赖m1）后，U=mraw(mraw−v)(2mraw−v)为等边原unit。p#=−v(3mraw−v)κ/U、Heq=bu(u−v)(u+v−3mraw)给原字面1=p p#+(2P0−Heq)/U，各逆按三原证有限下降。故p仅在整u=v付；q/s/F/w/r及一般311曲率未付，全部nil/∞/真实K继续。
 - 4138已实际push5fa0465182086b2e4434e0587995cd00b3978794；真pull/read0fb8968cda49a706bba1dbe3be5bcb739029d27e于2026-11-30T22:19:02.146974+00:00，两README未变。本地executor现不可用；私库QUEUEROW连接只读核仍准确，真实pull由只读Actions helper接续，未把API读当pull。公开发布继续原生git；新4f0c43/24a42完整原后继审读中，无数学运行或冻结尾重启。
+
+2026-12-01 06:28 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4140 canonical1eadcaa465b01b0b32bbebb42551baf1e2070593，19675B/626换行，create→fetch逐字同；原4f0c43为19767B，SHA256848efb4df1239bc4d70c6cba19fdc5a57e9af3e29dccf8f98ad66217fdacb984。唯一文本变化是inline公式定界，全部数学不变。root全文626和875 §2真实原PN/mean字典全读；literature全文独核及4c001 §§8–11定点前置复核。
+- 完整物理P/H两尺度逐项核，H保(M+J0)Rhat²；真实rho同点定义、全部v*恢复、E_rho/极化/原Gram差同回。旧D0=Eω*²在T6有限逆给全部5P普通双向关系，root重展Φ2平方项，未倒整D/norm；完整十项N由真实G字面得到，未用mean简化或自由曲线。
+- 字面9D²N−Fcal=ZcalΦ全项、F7常项及三步反向全部手核，三个H与新三Fjet在同原低源商普通等价；未知L*头及其零面保，M三根/γw实际幅度/全部余27系数和mean不删。两零点图按原齐次Sym15/Sym10运输，所有nil/∞与旧逆误差完整。0数学程序/import/AST/pilot；新全27余系数只在手推，不续冻结尾。
+- 4139已实际push66c8e8e0b04b3e3a758528b6b73b84716127b8f6；真pull/read fca22ea33c1a329ad3a16022a0ff2cf3d1b9394b于22:22:24.748413UTC，两README未变。私库本地exec不可用；独立只读Actions helper ff6aec348a6824623f4c52663ea21bde58d37e8e/run46526258157/job142227969763在steps=[]时失败，logs404且可用接口未返平台原因，未推断billing/权限、未换权限或重派，未用PAT/未写main或QUEUE。API预读README和本题QUEUE仍准确但不计pull；最近有效private pull仍21:33:37.556358/read555c9ab。
