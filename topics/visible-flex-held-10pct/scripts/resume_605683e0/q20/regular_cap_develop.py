@@ -14,11 +14,12 @@ def theta_derivative(q,order=1):
     return np.fft.ifft(np.fft.fft(q,axis=1)*mult,axis=1)
 def stack(q,z):return np.stack([q.real,q.imag,z],axis=-1)
 
-def cartesian(b,H,nr,na):
+def cartesian(b,H,nr,na,*,radial_grid=Discretization,radius=R,height_primitive=None):
+    R=radius
     m,n=b.shape;m-=1
     x=np.linspace(0.,1.,nr);r=R*x;th=2*np.pi*np.arange(na)/na
     # The center is smooth analytically. Evaluate its exact limiting frame after the positive-radius rows.
-    dis=Discretization(x[1:]**2,np.ones(nr-1),m,n,na)
+    dis=radial_grid(x[1:]**2,np.ones(nr-1),m,n,na)
     F,fields,h=dis.fields(b,H);a,_,_,fr,P,D=fields
     E=dis.E;w=dis.w;wp=dis.wp
     hrr=np.sqrt(E-fr**2);angle_r=-P*np.sqrt(E)*a/((E-fr**2)*np.sqrt(D))
@@ -29,7 +30,7 @@ def cartesian(b,H,nr,na):
     xy_r=speed*e;xy=cumulative_simpson(xy_r.real,x=r,axis=0,initial=0.)+1j*cumulative_simpson(xy_r.imag,x=r,axis=0,initial=0.)
     xy_rr=(hrr_r+1j*hrr*angle_r)*e[1:]
     xy_t=theta_derivative(xy);xy_rt=theta_derivative(xy_r);xy_tt=theta_derivative(xy,2)
-    h0=R*W/8*(15*x*x/2-10*x**4/4+3*x**6/6)
+    h0=(R*W/8*(15*x*x/2-10*x**4/4+3*x**6/6) if height_primitive is None else height_primitive(x))
     z=h0[1:,None]-h0[-1]+h[0]@dis.co;zt=P*dis.r
     pos=stack(xy[1:],z);rr=stack(xy_r[1:],fr);rt=stack(xy_t[1:],zt)
     rrt=stack(xy_rt[1:],theta_derivative(fr).real);rtt=stack(xy_tt[1:],theta_derivative(zt).real)
@@ -45,7 +46,7 @@ def cartesian(b,H,nr,na):
     det=g11*g22-g12*g12;tr=(i11*g22+i22*g11-2*i12*g12)/det;kg=(i11*i22-i12*i12)/det
     disc=np.sqrt(np.maximum(0,tr*tr-4*kg));curv=(abs(tr)+disc)/2
     projected_jacobian=(xy_r[1:].conj()*xy_t[1:]).imag/dis.r
-    pos0=np.zeros((na,3));pole=Discretization(np.array([0.]),np.ones(1),m,n,na)
+    pos0=np.zeros((na,3));pole=radial_grid(np.array([0.]),np.ones(1),m,n,na)
     pos0[:,2]=-h0[-1]+pole.val[0,0]@b[0]+H[0]
     summary=dict(radial=nr,angles=na,metric_samples_max=float(metric.max()),physical_darboux_sample_max=float(abs(F).max()),
         physical_curvature_sample_max=float(curv.max()),horizontal_jacobian_sample_min=float(projected_jacobian.min()),
