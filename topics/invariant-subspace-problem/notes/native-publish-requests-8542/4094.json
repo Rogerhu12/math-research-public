@@ -1,0 +1,35 @@
+{
+  "number": 4094,
+  "message": "ISP 4094: return the physical common factor and complete higher jets with all specialization errors",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-unit311-common-factor-high-jets-4094-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-unit311-common-factor-high-jets-4094-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4094 unit311真quartic13P/9N、N3及高jet双坐标全费；4092整条件F0闭，续N3低三参。4093κ八真值/同m/K继续；4091Φ零UB=2m后UC0/UA0厚面真二jet续。4086纯回填保，旧尾冻。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 17:27 UTC本地仍不可用，未发生新私库pull；原生Actions实际pull/回写及完整登记的唯一FIRST可用。旧失败尾冻结。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面闭，原一般c/A/p/t/v−p/Γ/χ/J0已付、Δ入I。完整[4059整J0/C57普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md)及[4058唯一回执](notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json)保全实际DEN/源/重数；各零面的x/y/B/R2专属单位不泛化。一般[M3与三真二次4070](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md)用真实B/EB给首一χ3，不反χ+2/V1，完整15×3=45列保七零八偶；裸偶3/保t6只环境与逐纤维界。QN、QB、QE均带完整f/Δ/εζ/E0/N0/P2差，Hnorm与Hmean的非恒零只为必要基曲线，不付det或两曲线独立性。4065旧M4/60列仍正确，完整系数与出处保快照链，不重做；4056共同头仅付理想。新[4075完整输入](notes/r150-unit32-general-monic-cubic-full45-hermite-length-first-input.md)的唯一FIRST已实返：[4076回执/冻结](notes/2026-11-30-general-full45-FIRST-return-and-freeze-8542.md)，run46452388423，120.108132614s/−14/RSS340012KiB，5条记录；实际15原NUM/DEN、Mbar/旧H/di/dV/JM及全部45同源首一列在10.57156s返回。最后checkpoint的Hermite行/酉模返还均0；δ、唯一(S Vbar)^δ、成员判定、纯x与RAW/Quad/原普通尾全未返并冻结。不得改资源/算法/列序/支撑或拆段续跑；一般图仍开，只以真正新原输入/纯证推进。 新[4079全单位3+1+1真十五源与首一六维环境](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-fifteen-source-recovery-and-monic-six-dimensional-environment.md)：保τ=(a,0,κ;b,c)及原三jet/两simple，只反旧κ作10个Gram坐标互逆；P0首一m³、全τE/8首一F²，完整trD²逐项不含s/F。原15理想等价两首一加13余源，真固定K约束在同六生成环境中保；P1/E1/N1−νE0/2三odd线性带全误差，不反行列式/任一Gram头。相对环境非绝对长度、非排空；继续实际全源。 新[4083本311三边普通覆盖及曲率双厚度](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-base-edge-ideal-and-curvature-thickness-cover.md)：固定原K/同L给p的真实六次曲率section X²Y²(X−2Y)(X+6Y)，四准确面用原u/v/ell、bracket与Q(S,T)返1664/27、−1152/5等普通常数；0/∞两次平方提升保全。先付(p,u,v,ell)理想，再真P0给p³和三次差幂，普通得1∈(I,u,v,ell)。仅三开图覆盖，u=v0上才付ell；不倒全局单边/三边积，不称311空。 新[4084本311两基边零面原ν付款](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-first-mean-jet-unit.md)：在精确p=u=v=ν0商，真曲率全四面/∞厚度支付q,w,r与旧ell；完整P_A3保T3项、N2保B_N(T0,T2)。原P_A3/E1先给b=−ct³、C0=t²B0，原q付t±1，PB/PC付B0/C0，完整EB/EC/N2/NB恢复c/F/K0并普通给Θ/Q/G。两未知线性头均不倒，显示组合返整数18；原P0的p³和有限三次提升给1∈(I,u,v,ν)。只在u=v0条件商付ν，保全原K/三jet与nil；非整面排空。 新[4087本311条件方差单位及p精确消去](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-variance-unit-and-exact-curvature-elimination.md)：同K两导数比值的差在A2/−6两整个曲率商分别为−93/976、−28625/423792乘(B−C)与原参数单位，付hr−jw。真P_A4保T3/T4全部T0费用，P_A3/N2/E1的完整两矩普通组合在V1=ν²−(bw²+cr²)/2零面付b+c0、w−r/S，再实际恢复B0/C0使hr−jw0，返回1。保p³三次提升给1∈(I,u,v,V1)；完整P1=3νm²、P2=3mV1+3m²d2−9m³/κ遂以真实原组合得p∈I+(u,v)。整个u=v0内才有p0及ell/ν/V1/q/w/r单位，余两个完整A2/−6曲率分量和全mean/高源仍开，不迁一般图或报整面空。 新[4089本311两头单位/三参真恢复/固定K关系](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-three-parameter-recovery-and-fixed-Gram-relations.md)：整w=r原面以N2常数先付同面F，E1/P_A3/P_A4完整组合闭；全图付w−r。令y=ν/w、t=r/w、V=V1/w²，原第三最高恢复b/c，E1/N2恢复B0/C0，原第四最高给2VfH−bctJ全费；Z²=H+J与t²z²的显示普通平方身份闭H0，不把nil零当点零。F可仍零；Λ=κw²/ell²由完整τE/V恢复，六余式为全EB/EC/PB/PC/NB/NC，明确保−2Λy/−2Λyt，不倒1−2y。旧未刊8eb8漏项已在e85c校正，无发表/登记/执行。实际y/t/V和w/ell两尺度恢复全坐标，不取未知根；固定原K的两个完整曲率各给两整数必要关系(961,36673;2821,2491)及(52441,2905;72625,525937)，共同L/参数修正全抵消并回填。六余式/两K关系均同源，非自由三参实现性/整面空性；更高P/N仍保并续。 新[4092本311条件整F零面普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md)：在已付p=u=v0三参原商，保两完整曲率分量；真实EB/EC/NB/NC组合给Ω=3ct−3b−2(t−1)，不倒新头。两原K关系及L/X/Y的实际恢复先给S−3Z−ηz与δ²−z²Dη、t−z²Tη，再原P_A3给三次Pη；完整三误差平方身份给四次Qηρ，保X²误差的36δ²系数。A2/−6分别以真实有理η/ρ在11处保次数短除，七个固定Sylvester列的adj普通返回非零有理常数，不择根、不倒S/ξ+1或未知行列式。全部中间差按原源及旧单位回填，两个曲率CRT保nil，普通得1∈(I,u,v,F)；仅整u=v0条件内付F，不称本311整面或ISP完成。 新[4094本311真公共因子/完整13P9N/原高jet恢复](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md)：Q(A)=L(A)T0及已付p给真实quintic普通除(z−A)；完整三次/二次极化差保全，首一三角返16P/11N与实际quartic的13P/9N系数理想等号。原五支撑Hermite右逆和Q=RM给detR·det(MY)=1，五列真基不降低rank。新增完整N_A3保−κqV1及D交叉，归同三参未加自由量；全DP/BN五坐标给头det−3κ²V1²，真PA5/NA4按含T0高项与actual→σ(p,u,v0)有限差商两类费用恢复T3的ε²/ε两坐标，保w3/r3实际值。每个固定高阶同双行普通递推且仍仅来自有限13P/9N，不把实际quartic自由化，不报排空。"
+    ]
+  ],
+  "indexEntry": "- **全单位3+1+1／真实公共因子、完整十三/九系数与高jet两坐标恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md)。Q(A)的原归属给首一公共因子，原Hermite右逆保五列基；新增N_A3和真PA5/NA4的已付双行头，含T0与专门化两类全部有限差商回原。只处理同u=v0条件，不自由化曲线或宣排空，数学0。",
+  "logLines": [
+    "4094 canonical99f5308b1d1e53076b47d1c593aa6dcdd83b1d61，15122B/441行，SHA256 08c1bb626c17193df99765055d2a689e40f46372c013e0bd668865451ff4480d，数学0。根独核原393行的每个梯度、N3与N(T2)交叉、PA5极化和双行恢复，并对读原length-five §3–6；新增48行专门化费用逐差核完。",
+    "旧未刊5308的(20)在条件商正确；为未取商普通终端，补actual→σ(p,u,v0)的eP/eN/eE1/eN3有限差商，D/d/F同步评估并回已付p，所有高固定阶同样补。该未刊版本无发表/登记/执行，没有把含T0项冒作全部专门化费用。",
+    "真实Q(A)=L(A)T0给16P/11N与13P/9N完整理想等号，Q右逆付quartic五列det；N3归同三参，PA5/NA4以−3κ²V1²旧单位头恢复两个实际高jet。物理K/L/两曲率/全mean与高系数继续；17:27本地仍无执行环境，未发生私库新pull，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md",
+      "blob": "99f5308b1d1e53076b47d1c593aa6dcdd83b1d61",
+      "sha256": "08c1bb626c17193df99765055d2a689e40f46372c013e0bd668865451ff4480d"
+    }
+  ]
+}

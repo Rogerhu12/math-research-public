@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **全单位3+1+1／真实公共因子、完整十三/九系数与高jet两坐标恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md)。Q(A)的原归属给首一公共因子，原Hermite右逆保五列基；新增N_A3和真PA5/NA4的已付双行头，含T0与专门化两类全部有限差商回原。只处理同u=v0条件，不自由化曲线或宣排空，数学0。
+
 - **整κjet／八个真实参数来源、全部物理K边与唯一同m尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-eight-original-parameter-values-and-physical-common-scale-matching.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-eight-original-parameter-values-and-physical-common-scale-matching.md)。真η已付线性恢复后用完整有限差商补两mean及五节点；六行反向表保同m，固定AD旧单位边恢复γ，五K匹配与立方差保全部实际尺度。纯原接口，不宣八值独立或共零排空，数学0。
 
 - **全单位3+1+1／两基边零条件内整个F零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md)。真实原EB/EC/NB/NC、P_A3与两完整曲率K关系给同源三次/四次；两有理特化在11处保次数短除及固定七列adj返回普通常数，全部原误差和相交nil保，得1∈(I,u,v,F)。只在既有条件图付F，数学0。
