@@ -66,7 +66,7 @@ def stored_core_peaks(z,state):
                 records.append(dict(iteration=it,mesh=grid,q=step['at'],core=('first','middle')[arm],
                     all_core_peaks=stat['individual'],raw_peak=peak,candidate_count=len(candidates),
                     center_fingerprint_norm=float(np.linalg.norm(ref)),candidates=out,
-                    unique_stored_fingerprint=(len(candidates)==1 and np.linalg.norm(ref)>1.e-8)))
+                    unique_stored_fingerprint=bool(len(candidates)==1 and np.linalg.norm(ref)>1.e-8)))
     return records
 
 
