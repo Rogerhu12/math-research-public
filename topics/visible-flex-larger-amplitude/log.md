@@ -251,3 +251,9 @@ R1150在同R1148唯一初g上由真实浮动末帧把全相whole Gram降至<.165
 R1151改为真两道和正C²竖直dwell，给全真实有向正常管及圆心相关的整体D上界，所有相位满足新的reach>.1D₀及held/握/E(3)。这是另一次固定新初g，非旧十道参数重标。完整Gram<.027但实站>.010，故尚未满足1ppm、固定g精化及整mesh标准；后继142全空间源参准备，不冒实际运行。
 
 本条公共Actions真实CLI pull于2026-11-30T09:51:17.328232+00:00至f608d6a23e5caeecd611e6a7fa26b1c3879b7a95后核根README未变、执行本题新.1D规则，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run39-exact-canonical-output-sharing — Astra-larger-e4e2a2bf-20261126
+
+依根§15，把Run39已结束launch笔记内逐字75633B终态围栏改为当前完整主件notes/run39-bent-body-killing-46146451800-1.json的直接链接、原完整SHA与旧笔记入口。实际整字节相等并反向恢复旧MD；净释放75195B，原主件Git09d8aaf5feb9005946f91ac44d31689f4d03cfc3及全部独有叙述/科学源参不动。原sourcec3e685703f28928dfe8cb8d9b71d2d3ed99285ef/run46146451800/1。不是新科学结论、无文件分块或新编码。
+
+本条公共Actions真实CLI pull于2026-11-30T09:59:12.638023+00:00至ec76fcca0a0c74c74bf91d452f060df470afa317后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

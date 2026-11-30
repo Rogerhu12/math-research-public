@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T09:51:17.328232+00:00在公共Actions临时partial sparse clone真实git pull --rebase至f608d6a23e5caeecd611e6a7fa26b1c3879b7a95；已读并执行作者f6dc4bfb0030c53b4450fd2dc01eb3d42aab4395的实际差异：reach下限.03D→.1D。根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变，本题新Git9800ba3be6e2f7d45518aa8b46b385e759be8e53；其他标准不变。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。API快照不冒真实pull；本地exec仍不可用。
+root于2026-11-30T09:59:12.638023+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ec76fcca0a0c74c74bf91d452f060df470afa317；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -18,7 +18,7 @@ root于2026-11-30T09:51:17.328232+00:00在公共Actions临时partial sparse clon
 
 - **解析与新厚度门槛。** R1104–R1148的全部原输入、数界、精确限定及完整源参见[变更前完整H](https://github.com/Rogerhu12/math-research-public/blob/8fd8b644ca11335ceb40757bd2c7ff9ad96fa473/topics/visible-flex-larger-amplitude/HANDOFF.md)和原稿，不重做。作者f6dc4bfb将全相reach从.03D提至.1D：此前仅过.03的构造均为中间结果。R1139/1143同g仍欠全宏Λ及过渡带，R1144给整柱两函数范围及真二次代价；R1145移丘类有结构误差；R1146仅排原指定帽姿，非所有3D。R1147旧十道球和R1148旧三波mount保完整六jet源码与原结论，旧142/143均仅prepared、未跑。141旧137父算法也仅prepared，不能冒新厚度达标。新142改为R1151另一次固定的厚双道球；新143另设计真平行厚壳，均须对各自同一g全三行修复。
 - **137/138/135原终态。** 完整源参/PID/退出/身份与限定见[此前完整H](https://github.com/Rogerhu12/math-research-public/blob/8d7b36a6a5f5814808e9818ab39a369ceef443d1/topics/visible-flex-larger-amplitude/HANDOFF.md)及原notes：137六220轮×13正步0接受/全域真L>.000326；138谱前A/B父不同，0新算法；135真60报84网全返exit0仍败g/厚度/held。R1122六真行及R1127上活壁null直线阻碍/抛物二阶/全实四次均有完整证明，实值由140在原父求，未返不冒floor。
-- **保全。** 36拒删维持且37实用原件；46/48/49与旧R48、全部真输入/参数/源/父/唯一状态不退。既有保护和完整表示史保[此前H](https://github.com/Rogerhu12/math-research-public/blob/38673b35f3ae236ba99e2ae36a0b13ac103e152f/topics/visible-flex-larger-amplitude/HANDOFF.md)。依根§15仅退51已完可再生行政输出662918B；每件源/完整固定参数/run/旧Git+SHA与历史入口在[再生表](notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)，18真参数/独有诊断原件保。所有原科学记录与可逆表示原值不改。 23已终delivery依本件现request共享同词子树，原74codec逐字复原见[身份表](notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json)；prepared69/72不入。
+- **保全。** 36拒删维持且37实用原件；46/48/49与旧R48、全部真输入/参数/源/父/唯一状态不退。既有保护和完整表示史保[此前H](https://github.com/Rogerhu12/math-research-public/blob/38673b35f3ae236ba99e2ae36a0b13ac103e152f/topics/visible-flex-larger-amplitude/HANDOFF.md)。依根§15仅退51已完可再生行政输出662918B；每件源/完整固定参数/run/旧Git+SHA与历史入口在[再生表](notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)，18真参数/独有诊断原件保。所有原科学记录与可逆表示原值不改。 23已终delivery依本件现request共享同词子树，原74codec逐字复原见[身份表](notes/2026-11-30-23-earlier-ended-deliveries-exact-original-byte-identities.json)；prepared69/72不入。 Run39笔记仅同字75633B终态围栏改指原主件，旧MD身份/原源参/run保留，净省75195B；主件与独有正文不动。
 
 
 
