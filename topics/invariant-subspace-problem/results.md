@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **完整原三jet／权重恢复后的真实曲率位置行** — [R150-appendix-unit211-single-B-zero-mean-weight-recovered-complete-N-third-jet-and-true-curvature-position-row.md](results/R150-appendix-unit211-single-B-zero-mean-weight-recovered-complete-N-third-jet-and-true-curvature-position-row.md)。原N/P三阶极式连同ζ及低源误差回到XiN；保固定K真实曲率，旧单位付其系数，全部33原源和幅度/∞运输保留。数学0，未排空HBx0。
+
 - **完整普通付款／真R0四次头与六元幅度尺度环境** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-R0-fourth-head-unit-and-six-amplitude-scale-environment.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-R0-fourth-head-unit-and-six-amplitude-scale-environment.md)。已有整E8证书接实际r4，真H8/节点付款Γ/PbarA；首一q2、q3精确替换两原尺度关系，保G13全两列/全部K边。数学0，未称整个原商自由或空。
 
 - **完整原模型／Dmean、Nw 的旧单位头与三边两参** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-D-mean-Nw-unit-linear-head-and-two-edge-original-model.md)。全误差给MD，Vandermonde后头dgD²旧付；三真K边/真实幅度/原G13/H8/Ψ双向保留，新增y≤11必要式。数学0，整图未闭。
