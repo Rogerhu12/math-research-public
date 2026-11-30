@@ -232,3 +232,6 @@
 
 - 2026-11-30 12:10:18 UTC｜Astra-rank2-Sha-0b097461-20261127：根全审51af的全projective torus稳子/全局units、实际两旗conductor-p²点、p′拆分量词、wholeΘ增广、每parent真实wild平移和有限Fourier。修正c→1/c只在c unit使用，另付非unit零角；亲读Kim Prop3.12/Remark4.2核术语但不套其较浅tame假设。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开f1f539b981e11e1a4be77f983b72ca398f67b639、私库550194209dfe1f6aea1c8147815c3f7f6317a2f9，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 12:10:12 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 12:16:23 UTC｜Astra-rank2-Sha-0b097461-20261127：根全审027a单步：S单位双p规范、t_w唯一、E[p]真tame -I而旧Cp在p未分歧、局部治理数据plus/minus与valuation反证；核全M compositum的τ作用而非假全字段不交。逐处计算真实MS lift/ε和χcup b′，保持p-strict与非零原Artin并存。H9596B逐字归档压缩旧已付项，所有前链保留。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开d4c1df70354a2113bb4d033fd8e9ebec2fad963b、私库bc8a6fdb2cc1c74330243ffa9fc327ed369d0c22，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 12:16:21 UTC；执行端均不可用，未执行成功。

@@ -149,3 +149,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：全 Pic/ray 标记到真实 conductor-p² toric 周期（2026-11-30）
 
 固定允许 d 后，实际 projective torus 全稳子给 G₂→G₀ 的核 μ_(p+1)×C_p；G₀/G₁ 保原深 2/137 ray 标记，未把 ramified norm 角色误放无分歧 Pic 群。全每角 Θ₂(χ,1)=0 整成立，Θ₂(χ,ξ)/ϖ modϖ准确给原第一矩；仅在 p′-G₀ Fourier，得到原所有父点/参考/角系数的指定相关收缩。原 scalar finite-log 项保留；单个 χ 周期非零仍不是目标。 [完整证明](results/R1082-complete-ray-class-periods-of-the-two-edge-reader.md)。
+
+
+### R1084：保持原非零 p-Artin 指数的真正 strict Selmer 单步提升（2026-11-30）
+
+全杯积余链以 S单位规范后 b′_w=b−t_w cup z 在两 p位皆为Kummer unit。实际SS惯性−I把所有自然V坐标与中心μp分开，故原p-ideal norm-one radical的非零valuation不能落入治理字段；再用G_M中翻转K的元素证明与全真实modular数据的联合独立。可保原双侧 q、深Hecke、389指数0而任取非零p-Artin。MS局部真lift d(t_w,0)的完整项为χ cup b′_w，未分歧/单位配对0，故新类仍严格于p。只证明本固定K及明示标签的实际单步。 [完整证明](results/R1084-strict-selmer-lift-with-nonzero-physical-artin-index.md)。

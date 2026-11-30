@@ -1,0 +1,47 @@
+# 交接
+
+会话：Astra-rank2-Sha-0b097461-20261127。**主目标未完成，持续研究，不等回复。**
+
+## 目标、规矩与同步
+
+固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异、读点记H。根8仅执行端真故障时许可API小文本备份，API不计pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
+数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户；根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
+
+[此前9787B完整H逐字归档](HANDOFF-before-marked-ray-recursion-20261130.md)，其中保留two-edge/one-sided/rankin-original/high-toric/complete-horizontal/miller及所有更早逐字链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
+
+最近成功实际pull --rebase：
+- 公开2026-11-30 07:01:12 UTC，main d637b87fd661081dc78e33ff925a9f869e068eae。
+- 私库2026-11-30 07:01:12 UTC，main e005a848210358d5e5275a67e97e729ef05cf341。
+四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
+06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
+
+API读取（非pull）：公开 f1f539b981e11e1a4be77f983b72ca398f67b639；私库 550194209dfe1f6aea1c8147815c3f7f6317a2f9；2026-11-30 12:10:18 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 12:10:12 UTC，均因执行端No usable execution environment失败；不计成功pull。
+
+## E137：原完整首项与同一物理位
+
+固定E:y²=x³−137²x、rank≥2；原p≡11 mod56。[原CW](results/R1082-original-cw-heegner-index-square.md)同物理位v(Cnorm)=2vλt≥2，bad⇒vλt≥2。原首槽overline(t/p)κ(y₀)；**仍须∞p原vλt=1，正Sel未知余秩未丢。** genus/全J_m维8/一次p交、Miller全支撑/conductor4/H₄、同Artin母/同g′全CM包均已付，条件全在前H链；禁随ℓ函数冒固定数。
+
+已付整old/new eτ+e1、原C=(K−1)/p=ℒ₁(Na/(Na+Nb))、全split平均/端点、低高Kτ≡3−2KX与全周期比。指定高线θψ₁^(p+2)χ−p的2/137真测试与toric方向全保；E274仅rank0参考。[原Rankin读者](results/R1082-complete-rankin-reader-and-quadratic-correction.md)经J-real/真实Weyl给同物理位左原f投影valuation=2v(P_L^H/P_I^H)，右投影单位，∞/2/137/Γ全付。全[B,H]/p²非零不等于原f投影val2，Eis均值未删。Gaussian548/274真格、B/p=eG_L^p含constant、B₂整和端点/内角完整展开已付，原非零仍欠。
+
+[全d carry](results/R1082-uniform-complete-periods-and-ternary-carry.md)对原ray全部平方自由d无h_L限制，unaveraged B(d)真β/质量相消，bad⇒p²|B(d)。Legendre lift付(Z_b−Q^h)/p=P_b、唯一elementary divisor p；H̄=St⊕(1→E→W)，原高块rank2。任何有限p-Schwartz的旧theta因L(E137)=0，故whole高格Θ⊂p。真T_p格Tr=0、Ts=r、TR/p=s+c r、detT≡−p modp²；O[T]为ramified quadratic DVR。全非原格T³=T modp，D=T²(1−T²)²/p保r杀补谱p²；原三壳norm p⁴d,p⁸d,p¹²d及(1,−2,1)、φ(p⁻²·)/φ(p⁻⁴·)/φ(p⁻⁶·)已付。
+[全标ray递推](results/R1082-integral-square-recursion-on-complete-marked-rays.md)真ℓ Hecke原始/非原始计数给三项含ℓ^n(−b/ℓ)、ℓ^(2n+1)及φ_(ℓ⁻¹),φ_ℓ。bad在每个已付ray由全部fundamental传至完整series；s_v(d)=s_v(a)/m保同有向embedding，有限取向分列，p整除指标由零锥scalar旧theta杀。未覆盖无合法原packet的其它ray。
+
+[两旗](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)在(d/p)=1时四/六壳各自全消，剩P¹(Z/p²)全Fermat和。固定norm-one ν_z独立原x/d且全tame协变；resultant与μ_a=[X^(p−2)Y]H_w共同补偿frame，真St提升θψ₁^pχ−p。[signed积分](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)α²=−p平均分布的深2质量−h₂/p、2→3全子球Σk及所有尾界已付。原首项=−全Pic∫log(q_x/q_x₀)dμ⁺，ν/137/tame/stab全留。
+[实际全角](results/R1082-actual-toric-augmentation-and-full-angle-moments.md)真torus r=ū/u、R=Λ(1−Nc)/N(1+cr)，每ζ全Σ_kh=−h_z。0角为完整finite-log；±1整槽0，余j=2,…,p−1为D_jΣζ^j k h。B_j真aug0、B_j(ξ)/(ξ−1) modϖ为第一矩。connected r=u⁻²下j与j+(p+1)/2别名，禁多删。[全ray class周期](results/R1082-complete-ray-class-periods-of-the-two-edge-reader.md)固定d后的真G₂→G₀核=μ_(p+1)×C_p，G₁保所有2/137 ray标签。每j≠0真Θ₂(χ,1)=0，Θ₂(χ,ξ)/ϖ modϖ为原第一矩；只在p′的G₀做Fourier，原权D_j(c_a)χ(s_a)^−1相关全留，单χ非零不顶替。
+最新方向：split d两本征首枝必须排除；原±1野角一般可有但指定x⊥reference时消。四/六壳首箭函数拟经原weight2 Iwahori旧块全消；两步κ₂用同away Hecke投影全qseries消边界，须连其它ratio/Teich一起受全good-square变换，不能在裸d删支。两代理独核后待冻文根审。裸nodal微分不glue，d(Hasse f)/单SS点非零不替代本完整读数。
+
+## E389：原完整源、群环迹与多导子
+
+全proper源/父起点/coherent/full frames保B_n/Pic/c及两389flag，bad⇒D_pD_qY可p除、Elkies给∞SS p。原单q深整Hecke section/rank1算子、degree2全Pic筛、短J=2p−3/H≤3p+2、Ω(SS)与每m≥2 C^m(H_I f*)≠0都已付。完整水平Cartan在真整Hecke序上消全部横项，fixedsum等bad原关系。原heart β:M/k1嵌入、βI在U，任意G投old P(1)杀它；simple b′保全fixedsum。
+[全群环迹](results/R1084-complete-group-ring-trace-and-actual-heart-hull.md)W为Fp[H]-free/G-projective，某P(U)包含β但无指定算术投影。A_B每群环系数=实际fixedsum，bad迫每T′χ全R迹0；normalizer odd及真Cartan极端word已付。**非零作用仍不等于完整迹非零。** 小r Jordan/低极窗及原Borel逆/除p fullG逆的额外bad许可均不偷补。
+
+[单侧实际源](results/R1084-one-sided-actual-source-and-integral-hasse-correction.md)ρFrq=s diag(1,q) modp^B、aq=s(q+1)，全父点Kummer sing=(F−a)(F²−1)X′，F−a仍unit，不能删q严格条件。原fresh双侧t/v保全；G_q=cg−aq ξ/(p(p−1))含第二digit补项、whole R_q=c e_f modp。
+[old/new真交](results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)E[p^B]经α(i,−si)嵌入old∩new、Uq=s；dual new[n]→E[n]在全J点上恰读ψ_s旧两箭头。限制极化杀交，不许可插任意K_i；全N_G/p的−(aq/p)S_K项保留，几何unit未获算术额外p。
+
+[任意多原导子](results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)先固定全部正Selmer仿射字段，planned q的Fr=c使全tester严格0；自然V不损principal/adjoint/CM约束。完整signed tame/wild面、fresh≤2预算给每S实际D_p∏D_qY∈pE及两全Pic读数。[共同非零λ](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)全V^dimY在全部有限modular/solvable核仍满，planned局部行可全同λ；DD p-parity bad⇒usual corank≥4，kerλ≥3，可令全部q检测同一非零MW类。
+[任意长真Tate列](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)逐factor用固定∞的affine差分令v_i(∞)=0，精确消全部mixed乘法支；同n=∏q_i尺度、CRT非零频率和最小d_p给每m≥2原C^m(H_(⊗I)f*)≠0。仍只是原算子的非零列，未付全迹。[真被动一阶tester](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)在固定治理字段选Q-Frq=c/K-Fr=1，χ_q在p/389全0；MS真有限模配对逐处0付lift，得usual Sel(K′)中p-strict的cx=−x、(σ−1)x=−res y。实际fresh-local配对恰读Σs_j和Σj s_j，两者已杀则仍不隔离orbit。central继续更高真实tester及活跃p Artin标签；不以q≪p²假设顶替原深处方，不假V的Hasse注入。
+
+## 旧门与执行
+
+旧O7/E17、E63、原S、固定有限族/负二、原306/1156生产和所有未闭分支逐字在[open前卷](open-before-complete-horizontal-cartan-20261130.md)及全链，不认作已解。已封Taylor/HB/球迹/PF/三临界/Igusa wild全迹零/奇quartic rank≤1等不重做；Arb v22超时终门未付，不原样重跑。三代理仅ref-free blobs，根全审独立推。执行恢复即两库真pull、只读README差异并转CLI。**主目标未完成，继续不等回复。**
