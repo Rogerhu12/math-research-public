@@ -1,38 +1,43 @@
 {
-  "number": 3959,
-  "message": "ISP 3959: close the entire four plus one N1 leading zero original face",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-N1-head-zero-entire-3959-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-N1-head-zero-entire-3959-8542.md",
-  "archiveResults": "notes/2026-11-30-results-before-four-plus-one-N1-head-zero-entire-3959-8542.md",
-  "archiveLog": "notes/2026-11-30-log-before-four-plus-one-N1-head-zero-entire-3959-8542.md",
+  "number": 3960,
+  "message": "ISP 3960: register whole four plus one N1 nonzero fifteen original sources first invocation",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-Hline-nonzero-fifteen-first-3960-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-Hline-nonzero-fifteen-first-3960-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；[3959整个4+1 Hline0已闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md)：135普通列/真N1、EB、E2返1，Hline仅同图全局unit；一般15源静备。3958一般u0双首一4元32列已刊，α5新稿待核；e2两端实闭待结果，全16P rho/迹有限已刊。"
+      "- 外均值5余211/1⁴与rankH5六分拆；3959整个4+1 Hline0已闭并同图付Hline。[3960一般15源FIRST](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)已登记全静读、固定S5/清全部纯x费用，仅一次120s/1GiB待返。3958一般u0真4元32列已刊，α5新稿待核；e2两端实闭待结果，全16P rho/迹有限已刊。"
     ]
   ],
   "openLines": [
     [
       "2. rankH5",
-      "2. rankH5：single5、4+1 q0/p0已闭；[3959整个4+1 N1头零面普通排除](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md)由3956唯一实际0.314545198s返回全部15值/135余商列/目标1，最后原N1、EB、E2非零，实际清分母x度17且只五个已付因子。七原恢复/头零差/同尺度全部返原，Hline在同图全局unit；不外推7x−4、J3或z*。一般Hline非零全15来源固定S5的新FIRST正在静审；其它长度五分拆继续，不称整个4+1或ISP已闭。"
+      "2. rankH5：single5、4+1 q0/p0及3959整个Hline0已闭，同图Hline全局unit。3960[一般Hline非零全十五原值FIRST](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)完整源码742行/输入静读，真EB返回≤5次z源，全部actualDEN先成、固定0…14带标签QQ(x)[z]gcd、唯一S5目标。所有QQ(x)求解分母清回必要纯x覆盖，仅剥四旧x因子；7x−4及未知头仍不付。120s/1GiB/外135唯一调用待真实返回，未宣称整4+1；其它分拆和普通ISP继续。"
     ]
   ],
-  "indexEntry": "- **完整原排除／全单位4+1整个N1线性头零面** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md): 3956唯一FIRST实际完成15真原值、135条含qX/qW余商的普通列、九维目标1及全部actualNUM/DEN回代；非零最终原标签N1、EB、E2。Dclear纯x度17/14项仅五个已付因子，七源与z−z*误差及原尺度全返，故1∈(Ioriginal,Hline)。只在同一4+1图支付Hline，保全九维厚度；一般4+1/其余分拆/普通ISP仍开。实际0.314545198s/0/RSS39508，metadata与唯一源码齐全，无复跑。",
+  "indexEntry": "- **FIRST完整登记／一般全单位4+1真N1线性头非零图的全十五来源与固定五次支持** — [r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)：source1e78ceff/23598B、input60ab7b10/13830B，全静读0预执行。真七源及N1恢复后所有15物理值/实际分母先成，真EB五次源保N1普通差；完整固定源序gcd与字面(z·numHline)^5，未知QQ(x)费用全清必要x覆盖，仅四旧x因子可剥。120s/1GiB/外135，单次原生调用；结果只按实际返回，未关闭一般图。",
   "logLines": [
-    "3959正式稿3ae38b6a完整静读，依据3956唯一run46359253723/job141650435801/1；0.314545198s/exit0/RSS39508，写作0数学执行。",
-    "135实际原列均含qX/qW余商，九维rank9解用E2九基列；恢复qX→N1、qW→EB后最后原标签N1、EB、E2，全部十五actualNUM/DEN普通回代完成。",
-    "Dclear为纯x度17/14项SHA c1c0eec6c036a728328ea072a08edf613d06dc3c25d7738ab892a29ce3caf899；只五已付因子，七源/头零z差/原单位尺度全返，整个Hline0 ordinary1。",
-    "同图Hline成为全局unit；7x−4/J3/z*仅原闭面，不外推。一般Hline非零的新十五源与固定S5已交静审，所有未知纯x费用保留；普通ISP未完。"
+    "3960新FIRST源1e78ceff7b64bee5b18e2c98b4aec17b8ebdeb62/23598B/742行与input60ab7b102429c8401d5d0cb6d08b77f3e648f8c5/13830B，root全文静读；未import/AST/样本/pilot，执行前0数学调用。",
+    "源SHA256 d19e79f4903acff479509aec8867842822b35f826d9b5942a4121c9e061e7656；inputSHA256 1faa804e7f7179fbcb03a5a6a4c089c13f6d66afa84647b736b05805622ad01e。完整15真P/N/mean及actualDEN先成，真正EB给≤5次z，不用手写代理替原值。",
+    "真N1差w−w*=N1/Hline；Fz完整差幂身份已手核。所有15固定顺序QQ(x)[z]gcd，唯一S5；清全实际x分母后仅四旧x因子可剥，保7x−4与所有未知x零纤维。",
+    "按120s/1GiB/外135注册唯一 ISP-8542-20261130-four-plus-one-N1-head-nonzero-all-fifteen-3960-first。3959已独立闭整个Hline0，但本执行只报告Hline非零图；未返尾按真实资源/实现类别登记，不复跑旧目标。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md",
-      "blob": "3ae38b6a33dc60ff2e9f5a1b1653bb81e9aa0ccc",
-      "sha256": "cd24b7a77146b828bef6d6ba1ef0557d70d5be201583e4b7ece19b9f2389eddc"
+      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542.py",
+      "blob": "1e78ceff7b64bee5b18e2c98b4aec17b8ebdeb62",
+      "sha256": "d19e79f4903acff479509aec8867842822b35f826d9b5942a4121c9e061e7656"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-four-plus-one-N1-head-zero-whole-nine-first-actual-8542-metadata.json",
-      "blob": "2400b30e79ed29a7ac0dc005906813bc843391c0"
+      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md",
+      "blob": "60ab7b102429c8401d5d0cb6d08b77f3e648f8c5",
+      "sha256": "1faa804e7f7179fbcb03a5a6a4c089c13f6d66afa84647b736b05805622ad01e"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542",
+    "invocation": "ISP-8542-20261130-four-plus-one-N1-head-nonzero-all-fifteen-3960-first",
+    "sourceSha256": "d19e79f4903acff479509aec8867842822b35f826d9b5942a4121c9e061e7656",
+    "inputSha256": "1faa804e7f7179fbcb03a5a6a4c089c13f6d66afa84647b736b05805622ad01e"
+  }
 }
