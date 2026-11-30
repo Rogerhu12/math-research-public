@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 96a2260ca982ff79efee08dca79352a32e5a6c63；私库 6506c89fa7a35c233d81a7baef446d940dac8150；2026-11-30 15:30:01 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 15:30:00 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 4aa80f2f85f30feec6aaf9a43200024e1eb0ace1；私库 02e11a8fb0bbc05d1700e864b8da8886f85106da；2026-11-30 15:36:45 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 15:36:44 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原完整周期与真实D4源
@@ -23,6 +23,7 @@ API读取（非pull）：公开 96a2260ca982ff79efee08dca79352a32e5a6c63；私�
 E:y²=x³−137²x、rank≥2，原p11mod56。原CW同物理位v(Cnorm)=2vλt；bad⇒vλt≥2，仍欠∞p原vλt1。原全ray/全Pic/2/7/137/Gauss/原Miller/Artin整费用及正Sel未知余秩在逐字链。完整middle θ-cycle已杀、far仍Ha^(p+2)；Gaussian真全读数含qpTr(Yi)、倒trace、高角和真实11端点，Frob(k,j)=(7k,p−1−j)，仅k0列已消。
 
 [真D4双诱导](results/R1082-genuine-quartic-class-character-and-two-inductions-through627.md)：L=Q√−627p，p≡627 mod2^a7^c137^e、p1mod3、(p/11)=(p/19)=−、原固定χd(p)+有真CRT。θ=θ33θ−4在Cl[2]为1，φ²=θ、φ⁴1；ρ=Ind_Lφ=Ind_K1φ′，K1=Q√−33，φ′导子19与p各一支，p处真ordinary distinguished。ρ²=1+χL+χ−132+χ19p整四槽，三非原twist由Monsky满秩/BT2逆逐p解析rank0。两tensor轴已付；L-wild轴是超尖不ordinary，跨轴真实类未付。此子列不与四genus的p1mod11·19相交。
+[第二诱导域完整unit周期](results/R1082-complete-unit-genus-period-on-the-second-inducing-field.md)K1固定，η=χ19p Norm、真conductor19p；p的off-apartment球测试 raw=(1+1/p)/(p−1)、normalizedβ=p/(p−1)²。137 nonsplit用一次固定真translate保全136 Gauss，所有proper类/细标保留。h(f0p)=(p−1)h(f0)，同p0全式S(p)²/S(p0)²=(p/p0)两rankzero L乘积比；真Ω乘积p0/p抵消，BrF全Sha清零给原S(p) unit。未换成新向量或控制原trivial角。
 
 [CM三个角全消](results/R1082-moving-cm-sha-vanishing-and-integral-four-corner-node.md)：BrF全BSD允许移动坏p；最小Ω_cp=Ω1/√cp、Mellin L≪√p logp给#Sha≪p logp<p²，交替配对⇒whole Sha[p∞]0。F0=L K1全usual Sel各p层仅原E槽；627p·L(E,ad⁰ρ,1)/Ω137³为p-unit。仅已识别usual节点的complexes可消，不能预设其它变形local conditions。
 
