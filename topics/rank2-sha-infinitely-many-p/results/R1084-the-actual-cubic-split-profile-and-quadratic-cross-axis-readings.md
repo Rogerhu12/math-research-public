@@ -1,0 +1,34 @@
+# A cubic local profile prescribing four pairings of the actual quadratic coefficients
+
+**已证明（在原 bad 假设下）。** 同一完整双块域上的新导数类可以在增广前两阶为零，并在二阶给出跨到另一条原 Tate–Sha 方向的单位。用一个完全分裂研究辅助素数即可分别指定四个三次配对值。每个取值保留该素数上完整的三次奇异项。
+
+Use [the full split-transvection Heegner source](R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md), with the negative projection on the old identity coefficient $v$, positive total sign on the new source, and the two-block conventions of [the original integral orbit](R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md) and [the lossless first-pair proof](R1084-lossless-low-jets-of-every-original-mixed-usual-class.md). Let $k=\mathbf Z/p^m$, $n=p^m$ with $p>5$, $G=\langle s,t\rangle=C_n^2$, $x=s-1$, $y=t-1$, and $I=(x,y)$. Retain all high old auxiliary depths from the full source. Let $B_s,B_t$ denote the signed original pairings on the protected triple $kX_1+kX_2+kZ$, where $cX_i=X_i$, $cZ=-Z$. Their radicals are $kX_1$ and $kX_2$, respectively. The values $B_s(X_2,Z)$ and $B_t(X_1,Z)$ are units. All the protected classes vanish locally at every old marked prime with its constant torsion frame.
+
+Choose any four coefficients $a,b,c_1,d$ in $k$, and prescribe on the entire orbit plus $kZ$ the finite evaluations given by
+$$
+ \lambda(Z)=1,\qquad
+ \sum_{g\in G}\lambda(gv)[g]=P(x,y)=a x^3+b x^2y+c_1xy^2+d y^3.
+$$
+Each polynomial on the right has augmentation zero. This is exactly the relation required for a functional on the split-free orbit $k[G]v\simeq k[G]/kN_G$; the condition on $Z$ is independent. The full-source Kummer and Chebotarev construction with $r$ split completely in $L=K[R]$, and actual Frobenius $F=1+N$ a primitive transvection modulo the prescribed high power of $p$, gives an actual single global class $A\in H^1(K,E[n]\otimes k[G])$. Its entire singular arrays at the two places over $r$ are $e_1P$ and $-c(e_1)P^\#$; $\#$ inverts all group labels. The full local class is transverse with respect to the actual new ring-class extension. Lower terms through order two vanish. Substitution $[s]=1+x$, $[t]=1+y$ into total degree three has the stated free monomial coordinates over $k$ because $n\mid\binom{n}{j}$ for $1\le j\le3$. The Frobenius at $r$ is the identity on $G$. Thus changes by global coboundaries leave all singular coefficients there unchanged.
+
+The constant coefficient is a protected class. Its first-pair tests both vanish because the linear singular terms at $r$ vanish. It belongs to the intersection of the radicals, hence is zero in cohomology. Change the global representative by a coboundary to make its constant cochain zero. The resulting two linear coefficients are actual global cocycles. At the old marked places their Frobenius is zero by the full-regular tame relation of the lossless proof; the substitution there kills every monomial of total degree at most three supported in the corresponding norm row, since $p>5$. Changing the representative does not change those local Frobenius entries, as the old marked Frobenius acts trivially on both factors. At the two new split places the linear terms are unramified. At other good, study, and fixed bad places the same Kummer descent as for the full source applies. More explicitly the two-block coefficient action is split at the study and fixed bad places so every coefficient there is a finite Kummer class; at unmarked good places the inertia is zero. Thus both linear classes belong to the original protected triple. They have negative sign: with the constant killed, inversion is multiplication by $-1$ on $I/I^2$, and $A$ has positive total sign. The global representatives and corrections may be chosen in their total sign by averaging over $1,c$ (with the usual conjugation action on cochains).
+
+Pair their two pure quadratic lifts against arbitrary protected tests. There are no contributions from $r$ through order two, since $P\in I^3$. The original pure reciprocity places the $x$ coefficient in $kX_1$ and the $y$ coefficient in $kX_2$. Their negative signs force both to vanish. We can now kill both linear **cochains** by lifting their coboundaries to elements with polynomial coefficients $x$ and $y$, keeping the constant zero. The quadratic coefficients of the resulting representative are three genuine protected global classes $Q_{20},Q_{11},Q_{02}$. They have positive sign by inversion on $I^2/I^3$ and retain all old local conditions by the same argument. These classes are unambiguous: two such global normalizations differ by a zero-cochain whose constant is globally invariant, hence zero since $E[n](K)=0$; both its linear coefficients are then also globally invariant, hence zero. The difference in quadratic coefficients is an ordinary coboundary.
+
+Only the linear part of the Galois action can multiply a preceding nonzero coefficient to obtain degree three. In particular the four differential equations for the cubic lifts have right sides
+$$
+ -\chi_s\smile Q_{20},\quad
+ -\chi_t\smile Q_{20}-\chi_s\smile Q_{11},\quad
+ -\chi_t\smile Q_{11}-\chi_s\smile Q_{02},\quad
+ -\chi_t\smile Q_{02},
+$$
+in that order. For each lift $A_3$ form the actual global two-cocycle $A_3\smile Z-\sum_i\chi_i\smile b_i$, where $db_i=Q_i\smile Z$ with the original unramified-outside-old-set trivializations. The sums at the old marks give the original calibrated $B_i$, the finite-finite local invariants at study and fixed bad places vanish, and the only additional terms are at the two new places. At cubic degree $P^\#\equiv -P\pmod {I^4}$. Consequently the two singular coordinates there are $e_1$ and $c(e_1)$ times the same coefficient of $P$. For the negative class $Z$, the two finite coordinates are $e_2$ modulo $N E[n]$ and $-c(e_2)$ modulo its conjugate. Conjugation inverts the Weil product. The two terms add for every monomial with one and the same unit $u$, including the factor two and the common tame and cup normalization. Global reciprocity gives
+$$
+\begin{aligned}
+ B_s(Q_{20},Z)&=u a,\\
+ B_t(Q_{20},Z)+B_s(Q_{11},Z)&=u b,\\
+ B_t(Q_{11},Z)+B_s(Q_{02},Z)&=u c_1,\\
+ B_t(Q_{02},Z)&=u d .
+\end{aligned}
+$$
+One may absorb $u$ by a common scaling of the class. In particular $P=x^3$ gives a unit $X_2$ coordinate in the genuine pure $s$ quadratic term $Q_{20}$, whereas the original pure $s$ linear term of the old integrated source was on $X_1$. For $P=y^3$ the corresponding pure $t$ term has unit $X_1$ coordinate. No choice of a scalar multiple of a linear term enters the normalization. The four readings determine four combinations of the six scalar coordinates; the remaining two have not been assigned. In each example $xyP$ is nonzero in the original full $k[G]$ and gives the complete new singular cost there. The result supplies an independent quadratic coefficient at the stated finite level and does not on its own place the whole mixed class in the usual local conditions.

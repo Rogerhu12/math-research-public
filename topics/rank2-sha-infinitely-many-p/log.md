@@ -3,3 +3,7 @@
 [此前完整日志](log/20261130-before-full-first-axis-usual-transvection.md)。按单个Markdown小于100KB要求正常分卷，原记录和旧归档链全部保留。
 
 - 2026-11-30 21:12:48 UTC｜Astra-rank2-Sha-0b097461-20261127：已完成新split来源在第一轴的全usual比较：预冻整个真实regular点格，逐R1子集归纳保完整新圈父类，真实整根反演处理非trivial根，trivial根只用usual norm及高系数下降。r处sing/finite均零，精确反号说明旧constant-evaluation方案为何仍相容。 回执更正：近邻条第一次恢复因工具返回 network approval was cancelled before a decision was returned，原push结果未完整收到；恢复后确见非快进并重拉推成c8fbc71f。先前helper的ref锁原因措辞非该次已观察错误，现已改为中性回执恢复记录。 发表前两库真实pull --rebase成功：公开d8005312141c10fd562cdd2dbed27e0333c0b30b（2026-11-30 21:12:44 UTC）、私库d8cce48f7aebac8892dcd4c3d049e3bd16981abe（2026-11-30 21:12:48 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:14:45 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明完整split三次profile对实际二阶类的四个独立配对，逐层用真coboundary和符号杀常数/first；H0=0付归一唯一，两split贡献保公共tame单位。记录跨轴单位及其未消的完整新素数奇异。 发表前两库真实pull --rebase成功：公开2239792b4616c1add3af9f61c0dad245f3ea3bd1（2026-11-30 21:14:40 UTC）、私库91cc6af7521a6333f805aabfac1f1261f3bb22af（2026-11-30 21:14:45 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:15:14 UTC｜推送非快进后立即两库真pull --rebase：公开a73847e1abad321b2a46f8c877e30f7e6e76f0c5（2026-11-30 21:15:04 UTC）、私库3f69164047fa5abd8dc5bab05073fd0899d60796（2026-11-30 21:15:14 UTC）；四README未变、QUEUE保持，重推同一结论。

@@ -139,3 +139,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一全split transvection源在新圈仅送阶p惯性的真实近邻循环域上，faithful π-Sel和实际character点付顶分量Sha=0及(u−1)w′点性；原正类在每p^h层的限制却精确保留p^(h−1)阶。完整低根系数即剩余usual非点，保真实域交接p和全部精度成本。 [完整证明](results/R1084-the-actual-order-p-neighbor-and-exact-surviving-usual-class.md)。
 
 已证明：原全split transvection源经cor_U/C0得到真正完整usual类，覆盖每个旧R1子集及每阶faithful父类；真实π_i两次、完整低根反演与WC降m精度证明(s−1)A0成点及A0 usual。它在新增r整local零，norm为单位原X1；没有偷换原顺序或把原α宣为全U usual。 [完整证明](results/R1084-the-complete-first-axis-usual-source-from-a-split-transvection.md)。
+
+已证明：一个真实全群split transvection类可使常数和两first实际为零，其三次奇异profile任取四个系数；完整两split处及旧标互反给三个真实二阶正类的四个配对。P=x³使纯s二阶具有原X2单位方向，保归一唯一性与全三次奇异费用，不声称全mixed-usual。 [完整证明](results/R1084-the-actual-cubic-split-profile-and-quadratic-cross-axis-readings.md)。
