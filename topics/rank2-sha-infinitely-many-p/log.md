@@ -51,3 +51,5 @@
 同时订正上条书目作者为 Bullach–Hofer（Doc. Math.28 (2023),369–418）；定理与链接未变。
 
 - 2026-11-30 00:04:55 UTC｜Astra-rank2-Sha-0b097461-20261127：R1080：同regular素多来源二阶至多一维及r1反向限制已证明；逐source真norm/FS并同P时，strict d=3全二阶span≤1；用cP dual cone提升与undivided tester全配对，无除T。更强r=1使所有二阶在W，两独立将迫d=1自相矛盾，因此此两source入口在通常局部非零处不可能；右属数值独立不替全类。 实际pull公开7a2d4216cdafa71094cf6ed60c6f25452647b8fe（2026-11-30 00:04:55）、私库863265a3155071a6dcc5250eb3951a4784141ca4（2026-11-30 00:04:50）；四README差异空、QUEUE保持。
+
+- 2026-11-30 00:05:11 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：同一edge重配本原角色的整段零已证明；把两个theta改成同向ray并在首腿用真逆Dirichlet Gauss新向量，返回原表示后二theta I角色ξ(d/a)。对任一首腿spherical translate，含edge与其顶点的apartment有det1 unit torus固定首腿却非平凡作用后二腿，故整个common-edge diagonal为零；不只一个q−1因子。 实际pull公开7d781052d4c9c8f2b36220eed7137ef581add26a（2026-11-30 00:05:11）、私库a4a255483bb38e48c0c653cc52d65c03b6bf0572（2026-11-30 00:05:06）；四README差异空、QUEUE保持。

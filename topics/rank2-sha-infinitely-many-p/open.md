@@ -239,3 +239,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1080：同regular素多来源二阶至多一维及r1反向限制已证明**：逐source真norm/FS并同P时，strict d=3全二阶span≤1；用cP dual cone提升与undivided tester全配对，无除T。更强r=1使所有二阶在W，两独立将迫d=1自相矛盾，因此此两source入口在通常局部非零处不可能；右属数值独立不替全类。 [完整证明](results/R1080-multiple-second-sources.md)。
+
+
+**R1082：同一edge重配本原角色的整段零已证明**：把两个theta改成同向ray并在首腿用真逆Dirichlet Gauss新向量，返回原表示后二theta I角色ξ(d/a)。对任一首腿spherical translate，含edge与其顶点的apartment有det1 unit torus固定首腿却非平凡作用后二腿，故整个common-edge diagonal为零；不只一个q−1因子。 [完整证明](results/R1082-common-edge-primitive-zero.md)。
