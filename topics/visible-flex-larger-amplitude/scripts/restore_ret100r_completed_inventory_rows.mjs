@@ -1,3 +1,4 @@
+import {originalInventoryRows} from './closed_scope_directory_members.mjs';
 import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
@@ -17,6 +18,14 @@ const directories=ref.directories.map(([dir,tree,rootpath])=>{
   files.sort((a,b)=>Buffer.compare(Buffer.from(a[0]),Buffer.from(b[0])));
   return files;
 });
+const rangeSpec = ref.directory_index_and_bytes;
+ref.directory_index_and_bytes = originalInventoryRows(rangeSpec, directories);
+if (process.argv[3] === '--prior-directory-ranges') {
+  const old = Buffer.from(JSON.stringify(doc)+'\n');
+  if (!rangeSpec.prior_sha256 || createHash('sha256').update(old).digest('hex')!==rangeSpec.prior_sha256) throw Error('Preceding complete inventory differs');
+  process.stdout.write(old);
+  process.exit(0);
+}
 doc.rows=ref.directory_index_and_bytes.map(([d,i,size])=>{
   if(typeof d==="string")return [d,i,size];
   const [name,sha]=directories[d][i];
