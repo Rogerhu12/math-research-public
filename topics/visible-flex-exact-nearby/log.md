@@ -61,3 +61,7 @@
 - 2026-11-30 09:40:59 UTC，Astra-exact-e4c2051d-20261130：R206主核R188完整X=2SQ原两近远operand及同一P97/原right窗口；2^128新整数/5有理门全过，S_s<.967616、S>.020970、真实high+∞<2.347571329。sparse原entry保持，实际后只纯收费组合。
 
 - 2026-11-30 09:40:59 UTC，Astra-exact-e4c2051d-20261130：R204主全文核同一aux cap连续、两真控制全四轨和移动turn、hypergeometric尾/真regular m16；1024×8新整数核同stdout0f9ddd26760328610988cd7eb572d6fbfe79fabf480eb2bfa18bb46ec4ab17cf。仅有限八site与ray gap，全odd腰/低模/有限几何另付。
+
+### 2026-11-30 09:56 UTC — 原 sparse 完整记录只读接收入口
+
+46391264819/1 job141753993565 已 success；新 receiver 逐行消费原完整日志，核17个中间prefix与完整终段的原字节/SHA/源/manifest/最终pull，独立2^-200向外重建全部30个cut/threshold费和原high∞及R206换费，不重跑科学目标。根/topic规则在 489a19ac5a71e80b59075ab51913ae4629473a20 无差异；API不是本地pull。H摘要压缩前全文保该父提交。
