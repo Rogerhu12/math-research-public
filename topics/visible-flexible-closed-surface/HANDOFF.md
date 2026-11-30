@@ -52,7 +52,7 @@ R407 ZIP已交付；R408旧三网格/三原源在现宿主均未找到，不用�
 
 ## 5. 固定执行纪律
 
-最新规则核对：2026-11-30 21:05 UTC，公普通pull/rebase 8943c69da63a11d568de0a5976501b8d8c778617；私最近成功pull 8dc8c1f2278098cb11d93bfa79183931c64f6488。三README blob无差异。
+最新规则核对：2026-11-30 21:05 UTC，公普通pull/rebase 6c9ff4d73ea1cbd4e0fb2a9b9efdd257db3d21b8；私最近成功pull 8dc8c1f2278098cb11d93bfa79183931c64f6488。三README blob无差异。
 
 每次pull检查公根/本题/私根README，仅读新差异，至少每小时；变即执行并记读commit。已读blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。正常Git可用就用Git，非FF立刻pull --rebase再推，循环成功；API409则重读SHA合并。根§15禁数组/完整证书/mesh入Git、Release、Actions artifact/cache；仅源/有限控制/参数/run/SHA。H<10KB、md<100KB、topic<200MB；不加独审或审批门。
 
