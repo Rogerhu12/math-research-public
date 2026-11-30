@@ -133,8 +133,14 @@ def write_ply(path,vertices,faces):
         f.write(header.encode());f.write(np.asarray(vertices,dtype="<f8").tobytes());f.write(rows.tobytes())
     if Path(path).stat().st_size>=5_000_000:raise ValueError("Each time mesh must be smaller than 5 MB")
 
-def mesh(prefix,cap,alpha,ns,nr,na,nc,column,omega,marker):
-    u=2*np.pi*np.arange(na)/na;moving=u-alpha
+def mesh(prefix,cap,alpha,ns,nr,na,nc,column,omega,held_width,marker):
+    u=2*np.pi*np.arange(na)/na
+    if marker:
+        uc=np.pi/2+omega/2
+        # Resolve the fixed nonzero marker in the actual output mesh.
+        u=np.sort(np.unique(np.r_[u,uc+np.array([-.005,-.0025,0.,.0025,.005])]))
+        na=len(u)
+    moving=u-alpha
     upper=prefix.values(np.linspace(0,prefix.end,ns+1),moving)
     disk=cap.values(np.linspace(0,DISK.radius,nr+1),moving)
     upper[...,2]+=column/2;disk[...,2]+=column/2
@@ -146,13 +152,23 @@ def mesh(prefix,cap,alpha,ns,nr,na,nc,column,omega,marker):
     rings=np.concatenate((lower_disk[1:],lower_prefix[-2::-1],cylinder,upper[1:],disk[-2:0:-1]),axis=0)
     vertices=np.concatenate((lower_disk[0,:1],rings.reshape(-1,3),disk[0,:1]))
     vertices=transform(vertices,prefix.k*alpha,prefix.O)
+    held_ids=np.array([],dtype=np.int64)
     if marker:
-        ids=1+(nr+ns+np.arange(nc))[:,None]*na+np.arange(na)[None,:]
+        zz=np.linspace(-column/2,column/2,nc+1)
+        ids=1+(nr+ns-1+np.arange(nc+1))[:,None]*na+np.arange(na)[None,:]
         du=np.remainder(u-(np.pi/2+omega/2)+np.pi,2*np.pi)-np.pi
-        rr=(du[None,:]**2+zs[:,None]**2)/(.005**2);eta=1e-9*np.maximum(1-rr,0)**4
+        keep=abs(du)<=held_width/2
+        # On the exact circle, T_alpha Gamma(u-alpha)=Gamma(u).
+        # Evaluate this identity directly to keep held vertices bitwise fixed.
+        fixed=np.broadcast_to(prefix.curve.evaluate(u)["F"],(nc+1,na,3)).copy()
+        fixed[:,:,2]=zz[:,None]
+        rr=(du[None,:]**2+zz[:,None]**2)/(.005**2)
+        eta=1e-9*np.maximum(1-rr,0)**4
         phi=np.pi/2+prefix.k*(u-np.pi/2)
         normal=np.column_stack((np.cos(phi),np.sin(phi),np.zeros_like(phi)))
-        vertices[ids]+=eta[...,None]*normal[None,:,:]
+        fixed+=eta[...,None]*normal[None,:,:]
+        vertices[ids[:,keep]]=fixed[:,keep]
+        held_ids=ids[:,keep].ravel()
     count=len(rings);j=np.arange(na,dtype=np.uint32);jn=(j+1)%na
     blocks=[np.column_stack((np.zeros(na,dtype=np.uint32),1+jn,1+j))]
     for i in range(count-1):
@@ -160,7 +176,7 @@ def mesh(prefix,cap,alpha,ns,nr,na,nc,column,omega,marker):
         blocks.extend((np.column_stack((a,b,c)),np.column_stack((b,d,c))))
     blocks.append(np.column_stack((1+(count-1)*na+j,1+(count-1)*na+jn,
                                   np.full(na,len(vertices)-1,dtype=np.uint32))))
-    return vertices,np.concatenate(blocks).astype(np.uint32)
+    return vertices,np.concatenate(blocks).astype(np.uint32),held_ids
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -190,20 +206,24 @@ def main():
     center_errors=[float(np.linalg.norm(center[0][0]-gamma,axis=-1).max()),
                    float(np.linalg.norm(center[1][0]-np.array([0.,0.,1.]),axis=-1).max()),
                    float(np.linalg.norm(center[2][0],axis=-1).max())]
-    outputs=[]
+    outputs=[];held_reference=None;held_error=0.
     for i,t in enumerate(times):
-        vertices,faces=mesh(prefix,cap,t*a.omega,a.prefix_rings,a.cap_rings,a.angles,a.column_rings,
-                            a.column,a.omega,not a.static)
+        vertices,faces,held=mesh(prefix,cap,t*a.omega,a.prefix_rings,a.cap_rings,a.angles,a.column_rings,
+                                 a.column,a.omega,a.held_width,not a.static)
+        if len(held):
+            if held_reference is None:held_reference=vertices[held].copy()
+            held_error=max(held_error,float(np.linalg.norm(vertices[held]-held_reference,axis=1).max()))
         path=a.out/("closed-static.ply" if a.static else f"held-family-{i:03d}.ply")
         write_ply(path,vertices,faces)
         outputs.append(dict(time=t,alpha=t*a.omega,file=path.name,bytes=path.stat().st_size,
-                            sha256=digest(path),vertices=len(vertices),triangles=len(faces),
+                            sha256=digest(path),vertices=len(vertices),triangles=len(faces),held_vertices=len(held),
                             maximum_radius_sample=float(np.linalg.norm(vertices,axis=1).max())))
     result=dict(scope="Actual unmarked static closed map" if a.static else "R138 protected phase and fixed marker family",
         tensor_sha256=digest(a.tensor),cap_state_sha256=digest(a.capstate),basis_sha256=digest(a.basis),
         mathematical_definition="R147 shared jets and exact phase integral; rational Cartesian cap; reflected half; R111 fixed cylinder; R138 phase and fixed material normal graph",
         exact_cap_twojet=cap.definition,exact_circular_arc=prefix.arc,marker_applied=not a.static,
-        independent_continuous_certificates_required=True,passes_topic_completion=False,
+        continuous_bounds_in_separate_certificates=True,completion_claim="none: evaluation and mesh output only",
+        maximum_sample_held_displacement=held_error,
         same_fixed_parameters_for_all_times=True,omega=a.omega,held_material_width=a.held_width,column_length=a.column,
         marker_height=0. if a.static else 1e-9,marker_material_radius=.005,
         evaluation_seam_twojet_errors=mismatch,evaluation_center_twojet_errors=center_errors,
