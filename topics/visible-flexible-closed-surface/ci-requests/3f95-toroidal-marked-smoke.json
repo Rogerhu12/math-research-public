@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 15:49:05 UTC",
-  "source": "cca8cf3a093358aa9633b8385aa8a6b3ba9dd987",
+  "requested": "2026-11-30 15:53:29 UTC",
+  "source": "9366cece42cd4daa684cefc4dbd95cb9b930156f",
   "purpose": "Check physical longitudinal Jacobians and solve both remaining Gram components with the original fixed transverse form exact",
-  "reason": "Release the central turn and the unphysical y=0 odd seam, require the actual two moment roots and new grip placement, and independently recheck the entire true geometry grids"
+  "reason": "The three genuine nonzero Jacobians and signed grip passed. Bind the grid-level frozen target to the new material subdivision, then run its physical continuation and separately read true 243d signed controls"
 }
