@@ -7,15 +7,15 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算。每完整结论单独提交立即推；根独占refs/H/open/log/index，非FF立即真pull --rebase后重推，禁force。两库发表前且至少每小时真pull，四README有变只读差异立刻遵守、读点记H。根8只在执行端真故障许可API小文本备份，非pull；恢复即原生。根12不增批准门；根16新代理astra/ultra/fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行仅公开Actions≤4CPU/16GB/6h，launch前全账户≤20未完jobs；不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9859B完整H逐字归档](HANDOFF-before-integral-p3-order-20261130.md)，保留9893/9813/9694/9778B等全部逐字链、旧门/完整假设/源文件。[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
+[此前9374B完整H逐字归档](HANDOFF-before-dihedral-node-20261130.md)，保留9893/9813/9694/9778B等全部逐字链、旧门/完整假设/源文件。[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 12:59:55 UTC，main b4edd87c226bab95205f52050fa73d9b0803178a。
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 19dc58dcfc70eee1133239f89a647e4df0566d96；私库 4d306dcb465b01fbd1c4fd0d25478121e136524d；2026-11-30 15:09:18 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 15:09:16 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 69f26cdaa32c3995e98836fd7546a73d05429206；私库 ae15e19b6be7c43308f5982d890918112d7614be；2026-11-30 15:13:39 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 15:13:38 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原完整中间与新完整非零源
@@ -26,17 +26,15 @@ API读取（非pull）：公开 19dc58dcfc70eee1133239f89a647e4df0566d96；私�
 
 [627原h完整种数单位](results/R1082-norm627-complete-original-genus-period-is-a-p-unit.md)新CRT p≡627 mod2^a7^c137^e、χ_d(p)+及p1mod3，使627p原三地平方且(p/137)=−；不能搬旧11-at137+。L=Q√−627p，θ33原全Pic P33经两三素Monsky满秩/BT2-converse和完整实际2/137/ram球测试非零；固定有理未除Gauss归一整数O(√p logp)<p，故大p原位unit。3/11双稳定线符号还需χ33(x)，未成为原bad读数。
 
-[四全genus/真wild单位](results/R1082-four-complete-genus-packets-and-actual-wild-group-ring-units.md)在其更窄p1mod11·19子列，θ33/θ57及各乘θ−4全Pic同位unit，p×3真ram边四符号给完整Hadamard det±16∏Pθ及Gram4(p+1)‖h‖²均unit。conductor-p类核U=Fp、h_L<p给Hall截面；全p二端孩子trace=−h源，Mθ∈Zp[U]增广unit，全部wild特化unit。原无此genus的Witt必要式未变。[原companion真wild周期](results/R1082-exact-companion-wild-period-on-the-ramified627-packet.md)原g_D≡h(mid) mod整数p，真实p²-new的全p孩子trace严格0；故每θ的全系数Gθ=Aθ+p bθ，Σbθ=−Aθ unit。全部非平凡ν的原proper period/p≡−Aθ modζp−1，精确v_p=1，h对应unit。raw I_h=(p+1)/(2p²)、I_g=1/(2(p−1))，连Ad及wild Rankin后normalized β比恰1；全球时期/Ad保留，θν非genus不拆两二次L。原bad仍未控制此有权整和。新D4子列与四genus窄子列不混，原d须真CRT。
+[四全genus/真wild单位](results/R1082-four-complete-genus-packets-and-actual-wild-group-ring-units.md)在其更窄p1mod11·19子列，θ33/θ57及各乘θ−4全Pic同位unit，p×3真ram边四符号给完整Hadamard det±16∏Pθ及Gram4(p+1)‖h‖²均unit。conductor-p类核U=Fp、h_L<p给Hall截面；全p二端孩子trace=−h源，Mθ∈Zp[U]增广unit，全部wild特化unit。原无此genus的Witt必要式未变。[原companion真wild周期](results/R1082-exact-companion-wild-period-on-the-ramified627-packet.md)原g_D≡h(mid) mod整数p，真实p²-new的全p孩子trace严格0；故每θ的全系数Gθ=Aθ+p bθ，Σbθ=−Aθ unit。全部非平凡ν的原proper period/p≡−Aθ modζp−1，精确v_p=1，h对应unit。raw I_h=(p+1)/(2p²)、I_g=1/(2(p−1))，连Ad及wild Rankin后normalized β比恰1；全球时期/Ad保留，θν非genus不拆两二次L。原bad仍未控制此有权整和。[真D4双诱导节点](results/R1082-genuine-quartic-class-character-and-two-inductions-through627.md)另取(p/11)=(p/19)=−的CRT、原固定d利用外素因子保持χ_d(p)+，与四genus p1mod11·19不混。θ33θ−4在全Cl[2]为1，真φ⁴=1、φ²=θ，ρ=Ind_Lφ也从固定K₁=Q√−33的二次χ′诱导，condχ′一支19·一支p，p处真ordinary distinguished。ρ²=1+χ_L+χ−132+χ19p整四槽；五素Monsky十元手消与BT2-converse使三非原twist逐p解析秩0。两真实tensor轴恒等式已付，L-wild轴局部超尖不ordinary，全球leading类/local桥仍欠。
 
 ## E137：负二真实远端与完整p³整代数
 
 同实际L=Q√−2 scalar U_L（E274/真2-torus/全137 Gauss），old3项全Pic0、g_D坐标至多损p；bad仅迫合规far首格相同。双CartanR=pI+J−BᵗB及真返回边给一次p损sharp，但未付未收缩coarse frame。
 
-[完整尖点反射](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)原l_e l_Xe≡b det² modp²，bad下指定d8全good-square包标准F0、far=B=D_forward；全部lift/horizontal/nilpotent已付，带h_e的D未消。[实际p³-new测试](results/R1082-genuine-horizontal-p3-new-test-for-the-opposite-cusp.md)水平修正h_a rk模两端p² old，Teich与反向平均Z精确双trace0/Atkin+；全P后symbol(h+h_a)/2非零，bad下B=T_L,3(PZ)，函数非零不代周期非零。
+[完整尖点反射](results/R1082-fixed-minus-two-complete-cusp-reflection-and-standard-reader.md)给bad下B=D_forward；全lift/horizontal/nilpotent已付，h加权D未消。[真p³-new](results/R1082-genuine-horizontal-p3-new-test-for-the-opposite-cusp.md)双端修正h_a rk经Teich/反向平均Z精确双trace0、Atkin+，bad下B=T_L,3(PZ)。函数非零不代周期非零。
 
-[p³全谱](results/R1082-full-horizontal-p3-spectrum-and-two-physical-galois-orbits.md)真old整饱和、各号p−1维；每t≠0的K_t给本原真Hecke线，σ_u:t→u²t恰两物理轨±1各(p−1)/2，全球其它p位保留。双Gauss给原周期的成本2/(p−1)。[单轨首位/固定参照](results/R1082-single-wild-orbit-first-digit-and-fixed-complete-unit-reference.md)每P+,t(L)/λ₀≡−t T_L,3(PZ)，λ₀=ζ+ζ⁻¹−2；固定L₀=Q√−274真15i+7j最大嵌入、Tunnell24/8与2/2、固定tame C给完整P+,t(L₀;C) unit，变量局部pairing不删。
-
-[完整整双支代数](results/R1082-integral-two-branch-algebra-and-primitive-complete-period-dual.md)实际N=Σ_{u≠0}shift(u,u⁻¹)−(p−1)自伴，整old商modp为单Jordan链p−1；真new格是其整dual，故自由秩1于R=O[X]/(F_sF_n)。两Eisenstein支各O′，以O′/p按X参数粘，conductor恰pO′²。固定全L₀周期在socle unit，给整个R-dual generator；原全L周期比为单一H_L∈R，h₀0modp，h₁=T_L,3(PZ)/u₀modp。仍未证h₁非零或bad迫其零，不能由p² faces差商跨到真rk新槽。
+[全p³谱及两物理轨](results/R1082-full-horizontal-p3-spectrum-and-two-physical-galois-orbits.md)：每t≠0真K_t，σ_u:t→u²t，两轨±1各(p−1)/2。[单轨首位/固定L₀](results/R1082-single-wild-orbit-first-digit-and-fixed-complete-unit-reference.md)：P_t(L)/λ₀≡−tT_L,3(PZ)，L₀=Q√−274完整参照unit已付真嵌入/2/137/Tunnell24/8与2/2。[双支整R及全周期dual](results/R1082-integral-two-branch-algebra-and-primitive-complete-period-dual.md)：N真实自伴、new格自由秩1于R=O[X]/(F_sF_n)，两Eisenstein支沿O′/p粘，conductor=pO′²；固定L₀周期生成全dual。原比H_L∈R，h₀=0、h₁=T_L,3(PZ)/u₀modp；h₁非零和bad必杀皆未付。9e93275尝试真正J0(32p³)与固定E1/K′ Heegner本原，根待核proper精确/换底/全局多重度及polarization，未当原Selmer上界。
 
 ## E389：真实全纤维、整范数与剩余严格一层
 

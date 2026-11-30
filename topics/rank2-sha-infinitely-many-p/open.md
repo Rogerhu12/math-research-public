@@ -301,3 +301,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：标记素数同时分离所有全导子循环点包的整个饱和（2026-11-30）
 
 预选实际标记 qP，令全正号基域 MW 在其处至 A0 深度为零而 X1 保持本原正读数。对同一全坐标 U 内每一个 fully supported 循环层，真实范数点满足 p^j red(v_C)=red(P)；有限椭圆群两个 Smith 指数均至少 A0。以实际完整子群迹清除有理循环投影，整个点包和的饱和最多消耗 p^(tD)，故 A0≥(t+1)D+m 同时控制全部方向及其饱和。局部 X1 随全分歧限制仍非零，因而冻结该饱和所有任意深除法数据后，X 的自然平移仍完全自由。旧 R 上、对 qP 平凡的非平凡字符尚未包含在这个结论中。 [完整证明](results/R1084-marked-prime-separates-all-saturated-full-conductor-point-packets.md)。
+
+### R1082：原 627 包上的真实四次类角色及两条不同诱导轴（2026-11-30）
+
+另取与四行 Hadamard 子列不同的固定 CRT 子列，保持原参考 d，并令 (p/11)=(p/19)=−。完整 genus θ33θ−4 消掉 Cl(L)[2]，因此具有真实 order-four 平方根 φ；ρ=Ind_L φ 是整 D4 表示，也从固定 Q√−33 的二次角色诱导，其导子只含 19 与 p 各一支。p 处确有 ordinary distinguished 线。ρ⊗ρ 整分成原 E137 与三个二次扭曲；三个伴随块由三素/五素 Monsky 满秩及真正 2-converse 逐 p 证明解析秩零。两条诱导轴的 tensor 分解是实际格恒等式，但 L 的非平凡 wild 特化是超尖，不能当 ordinary 家族；跨轴 leading 类与局部条件仍须另证。 [完整证明](results/R1082-genuine-quartic-class-character-and-two-inductions-through627.md)。
