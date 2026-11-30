@@ -1,4 +1,4 @@
-name: Read compact M3 original prefix and nonlinear shooting returns
+name: Read the original joint regular-disk M3 seam and full polar return
 on:
   push:
     paths:
@@ -24,46 +24,34 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 79a7ff04ae92757da510032e0ad48881c385a5db
           git rev-parse HEAD
-      - uses: actions/download-artifact@v4
+      - name: Retrieve the two full predecessor archives directly by immutable ID
+        uses: actions/github-script@v8
         with:
-          github-token: ${{ github.token }}
-          run-id: '46405095709'
-          pattern: held10-reach10-m3-dn-return-*-46405095709-1
-          path: ${{ runner.temp }}/actual-returns
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: '46403442768'
-          artifact-ids: '15373516402'
-          path: ${{ runner.temp }}/prefix
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: '46406506634'
-          artifact-ids: '15372386100,15372926864'
-          path: ${{ runner.temp }}/bounded-cut
-      - name: Read actual full artifacts
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+            for(const [id,run,folder] of [[15373699727,46410833304,'actual-joint'],[15375295329,46410833304,'actual-disk'],[15372718174,46406506634,'cold-cut']]){
+              const key={...context.repo,artifact_id:id};
+              const {data:meta}=await github.rest.actions.getArtifact(key);
+              if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
+              const {data}=await github.rest.actions.downloadArtifact({...key,archive_format:'zip'});
+              const bytes=Buffer.from(data),sha=crypto.createHash('sha256').update(bytes).digest('hex');
+              if(meta.digest!=='sha256:'+sha)throw Error('Different original ZIP');
+              const up=path.join(process.env.RUNNER_TEMP,folder),zip=up+'.zip';
+              fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
+              console.log(id,run,sha);
+            }
+      - name: Read final physical spline, matched full disk, and earlier cold-cut return
         shell: python
         run: |
           import gzip, json, os
           from pathlib import Path
           tmp=Path(os.environ['RUNNER_TEMP'])
-          for path in sorted((tmp/'actual-returns').rglob('packet.json.gz')):
-              rec=json.loads(gzip.decompress(path.read_bytes()))
-              ans=rec['response'];s=rec['source'];summary=json.loads((path.parent/'return.json').read_bytes())
-              print('REAL-DN',summary['call'],summary['scale'],{k:v for k,v in ans.items() if k in ('failed','error','message','converged','residual','blocks','minA','minD','lastIteration')},'reply keys',list(ans),'SOURCE', {k:s[k] for k in ('G','archive_id','raw_sha256','metric','normalized_rms')},'maxH',max(map(abs,s['height'])),flush=True)
-          p=next((tmp/'prefix').rglob('run.json'));rec=json.loads(p.read_bytes());raw=rec['raw_return']
-          a=raw['core_summary']['coefficients']
-          print('REAL-PREFIX',raw['sha256'],raw['nodes'],raw['rms'],rec['prefix_audit']['metric_l1'],rec['prefix_audit'].get('physical_bc_max'),rec['frozen_profile']['delta'],sum(a[::2]),a,flush=True)
-          for p in (tmp/'bounded-cut').rglob('linear-growth.json'):
-              rec=json.loads(p.read_bytes()); print('ACTUAL-H',rec['request']['height'])
-              for row in rec['selected']:
-                  if row['n'] in (0,160,192,203,204,205,206,256,512,768,1024,1152):
-                      ans=[]
-                      for key in ('height','momentum'):
-                          vec=row[key]; j=max(range(24),key=lambda j:abs(vec[j]))
-                          ans.append((key,vec[0],3*(j+1),vec[j]))
-                      print('RADIAL-GRAPH-GROWTH',row['n'],ans)
-          for p in (tmp/'bounded-cut').rglob('packet.json.gz'):
-              rec=json.loads(gzip.decompress(p.read_bytes()))
-              print('TRUE-SHOOTING-ITERATE',rec['row'],len(rec['checkpoint']['states']),len(rec['checkpoint']['states'][0]))
+          p=next((tmp/'actual-joint').rglob('run.json'))
+          full=json.loads(p.read_bytes());z=json.loads((p.parent/'return.json').read_bytes());s=z['seam']
+          print('M3 JOINT',z['G'],z['frozen_profile']['delta'],z['finite_prefix_and_disk_BC_pass'],full['angular'],full['physical_sha256'],
+                full['prefix_audit']['metric_l1'],full['prefix_audit']['physical_bc_max'],full['prefix_audit']['samples_psi'],full['gates'])
+          print('M3 ACTUAL SEAM', {k:v for k,v in s.items() if k!='scope' and k!='tail_jets'})
+          print('M3 DISK',z['cap_audit'],'first four final physical heights',z['height'][:4])
+          f=next((tmp/'actual-disk').rglob('return.json'));print('M3 FIELD',json.loads(f.read_bytes()))
+          g=next((tmp/'cold-cut').rglob('packet.json.gz'));p=json.loads(gzip.decompress(g.read_bytes()))
+          print('M3 COLD CUT',{k:p['response'].get(k) for k in ('failed','lastIteration','converged','residual')},'source G',p['source']['G'])
