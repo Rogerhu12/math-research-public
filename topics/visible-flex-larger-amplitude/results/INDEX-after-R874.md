@@ -59,3 +59,5 @@
 - **[R1200](R1200-a-space-geodesic-obstruction-at-the-inward-waist-and-a-new-short-closed-field-with-a-nonrigid-complete-waist-and-two-moving-disks.md)**：R1200用真空间geodesic曲率弦不等式排R1198原指定quarter端姿的R=.92厚填充，非仅平面障碍。另同g新闭short场有真实非刚全腰圈和两弯曲完整帽、全混合收缩与小固定δ整1.09管/held>2.32/握>2.8/E3；帽间真实路线少>2.2使当前像任保marks重标eps>.36，整g未付。
 
 - **[R1197](R1197-a-whole-sphere-Cartesian-solve-on-the-independent-six-packet-metric-with-free-initial-position.md)**：独立六包fixed g与自由整个F0，闭握C²全场、完整稀疏Gram/位置范数谱恢复，明确全量原预算及未付连续条件。
+
+- [R1199 — Two exact moulding disks and a thick closed return](R1199-two-exact-moulding-disks-and-a-closed-return-of-constant-transverse-speed-with-a-common-thick-tube.md)。R1199给同一闭场的两整准确moulding盘、单位横向速度闭返回及全.265管，D0<2.63/held≥.58/闭握>.616/E3；上帽R1193 g准确、下帽另一固定g准确，整壁角向仍>1.64且mixed未付。原转向符号和真返回主曲率分清，几何齐不冒全g。
