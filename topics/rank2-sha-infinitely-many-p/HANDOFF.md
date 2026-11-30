@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 4a67d8b6d80d81ca3e27ae438ab341c3e27c6bf5；私库 17ba519d51a8f18b626b4c4f03051b9466cf2732；2026-11-30 16:51:38 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:51:32 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 73bf4ec74489632aa485f6be92b4a2736de8b599；私库 3dd2a4329c5fdf81b265c22fd87c2dccf8a13a00；2026-11-30 16:53:45 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:53:34 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：两个原物理源
@@ -27,7 +27,7 @@ API读取（非pull）：公开 4a67d8b6d80d81ca3e27ae438ab341c3e27c6bf5；私�
 [两固定Kato](results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)：B_i=E_(137·19),E_(137·627)固定负Betti框，原χ−p全sum/真twist exp*z_i=A_iω_(pn_i)。移动加性log=Zp、usual0整PT给同一z_i本原；Z=A2z1(1,1)+δA1z2′(1,−1)，一槽0另一2A1A2=常数·S(p)²单位。不是完整mixed源。
 [第一wild层](results/R1082-actual-wild-study-prime-axis-and-finite-kummer-control.md)：e=2p<p²−1，全部formal m log等距；different给Tr m_M=m_L及normal generator；所有坏位真norm满，原usual0经p群下降得D/M wholeSel0。不外推更高层。
 [圆单位整坐标](results/R1082-normalized-circular-class-for-the-actual-ramified-ring-tower.md)：全norm兼容a，有限k=(p+1)/2展开首位GχhL/k!单位；原KL整测度给同余。Cl_L[p]=0使a_r精确切原conductor p^r proper环类p层。
-[原Picard杯](results/R1082-one-kato-norm-lift-and-the-canonical-original-picard-cup.md)：a∪z1=0，原strict P的唯一负S-unit规范b(P)给< a∪z2,P_c>=½a_L(rec b(P))。**同一study值非零仍欠。** 辅助方向中心障碍、Miller/Norm公式、真正2-factorBF和Hilbert环类模型、原Qtheta四方向old投影在根审，不能把Qp比例当整源本原。
+[原Picard杯](results/R1082-one-kato-norm-lift-and-the-canonical-original-picard-cup.md)：a∪z1=0，原strict P的唯一负S-unit规范b(P)给< a∪z2,P_c>=½a_L(rec b(P))。**同一study值非零仍欠。** [辅助方向真实检测](results/R1082-horizontal-heisenberg-detection-for-the-actual-kato-pair.md)：冻结两原Kato/所有P_i线性坐标及S裂radicals后，中心交换子仍任意指定所有b_iℓ；原aℓ∪z2可检测strict群任意线性泛函，故跨全部这些L辅助轴的整普遍类不能有本原Z中心。固定study值未定。Miller/Norm、真正2-factorBF、Hilbert环类模型及原Qtheta四方向old投影在根审；Qp比例不等整源本原。
 
 **p³ proper。** 原L=√−2、参考√−274；双支R/O′、M=R²、两middle箭和proper p²极化、137完整D†D单位、参考K′√−959与Nek/GZ已付（细节前档）。原Heegner首位1才给原目标；[有限两位界](results/R1082-finite-two-digit-heegner-bound-at-the-wild-level-prime.md) bad⇒原B=0；[真p线](results/R1082-reference-fixes-the-actual-residual-kummer-line-at-p3.md)由实际RM全正极化/CT偶维/PT使新finite=旧finite。
 [Betti判据](results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)：136尖点完整w137的B_(p−4)非零⇔全部原P_t指数1；前两恒0、第四随第三零。仍保Iwahori/两p框。

@@ -409,3 +409,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1084：同一完整旧环类源的两个逐圈二阶点共用一个单位（2026-11-30）
 
 两个指定mixed中心规范为Bχ(P,Z)=a₁、Bχ(X,Z)=a₂。对完整原圈的真实点H_i=Σ_g binom(t_i,2)∏_{j≠i}t_j·gP_R，所有缺坐标项由完整Euler面消去；旧D₀的Kummer为零，故高一阶矩等于Σa_i H_i。每个全单位方向的已证原矩落在a₂P−a₁X线内；在同一H¹(L,E[p^b])用1,2,3整插值，得到h₁=−λresX_b、h₂=λresP_b、其余h_i=0，λ为同一单位。原H₁使X_b在L成为点Kummer；这既不证明H₁下降K，也不与另一P-radical域的非cap结论混用。 [完整证明](results/R1084-individual-full-circle-secondary-heegner-points.md)。
+
+### R1082：冻结原 Kato 分量与所有旧裂条件后，辅助中心仍能检测任意 strict 方向（2026-11-30）
+
+在H=KLQ(E[p])上，两不等价的CM残余模W=Vλ与V^s给满线性平移；真实规范杯余链的中心交换子给(μ_pλ)^s全部坐标，同时固定旧S的阿贝尔根式扩张。选原Q1 Frobenius后，ℓ=−1且λ(ℓ)=−1使中心固定，两个线性模无±1特征根，故实际局部b_iℓ可任意指定。原aℓ∪z2对compact strict P_i的PT值由该唯一ℓ读数给出；同分支aℓ∪z1=0。strict群含非零原MW向量，因此覆盖所有这些辅助L轴的整普遍类不能有非零模p参考Z中心。这一结论不假设原Sha大小，也不决定固定study圆单位方向的b(P)值。 [完整证明](results/R1082-horizontal-heisenberg-detection-for-the-actual-kato-pair.md)。
