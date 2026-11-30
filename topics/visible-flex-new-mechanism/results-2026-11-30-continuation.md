@@ -307,3 +307,7 @@
 ### R935：整个半转的两法球顺序
 
 [完整公式与全物理导](results/R935-both-ordered-normal-balls-throughout-the-entire-physical-half-turn.md)和角树源码消去有限空间样本的全部时间变量；注明真实材料标签平移、缝同一性未判及剩余连续空间证明义务。算子首次刊入，未重复科学。
+
+### R938：真实外域见证位置与完整连接带
+
+[四个实际候选及新域成本](notes/2026-11-30-r938-four-exterior-witness-locations-with-a-compatible-inner-center.md)和[正面积平面材料窗](results/R938-a-flat-material-sector-at-a-hard-ball-witness-location.md)已接到702末态的真实完整空间求解。保硬端、加密短径层并实测全壳；名义D与局部精确均不替代整族资格。

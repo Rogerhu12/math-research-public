@@ -1,0 +1,82 @@
+name: R938 true hard-ball witness patch and the whole rotating connector
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-pose-a-local-flat-sector-at-the-attained-hard-ball-location-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial-posed-sector:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-pose-a-local-flat-sector-at-the-attained-hard-ball-location-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py
+            /topics/visible-flex-new-mechanism/scripts/r938_marked_half_disk_mesh_and_the_interior_ball_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_mesh_spatial_steps_with_interior_and_exterior_ball_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r938_embedded_half_disk_overhang_and_51_physical_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resume_the_half_disk_with_actual_hull_faces_and_local_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_unit_tangent_bridges_through_a_middle_angular_lobe.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_both_middle_lobe_endpoint_moments_on_the_whole_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_normalized_middle_curve_and_two_independent_meridian_bending_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_macro_ball_and_registered_middle_curve_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_geodesic_acceleration_and_sparse_physical_meridian_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r938_step_all_local_cartesian_two_jets_and_ordered_shell_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r938_place_the_constant_slope_material_sector_on_a_hard_ball_location.py
+            /topics/visible-flex-new-mechanism/scripts/r938_repair_the_turning_sleeve_around_a_hard_ball_anchor.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read both completed physical parents and the actual programs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15377537168 > "$RUNNER_TEMP/r938-physical.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15377489901 > "$RUNNER_TEMP/r938-locations.json"
+          python - <<'PY'
+          import os,hashlib,json
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-pose-a-local-flat-sector-at-the-attained-hard-ball-location-20261130.json');s=json.loads(p.read_bytes())
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='b80a7340de247cd61348762ea3088ac1dbd87e651ed983f09ca65267177a7ce7'
+          for k,v in s['source_sha256'].items():assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+          for src,key in [('r938-physical','parent'),('r938-locations','hard')]:
+              a=json.loads((Path(os.environ['RUNNER_TEMP'])/(src+'.json')).read_bytes())
+              assert (a['id'],a['digest'],a['size_in_bytes'],a['workflow_run']['id'],a['workflow_run']['head_sha'])==tuple(s[key+'_'+x] for x in ['artifact','digest','bytes','run','head'])
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46417442255
+          name: r938-geodesic-and-702-spatial-columns-46417442255
+          path: actual-spatial
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46420725066
+          name: r938-continued-exterior-locations-46420725066
+          path: actual-locations
+      - name: Fit the physical transitions around a complete isometric material sector
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_repair_the_turning_sleeve_around_a_hard_ball_anchor.py' 'topics/visible-flex-new-mechanism/computations/request-r938-pose-a-local-flat-sector-at-the-attained-hard-ball-location-20261130.json' actual-spatial/state.json actual-locations/result.json fitted-patch
+      - name: Save qualified domains, posed sectors and measured whole shells
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-actual-witness-patch-and-whole-rotating-sleeve-${{ github.run_id }}
+          path: fitted-patch/
+          if-no-files-found: warn

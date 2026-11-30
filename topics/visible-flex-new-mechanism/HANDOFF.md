@@ -36,7 +36,7 @@ H9已真推757c6d0523e730e5918112cd02a180544c761853，run46422122999/job14185967
 
 [全相硬片域](results/R938-phase-uniform-macroscopic-empty-ball-locations-for-the-hard-pieces.md)真run46419160528已[内支全排](results/R938-a-macroscopic-witness-must-be-outside-the-opposing-body.md)，总整数核23149482090ns；旧外6333严格过+72069未访由run46420725066/job141854888700继续，150000新胞/91100排/1187过新材料与源法向条件/43828未访，30444843713ns。官档15377489901/822560B/SHA12901b3f…，新叶SHAa9f6c238…。[真上下高度](results/R938-a-one-point-zero-five-height-cap-from-nearly-minimizing-meridians.md)按三分量门→算子2e−6，得全相−2.35<z<1.05；[共同角和同源法向](results/R938-the-source-ball-center-and-the-two-common-material-angles.md)仅必要条件。全布局仍开。
 
-四个实际外W及法向将和末702共同接真正面积平面材料窗；周围10宽径+8短径窗/角至12的702空间列，独立29×40加旧径层，全部硬端两迹不动。候选的D不能冒真实全壳D，源实际相/两端各自弦长/所有硬点均实际测；内窗三Gram精确不等全壳。6件包c220d…尚未刊：已发现两个flatnonzero标量再索引错误，代理正在改同包和参数哈希；未让该错误消耗科学。后继继续用真正全时间极值的两序球。另[完整嵌入+精确径E+严格宏观](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)是不同物理输入，只自身D<4/δ>6/5，F/G和.1D未证；旧母长核未跑。
+四个实际外W及法向将和末702共同接真正面积平面材料窗；周围10宽径+8短径窗/角至12的702空间列，独立29×40加旧径层，全部硬端两迹不动。候选的D不能冒真实全壳D，源实际相/两端各自弦长/所有硬点均实际测；内窗三Gram精确不等全壳。[四实际外W](notes/2026-11-30-r938-four-exterior-witness-locations-with-a-compatible-inner-center.md)与[正面积平窗](results/R938-a-flat-material-sector-at-a-hard-ball-witness-location.md)已刊。最终e22dc575六件已提交visible-r938-actual-empty-ball-anchor-on-the-rotating-sleeve.yml；两个标量再索引已在首跑前修正。八次计划不是接受数，待自然实返。后继继续用真正全时间极值的两序球。另[完整嵌入+精确径E+严格宏观](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)是不同物理输入，只自身D<4/δ>6/5，F/G和.1D未证；旧母长核未跑。
 
 ## 全域工具与继续动作
 
