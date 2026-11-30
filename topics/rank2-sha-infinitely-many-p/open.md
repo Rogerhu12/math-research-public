@@ -91,3 +91,5 @@ R1084（已证明）：原Q=UsUtZ/n与纯轴g=yv1的完整C0 t-bottom同单位X2
 R1082（已证明）：同一ell可同时inert K/Lp/L0且保两节点所有旧标在degree-p^b商split；p′Frobenius lift平方在F(μp^b)上的radical子域恒等，不必固定E[p]。下一圆分p层核central，而固定全部radicands的a≠1 cyclotomic元对旧Kummer核作用a，排其共同central商；故独立令ell=−1+p^b modp^(b+1)。17新radical的总ram独立亦保。 [完整证明](results/R1082-common-original-auxiliary-frobenius-and-exact-depth.md)。
 
 R1084（已证明）：同一Z=yz的真混合点逐步除至P_(p−2)，每步s-fixed底各自下降K。由实际X1供应Q1及全finite-tester定理，usual支中的X1系数必须0，故始终xP_k=nZ/y^(k+1)。末h=(n/y^(p−1))(0)=−binom(n,p)价m−1；若最后下降usual，则h z0是真U/C0 norm，δ(z0)阶降至p^(m−1)。任一步nonusual均保实际R0/R1奇异WC替代；连m1全norm也不单独反驳bad。 [完整证明](results/R1084-the-original-higher-mixed-division-and-singular-alternative.md)。
+
+R1082（已证明）：原D137完整genus AJ为tors且在e2形式群，故严格0；X0(32)属1使D137=divF，F(∞)=1。两完整除子都按χ−5p变，F(D1)∈Q×。逐盘全交叉比、两Gaussian轨和所有32标给剩余U^±32，U=(49+5√137)/(49−5√137)，除有限p非1；同Gaussian中点的32标端导子为(16,2)/(8,4)/(4,8)/(2,16)。其p′剩余非1尚不付原h1投影。 [完整证明](results/R1082-the-original-rational-miller-value-of-the-two-cm-packets.md)。

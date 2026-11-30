@@ -11,8 +11,8 @@
 [前9224B完整H逐字归档](HANDOFF-before-ramified-cm-and-norm-tests-20261130.md)，含9953/9754/9780B及全部原输入/旧门/读点链。[open](open.md)、[results](results.md)、[索引续四](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。open前85616B逐字保[旧卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。早期证明、索引、log不删；已封输入不重做。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 19:19:05 UTC，main b769e02a4689e260186e5383b1702a154a7ecd93。
-- 私库2026-11-30 19:19:16 UTC，main 9132e7b9f93eb452856a951a54ad151421a7812a。
+- 公开2026-11-30 19:21:36 UTC，main fb95dd4e6413a77fe0f71ae1766fb6c0b55af4cb。
+- 私库2026-11-30 19:21:40 UTC，main ab7cb37e773370f7d8f8d4e93f6419f9ac3decc3。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/dev/shm/rank2-work-20261130-1910/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
 执行状态：2026-11-30 19:08:40 UTC执行端恢复；旧临时文件不可用，现已重建两库部分克隆并补真实pull。停止API refs，所有发表恢复终端CLI。故障期备份已在main，未将API读取冒作pull。
@@ -32,7 +32,7 @@
 **proper原相对首差。** bad⇒B_(p−4)=0；[原三权](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)真d0=0,d1/d2各p²、u_r²=137^r d_r/c_r°，c_r°=(−1)^rCp。[共同K_*](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)保同φ的l1/137、D−3全包，H_*unit、−411恒定0，真全部路径mid=1+p r(r+1)bc/ad，(d2+3d1)/p²=24Cp(K*/H*)²。
 [全短权](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)1≤r≤p−2仍同K_*，reciprocal归一GQ modp²同构；Dickson²首格消。[两三边CM环](results/R1082-two-original-length-three-cm-cycles-at137.md)保−411六类、137全型/2/p取向/质量；Tunnell a411=4，两半同unit；K*≠0恰S+/S−≢1 modp²。T3/7仍同差。
 [原division/CM](results/R1082-the-original-division-packet-and-the-ramified-cm-second-error.md)：同h1转B_{p,∞}、l1/137，Φ入radical；Serre/GLS/Hasse-KS得H′bΦ^p=c f1逐SS标，故b每标unit。两真ram CM lifts给L、traceΦY/p≡−Tr(cL)；−685p完整genus点由GZ tors、全L=0。E=(traceΦY/p+Tr(c̃L))/p逐标整，原全有号和=g′137(−5p)/p²。此全和非零⇒u1价1，仍欠非零。
-[晶体三次jet](results/R1082-the-original-crystalline-cubic-cm-coefficient.md)：真w±=(pC±s)/barE，(p,w)^4厚化、反不变精度给原L modp²；原E modp为Tr(J_A barE+A0C+D1 C²/barE+2D2 CE/barE+D3 E²/barE)，只余顶点真实下一位J_A。D1逐标unit不等全和非零；Hecke切差全genus平均仍0。根已亲读Messing Ch.V(1.4),(1.6),(1.10)。[原两包全Gaussian对角](results/R1082-the-full-two-packet-gaussian-diagonal.md)：完整碰撞只有j=±49、Z=j±32i；奇split每处唯一、p两标、2有8段，全部真权给|I_p|=3136。尚欠实际h1投影。真Miller交叉比继续，raw或p′非1不当原h1投影。
+[晶体三次jet](results/R1082-the-original-crystalline-cubic-cm-coefficient.md)：真w±=(pC±s)/barE，(p,w)^4厚化、反不变精度给原L modp²；原E modp为Tr(J_A barE+A0C+D1 C²/barE+2D2 CE/barE+D3 E²/barE)，只余顶点真实下一位J_A。D1逐标unit不等全和非零；Hecke切差全genus平均仍0。根已亲读Messing Ch.V(1.4),(1.6),(1.10)。[原两包全Gaussian对角](results/R1082-the-full-two-packet-gaussian-diagonal.md)：完整碰撞只有j=±49、Z=j±32i；奇split每处唯一、p两标、2有8段，全部真权给|I_p|=3136。尚欠实际h1投影。[原有理Miller值](results/R1082-the-original-rational-miller-value-of-the-two-cm-packets.md)：全D137的AJ tors且形式故0，D137=divF；两除子同χ−5p，F(D1)∈Q×。完整32标交叉比给U^±32 modp，U=(49+5√137)/(49−5√137)，除有限p非1。此p′单位还不付原h1投影；继续其真实p-Kummer/带向比较。
 
 ## E389：原轨、真格与全部有限测试
 
