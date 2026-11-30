@@ -1,0 +1,24 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "requested_at_utc": "2026-11-30 02:34:22 UTC",
+  "purpose": "Continue the exact actual 9085 whole composite through six full seven-grid physical solves, compare against its own directed parent point, and pay the selected field's whole metric and remaining geometry.",
+  "workflow_commit": "84a5fbb7c1f5ec058d35bf98940eeac7acd05273",
+  "new_source": "0bbb386e1531a504fc3a3d0c4a7b2da61d02c514",
+  "historical_numeric_source": "41ece2da3582003af3ae0e95dc9f68c4fe2c63e8",
+  "original_parent_source": "66b39787205ac2f17f7c48d1939b286f95d42bf0",
+  "required_parent": {
+    "target": "37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
+    "field": "9085d7e73c3d4498965d35737fc2024789a40c23f217941d4a276a2a867598f5",
+    "coefficient": "cefb5e8ae0b7fbda67df131f05f658e6148228a3219f59cfc054ca8611caf56a"
+  },
+  "new_rounds": 6,
+  "maximum_inner_steps": 16,
+  "peak_sites": 112,
+  "complete_original_grids": 6,
+  "extra_staggered_grid": true,
+  "marked_energies": true,
+  "coupled_material_and_normal_position_directions": true,
+  "continuation_geometry_angular": 32768,
+  "continuation_geometry_levels": 3,
+  "claim": "A requested actual computation. No new field, improvement or completed geometry is asserted before its own output."
+}
