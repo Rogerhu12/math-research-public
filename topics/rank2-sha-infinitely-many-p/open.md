@@ -99,3 +99,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1084：单侧 Frobenius 的完整混合源与深 Hasse 补项（2026-11-30）
 
 同一 q 可满足 q=−(1+p)²、ρFrq≡s diag(1,q) modp^B 并保全部固定 Hecke/CM 标记。其完整有限到奇异 Kummer 比较为 F−a，仍为同构；原 q 严格条件及原双侧 fresh t/v 不可删。bad 仍给原 D_pD_q 全点 p可除和两完整 proper-Pic 读数。指定深 G_q=cg−(aq/(p(p−1)))ξ modp^a，ξ∈pS，第二 digit 的补项保留；整 S₂ 上 R_q=c e_f modp，指定 C^m(H_I f*) 非零列不受 aq/p 改变。 [完整证明](results/R1084-one-sided-actual-source-and-integral-hasse-correction.md)。
+
+
+### R1084：单侧 old/new 实际有限交及 dual new 的 Kummer 测试（2026-11-30）
+
+原 E[p^B] 经 α(i,−s i) 真嵌入 J_old∩J_new，U_q=s，只有弱 q-new 模 p^B 特征的结论。其 Cartier 对偶 A^dual[p^B]→E[p^B]在全部实际 J 点上读出的 Kummer 类恰是 ψ_s=φ(pr₁,*−s pr₂,*) 的原旧两箭头组合；用 A 的限制极化会杀交，不能据此插入任意 K_i 权。全群逆算子的精确除 p 式保留 −(aq/p)S_K 项，几何单位不构成算术额外一阶消失。 [完整证明](results/R1084-one-sided-old-new-torsion-and-dual-kummer-test.md)。
