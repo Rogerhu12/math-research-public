@@ -130,7 +130,7 @@ def main(args):
     seed=D.SEED.build();space=Fixed(args.n);grids=[D.Grid(seed,space,k) for k in range(3)]
     a,b,h=grids;parents=original_chain(getattr(args,"previous",None),a.n);P=H.Project(a.m);ts=np.linspace(0,np.pi,args.phases);fields=[];poses={}
     def emit(stage,**data):print(json.dumps(dict(stage=stage,**data)),flush=True)
-    emit('whole_nonruled_parent',reference='original 69d 48 material phases',spatial_shape=(64,160,200),
+    emit(getattr(args,'parent_name','whole_nonruled_parent'),reference='original 69d 48 material phases',spatial_shape=getattr(args,'parent_parameters',(64,160,200)),
          source_sha=hashlib.sha256(PARENT.read_bytes()).hexdigest(),height_controls=a.n)
     for t in ts:
         js,pose=read_fields(t,grids);j,jb,jh=js;c=np.zeros((a.n,3))
