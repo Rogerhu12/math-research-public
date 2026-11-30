@@ -1,4 +1,4 @@
-"""Preserve actual finite original mast outputs and their official GitHub job dispositions."""
+"""Record the original completed administrative original logs and current reference census and actual current main pull."""
 import hashlib,json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,80 +7,19 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-RUN_NUMBER, RUN = 134, 46332716721
-def unpack(d,k):
-    if isinstance(d.get(k),list) and d[k]:return d[k]
-    table=(d.get("typed_complete_row_tables") or {}).get(k)
-    if not table:return []
-    out=[]
-    for idx in range(len(table["row_labels"])):
-        record={};pattern=table["presence_patterns"][table["row_presence_pattern"][idx]]
-        for j,path in enumerate(table["column_paths"]):
-            if ("present" in pattern and j not in pattern["present"]) or ("absent" in pattern and j in pattern["absent"]):continue
-            here=record
-            for u,key in enumerate(path[:-1]):
-                child=[] if isinstance(path[u+1],int) else {}
-                if isinstance(here,list):
-                    while len(here)<=key:here.append(None)
-                    if here[key] is None:here[key]=child
-                elif key not in here:here[key]=child
-                here=here[key]
-            key=path[-1]
-            if isinstance(here,list):
-                while len(here)<=key:here.append(None)
-            here[key]=table["values"][idx][j]
-        out.append(record)
-    return out
-def value(x,*keys):
-    return {k:x[k] for k in keys if k in x}
-def digest(raw):
-    return dict(bytes=len(raw),sha256=p.sha(raw),git_blob_sha=p.gitsha(raw))
-def summarize(d):
-    x={}
-    limits=("original_initial_relative_gram","own_initial_relative_gram","principal_absmax","inverse_normal_chord","held_over_initial_D","grip_over_initial_D","finite_PL_euclidean_lower","finite_PL_held_lower","area_ratio_minimum","possible_triangle_contacts","coincident_material_pairs","chord_length_defect")
-    for k in ("stage","frozen","refit"):
-        x[k]=[]
-        for row in unpack(d,k):
-            r=row.get("record") or {};m=r.get("measurements") or {}
-            x[k].append(dict(identity=row.get("identity"),point=r.get("point") or r.get("field_identity"),
-                actual=value(r,"stage","id","level","status","seed","score","errors"),
-                phases=value(m,"requested_phases","completed_full_phase_forms","true_inner_frame_tilt","donor_minimum_positive_density"),
-                phase_errors_count=len(m.get("phase_errors") or []),errors=m.get("errors"),
-                extrema=value(m.get("physical_extrema") or {},*limits)))
-    t=d.get("terminal") or {};x["terminal"]=value(t,"identity","point_sha256","completed_phases","initial_mesh_D","requested_phases","requested_meshes","index_returned","geometry_reports","extrema","errors","initial_diagnostic_errors","phase_errors","latest","topology")
-    x["terminal"]["meshes"]=[value(m,"path","phase","bytes","sha256","ply_sha256","ply_bytes","uncompressed_sha256","uncompressed_bytes","actual_runner_file","vertex_le_f64_sha256") for m in t.get("meshes",[])]
-    x["terminal"]["detail_files_count"]=len(t.get("detail_files",[]))
-    x["family_end"]=d.get("family_end")
-    if "last_original_exception" in d:x["last_original_exception"]=d["last_original_exception"]
-    return x
-def read_log(job):
-    out={};finite=None;errors=[]
-    with tempfile.TemporaryFile() as buf:
-        proc=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
-        if proc.returncode:return {"log_error":proc.stderr.decode("utf8","replace")[:500]},None
-        buf.seek(0,2);n=buf.tell();buf.seek(0);h=hashlib.sha256();g=hashlib.sha1(("blob "+str(n)+"\0").encode());count=0;size=[]
-        for line in buf:
-            count+=1;h.update(line);g.update(line);body=line.decode("utf8","replace").rstrip("\r\n")
-            if "##[error]" in body:errors.append(body[:440])
-            if "public-finite-science-terminal-receipt-v1" not in body:continue
-            i=body.find("{")
-            if i<0:continue
-            try:r=json.loads(body[i:])
-            except ValueError:continue
-            if not isinstance(r,dict) or r.get("event")!="public-finite-science-terminal-receipt-v1":continue
-            raw=(body[i:]+"\n").encode()
-            size.append(digest(raw));data=r.get("finite_scientific_documents") or {}
-            finite=summarize(data)
-            out["original_execution"]=r.get("original_execution")
-            b=r.get("complete_public_source_bindings") or {}
-            out["complete_source_binding_counts"]=[len(b.get("declared_sources") or {}),sum(len(v) for v in (b.get("matching_frozen_roles_by_worktree_root") or {}).values())]
-            out["source_exceptions"]=b.get("other_observed_frozen_records") or {}
-        out.update(whole_log={"bytes":n,"git_blob_sha":g.hexdigest(),"sha256":h.hexdigest(),"lines":count},terminal_event_identities=size,last_errors=errors[-6:])
-    return out,finite
-
-orig=p.api("actions/runs/"+str(RUN))
-jobs=p.api("actions/runs/"+str(RUN)+"/jobs?per_page=16")["jobs"]
-out={"schema":"original-mast-terminal-and-live-primary-scope-v2","number":RUN_NUMBER,"official":value(orig,"id","head_sha","run_attempt","status","conclusion","run_started_at","updated_at"),"families":[]}
+groups=[{"role":"original completed administrative delivery identity for current-reference audit","path":"control-only/earlier-ended-delivery-reference-group-1.json","name":"earlier-ended-delivery-reference-group-1.json","bytes":3381,"sha256":"9c078afc9fa3855337ca4b08f4631bb18b2aa3bc82c1faeb7f1ea8ce27e6d571","git_blob_sha":"5bc6ae3171b6129a51b4673f87cc9041de9cd754"},{"role":"original completed administrative delivery identity for current-reference audit","path":"control-only/earlier-ended-delivery-reference-group-2.json","name":"earlier-ended-delivery-reference-group-2.json","bytes":3474,"sha256":"005738e40dbebba132d8b78ee7900243d60ec7743e18b2ce80c158130b376fc8","git_blob_sha":"87a64de088dccd256d0ca05f81e07d15cf30ce76"},{"role":"original completed administrative delivery identity for current-reference audit","path":"control-only/earlier-ended-delivery-reference-group-3.json","name":"earlier-ended-delivery-reference-group-3.json","bytes":2911,"sha256":"a2fea083c3025dfa6de1be1eed6a34588f41adeb67d2e6d65ff70ada3b22e484","git_blob_sha":"169542c29fe3a000ae24ae9e93590040278a1d67"}]
+batches=[]; words=[]
+for table in groups:
+    data=json.loads(p.source(table))
+    rows=data["rows"]
+    if not rows: raise ValueError("missing candidate list")
+    start=len(words)
+    for path,size,oid,digest,run,source,paths,count in rows:
+        if not 0<size<100000 or not paths or not count>0: raise ValueError("invalid candidate")
+        words.extend(s.encode("ascii") for s in (path,path[len(p.TOPIC):],PurePosixPath(path).name,oid,digest))
+    batches.append((table,rows,start,len(words)))
+out={"schema":"current-closed-delivery-and-finished-source-rules-references-v1","reports":[]}
+out["purpose"]="current real consumers of twenty-three completed administrative deliveries"
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
@@ -88,35 +27,39 @@ with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     p.call(repo,"sparse-checkout","set","--no-cone","--stdin",data=("/README.md\n/"+p.TOPIC+"README.md\n").encode())
     p.call(repo,"checkout","main")
     head,when,reads=p.pull(repo)
+    current,links=p.nav_tree(repo,head)
+    if links: raise ValueError("unexpected repository submodule")
+    for _,rows,_,_ in batches:
+        for r in rows:
+            if current.get(r[0])!=("100644",r[2]): raise ValueError("original changed: "+r[0])
+    pat=p.exact_literal_trie_pattern(words);keep=max(map(len,words))-1
+    p.nav_scan_cache={};p.scan_nav_archive(repo,head,current,words,pat,keep)
+    cache=p.nav_scan_cache
+    for oid in sorted({v[1] for v in current.values()}-cache.keys()):
+        cache[oid]=p.direct_nav_blob(repo,oid,words,pat,keep)
+    for table,rows,offset,end in batches:
+        def census(rows,offset,end):
+            refs=[]
+            for path,(mode,oid) in sorted(current.items()):
+                size,digest,hits=cache[oid]
+                sites=sorted(([i-offset,*site] for i,*site in hits if offset<=i<end),key=lambda v:(v[1],v[0]))
+                if sites: refs.append([path,mode,oid,size,digest,path.lower().endswith((".md",".markdown")),sites])
+            report={"schema":"complete-current-delivery-and-source-record-references-v1","head":head,
+                    "actual_cli_pull":{"head":head,"utc":when,"readmes":reads},"tree":p.line(repo,"rev-parse",head+"^{tree}"),
+                    "run":os.environ["GITHUB_RUN_ID"],"attempt":os.environ["GITHUB_RUN_ATTEMPT"],"original_classification":table,
+                    "complete_current_tree_scan":True,"tracked_blob_paths":len(current),"distinct_verified_blobs":len(cache),
+                    "candidate_columns":["path","bytes","git_blob_sha","sha256","actual_run","source","member_paths","complete_record_count"],
+                    "candidates":rows,"reference_columns":["path","mode","git_blob_sha","bytes","sha256","is_markdown","hits"],
+                    "references":refs,"hit_columns":["literal_index","byte_offset","line"],"literal_index_rule":"5*i + [absolute repo path, topic-relative path, basename, Git blob, whole SHA256]",
+                    "literal_set_sha256":p.sha(b"\0".join(words[offset:end]))}
+            raw=(json.dumps(report,ensure_ascii=True,separators=(",",":"))+"\n").encode()
+            if len(raw)>=99000 and len(rows)>1:
+                n=len(rows)//2
+                census(rows[:n],offset,offset+5*n);census(rows[n:],offset+5*n,end)
+            else:
+                out["reports"].append({"source":table["git_blob_sha"],"scope":len(rows),"non_md":sum(not r[5] for r in refs),"report":put(raw)})
+        census(rows,offset,end)
     out["actual_cli_pull"]=dict(head=head,utc=when,readmes=reads)
-    tree=subprocess.check_output(["git","-C",str(repo),"ls-tree",head+":"+p.TOPIC+"notes"]).decode().splitlines()
-    entries=[]
-    for line in tree:
-        info,path=line.split("\t",1);mode,kind,sha=info.split()
-        if path.startswith("run"+str(RUN_NUMBER)+"-") and path.endswith("-"+str(RUN)+"-1.json"):
-            n=int(subprocess.check_output(["git","-C",str(repo),"cat-file","-s",sha]))
-            entries.append((path,sha,n))
-    for path,sha,n in entries:
-        if not n<100000:raise ValueError("Unexpected large original mast primary; inspect metadata before returning its full content")
-        raw=subprocess.check_output(["git","-C",str(repo),"cat-file","blob",sha]); j=json.loads(raw);family=j["matrix_family"]
-        assert len(raw)==n and p.gitsha(raw)==sha and j["source_commit"]==orig["head_sha"] and int(j["run"])==RUN
-        job=next(q for q in jobs if family in q["name"]);obs,terminal=({},None)
-        if job["status"]=="completed":obs,terminal=read_log(job["id"])
-        d=summarize(j["scientific_documents"]);returned={}
-        for k in ("stage","frozen","refit"):
-            values={x["identity"]["path"]:x for x in d[k] if x.get("identity")}
-            for x in (terminal or {}).get(k,[]):
-                if x.get("identity"):values[x["identity"]["path"]]=x
-            returned[k]=list(values.values())
-        early=d["terminal"];late=(terminal or {}).get("terminal",{})
-        t=late if late.get("identity") or (not early.get("identity") and len(late.get("meshes",[]))>len(early.get("meshes",[]))) else early
-        returned["terminal"]=t;returned["family_end"]=(terminal or {}).get("family_end") or d.get("family_end")
-        outrecord=dict(family=family,job=value(job,"id","name","status","conclusion","started_at","completed_at"),
-           terminal_log_observation=obs,primary={"path":p.TOPIC+"notes/"+path,**digest(raw)},primary_disposition=value(j,"observed_utc","phase","terminal","child_pid","child_started_utc","child_returned_utc","child_returncode","stdout_stderr"),
-           counts=[len(returned["stage"]),len(returned["frozen"]),len(returned["refit"]),t.get("completed_phases",t.get("detail_files_count")),len(t.get("meshes",[]))],
-           summary_sha=put((json.dumps(returned,allow_nan=False,separators=(",",":"))+"\n").encode()),terminal_extent=value(t,"identity","point_sha256","initial_mesh_D","completed_phases","errors","phase_errors"),
-           actual_terminal_extrema=t.get("extrema") or {},family_end=returned["family_end"])
-        out["families"].append(outrecord)
 raw=(json.dumps(out,separators=(",",":"))+"\n").encode()
 meta=put(raw)
 print(json.dumps(meta),flush=True)
