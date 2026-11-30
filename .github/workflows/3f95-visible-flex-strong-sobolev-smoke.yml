@@ -1,4 +1,4 @@
-name: 3f95 actual fixed-target terminal mean physical diagnostic
+name: 3f95 actual independently bound terminal mean physical diagnostic
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 7a9391efcd647d9a86639541244cd1a60ec8ae9c "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 0572e1a3c1d26d060536110007ac3dd4758a2a65 "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -72,4 +72,4 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_strong_terminal_mean_position.py" "$RUNNER_TEMP/terminal-mean" \
-            --legacy-source "$RUNNER_TEMP/legacy_curvature.py" --panels 240 --spans 192
+            --legacy-source "$RUNNER_TEMP/legacy_curvature.py" --panels 240 --spans 192 --new-literal
