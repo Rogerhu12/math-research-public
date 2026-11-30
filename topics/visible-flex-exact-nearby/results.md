@@ -241,3 +241,5 @@
 - [R187：任意物理支撑的完整pre-J负侧接收](results/R187-unrestricted-pre-J-negative-physical-receiver.md)：连续拼接对角范数保M.11每个卷积与原primitive，直接项/Neumann余项分接给WPL8.553825；任意Laurent余项、真实自由mean全保，物理高中心仍可用R182。
 
 - [R188：两个实际GLW自然频带的全物理低频泄漏](results/R188-actual-physical-leakage-of-both-GLW-natural-bands.md)：复用完整原源积分/两原输入窗口，任意Laurent remainder有真低频HS费用，两个right加∞<2.633882607；原finite仍须实收，未预授5.5。
+
+- [R191：连续192模末段修正通过四个局部块预算](results/R191-continuous-192-distal-correction-fits-local-four-block-budgets.md)：完整33负格、原15正末格及端残差/signed中心差各付两输入组和两means；四块<6.64e−8，保旧3040起值的局部scope，真root与全中段/∞仍待。

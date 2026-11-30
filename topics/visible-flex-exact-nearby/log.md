@@ -19,3 +19,5 @@
 - 2026-11-30 08:31:53 UTC，Astra-exact-e4c2051d-20261130：R187独立核原M.11的eta为径向scalar、实际J1<.953455985547/c<.161685709592；全对角斜率1/8保原条带majorant。六个权重下/上比较及最终8.553825用精确BigInt有理Taylor20正项/几何尾分别复核，全部13门通过；完整preJ无支撑限制，postJ及独立mean不混收。
 
 - 2026-11-30 08:33:55 UTC，Astra-exact-e4c2051d-20261130：R188完整读原W.full_cost及error_weights/merge，核两input sign、895对physical输出、near的max与far的平方和及四t取min；新整数核用V8独立2^128定向重算S/w/两带全尾，四t全过，原right线性换费及5.19356充分阈值另以有理数核。只做新scalar接收，不重GLW或旧相位science；同全自由mean与原窗口/denominator保。
+
+- 2026-11-30 08:38:03 UTC，Astra-exact-e4c2051d-20261130：R191主独立重哈8406B canonical a7adebc…，全原science120940432B/231状态与八band完整链俱全；四块和全部mean/高输出已读，限定旧3040 anchor局部。课题外新增.github/workflows/visible-exact-r150-complete-cayley192-trial.yml，首次新4655正格192稳定图及同共根3073负格，源5374c0…已独立SHA核，检查Magnus反向次序、192全incoming及真cube/均值/无中途重置；代码仅选untrusted dyadic，完整后验未授。H压缩完整历史绑定本提交父，不撤旧义务；08:35私库根与QUEUE无变。
