@@ -201,3 +201,9 @@
 - root全500手核q*的T_M/J0/Ew/Pw及ω运输，G0/G1/G2实际六边；P3/N完整crosspolar和T七项、全Qω有限短除；全27/四mean双向与54/62完整理想模。F4/F6四列、六minor理想、四普通组合及关系、零斜率(a,c)²界限全核。
 - literature全500独审并定点4c001 §2–4、13d8 §3–5、784895 §3–8，核raw节点9/8与归一6边界，所有Enorm负号/epsm/相同真实尺度保。Qeta首一2×3/六次norm和两cubic全符手核；不反新头，不把minors替代原行，不宣秩/有限/空；0数学/import/AST/pilot。
 - 4150已真push0b6fcfbf9ac2b4b23378b2f9f3b8ca9bf60e86b3于23:34:19.085039；真pull/read7f650be9c8b49f4c20273aec039ca5e641c524db于23:34:14.856928，两README未变。新δ0全字段64列仍完整静审未登记/未执行，unit211实际中心h0全审中；private真实pull缺口与所有冻结尾继续如实保。
+
+2026-12-01 07:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4152 canonical6b608b2648659aa4359c80b08b83eea47d35df91，14536B/481换行，SHA2564cb93bd6227ec0ab83762279a445c185f6f27b2efe419cbe73de1f06d37fb9a9；root fetch全文481、无改稿。真中心h非旧trace/Gram h0，旧08eb §12保留此头，本条准确范围去重。
+- root全481并08eb §2–5/10–12定点核同B权Rb/n、CF/k/λ/γ；完整奇部四极式及TH0/H0 monic恢复、全部ε2/Ev迹误差、det双负号、nK/iK付款和原双点adj trace/det、2nK4及有限尾逐式手核。geometry全481另08eb §1–2/4–5/10–12独审一致。
+- stable只独立核显示终端31从两立方差/PT/Pδ推出，不扩大为全文审。完整h/恢复/基/旧逆/nil/∞两图原源返回，未反a/A/D/ξ/χ，不宣全Φ0空；0程序/import/AST/pilot。root另已全读δ0新source1452/input771，等待geometry独审，尚无注册或执行。
+- 4151实际pushb9924e94d0331e72e6614c17f4d7646b31b2516c于23:35:52.945983，真pull/read1a0502d56a3d9b919d0817dfb7ce0d982efe88e5于23:35:49.610340，两README未变。本次exec仍不可用；23:39私库API只读README1cc6a185不变，QUEUE会话状态准确，明确不算实际pull，21:33后的缺口未虚填；旧尾全冻。

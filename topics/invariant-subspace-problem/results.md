@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／真实中心残余二次 h 整零面的普通排除** — [R150-appendix-unit211-marked-cubic-entire-zero-centered-residual-linear-coefficient-zero-original-odd-cubic-dual-rest-exclusion.md](results/R150-appendix-unit211-marked-cubic-entire-zero-centered-residual-linear-coefficient-zero-original-odd-cubic-dual-rest-exclusion.md)。全最高梯度奇部保P(v2)，从真实双点rest的三迹和基行列式回2nK4，再用旧逆误差返1；只付款合法中心h，保全nil和两R图。
+
 - **四邻总和二／真实 K 全系数的首一二次理想模及相对尺度六次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-K-quadratic-neighbor-full-coefficient-module-and-relative-scale-sextic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-K-quadratic-neighbor-full-coefficient-module-and-relative-scale-sextic.md)。保同一邻值根的全27和四mean 2×54/62呈示，primitive四列全零斜率厚度，以及真实尺度首一二次—三次塔和六次必要式。
 
 - **等基边／另一奇因子整面的九条真实一次 D 来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-whole-face-nine-original-linear-D-sources-and-free-quadratic-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-whole-face-nine-original-linear-D-sources-and-free-quadratic-recovery.md)。完整六低源恢复后列出其余九个 Ai+D Bi，包括完整 N2 两项和实际 D 交迹；保整个初始二次与全部普通费用，另按4149付款L。
