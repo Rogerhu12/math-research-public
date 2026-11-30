@@ -2,44 +2,72 @@
   "session": "Astra-rank2-Sha-0b097461-20261127",
   "conclusions": [
     {
-      "id": "r1082-divided-graph-three-edge",
-      "path": "results/R1082-the-divided-weight-four-graph-on-the-three-edge-jacobian.md",
-      "blob": "7614b0ec9c0efa317dc27c94eba33debbc1f2fca",
-      "message": "Realize the divided weight-four graph as the complete genus divisor on the actual three-edge Jacobian",
-      "summary": "原完整负959权四图的首个整商等于实际J0(32p³)双端加权完整导子p属轨的Kummer；全旧主除子与模p²系数包含均付，非零精确检测v_p(t_p)=1。",
-      "log": "根全文核真I/K3双flag系数a+p(jb−ic+2ija)、proper(25)–(27)、残余商无不变、整S全chart下降及全p−1环类轨；不从比较声称无限非零。"
+      "id": "r1082-actual-two-lift-difference",
+      "path": "results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md",
+      "blob": "56d399a046a077d413c41465d9a6d097296847c3",
+      "message": "Realize the original weight-four and elliptic lift difference in the proper three-edge Jacobian",
+      "summary": "真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。",
+      "log": "根核全系数含p的真实图、双端迹饱和及两个Jordan块，保全Jacobian split射线与physical trace-unit射线的区别；未推出属点H′非零。",
+      "handoff_replace": [
+        {
+          "old": "原h1物理整格由Liu/Caruso全忠实及未除Frobenius迹排除模p² Gaussian二扭；整个Gaussian分点塔上惯性首层全反线性、第二层含完整SL₂主同余核。真负七Heegner类Z7本原且生成整个负扭Bloch–Kato整格；完整负959属图Z959=t_pZ7，t_p∈pZp。全同源图、原7处genus transfer及Waldspurger在同一物理h1上给严格4t_p²=u1²。所欠是无限研究p的v_p(t_p)=1，等价原trace零模p²辅助射线上完整Z959的非零第二位。Miller、实际图乘单位与Leray的已证比较保原全轨，均不自动给此非零。",
+          "new": "物理h1的整格及全Gaussian分点塔首两层已付。负七图Z7本原并生成整个负扭Bloch–Kato整格，负959完整属图Z959=t_pZ7、t_p∈pZp，同一h1有4t_p²=u1²。真J0(32p³)两支整代数R中，完整属点比例H∈R、完整Betti比W=4H²，且t_p/p=−2(m_D/m7)H′(0) modp。原权四/椭圆p²格的Baer差真实实现为ker N0²，β_h−β_X=−2∂N；原Miller奇异连接非零。所欠仍为无限研究p的H′(0)非零；变形本身非零不替代具名属点坐标。"
+        }
+      ],
+      "open_replace": [
+        {
+          "old": "[新的两个真实二维 Miller 类](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)由全部 $p^2$ 个挠平移和固定 $E_{137}$ 非挠点构造，分别属于 $H^1(\\mathbf Q,E_{137}[p])$ 与 $H^1(\\mathbf Q,E_{137}[p](1))$，在辅助 $q$ 有完整非零 finite 读取，在研究 $p$ 严格为零。这里的控制问题已具体化为每个额外好素数处的完整 $\\sum_T\\lambda_T v(B_T)$，以及与原 $h_1$ 具名几何类的真实比较；仅表示同构还没有证明该比较。",
+          "new": "[原两个真实二维Miller类](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)及全奇异转置已保完整原轨。现在[真正三边雅可比上的p²差](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)把原h1与固定椭圆格的Baer差具名实现为ker N0²，β_h−β_X=−2∂N，原Miller连接值非零。这证明实际变形非零，但没有给出特定属点的坐标。\n\n[负扭全整格](results/R1082-full-negative-weight-four-selmer-lattice-and-the-divided-minus959-cycle.md)中Z959=t_pZ7、t_p∈pZp；[原中央周期](results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md)满足4t_p²=u1²。[实际J0(32p³)的全双支整Heegner比](results/R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md)H∈R给完整Betti比W=4H²及t_p/p=−2(m_D/m7)H′(0) modp。当前必须证明无限研究p的这一具名H′(0)非零；完整加权导子p环类和、Betti第三读数与负959图首个整商都是同一门。"
+        }
+      ]
     },
     {
-      "id": "r1082-integral-heegner-winding-root",
-      "path": "results/R1082-an-integral-heegner-square-root-of-the-three-edge-winding-ratio.md",
-      "blob": "9007a40c98139e878e97f3866c30406f36144c4f",
-      "message": "Recover the full integral two-branch winding ratio as the square of the actual Heegner coordinate",
-      "summary": "同一真双支整代数R有Heegner比H∈R，完整Betti比W=4H²；原t_p/p=−2(m_D/m7)H′(0) modp。局部模p变形与原第三Betti读数同一非零门。",
-      "log": "根核τ−I可逆的全cocycle归一、R两支整粘合、全I双端correspondence SN=−Π*Π_*和SN²=0；亲读Gross–Zagier原I6 journal230全trace与h_H/h=2h_Q，主判据仍欠无限非零。"
+      "id": "old-common-cassels-tate",
+      "path": "results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md",
+      "blob": "23e1e783366eb73b2119ade6941839b2343b227a",
+      "message": "Identify the common ramified base pairing and both initial finite Sha Smith layers",
+      "summary": "所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。",
+      "log": "根亲读Poonen–Stoll作者版§3.1，核先于局部消失的全torsor边界与H³ lift、相同实际完成域及局部constant唯一；再核两整正交投影、κ=g+δ和全部W_i的真实底p-cocycle来源。",
+      "handoff_replace": [
+        {
+          "old": "rank-two单圈的负分歧核与primitive transvection的正usual核不可混。已推593fb048保部分分歧精度；真正transvection单循环p^a域全WC核=Z/p^v⊕Z/p^(a−v)，均usual。强freeze小M/K的全usual核恰Z/p²·X1⊕Z/p·X2，阶等[M:K]。相对真实Kummer像=y·k[t]e⊕k·resX1；τ=res_U e非零usual，且在该M中存活。全U usual Sha有p²Θ=res corΘ及pSha(U)被G固定；Ω整行的有限补项不可删。这些等式尚无坏假设矛盾。",
+          "new": "rank-two负分歧核与transvection正usual核不可混；单循环p^a全WC核=Z/p^v⊕Z/p^(a−v)，小M/K全usual核=Z/p²X1⊕Z/pX2。原U的τ=res e非零usual且在M存活；j=0时它是原div的p²限制。Ω有限补项不可删。设d为基域可除余秩、g=dim S_K[p]、r为原标记数，真全平面给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K、I^p Sha(U)=0。所有混合C有同一WC源L及完整CT配对；两pure源的真实交叉秩δ给dim(pS_U)[p]=d+2g+2δ、dim S_U[p]=2pr−3d−2g−2δ。"
+        }
+      ],
+      "open_replace": [
+        {
+          "old": "**当前门：** 真恒等 $N_sW=nW-Q-N_tW\\bmod p^{m+1}$ 已使 $N_sW\\bmod n$ 成为原 $U$ 点，但其 $C_1$ 点下降以及先选 $R_0$ 的全部局部下降仍欠。固定两旧块后另选新 $r$，完整父类及其 $y^{n-3}$ 高差分可精确读到首次非零层 $p^m$；该 $r$ 非原先选 $R_0$，也没有使新类 usual 的条件。继续真实 norm-kernel 的有限 usual 商、原双轴 cup 与更高系数；首矩消失或抽象 coaugmentation 模不代替所缺下降。",
+          "new": "**n=p 的原早行已付，当前门移至全通常群。** 对任意预定有限B，[完整整深选择](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)在同一新选完整导子中消去原e全部R0行；[整个积分点](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)给真实零范数点及M_U=M_K⊕Zp[G]/ZpNG。导子依赖B，不能外推固定导子无限深，n=p^m的一般原向精度仍按旧文保留。\n\n[全有限商阶](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)已保可除费用d，给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K及I^p Sha(U)=0。[同一基域WC源与完整CT配对](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)将所有混合C识别为同一完美配对L，两pure源交叉秩δ给两层维数d+2g+2δ与2pr−3d−2g−2δ（g=dim S_K[p]）。这些等式仍与bad相容，当前继续同一原U中的实际高阶usual来源及具名部分局部读数，不能仅用抽象Smith存在性。"
+        }
+      ]
     },
     {
-      "id": "essential-negative-wedge",
-      "path": "results/R1084-the-essential-negative-wedge-survives-in-infinite-selmer-cohomology.md",
-      "blob": "4c0ff59011b331d73b66f8234704f2aaedb14c83",
-      "message": "Identify the essential negative point-lattice wedge with the original nonzero Selmer obstruction",
-      "summary": "真coaugmentation负号wedge虽在每个循环子群消失，却由原B_t(X1,Z)单位检出于H¹(G,Sel∞U)，不能推出额外有限负Sha。",
-      "log": "根全文核全绝对Galois Sha²消失、实际双数不受限全局升、每处负点norm与有限PT杯积值，另一轴由同一实际点群环边界给校准负倍数。"
+      "id": "cyclic-signed-smith",
+      "path": "results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md",
+      "blob": "8950645e14fe2ee4f050e3e8d6ff622d6dc9e093",
+      "message": "Compute both reflection signs on every original cyclic branch",
+      "summary": "每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。",
+      "log": "根核literal diagonal双核、局部两符号各一、σ^(1/2)−σ^(−1/2)反号和双点余核(3,1)，从全norm核再扣正div的d−1。"
     },
     {
-      "id": "old-plane-finite-sha-order",
-      "path": "results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md",
-      "blob": "8b2acefe8be19e576fb0d5bdaf45c603ea9c64d3",
-      "message": "Compute the absolute finite usual Sha order on the original two-block plane",
-      "summary": "真全仿射线isogeny点指数与可除核均付，得|S_U|=|S_K|p^(2pR−2d)、p²S_U=res S_K，且I^p消整个原usual Sha；两初始Smith层和精确确定。",
-      "log": "根全文核各真循环分支、所有循环分解群的实际局部置换测度、仿射线模p满低次多项式、全整范数和可除格；并亲核Dokchitser原Th4.3的有限商及Q(phi)方向。"
-    },
-    {
-      "id": "signed-brauer",
-      "path": "results/R1084-reflection-signed-masses-of-the-finite-usual-sha-quotients.md",
-      "blob": "8d16c6eff63ddc4074842c0b5fb4f8746173fad5",
-      "message": "Compute both reflection-signed finite usual Sha masses from the actual incidence lattice",
-      "summary": "两个真实反射固定域isogeny给有限通常Sha的正号Brauer商p^((p−1)d)、负号商1；所有未知可除费用归正号。",
-      "log": "根核真二面置换关系、7/389/无穷/判别式地方因子、负生成元下仿射线两号整数指数与全可除核；未向GK形式裸投c，也未宣称主目标有限。"
+      "id": "negative-elementary-old",
+      "path": "results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md",
+      "blob": "11a703d71f35277f0b61b6bc364dd8418773d719",
+      "message": "Determine the full negative finite Sha group on the original two-block plane",
+      "summary": "兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。",
+      "log": "根核p²不受限全局升、每个相同上层τ^p的真实local值及外部局部度p抵消；初始first-coefficient/quadratic选择明确保原R0 tester，不量化仅满足后图秩的其它U。",
+      "handoff_replace": [
+        {
+          "old": "固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的旧usual核Xi平面及精度费用保留。新完整选择在n=p时，对每个预定B可使原e全部R0行在p^B为零，原反向投影多留两层即真C1点；导子依赖B，不是固定旧导子无限升层。",
+          "new": "固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。n=p的新完整选择对每个预定B消原e全部R0行，反向投影多留两层成真点；导子依赖B。兼容初始B保原R0的全部Tq^-，同一U的负usual Sha恰(Fp)^(pr)，各C负群(Fp)^rC；正号|S_U^+|=|S_K^+|p^(pr−2d)。该全负结论不改变基域正号可除余秩。n=p^m的一般旧核及精度界保留。"
+        }
+      ],
+      "open_replace": [
+        {
+          "old": "**n=p 的原早行已付，当前门移至全通常群。** 对任意预定有限B，[完整整深选择](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)在同一新选完整导子中消去原e全部R0行；[整个积分点](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)给真实零范数点及M_U=M_K⊕Zp[G]/ZpNG。导子依赖B，不能外推固定导子无限深，n=p^m的一般原向精度仍按旧文保留。\n\n[全有限商阶](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)已保可除费用d，给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K及I^p Sha(U)=0。[同一基域WC源与完整CT配对](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)将所有混合C识别为同一完美配对L，两pure源交叉秩δ给两层维数d+2g+2δ与2pr−3d−2g−2δ（g=dim S_K[p]）。这些等式仍与bad相容，当前继续同一原U中的实际高阶usual来源及具名部分局部读数，不能仅用抽象Smith存在性。",
+          "new": "**n=p 的原早行已付，当前门移至全通常群。** 对任意预定有限B，[完整整深选择](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)在同一新选完整导子中消去原e全部R0行；[整个积分点](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)给真实零范数点及M_U=M_K⊕Zp[G]/ZpNG。导子依赖B，不能外推固定导子无限深，n=p^m的一般原向精度仍按旧文保留。\n\n[全有限商阶](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)已保可除费用d，给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K及I^p Sha(U)=0。[同一基域WC源与完整CT配对](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)将所有混合C识别为同一完美配对L，两pure源交叉秩δ给两层维数d+2g+2δ与2pr−3d−2g−2δ（g=dim S_K[p]）。这些等式仍与bad相容，当前继续同一原U中的实际高阶usual来源及具名部分局部读数，不能仅用抽象Smith存在性。\n\n[各循环符号Smith](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)与[原U全负群](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)进一步给兼容初始first-coefficient/quadratic选择的同一U上Sha(U)[p∞]^−=(Fp)^(pr)，正有限商阶为|S_K^+|p^(pr−2d)。旧R0的全Tq^-冻结是此负号指数结论的实际输入；它未消除基域正号可除部分。"
+        }
+      ]
     }
   ]
 }
