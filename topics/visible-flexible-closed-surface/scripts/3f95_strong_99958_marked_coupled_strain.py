@@ -291,7 +291,7 @@ def main(o):
         result["comparison_parent"]={k:(str(v.resolve()) if v else None) for k,v in reference.items()}
         result["comparison_parent_sha256"]={k:(S.digest(v) if v else None) for k,v in reference.items()}
         module("3f95_strong_99958_whole_manifest").checked(result)
-        dest=o.work/"coupled-selected.json";dest.write_text(json.dumps(result,indent=2,allow_nan=False)+"\\n")
+        dest=o.work/"coupled-selected.json";dest.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
         accepted["manifest"]=str(dest.resolve())
         break
     S.emit("actual-marked-coupled-position-result",accepted=accepted,parent=S.digest(inp.physical),selection_sites=old,
