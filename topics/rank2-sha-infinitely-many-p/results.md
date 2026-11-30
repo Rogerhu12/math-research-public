@@ -20,3 +20,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1082：所有原 tame discriminant 的完整周期与同一三元首项（2026-11-30）
 
 固定π_g上对全部指定tame ray的平方自由d，以全未平均Pic和B(d)得到2vB(d)=vCnorm+vC_d；没有p∤h_L或L(E137d)非零假设。变动ℓ|d的球/ramified torus/Euler/adjoint因子先在特征零完整相消，质量h_L²/L(1,χ_L)²再给√d，全部变动因子p单位；原bad因此强迫每个B(d)∈p²。真实nonsplit/split有限对数读者由同齐次P_b统一，split极端两项及旧全scalar周期0均保；ΔP_b=Q^(h−1)，非零零锥上P_b=−1。此统一多项式尚未证明完整divided theta非零。 [完整证明](results/R1082-uniform-complete-periods-and-ternary-carry.md)。
+
+
+### R1082：原有限对数的 Legendre 调和提升及完整整块（2026-11-30）
+
+真实Z_b=Q^h P_(p−1)((x,b)/√Q)调和且(Z_b−Q^h)/p≡P_b系数wise，原完整三壳/全tame形成单一weight p+1/2 theta/p；所有p奇异系数无条件0 modp。真harmonic格限制到锥的余核恰一p，leading d_n/p≡−1，不能无损套二元格；约化含St和1→E→W，原tame块rank2。W由实际惯性排除，St真来自权2原Iwahori旧向量；其projective整评价可提为全有限p-Schwartz，原E137整个old theta因中央值0逐系数灭。故原rank2格全Θ⊂p，除p图只依模p源，原radial第二p是否消失仍未决；未误认单一CM高线。 [完整证明](results/R1082-legendre-harmonic-lift-and-full-integral-block.md)。

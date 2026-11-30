@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 cfa3e503efa81d27f09893ada199375497867e82；私库 04c293a0a3751ed411d7ef626096e11924536758；2026-11-30 11:18:37 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 11:18:31 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 e56f8fb85ba09eb758009d61fbe502c48e2666c7；私库 0d1b106157ee107c2256a557e49e94252547ac64；2026-11-30 11:19:26 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 11:19:25 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原指标、完整首项与指定高线
 
@@ -28,7 +28,7 @@ API读取（非pull）：公开 cfa3e503efa81d27f09893ada199375497867e82；私�
 [真finite-log](results/R1082-actual-cuspidal-first-carry-finite-logarithm.md)用Reduzzi晶体格/唯一T归一H¹ cocycle/整个行和付C(g)=ℒ₁(Na/(Na+Nb))，两端点与完整split平均未删。局部行非零未给全局和非零。
 [低/高完整modp²](results/R1082-low-high-complete-period-mod-p-squared.md)真dual polynomial格排U=det⁻¹Sym²、W；指定高线θ(ψ₁^(p+2))χ−p，2处ur−1被χ−p恢复。逐实际frame Kτ≡3−2KX、同整R(Tℓ)全壳给P_Lτ/P_Iτ≡−2P_LX/P_IX modp²；不除非unit binomial内积。
 [实际高toric方向](results/R1082-actual-high-toric-directions-and-phases.md)保2/137全标，137选真实middle Kirillov shell、正常化子符号+；同右L基(1,i)得Φ_L(E_D)=2(p+1)Φ_L(X^pY)，Φ_I(E_i)=Φ_I((X+iY)^(p+1))/i。χ−p在Π/两Ω同时移除。左完整F=Qζ8 Hecke L角2p+1/3，右E274及2p+3角；Gamma比1/(p+1)是单位，未给左valuation上界。
-[全d完整carry](results/R1082-uniform-complete-periods-and-ternary-carry.md)对原tame ray全部平方自由d无h_L限制，真unaveraged B(d)有2vB=vC+vC_d，bad⇒p²|B(d)。变动ℓ|d的完整β精确消成ℓ⁻¹ᐟ²，类质量消h_L；同P_b=Q^h ℒ₁(1/2)+ΣQ^(h−k)(x,b)^(2k)/(2k)保两p-torus型，ΔP_b=Q^(h−1)，非零零锥值−1。待根审91a/95c Rankin与原f投影、fa8真实harmonic/p整块、18c研究位T_p全格筛；禁止裸张成或局部sharp替原非零。
+[全d完整carry](results/R1082-uniform-complete-periods-and-ternary-carry.md)对原tame ray全部平方自由d无h_L限制，真unaveraged B(d)有2vB=vC+vC_d，bad⇒p²|B(d)。变动ℓ|d的完整β精确消成ℓ⁻¹ᐟ²，类质量消h_L；同P_b=Q^h ℒ₁(1/2)+ΣQ^(h−k)(x,b)^(2k)/(2k)保两p-torus型，ΔP_b=Q^(h−1)，非零零锥值−1。[Legendre真整块](results/R1082-legendre-harmonic-lift-and-full-integral-block.md)给(Z_b−Q^h)/p=P_b，Θ_Z/p原模性/全标已付；锥限制唯一elementary divisor p、H̄=St⊕(1→E→W)，原块真实rank2。St来自原权2 Iwahori旧线，任意有限p-Schwartz的全old theta因L(E137)=0，故整rank2格无条件Θ⊂p；待证指定radial的第二p不消。91a/95c Rankin及18c研究位T_p整筛待根审，禁止裸张成或局部sharp替原非零。
 
 ## E389：完整 degree-two 算术群环迹
 
