@@ -84,6 +84,16 @@ class Short(Ruled):
         return dict(theta=2*np.pi*np.arange(n)/n,X=X,Xr=Xr,Xt=Xt,Xrr=Xrr,Xrt=Xrt,Xtt=Xtt),stats
 
 
+def physical_angle_values(f,L,native):
+    from scipy.interpolate import CubicSpline
+    n=len(native["X"])
+    theta=f.geo(np.array([L]),n)["theta"][0]
+    uniform=2*np.pi*np.arange(n)/n
+    if theta[0]!=0. or not np.all(np.diff(theta)>0):raise ValueError("Invalid material coordinate at the Cauchy circle")
+    return {key:CubicSpline(np.r_[theta,2*np.pi],np.vstack((value,value[0])),axis=0,bc_type="periodic")(uniform)
+            for key,value in native.items()}
+
+
 def lift(prior,obj,cone,raw,source):
     with np.load(prior/"physical.npz",allow_pickle=False) as npz:
         s,c=npz["s"],npz["coeff"]
@@ -130,7 +140,8 @@ def solve(a):
     true,ts=cone.circle(f,L,ym,yp,4096,cone.r,recovered)
     pos,xs,xt,xss,xst,xtt=jets(obj,f,physical,np.array([L]),np.array([recovered]),4096,f.basis(4096))
     rv=f.profile([L])[1][0]
-    source_ring=dict(X=pos[0],Xr=xs[0]/rv,Xt=xt[0],Xrr=xss[0]/rv**2,Xrt=xst[0]/rv,Xtt=xtt[0])
+    native=dict(X=pos[0],Xr=xs[0]/rv,Xt=xt[0],Xrr=xss[0]/rv**2,Xrt=xst[0]/rv,Xtt=xtt[0])
+    source_ring=physical_angle_values(f,L,native)
     outer_gaps={k:float(np.linalg.norm(source_ring[k]-outer[k],axis=1).max()) for k in source_ring}
     np.savez_compressed(a.out/"cut-cartesian.npz",**true)
     np.savez_compressed(a.out/"outer-comparison.npz",**{k:source_ring[k]-outer[k] for k in source_ring})
