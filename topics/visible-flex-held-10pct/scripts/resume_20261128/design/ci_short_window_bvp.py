@@ -35,6 +35,7 @@ def main():
     parser.add_argument("--prepared-bootstrap", action="store_true",
                         help="Use the complete bootstrap from an earlier step of this same job")
     parser.add_argument("--resume-r107", type=Path, help="Directory of the complete accepted R107 Actions artifact")
+    parser.add_argument("--resume-r111-terminal",type=Path,help="S=.36 cross-window terminal archive with the interrupted lambda=.125 state")
     parser.add_argument("--cross-r107",type=Path,help="Accepted S=.58 source archive for a new S=.36 initial guess")
     parser.add_argument("--cross-field",type=Path,help="Numerically matched full nodal input and its compact receipt")
     args = parser.parse_args()
@@ -42,6 +43,8 @@ def main():
         parser.error("Cross-window input requires both source and prepared full field on the distinct R111 route")
     if args.resume_r107 and args.case != "r107":
         parser.error("--resume-r107 is bound to the original 0.58 window")
+    if args.resume_r111_terminal and (args.case!="r111" or args.resume_r107 or args.cross_r107):
+        parser.error("The terminal archive requires the r111 case without another initializer")
     tall = args.case == "r111"
     halfwidth = .36 if tall else .58
     geometry = {"halfwidth": halfwidth, "phase_end": .70 if tall else .61,
@@ -114,7 +117,8 @@ def main():
     write(profile_file, profile)
     source = work / "multistage-source"
     bridge = work / "runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py"
-    chart = work / "inputs/reference/chart.json"
+    chart = (args.resume_r111_terminal.resolve() / "accepted/chart.json" if args.resume_r111_terminal
+             else work / "inputs/reference/chart.json")
     sys.path.insert(0, str(scripts / "resume_20261126"))
     from material_design_continue import original_finite_checks
     from material_design_secant_predictor import accepted_original
@@ -211,6 +215,8 @@ def main():
             cfg["quadrature"] *= 2
         config_path = work / f"tail-M{modes}.json"
         write(config_path, cfg)
+        if args.resume_r111_terminal and modes==48:
+            return config_path, args.resume_r111_terminal.resolve() / "accepted/linear-port.json"
         directory = work / f"short-port-M{modes}"
         run(f"port-M{modes}", design / "export_bounded_point_cache_port.py",
             "--source-topic", work / "shared-source", "--config", config_path,
@@ -343,6 +349,18 @@ def main():
                    if cross["numeric_inverse_fallback"] is None else
                    "solving distinct S=.36 equations from the original S=.58 field at the previous narrow target")
             save_state(phase)
+        if args.resume_r111_terminal and modes==48:
+            sys.path.insert(0,str(scripts))
+            from resume_605683e0.g_branch.restore import restore
+            accepted,first_guess,next_target,_,detail=restore(
+                "s36",args.resume_r111_terminal,repo,work=work,port=port,profile=profile,chart=chart)
+            anchor,original,arrays=accepted
+            raw=original.parent/read(original)["raw_return"]["file"]
+            del arrays,accepted
+            direct=False
+            targets=deque([next_target]+[s for s in (.1875,.256,warm_lambda,.512,.75,1.) if s>next_target])
+            state["restored_terminal"]=detail
+            save_state("remaining cross-window stages from the interrupted R111 field")
         while targets:
             target = targets.popleft()
             controls = work / f"unaccepted-controls-M{modes}-attempt{len(state['attempts']):03d}.json"

@@ -1,0 +1,14 @@
+name: Held10 S36 cross-window continuation from original J9
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-605683e0-s36-resume.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  original-s36:
+    uses: ./.github/workflows/held10-605683e0-g-resume.yml
+    with:
+      branch_kind: s36

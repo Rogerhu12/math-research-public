@@ -85,6 +85,7 @@ def main():
     parser.add_argument("--resonant-input",type=Path,help="Complete native small-positive-G seed and its exact chart")
     parser.add_argument("--small-cubic",action="store_true",help="Continue the separately computed physical G=.001 cubic field")
     parser.add_argument("--accepted-pair",type=Path,help="The recovered strict G=.001 and G=.012 field directories")
+    parser.add_argument("--resume-slow36-terminal",type=Path,help="Strict G=.018477 archive with the full pending G=.020719 pre-J field")
     parser.add_argument("--mixed15-anchor",type=Path,help="First accepted mixed15 complete original solver return")
     parser.add_argument("--mixed15-source-head",help="Exact Git revision of the adopted mixed15 source")
     parser.add_argument("--plain64-restart",type=Path,help="Original unaccepted M64 pre-J14 complete nodal artifact")
@@ -156,6 +157,12 @@ def main():
         if not args.slow36 or args.small_cubic or args.resonant_input or args.original_leaf:
             raise ValueError("The accepted pair belongs to the slow36 M24 design")
         initialG=.012
+    terminal=args.resume_slow36_terminal
+    if terminal:
+        if not args.slow36 or any((args.accepted_pair,args.resonant_input,args.original_leaf,
+                                   args.small_cubic,args.mixed15_anchor,args.plain64_restart)):
+            parser.error("A slow36 terminal archive requires only --slow36")
+        initialG=.018477190624999997
     mixed=args.mixed15_anchor is not None
     if mixed:
         if (not args.slow36 or args.resonant_input or args.accepted_pair or args.original_leaf or
@@ -173,7 +180,7 @@ def main():
         saved_cold,prej14=archived(folder,repo)
         if initialG!=G or target!=TARGET:
             raise ValueError("The original plain-gauge continuation endpoints changed")
-    scaled_branch=args.small_cubic or args.accepted_pair is not None or mixed
+    scaled_branch=args.small_cubic or args.accepted_pair is not None or mixed or terminal is not None
     live_stages=scaled_branch or resume64
     state.update(start_gauge=initialG,target_gauge=target,bootstrap_sha256=digest(work/"recovery-setup.json"))
     if args.slow36:
@@ -184,7 +191,7 @@ def main():
                 profile["delta"]!=.0645 or profile["vu"]!=.36):
             raise ValueError("The slow36 radial profile or the R119-B nucleus changed")
         state.update(case="fixed_mixed15" if mixed else "slow36_near_G_M24",profile_sha256=digest(source_profile),
-                     target_coefficients_sha256=digest(cores_path),direct_target_first=not bool(args.resonant_input or args.accepted_pair or mixed))
+                     target_coefficients_sha256=digest(cores_path),direct_target_first=not bool(args.resonant_input or args.accepted_pair or mixed or terminal))
     else:
         original_profile=read(topic/"notes/2026-11-28-design-single-gentle-linear-root-observed.json")
         profile=original_profile["actual_linear_seed_profile"]["parameters"].copy()
@@ -228,6 +235,12 @@ def main():
         adopted,chart,mixed_source,state["original_mixed15_anchor"]=accepted_anchor(
             args.mixed15_anchor,profile,port,repo,work,args.mixed15_source_head)
         print(json.dumps({"consumed_mixed15_anchor":state["original_mixed15_anchor"]}),flush=True)
+    pending_field=None
+    if terminal:
+        port=terminal.resolve()/"accepted/m24-linear-port.json"
+        from resume_605683e0.g_branch.restore import restore
+        saved_anchor,pending_field,pending_g,chart,state["original_terminal"]=restore(
+            "g",terminal,repo,work=work,port=port,profile=profile)
     baseline=work/"m24-tail-settings.json"
     factory=scripts/"resume_f9f458c8_gauge/material_support_factory.py"
     prior=None
@@ -266,7 +279,7 @@ def main():
                     "--source-topic",work/"shared-source","--config",baseline,"--baseline-port",port,"--outdir",portdir)
                 port=portdir/"linear-port.json"
         goal=np.pad(target_coeff,(0,modes-len(target_coeff)))
-        direct=args.slow36 and not (args.resonant_input or args.accepted_pair or mixed) and modes==24 and prior is None
+        direct=args.slow36 and not (args.resonant_input or args.accepted_pair or mixed or terminal) and modes==24 and prior is None
         if args.original_leaf and not args.slow36:
             raise ValueError("The recovered leaf belongs to the slow36 physical input")
         if prior is not None:
@@ -295,6 +308,12 @@ def main():
             strictG,accepted_path=anchor[:2]
             prior=(strictG,accepted_path)
             lam=anchor[0]+step
+        if terminal and modes==24:
+            anchor=saved_anchor
+            strictG,accepted_path=anchor[:2]
+            prior=(strictG,accepted_path)
+            lam=pending_g
+            step=lam-strictG
         while True:
             ordinal=len(state["attempts"])
             directory=work/f"gauge-{ordinal:03d}-M{modes}-G{lam:.10f}"
@@ -307,7 +326,10 @@ def main():
                     "audit-angular":16*(3*modes+1),"nodes":401,"max-nodes":6000,"tol":"2e-7",
                     "bc-tol":"1e-7","physical-bc-tol":"2e-9","rhs-block":8}
             options=[y for key,value in keyval.items() for y in ("--"+key,str(value))]
-            if anchor is not None:
+            if pending_field is not None:
+                initial=pending_field
+                pending_field=None
+            elif anchor is not None:
                 anchorG,anchor_run,z=anchor
                 weight=(lam-anchorG)/(target-anchorG)
                 x,y,p,scale=[z[k].copy() for k in ("x","y","p","pscale")]

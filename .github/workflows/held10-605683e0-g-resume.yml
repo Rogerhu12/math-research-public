@@ -1,0 +1,84 @@
+name: Held10 original interrupted design continuation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-605683e0-g-resume.yml']
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      branch_kind:
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      BRANCH_KIND: ${{ inputs.branch_kind || 'g' }}
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 0342b1ad139f1ddc5616fdedf35dad28cc6c9219
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical runtime and check project rules
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/resume-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import os, json, subprocess
+          from pathlib import Path
+          p = Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revs = {r["revision"] for r in json.loads(p.read_bytes())["files"]}
+          for rev in sorted(revs | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/rules-worktree" HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules-worktree" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules-worktree" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ env.BRANCH_KIND == 's36' && '46294077287' || '46295922171' }}
+          name: ${{ env.BRANCH_KIND == 's36' && 'held10-r111-cross-field-46294077287-1' || 'held10-slow36-g012-pair-46295922171-1' }}
+          path: ${{ runner.temp }}/resume-original
+      - name: Compare actual accepted spline, source and pending unaccepted Newton field
+        run: |
+          python "$TOPIC/scripts/resume_605683e0/g_branch/restore.py" "$BRANCH_KIND" "$RUNNER_TEMP/resume-original" "$GITHUB_WORKSPACE"
+          python -u "$TOPIC/scripts/resume_20261126/tail_recovery_setup.py" --repo "$GITHUB_WORKSPACE" --work "$RUNNER_TEMP/resume-physics" > "$RUNNER_TEMP/resume-bootstrap.log" 2>&1 || { tail -c 5000 "$RUNNER_TEMP/resume-bootstrap.log"; exit 1; }
+      - name: Resume actual Newton and publish each accepted complete field
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const path = require("node:path");
+            const entry = path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,"scripts/resume_605683e0/g_branch/live.cjs");
+            await new Promise((resolve,reject)=>{
+              const child=require("node:child_process").spawn(process.execPath,[entry],{stdio:"inherit"});
+              child.on("error",reject);
+              child.on("close",c=>c===0?resolve():reject(new Error("Scientific process exit "+c)));
+            });
+      - name: Preserve complete terminal checkpoint
+        if: always()
+        run: python "$TOPIC/scripts/resume_605683e0/g_branch/keep_pending.py" "$RUNNER_TEMP/resume-physics" "$RUNNER_TEMP/resume-fields"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-605683e0-${{ env.BRANCH_KIND }}-terminal-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/resume-fields
+          retention-days: 5
+          compression-level: 1
