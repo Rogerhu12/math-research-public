@@ -159,6 +159,23 @@ def odd_bounds(coef,length):
     return out
 
 
+def padded_source(cg,ordinary,padding,extra,executed):
+    # Keep the original exact-nesting and R330 repair margin in every jet.
+    # Add only the parity remainder of that particular coordinate derivative.
+    prev=2e-12 if padding is None else padding
+    table={(r,b):float(up(prev+extra[f"{r},{b}"])) for r in range(3) for b in range(3-r)}
+    code=ordinary(cg,None)
+    marker="        s=once(s,marker,injected+marker)"
+    raw="lo(x-2e-12),hi(y+2e-12)"
+    radii=repr(table)
+    new=f"lo(x-({radii})[r,b]),hi(y+({radii})[r,b])"
+    patch="    s=once(s,"+repr(raw)+","+repr(new)+")\n"
+    out=cg.once(code,marker,"        injected+="+repr(patch)+"\n"+marker)
+    compile(out,str(HERE/"3f95_strong_99958_current_geometry.py"),"exec")
+    executed.append(({f"{r},{b}":v for (r,b),v in table.items()},T.identifier(out)))
+    return out
+
+
 def verify_general(meta,inp,files,field,delta,given,folder):
     # The actual position is the exactly specified even center file plus
     # the explicit finite off-parity coefficients, on the same literal knots.
@@ -173,14 +190,21 @@ def verify_general(meta,inp,files,field,delta,given,folder):
     H.mount.mount(arm,spec,checks)
     if spec["complete_metric_SHA256"]!=FIXED:raise ArithmeticError("Different complete shortened problem")
     gp=folder/"padded-center-geometry.json"
-    old=S.nest.proof_padding;required=max(extra.values())
-    def bound(b):return float(up(old(b)+required))
-    S.nest.proof_padding=bound
+    previous=S.full.geometry_source;executed=[]
+    S.full.geometry_source=lambda cg,padding=None:padded_source(cg,previous,padding,extra,executed)
     try:good=arm.certify(S,inp,p,gp)
-    finally:S.nest.proof_padding=old
+    finally:S.full.geometry_source=previous
     record=json.loads(gp.read_text())
-    if (record["remaining"]==0)!=good or record["overlapSHA"]!=S.digest(p) or record.get("additional_coordinate_padding",0)<required:
-        raise ArithmeticError("The actual geometric neighborhood is not bound to this center or its signed modes")
+    if len(executed)!=1 or (record["remaining"]==0)!=good or record["overlapSHA"]!=S.digest(p):
+        raise ArithmeticError("The six-jet normal neighborhood was not executed on the indicated center")
+    table,source=executed[0]
+    original_padding=record["additional_coordinate_padding"]
+    required=2e-12 if original_padding is None else original_padding
+    if any(table[k]!=float(up(required+extra[k])) for k in extra):
+        raise ArithmeticError("The actual physical odd modes or exact-nesting margin differ")
+    record.update(complete_odd_field_SHA256=S.digest(folder/"odd.npz"),extra_odd_jet_bounds=extra,
+                  full_six_final_coordinate_padding=table,whole_six_padding_source_sha256=source)
+    gp.write_text(json.dumps(record,indent=2,allow_nan=False)+"\n")
     identity=dict(fixed=FIXED,parent=meta["physical_sha"],center=S.digest(p),odd=S.digest(folder/"odd.npz"),
                   mark=meta["chart_sha"],base_family=arm.family_id(S,inp,p),analysis_source=S.digest(Path(__file__)))
     result=dict(complete_family=T.identifier(identity),position_identity=identity,odd_coordinate_bounds=extra,
@@ -270,7 +294,11 @@ def fixture():
     keys=("0,0","1,0","0,1","2,0","1,1","0,2")
     if err>2e-12 or any(np.linalg.norm(val,axis=-1).max()>bounds[key] for key,val in zip(keys,jets,strict=True)):
         raise ArithmeticError(("Full angle, radial Jacobian or directed odd radius failed",err,bounds))
-    T.emit("full-odd-and-even-physical-basis-fixture",marked_tangent_error=err,bounds=bounds)
+    built=[]
+    compiled=padded_source(S.prod.cg,S.full.geometry_source,3e-12,bounds,built)
+    if len(built)!=1 or any(built[0][0][key]<=bounds[key] for key in keys):
+        raise ArithmeticError("Missing one of the six outward position or derivative radii")
+    T.emit("full-odd-and-even-physical-basis-fixture",marked_tangent_error=err,bounds=bounds,assembled= built[0])
 
 
 if __name__=="__main__":
