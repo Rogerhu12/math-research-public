@@ -176,9 +176,9 @@ root于2026-11-30T18:39:36.216562+00:00在公共Actions临时partial sparse clon
 
 - **R1209。** 整.625纵区间的两窗非线性真实两rim射击，两个单位速度/两帽开领六jet与整经线返回准确；真实空间mixed可响应，仍欠全mixed与纵向封口/宏tube，继续自由帽。
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull ec40eab04c02777887e5fc9ec3fe34cbe89063c6
-<!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 59dafff3d9b7f43e6b06ac00f16781616df6d1b8
 <!--run153-r1193-whole-fixed-metric-signed-sheets-->153 [实测](notes/run153-r1193-whole-fixed-metric-signed-sheets-46484021258-1.json) 双README真pull 1d5cd06a5fd47ee7818d5813edfc17db239ce104
 <!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 745cf1d56885e7e36a2bef669b9061c13f312918
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull ff9f55fbf33bc214872230407a67b98fa74ae6ed
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 4e8511427c6ebd47533014a79fb58bc6ee225c6c
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull f39a9fe97b030a573fdf58086d7517ebe3816288
+<!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull d768dad3e04224318dc1cc971956840b58f797d0
