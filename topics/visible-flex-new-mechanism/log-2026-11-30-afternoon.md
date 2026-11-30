@@ -291,3 +291,7 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 ## 2026-11-30 16:07 UTC｜R940C：保九步真父，释放整母线与旧非圆场
 
 源三件由map2a743cb4efcb66b82e9f2546303943db5a1fc428核读。恢复run46452476486/官档15394913910全部四新物理半径层，不重算前九步。55列真实有限位形包含旧Cartesian分量混合、整母线控制与终倾角、上肩割线；实际六jet同源。全部原漏峰与密肩带纳入，候选用真实Gram/物理曲率/全yaw双序球/整像，4轮及127×271独立网。脚本r940c_released_inherited_Cartesian_fields_and_tilted_meridian_controls.py、r940c_continue_nine_spatial_updates_with_whole_annular_curvature_repairs.py及公开workflow。该提交不预记新接受或成功。
+
+## 2026-11-30 16:10 UTC｜R935：向量面积的真实位移下界
+
+完整正文a77943a6efed6fba315eb3b4aa02451445d2ccf1追加极化恒等式与位移尺度，前8851B正文不变。由四分之一ΣZi×[(X+Y)i+1−(X+Y)i−1]得边位移≥2Δ/(LP+√(1+η)Lg)。若新直径变化，一并跟踪旧实际直径两端，使用τ(b)的单调必要界；不把旧D0固定于不同实体。未计算新的科学量，不计新接受；源指向H17/H18实际返回后之边界有限改形。

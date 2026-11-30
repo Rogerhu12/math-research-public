@@ -58,3 +58,11 @@ $$
  a_P(X+Y)=a_P(X)+\tfrac12\sum_iY_i\times(X_{i+1}-X_{i-1})+\tfrac12\sum_iY_i\times Y_{i+1}.
 $$
 The last term vanishes for a common line of displacements $Y_i=f_i u$. For general two- or three-dimensional steps it must be retained. A single fixed unit direction $n_0$ gives a sufficient linear lower condition $n_0\cdot a_P$ in the common-line case. Every realized body still needs its original metric, curvature, ordered normal-ball and whole-image tests.
+
+The same vertices give a displacement scale for this particular repair. Let $L_P$ be the initial polygon perimeter, $L_g=\sum\ell_i$, and let $\Delta\geq0$ be the amount by which its measured norm lies outside the permitted polygon-area interval. For a second polygon $Y$ with matching material labels, set $Z_i=Y_i-X_i$. Polarizing the last identity gives
+$$
+ a_P(Y)-a_P(X)=\tfrac14\sum Z_i\times\big[(X+Y)_{i+1}-(X+Y)_{i-1}\big].
+$$
+Hence $|a_P(Y)-a_P(X)|\leq\frac12\max_i|Z_i|(L_P+L_P(Y))$. Every admissible $Y$ has $L_P(Y)\leq\sqrt{1+\eta}L_g$. It must move at least one of these material points by $2\Delta/(L_P+\sqrt{1+\eta}L_g)$. For this comparison the permitted interval must use a radius lower bound also valid for $Y$. A radius computed only from the initial trial body does not give such a common displacement estimate.
+
+When the initial body is far from the material tolerance, its diameter need not remain fixed under repair. One can still use its measured diameter chord $d_0$: include the two endpoints of that chord among the tracked material points. If all tracked points move by at most $b$, the new diameter is at least $d_0-2b$. In the preceding lower-area inequality one may then use $\tau_b=\max\{\tau_*,(d_0-2b)/10\}$, where $\tau_*$ is any common radius lower bound for an admissible body. Its predicted minimum vector area decreases with $b$, whereas the maximum allowable change of the initial polygon area increases linearly in $b$. Any $b$ at which the lower inequality still fails gives a strict lower bound for the largest displacement of at least one of the tracked points. This comparison allows both the original diameter chord and every boundary point to move.
