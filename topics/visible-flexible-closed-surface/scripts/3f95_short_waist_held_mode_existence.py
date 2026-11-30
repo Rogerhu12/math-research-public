@@ -54,7 +54,7 @@ def gain(b,side,R):
             total+=Q(ceil(bound*(1<<28)),1<<28)*(vh-vl);floor=min(floor,lower)
     return total,Q(floor.numerator*(1<<32)//floor.denominator,1<<32)
 
-def certify(b,side,R,dg=34):
+def certify(b,side,R,dg=34,pieces=None):
     grid=[Q(0),delta,Q(1,10),Q(1,4),Q(1,2),Q(3,4),Q(1)]
     k=Q(8);a=Q(3,4)
     integrated=Q(0);p0=Q(1);worst=Q(0);g,rmin=gain(b,side,R)
@@ -80,6 +80,8 @@ def certify(b,side,R,dg=34):
         f=Fpoly(l==0);fp=deriv(f);fpp=deriv(fp)
         prim=B.to_v(product(pc,evalpoly(fp,V)))
         pm=[integrated]+[p*hh/(j+1) for j,p in enumerate(prim)]
+        if pieces is not None:
+            pieces.append((l,h,pc,pm))
         integrated=sum(pm)
         if l==0:
             assert pm[:5]==[0]*5
