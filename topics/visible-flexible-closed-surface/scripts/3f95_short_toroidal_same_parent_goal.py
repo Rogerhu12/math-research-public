@@ -23,6 +23,12 @@ def choose(parent,chain,child,fallback):
         or parent["reference"]!=chain["reference"] or child["field"]!=chain["fields"][-1]
         or origin[1] not in chain["fields"] or len(chain["accepted"])!=child["accepted"]):
         raise ValueError("The directed point is not on this actual same-target starting composite")
+    new=chain["accepted"]
+    route=chain["fields"][-len(new)-1:]
+    if (route[0]!=origin[1] or len(route)!=len(new)+1 or
+        any(row["parent"]!=route[i] or row["field"]!=route[i+1] or row["target"]!=origin[0]
+            for i,row in enumerate(new)) or (new and new[-1]["coefficient"]!=child["coefficient"])):
+        raise ValueError("The accepted physical steps do not form this actual parent-to-child chain")
     witness=parent["witness"]
     lower=witness["strict_lower"]
     if not math.isfinite(lower) or lower<=0:
