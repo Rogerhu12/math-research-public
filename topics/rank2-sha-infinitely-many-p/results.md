@@ -392,3 +392,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：全部交点卷积来自同一个完整 137 迹的三个经典权（2026-11-30）
 
 取固定weight1 Eisenstein f=E(χ137,χ−8)、g=E(1,χ137χ−8)，F_r=Tr_[32p·137/32p][f,V_(4p)g]_r，r=0,1,2。真实partial W137交换两输入且全规范因子乘积1，故F_r=[f,Vg]_r+137^(−r)U137[g,Vf]_r；全Fricke为(−1)^(r+1)。三个真Rankin–Cohen核为1、2x−1、6x²−6x+1，完整常数项按6x²组合消去，给精确96p²H_j=c₂(d)/d²+3c₁(d)/d+2c₀(d)。因此原门是三个level32p固定权2/4/6贡献的共同p²之后首位；不能先丢其中某权。 [完整证明](results/R1082-three-classical-rankin-cohen-weights-and-the-full137-trace.md)。
+
+### R1082：三权在完整整格上先投影，原 p² 除法后首位得到严格控制（2026-11-30）
+
+对固定p纳入权2/4/6的所有特征零Galois格、所有系数嵌入、Eisenstein与p^c gluing；同一有限商内的p′惯性J使全部特征值为真Teichmüller升举。Chebotarev选同一ℓ到p^(c+4)，三次P(Sℓ)在整Fourier格到p⁴等完整e_r，故D_p=(d₂+3d₁+2d₀)/(96p²)∈Z_p且其非零恰等原门。L∩wL的两有限商只有非middle Borel角色，原m全消；因此normalized Wp在真实整cohom格可逆，每符号恰rank2。权4/6原空间各选一条真正p-new Steinberg h_(p,r)，e_rF_r=d_rh_(p,r)；保全部旧/Eis/gluing费用，不凭残余半单迹直接除p²。 [完整证明](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)。
