@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原接口／3+2全部二阶P/N与九偶源加ΔV的精确交理想** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-nonzero-curvature-full-second-jets-and-ten-linear-square-coordinate-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-nonzero-curvature-full-second-jets-and-ten-linear-square-coordinate-sources.md)：在3991已付p的同一原图，完整N(T1)和所有二阶交叉项逐项保留；只除旧pA恢复w，九偶源对V=t²各一次，真实E1只给Δt。自由二次基1,t证明交理想恰九源加ΔV，完整变量差商与ρ常数系数返回原15源；t/Δ/x及所有新头仍不倒，未称该图空。0数学执行。
+
 - **完整纯原恢复／三邻u0分歧三点位置后的一个邻值参数与共同尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-one-neighbor-parameter-and-full-original-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-one-neighbor-parameter-and-full-original-scale.md)：真实极式三系数与原三矩给ai ei p′(vi)=ξ及全误差；θ邻值差图上显示普通单位证书付J/L，再恢复全部vi、权和实际γi′。不可省的L²=Cphys J保同一个E*而非任意倍；vi−1/n/d/R整像与全部位置根/幂零保留。反向精确限三矩/邻值/E*接口，其余完整原P/H/mean仍须施加。0数学执行。
 
 - **完整原普通排除／全单位3+2整个曲率p0面闭合，p获原单位付款** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md)：3989一次全C43分解恰1次/42次各m1，两整域全部实际NUM/DEN、普通base、原重数与全积返回；完整59节点/10规则将原必要C43消掉，字面目标仅已付Kold。原恢复1=J*+KT与K²身份有限提升给整个p0普通1，再撤原κ/η/u尺度并取完整自由二次常数系数。保零头与幂零厚度，只闭p0；一般p非零3+2和其它分拆继续。
