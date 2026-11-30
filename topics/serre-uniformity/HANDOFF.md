@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：2543559c8f3c9137f844f5d13c5c6aae3dd54984**（2026-11-30 17:56:22 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull为bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e，2026-11-30 17:29:59 UTC，本地部分clone/rebase记录已CLI推5983e86b0330d5376e8525a7e54f77b1fb327339。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；每次pull只读差异并立即遵守，至少每小时。
+**公开两README已读提交：806d5c50f4eefe7977e07ecfd6b7ead926b3a50f**（2026-11-30 18:04:20 UTC；远端完整compare无两README变化，未冒称实际pull）。最后真实pull为bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e，2026-11-30 17:29:59 UTC，本地部分clone/rebase记录已CLI推5983e86b0330d5376e8525a7e54f77b1fb327339。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7；每次pull只读差异并立即遵守，至少每小时。
 
 执行环境：17:36 UTC执行环境再次unavailable，apply_patch报exec-server transport closed，显式/tmp终端亦无可用环境；R1565本地修改未提交。按根8恢复GitHub集成仅小文本、期望HEAD/非force，拒绝即读新HEAD重基；保全原提交。恢复即CLI部分pull/push。root独占main、代理给blob，PAT仅CLI不落文件；数学只公开Actions。本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不存可重算raw、不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-complete-Pade-short-matrix.md)、[完整open前态](open-archive-2026-11-30-before-complete-Pade-short-matrix.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)、[完整open前态](open-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -22,6 +22,8 @@ R1529–R1553的同Z定向主元、两实二次射线、真四次Ξ/四共轭2p�
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1569](results/R1569-original-full-mother-rank-and-complete-CM-triangular-neighbor-spectrum.md)全deg≤N测试→U_d满秩g，窄d₂…d_N另缺两真实低槽；不自动满秩。全部g个原母矩为同C_(12h+7)的单位三角列，保B1/六次尖。新O′=O+2Oj,j²=−1有6(p+1)真邻居，i<p唯一整分解给同一Φ；准确2g个单极u^(2g)+1/4、与分子互素、Φ0=0，C7=−49Φ(−1/27)/(48D₀)。各项单位不推原指定和非零。
+
 [R1568](results/R1568-original-two-isogeny-adjoint-and-complete-Pade-source-short-matrix.md)原全部S_j经三条实际二边与带分歧留数，等于g个指定母矩配同一(2g−2)×g底域矩阵。U_d=−36/(−16)^g Tr[z^(1−g)W_d/(z+32)]为deg≤g−1，多项式系数仅三次Newton；v0迹真消、v1母端值保。原已知低段E必须在像内，至少g−2条左核约束；未把维数或有限probe代统一失配。
 
 [R1565](results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md)同一Y₀′=P²的真theta经三个实际二核给全两臂式；第二类移权锁唯一2β²ρ·bsP补项。原D_M必降到g₀=k/2维母空间，真实j287496行及j54000处两导数与P2构成同一两未知的四行。B0/B1和母端值全保，尚未证全p秩失配。
@@ -32,19 +34,9 @@ R1529–R1553的同Z定向主元、两实二次射线、真四次Ξ/四共轭2p�
 
 [R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真Tate Hasse/属4盖/Véluμ给全标记T3=Tr(v^−aF(Bσ))，全函数域与S交换、转置无乘子；Klein Λ3及两S全迹保附加CM、z0高极/z∞，不推非零。
 
-R1557/59原S_j=(L_j/6)(Cη_j/ω)(O)、固定C_j/G和全CM p次补、Tr(GC_j)=γ₀d_j/L_j均保；六外点逐点ML清极。原EF首−1给全内24升点在L[p+1]；真dlog m_P=κ_P+G(P)^pω/γ₀及C³η=Cη保全SS/B1/O常数，单端单位不排两和。
+R1551–59的原全母theta、固定外函数、完整p²窗、两个CM角色与四元数耦合、椭圆Cartier/真Miller/六点ML及全24升点均保于open、原文和完整前态。尤其十二尖、B0/B1/∞、绝对Frob根、p共振、D^p=D与S²和端点母值不删；母非零不代两指定S比例。
 
-R1551–56完整母theta/四元数邻居、十二尖、固定外函数及p²窗均保于open与前态；原wᵖ、B0/B1/绝对Frob根、Tate反射、D^p=D与p共振不删，母非零不代指定S行。
-
-R1541–49的Legendre/Miller/双周期/Cauchy/物理GM与V整图按原文保全，特别Bᵖcarry、p共振及同一modp² lift不更换。
-
-R1549物理Ψ/GM/真V两图和Baker尺度给Kβ∈Fp×、SS[p]首−1；原modp² lift不变。
-
-旧原各B0/B1/∞、双周期与全平方和输入详open及完整前态；有限域无正性捷径。
-
-R1521/23/25的actual sharp首p导数/源、全SS/B0/∞与三CM常数均保，P3后r_T不假非零；Q真p²+p+1极和O的p−1极不代原门不相容。
-
-R1512–R1525全BP/P3、Miller/O与原sharp源按open及前态；固定前缀、整除、P2/∞/wᵖ/Λ≠0同立，有限域Gram无正性。
+R1478/R1500/02及R1512–54原固定前缀、整除、P2/∞/wᵖ/Λ≠0、全部BP标记、GM/V整图、Miller/O补偿、Bᵖcarry与双周期保持。所有modp²升不改，有限域Gram/平方和无正性；原S₂≠0且14985S₃=30914S₂仍须与全P3同排。
 
 ### O4：实际两投影、全共链及整格
 
@@ -76,4 +68,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-R1568将全部原S_j放入同一短矩阵及指定母矩；R1569继续全母矩theta/真四元数谱，R1570把原三D列化真实Euler/Cauchy源后优先母三行一般det。九素run46476907465已DONE，结果见notes/2026-11-30-original-two-isogeny-four-row-probe-outcome.md，不扩扫。R1567全h<p有限部已付，global R1571续SS→CM/O及原FP其它源/两接口/I。O2同Z全负/ρ0/c1/调节子零保；O0–O6全OPEN。
+O1优先R1570原三D列的Euler/Cauchy公式和母三行一般det；R1569已把所有指定母矩带入同一真实Φ，不能只用单极非退化代目标。九素四行/母三行窗口DONE，见既有outcome，不扩扫。global R1571继续全SS→CM/O、两个actual critical差、原FP含p分母源及两接口/I。O2推进同Z真实Selmer/范数输入，所有全负/ρ0/c1/调节子零仍保。终端恢复即真实pull，当前O0–O6全OPEN。

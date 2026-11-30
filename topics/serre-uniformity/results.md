@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1569 全母测试满秩、全部CM三角矩及真实邻居极集（已证明）**：[R1569](results/R1569-original-full-mother-rank-and-complete-CM-triangular-neighbor-spectrum.md)全deg≤N测试→U_d满秩g，窄d₂…d_N另缺两真实低槽；不自动满秩。全部g个原母矩为同C_(12h+7)的单位三角列，保B1/六次尖。新O′=O+2Oj,j²=−1有6(p+1)真邻居，i<p唯一整分解给同一Φ；准确2g个单极u^(2g)+1/4、与分子互素、Φ0=0，C7=−49Φ(−1/27)/(48D₀)。各项单位不推原指定和非零。
+
 - **R1568 全部原Padé标记和的二同源伴随与短矩阵（已证明）**：[R1568](results/R1568-original-two-isogeny-adjoint-and-complete-Pade-source-short-matrix.md)原全部S_j经三条实际二边与带分歧留数，等于g个指定母矩配同一(2g−2)×g底域矩阵。U_d=−36/(−16)^g Tr[z^(1−g)W_d/(z+32)]为deg≤g−1，多项式系数仅三次Newton；v0迹真消、v1母端值保。原已知低段E必须在像内，至少g−2条左核约束；未把维数或有限probe代统一失配。
 
 - **R1567 原首p解析源的两临界normal及完整有限部（已证明）**：[R1567](results/R1567-original-first-p-analytic-critical-sources-and-complete-finite-part-reader.md)同参考old/top合并消实际u/v及γ lift，原首项仍用规定R̂_h。h=m+1,m+2准确给mΓ_pR_m、2Γ_{p−1}R_m；其余至p−1均由pure零像或跨p阶乘为零。SS双极/简单极给e−2=8θ²Γp−1、e−1=4θΓp，有限kernel须补mλm+1+λm+2t，不能延用regular RC。低h≤m读p²、高h仅p；全p分母/CM/twister/I仍开。

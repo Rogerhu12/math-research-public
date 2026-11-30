@@ -352,3 +352,11 @@
 - 原固定低段E及ΛS=E落入(2g−2)×g同一矩阵，g−2左核只是必要条件，不当统一矛盾。
 - root逐式核全部比例/次数/端点/负指数与R1502；继续三D列一般det、指定母矩和完整P3。
 - 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 17:56:22 UTC读2543559c8f3c9137f844f5d13c5c6aae3dd54984，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1569全母矩与固定邻居谱
+
+- 全deg≤N测试满射到g母列；原2g−2窄行缺的两槽恰原两个齐次前缀，不偷加P2。
+- 全部g个指定母矩给7mod12的CM系数单位三角式，最高i=p−4；原B1端及六次尖指标保。
+- 新O′真6(p+1)邻居与唯一i<p整分解给同一Φ的完整2g单极、Φ0=0及C7常数；留数单位不代值单位。
+- root核全部角色、两端次数、六单位和与常数；压缩H/open前态保全，继续三实际D列的一般det。
+- 规则：最后真实pull bbca64fffa40fcaf35533ab0aefad2cf7e9b7f7e /2026-11-30 17:29:59 UTC；2026-11-30 18:04:20 UTC读806d5c50f4eefe7977e07ecfd6b7ead926b3a50f，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

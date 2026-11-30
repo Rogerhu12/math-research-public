@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[完整open前态](open-archive-2026-11-30-before-full-mother-neighbor-spectrum.md)保全本次压缩前全部原式、边界、来源及运行记录。
+
 [完整open前态](open-archive-2026-11-30-before-complete-Pade-short-matrix.md)保全本次压缩前全部原式、边界、来源及运行记录。
 
 [完整open前态](open-archive-2026-11-30-before-critical-analytic-finite-part.md)保全本次压缩前全部原式、边界、来源及运行记录。
@@ -60,6 +62,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1569](results/R1569-original-full-mother-rank-and-complete-CM-triangular-neighbor-spectrum.md)全deg≤N测试→U_d满秩g，窄d₂…d_N另缺两真实低槽；不自动满秩。全部g个原母矩为同C_(12h+7)的单位三角列，保B1/六次尖。新O′=O+2Oj,j²=−1有6(p+1)真邻居，i<p唯一整分解给同一Φ；准确2g个单极u^(2g)+1/4、与分子互素、Φ0=0，C7=−49Φ(−1/27)/(48D₀)。各项单位不推原指定和非零。
+
 [R1568](results/R1568-original-two-isogeny-adjoint-and-complete-Pade-source-short-matrix.md)原全部S_j经三条实际二边与带分歧留数，等于g个指定母矩配同一(2g−2)×g底域矩阵。U_d=−36/(−16)^g Tr[z^(1−g)W_d/(z+32)]为deg≤g−1，多项式系数仅三次Newton；v0迹真消、v1母端值保。原已知低段E必须在像内，至少g−2条左核约束；未把维数或有限probe代统一失配。
 
 [新R1565四行有限结果](notes/2026-11-30-original-two-isogeny-four-row-probe-outcome.md)：run46476907465/job142053401048/source cd3425ccedae867013839be3baa12f1e3bf42a6e，固定九素原四行及独立母三行均rank2/aug3；p71必须K″行。窗口已DONE不扩扫，继续母三行一般det；不把有限失配推广全p或四行rank代母rank。
@@ -78,27 +82,11 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 [R1556](results/R1556-original-two-CM-characters-and-complete-quaternion-neighbor-readout.md)母η²在同K的真导子4λ、level144权一角色锁定；O_K+O_Kj,j²=−2的6(p+1)范数p元给全部p+1像线及i<p唯一整邻居分解。原AI_G全部pi槽保−1/(72r)、mod4/λ角色及β̄′²/β′耦合；仅二进标记投影rank2，不把完整算子降秩，原两指定S行仍待排。
 
-[R1554](results/R1554-original-full-CM-Wronskian-and-two-fixed-outer-functions.md)同一满六上actual W=C_p·H_p，H_p为导子λ、infinity type2p−1的两真CM theta，全部p倍项由所有cusps极界及指数残类唯一消净。原S₂/S₃精确读取固定(P_j°)^pΦ的p²槽，保r_e^(p²)和真实59940比例；倍二四次支显式给两外函数。R1279旧exact不重复算新，原指定槽非零仍待。
+R1478/R1500/R1502的原全正块仍保固定前缀、原有限截断、整除、P2、附加无穷标记、全部BP节点及Λ≠0。偏置T₀≠0已付，原S₂非零与14985S₃=30914S₂仅锁唯一Λ；完整S₂T₀+A₁u₂Δ₂T₁=0仍须排，不能用任意母矩替指定列。
 
-[R1552](results/R1552-original-fixed-weight-four-source-and-full-pre-p-squared-convolution.md)原全标记S_j准确化为同一固定Φ=(E4/s)∫η²的pi槽，actual W=η^(4p)w/b^p在全部满六cusps整且θW=C_pE4/s。两真二元theta格使0<h<p²的全部p倍A_h为整数零，消尽整个读数窗中未定积分槽；固定theta相位、B1端和绝对Frob根保。仍须排S₂≠0且14985S₃=30914S₂。
+R1551–56的乘法Cartier D^p=D、全P3/Tate反射、十二尖、同权母theta和两固定外函数、两个真CM角色、全部i<p四元数唯一邻居与p²短窗详本轮完整open前态及原文。二进角色rank2仅局部因子，不能降完整算子秩；实际β̄′²/β′、r_e^(p²)、59940尺度及B1端始终保。
 
-[R1551](results/R1551-original-multiplicative-Cartier-full-positive-Miller-and-Tate-weight-block.md)全Kβ固定使α=dB/(ZP)=dlogG，真实D^p=D及S(F)^p=(1−D^(p−1))F；完整P3含B0/B1等价S(M)=χrem(X^aW)+BP/A1，并锁单一真实J、末槽W0。原Tate框给α=c^kΔ^g dQ/Q，U_p保系数时须反射B↦1−B，全权p+1正则块平方一。全部Ev的j尾及第p槽保；母η²由两实际theta格得整数A(pn)=A(n/p)，不代指定卷积非零。
-
-[R1549](results/R1549-original-bounded-physical-zeta-Verschiebung-charts-and-positive-supersingular-phase.md)同一短框的c^m=ξ^pR+S给唯一奇Ψ=YR，dΨ=(g−fξ)ω；完整GM、弦切f s−s^p及全可分核trace成立。实际V的T^p−fT=−Ψ经O图粘成跨SS真正规化，锁[p]首槽−g^(p−1)。原Δ=−432及Baker实尺度给E_(p+1)=12g=−24H，全部Kβ∈Fp×，原有向三挠相位统一+1。没有改选modp² lift或令节点本身Fp；原P2/P3共零仍待。
-
-[R1547](results/R1547-original-dual-Gauss-Lobatto-rules-and-physical-two-period-convolution.md)原P及Df₁的H给同一Beta的两真规则，完整差恰∞留数；首次漏槽−F_a/m，原P2的Bᵖ消导仍留−E_n/(3a)端项。反序P/H恰同一物理cubic的f/g两Hasse行，全部P3固定权之∞项为−[tᵇ]zᵇD/(fg)/m。D_b=−W(0)不可由Euler恢复，真双周期仅在b<p段替换；完整H根和/∞项、零支不略，尚无不相容。
-
-[R1545](results/R1545-original-Lame-critical-divisor-and-complete-marked-Cauchy-transport.md)T⁻¹S的真实Jacobi谱恰原Df₁的H根，H=(2B−1)P−3BXP′、H′=−P/12；同U,V的两读数在全部H根共用36h/P(h)²权。完整Cauchy矩阵保原P根及额外0，反射0列给三重carry；全P3迁移为实际线性Frob核且保1/3分歧计数。原Sturm两强迫与Rc双侧Bézout全锁，不假H根在Fp²，不以变换本身排零。
-
-[R1544](results/R1544-original-full-Miller-Legendre-cycle-and-two-specified-square-traces.md)原Miller矩阵补真零log行，三残类给G的完整(u_x,v_x,f_x)及det(1−xTS²)=S(x)/S(0)。原Bézout锁真实循环列/行，并将全log矩送入同一TS²；三二挠整边界给两全参数分部式。e0迫U,V∈W₀且degU=N−1，消最高修正是旧接触；d≥2另迫同一V的μ(V²)=μ(yᵃV²)=0，两者全SS迹/尺度已付，尚未排共零。
-
-[R1541](results/R1541-original-Legendre-projections-full-supersingular-trace-and-resonant-degree-derivative.md)R1334全原尺度给U=Π_N(yⁿL)、V=Π_N(yᵃU)，e0时K₄恰为unit·μ(V²)。真实节点插值消尽P′权，完整内部迹另保准确c²/n；中央双计、两P3反射商及附加B0全保。μ_j低段为L²系数的阶乘倍，高段由同次数形变的有限闭路径导数确定；j=4k的唯一p极给真末外unit，非首共振的假零边界。仍未排原共零。
-
-R1512–39的完整Lamé/三同源/Cartier/Miller输入逐条在[本次完整前态](open-archive-2026-11-30-before-fixed-weight-four-source.md#o1原两jet及真实p进位)，源文件保持原位：同一last-safe C、全两臂/截尾、两∞帧及(t+1)^p、全部BP与B0/B1、两CM端、p槽/反射分歧、固定前缀/P2/Λ≠0及所有商项均保。真实exact首p补偿与J∞抵消不许删；r_T、Q的p零槽可为零，指定平方/通量总和在有限域无正性。R1512端点同一P*、R1521高极单位、R1532余数单位和R1535独立输入均不代原两行非共零。
-
-R1500原P2/P3+固定前缀/原可整除条件严格等价两个指定N维余式成合法非零比例，附加B0及全部wᵖ必带。R1502 S₂锁唯一Λ、14985S₃=30914S₂仅必要；R1425/1447已排Λ0。R1495/97全Z₀/R_c尾、共同β₀和首p谐和不反除V_p；R1504原Q₈/属3/SS相位及平方权没有正性捷径。
-
-R1507/09完整Dixon差在同向属7盖与实际Gauss/Darboux归一、高尾和首漏均付；两个端来自同一固定非挠点，非两独立单位。R1492六真标记、R1489指定四行及R1478 Gaussian必要式沿逐字前态。原两Beta矩、Gauss共振、Hahn整臂、Dixon半窗和三极primitive中的全部e₀/端点/相位条件不删；邻格unit、谱简单、全长求和及有限Gram平方和都不排原两个读数共同零。
+R1495–1549的正/反Miller原函数、全标记Hermite/余式、两真实周期与Lamé/Cauchy/双Hasse/物理V/GM来源全部保于前态链。α与g的物理尺度、SS全分歧、p共振/双周期及原modp²提升不改；Dixon同P*不作另一独立单位，不从有限域Gram或平方和取正性。已登记零比例、有限窗口和明确失败路线不重做。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
