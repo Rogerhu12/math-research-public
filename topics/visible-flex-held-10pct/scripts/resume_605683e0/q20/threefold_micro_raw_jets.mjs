@@ -12,7 +12,8 @@ const configBytes=fs.readFileSync(cfgFile), packetBytes=fs.readFileSync(packetFi
 if(sha(configBytes)!=='fcee905733016eff919ff6ca42bd3b345aefb2fd547435332ee8ef5b679ddd51'||sha(packetBytes)!==expected)
   throw Error('Different fixed source or actual physical field');
 const cfg=JSON.parse(configBytes),pk=JSON.parse(zlib.gunzipSync(packetBytes)),cp=pk.response.checkpoint,source=pk.source;
-if(!pk.response.converged || !(pk.response.residual<1e-9) || pk.response.heightJetJacobian.length!==1776)
+const declaredModes=cp.parameters.modes;
+if(!pk.response.converged || !(pk.response.residual<1e-9) || ![24,32].includes(declaredModes) || pk.response.heightJetJacobian.length!==declaredModes*(3*declaredModes+2))
   throw Error('The nonlinear trajectory must be complete');
 const scripts=path.join(restored,'scripts'),repro=path.join(restored,'repro/source-root');
 process.env.VISIBLE_FLEX_SOURCE_ROOT=repro;
@@ -25,7 +26,7 @@ const {createFastSplitFluxMomentumTailEngine}=await mod(deps,'f6tail_fast_split_
 const {createMomentumPhysicalJetEvaluator}=await mod(deps,'f6tail_momentum_physical_jets.mjs');
 const phys=scaledMicroTail(createRecalibrationFactory(cfg).assemble(),source.h,source.gamma,source.template_config);
 const stages=subdividePhysical(phys,cp.parameters.physicalDepth,cp.parameters.shootingParts),N=stages.cells.length,M=cp.parameters.modes;
-if(N+1!==cp.states.length||JSON.stringify(cp.rawNode)!==JSON.stringify(stages.rawNode)||M!==24)throw Error('Different material grid');
+if(N+1!==cp.states.length||JSON.stringify(cp.rawNode)!==JSON.stringify(stages.rawNode)||M!==declaredModes)throw Error('Different material grid');
 const gaps=[],rCuff=phys.parameters.rCuff,all=[],ms=Array.from({length:M},(_,j)=>3*(j+1));
 let eng=null,ev=null,lastMu=null;
 for(let n=0;n<=N;n++){

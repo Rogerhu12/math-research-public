@@ -26,9 +26,9 @@ def main():
     if not np.array_equal(H,record["request"]["height"]):
         raise ValueError("Native request and real annular height differ")
     model=Annulus(d,sf,outer,angles=768)
-    t=np.array([0.]);A=model.background(t)[2][0];ratio=model.wi/model.ri
-    ps=model.wi*y[24:,0]
-    pss=ratio*(model.rhs(t,y)[24:,0]+A*y[24:,0])
+    M=len(H);t=np.array([0.]);A=model.background(t)[2][0];ratio=model.wi/model.ri
+    ps=model.wi*y[M:,0]
+    pss=ratio*(model.rhs(t,y)[M:,0]+A*y[M:,0])
     ns=np.r_[j["meanSlopeCorrection"],j["slope"]]
     nss=np.r_[j["meanSecondCorrection"],j["second"]]
     ds=ps-ns;dss=pss-nss

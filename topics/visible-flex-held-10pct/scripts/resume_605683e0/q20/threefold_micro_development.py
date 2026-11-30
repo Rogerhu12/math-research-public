@@ -45,11 +45,11 @@ def scalar_fields(src):
     assert digest(state)==d["actual_regular_field"]
     with np.load(af) as v:
         t=v["t"].copy();y=v["states"].copy();H=v["outer_H"].copy()
-    A=Annulus(d,state,H,angles=768);r,w,ratio=A.background(t)
+    M=len(H);A=Annulus(d,state,H,angles=768);r,w,ratio=A.background(t)
     ddy=np.column_stack([A.rhs(t[k:k+64],y[:,k:k+64]) for k in range(0,len(t),64)])
     def jets(r,w,a,y,f):
-        return np.stack([r[:,None]*w[:,None]*y[:24].T,w[:,None]*y[25:].T,
-                         (w/r)[:,None]*(f[25:]+a*y[25:]).T],axis=1),np.stack([w*y[24],(w/r)*(f[24]+a*y[24])],axis=1)
+        return np.stack([r[:,None]*w[:,None]*y[:M].T,w[:,None]*y[M+1:].T,
+                         (w/r)[:,None]*(f[M+1:]+a*y[M+1:]).T],axis=1),np.stack([w*y[M],(w/r)*(f[M]+a*y[M])],axis=1)
     outer,mean=jets(r,w,ratio,y,ddy)
     raw=readz(src.raw);geo=readz(src.background)
     raw_manifest=json.loads((src.raw.parent/"all-raw-layers.json").read_bytes())
@@ -68,7 +68,7 @@ def scalar_fields(src):
     assert 0<cuff<lo<r_native[0]
     grid=np.r_[0.,lo,r_native,r[1:]]
     if np.any(np.diff(grid)<=0):raise ValueError("Repeated radius in accepted physical scalar trajectory")
-    h=np.concatenate([np.zeros((2,3,24)),native,outer[1:]]);mm=np.concatenate([np.zeros((2,2)),m_native,mean[1:]])
+    h=np.concatenate([np.zeros((2,3,M)),native,outer[1:]]);mm=np.concatenate([np.zeros((2,2)),m_native,mean[1:]])
     coeff=BPoly.from_derivatives(grid,h);means=BPoly.from_derivatives(grid,mm)
     return SimpleNamespace(ann=A,annmesh=r,innermesh=r_native,scalar=coeff,mean=means,geo=geo,
                           af=digest(af),connector=digest(dfile),source_H=H,seam=seam,lo=lo,cuff=cuff)
@@ -86,11 +86,11 @@ def develop(c,angles,res,out):
     rad=np.r_[native[:,0],outer];w=np.r_[native[:,1],w];wp=np.r_[native[:,2],w[len(native):]*ratio/outer]
     if np.any(np.diff(rad)<=0):raise ValueError("Cartesian integration radii are not ordered")
     zmean=integ(w+c.mean(rad),rad)
-    th=np.arange(angles)*2*np.pi/angles;ms=3*np.arange(1,25)
+    th=np.arange(angles)*2*np.pi/angles;ms=3*np.arange(1,len(c.source_H)+1)
     H,Hr,Hrr=(c.scalar(rad,k) for k in range(3))
     mp=c.mean(rad);mpp=c.mean(rad,1);save=np.unique(np.r_[0,np.searchsorted(rad,c.cuff),np.searchsorted(rad,c.lo),
       np.linspace(2,len(native)-1,140*res,dtype=int),np.searchsorted(rad,np.linspace(ri,R,200*res)),len(rad)-1]);save=save[(save>=0)&(save<len(rad))]
-    all_m=np.arange(1,25)[:,None]*3;co=np.cos(all_m*th);dt=-all_m*np.sin(all_m*th);dtt=-all_m**2*co
+    all_m=ms[:,None];co=np.cos(all_m*th);dt=-all_m*np.sin(all_m*th);dtt=-all_m**2*co
     coeff_mean=c.mean(rad);mpp=c.mean(rad,1);Xsave=np.empty((len(save),angles,3))
     max_metric=max_curvature=0.;min_proj=1.;worst=None;rim=None
     with TemporaryDirectory() as tmp:

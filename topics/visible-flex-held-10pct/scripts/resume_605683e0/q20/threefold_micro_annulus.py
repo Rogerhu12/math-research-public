@@ -28,7 +28,7 @@ class Annulus:
         D=np.array([r["old_stable_D"] for r in design["rows"]])
         self.U0=np.zeros(M);self.P0=np.zeros(M+1);self.J0=np.zeros((M+1,M))
         if M==24:self.J0[1:]=np.diag(R*D)
-        elif inner_packet is None:raise ValueError("The 32-mode annulus requires a full 32-mode nonlinear inner response")
+        elif inner_packet is None:self.J0=None
         self.native=None
         if inner_packet is not None:
             rec=read_physical_packet(inner_packet,design,design["_connector_sha256"]);resp=rec["response"]
@@ -85,10 +85,12 @@ class Annulus:
         return out
 
     def bc(self,lo,hi):
+        if self.J0 is None:raise ValueError("Missing true 32-mode inner boundary response")
         M=self.M
         return np.r_[hi[:M]-self.H/(R*W),lo[M:]-(self.P0+self.J0@(lo[:M]-self.U0))]
 
     def bc_jac(self,lo,hi):
+        if self.J0 is None:raise ValueError("Missing true 32-mode inner boundary derivative")
         M=self.M
         return (np.block([[np.zeros((M,M)),np.zeros((M,M+1))],[-self.J0,np.eye(M+1)]]),
                 np.block([[np.eye(M),np.zeros((M,M+1))],[np.zeros((M+1,M)),np.zeros((M+1,M+1))]]))

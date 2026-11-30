@@ -50,8 +50,8 @@ def main():
         annfile=original.unique(a.annulus,"annulus-2.npz");assert original.hashfile(annfile)==report["stages"][-1]["field_sha256"]
         with original.np.load(annfile) as state:H=state["inner_H"].tolist()
         origin="Accepted original nonlinear outer annulus on this fixed physical metric: "+original.hashfile(annfile)
-    assert len(H)==24 and max(map(abs,H))>0 and all(math.isfinite(x) for x in H)
-    H=H+[0.]*(active_modes-24)
+    assert len(H) in (24,active_modes) and max(map(abs,H))>0 and all(math.isfinite(x) for x in H)
+    H=H+[0.]*(active_modes-len(H))
     warm_sha=None
     if a.warm:
         prior=read_physical_packet(a.warm,d,original.hashfile(designfile))
@@ -60,6 +60,9 @@ def main():
         if prior["response"]["checkpoint"]["parameters"]["nativeBatchManifestSHA256"]!=old_digest:
             raise ValueError("Archive manifest and original returned state differ")
         warm_sha=original.hashfile(a.warm)
+        old_parameters=prior["response"]["checkpoint"]["parameters"]
+        old_depth=old_parameters["physicalDepth"];old_modes=old_parameters["modes"]
+        if old_depth>active_depth or old_modes>active_modes:raise ValueError("Physical continuation cannot coarsen the source field")
     original.instrument(chord/"scripts")
     worker=chord/"scripts/950f-tail-stage-port-v3.mjs"
     shutil.copy(HERE/"threefold_micro_scale.mjs",worker.parent)
@@ -74,19 +77,20 @@ def main():
         same_grid="""if(process.env.M3_MICRO_WARM){
  const raw=fs.readFileSync(process.env.M3_MICRO_WARM),cp=JSON.parse(zlib.gunzipSync(raw)).response.checkpoint;
  const current={...dn.tail.parameters,nativeBatchManifestSHA256:process.env.M3_MICRO_WARM_MANIFEST,shootingAlgorithm:'bounded-chord-v1',chordMaxCorrections:cfg.chordMaxCorrections,finalStageJacobian:'fresh-original'};
- const extended=process.env.M3_MICRO_EXTENDED==='yes', spectral=process.env.M3_MICRO_SPECTRAL==='yes';
- if(spectral)current.modes=24;
+ const extended=process.env.M3_MICRO_EXTENDED==='yes',spectral=process.env.M3_MICRO_SPECTRAL==='yes';
+ const oldM=cp.parameters.modes,oldDepth=cp.parameters.physicalDepth;
+ if(spectral){if(oldM!==24||M!==32)throw Error('Unsupported spectral re-projection');current.modes=oldM;}
  if(extended){
-  current.depth=1152;current.physicalDepth=8;current.farPadding=current.linearFar-8;
+  current.depth=144*oldDepth;current.physicalDepth=oldDepth;current.farPadding=current.linearFar-oldDepth;
  }
  const keys=new Set([...Object.keys(current),...Object.keys(cp.parameters)]);
  const diff=[...keys].filter(k=>k!=='traceFile'&&JSON.stringify(cp.parameters[k])!==JSON.stringify(current[k]));
- const expectedRaw=extended?dn.tail.rawNode.slice(0,9):dn.tail.rawNode;
+ const expectedRaw=extended?dn.tail.rawNode.slice(0,oldDepth+1):dn.tail.rawNode;
  if(diff.length||JSON.stringify(cp.rawNode)!==JSON.stringify(expectedRaw)){
   const details=diff.map(k=>[k,cp.parameters[k],current[k]]);
   throw Error('Different native physical geometry or arithmetic '+JSON.stringify(details)+' raw-grid equal='+String(JSON.stringify(cp.rawNode)===JSON.stringify(expectedRaw)));
  }
- if(cp.states.length!==1153||!cp.states.every(r=>r.length===48&&r.every(Number.isFinite)))throw Error('Missing original stages');
+ if(cp.states.length!==144*oldDepth+1||!cp.states.every(r=>r.length===2*oldM&&r.every(Number.isFinite)))throw Error('Missing original stages');
  const states=cp.states.map(v=>Float64Array.from(v));
  if(spectral){
   let oldEngine=null,oldMu=null,maxRawError=0,maxNewMean=0,highMomentum=0;
@@ -152,8 +156,8 @@ if(cfg.initialCheckpoint){"""
         VISIBLE_FLEX_NATIVE_RUN_DIR=str(work/"native-fields"),VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
         VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(SCRIPTS/"nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py"),
         M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=active_graph_sha,M3_FULL_EVENTS=str(events),M3_FULL_SOURCE=str(source))
-    if active_depth>8:env["M3_MICRO_EXTENDED"]="yes"
-    if active_modes>24:env["M3_MICRO_SPECTRAL"]="yes"
+    if a.warm and active_depth>old_depth:env["M3_MICRO_EXTENDED"]="yes"
+    if a.warm and active_modes>old_modes:env["M3_MICRO_SPECTRAL"]="yes"
     if a.warm:env.update(M3_MICRO_WARM=str(a.warm.resolve()),M3_MICRO_WARM_SHA=warm_sha,M3_MICRO_WARM_MANIFEST=old_digest)
     for key in ("LD_LIBRARY_PATH","LD_PRELOAD"):env.pop(key,None)
     with subprocess.Popen(["node","--max-old-space-size=9000",native/"scripts/950f-tail-stage-port-v3.mjs",config],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
@@ -190,7 +194,7 @@ if(cfg.initialCheckpoint){"""
                    and min(response["minA"],response["minD"])>0 and response["audit"]["minD"]>0 and response["audit"]["minLeading"]>0):
                 raise ValueError("Incomplete original scalar, state, domain, DN or audit")
             ret["active_stages"]=144*active_depth;ret["active_modes"]=active_modes;ret["physical_DN_entries"]=len(J)
-            if active_depth>8 and active_modes==24 and a.warm:
+            if a.warm and active_depth>old_depth and active_modes==old_modes==24:
                 old=prior["response"]
                 for key in ("height","slope","second","meanSlopeCorrection","meanSecondCorrection"):
                     u=original.np.asarray(response["jets"][key]);v=original.np.asarray(old["jets"][key])
