@@ -88,6 +88,14 @@ def main(o):
         abs_lo=np.maximum(0.,np.maximum(z[0],-z[1]))
         index=int(np.argmax(abs_lo))
         if abs_lo[index]>floor:floor=float(abs_lo[index]);floor_site=[float(t).hex(),index]
+    print(json.dumps(dict(stage="directed_all_angular_maps_schur_floor",physical=prior["field"],base=F.sha(o.base),
+                          target=target,lower=floor,site=floor_site,parent_point_lower=lower)),flush=True)
+    if o.points_only:
+        result=dict(stage="angular_chart_points_only",physical=prior["field"],base=F.sha(o.base),target=target,
+                    physical_proof=o.receipt_sha,chart=chart.identity,parent_point_lower=lower,
+                    all_angular_charts_floor=floor,site=floor_site,source=F.sha(Path(__file__)))
+        o.out.write_text(json.dumps(result,allow_nan=False)+"\n")
+        print(json.dumps(dict(**result,receipt=F.sha(o.out))),flush=True);return
     goal=math.nextafter(lower,-math.inf);du=F.ivbox(iv.pi/(6*nu))[1]
     if not 0<goal<.1:raise ArithmeticError("Missing physical parent witness")
     stats=dict(leaves=0,boxes=0,failed=0,upper=0.,max_depth=0)
@@ -131,4 +139,4 @@ if __name__=="__main__":
         p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--chart-sha",required=True);p.add_argument("--receipt-sha",required=True)
     p.add_argument("--max-depth",type=int,default=14);p.add_argument("--parent-probe-t",type=float,action="append",default=[])
-    main(p.parse_args())
+    p.add_argument("--points-only",action="store_true");main(p.parse_args())
