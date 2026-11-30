@@ -57,7 +57,7 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 
 [H25六候选真实返回](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns，仍H23真49。独材料下界/采样D=.10479856；大幅全步η18.4/κτ>10⁵而拒。官档15419541074；标距区间含零、全时空同g/reach/幅度与δE仍开。
 
-[自由帽终姿的六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)以U′=U[ω]×、a′=Uv直接作用完整翼，无错误的终姿闭合约束；同纬原cone连同XYZ/全相真伙伴导、真实腰帽弦、两手性材料和实际初D同解。七件H26直接接H23→H25真49，有限归一四元数/五次平移六迹实际求值并报告ODE差，二元有理Bernstein排零不代全g；费用新付，独网及全几何仍须真实返回。
+[自由帽终姿六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)H26从H23→H25真49，U′=U[ω]×/a′=Uv，终姿自由；同纬cone/XYZ/全相真伙伴导/腰帽弦/真实D同解。有限四元数五次原函数的实际六迹、ODE差和binary排零新付，不能用理想率替真实Gram；全几何待返。
 
 ## 3. R940B：原十一空间三图与完整邻条接合
 
@@ -79,7 +79,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 三源分别接run46494160368两个真实末态，按真实长轴作单位速完整环境弯曲，β=0逐点固定；整3D微分在弯曲面基下为((1−κv)T,N,k)，同一位置给六迹。将原104角每相真正坏对/最大对保留到新实体雅可比及接受条件，粗筛大弯/幅度与全XYZ修正后再做104角×26相。原B g和新F0 g独立延续，0或1真实新空间步各自记录，未有新通过声明。
 
-[B11真F0度量的静止起步与二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)：固定同g*、F0逐点不变，从静止族作真实全壳U/V启动，六刚体Gauge/真实二阶补偿、四次整时Gram和两手性材料界。精确多项式刚性引用R1073；新增有限η界δmat≤N Rg B(η)，固定二次段数不能宏幅收敛，后继须增长真实时间段或用非多项式框。三件科学源只作低能非零起步，旧两g支不相加。
+[B11静止g*及二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)保真F0/g*，Gauge/二阶补偿/四次整时Gram及两手性材料界。引用R1073精确多项式刚性；新δmat≤N Rg B(η)表明固定N不能宏幅收敛，需增长真时间段或非多项式框。启动与旧两g支分开。
 
 [B11静止支真实首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077/job142157962363独立1空间0图、38356094097新ns，官档15421001792/41161B/SHA c1447fe6…。13416标签整时浮点Bernsteinη.00418056451，κτ.87519531、球缺3.14e−15；650同标签有限幅[.00337892370,.00339710771]，下界/采样D=.000329879。初相同X，浮点η6.66e−16；远未宏幅/1e−6，不与旧B两支合步，后继从该真末态继续多段。
 
@@ -102,7 +102,7 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 ### R940C两速度与真实空间改形
 
-[真实空间步中的两材料速度消元](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)严格用实际h的Lie导与固定g白化；三Gram和真实双曲率同一个Schur系统，正罚后保材料列不能改变的残量。完整有限二次应力恒等、C²固定世界法向场、全盘正材料图及混合两迹给出，不用仅C¹的fN作有限C²场。纯图曲率行在原物理标签处为零，新候选须同时看原物理云与反图；有限左零向量不冒连续平衡应力。后继现从真实C19全盘继续，不另开旧体副本。open已把已有状态并入各原分支，所有未解条件与旧范围/引用保持。
+[两材料速度消元](results/R940C-eliminating-the-two-material-velocities-from-a-spatial-step-on-the-marked-disk.md)用真h的Lie导/固定g白化和全三Gram、双谱同一Schur步；正罚保材料列不改残量，有限应力不冒连续应力。C²固定世界法向/全盘正材料图/混合迹各前提保留；纯图物理曲率行零，原物理云及反图都保。
 
 ### C19完整Cartesian盘与新材料配准
 
@@ -169,6 +169,8 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 R938两支多轮源直接接U20官档15415966457/047e667b…：原U保原三点和真修正；宽U新turn半径11/40、入口1/20、7/32两quarter点，父修正投新零空间。两支同原λ4 F0/g、旧EPS不变；各28 sweep/1300秒，三网含全部旧真峰/邻点，完整XYZ/Gram/曲率/球同解，费用/接受数独立。
 
 完整U结果追加宽入口证明：原λ4初形不变，仅新turn r=11/40、e=1/20；凸投影给解析全闭嵌入，7/32真实两quarter初弦>2.407/末<.781，δmat>.813>.8046，marks+真尾点另证δE>0。实际有限原函数不自动继承该证；新binary7/32与真实六迹/全g/reach另由对应实体读取。
+
+[ε初弯的新固定g](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)明确换输入：ε=1/4096，保同一个gε，初D<2.696，解析材料幅≥.824/独立δE>0；全部原弱g误差只在du²，尚缺全壳同g/reach。[逐标截面刚性与同一有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)排精确刚截面类，四XYZ释放此限制。P38端校准、三段128Gauss的同一位置/六迹，解析误差2π³⁹/39!，binary实际另测。七件22sweep/1150秒直接求全壳，无旧数组/接受数继承；原λ4两U独立。
 
 ## 6. 其他保留的正向子问题与排除范围
 

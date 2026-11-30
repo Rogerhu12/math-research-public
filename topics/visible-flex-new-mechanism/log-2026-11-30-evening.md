@@ -87,3 +87,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 ## B11：同真初g的独立首个非零空间弧
 
 [B11静止支真实首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077/job142157962363独立1空间0图、38356094097新ns，官档15421001792/41161B/SHA c1447fe6…。13416标签整时浮点Bernsteinη.00418056451，κτ.87519531、球缺3.14e−15；650同标签有限幅[.00337892370,.00339710771]，下界/采样D=.000329879。初相同X，浮点η6.66e−16；远未宏幅/1e−6，不与旧B两支合步，后继从该真末态继续多段。
+
+## R938：真正新弱初g与全截面释放的完整实体
+
+[ε初弯的新固定g](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)明确换输入：ε=1/4096，保同一个gε，初D<2.696，解析材料幅≥.824/独立δE>0；全部原弱g误差只在du²，尚缺全壳同g/reach。[逐标截面刚性与同一有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)排精确刚截面类，四XYZ释放此限制。P38端校准、三段128Gauss的同一位置/六迹，解析误差2π³⁹/39!，binary实际另测。七件22sweep/1150秒直接求全壳，无旧数组/接受数继承；原λ4两U独立。
