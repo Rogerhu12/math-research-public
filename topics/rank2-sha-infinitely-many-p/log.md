@@ -161,3 +161,6 @@
 
 - 2026-11-30 03:14:29 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表split两单ray的真正逐点anticyclotomic下降、全W转移与c号。root亲读LLZ原5.2 covariant定义/整自由/相容诱导模块，重读原双symplectic框证明；核det/cyclo移位、共同平方根、两square类m/2重数、389相反真实箭的N/d与Weil倒数、二阶mixed项。明确单腿integrality不代whole源单位或非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开20c84dc60e20ea764e1860ae6cbab888b1bf1ac0、私库5ebc4574b490a0bfcce36ec31e8dcdd1b480bac3，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 03:14:17 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 03:19:01 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表整Hilbert–90/DVR首二系数与单r真实有限域点测试。root核NP/p的固定下降、binom(p,2/3)、M饱和、两个分式及cochain p carry、Nr/p单位、(p,p²)群、局部cocycle和原odd-second最后仅需一条liftable正test；明确−7条件及whole源未闭。H逐字归档后压为当前原缺口，保全部旧证明链。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开f7e63744f09913d1902a668f94bec3b64492e6d0、私库9ecb609591c50bf2e796ab24e5852168ed919f6a，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 03:17:50 UTC；执行端均不可用，未执行成功。

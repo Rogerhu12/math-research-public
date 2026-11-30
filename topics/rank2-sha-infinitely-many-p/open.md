@@ -371,3 +371,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：两真单射线的反圆逐点下降及二阶负号已证明**：在给定真实整参数化下，δχq=−(s₊+s₋)与Weil框共同平方根相抵，使每个Poincaré点被对角C_p固定，无p次迹成本；完整双框给−½ΣW(i−j)Yij。两389反箭和真c转置给s↦δ389−s，总负号，故首导正而二阶模低项负。K−7有389水平标，但仍需原whole Gysin/tripod单位比较及完整非零。 [完整证明](results/R1082-split-single-ray-anticyclotomic-descent-and-odd-second-readout.md)。
+
+
+**R1082：原完整点轨的单Frobenius首二系数检测已证明**：C₀=NP/p真下降，P°=P−C₀，饱和DVR模M=kerN上D=p/X、D₂=p(p−1)/(2X)−pσ/X²，故首二类同时零⇔P°∈X²M。Fr_r=σ、Jbar秩一幂零、vdetJ=1时Nr=pV、上层p群(p,p²)、kerN=E[p]，且首导零时Jbar b₂(Fr_r)=P°(r)_p。必须读真实p主点而非上层modp Kummer。−7通常桥另需原whole norm/FS与负Sel一维；分子非零仍缺。 [完整证明](results/R1082-single-frobenius-point-test-for-two-primitive-coefficients.md)。
