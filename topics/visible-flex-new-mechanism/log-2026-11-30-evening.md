@@ -91,3 +91,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 ## R938：真正新弱初g与全截面释放的完整实体
 
 [ε初弯的新固定g](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)明确换输入：ε=1/4096，保同一个gε，初D<2.696，解析材料幅≥.824/独立δE>0；全部原弱g误差只在du²，尚缺全壳同g/reach。[逐标截面刚性与同一有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)排精确刚截面类，四XYZ释放此限制。P38端校准、三段128Gauss的同一位置/六迹，解析误差2π³⁹/39!，binary实际另测。七件22sweep/1150秒直接求全壳，无旧数组/接受数继承；原λ4两U独立。
+
+## R935：自由终姿的四个真实新步与第53体
+
+[H26自由终姿的真实53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) 46506957051/job142159668453为4/40、988unit/442783302339ns，官档15420469364/1122678B/SHA9989ffe0…。从H23真49加4；独η.738491、κτ1.613903、球−.0600161、材料下界/采样D=.129347。全幅约.40候选η>1.69/κτ>32拒。三标距差严格负仅条件证δE，完整几何/幅度均未达标。

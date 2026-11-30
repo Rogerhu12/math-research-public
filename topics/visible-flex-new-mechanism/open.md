@@ -20,10 +20,10 @@
 
 仍须解决的数学内容：
 
-- [完整腰至折帽](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)：在实际D≥D0前提下支持曲率正及完整中心积分/折帽二jet已成；凸平面纬圈守恒只限该类。继续全域非平面场，真实三Gram端债与完整非线性余项必须同实体消除。
-- [真实高度、支撑与周长单根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)：全角常模单根和弧长反标给G；E/F、两翼速率、整周角移与两端完整二jet仍须同体满足，拟合结点正性不授结点间整肩。
-- [半径二jet与全环重建](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：固定g−dr²正、Hess/K零向、两闭形式周期、端迹与主曲率盒须同一真实r满足。r(p)排除仅限整圈非零K带；完整r(s,p)/XYZ仍开，单值高度与绕1角势的原前提保留。
-- [独立两翼与真实边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两个全协H谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：两个谱块提供空间方向；Gauss/Codazzi、材料二矩、真实边点与新D尺度不能由近g/单块谱盒替代。H16坏根κτ19.27/25.63及端债47.7881不重试，.15不是数学上限。
+- [完整腰至折帽](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)：已证范围限真实D≥D0/正支持及折帽二jet；继续全域非平面场，三Gram端债和非线性余项同体消除。
+- [高度/周长单根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)：已保G；E/F、两翼速率、角移和两端二jet仍同体求，结点正性不授结点间。
+- [半径二jet/全环重建](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：固定g−dr²、Hess/K零向、闭形式周期、端迹及谱盒仍须同r满足。r(p)排除仅整圈非零K带，一般r(s,p)/XYZ开放。
+- [独立翼/边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：仍缺全Gauss/Codazzi/材料矩/端点/新D，单块不授完整解。旧坏根不重试，.15非上限。
 
 [H23原腰Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)已给同原非圆腰的正宽精确g初领、d^(5/2)修正、有限球扭保spin/面积与三个端矩。初领不授完整肩；真实横Gram、端债、两谱/全球及材料配准仍须同体解决。H23原真实48→49及原峰见返回note，H24从修复48独立。
 
@@ -58,6 +58,8 @@ H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the
 [H25六候选真实返回](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns，仍H23真49。独材料下界/采样D=.10479856；大幅全步η18.4/κτ>10⁵而拒。官档15419541074；标距区间含零、全时空同g/reach/幅度与δE仍开。
 
 [自由帽终姿六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)H26从H23→H25真49，U′=U[ω]×/a′=Uv，终姿自由；同纬cone/XYZ/全相真伙伴导/腰帽弦/真实D同解。有限四元数五次原函数的实际六迹、ODE差和binary排零新付，不能用理想率替真实Gram；全几何待返。
+
+[H26自由终姿的真实53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) 46506957051/job142159668453为4/40、988unit/442783302339ns，官档15420469364/1122678B/SHA9989ffe0…。从H23真49加4；独η.738491、κτ1.613903、球−.0600161、材料下界/采样D=.129347。全幅约.40候选η>1.69/κτ>32拒。三标距差严格负仅条件证δE，完整几何/幅度均未达标。
 
 ## 3. R940B：原十一空间三图与完整邻条接合
 
