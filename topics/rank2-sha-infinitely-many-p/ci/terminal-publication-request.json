@@ -2,36 +2,44 @@
   "session": "Astra-rank2-Sha-0b097461-20261127",
   "conclusions": [
     {
-      "id": "e137-primitive-minus-seven",
-      "path": "results/R1082-a-primitive-physical-weight-four-heegner-cycle-of-discriminant-minus-seven.md",
-      "blob": "eb4a95bc8e6ee29c50466c3193e1d09fe80ac9e6",
-      "message": "Produce a primitive physical weight-four Heegner cycle of discriminant minus seven",
-      "summary": "真CM图√−7保持原p水平线，交格中间值为单位；全退化及Wp后归约为固定非挠点x−cx真Kummer，得物理权四负七扭本原全域Heegner类。",
-      "log": "根逐项核固定点非挠、11主挠形式群修正、两退化相同标点、Wp真图消分母与中间值单位；没有由étale非零推出复高度非零。"
+      "id": "actual-split-heegner-polynomial-bockstein",
+      "path": "results/R1084-actual-split-heegner-polynomial-and-mixed-bockstein-lift.md",
+      "blob": "447d3a9a5a6f18a0c1047cd4528949d49304cfe3",
+      "message": "Construct the actual split Heegner polynomial and its mixed Bockstein lift",
+      "summary": "同一完整分裂圆先在整点格除p^{2b}，保留被p^b乘过的三次项，得到原三导数的四条实际Bockstein关系与原字符特化。",
+      "log": "本地执行端离线时完整重写尚未发表依赖，明确不同于旧9315B哈希；根核整点除法、旧wrap、有限和特化及第三项null-homotopy。没有因此推出usual capitulation。"
     },
     {
-      "id": "e137-physical-heegner-anticyclotomic-regulator",
-      "path": "results/R1082-physical-heegner-graph-and-anticyclotomic-unit-for-the-miller-residue.md",
-      "blob": "2acf0204bc22608e25994a6eaa9f39d72d61df88",
-      "message": "Realize the full Miller residue by a weight-four Heegner graph times an anticyclotomic unit",
-      "summary": "实际负七Heegner图乘负959域反循环射线单位，给原h1χ137的全深度物理调节子；仅q处阶p，模p为完整Miller符号唯一单位倍。",
-      "log": "根核两个真实固定点平移独立、物理normalizer主同余无平凡商、任意射线类群交的相容性、局部F²−1及全H²注入。原u1未定。"
+      "id": "one-cyclic-field-two-usual-directions",
+      "path": "results/R1084-one-cyclic-field-capitulating-both-original-protected-usual-directions.md",
+      "blob": "a378b4bf9e31955555ddc3c1fcf731deb57c046c",
+      "message": "Capitulate both original protected usual directions in one cyclic field",
+      "summary": "原primitive transvection的单循环p^a域全WC核恰为两条通常方向Z/p^v⊕Z/p^{a−v}；每个高忠实因子真π-Selmer一维且Sha全零，点性只付a层。",
+      "log": "完整修复未发表依赖，不冒称旧9765B字节；根核f个coset真π除点、两split局部PT、原特征点全部遗漏面、实际群环下降及Herbrand整个核上界。a=2m,v=m杀原两轴但未产生次数矛盾。"
     },
     {
-      "id": "e137-negative-selmer-959",
-      "path": "results/R1082-full-negative-weight-four-selmer-lattice-and-the-divided-minus959-cycle.md",
-      "blob": "8ca97a93c27963fa09a80d2b1739a06442b2588b",
-      "message": "Determine the full negative weight-four Selmer lattice and divide the complete minus-959 genus cycle",
-      "summary": "原负七扭全Bloch–Kato整格为Zp·Z7；完整负959属字符图Z959=t_p Z7且t_p∈pZp，固定主除子给残余零，真trace零模p²射线检测v_p(t_p)=1。",
-      "log": "根核Johansson–Newton Th1.2.3全部假设、Nekovář–Nizioł Th5.9及半稳定Hg=Hf、Gross–Zagier I(6.3)全属和。t_p与原u1的对接及无限p精确赋值仍未付。"
+      "id": "actual-order-p-squared-root",
+      "path": "results/R1084-actual-order-p-squared-root-in-the-compositum-of-the-two-splitting-fields.md",
+      "blob": "6ee81fbab9e6ea98b7b7941c5644eda3915135eb",
+      "message": "Construct an actual order-p-squared root in the compositum of the splitting fields",
+      "summary": "小合成域Γ=Cp²×Cp的实际norm-kernel点格、真正Res身份和Sha消失给出一条阶p²全WC根；此篇保留全部分歧usual检验给下一条。",
+      "log": "根核全部p²角色与无遗漏低阶例外、积分socle、精确norm点条件和实际二维群cocycle，未从各分歧群循环推出根usual。"
     },
     {
-      "id": "earlier-quadratic",
-      "path": "results/R1084-simultaneous-vanishing-of-the-quadratic-earlier-singular-coefficients.md",
-      "blob": "6b0c98491f537648d0e6ded015344f48b9bc80a7",
-      "message": "Kill the quadratic earlier rows of one fully marked reverse Heegner source",
-      "summary": "同一完整新R1以真实双数杯积、惯性嵌套交换子和所有标记的符号选择，同时杀早期二次奇异系数；e早行属y³、原反向投影属y⁴，j≤n−3。",
-      "log": "根核五维换点顶点、第一lift实际局部条件、χ_iχ_j及½χ²、全Wsmall深冻结、原整圈逆生成元D公式；结论严格在模p，不称高精度usual或主目标完成。"
+      "id": "actual-usual-root-and-unequal-depth-kernel",
+      "path": "results/R1084-the-actual-usual-root-and-complete-unequal-depth-original-sha-kernel.md",
+      "blob": "c2f10e0fa54b6cc5f09b91fbb726b87172b1c73f",
+      "message": "Identify the actual usual root and the complete unequal-depth original Sha kernel",
+      "summary": "保强whole-C0 freeze和旧标p²局部层后，全部ramified评价零理想为(y^{p−1})；小M/K全usual核恰Z/p²·X1⊕Z/p·X2，原根确实usual。",
+      "log": "根核p²到p的same-upper局部降精度、真实norm点W=pM_U+I_s v0、原高第一轴与X1,p²同WC；全核阶p³恰等[M:K]，无主目标矛盾。"
+    },
+    {
+      "id": "reverse-kummer-invariant-usual-class",
+      "path": "results/R1084-the-reverse-kummer-map-and-the-invariant-usual-class.md",
+      "blob": "c45377aaa57faf80fe73ae83aff3d52a73804c0f",
+      "message": "Compute the reverse Kummer map and its invariant usual Sha class",
+      "summary": "原相对同源的整点Kummer像恰y·k[t]e⊕k·resX1；τ=res_U e为非零G不变usual类，usual降至C1当且仅当j=0，且始终在强freeze小M中存活。",
+      "log": "根核V_s(s−1)=p−N_s实际系数图、extra积分点第二Kummer、全部早行和cyclic restriction kernel；此τ不同于M中唯一cap-line，仍无兼容高usual层或主完成。"
     }
   ]
 }
