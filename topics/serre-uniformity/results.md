@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原有界七次原函数与固定十三阶Lamé核（已证明；来源札记）**：[原固定十三阶Lamé札记](notes/2026-11-30-original-fixed-thirteen-order-Lame-kernel.md)把同一A=αU^m的q≥7精确读成A∈D⁷S_(p−7),χ；Artin最高项与apolar配对给ker(L⁶D)，等价于(D²−30U)(D²−20U)(D²−12U)(D²−6U)(D²−2U)D³的指定字符核。整个核为D^(p−4)α²与C_hD^(p−7)α²两条，中央值准确是−I₂/2、20c^(p+1)I₂/(120δ³)+I₅/120。全部pth修正与尺度付清后，两个读数仍回到原左右Dixon谱，不是新的独立障碍；有界第一原函数在β0的固定单位与α0零槽另有真归一，但未排q≥7。
+
 - **原 Tate 参数及固定混合单位包在全部分母位同时分裂（已证明）**：[R1436](results/R1436-original-Tate-parameter-and-splitting-of-the-fixed-mixed-unit-packet.md)在同四M_d、B_p=Z^p的全部原ℓ|Z上，用F[p]≅A_d[p]的prime-to-p局部像使真实Tate序列split；q_T与j都在Qℓ为pth，≤2扩域由Norm下传。共同W盘的精确常数j t^6≡−1728/(2π)^6=1给t当地pth。于是同位c0U0=c12U1=c12U2=−3[3]、cλ*=cμ*=−4[2]；小域Norm注入保。结合R1435和a≠0，固定混合g0,g1,g2在每个原ℓ的全部L位均pth，真rank2 Kummer扩张L(ζp,g_j^(1/p))/Lζp次数p²且全部Z素位split。c0=0额外3∈Qℓ^p及U1/U2全位pth。所用新固定Std⊗κ包与旧变化full-p权积/纯Std包不同；未给违反分裂的原素因子，余标量和一般r仍待。
 
 

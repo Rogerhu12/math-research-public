@@ -478,3 +478,12 @@
 - MJ1与a非零消全部三混合单位，Galois轮换/倒数使所选位提升为每一个L位。固定秩二格/饱和指数与Norm[Lζp:L]保Kummer次数p²，不把密度或约束数量充作原支集排空。
 - Honda对偶札记已推79f8c1314d429c9b7ea93153368c8bdbd7ac4e20；00:32:15 CLI额外复试仍无环境。H/open前态逐字归档，原公式保；继续非零纯标量、原Poincaré实际frame、原两系数，O0–O6 OPEN。
 - 本push规则：2026-11-30 00:42:44 UTC预写读取main dd31213a475d38eab3ee7086b1e88aa4d68a41dc；本次依次比较74提交/119文件均无本课题及两README变化。11-30 00:32:15 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：原固定十三阶 Lamé 小核
+
+- root 全文独核3cbbf13cfbaf9fcf566631a7262bb9fd51a9858f；原Picard源端特化、Cramer整性、三次齐次升阶和全有界原函数的存在/唯一性逐项核，不从任意截断原函数反推原q。
+- Artin最高项配对与Wilson阶乘常数给准确apolar伴随；C_h仅在普通齐次域消去。十三阶因子顺序、两个完整核向量与三∞极界均核，非只按维数猜核。
+- 全r≤5的p次常数修正用三个∞及有限二项差分唯一确定；中央h₂/h₅所有外因子、20与C_h的负号保。Lagrange反演回到同一原左右谱，明确不算新独立非零；G₁两端值另核有限Beta部分分式。
+- R1436已推d48fa3f779cefedeaf3b44d529603595e03abfb4；00:54:07 CLI复试仍无环境。H/open完整前态逐字归档再压缩已登记细节，全部原边界保。继续真实Green/Petri输入、原Γ∩imQ及Poincaré/节点；O0–O6 OPEN，全文纸证。
+- 本push规则：2026-11-30 00:56:01 UTC预写读取main c0c696bafc88431468aa1702fd75d328ee433063；本次依次比较51提交/59文件均无本课题及两README变化。11-30 00:54:07 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
