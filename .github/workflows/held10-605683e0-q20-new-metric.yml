@@ -1,4 +1,4 @@
-name: Held10 exact planar poles with certified physical q120 log-radius transition
+name: Held10 actual M2 polar Cauchy data and certified nonlinear mean at the planar patch exterior
 on:
   push:
     branches: [main]
@@ -8,7 +8,7 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-m2-q120-planar-poles-actual
+  group: held10-605683e0-m2-q120-true-polar-data
   cancel-in-progress: false
 jobs:
   continuous-cap:
@@ -51,7 +51,7 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/base
-      - name: Read the exact q120 complete disk and certify the physical fixed log-radius modification
+      - name: Read all physical modes and certify the nonlinear turning mean at three actual radii
         run: |
           python -m pip install numpy==2.3.5 scipy==1.16.3 mpmath==1.3.0
           python - <<'PY'
@@ -63,11 +63,11 @@ jobs:
           assert sha(ten)=="e55a88b006cbad2151355b8c86744fde1715eb0367efa243f09c29c1a902b414"
           assert sha(cap)=="7786c3683b8bd4d0239301bfb96e02361f25985c4426448dd5bbeb6a1ac3d0ce"
           assert sha(base)=="00a659fa155441bfcaa777e8419d7a7a3144d8c84cad9a0515fb7a781f7a386d"
-          subprocess.run([sys.executable,d/"regular_flat_poles.py","--tensor",ten,"--field",cap,"--basis",base,"--out",t/"complete-planar-local.json"],check=True)
+          subprocess.run([sys.executable,d/"regular_flat_inputs.py","--tensor",ten,"--field",cap,"--basis",base,"--out",t/"true-polar-inputs.json"],check=True)
           PY
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-full-physical-planar-q120-caps-${{ github.run_id }}
-          path: ${{ runner.temp }}/complete-planar-local.json
+          name: held10-physical-polar-inputs-q120-${{ github.run_id }}
+          path: ${{ runner.temp }}/true-polar-inputs.json
           retention-days: 10
