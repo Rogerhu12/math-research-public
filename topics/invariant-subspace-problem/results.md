@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **4078非邻商的机器边界更正／施UD之前的完整纯有限普通回填** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-first-nonneighbor-finite-original-correction.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-first-nonneighbor-finite-original-correction.md)。机器已核范围是命名非邻商；本篇显式构造tJP/tJN与σ/λ/η/坐标全差并接原K标签，使施商前普通来源完整。未执行这些新余商，旧16列/目标/冻结字节不动。
+
 - **整marked三次零面／真实pencil剪切、倒数四低源与两个权重头普通单位** — [R150-appendix-unit211-marked-cubic-entire-zero-real-pencil-shear-reciprocal-coefficients-and-weight-head-units.md](results/R150-appendix-unit211-marked-cubic-entire-zero-real-pencil-shear-reciprocal-coefficients-and-weight-head-units.md)。两个原中心先恢复U，再det1剪切保持Q/U；完整N/P及实际trace极式返回整Φ0/HB内1−2b、1−b的普通证书，全部nil和K/germ尺度保留，不报整面空，数学0。
 
 - **全单位3+1+1两基边零面／原mean一阶ν的普通付款** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-first-mean-jet-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-first-mean-jet-unit.md)。真实曲率与全部∞普通拼合支付q,w,r；完整P_A3/N2/mean/NB给显示终端整数18，再原p³三次提升得到1∈(I,u,v,ν)。只付条件ν，不报整311或两边面空，数学0。
@@ -66,7 +68,7 @@
 
 - **整κ：真P13/H8消第三行、三K边比例与共同尺度三次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-jet-P13-H8-third-row-elimination-true-K-edge-ratios-and-common-scale-cubic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-jet-P13-H8-third-row-elimination-true-K-edge-ratios-and-common-scale-cubic.md)。完整Fi/ED及R0³/R0²误差返λ³Jκ8−r4²，三真边双向变为Sδ/ΓB/ΓC，旧实边付款W、全原头付款L8，再保λ首一3。原A节点消两尺度而全源可逆；4080使其适用整个余图，未判空，数学0。
 
-- **整个真实D分歧原排除／剩余整图强制κjet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-ordinary-exclusion-and-forced-kappa-jet.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-ordinary-exclusion-and-forced-kappa-jet.md)及[完整唯一回执](notes/2026-11-30-entire-D-full16-FIRST-metadata-8542.json)。全16/QQrank16/字面1与原11标签全部返回；实际W证书接旧GRA/GRB付款Ddet，再κDdet完整原源给κ∈I。全部nil保，κ剩余图仍开。
+- **整个真实D分歧原排除／剩余整图强制κjet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-ordinary-exclusion-and-forced-kappa-jet.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-ramification-ordinary-exclusion-and-forced-kappa-jet.md)及[完整唯一回执](notes/2026-11-30-entire-D-full16-FIRST-metadata-8542.json)。全16/QQrank16/字面1与命名非邻商内11标签已返回；施UD之前的完整普通误差见[4086纯有限勘补](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-first-nonneighbor-finite-original-correction.md)，新增JP/JN并非机器输出；实际W证书接旧GRA/GRB付款Ddet，再κDdet完整原源给κ∈I。全部nil保，κ剩余图仍开。
 
 - **全单位3+1+1：原十五源、κ可逆恢复与首一六维环境** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-fifteen-source-recovery-and-monic-six-dimensional-environment.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-fifteen-source-recovery-and-monic-six-dimensional-environment.md)。同原三重点/两simple及τ，P0首一m³、全weighted mean首一F²；全十五源普通理想替换，十三余源/固定K与全部厚度保。三odd行带完整E0误差，不倒新头；六维只必要环境，数学0。
 
