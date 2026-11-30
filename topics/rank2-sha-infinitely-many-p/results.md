@@ -287,3 +287,6 @@
 
 
 **R1082：属类平均和两原primitive根返回已证明**：全有限局部型将剩余λ/λ0限制到Cl⁺(Q√43pd)^；同δ的实际a0A²素数平均仅留V0χI。全primitive twist/Poincaré使错根块∈O·N_C，正确根R×，uD=u0D−u1N保完整carry；原S0及regular-q逆否使bad下完整算术加权和为零。r只需固定兼容χd(r)=1，zero-U与single-U局部det不可混用。仍缺该整和非零。 [完整证明](results/R1082-genus-average-and-primitive-ray-roots.md)。
+
+
+**R1081：split真父点及完整2-Euler比较已证明**：π_A level9800/nebχ8、全2/5/7型、负两槽所有even-q角根号零，使单个原2父点保正分量。真q邻边去ρ(q)²、两raw sums消(q−1)²，得Θq²=(k/q)[d2]³(1−u2[d2]/√2)²PE#PB；所有固定因子在有限例外外为单位。坏全Sha用s_rat给首矩v≥b/2；原首矩非零仍缺，不从整平方偷开根。 [完整证明](results/R1081-split-definite-two-five-parent-and-full-euler-factor.md)。

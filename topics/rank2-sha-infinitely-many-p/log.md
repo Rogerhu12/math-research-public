@@ -116,3 +116,6 @@
 
 - 2026-11-30 02:16:37 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表同一原cocycle的实际属类平均、全部局部型及primitive双根整匹配。root全文核窄类群交换子A²、全coset/共同δ、错误根O·N_C与正确R×、uD修正，回读原S0和regular-q假设，并直接核Lemmermeyer窄主属定理。将原r=1(d)扩为兼容字符条件，明确新增Uq须重算det。归档此前H逐字，记录新E57和两条待审非零方向；未称目标完成。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开a9d6702eed5b132a8395a902ec33a17d0e6eabb6、私库c9d1ef2e9e7c3d1485f03d6e9fe46c3069637d6c，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 02:16:37 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 02:20:29 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表level9800实际split父点、完整2/5/7局部型及原双CM周期比较。root全文核角色/根号、真q邻边相对n(1/q)射线平移、2处functional equation的ε/L²和全部p幂整source；回读原integral-horizontal及CST(2.1)/(2.2)/§3.1。仅登记Θ²与首矩valuation，未声称首矩非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开7cb3e8e3c7a20b75a8d2c25def980f58e781292e、私库51b7800be6a36545b592c10c036bcccaeeac8862，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 02:20:27 UTC；执行端均不可用，未执行成功。
