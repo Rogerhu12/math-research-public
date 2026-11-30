@@ -157,7 +157,7 @@ def proposals(root,b,gs,c,project,seed_n=30,rounds=12):
         c1=np.c_[A,-A,-np.ones(len(q))]
         c2=np.c_[aK,-aK,np.zeros(len(qK))]
         budget=np.r_[np.ones(2*nd),0][None,:]
-        lp=linprog(np.r_[np.zeros(2*nd),1.],A_ub=np.r_[c1,c2,budget],b_ub=np.r_[-q,9.025-qK,14.],bounds=[(0,3)]*(2*nd)+[(0,None)],method='highs')
+        lp=linprog(np.r_[np.zeros(2*nd),1.],A_ub=np.r_[c1,c2,budget],b_ub=np.r_[-q,9.0249-qK,14.],bounds=[(0,3)]*(2*nd)+[(0,None)],method='highs')
         if not lp.success:
             reports.append(dict(iteration=iteration+1,status=int(lp.status),message=lp.message,metric_rows=len(gram),curvature_rows=len(curv),columns=nd));break
         w=lp.x[:nd]-lp.x[nd:2*nd];d=(w@dirs).reshape(c.shape)
