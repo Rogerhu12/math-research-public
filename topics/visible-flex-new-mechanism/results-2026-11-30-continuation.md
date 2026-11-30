@@ -201,3 +201,5 @@
 [R935：长turn和两浅握持盘的完整新物质](results/R935-a-longer-turn-and-two-shallow-grips-for-one-tenth-diameter-reach.md)定义新g、真开缝和完整闭壳，旧G43只为物理试种；首次公开同g整壳求解同时控制新.1D采样球门，连续全域资格仍未证明。
 
 [R940：在直径十分之一滚动半径下的大圆角完整闭壳](results/R940-a-large-rounded-closed-shell-at-one-tenth-of-its-diameter.md)完整证明全时reach≥.335、D<3.31、宏观δhold>1.09及固定标记严格δE>0；同时给出明确新冻结g，尚需真正解出整自由环上的三Gram等距方程。
+
+[R938：新静体与完整Enneper盘在2/5半径的法球](results/R938-a-stationary-wall-and-the-entire-Enneper-disk-at-radius-two-fifths.md)覆盖静↔静、盘↔盘及两序盘↔静所有点对，并给完整D<4的活动包络充分条件；连接袖的曲率、球和三Gram仍待解。
