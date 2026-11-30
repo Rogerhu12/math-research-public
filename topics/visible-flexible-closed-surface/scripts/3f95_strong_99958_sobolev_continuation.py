@@ -27,6 +27,8 @@ def module(name):
 
 read=module("3f95_strong_99958_signed_history")
 prod=read.prod
+marked_fix=prod.load("3f95_strong_99958_marked_generator", "b2291dae53bab8519015c6076b7f966bbfe1fde37adfef941d5bab0cdda33934")
+marked_fix.install(prod.step)
 legacy=prod.legacy
 ring=module("3f95_strong_99958_ring_centers")
 nest=module("3f95_strong_99958_exact_nesting")
