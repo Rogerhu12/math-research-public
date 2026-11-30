@@ -52,6 +52,8 @@
 
 ## 新增结论
 
+- **完整纯原来源／u0真D的首一α五次与全二十元环境** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-original-D-monic-alpha-five-and-twenty-environment.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-original-D-monic-alpha-five-and-twenty-environment.md)：旧z单位先从Kqz+rν1=zGz获得无α取消的C5=Kν1−L Gz，四原PD/ND/ED/Nw乘子全显式；α5唯一头−64dn6R²，故不反α、L、K或任何范数。结合整hunit与真qz/qb，base(n,β)首一5×2×2环境真实free20，8全余源×20基给160列精确理想模呈示；z实际局部化后原理想不变，同m及原单位像/非约化厚度保全。仅固定纤维核心≤20/同m≤60，未排空一般u0；0程序。
+
 - **完整原排除／unit211精确二重接触的固定原R=0、∞两整面** — [R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-entire-original-exclusion.md](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-entire-original-exclusion.md)：3954唯一FIRST在全Kη[s,w]上同时形成两端全五输入，真实K/ReverseK十二行、四原位置行及五个A²BC定义误差全返。固定q²(wG(Z)Res(H,V))20，经40条九原加Φ ordinary边和全实际旧unit付款排空两端全部厚度；两未局部化位置商各长1，不是普通五源理想1。首边已仅四位置乘子非零但固定20步完成；102.217274113s/0/RSS25120、完整有界metadata。一般R/其它层/ISP仍开，不能搬固定K的端点结论。
 
 - **FIRST完整登记／一般全单位4+1真N1线性头非零图的全十五来源与固定五次支持** — [r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)：source1e78ceff/23598B、input60ab7b10/13830B，全静读0预执行。真七源及N1恢复后所有15物理值/实际分母先成，真EB五次源保N1普通差；完整固定源序gcd与字面(z·numHline)^5，未知QQ(x)费用全清必要x覆盖，仅四旧x因子可剥。120s/1GiB/外135，单次原生调用；结果只按实际返回，未关闭一般图。
