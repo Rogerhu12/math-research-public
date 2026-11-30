@@ -103,3 +103,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：小合成域Γ=Cp²×Cp的实际norm-kernel点格、真正Res身份和Sha消失给出一条阶p²全WC根；此篇保留全部分歧usual检验给下一条。 [完整证明](results/R1084-actual-order-p-squared-root-in-the-compositum-of-the-two-splitting-fields.md)。
 
 已证明：保强whole-C0 freeze和旧标p²局部层后，全部ramified评价零理想为(y^{p−1})；小M/K全usual核恰Z/p²·X1⊕Z/p·X2，原根确实usual。 [完整证明](results/R1084-the-actual-usual-root-and-complete-unequal-depth-original-sha-kernel.md)。
+
+已证明：原相对同源的整点Kummer像恰y·k[t]e⊕k·resX1；τ=res_U e为非零G不变usual类，usual降至C1当且仅当j=0，且始终在强freeze小M中存活。 [完整证明](results/R1084-the-reverse-kummer-map-and-the-invariant-usual-class.md)。
