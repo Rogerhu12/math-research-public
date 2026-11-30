@@ -29,3 +29,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 读根及课题README的已读提交点和每次真实pull状况均在HANDOFF。每个完整结论独立推送，非快进先真实pull --rebase后重试；当前执行端故障的API备份不计成功pull。
 
 **R1084：原完整水平修正的同一 Cartan 算术读者及非零作用**：全整Hecke序择ℓ_D使真实Σ_all KℓFℓ=0；regular Frobenius在对应split/nonsplit Cartan normalizer标记上恰一固定提升。完整函数B保原全部Artin/horizontal质量，bad⇒FixSum(B)=0；实际p′ Cartan全平均给C²(Bf_*)≠0，且原mass的H-norm非零、输出生成free H轨。仍需同一算子迹非零。 [完整证明](results/R1084-complete-horizontal-cartan-reader-nonzero-action.md)。
+
+
+### R1082：原整旧新幂等与完整三壳首项（2026-11-30）
+
+真实G/T上eτ−(p−1)e1核为C=(K−1)/p，eτ+e1为整rank p幂等；整个C行sum=−(p−1)，normalizer值0，Dickson公式包括scalar/unipotent两奇异项。按全部真实补谱的惯性2/ζ³+ζ⁻³与原ζ+ζ⁻¹分离，二次R(Tq)在预付深整Hecke序指数后给任定精度整投影；实际Γ平均原h及完整CM/全tame/1,q,q²壳保留。全K→1项严格是原旧L周期0，故全部C有号和精确给原P_L/p；单个局部行非零不推出此全局和非零。 [完整证明](results/R1082-integral-old-new-projector-first-carry.md)。

@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 9e3a67d45516803c1ab09be0c3b01a57a9425809；私库 4bcd14f90c7c1b6f344b61a128cac05e2955e8ac；2026-11-30 10:49:21 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 10:49:10 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 0f3b71fac326e0accfff5b97da2f39a4d9dc7b08；私库 2dd4acce516bb8634b9167983d78c3a9775afa96；2026-11-30 10:58:39 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 10:58:26 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原指标与完整 first carry
 
@@ -24,7 +24,7 @@ API读取（非pull）：公开 9e3a67d45516803c1ab09be0c3b01a57a9425809；私�
 [Miller](results/R1082-signed-gaussian-miller-original-socle.md)原u=Φℓ(x−barx)∈Q(i)，真order-p余值读t/p；[四点全支撑](results/R1082-four-cm-values-complete-miller-support.md)付split-only H、两137位贡献0、全部好素有号交和marked导子c|ℓc_i。[conductor4标](results/R1082-actual-conductor-four-cm-markings.md)原两移source及M-pair阶均Z+4O_K、H₄=H·I、相反genus。函数随ℓ变，不用固定数Chebotarev冒证非零。
 [完整Gaussian核](results/R1082-complete-gaussian-kernel-mod-p-squared.md)的真实B_p modp²非零可付原vλt=1；全tame/相位/24单位保留。[同g′两固定全包](results/R1082-same-representation-two-fixed-complete-cm-packets.md)在固定Hamilton真D/T线和全tame单位给P_I unit、v(P_L/P_I)=vλt。
 [同Artin母两固定2标](results/R1082-moving-artin-mother-two-fixed-cm-marks.md)：Π=AI(ψνΞ)、barρ固定D₈、B_{p,∞}同p线β=1−1/p；r=(φ1−φt₂)/(φ1+φt₂)∈Qζp+1，同物理位v(r)=vλt，E274为固定rank0参考。无穷一次可除未付。
-geometry/arithmetic新的fa367旧新整幂等、b612实际finite-log carry、44427低/高全周期modp²桥、309b固定−2包、02b真实arch标、91a Rankin及原f投影继续根审；未发表稿不可当已付款。原全d标量theta含L(E137)=0，禁止用裸张成代divided theta饱和。
+[旧新整幂等及全首项](results/R1082-integral-old-new-projector-first-carry.md)付eτ+e1整rank p、C=(K−1)/p全行sum=−(p−1)、实际惯性二次R(Tq)在付深序指数后杀全部补谱；完整1/q/q²三壳C有号和精确读P_L/p，标量旧全周期严格0。b612实际finite-log carry、44427低/高全周期modp²桥、309b固定−2包、02b真实arch标、91a Rankin及原f投影继续根审；未发表稿不可当已付款。原全d标量theta含L(E137)=0，禁止用裸张成代divided theta饱和。
 
 ## E389：原完整 mixed 的真实 degree-two reader
 
