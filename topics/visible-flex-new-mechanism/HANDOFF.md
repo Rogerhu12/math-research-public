@@ -36,11 +36,13 @@ H11从同一H8真37步独立启动，六件源码/配置/公开入口见 [柱半
 
 R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-curvature-peak.md)：run46424068826/job141866396490，0空间0图、111796249456ns，官档15379823676/1894177B/SHA3320e08d…。同一两步实体的47×137新网在(t,p)=(4.6630434783,3.1292097336)见κτ1.374774887，旧六格漏峰；η.326403，法圈49/65/89角RMS .798615/.797744/.797766。旧有限几何通过不可沿用。新后继恢复此真末态，加入51×149及99邻点，用两端真迹的共同C²空间替换修峰，再联合正二维径图、紧支撑环境XYZ场、法圈面积、两序全2π球及随同一真D更新的宏动支撑；接受和新费用待自然返回。
 
-**R938，同半径1/2盘、rim1.37、Zt−1.30、S=.4、长15/4的g。** 原51/246及两种R=.75排除已刊，不重算。69真四步/53628796043ns后，[702真八步](notes/2026-11-30-r938-eight-sparse-geodesic-steps-and-the-independent-radial-defect.md) run46417442255/67765325143ns，官档15377537168/SHA190578ce…，末702 SHA4593cd3f…。32角η.997485/κτ2.03038，40角独立η1.435643/κτ2.696964，宏动反降.208639，0全门；短径s=.1646195652、φ=3π/2的导15.402529进入新观测。
+**R938，同半径1/2盘、rim1.37、Zt−1.30、S=.4、长15/4的g。** 69四步、旧702八步与各自原账已刊notes；旧R=.75两布局已排不重算。全相硬片整数核run46419160528已全排内部宏观见证；run46420725066由原外域继续，150000新胞/91100排/1187过/43828未访、30444843713ns，官档15377489901/SHA12901b3f…。上下高度−2.35<z<1.05、共同材料角与同源法球只给必要条件，全布局仍开。
 
-[全相硬片域](results/R938-phase-uniform-macroscopic-empty-ball-locations-for-the-hard-pieces.md)真run46419160528已[内支全排](results/R938-a-macroscopic-witness-must-be-outside-the-opposing-body.md)，总整数核23149482090ns；旧外6333严格过+72069未访由run46420725066/job141854888700继续，150000新胞/91100排/1187过新材料与源法向条件/43828未访，30444843713ns。官档15377489901/822560B/SHA12901b3f…，新叶SHAa9f6c238…。[真上下高度](results/R938-a-one-point-zero-five-height-cap-from-nearly-minimizing-meridians.md)按三分量门→算子2e−6，得全相−2.35<z<1.05；[共同角和同源法向](results/R938-the-source-ball-center-and-the-two-common-material-angles.md)仅必要条件。全布局仍开。
+[局部平窗真返回](notes/2026-11-30-r938-the-posed-material-sector-and-three-complete-measurements.md) run46423462719/job141864284558：6全种/15工作网对/9独立/8工作/0全门，196580851169ns；官档15379863810/101622B/SHA420e4eac…，末702 SHA0eb9134d…。真选第三W反射/π2、n_z=.57；独立D4.089270过硬肩4.05门、η4.77843、κτ3.35443、宏动.19002，s=.081/p=3π2的径Gram导−257.76。
 
-四个实际外W及法向将和末702共同接真正面积平面材料窗；周围10宽径+8短径窗/角至12的702空间列，独立29×40加旧径层，全部硬端两迹不动。候选的D不能冒真实全壳D，源实际相/两端各自弦长/所有硬点均实际测；内窗三Gram精确不等全壳。[四实际外W](notes/2026-11-30-r938-four-exterior-witness-locations-with-a-compatible-inner-center.md)与[正面积平窗](results/R938-a-flat-material-sector-at-a-hard-ball-witness-location.md)已刊。最终e22dc575六件已提交visible-r938-actual-empty-ball-anchor-on-the-rotating-sleeve.yml；两个标量再索引已在首跑前修正。八次计划不是接受数，待自然实返。后继继续用真正全时间极值的两序球。另[完整嵌入+精确径E+严格宏观](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)是不同物理输入，只自身D<4/δ>6/5，F/G和.1D未证；旧母长核未跑。
+[全仿射中带弦幂与切平面](results/R938-tangent-planes-and-chord-power-on-the-entire-affine-annulus.md)：精确C²平带在m、|W|≥1.60的切平面必须距整外硬圆≤1.000001；展开直母线的|X|²−r²为仿射，平分量用最大值原理。排前三返回法向及实际第三W/.57法向延成整带，不冒近Gram量化障碍，不排局部窗。
+
+后继 visible-r938-matched-inner-rings-and-admissible-witness-planes.yml 保同g、真69/旧702/最新702各自恢复；选择距外硬圆≤.975的新法向，[真实圆周Enneper短层](results/R938-a-circumference-matched-Enneper-layer-next-to-the-prescribed-opening.md)用r+r³=d给F=0/G=d²，E实际求解，完整六迹接两端并保留后续全部XYZ自由。两训练全壳/独立新短径网、旧峰、全时间两序球和实际D硬肩门继续；尚无新接受。另完整嵌入/精确E/严格宏动的解析输入已刊，F/G与.1D仍开。
 
 ## 全域工具与继续动作
 

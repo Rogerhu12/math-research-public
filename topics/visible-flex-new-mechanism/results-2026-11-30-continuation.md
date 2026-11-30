@@ -319,3 +319,6 @@
 - [R935：一个柱半径与整个材料圆的共同角方程](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)：正余Gram分解、角闭合与两周期、径积分误差恒等式；公开实际同g完整位置后继已启动，未有资格结论。
 
 - [R940B：新增材料网找到的真实曲率峰](notes/R940B-the-new-material-grid-exposes-a-real-curvature-peak.md)：新增47×137暴露κτ1.37477，0接受；完整位置修复与联合材料/空间后继已启动。
+
+- [R938：整仿射中带的切平面和弦幂](results/R938-tangent-planes-and-chord-power-on-the-entire-affine-annulus.md)：C²全平带、任意非径母线及平分量的完整必要条件，排实际第三W的已选法向。
+- [R938：真实Enneper圆周匹配内层](results/R938-a-circumference-matched-Enneper-layer-next-to-the-prescribed-opening.md)：同材料F/G精确的物理短层，径向误差继续真求解；[上一平窗实返](notes/2026-11-30-r938-the-posed-material-sector-and-three-complete-measurements.md)8工作0全门。
