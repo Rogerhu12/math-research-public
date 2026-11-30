@@ -14,7 +14,7 @@ import subprocess
 import tempfile
 from collections import Counter
 from scipy.sparse import kron, eye
-from scipy.sparse.linalg import splu
+from scipy.sparse.linalg import splu, LinearOperator, cg
 import importlib.util
 from pathlib import Path
 
@@ -152,6 +152,23 @@ def run(o):
             restricted=splu(nz[self.inner.idx,:][:,self.inner.idx])
             self.inner.nz=[restricted,restricted]
             self.tw=1/(1+.12*np.floor((np.arange(basis.shape[2])+1)/2)**2)
+        def inverse(self,row):
+            # A linear positive inverse, before any column normalization.
+            r=self.project(row)
+            local=r[:-1,:-1]
+            n=self.inner.n;idx=self.inner.idx;nt=local.shape[2]
+            a=local.reshape(n,nt,3)[idx]
+            xy=np.concatenate((a[:,:,0],a[:,:,1]),axis=0)
+            out=np.zeros((n,nt,3));nn=len(idx)
+            for lu,nz in zip(self.inner.lu,self.inner.nz):
+                sol=lu.solve(xy)
+                out[idx,:,0]+=sol[:nn]*self.inner.old.tw
+                out[idx,:,1]+=sol[nn:]*self.inner.old.tw
+                out[idx,:,2]+=400*nz.solve(a[:,:,2])*self.inner.old.tw
+            result=np.zeros_like(r)
+            result[:-1,:-1]=out.reshape(local.shape)
+            result[-1,-1]=r[-1,-1]*self.tw[:,None]*np.array([1.,1.,400.])
+            return self.project(result)
         def make(self,row,weight):
             r=self.project(row);d=np.zeros_like(r)
             local=self.inner.make(r[:-1,:-1],1.)
@@ -164,6 +181,38 @@ def run(o):
             return d*(weight/prod)
 
     K.Riesz=PoseElastic
+
+    def complete_metric_directions(root,basis,grids,current,project,inverse):
+        if o.newton_iterations<=0:return []
+        g=grids[0]
+        equation=root.Eq(g,current,0.,8.,1.)
+        forward=lambda v:equation.apply(project(v.reshape(current.shape)).ravel())
+        backward=lambda v:project(equation.back(v).reshape(current.shape)).ravel()
+        rhs=backward(equation.rhs)
+        damp=o.newton_damping**2
+        def normal(v):
+            return backward(forward(v))+damp*v
+        A=LinearOperator((current.size,current.size),matvec=normal,dtype=float)
+        M=LinearOperator(A.shape,matvec=lambda v:inverse.inverse(v.reshape(current.shape)).ravel(),dtype=float)
+        count=[0]
+        def callback(v):
+            count[0]+=1
+            if count[0]%20==0:
+                E.W.emit('actual-complete-metric-CG-progress',iterations=count[0])
+        E.W.emit('begin-actual-complete-metric-CG',unknowns=current.size,
+                 observations=len(equation.rhs),maxiter=o.newton_iterations)
+        value,info=cg(A,rhs,M=M,rtol=1e-8,atol=1e-15,
+                      maxiter=o.newton_iterations,callback=callback)
+        direction=project(value.reshape(current.shape))
+        lin=float(np.linalg.norm(forward(direction.ravel())-equation.rhs)
+                  /max(np.linalg.norm(equation.rhs),1e-30))
+        amount=field_bound(direction)
+        scale=min(1.,.001/max(amount,1e-30))
+        E.W.emit('actual-complete-metric-CG-direction',iterations=count[0],status=int(info),
+                 linear_relative=lin,C0=amount,scale=scale)
+        if not np.all(np.isfinite(direction)):raise ArithmeticError('complete metric linear solve')
+        return [direction*scale]
+    K.extra_directions=complete_metric_directions
 
     c = np.zeros(b.shape)
     original=None
@@ -405,6 +454,8 @@ if __name__ == '__main__':
     p.add_argument('--field-bound', type=float, default=5e-4)
     p.add_argument('--minimum-held',type=float,default=.05530)
     p.add_argument('--normal-smoothing',type=float,default=2e-5)
+    p.add_argument('--newton-iterations',type=int,default=80)
+    p.add_argument('--newton-damping',type=float,default=1e-4)
     p.add_argument('--order',type=int,default=12)
     p.add_argument('--chunk',type=int,default=8)
     p.add_argument('--joint-grids',action='store_true')
