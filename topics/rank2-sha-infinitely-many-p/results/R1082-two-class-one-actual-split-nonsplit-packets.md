@@ -1,0 +1,47 @@
+# Two class-number-one evaluations on the fixed Hamilton algebra
+
+**会话核验：2026-11-30。** 接续 [两固定完整 CM 包](R1082-same-representation-two-fixed-complete-cm-packets.md)、[真实整首项](R1082-integral-old-new-projector-first-carry.md) 及 [实际 finite logarithm](R1082-actual-cuspidal-first-carry-finite-logarithm.md)。固定 E274 仅为已登记的 rank-zero 参考；主曲线始终 E137。本条给出同一 Hamilton 表示上 I 与 Q(√−2) 的真正完整测试。
+
+Keep the original research primes $p\equiv 11\bmod 56$, the Gaussian companion $g=\theta(\psi_{137}\eta)$, the primitive Heegner index $t_p$, and the normalization of the two-fixed-packet and first-carry results. This choice allows distinct split and nonsplit $p$-tests. Use the fixed quadratic character $\chi_8$ and put $\pi=\pi_{g\otimes\chi_8}$. The companion of $E_{274}$ is exactly $g\otimes\chi_8$; its original marked-quotient value is a unit for all sufficiently large research primes. Indeed $L(E_{274},1)\ne0$ by Tunnell's formula: in its even case the two ternary counts for $137=4x^2+y^2+8z^2$ and $137=4x^2+y^2+32z^2$ are $24$ and $8$, respectively. In the first count the contributions for $|z|=0,1,2,3,4$ are $4,0,0,16,4$. In the second they are $4,0,4$. Thus, using the true periods and the two fixed tame conductors in the canonical companion formulas,
+$$
+ v_p\big(L(g,1)/L(g\otimes\chi_8,1)\big)=2v_\lambda(t_p).
+$$
+Fixed real period quotients such as $\sqrt2$ are units here. Work on the original nonvanishing prime set when invoking nonzero analytic ratios; the denominator is already nonzero for all sufficiently large study primes. See Tunnell, *A classical Diophantine problem and modular forms of weight 3/2*, Theorems 1 and 3, and the original normalized-unit and index comparisons.
+
+Take $I=\mathbf Q(i)$ and $L=\mathbf Q(\sqrt{-2})$. Their quadratic characters obey $\chi_L=\chi_{-4}\chi_8$. The self-twist of the Gaussian induction gives the two full primitive base changes
+$$
+ L(1/2,\pi_I)=L(g\otimes\chi_8,1)^2,\qquad
+ L(1/2,\pi_L)=L(g\otimes\chi_8,1)L(g,1).
+$$
+Both fields are norm Euclidean and have class number one. On the fixed Hamilton algebra $B$ with $i^2=j^2=-1$, $k=ij$, use the simultaneous embeddings $i\mapsto i$, $\sqrt{-2}\mapsto j+k$. These axes anticommute. Their intersections with the Hurwitz maximal order are the two maximal integer rings: a missing quaternion coordinate forces all four coordinates to be integers, so no extra half-integer vector occurs. At $137$ both algebras are split since $137\equiv1\bmod8$. At $p$, $I_p$ is unramified nonsplit and $L_p$ is split since $p=3\bmod8$. At every odd prime apart from $p$ the local representations are spherical or principal series. The split local representation admits both tests at $p$, as checked below. The definite archimedean test and the global sign of each nonzero base change therefore force the remaining division place to be $2$ for both applications of Waldspurger. The toric character in the twisted model is trivial on both fields.
+
+At $2$ the representation is fixed. Equivalently start with the fixed $2$-type of the preceding untwisted $\operatorname{AI}(\psi_1\eta)$ construction and twist by $\chi_{137}\chi_8$ on reduced norms. The two ramified tori $I_2^\times/\mathbf Q_2^\times$ and $L_2^\times/\mathbf Q_2^\times$ are different. Take a genuine unit vector on each actual compact invariant line, whose existence and multiplicity one follow from the local dichotomy. Concretely one can take the corresponding torus averages in the fixed smooth representation of the compact division group modulo center, with fixed rational Haar measure. Their norms or mutual inner product are not identified. Their individual norm and measure comparisons are nonzero fixed algebraic constants up to a common scalar, of valuation zero for large research primes. At $137$ diagonalize the two actual split embeddings locally. Use the same spherical translate construction in each such frame: sum the true unipotents $n(b/137)$ against the full quadratic character of $b\bmod137$. In the Kirillov model this gives the quadratic Gauss sum times $\chi_{137}(y)\mathbf1_{\mathbf Z_{137}^\times}(y)$ before restoring the twist. It is supported only at valuation zero and is compact diagonal invariant after twisting. Here $\chi_8(137)=1$. Changes between the two frames and the complete $137$-term construction stay in the two evaluations. At odd primes away from $137,p$ the spherical tests suffice, and the archimedean weight-two transfer is trivial.
+
+At $p$ identify the integral tori with the genuine nonsplit and split tori $T,D$ of $G=\mathrm {PGL}_2(\mathbf F_p)$. Work inside the finite depth-zero $\tau$ realized on the vertex-supported subspace of the compact induction from $\mathbf Q_p^\times\mathrm{GL}_2(\mathbf Z_p)$. The unramified quadratic twist at this prime is retained; it is trivial on the compact subgroups and on the nonsplit projective torus. Choose a nonzero $T$-fixed vector $v_T$ and $v_D=e_D v_T$. By the first-carry result both torus invariant lines have rank one, and
+$$
+        \|v_D\|^2/\|v_T\|^2=\operatorname{Tr}(e_Te_D)
+                       \equiv1\bmod p .
+$$
+For the split torus the noncompact cosets represented by $\operatorname{diag}(p^n,1)$ for $n\ne0$ have zero matrix coefficient on the vertex support: they translate that support to a distinct vertex. Thus its raw integral on the normalized $D$-vector is exactly the compact unit mass. The nonsplit projective torus has mass one in the same local normalization. The two local base-change Euler factors at the center are one (both inducing characters on the inert side remain ramified; both standard factors on the split side are ramified supercuspidal). The adjoint and $\zeta_p(2)$ are common. Hence the actual local normalized toric ratio is
+$$
+          \beta_{p,L}/\beta_{p,I}
+          ={L_p(1,1)}/{L_p(1,\chi_{-4})}=(p+1)/(p-1),
+$$
+a unit. This uses the multiplicative measure of unit mass on $\mathbf Z_p^\times$ in the split case and mass one on the unramified nonsplit torus. These are the unramified rational-field normalizations in Cai–Shu–Tian, *Explicit Gross–Zagier and Waldspurger formulae*, the opening of §2, equation (2.1), and the local toric computations of §3, https://arxiv.org/pdf/1408.1733 .
+
+For each field separately the total compact global torus integral is a fixed-volume multiple of exactly one actual evaluation of the corresponding test tensor. Indeed the global class number is one, the archimedean action is trivial, and the tensor is invariant under all local torus units in the twisted model. Split noncompact valuations are included in this global statement by taking a principal generator of each fractional ideal, not by treating $L_p^\times/\mathbf Q_p^\times$ as compact. Units of the integer rings give their actual fixed mass. In particular choose compatible algebraic normalizations on the two tame torus lines. On the physical rank-one Brandt block of the preceding proof the right $I$-evaluation is a unit because its residual value is the fixed nonzero $E_{274}$ toric value, and the left $L$-evaluation is zero modulo $p$ by the fixed $E_{274}$ and $E_{137}$ product. To verify this residual assertion transport the fixed $2$- and $137$-vectors with their whole twists. At $p$, both $D$ and $T$ project the common residual functional to itself, so the two genuine unit tests specialize to the same trivial coefficient of the fixed module. As in the two-packet proof the global line can be normalized in a real algebraic model. All projectors at $p$ are defined by rational group averages; the fixed $2$-type has a real model using a multiplicity-one compact torus line and the actual fixed quadratic norm twist. After restoring all the separate norm ratios, for the two class-number-one evaluations one obtains
+$$
+                    v_p\big(\phi_L(1)/\phi_I(1)\big)=v_\lambda(t_p).
+$$
+The identity point in this notation includes the different specified tame and $p$ test tensors. In particular the finite sums at $137$ have not disappeared.
+
+The earlier three-shell formula now specializes on the left to the mixed finite kernel. With $\lambda_T(v_T)=1$ take $\lambda_D=\lambda_T e_D$. It is a primitive $D$-invariant, and
+$$
+ \lambda_D\tau(g)v_T=1+p\,\frac1{p-1}\sum_{s\in D} C(sg),
+ \qquad C(g)=(\operatorname{Tr}(e_T\tau(g))-1)/p.
+$$
+The complete split compact group is present, with the specified orthogonal axes. In the polynomial residual model $\det^{-1}\operatorname{Sym}^{p+1}/D_{\!R}\operatorname{Sym}^2$, where $D_{\!R}=X^p\partial_X+Y^p\partial_Y$, the corresponding normalized invariant *functional* on the quotient is
+$$
+ P\longmapsto\big([X^pY]P-[XY^p]P\big)/2
+$$
+in a basis of the two actual split eigenlines, including its determinant frame. Both coefficient slots are diagonal-invariant, their difference kills the three generators $X^{p+1},\,X^pY+XY^p,\,Y^{p+1}$ of the discarded subspace, and it takes $X^pY-XY^p$ to $1$. This last polynomial identity describes the residual invariant functional and does not identify arbitrary integral lifts of the polynomial model with the smooth cuspidal representation. The first coefficient of the full normalized $L$-evaluation still uses the full tame weights and all Hecke shells; its nonzero reduction on infinitely many research primes remains unproved.

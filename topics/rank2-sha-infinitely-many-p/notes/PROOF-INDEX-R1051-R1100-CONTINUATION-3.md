@@ -177,3 +177,8 @@
 ### R1084：原全部标签的群环迹与实际 P(U) 包络（2026-11-30）
 
 同一proper标曲线W=H⁰Ω(SS)由真étale H-torsor及H⁰O(−SS)=0付N_HW=W^H，故为R=Fp[H]自由并G-projective；已嵌入的M/k1实际包含在一个P(U)直和项，选择该项尚非算术对应。原mass给A_B=Σ_h hU_bh⁻¹，真实系数公式[σ⁻ʲ]tr_R(A_B)=Tr_Fp(σʲU_b)无除p。一个共同全CM/Cartan ensemble保所有T′×H标签，bad迫每个T′字符部分的整个R-trace零；normalizer使tr_R在σ↔σ⁻¹下odd。U^T′=XR/X^(p−1)，真实Cartan word Δ^((p−3)/2)(σ−σ⁻¹)=−2I付极端线。已有A_B(f*)≠0仍不能代替整个群环迹非零。 [完整证明](../results/R1084-complete-group-ring-trace-and-actual-heart-hull.md)。
+
+
+### R1082：固定 −2 与 I 的两个 class-one 完整测试（2026-11-30）
+
+同π=gχ8在固定Hamilton两轴i、j+k上给I、L=Q(√−2)的完整class-one周期；p≡3 mod8使I_p nonsplit、L_p split，真compact-induction顶点支持使split非紧coset矩阵系数0，实际β_L/β_I=(p+1)/(p−1)为单位。2处不同真compact toric线、137全quadratic Gauss/unipotent测试及各自norm全保；全局单位与主理想valuation消去后，右评价单位、同物理位v(P_L/P_I)=vλt。真实split平均给完整有限对数首项，Reduzzi格两中间槽差/2仅是残余functional，不擅认任意整高格。无穷原一次可除仍待证。 [完整证明](../results/R1082-two-class-one-actual-split-nonsplit-packets.md)。

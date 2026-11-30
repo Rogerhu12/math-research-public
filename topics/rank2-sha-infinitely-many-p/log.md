@@ -172,3 +172,6 @@
 
 - 2026-11-30 11:04:02 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整独审283e，逐项核Cartan–Leray/Serre双对偶的实际H自由性、G投射与injective hull存在、群环trace全系数公式、全部g/j共用有限CM合成与Cartan标、ordinary/cusp/SS排除、normalizer反号及U内extreme word；登记完整算术trace而不擅选PIM副本。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开2de9ed1e9dd09e3fe1c7afa4614116ee5d13e1bc、私库a2181b4b6f8c8890fcc0eea08b9d20c17224718d，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 11:04:01 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 11:06:06 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核309b，复用已付E274 rank-zero/Tunnell输入；重点独审p处真正split非紧coset支持、两局部β比、固定2/137各自真测试、class-one全局评价及同物理位实模型。修CST定位为§2开头(2.1)，未重复登记旧rank-zero结论。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开1ea3314a0c84b433e50e00e1bc683dd6bb7bb027、私库cd3f8a3b26ad423251b852530da7122289285884，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 11:06:04 UTC；执行端均不可用，未执行成功。
