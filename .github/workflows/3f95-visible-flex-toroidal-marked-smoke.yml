@@ -33,7 +33,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive 191fe915ebc1093ab3cde88623b2e716560287ed "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 6f4bce94abc0abb2fa7cc0e23c1c9561458f9443 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -76,16 +76,6 @@ jobs:
           python -u "$S/3f95_short_waist_outer_rotating_solve.py" --spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm "$RUNNER_TEMP/r395-16/field.npz" --out "$RUNNER_TEMP/r395-32"
           sha256sum "$RUNNER_TEMP/r395-32/field.npz"
           printf 'field=%s\npeak=%s\n' "$(jq -r .coeff "$RUNNER_TEMP/r395-32/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/r395-32/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Refine the actual thirty-two-span field ${{ steps.medium.outputs.field }} with sampled peak ${{ steps.medium.outputs.peak }}'
-        id: fine
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_outer_rotating_solve.py" --spans 64 --degree 19 --sample 66 --angles 108 --steps 20 --warm "$RUNNER_TEMP/r395-32/field.npz" --out "$RUNNER_TEMP/r395-64"
-          if test -f "$RUNNER_TEMP/r395-64/field.npz"; then sha256sum "$RUNNER_TEMP/r395-64/field.npz"; fi
-          printf 'field=%s\npeak=%s\n' "$(jq -r .coeff "$RUNNER_TEMP/r395-64/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/r395-64/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Record the final true fixed-metric field ${{ steps.fine.outputs.field }} at sampled peak ${{ steps.fine.outputs.peak }}'
-        run: |
-          for level in 16 32 64; do jq -c '{source,roots,eps,coeff,accepted,start:.seed.peak,last:.final.peak,K:.final.K,comparison}' "$RUNNER_TEMP/r395-$level/actual.json"; done
       - name: Design the independent symmetric angular-mean metric with the actual fixed amplitude
         id: designed
         run: |
@@ -98,40 +88,45 @@ jobs:
           set -euo pipefail
           python -u "$S/3f95_short_waist_outer_metric_design.py" --spans 64 --degree 19 --sample 66 --angles 108 --warm "$RUNNER_TEMP/waist-design/field.npz" --freeze "$RUNNER_TEMP/waist-design/field.npz" --steps 20 --out "$RUNNER_TEMP/waist-new-fixed"
           printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/waist-new-fixed/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/waist-new-fixed/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Prolong the true 64-span geometry ${{ steps.frozen64.outputs.field }} at ${{ steps.frozen64.outputs.peak }} to 128 spans on its same target'
-        id: frozen128
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_outer_metric_design.py" --spans 128 --degree 25 --sample 145 --angles 150 --warm "$RUNNER_TEMP/waist-new-fixed/field.npz" --freeze "$RUNNER_TEMP/waist-design/field.npz" --steps 24 --out "$RUNNER_TEMP/waist-fixed128"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/waist-fixed128/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/waist-fixed128/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Certify the first fitted field on the original R395 whole waist'
-        id: originalcover
-        if: ${{ always() && steps.fine.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/r395-16/field.npz" --rad 2048 --ang 384 --arc 65536 --receipt "$RUNNER_TEMP/actual16-proof.json"
-          jq -ec 'select(.complete_domain and .physical_cells>6291455 and .bounds[5]>=0)' "$RUNNER_TEMP/actual16-proof.json" > /dev/null
-          printf 'unpaid=%s\nupper=%s\n' "$(jq -r .unresolved_batches "$RUNNER_TEMP/actual16-proof.json")" "$(jq -r '.bounds[5]' "$RUNNER_TEMP/actual16-proof.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Complete only the ${{ steps.originalcover.outputs.unpaid }} unpaid original physical batches'
-        if: ${{ always() && steps.originalcover.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          prev="$RUNNER_TEMP/actual16-proof.json"
-          for pair in '4096 1536' '8192 4096' '16384 8192'; do
-            if jq -e .whole_new_geometry "$prev" > /dev/null; then break; fi
-            read -r nr na <<< "$pair"
-            next="$RUNNER_TEMP/actual16-proof-$nr.json"
-            python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/r395-16/field.npz" --continue-from "$prev" --rad "$nr" --ang "$na" --arc 65536 --receipt "$next"
-            prev="$next"
-          done
-          jq -c '{coefficient,bounds,unresolved_batches,strict_whole_decrease,whole_new_geometry}' "$prev"
-      - name: 'Pay the complete 64-span field on the separately frozen true reference'
+      - name: 'Check frozen current target by its original complete full-circle consumer'
+        id: probe
         if: ${{ always() && steps.frozen64.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/waist-new-fixed/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --rad 2048 --ang 512 --arc 65536 --receipt "$RUNNER_TEMP/frozen64-proof.json"
-      - name: 'Fit all-grid signed strain on the original true physical 64 field'
-        if: ${{ always() && steps.fine.outcome == 'success' }}
+          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/waist-new-fixed/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --rad 128 --ang 64 --arc 1024 --chart upper-flat --receipt "$RUNNER_TEMP/parseval-smoke.json"
+      - name: 'Solve the full symmetric physical normal equations on the actual frozen 32-span target'
+        id: fixednew
+        if: ${{ always() && steps.frozen64.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_true_peak_positions.py" --warm "$RUNNER_TEMP/r395-64/field.npz" --out "$RUNNER_TEMP/orig-price" --spans 64 --degree 19 --steps 12 --sites 40 --sample 78 --angles 120
+          python -u "$S/3f95_short_waist_direct_metric_newton.py" --spans 64 --degree 19 --sample 84 --angles 120 --steps 14 --warm "$RUNNER_TEMP/waist-new-fixed/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --out "$RUNNER_TEMP/fixednew"
+          sha256sum "$RUNNER_TEMP/fixednew/field.npz"
+          jq -c '{field,reference,accepted,before:[.start[].peak],after:[.final[].peak],images:.geometry}' "$RUNNER_TEMP/fixednew/actual.json"
+      - name: 'Design the independent 64-span Parseval target at the real fixed amplitude'
+        id: design64
+        if: ${{ always() && steps.frozen64.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_direct_metric_newton.py" --spans 64 --degree 19 --sample 84 --angles 120 --steps 14 --warm "$RUNNER_TEMP/waist-new-fixed/field.npz" --out "$RUNNER_TEMP/design64"
+          sha256sum "$RUNNER_TEMP/design64/field.npz"
+          jq -c '{field,reference,accepted,before:[.start[].peak],after:[.final[].peak],images:.geometry}' "$RUNNER_TEMP/design64/actual.json"
+      - name: 'Freeze the actual 64-span target and refine its true material positions on 128 spans'
+        id: refine128
+        if: ${{ always() && steps.design64.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_direct_metric_newton.py" --spans 128 --degree 25 --sample 145 --angles 150 --steps 14 --warm "$RUNNER_TEMP/design64/field.npz" --reference "$RUNNER_TEMP/design64/field.npz" --out "$RUNNER_TEMP/refine128"
+          sha256sum "$RUNNER_TEMP/refine128/field.npz"
+          jq -c '{field,reference,accepted,before:[.start[].peak],after:[.final[].peak],images:.geometry}' "$RUNNER_TEMP/refine128/actual.json"
+      - name: 'Enclose the full new same-target 128-span field and its own all-phase geometry'
+        id: proof128
+        if: ${{ always() && steps.refine128.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/refine128/field.npz" --reference "$RUNNER_TEMP/design64/field.npz" --rad 2048 --ang 512 --arc 65536 --receipt "$RUNNER_TEMP/proof128.json"
+      - name: 'Enclose the full original 32-target successor on its own actual 64-span field'
+        id: proof64
+        if: ${{ always() && steps.fixednew.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/fixednew/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --rad 2048 --ang 512 --arc 65536 --receipt "$RUNNER_TEMP/proof64.json"
