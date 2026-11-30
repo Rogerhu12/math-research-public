@@ -179,3 +179,7 @@
 ### R937：一阶准确的有限双材料框
 
 [完整证明](results/R937-a-first-order-sharp-frozen-frame-for-simultaneous-material-and-spatial-steps.md)给出固定C¹旋转度量在径向位移下的仿射首阶框、严格有限Gram余项，以及周期双硬领图的全域收缩逆；复用R935既有凸门，未声称新形已经满足几何条件。
+
+### R938：任意正角钟与高度也不能修复该水平纬线像
+
+[完整应用证明](results/R938-a-retained-planar-latitude-too-long-for-every-angular-registration.md)以真实128边有向弦多边形证明水平周长/目标周长>53/50，从而排除保持此材料纬线平面像的所有正角度配准和高度。新空间位移会改变其输入，不能继承该排除。

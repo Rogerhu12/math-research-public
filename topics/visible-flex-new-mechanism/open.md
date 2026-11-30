@@ -32,7 +32,7 @@ E的7次真实完整试步已经自然结束，0接受；较大步改善Gram却�
 
 固定ID R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1；L1=47/40、L2=13/20、γ=.08、b=1，真硬D/U/A和脉冲两矩不改。原R924两桥已排精确等距，非有限1e−6排除；此前90、432、紧支/SOC、144及首极图的各次接受/拒绝与费用均见既有notes，不重复。
 
-固定原水平图的任意高度已由[真解析标上的严格误差>1/2](results/R938-an-outward-height-independent-strain-on-the-retained-first-bridge.md)排除；旧144高度已普通取消。最后原件保存3工作步/0whole、21053单位/732.7214714589966独占秒，取消间隙费用未知，见[最后保存状态](notes/2026-11-30-r938-last-saved-state-of-the-cancelled-vertical-search.md)。只读取原档，不续该族。若另允许任意正角钟但保原平面纬线像，则检查新全圈水平长度；这是不同必要量，不能迁给可变水平P。
+固定原水平图的任意高度已由[真解析标上的严格误差>1/2](results/R938-an-outward-height-independent-strain-on-the-retained-first-bridge.md)排除；旧144高度已普通取消。最后原件保存3工作步/0whole、21053单位/732.7214714589966独占秒，取消间隙费用未知，见[最后保存状态](notes/2026-11-30-r938-last-saved-state-of-the-cancelled-vertical-search.md)。只读取原档，不续该族。新[完整圈长应用证明](results/R938-a-retained-planar-latitude-too-long-for-every-angular-registration.md)已由run46386195179的128有向弦多边形给出Lxy/(2πD)>53/50，连任意正角钟/任意高度但保原水平纬线像的扩大族也已排。该障碍不能迁给可变水平P；继续真正改变水平纬线。
 
 原共投影有限锥已完整3192盒/1756正叶、0未决；右边界64/64严格正，原共投影凸域条件已付。两次接口错误后，[真实双桥62](notes/2026-11-30-r938-a-retained-two-bridge-horizontal-step-and-remaining-curvature.md) run46380000924自然得1工作步/0whole，档15360490042；24645新单位/1023.170372独占秒。四η约6.19，首桥密径κτ约230、第二桥约25.38，原最坏物理门97.318，仍未过。
 
