@@ -99,7 +99,7 @@ def main():
     co=T.Coeff(o.field,o.arc);exact_at(co.arc)
     ref=T.Coeff(o.reference,o.arc) if o.reference else None
     if ref:
-        exact_at(ref.arc);raw=np.load(o.reference);m=len(ref.ks);c=raw['c'].reshape(ref.n-1,2*m+1,3)
+        exact_at(ref.arc);raw=np.load(o.reference);m=len(ref.ks);c=raw['c'].reshape(ref.n+ref.mult-2,2*m+1,3)
         if np.any(c[:,:m+1,1]!=0) or np.any(c[:,m+1:][:,:,[0,2]]!=0):raise ValueError('reference mixed mean not certified')
     n=o.angles;m=max(len(co.ks),len(ref.ks) if ref else 0,4);degree=2*m
     f=1-(S.D.PI*degree/n).square()/2
