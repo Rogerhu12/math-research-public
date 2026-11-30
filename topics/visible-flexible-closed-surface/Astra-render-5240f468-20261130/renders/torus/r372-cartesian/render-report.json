@@ -1,0 +1,72 @@
+{
+  "sampled_H_max_motion": 0.0,
+  "vertices": 14268,
+  "triangles": 28536,
+  "edges": 42804,
+  "Euler_characteristic": 0,
+  "closed_oriented_edges": true,
+  "frames": 17,
+  "times": [
+    0.0,
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.3125,
+    0.375,
+    0.4375,
+    0.5,
+    0.5625,
+    0.625,
+    0.6875,
+    0.75,
+    0.8125,
+    0.875,
+    0.9375,
+    1.0
+  ],
+  "coordinate_frame": "original registered holding frame; no per-frame alignment or rescaling",
+  "camera": {
+    "azimuth_degrees": -55,
+    "elevation_degrees": 23,
+    "orthographic_half_height": 2.65,
+    "focal_point": [
+      0,
+      0,
+      0
+    ]
+  },
+  "title": "R372 Cartesian successor | b33c43c9",
+  "source_geometry_sha256": "31f28970ab044062e50270ce6d90826282c7dd43b660e74d9f8b5b31829c1646",
+  "stl": [
+    {
+      "file": "t0.stl",
+      "bytes": 1426884,
+      "sha256": "7060fde917076e8463f0698dcd67a3c22a8747188093aebad1352df97d63d844",
+      "triangles": 28536,
+      "additional_float32_error_from_input_samples": 1.1912032160665831e-07
+    },
+    {
+      "file": "t1.stl",
+      "bytes": 1426884,
+      "sha256": "69aaeb6404340d73017d4cf9cde13d7c16b330ddb5b6793cfdc6686ae5352af2",
+      "triangles": 28536,
+      "additional_float32_error_from_input_samples": 1.1917911812986404e-07
+    }
+  ],
+  "viewer": {
+    "file": "animation.html",
+    "bytes": 1043353,
+    "sha256": "f28f56d0871a2e0e5aaf206bbf9df3b1586d8161cc6de4b48d7f49eba3984354",
+    "compression": "lossless temporal XOR and byte shuffle, then gzip, of little-endian float32 positions; no inferred frames",
+    "raw_position_float32_max_coordinate_error": 1.1919235154422836e-07
+  },
+  "surface.png": {
+    "sha256": "09d1b40cb4b8e2615a1bea87000dc19976c1b1bb941482e729e377313c83cb15",
+    "bytes": 160271
+  },
+  "preview.png": {
+    "sha256": "d341036c22cdbe3c1a5bb44f3fc03d24eebba0a31155eaaa6cf4d6d8fcc7e860",
+    "bytes": 50431
+  }
+}

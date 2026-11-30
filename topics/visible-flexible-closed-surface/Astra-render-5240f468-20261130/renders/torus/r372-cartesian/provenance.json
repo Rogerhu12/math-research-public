@@ -1,0 +1,660 @@
+{
+  "target": "62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5",
+  "science": "698e07baa6cf46ed1944ac39b8be601d9503d370",
+  "workflow": "7a50fa88ce03831f32356b53aaf64ae8fe7655c5",
+  "workflow_path": ".github/workflows/3f95-visible-flex-toroidal-marked.yml",
+  "run": 46349906961,
+  "job": 141620802905,
+  "parent": "f16276fb8eaf6106aab1e0607330b2cff547a45009b52b5c635aeee6ac366352",
+  "parent_coef": "5564ed20b06d856577d886676c6c5309ab1ab6515f27c41bced61f04443b2f85",
+  "field": "b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73",
+  "audit_max": 0.0006554309961056359,
+  "steps": 4,
+  "parent_directed_lower": 0.0007420007608322831,
+  "attempted_goal": 0.0007333437843596183,
+  "source_commits": {
+    "original": "66b39787205ac2f17f7c48d1939b286f95d42bf0",
+    "numerical_history": "41ece2da3582003af3ae0e95dc9f68c4fe2c63e8",
+    "assembly": "068ed5d2d6d9115d6171cd64f847c46d95da9504"
+  },
+  "source_paths": [
+    "scripts/3f95_short_toroidal_chart_strain.py",
+    "scripts/3f95_short_toroidal_chart_successor.py",
+    "scripts/3f95_short_toroidal_peak_stress_ci.py",
+    "scripts/3f95_short_toroidal_return_screen.py",
+    "scripts/3f95_r262_toroidal_free_shape_port.py",
+    "scripts/3f95_r262_ascending_torus_meshes.py",
+    "scripts/2ecf-r299-actual-thick-arms-and-tapered-central-belt-v3.py"
+  ],
+  "proof_status_source": "HANDOFF.md at 068ed5d2d6d9115d6171cd64f847c46d95da9504",
+  "material_phase": "eta=1.15*(1-t)",
+  "fixed_patch": "Original second R317 physical arm, root ring through its tip. One prescribed held frame.",
+  "num_frames": 17,
+  "coefficient": "1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8",
+  "final_receipt": "0197aa9e41072115ebb9888cb7fed066ca4c017d1c848ab374c634521bc96def",
+  "final_six_grids": [
+    {
+      "grid": "parent_training",
+      "gram": 0.0006509395634709237,
+      "at": [
+        0.07142857142857142,
+        0.7920161085775513
+      ]
+    },
+    {
+      "grid": "child_training",
+      "gram": 0.0006523375246249022,
+      "at": [
+        0.03951890034364261,
+        0.9959710330117969
+      ]
+    },
+    {
+      "grid": "original_common",
+      "gram": 0.0006509375481085264,
+      "at": [
+        0.056451327433628316,
+        0.552117781805653
+      ]
+    },
+    {
+      "grid": "independent_full_circle",
+      "gram": 0.0006524329271139035,
+      "at": [
+        0.10346043165467626,
+        1.06781290457372
+      ]
+    },
+    {
+      "grid": "dense_matched_circles",
+      "gram": 0.000646896935321621,
+      "at": [
+        0.045906474820143886,
+        0.6181942575179135
+      ]
+    },
+    {
+      "grid": "holdout",
+      "gram": 0.0006554309961056359,
+      "at": [
+        0.005578512396694215,
+        1.0131164394767531
+      ]
+    }
+  ],
+  "terminal_extra_staggered": {
+    "all_factors": {
+      "0.125": {
+        "grid_excesses": [
+          {
+            "curvature_excess": -0.055012935744297664,
+            "geometry_violation": 0.0,
+            "grid": "parent_training",
+            "peak_at": [
+              0.06462585034013606,
+              0.1997486410975084
+            ],
+            "peak_excess": -3.021940292536945e-07
+          },
+          {
+            "curvature_excess": -0.055032177683834504,
+            "geometry_violation": 0.0,
+            "grid": "child_training",
+            "peak_at": [
+              0.03951890034364261,
+              0.9959710330117969
+            ],
+            "peak_excess": -3.061190926778243e-07
+          },
+          {
+            "curvature_excess": -0.07474971660500529,
+            "geometry_violation": 0.0,
+            "grid": "original_common",
+            "peak_at": [
+              0.1875,
+              0.8652983578644486
+            ],
+            "peak_excess": -3.1642118717269217e-07
+          },
+          {
+            "curvature_excess": -0.06751668146861256,
+            "geometry_violation": 0.0,
+            "grid": "independent_full_circle",
+            "peak_at": [
+              0.10346043165467626,
+              1.06781290457372
+            ],
+            "peak_excess": -3.0794063177641724e-07
+          },
+          {
+            "curvature_excess": -0.09160316307381322,
+            "geometry_violation": 0.0,
+            "grid": "dense_matched_circles",
+            "peak_at": [
+              0.045906474820143886,
+              1.0722525707320631
+            ],
+            "peak_excess": -2.8893311158917096e-07
+          },
+          {
+            "curvature_excess": -0.055303672977970564,
+            "geometry_violation": 0.0,
+            "grid": "holdout",
+            "peak_at": [
+              0.005578512396694215,
+              1.0131164394767531
+            ],
+            "peak_excess": -3.081540840114711e-07
+          },
+          {
+            "curvature_excess": -0.05623379057869826,
+            "geometry_violation": 0.0,
+            "grid": "staggered",
+            "peak_at": [
+              0.09505747126436782,
+              0.8938923499786152
+            ],
+            "peak_excess": -3.011626185811132e-07
+          }
+        ],
+        "integral_excess": [
+          -1.404147909056519e-10,
+          -7.06104304738488e-08,
+          -1.1211133207800112e-07
+        ],
+        "marked_excess": -2.7689819326326415e-09,
+        "seventh": {
+          "K": 8.558766209421302,
+          "W": 0.1489665227795826,
+          "area": 0.08429211590367547,
+          "gram": 0.0006545725485333114,
+          "grid": "staggered",
+          "mixed": 3.6328813939081837,
+          "norm": 1.6985774919467485,
+          "peak": [
+            0.09505747126436782,
+            0.8938923499786152
+          ],
+          "violation": 0.0
+        }
+      },
+      "0.25": {
+        "grid_excesses": [
+          {
+            "curvature_excess": -0.05502681072179527,
+            "geometry_violation": 0.0,
+            "grid": "parent_training",
+            "peak_at": [
+              0.06462585034013606,
+              0.1997486410975084
+            ],
+            "peak_excess": -6.008112373374116e-07
+          },
+          {
+            "curvature_excess": -0.055027394167090904,
+            "geometry_violation": 0.0,
+            "grid": "child_training",
+            "peak_at": [
+              0.03951890034364261,
+              0.9959710330117969
+            ],
+            "peak_excess": -6.117205608542273e-07
+          },
+          {
+            "curvature_excess": -0.0747010920186657,
+            "geometry_violation": 0.0,
+            "grid": "original_common",
+            "peak_at": [
+              0.1875,
+              0.8652983578644486
+            ],
+            "peak_excess": -6.160674660873455e-07
+          },
+          {
+            "curvature_excess": -0.0674887353493574,
+            "geometry_violation": 0.0,
+            "grid": "independent_full_circle",
+            "peak_at": [
+              0.10346043165467626,
+              1.06781290457372
+            ],
+            "peak_excess": -6.07443599109068e-07
+          },
+          {
+            "curvature_excess": -0.09175090519057427,
+            "geometry_violation": 0.0,
+            "grid": "dense_matched_circles",
+            "peak_at": [
+              0.045906474820143886,
+              1.0722525707320631
+            ],
+            "peak_excess": -5.768906224766631e-07
+          },
+          {
+            "curvature_excess": -0.05529548084172298,
+            "geometry_violation": 0.0,
+            "grid": "holdout",
+            "peak_at": [
+              0.005578512396694215,
+              1.0131164394767531
+            ],
+            "peak_excess": -6.162698534343527e-07
+          },
+          {
+            "curvature_excess": -0.05621842387599685,
+            "geometry_violation": 0.0,
+            "grid": "staggered",
+            "peak_at": [
+              0.26716017316017315,
+              0.8938923499786152
+            ],
+            "peak_excess": -5.851677024957657e-07
+          }
+        ],
+        "integral_excess": [
+          -2.4136070919666963e-10,
+          -1.4110245669007777e-07,
+          -1.8261240905437144e-07
+        ],
+        "marked_excess": -5.560094828993556e-09,
+        "seventh": {
+          "K": 8.558781576124003,
+          "W": 0.1489665227795826,
+          "area": 0.0842921294456671,
+          "gram": 0.0006542885434493968,
+          "grid": "staggered",
+          "mixed": 3.6328814970474115,
+          "norm": 1.6985775639261023,
+          "peak": [
+            0.26716017316017315,
+            0.8938923499786152
+          ],
+          "violation": 0.0
+        }
+      },
+      "0.5": {
+        "grid_excesses": [
+          {
+            "curvature_excess": -0.055054563923494726,
+            "geometry_violation": 0.0,
+            "grid": "parent_training",
+            "peak_at": [
+              0.06462585034013606,
+              0.1997486410975084
+            ],
+            "peak_excess": -1.1940157001518337e-06
+          },
+          {
+            "curvature_excess": -0.055017829451985634,
+            "geometry_violation": 0.0,
+            "grid": "child_training",
+            "peak_at": [
+              0.03951890034364261,
+              0.9959710330117969
+            ],
+            "peak_excess": -1.2213692099407583e-06
+          },
+          {
+            "curvature_excess": -0.0746038423203359,
+            "geometry_violation": 0.0,
+            "grid": "original_common",
+            "peak_at": [
+              0.1875,
+              0.8652983578644486
+            ],
+            "peak_excess": -1.215353632903933e-06
+          },
+          {
+            "curvature_excess": -0.06743284391821369,
+            "geometry_violation": 0.0,
+            "grid": "independent_full_circle",
+            "peak_at": [
+              0.10346043165467626,
+              1.06781290457372
+            ],
+            "peak_excess": -1.2064463485987218e-06
+          },
+          {
+            "curvature_excess": -0.09204639624865685,
+            "geometry_violation": 0.0,
+            "grid": "dense_matched_circles",
+            "peak_at": [
+              0.045906474820143886,
+              1.0722525707320631
+            ],
+            "peak_excess": -1.149853666157388e-06
+          },
+          {
+            "curvature_excess": -0.055279098704017926,
+            "geometry_violation": 0.0,
+            "grid": "holdout",
+            "peak_at": [
+              0.005578512396694215,
+              1.0131164394767531
+            ],
+            "peak_excess": -1.2323862028842253e-06
+          },
+          {
+            "curvature_excess": -0.05618769220327202,
+            "geometry_violation": 0.0,
+            "grid": "staggered",
+            "peak_at": [
+              0.26716017316017315,
+              0.8938923499786152
+            ],
+            "peak_excess": -1.1468051757061032e-06
+          }
+        ],
+        "integral_excess": [
+          -3.248457058901977e-10,
+          -2.8210536603856435e-07,
+          -3.2363428256643085e-07
+        ],
+        "marked_excess": -1.1208728833977943e-08,
+        "seventh": {
+          "K": 8.558812307796728,
+          "W": 0.1489665227795826,
+          "area": 0.08429215652965798,
+          "gram": 0.0006537269059761864,
+          "grid": "staggered",
+          "mixed": 3.6328817033258667,
+          "norm": 1.6985777078848183,
+          "peak": [
+            0.26716017316017315,
+            0.8938923499786152
+          ],
+          "violation": 0.0
+        }
+      },
+      "0.75": {
+        "grid_excesses": [
+          {
+            "curvature_excess": -0.05508232145420777,
+            "geometry_violation": 0.0,
+            "grid": "parent_training",
+            "peak_at": [
+              0.06462585034013606,
+              0.1997486410975084
+            ],
+            "peak_excess": -1.781752528479813e-06
+          },
+          {
+            "curvature_excess": -0.05500826782810897,
+            "geometry_violation": 0.0,
+            "grid": "child_training",
+            "peak_at": [
+              0.09375,
+              1.0291101960243476
+            ],
+            "peak_excess": -1.8283457448788499e-06
+          },
+          {
+            "curvature_excess": -0.07450659192112674,
+            "geometry_violation": 0.0,
+            "grid": "original_common",
+            "peak_at": [
+              0.1875,
+              0.8652983578644486
+            ],
+            "peak_excess": -1.8146312370858697e-06
+          },
+          {
+            "curvature_excess": -0.06737695356360796,
+            "geometry_violation": 0.0,
+            "grid": "independent_full_circle",
+            "peak_at": [
+              0.10346043165467626,
+              1.06781290457372
+            ],
+            "peak_excess": -1.8054440120013338e-06
+          },
+          {
+            "curvature_excess": -0.09234189640618062,
+            "geometry_violation": 0.0,
+            "grid": "dense_matched_circles",
+            "peak_at": [
+              0.045906474820143886,
+              1.0722525707320631
+            ],
+            "peak_excess": -1.7188384416352929e-06
+          },
+          {
+            "curvature_excess": -0.05526271941276306,
+            "geometry_violation": 0.0,
+            "grid": "holdout",
+            "peak_at": [
+              0.005578512396694215,
+              1.0131164394767531
+            ],
+            "peak_excess": -1.8483485580366409e-06
+          },
+          {
+            "curvature_excess": -0.056156962840844926,
+            "geometry_violation": 0.0,
+            "grid": "staggered",
+            "peak_at": [
+              0.26716017316017315,
+              0.8938923499786152
+            ],
+            "peak_excess": -1.7083699063646582e-06
+          }
+        ],
+        "integral_excess": [
+          -2.5045499008058414e-10,
+          -4.231334186078896e-07,
+          -4.646824472699364e-07
+        ],
+        "marked_excess": -1.694594242707126e-08,
+        "seventh": {
+          "K": 8.558843037159155,
+          "W": 0.1489665227795826,
+          "area": 0.08429218361365909,
+          "gram": 0.0006531653412455279,
+          "grid": "staggered",
+          "mixed": 3.632881909604323,
+          "norm": 1.6985778518435464,
+          "peak": [
+            0.26716017316017315,
+            0.8938923499786152
+          ],
+          "violation": 0.0
+        }
+      },
+      "1.0": {
+        "grid_excesses": [
+          {
+            "curvature_excess": -0.055110083314049874,
+            "geometry_violation": 0.0,
+            "grid": "parent_training",
+            "peak_at": [
+              0.07142857142857142,
+              0.7920161085775513
+            ],
+            "peak_excess": -2.3625456864822224e-06
+          },
+          {
+            "curvature_excess": -0.05499870929555861,
+            "geometry_violation": 0.0,
+            "grid": "child_training",
+            "peak_at": [
+              0.03951890034364261,
+              0.9959710330117969
+            ],
+            "peak_excess": -2.4344395324120372e-06
+          },
+          {
+            "curvature_excess": -0.0744093408210329,
+            "geometry_violation": 0.0,
+            "grid": "original_common",
+            "peak_at": [
+              0.056451327433628316,
+              0.552117781805653
+            ],
+            "peak_excess": -2.413230034615968e-06
+          },
+          {
+            "curvature_excess": -0.06732106428561657,
+            "geometry_violation": 0.0,
+            "grid": "independent_full_circle",
+            "peak_at": [
+              0.10346043165467626,
+              1.06781290457372
+            ],
+            "peak_excess": -2.404435564587991e-06
+          },
+          {
+            "curvature_excess": -0.09263740566313494,
+            "geometry_violation": 0.0,
+            "grid": "dense_matched_circles",
+            "peak_at": [
+              0.045906474820143886,
+              0.6181942575179135
+            ],
+            "peak_excess": -2.2768134367587636e-06
+          },
+          {
+            "curvature_excess": -0.055246342968036544,
+            "geometry_violation": 0.0,
+            "grid": "holdout",
+            "peak_at": [
+              0.005578512396694215,
+              1.0131164394767531
+            ],
+            "peak_excess": -2.4641564271966985e-06
+          },
+          {
+            "curvature_excess": -0.056126235788786616,
+            "geometry_violation": 0.0,
+            "grid": "staggered",
+            "peak_at": [
+              0.12250574712643679,
+              1.021966870628559
+            ],
+            "peak_excess": -2.2634180826569972e-06
+          }
+        ],
+        "integral_excess": [
+          -1.818833972322409e-11,
+          -5.641866143980536e-07,
+          -6.057569042751112e-07
+        ],
+        "marked_excess": -2.2771776242436204e-08,
+        "seventh": {
+          "K": 8.558873764211214,
+          "W": 0.1489665227795826,
+          "area": 0.08429221069767041,
+          "gram": 0.0006526102930692355,
+          "grid": "staggered",
+          "mixed": 3.6328821158827784,
+          "norm": 1.6985779958022862,
+          "peak": [
+            0.12250574712643679,
+            1.021966870628559
+          ],
+          "violation": 0.0
+        }
+      }
+    },
+    "checked_position_coefficient": "1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8",
+    "old": {
+      "K": 8.558750842141052,
+      "W": 0.1489665227795826,
+      "area": 0.0842921023616864,
+      "gram": 0.0006548737111518925,
+      "grid": "staggered",
+      "mixed": 3.6328812907689563,
+      "norm": 1.698577419967398,
+      "peak": [
+        0.09505747126436782,
+        0.8938923499786152
+      ],
+      "violation": 0.0
+    },
+    "passed": true,
+    "selected": {
+      "K": 8.558873764211214,
+      "W": 0.1489665227795826,
+      "area": 0.08429221069767041,
+      "gram": 0.0006526102930692355,
+      "grid": "staggered",
+      "mixed": 3.6328821158827784,
+      "norm": 1.6985779958022862,
+      "peak": [
+        0.12250574712643679,
+        1.021966870628559
+      ],
+      "violation": 0.0
+    }
+  },
+  "archive_parents": [
+    "210b6cdeceaa2a1dbbea9dee90330e7400e16041d0869dadca48aad44f7252ed",
+    "8eb651fe238a5ce68212da388825d0b2f8138f971bcec4ccb0f8651c60c3c5d0",
+    "856ada4ee06bf4d47e2e3c2db0cc152d0350b700c147e9aabfd6640614335c2d",
+    "7c7a907bc3642c84e068869517d03c0c87a128c18bc606deb4921ccc88d539d9",
+    "443b0f2689ddcd4b8eef4d06fb1f49b9940d3f725c7a6e4bbec1dc0d756c83c6",
+    "f16276fb8eaf6106aab1e0607330b2cff547a45009b52b5c635aeee6ac366352",
+    "04854bbcb555d6b28649a649e841c69069cd13068dd213017167c9f709f7c27a",
+    "a3a69fbc4f8d503a7f39b16fe0b5ae7d9f4589454026b9c9eda817dc5859ae3d",
+    "1d204ea9856c430e945df350874fb874906eb33028b47eee3d7018658ef69f42",
+    "b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73"
+  ],
+  "original_reference": "47288f91a8b1eff60e6d494eb6cb38f351eef6f3e3f82f590d0ec8d15d4dd8a9",
+  "donor": "5db6aaf166a1e43c03b1afde8d0e62847ca426b552fdb4a8ddf53a554fd67d90",
+  "donor_manifest": "7953a3b79fa2f372e34bb7fca033b4b7aaebe7fb72b235f1c3cd17861673531e",
+  "original_prefix": "359d491cd592962d467fdd538013977ee9a92070346de41c227d9ca3e1ef3bd0",
+  "material_cut": 0.7292,
+  "inner_sleeve_shape": [
+    -0.006131324937858399,
+    4.1020180411833825e-05
+  ],
+  "topology": {
+    "vertices": 14268,
+    "edges": 42804,
+    "faces": 28536,
+    "Euler": 0,
+    "genus": 1,
+    "shared_edges": true,
+    "single_link_cycles": true,
+    "connected": true
+  },
+  "held_vertices": 2401,
+  "seam_max_abs": {
+    "arm_root_0": 4.002966042486721e-16,
+    "arm_root_1": 3.1401849173675503e-16,
+    "top_donor": 4.965068306494546e-16,
+    "bottom_donor": 4.965068306494546e-16,
+    "physical_inlet": 1.5543122344752192e-15,
+    "pairs_return": 0.0,
+    "mirror_equator": 0.0
+  },
+  "held_max_before_roundoff_rounding": 1.1102230246251565e-15,
+  "output_sha256": "31f28970ab044062e50270ce6d90826282c7dd43b660e74d9f8b5b31829c1646",
+  "geometry_note": "The quantitative certificate, if recorded below, refers to this exact terminal field.",
+  "original_complete_certificate": {
+    "job": 141620802905,
+    "completed_utc": "2026-11-30T07:05:39Z",
+    "joint_receipt": "01d6e59d612ceb7a6d674f774851fba6bd7cd4eb588155eae6e806d2d207c0ba",
+    "position_packet": "d541ef7bc396e04aafbc9c16b7af075e78f69728efed05efd412d22410ee4b78",
+    "whole_gram_upper": 0.0007333431190080278,
+    "point_gram_lower": 0.0006545584628741242,
+    "whole_geometry": true,
+    "uncovered_rows": 0,
+    "paid_radial_units": 20480,
+    "bridge_norm_upper": 1.6996845984342974,
+    "bridge_mixed_upper": 3.633617394106409,
+    "mounted_geometry_source": "R365 sections 5-6 and R372 section 3 with the same original arm/port bounds",
+    "initial_D_upper": 3.759,
+    "reach_lower": 0.115,
+    "held_over_D_lower": 0.22137004,
+    "diam_H_over_D_lower": 0.38828677,
+    "euclidean_quotient_over_D_lower": 0.06480047,
+    "reach_over_D_lower": 0.03059324
+  },
+  "render_reconstruction": {
+    "run_id": "46373430066",
+    "run_attempt": "1",
+    "source_commit": "2432c5166b8a48635deb883856d33535b037c029",
+    "branch": "torus-a",
+    "geometry_sha256": "31f28970ab044062e50270ce6d90826282c7dd43b660e74d9f8b5b31829c1646"
+  }
+}
