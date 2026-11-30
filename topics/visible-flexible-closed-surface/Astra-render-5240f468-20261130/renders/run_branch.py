@@ -16,7 +16,13 @@ def main():
  paths=[]
  if a.branch=="verify":
   groups=[]
-  viewers=sorted((repo/OWN).rglob("animation.html"))
+  selected=json.loads((HERE/"request.json").read_text()).get("viewer_targets")
+  if selected is not None:
+   allowed={"crown","strong","torus/r372-cartesian","torus/37adc-seven-grid"}
+   if not selected or any(x not in allowed for x in selected):raise ValueError("Unknown actual viewer target")
+   viewers=[repo/OWN/x/"animation.html" for x in selected]
+   if not all(x.is_file() for x in viewers):raise ValueError("A selected actual viewer has not been published")
+  else:viewers=sorted((repo/OWN).rglob("animation.html"))
   if not viewers:raise ValueError("No actual published viewer to check")
   for viewer in viewers:
    run(sys.executable,"-u",HERE/"verify_viewer.py","--html",viewer,"--output",viewer.parent)

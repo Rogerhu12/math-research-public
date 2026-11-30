@@ -1,7 +1,8 @@
 {
-  "request": 6,
+  "request": 7,
   "targets": [
     "verify"
   ],
-  "purpose": "Verify both actual published families again with the common camera, fully visible H and identical original geometry payloads"
+  "viewer_targets": ["crown", "strong", "torus/r372-cartesian"],
+  "purpose": "Verify the three published final viewers with a common camera and translucent actual material lines while the last independent field completes"
 }
