@@ -52,6 +52,8 @@
 
 ## 新增结论
 
+- **完整纯原消去／unit211一般R的全十六最高系数、平方零极化唯一迹与六几何式** — [R150-appendix-unit211-general-R-complete-sixteen-highest-original-nilpolar-trace-recovery-and-six-geometric-equations.md](results/R150-appendix-unit211-general-R-complete-sixteen-highest-original-nilpolar-trace-recovery-and-six-geometric-equations.md)：同固定K的精确e2位置，实际Hermite与ruling三方向同ker(ev_R)可逆换基；十维三次乘法的普通左逆与全部Y/H余式保H双根。原nilpolar四误差直接付C0/B1/C1/Γ，d,b,c,a_tr,ρ唯一恢复及双向理想全显式，不反a_tr或B2；余六几何式G³倍数逐条准确，全部16最高理想与J全16/六S/四恢复差精确等价。原接触H(R)付款范围、同尺度与(L−L′)J重叠误差完整；一般R原N/mean仍开，0数学执行。
+
 - **完整纯原呈示／u0两个真D值的全基free7、真mean后free14及物理长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)：wt(α,z)=(2,3)时两个实际最高形z²−dα³、α²z互素，全syzygy降最高权证明完整初始理想；第三真实首一q5的两原乘子及三交叠齐全，基1,α,…,α4,z,αz在普遍参数环真自由，任意含幂零基变换保。真qb扩到free14、剩余七原值×14基=98列精确模呈示。显式α²厚度商及含b四元商被z杀，完整Fitting核像给每Artin基旧z后长度≤5L/10L、同m≤30L，不倒新头/范数、不宣称局部化free或整图排空。0数学执行。
 
 - **完整纯物理来源／全单位4+1真Gram的Schur三头普通单位理想** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)：规范列Yi=λiXi、K'=K/u无sqrt，真实3×3主块det2z³及逆只用旧z；实际合同给[[ℓG,zjG],[zjG,2z²kG]]与detG=2z5(2ℓGkG−jG²)。原第4jet补真正5A+B六列，Δ6=(detÛ)²u^-6detK原unit，显示三个完整普通乘子给(ℓG,jG,kG)=(1)，非约化基仍成立。只是已刊物理四阶子式覆盖的准确新三参数公式；不倒单头/Gramdet，不排空。jG=kG0的z†/w†差式全保，0程序。
