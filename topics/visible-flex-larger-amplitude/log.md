@@ -155,3 +155,9 @@ R1137保留R1134一次固定的初始度量、材料标记和两处真实非刚�
 R1136固定R1135原始F0及材料唇口，求出真实三维法坐标Q的环境Hessian为κH dξ²。对公共目标的Darboux式取真实q′/q″极限，fixed-q强制b_t=κ_t/(1+p*η′_t)=b₀。原平面过渡的同一材料标记随包位移1.40t，真实曲率差至少.70μt；充分小非零相因此不存在这类两个自由developed函数的精确解，无须假设时间导数。允许q_t=λ_t(θ)q₀时须有λ_t=b₀/b_t，平面标记处为κ₀/κ_t。物理闭合构造经cutoff与实际S=(1+k̄q_t)θ给出相同F0、角deck及两jet。该口部障碍属fixed-q精确类，未推出1ppm定量下界。其余全域三Gram仍含真实q_θ与变标架，R1141接实际解。
 
 本条公共Actions真实CLI pull于2026-11-30T07:54:41.752796+00:00至6563b7c92bbd9be92819154c82ca7758cfe0487a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run136-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+原source a046a6001617309c6bccd5bc87c12b48ae7e0d81，run46337214243/1于01:50:08Z开始，三宿主于07:55:10/11Z官方cancelled；原科学退出均未返。三家共18训练、9固定词整测、6同初g refit；缺各家最后一次refit、207幅终相及21整网。原三job日志404，整run ZIP为22B空档；三方原终态、真实点与完整工程身份分别保于原note及本补记。139/140继续原预算。
+
+本条公共Actions真实CLI pull于2026-11-30T08:08:54.982437+00:00至8a231239d9a1b1fc0c446c6f7274705987ae0e7d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
