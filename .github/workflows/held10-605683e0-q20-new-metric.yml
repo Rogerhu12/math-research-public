@@ -1,4 +1,4 @@
-name: Held10 true two-turn cut and independent unedited low-curvature tails
+name: Held10 quadratic physical DN of the original low-curvature tail
 on:
   push:
     branches: [main]
@@ -8,19 +8,19 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-new-metric
+  group: held10-605683e0-q20-new-metric-quadratic
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 7024468d3fe9b6be92f00f9b4bf8bf5fb412b12f
+  RULES_READ: 5e709fb90fc6685fcd3accb81e7885c0eea3a639
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
 
 jobs:
-  true-cut:
+  quadratic:
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -43,118 +43,28 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15368114681'
-          run-id: 46400304101
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/restore-cut
-      - name: Locate the actual source Cartesian ring
-        run: |
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP'])
-          p,=(t/'restore-cut').rglob('cut-cartesian.npz')
-          (t/'cut-packet').symlink_to(p.parent,target_is_directory=True)
-          PY
-      - uses: actions/download-artifact@v4
-        with:
           artifact-ids: '15369313358'
           run-id: 46399938065
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/restore-graph
-      - name: Bind the previously verified complete graph
+          path: ${{ runner.temp }}/graph
+      - name: Differentiate all 1152 native RK4 maps and check native second variations
         run: |
           python - <<'PY'
-          import os
+          import os,sys,subprocess
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP'])
-          p,=(t/'restore-graph').rglob('linear-port.json')
-          dest=t/'cut-native-results'
-          dest.mkdir()
-          (dest/'graph').symlink_to(p.parent,target_is_directory=True)
+          d=Path(os.environ['DIR']).resolve();sys.path.insert(0,str(d))
+          from new_metric_dn import CONFIG,install_physical
+          tmp=Path(os.environ['RUNNER_TEMP']);src=tmp/'new-tail-native/bundle/topics/visible-flexible-closed-surface'
+          out=tmp/'quadratic';out.mkdir();physical=install_physical(src,out)
+          graph,=(tmp/'graph').rglob('graph.json.gz')
+          subprocess.run(['node','--expose-gc','--max-old-space-size=256','--no-use-std-math-pow',d/'new_metric_quadratic.mjs',src,CONFIG,graph,physical,out],check=True)
           PY
-      - name: Evaluate all 24 measured height coefficients on the original new metric
-        run: |
-          python "$DIR/new_metric_candidates.py" --original --source-topic "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --work "$RUNNER_TEMP/cut-native-results" --port "$RUNNER_TEMP/cut-packet"
-          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20-sdk" @actions/artifact@2.3.2
-      - name: Continue the measured full 24-mode height with its original far condition
-        timeout-minutes: 48
-        run: node "$DIR/new_metric_live.cjs"
-      - name: Preserve every completed evaluation and latest full native state
-        if: always()
+      - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: held10-new-q20-true-cut-final-${{ github.run_id }}-${{ github.run_attempt }}
-          retention-days: 7
-          if-no-files-found: warn
+          name: held10-q20-new-tail-quadratic-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/cut-native-results/actual-14125
-            ${{ runner.temp }}/cut-native-results/direction.json
+            ${{ runner.temp }}/quadratic
             ${{ runner.temp }}/new-tail-rules.txt
-
-      - name: Read the final project rules
-        if: always()
-        run: python "$DIR/new_metric_restore.py"
-
-  unedited-cuffs:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 50
-    strategy:
-      fail-fast: false
-      matrix:
-        cuff: ['0.05', '0.08']
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          filter: blob:none
-          sparse-checkout: topics/visible-flex-held-10pct
-          fetch-depth: 1
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/github-script@v8
-        with:
-          script: |
-            require('node:fs').appendFileSync(process.env.GITHUB_PATH,require('node:path').dirname(process.execPath)+'\n');
-      - name: Recover immutable native solver source and read the current rules
-        run: |
-          python -m pip install numpy==2.3.5 mpmath==1.3.0
-          python "$DIR/new_metric_restore.py"
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15368114681'
-          run-id: 46400304101
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/restore-cut
-      - name: Locate the actual source Cartesian ring
-        run: |
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP'])
-          p,=(t/'restore-cut').rglob('cut-cartesian.npz')
-          (t/'cut-packet').symlink_to(p.parent,target_is_directory=True)
-          PY
-      - name: Compute an independent fixed unedited physical graph and true meridian budget
-        env:
-          CUFF: ${{ matrix.cuff }}
-        run: |
-          python "$DIR/new_metric_candidates.py" --cuff "$CUFF" --source-topic "$RUNNER_TEMP/new-tail-native/bundle/topics/visible-flexible-closed-surface" --work "$RUNNER_TEMP/unedited" --port "$RUNNER_TEMP/cut-packet"
-      - name: Preserve new input, full 24 graphs and true integral bounds
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: held10-new-q20-cuff-${{ matrix.cuff }}-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 7
-          if-no-files-found: warn
-          path: |
-            ${{ runner.temp }}/unedited
-            ${{ runner.temp }}/new-tail-rules.txt
-
-      - name: Read the final project rules
-        if: always()
-        run: python "$DIR/new_metric_restore.py"
