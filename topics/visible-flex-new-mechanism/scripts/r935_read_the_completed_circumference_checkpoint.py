@@ -87,6 +87,24 @@ def receive(run,where):
         if len(names)!=1:raise ValueError('missing or ambiguous finite spatial summary')
         body=z.read(names[0])
     s=json.loads(body)
+    print('accepted finite methods',[v['method'] for v in s['history']],flush=True)
+    for level in s.get('stages',[]):
+        print('parent verified grids',level['level'],[(a['eta'],a['location'],a['physical_at_worst'])
+              for a in level['full_registered_grams']],flush=True)
+        for geometry in level['full_geometry']:
+            print('accepted whole-shell sample',level['level'],geometry['grid'],geometry['max_violation'],
+                  geometry['max_seam'],geometry['unidentified_vertex_coincidences'],flush=True)
+    for step in s.get('candidates',[]):
+        if step.get('physical_passed') is not False:continue
+        if 'geometry_error' in step:
+            print('rejected physical evaluation',step['step'],step['geometry_error'],flush=True);continue
+        for grid in step.get('geometry',[]):
+            for phase in grid['phases']:
+                print('rejected physical component',step['step'],phase['beta'] if 'beta' in phase else grid['phases'].index(phase),
+                      'radius',phase['radius'],'curvature_times_radius',phase['curvature_radius_product'],
+                      'signed_ball_witnesses',phase['both_ordered_balls'],'weld',phase['welded_six_peak'],
+                      'coincident',phase['coincident_vertex_witness'],'grip',phase['grip'],
+                      'diameter',phase['diameter'],'held',phase['antipodal_actual_PL_distance'],flush=True)
     out=dict(run=run,head=meta['head_sha'],artifact=art['id'],summary_sha256=hashlib.sha256(body).hexdigest(),
              downloaded_bytes=source.nread,archive_bytes=source.length,frozen=s['frozen'],
              frozen_sha256=s['frozen_sha256'],history=s['history'],status=s['status'])
