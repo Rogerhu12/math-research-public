@@ -1,0 +1,354 @@
+{
+  "schema": "completed-historical-file-review-rows-first-v1",
+  "basis": "bfb86e96f816f2a885a5365c3ac886edb70f06a8",
+  "reader": {
+    "role": "metadata-only complete historical administrative file review reconstruction",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_historical_file_review_tables.mjs",
+    "name": "restore_historical_file_review_tables.mjs",
+    "bytes": 2117,
+    "sha256": "bb5db19834e32e8505f9e838eef30da8b0473e5fe71d25a463038b15343db9dc",
+    "git_blob_sha": "536cd91db5c4e4d45e1bec06294ec5f2db749a76"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-derived-grid-recovery-retention-52-source-input-registry.json",
+        "name": "legacy-derived-grid-recovery-retention-52-source-input-registry.json",
+        "bytes": 82906,
+        "git_blob_sha": "ca297a892faf11d38bf1218426cd038ef401b0b8",
+        "sha256": "266f12878e36b32948382bf8c978a0109f8680e0b8d74b839318ede4860215e6"
+      },
+      "new_note": {
+        "role": "concluded file-review registry with metadata-only original identity tables",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-derived-grid-recovery-retention-52-source-input-registry.json",
+        "name": "legacy-derived-grid-recovery-retention-52-source-input-registry.json",
+        "bytes": 72803,
+        "sha256": "307bf48dec2228933456840b3ab9261a5ac80237ef29ca52acbfff31e7bbc070",
+        "git_blob_sha": "57d9d314ce755af6482b003c55c1ce7c8f31aa75"
+      },
+      "unchanged_original_registry_fields": [
+        "schema",
+        "repository",
+        "topic",
+        "paths_relative_to_topic_except_explicit_topics_paths",
+        "metadata_snapshot_commit",
+        "historical_restore_commit",
+        "scope",
+        "inherited_complete_records",
+        "inherited_content_scope",
+        "original_parameter_records",
+        "dependency_binding_count",
+        "shared_input_recovery_rules",
+        "nineteen_field_recovery",
+        "prior_grid_recovery",
+        "original_proxy_and_external_client_boundary",
+        "external_tail_source_original_version",
+        "no_raw_or_binary_body_read",
+        "no_scientific_execution",
+        "no_refs_or_deletions_performed",
+        "commit_keys",
+        "source_input_binding_columns",
+        "restoration_record_columns",
+        "complete_new_source_and_input_binding_rows",
+        "empty_restoration_meaning"
+      ],
+      "independent_immutable_tree_sources": [
+        [
+          "837c4fdea41e621264b3cd9dd658aca1abaf0847",
+          "topics/visible-flex-larger-amplitude/computations",
+          "e21d28d19e5fd2b3186d83e435c2929975a0bb90",
+          "computations"
+        ],
+        [
+          "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+          "topics/visible-flexible-closed-surface/scripts",
+          "2ef1db737fabce6fc928324864ff8537b8f7ed34",
+          "topics/visible-flexible-closed-surface/scripts"
+        ]
+      ],
+      "full_lexical_inverse_report_bytes": 82906,
+      "original_note_inverse_sha256": "266f12878e36b32948382bf8c978a0109f8680e0b8d74b839318ede4860215e6",
+      "verified_complete_identity_tables": [
+        [
+          "newly_read_complete_sources",
+          43,
+          43
+        ]
+      ],
+      "verified_rows": 43,
+      "bytes_saved": 10103,
+      "documented_current_reference_kinds": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-derived-grid-recovery-retention-52.md",
+        "topics/visible-flex-larger-amplitude/computations/legacy-derived-grid-recovery-retention-52-delivery.json"
+      ],
+      "role_boundary": "Field is the historical catalog of files examined in the concluded review. Actual original input-recovery numbers, arrays, executable declarations and failure/unknown sections remain literal; no scientific or consumer file is replaced."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-derived-reports-retention-68-source-input-provenance.json",
+        "name": "legacy-exact-derived-reports-retention-68-source-input-provenance.json",
+        "bytes": 58238,
+        "git_blob_sha": "c8ffc5f39d08ecad4a73cf5ea2a94bf0528bfd43",
+        "sha256": "dcd90afe3928c61b54137898837125ae2a84a0e1179fa3b4442f6c217d889dd3"
+      },
+      "new_note": {
+        "role": "concluded file-review registry with metadata-only original identity tables",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-derived-reports-retention-68-source-input-provenance.json",
+        "name": "legacy-exact-derived-reports-retention-68-source-input-provenance.json",
+        "bytes": 52487,
+        "sha256": "9cc417d4f94a7db80b65aa5b183dcaa2054aa83943a3a54855db914654dfb077",
+        "git_blob_sha": "266c421072b2113be895fcb850ef989c31469d1d"
+      },
+      "unchanged_original_registry_fields": [
+        "schema",
+        "retention_batch",
+        "date",
+        "repository",
+        "topic",
+        "fixed_candidate_snapshot",
+        "fixed_candidate_topic_tree",
+        "historical_complete_input_restore_commit",
+        "historical_complete_input_tree",
+        "scope",
+        "gross_removed_bytes",
+        "reused_complete_helper_sources",
+        "complete_input_recovery",
+        "reused_complete_previous_provenance",
+        "actual_readers_and_restore_requirements",
+        "reconstruction",
+        "body_policy",
+        "publication_boundary",
+        "complete_parameters_and_original_results"
+      ],
+      "independent_immutable_tree_sources": [
+        [
+          "2b13747323ccb6a96df5c13775edcb436fe78792",
+          "topics/visible-flex-larger-amplitude/computations",
+          "5de23ec0086d200c107e7c9b19c52aab8ff5ed4d",
+          "topics/visible-flex-larger-amplitude/computations"
+        ],
+        [
+          "2b13747323ccb6a96df5c13775edcb436fe78792",
+          "topics/visible-flex-larger-amplitude/notes",
+          "5280d5848c6394fae7dd92b3f5a9cab946a5289f",
+          "topics/visible-flex-larger-amplitude/notes"
+        ],
+        [
+          "2b13747323ccb6a96df5c13775edcb436fe78792",
+          "topics/visible-flex-larger-amplitude/results",
+          "112e64d48aa367514db5e847d25f70cb45f264c4",
+          "topics/visible-flex-larger-amplitude/results"
+        ],
+        [
+          "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+          "topics/visible-flex-larger-amplitude/notes",
+          "e736980beedfa4317d94e8cc15e422d8662c4ac0",
+          "topics/visible-flex-larger-amplitude/notes"
+        ]
+      ],
+      "full_lexical_inverse_report_bytes": 58238,
+      "original_note_inverse_sha256": "dcd90afe3928c61b54137898837125ae2a84a0e1179fa3b4442f6c217d889dd3",
+      "verified_complete_identity_tables": [
+        [
+          "complete_preserved_sources",
+          11,
+          11
+        ],
+        [
+          "retained_complete_proofs_parameters_resources_manifests_and_consumer_plans",
+          20,
+          20
+        ]
+      ],
+      "verified_rows": 31,
+      "bytes_saved": 5751,
+      "documented_current_reference_kinds": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-28-legacy-exact-derived-reports-retention-68.md",
+        "topics/visible-flex-larger-amplitude/computations/legacy-exact-derived-reports-retention-68-complete-delivery.json"
+      ],
+      "role_boundary": "Field is the historical catalog of files examined in the concluded review. Actual original input-recovery numbers, arrays, executable declarations and failure/unknown sections remain literal; no scientific or consumer file is replaced."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part1-source-input-registry.json",
+        "name": "legacy-exact-generated-outputs-retention-60-part1-source-input-registry.json",
+        "bytes": 48727,
+        "git_blob_sha": "83f406bcc1a70486ce41edaf09881265e93393c9",
+        "sha256": "78424035bb315627343b1a31bbafc0004388fda044b4110ffed9b909251f8fca"
+      },
+      "new_note": {
+        "role": "concluded file-review registry with metadata-only original identity tables",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part1-source-input-registry.json",
+        "name": "legacy-exact-generated-outputs-retention-60-part1-source-input-registry.json",
+        "bytes": 37377,
+        "sha256": "6f03c901240e61798676f390fe2b4b9a0aa29155bbf9d7708fceeb436e4a26ac",
+        "git_blob_sha": "98f1b3f7b0487c3befd4cc47e0dbddc2ea69e265"
+      },
+      "unchanged_original_registry_fields": [
+        "schema",
+        "date",
+        "repository",
+        "topic",
+        "fixed_candidate_snapshot",
+        "scope",
+        "source_scope",
+        "middle_complete_input_recovery",
+        "R167_complete_original_response",
+        "R167_actual_external_closure",
+        "R167_original_source_catalog",
+        "reused_complete_registries",
+        "restoration_notes"
+      ],
+      "independent_immutable_tree_sources": [
+        [
+          "21f20cda2fc197ac87905980700a2d4a007fa3b2",
+          "topics/visible-flex-larger-amplitude/computations",
+          "80148ee9618538ebab4e11de80d6fc2512b0682c",
+          "topics/visible-flex-larger-amplitude/computations"
+        ],
+        [
+          "34317fb5bf7fe6938026eb1bcbf28388ce1e0a60",
+          "topics/visible-flex-larger-amplitude/computations",
+          "82d3b9f7d1d6f3dd22946848a739ff71d83ea2d5",
+          "topics/visible-flex-larger-amplitude/computations"
+        ],
+        [
+          "21f20cda2fc197ac87905980700a2d4a007fa3b2",
+          "topics/visible-flex-larger-amplitude/notes",
+          "03cb9fbebe4f1a55935faeea385120e1d33c2516",
+          "topics/visible-flex-larger-amplitude/notes"
+        ],
+        [
+          "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+          "topics/visible-flexible-closed-surface/scripts",
+          "2ef1db737fabce6fc928324864ff8537b8f7ed34",
+          "topics/visible-flexible-closed-surface/scripts"
+        ],
+        [
+          "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+          "topics/visible-flexible-closed-surface/notes",
+          "b15d0eaf9ab23bb70f4fb7a0a77dd3d9c1af45ad",
+          "topics/visible-flexible-closed-surface/notes"
+        ],
+        [
+          "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+          "topics/visible-flexible-closed-surface/repro/source-root/topics/large-amplitude-twist-flex/scripts",
+          "f6a0271de0965e6bda8bc844ac2b77f8589efd2b",
+          "topics/visible-flexible-closed-surface/repro/source-root/topics/large-amplitude-twist-flex/scripts"
+        ],
+        [
+          "21f20cda2fc197ac87905980700a2d4a007fa3b2",
+          "topics/visible-flexible-closed-surface/repro/source-root/topics/large-amplitude-twist-flex/scripts",
+          "f6a0271de0965e6bda8bc844ac2b77f8589efd2b",
+          "topics/visible-flexible-closed-surface/repro/source-root/topics/large-amplitude-twist-flex/scripts"
+        ],
+        [
+          "34317fb5bf7fe6938026eb1bcbf28388ce1e0a60",
+          "topics/visible-flex-larger-amplitude/notes",
+          "59ca81173d3979ea82425904f490ff3ab2b3d0f5",
+          "topics/visible-flex-larger-amplitude/notes"
+        ],
+        [
+          "21f20cda2fc197ac87905980700a2d4a007fa3b2",
+          "topics/visible-flex-larger-amplitude/results",
+          "5d87a601e8d85bb04921c3513f4cd57d38542728",
+          "topics/visible-flex-larger-amplitude/results"
+        ]
+      ],
+      "full_lexical_inverse_report_bytes": 48727,
+      "original_note_inverse_sha256": "78424035bb315627343b1a31bbafc0004388fda044b4110ffed9b909251f8fca",
+      "verified_complete_identity_tables": [
+        [
+          "complete_source_records",
+          46,
+          46
+        ],
+        [
+          "retained_evidence",
+          14,
+          14
+        ]
+      ],
+      "verified_rows": 60,
+      "bytes_saved": 11350,
+      "documented_current_reference_kinds": [
+        "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part1-complete-delivery.json"
+      ],
+      "role_boundary": "Field is the historical catalog of files examined in the concluded review. Actual original input-recovery numbers, arrays, executable declarations and failure/unknown sections remain literal; no scientific or consumer file is replaced."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/remaining-early-terminal-public-actions-retention-64-source-parameter-registry.json",
+        "name": "remaining-early-terminal-public-actions-retention-64-source-parameter-registry.json",
+        "bytes": 35664,
+        "git_blob_sha": "afd0e824c1aa686ea5865ddae24c78456d48fa92",
+        "sha256": "e17d6400af83dc85f2c0bc4de5e22f5acc4d2143388d23590bd3383abf07f6b5"
+      },
+      "new_note": {
+        "role": "concluded file-review registry with metadata-only original identity tables",
+        "path": "topics/visible-flex-larger-amplitude/computations/remaining-early-terminal-public-actions-retention-64-source-parameter-registry.json",
+        "name": "remaining-early-terminal-public-actions-retention-64-source-parameter-registry.json",
+        "bytes": 26360,
+        "sha256": "e130bcf07d1f68898a6f499ed130ff297800376421f2ea05ecdf834d278c3682",
+        "git_blob_sha": "dff734c6b19930037390b014aff25a8b5e6568dd"
+      },
+      "unchanged_original_registry_fields": [
+        "schema",
+        "repository",
+        "topic_prefix",
+        "fixed_restore_commit",
+        "run_ids",
+        "shared_complete_source_and_restoration_contract",
+        "original_request03_whole_recovered",
+        "original_request03_recovery_fact",
+        "actual_entry_versions",
+        "actual_queue_versions",
+        "historical_public_input_versions"
+      ],
+      "independent_immutable_tree_sources": [
+        [
+          "43a5d2a100a8a74a57d9527a6bab51afb1f16faf",
+          "topics/visible-flex-larger-amplitude/notes",
+          "224c1ba0eda92e9ada219e340efbbd9fe5cf29d7",
+          "topics/visible-flex-larger-amplitude/notes"
+        ],
+        [
+          "43a5d2a100a8a74a57d9527a6bab51afb1f16faf",
+          "topics/visible-flex-larger-amplitude/computations",
+          "5eca5d38aa0ce8473710bedc20b79ad72c0ae917",
+          "topics/visible-flex-larger-amplitude/computations"
+        ],
+        [
+          "43a5d2a100a8a74a57d9527a6bab51afb1f16faf",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261126",
+          "18c0f081022d1e5f79b6b38128aaa2c2cc671f2e",
+          "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+        ],
+        [
+          "43a5d2a100a8a74a57d9527a6bab51afb1f16faf",
+          ".github/workflows",
+          "9abc7659fcea01ef054cbc19078267c035aa2b2f",
+          ".github/workflows"
+        ]
+      ],
+      "full_lexical_inverse_report_bytes": 35664,
+      "original_note_inverse_sha256": "e17d6400af83dc85f2c0bc4de5e22f5acc4d2143388d23590bd3383abf07f6b5",
+      "verified_complete_identity_tables": [
+        [
+          "retained_whole_files",
+          45,
+          45
+        ]
+      ],
+      "verified_rows": 45,
+      "bytes_saved": 9304,
+      "documented_current_reference_kinds": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-28-remaining-early-terminal-public-actions-retention-64.md",
+        "topics/visible-flex-larger-amplitude/computations/remaining-early-terminal-public-actions-retention-64-complete-delivery.json"
+      ],
+      "role_boundary": "Field is the historical catalog of files examined in the concluded review. Actual original input-recovery numbers, arrays, executable declarations and failure/unknown sections remain literal; no scientific or consumer file is replaced."
+    }
+  ],
+  "net_topic_if_all": 34391,
+  "scope": "Four historical administrative reviews. Only source/evidence file listing fields named per row are rewritten using the original listed Git tree entry, explicit original byte count, original SHA256 and every other literal field. Retrieval uses Git trees only. No scientific source, parameter, input array, binary, actual result, unknown or prepared state is fetched or replaced. These four registry paths are referenced by their own publication tables and historical explanatory notes. No scientific current request or run uses the registry as an executable/parameter or numerical parent. Logical delivery still names the exact old complete registry recoverable at the same path, by the reader or the immutable source commit. The separately required complete RET75/63 parent registry, as well as RET46/48/49 and all scientific log notes, are excluded."
+}

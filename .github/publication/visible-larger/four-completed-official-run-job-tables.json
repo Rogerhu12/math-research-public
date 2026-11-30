@@ -1,0 +1,532 @@
+{
+  "schema": "four-completed-ret100-original-official-jobs-tables-v1",
+  "basis": "bfb86e96f816f2a885a5365c3ac886edb70f06a8",
+  "reader": {
+    "role": "restore complete historical official-run publication audits",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_run_job_catalogs.mjs",
+    "name": "restore_closed_run_job_catalogs.mjs",
+    "bytes": 2533,
+    "sha256": "0cc10ee237c203eebc4b7af371912760ec46de905f11a8bace3e4812b6e839be",
+    "git_blob_sha": "4efb822abb2709e8e8bcc68109fd4805abbec8e8"
+  },
+  "old_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_action_source_bindings.mjs",
+    "name": "restore_completed_action_source_bindings.mjs",
+    "bytes": 2177,
+    "git_blob_sha": "4246db6fee5245ff9caa57a874599efb9545259c",
+    "sha256": "f1efb6a746ff640f3712da07da30b20b2fb47552ba9e7e14deff7d71235b4657"
+  },
+  "new_reader": {
+    "role": "retain ordinary full source-binding recovery on either document representation",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_action_source_bindings.mjs",
+    "name": "restore_completed_action_source_bindings.mjs",
+    "bytes": 2263,
+    "sha256": "5b219d303b654b4936e0b520825c039af1b12fa8bac60920d4584d43b6e8758f",
+    "git_blob_sha": "f3079a28f3092e1ff75e66444865541ba6616529"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-original-action-source-bindings.json",
+        "name": "ret100o-original-action-source-bindings.json",
+        "bytes": 20022,
+        "git_blob_sha": "cda175a5f8a6dbd15beb7a3eaf5a66188d12ca2c",
+        "sha256": "aa9068067e6f7e99db9e7ce33493b7ca0ede40dd6f000aa894c04864ec09dd24"
+      },
+      "new_note": {
+        "role": "same historical official job audit with complete columns and shared step rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-original-action-source-bindings.json",
+        "name": "ret100o-original-action-source-bindings.json",
+        "bytes": 16496,
+        "sha256": "1c51a6c4b9af882f45c301f07864009a0dc80b7819c8bed3d39b2c8b0d15c668",
+        "git_blob_sha": "d472e4d3e7d84d1649f48c65d6f0a82b6deb06fd"
+      },
+      "run_count": 19,
+      "job_count": 38,
+      "actual_run_and_host_end_state": [
+        [
+          43745317876,
+          "completed",
+          "failure"
+        ],
+        [
+          43784544723,
+          "completed",
+          "success"
+        ],
+        [
+          43790929300,
+          "completed",
+          "failure"
+        ],
+        [
+          43815427382,
+          "completed",
+          "failure"
+        ],
+        [
+          43819978588,
+          "completed",
+          "failure"
+        ],
+        [
+          43830433500,
+          "completed",
+          "failure"
+        ],
+        [
+          43888839185,
+          "completed",
+          "failure"
+        ],
+        [
+          43883302810,
+          "completed",
+          "failure"
+        ],
+        [
+          43885002914,
+          "completed",
+          "failure"
+        ],
+        [
+          43891863925,
+          "completed",
+          "failure"
+        ],
+        [
+          43901322004,
+          "completed",
+          "failure"
+        ],
+        [
+          43903254017,
+          "completed",
+          "failure"
+        ],
+        [
+          43908088860,
+          "completed",
+          "failure"
+        ],
+        [
+          43894406245,
+          "completed",
+          "failure"
+        ],
+        [
+          43897098674,
+          "completed",
+          "failure"
+        ],
+        [
+          43899155015,
+          "completed",
+          "failure"
+        ],
+        [
+          43923406697,
+          "completed",
+          "failure"
+        ],
+        [
+          43922725201,
+          "completed",
+          "failure"
+        ],
+        [
+          43925089252,
+          "completed",
+          "failure"
+        ]
+      ],
+      "whole_actual_original_sha256": "aa9068067e6f7e99db9e7ce33493b7ca0ede40dd6f000aa894c04864ec09dd24",
+      "whole_actual_original_bytes": 20022,
+      "bytes_saved": 3526
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-original-action-source-bindings.json",
+        "name": "ret100p-original-action-source-bindings.json",
+        "bytes": 33823,
+        "git_blob_sha": "bca0e3d52966b0b936c6c4ed4c20170da5c26a53",
+        "sha256": "0a445d6ed79141b49c32205af08046fe286620a7cbcf3a227c7081b39d7c671b"
+      },
+      "new_note": {
+        "role": "same historical official job audit with complete columns and shared step rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-original-action-source-bindings.json",
+        "name": "ret100p-original-action-source-bindings.json",
+        "bytes": 26506,
+        "sha256": "abfc91e9420c503a73890544df00ea913b2d82291133fcab922e495793d6d100",
+        "git_blob_sha": "f03045bc15d7f600021163f2804760920a015af6"
+      },
+      "run_count": 27,
+      "job_count": 45,
+      "actual_run_and_host_end_state": [
+        [
+          43684544925,
+          "completed",
+          "success"
+        ],
+        [
+          43685348016,
+          "completed",
+          "success"
+        ],
+        [
+          43685696741,
+          "completed",
+          "success"
+        ],
+        [
+          43687426018,
+          "completed",
+          "success"
+        ],
+        [
+          43690052251,
+          "completed",
+          "success"
+        ],
+        [
+          43693006085,
+          "completed",
+          "success"
+        ],
+        [
+          43693462669,
+          "completed",
+          "success"
+        ],
+        [
+          43694950669,
+          "completed",
+          "failure"
+        ],
+        [
+          43702578242,
+          "completed",
+          "failure"
+        ],
+        [
+          43712613111,
+          "completed",
+          "success"
+        ],
+        [
+          43732286420,
+          "completed",
+          "failure"
+        ],
+        [
+          43729456722,
+          "completed",
+          "success"
+        ],
+        [
+          43743904448,
+          "completed",
+          "success"
+        ],
+        [
+          43741519736,
+          "completed",
+          "failure"
+        ],
+        [
+          43739787509,
+          "completed",
+          "success"
+        ],
+        [
+          43745317876,
+          "completed",
+          "failure"
+        ],
+        [
+          43745211514,
+          "completed",
+          "success"
+        ],
+        [
+          43748206814,
+          "completed",
+          "success"
+        ],
+        [
+          43747934170,
+          "completed",
+          "failure"
+        ],
+        [
+          43761083360,
+          "completed",
+          "failure"
+        ],
+        [
+          43784544723,
+          "completed",
+          "success"
+        ],
+        [
+          43790929300,
+          "completed",
+          "failure"
+        ],
+        [
+          43812359001,
+          "completed",
+          "failure"
+        ],
+        [
+          43830433500,
+          "completed",
+          "failure"
+        ],
+        [
+          43839064900,
+          "completed",
+          "failure"
+        ],
+        [
+          43872121853,
+          "completed",
+          "failure"
+        ],
+        [
+          43897098674,
+          "completed",
+          "failure"
+        ]
+      ],
+      "whole_actual_original_sha256": "0a445d6ed79141b49c32205af08046fe286620a7cbcf3a227c7081b39d7c671b",
+      "whole_actual_original_bytes": 33823,
+      "bytes_saved": 7317
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-official-closed-source-bindings.json",
+        "name": "ret100q-official-closed-source-bindings.json",
+        "bytes": 21539,
+        "git_blob_sha": "95fdc63770e4e616a0c07a872e111d6b1a5272dd",
+        "sha256": "2d658cd291042da64b0189f1fcf0d7c84320d2ad6a880b2373d78928bb611d38"
+      },
+      "new_note": {
+        "role": "same historical official job audit with complete columns and shared step rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-official-closed-source-bindings.json",
+        "name": "ret100q-official-closed-source-bindings.json",
+        "bytes": 17487,
+        "sha256": "d466b241556848d5924d4e037f2c43e28a2c0208edd07fc8e27ef78d22dd20d5",
+        "git_blob_sha": "3cc779a0401731f6eccad17be9cf05dfda5cffaf"
+      },
+      "run_count": 20,
+      "job_count": 38,
+      "actual_run_and_host_end_state": [
+        [
+          43603477207,
+          "completed",
+          "success"
+        ],
+        [
+          43608931469,
+          "completed",
+          "success"
+        ],
+        [
+          43610469627,
+          "completed",
+          "success"
+        ],
+        [
+          43612331803,
+          "completed",
+          "success"
+        ],
+        [
+          43614990381,
+          "completed",
+          "success"
+        ],
+        [
+          43616658549,
+          "completed",
+          "success"
+        ],
+        [
+          43618014985,
+          "completed",
+          "success"
+        ],
+        [
+          43682474213,
+          "completed",
+          "success"
+        ],
+        [
+          43685039861,
+          "completed",
+          "success"
+        ],
+        [
+          43729456722,
+          "completed",
+          "success"
+        ],
+        [
+          43736658472,
+          "completed",
+          "failure"
+        ],
+        [
+          43761083360,
+          "completed",
+          "failure"
+        ],
+        [
+          43773780174,
+          "completed",
+          "failure"
+        ],
+        [
+          43790929300,
+          "completed",
+          "failure"
+        ],
+        [
+          43810051801,
+          "completed",
+          "failure"
+        ],
+        [
+          43884807627,
+          "completed",
+          "failure"
+        ],
+        [
+          43900562629,
+          "completed",
+          "failure"
+        ],
+        [
+          43917735686,
+          "completed",
+          "failure"
+        ],
+        [
+          43922725201,
+          "completed",
+          "failure"
+        ],
+        [
+          43925089252,
+          "completed",
+          "failure"
+        ]
+      ],
+      "whole_actual_original_sha256": "2d658cd291042da64b0189f1fcf0d7c84320d2ad6a880b2373d78928bb611d38",
+      "whole_actual_original_bytes": 21539,
+      "bytes_saved": 4052
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-complete-original-workflow-bindings.json",
+        "name": "ret100s-complete-original-workflow-bindings.json",
+        "bytes": 43369,
+        "git_blob_sha": "55e3f7dab5a9816fe626f87e1cc0b463e065b804",
+        "sha256": "04514ff091b95dda899e1fb8322b6dfd68030b76330d16127b6cf001fa376db5"
+      },
+      "new_note": {
+        "role": "same historical official job audit with complete columns and shared step rows",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-complete-original-workflow-bindings.json",
+        "name": "ret100s-complete-original-workflow-bindings.json",
+        "bytes": 14922,
+        "sha256": "3c4dd6dd5928440b0170eafd5deb838615351d2e298fc8bd6480c4ad086db513",
+        "git_blob_sha": "0721eb89debbe5919147b31c610a34327dabce39"
+      },
+      "run_count": 15,
+      "job_count": 15,
+      "actual_run_and_host_end_state": [
+        [
+          45972294636,
+          "completed",
+          "cancelled"
+        ],
+        [
+          46000835895,
+          "completed",
+          "failure"
+        ],
+        [
+          46011377225,
+          "completed",
+          "cancelled"
+        ],
+        [
+          46028002241,
+          "completed",
+          "cancelled"
+        ],
+        [
+          46028184571,
+          "completed",
+          "cancelled"
+        ],
+        [
+          46031953783,
+          "completed",
+          "cancelled"
+        ],
+        [
+          45943410994,
+          "completed",
+          "cancelled"
+        ],
+        [
+          45762076394,
+          "completed",
+          "success"
+        ],
+        [
+          45800076687,
+          "completed",
+          "cancelled"
+        ],
+        [
+          45820592817,
+          "completed",
+          "success"
+        ],
+        [
+          45857104277,
+          "completed",
+          "cancelled"
+        ],
+        [
+          45870334713,
+          "completed",
+          "cancelled"
+        ],
+        [
+          45904402595,
+          "completed",
+          "success"
+        ],
+        [
+          45909290354,
+          "completed",
+          "cancelled"
+        ],
+        [
+          45929088658,
+          "completed",
+          "cancelled"
+        ]
+      ],
+      "whole_actual_original_sha256": "04514ff091b95dda899e1fb8322b6dfd68030b76330d16127b6cf001fa376db5",
+      "whole_actual_original_bytes": 43369,
+      "bytes_saved": 28447
+    }
+  ],
+  "net_topic_if_all": 40723,
+  "scope": "Administrative original-official-run side tables only. Original run/job IDs, head, UTC times, workflow and request URI, all complete step rows and statuses, every actual input binding, terminal labels and missing scientific return semantics recover byte-for-byte. Retained or reconstructed source parents, edits and scientific files are separate and unchanged. O/P/Q existing file-binding restorer now expands the whole current job table first, then applies its unchanged earlier original-source recovery. S's original source entry reads complete_source_patch_documents, individual original source parents and their source edits. These four old official audits are retained terminal records, not one of those source parent objects; canceled worker science is not claimed successful."
+}
