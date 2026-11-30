@@ -188,7 +188,7 @@ B/C旧比较见[原note](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-mat
 
 [整转平移新固定初g](results/R938-a-translating-complete-turn-with-two-rigid-caps-and-exact-longitudinal-length.md)母D<.600/reach≥.066/δmat>.205/δE>.043，完整两侧剩f dh剪切；真123后10源释放像径硬点，保材料下点、τ.0600，同强弯剪切续103；平移全XYZ，硬像点/重标已排。[各横环闭测地径界](results/R938-a-common-diameter-bound-for-all-transverse-sections-of-the-translating-turn.md)<.185仅精确同g范围，不以C⁰近Gram给连接界。
 
-新静环同g2192937a…真25+22至47，独η.98093/κτ155.49及两时弦冲突，详实返。独立中轴θ1.54盘D<5.70/材料>1.71、硬领距>1.14，整桥另选新g实算。厚圆壳Möbius大滑标已证共同η>.998，不付小修坏种；800b旧0不重扫。
+新静环同g2192937a…真25+22至47，独η.98093/κτ155.49及两时弦冲突，详实返。独立中轴种真24+20至44，另g2b9680a，独η.77212/κτ6.2572，原种宏界不传末态。厚圆壳Möbius大滑标已证共同η>.998，不付小修坏种；800b旧0不重扫。
 
 ## 6. 其他保留的正向子问题与排除范围
 

@@ -30,7 +30,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 共享弦/径向中心界及凸方向沿索引；原偏心.45/.85侵硬片及厚壳大滑标η>.998已证，不重扫坏种。
 
-[独立中轴直立盘及整桥](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)θ1.54/cz1.39给全闭C²嵌入，连续D<5.70、两O3材料>1.71、δE>0、两整硬领间距>1.14。球上转圆后独立降高的真桥G=r²/F=0，E仍cos²变角；桥自身reach尚未证。新源从无高频母图共同选新g后24+20有限试，同XYZ/两时弦/完整球；不继承真25的g/接受步。
+[中轴直立种](results/R935-an-upright-inner-disk-with-separated-rigid-collars-and-a-large-registered-half-turn.md)的连续宏界仅属原种。[实际24共设计+20同g至44](results/R935-the-upright-annulus-on-its-frozen-metric-and-a-long-shared-chord-violation.md)，新g SHA2b9680a6891c6480fb38e79d2fed9c4d8d9ad25222c6f0d32acec857947d41cf，run46529156942/官档15430703758，551/202897388051ns。独η.77212055/κτ6.25722/球−.26545652；有限材料比.331742，但真硬下/保守全D仅.06443。实弦.51240→1.62626、必要短腿1.03067；0全门。下一真正低κ整径种改几何/新g，保全横曲率/近回折伙伴，不继承种的达标宏界。
 
 ## R940B：同g*的真闭球H步与完整材料配准
 
