@@ -4,7 +4,7 @@
 
 标准：连通闭C²、C²连续、全时嵌入；固定有内H且diamH/D≥.2；全像held/D≥.05、含反射δE>0；全时reach/D≥.03；一个完整g全归一Gram含剪切全域全相≤1e−6；固定问题真实精化到容差；多真STL各<5MB。强目标held/D≥.2、δE/D≥.05。D是完整紧初相直径。**强几何多次成立，完整同g容差仍未达。**
 
-旧身份、失败及保护文件见[前H](notes/2026-11-30-3f95-handoff-before-initial-metric-r382.md)与其前链。私QUEUE准确HEAD192dc7616f42565882bb05809f73d5477396b8ab已根读，blob95e01020仍本会话/2026-11-29进行中。
+旧身份、失败及保护文件见[前H](notes/2026-11-30-3f95-handoff-before-initial-metric-r382.md)与其前链。私QUEUE准确HEADb216188672ddeba48775b8a77ddbc54d9e54b6e1已根读，blob95e01020仍本会话/2026-11-29进行中。
 
 ## 1. 实际任务和运行作业
 
@@ -57,7 +57,7 @@ short管环面/时空权与独立数学；strong管短臂/时空Green/圆接收�
 
 根07:37–07:41实际pwd仍无执行器。/tmp/visible-3f95-clones未推b5ae9680小文本已API补远端；恢复保稿/比远端/rebase，不盲推旧H。可用即git push，非快进literal pull --rebase再推至成功。断线根§8小文本API，409 fresh main重施，不称git rebase。
 
-最新根读双literal pull：**07:34:24 UTC public bac0503c7614c422766394645875f1b46715c2e4，07:35:11 private192dc7616f42565882bb05809f73d5477396b8ab**；三README无变、准确私QUEUE已读。下次最迟**08:34 UTC**。全部真实HEAD及其它已终作业入[实际pull账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)，旧拉取不倒退期限。
+最新根读双literal pull：**08:06:58 UTC public6825852c6cbb1d94e075c935129ae185b9452f4d，08:08:18 privateb216188672ddeba48775b8a77ddbc54d9e54b6e1**；三README无变、准确私QUEUE已读。下次最迟**09:06 UTC**。全部真实HEAD及其它已终作业入[实际pull账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)，旧拉取不倒退期限。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异立即遵。令牌只瞬时命令，不落盘/输出/提交。H<10KB、md<100KB、topic<200MB、不写根LOG。§15再生证书/数组/网格/Actions输出不存Git或Release，只源/参数/run/SHA；新代理遵§16。
 
