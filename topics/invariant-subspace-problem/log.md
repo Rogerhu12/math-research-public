@@ -394,3 +394,8 @@
 - 4106纯稿608e337bc1934d9f2d3f8f372cc796c07fa9fd5d，14417B/453行，SHA256 b44231975b3024616de4d74cf0b160758ae85e05c3981d6aa7dc240bf1ab7749。root提出并手推W=x²z/Ex/Fx，geometry独立核；根再全文读453行，核三坐标误差/DE/DF/双向qx-qW/支持/八权界与32列，数学0。
 - 八权界另对旧三mean完整系数(23)(24)核到M1/M2 κ正乘后≤8；完整P/N给其余20/19/18。初始free4在整个n基成立，H∞不倒；实际局部化、八值及真实K/同m仍保，不由逐纤维4误推全n统一S4，未准备或执行新K0数学FIRST。
 - 18:40本地标unavailable，18:48虽通知available但实际exec创建进程失败，未执行后续本地命令；私库最后真实pull仍18:22:53.853627/read b79c030ad8974a996519c2e3f943a0eed4534ee2、QUEUE正确，未把通知或GET称pull。原生公开逐次pull/规则差异核验继续；unit311新双曲率全20源仅静态准备，旧失败尾冻结。
+
+2026-12-01 03:00 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4107纯稿e837df81f7bbcb270676d98ffec7f283eec01f28，18846B/642行，SHA256 dc33daaebb939dbec87afd2de330eeea0ae5a1016e5426a9d1af5c20fe101ade。根全文审原B/rest行、实际kernel变分及两头理想、Σ条件p/l的JC普通逆，继而手推22–33各全误差与终端1080288；无数学执行。
+- 特别核F1S的A1全部误差、Ec并未反l−p或2n+3，Cg保RC/Rη/εp/κ，F4未取商式为(1−2y)κ。两仿射头只共同生成1；所有原P/N/活动与confluent mean/固定K/真实位置尺度及nil厚度保，不称整Φ0空。
+- 4106已实际push d31d8f6fc58481c00bfa763420e5268f3cc9efba；18:57:13.330445公开实际pull/read d5be8d7e70631a35c36aa2ebc88fda680adbaa55，两README未变。新311 source9a13bab/inputbd2a9cde仍仅静态审，未登记或执行；旧数学失败尾冻结。
