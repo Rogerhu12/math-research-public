@@ -61,6 +61,7 @@ def directions(fixed, curvature, models, jets, observations, raw, jac, x):
         parent = SimpleNamespace(physical=lambda m, _: m["original_jets"])
         candidates, _ = curvature.directions(parent, local, np.zeros(len(active)),
                                               observations, raw, J, True)
+        candidates.append(("spectral", fixed.exchange(raw, J, peak)))
         candidates.append(("rms22", fixed.propose(raw, J, peak, 22)))
         for name, small in candidates:
             if small is None:
