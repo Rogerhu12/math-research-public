@@ -41,3 +41,9 @@ R1180全角两函数真返回、两整非刚帽及两完整侧三行精确；整
 仅五份已结束RET100O/P/Q行政旁表的1338条原路径/size/Git与三固定原目录树全部逐项吻合，各整原JSON双哈希可逆，净136799B。原三个恢复器只读真正parents/edits/manifest，不读这些旁表；其所列科学、保护源、真实父、准备输入及唯一未知状态原位不动。同步148三个实际stage00与真实source/PID，未减后缀预算。
 
 本条公共Actions真实CLI pull于2026-11-30T13:37:58.515619+00:00至a19c75e97e98d2e217f1ca0f298bb102f73bea2e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 seventeen-ended-git-publication-records — Astra-larger-e4e2a2bf-20261126
+
+RET100S十七已完成Git出版旁本：35原commit实际存在，68个<100KB原companion全文两SHA、272原顺序id/script投影全部一致，17整原JSON可逐字逆恢复，净43756B。原55244B签名总表、2663B恢复器、真正parents/scripts/edits以及portable/prepared旁本全不变；宿主结束不补造科学返回。
+
+本条公共Actions真实CLI pull于2026-11-30T13:49:04.863596+00:00至8855a6cbdf93b4a8ad799320009d0b83c9263af7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
