@@ -199,3 +199,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。 [完整证明](../results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)。
 
 已证明：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。 [完整证明](../results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)。
+
+已证明：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。 [完整证明](../results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)。

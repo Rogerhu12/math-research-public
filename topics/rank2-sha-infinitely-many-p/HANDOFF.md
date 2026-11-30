@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:15:02 UTC，main d391bbef0482ddecfedf99b1f19cb246c402e119。
-私库：2026-11-30 23:15:02 UTC，main 702fbb8eb6d746cb50f4977e06a5305e4af0e213。
+公开：2026-11-30 23:15:04 UTC，main 08a7f915fc68b3dbb24f682621ee9be7b92c02bb。
+私库：2026-11-30 23:15:04 UTC，main 702fbb8eb6d746cb50f4977e06a5305e4af0e213。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -61,3 +61,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [r1082-actual-two-lift-difference](results/R1082-the-difference-of-the-two-integral-lifts-in-the-three-edge-jacobian.md)：真p² Baer差通过(E₂a−d₊b)/p同构实际ker N0²，底顶比−2；所有good Hecke首变形与β_h−β_X=−2∂N逐式成立，原Miller连接非零保持具名源。
 
 [old-common-cassels-tate](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。
+
+[cyclic-signed-smith](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。
