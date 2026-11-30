@@ -30,6 +30,8 @@ H16本次提交：仅接真42/15387458588，以容量根实际移两帽，先对
 
 **R940C：固定宽帽/收腰g，当前首选为独立倾圈链。** [最新5空间0图](notes/R940C-the-controlled-meridian-and-three-further-noncircular-spatial-steps.md) run46443983025/job141936285289在原1步非圆体上加完整母线控制/末端水平.45及3全域场（.105/.022/.049），新增4步/79129453412ns；官档15391666075/62654B/SHA7bbc7f6a…。末83×199独立η.15651422（峰tube .5548780488/4.278880768），全部旧/工作网η≤.15651802；89角实体D9.967035793/held3.319686611=.33306659D/κτ.96545963/双序全yaw有限球4.44e−16/partner+.57039137。有限几何均过，连续reach及同g精度未成。上肩真曲率峰(.525,0)κ.96865272。[平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)已补：引原R352/R356，非零Gauss–Codazzi缺陷、S²平坦秩3连接/曲率1球面q给全局真重建；固定g上的凸b>r/双主曲率门结合星心定理才授reach。近解沿真相容整圈重建的角导误有积分界；C5原实体框不自动为原g相容圈，实际b²与实体支持分记。
 
+[由球向唯一决定半径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)：对真正球向P和k=P*γ，精确同g必须R²=λ_min(g,k)，并满足dλ⊗dλ=4λ(g−λk)。近g给(1−η)λ≤R²≤(1+η)λ及沿真实材料路径的端径差积分界，不微分C⁰误差。新实际径/球向联合拟合保两梯度支、重根零梯度及真C²空间六jet；本式不排可变P的一般族。
+
 C5后继同时释放真平方距和球向场，同一位置微分六jet，固定g标量支持与实体支持分记；97×227新网。[平方距首实返](notes/R940C-first-squared-distance-direction-name-failure-and-recovery.md) run46448811632/job141953360480因Jacobian局部名误停，0新增/5019714625ns；官档15392356931/42229B/SHAb394869e…。真有限星心(1.0133015063,.0000613233,−3.1913856106)，采样支持1.29669561。修复直接接旧全网/几何/中心/标量表，只重建未保存的4方向数组；新费用另记。
 
 原独立1步run46441058353的η.08679更小但κτ3.64596/球+.06127失败；首binary端点故障另记419527652ns。完整[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)都须其全域条件。原8空间3图供体链与本5步链不混：run46437125506的η.406397/κτ1.035187、两真峰已刊，双峰后继run46441688379仍待返。[精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)reach≥1.08/D<10.8且宏动0，不代此5步形。
