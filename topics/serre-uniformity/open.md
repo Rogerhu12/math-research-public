@@ -48,6 +48,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1545](results/R1545-original-Lame-critical-divisor-and-complete-marked-Cauchy-transport.md)T⁻¹S的真实Jacobi谱恰原Df₁的H根，H=(2B−1)P−3BXP′、H′=−P/12；同U,V的两读数在全部H根共用36h/P(h)²权。完整Cauchy矩阵保原P根及额外0，反射0列给三重carry；全P3迁移为实际线性Frob核且保1/3分歧计数。原Sturm两强迫与Rc双侧Bézout全锁，不假H根在Fp²，不以变换本身排零。
+
 [R1544](results/R1544-original-full-Miller-Legendre-cycle-and-two-specified-square-traces.md)原Miller矩阵补真零log行，三残类给G的完整(u_x,v_x,f_x)及det(1−xTS²)=S(x)/S(0)。原Bézout锁真实循环列/行，并将全log矩送入同一TS²；三二挠整边界给两全参数分部式。e0迫U,V∈W₀且degU=N−1，消最高修正是旧接触；d≥2另迫同一V的μ(V²)=μ(yᵃV²)=0，两者全SS迹/尺度已付，尚未排共零。
 
 [R1541](results/R1541-original-Legendre-projections-full-supersingular-trace-and-resonant-degree-derivative.md)R1334全原尺度给U=Π_N(yⁿL)、V=Π_N(yᵃU)，e0时K₄恰为unit·μ(V²)。真实节点插值消尽P′权，完整内部迹另保准确c²/n；中央双计、两P3反射商及附加B0全保。μ_j低段为L²系数的阶乘倍，高段由同次数形变的有限闭路径导数确定；j=4k的唯一p极给真末外unit，非首共振的假零边界。仍未排原共零。

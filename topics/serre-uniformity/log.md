@@ -130,3 +130,11 @@
 - 旧e0接触已迫U,V∈W0，真实相邻Legendre矩给degU=N−1；d≥2再由u1,v1双列得μ(V²)=μ(yᵃV²)=0。两指定SS迹保中央重纤维、全部Jacobi权、原非零Λ与额外标记，未用有限域正性。
 - R1542已推c18f629f80f9a774beb100d6b1151314f4957b86；H前态完整归档。R1545/46及同Z继续，全文纸证，全部O0–O6 OPEN。
 - 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:00:41 UTC读632c2f239a6dfbe21f4a50089d496c7483319f0d，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1545 真Df₁临界与全标记Cauchy运输
+
+- R1275同一f₁/Lamé及R1486物理Hasse给H′=−P/12，H是T⁻¹S的真Jacobi特征多项式，全部临界根简单避BXP。Rodrigues/Gauss全常数给两原平方共用36h权，Sturm的物理强迫来自同一完整G。
+- 回读R1495.9原Rc并清母得双侧Bézout；完整Cauchy方阵含真实0列，交叉/对角、Y的rank-one项及反射的三重补项逐项核定。
+- R1517全P3用线性Frob置换运输到H根，显示核保节点实际域与1/3三次分歧权；其双线性型不称正定或Néron极化。W′谱为rank1只记真实导数值，不对零阶P3擅微分。
+- R1544已推298f7dbab8abca6317c282dd7cc24420ce4fec02；原H归档。15:02再次试终端返回No usable execution environment，继续根8小文本；全部数学纸证，O0–O6 OPEN。
+- 规则：最后真实pull 33823054b1db3bbba946bf7a309d00b1562f2453 /14:45:19 UTC；2026-11-30 15:05:24 UTC读bb392a56a69c3459f3e4e2c895192c760569db98，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

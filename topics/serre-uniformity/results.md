@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Lamé临界除子、完整含零标记变换与指定两平方（已证明）**：[R1545](results/R1545-original-Lame-critical-divisor-and-complete-marked-Cauchy-transport.md)T⁻¹S的真实Jacobi谱恰原Df₁的H根，H=(2B−1)P−3BXP′、H′=−P/12；同U,V的两读数在全部H根共用36h/P(h)²权。完整Cauchy矩阵保原P根及额外0，反射0列给三重carry；全P3迁移为实际线性Frob核且保1/3分歧计数。原Sturm两强迫与Rc双侧Bézout全锁，不假H根在Fp²，不以变换本身排零。
+
 - **原完整Miller循环、两Padé行及指定双平方迹（已证明）**：[R1544](results/R1544-original-full-Miller-Legendre-cycle-and-two-specified-square-traces.md)原Miller矩阵补真零log行，三残类给G的完整(u_x,v_x,f_x)及det(1−xTS²)=S(x)/S(0)。原Bézout锁真实循环列/行，并将全log矩送入同一TS²；三二挠整边界给两全参数分部式。e0迫U,V∈W₀且degU=N−1，消最高修正是旧接触；d≥2另迫同一V的μ(V²)=μ(yᵃV²)=0，两者全SS迹/尺度已付，尚未排共零。
 
 - **原纯整格的首p类及实际高权Hecke运输（已证明）**：[R1542](results/R1542-original-pure-lattice-ordinary-first-p-class-and-Hecke-transport.md)原pure格P/p²P经同一ordinary trace单射；完整首中心V=bk[B]≤n⊕ker c，正kA不删。真根点比、Weil/六层返回给首p Hecke源−2Sℓ，字面H乘子吸尽该源，成weight 2p+2 ordinary截面；Teich因子锁原Jacobian递推。whole-MW允许首p改动精确为原饱和M的V_M，非全部环境V。SS/CM/尖点极部、fixed-P及I/pI末行仍OPEN。
