@@ -605,3 +605,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：Miller 四点式的两个实际 conductor-four 标记**：32|a 下平移±1/4的 primitive form 判别式16D，完整 M-pair multiplier order 精确为 Z+4O_K；H₄(K)=H(K)Q(i)。D=−7 的两真实 j 值在 Q(√7)，±移具有相反χ−4 genus标签；−7d 保全类群，后续Hecke导子依实际项增长。此标签尚不决定完整余值非零。 [完整证明](results/R1082-actual-conductor-four-cm-markings.md)。
+
+
+**R1084：原完整 indexed 源在任意预定 Cartier 深度确实非零**：给定m≥1可取同原合法q，q+ℓ被p^m整除且真实Tate卷积仅一非零项；全Weil分支和所有实际affine frame的Fourier反演给 C^mΩ 的permutation核恰常数。因此原非恒定I的实际H-quotient微分非零；q可随m变，未证明指定m块或全corrected Picard值非零。 [完整证明](results/R1084-whole-indexed-source-at-prescribed-cartier-depth.md)。

@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 374ce456c528a1f8b6252057399dd911d3a8aec8；私库 91fdb951d0983af9018eda1440454591ea3dede9；2026-11-30 10:07:38 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 10:07:37 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 1f9a3d0188743075daac3d1837ea3ddc2463ffba；私库 8b2cc22b7e3c1bfc0dda72ccd4e316110760d004；2026-11-30 10:08:28 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 10:08:27 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原首 Kummer、Miller 与完整角
 
@@ -45,3 +45,6 @@ central新1881全frame任意固定Cartier次非零、2481 degree-two genus补标
 
 
 [真conductor-four标记](results/R1082-actual-conductor-four-cm-markings.md)：j±移的primitive form判别式16D，source和全M-pair阶皆Z+4O_K，target仍maximal。H₄(K)=H(K)I；D=−7的两真实j在Q√7，±移具相反χ−4 genus标签；后续H增长逐项保留。
+
+
+[全indexed任定Cartier深度](results/R1084-whole-indexed-source-at-prescribed-cartier-depth.md)：先取ℓ≡(1+p)²,aℓ≡2，再同原q≡−(1+p)²到p^m；Tate q+ℓ系数仅−24q(aℓ/ℓ)Î(ℓ)。全frame Fourier核恰常数，故原C^mΩ_I非零；q可随m，尚非m投影/全Pic。
