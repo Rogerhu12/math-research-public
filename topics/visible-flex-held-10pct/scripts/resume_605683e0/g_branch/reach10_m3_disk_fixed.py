@@ -17,7 +17,7 @@ from chord_fixed_support_actual_model import chart_record,restore_chart,embed,li
 import audit_full_relative_metric as metric
 
 
-def restored_portable(work,chart):
+def restored_portable(work,chart,previous_center=None):
     original=SCRIPTS/'resume_m3/portable_prefix_continue.py'
     source=original.read_text()
     source=dn.once(source,'o = BVP(cfg, port, a.amplitude, a.modes, a.angular, False, a.warp_reference)',
@@ -26,6 +26,9 @@ def restored_portable(work,chart):
         '    restore_chart(o,'+repr(chart)+')\n    assert o.fixed and o.cfg==cfg')
     source=dn.once(source,'fixed_metric_refinement=False','fixed_metric_refinement=True')
     source=dn.once(source,"frozen_profile={**cfg,'delta':cfg['delta']+float(sol.p[0])}","frozen_profile=dict(cfg)")
+    if previous_center is not None:
+        source=dn.once(source,'            H = o.bridge.sigma*o.q*y[o.iz:,-1]',
+            '            H = np.asarray('+repr(previous_center)+',dtype=float)')
     owner=work/'fixed-portable';owner.mkdir()
     path=owner/original.name;path.write_text(source)
     (owner/'round_raw_lib').symlink_to(original.parent/'round_raw_lib',target_is_directory=True)
@@ -85,18 +88,28 @@ def main(a):
     gap=center-embed(oldin,oldM,M)
     if np.any(gap!=0):y+=lift_weight(new.flow(p[0]),sx)[None,:]*gap[:,None]
     if not np.isfinite(y).all():raise ValueError('Nonfinite complete refined initial field')
-    raw=work/'refined-initial.npz';np.savez_compressed(raw,x=x,y=y,p=p,pscale=new.pscale)
     height=(-prior['gauge_q']*y[2*M+1:,-1]).tolist()
     if height[:24]!=prior['raw_return']['candidate_H'] or any(height[24:]):
         raise ValueError('The refined nodal initializer changed original raw heights')
+    resume_info=None
+    if getattr(a,'repair',None):
+        import reach10_m3_fixed_mesh as mesh
+        x,y,p,resume_info=mesh.repair(a.repair,chart,frozen,new.pscale)
+    raw=work/'refined-initial.npz';np.savez_compressed(raw,x=x,y=y,p=p,pscale=new.pscale)
     req=dict(height=height,prior_physical_height=accepted['height'],anchor_joint=15373699727,anchor_cap=15375295329,
         frozen_profile=frozen,frozen_chart=chart,prior_raw_sha256=prior['raw_return']['sha256'],prior_metric_sha256=METRIC_SHA)
     Disk=provider(disk/'state.npz',req,events,active_modes=M,disk_modes=48,radial=36,parent_sha=receipt['state_sha256'])
-    staged=restored_portable(work,chart);field=work/'prefix'
+    if resume_info:
+        if a.affine is None:raise ValueError('A recovered inner system requires its original complete affine DN')
+        Disk=mesh.restored_disk(Disk,a.affine,events,req)
+        dn.dump(work/'mesh-recovery.json',resume_info)
+        print(json.dumps(dict(event='actual_mesh_recovered',**resume_info)),flush=True)
+    staged=restored_portable(work,chart,height if resume_info else None);field=work/'prefix'
     newpaths=dict(paths,profile=newcfg,port=linear)
     newpaths.update({'raw-restart':raw,'tail-config':CONFIG,'outdir':field})
     tag=events/'initializer';tag.mkdir();(tag/raw.name).hardlink_to(raw)
-    dn.dump(tag/'return.json',dict(source=req,initializer_sha256=dn.hashfile(raw),original_knots=len(ox),
+    if resume_info:(tag/'mesh-recovery.json').hardlink_to(work/'mesh-recovery.json')
+    dn.dump(tag/'return.json',dict(source=req,mesh_recovery=resume_info,initializer_sha256=dn.hashfile(raw),original_knots=len(ox),
         new_knots=len(x),fixed=True,source_modes=oldM,target_modes=M,angular=nt,full_disk_modes=48,
         nonlinear_disk_radial=36,physical_parameter_zero='log(q_argument/q_seed)',initializer_accepted=False))
     dn.publish(tag)
@@ -168,4 +181,6 @@ def main(a):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     for key in ('joint','disk','physics','work'):parser.add_argument('--'+key,type=Path,required=True)
+    parser.add_argument('--repair',type=Path)
+    parser.add_argument('--affine',type=Path)
     main(parser.parse_args())
