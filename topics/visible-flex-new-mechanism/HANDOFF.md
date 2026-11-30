@@ -24,7 +24,7 @@
 
 ## 当前真实计算与继续方向
 
-**R935旧完整物质转向新0.1D输入**。原5c34bc481cb0e49d647619d1a2c44b82974a53a7c1f94f913509ceef1daa0f04宽肩及两固定盘：R926原隆起主半径<.21而D/10≥.235，保该静片的R935/R937任何完整形均排。短turn解析g另有闭圈法向/总曲率障碍；原96片binary表的严格对应条件现由新公开小核求，不预报返回。见results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md。
+**R935旧完整物质转向新0.1D输入**。原5c34bc481cb0e49d647619d1a2c44b82974a53a7c1f94f913509ceef1daa0f04宽肩及两固定盘：R926原隆起主半径<.21而D/10≥.235，保该静片的R935/R937任何完整形均排。短turn解析g另有闭圈法向/总曲率障碍；原96片binary表由run46393786757/job141762518455于09:47:23自然11/11全真，完整弧长<.421、|D_s|<.01、K>0及法向/总曲率矛盾均已证，原5c34完整输入排除已闭合。见results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md。
 
 旧门G run46383179583/job141726926107自然1XYZ，C42→G43=41空间+2登记，官档15362921799/112725B/SHAc6ed4cea…，末scene04df838b9a5b78a74635fc40fed6a827f30b39ca70a96500890961a9bc405818。三η .576584/.576584/.575033，旧κτ1.03435/1.03548/1.02504且球负，未过；1599135新/3125001412672ns。F run46384063836自然5完整试/0接受，仍C42，档15363997204/54796B/SHA0d4746ae…；1632280新/3332064337368ns。两枝不合并，完整旧数据见notes/2026-11-30-r935-cauchy-and-nonlinear-returns-on-the-former-reach-bound.md。
 
