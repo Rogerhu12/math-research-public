@@ -5,3 +5,5 @@
 - [R1216](R1216-a-closed-moving-ellipse-waist-sphere-a-two-sided-normal-tube-and-the-meridional-length-constraint-on-its-metric-design.md)：完整新椭圆材料幅度/整法管/商正，原参考g的真实路长不足；共同度量设计须先付更强P条件。
 
 - [R1217](R1217-the-static-whole-metric-equation-for-the-ellipse-sphere-its-actual-angular-spread-and-transfer-of-a-fitted-fields-normal-tube-through-every-phase.md)：真实静态三Gram、原站点正floor及同拟合闭体法管的全phase转移；尚无全g解。
+
+- [R1218](R1218-a-gaussian-area-condition-at-the-genuine-round-planar-collar-an-endpoint-correction-for-the-metric-and-an-exact-one-sided-positive-curvature-continuation.md)：全圆领C² Gauss面积条件、度量端点修正与真实单侧正K解；局部不冒整肩。
