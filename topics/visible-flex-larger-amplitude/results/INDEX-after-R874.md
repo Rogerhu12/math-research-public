@@ -235,3 +235,5 @@
 - **R1115** [全带共面角圈子类的定量与正gap](R1115-the-full-clamped-mast-metric-has-a-positive-error-gap-for-planar-angular-rings-with-fixed-reach.md)。
 
 - **R1113** [真实整像障碍与完整函数边界逆](R1113-the-compressed-image-misses-area-and-a-normal-graph-controls-both-full-geodesic-exits-and-area.md)。
+
+- Run138: 三Gram最坏双谱全原网交换与全实正负步长；完整[请求](../computations/run138-full-grid-spectral-minimax-request.json)，实际结果待原任务。
