@@ -1,0 +1,4 @@
+Continue the actual complete world-Cartesian curvature problem using exact diagonal meridian blocks of its unchanged normal operator.
+Run46531223937/job142245343562 compared all original-J block actions to 5.30e-16 relative and reduced actual 360-iteration residual from 3.7500132906755697e-4 to 3.091347451424194e-7. Neither had yet met 2e-9 tolerance; the full run allows 1800 and 2400 actual iterations with early convergence.
+Same original fixed R395 metric, explicit fresh parent identity, all training points, all XYZ/time variables, actual nonlinear curvature and all-O3 material checks. Reconstruct the current parent, then eight requested 48/13/5 steps and six requested 96/17/7 steps, observing every accepted field independently.
+2026-11-30 22:57:13 UTC
