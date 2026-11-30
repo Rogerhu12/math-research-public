@@ -64,6 +64,8 @@ Green四源读取完整三层真boost，半径与两个球角都由同一新全X
 
 [闭球两极Green消角](results/R940C-a-bipolar-Green-function-for-the-two-spatial-directions-of-a-closed-material-sphere.md)给正R/残度量k下全共形球图、真Gram残差及同LU径变分；离散实现仍需实际六迹，不承连续资格。
 
+[三初相已付读取](notes/2026-11-30-r938-stored-initial-geometry-of-three-completed-sphere-runs.md)run46514197071：原/宽初κτ.91286、weak .91719，已有单网球比<.905；无已测初相失败，非连续reach证明，0新科学。
+
 ## 持续工作
 
 尚无合格闭族；全3Gram/两谱/全序两号球/真实初D/两手性材料幅/独立δE须同一全时实体，有限样本非连续证明。继续逐结论CLI推送及每pull规则检查，QUEUE进行中。

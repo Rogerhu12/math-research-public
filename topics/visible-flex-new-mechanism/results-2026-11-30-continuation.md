@@ -651,3 +651,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [C24三次真实环境变形](notes/2026-11-30-r940c-actual-three-finite-spatial-boosts-and-the-held-out-rolling-pair.md)及直接全球Green四源：同原C g，官档15427582207，3真boost及新152坏标签保留，新独168，不授有限δE。
 
 [新静环共同选旋转g后冻结](results/R935-a-free-rotational-metric-and-a-statically-tilted-inner-disk-on-a-closed-shell.md)：六真姿/235控制，全体相位几何及新独网；[H32真实0/14](computations/r935-actual-shared-coefficient-three-dimensional-extractions-57-20261130.md)、[H33双支各0/7](computations/r935-actual-joint-material-moment-on-the-two-h30-endpoints-20261130.md)均保原实末，失败不重扫。
+
+[三份已有初相几何的纯读取](notes/2026-11-30-r938-stored-initial-geometry-of-three-completed-sphere-runs.md)：run46514197071，无新科学，已有初网均未失败；连续reach仍须完整覆盖。
