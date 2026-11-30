@@ -1,0 +1,7 @@
+# R940B. The additional material grid exposes a curvature violation
+
+[Public run 46424068826](https://github.com/Rogerhu12/math-research-public/actions/runs/46424068826), job 141866396490, continued the two accepted spatial changes from run 46421225413. It incurred 111,796,249,456 ns of new exclusive scientific work and accepted zero changes of shape and zero changes of material coordinates. The complete artifact is 15379823676, 1,894,177 bytes, SHA-256 `3320e08d68fcc83b1f0467e0c72cf18ae9519eb578c796cab89737175a882b6a`.
+
+On the same physical body, the new $47\times137$ material rule found principal curvatures $(-.4642589237,1.3504301077)$ at sleeve coordinates $(4.6630434783,3.1292097336)$. The tested radius was $1.0180274265$ and the maximum curvature times this radius became $1.3747748872$. The previous six full grids had missed the peak. The run's finite geometry gate consequently failed. The seventh grid also increased the maximum measured relative Gram error to $.3264028714$. The sampled diameter was $10.1802742652$ and the held displacement was $3.0714877964$.
+
+The oriented normal-circle area residual for the fixed target had RMS values $.7986149692$, $.7977440664$, and $.7977657056$ on the 49-, 65-, and 89-angle rules. The quadrature values diagnose this registered field. They do not supply error bounds for every angular rule or a lower bound on the first-form error for other candidates.

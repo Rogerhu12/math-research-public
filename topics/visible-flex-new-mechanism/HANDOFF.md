@@ -32,7 +32,9 @@ H11从同一H8真37步独立启动，六件源码/配置/公开入口见 [柱半
 
 **R940B，同一单硬帽、自由下帽g。** 原98及原S保H任意登记已排各自类，原正宽修复的实际费用与全Gram失败已刊notes；不排不同真实形状。
 
-[原两正上翼幅的端符号障碍](results/R940B-the-two-terminal-fold-signs-in-the-accepted-upper-cap.md)排冻结Cauchy类，H外真实折弯可释放；[整C³圈强制II](results/R940B-the-second-form-forced-by-a-complete-spatial-latitude.md)给两横迹及sharp曲率门，退化点不除零。32列真推22642263…，run46421225413/job141856615196已自然2空间0图：两端四折幅全零后field8=.225，新增94920301389ns，官档15379171938/1791561B/SHAb47e1816…。六η最坏.325506、D10.180274、κτ.869455、宏动3.071488仅稍过.3D；全29邻圈Hermite/Simpson RMS .232010/.231966，有限全2π动静球过、连续空间未证。[两步实返](notes/R940B-released-cap-and-adjacent-ring-physical-transport-actual-return.md)已刊。[法圈矢量面积完整公式](results/R940B-vector-area-of-the-normal-circles-on-the-fixed-central-sleeve.md)给精确g的全袖变化<.04及正图边界变分；不由C0近Gram冒Gauss界。后继visible-r940b-two-ended-meridional-clock-and-normal-flux-spatial-fit.yml已提交：真实末态两种正径钟纯图另计，实际通量/5段SE3/4组可积极梯度XYZ场联合改形；新47×137及旧峰，末65/89角法圈重读；同一实际D/宏动/全2π球，未有新接受。
+原端折符号障碍与整圈强制II已刊；放开H外四折幅的run46421225413真2空间0图/94920301389ns、η.325506，官档15379171938/SHAb47e1816…。法圈矢量面积完整公式与真变分已刊，精确g整袖绝对Gauss质量<.04，不由C0近Gram冒Gauss界。
+
+R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-curvature-peak.md)：run46424068826/job141866396490，0空间0图、111796249456ns，官档15379823676/1894177B/SHA3320e08d…。同一两步实体的47×137新网在(t,p)=(4.6630434783,3.1292097336)见κτ1.374774887，旧六格漏峰；η.326403，法圈49/65/89角RMS .798615/.797744/.797766。旧有限几何通过不可沿用。新后继恢复此真末态，加入51×149及99邻点，用两端真迹的共同C²空间替换修峰，再联合正二维径图、紧支撑环境XYZ场、法圈面积、两序全2π球及随同一真D更新的宏动支撑；接受和新费用待自然返回。
 
 **R938，同半径1/2盘、rim1.37、Zt−1.30、S=.4、长15/4的g。** 原51/246及两种R=.75排除已刊，不重算。69真四步/53628796043ns后，[702真八步](notes/2026-11-30-r938-eight-sparse-geodesic-steps-and-the-independent-radial-defect.md) run46417442255/67765325143ns，官档15377537168/SHA190578ce…，末702 SHA4593cd3f…。32角η.997485/κτ2.03038，40角独立η1.435643/κτ2.696964，宏动反降.208639，0全门；短径s=.1646195652、φ=3π/2的导15.402529进入新观测。
 
