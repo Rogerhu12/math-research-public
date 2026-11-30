@@ -419,3 +419,6 @@
 
 
 **R1084：例外非裂角的整恒等张量与自对偶来源边界**：O[ζp]的End-Tate商有单位Id，而分离H不变量纯张量是norm；原目标normalizer为负。真实389箭使signed Id的号为−χK(389)，K−43错号，Ki的所有指定offdiag Rankin因子零。真实整族的C(U,V)在(U−V)，K−43在其平方；不以局部单位trace代全局乘法标量。 [完整证明](results/R1084-exceptional-torus-identities-selfdual-boundaries.md)。
+
+
+**R1082：固定E274的真非扭点、原E137完整导子八轨及两非零属槽**：Tunnell b137=−4与Elkies原Heegner1918证据付L274/L′1918；完整z+k/8同源恒等式给H8=K(ζ8)全四点，仅χ8、χ−8非零。整p塔的物理局部标无k依赖旋转，T5的±2使原trivial槽与此非零槽整分离；未充原BDP低阶非零。 [完整证明](results/R1082-cm137-conductor-eight-fixed-companion.md)。

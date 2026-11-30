@@ -248,3 +248,6 @@
 
 - 2026-11-30 06:12:19 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表两个例外角整张量及自对偶来源限制。根核O[ζp]整格/dual/norm、全H-Tate序列、真389箭与diamond、Ki全部offdiag根号、零因子群环内平方理想，并核Prasad原Theorem6而非误用Lemma6。严格限定真正整族与共同外部向量，未付全局乘法标量。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开17af1263466780bba7548efb9c0e1254af6c25dc、私库fef62cd4065c69c59a49659fd7f6d06826b84fb0，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 06:12:18 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:17:27 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表固定companion和完整conductor8变换。根读Tunnell原Theorem1/3及Elkies原文/全表，核C8 D24、真实CM1918而非仅rank点；核Γ0共轭、全好坏q系数、同源微分、primitive二次型/全类场轨、两genus分量和p塔局部尺度及T5分离。原返回仍欠；H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开5e7cae5b8466f2565e3887f88d622541c5bd621d、私库e82c8de7b5decda39e183247b0fc1ed7bde505b9，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:17:27 UTC；执行端均不可用，未执行成功。
