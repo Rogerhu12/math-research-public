@@ -11,14 +11,14 @@
 
 每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。私库同轮实际pull，QUEUE保持本会话进行中。
 
-根12/15：完整证明直接results，不设冻结/peer/审查/祖档/重跑前置；科学量仅公开Actions实算实记费，仓库只源/参数/run/hash/短结论/必要小状态，不放整日志或Release。H<10KB/open<30KB/md<100KB/topic<200MB，美元数学。当前[晚间日志](log-2026-11-30-evening.md)，原结果及所有未解范围沿[open](open.md)/notes/results，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算实记费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[晚间日志](log-2026-11-30-evening.md)、open/notes/results保原未解，不重做。
 
 ## 当前完成标准
 
 $D=\operatorname{diam}F_0(M)$，
 $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含反射，固定真实材料标签，沿像滑动计入。要求δmat≥.3D、单独未标记整像刚体商δE>0，全时reach≥.1D。**H、diamH和δhold规范已删除**；静片仅为构造选择。旧未配准宏值不能改名δmat。
 
-闭连通M，全时C²嵌入及C²连续；同g/参数/时域三个相对Gram≤1e−6后仍须真实修形、加密网格/频率/时间至机器或求解精度，几份<5MB可重建网格及严格存在缺口。达标继续.5D及三个最大比例。有限点拟合上端不冒连续上界；有理binary材料下界须扣真实位置误差，δE另证。时限、坏输入和中间结果均不停止。
+闭连通M，全时C²嵌入/C²连续；同g/参数/时域三相对Gram≤1e−6后仍实际修形/加密至机器或求解精度，几份<5MB重建网格及严格缺口。达标继续.5D及三个最大比例。有限拟合非连续上界；binary材料下界扣位置误差，δE另证。时限/坏输入/中间结果不停止。
 
 ## R935：固定800b，H23/H24独立与H26真实53
 
@@ -31,7 +31,7 @@ Gauss初领/独轴/体速度与两帽弦范围沿open原结果；原box不含当
 ## R940B：真初g的首个空间弧及原两g支
 
 旧原B/真F0 g*相移支各+2/+1，官档15411849296；整壳弯曲零增、104角侵球对沿open。静止g*首步官档15421001792为独立1空间0图。
-[二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)已给有限η位移界，固定段数不能宏幅收敛；[四段真1+1](notes/R940B11-the-real-return-from-four-refinable-spatial-time-sections.md)run46511613293/官档15423367684：新1空间0图，136角η.00669604，有限材料比.000808。后继[两非交换材料率](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)三源[真实零新增](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)run46514037929/官档15425130058；两有限厚度过的未接受支η.01863/.07439、材料下.04226/.08127可各自修形，原1+1不加步，g*独立。
+[二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)已给有限η位移界，固定段数不能宏幅收敛；[四段真1+1](notes/R940B11-the-real-return-from-four-refinable-spatial-time-sections.md)run46511613293/官档15423367684：新1空间0图，136角η.00669604，有限材料比.000808。后继[两非交换材料率](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)三源[真实零新增](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)run46514037929/官档15425130058；两有限厚度过的未接受支η.01863/.07439、材料下.04226/.08127可各自修形，[真实材点锚/放大铅笔](results/R940B11-prescribed-material-displacement-at-finitely-many-labels-during-a-spatial-metric-correction.md)三源读取两实proposal，≤8材点锚按PSD区间1→48分级放大，余空间polar/Hessian修g，8时段整Gram；原1+1不加步，g*独立。
 
 ## R940C：固定C的完整19体
 
