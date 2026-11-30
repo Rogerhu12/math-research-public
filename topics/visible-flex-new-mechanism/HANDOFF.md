@@ -20,9 +20,9 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 闭连通M，全时C²嵌入及C²连续；同g/参数/时域三个相对Gram≤1e−6后仍须真实修形、加密网格/频率/时间至机器或求解精度，几份<5MB可重建网格及严格存在缺口。达标继续.5D及三个最大比例。有限点拟合上端不冒连续上界；有理binary材料下界须扣真实位置误差，δE另证。时限、坏输入和中间结果均不停止。
 
-## R935：同一800b材料，真48与真43分别继续
+## R935：同一800b材料，真49、真48与真43分别继续
 
-固定800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96片turn、中央弧长6/5。H21首次真48独网因缺replay_scales于0提案失败；[原实返](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)保4059unit/1231588183468ns。[修复真返回](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md) run46482911485直接复用已付真48独网，实际自然0/3，保48，10463unit/2439640237671ns；官档15410019377/18909B/SHA40941312…。H23 run46485032592独立从真48做全腰Gauss运输，两支接受数不相加。
+固定800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96片turn、中央弧长6/5。H21首次真48独网因缺replay_scales于0提案失败；[原实返](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)保4059unit/1231588183468ns。[修复真返回](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md) run46482911485直接复用已付真48独网，实际自然0/3，保48，10463unit/2439640237671ns；官档15410019377/18909B/SHA40941312…。H23 run46485032592实际1选/3试至真49，11471unit/2953164966769ns；独η.7744233303、κτ1.5632538405、球平方−.0718281838，官档15412154533。原.8487426未配准，新δmat未测。[真49返回](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)保两过筛候选只选1；H24 run46494784416仍从修复真48独立，不能相加。
 [真43的周长/高度返回](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md) run46480590697为0/8，11555unit/2939659094980ns；官档15412345580。η下降但曲率变坏，保43，新δmat未测。
 
 [完整Gauss/Cauchy构造](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)新§§6–8给分支球扭、六端迹共同Cartesian投影和两手性材料幅度；四圆心仿射独立/其他片局部C²,¹时证非圆开腰δE>0。H24十二源实际接修复真48，旧已付同格物理量仅在同实体/全部所需相位覆盖时复用，新δmat、binary证及δFt−QδF0另付真量。两工作网、旧物理峰及末51×63/七相；全肩三Gram、曲率/全序球/材料幅度仍开。
