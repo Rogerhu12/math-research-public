@@ -1,0 +1,52 @@
+name: R395 exact comparisons from actual full-circle error envelopes
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/3f95-r395-dual-shoulder-roundoff.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9e53ba41768dc010cc84b22ae14095f39bf33cf5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flexible-closed-surface/scripts/3f95_r262_waist_actual_dual_roundoff.py
+            /topics/visible-flexible-closed-surface/scripts/3f95_r262_waist_twofold_large_ci.py
+          persist-credentials: false
+      - name: Pull and compare the current public, topic, and private rules
+        working-directory: topics/visible-flexible-closed-surface/scripts
+        env:
+          MR_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          python - <<'PY'
+          import hashlib, importlib.util, inspect
+          from pathlib import Path
+          p=Path('3f95_r262_waist_twofold_large_ci.py')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='1d25e89646dcd09063c5420381ddb20944004179b663ab8e4b1157506f8f2be5'
+          s=importlib.util.spec_from_file_location('rules',p)
+          a=importlib.util.module_from_spec(s)
+          s.loader.exec_module(a)
+          source=inspect.getsource(a.main).split('    last_pull = time.monotonic()',1)[0]
+          assert source.rstrip().endswith('pull_rules()')
+          scope=dict(vars(a))
+          exec(source,scope)
+          scope['main']()
+          PY
+      - name: Check both original full-circle receipts and compare every physical level
+        working-directory: topics/visible-flexible-closed-surface/scripts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/Rogerhu12/math-research-public/actions/jobs/142238922831/logs > "$RUNNER_TEMP/frame.log"
+          gh api repos/Rogerhu12/math-research-public/actions/jobs/142245848537/logs > "$RUNNER_TEMP/levels.log"
+          echo 'b069b3f7e6ea120e2a1301eaa6ba43656e6a03fa0361e4756e78da3335c7d598  3f95_r262_waist_actual_dual_roundoff.py' | sha256sum --check
+          python 3f95_r262_waist_actual_dual_roundoff.py "$RUNNER_TEMP/frame.log" "$RUNNER_TEMP/levels.log" | tee "$RUNNER_TEMP/fixed-dual-comparison.jsonl"
+          sha256sum "$RUNNER_TEMP/fixed-dual-comparison.jsonl"
