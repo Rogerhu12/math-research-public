@@ -325,7 +325,14 @@ def run(o):
         E.W.emit('begin-unrestricted-physical-step',step=step,before=before)
         dirs, reports = K.proposals(root, b, gs, c, project, o.sites, o.rounds)
         best = None
-        for j, d in enumerate(dirs):
+        ranking=sorted(range(len(dirs)),key=lambda j:reports[j][4]
+                       if j<len(reports) and isinstance(reports[j],list) else float('inf'))
+        priority=ranking[:4]
+        if dirs and len(dirs)-1 not in priority:priority.append(len(dirs)-1)
+        queue=priority+[j for j in ranking if j not in priority]
+        for order,j in enumerate(queue):
+            if order==len(priority) and best is not None:break
+            d=dirs[j]
             for alpha in (1., .7, .5, .25, .125, .0625, .03125, .015625, .0078125, .00390625, .001953125):
                 z = c + alpha * d
                 if (field_bound(z) > o.field_bound or np.any(z[~b.allowed])
