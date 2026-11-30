@@ -331,3 +331,8 @@ Rebuilt both partial clones with cone sparse indexes and completed literal dual 
 ## 2026-11-30 13:37 UTC — R402 two physical shoulder components and corrected curvature adjoint
 
 Registered351 literal controls5f232269 on the identical complete original g. New whole U .08979997549896597 is below actual R399 parent Rayleigh lower .09552416128869494, gap>.00572418578. All9219264 metric and348192 geometry spacetime boxes passed; same entity has r.273, initial D<2.71823014, full held/H and reflection-inclusive quotient bounds. Separately fixed actual non-contiguous-array curvature adjoint bug in frozen v5; full-held physical incrementfa675 accepted on three span-interior grids, still no continuous claim. Archived prior HANDOFF and continued all active fixed problems and original R262 replay.
+
+
+## 2026-11-30 13:46 UTC — R401 complete eight-packet physical refinement
+
+Registered the native shaped eight-packet sphere and actual610 smooth physical descendant on the identical exact48-phase complete metric. Full correlated Bernstein/Cauchy bound2.8588006200e−6 is below native achieved lower2.93290888916e−6. The descendant independently pays reach.107, all new10% thickness and5% held bounds, the real positive-width grip, and reflection-invariant volume separation. Its three actual meshes each3964284B are generated; no arrays, meshes or receipts enter Git. Preserved all frozen producer/proof sources and the documented failed narrow-knot98a/52d observations. Root read full formal and mathematical consumers, and continues actual fixed-g refinements.

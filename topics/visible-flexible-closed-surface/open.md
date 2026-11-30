@@ -16,7 +16,7 @@ Astra-visible-flex-3f95e8ce-20261129持续进行，未完成。完成指标按�
 
 [R397](results/R397-thick-six-packet-sphere-and-first-real-refinement.md)六包球现有真8be全域U<8.16246e−6，自己的完整新.1几何、H与含反射δE成立；仍有严格单点误差>5.61196467e−6，未达容差。后续42c同g真16/48/6场及真正H外新增XYZ继续；应纳入(.1181174,.0066932,atan2(16,63))的实际漏峰，不能只缩小已有采样值。新增支持必须保原真H与整个原始48相g，新增实体的全域法管仍逐场证明。
 
-[R400](results/R400-rich-angular-thick-waist-and-strict-frozen-metric-refinement.md)另一冻结e72f完整g已得实际角55场473d，整域U<.000118364075及自己新.1全几何；不是R398原g的下一步。继续同g真实空间/角/时间精化，新的完全非轴初始g单独绑定。八包是独立输入，裸真点L>2.93290888916e−6，子样值约2.81e−6；其自身连续证与容差仍待。
+[R400](results/R400-rich-angular-thick-waist-and-strict-frozen-metric-refinement.md)另一冻结e72f完整g已得实际角55场473d，整域U<.000118364075及自己新.1全几何；不是R398原g的下一步。继续同g真实空间/角/时间精化，新的完全非轴初始g单独绑定。[R401](results/R401-shaped-eight-packet-sphere-strict-physical-refinement.md)八包是独立完整输入，裸真点L>2.93290888916e−6，实际610后继自己的全域U<2.8588006200e−6及全部新.1几何/真H/含反射δE已付，三真STL各<4MB。继续同一48相g真实精化，旧98a/52d只是漏了内部峰的失败试验。下一04fd全域U<2.6230193030e−6，但它自己的整管仍须付，不借610。
 
 ## 2. 共同度量与真实加密
 
