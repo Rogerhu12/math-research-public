@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯证明／整个 chi0 的无 Gamma 逆两参数原恢复与全部十五来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)。由既刊(J0,chi)普通覆盖支付该面的J0；给K/D精确取商前差、完整奇jet及t二次扩张、七恢复零/八余源和PB/EB/NB/N2原表达。没有排空chi0；新数学执行0次。
+
 - **实际完整普通排除／整 Gamma0 的 C58 全字段关闭并支付一般 Gamma 单位** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-C58-whole-field-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-C58-whole-field-original-ordinary-exclusion.md)。run46410834561/job141821000888/1，3.021008157s、exit0，29记录全成；全58次域/31cofactor/八源/实际15 RAW-Quad基普通返1模C58，与旧必要式合成原Kold单位。Fopen1、原m1全保，Gamma全图unit；一般3+2仍开放。
 
 - **新 FIRST 登记／整 C58 的全部 QQ 字段与原重数 ordinary 回返** — [4038登记](notes/2026-11-30-Gamma0-whole-C58-all-fields-FIRST-registration-8542.md)。1639行源/503行输入全文根审，0新目标预执行；同一预算必要输入生成、全因子/全31cofactor/固定8源/单一目标、实际15 RAW/Quad基与原重数完整DAG。120s/1GiB/135，待实际返回。

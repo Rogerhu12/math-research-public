@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-Gamma0-ordinary-exclusion-4039-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-chi0-recovery-4040-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4余211/1⁴；4004固定K/e2整HA、3980HBHC交面已闭。三邻u0分歧4008整f*0闭，4011η位置≤16/4012η付，4024D两头、4025四θ真值、4026全27二次D、4027θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ切向、4030真二jet/markedS、4035两真Bjet位置式与V=ζf5后，现[4037真实三次双活动恢复与四位置原模型](results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md)先用kRZ真误差修V再按(T−B)(T−Z)普通短除，c3=ζ已付。原A−C差付Δ=p²−3q，A*=(9r−pq)/(2Δ)、C*=−p−2A*带全部普通误差；D三差商及完整反向因式保非约化厚度，精确恢复真实A²C。MR/Sym5同时运固定K，原位置仅余R/B/S/Z；全部16P/11N、活动/Z mean、原weights/scales/germ逐差保，不把四必要式说成全临界或有限/空。当前HBx0整图和其它分拆/交层nil仍开放；3971等旧尾冻，普通ISP未完成。
-2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。现[4039整个Γ0的C58全字段原ordinary排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-C58-whole-field-original-ordinary-exclusion.md)实际run46410834561/job141821000888/1，3.021008157s/exit0/RSS49228，29记录全成。QQ全分解content1、唯一58次因子原m1；全31cofactor/固定8扫描gcd度3,1,0,0,0,0,0,0，单目标S^0=1，完整15 NUM/真实DEN/RAW/Quad展开基ΣLi ni+B C58=1；与旧ΣOi ni=Kold C58合成Σ(KoldLi+BOi)di RAWi=Kold6，Fopen1、E0，原全误差及自由尺度下降给1∈(I,Γ)，一般Γ现付。最终certbbf702cb05fedfba5dd8ff53a487970418fed6ea1a65d04fa905657d5ce3fb93，无本次失败尾。4033 x/γ/D恢复可用于整个尚余3+2，但Γ0专用x/g/R2/6x−5未迁一般图。4034整J0恢复、4036整J0χ0闭；整χ0无Γ逆恢复纯稿待核。其它分拆及普通ISP开放，所有旧资源尾仍冻结。
+2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t/Δ，4020整v=p闭付v−p，4039整Γ0闭付一般Γ。现[4040整个χ0的无Γ逆原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)由4036的1∈(I,J0,χ)在χ0支付J0，准确K−Kχ=−pχ、2pAJ0(D−Dχ)=Δ−pAΓχ，先保P0四差再得x/A两参数。物理定位只c A p* J0(xc−2A)，完整t²=Vχ自由二次/全部15真P/N/E，7恢复零和固定8余源；w0但完整T1及U=ct/S=2At保留，真实PB/EB/NB及完整N2有普通回源。仅必要模型，χ0尚未排空；其新FIRST静态准备中，未执行。4033一般x/γ/D恢复、4034整J0恢复可续；4037 HB四位置及其真约束续，所有旧资源尾冻结。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

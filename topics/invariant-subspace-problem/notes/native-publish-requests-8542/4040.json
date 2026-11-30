@@ -1,0 +1,31 @@
+{
+  "number": 4040,
+  "message": "ISP 4040: recover the entire chi-zero face without a Gamma inverse",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-chi0-recovery-4040-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-chi0-recovery-4040-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4040整χ0无Γ逆两参数/15源已刊；4039整Γ0闭付一般Γ；4038前读dc93840463889c81529267a79ed07b2cc3fae05d；4037 HB四位置、4028同y全27；旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t/Δ，4020整v=p闭付v−p，4039整Γ0闭付一般Γ。现[4040整个χ0的无Γ逆原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)由4036的1∈(I,J0,χ)在χ0支付J0，准确K−Kχ=−pχ、2pAJ0(D−Dχ)=Δ−pAΓχ，先保P0四差再得x/A两参数。物理定位只c A p* J0(xc−2A)，完整t²=Vχ自由二次/全部15真P/N/E，7恢复零和固定8余源；w0但完整T1及U=ct/S=2At保留，真实PB/EB/NB及完整N2有普通回源。仅必要模型，χ0尚未排空；其新FIRST静态准备中，未执行。4033一般x/γ/D恢复、4034整J0恢复可续；4037 HB四位置及其真约束续，所有旧资源尾冻结。"
+    ]
+  ],
+  "indexEntry": "- **纯证明／整个 chi0 的无 Gamma 逆两参数原恢复与全部十五来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md)。由既刊(J0,chi)普通覆盖支付该面的J0；给K/D精确取商前差、完整奇jet及t二次扩张、七恢复零/八余源和PB/EB/NB/N2原表达。没有排空chi0；新数学执行0次。",
+  "logLines": [
+    "4040根全文审d29dad3d866120dfbb033d60fbc3ea2cef4f9570（10661B/439行，SHA256 d4c88ee7719890b9990501a35fb08c44fff9a24f8fc0e8e8a43c56da4b402f47）；独立核P0四差、v−p=xc−2A、K−Kχ=−pχ和2pAJ0(D−Dχ)=Δ−pAΓχ。整χ0仅由4036普通覆盖反J0，恢复不反Γ或任何未知参数头。",
+    "完整原E0/N0/P1/N1误差、P2/3=E+c(v−p)t²−ctε+2wP1/3+f(h−w²)/2均保；w0只消w，q=(c−2A)t/r=2At/ell=ct和真实T1仍在。全15在Rχ[t]/(t²−Vχ)形成，7零/固定8余源，Vχ零纤维先全保，回原图才由t单位支付其实际分子。",
+    "真PB/EB/NB三式及完整N2的Delta误差和CV N2−Rχ P2/3普通组合已列；全部恢复差可按有限乘积/逆差返回(I,χ)，自由t/rho尺度保基系数下降。仅共同必要模型，不主张存在或排空χ0。数学执行0；下一固定FIRST仍等源/input全审。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-two-parameter-original-recovery-without-gamma-inverse.md",
+      "blob": "d29dad3d866120dfbb033d60fbc3ea2cef4f9570",
+      "sha256": "d4c88ee7719890b9990501a35fb08c44fff9a24f8fc0e8e8a43c56da4b402f47"
+    }
+  ]
+}

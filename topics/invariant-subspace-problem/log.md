@@ -491,3 +491,8 @@
 - 完整QQ分解content1、唯一C58/58次原m1；全部15NUM/15实际DEN/S共31模数cofactor先返，固定8序gcd度3,1,0,0,0,0,0,0，唯一S^0=1。基ΣLi ni+B C58=1在QQ[x,K]/实际RAW/完整Quad全展开返，非零基PB/PB1/N2，basecertc5f9640dda79a805316ba8d84762f73adcc6459196cfdc98bfac7d94a5e16e52。
 - 原m1/全产品及旧C58代入有限DAG235节点4规则 hash5268b6a292b76b69b44172a5a27e6a116ff69a592c2d412a8797888995c68ab0；Fopen1/E0，明确终端Σ(KoldLi+BOi)di RAWi=Kold6，finalcertbbf702cb05fedfba5dd8ff53a487970418fed6ea1a65d04fa905657d5ce3fb93。基已展开与高层有限DAG准确区分，未声称展开终端大系数。
 - 完整原恢复误差/实际分母/自由t与rho尺度下降给1∈(I,Γ)，整个Γ0关闭，一般原Γ单位已付；不迁Γ0专用头到全图。完整metadata1c47e39b07f752d042dd44a33d023acd32a5e523保存29记录，无本次失败尾。一般3+2和其它分拆继续，旧冻结尾不动。
+
+2026-11-30 19:57 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4040根全文审d29dad3d866120dfbb033d60fbc3ea2cef4f9570（10661B/439行，SHA256 d4c88ee7719890b9990501a35fb08c44fff9a24f8fc0e8e8a43c56da4b402f47）；独立核P0四差、v−p=xc−2A、K−Kχ=−pχ和2pAJ0(D−Dχ)=Δ−pAΓχ。整χ0仅由4036普通覆盖反J0，恢复不反Γ或任何未知参数头。
+- 完整原E0/N0/P1/N1误差、P2/3=E+c(v−p)t²−ctε+2wP1/3+f(h−w²)/2均保；w0只消w，q=(c−2A)t/r=2At/ell=ct和真实T1仍在。全15在Rχ[t]/(t²−Vχ)形成，7零/固定8余源，Vχ零纤维先全保，回原图才由t单位支付其实际分子。
+- 真PB/EB/NB三式及完整N2的Delta误差和CV N2−Rχ P2/3普通组合已列；全部恢复差可按有限乘积/逆差返回(I,χ)，自由t/rho尺度保基系数下降。仅共同必要模型，不主张存在或排空χ0。数学执行0；下一固定FIRST仍等源/input全审。
