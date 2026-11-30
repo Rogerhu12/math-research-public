@@ -30,7 +30,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [真圆弧10态](results/R935-ten-changes-from-rounded-meridians-and-their-independent-transverse-failure.md)run46533288314/官档15432857310：5共同设计后5同g，冻SHAf2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1。独η114.95233/κτ180.91743/球−.28182883，有限材料比.47201/Dsample5.30917；同对.03113→1.66857、应短≥1.06183。初比较4/3208065154ns、主175/167582158486ns；空间把手只点格正而独圈失败，未混进母优化。
 
-[斜中段及固定g的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)8件接真实10/同f2ee：两真实水平斜率、正整末圈钟/两转弧、原q与独峰局部XYZ同算；三Gram/两序球/两O3/双腿+D仍实读。固定tensor的迹及真切向力用原一阶g/同位二迹，仿射空间线的全四次目标实选。随后弧长钟仍对固定G读L/(2π√G)，不换材料；全g/reach未成。
+[斜中段及固定g的round力](results/R935-oblique-spatial-meridians-and-the-fixed-metric-round-sphere-force.md)8件接真实10/同f2ee：两真实水平斜率、正整末圈钟/两转弧、原q与独峰局部XYZ同算；三Gram/两序球/两O3/双腿+D仍实读。固定tensor的迹及真切向力用原一阶g/同位二迹，仿射空间线的全四次目标实选。[正纬钟/真实周长](results/R935-the-actual-rounded-latitude-lengths-and-their-positive-material-clocks.md)6件亦从真10/同f2ee独立接续：整圈正密度反图及空间周长列，77纬两角积分，旧跨时对按短/长相分别锚成两组真材料。纯钟不改像/reach，固定G不重置；全g/reach未成。
 
 ## R940B：同固定B11初g的两个独立真路径
 
