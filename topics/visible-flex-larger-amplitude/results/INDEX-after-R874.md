@@ -173,3 +173,5 @@
 - [R1099 One mirrored cap on a full isometric cylinder with strict finite-stroke covariance room](R1099-one-mirrored-cap-problem-on-a-full-isometric-cylinder-with-strict-finite-stroke-covariance-room.md)：已证明正文范围，真实闭合全g仍待付。
 
 - [R1096 An exact moving return wall, both bent caps and the whole marked short extension](R1096-an-exact-moving-return-wall-both-bent-caps-and-the-whole-marked-short-extension.md)：已证明正文范围，真实闭合全g仍待付。
+
+- **R1100** [完整证明及其适用范围](R1100-a-nonlinear-square-root-spatial-start-with-four-exact-gram-marginals-on-the-mirrored-cap.md)。
