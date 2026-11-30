@@ -1,4 +1,4 @@
-name: Held10 continuous radial Bernstein and angular Fourier geometry of the genuine closed M3 sphere
+name: Held10 exact shared M3 rim, embedded sphere and whole normal tube
 on:
   workflow_dispatch:
   push:
@@ -64,7 +64,7 @@ jobs:
               fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
               console.log(id,run,sha);
             }
-      - name: Enclose the entire matched sphere and its normal offsets
+      - name: Bind the true common arclength jets and enclose all normal offsets
         run: |
           python -u "$TOPIC/scripts/resume_605683e0/g_branch/reach10_m3_closed_reach.py" --prefix "$RUNNER_TEMP/actual-prefix" --cap "$RUNNER_TEMP/actual-disk" --out "$RUNNER_TEMP/geometry"
       - name: Record final repository rules

@@ -1,5 +1,6 @@
 """Enclose the complete Cartesian sphere in radial Bernstein and angular Fourier boxes."""
 import argparse
+from fractions import Fraction as Q
 import json
 from pathlib import Path
 import sys
@@ -60,9 +61,11 @@ def over_radius(A,a,b,p):
     return A[first:].scale((1/D[first:])[:,None,None])
 
 
-def controls(data,i,polar):
+def controls(data,i,polar,endpoint):
     knots,pos,d1,d2=data;a,b=knots[i:i+2];h=b-a
     P,Q,V,W,S,T=(Coeff(q) for q in (pos[i],pos[i+1],d1[i],d1[i+1],d2[i],d2[i+1]))
+    if endpoint is not None and i==len(knots)-2:
+        Q=Coeff(Q.c,endpoint[0]);W=Coeff(W.c,endpoint[1]);T=Coeff(T.c,endpoint[2])
     C=stack((P,P+V.scale(h/5),P+V.scale(2*h/5)+S.scale(h*h/20),
              Q-W.scale(2*h/5)+T.scale(h*h/20),Q-W.scale(h/5),Q))
     U=stack((V,V+S.scale(h/4),(Q-P).scale(5/h)-(W+V).scale(2)+(T-S).scale(h/4),
@@ -113,10 +116,10 @@ def length2(v):return sum((a.sq() for a in v),box(0.))
 def cross(a,b):return [a[(i+1)%3]*b[(i+2)%3]-a[(i+2)%3]*b[(i+1)%3] for i in range(3)]
 
 
-def geometries(a,polar,angles):
+def geometries(a,polar,angles,endpoint=None):
     circ=Circle(angles,a[1].shape[1]-1);minima=np.full(5,np.inf);maxR2=0.;worst=[None]*5
     for i in range(len(a[0])-1):
-        X,U,V,UU,UV,VV=map(circ.bound,controls(a,i,polar))
+        X,U,V,UU,UV,VV=map(circ.bound,controls(a,i,polar,endpoint))
         n=cross(U,V) if polar else cross(V,U)
         norm2=length2(n);norm=Box(down(np.sqrt(norm2.l)),up(np.sqrt(norm2.h)))
         if np.min(norm.l)<=0:raise ValueError('Singular normal enclosure')
@@ -137,6 +140,27 @@ def geometries(a,polar,angles):
             angular_intervals=angles,radial_cells=len(a[0])-1)
 
 
+def bind_rim(prefix,cap):
+    """Enclose the exact common arclength jets in the final prefix Bernstein cell."""
+    r,w=Q.from_float(.3),Q.from_float(.04);E=1+w*w
+    rs2=1/E;rss=7*w*w/(r*E*E)
+    rn=-1/np.sqrt(float(E))
+    rslo, rshi=Q.from_float(float(down(rn))),Q.from_float(float(up(rn)))
+    if not (rslo<rshi<0 and rslo**2>=rs2>=rshi**2):raise ValueError('Radical isolation failed')
+    errors=[np.zeros_like(row[-1].real) for row in prefix[1:]]
+    for ix in np.ndindex(errors[0].shape):
+        for component in ('real','imag'):
+            old=[Q.from_float(float(getattr(row[-1][ix],component))) for row in prefix[1:]]
+            X,V,A=[Q.from_float(float(getattr(row[-1][ix],component))) for row in cap[1:]]
+            limits=[(X,X),(V*rslo,V*rshi),(A*rs2+V*rss,A*rs2+V*rss)]
+            for e,v,(l,h) in zip(errors,old,limits):
+                e[ix]=up(e[ix]+up(float(max(abs(v-l),abs(v-h)))))
+    if max(e.max() for e in errors)>5e-13:raise ValueError('Different physical rim')
+    if (np.any(prefix[1][0,:,2]) or np.any(prefix[2][0,:,:2]) or np.any(prefix[3][0,:,2])):
+        raise ValueError('The exact equatorial reflection parity is absent')
+    return errors
+
+
 def main(a):
     pre=dn.unique(a.prefix,'prefix-cartesian-quintic.npz');cap=dn.unique(a.cap,'polar-quintic.npz')
     if (dn.hashfile(pre)!='c0f43e30869f7e050c321752a117a92073a5553f721a8eeb409bf9d5f55b3f18'
@@ -150,14 +174,16 @@ def main(a):
             np.any(c[2][0,:,2]) or np.any(c[3][0,1:]) or np.any(c[3][0,0,:2]) or
             c[2][0,1,1]!=-1j*c[2][0,1,0]):
         raise ValueError('The exact Cartesian pole two-jet does not cancel the formal singular terms')
+    endpoint=bind_rim(p,c)
     a.out.mkdir()
     rows={}
     for name,data,polar in [('prefix',p,False),('cap',c,True)]:
-        rows[name]=geometries(data,polar,a.angles)
+        rows[name]=geometries(data,polar,a.angles,None if polar else endpoint)
         dn.dump(a.out/(name+'.json'),rows[name]);print(json.dumps({name:rows[name]}),flush=True)
     passed=all(z['support_lower']>2/7+1e-12 and z['radius2_upper']<(10/7)**2-1e-12 and
                   min(z[k] for k in ('minus_first','minus_det','plus_first','plus_det'))>0 for z in rows.values())
     out=dict(physical_prefix_sha=dn.hashfile(pre),physical_cap_sha=dn.hashfile(cap),passed=passed,
+             exact_rim_coefficient_roundoff_enclosure=[float(e.max()) for e in endpoint],
              R23_reach_lower='2/7' if passed else None,diameter_upper='20/7' if passed else None,
              G=.0023908762500000004,delta=.06906940543198851,
              completed_family=False,all_point_pairs_covered_by_positive_normal_layers=passed,regions=rows)
