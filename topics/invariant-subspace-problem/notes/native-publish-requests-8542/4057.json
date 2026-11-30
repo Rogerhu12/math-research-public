@@ -1,0 +1,32 @@
+{
+  "number": 4057,
+  "message": "ISP 4057: recover the HB weight globally from actual jets and mean with old units",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-HB-position-linear-4057-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-HB-position-linear-4057-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4057 HBx0真jet/mean全位置b线性，33原源全保；4056双头闭、C57全域包审毕；前读28e6c08e840b58fe7d59d316a518c113b5b6c757；Dmean边模型续，Sy960尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0有Λ/α/(2b±1)/(1+b)/标记S，4037 A/C四位置、4041有序RZ真K与4055负单位权排除沿用。新[4057真实二三jet+mean的全位置权重线性恢复](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)：Tpos由原t/c付，r=T/q；W→qW=b²−Bpos，Bpos=1+z²[2r−l(3−z)]/r²；真EN*/E2*/scalar/Φ余式与fhat差返e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r。字面2(b−b*)=e2−2qW−qb，b*=Jb/2−Bpos+(Hb−1/2)Ω/2，无Hb/未知头逆；(qb,qW,e2)=(b−b*,FW,FP)保厚度。真权重/θA/fhat/EG及完整33原源沿有限差商双向替代，保原amplitude/支撑像/全部∞运输；不把纯位置必要式称有限或空，HBx0仍开，真N3位置行核续。三邻u0分歧4054真P13/H8/Ω续93b3真Dmean/Nw旧dgD²头/边两参；4050仅eta16，其纯支撑/ell/四源/30/Sy960/普通尾冻结，3971/3988尾不动。"
+    ]
+  ],
+  "indexEntry": "- **完整普通恢复／HB 零均值真二三 jet 与 mean 给全位置 b 线性式** — [R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)。原W、qb与精确二jet e2固定相减得2(b−b*)，只除原单位，无新头；完整理想等式保所有厚度。全33原源、真实fhat/EG、幅度、支撑及ordered RZ/∞按普通差商双向运输；数学0，删除b二次变量而未宣称位置有限或空。",
+  "logLines": [
+    "4057纯稿blob5bd2eeee50fc28a2a70f4b48213a8e791bbac0b2，14062B/474行，SHA256 3fded15c6e4a563c36baff297c2a2df0344eec9aa349e3d8c01cc29fc6c35a67。根全文与W的δc/δw/δt、E47的EN/E2/PBscalar/Φ余式、δf及e2确切倍率、全理想双向逐项手核；数学程序0。",
+    "原Tpos由t/c付、r=Tpos/q。qW=b²−Bpos=z²W*/(c²T²)+z²(1+b)δc；全W−W*差显示。真实E47减A47δf=(1−b)²α²T/(3z)·e2，e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r；所有倍率均已有原unit来源，保真实fhat−f=−c²EG/2。",
+    "b*=Jb/2−Bpos+(Hb−1/2)Ω/2；2(b−b*)=e2−2qW−qb，精确(qb,qW,e2)=(b−b*,b*²−Bpos,b*²−Hb b*+Jb)。不除Hb/Jb/判别式，不挑二次根，a0及一切nil厚度全保；本稿不依赖4055负权付款。",
+    "全部16P+11N+CB+4mean+EZ共33原源在b*普通代换，θA/c/a/t/fhat和EG全差保留，原幅度FPB及m定义、每个旧物理unit位置像、真实K/Sym5/无穷远全部双向运输。位置是否有限/空仍未决；后继真N3位置行与Dmean边模型独立核续，全冻结尾不动。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md",
+      "blob": "5bd2eeee50fc28a2a70f4b48213a8e791bbac0b2",
+      "sha256": "3fded15c6e4a563c36baff297c2a2df0344eec9aa349e3d8c01cc29fc6c35a67"
+    }
+  ]
+}

@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **完整普通恢复／HB 零均值真二三 jet 与 mean 给全位置 b 线性式** — [R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)。原W、qb与精确二jet e2固定相减得2(b−b*)，只除原单位，无新头；完整理想等式保所有厚度。全33原源、真实fhat/EG、幅度、支撑及ordered RZ/∞按普通差商双向运输；数学0，删除b二次变量而未宣称位置有限或空。
+
 - **完整普通覆盖／两个真实 B 行消平方坐标及共同三次头排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md)。原PB/PB1/EB保ε/ζ，得R0/R1及两真实D³头；完整共同头面由原Delta线性式和两二次式，不反其δ头生成两五次，模5固定10列adj常数回原，证明(2χ+1,3A−xc)=(1)。数学0，只付头理想、未付单头或一般J0。
 
 - **完整普通排除／HB 零均值整个负单位权 b=-1 面** — [R150-appendix-unit211-single-B-residual-zero-mean-negative-unit-weight-entire-original-mean-and-trace-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-negative-unit-weight-entire-original-mean-and-trace-exclusion.md)。原三mean与Λ依次付2z+3、x并给整个F=2x³+3x+4；真实G/D/d/f、全dual迹T0清为Tnum。完整模5三次商的五迹、实际D/d/Dd与短除给固定15列adj非零常数，回原得1∈(I,b+1)；只当前HBx0图付1+b，数学0，整HBx0未闭。
