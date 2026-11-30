@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T19:02:46.340468+00:00在公共Actions临时partial sparse clone真实git pull --rebase至069d1aa04fae5e03b7e3943b27bc1ba1f511faa4；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T19:02:51.264154+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a4c628ea8646610b49b4523a60a3c8558356469c；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，δmat=max_t min_A∈E(3) max_p|Ft(p)−AF0(p)|≥.2D（计材料滑移、扣含反射整体配准），δE>0；全t reach≥.1D，whole relative metric≤1e−6；同g/参/全t真加密至机器/原容差、多相整mesh。作者已删H/δhold，历史旧比值不能直接重命名。
 
@@ -184,3 +184,5 @@ root于2026-11-30T19:02:46.340468+00:00在公共Actions临时partial sparse clon
 <!--run152-r1193-whole-fixed-metric-joint-cartesian-->152 [实测](notes/run152-r1193-whole-fixed-metric-joint-cartesian-46475288499-1.json) 双README真pull e02ece0499a8e65c2132b11c722d8c95422ce308
 
 - **新规后旧run。** 148/150/151/152/153的15原job在18:49已全failure（Fit）；14note exit=null、无终场，150 signed无note。真实触发/末科学状态待原log，不补自然exit或称仍跑。保源参/预算/未返责任；同窗新solver先核δmat。
+
+- **R1211新标准。** 同闭体全τ=B/4，真两材料极点弦变给δmat>.9597/D0<4.70，整reach>.55/E3>0；全det/负K窄带/两帽圆领三Gram。余静态环两角函数实误差>.5，必须变真实空间返回，未全g；旧held只保短子路径。
