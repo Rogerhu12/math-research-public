@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：a0f6a1fc4f5571fe1f7b511ed63e96c7c4829d28**（2026-11-30 20:49:00 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
+**公开两README已检提交：d9a993be37df6da651023e424f3718c247ff9d73**（2026-11-30 20:52:34 UTC；API固定父头，已读比较中两README及本题无差异）。最后真实pull为81a092f157b0d7ea8660a8447a9eaf32d6be673f /20:28:03；环境恢复立即真实pull并查差异，不把API检查冒称pull。
 
 执行环境：20:32不可用，本地R1591提交结果未返回且未push，远端确认缺文件；根规8准许仅用小文本API，固定父tree及expected-head非force更新，竞争即重取头/规则并合并，CLI恢复立即pull。PAT只CLI，不入文件或API；root独占main。数学仅公开Actions，本地/JS仅文本与metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-full-P2-tail.md)、[完整open前态](open-archive-2026-11-30-before-deeper-three-adic-witnesses.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-complete-analytic-source.md)、[完整open前态](open-archive-2026-11-30-before-complete-analytic-source.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -16,7 +16,7 @@
 
 [R1592](results/R1592-original-deeper-three-adic-index-witnesses-at-53-and-8747.md)同指标p>9000时，原q53的真[9]坐标及d67两个Hasse非零值给d43/67/163的27|p+1；原q8747的Miller三降与两D₂六D₃精确给d19的2187|p+1。四固定线的k2全排、d19另排k3…6；仍须处理d19的k≥7及另三线k≥3，绝非主目标完成。
 
-[R1591](results/R1591-original-prime-seventeen-witness-excludes-first-three-adic-index-layer.md)同一个q=17在d19/43/67给基本判别式−d的唯一普通j，在d163给实际超奇j=8；原G约化均有九阶因子，故原素指标n≡±1 mod9。同指标p≡−1 mod3锁p≡−1 mod9，四固定线的k=v₃(p+1)=1全排。只属四固定线；k≥2及其它全部E仍开。
+R1591同q17的普通唯一j/超奇j8及原G九阶因子给四固定线p≡−1mod9，k1全排；更深界已由R1592推进，原完整证明及阈值保留。
 
 [R1590](results/R1590-original-reference-projective-nine-field-and-oriented-Frey-cube-classes.md)原固定PA[9]/H精确为H(∛U₀)：Steinberg/AS给三处导子9及实际Art方向，Serre–Tate与真复格Weil配对锁P_A=K₀κ(U₀)。因此原PF[9]自身就是三根z₀U₀^(−a₀−1),z₁,z₂，联合参考再添U₀；真度数27/81。a₀=−1及所有原p位零保留，未以这些域存在排原Z。
 
@@ -51,6 +51,8 @@ R1565–70原三二边/母下降、Gauss全P′、K″非齐次及全部r₀/P2/
 
 ### O4：实际两投影、全共链及整格
 
+[R1595](results/R1595-original-complete-analytic-high-source-and-p-power-return.md)原ordinary analytic完整收缩补齐h=p与p+j（1≤j≤m+1）：前者为−8pR_mθᵖλ₁ᵖΓ_(m+1)/5，后者为同T的完整高jet卷积，不能套跨p阶乘消失。2p由实际normal正合消，所有更高h直接从整FP的至多一个p分母截止。CM analytic只保j≡1mod3；static/常数帧/主化/twister/另一接口及whole I/pI仍待。
+
 [R1586](results/R1586-original-E-exact-normal-reference-and-fixed-P-p-power-scale.md)原actual E-exact参考由raw对偶点控制完整二p极，Cartier仍落V₃并被E_m全杀。精细H_N给RX=32a*/5、两核15/8及全Ξ/κΔ/old/top，但FP.10的真首ψᵖ子项是pH_N，只读γ_N RX模p；R1584§5已明确改作精细reader。原p+j高源/CM/static/两接口及whole I/pI仍须总收缩。
 
 R1584实际pure二p变化的全Cartier不变性：全Weil降V₃，l1高因子是Wr⊗η_fin，真E_m全杀。pRes(f₀ᵖα)=0是精细除p reader的变化；实际FP外系数已由R1586更正并恢复。
@@ -71,4 +73,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，继续同一固定母的3p/9p两端和良3四邻居，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p+j高源全段待核，CM/static/两接口及I/pI不删。O2由R1592转随规模增长的真实辅助位；R1594较大筛待核Fouvry固定进程原文，只能稀疏不冒称排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
+O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，继续同一固定母的3p/9p两端和良3四邻居，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删。O2由R1592转随规模增长的真实辅助位；R1594较大筛待核Fouvry固定进程原文，只能稀疏不冒称排空。所有原p进零保留。最后真实pull20:28:03，环境恢复立即pull；O0–O6全OPEN持续。
