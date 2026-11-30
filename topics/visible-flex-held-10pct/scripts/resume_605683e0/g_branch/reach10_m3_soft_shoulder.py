@@ -76,7 +76,10 @@ def one(a):
     raw=joint/prior['raw_return']['file']
     with np.load(raw,allow_pickle=False) as v:x,y,p,scales=[v[k].copy() for k in ('x','y','p','pscale')]
     old.initial(p);ob=breaks(old.flow(p[0]));newfiles=dict(oldfiles,profile=profile)
-    model=make_model(options(newfiles,prior));inlet=model.initial(p).copy();nb=breaks(model.flow(p[0]))
+    cut=dn.read(oldfiles['port']);cut['cut']=dict(cut['cut'],_prefix_bridge=newcfg['prefix_bridge'])
+    cut['_sha256']=dn.hashfile(oldfiles['port'])
+    model=type(old)(newcfg,cut,prior['gauge_q'],prior['modes'],prior['angular'],False,prior['warp_reference'])
+    model.bcweights=old.bcweights.copy();inlet=model.initial(p).copy();nb=breaks(model.flow(p[0]))
     if (len(nb)!=len(ob) or not np.array_equal(model.pscale,scales)
             or not np.array_equal(old._core.coefficients,model._core.coefficients)):
         raise ValueError('Different physical knot type, control scale or initial support')

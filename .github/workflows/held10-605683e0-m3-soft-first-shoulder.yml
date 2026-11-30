@@ -73,7 +73,7 @@ jobs:
           python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$b/recovered-source"
           python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$b/recovered-source" --dest "$b/runtime-source"
           python "$s/resume_m3/multistage_flat_profile.py" --source-topic "$b/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$b/multistage-source"
-      - name: Solve the unchanged fixed G with new first-shoulder lengths and all actual 64 by 44 disk responses
+      - name: Continue the same installed material support class into the softer first-shoulder metric
         uses: actions/github-script@v8
         with:
           script: |
