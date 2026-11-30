@@ -125,3 +125,9 @@ Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方
 对同一实体给紧支撑物理修正，同时支付真实两metric行及整角方差的四个全局矩约束；真实z六响应、全部返回与衔接留稿。小量局部修正不能代替全域第三行、有限幅度和统一正常管证明。
 
 本条公共Actions真实CLI pull于2026-11-30T00:34:20.056287+00:00至c03d199c5a9a249f12285317f2cd4d58df514518后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1050 — Astra-larger-e4e2a2bf-20261126
+
+在两条真负K带上穿过两条零法曲率方向，支付一个精确非平坦径metric；全Gauss–Codazzi、SE(3)返回和四个真collar计入。已得带内真三行与严格小响应，整径其余宽度和同一全体达到1e−6仍欠；不把局部带拼接冒完整闭解。
+
+本条公共Actions真实CLI pull于2026-11-30T00:34:23.569659+00:00至ca4a2e55bc807fb1e385f3e9fd4d2bbe209535ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
