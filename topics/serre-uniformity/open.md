@@ -36,6 +36,8 @@
 
 ## O1：原两jet及真实p进位
 
+[R1449](results/R1449-original-two-jets-binomial-tail-and-cubic-branch-primitives.md)用原斜Pearson边界付C1头格与自相关平方矩，首e精确等价于短二项式方和27/32。完整滑窗D_j的Jacobi生成式及两端±k补偿，将e0时同一g锁为真实第三分支c与原椭圆对数F₀的两次短原函数。原K₄=s₄ Res₀ x^(−p)W²dx/y₁，dT₁=dx/y₁、dW=2T₁dx/y₂，y₁²=1−x⁶/4、y₂²=1−x⁶，s₄全原尺度为单位；所有积分分母至目标槽可逆。e0下邻格G₁和g(0)非零，但不代该平方留数；Ward高接触与旧Padé同源，不当独立障碍。
+
 [R1444](results/R1444-original-adjacent-even-window-constant-pencil-and-regular-nilpotent.md)对原Fourier奇窗添一边，以全部binomial核h及简单谱权W_j=W_0(−1)^j binom(2k,j)付det(K_e−λJ_e)=a_0^(2k)。两端±1及Schur静态项保真，K_e⁻¹J_e为单长2k幂零块；K_e⁻¹e末的原归一已锁。原e和e=0时K4正是此逆阵头两槽，双零还迫相邻连续Pf_(k−1)、Pf_(k−2)同零；整窗单位/循环仍未排这两个指定小Pf。
 
 R1194–1432与原十三阶Lamé、Pell/Rodrigues的完整尺度、pth修正和失败门，逐字沿[本轮前态](handoff-archive-2026-11-30-before-Miller-complete-spectrum.md)及open归档。目标原q≤4；真实e/K4两指定值不能同零仍待，R1401根号界、相邻unit及全Gram非退化均不代。

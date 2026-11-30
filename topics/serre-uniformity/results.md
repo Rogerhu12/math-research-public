@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原两删行的完整平方矩与真实三次分支原函数（已证明等价读取）**：[R1449](results/R1449-original-two-jets-binomial-tail-and-cubic-branch-primitives.md)用原斜Pearson边界付C1头格与自相关平方矩，首e精确等价于短二项式方和27/32。完整滑窗D_j的Jacobi生成式及两端±k补偿，将e0时同一g锁为真实第三分支c与原椭圆对数F₀的两次短原函数。原K₄=s₄ Res₀ x^(−p)W²dx/y₁，dT₁=dx/y₁、dW=2T₁dx/y₂，y₁²=1−x⁶/4、y₂²=1−x⁶，s₄全原尺度为单位；所有积分分母至目标槽可逆。e0下邻格G₁和g(0)非零，但不代该平方留数；Ward高接触与旧Padé同源，不当独立障碍。
+
 - **同一原尖的三原像、完整去极范数及反向临界行（已证明必要式）**：[R1448](results/R1448-original-connected-three-preimage-norms-at-the-same-Tate-cusp.md)在同一原Z位以三同源图锁唯一p挠原像Q_c=V_u+D和真实Frey连通二标记c；j(F)t(D)^6给[t(D)]=[2/p]。先在特征零去极再作µ3平均，付非连通M_(p−2;jk)=M_(p−3;jk)=0和完整两行3M_(p−2;cj)=−2H₁+8n[2]、3M_(p−3;cj)=−2H₂−8nH₁+8n²[2]。原权3反向六位临界det已付，权2此证明仍缺号。固定Mordell H₁/H₂由满导子p的Robert指数生成非零，H₂=ρ_p C_−2且ρ_p≠0；同尖h=3nν给实际跨行(QM.5)，所有全球比例/本位零与τ0保留。
 
 - **原 CM 主部与双标量 Cartier 像判据（已证明等价式）**：[R1447](results/R1447-original-CM-principal-parts-two-scalar-Cartier-image-test.md)把f在原G=Γ∩imQ上恒零严格等价为双标量同余：X=1−B、q=Q(1−X)、w=−⅓∫₀ˣt^(2k)q²，R=[B⁻¹q⁻³]_<k+ρX^k+σX^(k+1)满足原常数补偿，再[B^(2k)qR]_≤2k≡λX^(2k)w^p modBq，λ≠0。三CM相位1/3、全部SS含b0及∞保真；SS简单u⁻¹主部单射已证。S=B⁻¹/³q的Gauss递推付s_k/s_(k−1)不双零，ρ/σ只一自由。完整X→X^p保；同余无解、whole-MW/I/pI及低digits仍待，未据方程数排除。

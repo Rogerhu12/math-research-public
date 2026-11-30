@@ -64,3 +64,10 @@
 - 权3反向临界全六位sign/Frob/Γ保，权2该证明不适用；固定Mordell满导子p的全部Robert平滑/JKPSZ给H₁/H₂全球非零，H₂真实圆分线和同尖h=3nν齐全，局部全split及零标量未排。
 - H/open前态逐字存档并缩短入口；记录piecewise connected-line不能当单个Q-only参考消SS。R1447已推d41f57ef；继续六层原标记/两jet与Ω总补偿，未作数学程序，全部OPEN。
 - 本push规则：2026-11-30 03:45:47 UTC预写读取main c54922dd97c71e44d4ddeaa554f96c0c54952187；本次依次比较47提交/66文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1449 原两读数的真实三分支
+
+- 根核aec28f全稿；原C/J/T自伴、斜Pearson端项和d₀=0例外齐全，f=T⁻¹J1的两补零边、二项式短尾及CT z^(4k)=0均保整窗范围。
+- e0的G_k/G_N/G₁、两±k最高频补偿逐项进入有限Euler式；原F₀与三次变换锁同一W，Jacobian的(1−w)^(p/2)在目标槽仅常数。K₄完整s₄由原v₁而来，不用邻格unit替换留数。
+- R1448已推94b515a0；全部纸证，不新增运行。继续原第四留数的双探针全局桥和Cartier、六层同Z及Ω补偿，全部OPEN。
+- 本push规则：2026-11-30 03:46:24 UTC预写读取main 94b515a0fba86ecf6794577086114e6cf68342f9；本次依次比较0提交/0文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
