@@ -159,3 +159,7 @@ run46386195179/job141737022318/head916d4bb581be65832af215721c81ee52ffda1743自�
 ## 2026-11-30 09:26:01 UTC｜R935共享圈真实平移的完整解析式
 
 原[results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)前三节逐字保留，追加完整证明：径五次位移为三次Hermite速度的原函数加R_i S5，S5'''与线性正交且平方积分720，故角平均相关能量恰1440π Σ|mean(R_i)+b_{i+1}−b_i|²/h_i^5。两端b=0下唯一最优差分为h_i^5 Σmean(R_j)/Σh_j^5−mean(R_i)。圈位置真实改变、其他五个微分迹不变；结论只针对新增位移的逐格径三导，不对仅C²父形索取三导，不声称整壳曲率下降。本条纯解析，未作新科学数值。H后继可直接使用该方向，仍按实际整个壳接收。
+
+## 2026-11-30 09:35:20 UTC｜题README新reach≥0.1D立即应用
+
+真实CLI publisher run46391032586在09:29:54发现题README变更而未推送72c7a49…，0科学量；根99c5ad8d…不变，题由d0432faf…变ac6f84d6…，仅差异在77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过：完成3及中间清单reach从.03D提高为.1D。所有子代理已通知，新求解按新目标，旧计算保原范围。该失败轮旧receipt未保存停止前的本地rebase后commit，不能补造；本次重新真实pull并记录。改共享.github/workflows/visible-cli-publish-reviewed-topic-during-outage-20261128.yml的已读题blob，并在检查前保存每轮实际pull的commit/blob，使未来规则变化也留完整记录；非快进仍立即rebase再推，不跳过差异检查。未发布R938整壳9件保原staging，待新.1D配置替代，不触发旧门科学。
