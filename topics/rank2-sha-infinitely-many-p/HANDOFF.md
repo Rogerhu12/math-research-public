@@ -11,8 +11,8 @@
 [前9848B完整H逐字归档](HANDOFF-before-second-circle-and-full-relaxed-module-20261130.md)，含全部前档、来源、真实读点与未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open在[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 21:35:42 UTC，main be800354d4b4932b2bde163fe01c586466e9ca9b。
-- 私库2026-11-30 21:35:50 UTC，main 5c19881df0da683318ecbc64c6d4228a7f62a0d3。
+- 公开2026-11-30 21:39:31 UTC，main 944b0ef2b44dc82c62904302f3d50632a9e54862。
+- 私库2026-11-30 21:39:36 UTC，main 052e333f330896ef94ec0d62fe3879ee0c55d6fd。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -35,7 +35,7 @@
 
 [原完整积分轨](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)保Artin/wrap/face；w先仅finite cohom，xyw经usual及pn²真整同源成点，M_mix=Zp[G]Z+ZpQ,nQ=UsUtZ。Nt w/xw真点、完整coaug模型相容；NsW=nW−Q−NtW只付modn的U点，未付C1下降。完整parent FS在全old标φ=0，R1冻结全零；两块后新r整parent及高差分恰p^m，非原R0消失。
 
-[无损低jet](results/R1084-lossless-low-jets-of-every-original-mixed-usual-class.md)：**系数E[n]上**任意实际A且xyA全usual⇒corA=0、两ordered secondary同标量。[精确系数范围](results/R1084-exact-coefficient-bound-for-mixed-usual-corestriction.md)：B>m时不能外推；真C0紧Selmer v0的res满足yA=0、cor=nX1精确阶p^(B−m)。I/I²为(Z/p^min(B,m))²，非Z/p^B自由。
+[无损低jet](results/R1084-lossless-low-jets-of-every-original-mixed-usual-class.md)：**系数E[n]上**系数E[n]上任意实际A且xyA全usual⇒corA=0、两ordered secondary同标量。[精确系数范围](results/R1084-exact-coefficient-bound-for-mixed-usual-corestriction.md)：B>m时不能外推；真C0紧Selmer v0的res满足yA=0、cor=nX1精确阶p^(B−m)。I/I²为(Z/p^min(B,m))²，非Z/p^B自由。
 
 [全split transvection](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)：r全裂L，完整D_r源cor=CλZ(λX2 X1−λX1 X2)；sing可邻两素差、xy后六处非零，零sing项真全local零。[整C0 usual](results/R1084-the-complete-first-axis-usual-source-from-a-split-transvection.md)：冻结整个真实compact v0轨（仅I_s v0为点）、保X2/Z；逐旧R1子集faithful π_i z usual、π_i²成点，全根反演与高系数下降得A0整usual、r全local0、norm unit X1。原全U α mixed-usual未付。
 
@@ -46,3 +46,5 @@
 E389 SS Cartan bad迫全FixSum(B)=0而C²(Bf*)≠0，原trace/反向对应仍欠；O7/E17/E63/R295S/固定有限族/306图1156格等原门保open归档链。主目标未完成，继续原h1物理格/全CM周期、真近邻域usual约束与双轴原R0方向。
 
 [同圈二阶Heegner类](results/R1084-second-heegner-derivative-on-the-same-split-ring-circle.md)：整D₁点除pᵇ使D₂真下降。旧源、一次除类、二阶类在同Frobenius读作(P,0)、(U,JP)、(0,J⁻¹U)，末项增强本原。
+
+原单、双、三分裂圈的整点导数给出两符号完整放松 Selmer 基，并生成整个原有限群环模。

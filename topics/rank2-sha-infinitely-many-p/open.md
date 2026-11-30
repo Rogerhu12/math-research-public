@@ -149,3 +149,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一rank-two split Frobenius在两个素位联检全部保护方向，逐理想系数正合给完整原Heegner类唯一除pᵇ。真实全域核心、单位有限数组及未消奇异数组在同一位同时读出。 [完整证明](results/R1084-integral-division-of-the-entire-rank-two-split-frobenius-class.md)。
 
 已证明：在同一split圈由实际整点除得D₂全域类。逐项计算第二除层及固定Frobenius，奇异数组恰J⁻¹U并有单位坐标，原两处方向和完整局部费用均保留。 [完整证明](results/R1084-second-heegner-derivative-on-the-same-split-ring-circle.md)。
+
+已证明：负三角的完整带号和是非零 Mordell–Weil 点，正三圈补各新奇异方向；理想旗与群环底座证明整个模自由秩 2d，同步覆盖各商。 [完整证明](results/R1084-complete-split-heegner-derivatives-generate-the-full-relaxed-module.md)。
