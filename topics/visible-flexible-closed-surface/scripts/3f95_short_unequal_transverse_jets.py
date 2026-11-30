@@ -152,16 +152,19 @@ def fixture():
     a=Surface(10);b=Surface(14);xx=np.array([0.,.03,.111,.148,.259,.337,.401,.42]);yy=np.array([-.0388,-.009431,0,.0047,.01018,.02317,.0369,.0388])
     y=a.evaluate(xx,yy,.62);z=b.evaluate(xx,yy,.62)
     qerr=max(float(np.max(abs(c-d))) for c,d in zip(y,z))
-    fd=[];h=3e-7
+    fd=[];fd_coarse=[];h=8e-8
     for dx,dy,idx in ((h,0.,(1,3,4)),(0.,h,(2,4,5))):
         A=a.evaluate(xx+dx,yy+dy,.62);B=a.evaluate(xx-dx,yy-dy,.62)
+        A2=a.evaluate(xx+2*dx,yy+2*dy,.62);B2=a.evaluate(xx-2*dx,yy-2*dy,.62)
         for k,j in enumerate(idx):
-            fd.append(float(np.max(abs((A[k]-B[k])/(2*h)-y[j])[:,1:-1])))
+            coarse=(A2[k]-B2[k])/(4*h);fine=(A[k]-B[k])/(2*h)
+            fd_coarse.append(float(np.max(abs(coarse-y[j])[:,1:-1])))
+            fd.append(float(np.max(abs((4*fine-coarse)/3-y[j])[:,1:-1])))
     hold=a.evaluate([-.109,.108],[.00465,.00485,.00505],.16,True)[0]
     hold1=a.evaluate([-.109,.108],[.00465,.00485,.00505],2.31,True)[0]
     H=float(abs(hold-hold1).max())
     if not(qerr<1e-6 and max(fd)<5e-5 and H<1e-12):raise ArithmeticError((qerr,fd,H))
-    return dict(native=EXPECTED,orders_10_14=qerr,position_and_derivative_fd=fd,grip=H)
+    return dict(native=EXPECTED,orders_10_14=qerr,coarse_fd=fd_coarse,position_and_derivative_fd=fd,grip=H)
 
 def observe(nx,ny,nt):
     source=Surface(12);seed=source.s
