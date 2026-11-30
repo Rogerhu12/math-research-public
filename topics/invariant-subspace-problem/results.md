@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **新 FIRST 登记／整 Gamma0 的全十五来源与固定八源普通纯 x 覆盖** — [4031登记](notes/2026-11-30-unit32-entire-gamma-zero-fixed8-FIRST-registration-8542.md)。854行源/463行输入全文根审，登记前0调用；固定一次S^deg(g)，实际分母全清回15个原标签，未知纯x因子全保。120s/1GiB/135，待实际结果。
+
 - **纯普通二 jet／单 B 零均值图的负半权排除与 marked 根单位** — [R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md](results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md)。同固定K的真实Q/U与自极一jet付H′(B)和真实φQ″；完整covariant二jet付2b+1及真实切向alpha。精确e2旧尺度与Z−R差来源保全部厚度，H另一marked根S与A/B/C/Z/R全分离，当前图判别式付；未称HBx0整空，0数学执行。
 
 - **纯普通恢复／整个 Gamma 零面的两参数真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)。保完整P0/Gamma/Delta及奇偶恢复误差，D由真Delta恢复、K自由；真实PB/EB常数闭6x−5面，再用实际P2/3恢复自由平方V。全十五原值保留，八剩余来源K度≤4，无chi/D−1/未知头逆；未称Gamma0空，0数学执行。

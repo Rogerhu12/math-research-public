@@ -437,3 +437,9 @@
 - 根实际读取4f426§2(8)(13)的exact e2 H(R)单位、3da§4(7)的U=YV和c43§2式5前的Y(Z)原Z−R差单位。固定K随markedR适配frame同时运输，原B常数列尺度求导不漂移；自极一jet及真实trace给H′(B)、φQ″原单位。
 - 完整二阶covariant P/N含U二jet及所有一jet误差，N(1−eB)=bf(2b+1)/2、D²P(gB)[e,e]=0，真Lambda factor给ΛφZ2+2bflz(2b+1)α²∈I。逐原单位只支付2b+1/α，2b−1等未知头仍保。
 - 首一H的S=−h1−B保完整H(B)误差，原HA/HBHC/无基点与Y(Z)单位付S对A/B/C/Z/R全部差；H和同根三次判别式仅当前HB图付。下一同K/S真实位置兼容继续，未称HBx0全空或普通ISP完成。
+
+2026-11-30 19:14 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4031新FIRST源1ec2effdff563ae4b38207f34b6932251bf58d53/29516B/854行/SHA256826fcb6c3433b4f5e58e6a5b5708d1e252e30545682a556c1a56511b0e2bdffb，输入091e2cbe69d1f76c83d2d6315b7ae51d57a9edb5/15523B/463行/SHA25628458772b49291db554af830fd24700c5f192c16ab3b21d5eb3bee009526dbda，0预执行。
+- 根读全部新增1–454/583–854和输入463行，逐字符确认旧4019 Rat79–145=新84–150、完整Loc/物理315–442=新455–582；旧631行源已全文核。4029全部恢复真误差、P2/3 CV和实际五支持正确，全部15自由Quad先成再固定8扫描。
+- 唯一目标S^deg(g)，S=x c g R2(6x−5)num(VGamma)，Vnum仅凭4016真t单位付款；所有未知QQ(x)清算因子Dclear保，15 NUM及实际DEN/RAW/Rat/Quad逐项返，非恒C只必要覆盖。无chi/D−1/新K头或未知x逆。
+- 一次120s/1GiB、外135，START后导入/定义/物理/扫描/返回全计时，发布后再实际pull检查两README再入口；待run/job实际记录，任何资源未返回尾冻结，普通ISP未完成。
