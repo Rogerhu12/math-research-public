@@ -608,3 +608,8 @@
 ### R1084：完整校正像的真实 heart 与 simple-pole mass（2026-11-30）
 
 原β(v)=C²(B_v f*)是保全部水平项的Fp线性G-equivariant映射，β(1)=0、β(I)≠0迫M/k1整嵌入，β(I)在唯一简单socle U；故所有G-equivariant old permutation P(1)投影及真实Borel平均都杀该向量。实际b′=(qj(q))⁻¹ΣI_i^(p−1)K_i满足N_Hb′=1、仅simple SS极点，保每个完整bad固定点标签的原算术mass。真实U内二次Cartan tensor为0，而(p−1)次tensor在有标两线差上的值−(q−1)(q+1)/p为单位；A_T=y^(p²)−y的真实高角测试经双Cartier仍在低极窗。该有限tensor非零未被当作原完整迹非零。 [完整证明](results/R1084-corrected-native-heart-and-simple-pole-mass.md)。
+
+
+### R1084：原全部标签的群环迹与实际 P(U) 包络（2026-11-30）
+
+同一proper标曲线W=H⁰Ω(SS)由真étale H-torsor及H⁰O(−SS)=0付N_HW=W^H，故为R=Fp[H]自由并G-projective；已嵌入的M/k1实际包含在一个P(U)直和项，选择该项尚非算术对应。原mass给A_B=Σ_h hU_bh⁻¹，真实系数公式[σ⁻ʲ]tr_R(A_B)=Tr_Fp(σʲU_b)无除p。一个共同全CM/Cartan ensemble保所有T′×H标签，bad迫每个T′字符部分的整个R-trace零；normalizer使tr_R在σ↔σ⁻¹下odd。U^T′=XR/X^(p−1)，真实Cartan word Δ^((p−3)/2)(σ−σ⁻¹)=−2I付极端线。已有A_B(f*)≠0仍不能代替整个群环迹非零。 [完整证明](results/R1084-complete-group-ring-trace-and-actual-heart-hull.md)。

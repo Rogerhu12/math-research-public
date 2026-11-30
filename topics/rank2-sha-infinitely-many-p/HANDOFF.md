@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 8e5ae8b0403fbe7edfc80610b2934affe6f73109；私库 0c4a494fbb80df139345084197ff16755e98d37a；2026-11-30 11:01:44 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 11:01:43 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 2de9ed1e9dd09e3fe1c7afa4614116ee5d13e1bc；私库 a2181b4b6f8c8890fcc0eea08b9d20c17224718d；2026-11-30 11:04:02 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 11:04:01 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原指标与完整 first carry
 
@@ -35,7 +35,7 @@ API读取（非pull）：公开 8e5ae8b0403fbe7edfc80610b2934affe6f73109；私�
 [全fine残数/PIM](results/R1084-full-level-residues-and-actual-permutation-summand.md)以DR/Ribet图格排整个Ω(SS)_m残数；t_i=e_m(K_i f_i)嵌并分裂M=k[P¹]，不假C保该副本。
 [紧极阶](results/R1084-native-short-quotient-and-compact-pole-bound.md)原J短指数2p−3，真RC给H≤3p+2；b_H H≤4p+1，全部横项≤2p。degree2真实O(−SS)/Ω(SS)，degree1O(−5SS)。[原H真作用](results/R1084-native-second-function-actual-cartier-operator-value.md)唯一Tate卷积给每预定m≥2实际C^m(H_I f_*)≠0。
 [完整水平Cartan回接](results/R1084-complete-horizontal-cartan-reader-nonzero-action.md)：全sw整Hecke序择ℓ_D使Σ_all KℓFℓ=0；真正regular Cartan结构fixed-fiber=1，完整校正B的fixedsum就是bad原关系。p′ nonsplit Cartan平均只消已证全线和，付C²(B f_*)≠0及N_H C²(b_HB f_*)≠0/free H轨。**指定非零算子值仍不是非零算子迹。**
-[原heart与simple mass](results/R1084-corrected-native-heart-and-simple-pole-mass.md)付β:M/k1真嵌入、β(I)在U；任何G投old P(1)严格0。实际b′=(qj(q))⁻¹ΣI_i^(p−1)K_i仅simple且N_Hb′=1，完整bad固定点和不变；Z₂=0、Z_(p−1)真非零。283e群环全迹/真实U hull待根审；R=Fp[H]实际全系数迹非零仍待付，禁止任意挑副本矩阵元替trace。
+[原heart与simple mass](results/R1084-corrected-native-heart-and-simple-pole-mass.md)付β:M/k1真嵌入、β(I)在U；任何G投old P(1)严格0。实际b′=(qj(q))⁻¹ΣI_i^(p−1)K_i仅simple且N_Hb′=1，完整bad固定点和不变；Z₂=0、Z_(p−1)真非零。[群环完整迹及真实U hull](results/R1084-complete-group-ring-trace-and-actual-heart-hull.md)以O(−SS)无H⁰/étale双对偶付whole W为R=Fp[H]自由、G投射，β(M/k1)在实际P(U)直和项但不指定算术投影。对A_B=D C²M_B有[σ⁻ʲ]tr_R(A_B)=Tr(σʲU_b)；全bad标签迫每T′χ的整R-trace=0，normalizer使其odd。真Δ^((p−3)/2)(σ−σ⁻¹)=−2I仅选U极端线，仍须真实反向对应使某迹系数非零。
 
 ## 旧门与执行
 
