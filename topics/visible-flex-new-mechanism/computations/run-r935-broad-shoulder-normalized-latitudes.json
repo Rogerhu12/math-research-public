@@ -503,5 +503,6 @@
     "id": 15346725157,
     "size": 1196383,
     "sha256": "f7febed8c21cba91c4aac32ff41ef4a4fc7f9f38e2f2d659c9e1a881c3066013"
-  }
+  },
+  "implementation_revision": "Name candidate list separately from the canonical JSON encoder"
 }
