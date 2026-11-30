@@ -49,3 +49,7 @@
 见 [完整证明](results/R937-short-double-normal-chords-and-a-complete-closed-shell-reach-test.md)。对紧致无边界C²曲面先排不同材料点重合，若全域主曲率绝对值≤1/r，则reach≥r等价于没有长度<2r的非零双法弦。证明从最小两序法球商导出双法弦；真实诱导路径上界U<πr可直接排短对。更强的全域曲率K≤1/r给U<[2π−2arcsin(Kr)]/K。有限选点、单动环和局部胞均不授整壳reach。
 
 对实际29+5=34形状启动区间六迹/受限Bernstein胞，而非迁移独立30形状记录。原主续在首NumPy布尔记录时失败，最小原生JSON修正保留原物理目标和全部有号约束。
+
+## R938：两端真实Cartesian单场与统一正角钟
+
+见 [完整构造](results/R938-one-hard-end-Cartesian-field-and-one-angle-clock-on-each-buffered-bridge.md)。原两缓冲g和恒γ=.08保持固定，每桥共同真硬端位置/径切向/径加速度定一个Hermite场；所有新增Cartesian基两端二迹为零。单一正平均密度的角钟与尺度同时在端部二阶消失，继承共同角导及混导。真实锥接口用同一邻接单元的有限六迹，另测其与原连续解析锥的差异，不把有限值声称成解析身份。原第5提案90系数只用于新物理种子，完整新壳重新测全部Gram、两套全orbit与直径。本次同时只修已失败双序消费者的JSON布尔，不重复旧科学量。
