@@ -359,3 +359,6 @@
 
 - **R938 非共顶整带与真实两端角**：公开visible-r938-nonconical-oval-and-both-attached-wings.yml，真实711空间方向，384末母线重新读本态有限D。**R940C 独立大形**：公开visible-r940c-tilted-latitudes-and-free-spatial-shoulder.yml，从零单独计数，有限倾圈后同run释放非圆全域。
 - **R935 两条实际可积高度**：[H10真实44+2=46](notes/2026-11-30-r935-two-integrable-axis-height-changes-on-the-retimed-waist.md)，1451540982678ns、0全门，单轴有限下界不排一般三维。
+
+- **R940B 联合真实空间与两个正材料坐标**：公开visible-r940b-minimax-and-two-positive-material-coordinates.yml，joint同时保新图前的真实旧几何点。**R940C真实8空间3图**：[两步肩回接及两曲率源](notes/R940C-two-upper-shoulder-spatial-steps-and-the-two-real-curvature-defects.md)，η.4064/κτ1.035仍不合格。
+- **R935 固定整平面修形的必要条件**：[单轴论文新增Darboux极化矩阵与定性近似排除](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)，尚无该批实际矩阵的严格排除证书，不限制全部三维场。
