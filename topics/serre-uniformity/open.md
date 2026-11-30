@@ -1,8 +1,8 @@
 # 未解决的问题
 
-**主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
+**O0–O6全OPEN，未达README完成标准。** 须完整证明全部无CM E/Q的绝对Serre常数，或p→∞完整反例族。有限窗、条件、单盘或四固定点均不足。
 
-[完整前态](open-archive-2026-11-30-before-actual-centre-top.md)逐字保全部旧公式、来源、运行 pins、零支及历史链；[HANDOFF](HANDOFF.md)记同步。已登记项不重算，以下压缩不撤任何条件。
+[完整前态](open-archive-2026-11-30-before-balanced-rank-zero-packet.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
 
 ## 原最低型：准确未付入口
 
@@ -24,33 +24,19 @@
 
 [R1063](results/R1063-original-Hecke-and-Hodge-graph-annihilator-family.md)已付全Hecke消MW与真辛商，最低两jet单位仍开；[R1058](results/R1058-original-Cartier-resonance-and-complete-lowest-residue-source.md)已付完整全根留数与最多七阶jet，其实际非零仍开。R1045/47的本原与共同零重数不代最低单位；R1057只关闭原X₁指定47深盘，不代full47或一般p。R1018–56全部原尺度、forcing、矩阵、旧来源和精确公式逐字保于[此前open](open-archive-2026-11-27-before-local-QC.md)，不重算已登记项。
 
-## O0：完整一般 p；原规范来源与实际未付门
+## O0：原一般p、固定四点与全局门
+
+[R1490](results/R1490-original-rank-zero-reciprocal-torsion-packet-and-deep-integer-test.md)四半点的二挠符号配平将倒数v标记包H_b(R)真下降至未扭E₀/K₀自然模。全部坏位/原Z赋值及每p位浅1测量已付；H_f恰浅测量核，E₀秩0/Sha有限给全球H_b(R)=−tH_b(T₃)。参考平面维2，不假τ/c₀非零。原同Z位保v₀、ε_S、g(V)及p/π的完整Frob式；三真奇临界由整数Q_i递推，必要p b_(p²)−b_p−p b_(p²+p−1)≡0 modp²。未证四t在全部大p违反。
 
 [R1485](results/R1485-original-rational-two-torsion-translate-and-prime-five-obstruction.md)同一有理二挠平移给C_p=tD_p、B_p(G+T)=(t/3)D_p，t=3/9/21/231；D_p与Z及6dt互素，支撑阶2p/原Z阶p严格分离。除法多项式比例及真二同源分母Z^p(t/3)D_p完全付清，固定因子和新D_p不能借非整首项EDS结果消去。原六标记像落±G+2M(Q)，奇平移有二挠分量；更强地，所有四个指定平移j在5的迹集合与原A_d不交，排其任意twist的模p同构。原四完幂分支与全部E仍未排。
 
 [R1482](results/R1482-original-odd-Kummer-values-by-two-degree-n-polynomials.md)原H_e/H_l在全函数域作真正Frob下降，保B的全部Leibniz缺陷及μ₆极界，唯一降到次数n的S/L。原点K_p0消去q_p(3)，两读数同零iff 2L=A(J+1)B_n³、2CS=2B_nT−A(B_n+2L)，J=A³；B_n0仍保且迫L=S=0。全部系数仅有限调和和与向下递推，不用τ或c非零，四指定A同时满足仍待排。
 
-[R1480](results/R1480-original-division-polynomial-operator-and-class-three-ramification.md)以全部素于p乘法迹、μ₆权及原T₆规范证明全函数B^(p−1)∂^(p−3)X=K_p=(Φ−1)/p；未只复述固定点值。真h′=H(Q)+H(P)盘的p次系数由K_p(P)=0消去，τ非零的第三跳在V²≠A为2p³+1、V²=A为p³+p+1，原Heis跳及Herbrand运输全保；τ0全split，未排任一完幂分支。
+R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的类4在p恰读H(P)，OR.4双零等价局部分裂；未歧大群存在不矛盾。R1474同三原像的全中心/Norm和固定S₃秩2不代指定原谐权；R1469–70有向/奇平面的真实维数与同Z Frob不使偶关系核平移稳定。R1465rank≫p和R1466全l谱、近socle维5只按原范围消费。所有原τ0/c1/高B零支仍保。
 
-[R1479](results/R1479-original-divided-point-class-four-extension-and-exact-odd-local-test.md)在同一[p]Q=P上，以s、H(Q)两实分量及三个F_q(Q)−F_q(P)构造真自由类4指数p群，阶p⁸；s、H(Q)+H(P)给类3阶p⁵。p外全未歧，τ非零全惯性；τ0类3在p全split，类4当地恰原H(P)平面。原OR.4两值全零iff类4在p全split；否则当地阶p²、唯一跳2p+1或p+2。函数模I层3/1与Galois对偶5/3严格区分，不据未歧大群存在宣矛盾。
+[PL有限共同根结果](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)已否一般SS互素：p659无Fp点、p743有真Fp点，均非四A；run46371323045/job141688574632至743停止。只能继续四个固定A及原PL.2，不能改输入为generic互素。旧R929/R1154与本probe不重跑。
 
-[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-outcome.md)公开run46371323045/job141688574632，source5e25b5445c88ee2646eaaf4f6416b9fe869e32db；32素数至743即停：659的共同根不给Fp点，743给x460/A118/Y²260的真Fp点，均不匹配四固定A。一般SS同标记互素路线已否定，后续必须原四A及PL.2；不把有限证据或模p匹配当完幂。输出hash在札记，不保存数组。
-
-[R1474](results/R1474-original-three-preimage-regulator-and-marked-central-breaks.md)保真实[π]三原像及[2]四原像，准周期乘积分别为V³−3AᵖV−2Yᵖ、V⁴−6AᵖV²−8YᵖV−3A²ᵖ；两个非固定原像W必非零，三低阶种子至少两非零。τ_P≠0时同一固定S₃域的单位在每个p位读数秩2，三个中心在同一除点域中独立；唯一小跳线三倍为s_P−(1−c)V[u₀]/(3h₀)，其余大跳p³+1。全部三p位同时底扭至小跳iff V0（τ_P≠0），由原Norm总迹6τ_PV锁定；τ0、c1及高B幂零支均保。
-
-[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-method.md)将原W(P)=0与同点Legendre SS条件写成x=t²上的G/L gcd，只公开Actions检查p≤2000、11 mod12并在首个Fp点共同标记停止。空窗不外推，命中不等于四固定A完幂；旧R929/R1154及Cartier窗不重跑。
-
-[R1472](results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md)同一[p]Q=P的H=E(Q,Φ(Q)^(1/p))/E真为阶p³指数p Heis；Φ(Q)全部有限位为单位，p外未分歧。τ_P0使所有p位全split，τ_P≠0使全Heis全分歧；L/E唯一跳1。中心H/L的下跳W(P)≠0为p³+1，W(P)0为p+1；H/F正上跳分别(1/e,1/(p−1))、(1/e,1/[p(p−1)])。小跳用真实温和角色s≡p+1 mod e及Kummer过滤排p倍，未以未化简Taylor深度冒认。两支均未排。
-
-[R1470](results/R1470-original-oriented-division-factors-and-mixed-Weil-commutators.md)在同一E=Dk的真[p]Q=P及p²挠点域M中定义全局有向Z_v。G=K_P⊕K_T，混合Weil交换子按v加性单射，故有向族模底域像恰维2；Z_v+Z_−v准确返回原u_v，不能据有向非零排原偶零。原a⁻²/a⁻²p限制仍单射。每个同Z位的真Frob为(by,y)，非盲y≠0时全部有向类在M上方同时split；y0保实际p²挠值及碰撞−[p]，不把整张图当局部分解群。
-
-[R1469](results/R1469-original-oriented-linear-translation-and-odd-local-layers.md)原F_v²/F_N/F_v²p的奇平移部严格只经H/H♮：L₂(b)=2bH、L_N(b)=bH♮+b^pH、L₂p(b)=2b^pH♮，且T_bH−H=2b[Ψ/cp]。四个除子p倍组合经Pic[p]的a/a^p角色与几何反转杀常数而全零；不是全偶关系核平移稳定。原DP.1付H(P+V)=H(P)全球相等，所有同Z位全split。真两首层为(e−2,1)/(e−2p,p)，实际系数−2eB^(p−1)∂^(p−4)X(P)、+2eB^(p−2)∂^(p−3)X(P)，总深e−1/e−p；任一非零给全球真维2奇平面。两系数同零和全平面零仍保。
-
-[实际除点域与平移理想边界](notes/2026-11-30-original-division-fibre-and-even-Kummer-relation-kernel.md)证明原偶单因子的Kummer关系核在D、Dk和真[p]除点域中相同，核纯奇/原族逐项偶。完整[p]拉回只在各纤维内平移，不使原v平移；原偶评价若平移稳定则像≤1，与R1465原完幂分支大p的rank≫p矛盾。原v²/v^(2p)权实际为a⁻²/a⁻²p，在增广代数对应两个近socle单项，生成理想仅维5；即使另有有向稳定评价，也不产生先前低次数平方理想的维数矛盾。真实有向子因子及原偶返回现由R1470支付；原偶指定谐权非零仍待。
-
-[谐二次双平移临界札记](notes/2026-11-30-original-harmonic-double-translation-and-two-critical-normalizations.md)完整核v²z⁻²的e层及v²N(z)⁻¹的p(p−1)、e+p−1两层。绝对B^(p−1)D^(p−3)X(P)=0已由原Ψ(P)/Ψ(T₆)和6G_e(T₆)=(2^e−1)(π^e−1)G_e(O)支付；G_e(O)至多一重p分母。后两层为4e²F^p、4e²F，恰匹配(1+bϖ^(p−1))^p；不能孤取晚层迫F0，亦未处理更深层。
-
-R1465原完幂给rank≫p但不指定谐权；R1466各ℓ的Norm谱不保证全Z分裂。一般D/U、n/B无界，四固定M_d不代表全部E；R1412的¼+¾预算已满，R1415高度不足，裸ψ/Robert/Heisenberg不另成障碍。全部固定m限制、局部全零、class/Selmer/Sha中间门及撤回的JKP/Zhang立方CM断言，逐字保在[完整前态](open-archive-2026-11-30-before-actual-centre-top.md)。
+原四M_d/G的prime-index完幂、真正标记six-cover、Freyj和表示同构必须同时保；n/B和一般D/U无上界，不能以固定四点替全部E。外Selmer/Sha已付不代中间全球门；R1412¼+¾预算恰满、R1415高度7/6不足，JKP/Zhang立方CM排支撤回不恢复，bareψ/Robert/Heis自动式不包装新障碍。
 
 ## O1：原两jet及真实p进位
 
