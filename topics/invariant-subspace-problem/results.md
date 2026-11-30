@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通二 jet／单 B 零均值图的负半权排除与 marked 根单位** — [R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md](results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md)。同固定K的真实Q/U与自极一jet付H′(B)和真实φQ″；完整covariant二jet付2b+1及真实切向alpha。精确e2旧尺度与Z−R差来源保全部厚度，H另一marked根S与A/B/C/Z/R全分离，当前图判别式付；未称HBx0整空，0数学执行。
+
 - **纯普通恢复／整个 Gamma 零面的两参数真来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)。保完整P0/Gamma/Delta及奇偶恢复误差，D由真Delta恢复、K自由；真实PB/EB常数闭6x−5面，再用实际P2/3恢复自由平方V。全十五原值保留，八剩余来源K度≤4，无chi/D−1/未知头逆；未称Gamma0空，0数学执行。
 
 - **纯普通呈示／倒 L 坐标的首一十次与完整原方程** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md)。同y=a/L把本原Φ15变为全基环首一qy10，完整Xi/Eell/Eeta回返；三个其它真源给固定10×30呈示。全部27、六mean、同M/δ/λ及旧支持逐项恢复，Uy^12只清原值，不代最终cofactor分母；未称空，0数学执行。

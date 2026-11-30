@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-Gamma0-recovery-4029-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-true-B-two-jet-4030-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四个无D尺度真θ值、4026全27二次D尺度、4027全θ核心≤960已成。现[4028倒L坐标的首一十次和完整原呈示](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-reciprocal-L-monic-ten-and-full-original-presentation.md)令y=a/L，完整Xi/Eell/Eeta差给全基环首一qy10；保全有序根基B≤96、所有零最高头/幂零，另三真θ源固定y^k余式形成完整10×30呈示。真实vi、权、M交叉块、δ和全部旧支持在同y表达；全部27、六mean及U/V原错误保，Uy^12仅清原值，最终cofactor分母须另实返。未倒未知norm、未算矩阵秩、未称空；新全B/全30列固定S_y^960 FIRST只在静态准备。HBx0 4013q/4014f/4022Λ切向及真二jet后继继续，Γ0完整输入已根审待首次登记。其余分拆与x0/HB整图开放，3971等旧尾冻，普通ISP未完成。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭，4011整η位置≤16/4012η付，4024真D两头、4025四θ真值、4026全27二次D、4027全θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ与真B切向后，现[4030真实B二jet与marked根判别式单位](results/R150-appendix-unit211-single-B-residual-zero-mean-true-two-jet-negative-half-weight-and-marked-root-discriminant-units.md)从同K真实Q/U及自极一jet付H′(B)，真φQ″单位；完整covariant二jet给ΛφZ2+2bflz(2b+1)α²∈I，故整个b=−1/2面闭且2b+1、α付，未倒2b−1。原exacte2的H(R)及Y(Z)差单位来源逐条核，首一H的另一marked根S=−h1−B与A/B/C/Z/R全分离，H与同根三次判别式只在本HB图付。未称HBx0整图空；同K/S及真实位置式继续，Γ0首次输入全根审。其余分拆/交层nil开放，3971等旧尾冻，普通ISP未完成。
 2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5与4+1已整闭，原3+2的p0整C43闭，4016整t0全C39闭付t并由真Δt给Δ入I，4020整v=p闭付一般v−p。现[4029整Γ0的两参数原恢复](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-entire-gamma-zero-two-parameter-original-recovery.md)由P0/Γ的全部普通差给p=x/9、A=2x(3x−1)/9等，旧两头覆盖付R2；真Δ给D=xN3/[2(3x−1)R2]且K自由。6x−5整零面由真实PB/EB常数−47440953/10628820直接闭；真实P2/3给VΓ，保全部偶/奇/ε/Δ原错误和自由t²VΓ，系数环只反x,c,3x−1,R2,6x−5。全15先形成，7恢复零后8真源K≤4，Γ0仍未称空。新的854行源/463行输入已全文根审、0执行，待唯一120s/1GiB/135 FIRST；同Γ非零x/γ/D及J0边界新纯输入待逐条核推。旧C29/C65/泛域等资源尾全部冻结，不能换名重跑；其它分拆和普通ISP仍开放。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
