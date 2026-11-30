@@ -42,3 +42,11 @@
 - 回读R1369 HS.1–4及本征q=p入口、R1361原扭微分尺度，确认h_p=s−1及Rubin赋值2(s−1)；ℓ|Z的pn_ℓ−1另保。H前态归档；继续R1528/35/37及同Z兼容性，O0–O6全OPEN。
 - 真实pull已由公开Actions run46429182677/job141884030749/source969be89895cb8adce7354df7dd7b05edd976c8a4确认：2026-11-30 13:31:07 UTC至e12d64afff6ad7344e062d3475251befb2090088，filter=blob:none、clean，较afb134ed17两README diff为空，两个blob及SHA256与已读一致；不保存可重算日志。上条终端复试时标13:31为近似记录，不冒充pull。
 - 本push规则：2026-11-30 13:34:18 UTC API已读main 3d84f575afffa8053166b59ba42ee7786173df1e；从已登记头比较39提交/32文件，无课题或两README变化。终端不可用，最后已确认真实pull e12d64afff6ad7344e062d3475251befb2090088/2026-11-30 13:31:07 UTC；根规8小文本API、force=false/expected_sha，拒绝即检查新头重建，不称API为pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1528 原物理有界框与首p主部
+
+- 根逐项核原Hopf有界代表、WPT单位及normal raw整比，κcyc的Artin–Hasse首p位和完整对侧Hasse项；下降Γ₀节点R₀/(x)的整Frob身份先付U_pd∈xR₀，再拉回full非约化层，不从取约化后的点值推整除。
+- 全degree<p²的x-adic递推及二项首项抵消给U_d∈xᵖ，raw阶p(p−1)²；回读R1453真Sℓ索引、RN完整Ω/log分母界，加(N−d)/2−e>M_raw明确付一次除p。跨节点、全部Weil/物理权和CM ram3同时保。
+- 回读PF原pointed刚化与Miller商，核a_Poi首p负号；以H为局参独立展开全部三负槽，γ中+p·sT/a₁必须保，字面H零仅作Laurent坐标而不改actual CM。全Ω/T₁/u_N/whole I/pI仍OPEN，全文纸证。
+- H前态归档；顺手修R1516.8一处数组换行间距的公式分隔符损坏，数学式不变。R1534已推8f49afebb7d1169b941948fa6711cdef127af6e5；继续R1535/37、R1536和R1538的原全门，不等阶段回复。
+- 本push规则：2026-11-30 13:40:45 UTC API已读main 4589ee3845704e295f1f50dff7b46c7ba7ea5214；从已登记头比较37提交/64文件，无课题或两README变化。终端不可用，最后已确认真实pull e12d64afff6ad7344e062d3475251befb2090088/2026-11-30 13:31:07 UTC；根规8小文本API、force=false/expected_sha，拒绝即检查新头重建，不称API为pull。

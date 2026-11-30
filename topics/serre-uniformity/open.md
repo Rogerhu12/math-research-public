@@ -4,6 +4,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## 原最低型：准确未付入口
 
+[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)原finite-flat有界Cartier代表在同一物理strict框给精确全节点式(12)，κcyc≡(p−1)! modp²。下降Γ₀整x=0及完整低于p²递推付U_d∈xᵖ，raw误差阶p(p−1)²；原全部Sℓ≠ℓ节点的Kummer单位差即使除p也超窗口。指定pointed差H_Q不删；同字面H的PS微分缺陷与三个负槽(27–31)全保，未求原Ω/T₁/u_N及whole I/pI。
+
 [R1520](results/R1520-original-actual-Frobenius-obstruction-weighted-CM-source-compensation.md)原sharp商的全部regular-lift差主部恰为Z₀/(A₁²f₁)，Serre trace=−1/δ。完整CM regular余项的Cartier为dlogV/(3δ)，故规定加权类W(J)=J(1/2)ᵖDI，J_∞实抵消。原Y自身的e_Q恰给反类，weighted DI与source总迹为零；母类unit不能关闭P3/wholeΩ/I/pI。
 
 [R1516](results/R1516-original-height-two-node-mod-p-squared-and-actual-second-kind-cochain.md)Artin–Hasse整特化严格消普遍p²余项；同一G/Ĝ的四条完整分支函数粘回原node。两composition同时解出actual s,t modp²，保相反支与d(xᵖ)/d(yᵖ)。两支共同检测锁整de Rham第二列，Vélu全主部及base first-p局部primitive同框；未决定任意Ω的A[1]、T₁/u_N或whole I/pI。

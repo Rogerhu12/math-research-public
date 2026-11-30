@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原物理有界Igusa框、全部节点深比较及首p三负槽（已证明整身份）**：[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)原finite-flat有界Cartier代表在同一物理strict框给精确全节点式(12)，κcyc≡(p−1)! modp²。下降Γ₀整x=0及完整低于p²递推付U_d∈xᵖ，raw误差阶p(p−1)²；原全部Sℓ≠ℓ节点的Kummer单位差即使除p也超窗口。指定pointed差H_Q不删；同字面H的PS微分缺陷与三个负槽(27–31)全保，未求原Ω/T₁/u_N及whole I/pI。
+
 - **原定向生成元、真半点根的定量深度及自然全塔长度（已证明分支上界）**：[R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
 
 - **原Lamé留数的分离半格、两个指定输入及全第四通量（已证明恒等式）**：[R1533](results/R1533-original-Lame-residue-separated-half-grid-and-complete-fourth-flux.md)原P、C的完整Lamé留数给互异半格真权及单位总质量；指定对角U同时搬运原G、H，首列每格为有符号二项式，两个原零条件共用同一G乘法。全F′给实际第四读数的完整通量式(10)。e0下真密度Pearson缺项锁下一系数为单位；它与每个通量分母非零均不排第四读数为零。

@@ -139,7 +139,7 @@ $$
  & y=0 & x=0\\ \hline
 \overline G&
  \rho(c_\Delta h_s+\overline{\mathcal D}_{p,s})&
- \rho^{-1}g_t\$$2pt]
+ \rho^{-1}g_t\\[2pt]
 \overline{\widehat G}&
  -\rho^{-1}g_s&
  -\rho(c_\Delta h_t+\overline{\mathcal D}_{p,t})
