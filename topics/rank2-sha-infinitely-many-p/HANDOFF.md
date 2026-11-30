@@ -11,8 +11,8 @@
 [前9750B完整H逐字归档](HANDOFF-before-original-kummer-and-lossless-jets-20261130.md)，保9224/9953/9754/9780B前档及全部原输入/旧门/读点链。[open](open.md)、[results](results.md)、[索引续四](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。open前85616B逐字保[旧卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。早期证明、索引、log不删；已封输入不重做。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 19:44:53 UTC，main a68ec86a4ec0a330c7f3525fa6c49e724e0daea3。
-- 私库2026-11-30 19:45:19 UTC，main 5c816123a6edaf83b2dac31b0b35e40e01da585e。
+- 公开2026-11-30 19:48:31 UTC，main 0925219ca03d1ffad57d684e9aa9ac96998e96f4。
+- 私库2026-11-30 19:48:41 UTC，main c28d8bd4dba34c9cf90352dc856968b13032d55e。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/dev/shm/rank2-work-20261130-1910/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
 执行状态：2026-11-30 19:08:40 UTC执行端恢复；旧临时文件不可用，现已重建两库部分克隆并补真实pull。停止API refs，所有发表恢复终端CLI。故障期备份已在main，未将API读取冒作pull。
@@ -39,4 +39,4 @@ U/K=(C_n)²、n=p^m；whole usual核恰Xi平面，wholeWC核仅知杀n。两循�
 [原积分轨及mixed格](results/R1084-the-original-integrated-orbit-and-exact-mixed-point-lattice.md)：全部整数Artin/wrap/face保留，A_B/(Z/p^B)NG split注入；w仅有限cohom，xyw经真usual与pn²整isogeny成U点。M_mix=Zp[G]Z+Zp Q、nQ=UsUtZ、Us=(Ns−n)/x，另全一侧格唯一index n新增UsNt z/n。coaug仍与bad相容。
 [真norm与全有限tests](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)：primitive z0=x⁻¹Nt z，Nt kerNs=xM_C0^0，缺口Z/n，δ(z0)为通常Sha；全部有限Ds switch不扩第一Selmer。所有actual t-bottom∈W+s-fixed，原R0的−χs∪B及X2/Z unit pair保留；s不变/对称/c反号使Bt(W,W)=0，z0对全部首tests为0。
 [两轴真除点](results/R1084-the-original-mixed-two-axis-division-and-fixed-bottom.md)：Q与纯轴g的完整t底同X2，P=(Q−cg)/y是真U点，xP=nZ/y²；s-fixed底唯一下降K。[高步除法](results/R1084-the-original-higher-mixed-division-and-singular-alternative.md)用全部tester迫usual中间底X1系数0，真除至P_(p−2)，末h=−binom(n,p)价m−1。若全指定K下降usual，p^(m−1)z0真norm；否则保一个实际R0/R1奇异WC。即m1全norm亦非矛盾。
-[全深度供应者](results/R1084-the-complete-secondary-readers-of-every-deep-usual-mixed-class.md)：任意实际A∈H¹(U,E[p^B])、B≥5m+1，只要xyA全usual，真pn²整isogeny与norm修正给M_mix点；(D_sN_tA,N_sD_tA) modn必须为原有序pair同一标量。额外split ell且Fr_U=s、aell=1+ell modp^B、ell≠±1时全局部H¹被x杀，但未构造独立供应者。无降阶低jet稿已审待发表。独立全局供应者、完整原高阶非零或可验证的新整congruence division继续。**主目标仍未完成，持续研究。**
+[全深度供应者](results/R1084-the-complete-secondary-readers-of-every-deep-usual-mixed-class.md)：任意实际A∈H¹(U,E[p^B])、B≥5m+1，只要xyA全usual，真pn²整isogeny与norm修正给M_mix点；(D_sN_tA,N_sD_tA) modn必须为原有序pair同一标量。额外split ell且Fr_U=s、aell=1+ell modp^B、ell≠±1时全局部H¹被x杀，但未构造独立供应者。[无降阶原低jet](results/R1084-lossless-low-jets-of-every-original-mixed-usual-class.md)：任意A∈H¹(U,E[n])且xyA全usual，直接全Shapiro数组与R0/R1真tame关系给cor A=0；两个一级读取被原纯/混合三cup约束在同一primitive k-line。全局−χcup b保留、p/389真finite，完全不需深lift或M_mix；局部首carry在阶p−1，不能称已证高阶非零。独立全局供应者、完整原高阶非零或可验证的新整congruence division继续。**主目标仍未完成，持续研究。**
