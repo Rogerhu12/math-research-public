@@ -40,5 +40,5 @@ root于2026-11-30T01:50:01.926828+00:00在公共Actions临时partial sparse clon
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull d650f2833cdf20a51ab164eb15d8e73f795d1734
 <!--run136-rigid-sleeve-chord-mast-spheres-rotated-normal-->136 [实测](notes/run136-rigid-sleeve-chord-mast-spheres-rotated-normal-46337214243-1.json) 双README真pull ab44a7469bd374dccf67886870ed0d10d19e4dd0
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-forward-46329533400-1.json) 双README真pull 24573c3779ee38406437b0330d0f1e4ab4e24531
-<!--run136-rigid-sleeve-chord-mast-spheres-chord-reserve-->136 [实测](notes/run136-rigid-sleeve-chord-mast-spheres-chord-reserve-46337214243-1.json) 双README真pull f2118b46b1b212a1609a055b3e74f32ef1c36c1b
 <!--run136-rigid-sleeve-chord-mast-spheres-transported-bow-->136 [实测](notes/run136-rigid-sleeve-chord-mast-spheres-transported-bow-46337214243-1.json) 双README真pull bccdaaa5a49d30a018875945cdd9360c4fba5bf8
+<!--run136-rigid-sleeve-chord-mast-spheres-chord-reserve-->136 [实测](notes/run136-rigid-sleeve-chord-mast-spheres-chord-reserve-46337214243-1.json) 双README真pull 954838deb1003d64cf3b9a899f7bdc2003ae1a7f
