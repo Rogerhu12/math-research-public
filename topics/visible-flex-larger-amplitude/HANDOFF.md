@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T01:05:00.913451+00:00在公共Actions临时partial sparse clone真实git pull --rebase至4d17c4638b80bd4e189fee65adb0e0d4d6eb047c，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T01:12:15.074733+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ea620aa23bfc53915dc7365155f736f425862a53，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,7 +16,7 @@ root于2026-11-30T01:05:00.913451+00:00在公共Actions临时partial sparse clon
 - **123终态。** run46292713295/1于00:05:15–16Z三job官方cancelled；[完整终态](notes/2026-11-30-run123-strong-end-affine-annuli-official-terminal.json)保三主/九粗实起PID与最后原note身份。0/18训练、0/9冻结、0/207相、0/21网公开返，全部最终科学退出未知，不能补造结果或父。
 - **118正式终态。** 18:16:12Z cancelled；40/60报56/84网、第三层/5PID未知；完整身份/9源/全部g及II见[终态](notes/2026-11-29-run118-four-island-sphere-original-terminal.json)/59642B原note。
 - **已终科学。** 各既终run完整失败/未返与退出未知保原终态；116 success全18/9/207/21却全g/II/法弦失败，同初网不充三几何。
-- **解析。** R975–991原范围保稿；R1036/37/38/43/46/50及R1062完整已刊：宽球真实物理两行修正、全角极值/方差响应、两负K带完整GC与SE(3)返回和静态两片全时法球。均保严格局部/带域边界，尚欠同一整闭实体全g与连续全管、统一精化。R1060/61/63/67/1070–80等待逐篇核刊，不当完成。
+- **解析。** R975–991原范围保稿；R1036/37/38/43/46/50及R1062已刊，仍欠同一整闭实体全g、连续全管和统一精化。R1061本条刊真实非圆厚环面、一个固定g、全时reach>.387/全像held≥2.6/E3≥.15/真握>2.97，但原第三行误差=.544375。其余待刊稿按完整控制检查点接续，不重做。
 - **保全。** 科学源/证明/数据和唯一状态完整保；36拒绝删除取消、46/48/49及旧R48保护。六旧open原位导航至完整公开同路径历史；Nelder全277history与Git维护账仅去串外空白，全部token留当前。Run36确被Run37按旧字节绑定，保持原件。完整22文件86地址审计及实际pull增量核已随本条刊。
 
 - **124终态。** source085765f8d77792314f3c1d2e22876f8ebf14bb7e/run46296788551于00:47:54Z cancelled；[完整终态](notes/2026-11-30-run124-fixed-analytic-guide-four-modes-official-terminal.json)保50/60报70/84网。三家全15/21且exit0；标准正向只首5/7，level1末18/18 solve与66/70回放、两进程最终exit未知。末doubled全g62.7635/98.6769/81.4664/79.3681，全部失败。
@@ -29,8 +29,8 @@ root于2026-11-30T01:05:00.913451+00:00在公共Actions临时partial sparse clon
 
 - **128终态。** source eb072389ea2317712b00db422d63def2e1f55a94/run46321068599于00:33:01Z官方failure；[完整终态](notes/2026-11-30-run128-concave-grip-and-cartesian-closed-torus-official-terminal.json)保四科学PID/原note/全stderr身份，4家均exit1为整数负幂ValueError，0/60报0/84网。135按全原预算独立修复。
 - **132终态。** source328f4ba7a1365c743259695742b4ffd407b3d2be/run46324843741/1于00:33:42Z success；[完整终态](notes/2026-11-30-run132-phase-dependent-fixed-initial-spheres-official-terminal.json)保18训练/9冻结+9同g refit/207相21网、三science exit0。全g=.0600639/.0629980/.0614818，三有限II/法弦归一半径均<.03。实际独立重建rawcoeff SHA均e8db6e66…与125观察值相同，不预设NPZ同字节。
-- **135实跑。** source0ca5c403d98700b40eeef42a046103faa2b235f3/run46329533400，4科学PID2637/3451/3082/4442，原4×3层60报84网；三家首层5报7网实返。enriched-forward首doubled全g=.00968363、有限半径比=.0273423仍失败，继续原预算。
-- **134。** 本条完整14科学/10控制/源参/request逐件已读，普通main触发三家原18训练、9冻结+9同初g refit、207相21网。实际有限初quaternion及两jet固定，真端clamp/JVP与全三Gram/II/整法弦原预算全保；首run/PID待原note，不套理想密度定理。136/131/133仍prepared，133自由末slab；旧帽符号或解析clamp排除不跨实际有限输入。
+- **135实跑。** source0ca5c403d98700b40eeef42a046103faa2b235f3/run46329533400，4科学PID2637/3451/3082/4442，原4×3层60报84网；四家各首层5报7网实返。enriched-forward首doubled全g=.00968363、有限半径比=.0273423仍失败，继续原预算。
+- **134实跑。** sourceac6e6c89e7f44c7d0429468585cc23075aae4859/run46332716721/1，三个job于01:05:09–10Z实起，positive-density/normal-reserve/azimuthal-correction科学PID2735/2568/3156，14/14源实绑。原18训练、9冻结+9同初g refit、207相21网全保；实际有限初quaternion及真clamp/JVP/三Gram/整法弦不套理想定理。136/131/133仍prepared，旧解析阻碍不跨实际有限输入。
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-forward-46329533400-1.json) 双README真pull b34c2c10de888ecada93fae1f82a016d0ef6e714
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 43ede6e9472e546939d85b761ec17969445a4129
 <!--run135-concave-grip-and-cartesian-closed-torus-standard-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-standard-reverse-46329533400-1.json) 双README真pull 8ac41bd5070f7acd862d071f9f239d707bda5156
