@@ -305,3 +305,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原研究p整塔与实际simple-zero门已证明**：真a_p−1首范数及后a_pX_s−X_(s−1)给ordinary稳定化Y；坏全Sha仅用正可除余秩≥3，经各p^b真cochain/CT4与两strict行迫D_bY_b∈p^b。Shapiro准确列给唯一Y=IZ，D_bY_b=p^bZ_b−resZ₀，故bad⇒Z₀=0⇔Y∈I²。无需H²满射或首层单位；原Z₀非零尚未证明。 [完整证明](results/R1084-full-wild-anticyclotomic-tower-and-simple-zero.md)。
+
+
+**R1084：原整塔一阶商的正ordinary点已证明**：T⁻的非例外单位根使Iwasawa H¹无I挠，整Kummer饱和给每层Z_s局部真点；cI=−γ⁻¹Ic与原旗号使Z₀正号，降至特定Q_p^der∈E(Q_p)^∧。−D_bY_b逐层唯一决定该点modp^b，且原规范下m log(Q_p^der)/p≡−α⁻¹W(P) modp。尚未给任何非零位。 [完整证明](results/R1084-positive-ordinary-point-of-full-first-derivative.md)。

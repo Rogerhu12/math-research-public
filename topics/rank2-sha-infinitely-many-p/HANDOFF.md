@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用；01:09两库实际pull、01:18及本条发表前重试仍报No usable execution environment，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 6b3de8d94502ffd1e2590449adc8f9485e371555；私库 6552a65cb5d8ffc376b4fcf6c08b0cfddbe61a33；2026-11-30 01:31:41 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 d17f1475afebfcfa7747fb1bf511ffba83082f25；私库 983f21e1266c84e953e99273cb75a1405083d2c2；2026-11-30 01:32:41 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -56,3 +56,6 @@ central全塔稿14d70dd与ordinary局部稿394adea已交根全文核：Y=IZ唯�
 
 
 [R1084原完整野塔](results/R1084-full-wild-anticyclotomic-tower-and-simple-zero.md)已根全文核：仅需bad正可除余秩≥3；逐p^b真finite-singular、α稳定化和真实Kummer cochain给D_bY_b∈p^b。Y=IZ唯一且bad⇒Z₀=0；只核准确augmentation列，不假H²消失。实际Qp非零门继续。
+
+
+[R1084原ordinary导数点](results/R1084-positive-ordinary-point-of-full-first-derivative.md)已根全文核：Kummer饱和付整指数，T⁻的I无挠、真c号、Qp下降、每位唯一性及m logQ/p=−α⁻¹W均付。目标可研究Qp非零，不局限首位单位；central已给双完整ideal截面自动消全部相位的新稿待核。
