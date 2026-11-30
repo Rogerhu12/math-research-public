@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-general-six-first-actual-3899-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-three-neighbor-u-zero-three-means-3900-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；n0/D³4与unit211精确e4整层闭保索引。[一般2+2六源首次实际](notes/2026-11-30-two-pair-general-six-first-five-checkpoints-and-timeout-8542.md)：120.073913966s/−14/RSS243416；全部真G/P/N/四mean、六来源/15原DAG与Λ桥在3.254s成，六普通分子桥/old-support在3.579s成。仅FA0通用前缀3.627s返回；FA1后尾、全六普通返、pureD及终gcd无返回全部冻结。续不同原输入：保ξ/υ零差的零节点PN两图、一般n/u0原兼容、unit211 e1/e2/Q(E)≠0；3830同块Ui差仅U0，禁泛用。
+1. rankH4余211/1⁴；n0/D³4/精确e4整层已闭，2+2六源3899仅FA0前缀/全尾冻保索引。[三邻u0整三mean与头面](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-three-original-quadratics-and-head-preserving-linear-source.md)：同b三个二次与全部九系数、Nw/ED原误差，原线性ℓb+ℓ0不倒ℓ；整个u=α=2n+1=0用两原mean普通返128·31²。2n+1仅uα0付，真ND−PD返首一β二次及同z一次，保全部根/零头/同m五节点。续uα0同节点、保零差PN两图、unit211 e1/e2/Q(E)≠0。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
