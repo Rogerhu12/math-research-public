@@ -13,6 +13,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('field',type=Path);p.add_argument('reference',type=Path)
     p.add_argument('--parent',type=Path);p.add_argument('--parent-receipt',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
     p.add_argument('--rad',type=int,default=1024);p.add_argument('--angles',type=int,nargs='+',default=[384,512,768,1024,1536,2048,2048])
+    p.add_argument('--stop-at-lower',action='store_true');p.add_argument('--goal',type=float)
     p.add_argument('--arc',type=int,default=65536);o=p.parse_args();ref=T.Coeff(o.reference,o.arc);c=T.Coeff(o.field,o.arc)
     for z in (ref,c):C.exact_at(z.arc)
     pp=json.loads(o.parent_receipt.read_text());script_sha=hashlib.sha256(Path(C.__file__).read_bytes()).hexdigest()
@@ -23,6 +24,9 @@ def main():
     raw=np.load(o.reference);m=len(ref.ks);coef=raw['c'].reshape(ref.n+ref.mult-2,2*m+1,3)
     if np.any(coef[:,:m+1,1]!=0) or np.any(coef[:,m+1:][:,:,[0,2]]!=0):raise ValueError('reflection of full reference')
     goal=float(np.nextafter(pp['lower'],-np.inf));assert goal>0
+    if o.goal is not None:
+        if not np.isfinite(o.goal) or o.goal<=0:raise ValueError('positive finite requested bound required')
+        goal=min(goal,o.goal)
     edges=sorted({Q(i,o.rad) for i in range(o.rad+1)}|{S.d,Q(1,10),Q(1,4),Q(1,2),Q(3,4)})
     pending=[(a,b,l,h) for a,b in [(True,False),(False,False),(True,True),(False,True)] for l,h in zip(edges,edges[1:])]
     paid_mass=Q(0);paid_upper=0.;whole_low=0.;root=S.F.Bound();history=[]
@@ -60,6 +64,7 @@ def main():
                  paid_upper=paid_upper,paid_mass=str(paid_mass));history.append(row);print('strict actual forest',row,flush=True)
         if not unpaid:pending=[];break
         pending=[(a,b,ll,hh) for a,b,l,h,v in unpaid for ll,hh in [(l,(l+h)/2),((l+h)/2,h)]]
+        if o.stop_at_lower and whole_low>=goal:break
     report=dict(field=c.sha,reference=ref.sha,archive=hashlib.sha256(o.field.read_bytes()).hexdigest(),
          reference_archive=hashlib.sha256(o.reference.read_bytes()).hexdigest(),parent=parent_coefficient,parent_archive=pp['archive'],parent_true_lower=pp['lower'],strict_goal=goal,whole=not pending,
          upper=(paid_upper if not pending else history[-1]['upper']),lower=whole_low,history=history,
