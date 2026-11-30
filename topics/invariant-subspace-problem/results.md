@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **实际完整普通排除／整 Gamma0 的 C58 全字段关闭并支付一般 Gamma 单位** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-C58-whole-field-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-gamma-zero-C58-whole-field-original-ordinary-exclusion.md)。run46410834561/job141821000888/1，3.021008157s、exit0，29记录全成；全58次域/31cofactor/八源/实际15 RAW-Quad基普通返1模C58，与旧必要式合成原Kold单位。Fopen1、原m1全保，Gamma全图unit；一般3+2仍开放。
+
 - **新 FIRST 登记／整 C58 的全部 QQ 字段与原重数 ordinary 回返** — [4038登记](notes/2026-11-30-Gamma0-whole-C58-all-fields-FIRST-registration-8542.md)。1639行源/503行输入全文根审，0新目标预执行；同一预算必要输入生成、全因子/全31cofactor/固定8源/单一目标、实际15 RAW/Quad基与原重数完整DAG。120s/1GiB/135，待实际返回。
 
 - **纯普通位置恢复／真三次唯一恢复双活动 A 与简单 C** — [R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md](results/R150-appendix-unit211-single-B-zero-mean-true-cubic-double-activity-recovery-and-four-position-original-model.md)。kRZ误差修正后完整短除，旧zeta及A−C来源付首一化/subdiscriminant；A*/C*全部差、判别式三差商与全厚度反向因式双向保原A²C。固定K随MR/Sym5运输，全部原条件回四位置，未称有限或空，0数学执行。

@@ -485,3 +485,9 @@
 - 根全文读新header/尾862–1639和完整503输入，逐字确认旧4031从import time起28601字符完整相同，必要生成全在同一新预算；输入仅排版补一个ASCII空格且反向比较，其余与源全冻结。新目标0程序/import/AST/pilot/预因式。
 - 一次完整QQ全分解/原幂回乘，每域全部15NUM/15实际DEN/S共31普通cofactor再固定8全扫描；唯一S^deg(g)，支持零用实际S=phi cofactor。全部实际15 NUM-DEN-RAW-Quad基展开返，高次原重数/全产品用明确有限DAG，最后旧C58/content代入返Kold Fopen S^E。
 - 唯一120s/1GiB、外135，导入定义/成功输入再生/全域/普通返回/输出全计时；发布后真实pull核两README再入口。未返字段全原幂保，未预报Gamma0空；资源失败尾禁止改算法/顺序/预算续跑。
+
+2026-11-30 19:45 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4039记录4038唯一实际run46410834561/job141821000888/attempt1，注册main477dfe03af48b035d6cec4640a5d724bdb7d56b7；数学前11:36:27.237292真实pull读dc93840463889c81529267a79ed07b2cc3fae05d，两README无差异。实际11:36:27.422669–11:36:30.443891，3.021008157s/exit0/RSS49228，stdout173220B hash1d6691c906f68eab879b094fecee554898574f457a1d1cb6a23423c46787053f，stderr0，29数学记录全成。
+- 完整QQ分解content1、唯一C58/58次原m1；全部15NUM/15实际DEN/S共31模数cofactor先返，固定8序gcd度3,1,0,0,0,0,0,0，唯一S^0=1。基ΣLi ni+B C58=1在QQ[x,K]/实际RAW/完整Quad全展开返，非零基PB/PB1/N2，basecertc5f9640dda79a805316ba8d84762f73adcc6459196cfdc98bfac7d94a5e16e52。
+- 原m1/全产品及旧C58代入有限DAG235节点4规则 hash5268b6a292b76b69b44172a5a27e6a116ff69a592c2d412a8797888995c68ab0；Fopen1/E0，明确终端Σ(KoldLi+BOi)di RAWi=Kold6，finalcertbbf702cb05fedfba5dd8ff53a487970418fed6ea1a65d04fa905657d5ce3fb93。基已展开与高层有限DAG准确区分，未声称展开终端大系数。
+- 完整原恢复误差/实际分母/自由t与rho尺度下降给1∈(I,Γ)，整个Γ0关闭，一般原Γ单位已付；不迁Γ0专用头到全图。完整metadata1c47e39b07f752d042dd44a33d023acd32a5e523保存29记录，无本次失败尾。一般3+2和其它分拆继续，旧冻结尾不动。
