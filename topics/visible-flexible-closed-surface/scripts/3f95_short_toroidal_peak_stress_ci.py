@@ -32,11 +32,12 @@ def main():
     ap.add_argument("--full-matched-grids",action="store_true")
     ap.add_argument("--coupled-strain",action="store_true")
     ap.add_argument("--common-inward",action="store_true")
+    ap.add_argument("--full-metric-lsmr",action="store_true")
     ap.add_argument("--expected-origin",nargs=3,metavar=("TARGET","FIELD","COEFFICIENT"))
     ap.add_argument("--allow-new-ancestry",action="store_true")
     o=ap.parse_args()
     if not 1<=o.levels<=8:ap.error("Request one to eight real successive positions")
-    if o.common_inward and not o.full_matched_grids:ap.error("Common inward progress requires all seven physical grids")
+    if (o.common_inward or o.full_metric_lsmr) and not o.full_matched_grids:ap.error("These position solves require all seven physical grids")
     if o.coupled_strain and not o.full_matched_grids:ap.error("Coupled strain columns are available on the full matched grids")
     chart=read(o.chart_work/"complete-chart-continuation.json");base=o.chart_work/"archive"
     start=o.from_stress/"complete-stress-continuation.json";prev=read(start)
@@ -86,6 +87,7 @@ def main():
         knobs=["--with-marked-energies"] if o.full_matched_grids and o.marked_energies else []
         if o.coupled_strain:knobs.append("--coupled-strain")
         if o.common_inward:knobs.append("--common-inward")
+        if o.full_metric_lsmr:knobs.append("--full-metric-lsmr")
         run(name,*knobs,*args,"--chain",prior,"--out",mix,"--steps",o.steps,"--sites",o.sites)
         if not (mix/"accepted.npz").is_file():
             emit("no_sampled_peak_stress_successor",level=num,target=target,field=fields[-1],search=sha(mix/"result.json"))
@@ -93,7 +95,7 @@ def main():
         run("chart_clock_continue","six",prior,"chain",*args,"--out",audit,
             "--position",mix/"accepted.npz","--searched",mix/"result.json",
             *(["--signed-energy-audit",mix/"marked-factors.json"] if o.marked_energies else []),
-            *(["--with-final-staggered"] if o.common_inward else []))
+            *(["--with-final-staggered"] if o.common_inward or o.full_metric_lsmr else []))
         r=read(audit/"result.json");pos=audit/"selected.npz"
         if r["target"]!=target or r["parent"]!=fields[-1] or r["field"]!=sha(pos):
             raise ValueError("Final selected physical position changed")
@@ -106,7 +108,7 @@ def main():
         row=dict(level=num,parent=r["parent"],field=r["field"],coefficient=r["coefficient"],target=target,
                  factor=r["factor"],peaks=[z["gram"] for z in r["after"]],sampled_K=max(z["K"] for z in r["after"]),
                  sampled_W=min(z["W"] for z in r["after"]),integrals=v["selected"],receipt=sha(audit/"result.json"))
-        if o.common_inward:
+        if o.common_inward or o.full_metric_lsmr:
             final=r["final_staggered"]
             if not final["passed"] or final["checked_position_coefficient"]!=r["coefficient"] or len(r["after"])!=6:
                 raise ArithmeticError("The final seventh actual grid did not select this coefficient")
@@ -120,7 +122,7 @@ def main():
         accepted.append(row);emit("selected_true_peak_stress_successor",**row)
     report=dict(target=target,reference=reference,fields=fields,ancestors=chain,starting=list(origin),
                 source=sha(Path(__file__)),matches_46324920130=origin==HISTORICAL,expected=list(expected),matches_expected=origin==expected,
-                marked_energies=o.marked_energies,full_matched_grids=o.full_matched_grids,coupled_strain=o.coupled_strain,common_inward=o.common_inward,accepted=accepted)
+                marked_energies=o.marked_energies,full_matched_grids=o.full_matched_grids,coupled_strain=o.coupled_strain,common_inward=o.common_inward,full_metric_lsmr=o.full_metric_lsmr,accepted=accepted)
     out=o.out/"complete-stress-continuation.json";out.write_text(json.dumps(report,separators=(",",":"))+"\n")
     emit("complete_actual_position_for_composite",target=target,last=fields[-1],accepted=len(accepted),receipt=sha(out),
          interval_consumer_stress_work=str(o.out.resolve()))
