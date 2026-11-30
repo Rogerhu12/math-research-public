@@ -39,7 +39,7 @@ F首aid键失败见原note；修复run46381472713于08:27:35自然返回unresolv
 
 独立旧34→36+4图：两真纬η1.061296/1.064728；补端0接受、全径Schur/拟合失败见notes/2026-11-30-r937-final-independent-latitudes-and-radial-material-design.md。未换g；原34整壳364测/0证/1044未决不迁新形。
 
-R937双硬领叶族/正流/调和V、空间伴随及任意登记面积矩误差已刊；Q−β XΦSβ及原Registered反标保像，纯图不计XYZ。真41的RT0有向后验未全覆盖，无严格排除；零模W1界/一伴随已刊，独立42后继84真空间列每接受须新势/W1降并保全几何。新完整边界有向路径判据对固定径叶及Dehn整数给全W¹∞角图充要；η′>η可保硬领C²平滑，两极流给全圆正导端射，见results/R937-angular-registration-as-a-boundary-path-problem.md。有限图通过不授连续可行。没有合格族。
+R937已有硬领正流、调和V/面积矩及空间伴随；反标登记保像不计XYZ。真41后验run46377481501/档15356479693仅12/1458根，1446未请求，strict_exclusion=null；零模W1界/一伴随已刊，独立42后继84真空间列每接受须新势/W1降并保全几何。新完整边界有向路径判据对固定径叶及Dehn整数给全W¹∞角图充要；η′>η可保硬领C²平滑，两极流给全圆正导端射，见results/R937-angular-registration-as-a-boundary-path-problem.md。有限图通过不授连续可行。没有合格族。
 
 **R938**：原R924两桥的原g/硬端/reach已被全C²弱Codazzi排除精确等距，非有限1e−6排除，不再搜。当前固定R938-two-curvature-buffers-both-hard-Enneper-ends-and-whole-exterior-v1，L1=47/40、L2=13/20、γ=.08、b=1，真硬D/U/A及脉冲两矩保。材料D>.43/1.21、|K|<45/17不授空间reach。旧16/60/90/单场/432/compact及原144均自然完0whole；其成本/坏点在原notes，旧PL上界不迁光滑壳。
 
