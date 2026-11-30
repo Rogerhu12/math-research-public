@@ -525,3 +525,7 @@
 ## R938：两真实 Enneper 硬领要求无限角谱
 
 完整证明 [R938-the-two-Enneper-collars-require-an-unbounded-angular-spectrum.md](results/R938-the-two-Enneper-collars-require-an-unbounded-angular-spectrum.md)。C²精确等距浸入的弱 Gauss–Codazzi 足以导出最高模守恒式；高于二次的有限最高模不能从零硬领中生成，剩余二次模的强制增长与右硬领幅值矛盾。因此二型及 Cartesian 位置均无共同有限 Fourier 截止的精确解。没有给指定阶数的定量误差下界，也没有排除真正无限谱输入或频数递增的近似序列；后续全壳实体须按其真实连续定义计算。
+
+## R938：真实无限角谱与不经位置 FFT 截断的完整实体
+
+完整构造 [R938-infinite-angular-curvatures-and-direct-Cartesian-material-angles.md](results/R938-infinite-angular-curvatures-and-direct-Cartesian-material-angles.md)。零径矩的 Poisson 角尾满足完整两条 Codazzi、保同一轴及两开硬领；固定尾的复极点不能被其余控制项消去。任意真实角直接传播位置、架与角一二导，径向共享0/1/2数据定义同一C²实体，不再以有限 Cartesian Fourier 替换。初始轴取真实run46335007763的独立位置1.37e−8/架6.04e−8近解；该轴仍非连续根。整Gauss/位姿及四整壳实际求解随本提交运行。
