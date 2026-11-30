@@ -17,3 +17,9 @@
 新有限k=.18/w=.0615六包整闭球付全相两侧管≥.141、D0<1.365、整像held>.28、闭握径>.2799与全E3正。真纵向流及全partial prefix控制三Gram到.0036，另一真实两时测试给任固定g误差>.0008。三源完整给同一有限RK/Hermite位置的六jet、独立冻结g、真物理站反解和整闭网导出；未执行/有限误差范围明确。
 
 本条公共Actions真实CLI pull于2026-11-30T16:29:50.500045+00:00至d94f774ea34bfdf0615da39da4a9911c9e596780后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1195 — Astra-larger-e4e2a2bf-20261126
+
+原150 cap实际stage03六次零接受、04八次仅两接受的完整物理证据给出具体瓶颈。证明全有限2×2对称shape线性化和双signed当前nearest法球导数；完整凸max的simplex dual与全oracle间隙，保原物理阻尼及所有GN候选。新151完整实现/参数已准备但此时未启动；affine模型不证明真实tube、nearest切换或收敛。
+
+本条公共Actions真实CLI pull于2026-11-30T16:29:54.535084+00:00至6f9a4c94872b63bc65dbda59f10986bfed9280ff后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

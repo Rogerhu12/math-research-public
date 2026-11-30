@@ -47,3 +47,5 @@
 - [R1194](R1194-a-calibrated-cap-to-cap-distance-obstruction-and-two-full-intrinsic-rectangles-restored-by-one-physical-shoulder-profile.md)：真实捷径量化障碍及新单肩两整二维带/全壳内距恢复。
 
 - [R1193](R1193-an-axially-compensated-six-packet-sphere-at-finite-angle-with-whole-error-below-point0036.md)：六包真实纵补偿、全厚宏闭球与全metric<.0036；固定标号下界仍需实物/材料修正。
+
+- [R1195](R1195-full-finite-spectral-geometry-and-primal-dual-restoration-of-rejected-Cartesian-steps.md)：全有限谱几何恢复及真实拒步证据；不减原模型/预算，效果待原实跑。
