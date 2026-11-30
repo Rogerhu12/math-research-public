@@ -273,3 +273,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：精确循环次数的全纤维整压缩、范数相容顶及通常 Sha 限制核（2026-11-30）
 
 在同一深辅助素批上，保留未约指数并取中心系数 W_j=[Z^t](p^jZ/((1+Z)^{p^j}−1))R_j，可在真实点格中支付全部分母，直接落到次数 p^j 的域，去掉 floor(log_p t) 的额外次数。完整纤维给 Tr W_j=p W_{j−1}，从而得到精确范数相容的通常 compact 顶及整个 regular-plus-base 格分解。保原本原 MW 点时，全 usual p-primary Sha 限制核为零；保本原 Tate-Sha 类时，整个 Weil–Chatelet 和 usual Sha 的限制核恰为其阶 p^j 的循环线。顶层类未宣称 strict，原曲线全 Sha 的有限性仍未解决。 [完整证明](results/R1084-exact-degree-cyclic-compression-integral-norms-and-full-lattices.md)。
+
+### R1082：每条真实 wild 轨的首位及固定完整单位参照（2026-11-30）
+
+真实 Kloosterman 纤维在 λ₀=ζ_p+ζ_p⁻¹−2 上有 K_t≡(p−1)−[t]λ₀[r][k] mod λ₀²。原完整 old 周期为零，故每一条单独特征线均满足 P+,t(L)/λ₀≡−t·T_L,3(PZ)，无需先相减两轨。固定域 Q(√−274) 的真实最大嵌入、完整 Picard 和、2/137 局部测试与 Tunnell 非零值，给同一实际特征线的第二完整周期单位。变量局部因子与全球其它物理位保持原样；原 L 首位仍未证非零。 [完整证明](results/R1082-single-wild-orbit-first-digit-and-fixed-complete-unit-reference.md)。
