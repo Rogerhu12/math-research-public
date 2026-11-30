@@ -28,9 +28,11 @@ H8 run46414869388/job141834879577已接同g真28态：最多8实际锚×18紧支
 
 旧65f8 H2自然run46399051279：2空间/36742新/2341725382351ns、η.967401/κτ5.03429/宏动.795995，属已排保开腰类；[自然实返](notes/2026-11-30-r935-two-cauchy-band-changes-on-the-original-long-shoulder.md)已刊，不续。弱Codazzi原核run46404751566已10/10真/6315200ns；旧H4未启动。历史详细成本、假设与实际bad-labels均保留原notes/log，不重算。
 
-**R940B：同一单硬帽、自由下帽固定材料。** 原98类已排；S132 run46410896763真1空间+2图、80203991181ns及自身几何界见[记录](notes/2026-11-30-r940b-physical-return-of-the-equal-meridian-s-bend.md)。42参整圈run46412880647真4空间+3图、42464247349ns，四η≈.3533；另几何云κτ.87086却漏73角K≈−1.1071，见[原坏点记录](notes/2026-11-30-r940b-four-hoop-updates-and-the-missed-curvature-peak.md)。已刊整圈与七速度/六加速度方程；完整旋转Cauchy类被R927排除，非圆整圈仍开。
+**R940B：同一单硬帽、自由下帽固定材料。** 原98类已排；[原S负K球](results/R940B-the-negative-curvature-ball-excludes-every-registration-of-the-initial-S-bend.md)只排原种形任意保H登记η≤1/5000，不排已变形态。S132真run46410896763/1空间+2图/80203991181ns；42参run46412880647真4空间+3图/42464247349ns，η≈.3533且73角K≈−1.1071的遗漏峰已登记。97角/94径公共C²场纠正原有限逆角/导数不完全同场；首run46415845875名字遮盖失败，付22011298795ns，0最终接受，仅未付部分续算。
 
-97角/94径同一C²有限位置场已改正原近似逆角和导数不完全同场的问题。首run46415845875算得真κτ2.234912/球违6.3269e−5后遇angle名字遮盖，旧费用22011298795ns，0最终接受；已改spine_angle，仅续未付宽度。续run46416643913/job141840920196自然1空间0图：真实S反转宽.005→.025，κτ降.8717077、13相球至4.44e−16，五η仍.35327/.35335/.35328/.35362/.35898；D10.20387935/宏动3.20928302，均有限观测。新费用79929054872ns；官档15377855742/35803B/SHAaae08821…。下一12个完整径场保真132+42和该末态，联合整圈Frenet速度/加速度、实际邻圈位移相容及原坏点；最终map c771e11d…已备，未算。[原S负K球](results/R940B-the-negative-curvature-ball-excludes-every-registration-of-the-initial-S-bend.md)已刊：任意保H登记η>1/5000，仅原种形，不移给已更新的真实形状。另已定位冻结上翼两同正fold幅在端圆强制IIpp两符号，与紧邻正K开环冲突；H仅至1.13，合法后继正释放这两真实空间幅并重构全肩，尚未刊跑旧c771e包。
+[宽.025真实恢复](notes/2026-11-30-r940b-the-broadened-reversal-and-the-retained-metric-defect.md)：run46416643913/job141840920196真1空间0图，79929054872ns；官档15377855742/35803B/SHAaae08821…。κτ2.234912→.8717077、13相球至4.45e−16，五η仍.35327/.35335/.35328/.35362/.35898，D10.20387935/宏动3.20928302，仅有限观测。
+
+[冻结两上翼符号的严格障碍](results/R940B-the-two-terminal-fold-signs-in-the-accepted-upper-cap.md)直接用真实bR/bL正号和R922排该Cauchy类；B材料允许H外释放，不把其余嵌入排掉。[整条C³圈强制II](results/R940B-the-second-form-forced-by-a-complete-spatial-latitude.md)给真Frenet速度/法加速度及sharp双主曲率门，需圈间相容。新visible-r940b-complete-periodic-Frenet-fields-and-true-physical-steps.yml已提交：真父宽.025，五个实际重构整帽输入，保同g/H/三标；随后12整径场+8跨口位置/横迹+12全肩场，32列联合真邻圈ΔX与Hermite/Simpson速度积分。六网至127角/旧坏点、全帽与全两主曲率；两序两号借(r,z)求整个0..2π最坏球距，保原13相和宏动。实际空间计数待真返回，不能从32计划冒接受。
 
 **R938：固定半径1/2盘、rim1.37、Zt−1.30、S=.4、活动长15/4的g。** 原51/246各4工作0全门及两种R=.75排除已刊，不重算。57三步后，69列run46413756297真4工作0全门/53628796043ns，选clock .2、crown(.14,.14)、retained切向，细η2.58322/κτ5.35544/宏动比.250632，见[69实返](notes/2026-11-30-r938-four-registered-middle-steps-and-the-actual-target-ball-allowance.md)。
 

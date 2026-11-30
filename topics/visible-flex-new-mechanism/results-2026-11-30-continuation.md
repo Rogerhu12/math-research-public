@@ -295,3 +295,7 @@
 ### R938：内域宏观见证已全排，剩余外域加入真实材料限制
 
 [实际内支全排](results/R938-a-macroscopic-witness-must-be-outside-the-opposing-body.md)覆盖全部相差；[完整上下高度](results/R938-a-one-point-zero-five-height-cap-from-nearly-minimizing-meridians.md)适用README三Gram门，给−2.35<z<1.05；[共同角及同源法向](results/R938-the-source-ball-center-and-the-two-common-material-angles.md)驱动原剩余外盒续算。原外域仍开，尚无完成的壳。
+
+### R940B：释放真实端圆两符号障碍，联合整圈与邻圈改形
+
+[真实端圆排除](results/R940B-the-two-terminal-fold-signs-in-the-accepted-upper-cap.md)限冻结两折弯的数据；[完整环强制第二基本形式](results/R940B-the-second-form-forced-by-a-complete-spatial-latitude.md)给可用横向两迹及sharp曲率条件；[宽.025实返](notes/2026-11-30-r940b-the-broadened-reversal-and-the-retained-metric-defect.md)保真实费用与未过的五网度量。实际32列已释放这些端数据并求全环相容，尚无新返回。
