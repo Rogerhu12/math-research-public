@@ -739,3 +739,10 @@
 - 在p的两个真扭分裂域中逐步检验s/2与s/2−1，定位非零恰s=1或2，所有深零支保留。原有限平坦标记基变再反下降，负split位仅对实际点证明p可除，完整p-Selmer运输已付。
 - 固定A点的Northcott与原奇根基增长给全局α非零；亲读Silverman AWS Th8.17(a)全部常数依赖，只在#N有界时由高度强制β非零。两字符在同E/L张满p有限空间才用互反给p-relaxed=ordinary；深支只得strict类，不称其矛盾。
 - H/open前态逐字保留并压缩旧已付入口；上一真实pull22:31:32/bc979987…，两README空差已推1d040cc40c5ac24e32ad179d772a69b88fd7e0cb。继续原同模反向条件、实际P2失配及whole Msat；O0–O6全OPEN，无数学程序。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1615 同Z模四质量与分裂素数下界
+
+- 根独核原DF单位扭的切锥平方类与唯一有理二点的四阶横坐标，得到负位split恰ℓ≡3 mod4；原F未扭S不替换。β为零才得PF=pR及ĥ(R)=O_d(1)。
+- 亲读Hindry–Silverman (18) 和Silverman AWS统一局部规范/complex (7.8)。潜在好包括全部新增扭分歧都非负；complex先保Bernoulli，Fejér后只损O(M)+D∞/24。
+- 全非分裂正贡献给M²+p²/M，单一split位的实际Dirichlet倍数b≤10M给M⁴+p²/M。两优化再除6p得p^(1/3)、p^(3/5)，旧logZ≈p才给同Z的split素数数目≫p^(2/5)，未声称已有矛盾。
+- R1614已推61bdd3c350065ae713b147bb92661fe079f875ce；H/open逐字前态归档，无数学程序。继续真局部相反类、原P2前缀及whole实际迹核，O0–O6全OPEN。

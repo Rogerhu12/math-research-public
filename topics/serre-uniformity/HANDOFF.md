@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：bb88520a8172632e34c050a19c2049825ba4378c**（2026-11-30 22:41:20 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：1a88f9bd1670bfe93c6194b81bfd1ca736e06452**（2026-11-30 22:46:55 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，22:35复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108243180字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-Mobius-local-Selmer.md)、[完整open前态](open-archive-2026-11-30-before-Mobius-local-Selmer.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-Mobius-height-mass.md)、[完整open前态](open-archive-2026-11-30-before-Mobius-height-mass.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -16,7 +16,9 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
-[R1614](results/R1614-original-Mobius-twist-points-and-complete-local-Selmer-conditions.md)原二根标记的唯一Möbius变换给两个真实非挠扭点，二Kummer同为γ；L=Q(√(D_AD_F))由原Z奇赋值分歧。原F[p]逐处运输P_F的p类，负split位实际Tate参数赋值3pm使该类零。p处两点深s/2，定位非零恰s=1、2；此时E=A^(D_A)在L的两相反字符张满全部p有限条件，p-relaxed=ordinary。s≥3保非零strict α，#N有界另保β；无同模反向奇异类/strict上界，尚不排原Z。
+[R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。无#N限制；所有必要界仍可能相容，不把β非零或两strict类当排原Z。
+
+R1614原两Möbius非挠扭点二Kummer同γ，L=Q(√D_AD_F)由同Z奇赋值分歧。原p标记逐处运输PF；p定位非零恰s1/2，E=A^(D_A)在L的两字符张满p有限条件，p-relaxed=ordinary。s≥3保strict α，#N有界另保β；未给原F/K四提升或同模相反类。
 
 [R1613](results/R1613-original-binary-Selmer-classes-and-a-nonzero-Cassels-Tate-pairing.md)原S₄平方类γ在2/d本身平方，与α=δ₂U因实际奇赋值独立。负位真Tate两线为〈(1,0)〉/〈(Mℓ,1)〉，n+e₂=2时两类给完整有理Selmer。两负位均奇赋值、b≠0且各一split时，F/F′的Sel₂(Q)都零；普通/扭cor使Sha(F/K)[2∞]=〈resα,resγ〉≅F₂²，指定CT配对=½，Sel₄→Sel₂像零。未从原完幂构成相反提升，故尚不排该支。
 
