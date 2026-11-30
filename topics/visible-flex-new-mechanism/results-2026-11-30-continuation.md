@@ -71,3 +71,7 @@
 ## R938：固定真实物质的Cartesian有限谱域与432列
 
 [完整构造与约束](results/R938-registered-Cartesian-fields-and-two-sided-spectral-constraints-on-both-bridges.md)在两座桥上完成角登记后添加真实C² Cartesian场，全部硬开领二迹保持；有限系数下两切向列仿射。谱上界与固定polar架的充分下LMI同时约束，独立正奇异值下限不被η>1的上谱误差掩盖。伸长松弛δ与真正Gram误差明确分开。实际曲率主向/有号两序法球、同物质径向分项及四完整格/整对面/D共同进入新形选择。真父为单场q2d9f5f17…，其高曲率失败不改写成已接受闭壳。
+
+## R938：固定材料Cartesian层的有限曲率与球约束
+
+[完整三节证明](results/R938-finite-curvature-and-two-sided-normal-ball-tests-for-registered-Cartesian-steps.md)用固定旧主方向与切联络系数把二型余量变成有限仿射场，固定ρ的polar下界及外切square四个SOC给新实体该点真实双主曲率界；ρ=1在原点准确达到原最大主曲率。沿一个有限空间方向，正则条件L>0下双曲率界等价一个2×2多项式PSD，其主子式/行列式度≤10/20；每个有序对的两号法球等价度≤8多项式并另排不同材料点零弦。配套小源保存精确多项式/有向Bernstein检查，未决不冒整步段证明，也不作原试形额外审批门。仍须真正新空间形状及全部原全壳验证。
