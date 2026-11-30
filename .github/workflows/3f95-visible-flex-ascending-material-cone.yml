@@ -1,4 +1,4 @@
-name: 3f95 continue the actual repaired 4878 crown on its fixed metric
+name: 3f95 physical latitude blocks and terminal curvature from the exact 08e4 crown
 on:
   push:
     branches: [main]
@@ -118,13 +118,13 @@ jobs:
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_r262_ascending_material_cone.py" "$S/3f95_r262_ascending_tail_continue.py" "$S/3f95_r262_ascending_child_directed.py" "$S/3f95_r262_ascending_released_curvature_repair.py" "$S/3f95_r262_ascending_8333_short_arm_tail.py"
+          python -m py_compile "$S/3f95_r262_ascending_material_cone.py" "$S/3f95_r262_ascending_tail_continue.py" "$S/3f95_r262_ascending_child_directed.py" "$S/3f95_r262_ascending_released_curvature_repair.py" "$S/3f95_r262_ascending_guarded_latitude_cone.py"
           python - <<'PY'
           import hashlib,json,os,pathlib,re,subprocess,sys
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           request=json.loads((r/"ascending-nested-request.json").read_bytes())
-          if request["kind"]!="continue_guarded_4878" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
+          if request["kind"]!="latitude_crown_08e4" or type(request["steps"]) is not int or not 1<=request["steps"]<=12:
               raise ValueError("The actual physical task is unspecified")
           if not re.fullmatch(r"2026-11-30-3f95-r262-[a-z0-9-]+\.json",request["recipe"]):
               raise ValueError("The replay must be a recorded scalar-control JSON")
@@ -150,15 +150,19 @@ jobs:
               p["history"][-1]["field"]!=req["parent"] or p["history"][-1]["coefficient"]!=req["coefficient"]):
               raise ValueError("Different actual released 8333 lineage")
           guarded=s.parent/"notes"/"2026-11-30-3f95-r262-4878-repair-and-four-cone-controls.json"
+          append=s.parent/"notes"/"2026-11-30-3f95-r262-08e4-eight-verified-material-controls.json"
           import hashlib
+          if hashlib.sha256(append.read_bytes()).hexdigest()!=req["append_sha256"]:
+              raise ValueError("Different eight actual 08e4 physical controls")
           if hashlib.sha256(guarded.read_bytes()).hexdigest()!=req["guarded_recipe_sha256"]:
               raise ValueError("Different four actual guarded controls")
           cmd=[sys.executable,"-u",s/"3f95_r262_ascending_released_curvature_repair.py","--manifest",r/"g07fine/manifest.json",
                "--warm",r/"crown-selected/fixed","--report",r/"direct-local/quadratic-receipt.json","--replay",r/"released64",
-               "--out",r/"guarded64","--guarded-recipe",guarded,"--steps",req["steps"]]
+               "--out",r/"guarded64","--guarded-recipe",guarded,"--append-recipe",append,"--append-sha",req["append_sha256"],"--latitude-cone","--steps",req["steps"]]
           subprocess.run(list(map(str,cmd)),check=True)
           p=json.loads((r/"guarded64/guarded-result.json").read_bytes());last=p["history"][-1]
-          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=4 or
+          if (p["replayed_parent"]!=req["parent"] or p["base"]!=req["base"] or p["replayed_guarded_steps"]!=12 or
+              p["history"][12]["field"]!=req["actual_parent"] or p["history"][12]["coefficient"]!=req["actual_coefficient"] or
               p["history"][4]["field"]!=req["guarded_parent"] or p["history"][4]["coefficient"]!=req["guarded_coefficient"] or
               any(q["guard"]["K"]>p["prescribed_curvature_cap"] or q["guard"]["violation"] for q in p["history"])):
               raise ValueError("Different curvature-repaired parent or angular guard")
@@ -179,9 +183,9 @@ jobs:
           r=pathlib.Path(os.environ["RUNNER_TEMP"])
           s=r/"ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           p=r/"guarded64";data=json.loads((p/"guarded-result.json").read_bytes())
-          fixed=pathlib.Path(data["base_path"]);old=data["history"][4];cur=data["history"][-1]
-          if old["field"]!="4878c94e4c2df0f1f878288ef5a27456b15d01c9a5ca1b745a4b3bc3cc6ec637":
-              raise ValueError("The actual 4878 complete comparison parent was not restored")
+          fixed=pathlib.Path(data["base_path"]);old=data["history"][12];cur=data["history"][-1]
+          if old["field"]!="08e4f74d2b4c6a132a333749ffece7af848de72dc557405bb2606a62c1ffc055":
+              raise ValueError("The actual 08e4 position was not restored")
           if data["new_steps"]==0:
               print(json.dumps(dict(stage="no_new_guarded_child",field=old["field"],coefficient=old["coefficient"])))
               sys.exit(0)
@@ -195,14 +199,7 @@ jobs:
                "--require-parent-decrease","--additive-base-field",fixed,"--frame",r/"crown-frame-4096.json",
                "--reference-frame",r/"crown-frame-181.json","--angles",4096,"--max-depth",14,"--goal",.048,
                "--allow-recomputed-child","--out",r/"released-whole.json"]
-          for v in old["observations"]+old["tail_observations"]+cur["observations"]+cur["tail_observations"]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
+          for v in old["observations"]+old["tail_observations"]+cur["observations"]+cur["tail_observations"]+[old["dense_latitudes"],cur["dense_latitudes"]]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
           for v in (15/16,121/128,61/64,31/32,63/64,1.):cmd.extend(["--parent-probe-t",v,"--compare-latitude",v])
           subprocess.run(list(map(str,cmd)),check=True)
           PY
-      - name: Independently remeasure the released 8333 terminal two spans for the separate short-arm budget
-        if: always() && steps.released.outcome == 'success'
-        shell: bash
-        run: |
-          set -euo pipefail
-          S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_r262_ascending_8333_short_arm_tail.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --frame "$RUNNER_TEMP/crown-frame-4096.json" --field "$RUNNER_TEMP/released64/actual-additive64-010.npz" --base "$RUNNER_TEMP/direct-local/space32-16-quadratic-012.npz" --curvature 9.34 --out "$RUNNER_TEMP/8333-two-physical-terminal-spans.json"
