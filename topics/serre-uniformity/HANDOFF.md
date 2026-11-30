@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：2a297880873feb554a3cf1fd344dc9c24c83c09a**（2026-11-30 22:05:14 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本c2c4ee6fd756304def88051882e732903e6684ad /21:48:07，run46520502566/job142207648483；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：ecae75816316f303a83862e87c070d3ec925d3db**（2026-11-30 22:11:40 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本c2c4ee6fd756304def88051882e732903e6684ad /21:48:07，run46520502566/job142207648483；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
-执行环境：原生自20:32不可用，21:37:58重置后复查同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic107915323字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
+执行环境：原生自20:32不可用，22:11复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic107915323字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-full-fixed-P-reader.md)、[完整open前态](open-archive-2026-11-30-before-full-fixed-P-reader.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-first-bad-prime-reader.md)、[完整open前态](open-archive-2026-11-30-before-first-bad-prime-reader.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -30,6 +30,8 @@ R1529–1558真Ξ主互反抵消及全部零支保open/前态；B₁=1不得套�
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1609](results/R1609-original-bad-prime-full-image-and-exact-affine-tail.md)原低权候选的一次保系数U_p经可分Igusa/Fermat降为P¹三倍极的完整残数；核恰〈N_w〉，全像为deg≤N−1负块。原P3等价N个真p(2+3j)槽全零且N_r≠0；外Frobenius/原Q的cusp相位保留。同一仿射尾E的两读取接原CM自配对和−P₀²；原η零支、P2/全前缀仍保，未证不相容。
+
 [R1607](results/R1607-original-all-prime-Hecke-short-window-and-unweighted-mother-primitive.md)原高列经全SS含两端的半线性双射降至权p−1；真实逐邻居μ式把split/inert条件双向化为纯Hecke本征。Bernstein奇部、反演偶阶与Vandermonde给全部p≡11mod12、p>37的奇良素ℓ≤p−4唯一真线，移除R1580有限例外。无权母Y₁及三二边与旧母全下降双向；已付整母下降内窗可缩ℓ≤3g−2。保原r₀/P2、χ≠0及全部前缀，未证偏置必失配。
 
 [R1604](results/R1604-original-four-CM-lines-full-Eichler-primitive-and-literal-TA.md)第二坏p的齐次多项式全分成四条CM线，原2/λ标记整格给固定源G的二次Eichler原函数；全p整化必须保+J₂(R^(p²))/p。全节点Wronskian和单位双对角把真实N_w字面锁T_A(1−B)，尺度全消得J₂^[p]=T_A(1−B)/(sP)。原P3双向等价9ℒN_r=−χP且χ=−m₁；完整偏置/P2仍未排。
@@ -43,7 +45,7 @@ R1596原判别式二整阶、全规范左右邻居、V_F=D·P_F与带权对合�
 R1575–89的原两尖唯一输入、母三CM读数、四阶非齐次源、完整二进双向式、全Euler/Bézout逆与第32槽全部保原文/前态；真r₀/前缀、β1、7019例外、所有f₂ₙ/f₄ₙ及P2不删，指定偏置失配未证。
 
 
-R1565–70原三二边/母下降、Gauss全P′、K″非齐次及全部r₀/P2/P3保留。九素四行run46476907465/job142053401048与全部source/hash详open/原文，DONE不扩扫，p71须K″。固定前缀、Bᵖcarry、母端/十二尖和全modp²升不删；全矩满秩不代偏置失配。
+R1565–70全部母下降与原r₀/P2/P3保前态；九素四行run46476907465/job142053401048已DONE不扩扫，p71须K″。母端/十二尖和全modp²升不删。
 
 ### O4：实际两投影、全共链及整格
 
@@ -69,4 +71,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1589全核/谱逆继续原非零χ全前缀与P2；R1593全高尾折叠已付，R1599已将原P3双向化为同一球谐theta的完整有限原函数，继续指定χ与全部前缀/P2失配，保全部相位/高因子。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删；R1597/1602/1608已闭全源总式与参考公共行，继续同一whole V_M/I上的高Γ/实际偏置非包含。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。Actions真实pull21:48:07，原本地恢复即合并；O0–O6全OPEN持续。
+O1从R1609原坏素全核/真实尾继续原非零χ全前缀与P2失配；R1593/99全尾及球谐原函数保留。global的R1586全E-exact/精细reader及FP首子项已付，FP实际首项为pH_N仅读模p；R1595的p/p+j高源全段及高尾截止已付，CM/static/两接口及I/pI不删；R1597/1602/1608已闭全源总式与参考公共行，继续同一whole V_M/I上的高Γ/实际偏置非包含。O2已付R1594同指标及全部正指标的短区间筛界，接着处理真实可变Z；稀疏不代有限/排空。所有原p进零保留。Actions真实pull21:48:07，原本地恢复即合并；O0–O6全OPEN持续。

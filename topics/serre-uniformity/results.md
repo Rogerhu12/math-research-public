@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原一次坏素算子的完整像与同一仿射尾**：[R1609](results/R1609-original-bad-prime-full-image-and-exact-affine-tail.md)原低权候选的一次保系数U_p经可分Igusa/Fermat降为P¹三倍极的完整残数；核恰〈N_w〉，全像为deg≤N−1负块。原P3等价N个真p(2+3j)槽全零且N_r≠0；外Frobenius/原Q的cusp相位保留。同一仿射尾E的两读取接原CM自配对和−P₀²；原η零支、P2/全前缀仍保，未证不相容。
+
 - **原fixed-P完整首p总收缩与同I公共行消去**：[R1608](results/R1608-original-complete-fixed-P-first-p-contraction-and-common-period-row.md)真实pP深层log中合并全Čech；section1/链/三CM两接口/cusp全覆盖。整trace先保1/(2e)、1/(6e)，原换基保物理核且全e节点同值，才精确化½/⅙。R1595全analytic与R1602完整static给同一actual F的全W/p²行；公共κΔ恰乘L₀，单位归一保I/Msat及z_j modpI，余δC=−3q₂/2−15/8+1/(4binom(r,L)²)。全有限Hecke输入已接回；实际V_M/高Γ、全部inactive与末列非包含仍开。
 
 - **原全部素数的好Hecke短窗与无权母原函数**：[R1607](results/R1607-original-all-prime-Hecke-short-window-and-unweighted-mother-primitive.md)原高列经全SS含两端的半线性双射降至权p−1；真实逐邻居μ式把split/inert条件双向化为纯Hecke本征。Bernstein奇部、反演偶阶与Vandermonde给全部p≡11mod12、p>37的奇良素ℓ≤p−4唯一真线，移除R1580有限例外。无权母Y₁及三二边与旧母全下降双向；已付整母下降内窗可缩ℓ≤3g−2。保原r₀/P2、χ≠0及全部前缀，未证偏置必失配。

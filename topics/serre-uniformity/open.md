@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-full-fixed-P-reader.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-first-bad-prime-reader.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -54,6 +54,8 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 ## O1：原两jet及真实p进位
 
+[R1609](results/R1609-original-bad-prime-full-image-and-exact-affine-tail.md)原低权候选的一次保系数U_p经可分Igusa/Fermat降为P¹三倍极的完整残数；核恰〈N_w〉，全像为deg≤N−1负块。原P3等价N个真p(2+3j)槽全零且N_r≠0；外Frobenius/原Q的cusp相位保留。同一仿射尾E的两读取接原CM自配对和−P₀²；原η零支、P2/全前缀仍保，未证不相容。
+
 [R1607](results/R1607-original-all-prime-Hecke-short-window-and-unweighted-mother-primitive.md)原高列经全SS含两端的半线性双射降至权p−1；真实逐邻居μ式把split/inert条件双向化为纯Hecke本征。Bernstein奇部、反演偶阶与Vandermonde给全部p≡11mod12、p>37的奇良素ℓ≤p−4唯一真线，移除R1580有限例外。无权母Y₁及三二边与旧母全下降双向；已付整母下降内窗可缩ℓ≤3g−2。保原r₀/P2、χ≠0及全部前缀，未证偏置必失配。
 
 [R1604](results/R1604-original-four-CM-lines-full-Eichler-primitive-and-literal-TA.md)第二坏p的齐次多项式全分成四条CM线，原2/λ标记整格给固定源G的二次Eichler原函数；全p整化必须保+J₂(R^(p²))/p。全节点Wronskian和单位双对角把真实N_w字面锁T_A(1−B)，尺度全消得J₂^[p]=T_A(1−B)/(sP)。原P3双向等价9ℒN_r=−χP且χ=−m₁；完整偏置/P2仍未排。
@@ -66,9 +68,9 @@ R1599/1601原级16权p球谐尖形式、全坏倍数及Fermat有限原函数已�
 
 R1589原全Euler/Bézout核与XP全节点谱逆已付，固定前缀准确插值和P2高段均保；所有缺格/端点及31/144偏置见原文/逐字前态，χ≠0的全前缀失配仍开。
 
-R1587十个无共振Euler逆和真实H⁻³高于k截尾、J/E全部边界保原文/逐字前态；指定第32槽残差尚未证非零。
+R1587十个Euler逆、真实H⁻³高尾及J/E边界保前态，第32槽非零仍待。
 
-R1583完整母下降的双向二进式已付，保三Tate边全部相位、f₂ₙ/f₄ₙ及检验窗；第32槽固定核的真实和未证非零，全文见原文/逐字前态。
+R1583完整双向母下降保三Tate边、全部相位/f₂ₙ/f₄ₙ及窗；第32槽真实和未证非零。
 
 R1580旧固定权变形给全部奇好Hecke的真线和ℓ≤12(p+2)窗；R1607现已在原完整块无条件覆盖全部p>37并缩窗p−4。旧证明的有限例外不再限制此结论；实际r₀/P2失配仍须证明。
 
