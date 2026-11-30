@@ -1,5 +1,8 @@
 """Use an accumulating positive-quadratic upper-branch model in the true nonlinear position step."""
+import argparse
+import functools
 import importlib.util
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -30,19 +33,19 @@ def prices(g, obs, keep, affine=None):
     return [(int(i),float(sign[i]),np.cos(angle[i]),np.sin(angle[i])) for i in ids]
 
 
-def priced_step(c,gs,ob,dirs):
+def priced_step(c,gs,ob,dirs,include_curvature=True):
     from scipy.optimize import linprog
     gs0=gs[0]
     # Select actual signs and orientations on the parent and on every nonlinear trial.
     cuts=[];old=np.array([v[0]['peak'] for v in ob])
     mat=np.stack(dirs).reshape(len(dirs),gs0.S.nr,gs0.S.nu,3)
     geometry=[]
-    for g in gs:
+    for g in gs if include_curvature else []:
         row=W.Data(g,c)
         for jac,intercept in row.walls(12,2.696,0.,scale=1.):
             block=jac.reshape(len(jac),-1)@mat.reshape(len(dirs),-1).T
             geometry.append(np.column_stack([block,intercept]))
-    geometry=np.vstack(geometry)
+    geometry=np.vstack(geometry) if geometry else None
     winner=None
     scaled=None
     for ex in range(13):
@@ -71,8 +74,12 @@ def priced_step(c,gs,ob,dirs):
         if ex==0:
             scale=1/np.maximum(np.max(abs(J[:,:-1]),axis=0),.025)
         m=J.shape[1]-1
-        A=np.vstack([np.c_[J[:,:-1]*scale,-np.ones(len(J))],np.c_[geometry[:,:-1]*scale,np.zeros(len(geometry))]])
-        out=linprog(np.r_[np.zeros(m),1.],A_ub=A,b_ub=-np.r_[J[:,-1],geometry[:,-1]],
+        A=np.c_[J[:,:-1]*scale,-np.ones(len(J))]
+        b=J[:,-1]
+        if geometry is not None:
+            A=np.vstack([A,np.c_[geometry[:,:-1]*scale,np.zeros(len(geometry))]])
+            b=np.r_[b,geometry[:,-1]]
+        out=linprog(np.r_[np.zeros(m),1.],A_ub=A,b_ub=-b,
                     bounds=[(-.9,.9)]*m+[(0.,None)],method='highs')
         if not out.success:
             break
@@ -98,6 +105,10 @@ def priced_step(c,gs,ob,dirs):
 
 
 if __name__=='__main__':
+    flags=argparse.ArgumentParser(add_help=False)
+    flags.add_argument('--metric-cuts-only',action='store_true')
+    opts,remaining=flags.parse_known_args()
+    sys.argv=[sys.argv[0],*remaining]
     base.prices=prices
-    base.priced_step=priced_step
+    base.priced_step=functools.partial(priced_step,include_curvature=not opts.metric_cuts_only)
     base.main()
