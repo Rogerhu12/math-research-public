@@ -10,7 +10,7 @@
 
 根12/15：完整证明直接results；不新增冻结/审读/peer/重跑/祖档前置。必要新科学量只在公开Actions算并如实记费；仓库保源码/参数/run/hash/短结论及必要小状态，不放整日志/证书包（原清理632850cd）。H<10KB/open<30KB/md<100KB/topic<200MB。美元数学；根16子代理astra/ultra。不得因时限、中间报告或输入失败停下。
 
-当前日志续写 [log-2026-11-30-continuation.md](log-2026-11-30-continuation.md)；旧log.md完整保留，只因单文件100KB上限另起续卷，不新增归档或审查前置。
+当前日志续写 [log-2026-11-30-afternoon.md](log-2026-11-30-afternoon.md)；旧log.md完整保留，只因单文件100KB上限另起续卷，不新增归档或审查前置。
 
 ## 完成标准
 
@@ -26,7 +26,9 @@
 
 H10实际入口已从H9真44态提交：同800b、50×57独立新网，两个经过全采样重读的真倾斜轴、同一C²标量高度及其全部六导，精确上/下Gram支共同用系数；两序法球将有限空间对的负yaw全半转精确消去，原坏点和同见证两色/全像继续真测。新空间接受尚未返回。
 
-H10从真44使用[单一可积高度的精确Gram双支](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)，同一f的两导/共同倾斜轴，不用不可积点态最优。H12从同一44独立准备[双静帽初始pose](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)：γ(y)/a(y)保同g、G逐纬不变，H在族内逐t固定；真帽点/法向/实际D一起变化，新两内球半径门代替旧GRIP/RSTAR。H12待实际入口，H10新结果未返。
+H12从真实H9累计44态独立启动：固定800b材料，γ(y)/a(y)同时释放两静帽初始yaw/轴向位置，完整六迹及帽点/法向/实际D随候选一致改变；在每个时间族中H仍逐点不动。两工作网/50×57独立网，全半转有限空间对双序法球，原坏点、同源两色宏观及新的双内球半径必要门一起读。每条单变量有限Gram双支真实求交、共同系数凸行和实际全壳再测；G逐纬不变不代表E/F已解。尚无实际新接受，不授全域资格。
+
+H10单一可积高度从同一44独立已实际推ebdb1d19… / 13:46:46 UTC；两实际pull重试轮README均核对未变。其空间接受未返，H11仍独立从37，不混计数。
 
 H11 [柱半径与全周期共同角](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md) run46426353242/job141874203378独立从H8真37科学中，不混44链。ψp=B、ψy=H；径积分E精确不授F/G闭合或两周期。共同C²位置六导/完整硬端/真正空间变化继续。旧65f8保开腰精确类及原固定帽短turn已排，不续原H2/H4，真实末账见notes。
 
