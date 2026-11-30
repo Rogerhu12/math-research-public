@@ -175,3 +175,5 @@
 - [R1096 An exact moving return wall, both bent caps and the whole marked short extension](R1096-an-exact-moving-return-wall-both-bent-caps-and-the-whole-marked-short-extension.md)：已证明正文范围，真实闭合全g仍待付。
 
 - **R1100** [完整证明及其适用范围](R1100-a-nonlinear-square-root-spatial-start-with-four-exact-gram-marginals-on-the-mirrored-cap.md)。
+
+- **R1101** [完整证明及其适用范围](R1101-two-true-wall-arcs-lock-one-elliptic-ring-and-a-larger-protective-profile-exhausts-their-cones.md)。
