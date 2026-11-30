@@ -15,7 +15,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 95
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -34,7 +34,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
           mkdir "$RUNNER_TEMP/r395"
-          git archive f025da73a80f617d7197a31e3562bd6ca90177bc "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive "$GITHUB_SHA" "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -77,3 +77,20 @@ jobs:
           set -euo pipefail
           python -u "$S/3f95_short_waist_cooriented_full_xyz.py" --warm "$RUNNER_TEMP/fixed16.npz" --spans 32 --degree 21 --steps 9 --rad 53 --angles 103 --out "$RUNNER_TEMP/fixed32.npz"
           python -u "$S/3f95_short_waist_material_rigid_witness.py" "$RUNNER_TEMP/fixed32.npz"
+      - name: Price signed curvature, Gram and six real material points on the 64-span child
+        run: |
+          set -euo pipefail
+          parent=$(python -c 'import hashlib,numpy as np,sys; print(hashlib.sha256(np.load(sys.argv[1])["c"].tobytes()).hexdigest())' "$RUNNER_TEMP/fixed32.npz")
+          if test "$parent" = 64b01409d5b9cbce51a26a1953c88f8013fcf5c47338f64bd3b9f294d3bcbcff; then echo original_64b_recovered; else echo independent_real_32_parent="$parent"; fi
+          python -u "$S/3f95_short_waist_cooriented_priced.py" --expected "$parent" --warm "$RUNNER_TEMP/fixed32.npz" --spans 64 --degree 31 --rad 75 --angles 111 --sites 9 --steps 18 --out "$RUNNER_TEMP/fixed64.npz"
+          python -u "$S/3f95_short_waist_material_rigid_witness.py" "$RUNNER_TEMP/fixed64.npz"
+      - name: Follow the same physical spline and original metric to 128 spans and 41 angular frequencies
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_cooriented_priced.py" --warm "$RUNNER_TEMP/fixed64.npz" --spans 128 --degree 41 --rad 117 --angles 151 --sites 9 --steps 10 --out "$RUNNER_TEMP/fixed128.npz"
+          python -u "$S/3f95_short_waist_material_rigid_witness.py" "$RUNNER_TEMP/fixed128.npz"
+      - name: Bound the literal final 64-span child on all four moving charts and both angular halves
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_cooriented_child_cover.py" "$RUNNER_TEMP/fixed64.npz" --rad 1000 --angles 256 --arc 128000 --receipt "$RUNNER_TEMP/bound64-a.json"
+          python -u "$S/3f95_short_waist_cooriented_child_cover.py" "$RUNNER_TEMP/fixed64.npz" --rad 2000 --angles 512 --arc 128000 --continue-from "$RUNNER_TEMP/bound64-a.json" --receipt "$RUNNER_TEMP/bound64-b.json"
