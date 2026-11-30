@@ -517,3 +517,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R938：所有注册硬盘对的首次出口长度下界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)：实际开发、微小mark的全方向控制、重叠端弧的最优分配、出口inf及角胞下估；不依赖肩部连接。
 
 [R940B：在原管度量上整理一条真实空间纬圈](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)：真弧钟可展袖、变D误差、完整C²接带与真实宏支撑/内球微分；有限整体资格仍开。
+
+[R935：完整腰热演化与六个真实空间试步](notes/2026-11-30-r935-registered-waist-heat-and-spatial-shoulder-return.md)：0新增，真43及全物理峰保留；新的两翼高度/支撑构造直接续此原料实体。
