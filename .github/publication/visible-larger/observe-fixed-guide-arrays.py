@@ -1,4 +1,4 @@
-"""Read two complete, independently scoped original-result reference censuses."""
+"""Read three complete independent scopes of historical scientific measurements."""
 import json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,21 +7,35 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-first={"path":"control-only/official-historical-recursive-row-results-reference-candidates.json","bytes":13432,"git_blob_sha":"326084654c0c9bb544da46064c1cf7093957cea5","sha256":"8d5152f99074de2b61c04939a591475cf36ec6d9c88490dfc451154fc2a588d8"}
-second={"path":"control-only/closed-physical-and-budget-measurement-row-report-reference-candidates.json","bytes":17731,"git_blob_sha":"3f188e62b6c559ad216e0377221e97a392059983","sha256":"02af981a58bf360f318d634b0087bca476073f30d4d5105dfe1e882a6b6ec1f0"}
-a=json.loads(p.source(first));b=json.loads(p.source(second))
-g21=[r[:5]+[a["official_runs"][r[4]]["source"],[v[0] for v in r[6]],sum(v[1] for v in r[6])] for r in a["files"]]
-g19=[r["original"]+["original-resource-records" if r["producer_resources"] else "original-finished-record",(r["additional_completion"] or [None,None,None])[2],[v[0] for v in r["tables"]],sum(v[1] for v in r["tables"])] for r in b["records"]]
-if len(g21)!=21 or sum(r[1] for r in g21)!=594012: raise ValueError("whole official result group differs")
-if len(g19)!=19 or sum(r[1] for r in g19)!=493620: raise ValueError("whole original resource result group differs")
-groups=[("twentyone-original-official-result-tables",first,g21),("nineteen-original-resource-measurement-tables",second,g19)]
-targets=g21+g19
-index={"schema":"two-complete-original-result-current-reference-censuses-v1","scope":"Two separately declared producer classes, each with a complete current-tree reference census. Read only; every original science byte remains unchanged.","reports":[]}
-q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/141565437497/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
-if q.returncode==0:
-    index["publication60_original_log"]={"bytes":len(q.stdout),"sha256":p.sha(q.stdout)}
-    if len(q.stdout)<100000: index["publication60_original_log"].update(put(q.stdout))
-else: index["publication60_original_log"]={"returncode":q.returncode,"diagnostic":q.stderr.decode("utf8",errors="replace")}
+first={"path":"control-only/37-complete-historical-primaries-original-measurement-members-read-only.json","bytes":24103,"git_blob_sha":"bf5cc1de32e64fa98d946fbc879f5f7f7a05cd1b","sha256":"9f18d20f1b893503184cc0d150e7788ce67560744986ea1f1b702118a3af039b"}
+second={"path":"control-only/supplementary-53-ended-primaries-measured-member-candidates.json","bytes":28439,"git_blob_sha":"2c238a368d9395a2101ac2948405d32ba30f0264","sha256":"cd4138c7635bcf6b843a36d3a32e434f15957b852cb93a5df9c94d1b54bd60b2"}
+third={"path":"control-only/four-keyed-original-measurement-candidates.json","bytes":3319,"git_blob_sha":"718e1aa63af14832ff6004a303bea30153eb71db","sha256":"bfae41c552a9c0e0f83670862205f525de5063ecd3169d1ecdbbf28d9a082d83"}
+a=json.loads(p.source(first));b=json.loads(p.source(second));c=json.loads(p.source(third))
+def parts(pointer):
+    if not pointer.startswith("/"): raise ValueError("explicit pointer absent")
+    return [v.replace("~1","/").replace("~0","~") for v in pointer[1:].split("/")]
+def normalize(table):
+    return [r[:5]+[r[6],[parts(v[0]) for v in r[8]],sum(v[1] for v in r[8])] for r in table["rows"] if r[9]>0]
+g26=normalize(a);g15=normalize(b)
+old={r[0]:r for r in a["rows"]}
+g4=[]
+for r in c["rows"]:
+    q=old[r[0]]
+    if r[:4]!=q[:4] or q[9]!=0: raise ValueError("independent keyed original identity")
+    g4.append(r[:4]+[q[4],q[6],[parts(v[0]) for v in r[4]],sum(v[1] for v in r[4])])
+if len(g26)!=26 or sum(r[9] for r in a["rows"])!=379833: raise ValueError("first original measurement census differs")
+if len(g15)!=15 or sum(r[9] for r in b["rows"])!=73039: raise ValueError("second original measurement census differs")
+if len(g4)!=4 or sum(r[5] for r in c["rows"])!=92616: raise ValueError("keyed original census differs")
+groups=[("twentysix-original-ended-primary-measurement-arrays",first,g26),("fifteen-further-original-ended-primary-measurement-arrays",second,g15),("four-original-ended-primary-keyed-measurements",third,g4)]
+targets=g26+g15+g4
+if len({r[0] for r in targets})!=45: raise ValueError("overlapping original primaries")
+index={"schema":"three-complete-ended-original-primary-measurement-reference-censuses-v1","scope":"Three separate complete measurement-scope censuses, read only. Complete_rows counts original named-array elements or named-object members and never independent physical phases or new scientific budget. Every original data byte, input, source, parent, coefficient and terminal state remains unchanged.","reports":[]}
+for label,job in [("publication61",141568140662),("publication62",141576182492)]:
+    q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    if q.returncode==0:
+        index[label+"_original_log"]={"bytes":len(q.stdout),"sha256":p.sha(q.stdout)}
+        if len(q.stdout)<100000: index[label+"_original_log"].update(put(q.stdout))
+    else: index[label+"_original_log"]={"returncode":q.returncode,"diagnostic":q.stderr.decode("utf8",errors="replace")}
 with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
     repo=Path(tmp)/"main"
     p.call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=8","--no-checkout","https://github.com/"+p.REPO+".git",str(repo))
