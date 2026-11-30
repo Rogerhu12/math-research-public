@@ -123,3 +123,5 @@
 - [R1039 The prescribed ends of the R1035 shoulders force the whole terminal image past the held-distance threshold](R1039-true-rim-data-and-normal-rotation-force-held-distance-on-arbitrary-free-shoulders.md)：已证明其正文范围，非全任务完成。
 
 - [R1040 A necessary normal shape change at the true grip and the cost of holding both planar lips rigid](R1040-a-forced-normal-grip-jet-and-the-cost-of-two-rigid-planar-lips.md)：已证明其正文范围，非全任务完成。
+
+- [R1041 All four moving angular critical values are corrected on every radius of the wide nonlinear shell, with one full-interval remainder estimate](R1041-all-four-angular-critical-values-are-corrected-on-every-radius-of-the-wide-shell.md)：已证明其正文范围，非全任务完成。
