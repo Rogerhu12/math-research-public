@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **实际 FIRST／整个 chi0 真二变量十五来源的普通 C54 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md)。run46415364858/job141836560303/1，1.768506792s/exit0；15记录全成，固定8 gcdA度7,0,0,0,0,0,0,0，单S^0=1；全部NUM/实际二变量DEN/RAW/Quad回D80，只剥c26得完整C54。仅必要普通覆盖，未factor/字段或排空chi0；全部metadata已存。
+
 - **纯证明／整个 chi=x=0 面由真实 PB/EB 固定七阶伴随普通排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md)。真F4=−(A+1)^3PB、E3=(A+1)^2EB；整系数短除加mod5互素保证固定7×7整数矩阵可逆，伴随回非零常数，完整原误差/厚度下降给1∈(I,chi,x)。仅chi0付x，不改4042 FIRST支持；0数学执行。
 
 - **新 FIRST 登记／整个 chi0 真二变量十五原来源与固定八源普通纯 x 目标** — [R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md)，[完整源码](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first.py)。完整物理QQ[x,A]分母先支付，七恢复零/八固定扫描、单S^deg、QQ(x)新分母全部清回十五NUM/DEN/RAW/Quad；纯x只剥c。根全文审1009+595行，执行前0次，唯一120s/1GiB/135；实际结果待回。
