@@ -70,3 +70,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1082：真正两旗读者、完整 resultant 与 St 切向（2026-11-30）
 
 在原允许的 (d/p)=1 家族中，三壳的两长壳分别因完整后缀和及原 old 周期为零消去；首项严格化为 P¹(Z/p²) 上的全两旗 Fermat 和。ν_z 为固定 tame 协变、独立原 x/d 的 norm-one 参考平均。全式同时含 Teich resultant D(x) 与 μ_a∂logR，μ_a 精确等真 St 多项式的 [X^(p−2)Y] 系数；其唯一高权提升为 θψ₁^pχ−p。没有把逐 x 的参照或单点导数当作原完整周期。 [完整证明](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)。
+
+
+### R1082：完整两旗首项的真正 signed 对数积分（2026-11-30）
+
+由原 a_p=0 及 α²=−p 构造两根平均分布 μ⁺，深二质量 −h₂/p；所有后续尾界及异常 2→3 的全 p 子球相消逐式支付。原首项准确等于带同 ν_z、tame、137、stab 和全 Pic 权的 −∫log(q_x/q_x₀)dμ⁺。实际未分歧 torus 给 R=Λ(1−Nc)/N(1+cr)，tame 平均精确恢复 finite-log carry；first wild variation 的 0、±1 角为零，其余角全部保留。此等式不给完整积分非零。 [完整证明](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)。
