@@ -96,9 +96,39 @@ def directions(a,j,c,P,b,jb):
     return out,dc
 
 
+PREVIOUS=[
+ '415265ed792cfc8f1d65527d5c5c650ed96e1cec76f392ee528aa97dd4612063',
+ 'c4c6f1ba849e3ad2d63dc968852f04bdcb8a7180c9a8215e084864549002b1c8',
+ '5a5743b404ca8feca61e04b059fb0c9e714d15bfb67ce12ac261055057675062',
+ '14ae789474b4c747ad3517a5355b2503d2f41c24f48bedf9829e44d17637c154',
+ 'ea0474015b636515b3fdc8217c7b3754440f6ef65412b7d11849bbb356086dbd']
+
+
+def original_chain(path,n):
+    if path is None:return [np.zeros((n,3)) for _ in PREVIOUS]
+    result={}
+    for line in Path(path).read_text().splitlines():
+        if '"stage": "genuine_shifted_height_position"' not in line:continue
+        val=json.loads(line[line.index('{'):])
+        if val['sha'] not in PREVIOUS:continue
+        i=PREVIOUS.index(val['sha']);c=np.array(val['controls'],dtype='<f8')
+        if c.shape!=(n,3) or c.shape!=(649,3) or sha(c)!=PREVIOUS[i] or val['t']!=np.linspace(0,np.pi,5)[i]:
+            raise ArithmeticError('previous complete spatial position')
+        result[i]=c
+    if set(result)!=set(range(5)):raise ArithmeticError('all five original physical controls required')
+    return [result[i] for i in range(5)]
+
+
+def between(fields,t):
+    times=np.linspace(0,np.pi,len(fields))
+    j=min(np.searchsorted(times,t,side='right')-1,len(times)-2)
+    v=(t-times[j])/(times[j+1]-times[j]);w=v**3*(10-15*v+6*v*v)
+    return (1-w)*fields[j]+w*fields[j+1]
+
+
 def main(args):
     seed=D.SEED.build();space=Fixed(args.n);grids=[D.Grid(seed,space,k) for k in range(3)]
-    a,b,h=grids;P=H.Project(a.m);ts=np.linspace(0,np.pi,args.phases);fields=[];poses={}
+    a,b,h=grids;parents=original_chain(getattr(args,"previous",None),a.n);P=H.Project(a.m);ts=np.linspace(0,np.pi,args.phases);fields=[];poses={}
     def emit(stage,**data):print(json.dumps(dict(stage=stage,**data)),flush=True)
     emit('whole_nonruled_parent',reference='original 69d 48 material phases',spatial_shape=(64,160,200),
          source_sha=hashlib.sha256(PARENT.read_bytes()).hexdigest(),height_controls=a.n)
@@ -106,7 +136,16 @@ def main(args):
         js,pose=read_fields(t,grids);j,jb,jh=js;c=np.zeros((a.n,3))
         poses[t]=pose;initial=[g.view(q,c) for g,q in zip(grids,js)]
         emit('unchanged_grip_real_parent',t=t,pose=pose,views=initial,coframe_fixture=D.single_metric_check(j))
-        views=initial
+        origin=between(parents,t)
+        choices=[]
+        for gain in (1.,.5,0.):
+            v=gain*origin
+            trial=[g.view(q,v) for g,q in zip(grids[:2],js)]
+            if all(r['K']<9.033 for r in trial):choices.append((max(r['gram'] for r in trial),gain,v,trial))
+        if choices:
+            _,gain,c,vs=min(choices,key=lambda z:z[0]);views=vs+[h.view(jh,c)]
+        else:gain=0.;views=initial
+        emit('actual_phase_origin',t=t,origin_sha=sha(origin),selected_fraction=gain,views=views)
         for step in range(args.steps):
             out,dc=directions(a,j,c,P,b,jb);good=[]
             for name,d0 in [('integrated-XY',None),*out]:
@@ -124,12 +163,11 @@ def main(args):
             _,method,s,c,vs=min(good,key=lambda v:v[0]);views=vs+[h.view(jh,c)]
             emit('genuine_shifted_height_position',t=t,step=step,method=method,scale=s,views=views,
                  sha=sha(c),controls=c.tolist())
-        fields.append(c)
+        fields.append(c-origin)
     records=[]
     for t in np.linspace(0.,np.pi,2*args.phases-1):
-        j=min(np.searchsorted(ts,t,side='right')-1,len(ts)-2);v=(t-ts[j])/(ts[j+1]-ts[j])
-        w=v**3*(10-15*v+6*v*v);c=(1-w)*fields[j]+w*fields[j+1]
-        jets,pose=read_fields(t,[h]);base=h.view(jets[0],np.zeros_like(c));child=h.view(jets[0],c)
+        origin=between(parents,t);c=origin+between(fields,t)
+        jets,pose=read_fields(t,[h]);base=h.view(jets[0],origin);child=h.view(jets[0],c)
         emit('unfitted_phase_and_spatial_observer',t=t,parent=base,child=child,center=pose['center']);records.append((base,child))
     pi,pf=poses[ts[0]],poses[ts[-1]];dz=pi['center'][2];f=pf['center'][2]
     ai,af=[np.arctan2(p['basis'][1][2],p['basis'][1][1]) for p in (pi,pf)];delta=ai-af
@@ -141,4 +179,4 @@ def main(args):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--phases',type=int,default=5);p.add_argument('--steps',type=int,default=3);p.add_argument('--n',type=int,default=7)
-    main(p.parse_args())
+    p.add_argument('--previous',type=Path);main(p.parse_args())
