@@ -21,3 +21,5 @@
 已证明：实际负七Heegner图乘负959域反循环射线单位，给原h1χ137的全深度物理调节子；仅q处阶p，模p为完整Miller符号唯一单位倍。 [完整证明](results/R1082-physical-heegner-graph-and-anticyclotomic-unit-for-the-miller-residue.md)。
 
 已证明：原负七扭全Bloch–Kato整格为Zp·Z7；完整负959属字符图Z959=t_p Z7且t_p∈pZp，固定主除子给残余零，真trace零模p²射线检测v_p(t_p)=1。 [完整证明](results/R1082-full-negative-weight-four-selmer-lattice-and-the-divided-minus959-cycle.md)。
+
+已证明：同一完整新R1以真实双数杯积、惯性嵌套交换子和所有标记的符号选择，同时杀早期二次奇异系数；e早行属y³、原反向投影属y⁴，j≤n−3。 [完整证明](results/R1084-simultaneous-vanishing-of-the-quadratic-earlier-singular-coefficients.md)。
