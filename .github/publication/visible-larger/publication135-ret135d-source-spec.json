@@ -1,0 +1,298 @@
+{
+  "schema": "closed-ret47-bounded-original-resource-companion-sharing-v1",
+  "basis": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+  "existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_audit_source_fields.mjs",
+    "name": "restore_completed_audit_source_fields.mjs",
+    "bytes": 2005,
+    "git_blob_sha": "0c15d36a8c63052022732c66ff59e188c04229b2",
+    "sha256": "f62b15fbd24c70a416a538e7c72ad45960326e6ccf0ff464ed9f107ddca09fbb"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-retention47-legacy-exact-raw-retention.json",
+        "name": "resume-20261127-retention47-legacy-exact-raw-retention.json",
+        "bytes": 96611,
+        "git_blob_sha": "35aca3e1f15ee38476bfbf3b81d3c9c0d15286ad",
+        "sha256": "5d1bde9c2adb5f483ec445a76e6ae879e70923ad5da3e88159f5618de8910302"
+      },
+      "new_note": {
+        "role": "retrospective RET47 bookkeeping sharing exact original administrative resource and archive fields",
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-retention47-legacy-exact-raw-retention.json",
+        "name": "resume-20261127-retention47-legacy-exact-raw-retention.json",
+        "bytes": 78123,
+        "sha256": "65f344e784a3639e461b443e9a2d98b6d641032c5f9d8b0d8774f7941e18e4a1",
+        "git_blob_sha": "393726d418d99a2591525edae61919eb0c1d3ae0"
+      },
+      "bytes_saved": 18488,
+      "independent_complete_originals": [
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-r51-split-float-r2-resource.json",
+          1011,
+          "aecc73d5cb27b34134958615564359a72faf7a9a",
+          "f102c5223cbcfa377f0c21e861819f4c72b60056cb30c17ab2ae13be08bd4533"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-outer-shared-schur-cut-r1-resource.json",
+          1248,
+          "e5e2074e9b8cd677dadc88bf668ce40291ee1eb2",
+          "e920199434eac69752bd7bb0ff150a33f17dee21ce90eb8c5818607dfc5ebb61"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-two-cell-refined-source-reweight-r1-resource.json",
+          1362,
+          "1713edd100af2832423098618b23f78e45329289",
+          "6350795acbfa330405071a45ceb18027926f8caf45ada2bc7746ddd8b732ec6a"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-two-cell-m4-source-attribution-r1-resource.json",
+          919,
+          "6f8dc6b48f535409ceffd0fe20965d0630850a34",
+          "c68c916158ccfbff6f9913f8094aaaebc4eb21a2bea303669aa97e0dbd310626"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-strong-two-material-low-pb-12to13-low46-r1-resource.json",
+          1584,
+          "f99c21e30105616955ac1652691c1f00a58a4fee",
+          "66852768f81166c819105f45a4a0cdcb65791ef3879260549433a90956a5caab"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r82-complete-low-cut-r1-resource.json",
+          1299,
+          "c463c31b0ec9bab38d6007cd9d11a53e3104887f",
+          "6176c6432d66272018369766c9bdd51528b653595b8ecbf2cb0eb613febdeee1"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-13-root-hybrid46-cut-r1-resource.json",
+          2525,
+          "49769a6e28f37288c979f464d5b1092092ca08b4",
+          "9a49461f0844c41b57a3a62dd85505de33be3204821ac70cd92803e06d1aa061"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-13-closure-r100-spectral-r1-wide-resource.json",
+          1123,
+          "90857af469a7cf3266d05159be26221285ec350c",
+          "cdc91afa50b653ebe79c551dfc823ce4dc5c38991a3a5ab0767fe164be627d3a"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-outer-cell0-piecewise-general-r1-resource.json",
+          1065,
+          "746fefc609759708ad470b936a175f7a9f95e1f9",
+          "0f9c53a2464e1f5d8f72e9c22dd424ab1cc8167cd54beadb72edded6fbbc7f5a"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-outer-cell0-piecewise-general-r2-resource.json",
+          1158,
+          "8ecf5f01efb41f202b894a31f2e09704d8bf0b7b",
+          "d954308a8b3b24b49526fe5297fd4e5679b1ecf3505fbd18e1808be8cbf3295e"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-outer-cell0-components-357-r1-resource.json",
+          1289,
+          "b9151a86c5a15761e9a6044f8cf977dbd134d73f",
+          "342b8525aa8a347c197a4ad039d2713e29c47734a79064ffd6fbe33d2e45cc34"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-outer-positive-moments-cell0-stream-r1-manifest.json",
+          47480,
+          "3dd6cfac68d17023301890b4a2f8ecca58076c6e",
+          "d2d4867954e26be565f9a5414805ed11de3a7bc7466e829369755bf47aa04fb2"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r82-full-low46-replay-r1-plan.json",
+          2288,
+          "19575e84fd8c12fb36fdbabf0572bfc41590f012",
+          "3ff3a333befc81f9db95a2b9328a6c2deb849da1dca82e908c0f6afff4aef447"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-r66-seg7-complete-cell-executed-manifest.json",
+          6955,
+          "1fc13deeef7ec43d4ad9adc2cd06017decdb0202",
+          "1dfe1a5af5a3ea678e63e59bfb78f24efe77506f58b0bf686526f13e549afaaa"
+        ],
+        [
+          "0089b00e4e587b0716a2e94de35d06fe7bf901eb",
+          "topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-r66-cell0-executed-manifest.json",
+          10305,
+          "831477fdd164d2a7619b9ca10f6c0f71ecdc964a",
+          "34073ec292af8ee3a471a9ec979f05306dc2626b88d77ebf34620b684488cecb"
+        ]
+      ],
+      "equal_whole_subfields": [
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-closure-r51-split-float-r2-resource.json"
+          ],
+          0,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-closure-outer-shared-schur-cut-r1-resource.json"
+          ],
+          1,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-closure-two-cell-refined-source-reweight-r1-resource.json"
+          ],
+          2,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-closure-two-cell-m4-source-attribution-r1-resource.json"
+          ],
+          3,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-closure-strong-two-material-low-pb-12to13-low46-r1-resource.json"
+          ],
+          4,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-root-r82-complete-low-cut-r1-resource.json"
+          ],
+          5,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-13-root-hybrid46-cut-r1-resource.json"
+          ],
+          6,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-13-closure-r100-spectral-r1-wide-resource.json"
+          ],
+          7,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-tail-outer-cell0-piecewise-general-r1-resource.json"
+          ],
+          8,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-tail-outer-cell0-piecewise-general-r2-resource.json"
+          ],
+          9,
+          []
+        ],
+        [
+          [
+            "full_original_resources",
+            "notes/2026-11-12-tail-outer-cell0-components-357-r1-resource.json"
+          ],
+          10,
+          []
+        ],
+        [
+          [
+            "complete_nested_dependency_groups",
+            "outer_cell0_complete_moment_groups",
+            "groups"
+          ],
+          11,
+          [
+            "groups"
+          ]
+        ],
+        [
+          [
+            "complete_nested_dependency_groups",
+            "R82_complete46",
+            "full_original_batch_plan"
+          ],
+          12,
+          []
+        ],
+        [
+          [
+            "complete_nested_dependency_groups",
+            "outer_cell0_complete_substages",
+            "full_original_upstream_commands"
+          ],
+          13,
+          [
+            "formal_executions"
+          ]
+        ],
+        [
+          [
+            "complete_nested_dependency_groups",
+            "outer_cell0_complete_substages",
+            "complete_input_hashes"
+          ],
+          13,
+          [
+            "input_hashes"
+          ]
+        ],
+        [
+          [
+            "complete_nested_dependency_groups",
+            "outer_cell0_complete_substages",
+            "source_hashes"
+          ],
+          13,
+          [
+            "segment7_source_hashes"
+          ]
+        ],
+        [
+          [
+            "complete_nested_dependency_groups",
+            "outer_cell0_original_nodes_and_endpoint_repair",
+            "formal_executions"
+          ],
+          14,
+          [
+            "executions"
+          ]
+        ]
+      ],
+      "original_admin_publication": "be3d20e8598a377751247afc588415e3013b3df0",
+      "current_ref_paths": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-27-retention47-twelve-complete-legacy-results.md"
+      ],
+      "role_boundary": "Earlier actual result, plan, resource, and integral manifests are left intact. RET47 is a retrospective November 27 disposal ledger for completed earlier files. No later non-formatting registry among the 194 reviewed retention documents names this ledger, and the current indexed references are the own explanatory article. The genuine retained earlier primary ledgers RET25/43/44/45/46 are left untouched. No scientific state, old negative result or budget has been inferred."
+    }
+  ],
+  "net_topic_if_all": 18488
+}

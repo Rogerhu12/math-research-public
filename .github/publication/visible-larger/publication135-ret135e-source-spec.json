@@ -1,0 +1,190 @@
+{
+  "schema": "ret39-completed-original-workflow-command-ledger-v1",
+  "basis": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+  "reader": {
+    "role": "restore concluded audit commands verbatim from whole original public workflows",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_original_workflow_commands.mjs",
+    "name": "restore_ended_original_workflow_commands.mjs",
+    "bytes": 1441,
+    "sha256": "0a6b5ca4c602f8cbdd69bfbfafef9c2cbbcac6afcf008240919e0a12783c603e",
+    "git_blob_sha": "34ce2fa8b72efc04c341df9ccf1a99e278a8d698"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-standalone-intents-retention39-provenance.json",
+        "name": "legacy-standalone-intents-retention39-provenance.json",
+        "bytes": 59757,
+        "git_blob_sha": "385a5bbf72f75f699e936a7faf5b429cfe7e86ea",
+        "sha256": "3f56142bedece91fe52a378c9717dc5a396350b18c3c532c3315b6b625c9f7b8"
+      },
+      "new_note": {
+        "role": "historical command provenance sharing only original whole-workflow command copies",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-standalone-intents-retention39-provenance.json",
+        "name": "legacy-standalone-intents-retention39-provenance.json",
+        "bytes": 45471,
+        "sha256": "837b69cca22ddf656fe93cde3ce22dbb259f8fa8d2cada00da086b6646b10888",
+        "git_blob_sha": "0534ac02ad667f0f0771846726469e1bb2c8c5d0"
+      },
+      "bytes_saved": 14286,
+      "original_complete_workflows": [
+        {
+          "run": "43598917532",
+          "attempt": 1,
+          "conclusion": "failure",
+          "commit": "4b8b2bfdd417f76574dcc2a8e2353c4c2dce3e21",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 39225,
+          "git_blob": "97c871fe800e540b01e91ef106b45755fc44cf1e",
+          "sha256": "f737513c351c6b88bc534ce54f173686ba4c78ed68276525569c32d24f429944",
+          "original_command_bytes": 638
+        },
+        {
+          "run": "43602070499",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "fd4f5619dd5ba35cf30c571338b48530448c8cee",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 42294,
+          "git_blob": "78958279ea8c2f4a2bb5886e95a1e24218961805",
+          "sha256": "0bcd97c7c747eeb6525511118a51a1f940a9c0db123db82501d528d221e8d23e",
+          "original_command_bytes": 613
+        },
+        {
+          "run": "43603477207",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "2501ebf616351245b398e6b3ef33c2e6c5546bff",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 46029,
+          "git_blob": "1c9b7a00e84c28f8aec6a095593a8489a55411a6",
+          "sha256": "3490866d324fab6de789598251e3f2a626053a480f09ba74f6d231fcb8cb4345",
+          "original_command_bytes": 915
+        },
+        {
+          "run": "43604874829",
+          "attempt": 1,
+          "conclusion": "failure",
+          "commit": "fb32e240ba4bb4dee5c07cd5e78cb92a56c57d65",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 51071,
+          "git_blob": "b1435228375da38c734ab66bf78405f1594843c9",
+          "sha256": "1bb75611e9d336cef7ccf346136a50da69c9a3c91c1d6311fdfcc2fb56dbcebe",
+          "original_command_bytes": 916
+        },
+        {
+          "run": "43608931469",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "2a251065ca5ebbccc0c5571227af737fa6b65961",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 59460,
+          "git_blob": "bfbfc379ba22be9652e6ef15473224d77cedfc17",
+          "sha256": "553730600947599d8d0a379307f3dbdb0e9b4d209bcaca0800af889f7a595721",
+          "original_command_bytes": 924
+        },
+        {
+          "run": "43610469627",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "b92d4b20b9dc8c81ed94977c2b0807e5281a4b8b",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 62394,
+          "git_blob": "cd757abab8a5803d4486364c42d3112da709b017",
+          "sha256": "fbb5e20441e45e89b6e902503e9a1c3d37716ad6b5b080db8aa02a13b406e775",
+          "original_command_bytes": 928
+        },
+        {
+          "run": "43612331803",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "f4896bba5fe43c784d2af965b36336b8f9256d87",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 68314,
+          "git_blob": "8d8f07b4c08341883e21b39312d9172592abea5e",
+          "sha256": "b031d54c883a1aa5f4f3813c1c4805de10d64a23aabe170d70dc81766fc8e03e",
+          "original_command_bytes": 935
+        },
+        {
+          "run": "43614132961",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "8ed43e0b1119f009642eb983141ad3e86f28af78",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 71751,
+          "git_blob": "2e8ce8f5980f7e12eb8be3f23b698abc85dcc695",
+          "sha256": "677036c2724efdb8832ca479d3974649d7bda1154e553ab2b493886f591cf275",
+          "original_command_bytes": 1285
+        },
+        {
+          "run": "43614990381",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "4dce418073cf3152a0c33337e103bb746f485c76",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 75979,
+          "git_blob": "1b0d791ab328f343bc2dcaa645508198ee03747a",
+          "sha256": "443221cbe83c51b6e90d9325725532df1929c69ba6753a0e304b850f3efc82a2",
+          "original_command_bytes": 930
+        },
+        {
+          "run": "43616658549",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "65fdfd019da295f42c4510a2f3081f3b4a2c59f4",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 79412,
+          "git_blob": "1f09a17216fbe4ef78dc2aca86c3646990fe3c20",
+          "sha256": "269ef7a9ee5f35ca41e1b7f5b893ff06c289df869d97063ee05bdd07aadab1f4",
+          "original_command_bytes": 1197
+        },
+        {
+          "run": "43618014985",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "6e9af38927c58e173c7922052ab58ca594af4bc7",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 83590,
+          "git_blob": "6ae4c32f8bd18eb273312cbd90b07c9a8e52ebb1",
+          "sha256": "ecec4c47c1c7e34a97fcd03407f40654ff3029991932855a14a718562c9f5cbd",
+          "original_command_bytes": 1195
+        },
+        {
+          "run": "43620111146",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "56e8912844b6d7fafa268a9da8f184d6d055756f",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 89583,
+          "git_blob": "9f3eae1c8baec7d3b7c61cba282dc808858134e8",
+          "sha256": "1c8432fce30921065616296c6d81da0ad5619f9150ab6788565bb9795b2d07d3",
+          "original_command_bytes": 1207
+        },
+        {
+          "run": "43621054216",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "8a59ebd9d241bf424e9ba1c272e22b76264a034c",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 93011,
+          "git_blob": "73ff0932bdd9be9051480be58c559bb07d57bc23",
+          "sha256": "1feaa1ac1c1f0e526eb3385c6a2c1a158735edb6e04c7d86879ddac9cf869932",
+          "original_command_bytes": 1506
+        },
+        {
+          "run": "43623850723",
+          "attempt": 1,
+          "conclusion": "success",
+          "commit": "34abbdf26804307a61fa4d18139c969c1cf9c445",
+          "path": ".github/workflows/visible-larger-public-mainline.yml",
+          "bytes": 96648,
+          "git_blob": "2e47fcdbe55baeea04556f156baa2c2f86e7844b",
+          "sha256": "ecf500e37c17e82240e72d0ae14d3883383bf814d55497fea1f7e8934045c878",
+          "original_command_bytes": 1516
+        }
+      ],
+      "scope": "Only the unique verbatim shell command of each of fourteen completed public workflows was represented by its complete original workflow and exact range. The full 14 original workflow bodies were measured and verified separately. Each original command matched uniquely; no source or scientific input or old outcome changes. Original statuses and all negative/unknown records are literal. All fields other than these 14 strings retain existing spelling/order."
+    }
+  ],
+  "net_topic_if_all": 12845
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "one-click-preserving-archive-link-labels-v1",
+  "basis": "56663882b101566dc1d85aacf8f388a33b3f6d5a",
+  "reader": {
+    "role": "rebuild exact original human file-link labels from retained one-click URLs",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_one_click_file_table_labels.mjs",
+    "name": "restore_ended_one_click_file_table_labels.mjs",
+    "bytes": 1112,
+    "sha256": "0cada4d041fc58fb5f9feff8ba78b94c3c18349aac63d50b1e440b0155a22afe",
+    "git_blob_sha": "ade21c5b8501fef522a918209993f4261fadf8d1"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-historical-checkpoints-index.md",
+        "name": "2026-11-16-historical-checkpoints-index.md",
+        "bytes": 34449,
+        "git_blob_sha": "97ef4a85dfdea37246ca249e487b0b411ced0b0a",
+        "sha256": "63aae9b0ca541fddbfec6c0ff212fd174ae7fe19bc237108fe98a69d175762e4"
+      },
+      "new_note": {
+        "role": "closed directory table displaying each original one-click immutable per-file URL",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-historical-checkpoints-index.md",
+        "name": "2026-11-16-historical-checkpoints-index.md",
+        "bytes": 30615,
+        "sha256": "c7811259a37d4d6c9b92d4a0ba1073e64c992afa9c880310090bdd9b46d4f601",
+        "git_blob_sha": "7d39c0e36d4a5a18268083b383eb8308dcd8d842"
+      },
+      "verified_individual_file_links": 95,
+      "shared_prefix": "https://github.com/Rogerhu12/math-research-public/blob/2e85e46cf5771a4764d1ac15a25da806e3e1f36d/topics/visible-flex-larger-amplitude/notes/",
+      "bytes_saved": 3834
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "bytes": 63289,
+        "git_blob_sha": "2ece67993d4ebfc090c27ff60dcd50b39c9fd9aa",
+        "sha256": "b98e1b7081249fc490c81f2a6058bbb26c0386bd9691467d99b560191f2472cf"
+      },
+      "new_note": {
+        "role": "closed directory table displaying each original one-click immutable per-file URL",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "bytes": 60252,
+        "sha256": "8a9be28f27e47a6207560f72aa0039668b8b48fb928a9a55d35449e8594b545d",
+        "git_blob_sha": "60f35d307f7bac92fefe13e36c2f5c6972e9442e"
+      },
+      "verified_individual_file_links": 49,
+      "shared_prefix": "https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/",
+      "bytes_saved": 3037
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "bytes": 75200,
+        "git_blob_sha": "ae82aa35d578dda4aa1cdbc98e603f62710afd92",
+        "sha256": "52e63d87c1f463d6589d2f8431331f435c229d80a6fa39ae5ea5d683ca9d1808"
+      },
+      "new_note": {
+        "role": "closed directory table displaying each original one-click immutable per-file URL",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "bytes": 70515,
+        "sha256": "216ecefe10a207399255c4c71822a220c6b5f55fb9a4a85c78c8b9c5d61d5488",
+        "git_blob_sha": "19697a2c156feb95627ec39c84020919ee9a4194"
+      },
+      "verified_individual_file_links": 69,
+      "shared_prefix": "https://github.com/Rogerhu12/math-research-public/blob/439d4f63a4e60e831f4655c27704fca081db2e09/topics/visible-flex-larger-amplitude/",
+      "bytes_saved": 4685
+    }
+  ],
+  "net_topic_if_all": 10444,
+  "scope": "Alternative to the three shared link directory articles. Every original per-file URL, full filename, size, SHA, proof scope and author prose remain directly visible on the current page. The GFM absolute autolink is exactly the old link destination and one click reaches precisely the same historical file. Only the repeated display label is represented by the corresponding suffix already within its own exact URL. Each full old Markdown byte stream has been checked."
+}

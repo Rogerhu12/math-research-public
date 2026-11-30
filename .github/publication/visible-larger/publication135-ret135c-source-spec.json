@@ -1,0 +1,260 @@
+{
+  "schema": "nov27-eight-finished-domain-manifest-administrative-copy-sharing-v1",
+  "basis": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+  "reader": {
+    "role": "reconstruct all original eight-request historical source checks from independent exact requests",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_domain_request_audits.mjs",
+    "name": "restore_closed_domain_request_audits.mjs",
+    "bytes": 2014,
+    "sha256": "6697c7eb4dc28816172712e3e411ae8eaf3e5f9446c035aeaf0ea7cb09ca14bd",
+    "git_blob_sha": "e7cf71148b57c249953e1bfc94e7740b10b455f5"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-001.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-001.json",
+        "bytes": 27921,
+        "git_blob_sha": "395474127f94551eee2c696057bb1c5b86b3c4b3",
+        "sha256": "d1fa5616ac5740bfd52b5b5db1015dc5dc08748c0849c2a4649d3fd90f883129"
+      },
+      "new_note": {
+        "role": "completed Nov27 domain-index retirement with independent full original request bindings",
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-001.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-001.json",
+        "bytes": 3085,
+        "sha256": "e120b6a3e48e7801411b1b829973dcf43affa2538de824ccf0276ddf8666a29e",
+        "git_blob_sha": "8e41fb1be5adfa2560f4bdf926963a89cb1641f7"
+      },
+      "retained_original_request_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43648987661-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 15476,
+          "git_blob_sha": "535b78189bca2448b89c6723c4eb04bab7e706ae",
+          "sha256": "061c30961af2cb90b6bd8c68c99eab30badd66e503273f1ae87aa02fe1e06d32",
+          "checks": [
+            [
+              "producer_source_checks",
+              30,
+              31
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              30,
+              31
+            ]
+          ]
+        }
+      ],
+      "bytes_saved": 24836,
+      "full_inverse_bytes": 27921,
+      "full_inverse_sha256": "d1fa5616ac5740bfd52b5b5db1015dc5dc08748c0849c2a4649d3fd90f883129",
+      "role": "Retrospective administrative disposal audit of independently generated directory manifest(s). Each original followup request remains a distinct pinned file. Scientific jobs and their readers used original request, workflow and payloads. This ledger is cited in the contemporaneous explanatory administrative article, not consumed by a dependency restorer. The admin note can still emit all own whole original bytes; false/mismatch/absent/unexpected source-check records remain literal."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-002.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-002.json",
+        "bytes": 37898,
+        "git_blob_sha": "2af7df688bd153368753bfd41034cf1880417581",
+        "sha256": "6865c0f21ffc977ca785376b2a42f9bd34a1a9694104b6557ae57475d173d519"
+      },
+      "new_note": {
+        "role": "completed Nov27 domain-index retirement with independent full original request bindings",
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-002.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-002.json",
+        "bytes": 5106,
+        "sha256": "0649fa0649a6fdc96e376a88a4c3dd9cc7f322ded63df884405adf36b0931020",
+        "git_blob_sha": "122fa00f15ca62029436a608b5c717a93e9e25e3"
+      },
+      "retained_original_request_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43640358327-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 9349,
+          "git_blob_sha": "11b666f021cfaea8a6405a81fd5a957ad6e2740c",
+          "sha256": "75736967e97221e1d8a7db5ef01610931faa8e8c53249b09a4cf449227dbbf64",
+          "checks": [
+            [
+              "producer_source_checks",
+              21,
+              22
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              21,
+              22
+            ]
+          ]
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43638348140-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 9438,
+          "git_blob_sha": "c891e780a75e643f81b761d3bfe9a3d35b550291",
+          "sha256": "9945033fc8c9c04acbe1f61507b9860f37a421e1e0fffa4d98341c4af3fcf408",
+          "checks": [
+            [
+              "producer_source_checks",
+              21,
+              22
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              21,
+              22
+            ]
+          ]
+        }
+      ],
+      "bytes_saved": 32792,
+      "full_inverse_bytes": 37898,
+      "full_inverse_sha256": "6865c0f21ffc977ca785376b2a42f9bd34a1a9694104b6557ae57475d173d519",
+      "role": "Retrospective administrative disposal audit of independently generated directory manifest(s). Each original followup request remains a distinct pinned file. Scientific jobs and their readers used original request, workflow and payloads. This ledger is cited in the contemporaneous explanatory administrative article, not consumed by a dependency restorer. The admin note can still emit all own whole original bytes; false/mismatch/absent/unexpected source-check records remain literal."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-003.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-003.json",
+        "bytes": 40188,
+        "git_blob_sha": "68a9808011b06ff57f486aa35dfab38ee0166e2a",
+        "sha256": "9403c9a9b8028ffd7082bcca93eefd180d67266f572f8542068797d61b98c9a1"
+      },
+      "new_note": {
+        "role": "completed Nov27 domain-index retirement with independent full original request bindings",
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-003.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-003.json",
+        "bytes": 5756,
+        "sha256": "46708272e8ce22e8441265e0323d45d2061d5c377cb8f1edf3bb3de86adb95c3",
+        "git_blob_sha": "d0417d93b05c5edf7e059290fb46e2b303b2a78e"
+      },
+      "retained_original_request_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43636630003-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 8111,
+          "git_blob_sha": "df6534608bdd00ea503f73861328f613cf8b3028",
+          "sha256": "aa89f7621f0605efafffcd37c1ac3b17e20946f4d31eada5bab91af6d6e2cfee",
+          "checks": [
+            [
+              "producer_source_checks",
+              17,
+              18
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              17,
+              18
+            ]
+          ]
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43634517255-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 6250,
+          "git_blob_sha": "17437f8f607eaba37f37436adc34c71384f96f21",
+          "sha256": "74afd2eed62fb873a1db9236a091b753ec412fe3f902c4e6ddc7f8d42d8791ae",
+          "checks": [
+            [
+              "producer_source_checks",
+              13,
+              13
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              13,
+              13
+            ]
+          ]
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43632815810-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 6132,
+          "git_blob_sha": "714f5782292d23a25eb7bca08aa8080004241812",
+          "sha256": "1c85ea3bc3478266caa45dd4a2f3d64bdf78147fed8ef3fa15402e8385e58a35",
+          "checks": [
+            [
+              "producer_source_checks",
+              13,
+              13
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              13,
+              13
+            ]
+          ]
+        }
+      ],
+      "bytes_saved": 34432,
+      "full_inverse_bytes": 40188,
+      "full_inverse_sha256": "9403c9a9b8028ffd7082bcca93eefd180d67266f572f8542068797d61b98c9a1",
+      "role": "Retrospective administrative disposal audit of independently generated directory manifest(s). Each original followup request remains a distinct pinned file. Scientific jobs and their readers used original request, workflow and payloads. This ledger is cited in the contemporaneous explanatory administrative article, not consumed by a dependency restorer. The admin note can still emit all own whole original bytes; false/mismatch/absent/unexpected source-check records remain literal."
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-004.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-004.json",
+        "bytes": 17858,
+        "git_blob_sha": "f0e8bf7cd04d003197f34d8d7177a14cef85fe30",
+        "sha256": "59a285eba4d4144a77a0f730b489cb06fe8e0487593d5a708b093f5aeadb72fe"
+      },
+      "new_note": {
+        "role": "completed Nov27 domain-index retirement with independent full original request bindings",
+        "path": "topics/visible-flex-larger-amplitude/computations/resume-20261127-legacy-domain-manifests-retention-part-004.json",
+        "name": "resume-20261127-legacy-domain-manifests-retention-part-004.json",
+        "bytes": 3660,
+        "sha256": "a89a677379c9d5d68d094f4f1c315f3457ebc4727ad2fdd1342022d0803b637e",
+        "git_blob_sha": "2d2acf910e80496a69abbd03410dc3b109cd356d"
+      },
+      "retained_original_request_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43631235905-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 5117,
+          "git_blob_sha": "e218064574329b11310b3cd9406cb81d1c2df16d",
+          "sha256": "5519de17ce0698d9c2967771f28912dab1c324d5addb28408a7fb9cbea4233c9",
+          "checks": [
+            [
+              "producer_source_checks",
+              10,
+              10
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/notes/public-actions-43629964624-1-condensedqp/followup-request-identity.json",
+          "commit": "8a0fa66bb446e51d932b7d4aef8e19557138dd3b",
+          "bytes": 4075,
+          "git_blob_sha": "d92e332166a5c7cbc537838739921972a9d1d427",
+          "sha256": "0434c481a7c030b0953fb2007d16f9303eefd6b713bb287dcecce4f2d6e8cd80",
+          "checks": [
+            [
+              "producer_source_checks",
+              7,
+              7
+            ],
+            [
+              "root_full_small_source_identity_checks",
+              7,
+              7
+            ]
+          ]
+        }
+      ],
+      "bytes_saved": 14198,
+      "full_inverse_bytes": 17858,
+      "full_inverse_sha256": "59a285eba4d4144a77a0f730b489cb06fe8e0487593d5a708b093f5aeadb72fe",
+      "role": "Retrospective administrative disposal audit of independently generated directory manifest(s). Each original followup request remains a distinct pinned file. Scientific jobs and their readers used original request, workflow and payloads. This ledger is cited in the contemporaneous explanatory administrative article, not consumed by a dependency restorer. The admin note can still emit all own whole original bytes; false/mismatch/absent/unexpected source-check records remain literal."
+    }
+  ],
+  "net_topic_if_all": 104244,
+  "scope": "Four complete closed administrative files. Only exact copies of the eight immutable whole followup requests and already-reported matching source-check table rows are bound to their independent request. Every nonmatching row, error, limitation, scientific result/unknown, unique observation, flag, path and original recovery locator remains literal. Indexes appear only where the entire generated row was compared to the original record and matched byte-for-byte. Extra and false rows were not changed. All four complete old files were restored and compared byte-for-byte; no numerical data, scientific payload, or large/binary object was fetched or changed."
+}

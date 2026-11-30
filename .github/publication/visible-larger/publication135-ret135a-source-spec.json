@@ -1,0 +1,29 @@
+{
+  "schema": "closed-through-r770-human-navigation-continuation-v1",
+  "basis": "56663882b101566dc1d85aacf8f388a33b3f6d5a",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/results.md",
+        "name": "results.md",
+        "bytes": 99199,
+        "git_blob_sha": "dcfc555775248189244ef928580e40519326606d",
+        "sha256": "b1708fa0e8dc70b60a5da8a063d788d42029cafc3060829b8612e740ce69a4cb"
+      },
+      "new_note": {
+        "role": "closed through-R770 navigation with original section headings and immutable complete original index",
+        "path": "topics/visible-flex-larger-amplitude/results.md",
+        "name": "results.md",
+        "bytes": 4335,
+        "sha256": "fc5c96c19104834f8fe85e986256c70162210217b0fdd5891b31abcfd1040aff",
+        "git_blob_sha": "139f03b617c0a81696c1e6a6fc99b252382381a5"
+      },
+      "bytes_saved": 94864,
+      "file_kind": "The existing through-R770 navigation has already been closed and directs all R771-onward entries to a separate live chain. This is a closed human index. All nine original Markdown headings survive at this path. Every old result, limitation and administrative reference is accessible in the complete 99199-byte fixed pre-roll page and in the original separate files. The previous historical link, three final R767–770 section records, continuation entries, and direct current status links are kept. Actual scientific roots or recorded research files are outside this one-file change.",
+      "full_original_url": "https://github.com/Rogerhu12/math-research-public/blob/56663882b101566dc1d85aacf8f388a33b3f6d5a/topics/visible-flex-larger-amplitude/results.md",
+      "complete_original_source_sha256": "b1708fa0e8dc70b60a5da8a063d788d42029cafc3060829b8612e740ce69a4cb",
+      "original_line_count": 475
+    }
+  ],
+  "net_topic_if_all": 94864
+}
