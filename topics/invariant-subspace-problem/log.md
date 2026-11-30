@@ -141,3 +141,9 @@
 - 未平方En实际给常数相位α=ξ；kR整H余式、真实VB关系连全部εB²/QR费付款dhead，不反rS/c0/c1。根恢复dhead(S−S*)=ED−DBΦ−(α+1)Eph保整个Φ与H(S*)；DN精确极化、整相位短除及全部九N/δq/δu/EW原误差重展，未用只沿曲线取值替代整个二次。
 - 三真实隔离中心保A germ value修正；同K逆配对右端准确dE0/2、cEC/2、(aE0+dE1)/2和全部EW费用，旧单位反向恢复三mean，EB/EZ与六原梯度保。全部位置有限差/旧逆及K逆差、两R图θ^-1λ^-12/-11一致。既有有限位置输入进一步减小但不报长度/空；后续全真实位置/均值继续。
 - 4140已push146a92e7142f465b64762d530901e2529d6381a1；NFF后立即真pull/rebase于22:28:14.932373/read cac0b57c5d1cc0c0386d816c4c365bbe7b18ba06，两README未变，22:28:16.895912第二次push成功。私库最近有效pull仍21:33:37.556358/read555c9ab，22:36:16 exec再次无可用环境，已超过一小时；先前只读Actions在steps=[]失败/logs404且原因未返回，不把API读取算pull、不推断平台原因或另用凭据。公开实际pull周期继续。
+
+2026-12-01 06:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4142 canonical13d8b31fac962edfda941a5c9f310f5690c4084f，16446B/500换行，SHA256966b26367fb1c8cd71eb15a3bcfdca78698e1b7fda097e09e14cd9e346f85dcb，root fetch逐字同。root全500行；stable全500及4140 canonical1eadcaa全文独审，未扩称重审未取回4c001。数学/import/AST/pilot均0。
+- 固定K两实际自极r的全四系数与1=−a2−7s²、25a2+7(5s+1)a3=−32全部手核；两固定系数行消a3而不倒三次头。反向a2整零面回有限图，真实tf=−T/[s(s+T)]、gamma_f=gamma_inf s5及e_inf=(1+T/s)5e_f(tf)保原Sym15/Sym10，全部nil/∞保。
+- 原完整P/H尺度及−J0 gamma4/(4g²M²)误差准确；两幅度alpha=gamma6/(2g³M³)、beta=gamma4/(4g²M)实际付款。Gamma=TN alpha*²+32beta*³、qgamma正反向全2/16/32常数和幂差手展；8低+9+6+Gamma=24，再qgamma及I0两常项准确回全27。原实际K、mean、L*零头及原低恢复费不删，初始六生成尺度环境不冒充后继物理商自由或非零。
+- 4141已实际push9c7f429a18297bdbc75f7101b5df862b804746a8于22:38:57.911830；真实pull/read447f09cccdbb31c90e0ca1c9f0d94828dee24498于22:38:54.138826，两README未变。无数学运行，所有成功源不重播/失败未返尾全冻；私库执行阻塞与最近有效pull按HANDOFF明确保留。
