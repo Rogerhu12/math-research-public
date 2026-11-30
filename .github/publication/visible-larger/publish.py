@@ -20,7 +20,9 @@ TOPIC = "topics/visible-flex-larger-amplitude/"
 CONTROL = ".github/publication/visible-larger/"
 HANDOFF = TOPIC + "HANDOFF.md"
 RULES = {"README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
-         TOPIC + "README.md": "bff8aea253a9e6a7a4fac28d810ac454c5499fec"}
+         TOPIC + "README.md": "9800ba3be6e2f7d45518aa8b46b385e759be8e53"}
+ACKNOWLEDGED_RULE_CHANGES = {}
+ACKNOWLEDGED_RULES_PRINTED = set()
 MAX_FILE = 100000
 env = dict(os.environ)
 api_token = env["ROOT_PUBLICATION_METADATA_TOKEN"]
@@ -163,6 +165,24 @@ def read_rules(repo, revision):
         if observed!=expected:
             changed.append((name,expected,observed))
     if not changed:
+        for name, note in ACKNOWLEDGED_RULE_CHANGES.items():
+            if name in ACKNOWLEDGED_RULES_PRINTED:
+                continue
+            if name not in RULES or note["current"] != RULES[name]:
+                raise ValueError("acknowledged README change is not the actual reviewed rule")
+            old=api("git/blobs/"+note["previous"])
+            before=base64.b64decode(old["content"])
+            after=call(repo,"show",revision+":"+name).stdout
+            if max(len(before),len(after))>=MAX_FILE or gitsha(before)!=note["previous"] or gitsha(after)!=note["current"]:
+                raise ValueError("reviewed README difference has inconsistent original identities")
+            diff=list(difflib.unified_diff(before.decode().splitlines(keepends=True),
+                after.decode().splitlines(keepends=True),fromfile=note["previous"]+"/"+name,
+                tofile=revision+"/"+name))
+            emit("author_readme_difference_applied_after_true_pull",head=revision,
+                 pull_utc=timestamp(),path=name,author_commit=note["author_commit"],
+                 previous=note["previous"],current=note["current"],diff=diff)
+            rows[name]["applied_author_change_from"]=note["previous"]
+            ACKNOWLEDGED_RULES_PRINTED.add(name)
         return rows
     for name,expected,observed in changed:
         namepath=PurePosixPath(name)
@@ -276,6 +296,17 @@ def prepare_formats(item):
     if fmt is None:
         return
     table=json.loads(source(fmt["input"]))
+    if table.get("schema")=="remaining-current-json-whitespace-full-reference-census-v3":
+        expected_columns=["relative_path","old_git_blob","old_sha256","old_bytes","new_bytes"]
+        if table.get("selected_columns")!=expected_columns or not table.get("complete_current_tree_scan"):
+            raise ValueError("complete selected census schema differs")
+        table={"schema":"original-zero-reference-record-whitespace-candidates-v1",
+               "columns":["repository_path","old_git_blob","old_sha256","old_bytes","new_bytes","scope_evidence"],
+               "rows":[[table["path_prefix"]+r[0]]+r[1:5]+[{"whole_current_scan":fmt["input"]["git_blob_sha"],
+                        "zero_non_markdown_consumers":True,
+                        "scope":"Existing whole historical record; preserve every token at the same path. No scientific completion or state retirement is claimed.",
+                        "unchanged_exact_json_tokens":True}]
+                       for r in table["selected_rows"]]}
     columns=["repository_path","old_git_blob","old_sha256","old_bytes","new_bytes","terminal_evidence"]
     if table.get("schema")=="original-zero-reference-record-whitespace-candidates-v1":
         columns[-1]="scope_evidence"
@@ -1301,7 +1332,82 @@ def guard_three_zero_reference_formats(repo,item,head,when):
         raise ValueError("zero-reference formatting receipt unexpectedly oversized")
     return {spec["receipt_path"]:data}
 
+
+def guard_remaining_zero_reference_formats(repo,item,head,when):
+    key="remaining_zero_reference_guard"
+    if key not in item:
+        return {}
+    spec=item[key]
+    if file_at(repo,head,spec["receipt_path"]) is not None:
+        raise ValueError("new current-token guard receipt already exists")
+    baseline=json.loads(source(spec["baseline"]))
+    expected_columns=["relative_path","old_git_blob","old_sha256","old_bytes","new_bytes"]
+    if (baseline.get("schema")!="remaining-current-json-whitespace-full-reference-census-v3"
+            or not baseline.get("complete_current_tree_scan")
+            or baseline.get("selected_columns")!=expected_columns
+            or baseline["head"]!=spec["expected_baseline_head"]
+            or baseline["selected_count"]!=spec["expected_count"]
+            or baseline["selected_whitespace_bytes"]!=spec["expected_gross_bytes"]
+            or spec["baseline"]!=item["format_json"]["input"]):
+        raise ValueError("exact whole remaining-census scope differs")
+    if baseline.get("path_prefix")!=TOPIC or baseline.get("selected_non_markdown_reference_files")!=0:
+        raise ValueError("complete zero-reference selected prefix differs")
+    rows=[[TOPIC+r[0]]+r[1:] for r in baseline["selected_rows"]]
+    targets={r[0]:r for r in rows}
+    if len(targets)!=spec["expected_count"] or {r[0] for r in item["_format_rows"]}!=set(targets):
+        raise ValueError("only the complete selected whole JSON group may be formatted")
+    for path,oid,digest,size,newsize,evidence in item["_format_rows"]:
+        c=targets[path]
+        if ([path,oid,digest,size,newsize]!=c[:5]
+                or re.search(r"(?:^|[/_-])(?:run(?:36|46|48|49)|r48)(?:[/_.-]|$)",path,re.I)):
+            raise ValueError("complete before/after token identity or protection differs")
+    four_history_commit(repo,baseline["head"])
+    old,oldlinks=nav_tree(repo,baseline["head"])
+    current,links=nav_tree(repo,head)
+    if oldlinks or links or len(old)!=baseline["tracked_blob_paths"]:
+        raise ValueError("complete baseline tree identity/scope differs")
+    known=baseline["sole_known_nonconsumer"]
+    if current.get(known["path"])!=("100644",known["git_blob_sha"]):
+        raise ValueError("sole known read-only inventory changed")
+    words=[]
+    for c in rows:
+        words.extend(w.encode("ascii") for w in (c[0],c[0][len(TOPIC):],PurePosixPath(c[0]).name,c[1],c[2]))
+    pattern=exact_literal_trie_pattern(words)
+    retain=max(map(len,words))-1
+    scanned={}
+    changed=[]
+    for path,(mode,oid) in current.items():
+        if path.lower().endswith((".md",".markdown")) or path==known["path"]:
+            continue
+        if old.get(path)==(mode,oid):
+            continue
+        if oid not in scanned:
+            scanned[oid]=direct_nav_blob(repo,oid,words,pattern,retain)
+        changed.append([path,mode,oid,scanned[oid][0]])
+        if scanned[oid][2]:
+            raise ValueError("new current non-Markdown consumer of exact old bytes: "+path)
+    for path,c in targets.items():
+        if current.get(path)!=("100644",c[1]):
+            raise ValueError("selected whole original changed")
+    result=dict(schema="remaining-zero-reference-token-format-actual-current-guard-v1",
+        actual_pull_head=head,actual_pull_utc=when,baseline=spec["baseline"],
+        complete_current_non_markdown_literal_reference_count=0,
+        unchanged_path_mode_and_blob_results_inherited=True,
+        changed_non_markdown_paths=len(changed),complete_new_blobs_scanned=len(scanned),
+        changed_rows_sha256=sha((json.dumps(changed,separators=(",",":"))+"\n").encode()),
+        selected_count=len(targets),gross_whitespace_bytes=spec["expected_gross_bytes"],
+        scope="The complete original all-path scan, unchanged exact path/mode/Git identities and complete scans of every changed or new non-Markdown path establish zero current references outside the one exact read-only inventory. All JSON tokens remain at the same paths, including strings, escapes, key order and numeric spelling. No scientific success, deletion, reproducibility or live-state retirement is asserted.")
+    data=(json.dumps(result,separators=(",",":"))+"\n").encode()
+    if len(data)>=4000:
+        raise ValueError("compact current guard exceeds declared bound")
+    return {spec["receipt_path"]:data}
+
+
 def install(repo,item,head,when):
+    retired={}
+    if "retire_completed_administrative_outputs" in item:
+        from retire_completed_admin import check
+        retired=check(repo,item,head,when,sys.modules[__name__])
     changes,formatted_names=install_formats(repo,item,head,when)
     changes.update(completed_publication_log(repo,item,head,when))
     changes.update(audit_historical_handoff_logs(repo,item,head,when))
@@ -1313,6 +1419,10 @@ def install(repo,item,head,when):
     changes.update(capture_whitespace_zero_references(repo,item,head,when))
     changes.update(guard_capacity_navigation_format(repo,item,head,when))
     changes.update(guard_three_zero_reference_formats(repo,item,head,when))
+    changes.update(guard_remaining_zero_reference_formats(repo,item,head,when))
+    if "guide_row_columns" in item:
+        from guide_row_migration import install_guide_rows
+        changes.update(install_guide_rows(repo,item,head,when,sys.modules[__name__]))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -1348,7 +1458,9 @@ def install(repo,item,head,when):
                                        and not any(x.startswith(m) for m in remove))
         if rows(old)-rows(changes[HANDOFF].decode()):
             raise ValueError("an upstream runner row would be changed without its named retirement")
-    delta=0
+    if set(changes)&set(retired):
+        raise ValueError("An administrative retirement overlaps a write")
+    delta=-sum(row[0] for row in retired.values())
     for name,data in changes.items():
         dest=safe_destination(repo,name)
         limit=5000000 if name in formatted_names else 10000 if name==HANDOFF else 30000 if name==TOPIC+"open.md" else MAX_FILE
@@ -1363,8 +1475,10 @@ def install(repo,item,head,when):
         dest=safe_destination(repo,name)
         dest.parent.mkdir(parents=True,exist_ok=True)
         dest.write_bytes(data)
-    if changes:
-        call(repo,"add","--",*changes)
+    for name in retired:
+        safe_destination(repo,name).unlink()
+    if changes or retired:
+        call(repo,"add","--",*changes,*retired)
     return n,delta
 
 
@@ -1393,9 +1507,11 @@ def previous(repo,base,head,key):
 
 
 def main():
+    global ACKNOWLEDGED_RULE_CHANGES
     control=Path(os.environ["GITHUB_WORKSPACE"])
     batch=control/CONTROL/"batch.json"
     plan=json.loads(batch.read_bytes())
+    ACKNOWLEDGED_RULE_CHANGES=plan.get("acknowledged_readme_changes",{})
     base=plan["base_main"]
     if not re.fullmatch("[0-9a-f]{40}",base):
         raise ValueError("batch needs its actual main baseline")
@@ -1403,6 +1519,10 @@ def main():
     paths=set(RULES)
     for item in items:
         prepare_formats(item)
+        if "retire_completed_administrative_outputs" in item:
+            from retire_completed_admin import prepare
+            prepare(item,sys.modules[__name__])
+            paths.update(item["_retired_admin_names"])
         paths.update(path_ok(e["path"]) for e in item.get("files",[])+item.get("edits",[]))
         paths.update(row[0] for row in item.get("_format_rows",[]))
         if "publication_job_log" in item:
@@ -1429,6 +1549,10 @@ def main():
             paths.add(path_ok(item["six_open_two_json_guard"]["receipt_path"]))
         if "three_zero_reference_guard" in item:
             paths.add(path_ok(item["three_zero_reference_guard"]["receipt_path"]))
+        if "remaining_zero_reference_guard" in item:
+            paths.add(path_ok(item["remaining_zero_reference_guard"]["receipt_path"]))
+        if "guide_row_columns" in item and not item["guide_row_columns"].get("receipt_in_original_job_log_only",False):
+            paths.add(path_ok(item["guide_row_columns"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
