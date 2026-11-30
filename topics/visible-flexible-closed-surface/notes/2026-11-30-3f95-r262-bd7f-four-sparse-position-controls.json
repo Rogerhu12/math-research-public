@@ -1,0 +1,45 @@
+{
+  "scheme": "ascending-actual-3150-position-steps",
+  "field": "bd7fd51af7caca0d200215ebaa35d7901a0111182230f1999fe451667d340b5e",
+  "coefficient": "d641deff9ed1e0d54106ba25b221b722b98a8aee4e150b8ec4cc32eff2580aff",
+  "base": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
+  "parent": "31b34f347273c8d3e2ba9f523ee547c59f9eb705637734a5d266acf2d6e49034",
+  "parent_coefficient": "4f61977ea8808b6fe609ac2b9c3d9ea9713ea7b9e7143538590213ebd1d6bf51",
+  "target": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
+  "curvature_guard": 8.66,
+  "source": "d613a3899fe1daeb7af9e2c0334784ee3e96e8b3",
+  "controls": [
+    {
+      "step": 57,
+      "choice": "sparse-physical-mild",
+      "line": 0.572265625,
+      "parent": "31b34f347273c8d3e2ba9f523ee547c59f9eb705637734a5d266acf2d6e49034",
+      "field": "c7d5aa4cbde719a09ac9c7151ada8f355acad0698bf1f1b321693bab87ba90d3",
+      "coefficient": "2ce511f3c27ee67223a86620821d88411be9886a6ab64a44fd78b330faa72104"
+    },
+    {
+      "step": 58,
+      "choice": "sparse-physical-mild",
+      "line": 1,
+      "parent": "c7d5aa4cbde719a09ac9c7151ada8f355acad0698bf1f1b321693bab87ba90d3",
+      "field": "bcb497321e00ca09101bc7a4b5aa53cbbda5bde808be045e4548c779ab084ece",
+      "coefficient": "2a345b18c38b327e8c8aa2fb232cffef80aa9752592f104fe87129bc08729e42"
+    },
+    {
+      "step": 59,
+      "choice": "sparse-physical-mild",
+      "line": 1.25,
+      "parent": "bcb497321e00ca09101bc7a4b5aa53cbbda5bde808be045e4548c779ab084ece",
+      "field": "dfb66a77634e7d735488e2de33b83b668b31cb5f5f8c987976c25142a1459409",
+      "coefficient": "bc8aa7e1d9d1bfad77294e817dc2d7e57ee0a90b1078dd81c6d6bbd62e952101"
+    },
+    {
+      "step": 60,
+      "choice": "sparse-physical-mild",
+      "line": 1,
+      "parent": "dfb66a77634e7d735488e2de33b83b668b31cb5f5f8c987976c25142a1459409",
+      "field": "bd7fd51af7caca0d200215ebaa35d7901a0111182230f1999fe451667d340b5e",
+      "coefficient": "d641deff9ed1e0d54106ba25b221b722b98a8aee4e150b8ec4cc32eff2580aff"
+    }
+  ]
+}
