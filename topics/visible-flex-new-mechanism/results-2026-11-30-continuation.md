@@ -163,3 +163,7 @@
 ## R938：真实首极图的任意高度误差严格大于1/2
 
 [完整应用证明](results/R938-an-outward-height-independent-strain-on-the-retained-first-bridge.md)在真实解析标记上排除当前固定水平P的所有高度，强于1e−6目标。一般rank-one原结果直接引用；该高度计算已普通取消。可变水平P的后继继续，整个课题未完成。
+
+### R935：完整闭圈上的两支余法向与空间Cauchy数据
+
+[完整证明](results/R935-closed-ring-conormals-and-the-spatial-Cauchy-data-of-the-two-coordinate-shoulder.md)给出目标连接、闭圈转角与两支余法向的精确关系，构造唯一混迹及满足Gauss和三Gram一阶径兼容的空间二迹。局部实际C²延拓成立；邻带等距及整壳reach仍需另解。
