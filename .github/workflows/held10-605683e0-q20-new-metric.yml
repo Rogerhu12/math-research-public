@@ -1,4 +1,4 @@
-name: Held10 construct fixed threefold microtail and calculate its genuine linear response
+name: Held10 independent W020 polar disk and a scaled threefold microtail
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-threefold-physical-connector
+  group: held10-605683e0-q20-micro3-w020-test
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 92e22ec729c2e17d993f2611356c34f95e14ddc1
+  RULES_READ: 95e312053e4961d6f6e43783520145f59c9e4c1c
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -41,13 +41,18 @@ jobs:
         run: |
           python -m pip install numpy==2.3.5 mpmath==1.3.0 scipy==1.16.3
           python "$DIR/new_metric_restore.py"
-      - uses: actions/download-artifact@v4
+      - name: Recover the exact earlier physical configuration and 24-slope port by artifact ID
+        uses: actions/github-script@v8
         with:
-          artifact-ids: '15370539386'
-          run-id: 46403442768
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/micro-template
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+            const id=15370539386,key={...context.repo,artifact_id:id};
+            const {data:info}=await github.rest.actions.getArtifact(key);
+            if(info.expired||info.workflow_run.id!==46403442768)throw Error('Wrong ancestor');
+            const {data}=await github.rest.actions.downloadArtifact({...key,archive_format:'zip'}),bytes=Buffer.from(data);
+            if(info.digest!=='sha256:'+crypto.createHash('sha256').update(bytes).digest('hex'))throw Error('Different original archive');
+            const out=path.join(process.env.RUNNER_TEMP,'micro-template'),file=out+'.zip';
+            fs.mkdirSync(out);fs.writeFileSync(file,bytes);cp.execFileSync('unzip',['-qo',file,'-d',out]);fs.unlinkSync(file);
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: '15376191326'
@@ -63,4 +68,34 @@ jobs:
         with:
           name: held10-true-threefold-microtail-linear-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/microtail
+          retention-days: 7
+  new-W020:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 59
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            require('node:fs').appendFileSync(process.env.GITHUB_PATH,require('node:path').dirname(process.execPath)+'\n');
+      - name: Recover immutable native solver source and read the current rules
+        run: |
+          python -m pip install numpy==2.3.5 mpmath==1.3.0 scipy==1.16.3
+          python "$DIR/new_metric_restore.py"
+      - name: Start two isolated full nonlinear operators and check the new disk and its actual physical Jacobian
+        run: |
+          python "$DIR/regular_cap_w020_check.py" --out "$RUNNER_TEMP/new-w020"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-new-w020-disk-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/new-w020
           retention-days: 7
