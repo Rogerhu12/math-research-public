@@ -274,16 +274,18 @@
 
 - [R1126](R1126-a-held-thick-spherical-cone-torus-and-the-full-period-nonlinear-characteristic-return.md)：真R=2宏闭torus全强几何/开握/E3；一角metric及实际第二deck/mixed尚欠，整cut两真速度只近相。
 
-- [R1129](results/R1129-exact-nonlinear-shooting-of-the-entire-marked-return-and-an-embedded-macroscopic-ring-of-controlled-cells.md): 整函数非线性终端与真闭宏环付清；同g0^N全Gram O_b(1/N)但归一厚度≤C_b/N，不冒大N达标。
+- [R1129](R1129-exact-nonlinear-shooting-of-the-entire-marked-return-and-an-embedded-macroscopic-ring-of-controlled-cells.md): 整函数非线性终端与真闭宏环付清；同g0^N全Gram O_b(1/N)但归一厚度≤C_b/N，不冒大N达标。
 
-- [R1132](results/R1132-opposite-shoulder-bends-restore-the-whole-area-and-every-radial-length-while-an-oblique-cap-chord-excludes-the-prescribed-poses.md): 真双腿同体付整面积/每径Gram与厚宏几何；异角帽点6.60>6.426严格排规定末姿，改真实纵降继续。
+- [R1132](R1132-opposite-shoulder-bends-restore-the-whole-area-and-every-radial-length-while-an-oblique-cap-chord-excludes-the-prescribed-poses.md): 真双腿同体付整面积/每径Gram与厚宏几何；异角帽点6.60>6.426严格排规定末姿，改真实纵降继续。
 
-- [R1133](results/R1133-the-physical-thin-cell-limit-its-spherical-half-turn-and-a-bounded-curvature-nonrigid-scan.md): 实际薄堆mixed/半转曲率障碍；真Frenet-binormal新scan固定正宽全三Gram精确、非刚末六jet，闭回程未付。
+- [R1133](R1133-the-physical-thin-cell-limit-its-spherical-half-turn-and-a-bounded-curvature-nonrigid-scan.md): 实际薄堆mixed/半转曲率障碍；真Frenet-binormal新scan固定正宽全三Gram精确、非刚末六jet，闭回程未付。
 
-- [R1131](results/R1131-the-actual-variable-Gram-periodic-adjoint-and-exact-range-on-the-macroscopic-torus.md): 真宏非圆Γ全变Gram/周期adjoint/exact range与独立位移period；mixed实阈约2.5e−8，未冒线性为闭柔。
+- [R1131](R1131-the-actual-variable-Gram-periodic-adjoint-and-exact-range-on-the-macroscopic-torus.md): 真宏非圆Γ全变Gram/周期adjoint/exact range与独立位移period；mixed实阈约2.5e−8，未冒线性为闭柔。
 
-- [R1134](results/R1134-an-axially-descending-mount-contracts-every-pair-on-both-nonrigid-endcaps-and-has-whole-metric-error-below-point29.md): 真轴降/非刚帽全任材对弦兼容，厚宏几何/面积已付；同体full算子<.29，径/mixed仍欠。
+- [R1134](R1134-an-axially-descending-mount-contracts-every-pair-on-both-nonrigid-endcaps-and-has-whole-metric-error-below-point29.md): 真轴降/非刚帽全任材对弦兼容，厚宏几何/面积已付；同体full算子<.29，径/mixed仍欠。
 
-- [R1135](results/R1135-a-thick-closed-return-between-two-nonrigid-Frenet-bands-with-real-circumferential-reserve-on-both-curved-walls.md): 同厚宏闭torus两整非刚flat带全g/四圈6jet与曲壁真实周长余量；全壁方程/period未解。
+- [R1135](R1135-a-thick-closed-return-between-two-nonrigid-Frenet-bands-with-real-circumferential-reserve-on-both-curved-walls.md): 同厚宏闭torus两整非刚flat带全g/四圈6jet与曲壁真实周长余量；全壁方程/period未解。
 
 - [R1138](R1138-two-full-finite-negative-curvature-passages-from-the-moving-Frenet-face-to-nonrigid-flat-cone-exits.md) 两真Frenet唇各接.21整周负K带及.04非刚平锥，全相三Gram和六jet精确；两条圆滑返回环及锥端全迹匹配待解。
+
+- [R1137](R1137-a-genuine-lateral-stretch-and-a-slower-turning-axis-reduce-the-full-three-row-norm-below-point216-for-the-fixed-R1134-metric.md) 同R1134固定g全相完整算子<.216，整原面积、全帽弦与法管≥.222；新场两真站径误差>.162、mixed=.1144。
