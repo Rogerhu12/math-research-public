@@ -79,9 +79,9 @@
     "geometry_sha256": "08fcf79ae241a6bdc0277c1aeb34ea19073bb069e88cdd71bd4b26b8b2db2450"
   },
   "display_refresh": {
-    "renderer_source_commit": "1446401f3b004c5c4c452a135a4e044112f57da1",
+    "renderer_source_commit": "c6f06bfbc25d2fa46433864f4b910c300e10c8ed",
     "renderer_sha256": "3a3b077f6250e7db0430b85927fdea602109d5a6234ab522b5622ef116ff0d3e",
-    "viewer_template_sha256": "4685cf93b5a76898aade87d343fadf4f20e89076838b864b00e2f3274a73c1df",
+    "viewer_template_sha256": "a6b222e2319bd984524327c2a73708bfc91c36ce4a73fef982aa754388f40e86",
     "refresh_script_sha256": "5d9867dbbe8c95d74e7705f4fd13b8a7855d3fa13d4d6e176dc450861f5a000d",
     "camera_sha256": "6eb577768b72df151bbb97a426cc877f93ba855dc2aa05f0234b5681521a6d56",
     "camera": {
@@ -95,8 +95,8 @@
       ],
       "viewport": "Square PNG panels; HTML preserves this field of view along the shorter canvas axis"
     },
-    "previous_animation_sha256": "0a4a52066f97768fc3489469b56db6a35987a7c3d020903f5384d323d93cbe75",
-    "previous_render_report_sha256": "98adefb036b0d55248f23550b77d1e4638ad58655db43382897cf5c3be4246ba",
+    "previous_animation_sha256": "d59c3fbeab5435a03aee7d976795f6cf3cdffcc4183bb42a594ccd8319a9201f",
+    "previous_render_report_sha256": "8ccef951e16b81559b82e21c59d228bed2070077a66df261e45319f6c6a11bd8",
     "unchanged_position_payload_sha256": "db5ea864bceb1bace037baf074ac8e8ce34fd2aca83a5cdcd9194afbe88c8631",
     "STL_files_byte_identical": {
       "t0.stl": "45d1407925396f6e30de7397090ad3eacf362ce4034ccfb5bbd42eb515093414",

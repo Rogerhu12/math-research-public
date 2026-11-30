@@ -57,8 +57,8 @@
   ],
   "viewer": {
     "file": "animation.html",
-    "bytes": 1092351,
-    "sha256": "d59c3fbeab5435a03aee7d976795f6cf3cdffcc4183bb42a594ccd8319a9201f",
+    "bytes": 1092442,
+    "sha256": "43578b28f1fd3020a1ff29a2d95af48a3571232299224110104de82ac6bb0878",
     "compression": "lossless temporal XOR and byte shuffle, then gzip, of little-endian float32 positions; no inferred frames",
     "raw_position_float32_max_coordinate_error": 0.0
   },
