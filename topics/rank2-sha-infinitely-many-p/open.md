@@ -23,7 +23,7 @@ $$
 
 **当前要证明：** 对无穷研究 $p$，存在原允许辅助 $\ell$，使此同一完整元素的二阶 augmentation 系数非零。一般 toric 角色非零、某一邻点非零、母函数固定，都未证明此二阶非零。
 
-原未分歧 usual norm 下降及反射正号见本卷下方新结论。固定一次 $p_0$ 后把纯 K 母包改写成完全固定 tame 层数的双 theta 乘积，及其两个完整 Fourier 系数读取，正在接续；必须核其与原母包只差整单位，不以任意固定层模块替代。
+[未分歧 usual 下降及原反射](results/R1082-unramified-usual-descent-and-the-fixed-row-reflection.md)已经完成。[固定 tame 双 theta 读取](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)固定一次 $p_0$，在 $N_*=32\cdot137^2\cdot3\cdot11\cdot19p_0$ 保全迹，取原 order-$p^b$ 商并使辅助 $\ell$ 同时 inert 于 $K,L_p,L_0$。它以两个完整系数 $\widetilde F_{\ell^3}-\widetilde F_\ell$ 读取同一原母包乘整单位；指标仍随 $\ell$ 增长，尚未证明原二阶非零。
 
 ## 二、E137 proper：同一首平方与真实下一位
 
@@ -73,3 +73,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 ## 本卷新结论
 
 R1082（已证明）：原potentially-good companions在任意未分歧扩张的Néron恒等norm与formal trace满、p′分量给whole usual local下降；保真实old Artin平移，不改原study变形方向。j0²=−2在原137与2真toric线符号皆+，固定母行u↦d/u，奇p商整定中心后二阶恰Σh log²；其非零仍欠。 [完整证明](results/R1082-unramified-usual-descent-and-the-fixed-row-reflection.md)。
+
+R1082（已证明）：固定一次p0的真实G*及N*，保原137全Gauss/tame迹和全部Artin标；原order-p^b quotient毋须精确v_p(ell+1)，同时付ell inert K/Lp/L0。one-active特征零P1*=0、P2*=−ellP0*；genus1迹给C*aellP0*≡χ137(ell)(F̃ell³−F̃ell)。companion固定整单位，故真读原Θ同一二阶；两指数仍动，非零仍欠。 [完整证明](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)。

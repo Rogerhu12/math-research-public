@@ -193,3 +193,5 @@
 - 2026-11-30 18:20:43 UTC｜推送被拒后立即两库原生pull --rebase；公开fc44131579dcbadf14ba95b35e662997c7c8fc7b，私库075e0db5aab310545d5b2188e494be840a479d6c，四README blob核对未变、QUEUE保持，重推同条结论。
 
 - 2026-11-30 18:20:59 UTC｜推送被拒后立即两库原生pull --rebase；公开97eb511c420c424a5c368ae9a21711897f074aee，私库b3447766f585ba4ffb34c0b50875883a0d5782db，四README blob核对未变、QUEUE保持，重推同条结论。
+
+- 2026-11-30 18:28:02 UTC｜Astra-rank2-Sha-0b097461-20261127：完成固定tame母节点及两个完整Fourier系数测试；根补同ell对Lp/L0同时inert的兼容，并将精确valuation改为原已付order-p^b商。全输入仍只差原companion整单位。 发表前两库原生pull成功：公开1dd7491338520e4e76f7a4ad11b8b3b28d16892b（2026-11-30 18:27:57 UTC）、私库d6bfb7d523f96bd68c7e18e034b887d28a1820bc（2026-11-30 18:28:02 UTC）；四README blob核对未变，QUEUE保持。

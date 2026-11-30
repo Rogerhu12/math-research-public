@@ -49,3 +49,5 @@ R1084（已证明）：原全Artin积分F保每个wrap/face，真实系数轨A_B
 R1084（已证明）：同一原F(s,1)在所有真低根的整个Fourier值为C0点，逆变换只付m，故N_t w_L至任意预定精度在C0。R1当地n·singular消失可真降层，xw为usual并经整isogeny成U点。整个ker N_s格的唯一Smith缺口为n，显式新增((N_s−n)/x)N_t z/n；反向原纯轴未付。 [完整证明](../results/R1084-the-original-one-sided-integrated-axis-and-full-point-lattice.md)。
 
 R1082（已证明）：原potentially-good companions在任意未分歧扩张的Néron恒等norm与formal trace满、p′分量给whole usual local下降；保真实old Artin平移，不改原study变形方向。j0²=−2在原137与2真toric线符号皆+，固定母行u↦d/u，奇p商整定中心后二阶恰Σh log²；其非零仍欠。 [完整证明](../results/R1082-unramified-usual-descent-and-the-fixed-row-reflection.md)。
+
+R1082（已证明）：固定一次p0的真实G*及N*，保原137全Gauss/tame迹和全部Artin标；原order-p^b quotient毋须精确v_p(ell+1)，同时付ell inert K/Lp/L0。one-active特征零P1*=0、P2*=−ellP0*；genus1迹给C*aellP0*≡χ137(ell)(F̃ell³−F̃ell)。companion固定整单位，故真读原Θ同一二阶；两指数仍动，非零仍欠。 [完整证明](../results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)。
