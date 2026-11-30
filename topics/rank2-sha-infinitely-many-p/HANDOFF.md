@@ -14,7 +14,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；均未变，QUEUE正确。
 23:48执行器恢复；旧tmpfs树已失，23:52重新部分克隆两库（blob:none/单main/depth1024/cone+sparse-index）并实际pull。当前各.git在 /dev/shm/rank2-public-worktree-20261129-2352、rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接。后续pull不截短浅历史。22:54–23:48故障期API小文本提交已由本次真pull接回；API记录保前H。根checkpoints保sync/push-retry/register-v2脚本及source/config，令牌不落文件。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8暂API小文本备份，API不计pull，恢复即实际补拉。
 
-API读取（非pull）：公开 20109733107a4c87e70233b2cf10bfb2296f0796；私库 e60e13aaca7d650557a9ad244ec1a36d7b58af3e；2026-11-30 00:19:09 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 81e70b7209138e28f3f31e02abba50cc90c5d076；私库 0d466b261754a653f52b830514066a80034c070a；2026-11-30 00:21:16 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：晶体平面、全tester与多来源限制
 
@@ -46,7 +46,7 @@ arithmetic原辅助特征读法、Green及秩零伴槽均根全文审并独立�
 
 R1079全Cartan、固定有限族、E17 m_p∈p³、R295 S、E63八阶见前H/open。v22生产run46267290603/job141360000052于19:15:07 timeout21000s，2255商链/306边界、B乘160/306，未过终门；禁原样重跑，新版先软件。
 2026-11-30 00:06:40全账户15库、五未完状态全分页：17 runs、20未完jobs，无错误/更多页；新增前再核。
-真单CM Arb源git-recovery-checkpoints/e389_minus16_single_cm_arb_certificate.py，3612B，SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20，仅AST未跑数学。公开源scripts/check-fixed-minus16-cm-value-arb.py、手动工作流rank2-sha-fixed-minus16-cm-arb.yml本批备好，不随push启动；全账户≤19未完jobs后仅dispatch一次。f389((-159+2i)/389)非零仅付固定inactive常数。
+真单CM Arb源git-recovery-checkpoints/e389_minus16_single_cm_arb_certificate.py，3612B，SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20，仅AST未跑数学。公开源scripts/check-fixed-minus16-cm-value-arb.py、工作流rank2-sha-fixed-minus16-cm-arb.yml已备；00:20:33全账户15库13runs共16未完jobs、全分页无错，00:21执行端仍不可用，依根8在本次提交给该工作流自身路径加push触发，启动单job，4CPU/16GB/600s容器、15min job。结果待读。f389((-159+2i)/389)非零仅付固定inactive常数。
 
 
 [R1082：真三叉Gysin与原q箭头的完整本原Euler比](results/R1082-projective-split-ray-tripod-and-primitive-euler-factor.md)：全projective q-frame的真degree q(q−1)与原primitive共edge积分q−1抵消；独立核三点kernel全部collision及真π₂。原−43两θ未分歧根t=1精确，Uq=q+1−q⁻ʰa_q(f)=det(1−Frq|T0)。faithful差的norm ideal付完整modp低格；regular处单位，但仍是同一原类，没有提供非零。

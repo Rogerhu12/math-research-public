@@ -1,5 +1,9 @@
 name: Rank2 fixed minus16 CM value Arb certificate
 "on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rank2-sha-fixed-minus16-cm-arb.yml"
   workflow_dispatch:
 permissions:
   contents: read
