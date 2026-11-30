@@ -95,3 +95,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1084：被动 ring 素数上的真实通常 Selmer 一阶测试（2026-11-30）
 
 先固定 strict 正类、完整对偶类及其 μp 杯积余链，选真正 passive q 保原 modular 射线，并令 χ_q 在 p/389 为零。仅对 μp 用 class数 p′ 的 Poitou–Tate 注入；V 的 global/local 障碍由 Morgan–Smith 完整有限模配对处理。得到实际 usual Sel(K′) 中 p-strict 的负类 x，满足 (σ−1)x=−res y，故真有非恒定两步轨。fresh 位的总配对精确读取 Σs_j 与 Σj s_j；若原 N,D 已杀这两和，不能据此隔离单轨。 [完整证明](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)。
+
+
+### R1082：全 Pic/ray 标记到真实 conductor-p² toric 周期（2026-11-30）
+
+固定允许 d 后，实际 projective torus 全稳子给 G₂→G₀ 的核 μ_(p+1)×C_p；G₀/G₁ 保原深 2/137 ray 标记，未把 ramified norm 角色误放无分歧 Pic 群。全每角 Θ₂(χ,1)=0 整成立，Θ₂(χ,ξ)/ϖ modϖ准确给原第一矩；仅在 p′-G₀ Fourier，得到原所有父点/参考/角系数的指定相关收缩。原 scalar finite-log 项保留；单个 χ 周期非零仍不是目标。 [完整证明](results/R1082-complete-ray-class-periods-of-the-two-edge-reader.md)。

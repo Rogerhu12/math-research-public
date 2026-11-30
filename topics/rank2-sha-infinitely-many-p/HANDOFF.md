@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 b5899d861d79dfc21caeadb3f7a3ea1b0d6c0990；私库 a59049d5c84d0f67032108f5032c6e376b453d79；2026-11-30 12:08:49 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 12:08:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 f1f539b981e11e1a4be77f983b72ca398f67b639；私库 550194209dfe1f6aea1c8147815c3f7f6317a2f9；2026-11-30 12:10:18 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 12:10:12 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原完整首项与同一物理位
 
@@ -28,7 +28,7 @@ API读取（非pull）：公开 b5899d861d79dfc21caeadb3f7a3ea1b0d6c0990；私�
 [全标ray递推](results/R1082-integral-square-recursion-on-complete-marked-rays.md)真ℓ Hecke原始/非原始计数给三项含ℓ^n(−b/ℓ)、ℓ^(2n+1)及φ_(ℓ⁻¹),φ_ℓ。bad在每个已付ray由全部fundamental传至完整series；s_v(d)=s_v(a)/m保同有向embedding，有限取向分列，p整除指标由零锥scalar旧theta杀。未覆盖无合法原packet的其它ray。
 
 [两旗](results/R1082-two-edge-reader-and-actual-steinberg-tangent.md)在(d/p)=1时四/六壳各自全消，剩P¹(Z/p²)全Fermat和。固定norm-one ν_z独立原x/d且全tame协变；resultant与μ_a=[X^(p−2)Y]H_w共同补偿frame，真St提升θψ₁^pχ−p。[signed积分](results/R1082-signed-integral-of-the-complete-two-edge-reader.md)α²=−p平均分布的深2质量−h₂/p、2→3全子球Σk及所有尾界已付。原首项=−全Pic∫log(q_x/q_x₀)dμ⁺，ν/137/tame/stab全留。
-[实际全角](results/R1082-actual-toric-augmentation-and-full-angle-moments.md)真torus r=ū/u、R=Λ(1−Nc)/N(1+cr)，每ζ全Σ_kh=−h_z。0角为完整finite-log；±1整槽0，余j=2,…,p−1为D_jΣζ^j k h。B_j真aug0、B_j(ξ)/(ξ−1) modϖ为第一矩。connected r=u⁻²下j与j+(p+1)/2别名，禁多删。51af全Pic→真实ray class conductor-p²期间根审，系数仍相关不能用单χ非零顶替。
+[实际全角](results/R1082-actual-toric-augmentation-and-full-angle-moments.md)真torus r=ū/u、R=Λ(1−Nc)/N(1+cr)，每ζ全Σ_kh=−h_z。0角为完整finite-log；±1整槽0，余j=2,…,p−1为D_jΣζ^j k h。B_j真aug0、B_j(ξ)/(ξ−1) modϖ为第一矩。connected r=u⁻²下j与j+(p+1)/2别名，禁多删。[全ray class周期](results/R1082-complete-ray-class-periods-of-the-two-edge-reader.md)固定d后的真G₂→G₀核=μ_(p+1)×C_p，G₁保所有2/137 ray标签。每j≠0真Θ₂(χ,1)=0，Θ₂(χ,ξ)/ϖ modϖ为原第一矩；只在p′的G₀做Fourier，原权D_j(c_a)χ(s_a)^−1相关全留，单χ非零不顶替。
 最新方向：split d两本征首枝必须排除；原±1野角一般可有但指定x⊥reference时消。四/六壳首箭函数拟经原weight2 Iwahori旧块全消；两步κ₂用同away Hecke投影全qseries消边界，须连其它ratio/Teich一起受全good-square变换，不能在裸d删支。两代理独核后待冻文根审。裸nodal微分不glue，d(Hasse f)/单SS点非零不替代本完整读数。
 
 ## E389：原完整源、群环迹与多导子
