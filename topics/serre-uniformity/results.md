@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Dixon全谱Euler与反序第四行（已证明）**：[R1464](results/R1464-original-Dixon-infinity-Euler-spectrum-and-reversed-fourth-row.md)用原Dixon u=θ/A^p、D₀u=−1及A/C→−1支的全主部，付Σh_(j−i)π_i/(3(j−i)+1)=(1+3λ∂λ)q_j。负−2→1与正1→−2系数均零，PP严格交换T；[u,T]=3D₀²及PP(D₀²C²)=−TC锁全谱。反序第四行恰4q′_N(0)，所有1+3l为单位，故同零重数，不能当独立新门。
+
 - **原connected源一次p收缩与纯Ω补偿（已证明）**：[R1459](results/R1459-original-connected-source-first-p-contraction-and-pure-omega-compensation.md)在PF固定Q改元保全raw Jacobian/共轭level后，真实低Teich矩与Honda carry的完整普通源收缩为R_src=(1−A_N)R_old，A_N=Σ₀^⌊(N−1)/2⌋binom(m,l)binom(m,l+1)，A₀0。纯p e_Vm e_N自伴，连同Weil分支的N轨规模e=p²−1为单位，迫实际首p修正Res(S̄_h Ξ̄_N)=γ_N A_N R_old；A₁=A₂=−1/2、A₃=A₄=−11/16。物理γ/常Moore参考/真正Ω未混，未计算未加权Res(B^dh Ξ)、全fixed-P log或whole-MW/I/pI。
 
 - **原全二次型挠平移及非范数两高槽（已证明必要条件）**：[R1463](results/R1463-original-harmonic-quadratic-translation-and-two-supersingular-layers.md)把L_b[F_Q]=4Q(b)[Ψ_p/c_p]付到全部Fp二次型。非Norm v²/v^(2p)分Fp基用真整数幂，常数只降K₀，PID和全部素位赋值锁−4[c_p]；全P+V在每个同Z位消失。中心harmonic像或0或真实维2，非零时给p²全分裂，和非零Norm中心独立。外/内W张量的真首层I_−=e−2p、I_+=e−2（2I_−>e）由原B^(p−3)D^(p−3)X及B^(p−1)D^(p−5)X在P减T=(0,1)的差检测，系数均−4e。未认定指定A至少一层非零，也不把两层零代全球像零。

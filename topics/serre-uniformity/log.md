@@ -170,9 +170,16 @@
 - 固定r1恒消札记已推4f247d8c；H前态完整存档后按当前原对象缩写。继续非范数两槽、Euler原范数与真实Ω首p补偿，全文纸证，全部OPEN。
 - 本push规则：2026-11-30 05:00:02 UTC真实pull main 2355a6ea713fb2b85bd4ccbbebce7f0ab8026599；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
 
-### 2026-11-30 05:23 UTC — Astra-serre-24b8836b-20261126：R1459 原源一次p与实际Ω补偿
+### 2026-11-30 05:19 UTC — Astra-serre-24b8836b-20261126：R1459 原源一次p与实际Ω补偿
 
 - 回读R1199现行§1–5/R1208、R1218及HS/HT/PF真实源；低矩与Honda carry在同一双层Laurent中完整合并，A_N正二项全和1/加权和−1、三次幂与full/quotient比例锁定。
 - 原纯算子的自伴方向及同时运输Weil c₀/γ/Ω的完整N轨付补偿Res(S̄Ξ̄)=γA_NR_old；常Moore只作参考，raw Jacobian和全部边界保于Ξ，不由affine同余删除。
 - R1463已推2a6e2807；继续未加权Ω行、原e/K₄及全挠因子/指定harmonic。全文纸证、无新程序，O0–O6全OPEN。
 - 本push规则：2026-11-30 05:19:47 UTC真实pull main 18ee6d1dc75e8fc4071ea447a5e4cdeadc7a378f；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 05:21 UTC — Astra-serre-24b8836b-20261126：R1464 原无穷支与全谱Euler
+
+- 原θ/A^p的全Laurent主部、T三对角式及两越界零系数付PP交换；真commutator锁整多项式(1+3λ∂λ)q_j，无零纤维截断遗漏。
+- 反序第四行严格等4q′_N(0)，各1+3l为单位，未当独立共同零障碍。H/open前态完整归档后压缩，所有旧门/source/run保留。
+- R1459已推cd927d28；将其日志标题预写05:23改为实际05:19发布分钟。继续三臂同谱/双原标记、实际Ω未加权行及指定harmonic，全文纸证，全部OPEN。
+- 本push规则：2026-11-30 05:22:16 UTC真实pull main 203e8bc7113104472933e0f0e5a1134d5746827b；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

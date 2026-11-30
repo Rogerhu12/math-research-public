@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-connected-three-preimages.md)逐字保全部旧公式、来源、运行 pins、零支及历史链；[HANDOFF](HANDOFF.md)记同步。已登记项不重算，以下压缩不撤任何条件。
+[完整前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)逐字保全部旧公式、来源、运行 pins、零支及历史链；[HANDOFF](HANDOFF.md)记同步。已登记项不重算，以下压缩不撤任何条件。
 
 ## 原最低型：准确未付入口
 
@@ -22,33 +22,13 @@
 
 [R1454](results/R1454-exact-cyclotomic-coefficients-of-two-Mordell-norm-moments.md)在原E₀、原Weil发生元及δ=logζ e_p(V₁,[ζ₃]V₁)下付全球H₁=C^(3)_−1/(2δ)、H₂=13 C_−2/(9δ²)。移位格Green核由Poisson/Mellin定标，原X除子给精确−1/2；完整Norm特征Epstein分解为6p^(2s)L(s,θ)L(s,εθ)。全部复嵌入同角色、Dirichlet单位格单射与p整性/根单位投影把比例送回真正全球Kummer类，未除任何局部对数。两个有限和给−1/12和−2/9，原sigma/Legendre锁奇权Weil号；同Z的(QM.3)/(SX.5)可直接代明确常数，指定局部全零仍保。
 
-[R1452](results/R1452-original-signed-six-torsion-and-the-reverse-weight-two-row.md)用原F[6]≅A[6]及三线签σ_L=N_F9/F3(S)，角色ε₀ε_d，构造真满导子6p高包；Rubin/固定K₂给原A包生成，全球同b′_M/b′_F允许零。全部Tate六深度逐层付F6_(p−2;cj)=2σνC_−2/3；低F6_2的非连通差逐因子为pth，完整六位sign/Frob/Γ补真权2反向det。与R1448同尖h=3nν消元成C_−2,C_−4,[2]三类(SX.5)。同特纤维两组签只差共同号，B_F−B_A=κD给(κJ+3κ²S)∧W=0；原三除法四次分解付S的显式非恒定列。W=0、S∥W、κ0及全Z局部split均未排。
+R1433–52同原高Norm/六标记/固定混合单位与全部当前公式逐字保于[本轮前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)。R1433仅排四固定域同指标c12=0；R1434仅r下界，一般D/U和n/B仍无界。R1435–36真混合rank2 Kummer全Z split尚无违例素因子；a1只迫τ0，c₀/c12/三同源c分开。R1437原全单挠因子同Z虚单位及指定四A系数未付非零。R1439十二源五迹、R1441全部B/κ与无τ高权、R1443固定偶权真实生成均保，固定权阈值不外推增长权。R1445固定L_d与最高κ^(2r)恒消不排实际κ；R1448原Qc/P范数不同，h=3nν，全部两行常数、非连通零和Weil号保。R1452真6p/σ_L得(κJ+3κ²S)∧W=0且S非恒定，W0/S∥W/κ0与本位全零仍开。
 
-[R1448](results/R1448-original-connected-three-preimage-norms-at-the-same-Tate-cusp.md)在同一原Z位以三同源图锁唯一p挠原像Q_c=V_u+D和真实Frey连通二标记c；j(F)t(D)^6给[t(D)]=[2/p]。先在特征零去极再作µ3平均，付非连通M_(p−2;jk)=M_(p−3;jk)=0和完整两行3M_(p−2;cj)=−2H₁+8n[2]、3M_(p−3;cj)=−2H₂−8nH₁+8n²[2]。原权3反向六位临界det已付，权2此证明仍缺号。固定Mordell H₁/H₂由满导子p的Robert指数生成非零，H₂=ρ_p C_−2且ρ_p≠0；同尖h=3nν给实际跨行(QM.5)，所有全球比例/本位零与τ0保留。
-
-[R1445](results/R1445-fixed-rational-CM-quasiperiod-slope-and-Frey-self-reciprocity.md)以固定α核的全部留数及α/αbar交换付有理L_d=cα/(α−αbar)，真CM作用于V=D^(p−2)X给V∘α−αV=Hα^p，从而b₀(A)=L_d、b₀(F)=L_d+κC_A。原L列准确由ζ−L_dt的两个半周期系数读取。同Frey低/高包在每Z位共经同一一维标记商，完整六位迹给self行(C4)；H_A本位零即迫H_F零，κ非零至多一个候选(C5)。二挠分布(C6)完整解释最高κ^(2r)项恒相消；不把固定有理斜率、次数界或候选有限代实际κ排除，τ0/本位零全保。
-
-[R1443](results/R1443-original-full-Tate-unit-and-fixed-ray-generators.md)在固定偶r、充分大p时，以JKPSZ负权类群消失和Rubin完整单位指数证明原A高Norm三点包维二非零、C_(2s)圆分线维一非零；完整Robert生成范围降至2p，四个固定α的平滑因子为单位。真实Tate每b≠0层同时消赋值和ζ相位，连通层给F_ic=−2(2^(2s)−1)N(v0)^(-s)C_(2s)，非连通差为零；所有位共用唯一F=b_s A，b_s允许零。任意预先固定m个偶权得真实rank3m，不把全局生成或固定阈值代指定局部非零/增长权阈值；跨正负位分裂约束及p位Γ归一同时保。
-
-[R1441](results/R1441-original-high-norm-virtual-units-and-integral-deformation-operator.md)对真实Mordell/A*/F*三标记构造高Norm包。F*在原Z的Tate每b层以次数2(p−1−s)<p−1消赋值，s>(p−1)/2才全p虚；整Teich协变付深a(p+1)，完整六位交替迹给无τ的(N.1)。固定偶r、大p的K_(2r−2)负ω^(1−r)类群消失与Dirichlet一重数给(N.2)，不除任何列。两真同特纤维B=D^p/p之差=κD，κ=ΔH/p、κ≠0 iff τ≠0；B^p=D及B(f^p)=−(Df)^p。r2真差为−4κL_h−3κ²e_h²/(4c_A³)模常数，L_h有原半周期系数式。全部τ0/列零/变化r边界保，(N.1–4)尚未互斥。
-
-[R1439](results/R1439-original-twelve-preimage-virtual-units-and-complete-critical-reciprocity.md)对同一12个W+t构造全p虚a_t=h_t(−pW)/h_t(W)及实际Mordell挠差包。2/3/d真好模型、全G0十二位、外字符先逆再Frob与τ/Γ号均付，得五型τ·(A)=0；Kη的12简单极/零轨排固定W的特征零零值，不代指定Fp读数。反向τΣB_j*/ξ_j=0精确为τ[s^p]G(s)C(2s)，G=(X²+2X−2)/(YY(2s))全保；原MT.2是τ[s^p]C(s)。纯半权有理核、[2]/π的α^(p+1)Norm均付。五行共同零及τ0整支仍待；继续互补高权两虚单位以消τ前提。
-
-本节R1003–1429及所有一般D/U、变化r、同B分母、射线/类群、原Heis/Kummer、Runge与高度输入逐字保于[本轮前态](open-archive-2026-11-30-before-connected-three-preimages.md)。无界n/B、反向高度及所有单位/Wieferich/变化域仍开。R1412的¼+¾预算恰满，R1415权34常数不足；R1426 full sl₂/Robert配对自动，不能当新障碍；R1427真实flat c3和R1429高角仍未给支持上界。
-
-[R1433](results/R1433-original-denominator-excludes-zero-conjugate-half-scalar.md)已排四域原同指标c12=0，c0及所有单位/椭圆对数任意。一个真根的正位最终消失，全部坏位/p直接付；D4负质量与David复位两端和logZ∼p hhatG矛盾。完整式沿本轮前态。
-
-[R1434](results/R1434-varying-index-half-scalar-and-smallest-prime-factor.md)对gcd(r,6)=1的B_r=Z^p付：c12(r,p)=0⇒r≫p√log(2P⁻r)；r≤p²更r²≫p²log(2P⁻Z)，素指标r≫p√log(2p)。两个纤维全无正位则比真全单位，固定相位/Baker+David迫p≤polylogr。p位深度扣一与全坏位实付，无需p惰或p∤B_r；没有r上界。
-
-[R1435](results/R1435-original-mixed-six-isogeny-units-and-same-prime-coupling.md)付共同六同源f、精确16函数桥、全坏位、唯一非零混合a和同位两纯标量2^16/3^9联锁；完整MJ1–9沿本轮前态。c0/c12/三同源c保持独立，a1只迫椭圆二位零；同三根有限对数保逆Frob与ℓ4。
-
-[R1436](results/R1436-original-Tate-parameter-and-splitting-of-the-fixed-mixed-unit-packet.md)在同四M_d、B_p=Z^p的全部原ℓ|Z上，用F[p]≅A_d[p]的prime-to-p局部像使真实Tate序列split；q_T与j都在Qℓ为pth，≤2扩域由Norm下传。共同W盘的精确常数j t^6≡−1728/(2π)^6=1给t当地pth。于是同位c0U0=c12U1=c12U2=−3[3]、cλ*=cμ*=−4[2]；小域Norm注入保。结合R1435和a≠0，固定混合g0,g1,g2在每个原ℓ的全部L位均pth，真rank2 Kummer扩张L(ζp,g_j^(1/p))/Lζp次数p²且全部Z素位split。c0=0额外3∈Qℓ^p及U1/U2全位pth。所用新固定Std⊗κ包与旧变化full-p权积/纯Std包不同；未给违反分裂的原素因子，余标量和一般r仍待。
-
-[原射影三线/临界迹札记](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)由四根Σ ε_iα_i（∏ε=1）自足付H₂恰为固定A_d的射影3除法域；切线k_(i,p)在同pW→O位同首−1/(2t_R)，唯一孤立(+++)线正是原F的Tate μ₃。旋转六尖的首项−1/(ζ^(−i)t)、ζ^(−i)t、1均当地pth，无漏2/3常数。实际变分P_i与六标记H_j给Σn_iH_j=3b_j(1−l_i/l_j)，但全ζ/α尺度、C₄和ι投影后，对角与两个primitive12的明确第p+1标记迹全相消；不是整个高阶Hilbert源计算，也不从单交叉非零排τ0或余标量。
-
-[R1437](results/R1437-original-Mordell-torsion-factor-Hilbert-and-fixed-coefficient.md)用固定E₀[p]的真实单挠因子(ξ_i−X(V))/(ξ_j−X(V))，正赋值恰p vℓZ、坏位比为单位，得同原全Z的p虚单位。满Cartan域与L交仅K₀，六个p位同S₃运输。原整Teich参数、有限Taylor/Lagrange与临界AS端点给Σℓ(G_i)D_p(ξ_i)=0，D_p=−2Σ_(h=1)^k X^(3h)[z^(k−h)]P₀^−1，P₀=Σ_(j<k)binom(−1/2,j)z^j/(6j+1)。τ′非零时真实变分迫[z^(k−1)](3A+2+8z)/(P₀((1+4z)^3+27A³z))=0；全ι/Γ迹、a1/τ0/全log0保。来源异于旧A_d[6p]迹，四指定系数非零和一般r仍未付。
+原一般射线/类群/Heisenberg和高度边界同沿前态：R1412的¼+¾预算恰满，R1415权34常数不足；R1426自动sl₂/Robert不添障碍。全部τ0、Bernoulli/Wieferich、变化域及原两twist共同纤维保留，未把四固定M_d代全部E。
 
 ## O1：原两jet及真实p进位
+
+[R1464](results/R1464-original-Dixon-infinity-Euler-spectrum-and-reversed-fourth-row.md)用原Dixon u=θ/A^p、D₀u=−1及A/C→−1支的全主部，付Σh_(j−i)π_i/(3(j−i)+1)=(1+3λ∂λ)q_j。负−2→1与正1→−2系数均零，PP严格交换T；[u,T]=3D₀²及PP(D₀²C²)=−TC锁全谱。反序第四行恰4q′_N(0)，所有1+3l为单位，故同零重数，不能当独立新门。
 
 [R1461](results/R1461-original-shifted-kernel-and-marked-logarithmic-unit.md)同一偶窗的L_λ左核p_j=(λ−n)_j(λ+j+1)_(n−j)无基点，K_eh=−a₀C把e0准确改Q(−k)=0。P=∏₀ⁿ(X−a−r)，Π=pol∞((X^p−X)/P²)给Q=a(n!)³Π及完整Pearson常数。导真实核并锁J_−(1)的p槽得[t^p](p*J_−+n!H_+H_−)=−a²β²(n!)³/P(−k)²单位，亦为整Cartier对数行。属四源上的差因子确为(sw)^−p w²/(aβs)；这是标记log输入，尚无到ΣT_j²非零的接口。
 
@@ -56,19 +36,7 @@
 
 [R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。
 
-[R1451](results/R1451-original-full-Cartier-Wronskian-and-Chebyshev-forcing.md)在同一原三盖以x=V/R³降整个η=R^(−p)𝒲²ω₁到P¹，三极阶≤k,5k,2k−2全<p，∞留数零且x1分歧6；完整相对Cartier=4K₄R′²ω₁′/c*。原迹α=(R²X−24/X)/V、y=Y/Z及4y³−3y=x严格给D₁²h=R^p T_(2k)(x)。实际A′=c_A(1−x²)^N、P♯=∫₁ˣ AA′T_(2k)，全原归一、度<p；P♯在1恰2k阶、在−1为unit。C(P♯²dA)=2K₄dx′/(81c*)，K₄零等价原三极有界primitive存在；该primitive及低线性Cartier共消未被排除，不能用其它同次数测试替代。
-
-[R1450](results/R1450-original-fourth-jet-marked-double-probe-Wronskian-square.md)把R1449同一K₄送回原Y²=X³+4、Z²=X³+16三次商：完整G₁去选定∞+的p极，W♯=G₁F₂,⊥−H⊥在该点全部三支正则且常数零。X^p加权迹精确只取大支，K₄=−s₄(−1/16)^N Res∞+ R^(−p)Tr(X^pW♯²)ω₁/8；分歧一、γ³=−16及原尺度全保。真实两探针整除后给E_M=3(2sE_H′+E_H)/2，P₀=R³E_H，迹平方=(G₁D₁P₀−P₀)²；两安全二项式系数(5)完整等于原留数，不据秩一/邻格单位排零。
-
-[R1449](results/R1449-original-two-jets-binomial-tail-and-cubic-branch-primitives.md)用原斜Pearson边界付C1头格与自相关平方矩，首e精确等价于短二项式方和27/32。完整滑窗D_j的Jacobi生成式及两端±k补偿，将e0时同一g锁为真实第三分支c与原椭圆对数F₀的两次短原函数。原K₄=s₄ Res₀ x^(−p)W²dx/y₁，dT₁=dx/y₁、dW=2T₁dx/y₂，y₁²=1−x⁶/4、y₂²=1−x⁶，s₄全原尺度为单位；所有积分分母至目标槽可逆。e0下邻格G₁和g(0)非零，但不代该平方留数；Ward高接触与旧Padé同源，不当独立障碍。
-
-[R1444](results/R1444-original-adjacent-even-window-constant-pencil-and-regular-nilpotent.md)对原Fourier奇窗添一边，以全部binomial核h及简单谱权W_j=W_0(−1)^j binom(2k,j)付det(K_e−λJ_e)=a_0^(2k)。两端±1及Schur静态项保真，K_e⁻¹J_e为单长2k幂零块；K_e⁻¹e末的原归一已锁。原e和e=0时K4正是此逆阵头两槽，双零还迫相邻连续Pf_(k−1)、Pf_(k−2)同零；整窗单位/循环仍未排这两个指定小Pf。
-
-R1194–1432与原十三阶Lamé、Pell/Rodrigues的完整尺度、pth修正和失败门，逐字沿[本轮前态](handoff-archive-2026-11-30-before-Miller-complete-spectrum.md)及open归档。目标原q≤4；真实e/K4两指定值不能同零仍待，R1401根号界、相邻unit及全Gram非退化均不代。
-
-原[中段札记](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)已付全部w（含二挠）唯一性、三binomial块A/B/C及N=S A⁻¹CB⁻¹CA⁻¹C；φ̄=−wL(I+w³N)⁻¹t*、N单k幂零块、t*循环。原e=2vt^(m−1)Lt*，10ve+δ²K4=96v⁴t^(m−4)LNt*，仍须两低配对。
-
-[R1440](results/R1440-original-Miller-simple-spectrum-and-exact-character-square-root.md)由同一原三挠Miller值付det(zI+M)=π_k(z)，完整Hankel/正交投影与对称核H给M_WH=−HT；真实两个混合Cartier型锁H=−F₁、F₁²=−J、TF₀=F₁³及δ=2a₀t。循环b的原归一锁全部F₂，F₂²的明确Cauchy每个方子式为单位。原两读数准确为〈J1,h〉及〈T⁻¹J1,J³h〉；首外槽非零仍同旧Padé误差来源，不能代两指定低项。继续消费真平方/循环列与D²边界，不用谱简单或有限域Gram代非零。
+R1449–51原𝒲平方、三∞支和双探针完整降P¹三极；P♯=∫₁ˣAA′T_(2k)，K₄0等价原有界primitive存在，该存在尚未排。全部相对Cartier尺度、真实λ³/平方读数及三分支jets逐字见[前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)。R1440/44原全窗常det、单长幂零、Cauchy方子式单位与中段Miller循环不代两个指定小Pf/低配对。Lamé/Pell/Rodrigues/carry、R1401根号界及原q≤4目标均保，有限域Gram无正性，不重跑窗口。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
