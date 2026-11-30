@@ -26,3 +26,5 @@
 - [两有限旋场的闭非平面横圈与径向全g传播](results/R938-closed-nonplanar-transverse-curves-with-exact-material-speed-and-two-finite-rotation-fields.md)：精确横速、真实小C²厚闭族与必要II范围；9件直接继续真6，闭全g仍开。
 
 - [有限度量误差和正reach下的两同心材料环带比较](results/R935-two-concentric-material-annuli-at-finite-metric-error-and-positive-reach.md)：真实闭面距离、C²比较传递与四半径Loewner界；5件对明确重构有限模型作有向求值，原解析输入未被冒称排除。
+
+- [一个法球映射在多个材料逆像上的限制](results/R940C-one-normal-sphere-map-at-several-material-inverse-images.md)：完整C²平行联络、三形算子相容、局部/解析全局刚性及真正残量界；不排当前逐材料法向修形。
