@@ -1,0 +1,94 @@
+{
+  "identity": "R938-official-twenty-step-turn-restarted-on-peak-union-with-cartesian-ramp-recovery-v1",
+  "workflow": ".github/workflows/visible-r938-continue-the-turned-back-sphere-and-widen-its-moving-turn.yml",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_continue_the_official_twenty_step_turned_back_sphere_and_its_wide_motion.py",
+  "parent": {
+    "id": 15415966457,
+    "run": 46499498762,
+    "job": 142133312137,
+    "head": "a30c0a76a532bf74de7fdf978a487d64b0b6db0b",
+    "bytes": 87898,
+    "sha256": "c802d13ebb15285d6af081c32069a9292eee225a379bdb81ad84a556e3e7f4c5",
+    "identity": "R938-turned-back-complete-scale-four-sphere-released-both-disks-and-material-return-v1",
+    "coefficient_sha256": "047e667b518d209126a281a14244492ffbc03d2d380bbeb4c4760562700a21a7"
+  },
+  "fixed_reference": "material and metric of the complete original scale-four sphere, pointwise at time zero",
+  "scopes": {
+    "old": "Start at the saved actual control, retain the three original point constraints and extend the joint spatial basis.",
+    "wide": "Use the same original reference, donor shape corrections transferred to a 0.275-radius and 0.05-ramp moving turn, and preserve the two new 7/32 quarter positions and the lower tip. This has its own field observations, fees, and working acceptance."
+  },
+  "radius": 0.2682,
+  "meshes": [
+    {
+      "nr": 4,
+      "na": 16
+    },
+    {
+      "nr": 6,
+      "na": 24
+    },
+    {
+      "nr": 8,
+      "na": 35
+    }
+  ],
+  "time_nodes": [
+    0,
+    0.12,
+    0.28,
+    0.45,
+    0.6,
+    0.74,
+    0.86,
+    0.94,
+    0.98125,
+    1
+  ],
+  "independent_times": [
+    0.06,
+    0.2,
+    0.36,
+    0.505,
+    0.67,
+    0.8,
+    0.895,
+    0.9625,
+    0.974,
+    0.988,
+    1
+  ],
+  "sweeps": 28,
+  "solver_wall_seconds": 1300,
+  "trust": [
+    0.42,
+    0.18,
+    0.7
+  ],
+  "regularization": [
+    0.047,
+    0.085,
+    0.025
+  ],
+  "fractions": [
+    1,
+    0.5,
+    0.25,
+    0.1,
+    0.035
+  ],
+  "hot_count": 44,
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py": "6f2f12392c3dcacd5b9657958c6b308aa574541ac417f9ad7d519558ac97edb3",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_rigid_parities_for_the_labelled_material_amplitude.py": "7c7e0fe7606501fce93aa100509ed3e7c4a45f9220e33c5f0332d12d722ffc0e",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_transverse_reference_chart_and_the_full_turned_back_bending_sphere.py": "48c22a4cce4b00db0af8ade9a1972a86eec62798fd35b46f3c0d0b0b10c7ed5f",
+    "topics/visible-flex-new-mechanism/scripts/r938_the_two_quarter_witnesses_and_initial_mild_curvature.py": "54a84b6a042b2268b81f43fdc4909df26c367bc633fd3782f31875de4bbffdd2",
+    "topics/visible-flex-new-mechanism/scripts/r938_released_cartesian_fields_on_the_turned_back_scale_four_sphere.py": "b465c8e204f696b641c4f2114f481037f62557f1022003a1f4c8af4d58e33e0f",
+    "topics/visible-flex-new-mechanism/scripts/r938_fit_the_turned_back_closed_sphere_with_its_witnesses_and_released_lower_turn.py": "dc6b3436b02f28b441ef228f207ab32a1d06332ccce4a341863414be35f15766",
+    "topics/visible-flex-new-mechanism/scripts/r938_widening_only_the_moving_turn_on_the_same_scale_four_reference.py": "38f3971b61dafac3e5a5ade4e029511b7f37fc24a8d0e3e48aad80afce89b936",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_warm_cartesian_turned_back_sphere_with_resolved_ramp_and_two_quarter_constraints.py": "d76dd396d04dc8779952d153a74061c249c2e89089980ef5f890164af7743db0",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_official_twenty_step_turned_back_sphere_and_its_wide_motion.py": "8e504800e46b9fac2fd0c284358fbbfa460dc3a858755a50478c5f8009177c5e"
+  }
+}
