@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 fcc36769817ba7d2349b6485ad448a2f4f799dd2；私库 9eac9eadf1ad6e259f28b2fc8a3922eaa12e5484；2026-11-30 10:17:03 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 10:17:03 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 03f72f02aba2d2273523b44a28266d4f42ff2b97；私库 81901d841a2eedfcea23d4f7dc6c042088ce3345；2026-11-30 10:24:19 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 10:24:18 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原首 Kummer、Miller 与完整角
 
@@ -51,3 +51,6 @@ central新1881全frame任意固定Cartier次非零、2481 degree-two genus补标
 
 
 [同母表示两固定CM标](results/R1082-moving-artin-mother-two-fixed-cm-marks.md)：Π=AI(ψνΞ),barρ=Indν固定D₈；B_{p,∞}同p线β=1−1/p，两2旗共向量，137全Kirillov测试保留。r=(φ(1)−φ(t₂))/(φ(1)+φ(t₂))∈Qζp+1，rbar r=Lg/(√2 Lgχ8)，真同位v(r)=vλt。分母由E274固定rank0单位；∞p v(r)=1仍欠。
+
+
+[同g′两固定全CM包](results/R1082-same-representation-two-fixed-complete-cm-packets.md)：I与L=Q√−d在同Hamilton、同p-T线，e_D e_T e_D≡1；全tame测试单位。真W={1,p−1}排原m，整block秩1归固定E₁；全I包单位、L包modp零，实模型给v(P_L/P_I)=vλt。首carry无穷非零未付。

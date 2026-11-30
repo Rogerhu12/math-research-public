@@ -611,3 +611,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：固定 Artin 残表示母体上的两个真实 CM 标记值精确读原指标**：Π=AI(ψνΞ)、barρΠ=Indν固定D₈，在B_{p,∞}保同p线β=1−1/p、两实际2旗和完整137测试，得r=(φ(1)−φ(t₂))/(φ(1)+φ(t₂))，rbar r=Lg/(√2 L(gχ8))。共同Galois归一使r∈Qζp+1，同一物理p位v(r)=vλ(t_p)；固定E274使分母非零并付参考CW单位，仍须无穷p估值恰一。 [完整证明](results/R1082-moving-artin-mother-two-fixed-cm-marks.md)。
+
+
+**R1082：同一 g′ 上两个固定完整 CM 包的原指标比较**：Hamilton 内 I 与 L=Q√−d 的同p测试成本严格相消，全部固定 tame toric 因子是单位；有限型的 W 补块由真实 crystalline 权排除，原整块秩一并归约为固定 E₁。完整 I 包为单位，完整 L 包 modp 为零；有理置换模型的实实现给同一物理位 v(P_L/P_I)=vλ(t_p)。指定首carry对无穷p非零仍待。 [完整证明](results/R1082-same-representation-two-fixed-complete-cm-packets.md)。
