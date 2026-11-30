@@ -1,0 +1,925 @@
+{
+  "schema": "closed-retention-delivery-companion-source-sharing-v1",
+  "basis": "5b850af6ef06b6a8314f103e0a652fe23897ee15",
+  "reader": {
+    "role": "fully restore the completed original retention-delivery manifest bytes",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_retention_delivery_rows.mjs",
+    "name": "restore_completed_retention_delivery_rows.mjs",
+    "bytes": 2391,
+    "sha256": "ed42fe24c5ff8f277c08baf883c81d88d81a454988f810148c5f53732b7ebafa",
+    "git_blob_sha": "c4916d249cc122186ce5d407d8d9d5c6a47db636"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-core-screen-flat-retention-50-complete-delivery.json",
+        "bytes": 9483,
+        "git_blob_sha": "82e12fc675d4ad0ad1765700c943b13b478090ce",
+        "sha256": "0fc2dcb9771847b784dd77f1b2b643d0682f21ee5ca978fc653648a07c15b856"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-core-screen-flat-retention-50-complete-delivery.json",
+        "name": "legacy-core-screen-flat-retention-50-complete-delivery.json",
+        "bytes": 6888,
+        "sha256": "24e3bf7d4143b88c310ed589e06f50ea834d120784ec6a56ff5d7c681ef1ee6e",
+        "git_blob_sha": "01d20cd272e075467adc4fd212ef94cf8847dc93"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-derived-json-retention-50-complete-parameters-and-results.json",
+          70369,
+          "a70a1c31ae6ca878636a182eb8b2abf5a0ee9983",
+          "e0ffdf5f044e718ef7db82b1db677389519ace2bcd7a4a860aa0bba6078a1430"
+        ]
+      ],
+      "actual_completed_publication": "09745b2e08113631f67aa826e94b96cc723282ac",
+      "actual_parent": "a5336137da1e250de09a75d4f6bb9e96defe7389",
+      "official_commit_title": "Preserve complete legacy inputs, record run17 acceptance, read actual run18 third failure",
+      "removed_file_count_in_compact_git_compare": 19,
+      "changed_administrative_members": [
+        [
+          "exact_delete_entries",
+          19,
+          19
+        ]
+      ],
+      "original_note_inverse_sha256": "0fc2dcb9771847b784dd77f1b2b643d0682f21ee5ca978fc653648a07c15b856",
+      "full_lexical_inverse_report_bytes": 9483,
+      "bytes_saved": 2595
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-complete-delivery.json",
+        "bytes": 5917,
+        "git_blob_sha": "ea1a26b6f72d7ca7c7d5058401fb70b100f2405c",
+        "sha256": "679396b405821545a73cc1de9f091193ad44ad79679d0fa13b14b298f5d6d7e9"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-complete-delivery.json",
+        "name": "legacy-eight-ci-publication-receipts-retention-82-complete-delivery.json",
+        "bytes": 3676,
+        "sha256": "5c74427af9cfb2e61176b804941dd189da19f609ea6b8a3e3f4449bddf75bc81",
+        "git_blob_sha": "de65abb3e625c432b69fcada5c2f6c5deb81d5d7"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+          61225,
+          "b09f4747caf204fee704507caf5d760f24892ca9",
+          "a9292d1d4673275f5f7ec8e02205cce65b7745be3bd1b3d84c05099498089fc3"
+        ]
+      ],
+      "actual_completed_publication": "34bc5d96c838ecde9a070fc8e6ac31c4982a84db",
+      "actual_parent": "f9afbb41dc5bb9abd490c9f11df5c19d09aa83ba",
+      "official_commit_title": "Preserve full history and original requests for eight old CI publication receipts (RET82)",
+      "removed_file_count_in_compact_git_compare": 8,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          8,
+          8
+        ]
+      ],
+      "original_note_inverse_sha256": "679396b405821545a73cc1de9f091193ad44ad79679d0fa13b14b298f5d6d7e9",
+      "full_lexical_inverse_report_bytes": 5917,
+      "bytes_saved": 2241
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-derived-reports-retention-68-complete-delivery.json",
+        "bytes": 4743,
+        "git_blob_sha": "da50f3b977d04b27bc2a950ac98f8b79d2aa2375",
+        "sha256": "e13d304a021e92db490553077479092938d973b676c5fe6ce427d5b51103f3ef"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-derived-reports-retention-68-complete-delivery.json",
+        "name": "legacy-exact-derived-reports-retention-68-complete-delivery.json",
+        "bytes": 3940,
+        "sha256": "42b5e938c2ff0fa60b3a04d7b7d42c25660d5bbc39872ae95f8afebefdf695db",
+        "git_blob_sha": "41bb1c84a708c4dafdda2dd13ece6b94bbd4b35e"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-exact-derived-reports-retention-68-complete-parameters-and-results.json",
+          48383,
+          "1044cbb907130708c866799eaf3ae5e009e54fa8",
+          "a9dde9096067cc4687aa500c4f916e04685cbeda2f6f02c7e96cc06bfece6df6"
+        ]
+      ],
+      "actual_completed_publication": "ee53a577c6e06ec326a04877d6a6f3cc141bff35",
+      "actual_parent": "c2b352b85653132f09a47a21e3a429ced0e943dd",
+      "official_commit_title": "Preserve five old derived reports with complete source parameter result and input restoration records",
+      "removed_file_count_in_compact_git_compare": 5,
+      "changed_administrative_members": [
+        [
+          "delete_records",
+          5,
+          5
+        ]
+      ],
+      "original_note_inverse_sha256": "e13d304a021e92db490553077479092938d973b676c5fe6ce427d5b51103f3ef",
+      "full_lexical_inverse_report_bytes": 4743,
+      "bytes_saved": 803
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part1-complete-delivery.json",
+        "bytes": 8461,
+        "git_blob_sha": "ff87fde8024901ecce081d89d15232759dc11d2a",
+        "sha256": "4c77012ecd0953340e049deace878187f8990e46bb40bd4cc0250a33223ff863"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part1-complete-delivery.json",
+        "name": "legacy-exact-generated-outputs-retention-60-part1-complete-delivery.json",
+        "bytes": 2693,
+        "sha256": "df634618e111ed2bc5154593a1a43e574a085505f7b9e0d60cae0a1a10ff07fb",
+        "git_blob_sha": "61d3304d9318836d8a5a6f1667854b281323157a"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part1-provenance.json",
+          48545,
+          "f92e9668502159dc6f16fc35bf2fb018e4668a79",
+          "41d35efad26f96fc24ed969c98b2fdfd926d547edb55765a276a7e2a0e837581"
+        ]
+      ],
+      "actual_completed_publication": "23728e772fe236cd076483e61cdf42a439434702",
+      "actual_parent": "b7f434d2c2ec7ac118cb1c7111005539d087bb12",
+      "official_commit_title": "Retire 19 reproducible legacy numeric outputs with complete source and exact restore records",
+      "removed_file_count_in_compact_git_compare": 19,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          19,
+          19
+        ]
+      ],
+      "original_note_inverse_sha256": "4c77012ecd0953340e049deace878187f8990e46bb40bd4cc0250a33223ff863",
+      "full_lexical_inverse_report_bytes": 8461,
+      "bytes_saved": 5768
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part2-complete-delivery.json",
+        "bytes": 16814,
+        "git_blob_sha": "ad087e545e46b75a32a64e0ef86c2ad46355af3a",
+        "sha256": "a033ef981924bb767399010a375119f2825059bdab52a5294bb2f3de54085ff9"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part2-complete-delivery.json",
+        "name": "legacy-exact-generated-outputs-retention-60-part2-complete-delivery.json",
+        "bytes": 6586,
+        "sha256": "4904383eca53a5524fdcf03c5808addcba94704996a0284a29bdbbde4256aa69",
+        "git_blob_sha": "13194e6ac777b8cd6383cb667f96a2b8ab7a2071"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-exact-generated-outputs-retention-60-part2-provenance.json",
+          80280,
+          "501fed96060033da12afa08172f267232d51a573",
+          "9c6aeda1a723128f8238c60590ebbe191a98a82e54c51db575baef18fe3d6cac"
+        ]
+      ],
+      "actual_completed_publication": "dd17855ce9150768522621b49f40ca0d9b06f2d9",
+      "actual_parent": "80d7105eee4f792176e1dee0255fb73369498d98",
+      "official_commit_title": "Preserve complete recipes and retire 33 exact historical generated outputs (ret60 part 2)",
+      "removed_file_count_in_compact_git_compare": 33,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          33,
+          33
+        ]
+      ],
+      "original_note_inverse_sha256": "a033ef981924bb767399010a375119f2825059bdab52a5294bb2f3de54085ff9",
+      "full_lexical_inverse_report_bytes": 16814,
+      "bytes_saved": 10228
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-reports-retention-69-complete-delivery.json",
+        "bytes": 14594,
+        "git_blob_sha": "24efbe138da4db9df2a4b0203362788409306541",
+        "sha256": "bf17b6d8aa1882b921875626258a1134b75db4c702a5618b4e4732e458b01ea6"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-exact-reports-retention-69-complete-delivery.json",
+        "name": "legacy-exact-reports-retention-69-complete-delivery.json",
+        "bytes": 10384,
+        "sha256": "be9a8520af75d49c17e52a51de7f034d0ca06905b926b2babe4aee6f37af870c",
+        "git_blob_sha": "4fb51bb45dc13083c98b795a5085b551106c9b7a"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-exact-reports-retention-69-complete-parameters-and-results.json",
+          96085,
+          "891bd265dc7f0108514e5e8256da3296d65298b3",
+          "fbb49ba94ff5cda09f7e1ffbf0f12a11414195f614ce4aec413fae9ae8f8e635"
+        ]
+      ],
+      "actual_completed_publication": "b97f9db98409b6e4c2e8c1476865f72cefc7714c",
+      "actual_parent": "61b22830d9e55aa07eea05180f2e3101da4d29b4",
+      "official_commit_title": "Preserve complete old source/input/result records and retire twelve reproducible outputs",
+      "removed_file_count_in_compact_git_compare": 12,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          12,
+          12
+        ]
+      ],
+      "original_note_inverse_sha256": "bf17b6d8aa1882b921875626258a1134b75db4c702a5618b4e4732e458b01ea6",
+      "full_lexical_inverse_report_bytes": 14594,
+      "bytes_saved": 4210
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-finite-geometry-retention-51-complete-delivery.json",
+        "bytes": 11435,
+        "git_blob_sha": "0b6ecf7b1e847593f0fc4645a34e98b39415887d",
+        "sha256": "afdf39be5b9fc2883b6aa87cd55584900b2bbf273dea514ec443abfec47a8ae7"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-finite-geometry-retention-51-complete-delivery.json",
+        "name": "legacy-finite-geometry-retention-51-complete-delivery.json",
+        "bytes": 5673,
+        "sha256": "62c92f8df99140d707054dcaabb4caa4535b32482105f46fd4c4d93300221e0c",
+        "git_blob_sha": "424fc1f25d4ae499d58bee7a713312a09dc13374"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-finite-geometry-retention-51-provenance.json",
+          42397,
+          "e18bbbad4490d8af68a3a8f2117584fef7c37408",
+          "c2a170b422ed4147e241cbc877ca4cf66a3b68656ba5877d2dbdbbca2815c36f"
+        ]
+      ],
+      "actual_completed_publication": "5ed290d451602b280d0babbca4c3a929a7652758",
+      "actual_parent": "bd99df153b9a6b15c6312a5ab31b2ca55fc87e74",
+      "official_commit_title": "Preserve complete provenance and retire seventeen old finite geometry outputs",
+      "removed_file_count_in_compact_git_compare": 17,
+      "changed_administrative_members": [
+        [
+          "exact_candidates",
+          17,
+          17
+        ]
+      ],
+      "original_note_inverse_sha256": "afdf39be5b9fc2883b6aa87cd55584900b2bbf273dea514ec443abfec47a8ae7",
+      "full_lexical_inverse_report_bytes": 11435,
+      "bytes_saved": 5762
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-finite-warm-screens-retention-77-complete-delivery.json",
+        "bytes": 16444,
+        "git_blob_sha": "a00eef3d043e2e07160cb4065e27506a404436f4",
+        "sha256": "b60512c7dcd6d4ce5f3b604d020756c398525c1d1552e635eba437dcc78d4a6a"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-finite-warm-screens-retention-77-complete-delivery.json",
+        "name": "legacy-finite-warm-screens-retention-77-complete-delivery.json",
+        "bytes": 6700,
+        "sha256": "83fa5e5b3add0cd84b07def01e8a1e6d55a359013959321d87dc6d1144c5f971",
+        "git_blob_sha": "0590cdfbac47ac4f8cc938ac380f2b9e4b39fb4e"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-finite-warm-screens-retention-77-complete-provenance.json",
+          84717,
+          "707dff4f9234655f6e5a2b52c587b06b93e27eb7",
+          "ad8ee7ebddcc9a5ec355542ed8ea2fe1454524635e39fc51d69ea47a2e5b97fe"
+        ]
+      ],
+      "actual_completed_publication": "2ca5f588156145ee0f0eded259d34a7f4c07244c",
+      "actual_parent": "9afd9379dd81ebc3d096a38550498b2d6e40d365",
+      "official_commit_title": "Retain all original finite-warm screen sources, parameters and outcomes before retiring 36 old outputs",
+      "removed_file_count_in_compact_git_compare": 36,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          36,
+          36
+        ]
+      ],
+      "original_note_inverse_sha256": "b60512c7dcd6d4ce5f3b604d020756c398525c1d1552e635eba437dcc78d4a6a",
+      "full_lexical_inverse_report_bytes": 16444,
+      "bytes_saved": 9744
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-gauss-certificates-retention-70-complete-delivery.json",
+        "bytes": 5624,
+        "git_blob_sha": "b1238ba523c6debd5c532ed0d9fbb77d820553dd",
+        "sha256": "ab8af2f6bd6f4999c923fbec26b3f4cab80b86b3ef60add07601ff23054bdc18"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-gauss-certificates-retention-70-complete-delivery.json",
+        "name": "legacy-gauss-certificates-retention-70-complete-delivery.json",
+        "bytes": 4277,
+        "sha256": "aa48bdbdd307032a577568e2fb05864d8d55724fa380c0d9d52e30f833a7ddd4",
+        "git_blob_sha": "1297e32d3973cfbda7ff825f3f8f0f148dab0197"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-gauss-certificates-retention-70-complete-provenance.json",
+          60143,
+          "cd321d6bf783df7dd6a743c02fb59c6939eda89f",
+          "d65b28995595680c95105909818f5552bd9de322d7e205049e224089f7e6ab1d"
+        ]
+      ],
+      "actual_completed_publication": "851d3a515d04872fdd16c4c0f667d1d7306468aa",
+      "actual_parent": "c2450319c2ce86657d5e5f7813cd883a1416f7ce",
+      "official_commit_title": "Retire six reproducible Gauss certificates with complete source parameters and exact historical input recovery",
+      "removed_file_count_in_compact_git_compare": 6,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          6,
+          6
+        ]
+      ],
+      "original_note_inverse_sha256": "ab8af2f6bd6f4999c923fbec26b3f4cab80b86b3ef60add07601ff23054bdc18",
+      "full_lexical_inverse_report_bytes": 5624,
+      "bytes_saved": 1347
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-generated-results-retention-61-part2-complete-delivery.json",
+        "bytes": 9778,
+        "git_blob_sha": "c8aef4649cc7e0a7fedca2a0816258c553b53f91",
+        "sha256": "107186d71bd3da3b16133ea510d30bc58245df9273e1e5364c8e519dc7c7e9b7"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-generated-results-retention-61-part2-complete-delivery.json",
+        "name": "legacy-generated-results-retention-61-part2-complete-delivery.json",
+        "bytes": 3883,
+        "sha256": "d86cc1286d1ac0cc29d28793c20bdc47d01e799171cc327218cbcbd782e5a0b1",
+        "git_blob_sha": "801794ec966228916a89212b64523c7fe54e085d"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-generated-results-retention-61-part2-provenance.json",
+          63379,
+          "817e8d516dc4b62f2b4f2ff8dd53fe1dc2832b9e",
+          "7b84e40ac1441fa795f94019fb4696cac9c7a5da5880eaa265b7fa322741499d"
+        ]
+      ],
+      "actual_completed_publication": "8040d1f8e0771c8589076ddce27ac7345627f653",
+      "actual_parent": "04959b53f761e4328f1419deea632aaf1eb48f92",
+      "official_commit_title": "Preserve exact historical producer and retire 12 fully recoverable generated reports (ret61 part 2)",
+      "removed_file_count_in_compact_git_compare": 12,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          12,
+          12
+        ]
+      ],
+      "original_note_inverse_sha256": "107186d71bd3da3b16133ea510d30bc58245df9273e1e5364c8e519dc7c7e9b7",
+      "full_lexical_inverse_report_bytes": 9778,
+      "bytes_saved": 5895
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-53-complete-delivery.json",
+        "bytes": 18564,
+        "git_blob_sha": "132a8ac1bb1332fb8b5073d9554625355108bb5c",
+        "sha256": "f2b2a6b8b1dc19e96402708fa28b582d2d2949436d104a8315f34442fafd4fe7"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-53-complete-delivery.json",
+        "name": "legacy-native-generated-metadata-retention-53-complete-delivery.json",
+        "bytes": 6668,
+        "sha256": "c3a64f4f0b2d771fa8dd8dfc9d86543159abc7a33ee73f46a41cca4693af7596",
+        "git_blob_sha": "f43ac15db5a2a0b3d2ca730b15f21520a459e917"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-53-provenance.json",
+          94825,
+          "7c01d5c8af9da2f85e346f1f46412f737b05d62d",
+          "ada078519ce0759aea56d21c413072c019f4bba76c8357bee7ecd85959640353"
+        ]
+      ],
+      "actual_completed_publication": "b7559704cf6919978b1ba0eef6a6d51182c250de",
+      "actual_parent": "61b88fc8044edf2ab4c0f491d763217c0112587e",
+      "official_commit_title": "Retain all original source and parameter provenance while retiring 28 exact historical metadata objects",
+      "removed_file_count_in_compact_git_compare": 28,
+      "changed_administrative_members": [
+        [
+          "exact_candidate_records",
+          28,
+          28
+        ]
+      ],
+      "original_note_inverse_sha256": "f2b2a6b8b1dc19e96402708fa28b582d2d2949436d104a8315f34442fafd4fe7",
+      "full_lexical_inverse_report_bytes": 18564,
+      "bytes_saved": 11896
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-54-complete-delivery.json",
+        "bytes": 14226,
+        "git_blob_sha": "d028c1a1cb0f47d369ad883204e51f15689738fc",
+        "sha256": "399c309330fa912a285b12d627e2368c54bcb79e8d236fb702625b679a891e7e"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-54-complete-delivery.json",
+        "name": "legacy-native-generated-metadata-retention-54-complete-delivery.json",
+        "bytes": 6673,
+        "sha256": "5cab333458f250e4a03983525b727587fce3d5e00c58f25fc0fe206078ec16e2",
+        "git_blob_sha": "f15967e253900de2be8300630c4c13bec6d736ec"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-native-generated-metadata-retention-54-provenance.json",
+          71382,
+          "8121bc0e7b73ac5fae50a702dcb209f7fd4d75ea",
+          "bddc58ec4a307f2eda278ed670adb34f70204c34828818f9eeed29d9636d78b5"
+        ]
+      ],
+      "actual_completed_publication": "d38bc6187b9a81fc54a2126f3985b131a51d36ed",
+      "actual_parent": "f5e4897c620dd9e924114ad9bfda52e8760e8223",
+      "official_commit_title": "Preserve complete original provenance and retire eighteen generated metadata copies",
+      "removed_file_count_in_compact_git_compare": 18,
+      "changed_administrative_members": [
+        [
+          "expected_retired_files",
+          18,
+          18
+        ]
+      ],
+      "original_note_inverse_sha256": "399c309330fa912a285b12d627e2368c54bcb79e8d236fb702625b679a891e7e",
+      "full_lexical_inverse_report_bytes": 14226,
+      "bytes_saved": 7553
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-outward-outputs-retention-61-part1-complete-delivery.json",
+        "bytes": 5554,
+        "git_blob_sha": "480883a12828d99ff80d8f449ef827c5746e7b88",
+        "sha256": "96f18198223b8cadc816b54cfa1d33a1d0e0792bc444daad78dae0e0e1058744"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-outward-outputs-retention-61-part1-complete-delivery.json",
+        "name": "legacy-outward-outputs-retention-61-part1-complete-delivery.json",
+        "bytes": 3118,
+        "sha256": "e8b6e3d9b361faea8c1580d36aefb8c7fb45163ba130fb0551d0cd4e1e4ef800",
+        "git_blob_sha": "cd9fc7e39a7db02f817165cdab8d0a540b0ba0b3"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-outward-outputs-retention-61-part1-provenance.json",
+          60719,
+          "ec9be58253976d16f26f1dd047d3e5bbb16053cf",
+          "e2c3ca996fa9e21dc31527b388b52542904b072630263a9caf16dbf2e4ab5d15"
+        ]
+      ],
+      "actual_completed_publication": "238f4f2dce9d2d162828556d52f9785e81edc966",
+      "actual_parent": "1ef178c5087c8b06ebc23de2530c1316b6ea7483",
+      "official_commit_title": "Preserve complete explicit-step recipes and retire 11 historical outward trajectory outputs",
+      "removed_file_count_in_compact_git_compare": 11,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          11,
+          11
+        ]
+      ],
+      "original_note_inverse_sha256": "96f18198223b8cadc816b54cfa1d33a1d0e0792bc444daad78dae0e0e1058744",
+      "full_lexical_inverse_report_bytes": 5554,
+      "bytes_saved": 2436
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-prefix-cache-identity-retention-83-complete-delivery.json",
+        "bytes": 17528,
+        "git_blob_sha": "2e5d42b41dc4577ec171538354dbf9fab0287a28",
+        "sha256": "20de18f281d84bd76e9089113e615157a8fc9f618a45af8173aae4cc63a48cb3"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-prefix-cache-identity-retention-83-complete-delivery.json",
+        "name": "legacy-prefix-cache-identity-retention-83-complete-delivery.json",
+        "bytes": 5350,
+        "sha256": "f1a888ea2956352d40c56e9fe2dd9d44b1872de9f329bdf1523e9949838c5a87",
+        "git_blob_sha": "42cb22310f382de488eba57d999b8815ec793063"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-prefix-cache-identity-retention-83-provenance.json",
+          85777,
+          "d9f5fce5b389c8d6954fe25db802e564297151eb",
+          "7337dc85cb5536848ed59d3d8ba669e62dfbcc5c4d7dc1eb3de05a8560c9fbc2"
+        ]
+      ],
+      "actual_completed_publication": "81ab3893dbff4e248adc6c3e97ebd928a03c196e",
+      "actual_parent": "8b07a72a4ebea8596122628928c9fadeafea0a45",
+      "official_commit_title": "Preserve complete legacy prefix-cache identity provenance (RET83)",
+      "removed_file_count_in_compact_git_compare": 2,
+      "changed_administrative_members": [
+        [
+          "current_retained_guards",
+          57,
+          57
+        ]
+      ],
+      "original_note_inverse_sha256": "20de18f281d84bd76e9089113e615157a8fc9f618a45af8173aae4cc63a48cb3",
+      "full_lexical_inverse_report_bytes": 17528,
+      "bytes_saved": 12178
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-preparation-descriptions-retention-67-complete-delivery.json",
+        "bytes": 10400,
+        "git_blob_sha": "71ae22d5ef17e05d181841d597b3999e9f0342b1",
+        "sha256": "3a38a3ff23b4ce506e329c56d7b258dd57a2e481f78411ab5356e9dce095ce4a"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-preparation-descriptions-retention-67-complete-delivery.json",
+        "name": "legacy-preparation-descriptions-retention-67-complete-delivery.json",
+        "bytes": 5190,
+        "sha256": "8cc95da97fe815de91b671295f035ef1138fca511306c9d0f95b10b52449e200",
+        "git_blob_sha": "537c301fbc4da6a4635d101050049e27fecfe5f6"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/legacy-preparation-descriptions-retention-67-complete-provenance.json",
+          53390,
+          "e90e756411de98b85eab286828823e77e8ddf359",
+          "2470b8a521bd44b12de433a4eadb371f4b9b9dcda1ce0b26a6afd62c590662d1"
+        ]
+      ],
+      "actual_completed_publication": "15bc1bce0b0620c8763a31c6443a34c68b09a8fc",
+      "actual_parent": "74ddb96741637d7a3618afe7bf5f4cc87d754318",
+      "official_commit_title": "Preserve eleven old generated descriptions with complete reversible text and source provenance",
+      "removed_file_count_in_compact_git_compare": 11,
+      "changed_administrative_members": [
+        [
+          "canonical_files_to_keep_unchanged",
+          4,
+          4
+        ],
+        [
+          "delete_records",
+          11,
+          11
+        ],
+        [
+          "tree_delete_entries",
+          11,
+          11
+        ]
+      ],
+      "original_note_inverse_sha256": "3a38a3ff23b4ce506e329c56d7b258dd57a2e481f78411ab5356e9dce095ce4a",
+      "full_lexical_inverse_report_bytes": 10400,
+      "bytes_saved": 5210
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-a04-actions-retention-79-complete-delivery.json",
+        "bytes": 5745,
+        "git_blob_sha": "499466ad54739ff3bd2588b13ab3701279d6be7d",
+        "sha256": "dc1872d510d134b3c13f04f9c7ed77169eaa4a95690afbd156d3298d2e6dea7a"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-a04-actions-retention-79-complete-delivery.json",
+        "name": "terminal-a04-actions-retention-79-complete-delivery.json",
+        "bytes": 4303,
+        "sha256": "5e0880e64b071f2d70836e0a267f47623f0624109012fd706bb216f71842a296",
+        "git_blob_sha": "d1f8aad5eb7a9afbbe49fb0df57bd938a00ffd10"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/terminal-a04-actions-retention-79-complete-provenance.json",
+          84839,
+          "a15ae85f2ebb29a7c664724819ca37408808ade7",
+          "803d2fe26084e0abc98e71dd1a80aecf46f8e6d195557a4312aa2a0aaf56c7a6"
+        ]
+      ],
+      "actual_completed_publication": "a6dffcba2e3093346e17898ac8b097817dd8515e",
+      "actual_parent": "46b7c638a95453d1ec87c54e68ed1c04f60ad24e",
+      "official_commit_title": "Retain complete early a04 Actions provenance and retire seven terminal outputs",
+      "removed_file_count_in_compact_git_compare": 7,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          7,
+          7
+        ]
+      ],
+      "original_note_inverse_sha256": "dc1872d510d134b3c13f04f9c7ed77169eaa4a95690afbd156d3298d2e6dea7a",
+      "full_lexical_inverse_report_bytes": 5745,
+      "bytes_saved": 1442
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-fejer-actions-retention-78-complete-delivery.json",
+        "bytes": 6767,
+        "git_blob_sha": "43358ce41429508a3945de71f00f560890d42c12",
+        "sha256": "6a34121eb6f3c97a01e567f3ae73fa2229240fd4344b222511a5c747d5cf987b"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-fejer-actions-retention-78-complete-delivery.json",
+        "name": "terminal-fejer-actions-retention-78-complete-delivery.json",
+        "bytes": 5002,
+        "sha256": "f4aa2aa3970622788dcf6b0ccd04e45d60ca12ab4985e649be4dc29981e98ebc",
+        "git_blob_sha": "b52fc3df8254822385d31e2a121ac36a53593ce3"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/terminal-fejer-actions-retention-78-complete-provenance.json",
+          95469,
+          "86946ea6524208b2637c646a103a9b6b3217866d",
+          "d515cadcf23122f002c046bae1058e84da935c59a30d694fb7d074806a7a6650"
+        ]
+      ],
+      "actual_completed_publication": "9b627b6457c7e05908818678fc7fdef6ecc1ab62",
+      "actual_parent": "0d248aeb34028fc9a39d3ef47ea454d5bc9918d9",
+      "official_commit_title": "Retain complete run19-21 provenance and retire seven closed terminal outputs",
+      "removed_file_count_in_compact_git_compare": 7,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          7,
+          7
+        ]
+      ],
+      "original_note_inverse_sha256": "6a34121eb6f3c97a01e567f3ae73fa2229240fd4344b222511a5c747d5cf987b",
+      "full_lexical_inverse_report_bytes": 6767,
+      "bytes_saved": 1765
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-public-actions-retention-62-complete-delivery.json",
+        "bytes": 8989,
+        "git_blob_sha": "ec713e74159a7676da53fc0cc64cc0154054c1ee",
+        "sha256": "8e46fac4b6ff5c7daa52a8d161285f50c51d6358563bf475145e60bfc8eebabe"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-public-actions-retention-62-complete-delivery.json",
+        "name": "terminal-public-actions-retention-62-complete-delivery.json",
+        "bytes": 2760,
+        "sha256": "8177c670d407eb79fbdfac1f043e1ea3c2f6de8213c80c7bab4556a6e92e1efa",
+        "git_blob_sha": "c629e44c8809e49e48cbb34824d8e763cee7220c"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/terminal-public-actions-retention-62-complete-provenance.json",
+          93697,
+          "e28d1bc4b6e88508acbf0d530d05991a059c25f2",
+          "65ae11aec389a016c939f2220ebee3b6a71cc064b5d917ef953ceb5266327d86"
+        ]
+      ],
+      "actual_completed_publication": "1ac54ab5d8c5802c9c17097bc6c8b4cb8ad3bd1c",
+      "actual_parent": "dbebe7e4da95ad6e18c3dd35cda805904a1a878a",
+      "official_commit_title": "Retain complete terminal Actions12–18 provenance and retire reproducible public outputs",
+      "removed_file_count_in_compact_git_compare": 15,
+      "changed_administrative_members": [
+        [
+          "delete_entries",
+          15,
+          15
+        ]
+      ],
+      "original_note_inverse_sha256": "8e46fac4b6ff5c7daa52a8d161285f50c51d6358563bf475145e60bfc8eebabe",
+      "full_lexical_inverse_report_bytes": 8989,
+      "bytes_saved": 6229
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-runs27-33-retention99-complete-delivery.json",
+        "bytes": 8082,
+        "git_blob_sha": "b94d9a3e3c9caeb063ea0598560dfd136615e184",
+        "sha256": "2337f293e281d6bd400c232447b6c0ad468ad2ff6655971ba5185be931b5f72d"
+      },
+      "new_note": {
+        "role": "same completed administrative delivery with source-companion row references",
+        "path": "topics/visible-flex-larger-amplitude/computations/terminal-runs27-33-retention99-complete-delivery.json",
+        "name": "terminal-runs27-33-retention99-complete-delivery.json",
+        "bytes": 5216,
+        "sha256": "5c7a609438a3bd8c8e2983f93392b1fa70843a18801fb929922dd6a6c1ec8a66",
+        "git_blob_sha": "3e6daffa3f4b752cdf466603f9cb2c735c6095eb"
+      },
+      "canonical_source_objects": [
+        [
+          "topics/visible-flex-larger-amplitude/computations/terminal-runs27-33-retention99-complete-provenance.json",
+          95578,
+          "4a2c3085474617df60e749a6f3a7af2336b56e71",
+          "b2120dee1c24b27e1c550c320c4331ca31ee3d30c2f82e256d25e12dca5dfd6b"
+        ]
+      ],
+      "actual_completed_publication": "ba303abd01ea7a07838d8573c01449c710662cce",
+      "actual_parent": "d69bf98e970ab21bae41136db737f98fecc8e2c8",
+      "official_commit_title": "Retire only terminal runs27 to33 output with full actual and source preservation",
+      "removed_file_count_in_compact_git_compare": 13,
+      "changed_administrative_members": [
+        [
+          "root_delete_entries",
+          13,
+          13
+        ]
+      ],
+      "original_note_inverse_sha256": "2337f293e281d6bd400c232447b6c0ad468ad2ff6655971ba5185be931b5f72d",
+      "full_lexical_inverse_report_bytes": 8082,
+      "bytes_saved": 2866
+    }
+  ],
+  "net_topic_bytes_saved": 97777,
+  "scope": "Only documentary delivery manifests from already completed earlier source-preservation publications are represented. Independent canonical source, parameter, provenance and recovery-recipe files are unchanged. Every included manifest was actually added in the declared public main commit, with original removed paths independently observed through the official compact file-status comparison. The sibling whole source JSON values, row order, byte/SHA/Git of every audit object, unique fields and source-specific exceptions were checked against each previous full manifest. A guard row changes only the display of its administrative duplicate; no guarded path is changed.",
+  "historical_recovery_consumers_checked": [
+    [
+      "reproduce_ret100c_old_science_publications.py",
+      2153,
+      "cb37fd7afa6347322ca3764446de316bdbb744bc"
+    ],
+    [
+      "reproduce_ret100d_original_queue_archives.py",
+      1973,
+      "614183f90241e4617973c494267575b97dd38c0b"
+    ],
+    [
+      "reproduce_ret100e_closed_documentary_archives.mjs",
+      3650,
+      "4d13bf2352912704df03179838b1fe0361128b58"
+    ],
+    [
+      "reproduce_ret100f_early_selector_archives.py",
+      2586,
+      "6e4f5f222f18580469fd40fe9574e8182552fb52"
+    ],
+    [
+      "reproduce_ret100g_old_fejer_branches.py",
+      2179,
+      "de29820d38b88df78c0e90664f21098ffc826efe"
+    ],
+    [
+      "reproduce_ret100h_closed_branch_parameters.mjs",
+      4096,
+      "7a8b2b35be1b58cfc1ffd9469c78f3f0d5130ea1"
+    ],
+    [
+      "reproduce_ret100i_whole_branch_parameters.mjs",
+      4625,
+      "75e348ab25d3deefab91c44814ed536d1cee165d"
+    ],
+    [
+      "reproduce_ret100j_meridian_branch_parameters.mjs",
+      5412,
+      "23e68f7f76120c6a7b7c3c36325dc3f2483c6dd2"
+    ],
+    [
+      "reproduce_ret100k_full3_and_live128_parameters.mjs",
+      5423,
+      "0ce8d964bc3944a115d71d5815f6919c8721c354"
+    ],
+    [
+      "reproduce_ret100l_controls_native_and_current_c_parameters.mjs",
+      6263,
+      "168ad6b1b25ac095c611250d1981f082a772f050"
+    ],
+    [
+      "reproduce_ret100m_closed_solver_and_current_c_parameters.mjs",
+      7009,
+      "7de5b4525be34992baa84d7ee478fef71abff2d2"
+    ],
+    [
+      "reproduce_ret100n_closed_actions_full_parameters.mjs",
+      3333,
+      "ec1d9997cc5d7a7043b220517988fa0dbb817a71"
+    ],
+    [
+      "reproduce_ret100o_closed_public_sources.mjs",
+      3952,
+      "f42f5771205af764ea53a63724e06f1fc901127b"
+    ],
+    [
+      "reproduce_ret100p_closed_public_sources.mjs",
+      3952,
+      "c51be798d672a190a145fea4fa065b15a242875c"
+    ],
+    [
+      "reproduce_ret100q_closed_public_sources.mjs",
+      4224,
+      "f446b91788bd14deb4b21afe137633e339f26072"
+    ],
+    [
+      "reproduce_ret100r_prepared_sources.mjs",
+      2832,
+      "6cb958a248f823702f9c79c6aeb3313cd3928481"
+    ],
+    [
+      "reproduce_ret100s_historical_sources.mjs",
+      2663,
+      "04e8931e08ff570b69727f8dfcd79219cae64155"
+    ],
+    [
+      "ret100e-closed-documentary-reproduction.json",
+      19686,
+      "4b780a46eff743658e9fc1e1130f30a22323634a"
+    ],
+    [
+      "ret100f-early-selector-archive-recovery.json",
+      9913,
+      "0168911cb0151656d2bc455489fba9267d75d2cc"
+    ],
+    [
+      "ret100g-old-fejer-branch-recovery.json",
+      12828,
+      "27ac9fc88cc6d4e4a6cc26bf679e338b66d4a377"
+    ],
+    [
+      "ret100h-closed-branch-parameter-recovery.json",
+      23270,
+      "d6798e04460d7e9d2a7ad8357f4bcf11b69648bc"
+    ],
+    [
+      "ret100i-whole-branch-parameter-recovery.json",
+      33368,
+      "cd87018dfd76a364aacbf0ec4257b6cb65b9dec5"
+    ],
+    [
+      "ret100j-closed-meridian-parameter-recovery.json",
+      49223,
+      "d5c23aa57f5de2bcfa5ade67f1be82eafedd28b2"
+    ],
+    [
+      "ret100k-closed-full3-and-live128-request-recovery.json",
+      61853,
+      "20ed228c9c2888878a0468e963446569a8bdea84"
+    ],
+    [
+      "ret100l-closed-controls-native-and-current-c-request-recovery.json",
+      93870,
+      "3de35a0edbecfee742ad2060073e2ee8f134b508"
+    ],
+    [
+      "ret100m-closed-solver-and-current-c-whole-parameter-recovery.json",
+      81800,
+      "7159b68222264912a105258a5da02b0babda409a"
+    ],
+    [
+      "ret100n-closed-actions-whole-parameter-recovery.json",
+      44093,
+      "17a5f96c4159a0498a315b03ec9e2a86611ba43e"
+    ],
+    [
+      "ret100o-closed-public-source-recovery.json",
+      40182,
+      "fcb5c1da27bac049b03962c02ae708a1771eb867"
+    ],
+    [
+      "ret100p-closed-public-source-recovery.json",
+      63739,
+      "7a50bdee1a25b0451a6b676d003cffed2f8778b5"
+    ],
+    [
+      "ret100q-closed-source-recovery.json",
+      56974,
+      "df5eb02884f5d8d02889b7c2340b407e88571a2b"
+    ],
+    [
+      "ret100r-closed-prepared-source-recovery.json",
+      26897,
+      "a6f32728ba90c45d4ef9290e95d8f8fe7c8ae79e"
+    ],
+    [
+      "ret100s-historical-physical-source-recovery.json",
+      55244,
+      "4eaec63fee657f6c795a0ab893a32c0b41e06717"
+    ]
+  ],
+  "actual_all_recovery_consumer_filename_hits": 0,
+  "active_frozen_science_request_checks": [
+    {
+      "run": 147,
+      "frozen_request": "a476a02b1ad8c1375aebf0e1788145a35614bd7a"
+    },
+    {
+      "run": 148,
+      "frozen_request": "dda395f4591c2172f96429b3d4673777acac9590"
+    },
+    {
+      "run": 149,
+      "frozen_request": "15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e"
+    }
+  ]
+}
