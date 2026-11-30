@@ -131,3 +131,7 @@
 ### R935 固定宽肩上的两维物质图
 
 [原完整正文§6](results/R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md)加入真实height S=H(y)+u、正角图P、全域逆与完整二jet、原g两列上下框和有限Cartesian充分锥。后继使用实际C/D自然末态，尚未产生新接受。
+
+### R937 任意登记的调和面积矩与空间方向
+
+[完整证明](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)给显式η界、两个conforming试场的能隙误差、含面积分母的双伴随及Cartesian梯度。[实际源](scripts/r937_normalized_harmonic_area_moments_and_two_spatial_adjoints.py)复用同一当前刚度；浮点矩未自动成为连续排除，新核未冒实际接受。

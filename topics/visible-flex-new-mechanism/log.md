@@ -757,3 +757,7 @@ B实际run46360562783的原summary423680B/SHAa8ae75fddce93ec95a1fdcc5eb39d6f0ef9
 ## 2026-11-30 07:11:34 UTC｜R935真实height的二维物质图与原g有限锥
 
 canonical R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md §6续：在中央0<y<29/50用原H的单调height S=H(y)+u，同时变角P和空间XYZ；h*>0、u_y/Pθ/交叉导数界给全域正Jac与逐条单调逆。原材料a(S),d(S)区间上下框的两列Gram有Loewner夹逼，沿原两有限锥给真同g充分约束，信域收紧可降低包络代价。真逆二jet含H''目标项；旧几何伙伴沿两坐标实际推送。没有新g或空间接受。§1–5数学内容不改，两个早先损坏的矩阵TeX换行原位修复，不再全局改inline括号。E实际计算待C/D自然父，现非已运行。
+
+## 2026-11-30 07:14:23 UTC｜R937任意登记的调和面积矩η界和双空间伴随
+
+完整新正文R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md：k=√((1+η)/(1−η))的能量正交倾斜≤η/√(1−η²)，平柱Dirichlet/Neumann Poincaré和面积密度夹逼给任意保端二维登记的非零复矩量化界。原形/原g与任意角常数均明确，不是假设同纬标签。两conforming U/a的实际上能量给eU=EU−(2π)²/Ea、ea=Ea−(2π)²/EU，进显式容差；未付有向积分时只诊断。根续证归一复矩平方的双椭圆伴随，含分母面积变分，角rhs兼容严格由相位不变；真实XYZ梯度与现成5fb1d9…源码同式。代码尚未称新科学执行；主41新run46371158541/job141688040907已实际求解。
