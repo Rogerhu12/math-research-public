@@ -1,0 +1,35 @@
+{
+  "kind": "signed_two_sector_original_input_gram_of_complete_physical_Ai_rows_v1",
+  "source_path": "topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_signed_physical_row_gram.py",
+  "source_sha256": "e6de75073732936ff8ddf9368f85e9bede554f959fceefdbaeccffc1a7fb7ca4",
+  "contract_sha256": "68aaa780961de23fe0370726e2f222f8f97f61de58c03f8dd93c82c885785fc3",
+  "original_R209_sci_sha256": "7305ebe534722451b17d2da7e2f9262cb0b2a02f9346fda0b0c98378bae4ded6",
+  "full_natural_low": [
+    97,
+    1023
+  ],
+  "full_laurent_center": [
+    -128,
+    128
+  ],
+  "physical_signed_rows": [
+    -1151,
+    1151
+  ],
+  "radial_slabs": 16,
+  "threshold_denominators": [
+    64,
+    32,
+    16
+  ],
+  "physical_cuts": [
+    24,
+    32,
+    40,
+    48,
+    64,
+    96
+  ],
+  "required_complete_input_closure": 322,
+  "scientific_ancestor_norm_calls": 0
+}
