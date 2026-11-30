@@ -617,3 +617,7 @@
 ### R935：新宽肩的真实11步、完整绕帽路径与整纬圈改形
 
 [实际返回及同目标续接](notes/2026-11-30-r935-eleven-actual-broad-shoulder-steps-and-fixed-target-continuation.md)记录46345534930的固定5c34bc48…材料、11空间步、三网误差和仍失败的完整宏观门。[两硬圈及所有帽部绕行](results/R935-two-hard-rims-and-all-cap-detours-on-the-broad-shoulder.md)将硬弦必要下界扩至完整闭材料路径；[有限整纬圈姿态及横向速度](results/R935-whole-latitude-motion-and-transverse-speed-on-the-broad-shoulder.md)给保持G的真实SE3六迹、Schur/剪切变分。恢复11实场的全壳后继随源参数启动，保持同g，不继承旧采样几何为连续证。
+
+### R938：原R924材料在题目相对reach下的全部精确C²实现均排除
+
+[两个曲率积分的弱Codazzi传输证明](results/R938-two-transported-curvature-integrals-exclude-an-exact-R924-bridge-at-the-required-reach.md)从真正硬平圈直径给τ>.0791；两Enneper扇初积分反号且模>.83，前1/64材料弧长最多改变<.81，但原完整D及短真领拼接在该处已K>0，整圈a须同号，矛盾。证明核对原R910硬世界、R917五次和R924真实开领，适用于任意精确C²空间实现，不限角谱或对称；没有有限1e−6误差排除。停止原g精确续搜，已有三矩正密度/真角逆实体转接保两端数据的新双桥材料。
