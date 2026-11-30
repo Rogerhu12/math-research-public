@@ -4,8 +4,8 @@
 
 ## 授权、规则和同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-30 00:21:20 UTC / 304d330878d4f2504f35e56bec90987527be147d**。
-私库最近实际终端 pull 为 **2026-11-30 00:21:21 UTC / 0d466b261754a653f52b830514066a80034c070a**；QUEUE仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-30 00:23:47 UTC / 428b46ba0e7b17768b1ccc60dfe2b5814960b787**。
+私库最近实际终端 pull 为 **2026-11-30 00:23:48 UTC / 2fe272ab9d1e2ff60fa2a014d3f2f87a7ceb534e**；QUEUE仍为本会话进行中。
 已读根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次真正部分克隆/pull检查全部轮次，变化只读差异立即执行，至少每小时；至2026-11-30 00:21:21均未变。每结论真推；非快进立即rebase再推至成功，禁止force。本地终端仍无可用执行环境，公开Actions publisher执行真实CLI，API暂存不计pull。私QUEUE仍本会话进行中。
 
 根12/15优先：完整证明直接results；不要求冻结候选、完整逐字审读、双peer、独立重跑、唯一FIRST、递归多代祖档或永不重算。必要科学量可新公开Actions重建并如实计新费，不冒旧数组旧费用。可重现输出仅保存源码/参数/run/SHA和简明结果，不在仓库/Release放整日志证书。632850cd普通删除44旧log共20214383B；详细记录notes/2026-11-29-stop-extra-audit-and-archive-prerequisites.md和同日deleted-reproducible-action-logs.json。H<10KB/open<30KB/Markdown<100KB/topic<200MB。根第16规定所有子代理显式astra/ultra。公式用美元定界。
