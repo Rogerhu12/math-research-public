@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-method.md)将原W(P)=0与同点Legendre SS条件写成x=t²上的G/L gcd，只公开Actions检查p≤2000、11 mod12并在首个Fp点共同标记停止。空窗不外推，命中不等于四固定A完幂；旧R929/R1154及Cartier窗不重跑。
+
 [R1472](results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md)同一[p]Q=P的H=E(Q,Φ(Q)^(1/p))/E真为阶p³指数p Heis；Φ(Q)全部有限位为单位，p外未分歧。τ_P0使所有p位全split，τ_P≠0使全Heis全分歧；L/E唯一跳1。中心H/L的下跳W(P)≠0为p³+1，W(P)0为p+1；H/F正上跳分别(1/e,1/(p−1))、(1/e,1/[p(p−1)])。小跳用真实温和角色s≡p+1 mod e及Kummer过滤排p倍，未以未化简Taylor深度冒认。两支均未排。
 
 [R1470](results/R1470-original-oriented-division-factors-and-mixed-Weil-commutators.md)在同一E=Dk的真[p]Q=P及p²挠点域M中定义全局有向Z_v。G=K_P⊕K_T，混合Weil交换子按v加性单射，故有向族模底域像恰维2；Z_v+Z_−v准确返回原u_v，不能据有向非零排原偶零。原a⁻²/a⁻²p限制仍单射。每个同Z位的真Frob为(by,y)，非盲y≠0时全部有向类在M上方同时split；y0保实际p²挠值及碰撞−[p]，不把整张图当局部分解群。

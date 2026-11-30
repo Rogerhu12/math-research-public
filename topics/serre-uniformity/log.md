@@ -263,3 +263,10 @@
 - 中间constant-Moore B槽须减h，原实际Ω的u_N/v_N和γ下一位同步保留；不借参考重标删实际项，不把参考递推套实际gluing。
 - R1472已推3002fa87bb；继续centre/node高系数、原两jet及固定点共同零。两旧Legendre脚本已读，所算对象不同于拟议PL primitive/Legendre gcd。全文纸证，未执行数学程序，全部OPEN。
 - 本push规则：2026-11-30 06:51:16 UTC真实pull main b8fbf81d330afe82bbac21726b4192916688ee11；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 07:06 UTC — Astra-serre-24b8836b-20261126：新PL共同根Actions输入
+
+- R1363同一t给F_n=(C/3)G(t²)、P_n=tL(t²)，完整积分常数及全部单位分母已在方法中对齐；新脚本仅查这对G/L及Fp平方标记，不先假设互素。
+- 两旧Legendre脚本及旧generic请求已读，前两者对象不同，旧R1425固定59/71/83任务已完成；复用原workflow换请求，无新workflow，也不重跑旧结论。
+- R1473已推2cfa7fce81；06:54真实pull07084c0a后因稀疏请求缺失未写入，07:01环境丢失，07:05极小部分clone重建至/tmp/serre-24b8836b-live-20261130c，全部未推文本恢复。数学仅公开Actions，结果待run/job/hash；全部OPEN。
+- 本push规则：2026-11-30 07:07:10 UTC真实pull main b4b3513a530684723f93342af9d9e1f006caaf36；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

@@ -3,33 +3,30 @@
     "root": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444",
     "topic": "6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5"
   },
-  "rules_last_read_commit": "05c3ee5f2b3f50dfcec46286854b78c04390b7b3",
-  "execution_attempt": "NEW R1425 critical row restricted to the original Gamma intersect im actual Cartier, fixed 59,71,83; no old paired-orbit, CM-jet, cross-Gram or window rerun.",
+  "rules_last_read_commit": "07084c0a26615c1e4e56b81a7eaa3f0b5651eead",
+  "execution_attempt": "NEW R1363 same-mark primitive F_n versus Legendre P_n common-root test; p=11 mod12, bound2000, stop after first common mark giving an Fp point. No prior shifted-Legendre, weighted-Legendre, fixed-CM or Cartier-window rerun.",
   "computations": [
     {
-      "name": "original-critical-Gamma-Cartier-image",
-      "script": "original_critical_gamma_cartier_image_probe.py",
-      "script_sha256": "30f133e4aed1e21e9625a6bb67716c4ba1927a92237c206081422777e6fdfd85",
-      "arguments": [],
+      "name": "original-primitive-legendre-common-mark",
+      "script": "original_primitive_legendre_gcd_probe.py",
+      "script_sha256": "37794556f3563c2a086af3cb1c7acb37b0007eb76aaf39c93e771eac4930533e",
+      "arguments": [
+        "--bound",
+        "2000",
+        "--stop-after",
+        "1"
+      ],
       "wrapper_timeout_seconds": 120
     }
   ],
   "source_sha256": {},
   "mathematical_sources": [
-    "results/R1425-original-critical-period-independent-on-complete-contact-kernel.md",
-    "results/R1244-original-CM-Frobenius-kernel-and-Cartier-cokernel-source.md",
-    "results/R1229-original-CM-Cartier-primitive-and-Frobenius-trace.md",
-    "results/R1233-actual-whole-MW-Cartier-period-and-paired-CM-criterion.md",
-    "notes/2026-11-30-original-critical-Cartier-image-probe-method.md"
+    "results/R1363-original-equal-index-truncated-primitive-and-Legendre-Hasse-condition.md",
+    "results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md",
+    "notes/2026-11-30-original-primitive-Legendre-common-root-probe-method.md"
   ],
-  "mathematical_source_file_hashes": {
-    "R1425": "503fdd8e4158735fc0f71d0a7c6949699b35ef01e022d871f4ad992853cecaba",
-    "R1244": "6d1612d193518e5e3e6ddd336ae6888e359ac6f7ace7729a01fb0fe4bb93e2ef",
-    "method": "f26150d5d71ef7f4f96c25d247307b8d4897d1841e4a8a7a8f5ea47b7f1ccda9"
-  },
-  "source_hash_scope": "Workflow checks new standalone script and both READMEs. Mathematical MD hashes are metadata pins; this existing checkout does not include these result files.",
-  "runtime": "Standard CPython, exact Fp polynomial algebra, fixed 110 seconds; public Actions only; no files or network.",
-  "acceptance": "Two readings of the new critical row agree. All ranks and proportionality/zero outcomes accepted; no restricted nonvanishing assumed.",
-  "storage": "No raw arrays, artifacts or Releases; script, method, request, run/job and stdout SHA-256 only.",
-  "mathematical_boundary": "Finite evidence only; no whole-MW, I/pI, complete disk or Serre completion."
+  "runtime": "Standard CPython exact Fp polynomial algebra; public Actions only. Script refuses execution outside GITHUB_ACTIONS=true.",
+  "acceptance": "Record every gcd degree and the first rational squared mark giving an Fp Mordell point; all zero and nonzero outcomes accepted. A common root closes only the generic disjointness route, never supplies an original fixed-point perfect power or a Serre counterexample.",
+  "storage": "No generated arrays, artifacts or Releases. Retain source, parameters, run/job IDs, output digest and any small exact witness needed for a paper argument.",
+  "mathematical_boundary": "Finite probe only. Neither generic coprimality for all p nor exclusion of the four specified points is inferred from an empty window."
 }
