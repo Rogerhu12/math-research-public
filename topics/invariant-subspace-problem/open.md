@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-kappa-C65-all-fields-first-3884-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-entire-Dcube-four-exclusion-3885-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；已闭面/未付头/冻尾保索引。新[C65全域FIRST](notes/2026-11-30-three-neighbor-nzero-kappa-zero-C65-all-forward-constant-fields-first-8542-input.md)：90eae73与3d0de34全文核读+AST359，登记前0数学；调用6/新目标1，固定120s/1GiB/135含已成正向C65输入。唯一全QQ分解，全部原重数/整域，每域先16实际原分子分母与14列；基证书完整原模数/实际分母回乘，厚化全合成有限DAG，字面Kold*Copen*Uacc*S^E；未付g保全f^m。旧C51资源尾不重放。D³4唯一八norm首次及unit211外部单位值根/2+2全conic继续。
+1. rankH4余211/1⁴；旧闭面/未付头/冻尾保索引。新[整个D³4普通排空](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-D-cube-four-exclusion-and-discriminant-unit.md)：唯一run46328849655/job141553767935，14.445361109秒/0/RSS44472；全K三共轭和σ²厚度，全部8norm/15原标签先成；第二源gcd1后全8回乘，64+9基与真实分母+DAG完整返字面1。全图D³−4、σ、倒数判别式为unit；一般2+2仍开，续完整conic两图与真实节点。C65全域FIRST已登记，旧C51冻尾不重放；unit211外部单位值根继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

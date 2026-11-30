@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **整面排空／D³4 全常数共轭与平方零厚度完整普通返1** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-D-cube-four-exclusion-and-discriminant-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-entire-D-cube-four-exclusion-and-discriminant-unit.md)：唯一run46328849655/job141553767935，14.445361108999975秒/0/RSS44472；源9ab5e6c9/input9efab279，全8norm/15原式、64+9基、真实分母+DAG完成。实际源次数18/20/18/20/24/48/72/44，第二源gcd1后全8处理；最终字面1，无支持幂。原全图付D³−4及σ/倒数判别式，不宣一般2+2或ISP完成。
+
 - **唯一首次登记／新正向 C65 全常数域、十六原来源及原重数** — [2026-11-30-three-neighbor-nzero-kappa-zero-C65-all-forward-constant-fields-first-8542-input.md](notes/2026-11-30-three-neighbor-nzero-kappa-zero-C65-all-forward-constant-fields-first-8542-input.md)：源90eae73f/63401B/SHA4fa8165a，输入3d0de343/25668B/SHA2b1a109f；全文核读+AST359，数学0。家族调用6、新目标1；120s/1GiB/135包含成功前缀；一次全QQ分解、每域全16真实来源/14列、实际原模数及分母、全重数DAG，字面Kold*Copen*Uacc*S^E。仅实际完整返回后计整域闭合，旧C51尾不重跑。
 
 - **唯一首次登记／D³4 全 K/σ² 八个真实原 norm** — [2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md)：源9ab5e6c9/25738B/SHA504ebfb1，输入9efab279/11000B/SHA090ead4a；root全文核读及AST217，登记前数学0。全部三共轭、双重厚度、8实际源、15原标签/64+9基回乘、唯一字面旧支持幂目标；120s/1GiB/135。实际结果待本唯一run，尚不宣布排空。

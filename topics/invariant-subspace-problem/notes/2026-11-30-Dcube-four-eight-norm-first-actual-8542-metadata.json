@@ -1,0 +1,1125 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "conclusionNumber": 3885,
+  "runId": 46328849655,
+  "jobId": 141553767935,
+  "runAttempt": 1,
+  "registrationCommit": "645ddabfc93a976f0cb087a067c5ec33821dbf5a",
+  "request": {
+    "session": "Astra-ISP-8542378f-20261127",
+    "kind": "first-entire-D-cube-four-whole-cubic-dual-eight-original-norm-target",
+    "invocation": "ISP-8542-20261130-Dcube-four-eight-norm-3883-first",
+    "source": "2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542.py",
+    "sourceBlob": "9ab5e6c94ae49942e44b5d5651ca5d5ae26dd87d",
+    "sourceBytes": 25738,
+    "sourceSha256": "504ebfb12b50737b87a04e203110aaa07a6b2b34124a551558a6fc253550e1ae",
+    "input": "2026-11-30-unit-four-unique-two-pair-D-cube-four-whole-constant-eight-norm-first-8542-input.md",
+    "inputBlob": "9efab279289d80263de47eb7d264ec4c3d3969b1",
+    "inputBytes": 11000,
+    "inputSha256": "090ead4a9632f51d324ce995d43ff7c6a958a50880850643957de87a644553dc",
+    "mathematicalAttemptForThisNewTarget": 1,
+    "newSourceExecutionsBeforeRegistration": 0,
+    "actionsAttempt": 1,
+    "staticAstTopLevelNodesByRoot": 217,
+    "constantField": "whole QQ[theta]/(theta^3-2), all three embeddings",
+    "freeEightBasis": "sigma^epsilon*h^i*k^j; epsilon,i,j in {0,1}",
+    "squareZeroThicknessRetained": true,
+    "knownOriginalHKHUnitsUsed": true,
+    "wholeFifteenOriginalSources": true,
+    "allEightSourcesBeforeGcd": true,
+    "fixedSourceOrder": [
+      "FA0",
+      "FA1",
+      "FB0",
+      "FB1",
+      "M1",
+      "M2",
+      "M3",
+      "Nzero"
+    ],
+    "normIdentity": "Fi*(Ai-sigma*Bi)+Bi^2*sigma^2=Ai^2",
+    "ordinaryTriangularBasisProducts": 64,
+    "ordinaryConstantBasisProducts": 9,
+    "allActualNormDenominatorsReturned": true,
+    "unknownTPolynomialOrNormInverted": false,
+    "originalNodeIdealEquivalenceOfNormsClaimed": false,
+    "oldFacesReexecuted": false,
+    "finalTarget": "literal 1 or exactly literal W_old^degree(g); otherwise retain the entire unpaid gcd",
+    "fullOrdinaryTransportAndPositivePowerDAG": true,
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "preRegistration": "Root full source/input read; static AST and text hashes only; no mathematical import, gcd, pilot or partial source execution.",
+    "publication": "Native local actual partial main pull/rebase and README comparison before commit/push; unique push-pinned first workflow.",
+    "workflow": ".github/workflows/invariant-subspace-8542-dcube-four-eight-norm-first.yml",
+    "metadataReturn": "Each compact metadata record returned separately; no total-array cutoff, no coefficient payload.",
+    "storage": "Source/input/run/timestamps/SHA and bounded metadata only.",
+    "scope": "Entire D^3=4 face of unique two-pair half graph; no whole general two-pair or ISP conclusion before returned evidence."
+  },
+  "actualRulePull": {
+    "kind": "actual-actions-git-pull-rebase-rules-read",
+    "after": "645ddabfc93a976f0cb087a067c5ec33821dbf5a",
+    "utc": "2026-11-30T00:26:05.574954+00:00",
+    "rules": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+    },
+    "rulesUnchanged": true
+  },
+  "execution": {
+    "invocation": "ISP-8542-20261130-Dcube-four-eight-norm-3883-first",
+    "kind": "unique-native-first-invocation",
+    "publishedCommit": "645ddabfc93a976f0cb087a067c5ec33821dbf5a",
+    "sourceSha256": "504ebfb12b50737b87a04e203110aaa07a6b2b34124a551558a6fc253550e1ae",
+    "sourceBytes": 25738,
+    "inputSha256": "090ead4a9632f51d324ce995d43ff7c6a958a50880850643957de87a644553dc",
+    "inputBytes": 11000,
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "innerWallLimitSeconds": 120,
+    "addressSpaceLimitBytes": 1073741824,
+    "outerWallLimitSeconds": 135,
+    "attempt": 1,
+    "rawOutputsTemporaryOnly": true,
+    "startUTC": "2026-11-30T00:26:06.107966+00:00",
+    "endUTC": "2026-11-30T00:26:20.553483+00:00",
+    "elapsedSeconds": 14.445361108999975,
+    "returncode": 0,
+    "externalTimeout": false,
+    "peakRSSKiB": 44472,
+    "stdoutBytes": 17737,
+    "stdoutSha256": "8f653d1671ff22576a0dc2b3df6c981e2289ae31d7f6c46d2209ac50a3a10504",
+    "stderrBytes": 0,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "noRestart": true,
+    "unreturnedWorkFrozen": true
+  },
+  "temporaryFiles": [
+    {
+      "temporaryFile": "execution.json",
+      "bytes": 1081,
+      "sha256": "a2d44255f7b4f696697e0cdd00b2231f3a6affb6b3e4ed8d1df90d2fdeb847de"
+    },
+    {
+      "temporaryFile": "first.stdout",
+      "bytes": 17737,
+      "sha256": "8f653d1671ff22576a0dc2b3df6c981e2289ae31d7f6c46d2209ac50a3a10504"
+    },
+    {
+      "temporaryFile": "first.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "mathematicalRecordCount": 12,
+  "stages": [
+    {
+      "actualCompletePAndNRows": 4,
+      "actualFreeEightDimension": 8,
+      "actualFullMeans": 4,
+      "constantFieldDegree": 3,
+      "definitionOldInverses": 9,
+      "noConstantEmbeddingOrSigmaReductionChosen": true,
+      "ordinaryBasisProducts": 64,
+      "originalIdentityCount": 31,
+      "samePointZRecoveredByOldHKUnits": true,
+      "seconds": 8.275611190000006,
+      "sigmaNilpotentExponent": 2,
+      "stage": "complete-whole-cubic-square-zero-original-Gram-and-node-definitions",
+      "statistics": {
+        "actualOldDenominatorReturns": 0,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 54,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 0,
+        "fractionNormalizations": 23534,
+        "freeEightProducts": 617,
+        "linearDenominatorDivisions": 116065,
+        "normNumeratorReturns": 0,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1069,
+        "originalIdentityReturns": 31,
+        "polynomialDivisions": 0,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 0
+      }
+    },
+    {
+      "actualNormDenominators": [
+        {
+          "bytes": 543,
+          "degree": 36,
+          "sha256": "846a25be8921a6fc04169d1f90b6a5f6dbb21be087cc1e0ac286241ecaa8c788",
+          "terms": 13
+        },
+        {
+          "bytes": 543,
+          "degree": 36,
+          "sha256": "846a25be8921a6fc04169d1f90b6a5f6dbb21be087cc1e0ac286241ecaa8c788",
+          "terms": 13
+        },
+        {
+          "bytes": 543,
+          "degree": 36,
+          "sha256": "846a25be8921a6fc04169d1f90b6a5f6dbb21be087cc1e0ac286241ecaa8c788",
+          "terms": 13
+        },
+        {
+          "bytes": 543,
+          "degree": 36,
+          "sha256": "846a25be8921a6fc04169d1f90b6a5f6dbb21be087cc1e0ac286241ecaa8c788",
+          "terms": 13
+        },
+        {
+          "bytes": 735,
+          "degree": 48,
+          "sha256": "06f958bd6e598a6c9170fc99b5183b39b1c1b56756a29ecb1b1ba2545e0f5191",
+          "terms": 17
+        },
+        {
+          "bytes": 1557,
+          "degree": 96,
+          "sha256": "d0253a0901145a83507d6ae9b2f371e3529a098e07008ad6646db3db33cfa1ef",
+          "terms": 33
+        },
+        {
+          "bytes": 2496,
+          "degree": 144,
+          "sha256": "6eee961353875fba399a5f566074bf0c025c18f0e673837cd2d139cb93fb1f36",
+          "terms": 49
+        },
+        {
+          "bytes": 1529,
+          "degree": 94,
+          "sha256": "ec90eab6481c4089471bc5f704f5000d8d9c3d04b262789d1600045ce17ad6af",
+          "terms": 33
+        }
+      ],
+      "actualOldUnitConstantTerms": [
+        {
+          "label": "actual-four-N-product",
+          "numerator": {
+            "bytes": 421,
+            "degree": 12,
+            "sha256": "435d12bff23dac0ab3d3d7e6fb43f53a9f363be47d7619aa66a17b21c1f1f1cf",
+            "terms": 7
+          },
+          "oldAtomExponents": [
+            8,
+            8,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "actual-four-P-product",
+          "numerator": {
+            "bytes": 426,
+            "degree": 12,
+            "sha256": "c737406f40a944f4e497fe07c280f96d6371236ab2b0b1dc0e5329b29f1cdc17",
+            "terms": 7
+          },
+          "oldAtomExponents": [
+            8,
+            8,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "actual-weighted-N-unit",
+          "numerator": {
+            "bytes": 57,
+            "degree": 2,
+            "sha256": "fa1b3a8e9c85e5b087d85016dc5ebb68e0d1a793a403dc713e98637609086dda",
+            "terms": 2
+          },
+          "oldAtomExponents": [
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "allActualParameterDenominatorsUseOnlyProvedLinearAtoms": true,
+      "allEightSourcesFormedBeforeSourceEuclid": true,
+      "allThreeConstantConjugatesRetained": true,
+      "completeConstantCubicOrdinaryBasisReturns": 9,
+      "completeOriginalLabels": "four C_i, four H_i, Ew, Pw, Nw, four means; M=tau(u) is definition",
+      "completeTriangleOrdinaryBasisReturns": 64,
+      "dualCoefficients": [
+        {
+          "A": {
+            "numerator": {
+              "bytes": 389,
+              "degree": 9,
+              "sha256": "a9a5b18fd4b4759a4f4c01fadac2578c0c28fa1fe179fcf21786a12bbb1a88b8",
+              "terms": 10
+            },
+            "oldAtomExponents": [
+              6,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 406,
+              "degree": 9,
+              "sha256": "2674e746f010bc4a04037033ef59c3728a88ef03da5b7c1f5fd3a0726de9cffa",
+              "terms": 10
+            },
+            "oldAtomExponents": [
+              7,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "A": {
+            "numerator": {
+              "bytes": 411,
+              "degree": 10,
+              "sha256": "438e66fd58479228718c1fe0da9566904a4364659dfb8b343ce6a0d624816286",
+              "terms": 11
+            },
+            "oldAtomExponents": [
+              6,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 428,
+              "degree": 10,
+              "sha256": "2aa8e5f956f80c9198fa178839bdacf82acbe58dfdfbb35d865e3f5656de68d0",
+              "terms": 11
+            },
+            "oldAtomExponents": [
+              7,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "A": {
+            "numerator": {
+              "bytes": 392,
+              "degree": 9,
+              "sha256": "0c1d7475860864a28e7972b978ca94f78d01ce52f14a99cff6ab4a987ea09d79",
+              "terms": 10
+            },
+            "oldAtomExponents": [
+              6,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 407,
+              "degree": 9,
+              "sha256": "c2753489f8fe1386b612d79534db3303201327d079db0f76d2c08333778982f3",
+              "terms": 10
+            },
+            "oldAtomExponents": [
+              7,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "A": {
+            "numerator": {
+              "bytes": 411,
+              "degree": 10,
+              "sha256": "e01ee03c06f63b425a8c02e13abf9db1c2bd079bfde60c51e7abc477e70e4702",
+              "terms": 11
+            },
+            "oldAtomExponents": [
+              6,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 428,
+              "degree": 10,
+              "sha256": "a3088682f515481dc50bb9bf6675704c9e2ac3c2d66da3b14de33bd4f0b21a2d",
+              "terms": 11
+            },
+            "oldAtomExponents": [
+              7,
+              6,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "A": {
+            "numerator": {
+              "bytes": 417,
+              "degree": 12,
+              "sha256": "6b76b6fe798ef1b0b101971b8db8e53074d9e73ab24b2b6eb8449781900156f1",
+              "terms": 7
+            },
+            "oldAtomExponents": [
+              8,
+              8,
+              8,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 433,
+              "degree": 12,
+              "sha256": "9f21dfc88074feb1adacacf434bb3ff4562ef6e35cc96103d19db23dd4bf5126",
+              "terms": 7
+            },
+            "oldAtomExponents": [
+              9,
+              8,
+              8,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "A": {
+            "numerator": {
+              "bytes": 1280,
+              "degree": 24,
+              "sha256": "dfbd0469ecc044455e9a94e33a9b6bb1a9700c4f3b2d97b6944f464c9124b230",
+              "terms": 13
+            },
+            "oldAtomExponents": [
+              16,
+              16,
+              16,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 1320,
+              "degree": 24,
+              "sha256": "d07b52482c63d66b4ee95b7d7d704dce8448d6f5f18cc6e9c30fa57f379f1c43",
+              "terms": 13
+            },
+            "oldAtomExponents": [
+              17,
+              16,
+              16,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "A": {
+            "numerator": {
+              "bytes": 2584,
+              "degree": 36,
+              "sha256": "886bd1c10ced31b8354e0d3d9a67db8b7efd0d070c41ff6f67b35cc73f20d54a",
+              "terms": 19
+            },
+            "oldAtomExponents": [
+              24,
+              24,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 2665,
+              "degree": 36,
+              "sha256": "41e8e9d351d386ebe85f58948384a11f9d430894f14dc2cb11789644e23b54e0",
+              "terms": 19
+            },
+            "oldAtomExponents": [
+              25,
+              24,
+              24,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "A": {
+            "numerator": {
+              "bytes": 1198,
+              "degree": 22,
+              "sha256": "814d93685aa47c5dae6385797f24cc92c065e628457b97336cf40c5d917706cf",
+              "terms": 12
+            },
+            "oldAtomExponents": [
+              15,
+              16,
+              16,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "B": {
+            "numerator": {
+              "bytes": 1235,
+              "degree": 22,
+              "sha256": "4a0768d189e9d27cad55c597725ab9085322eee46f2d5eb239c29564084242c3",
+              "terms": 12
+            },
+            "oldAtomExponents": [
+              16,
+              16,
+              16,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "literalOldUnit": {
+        "bytes": 2297,
+        "degree": 35,
+        "sha256": "3a3157540be5135eaed955e1345c5d57c6a92bfb8e21effbb9f4cc5c4d213bf7",
+        "terms": 18
+      },
+      "noUnknownNormOrFieldEmbeddingSelected": true,
+      "oldUnitConstantTermPaymentByFiniteNilpotentInverse": true,
+      "ordinaryDAGNodes": 1495,
+      "originalIdentityCount": 51,
+      "positiveScalarSourcesAreNecessaryOnly": true,
+      "provedLinearOldAtoms": [
+        {
+          "bytes": 29,
+          "degree": 1,
+          "label": "t",
+          "sha256": "e0508c1bdae746a23fb431e1402ea731b1b7aee5a6fc51e05383f3a27440c372",
+          "terms": 1
+        },
+        {
+          "bytes": 30,
+          "degree": 1,
+          "label": "t-minus-one",
+          "sha256": "8dd798fe308ca2d813a22911d19a5972ac84688ad8dd70f6d3961b1b05980a23",
+          "terms": 2
+        },
+        {
+          "bytes": 29,
+          "degree": 1,
+          "label": "t-plus-one",
+          "sha256": "e4fe8efbced265cecd44af9bb02212b5612cb9dd431d39fe6d8204ddcdc29fbe",
+          "terms": 2
+        },
+        {
+          "bytes": 30,
+          "degree": 1,
+          "label": "t-minus-theta",
+          "sha256": "bf89595a473ddbb7d94646bf9a4c6fa308de62ee1ca4642e5de884e1962aaaa0",
+          "terms": 2
+        },
+        {
+          "bytes": 29,
+          "degree": 1,
+          "label": "t-plus-theta",
+          "sha256": "74d61935994dd31d7ac4c9a0d11a989aa3519a529958d177c1a56a62b19b2ddf",
+          "terms": 2
+        },
+        {
+          "bytes": 41,
+          "degree": 1,
+          "label": "t-minus-two-over-cD",
+          "sha256": "398934d5d1b9b89b5a453030e2232a5e66df7d82f94cc44939f8ab6807d3a8cc",
+          "terms": 2
+        },
+        {
+          "bytes": 38,
+          "degree": 1,
+          "label": "t-plus-two-over-cD",
+          "sha256": "7b54c93e4e51a9c3e95cc261d5e1b266676a513a54377c04b9920f0522088c45",
+          "terms": 2
+        },
+        {
+          "bytes": 32,
+          "degree": 1,
+          "label": "t-minus-theta-over-two",
+          "sha256": "9ca3f212ef89390e7bcc1ad677614bd2c67e1b394c45ad2c23832b23be42da6f",
+          "terms": 2
+        },
+        {
+          "bytes": 31,
+          "degree": 1,
+          "label": "t-plus-theta-over-two",
+          "sha256": "3fa76ee69cfcd334cf79af6ef3c302ed50f1ff5d9e550fec7ac0a4ffb7585e98",
+          "terms": 2
+        }
+      ],
+      "seconds": 13.203897224000002,
+      "sigmaSetToZero": false,
+      "sigmaSquareZeroNormMultipliersExplicit": true,
+      "sourceOrder": [
+        "FA0",
+        "FA1",
+        "FB0",
+        "FB1",
+        "M1",
+        "M2",
+        "M3",
+        "Nzero"
+      ],
+      "sourceProfiles": [
+        {
+          "bytes": 1263,
+          "degree": 18,
+          "sha256": "d9bef55e2f5c87c2522de58f3a1b3613b56c589b2e4c253db1e188ecea9fa727",
+          "terms": 19
+        },
+        {
+          "bytes": 1330,
+          "degree": 20,
+          "sha256": "54068381c72c5071d9b38b4aaf6979b76d250d0a05bc71ae8764164fcb03498c",
+          "terms": 21
+        },
+        {
+          "bytes": 1262,
+          "degree": 18,
+          "sha256": "c5f895e9a922257416cfaf3ca9a8fa554184b230efa8524ad11badacc670f7fb",
+          "terms": 19
+        },
+        {
+          "bytes": 1330,
+          "degree": 20,
+          "sha256": "748572fb235319a830c7b04afd618cbdb10c08c88123011170168407ddf22ee0",
+          "terms": 21
+        },
+        {
+          "bytes": 1269,
+          "degree": 24,
+          "sha256": "8496e0235d566bf1d38b4145b620d13c2e0a925184bf15f82bfebc150c82cb87",
+          "terms": 13
+        },
+        {
+          "bytes": 4329,
+          "degree": 48,
+          "sha256": "68d84bc0a219e7f2f96ea9d11803a5e89438ba5f75f4f6964e5bb472c23a1c14",
+          "terms": 25
+        },
+        {
+          "bytes": 9221,
+          "degree": 72,
+          "sha256": "977c6f501ab551226be31ee8dd2926929f0845a081156416164d76ec17aa1226",
+          "terms": 37
+        },
+        {
+          "bytes": 4057,
+          "degree": 44,
+          "sha256": "019165116e36a458cc7830d53b395cc37e8f28e1dfff62a93fbad3bd0913323c",
+          "terms": 23
+        }
+      ],
+      "stage": "all-eight-new-dual-norm-sources-and-full-ordinary-transports",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 63,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 0,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 0
+      },
+      "zeroOriginalUnitImages": []
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 2165,
+        "degree": 18,
+        "sha256": "a77e3ff733361098707801c2fc8a4edfa2b0de1c792d16d153ad89e321af1e01",
+        "terms": 19
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 13.204766817000007,
+      "sourceIndex": 0,
+      "sourceLabel": "FA0",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 67,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 1,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 1
+      }
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 14.378348180000017,
+      "sourceIndex": 1,
+      "sourceLabel": "FA1",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 90,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 2
+      }
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 14.379650341000001,
+      "sourceIndex": 2,
+      "sourceLabel": "FB0",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 91,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 3
+      }
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 14.380883381000018,
+      "sourceIndex": 3,
+      "sourceLabel": "FB1",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 92,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 4
+      }
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 14.382084450000008,
+      "sourceIndex": 4,
+      "sourceLabel": "M1",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 93,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 5
+      }
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 14.38330743100002,
+      "sourceIndex": 5,
+      "sourceLabel": "M2",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 94,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 6
+      }
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 14.384495815999998,
+      "sourceIndex": 6,
+      "sourceLabel": "M3",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 95,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 7
+      }
+    },
+    {
+      "allConstantConjugatesRetained": true,
+      "completeOrdinaryEightNumeratorReturn": true,
+      "constantFieldDegree": 3,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "noRootOrSourceOrderChanged": true,
+      "seconds": 14.385687788000013,
+      "sourceIndex": 7,
+      "sourceLabel": "Nzero",
+      "stage": "fixed-entire-constant-field-eight-source-prefix",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 96,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 8
+      }
+    },
+    {
+      "actualDenominatorsComposedThroughExplicitNormMultipliers": true,
+      "actualEightNumeratorMultipliers": [
+        {
+          "bytes": 55690,
+          "degree": 19,
+          "sha256": "4a80e6a864463e85c1a1088cd80bf59250d4de5f3237560b5ebdbb57bec66c03",
+          "terms": 20
+        },
+        {
+          "bytes": 50112,
+          "degree": 17,
+          "sha256": "f8f4103ab7635786a2a70af9d0b225cf1b0bdad86f32e369e3a84a3ec468c146",
+          "terms": 18
+        },
+        {
+          "bytes": 2,
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "bytes": 2,
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "bytes": 2,
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "bytes": 2,
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "bytes": 2,
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        },
+        {
+          "bytes": 2,
+          "degree": -1,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "terms": 0
+        }
+      ],
+      "allEightNormNumeratorIdentitiesAlreadyReturned": true,
+      "allPrimaryThicknessRetained": true,
+      "fullOriginalFifteenSourceAndConstantCubicOrdinaryDAGComplete": true,
+      "gcd": {
+        "bytes": 15,
+        "degree": 0,
+        "sha256": "b18dc5bfc8a9128436d09525f6d09d9be9e9df1042309f01d9535a3b65948cfe",
+        "terms": 1
+      },
+      "largeExpandedFinalOriginalMultipliersComputed": false,
+      "noSigmaZeroShortcut": true,
+      "seconds": 14.390357382000019,
+      "stage": "complete-eight-norm-gcd-and-original-denominator-return",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 96,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 8
+      }
+    },
+    {
+      "allThreeConstantConjugatesAndWholeSigmaThicknessCovered": true,
+      "completeOrdinaryEightNormAndActualDenominatorReturn": true,
+      "completeOriginalFifteenSourcePlusConstantCubicDAG": true,
+      "literalOldUnitPower": 0,
+      "literalTarget": "1",
+      "noClaimAboutFullUniqueTwoPairOrFullISP": true,
+      "seconds": 14.39041407900001,
+      "stage": "complete-named-D-cube-four-scope-excluded",
+      "statistics": {
+        "actualOldDenominatorReturns": 22,
+        "basisOrdinaryReturns": 64,
+        "constantInverses": 96,
+        "constantOrdinaryBasisReturns": 9,
+        "dualScalarReturns": 11,
+        "fractionNormalizations": 28713,
+        "freeEightProducts": 869,
+        "linearDenominatorDivisions": 140039,
+        "normNumeratorReturns": 8,
+        "oldDefinitionInverses": 9,
+        "ordinaryDAGNodes": 1495,
+        "originalIdentityReturns": 51,
+        "polynomialDivisions": 21,
+        "positivePowerDivisions": 0,
+        "sourceBezoutReturns": 8
+      }
+    }
+  ],
+  "storage": "Only execution/source/input hashes and bounded stage profiles; no coefficients or reproducible polynomial payloads."
+}
