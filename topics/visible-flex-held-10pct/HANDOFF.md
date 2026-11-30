@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`866cf1008cfe66ccc7fe1aa7225edbe14bc7fa73`（2026-11-30 07:49 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`d60ac0daac21efc9ac55d0689db64486eca4d59e`（2026-11-30 07:52 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`dff12067fde201b488d4a481adc2847fa00620c6`（2026-11-30 07:49 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后旧本地字节丢失，双仓已重克隆/真pull；按原Actions ID恢复所需完整场到`/tmp/held10-605683e0-artifacts/`，未取回者不得冒路径仍可用。
@@ -38,6 +38,7 @@ q20 [16×4真实返回](notes/2026-11-30-605683e0-q20-finer-accepted.md)：run46
 - R130实际原平台直母线新锥领已全角认证到r=.21，metric<4.696e−8/K<4.024；准确C²旧侧修补metric<2.446e−7/K<8.930，support>.3489993。新r=.24物理尾已真到58/1152、2832行1.1413678e−10，原完整态SHA c8f8ef90…已由专属cone-spatial逐字恢复且每接受远存；高度已匹配但斜率/二导差.01292/.08948仍欠联解，见新物理尾note。不能把不同g的新入口算原加密。
 - R131新.24尾的真实完整背景已证正归一λ∈(36.26318,94.81220)、高度差<.02364017；同场经线L<.3655，若真实诱导梯度≤.925则尾support>.099。准确接R130且满足其余前提可给D<3.168936/held比例>.12602；背景K≤8不是非线性场K。
 - R132原负曲率切口有全t同一g精确等距嵌入环领族：连续转角、半转平移holonomy与统一双曲存在已付，曲率<2.75、环领两端全E(3) Hausdorff>.00245。共同宽度未量化，非完整闭图或10%结论。
+- [R82同图增柱](notes/2026-11-30-605683e0-geometry-r82-cap-witness.md)新证held/D>.04834705、reach/D>.03303545；全柱所有见证的比例严格<.069131，无任意柱长10%路径。原完整闭族仍欠同g精化。
 - R108/R115固定帽及相位群可证全E(3)非全等，必须同一闭图；R111/R118插柱与整像距离须先有同场reach。R97–R101/R110/R114固定g精化/全时接口须实际导数/逆界，有限差不是Cauchy证明。
 - R119/R120/R123/R124是不同物理输入；R125必要值约束最终几何，不能拒合法中间小G。
 
