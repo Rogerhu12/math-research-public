@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 35fe0fc8cd8051b30926a410d63276329a59929c（2026-11-30T19:08:25.905543+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4109.json)。
+- **最近实际 pull / 已读规则提交：** 36d78a6aca0cf83c0b90549fea00d93cf17cd1aa（2026-11-30T19:18:02.665337+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4110.json)。
 - 私库QUEUE本会话进行中；2026-11-30 14:07:32 UTC真实部分clone/pull，根规则未变、状态精确相符；私库来源不入公库。
-- **执行环境：** 18:48 UTC通知可用但实际exec进程创建失败；私库最后真pull18:22/read b79c030ad8974a996519c2e3f943a0eed4534ee2，QUEUE/规矩已核。公开原生pull/回写有效；旧数学尾冻。
+- **执行环境：** 19:12实际exec创建进程失败；私库最后真pull18:22/read b79c030ad8974a996519c2e3f943a0eed4534ee2，QUEUE已核。公开原生逐次pull/规则核验及唯一FIRST通道有效。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-kappa-three-mean-677-4109-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-unit311-both-curvature-full20-S6-first-4110-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4109真κ三mean换为6/7/7正乘值，整K0全基free4/八值继续，非新约束。4108整Φ0已闭Σ0并恢复全Gram，余N/K续。unit311全20双曲率FIRST静审将毕，未运行；旧尾冻。
+- 外均值5：4110新FIRST登记触发，unit311全20/双曲率各120列、同S6共120s，源d8228/输入246d2，结果待实返；旧尾冻。4108Σ付后全Gram、4109κ三mean6/7/7及整K0新原相容继续。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

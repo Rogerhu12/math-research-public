@@ -409,3 +409,9 @@
 - 4109纯接口canonical97f187332044e6b6c9c7dc5da6641184edf6eead，10495B/319行，SHA256 6275e4823d5775eb72e01f8dcb511a2af40c4600ff93c4480a6285b6b9a2174a。根全文手审Bq/Cq展开、det−2、κ双向费与前两权界，第三mean完整系数/−2h/That及h#差；数学0。
 - 对95312e0968ed13bf8be8c6863082aa1ca93f37af全文只读复核，h=4nβ−c已在整个u0按C52六QQ因子与全部重数普通付款。未重复旧成功运行、未将条件单位迁图，旧L/Mq本身不重报新结论；未建立或执行新的K0 FIRST。
 - 4108实际push4b0cb40071cba3db46dc028f30ee9a12e364c761；19:05:10.490630真pull/read dcefe4a6a13c25189e9761dc135849553c1bbd4c，两README未变。新311 d8228/246d2已根全静读及I30a差核，独立全源审在途；当前未FIRST登记或数学执行。
+
+2026-12-01 03:18 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4110唯一新FIRST登记：source d8228a4ce40dc2ea5cbfe69d450e5575d4b6de57，53245B/1318行，SHA256 7d296efd11596fc922146fdd5d1d157fc929ee199ebf6da156e964ff6b0dc12b；input246d2cb3f402577a41f01ecd6d01008234a02ffe，25079B/644行，SHA256 ea681f1d7d0f15d3b3f0167c88483ff153f0713d088165596cabce7f83d5ec4c。源码/输入完整静态，登记前数学/import/AST/pilot均0。
+- 根已全读源1318/input644，精确核唯一复用成功755084:110–175的BRat类；手核节点/全算子20来源/两曲率/模型NBNC→NUM/Hmodel/240列/同S6/固定全列消元/η全部实际分母与普通DAG。I30先同t−M(t)^−1h，I30a补(M(t*)−M(t))节点差；仅输出语义两处文案更正，无算法/支持/预算/目标变更。geometry独立全读1318源/最终输入补丁，并全文核d053/e85c的原尺度/两曲率，逐项核N极化、Hmodel两次DEN、240先成、S6有限长度与DAG/η清算，无数学阻断；0执行。
+- 唯一调用ISP-8542-20261130-unit311-uv0-eta-full6-both-curvatures-full20-S6-4110-first，内120s/1GiB/外135s，两块同预算；只有准确登记成功、再次实际pull并核两README未变后才执行。核目标Dη Hmodel S6与已刊普通旧单位取消分层记；仅三预付η因子可剥，整未知厚度保。任何未返阶段冻结，绝不提高资源/换算法/支持/幂或重启第二块。
+- 4109实际push70bb2704438ab055238a6f26c187b2c57762f450；19:08:25.905543真pull/read35fe0fc8cd8051b30926a410d63276329a59929c，两README未变。19:12本地exec未能创建进程，私库新pull未启动；最后真实私库18:22/readb79c030...与QUEUE核验保持，不把GET或通知称pull。
