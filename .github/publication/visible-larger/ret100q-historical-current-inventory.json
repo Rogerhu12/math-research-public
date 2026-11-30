@@ -1,0 +1,77 @@
+{
+  "schema": "completed-ret100q-current-input-administrative-inventory-v1",
+  "basis": "1560eff2f9234bc0be825d06e0212d33748bd690",
+  "existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_historical_closed_identity_checks.mjs",
+    "name": "restore_historical_closed_identity_checks.mjs",
+    "bytes": 1593,
+    "sha256": "6046cc9c62cdb08ac6fe47d4e9f8ad781faecb0ddd206406aacd27b5f013b155",
+    "git_blob_sha": "334c6cff5c482df3653033ab7f74cc0a568dc4e2"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-current-frozen-and-prepared-inputs.json",
+        "name": "ret100q-current-frozen-and-prepared-inputs.json",
+        "bytes": 52700,
+        "sha256": "5f06f66a851d0620159fdba69da6b785accf34d94e79fe7fe0e7f72e01d29cb6",
+        "git_blob_sha": "fe2b448e92735308a9c5734604e4dd586dae2da7"
+      },
+      "new_note": {
+        "role": "whole closed RET100Q administrative protection inventory",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-current-frozen-and-prepared-inputs.json",
+        "name": "ret100q-current-frozen-and-prepared-inputs.json",
+        "bytes": 12241,
+        "sha256": "c3448e8904e4d98e53e7ff8fbe64dab2e85ac29b554fa5980f6162c984337160",
+        "git_blob_sha": "b0fdb118b8e7ae5b7291cb01d66f59ebba76475e"
+      },
+      "canonical_source": {
+        "commit": "b395bd32f13c2748d84ba6e8a245ec5749e62de2",
+        "directories": [
+          [
+            "computations",
+            "38dde4dea490c9939f8f5ad7fd7abd171fc57c41",
+            "topics/visible-flex-larger-amplitude/computations"
+          ],
+          [
+            "scripts/resume_20261126",
+            "437d418cf6f765b0c4e234da22bfe30602fdd6cf",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261126"
+          ],
+          [
+            "scripts/resume_20261128",
+            "ea80b77ca41de1e11ac749927f0736f6c9d843aa",
+            "topics/visible-flex-larger-amplitude/scripts/resume_20261128"
+          ],
+          [
+            ".github/workflows",
+            "c4f5508aec04bbeaa20c90831de2cd2ef978a745",
+            ".github/workflows"
+          ],
+          [
+            "computations/ret100c-archived-metadata",
+            "b52e4a84634fbaa6af5f8ff4fae9e7d40d044610",
+            "topics/visible-flex-larger-amplitude/computations/ret100c-archived-metadata"
+          ],
+          [
+            "notes",
+            "3346f4223d3aa974b0a8c8c7a1784dd0c437c4e0",
+            "topics/visible-flex-larger-amplitude/notes"
+          ],
+          [
+            "results",
+            "15f686beb8e3d1de861c3d0e2be27a9bf18fbe6c",
+            "topics/visible-flex-larger-amplitude/results"
+          ]
+        ]
+      },
+      "full_lexical_inverse_report_bytes": 52700,
+      "original_note_inverse_sha256": "5f06f66a851d0620159fdba69da6b785accf34d94e79fe7fe0e7f72e01d29cb6",
+      "verified_original_rows": 406,
+      "indexed": 406,
+      "bytes_saved": 40459
+    }
+  ],
+  "net_topic_if_all": 40459,
+  "scope": "Only the completed RET100Q historical administrative scope table. Its retained manifest names this in protected_scope_documents, not retained_or_reconstructed_whole_parents, complete_edit_documents or prior_whole_reconstructors. The exact original four-identity registry and all 38 detached records, the independent original files, actual scientific inputs, recoverers, parents, prepared states and all outcomes remain available. No scientific payload was read for this conversion."
+}
