@@ -111,9 +111,9 @@ root于2026-11-30T15:32:08.244140+00:00在公共Actions临时partial sparse clon
 
 
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 181f8206a77aa6c37e1e4d8a42e840393e0d81e9
-<!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 525b09c3cd5c09823fdf4c137df5cb2da9b6b24e
 
 - **R1191新g。** 真移动曲波包、闭H内含曲握，整闭球注册转.464rad；同场reach≥.133/D0<1.298/held>.30/握>.2799/全E3>0，全部几何比值付。全径向重标仅G精确，固定g全误差<.057且任固定g真下界>.004；须改完整实体，不能精积分坏标号。
 
 - **R1194同有限g。** 旧1190/92两原帽marks真内距<10.04对原>10.15，排指定像+marks Gram≤.02。新单肩逆高根把两整个±X二维极间矩形三行与全壳竞争距离exact，真两帽/握/held1.92/E3；两条带II<1.053，其余Y/角区、整.1D管/面积仍另付。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull b41c8812c53ac02acafcb31c68d504208148ef0c
+<!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 61f04594e7bc18e8aea9affb985680c5ae924549
