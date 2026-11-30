@@ -281,3 +281,6 @@
 
 
 **R1082：固定惰7型给真compact图已证明**：相容p≡5 mod7且49∤mp+1保7∥d；可先固定正号c并加c≡11 mod7。g=diag(7,1)真移K₁49到D线，有限六维cuspidal型无U不变，整杀全部cusp invariants/coinvariants；Hc¹→H¹及product Hc²→H²整同构，原Frobenius/tame图有唯一compact代表。全张量保两腿互逆标量，未给全图非零。 [完整证明](results/R1082-fixed-inert-seven-type-and-compact-frobenius-graph.md)。
+
+
+**R1082：全有限模共同Galois子群及迹筛已证明**：FL projective惯性阶区分E[p]与所有theta大像；Goursat及真正p-kernel上的Schur–Zassenhaus给共同p′补H，保所有小像、标记与q非半单格。实际δ的SL₂矩阵单位和H平均保首腿MW线并使原m_n按χ_-变换；裸Fr迹零，43-twisted迹仅余F_+=Q√43pd实二面体的λ−λ^τ。MW非零不代Gysin非零，物理双腿匹配另付。 [完整证明](results/R1082-full-finite-galois-subgroup-and-trace-filter.md)。
