@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **真实FIRST／整ε+ξ0与准确交换ε−y0普通排除** — [R150-appendix-essential-four-unit-four-unique-two-pair-plus-xi-zero-and-swapped-minus-y-zero-entire-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-unique-two-pair-plus-xi-zero-and-swapped-minus-y-zero-entire-ordinary-exclusion.md)：run46350226351/job141621808974唯一3.925553174s/0/RSS75632；C26完整QQ单一不可约26、原重数1，整Kφ[s]七序gcd次数5→1→0，后四源零tags保。3.839534真U=ΣAjFj+Bφ已回七actual den，U双次14/10、95项；旧Rold C26普通证与cφ组合给Rold U原17标签ordinary1，4952原DAG/4412权DAG。其余两chart零差/一般两对保，不恢复冻尾。
+
 - **纯证明／exact e2 原R=∞与0两端的四个低次位置输入** — [R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md)：R∞准确Z−1，d=t−s以du0=−1/5付；原R0准确Z5，同运K和系数反序，D=s+5t以Du1=1/32付。各端全部g/两中心由两参普通恢复，同整η²−3η+3与实际Fcan给四必要式，总次≤5/4/5/5，清分母回原PN/jet。原活动A²BC、所有支撑/四产品秩四/pencil无基点/物理mean保；不称有限/空，不在外部R添mean。c5377b9f/17818B/SHAec35dc70，0程序。
 
 - **FIRST登记／ξ0 C26全部QQ常数域与原重数普通回返** — [2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542-input.md)及[完整源码](notes/2026-11-30-unit-four-unique-two-pair-xi-zero-C26-entire-QQ-fields-first-8542.py)：既有七源必要C26在同预算内定义并匹配SHA，完整QQ因式/原重数乘回；每整域先形成七原分子和实际den，固定七序gcd，非恒gcd仅以实际旧atom正幂付款，全未付s因子保。每成功域真七原式加φ回乘，再按原重数有限差幂/乘积DAG回17原标签。29419ad9/68212B/SHAafbf8bdb，输入8756cd1a/23149B/SHA49458e68；0数学预跑，120s/1GiB/135含全部定义。仅ε+ξ0/交换ε−y0，未预报空性。
