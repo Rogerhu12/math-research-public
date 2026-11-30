@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯整图排空／(1,4)三个半权ruling与Q(E)0的单位点限制** — [R150-appendix-unit211-one-four-three-half-weight-rulings-original-mean-exclusion.md](results/R150-appendix-unit211-one-four-three-half-weight-rulings-original-mean-exclusion.md)：最终blob1ffbc7eaf52c3b4fc355ebe7af8d3b693c2c44a1，10092B/SHA4f860635；仅统一会话名，0数学。真germ与完整四次除子给A1普通unit，完整未取E0/Δ商的16c³q³A1原返回闭第一半权，交换闭第二，原迹闭第三。有限型下降排整个Q(E)0且E∉C4；外部单位值根平方厚度仍保，不宣Q(E)unit。
+
 - **纯几何覆盖／光滑(1,4)的真实单位顶点quadric面** — [R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md](results/R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md)：原稿blob3081ef4497bce923bb46f377d91c0f630926a6d1，发表仅统一会话名，0数学。长度四限制秩与原全PN给三次锥奇方向，整三半权ruling及原N度约束全列；π0不从U²0删厚度。E落曲线只保外部残余根平方关系，原mean仍限活动节点/confluent，未宣Q(E)unit。
 
 - **纯有限位置／一般Z的完整simple-U根分歧与奇异C5关联** — [R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md](results/R150-appendix-unit211-general-Z-simple-zero-ramification-singular-five-coordinate-proper-finite-position-cover.md)：最终blobe6255c61fa8449a51cebf2a93423fe514db046a3，0数学。QQ积分双三次底、完整齐次F铅笔及两个proper关联保碰撞/∞，用已成Z−6整QQ2空纤维得零维概形像D。真实Wronskian六次与残二次保全部Artin厚度，位置长度≤12 length_QQ(D)；d/RZ未计算、不反未知因子，非临界有限性。

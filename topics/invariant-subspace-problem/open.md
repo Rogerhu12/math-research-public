@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-one-four-vertex-cover-3877-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-29-open-before-one-four-three-rulings-3878-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；已闭/单位/一般Z有限位置保索引，κC65必要/C41冻。新[(1,4)单位顶点Q(E)0覆盖](results/R150-appendix-unit211-one-four-unit-vertex-quadric-face-and-original-half-weight-ruling-cover.md)：真实五列对长度四限制秩≥3，原全PN及阶5矛盾迫四截ruling为中心化P奇方向，仅b1/2、c1/2、b+c1/2三真线，另得dB2f/dC2f或t0与bdB+cdC=f。E在曲线的原像仅外部残余U根，保h(Z,R)²，不冒用全参数mean；下一三线全原排除、D³4及新C65。
+1. rankH4余211/1⁴；κC65必要/C41冻，2+2已付见索引。新[(1,4)三半权ruling全闭](results/R150-appendix-unit211-one-four-three-half-weight-rulings-original-mean-exclusion.md)：真实w1含value项，A1·γA·ell2(A)·TG=βA²ε付A1；b1/2图原E0/E1/EB/EC及N极化给完整16c³q³A1返回，交换闭c1/2；总半权由原迹A1=2(f−S)+2bct闭。故整个Q(E)0且E外图零，所有厚度覆盖。E在曲线外部U根平方关联及Q(E)≠0仍开；继D³4/新C65。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
