@@ -1,4 +1,4 @@
-name: Held10 complete Cartesian disk, higher modes and physical nonlinear boundary derivatives
+name: Held10 full nonlinear regular cap on the new same-metric compact shoulder
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-regular-cap-development
+  group: held10-605683e0-q20-regular-cap-shoulder
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 2d8d5e118c44b301a9f9f745aef3ea4964d081e3
+  RULES_READ: 43fad54f967fc1f8d51428d9c98312dea17df638
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -43,50 +43,49 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15368114681'
-          run-id: 46400304101
+          artifact-ids: '15371982139'
+          run-id: 46404389682
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/restore-cut
-      - name: Locate the actual source Cartesian ring
-        run: |
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP'])
-          p,=(t/'restore-cut').rglob('cut-cartesian.npz')
-          (t/'cut-packet').symlink_to(p.parent,target_is_directory=True)
-          PY
+          path: ${{ runner.temp }}/compact-cap-cut
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15370602796'
-          run-id: 46403540982
+          artifact-ids: '15371332640'
+          run-id: 46404042102
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/accepted-cap
-      - name: Refine the actual full amplitude physical field through order 128
+          path: ${{ runner.temp }}/old-same-cap
+      - name: Bind both physical descriptions to the same actual central polar metric and source shoulder
         run: |
           python - <<'PY'
-          import hashlib,os,subprocess
+          import os, json, hashlib
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);base,=(t/'accepted-cap').rglob('state-1p0.npz')
-          assert hashlib.sha256(base.read_bytes()).hexdigest()=='9833745db712b65aa324988486d4135f205b43651748654040d833ade6ef4e0c'
-          subprocess.run(['python',d/'regular_cap_darboux.py','--config',d/'regular_cap_config.json','--port',t/'cut-packet','--out',t/'cap64','--modes','64','--radial','32','--parent',base],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);a,=(t/'compact-cap-cut').rglob('port.json')
+          data=json.loads(a.read_text());assert data['source_cfg_sha256']=='390eb46eedd4e74e3c414fd26affae5e8b611727555c0dd7dcbe9f9895a5360a'
+          assert data['source_state_sha256']=='032529c19fcfbece2e23bc180cda5aff3f4bd265ab8e5a123b5846212275143d' and abs(data['source_q']-.145)<1e-14
+          assert data['cut_r']==.295 and data['cut_w']==.06395095586840946 and abs(data['H'][0]+.002492862453607473)<1e-17
+          (t/'cut-packet').symlink_to(a.parent,target_is_directory=True)
+          b,=(t/'old-same-cap').rglob('state-1p0.npz')
+          assert hashlib.sha256(b.read_bytes()).hexdigest()=='dc21bafeb3c5546d28bf9c20c11fa4fd503d236ae2f63dd6e2c4340e8c428b07'
+          (t/'parent.npz').symlink_to(b)
           PY
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: held10-regular-cap64-field-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/cap64
-          retention-days: 7
-      - name: Develop the full disk Cartesian coordinates and differentiate its actual nonlinear rim map
+      - name: Pay all 24 physical height derivatives on the measured compact-shoulder rim
         run: |
-          python "$DIR/regular_cap_develop.py" --field "$RUNNER_TEMP/cap64/state-1p0.npz" --port "$RUNNER_TEMP/cut-packet" --out "$RUNNER_TEMP/cap-development"
+          python "$DIR/regular_cap_map.py" --modes 64 --radial 32 --source "$RUNNER_TEMP/cut-packet" --parent "$RUNNER_TEMP/parent.npz" --continuation --out "$RUNNER_TEMP/cap-compact"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-cap64-Cartesian-DN-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-regular-compact-DN-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cap-compact
+          retention-days: 7
+      - name: Record Cartesian development and source rim mismatch
+        run: |
+          python "$DIR/regular_cap_develop.py" --field "$RUNNER_TEMP/cap-compact/field.npz" --port "$RUNNER_TEMP/cut-packet" --out "$RUNNER_TEMP/cap-compact-geometry"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-regular-compact-Cartesian-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/cap-development
+            ${{ runner.temp }}/cap-compact-geometry
             ${{ runner.temp }}/new-tail-rules.txt
           retention-days: 7

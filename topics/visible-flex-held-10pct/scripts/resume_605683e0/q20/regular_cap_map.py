@@ -73,7 +73,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ['source','out']:p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--parent',type=Path);p.add_argument('--modes',type=int,default=48);p.add_argument('--radial',type=int,default=24)
-    p.add_argument('--summary-input',action='store_true');o=p.parse_args();o.out.mkdir(parents=True,exist_ok=True)
+    p.add_argument('--continuation',action='store_true');p.add_argument('--summary-input',action='store_true');o=p.parse_args();o.out.mkdir(parents=True,exist_ok=True)
     if o.summary_input:
         f=o.source/'summary.json';meta=json.loads(f.read_text())
         field=o.source/'state.npz';assert field.exists() and (o.source/'physical.npz').exists()
@@ -85,7 +85,12 @@ def main():
         details=dict(source='separately sampled physical Cartesian cut ring',physical_high_mode_readback=True)
     cap=RegularCapDN(modes=o.modes,radial=o.radial)
     if o.parent:cap.initialize(o.parent)
-    result=cap(H);result.update(cut_source_sha256=sha,**details)
+    start=cap.H[1:25].copy()
+    for fraction in ([.25,.5,.75,1.] if o.continuation else [1.]):
+        actual=start+fraction*(H-start) if fraction!=1 else H
+        result=cap(actual,jacobian=(fraction==1));result.update(cut_source_sha256=sha,**details)
+        checkpoint=o.out/('at-'+str(fraction)+'.npz');np.savez_compressed(checkpoint,b=cap.b,H=cap.H,metric=METRIC,cut=sha,scale=fraction)
+        print(json.dumps(dict(fraction=fraction,projected_residual=result['projected_residual'],full_darboux=result['full_darboux_grid_max'],minimum_A=result['minimum_A'],field=digest(checkpoint))),flush=True)
     if rhs:
         result.update(max_slope_gap=float(np.max(abs(np.asarray(result['slope'][:24])-rhs[0]))),
             max_second_gap=float(np.max(abs(np.asarray(result['second'][:24])-rhs[1]))))
