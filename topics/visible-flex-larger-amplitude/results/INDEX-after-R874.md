@@ -307,3 +307,5 @@
 - [R1143](R1143-a-physical-correction-restores-both-conformal-equations-and-the-complete-held-circle-flux-on-the-doubled-curved-return.md) 小相两共形方程与整握圈通量的同场真实修复。
 
 - [R1142](R1142-a-physical-normal-correction-prescribes-the-two-dimensional-residual-and-a-generic-marking-admits-a-strict-whole-maximum-decrease.md) 二维真实物理余量处方与generic前态完整最大值下降。
+
+- [R1145](R1145-two-genuine-off-axis-radial-disks-give-a-full-amplitude-held-conformal-sphere-and-the-exact-cost-of-its-transported-peak.md) 两偏心径盘的全幅共形闭球、真实峰值和单调移丘子类的最优代价。
