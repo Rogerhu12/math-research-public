@@ -11,8 +11,8 @@
 [前9488B完整H逐字归档](HANDOFF-before-original-lattice-bockstein-20261130.md)，保全部前档、读点和未闭输入链；归档不代表解决。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open保[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 20:39:48 UTC，main 94e43f07704dd6892b84fbaee798a3adfe29307f。
-- 私库2026-11-30 20:39:55 UTC，main 7d7f99144d238c9071ff96b9cb6b83bcae7b42fb。
+- 公开2026-11-30 20:50:21 UTC，main 1eb0ccaee0fa5b84c39d7b0d1b2ea4f161d2a34b。
+- 私库2026-11-30 20:50:27 UTC，main 27f0a7b7b373942c0608cf84aabd8a87c15a6ad9。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -41,3 +41,5 @@
 [split weak-new全J转移](results/R1084-the-canonical-split-weak-new-transfer-on-full-jacobian-classes.md)保Torti真weak字符、Ribet Shimura核，i∨q=e∨(d1,*−d2,*)；两真CM取向(1−s^±1)w的点来源仅whole norm，未假满深classical lift。[intrinsic新商点边界](results/R1084-the-exact-visible-old-boundary-of-an-intrinsic-new-point.md)为WC(i∨δ_dy)=−u∂_q y，u=g|Aold/d真p整；full-J点lift时0，指定非零visible点尚须构造。
 
 原SS E389 Cartan：bad⇒全FixSum(B)=0而C²(Bf*)≠0，仍欠原trace非零或合法反向对应。O7/E17/E63/R295S/固定有限族/306图1156格全部原门保open归档链。继续真实高层parent、split新源和E137原h1；**主目标未完成，不等回复。**
+
+**整parent首次非零层已付。** [固定两块后新r](results/R1084-a-genuine-first-nonzero-level-of-every-complete-parent-after-the-fixed-conductor.md)保原全部old标，真恒等NsW=nW−Q−NtW modp^(m+1)给NsW modn为U点；不冒称C1下降。冻结整个C0 compact-usual与Q后，反射偶profile、全实际Kummer/Chebo造各分支NsW及y^(n−3)高差分都恰p^m可除，原完整FS给新r处sing恰m、finite零。r在两旧块之后，非原先选R0；仍欠使新类usual的真实条件，第二轴C1点下降与旧R0局部不曾付。

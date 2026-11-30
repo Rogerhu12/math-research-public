@@ -62,7 +62,7 @@ $$
 $$
 [原实际 norm 与全部有限测试](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)已把 $z_0=x^{-1}N_tz$ 的首次 $t$ 障碍对所有真正底层检验杀掉，且 $\delta(z_0)$ 是通常 Sha 类；这尚不使它成为全局 norm。原 $D_s$ 的有限 usual 商与全部 $R_0$ cochain 项均已保留。
 
-**当前门：** 同一已固定 $U$ 的 $N_sw$ 真第二纯轴，以及它在先选 $R_0$ 的全部局部下降。可继续真实 norm-kernel 的有限 usual 商、原双轴 cup 与更高系数；首矩消失或抽象 coaugmentation 模不代替此下降。
+**当前门：** 真恒等 $N_sW=nW-Q-N_tW\bmod p^{m+1}$ 已使 $N_sW\bmod n$ 成为原 $U$ 点，但其 $C_1$ 点下降以及先选 $R_0$ 的全部局部下降仍欠。固定两旧块后另选新 $r$，完整父类及其 $y^{n-3}$ 高差分可精确读到首次非零层 $p^m$；该 $r$ 非原先选 $R_0$，也没有使新类 usual 的条件。继续真实 norm-kernel 的有限 usual 商、原双轴 cup 与更高系数；首矩消失或抽象 coaugmentation 模不代替所缺下降。
 
 ## 四、仍保留的其它原问题与计算入口
 
@@ -121,3 +121,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：任意intrinsic新商有理点的原转移WC像精确为−(g|Aold/p^B)∂_q y，旧两退化Gram及prime-to-p Shimura核给真正p整hom。证明保全部点lift核项、符号和除法；full-J点lift时为零，指定非零visible边界与原secondary尚未由同余产生。 [完整证明](results/R1084-the-exact-visible-old-boundary-of-an-intrinsic-new-point.md)。
 
 已证明：完整Miller Weil转置保真实Abel–Jacobi校正；linear挠矩的p²提升障碍为两行完整[p]-norm/cup/corestr，并与原h1物理格相差真tracezero c_h cup Z。额外good处局部障碍是D_h,v作用于全ΣT v(B_T)，未删交点或冒称usual；q非零finite测试与p严格零均保。 [完整证明](results/R1082-the-complete-weil-transpose-and-original-weight-four-bockstein.md)。
+
+已证明：在原两块全部固定之后，以真实反射、饱和C0点/compact-usual格及Kummer–Chebotarev指定一个新惰性r，使每个完整父类分支及y^(n−3)高Artin差分都恰p^m可除；保原FS算子而非抽象读数。NsW=nW−Q−NtW同时付NsW modn的U点性，尚未付C1下降、旧R0局部或新r的usual条件。 [完整证明](results/R1084-a-genuine-first-nonzero-level-of-every-complete-parent-after-the-fixed-conductor.md)。
