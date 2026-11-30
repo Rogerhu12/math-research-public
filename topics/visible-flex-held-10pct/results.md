@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R142：准确圆弧与真实支撑差的材料控制](results/R142-monotone-physical-gap-outside-the-exact-circle-arc.md)：已证固定k=.55、半宽S=.70的准确圆弧和G=.16同时存在，全角曲率在(.447,2.55)；互补材料控制的导数>.126。附录用同场真实G给|O|>.906121、H弦>.689794、整像位移>.344747，握持预算容D≤3.4474，三维reach仍另付。
+
+- [R141：准确共同Cartesian二jet的完整闭球面](results/R141-closed-cartesian-regular-joint-spheres.md)：R140两个真实肩配实际全极盘，以有理Hermite校正准确闭合成C²嵌入球面，已证全点对reach≥5/16及D<2.988724/2.993488。q120帽metric<1.061e−7，q145帽真实超门；两个单态不是满足固定H的同一族。
+
 - [R140：两个实际新肩的连续完整Cartesian几何](results/R140-regular-shoulder-complete-cartesian-geometry.md)：已证共享C²表示及准确中心提升的全部468992/567296盒，实际主曲率<3.2、support>.5165885/.4646505、镜射环带D<2.988724/2.993488及嵌入；是开放完整肩，尚无固定H或闭面reach结论。
 
 - [R139：正则切环总转角与完整共同二jet](results/R139-rim-turning-mean-slope-and-complete-cartesian-jet.md)：已证明全角非零高度/径坡模、正Darboux切向因子与同绕数锁定平均坡，进而决定完整Cartesian二jet；实际截断的高模和端点Darboux误差仍保，未被置零。
