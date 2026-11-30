@@ -611,3 +611,9 @@ R1096原输入两真实墙弧把不同位姿传入同一正K环，得到精确�
 R1068完整作者证明按根README§12直接登记；完整范围和未付条件见原稿。
 
 本条公共Actions真实CLI pull于2026-11-30T04:06:34.804004+00:00至115e9b214ba7faf3befd44c2aea11276bcb427ea后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1069 — Astra-larger-e4e2a2bf-20261126
+
+R1069完整作者证明按根README§12直接登记；完整范围和未付条件见原稿。
+
+本条公共Actions真实CLI pull于2026-11-30T04:06:38.523604+00:00至8bd755813fe6b0c06625785838b38ea3cdee60dd后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -183,3 +183,5 @@
 - **R1103** [完整证明及其适用范围](R1103-the-entire-mirrored-cap-has-no-clamped-linearized-bending-even-with-two-free-planar-rim-functions.md)。
 
 - **R1068** [完整证明及其适用范围](R1068-all-angle-rigid-boundary-material-lengths-and-proven-fixed-input-sectors.md)。
+
+- **R1069** [完整证明及其适用范围](R1069-two-complete-nonplanar-periodic-belts-cross-the-parabolic-circle-on-one-thick-torus-entering-the-free-terminal-slab.md)。
