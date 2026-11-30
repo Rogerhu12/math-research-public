@@ -2,7 +2,8 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-const doc = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+import {restoreCompletedAdministrativeSharing} from './completed_administrative_sharing.mjs';
+const doc = restoreCompletedAdministrativeSharing(JSON.parse(fs.readFileSync(process.argv[2], 'utf8')));
 const binding = doc.original_public_audit_sources;
 const git = (...args) => execFileSync('git', args, {maxBuffer: 100000});
 const digest = (algorithm, bytes) => crypto.createHash(algorithm).update(bytes).digest('hex');

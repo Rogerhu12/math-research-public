@@ -1,0 +1,50 @@
+// Exact inverse for ended administrative publication-audit duplicate fields.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const digest=(algorithm,bytes)=>crypto.createHash(algorithm).update(bytes).digest('hex');
+const git=(...args)=>execFileSync('git',args,{maxBuffer:100000});
+const get=(root,parts)=>parts.reduce((v,key)=>v[key],root);
+export function restoreCompletedAdministrativeSharing(doc) {
+  const binding=doc.completed_administrative_sharing;
+  if (!binding) return doc;
+  if (binding.schema!=='ended-publication-audit-whole-value-sharing-v1') throw new Error('Unrecognized sharing scope');
+  const active=new Set(), originals=new Map();
+  function expand(value,root=false) {
+    if (!value || typeof value!=='object') return value;
+    if (Object.keys(value).length===1 && value.ended_admin_duplicate) {
+      const path=value.ended_admin_duplicate, tag=JSON.stringify(path);
+      if (active.has(tag)) throw new Error('Cyclic duplicate');
+      active.add(tag);
+      const result=expand(get(doc,path));
+      active.delete(tag);
+      return result;
+    }
+    if (Object.keys(value).length===1 && value.ended_admin_original) {
+      const record=expand(get(doc,value.ended_admin_original));
+      if (!originals.has(record.git_blob_sha)) {
+        const ref=record.restore_commit+':'+record.path;
+        if (!(record.bytes>0 && record.bytes<100000) ||
+            git('rev-parse',ref).toString().trim()!==record.git_blob_sha ||
+            Number(git('cat-file','-s',ref))!==record.bytes) throw new Error('Original metadata changed');
+        const raw=git('cat-file','blob',ref);
+        const oid=digest('sha1',Buffer.concat([Buffer.from('blob '+raw.length+'\0'),raw]));
+        if (raw.length!==record.bytes || digest('sha256',raw)!==record.sha256 || oid!==record.git_blob_sha) throw new Error('Original whole identity changed');
+        originals.set(record.git_blob_sha,JSON.parse(raw));
+      }
+      return originals.get(record.git_blob_sha);
+    }
+    if (Array.isArray(value)) return value.map(v=>expand(v));
+    return Object.fromEntries(Object.entries(value).filter(([key])=>!root || key!=='completed_administrative_sharing').map(([key,v])=>[key,expand(v)]));
+  }
+  const result=expand(doc,true), raw=Buffer.from(JSON.stringify(result)+'\n');
+  const [size,sha,blob]=binding.whole_original;
+  const oid=digest('sha1',Buffer.concat([Buffer.from('blob '+raw.length+'\0'),raw]));
+  if (raw.length!==size || digest('sha256',raw)!==sha || oid!==blob) throw new Error('Full original administrative audit differs');
+  return result;
+}
+if (process.argv[1] && fileURLToPath(import.meta.url)===process.argv[1]) {
+  const result=restoreCompletedAdministrativeSharing(JSON.parse(fs.readFileSync(process.argv[2],'utf8')));
+  process.stdout.write(JSON.stringify(result)+'\n');
+}
