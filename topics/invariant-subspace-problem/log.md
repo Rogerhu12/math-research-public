@@ -221,3 +221,9 @@
 - 唯一3988 FIRST run46379249578/job141714113684/1，08:09:34.589929–35.856601 UTC，1.266541154s/exit0/RSS47428；5数学records全返，stdout8632B/SHA a561468649beae8b7f2bbee703389f5aa991e5d09e5b1ef7b75cf800f373e612，stderr0/无重启，actual metadata9a17eb46已刊。
 - 全部110真矩阵/8普通ρ-E桥/7K8逆/13原DEN已返。整E8唯一degree8块，首一ω二次SHA cb86b66c908238975136430b6db18e2c8f8cbcd21ca3a7963c86b8128dcf6508；固定h²非零余式SHA a41aec55e0cb3848556a4ad96bcc60f9674a881dce644dffd8f4188fbe9d5b5a，closed0/ordinaryBlockReturns0。
 - 两次完整CRT和9节点全DAG保留全部块/厚度。秩16仅必要(s,ω)位置代数，不推出全critical有限，不消η、不挑二次根，不追加h幂或旧98列目标；以3990/3992及新完整27真系数继续。
+
+2026-11-30 16:40 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3995 d5a668c194abbbe8c0967bc8000f210585c012f3/15296B/513拆行/SHA256 a11250c157c2edba2271803739f9fb3268322ddf2c7739cab29dc46654618bff；root全文手核全部恢复/单位/五迹及原P-N返回，正文未改；0数学执行。
+- 同HA0原runit；完整原mean/J_A显示身份付l,j,j−1,k,Γ，得到θ=Cν、Σ/Π/δ²及a/γ公式，保整个p/q首一二次与所有原支持。a,1−a,f,ζ,Δ不倒；反向M1/Q/L给全部原mean，六真实Gram及原germ仍须保。
+- 全加权trace=T0+τ[(f−5d/2)E]且T=τFP−2τFN−2ρP(U)−ρmEZ。完整实际D的五迹含6r及全部交叉项，DT=j²k⁴C²ν²原unit清成总度≤17二元多项式；形式j1值−2ν(2ν−1)^5(2ν+1)^3证明非零，不用于物理除头或重开r0。
+- 真实A最高/二阶源普通恢复ρ*=−PA/UA³、m*=MUA；全部16 P*和11 N*系数逐错误项返回，并保Lm/EZ、固定K、真实六Gram/位置/ruling/尺度。仅完整原模型及必要trace曲线，未称单HA或普通ISP已完；继续a1/a0与其它原面。

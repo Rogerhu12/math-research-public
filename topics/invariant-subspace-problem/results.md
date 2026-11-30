@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原恢复／单HA全部mean的j/ν两参模型、非零加权迹曲线与完整27系数回填** — [R150-appendix-unit211-single-A-residual-entire-means-two-parameter-recovery-and-nonzero-original-trace-curve.md](results/R150-appendix-unit211-single-A-residual-entire-means-two-parameter-recovery-and-nonzero-original-trace-curve.md)：同固定K/e2精确二重ruling，3987后r原单位；原mean显示身份逐次付真实头并保全部二次根，反向恢复全部mean。完整五迹形成付分母DT的非零二元必要多项式，保真正Gram/位置/germ；原A两源恢复ρ/m，再双向回填全16最高/11二阶、真实zero mean及六Gram。a/1−a/f等未倒，不把必要曲线当原图排除。0数学执行。
+
 - **完整实际返回／三邻u0分歧整E8上的首一位置二次与全部保留块** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-E8-two-row-first-entire-monic-position-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-E8-two-row-first-entire-monic-position-quadratic.md)：3988唯一FIRST用完整原两行、110矩阵零式、8ρ/E普通桥、7常数逆、13真实分母及全CRT，返回整个degree8常数块上的首一ω二次。指定h²的16项余式非零，闭块为0；完整K8[ω]/δ是自由秩16必要位置环境，η/原尺度/全部critical条件未删，不宣称原图有限或空。运行所有目标已返回，无本次冻结尾；整合0新数学执行。
 
 - **完整纯原接口／3+2全部二阶P/N与九偶源加ΔV的精确交理想** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-nonzero-curvature-full-second-jets-and-ten-linear-square-coordinate-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-nonzero-curvature-full-second-jets-and-ten-linear-square-coordinate-sources.md)：在3991已付p的同一原图，完整N(T1)和所有二阶交叉项逐项保留；只除旧pA恢复w，九偶源对V=t²各一次，真实E1只给Δt。自由二次基1,t证明交理想恰九源加ΔV，完整变量差商与ρ常数系数返回原15源；t/Δ/x及所有新头仍不倒，未称该图空。0数学执行。
