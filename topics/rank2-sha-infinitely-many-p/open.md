@@ -39,3 +39,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：原 cuspidal 首项精确等于有限对数（2026-11-30）
 
 在真实物理τ与原T线上，C(g)=(Tr(τ(g)eT)−1)/p，若完整frame后的Hamilton元g=a+bj，则C(g)=ℒ₁(Na/(Na+Nb))。Reduzzi的det⁻¹Sym^(p+1)/D Sym²真约化格给T归一非零cocycle；H¹到循环Sylow的单维限制付唯一性，Teich行列式提升差被真实D Sym²消；高极端矩除p是−ℒ₁/2，原全G/T行sum=1唯一把比例校成1。全部端点、原tame权重、稳定子和三壳符号保留，split测试取真实全D平均。全局指定和的无穷非零尚未证明。 [完整证明](results/R1082-actual-cuspidal-first-carry-finite-logarithm.md)。
+
+
+### R1084：完整校正像的真实 heart 与 simple-pole mass（2026-11-30）
+
+原β(v)=C²(B_v f*)是保全部水平项的Fp线性G-equivariant映射，β(1)=0、β(I)≠0迫M/k1整嵌入，β(I)在唯一简单socle U；故所有G-equivariant old permutation P(1)投影及真实Borel平均都杀该向量。实际b′=(qj(q))⁻¹ΣI_i^(p−1)K_i满足N_Hb′=1、仅simple SS极点，保每个完整bad固定点标签的原算术mass。真实U内二次Cartan tensor为0，而(p−1)次tensor在有标两线差上的值−(q−1)(q+1)/p为单位；A_T=y^(p²)−y的真实高角测试经双Cartier仍在低极窗。该有限tensor非零未被当作原完整迹非零。 [完整证明](results/R1084-corrected-native-heart-and-simple-pole-mass.md)。
