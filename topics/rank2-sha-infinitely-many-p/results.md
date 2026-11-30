@@ -533,3 +533,6 @@
 
 
 **R1084：一个原辅助q的完整整Hasse section及原框质量1**：任意a,c可保p||q+1、E的实际Frobenius及全部CM标签，使整个Gq≡cg modp^a S。GLS/Katz/Fricke排所有Eis，归一det核与全深adjoint变形保完整整序；Kummer域的D字符排所有额外交。r_i由原边与源f给真Tr_H质量1，极点必须含全部尖点/椭圆分歧；选定完整普通包避开它们。完整原mixed非零仍待。 [完整证明](results/R1084-single-q-unprojected-integral-hasse-section.md)。
+
+
+**R1082：原CM首socle的两个指定CM除子及有号Gaussian Miller值**：真四分之一平移j、整good-Hecke H、全G有号投影给A；惰辅助ℓ上TℓA真主，∞归一Φℓ的特纤维为实际Miller函数。u=Φℓ(x−barx)∈Q(i)、norm1；其实际Tate值为e_E(iS,S)的单位倍(t_p/p)次幂，S非零且iS独立。原类非零问题等价这一真实余值非1；u随ℓ变化，仍需∞p证据。 [完整证明](results/R1082-signed-gaussian-miller-original-socle.md)。
