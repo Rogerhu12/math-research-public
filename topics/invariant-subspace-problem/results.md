@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit311／完整N2与两mean的无新头消项、真四次相容** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-complete-N2-two-mean-cancellation-and-quartic-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-complete-N2-two-mean-cancellation-and-quartic-compatibility.md)。五真行/D双交迹和N(T1)自项全保，F2与FP整式减法降G2；全部普通误差回原，不宣独立或空性。
+
 - **唯一2+2四邻／总和二整面的真二次Gram与七两参原值** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-neighbor-sum-two-quadratic-Gram-and-seven-values.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-neighbor-sum-two-quadratic-Gram-and-seven-values.md)。全部原Pw/Ew/Nw、四H/四PN的普通正反回填；非恒零见证在完整mean/trace曲面上，保全部根与nil，不宣排空。
 
 - **unit211／原最高相位的固定K三点二次位置行** — [R150-appendix-unit211-marked-cubic-entire-zero-original-highest-phase-and-fixed-K-three-point-quadratic-position-row.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-highest-phase-and-fixed-K-three-point-quadratic-position-row.md)。真实n(TF*)、原Qph、HB三点向量与中心消去均保普通费用；完整ξ²+ξ+1保两共轭，未判空。

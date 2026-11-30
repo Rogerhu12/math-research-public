@@ -81,3 +81,9 @@
 - root全文717逐式手核：从完整D/τ重导N四基所有条目、L*/Q*与2304正乘；对照3d5、a8ce、原conic、完整weighted trace恢复，复核(D,t,ρ)=(-1,2,1/2)全部mean/trace、TN−60及非零−269301/256。七F的Hodd/平均/矩/ω逆、三PN/weighted第四块、Nzero与完整M三根反向逐项核，固定有限差商保全部nil和原g/K/位置。
 - literature全文717并独立重建见证D四列，直接四mean0、τd²88/τd³688/τ(dDd)808/TrD³288/weighted edgecubes2080，故TN−60、τP−120/Etr0。J/L/Q数值及全二次见证、§8–11七值反向/普通逆/全部根手核无阻断；0执行/import/AST。只给原两mean参数曲线约束及该新整面的七值呈示，不作原位置实现性、有限性或排空结论。
 - 4130已实际push944b0ef2b44dc82c62904302f3d50632a9e54862；最新真pull/read11b0e9b9d19ee0ca10c776585cf86d48ee075ff1于21:38:05.244201UTC，两README未变。新N2四次canonical b1411d5已root/geometry全审；原中心低源ba57仅排版/标量消歧，排队推送。全C40字段新source1ee174/input未完，严格未登记/未执行；普通ISP继续。
+
+2026-12-01 05:49 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4132 canonical b1411d5651a0504329c7dc46800bd2e1a8648f82，11758B/447换行 SHA256 bbf55b5e913899960a3e9406ab0ee594ca79e8e581660073efee1989b9f33b8d。相对7500原稿434行，仅FIRST成稿/已成功时序、§7 V*=m²hm/g与R6=sigma6(r/w)=bmd/(hmV*)及固定δ星值说明、(28)显式V*/R6。根逐行diff核，其余公式未改。
+- root从五行/完整D独立重导(5)全部迹及(6)两D交迹，逐类收N2的d2/j/r²/κp²/w²/wr并核J与−J。手核κ/J组合四系数、两完整EC/EB的无新头消项、Cc/Ac三式、D=12gm³(m−1)d(1−d)H2清算和F2全部项；逐因子相减FP得3m(1−d)G2，d次数≤4。
+- geometry全文434原稿及canonical全部新增/时序段独审，另定点e007(20)–(32)，重算D迹/N2和全部消项降次均无阻断。sigma6实际trace/D/F及P0r²/δν/δν²完整费、κN2=S Nhat2和v/w/u有限回填保。0数学程序/import/AST/pilot，不给未付四次头或Ac逆，不称三条相容独立或整u0闭。
+- 4131实际push6d394d24cd6a3aa38137c4c36b6cd93338c9ab0a，NFF后立即真pull--rebase并第二次成功；最新read1e11d07cbcf47e5c8f3bebffcaafa527e84eb6dc于21:45:41.739210UTC，两README无变。新C40全字段source1ee174 root/geometry全文1647及658复用逐字静审无阻断，但完整input未返，仍0执行。真中心低源canonicalba57全root核后排队；ISP仍开。
