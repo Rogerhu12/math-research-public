@@ -106,7 +106,6 @@ root于2026-11-30T14:13:52.783825+00:00在公共Actions临时partial sparse clon
 
 - **149完整自然终态。** sourceb80e2c294/run46433859874/PID2551于14:01:04Z真实exit0，三原层2M splits/2814464 evaluations全返。.917曲率88505正叶/支持6892叶各0未决；.930曲率11556真负叶、1192863未决仅属其曲率。五源/全部原报、参数/命令/时刻/原FIFO SHA完整保[唯一原note](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json)，raw不复制。
 <!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 2e16b8a7a9d3cf2055c5c9ec3ebcfcda39b82be6
-<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 728464a738acd39afa4930d40971061ed85dd7e9
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull c8cdcbf7a2d421be427304a5a324748062ff0c2d
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull ad33094b68310198b0f3ee62114eda64fdc79e20
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull fa6e9d8cc830de1f4d5be705faa700f07c2d9e11
@@ -114,3 +113,4 @@ root于2026-11-30T14:13:52.783825+00:00在公共Actions临时partial sparse clon
 - **R1179。** 同R1165原g，真实横向面积根λ>.9969+保护原开握的全材料流给det(g*⁻¹g_t)=1全点全相；同场reach>.9938/D<9.90/held>1.9855/握≥2/含反射δE>0，允许真三维自由帽/turn小形变。余全剪切仍欠；未配准Gram<.043不能冒最终ppm，实际需trace−2≤1e−12/(1+1e−6)。
 
 - **R1184。** R1180刚帽极限沿真正K肩续到z±2.90，原路<5.807而端弦>5.85；固定reach给非量化全g/帽姿正差，不捏造ppm下界。同R1176 g换真有限λ=1+.01t²、上帽纯轴−1.92t²：两完整帽三行exact、其联合法弦半径.94、每对跨帽弦平方缩>20t²；余整侧尚欠。
+<!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull cc42ccc4cb87f57945cf0648cb09d06dc7af35a2
