@@ -15,3 +15,5 @@
 已证明：各预定深度以一素数同时清除全部其他局部杯；原全轨道Milnor符号等于固定有理点调节子，比例是真Weil配对唯一单位。 [完整证明](results/R1082-original-miller-milnor-symbol-and-the-fixed-mordell-weil-regulator.md)。
 
 已证明：全除点推前扭子与原符号给X上的H³，q留数是真Pic⁰/n类；两退化箭与原Iwahori中间商在模p送入原h1、Wp负分量。 [完整证明](results/R1082-original-miller-leray-class-on-the-weight-four-middle-grade.md)。
+
+已证明：真CM图√−7保持原p水平线，交格中间值为单位；全退化及Wp后归约为固定非挠点x−cx真Kummer，得物理权四负七扭本原全域Heegner类。 [完整证明](results/R1082-a-primitive-physical-weight-four-heegner-cycle-of-discriminant-minus-seven.md)。
