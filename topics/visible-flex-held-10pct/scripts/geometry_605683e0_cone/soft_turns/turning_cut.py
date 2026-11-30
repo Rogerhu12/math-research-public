@@ -23,7 +23,7 @@ def audit(packet,port):
     r,w=response["radius"],response["background_slope"]
     E=1+w*w;tE=np.sqrt(E)
     with np.load(path,allow_pickle=False) as f:
-        theta=f["theta"];xt=f["Xt"];xtt=f["Xtt"];xr=f["Xr"]
+        theta=f["theta"];xt=f["Xt"];xtt=f["Xtt"];xr=f["Xr"];xrr=f["Xrr"];xrt=f["Xrt"]
     N=len(theta)
     assert N==4096 and np.allclose(theta,2*np.pi*np.arange(N)/N,atol=2e-15,rtol=0)
     h=np.asarray(response["height"])
@@ -70,6 +70,28 @@ def audit(packet,port):
                 prefix_pointwise_turn_identity_defect=float(np.max(abs(ambient-tx))),
                 sample_identity_error=float(abs(rhs-dT)),
                 scope="4096 material angles of the bound full return. The theorem is continuous; these floating trapezoid values provide a diagnostic.")
+    # Both fixed metrics have E_r=0, K=0 exactly at this physical cone/cap cut.
+    # The zero K model predicts f_rr=(f_rt-f_t/r)^2/(f_tt+r*f_r/E).
+    ms=-xrt[:,2]-av
+    mc=-(orders*np.asarray(response["slope"]))@si-ac
+    ns=r*(at+bs/tE);nc=r*(act+bc/tE)
+    if min(ns.min(),nc.min())<=0:raise ValueError("Characteristic rim")
+    zrrs=-xrr[:,2]
+    zrrc=response["mean_second"]+np.asarray(response["second"])@co
+    ps,pc=ms*ms/ns,mc*mc/nc
+    rs,rc=zrrs-ps,zrrc-pc
+    difference=zrrs-zrrc
+    assert np.max(abs(difference-(rs-rc+ps-pc)))<5e-14
+    output["radial_second"]=dict(actual_gap=float(np.max(abs(difference))),
+        noncharacteristic_floor=float(min(ns.min(),nc.min())),
+        differential_prediction_gap=float(np.max(abs(ps-pc))),
+        prefix_darboux_solved_for_rr_defect=float(np.max(abs(rs))),
+        cap_darboux_solved_for_rr_defect=float(np.max(abs(rc))),
+        prefix_Darboux_determinant_max=float(np.max(abs(rs*ns))),
+        cap_Darboux_determinant_max=float(np.max(abs(rc*nc))),
+        remaining_mixed_term_gap=float(np.max(abs(ms-mc))),
+        remainder_identity_gap=float(np.max(abs(difference-(rs-rc+ps-pc)))),
+        actual_gap_angle=float(theta[np.argmax(abs(difference))]))
     return output
 
 
