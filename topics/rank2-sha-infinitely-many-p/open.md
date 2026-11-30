@@ -269,3 +269,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：真实 p³ 全新谱的两物理 Galois 轨与精确 Gauss 归一（2026-11-30）
 
 原三边函数的两端 old 之和整饱和；完整多项式过滤及实际残余权给每个反向号的 exact p³-new 维数 p−1。每个非零 t 的真实 Kloosterman 纤维生成本原全 Hecke 线，局部 product-frequency 算子分离所有系统；物理 Galois 作用 t↦u²t 恰给两轨，各 (p−1)/2 维。完整原水平周期等于两正轨周期差的 ω² 分量乘 (p−1)/(2τ²)，τ 恰有阶 1/(p−1)，故精确成本 2/(p−1)。这是原完整周期的等式，没有抹去全球其他 p 位或证明周期差的首位非零。 [完整证明](results/R1082-full-horizontal-p3-spectrum-and-two-physical-galois-orbits.md)。
+
+### R1084：精确循环次数的全纤维整压缩、范数相容顶及通常 Sha 限制核（2026-11-30）
+
+在同一深辅助素批上，保留未约指数并取中心系数 W_j=[Z^t](p^jZ/((1+Z)^{p^j}−1))R_j，可在真实点格中支付全部分母，直接落到次数 p^j 的域，去掉 floor(log_p t) 的额外次数。完整纤维给 Tr W_j=p W_{j−1}，从而得到精确范数相容的通常 compact 顶及整个 regular-plus-base 格分解。保原本原 MW 点时，全 usual p-primary Sha 限制核为零；保本原 Tate-Sha 类时，整个 Weil–Chatelet 和 usual Sha 的限制核恰为其阶 p^j 的循环线。顶层类未宣称 strict，原曲线全 Sha 的有限性仍未解决。 [完整证明](results/R1084-exact-degree-cyclic-compression-integral-norms-and-full-lattices.md)。
