@@ -1,0 +1,20 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "requested_at_utc": "2026-11-30T00:00:01Z",
+  "purpose": "Reconstruct one actual three-stage selected torus and prove its own complete physical position, including all native, local and global additions. Check an independent actual 15-site six-jet oracle before any interval result.",
+  "workflow_commit": "66da30cd0713d5039969bf0c0c64731940a36611",
+  "packet_commit": "ccfe40eb860f9882a97a1ca7f846c85a445745f0",
+  "scientific_tree": "829cbbb6d1ad6a1a607efb4623ee2ea3316a0490",
+  "historical_target": "62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5",
+  "historical_field": "7c7a907bc3642c84e068869517d03c0c87a128c18bc606deb4921ccc88d539d9",
+  "changed_input_policy": "Every regenerated complete target and actual field is bound separately; no historical geometry or metric bound is transferred to a changed position.",
+  "oracle_sites": 15,
+  "pilot_closed_rows": 11,
+  "levels": 7,
+  "initial_radial": 320,
+  "initial_angular": 512,
+  "maximum_angular": 16384,
+  "continuous_gram_goal": 0.001,
+  "scope": "This intermediate target does not satisfy the final one-part-per-million requirement.",
+  "no_artifacts": true
+}
