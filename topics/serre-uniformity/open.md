@@ -24,6 +24,8 @@ O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常
 
 ## O0：原一般p、固定四点与全局门
 
+[R1585](results/R1585-original-signed-denominator-three-adic-depth-and-marked-cubic-Frobenius.md)原两ψ值与三处真好盘偶导数给Z_*=(Z/3)Z、k=v₃(p+1)时v₃(Z_*−1)=k且首位为−(p+1)/3ᵏ。全负同一实际ℓ满足v₃(mℓ)+v₃(ℓ+1)≤k；其H_w原F射影模3^(k+2)已非交换。k1时原三个L_i当地张满二维，固定Δ_R非立方；高k低模九全零保留，未排全负。
+
 [R1582](results/R1582-original-full-mod-nine-deformation-and-three-halfpoint-Miller-ratios.md)原四尖真Tate值2N_v及[-p]≡1 mod3消去全部未歧差，给完整C|G_H=ΣK_iκ(L_i)，L_i=g_i(pR)/g_i(R)=z_i^pU_i^a_i，K_i为sl₂基；diag真为2α[L₀]，无任选单位。三类在H及固定PA[9]底均独立；3处全cube。小q非标量同迹给同三L_i全cube，标量补集保det(M_A+bΣK_ic_i)=detM_A的原二次行，未排原Z。
 
 [R1581](results/R1581-original-integral-three-adic-mark-and-oriented-cubic-conductor.md)同a₃=0经实际晶体全忠实、剩余不可约唯一格及局部中心化子，整T₃同构提升原指定mark，故Θ在所有3位恒1。d处联合驯惯性至多4阶，Norm condΘ=R₃²。固定C=E=H₂^ι；负ℓ的𝔷侧二次惰且为唯一分歧度二位，原Ξ的S=O度一位未歧，Θ(Fr)=ζ₃^(−(ℓ+1)/3)。未得全局排除。

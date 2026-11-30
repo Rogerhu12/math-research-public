@@ -295,3 +295,5 @@
 [R1583](results/R1583-original-two-cusp-equivalence-complete-dyadic-law-and-slot-32.md)原三条Tate边的真相位/尺度给整个母下降的双向二进恒等式，两不同嵌入的三次扩张证明充分性；全部f₂ₙ/f₄ₙ及母反取、24(p+3)检验窗均保。f₈为旧尖同一行；f₃₂−448f₂去两尖后为固定非零次数≤8核的完整r₀和，未证明该和普遍非零。
 
 [R1584](results/R1584-original-second-p-Cartier-low-pole-and-actual-variation-invariance.md)原N=m+1实际pure二p leading差从全节点得极≤(5p²−7)/2；全Weil framing使Cartier像降为L(3ΣP¹(Fp))η。四级全部det/JH无原Wr或η_fin，l1高块是Wr⊗η_fin，真Em整角全杀；逐节点pRes(f₀ᵖα)=0。只证允许变化的不变性，共同值及actual参考仍未付。
+
+[R1585](results/R1585-original-signed-denominator-three-adic-depth-and-marked-cubic-Frobenius.md)原两ψ值与三处真好盘偶导数给Z_*=(Z/3)Z、k=v₃(p+1)时v₃(Z_*−1)=k且首位为−(p+1)/3ᵏ。全负同一实际ℓ满足v₃(mℓ)+v₃(ℓ+1)≤k；其H_w原F射影模3^(k+2)已非交换。k1时原三个L_i当地张满二维，固定Δ_R非立方；高k低模九全零保留，未排全负。
