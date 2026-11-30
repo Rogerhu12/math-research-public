@@ -109,3 +109,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1084：固定 Selmer 严格核中的任意多个真实导子素数（2026-11-30）
 
 先固定完整 rational Selmer 仿射字段 L_Y，再在其上要求各 planned Fr_q 为实际复共轭类，所有正测试类在全部 planned q 同时为零。自然 V 商不影响主 cyclotomic 或 adjoint Hecke 调整，全部原 CM 标签兼容。逐个符号/面/地方核算后，bad 给任意有限 S 的完整 D_p∏_{q∈S}D_qY 在自己的实际定义域内可 p 除；tame 面、wild 的单位 p-face、两原 proper-Pic 读数均保全。结论限于预选素数族，不是任意原双侧 q。 [完整证明](results/R1084-arbitrary-conductor-source-with-fixed-selmer-kernel.md)。
+
+
+### R1084：共同非零 Selmer 局部行与通常余秩四的预算（2026-11-30）
+
+完整 Selmer 仿射翻译空间确为 V^dimY，固定实际所有 modular 精度、cyclotomic 和 solvable CM 标签后仍满。因此所有 planned q 的 rational 有限局部读数可指定为同一任意 λ:Y→Fp，特别可共同检测固定非零 Mordell–Weil 类。DD 对全部 p 的奇偶性给 bad usual Sha 时余秩≥4；kerλ≥3，使任意多 q 的全混合 p可除定理和两完整 Pic 读数继续成立。全部 planned q 合计只花一个严格条件，未把它们当作独立维数。 [完整证明](results/R1084-common-nonzero-selmer-row-and-parity-budget.md)。
