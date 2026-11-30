@@ -1,0 +1,52 @@
+name: Stop the excluded R938 fixed-horizontal branch once
+on:
+  push:
+    branches: [astra-stop-height-20261130]
+permissions:
+  contents: read
+  actions: write
+jobs:
+  stop:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.ref == 'refs/heads/astra-stop-height-20261130'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check the completed exact obstruction and stop only its fixed-horizontal solver
+        run: |
+          python - <<'PY'
+          import json,os,urllib.request,urllib.error
+          repo='Rogerhu12/math-research-public'
+          api='https://api.github.com/repos/'+repo
+          hdr={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
+          def call(path,method='GET'):
+              req=urllib.request.Request(api+path,method=method,headers=hdr)
+              with urllib.request.urlopen(req,timeout=20) as f:
+                  raw=f.read()
+                  return f.status,json.loads(raw) if raw else None
+          rid=46377748776
+          def checked(run,head,wf,identity):
+              _,o=call('/actions/runs/'+str(run))
+              if (o['id'],o['run_attempt'],o['head_sha'],o['workflow_id'],o['path'],o['repository']['full_name'],o['head_repository']['full_name'],o['head_branch'])!=(run,1,head,identity,wf,repo,repo,'main'):
+                  raise ValueError('different named original workflow run')
+              return o
+          p=checked(46379679789,'20c0ea1e16c49891111ed79df75b7fe8b182169a','.github/workflows/visible-r938-actual-fixed-horizontal-rank-one-witnesses-20261130.yml',435400461)
+          if (p['status'],p['conclusion'])!=('completed','success'):raise ValueError('exact exclusion is not complete')
+          _,a=call('/actions/artifacts/15358575307')
+          if (a['workflow_run']['id'],a['size_in_bytes'],a['digest'])!=(p['id'],6495,'sha256:ff3e1752d92773d85c24ecb6a92242130844bac591747242f8be71f06a3752d0'):
+              raise ValueError('different public exact obstruction artifact')
+          target=lambda:checked(rid,'f5e8012c803177f9385aaa6ca790de95c86bf34a','.github/workflows/visible-r938-original-height-directions-with-typed-material-clock-20261130.yml',435387131)
+          old=target()
+          if old['status']=='completed':
+              print('R938_FIXED_HORIZONTAL_ALREADY_COMPLETE',rid,old['conclusion'])
+          else:
+              try:
+                  status,_=call('/actions/runs/'+str(rid)+'/cancel','POST')
+                  if status!=202:raise RuntimeError('unexpected ordinary cancellation response '+str(status))
+                  print('R938_ORDINARY_FIXED_HORIZONTAL_CANCELLATION_ACCEPTED',rid,status)
+              except urllib.error.HTTPError as e:
+                  new=target()
+                  if e.code!=409 or new['status']!='completed':raise
+                  print('R938_FIXED_HORIZONTAL_COMPLETED_DURING_REQUEST',rid,new['conclusion'])
+          PY
