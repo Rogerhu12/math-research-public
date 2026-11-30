@@ -1,6 +1,6 @@
 {
   "viewer": "animation.html",
-  "html_sha256": "30a502400439587cfac62ec2d36d9309506b65f07eeb665920353b613f387ba7",
+  "html_sha256": "f6a540e310928b6dbc97a332b3617940f8f9abf2a40d8260c754321e65331b53",
   "browser": "159.0.8154.6",
   "webgl": {
     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
@@ -43,15 +43,15 @@
     "drag": 49262,
     "zoom": 47427,
     "camera_reset": 0,
-    "grid": 18302
+    "grid": 12302
   },
   "screenshot": {
     "file": "viewer-check.png",
-    "bytes": 52531,
+    "bytes": 52188,
     "size": [
       900,
       840
     ],
-    "sha256": "d61ab365fb9c82f86d4032cf6920bb1a70d6caf9e7d541d02dd8ede181486061"
+    "sha256": "866909b17abd296e2955aa2e55519b4ba20bb189a2e976751ebe1e7af12f13c8"
   }
 }
