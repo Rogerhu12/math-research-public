@@ -38,7 +38,7 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 [独立C10面积步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)和C8旧部分账按各note，不与13相加。正角图的精确面积定理不由有限积分代替；剩余剪切仍开。[全盘双Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)的J零+真球面积给三Gram，整边连续通量比给单射/畸变；有限能量/通量不作连续排除或证书。[轴心全盘](results/R940C-an-axial-center-and-an-embedded-free-disk-at-every-phase.md)给真实帽圆靶、全局正角图/正半径与C²整领，从而全相闭嵌入；薄领的三Gram/曲率及整像宏动仍须真解。沿最新实际父态推进。
 
-**R938：固定λ4完整初g，旧715/半幂/整领仅限各原类，不跨材料相加。** [原完整参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)与[共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给数学D0<2.682，目标.2682；实际binary新624相关控制单列公开返回，旧19端项直接沿原note。
+**R938：固定λ4完整初g，旧715/半幂/整领仅限各原类，不跨材料相加。** [原完整参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)与[共同初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给数学D0<2.682，目标.2682；实际624全正已证（run46483520697/30559990ns），旧19端项直接复用。
 
 [原18邻时步](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md) run46476801052/job142053034591为18工作/0全门、570293873531ns；官档15406681980/207267B/SHA02788bbb…。base23335548…/nodea2c9b69d…(21,186,3)，末η1.60132/κ×.28=5.55166/硬盘侵.20192928；.505/.575曲率110.79/119.67保留。
 
