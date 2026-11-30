@@ -269,3 +269,5 @@
 - 2026-11-30 20:55:39 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明split三jet实际点源、两个split处逐cochain的FS与独立负点first；根亲读Darmon3.4普通CM分支及3.10完整split Euler公式，未以截断假全群。原9593B HANDOFF正常归档，保全部旧门。 发表前两库真实pull --rebase成功：公开48cff3a29acc562e102684de558b20ce2be7fcf8（2026-11-30 20:55:34 UTC）、私库d9760e2d7e25c75e9248a3a0c0a73622ea5e2dac（2026-11-30 20:55:39 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 20:57:17 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明全群split transvection真实来源，补足J和旧parent两种不同n-division、完整transverse局部值以及旧标两cocycle的逐项互反式；记录单位corestriction的精确反号与其六处mixed奇异费用。 发表前两库真实pull --rebase成功：公开16d67e0318c00c3734f13c36426478aed1195183（2026-11-30 20:57:13 UTC）、私库230e04af7ba0ddf0069bf2be0647fe46031d5f9a（2026-11-30 20:57:17 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 20:59:53 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明同一完整Miller值的第二局部Kummer读取和实际usual有限线比较；完整极点项在精度外、两Teich字符保留b1/bp，按真ramification break与原点除p确定统一归一，不以通用函数例子宣称原CM系数非零。 发表前两库真实pull --rebase成功：公开127f89f0371953cb883797d0483e2ecb9c69280d（2026-11-30 20:59:47 UTC）、私库8dc8c1f2278098cb11d93bfa79183931c64f6488（2026-11-30 20:59:53 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

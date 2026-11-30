@@ -500,3 +500,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：真实split ring-class导数在原I³系数商上存在，保原整P/P′、非恒定Frobenius修正B与真实division；两个split处完整FS为(S⁻¹−F⁻¹)f，纯X²的两不变量相加，even总投影first为(u_r Z,0)。同一非零局部二次项不能lift原全群环，因此尚非mixed-usual来源。 [完整证明](results/R1084-the-split-ring-class-three-jets-and-the-independent-negative-point.md)。
 
 已证明：原L充分裂且椭圆Frobenius为真transvection的单个split辅助素数，给完整H¹(U,E[n]) Heegner源并能指定原正Sha核心制限制。完整奇异数组可恰为两相邻素差；其xy混合差分有六个非零项，不能冒称usual。实际totram Kummer消失使每个零奇异项同时全local零；两处符号给精确交叉公式。 [完整证明](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)。
+
+已证明：对同一SS CM Miller函数逐项取唯一深p根，全部正向矩严格零；反向矩精确落原有理点R/p的通常有限Kummer线上，非零当且仅当(log R/p²)(b_p−b1^p)非零。Teich权筛选、深度p(p+1)−1、break1及真实点除p均逐项证明；未将局部根当全域p²提升。 [完整证明](results/R1082-the-second-local-miller-moment-and-the-actual-usual-kummer-line.md)。
