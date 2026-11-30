@@ -563,3 +563,9 @@
 [R937-a-global-closed-form-test-for-angular-registration-and-physical-shape-correction.md](results/R937-a-global-closed-form-test-for-angular-registration-and-physical-shape-correction.md) 给出固定物理纬线族的全局充要条件：Schur速度、闭一形式、角周期及两硬领相对整数；给出任意正登记下的有限应变必要界与真空间二jet变分。纯登记保持同一形状的全时像；不算形动。
 
 [实际十二/十七步的各自结论](notes/2026-11-30-r937-actual-seventeen-steps-and-the-separate-twelve-step-mixed-bound.json)：十二步2592胞混对全过；十七步新增五个实空间步，两网eta=.70570445/.73622345。继续十七步自己的两序接触/曲率，原g内禀K仅续442未解胞；没有把旧几何或精确K必要条件转授近似度量。
+
+### R935｜窄肩reach必要跨度与同M+完整宽肩
+
+[R935-a-necessary-radial-span-for-a-reach-limited-quarter-turn.md](results/R935-a-necessary-radial-span-for-a-reach-limited-quarter-turn.md)：任何径向单增的真实旋转四分之一转若reach≥τ，径向跨度必须≥τ。实际全幅窄肩跨度<.024，而两固定盘给要求τ≥141/2000，所以排除该具体候选，未排整个b9aa固定材料。
+
+[R935-wider-physical-turns-and-whole-image-restoration-on-the-same-fixed-material.md](results/R935-wider-physical-turns-and-whole-image-restoration-on-the-same-fixed-material.md) 保留实际完整返翼和同一g，接宽物理弧、全像Hausdorff有号变分及分别保留的可行/恢复轨。实父46338432454的返翼独立误差<1.3e−14，但整壳未合格；新网、相位及真实形状均继续求解。
