@@ -102,20 +102,20 @@ def full_ops(ang,c,tc,positive,helper,base,direction,offs,row,piece,lo,hi,read):
 
 
 def work(v,b,t,original):
-    import numpy as np
-    import flint
-    flint.ctx.prec=320
     lib=v.module(t/old.LIB,"corner192_read")
     archive,rec=old.receive(v,lib,json.loads((t/old.CFG).read_bytes()),"positive",1)
     v.need(rec["sha256"]=="9639a88473373dd1e670fa2541af7a1d0bf2c29f5ff769ef14864ebcdd425eac" and rec["scientific_actual_sha256"]=="ca88bfb6f3dfe464ac4bc7d31577a4435c2bcad7f4148b997d2c1e493a9381b0","same entire original mixed graph")
     raw=first_vertices(v,lib)
+    relay=v.module(t/v.RELAY,"corner192_native");par=json.loads((t/v.PARAM).read_bytes())
+    inp,tmp,manifest,roles,admitted=relay.admitted_portable(b,original,par)
+    import numpy as np
+    import flint
+    flint.ctx.prec=320
     vertex=np.frombuffer(raw,dtype="<f8").reshape(7,385,128)
     saved={key:np.frombuffer(x,dtype="<f8").reshape(385,128) for key,x in archive.items()}
     left=saved["positive_state_192",0];right=saved["positive_state_192",1]
     v.need(np.isfinite(vertex).all() and np.array_equal(vertex[-1],right),"every original signed vertex and exterior joint")
     states=[left,*vertex]
-    relay=v.module(t/v.RELAY,"corner192_native");par=json.loads((t/v.PARAM).read_bytes())
-    inp,tmp,manifest,roles,admitted=relay.admitted_portable(b,original,par)
     c,tc,pos,_,helper,base,direction,offs,rows,read,chosen,ident=b.make_context(np,flint,inp,tmp,manifest,roles,admitted)
     field=b.module(inp/roles["wss_carrier"]["path"],"corner192_partition")
     whole=field.partition(helper,rows,base,direction)

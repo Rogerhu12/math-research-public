@@ -135,3 +135,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:30:24 UTC — R225 common-parameter first positive cell
 
 根审完三件全文并与原Angular.coeffs/apply、poly/root_shift、modal_costs逐式核对：z的共同root-chord差2Z²/h界、同δ二次operator完整drift/locals/ordered primitive/mean/speed、先signed角点再norm、原root代数cube与真P*两接口全保。只消费原385060616B mixed与115987107B root科学日志，不重RK；其余bridge/bulk仍各按原费用。新结论编号R225留实收，root/topic核于1baa25239b2d6206307f9b696a33ec66b546b398无变。
+
+### 2026-11-30 10:33:41 UTC — R225 input-admission order repair
+
+根完整读取失败run46400666093/1 job141785996954日志：387176B，确在relay的input-only donor before new scientific imports校验抛错，0个TRUE192_SHARED_FIRST_PREFIX/TERMINAL，未做首格science。逐行多重集完全一致，修复只把原relay准入提前到numpy/flint导入和数组物化之前；workflow仅步骤名称触发新首attempt。原合同/数学目标/原成功donor不动。不绕过guard而按其正式输入契约顺序执行。规则核于e632a82461a1b388fd86577467f6165caadcbb67无变。

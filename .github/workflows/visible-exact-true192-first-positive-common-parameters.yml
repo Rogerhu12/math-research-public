@@ -68,7 +68,7 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config --global --add safe.directory "$GITHUB_WORKSPACE/finite-original"
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.9.0 scipy==1.17.0 sympy==1.14.0 mpmath==1.3.0
-      - name: Evaluate the retained first-cell polynomial at the certified parameter corners
+      - name: Admit the complete inputs before evaluating the first-cell parameter corners
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: >-
