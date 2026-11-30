@@ -1,0 +1,36 @@
+name: Receive R150 archived Cayley real-cap inputs
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-exact-r150-received-cayley-cap.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  receive-cap:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_r150_cayley_cap_log_receipt.py
+            /.github/workflows/visible-exact-r150-received-cayley-cap.yml
+      - name: Check both current governing texts and the receiver
+        run: |
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:topics/visible-flex-exact-nearby/README.md)" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          git diff --exit-code "$GITHUB_SHA" HEAD -- topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_r150_cayley_cap_log_receipt.py .github/workflows/visible-exact-r150-received-cayley-cap.yml
+      - name: Verify all terminal operands from the original full log
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_r150_cayley_cap_log_receipt.py

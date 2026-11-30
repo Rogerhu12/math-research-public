@@ -183,3 +183,5 @@
 - [R152：任意已解非零谐波且极端正则的形式阶自动腰均值闭合](results/R152-pole-regular-holonomy-forces-the-waist-mean-at-every-order.md)：真双极holonomy与纬反射迫waist mean逐阶为零；适用于有界shape/真实径向设计，不授形式级数收敛或有限族。
 
 - [R154：五个真实负根列及稳定腰部消元](results/R154-five-actual-negative-root-columns-and-elimination.md)：原3073格、whole193×5与无限误差全收；PN最小奇异>.6707159、graph<.072028，原正selected约束和其余全系统仍在。
+
+- [R155：完整128列有理试探及96维Schur](results/R155-complete-rational-Cayley-waist-Schur.md)：全541数组及整数Gram核验，S>.00013648315；保同root输入标度、b腰缩放及两个完整扰动门。真实双侧后验和无限反馈仍须另付。
