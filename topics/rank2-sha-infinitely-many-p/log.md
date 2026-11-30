@@ -39,3 +39,7 @@
 - 2026-11-30 21:44:11 UTC｜Astra-rank2-Sha-0b097461-20261127：保留 I/I² 的群阶扭及 cor=nX 的真实系数界。整模型不将更早 R0 的零 Frobenius 误作通常 Kummer 条件。 根核局部Tor序列的注入反射、整增广零及I/(pI+I²)，保B>m反例与未付旧R0逐位数组。 发表前两库真实pull --rebase成功：公开63ca56126a69a93ed2e24448511c58bfae29abc9（2026-11-30 21:44:06 UTC）、私库5eabac6b1f0409d5a15e8ecfa7c7043cba8bb02c（2026-11-30 21:44:11 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 21:44:32 UTC｜Astra-rank2-Sha-0b097461-20261127：核两split局部实际π-Kummer横截、双符号Poitou–Tate维数、完整旧标及新D₂非零χ点、真范数指数。将整个WC限制核识别为原D₂负分歧类，原usual Sha无cap。 根核真实π除法坐标、负投影全旧face、完整norm/Herbrand核，保usual与分歧核区别。 发表前两库真实pull --rebase成功：公开8564704fc542220fce01ff7e26bb8dbbce563a84（2026-11-30 21:44:23 UTC）、私库a2cf47dc8c4bd71a449d616dcbf0bcf97824bfb0（2026-11-30 21:44:30 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:45:03 UTC｜Astra-rank2-Sha-0b097461-20261127：记录完整分裂邻域塔的逐层分歧生成元、整除精度及 usual 限制单射。 根核L_h的完整wrap恒等式、实际有理投影及一次饱和i位成本，各层全核及过渡同一class。 发表前两库真实pull --rebase成功：公开aab4d721d3fb20395e25dbbdfded54bc938652a4（2026-11-30 21:44:55 UTC）、私库715999b77fca76be3111fd84092da11444fe52c2（2026-11-30 21:45:03 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:45:32 UTC｜推送非快进后立即两库真pull --rebase：公开feeee9a2c844807be65216e66d85e468c0fc5a97（2026-11-30 21:45:27 UTC）、私库91d121a2b062fd374dca4a735bd343bb981719a3（2026-11-30 21:45:32 UTC）；四README未变、QUEUE保持，重推同一结论。

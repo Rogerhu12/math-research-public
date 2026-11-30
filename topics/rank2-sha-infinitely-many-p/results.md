@@ -534,3 +534,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：整标签用局部 Tor 序列和实际 Frobenius 零反射，允许局部 p 挠。原三保护类使增广矩阵字面为零，两条真实 norm 行在新增素处全有限；反向轴于旧第二块降 m 位后整局部为零。 [完整证明](results/R1084-integral-three-slot-matrix-and-reverse-axis-old-singular-row.md)。
 
 已证明：同一rank-two split素上，真实p次环类邻域的忠实π-Selmer恰为负分歧线。原投影Heegner组合在新圈精确二阶，付出忠实秩一及Sha零。范数和Herbrand商给完整WC核阶p且无usual方向。 [完整证明](results/R1084-degree-p-split-neighbor-and-its-wholly-ramified-capitulation-kernel.md)。
+
+已证明：同一真实二次导数的整圆多项式下放，在每个预定 p 幂层都有相应精度。各层忠实因子秩一且 usual Sha 的 p 部分为零，范数与 Herbrand 商确定全部限制核。 [完整证明](results/R1084-full-split-ring-neighbor-tower-and-ramified-capitulation.md)。
