@@ -145,3 +145,5 @@
 - [R1049. One closed field fixes the whole nonround inside and has both angle-containing Gram entries exactly everywhere](R1049-a-complete-embedded-torus-with-both-angular-Gram-entries-exact-and-a-circular-scalar-obstruction.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1051. Lifting the actual nonconstant cap across one whole radial width by a moving rigid tangent frame](R1051-the-short-parallel-rim-pays-a-nonconstant-prescribed-cap-on-the-entire-radial-width.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1052. A moving material circle cannot meet both prescribed ends of the upper S shoulder at the required metric accuracy](R1052-two-prescribed-ends-force-a-material-circle-to-change-its-angular-deformation.md)：已证明正文明确范围，非课题全标准完成。
