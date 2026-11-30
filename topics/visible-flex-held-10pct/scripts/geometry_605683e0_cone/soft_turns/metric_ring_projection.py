@@ -18,13 +18,19 @@ class RingProjection:
         self.dB=np.concatenate((self.B,vertical),axis=0)
         self.dB1=np.concatenate((self.B1,np.zeros((1,N,3))),axis=0)
 
-    def solve(self,geo,frame,a,ap,initial,stab=0.):
+    def solve(self,geo,frame,a,ap,initial,stab=0.,material=True):
         P,S,B,B1=self.pc,self.ps,self.dB,self.dB1
         v=geo["v"];rho=geo["rho"];d=frame["d"]
         speed=a*rho;theta_derivative=geo["vp"]+v*geo["rhop"]/rho
         err_G=(d*d).sum(axis=1)/speed**2-1.
+        if material:
+            phi=geo["theta"];freq=2*np.arange(1,self.m+1)
+            P=np.r_[np.ones((1,self.N))/self.N,2*np.cos(freq[:,None]*phi)/self.N]*rho
+            S=2*np.sin(freq[:,None]*phi)*rho/self.N
+            err_psi=2*np.einsum("pA,pA->p",d,frame["dd"])/speed**2-2*(1+err_G)*geo["rhop"]/rho
+        else:err_psi=np.zeros_like(v)
         ref=geo["s1"]-v[:,None]*d
-        target=(1.+err_G)*(ap/a+theta_derivative)-stab*err_G*.5
+        target=(1.+err_G)*(ap/a+theta_derivative)+.5*v*err_psi-.5*stab*err_G
         C=d/speed[:,None]
         JF=S@np.einsum("pA,kpA->pk",C,B,optimize=False)
         JG=P@np.einsum("pA,kpA->pk",d/speed[:,None]**2,B1,optimize=False)
@@ -56,7 +62,23 @@ class RingProjection:
         U,res=evaluate(z);JE=2*P@np.einsum("pA,kpA->pk",U,B,optimize=False);J=np.r_[JE,JF,JG]
         if np.min(np.einsum("pA,pA->p",U,frame["Vnormal"]))<=0:
             raise FloatingPointError("The continuous Frenet orientation changed on this physical ring")
-        return z,dict(original=original,new=laws(z)[1],projected=float(abs(res).max()),
+        new=laws(z)[1]
+        checks={}
+        if material:
+            # Differentiate the physical Fourier integral directly. The basis, quadrature and angular Jacobian move together.
+            dW=geo["sp"]+np.einsum("k,kpA->pA",z,B1)
+            def physical_integral(h):
+                rr=rho*(1+h*theta_derivative);u=phi+h*v*rho;ds=d+h*dW
+                e=np.einsum("pA,pA->p",ds,ds)/((a+h*ap)*rr)**2-1.
+                pc=np.r_[np.ones((1,self.N))/self.N,2*np.cos(freq[:,None]*u)/self.N]*rr
+                return pc@e
+            desired=2*P@new[:,2]-stab*(P@err_G)
+            h=1.5e-6
+            fd=(physical_integral(h)-physical_integral(-h))/(2*h)
+            checks["original_material_low_l1"]=[float(abs((S if j==1 else P)@original[:,j]).sum()) for j in range(3)]
+            checks["new_material_low_l1"]=[float(abs((S if j==1 else P)@new[:,j]).sum()) for j in range(3)]
+            checks["material_weak_derivative_difference"]=float(abs(fd-desired).max())
+        return z,dict(original=original,new=new,projected=float(abs(res).max()),**checks,
                       raw_projected=float(max(abs(P@original[:,0]).max(),abs(S@original[:,1]).max(),abs(P@original[:,2]).max())),
                       iterations=iteration,rejections=rejections,correction=float(abs(z-initial).max()),
                       jacobian=J,condition=float(np.linalg.cond(J)))

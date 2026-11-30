@@ -31,7 +31,7 @@ def test(a):
     a.out.mkdir(parents=True,exist_ok=True);r,obj,flow,knots,poly=geometry(a.source,a.seed)
     m=obj.M;N=384;P=RingProjection(flow,m,N);B,B1,B2=flow.basis(N)
     ss=np.unique(np.r_[np.linspace(0,flow.end,201),flow.actual_turns.breaks,knots,(knots[:-1]+knots[1:])/2])
-    records=[];allco=[]
+    records=[];allco=[];physical=[]
     modes=np.arange(N//2+1)
     def errors(e):
         h=abs(np.fft.rfft(np.asarray(e,float),axis=0))/N;h[1:-1]*=2
@@ -44,14 +44,18 @@ def test(a):
                 z=np.asarray(z)
                 if z.dtype.kind=="c" and np.max(abs(z.imag))>1e-12:raise ValueError("Nonreal physical ring")
                 return np.asarray(z.real,float)
-            g0={key:real(geo[key][i]) for key in ("v","rho","vp","rhop","s1","sp")}
-            f0={key:real(f[key][i]) for key in ("d","Vnormal")}
+            g0={key:real(geo[key][i]) for key in ("v","rho","vp","rhop","s1","sp","theta")}
+            f0={key:real(f[key][i]) for key in ("d","dd","Vnormal")}
             initial=np.r_[real(old[i]),float(np.mean(f["V"][i,:,2]))]
             sol,out=P.solve(g0,f0,float(a0[i]),float(ap[i]),initial)
+            physical.append(np.r_[out["original_material_low_l1"],out["new_material_low_l1"],
+                                  out["material_weak_derivative_difference"],
+                                  abs(out["original"]).max(axis=0),abs(out["new"]).max(axis=0)])
             records.append(np.r_[out["condition"],out["projected"],out["raw_projected"],out["iterations"],
                                  out["correction"],errors(out["original"]),errors(out["new"])])
             allco.append(sol)
-    v=np.array(records)
+    v=np.array(records);ph=np.array(physical)
+    if ph[:,6].max()>3e-8:raise ValueError("Independent derivative of the real material Fourier integral failed: "+str(ph[:,6].max()))
     def peaks(first):
         result={}
         for j,key in enumerate(("E","F","Gdot")):
@@ -61,9 +65,12 @@ def test(a):
     row=dict(seed=r["raw_sha256"],M=m,lambda_core=r["protection_homotopy"],N=N,radial_sites=len(ss),
         maximal_condition=float(v[:,0].max()),maximum_closed_projected=float(v[:,1].max()),
         maximum_original_projected=float(v[:,2].max()),newton_steps=int(v[:,3].max()),maximum_velocity_change=float(v[:,4].max()),
-        old=peaks(5),new=peaks(14),scope="Local implicit velocity equations on the exact stored states; the global BVP has not been solved by this readback.")
+        old_computational_fft=peaks(5),new_computational_fft=peaks(14),
+        physical_low_l1_before=ph[:,:3].max(axis=0).tolist(),physical_low_l1_after=ph[:,3:6].max(axis=0).tolist(),
+        independent_material_derivative_max=float(ph[:,6].max()),physical_all_sup_before=ph[:,7:10].max(axis=0).tolist(),
+        physical_all_sup_after=ph[:,10:13].max(axis=0).tolist(),scope="Local implicit velocity equations on the exact stored states; the global BVP has not been solved by this readback.")
     write(a.out/"metric-ring-velocity.json",row)
-    np.savez_compressed(a.out/"metric-ring-fields.npz",s=ss,values=v,velocity=np.asarray(allco))
+    np.savez_compressed(a.out/"metric-ring-fields.npz",s=ss,values=v,physical=ph,velocity=np.asarray(allco))
     print(json.dumps({"true_ring_metric":row}),flush=True)
 
 if __name__=="__main__":
