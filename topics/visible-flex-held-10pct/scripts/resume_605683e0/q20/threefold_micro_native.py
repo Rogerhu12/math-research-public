@@ -31,13 +31,13 @@ def main():
     if tuple(map(original.hashfile,(graph,port,cfgfile)))!=(GRAPH,PORT,CONFIG):raise ValueError("Wrong full M3 physical template")
     designfile=original.unique(a.design,"microtail-linear-design.json");d=original.read(designfile)
     assert d["source_old_G_config"]==CONFIG and d["source_old_G_port"]==PORT and d["vertical_over_h_squared"]==.8
-    active_depth=8;active_graph_sha=GRAPH
+    active_depth=8;active_modes=24;active_graph_sha=GRAPH
     if a.refined_graph:
         rec=original.read(original.unique(a.refined_graph,"refined-graph.json"))
         graph=original.unique(a.refined_graph,"linear-graph.json");active_graph_sha=original.hashfile(graph)
-        active_depth=rec["rawDepth"]
+        active_depth=rec["rawDepth"];active_modes=rec["fixedModeCount"]
         if not (rec["physical_config"]==CONFIG and rec["source_graph"]==GRAPH and rec["sha256"]==active_graph_sha
-                and rec["fixedModeCount"]==24 and 8<active_depth<=32 and rec["actualStages"]==144*active_depth
+                and active_modes in (24,32) and 8<=active_depth<=32 and (active_modes>24 or active_depth>8) and rec["actualStages"]==144*active_depth
                 and rec["trueFar"]==48 and rec["linearSteps"]==original.read(cfgfile)["linearSteps"]):
             raise ValueError("Different refined physical graph")
     h=d["h"];gamma=d["vertical_over_h_squared"];native=work/"native-source";chord=work/"chord-source"
@@ -51,6 +51,7 @@ def main():
         with original.np.load(annfile) as state:H=state["inner_H"].tolist()
         origin="Accepted original nonlinear outer annulus on this fixed physical metric: "+original.hashfile(annfile)
     assert len(H)==24 and max(map(abs,H))>0 and all(math.isfinite(x) for x in H)
+    H=H+[0.]*(active_modes-24)
     warm_sha=None
     if a.warm:
         prior=read_physical_packet(a.warm,d,original.hashfile(designfile))
@@ -73,7 +74,8 @@ def main():
         same_grid="""if(process.env.M3_MICRO_WARM){
  const raw=fs.readFileSync(process.env.M3_MICRO_WARM),cp=JSON.parse(zlib.gunzipSync(raw)).response.checkpoint;
  const current={...dn.tail.parameters,nativeBatchManifestSHA256:process.env.M3_MICRO_WARM_MANIFEST,shootingAlgorithm:'bounded-chord-v1',chordMaxCorrections:cfg.chordMaxCorrections,finalStageJacobian:'fresh-original'};
- const extended=process.env.M3_MICRO_EXTENDED==='yes';
+ const extended=process.env.M3_MICRO_EXTENDED==='yes', spectral=process.env.M3_MICRO_SPECTRAL==='yes';
+ if(spectral)current.modes=24;
  if(extended){
   current.depth=1152;current.physicalDepth=8;current.farPadding=current.linearFar-8;
  }
@@ -84,8 +86,27 @@ def main():
   const details=diff.map(k=>[k,cp.parameters[k],current[k]]);
   throw Error('Different native physical geometry or arithmetic '+JSON.stringify(details)+' raw-grid equal='+String(JSON.stringify(cp.rawNode)===JSON.stringify(expectedRaw)));
  }
- if(cp.states.length!==1153||!cp.states.every(r=>r.length===2*M&&r.every(Number.isFinite)))throw Error('Missing original stages');
+ if(cp.states.length!==1153||!cp.states.every(r=>r.length===48&&r.every(Number.isFinite)))throw Error('Missing original stages');
  const states=cp.states.map(v=>Float64Array.from(v));
+ if(spectral){
+  let oldEngine=null,oldMu=null,maxRawError=0,maxNewMean=0,highMomentum=0;
+  for(let n=0;n<states.length;n++){
+   const stage=dn.tail.cells[Math.min(n,dn.tail.cells.length-1)],outer=n<dn.tail.cells.length,x=outer?1:0;
+   const profile=stage.profiles[0],port=outer?stage.portRatio:1,prior=states[n],y=new Float64Array(50);y.set(prior);
+   if(stage.mu!==oldMu){oldMu=stage.mu;oldEngine=createFastSplitFluxMomentumTailEngine({modes:24,spacing:3,quadrature:512,mu:oldMu,orientation:1,projectionFloor:cp.parameters.projectionFloor});}
+   for(let j=0;j<24;j++)y[24+j]*=port;
+   const physical=oldEngine.toRaw(y,profile,x,oldEngine.root(y,profile,x)).raw,lift=new Float64Array(2*M);
+   lift.set(physical.slice(0,24));lift.set(physical.slice(24),M);
+   const solved=stage.engine.initializeFromRaw(lift,profile,x),newState=solved.state;
+   const actual=stage.engine.toRaw(newState,profile,x,stage.engine.root(newState,profile,x)).raw;
+   for(let j=0;j<2*M;j++)maxRawError=Math.max(maxRawError,Math.abs(actual[j]-lift[j])/Math.max(1,Math.abs(lift[j])));
+   for(let j=0;j<M;j++)newState[M+j]/=port;
+   for(let j=24;j<M;j++)highMomentum=Math.max(highMomentum,Math.abs(newState[M+j]));
+   maxNewMean=Math.max(maxNewMean,Math.abs(solved.normalizedMeanResidual));
+   states[n]=Float64Array.from(newState.slice(0,2*M));
+  }
+  trace({event:'full_geometric_mode_lift',stages:states.length-1,fromModes:24,toModes:M,maxRawError,maxNewMean,highMomentum});
+ }
  if(extended){
   for(let stage=states.length-1;stage<dn.tail.gains.length;stage++){
    const node=new Float64Array(2*M),previous=states.at(-1);
@@ -102,15 +123,16 @@ if(cfg.initialCheckpoint){"""
     worker.write_text("import {scaledMicroTail} from './threefold_micro_scale.mjs';\n"+code)
     ext=SCRIPTS/"resume_n4_tail/native_extended"
     subprocess.run([sys.executable,ext/"prepare_recovered_native.py","--source-topic",chord,"--dest",native,
-        "--native-cli",work/"frozen_flow_batch","--modes","24","--spacing","3","--quadrature","512",
+        "--native-cli",work/"frozen_flow_batch","--modes",str(active_modes),"--spacing","3","--quadrature","512",
         "--steps","16","--workers","2"],check=True)
     cfg=original.read(cfgfile)
-    cfg.update(depth=active_depth,microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
+    cfg.update(modes=active_modes,depth=active_depth,microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
                maxIterations=12,solveTolerance=min(cfg.get("solveTolerance",2e-10),1e-9),traceFile=str(work/"worker-trace.jsonl"))
     config=work/"runtime.json";original.dump(config,cfg);manifest=native/"native-manifest.json";root=native/"repro/source-root"
     if a.warm:
         old=original.read(old_manifest);fresh=original.read(manifest)
-        if old["fixed_scope"]!=fresh["fixed_scope"] or old["installer"]["sha256"]!=fresh["installer"]["sha256"]:
+        expected_scope=dict(old["fixed_scope"],M=active_modes)
+        if expected_scope!=fresh["fixed_scope"] or old["installer"]["sha256"]!=fresh["installer"]["sha256"]:
             raise ValueError("Different native arithmetic or installation algorithm")
         for key in ("executable","cpp","header","parallel_wrapper"):
             if old["native_files"][key]["sha256"]!=fresh["native_files"][key]["sha256"]:
@@ -121,7 +143,7 @@ if(cfg.initialCheckpoint){"""
             if not hashes(old) or hashes(old)!=hashes(fresh):raise ValueError("Different physical kernel: "+name)
     source=work/"actual-binding.json"
     original.dump(source,dict(template_config=CONFIG,template_port=PORT,template_graph=GRAPH,covariance="mu'=gamma*h^8*mu",
-         active_physical_graph=active_graph_sha,physical_cell_count=active_depth,
+         active_physical_graph=active_graph_sha,physical_cell_count=active_depth,physical_modes=active_modes,
          source_true_regular_field=d["actual_regular_field"],fixed_connector=original.hashfile(designfile),
          input_H=H,input_origin=origin,direct_same_grid_seed=warm_sha,
          new_micro_radius=physical_cut,new_cut_w=cut_w,h=h,gamma=gamma,complete_annular_join=False))
@@ -130,7 +152,8 @@ if(cfg.initialCheckpoint){"""
         VISIBLE_FLEX_NATIVE_RUN_DIR=str(work/"native-fields"),VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
         VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(SCRIPTS/"nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py"),
         M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=active_graph_sha,M3_FULL_EVENTS=str(events),M3_FULL_SOURCE=str(source))
-    if a.refined_graph:env["M3_MICRO_EXTENDED"]="yes"
+    if active_depth>8:env["M3_MICRO_EXTENDED"]="yes"
+    if active_modes>24:env["M3_MICRO_SPECTRAL"]="yes"
     if a.warm:env.update(M3_MICRO_WARM=str(a.warm.resolve()),M3_MICRO_WARM_SHA=warm_sha,M3_MICRO_WARM_MANIFEST=old_digest)
     for key in ("LD_LIBRARY_PATH","LD_PRELOAD"):env.pop(key,None)
     with subprocess.Popen(["node","--max-old-space-size=9000",native/"scripts/950f-tail-stage-port-v3.mjs",config],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
@@ -139,8 +162,9 @@ if(cfg.initialCheckpoint){"""
         assert par["horizontalScale"]==h and par["verticalOverHorizontalSquared"]==gamma and par["depth"]==144*active_depth
         assert abs(c["radius"]/physical_cut-1)<5e-13 and abs(c["backgroundSlope"]/cut_w-1)<5e-13
         expected=original.read(port)["linearSlope"]
-        shift=max(abs(v*h-e)/max(1,abs(e)) for v,e in zip(ready["linearSlope"],expected,strict=True))
+        shift=max(abs(v*h-e)/max(1,abs(e)) for v,e in zip(ready["linearSlope"][:24],expected,strict=True))
         if active_depth==8:assert shift<3e-10,shift
+        if len(ready["linearSlope"])!=active_modes:raise ValueError("Incomplete physical cut slopes")
         pre=events/"checked-input";pre.mkdir();original.dump(pre/"ready.json",ready);original.dump(pre/"source.json",original.read(source))
         original.publish(pre)
         print(json.dumps(dict(full_physical_cut=c["radius"],new_w=c["backgroundSlope"],normalized_D_comparison=shift,
@@ -160,13 +184,13 @@ if(cfg.initialCheckpoint){"""
                  packet_sha256=original.hashfile(checkpoint),finite_full_DN=False,full_outer_annulus_coupled=False)
         if accepted:
             cp=response["checkpoint"];J=response["heightJetJacobian"]
-            if not(len(J)==1776 and all(map(math.isfinite,J)) and cp["cutHeight"]==H and len(cp["states"])==144*active_depth+1
-                   and all(len(row)==48 and all(map(math.isfinite,row)) for row in cp["states"]) and cp["rawNode"]==list(range(0,144*active_depth+1,144))
+            if not(len(J)==active_modes*(3*active_modes+2) and all(map(math.isfinite,J)) and cp["cutHeight"]==H and len(cp["states"])==144*active_depth+1
+                   and all(len(row)==2*active_modes and all(map(math.isfinite,row)) for row in cp["states"]) and cp["rawNode"]==list(range(0,144*active_depth+1,144))
                    and response["residual"]<cfg["solveTolerance"] and max(response["blocks"].values())<cfg["solveTolerance"]
                    and min(response["minA"],response["minD"])>0 and response["audit"]["minD"]>0 and response["audit"]["minLeading"]>0):
                 raise ValueError("Incomplete original scalar, state, domain, DN or audit")
-            ret["active_stages"]=144*active_depth
-            if a.refined_graph and a.warm:
+            ret["active_stages"]=144*active_depth;ret["active_modes"]=active_modes;ret["physical_DN_entries"]=len(J)
+            if active_depth>8 and active_modes==24 and a.warm:
                 old=prior["response"]
                 for key in ("height","slope","second","meanSlopeCorrection","meanSecondCorrection"):
                     u=original.np.asarray(response["jets"][key]);v=original.np.asarray(old["jets"][key])
