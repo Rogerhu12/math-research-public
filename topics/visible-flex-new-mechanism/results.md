@@ -583,3 +583,7 @@
 ### R938｜全角联络与实际校正三Gram
 
 [R938-angular-connection-error-and-the-registered-Cartesian-metric.md](results/R938-angular-connection-error-and-the-registered-Cartesian-metric.md) 给出完整材料角上的框联络/位置误差传播、端点刚性校正的准确导数及相对三Gram上界；旋转失配项以平方计入，允许真正依角度的空间拼接。有限CF4/Hermite实体另用其真实矩阵误差，不借未证连续积分精度。还证明固定点的单标量拼接最优误差由横向矩阵最大奇异值确定，说明何时必须增加真正横向空间场；不宣称已有完整同g曲面。
+
+### R935｜任意可展返回翼都要求更大的固有半径增量
+
+[R935-a-minimum-circumference-gain-from-all-developable-return-fillings.md](results/R935-a-minimum-circumference-gain-from-all-developable-return-fillings.md) 对真实b9aa材料和原硬端给出完整阻碍：平盘母线延续强迫真实直径>3.4；不交自由弦的圆段面积与正K整圈的同符号边曲率给平均量A<2；真径向测地迫半径增长>.024，而该材料全桥只有<.023。桥与未知返回翼均允许任意非轴空间形状。引用原始可展性定理并附原有理描述符的有限精确比较程序。这排除本输入的精确C²厚闭壳，未声称1e−6非零误差下界；继续另选具有足够肩部固有增量的输入。

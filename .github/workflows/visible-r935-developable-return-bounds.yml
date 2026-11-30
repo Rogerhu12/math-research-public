@@ -1,0 +1,45 @@
+name: R935 directed complete developable return and bridge bounds
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-developable-return-bounds.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-developable-return-bounds.json'
+      - 'topics/visible-flex-new-mechanism/scripts/r935_check_the_whole_developable_return_bound.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r935_check_the_whole_developable_return_bound.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-developable-return-bounds.json
+      - name: Read the original fixed descriptor and prove the directed inequalities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cfg="$PROJECT/computations/run-r935-developable-return-bounds.json"
+          aid=$(jq -r .material_artifact "$cfg")
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$aid/zip" > "$RUNNER_TEMP/material.zip"
+          echo "$(jq -r .material_zip_sha256 "$cfg")  $RUNNER_TEMP/material.zip" | sha256sum --check
+          python - "$RUNNER_TEMP/material.zip" <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import sys
+          with ZipFile(sys.argv[1]) as archive:
+              name, = [n for n in archive.namelist() if Path(n).name == 'summary.json']
+              Path('material.json').write_bytes(archive.read(name))
+          PY
+          python "$PROJECT/scripts/r935_check_the_whole_developable_return_bound.py" "$cfg" material.json | tee "$GITHUB_STEP_SUMMARY"
