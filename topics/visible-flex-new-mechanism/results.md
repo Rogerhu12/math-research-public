@@ -501,3 +501,7 @@
 ## R937：整返回三Gram及真实六步继续
 
 [完整证明](results/R937-uniform-three-Gram-control-on-the-whole-meridional-return.md)对原实体整个 $t\in[.8,.82]$、全角全相给原固定8角g的三Gram误差 $<.00752$；内部圈原交项 $>.0017$ 不能被两侧独立clamp消去，正文给真实紧支C²空间修正使该圈三Gram精确。实际后继保run46329390440宽拼分支的6次接受态，三种完整空间支都对照这一真父；随后解两侧及跨缝物理弧长列。旧15加1/32的2400胞空间核已严格证明全时动静两序±球，[简明真实回执](notes/2026-11-30-r937-actual-mixed-reach-and-six-swept-steps.json)明确不把它授给后来6步。旧输入的尖锐held核只读原位移表。
+
+## R938：单个周期场与完整右端六个位姿条件
+
+[完整推导](results/R938-integrated-Codazzi-fields-with-both-hard-end-curvature-moments.md)精确积分两条Codazzi，逐Fourier模用两个内支矩校正真右端曲率迹，全部矩非退化由原Enneper开领严格保证。Gauss残差为零时，一个角上的六个位姿条件即闭合整个右硬圈；另给残差、锚点和姿态校正后的全径角Gram上界。真实首算采用新双网共同下降，完整36列及后续16整壳列共同纳入两张网，再由原四观察接受。本次只派单场世界；已运行双场46330811423继续原输入，不重复启动旧单场请求。
