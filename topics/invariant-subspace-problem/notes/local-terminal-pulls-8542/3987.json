@@ -1,0 +1,61 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "pulls": [
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-local-git-pull-rebase",
+      "before": "fa3cf14dee813d27cecc07f4927d8378ddd58158",
+      "after": "ca62224a14ddc716c9724e9a185d7796fa2549a0",
+      "afterLocalHead": "ca62224a14ddc716c9724e9a185d7796fa2549a0",
+      "utc": "2026-11-30T08:06:44.674418+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-local-git-pull-rebase",
+      "before": "07dc9c417bf3242487a8ef0428cb52ffe223cf7e",
+      "after": "6825852c6cbb1d94e075c935129ae185b9452f4d",
+      "afterLocalHead": "a6504cf7e08a5f22523a688a9e4f015a889f7a9e",
+      "utc": "2026-11-30T08:06:56.267798+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-local-git-pull-rebase",
+      "before": "47246dfe278631a6edbeaea3d255c90efa2644ba",
+      "after": "c6f06bfbc25d2fa46433864f4b910c300e10c8ed",
+      "afterLocalHead": "26dd14f7f1d7db9e29b588c21a6bb4ed3f469471",
+      "utc": "2026-11-30T08:07:08.595380+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none"
+    },
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-local-git-pull-rebase",
+      "before": "688c631b4e6c6ae85d71b206f5fb31a4a55eb7e5",
+      "after": "711b8e64edc7a60749366ff8f982b561bf838814",
+      "afterLocalHead": "50e5fd42bf5d791125826b2604736d2744bc0c38",
+      "utc": "2026-11-30T08:07:20.491373+00:00",
+      "rules": {
+        "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none"
+    }
+  ]
+}

@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原排除／unit211单活动余根HA0的真实Gram头r0整面闭合** — [R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-original-weighted-trace-exclusion.md](results/R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-original-weighted-trace-exclusion.md)：实际ruling楔积经可逆compound-frame只余pt−qs，原单位付款；真实JA与四mean有逆恢复ζ单参数。完整加权原P−2N迹逐项返回双点一次/原Z/全mean，五迹有限展开给已付unit −2(2ζ−1)(2ζ+1)³/ζ，普通返回1，所有权重边界/幂零/尺度保留。不需96位置计算；仅HA0上支付r，一般HA0及e2继续。数学运行0。
+
 - **完整实际普通必要覆盖／全单位3+2曲率零面的C43及原平方厚度** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-actual-C43-ordinary-cover-and-square-thickness-lift.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-curvature-zero-actual-C43-ordinary-cover-and-square-thickness-lift.md)：3984唯一FIRST完整形成十五原值、九个V一次整行与36带原标签组合，实际清全部分母回乘得DC52；只剥已付9次支持得完整C43。准确K0给C43∈I+(p,K)，以原K²有限恒等式给C43²∈I+(p)，不丢零纤维/幂零厚度。42记录已刊；尚未处理全部常数域，不称p0或一般3+2排空。
 
 - **完整纯原位置模型／unit211单HA余根、真实Gram头r0的至多96维标记位置环境** — [R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-complete-ninety-six-position-model.md](results/R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-complete-ninety-six-position-model.md)：新dual双零与原Wronskian身份给整两四次；在实际(1,4) atlas用固定Sylvester普通证书排A0/∞，曲率关系保A2/−6全部厚度。完整四次R、原零列首一Z三次、整相位二次、实际frame/Hermite Vandermonde返monic活动四次再整有序B/C二次，总位置环境≤96；余H根由primitive线性式恢复且保∞。尺度和全部原临界条件继续，不称图空或整临界长度。0数学执行。
