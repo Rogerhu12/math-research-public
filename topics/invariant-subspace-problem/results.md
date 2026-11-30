@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **四邻总和二／真实 K 全系数的首一二次理想模及相对尺度六次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-K-quadratic-neighbor-full-coefficient-module-and-relative-scale-sextic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-true-K-quadratic-neighbor-full-coefficient-module-and-relative-scale-sextic.md)。保同一邻值根的全27和四mean 2×54/62呈示，primitive四列全零斜率厚度，以及真实尺度首一二次—三次塔和六次必要式。
+
 - **等基边／另一奇因子整面的九条真实一次 D 来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-whole-face-nine-original-linear-D-sources-and-free-quadratic-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-whole-face-nine-original-linear-D-sources-and-free-quadratic-recovery.md)。完整六低源恢复后列出其余九个 Ai+D Bi，包括完整 N2 两项和实际 D 交迹；保整个初始二次与全部普通费用，另按4149付款L。
 
 - **等基边／另一奇因子的整零交边面与全图交边单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-cross-edge-zero-and-global-cross-edge-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-cross-edge-zero-and-global-cross-edge-unit.md)。三个真实原源的固定五次/四次常数证书闭 Ψ=ell=0，再与原 Ψδ 及 δ=0 证书普通拼合，付款整个等基边图的 ell/Λ/L，保全部厚度。

@@ -195,3 +195,9 @@
 - root全文378，手推m/L/η及X/W/ν/q恢复、P2三极完整展开、BN(T0,T2)与N(T1)的独立D项、E2；TB完整tau(TB DTB)的2qw−2zw²+2c ell wr给NB准确B系数；全九A/B及free2交理想、κ分次/旧逆/v费用核合。
 - geometry全文378并定点回读b4a4 §1–4/e75 §2–3，九A/B和原N2两项及D交迹独审通过。未称Ψ0空/真实K后继free2；4149已经付款L，初始L0只用于完整系数身份，未冒开放物理面。0数学/import/AST/pilot。
 - 4149实际push8db61dfd99a632290057b8e7a8203de5335250ca于2026-11-30T23:30:57.741131+00:00，真pull/read2544ba5d2da511582ab7f6550dd5ac584d9f2a2d于23:30:53.406680，两README未变。新δ0源码/input继续完整静审，不先登记或执行；private真实pull缺口及全部冻结尾照HANDOFF保。
+
+2026-12-01 07:35 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4151 canonical5e207b65589d747188fdeef0d2cdb9f02228a350，17278B/500换行，SHA256f367eb236ab530d4617908e9f750b6cbde4d8fadbde34c953224705814a4a1a3；root已fetch全文。旧2929仅将六边参考3bb更新784895，数学未改；本刊零改稿。
+- root全500手核q*的T_M/J0/Ew/Pw及ω运输，G0/G1/G2实际六边；P3/N完整crosspolar和T七项、全Qω有限短除；全27/四mean双向与54/62完整理想模。F4/F6四列、六minor理想、四普通组合及关系、零斜率(a,c)²界限全核。
+- literature全500独审并定点4c001 §2–4、13d8 §3–5、784895 §3–8，核raw节点9/8与归一6边界，所有Enorm负号/epsm/相同真实尺度保。Qeta首一2×3/六次norm和两cubic全符手核；不反新头，不把minors替代原行，不宣秩/有限/空；0数学/import/AST/pilot。
+- 4150已真push0b6fcfbf9ac2b4b23378b2f9f3b8ca9bf60e86b3于23:34:19.085039；真pull/read7f650be9c8b49f4c20273aec039ca5e641c524db于23:34:14.856928，两README未变。新δ0全字段64列仍完整静审未登记/未执行，unit211实际中心h0全审中；private真实pull缺口与所有冻结尾继续如实保。
