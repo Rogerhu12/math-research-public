@@ -461,3 +461,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：固定E274的真非扭点、原E137完整导子八轨及两非零属槽**：Tunnell b137=−4与Elkies原Heegner1918证据付L274/L′1918；完整z+k/8同源恒等式给H8=K(ζ8)全四点，仅χ8、χ−8非零。整p塔的物理局部标无k依赖旋转，T5的±2使原trivial槽与此非零槽整分离；未充原BDP低阶非零。 [完整证明](results/R1082-cm137-conductor-eight-fixed-companion.md)。
+
+
+**R1084：原p²q混合点的全局p除与完整Fermat第二矩**：固定K−7，先用正strict/new-t FS杀Dq及DqDt，付Np=−(p−1)旧面的混合下降，得原DpDqY∈pE。真实e=p(p−1)的log(pE)=p m、Cartier零余类及A_p阶(p−1)/p依次迫M0=M1=0 modp；M1保全部j(a_i)父点偏移。尚未付M1非零或E389研究p无穷。 [完整证明](results/R1084-mixed-p-squared-fermat-moment.md)。

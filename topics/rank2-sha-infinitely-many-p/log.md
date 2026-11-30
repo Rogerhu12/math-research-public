@@ -251,3 +251,6 @@
 
 - 2026-11-30 06:17:27 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表固定companion和完整conductor8变换。根读Tunnell原Theorem1/3及Elkies原文/全表，核C8 D24、真实CM1918而非仅rank点；核Γ0共轭、全好坏q系数、同源微分、primitive二次型/全类场轨、两genus分量和p塔局部尺度及T5分离。原返回仍欠；H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开5e7cae5b8466f2565e3887f88d622541c5bd621d、私库e82c8de7b5decda39e183247b0fc1ed7bde505b9，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 06:17:27 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:21:52 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表原mixed p²q及第二Fermat矩。根核全四面/真正p-unit norm、两种共轭号与joint Chebotarev、p/q strict tester、全正式群log等距、μ|pZp整p、Dpσs恒等式、A_p精确阶及两槽依次下降，父点Artin偏移保全。核Matar–Nekovar原4.4并改正确书目；重整H且逐字存前卷。主目标继续。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开3b5cbd2eb06dd41a796f47a5ca96c7d8d6e9e854、私库5d9721eaaf01cf064e41708e071adba1cc47aa6f，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:21:51 UTC；执行端均不可用，未执行成功。
