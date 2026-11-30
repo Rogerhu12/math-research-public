@@ -86,3 +86,53 @@ class Chart:
                 (1,1):add(scale(beta,Psu),scale(beta_s,U)),
                 "angular_V":sub(sub(Psu,scale(alpha,Puu)),scale(alpha_u,U)),
                 (0,2):add(scale(beta,Puu),scale(beta_u,U))}
+
+
+def fixture(core,spans=8,nu=64):
+    """Compare the exact radial/trigonometric enclosure with independent nonzero scalar jets."""
+    import tempfile
+    from pathlib import Path
+    from scipy.interpolate import BSpline
+    m=3
+    coeff=np.array([[(-1.)**(i+j)*(i+2*j+1)/2048 for j in range(m)] for i in range(spans-1)])
+    knots=np.r_[np.zeros(6),np.arange(1,spans)/spans,np.ones(6)]
+    full=np.vstack((np.zeros((3,m)),coeff,np.zeros((3,m))))
+    fun=BSpline(knots,full,5)
+    k=3*np.arange(1,m+1);L=float(core.L)
+    def chart_at(s,u):
+        h=fun(s/L);hs=fun(s/L,nu=1)/L;hss=fun(s/L,nu=2)/L**2
+        si=np.sin(k*u);co=np.cos(k*u)
+        return np.array([hs@(si/k),1+h@co,hss@(si/k),hs@co,-h@(k*si)])
+    def source_at(s,u):
+        return {(0,0):np.array([s*s+.3*np.cos(u),s*np.sin(u),np.sin(2*u)+s**3]),
+                (1,0):np.array([2*s,np.sin(u),3*s*s]),
+                (0,1):np.array([-.3*np.sin(u),s*np.cos(u),2*np.cos(2*u)]),
+                (2,0):np.array([2.,0.,6*s]),(1,1):np.array([0.,np.cos(u),0.]),
+                (0,2):np.array([-.3*np.cos(u),-s*np.sin(u),-4*np.sin(2*u)])}
+    def new_at(s,u):
+        A,B,*_=chart_at(s,u);j=source_at(s,u);u1=j[0,1]/B
+        return np.stack((j[1,0]-A*u1,u1))
+    with tempfile.TemporaryDirectory() as tmp:
+        f=Path(tmp)/"nonzero.npz";H=lambda v:hashlib.sha256(v).hexdigest()
+        np.savez(f,normalized_angular_coefficients=coeff,space=[spans,m],length=L,
+                 physical_field="f",base_field="b",physical_coefficient="c",target="g",
+                 representation="ascending-inverse-angle-v1",chart_coefficient=H(coeff.astype("<f8").tobytes()))
+        chart=Chart(core,f,core.F.sha(f),"f","c","b","g",nu)
+        worst=gap=0.;checks=0
+        for j in (1,8,29,47,62):
+            t=Q(2*j+1,128);s=float(t)*L;w=chart.chart_bounds(Q(j,64),Q(1,64),False)
+            for index in (0,5,21,47,63):
+                u=np.pi*(2*index+1)/(6*nu)
+                for offset in (-.9,0.,.9):
+                    exact=chart_at(s+offset*L/128,u+offset*np.pi/(6*nu))
+                    for (lo,hi),v in zip(w,exact,strict=True):
+                        worst=max(worst,float(lo[index]-v),float(v-hi[index]));checks+=1
+                old={a:[core.F.pt(x) for x in v] for a,v in source_at(s,u).items()}
+                jn=chart.transform(old,t,Q(0),True);eps=2e-6
+                ds=(new_at(s+eps,u)-new_at(s-eps,u))/(2*eps)
+                du=(new_at(s,u+eps)-new_at(s,u-eps))/(2*eps)
+                for key,want in zip(((2,0),(1,1),"angular_V",(0,2)),(*ds,*du),strict=True):
+                    value=np.array([(a[index]+b[index])/2 for a,b in jn[key]])
+                    gap=max(gap,float(np.max(abs(value-want))))
+        if checks!=375 or worst>2e-13 or gap>2e-7:raise ArithmeticError(("Changed chart derivative fixture",checks,worst,gap))
+        return dict(scalar_enclosure_comparisons=checks,maximum_escape=worst,nonzero_chain_rule_fd_error=gap)
