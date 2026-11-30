@@ -20,11 +20,13 @@ R1538原实际σ不变与full ordinary trace、字面E/全部R_T和首p companio
 
 ## O0：原一般p、固定四点与全局门
 
+[R1616](results/R1616-original-full-2-adic-image-and-intersection-with-joint-p-tower.md)同Z一个奇赋值的纯二惯性给全部Γ₁（含−I）；原S₃及圆分行列式遂给GalQ(F[2∞])/Q=GL₂(Z₂)。2处惯性C₃×Z₂×与两原曲线好约化锁Q(F[2∞])∩Q(A[p∞],F[p∞])=K，联合群为准确纤维积。未迫另指定素因子或原Sel₄提升。
+
 [R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。同一唯一有理p原像的±分量标签亦至少≫p^(2/5)，零标签总质量≪p^(1/3)。无#N限制；未排全部相容支。
 
 [R1614](results/R1614-original-Mobius-twist-points-and-complete-local-Selmer-conditions.md)原二根标记的唯一Möbius变换给两个真实非挠扭点，二Kummer同为γ；L=Q(√(D_AD_F))由原Z奇赋值分歧。原F[p]逐处运输P_F的p类，负split位实际Tate参数赋值3pm使该类零。p处两点深s/2，定位非零恰s=1、2；此时E=A^(D_A)在L的两相反字符张满全部p有限条件，p-relaxed=ordinary。s≥3保非零strict α，#N有界另保β；无同模反向奇异类/strict上界，尚不排原Z。
 
-[R1613](results/R1613-original-binary-Selmer-classes-and-a-nonzero-Cassels-Tate-pairing.md)原S₄平方类γ在2/d本身平方，与α=δ₂U因实际奇赋值独立。负位真Tate两线为〈(1,0)〉/〈(Mℓ,1)〉，n+e₂=2时两类给完整有理Selmer。两负位均奇赋值、b≠0且各一split时，F/F′的Sel₂(Q)都零；普通/扭cor使Sha(F/K)[2∞]=〈resα,resγ〉≅F₂²，指定CT配对=½，Sel₄→Sel₂像零。未从原完幂构成相反提升，故尚不排该支。
+R1613原α/γ及两种Tate线给完整二Selmer；两负位均奇、b≠0且各一split时，F/F′有理二Selmer皆零，Sha(F/K)[2∞]=F₂²且CT(α,γ)=½、Sel₄像零。原完幂没有给相反四提升，不能据CT非零排该支；全部局部式沿前态和原文。
 
 [R1606](results/R1606-original-inert-denominator-and-the-complete-binary-Selmer-module.md)四固定A的Sel₂(Q)恰δ₂U；原偶倍Q与O在d的六标记好模型碰合，支付指定T₂整运输。每个负ℓ的全部H¹拉回落真实Tate线，严格群维e₂由全部bℓ锁定；ωU给实际cor原像，Sel₂(F/K)≅F₂^n⊕F₂[C₂]^e₂。与同F的R1572两p式相减，Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc；不需三检测，未以Sha非零排全负。
 

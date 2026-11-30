@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：191722009d7d651cb68c78dca57d6b79291dc8ee**（2026-11-30 23:05:06 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：7000f6031743acfb8853d509b859f114d1f18432**（2026-11-30 23:06:33 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本bc97998742bb9d3d13cc3d41036368f56aa79f3d /22:31:32，run46527942676/job142233886386；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
 执行环境：原生自20:32不可用，23:03复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108243180字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
@@ -16,15 +16,17 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 ### O0：四固定原点、全分母与零第二位
 
+[R1616](results/R1616-original-full-2-adic-image-and-intersection-with-joint-p-tower.md)同Z一个奇赋值的纯二惯性给全部Γ₁（含−I）；原S₃及圆分行列式遂给GalQ(F[2∞])/Q=GL₂(Z₂)。2处惯性C₃×Z₂×与两原曲线好约化锁Q(F[2∞])∩Q(A[p∞],F[p∞])=K，联合群为准确纤维积。未迫另指定素因子或原Sel₄提升。
+
 [R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。同一唯一有理p原像的±分量标签亦至少≫p^(2/5)，零标签总质量≪p^(1/3)。无#N限制；未排全部相容支。
 
 R1614原两Möbius非挠扭点二Kummer同γ，L=Q(√D_AD_F)由同Z奇赋值分歧。原p标记逐处运输PF；p定位非零恰s1/2，E=A^(D_A)在L的两字符张满p有限条件，p-relaxed=ordinary。s≥3保strict α，#N有界另保β；未给原F/K四提升或同模相反类。
 
-[R1613](results/R1613-original-binary-Selmer-classes-and-a-nonzero-Cassels-Tate-pairing.md)原S₄平方类γ在2/d本身平方，与α=δ₂U因实际奇赋值独立。负位真Tate两线为〈(1,0)〉/〈(Mℓ,1)〉，n+e₂=2时两类给完整有理Selmer。两负位均奇赋值、b≠0且各一split时，F/F′的Sel₂(Q)都零；普通/扭cor使Sha(F/K)[2∞]=〈resα,resγ〉≅F₂²，指定CT配对=½，Sel₄→Sel₂像零。未从原完幂构成相反提升，故尚不排该支。
+R1613同一α/γ的完整二Selmer与CT已付：两负位均奇、b≠0且各一split时，Sha(F/K)[2∞]=F₂²，CT(α,γ)=½、Sel₄→Sel₂像零。原完幂尚未给相反提升，详逐字前态与原文。
 
 R1606已付原偶倍Q与O在d六标记好模型的指定T₂整运输、各负ℓ全H¹回真实Tate线。固定Sel₂(A/Q)=〈δ₂U〉，严格维e₂；ωU给cor原像，Sel₂(F/K)=F₂^n⊕F₂[C₂]^e₂。同F的Sha₂−Sha_p维数差=2e₂−2+2r_S+2r_Sc+t_S+t_Sc，无变量Sha有限假设，详前态。
 
-R1605四裸EDS的B_n=1恰n1，d19另n2；固定a>1除(19,2)以Reynolds Th1.4得a|n完幂有限。各a阈值不统一，变动素指标/d19两倍奇指标仍开。R1603四标记j全部扭的H=|D|⁶H_j、指数尾与高度计数保原文，未证C(P)=0。
+R1605固定a的完幂有限非统一素指标界；R1603四标记扭高计数亦未排空，全部裸EDS例外见前态。
 
 [R1598](results/R1598-original-signed-denominator-at-two-and-the-ramified-CM-prime.md)同Z_*的v₂(Z_*−1)=v₂(p+1)+1、v_d(Z_*^(d−1)−1)=v_d(p²−1)+1。实际支撑/整塔约束保前态，两检测位可不同；仅原F[p]≅A[p]，无F[d]同构。
 
