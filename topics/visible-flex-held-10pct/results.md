@@ -2,6 +2,12 @@
 
 ## 新增结论
 
+- [R150：平面凸赤道与reach给完整族未对齐位移](results/R150-convex-equator-reach-and-whole-family-displacement.md)：完整正反向首次到达、凸投影和法向管证明hold≥min{全族reach,末初平面凸赤道Hausdorff}，无需约束外肩水平极值；同R149原160模准确有理法球给hold>.00478175249999993，仍不足10%。
+
+- [R149：同一真微帽的完整三重握持非全等闭族](results/R149-threefold-closed-held-phase-family.md)：全时C²嵌入、reach≥2/7、D<2.85460、Hdiam>2.50514、固定g全域metric<2.979e−7及全部E(3)非全等均已证；五个同严证场网格各<5MB。实际hold/D<.001911，远未达10%，同新g总联解精化继续。
+
+- [R146：同一原联解的完整微观内帽与真平开盘](results/R146-threefold-coupled-microscopic-complete-disk.md)：全部2812径跨、完整振荡背景和普通极点已连续认证，metric<1.843992e−7、K<2.720279、support>1.1397621、radius<1.3007941；原768角共同二jet、固定新g及真平开邻域均保持，不以小尺度代替原方程精化。
+
 - [R148：两固定平帽中四个可辨认Hölder点](results/R148-four-distinct-holder-markers-on-two-fixed-planar-caps.md)：严格证明不同正则指数、仿射独立四点排除全部E(3)同余，并给共同g与支撑/reach/整像位移扰动预算。须真实固定平帽和同场全局几何，不替代完整族。
 
 - [R147：保留完整材料曲线的共享C²表示及连续整肩界](results/R147-complete-material-core-and-continuous-shoulder.md)：严格保Γ−P及全角导数；真实λ=.77571875的404480闭盒证K<3.1、support>.4361888、位置范数<1.5363854。同场真实帽已准确闭合，整面D<3.072771/reach≥10/31；原g指标仍.002475702，且当前切曲线任意重标仍有>1.21829e−5下界。准确λ1/新真场/全族继续。
