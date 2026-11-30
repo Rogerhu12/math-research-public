@@ -38,7 +38,7 @@ H6 run46412127330/job141825460591已自然12新空间步（同g累计28）、172
 
 独立早高瓣完整光滑宏观run46406366081已严格0未解：δhold>6/5、D<4、真C²闭嵌入/H；1597093911ns。其早标强制大Gram缺陷且reach未知，不沿用旧标强求等距。[双端矩中圈](results/R938-two-unit-speed-meridional-bridges-through-a-middle-angular-lobe.md)57实参run46411120650/job141821982999已自然3工作/0全门，11候选/324真方向，62642763362ns，官档15375200499/14461B/SHA9185e860…。细径/混/角 .0390314/1.94266/3.89762，η4.62611/κτ5.21133/D4.00740/宏动比.261164；中高标自身对面距仅.740575/.760254。真q SHA9a8f8e6f43c1b8530a59e5d9e2958451137955f60bc6420d4993f2b89971f347。
 
-69列后继已备最终map129272718f65500c8643abafbbf35403f7ed1ee2：接真57，R921整圈尺度/同一正角钟、投影或Frenet切向、2展宽冠顶与10左右弯平面、81角/各48径；两全网重算两端矩及宏观内外球。末次读根也入真实计费。visible-r938-registered-middle-ring-and-joint-witness-balls.yml已提交实际发布，等公开自然返回。另完整嵌入+精确径E+严格宏观新证明97dc3eaeda4987dde359876eabc57b101fdfccc5已读待推；通过平翼内纯材料扭转补长度，不改变物理曲面，F/G和.1D仍未证，旧母长核未启动。
+69列后继已备最终map129272718f65500c8643abafbbf35403f7ed1ee2：接真57，R921整圈尺度/同一正角钟、投影或Frenet切向、2展宽冠顶与10左右弯平面、81角/各48径；两全网重算两端矩及宏观内外球。末次读根也入真实计费。visible-r938-registered-middle-ring-and-joint-witness-balls.yml已提交实际发布，等公开自然返回。[完整嵌入、精确径Gram和严格宏动](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)已刊：短径图保D<4/δhold>6/5，平翼纯材料扭转补长不改物理形状，真弧长化给全盘E=1；F/G与.1D仍未证，旧母长核未启动。
 
 ## 全域工具与接续
 

@@ -259,3 +259,7 @@
 ### R935：真实28态上的同时有限两jet修复
 
 [具体构造](notes/2026-11-30-r935-simultaneous-spatial-jets-at-actual-curvature-and-witness-partners.md)用彼此锚点外零两迹的紧支XYZ场，能够在每个选定原点保位置而有限地指定三Gram及两主曲率。它只是一种真实空间方向，周边及整壳仍须实测；[H6真实12步](notes/2026-11-30-r935-twelve-meridional-changes-on-the-fixed-retimed-surface.md)保持独立费用和失败范围。
+
+### R938：同一全盘族的径等距、嵌入与严格宏观
+
+[完整嵌入、精确径Gram和严格宏动](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)给C²闭嵌入、真两开领/H、D<4、δhold>6/5与全盘E=1。补长由自由平翼正材料扭转实现，物理形状不变。F/G及reach≥.1D尚未证明。
