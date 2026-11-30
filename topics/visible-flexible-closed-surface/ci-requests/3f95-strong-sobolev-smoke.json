@@ -1,12 +1,14 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source": "fcdd8146cf691c514b44bf56afa0acdcb42931cb",
-  "workflow": "fd004f63d324ce989b1c688725cda277ba3f2666",
-  "purpose": "Use the actual fixed metric's positive vertical rotational branch, join its exact corrected M15 cuff through a smooth physical displacement, preserve both endpoint jets and every original mode, then evaluate the real new clamped XYZ positions on independent full-circle grids and their own actual geometry.",
-  "source_sha256": "7725fd9ebefcc81327e0c7aa24d9990bf09588239a001ce989a795fcbf927a48",
-  "new_literal_four_inputs": true,
-  "curvature_rejection_regions": "all sampled regions; no inferred continuous suffix",
-  "exact_physical_mouth_two_jets": true,
+  "source": "dd9bc393c390826163ecfd9e755f90749bdc6922",
+  "workflow": "a2ee2583b8886814bb17560b53df640af8c28088",
+  "purpose": "After the real circular-meridian trial worsened the complete exterior metric, retain actual noncircular radial and height profiles, close each true angular latitude, integrate its physical phase and axial mean, project actual XYZ into the clamped original basis and check the unchanged full E/F/G on independent full-circle grids.",
+  "source_sha256": "1c4f1133bac54677a50641e3cce08ff7cc262d2e3867d22e00906f6d0dfa54c6",
+  "source_anchor": "7725fd9ebefcc81327e0c7aa24d9990bf09588239a001ce989a795fcbf927a48",
+  "derivative_fixture_before_reconstruction": true,
+  "actual_mean_directions": 181,
+  "angular_closure_directions": 2172,
+  "previous_actual_run": 46351692503,
   "main_run_unchanged": 46351269392,
   "no_artifacts": true
 }
