@@ -71,7 +71,8 @@ def covering_supports(spans,observations):
 
 def interior_supports(fixed,models,jets,observations,spans):
     """Cover every near-maximal radial sample by several genuine quintic controls."""
-    if spans!=32:raise ValueError("The protected endpoint is defined for 32 spans")
+    if spans not in (32,64):raise ValueError("Expected uniform 32- or 64-span controls")
+    width=10 if spans==32 else 12
     sites=[]
     protected_near=[]
     for index,(model,field,observed) in enumerate(zip(models,jets,observations,strict=True)):
@@ -92,8 +93,8 @@ def interior_supports(fixed,models,jets,observations,spans):
     positions=np.array([t for _,t,_ in sites])
     basis=np.asarray([v for _,_,v in sites])
     options=[]
-    for start in range(21):
-        left,right=Fraction(start,spans),Fraction(start+10,spans)
+    for start in range(spans*15//16-width+1):
+        left,right=Fraction(start,spans),Fraction(start+width,spans)
         rows=support_rows(fixed,spans,left,right)
         controls=basis[:,rows]
         substantial=(controls>=1/32).sum(axis=1)
@@ -109,18 +110,39 @@ def interior_supports(fixed,models,jets,observations,spans):
         meta["uncovered_t"]=[float(t) for j,t in enumerate(positions) if not eligible>>j&1]
         return [],meta
     curv=[o["K_at"][0] for o in observations]
-    best=None
-    for count in range(1,len(options)+1):
-        for bundle in combinations(options,count):
-            covered=0
-            for _,_,mask in bundle:covered|=mask
-            if covered!=required:continue
-            centers=np.asarray([float((a+b)/2) for a,b,_ in bundle])
-            distance=np.min(np.abs(positions[:,None]-centers[None,:]),axis=1)
-            score=(max(distance),sum(distance),sum(any(a<v<b for a,b,_ in bundle) for v in curv))
-            if best is None or score<best[0]:best=(score,bundle)
-        if best is not None:break
-    windows=[(a,b) for a,b,_ in best[1]]
+    if spans==64:
+        # The closed cover is checked below. Prefer the largest number of yet
+        # uncovered real samples, then keep the resulting interior positions central.
+        remaining=required
+        chosen=[]
+        while remaining:
+            def rank_window(item):
+                a,b,mask=item
+                active=remaining&mask
+                indices=[j for j in range(len(sites)) if (active>>j)&1]
+                dist=max((abs(positions[j]-float((a+b)/2)) for j in indices),default=2.)
+                return (-active.bit_count(),dist,a)
+            pick=min(options,key=rank_window)
+            chosen.append(pick);remaining&=~pick[2]
+        for item in reversed(chosen.copy()):
+            union=0
+            for other in chosen:
+                if item!=other:union|=other[2]
+            if union==required:chosen.remove(item)
+        windows=[(a,b) for a,b,_ in chosen]
+    else:
+        best=None
+        for count in range(1,len(options)+1):
+            for bundle in combinations(options,count):
+                covered=0
+                for _,_,mask in bundle:covered|=mask
+                if covered!=required:continue
+                centers=np.asarray([float((a+b)/2) for a,b,_ in bundle])
+                distance=np.min(np.abs(positions[:,None]-centers[None,:]),axis=1)
+                score=(max(distance),sum(distance),sum(any(a<v<b for a,b,_ in bundle) for v in curv))
+                if best is None or score<best[0]:best=(score,bundle)
+            if best is not None:break
+        windows=[(a,b) for a,b,_ in best[1]]
     rows=np.unique(np.concatenate([support_rows(fixed,spans,a,b) for a,b in windows]))
     controls=basis[:,rows]
     counts=(controls>=1/32).sum(axis=1)
