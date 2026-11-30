@@ -131,3 +131,5 @@
 - [R1044 Both complete caps bend isometrically and the two nonrigid outside lips admit all original unit meridians](R1044-two-exact-bent-caps-and-all-original-unit-meridians-through-the-nonrigid-outside-lips.md)：已证明其正文范围，非全任务完成。
 
 - [R1045 A uniform terminal diameter gap for the complete R1035 surface](R1045-meridian-length-and-the-prescribed-ends-give-a-quantitative-whole-image-diameter-gap.md)：已证明其正文范围，非全任务完成。
+
+- [R1095 同一经线射击贯穿四guard各自两侧完整斜率过渡](R1095-one-meridian-shoot-crosses-both-complete-slope-transitions-at-each-of-four-physical-guards.md)：同场全轴侧已证；真平接头出射不匹配仍需更改。
