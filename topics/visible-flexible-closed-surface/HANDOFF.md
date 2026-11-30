@@ -26,7 +26,7 @@ short同新父准确G双矩的3接受末a946f2d5，独立窄窗实际K13.79252�
 
 **原五边形直径漏矩形对角已直接修正。** 旧2A不能替代sqrt(.85²+.08²)。新有向4096胞联合quarter/水平界给同实际四实体D≤1.105771121681388553777456，完整正文更正8b32259d/d53aa814，源4d7727f2、SHA dc0074b4988b6cbeeefa2c5f5c602889fe802238da05cb207491ad4e9f53a450。根已全文读差异和消费者并驻V8实际重跑。原reach.1107及held>.05547945保留，故reach/D>.10011113、held/D>.05017263、H/D>.20076469；旧计算回执只留身份，其直径论证已替换。新父必须用自己的端握心计held，不借原位值。
 
-原生R407三STL已交付ZIP 3c040620e916b866bf9acf9824de3dade332cc81985c95e41710a67a319fe1e1。R408末34a2三STL各3964284B，正式H内65顶点逐字同，较大平握片201点；ZIP仍待环境恢复交付。三真实字段顺次在workspace/checkpoints/unequal-9-12-4/peak-06.npz（d133c2a7）、unequal-13-18-6/peak-08.npz（cd1e6541）、unequal-decoupled-11-15-6/phase-03.npz（34a265c5），不能单独用末增量；全SHA见前H/R408。
+原生R407三STL已交付ZIP 3c040620e916b866bf9acf9824de3dade332cc81985c95e41710a67a319fe1e1。R408末34a2三STL各3964284B、正式H65顶点同（大平片201点），ZIP待执行器恢复。三真场d133c2a7→cd1e6541→34a265c5的完整身份/路径/mesh SHA在R408及前H，不能只取末增量。
 
 R408原源码phase_newton（72a1946b）、mesh_frames（983b5717）、local_gram（882a52dc）仍在strong-dev持久盘待恢复后正常上传；其它七个数学消费者均已精确保全。不要拿重写版冒原SHA。
 
@@ -36,7 +36,9 @@ R408原源码phase_newton（72a1946b）、mesh_frames（983b5717）、local_gram
 
 [R412](results/R412-exact-transverse-nonreflected-packet-sphere.md)的G、中央完整g和自身全法管已付，但(.252,.009594)仍端曲率反号。根新三fit源4f751ce3在该父实际4步至1ad706f1bfa7356022114dff5d91483e00793a312da147075257d8f7aee68dd1，前三网末9.50556005e−7，第四9.56150196e−7；第3次在第四网有反弹，不称逐步全域下降。完整真SHA/命令在[根实际首轮及四后继](notes/2026-11-30-3f95-root-full-cartesian-pose-first-actual.md)。不以这一小幅有限改善冒准确收敛，主解已转全支新父。
 
-[R413](results/R413-exact-released-strip-and-quantitative-shoulders.md)同原g确切中央八包、两真矩根、原标记弦正裕和24条准确C²肩，定量宽3e−6、K<8.785728已付；根已完整读及实跑有理核。旧第一包原cos端边口仍阻全翼。recovery另造**不同**同g中央，33量化模板、真竖矩和凸横根使所有12斜段全时定号、整握持纬线弦松弛>2.17055e−9；两口各372准确肩宽2e−6、K<8.997623，见[新同场744肩](notes/2026-11-30-3f95-r262-cooriented-exact-marked-strip-and-744-shoulders.md)。其新整.309翼准确G/闭合源0ef5ef63已保存，E/F及全法管仍待，不混局部准确肩与整个翼。
+[R413](results/R413-exact-released-strip-and-quantitative-shoulders.md)同原g准确中央、24肩宽3e−6/K<8.785728，旧首包仍阻贯通。[R414](results/R414-cooriented-exact-shoulders-and-closed-transverse-metric-wings.md)新33量化模板在12斜段全时定号，原握纬弦松弛>2.17055e−9；两个**不同**延展：744准确肩宽2e−6/K<8.997623，及整个空间剪闭图全G准确。后者自己投影Jac>.998721、height<.00221，真实握点Z=0及远底支撑给held/D>.0510038、H/D>.20076469；完整E/F、reach、δE尚待，独立峰1.04438e−5。正文f726e347及原6源全SHA齐，根已全文读及补证。
+
+[R415](results/R415-through-ruled-band-and-free-rigid-shell-held-obstruction.md)只排贯通横向直纹小带+一个自由共壳：Gram≤2e−15时整像位移<.054588<.05D，准确时<.054000。根完整读并实跑有向整数核。全XYZ非直纹路线不受限。strong继续实际非直纹握纬宽带及全纬接续，旧差分版本不能冒解析C²新源。
 
 R405同原R394 g的675控a78af728全U .07739998703及自身厚度/held/H/δE已付；R406独立04b6→db3b全U4.82880577e−5；R410独立796a→1547全U3.53060747e−5，各自完整新几何均登记，仍未容差。其它分支身份/失败全留前交接。
 
