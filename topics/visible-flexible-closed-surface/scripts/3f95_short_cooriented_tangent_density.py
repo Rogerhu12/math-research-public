@@ -62,7 +62,7 @@ class Material(C.X.B.Rule):
         self.w0=self.mass.ravel()
         self.leg=np.linalg.inv(np.polynomial.legendre.legvander(self.nodes,order-1))
 
-    def primitive(self,rows):
+    def integrate_rows(self,rows):
         n=len(self.nodes);cells=rows[:self.ordered].reshape(len(self.half),n,-1)
         c=np.einsum('ij,kjm->kim',self.leg,cells,optimize=False)
         ic=np.polynomial.legendre.legint(c,axis=1)
@@ -168,7 +168,7 @@ def setup(R,gall,t,amp):
         left,right=parts;choose=R.all_y<=h
         f=Jet(*(np.where(choose,getattr(left[0],key),getattr(right[0],key)) for key in ('v','d','dd')))
         integ=np.column_stack([z.values(len(c)) for z in (f,rootg,*[f*q for q in T])])
-        knots,ic=R.primitive(integ)
+        knots,ic=R.integrate_rows(integ)
         org=R.knot_id;A=knots[org,3]
         # The wing mass fixes the center on the identical original material label.
         z=[]
