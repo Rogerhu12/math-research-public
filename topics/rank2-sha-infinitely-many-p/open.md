@@ -321,3 +321,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：第二真实诱导域上的完整原 scalar 种数周期也是 p-unit（2026-11-30）
 
 固定 K1=Q√−33，取实际 η=χ19p∘Norm 及 conductor 19p 的完整 proper 类和。p 处真实 off-apartment spherical 测试给 raw=(1+1/p)/(p−1)，连 CST 的全部局部 L 因子得到 normalized β=p/(p−1)²；137 的 nonsplit torus 只需一次固定真实 translate，保留完整 Gauss 向量与全部细标。类数的 p−1 因子与 β 联合给同一参考 p0 的完整周期平方比中的精确 p/p0，两个最小 Néron period 的乘积恰抵 p0/p。移动 CM 的全 BSD 单位遂证明 S(p) 对此子列所有充分大 p 都是同一物理位的单位。这是第二诱导轴的完整伴随母；原 trivial 角与主 Sha 尚未被约束。 [完整证明](results/R1082-complete-unit-genus-period-on-the-second-inducing-field.md)。
+
+### R1082：同一个真实辅助素数上的两条环类轴与完整 usual Selmer 下降（2026-11-30）
+
+任取 b，以真正 Gaussian ray 条件选同一个 ℓ，使其 split Q(i)、inert 两诱导域、ℓ≡−1 mod p^b 且 aℓ 为单位；所有固定 S-理想幂的 Kummer 根通过 p′ 次数提升，保证两条实际 C_p^b 环类层在旧坏位及 p 全裂。经共同双二次域，两层的 V4 共轭符号不同，故真不交。三个已消掉的伴随角在相应整层仍有 usual Sel_p=0：旧处局部条件原样，新 ℓ 的 Frobenius 平方无特征值一，局部 H¹ 为零，再用 p 群不动子下降。两条全 proper toric 群环母的 augmentation 恰为 aℓ 乘原完整单位，因而均为单位；没有据此推断混轴原曲线角。 [完整证明](results/R1082-simultaneous-actual-auxiliary-ring-class-axes.md)。
