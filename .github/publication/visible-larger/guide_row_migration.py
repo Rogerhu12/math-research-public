@@ -87,6 +87,12 @@ def restoring_namespace(repo,head,spec,p):
                 [(p.TOPIC+"scripts/"+name+".py",oid) for name,oid in zip(names,required)] or
                 spec["decoder"]["git_blob_sha"]!="8af97c24e0c6b6bab3f85cb470d1e8b6e6c8d14a"):
             raise ValueError("original-request projection decoder or ordered base modules differ")
+    fixed_metadata = spec.get("member_kind") in {"completed-delivery-repeated-input-members", "ended-source-and-ordered-rule-pulls"}
+    if fixed_metadata:
+        expected = [(p.TOPIC+"scripts/restore_guide_rows.py","886e91dbe9fbebe91917d873e13d420facdd2562")]
+        supplied = [(d["path"],d["git_blob_sha"]) for d in spec.get("decoder_dependencies",[])]
+        if supplied != expected or spec["decoder"]["git_blob_sha"] != "91bf423b37b027a6c49d9222eaeb69c09efdbee8":
+            raise ValueError("complete original publication metadata decoder closure differs")
     try:
         for dep in spec.get("decoder_dependencies",[]):
             name=PurePosixPath(dep["path"]).stem
@@ -196,8 +202,9 @@ def install_guide_rows(repo,item,head,when,p):
     recursive="exact_json_pointers" in table["columns"]
     keyed=spec.get("member_kind")=="keyed-measurement"
     projection=spec.get("member_kind")=="completed-original-request-projection"
+    completed_metadata=spec.get("member_kind") in {"completed-delivery-repeated-input-members","ended-source-and-ordered-rule-pulls"}
     projection_rows={}
-    if projection:
+    if projection or completed_metadata:
         fields=table["columns"]
         projection_rows={r[0]:dict(zip(fields,r)) for r in table["rows"]}
         if not recursive or not spec.get("receipt_in_original_job_log_only"):
@@ -274,7 +281,33 @@ def install_guide_rows(repo,item,head,when,p):
         if [desc["bytes"],desc["git_blob_sha"],desc["sha256"],desc["expected_sha"]]!=[newsize,newgit,newsha,oldgit]:
             raise ValueError("whole replacement identity differs")
         after=p.source(desc)
-        if projection:
+        if completed_metadata:
+            declared=projection_rows[path]
+            delivery=spec["member_kind"]=="completed-delivery-repeated-input-members"
+            ending="delivery.json" if delivery else "-1.json"
+            directory="computations/" if delivery else "notes/"
+            if not path.startswith(p.TOPIC+directory+"run") or not path.endswith(ending):
+                raise ValueError("only explicitly declared completed production metadata is eligible")
+            identities=declared["unchanged_input_identities"]
+            inputs={}
+            for label, identity in identities.items():
+                src=p.path_ok(identity["path"])
+                if (label not in ("request","parameters") or not src.startswith(p.TOPIC+"computations/") or
+                    not src.endswith(".json") or src in files or not 0<identity["bytes"]<100000 or
+                    p.file_at(repo,head,src)!=identity["git_blob_sha"]):
+                    raise ValueError("unchanged fixed production input differs: "+src)
+                body=p.call(repo,"cat-file","blob",identity["git_blob_sha"]).stdout
+                if len(body)!=identity["bytes"] or p.gitsha(body)!=identity["git_blob_sha"] or p.sha(body)!=identity["sha256"]:
+                    raise ValueError("whole immutable production input bytes differ")
+                inputs[label]=body
+            if not delivery:
+                src=identities["request"]
+                if json.loads(before)["request"]!={key:src[key] for key in ("path","bytes","sha256")}:
+                    raise ValueError("primary did not declare this complete original request")
+            data,checked_count=namespace["restore"](after,identities,inputs,scopes[path])
+            if checked_count!=phases or checked_count!=declared["complete_record_or_subtree_count"]:
+                raise ValueError("complete restored metadata member count differs")
+        elif projection:
             declared=projection_rows[path]
             request_path=p.path_ok(declared["request_path"])
             expected_request={"path":request_path,"bytes":declared["request_bytes"],"sha256":declared["request_sha256"]}
@@ -294,7 +327,9 @@ def install_guide_rows(repo,item,head,when,p):
             raise ValueError("independent exact original-byte restoration failed")
         document=json.loads(after)
         named=path in pools
-        if recursive:
+        if completed_metadata:
+            pass  # The independent decoder returned the exact scope and count above.
+        elif recursive:
             original=json.loads(before)
             counts=[]
             for pointer in scopes[path]:
@@ -337,6 +372,9 @@ def install_guide_rows(repo,item,head,when,p):
         changed_identity_rows_sha256=p.sha((json.dumps(changed,separators=(",",":"))+"\n").encode()),
         reviewed_historical_metadata=spec["reviewed_historical_metadata"],
         scope="Every original scientific scalar token, string, escape, key order, array position and final LF is recoverable byte for byte from the same current file. Historical run indexes keep their original produced-byte identities, verified by the decoder. No result, parameter, state, row, coefficient or scientific source is removed, approximated or relabelled as successful. Protected groups are unchanged.")
+    if completed_metadata:
+        report.update(schema="exact-ended-publication-metadata-v1",
+                      scope="The actual unchanged inputs and independent decoder reproduced the entire previous file, its ordered UTC/head observations and all original identities. No scientific input, request, parameter, measurement, coefficient or state was removed.")
     if projection:
         report.update(schema="complete-closed-result-original-request-restoration-v1",
                       scope="The three explicit closed-run source declaration or frozen-match members restore the previous entire report using its current byte-identical original request, fixed decoder and captured worker prefix. Every original measurement, time, path, scientific value and process fact is recoverable exactly.")
