@@ -645,3 +645,7 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [弱弯1/4材料相位的完整横侧短路](results/R938-a-transverse-shortcut-for-the-quarter-phase-weakly-turned-band.md)：两原中央真标初距<.371/末弦>.943，每点≤.28修形仍不容近g；与y截止无关，已排受限输入不运行。
 
 整转平移的同一初形追加严格D0<.600（正余量测度控制全部弦），所以后继τ=.0600足够、δmat>.205、δE>.043；旧已启.066自然运行，非重换g或重付。
+
+[闭材料球的两极Green构造](results/R940C-a-bipolar-Green-function-for-the-two-spatial-directions-of-a-closed-material-sphere.md)：一径函数/一线性Green方程、全球正则图和精确三Gram残差；离散几何仍须同实体实际证明。
+
+[C24三次真实环境变形](notes/2026-11-30-r940c-actual-three-finite-spatial-boosts-and-the-held-out-rolling-pair.md)及直接全球Green四源：同原C g，官档15427582207，3真boost及新152坏标签保留，新独168，不授有限δE。
