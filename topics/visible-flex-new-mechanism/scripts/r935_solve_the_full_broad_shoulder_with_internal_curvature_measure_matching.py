@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import time
+import traceback
 import zipfile
 from pathlib import Path
 
@@ -131,7 +132,12 @@ def run(cfg,args):
                 while True:
                     try:candidate,information=measured('nonlinear raw finite updates and signed derivative checks',next,model)
                     except StopIteration:break
-                    oprec['models'].append(information);save()
+                    oprec['models'].append(information)
+                    if candidate is not None:
+                        shape,rq,aq=candidate
+                        oprec['models'][-1]['proposed_coefficients']=dict(grid=basis.name,radial_partition=rad.name,
+                            nangle=rules['angle_count'],spatial=shape.tolist(),radial=rq.tolist(),angular=aq.tolist())
+                    save()
                     print('RAW_NONLINEAR_PROPOSAL',level,it,information['method'],information['original'],information['selected'],
                           information['nonzero_weak_gauss_derivative'],flush=True)
                     if candidate is None:continue
@@ -183,6 +189,9 @@ def run(cfg,args):
     except (Budget,*FAIL) as exc:
         if pending is not None:commit()
         state['status']=('budget at ' if isinstance(exc,Budget) else 'unresolved ')+str(exc)
+        if not isinstance(exc,Budget):
+            state['unresolved_traceback']=traceback.format_exc()
+            print('R935_NONLINEAR_UNRESOLVED',state['unresolved_traceback'],flush=True)
     except Exception as exc:
         state['status']='failed '+type(exc).__name__+' at '+str(exc)
         raise

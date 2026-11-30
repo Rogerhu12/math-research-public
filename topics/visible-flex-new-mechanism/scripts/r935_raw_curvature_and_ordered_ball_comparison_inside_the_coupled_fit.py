@@ -19,13 +19,13 @@ class PhysicalPhases:
             p=grid.zero if beta==0 else Phase(S,d.grid,beta)
             self.phases.append(p)
             y,a=np.meshgrid(p.y,p.p+beta,indexing='ij')
-            self.fields.append(self.basis.matrices(y.ravel(),a.ravel())[:3])
+            self.fields.append(self.basis.matrices(y.ravel(),a.ravel()))
 
     def read(self,shape,near,limit,need_jac):
         basis=self.basis;zero=self.phases[0]
         rows=[];values=[];details=[];near_pairs=[];worst=-np.inf
         for phase,h in zip(self.phases,self.fields,strict=True):
-            change=rotate(np.stack([a@shape for a in h],axis=1),phase.beta)
+            change=rotate(np.stack([a@shape for a in h],axis=1),phase.beta)[:,:3]
             Y=phase.base.copy();Y[phase.upper]+=change;Y[phase.lower]+=change*MIRROR
             if phase is zero:
                 D,di=diameter_pair(Y[:,0]);tau=.03*D
