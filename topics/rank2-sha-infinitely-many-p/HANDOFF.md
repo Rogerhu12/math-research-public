@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:50:29 UTC，main d56ff3219ba49d24a03b799db1cf746a30a5cfad。
-私库：2026-11-30 23:50:34 UTC，main 21076c820c32b16ce764ffb225becdf31319f39d。
+公开：2026-11-30 23:59:32 UTC，main b2a384106a7e2e3f77a9edf09bc70461ff8c3045。
+私库：2026-11-30 23:59:39 UTC，main 3c56d8d9b10bbf07481574621d198bc9f5469b8c。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -60,8 +60,8 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 
 [此前完整交接与已推结论](HANDOFF-before-native-full-conductor-neutral-quadratic-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-one-original-genus-half-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[full-conductor-neutral-quadratic](results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)：第三标签首向量定为−aL0−bL1后，唯一全导中性ν=(a,b,1)具有非零偶二阶、radical为真负点Z；同一全P_R的integrated F两正一次及真Z二次使dual理想余商k[ε]/ε²，原orbit维p³−2。中性C的全WC核0、norm/pM_K恰Z，F仍只在L真point及D有限cohom。
-
-- 已证[three-label-old-plane-norm](results/R1084-the-old-plane-norm-of-the-three-label-coefficient-is-a-genuine-point.md)：选R2时真冻整T=Q_U+v0+v1+Z，其base交恰保护三维；对全部χ(R2)=0分支保每遗漏Dq并使整个faithful usual Sel局部零，双Artin因子/所有π费用/p² Fourier已付，Nu w在预定深度是真U点，随后w的每个R2完整local行另降一位为0。两束active新标签而漏旧块仍未付。
+- 已证[原同判别式半属](results/R1082-one-original-genus-half-and-its-frobenius.md)：同一−959最大阶两半属在真正Jacobian投影后给4YDη的明确整除子代表；旧无权D点非挠给本原Λ0，e(Sa,Fr a)=Λ0^(−χD(q)H′)。另选q使全水平标逐个SS且Fq²有理；真T3A=2B+C3保两条导3下行，e(Sa,c3)=Λ0^(2H′)。没有无限p分子非零宣称。

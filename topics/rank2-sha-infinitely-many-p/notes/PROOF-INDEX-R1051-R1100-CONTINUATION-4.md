@@ -225,3 +225,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：第三标签首向量定为−aL0−bL1后，唯一全导中性ν=(a,b,1)具有非零偶二阶、radical为真负点Z；同一全P_R的integrated F两正一次及真Z二次使dual理想余商k[ε]/ε²，原orbit维p³−2。中性C的全WC核0、norm/pM_K恰Z，F仍只在L真point及D有限cohom。 [完整证明](../results/R1084-full-conductor-quadratic-neutral-and-exact-three-label-original-orbit.md)。
 
 已证明：选R2时真冻整T=Q_U+v0+v1+Z，其base交恰保护三维；对全部χ(R2)=0分支保每遗漏Dq并使整个faithful usual Sel局部零，双Artin因子/所有π费用/p² Fourier已付，Nu w在预定深度是真U点，随后w的每个R2完整local行另降一位为0。两束active新标签而漏旧块仍未付。 [完整证明](../results/R1084-the-old-plane-norm-of-the-three-label-coefficient-is-a-genuine-point.md)。
+
+已证明：同一−959最大阶两半属在真正Jacobian投影后给4YDη的明确整除子代表；旧无权D点非挠给本原Λ0，e(Sa,Fr a)=Λ0^(−χD(q)H′)。另选q使全水平标逐个SS且Fq²有理；真T3A=2B+C3保两条导3下行，e(Sa,c3)=Λ0^(2H′)。没有无限p分子非零宣称。 [完整证明](../results/R1082-one-original-genus-half-and-its-frobenius.md)。
