@@ -76,6 +76,11 @@ def main(args):
            'core-config':archive/'core.json','raw-restart':rawfile,'tail-config':CONFIG,'outdir':field}
     if dn.hashfile(files['profile'])!='7f54c415fd4ef49004d437fb5e9431f32794764f811b3cddd1d6ac1877e94720':
         raise ValueError('Different prefix shoulder')
+    execute(record,files,field,Disk,events,source,parent,linear)
+
+
+def execute(record,files,field,Disk,events,source,parent,linear):
+    """Run and archive the original 97-boundary system on this supplied physical design."""
     src_command=record['command']
     flags=['amplitude','warp-reference','modes','angular','audit-angular','nodes','max-nodes','tol','bc-tol','physical-bc-tol']
     original=resource.previous.load_module
