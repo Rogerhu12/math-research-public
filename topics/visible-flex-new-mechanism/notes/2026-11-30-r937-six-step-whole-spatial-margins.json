@@ -1,0 +1,24 @@
+{
+  "scope": "Actual six accepted full-rotation steps only; the seventh shape has a new explicit displacement bound, computed separately.",
+  "run_id": 46333636223,
+  "job_id": 141568886977,
+  "head_sha": "7dc4b3f9d609357dff8b31d3f6bbaf50b88ff29b",
+  "artifact": {
+    "id": 15339066619,
+    "bytes": 228693,
+    "sha256": "2e5b0b8ff7011d2588955a897c6767a7e070f0afcf0cdc20ddc75fdc52fc06fd"
+  },
+  "actual_shape_sha256": "eb5173f28f4d0f30a93f897d0f617e9d24abe11a7175f762821da6155e23da21",
+  "complete_radial_angular_cells": 2592,
+  "canonical_terminal_intervals": 24,
+  "all_time_mixed_both_signs_both_orders": true,
+  "held_exceeds_three_tenths_diameter": true,
+  "grip_diameter_gate": true,
+  "held_lower": "8842248693830143722691093/9444732965739290427392000",
+  "spatial_table_sha256": "6a104f7b20c49b4bf95206dbf63ea6ae6f4e7f0a1131636ec7b2a19dcc12cec3",
+  "held_bands_sha256": "8eef7ab0b59ffbf21f47f3b4cb4e97fd0522b5563a3a355a23c689d65413cf90",
+  "moving_to_moving_verified": false,
+  "embeddedness_verified": false,
+  "whole_metric_verified": false,
+  "continuation": "Run 46332634611 produced the next accepted 1/32 on the unchanged six-step branch; its real coefficients are the start of the new compatible global polar solve. No conclusion for the old six-step shape is assigned to it without the new bound."
+}

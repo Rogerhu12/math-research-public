@@ -1,0 +1,35 @@
+{
+  "whole_grids": [
+    [
+      8,
+      37
+    ],
+    [
+      10,
+      47
+    ]
+  ],
+  "levels": [
+    [
+      12,
+      18,
+      2
+    ],
+    [
+      18,
+      26,
+      3
+    ]
+  ],
+  "maximum_control": 0.05,
+  "scales": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625
+  ],
+  "scope": "Keep the genuine six wide-join steps and the accepted arclength step. The full additional periodic Cartesian field is solved against the identical eight-angle metric. Acceptance tests two new material rules, both complete marked phase observations, and the complete-time sweep of those finite point sets. Further whole-parameter rolling and fixed-metric convergence are separate."
+}
