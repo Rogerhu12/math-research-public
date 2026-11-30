@@ -1,0 +1,253 @@
+{
+  "identity": "R935 complete two-dimensional nested cubic spatial solve on one circumference-protected R937 material",
+  "output": "r935-full-periodic-spline",
+  "seconds": 5220,
+  "cache_mb": 1200,
+  "base_rule": {
+    "degrees": [
+      1,
+      2,
+      2
+    ],
+    "harmonics": 3,
+    "angle_count": 23,
+    "radial_order": 2,
+    "edge_exponents": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "delta": 0.015625,
+    "edge_window": 0.0009765625,
+    "angle_offset": 0,
+    "target_angles": 27,
+    "winding": 0,
+    "physical_area_rule": [
+      4,
+      96,
+      0
+    ],
+    "calibration_window": 0.015625,
+    "strict_physical": {
+      "amplitude_width": "1/100000",
+      "difference_width": "1/100000000",
+      "reference_width": "1/4",
+      "derivative_width": "1/100",
+      "max_depth": 26
+    },
+    "area_windows": []
+  },
+  "circumference_nodes": 96,
+  "minimum_radius": 0.2,
+  "previous_ys": [
+    0.999949869661119,
+    0.0005948051865845377,
+    0.00011229560125983494,
+    0.0004777128962807295
+  ],
+  "directions": [
+    31339,
+    91357
+  ],
+  "signed_step": 0.00002,
+  "jac_tol": 0.00004,
+  "levels": [
+    {
+      "work": [
+        3,
+        13
+      ],
+      "ind": [
+        4,
+        17
+      ],
+      "holdout": [
+        5,
+        23
+      ],
+      "radial_intervals": 8,
+      "angular_modes": 8,
+      "radial_knots": [
+        0.03,
+        0.12,
+        0.86,
+        0.96
+      ],
+      "phases": 3,
+      "iterations": 5,
+      "goal": 0.000001,
+      "damping": [
+        [
+          0.012,
+          3
+        ],
+        [
+          0.003,
+          4
+        ],
+        [
+          0.0008,
+          5
+        ]
+      ],
+      "peak_weight": 24,
+      "curvature_warning": 0.8,
+      "curvature_target": 0.94,
+      "curvature_weight": 2.5,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.045,
+      "fractions": [
+        1,
+        0.5,
+        0.25,
+        0.125,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.00390625,
+        0.001953125,
+        0.0009765625,
+        0.00048828125,
+        0.000244140625,
+        0.0001220703125
+      ]
+    },
+    {
+      "work": [
+        4,
+        17
+      ],
+      "ind": [
+        5,
+        23
+      ],
+      "holdout": [
+        6,
+        29
+      ],
+      "radial_intervals": 16,
+      "angular_modes": 16,
+      "radial_knots": [
+        0.012,
+        0.986
+      ],
+      "phases": 4,
+      "iterations": 6,
+      "goal": 3e-7,
+      "damping": [
+        [
+          0.012,
+          3
+        ],
+        [
+          0.003,
+          4
+        ],
+        [
+          0.0008,
+          5
+        ]
+      ],
+      "peak_weight": 24,
+      "curvature_warning": 0.8,
+      "curvature_target": 0.94,
+      "curvature_weight": 2.5,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.045,
+      "fractions": [
+        1,
+        0.5,
+        0.25,
+        0.125,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.00390625,
+        0.001953125,
+        0.0009765625,
+        0.00048828125,
+        0.000244140625,
+        0.0001220703125
+      ]
+    },
+    {
+      "work": [
+        5,
+        23
+      ],
+      "ind": [
+        6,
+        29
+      ],
+      "holdout": [
+        7,
+        37
+      ],
+      "radial_intervals": 32,
+      "angular_modes": 32,
+      "radial_knots": [
+        0.004,
+        0.995
+      ],
+      "phases": 5,
+      "iterations": 8,
+      "goal": 5e-8,
+      "damping": [
+        [
+          0.012,
+          3
+        ],
+        [
+          0.003,
+          4
+        ],
+        [
+          0.0008,
+          5
+        ]
+      ],
+      "peak_weight": 24,
+      "curvature_warning": 0.8,
+      "curvature_target": 0.94,
+      "curvature_weight": 2.5,
+      "column_floor": 1e-8,
+      "ridge": 0.0005,
+      "linear_tol": 2e-7,
+      "lsmr_steps": 135,
+      "displacement": 0.045,
+      "fractions": [
+        1,
+        0.5,
+        0.25,
+        0.125,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.0078125,
+        0.00390625,
+        0.001953125,
+        0.0009765625,
+        0.00048828125,
+        0.000244140625,
+        0.0001220703125
+      ]
+    }
+  ],
+  "prior_run_on_explicit_push": null
+}

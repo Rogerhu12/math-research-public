@@ -473,3 +473,7 @@
 ## R938：全长硬端开扇的所有跨角法球
 
 [完整证明](results/R938-a-full-hard-end-sector-with-both-normal-balls-for-every-cross-angle-pair.md)。真实完整经线的中央直段足够长，Bishop横向框在其中转接并保持严格曲率余量；两个小反号脉冲允许在同一已验证物理带内精确校正各经线长度。由近对凸图和远对紧致余量得到整个正宽扇形所有角点对、两序和两符号半径 $3/25$ 法球，并保原两端开硬领与 $E=1$。这与轴上三Gram的横向选择是不同输入，不能直接合并为同一个全解；两个扇形之间和整壳仍待求。
+
+## R935：同一新材料的全二维空间与任意绕圈长度下界
+
+[完整证明与实际算法](results/R935-whole-core-periodic-C2-spatial-fitting-on-the-fixed-circumference-material.md)。角一形式延拓穿过全部真实翼，给两硬盘之间任意绕一周的曲线长度至少 $2\pi/5$，在Loewner容差下为 $2\pi\sqrt{1-\eta}/5$。固定新M上的周期三次Cartesian张量空间保硬端二jet并在C²中稠密；所有列一起求实际三Gram、曲率与法球步，第三网另检。后继读取run46327585451自然结束时实际接受的有序坐标图和空间增量，核对同一frozen SHA；本次安装不重新零形起算，方法稠密性不替代真实收敛与连续几何证明。
