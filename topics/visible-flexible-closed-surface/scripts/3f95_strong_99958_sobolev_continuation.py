@@ -148,6 +148,25 @@ def solve(o):
         base=max(old)
         spectral_margin=nest.spectral_roundoff(D,o.rational_bounds,base)
         if level==0:
+            # A finer radial basis on the same .72 support cannot change a
+            # marked position whose original coordinate lies beyond that support.
+            # The last block also controls that the cylindrical endpoint is retained.
+            w=kernel.wall(q)
+            full=np.arange(D.bounds[0],D.bounds[1])
+            profile=[]
+            for left,right in ((0.,.095),(.095,.36),(.36,.72),(.72,.82),(.82,.92),(.92,1.00001)):
+                ix=full[(D.t[full]>=left)&(D.t[full]<right)]
+                if len(ix):
+                    i=int(ix[np.argmax(w[ix])])
+                    profile.append(dict(t_range=[left,min(right,1.)],peak=float(w[i]),t=float(D.t[i]),u=float(D.u[i]),
+                                        radial_and_derivative_zero=not bool(np.any(D.r[i]) or np.any(D.dr[i]))))
+            fixed=full[~(np.any(D.r[full]!=0,axis=1)|np.any(D.dr[full]!=0,axis=1))]
+            if len(fixed):
+                i=int(fixed[np.argmax(w[fixed])])
+                emit("actual-physical-position-fixed-outside-the-optimization-support",
+                     peak=float(w[i]),t=float(D.t[i]),u=float(D.u[i]),window=[0.,F.cap],
+                     actual_input=digest(selected),normalized_components=q[i].tolist(),
+                     full_canonical_profile=profile,qualification="point observation on the nominal finite field")
             emit("Sobolev-independent-ring-target-diagnostic",**ring.measure(D,q))
         prior,_=meter.prepare(W)
         emit("Sobolev-actual-parent",level=level+1,field=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
