@@ -410,3 +410,16 @@ Root read the original literal sparse partial-clone/pull commands, public diff a
 | 46371936508 / 141690542876 | 07:12:36 / 342e64324d42b48a4fde033b53f15755848166ee | 07:13:13 / 7f126fa5547a98a1c2d7fae2163458327dae52a4 |
 
 Root separately fetched QUEUE at all exact private HEADs. The older blob is d324b893fc70c6936316ca49fb86466113ca1a40, both newer blobs are95e01020221a67599ce9f4cc46b38d1e1f8c2b4c; the topic remains in progress under the current session. The b33 proof succeeds completely. The first time run accepts its f7 input's actual64 group before a96 evaluation error; the corrected next run accepts its own9b input's32/64/96 sequence. Their fixed metrics are different and are not merged into one refinement claim. Latest fully read actual dual pulls: **07:12:36/07:13:13 UTC**, next deadline **08:12 UTC**.
+
+## R382-complete-initial-metric-rank-actual-pulls
+
+根直接读run46373249560/job141694748261完整stdout。双库均实际partial/sparse clone与literal pull --rebase；公库对已读基线e7e2f793逐字执行两README diff，私库准确README blob门通过。
+
+- 2026-11-30T07:23:05.1586448Z public HEAD 72946cb923960e8197044e18fd8b5600ec6ac62e
+- public root README 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+- topic README e2318baaa5a03c730200c26500ea2ddea7de7615
+- 2026-11-30T07:23:55.5065275Z private HEAD e5f24eb41e8139fc48594dbd146aa3b9c149b108
+- private root README 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+- 根另直接读取这个准确private HEAD的QUEUE.md，blob95e01020221a67599ce9f4cc46b38d1e1f8c2b4c；本题仍Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29进行中。
+
+三README与已读规则相同，故无新差异要读。最新小时期限推进到2026-11-30 08:23 UTC。根07:39再次实际尝试本机pwd，仍返回No usable execution environment；没有把API读取冒充literal git。继续原§8已授权的小文本API路线。
