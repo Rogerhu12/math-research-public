@@ -726,3 +726,9 @@
 - 回读R1554.2的4r及d₀共轭，原六维壳仅3n+2j=p，无h_p项；j的积分因子已进ξ^(2p−1)。R1593原Π/δ₂/C_H和全部幂基给P2/P3双向式，不把单行V比例代完整判据。
 - R1613已推a2d07c288d1f542e6150c3b5f59814bed29b8d15，H/open前态逐字保留。更新ci/rule-sync-request.json触发公开Actions只读真实pull；此刻已确认的最近pull仍21:48:07，待日志后记录新头及两README差异。
 - 本文纸证无数学程序；继续V(r)指定失配、whole首p源及原四Selmer提升，母范数零/全部旧零支保留，O0–O6全OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：22:31真实pull与规则检查
+
+- 公开Actions run46527942676/job142233886386确认22:31:32真实部分clone/pull成功，头bc97998742bb9d3d13cc3d41036368f56aa79f3d；距上一实际pull43分25秒。已亲读日志中的两README空差异，baseline a2d07c288d1f542e6150c3b5f59814bed29b8d15；两个规则blob未变。
+- 全topic元数据108243180字节、12881 blobs，所有MD小于100KB。22:35原生复试仍无执行环境，旧本地副本不冒充已合并。细节见[回执](notes/2026-11-30-actions-rule-pull-receipt-2231.md)。
+- R1612已推bc97998742bb9d3d13cc3d41036368f56aa79f3d。继续实际原P2失配、全v₂/Hecke源、同Z双扭原Selmer；O0–O6全OPEN，不以阶段结果收尾。
