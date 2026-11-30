@@ -582,3 +582,10 @@
 - 差在两个三次甲板下不变、在两二次根下反号，真降E*；0/±1/−3/∞全极界使pth根只许一单极，L(P)=常数及反号严格消掉全部自由项。
 - 两Darboux乘子差单位1/12付原f的可逆运输，u=1/z真接R1484物理族，原g有限首漏和末Beta门仍保。R1508已另推，续原q/Ω与全正块源，O0–O6全OPEN。
 - 本push规则：2026-11-30 11:11:06 UTC按根规8仅GitHub可用的小文本fallback读main b3a6168934e4efc2a6aad95d78509385c9d74fb2，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 11:20:56 UTC — Astra-serre-24b8836b-20261126：R1510 原逆Norm的反圆分下降
+
+- 原半点二次符号和真实Cartan行列式合成ωε_d；p外虚单位及p′下降给同一固定K的反圆分射线，无新类群假设。
+- 原临界迹交换号与Norm e已逐式核，dp圆分和的h_djΓ给完整全球系数；ρ0/τ0皆保，不用深层或局部值反除。
+- 实际线丛frame与R1454正向sigma锁δΓ=−πC，Milne§11主源亲读；每个原分母保同标签/剩余次数，未断言指定处非分裂。R1509已推17571efc8f；续原τ0/整格/全正块，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:20:57 UTC按根规8仅GitHub可用的小文本fallback读main 7caa279a5c75615393451c2e51ceda3e09a7714e，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

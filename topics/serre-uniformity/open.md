@@ -22,6 +22,8 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 ## O0：原一般p、固定四点与全局门
 
+[R1510](results/R1510-original-inverse-norm-halfpoint-packet-and-anticyclotomic-ray.md)原R+V的逆Norm包以ωε_d角色真实下降至固定K的p外未歧反圆分线，临界迹与Norm e锁c_U=−4ejρv_R S_K/Γ^p。dp圆分单位给全球比例，不反除ρ；实际Weil下降首项锁δΓ=−πC。每个ℓ|Z保同v*/S、p/π和剩余次数；ρ0则全球pth，ρ非零仍不保证指定处不分裂。
+
 [R1508](results/R1508-original-three-reciprocal-slopes-on-the-four-half-points.md)真实∂^(p−1)X的整常数归一给Λ(X³)=原D_p(X)/2；三全k斜率同零iffΛ(X³)+X^p mod原D_A为常数，两个Q±及实际双/三同源锁全部常数并接K_p(P)。R1439原纯半点行给τ(ρ₁−ρ₂)=0；τ≠0时反迹斜率准确−1/n_p，唯一M与旧两偶行共享。τ0保四点余式、K_p及完整两扭行，未得统一排除。
 
 [R1505](results/R1505-original-fixed-rational-Coleman-units-on-the-two-twisted-curves.md)固定𝔡挠点的h≤27多项式D_T=E+r_iZO₁给原E_i/K₀上的真实有理F̃_i，首导u_i/θ。其每个非零p^n挠值在全部有限位均为全局单位；支撑及O归一严格付坏2/3/d，不靠modp范数。第一逆标签投影恰原W/2；奇深槽全由Newton有限递推和不变时间读取。精确[-p]分布及原始点完整局部轨给整塔域Norm，不把范数相容代原ℓ|Z的非分裂。
