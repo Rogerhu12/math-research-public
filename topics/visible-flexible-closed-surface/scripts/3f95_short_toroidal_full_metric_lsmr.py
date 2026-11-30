@@ -145,16 +145,18 @@ def system(peak,p,shape,quality,power,fixture=False):
     nr=(1 if fixture else 2)*spans;nu=quality
     t=(np.arange(nr)+.5)/nr
     u=(np.arange(nu)+.5)*np.pi/(3*nu)
-    fields=[np.empty((nr,nu,3)) for _ in range(2)]
+    keys=peak.A.K[1:3] if fixture else peak.A.K
+    fields={key:np.empty((nr,nu,3)) for key in keys}
     for i in range(0,nr,10):
         for j in range(0,nu,64):
             si,sj=slice(i,i+10),slice(j,j+64)
             jets=peak.X.field(p,t[si],u[sj])
-            for dest,src in zip(fields,jets[1:3],strict=True):dest[si,sj]=src
+            for key in keys:fields[key][si,sj]=jets[peak.A.K.index(key)]
     g=np.concatenate([p.frozen(t[i:i+16]) for i in range(0,nr,16)])
     rr,rs=[csr_matrix(peak.D.base.radial(t,spans,a)/p.port.length**a) for a in (0,1)]
     # The model uses CSR for the six nonzero quintic radial controls per row.
-    jac=MetricJacobian(rr,rs,*fields,g,modes,power)
+    jac=MetricJacobian(rr,rs,fields[1,0],fields[0,1],g,modes,power)
+    jac.physical,jac.target=fields,g
     return t,u,jac
 
 
@@ -180,6 +182,21 @@ def original_tangent_check(peak,p,t,u,jac,co):
     return float(err),jac_error
 
 
+def physical_ray(peak,p,t,u,jac,h):
+    delta=peak.X.eval_delta(h,p.port.length,t,u)
+    cases=[]
+    for a in (0.,1.,.5,.25,.125,.0625,.03125,.015625):
+        position={key:old+a*delta[key] for key,old in jac.physical.items()}
+        obs=peak.wall.B.torus.observe_field(p.port,peak.A.JetView(t,u,position),None,jac.target,.115)
+        cases.append(dict(factor=a,peak=obs["gram"],at=obs["peak"],K=obs["k"],K_at=obs["curvature_peak"],
+                          W=obs["support"],violations=obs["geometry_violations"]))
+    root=cases[0]
+    allowed=[r for r in cases[1:] if r["peak"]<root["peak"] and max(r["violations"].values())==0.
+             and r["K"]<=max(8.615,root["K"]-.000015)]
+    best=min(allowed,key=lambda r:r["peak"]) if allowed else None
+    return (best["factor"] if best else 0.),cases
+
+
 def directions(peak,p,shape,fixture=False):
     modes=(shape[1]-2)//3
     desc=[(a,3*k) for k in range(modes+1) for a in range(3) if k or a!=1]
@@ -196,6 +213,13 @@ def directions(peak,p,shape,fixture=False):
         if not np.all(np.isfinite(h)) or info["linear_weighted"]>info["original_weighted"]*(1+1e-8):
             raise ArithmeticError(("Invalid full-dimensional metric correction",info))
         audits.append(info)
+        if not fixture:
+            scale,cases=physical_ray(peak,p,t,u,jac,h)
+            info["true_ray"]=cases
+            info["prescreened_factor"]=scale
+            if scale:
+                info["prescreened_index"]=len(columns)
+                columns.append(scale*h)
         # The true physical optimizer can select signs and amplitudes for the
         # complete position and four disjoint groups, including modes 36..92.
         for lo,hi in [(0,modes),(0,4),(5,14),(15,35),(36,modes)]:
