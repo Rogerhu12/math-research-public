@@ -7,6 +7,15 @@ import numpy as np
 HERE=Path(__file__).resolve().parent
 sp=importlib.util.spec_from_file_location('chart',HERE/'3f95_short_toroidal_chart_strain.py')
 X=importlib.util.module_from_spec(sp);sp.loader.exec_module(X);A,B,D=X.A,X.B,X.D
+def original_grids(p,spdir,s):
+ hg=next(q for q in map(json.loads,(spdir/'spectral-96/accepted.jsonl').read_text().splitlines()) if q['field_sha']==s['child'])
+ wide,_,ang=B.torus.grid(139,631,p.port,True)
+ rings={.045906474820143886,.16101438848920863,hg['common']['peak'][0],hg['training']['peak'][0]}
+ rings.update(q['at'][0] for q in s['comparison']['independent_full_circle'][:2]);nu=s['comparison']['dense_matched_circles'][2]['angular']
+ ht=np.unique(np.r_[0.,1.,np.linspace(0.,.225,122),(.533+np.arange(97))/97])
+ hu=np.unique(np.r_[0.,np.pi/3,(np.arange(233)+.417)*np.pi/(3*233)])
+ sets=[('parent_training',*A.coefficient_grid((48,27))),('child_training',*A.coefficient_grid(A.SPACE)),('original_common',*B.common_grid(p.port)),('independent_full_circle',wide,ang),('dense_matched_circles',np.array(sorted(rings)),2*np.pi*np.arange(nu)/(3*nu)),('holdout',ht,hu)]
+ return sets
 def main():
  ap=argparse.ArgumentParser(description=__doc__)
  for k in ('archive','manifest','data','out','position','searched'):ap.add_argument('--'+k,type=Path,required=True)
@@ -29,13 +38,7 @@ def main():
  promoted=np.asarray(result['history'][-1]['true_integrals'])
  if promoted.shape!=(3,) or not np.allclose(measured[1.],promoted,atol=2.e-12,rtol=0.):
   raise ArithmeticError(('Full physical position changed before the integral audit',measured[1.],promoted))
- hg=next(q for q in map(json.loads,(spdir/'spectral-96/accepted.jsonl').read_text().splitlines()) if q['field_sha']==s['child'])
- wide,_,ang=B.torus.grid(139,631,p.port,True)
- rings={.045906474820143886,.16101438848920863,hg['common']['peak'][0],hg['training']['peak'][0]}
- rings.update(q['at'][0] for q in s['comparison']['independent_full_circle'][:2]);nu=s['comparison']['dense_matched_circles'][2]['angular']
- ht=np.unique(np.r_[0.,1.,np.linspace(0.,.225,122),(.533+np.arange(97))/97])
- hu=np.unique(np.r_[0.,np.pi/3,(np.arange(233)+.417)*np.pi/(3*233)])
- sets=[('parent_training',*A.coefficient_grid((48,27))),('child_training',*A.coefficient_grid(A.SPACE)),('original_common',*B.common_grid(p.port)),('independent_full_circle',wide,ang),('dense_matched_circles',np.array(sorted(rings)),2*np.pi*np.arange(nu)/(3*nu)),('holdout',ht,hu)]
+ sets=original_grids(p,spdir,s)
  alphas=[0.,1.,.75,.5,.25,.125];rows={a:[] for a in alphas}
  for idx,(name,t,u) in enumerate(sets):
   st={a:[0.,0.,0.,9.,9.,0.,0.,[0.,0.]] for a in alphas}
