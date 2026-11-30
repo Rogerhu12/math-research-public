@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：e59a0603f9823bcf15f776ad7c1ea3fee4c970c6**（2026-11-30 12:55:27 UTC；本地真实pull后两README差异为空）。最后成功真实pull为 **e59a0603f9823bcf15f776ad7c1ea3fee4c970c6，2026-11-30 12:55:27 UTC**，本地新部分clone实际pull --rebase main；两README差异空。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：abb6611d18b78f552a305314a5e4523da7317bc1**（2026-11-30 13:14:15 UTC；API compare 99提交/116文件，两README无差异；不计pull）。最后成功真实pull为 **863d91c32c811810e3ff42bf660f4c1b54761545，2026-11-30 13:04:03 UTC**，终端输出已确认；13:07后环境失联，API读取不计pull。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI /tmp/serre-24b8836b-20261130g/repo：新部分clone仅根README/本课题；工作挂载满后仅移本会话文本与clone到/tmp。现终端真实pull，每次至少逐小时；非FF立即pull --rebase再推至成功。历史环境失效与API检查详见前态，API从不冒称pull。root独占main，代理只给blob；PAT只CLI；数学只公开Actions。本地/V8仅文本/git/metadata，新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
+执行环境：13:07后终端断开且复试无可用环境；原/tmp/serre-24b8836b-20261130g/repo的R1530未确认本地状态，远端核无本条后按根规8小文本API继续，恢复后先查本地再真实pull。非FF立即读新头、核规则差异并重建到成功，force=false；API不冒称pull。root独占main、代理只给blob，PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-short-trace-and-oriented-rays.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-physical-trace-adjoints.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -28,11 +28,13 @@ R1510 同Weil标记锁δΓ=−πC及固定K反圆分线；ρ0时全球pth，ρ�
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1530](results/R1530-original-two-full-kernels-three-isogeny-adjoints-and-complete-pairings.md)原HT₁=J_n、HT₂=Z经同一四次迹落物理Jacobi的N/N−2两层，非齐次top为unit；两单边伴随以完整t⁻ᵖ原函数与两端严格锁定。一般乘积保持四升点之迹，给两个指定配对的全部SS与两CM公式(6)，并保T₂的真实低端k阶。独立像和额外测试单位均不证明两原读数不共零。
+
 [R1527](results/R1527-original-three-isogeny-short-binomial-square-and-five-marked-nodes.md)原三对应Hasse平方精确为J₀Σbinom(n,h)²s²ʰ；同一D的Laurent支撑两边均短于p，真实端D(−1)=0锁唯一常数。完整p槽化为短正部的三个读数，η±确由Frob对换。原固定前缀/P2与五个P3节点给含χ≠0的精确商空间判据；三阶子式非零足以排原门，未证全p必非零。
 
-[R1525](results/R1525-original-physical-three-isogeny-traces-and-ramified-p-slots.md)同一物理三同源的四次迹F为degree2p−1整多项式，全部Hasse权与Fricke相位保真。B1的p槽保不分歧/三分歧两臂及9/128真CM常数；原M同迹给全P3节点，伴随迹运输P2有界primitive。三个有理原节点共χ消W(β±)得式(8)，未证一般不相容。
+R1525 原四次迹F与P2伴随、真9/128 CM常数及全p/2p槽保；三个原有理节点共χ给式(8)，未证不相容。
 
-[R1523](results/R1523-original-actual-first-p-derivative-and-full-marked-Cartier-images.md)实际sharp Jacobian/p=h⁻²锁首p导数，源Yᵖ⁻¹DY保留。一次完整B线Cartier准确为X⁻ᵃ(𝒥_E−β₀BE′)+J_MN_μ−χN_T，整提升补偿严格消去，全部SS/B0与P3双向。J_∞真实抵消无穷simple槽；P3后二次像仅−χr_T dlog(B−1)，r_T不预设unit，未由高端极排原门。
+R1523 actual sharp Jacobian/p=h⁻²锁完整首p导数及源Yᵖ⁻¹DY；一次Cartier全SS/B0与P3双向，真J_∞抵消无穷槽。P3后二次像−χr_T dlog(B−1)，r_T不假非零。
 
 R1521 原actual sharp商的y₁/H_Yᵖ保R_E、γ与立方根补偿；P3 iff减χZ_can后全SS/−Q主部消去。Q真最高极p²+p+1的单位及O的p−1极不排原门；这与R1517另构函数有别。
 
@@ -60,5 +62,5 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-本轮已推R1519 ab4d72b2ca、R1516 8108e2cda8、R1521 ec038110b9、R1522 6eef3bcf6e、R1523 c3f3da0394、R1524 d1ff5d422e、R1520 64ea525f51、R1525 efddf32c03、R1526 ce546d6908；R1527 09ff5edccf已推，R1529本条登记。此前pins见逐字前态。
-global续R1528原fixed-P wholeΩ，实付同一frame；O1 R1530真两核迹/有限伴随/两原全SS行待根核，续R1532同一last-safe C及不相消；O2续R1531固定第三域与真除点根的同Z互反/下一p读数。O0–O6全OPEN，继续原全门，不等阶段回复。
+本轮已推R1519 ab4d72b2ca、R1516 8108e2cda8、R1521 ec038110b9、R1522 6eef3bcf6e、R1523 c3f3da0394、R1524 d1ff5d422e、R1520 64ea525f51、R1525 efddf32c03、R1526 ce546d6908；R1527 09ff5edccf已推，R1529 540ab481b1已推，R1530本条登记。此前pins见逐字前态。
+global续R1528原fixed-P wholeΩ，实付同一frame；O1 R1532全局正则化adjoint D_C待根核，续R1533全正块的真实非零测试可达性；O2 R1531固定第三域/真除点根的同Z互反待核，续R1534全部零支的原全局门。O0–O6全OPEN，继续原全门，不等阶段回复。
