@@ -179,3 +179,4 @@ root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clon
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 8c3aede8c58910abd34bb45ebedf842cf95bd803
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull 536754fcc95181efd8650a803cfc7725c0f1aa1c
 <!--run153-r1193-whole-fixed-metric-signed-sheets-->153 [实测](notes/run153-r1193-whole-fixed-metric-signed-sheets-46484021258-1.json) 双README真pull 7f8ec9ac8fae915b00da944481df487bfe92d153
+<!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 0c16eda9dccacb92f08b76555ff5dc47f378ca7c
