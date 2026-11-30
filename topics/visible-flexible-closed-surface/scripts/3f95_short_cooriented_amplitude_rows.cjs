@@ -9,7 +9,10 @@ if(blob!=="dbc32c9f821878c76c69a273ca2702a21a7c19d0") throw Error("cooriented po
 const needle = "return {sample,t,rawRim:rim,rawLongitudinal:Uint};";
 if(source.split(needle).length!==2) throw Error("coefficient accessor");
 const box = {exports:{}};
-const body = source.replace(needle,"return {sample,t,rawRim:rim,rawLongitudinal:Uint,coeffs:y=>out.get(key(y))};");
+const lifted = source.replace(needle,"return {sample,t,rawRim:rim,rawLongitudinal:Uint,coeffs:y=>out.get(key(y))};");
+const floor8 = process.argv[4] === "--floor-eight";
+const body = floor8 ? lifted.replaceAll(".0025*v.bias",".008*v.bias").replace("angularWing,{order}","angularWing,{order,floor:.008}") : lifted;
+if(floor8 && (lifted.split(".0025*v.bias").length!==3 || lifted.split("angularWing,{order}").length!==2)) throw Error("floor-eight parent identity");
 Function("require","module","__dirname",body)(require,box,__dirname);
 const first = require("./3f95_strong_unequal_packet_cooriented_first_moment.cjs");
 function cuts(){
