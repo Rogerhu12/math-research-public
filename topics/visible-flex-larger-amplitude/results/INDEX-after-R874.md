@@ -331,3 +331,5 @@
 - [R1154](R1154-closed-spatial-incidence-reversal-with-a-subunit-full-shape-operator-and-a-signed-unit-normal-product.md) 真实闭空间圈的完整形算子小于1与有正宽的单位正常乘积。
 
 - [R1155](R1155-a-unit-speed-neutral-rail-on-the-R1152-sphere-improves-the-whole-metric-with-a-signed-tenth-diameter-tube.md) 同R1152原度量上的完整中性轨改进及真实全相厚度。
+
+- [R1157 — actual fixed-width asymptotic transverse constraint](R1157-a-bounded-curvature-full-width-limit-has-a-sharp-asymptotic-transverse-constraint-at-the-actual-R1154-station.md)：同g真C1,1/整平面吹起给|V|≤√−K，排R1154特定平面宏极限，非所有3D或单频1ppm。
