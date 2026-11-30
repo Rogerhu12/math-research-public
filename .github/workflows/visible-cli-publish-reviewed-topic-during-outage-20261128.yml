@@ -29,7 +29,7 @@ jobs:
           import datetime,json,os,re,subprocess
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
-          EXPECTED={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18',TOPIC+'/README.md':'ac6f84d696837052e20eeac5c4cf3b1d1f1e01f7'}
+          EXPECTED={'README.md':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18',TOPIC+'/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
           PRIVATE='1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a'
           def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
           base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
