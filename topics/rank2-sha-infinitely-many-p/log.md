@@ -245,3 +245,6 @@
 
 - 2026-11-30 06:09:53 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表球向量与有理差分边界。根逐项核a11=0球递推、smooth任意translate的几何衰减、泛函值5/6、全非回溯路径归一化−8/11、Gram正性及共同cusp原函数周期零后的C(W)独立。保全真实Pic质量及原单中心缺口。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开32d706e3293fc0428143586acd788f737e25b60d、私库4c2aa44ef706f4ae9bd8a5c463ce65f100826a86，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 06:09:52 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:12:19 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表两个例外角整张量及自对偶来源限制。根核O[ζp]整格/dual/norm、全H-Tate序列、真389箭与diamond、Ki全部offdiag根号、零因子群环内平方理想，并核Prasad原Theorem6而非误用Lemma6。严格限定真正整族与共同外部向量，未付全局乘法标量。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开17af1263466780bba7548efb9c0e1254af6c25dc、私库fef62cd4065c69c59a49659fd7f6d06826b84fb0，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:12:18 UTC；执行端均不可用，未执行成功。

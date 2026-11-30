@@ -416,3 +416,6 @@
 
 
 **R1082：固定norm11 Hecke差分不能有限层还原原球向量**：绝对收敛h不变泛函在v上为5/6，故v不在(h−1)像；完整三步平均仅给−8/11v并更换所有CM中心。真实primitive的有限δ-shifts与1在C(W)上线性独立，由严格正Gram核和共同cusp抛物周期证明；不能套未有的有限有理q差分模。原低阶非零仍欠。 [完整证明](results/R1082-spherical-fixed-hecke-difference-boundaries.md)。
+
+
+**R1084：例外非裂角的整恒等张量与自对偶来源边界**：O[ζp]的End-Tate商有单位Id，而分离H不变量纯张量是norm；原目标normalizer为负。真实389箭使signed Id的号为−χK(389)，K−43错号，Ki的所有指定offdiag Rankin因子零。真实整族的C(U,V)在(U−V)，K−43在其平方；不以局部单位trace代全局乘法标量。 [完整证明](results/R1084-exceptional-torus-identities-selfdual-boundaries.md)。
