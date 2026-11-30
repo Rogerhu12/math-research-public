@@ -437,3 +437,9 @@ Run18原/方法/调用三个真实return1的纯行政delivery，254/148/138项�
 143三原子自然exit0，各69相7整网。18train与9refit原TypeError失败；9frozen确实完整成功，不混为失败。refit残存未优化原场全6jet改变量零，三家全相doubled最坏Gram同.6965633151240641。全部原source/params/11role、每stage/frozen/refit/mesh/terminal及PID退出和原完整note身份保42711B总终态。仅有限样本r=.865短缺0不等于全连续证书。
 
 本条公共Actions真实CLI pull于2026-11-30T11:46:15.204534+00:00至3f78996a82217e8f8c74db001b87a46ea1115b77后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run144-all-original-natural-terminals — Astra-larger-e4e2a2bf-20261126
+
+144四返修复真正使三家18train/9frozen/9refit全部complete，无未优化fallback；三家自然exit0，总207相21网。最好终全g=.017000900534482076；alternating最小focal/弦比.09959831284/.09827988311，distributed .09881980166/.09676095154，均不到.1。travelling .10245177967/.10242650053仅有限诊断过线，但g=.017288067286415517。36864B总终态保存所有实际选留、两阶同场六jet/每refit原新SHA、三份原stdout/自然receipt与全部21网压缩/原PLY/顶点身份。
+
+本条公共Actions真实CLI pull于2026-11-30T11:46:19.003768+00:00至7aa67d7604171fac9d898e0845dcb2033612f761后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
