@@ -85,3 +85,5 @@
 - [R1091 加长闭侧壁上的四条完整等距返回带](R1091-four-finite-width-isometric-returns-with-a-full-circumferential-dwell-and-two-clamped-ends.md)：完整原范围；未声称课题全部标准。
 
 - [R1090 同一非圆闭壳的有符号经线再分配与完整角回归](R1090-signed-meridian-redistribution-and-the-complete-angular-return-on-a-noncircular-closed-shell.md)：完整闭短场与分列精确；同场三Gram和精化仍缺。
+
+- [51项可再生行政输出的源、固定参数、run与原SHA](../notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)：按根§15退输出副本；科学原件和18项原参数/诊断保留。
