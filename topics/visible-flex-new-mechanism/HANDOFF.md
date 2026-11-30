@@ -22,10 +22,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 ## R935：固定800b的独立真实分支
 
-固定800ba02b…e89bb、96片turn、中央弧长6/5。H21修复仍48、H22仍43，旧费用/全部真实坏点沿open及notes，不重做、不跨支相加。
-[H23独立49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md) 46485032592为1/3、11471unit/2953164966769ns、官档15412154533；独η.77442333、κτ1.56325、球−.0718282。
-[H24另一49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md) 46494784416为1/4、12757unit/3263573172813ns、官档15421020005；独η.77160830、κτ2.01833、球−.03423934、有限材料比.13093445。两真49可在共同材料点作新实体，不能平均异点残量。
-[H25从H23的六候选](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns、官档15419541074；仍H23真49，有限材料比.10479856；全步虽约.32但η18.4/κτ>10⁵，真实拒。
+固定800ba02b…e89bb、96片turn、中央弧长6/5。H21修复48/H22仍43；[H23独立49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)官档15412154533，κτ1.56325；[H24另一49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)官档15421020005，κτ2.01833。两者各1步，原η/球/费用及共点残量见notes/open，不能平均异点误差或合步。[H25](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns，官档15419541074，仍H23真49；大幅试η18.4/κτ>10⁵拒。
 
 [Gauss全腰初领](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)不授完整肩；球扭/端矩/共同六迹/四仿射独立mark条件保留。[两帽独轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)给有限空间跨群全β球和同标签两腿导，δE≤5/4096+3e−15；当前标距区间含零未证正。
 [两圈精确幅与真腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修：原box放不下当前800b凸平腰。真非中心对称腰帽弦/整个真实D可引导位姿，同g/全曲率/reach和δE均仍须同体成立。
@@ -38,6 +35,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [两支真返回](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md) 46494160368原g加2/新g加1，112832352084ns，官档15411849296；104角η.239348/.626626、侵球.0130086/.00283277。72角漏球，旧宏值不冒δmat。
 [整壳弯曲零步](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md) 46499257699两支0新增、122623845705ns，保原侵球对，无连续材料上界。
 [静止g*的二次空间起步](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)从同真F0、同g*零动族作全壳U/V，真实Gauge/二阶Gram/四次整时比较。引用R1073，有限η新界表明固定N二次段不能宏幅收敛；三源仅作启动，后继需增加真时间段或非多项式框。原两g历史不合并。
+
+[B11静止支真实首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077/job142157962363独立1空间0图、38356094097新ns，官档15421001792/41161B/SHA c1447fe6…。13416标签整时浮点Bernsteinη.00418056451，κτ.87519531、球缺3.14e−15；650同标签有限幅[.00337892370,.00339710771]，下界/采样D=.000329879。初相同X，浮点η6.66e−16；远未宏幅/1e−6，不与旧B两支合步，后继从该真末态继续多段。
 
 ## R940C：固定宽帽收腰g与完整真19体
 

@@ -81,6 +81,8 @@ B11六源采用真实官档15408949691完整恢复11空间/3图。原B g与一�
 
 [B11真F0度量的静止起步与二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)：固定同g*、F0逐点不变，从静止族作真实全壳U/V启动，六刚体Gauge/真实二阶补偿、四次整时Gram和两手性材料界。精确多项式刚性引用R1073；新增有限η界δmat≤N Rg B(η)，固定二次段数不能宏幅收敛，后继须增长真实时间段或用非多项式框。三件科学源只作低能非零起步，旧两g支不相加。
 
+[B11静止支真实首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077/job142157962363独立1空间0图、38356094097新ns，官档15421001792/41161B/SHA c1447fe6…。13416标签整时浮点Bernsteinη.00418056451，κτ.87519531、球缺3.14e−15；650同标签有限幅[.00337892370,.00339710771]，下界/采样D=.000329879。初相同X，浮点η6.66e−16；远未宏幅/1e−6，不与旧B两支合步，后继从该真末态继续多段。
+
 ## 4. R940C：真十九步的完整自由盘与物理修形
 
 固定宽帽/收腰材料：L6.5、D=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²，H半径1.13。原 [精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)有 reach≥1.08、D<10.8、宏动0，不能代实际动族。
