@@ -1,6 +1,6 @@
 # 三支真实曲面：重建与渲染
 
-会话：Astra-render-5240f468-20261130。R373 上行冠与强主支已完成真实重建、静图及两端 STL；最新共同视角的动画正在复验，两个指定环面后继仍在重建，三支全部实际交付后才收尾。
+会话：Astra-render-5240f468-20261130。R373 上行冠、强主支和 R372 完整 Cartesian 后继 b33c43c9 已完成真实重建、静图及两端 STL；37adc 后继 3cb0f7ee 仍在重建，三支全部实际交付后才收尾。
 
 指定对象：R372 完整 Cartesian 后继 b33c43c9；37adc 支后继 3cb0f7ee；强主支完整度量2d9f9774与当前位置b02ccbaa；上行冠R373完整c4b3底座＋97ee增量。
 
@@ -31,3 +31,11 @@
 完整光滑族严格 $\delta_\mathrm{hold}/D>0.20573$，归一全 Gram 误差在 $[0.0003273960925193954,0.005879770096416683]$ 内；五网实测峰为 $0.0003249880267306088$。两端 STL 各 1,288,184 字节，12,883 顶点、25,762 三角面，17 帧的2,401个H顶点逐点不变。显示盘的平均高度求积项另小于 $9.4913\times10^{-6}$ 个坐标单位，不是整体网格误差。
 
 精确源文件、全部原回执身份及误差定义见 [strong/README.md](strong/README.md) 与 [strong/provenance.json](strong/provenance.json)。最新 PNG 与动画使用 [camera.json](camera.json) 的同一视角；从原已发布 HTML 无损恢复位置后，两端 STL 和完整位置载荷均逐字一致。
+
+## 已交付：R372 完整 Cartesian 后继 b33c43c9（R381）
+
+[同视角三时刻 PNG](torus/r372-cartesian/surface.png) · [17 帧自包含动画](torus/r372-cartesian/animation.html) · [t=0 STL](torus/r372-cartesian/t0.stl) · [t=1 STL](torus/r372-cartesian/t1.stl)
+
+原科学 run [46349906961 / job141620802905](https://github.com/Rogerhu12/math-research-public/actions/runs/46349906961/job/141620802905)，科学提交 `698e07baa6cf46ed1944ac39b8be601d9503d370`。本次以固定 `62eabbfc` 目标逐级恢复全部祖先、完整 Cartesian 修正和末位置 `b33c43c9`；重建 run [46373430066 / job141695378684](https://github.com/Rogerhu12/math-research-public/actions/runs/46373430066/job/141695378684)，首推 `0e9b7c3c414842ade60725975fea8bd0c340157f`。两个 STL 各 1,426,884 字节，14,268 顶点、28,536 三角面，H 的2,401个顶点在17帧中逐点固定。
+
+该指定末场现已在 [R381](../../results/R381-actual-cartesian-torus-descent-and-complete-strong-geometry.md) 完整证明 $\delta_\mathrm{hold}/D>0.22137004$；归一全 Gram 误差在 $[0.0006545584628741242,0.0007333431190080278]$ 内。六网峰 $0.0006554309961056359$，独立第七网 $0.0006526102930692355$。精确场组成、固定源路径、各级SHA及独立网格距离诊断见 [分支 README](torus/r372-cartesian/README.md)、[provenance.json](torus/r372-cartesian/provenance.json) 和 [render-report.json](torus/r372-cartesian/render-report.json)。

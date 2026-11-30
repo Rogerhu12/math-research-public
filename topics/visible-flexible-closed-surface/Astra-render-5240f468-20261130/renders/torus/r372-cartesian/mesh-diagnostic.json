@@ -1,0 +1,42 @@
+{
+  "file0": "t0.stl",
+  "file1": "t1.stl",
+  "sha0": "7060fde917076e8463f0698dcd67a3c22a8747188093aebad1352df97d63d844",
+  "sha1": "69aaeb6404340d73017d4cf9cde13d7c16b330ddb5b6793cfdc6686ae5352af2",
+  "vertices0": 14268,
+  "vertices1": 14268,
+  "hull0": 1672,
+  "diameter0": 3.7231288983083983,
+  "initial_to_final": {
+    "distance": 0.6661991776118722,
+    "point": [
+      -0.41200777888298035,
+      -1.021117925643921,
+      0.0
+    ],
+    "nearest": [
+      -0.2261169748135385,
+      -0.3813789529268047,
+      0.0
+    ]
+  },
+  "final_to_initial": {
+    "distance": 0.8401129493163869,
+    "point": [
+      0.13900797069072723,
+      2.9567782878875732,
+      5.824325517544596e-18
+    ],
+    "nearest": [
+      0.3583531081676483,
+      2.1458051204681396,
+      5.824325517544596e-18
+    ]
+  },
+  "endpoint_polyhedral_hausdorff_over_initial_polyhedral_diameter_lower": 0.22564702223930302,
+  "schema": "registered-polyhedral-endpoint-distance-v1",
+  "method": "Read both binary STL files using their original coordinates. For each direction query every unique source vertex against the complete target triangle mesh with vtkStaticCellLocator. Compute the initial polyhedron's diameter over all pairs of its convex hull vertices using float64. Divide the larger directed witness distance by this initial polyhedron diameter.",
+  "scope": "The endpoint witness is a numerical lower estimate of the polygonal surfaces' Hausdorff distance. Ordinary floating point is used. Its domain is the two serialized STL surfaces.",
+  "vtk_version": "9.3.1",
+  "reproduce": "python ../mesh_diagnostics.py endpoints . --output mesh-diagnostic.json"
+}
