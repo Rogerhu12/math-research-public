@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21、00:25、00:28实际命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 b5ef837e18e078e300c56583c8e941035b70791a；私库 93138587b7ad76e59a4c826b646b895fc94d9054；2026-11-30 00:53:05 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 4b40785d66b3a2c3fc7e700c76edfb11bcf00d86；私库 0b33cd84504f172c22a6f6bd27e427b279e863ce；2026-11-30 00:56:56 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：已封闭的多来源入口
 
@@ -54,3 +54,6 @@ v22 run46267290603/job141360000052于19:15:07 timeout，2255商链/306边界、B
 
 
 [完整Sczech循环](results/R1081-complete-norm-cycle-sczech-parabolic.md)已根全文审及独立手核：J为固定Γ(F_E)同态在原全部u上的二次权和。共同Φ取+1/c两核系数；Weierstrass加法独立核C₁⁄₈=+q(q+1)A*/8、L(gT₂₈₀g⁻¹)=−280A*，A*=−192A₈且A*/(c_Ec_B)∈Q×。单项权可Kummer指定单位，未控制其余~q²项；下一步必须给全和非消。
+
+
+[完整双角比较](results/R1083-signed-full-angular-comparison-and-integral-derivative.md)已审发表：Shimizu真局部tensor M G⁻¹=diag(1/2,1−1/q)，原unit-line修正A端−1/q、B端1。未平方全局seesaw付共同号与β(barπ)，dominant β=1逐条保primitive旧两图/完整Ad_q因子。c₁有理性仅由ξ=1 middle原W和MW坐标取；全ξ卷积整且差为真N_C常行，无需χ=1行。其首矩模p^a零，未得到新非零。central正核研究p真野层原D_p的完整迹与混合Selmer桥；单CM首阶自动在full h_K迹相消。

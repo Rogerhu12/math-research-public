@@ -458,3 +458,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1082：固定13三次背景的完整整theta头已证明**：固定S₃的Artin二阶矩、相对regulator和capitulation界在密度一研究素数上消去整个Std⊗χ₋p类群分量；实际FL切≤1，真最小B/p单生成。保原双边导子、两个有序头与完整R=O[Cp]，A=R[Z]/P，真theta转置为Ann(Z)=R·P(Z)/Z，全部augmentation carry保留；未给收缩和非零。 [完整证明](../results/R1082-fixed13-cubic-full-integral-theta-head.md)。
+
+
+**R1083：完整双角的有号线性比较与整首导下降已证明**：局部A端例外ξ=χ±¹因子−1/q，B端恒1；未平方seesaw、389真单项相位及primitive旧两图给共同有理p单位标量。原完整Fourier卷积整，−(q+1)/q清两例外轴分母；χ≠1行足以迫差为实际整N_C常行，首矩模p^a为零。因此全passive切片未提供除p增益，仍须原Heegner首导非零。 [完整证明](../results/R1083-signed-full-angular-comparison-and-integral-derivative.md)。
