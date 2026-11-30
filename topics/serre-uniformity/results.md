@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原除法商的整函数恒等与三步全部正跳（已证明）**：[R1480](results/R1480-original-division-polynomial-operator-and-class-three-ramification.md)以全部素于p乘法迹、μ₆权及原T₆规范证明全函数B^(p−1)∂^(p−3)X=K_p=(Φ−1)/p；未只复述固定点值。真h′=H(Q)+H(P)盘的p次系数由K_p(P)=0消去，τ非零的第三跳在V²≠A为2p³+1、V²=A为p³+p+1，原Heis跳及Herbrand运输全保；τ0全split，未排任一完幂分支。
+
 - **原除点四步扩张与奇权的精确当地判据（已证明）**：[R1479](results/R1479-original-divided-point-class-four-extension-and-exact-odd-local-test.md)在同一[p]Q=P上，以s、H(Q)两实分量及三个F_q(Q)−F_q(P)构造真自由类4指数p群，阶p⁸；s、H(Q)+H(P)给类3阶p⁵。p外全未歧，τ非零全惯性；τ0类3在p全split，类4当地恰原H(P)平面。原OR.4两值全零iff类4在p全split；否则当地阶p²、唯一跳2p+1或p+2。函数模I层3/1与Galois对偶5/3严格区分，不据未歧大群存在宣矛盾。
 
 - **原Cartier三次帧及两条固定Frobenius求积行（已证明）**：[R1478](results/R1478-original-Cartier-criterion-cubic-frame-and-two-Frobenius-fixed-Gaussian-rows.md)将R1447原P2–P3双向送到同Q的U/M/V；原−1为−A₁²，B0为∞的M_a=−ΛV_p。V=z^(a+1)(1−z)^aD、degD≤2N及实际t³=z/(1−z)把全部标记合为一次Frob余式，保三次相位和额外三点。真实平方权加两立方性给两行可撤Frob的Gaussian等式，端点Cauchy和高两次补项全保；μ(zD)单位只对其指定权，不代μ(D)、两原jet或Cartier无解。
