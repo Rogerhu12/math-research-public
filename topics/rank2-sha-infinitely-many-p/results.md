@@ -251,3 +251,6 @@
 
 
 **R1084：研究p野层完整局部对数判据已证明**：N P=0在nonanomalous ordinary情形杀全首项，cP=−P再给ord≥3；JY=logP有整C_j，真e=p对数格modz²为Fp·(HA+z)。不同理想给c₁…c_(h−1)=0、c_h单位，Newton得D_p P∉pE(L) iff W=Σ_{j≤h+1}j c_(p−j)C_j−HA C₁≠0；输入为原完整log至p+2阶，尚未给其非零。 [完整证明](results/R1084-research-prime-wild-full-logarithmic-test.md)。
+
+
+**R1084：原野p层AS/LT与完整微分读取已证明**：v^p−v=1/√−p给真实唯一反圆分p场，w=1/v且σw=w/(1+w)至p+2阶；真CM核为X^p+dX、d=w+w^p，全部p′理想等距运输原389旗号。完整W=l_(p+2)−(H+2)l₃/2，并等于真实Ω两个系数的组合；分母log项、共同相位及d坐标修正均保。未给实际W非零。 [完整证明](results/R1084-research-prime-wild-physical-as-lt-coordinate.md)。
