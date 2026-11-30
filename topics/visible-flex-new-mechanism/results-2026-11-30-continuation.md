@@ -689,3 +689,5 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 - [R935补齐独立读数并在同材料上真实改动全部空间场](results/R935-restoring-an-independent-annulus-measurement-and-changing-the-whole-field-on-its-fixed-metric.md)：25→47，22次接受及实际同标签跨时冲突；原费/补读/续算分别登记。
 
 - [固定内禀负曲率预算下的分隔圈与标记线段](results/R938-a-separating-circle-and-a-marked-segment-under-an-intrinsic-negative-curvature-budget.md)：全方向必要式、凸包距离和真实弧段采样补偿，保近度量范围限制。
+
+- [直立静环同冻结材料的44态与长共享弦冲突](results/R935-the-upright-annulus-on-its-frozen-metric-and-a-long-shared-chord-violation.md)：实际24+20、独立失败、有限幅与完整宏界严格分开。
