@@ -489,3 +489,5 @@ R1082：原整格/真实共同Hecke投影扩到1≤r≤p−2，各号仍唯一p-
 R1084：在同一U的第一affine chart a单位、b任意，完整usual Selmer冻结于后选R1，实际旧faithful Ai的全源派生在每一低根给usual、乘π为真点。付两非零因子与全部Euler faces后，monic法降原H(1)到同C模n；该C整个WC核恰〈aξ1−bξ2〉且均usual。未交换先后块，另一partial chart仍欠。 [完整证明](results/R1084-all-partial-characters-on-the-first-original-affine-chart.md)。
 
 R1082：在原K=√−33轴，19/p的完整split Fourier迹=Σε(−j1j2)1_Hom(Lj,Le2)，裸端真水平平移、有权端保全s−1分支。原bare母由真实torus重标去研究p，固定2/137全部测试仍保；四proper类由Gaussian selftwist逐点杀两类、余两类同Artin标相等，精确为2Σ全部ℓ+1个固定h_K(z_*g_u)[rec u]。h_K(z_*)=0，原二阶矩非零仍欠。 [完整证明](results/R1082-the-original-split-trace-and-one-fixed-unweighted-k-packet.md)。
+
+R1082：原−411六proper类及137种数分成两组三边p水平CM环，保全部type-I/2型/两取向/真实质量；Ad cocycle的tr(c(γ)γ)/(λ+−λ−)精确读原环。Tunnell a411=4付两半同一固定单位，原K_*非零恰S+/S−≢1 modp²。T3/7全垂支差仅单位倍原差；仍未证相对首位非零。 [完整证明](results/R1082-two-original-length-three-cm-cycles-at137.md)。

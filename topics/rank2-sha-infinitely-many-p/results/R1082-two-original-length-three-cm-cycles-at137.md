@@ -1,0 +1,58 @@
+# The two length-three CM cycles for the relative first coefficient at 137
+
+Source checkpoint: 7322311120b3c8762ce3170a9eb005b9c519c68d. The root audit checks all six proper classes, the compatible density restriction, the actual integral adjoint cocycle, both orientations and the entire 3/7 correspondences. Each scalar half is a unit; their relative first digit remains to be proved nonzero.
+
+Use the weight-four line and the normalization of the common coefficient in [the original mixed coefficient construction](R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md). Thus $p\equiv67\bmod168$, $(137/p)=1$, and $B$ is the definite quaternion algebra of discriminant 2. Its level at 2 is the full order used in the marked theta lift. The two auxiliary parameters are 1 and 137. All weight-function signs below are attached to the original marked embeddings. The comparison with the scalar $K_*$ is made in the same joint Hecke projection at the physical $p$-adic place.
+
+### The two orbits
+
+Let $k=\mathbf Q(\sqrt{-411})$. The reduced primitive positive forms of discriminant $-411$ are
+$$
+ (1,1,103),\quad(3,3,35),\quad(5,\pm3,21),\quad(7,\pm3,15).
+$$
+Indeed $a\le\sqrt{137}$ for a reduced form, $b$ is odd and $c=(411+b^2)/(4a)\ge a$, with the standard boundary sign. The class group has order 6. Its genus character $\xi=\chi_{137}\circ\mathrm N$ on ideals prime to 137 takes value $-1$ on the ramified ideal $\mathfrak r\mid3$ and $+1$ on both ideals above 7. A prime $\mathfrak s\mid7$ is nonprincipal by the list. Since $\mathrm N((31+\sqrt{-411})/2)=7^3$ and its trace is prime to 7, we may take $\mathfrak s$ so that
+$$
+ \mathfrak s^3=((31+\sqrt{-411})/2).
+$$
+Thus $\ker\xi=\langle[\mathfrak s]\rangle$ and $\mathfrak r$ exchanges its two cosets.
+
+One may restrict the original ray to a positive-density set on which a prime $\mathfrak p\mid p$ is in class $[\mathfrak s]$ up to inversion. In fact the Hilbert class field of $k$ over $\mathbf Q$ is generalized dihedral with commutator $\langle[\mathfrak s]\rangle$ and maximal abelian field the genus field $\mathbf Q(\sqrt{-3},\sqrt{137})$. The specified ray splits in both quadratic fields. Its residue conditions can be imposed in a cyclotomic field containing the genus field. They agree on its intersection with the Hilbert class field, hence admit the indicated joint Frobenius. Conjugating switches the chosen prime above $p$ and changes no signed sum.
+
+Use the proper CM classes with their local embedding types at 2 and their full 137 marks, exactly as in the order sum in Sirolli–Tornaría, (4.11)–(4.15), (5.2). On each fixed local type the ordinary ideal-class action on marked conjugacy classes is principally homogeneous. This can be seen by representing the embeddings by the double cosets of $k^\times$ and the compact order units. At fixed local embedding orbits the moving ideles are $\widehat k^\times$ and the stabilizer on them is $\widehat{\mathcal O}_k^\times$ by optimality. The vertex weight $1/t_x$ combined with the sum over embeddings is the corresponding embedded-pair groupoid mass. It is unchanged by every ideal action. The two orientations at the split prime $p$ are both used. For the fundamental discriminant $-411$ the traceless reduction at 137 is a nonzero nilpotent, since otherwise its discriminant would be divisible by $137^2$. The type-I signs are consequently nonzero. On a fixed local orbit the full signed weight changes by $\xi(\mathfrak a)$ under an ideal $\mathfrak a$ prime to 137, by the norm factor of (4.13) and the covariance of the finite weight. Equivalently the position can be computed at any prime-to-137 representative of the ideal class. Any initial sign remains on that orbit.
+
+The two $p$-horizontal ideal actions therefore travel around two cycles of length 3 on each local orbit. The forward cycle and its reverse must be counted with the original orientations. The action of $\mathfrak r$ interchanges the two cycles. Every position also has two horizontal 7-neighbors, lying in its own three-element cycle. This enumeration retains repeated positions of the coarse unmarked quotient with their original multiplicities.
+
+### The integral trace on one cycle
+
+Let $\Phi$ be the physical $p$-new weight-four form on the tree, in its actual rational adjoint coefficient representation $\operatorname{Sym}^2\det^{-1}\simeq\mathfrak{sl}_2$. Choose this isomorphism so that $XY$ goes to $\operatorname{diag}(1,-1)$. It identifies the middle coordinate with the first diagonal entry in an ordered eigenframe. In a fixed tame component use the tree and group $\Gamma\subset B^\times/\mathbf Q^\times$ supplied by the usual definite double coset model, with an overall frame in $B_p\simeq M_2(\mathbf Q_p)$. In this presentation $\Phi(\delta e)=\operatorname{Ad}(\delta)\Phi(e)$ for $\delta\in\Gamma$. Right reversal of the geometric edge has eigenvalue $W_p=-1$, with no extra determinant character in this presentation. Newness gives the zero sum of $\Phi(e)$ on the outgoing edges at each vertex.
+
+For a vertex $v$ put $c_\Phi^v(\delta)=\sum_{e:v\to\delta v}\Phi(e)$ along the unique tree geodesic. Concatenation and antisymmetry give the usual adjoint cocycle law. A change of $v$ changes the cocycle by a coboundary. Choose a marked axis, an initial vertex on it, and a generator $\pi$ of the principal ideal $\mathfrak p^3$. At the tame places it is a unit of the embedded maximal quadratic order, so the true $\Gamma$ contains its projective image $\gamma$ for this marked axis. The valuations of its two eigenvalues $\lambda_+,\lambda_-$ are 3 and 0 in some order. The translation length on this axis is three. Choose the forward direction along this translation and use throughout the same ordering of its two eigenspaces. For each edge on the axis its integral eigenframe and this common rational eigenframe differ by diagonal scaling, which fixes the middle coordinate. It follows exactly that
+$$
+ \sum_{e:v\to\gamma v}\operatorname{mid}_{\rm axis}\Phi(e)
+ =\frac{\operatorname{tr}(c_\Phi^v(\gamma)\gamma)}
+        {\lambda_+-\lambda_-}.
+$$
+Indeed multiplication by the diagonal matrix with entries $\lambda_+,\lambda_-$ kills the off-diagonal entries in the trace. The expression does not depend on the base vertex, since $\operatorname{tr}((\operatorname{Ad}(\gamma)Z-Z)\gamma)=0$. It is unchanged on rescaling $\gamma$. In the displayed integral normalization the denominator is a $p$-unit. The quotient is integral in the physical lattice even though a single ambient matrix lattice is not preserved by all of $\Gamma$. This follows from the sum of the three integral middle coordinates in their own edge lattices. Equivalently the numerator is the first derivative of the trace of $(1+\varepsilon c_\Phi^v(\gamma))\gamma$, $\varepsilon^2=0$. In the opposite orientation both the true edge cochain and the ordered diagonal functional change sign. In the conversion to the original odd harmonic evaluation the ordered eigenvalue difference and its Legendre factor have product independent of orientation because $(-1/p)=-1$.
+
+Let $S_+,S_-$ be the sums of these middle coordinates over the complete positive and negative parts of the 137 type-I packet, with the ordinary positive automorphism weights. This convention includes all local embedding types, both directions, and any orbit-dependent initial sign in the subdivision into the two parts. Thus $S_++S_-$ uses the unweighted $-411$ packet and $S_+-S_-$ uses the original signed packet. The common nonzero ordered-root factor $D_1(\alpha_{137})$ belongs to the harmonic evaluation, not to either subdivision. By the mixed matrix coefficient of the original joint projector,
+$$
+ S_+-S_-\equiv 2pK_* \pmod {p^2}.
+$$
+In particular the difference of the two complete signed collections of adjoint trace derivatives, with its true 137 orientation, detects the original first coefficient. The identities do not require choosing a division by $p$ in the Betti paths.
+
+### A nonzero fixed baseline for each half
+
+At the scalar level the signed packet vanishes exactly as it has the factor $L(E_{137},1)=0$. The unsigned packet has nonzero fixed baseline. For a direct check at 411 put $r(m)=\#\{(x,y):x^2+2y^2=m\}$. The values for $m=411-8j^2$, $0\le j\le7$, are respectively $8,0,4,8,4,4,8,4$. Indeed the eight arguments are $411,403,379,339,283,211,123,19$. Use the norm count $2\sum_{b\mid m}\chi_{-8}(b)$ in the norm-Euclidean order $\mathbf Z[\sqrt{-2}]$; in particular $403=13\cdot31$ has two inert prime factors to odd exponent. The full ternary count with $8z^2$ is $72$ and the count with $32z^2$ is $40$. Hence Tunnell's coefficient $a(411)=40-72/2=4$. His Theorem 3 gives $L(E_{411},1)\ne0$; Table 1 records the same integer divided by the divisor count four. See [Tunnell, Inventiones 72 (1983), 323–334](https://sites.math.rutgers.edu/~zeilberg/EM22/JT1983.pdf).
+
+Apply the level-32 weight-two marked theta formula at $l=1,D=-411$. The discriminant is inert at 2 and has the correct sign at infinity. Its two factors are $L(E_1,1)L(E_{411},1)$, hence the ordinary older coefficient is fixed and nonzero. At level $32p$ the complete sum of $H(e)=h_0(z)+h_0(w)$ over the two stable lines equals four times its level-32 value with the matching fixed normalization, by the two horizontal ideal actions. Thus the two scalar signed halves are equal to the same fixed nonzero value. For all sufficiently large study primes $S_+$ and $S_-$ reduce to this same unit. In particular $K_*\ne0$ if and only if $S_+/S_-\not\equiv1\bmod p^2$ on this subray.
+
+### The exact horizontal and vertical terms at 3 and 7
+
+Write $t_j=a_j(h_1)/j$ for the normalization with the adjoint coefficient and double-coset counting measure. All evaluations in this paragraph use the original middle valuation in the transported $p$-eigenframe. For each parent, apply the full $j$-neighbor correspondence, $j=3,7$, projecting the eigensection back to that same parent. Retain the parent sign and mass. Let $V_{j,\pm}$ denote the resulting sums over the nonhorizontal neighbors only. This definition at the transferred neighbor uses the transported quadratic element and its ordered $p$-axis; replacing it by a primitive trace-zero element for the conductor-$j$ order can introduce a homogeneous scalar and must be done explicitly. The local correspondence is at $j\ne p,2,137$, so leaves the two $p$-coefficients unchanged in the adelic presentation. The genuine horizontal piece is one copy of the other sign at the ramified prime 3, and two copies of the same sign at the split prime 7. Therefore
+$$
+ V_{3,\pm}=t_3 S_\pm-S_\mp,\qquad
+ V_{7,\pm}=(t_7-2)S_\pm .
+$$
+Both $t_j$ reduce to the fixed $a_j(E_1)=0$, by Gaussian inertness and the physical normalization. It follows that the two respective vertical differences are $(t_3+1)(S_+-S_-)$ and $(t_7-2)(S_+-S_-)$. A nonzero first digit for the divided Hecke eigenvalue itself would only affect the common baseline. These full correspondence identities leave the relative first digit to be determined.
+
+For the fixed auxiliary prime 137 the square-factor depletion in the reciprocal-parameter test may be retained as already proved. Alternatively the undepleted metaplectic vector, if nonzero, has level prime to 137 by Sirolli–Tornaría Proposition 5.1(a). Their Propositions 7.1 and 7.5(a) identify its local spherical principal series with the one attached to $h_1$ by the unramified Shimura correspondence. The hyperspecial fixed line therefore has the usual integral $T_{137^2}$ recurrence. This does not require extending Proposition 5.11 beyond its stated coprimality range.

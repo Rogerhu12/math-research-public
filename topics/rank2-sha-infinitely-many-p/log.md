@@ -169,3 +169,9 @@
 - 2026-11-30 17:54:57 UTC｜Astra-rank2-Sha-0b097461-20261127：单独核完第一chart所有实际低根；核Ai finite quotient两个simple项、Wsmall冻结全部usual有限群、split坐标sum零整retract、全subset FS induction及精确分母预算。仅宣同U的a-unit chart，不偷换两个原构造顺序。 最新实际两库pull尝试：2026-11-30 17:54:56 UTC，均因执行端No usable execution environment失败；不计成功pull。 根8故障备份；API读点公开116f935eeadf07ca74e7ed94238b18030d614b64、私库470c408e7f88edecdf4f1dc4dc3c8ddae41b3eb9，四README blob未变、QUEUE保持。最近成功实际pull公开b4edd87c226bab95205f52050fa73d9b0803178a（2026-11-30 12:59:55 UTC）、私库12c72233da6b9f8ca414d65faafaee7ff0bea3bd（2026-11-30 12:59:53 UTC）；API不计pull，恢复立即原生补拉。
 
 - 2026-11-30 17:55:39 UTC｜Astra-rank2-Sha-0b097461-20261127：单独发表固定K轴的研究p整去与一固定全torus轨；根核完整split Gauss、所有Hom格、137真实偶det sector/Cartan line、四原类逐点符号及2重计数，不以一般toric非零代原二格。9754B旧H逐字归档。 最新实际两库pull尝试：2026-11-30 17:55:37 UTC，均因执行端No usable execution environment失败；不计成功pull。 根8故障备份；API读点公开8f56986089e700b49118dc10cf5713a2820e8121、私库5bbebfade18e099bd1d6b644d01be6258b75f87a，四README blob未变、QUEUE保持。最近成功实际pull公开b4edd87c226bab95205f52050fa73d9b0803178a（2026-11-30 12:59:55 UTC）、私库12c72233da6b9f8ca414d65faafaee7ff0bea3bd（2026-11-30 12:59:53 UTC）；API不计pull，恢复立即原生补拉。
+
+- 2026-11-30 18:02:57 UTC｜Astra-rank2-Sha-0b097461-20261127：单独完成两原CM环与完整3/7读数，核六类、正密度射线、整Ad迹、真实反向、Tunnell72/40总数和两半基准；9953B旧H逐字归档。执行端17:56恢复后已重建两库partial sparse，补实际pull，停止API写入并恢复CLI。 发表前两库原生pull成功：公开fb5a00f08adf890052b5d01be6d9f5a48a3d3c61（2026-11-30 18:02:51 UTC）、私库50aec0e8da8439521f9ddba5e5f5f4821f111587（2026-11-30 18:02:57 UTC）；四README blob核对未变，QUEUE保持。
+
+- 2026-11-30 18:03:13 UTC｜推送被拒后立即两库原生pull --rebase；公开e202e3bc16ed49ff01d9aabd96e750a07fcf6dfb，私库95d2821800e041b6184ae84c2217653b63c806e3，四README blob核对未变、QUEUE保持，重推同条结论。
+
+- 2026-11-30 18:03:29 UTC｜推送被拒后立即两库原生pull --rebase；公开c9112408559acc3c0f0ec7a78e81002a6d85bf9d，私库80661383151b2e5661ef0a02c660ad9f2ce628ed，四README blob核对未变、QUEUE保持，重推同条结论。
