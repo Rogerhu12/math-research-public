@@ -40,14 +40,13 @@ Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE
 [C19](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)官档15411233184，后继46493814983零新增，官档15419175590。[全时XYZ后继](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)run46507589884真0增，官档15420279029；末120角η.12370186、κτ1.039393，upper(.5945946,3.1826952)→(.6216216,同角)负球6.536e−6，五源已[真加2至C21](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：run46512837023，官档15424335788；136角η.123608276/κτ1.064076/球侵3.602e−5，有限材料比.05235779。旧D两真实标签已恢复并随位移更新；[全ambient有限变形](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)三源接C21真q，正ℓ的timelike lift全R3可逆，三网含136新坏点及旧D对、152新独网；真实双端/全六迹重测。材料有限下界.5209114，采样D9.879不能覆盖或替代旧已知9.88855端点。
 [完整位置盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)的精确细化不授收敛，真实时空场已允许上盘/全XYZ和δF0。独C10不合步。
 
-## R938：原λ4两U和另选的弱初g
+## R938：原λ4两U、弱初g和完整新输入
 
-[原初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给D0<2.682，624比较已付，目标reach.2682/材料幅.8046。
-原λ4硬锁符号排除沿open，仅限原整转区精确同g，非1e−6门。
-[完整U种](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)原/宽解析幅≥.819/>.813，有限原函数另核。
-原U20父官档15415966457/数组047e667b…，已完整登记。
-[两U多轮实际返回](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)46505863929：原181/843，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。宽202/848，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用数组独立，仍0全门。六源分别接真181/202，加局部Gauss/三协变Hessian、真坏点两半径邻域，释放见证共同运动和尾点；2训练/1试验/1新独网，原g不变。
-[弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)是另选初Fε、ε1/4096，Dε<2.696、解析幅≥.824；新g仅du²余项。[截面刚性/有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)要求释放截面形状；P38/128Gauss同一位置六迹，binary另测。[弱g真153](notes/2026-11-30-r938-153-spatial-changes-and-an-independent-curvature-peak-on-the-weak-sphere.md)run46509300350/官档15422437212，153/612、466784648034ns，独η1.720237/κτ25.999562，0全门。[层剪切与二导](results/R938-uniform-shear-and-ramp-independent-second-derivatives-on-the-weak-sphere.md)八源接真153，nested/shear/真实旋层三种加donor修正/全XYZ；原λ4谱系独立。[嵌套转层/水平弧反标](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)解析全嵌入、上盖exact、材料幅≥.824及独立δE；反标族marks会动，不能继承母族marks处exact metric，剩混/径误差由完整XYZ消。
+[原初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)D0<2.682/τ=.2682，624旧比较已付。原λ4硬锁符号排除仅原整转区精确类，非1e−6；[完整U种](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)原/宽解析幅≥.819/>.813，finite原函数另核。
+U20官档15415966457后，原181/宽202两实返及费用沿open。最新[可动见证/有界框实返](notes/2026-11-30-r938-mobile-quarter-pairs-and-two-bounded-frame-returns.md)run46512945954：原新增170/809/966381142887ns、官档15424722166，末独η1.011859/κτ5.856573/球3.351306；宽182/878/728265503964ns、官档15424681431，末独η.815792/κτ3.856583/球1.931933。各真峰/数组全保，0全门，不重做旧原输入。
+[弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)另选ε1/4096，D<2.696/τ=.2696，解析幅≥.824。真153/612 run46509300350/官档15422437212独η1.720237/κτ25.999562，费用完整note已刊；原λ4谱系不迁移。
+[嵌套/弧反标](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)和[层剪切/真实旋层](results/R938-uniform-shear-and-ramp-independent-second-derivatives-on-the-weak-sphere.md)给完整嵌入种、真材料两点、独立δE及明确剩余Gram；反标后marks会动，不继承母族marked metric。三层全XYZ现run46513846010接真153，含旧坏点/共同见证/尖端自由；P38位置六迹及binary误差各自实读。
+
 
 单谐/固定生成元、固定单Cartesian材料坐标的精确刚性及定性正隙已刊[结果索引](results-2026-11-30-continuation.md)；无1e−6数值，未排当前非交换/高谐波/全XYZ。
 

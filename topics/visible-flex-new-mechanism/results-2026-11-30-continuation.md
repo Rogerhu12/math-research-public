@@ -615,3 +615,5 @@ C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at
 [有限Cartesian曲率真实5步至57](notes/2026-11-30-r935-five-finite-cartesian-curvature-steps-on-the-registered-shell.md)：独网Gram/两谱/球同时改善，.44是设定目标非数学地板；官档15424721248，仍未合格。
 
 H30两实际闭壳的共同材料/曲率求解：scripts/r935_repair_both_measured_normal_fields_with_a_finite_material_displacement_bound.py；真61与H28真实高幅拒体各独立，固定800b，两O3/新D/完整空间同验。
+
+[原λ4两体可动见证和有界框真实返回](notes/2026-11-30-r938-mobile-quarter-pairs-and-two-bounded-frame-returns.md)：原170/宽182新增，各官档/费用/新峰，0全门，后继按真实输入继续。
