@@ -539,3 +539,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：同一指定负Heegner分量的通常Selmer维一、真整直线和通常Sha为零**：固定E959由Elkies非例外Heegner计算及GZ/Kolyvagin付rank1/有限Sha；原CM伴随各共轭惯性严格分离使T_g⊗Zp=∏Zp。原指定λ的Honda finite、2/137/7处H¹=0及其余good unram条件精确同E959，得Sel_λ维1、负MW_λ=Zp、Sha_λ∞=0。原P经真实Fricke在该负线非零，但其整指数和原E137正分量仍未获上界。 [完整证明](results/R1082-integral-negative-heegner-line.md)。
+
+
+**R1084：原mixed完整proper类群源可用于每个充分大超奇异p**：p∤h(O)下全p′子群范数保留所有旧类、原q补和p²面，旧conductor处无新p惯性，原strict/FS证明给bad下完整D_pD_qY∈pMW。用有界奇t及CRT取D=t²−4p，p/389/11split、h(D)≪√|D|log²|D|<p；与指定原Gq/f单位共存。Elkies给固定E389的SS p无穷，固定K−7split子集的未证无穷性不再作为前提；完整原读数非零仍待证明。 [完整证明](results/R1084-complete-proper-mixed-source-all-ss-p.md)。
