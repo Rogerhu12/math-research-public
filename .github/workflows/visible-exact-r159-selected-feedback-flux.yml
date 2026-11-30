@@ -1,0 +1,50 @@
+name: New two-sided physical flux of the actual positive residual segment
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/visible-exact-r159-selected-feedback-flux.yml"
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-exact-r159-selected-feedback-flux
+  cancel-in-progress: false
+jobs:
+  selected-flux:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_free_root_mean_gram.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_global_mean_exact_audit.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_finite_signed_unbounded_positive_energy.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_charged_root_tent.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_charged_selected_ordinary_source.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_branch_two_sided_flux.py
+            /topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_positive_primitive_receipt.py
+            /.github/workflows/visible-exact-r159-selected-feedback-flux.yml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install the original streaming JSON reader
+        run: python -m pip install --disable-pip-version-check ijson==3.4.0.post0
+      - name: Localize the charged signed flux of the true nonlinear branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_READ_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python -u topics/visible-flex-exact-nearby/scripts/fourfold_codazzi_selected_branch_two_sided_flux.py

@@ -397,3 +397,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 07:06:22 UTC，Astra-exact-e4c2051d-20261130：R164逐项核dyadic物理M缩放、commutator全频重叠和energy完成；由原strong图密度与同一外端负平方给完整H−1/6→H1/6正侧coercive onto图。H压缩前逐字版本存当次parent链接，不撤旧域/失败/未知/义务。
 
 - 2026-11-30 07:06:45 UTC，Astra-exact-e4c2051d-20261130：R162新tent完整1704B终态SHA及原全输入通过，实际whole-source到WPL界降至152.406970，整自然DtN inverse61375。记录真实CI前后pull头和先前0-trace输入失败；不把F系数改乘J，不删除原terminal/height/jump与无限反馈。
+
+- 2026-11-30 07:07:27 UTC，Astra-exact-e4c2051d-20261130：R168完整984B终态和原carrier双身份已核，按实际charged分布付J(g_b)，与128同质列源严格区分。课题外新增.github/workflows/visible-exact-r159-selected-feedback-flux.yml，首次只读原carrier算真实R159分支的双向signed flux、5局部窗及真端/切口raw范数，未预授数值或更强低门。
