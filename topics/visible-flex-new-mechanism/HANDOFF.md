@@ -20,13 +20,13 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 闭连通M，全时C²嵌入/C²连续；同g/参数/时域三相对Gram≤1e−6后仍实际修形/加密至机器或求解精度，几份<5MB重建网格及严格缺口。达标继续.5D及三个最大比例。有限拟合非连续上界；binary材料下界扣位置误差，δE另证。时限/坏输入/中间结果不停止。
 
-## R935：固定800b，H23/H24独立与H26真实53
+## R935：同800b的真实65、57及独立大幅4
 
-同800ba02b…e89bb、96片turn、中央弧长6/5。H23/H24从同48独立各49，H25零增；H26真53官档15420469364。旧费用/拒因沿open，不重做、不合异支。
-[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)已[真8/122至61](notes/2026-11-30-r935-eight-spatial-updates-from-the-measured-gauss-normal-and-tangent-phase.md)：run46512167374/官档15424541033，独η.2608024/κτ2.77759/球−.04138573/有限材料比.08401417。另两工作大幅修复比.3072/.3091但κτ25.60/15.62被拒，供独立真大幅修形锚，不与61合计。
-Gauss初领/独轴/体速度与两帽弦范围沿open原结果；原box不含当前凸腰，理想ODE不替有限六迹。[双O3有限宏幅凸门](results/R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md)对全部旋转/反射舍非负平方、两4×4PSD并随真实初D；H30[两真分支各4步](computations/r935-actual-two-finite-material-and-curvature-branches-65-and-wide-four-20261130.md)：低61→65独η.2656843/κτ1.43146/材料比.11811；高另4独η.8729925/κτ1.60688/材料比.29379，两球均坏。run46518190344/官档15426796590；高第3真工作材料>.3但曲率/球失败，第4是真末q。788新/623674851503ns。两谱系及全部失败保留，全条件仍开。
+同800ba02b…e89bb、96片turn/中央6/5。H23/H24同48各49，H25零、H26真53、H28真61与全部旧源/费用/限定排除沿open和原notes，不重做/不合步。逆Gauss、有限曲率、双O3宏幅与共享Gram证明沿结果索引；理想ODE不替实际六迹。
 
-[H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)以真52（官档15423102728）为父，全部初始失败沿原note；H24只供方向，H26真53另支。[有限曲率锥](results/R935-finite-cartesian-curvature-with-the-measured-tangent-plane.md)已[真5/10至57](notes/2026-11-30-r935-five-finite-cartesian-curvature-steps-on-the-registered-shell.md)：run46514197228/官档15424721248，独η.44114524/κτ1.169427/球−.00556237/有限材料比.11190587。H31三源从真57完整五controls续，三工作网/37×43六相独验，η靶取真峰×.70/.85/.92、κτ靶1.035/1.09，.44非数学地板；H32另从同真57试[共享系数Gram/真3D恢复](results/R935-a-shared-coefficient-Gram-matrix-and-finite-three-dimensional-shell-updates.md)，每翼4/6真scalar modes、Hadamard各完整实体逐一验，不把矩均值当一个体，§4二矩尚未运行；57与61各续。
+H30[两真支各4](computations/r935-actual-two-finite-material-and-curvature-branches-65-and-wide-four-20261130.md)：低61→65独η.2656843/κτ1.43146/材料比.11811，高另4独η.8729925/κτ1.60688/材料比.29379，两球均坏。run46518190344/官档15426796590，788新/623674851503ns。高第3真工作材料>.3而κτ约1.72/球坏，第4是续接真q。H33五源从这两个真末态分别接，一个W合三Gram、全初标签D、双O3铅笔，真2r sigma成员逐体重测六迹/曲率/法球；第3只作已付权锚，平均矩不当可行体。
+
+H29真57官档15424721248（52+5/10），独η.44114524/κτ1.169427/球−.00556237/材料比.11190587。H31从真57用三工网/37×43六相独验收紧真峰η×.70/.85/.92；H32另从同57做每翼4/6标量mode共享Gram及真3D恢复，仅§§1–3实算，§4由H33实际接。两支不相加，原.44不是数学地板。全部条件仍须同实体解。
 
 ## R940B：真初g的首个空间弧及原两g支
 
