@@ -1,0 +1,122 @@
+name: Run154 complete static ellipse metric and exact original continuation
+run-name: Run154 static ellipse original ${{ inputs.root_run || github.run_id }}
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run154-static-ellipse-request.json'
+      - '.github/workflows/visible-larger-run154-static-ellipse.yml'
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: 'Original immutable scientific source commit; blank only for a new original run'
+        required: false
+        type: string
+      parent_run:
+        description: 'Actual original parent workflow run containing the complete saved word'
+        required: false
+        type: string
+      parent_attempt:
+        description: 'Actual parent attempt'
+        required: false
+        default: '1'
+        type: string
+      root_run:
+        description: 'First original workflow run in this exact continuation chain'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: visible-larger-run154-worker-${{ github.run_id }}-${{ github.run_attempt }}
+  cancel-in-progress: false
+
+jobs:
+  whole_static_original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the immutable original complete scientific source
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ inputs.source_commit || github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/computations/run154-static-ellipse-parameters.json
+            /topics/visible-flex-larger-amplitude/computations/run154-static-ellipse-request.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_ellipse_static_seed.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_static_gram_model.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_static_geometry_reports.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1216_run154_static_ellipse.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run154_static_ellipse.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261130/run154_after_upload.py
+            /.github/workflows/visible-larger-run154-static-ellipse.yml
+      - name: Select the original pinned Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Restore the complete actual parent worker artifact
+        id: parent
+        if: ${{ inputs.parent_run != '' }}
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: run154-full-${{ inputs.parent_run }}-${{ inputs.parent_attempt || '1' }}
+          path: run154-output
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.parent_run }}
+      - name: Execute the original full physical stage suffix without changing its budget
+        id: science
+        if: ${{ always() && steps.checkout.outcome == 'success' && (inputs.parent_run == '' || steps.parent.outcome == 'success') }}
+        timeout-minutes: 330
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+          RUN154_OUTPUT: run154-output
+          RUN154_SOURCE_COMMIT: ${{ inputs.source_commit || github.sha }}
+          RUN154_PARENT_RUN: ${{ inputs.parent_run }}
+          RUN154_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run154_static_ellipse.py
+          --request topics/visible-flex-larger-amplitude/computations/run154-static-ellipse-request.json
+          --setup-conclusion "$RUN154_PYTHON_SETUP"
+      - name: Preserve every original raw word report and whole mesh even after a failure
+        id: raw
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: run154-full-${{ github.run_id }}-${{ github.run_attempt }}
+          path: run154-output/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 6
+      - name: Record the actual artifact and continue only the exact saved original suffix
+        if: ${{ always() && steps.raw.outcome == 'success' && steps.raw.outputs.artifact-id != '' && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: '1'
+          PYTHONDONTWRITEBYTECODE: '1'
+          RUN154_OUTPUT: run154-output
+          RUN154_SOURCE_COMMIT: ${{ inputs.source_commit || github.sha }}
+          RUN154_ARTIFACT_ID: ${{ steps.raw.outputs.artifact-id }}
+          RUN154_ARTIFACT_DIGEST: ${{ steps.raw.outputs.artifact-digest }}
+          RUN154_ARTIFACT_URL: ${{ steps.raw.outputs.artifact-url }}
+          RUN154_CONTINUE_NEEDED: ${{ steps.science.outputs.continue_needed }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261130/run154_after_upload.py
+          --request topics/visible-flex-larger-amplitude/computations/run154-static-ellipse-request.json

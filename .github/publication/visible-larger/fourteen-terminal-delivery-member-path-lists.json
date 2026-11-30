@@ -1,0 +1,585 @@
+{
+  "schema": "fourteen-closed-calculation-publication-pointer-lists-v1",
+  "basis": "b942c746e16c95205c8cc7667450399ca19b9a46",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-delivery.json",
+        "name": "run105-finite-polynomial-core-torus-delivery.json",
+        "bytes": 8468,
+        "sha256": "174aa265584d13211132191a969354f1f9fb7c3583cd974f48effaeb4ed82402",
+        "git_blob_sha": "68c99158cdd4f472ebfe63c73433c710f9e7aebc"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-delivery.json",
+        "name": "run105-finite-polynomial-core-torus-delivery.json",
+        "bytes": 5356,
+        "sha256": "2178bf563363969d9078bed550b40778ac3fdf61ceebe2f6c63fbde4a5ca25be",
+        "git_blob_sha": "99f38f2dd6a5a603b48ee6ebb7a49f7f0b618b40"
+      },
+      "bytes_saved": 3112,
+      "actual_original_run": "46235375156",
+      "actual_original_source": "8843adab72f1790ce4c4e9fc157dec3d72c0456e",
+      "original_november30_preexisting_layout": {
+        "bytes": 39059,
+        "sha256": "55e1c93c1c11915d8755fe9364f3339f6820c33a3f58c9c0f72adf139b3c5f85",
+        "git_blob_sha": "407a564c278ae7c94cfcb62a86cfc7c9e5bc7450"
+      },
+      "original_lexical_source_members_confirmed": 53,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run105-finite-polynomial-core-torus-request.json",
+          "bytes": 44144,
+          "git_blob_sha": "08862e9592299d6768a15662e42ea04d345d2599",
+          "sha256": "e6e68ed1ea881d74316c04cf7559b4646191607c6d9f389423a52240124f0259"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run105-actual-finite-polynomial-core-parameters.json",
+          "bytes": 10566,
+          "git_blob_sha": "479a437307b05f2c65f38c129193a904458e9bdd",
+          "sha256": "64564cad5b3bc4c30be38aa7c8121196eabdbb98d0bf1bc489147a1e3f22cb3e"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-delivery.json",
+        "name": "run108-retained-four-mass-torus-delivery.json",
+        "bytes": 7523,
+        "sha256": "a980bbf2d3f963b4b3c2380d0e11d86cdddee331e8a70fff3a10de5a44251998",
+        "git_blob_sha": "96b507ff821a981b8104f320891a930cd032afc7"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-delivery.json",
+        "name": "run108-retained-four-mass-torus-delivery.json",
+        "bytes": 4224,
+        "sha256": "20af2694eeb74ea72717dc64a3a9d9d359e923331c2f4064687fa179170de960",
+        "git_blob_sha": "5b58afa46932f811f20e378aaa1a5fa6022086c1"
+      },
+      "bytes_saved": 3299,
+      "actual_original_run": "46240685107",
+      "actual_original_source": "9063fb65d7cc905f13ec79fddccd51ca1f828cd5",
+      "original_november30_preexisting_layout": {
+        "bytes": 42043,
+        "sha256": "cf8e600e0c8e20b2b7ad8431a86c35f3144cc89b9fa9b9bacdae99943f1efa2c",
+        "git_blob_sha": "47577ce7ff5ceec53aeae2f56de373520bd69567"
+      },
+      "original_lexical_source_members_confirmed": 56,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-four-mass-torus-request.json",
+          "bytes": 47327,
+          "git_blob_sha": "5412703f0f4837d35e8f81624de5e7f6642c0fcd",
+          "sha256": "f43b2533a1e4654fc2c7908309a50c07b1139181151d43f3862269f6239202b3"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run108-retained-physical-masses-parameters.json",
+          "bytes": 11807,
+          "git_blob_sha": "7b8f426d964dac6118ce02415082155aafe925cf",
+          "sha256": "a120e858644b19018572ec413da5838718d50995413cf48a63da7e6e548e9295"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-delivery.json",
+        "name": "run109-true-anchor-covariance-torus-delivery.json",
+        "bytes": 7744,
+        "sha256": "cfb04a49884991c925aea2f83f09b9375ce800b4b9adc7873a54d890cdb220ca",
+        "git_blob_sha": "78ab066f5aff41fbfe29711d8d17a249188dc440"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-delivery.json",
+        "name": "run109-true-anchor-covariance-torus-delivery.json",
+        "bytes": 4381,
+        "sha256": "a384bf93ed606975fe96f653a77ac9ba708d5e1167dc5ffdf2e2fd41cd960a1f",
+        "git_blob_sha": "6209059b2a8fff49e8470be980ccb52afaa20500"
+      },
+      "bytes_saved": 3363,
+      "actual_original_run": "46240787162",
+      "actual_original_source": "d2f7383a022f0e36d3ad2427e29a77eef96f3386",
+      "original_november30_preexisting_layout": {
+        "bytes": 43880,
+        "sha256": "abbb508d9d17936b5deb13b4ed1ed1bb3530d812abb77afd4d8e1b2e6dce71fa",
+        "git_blob_sha": "2c82be6b5ca3527c1fb9552ac4365fc8ee2ab00c"
+      },
+      "original_lexical_source_members_confirmed": 57,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run109-true-anchor-covariance-torus-request.json",
+          "bytes": 49420,
+          "git_blob_sha": "ccca762afe4ad6ae8836ae9767055c114f6f0682",
+          "sha256": "3418c3e914081171a25d77a8d980feb13f8ac2dcd509748e0bfc540174572e75"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run109-protected-anchor-covariance-parameters.json",
+          "bytes": 12447,
+          "git_blob_sha": "c82951f36e01611601c6a2a5ca27f7bc656e9c1d",
+          "sha256": "9a65bb6d71418462b8b7735edd7c5c2f14be7a3b8de6b28c9753bf2b953c967a"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-delivery.json",
+        "name": "run116-signed-area-normal-spheres-delivery.json",
+        "bytes": 7236,
+        "sha256": "90f6d84317be65261e9266076879bf0eb8e29ed346cda8893336c2e718b1bb9c",
+        "git_blob_sha": "fde89ba517b8d77e76a621b12e54a2ffad77f0a5"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-delivery.json",
+        "name": "run116-signed-area-normal-spheres-delivery.json",
+        "bytes": 5863,
+        "sha256": "5db80808b698d9cae7dae6ef317f292969145cbc9bcccf7a8ac39bee5cbb722c",
+        "git_blob_sha": "d5fd1477c81d6f27580e3f277f80eae4498def93"
+      },
+      "bytes_saved": 1373,
+      "actual_original_run": "46255233533",
+      "actual_original_source": "db4bac3027e797730b23ecc8b96e46d49ff136c3",
+      "original_november30_preexisting_layout": {
+        "bytes": 15347,
+        "sha256": "8604623fbb2b0efca7fc66ad26b0e09c1163a7e214277225b7e79dda52c62045",
+        "git_blob_sha": "c50b9152979fefe77dbbf0233e470dfb4438a967"
+      },
+      "original_lexical_source_members_confirmed": 30,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run116-signed-area-normal-spheres-request.json",
+          "bytes": 14387,
+          "git_blob_sha": "8e92ae1ef0869310ff91aba497c70f7c1adc6db4",
+          "sha256": "1da602746ca55e55b0c6d0114fc09ab87e2a19a3d2db2cc16ad5de6ac50cdb9d"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run125-two-height-finite-static-spheres-delivery.json",
+        "name": "run125-two-height-finite-static-spheres-delivery.json",
+        "bytes": 5531,
+        "sha256": "9131bb52fbb0c3211868186f4a213e41f44514cede5bbdacc8d2ed050ca45928",
+        "git_blob_sha": "d4543dd99e8edfa662af8e7d43f6cb51d1ef1735"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run125-two-height-finite-static-spheres-delivery.json",
+        "name": "run125-two-height-finite-static-spheres-delivery.json",
+        "bytes": 4622,
+        "sha256": "efdd0ee4487d211523c58ae997d9f9e7f6b22b5c7fd17f02aa4cdc9947a7480e",
+        "git_blob_sha": "5fdfe6f8a54bc6f38af5a7479c439f8b03dfae79"
+      },
+      "bytes_saved": 909,
+      "actual_original_run": "46314558856",
+      "actual_original_source": "df04d8ca30c062ea1990ee8da3f406cae061da2d",
+      "original_november30_preexisting_layout": {
+        "bytes": 10478,
+        "sha256": "64d7319d4c55579958a6e622539f5a0b097c311a794cfe66cdece6904b108233",
+        "git_blob_sha": "5bb13f17fde0d7b7484e64c00a15e41da3df24a5"
+      },
+      "original_lexical_source_members_confirmed": 19,
+      "fields": [
+        "/exact_executable_scientific_closure",
+        "/exact_common_controls"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run125-two-height-finite-static-spheres-request.json",
+          "bytes": 14289,
+          "git_blob_sha": "8a5e069957b7f6d82729bf6faa49eafcfe86e8c5",
+          "sha256": "71010724845cef9ba5a6de7d044029c256df0c1b323b2dcf9c0113b6aaebf88e"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run125-two-height-finite-static-spheres-parameters.json",
+          "bytes": 8785,
+          "git_blob_sha": "06b29dedb31dee600d614a22fc59c5bbcd54a53f",
+          "sha256": "de9eef0765f2af8c98f954fba52408a6283e7fc47d1bafb6901f7019d7ed9729"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run132-phase-dependent-fixed-initial-spheres-delivery.json",
+        "name": "run132-phase-dependent-fixed-initial-spheres-delivery.json",
+        "bytes": 5181,
+        "sha256": "c4f3b64d40857417ac5d1673589379d71dd9c07b25348c65fdf2c07f78aa18c4",
+        "git_blob_sha": "d158a98fde397341e10f1889e8eef192727ba607"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run132-phase-dependent-fixed-initial-spheres-delivery.json",
+        "name": "run132-phase-dependent-fixed-initial-spheres-delivery.json",
+        "bytes": 3760,
+        "sha256": "b4a759de618fae7429aa566d047ef1183ab3dd5709b2a92f2628e96d336cff80",
+        "git_blob_sha": "1cde68f2c50cf459b2e029bacf940e0b516f459a"
+      },
+      "bytes_saved": 1421,
+      "actual_original_run": "46324843741",
+      "actual_original_source": "328f4ba7a1365c743259695742b4ffd407b3d2be",
+      "original_november30_preexisting_layout": {
+        "bytes": 16047,
+        "sha256": "5af940d154414583a3c524a3fc4032b664957f3fee0e999f0926e5fcbaa3847b",
+        "git_blob_sha": "924d0fafbbe5497a44b4cd995d88f7146a34b9be"
+      },
+      "original_lexical_source_members_confirmed": 27,
+      "fields": [
+        "/exact_executable_scientific_closure",
+        "/exact_common_controls"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run132-phase-dependent-fixed-initial-spheres-request.json",
+          "bytes": 19384,
+          "git_blob_sha": "2d347807deeedb7b82901cdb98123248756a758b",
+          "sha256": "2beb9fcf8c43f28a2e6a6cf1ddb6ee7fb801b04e5b7fe499e0c30a6f7ae115a5"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run74-complete-full-angular-codazzi-shell-delivery.json",
+        "name": "run74-complete-full-angular-codazzi-shell-delivery.json",
+        "bytes": 7326,
+        "sha256": "5723c7ce93b65f8ca0e7d9c0ba7c2787ff2de5b73ae3017d7e698bc8748d94d0",
+        "git_blob_sha": "42f487dea8e8c8b6295575745c0c886d52656416"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run74-complete-full-angular-codazzi-shell-delivery.json",
+        "name": "run74-complete-full-angular-codazzi-shell-delivery.json",
+        "bytes": 6681,
+        "sha256": "14d664925b403226b65b21635fdea92e61fc446fc8103f52cd068135577d65f3",
+        "git_blob_sha": "f637e1da3a238298a8a6f3eec8d59637ba03a4af"
+      },
+      "bytes_saved": 645,
+      "actual_original_run": "46209779968",
+      "actual_original_source": "5a36b446a953325fab21a13f0e17879a66c8e21e",
+      "original_november30_preexisting_layout": {
+        "bytes": 24726,
+        "sha256": "241a300ea760550b8c1220c789db41e93afbb24370d52469acab13d79708135c",
+        "git_blob_sha": "681567beb6101a0a549f8ea4925ab1ee486b5334"
+      },
+      "original_lexical_source_members_confirmed": 15,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run74-full-angular-codazzi-shell-request.json",
+          "bytes": 27943,
+          "git_blob_sha": "00dc24517f402e2bcc3aadc6bee5411d3189d3c9",
+          "sha256": "d5dad650305643a79599cdfae88c1bb080dd4cb7087ec26f6f855d57fe696ed1"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "name": "run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "bytes": 7504,
+        "sha256": "e8ea6ee65630184c4d83ccbf840306d948bcacf7c0fa969f0e68ffb76a66d5c9",
+        "git_blob_sha": "7903c5f98424f123f12ac0bd51ed440530ea8607"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "name": "run75-complete-parity-gauss-kernel-shell-delivery.json",
+        "bytes": 6612,
+        "sha256": "2f38b69693b3b74dd90256407dfde694b65079bff793b16b23779c5a37ec4991",
+        "git_blob_sha": "bbcb98570941714e1203a86adf8c22e9e711e82f"
+      },
+      "bytes_saved": 892,
+      "actual_original_run": "46210425774",
+      "actual_original_source": "45c94cb162943e50cbcf6acefd7c8ef76b5b37de",
+      "original_november30_preexisting_layout": {
+        "bytes": 27128,
+        "sha256": "e2369dac5628dac6f8fccdee7c73445085e2d2e4263e1ed70181cb6ed24e6657",
+        "git_blob_sha": "786e76b8c3c0b8577c92a58236620e63904b6a62"
+      },
+      "original_lexical_source_members_confirmed": 18,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run75-parity-gauss-kernel-shell-request.json",
+          "bytes": 30327,
+          "git_blob_sha": "d727544c61784137378491832d91bcfce4f1e19a",
+          "sha256": "135b43a822033e936c00b536037569450aa5155d5170b9da72286d200cb6577f"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run76-complete-conformal-inverse-shell-delivery.json",
+        "name": "run76-complete-conformal-inverse-shell-delivery.json",
+        "bytes": 6132,
+        "sha256": "5f6d59e496ce81af759504a0dfe559d35d4cea83d89dad005c2668c3d75c4350",
+        "git_blob_sha": "99ee6b4b6ae2731f0c07bd7590229e51cdadccb8"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run76-complete-conformal-inverse-shell-delivery.json",
+        "name": "run76-complete-conformal-inverse-shell-delivery.json",
+        "bytes": 5112,
+        "sha256": "44c3c6a5fac6e35cb40df16dae87b83753991e3b589189f253e3ae579f30851a",
+        "git_blob_sha": "6acede7a51a6e3c521a09fac626d5c73b210448f"
+      },
+      "bytes_saved": 1020,
+      "actual_original_run": "46212626407",
+      "actual_original_source": "610c7e7a716f2f05ff7506e1b1d046fcecd6f2aa",
+      "original_november30_preexisting_layout": {
+        "bytes": 22598,
+        "sha256": "c92c8a051689ad11d4297d1d8b0821bc7986dbf24ac0d532f83a30454057cc66",
+        "git_blob_sha": "a9b8f16371cfa6b29dfa25288a9b0485ad94b2f7"
+      },
+      "original_lexical_source_members_confirmed": 20,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run76-conformal-inverse-shell-request.json",
+          "bytes": 32075,
+          "git_blob_sha": "6e41c1acf84c71cf05638c356817d1d6dd862893",
+          "sha256": "fb17c560b129b3fc4bc5c8e241b1d3dccbbbcdd3281e6628bc97c2522afa4f32"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run79-complete-conformal-spectral-shell-delivery.json",
+        "name": "run79-complete-conformal-spectral-shell-delivery.json",
+        "bytes": 11859,
+        "sha256": "c26d891d6a10de15bd6a692c9ada1283c2f9d69182c9a11ea44e1f4bfb42a38d",
+        "git_blob_sha": "32e883dc6fcbd3cca10c16c971ffbae47d2dc7c7"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run79-complete-conformal-spectral-shell-delivery.json",
+        "name": "run79-complete-conformal-spectral-shell-delivery.json",
+        "bytes": 10776,
+        "sha256": "9308f90c8348c4a9f12ef3f1327576446c69867b6d085716710b4ad52db08bf4",
+        "git_blob_sha": "dcf981261b78d3664d1a448caec2b5ea6c9325d5"
+      },
+      "bytes_saved": 1083,
+      "actual_original_run": "46219071745",
+      "actual_original_source": "624bb403ec039f62f20462df2d6f52cf7c271ea7",
+      "original_november30_preexisting_layout": {
+        "bytes": 38105,
+        "sha256": "25a0206221115b045f7e4f23624cc36e01bb3e0c2cb01326efa2a22a1878f34e",
+        "git_blob_sha": "c0bb27707eec24d36ca19eba577debc281abdd0a"
+      },
+      "original_lexical_source_members_confirmed": 22,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run79-conformal-spectral-shell-request.json",
+          "bytes": 38024,
+          "git_blob_sha": "2f158ac42d40e87ec03fda21dccb2492b0a8c2f8",
+          "sha256": "9ff91fffb135cd938ecca918d39549f472372ac61065b842240eb4157af831f8"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "name": "run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "bytes": 4501,
+        "sha256": "8dc0c80d0af1005c51cfe8dfb55d8e08af51550422c5baf165c624db09169468",
+        "git_blob_sha": "bccd61c61f5a9dc94538d30c2957497c9b1c6dea"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "name": "run82-complete-entire-periodic-temporal-lips-delivery.json",
+        "bytes": 3294,
+        "sha256": "809f740aaaa18e5ebba597fdaa11b8833b8252d2f82e4b38d89ec6037a61586a",
+        "git_blob_sha": "c73dc4e2f0032ba364637eb5e717880aab03b4c9"
+      },
+      "bytes_saved": 1207,
+      "actual_original_run": "46219235403",
+      "actual_original_source": "91757a24c78b49cc1f00ae27bea4a05404efcf36",
+      "original_november30_preexisting_layout": {
+        "bytes": 25314,
+        "sha256": "e3ced96e8efb3adc1be78944b0ee560a6f8545831d6ebc2ba9214a18ae6c5c1a",
+        "git_blob_sha": "3abe37c9ac4d32fcc8b0c1fce931b8b5673fad4f"
+      },
+      "original_lexical_source_members_confirmed": 23,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run82-entire-periodic-temporal-lips-request.json",
+          "bytes": 27589,
+          "git_blob_sha": "3845101b7ba0827f40958f855371d0f700266b86",
+          "sha256": "eddc897cfa618606d1215463cbb301662e1e0a40e736564598ca2c3a4aa8a40b"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run84-complete-wide-periodic-lip-reach-delivery.json",
+        "name": "run84-complete-wide-periodic-lip-reach-delivery.json",
+        "bytes": 5282,
+        "sha256": "cac0f7bd2bfb1b86a827a53b6d9ffbb18328b27da6970b9c53abdfe4446e1c4f",
+        "git_blob_sha": "563644303b6eee147d1a1bb434c3389ec35bb539"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run84-complete-wide-periodic-lip-reach-delivery.json",
+        "name": "run84-complete-wide-periodic-lip-reach-delivery.json",
+        "bytes": 3445,
+        "sha256": "dbb4a63a48f2edd04dc5085871cd1af30eca33551fe2e7bea0fbded112bafe56",
+        "git_blob_sha": "2bfd45c3b3eba4b2f8dbd7ee4fc5fd04f81caa17"
+      },
+      "bytes_saved": 1837,
+      "actual_original_run": "46221177238",
+      "actual_original_source": "0fd33a905cf50dd110728745f0d5630b8f9da13e",
+      "original_november30_preexisting_layout": {
+        "bytes": 26497,
+        "sha256": "f79aa84afbae0f90513135a1a131fbb6ec22ac7cf1d032665cafb7f2584a73ea",
+        "git_blob_sha": "97771dd252cb6e9bd05e98a64b848c11d916e819"
+      },
+      "original_lexical_source_members_confirmed": 33,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run84-wide-periodic-lip-reach-request.json",
+          "bytes": 29866,
+          "git_blob_sha": "ba2a37b1a413a74cafc2afe818f1307441c7ef56",
+          "sha256": "81d3eab67c6ddb5b3e6dfd2da05ceb6c3b2b3946bb4a6abedf580b9c93c0ec20"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "name": "run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "bytes": 5757,
+        "sha256": "3d28a36c856039bf926a0310a850032e0b5ddee74b3a50a7411ac606c8be6760",
+        "git_blob_sha": "b169654c9f4499a0760073b91076595545af6a64"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "name": "run94-central-cylinder-free-disks-and-shoulders-delivery.json",
+        "bytes": 5007,
+        "sha256": "8c6f318bf41c29457e61f1bb55dc2d98a3037993310682477d3627fdc86f11c0",
+        "git_blob_sha": "d67afba07f3fdbfbc6812704774de58d3733d78f"
+      },
+      "bytes_saved": 750,
+      "actual_original_run": "46230662285",
+      "actual_original_source": "ffc200eee9339b7a97bfaa223020b9f379784193",
+      "original_november30_preexisting_layout": {
+        "bytes": 62791,
+        "sha256": "4e7e8fa46ba2063b4618ceb3dd113acf5b13bf3969d1cc2a896cab88cb8eca7d",
+        "git_blob_sha": "2c9e71f9d2769fad2d4887d93b3287b2a9b6166e"
+      },
+      "original_lexical_source_members_confirmed": 15,
+      "fields": [
+        "/complete_new_or_shared_delivery_files"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run94-central-cylinder-free-disks-and-shoulders-request.json",
+          "bytes": 61157,
+          "git_blob_sha": "f8de8dd70bba2210a72aaca9fb2b32c5a1c2e135",
+          "sha256": "38838f333c9b799fc85628d9407761d67ca5c38a834c4be65d84de21784c9ceb"
+        }
+      }
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-delivery.json",
+        "name": "run99-safe-five-arc-physical-torus-delivery.json",
+        "bytes": 8724,
+        "sha256": "d6cf56fcb93bca6a9591713b465b7d30457373b25fc282d208e35e5a49b1d7f8",
+        "git_blob_sha": "8fea893494e2e67677e429b5705803bbc91e6e74"
+      },
+      "new_note": {
+        "role": "Natural original public calculation, neighboring documentary paths to the same fixed request member tree",
+        "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-delivery.json",
+        "name": "run99-safe-five-arc-physical-torus-delivery.json",
+        "bytes": 5863,
+        "sha256": "059af4416c17038a6a718b856b09c6af34d67f6c8ad4f81551f42317143626df",
+        "git_blob_sha": "f58cc5fbff7525ba17309cec7843a05d9a74d864"
+      },
+      "bytes_saved": 2861,
+      "actual_original_run": "46232275499",
+      "actual_original_source": "d32b06c52bf963244eeef63477653e13911d5d93",
+      "original_november30_preexisting_layout": {
+        "bytes": 38475,
+        "sha256": "f619d6040bd0435b8cbf8652351aa00f29cc1acaac9517debc9baa9a28d4ee41",
+        "git_blob_sha": "ba5e0e4ae0f121cd881fe67434a067d3be4af403"
+      },
+      "original_lexical_source_members_confirmed": 49,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ],
+      "unchanged_scientific_input_closure": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-request.json",
+          "bytes": 44310,
+          "git_blob_sha": "33078602b46f51ce227238f0d63a0d3dd77984b3",
+          "sha256": "d62834bcd0ae7028dbf30a409c3a7b7863f3650a4e46eed84a125df67ffc1ce0"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run99-safe-five-arc-physical-torus-parameters.json",
+          "bytes": 10250,
+          "git_blob_sha": "4b28dee492c72d3d0339e658ded73a7fd3069921",
+          "sha256": "5da37c8a0da6c351c457df9e3a769338cd962cf6299ce3115129054c26c225e4"
+        }
+      }
+    }
+  ],
+  "old_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+    "name": "restore_completed_publication_metadata.py",
+    "git_blob_sha": "10cf02ef7b7d7445ac90ffc7a714a2e6f4c1524d",
+    "bytes": 14517,
+    "sha256": "771c677fa5e7bb23bcda87e01b4d0373ba10b3b229385ab7b26f83c9f013eaff"
+  },
+  "new_reader": {
+    "role": "Preserve the existing original-publication decoder and expand neighboring documentary source pointers",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+    "name": "restore_completed_publication_metadata.py",
+    "bytes": 16046,
+    "sha256": "0fb65530cda000c0a5f6e19af666870f1dd710d14d09aa4ae56b26219890ae39",
+    "git_blob_sha": "aeba27ea4ef71c4212ddb9a114376e6a5d87a70b"
+  },
+  "net_topic_if_all": 22243,
+  "scope": "Fourteen documentary delivery copies for naturally ended original calculations. Only already existing original_member_from/pointer metadata references in original order are grouped by fixed source and shared JSON object path. Every referenced source member was read at its given whole unchanged request/parameter file; 437 real member pointers. Every previous full delivery was independently restored byte for byte and compared to its whole SHA. Unchanged public original science, requests, parameters, primary returns, outcomes, dates, and unknowns. The existing administrative decoder still reconstructs the original published exact bytes via its old default CLI; optional --prior-source-member-layout reconstructs the immediately prior archival representation.",
+  "compatible_previous_layout": "The preceding reader only treated arrays/objects with the two exact original_member_from/pointer keys as individual links; the enhanced reader first expands the dictionary of adjacent actual source names to those identical exact keys. No code path in the old scientific workers or requests changed."
+}

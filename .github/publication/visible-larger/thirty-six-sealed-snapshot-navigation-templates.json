@@ -1,0 +1,977 @@
+{
+  "schema": "36-sealed-checkpoint-navigation-pages-with-complete-original-static-templates-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-final-interface-update.md",
+        "name": "2026-11-12-HANDOFF-before-final-interface-update.md",
+        "git_blob_sha": "7b232d643537875af196048891b16eb377e5af25",
+        "bytes": 1182,
+        "sha256": "e33d249259a9cd7adb8c85361d79fef86b324df0b700a904d5cb3285a8899e97"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-final-interface-update.md",
+        "name": "2026-11-12-HANDOFF-before-final-interface-update.md",
+        "bytes": 754,
+        "sha256": "5aa16c4d4a5986699869190b5154f2e5c1f9b6a4735af3785e22c0b294772721",
+        "git_blob_sha": "649e39a3e9e861c67c3f0434af9d884fe7d1aef1"
+      },
+      "bytes_saved": 428,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9946,
+        "3b214b34c3d5b49ec1486c835ef4affe37180d6b",
+        "5f7dd59c1cd715b1970644cd1e6a6f6bb78d41a5ece76b78dfc9ea2365f84c2e"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r63-far-correction.md",
+        "name": "2026-11-12-HANDOFF-before-r63-far-correction.md",
+        "git_blob_sha": "4ff29587812becc7e58831fff63d54dc33d74224",
+        "bytes": 1170,
+        "sha256": "afd0d6d8f82706aedb743fcb28c88dd7890ac20ecbd879bf76265aed35212130"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r63-far-correction.md",
+        "name": "2026-11-12-HANDOFF-before-r63-far-correction.md",
+        "bytes": 750,
+        "sha256": "1afb65b0e4e958d4d9fabbec45de465272e39abb845e2123857e572f6b396e4c",
+        "git_blob_sha": "cafa4692333c855646f6612a582655818254c7dd"
+      },
+      "bytes_saved": 420,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9925,
+        "305aac5e261789a5c1543cf40469b3c52a2ebf13",
+        "e5dd1fa26fe5627442d9a05e11194f55c959487f899c79dccf2647c32cdb8194"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r67-cache-update.md",
+        "name": "2026-11-12-HANDOFF-before-r67-cache-update.md",
+        "git_blob_sha": "77b7c1c77e1c905c40d53420b221f791d0c443d7",
+        "bytes": 1164,
+        "sha256": "932ccf8ec1c9e2655f8362de7945c4c6695a428e723985724c03df2d36da39f3"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r67-cache-update.md",
+        "name": "2026-11-12-HANDOFF-before-r67-cache-update.md",
+        "bytes": 748,
+        "sha256": "1dfd8c1ec7c6aa781d92365c1fd9c5e71190d1c7724fde740600ee0619b446a2",
+        "git_blob_sha": "bd463ad6e981ee00a5e9f081f557ecc00b2f9ae5"
+      },
+      "bytes_saved": 416,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9823,
+        "422aad0f5cdb29e10fa099c3d562530e030d5f0e",
+        "6b0897d73795294300a1662ea3bcbe0f991db33748b94f68dd6055325bf5db15"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r68-space-checkpoint.md",
+        "name": "2026-11-12-HANDOFF-before-r68-space-checkpoint.md",
+        "git_blob_sha": "701472f41a3502d4eb329f127e77a98d2f5d7d2e",
+        "bytes": 1176,
+        "sha256": "330d6c209d8db53bbbcf5e8068726d88c6c8131915320a1ceda2a749bcd5417a"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r68-space-checkpoint.md",
+        "name": "2026-11-12-HANDOFF-before-r68-space-checkpoint.md",
+        "bytes": 752,
+        "sha256": "9fd3ed87182f481e22866eecc8535beef0365563921d788d4162604370d02f3b",
+        "git_blob_sha": "4db0f1f9b3473f5040aee965519d78e13d0fd910"
+      },
+      "bytes_saved": 424,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9761,
+        "f7c86623554e228a6bef43febff83207bf022084",
+        "a772b47ff66ca3b03cfbb658e938dab80c9eea5287eabc7003c78058031a332f"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r70-live-update.md",
+        "name": "2026-11-12-HANDOFF-before-r70-live-update.md",
+        "git_blob_sha": "87c339ee70991e5dc017e9ce3bc30d677a43c986",
+        "bytes": 1161,
+        "sha256": "4d1f737e560e66482cb7067d875ec1e0c07b63a882ece3565de98bdbf1cc6742"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r70-live-update.md",
+        "name": "2026-11-12-HANDOFF-before-r70-live-update.md",
+        "bytes": 747,
+        "sha256": "0b56603a900e016b377152cfcb888e5fd5c5ef822843e22e56b7cf7da18d5e9d",
+        "git_blob_sha": "4a2a98db85299b8ee85facb793df7673ee58ece6"
+      },
+      "bytes_saved": 414,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9881,
+        "56613dfbd419154d891afa54057f2575b88acbde",
+        "0e158bd2eabec0458f07e524ccc6f6857911117725de14b9ae461b81b3dadf58"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r71-r72.md",
+        "name": "2026-11-12-HANDOFF-before-r71-r72.md",
+        "git_blob_sha": "504003a0e768d05d57a4b2f3eb293abf6ce4e4b1",
+        "bytes": 1137,
+        "sha256": "aebf11dce483f938cd7f3b2a3e2dcebc0faeb2c13b663130a9513a986a57b18e"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r71-r72.md",
+        "name": "2026-11-12-HANDOFF-before-r71-r72.md",
+        "bytes": 739,
+        "sha256": "98fcf0ff473557fcafc8ad1cd08709674e5197264a57d291ea831a426886598d",
+        "git_blob_sha": "18c5e9abfa430ec9c2e584ef1659ac2d0ca18fcc"
+      },
+      "bytes_saved": 398,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9814,
+        "bad25f4000cfe8482058f9b1b2c18b38ca24bd3e",
+        "4841d8cca02be1b27d226258c916d90d39178193a9289e98dbe31d600945ab7d"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r74-r78-update.md",
+        "name": "2026-11-12-HANDOFF-before-r74-r78-update.md",
+        "git_blob_sha": "da907f444c29eb5db9bdc0d865ac5c6ab2e0047a",
+        "bytes": 1158,
+        "sha256": "63ab36f71372713d0a53c6a01ebd3cf6c61ec8bc2183d635acc59c943e7b6485"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r74-r78-update.md",
+        "name": "2026-11-12-HANDOFF-before-r74-r78-update.md",
+        "bytes": 746,
+        "sha256": "b661d068c677334e17e5fef10799d13eab581a17ecc26ab897450a57145e35a3",
+        "git_blob_sha": "ae89bd7479587307603a5f66ed02f2d66bab297c"
+      },
+      "bytes_saved": 412,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9777,
+        "5abb805ca42f508f74a249985ef1259b5e4d3b9e",
+        "e3bb40959e30a3bb7fc926285a9627b161923c4eb8343925d961da0745f683c5"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r74-r79-publication-update.md",
+        "name": "2026-11-12-HANDOFF-before-r74-r79-publication-update.md",
+        "git_blob_sha": "f71bf1dd5666efee0e3fd9533b7474348c7e4851",
+        "bytes": 1194,
+        "sha256": "7887006add554fc2618119f12855059848b4411f2e890bff0b1477b778709230"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r74-r79-publication-update.md",
+        "name": "2026-11-12-HANDOFF-before-r74-r79-publication-update.md",
+        "bytes": 758,
+        "sha256": "1ec0548068acb048ee13c53d4c065909dabd07280637d3c4e6da12b02c48f29d",
+        "git_blob_sha": "dd934ca7949950f10a48dccfc8e52da07b9b88bd"
+      },
+      "bytes_saved": 436,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9673,
+        "672ed10ebd86a9dec18d86a0c1951c7bf7fdf43c",
+        "632297f63e4a42a8820235fd67819a8fca3fbcbcdb223899f216fa296461fb78"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r80-r82-update.md",
+        "name": "2026-11-12-HANDOFF-before-r80-r82-update.md",
+        "git_blob_sha": "145fb265c4cbb3a5ead6e77dcfeea1f9f9a0d16a",
+        "bytes": 1158,
+        "sha256": "80ac673ed210c67ce6b7ac1f704b20ca5a3a4a3d931e35c9ac7c210c167df7c3"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r80-r82-update.md",
+        "name": "2026-11-12-HANDOFF-before-r80-r82-update.md",
+        "bytes": 746,
+        "sha256": "1af33cff72bb7883b1366500a18d3a989f692fe7996a35a8c41b182892b1a7d9",
+        "git_blob_sha": "6a06e38a0a7f68fa757520104f2c0846adbe939b"
+      },
+      "bytes_saved": 412,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9468,
+        "61327c7b5be9548e093af623f777a643a99f04b5",
+        "9bc2ffd8540b9ad2f8ca8a4e7c9840db2987b5756be3ca06b100a7b511cd884e"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r83-cut-update.md",
+        "name": "2026-11-12-HANDOFF-before-r83-cut-update.md",
+        "git_blob_sha": "24d1f10438be76cffa5ad2a4e3d650bc365f570d",
+        "bytes": 1158,
+        "sha256": "715cce35610f953373541d3180aa74f60582e66a6e38e481b9302422cf54b56e"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r83-cut-update.md",
+        "name": "2026-11-12-HANDOFF-before-r83-cut-update.md",
+        "bytes": 746,
+        "sha256": "a3e066f0168ffa164ea94506e3772f6e08ec17703157495fce5bc601b41b711a",
+        "git_blob_sha": "2bc9c44df24d5e4ff2e8a47fc22204529fd95382"
+      },
+      "bytes_saved": 412,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9542,
+        "b638ad7fab21d2cc0296d50baa8e97718bf6ce89",
+        "3ee977473605e68e6887ef34b34f2df0556edb57b4d57bc702d9f70e8ee00a0d"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r84-r86-update.md",
+        "name": "2026-11-12-HANDOFF-before-r84-r86-update.md",
+        "git_blob_sha": "7535e6036c01fe38d7ed67c663841b2b73df2f44",
+        "bytes": 1158,
+        "sha256": "7d1ab7c0f94e7a1aa68bcd2ab893d6e08fda3760f6cc0e84e8bd4544b18e6f65"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r84-r86-update.md",
+        "name": "2026-11-12-HANDOFF-before-r84-r86-update.md",
+        "bytes": 746,
+        "sha256": "58f1e27b46b33ece2558c2b13a20fb65a08597c22bb0aea46c4c9061c06ca970",
+        "git_blob_sha": "38ed56edeb0e650119e09b7e404806adca1bc94d"
+      },
+      "bytes_saved": 412,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9935,
+        "15e88c9c6275895bc7511fa8ffdb1948f281176a",
+        "0152f659577b6c9a8c6167016c42a1118cd6e46f2e18e4a31fbb637109a49342"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r86-complete.md",
+        "name": "2026-11-12-HANDOFF-before-r86-complete.md",
+        "git_blob_sha": "f89a41672f47026c224454685f497a2bfa476867",
+        "bytes": 1152,
+        "sha256": "4f68d6457750465ec052dcb78ec268a458f353a1f628524211c336b51f1b094f"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-r86-complete.md",
+        "name": "2026-11-12-HANDOFF-before-r86-complete.md",
+        "bytes": 744,
+        "sha256": "a368d450ac534702edce71d2a4ef03fe5b5c69f8c3e9d3f93928f158dcf6a952",
+        "git_blob_sha": "da55a351a82e3c2e179c4aa956b0d8eb03d6baf6"
+      },
+      "bytes_saved": 408,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+        9849,
+        "bbf1485bc7e54cbbd2f1f8734962e73b5861e3d7",
+        "56ee11a4587d4c21d8eb3187b4522f43fc2998800b55bc8b2baab9fa228e00e7"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual73-full-readback.md",
+        "name": "2026-11-15-handoff-before-actual73-full-readback.md",
+        "git_blob_sha": "7194e35f7fd56f042d5ea49bccc111074d08b2e3",
+        "bytes": 1182,
+        "sha256": "ed48f32e5b4e75b5918bade3f2a7c94ed87c69e5cd708d706ffaa0ac4ca22593"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual73-full-readback.md",
+        "name": "2026-11-15-handoff-before-actual73-full-readback.md",
+        "bytes": 754,
+        "sha256": "824f37419ab1244b369790a9f69a24100ab3664c2f8eae5a31fadfb4e0397d88",
+        "git_blob_sha": "6fcb199f6f6570dfe598ad386dafed55a29431a2"
+      },
+      "bytes_saved": 428,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "526f191f3f9546ee2ed0e3a3b4082b9983726ca5",
+        9905,
+        "928b5141b95f34ac6a09c75ff30835d45fbc18be",
+        "8de8c5d54e67ff9cbe8cf3ce7cf79116f3aa17cefc537f95c98ffe39ee02ecc6"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual83-87.md",
+        "name": "2026-11-15-handoff-before-actual83-87.md",
+        "git_blob_sha": "3086346d0b522c6afcb15479c9d5904a6783fce7",
+        "bytes": 1149,
+        "sha256": "c2d1cc4b3b22c1fa8b56dec285d2baa5227919fef42a465185451fe86fe1f2a2"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual83-87.md",
+        "name": "2026-11-15-handoff-before-actual83-87.md",
+        "bytes": 743,
+        "sha256": "c762708d234b12faedb940403aa987017a7a09f72281001939713e5aa1ee68b8",
+        "git_blob_sha": "513ecc4708a69ecd2efd5415dcd55f352ca970e0"
+      },
+      "bytes_saved": 406,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "7c387d8708d84bc47d159e23344d6bf434ed9e72",
+        9320,
+        "57761c6c398015e8d242134bc66ca89a9f8b3cf7",
+        "d43273a0a0cb4d5a1fd0f22d9717a857a3d841e4525e6ccc7abba9f0188be72b"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual86-byte-appendix.md",
+        "name": "2026-11-15-handoff-before-actual86-byte-appendix.md",
+        "git_blob_sha": "2fe44feb7554f62e304085dce6bcb1885fd0594f",
+        "bytes": 1182,
+        "sha256": "a58759b0f942556c8286b14707eda012c094c6629e57ed66d61c2fa110cdc9aa"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual86-byte-appendix.md",
+        "name": "2026-11-15-handoff-before-actual86-byte-appendix.md",
+        "bytes": 754,
+        "sha256": "923e3f5dffa68a815f66547fe8fee1e65c9daf464b6c4e825edf28d791be4567",
+        "git_blob_sha": "c9540d2a4ec831acd04c561ed1ba3f4de7393d93"
+      },
+      "bytes_saved": 428,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "bbd2337bc944e6ef86465b3cb4b6a71e97dd7b6f",
+        9932,
+        "9e1cb35be4524030afbf8b2e3cb469c8d1d9b411",
+        "43983e64ce107bf08dc0097ed2807ac533d81bc33708203f48fffa03cadc4e7f"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual89-complete.md",
+        "name": "2026-11-15-handoff-before-actual89-complete.md",
+        "git_blob_sha": "8d48301a2c495ef7313ac7ab07656538727a49b8",
+        "bytes": 1167,
+        "sha256": "3dd5ae9b0aabbba53f399c7f24036c2f215b205a716a2bc6aeabc43f4be1586a"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual89-complete.md",
+        "name": "2026-11-15-handoff-before-actual89-complete.md",
+        "bytes": 749,
+        "sha256": "89603e0c4e83a5eb1e488ee7e9db82be43c716ec3f713f7a0652e6bb384027c9",
+        "git_blob_sha": "a1305c275b2784a1b74308b6ca2addd22fb0dd49"
+      },
+      "bytes_saved": 418,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "0e1d714d1b0778872dc009f58d8c40a4327d9276",
+        9341,
+        "09c374e2156ae19155ed67edd8eb0015382716eb",
+        "fa8e1fe58fd401f18a41ea4ba232fa5765507e5f8a7a4b0e3a4f3dad7ef2c622"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual93-formal.md",
+        "name": "2026-11-15-handoff-before-actual93-formal.md",
+        "git_blob_sha": "79e2157ea1e17d292867676f5822fcf27af3bea6",
+        "bytes": 1161,
+        "sha256": "20066a8db96fc7cfd986f960efb476b4697d4168a64eabefeebb3ef5d5d1205b"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual93-formal.md",
+        "name": "2026-11-15-handoff-before-actual93-formal.md",
+        "bytes": 747,
+        "sha256": "4cbe962bf65fa30f6af52e9237f2cc7e831e394b057f9b7b67ef99150f8dba36",
+        "git_blob_sha": "1c944593b591aaffcebfdde0b10f501f7b78f961"
+      },
+      "bytes_saved": 414,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "71cebcf7a239ab8e3010c9017d230a02e857e7db",
+        9554,
+        "0f43301acb3b16bc16bd71794cd6554862a3fba9",
+        "5ee3778ff648a7a72bebc41016716f32a3952a7d1db61b8337208577e745883d"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual96-formal.md",
+        "name": "2026-11-15-handoff-before-actual96-formal.md",
+        "git_blob_sha": "1009238cb1c2594bd558455e630bed6951cca09d",
+        "bytes": 1161,
+        "sha256": "dbaa5309fb832e3065b2b4e0152a570662ce2f60c28b4988bf2a383785b01fac"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-actual96-formal.md",
+        "name": "2026-11-15-handoff-before-actual96-formal.md",
+        "bytes": 747,
+        "sha256": "ef787c132fd8e7876d9a13788b08be8efeb33a78f9d366ba3575c710df4e5f7b",
+        "git_blob_sha": "577eea60c65ab19f95ad6b4fbaf4e982c06ca1a0"
+      },
+      "bytes_saved": 414,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "bf0a3f1b6a8cde8e2ec91e0eaec4b90d0f578d5e",
+        9702,
+        "2a1100f1bf059ab402d23ebb2b64f525b846abd1",
+        "33a3d8da7d75f5b397011832e1b2018fac1880b51f64ef19a75e10206df98091"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-completed95-live.md",
+        "name": "2026-11-15-handoff-before-completed95-live.md",
+        "git_blob_sha": "329e154bb41bb8243685ae884c7ce4213304ce80",
+        "bytes": 1164,
+        "sha256": "9a0a8e8bf3d746b53b7250a9235e431d5b155c91627f559a7ffd6e12ea0c573d"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-completed95-live.md",
+        "name": "2026-11-15-handoff-before-completed95-live.md",
+        "bytes": 748,
+        "sha256": "7e8717cf2d8c05294a2c55a0ad169dd46797ef4a6b32f382b26a1ba757950d53",
+        "git_blob_sha": "9ae59aced33a66177ec2b8a05e00b27dc903bc70"
+      },
+      "bytes_saved": 416,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "87124fec523045fc57dbd70f0b71b09ce4d7e4aa",
+        9511,
+        "75219232c82a4c4a59c30978f1f567f790632233",
+        "738436ae2a2c603ee3c57d97310334b0160bbd07532c23ce3bfd6f8a0f78f0eb"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request91.md",
+        "name": "2026-11-15-handoff-before-request91.md",
+        "git_blob_sha": "950090dd5679dd29ec6cedf4a5e5dd520eb81469",
+        "bytes": 1143,
+        "sha256": "a9370956cfb8ed39d4167bc02afee1663408d22d0bf152e1817a054c4dc5d2f7"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request91.md",
+        "name": "2026-11-15-handoff-before-request91.md",
+        "bytes": 741,
+        "sha256": "38f2aff319db019ac6046e07357c33a4f719cbb169a647abc50e4d32d441f9f8",
+        "git_blob_sha": "c800c3c1b561cbe9ed9f234f010f4581a0474649"
+      },
+      "bytes_saved": 402,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "9498d32d212464ac7616161bc12adc54e5f4230f",
+        9854,
+        "df89c4e057b3addbf4603fc183fb07b6267529e0",
+        "1954b4826d3fbcab5f5ab01bd1f6183d38bd49c662e10e52e1ab19cb9f195819"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request92.md",
+        "name": "2026-11-15-handoff-before-request92.md",
+        "git_blob_sha": "896e4120e0b88eb63d16e86f23e93e6b6eaeab00",
+        "bytes": 1143,
+        "sha256": "36c4f9f1aedda04fab8eea11d619ff23d5b0fff068db0dce42d8d24cfffe9951"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request92.md",
+        "name": "2026-11-15-handoff-before-request92.md",
+        "bytes": 741,
+        "sha256": "641d86ce61a39bf3899abd556eec120d1f3b0490dd69ad16b13f66a881ef9d79",
+        "git_blob_sha": "382914e01da5a342f9beee044ae865a53f7ce856"
+      },
+      "bytes_saved": 402,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "bf861d0edba1668aa81482670dc2d2eb0f21fae2",
+        9878,
+        "b663ccf0a45e9c6de9c4a640483ce175bab03864",
+        "76c5bc1bfd0ac05125d2ec5f2f5662a11fe43feb0fe92ad50363a06d30c2643d"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request95.md",
+        "name": "2026-11-15-handoff-before-request95.md",
+        "git_blob_sha": "5e35dfb374dd2ec4dc2b04b56b5221983af1d4fd",
+        "bytes": 1143,
+        "sha256": "514b8927c4f5c36214f645c33ed5da026204b791b14777907f275870503c8885"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request95.md",
+        "name": "2026-11-15-handoff-before-request95.md",
+        "bytes": 741,
+        "sha256": "b4adfebd9f1672904632906e56f7848cf43eeaf30de85c70b7d71dbf01f80fa2",
+        "git_blob_sha": "cd35c4b89cd51728547426af2915a1d85be81c4e"
+      },
+      "bytes_saved": 402,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "c01336362e2c19f6e427f6802d717714b314cbc0",
+        9359,
+        "898daab25152d07df2de72f4112644dc38e68aaa",
+        "1b0aac43e6ddd714b2a6b942094642dffa1eee84d9519df91ac52e292804b04a"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request97.md",
+        "name": "2026-11-15-handoff-before-request97.md",
+        "git_blob_sha": "3365d41273ce3f499e9d607e295398c56bf6c657",
+        "bytes": 1143,
+        "sha256": "eb9c550d98fde426d8c411799d32ce6a33399e9ae51c46e78b92c903113eb871"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request97.md",
+        "name": "2026-11-15-handoff-before-request97.md",
+        "bytes": 741,
+        "sha256": "3e6b5cadfabde00987460feeeb7f1bc3d2d559c3b2ea3d526e65ae3f911d04b4",
+        "git_blob_sha": "ee52320fa6ad9f594126dc21fa5d847c7bcf0ef2"
+      },
+      "bytes_saved": 402,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "348f3065942fa62d601f33bea4179f7e8adc6811",
+        9697,
+        "63d82c02d0818f3d9a9f08110bd45076bd521b5e",
+        "23c086f9a37b64ada90f64ae1087ad3dedff7df08bac29cacbccf66cb0828d51"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request98.md",
+        "name": "2026-11-15-handoff-before-request98.md",
+        "git_blob_sha": "b9c08c453463d09859891a024a4ab98393312b5b",
+        "bytes": 1143,
+        "sha256": "329cfa4e549f9598d923bc7b6f2511f8d847d99c839f18a5b1dbcb7493e7d2be"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request98.md",
+        "name": "2026-11-15-handoff-before-request98.md",
+        "bytes": 741,
+        "sha256": "a48e52cf4d0e602e9bafa2148fcc5e425d245e8dee0f17fdacefdbeaad6c81e7",
+        "git_blob_sha": "dfbdadcf567aa1be8be64bc42e914f9d5b50e337"
+      },
+      "bytes_saved": 402,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "f6082859b884d2fba16f39cc0ddf9c2481726c74",
+        9075,
+        "c63ada62597fa953f493ce437026f837025d5e17",
+        "2bceb7ca19d8fe511411f337f9f59e1d9a4e0db98eb62ddaede1ba712395d954"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request99.md",
+        "name": "2026-11-15-handoff-before-request99.md",
+        "git_blob_sha": "d3e884dcdb6528ffa4449f370f72fd184faa2ec1",
+        "bytes": 1143,
+        "sha256": "5c2d672a6c890a93836bb12b965d256e18fcd3db8bd5ab7a2f8d4f21a1ed1260"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-15-handoff-before-request99.md",
+        "name": "2026-11-15-handoff-before-request99.md",
+        "bytes": 741,
+        "sha256": "163d33315c06e338c573dc17d96fde65a33b070ca3d96c3c036aa8f70f6851e3",
+        "git_blob_sha": "e9d4b45b6bdc4f1a06606a3464d051c99799453b"
+      },
+      "bytes_saved": 402,
+      "original_direct_link_count": 4,
+      "template_path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "whole_recovery_fields": [
+        "4f8dee583c72fc8a49115c206f7b8083dd38efa1",
+        9450,
+        "c607b4f3f3dbdde04fc89bae039073f5d01a2d18",
+        "968e2e524a741e38e314dfe450a846175d32869f011a6ee1b925a1a2efccefe3"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-actual112-2026-11-15.md",
+        "name": "open-checkpoint-through-actual112-2026-11-15.md",
+        "git_blob_sha": "3c2858ed8f175698a8826617d870a768d2b6de48",
+        "bytes": 1750,
+        "sha256": "68dd2a723bb253edf799e65b2665bd6352a8cb786d0c7ed74ef20f16008ceb25"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-actual112-2026-11-15.md",
+        "name": "open-checkpoint-through-actual112-2026-11-15.md",
+        "bytes": 815,
+        "sha256": "64a21ba3f9e1ab6fe74e1c40df90b5f03c78756ec9fdf45249fe0ec05a671ab5",
+        "git_blob_sha": "0fb0f62e7d4aaf5abdef7db9603eb734e716b7df"
+      },
+      "bytes_saved": 935,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        22033,
+        "bf58135277abf5ffc7c3acb9149547c99c41d41b",
+        "eb41ecd39ab51f670b46126edd69a1ef0717ca7a9af3051788871e0629db793e"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request105-dispatch-2026-11-15.md",
+        "name": "open-checkpoint-through-request105-dispatch-2026-11-15.md",
+        "git_blob_sha": "e3b9d61ad6a2c4a688cd983d99f522ec33e9562e",
+        "bytes": 1780,
+        "sha256": "d41e94ec1bad9f52af5b574a445b1316f856a3892f468c6ffc2304d763d25bbf"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request105-dispatch-2026-11-15.md",
+        "name": "open-checkpoint-through-request105-dispatch-2026-11-15.md",
+        "bytes": 825,
+        "sha256": "8f37b93263353fc110957e7288a21790920d6fd6ebc1d53ad500f33040b89be4",
+        "git_blob_sha": "93c4a0cec611f5454043d30c168993371d245044"
+      },
+      "bytes_saved": 955,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        29919,
+        "fb4f3bde04267c67fdc228d97301c0f2365aa2d3",
+        "da3f0f982aeffafc809e22eded08b12ae223a176268cfe83482b2a114e575cf5"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request126-2026-11-15.md",
+        "name": "open-checkpoint-through-request126-2026-11-15.md",
+        "git_blob_sha": "a5ac86facfb54c16876ff7881e2f0823eb888142",
+        "bytes": 1753,
+        "sha256": "06fea7db6d192d3405901e0ecba9dd99abb56b4ae7d77d3d50f8ff9a9327574b"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request126-2026-11-15.md",
+        "name": "open-checkpoint-through-request126-2026-11-15.md",
+        "bytes": 816,
+        "sha256": "b1cb6563113e26b3e34586e56f758213483555a046e24da5dbd3db7c5851e778",
+        "git_blob_sha": "6e1e05acd5c5cf29f41ddbf40b18c3e7946476bd"
+      },
+      "bytes_saved": 937,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        27992,
+        "0eff8eab917bf46d71a80056d3df5ce5c361df2d",
+        "5cbd59e64e9cf3dc1ca9814e30aa9d6f29ddd94faa82f29e10db42393f82f2dd"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request134-2026-11-15.md",
+        "name": "open-checkpoint-through-request134-2026-11-15.md",
+        "git_blob_sha": "b3d522504b41582db707a74005c6d09f6fda9f3b",
+        "bytes": 1753,
+        "sha256": "e98383fa0e2f75bd828ed5c46608a571d526471c708a8d70e4199ff9c9b2eab1"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request134-2026-11-15.md",
+        "name": "open-checkpoint-through-request134-2026-11-15.md",
+        "bytes": 816,
+        "sha256": "0159b4d009d6f3ce1400bb7a547147347cf2f25198058436096c91de89ea82c9",
+        "git_blob_sha": "c6296dae1fbcd509a77c8b3fe5b09ec3dc84c46e"
+      },
+      "bytes_saved": 937,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        27648,
+        "4c50aac3199621bc8eb377de92d19944878d84ee",
+        "d6d1034478133e069c772b940f1654b055a5d67cdb6fd28e02a1fa9640a962ab"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request155-2026-11-15.md",
+        "name": "open-checkpoint-through-request155-2026-11-15.md",
+        "git_blob_sha": "005edf0b70ac0143d624bfd1434c42939d1525c0",
+        "bytes": 1753,
+        "sha256": "3c3a5c8083c128d163fa5e3dce3af3b2082e6709cb099a84e31cdc089b7cac97"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request155-2026-11-15.md",
+        "name": "open-checkpoint-through-request155-2026-11-15.md",
+        "bytes": 816,
+        "sha256": "3fa3106677a7cf920bf3f53ae738967ddc874f1c7061f61171334ef39a693ce9",
+        "git_blob_sha": "972fb8034ef36d6b7fdcd4c5f8316263622993bb"
+      },
+      "bytes_saved": 937,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        30007,
+        "2044b4d60015111f60debe16faaf8cfc714786f3",
+        "7f18d55d6aeaf90e0cbd753141f41468c7ebe4823ec742965bf92b19e51280a4"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request163-2026-11-15.md",
+        "name": "open-checkpoint-through-request163-2026-11-15.md",
+        "git_blob_sha": "69c5fbdaae95aed0d0d89e6c45d5d458309885e7",
+        "bytes": 1753,
+        "sha256": "be9784a5d85608637c337bdd881a9c0544573d5bbdb0e04799f7aceb0839346f"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request163-2026-11-15.md",
+        "name": "open-checkpoint-through-request163-2026-11-15.md",
+        "bytes": 816,
+        "sha256": "5b82b2ef6fe3dd7e9ec3d85a194ff5d577211d9156170dd19044b565c8ce6128",
+        "git_blob_sha": "798b7ff036647ac6414d7363f38682b6a8eb51f4"
+      },
+      "bytes_saved": 937,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        29240,
+        "c870a4d57998c8c532a48a5ba35ad70e5448b139",
+        "6bf178f786353d2c0652bb6f4dab5e33371fbed5d4d0119808775555e706fb52"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request34-2026-11-14.md",
+        "name": "open-checkpoint-through-request34-2026-11-14.md",
+        "git_blob_sha": "ac56954427b3784c10cf48b95a9f9afa827d3f83",
+        "bytes": 1750,
+        "sha256": "baf8bd1dcf201860d19c09f8ace8dc5bdb3efa67ef18664430fa015cafac6f25"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request34-2026-11-14.md",
+        "name": "open-checkpoint-through-request34-2026-11-14.md",
+        "bytes": 815,
+        "sha256": "877b60173fa7e8e887ad6cb1310a8fe9e296ffbb90ca1aa06e711a083f7aafd8",
+        "git_blob_sha": "bab70ff4da68a5504f46166893fe52c707b14b81"
+      },
+      "bytes_saved": 935,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        27550,
+        "170a6072a59148e8e25fb03287df7323adaed05a",
+        "d9705818f6d4b110349739cd5a493f9bed29da850bfb83cf8ec2d63f98f6731b"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request49-2026-11-14.md",
+        "name": "open-checkpoint-through-request49-2026-11-14.md",
+        "git_blob_sha": "8e166967dde3a8317e518d097f3b6212e36f3491",
+        "bytes": 1750,
+        "sha256": "0706f0c139b2967aec0f9b154ae487fa10421bfa96a86e033b30d9eb6674890c"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request49-2026-11-14.md",
+        "name": "open-checkpoint-through-request49-2026-11-14.md",
+        "bytes": 815,
+        "sha256": "83ad649da3fa113564a7928a555c7c0bee98c11b3e9e5596811fdf249009124b",
+        "git_blob_sha": "6065a4f3721805db18df7a7143f3e628522205e7"
+      },
+      "bytes_saved": 935,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        28863,
+        "0308bbedd2e36d93f4765ee7acb6177c0d0a1911",
+        "945a313ad74589f255b2773d5cdfa4b60ce36858588b1190e784d61f9f541ca5"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request67-2026-11-14.md",
+        "name": "open-checkpoint-through-request67-2026-11-14.md",
+        "git_blob_sha": "b3803dd660dcc17bbcc267ef46f42f915207f110",
+        "bytes": 1750,
+        "sha256": "cd286df1abad195a87cf384c246c4f7832effc8e0ea047a5ed57d458e655452d"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request67-2026-11-14.md",
+        "name": "open-checkpoint-through-request67-2026-11-14.md",
+        "bytes": 815,
+        "sha256": "b4fc382caf8ccad0576c73eaba20f4634ec4e1559c38a37632ad36d19c1ccfb1",
+        "git_blob_sha": "7a35bc9990439bd0e62db5a07e56fb4978577522"
+      },
+      "bytes_saved": 935,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        29179,
+        "53e90bfec50338cefcc31f2b5b51b49b0bec6bd5",
+        "6a56bd94dd8d3c84b6c30e3226ce14f3f870e518d367399eb5b27491d1cab582"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request92-2026-11-15.md",
+        "name": "open-checkpoint-through-request92-2026-11-15.md",
+        "git_blob_sha": "f46ae8212b8c3dd2bb1a7565d4a7238c3a2a243c",
+        "bytes": 1750,
+        "sha256": "494b5dc078347c2839a20bd3b071dafb0046e8948425403dcf55ab6e51072aa6"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request92-2026-11-15.md",
+        "name": "open-checkpoint-through-request92-2026-11-15.md",
+        "bytes": 815,
+        "sha256": "bfa2c690161f591ae58446f41850bf644654078d56746f64ff86a0f29b2cc665",
+        "git_blob_sha": "cf3d5ae32a15650227c52b1a09b20a0baa7d62a8"
+      },
+      "bytes_saved": 935,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        29729,
+        "8820301ef2f204fe9e28014293c0cf799255694d",
+        "81d0f74b00871bc643283d0c30dc22fb26b09a027147ba98b5d6e79e3de6a6c1"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request97-2026-11-15.md",
+        "name": "open-checkpoint-through-request97-2026-11-15.md",
+        "git_blob_sha": "fe2d1abc5f63331a435baf65e70d968090d374e6",
+        "bytes": 1750,
+        "sha256": "461c7f91fbcda2baeb8d5ee37bead69180190254e10e22509879ea1b6eac087c"
+      },
+      "new_note": {
+        "role": "Closed historical snapshot navigation retaining all one-click destinations",
+        "path": "topics/visible-flex-larger-amplitude/open-checkpoint-through-request97-2026-11-15.md",
+        "name": "open-checkpoint-through-request97-2026-11-15.md",
+        "bytes": 815,
+        "sha256": "2df57b37dbbf2b339896e1d1f73ab251fdbf51e7734b3d91f56de68525dd1810",
+        "git_blob_sha": "78627ee4e0eceb44b25ac1f8caf4ba5e1aa1b67b"
+      },
+      "bytes_saved": 935,
+      "original_direct_link_count": 7,
+      "template_path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "whole_recovery_fields": [
+        "8812271350a322be655c783715399cab216a5c5e",
+        29214,
+        "815d973f1aec65619762a6842ae9580c80d9e017",
+        "be7e4cb92ab0e28f7263260b2c813edde1ee0bc33e94c2b0796fd1dbd597237d"
+      ]
+    }
+  ],
+  "reader": {
+    "role": "Restore a sealed navigational page exactly from its complete independent sibling template",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_sealed_checkpoint_navigation.mjs",
+    "name": "restore_sealed_checkpoint_navigation.mjs",
+    "bytes": 2583,
+    "sha256": "8aaf93e5060502fe029bc267efa44baebbe4cba84e0bc3ebb6336d7cce556db5",
+    "git_blob_sha": "487f40709529025e73b177b4e701a148ebd18b4c"
+  },
+  "original_unchanged_templates": [
+    {
+      "heading": "# 历史 HANDOFF 原文导航",
+      "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-HANDOFF-before-corrected-source.md",
+      "git": "79bcdb22faa9804c8ec0efb10529dbe81155310a",
+      "bytes": 1164,
+      "file": "2026-11-12-HANDOFF-before-corrected-source.md",
+      "commit": "8ef38046e8b04adc6da1093c0730e1fc8747c2c9",
+      "size": "9940",
+      "original_git": "5c63d489a55aa3a04431adc74c0cfe4540bbf41c",
+      "sha": "087ab05b776598b5e0462e87ecd7151b22a4069e96c1d6a9a8123e91564fdc42"
+    },
+    {
+      "heading": "# 历史 open 完整记录入口",
+      "path": "topics/visible-flex-larger-amplitude/open-checkpoint-before-request79-publication-2026-11-15.md",
+      "git": "79591d5ddfb2bab4b40a94b96d8e37638c9c99f2",
+      "bytes": 1783,
+      "file": "open-checkpoint-before-request79-publication-2026-11-15.md",
+      "commit": "8812271350a322be655c783715399cab216a5c5e",
+      "size": "28616",
+      "original_git": "7e32ede95f89ad76cd2cd8a1edc93b6c4c00b651",
+      "sha": "79be0ec9c0a4f05cb1447314f52a18afa388dd3ed08a8e8c4a3630b776d72933"
+    }
+  ],
+  "net_topic_if_all": 18058,
+  "scope": "Only already sealed and replaced historical HANDOFF/open navigation stubs. Their substantive original historical snapshots remain at the exact same immutable directly linked files. The current HANDOFF and open, every original scientific result or input, and the two independent original representative navigation texts remain entirely unchanged. The prior 26-HANDOFF and 12-open closed-navigation audits and their historical reference-review/delta links remain on every previous page that had them. All previous Markdown URLs, including every direct link to the original substantive version and every current navigation link, were retained in order. Each readable new page also links to the comparable full navigation explanation.",
+  "exact_recovery": "Two original full independently stored administrative wording patterns match all 26/12 published stubs byte-for-byte apart from the named snapshot filename, immutable original version commit, original byte count, Git and SHA-256. Those five unaltered values are recoverable from the new page name, direct original link and visible complete identity. All 36 restored complete previous bodies were compared with the original exact UTF-8. The reader uses the fixed old main and preserved sibling to materialize the entire previous page, then verifies its Git identity. No earlier open or HANDOFF statement, reset status or historical data is reconstructed from numerical inference. The two retained templates permit direct human verification."
+}

@@ -1,0 +1,161 @@
+{
+  "schema": "four-completed-original-control-log-observations-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46108296054-job-failure-metadata.json",
+        "name": "2026-11-28-run46108296054-job-failure-metadata.json",
+        "git_blob_sha": "13a1fe370cb6e411997ece07318e7b93b6f257ae",
+        "bytes": 8371,
+        "sha256": "2a349b2ec1e17b39c9c164dfcec762f9528d8f2ff5ceb20ab1c703cc0e88fe21"
+      },
+      "new_note": {
+        "role": "Completed read-only job-log observer, retaining every witnessed line and the original unique error/unknown state",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46108296054-job-failure-metadata.json",
+        "name": "2026-11-28-run46108296054-job-failure-metadata.json",
+        "bytes": 6162,
+        "sha256": "983d0b56cbc261a2fa3e08e3107d966d16f597700cc51ace335cd3343ca55f4e",
+        "git_blob_sha": "ceb8a68118d66701be9c891292dedbe01d7e4081"
+      },
+      "bytes_saved": 2209,
+      "exact_shared_fields": [
+        "original_producer",
+        "actual_log_recovery_head",
+        "rules_sha256",
+        "capacity_scope",
+        "source_sha256",
+        "fixture_or_new_gate_added"
+      ],
+      "common_text_lines": 14,
+      "original_frame_addresses": 10,
+      "observed_original_job": 140865899880,
+      "observed_original_run": 46108296054
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46112781312-job-failure-metadata.json",
+        "name": "2026-11-28-run46112781312-job-failure-metadata.json",
+        "git_blob_sha": "f2bc018121ae4b64fc7cec20933c32346510fcba",
+        "bytes": 8823,
+        "sha256": "3e09c780575d1c87c47fe2ac68ca485daea20789918ee0da0f8cb2845ce05b52"
+      },
+      "new_note": {
+        "role": "Completed read-only job-log observer, retaining every witnessed line and the original unique error/unknown state",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46112781312-job-failure-metadata.json",
+        "name": "2026-11-28-run46112781312-job-failure-metadata.json",
+        "bytes": 6466,
+        "sha256": "166c526b7699b89a586858d96049416c14e311d470ac49cdde866a669e59c0bd",
+        "git_blob_sha": "a32a7c4705ccf7c6928cc37caf98a135a0e0e271"
+      },
+      "bytes_saved": 2357,
+      "exact_shared_fields": [
+        "original_producer",
+        "actual_log_recovery_head",
+        "rules_sha256",
+        "capacity_scope",
+        "source_sha256",
+        "fixture_or_new_gate_added"
+      ],
+      "common_text_lines": 14,
+      "original_frame_addresses": 11,
+      "observed_original_job": 140879807850,
+      "observed_original_run": 46112781312
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46122200592-job-failure-metadata.json",
+        "name": "2026-11-28-run46122200592-job-failure-metadata.json",
+        "git_blob_sha": "c5e32573e935fcc8d494e4240fbb5dd47a885017",
+        "bytes": 8823,
+        "sha256": "3b289e7e0d97ba820bb22ca19b009586a83a1e8519cc2484e7c3453fe1e76e71"
+      },
+      "new_note": {
+        "role": "Completed read-only job-log observer, retaining every witnessed line and the original unique error/unknown state",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46122200592-job-failure-metadata.json",
+        "name": "2026-11-28-run46122200592-job-failure-metadata.json",
+        "bytes": 6466,
+        "sha256": "205aa2e60aa1e057a7f60fe14d083d04f290b03314700eb72b667172f60426f1",
+        "git_blob_sha": "98f7ef80e78a29c37b1cd81cb3f11b3d6a857bf5"
+      },
+      "bytes_saved": 2357,
+      "exact_shared_fields": [
+        "original_producer",
+        "actual_log_recovery_head",
+        "rules_sha256",
+        "capacity_scope",
+        "source_sha256",
+        "fixture_or_new_gate_added"
+      ],
+      "common_text_lines": 14,
+      "original_frame_addresses": 11,
+      "observed_original_job": 140908938124,
+      "observed_original_run": 46122200592
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46125006601-job-failure-metadata.json",
+        "name": "2026-11-28-run46125006601-job-failure-metadata.json",
+        "git_blob_sha": "228bec2e76407920f78396a1c6db7b0ac311e638",
+        "bytes": 8823,
+        "sha256": "57531549f0efc2ea0ec26959d2ae95fdc1d6a3976c32110ad6d3ca489557a6aa"
+      },
+      "new_note": {
+        "role": "Completed read-only job-log observer, retaining every witnessed line and the original unique error/unknown state",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46125006601-job-failure-metadata.json",
+        "name": "2026-11-28-run46125006601-job-failure-metadata.json",
+        "bytes": 6466,
+        "sha256": "f614d1634d9bbf88b70b0c0c0234c4652b44ce8e0162f8b143f7c550bb112eac",
+        "git_blob_sha": "7eb973cb16799b1eb4ba99426dbcf46e82354ca4"
+      },
+      "bytes_saved": 2357,
+      "exact_shared_fields": [
+        "original_producer",
+        "actual_log_recovery_head",
+        "rules_sha256",
+        "capacity_scope",
+        "source_sha256",
+        "fixture_or_new_gate_added"
+      ],
+      "common_text_lines": 14,
+      "original_frame_addresses": 11,
+      "observed_original_job": 140917553486,
+      "observed_original_run": 46125006601
+    }
+  ],
+  "reader": {
+    "role": "Restore four passive GitHub job-failure log observer receipts",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_workflow_observer_receipts.mjs",
+    "name": "restore_closed_workflow_observer_receipts.mjs",
+    "bytes": 1741,
+    "sha256": "87a9e6288c86572b12bbdf8d8b885984766039495b64d074d218a8f75c1532ef",
+    "git_blob_sha": "cce518c2674b157c6bb918c5e75a50dbaa098553"
+  },
+  "original_unchanged_first_companion": {
+    "path": "topics/visible-flex-larger-amplitude/notes/2026-11-28-run46105138690-job-failure-metadata.json",
+    "bytes": 8371,
+    "git_blob_sha": "12713e3daf1d26f14830852b7756d4aa8a919f75",
+    "sha256": "f6404006b3a33fdb70af56c7b67a564cba177b744f36ddef6d044e58e1e15e29"
+  },
+  "net_topic_if_all": 7539,
+  "original_readonly_host": [
+    46137684288,
+    "Read completed R734 and runs27-32 job failure evidence",
+    "completed",
+    "success",
+    "53df0cd5915b44b7b85e13deb4c82d7f6bfff75d",
+    "2026-11-28T10:59:00Z",
+    "2026-11-28T10:59:27Z",
+    [
+      [
+        140956565044,
+        "read_existing_failure",
+        "completed",
+        "success",
+        "2026-11-28T10:59:02Z",
+        "2026-11-28T10:59:26Z"
+      ]
+    ]
+  ],
+  "scope": "Four passive output receipts of one naturally completed read_existing_failure job. Whole original per-run trace bytes, timestamps, file paths, line numbers, RuntimeErrors, Git/run/job IDs, child unknowns, individual error lines and zero R734 science summary arrays round-trip exactly. The original scientific runs are not reclassified by this operation. Its source reads official job and the original existing job log; no scientific-reader input or wait4 record changes. The separate R734 source with one returned calculation message is deliberately untouched."
+}

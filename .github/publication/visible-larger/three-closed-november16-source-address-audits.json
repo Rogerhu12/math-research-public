@@ -1,0 +1,83 @@
+{
+  "schema": "three-closed-november16-source-address-audits-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "bytes": 60252,
+        "sha256": "8a9be28f27e47a6207560f72aa0039668b8b48fb928a9a55d35449e8594b545d",
+        "git_blob_sha": "60f35d307f7bac92fefe13e36c2f5c6972e9442e"
+      },
+      "new_note": {
+        "role": "Original 16 November administrative path/offset audit, with pinned text addresses and whole identities reproducible",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-five-domain-manifest-retention.md",
+        "bytes": 56651,
+        "sha256": "dae6b696efd5749e1b9ecc5da55038cc7a3e15e9d7c9c8196a10738b155dd4a3",
+        "git_blob_sha": "ce5e9526d06d9d07841c6b7d58383289800fc27d"
+      },
+      "original_scanned_commit": "71bdd520ca5427e2b619020d94560f6534f5fcfc",
+      "independently_matched_whole_text_identities": 30,
+      "independently_regenerated_address_blocks": 10,
+      "historical_matched_lines": 54,
+      "bytes_saved": 3601
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "bytes": 70515,
+        "sha256": "216ecefe10a207399255c4c71822a220c6b5f55fb9a4a85c78c8b9c5d61d5488",
+        "git_blob_sha": "19697a2c156feb95627ec39c84020919ee9a4194"
+      },
+      "new_note": {
+        "role": "Original 16 November administrative path/offset audit, with pinned text addresses and whole identities reproducible",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-four-domain-manifest-retention.md",
+        "bytes": 64558,
+        "sha256": "303625b39a7c899296faea9236a07d2d628c573d042b5096d47f2ce4817d8c57",
+        "git_blob_sha": "5d52f9c97b01a612d9100f8d689cf8d60db5afb4"
+      },
+      "original_scanned_commit": "439d4f63a4e60e831f4655c27704fca081db2e09",
+      "independently_matched_whole_text_identities": 30,
+      "independently_regenerated_address_blocks": 10,
+      "historical_matched_lines": 87,
+      "bytes_saved": 5957
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-two-three-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-two-three-domain-manifest-retention.md",
+        "bytes": 70863,
+        "sha256": "cb8e36e1adff8471d898345dc887b63a55cc4c0925bbadb47b22cab264c0361e",
+        "git_blob_sha": "83ddb081f7d4e031fe06f5e9bbb8492506ffaac4"
+      },
+      "new_note": {
+        "role": "Original 16 November administrative path/offset audit, with pinned text addresses and whole identities reproducible",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-two-three-domain-manifest-retention.md",
+        "name": "2026-11-16-two-twenty-two-three-domain-manifest-retention.md",
+        "bytes": 65139,
+        "sha256": "11e77f88bb66916e4d5ebbfbdf85b1c5f7b829c8a9315fc772b84534aad9ea92",
+        "git_blob_sha": "3ff649a1b64da1e9ef2466dbd9fb4f186e2bec0b"
+      },
+      "original_scanned_commit": "7af9e725e58983a740d3cb53c66b73166914e247",
+      "independently_matched_whole_text_identities": 32,
+      "independently_regenerated_address_blocks": 9,
+      "historical_matched_lines": 84,
+      "bytes_saved": 5724
+    }
+  ],
+  "reader": {
+    "role": "Restore all original source identity and search-address tables in the three completed 16 November Git-path audits",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_reference_audit_tables.mjs",
+    "name": "restore_closed_reference_audit_tables.mjs",
+    "bytes": 4259,
+    "sha256": "0e0c0f126d99cf414290a9220906700a34b6a4f6fd996b4b20771e93d63f0377",
+    "git_blob_sha": "b9d90de4c08e0b414cb0319ee61def5ecf6fe2b0"
+  },
+  "net_topic_if_all": 11023,
+  "scope": "Only three ended administrative Git path/byte-scan audit papers. All original human interpretation, unknowns, exclusions, unique retained expressions, file paths, headings, direct links and original candidates stay. Independent audit sources, every scientific original, the fixed tuples for binary/large objects and actual repair/continuation parents are unchanged. The two original 600k+ manifests and 157495-byte addendum are not read. Each paper links its whole unaltered historical bytes.",
+  "exact_recovery": "Verified every projected Git/size through the scanned tree directory and SHA256 from the complete corresponding sub-100000-byte historical text object. Parsed the original ordered literal patterns. Reconstructed all retained qualified matching lines with original offsets, file-local patterns, counts, formatting, mode and UTF-8; exact output of all three complete documents matches the old Git blob bytes and SHA-256. The new reader receives the paper as its sole argument and prints the old complete Markdown; it does not use the archived original paper as an input."
+}
