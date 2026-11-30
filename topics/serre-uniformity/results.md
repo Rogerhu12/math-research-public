@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原普通全层的整惯性下降及实际首p Cartier伴随（已证明同一微分身份）**：[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。各SS/CM/cusp极、pointed差、fixed-P配对和whole I/pI仍未付。
+
 - **原移位和的完整范数圆及两个同位定向射线（已证明精确分解）**：[R1536](results/R1536-original-shifted-norm-circle-and-two-oriented-ray-readouts.md)原裸挠全权矩以完整奇L值整化给δ^k b_k C_k；k1读同K₀反圆分线及q_p(2)，平凡矩精确为−[p]−[3]/4。真实移位和的Norm一平均覆盖全部k1…p−1，碰撞常数合成−3[3]/4n；同Z两射线分别保定向和剩余次数。负一位实际角部分为零，正一位的全高矩/角部分及q_p(2)=ρ=0均保，未排全分母。
 
 - **原第四整格的全Joukowski求和与同一Lamé短段两臂（已证明精确读数）**：[R1537](results/R1537-original-fourth-grid-Joukowski-sum-and-complete-Lame-adjacent-arms.md)真实全Φ经Joukowski/Kummer与有限Saalschütz后，只读同一last-safe C的0…N段；第四值准确为(4)/(7)的全两尾。D有k个结构零和N+1个指定负臂值，R=n!D/(t+k)_k满足单位有源一阶式(6)，二阶式(8)保真r=k边界。e0下R1单位不代完整外和非零，正块商项仍保。

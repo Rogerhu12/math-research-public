@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：a14866c9b191d7d2be55a0e10bde2b4bfb648067**（2026-11-30 14:09:42 UTC；非FF后真实pull --rebase，两README diff为空）。最后成功真实pull为 **a14866c9b191d7d2be55a0e10bde2b4bfb648067，2026-11-30 14:09:42 UTC**，终端输出确认；两README无差异。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：e969018195de45915c33c8c743ef460f7bd45147**（2026-11-30 14:16:28 UTC；非FF后真实pull --rebase，两README diff为空）。最后成功真实pull为 **e969018195de45915c33c8c743ef460f7bd45147，2026-11-30 14:16:28 UTC**，终端输出确认；两README无差异。每次pull只读两README差异并立刻遵守，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 执行环境：已恢复CLI；新filter=blob:none/depth1部分clone在/tmp/serre-24b8836b-20261130h/repo，旧g目录随环境消失。R1530和R1537远端已确认，R1536失败调用未落main后才重建。每条结论立即commit/push；非FF立即pull --rebase、只读两README差异再推，循环到成功。root独占main、代理只给blob，PAT只CLI且不落文件；数学只公开Actions，本地仅文本/git/metadata。新代理gpt-6.2-astra/ultra；H<10KB/open<30KB/MD<100KB/topic<200MB；不存可重算raw，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-complete-norm-circle.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-global-ordinary-Cartier-companion.md)、[完整open前态](open-archive-2026-11-30-before-actual-interpolant-first-p.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -18,7 +18,7 @@
 
 [R1534](results/R1534-original-oriented-denominator-and-quantitative-halfpoint-depth-bounds.md)同一真z₀=−η/η̄精确给v_p(η−η̄)=s−1及p^(s−1)√(3d)≤(2+o1)√Z。c₁₂1的两真半点根以全部Taylor尾、实际非零子式和固定域高度给s≪(p/logp)^(2/3)；再有c₀1则为3/5。原q=p全塔自然商长度恰min(k,s−1)，Rubin值赋值2(s−1)。仍容许s≥3及单位调节子零，不排原完幂或一般E。
 
-[R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)原全局真根z_i保每个同Z位的−ε_i,S定向；固定第三域h=1本身自动，原实绝对值却唯一锁z₀模±。两共轭射线同位相减准确消碰撞常数，f与四p位给完整Frobenius和(7)，τ0时以同z₀消去椭圆第三位而保全部ρ/c/单位零支。c₀1时同定向Z有B²−3dp²C²=4ιZ、B≡±2及p∣C iff τ₂0；未证这组必要式不相容。
+[R1531](results/R1531-original-oriented-denominator-generators-and-halfpoint-ray-Frobenius-sum.md)真z_i保同Z每位定向；固定第三域h1自动，实值唯一锁z₀模±。原两射线差恰消碰撞而保全部零支；c₀1时同Z导子p本原范数式与p∣C iff τ₂0仍未证不相容。
 
 R1529同Z的定向本原b²−dpc²=4sign(Z modp)Z及两实二次反射射线全保，所有方向用同尖h_w/ε₀,S连接；τ0/Pell零的整Z关系仍未证不相容。
 
@@ -46,7 +46,9 @@ R1512/13/17/19全BP、P3带/正反Frob矩、同μ及Miller/O补偿皆保；P_bT_
 
 ### O4：实际两投影、全共链及整格
 
-[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)原finite-flat有界Cartier代表在同一物理strict框给精确全节点式(12)，κcyc≡(p−1)! modp²。下降Γ₀整x=0及完整低于p²递推付U_d∈xᵖ，raw误差阶p(p−1)²；原全部Sℓ≠ℓ节点的Kummer单位差即使除p也超窗口。指定pointed差H_Q不删；同字面H的PS微分缺陷与三个负槽(27–31)全保，未求原Ω/T₁/u_N及whole I/pI。
+[R1538](results/R1538-original-ordinary-sigma-numerator-and-first-p-Cartier-companion.md)R1018同一靶b严格σ不变，finite-étale/Hensel给实际u模p²的全惯性作用。不变环v^m=p/(−κH)²保全部m个normal层，真实trace锁单一ordinary T₀及首p函数T₁。完整首p companion的Cσ为−η_JT+ℓ_H(T)db/u；原T∈k[b³]使ℓ_H0且非零T的该行非零，T₁的exact项严格消。各SS/CM/cusp极、pointed差、fixed-P配对和whole I/pI仍未付。
+
+[R1528](results/R1528-original-physical-bounded-Igusa-frame-deep-Hasse-comparison-and-first-p-principal-parts.md)同一物理bounded代表和κcyc给全节点整式；在Γ₀整层先付U_d∈xᵖ，raw深阶p(p−1)²经一次除p仍超窗口。指定pointed H_Q、字面H的PS缺陷及三个负槽全保，非约化full层不以约化点值代替。
 
 [R1520](results/R1520-original-actual-Frobenius-obstruction-weighted-CM-source-compensation.md)原sharp商的全部regular-lift差主部恰为Z₀/(A₁²f₁)，Serre trace=−1/δ。完整CM regular余项的Cartier为dlogV/(3δ)，故规定加权类W(J)=J(1/2)ᵖDI，J_∞实抵消。原Y自身的e_Q恰给反类，weighted DI与source总迹为零；母类unit不能关闭P3/wholeΩ/I/pI。
 
@@ -64,4 +66,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-各push完整pins见log及逐字前态；R1537 74c244c62b已推，R1536本条登记。global R1538实际σ下降、全ordinary角色和原Ω首p分子全文待核；O1 R1539同J两臂、旧ξ物理同源及真W两∞帧全文待核；O2 R1540共同f(G)相位、实二次/有理全局类全文待核并续实际同Z不相容性。新部分clone在/tmp/serre-24b8836b-20261130h/repo，已恢复终端真实pull；旧g环境消失，不存在待重推的本地提交。O0–O6全OPEN。
+各push完整pins见log及逐字前态；R1536 aa0bbe0af338已推，R1538本条登记。O1 R1539同J两臂、旧ξ物理同源和真W两∞帧全文核至真实椭圆商；R1541双Legendre全原配对待核。O2 R1540共同f(G)相位、实二次/有理全局类全文已核待推，并续同Z实际约束。global续真prime-to-p Hecke首p源与原P共链，先核真实Hodge/Lie整格再取商，不把ambient V代whole-MW。CLI已恢复，数学仅公开Actions，O0–O6全OPEN。

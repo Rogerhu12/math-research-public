@@ -74,3 +74,11 @@
 - 终端环境替换后新部分clone并真实pull；旧g目录不存在。最新远端R1536路径404及完整86提交比较确认失败调用未落main，恢复CLI，不重推旧R1530；各待核blob重新取回。两README diff为空，H前态归档。
 - R1537已推74c244c62bff291a33991d0aa4916c5c1285d722；继续R1538/39/40全原配对与同Z兼容性。全文纸证，所有零支及O0–O6 OPEN保留。
 - 本push规则：2026-11-30 14:09:42 UTC 非FF后立即真实pull --rebase至a14866c9b191d7d2be55a0e10bde2b4bfb648067；两README diff为空，两blob与已读相同，重新记录并继续CLI推至成功。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1538 全ordinary分子和首p伴随
+
+- 根回读R1018§2–3的实际Sℓ靶/六标记、R1028完整u惯性及R1193§3–4原T；亲读Stacks 0BQB/039R的有限étale厚化等价。先付实际映射的光滑Jacobian，再以同一bounded u识别，非任意SS lifting。
+- 按π₀与u的全自由基核不变环和trace，全部m层保；实际Ω先除π₀需额外精度。字面H最高退化cubic槽为3^m=1、k偶，直接付Abar原首一，不重标H。
+- 根回读R1307完整J/真实s^p，逐项核首p缺陷的simple pole残数及1/(2m)=−1；∞次数≤2p−2只留p−1槽，原T的mod3角色杀该槽。T₁ rational exact只在指定完整差除p后被Cartier杀，未扩到原P/whole-MW。
+- R1536已CLI推aa0bbe0af338bd2c5dbbc967279a1f7e7af19d03，多次非FF均即时pull/rebase后成功；H前态逐字保留。继续R1539/40/41及实际Hecke全门，全文纸证，O0–O6全OPEN。
+- 本push规则：2026-11-30 14:16:28 UTC 非FF后立即真实pull --rebase至e969018195de45915c33c8c743ef460f7bd45147；两README diff为空，两blob与已读相同，重新记录并继续CLI推至成功。
