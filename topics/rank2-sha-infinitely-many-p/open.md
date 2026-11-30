@@ -369,3 +369,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：旧非 core 完整 norm kernel 的有限商与整 regular compact 格（2026-11-30）
 
 各 faithful corank1 只用于计算真实完整 x=σ−1 行列式，给 divisible 部分的 x 核阶 p^j；此前 MS 上界恰使它等于 P_j 线。有限商因 x 幂零且第二步像0，精确为 (Z/p^j)²并被x杀。用真实 x⁻¹=Dσ/p^j 的 continuous cocycle 比较，得到 resP−DσW_C∈p^jT_C，因此存在 corv=P 的整 compact v。它的 regular socle 本原，与原 base complement 在 modp 独立，Nakayama 给完整 T_C=Zp[G]v⊕resT′K。全程不把 compact v 或 faithful divisible 类称为实际 MW；真实点范数仍由 r_i 单独决定。 [完整证明](results/R1084-full-norm-kernel-finite-quotient-and-compact-norm.md)。
+
+### R1082：两条固定 Kato 系的真整本原特化张成实际配对线（2026-11-30）
+
+使用固定 B1=E_(137·19)、B2=E_(137·627) 的负 Betti 框及原 η=χ−p 全字符和。Kato 12.5(1) 与真 x↦−px、y↦τ³y 的 twist 完整抵消 Gauss/period，给移动 D_i 的 exp*z_i=A_iω_Di。加性处真实 log点格=Zp，usual Sel 全消的整 PT 遂证明这些原 Kato 类本身整本原。实际 δ=√−33 与两 coset 组合 Z 使一侧整局部值0、另一侧2A1A2，精确为固定常数乘原完整 S(p)²；它生成真实单侧 rank-zero 线并可沿已证 K1 辅助轴提升。与完整 mixed 源的识别没有被假设。 [完整证明](results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)。
