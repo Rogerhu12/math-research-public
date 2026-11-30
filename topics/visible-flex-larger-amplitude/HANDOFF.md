@@ -173,7 +173,6 @@ root于2026-11-30T18:39:36.216562+00:00在公共Actions临时partial sparse clon
 
 - **153完整实际入口。** source8c3aede8c58910abd34bb45ebedf842cf95bd803/run46484021258；cap/joint/signed真PID3884/2564/2729（18:25:38/16/23Z）。三个原小note均实返17项完整源绑定；原152参数/g/几何/种子/全部18训练9冻结9refit及207相21网逐值共享。仅三角化前统一舍入别名，原collision/全法球守卫保；尚无本批已读完整科学阶段，不能冒修复成功。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 037422276d5a7479bceee636265a900f7bf7afdc
-<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 242b2f6a56a7be12a8c9d1ec42c89c3c47ff3ff9
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull 7e16622fb080b258409b283a64c0b789972807e1
 
 - **R1209。** 整.625纵区间的两窗非线性真实两rim射击，两个单位速度/两帽开领六jet与整经线返回准确；真实空间mixed可响应，仍欠全mixed与纵向封口/宏tube，继续自由帽。
@@ -182,3 +181,4 @@ root于2026-11-30T18:39:36.216562+00:00在公共Actions临时partial sparse clon
 <!--run153-r1193-whole-fixed-metric-signed-sheets-->153 [实测](notes/run153-r1193-whole-fixed-metric-signed-sheets-46484021258-1.json) 双README真pull 1d5cd06a5fd47ee7818d5813edfc17db239ce104
 <!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull 745cf1d56885e7e36a2bef669b9061c13f312918
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull ff9f55fbf33bc214872230407a67b98fa74ae6ed
+<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 4e8511427c6ebd47533014a79fb58bc6ee225c6c
