@@ -103,7 +103,13 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ['tensor','capstate','disk','out']:p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--order',type=int,default=8);p.add_argument('--radial',type=int,default=22);p.add_argument('--angular',type=int,default=97)
+    p.add_argument('--config',type=Path,help='Source physical metric used by the actual nonlinear cap field')
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+    physical=dict(radius=R,slope=W,metric_sha=METRIC)
+    if a.config:
+        from regular_cap_factory import RegularDiskMetric
+        spec=RegularDiskMetric.read(a.config,digest(a.config))
+        physical=dict(radius=spec.radius,slope=spec.slope,metric_sha=spec.sha256)
     m,fit,align,b,H=read_base(a.tensor,a.capstate,a.disk,a.radial,a.angular,**physical)
     base=a.out/'cartesian-cap-basis.npz'
     np.savez_compressed(base,fit=fit,odd=m,align=np.asarray(align),localization_order=a.order,
