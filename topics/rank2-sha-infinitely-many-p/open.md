@@ -241,3 +241,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：完整中间读数的两套固定 Eisenstein 旗标（2026-11-30）
 
 在兼容的固定素数进程上，用 u₀=i+j+k 与 u₁=i−j−k 的无公共特征线性质，为输入之前的全部实际循环旗标选定两套 transverse 框。完整有限标记与测试一同运输后，同一投影使原 bad 蕴含两中间数组的必要消失。两套标量项合成有理 Tr(Yu) 的 Fermat 商，两实际 11 端点的 Hessian 项保持完整；底层 n=11 的范数奇偶排除退化方向，给出固定 Eisenstein 二次范数切片。没有从坐标变换获得额外独立周期或非零结论。 [完整证明](results/R1082-two-fixed-eisenstein-frames-for-the-complete-middle-reader.md)。
+
+### R1082：同一完整中间周期的 Gaussian 角导数与单一有理数字（2026-11-30）
+
+八个实际 split 标记的二次张量合成固定 Gaussian 标记 i；依赖 first flag 的权重可由两套输入之前确定的真实生成元实现。两端 Hessian 的标量项逐点相消，整的数字校正仅在完整投影后落入双 old 并消失。原 bad 因而迫使完整 Σ[2h·q_pTr(Yi)−n(TrYi)⁻²(D_i²−1)H_J11,r(a)] 为零。角导数可写为 degree p−3 的 transvectant，但原 i、倒 trace、实际 11 与辅助偶长端点以及全 137 权仍在，不能据球形消失删除此项；所需的无穷素数非零尚未证明。 [完整证明](results/R1082-complete-gaussian-cartan-differential-and-rational-digit.md)。
