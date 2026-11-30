@@ -1,36 +1,43 @@
 {
-  "number": 4014,
-  "message": "ISP 4014: exclude the entire HB-zero x-zero f-zero face with three complete original means",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-HBx-total-scalar-4014-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-HBx-total-scalar-4014-8542.md",
+  "number": 4015,
+  "message": "ISP 4015: register the unique all-C39-fields full-original-multiplicity FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-tzero-C39-all-fields-4015-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-tzero-C39-all-fields-4015-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 C39待全域，4011/12整η商/单位，4013/14 HBx0 q/f0闭；10:07另读374ce456c528a1f8b6252057399dd911d3a8aec8规无变；3971尾冻。"
+      "- 外均值5：3969全4+1、3991 p0、4004整HA、4013/14 HBx0 q/f0闭；4011整η≤16/4012η付；4015真C39全域唯一FIRST已登记待返，3971尾冻。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧4008整f*0六行/全E8伴随闭，4011整个η两行位置商≤16、4012真D/Fi/γ普通付η；3998全27、4000真δsc与θ/三邻排序/共同尺度保，3971尾不动。单HB0真实x=τgB=0上4013整q0原四源返567/32，现[4014整f0的三完整mean普通排除](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)不依赖q0闭：真实Wronskian先付(w,t)理想1，t0仅本面付w后W恢复z3；原EC−16EA=16bw(9−q)、EA+1完整差式直接返1，条件w逆按有限差幂回t。故HBx0可用q/f单位（HC对称），仍未付x或闭HB整图。两个完整三polarθ/full27及D最高五值纯稿都已核待独立推；无活动余根/外部H重根/双差七值和其它分拆继续；普通ISP未完成。"
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0原闭、u/A/c/p已付；3993十V、4001 Δ两头、4002一般I4原cover保。t0 3996双参及4005–4007各整面/原头已付；4010实际全15/固定七源成功必要C39（Dx48只剥旧c九次，12记录全返，无失败尾）。[4015完整C39全部QQ域/原重数唯一新FIRST](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-input.md)冻结ae77ad源码/ac9431输入：同120s预算内仅重建已成C39输入，完整一次QQ分解保所有因子/重数；每域先31个actual NUM/DEN/S原模数cofactor，再固定七源全扫与唯一S^deg(g)，整零/余非0块完整保。成功需expanded全QQ[x,D]基证书、原重数几何和、完整乘积DAG及最终15 RAW，字面目标Kold·λfac·Fopen·S^(E+e0)，不加支持幂或未知x逆。1627源码/492输入全静审含旧块逐字对齐及新尾独核，0预执行；当前仅登记，尚不称全t0闭。v=p/Δ0两已审纯恢复及PB头待逐条推，不依赖t0空。"
     ]
   ],
-  "indexEntry": "- **完整原普通单位／unit211单HB0且x0的整个总标量f0排除** — [R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)：三个真实mean全二次式及真四列Wronskian给(w,t)普通cover；整个t0内依次付w、恢复z3，再两条完整mean恒等式返1，所有条件逆和nil厚度回原。独立于q0排除，仅准确HBx0支付f，未关闭整个x0或HB。",
+  "indexEntry": "- **唯一新数学目标登记／必要C39的全部常数域、原重数与十五原源普通回返** — [完整输入](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-input.md)；[完整源码](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542.py)。1627行source/492行input全静审，成功旧输入仅在同一次120秒内构造；全部QQ因子/重数、每域31个原模数返回、固定七源与唯一S^deg(g)，成功后expanded普通基证书/厚度/全积DAG/全部15 RAW。内120秒/1GiB/外135，0预执行，未预报结果。",
   "logLines": [
-    "4014纯稿b1f1743b6e2242862a9e40d7a052d9e249749e1b/7933B/272拆行/SHA256 d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4；root全文手核，完整EA/EC系数从实际D独立重展，0程序。 前次纯发布因root清单漏抄SHA中间16位被校验挡，未写结论/提交；重取正文逐字同一，现只修完整64位元数据，数学0次。",
-    "保同HB→JB/UB与PB旧单位顺序，mixed恢复保四JB误差。完整EA/EC及W=(aEA+E1+cEC)/2全项保3−z/1+b/1+cz零头；真实A楔积经Wronskian贝祖给(r,kA)=(w,t)理想1，只付共同cover。",
-    "t0面先由cover付w，W给z3；原EC−16EA=16bw(9−q)及EA+1=c(q−9)[(1−10c)(q+9)−12b]精确合成普通1。w条件逆以1−Cw w=Ct t有限幂差返原，不反q−9或新头。",
-    "所以(I,HB,x,f)=1，独立于4013 q0；HBx0的q/f现均可用，HC交换对称，x0整体/HB一般/所有余根厚度仍保。全θ/最高D五值已核待逐条推，新C39全域FIRST源码已全文静审完成但尚未执行，旧尾不变。"
+    "4015冻结source ae77ad3e3d3b51c9d41c337bc00f23ff695e03f9/59726B/1627拆行/SHA256 d0d9346e4d2895aef557282c491f8f8a1641f2c2a67a9d04ccecbc3b31fa6f4b；input ac9431ee51190b81ed77a7b07460d9329545a4b8/18509B/492拆行/SHA256 d495b2d1fd72293436c9ed1fc70d5e5cfdcd01334fd73c1332e6773902d19e0e。",
+    "root完整静审覆盖：旧flint至RAW返回24246字符与已全文读的4009逐字相同，新header及791–1627逐行全文核，492输入全文读；r150独核全部新尾/输入与边界段且准确限定范围。0导入/AST/试跑/因式预探/数学执行。",
+    "同预算重建成功C39必要输入后，只一次完整QQ factor；每域15NUM+15DEN+S共31个actual模数cofactor，固定七源全扫/唯一S^deg(g)。成功才expanded sum AiNi+Bφ=S^e，原m完整差幂/累计DAG；整零gcd或余非0保整φ^m，不换目标/幂/源。",
+    "唯一invocation ISP-8542-20261130-unit32-tzero-C39-all-fields-4015-first，120秒/1GiB/135含全部imports/定义/输入构造。最终严格Kold·λfac·Fopen·S^(E+e0)与全15实际RAW，保旧e0=0不额外膨胀Kold；结果待实际回执。旧失败尾均冻结，一般3+2/普通ISP未完。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md",
-      "blob": "b1f1743b6e2242862a9e40d7a052d9e249749e1b",
-      "sha256": "d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542.py",
+      "blob": "ae77ad3e3d3b51c9d41c337bc00f23ff695e03f9",
+      "sha256": "d0d9346e4d2895aef557282c491f8f8a1641f2c2a67a9d04ccecbc3b31fa6f4b"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-4014-pure-publication-checksum-correction-8542.json",
-      "content": "{\n  \"kind\": \"pure-publication-manifest-transcription-correction\",\n  \"failedHelperCommit\": \"bd258eb270e34c73e6068506effaf4df2ead6400\",\n  \"actionsRunId\": 46396941276,\n  \"jobId\": 141773248576,\n  \"actualPullRecords\": [\n    {\n      \"actual_pull\": {\n        \"session\": \"Astra-ISP-8542378f-20261127\",\n        \"kind\": \"actual-actions-publication-git-pull-rebase\",\n        \"before\": \"374ce456c528a1f8b6252057399dd911d3a8aec8\",\n        \"after\": \"374ce456c528a1f8b6252057399dd911d3a8aec8\",\n        \"afterLocalHead\": \"374ce456c528a1f8b6252057399dd911d3a8aec8\",\n        \"utc\": \"2026-11-30T10:07:15.046183+00:00\",\n        \"rules\": {\n          \"README.md\": \"99c5ad8d06e939e6cfbbab1afdeffa5463f15f18\",\n          \"topics/invariant-subspace-problem/README.md\": \"5fbd905291dd044c88d35bd9c07ac0e586ff795a\"\n        },\n        \"rulesUnchanged\": true,\n        \"partialCloneFilter\": \"blob:none\",\n        \"actionsRunId\": \"46396941276\",\n        \"actionsRunAttempt\": \"1\",\n        \"publisherPin\": \"bd258eb270e34c73e6068506effaf4df2ead6400\"\n      }\n    }\n  ],\n  \"immutableProofBlob\": \"b1f1743b6e2242862a9e40d7a052d9e249749e1b\",\n  \"expectedProofBytes\": 7933,\n  \"incorrectManifestSha256\": \"d02294435fc06845507bae4abc445a2a32b2dc9220bccce4\",\n  \"correctSha256\": \"d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4\",\n  \"refetchedProofExactlyMatchesReviewedText\": true,\n  \"mathematicalInvocationCount\": 0,\n  \"failedBeforeProofMutationAndCommit\": true\n}\n"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-input.md",
+      "blob": "ac9431ee51190b81ed77a7b07460d9329545a4b8",
+      "sha256": "d495b2d1fd72293436c9ed1fc70d5e5cfdcd01334fd73c1332e6773902d19e0e"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542",
+    "invocation": "ISP-8542-20261130-unit32-tzero-C39-all-fields-4015-first",
+    "sourceSha256": "d0d9346e4d2895aef557282c491f8f8a1641f2c2a67a9d04ccecbc3b31fa6f4b",
+    "inputSha256": "d495b2d1fd72293436c9ed1fc70d5e5cfdcd01334fd73c1332e6773902d19e0e"
+  }
 }
