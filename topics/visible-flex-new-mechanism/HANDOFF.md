@@ -32,7 +32,7 @@ H6 run46412127330/job141825460591已自然12新空间步（同g累计28）、172
 
 **R940B：同一单硬帽、自由下帽固定材料。** 原98具体类因固定帽点误差>9.99e−6已排。S初形中央E精确、F/G未解；C²整球面/reach≥1.13/D<10.72/δhold>3.35/H及严格δE限自身。S132 run46410896763：1空间+2图、80203991181ns，三η≈.68；[真实记录](notes/2026-11-30-r940b-physical-return-of-the-equal-meridian-s-bend.md)。
 
-[整圈理论](results/R940B-the-hoop-metric-and-the-circular-Cauchy-data-on-the-marked-shell.md)给连续精确G、无需第三导数的两jet、剩余F/E中心速度方程；R927排完整旋转Cauchy的宏观形，不排非圆圈。42参续算run46412880647/job141828033907已自然4空间+3图，42464247349ns，官档15375467305/23677B/SHA4979c21d…，四η≈.3533，采样D10.20385/支撑3.20984。73角网在t4.40322580645,p3.40497001030的K≈−1.10710，虽另几何云κτ.87086仍不可授reach。现jet是连续积分场的数值近似，有限角逆/位置导不完全同场；后继用同一Hermite–Fourier表示并纳真坏点，继续7速度SE3与非平圈真实更新。短note和后继待完成即推。
+[整圈理论](results/R940B-the-hoop-metric-and-the-circular-Cauchy-data-on-the-marked-shell.md)给连续精确G、无需第三导数的两jet、剩余F/E中心速度方程；R927排完整旋转Cauchy的宏观形，不排非圆圈。42参续算run46412880647/job141828033907已自然4空间+3图，42464247349ns，官档15375467305/23677B/SHA4979c21d…，四η≈.3533，采样D10.20385/支撑3.20984。73角网在t4.40322580645,p3.40497001030的K≈−1.10710，虽另几何云κτ.87086仍不可授reach。现jet是连续积分场的数值近似，有限角逆/位置导不完全同场；后继用同一Hermite–Fourier表示并纳真坏点，继续7速度SE3与非平圈真实更新。[四步实返](notes/2026-11-30-r940b-four-hoop-updates-and-the-missed-curvature-peak.md)已刊；新visible-r940b-real-screw-pose-and-Gaussian-acceleration-repair.yml已提交：97角/94径同一C²有限位置图，原真132+42保留，展宽实际S反转、7速度SE3及无除II的6加速度Gauss行；五网至103角及旧坏点邻域全验两主曲率/双序球，不承继原粗几何pass。[完整速度/加速度方程](results/R940B-seven-rigid-ring-velocities-and-the-Gaussian-acceleration-system.md)已刊。
 
 **R938：固定半径1/2盘、rim1.37、Zt−1.30、S=.4、活动长度15/4的g。** 原51及246各4工作/0全门、两次分别81373882080/97567911855ns；246细η12.5811/κτ114.137/最低Gram .000292，原最高z低于硬内球要求，已刊不重测原q。
 

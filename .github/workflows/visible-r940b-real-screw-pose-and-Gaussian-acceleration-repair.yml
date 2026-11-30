@@ -1,0 +1,56 @@
+name: R940B true hoop fields and Gaussian acceleration at the missed curvature pocket
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_one_finite_circumference_and_full_angular_inverse.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_locally_broadened_spine_reversal_in_the_same_material.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_exact_screw_frames_and_full_circle_Gaussian_acceleration.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_same_finite_hoops_true_screw_and_principal_curvature_repair.py'
+      - '.github/workflows/visible-r940b-real-screw-pose-and-Gaussian-acceleration-repair.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the four accepted hoop updates and their material map
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-parent-hoops"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15375467305/zip" -o "$p/parent.zip"
+          echo '4979c21d106d3be827e8b4f37ec448ec5d5f620b435f13ef3f99f18c6fef522f  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Solve for spatial screw rates and restore the measured curvature and ball gates
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_same_finite_hoops_true_screw_and_principal_curvature_repair.py "$RUNNER_TEMP/r940b-parent-hoops" "$RUNNER_TEMP/r940b-screw"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-physical-screw-and-full-curvature-repair
+          path: ${{ runner.temp }}/r940b-screw
+          if-no-files-found: warn
+          retention-days: 7
