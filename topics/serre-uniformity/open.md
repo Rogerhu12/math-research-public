@@ -20,6 +20,8 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 ## O0：原一般p、固定四点与全局门
 
+[R1503](results/R1503-fixed-half-point-twists-nonzero-central-values-and-global-reciprocal-packets.md)真twist导子2𝔡及原E₁*有限和给L(ψ̄_i,1)/Ω_i=−ε̄(b₀)r_iC_T/(4f)∈K₀×，非零由二处赋值纸证。RubinTh10.8在惰性p仍适用，充分大p的自然类群分量消失；真实D_i单位格一重数和浅层锁全球h_i(b)=W_T(θ_i b)。每个ℓ|Z的FR4与自然行共用v₀/S，保原p/π和全挠包；尚未排这些实际全球式同立。
+
 [R1501](results/R1501-fixed-split-prime-twisted-reference-packets-and-full-local-proportion.md)原K_i准确为固定𝔡挠域的Legendre二次商；真二/三良模与μ₃轨给v₂(C_T)=2，θ_i=2r_i/C_T∈K₀×。固定参考W与原h同二次反号，全部p外虚单位及两p位同号给交叉正交；浅层匹配后深J非退化迫完整当地h_i(b)=W(θ_i b)。真实CM配平的三临界保完整σ，非只TH3的迹；未排原四点。
 
 [新扭迹精确结果](notes/2026-11-30-original-twisted-halfpoint-trace-probe-outcome.md)：run46398975769/job141780181213成功；实际惰性p131,t9的TH3余数262、E/p=2，Jnat93/Jtw114，定向n_p15130和全部整性通过。旧自然D/p0未重算；仅此新必要式有限见证，固定全球例外未逐p支付，不外推或重跑。

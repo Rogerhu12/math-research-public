@@ -519,3 +519,10 @@
 - 真实d_j由低槽抽取完整节点w^p，附加s1与内部SS均保；S₂必须非零且唯一Λ固定，S₃/S₂为30914/14985，无任意权替代。
 - 原充要门仍为S₂T₀+A₁u₂Δ₂T₁=0，不把两个必要行冒全部标记。R1498已推00a4dea9cb，续真实canonical Gram/物理有向3层及原K₄，O0–O6全OPEN。
 - 本push规则：2026-11-30 10:42:11 UTC按根规8仅GitHub可用的小文本fallback读main 874221ecde1829b188c11a71362883857ee9d690，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:43:24 UTC — Astra-serre-24b8836b-20261126：R1503 固定扭值及全分母包
+
+- 原始导子2𝔡的全部局部角色付ε(a,b)=χ_d(a)b⁻¹；同一T+T₀的E₁*有限和准确读非零中心值，周期Ω/r与固定常数全保，未用数值L值。
+- RubinTh10.8原文印页49已亲读；其本身不需p分裂，分裂限制自后续Lemma10.9开始。用前者类群分量及Dirichlet自然单位线的真实一重数得到全球h_i=W_T(θ_i·)。
+- 全部ℓ|Z保同v₀/S、pπ常数和混合dp挠点，仍需实际互斥。R1502已推5e709fb90f；续固定有理Coleman单位和三斜率同纤，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:43:25 UTC按根规8仅GitHub可用的小文本fallback读main bc015a5e0d83350b88304e4b4c0790d7530ac59b，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

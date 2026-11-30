@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **固定半点twist的非零L值与全球原包恒等（已证明）**：[R1503](results/R1503-fixed-half-point-twists-nonzero-central-values-and-global-reciprocal-packets.md)真twist导子2𝔡及原E₁*有限和给L(ψ̄_i,1)/Ω_i=−ε̄(b₀)r_iC_T/(4f)∈K₀×，非零由二处赋值纸证。RubinTh10.8在惰性p仍适用，充分大p的自然类群分量消失；真实D_i单位格一重数和浅层锁全球h_i(b)=W_T(θ_i b)。每个ℓ|Z的FR4与自然行共用v₀/S，保原p/π和全挠包；尚未排这些实际全球式同立。
+
 - **全标记Frobenius源的两条强迫行（已证明）**：[R1502](results/R1502-original-Hermite-affine-remainder-and-full-marked-Frobenius-forcing.md)把既有R1425/1447的Λ0排除在新T₀坐标校准为低Padé差−185/8064；新d_j零带读全部原w^p节点及附加s1，给ΛS₂=A₁u₂Δ₂≠0、14985S₃=30914S₂。S₂0可排，否则唯一Λ还须满足S₂T₀+A₁u₂Δ₂T₁=0；这些指定Frobenius行一般不相容仍待，未只凭低差或方程数下结论。
 
 - **原实际Miller首p全函数与靶坐标（已证明）**：[R1498](results/R1498-original-physical-Miller-first-p-cocycle-and-complete-supersingular-poles.md)真fine同源两微分节点给actual靶首p简单SS极；CM原ram3保p+1极界，Tate值及实际twist反号排尽L(Q+Q⁻)的pth补。整个με=ε{R_c/[P(BX)^a]+E_a}/6，两个原G精确读同Miller留数。进位给实际B_t模p²及u靶ν=z^pS(1/u)−C_p^u；不由Jacobian首层多除p猜Hodge下一位，wholeΩ/原整格仍待。
