@@ -109,3 +109,6 @@
 
 
 **R1084：同一个原q的实际Hasse算子在全部holomorphic微分上恰rank one**：加入固定weight2所有补包/实际整序仍保全深adjoint与principal determinant，故Tq2整体零而weightp+1仅g指定。完整真q箭给ℛq(η)=c e_fη对整个H⁰Ω成立，trace=c单位；定义域及原完整算术读数仍须分别核对。 [完整证明](../results/R1084-single-q-rank-one-actual-holomorphic-operator.md)。
+
+
+**R1084：固定真Hecke块的全部低极函数与二维微分窗**：0≤s<p时H⁰O(sSS)_m=0，经good/U389和真N-depletion证明，不用Tp稳定。原Igusa V给CVf=f、Vf至多双极；simple residue排SS E[p]与精确Frobenius sheaf序列给H⁰Ω(rSS)_m=〈f,Vf〉对2≤r≤p成立，包含所有广义向量。该真实定义域尚不保证原完整Pic输入非零。 [完整证明](../results/R1084-actual-low-pole-hecke-window.md)。
