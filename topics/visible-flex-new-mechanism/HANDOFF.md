@@ -28,7 +28,7 @@
 
 [H17真实零候选](notes/2026-11-30-r935-the-open-rim-radius-test-on-the-actual-47-step-shell.md) run46453473780/attempt2/job141971585247完成；1339602906488ns/5387unit，官档15395573763/1803335B/SHA15557cb8…。三层各三半径种因取样g−dr²非正，未进双势/实体trial；不是整壳球拒或所有半径排除，仍47。独η.90743719/κτ2.39441935/球−.05104380/D3.17353847/宏.81507352。
 
-[固定g两个仿射谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)联合真T和Hess_g X，c±=τ⁻¹±τK_g；含零块/切向饱和/全对称测试最优支撑，有限XYZ步是凸约束。Gauss/Codazzi及全局球另需，不据近g排除；接H17/H18真父改形。
+[固定g两个仿射谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)给全XYZ凸修形；H19本次直接恢复H17真47，双翼独立空间场/帽位姿，两构造网加独立45×57/七相。真实共同轴边界面积、内弦与全三维谱块方向先量完整实体，帽yaw有限复合后的两块另实取；再联合全三Gram/曲率/两序球/整像。Gauss/Codazzi与全reach另需，不据近g排除；不与H18的42父相加。
 
 [H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md) run46444238840为5试0接受、官档15394039279；仍独立42，η.922571391/κτ2.449257。真容量根接片失败，下一放开两翼独立形与帽位姿；不与47父相加。
 
