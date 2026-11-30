@@ -493,3 +493,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：D4 节点的真实单侧条件和完整辅助轴上的自由配对线（2026-11-30）
 
 两真实诱导 tensor 在共同四次域 F 上的固定字符完全相消，整 Shapiro 给 p 的 full 一槽/strict 另一槽。中心单侧 Selmer 是原 E 的真正 strict 子空间加一个非原 rank-zero 配对线；原维数论证仅用 Q_p，不假定 modp 的 MW 局部本原。K1 真辅助轴上对应 usual Sel 全层0，Poitou–Tate 将完整 relaxed 群同构到两组 singular 物理坐标。全群环的实际共轭及互反使 graph 为 diag(a,a*)、a*=−a，所以单侧模在每个 Z/p^n[Δ] 上自由秩1、指定 singular 值有唯一全局提升，与降层/核心限制兼容。尚未把它认作混合源。 [完整证明](../results/R1082-physical-one-sided-selmer-and-the-full-paired-reference-axis.md)。
+
+### R1084：旧非 core 完整 norm kernel 的有限商与整 regular compact 格（2026-11-30）
+
+各 faithful corank1 只用于计算真实完整 x=σ−1 行列式，给 divisible 部分的 x 核阶 p^j；此前 MS 上界恰使它等于 P_j 线。有限商因 x 幂零且第二步像0，精确为 (Z/p^j)²并被x杀。用真实 x⁻¹=Dσ/p^j 的 continuous cocycle 比较，得到 resP−DσW_C∈p^jT_C，因此存在 corv=P 的整 compact v。它的 regular socle 本原，与原 base complement 在 modp 独立，Nakayama 给完整 T_C=Zp[G]v⊕resT′K。全程不把 compact v 或 faithful divisible 类称为实际 MW；真实点范数仍由 r_i 单独决定。 [完整证明](../results/R1084-full-norm-kernel-finite-quotient-and-compact-norm.md)。

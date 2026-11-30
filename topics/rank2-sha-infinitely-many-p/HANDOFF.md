@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 e97945cf79ba68da5825685afe3bb13fe9d3c969；私库 d6a64a380c636701e13d1702d5cbb9c3024bcea1；2026-11-30 16:16:41 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:16:40 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 4e415ae505569e19e5835132678156a3df12c717；私库 419fceab2dad7829556e8e9f4f4455faf03dad93；2026-11-30 16:22:32 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:22:21 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：实际 D4 / p³ 源与剩余非零
@@ -47,4 +47,6 @@ API读取（非pull）：公开 e97945cf79ba68da5825685afe3bb13fe9d3c969；私�
 
 [同一旧R全部深层](results/R1084-full-noncore-cyclic-layers-and-the-actual-norm-isogeny.md)：保护P_m/X_m/Z_m与两个mu_(p^m)真余链中心，所有j≤m/full-support旧C，H(R,j)=(Z/p^j){P,X,Z}。整D=ker fullNorm，I/x²I=(Z/p^j)[e]/e²；真实split/norm局部Kummer使MS image⊂(Z/p^j)P。于是同一旧C wholeWC限制核0、全M_C除点无层损失。每faithful Sel corank1，真实MW rank r_i只知0/1；u=Σr_i给NM_C=p^jM_K+p^(j−u)ZpP，未以Sel代MW。
 
-三代理仅ref-free源，根全审单条推。待审整compact regular lift；几何Betti低角、通常p线、136固定群字及实际惯性投影；算术Kato、wild formal、整Soulé和实际Miller读数。**主目标未完成，继续，不等回复。**
+[非core全compact格](results/R1084-full-norm-kernel-finite-quotient-and-compact-norm.md)：det(x)的p价j使S_D/div=(Z/p^j)²且被x杀；真x⁻¹=Dσ/p^j余链给v∈T_C、corv=P，socle与Nakayama得T_C=Zp[G]v⊕resT′K。仍不称v为点。
+
+三代理仅ref-free源，根全审单条推。待审原双末互反/旧下一矩；几何Betti低角、通常p线、136固定群字及实际惯性投影；算术Kato、wild formal、整Soulé和实际Miller读数。**主目标未完成，继续，不等回复。**
