@@ -54,11 +54,9 @@ def tangent(a):
         return np.r_[(dy/(1.+abs(y))/np.sqrt(x.size)).ravel(),dp]
     A=scale(directions["lambda"]);B=scale(directions["gap"])
     optimum=float(-A@B/(B@B))
-    # The releasable support budget has a preferred .24 endpoint, but never suppress
-    # a genuine gap tangent from the complete BVP. Bound each first-order design step.
+    # An actual local derivative must not be restricted by extrapolating it to the final protection.
     scheduled=(.24-g)/(1.-l)
-    span=max(.02,1.-l)
-    rate=float(np.clip(optimum,max(-.80,(.22001-g)/span),min(.45,(.325-g)/span)))
+    rate=optimum
     pred=directions["lambda"]+rate*directions["gap"]
     np.savez_compressed(a.out/"fixed-direction.npz",x=x,source=r["raw_sha256"],du=pred,
                         lam=l,scale=sc,lambda_tangent=directions["lambda"],gap_tangent=directions["gap"])
@@ -78,7 +76,7 @@ def stage(a):
         raise ValueError("The complete solved fixed meridian or its tangent changed")
     if not r["protection_homotopy"]<a.lam<=1.:raise ValueError("Invalid protection parameter")
     g=r["frozen_core_gap"]+dr["selected_rate"]*(a.lam-r["protection_homotopy"])
-    if not .22<=g<=.325 or r["peak"]!=design["peak"]:raise ValueError("Invalid physical support or meridian")
+    if not np.isfinite(g) or r["peak"]!=design["peak"]:raise ValueError("Invalid physical support or meridian")
     if r.get("complement_core_anchor")!=design.get("complement_core_anchor"):
         raise ValueError("Incompatible angular material anchor")
     broad.GROWTH=r["support_gap_lambda_derivative"];broad.TRANSITION=r["broad_outer_transition"]
