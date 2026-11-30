@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 580e6aef0105d537378e297fc86a048edc42fd76；私库 6900f71547c3c33c8e91825ff60cdaa4014e4477；2026-11-30 06:36:40 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 e3a073bb533aa71c32cec3989837b1f64250570b；私库 6e4a849361c5e43555b3e7ac46a7be0a5c28f7d3；2026-11-30 06:37:41 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 06:36:38 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 06:37:40 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前已付原桥与缺口
 
@@ -43,7 +43,7 @@ E:y²=x³−137²x，[双惰第二除法](results/R1081-cm137-double-inert-integ
 
 ## 继续工作及旧记录
 
-三代理只建ref-free blobs，根逐篇审核后独立推送。[指定CM伙伴](results/R1082-canonical-cm-density-one-nonvanishing.md)已付：对密度一p≡3(mod4)，g_p=θ(ψη_p)、η_p=[barψ_p/ψ_p]、level Np²、L(g_p,1)≠0。原χ−4径向消给每实际line≪λ⁻¹+p⁻¹/²，BT+Möbius排不faithful角，Galois回指定η。系数域Q(ζ_(p+1))⁺恰一个p位残余等于E，不能全位norm捷径。[原整指标](results/R1082-original-cm-companion-integral-index.md)付T1=T0〈barψ/ψ〉、同Robert单位(5)平滑因子20、Kato15.9/15.9.1全Euler非零、JLK5.2/6.1；v_p z1=length H²(T1)，dim H²(T1)/p=dim H²(T0)/p≥s−1。需上界≤2才给原Sha有限；Γ_n范数多出jn正由非平凡共轭费支付。待审89e7fd5完整CW、320d383奇quartic、8fec949双wild及738c2ee深1；原返回继续。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
+三代理只建ref-free blobs，根逐篇审核后独立推送。[指定CM伙伴](results/R1082-canonical-cm-density-one-nonvanishing.md)已付：对密度一p≡3(mod4)，g_p=θ(ψη_p)、η_p=[barψ_p/ψ_p]、level Np²、L(g_p,1)≠0。原χ−4径向消给每实际line≪λ⁻¹+p⁻¹/²，BT+Möbius排不faithful角，Galois回指定η。系数域Q(ζ_(p+1))⁺恰一个p位残余等于E，不能全位norm捷径。[原整指标](results/R1082-original-cm-companion-integral-index.md)付T1=T0〈barψ/ψ〉、同Robert单位(5)平滑因子20、Kato15.9/15.9.1全Euler非零、JLK5.2/6.1；v_p z1=length H²(T1)，dim H²(T1)/p=dim H²(T0)/p≥s−1。需上界≤2才给原Sha有限；Γ_n范数多出jn正由非平凡共轭费支付。[完整CW](results/R1082-full-companion-cw-integral-bound.md)付原−T_t Miller/Robert与第一真LT层全部和：L(barψη⁻¹,1)/Ω=固定p⁻¹单位·C_p；C_p/s1^(p−1)∈p^s OΦ，故v≥s−1+1/(p+1)，bad≥3+1/(p+1)。额外p来自原全局leading有限类、外系数σ及SV8.8，不以单Taylor项代全和。待审320d383奇quartic、8fec949双wild、738c2ee深1；原量上界继续。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
 更早CM−7 signed BF bad⇒0..5阶零、D8/−14 fixed reader、E225全译、E5625⊕E9、六指数、E57/K19、Chen固定zB等，均在前H/results及索引，勿重做；原返回缺口保留。
 Arb run46328398479失败、v22 run46267290603超时，未过终门，勿原样重跑；run/job/源hash/2255边界在前H。新数学执行先扫全账户jobs，输出不入git。
 执行端恢复立即两库真实pull并核README差异。**主目标未完成，继续研究，不等用户回复。**
