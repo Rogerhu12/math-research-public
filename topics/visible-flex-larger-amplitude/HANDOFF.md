@@ -66,3 +66,4 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 <!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull a8d8b8845eead589bef66a5ff0b7686b18f41840
 <!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 0660ce6be887eee1844d98aaf64b9d0ad8d8c051
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 9e46cd59d22baf41350a4d3fa71e03249250d70c
+<!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull a73ac59b065397c8624278600b28ce5e4a8ff017
