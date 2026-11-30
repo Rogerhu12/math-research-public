@@ -69,7 +69,14 @@ class Bent:
             theta,cx,cz=self.terminal;cs=np.cos(theta);sn=np.sin(theta);out=Y.copy();z=Y[:,:,2].copy();z[:,0]-=self.endZ
             out[:,:,0]=x*cs-z*sn;out[:,:,2]=x*sn+z*cs
             out[:,0,0]+=cx;out[:,0,2]+=cz;return out
-        tab=self.spl[k];theta,cx,cz=tab(t).T;a,dx,dz=tab(t,nu=1).T;ap,ddx,ddz=tab(t,nu=2).T
+        tab=self.spl[k];lo,hi=tab.x[0],tab.x[-1]
+        # The inherited upper-flat affine label conversion may round its final label beyond UPPER.
+        # Evaluate the same endpoint polynomial and its derivatives at the original binary label.
+        eps=32*np.spacing(max(1.,abs(lo),abs(hi)))
+        if np.any(t<lo-eps) or np.any(t>hi+eps):
+            raise ValueError(f'real {k} material label outside [{lo},{hi}]: range {t.min()} to {t.max()}')
+        theta,cx,cz=tab(t,extrapolate=True).T;a,dx,dz=tab(t,nu=1,extrapolate=True).T
+        ap,ddx,ddz=tab(t,nu=2,extrapolate=True).T
         c=np.cos(theta);s=np.sin(theta)
         def axis(f,df,d2f,h,dh,d2h):
             X=f[:,None]*x
@@ -78,7 +85,10 @@ class Bent:
             return X
         xx=axis(c,-s*a,-c*a*a-s*ap,cx,dx,ddx)
         zz=axis(s,c*a,-s*a*a+c*ap,cz,dz,ddz)
-        return np.stack((xx,y,zz),axis=2)
+        out=np.stack((xx,y,zz),axis=2)
+        bad=np.flatnonzero(~np.isfinite(out).all(axis=(1,2)))
+        if len(bad):raise ArithmeticError(f'nonfinite meridian field at real {k}, t={t[bad[0]]!r}, p={p[bad[0]]!r}')
+        return out
 
 
 def balance(world,grids):

@@ -362,3 +362,22 @@
 
 - **R940B 联合真实空间与两个正材料坐标**：公开visible-r940b-minimax-and-two-positive-material-coordinates.yml，joint同时保新图前的真实旧几何点。**R940C真实8空间3图**：[两步肩回接及两曲率源](notes/R940C-two-upper-shoulder-spatial-steps-and-the-two-real-curvature-defects.md)，η.4064/κτ1.035仍不合格。
 - **R935 固定整平面修形的必要条件**：[单轴论文新增Darboux极化矩阵与定性近似排除](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)，尚无该批实际矩阵的严格排除证书，不限制全部三维场。
+
+### 完整空间中圈与本批真实返回
+
+[空间中圈及两硬肩](results/R938-a-spatial-middle-circle-and-two-hard-shoulders-on-the-half-radius-material.md)：非平面、非共球的精确全带与小邻域reach；居中闭球面仍不足宏动。**R938：半径1/2真盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 全相内部宏观见证已排；外域run46420725066保1187必要可行盒/43828未访。原R=.75两布局、首W原m径cone和前三旧法向整平带的排除各限原类。717实返已刊，8工作0全门；不再以旧筛数字当末态弦长。
+
+[711真实返](notes/2026-11-30-r938-the-nonradial-oval-and-the-two-measured-opening-chord-deficits.md) run46437880949/job141914651809，8工作0全门/287133235212ns；官档15388801651/77219B/SHAecb09bd8…，翼q9ef692b3…/形664421a7…。全中央三Gram≤2.45e−15；两真硬弦1.813728/1.117874超过1.25/1。384母线用实际三网D最大4.379678076，不用旧hint；独立η9.22135/κτ899.131/联合宏动.0362644，外肩(3.157,π/12)minλ8.49134e−5。下一715改变7空间圈系数、3旋转、3真平移及702翼，源W随真源点走，不能把旧坏W和两硬弦钉死。
+
+[非共顶整带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)已证三Gram精确及含边界reach≥.405；[完整单位速翼球面](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)有全E=1/D<4但居中宏动不足。[空间中圈](results/R938-a-spatial-middle-circle-and-two-hard-shoulders-on-the-half-radius-material.md)新增精确闭有限原函数、真实扭率母线及不同两硬端角，明确有既非平面又非共球的全宽精确带。小系数邻域继承reach≥.405及完整嵌入球面，仍仅居中δhold<.55、翼F/G和整壳reach未解。真实715后继将接711末态及保留外肩新坏点，不当这些居中存在结果为宏观合格。
+
+
+**R935：同g800ba02b…，中央真弧长6/5，共享96片turn。** H5/H6/H8同链16+12+9=37，H7独立。H9自37加7至44（run46422122999、官档15383177660）；H11自37加3至40（run46426353242、15385144615），原20纯柱候选均未过。下列分支不能相加，全部0全门。
+
+44的三个后继：[H10至46](notes/2026-11-30-r935-two-integrable-axis-height-changes-on-the-retimed-waist.md)加2，独立η.9232804/κτ2.523275/球−.0499295/D3.169442；[H12至47](notes/2026-11-30-r935-three-changes-of-the-stationary-cap-poses.md)加3真帽位姿，run46433080525/1926018059888ns、官档15388207058/SHAa68f3e63…，帽升.05572241、角.16479521，η.91562053/κτ2.465963/球−.04513936/D3.240060/整像.815425；[H13至45](notes/2026-11-30-r935-one-global-cartesian-gauss-fit-on-the-retimed-waist.md)加1共同三维场，run46433959078/1365610196586ns、15388346228/SHA83f5b691…，η.91535359/κτ2.427853/球−.05043229/D3.173178/整像.815580。局部Gauss误差2.67e−15不授全壳；H10约.27界仅有限单轴类。
+
+40的[H14至42](notes/2026-11-30-r935-weighted-cylindrical-boundary-values-on-the-forty-change-shell.md)加2联合空间，run46435259076/970200293167ns、15387458588/SHAb292f334…；纯加权重建均未过，η.92249191/κτ2.499206/球−.04437297/D3.162432/整像.808098。其自由高度最优.4477/.5141超过试用.15；该幅度不是数学限制。后继H15用H13真45为唯一父，H12真47姿态仅独立试种，不相加；同周期全三坐标场联合两真帽位姿、全周期Gauss–Weingarten框与极化Darboux，继续原坏点、新独立网、全半转双序球及整像。新源码收到待读取发出。
+
+
+
+独立倾圈首轮run46437880379/job141914650084在首全壳观察即因二进制端点越界返非有限数，0选择/0接受/419527652ns；官档15388086615/1156B/SHAd260a1be…。[实记与同端多项式续算](notes/R940C-independent-tilt-first-endpoint-failure-and-the-same-polynomial-continuation.md)只允许32ulp内原标签上同多项式六迹，不钳位/改g。2f092197修复本次提交；独立从0重启，原8步体不混入。
