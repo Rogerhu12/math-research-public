@@ -1,32 +1,32 @@
 {
-  "number": 3935,
-  "message": "ISP 3935: recover true endpoint scales and general trace with complete five mean and 52 original columns",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-e2-endpoint-full-mean-model-3935-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-e2-endpoint-full-mean-model-3935-8542.md",
+  "number": 3936,
+  "message": "ISP 3936: derive complete h zero two parameter original twelve source model",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u0-h0-complete-double-parameter-model-3936-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u0-h0-complete-double-parameter-model-3936-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；既闭面保索引。[3935 e2两端完整mean](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)：q(R)=κ1真value/germ恢L，固定三次a换一般trace三坐标，真E2首一Λ²；五mean↔qΛ+四一次，全PN保26源/52列，尚0执行。4+1 p/q已付后一般三参、u0 h0全12FIRST、ξ0缺图双曲线续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；既闭面保索引。[3936 u0/h0完整双参](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md)：PD付f并唯一恢d，M0/B0唯一恢b，Theta返真ND且付x+1；真四点全12来源、物理分母/支持齐，尚0执行。3937全12新FIRST待登记；e2位置有限纯证/ξ0缺图两曲线/一般4+1 p,q单位续。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；[3935 e2两端真尺度/全trace/五mean](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)两端不同K和ℓ，真三次a、首一Λ²、全26源/52列普通两向模型；位置/trace/同尺度三根及物理开放保，尚未执行或断空。3933 uβ0/3922 uα0闭，h0双参全12新源续；3929 ξ0缺图两曲线保，冻尾保索引。"
+      "1. rankH4余211/1⁴；[3936一般u0/h0双参全12原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md)PD→d=Y/(2f)、M0/B0→b，误差全返且Theta真ND付x+1；实际四点末行(α+β)/2保，全12/同m/物理支持齐。新FIRST固定QQ(x)[y]待登记；3933 uβ0/3922 uα0闭，e2全mean与ξ0缺图续，冻尾保索引。"
     ]
   ],
-  "indexEntry": "- **纯证明／e2原两端的全尺度、一般trace、完整五mean与二元52列** — [R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)：真实q(R)=κ1的value/一阶germ恢复全部L；两端KZ/ℓ分别为常数单位三次头−5/−800，μ1/μ2/Λ准确换全trace，hτ monic余式给逆及Norm=−εA²bc支撑单位。真E2给首一qΛ，完整四活动mean与其四余一次等理想；真P最高12次付ρ=γ³/κ³且保整σ³，完整N不删f，原6mean/16P/11N回26一次源与全52列。0执行，不称最终商自由/有限/空；2cfe0a39/16229B/SHA677d3a45。",
+  "indexEntry": "- **纯证明／u0/h0整图的真实双参数恢复与全十二原来源** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md)：F=2df−y(y−1)原PD付f，d/n/R/c全部误差显示；Theta=Y²W−2f²q(x+y)=2f²H−(2df+Y)WF返ND，Theta(−1,y)=−2y²(y−1)³付x+1。完整M0给b=cE/(32Rn²U)及误差M0/B0。真三点H/全四点D含(α+β)/2，12原N/P/mean、同Nv=−4m³与实际4物理支持全保。可选p=x+1,t=(y−1)/p两二次源也完整手核。024dea47/9890B/SHA160cd505，0程序、未称h0空。",
   "logLines": [
-    "3935两端全mean模型2cfe0a39全文已读；root核真q(R) value/germ差式、两端ℓ与KZ多项式除法、一般trace反向/旧Norm付款；另代理独核trace monic段，0数学执行。",
-    "只反原L/κ/rA/支撑差与三次常数头；μ1,μ2,Λ保整个一般trace。真E2给qΛ首一二次，完整mean元素E保dual交叉项，四Hermite系数两向回原五mean及已刊六梯度。",
-    "完整P平移不变，原N(v+a1)=N(v)+(a/2)τ((δ−2φ)v)含全部f项；因此原16/11高系数准确降到13/10，最高P付ρ后保完整σ³，26余一次/52列是实际理想模，所有首一商回qΛ。",
-    "2cfe0a39/16229B/SHA677d3a45，仅显示模型、列未执行；真实标记A²BC、四产品无基点、位置边界/全部开放与同scale保，不对外部R添mean。下一有限位置原证明/真mean约束续。"
+    "3936 h0完整模型024dea47全文已读；root核PD唯一d恢复、N/R/c纯多项式付款、Theta原ND比例和x+1差商；M0=3c²(E−UB)/(128n⁴)由前式完整平方项相加手核。",
+    "恢复顺序d后b，所有Nw/ED/PD/M0实际误差保；四点D末行(α+β)/2、同m五节点和四物理支持均准确，全12先形成，未借新α/β全局单位或未知范数。",
+    "可选p/t结构root逐项展开f、W，核两完整二次及H−3dF=2048n⁵(ND+dPD)/(9Rc³)原比例；未反两个二次的未知头，没有程序预消元或样本。",
+    "024dea47/9890B/SHA160cd505，完整新30710B源码与13365B输入也已全文静读，0数学执行；本模型先单条推，下一3937登记唯一120s全12QQ(x)[y]普通必要覆盖目标。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md",
-      "blob": "2cfe0a39aac1a62fca8d3168cfc3d3bf61b4f7c2",
-      "sha256": "677d3a45a454a0895607652f6ba0694eede4491a72460a4fce00870084eda579"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md",
+      "blob": "024dea47a3198e8a49a2650222a5ab85dfa1efa1",
+      "sha256": "160cd5053a0323ab9b79ef2ad0ad167e1b92133a0ad6847e525abfb196f36d91"
     }
   ]
 }
