@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T12:00:41.091072+00:00在公共Actions临时partial sparse clone真实git pull --rebase至a4a1ea0b4e24bd7d2be7c5f8b5800787a3db4c03；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T12:00:55.735047+00:00在公共Actions临时partial sparse clone真实git pull --rebase至8aefb2f4c92bcc89941dee3876afada76af22a13；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -39,7 +39,7 @@ root于2026-11-30T12:00:41.091072+00:00在公共Actions临时partial sparse clon
 
 - **140原科学终态。** 原PID2830/exit0，8步接受仍原proximal赢家；全域L=.0003261402500118/U=.005895507790764、220669未决。全部源参/六行真谱/8场身份/与139逐项比较/4原pull完整保[原终态](notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)，不得重跑或冒新算法改善。
 
-所有已结束原runner的完整规则pull UTC/head、原source/argv/PID/科学退出及所有未返范围保各原终态与本次前H全历史链。143/144/145均已自然结束，9枚旧活marker依真原返回移除；146尚为已齐源参的独立后继，未冒科学开跑。
+所有已结束原runner的完整规则pull UTC/head、原source/argv/PID/科学退出及所有未返范围保各原终态与本次前H全历史链。143/144/145均已自然结束；146独立request随本条提交，实际进程等待原返回登记。
 
 
 
@@ -80,3 +80,9 @@ root于2026-11-30T12:00:41.091072+00:00在公共Actions临时partial sparse clon
 - **R1165新g*。** µ=.000020一次固定；真全闭比较D₀<9.90、全reach≥1、开握径≥2、held>1.990、含反射δE>0，整Gram .016..038。两预弯真空间帽等距，8真负K出口穿全.36裙及2.00/2.85道，exact部分signed .996。五图六jet源同刊；全角空隙/余.85/共同turn未付。
 
 - **R1166。** R1164原两固定x分支各有真实厚度障碍；新3D精确经线回归配中心stop和SO(2)真实横速度转向保全帽/径行，新cap自身付held>1.83，原危险两点距>2、全中心经曲率<.189、半壳真分离。中心双横矩有实统一弧长余量，但全reach与两角行仍欠。
+
+- **146完整后继。** 同R1152初g/原网/频率空间/时钟/完整18训练+9冻结+9refit、207相21网；改真R1155中性轨载体并加入真实逆向−E终支撑的held残差，固定初g不变，拟合后几何不继承基场。完整源参/closure/身份在run146 complete-delivery。
+
+<!--run146-r1155-neutral-rail-joint-cartesian--> Run146 joint-cartesian原完整预算已随独立request提交；实际run/PID/数值/退出待原返回，未以提交冒开跑。
+<!--run146-r1155-neutral-rail-signed-sheets--> Run146 signed-sheets原完整预算已随独立request提交；实际run/PID/数值/退出待原返回，未以提交冒开跑。
+<!--run146-r1155-neutral-rail-cap-and-rim--> Run146 cap-and-rim原完整预算已随独立request提交；实际run/PID/数值/退出待原返回，未以提交冒开跑。
