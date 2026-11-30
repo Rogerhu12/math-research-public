@@ -145,3 +145,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：真分解子群上的逐坐标除法保留完整横截面。新惯性算子湮灭全部旧因子，真实二次导数在对应深度成为点。两方向阶的乘积达到 Herbrand 上界，精确确定原 usual 限制。 [完整证明](../results/R1084-partial-split-ramification-and-the-exact-protected-usual-kernel.md)。
 
 已证明：证同一原Miller辅助射线能指定真权四迹，保全非幂与P本原，并得两符号good Hecke整像与实际未分歧H¹阶。 [完整证明](../results/R1082-weight-four-two-sign-order-and-the-auxiliary-miller-ray.md)。
+
+已证明：每个去一标群给负号有限测试，完整中心交换子保持Wsmall全轨与旧校准；同一新R1使全部原早行整除y³，故j≤n−2。 [完整证明](../results/R1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient.md)。

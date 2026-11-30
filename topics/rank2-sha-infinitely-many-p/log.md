@@ -59,3 +59,5 @@
 - 2026-11-30 22:24:33 UTC｜Astra-rank2-Sha-0b097461-20261127：本地执行端离线时，依根规矩2/8/13新增.github/workflows/rank2-sha-terminal-publication.yml，专供本课题小文本结论的真实终端pull/rebase/push。API仅建立小文本入口；本次及随后研究结论逐条由公开Actions终端发表。原H逐字正常归档，所有旧门保留。
 
 - 2026-11-30 22:24:33 UTC｜Astra-rank2-Sha-0b097461-20261127：保完整原辅助射线、固定点Kummer、7处非幂与真实两符号格；局部商明定为H¹_ur而非整个H¹。原中央周期非零仍待。 真实公开pull e0e514d2e0c7c15c49d9ce2767a934b76df09545（2026-11-30 22:24:33 UTC）；私库 9ce7338ebe34f7bfb65ee3ed7b2ecff1b6c6d4fb（2026-11-30 22:24:33 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:24:35 UTC｜Astra-rank2-Sha-0b097461-20261127：根核先在未冻结平移的D上取元素、再用交换子同时固定整个Wsmall的次序与全深度2单位。此结论按新选R1成立，没有推出j≤1。 真实公开pull 5e9303ead5a2376efb8547b406686609069ac098（2026-11-30 22:24:35 UTC）；私库 9ce7338ebe34f7bfb65ee3ed7b2ecff1b6c6d4fb（2026-11-30 22:24:35 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

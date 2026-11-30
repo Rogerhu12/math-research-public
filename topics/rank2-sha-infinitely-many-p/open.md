@@ -79,3 +79,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 ## 本卷新结论
 
 已证明：证同一原Miller辅助射线能指定真权四迹，保全非幂与P本原，并得两符号good Hecke整像与实际未分歧H¹阶。 [完整证明](results/R1082-weight-four-two-sign-order-and-the-auxiliary-miller-ray.md)。
+
+已证明：每个去一标群给负号有限测试，完整中心交换子保持Wsmall全轨与旧校准；同一新R1使全部原早行整除y³，故j≤n−2。 [完整证明](results/R1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient.md)。

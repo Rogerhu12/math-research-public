@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:24:33 UTC，main e0e514d2e0c7c15c49d9ce2767a934b76df09545。
-私库：2026-11-30 22:24:33 UTC，main 9ce7338ebe34f7bfb65ee3ed7b2ecff1b6c6d4fb。
+公开：2026-11-30 22:24:35 UTC，main 5e9303ead5a2376efb8547b406686609069ac098。
+私库：2026-11-30 22:24:35 UTC，main 9ce7338ebe34f7bfb65ee3ed7b2ecff1b6c6d4fb。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,3 +49,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 ## 本轮已核并逐条发表
 
 [weight-four-two-sign-order-and-the-auxiliary-miller-ray](results/R1082-weight-four-two-sign-order-and-the-auxiliary-miller-ray.md)：证同一原Miller辅助射线能指定真权四迹，保全非幂与P本原，并得两符号good Hecke整像与实际未分歧H¹阶。
+
+[r1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient](results/R1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient.md)：每个去一标群给负号有限测试，完整中心交换子保持Wsmall全轨与旧校准；同一新R1使全部原早行整除y³，故j≤n−2。
