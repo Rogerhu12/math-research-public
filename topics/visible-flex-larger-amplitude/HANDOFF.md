@@ -92,5 +92,5 @@ root于2026-11-30T12:01:49.567276+00:00在公共Actions临时partial sparse clon
 
 - **R1170。** 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 420d4493283e5d6930a29d0b1bc09322d0a3abb9
-<!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull f9e4d3a3e9fead52770b5462fdacfa40a490ec90
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull dd37c6d51350ea37da73710a9914c21c4f72abd1
+<!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull 8565718c5e973aa32c6f947b252f40fbbbe993c9
