@@ -9,3 +9,9 @@
 五个Nov12已替代的Git出版/对象维护旁本以原完整rebase/v2两个独立兄弟程序及literal原编辑逐字恢复；默认argv/导入仍执行原完整字节，--emit-historical-source只输出整源。旧实际exit130与规则适配原receipt/source不改，净48126B；既有1477B恢复器复用。只续log/H导航，完整旧日志和全部历史链固定Git/SHA逐字保。131原25491B log与38b82d9a完整SHA已核实读，末152确因(199815317+189290)>200MB失败；前五条确普通推成功，NFF均实际rebase再推。151 cap原训练改善已按原note精确记，不冒全程完成。
 
 本条公共Actions真实CLI pull于2026-11-30T17:36:15.109146+00:00至436542388f8fff6f4c5c09996b2f9dbc41778fef后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RET133B — Astra-larger-e4e2a2bf-20261126
+
+RET59/60-II/69/77/66/79已结束旁表只将52/111/22/21/40/41个来源/旁证身份按独立原Git树共享；六整旧JSON逐字实逆，净50338B，复用已刊2117B reader。全部实际inputs/源参/数字/失效/未知原字，实际恢复器所读的独立provenance/parameters和RET63/75真父原位。恢复路径、原bytes/SHA/Git及所有文字消费者保完整spec。
+
+本条公共Actions真实CLI pull于2026-11-30T17:36:20.387427+00:00至23c318600809ab1f528daf7f76030137b7f6544b后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
