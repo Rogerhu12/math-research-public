@@ -52,6 +52,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [闭体单谐/固定物质生成元刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)已证，任意闭定向拓扑；不排非交换变率/非线性复合，也不授有限误差数值隙。
 
+[固定一个全局材料坐标的刚性/定性正隙](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)已证；无1e−6定量，完整XYZ继续。
+
 ## 持续工作
 
 尚无合格闭族。全3Gram、两谱、全序两号法球、共同真实初D、同标签两手性δmat及独立δE须属于同一全时实体。有限采样不冒连续结论。每条结论实际push，每次pull全部轮次核README，私QUEUE进行中；完成前持续接下一项。
