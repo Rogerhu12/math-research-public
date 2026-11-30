@@ -115,3 +115,13 @@ R935单轴论文新增固定整平面的极化Darboux矩阵必要式及严格压
 独立倾圈首轮run46437880379/job141914650084在首全壳观察即因二进制端点越界返非有限数，0选择/0接受/419527652ns；官档15388086615/1156B/SHAd260a1be…。[实记与同端多项式续算](notes/R940C-independent-tilt-first-endpoint-failure-and-the-same-polynomial-continuation.md)只允许32ulp内原标签上同多项式六迹，不钳位/改g。2f092197修复本次提交；独立从0重启，原8步体不混入。
 
 联合minimax run46438956185/job141918466202已实际结束：0新增，保真7空间/3图；新77×193 η.25638951，89角κτ.87483327/held3.17603378/D10.24277883/球−2.456e−10；旧65×173仍.25987191，两网不冒同实体收敛。新232916937310ns、官档15389730098/1882276B/SHA5eec5cb0…。下一直接改变真实场并评估每纬共同SPD材料选择，旧g身份保留，明确新g才另启同g收敛。
+
+## 2026-11-30 14:38:34 UTC｜C两真曲率邻域及R935周期框与静帽联合
+
+C两真峰后继本次提交：从15388875601真8空间/3图恢复，肩7/16与袖4.671875的整个开放邻域共同有限Cartesian曲率锥、最小切向伸长及双序短弦法球，保持真实帽/同D宏动；79×197新独立网、97角全相实体，0新增待实际返回。
+
+源码f59407b4/e798f914，公开visible-r940c-two-curvature-neighborhoods-and-spatial-minimax.yml。有限锥作用实际新空间场并重测，非全域reach证书。
+
+H15本次提交：用真45和独立47帽参数，两个共同全三维场、12真帽列与全周期框/极化Darboux联合，帽升试域[−.62,.85]不作数学限制。旧/新物理峰、53×61新网、全半转双序球/整像同候选再测。
+
+[周期物理框与真帽共同场](results/R935-periodic-Gauss-Weingarten-frames-and-joint-stationary-cap-spatial-steps.md)完整说明全正曲率分支符号、环/径路径图能量下界、六极化Darboux和实际有限交叉旋转。主入口9291bbea、请求f70635a1、公开visible-r935-periodic-gauss-weingarten-joint-cartesian-and-two-free-caps.yml；H12旧核仅新增mesh_type传参与随实际导数列数配维，不触发旧H12重算。API暂存不计pull，上一批d47d11c2…已实际推、1轮规则未变。
