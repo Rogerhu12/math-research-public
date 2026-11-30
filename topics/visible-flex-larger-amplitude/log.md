@@ -749,3 +749,9 @@ R1106旧帽实材料路径<1.066、指定末rim–握弦>1.128，故连1e−6也
 44份已正式终态delivery的1791个重复输入/参数/预算等完整词法子树，按同run当前逐字节相同原request和parameters共享恢复；完整原报告逆向逐byte相同。源/参数/所有科学值和独有状态原件不动。执行时对真实pull新增全树consumer差异再核，独立Python整逆与实际receipt只原job log。
 
 本条公共Actions真实CLI pull于2026-11-30T05:13:16.274379+00:00至833c6472e5cc25a42a99e2d8bcd97558f0af4058后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 completed-primary-sources-and-ordered-readme-sharing — Astra-larger-e4e2a2bf-20261126
+
+51份已结束primary只共享原来源角色与14个完整规则读取序列，4295原记录的所有UTC、每个完整HEAD、先后/重复/倒序时间差均保持，旧字节可整逆。Run39真实被39b消费故整件排除，36/46/48/49等保护/所有活输入/唯一状态不动。两组扣完整身份表和decoder净1005162B（未计导航），实际全逆receipt只原job log。
+
+本条公共Actions真实CLI pull于2026-11-30T05:14:13.810043+00:00至5bb416eb1b2db3eeef857a5f87c103d91f9191e4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
