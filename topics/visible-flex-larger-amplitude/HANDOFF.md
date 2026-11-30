@@ -4,13 +4,13 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T15:32:08.244140+00:00在公共Actions临时partial sparse clone真实git pull --rebase至3cc47e0f2837867dd434ff43472525b5032f7e2a；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T16:29:46.778819+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1b10b497a43c044740c77fbe26f0404d4f81a732；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
 ## 当前研究与未付条件
 
-完整既有结论、源参/预算、每次真pull、已知与未知退出/未返及恢复责任，逐字保[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/5b850af6ef06b6a8314f103e0a652fe23897ee15/topics/visible-flex-larger-amplitude/HANDOFF.md)、[前完整open](https://github.com/Rogerhu12/math-research-public/blob/5b850af6ef06b6a8314f103e0a652fe23897ee15/topics/visible-flex-larger-amplitude/open.md)及其所有原历史链；原results/notes不删、不重做。36拒删且37实用，46/48/49/旧R48和一切真输入/父/唯一状态继续保护。
+完整旧结论、源参/预算、真pull、失败/未返/恢复责任及所有前链逐字保[本次前完整H](https://github.com/Rogerhu12/math-research-public/blob/217de8d693821986be38f6e46f7016c4c1b693c1/topics/visible-flex-larger-amplitude/HANDOFF.md)、[前完整open](https://github.com/Rogerhu12/math-research-public/blob/217de8d693821986be38f6e46f7016c4c1b693c1/topics/visible-flex-larger-amplitude/open.md)；原results/notes/科学源、真父与prepared/唯一未知不动。36拒删且37实用、46/48/49/旧R48保护继续。
 
 
 
@@ -90,7 +90,7 @@ root于2026-11-30T15:32:08.244140+00:00在公共Actions临时partial sparse clon
 
 
 
-- **此前科学完整范围。** R1173–1188的所有原源、同g/各分量、全管、具体障碍和未付条件逐字保[本次前H](https://github.com/Rogerhu12/math-research-public/blob/7e97a9f568ff17004ca3b9e26e8b4e081df40206/topics/visible-flex-larger-amplitude/HANDOFF.md)、[前open](https://github.com/Rogerhu12/math-research-public/blob/7e97a9f568ff17004ca3b9e26e8b4e081df40206/topics/visible-flex-larger-amplitude/open.md)及全部原稿。R1179真实面积根与材料流付det=1且整.9938管；尚欠剪切，原未配准.043不能当最终g。R1181真空间ellipse虽角行exact但mixed>.31、κ>1.045排其.1D管；R1183完整抛物period/真双帽/单turn付G/M与六jet，指定高度径差>8%、.1D管未付。R1189真正换空间角变高度。
+- **此前科学完整范围。** R1173–1188每个原结论及所有未付项保上列完整H/open与原稿。R1179真det/整.9938管不代剪切；R1181真mixed/焦点已败；R1183周期G/M/两jet仍欠>8%径行和全管；R1189转真实空间全环。
 
 - **R1176有限g主线。** 固定.12015凹腰、全角±Gauss各>1.83；R1178两帽/负侧exact、整.935管而正侧>.60。R1180两帽/全径/两整侧exact，mixed>.18；R1182+原149/R1185现付η0全.917管>.1D0。小正η仅存在邻域；.930有真负焦点盒。R1184刚帽极限原路<5.807对端弦>5.85，无ppm定量下界；真实有限λ=1+.01t²帽和轴移1.92改掉该姿限制。
 
