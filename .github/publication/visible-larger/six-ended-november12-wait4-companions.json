@@ -1,0 +1,207 @@
+{
+  "schema": "completed-november12-spawn-side-record-source-sharing-v1",
+  "basis": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+  "existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_wait4_ownership.mjs",
+    "name": "restore_ended_wait4_ownership.mjs",
+    "bytes": 2037,
+    "sha256": "8f87067fada11c102ac4ec9d42d763e94ee72ef0eaef41ddfd12e56e4808d167",
+    "git_blob_sha": "45eea87148f90e02285e8abefe0b30f5b7bbc145"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-ci-actions-43302113873-1-strong-ownership.json",
+        "name": "2026-11-12-strong-actual-q096-ci-actions-43302113873-1-strong-ownership.json",
+        "bytes": 3341,
+        "git_blob_sha": "1e686b636b5e7ea78c276e639a8a9bb393e28e4d",
+        "sha256": "0042594dc491043b418d160b6ec7d249786c48bae4d071be2a2f895a69300548"
+      },
+      "new_note": {
+        "role": "ended Nov12 spawn-time administrative duplicate of own actual wait4 record",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-ci-actions-43302113873-1-strong-ownership.json",
+        "name": "2026-11-12-strong-actual-q096-ci-actions-43302113873-1-strong-ownership.json",
+        "bytes": 489,
+        "sha256": "d948707c44800c95198a182adaed734b2ae9360f0fc9aa2d7cf7cd44754686ae",
+        "git_blob_sha": "fa22535acf7bd50d1888fcfbf0c7794ddd877533"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-ci-actions-43302113873-1-strong-resource.json",
+        "name": "2026-11-12-strong-actual-q096-ci-actions-43302113873-1-strong-resource.json",
+        "bytes": 3125,
+        "git_blob_sha": "6cf4c215d4fadca6c01d90e9d245f4623b90fafb",
+        "sha256": "fbf8fe2f516334c89d1243bc2971f5488396a54b2e2e79b51473e927a4a54eff"
+      },
+      "actual_wait4": {
+        "child_pid": 3052,
+        "supervisor_pid": 3051,
+        "exitcode": 0,
+        "signal": null,
+        "finished_utc": "2026-11-12T20:47:53.709370+00:00"
+      },
+      "bytes_saved": 2852
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r4-ownership.json",
+        "name": "2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r4-ownership.json",
+        "bytes": 3306,
+        "git_blob_sha": "d2b1a8ab92beeedd6e2d72e552c8b21398219f90",
+        "sha256": "408b7ee9ca7f6969e97004b89e6fa997d1819ef06b92a253554e4d6cc4e3ef9e"
+      },
+      "new_note": {
+        "role": "ended Nov12 spawn-time administrative duplicate of own actual wait4 record",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r4-ownership.json",
+        "name": "2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r4-ownership.json",
+        "bytes": 496,
+        "sha256": "c31aadcbb317eb362fe63b6725885deaf5d9d250213d37f70f04f8a2da55d9d7",
+        "git_blob_sha": "18e3fd4691ee87cf0fd354b52b358aa35d738d3e"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r4-resource.json",
+        "name": "2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r4-resource.json",
+        "bytes": 3063,
+        "git_blob_sha": "8a2e828e9b4f36dfb8adfbd8d5b733014e719d65",
+        "sha256": "6592d34ed641c73d8fbc7c4ef84847f8bee7c33712909f9c79537d52fa8c78c1"
+      },
+      "actual_wait4": {
+        "child_pid": 5,
+        "supervisor_pid": 4,
+        "exitcode": -9,
+        "signal": 9,
+        "finished_utc": "2026-11-12T19:34:41.849343+00:00"
+      },
+      "bytes_saved": 2810
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r5-ownership.json",
+        "name": "2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r5-ownership.json",
+        "bytes": 3306,
+        "git_blob_sha": "d506160a048dd11a0a1340282f90a66271fcad67",
+        "sha256": "2b3e103d9625c0091c1cda8a72fe3bc9a1d97bdcb25ddfc9f1e0a20638ed55bc"
+      },
+      "new_note": {
+        "role": "ended Nov12 spawn-time administrative duplicate of own actual wait4 record",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r5-ownership.json",
+        "name": "2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r5-ownership.json",
+        "bytes": 496,
+        "sha256": "a9d698071d25525822d258216ad510a0a918ef1dd5ea7d4b25fdd45cd325c1ff",
+        "git_blob_sha": "3236c5f1403d04be6ce8fa95631a96e4bf353a64"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r5-resource.json",
+        "name": "2026-11-12-strong-actual-q096-combined-m24-tol7-prefixcache-heap96-r5-resource.json",
+        "bytes": 3073,
+        "git_blob_sha": "9ea437a6edb1685f189d455f0db1f4db1c939849",
+        "sha256": "bd9b44101aa819101206d4ed03585fcbf297e09f2b348dbbe1155d5f9cbc97fa"
+      },
+      "actual_wait4": {
+        "child_pid": 5,
+        "supervisor_pid": 4,
+        "exitcode": -9,
+        "signal": 9,
+        "finished_utc": "2026-11-12T19:38:19.628125+00:00"
+      },
+      "bytes_saved": 2810
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-actual28-ownership.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-actual28-ownership.json",
+        "bytes": 2806,
+        "git_blob_sha": "4e09a3b6c92406ef89cdd07e60b9112ee612747b",
+        "sha256": "599018c75263da4a34036c2843a43b29bd58c34c75a13c1e5099c08518e57a7f"
+      },
+      "new_note": {
+        "role": "ended Nov12 spawn-time administrative duplicate of own actual wait4 record",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-actual28-ownership.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-actual28-ownership.json",
+        "bytes": 602,
+        "sha256": "344b9d6c3a91713988bcb7d94b03c64fe1a8b930185206ae1ac8fa1dc838aab2",
+        "git_blob_sha": "a1b94e38ede18639369cd3a721a72814d22e0d06"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-actual28-resource.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-actual28-resource.json",
+        "bytes": 2577,
+        "git_blob_sha": "592fb607a41c703f6653e94375df14faf9caf384",
+        "sha256": "b1e8b82ef5a00ab9fea25d2f08ef5b04a122c3cc989c2fbcf4efd2644dc91e3a"
+      },
+      "actual_wait4": {
+        "child_pid": 10,
+        "supervisor_pid": 9,
+        "exitcode": -9,
+        "signal": 9,
+        "finished_utc": "2026-11-13T00:46:27.464201+00:00"
+      },
+      "bytes_saved": 2204
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-fixed-view-ownership.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-fixed-view-ownership.json",
+        "bytes": 2075,
+        "git_blob_sha": "1bab425d286ae92c0c512ee8d7d8607796688843",
+        "sha256": "6ba908ce08ccd5365e5c714469b36532f4d02b7f2518dea3a4139b52e3b0f8a3"
+      },
+      "new_note": {
+        "role": "ended Nov12 spawn-time administrative duplicate of own actual wait4 record",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-fixed-view-ownership.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-fixed-view-ownership.json",
+        "bytes": 604,
+        "sha256": "462b3fbb945d6b61838e335bd7a8456ec614af2646c099cb7b94203e8f7ab6a8",
+        "git_blob_sha": "77ad6ecd9002b40b7e3746b32b532d884c8ebc8d"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-fixed-view-resource.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-fixed-view-resource.json",
+        "bytes": 1844,
+        "git_blob_sha": "1eed69be8ba8ae587bc40841df0870e5931bf0a7",
+        "sha256": "fc450840192821ebf5a5db5fe093a8fee44945eb7a93b085679263b9dd260854"
+      },
+      "actual_wait4": {
+        "child_pid": 5,
+        "supervisor_pid": 4,
+        "exitcode": 0,
+        "signal": null,
+        "finished_utc": "2026-11-13T00:31:12.196217+00:00"
+      },
+      "bytes_saved": 1471
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-spectral-prepare-ownership.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-spectral-prepare-ownership.json",
+        "bytes": 2855,
+        "git_blob_sha": "408f215fafba80deb6f410a9a2631d1e9a80b72b",
+        "sha256": "dd046e58479d42dc577500de6383476d6701d4c82594ca4f2b4fdb843e004f0e"
+      },
+      "new_note": {
+        "role": "ended Nov12 spawn-time administrative duplicate of own actual wait4 record",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-spectral-prepare-ownership.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-spectral-prepare-ownership.json",
+        "bytes": 610,
+        "sha256": "0c5e128bdefc122b65d8a85d22a3827a0008818496468e96d82ed67abbec70a6",
+        "git_blob_sha": "a4dec5c013b8acc89310495473c1d62d3563e275"
+      },
+      "source_input_for_inverse": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-spectral-prepare-resource.json",
+        "name": "2026-11-12-strong-q096-sameg-m28-local-recovery6-r1-spectral-prepare-resource.json",
+        "bytes": 2621,
+        "git_blob_sha": "ccfae4f253809af6cb7298c64ea0f0c3d1a69ee0",
+        "sha256": "699c7cd595da63e24836b9ceaeebf768f65a7e819adfe902172b9ebde1d38e99"
+      },
+      "actual_wait4": {
+        "child_pid": 8,
+        "supervisor_pid": 7,
+        "exitcode": 0,
+        "signal": null,
+        "finished_utc": "2026-11-13T00:31:13.253302+00:00"
+      },
+      "bytes_saved": 2245
+    }
+  ],
+  "net_topic_if_all": 14392,
+  "scope": "Six spawn-time supervisory side records only. Each corresponding independent complete resource is intact, has an actual observed wait4 status, exact owning PID and end instant. Their identical full command and supervisor fields come from that same child; unique start-only fields remain explicit, including historical state spawned. The public current original solvers use their own scientific sources, parameters, requests and supervisors. No numerical observation/parent is touched. The different Nov12 supervisor schema is excluded."
+}

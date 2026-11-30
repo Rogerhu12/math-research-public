@@ -1,0 +1,45 @@
+{
+  "schema": "nov29-closed-44-delivery-index-file-tree-rows-v1",
+  "basis": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+  "reader": {
+    "role": "restore the 44 old concluded formatting index rows from two whole Git trees",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_format_index_trees.mjs",
+    "name": "restore_completed_format_index_trees.mjs",
+    "bytes": 1335,
+    "sha256": "8f3e99f8f7508ad88edb54c5cb82420961df661d13ecc7c440e94314719942f8",
+    "git_blob_sha": "1b8c444280ce8f971dcf9e61b4b0024b0eb1d90c"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-lossless-delivery-index-format.json",
+        "name": "2026-11-29-lossless-delivery-index-format.json",
+        "bytes": 13702,
+        "git_blob_sha": "f0cfbeac492ef80b4b0036c36312f900b9febd73",
+        "sha256": "124b5fa1216ec9fc58da509f5ad7412098887b4de6f5cda271632792592d6a60"
+      },
+      "new_note": {
+        "role": "closed historical 44-row metadata-only formatting receipt",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-lossless-delivery-index-format.json",
+        "name": "2026-11-29-lossless-delivery-index-format.json",
+        "bytes": 2722,
+        "sha256": "74490c9b309d9664234642557e70119f27760356582107e5a0f77f351f649ad7",
+        "git_blob_sha": "8d757deed1d832caa3ac35798926b24bcb24e97e"
+      },
+      "retained_independent_sources": [
+        [
+          "9e646655cc3f65670677f2abf8da57930551219b",
+          "80921d7f1e847100aa9e4241e83548521d54f1ad"
+        ],
+        [
+          "ceaa071feb3b8df668f967b6a13bd688a5a0b9ad",
+          "d9ca7b9575d3ec66920c0557700b63dcecec82c8"
+        ]
+      ],
+      "verified_row_count": 44,
+      "bytes_saved": 10980,
+      "role_boundary": "The receipt was produced at the completed contemporaneous 44-file lexical-format publication. The real 44 old and 44 formatted file blobs are separately identified in their two unchanged historical trees. Only the file-row listing of this publication receipt is shared, with both original sizes explicit. It is outside every scientific workflow and historical input; the Git code index had no dependent path. No one re-formats or changes the 44 listed files."
+    }
+  ],
+  "net_topic_if_all": 9645
+}

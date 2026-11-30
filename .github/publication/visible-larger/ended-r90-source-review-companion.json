@@ -1,0 +1,78 @@
+{
+  "schema": "ended-R90-round33-source-ledger-v1",
+  "basis": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+  "existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_audit_source_fields.mjs",
+    "name": "restore_completed_audit_source_fields.mjs",
+    "bytes": 2005,
+    "git_blob_sha": "0c15d36a8c63052022732c66ff59e188c04229b2",
+    "sha256": "f62b15fbd24c70a416a538e7c72ad45960326e6ccf0ff464ed9f107ddca09fbb"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-R90-final-outputs-retention-33-provenance.json",
+        "name": "legacy-R90-final-outputs-retention-33-provenance.json",
+        "bytes": 45264,
+        "git_blob_sha": "7a1ab0e61790a15c6b03ef0cef7e9f77ef7766fa",
+        "sha256": "e108911b9e06157d18f345888d9fe87c8c19b7cd7361b0344545b10dd54619b7"
+      },
+      "new_note": {
+        "role": "closed administrative duplicate fields with exact original reconstruction",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-R90-final-outputs-retention-33-provenance.json",
+        "name": "legacy-R90-final-outputs-retention-33-provenance.json",
+        "bytes": 19940,
+        "sha256": "c4a66157c9153e55583def1524e1af7d4129a08b7ecc259d10e58a6f387e7208",
+        "git_blob_sha": "5d8bd0cb6afd6ef93672105881ccfab3c693ec58"
+      },
+      "canonical_sources": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/legacy-R90-green-retention-31-provenance.json",
+          "name": "legacy-R90-green-retention-31-provenance.json",
+          "bytes": 58708,
+          "git_blob_sha": "d7bb5f7e9143cd6653c14be4e38f7c619b841097",
+          "sha256": "65612d3f9f25a86aa24b93a24e4c8dea8aabb7290a2b45ebaa1d2abbff46a807"
+        }
+      ],
+      "independent_source_commit": "04b851fd15cd3e5cc57a36d2c921941cb33cb9b7",
+      "verified_fields": [
+        [
+          "complete_original_43_geometry_input_recovery",
+          "original_frozen_input_recovery",
+          "whole original field"
+        ],
+        [
+          "complete_genuine_parameters",
+          "complete_genuine_parameters",
+          "whole original field"
+        ],
+        [
+          "actual_parameters_not_in_config",
+          "actual_parameters_not_in_config",
+          "whole original field"
+        ],
+        [
+          "retained_complete_metadata",
+          "retained_complete_original_metadata",
+          6,
+          6
+        ],
+        [
+          "complete_generator_consumer_and_audit_sources",
+          "complete_generator_and_transitive_import_sources",
+          14,
+          0
+        ]
+      ],
+      "full_lexical_inverse_report_bytes": 45264,
+      "original_note_inverse_sha256": "e108911b9e06157d18f345888d9fe87c8c19b7cd7361b0344545b10dd54619b7",
+      "bytes_saved": 25324,
+      "current_documented_mentions": [
+        "topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-R90-final-outputs-retention-33.md"
+      ],
+      "role_boundary": "Completed retrospective capacity ledger. The independent earlier administrative primary already contains the same identity table or original record. The old mathematical jobs used their named numerical files, not these Nov26/27 archival books. The listed present references are historical explanations, and no active earlier retentive companion-reader binds this target as its raw dependency. Each original file identity and every per-row verification statement or difference returns at its original lexical position."
+    }
+  ],
+  "net_topic_if_all": 25324,
+  "scope": "Only the later R90 round33 administrative ledger references the complete independently retained R90 round31. The full 43-item identity array, 6 repeated reviewed metadata rows, and the shared parts of 14 producer rows were directly compared with the real earlier ledger. All nonidentical row fields and every whole scientific input remain intact. The original small source can be checked from immutable public commit and both previous whole IDs. The own R90 round33 explanatory note is the documented current reference. RET25, RET43 and every referenced later actual recovery parent are excluded."
+}
