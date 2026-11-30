@@ -1,0 +1,9 @@
+# R940C tilted-circle initializer and one noncircular spatial step
+
+[Run 46441058353](https://github.com/Rogerhu12/math-research-public/actions/runs/46441058353), job 141925871051, finished with the fixed C metric. This branch started independently of the eight spatial updates on the transferred-shape branch. The preceding endpoint-read failure, run 46437880379, had produced no complete initializer and no accepted update. It had used 419,527,652 exclusive scientific nanoseconds.
+
+The selected circular initializer had squared relative metric budget 0.09 and stopped tilting at tube coordinate 5.6. The final tilt was 0.29943839525698335 radians. The distal meridian center had horizontal and vertical coordinates 1.8017464971610584 and $-6.4023891326799$. The sampled support displacement divided by the initial diameter was 0.32309342701645694. Its sampled curvature times the required radius was 3.6471747186850862.
+
+The whole-domain solve accepted one noncircular Cartesian spatial change, field 1 at gain 0.21. There were zero material-map updates. The final independent 71 by 179 rule measured relative metric error 0.0867905454636062. The initial whole sampled diameter of this resulting shape was 9.740181766830867, and the opposite-phase support displacement was 3.1467844031860115, giving ratio 0.32307245167662524. The sampled curvature times the required radius was 3.645958527222459 and the worst signed squared ball defect was positive, 0.06126554727052402. The sampled opposite-phase inner-center margin was 0.45318457971483594. Both curvature and the ordered ball tests therefore failed. The macro measurement and metric error describe a different shape from the C shoulder-repair lineage.
+
+New scientific calls took 65,809,885,870 exclusive nanoseconds. Official artifact 15389496619 is 27,453 bytes, SHA-256 b7c0f4792d12168b17f016549e2d0730df243f4adde3267d6bae3903676fd229.
