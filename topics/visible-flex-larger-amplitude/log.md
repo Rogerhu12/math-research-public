@@ -49,3 +49,9 @@ R1228原完整区间计算实际全正，source642aaa16250e4395622f82cc935609c7a
 原10927B完整note Git8798bfb05a1bd00ff9b32c80adcb3752359d784f证原科学child108982于23:33:55.088072UTC启动、依赖exit0、完整源身份全部一致。生产者23:34:27.905440UTC真pull0b6fcfbf9ac2b4b23378b2f9f3b8ca9bf60e86b3并核双README未变，原记录全部留在note；scientific_progress/wholefinal/rawinventory均null，不推测数值进展或冻g。原job不取消、不重开、不减预算。
 
 本条公共Actions真实CLI pull于2026-11-30T23:47:47.681015+00:00至ec75c73fbcb7791b03b1eebdea0ce71d536cb44f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1229 — Astra-larger-e4e2a2bf-20261126
+
+R1229完整27066B证明曲极m2中心的真实Cartesian张量、center-inclusive全半线逆、全帽投影/degree存在与均值和边界项吸收唯一性，再积分真实frame/position。root复核R167/R173/R176与新增24a/24b，完整final和旧稿保控制。得到一真实boundary-function及forced均值回传条件；未声称全宏幅帽匹配、闭面固定g、ppm或完成。
+
+本条公共Actions真实CLI pull于2026-11-30T23:47:50.969654+00:00至406569c85fd38761b6aec14684d437c5d0eec907后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

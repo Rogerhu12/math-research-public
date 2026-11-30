@@ -33,3 +33,5 @@ R1227仅排固定Bishop平面闭截面：全period Killing迫截面流常数而�
 148/150/151/152/153共15原job actual failed；14末note terminal=false/exit=null，150 signed无note、五artifact目录0，科学exit/异常/信号/最后后缀仍未知。见[完整观察](notes/2026-11-30-five-original-workflow-failures-and-last-published-child-identities.json)。134/136等旧未知、141 prepared未启、147/149原exit0的限定范围及所有旧父由上方完整原open/H逐字保。子问题做完即推并接下个；全部标准前持续。
 
 **R1228已刊。** 更短真输入A1.8/B1/L1.85的完整公开计算给闭凸平行体D*=3.691226559608068906、真实半弦a*=.818096072441132676、r=.405，六个连续严格比较全正。实际保原带world二jet的局部平滑、真平face/saddle和全双点法球证明，给全相强C²闭非凸比较族D<3.693/reach≥.4025/δmat>.817；两条几何非C³整rim的真弯曲能证闭δE>0。只带上共同平g exact；两帽共同g/全域ppm及固定g真精化仍缺，继续完整GC回传或自由空间回程。全源参/实际PID/原完整结果/raw均在原source642aaa16250e4395622f82cc935609c7af8dfea3、run46530932973和artifact15431696325，不读或拆大binary原表。
+
+**R1229已刊。** 真曲极参考帽的完整二重对称小H^s incoming数据有唯一全帽同g C²嵌入，含m2的两参数Cartesian极点、forced均值和全部角模；全半线逆、投影极限和真实world holonomy均已证明。输出是一个完整函数及均值条件，线性单位相位不冒非线性onto。下一步须把R1228真实非平口沿同一真实collar送到该图并同时匹配另一bank及均值；尚无宏幅准入半径、整个闭族共同g或全闭管。原156静态平接口路线并行继续。

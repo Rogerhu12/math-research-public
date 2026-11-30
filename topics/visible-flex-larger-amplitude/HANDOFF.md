@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T23:47:47.681015+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ec75c73fbcb7791b03b1eebdea0ce71d536cb44f；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T23:47:50.969654+00:00在公共Actions临时partial sparse clone真实git pull --rebase至406569c85fd38761b6aec14684d437c5d0eec907；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；逐结论普通CLI推，NFF即时rebase重推；至少每小时真pull、核双README，只读新diff。科学仅公开Actions；不增fixture/AST/准入，不减预算。先metadata后单件整读<100KB且非binary；题≤200MB、文件<5MB、MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份必保；活输入、prepared、真父和唯一未知原件不退。
 
 完成须同一个连通闭C²嵌入场、全t强C²、一个固定SPD g；D=diam整F0，含反射E(3)商后的δmat≥.2D且δE>0，材料滑移计入；全t reach≥.1D及全域relative Gram≤1e−6；同g/参数/全t真实精化到原solver或机器容差，多个真实整mesh。作者a6af41f5已删H/δhold；有限点、局部曲率或旧held不代全条件。
@@ -50,3 +50,5 @@ root于2026-11-30T23:47:47.681015+00:00在公共Actions临时partial sparse clon
 - **R1228。** 新A1.8/B1/L1.85原完整run46530932973（source642aaa16250e4395622f82cc935609c7af8dfea3）全512cells/24轮/524288两类点对6项全正。保持带二jet的真平滑闭非凸比较族全D<3.693/reach≥.4025/δmat>.817/闭δE>0；原12116B完整result在控制157d7852a3cfc6d578ac2c2122570eaf2dbededf，raw保artifact15431696325。生产者22:50:18.035536UTC真pull9966d5ce3add39a6c86a1de6741a81231f0c2a48核双README未变。带同g exact，两帽共同g/全域精化和最终mesh仍未付，继续。
 
 <!--run156-static-ellipse-->156 [原完整实测](notes/run156-static-ellipse-46519269848.json) 双README真pull 0b6fcfbf9ac2b4b23378b2f9f3b8ca9bf60e86b3
+
+- **R1229。** 完整二重对称曲极帽小数据图含m2真Cartesian中心、forced均值、全半线/全角存在唯一及world闭合；给真实incoming→outgoing函数。尚须全非平口collar匹配、宏幅准入与闭管；不把首阶或小帽冒完成。

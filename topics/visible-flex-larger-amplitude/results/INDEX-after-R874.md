@@ -27,3 +27,5 @@
 - [R1227：固定Bishop全闭截面的材料流障碍](R1227-a-closed-fixed-bishop-plane-profile-cannot-carry-the-R1226-material-slide.md) — 真周期Killing积分；动态空间闭连接仍开放。
 
 - [R1228](R1228-a-shorter-ellipse-band-admits-closed-nonconvex-comparison-spheres-with-the-material-and-thickness-margins.md)：真正闭非凸比较族的全材料/厚度/闭δE余量；带同g exact，两帽共同g仍缺。
+
+- [R1229](R1229-full-twofold-curved-pole-cap-chart-and-actual-seam-return.md) — 完整曲极帽m2/全角小数据响应与真实world闭合；宏幅口匹配未付。
