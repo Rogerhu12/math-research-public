@@ -1,0 +1,136 @@
+{
+  "identity": "R938-earlier-lower-hinge-and-two-registered-shoulder-clocks-on-the-scale-four-reference-v1",
+  "parent": {
+    "run": 46476801052,
+    "job": 142053034591,
+    "head": "49cf5aa4530e621aaa6e209948876fc4d6cc7923",
+    "artifact": 15406681980,
+    "bytes": 207267,
+    "sha256": "02788bbbd870d40b32f68782408a30e8dd91de2ba512406db53f609c65d24381",
+    "identity": "R938-two-registered-meridians-large-rigid-search-and-coupled-complete-shoulder-v1",
+    "base_sha256": "23335548534cd28cabf8fe2a57374e56352c4db7cbb3e41eef7c7ba4c3bffacd",
+    "q_sha256": "a2c9b69de82b6a955ea909b82ab42e0a55e051d2b83d580843ec3ca75be2d570"
+  },
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_continue_the_frozen_scale_four_metric_with_the_earlier_hinge_and_new_upper_pose.py",
+  "workflow": ".github/workflows/visible-r938-earlier-hinge-and-whole-registered-shoulder.yml",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py": "6f2f12392c3dcacd5b9657958c6b308aa574541ac417f9ad7d519558ac97edb3",
+    "topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py": "2460ce18860349397cc9fceca068132830393f962e8680dc40f91042e4524ec8",
+    "topics/visible-flex-new-mechanism/scripts/r938_an_independent_upper_rigid_motion_inside_the_full_shoulder.py": "c935c12836976f741cf17a3b2d868cda6052c9fe256e79df5ab455cfeca0b587",
+    "topics/visible-flex-new-mechanism/scripts/r938_registered_short_paths_between_both_physical_hard_caps.py": "ac12a821536228e34561ed30166dab59f5e54e8fb800e55ea6e5d4d7a7b6f95d",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_time_pose_and_space_rows_on_the_same_initial_metric.py": "ca96c99d6686a04aaac90e8e918e7f4eb6899b2de5bb16195ef1b1cd677577d8",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_shell_with_an_independent_upper_pose.py": "6ed5b8875801e9ddbaab5e44b91485d289345b6f32ffadbc0b43631582fc7bb6",
+    "topics/visible-flex-new-mechanism/scripts/r938_material_connection_and_compact_spatial_patches_for_the_scale_four_return.py": "ba29802f7ebc3f5efcd2022da2581aa2983ce178901e90a2cfdeb4b63a9e74ee",
+    "topics/visible-flex-new-mechanism/scripts/r938_frozen_nondiagonal_metric_frames_and_global_curved_time_fit.py": "2b8d210c2aed29dad8986f2fb394c9dfc77d30d95a15aa19b7547e0ec6d40097",
+    "topics/visible-flex-new-mechanism/scripts/r938_select_an_upper_pose_by_full_physical_port_observations.py": "f45cdc48e48379c5f98dd57107230a77286d72dd3580430b1a8b4ed5cbd3b008",
+    "topics/visible-flex-new-mechanism/scripts/r938_fit_the_whole_bending_sphere_after_a_measured_upper_pose_change.py": "c6e09b1aff65a3959af108c5657ae06ddfe8d4a0912f13b8b1ba5678454b6cec",
+    "topics/visible-flex-new-mechanism/scripts/r935_gauss_principal_pairs_and_joint_cartesian_jet_recovery.py": "e185cb56ec7a1e94a205b76aa4829c464ce13d9c5b268588395afd602f8a2c73",
+    "topics/visible-flex-new-mechanism/scripts/r935_whole_core_sparse_cartesian_spline_differential.py": "3a5feedeec86dfb691800fe47f83104012f630e4d8fa5b601dd8da9157a396b5",
+    "topics/visible-flex-new-mechanism/scripts/r885_complete_named_scientific_operands.py": "f558bee0d1ee8f4b4a974a9b433554e1a7da80de30395c6b330a814b23dee8f6",
+    "topics/visible-flex-new-mechanism/scripts/r932_common_closed_phase_flow_and_visible_stationary_caps.py": "adaf7d8c6ddb61c0d003ea3cd32a9f2efe9b297367825a1b6f1562a086c2d0bb",
+    "topics/visible-flex-new-mechanism/scripts/r912_displaced_circular_meridian_and_folded_sheet.py": "5471487c5f8ac87be39976910e1e08dd9612101b09cd88c1dc4e03a5751144d2",
+    "topics/visible-flex-new-mechanism/scripts/r925_complete_time_flow_and_actual_metric_at_fixed_labels.py": "fb30952cdbceb4c17e5425253fd7bddddbc9e15b202b46605e6c03dffc90af62",
+    "topics/visible-flex-new-mechanism/scripts/r925_complete_marked_shell_and_both_ordered_phase_balls.py": "887dafccb2674429b06d6446c89c6e8d97060129cef33b54cdaf14e2a717d310",
+    "topics/visible-flex-new-mechanism/scripts/r926_stationary_nonaxisymmetric_cap_and_both_normal_partners.py": "26cc871cfbaeb66c101f5116572523f120782da98fe53dde4c30957dab087936",
+    "topics/visible-flex-new-mechanism/scripts/r932_released_two_hard_ports_and_whole_geometry.py": "abf120f85418800b76b3e1dda92c09e3cc3d2b56c96b3f5cf5b54147d29ecc20",
+    "topics/visible-flex-new-mechanism/scripts/r912_two_whole_caps_and_one_free_connector_at_fixed_material.py": "3fe7853d8ba968f18d0b655d32e84100ecec623e6689225b12e5c71873213997",
+    "topics/visible-flex-new-mechanism/scripts/r925_nonrigid_mixed_harmonic_waist_and_asymmetric_cap.py": "04202ef5b6980bf108be10b1e60ef4a4a5c3df61e585c1e401f7c6aa921001e0",
+    "topics/visible-flex-new-mechanism/scripts/r912_entire_displaced_and_folded_closed_shell_observations.py": "366ba857f25c55f0c4664a37c9784edce61b59432e702dea560667901e34fa14",
+    "topics/visible-flex-new-mechanism/scripts/r912_original_three_component_material_on_the_whole_connector.py": "abd9a8dd89586e7c3f7e31ca081a35a0d0117bf49a6302d9b242d8901f368a83",
+    "topics/visible-flex-new-mechanism/scripts/r885_whole_closed_shell_and_budget_rows.py": "b276847c704a6d3ef6eb94fb521db352b21e1b65d769124e292f4ad3c7c91cbc",
+    "topics/visible-flex-new-mechanism/scripts/r885_true_parallel_cap_world_and_polar_registration.py": "090f0d73b01e8db82c00c00b4ea07e423c272c3296b2f126ddccf07c95d30342",
+    "topics/visible-flex-new-mechanism/scripts/r938_intrinsic_upper_material_phase_and_time_interpolation.py": "181a61743204d31bad600f5ec7dd27efe2e0f6641d007e1a1520776455ae9c79",
+    "topics/visible-flex-new-mechanism/scripts/r938_both_hard_endpoint_frames_after_intrinsic_upper_rotation.py": "53d87324ee61f358dae1aaf257f5bef84bf348edda698ead3599433d73773f48",
+    "topics/visible-flex-new-mechanism/scripts/r938_complete_lower_return_transported_by_the_disk_normal.py": "19da37c9e2ec8747316e3760869741acd05431ad35fa5f28599fee656cc07459",
+    "topics/visible-flex-new-mechanism/scripts/r938_complete_planar_end_segment_and_both_orders_of_shoulder_contact.py": "f1958ed9dcfd1eb1b9f96963293eba99696a4de08738fa225b6ab039f3fcfd0e",
+    "topics/visible-flex-new-mechanism/scripts/r938_time_node_second_form_and_complete_planar_contact_directions.py": "35ce1d61c8fcaa3c7f25a4b8f257f44590619c146546bcdbb362c90872e10c18",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_measured_shoulder_with_the_complete_normal_return_and_loading_nodes.py": "881959aceccd0972ce5787dc6c01e99db1ec169cf5d1cea0b7c20a8955f8e056",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_generator_frames_and_two_short_rigid_sectors_at_the_lower_rim.py": "573c7d4531870e58d47d42bcfc47781f2052aad6ad03b71b6d981ce6b4a30d7d",
+    "topics/visible-flex-new-mechanism/scripts/r938_all_three_pieces_of_the_actual_bent_disk_against_each_return_label.py": "18b43a19e7af5fcc8bfc5e1ae4d3f72847bf89c884c733b28a2332ecdc9b2898",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_pose_and_space_fit_with_the_curved_disk_and_both_ball_orders.py": "d9c7eca741fbb5a3bacb1fb4ac30603bb0a2871f8d68f563c27bd57a712d8a78",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_time_nodes_with_a_free_outer_lower_rim.py": "fe61a9b6d8063734df5c78f7b61c0f85904702881d087fa70c2f6bacf3c6a3a8",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_large_inclined_upper_pose_and_a_broad_return_with_a_compressed_angular_layer.py": "6be323f54c68ce352fed4d443c81fdb227f422ae0b026037e6651548093a4d0e",
+    "topics/visible-flex-new-mechanism/scripts/r938_real_sagittal_meridian_and_all_inclined_upper_disk_comparisons.py": "bca7184f10109812a485822446ea1b455b1c2e1d23d9e9ce6bf7e324a950526f",
+    "topics/visible-flex-new-mechanism/scripts/r938_coupled_time_directions_with_the_registered_meridian_and_both_hard_disks.py": "30f70c5476085eda12943e3b35acf09d4a4345745fdcce6bdc903fc52c127b8b",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_bent_sphere_with_a_large_inclination_and_coupled_midpoints.py": "189525e8c570ed57274e570040303b9862c347f1f0a2bd6672fa8476fad08377",
+    "topics/visible-flex-new-mechanism/scripts/r938_registered_meridian_projections_and_the_real_upper_pose_selection.py": "65c291a7cf10ef5165b4c0449084b6aa808a3bc127b066b1a07ea909f34373d8",
+    "topics/visible-flex-new-mechanism/scripts/r938_an_earlier_physical_hinge_on_the_actual_initial_marked_disk.py": "659b8fa473ae3dcdbf0a43995bc1ceebc7a2bc97f5a595cc4f6e2247214bb175",
+    "topics/visible-flex-new-mechanism/scripts/r938_all_material_disk_contacts_for_the_earlier_hinge_and_transferred_mild_fold.py": "7cda9a973f681057cd7c2dd3bcbaace00d0caf97aef39e77c11575007248434c",
+    "topics/visible-flex-new-mechanism/scripts/r938_two_fixed_collar_radial_clocks_on_the_actual_scale_four_bending_sphere.py": "cf209fdf13ccee807a71851c152f42aca63f03ac7f6448356b2e3fc4e4d3b667",
+    "topics/visible-flex-new-mechanism/scripts/r938_twelve_boundary_exits_with_the_two_actual_generating_speeds.py": "75f7d3422e2b8ff4d61f5115526c6f9f6e39282bf2f01f0011022bdccc34450a",
+    "topics/visible-flex-new-mechanism/scripts/r938_fixed_material_inverse_observations_on_the_new_two_bend_disk.py": "2d484b5154744b6e95a8009a69eb6fe1b54bfc738ef462e6307f032345ccfa8c",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_wide_shoulder_and_material_directions_between_the_two_new_hard_poses.py": "44cff216060a2506c96a0743fb3c0fd2eee628b03bf90dc1ffd10b21d2d43804",
+    "topics/visible-flex-new-mechanism/scripts/r938_continue_the_frozen_scale_four_metric_with_the_earlier_hinge_and_new_upper_pose.py": "b8630bba3cf62be46b72f91f5d057f72c87f359e4d62875223a244c50aa34396"
+  },
+  "working_meshes": [
+    {
+      "nr": 4,
+      "na": 20
+    },
+    {
+      "nr": 5,
+      "na": 24
+    }
+  ],
+  "independent_mesh": {
+    "nr": 7,
+    "na": 36
+  },
+  "untouched_mesh": {
+    "nr": 8,
+    "na": 39
+  },
+  "untouched_times": [
+    0.14,
+    0.275,
+    0.4325,
+    0.505,
+    0.51,
+    0.575,
+    0.69,
+    0.885,
+    0.9625,
+    0.98125,
+    1
+  ],
+  "line_search": [
+    1,
+    0.49,
+    0.21,
+    0.08
+  ],
+  "trust": 0.14,
+  "fitting_budget_seconds": 1450,
+  "scope": "Reuse both actual source arrays from 46476801052 as spatial seeds. Keep the actual complete initial scale-four sphere and the lower marked region u<-.40. On its earlier initial planar part introduce the new radius-.32, angle-.78 two-sided hinge; rotate the entire downstream old mild cylinder rigidly. Move the upper disk by Ry(.65t) and (.10t,0,-.36t). Both new hard motions remain fixed during the new step. Simultaneously fit the complete Cartesian shoulder and its positive original-material radial clock. The complete physical hard disk observer integrates both distinct generating intervals, includes both signs/orders, opposing centers, all prior bad times and independent inverse nodes. The relative sampled .1D0 and the absolute .2682 from the enclosing-ball comparison are recorded separately. Trials on finite grids do not constitute a continuous or all-time certificate.",
+  "sufficient_absolute_radius": 0.2682,
+  "added_times": [
+    0.4325,
+    0.505,
+    0.575,
+    0.51,
+    0.86125
+  ],
+  "priority_times": [
+    0.505,
+    0.575,
+    1,
+    0.51,
+    0.4325,
+    0.98125,
+    0.9625,
+    0.86125,
+    0.69
+  ],
+  "parent_shape_fractions": [
+    0,
+    0.4,
+    1
+  ],
+  "seed_times": [
+    0.505,
+    1
+  ]
+}
