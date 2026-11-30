@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 cb0b56995f91589a57c713a38d753943ba622cad；私库 7ce62525112cdc957d16eccbb406da1f81758aa0；2026-11-30 14:49:40 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 14:49:33 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 9fb0fc90f2c57f9e15da9b62aa80f459f92fd1e5；私库 1f98d55d5741caf425df1fdf6b3ee529f4476e6c；2026-11-30 14:50:28 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 14:50:25 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原中间完整周期
@@ -26,7 +26,7 @@ API读取（非pull）：公开 cb0b56995f91589a57c713a38d753943ba622cad；私�
 
 [Gaussian完整读数](results/R1082-complete-gaussian-cartan-differential-and-rational-digit.md)两固定Eisenstein框及八split张量用真实预选生成元实现，完整P后scalar Iwahori校正落双old消失；bad必要式为原全Σ[2h q_pTr(Yi)−n(TrYi)^{-2}(D_i²−1)H_J11r(a)]0。高角/transvectant、原i/倒trace/真实端点/137全保，不能据球形det Sym^{p−3}删角。[双Gaussian框](results/R1082-simultaneous-gaussian-frames-and-complete-eleven-fourier-reader.md)同Qζ₈下降给物理j+1、真12邻点T₁₁0杀k0，Fp归一Frob(k,j)→(7k,p−1−j)，双二次格是原χ−4种数×(x/p)(x/11)×基号，其余格不删。
 
-[627原h完整非零包](results/R1082-norm627-complete-original-genus-period-is-a-p-unit.md)新CRT p≡627 mod2^a7^c137^e、p≡1 mod3d，使627p在三地原ray平方，(p/137)=−，不能移旧11箭。L=Q√−627p、θ33=χ33∘N，原全h/Pic周期P33以完整2/137测试非零：两个三素Monsky满秩、BT真2-converse给E4521及E(2603p)中心L≠0；ram3/11/19/p的球矩阵非单位coset0，137真单位壳保全136。固定有理未除Gauss归一A P33是非零整数且O(√p logp)<p，故所有大p原位unit。双3/11稳定线乘积=C θ33(a)χ33(x)。额外χ33(x)未成为原bad读数；单neighbor Ind_B1无det-Legendre商。后续双全类相关/多genus矩阵仍须真实原算子，非主矛盾。
+[627原h完整非零包](results/R1082-norm627-complete-original-genus-period-is-a-p-unit.md)新CRT p≡627 mod2^a7^c137^e、p≡1 mod3d，使627p在三地原ray平方，(p/137)=−，不能移旧11箭。L=Q√−627p、θ33=χ33∘N，原全h/Pic周期P33以完整2/137测试非零：两个三素Monsky满秩、BT真2-converse给E4521及E(2603p)中心L≠0；ram3/11/19/p的球矩阵非单位coset0，137真单位壳保全136。固定有理未除Gauss归一A P33是非零整数且O(√p logp)<p，故所有大p原位unit。双3/11稳定线乘积=C θ33(a)χ33(x)。额外χ33(x)未成为原bad读数；单neighbor Ind_B1无det-Legendre商。[四完整genus包/真wild单位](results/R1082-four-complete-genus-packets-and-actual-wild-group-ring-units.md)同p再加p1mod11·19，θ33/θ57及各乘θ−4皆全Pic unit；在p、3两真ram边上符号遍历±²，完整4×4评估det=±16∏Pθ unit，old Gram4(p+1)‖h‖²。真conductor-p类核U=Fp，|Pic O_L|<p给Hall截面；全p个二端球迹=−h源，Mθ∈Zp[U]增广−Pθ unit，所有真wild特化unit。原Witt/无此genus的bad必要式未变。
 
 ## E137：固定负二的真实远端
 

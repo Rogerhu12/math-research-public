@@ -232,3 +232,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：全部深旧坐标及独立循环 MW 整包可同时匹配（2026-11-30）
 
 同一真实 P-core 取全单位且可逆的循环方向基，其复合域含全部深 p^D 旧坐标。各循环域的完整 regular MW 格使这些点格之和 A 在复合域中整饱和；任何本原 Tate-Sha 方向的非零有限倍都不能由 A 的点表示。因而冻结全旧坐标及 A 的任意深除点后，仍可改变该方向的全部自然 Galois 平移，原两个最后素的完整双读数行列式可为模 p 单位，去掉浅匹配的 rh 成本。R 需预先按所需深度选择；复合域额外 mixed MW 未被冻结，未获得主矛盾。 [完整证明](results/R1084-simultaneous-deep-matching-of-whole-cyclic-mordell-weil-packets.md)。
+
+### R1082：同一原 h 的四个完整种数包与真实 wild 群环单位（2026-11-30）
+
+同一 627 进程上，θ33、θ57 及各乘 θ−4 的四个全 Picard 周期同时为原物理 p 单位。真实 p、3 分歧理想给完整四端点 Hadamard 评估，行列式 ±16∏Pθ 为单位，未选择单个类或删除有限标记。实际 conductor-p order 的类群核是 F_p，全部 p 个二端孩子的球迹精确为 −h 原顶点；因此完整群环元素的增广为 −Pθ，是 Z_p[F_p] 的单位，所有真实 wild 角色特化都为单位。原加权 middle 的额外比较仍待证明。 [完整证明](results/R1082-four-complete-genus-packets-and-actual-wild-group-ring-units.md)。
