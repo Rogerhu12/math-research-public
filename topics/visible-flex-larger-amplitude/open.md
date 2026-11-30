@@ -18,7 +18,7 @@
 
 - 151 run46468074047/source2daf5e9683da298ee0b1f499b6f2e0bd8f9187bf，PID2751/2767/2772。R1195的完整Rayleigh谱、双signed当前最近点局部凸minimax保所有原GN候选和实际fresh几何接收。cap原17:24:51记录显示stage03六步全接受，首三bundle；stage04八步全接受其中五bundle，doubled g=.011389341895280361/II1.0426688347344204仍失败。全部18训练/9冻结/9refit及207相21整网不减；不能将一次训练改善冒全g或全管。
 
-- 152 run46475288499/source0485ee0a95a0535ea769ea09f1db8a30a7a82fb9，完整11源参/control已实际main刊入；signed真PID2983于17:37:25Z，另两PID尚待原记录。R1197冻结独立R1193 g=(1,0,(1+a²r/2)²)，放开所有非握位置和F0，含时间常数项、ambient词、嵌套C²样条。目标g非当前I0；所有原18/9/9、207相21网、128–384 Krylov、refit和真全测保全。节点.002位置约束、原解析.141管都不证明新场连续管。先核实际各家初图/Gram/几何及完整物理拒步，再依真实瓶颈修，不添准备自检冒数值。
+- 152 run46475288499/source0485ee0a95a0535ea769ea09f1db8a30a7a82fb9，完整11源参/control已实际刊入。cap真PID3050@17:37:28Z、signed2983@17:37:25Z，joint未返。cap原17:49:09记录前三种子均因distinct training vertices collided在Rows初构造失败，0迭代/0接受，原完整后缀继续。后测side(u=.5125)两个π/2角仅差约4e−15；这是网格问题线索，不冒实际训练碰撞对。153拟仅修采样合并，保所有碰撞/全点对/拓扑检查、同R1193固定g和原18/9/9、207相21网、128–384 Krylov/refit。全非握/F0含时间常数项、ambient词和嵌套C²样条仍放开；节点.002及解析.141都不冒新场连续管。
 
 各当前原note及其完整source/params/request/delivery是状态依据。原科学raw的大JSON/npz/mesh只按whole身份登记、不整读或拆读；小原记录的已返回、未返回和不同source不能互补。
 
