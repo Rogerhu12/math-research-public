@@ -1,0 +1,43 @@
+name: R940B actual new hard data and free blind-cap pose
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_tilted_blind_cap_and_curved_tube_physical_two_jets.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_free_both_rims_blind_cap_pose_and_registered_spatial_steps.py'
+      - '.github/workflows/visible-r940b-actual-free-blind-cap-and-deformable-rims.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Fit the complete new marked material with free rim geometry
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_free_both_rims_blind_cap_pose_and_registered_spatial_steps.py "$RUNNER_TEMP/r940b-actual"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-actual-free-blind-cap-and-changing-both-rims
+          path: ${{ runner.temp }}/r940b-actual
+          if-no-files-found: warn
+          retention-days: 7
