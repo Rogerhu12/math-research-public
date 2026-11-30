@@ -149,7 +149,6 @@ root于2026-11-30T17:25:59.381223+00:00在公共Actions临时partial sparse clon
 - **R1200。** R1200用真空间geodesic曲率弦不等式排R1198原指定quarter端姿的R=.92厚填充，非仅平面障碍。另同g新闭short场有真实非刚全腰圈和两弯曲完整帽、全混合收缩与小固定δ整1.09管/held>2.32/握>2.8/E3；帽间真实路线少>2.2使当前像任保marks重标eps>.36，整g未付。
 
 - **R1197/152。** 独立R1193 g=(1,0,(1+a²r/2)²)，全t含0原g不变；全非握Cartesian修正含常数Chebyshev/完整ambient词及嵌套C²张量样条。真闭握plateau保持，全部sixjet同一位置；实际全曲率谱/双法球及真nodal位移norm的minimax有可行dual。完整源码预算已备，未运行；.002节点envelope不冒全C0、更不冒tube，原解析.141不移给修正场。
-<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull a08409563d1162d0172dd2fff4371cbe8e185f64
 
 - **R1199。** R1199给同一闭场的两整准确moulding盘、单位横向速度闭返回及全.265管，D0<2.63/held≥.58/闭握>.616/E3；上帽R1193 g准确、下帽另一固定g准确，整壁角向仍>1.64且mixed未付。原转向符号和真返回主曲率分清，几何齐不冒全g。
 
@@ -162,3 +161,4 @@ root于2026-11-30T17:25:59.381223+00:00在公共Actions临时partial sparse clon
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 5983e86b0330d5376e8525a7e54f77b1fb327339
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 382f6fd9cb44157b5d6bcc65fa6df0028a6a2063
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 1cda651663f4460115e9db341a220a205d532750
+<!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull c742e4d39079f5880a215c4c385773eb28078fb6
