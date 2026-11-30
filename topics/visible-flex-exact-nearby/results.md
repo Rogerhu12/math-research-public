@@ -213,3 +213,5 @@
 - [R171：真实selected正侧延拓切向与完整根位移](results/R171-actual-selected-positive-continuation-tangent-and-whole-root-displacement.md)：实际非线性支含全even、Robin、独立mean及真height，whole弱根<7.38e−8|t|；原强图紧差商唯一识别真正Newton切向，仍保三门和负侧匹配。
 
 - [R172：四次算术参考闭球的真实reach余量](results/R172-quantitative-reach-of-the-degree-four-arithmetic-sphere.md)：无外依赖BigInt Taylor9全512步与极端Riccati、全球两点normal chord证明D<4.24、reach≥.185；充分C²邻域保.03D，未付有限变形或held。
+
+- [R174：真实正侧分支双向charged通量实收](results/R174-actual-two-sided-charged-flux-on-the-positive-continuation.md)：46371354701/1全4664交段和五窗完整SHA核，实际端/切口raw及局部energy界已证；强A3/cutH1/body三门继续。
