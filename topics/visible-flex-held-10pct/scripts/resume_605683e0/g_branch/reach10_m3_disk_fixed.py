@@ -1,0 +1,171 @@
+"""Refine the actual M3 coupled design in its frozen physical metric and literal radial/angle charts."""
+import argparse
+import gzip
+import json
+from pathlib import Path
+import sys
+import threading
+import numpy as np
+from scipy.interpolate import PPoly
+
+import reach10_m3_native_dn as dn
+from reach10_m3_disk_provider import CONFIG,METRIC_SHA,physical_port,provider
+from reach10_m3_disk_joint import HERE,SCRIPTS,DESIGN,resource,adapter,accepted_steps,literal_column,watch
+from resume_f9f458c8_newton import make_model
+sys.path[:0]=[str(SCRIPTS/'resume_20261128/analytic'),str(SCRIPTS/'resume_m3')]
+from chord_fixed_support_actual_model import chart_record,restore_chart,embed,lift_weight
+import audit_full_relative_metric as metric
+
+
+def restored_portable(work,chart):
+    original=SCRIPTS/'resume_m3/portable_prefix_continue.py'
+    source=original.read_text()
+    source=dn.once(source,'o = BVP(cfg, port, a.amplitude, a.modes, a.angular, False, a.warp_reference)',
+        'o = BVP(cfg, port, a.amplitude, a.modes, a.angular, True, a.warp_reference)\n'
+        '    from chord_fixed_support_actual_model import restore_chart\n'
+        '    restore_chart(o,'+repr(chart)+')\n    assert o.fixed and o.cfg==cfg')
+    source=dn.once(source,'fixed_metric_refinement=False','fixed_metric_refinement=True')
+    source=dn.once(source,"frozen_profile={**cfg,'delta':cfg['delta']+float(sol.p[0])}","frozen_profile=dict(cfg)")
+    owner=work/'fixed-portable';owner.mkdir()
+    path=owner/original.name;path.write_text(source)
+    (owner/'round_raw_lib').symlink_to(original.parent/'round_raw_lib',target_is_directory=True)
+    compile(source,str(path),'exec')
+    return path
+
+
+def main(a):
+    work=a.work.resolve();work.mkdir();events=work/'events';events.mkdir()
+    joint=dn.unique(a.joint,'return.json').parent;disk=dn.unique(a.disk,'state.npz').parent
+    accepted=dn.read(joint/'return.json');prior=dn.read(joint/'run.json');receipt=dn.read(disk/'return.json')
+    if (accepted['finite_prefix_and_disk_BC_pass'] is not True or accepted['G']!=.0023908762500000004
+            or any(dn.hashfile(joint/k)!=v for k,v in accepted['sha256'].items())
+            or prior['raw_return']['sha256']!='f10812355f0a6a1c2d522c62545ceb53ce910e25cc6a3dc25e8885eb13ca9b93'
+            or receipt['metric_sha256']!=METRIC_SHA or receipt['height']!=accepted['height']
+            or dn.hashfile(disk/'state.npz')!=receipt['state_sha256']
+            or dn.hashfile(joint/prior['tail_seam']['tail_record'])!=receipt['packet_sha256']):
+        raise ValueError('Different true original joint design or final matched smooth disk')
+    cmd=prior['command']
+    def opt(name):return cmd[cmd.index('--'+name)+1]
+    frozen=prior['frozen_profile'];oldM=24;M=32
+    if frozen!=accepted['frozen_profile'] or frozen['delta']!=.06906940543198851 or prior['modes']!=oldM:
+        raise ValueError('Different frozen metric or complete Fourier input')
+    newcfg=work/'frozen-profile.json';dn.dump(newcfg,frozen)
+    target=physical_port(M);linear=work/'regular32-port.json';dn.dump(linear,target)
+    source=a.physics/'multistage-source'
+    short=a.physics/'runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py'
+    paths={'source-topic':source,'short-bridge':short,'profile':joint/'reach10-m3-profile.json',
+           'port':joint/'regular-port.json','chart':joint/'resonant-reference-chart.json',
+           'core-module':SCRIPTS/'resume_f9f458c8_gauge/material_support_factory.py','core-config':joint/'core.json'}
+    options=[item for k,v in paths.items() for item in ('--'+k,str(v))]
+    for k in ('amplitude','warp-reference','modes','angular','bc-tol','physical-bc-tol'):options+=['--'+k,opt(k)]
+    old=make_model(options);chart=chart_record(old)
+    with np.load(joint/prior['raw_return']['file'],allow_pickle=False) as z:
+        ox,oy,op,ps=[z[k].copy() for k in ('x','y','p','pscale')]
+    oldin=old.initial(op).copy();oldcoef=np.asarray(old._core.coefficients)
+    if not np.array_equal(old.pscale,ps) or not np.array_equal(oldcoef,prior['raw_return']['core_summary']['coefficients']):
+        raise ValueError('The genuine original 24 control values changed')
+    nt=max(32*M,2*prior['angular'])
+    wrapped=dict(target);wrapped['cut']=dict(target['cut'],_prefix_bridge=frozen['prefix_bridge']);wrapped['_sha256']=dn.hashfile(linear)
+    new=type(old)(frozen,wrapped,prior['gauge_q'],M,nt,True,prior['warp_reference'])
+    restore_chart(new,chart);new.bcweights=np.full(M,old.bcweights[0])
+    p=np.zeros(M);p[1:oldM]=op[1:];p[0]=np.log(old.support_amplitude/new.seed_support_amplitude)
+    center=new.initial(p).copy()
+    if not np.array_equal(new.pscale[:oldM-1],ps) or not np.array_equal(new._core.coefficients,np.r_[oldcoef,np.zeros(M-oldM)]):
+        raise ValueError('The fixed physical support coefficients or control scales differ')
+    if (old.flow(op[0]).end!=new.flow(p[0]).end or any(not np.array_equal(l,r) for l,r in
+            zip(old.chart(ox,op[0]),new.chart(ox,p[0])))):
+        raise ValueError('The actual domain or the literal radial chart changed')
+    x=np.unique(np.r_[ox,(ox[:-1]+ox[1:])/2,chart['chart_breaks']])
+    with np.load(joint/'physical.npz',allow_pickle=False) as z:
+        pp=PPoly.construct_fast(z['c'].copy(),z['x'].copy(),axis=1,extrapolate=False)
+    sx=new.chart(x,p[0])[0];value=pp(sx);where=np.searchsorted(x,ox)
+    if not np.array_equal(x[where],ox):raise ValueError('Missing previous radial knot')
+    value[:,where]=oy
+    y=embed(value,oldM,M)
+    gap=center-embed(oldin,oldM,M)
+    if np.any(gap!=0):y+=lift_weight(new.flow(p[0]),sx)[None,:]*gap[:,None]
+    if not np.isfinite(y).all():raise ValueError('Nonfinite complete refined initial field')
+    raw=work/'refined-initial.npz';np.savez_compressed(raw,x=x,y=y,p=p,pscale=new.pscale)
+    height=(-prior['gauge_q']*y[2*M+1:,-1]).tolist()
+    if height[:24]!=prior['raw_return']['candidate_H'] or any(height[24:]):
+        raise ValueError('The refined nodal initializer changed original raw heights')
+    req=dict(height=height,prior_physical_height=accepted['height'],anchor_joint=15373699727,anchor_cap=15375295329,
+        frozen_profile=frozen,frozen_chart=chart,prior_raw_sha256=prior['raw_return']['sha256'],prior_metric_sha256=METRIC_SHA)
+    Disk=provider(disk/'state.npz',req,events,active_modes=M,disk_modes=48,radial=36,parent_sha=receipt['state_sha256'])
+    staged=restored_portable(work,chart);field=work/'prefix'
+    newpaths=dict(paths,profile=newcfg,port=linear)
+    newpaths.update({'raw-restart':raw,'tail-config':CONFIG,'outdir':field})
+    tag=events/'initializer';tag.mkdir();(tag/raw.name).hardlink_to(raw)
+    dn.dump(tag/'return.json',dict(source=req,initializer_sha256=dn.hashfile(raw),original_knots=len(ox),
+        new_knots=len(x),fixed=True,source_modes=oldM,target_modes=M,angular=nt,full_disk_modes=48,
+        nonlinear_disk_radial=36,physical_parameter_zero='log(q_argument/q_seed)',initializer_accepted=False))
+    dn.publish(tag)
+    mean_nodes=prior['prefix_audit']['samples_psi']
+    audits=[max(2048,mean_nodes),max(4096,2*mean_nodes)]
+    baseline=metric.audit_loaded_model(old,metric.load_physical(joint/'physical.npz'),angular=audits,
+        mean_nodes=mean_nodes,batch=6,target=1e-6)
+    dn.dump(work/'baseline-relative-metric.json',baseline)
+    original=resource.previous.load_module
+    def load(name,path):
+        if Path(path).name!='portable_prefix_continue.py':return original(name,path)
+        obj=original(name,staged);obtain=obj.module
+        def physical(label,file):
+            mod=obtain(label,file)
+            if Path(file).name=='db6f-prefix-coupled.py':mod.client.WeightedTailPort=Disk
+            return mod
+        obj.module=physical;solve0=obj.solve_bvp
+        def solve(*args,**kwargs):
+            import f6curve_domain_newton as domain
+            _,undo=accepted_steps.install(domain,field,new.pscale,{str(raw):dn.hashfile(raw),str(newcfg):dn.hashfile(newcfg)})
+            try:return solve0(*args,**kwargs)
+            finally:undo()
+        obj.solve_bvp=solve
+        return obj
+    resource.previous.load_module=load;adapter.install=literal_column
+    newopts=dict(amplitude=prior['gauge_q'],modes=M,angular=nt,nodes=len(x),tol=float(opt('tol'))/2)
+    for k in ('warp-reference','audit-angular','bc-tol','physical-bc-tol'):newopts[k]=opt(k)
+    newopts['max-nodes']=max(10000,int(opt('max-nodes')))
+    sys.argv=[str(DESIGN/'prefix_resource_driver_v5.py'),'--rhs-block','8']
+    for k,v in dict(newpaths,**newopts).items():sys.argv.extend(['--'+k,str(v)])
+    stop=threading.Event();errors=[];observer=threading.Thread(target=watch,args=(field,events,req,stop,errors))
+    observer.start()
+    try:resource.main()
+    finally:
+        stop.set();observer.join();resource.previous.load_module=original
+    if errors:raise errors[0]
+    rec=dn.read(field/'run.json')
+    if (not rec.get('solver_success') or not rec.get('tail_seam') or rec['frozen_profile']!=frozen
+            or not rec['fixed_metric_refinement'] or rec['physical_tail_parameters']!=prior['physical_tail_parameters']
+            or rec['physical_tail_cut']!=prior['physical_tail_cut'] or rec['angular_chart']!=prior['angular_chart']):
+        raise RuntimeError('Original fixed-metric joint solve incomplete: '+str(rec.get('error')))
+    result=metric.audit_loaded_model(new,metric.load_physical(field/'physical.npz'),angular=audits,
+        mean_nodes=mean_nodes,batch=6,target=1e-6)
+    dn.dump(work/'refined-relative-metric.json',result)
+    rawinfo=rec['raw_return'];seam=rec['tail_seam'];diskpath=field/seam['tail_record']
+    pkt=json.loads(gzip.decompress(diskpath.read_bytes()));ans=pkt['response'];gates=rec['gates']
+    with np.load(field/'physical.npz',allow_pickle=False) as z:
+        pp=PPoly.construct_fast(z['c'].copy(),z['x'].copy(),axis=1,extrapolate=False)
+        target_H=(-prior['gauge_q']*pp(z['x'][-1])[2*M+1:]).tolist()
+    if pkt['request']['height']!=target_H or len(ans['heightJetJacobian'])!=(3*M+2)*M:
+        raise ValueError('Final 32 physical heights or complete 98 by 32 derivative differ')
+    ok=(rawinfo['success'] and rawinfo['rms']<=newopts['tol'] and rec['actual_outer_checks'][-1]['actual_bc']<=gates['bc_tol']
+        and rec['prefix_audit']['metric_l1']<=1e-6 and rec['prefix_audit']['physical_bc_max']<=gates['physical_bc_tol']
+        and seam['nonmean_first_mismatch']<=gates['physical_bc_tol'] and ans['audit']['high_slope']<=gates['physical_bc_tol']
+        and ans['audit']['full_Darboux']<=2e-9 and all(row['sample_operator_max']<=1e-6 for row in result['rows']))
+    packet=events/'fixed-joint';packet.mkdir()
+    for f in (field/'run.json',field/rawinfo['file'],field/'physical.npz',diskpath,newcfg,linear,work/'baseline-relative-metric.json',work/'refined-relative-metric.json'):
+        (packet/f.name).hardlink_to(f)
+    dn.dump(packet/'return.json',dict(finite_fixed_joint_pass=bool(ok),frozen_profile=frozen,source=req,
+        true_fixed_G=rawinfo['core_summary']['gauge_current'],raw=rawinfo['sha256'],rms=rawinfo['rms'],seam=seam,
+        baseline_sampled_operator=[r['sample_operator_max'] for r in baseline['rows']],
+        refined_sampled_operator=[r['sample_operator_max'] for r in result['rows']],
+        full_disk_modes=48,full_disk_radial=36,cap_audit=ans['audit'],all_t=False,closed_surface_certified=False,
+        sha256={v.name:dn.hashfile(v) for v in packet.iterdir()}))
+    dn.publish(packet)
+    if not ok:raise RuntimeError('The full original fixed-metric finite gates were not met')
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    for key in ('joint','disk','physics','work'):parser.add_argument('--'+key,type=Path,required=True)
+    main(parser.parse_args())
