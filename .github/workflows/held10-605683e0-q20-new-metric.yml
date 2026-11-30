@@ -1,4 +1,4 @@
-name: Held10 new frozen threefold microtail with a native positive-branch margin
+name: Held10 actual original physical microtail roots and continuous W020 cap metric
 on:
   push:
     branches: [main]
@@ -8,19 +8,19 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-fixed-micro3-r3e6
+  group: held10-605683e0-q20-r3e6-native-leading
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 283c96dbdbd614561b13bc72f7515606b6da9d40
+  RULES_READ: 0e07b726e5b7781ccea3a32d4e21f8a9c280503e
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
 
 jobs:
-  annulus:
+  joint-disk:
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -41,148 +41,52 @@ jobs:
         run: |
           python -m pip install numpy==2.3.5 mpmath==1.3.0 scipy==1.16.3
           python "$DIR/new_metric_restore.py"
-      - name: Recover the exact earlier physical configuration and 24-slope port by artifact ID
-        uses: actions/github-script@v8
-        with:
-          script: |
-            const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
-            const id=15370539386,key={...context.repo,artifact_id:id};
-            const {data:info}=await github.rest.actions.getArtifact(key);
-            if(info.expired||info.workflow_run.id!==46403442768)throw Error('Wrong ancestor');
-            const {data}=await github.rest.actions.downloadArtifact({...key,archive_format:'zip'}),bytes=Buffer.from(data);
-            if(info.digest!=='sha256:'+crypto.createHash('sha256').update(bytes).digest('hex'))throw Error('Different original archive');
-            const out=path.join(process.env.RUNNER_TEMP,'micro-template'),file=out+'.zip';
-            fs.mkdirSync(out);fs.writeFileSync(file,bytes);cp.execFileSync('unzip',['-qo',file,'-d',out]);fs.unlinkSync(file);
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15376191326'
-          run-id: 46413115323
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/real-threefold-disk
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15375295329'
-          run-id: 46410833304
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/true-disk-state
-      - name: Freeze the measured smaller radius and calculate its genuine 24 physical transfers
-        run: |
-          python "$DIR/threefold_micro_connector.py" --outer .000003 --field "$RUNNER_TEMP/true-disk-state/state.npz" --template "$RUNNER_TEMP/micro-template" --disk "$RUNNER_TEMP/real-threefold-disk" --out "$RUNNER_TEMP/microtail"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: threefold-fixed-micro3-design-${{ github.run_id }}
-          path: ${{ runner.temp }}/microtail
-          retention-days: 7
-      - name: Solve the nonlinear outer annulus twice with radial units and the same fixed physical metric
-        run: |
-          python "$DIR/threefold_micro_annulus.py" --radial-normalization --disk "$RUNNER_TEMP/true-disk-state" --design "$RUNNER_TEMP/microtail" --out "$RUNNER_TEMP/annulus"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: threefold-fixed-micro3-annulus-${{ github.run_id }}
-          path: ${{ runner.temp }}/annulus
-          retention-days: 7
-  physical-inner:
-    needs: annulus
-    runs-on: ubuntu-24.04
-    timeout-minutes: 350
-    env:
-      TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 283c96dbdbd614561b13bc72f7515606b6da9d40
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          filter: blob:none
-          persist-credentials: false
-          sparse-checkout: topics/visible-flex-held-10pct
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: '46401039531'
           artifact-ids: '15370360401'
-          path: ${{ runner.temp }}/m3-dn-terminal
+          run-id: 46401039531
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/original
       - uses: actions/download-artifact@v4
         with:
-          name: threefold-fixed-micro3-design-${{ github.run_id }}
-          path: ${{ runner.temp }}/m3-design
+          artifact-ids: '15378311454,15377807368'
+          run-id: 46417969421
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/fixed
       - uses: actions/download-artifact@v4
         with:
-          name: threefold-fixed-micro3-annulus-${{ github.run_id }}
-          path: ${{ runner.temp }}/m3-annulus
-      - name: Recover original finite shooting and native physical kernels
+          artifact-ids: '15375338469'
+          run-id: 46414295009
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/w020
+      - name: Verify the true nonlinear bounded-root trajectories at the limiting physical stages
         run: |
-          python -m pip install numpy==2.3.5 scipy==1.17.0
-          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/m3-dn-sdk" @actions/artifact@2.3.2
           python - <<'PY'
-          import os,json,subprocess
+          import os,json,subprocess,numpy as np
           from pathlib import Path
-          p=Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
-          for rev in sorted({r["revision"] for r in json.loads(p.read_bytes())["files"]}|{os.environ["RULES_READ"]}):
-              subprocess.run(["git","fetch","--no-tags","--depth=1","--filter=blob:none","origin",rev],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);out=t/'new-physical';out.mkdir()
+          dg=json.loads(next((t/'fixed').rglob('microtail-linear-design.json')).read_text())
+          p,=(t/'fixed').rglob('annulus-2.npz');gg,=(t/'original').rglob('linear-graph.json');cfg=gg.parent/'config.json'
+          op=json.loads(cfg.read_text());assert op['steps']==16 and op['quadrature']==512
+          with np.load(p) as data:H=data['inner_H'].tolist()
+          f=out/'input.json';f.write_text(json.dumps(dict(h=dg['h'],gamma=dg['vertical_over_h_squared'],H=H,probeStages=[907,923,924,925,927,928,929,943]),allow_nan=False))
+          cmd=['node','--max-old-space-size=2500',d/'threefold_micro_material.mjs',t/'new-tail-native/bundle/topics/visible-flexible-closed-surface',cfg,gg,f]
+          rep=subprocess.run(cmd,input='{"stop":true}\n',text=True,check=True,capture_output=True)
+          raw=json.loads(rep.stdout);nodes=raw.pop('nodes');assert len(nodes)==1153 and len(raw['probes'])==8
+          np.savez_compressed(out/'all-native-linear-states.npz',t=[q['t'] for q in nodes],r=[q['r'] for q in nodes],w=[q['w'] for q in nodes],U=[q['U'] for q in nodes],P=[q['P'] for q in nodes])
+          (out/'leading.json').write_text(json.dumps(raw,indent=2));print(json.dumps({k:v for k,v in raw.items() if k!='far'}))
           PY
-          git worktree add --detach --no-checkout "$RUNNER_TEMP/m3-dn-rules" HEAD
-          git -C "$RUNNER_TEMP/m3-dn-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/m3-dn-rules" checkout --detach HEAD
-          git -C "$RUNNER_TEMP/m3-dn-rules" pull --rebase origin main
-          git -C "$RUNNER_TEMP/m3-dn-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/m3-dn-rules" rev-parse HEAD > "$RUNNER_TEMP/m3-dn-rule-heads.txt"
-          s="$TOPIC/scripts"
-          w="$RUNNER_TEMP/m3-dn-work"
-          mkdir "$w"
-          python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo . --dest "$w/recovered"
-          python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$w/recovered" --dest "$w/sparse"
-          python "$s/resume_m3/install_shared_tail_engines.py" --copy-from "$w/sparse/bundle/topics/visible-flexible-closed-surface" --source-topic "$w/periodic-source" --manifest "$w/shared.json" --export-modules "$w/shared-modules"
-          python "$s/resume_n4_tail/install_periodic_quadrature.py" --source-topic "$w/periodic-source" --manifest "$w/periodic.json"
-          python "$s/resume_m3/install_bounded_chord_tail.py" --copy-from "$w/periodic-source" --source-topic "$w/chord-source" --manifest "$w/chord.json"
-          g++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off -fexcess-precision=standard -frounding-math -DVF_BUILD_MAIN "$s/resume_n4_tail/native_extended/frozen_flow_production.cpp" -o "$w/frozen_flow_batch" -lm
-      - name: Solve and retain every actual full shooting field
-        uses: actions/github-script@v8
-        with:
-          script: |
-            const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),rl=require('node:readline');
-            const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'m3-dn-work'),rules=path.join(tmp,'m3-dn-rules');
-            const heads=path.join(tmp,'m3-dn-rule-heads.txt');
-            const client=new(require(path.join(tmp,'m3-dn-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
-            const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
-            const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/q20/threefold_micro_native.py');
-            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--original',path.join(tmp,'m3-dn-terminal'),'--design',path.join(tmp,'m3-design'),'--annulus',path.join(tmp,'m3-annulus'),'--work',work],{env,detached:true,stdio:['ignore','pipe','inherit']});
-            const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
-            let ruleError=false;
-            const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});
-              if(git('pull','--rebase','origin','main').status||git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md').status){ruleError=true;try{process.kill(-child.pid,'SIGTERM')}catch{};return;}
-              fs.appendFileSync(heads,git('rev-parse','HEAD').stdout);
-            };
-            const timer=setInterval(check,3000000);
-            try{
-              for await(const line of rl.createInterface({input:child.stdout,crlfDelay:Infinity})){
-                console.log(line);let e;try{e=JSON.parse(line)}catch{continue}
-                if(e.event!=='scientific_packet')continue;
-                if(path.dirname(e.folder)!==path.join(work,'events'))throw Error('Invalid completed field folder');
-                fs.copyFileSync(heads,path.join(e.folder,'rules-read-heads.txt'));
-                const files=fs.readdirSync(e.folder).map(x=>path.join(e.folder,x)),name=['held10-r3e6-true-microtail-dn',path.basename(e.folder),context.runId,process.env.GITHUB_RUN_ATTEMPT].join('-');
-                try{await client.uploadArtifact(name,files,e.folder,{retentionDays:7,compressionLevel:0})}
-                catch(err){await client.uploadArtifact(name+'-retry',files,e.folder,{retentionDays:7,compressionLevel:0})}
-              }
-              if(await done!==0||ruleError)throw Error('Original full-height nonlinear return incomplete');
-            }finally{clearInterval(timer);check();if(child.exitCode===null)try{process.kill(-child.pid,'SIGTERM')}catch{}}
+      - name: Certify the complete new W020 independent disk against its physical metric
+        run: |
+          python - <<'PY'
+          import os,sys,subprocess
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);f,=(t/'w020').rglob('field-32.npz')
+          subprocess.run([sys.executable,d/'regular_cap_certify.py','--field',f,'--out',t/'new-physical/w020-continuous.json','--config',d/'regular_cap_w020.json','--expected-field-sha','778d227f66d2a44ce84ee15ef2abf79d6975f6dac0a0e82be7858d71b53297dd'],check=True)
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-r3e6-true-microtail-dn-terminal-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/m3-dn-work/events/full-return/return.json
-            ${{ runner.temp }}/m3-dn-work/actual-binding.json
-            ${{ runner.temp }}/m3-dn-work/worker-trace.jsonl
-            ${{ runner.temp }}/m3-dn-work/native-source/native-manifest.json
-            ${{ runner.temp }}/m3-dn-work/runtime.json
-            ${{ runner.temp }}/m3-dn-rule-heads.txt
+          name: held10-new-microtail-root-diagnostics-and-W020-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/new-physical
           retention-days: 7
