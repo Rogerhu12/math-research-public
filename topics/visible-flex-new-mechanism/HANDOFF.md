@@ -24,13 +24,13 @@
 
 **R935：同g800ba02b…，96片turn、中央弧长6/5。** 44分H10至46/H12至47/H13至45，40分H14至42；各父沿实返note，不跨支相加。
 
-[H15真实末态](notes/2026-11-30-r935-periodic-frame-and-stationary-cap-steps-on-the-real-45-change-shell.md) run46441688536/job141928138096自45加2至独立47，43试/15418新unit/2948589600099ns，官档15394865201/146712B/SHAefa64eec…。独立η.907452942/κτ2.445025055/球−.0507044654，D3.173907098、整像.811245802，帽z−.00187446593/yaw.00163173665。局部环框仍不闭，不算全g精度或全门。
+[H15实返](notes/2026-11-30-r935-periodic-frame-and-stationary-cap-steps-on-the-real-45-change-shell.md) run46441688536自45加2至独立47；43试/2948589600099ns，官档15394865201。独η.907452942/κτ2.445025055/球−.0507044654，D3.173907098/整像.811245802；完整帽位姿随真父保持。局部框不闭，未成同g全门。
 
 H17 run46453473780首次取档HTTP503、科学跳过/0新增；15:45:02仅重试失败job；attempt2/job141971585247已进入科学。H17接这个真实47及完整帽位姿：同一二维半径Hess作积分修复，整周期零向接真高度/绕1角势，容量根实移帽，再与共同XYZ/帽列联合；完整旧峰、51×63新网、各真实半转双序球/整像同体重测。两个显式材料解释的节点四分圆只精确检验该指定半径，不代完整g；局部曲率cap若放宽会单列，整壳仍用.1D。
 
 [H16实返](notes/2026-11-30-r935-the-capacitary-end-displacement-and-its-measured-whole-shell-cost.md) run46444238840为5试0接受/2849961989746ns，官档15394039279；仍独立42、η.922571391/κτ2.449257。真容量+.56001的接片κτ25.63，下一释放两翼独立形与帽位姿；不与H17分支合计。
 
-H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽位姿，共用完整同腰与800b固定g。合壳D0、两翼各三Gram、两序跨翼/动静全相球及整三角像同候选重测。[完整构造与边界面积式](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)给C²接缝、固定高真平面步、双体法向与材料二矩必要界、有限边多边形误差、真实位移全二次项及必须移动边点的量尺；并跟踪旧直径两端，以τ(b)=max(τ*,(d0−2b)/10)允许真实新直径改变。用于实体边界修形，不授整壳解。H17独立47父继续，谱系不合并。
+H18 run46456479616/job141980773130接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽位姿，共用完整同腰与800b固定g。合壳D0、两翼各三Gram、两序跨翼/动静全相球及整三角像同候选重测。[完整构造与边界面积式](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)给C²接缝、固定高真平面步、双体法向与材料二矩必要界、有限边多边形误差、真实位移全二次项及必须移动边点的量尺；并跟踪旧直径两端，以τ(b)=max(τ*,(d0−2b)/10)允许真实新直径改变。用于实体边界修形，不授整壳解。H17独立47父继续，谱系不合并。
 
 [半径二jet与双势](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J须有单位零向，还须真实闭形式/周期/端迹。任意r(p)在整圈非零K带精确不可能；一般二维r仍开，无1e−6排除。§5全局势投影给未混合三Gram谱≤2ρ+ρ²，积分小不冒全域sup。
 
@@ -40,11 +40,17 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 
 C5平方距首名误5019714625ns和修后0新增7636760408ns已刊；四FD均≤9.46e−10，72预览真曲率失败（不是FD故障）。[平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)、[球向反消径](results/R940C-the-radius-determined-by-the-spherical-map-and-the-fixed-metric.md)、[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)各有全域条件，不把固定g标量支持当实体支持。原8空间3图供体链不与C9相加，双峰后继46441688379仍求解；精确参照宏动0，不代当前形。
 
-**R938：旧半径1/2/rim1.37/15/4材料如实保留。** [715末态](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210，8工作0全门/368755855965ns，官档15389917664/SHA1d625b03…。独立η5.955828/κτ2509.663/联合宏比.0376427，左弦1.612128>1.25，两turn仍超。完整中带宏动界U>.441、局部分数幂正片与[收敛半幂整领排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)分别保原范围；733未派，不扩成全C²或1e−6排除。旧外域1187必要盒/43828未访及原输入排除见open。
+**R938：旧输入与新λ4不混淆。** [旧715](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md)是8工作0全门、η5.955828/κτ2509.663/宏比.0376427；原分数幂与整领排除仍限各自类，733未派，不扩成全C²或1e−6。原盒与各完整支系见open/notes。
 
-[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、完整初相D0<2.80、diamH≥1.70、整初相宏距>.895及δE>0；两硬片绝对.28球不代自由肩。λ=1/2/4/8/64各是不同明确g，实际选择后初相全部混合项不再改变。有限同一原函数六jet实测速度平方残差<3.71e−11。
+[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、D0<2.80、diamH≥1.70、整初像宏距>.895及δE>0；硬片绝对.28球不代自由肩。实际选λ4后全初相g含混合项固定；λ1/2/8/64是不同材料。
 
-[新弯盘首实返](notes/2026-11-30-r938-three-real-shoulder-changes-on-the-complete-bending-disk.md) run46452894374/job141967912334选λ4，3工作0全门/33试/70749543780ns；官档15394653570/11405B/SHAa6a3dc59…，594q哈希4315b03f…。初独D0=2.672056866，末宏比.338180768但径Gram74.1495445、κ×.28=718.24042、球比24.46956；同点最小λ=.00024590664。初相有限曲率/球过，末形严重失真。λ4真实后继本次提交：原官档15394653570及594q原样嵌入1212列，真上硬盘SE(3)与四独立时间场共同改肩；5工作/8独立时相。完整初相和全部g不变，重算跨新上盘所有双序球/两极法向/三Gram及整像；24/48圈原材料路径只作有限求积诊断，不授严格1e−6排除或全域证明。
+[首实返](notes/2026-11-30-r938-three-real-shoulder-changes-on-the-complete-bending-disk.md) run46452894374选λ4、3工作0全门/33试/70749543780ns，官档15394653570；初D0=2.672056866，末宏比.338180768但径Gram74.1495445/κ×.28=718.24042/球24.46956、最小λ=.00024590664。
+
+[自由上盘实返](notes/2026-11-30-r938-an-upper-rigid-cap-measured-against-the-complete-frozen-reference.md) run46455053475/job141975632847为55试0新工作0全门/166132691098ns，官档15396132418/12663B/SHA6bb7d12a…；1212q66c754e1…仍原594嵌入。末路径有限缺口+.109965807，.92已有κτ167.5702。
+
+[上口必要运动](results/R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md)给降>.0049，无倾需>.0685。[真可用运动](results/R938-upper-cap-motions-that-clear-both-whole-hard-disks.md)给无倾降≤.30、倾≤.25降≤.19的全硬盘双序/两互补球；严格全μ只指原函数/数学Hermite，binary端项另实核。
+
+本次真1212父接1644场：显式上盘−t/4与LS位姿先各量完整工作/独立网再择，起形不计接受；36局部XYZ用原非轴Γ/K协二阶共同改肩，10步后全新39角8层/六时相。全初相g、下盘/H及宏观初像目标保持；每候选完整曲率/两序球/整像复测。binary小核与整肩求解互不阻塞。
 
 ## 全域工具与继续动作
 
