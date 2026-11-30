@@ -545,3 +545,7 @@
 ## R938：固定极点的四阶主部障碍与逐角径矩投影
 
 完整证明 [R938-moving-angular-poles-for-the-complete-Codazzi-bridge.md](results/R938-moving-angular-poles-for-the-complete-Codazzi-bridge.md)。已植入的独占固定Poisson极点若满足精确Gauss，迫使一个两端为零的非零原函数严格单调，矛盾。仅排该raw曲率类；不排任意等距浸入或指定数值容差。移动极点在每个真实角做三径矩投影，完整保两条Codazzi、整轴、两开硬领，不以有限Fourier截断实体。实际one/fixed-pole失败、原新计算费与大轴拟合误差见本次note；下一源码同时修轴拟合与零弦，不迁原资格。
+
+## R938：真实细轴、完整周期矩修正和极短有序弦
+
+完整补证 [R938-the-resolved-axis-and-division-free-marked-contacts.md](results/R938-the-resolved-axis-and-division-free-marked-contacts.md)。利用真原32参数的窄领/样条结/K零区自适应C²径拟合；分部积分给完整角延拓与末三矩校正，明确重建误差与原轴误差不同。全部短弦用未除长度的两序±法球余量，真不同材料重合仍硬失败，保存真实地址与分离方向；同block其余对照常检查。移动极点9件实际运行完整原壳/两肩/幅与插入及双网四观察，不继承先前原轴或旧空间资格。
