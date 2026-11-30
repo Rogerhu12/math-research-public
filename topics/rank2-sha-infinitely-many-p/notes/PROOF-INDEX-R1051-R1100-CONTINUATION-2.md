@@ -443,3 +443,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：以辅助特征精确恢复原整二阶矩已证明**：真inert-q LT坐标给全部原norm-circle Fourier；固定特0a_m在m<q²无坐标修正，GK定相位及q²首补偿均付。Manin短路径界与一个q²对称整数代表恢复原全S₂ modp^b，不把特征q当p。固定a_m非零/实同号都不推出研究p非整除。 [完整证明](../results/R1081-opposite-characteristic-native-second-moment.md)。
+
+
+**R1081：原四阶Green配对与完整Gauss相位消去已证明**：原ΘΘ#的整四阶权给K≡−24D₀²S₂² modp^b；完整正Fourier核和q³的真LT补偿保实际整数。平方会损失精度，实正性不证明研究p非整除。 [完整证明](../results/R1081-original-fourth-green-pairing.md)。
