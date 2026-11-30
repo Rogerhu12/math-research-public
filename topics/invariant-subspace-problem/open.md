@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-N1-head-zero-entire-3959-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-Hline-nonzero-fifteen-first-3960-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4余211/1⁴；h0/c0、Xi0/Y0已闭，e2两端首算实返固定目标待刊。3958[一般u0真双首一4元原模型](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：q_b=(M0−4nM1)/(−2h)系数仅z一次，q_z=2PD/(nR)，八余源/32列与十二原组合精确双向；真ND−PD的Lz z+α²K及纯Cn、首一b4均普通保Lz/Hb零面。物理单位最后取实际像，固定(n,α,β)核心长≤4，不称全基有限；一般图仍开。全16P相对迹、双差非零七值继续。
-2. rankH5：single5、4+1 q0/p0已闭；[3959整个4+1 N1头零面普通排除](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md)由3956唯一实际0.314545198s返回全部15值/135余商列/目标1，最后原N1、EB、E2非零，实际清分母x度17且只五个已付因子。七原恢复/头零差/同尺度全部返原，Hline在同图全局unit；不外推7x−4、J3或z*。一般Hline非零全15来源固定S5的新FIRST正在静审；其它长度五分拆继续，不称整个4+1或ISP已闭。
+2. rankH5：single5、4+1 q0/p0及3959整个Hline0已闭，同图Hline全局unit。3960[一般Hline非零全十五原值FIRST](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)完整源码742行/输入静读，真EB返回≤5次z源，全部actualDEN先成、固定0…14带标签QQ(x)[z]gcd、唯一S5目标。所有QQ(x)求解分母清回必要纯x覆盖，仅剥四旧x因子；7x−4及未知头仍不付。120s/1GiB/外135唯一调用待真实返回，未宣称整4+1；其它分拆和普通ISP继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

@@ -52,6 +52,8 @@
 
 ## 新增结论
 
+- **FIRST完整登记／一般全单位4+1真N1线性头非零图的全十五来源与固定五次支持** — [r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md](notes/r150_unit_four_plus_one_N1_leading_nonzero_all_fifteen_pure_x_first_8542-input.md)：source1e78ceff/23598B、input60ab7b10/13830B，全静读0预执行。真七源及N1恢复后所有15物理值/实际分母先成，真EB五次源保N1普通差；完整固定源序gcd与字面(z·numHline)^5，未知QQ(x)费用全清必要x覆盖，仅四旧x因子可剥。120s/1GiB/外135，单次原生调用；结果只按实际返回，未关闭一般图。
+
 - **完整原排除／全单位4+1整个N1线性头零面** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-N1-leading-zero-original-ordinary-exclusion.md): 3956唯一FIRST实际完成15真原值、135条含qX/qW余商的普通列、九维目标1及全部actualNUM/DEN回代；非零最终原标签N1、EB、E2。Dclear纯x度17/14项仅五个已付因子，七源与z−z*误差及原尺度全返，故1∈(Ioriginal,Hline)。只在同一4+1图支付Hline，保全九维厚度；一般4+1/其余分拆/普通ISP仍开。实际0.314545198s/0/RSS39508，metadata与唯一源码齐全，无复跑。
 
 - **完整纯原呈示／一般u0的两首一四元环境、真D一次与三十二列** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-monic-original-four-environment-and-thirty-two-columns.md)：h原单位使三mean精确换(q_b,L1,L2)，q_b四系数对z仅一次并显示ω²抵消；真PD首一z2与ND−PD的保头Lz z+α²K给纯三参数Cn，两源还返首一b4。真自由基1,z,b,zb、实际companion交换、8余源32列恰为原值理想模呈示，全部Nw/ED恢复差及同m节点保。最后真实几何unit局部化，固定纤维核心≤4（同m覆盖≤12），不把原商称free或全基finite，不倒Lz/Hb/norm。0程序。

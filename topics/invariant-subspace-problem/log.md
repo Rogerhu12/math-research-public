@@ -67,3 +67,9 @@
 - 135实际原列均含qX/qW余商，九维rank9解用E2九基列；恢复qX→N1、qW→EB后最后原标签N1、EB、E2，全部十五actualNUM/DEN普通回代完成。
 - Dclear为纯x度17/14项SHA c1c0eec6c036a728328ea072a08edf613d06dc3c25d7738ab892a29ce3caf899；只五已付因子，七源/头零z差/原单位尺度全返，整个Hline0 ordinary1。
 - 同图Hline成为全局unit；7x−4/J3/z*仅原闭面，不外推。一般Hline非零的新十五源与固定S5已交静审，所有未知纯x费用保留；普通ISP未完。
+
+2026-11-30 13:41 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3960新FIRST源1e78ceff7b64bee5b18e2c98b4aec17b8ebdeb62/23598B/742行与input60ab7b102429c8401d5d0cb6d08b77f3e648f8c5/13830B，root全文静读；未import/AST/样本/pilot，执行前0数学调用。
+- 源SHA256 d19e79f4903acff479509aec8867842822b35f826d9b5942a4121c9e061e7656；inputSHA256 1faa804e7f7179fbcb03a5a6a4c089c13f6d66afa84647b736b05805622ad01e。完整15真P/N/mean及actualDEN先成，真正EB给≤5次z，不用手写代理替原值。
+- 真N1差w−w*=N1/Hline；Fz完整差幂身份已手核。所有15固定顺序QQ(x)[z]gcd，唯一S5；清全实际x分母后仅四旧x因子可剥，保7x−4与所有未知x零纤维。
+- 按120s/1GiB/外135注册唯一 ISP-8542-20261130-four-plus-one-N1-head-nonzero-all-fifteen-3960-first。3959已独立闭整个Hline0，但本执行只报告Hline非零图；未返尾按真实资源/实现类别登记，不复跑旧目标。
