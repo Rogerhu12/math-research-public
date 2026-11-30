@@ -78,6 +78,6 @@ root于2026-11-30T11:12:55.809851+00:00在公共Actions临时partial sparse clon
 - **R1161。** R1159指定末环+真实固定握的完整同g肩被支持法像.031对<.0000082排，亦排正reach误差→0，未给1ppm阈值。两自由前沿低/高口须异角>.18。三低点替代真空间全period在固定[.01,2.75]长2.74可同g小幅续，法积.987；幅度仅正，闭体宏幅未付。
 
 - **R1162。** 同R1152初g由单个全角λ射击和可逆真实空间流恢复整个闭体两对角行，四象限同接口，完整上帽两jet/period回归；独立全reach≥.870/held>1.769。只余真实mixed，中心终站>.345，原纯横移端位不预称可收敛。
-<!--run145-r1152-moving-parallel-callback-repair-cap-and-rim-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json) 双README真pull e4be9bbe32a1952c6d8909e77efc058561b02ea7
 <!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull 9d6a5f6556e6ca44b1068e8a9f9f5da8f1c124e5
 <!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull 6a1033dda265c45180ef4d3cdb6db24e2b94d296
+<!--run145-r1152-moving-parallel-callback-repair-cap-and-rim-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json) 双README真pull f3c70a0ab13abdcddf77c303f6d758401e6d0d59
