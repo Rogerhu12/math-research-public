@@ -201,3 +201,9 @@ blob a80a806f…；真实欧氏柱径Hess恒等式避免对中间C¹度量二次
 C5固定g实际后继：仅恢复官档15391666075的五次真空间变动，平方距标量与真实球向场分别释放，六jet都从同一有限位置式微分。固定g的b²、Darboux残差与实体支持分记；联合/纯径/纯球向候选各保全部旧峰、整像及全yaw双序球，97×227新网独立观察。尚未取得运行结果，不算新增接受或同g收敛。
 
 源码入口 scripts/r940c_fixed_metric_squared_distance_and_true_sphere_map_on_the_five_spatial_updates.py；三文件映射fcddd70e1d920bea69142747cc1875589d45edb1，核心dd6d1a64c2187558cf56b6ffc248dd204106e376，入口a19b2dfb3345c59ca62f4755f137c2e7e924b475，工作流3ef230473c8d6fe242618e74f2279665f8572894。此次只发实际计算源，运行/新增费用与接受数以真实返回另记。
+
+## 收敛半幂硬端锁死右肩与全中带
+
+[收敛半幂硬端排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)：完整右肩的收敛√x高度展开被Darboux最低项锁成旋转领；旧负K整圈唯一性及已刊仿射环直纹延拓锁全中带。真左硬材料对的弦长超过1.25，故该精确类不能闭合。仅限收敛半幂或正宽理想旋转领，不排一般C²/非解析尾，也未给1e−6定量界。733原领源不派；改用真实弯折硬端和新的完整参考g。
+
+完整证明blob b9e72dcb0fe60e9adcbc7daa312d5e7fbfee7613。直接引用真实路径R938-tangent-planes-and-chord-power-on-the-entire-affine-annulus.md的整开发域直纹结论，不虚构R909文件。局部正解与本完整排除的范围分开；不作全C²失败或有限误差下界。

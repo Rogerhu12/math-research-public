@@ -36,11 +36,11 @@ H15已真推6be0d2aa…，science46441688536运行：唯一父45官档1538834622
 
 711的真q/形、两硬弦失败和原费用见接续短note。
 
-[715实际返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210/job141929145266已8工作0全门/368755855965ns，官档15389917664/76803B/SHA1d625b03…，q30c0a099…；Dmax4.264372403、独立η5.955828/κτ2509.663/联合宏比.0376427。384母线左弦1.612128>1.25、右.862241<1，但两turn超额.846052/.119567；外部新minλ.0004730199在(2.9448611111,3.5342917353)，另一坏点(3.205,.5890486)。仅中带三Gram约3e−15。下一从此末态接真分数幂硬端，中心平移与实际两翼宏源分字段，整壳重新测。
+[715实际返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210/job141929145266已8工作0全门/368755855965ns，官档15389917664/76803B/SHA1d625b03…，q30c0a099…；Dmax4.264372403、独立η5.955828/κτ2509.663/联合宏比.0376427。384母线左弦1.612128>1.25、右.862241<1，但两turn超额.846052/.119567；外部新minλ.0004730199在(2.9448611111,3.5342917353)，另一坏点(3.205,.5890486)。仅中带三Gram约3e−15。此旧g末态如实保留；理想旋转领后继已由新严格排除停用，改真实端部输入。
 
 精确非共顶及非平面中带、完整E=1闭球面均已刊，居中宏动不足；[完整中带宏动界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)允许任意两翼但要求某方向U>.441。最终见证可在翼；不要把中带钉成宏观尖点。
 
-[右真平口分数幂接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)：完整负K环的Gauss图塌边degree给δ(h)²≥2A S5(h)/m，排仅精确C^{2,α>1/2}原硬端类，不排C²或1e−6近g。显式1/32宽C^{2,1/2}接片三Gram精确且取m=1等号；两旋向与自身/全真实静体/Enneper硬盘的双序和互补.4球已证。D>4候选不得借此授.1D；733固定旋转分数幂领源码未派：正宽理想旋转领触发既有负K非特征传播，锁死精确内侧。正更换真实端部输入；有限容差和非解析尾仍各需证明，不把半幂展开冒全C²排除。
+[右平口局部接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)仍是真C^{2,1/2}、精确三Gram及绝对.4双序球局部解；Gauss图面积只排原精确C^{2,α>1/2}端类。[收敛半幂硬端排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)：完整右肩的收敛√x高度展开被Darboux最低项锁成旋转领；旧负K整圈唯一性及已刊仿射环直纹延拓锁全中带。真左硬材料对的弦长超过1.25，故该精确类不能闭合。仅限收敛半幂或正宽理想旋转领，不排一般C²/非解析尾，也未给1e−6定量界。733原领源不派；改用真实弯折硬端和新的完整参考g。
 
 ## 全域工具与继续动作
 

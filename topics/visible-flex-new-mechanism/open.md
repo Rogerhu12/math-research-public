@@ -38,9 +38,9 @@ C5固定g实际后继：仅恢复官档15391666075的五次真空间变动，平
 
 [非共顶整带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)已证三Gram精确及含边界reach≥.405；[完整单位速翼球面](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)有全E=1/D<4但居中宏动不足。[空间中圈](results/R938-a-spatial-middle-circle-and-two-hard-shoulders-on-the-half-radius-material.md)新增精确闭有限原函数、真实扭率母线及不同两硬端角，明确有既非平面又非共球的全宽精确带。小系数邻域继承reach≥.405及完整嵌入球面，仍仅居中δhold<.55、翼F/G和整壳reach未解。真实715后继接711末态及保留外肩新坏点。 [完整中带宏动必要界](results/R938-macroscopic-motion-of-either-wing-forces-displacement-of-the-complete-middle-band.md)：任意两翼径Gram≤1+1e−6且本材料D>3.54时，达宏动必有某相对方向的整中带到目标硬集∪中带距离U>.441；双向离共同旋转集≤.2205的中带不可能由两翼补成，最终见证可在翼。
 
-[右真平口分数幂接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)：完整负K环的Gauss图塌边degree给δ(h)²≥2A S5(h)/m，排仅精确C^{2,α>1/2}原硬端类，不排C²或1e−6近g。显式1/32宽C^{2,1/2}接片三Gram精确且取m=1等号；两旋向与自身/全真实静体/Enneper硬盘的双序和互补.4球已证。D>4候选不得借此授.1D；733固定旋转分数幂领源码未派：正宽理想旋转领触发既有负K非特征传播，锁死精确内侧。正更换真实端部输入；有限容差和非解析尾仍各需证明，不把半幂展开冒全C²排除。
+[右平口局部接片](results/R938-a-sharp-square-root-normal-scale-and-a-fractional-isometric-collar-at-the-true-planar-rim.md)仍是真C^{2,1/2}、精确三Gram及绝对.4双序球局部解；Gauss图面积只排原精确C^{2,α>1/2}端类。[收敛半幂硬端排除](results/R938-the-convergent-square-root-rim-forces-a-rotational-wing-and-exceeds-the-left-length.md)：完整右肩的收敛√x高度展开被Darboux最低项锁成旋转领；旧负K整圈唯一性及已刊仿射环直纹延拓锁全中带。真左硬材料对的弦长超过1.25，故该精确类不能闭合。仅限收敛半幂或正宽理想旋转领，不排一般C²/非解析尾，也未给1e−6定量界。733原领源不派；改用真实弯折硬端和新的完整参考g。
 
-[715实际返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210/job141929145266已8工作0全门/368755855965ns，官档15389917664/76803B/SHA1d625b03…，q30c0a099…；Dmax4.264372403、独立η5.955828/κτ2509.663/联合宏比.0376427。384母线左弦1.612128>1.25、右.862241<1，但两turn超额.846052/.119567；外部新minλ.0004730199在(2.9448611111,3.5342917353)，另一坏点(3.205,.5890486)。仅中带三Gram约3e−15。下一从此末态接真分数幂硬端，中心平移与实际两翼宏源分字段，整壳重新测。
+[715实际返](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md) run46441972210/job141929145266已8工作0全门/368755855965ns，官档15389917664/76803B/SHA1d625b03…，q30c0a099…；Dmax4.264372403、独立η5.955828/κτ2509.663/联合宏比.0376427。384母线左弦1.612128>1.25、右.862241<1，但两turn超额.846052/.119567；外部新minλ.0004730199在(2.9448611111,3.5342917353)，另一坏点(3.205,.5890486)。仅中带三Gram约3e−15。此旧g末态如实保留；理想旋转领后继已由新严格排除停用，改真实端部输入。
 
 ### 其他已启动与保留输入
 
