@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 3b5cbd2eb06dd41a796f47a5ca96c7d8d6e9e854；私库 5d9721eaaf01cf064e41708e071adba1cc47aa6f；2026-11-30 06:21:52 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 e0464824a91f65ebfc8baed6652706c0ac8bfab5；私库 702e3b41ebb8ca1b9b6c80d68c36d7c5db8e5aa1；2026-11-30 06:28:12 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 06:21:51 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 06:28:10 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 当前已付原桥与缺口
 
@@ -29,7 +29,7 @@ E:y²=x³−137²x，[双惰第二除法](results/R1081-cm137-double-inert-integ
 ### 固定序列与真实theta输入
 [原Mellin](results/R1082-fixed-taylor-original-bdp-mellin.md)付整三chart、DB=cφ f♭和真实x⁻¹相抵；n_j=(p−1)p^j的v(n_j!a_nj)最终=d(j+1)+常数。[固定HB](results/R1082-fixed-hurwitz-bernoulli-original-order.md)付固定代数导子及Clarke精确vH_n=−1−vp n，b_nH_n³全p整 iff d≥3。仅有限Sha-good p会迫全S整；真实四Hecke差分也全整非恒定，不能借跨CM/收敛直接反证。
 [球向量限制](results/R1082-spherical-fixed-hecke-difference-boundaries.md)的h-invariant泛函在v值5/6，原v非(h−1)smooth像；全trace−8/11换CM中心，primitive无有限C(W)差分关系。
-[固定E274及conductor8](results/R1082-cm137-conductor-eight-fixed-companion.md)：Tunnell b137=−4、Elkies真Heegner1918付P274/K−7非扭。完整τ_k=z+k/8同源和H8=K(ζ8)全四父点，仅χ±8槽非零；真p塔无伪相对旋转，T5的±2整隔离原trivial槽。真正三vertical读数在审，不预设其二阶非零。
+[固定E274及conductor8](results/R1082-cm137-conductor-eight-fixed-companion.md)：Tunnell b137=−4、Elkies真Heegner1918付P274/K−7非扭。完整τ_k=z+k/8同源和H8=K(ζ8)全四父点，仅χ±8槽非零；真p塔无伪相对旋转，T5的±2整隔离原trivial槽。[真三vertical](results/R1082-physical-three-vertical-theta.md)给F1=f274、2F2−F1=f137、F0−F1=2V2f137；同一Igusa框上F0−2F2=(〈t〉^s−1)B137。Jacobi全DFT核137标签d⁻¹r与p-axis伸缩，Gaussian-split删两isotropic线、inert只删双p。其二阶=2log〈t〉B′仍缺独立非零。
 
 ### E389完整Selmer与非对角厚层
 [奇二阶](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)和[−7原单tester](results/R1082-classical-minus-seven-split-heegner-single-test.md)付全usual/strict、P1=0、负Sel=1及bad⇒Pq∈X²kerN。研究p在K split/inert的SS桥、p²-unit starter、split深四/全两矩、惰p准典范全层、Miller/标量centralizer实际原点皆已付，详前H/results。
@@ -43,7 +43,7 @@ E:y²=x³−137²x，[双惰第二除法](results/R1081-cm137-double-inert-integ
 
 ## 继续工作及旧记录
 
-三代理只建ref-free blobs，根逐篇审核后独立推送。待审：三vertical 5f46af6、指定CM p²伙伴复非零385cb5a及原cohomological整比较23529f6；新CW完整norm、真正深1全orbit及同调比较在写。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
+三代理只建ref-free blobs，根逐篇审核后独立推送。待审：指定CM p²伙伴复非零385cb5a及原cohomological整比较23529f6；新CW完整norm、真正深1全orbit及同调比较在写。不得把局部单位、复中心非零或条件桥充主目标。当前集中原E137 theta/CM unit伴随整量，以及原E389 mixed第二矩的非对角读数。
 更早CM−7 signed BF bad⇒0..5阶零、D8/−14 fixed reader、E225全译、E5625⊕E9、六指数、E57/K19、Chen固定zB等，均在前H/results及索引，勿重做；原返回缺口保留。
 Arb run46328398479失败、v22 run46267290603超时，未过终门，勿原样重跑；run/job/源hash/2255边界在前H。新数学执行先扫全账户jobs，输出不入git。
 执行端恢复立即两库真实pull并核README差异。**主目标未完成，继续研究，不等用户回复。**

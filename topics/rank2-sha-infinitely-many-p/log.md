@@ -254,3 +254,6 @@
 
 - 2026-11-30 06:21:52 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表原mixed p²q及第二Fermat矩。根核全四面/真正p-unit norm、两种共轭号与joint Chebotarev、p/q strict tester、全正式群log等距、μ|pZp整p、Dpσs恒等式、A_p精确阶及两槽依次下降，父点Artin偏移保全。核Matar–Nekovar原4.4并改正确书目；重整H且逐字存前卷。主目标继续。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开3b5cbd2eb06dd41a796f47a5ca96c7d8d6e9e854、私库5d9721eaaf01cf064e41708e071adba1cc47aa6f，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 06:21:51 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 06:28:12 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表真正three-vertical。根核Gaussian两奇完整计数及2V2、实际CM半权/137方向/原BDP坐标、RV原Th4.1范围；补Jacobi直接DFT证明d⁻¹标签/odd额外χ−4而不冒称已读Shimura原页。保Gaussian split两isotropic线及inert双p删除，非Hecke伙伴已知非零不充原低导非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开e0464824a91f65ebfc8baed6652706c0ac8bfab5、私库702e3b41ebb8ca1b9b6c80d68c36d7c5db8e5aa1，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 06:28:10 UTC；执行端均不可用，未执行成功。

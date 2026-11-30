@@ -425,3 +425,6 @@
 
 
 **R1084：原p²q混合点的全局p除与完整Fermat第二矩**：固定K−7，先用正strict/new-t FS杀Dq及DqDt，付Np=−(p−1)旧面的混合下降，得原DpDqY∈pE。真实e=p(p−1)的log(pE)=p m、Cartier零余类及A_p阶(p−1)/p依次迫M0=M1=0 modp；M1保全部j(a_i)父点偏移。尚未付M1非零或E389研究p无穷。 [完整证明](results/R1084-mixed-p-squared-fermat-moment.md)。
+
+
+**R1082：原theta源三个实际竖向参数的完整恒等式**：F1=f274、2F2−F1=f137、F0−F1=2V2f137；真CM水平2箭给F0−2F2=(〈κ/barκ〉^s−1)B137。一般theta测度/直接Jacobi全DFT保137标签、全部p单位域及同一物理伸缩；二阶等于2log〈t〉B′，尚未独立证非零。仅用2,7,137支撑的真实极化/heat相似不能交换两半格。 [完整证明](results/R1082-physical-three-vertical-theta.md)。
