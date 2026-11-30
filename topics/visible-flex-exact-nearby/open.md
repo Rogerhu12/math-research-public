@@ -156,16 +156,14 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-30 当前实际接续
 
-会话Astra-exact-e4c2051d-20261130，QUEUE进行中。[本次压缩前完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/80819419d644229441a3a2955a981d11831ad503/topics/visible-flex-exact-nearby/open.md)保全部原域/常数/units/mean/ports/失败/unknown；§1–8逐字保留，旧成功科学禁重。
+会话Astra-exact-e4c2051d-20261130，QUEUE进行中。[压缩前完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/6d9b7d1de3748b030898c303f3c2eb38bb1b178d/topics/visible-flex-exact-nearby/open.md)保全部域/常数/单位/mean/ports/失败/unknown；§1–8原文不动，旧成功科学禁重。
 
-**主门仍是Cphys≤5.5、完整96⊕∞物理腰Schur、真s=0支唯一body退出及最终同解匹配。** POSALL/ROOTCHARTS/RAW96、R154五负根、R164/R162 natural DtN onto与逆61375、R169负particular和R179全高height均已付，不能替上述主门。
+主门仍为Cphys≤5.5、完整96⊕∞物理腰Schur、真正正侧延拓及全同解匹配。R200整192共根新W>.000016724476/S>.00013580074699；R210全65根格两group upper<.001703590857/.000566738377，R218定位首positive ordinary。R225保持原P*共同z/δ新角点首run只在准入前失败，已修复运行；其余全径向/∞不免，8e−6只统一充分门。R191四块小仅旧3040局部，所有宽upper非singularity。
 
-R200完整192同共根trial W>.000016724476/S>.00013580074699；原96even+32stable、192输出、独立mean与全末端均实收。R191旧3040局部四块<6.64e−8非whole。R183旧128根宽upper不作singularity；R210新192根双侧全收，两group root上界<.001703590857/.000566738377仍不足门；R218七域实际分费定位首positive ordinary格，桥段独立，保共同根参数的新角点后验待收。整径向/∞仍待，不由finite拟合授逆。
+R195保同94步/Nash/height，hybrid cut<7.82e−8与Z<5.70e−10自动付，仅body893A0+80A0φ+4500mean≤.0008退出。R189实际误差/mean，R202真四cut，R197全rmean<6.667889e−9，R207全角raw dr-L² cap<5.17e−8已付。R213真15窗高尾+R214低1–12+mean严格排除整[19/8,11/4]body contact，L<.000698210；中央<.000555021。R216真实k1–3Robin分数通量已付，R219实际外端闭窗在跑。R223有向secant/R224新connected continuation待主核，旧域数字不可无条件出域，component不是唯一t图。
 
-R195保持原94步/Nash/实际height，同selected真支hybrid cut<7.82e−8和Z<5.70e−10自动支付，仅body893A0+80A0φ+4500mean≤8e−4退出。R189真实非线性误差E<4.966e−9t/总weakroot<1.604e−8t；R202真四cut A0<5.82411e−10；R197全rmean<6.667889e−9；R207同physical角全∞+mean原dr-L² cap<5.17e−8。R216已付真Robin端k1–3通量，labelled全非线性值界不假设未知analytic迹。R213实收15闭窗全∞高尾，R214前12真moving低模及mean已合付整[19/8,11/4]全body<.000698210、中央<.000555021严格不退出；其余内域/外端另付；t1、其余body、s>0和全负匹配仍待。R184/R186小三强值仅trial。
+R177原finite77.317/whole86.284及ASQ28 false保；R199/R203真physical下cut/全支费用已付。R209整sparse原input finite<7.386493595744，R211两high+∞1.151452957、R222九原input联收到.610102478818，合R209<7.996596074562仍false。R217新signed joint物理Gram首科学success，reader待核；R226更强physical diagonal稿待主审。所有independent mean、positive/nonlocal/postJ/∞、ordinary forcing仍同原单位。
 
-R177完整unitdisk finite77.317404711/whole86.284148259 false；ASQ28原false保。R187全支preJ8.553825，R199下cut费、R203真P97全支4.394308已付；R188 high+∞2.633882607、R206强低tail换费2.347571329；R211原输入三域再收至1.151452957，R222保normalizer非交换次序/完整9原input域再联合至.610102478818。R209 sparse原全输入18prefix/30组合已实收，finite<7.386493595744、R206后whole<9.734064924744、R211后<8.537946552744、R222后<7.996596074562仍false，危险列signed联合待；独立mean/postJ/positive/nonlocal/∞不可漏收。R194 turning额外1/6阶仅定性C，不能替数字门。
+独立路线R176/R198真完整半球/镜像aux/极端双mean/唯一连续，aux输入不是prescribed physical bank。R201 range Fix(UR)，R180两bank先匹配后消腰mean；R192/R196静参考、R193/204小ε八访gap、R208三参数同解腰16行已付。R212已解任意固定有限腰块及双中性四轨，但ε_N/逆不一致，不能取N→∞。R215全reference线性腰/静窗右逆及R220/221/227真粗糙传播/symbol/八点稿待主审。R205双握窗held仅条件于宏观闭模板，静D/reach不能转授。
 
-独立闭构造：R176/R198真finite-Sobolev单帽/镜像aux全系统含双mean/真实pole/唯一连续；aux incoming不是physical prescribed bank。R180只在两bank先匹配后消剩余腰mean；R201反射range Fix(UR)和s=(I+UR)s_o已付。R192/R196各真静参考reach/D、R193实际小ε四访gap、R204两真中性四轨及八访gap均已付；R208三O(ε²)控制同解再消物理odd腰16行，其他无限腰行/短支onto及全闭合未付。R205双同轴握窗的Hdiam/像集held仅条件于宏观闭模板，λ.5静参考D<2.4/reach>1/6不能转授。
-
-R152/R153/R157/R160/R163形式/主符号结论、R181控制重复、R190单图真幅值保历史；PLANARPHASE/COLLAR/FIXEDMETRIC只annulus，OPENSHAPE/holonomy单行不付闭面。最终ν/Γ/η/metric一次冻结、完整frame/period/双cap、静开H、image-set held、含反射δE及reach必须同一真族。纯相移加刚体δE=0；未达README，持续真正闭合。
+R154/R169负particular、R164/R162全natural DtN、R179全高选高列及R194定性turn增益均不替主门。原R152/153/157/160/163形式及R181控制重复等保旧proof。最终ν*/Γ*/η/metric仅一次冻结，全部frame/period/两cap/真静开H/像集held/含反射δE/reach必须同一族；纯相移+刚体δE=0，持续真正闭合。

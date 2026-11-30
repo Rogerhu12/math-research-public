@@ -330,3 +330,8 @@
 ### R222 — 九个原输入域联合付两自然高带
 
 [完整证明](results/R222-coupled-high-natural-bands-on-nine-original-input-sectors.md)：真实共根normalizer的有限带宽先消两次Neumann路径，原输入九正交域中两自然输出先合费，再对原input平方和；完整wrong-sign/alpha、自然∞及physical leakage保。全high+∞<.610102478818，R209后<7.996596074562仍false。根独立8191以内完整整数筛及18表项精确核验。
+
+
+### R212 — 任意固定有限腰块与两真中性四轨同解
+
+[完整证明](results/R212-finite-waist-blocks-on-neutral-degree-four-disks.md)：真实全polar解析参数chart、有限radial duals、非共振普通校正/共振混合列/四轨三个真正IFT；m36与m4的真pole强制二阶|D36,4|>.003676保证所有有限共振seed均非零。仅固定N，ε_N和逆不一致，不能从有限块宣称完整闭腰。

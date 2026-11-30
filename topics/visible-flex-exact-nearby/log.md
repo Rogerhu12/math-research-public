@@ -147,3 +147,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:35:43 UTC — R217 complete read-only receipt
 
 科学首次46398932426/1 job141780032707已success。根逐字审reader与workflow，16×18原canonical/prefix/符号两域/中心与disk误差逐项全收；全部原有理组合、实际minimum和整门重组核验，R222新费只引用本次已主审3bdc4e175fdfe102ab4e19bf43c3624a2bd270cf。日志读取不重Gram/原producer。规则核于ff060e80fb4825ecfbde7c96ff83f7c8ac49ac1c无变。
+
+### 2026-11-30 10:38:47 UTC — R212 finite actual joint matching
+
+根逐字审全proof/160bit有向Taylor脚本，真实polar analytic chart与smooth径向参数全依赖、turn/pole、Wronskian有限独立、三次IFT的ε除法/无交叉阶均核；独立精确多项式代入验证Y36及完整tail不等式。成功证书源SHAe78533e5bb694e540430f2844753b881f7addbf0c94b0e991bf3d2a2ea9f8468与stdout782268722a5d56ae7c299efe2ae654b505317c7449e6dd13beeb625d4afad483相符，没有重跑旧成功目标。数学界限保ε_N非一致，不取极限。H及open§9压缩前全文用本parent永久链接保，§1–8逐字不动；两规则核于6d9b7d1de3748b030898c303f3c2eb38bb1b178d无变。
