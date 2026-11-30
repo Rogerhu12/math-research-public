@@ -361,3 +361,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：同一旧非 core 循环域在所有 p^j 深度均不使 WC 类消失（2026-11-30）
 
 一次保护 P_m/X_m/Z_m 及真正 μ_(p^m) 余链中心，原旧 R 同时满足全部 j≤m 和每个 full-support order-p^j 方向。真实完整范数核 D 的两 x=σ−1 步具有 I/x²I=(Z/p^j)[e]/e²；全长 MS 配对将可提升 Selmer 像压到 (Z/p^j)P。故同一个旧 C 上整个 WC 限制核0，冻结其全 MW 的深除点仍保 X 满平移，无深度损失。各 faithful Sel corank1 未被当成点；只计真实 MW 的 r_i∈{0,1}，则 u=Σr_i 给准确 NM_C=p^jM_K+p^(j−u)ZpP。未知旧域合成仍不在断言内。 [完整证明](results/R1084-full-noncore-cyclic-layers-and-the-actual-norm-isogeny.md)。
+
+### R1082：D4 节点的真实单侧条件和完整辅助轴上的自由配对线（2026-11-30）
+
+两真实诱导 tensor 在共同四次域 F 上的固定字符完全相消，整 Shapiro 给 p 的 full 一槽/strict 另一槽。中心单侧 Selmer 是原 E 的真正 strict 子空间加一个非原 rank-zero 配对线；原维数论证仅用 Q_p，不假定 modp 的 MW 局部本原。K1 真辅助轴上对应 usual Sel 全层0，Poitou–Tate 将完整 relaxed 群同构到两组 singular 物理坐标。全群环的实际共轭及互反使 graph 为 diag(a,a*)、a*=−a，所以单侧模在每个 Z/p^n[Δ] 上自由秩1、指定 singular 值有唯一全局提升，与降层/核心限制兼容。尚未把它认作混合源。 [完整证明](results/R1082-physical-one-sided-selmer-and-the-full-paired-reference-axis.md)。

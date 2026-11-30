@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 6b520cd84e8b308014191e639ffff2a98a6356db；私库 780101dea9bea0aaadeb8ddde30096a7437fb518；2026-11-30 16:15:12 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 16:15:10 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 e97945cf79ba68da5825685afe3bb13fe9d3c969；私库 d6a64a380c636701e13d1702d5cbb9c3024bcea1；2026-11-30 16:16:41 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 16:16:40 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：实际 D4 / p³ 源与剩余非零
@@ -24,7 +24,7 @@ API读取（非pull）：公开 6b520cd84e8b308014191e639ffff2a98a6356db；私�
 
 [真D4](results/R1082-genuine-quartic-class-character-and-two-inductions-through627.md)：L=Q√−627p、K1=Q√−33；真CRT p≡627 mod2^a7^c137^e、p1mod3、(p/11)=(p/19)=−、χd(p)+。φ²=θ33θ−4且φ⁴1，ρ=Ind_Lφ=Ind_K1φ′，第二侧p真ordinary distinguished；ρ²整四槽1/χL/χ−132/χ19p。L-wild超尖、不混四genus p1mod11·19子列。
 [三角全Sha0](results/R1082-moving-cm-sha-vanishing-and-integral-four-corner-node.md)：Monsky/BT2逆解析rank0，BrF移动坏p全BSD加Ω/Mellin/#Sha平方给wholeSha[p∞]0；F0=L K1全usual各p层仅原E，627p·L(ad⁰ρ)/Ω137³单位。
-[第二域全周期](results/R1082-complete-unit-genus-period-on-the-second-inducing-field.md)真η=χ19p Norm、βp=p/(p−1)²、137全Gauss、全类数与Ω抵p；[两真辅助轴](results/R1082-simultaneous-actual-auxiliary-ring-class-axes.md)共ℓ inert两域/split I/aℓunit/S全裂，两C_p^b在F0不交、相应usual Sel全层0、完整ℓ+1 fiber母unit。原混合trivial槽未控。原627/四genus/p² companion的fullHall/整迹首位保前档，不作原bad必杀物。
+[第二域全周期](results/R1082-complete-unit-genus-period-on-the-second-inducing-field.md)真η=χ19p Norm、βp=p/(p−1)²、137全Gauss、全类数与Ω抵p；[两真辅助轴](results/R1082-simultaneous-actual-auxiliary-ring-class-axes.md)共ℓ inert两域/split I/aℓunit/S全裂，两C_p^b在F0不交、相应usual Sel全层0、完整ℓ+1 fiber母unit。[实际单侧Selmer](results/R1082-physical-one-sided-selmer-and-the-full-paired-reference-axis.md)：两诱导整tensor=Ind_F(νμ)，p真full一槽/strict另一槽；中心是原E strict加一个非原配对线。K1全辅助轴的零usual给relaxed→sing同构，真c及互反迫graph B=diag(a,a*), a*=−a，故整个单侧模为Z/p^n[Δ]自由1并唯一升配对线。原混合trivial槽未控。原627/四genus/p² companion的fullHall/整迹首位保前档，不作原bad必杀物。
 
 原L=Q√−2限定scalar/full137Gauss范畴；双端真Teich Z使B=T_L,3(PZ)、P_t/λ0≡−tB。参考L0=√−274全期unit。[双支R](results/R1082-integral-two-branch-algebra-and-primitive-complete-period-dual.md)沿O′/p粘、conductor pO′²，L0生成dual、H_L∈R且h0=0/h1=B/u0。
 [proper本原](results/R1082-proper-three-edge-heegner-primitivity-and-common-negative-twist.md)：M=R²、M[t]=G_t(N)M饱和、残底两middle箭E[p]；f′=πχ−1096/K′=√−959完整Pic迹残2P_old单位，共负L′非零。
@@ -47,4 +47,4 @@ API读取（非pull）：公开 6b520cd84e8b308014191e639ffff2a98a6356db；私�
 
 [同一旧R全部深层](results/R1084-full-noncore-cyclic-layers-and-the-actual-norm-isogeny.md)：保护P_m/X_m/Z_m与两个mu_(p^m)真余链中心，所有j≤m/full-support旧C，H(R,j)=(Z/p^j){P,X,Z}。整D=ker fullNorm，I/x²I=(Z/p^j)[e]/e²；真实split/norm局部Kummer使MS image⊂(Z/p^j)P。于是同一旧C wholeWC限制核0、全M_C除点无层损失。每faithful Sel corank1，真实MW rank r_i只知0/1；u=Σr_i给NM_C=p^jM_K+p^(j−u)ZpP，未以Sel代MW。
 
-三代理仅ref-free源，根全审单条推。待审整compact regular lift；几何Betti低角、通常p线、136固定群字及实际惯性投影；算术真Shapiro/PT、Kato、wild formal、整Soulé和实际Miller读数。**主目标未完成，继续，不等回复。**
+三代理仅ref-free源，根全审单条推。待审整compact regular lift；几何Betti低角、通常p线、136固定群字及实际惯性投影；算术Kato、wild formal、整Soulé和实际Miller读数。**主目标未完成，继续，不等回复。**
