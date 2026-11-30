@@ -75,3 +75,9 @@
 - 新ordinary链从真实n(TF*)六系数及recurrence费，经过Qph/eC完整平方差，接一般HB三点向量与RV，保HB²/δU及未商实际第1/5坐标。中心消去全部δt/δS/δJ/δR/δK显示，得16kSB²+4Rcal kSB+Rcal²；Rcal只旧A逆定义，原图再付款ξ=4kSB/Rcal。没有倒n0/n1/qn或未知位置头。
 - geometry全文332并核canonical唯一引用变化、08eb §§1–4/6314 §§1–4.1及刚审a645/4ea/a0ac；独立展开TF*、两平方差、D5坐标和两R图权，无阻断。Rcal'=θRcal、kSB'=θkSB、ξ'=ξ，全常数二次及全部nil/∞保；不把常数环境自由2误称整个临界商自由2、不宣位置核心空性。0数学程序/import/AST/pilot。
 - 4129已实际push be800354d4b4932b2bde163fe01c586466e9ca9b；最新真pull/read5140cd0e1eac760f1ede5c64df927e1a4d20ac1a于21:35:33.217897UTC，两README未变。全C40字段新完整输入只静态准备；真N2新四次7500、四邻总和二新二次4c001与更低中心位置8ef214全原链继续。普通ISP仍开。
+
+2026-12-01 05:45 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4131纯稿4c00165d90364e2dd2f443de877fddaa2ed9e43b，17095B/717换行 SHA256 a271f286b0ab33a48fe37ee19aaa8e931717709efaae6e93670a079a07298ad2。新面准确ΣUi−4m0，非原三邻u0/K0或全图恒等式；T=4J0+2Mω(r+1)及Pw普通恢复μ，保全部定义费。真正原N四基给L*/Q*，原二三矩与Nzero返回二次Gram必要式，无未知头逆。
+- root全文717逐式手核：从完整D/τ重导N四基所有条目、L*/Q*与2304正乘；对照3d5、a8ce、原conic、完整weighted trace恢复，复核(D,t,ρ)=(-1,2,1/2)全部mean/trace、TN−60及非零−269301/256。七F的Hodd/平均/矩/ω逆、三PN/weighted第四块、Nzero与完整M三根反向逐项核，固定有限差商保全部nil和原g/K/位置。
+- literature全文717并独立重建见证D四列，直接四mean0、τd²88/τd³688/τ(dDd)808/TrD³288/weighted edgecubes2080，故TN−60、τP−120/Etr0。J/L/Q数值及全二次见证、§8–11七值反向/普通逆/全部根手核无阻断；0执行/import/AST。只给原两mean参数曲线约束及该新整面的七值呈示，不作原位置实现性、有限性或排空结论。
+- 4130已实际push944b0ef2b44dc82c62904302f3d50632a9e54862；最新真pull/read11b0e9b9d19ee0ca10c776585cf86d48ee075ff1于21:38:05.244201UTC，两README未变。新N2四次canonical b1411d5已root/geometry全审；原中心低源ba57仅排版/标量消歧，排队推送。全C40字段新source1ee174/input未完，严格未登记/未执行；普通ISP继续。
