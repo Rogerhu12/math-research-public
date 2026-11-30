@@ -65,3 +65,4 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 - **145同g修复后继。** [全部源参/预算](computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json)和新workflow/request普通main触发；仅调用处取原packet[optimization]内容再挂tag，解除重复键，原143全部文件不改。3家原18/9+9/207/21、初g/物理逆/几何与预算不变，无额外准入；实际run/PID及数值待原回报。
 <!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 3eae724250598cf0f133a4e2d2f9086e04209c89
 <!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull 19745342d90660bb6742ba117252c0957c6808ea
+<!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull d670158b2f251bedfec5b5d8f7e8f3cf1b03532e
