@@ -1,0 +1,82 @@
+{
+  "schema": "completed-old-eighty-eight-derived-relocation-inventory-journal-sharing-v1",
+  "basis": "903d0f1b04531b6e8744df3a55a146bb2c947651",
+  "reader": {
+    "role": "restore-complete-inventory",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_relocation_inventory.mjs",
+    "name": "restore_completed_relocation_inventory.mjs",
+    "bytes": 1362,
+    "sha256": "da6b1995f9e4af6528130787e99e96cd09813bffbdba3a02bb912813ff7d74ce",
+    "git_blob_sha": "81a0b0e1d8390afdb8a4fbbfd01cc28df17a8a75"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-old-derived-readonly-relocation-r1-inventory.json",
+        "bytes": 58136,
+        "git_blob_sha": "d82be571944e182b0e2951f5fdcf649b7320690d",
+        "sha256": "9d549d7cc754678554605fd0a95f590ed72c9eb823b64294143f4177c523004f"
+      },
+      "new_note": {
+        "role": "same relocation inventory with shared complete per-file receipts",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-old-derived-readonly-relocation-r1-inventory.json",
+        "name": "2026-11-13-strong-old-derived-readonly-relocation-r1-inventory.json",
+        "bytes": 18591,
+        "sha256": "505a32734ecf224d56e6ba76ded98d25262e60d118f7df0e11a7f882c110b9bc",
+        "git_blob_sha": "ecdb1176afa1f81ca719a722863ed45227d21361"
+      },
+      "canonical_source": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-old-derived-readonly-relocation-r1-receipt.jsonl",
+        "bytes": 47188,
+        "git_blob_sha": "ab58bdc35d3ea05ee81c67afefeb68c3745c44cf",
+        "sha256": "7764d240320920134ef28e6e221d7c1859958f9784cf6e4355b608e53eb980d4"
+      },
+      "source_snapshot": "903d0f1b04531b6e8744df3a55a146bb2c947651",
+      "original_note_inverse_sha256": "9d549d7cc754678554605fd0a95f590ed72c9eb823b64294143f4177c523004f",
+      "full_lexical_inverse_report_bytes": 58136,
+      "completed_operation": {
+        "published_note": {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-old-derived-readonly-relocation-r1-note.md",
+          "bytes": 2396,
+          "git_blob_sha": "872edc0570e13dd4b4b2708ebb611fd71c3a254c",
+          "sha256": "2e080475dc46adce61f598d6e5aa674c4f8b57b5d1060d7f39e9b9c5c5739fe6"
+        },
+        "resource": {
+          "path": "topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-old-derived-readonly-relocation-r1-resource.json",
+          "bytes": 1127,
+          "git_blob_sha": "d0a91b6d5495bf4a3c02af268ecf3c424ecffe2b",
+          "sha256": "b1b4d14a320a5568fc10c2c6f53fd133bc1c67790fdfb273270f5b29761f89ef"
+        },
+        "producer": {
+          "path": "topics/visible-flex-larger-amplitude/computations/relocate_completed_old_three_derived_readonly.py",
+          "bytes": 9603,
+          "git_blob_sha": "5a2bd1943f1a441b94f872cae4593db46d8c576c",
+          "sha256": "20605d42d42c095bc056edd3b657bc5a903aeb2fffbd1cf76d9e77175b7ab533"
+        },
+        "owned_exit": 0,
+        "groups": [
+          [
+            "m28-q122-r1",
+            0,
+            null
+          ],
+          [
+            "q106-newg-packet-r1",
+            0,
+            true
+          ],
+          [
+            "q098-newg-packet-r1",
+            0,
+            null
+          ]
+        ],
+        "files": 88,
+        "bytes": 72377249
+      },
+      "bytes_saved": 39545
+    }
+  ],
+  "net_topic_if_all": 38183,
+  "scope": "All 88 ordinary storage-relocation rows equal the published readback journal in order after omitting two receipt-only fields. All three original completed producer groups, exact argv, sources, numerical status, hashes and independent readbacks remain. The original manifest binds the earlier 67190-byte pre-lexical inventory. This operation reconstructs the complete current 58136-byte inventory. No scientific data or executable source changes."
+}
