@@ -251,3 +251,5 @@
 - [R1116](R1116-a-finite-spherical-cone-with-two-area-corrected-physical-returns-and-a-recessed-marked-grip.md): 有限R=2真实完整球cone/双面积修正返回/外凹固定握；宏观管/幅/全材料弦均付，full Gram未付。
 
 - [R1121](R1121-the-fixed-positive-disk-forces-the-old-sphere-and-a-bending-flat-grip-disk-returns-to-the-same-mixed-sleeve.md): 原正杯固定开握的实际全域精确刚性；换真平盘大握/活动rim后同一mixed sleeve与完整出口/面积接回，余角行未付。
+
+- [R1123](R1123-full-marked-cap-Sturm-tuning-on-a-thick-spherical-core-and-the-nonlinear-flat-rim-constraint.md): 真四段Sturm满位置/帧核及其圆平rim非线性不可积；有强C²差商的范围，不排纯连续族。
