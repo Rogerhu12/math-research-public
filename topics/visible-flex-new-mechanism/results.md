@@ -529,3 +529,7 @@
 ## R938：真实无限角谱与不经位置 FFT 截断的完整实体
 
 完整构造 [R938-infinite-angular-curvatures-and-direct-Cartesian-material-angles.md](results/R938-infinite-angular-curvatures-and-direct-Cartesian-material-angles.md)。零径矩的 Poisson 角尾满足完整两条 Codazzi、保同一轴及两开硬领；固定尾的复极点不能被其余控制项消去。任意真实角直接传播位置、架与角一二导，径向共享0/1/2数据定义同一C²实体，不再以有限 Cartesian Fourier 替换。初始轴取真实run46335007763的独立位置1.37e−8/架6.04e−8近解；该轴仍非连续根。整Gauss/位姿及四整壳实际求解随本提交运行。
+
+## R935：1040 整径胞已严格排除周长保护参考
+
+完整实际推论 [R935-the-circumference-material-fails-the-prescribed-hard-rim-chord.md](results/R935-the-circumference-material-fails-the-prescribed-hard-rim-chord.md)。run46334641502 / job141572057981 的有向硬弦比较在摆幅 π/4 给相对度量下界严格大于1/64；原固定 b9d7313e… 即使不要求嵌入或reach也不能满足真实两硬端及η≤1/64。不迁给后续新材料。停止该输入的所有新优化，已有有限状态与失败原样登记。
