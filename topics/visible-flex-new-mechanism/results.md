@@ -509,3 +509,7 @@
 ## R937：真实六步的全侧嵌入判据与连续空间核
 
 [完整充分定理](results/R937-a-global-polar-height-graph-for-the-accepted-moving-surface.md)使用同一个 $\lambda$、真实极角及 $H=z-\lambda r$，以整侧正Jacobian与绕数一证明单值图；原腰、折翼、静帽和上下反射逐项拼成闭嵌入。与真实全混对及held结合后才可引用四标记的严格刚体商结论。新两个公开核独立读取六次接受的完整实体、全部旧场/新样条/终带原函数，分别查全空间混对/held和整侧图；同时包原二进节点确定的C²连续原函数与有限SciPy误差。原旧15加1/32证书不代替本输入，尚未授全部门通过。
+
+## R935：同一固定材料的两条曲线与硬端弦
+
+完整证明 [R935-two-material-curves-and-the-fixed-hard-port-chord.md](results/R935-two-material-curves-and-the-fixed-hard-port-chord.md)。两正积分 H、J 与相反角摆幅消去总剪切角，给任意核心嵌入都必须满足的相对 Gram 下界；真上下硬圈误差显式有界。对 frozen SHA b9d7313e… 的公开有向积分随本提交启动，尚不预报排除结果。
