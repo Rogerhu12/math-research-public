@@ -345,3 +345,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：真实中间两极、Gaussian genus 与固定 11-邻边（2026-11-30）
 
 完整中间常数和二次旗矩可写为真实分歧 CM 两极及 determinant 项的整 p 差。固定 n=11 后，实际有理四元数 Y/p 把研究素数的分歧邻边搬到固定 12 条 11-邻边；p-框 determinant 为 11，全部 137 下降标签按 a↦−a 真置换。原 P 的每个 n=11r² 项同样搬移，只增加明确的偶长辅助路并保留原多重性、框与相位。Gaussian self-twist 选择原半包，未提供独立第二个零式；仍需完整投影后有号和在无穷 p 非零。 [完整证明](../results/R1082-ramified-middle-poles-and-fixed-eleven-edge-transport.md)。
+
+### R1082：固定负二完整包的远端生成元变化（2026-11-30）
+
+真实两步 cyclic generator 的变化给完整有序异邻发生算子。保原 2-type、137 全 Gauss 权及全部同平方类投影后，三条 old 的全周期精确为零；唯一 companion 的系数至多损失一个 p，而其完整发生周期是原 P_L^τ 的单位倍。因此 vλ(t_p)≥2 时所有合规变化都有相同的 far 首格。未把共同值说成零，未允许逐孤立 137 权改标，也未扩到未经核验的 V1 平方类。 [完整证明](../results/R1082-fixed-minus-two-complete-far-generator-change.md)。
