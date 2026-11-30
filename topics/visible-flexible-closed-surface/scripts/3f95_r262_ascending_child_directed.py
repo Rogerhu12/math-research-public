@@ -231,6 +231,8 @@ def complete_spline_tables(path,x,shape,base_path=None):
         if spans!=64:
             if attached:raise ValueError("Unexpected additive ancestry on a plain position")
             return tables,None
+        end=Q(str(z["physical_support_end"])) if "physical_support_end" in z else Q(15,16)
+        if end not in (Q(15,16),Q(1)):raise ValueError("Unknown actual position support end")
         if not attached or base_path is None:
             raise ValueError("A 64-span increment requires its actual 32-span base position")
         base_x,old_shape,base_coef,_,_=field_data(base_path)
@@ -245,7 +247,7 @@ def complete_spline_tables(path,x,shape,base_path=None):
                 raise ValueError("The retained 32-span parent is not a plain physical field")
     knots=nested.knot_vector(spans)
     controls=x.reshape(spans-1,-1)
-    forbidden=[i for i in range(spans-1) if knots[i+9]>Q(15,16)]
+    forbidden=[i for i in range(spans-1) if knots[i+9]>end]
     if np.any(controls[forbidden]):
         raise ValueError("An active increment crosses the protected late segment")
     original=spline_tables(base_x,old_shape)
@@ -254,7 +256,7 @@ def complete_spline_tables(path,x,shape,base_path=None):
     comparisons=check_additive_controls(base_x,x,combined)
     return combined,dict(
         field=base_sha,coefficient=base_coef,base_space=old_shape,additive_space=shape,
-        protected_begin="15/16",unchanged_outer_radial_control_rows=len(forbidden),
+        support_end=str(end),unchanged_outer_radial_control_rows=len(forbidden),
         exact_scalar_comparisons=comparisons)
 
 def check_additive_controls(original,increment,combined):
