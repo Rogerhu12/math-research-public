@@ -101,3 +101,9 @@ Run132的17科学件、10控制、完整request/parameters/delivery已逐文件�
 125三家全部原预算真实返回且science exit0：18训练、9不变冻结+9固定g独立refit、207相21整网。末relative g flux/balanced/normal=.0535432377/.0622700055/.0687393423均失败；仅normal有限法弦和II按整初像D上界9.676848200835243得归一化.0300430307/.0300678013。原Dmesh9.5973362、held/D .22758、grip/D .20839和有限PL全E3分别保；全连续reach与全部完成标准未付。原normal末系数未公开，不能从哈希重构或由132反填。此前publication58末条仅因199999474+14636超题容量未推；本条在完整数据可逆表示后正常提交。
 
 本条公共Actions真实CLI pull于2026-11-30T00:34:05.610208+00:00至6c2c195aeb5361ac4214b43868f87264a8980bf3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 run123-original-official-terminal — Astra-larger-e4e2a2bf-20261126
+
+Run123 source bf38a773f8bd3be78e28aed3cd0d2578dcba3237/run46292713295/1三官方job141439718857/141439719168/141439719174于00:05:15–16Z取消。最后完整primary中三coordinator及九coarse PID真实，但只有summary.json，0/18、0/9、0/207、0/21公开返回；全十二最终退出均未观察。保原96源/原预算/首读/三整note身份，不从host cancelled推导science exit或数值。旧运行footer撤下，真实最后读取仍保原primary与本终态。
+
+本条公共Actions真实CLI pull于2026-11-30T00:34:09.301480+00:00至e2e385df54c21e1f187595ecc7e4daac35b46134后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

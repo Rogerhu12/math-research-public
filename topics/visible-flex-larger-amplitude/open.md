@@ -105,7 +105,7 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 120官方20:26:55Z取消，13/18和全部未返保原[终态](notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json)。121官方22:50:02Z取消，仅12/18、9粗exit0；122官方23:08:51Z取消，仅middle03/04/05、3粗exit0。两者均0/9冻结、0/207末相、0/21网，三协调器退出未知；其余既终run失败/未返保完整原记录。
 
-123完整R987/R991新源参本条正式ordinary main推送触发：96科学输入（95Python+31370B唯一参数）、17控制、三家各3真粗种子选本家原score胜者再原1/2/3层、总18/9冻结/207相21网。真实四affine肩、固定N1024、两强末端补偿/四物理三角残差，所有旧全g/II/法弦/整网仍留；已修两处重复EXTRA初种子slice，旧prepared身份保delivery。实际run/PID/首读和96源绑定以即将出现的官方run/各原note补记；未返不称成功。各level原数值预算不缩；完整中央g和全像tube/embedding仍独立未付。
+123原96源/17控制/3家完整18/9/207/21预算实际run46292713295/1，三job于2026-11-30T00:05:15–16Z官方cancelled。三主和九粗确已起，最后原note只summary.json；0/18阶段、0/9冻结、0/207相、0/21网公开返，最终各science exit未知。完整终态notes/2026-11-30-run123-strong-end-affine-annuli-official-terminal.json保全部身份与未返，不假装完整g/几何失败或新parent；继续不同实际完整域。
 
 118原四实体×三级60报告84整网现官方cancelled（18:16:12Z）；前两级40报告56整网实返，第三层及全部child退出原因未知，见[完整终态](notes/2026-11-29-run118-four-island-sphere-original-terminal.json)。理想R945/949比较像和局部负肩不替其实际有限场。R1005真直边定位旧初相g/II跨段差分机制；124本条以同一位置真导数及原独立g*完整启动四家原全60/84，不以零相自比掩盖失败。逐层先做原零相全native/doubled；实际run/PID/整绑定以官方首返补。当前移动节点取整与42步cap逆不授精确全时强C²，后继增量定节点与真隐式foot须另付。
 

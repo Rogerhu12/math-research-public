@@ -29,3 +29,5 @@
 - [Run135完整原预算整数幂修复](../computations/run135-concave-grip-and-cartesian-closed-torus-delivery.json)：完整4×3层60报84网；只修底数dtype，原128历史原件保留。
 
 - [Run125完整官方终态与真实归一化半径](../notes/2026-11-29-run125-two-height-spheres-official-terminal-and-normalized-radii.json)：原全预算齐；normal有限几何部分过线，三家固定g仍失败。
+
+- [Run123完整官方终态](../notes/2026-11-30-run123-strong-end-affine-annuli-official-terminal.json)：三job取消、九粗已起；原预算各项未返及科学退出未知完整保。
