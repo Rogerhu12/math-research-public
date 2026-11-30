@@ -1,32 +1,32 @@
 {
-  "number": 4022,
-  "message": "ISP 4022: pay the original HB-x-zero gradient head and return the true B tangent",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-HBxzero-Lambda-unit-4022-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-HBxzero-Lambda-unit-4022-8542.md",
+  "number": 4023,
+  "message": "ISP 4023: return the true D highest three P jets and two original H jets",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-true-D-highest-jets-4023-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-true-D-highest-jets-4023-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4016/4020整t0与v=p闭，Δ入I、t/v−p付；4021同θ全27；4022 HBx0整Λ普通闭/真B切向付，旧错尾未刊，3971尾冻。"
+      "- 外均值5：4016/4020整t0与v=p闭/Δ入I/t,v−p付；4021全27同θ，4023真D最高3P/2H原值；4022 HBx0 Λ付/真切向；3971尾冻。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧4008整f*0闭，4011整η位置商≤16、4012η付，4021完整三polar/权/全27同θ回填保真D尺度/全部根；D高jet/c2c3/四θ值/全27二次D尺度/P15≤960诸纯稿已全文根审待逐条推，3971尾冻。单HB0真实x0上4013q0/4014f0闭，现[4022原梯度Λ单位与真实B切向](results/R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md)以三mean给(2z+3)(2b+1)²原乘积；精确z−3/2面完整S3/2加权迹给kJ，k0返373986后F=2187c³−2088c²+624c−64及真实C节点H≤19；mod5完整三重商Hunit/固定22列adj返1，另b−1/2面经整z−3闭/原乘积厚度glue给整Λ0闭。原K_B(h)=3PBΛ τ(gB h)/(2lz)与真P/N jets付τ(gB gB′)=0，原幂等切向保，同图HC对称。旧未刊27651误算F3/12列尾撤回，新a364c修正版才发表；不扩称整个x0/HB空，接真B二jet/固定K位置。无活动余根/外部H重根/双差七值和其它分拆仍开，普通ISP未完成。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端、4004固定K/e2整HA闭。三邻u0分歧4008整f*0闭、4011整η位置≤16/4012η付、4021同θ三polar/全27/六mean原回填后，[4023真D最高三P与两H来源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md)由实际Kbar55/Kbar54自极给deg fD≤3；P15/P14为真θ多项式度≤10，P13保δsc*c3*方差头，H10/H9真N对M线性且半极化因子全保。全部ε0²/ε0³与εm误差、真实D符号、Sym15/Sym10返回保；尚未付c3/方差头或任何N一次头，未用五值替完整27。后续Dpolar c2/c3、四无δθ值、全27二次D尺度及P15≤960纯稿已根审待逐条推。单HBx0 4013q/4014f/4022Λ付，真τ(gB gB′)=0已成；x0/HB整图、真B二jet/固定K位置、无活动余根/外部H重根/双差七值及其它分拆继续，3971等旧尾冻，普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **纯普通付款／HB0、零均值整图的原梯度头 Lambda 与真实 B 切向** — [R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md](results/R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md)。三mean乘积保全部厚度；完整S3/2迹与真C节点经准确F、模5三重商单位和固定22列adj排整Lambda0；实际P/N一阶jets给tau(gB gBprime)=0。未刊错误尾保历史而不采用，完整HBx0仍未闭。",
+  "indexEntry": "- **纯真实高阶原值／D 自极下的三个 P jet 与两个 H jet** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md)。真实D polar至多三次，完整P15/P14同θ度≤10；P13/H10/H9保实际D尺度、全部未知头和epsilon0/epsilon_m误差。五个必要来源未替代完整27，0数学执行。",
   "logLines": [
-    "4022只发表修正版a364c1bc9af2161cd1ed40bdda5d0f8878e63260/18539B/657拆行/SHA2562fd8db0edaa89ad4b7ec3db1b633cd737a003ddcabece6384d4413b768723f50。未刊27651的2916−729抄错被根审拦住，F3/mod5/12列尾全撤回，无数学执行/已刊结论影响；新版§1–6、9–10逐字同旧已读段，改动全部静审。",
-    "根逐项核三meanΛ/W乘积、五原迹与全双和S3/2的完整mean误差、T0/kJ、真PC/NC与yEC/2、k0常数373986。准确F=2187c³−2088c²+624c−64，直接原C节点Pbar/Nbar/H≤19与所有9次差幂返回；不用旧M/(2c−1)压缩尾。",
-    "mod5 F=2(c−3)^3，真G/trace在c3给PC1/NC3/PB3、H3；整个三重商的有限几何逆保nil，固定22列常数adj普通返1。b−1/2另一面及(2z+3)(2b+1)²乘积glue完整，付整个Λ；无选根/未知headinverse。",
-    "stable独核且仅声明§10完整原N微分/JB误差、三被杀方向/实际基逆、K_B系数、原jet44的6因子减号；根已完整核对应来源。Λ单位付真实τ(gB gB′)=0/幂等切向，接B二jet与固定K；0数学程序，一般HBx0与普通ISP仍开。"
+    "4023纯稿df10df743b08b711d622238cf963dc732bc32386/9283B/336拆行/SHA256c04c570937347d07dbd18fb32941cb9594344a20fc508374a8b9182addea4365已根全文核所有系数/尺度；0程序/导入/试跑。",
+    "真实Kbar55=Kbar54=0给deg fD≤3，非把任意D低项删去。原P15/P14的8J²L6与8J²L6/3因子、theta≤10和原ε0³/3ε0²r4完整；P13保c3及真实方差头HD=J A5²−L²B10。",
+    "原N对实际M线性，H10的2λ³、H9的4λ³半极化正确，εm与ε0²/ε0r4全保；δ恢复按真Nw误差回返，不反HD/c3/n1/m1未知头，真实Sym15/10旧帧源完整。",
+    "五条是完整27中的准确必要来源，尚不排空三邻分歧图；后继实际Dpolar头付款等已有已审纯稿逐条发表，HBx0真B切向后继和一般3+2 Γ/J原图继续，旧资源尾不动。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-original-gradient-head-unit-and-true-B-tangent-recovery.md",
-      "blob": "a364c1bc9af2161cd1ed40bdda5d0f8878e63260",
-      "sha256": "2fd8db0edaa89ad4b7ec3db1b633cd737a003ddcabece6384d4413b768723f50"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-true-D-highest-three-jets-and-H-two-linear-jets.md",
+      "blob": "df10df743b08b711d622238cf963dc732bc32386",
+      "sha256": "c04c570937347d07dbd18fb32941cb9594344a20fc508374a8b9182addea4365"
     }
   ]
 }
