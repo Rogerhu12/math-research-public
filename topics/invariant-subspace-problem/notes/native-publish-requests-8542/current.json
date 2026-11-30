@@ -1,45 +1,35 @@
 {
-  "number": 3956,
-  "message": "ISP 3956: preregister first complete nine dimensional N1 leading zero target with fifteen original sources",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-head-zero-nine-first-3956-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-head-zero-nine-first-3956-8542.md",
+  "number": 3957,
+  "message": "ISP 3957: eliminate original rho by all sixteen highest sources and prove relative trace finiteness without special R",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-unit211-sixteen-P-relative-trace-3957-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-unit211-sixteen-P-relative-trace-3957-8542.md",
   "hLines": [
     [
+      "- **执行环境：**",
+      "- **执行环境：** 05:20 UTC终端仍不可用；Actions真pull/push续，每次核两README；恢复即回本地。"
+    ],
+    [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；h0/c0、Xi0/Y0已闭，e2两端首算102.217s实返固定目标待结果。[3956 4+1头零九维FIRST](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md)0次登记；15/135真原列、固定1、qX/qW及实际DEN全返，120s/1GiB。一般u0四维续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；e2两端实闭待结果，9维首算待读。[3957全16P](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)不用特殊R，固定K逆行+13次整数DAG普通消rho；闭迹每chart84生成/残域长27，物理开部只quasi-finite。一般u0四维/4+1开头继续。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5单5已闭，余六分拆；4+1整p0/q0已闭，原N1/EB及头零整个9维模型已刊。3956[十五原来源/135列FIRST](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md)0次登记，全部原值先成，首一qx/qw完整厚度、每列实际双余商再QQ目标1，最后十五NUM/DEN乘回已付Dclear；不得以rank9替代ordinary。一般Hline非零图新15源输入静备，未预付头零或一般4+1。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0已闭；exact-e2两原R端点3954实返固定q²S20待结果，一般R仍开。[3957全16原最高系数](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)不借R/q(R)=κ1：真实K逆行配普遍13次整数短除给U³六系数ordinary1，rho精确消去保全16来源；闭迹代数每chart84生成，残域含厚度长≤27，物理unit开部仅拟有限，不称全位置有限/空。一般u0完整4环境与双差非零七值继续。"
     ]
   ],
-  "indexEntry": "- **新FIRST登记／4+1 N1头零完整九维代数与十五原来源固定1** — [输入](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md)、[源码](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542.py)：22137B/SHA6d1acc7c、输入12068B/SHA8c7ad814；root全静读0执行。15真P/N/mean先成，完整J3/49×真EB首一三次，135列逐条在QQ(x)[w]返qx/qw实际余商，再固定QQ目标1；全15原分子/实际den最终普通回乘，仅原五线性单位分母。120s/1GiB/外135，不取w根或norm，不预称空。",
+  "indexEntry": "- **完整纯推进／不借R的原全十六最高系数rho消去与相对迹有限性** — [R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)：真实双点一jet与L′完整，K⁻¹Yg给u(q)=0/u(U)=g(Z)旧unit。六cube系数的普遍13次整数下降配固定K逆行直接ordinary1，无新非恒定分母消rho且保全16源；最高迹方向无Proj点，固定36×240整子式理想满射给每chart84生成，逐残域长≤27/局部27。实际trace单位开部只quasi-finite，Artin基才给总长；三次尺度全覆盖界81，五原chart/非约化厚度保。0程序。",
   "logLines": [
-    "3956首次登记九维sourcecb5ba0be/input054e6a6c，root全689行源/338行输入静读，0import/AST/pilot；模型3955纯证明已刊。",
-    "全15真实原值包括七真零标签，qX=J3/49回N1、qW=zEB/(2x−1)回真EB；九维全根/重复根、135列实际qx/qw余商全返后才扫目标1。",
-    "所有主元仅QQ常数；固定全135列，成功仍需15 RAW实际回乘1及NUM/DEN清回Dclear，分母仅x,x−1,2x−1,3x−1,7x−4旧付款，不倒w/未知头/norm。",
-    "同120s/1GiB/外135含所有imports/原定义/全部回代；未返不称闭。e2两端3954实返固定q²S20的40边原9+Phi结果另记，一般4+1与普通ISP未完。"
+    "3957全16P纯稿b2287363全文root静读，固定ℓK、13次权下降、全16理想等式、最高cube/u排除与84/27模论全核；最终8b90de5e只明确B为Q代数并补换框架普通差式。",
+    "以weight(ci)=1+10i−i²，C3i中ci³真头1且其余权严格低，度13全部普通短除；固定K逆行ℓc=1直接给1=ΣBiC3i，rho−rho*=ΣBi P3i，完整16反向等式保。",
+    "任意原几何残域最高Fν³−θ(Fν³)U³仅ν0；全16cubics度7固定36×240满射，普通右逆给B^84→T，先真有限后局部Nakayama≤27。",
+    "一般trace-dependent单位局部化只保拟有限/纤维长，Artin才保总长；gamma³=rho*完整秩3界81与原Frobenius27区分；五原chart含∞，未宣布一般R/ISP完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542.py",
-      "blob": "cb5ba0bee679edbb4f2da0d00bd3f416d7741b97"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md",
-      "blob": "054e6a6c1b3a4ebae0c25b7ccec98af504ea037d"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-four-plus-one-N1-head-zero-whole-nine-first-request-8542.json",
-      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-four-plus-one-N1-head-zero-whole-nine-3956-first\",\n  \"source\": \"r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542.py\",\n  \"input\": \"r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md\",\n  \"sourceBlob\": \"cb5ba0bee679edbb4f2da0d00bd3f416d7741b97\",\n  \"sourceBytes\": 22137,\n  \"sourceSha256\": \"6d1acc7cabbb8a6e78308f286922692396eca925da1331afa871396773ffd25b\",\n  \"inputBlob\": \"054e6a6c1b3a4ebae0c25b7ccec98af504ea037d\",\n  \"inputBytes\": 12068,\n  \"inputSha256\": \"8c7ad814685a3a8c6daca6cd749843eb1483a4161343cfffbd39dd75b5208560\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"modelProofBlob\": \"317b6542f9e416f1a94c50f06bdd8cff3832e07b\",\n  \"scope\": \"entire rankH5 unit four-plus-one true N1 leading coefficient zero face\",\n  \"fixedTarget\": \"1\",\n  \"coefficientAlgebra\": \"(QQ[x]/(J3/49))[w]/(true monic EB cubic)\",\n  \"wholeAlgebraDimension\": 9,\n  \"originalSourceCount\": 15,\n  \"originalColumnCount\": 135,\n  \"allOriginalPhysicalSourcesFormedFirst\": true,\n  \"allColumnsBeforeTargetScan\": true,\n  \"allActualQXQWCofactorsOrdinarilyReturned\": true,\n  \"actualFinalDenominatorsReturned\": true,\n  \"allowedDenominatorFactors\": [\n    \"x\",\n    \"x-1\",\n    \"2*x-1\",\n    \"3*x-1\",\n    \"7*x-4\"\n  ],\n  \"noWPolynomialNormOrNewHeadInverse\": true,\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsDefinitionsOriginalSourcesAndAllReturnsIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md",
+      "blob": "8b90de5ef98117f1e1ebaaebaae21cb070d203b2"
     }
-  ],
-  "firstRun": {
-    "stem": "r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542",
-    "invocation": "ISP-8542-20261130-four-plus-one-N1-head-zero-whole-nine-3956-first",
-    "sourceSha256": "6d1acc7cabbb8a6e78308f286922692396eca925da1331afa871396773ffd25b",
-    "inputSha256": "8c7ad814685a3a8c6daca6cd749843eb1483a4161343cfffbd39dd75b5208560"
-  }
+  ]
 }
