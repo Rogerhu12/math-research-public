@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：149ef497dded743829ae658afb9c549194055476**（2026-11-30 00:02:34 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时至23:24及23:45、11-30零时复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：62c2620d7fe8be9dad6af57ef3437212cae841a0**（2026-11-30 00:08:53 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时至23:24及23:45、11-30零时复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-half-single-zero.md)、[完整open前态](open-archive-2026-11-29-before-lame-determinants.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-varying-half-zero.md)、[完整open前态](open-archive-2026-11-29-before-lame-determinants.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -16,15 +16,17 @@ R1003/R1128及R1131–1369的一般域、四M_d真模6p/EDS双向、rank1/Sha、
 
 R1388–1420原混合3型Frey、所有标记/负二中心/有限目标、Heis/Bloch/圆单位、全商Selmer/Sha与秩、Runge和全部本原邻质量逐字沿本轮前态和open。保r1/fine6负号，四域同指标p−1mod12、d67/163更−1mod24/48；ρ当地pth不推b零。B_((p+1)/3)标量余质量≫p²；原β=(p+ζ₃)/√−3零纤维u=(p²−p+1)/3、双范数q≳p³及两射线全split均保。中间全局提升、变化域/类群/高度的反向界待。
 
-R1424同原i的modp²反圆分χ导子恰radZ，p/d零、真Tate惯性6v_qZ·N_A(v)。小理想<9p²/4全核迫liminf logN·loglogp/log²p≥2；同标量邻点AC.6及p²scalar q≥dp⁴/4沿逐字前态和原文，无相反根基界。
+R1424同原N的反圆分χ导子、Tate向量、liminf根基下界和全部相干邻点条件沿本轮逐字前态；无反向N界。
 
-R1426原全伴随sl₂/p³和独立CM S/p⁴、DFG strict/flat、唯一Robert对偶与同α主化/范数读数沿本轮逐字前态。邻点C²=−SχI、χ0 iff C0、S0另强制C0；原N非齐次tame向量式及固定A正交均保。F代入单杯积自动相消，p²scalar质量待。
+R1426原全伴随p³/独立CM S/p⁴、DFG、Robert对偶、邻点C²=−SχI和同α读数沿逐字前态；F单杯积自动相消，不算附加阻碍。
 
 R1427原p+1商阵列增广Kummer秩p、同α双读及原c1 t=s+1的Hensel/θ首项沿逐字前态。k#=kF−ηkA在flat⊥，λ=η；定位零 iff s≥2 iff全商全位当地p可除。原N奇异权唯一决定k#，固定h导子p+3给c3=Σ(6vℓZ/fℓ)Tr(B_C h(Frob_l))；η±和κ图保，没有证明该和非零。
 
-R1429同一原N按真实连通线分成互不交a_C，(Z^{6(p−1)}U_F,C/U_A,SC)=a_C^(p²−1)。在全R=Cl_(𝔭^(p+3))(D)/p逐线[a_C]=[(Z⁶)]+c3 r_C；r_C是在固定二维深W中的范数一轨，t2全异、t≥3全同。所有高ρ^j含quadratic精确消失，不需这些普通类群p部为零。每个非实高W_j在R至少一份，给同N全齐次式；未从方程数/像小推出稀疏性。继续消费真实Z大小和标签相干性。
+R1429同N的逐连通线理想类满足[a_C]=[(Z⁶)]+c3 r_C，r_C为固定二维深W的范数一轨；t2全异、t≥3全同。完整主化、所有高ρ^j消失和全ray类群的高W_j份数沿逐字前态；不能从方程数推出稀疏性。
 
 R1433严格加强R1431：原四M_d同指标已排c12=0，c0任意且不假单位/椭圆对数非零。一个真根v^p=β(x−e1)/(x−e2)给h(1−v)=O(p)；正位若存即2p·vℓZ，故落固定有限集并最终全无；全部坏位及p直接核零。D4选原T2位得负质量≥2logZ；David付每个复位两端为polylogp，与logZ∼p·hhatG矛盾。R1431两根/逐线证明沿前态保。其它c12及不同指标仍开。
+
+R1434付变化指标：gcd(r,6)=1、B_r=Z^p、同半点c12(r,p)=0⇒r≫p√log(2P⁻r)；r≤p²更r²≫p²log(2P⁻Z)。不需p惰/−1同余或p∤B_r。两纤维1−v及1−v/η若皆无正位，其比真全单位；变号后的实射线逼固定−s∈μ12，零距迫挠，Baker+David给p≤polylogr。故r≤p²须有正位，深度≥p n（p位扣一）；Hasse连到P⁻r。仍无指标上界，非零c12保。
 
 ## O1：原两系数
 
@@ -60,4 +62,4 @@ R1425：原完整接触核T=Γ(U)+U上，新f=((Q−1)T)(1)统一非零。先减
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788 run46212590954及[回执](notes/2026-11-29-original-class-three-trace-check.md)已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1419–1433及原Picard/Honda札记已root核推。root核新链并续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续实际有限Riccati高阶相容；O2续c12非零、变化指标和原Z混合2/3标量。主目标全部OPEN。
+R1419–1434及原Picard/Honda札记已root核推。root核新链并续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续实际有限Riccati高阶相容；O2续c12非零、变化指标和原Z混合2/3标量。主目标全部OPEN。

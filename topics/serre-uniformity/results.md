@@ -1,5 +1,8 @@
 # 结论索引
 
+- **变化指标零半点标量的真实增长下界（已证明）**：[R1434](results/R1434-varying-index-half-scalar-and-smallest-prime-factor.md)把零半点标量推进到gcd(r,6)=1的变化指标B_r=Z^p：c12(r,p)=0迫r≫p√log(2P⁻r)；r≤p²时更r²≫p²log(2P⁻Z)，素指标因而r≫p√log(2p)。不预设p惰、p≡5(6)或p∤B_r。所有好位含p的真实U_j虚单位和原D4角色先付；两相位正赋值至少p·vℓZ。若全无正位，ξ=(1−v)/(1−v/η)真全单位，David先压hξ，变号嵌入逼固定μ12相位，精确相等迫原点挠；固定单位Baker得p≤polylogr，与r≤p²冲突。仍无r反向界，非零c12、一般域及对数退化都保留。
+
+
 - **原同指标完幂的共轭半点标量非零（已证明）**：[R1433](results/R1433-original-denominator-excludes-zero-conjugate-half-scalar.md)已严格加强R1431：同四M_d、原B_p=Z^p、p≡5(6)与(−d/p)=−1下，c12≠0，不要求c0、三同源标量或单位/椭圆p对数非零。反设c12=0得一个真根v^p=β(x(pR)−e1)/(x(pR)−e2)。正(1−v)位深2p·vℓZ，由h(1−v)=O(p)只能落固定有限集，原素指标分母最终避开；2/3/d及p直接单位。D4保持e2并换真实位，每ℓ|Z给负深−2vℓZ。David固定椭圆对数控制全部复位的上下界为polylogp，乘积公式迫logZ=polylogp，与logB_p=p²hhatG+polylogp矛盾。所有c12≠0、不同指标及一般O0保留；不以本四域结论代绝对一致性。
 
 
