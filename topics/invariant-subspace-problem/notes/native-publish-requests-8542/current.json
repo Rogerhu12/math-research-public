@@ -1,31 +1,32 @@
 {
-  "number": 3931,
-  "message": "ISP 3931: exclude complete rank five four plus one q zero with ordinary nine source certificate",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-rank-five-four-plus-one-q-zero-3931-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-rank-five-four-plus-one-q-zero-3931-8542.md",
+  "number": 3932,
+  "message": "ISP 3932: pay the first mean linear head on the complete u zero common head face",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-u0-h0-linear-mean-unit-3932-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-u0-h0-linear-mean-unit-3932-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0/3929 ε+ξ0及交换ε−y0闭。[3931整4+1 q0闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-q-zero-original-exclusion.md)：六原源三角恢复，N1/EB/E2给5/4次互素、S9伴随回九源ordinary1，只付一般q，p0仍保。C27字段实际待核；u0 h0/e2位置和另两零差组合续，冻尾保索引。"
+      "- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0/3929两零差面/3931 q0已闭。[3932 u0/h0的B0单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md)：原M0/PD/ND普通恢复与两二次常数69696，整h0线性恢b、h/B0真覆盖；不称h0空。C27实返全闭待完整刊、e2同位置/另两零差与4+1 p0续，冻尾保索引。"
     ]
   ],
   "openLines": [
     [
-      "2. rankH5",
-      "2. rankH5六余分拆保；[3931全单位4+1整q0闭](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-q-zero-original-exclusion.md)P1/N0/E0/P2/E1/P3六步原三角+N1/EB/E2给5/4次互素，模3固定S9非零常数伴随ordinary1，条件p有限幂清回，q全图unit。3926原u0/d(A)/半根单位仍保；一般p0及其余五分拆继续，未称整4+1空。"
+      "1. rankH4",
+      "1. rankH4余211/1⁴；[3932一般u0/h0的B0单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md)原PD/ND/M0给常数69696、全条件逆普通消回，整h0线性b=−C0/B0；h/B0覆盖，未称h0空。C27整域成功待完整刊；3929两零差面已闭、余缺图面保；e2原两端位置/完整mean续，冻尾保索引。"
     ]
   ],
-  "indexEntry": "- **纯证明／rankH5全单位4+1整个q0原面排除与q全图单位** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-q-zero-original-exclusion.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-q-zero-original-exclusion.md)：P0使q0上a0,b1，前稿付条件p；六真原源单位头恢复r/v/u3/t/u2/s，N1给(12z+1)w−8z(2−z)，EB/E2完整剩余给显示P5/Q4。模3三步短除互素，即使Q降头固定S9仍可逆，指定adj首列给QQ常数；全部L差商、九原源三角回代及条件p有限几何幂保厚度。root手展全部P5/Q4整数系数通过。最终de6433c3，仅正文交叉引用“前稿(4)”更正“本篇(4)”，0程序；一般p不付、整4+1未闭。",
+  "indexEntry": "- **纯证明／一般u0的h0整图第一mean一次头单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md)：旧β0c0证以β=(h+c)/(4n)普通付本图c，3925付A2；真M0=K0T0+B0L0，B0=−3RcU/(4n²)，cT0−U=d(x+1)(3cx+6d−1)。B0零面全误差恢复d,y，真Fcal=−2048n⁵PD/(9Rc³)、Hcal=2048n⁵(ND−2dPD)/(9Rc³)，两个二次11Q2−29Q1=2(321x+13)、321²Q1−(31779x+2565)(321x+13)=69696。原条件逆/差商全回，故(h,B0)=1；h0完整线性b恢复，未称该图空。ef15e64a/10152B/SHA8c226769，0程序。",
   "logLines": [
-    "3931新4+1/q0完整纯稿545行已读；root与代理独立展开原P1/P2/P3、N0/N1/完整E，并核六原式单位头三角恢复；q0由原P0付a0/b1，条件p来源仅3926，不借rankH4图。",
-    "N1给L=(12z+1)w−8z(2−z)，H的普通逆与EB/E2未取L商差商全给；root逐项重展P5全部6系数、Q4全部5系数，与显示因式形式一致，无数学程序。",
-    "mod3的P5度5保持、Q4降到3次；三条短除互素使固定9阶系数矩阵核零，故整数δ非零，指定adj首列给普通AP+BQ=δ。真九原式全回，最后p条件逆有限几何幂清回I+(q)，只付q全图unit。",
-    "原稿f2b8f79f/15419B/SHA8199cb4f；仅§9交叉引用前稿(4)改本篇(4)，最终de6433c3。整4+1一般p0/其它分拆保；3929 C26已推e2a12ca6，C27新字段实返继续核；本纯结论写毕即推。"
+    "3932 ef15e64a全文已读，代理另对§2–5完整原mean/PD/ND比例及末两有理式独立纯手核；先用旧β0c0 ordinary1在h0付c，再以3925两头付A2，不用未刊C27结论。",
+    "完整M0=K0T0+B0L0，B0缩放U；cT0−U=d(x+1)(3cx+6d−1)，y−1真单位使条件x+1/3x−1可付，所有δd/δy及星号n/R/c误差逐式保原厚度。",
+    "原PD给Fcal，原ND−2dPD给Hcal；恢复后完整比例给99x²+12x+1和261x²+90x+5，两个显示整数组合给69696≠0，所有条件单位以原1误差消回，0数学执行。",
+    "ef15e64a/10152B/SHA8c226769只支付u0/h0的B0，真b+C0/B0=M0/B0，(h,B0)=1；单头不迁一般u0，h0仍需余原式。C27整27次域新FIRST成功已收到，下一完整实返刊3933；4+1 q0/e2/缺图面续。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-q-zero-original-exclusion.md",
-      "blob": "de6433c3a5e2dbc1493b7f6732651cb6115018dc"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-first-linear-mean-leading-unit.md",
+      "blob": "ef15e64a76269f63f64c1b0ed6d2f6bb5a3cde37",
+      "sha256": "8c22676999f69f6f2f71bd24b5ab02d021722d3c7e56fc140e1e6450a7ddd44e"
     }
   ]
 }
