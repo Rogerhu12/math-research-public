@@ -5,8 +5,9 @@ from pathlib import Path
 import numpy as np
 spec=importlib.util.spec_from_file_location('tensor',Path(__file__).with_name('3f95_short_waist_child_tensor_bounds.py'));T=importlib.util.module_from_spec(spec);spec.loader.exec_module(T)
 S=T.S;I,rat,box=T.I,T.rat,T.box
+spec=importlib.util.spec_from_file_location('mean',Path(__file__).with_name('3f95_short_waist_reference_mean.py'));Ref=importlib.util.module_from_spec(spec);spec.loader.exec_module(Ref)
 def plus(a,b):return [x+y for x,y in zip(a,b,strict=True)]
-def one(phys,sgn,th,point,extra,other):
+def one(phys,sgn,th,point,extra,other,reference=None):
     cn,sn,c1,s1=th;ep=rat(S.eps)
     r,rv,rvv,z,zv,zvv,B,Bv,Bvv,C,Cv,Cvv=phys
     P=(r-3*ep*B*cn,ep*B*sn,z+ep*C*cn)
@@ -28,13 +29,19 @@ def one(phys,sgn,th,point,extra,other):
     a=(ep.square()*(8*Bv.square()+Cv.square())*(cn.square()-rat(Q(1,2)))+2*S.dot(V,dV)+S.norm2(dV))/g0
     d=(ep.square()*(64*B.square()+9*C.square())*(sn.square()-rat(Q(1,2)))+2*S.dot(U,dU)+S.norm2(dU))/g1
     b=(ep.square()*(-24*Bv*B-3*Cv*C)*cn*sn+S.dot(V,dU)+S.dot(U,dV)+S.dot(dV,dU))/(g0*g1).sqrt()
+    if reference is not None:
+        e0,e1=reference;c0=g0+e0;c1n=g1+e1
+        a=(a*g0-e0)/c0;d=(d*g1-e1)/c1n;b=b*(g0*g1).sqrt()/(c0*c1n).sqrt()
     spec=((a+d).square().sqrt()+((a-d).square()+4*b.square()).sqrt())/2
     return [min(float(np.min(t)) for t in gates),float(np.min(support.l)),float(np.max(offs.h)),float(np.max(S.norm2(X).h)),float(np.min(dist.l)),float(np.max(spec.h)),float(np.min(rr.l)),float(np.min(X[0].l))]
 def main():
     p=argparse.ArgumentParser();p.add_argument('field',type=Path);p.add_argument('--rad',type=int,default=2048);p.add_argument('--ang',type=int,default=256)
     p.add_argument('--arc',type=int,default=65536);p.add_argument('--batch',type=int,default=12);p.add_argument('--chart',choices=['upper-outer','lower-outer','upper-flat','lower-flat','all'],default='all')
-    p.add_argument('--shard',type=int,nargs=2);p.add_argument('--receipt',type=Path);a=p.parse_args()
+    p.add_argument('--shard',type=int,nargs=2);p.add_argument('--receipt',type=Path);p.add_argument('--reference',type=Path);p.add_argument('--continue-from',type=Path);a=p.parse_args()
     root=S.F.Bound();co=T.Coeff(a.field,a.arc)
+    ref=None
+    if a.reference:
+        Ref.parity(a.reference);ref=T.Coeff(a.reference,a.arc)
     base=rat(S.R+S.a)+box(S.F.lo,S.F.hi);_,av=root.enclose(Q(1),Q(1));lw=3*rat(S.eps*S.c*S.p*S.fz)*box(*av)
     waist=base+lw;th0=co.cell(I(.5))[0]
     modes=np.r_[1.,np.ones(len(co.ks)),np.zeros(len(co.ks))]
@@ -44,6 +51,14 @@ def main():
     seed_lower=float((u2/(base.square()+u2)).l)
     ed=sorted({Q(i,a.rad) for i in range(a.rad+1)}|{S.d,Q(1,10),Q(1,4),Q(1,2),Q(3,4)})
     total=0;stats=[np.inf,np.inf,0.,0.,np.inf,0.,np.inf,np.inf];bad=[]
+    prior=None;paid=stats[:];records=[];prior_upper=None;old_keys=None;new_count=0
+    if a.continue_from:
+        prior=json.loads(a.continue_from.read_text())
+        if not prior['complete_domain'] or a.shard or a.chart!='all' or a.rad!=2*prior['rad'] or a.ang<prior['ang'] or prior['coefficient']!=co.sha or prior['reference']!=(ref.sha if ref else None) or prior['input_archive']!=hashlib.sha256(a.field.read_bytes()).hexdigest():raise ValueError('different field, target, or incomplete physical cover')
+        old_keys={}
+        for ch,hal,l,h in prior['unresolved_exact']:
+            old_keys.setdefault((ch,hal),[]).append((Q(l),Q(h)))
+        paid=prior['paid_stats'];prior_upper=prior['bounds'][5]
     charts=['upper-outer','lower-outer','upper-flat','lower-flat'] if a.chart=='all' else [a.chart]
     theta=[(T.angle_table(a.ang,co.ks,half,0),T.angle_table(a.ang,co.ks,half,1)) for half in (0,1)]
     for chart in charts:
@@ -53,6 +68,9 @@ def main():
             batch=list(zip(ed[k:k+a.batch],ed[k+1:k+a.batch+1]))
             for sub,early in [([v for v in batch if v[1]<=S.d],True),([v for v in batch if v[0]>=S.d],False)]:
                 if not sub:continue
+                if old_keys is not None:
+                    sub=[(l,h) for l,h in sub if any(a0<=l<=h<=b0 for half in (0,1) for a0,b0 in old_keys.get((chart,half),[]))]
+                    if not sub:continue
                 v=S.rows([box(l,h) for l,h in sub])
                 if flat:phys=list(S.flat(v))
                 else:
@@ -61,18 +79,31 @@ def main():
                 if not upper:
                     for j in (3,4,5,9,10,11):phys[j]=-phys[j]
                 mat=co.params(sub,phys,upper,flat)
+                metric=Ref.correction(phys,ref.params(sub,phys,upper,flat),len(ref.ks)) if ref else None
                 for half,(t0,t1) in enumerate(theta):
+                    if old_keys is not None and not any(a0<=l<=h<=b0 for l,h in sub for a0,b0 in old_keys.get((chart,half),[])):continue
                     ang=[S.D.trig_table(a.ang,k,cs)*((-1)**(half*k)) for k,cs in [(3,True),(3,False),(1,True),(1,False)]]
                     fields=T.jets(mat,t0);other=T.jets(mat,t1,True)[0]
-                    val=one(phys,sgn,ang,point,fields,other);total+=len(sub)*a.ang
+                    val=one(phys,sgn,ang,point,fields,other,metric);total+=len(sub)*a.ang
                     for j in range(8):stats[j]=(min if j in (0,1,4,6,7) else max)(stats[j],val[j])
                     if not (val[0]>0 and val[1]>.37000000001 and val[2]<2 and val[3]<3.4224999999 and val[4]>.03422500001 and val[6]>.37000000001 and val[7]>.86250000001):
                         bad.append((chart,half,float(sub[0][0]),float(sub[-1][1]),val))
+                        records.extend((chart,half,str(l),str(h)) for l,h in sub if old_keys is None or any(a0<=l<=h<=b0 for a0,b0 in old_keys.get((chart,half),[])))
+                    else:
+                        for j in range(8):paid[j]=(min if j in (0,1,4,6,7) else max)(paid[j],val[j])
+                    if old_keys is not None:
+                        for l,h in sub:
+                            if any(a0<=l<=h<=b0 for a0,b0 in old_keys.get((chart,half),[])):new_count+=h-l
     covered=len(charts)==4 and (not a.shard or a.shard==[0,1])
-    out=dict(input_archive=hashlib.sha256(a.field.read_bytes()).hexdigest(),coefficient=co.sha,spans=co.n,angular_modes=list(map(int,co.ks)),
+    if prior:
+        old_count=sum(Q(h)-Q(l) for ch,hal,l,h in prior['unresolved_exact'])
+        if new_count!=old_count:raise ArithmeticError(('missing true radial lines',new_count,old_count))
+        for j in range(8):stats[j]=(min if j in (0,1,4,6,7) else max)(stats[j],prior['paid_stats'][j])
+        stats[5]=min(stats[5],prior_upper)
+    out=dict(reference=ref.sha if ref else None,paid_stats=paid,unresolved_exact=records,input_archive=hashlib.sha256(a.field.read_bytes()).hexdigest(),coefficient=co.sha,spans=co.n,angular_modes=list(map(int,co.ks)),
              root=root.diagnostic,arclength=[float(co.arc.L.l),float(co.arc.L.h)],rad=a.rad,ang=a.ang,arc=a.arc,chart=a.chart,shard=a.shard,physical_cells=total,
              bounds=stats,unresolved_batches=len(bad),first_unresolved=bad[:9],complete_domain=covered,
-             original_W0_lower=seed_lower,strict_whole_decrease=covered and stats[5]<seed_lower,whole_new_geometry=covered and not bad)
+             original_W0_lower=(None if ref else seed_lower),strict_whole_decrease=covered and not ref and stats[5]<seed_lower,whole_new_geometry=covered and not bad)
     if a.receipt:a.receipt.write_text(json.dumps(out))
-    print(json.dumps(out),flush=True)
+    print(json.dumps({k:v for k,v in out.items() if k!='unresolved_exact'}),flush=True)
 if __name__=='__main__':main()
