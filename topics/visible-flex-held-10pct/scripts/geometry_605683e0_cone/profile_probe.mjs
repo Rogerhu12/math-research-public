@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+const [modulePath,configPath,output,stepsInput]=process.argv.slice(2);
+const {createRecalibrationFactory,sampleTailGeometry}=await import(pathToFileURL(path.resolve(modulePath)));
+const config=JSON.parse(fs.readFileSync(configPath,'utf8'));
+const tail=createRecalibrationFactory(config).assemble();
+const cut=tail.cells[0].profiles.at(-1);
+const collar=[0,.25,.5,.75,1].map(x=>({x,...cut(x)}));
+const steps=Number(stepsInput??12);
+fs.writeFileSync(output,JSON.stringify({stats:tail.stats,collar,sampledGeometry:sampleTailGeometry(tail,steps),steps},null,2)+'\n');
