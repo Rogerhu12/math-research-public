@@ -90,3 +90,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1084：任意导子长度的原 Cartier 非零列（2026-11-30）
 
 每个 q_i 的真实 affine deck 差分固定乘法线并令 v_i(∞)=0，从而精确删除所有非纯 étale 复合箭头；不再依赖错误的统一指数界。原 n=∏q_i Tate 尺度和每个 CRT 非零频率给指定 N′ 的完整卷积 n∏v̂_i·h_ℓ c_(d_p)≠0。因此每个预定长度和 m≥2 都有原 C^m(H_(⊗I_i)f_*) 非零列，保持共同 Selmer 行及全部既定 CM 处方。没有由列非零推完整算术迹非零。 [完整证明](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)。
+
+
+### R1084：被动 ring 素数上的真实通常 Selmer 一阶测试（2026-11-30）
+
+先固定 strict 正类、完整对偶类及其 μp 杯积余链，选真正 passive q 保原 modular 射线，并令 χ_q 在 p/389 为零。仅对 μp 用 class数 p′ 的 Poitou–Tate 注入；V 的 global/local 障碍由 Morgan–Smith 完整有限模配对处理。得到实际 usual Sel(K′) 中 p-strict 的负类 x，满足 (σ−1)x=−res y，故真有非恒定两步轨。fresh 位的总配对精确读取 Σs_j 与 Σj s_j；若原 N,D 已杀这两和，不能据此隔离单轨。 [完整证明](results/R1084-passive-ring-prime-actual-selmer-first-moment.md)。
