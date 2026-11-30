@@ -22,10 +22,12 @@ class Connector:
     def __init__(self,ro=f(.003),alpha=Q(1,10)):
         self.ro,self.alpha=ro,alpha
         self.h=alpha*ro/R
+        self.vertical_factor=Q(4,5)
+        oldW=self.vertical_factor*W
         cuts=[alpha,3*alpha/2,Q(13,20),Q(1)]
         a,b,c=(v-u for u,v in zip(cuts,cuts[1:]))
         s=(ro/R)**2
-        ki=alpha*W/R;pi=-7*W/R;qi=56*W/(R*alpha)
+        ki=alpha*oldW/R;pi=-7*oldW/R;qi=56*oldW/(R*alpha)
         ko=W/R*(15-24*s+10*s**2);po=W/R*(15-72*s+50*s**2);qo=W/R*s*(-144+200*s)
         plateau=(ko-ki-(a*pi+c*po)/2-(a*a*qi-c*c*qo)/12)/((a+c)/2+b)
         specs=[(pi,qi,plateau,Q(0)),(plateau,Q(0),plateau,Q(0)),(plateau,Q(0),po,qo)]
@@ -90,7 +92,7 @@ def main():
         sign,log_gain,Dnew=connector.ray(m,D,float(R))
         si,lg,Di=connector.ray(m,D,ro)
         h0=float(interior_H[ix,i+1]);hc=actual["accepted_H"][i]
-        wi=float(connector.h*W);u1=hc*sign*math.exp(-log_gain)/(ri*wi)
+        wi=float(connector.h*connector.vertical_factor*W);u1=hc*sign*math.exp(-log_gain)/(ri*wi)
         u2=h0*si*math.exp(-lg)/(ri*wi)
         rows.append(dict(m=m,old_stable_D=D,new_linear_cut_D=Dnew,micro_at_ro_D=Di,
                          log_abs_complete_height_gain=log_gain,log_abs_connector_height_gain=lg,
@@ -99,7 +101,7 @@ def main():
     ret=dict(source_old_G_config=TEMPLATE_CONFIG,source_old_G_port=TEMPLATE_PORT,actual_regular_field=actual["field_sha256"],
              r_outer=ro,r_inner=ri,h=float(connector.h),
              positive_lower_w_over_ro=str(connector.lower),absolute_derivative_upper=str(connector.upper),
-             scaled_template_cut_w=float(connector.h*W),cut_D=[q["new_linear_cut_D"] for q in rows],
+             scaled_template_cut_w=float(connector.h*connector.vertical_factor*W),vertical_over_h_squared=float(connector.vertical_factor),cut_D=[q["new_linear_cut_D"] for q in rows],
              connector_curvature_upper=float(connector.upper) if float(connector.upper)>float(W/R) else float(W/R),
              resolved_connector_cells=[dict(radial_over_ro=[str(x),str(y)],value_control=[str(v) for v in k],slope_control=[str(v) for v in pp])
                                        for x,y,k,pp in connector.cells],
