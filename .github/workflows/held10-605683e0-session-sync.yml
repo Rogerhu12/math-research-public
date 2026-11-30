@@ -1,0 +1,88 @@
+name: Held10 actual public and private main pulls
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-session-sync.yml
+permissions:
+  contents: read
+concurrency:
+  group: held10-605683e0-session-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Pull both sparse repositories and check the project rules
+        env:
+          SYNC_PUBLIC_TOKEN: ${{ github.token }}
+          SYNC_PRIVATE_TOKEN: ${{ secrets.MR_TOKEN }}
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          python - <<'PY'
+          import datetime, json, os, pathlib, subprocess
+          base = pathlib.Path.cwd()
+          helper = '!f() { printf "%s\\n" "username=x-access-token" "password=$SYNC_GIT_TOKEN"; }; f'
+          report = {'time_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+          expected = {
+              'public_root':'99c5ad8d06e939e6cfbbab1afdeffa5463f15f18',
+              'public_topic':'79a7ff04ae92757da510032e0ad48881c385a5db',
+              'private_root':'1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a',
+          }
+          def git(token, directory, *args):
+              env = dict(os.environ, SYNC_GIT_TOKEN=token)
+              cmd = ['git','-c','credential.helper=','-c','credential.helper='+helper,
+                     '-c','pack.threads=1','-c','index.sparse=true']
+              if directory is not None:
+                  cmd += ['-C',str(directory)]
+              completed = subprocess.run(cmd+list(args),env=env,capture_output=True,text=True)
+              if completed.returncode:
+                  raise RuntimeError('git operation failed: '+completed.stderr[-1600:])
+              return completed.stdout.strip()
+          def one(name, kind, token):
+              if not token:
+                  report[kind]={'pull_completed':False,'reason':'Existing repository-read secret is unavailable'}
+                  return
+              destination = base/name
+              git(token,None,'clone','--depth=2','--filter=blob:none','--no-checkout','--sparse',
+                  'https://github.com/Rogerhu12/'+name+'.git',str(destination))
+              paths = ['topics/visible-flex-held-10pct'] if kind == 'public' else []
+              git(token,destination,'sparse-checkout','set','--cone','--sparse-index',*paths)
+              before = git(token,destination,'rev-parse','HEAD')
+              git(token,destination,'pull','--rebase','--no-stat','origin','main')
+              head = git(token,destination,'rev-parse','HEAD')
+              root_blob = git(token,destination,'rev-parse',head+':README.md')
+              result = {'pull_completed':True,'before':before,'head':head,'root_readme_blob':root_blob,
+                        'root_readme_matches_last_read':root_blob==expected[kind+'_root'],
+                        'completed_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()}
+              if kind == 'public':
+                  topic = 'topics/visible-flex-held-10pct/README.md'
+                  result['topic_readme_blob'] = git(token,destination,'rev-parse',head+':'+topic)
+                  result['topic_readme_matches_last_read'] = result['topic_readme_blob']==expected['public_topic']
+                  result['changes_during_pull'] = git(token,destination,'diff',before,head,'--','README.md',topic)
+              else:
+                  # Private README/QUEUE contents never enter public logs or artifacts.
+                  queue = git(token,destination,'show',head+':QUEUE.md')
+                  prefix = '| '+chr(96)+'topics/visible-flex-held-10pct'+chr(96)+' |'
+                  own = [line for line in queue.splitlines() if line.startswith(prefix)]
+                  result['own_queue_row_present'] = len(own)==1
+                  result['own_queue_session_preserved'] = len(own)==1 and 'Astra-held10-605683e0-20261130' in own[0]
+                  result['own_queue_reach_tenth'] = len(own)==1 and 'reach $\\ge0.1D$' in own[0]
+              report[kind]=result
+          for name,kind,variable in [
+              ('math-research-public','public','SYNC_PUBLIC_TOKEN'),
+              ('math-research','private','SYNC_PRIVATE_TOKEN')]:
+              try:
+                  one(name,kind,os.environ.get(variable,''))
+              except Exception as exc:
+                  report[kind]={'pull_completed':False,'error':str(exc)}
+          print('HELD10_SYNC_RESULT '+json.dumps(report,ensure_ascii=True,sort_keys=True))
+          ok = all(report.get(k,{}).get('pull_completed') for k in ['public','private'])
+          if not ok:
+              raise SystemExit(1)
+          if not (report['public']['root_readme_matches_last_read'] and
+                  report['public']['topic_readme_matches_last_read'] and
+                  report['private']['root_readme_matches_last_read']):
+              raise SystemExit('Rules changed: inspect only the relevant diff before further research.')
+          PY
