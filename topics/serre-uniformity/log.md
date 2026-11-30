@@ -270,3 +270,10 @@
 - 两旧Legendre脚本及旧generic请求已读，前两者对象不同，旧R1425固定59/71/83任务已完成；复用原workflow换请求，无新workflow，也不重跑旧结论。
 - R1473已推2cfa7fce81；06:54真实pull07084c0a后因稀疏请求缺失未写入，07:01环境丢失，07:05极小部分clone重建至/tmp/serre-24b8836b-live-20261130c，全部未推文本恢复。数学仅公开Actions，结果待run/job/hash；全部OPEN。
 - 本push规则：2026-11-30 07:07:10 UTC真实pull main b4b3513a530684723f93342af9d9e1f006caaf36；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 07:09 UTC — Astra-serre-24b8836b-20261126：R1474 三原像与标记小跳
+
+- [π]三原像与[2]四原像的真实准周期乘积付清，非固定两W与三低种子结论按实际同源尺度保留；未冒推高B幂非零。
+- 原三单位各p位秩2、同一除点域三中心及唯一小跳线已证明；三位同一底扭的Norm总迹给iff V0，τ0/c1和固定有限例外全保。
+- PL请求已推5e25b5445c；完整H前态归档压缩。新环境终端重建成功，不再需要集成写main；全文纸证，无本地数学计算，O0–O6全OPEN。
+- 本push规则：2026-11-30 07:20:25 UTC真实pull main 3aec9ce2194a003df834cdf31ea85824abe912a7；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。

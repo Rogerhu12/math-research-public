@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1474](results/R1474-original-three-preimage-regulator-and-marked-central-breaks.md)保真实[π]三原像及[2]四原像，准周期乘积分别为V³−3AᵖV−2Yᵖ、V⁴−6AᵖV²−8YᵖV−3A²ᵖ；两个非固定原像W必非零，三低阶种子至少两非零。τ_P≠0时同一固定S₃域的单位在每个p位读数秩2，三个中心在同一除点域中独立；唯一小跳线三倍为s_P−(1−c)V[u₀]/(3h₀)，其余大跳p³+1。全部三p位同时底扭至小跳iff V0（τ_P≠0），由原Norm总迹6τ_PV锁定；τ0、c1及高B幂零支均保。
+
 [新PL共同根检查](notes/2026-11-30-original-primitive-Legendre-common-root-probe-method.md)将原W(P)=0与同点Legendre SS条件写成x=t²上的G/L gcd，只公开Actions检查p≤2000、11 mod12并在首个Fp点共同标记停止。空窗不外推，命中不等于四固定A完幂；旧R929/R1154及Cartier窗不重跑。
 
 [R1472](results/R1472-original-divided-point-Heisenberg-and-exact-ramification-breaks.md)同一[p]Q=P的H=E(Q,Φ(Q)^(1/p))/E真为阶p³指数p Heis；Φ(Q)全部有限位为单位，p外未分歧。τ_P0使所有p位全split，τ_P≠0使全Heis全分歧；L/E唯一跳1。中心H/L的下跳W(P)≠0为p³+1，W(P)0为p+1；H/F正上跳分别(1/e,1/(p−1))、(1/e,1/[p(p−1)])。小跳用真实温和角色s≡p+1 mod e及Kummer过滤排p倍，未以未化简Taylor深度冒认。两支均未排。
