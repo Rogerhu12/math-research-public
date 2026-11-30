@@ -1,6 +1,6 @@
 # 圆柱两端 37 维标记响应的无模型接口
 
-`scripts/3f95_strong_99958_cylinder_energies.py` 提取[全标记能量矩阵与物理一变分](2026-11-29-3f95-strong-signed-two-rim-physical-variations.md)的公共积分接口。它复用实际登记的调和基、包含左右端互作用的参考 $H$、Cholesky 正规化、两种有符号物理应力。当对角参考只依赖 $s$，取 $p=\sqrt{e/g_{22}}$、$x(s)=\int_0^s p\,ds$、$\ell=x(L)$，可调用
+`scripts/3f95_strong_99958_cylinder_energies.py` 提取[全标记能量矩阵与物理一变分](2026-11-29-3f95-strong-two-rim-energies-and-actual-capacity-repair.md)的公共积分接口。它复用实际登记的调和基、包含左右端互作用的参考 $H$、Cholesky 正规化、两种有符号物理应力。当对角参考只依赖 $s$，取 $p=\sqrt{e/g_{22}}$、$x(s)=\int_0^s p\,ds$、$\ell=x(L)$，可调用
 
 ```python
 M = Cylinder(u, ds, p, x, ell, modes=(3,6,9,15,24,36,54,78,108))
