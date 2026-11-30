@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整κjet／精确β54最高系数、整48次异常及原核心270纤维界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md)。完整普通norm余式与五根全部最高项给通用系数；仅指定头开图使用首一β54，结合旧z双重商得逐Artin纤维≤270，保整头厚度、K=L0与全部八值。非自由/无条件有限或排空，数学0。
+
 - **整κjet／新全mean的非零二参数必要曲线与完整普通伴随** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md)。新Eκ仅与旧D两源正乘，固定17列保K0/所有厚度并返回真原乘子；全五形式首根纯手证明n2特化β54、普遍≤60，所有原费用保留。必要曲线非排空，不恢复任何冻结算尾，数学0。
 
 - **整marked三次零面／两个真实零值厚面排除与实际零行四维生成元** — [R150-appendix-unit211-marked-cubic-entire-zero-two-zero-value-thick-face-exclusions-and-actual-zero-row-generator.md](results/R150-appendix-unit211-marked-cubic-entire-zero-two-zero-value-thick-face-exclusions-and-actual-zero-row-generator.md)。原三矩及完整最高二jet以旧单位Γ和固定平方回升闭UC0，再闭UA0；全部值差/dual η有显示逆，真confluent四基和原K-Wronskian保原误差及无穷远。只为当前Φ0图新付款，不宣排空，数学0。
