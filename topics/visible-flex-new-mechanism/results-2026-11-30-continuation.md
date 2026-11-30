@@ -255,3 +255,7 @@
 ### 两色法球心的精确距离恒等式与宏观空间约束
 
 [完整结果](results/R935-directed-image-distance-from-the-two-signed-rolling-ball-center-sets.md)对全空间源点（含多最近足点）证明d(P,C_±)=|σ(P)∓τ|，由此恢复有号距与整面距离。有限真中心、源覆盖和目标直径上界给两序Hausdorff上包；条件未证的数值曲面只将这些行与原reach共同求解。
+
+### R935：真实28态上的同时有限两jet修复
+
+[具体构造](notes/2026-11-30-r935-simultaneous-spatial-jets-at-actual-curvature-and-witness-partners.md)用彼此锚点外零两迹的紧支XYZ场，能够在每个选定原点保位置而有限地指定三Gram及两主曲率。它只是一种真实空间方向，周边及整壳仍须实测；[H6真实12步](notes/2026-11-30-r935-twelve-meridional-changes-on-the-fixed-retimed-surface.md)保持独立费用和失败范围。
