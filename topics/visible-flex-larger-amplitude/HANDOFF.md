@@ -86,7 +86,6 @@ root于2026-11-30T12:26:34.129764+00:00在公共Actions临时partial sparse clon
 - **R1168。** 同R1152g两中心横矩逐全角真解，整中环/两转帽三Gram行与全径行精确，held>1.83；有限高频费用实付，小准备弯有.87管，宏场全II/reach与其余角行仍欠。
 
 - **R1170。** 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
-<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 0e07b726e5b7781ccea3a32d4e21f8a9c280503e
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull bbef339eaefeded3429f17157e75e455c292dd37
 
 - **147完整几何约束后继。** 同146初g/载体/完整原18+9+9及207相21网；仅放宽握外C²过渡为(.50,.50,.75)，原零集不变。两signed .865球心最近非自身点检索覆盖每训练时网全部点对，配真主曲率作步长约束；.90内buffer/20倍原几何权引导方向。全部迭代/LSMR保持，细化发现违反则实际恢复下降。有限可行不冒连续reach。
@@ -101,3 +100,4 @@ root于2026-11-30T12:26:34.129764+00:00在公共Actions临时partial sparse clon
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 1e7c949665e079fc5b86d248b44f3277042fceb6
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull d5b3abe209dd2a511e84167d7cc7ddb3d2a751d1
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull ddb71f19e83f129a515eac44335b142286768a6f
+<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull ee71543120e36cfe148c74a9ab52af40ed145932
