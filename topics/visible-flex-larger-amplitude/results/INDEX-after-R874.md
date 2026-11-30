@@ -237,3 +237,5 @@
 - **R1113** [真实整像障碍与完整函数边界逆](R1113-the-compressed-image-misses-area-and-a-normal-graph-controls-both-full-geodesic-exits-and-area.md)。
 
 - Run138: 三Gram最坏双谱全原网交换与全实正负步长；完整[请求](../computations/run138-full-grid-spectral-minimax-request.json)，实际结果待原任务。
+
+- [R1112](R1112-an-exact-spatial-turn-budget-separates-intrinsic-reserve-from-angular-and-mixed-curvature-costs.md): 完整全空间Fermi/GC给精确(A²+B²)′=2D−2V−2M，真角分布V与混曲率M均非负；非分离内禀D并非免费幅度。真R=2球面Bishop参考V=D全部消耗，给固定gnomonic ellipse/全圈嵌入带及D≥128π²/84375的实际解析下界。初球面mouth A=∮kg，须另付真实完整SO3/平移/两jet回归；必要预算非闭帽存在或1e−6障碍。
