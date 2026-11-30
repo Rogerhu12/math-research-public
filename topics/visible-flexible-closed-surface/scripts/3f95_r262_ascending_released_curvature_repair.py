@@ -369,6 +369,11 @@ def run(o):
             if old_proof["field"]!=check.FIELD or not old_proof["failed"]:raise
             source.emit("original_903c_unresolved_after_refinement",remaining=old_proof["remaining"],
                         continue_with_independent_physical_children=True)
+    parent_probes=None
+    if o.absolute_peak:
+        probe=fixed.load("3f95_r262_ascending_true_peak_probes")
+        parent_probes=probe.find(fixed,lambda t,u:physical_grid(family,meta,base_x,t,u),x,obs+[dense])
+        source.emit("actual_parent_absolute_peak_proposals",field=history[-1]["field"],**parent_probes)
     for step in range(1+replayed,1+replayed+o.steps):
         old=obs
         jets=[fixed.physical(m,x) for m in models]
@@ -421,6 +426,7 @@ def run(o):
             source.emit("actual_selected_dense_latitudes",field=row["field"],coefficient=row["coefficient"],observation=dense)
         history.append(row)
     result=dict(base=BASE,base_path=str(base_path.resolve()),replayed_parent=RELEASED,
+                parent_peak_proposals=parent_probes,
                 protected_parent=PARENT,protected_observations=protected,accepted=len(history)-1,history=history,
                 source=quad.digest(Path(__file__)),dense_guard_shape=[len(guard["t"]),len(guard["u"])],
                 prescribed_curvature_cap=CAP,replayed_guarded_steps=replayed,new_steps=len(history)-1-replayed)
