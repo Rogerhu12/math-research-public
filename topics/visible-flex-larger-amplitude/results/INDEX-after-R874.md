@@ -401,3 +401,5 @@
 - [R1192](R1192-a-physical-axial-perturbation-pays-both-original-signed-curvature-budgets-with-the-full-time-area-form-and-thick-tube.md)：真实轴势在厚全闭场支付末相原±Gauss量和全相面积，余全metric。
 
 - [R1191](R1191-a-translating-curved-packet-pays-the-thick-closed-sphere-geometry-and-has-a-real-mixed-metric-cost.md)：真曲握移动波包全几何比例与整.133管；全metric真余差。
+
+- [R1194](R1194-a-calibrated-cap-to-cap-distance-obstruction-and-two-full-intrinsic-rectangles-restored-by-one-physical-shoulder-profile.md)：真实捷径量化障碍及新单肩两整二维带/全壳内距恢复。
