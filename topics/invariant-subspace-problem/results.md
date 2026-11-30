@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **纯证明／u0/h0整图的真实双参数恢复与全十二原来源** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md)：F=2df−y(y−1)原PD付f，d/n/R/c全部误差显示；Theta=Y²W−2f²q(x+y)=2f²H−(2df+Y)WF返ND，Theta(−1,y)=−2y²(y−1)³付x+1。完整M0给b=cE/(32Rn²U)及误差M0/B0。真三点H/全四点D含(α+β)/2，12原N/P/mean、同Nv=−4m³与实际4物理支持全保。可选p=x+1,t=(y−1)/p两二次源也完整手核。024dea47/9890B/SHA160cd505，0程序、未称h0空。
+
 - **纯证明／e2原两端的全尺度、一般trace、完整五mean与二元52列** — [R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md](results/R150-appendix-unit211-original-R-zero-infinity-true-scales-general-trace-and-complete-five-mean-two-dimensional-model.md)：真实q(R)=κ1的value/一阶germ恢复全部L；两端KZ/ℓ分别为常数单位三次头−5/−800，μ1/μ2/Λ准确换全trace，hτ monic余式给逆及Norm=−εA²bc支撑单位。真E2给首一qΛ，完整四活动mean与其四余一次等理想；真P最高12次付ρ=γ³/κ³且保整σ³，完整N不删f，原6mean/16P/11N回26一次源与全52列。0执行，不称最终商自由/有限/空；2cfe0a39/16229B/SHA677d3a45。
 
 - **纯证明／rankH5全单位4+1整个p0排除与p全图单位** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-p-zero-original-exclusion.md)：root新推、代理独核真jet/N0/E0/F比例。A=x²−b/2以AA†=1+f/[2x²(2x−1)]原付；三个真实jet完整f/Δr²/ΔrΔt/Δr³差项恢复r/t/v。真N0/u²=A R+fδ/2、E0/u²=4AZ+f+4xR/u；实际QC−(x/2+1+b)=−5x/2+f/(2A)给10Ax=3f−E0/u²+(4x/u−8A/(κq))R+4AκΔv/q，回六原式ordinary1。A有限负幂以明确逆误差清回，p0厚度全保。d54a2463，0程序；合q0只付p/q，整4+1仍开。
