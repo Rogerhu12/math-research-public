@@ -12,10 +12,26 @@ from scipy.interpolate import PPoly
 from solve import SOURCE_CONFIG, digest, model, read_port, setup, write
 
 
+def source_port(meta):
+    cfg=meta["config_sha256"]
+    if cfg==SOURCE_CONFIG:
+        port=read_port()
+        from solve import HERE
+        path=HERE/"port.json"
+    else:
+        from polar_shoulder import METRIC_SHA, provider
+        if cfg!=METRIC_SHA:
+            raise ValueError("Unrecognized physical tail")
+        port,path=provider()
+    if digest(path)!=meta["port_file_sha256"]:
+        raise ValueError("The linear boundary map differs from the accepted prefix")
+    return port
+
+
 def read_field(src, packet):
     adaptive, cls=setup(src)
     meta=json.loads((packet/"summary.json").read_text())
-    if not meta["solver_success"] or meta["config_sha256"]!=SOURCE_CONFIG:
+    if not meta["solver_success"]:
         raise ValueError("A different radial profile or unaccepted field was supplied")
     if any(digest(packet/name)!=meta[key] for name,key in (("state.npz","raw_sha256"),("physical.npz","quintic_sha256"))):
         raise ValueError("Different complete accepted field")
@@ -25,7 +41,7 @@ def read_field(src, packet):
         s,coeff,saved_H=p["s"],p["coeff"],p["H"]
     if coeff.shape!=(6,len(s)-1,3*meta["modes"]+1) or not np.isfinite(coeff).all() or not np.all(np.diff(s)>0):
         raise ValueError("Invalid physical polynomial")
-    obj=model(cls,read_port(),meta["requested_q"],meta["modes"],meta["fixed"],meta["reference_peak"],meta.get("turn_caps",(1.5,1.9)))
+    obj=model(cls,source_port(meta),meta["requested_q"],meta["modes"],meta["fixed"],meta["reference_peak"],meta.get("turn_caps",(1.5,1.9)))
     f=obj.flow(par[0])
     if not np.array_equal(obj.chart(x,par[0])[0],s):
         raise ValueError("The raw and physical mesh bindings differ")
@@ -126,7 +142,7 @@ def audit(a):
     if err>1e-13:
         raise ValueError("The full physical-angle readback differs from the native port")
     np.savez_compressed(out/"cut-cartesian.npz",theta=2*np.pi*np.arange(Ncut)/Ncut,X=X,Xr=Xr,Xt=Xt,Xrr=Xrr,Xrt=Xrt,Xtt=Xtt)
-    port=dict(source_cfg_sha256=SOURCE_CONFIG,source_state_sha256=meta["raw_sha256"],source_quintic_sha256=meta["quintic_sha256"],
+    port=dict(source_cfg_sha256=meta["config_sha256"],source_port_sha256=meta["port_file_sha256"],source_state_sha256=meta["raw_sha256"],source_quintic_sha256=meta["quintic_sha256"],
               source_metadata_sha256=digest(a.packet/"summary.json"),source_modes=obj.M,cut_r=obj.port["cut"]["radius"],cut_w=obj.port["cut"]["backgroundSlope"],
               source_q=meta["requested_q"],actual_primary=meta["actual_primary"],source_peak=meta["peak"],fixed=meta["fixed"],
               physical_angle_count=Ncut,orders=frequencies.tolist(),H=H.tolist(),Hr=Hr.tolist(),Hrr=Hrr.tolist(),
