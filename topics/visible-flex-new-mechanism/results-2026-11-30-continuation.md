@@ -351,3 +351,5 @@
 - **R940C 精确参照全reach**：C精确标记参照已补[全法向管reach≥1.08](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：完整子午偏面单调、真实浅标的水平Id扰动、各片投影/高度分离与紧致区间的严格嵌套。参照宏动0；移动候选不能继承。
 
 - **R935 真40态整环边值后继**：H14从实际H11真40态独立提交：[同真实r的双加权Dirichlet](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)，双口完整真角lift/两容量/λ与共轭误差，新五半径参数和分片有理正定下界；共同Hermite-Fourier空间六迹在两开放接合区恢复原壳，47×59新独立全壳和全半转有限球重读，不借H12真实静帽释放。新接受待返。附近Gram⇒σ1−σ2能量上界，有限Ritz大值不能作不存在证明。 公开visible-r935-weighted-dirichlet-height-angle-and-the-whole-retimed-body.yml，实际新结果待返。
+
+- **R940 最新纯空间返回**：[B三次分布Cartesian变化](notes/R940B-three-distributed-cartesian-steps-and-the-independent-whole-latitude.md)，新独立η.25987191；[C三次逆径变化](notes/R940C-three-inverse-radial-spatial-steps-and-the-positive-sampled-center.md)，κτ1.04026339仍失败。[倾斜圆截面的全圈预算与宏动退化界](results/R940C-tilted-latitude-initializers-and-their-vanishing-macro-limit.md)排除把该受限类作为固定宏动零误差极限，不排一般非圆空间场。
