@@ -160,7 +160,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 **主门仍是Cphys≤5.5、完整96⊕∞物理腰Schur、真s=0支唯一body退出及最终同解匹配。** POSALL/ROOTCHARTS/RAW96、R154五负根、R164/R162 natural DtN onto与逆61375、R169负particular和R179全高height均已付，不能替上述主门。
 
-R200完整192同共根trial W>.000016724476/S>.00013580074699；原96even+32stable、192输出、独立mean与全末端均实收。R191旧3040局部四块<6.64e−8非whole。R183旧128根宽upper不作singularity；R210新192根双侧全收，两group root上界<.001703590857/.000566738377仍不足门；正ordinary dual主费，七域只读分费正在收。整径向/∞仍待，不由finite拟合授逆。
+R200完整192同共根trial W>.000016724476/S>.00013580074699；原96even+32stable、192输出、独立mean与全末端均实收。R191旧3040局部四块<6.64e−8非whole。R183旧128根宽upper不作singularity；R210新192根双侧全收，两group root上界<.001703590857/.000566738377仍不足门；R218七域实际分费定位首positive ordinary格，桥段独立，保共同根参数的新角点后验待收。整径向/∞仍待，不由finite拟合授逆。
 
 R195保持原94步/Nash/实际height，同selected真支hybrid cut<7.82e−8和Z<5.70e−10自动支付，仅body893A0+80A0φ+4500mean≤8e−4退出。R189真实非线性误差E<4.966e−9t/总weakroot<1.604e−8t；R202真四cut A0<5.82411e−10；R197全rmean<6.667889e−9；R207同physical角全∞+mean原dr-L² cap<5.17e−8。R216已付真Robin端k1–3通量，labelled全非线性值界不假设未知analytic迹。R213实收15闭窗全∞高尾，R214前12真moving低模及mean已合付整[19/8,11/4]全body<.000698210、中央<.000555021严格不退出；其余内域/外端另付；t1、其余body、s>0和全负匹配仍待。R184/R186小三强值仅trial。
 

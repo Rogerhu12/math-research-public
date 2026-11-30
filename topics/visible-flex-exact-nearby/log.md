@@ -123,3 +123,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:24:47 UTC — R214
 
 根读取46390775056/1三个完整原job日志，各canonical 3585/3615/3599B与SHA ea24b6840abedbb4367eb0d48db812d1530eb2ac6e0749b736db042b9e4722d7 / 87d52f49c06719d7d1ac596d58d64359c7c1068584b792323e3f96e83249ae8a / ea5e851be75be57628ab6e90a2f04ef91d84cf66e374354c80805eb3d12e5fcf匹配。79项exact单模表/24端区coefficient boxes/完整group和全频费用比较通过。原source/contract先前完整审阅的两个真实projective observations仍保unknown全∞/mean/δ与当前selected输入。只有整[19/8,11/4]新排除body contact；不向其余域外推。 规则核于86825fdfc08d062ffc43efaaa856f85a0df7e2e9，root/topic两blob无变。
+
+### 2026-11-30 10:25:28 UTC — R218
+
+完整读取46396787285/1 job141772725777原日志，独立5418B canonical SHA1757fe2031e27d2d90da8369564fa8cdddf15808060eddf7017c63cb74c20861吻合，54个原有理table/首格分项/其他最大项比较通过。readonly reader对115987107B producer全字节/33格chain与R210全费用原次序复核，不重原科学producer。首格上界主导只定位账目，不当算子下界；8e−6是原四块统一充分门，后续可直接用已付整W/S门和同original-input联合费。 规则核于56535c5c0fd62ea33e9dee5ead1d3c585df6e99d，root/topic两blob无变。

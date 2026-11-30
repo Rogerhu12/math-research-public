@@ -320,3 +320,8 @@
 ### R214 — 真实前十二moving模与一整段全频退出排除
 
 [完整证明](results/R214-actual-twelve-moving-harmonics-and-exclusion-of-a-positive-body-contact.md)：4656原格/4650charged格、真源/Robin/root/mean/高度及两侧有向观察全实收。低1–12 whole<.000393884、cap<.000271190；含R197均值后与R213合得整[19/8,11/4]全body<.000698210，中央[5/2,21/8]<.000555021。其余内域/外端仍待，未宣称t=1。
+
+
+### R218 — 首正普通格的真实根源费用定位
+
+[完整证明](results/R218-positive-root-source-localized-to-the-first-ordinary-cell.md)：只读原115987107B正源日志，完整33行/两seam/八band与原R210 whole逐字复核。首ordinary格96/32费用<.00170279014279/.00056647183564，其余31格<.00001062744778/.00000355276583；partial bracket独立。全5418B canonical及54项有理比较通过；只是上界定位，不作真实Schur lower。
