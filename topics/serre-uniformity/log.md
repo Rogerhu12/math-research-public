@@ -547,3 +547,10 @@
 - 按根规2新增共享.github/workflows/serre-rules-sync.yml，原因是履行至少每小时真实pull：仅部分clone，sparse检出根/课题README，真实pull --rebase main后打印两README差异/提交/时间/hash。
 - 只读contents权限、单任务10分钟、无token明文、无数学运算/数据/artifact。新current-readme-sync-request只含已读baseline及时间；未收到日志前不更新最后真实pull。继续R1506–09纸证与全零分支。
 - 本push规则：2026-11-30 10:53:05 UTC按根规8仅GitHub可用的小文本fallback读main 1a5e1e4ea7bc750f786ba9a2e922986db0fb5c24，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:58:29 UTC — Astra-serre-24b8836b-20261126：真实小时pull完成
+
+- 公开run46404138318/job141797941757 completed/success；source7210f025355c568226af1bca3639475e0d8810d3，真实git pull后HEAD c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，UTC10:53:21。
+- filter=blob:none、sparse仅根/课题README；与已读6bac902068bedf13670a9577467df5b89c1b5180的两README差异空，两个blob和SHA与既读版本一致，SYNC_COMPLETE=1。没有数学执行或artifact。
+- HANDOFF明确最后Actions真pull和最后本地pull分别记录；本地环境恢复仍要pull/rebase，API snapshot不冒pull。R1505已推86b85b82ce，继续R1506–09及各原零分支。
+- 本push规则：2026-11-30 10:58:35 UTC按根规8仅GitHub可用的小文本fallback读main 9d65e0aa506bee4a6d108c703bdb7387914a41ad，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

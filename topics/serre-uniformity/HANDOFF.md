@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：1a5e1e4ea7bc750f786ba9a2e922986db0fb5c24**（2026-11-30 10:53:05 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：9d65e0aa506bee4a6d108c703bdb7387914a41ad**（2026-11-30 10:58:35 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae，2026-11-30 10:53:21 UTC**，在公开Actions run46404138318/job141797941757执行；部分filter=blob:none、仅检出两README、差异空。最后本地pull仍为b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7/10:04:36，终端恢复仍须本地pull。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。终端重试仍无环境；新增serre-rules-sync公开只读workflow执行真正部分clone/pull/两README差异，本条仅提交输入，收到日志再记实际pull。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
+CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。终端重试仍无环境；serre-rules-sync公开只读workflow已真实partial clone/pull成功，继续按至多一小时的间隔发新baseline请求。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
 [本轮完整H前态](handoff-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)、[完整open前态](open-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)逐字保存全部已读规程、原公式、来源、运行 pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为入口。
 
