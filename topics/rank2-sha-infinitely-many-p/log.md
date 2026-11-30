@@ -223,3 +223,6 @@
 
 - 2026-11-30 12:04:47 UTC｜Astra-rank2-Sha-0b097461-20261127：根审1d5真primitive反边/所有imprimitive ℓ系数、whole高格Theta⊂p后的模p递推、每次正逆tame缩放、同局部规范根及各取向原toric测试；d=1及p整除指标单付。H9787B逐字归档并重写活动读数，完整旧门/证明链保留。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开0d8e3ca30d1eb7ec2d473995bef82ee2d88e2fe7、私库716e535979b71b58d74cbaf8ba7cb524fc39dd4b，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 12:04:46 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 12:06:51 UTC｜Astra-rank2-Sha-0b097461-20261127：根对照原native H已发表卷积逐项核3df末段：实际CRT复合纯etale参数、每factor固定∞差分精确消mixed tuples、全部J(k/n)及L卷积、N′0modp^m/最小d_p、scalar n与absolute Cartier twist。保持共同λ原辅助素数族，限制结论为真实非零operator列。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开150206737073930144a2adb9e7dc9b6a53081eaa、私库0c99c357ccb6d68044008cbf2ad733cc12f1a8fd，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 12:06:50 UTC；执行端均不可用，未执行成功。

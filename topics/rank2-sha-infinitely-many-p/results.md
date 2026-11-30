@@ -85,3 +85,8 @@ E389：原 complete proper mixed 源及所有 CM/Weil/水平修正已进入真�
 ### R1082：完整标记 ray 的整平方递推（2026-11-30）
 
 逐真实 primitive/非primitive边计数给完整 ℓ²-Hecke 三项，保 φ_(ℓ⁻¹)、φ_ℓ、ℓ^n(−b/ℓ)、ℓ^(2n+1)和全部stab。原radial模p本征关系由whole lattice Θ⊂p传给Θ/p；a=d m²精确返至A_d(φ_m)，无Hecke值或class数分母。规范s_v(d)=s_v(a)/m保同有向local embedding，各有限根取向分列；bad令每条已付物理ray的全部系数为零，p整除指标另由零锥和旧全theta处理。尚未给该完整series非零。 [完整证明](results/R1082-integral-square-recursion-on-complete-marked-rays.md)。
+
+
+### R1084：任意导子长度的原 Cartier 非零列（2026-11-30）
+
+每个 q_i 的真实 affine deck 差分固定乘法线并令 v_i(∞)=0，从而精确删除所有非纯 étale 复合箭头；不再依赖错误的统一指数界。原 n=∏q_i Tate 尺度和每个 CRT 非零频率给指定 N′ 的完整卷积 n∏v̂_i·h_ℓ c_(d_p)≠0。因此每个预定长度和 m≥2 都有原 C^m(H_(⊗I_i)f_*) 非零列，保持共同 Selmer 行及全部既定 CM 处方。没有由列非零推完整算术迹非零。 [完整证明](results/R1084-arbitrary-conductor-actual-nonzero-cartier-column.md)。
