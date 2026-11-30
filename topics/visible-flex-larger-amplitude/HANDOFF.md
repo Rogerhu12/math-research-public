@@ -142,7 +142,6 @@ root于2026-11-30T16:58:59.620353+00:00在公共Actions临时partial sparse clon
 
 
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 0df3c54421c59f95960ca0124418885d076f91aa
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 3e976da02f4cdcc4a48d7868d7378a6b19d81a0b
 
 - **R1196。** R1196在同R1176有限g给四整交叉轴带、两帽、16真正K角germ和某固定充分小δ的完整.94管/held1.92；所有同带marks全壳距离exact。旧异带角路<2.11而新弦>2.35，故固定这些端姿任filling Gram误差>.23；不得把局部角germ或小δ存在偷换全g/已定δ=.01。
 
@@ -152,3 +151,4 @@ root于2026-11-30T16:58:59.620353+00:00在公共Actions临时partial sparse clon
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull f3e76988f02b915fb4002043331979a6e71bd398
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 82c31b89d7b5c9602c90171a5b1b20fc096d4a93
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull cbd584865bd0d31db94a59ce77b7e58c53b56041
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 8bfba4c14d154c0df50d69aaf9a5310b9233a367
