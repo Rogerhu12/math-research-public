@@ -1,0 +1,32 @@
+{
+  "number": 4007,
+  "message": "ISP 4007: pay the remaining t-zero heads and combine true N-second with B-first sources",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-tzero-B-half-heads-4007-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-tzero-B-half-heads-4007-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3991全3+2 p0、4004 e2整HA闭；4005–4007 t0四面闭/原B半权头付款，4003η头/4000真δsc/3998全27；3971尾冻结。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991全3+2 p0原闭、u/A/c/p已付；3993十V、4001 Δ两头、4002一般I4原cover保。t0有3996双参、4005整D0/Dhalf/W0闭及真RB恢复、4006整v0闭。[4007原B/半权头付款及N2–Bfirst两向合成](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md)由原P差直接付B=K+p/2，完整ζ=1−2v闭面经原EB+E0返640，故B/ζ/(D−x)同t0单位；真Bfirst付QB，N2与2vZ²B−QB CN有显示两向普通返回。所有E0符号按原mean统一，未刊3557已修；尚无七真源整体1，固定新FIRST源dcbf188/input7f8d24静态待全文审核，未执行，未知x纤维及旧失败尾均保。"
+    ]
+  ],
+  "indexEntry": "- **完整原普通单位／3+2准确t0的B、半权头与N2–Bfirst两向替换** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md)：未取零商的原P差给B显示逆；整个1−2v闭面保真实mean和式，经两条恒等式返640。原B第一jet给QB逆，完整N2保T1平方与正确E0误差，和2vZ²B−QB CN互相普通返回。单位仅限t0，未闭全部七源。",
+  "logLines": [
+    "4007最终ae6a7f787453d0e88fbca013cda5958834c92df1/7669B/277拆行/SHA256 213df7248fc8c51c08af1ba05386968d60d61c9cfac9e88a1a4f2c6e6d9ba1f9，root全文及全部恒等式手核；未刊3557继承E0反号已同步修好，0数学执行。",
+    "原P差2(P0−PB)=p+(3c−1)L+δQ+2δ²−2δ³，连同EN/RB完整差商直接给B=K+p/2普通逆；ζ0中D=x，P差恢复b，PB/正确EB+E0给Q2/Q3，两条Euclid返640。",
+    "因此仅整个t0付款B、1−2v、D−x；原Bfirst消k给JB=QB W−2vZ²并付QB。完整N2=BW−CN+RN保T1平方和+(ZG+W)E0/2，QB(N2−RN)−BJB=2vZ²B−QB CN，显示两向性。",
+    "未关闭整个t0或全3+2，不把临时x或单Schur头升级为单位；新的完整七源静态包已固定但仍未执行，必须全文原来源审完才准唯一FIRST，所有未知x纤维和资源尾保留。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md",
+      "blob": "ae6a7f787453d0e88fbca013cda5958834c92df1",
+      "sha256": "213df7248fc8c51c08af1ba05386968d60d61c9cfac9e88a1a4f2c6e6d9ba1f9"
+    }
+  ]
+}

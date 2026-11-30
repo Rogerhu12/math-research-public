@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整原普通单位／3+2准确t0的B、半权头与N2–Bfirst两向替换** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-B-and-vhalf-units-original-Nsecond-Bfirst-elimination.md)：未取零商的原P差给B显示逆；整个1−2v闭面保真实mean和式，经两条恒等式返640。原B第一jet给QB逆，完整N2保T1平方与正确E0误差，和2vZ²B−QB CN互相普通返回。单位仅限t0，未闭全部七源。
+
 - **完整原普通排除／3+2准确t0整个v0与真N极化误差** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-v-zero-ordinary-exclusion-and-Npolar-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-v-zero-ordinary-exclusion-and-Npolar-recovery.md)：原E0统一真mean符号，六条完整polar给L−2vB；v0真实P/mean/RB组合先支付局部g/x/σ，再付整Q4/Q3，显示三条Euclid返−225。仅同t0支付v，完整N2的T1平方和全部正E0误差保留。修正未刊初稿后逐式核毕，0数学执行。
 
 - **完整原普通排除／3+2准确t0的三个B临界整面与原F恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-B-critical-faces-and-W-zero-ordinary-exclusion.md)：真实T1非零保二阶项，D0由E2=6p²闭；Dhalf两普通j分量保完整N0/P2及固定非零常数；W0再由真实原P0/E0/N0/P2/PB返回304。仅同t0支付D/2D−1/Z/W，真NB1及完整EB误差恢复F并保七剩源；不称t0整空，0数学执行。
