@@ -32,3 +32,5 @@
 - [正空间框全文§5：连续材料幅上界](results/R940B-moving-positive-spatial-frames-on-a-nonaffine-material-motion.md)：真实仿射部/Poisson凸包/跨宽Gaussian相关矩阵与全时间三次控制，双中心使用同一平移；数值包围待实际计算。
 
 - [同一圆弧材料的斜中段真实36新增至46](results/R935-thirty-six-spatial-changes-on-the-retained-rounded-annulus-metric.md)：新独η30.89/κτ19.43及真同材弦仍失败，完整官档/费用；H39独立不合步。
+
+- [五材标全文§5：联合两端28点的全域刚距界](results/R940-five-material-labels-forced-by-thick-macroscopic-motion.md)：d_rig²≤3√6 E、D最优全域杠杆、PSD正根与完整双端二次弦；有限采样不自动给全域上界。

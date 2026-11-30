@@ -33,7 +33,7 @@ $$
  d_{\rm rig}(X,Y)\le e+R_0\max(1-\sigma_{\min},\sigma_{\max}-1).
 $$
 
-For completeness, the center belongs to the convex hull of its contact points since strict separation gives a center shift decreasing the maximal squared radius. Compactness gives a uniform decrease outside a neighborhood of the contacts and the first variation gives the decrease inside. Carathéodory supplies at most four contact points $x_i$ with convex weights $\lambda_i$ and this center as barycenter. Thus $2R_0^2=\sum_{ij}\lambda_i\lambda_j |x_i-x_j|^2\le D^2(1-\sum_i\lambda_i^2)\le3D^2/4$. In particular $R_0/D\le\sqrt{3/8}<49/80$.
+For completeness, the center belongs to the convex hull of its contact points since strict separation gives a center shift decreasing the maximal squared radius. Compactness gives a uniform gap outside a neighborhood of the contacts and the first variation gives a decrease inside. Carathéodory supplies at most four contact points $x_i$ with convex weights $\lambda_i$ and this center as barycenter. Thus $2R_0^2=\sum_{ij}\lambda_i\lambda_j |x_i-x_j|^2\le D^2(1-\sum_i\lambda_i^2)\le3D^2/4$. In particular $R_0/D\le\sqrt{3/8}<49/80$.
 
 ## 3. A quantitative necessary observable
 
@@ -70,3 +70,38 @@ $$
 $$
 
 This follows by summing the labelled rigid residuals and applying the triangle inequality, for either sign of $\det Q$. If $X'$ changes, retain its complete norm. In a finite affine Cartesian step the last inequality yields a convex second-order cone lower-bound constraint by imposing an upper bound on that norm. A conservative polyhedral form bounds it by the maximum of the eight signed coordinate sums. Scalar Chebyshev fits on finite point sets can supply weights and a direction for a proposed step. The small necessary threshold in §3 does not certify $0.3D$. A finite labelled lower bound certifies the requested amplitude only after it exceeds $0.3$ times a valid upper bound for the full initial diameter. An unsuccessful search on finite labels gives no upper bound on the continuum Chebyshev error.
+
+## 5. A stronger two-label conclusion using the joint endpoint geometry
+
+For arbitrary continuous maps $X,Y$ on the same compact label set into $\mathbb R^3$, let $r$ be the affine dimension of $z(p)=(X(p),Y(p))$ in $\mathbb R^6$. If $r>0$, there is a set $S$ of at most $(r+1)(r+2)/2\le28$ material labels such that
+
+$$
+ d_{\rm rig}(X,Y)^2\ \le\ \frac{r^{3/2}}2
+       \max_{p,q\in S}\left|\,|X(p)-X(q)|^2-|Y(p)-Y(q)|^2\,\right| .
+$$
+
+For $r=0$ both maps are constant. In particular, whenever the labelled displacement is at least $0.3D$, **some pair of labels has squared chord-length change at least $0.03D^2/\sqrt6$**. This assertion uses neither reach nor a metric bound. It concerns the alignment to the entire label set; the choice of $S$ depends on the joint endpoint images of that entire set. The earlier five-label conclusion gives the different observable of a signed non-affine displacement with exactly zero initial moment.
+
+**Choice of $S$.** Choose Euclidean coordinates for the affine span of $z$. Among probability measures on its compact range, maximize the determinant of the moment matrix of $(1,z)$. The matrix lies in a compact convex hull of symmetric $(r+1)\times(r+1)$ matrices whose first entry is one. Some matrix is positive definite because the range affinely spans $\mathbb R^r$. Carathéodory supplies a maximizing matrix with at most $(r+1)(r+2)/2$ support points, hence that many original labels, with positive weights $w_i$. Write $M$ for this matrix, $\bar z=\sum w_i z_i$, and $C=\sum w_i(z_i-\bar z)(z_i-\bar z)^\top$. Moving a small mass towards any label and taking the one-sided derivative of $\log\det M$ gives $(1,z^\top)M^{-1}(1,z^\top)^\top\le r+1$. Passing to centered coordinates splits off the constant block and gives
+
+$$
+ (z-\bar z)^\top C^{-1}(z-\bar z)\le r
+ \quad\hbox{for every label.}
+$$
+
+This is the determinant-optimal design argument of Kiefer and Wolfowitz. [Original paper](https://doi.org/10.4153/CJM-1960-030-4).
+
+**Averaged squared displacement.** Form matrices $U,V$ with rows $\sqrt{w_i}(X_i-\bar X)^\top$ and $\sqrt{w_i}(Y_i-\bar Y)^\top$. The Procrustes minimum of the weighted squared error over $O(3)$ and translations is $\operatorname{tr}(UU^\top+VV^\top)-2\|U^\top V\|_*$. Put $A=(UU^\top)^{1/2}, B=(VV^\top)^{1/2}$. By polar decompositions the nonzero singular values of $AB$ equal those of $U^\top V$: the partial isometries on either side restrict to isometries on the support spaces of this product. In particular $\|U^\top V\|_*=\|AB\|_*\ge\operatorname{tr}(AB)$. The weighted minimum is therefore at most $\operatorname{tr}(A-B)^2$, meaning the trace of the square.
+
+For completeness, let $E=A-B$. In an orthonormal eigenbasis of $E$ one has $(A+B)_{ii}\ge|E_{ii}|$ because $A,B$ are positive semidefinite. Hence
+$$
+ \|A^2-B^2\|_*\ge\operatorname{tr}\{\operatorname{sign}(E)(A^2-B^2)\}
+ =\operatorname{tr}\{|E|(A+B)\}\ge\operatorname{tr}(E^2).
+$$
+The identity uses $A^2-B^2=AE+EB$ and cyclicity of trace. All estimates allow singular covariances and allow both orthogonal components.
+
+For these labels put $\Delta_{ij}=|X_i-X_j|^2-|Y_i-Y_j|^2$, $W=\operatorname{diag}(\sqrt{w_i})$, $v_i=\sqrt{w_i}$, and $J=I-vv^\top$. Double centering gives $A^2-B^2=-JW\Delta WJ/2$. Its Frobenius norm is at most $\frac12(\sum_{ij}w_iw_j\Delta_{ij}^2)^{1/2}$, which is at most $\frac12\max|\Delta_{ij}|$. Its range is contained in the sum of the ranges of $U$ and $V$. This sum is the column space of the weighted, centered joint endpoint matrix and has dimension at most $r$. Thus its nuclear norm is bounded by $\sqrt r$ times its Frobenius norm.
+
+**From $S$ to all labels.** Choose a rigid alignment attaining the weighted minimum, including the optimal translation. Its residual at any label has the form $L(z-\bar z)$ for a single linear map $L:\mathbb R^r\to\mathbb R^3$. The weighted mean squared residual equals $\|LC^{1/2}\|_F^2$, while the uniform squared residual is at most $r\|LC^{1/2}\|_F^2$ by the leverage inequality. This proves the stated bound. The more precise bound with $(\sum_{ij}w_iw_j\Delta_{ij}^2)^{1/2}$ in place of the maximum also follows. The known Euclidean isometric-approximation problem is treated in Alestalo, Trotsenko and Väisälä, *Isometric approximation* (2001). [Original paper](https://doi.org/10.1007/BF02773375).
+
+**Use on actual poses.** For an arbitrary full affine-span set of finite design weights, the same argument gives $\frac12 L_*\sqrt r(\sum_{ij}w_iw_j\Delta_{ij}^2)^{1/2}$ as a squared upper bound wherever $(z-\bar z)^\top C^{-1}(z-\bar z)\le L_*$. A leverage maximum checked only on one sampled cloud gives an upper bound only there. For a candidate motion of both true endpoint positions, the differential of the signed squared chord change $|Y_i-Y_j|^2-|X_i-X_j|^2$ contains $2(Y_i-Y_j)\cdot(\delta Y_i-\delta Y_j)-2(X_i-X_j)\cdot(\delta X_i-\delta X_j)$. Along a Cartesian line the additional finite term is exactly $|\delta Y_i-\delta Y_j|^2-|\delta X_i-\delta X_j|^2$. These rows can monitor possible macroscopic motion on the actual embedding. Exceeding the small necessary pair threshold alone supplies neither a $0.3D$ alignment lower bound nor a conclusion about the unlabelled images.
