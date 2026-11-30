@@ -1,40 +1,32 @@
 {
-  "number": 3990,
-  "message": "ISP 3990: pay the original ramification third-jet determinant and linear position head",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-u0-third-jet-unit-3990-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-u0-third-jet-unit-3990-8542.md",
+  "number": 3991,
+  "message": "ISP 3991: exclude the entire original three-plus-two zero-curvature face",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-three-plus-two-pzero-3991-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-three-plus-two-pzero-3991-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3987 e2 HA/r0闭；3989 C43两域全返原1，K²整合稿待核；3990三邻三阶det/线性头unit，3988整E8 ω二次保留；3971尾冻结。"
+      "- 外均值5：3969全4+1、3991全3+2 p0、3987 e2 HA/r0闭；3990三邻三阶unit，3988整E8 ω二次保留；3971尾冻结。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。三邻u0 H*unit/准确x1分歧/全E8及原四阶两行→3988唯一FIRST全返：整E8唯一8维块上的首一ω二次，固定h²余式非零，全部根/两行/η0/原尺度保，未付分歧面1，无本次资源尾。[3990新真实三阶投影det与线性位置单位](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md)：完整FP/FN四五阶和五极式显示右逆，删第1列只用真实δ=(-ω,1,0...)；原单位det精确为detB·8dm/(zRH*)·x2r2·(x2r3−x3r2)²，故Jcusp和Kbar11(η+ω)−4Kbar12为原单位。每个差由原低jet/FP/FN/实际frame返回，不倒任意两行头、不更改3988目标。邻值θ/共同尺度纯稿已交待核；3971剩42列/泛域/z14/C尾冻结。3987单HA/r0整面闭，仅HA0付r；HA/r非零、单HB/HC、无活动交、外部H重根与双差七值/其它分拆继续。"
-    ],
-    [
       "2. rankH5",
-      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3989全C43唯一FIRST实际完整返回：run46379674108/job141715492147/1，2.569453961s/exit0/RSS50540；全部QQ因子恰degree1、42且各m1，两域各全45 NUM/DEN模数返回及全36对扫描，均complete_pair_gcd_is_one；2个expanded普通base、2个原厚度、2次完整积返回，全Fopen=1。最终字面已付Kold度9四项，15源末端只P2/PB/PB1/N2乘子非零；cert8293c09e274552986d50fc6b0f009c16ca903c1d7e4c31e59e9f25ac16463486，59nodes31leaves10rules DAG全返。61数学records完整metadata已刊，无资源尾/未返注册目标；精确p=K0普通1已成，原K²有限提升及全部三角恢复的整合p0排除稿待核推。一般p可逆全N2/P2与十行V纯稿已交待核，物理位置和其它四分拆继续。"
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。[3991全3+2曲率p0面原普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md)完整：3989唯一全C43恰degree1/42各m1，两整域全90 NUM/DEN模数/72对扫描/base/厚度/累计普通1皆返；以实际原C43必要式消全积，字面目标仅旧Kold，最终十五真实标签/分母全保。原三角恢复得1=J*+KT、已刊K²给1=J*(1+KT)+K²T²，完整κ/η/u运输及ρ自由基下降保所有厚度。故同一一般3+2原商u/A/c/p皆已付；x,D,F,t/Δ等未付。p可逆全P2/N2与十行V纯稿root已核待刊，九偶原源和ΔV严格给基1,t交理想，不预称一般3+2排空；继续t0/Δ0真实原面、实际位置及其它四分拆。3989全部61records实际已刊，无未返注册尾，所有旧资源失败尾不动。"
     ]
   ],
-  "indexEntry": "- **完整纯原单位付款／三邻u0真实分歧面三阶行列式与线性位置头** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md)：完整P/H四五阶含误差配方，五极式满射右逆与真实中心核给删列单位det；精确因式付(x2r3−x3r2)²再付Jcusp，尺度恒等式付Kbar11(η+ω)−4Kbar12。保η0/所有原位置厚度，不外推任意候选两行；0数学执行。附3989全C43两域完整普通1实际metadata，等待原K²整合排除稿。",
+  "indexEntry": "- **完整原普通排除／全单位3+2整个曲率p0面闭合，p获原单位付款** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md)：3989一次全C43分解恰1次/42次各m1，两整域全部实际NUM/DEN、普通base、原重数与全积返回；完整59节点/10规则将原必要C43消掉，字面目标仅已付Kold。原恢复1=J*+KT与K²身份有限提升给整个p0普通1，再撤原κ/η/u尺度并取完整自由二次常数系数。保零头与幂零厚度，只闭p0；一般p非零3+2和其它分拆继续。",
   "logLines": [
-    "3990原稿d6f8a01dc3c85db25dd481b791f96f8e515cff51/10026B，final95e28dfe5da723d2d57f1da15bf138bc299ff91a/10030B/SHA256 1d04c7906d4e3690b326fe3735ef6590c86b9f2162af81ae3fbaf31f23c68bea。root全文361拆行及完整det/jet尺度手核；只修两对多行数学定界符，create/fetch同，0数学执行。",
-    "Q=UᵀKV/(2γm)有显示右逆，真实δ核系数1支付删第1列det。完整FP/FN差式给ζ4/5、Y4/5；detB·8dm/(zRH*)·x2r2·Jcusp²原单位，付Jcusp。准确Jcusp=x2γw²/(8γm)[Kbar11(η+ω)−4Kbar12]，η0保，未向3988追加条件。",
-    "附3989全61数学records实际metadatae36e100b323e7da3ed7c42a9779546466b16b51b；08:12:35.213009–37.782705 UTC，2.569453961s/exit0/RSS50540，stdout194400B/SHA b484036f262a35f323675791d7dfaf3251f7d735197e84f07cd13ebc22827cd0，stderr0，无重启/资源尾。",
-    "全C43恰1与42次各m1，两域均全pair-gcd1，全部actualDEN/modulus/base/厚度/全积返回；final8293c09e...、DAG9c24f726...共59nodes31leaves10rules，字面目标原Kold而非支持大幂。原K²整合p0证明与一般p可逆十行V稿待核；其它开放面继续。"
+    "3991完整整合证明978ae17addf57872faba01f964a00651e176065d/14386B/381拆行，SHA256 4de6a5aa7adad75ca3eaf46011c5f8f41bc3c03014222f2e4fd903b267e7199e；root全文核、正文无改，合成0新数学执行。",
+    "3989两完整QQ因子φ1φ42各m1；全部90输入模数/72对扫描/2expanded base/2厚度/2全积和原15 DEN已实际返。两base分别f13c380a...、2f2c2802...；final8293c09e...；全DAG59nodes31leaves10rules SHA9c24f726...已刊e36e metadata，字面目标原Kold度9四项无额外因子。",
+    "全累计ΣAi ni+B C43=1与旧ΣOi ni=Kold C43给Σ(Kold Ai+B Oi)DENi RAWi=Kold。全部原恢复误差严格得1=J*+KT，原K²有限式给1=J*(1+KT)+K²T²；未改K²为K或丢原厚度。",
+    "规范p=κpold/u；全部P/N/mean jet真实齐次尺度和ρ²κ自由基完整返回，取常数基系数得原I+(pold)=1。仅同一3+2的p现已付；下一纯十行V接口仍保t0/Δ0，未称一般图或普通ISP完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md",
-      "blob": "95e28dfe5da723d2d57f1da15bf138bc299ff91a",
-      "sha256": "1d04c7906d4e3690b326fe3735ef6590c86b9f2162af81ae3fbaf31f23c68bea"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-three-plus-two-C43-all-fields-first-actual-8542-metadata.json",
-      "blob": "e36e100b323e7da3ed7c42a9779546466b16b51b"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md",
+      "blob": "978ae17addf57872faba01f964a00651e176065d",
+      "sha256": "4de6a5aa7adad75ca3eaf46011c5f8f41bc3c03014222f2e4fd903b267e7199e"
     }
   ]
 }
