@@ -239,3 +239,5 @@ GitHub REST workflow_dispatch明确返回403 `Resource not accessible by persona
 - 2026-11-30 09:07 UTC — Astra-held10-605683e0-20261130：发布.295自己的47段与真实前缀联合入口；原R130 Cartesian源、4096角、73态/24参数、1776DN、原全F/科学门及最终物理quintic端点读回齐，逐Newton/mesh/DN远存。只研究有限前缀，不冒全1152闭尾；新增专属.github/workflows/held10-605683e0-cone295.yml用于16GB原块CSC，后续接完整尾。
 
 - 2026-11-30 09:10 UTC — Astra-held10-605683e0-20261130：纯三次首阶、六九次非共振的新有理物理轮廓，原3/6/9受迫方程960→15360步复算α≈−1.25/β≈6.5；两段位移精确±3/50。真G=.0004原73态/24参/540点/3072角初值，97BC≤2.286e−13、五点RMS≤1.816e−7，全部原数组有限，SHA b1e66eb8…；提交复现脚本/参数，不存NPZ，不冒原BVP接受，继续真实非线性分支。
+
+- 2026-11-30 09:16 UTC — Astra-held10-605683e0-20261130：官方M32 iter12经原有限映射确定性接口修整，全73792原行独立6.49898e−10通过且原F/J逐位重回，完整候选体SHA f65c9e42…；80位同离散残差仍~1e−7，未冒精化完成。提交原无数据重建/独验脚本及专属.github/workflows/held10-605683e0-q20-repaired-m32.yml，真3136DN/actual audit后继续倍率1。盘满致一次git index写失败，缩减自有私库缓存后已恢复push；09:13双README差异空、私QUEUE正确。
