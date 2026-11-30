@@ -1,0 +1,39 @@
+{
+  "schema": "ended-ret100s-documentary-protected-scope-registry-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-protected-55-through-60.json",
+        "name": "ret100s-protected-55-through-60.json",
+        "git_blob_sha": "efc13fd2b34e812ef04b63dc74e113dcebcbb378",
+        "bytes": 24081,
+        "sha256": "ff960e535901e8491d6fc61cd0a4df15212d11f6d23fd6255bc4d6ca25ce2007"
+      },
+      "new_note": {
+        "role": "Completed administrative inspection of 91 historic scoped source identities",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-protected-55-through-60.json",
+        "name": "ret100s-protected-55-through-60.json",
+        "bytes": 11000,
+        "sha256": "5e6ee5705364aa93dba2b287857afa6fe2765283a4c7968471f700cc3cb1b5cf",
+        "git_blob_sha": "401c3a50524b4766cc0a342350d401e974cd88ca"
+      },
+      "bytes_saved": 13081,
+      "original_inventory_rows": 91,
+      "immutable_exact_tree_rows": 74,
+      "literal_rows": 17
+    }
+  ],
+  "reader": {
+    "role": "Restore the original four-column documentary identity table using Git tree names and object IDs only",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ended_documentary_tree_sha_table.mjs",
+    "name": "restore_ended_documentary_tree_sha_table.mjs",
+    "bytes": 1642,
+    "sha256": "374eaa9a25755e46c47232fcf4ff0f4dc6d977f88839100aef9edfd97448454d",
+    "git_blob_sha": "6feb605b0c4f348c2be2e5080cc1afe077b365e2"
+  },
+  "net_topic_if_all": 11439,
+  "scope": "Only the retrospective clerical protective list from the finished RET100S/R review changes its own physical layout. All 91 original path, size, SHA-256 and Git values survive exactly. For 74 rows the directory name and immutable Git blob were confirmed by the original committed tree metadata, checking size independently. All 17 detached or otherwise unmatched rows remain literal. Every original SHA-256 and size is stored literally. No protected scientific source, scientific resource record, parameter, previously prepared source, pending record, output archive or current parent is altered or read for this operation.",
+  "dependency": "The actual RET100S recovery executable computations/reproduce_ret100s_historical_sources.mjs (Git 04e8931e08ff570b69727f8dfcd79219cae64155, 2663 bytes) was read whole. It reads the main recovery manifest, each registered patch document and each item.parent, applies the separately retained whole-source restoreSource module and checks the original outputs. The 91-row scope list is in the protection.latest_fixed_or_prepared_scientific_inputs documentary review field. The runner never reads that field. Original RET100R narrative also cites it as the 91-source completed protection audit. The manifest and all actual replay inputs remain identical. This external audit is different from the protected source objects named within it.",
+  "inverse": "Actual full original SHA-256 and Git checked through the same named current public record. All rows rebuilt with original key order and array order; original entire 24,081-byte two-space-indented body matched byte-for-byte. The reader verifies full Git, byte count and SHA-256. Its directory lookups need only tree names and Git IDs; it does not open scientific source, source metadata payloads or historical outputs."
+}

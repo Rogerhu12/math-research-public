@@ -1,0 +1,575 @@
+{
+  "schema": "nineteen-finished-ret100s-first-publication-catalogs-original-commit-and-tree-metadata-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-portable-gamma-original-source-publications.json",
+        "name": "ret100s-portable-gamma-original-source-publications.json",
+        "git_blob_sha": "c97d87e0e78e6b29476a5b51f7190c9296edf4b1",
+        "bytes": 2884,
+        "sha256": "93c467d53c71d909a14b3cbad495058d67ab27b21eb4d8c34bc8ac46a1e16d37"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-portable-gamma-original-source-publications.json",
+        "name": "ret100s-portable-gamma-original-source-publications.json",
+        "bytes": 1773,
+        "sha256": "737857a1b824a6677ebca3cf74213119fcbc89a0654e886dff7d315616106a4a",
+        "git_blob_sha": "6a272468bc5f3a87171123d964eaa6be001b6b36"
+      },
+      "bytes_saved": 1111,
+      "first_registered": [
+        "computations/ret100s-portable-gamma-original-source-publications.json",
+        2884,
+        "93c467d53c71d909a14b3cbad495058d67ab27b21eb4d8c34bc8ac46a1e16d37",
+        "c97d87e0e78e6b29476a5b51f7190c9296edf4b1"
+      ],
+      "matched_release_commits": [
+        "0dd3a4bc9edec7c3904991861947937271293217"
+      ],
+      "matched_complete_companion_rows": 5
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-portable-m320-original-source-publications.json",
+        "name": "ret100s-portable-m320-original-source-publications.json",
+        "git_blob_sha": "6deb8a69ed9d3d564a106342a0dc418c38771322",
+        "bytes": 3404,
+        "sha256": "a4039d73d8a6810a698f2a631598eb160783d48d82fa9898aca2028535a6d091"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-portable-m320-original-source-publications.json",
+        "name": "ret100s-portable-m320-original-source-publications.json",
+        "bytes": 2265,
+        "sha256": "c0cba603cb2123673eef6b3ad78b1d5295ad50c47892dd0b0662e92cd7b262d6",
+        "git_blob_sha": "698c50842443cc2ad6a9f56b5270a5bea01c6b13"
+      },
+      "bytes_saved": 1139,
+      "first_registered": [
+        "computations/ret100s-portable-m320-original-source-publications.json",
+        3404,
+        "a4039d73d8a6810a698f2a631598eb160783d48d82fa9898aca2028535a6d091",
+        "6deb8a69ed9d3d564a106342a0dc418c38771322"
+      ],
+      "matched_release_commits": [
+        "5feb2207f7c0dcf7832fa10f6f05f7abc22a531a"
+      ],
+      "matched_complete_companion_rows": 5
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run01-original-source-publications.json",
+        "name": "ret100s-run01-original-source-publications.json",
+        "git_blob_sha": "18e5d8bbb2c893f06a050b778c2622c8f7e596a7",
+        "bytes": 3296,
+        "sha256": "857d32ee0fd55e86234cafa8205c7f5762d444be1ebb9f1d7a28f44e98f4185d"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run01-original-source-publications.json",
+        "name": "ret100s-run01-original-source-publications.json",
+        "bytes": 1715,
+        "sha256": "f7b00e53b4b11d2fda86f102d18cf73b8b314d0d4f21667910e357bd5b7a53f6",
+        "git_blob_sha": "2208058edbc2eb76a4a02c60b6d16e8d8017a63b"
+      },
+      "bytes_saved": 1581,
+      "first_registered": [
+        "computations/ret100s-run01-original-source-publications.json",
+        12186,
+        "31e1d068be7139e3cc188e71f1e4e7a7f8e3d97e4a38c0d0c78f24f7953c5e9c",
+        "fc8c3def0531e62c51b919f70d540655368a45f0"
+      ],
+      "matched_release_commits": [
+        "49de46d75801dc143197e913edf46c2b49551c96"
+      ],
+      "matched_complete_companion_rows": 7
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run02-original-source-publications.json",
+        "name": "ret100s-run02-original-source-publications.json",
+        "git_blob_sha": "06c3a44f9ec776b5115684e74edbf1b63ebe7f11",
+        "bytes": 7348,
+        "sha256": "2c453ffc36e6c71488e894f48fd4a0f7389bb1d7d0b3c832d9b55c260cbb7aac"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run02-original-source-publications.json",
+        "name": "ret100s-run02-original-source-publications.json",
+        "bytes": 2963,
+        "sha256": "3c58138371ddf93dc94016f0e7ab3647b39e609b618f89596787709e7b76d915",
+        "git_blob_sha": "68cba25bf0134e47ee5ba203fd412d930d639416"
+      },
+      "bytes_saved": 4385,
+      "first_registered": [
+        "computations/ret100s-run02-original-source-publications.json",
+        11053,
+        "07ac4078cd62af0b03ffad09f275e3356e9308a2a80dca5dc762c3e61a9ee05e",
+        "6678723907141dd23012346ecf15e3244324ae2c"
+      ],
+      "matched_release_commits": [
+        "2a7c055d3dfd712f6e204bed877b8324c022b785",
+        "2621cf90d188d31100b7734a35693ea9727ddac6",
+        "97d24ef0fc5b4f3ad6fb738f97e9b9cc6e60c153",
+        "01b98351b40385675c5cf85bdd4ea28637055a24"
+      ],
+      "matched_complete_companion_rows": 15
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run03b-original-source-publications.json",
+        "name": "ret100s-run03b-original-source-publications.json",
+        "git_blob_sha": "1753716e1aadbd93be92f2e9be8ae52375e321c0",
+        "bytes": 3271,
+        "sha256": "9a28ceda2cb8e76205d3e585fad3d800fbd315a6172f066f7530c916dcdc3ae5"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run03b-original-source-publications.json",
+        "name": "ret100s-run03b-original-source-publications.json",
+        "bytes": 1623,
+        "sha256": "4c03d53b3ad6a50ac03578207bf043b83af8f4e2cc68116e99d5cea3f32dbc57",
+        "git_blob_sha": "a1d914d1d339c76d880d5b7050e5d08fa45d3f2b"
+      },
+      "bytes_saved": 1648,
+      "first_registered": [
+        "computations/ret100s-run03b-original-source-publications.json",
+        5854,
+        "995b1e2f90be36d80676ff6570206fd4e79d46f880f8b67104bfe8f6c3a981fe",
+        "01be7af17c6103f92cf4ac047ce4996083dc4adb"
+      ],
+      "matched_release_commits": [
+        "75f6d0adc1e7f2ee6da455453e53c9e3e5fcda49",
+        "a4e081b9509fd211644ea227ba87403ca7ea1275"
+      ],
+      "matched_complete_companion_rows": 6
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-06-original-source-publications.json",
+        "name": "ret100s-run04-06-original-source-publications.json",
+        "git_blob_sha": "81705146c0a88f93a93e15299b1f99f49b720938",
+        "bytes": 1592,
+        "sha256": "76d20d57a2e0a700390d2ea821f18e6770c7d6ef55a1687606c0934e8086dae2"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-06-original-source-publications.json",
+        "name": "ret100s-run04-06-original-source-publications.json",
+        "bytes": 1139,
+        "sha256": "c9d9daf37ca70ca2c16d7e6eeca9b2e35c9771d25a498740bc30d852c33f8fa6",
+        "git_blob_sha": "1332aad4f98a395dafc076042b29f93bbdb584c3"
+      },
+      "bytes_saved": 453,
+      "first_registered": [
+        "computations/ret100s-run04-06-original-source-publications.json",
+        1850,
+        "ff63986c33a0216314db7189301db3f5cefefc2bd6db953c1223592b77b8d7ff",
+        "51d1c33c10c300cb57689becc8e963dbc72b3668"
+      ],
+      "matched_release_commits": [
+        "02e4d60c5bff539a645301b6e5f888904db5d9ea"
+      ],
+      "matched_complete_companion_rows": 2
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-original-source-publications.json",
+        "name": "ret100s-run04-original-source-publications.json",
+        "git_blob_sha": "4b158ae7ef6d1bee528a1ba1578bd4b8e0696e4d",
+        "bytes": 2211,
+        "sha256": "3261d26468d3fd462efbb451a998481d138f7ba6fa67ecf7b1f5b3b21b839f90"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-original-source-publications.json",
+        "name": "ret100s-run04-original-source-publications.json",
+        "bytes": 1317,
+        "sha256": "16e8e0b0cdd306772c02959dbbd57791fbd62705b74ed8ac7b38a53e5a3eef75",
+        "git_blob_sha": "79744d9bb32a6c2c48cdef932ae2fa48ee1c76c1"
+      },
+      "bytes_saved": 894,
+      "first_registered": [
+        "computations/ret100s-run04-original-source-publications.json",
+        5444,
+        "6952a5d7ea350bbc587a6046230361c1c4330d138a1edea8389d2cba70a79f4c",
+        "fcf427c2a51a2e9fc8c3b2d84b5e382be1b994e5"
+      ],
+      "matched_release_commits": [
+        "fe16e9225d78d2a67182c5a48fae8e649abfbf9c"
+      ],
+      "matched_complete_companion_rows": 4
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run05-original-source-publications.json",
+        "name": "ret100s-run05-original-source-publications.json",
+        "git_blob_sha": "c02a48729ccdc4094bc1e59b2aa5b0faad032d89",
+        "bytes": 9759,
+        "sha256": "71183f621c4c4e348e99f7e992bfa8d0f279bd80c10f1cc88b276aa915925e0b"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run05-original-source-publications.json",
+        "name": "ret100s-run05-original-source-publications.json",
+        "bytes": 4152,
+        "sha256": "6fa8285fc4dc3a3ba7c22d2f79d77d5d00e55d03b42ca8887389c8b976330082",
+        "git_blob_sha": "e5e531e56ce802c5e53cf07022cf38ca78c0e1e7"
+      },
+      "bytes_saved": 5607,
+      "first_registered": [
+        "computations/ret100s-run05-original-source-publications.json",
+        19090,
+        "5238a6577f36ddc50de4c06026f548de5abd096876191b90c4e4a36f8b9be45e",
+        "f322c487d6772e5e2778b12d8bbb3b3bf08628b7"
+      ],
+      "matched_release_commits": [
+        "a93699427718235cb07d70c8f0971e5981dbfbe1",
+        "4b892504f20ea409eea9159f558887d4db3a247d",
+        "30e589214abe6fe485eabc26ff2028d52d109e5c",
+        "a3da90d7987144772dbaa0aa2357cf975a61f117",
+        "3b0d7cdf05d7fada1a5c4a81ec7fd13c3bcd25e9"
+      ],
+      "matched_complete_companion_rows": 18
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run06-original-source-publications.json",
+        "name": "ret100s-run06-original-source-publications.json",
+        "git_blob_sha": "5608913c122bea93e391a51a4889b553d0ddabd1",
+        "bytes": 4760,
+        "sha256": "cf27e082c002477d610a6758553b41fe54b5c8b20eaaa44ea48e4a30e6538ce2"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run06-original-source-publications.json",
+        "name": "ret100s-run06-original-source-publications.json",
+        "bytes": 2500,
+        "sha256": "52f36b7d90de0fa84ca59b98db16d0a4ee6a95eb0d25ed2a0883879a05d872e4",
+        "git_blob_sha": "348d88c1901aa07c718b316f75ef43f649d0cff9"
+      },
+      "bytes_saved": 2260,
+      "first_registered": [
+        "computations/ret100s-run06-original-source-publications.json",
+        7238,
+        "c3765942b16a4437dce687c9e2120770657a6a46ab223409094e3cd97f644530",
+        "ce865fbcf72b7cbaa0ffd80f1bc8722d312b4799"
+      ],
+      "matched_release_commits": [
+        "6452508d6135797cf27f15af6df7cc6f0bb17013",
+        "d8e94b825e6d908d14d4879f3f9d1ce960e3f954"
+      ],
+      "matched_complete_companion_rows": 8
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run07-original-source-publications.json",
+        "name": "ret100s-run07-original-source-publications.json",
+        "git_blob_sha": "3f2bcd233fe3008167deff9ffaf26b276b504818",
+        "bytes": 1904,
+        "sha256": "6196f1c6415f1d95da945226e6da48bfb280ce19454e1da1dad9c62d58170b54"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run07-original-source-publications.json",
+        "name": "ret100s-run07-original-source-publications.json",
+        "bytes": 1229,
+        "sha256": "2b3983ae06ef9373574bbb8abeb1f843140e289321baf1737838469406864418",
+        "git_blob_sha": "5789e3234d24774c32051fd0775cbdeff45f6787"
+      },
+      "bytes_saved": 675,
+      "first_registered": [
+        "computations/ret100s-run07-original-source-publications.json",
+        2860,
+        "cd25ed74c8fb7fbabe2cc8e4ca772c33a3dec56be9258ef9966c4d6e806e8630",
+        "680ba9d2f5ddb78804ae0f67587ff2526f4890a3"
+      ],
+      "matched_release_commits": [
+        "e9f24b8d18967ceece19d12e52667fad6c88eb8d"
+      ],
+      "matched_complete_companion_rows": 3
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run08-original-source-publications.json",
+        "name": "ret100s-run08-original-source-publications.json",
+        "git_blob_sha": "cecc081bebeb219b5118300f3f34242379b6d0bd",
+        "bytes": 13283,
+        "sha256": "c0373c7d699674d1a484a416fd75b7cfeb9b5e8a2517ca2023792c3ba189706c"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run08-original-source-publications.json",
+        "name": "ret100s-run08-original-source-publications.json",
+        "bytes": 5790,
+        "sha256": "5c6c390cc0bec66920466fb7c4ab45525091fadb3db2d54a7f8fdab47000308f",
+        "git_blob_sha": "418b2ee6444faf04597f6e475f4dcb937143e4a8"
+      },
+      "bytes_saved": 7493,
+      "first_registered": [
+        "computations/ret100s-run08-original-source-publications.json",
+        17502,
+        "a08a6d8f23d0abeea7e443fe40c48e0dec78fff7f0b0160d155ac86a947430c5",
+        "def01491d13b82e8a6ad0b7038c51ad287a383ea"
+      ],
+      "matched_release_commits": [
+        "612d82679c59a11778e4218e36c23b348609a52f",
+        "a369d48b7724246e1b8a0e868ebc32b90e720372",
+        "73215fb2696fb6e921bdc8bb8ec7d559a43d0eb1",
+        "291adcd2b2f4de1dac4c7118dbce69b471dc5813",
+        "f73d7ab9311f92b9da34596e5317a3a66cca730c"
+      ],
+      "matched_complete_companion_rows": 26
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run09-original-source-publications.json",
+        "name": "ret100s-run09-original-source-publications.json",
+        "git_blob_sha": "9dae747ead4921a86d431842982bf499a35f0377",
+        "bytes": 13611,
+        "sha256": "f73aceb23a68e1f2ce998c6e5b7be6d7030729ed7fb85fc27b34eb4cdae9dba8"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run09-original-source-publications.json",
+        "name": "ret100s-run09-original-source-publications.json",
+        "bytes": 5986,
+        "sha256": "5c9874ca2eb6a13804c6b5c96e9a6a193c4bb286d6131734630373a30a6a789b",
+        "git_blob_sha": "33d98e84155355611eb4820136ba7e054ecb0238"
+      },
+      "bytes_saved": 7625,
+      "first_registered": [
+        "computations/ret100s-run09-original-source-publications.json",
+        19113,
+        "173a75ac78f52c153c31f959a355d0db0b5c0062a4a795ae3fd02beb08eb0e1a",
+        "30ee62de986b433376437103d27e892a39b0d0cc"
+      ],
+      "matched_release_commits": [
+        "958632ebb7d24f7c8875ec5a357dbb7f706ad797",
+        "852bfb85ddec216322ee9ff490ebcb24b24cc029",
+        "ee9a62c059eeab4456936ebf47f0e8e0d67a5d81",
+        "2fa7f0238f1d5b3015e5897223076eb278d87834",
+        "aa685bb4003b3ecbaf42cf74b872ec0b4d83c704",
+        "52c6161142b64f955b6ade2e83257ede4f810a01"
+      ],
+      "matched_complete_companion_rows": 25
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run10-original-source-publications.json",
+        "name": "ret100s-run10-original-source-publications.json",
+        "git_blob_sha": "54bb9421242ecd4d425ef6f94d787995059c9f3a",
+        "bytes": 2701,
+        "sha256": "b6e430a0a9a421eb36127974afe68466492be828d48efdac2d2cb38fabacf75a"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run10-original-source-publications.json",
+        "name": "ret100s-run10-original-source-publications.json",
+        "bytes": 1594,
+        "sha256": "1b2e71e6deca1c348c6fe9f84b742d9ce63a10001ee1c40e5bd2454851720f21",
+        "git_blob_sha": "981154cc8ddeaf7bfd0559aea9c0233b193d5683"
+      },
+      "bytes_saved": 1107,
+      "first_registered": [
+        "computations/ret100s-run10-original-source-publications.json",
+        3240,
+        "d8df8fc3370bdb4420dc1086a25c99b2ed5ea889f8ff9ceaefb8d4452304f8ce",
+        "d575823fedd12b3e17004750e23b8fd7b0a35503"
+      ],
+      "matched_release_commits": [
+        "629b5d965d072cad7c405576ce89c7cd2054750c"
+      ],
+      "matched_complete_companion_rows": 5
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run11-original-source-publications.json",
+        "name": "ret100s-run11-original-source-publications.json",
+        "git_blob_sha": "e66898163ada37c80e53cf8da0d6de13609acf1c",
+        "bytes": 3473,
+        "sha256": "708e9fa92d9dbf713759c50cb7c87f0c18a07b8f82f4e988dd6b22a0f5e5ffe5"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run11-original-source-publications.json",
+        "name": "ret100s-run11-original-source-publications.json",
+        "bytes": 2010,
+        "sha256": "3d2ed5818fb8776da98fb60a590f74ccb3087397bd294befdf1b1956323da55f",
+        "git_blob_sha": "32e09fb1c61b835f046f587ce50991130f85d743"
+      },
+      "bytes_saved": 1463,
+      "first_registered": [
+        "computations/ret100s-run11-original-source-publications.json",
+        4027,
+        "e3fc0d32c12debdf8c1e6e5e4d7318db793e7548edf76c74969444692e96c013",
+        "fdb35dd0ea16ceac2b85a1f4c320867bc5a69e92"
+      ],
+      "matched_release_commits": [
+        "8b6c340e6640bb240dedf708f8b9ad52649eadbd"
+      ],
+      "matched_complete_companion_rows": 6
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run12-14-original-source-publications.json",
+        "name": "ret100s-run12-14-original-source-publications.json",
+        "git_blob_sha": "4303b2e583ecb08795b68a00d92b810035404856",
+        "bytes": 2549,
+        "sha256": "0936731509a5a944cd66e0bd9253fc348a9e03339a38b35d72fcf666bdbf3e37"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run12-14-original-source-publications.json",
+        "name": "ret100s-run12-14-original-source-publications.json",
+        "bytes": 1659,
+        "sha256": "c6920de32674a0bc32747584b9ffd9d916608c26ad081a1b173d9e6fd70a10de",
+        "git_blob_sha": "ee1c93f3f430676335f5dbb576dd9c9b4e523355"
+      },
+      "bytes_saved": 890,
+      "first_registered": [
+        "computations/ret100s-run12-14-original-source-publications.json",
+        3069,
+        "8ac3ab9e3322335fb5a333a163a09ee40a0b5244bc4f6a2dfeb4d160cffd8d8f",
+        "e26b023c3acf114db2b522abe280e9ef68453e49"
+      ],
+      "matched_release_commits": [
+        "0a5df987582f42adf0d2ffd17b5b063cf8f7f78d"
+      ],
+      "matched_complete_companion_rows": 4
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-14-original-source-publications.json",
+        "name": "ret100s-run13-14-original-source-publications.json",
+        "git_blob_sha": "b030dad42840a82044e2bdcbc563cc361e794396",
+        "bytes": 4037,
+        "sha256": "443ad0d8b20c7d9e5e445cb35d1cd81b99f3d212150eade3bf09e0562431f3e6"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-14-original-source-publications.json",
+        "name": "ret100s-run13-14-original-source-publications.json",
+        "bytes": 2283,
+        "sha256": "b55caaa577363eaeadf5ad54fbc2e5d438f98b8917b134862989f34d31576026",
+        "git_blob_sha": "7c596e153ebbaa515eeb93ea943082480b6ee2d5"
+      },
+      "bytes_saved": 1754,
+      "first_registered": [
+        "computations/ret100s-run13-14-original-source-publications.json",
+        5173,
+        "92e073480e8a01f1908520773c659e6d3e034546ea2858e4ddfd75ed2b89bf9d",
+        "e6cfd7f2827b30e5ae948311f66308144c88497a"
+      ],
+      "matched_release_commits": [
+        "ae8d223e3ed43c4efb33a07b4619328d1808d734"
+      ],
+      "matched_complete_companion_rows": 7
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-original-source-publications.json",
+        "name": "ret100s-run13-original-source-publications.json",
+        "git_blob_sha": "973056e2c85464a032b737c8490cad48b74d1573",
+        "bytes": 2914,
+        "sha256": "470f5282f812525a660c61075c2472ed620db3829e571bf9d5e215266b1cd843"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-original-source-publications.json",
+        "name": "ret100s-run13-original-source-publications.json",
+        "bytes": 1700,
+        "sha256": "83a635fee7dc3985635304786853e7e0f7ac50134a3000bdf47a71667a023610",
+        "git_blob_sha": "a2c500fb3cf50b97f693aa2386ab8130ffc449c2"
+      },
+      "bytes_saved": 1214,
+      "first_registered": [
+        "computations/ret100s-run13-original-source-publications.json",
+        3810,
+        "6ebb67bfb1b7d8ca8ca77e94bfd045144be02e7990051d3fc1db43f89115c175",
+        "89590d6c87d6d8d156a8ad979b295061d66c79f8"
+      ],
+      "matched_release_commits": [
+        "4c9ce37e5dad6260895fd5ed0d758286a341ed52"
+      ],
+      "matched_complete_companion_rows": 5
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run14-original-source-publications.json",
+        "name": "ret100s-run14-original-source-publications.json",
+        "git_blob_sha": "61e89e00ac42028eee0bc0447ac743694a3a3a11",
+        "bytes": 1849,
+        "sha256": "4fe273ab9fa11f6f50b976550bd064377380c1f79a77afd9dd4df05721d47d5f"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run14-original-source-publications.json",
+        "name": "ret100s-run14-original-source-publications.json",
+        "bytes": 1224,
+        "sha256": "2917288bbb4366adfa6896948c98e53f0a568beb9eb3b4d3ac45d9b3d36c0fff",
+        "git_blob_sha": "fb4c06ad6a1de2611dd4333b7cc4779d8d48f935"
+      },
+      "bytes_saved": 625,
+      "first_registered": [
+        "computations/ret100s-run14-original-source-publications.json",
+        1924,
+        "2266303930083790904058930b87acf335bd1f1b11ac83bcf5c71724238cceba",
+        "cfe1426094ba9aa7f1946bfba4049f324bbfcb7d"
+      ],
+      "matched_release_commits": [
+        "56836394a32512035b38aec85ed4db7872a07fba"
+      ],
+      "matched_complete_companion_rows": 3
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run15-original-source-publications.json",
+        "name": "ret100s-run15-original-source-publications.json",
+        "git_blob_sha": "c2c2f51ce331fd6e9e9cbbe59b6c0aee46f84082",
+        "bytes": 2484,
+        "sha256": "aab2f5e3e3fd669955d3c86a63f63a98ef38533f0f2617a3d67ecf63accad623"
+      },
+      "new_note": {
+        "role": "Completed clerical first-publication catalog from immutable commit/directory metadata",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run15-original-source-publications.json",
+        "name": "ret100s-run15-original-source-publications.json",
+        "bytes": 1502,
+        "sha256": "d01ac54f54a6dae6f7c2bc59a3fb51ca6f6d8a30e502000480977e6d17434550",
+        "git_blob_sha": "6d5b6da7bfe245278b882bd8e32132aca776b4e3"
+      },
+      "bytes_saved": 982,
+      "first_registered": [
+        "computations/ret100s-run15-original-source-publications.json",
+        2757,
+        "95a67ae800eda95c72d62988d81c13284b336233bfa9f960cff948e9f7afb2ed",
+        "0bfd89d97b010bc062456bfe96a5653e061fe597"
+      ],
+      "matched_release_commits": [
+        "beb91b49356b21e7881f49c8d95ca5e30b3784ba"
+      ],
+      "matched_complete_companion_rows": 4
+    }
+  ],
+  "old_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ret100s_publication_queue_rows.mjs",
+    "name": "restore_ret100s_publication_queue_rows.mjs",
+    "bytes": 1392,
+    "git_blob_sha": "f5b66309f9717e8977c2235ae93ddeeb46994b2e",
+    "sha256": "dfba2c8666dc3cd014a85a91a436d767d8323725b1c3f7f3d4297d7feb03c895"
+  },
+  "new_reader": {
+    "role": "Recover RET100S closed clerical first-publication text with original Git metadata",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ret100s_publication_queue_rows.mjs",
+    "name": "restore_ret100s_publication_queue_rows.mjs",
+    "bytes": 3820,
+    "sha256": "5243d133cb05fb0d14558527b99f6e3abf797b48758a2ca6eab8e1b122424892",
+    "git_blob_sha": "3873994de5c727d510aca42f5a91ed4b8cc4585b"
+  },
+  "net_topic_if_all": 40478,
+  "scope": "19 separate completed clerical RET100S first-publication documentary catalogs. Each was newly generated by the historical administrative source-retention review, independently of the scientific originals that it names. Only the exact original publication Git metadata, directory file names, object IDs and documentary repeated JSON keys are shared in this stage. Existing queue-field projections (the earlier 17 catalogs) remain intact and retain their older original decoder. All human judgements, prepared/closed/never-executed/unknown labels, declared status fields, literal run mentions, full source SHA-256 and byte counts remain literal. No current or frozen scientific source, scientific report, live or prepared actual input, request, or manuscript changes.",
+  "evidence": "The successful RET100S whole historical source reproducer (2663-byte computations/reproduce_ret100s_historical_sources.mjs) reads only the main recovery manifest, complete patch documents, item.parent and original whole-source engine. The first_exact_publication_and_companion_documents registry is documentary; source reproduction never reads any of these 19 catalogs. The old independent same-path restore_ret100s_publication_queue_rows.mjs is the actual reader of the clerical catalogs; the new reader expands the prior representation first and preserves its original queue and whole-output verification. Main prior protected roots and actual science dependencies remain entirely unchanged.",
+  "whole_inverse": "From 37 distinct actual immutable commits, verified sole Git parent, committer UTC, exact first-line message, and original scripts/resume_20261126 directory identities. In 158/158 companion declarations the exact original direct directory tree, ordered filename, blob, and whole byte count matched independently retrieved tree metadata. No scientific content was read to check a directory. All 19 representations were decoded using commit and tree metadata back to each full previous body byte for byte, including all previous queue projection markers or literal records. Also read all 19 independently registered initial administrative publication catalogs in full and verified length and SHA-256; reinstating the earlier queue cells gave the entire original documentary bytes in every case. The deployed reader independently checks intermediate full bytes/SHA-256/Git and the final original with the old algorithm."
+}
