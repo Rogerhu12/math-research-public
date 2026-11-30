@@ -117,3 +117,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：n=p时对任意预定B，可选一完整导子使原e全部R0局部行模p^B为零；真松弛群环图、惯性嵌套交换子与有限加法群环顶系数付全整数窗，再多留两层得原反向投影真点。 [完整证明](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)。
 
 已证明：原完整w可成为U上精确零范数点，M_U=M_K⊕Zp[G]/N_G，完整WC核即原通常平面；两轴compact全部对方旧标冻结在同域成立。 [完整证明](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)。
+
+已证明：同一M的每个循环D_i/F使有限Sha的全部既有Smith指数恰升一且不添p块；M/U既有指数升一，全部新p块由原标记数R和可除余秩d精确计数，完整Brauer比p^{(p−1)(d+2)}。 [完整证明](results/R1084-the-complete-finite-smith-comparison-in-the-same-compositum.md)。
