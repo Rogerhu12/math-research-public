@@ -1,0 +1,51 @@
+{
+  "number": 3989,
+  "message": "ISP 3989: register one whole C43 all-fields all-multiplicity original ordinary FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-C43-all-fields-first-3989-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-C43-all-fields-first-3989-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3987 e2 HA/r0闭；3989 p0全C43域唯一FIRST已登记；3988三邻整E8 ω二次/固定h²非零余式，未闭；3971尾冻结。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3974/77/82三邻u0 H*unit、二jet/准确x1分歧/全E8及原四阶两行→3988唯一FIRST完整返5records：run46379249578/job141714113684/1，1.266541154s/exit0/RSS47428，全部原矩阵/两行/实际分母/8个E8-Rρ普通bridge、完整次数分块/CRT及固定h²测试皆返。整E8一个degree8块，ω首一二次17项SHA cb86b66c908238975136430b6db18e2c8f8cbcd21ca3a7963c86b8128dcf6508；h²余式16项(s,ω)degree(7,1)非零SHA a41aec55e0cb3848556a4ad96bcc60f9674a881dce644dffd8f4188fbe9d5b5a，整个块保留，未付分歧面1；全部注册目标返回，无本次资源尾。actual metadata已刊，η/全部ω根重数/真实尺度保。新三阶物理det-unit和邻值单参数共同尺度两纯稿待核，不重跑或加幂；3971剩42列/泛域/z14/C尾冻结。3987单HA/r0整面闭，仅HA0付r；HA/r非零、单HB/HC、无活动交、外部H重根与双差七值/其它分拆继续。"
+    ],
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3981付全3+2 u/A/c；3983原p0 K²→3984/86准确K0必要C43、原p0必要C43²已普通返回。[3989全C43所有QQ常数域/原重数唯一新FIRST](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first-input.md)登记source600f2e/inpute068：同新120秒内自含旧成功15源/九V行/36对/实际C43输入，不独立回放；一次全部QQfactor，逐域全部45 NUM/DEN模数返回/36对全扫描，唯一K[D,V]目标1；非恒g只固定全15 A列Bezout后测H^deg(g)并有限几何和，g0完整边界保。成功须expanded原十五源+φ普通1、全部原重数与全积DAG，最终字面Kold κ0 Fopen，不膨胀支持或选D/V根。120秒/1GiB/135，0预执行，此登记不预报结果；任何精确K0结论仍须原K²提升。p可逆十行V纯恢复待核，一般物理位置及其它四分拆继续。"
+    ]
+  ],
+  "indexEntry": "- **唯一新目标登记／3+2曲率零面C43全部QQ域、九真实V行及原重数普通1** — [完整输入](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first-input.md)；[完整源码](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first.py)。source1789行/input428行全文静审，0预执行；成功旧C43仅在同新预算内构造必要输入，一次全部QQfactor，逐整域保45实际NUM/DEN余商和全36对，唯一普通1目标；必要时固定H^deg(g)几何和，不选D/V根。成功base必须实际清模数，随后全部原重数/累计DAG/原K²层。附3988E8完整实际metadata：整八维ω二次、固定h²非零余式，分歧面未闭。",
+  "logLines": [
+    "3989 source600f2e45e7653dd2b3f5a3765ab8cc91d3428b3b/64463B/1789拆行，SHA256 1ceecec0c1ef4a0bb93d154930408d44f91b33c5150ace05ddd4ee6e0ca2f1dd；inpute068c73560630b10b7ffd7a0e2f4bec21d81b745/15721B/428拆行，SHA256 b849ad51c0609fd29146d193c8010563a4abba4f0bca89dcb21c40deddb1e8fd；root全文静审，无改、0预执行。",
+    "新唯一目标是全C43域/全部原重数中的K[D,V]普通1。旧成功前缀仅本新120秒内输入；全factor/全15 NUM/DEN/36对固定扫描，非恒g的固定全15 A列与H^deg g有限几何和；所有D/V/未知c纤维保。base逐展开模数回乘，厚度/全积完整DAG，末原封Kold κ0 Fopen，不增支持幂。",
+    "唯一invocation ISP-8542-20261130-three-plus-two-C43-all-fields-3989-first，内120秒/1GiB外135含全部输入/导入/构造/全域/ordinary尾，未预报完成。全K0若普通1必须以已刊K²再提升到整个p0；否则仅剩Fopen及原必要Fopen²。",
+    "附3988实际metadata9a17eb46b1a7082d5c8bbab6ec2dc2846ee0cf23：1.266541154s/exit0/RSS47428，08:09:34.589929–35.856601 UTC，5数学records全返；整个E8只有ω二次一块，固定h²余式非零，全块保，无资源尾/无新重跑。真正新三阶unit、邻值/尺度纯接口待核。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first.py",
+      "blob": "600f2e45e7653dd2b3f5a3765ab8cc91d3428b3b",
+      "sha256": "1ceecec0c1ef4a0bb93d154930408d44f91b33c5150ace05ddd4ee6e0ca2f1dd"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first-input.md",
+      "blob": "e068c73560630b10b7ffd7a0e2f4bec21d81b745",
+      "sha256": "b849ad51c0609fd29146d193c8010563a4abba4f0bca89dcb21c40deddb1e8fd"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u0-ramification-E8-two-row-h2-first-actual-8542-metadata.json",
+      "blob": "9a17eb46b1a7082d5c8bbab6ec2dc2846ee0cf23"
+    }
+  ],
+  "firstRun": {
+    "stem": "R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first",
+    "invocation": "ISP-8542-20261130-three-plus-two-C43-all-fields-3989-first",
+    "sourceSha256": "1ceecec0c1ef4a0bb93d154930408d44f91b33c5150ace05ddd4ee6e0ca2f1dd",
+    "inputSha256": "b849ad51c0609fd29146d193c8010563a4abba4f0bca89dcb21c40deddb1e8fd"
+  }
+}

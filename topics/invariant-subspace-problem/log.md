@@ -185,3 +185,9 @@
 - 原QQ[s,ρ,ω]矩阵乘回、两行/Δ/真实分母先形成；全E8的旧支撑差普通付款后每raw→lift保(2Δ0)^m及actual DEN、Rρ/E8普通余商。完整ω次数gcd互补分块与CRT，不选域/根，不倒未知rowhead或norm。
 - 固定各块目标仅degree0的1或degree1/2的字面hraw²；成功才普通返回两原行的η常数/一次全坐标和全部实际分母、E8/Rρ/q余商；全部已闭块按完整乘积DAG回原，未闭块及重数/η0保。机器边界严格为新四位置源，原Eq26/27等按既刊普通身份组合。
 - 唯一invocation ISP-8542-20261130-u0-ramification-E8-two-row-h2-3988-first，内120秒/1GiB外135覆盖import/定义/构造，未预执行或预报结果。3971全部未返尾不动；新三阶det-unit与一参数真实尺度两纯后继尚待核，不追加本首次目标。
+
+2026-11-30 16:12 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3989 source600f2e45e7653dd2b3f5a3765ab8cc91d3428b3b/64463B/1789拆行，SHA256 1ceecec0c1ef4a0bb93d154930408d44f91b33c5150ace05ddd4ee6e0ca2f1dd；inpute068c73560630b10b7ffd7a0e2f4bec21d81b745/15721B/428拆行，SHA256 b849ad51c0609fd29146d193c8010563a4abba4f0bca89dcb21c40deddb1e8fd；root全文静审，无改、0预执行。
+- 新唯一目标是全C43域/全部原重数中的K[D,V]普通1。旧成功前缀仅本新120秒内输入；全factor/全15 NUM/DEN/36对固定扫描，非恒g的固定全15 A列与H^deg g有限几何和；所有D/V/未知c纤维保。base逐展开模数回乘，厚度/全积完整DAG，末原封Kold κ0 Fopen，不增支持幂。
+- 唯一invocation ISP-8542-20261130-three-plus-two-C43-all-fields-3989-first，内120秒/1GiB外135含全部输入/导入/构造/全域/ordinary尾，未预报完成。全K0若普通1必须以已刊K²再提升到整个p0；否则仅剩Fopen及原必要Fopen²。
+- 附3988实际metadata9a17eb46b1a7082d5c8bbab6ec2dc2846ee0cf23：1.266541154s/exit0/RSS47428，08:09:34.589929–35.856601 UTC，5数学records全返；整个E8只有ω二次一块，固定h²余式非零，全块保，无资源尾/无新重跑。真正新三阶unit、邻值/尺度纯接口待核。

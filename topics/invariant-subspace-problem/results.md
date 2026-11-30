@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **唯一新目标登记／3+2曲率零面C43全部QQ域、九真实V行及原重数普通1** — [完整输入](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first-input.md)；[完整源码](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first.py)。source1789行/input428行全文静审，0预执行；成功旧C43仅在同新预算内构造必要输入，一次全部QQfactor，逐整域保45实际NUM/DEN余商和全36对，唯一普通1目标；必要时固定H^deg(g)几何和，不选D/V根。成功base必须实际清模数，随后全部原重数/累计DAG/原K²层。附3988E8完整实际metadata：整八维ω二次、固定h²非零余式，分歧面未闭。
+
 - **唯一新数学目标登记／三邻u0真实分歧面的全E8两行与固定字面h²** — [完整输入](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542-input.md)；[完整源码](notes/2026-11-30-three-neighbor-u-zero-ramification-E8-two-row-h-square-first-8542.py)。781行source与481行input全文静审，0预执行；先全部原矩阵/两行/实际分母及E8/Rρ误差，再全次数互补分块与CRT，所有块只测预定1或hraw²，闭块逐两η坐标回原并全乘积DAG，未闭块/全部根/重数原封保留。内120秒/1GiB/外135含导入及全部构造；不接3971失败尾，当前不预报结果。
 
 - **完整纯原排除／unit211单活动余根HA0的真实Gram头r0整面闭合** — [R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-original-weighted-trace-exclusion.md](results/R150-appendix-unit211-exact-double-ruling-single-A-residual-zero-Gram-head-original-weighted-trace-exclusion.md)：实际ruling楔积经可逆compound-frame只余pt−qs，原单位付款；真实JA与四mean有逆恢复ζ单参数。完整加权原P−2N迹逐项返回双点一次/原Z/全mean，五迹有限展开给已付unit −2(2ζ−1)(2ζ+1)³/ζ，普通返回1，所有权重边界/幂零/尺度保留。不需96位置计算；仅HA0上支付r，一般HA0及e2继续。数学运行0。
