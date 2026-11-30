@@ -36,13 +36,14 @@ def boost_twist(P,axis,b,s):
     if abs(b[1])+3*abs(b[2])>=.98:raise ValueError('the global latitude clock needs a positive derivative')
     sh=chain(q,np.sinh,np.cosh,np.sinh);ch=chain(q,np.cosh,np.sinh,np.cosh)
     inv=chain(ch+times(z,sh),lambda x:1/x,lambda x:-1/x**2,lambda x:2/x**3)
-    zz=times(times(z,ch)+sh,inv);sin=chain(v,np.sin,np.cos,lambda x:-np.sin(x));cos=chain(v,np.cos,lambda x:-np.sin(x))
+    zz=times(times(z,ch)+sh,inv);sin=chain(v,np.sin,np.cos,lambda x:-np.sin(x));cos=chain(v,np.cos,lambda x:-np.sin(x),lambda x:-np.cos(x))
     tang=P-z[:,:,None]*axis;out=vtimes(times(inv,cos),tang)+vtimes(times(inv,sin),np.cross(axis,P))
     return out+zz[:,:,None]*axis
 
 
 def transformed(P,axes,steps):
-    for a,c in zip(axes,steps,strict=True):P=boost_twist(P,a,c[:3],c[3:])
+    for a,c in zip(axes,steps,strict=True):
+        if np.any(c):P=boost_twist(P,a,c[:3],c[3:])
     return P
 
 
