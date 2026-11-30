@@ -17,7 +17,7 @@ class Broad(Canonical):
         self.cuts=tuple(sorted({0.,base.DELTA*self.split,(1-width)*self.split,self.split,
                               self.split+width*(self.W-self.split),self.W-base.DELTA*(self.W-self.split),self.W}))
 
-    def angle(self,x):
+    def spine_angle(self,x):
         first=x<=self.split;span=np.where(first,self.split,self.W-self.split)
         y=np.clip(np.where(first,x,self.W-x)/span,0.,1.)
         d=base.DELTA;e=self.width
@@ -32,8 +32,8 @@ class Broad(Canonical):
     @lru_cache(maxsize=40)
     def center(self,data):
         sig=np.frombuffer(data)
-        return np.stack((s.integrate_piecewise(sig,self.cuts,lambda q:np.sin(self.angle(q)[0])),
-            -s.integrate_piecewise(sig,self.cuts,lambda q:np.cos(self.angle(q)[0]))),axis=1)
+        return np.stack((s.integrate_piecewise(sig,self.cuts,lambda q:np.sin(self.spine_angle(q)[0])),
+            -s.integrate_piecewise(sig,self.cuts,lambda q:np.cos(self.spine_angle(q)[0]))),axis=1)
 
     def raw_profile(self,t,p,kind):
         if kind!='tube':
@@ -46,10 +46,10 @@ class Broad(Canonical):
         lo=np.zeros_like(t);hi=np.full_like(t,self.W)
         for _ in range(51):
             x=(lo+hi)/2
-            left=x-base.A*self.angle(x)[0]*co<U
+            left=x-base.A*self.spine_angle(x)[0]*co<U
             lo=np.where(left,x,lo);hi=np.where(left,hi,x)
         sig=np.where(t==0.,0.,np.where(t==base.L,self.W,(lo+hi)/2))
-        olda=s.angle_data(sig,float(self.q[0]),float(self.q[1]));ang,k,kp=self.angle(sig)
+        olda=s.angle_data(sig,float(self.q[0]),float(self.q[1]));ang,k,kp=self.spine_angle(sig)
         h=1-base.A*k*co
         if np.any(h<=0) or not np.all(np.isfinite(h)):raise ArithmeticError('nonpositive broadened meridian speed')
         st=s.density(t)/h;sp=-base.A*ang*sn/h

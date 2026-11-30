@@ -466,3 +466,7 @@ H6已实12新步/172trial/7897新/360410498609ns，同一g累计28步、独立η
 R940B真42维末态run46412880647为4空间+3图、42464247349ns，四η .353271/.353350/.353284/.353620；完整实际note明确73角网K=−1.10710而旧几何云漏峰，不承继其passed。新同g有限场以97角谱与94径共同C²五次表定义所有角逆/周长/位置两导，原132+42真实系数保留；原65/97比较仅解析已付summary。真S反转宽度.025/.06/.12、整圈7速度SE3积分与6加速度Gauss残差产生联合空间方向，五网至103角及原两坏点邻域全读三Gram、两主曲率、两序法球、握持和宏观。
 
 [实际四步返回](notes/2026-11-30-r940b-four-hoop-updates-and-the-missed-curvature-peak.md)，[七速度/完整Gauss加速度证明](results/R940B-seven-rigid-ring-velocities-and-the-Gaussian-acceleration-system.md)。两个Schur补给上谱精确椭球与下谱充分凸锥，真实积分SE3后仍验原标签；Gauss行不除角II，故其为零时不伪造解。map161586f47c7a7bd1fd8f1ddf0410f213aabed9cd；新源与WF均独立路径，不改旧共享科学入口，不增加旧核重跑。尚无新科学返回。
+
+## 2026-11-30 12:13:35 UTC｜R940B同场曲率坏点、方法名冲突与真实部分续收
+
+[实际记录](notes/2026-11-30-r940b-canonical-curvature-and-resumed-spine-reversal.md)：run46415845875/job141838207909真实花费22011298795ns，完整位置导确认κτ2.234912/球违6.32690e−5/103角η.358975；0最终接受。Broad.angle被父类self.angle角网数组遮蔽，新宽度首调用TypeError。mapae7d7879ad51cd2eea6e36e8604ab4a9e31c2545将方法改spine_angle，入口恢复官方15376054961的已付基形和完成窄宽partition，未完者才补；旧费用独立保留。无需额外重跑旧已付数据；新未算宽度将实际自动计算。
