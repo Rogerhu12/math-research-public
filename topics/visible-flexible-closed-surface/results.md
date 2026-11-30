@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R396：三个同g真实倾盘后继和两族新厚刚壳](results/R396-three-tilted-descendants-and-two-thick-rigid-domes.md)（已证明）：全域严降c909→3170→39ec末.01934744；独立高顶/外刚壳各自新.1几何及同g严格链，外刚壳末0ce全域U .00128743，均未达容差。
+
 - [R395：固定内壁握区与单非轴外壁的全相位厚闭族](results/R395-single-outer-wall-all-phase-thick-held-family.md)（已证明）：全部相位reach≥.370、D<3.688972、held>.1981264及δE>0，完整同g全域误差<.018918；真实细化后继另付连续证，尚未完成。
 
 - [R394：非平准确双袖、真实厚闭族和三次严格同g改善](results/R394-moving-nonplanar-sleeves-and-fixed-metric-descent.md)（已证明）：末全域U<.108，reach/D>.102384、held/D>.05114379、H/D>.20472、含反射δE/D>.00595；固定该末像任何2D登记仍有误差>.000375，须改真肩。
