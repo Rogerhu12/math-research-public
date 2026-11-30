@@ -552,3 +552,7 @@ H10 [同一可积高度的有限精确Gram带](results/R935-finite-single-axis-G
 ## 2026-11-30 13:21 UTC｜首外W的新完整解析实体
 
 另已证明[首外W的完整嵌入与两侧分别单位经线](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)：不同解析实体在真m达首W及返回法向，正面积窗三Gram精确；两个各自长度预算1.575/2.175由无改像的真实角剪切与弧长坐标补齐，整个E=1，D<4.10、未配准宏动>1.24>.3D。全壳F/G和reach≥.1D仍开，不与第三W数值实体混同。 完整稿22d2a1a5给图嵌入、保中间开窗、单侧余长/原标签、任意正规带角剪切增长、原像全距离的全部连接，不以计算代替论证。
+
+## 2026-11-30 13:22 UTC｜首外W全径cone的任意法向障碍
+
+R938 首W在原中径m处的[全径母线锥排除](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)已完成到任意法向：左肩长度迫T·e>−.064；同一锥顶C=W+RT、R<4.32，整右硬圆必须落B(C,R−.174999)，其反向点迫相反严格不等式。只排首W/m/全径cone类；不同s*、不同W和非径母线仍开。 原完整锥机制R884/R897只引用；新增是此真实硬布局/材料径标/共同锥顶与完整硬圆的矛盾。证明63bc1829；不把返来小窗或另一源径标当已排。

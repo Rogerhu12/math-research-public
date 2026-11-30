@@ -326,3 +326,5 @@
 - [R935：同一可积高度的有限精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)：所有上下界退化支、全局共同轴加权谱下界，以及同一标量场的有限凸可行约束；连续空间和完整几何资格仍开。
 
 - [R938：首外部见证点与两侧分别单位化的完整嵌入](results/R938-an-embedded-exterior-witness-with-two-separately-normalized-meridians.md)：达实际首W/返回法向，正面积窗三Gram精确，整个E=1，D<4.10且未配准宏动>1.24；全壳F/G及.1D reach仍开。
+
+- [R938：首外见证点的整径母线锥对任意法向均不可能](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)：限定原m，左肩投影与共同锥顶包完整硬圆矛盾；一般可展带和其他径标不在排除内。
