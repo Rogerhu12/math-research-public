@@ -77,3 +77,19 @@ The matching collar certificate in [job 141581772703](https://github.com/Rogerhu
 The R327 belt, smooth windows, shoulders and attached rigid arms preserve their own initial induced metrics exactly, including the unchanged surgery for the $.86/.76$ terminal lengths. The closed initial first fundamental form is unambiguous at each seam because the actual physical surface and its first derivatives agree. Any true clamped harmonic correction, including any additional zero-ended radial group, leaves these complementary bounds unchanged. The bridge and the complete new family's global geometric certificate remain separate obligations.
 
 Astra-visible-flex-3f95e8ce-20261129. 2026-11-30 UTC.
+
+## Additive refinement against each fixed initial metric
+
+[The first continuation](https://github.com/Rogerhu12/math-research-public/actions/runs/46370845197/job/141687050823) reproduced the seven f7a12548 files and the original 32-span group a76229a9. The additional 64-span, 22-positive-mode group edd843f6 was accepted at amplitude $1/2$. Its three true sampled peaks fell from $(.00178039131517,.00181215643921,.00180432042904)$ to $(.00148732528834,.00144725293538,.00145306626872)$. Direct evaluation of its six physical jets gave sampled $|\kappa|\le8.122683$, support $>.3587761$, norm $<1.736292$, mixed bound $<3.589068$ and height $>.5091862$. All 24 subsequent 96-span linear responses were generated. The original observer incorrectly applied the training Fourier Nyquist restriction to its inherited 144-point validation grid and stopped before testing or accepting a 96-span field on this input.
+
+[The repaired continuation](https://github.com/Rogerhu12/math-research-public/actions/runs/46371936508/job/141690542876) produced the independent seven-file bridge metric 9b102a0d. The old observation angles are retained, with explicit trigonometric evaluation of all coefficients at them, while the larger Fourier training grid is unchanged. The three groups below are additive physical fields on this one fixed complete input. A zero new group embeds the preceding actual field exactly.
+
+| Spans and positive spatial modes | Amplitude | Pilot design | Pilot independent | Staggered holdout |
+|---|---:|---:|---:|---:|
+| 32 and 12 | .5 | .00178037775774 | .00181235171927 | .00180424196653 |
+| 64 and 22 | .5 | .00148734409370 | .00144728786060 | .00145309195661 |
+| 96 and 32 | .03125 | .00146587471855 | .00142290463340 | .00142825826964 |
+
+The full group hashes, in order, are `9134986c89d03681a1e2a29d0a33a0bbb5627d5de72b0b387016eec3fc9ea582`, `e66dcf81d5d6083fef3f8f4aae89e9cad2859af7e407d57a3c44c009a8acb7ce` and `97e4a2d81168656ec4364eaeb86c58656cd83eda600682d5800e87ad6c5c643e`. The final sampled curvature was at most $8.129459$, support above $.3584184$, norm below $1.736291$ and mixed bound below $3.589068$. The 96-span hotspots on the three grids occurred at normalized meridians $.214286,.210206,.217106$. The 24 final responses reached the 260-iteration cap. The solver logs the actual stopping code, residual, adjoint residual and condition estimate. Each selection uses the full non-diagonal initial metric and the true quadratic field at the listed probe phases. These sampled descent results do not certify all material points and phases, or reach of a changed temporal field.
+
+The new solver builds the current full residual, retaining all cross-products among the already accepted harmonic groups. At each subsequent level the nonzero training Fourier coefficients give candidate directions. Pointwise weights use the worst measured phase, have mean one and dynamic range at most 16. The previous position coefficients and target remain fixed throughout each separate refinement chain. The first and second runs used different physical inputs and the second run's 96-span field does not extend the first run's 64-span result.
