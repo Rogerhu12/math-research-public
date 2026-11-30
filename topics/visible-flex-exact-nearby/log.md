@@ -181,3 +181,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:55:12 UTC — R224
 
 根逐字审24KB证明及R178、SU、RE、R197原contract：六次微分最高未知7导全留primitive漂移/常角principal，其余Fourier AM–GM只付一次H6；1/6 gain与端19/20幂吸收给N一致compactness。新域端两scalar观测及raw/charge输入重验，不外推旧low12。8项BigInt严格门均过；明确high65压缩不含独立mean↔nonmean的2250z项。有限零集初始degree与Hausdorff continuum论证不要求一般raw域DF可逆。真物理终端k1/k2估计只用于极限解去辅助K*门，未伪称有限Galerkin有物理协变。 规则核于cb26b99a594a813edc6366f4cdbd06da7830cf50，root/topic两blob无变。
+
+### 2026-11-30 10:58:05 UTC — R217
+
+根完整读408099B原science与完整reader日志，重哈原stream4178e718…、4470B canonical783df85e…，16×18完整性、原source/两HEAD/chain/未重做成功目标均核。18表/finite/center/disk/whole的22个exact有理上包全部通过。disk合计是当前证书误差，不给任一参数因子低界；保留较好R209，不提前声称Cphys通过。 规则核于43600f0233316a62542e83b961c899bcbbf05ff3，root/topic两blob无变。

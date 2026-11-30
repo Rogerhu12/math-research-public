@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:55:12 UTC。
+会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:58:05 UTC。
 **未达 README 完成标准；持续真正闭合，不等用户回复，不以阶段报告收尾。**
 [压缩前逐字H及全部递归历史](https://github.com/Rogerhu12/math-research-public/blob/6d9b7d1de3748b030898c303f3c2eb38bb1b178d/topics/visible-flex-exact-nearby/HANDOFF.md)保所有旧域/数值球/单位/mean/ports/失败/lost/unknown及未付义务。本页不撤条件，open §1–8及原proof均有效。
 
 ## 执行与规则
 
-已部分克隆；公开最后本地pull4f1fba1170ef9397485e027a4960d0495e3a1c34。06:10执行环境断连，10:20复试仍不可用；根规8允许小文本API，API不冒充git pull。最新远端规则检查cb26b99a594a813edc6366f4cdbd06da7830cf50，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无变。真实CI每1500–1790秒pull并查两README与实际输入；恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull、至少每小时查两规则，变化只读diff立即遵守。拒推立即重新取head重放，非force循环成功。
+已部分克隆；公开最后本地pull4f1fba1170ef9397485e027a4960d0495e3a1c34。06:10执行环境断连，10:20复试仍不可用；根规8允许小文本API，API不冒充git pull。最新远端规则检查43600f0233316a62542e83b961c899bcbbf05ff3，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无变。真实CI每1500–1790秒pull并查两README与实际输入；恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull、至少每小时查两规则，变化只读diff立即遵守。拒推立即重新取head重放，非force循环成功。
 私库最后本地pull7a07832a48d7e75ace2736e62503a247d5454519；10:20核2eb0d448ad545d5d5a92ed1e8295f7bd0ad31c6c，根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无变，QUEUE仍本会话/2026-11-30进行中（原认领55170193ecd37366867d3c54dd0566f38c55d5ff）。11:20前复试执行并核私库。令牌仅临时CLI未落盘。
 旧成功科学目标禁重；只读整log/同字节carrier准许。只入源/参数/run/SHA，不入可重算输出/artifact/release。topic<200000000B、H<10000B、open<30000B、MD<100000B。25fe630d整树199845587B，余154413B；ordinary删4pilot/2旧weight/3旧regular摘要共1020611B，完整原身份/false/历史在notes三份history，negative-window实际输入未动。另ordinary删十旧诊断261102B（含原uncertified/失败/pilot身份全存notes/ten-obsolete-exploratory-reports-history.md及原历史）；新proof入前继续核余。
 
@@ -42,7 +42,7 @@ R218 readonly46396787285/1 job141772725777、5418B1757fe20…主核54门：首po
 R177全unitdisk46375852718/1 job141703060017、6058B72d327ac…主核；finite77.317404711/whole86.284148259 false，原ASQ28 false保。
 R187全支preJ8.553825，R199物理下cut接收及R203真P97全支4.394308已付；R188/R206/R211依次high+∞2.633882607/2.347571329/1.151452957。R209 sparse46391264819/1及reader46394332244/1全收，6324B193e9562…主核，finite<7.386493595744。
 R222九原input域保normalizer真正带宽/非交换位置，high+∞<.610102478818，与R209<7.996596074562仍false；8191以内新完整筛/18表根主核。
-R217 signed whole physical Gram科学46398932426/1 job141780032707成功，16slab×18组合/两sign/χ均相位/真正Qnat/a*及disk全保；只读receiver入口25fe630d已发，实际待核。R226强physical diagonal receiver新稿待根审，不提前消费。所有positive/nonlocal/postJ/mean/∞源要同算子同解。
+R217 signed Gram46398932426/1及reader46401492247/1全收4470B783df85e…，主核；finite10.443158778289/合R22211.053261257107仍false，center<.000034279391而disk<.973811186329，定位误差上包非下界。R226强physical diagonal receiver新稿待根审，不提前消费。所有positive/nonlocal/postJ/mean/∞源要同算子同解。
 
 ## 独立真正闭构造
 

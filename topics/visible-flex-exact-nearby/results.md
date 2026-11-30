@@ -360,3 +360,8 @@
 ### R224 — 同一选定正问题去全体斜率门的连通延拓
 
 [完整证明](results/R224-connected-selected-positive-continuation-without-a-whole-body-slope-gate.md)：原真残差同伦、全even根、两物理端行与同cut选height不变；连通解分支从Qb延拓至t=1或raw A0=8e−7、hybrid cut=8e−8、Z_R=6e−10三门之一。新域重新支付高cut/height、secant下界、R197全部七项输入、六角导紧性和有限degree；独立mean<6.667889e−9且辅助端H1门不退出。整个旧R195支严格在三门内；不宣称全域唯一t图。
+
+
+### R217 — 全签名物理Gram实际收回，disk预算未过门
+
+[完整证明](results/R217-actual-signed-physical-row-Gram-on-original-inputs.md)：16全slab、18全组合和双方原输入已完整收回。最小finite<10.443158778289，R222合计<11.053261257107，仍false；同一次积分central<.000034279390593、uncertainty<.973811186329。这是上界拆项，不是实际算子下界；R209较小独立上界仍保。

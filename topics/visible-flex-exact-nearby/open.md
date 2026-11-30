@@ -162,7 +162,7 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 R195保同94步/Nash/height，hybrid cut<7.82e−8与Z<5.70e−10自动付，仅body893A0+80A0φ+4500mean≤.0008退出。R189实际误差/mean，R202真四cut，R197全rmean<6.667889e−9，R207全角raw dr-L² cap<5.17e−8已付。R213真15窗高尾+R214低1–12+mean严格排除整[19/8,11/4]body contact，L<.000698210；中央<.000555021。R216真实k1–3Robin分数通量已付；R219实收整[37/16,R]全L<.000742427，真实外端一并排除，退出只能r<37/16。R223有向secant主核；R224新连通延拓三门raw A0=8e−7、hybrid cut=8e−8、Z_R=6e−10，旧R195支严格在内。新域已重验R197全部输入，未转用R214；component不是唯一t图。
 
-R177原finite77.317/whole86.284及ASQ28 false保；R199/R203真physical下cut/全支费用已付。R209整sparse原input finite<7.386493595744，R211两high+∞1.151452957、R222九原input联收到.610102478818，合R209<7.996596074562仍false。R217新signed joint物理Gram首科学success，reader待核；R226更强physical diagonal稿待主审。所有independent mean、positive/nonlocal/postJ/∞、ordinary forcing仍同原单位。
+R177原finite77.317/whole86.284及ASQ28 false保；R199/R203真physical下cut/全支费用已付。R209整sparse原input finite<7.386493595744，R211两high+∞1.151452957、R222九原input联收到.610102478818，合R209<7.996596074562仍false。R217 signed全收finite10.443158778289/合R22211.053261257107仍false；center<.000034279391、disk<.973811186329，继续分拆真实不确定输入；R226更强physical diagonal稿待主审。所有independent mean、positive/nonlocal/postJ/∞、ordinary forcing仍同原单位。
 
 独立路线R176/R198真完整半球/镜像aux/极端双mean/唯一连续，aux输入不是prescribed physical bank。R201 range Fix(UR)，R180两bank先匹配后消腰mean；R192/R196静参考、R193/204小ε八访gap、R208三参数同解腰16行已付。R212已解任意固定有限腰块及双中性四轨，但ε_N/逆不一致，不能取N→∞。R215全reference线性腰/静窗右逆已主核：原H1径向moment+非共振standing+静窗完整H^P插值；不授非零背景inverse。R220/221/227真粗糙传播/symbol/八点稿待主审。R205双握窗held仅条件于宏观闭模板，静D/reach不能转授。
 
