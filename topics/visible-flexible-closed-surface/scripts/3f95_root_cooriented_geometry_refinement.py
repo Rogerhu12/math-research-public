@@ -148,7 +148,7 @@ def run(o):
             normal=(kron(X[1][1],Y[0][0])+kron(X[0][0],Y[1][1]))
             Hess=(kron(X[2][2],Y[0][0])+2*kron(X[1][1],Y[1][1])
                   +kron(X[0][0],Y[2][2]))
-            nz=(normal+(2e-5)**2*Hess+eye(self.inner.n)*1e-8).tocsc()
+            nz=(normal+o.normal_smoothing**2*Hess+eye(self.inner.n)*1e-8).tocsc()
             restricted=splu(nz[self.inner.idx,:][:,self.inner.idx])
             self.inner.nz=[restricted,restricted]
             self.tw=1/(1+.12*np.floor((np.arange(basis.shape[2])+1)/2)**2)
@@ -344,6 +344,8 @@ def run(o):
         E.W.emit('begin-unrestricted-physical-step',step=step,before=before)
         dirs, reports = K.proposals(root, b, gs, c, project, o.sites, o.rounds)
         best = None
+        rejected=dict(field=0,held=0,metric=0,geometry=0)
+        best_blocked=None
         ranking=sorted(range(len(dirs)),key=lambda j:reports[j][4]
                        if j<len(reports) and isinstance(reports[j],list) else float('inf'))
         priority=ranking[:4]
@@ -354,16 +356,25 @@ def run(o):
             d=dirs[j]
             for alpha in (1., .7, .5, .25, .125, .0625, .03125, .015625, .0078125, .00390625, .001953125):
                 z = c + alpha * d
-                if (field_bound(z) > o.field_bound or np.any(z[~b.allowed])
-                        or held_support(z)<o.minimum_held):
+                if field_bound(z)>o.field_bound or np.any(z[~b.allowed]):
+                    rejected['field']+=1
+                    continue
+                if held_support(z)<o.minimum_held:
+                    rejected['held']+=1
                     continue
                 peaks = [float(g.residual(z)[3].max()) for g in gs]
                 if max(peaks) >= max(before) - 1e-14 or best and max(peaks) >= best[0]:
+                    rejected['metric']+=1
                     continue
                 geo = [g.geometry(z) for g in gs]
                 if any(v['K'] > 9.025 or v['min_projection'] < .998 for v in geo):
+                    rejected['geometry']+=1
+                    if best_blocked is None or max(peaks)<best_blocked['peak']:
+                        best_blocked=dict(peak=max(peaks),geometry=geo,direction=j,alpha=alpha)
                     continue
                 best = max(peaks), z.copy(), peaks, geo, j, alpha
+        E.W.emit('actual-line-rejection-summary',step=step,counts=rejected,
+                 best_geometry_blocked=best_blocked)
         if best is None:
             E.W.emit('no-accepted-unequal-full-held-step', step=step, before=before, exchange=reports)
             break
@@ -393,6 +404,7 @@ if __name__ == '__main__':
     p.add_argument('--observe-dir', type=Path)
     p.add_argument('--field-bound', type=float, default=5e-4)
     p.add_argument('--minimum-held',type=float,default=.05530)
+    p.add_argument('--normal-smoothing',type=float,default=2e-5)
     p.add_argument('--order',type=int,default=12)
     p.add_argument('--chunk',type=int,default=8)
     p.add_argument('--joint-grids',action='store_true')
