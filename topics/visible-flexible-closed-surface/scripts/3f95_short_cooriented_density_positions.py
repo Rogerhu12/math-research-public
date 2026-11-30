@@ -84,7 +84,7 @@ class Mesh:
                 k=np.linalg.solve(G,(b*weights[:,None]).T@raw)
                 kx=np.linalg.solve(G,(bx*weights[:,None]).T@raw-Gx@k)
                 h=inside[:,None]*(raw-win[:,None]*(b@k))
-                hx=-inside[:,None]*win[:,None]*(bx@k+b@kx)
+                hx=-(inside*win)[:,None]*(bx@k+b@kx)
                 ht=h[:,:,None]*all_t[:,None,:]
                 hxt=hx[:,:,None]*all_t[:,None,:]+h[:,:,None]*all_tx[:,None,:]
                 pack=np.concatenate((h[:,:,None],hx[:,:,None],ht,hxt),axis=2)
