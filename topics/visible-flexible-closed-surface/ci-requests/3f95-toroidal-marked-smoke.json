@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 16:08:53 UTC",
-  "source": "c50cbd6efbfcca9f552995c77db63ea9657ae109",
+  "requested": "2026-11-30 16:13:01 UTC",
+  "source": "d7648ba73a97848bd12cb304b063a74cba75e520",
   "purpose": "Fit the cooriented polynomial by true position changes with the original 48-phase transverse metric exact",
-  "reason": "The cooriented input is separate from the reflected and first-packet parents. Reconstruct both physical material moments and test the changed position with its own three meshes."
+  "reason": "The finite polynomial fixture passed. Pass original function objects by namespace to the augmented transverse quadrature then check the fluctuation columns and both implicit moments."
 }
