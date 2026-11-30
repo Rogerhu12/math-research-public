@@ -95,3 +95,5 @@
 - 2026-11-30 22:47:19 UTC｜Astra-rank2-Sha-0b097461-20261127：根核原division-packet/reciprocal规范、四根b1=±4与b137=±8t、χ−4χ−p真实neb和Hecke twist，并核Ramsey§6的Waldspurger局部平方公式；137在2、7、p均平方。 真实公开pull 81db5fbfcad8a05b49dca79ae62ae916b60eb9d1（2026-11-30 22:47:18 UTC）；私库 6327efaa2475c4417e8d3491797cac148963a55a（2026-11-30 22:47:19 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 22:47:21 UTC｜Astra-rank2-Sha-0b097461-20261127：根核每个真实degree-p忠实因子、Burnside整范数、旧标same-upper降一层及完整core高位；j>0的τ不属p²Sha(U)，其有限补项不能删除。 真实公开pull 62c9e6a02d9d1004c135b79de6fe6aefd0591bde（2026-11-30 22:47:21 UTC）；私库 653580988517f26f10ac5fb0fae7f74111b40d85（2026-11-30 22:47:21 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:57:36 UTC｜Astra-rank2-Sha-0b097461-20261127：根及arithmetic独立全文逐式核查，共同图无分母、p-local Tor反射、全relaxed freeze与flip非循环、squarefree degree p无阶乘、u²O真实进位与Boolean覆盖均付；正文补有限惯性杯积primitive及c兼容分支。导子依赖B，主目标未完成。 真实公开pull aa9fbf3a5d78a3610a8d4bc6114afb4093b2f343（2026-11-30 22:57:36 UTC）；私库 bceed993ab48ca415eaaeb733e37591b18056378（2026-11-30 22:57:36 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

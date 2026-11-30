@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:47:21 UTC，main 62c9e6a02d9d1004c135b79de6fe6aefd0591bde。
-私库：2026-11-30 22:47:21 UTC，main 653580988517f26f10ac5fb0fae7f74111b40d85。
+公开：2026-11-30 22:57:36 UTC，main aa9fbf3a5d78a3610a8d4bc6114afb4093b2f343。
+私库：2026-11-30 22:57:36 UTC，main bceed993ab48ca415eaaeb733e37591b18056378。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -28,19 +28,19 @@ E137:y²=x³−137²x，rank≥2已证。D4用p≡627mod137^e、χ137(p)=−；p
 
 全Hecke–Miller对应保p(p+1)循环目标及唯一E[p]回边；SS规范微分恢复完整有号质量。CM标的第二同源intersection给原三次收缩全和=g′137/p²。逐标三次项非零不推出该全和非零。
 
-原h1物理整格由Liu/Caruso全忠实及未除Frobenius迹排除模p² Gaussian二扭；在整个Gaussian分点塔上惯性首层全反线性、第二层含完整SL₂主同余核。原中央周期仍未知。新辅助射线/奇异转置/固定点调节子/真正Leray中间商的逐条已推范围见下；模p比较或高阶调节子不冒充u1非零。
+原h1物理整格由Liu/Caruso全忠实及未除Frobenius迹排除模p² Gaussian二扭；整个Gaussian分点塔上惯性首层全反线性、第二层含完整SL₂主同余核。真负七Heegner类Z7本原且生成整个负扭Bloch–Kato整格；完整负959属图Z959=t_pZ7，t_p∈pZp。全同源图、原7处genus transfer及Waldspurger在同一物理h1上给严格4t_p²=u1²。所欠是无限研究p的v_p(t_p)=1，等价原trace零模p²辅助射线上完整Z959的非零第二位。Miller、实际图乘单位与Leray的已证比较保原全轨，均不自动给此非零。
 
 ## E389：通常条件与原R0行
 
-固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的全usual核Xi平面、全WC核杀n；纯轴与第一chart全付，反向原先选R0完整局部仍欠。
+固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的旧usual核Xi平面及精度费用保留。新完整选择在n=p时，对每个预定B可使原e全部R0行在p^B为零，原反向投影多留两层即真C1点；导子依赖B，不是固定旧导子无限升层。
 
 真完整积分轨/原整点格、第一轴norm及全部finite first testers已付。compact v0的整个轨为compact Selmer，只有augmentation倍数是真点。系数E[n]上xyA usual⇒corA=0；B>m不能外推，真反例res(v0)满足yA=0、corA=nX1精确阶p^(B−m)。I/I²系数仅Z/p^min(B,m)。
 
 全split transvection的实际单圈core可指定X1方向，完整新奇异数组仍保；强freeze整个C0 compact orbit给第一轴full usual类及augmentation真点。rank-two Frobenius两伴随位的整局部反射给整类唯一除p^b，新奇异JP仍存。同圈D₂给三行(P,0)、(U,JP)、(0,J⁻¹U)。
 
-真实单/双/三分裂圈的整导数生成整个relaxed群环模。三保护槽精确交替矩阵为[[0,0,y],[0,0,x],[-y,-x,0]]；高mixed usual类与整norm行不消原R0。原完整反向投影=y·unit·e；有限/横截早行有同一ann指数j，仅j≤1才给残余反向usual。原选择必须Wsmall同场，不可追溯替换先前whole-C0 freeze。
+真实单/双/三分裂圈的整导数生成整个relaxed群环模，三保护槽精确交替矩阵[[0,0,y],[0,0,x],[-y,-x,0]]保留。原完整反向投影=y·unit·e；一般早行ann指数j，j≤1才给残余反向usual。新整深结论使用同一真实多标签松弛图、全部局部条件和有限加法群环顶系数，n=p新选导子给j=0；原选择始终Wsmall同场，不追溯替换旧导子。
 
-rank-two单圈各层全WC核由负分歧D₂类生成，原usual限制单射；部分分歧域全核=旧正usual核⊕新负分歧核。已推593fb048保全精度成本。新transvection单循环两usual方向、小合成域的真norm-kernel格/全Sha0/原p²上层核稿在继续；依赖未推时不称公开已证。单次unequal-depth cap达到域次数本身不矛盾，已排norm-square的局部交换假矛盾。
+rank-two单圈的负分歧核与primitive transvection的正usual核不可混。已推593fb048保部分分歧精度；真正transvection单循环p^a域全WC核=Z/p^v⊕Z/p^(a−v)，均usual。强freeze小M/K的全usual核恰Z/p²·X1⊕Z/p·X2，阶等[M:K]。相对真实Kummer像=y·k[t]e⊕k·resX1；τ=res_U e非零usual，且在该M中存活。全U usual Sha有p²Θ=res corΘ及pSha(U)被G固定；Ω整行的有限补项不可删。这些等式尚无坏假设矛盾。
 
 ## 其它未闭输入
 
@@ -48,22 +48,8 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-actual-split-heegner-polynomial-bockstein-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-integral-reverse-earlier-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[actual-split-heegner-polynomial-bockstein](results/R1084-actual-split-heegner-polynomial-and-mixed-bockstein-lift.md)：同一完整分裂圆先在整点格除p^{2b}，保留被p^b乘过的三次项，得到原三导数的四条实际Bockstein关系与原字符特化。
-
-[one-cyclic-field-two-usual-directions](results/R1084-one-cyclic-field-capitulating-both-original-protected-usual-directions.md)：原primitive transvection的单循环p^a域全WC核恰为两条通常方向Z/p^v⊕Z/p^{a−v}；每个高忠实因子真π-Selmer一维且Sha全零，点性只付a层。
-
-[actual-order-p-squared-root](results/R1084-actual-order-p-squared-root-in-the-compositum-of-the-two-splitting-fields.md)：小合成域Γ=Cp²×Cp的实际norm-kernel点格、真正Res身份和Sha消失给出一条阶p²全WC根；此篇保留全部分歧usual检验给下一条。
-
-[actual-usual-root-and-unequal-depth-kernel](results/R1084-the-actual-usual-root-and-complete-unequal-depth-original-sha-kernel.md)：保强whole-C0 freeze和旧标p²局部层后，全部ramified评价零理想为(y^{p−1})；小M/K全usual核恰Z/p²·X1⊕Z/p·X2，原根确实usual。
-
-[reverse-kummer-invariant-usual-class](results/R1084-the-reverse-kummer-map-and-the-invariant-usual-class.md)：原相对同源的整点Kummer像恰y·k[t]e⊕k·resX1；τ=res_U e为非零G不变usual类，usual降至C1当且仅当j=0，且始终在强freeze小M中存活。
-
-[r1082-etale-diagonal](results/R1082-isogeny-diagonal-and-unconditional-etale-abel-jacobi-modularity.md)：全同源图的算术HS集中、完整迹矩收缩及无零theta Wronskian，给真正codim2 étale Abel–Jacobi权5/2系数模性；方法注明Du，所需特例逐项重证。
-
-[r1082-aj-one-seven-transfer](results/R1082-genus-weighted-abel-jacobi-coefficients-at-the-original-level.md)：判别式−7完整属权在原32p权四分量得到实际向量系数模性；唯一7处因子a7(h1)²−56²为p单位，原good Hecke保全部非本原向量。
-
-[r1082-negative-graph-physical-central-period](results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md)：同一物理h1与四水平根给严格4t_p²=u1²：完整负959图一次p可除等价原充分判据；无需负扭复高度或L′非零。无限p的第一次非零仍欠。
-
-[whole-old-sha-transfer-and-high-usual-row](results/R1084-the-whole-old-sha-transfer-and-the-high-usual-three-slot-row.md)：原U/K上全usual Sha满足p²Θ=res corΘ且pSha(U)被G固定；原整三槽的补偿行Ω在预留一层后全usual，残余为原保护p²类的限制。
+[integral-reverse-earlier](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)：n=p时对任意预定B，可选一完整导子使原e全部R0局部行模p^B为零；真松弛群环图、惯性嵌套交换子与有限加法群环顶系数付全整数窗，再多留两层得原反向投影真点。

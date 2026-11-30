@@ -179,3 +179,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同一物理h1与四水平根给严格4t_p²=u1²：完整负959图一次p可除等价原充分判据；无需负扭复高度或L′非零。无限p的第一次非零仍欠。 [完整证明](../results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md)。
 
 已证明：原U/K上全usual Sha满足p²Θ=res corΘ且pSha(U)被G固定；原整三槽的补偿行Ω在预留一层后全usual，残余为原保护p²类的限制。 [完整证明](../results/R1084-the-whole-old-sha-transfer-and-the-high-usual-three-slot-row.md)。
+
+已证明：n=p时对任意预定B，可选一完整导子使原e全部R0局部行模p^B为零；真松弛群环图、惯性嵌套交换子与有限加法群环顶系数付全整数窗，再多留两层得原反向投影真点。 [完整证明](../results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)。
