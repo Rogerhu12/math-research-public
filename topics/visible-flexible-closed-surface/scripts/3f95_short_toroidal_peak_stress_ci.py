@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import os
 import importlib.util
 from pathlib import Path
 import subprocess
@@ -33,9 +34,16 @@ def main():
     ap.add_argument("--coupled-strain",action="store_true")
     ap.add_argument("--common-inward",action="store_true")
     ap.add_argument("--full-metric-lsmr",action="store_true")
+    ap.add_argument("--inlet-minimax",action="store_true")
+    ap.add_argument("--measure-diagnostics",action="store_true")
     ap.add_argument("--expected-origin",nargs=3,metavar=("TARGET","FIELD","COEFFICIENT"))
     ap.add_argument("--allow-new-ancestry",action="store_true")
     o=ap.parse_args()
+    if o.inlet_minimax and not o.full_metric_lsmr:ap.error("Inlet minimax requires the full physical metric solver")
+    if o.measure_diagnostics and not (o.full_matched_grids and o.common_inward and o.marked_energies):
+        ap.error("Diagnostic-only measures require all seven real grids and the actual marked audit")
+    os.environ["ASTRA_TORUS_INLET_MINIMAX"]="1" if o.inlet_minimax else "0"
+    os.environ["ASTRA_TORUS_MEASURE_POLICY"]="observe" if o.measure_diagnostics else "strict"
     if not 1<=o.levels<=8:ap.error("Request one to eight real successive positions")
     if (o.common_inward or o.full_metric_lsmr) and not o.full_matched_grids:ap.error("These position solves require all seven physical grids")
     if o.coupled_strain and not o.full_matched_grids:ap.error("Coupled strain columns are available on the full matched grids")
@@ -65,7 +73,8 @@ def main():
                 physical.D.arrsha(c)!=r["coefficient"]):
                 raise ValueError("Physical coefficient bytes differ")
         chain.append([str(Path(rp).resolve()),str(Path(fp).resolve())])
-    if not r["final_integrals"]["strict_with_floor"] or r["final_integrals"]["checked_position_coefficient"]!=r["coefficient"]:
+    measured_parent=(o.measure_diagnostics and r.get("measure_policy")=="observe" and np.all(np.isfinite(r["final_integrals"]["selected"])))
+    if (not r["final_integrals"]["strict_with_floor"] and not measured_parent) or r["final_integrals"]["checked_position_coefficient"]!=r["coefficient"]:
         raise ValueError("Initial physical integral audit differs")
     origin=(target,fields[-1],r["coefficient"])
     expected=tuple(o.expected_origin) if o.expected_origin else HISTORICAL
@@ -103,7 +112,8 @@ def main():
             emit("no_six_grid_peak_stress_successor",level=num,parent=r["parent"],audit=sha(audit/"result.json"))
             break
         v=r["final_integrals"]
-        if not v["strict_with_floor"] or v["checked_position_coefficient"]!=r["coefficient"]:
+        diagnostic_ok=o.measure_diagnostics and r.get("measure_policy")=="observe" and np.all(np.isfinite(v["selected"]))
+        if (not v["strict_with_floor"] and not diagnostic_ok) or v["checked_position_coefficient"]!=r["coefficient"]:
             raise ArithmeticError("Final nonlinear integral selection is missing")
         row=dict(level=num,parent=r["parent"],field=r["field"],coefficient=r["coefficient"],target=target,
                  factor=r["factor"],peaks=[z["gram"] for z in r["after"]],sampled_K=max(z["K"] for z in r["after"]),
@@ -115,14 +125,19 @@ def main():
             row["seventh_grid"]=final["selected"]
         if o.marked_energies:
             marked=r["final_marked_energies"]
-            if not marked["passed"] or marked["checked_position_coefficient"]!=r["coefficient"]:
+            if (not marked["passed"] and not (diagnostic_ok and np.isfinite(marked["selected"]))) or marked["checked_position_coefficient"]!=r["coefficient"]:
                 raise ArithmeticError("The final true two-rim energy gate did not select this coefficient")
             row["marked_energies"]=marked
+        if o.measure_diagnostics:
+            row["measure_policy"]="observe"
+            row["original_integral_gate_passed"]=v["strict_with_floor"]
         fields.append(r["field"]);chain.append([str((audit/"result.json").resolve()),str(pos.resolve())])
         accepted.append(row);emit("selected_true_peak_stress_successor",**row)
     report=dict(target=target,reference=reference,fields=fields,ancestors=chain,starting=list(origin),
                 source=sha(Path(__file__)),matches_46324920130=origin==HISTORICAL,expected=list(expected),matches_expected=origin==expected,
                 marked_energies=o.marked_energies,full_matched_grids=o.full_matched_grids,coupled_strain=o.coupled_strain,common_inward=o.common_inward,full_metric_lsmr=o.full_metric_lsmr,accepted=accepted)
+    if o.inlet_minimax or o.measure_diagnostics:
+        report.update(inlet_minimax=o.inlet_minimax,measure_policy=os.environ["ASTRA_TORUS_MEASURE_POLICY"])
     out=o.out/"complete-stress-continuation.json";out.write_text(json.dumps(report,separators=(",",":"))+"\n")
     emit("complete_actual_position_for_composite",target=target,last=fields[-1],accepted=len(accepted),receipt=sha(out),
          interval_consumer_stress_work=str(o.out.resolve()))
