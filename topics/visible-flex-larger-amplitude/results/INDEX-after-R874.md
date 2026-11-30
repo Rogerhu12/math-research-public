@@ -163,3 +163,5 @@
 - [R1059. A real finite-angle Enneper annulus, the obstruction for both rotating three-harmonic cuffs, and a clamped physical escape from its two mixed constraints](R1059-a-finite-Enneper-core-the-two-full-cuff-obstruction-and-clamped-physical-mixed-mode-controls.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1060. On one fixed wide sphere a real reparametrization lowers the whole three-row error below .21](R1060-one-fixed-wide-sphere-admits-a-whole-phase-material-repair-with-full-relative-error-below-point-two-one.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1064. Continuous ordered normal balls on the complete marked outer body of Run125 and explicit parts of its moving spatial product](R1064-continuous-ordered-normal-balls-on-the-complete-marked-outer-body-and-cross-regions.md)：已证明正文明确范围，非课题全标准完成。
