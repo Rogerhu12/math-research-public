@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 15:53:29 UTC",
-  "source": "9366cece42cd4daa684cefc4dbd95cb9b930156f",
-  "purpose": "Check physical longitudinal Jacobians and solve both remaining Gram components with the original fixed transverse form exact",
-  "reason": "The three genuine nonzero Jacobians and signed grip passed. Bind the grid-level frozen target to the new material subdivision, then run its physical continuation and separately read true 243d signed controls"
+  "requested": "2026-11-30 16:08:53 UTC",
+  "source": "c50cbd6efbfcca9f552995c77db63ea9657ae109",
+  "purpose": "Fit the cooriented polynomial by true position changes with the original 48-phase transverse metric exact",
+  "reason": "The cooriented input is separate from the reflected and first-packet parents. Reconstruct both physical material moments and test the changed position with its own three meshes."
 }
