@@ -105,7 +105,6 @@ root于2026-11-30T14:32:11.676889+00:00在公共Actions临时partial sparse clon
 - **R1182/1185。** 原149 η0全时全角盒证使同一R1180场reach≥.917>.1D0；R1182 signed径图证明付所有非局部对。原.930存在真负焦点盒，不能宣称.93管。固定充分小正η可保.1D，仅存在邻域；mixed>.18和R1184帽姿障碍仍在。
 
 - **149完整自然终态。** sourceb80e2c294/run46433859874/PID2551于14:01:04Z真实exit0，三原层2M splits/2814464 evaluations全返。.917曲率88505正叶/支持6892叶各0未决；.930曲率11556真负叶、1192863未决仅属其曲率。五源/全部原报、参数/命令/时刻/原FIFO SHA完整保[唯一原note](notes/run149-r1180-full-signed-tube-interval-46433859874-1.json)，raw不复制。
-<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull c8cdcbf7a2d421be427304a5a324748062ff0c2d
 
 - **R1179。** 同R1165原g，真实横向面积根λ>.9969+保护原开握的全材料流给det(g*⁻¹g_t)=1全点全相；同场reach>.9938/D<9.90/held>1.9855/握≥2/含反射δE>0，允许真三维自由帽/turn小形变。余全剪切仍欠；未配准Gram<.043不能冒最终ppm，实际需trace−2≤1e−12/(1+1e−6)。
 
@@ -119,3 +118,4 @@ root于2026-11-30T14:32:11.676889+00:00在公共Actions临时partial sparse clon
 
 - **R1188。** R1186每全经线真余长>.93t²，以全角周期根/正Jacobian/材料逆长使径行逐点exact，双帽开领全二jet；像完全相同故同.94管/held1.92。实际面积仍短>7.3t²，任意标号Gram>.055t²；R1190直接换实体，不能靠label成全g。
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull d27f8b52e2c1cca904b6d11e8b84f1645a841b54
+<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull dc5d3e2713e2284c0769fcdc7a7ae8025f762ed6
