@@ -1,0 +1,32 @@
+# Cooriented packet positions with the original transverse metric
+
+This construction starts from the degree-four polynomial in $a^2$ defined at `6d7145d51415363c6152629fad8f4ce5e964e25c`. The scalar target is the complete R407 48-phase metric $g$. The initial normalized transverse angle and the physical longitudinal coordinate use the same finite amplitude coefficients as that parent. In particular the position, its first-coordinate derivatives, and the turning-angle derivatives are evaluated using the polynomial. The older finite-difference realization is a separate input.
+
+Write $X$ for the first Cartesian coordinate, $W=X_y$, and $L=\sqrt{g_{yy}-W^2}$. For a turn $v$ and a fixed transverse function $h$, reconstruct the other coordinates by integrating $L(\cos\psi,\sin\psi)$ in material $y$, where $\psi=a(\beta v+\gamma h)$. The two moment equations prescribe the horizontal displacement $8w$ and vertical displacement zero across the full width. This gives $G=g_{yy}$ wherever the positive square root and the two-moment solution exist. For $a=0$ the transverse tangent is the original constant vector. Off the flat seam the two moment residuals are evaluated after division by $a^2$ and $a$. Their spatial derivatives are obtained from the same two-by-two implicit matrix. Six real material jets then determine both the first and second forms.
+
+The coefficient accessor is `63eb8363079efc22b83f64643f6f8114c7ce6c41` and the working solver is `d7648ba73a97848bd12cb304b063a74cba75e520`. In the physical fixture the extracted first-coordinate and angle components agreed with the source position to $6.94\cdot10^{-18}$. Two nonzero Gram Jacobian columns of sizes $3.17\cdot10^{-7}$ and $2.52\cdot10^{-8}$ agreed with central differences to $1.67\cdot10^{-13}$. Reflection discrepancies were zero at the tested points. The transverse discrepancy relative to the reconstruction's own 6828-node quadrature was bounded by $4.19\cdot10^{-16}$ there, and the largest end-jet closure residual was $7.78\cdot10^{-16}$.
+
+## The first full-width solve
+
+Run [46459302195](https://github.com/Rogerhu12/math-research-public/actions/runs/46459302195), job 141990820428, completed both fixtures and the full three-grid experiment. Its two selection grids had respective parent peaks $6.0532163252\cdot10^{-6}$ and $6.0238492814\cdot10^{-6}$. The independent $39\times67\times14$ parent peak was $6.0596737662\cdot10^{-6}$, at $(x,y,t)=(.168218276,-.003118642,\pi)$, with sampled maximum absolute principal curvature $8.937111$.
+
+| Step length | First grid peak | Second grid peak | First grid curvature | Then-used lower estimate for held separation |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | $5.283176748\cdot10^{-6}$ | $5.284479766\cdot10^{-6}$ | 9.071698 | .054694385 |
+| .5 | $5.667952179\cdot10^{-6}$ | See job log | 9.002764 | .055014940 |
+| .25 | $5.860527081\cdot10^{-6}$ | $5.819773948\cdot10^{-6}$ | 8.968004 | .055172414 |
+
+No trial passed the complete historical numerical acceptance rule. Consequently the selected field equals the new zero-control parent. In particular the independent grid is a parent observation. The four-node angular-panel quadrature used in both training runs differed from the independently evaluated 12-node frozen target by about $1.21\cdot10^{-13}$ in $G$ already at the parent. The algorithm compared this to $8\cdot10^{-15}$. The five-node independent observer instead gave $1.56\cdot10^{-15}$. This quadrature diagnostic and the pointwise spectral target concern different numerical scales. The original one-sided support test used the far point $y=.699$. The inlay's actual endpoint grip angles change under the homogeneous two-moment ansatz.
+
+The archived 243d control of the older R412-based branch was verified separately in the same job. Raw coefficient SHA-256 `243d30a112413d0835645324d7996f837db00790d3d536264dde1c75fc1c0224` reproduced its independent peak $9.5741408163\cdot10^{-7}$. Six-jet reflection error of its explicitly even-turn field was $1.74\cdot10^{-17}$. This control uses a different position ansatz from the cooriented polynomial.
+
+## Relation of the position parameterization to transverse curvature
+
+For any physical position with transverse metric $G$, write $P_y=\sqrt G\,T$. In an orthonormal frame with first Cartesian unit $e_x$, let $e=(\cos\psi,\sin\psi)$ in its orthogonal plane and $e^\perp=(-\sin\psi,\cos\psi)$. Write $T=(\sin\rho,\cos\rho\,e)$ and $P_x=(X_x,m e+b e^\perp)$. On a material band where $\rho=H(x,t,\psi)$, direct differentiation gives
+$$
+(P_x\times T)\cdot T_y
+=\bigl[\cos\rho\,(X_x\cos\rho-m\sin\rho)-bH_\psi\bigr]\psi_y.
+$$
+Thus a positive bracket transfers the sign of the physical plane turn to the actual normal curvature even arbitrarily near a zero of $\psi_y$. Equivalently it is enough to bound $|b\rho_y|$ relative to $|\psi_y|$. For the original packet pulse the explicit soft-end formulas give $4p(1-p)/|p_y|\le w(.476)(.985)<.00455$ on its open sloped segments. At either soft end this follows by bounding $\min(p,1-p)/|p_y|$ by $w(.476)(.015)/2$. In the interior $1/|p_y|=w(.476)(.985)$. These identities provide local bounds for the transverse derivative of longitudinal displacement in candidates designed to preserve the sign.
+
+A follow-up ansatz fixes the real material angle on the complete held rectangle prior to solving the two closure moments. It uses six smooth transverse turn directions with zero derivative on the protected material bands, permits both odd and even first-coordinate perturbations, and tests the true signed normal curvature on the original metric's elliptic sample. The bracket above is an additional condition for a continuum sign conclusion. The numerical observations in this note give no continuum curvature or convergence assertion for the new cooriented candidates.
