@@ -4,17 +4,19 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：4a6b902be0435d828ebd3b4034ddeda1a48f6693**（2026-11-30 10:45:01 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：6bac902068bedf13670a9577467df5b89c1b5180**（2026-11-30 10:50:39 UTC；终端环境不可用，根规8小文本API读取main并核对两README无变化；本次非git pull）。最后成功真实pull为 **b08d72efd19daf73f8361b2e79fa6fb2c9aed1c7，2026-11-30 10:04:36 UTC**。每次pull查两README差异，至少每小时；两blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI /serre-24b8836b-work/live-20261130e；10:02因/tmp满仅搬本会话clone/文本至空闲挂载，原depth1/tree:0非cone与干净HEAD均保；root独占main；10:08执行环境unavailable后依根规8用小文本Git API原子非force更新，每次核main/两README，恢复终端即实际pull/rebase；API检查不冒称pull。PAT只CLI；数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。H<10KB/open<30KB/每MD<100KB/topic<200MB；不存可重算raw/artifact/Release，不写根LOG。
 
-[本轮完整H前态](handoff-archive-2026-11-30-before-twisted-outcome-and-full-source.md)、[完整open前态](open-archive-2026-11-30-before-twisted-reference-and-Hermite.md)逐字保存全部已读规程、原公式、来源、运行 pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为入口。
+[本轮完整H前态](handoff-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)、[完整open前态](open-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)逐字保存全部已读规程、原公式、来源、运行 pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为入口。
 
 ## O0：原四点、自然与扭曲模
 
+[R1505](results/R1505-original-fixed-rational-Coleman-units-on-the-two-twisted-curves.md)固定𝔡挠点的h≤27多项式D_T=E+r_iZO₁给原E_i/K₀上的真实有理F̃_i，首导u_i/θ。其每个非零p^n挠值在全部有限位均为全局单位；支撑及O归一严格付坏2/3/d，不靠modp范数。第一逆标签投影恰原W/2；奇深槽全由Newton有限递推和不变时间读取。精确[-p]分布及原始点完整局部轨给整塔域Norm，不把范数相容代原ℓ|Z的非分裂。
+
 [R1503](results/R1503-fixed-half-point-twists-nonzero-central-values-and-global-reciprocal-packets.md)真twist导子2𝔡及原E₁*有限和给L(ψ̄_i,1)/Ω_i=−ε̄(b₀)r_iC_T/(4f)∈K₀×，非零由二处赋值纸证。RubinTh10.8在惰性p仍适用，充分大p的自然类群分量消失；真实D_i单位格一重数和浅层锁全球h_i(b)=W_T(θ_i b)。每个ℓ|Z的FR4与自然行共用v₀/S，保原p/π和全挠包；尚未排这些实际全球式同立。
 
-[R1501](results/R1501-fixed-split-prime-twisted-reference-packets-and-full-local-proportion.md)原K_i准确为固定𝔡挠域的Legendre二次商；真二/三良模与μ₃轨给v₂(C_T)=2，θ_i=2r_i/C_T∈K₀×。固定参考W与原h同二次反号，全部p外虚单位及两p位同号给交叉正交；浅层匹配后深J非退化迫完整当地h_i(b)=W(θ_i b)。真实CM配平的三临界保完整σ，非只TH3的迹；未排原四点。
+R1501已付K_i=固定𝔡挠域二次商、v₂(C_T)=2、θ_i=2r_i/C_T∈K₀×及全当地h_i=W_T(θ_i·)；完整σ的TR4继续保留，R1503进一步付全球比例。
 
 [R1499](results/R1499-original-twisted-half-point-Hilbert-pairing-and-Frobenius-norm.md)两扭倒数包全p外虚单位及四p位同号给单p位自正交；真实CM [r_i]消浅，AH深J保σ与μp反号。TH3是定向n_p的三临界迹；TH4与旧χ₁/χ₂/χ₄共δ，任何斜率零均保，无新秩/Sha假设。
 
@@ -28,7 +30,7 @@ R1482的同P低式、R1479–80真类3/4分歧及局部分裂等价、R1465–74
 
 [R1502](results/R1502-original-Hermite-affine-remainder-and-full-marked-Frobenius-forcing.md)把既有R1425/1447的Λ0排除在新T₀坐标校准为低Padé差−185/8064；新d_j零带读全部原w^p节点及附加s1，给ΛS₂=A₁u₂Δ₂≠0、14985S₃=30914S₂。S₂0可排，否则唯一Λ还须满足S₂T₀+A₁u₂Δ₂T₁=0；这些指定Frobenius行一般不相容仍待，未只凭低差或方程数下结论。
 
-[R1500](results/R1500-original-positive-Miller-primitive-full-marked-Hermite-and-middle-Jacobi-slot.md)原P2恰正Miller臂dJ=M_BdF_Q²的有界整原函数，J=F_Q²E、degE≤a−1；P3保全部SS及附加−Q的w^p。全k低槽+N+1节点以真d_k单位唯一插值，显式m_Λ保V_p0。完整P2/P3遂等价两个指定N维余式成合法非零比例，非仅四子行；V_p恰同PC中槽/有限半差，截半和未称unit。
+R1500把原P2正Miller有界原函数和P3全部w^p节点双向化为T₀+ΛT₁=0、Λ≠0。全k低槽+N+1节点由d_k单位唯一插值，保V_p0；V_p同PC中槽/有限半差，半和未称unit。不混R1489四个必要标量子行。
 
 R1497付原R_c/(3κUP)=Z₀/(A₁²f₁)+V/(δU)与两个G的共同−β₀/A₁²，不除V_p。真正补原函数首p槽δ(3H_a−2H_N)/(3κγ^(p+1))仅进G₁；完整Ξ′保C/P槽−6及全部高尾，调和和未称unit。
 

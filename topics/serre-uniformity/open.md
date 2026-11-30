@@ -2,7 +2,7 @@
 
 **O0–O6全OPEN，未达README完成标准。** 须完整证明全部无CM E/Q的绝对Serre常数，或p→∞完整反例族。有限窗、条件、单盘或四固定点均不足。
 
-[完整前态](open-archive-2026-11-30-before-twisted-reference-and-Hermite.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
+[完整前态](open-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)逐字保旧未付入口、全部公式/边界、sources/run/hash和零支，沿链继续；[HANDOFF](HANDOFF.md)记同步。本页的压缩不撤旧条件，不重算已登记结论。
 
 ## 原最低型：准确未付入口
 
@@ -19,6 +19,8 @@ R1481/83原短长平方、两正交与原椭圆primitive保全部端点；R1484�
 R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶jet实际非零仍待。R1045/47本原不代共同零，R1057只关闭原X₁指定47深盘，不代full47或一般p；R1018–56沿前态继续。
 
 ## O0：原一般p、固定四点与全局门
+
+[R1505](results/R1505-original-fixed-rational-Coleman-units-on-the-two-twisted-curves.md)固定𝔡挠点的h≤27多项式D_T=E+r_iZO₁给原E_i/K₀上的真实有理F̃_i，首导u_i/θ。其每个非零p^n挠值在全部有限位均为全局单位；支撑及O归一严格付坏2/3/d，不靠modp范数。第一逆标签投影恰原W/2；奇深槽全由Newton有限递推和不变时间读取。精确[-p]分布及原始点完整局部轨给整塔域Norm，不把范数相容代原ℓ|Z的非分裂。
 
 [R1503](results/R1503-fixed-half-point-twists-nonzero-central-values-and-global-reciprocal-packets.md)真twist导子2𝔡及原E₁*有限和给L(ψ̄_i,1)/Ω_i=−ε̄(b₀)r_iC_T/(4f)∈K₀×，非零由二处赋值纸证。RubinTh10.8在惰性p仍适用，充分大p的自然类群分量消失；真实D_i单位格一重数和浅层锁全球h_i(b)=W_T(θ_i b)。每个ℓ|Z的FR4与自然行共用v₀/S，保原p/π和全挠包；尚未排这些实际全球式同立。
 
@@ -60,23 +62,7 @@ R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的�
 
 [R1492](results/R1492-original-six-marked-Dixon-slots-and-bounded-Hasse-primitives.md)同一属四盖b³+r⁶=1的六个原标记，H₁(1)=c_S q_N(0)/(48k)、K₄=−6c_phys H₂(1)均保原尺度。e0给唯一G₁=r⁷bS，K₄0等价G₂无六标记p极；所有角色/极界排尽pth补。同一平方恰为物理SS Petri和，端点±Q完整消去；H₂−18H₁²/7在三起点恰零20阶，∞的BᵃH₂/H₁²=−6。两真实原槽的共同非零仍待。
 
-[R1476](results/R1476-original-formal-Cartier-pair-Legendre-resonance-and-supersingular-residue-cancellation.md)原X0有标记盘的两Cartier系数给E=−2(Π⋆D_L)/pb₀，Legendre整差(PL−PN)/p保强迫的xᵖ/n边界。实际Q的全部双极留数逐点零；有界B_geo与Q互素，原E完整化为(n+1)Q(1)⁻²∫yⁿP(x/y)Q(y)dy。两原行遂为同一Q与反向P的真实Beta矩，第四行仍限e0及≤N前缀；不称全球晶体分裂或共同零已排。
-
-[R1475](results/R1475-original-moving-sextic-Hasse-family-and-integral-branch-log-response.md)把原e及条件e0下K₄统一到E=P⋆B°及E乘H的真实≤N前缀；移动y²=(1−X⁶)(1−zX⁶)的三Cartier分量、三个椭圆商与全部高Hasse槽已对齐。原高槽单分支指数移p再除p给b₀E，完整高段为调和差，倒数cocycle及整反射保留所有尾；H(1)单位不代短前缀，B°首共振未删。两原读数共同零仍待。
-
-[R1471](results/R1471-original-fourth-Hahn-arm-double-summation-and-common-terminating-reader.md)用实际权的逆伴随反Newton基，保U_n最高项及移动上边，原短平方臂经两次有限分部归到同一ℒ_s。第一输入a为双对角齐次核，第二t保末t_s0，增量t_i/a_i−t_(i+1)/a_(i+1)除整臂标量后与s无关；首槽是真终止balanced 4F3。无条件保X_nV(n+1)，仅s=N且e0消端项，此时K₄只读ℒ_N(t)。共同零仍未排，完整长和单位不代原截臂。
-
-[R1468](results/R1468-original-half-Dixon-confluent-remainders-and-fourth-Hahn-arm.md)以同一三参数截和𝒰建立b=N的双节点余式与b=n的简单节点余式，二对角J_b及全部H_s(J_b)逐项闭式，保合流一导。有限Dixon清母恰Ω Z_N；原e位于u=1/9，原O最小缺口的D²链位于1/6，第四行并非这个O导数。简单线把原e送1/12，e0下K₄为原r=1..k−1整臂Σ(3r−1)Z_n(−r(n+r))²乘全已锁单位。整平方圆、Cauchy留数及Newton平方端项准确，三参数任意反向平移有完整末项；不从简单谱、邻格单位或初面单位推短尾非零。
-
-[R1464](results/R1464-original-Dixon-infinity-Euler-spectrum-and-reversed-fourth-row.md)用原Dixon u=θ/A^p、D₀u=−1及A/C→−1支的全主部，付Σh_(j−i)π_i/(3(j−i)+1)=(1+3λ∂λ)q_j。负−2→1与正1→−2系数均零，PP严格交换T；[u,T]=3D₀²及PP(D₀²C²)=−TC锁全谱。反序第四行恰4q′_N(0)，所有1+3l为单位，故同零重数，不能当独立新门。
-
-[R1461](results/R1461-original-shifted-kernel-and-marked-logarithmic-unit.md)同一偶窗的L_λ左核p_j=(λ−n)_j(λ+j+1)_(n−j)无基点，K_eh=−a₀C把e0准确改Q(−k)=0。P=∏₀ⁿ(X−a−r)，Π=pol∞((X^p−X)/P²)给Q=a(n!)³Π及完整Pearson常数。导真实核并锁J_−(1)的p槽得[t^p](p*J_−+n!H_+H_−)=−a²β²(n!)³/P(−k)²单位，亦为整Cartier对数行。属四源上的差因子确为(sw)^−p w²/(aβs)；这是标记log输入，尚无到ΣT_j²非零的接口。
-
-[R1458](results/R1458-original-genus-four-primitive-block-and-short-coefficient-norm.md)在同一属四覆盖w³=1−q⁶上取实际j_−/j₀=f²/2/j_+，完整Cartier矩阵只有Uq′²、Vq′、U三对交叉，U/V均为已锁单位乘K₄，秩恰0或3。原r5全行与R1451线性迹给kc=40K₄/(81δ²ρ⁵)。同一J_−=t^(3k)(1−t)^aT、degT=a−2，真实两对角递推在j=k断臂且末条件等价e0；K₄=−81c*ρ⁵aβΣT_j²。T端值及三源独立已付，有限域范数可各向同性，仍须排指定平方和零。
-
-[R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。
-
-R1449–51原𝒲平方、三∞支和双探针完整降P¹三极；P♯=∫₁ˣAA′T_(2k)，K₄0等价原有界primitive存在，该存在尚未排。全部相对Cartier尺度、真实λ³/平方读数及三分支jets逐字见[前态](open-archive-2026-11-30-before-Dixon-Euler-spectrum.md)。R1440/44原全窗常det、单长幂零、Cauchy方子式单位与中段Miller循环不代两个指定小Pf/低配对。Lamé/Pell/Rodrigues/carry、R1401根号界及原q≤4目标均保，有限域Gram无正性，不重跑窗口。
+R1455–1476的完整旧O1入口逐字保在[本轮完整前态](open-archive-2026-11-30-before-fixed-Coleman-and-actual-Hodge.md)：原两Beta矩、Gauss首共振/截尾、Hahn整臂、Dixon半窗和三极有界primitive均仍有效。所有e0才成立的第四行条件、指定低端/高尾补、原分支相位及Frob读数须同带；邻格unit、谱简单、有限域Gram平方和及全长求和都不排两个指定原读数共同零。R1440/44原全窗det/幂零，R1449–51三∞和实际平方，R1461完整Pearson对数槽继续按原范围使用，不重跑有限窗。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 

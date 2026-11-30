@@ -533,3 +533,10 @@
 - 原物理纤维三挠由[2]半点及W²=y显式给出；逆式、全部Q₈群律、四处分歧与属3纸付，付清此前保留的中央±层。
 - 相对Frob的实际de Rham列再用两整晶体矩阵除p，锁SS中心符号为K_β^(p−1)；全四半点、共轭w^p及高尾严格同步，未据相位消去宣称非零。R1503已推0bc5622ed9，续同Dixon原函数与真实正块，O0–O6全OPEN。
 - 本push规则：2026-11-30 10:45:01 UTC按根规8仅GitHub可用的小文本fallback读main 4a6b902be0435d828ebd3b4034ddeda1a48f6693，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:49:11 UTC — Astra-serre-24b8836b-20261126：R1505 原扭参考的固定有理函数
+
+- 同𝔡挠点乘积严格降K₀(E_i)，偶/奇系数、原O常数和首导u_i/θ全锁；g三平移除子及真μ₃逆标签使W恰为F̃_i投影的两倍。
+- 每个p^n原始挠点值在全有限位为单位，2/3/d良模上支撑与O、评价点不交；特零三个深槽保全部有理分母，不冒单项p整。
+- [-p]精确分布及真实原始点Newton赋值给完整域Norm；未据范数相容称原Z处不分裂。H/open前态完整归档后压缩旧O1，R1504已推2e129bd5e8，续同纤三斜率及actualHodge，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:50:39 UTC按根规8仅GitHub可用的小文本fallback读main 6bac902068bedf13670a9577467df5b89c1b5180，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
