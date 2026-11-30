@@ -1,8 +1,9 @@
 {
-  "source": "6d8ecd62260ed5acfddff2038f1cec88f033c0fc",
-  "workflow": "7918468e9120b3a5d5d13210d5c75b89253a3105",
-  "parent": "actual 14-span final field with its verified coefficient SHA",
+  "source": "101234376dda69a43c31e42e3c34f83ea4c281d5",
+  "workflow": "737d13a71f6b06bd6516648c9f68c20471ccbfad",
+  "previous_run": 46531474091,
+  "previous_failure": "H.one opposite zero must have three coordinates; prior kernel stopped before any certified cell",
   "target": "R395-original-angular-mean-and-original-inner-marks",
-  "task": "Add physical sixfold transverse shape, preserve exact angular metric, compare old/new actual six jets, fit two grids and separately test three complete maps",
-  "request_utc": "2026-11-30 22:56:24 UTC"
+  "task": "Compute the actual parent point and all final moving cells with untampered normal, diameter and material tests",
+  "request_utc": "2026-11-30 22:57:19 UTC"
 }
