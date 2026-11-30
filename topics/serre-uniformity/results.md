@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原倒数深同余的单一微分、三截断与第二位斜率（已证明）**：[R1494](results/R1494-original-reciprocal-differential-three-truncations-and-second-digit-slope.md)原八半点迹给单一有理W，归一不变时间唯一非整h槽a/p且a≡−1；原三临界条件严格等价三处整截断模p³。Jacobson付Q_m≡−x^p及J_p=1+Q_m′/p整，真实t↦t+pδ使深余数/p改变2δJ_p(t)。J_p非零时每余类恰一第二位过，零时整盘同读；四指定整数是否违反仍待，不由斜率多项式非恒推指定值非零。
+
 - **原自然包三临界有限精确输出（数值证据）**：[三临界精确结果](notes/2026-11-30-original-balanced-odd-natural-critical-probe-outcome.md)：run46390444755/job141751268552成功；p107四t的D/p为63/45/17/11，p131为95/0/1/92。原惰性含p131,t9,d43真零；三处整性及Q_m全多项式身份均通过，未读J_p。固定全球例外未逐p支付，所有零支留作原三角色联立，有限窗不重跑。
 
 - **原六标记上的两个Dixon槽及有界Hasse原函数（已证明）**：[R1492](results/R1492-original-six-marked-Dixon-slots-and-bounded-Hasse-primitives.md)同一属四盖b³+r⁶=1的六个原标记，H₁(1)=c_S q_N(0)/(48k)、K₄=−6c_phys H₂(1)均保原尺度。e0给唯一G₁=r⁷bS，K₄0等价G₂无六标记p极；所有角色/极界排尽pth补。同一平方恰为物理SS Petri和，端点±Q完整消去；H₂−18H₁²/7在三起点恰零20阶，∞的BᵃH₂/H₁²=−6。两真实原槽的共同非零仍待。

@@ -26,6 +26,8 @@
 
 ## O0：原一般p、固定四点与全局门
 
+[R1494](results/R1494-original-reciprocal-differential-three-truncations-and-second-digit-slope.md)原八半点迹给单一有理W，归一不变时间唯一非整h槽a/p且a≡−1；原三临界条件严格等价三处整截断模p³。Jacobson付Q_m≡−x^p及J_p=1+Q_m′/p整，真实t↦t+pδ使深余数/p改变2δJ_p(t)。J_p非零时每余类恰一第二位过，零时整盘同读；四指定整数是否违反仍待，不由斜率多项式非恒推指定值非零。
+
 [三临界精确结果](notes/2026-11-30-original-balanced-odd-natural-critical-probe-outcome.md)：run46390444755/job141751268552成功；p107四t的D/p为63/45/17/11，p131为95/0/1/92。原惰性含p131,t9,d43真零；三处整性及Q_m全多项式身份均通过，未读J_p。固定全球例外未逐p支付，所有零支留作原三角色联立，有限窗不重跑。
 
 [R1490](results/R1490-original-rank-zero-reciprocal-torsion-packet-and-deep-integer-test.md)四半点的二挠符号配平将倒数v标记包H_b(R)真下降至未扭E₀/K₀自然模。全部坏位/原Z赋值及每p位浅1测量已付；H_f恰浅测量核，E₀秩0/Sha有限给全球H_b(R)=−tH_b(T₃)。参考平面维2，不假τ/c₀非零。原同Z位保v₀、ε_S、g(V)及p/π的完整Frob式；三真奇临界由整数Q_i递推，必要p b_(p²)−b_p−p b_(p²+p−1)≡0 modp²。未证四t在全部大p违反。
