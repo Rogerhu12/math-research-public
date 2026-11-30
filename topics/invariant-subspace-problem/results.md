@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯普通单位／整个 v=p、Delta=0 的 PB 平方头与七个单 x 原来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md)。D−1以511普通常数付款；χ0的原R4/P9经完整mod7/Sylvester证书普通排除；CV=(3/2)(1−D)χ²单位，保准确PB恢复误差及自由t²=V*全厚度。七真源尚未运行，不预报空性。
+
 - **纯原恢复／整个 v=p、Delta=0 图的 H 单位与八个平方来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-eight-linear-square-source-recovery.md)。800172普通常数支付整个H；准确原P2/Delta恢复D/K，保全部原误差；完整十五原值余八个Ai+BiV，含V0厚度。纯证明，无新增数学执行，未声称该面已空。
 
 - **实际全域普通证书／整个准确 t=0 面排除及原 Delta 关系** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-zero-odd-jet-entire-C39-all-fields-original-multiplicities-ordinary-exclusion.md)；[完整45记录与执行回执](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-metadata.json)。12.993032888秒、exit0，C39四域包括二重线性因子全部普通回返，完整十五RAW目标Kold*S²；整t0闭，t在原商可逆，旧Δt来源给Δ属于原理想。一般3+2仍开，无本次未返目标。
