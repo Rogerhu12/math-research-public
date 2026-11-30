@@ -263,3 +263,9 @@
 - Γ=2p(3x−1)−A、J=c(1−x)−A。c²(9p−x)=2(3x−2)Γ+f、c²Q=Γ−9c²J−2(3x−1)f；Delta=2c²p²R+JBJ+ΓBΓ−3pf(1−x)(1−2x)，完整原P0误差保。
 - L*=9Q−8R=59x−31，3481Q−(24L*−223)L*=1352；显示全部普通乘子返回1352c²p²。故仅准确Δ0上(Γ,J)unitcover，单Γ/J未全局付款，无x逆。
 - Delta=−AΓK+2pAJD+C0，保准确±Δ恢复误差和全部九偶源/真N(T1)。原奇身份乘t返回t∈I+(Γ,J)，不提前排t0；原κ/η/u与自由ρ常数下降保持，继续t0七真源及其它图。
+
+2026-11-30 17:02 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4002 root纯手推初稿0d4ae1f81a8f5023f9fea424f2f4037234fd7ac1未刊；final5a80489555300e94488a87189f71d5ffbd98344b/8453B/253拆行/SHA256 db37783124fb42a621187b8887276ba23b98763dc08b37161856105bcffb3845，补明共同Gram u与完整ρ尺度，create/fetch同，0数学执行。
+- 真实六列G6=u⁻¹J6ᵀEoldᵀKEoldJ6的det旧unit，bordered determinant普通付I4。原G两次可逆合同给J2⊕(−2p)⊕[[Z#,W#],[W#,K#]]；完整Cauchy–Binet双向得I4=(Z#,W#,K#)，未把detG或任一头当unit。
+- ε=(fw−2P1/3)/c的全一次/平方差把三头送至V基环，整cover为1。完整P2/3=A Z#+(A−c/2)W#+pAD−3xp²+c(v−p)V+2wP1/3+f(h−w²)/2+cε((U−S)/(4p)−t)，每项原返；不反ε/t/未知头。
+- 附08:53:48.763623 UTC公开实际pull/read402f0feaf62059702eed38fb1bf5c976cc874472规则全同receipt。私有pull曾因merge信号9退出，环境恢复后仅清无进程的stale锁、关闭rename/index并行，08:59:56 UTC实际pull成功且QUEUE精确匹配，私有README无改；不影响数学执行记录。
