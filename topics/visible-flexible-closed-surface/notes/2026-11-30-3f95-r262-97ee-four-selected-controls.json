@@ -1,0 +1,40 @@
+{
+  "scheme": "actual-additive64-selected-directions-v1",
+  "target": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
+  "base": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
+  "base_coefficient": "3d2731f7418ef866c1a3429dcd56e4c3b8da7c49bea1af7037ab2f997a865587",
+  "rows": [
+    {
+      "step": 1,
+      "parent": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
+      "strategy": "overlay-6-rms22",
+      "line": 0.0021567431968089125,
+      "field": "10f18b7f3725394891facca5bafd10c5889d1ce28c9d1eecd1186708f84e9afc",
+      "coefficient": "1f1ca91e81e32a2c5ba953bfd08a32679fca6314642c8c1f5800bc065f82cadb"
+    },
+    {
+      "step": 2,
+      "parent": "10f18b7f3725394891facca5bafd10c5889d1ce28c9d1eecd1186708f84e9afc",
+      "strategy": "overlay-6-rms22",
+      "line": 0.0028516480214987663,
+      "field": "90215961b508d8d081f45cb5fea5141ec611b8afa31d90c2c05d40526ee5595e",
+      "coefficient": "86c34d57d14f96b9e56d91b9db2e12fbddca199b2744547e3f2b09d478c71a6e"
+    },
+    {
+      "step": 3,
+      "parent": "90215961b508d8d081f45cb5fea5141ec611b8afa31d90c2c05d40526ee5595e",
+      "strategy": "overlay-6-rms22",
+      "line": 0.0026984173387655797,
+      "field": "73059abb3fb5a7aac756fd21f69e4718593e5c32b54b3d0e3ae25863669cfa95",
+      "coefficient": "e9440c0cc9c5132135752986457b670915da7d7269c4871cdec863b9ee2f478e"
+    },
+    {
+      "step": 4,
+      "parent": "73059abb3fb5a7aac756fd21f69e4718593e5c32b54b3d0e3ae25863669cfa95",
+      "strategy": "overlay-6-rms22",
+      "line": 0.0016052501006350065,
+      "field": "97ee90654c9fb86399956ab7e970631eadfc8aa340d5d8247b7eae7e88a61942",
+      "coefficient": "1aa1cc0d39dbecaefcc85c11790453e2d1f43f88c9183aacbbbab6018810f38e"
+    }
+  ]
+}
