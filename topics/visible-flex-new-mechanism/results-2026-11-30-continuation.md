@@ -291,3 +291,7 @@
 ### R938：702个真空间方向的八次工作接受
 
 [完整实际短记录](notes/2026-11-30-r938-eight-sparse-geodesic-steps-and-the-independent-radial-defect.md)保三网及独立径向缺口、宏观倒退和67765325143ns真实成本；没有一步满足全部有限门。
+
+### R938：内域宏观见证已全排，剩余外域加入真实材料限制
+
+[实际内支全排](results/R938-a-macroscopic-witness-must-be-outside-the-opposing-body.md)覆盖全部相差；[完整上下高度](results/R938-a-one-point-zero-five-height-cap-from-nearly-minimizing-meridians.md)适用README三Gram门，给−2.35<z<1.05；[共同角及同源法向](results/R938-the-source-ball-center-and-the-two-common-material-angles.md)驱动原剩余外盒续算。原外域仍开，尚无完成的壳。

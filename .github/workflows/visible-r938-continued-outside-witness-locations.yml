@@ -1,0 +1,56 @@
+name: R938 exterior locations with true source balls and fixed-length meridians
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-continued-outside-witness-locations-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continued-outside-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-continued-outside-witness-locations-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_only_the_exterior_witness_boxes_with_source_centers_and_the_fixed_length.py
+            /topics/visible-flex-new-mechanism/scripts/r938_four_dimensional_hard_piece_empty_ball_locations.py
+      - name: Read the existing complete hard-branch identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15378088316 > "$RUNNER_TEMP/r938-parent-artifact.json"
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-continued-outside-witness-locations-20261130.json');s=json.loads(p.read_bytes())
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='be828fd3c5ae810a7e27c47b3579d1e061ca3ed758f0214b268cb9996859bd29'
+          for k,v in s['source_sha256'].items():assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+          a=json.loads((Path(os.environ['RUNNER_TEMP'])/'r938-parent-artifact.json').read_bytes())
+          assert a['id']==s['parent_artifact'] and a['digest']==s['parent_digest'] and a['size_in_bytes']==s['parent_bytes']
+          assert a['workflow_run']['id']==s['parent_run'] and a['workflow_run']['head_sha']==s['parent_head']
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46419160528
+          name: r938-hard-empty-ball-locations-46419160528
+          path: actual-parent
+      - name: Continue the exterior leaves with actual length and inner-ball centers
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_continue_only_the_exterior_witness_boxes_with_source_centers_and_the_fixed_length.py' 'topics/visible-flex-new-mechanism/computations/request-r938-continued-outside-witness-locations-20261130.json' actual-parent exterior
+      - name: Keep all new location cells and the remaining front
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-continued-exterior-locations-${{ github.run_id }}
+          path: exterior/
+          if-no-files-found: warn

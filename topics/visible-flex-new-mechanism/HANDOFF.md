@@ -38,7 +38,7 @@ H8 run46414869388/job141834879577已接同g真28态：最多8实际锚×18紧支
 
 [完整嵌入、精确径E与严格宏观](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)已刊：短径图保D<4/δhold>6/5，平翼纯材料扭转补长不改物理形状；F/G和.1D未证，与702是不同空间输入，不继承其计数。旧母长核未运行。
 
-本次新刊[全相位硬片空球位置](results/R938-phase-uniform-macroscopic-empty-ball-locations-for-the-hard-pieces.md)：纯旋真实族仅三底标使每相D≤D0+2h；真硬肩给D0<4.05，目标旋回定姿、W跑全三维，覆盖全部有序相差。visible-r938-hard-surface-empty-ball-locations.yml在Wxyz/D0四维分别查内外两个必要域，各110000盒预算，所有严格通过/未决/未访域照实保留；尚无返回，不预报空域。真正剩余W用于702末态的新正面积平窗及周边闭壳，局部精确不冒全局达标。
+[全相位硬片域](results/R938-phase-uniform-macroscopic-empty-ball-locations-for-the-hard-pieces.md)真run46419160528/job141849533326已返：[内支53胞/27叶全排](results/R938-a-macroscopic-witness-must-be-outside-the-opposing-body.md)，外支110000访问/12633排/6333过所选条件/72069未访。总整数核23149482090ns，官档15378088316/507451B/SHA4d5a30a1…，不冒全布局排除。[真实上下高度](results/R938-a-one-point-zero-five-height-cap-from-nearly-minimizing-meridians.md)按README三分量门推出算子2e−6，再用实际最短测地、角漂和法球得全相−2.35<z<1.05；不假装变形径线是测地。续visible-r938-continued-outside-witness-locations.yml只读原6333+72069，保全部原排，新增共同φ/ξ双弦、同源内心法向及所有静内心整圈/高盘均方条件，150000新胞预算。真剩余W才接702末态正面积平窗；局部精确不冒全壳。
 
 ## 全域工具与接续
 
