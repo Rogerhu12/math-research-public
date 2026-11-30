@@ -1,0 +1,34 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-three-neighbor-u-alpha-zero-twelve-3908-first",
+  "scope": "entire original u=alpha=0 three-neighbor face",
+  "source": "r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542.py",
+  "input": "r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542-input.md",
+  "sourceBlob": "e209f877e96a39bee31adb4695a7157c4554608c",
+  "sourceBytes": 27318,
+  "sourceSha256": "8b6ad3a986102e3d3d6483c59927e2b2b2d24ce8e6a60294fdfba2f2da0135f1",
+  "inputBlob": "fa8b66f6b1d7d727b6bba5cd1328748bdb0e12c0",
+  "inputBytes": 11896,
+  "inputSha256": "a84f4a71fa6c7d155f121ad1b6053cf4ee43d77fad15557e0e965cc366b513a0",
+  "inputFilenameAlignedOnly": true,
+  "priorMathematicalInvocations": 0,
+  "staticOnlyBeforeRegistration": true,
+  "sourceFormation": {
+    "allOriginalSources": 12,
+    "betaColumns": 24,
+    "fixedLexicographicPairs": 276,
+    "monicBetaRelationFromOriginalPDND": true,
+    "actualEllInverseOnly": true,
+    "quadraticConjugateOrNormInverse": false,
+    "oldFrozenTargetsReplayed": false
+  },
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsAndDefinitionsIncluded": true
+  },
+  "successGate": "actual ordinary all-twelve-source multiplication return and only already-paid support stripping",
+  "unknownHeads": "retained in any necessary pure-n cover",
+  "coefficientsPersisted": false
+}

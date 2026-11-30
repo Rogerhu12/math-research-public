@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **FIRST登记／u=α=0整图十二原来源与完整β二次代数** — [r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542-input.md](notes/r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_alpha_zero_whole_original_beta_quadratic_first_8542.py)：3900/3903原D节点付2n+1、原线性头ℓ付b，先形成实际G/全mean/五节点等12原式，再返24列，固定276小行列式带标签QQ[n]gcd只剥已付支持，全部原源乘回后才认纯n必要覆盖或单位。e209f877/27318B/SHA8b6ad3a9；输入fa8b66f6/11896B/SHAa84f4a71，仅文件名对齐；登记前0数学执行，仅AST。120s/1GiB/外135含导入定义，一次自动执行待元数据。
+
 - **纯证明／unit211 e2真顶三原系数与完整二次相位恢复** — [R150-appendix-unit211-one-four-double-contact-top-three-original-coefficients-and-whole-quadratic-phase-recovery.md](results/R150-appendix-unit211-one-four-double-contact-top-three-original-coefficients-and-whole-quadratic-phase-recovery.md)：原phase与第二梯度先付a2，再以同一单位U=mτa2(2ζ+1)普通恢复L三系数，完整保z8的L²贡献及Qζ误差；全F/H/第五截面同尺度恢复，剩八原最高系数与整个ζ²+ζ+1二次代数。f7dcb258/10192B/SHAf6563384，0程序，未作16列或固定K展开，二元仅固定基环境。
 
 - **纯证明／unit211精确e2同根三次与全部PN首一五次模型** — [R150-appendix-unit211-one-four-double-contact-same-root-cubic-and-complete-PN-quintic-model.md](results/R150-appendix-unit211-one-four-double-contact-same-root-cubic-and-complete-PN-quintic-model.md)：真实T(n)四余子式给C_n(R)=Θ_R，primitive全四图保∞；e2完整核给C_n=unit·a_RH2、marked导数unit，与h(Z,R)同R保两根。全N短除付χ并恢复F/H；全P的普通差商精确给T(z,L)，L五次头m²τ²原unit，保全部11系数，固定−1/0/1评价仅给自由125环境。3da43c86/14558B/SHA2737be74，0程序，不宣e2空或全临界长度。
