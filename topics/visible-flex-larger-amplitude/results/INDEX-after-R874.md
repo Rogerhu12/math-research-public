@@ -177,3 +177,5 @@
 - **R1100** [完整证明及其适用范围](R1100-a-nonlinear-square-root-spatial-start-with-four-exact-gram-marginals-on-the-mirrored-cap.md)。
 
 - **R1101** [完整证明及其适用范围](R1101-two-true-wall-arcs-lock-one-elliptic-ring-and-a-larger-protective-profile-exhausts-their-cones.md)。
+
+- **R1102** [完整证明及其适用范围](R1102-two-prescribed-faces-force-extra-positive-curvature-and-a-changed-shoulder-pays-every-wall-cut-budget.md)。
