@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原 connected-line 全低偶矩的精确首 p 位（已证明）**：[R1456](results/R1456-original-connected-line-low-moment-integral-lattice.md)在Mercuri–Schoof真实Borel模型构造原L₀⊂L=O[G]e₀⊂p⁻¹L₀，Weyl全轨给pL/pL₀=P_≤r/常数，恰低tame线1…r扩张一个p⁻¹。真实组成列η子/W_*商及e₀→X^rY^r锁尺度，精确M_j=p(p−1)a_(p−1−j)。原低偶2≤j≤r=m−1得M_j/p modp=b_m3^((r−j)/2)binom(r,(r−j)/2)/binom(r,j)单位；全部更高偶矩val0、低偶val1、零次/奇矩严格零。只求同一connected-line行，真实Teich carry、Ω/CM/两接口及完整收缩仍保。
+
 - **原 Shabat 两臂的完整 Gram 与中央尾和差（已证明必要式）**：[R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。
 
 - **原两个 Mordell 范数矩的准确全球圆分常数（已证明）**：[R1454](results/R1454-exact-cyclotomic-coefficients-of-two-Mordell-norm-moments.md)在原E₀、原Weil发生元及δ=logζ e_p(V₁,[ζ₃]V₁)下付全球H₁=C^(3)_−1/(2δ)、H₂=13 C_−2/(9δ²)。移位格Green核由Poisson/Mellin定标，原X除子给精确−1/2；完整Norm特征Epstein分解为6p^(2s)L(s,θ)L(s,εθ)。全部复嵌入同角色、Dirichlet单位格单射与p整性/根单位投影把比例送回真正全球Kummer类，未除任何局部对数。两个有限和给−1/12和−2/9，原sigma/Legendre锁奇权Weil号；同Z的(QM.3)/(SX.5)可直接代明确常数，指定局部全零仍保。

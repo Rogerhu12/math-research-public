@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：6315054136eb798144a63d18601fdea1432becca**（2026-11-30 04:10:00 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11、03:58复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：83b5d0c46b67ddb53e29a9721ba8a1471cb30536**（2026-11-30 04:13:09 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11、03:58复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -32,11 +32,13 @@ R1440真实三字符/Fourier平方根及R1444相邻偶窗常det、单长幂零�
 
 ## O4：Cartier像、原I/pI和完整Ω
 
+[R1456](results/R1456-original-connected-line-low-moment-integral-lattice.md)在Mercuri–Schoof真实Borel模型构造原L₀⊂L=O[G]e₀⊂p⁻¹L₀，Weyl全轨给pL/pL₀=P_≤r/常数，恰低tame线1…r扩张一个p⁻¹。真实组成列η子/W_*商及e₀→X^rY^r锁尺度，精确M_j=p(p−1)a_(p−1−j)。原低偶2≤j≤r=m−1得M_j/p modp=b_m3^((r−j)/2)binom(r,(r−j)/2)/binom(r,j)单位；全部更高偶矩val0、低偶val1、零次/奇矩严格零。只求同一connected-line行，真实Teich carry、Ω/CM/两接口及完整收缩仍保。
+
 [R1447](results/R1447-original-CM-principal-parts-two-scalar-Cartier-image-test.md)将f|Γ∩imQ=0等价为两个实际标量：X=1−B、q=Q(1−X)、w=−⅓∫₀ˣt^(2k)q²，R=[B⁻¹q⁻³]_<k+ρX^k+σX^(k+1)满足常数补偿，再[B^(2k)qR]_≤2k≡λX^(2k)w^p modBq，λ≠0。全部三CM相位1/3、SS含b0及∞保，简单SS主部单射已证；Gauss递推使ρ/σ约束非退化。完整X→X^p不可删；同余无解仍待。
 
 R1425仅付ambient Γ的明确单位，不自动付imQ/whole-MW可达。原I=(x₀,y)、L0由整yx₀−x₀y消；I/pI不得假嵌R/p。真门z₁∉Σ其它行+pI，每λ≠0共同根、低1…n下一digits及inactive/κ-socle仍保。R1423纯型排β并锁actual CM lift，临界列全单位倍f(𝕋)；所有余行j≤3p−1含偶j不删。
 
-[R1453](results/R1453-original-connected-line-Cech-projector-and-first-unit-moment.md)保无支撑SS的真实h_ℓ=log(F_(Sℓ)/F_s)，U_m第∞行c(q)=1/(p+1)Σ_(gSg⁻¹∞=q)χ(g⁻¹)=(p−1)Tr(e_Ce_Tπ(n_−q))。模p行是−b_m[X^rY^r](Y²+3(X−qY)²)^r、r=m−1；真实M0/odd精确零、1…m正矩∈pW、首unit M_(m+1)。低M_(2j)/p、三个支持CM与完整Ω仍待；R1438单Q-only消去不能用于piecewise整包，完整E_m含PS。
+[R1453](results/R1453-original-connected-line-Cech-projector-and-first-unit-moment.md)保无支撑SS的真实h_ℓ=log(F_(Sℓ)/F_s)，U_m第∞行c(q)=1/(p+1)Σ_(gSg⁻¹∞=q)χ(g⁻¹)=(p−1)Tr(e_Ce_Tπ(n_−q))。模p行是−b_m[X^rY^r](Y²+3(X−qY)²)^r、r=m−1；真实M0/odd精确零、1…m正矩∈pW、首unit M_(m+1)。低M_(2j)/p现由R1456求清；三个支持CM与完整Ω仍待；R1438单Q-only消去不能用于piecewise整包，完整E_m含PS。
 
 R1442全部CM整支/Teich线、ram3/6/twister full12ma及R1446真Ñ/χ平均、Weil c1分支运输已付。V_N=V_H U_N、U_N∈1+m^e；两个line接口同时改，node res≥Lj−e vp(j)只让此unit截二次log。w可逆为tail，centre不能据此取I-log。fixedP的g^p须先H¹/dE再除p；M′=m²+2e₀+1、e₀=e/2，Honda/KS靶首p、J_s、actualCM/physical/Poincaré差全部沿前态札记，均未被删除。
 
@@ -46,4 +48,4 @@ R1442全部CM整支/Teich线、ram3/6/twister full12ma及R1446真Ñ/χ平均、
 
 O2/O3全部Gaussian mask、五域辛模2pg/carry沿open；h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。R1375六点迹非挠、R1377只排有界关系；full47八CM/4513 whole盘/41–47窗不重跑。O5 R907 artifact404不据摘要重造；O6须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019与全部未定零支永久保；已撤JKP/Zhang错误立方CM排支不恢复。
 
-R1454已推0be56bd1，各前篇commit见log。root续R1447真实Frob双标量；O1续两Shabat臂/三次源上的真实K₄；O2续R1454明确圆分和R1457同Z实际除法平移；global续R1456真实整格的低M_j/p和Ω完整收缩。O0–O6全OPEN，继续不等阶段回复。
+R1455已推f80f4aa7，各前篇commit见log。root续R1447真实Frob双标量；O1续两Shabat臂/三次源上的真实K₄；O2续R1454明确圆分和R1457同Z实际除法平移；global续已付首p矩同原Ω的完整收缩。O0–O6全OPEN，继续不等阶段回复。
