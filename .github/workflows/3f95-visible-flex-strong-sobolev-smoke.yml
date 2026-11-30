@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive bc2462007defd39ba2c8863f0803f1a38f6c77ff "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 9325f0563c7193430c038175ebf45067763282dd "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
