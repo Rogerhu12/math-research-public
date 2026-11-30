@@ -1,32 +1,32 @@
 {
-  "number": 4035,
-  "message": "ISP 4035: recover the two true B-jet position equations and marked-S polar",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-B-jet-marked-S-position-4035-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-B-jet-marked-S-position-4035-8542.md",
+  "number": 4036,
+  "message": "ISP 4036: exclude the entire J-zero chi-zero face by true PB and EB",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-J0-chi0-exclusion-4036-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-J0-chi0-exclusion-4036-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4032 Γ0仅C58，4033 Γ非零/4034 J0原恢复；4035 HBx0两真Bjet位置式、markedS五次/七行四列及S真jet；4028同y原27/六mean；旧尾冻。"
+      "- 外均值5：4032 Γ0仅C58，整字段源已根读未跑；4033 Γ非零/4034 J0恢复，4036整J0χ0闭；4035 HB两真Bjet/markedS，4028同y全27/六mean；旧尾冻。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；4004固定K/e2整HA、3980HBHC交面已闭。三邻u0分歧4008整f*0闭，4011η位置≤16/4012η付，4024D两头、4025四θ真值、4026全27二次D、4027θ≤960、4028同y首一10/全30列及27/六mean已成；全B固定S_y^960新FIRST仅静态准备。HBx0 4013q/4014f/4022Λ切向、4030真二jet付2b+1/α及markedS后，现[4035两真B一jet位置式与markedS极式](results/R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md)用真实κ²/θ_A/ωB及两个可逆普通矩阵，原covariant P/N一jet与EApos/ECpos双向等价。完整G4/f5 Hermite余式保A二重/全nil，V=ζf5的ζ以真实Lagrange泛函付款；同K七行四列保实际单位首系数组合，不以Fitting必要式代等价。真实S的原P/N一jet付J(Q′S)及两极式基，未增Smean或付kRS/ell(R)单头。A/C三次原恢复后继全根审待推，HBx0整图与其余分拆/交层nil仍开放；3971等旧尾冻，普通ISP未完成。"
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5、4+1及3+2 p0整C43已闭；4016整t0闭付t且Δ入I，4020整v=p闭付v−p。4029/4031/4032整Γ0仅C58普通必要覆盖，14记录全成且无失败尾；新整C58字段源码1639行已全文根静读、数学0次，完整input待读后唯一登记。4033 Γ非零x/γ/D及4034整个J0两参数/PB首一三次已成。现[4036整J0与χ0交面的真实PB/EB常数adj排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md)保U/S/t等奇坐标，仅w=0；完整q2/2自由二次商上真实PB三次与EB二次手工mod5全F25互素，固定十阶QQ常数矩阵伴随给普通非零常数，全部恢复差及共轭/厚度回填。故1∈(I,J0,χ)，χ仅在J0图付（等价J0在χ0图付），不付一般单头或称整个J0空。新整χ0不反Γ的原恢复纯稿继续；旧资源尾冻结，其它分拆与普通ISP开放。"
     ]
   ],
-  "indexEntry": "- **纯普通位置接口／两个真实 B 一 jet 与 marked S 五次极式** — [R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md](results/R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md)。同固定K的两个可逆原矩阵给两位置式，完整G4/f5 Hermite回返及Lagrange证书支付zeta；七行四列保真实原组合，S处仅用完整P/N一jet支付两个真实极式基。未称有限或空，0数学执行。",
+  "indexEntry": "- **纯普通整面排除／J0 与 chi 同零由真实 PB/EB 十阶常数伴随关闭** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md)。保完整奇jet与自由二次，q2全域上手工mod5互素给固定10×10 QQ常数矩阵非零行列式，伴随及普通q2商回真实原源。仅1∈(I,J0,chi)，未称J0或一般图空，0数学执行。",
   "logLines": [
-    "4035纯稿378c4f3b783767d417447091d25bb8c29ba2afe1/18205B/551拆行/SHA256b7b6d9a1e7a41bb7c3cc63f9c522ccb7795db0e2af06aa0c5917b9a1e484e77e根全文核；0程序/导入/试跑。根实际核两可逆矩阵的行列式和κ²/θ_A/ωB全部真实尺度。",
-    "两个原covariant P/N一jet↔(u,δ)↔两固定K位置式双向普通；A germ中kR导数完整保。全G4 Hermite余式给ell(B)unit而非任一系数单头；真实S的Q/U比例和完整五个confluent误差给V=ζf5。",
-    "根逐项核Lagrange泛函ζ inverse、实际cross-kernel与B Wronskian，七行四列的单位首项原组合保全部行/下降头/双活动A；只推出子式有原标签，不把Fitting必要式说成等价。",
-    "根由完整N平移直接核KS=r⁴KB+3r³σPBJ、S实际P/N一jet消源及J(Q′S)单位，两个polar系数矩阵行列式亦普通unit。没有S/R mean、kRS或ell(R)单头付款；A/C原三次恢复继续，HBx0未空。"
+    "4036纯稿a554c15f70f1025d21072ab808dda7547ffdfb48/7217B/310拆行/SHA25668c5ad63a238d0b646014fcb6c1fec3553027eb3965e0f8807f7d3fa0eaf9d2d根全文核；0程序/导入/试跑。",
+    "根独立在x²=1−x/2内重算全部p/A/v/b/a/K/F/e/M，核K差−Δ/(2cpA)+(2px−A)χ/(2c)及真实PB/EB。χ0仅给w0，U/S/q/r/ell/t和N的完整T1项未删。",
+    "手工核F25中u逆、D²/D³、P余4D+2x、E(2x)=2及显示Bezout；保整个不可约q2二次域两共轭。固定E,DE,D²E,P,DP各乘1/x十列由互素及度界独立，QQ常数det非零，adj与完整q2商给ordinary常数。",
+    "全部原P0/J0/Δ/奇偶误差回填，得1∈(I,J0,χ)，只付J0图χ及χ0图J0；不迁一般单头、不改Γ0固定支持。整C58新全字段与整χ0原恢复继续，旧冻结尾不动。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-original-first-jet-two-position-equations-and-marked-S-polar-model.md",
-      "blob": "378c4f3b783767d417447091d25bb8c29ba2afe1",
-      "sha256": "b7b6d9a1e7a41bb7c3cc63f9c522ccb7795db0e2af06aa0c5917b9a1e484e77e"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-chi-zero-true-PB-EB-ten-constant-adjugate-exclusion.md",
+      "blob": "a554c15f70f1025d21072ab808dda7547ffdfb48",
+      "sha256": "68c5ad63a238d0b646014fcb6c1fec3553027eb3965e0f8807f7d3fa0eaf9d2d"
     }
   ]
 }
