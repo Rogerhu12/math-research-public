@@ -113,3 +113,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：由固定E137非挠点和全部p²个真正Miller平移构造两类，系数恰为E137[p]及E137[p](1)：原q处−2λ_T0/−2T0非零，原study p逐个B_T属于1+p²而局部类严格零；2/137也零。额外good奇异残数完整保为Σλ_T v(B_T)，表示匹配尚未给原h1或usual比较。 [完整证明](results/R1082-two-actual-two-dimensional-miller-classes-strict-at-the-study-prime.md)。
 
 已证明：原完整积分轨的奇异坐标已精确给出：τ^n整移位与全部旧标的Heegner congruence推出w_b(γ)=(Fr_q−a_q)κ(red B_q)(Fr_q²)，φ坐标严格零。第二块由Nt w真实点Kummer迫所有完整父点在原q处p^b可除，第一块仍须独立匹配原选序；不能用任意新q假称非零。 [完整证明](results/R1084-the-exact-singular-coordinate-and-complete-parent-of-the-original-orbit.md)。
+
+已证明：未deplete第一theta的原三old投影已完全算出：P0=P1=0、P2=P，投影为P(f0−aell f1−f2)/(2aell²)。固定小系数可看到该投影的潜在贡献，但raw非零仍含补谱；标准compact类型U2与ramified quadratic twist重合，不能据此替代全局原f投影。 [完整证明](results/R1082-the-undepleted-first-theta-and-its-three-original-old-coordinates.md)。

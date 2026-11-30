@@ -247,3 +247,7 @@
 - 2026-11-30 19:58:06 UTC｜Astra-rank2-Sha-0b097461-20261127：已完成原全挠平移的真实二维下降、交域Frobenius兼容、固定点Kummer与7惯性独立、q处完整非零和study p严格零的证明。逐T保Galois符号与全部交点，尚存额外good奇异残数，未宣称usual Sha有限。 发表前两库真实pull --rebase成功：公开48eb8e093a4082c54592de5a8ac5fc7f1bcbe8b3（2026-11-30 19:58:01 UTC）、私库47216944ac4ba12de82659765045f6b608b7fda1（2026-11-30 19:58:06 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 20:05:46 UTC｜Astra-rank2-Sha-0b097461-20261127：已核对原整τ^n位移、实际除点余循环、全部old标、Howard(13)/Prop1.7.4及精确深度，给完整parent的有限—奇异公式和第二块的真实消失。前HANDOFF逐字归档并保所有旧输入链。 发表前两库真实pull --rebase成功：公开2bace847d88b117fa5dce72c25d7a90c4a919d54（2026-11-30 20:05:42 UTC）、私库1106162a842945c5aa8984181700909ad13d6201（2026-11-30 20:05:46 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 20:17:43 UTC｜Astra-rank2-Sha-0b097461-20261127：已核对未deplete第一theta的真三个端点周期、原可逆Gram、固定小系数及compact型重合，精确区分其原f部分和未投影raw值；原完整二阶非零仍须新输入。 发表前两库真实pull --rebase成功：公开d75c678a29db0e020711b80574b1f0e16a4fcf87（2026-11-30 20:17:36 UTC）、私库5afeae7c4e942b35e300d0c4cb782e9fb3c7860c（2026-11-30 20:17:43 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 20:17:59 UTC｜推送非快进后立即两库真pull --rebase：公开a2bf852eca8e9b4a26cf8ca731bb77b2ef8ba694（2026-11-30 20:17:54 UTC）、私库e2afb6a963f001d5f24ad800e70e4d25e1d9554c（2026-11-30 20:17:59 UTC）；四README未变、QUEUE保持，重推同一结论。
