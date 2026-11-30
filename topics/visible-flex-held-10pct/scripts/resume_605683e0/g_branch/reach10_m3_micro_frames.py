@@ -58,12 +58,17 @@ def faces(nrings,n):
     return result
 
 
-def frames(output,cap_folder,prefix,collar,O,T,cap_return):
+def frames(output,cap_folder,prefix,collar,O,T,cap_return,inner_tensor=None):
     N=192;theta=2*np.pi*np.arange(N)/N;rho=cap_return['physical_flat_cuff_radius']
-    with np.load(cap_folder/'complete-disk-768.npz',allow_pickle=False) as v:
-        r=v['r'].copy();wedge=v['X'].copy()
-        if int(v['rotational_copies'])!=3 or wedge.shape!=(len(r),256,3):
-            raise ValueError('Incomplete physical threefold disk material mesh')
+    center=0.
+    if inner_tensor is None:
+        with np.load(cap_folder/'complete-disk-768.npz',allow_pickle=False) as v:
+            r=v['r'].copy();wedge=v['X'].copy()
+            if int(v['rotational_copies'])!=3 or wedge.shape!=(len(r),256,3):
+                raise ValueError('Incomplete physical threefold disk material mesh')
+    else:
+        r,wedge,center=inner_tensor
+        if wedge.shape!=(len(r),256,3):raise ValueError('Incomplete certified Cartesian tensor material rings')
     left=collar[0][0]
     safe_flat=4.99e-8
     if rho!=5e-8:raise ValueError('Unexpected nominal microcap radius')
@@ -77,9 +82,10 @@ def frames(output,cap_folder,prefix,collar,O,T,cap_return):
     flat_r=rho*np.unique(np.r_[1/32,1/16,1/8,1/4,np.linspace(1/3-1/16,1/3+1/16,13),1/2,3/4,1.])
     flat_r[-1]=safe_flat
     flath=np.stack((np.cos(theta),np.sin(theta),np.zeros(N)),axis=-1)@O.T
-    flat=flat_r[:,None,None]*flath[None]+T
-    sign=np.array([1.,1.,-1.]);pole=T.copy()
-    if np.max(abs(T[:2]))>0 or np.max(abs(flat[:,:,2]-T[2]))>0:
+    pole=T+O[:,2]*center
+    flat=flat_r[:,None,None]*flath[None]+pole
+    sign=np.array([1.,1.,-1.])
+    if np.max(abs(pole[:2]))>0 or np.max(abs(flat[:,:,2]-pole[2]))>0:
         raise ValueError('Cap phase must preserve the marked material patch exactly')
     rows=[];topology=None;fixed=None;lowest=float('inf')
     for stage,t in enumerate((0.,.25,.5,.75,1.)):
@@ -106,11 +112,11 @@ def frames(output,cap_folder,prefix,collar,O,T,cap_return):
         path=output/f'phase-{stage}.npz'
         np.savez_compressed(path,base_vertices=base,marker_vertical_offset=dz,triangles=topology,
             held_vertex_indices=held,t=t,flat_patch_radius=safe_flat,marker_epsilon=2.**-17,
-            marker_radii=rho/16,pole_rest_heights=[-T[2],T[2]])
+            marker_radii=rho/16,pole_rest_heights=[-pole[2],pole[2]])
         if path.stat().st_size>=5_000_000:raise ValueError('Phase mesh exceeds the project single-file limit')
         support=[float(base[:,0].max()),float(-base[:,0].min())]
         rows.append(dict(t=t,file=path.name,sha256=dn.hashfile(path),vertices=len(base),faces=len(topology),
-            held_vertices=len(held),held_diameter_lower_at_poles=2*abs(T[2]),max_marker_z=float(dz.max()),
+            held_vertices=len(held),held_diameter_lower_at_poles=2*abs(pole[2]),max_marker_z=float(dz.max()),
             support_samples=support,maximum_sample_origin_radius=float(np.linalg.norm(base,axis=1).max())))
     return dict(meshes=rows,Euler=2,actual_material_patch_radius=rho/2,guaranteed_flat_radius=safe_flat,
         flat_vertices_identical=True,sampled_upper_off_equator_height_lower=lowest,

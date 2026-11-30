@@ -1,4 +1,4 @@
-name: Held10 five complete microscopic held meshes using the exact guaranteed planar subdisk
+name: Held10 five meshes of the exact joined microscopic Fourier tensor and held subdisk
 on:
   workflow_dispatch:
   push:
@@ -46,7 +46,7 @@ jobs:
         with:
           script: |
             const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
-            for(const [id,run,folder] of [[15386715146,46432332413,'phase'],[15384649149,46431517143,'cap']]){
+            for(const [id,run,folder] of [[15386715146,46432332413,'phase'],[15384649149,46431517143,'cap'],[15387365278,46433595467,'tensor'],[15384914663,46432831223,'background']]){
               const key={...context.repo,artifact_id:id};
               const {data:meta}=await github.rest.actions.getArtifact(key);
               if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
@@ -60,7 +60,7 @@ jobs:
       - name: Test the actual finite material Fourier-Hermite map on each complete cell
         run: |
           t="$RUNNER_TEMP"
-          python -u "$TOPIC/scripts/resume_605683e0/g_branch/reach10_m3_micro_held_mesh.py" --phase "$t/phase" --cap "$t/cap" --out "$t/cert"
+          python -u "$TOPIC/scripts/resume_605683e0/g_branch/reach10_m3_micro_held_mesh.py" --phase "$t/phase" --cap "$t/cap" --tensor "$t/tensor" --background "$t/background" --out "$t/cert"
           git -C "$t/rules-worktree" pull --rebase origin main
           git -C "$t/rules-worktree" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
           git -C "$t/rules-worktree" rev-parse HEAD >> "$t/pure3-rule-heads.txt"
