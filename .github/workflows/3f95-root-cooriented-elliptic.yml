@@ -1,0 +1,72 @@
+name: 3f95 actual metric and full elliptic branch search
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-root-cooriented-elliptic.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-cooriented-elliptic-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+      - name: Partial sparse clones and actual dual pull with current rule checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research-public.git public
+          git -C public sparse-checkout init --cone --sparse-index
+          git -C public sparse-checkout set topics/visible-flexible-closed-surface/scripts
+          git -C public checkout main
+          git -C public pull --rebase origin main
+          git -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' sparse-checkout init --cone --sparse-index
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' sparse-checkout set
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' checkout main
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' pull --rebase origin main
+          test "$(git -C public rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git -C public rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 612306433cb794ac70a51af85982b308e990c43a
+          test "$(git -C private rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          date -u
+          git -C public rev-parse HEAD
+          git -C private rev-parse HEAD
+          git -C public show --no-patch --format='%H %s' HEAD
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: ''
+      - name: Fixed numerical runtime and actual polynomial input
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv numerics
+          numerics/bin/python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          numerics/bin/python -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
+          node --version
+          cd public
+          git fetch --filter=blob:none --depth=1 origin 67b47d29a13186d3eedb510d2cde95d815336ae5
+          git show 67b47d29a13186d3eedb510d2cde95d815336ae5:topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_refinement.py > topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_refinement.py
+          git show 67b47d29a13186d3eedb510d2cde95d815336ae5:topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py > topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py
+          git fetch --filter=blob:none --depth=1 origin 6d7145d51415363c6152629fad8f4ce5e964e25c
+          git show 6d7145d51415363c6152629fad8f4ce5e964e25c:topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs > topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs
+          git show 6d7145d51415363c6152629fad8f4ce5e964e25c:topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs > topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs
+          sha256sum topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_refinement.py topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_exchange.py topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_first_moment.cjs
+          ../numerics/bin/python -m py_compile topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_refinement.py
+          node topics/visible-flexible-closed-surface/scripts/3f95_strong_unequal_packet_cooriented_polynomial.cjs --fixture
+      - name: Three actual full XYZ and elliptic branch updates
+        shell: bash
+        run: |
+          set -euo pipefail
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_refinement.py --out "$RUNNER_TEMP/3f95-elliptic-search" --x 12 --y 16 --modes 4 --steps 3 --sites 18 --rounds 12 --fit-indices 0 1 --normal-smoothing .00015 --newton-iterations 80 --elliptic-weight 1.1
+      - name: Third independent complete physical observation
+        shell: bash
+        run: |
+          set -euo pipefail
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_cooriented_elliptic_refinement.py --out "$RUNNER_TEMP/3f95-elliptic-observer" --observe-dir "$RUNNER_TEMP/3f95-elliptic-search" --observe-index 2 --x 12 --y 16 --modes 4 --newton-iterations 0 --elliptic-weight 1.1
