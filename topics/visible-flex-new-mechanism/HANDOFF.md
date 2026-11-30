@@ -48,5 +48,6 @@ R940B [新增材料网实返](notes/R940B-the-new-material-grid-exposes-a-real-c
 
 [两色圆心距离恒等式](results/R935-directed-image-distance-from-the-two-signed-rolling-ball-center-sets.md)已刊，须同一见证/对应目标D，有限顶点D不冒连续上界。全标签法球推S²嵌入/reach已刊，仍需C²浸入和所有材料对。
 
-本次刊[两法球序的整个半转](results/R935-both-ordered-normal-balls-throughout-the-entire-physical-half-turn.md)及源码e31b9a53…：动a/静b，u=axy·bxy、w=det(axy,bxy)，最小平方距为竖差²+两水平范数²−2√(u²+min(w,0)²)。适用负yaw[0,π]；实际标签p0−β，反向旋转换分支，R940B全2π用更直接(r,z)。角树消有限空间点的全时间，所有材料空间盖/缝同一性仍未证；H9不借未接入该算子冒全时球，新H10将用。全部接受、成本、规则已读commit以真receipt/notes为准；三代理无自开子代理，完成全部标准前持续推进。
+[两序法球的全半转](results/R935-both-ordered-normal-balls-throughout-the-entire-physical-half-turn.md)及e31b9a53源码已刊。R935负yaw用min(w,0)，实际标签p0−β；反yaw换分支，R940B全2π直接用(r,z)。仅消有限空间对的时间变量，不冒材料全盖/缝同一性。全部成本与读过commit见实际receipt/notes，三个子代理均无下级，未完成持续推进。
 
+R938 首W在原中径m处的[全径母线锥排除](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)已完成到任意法向：左肩长度迫T·e>−.064；同一锥顶C=W+RT、R<4.32，整右硬圆必须落B(C,R−.174999)，其反向点迫相反严格不等式。只排首W/m/全径cone类；不同s*、不同W和非径母线仍开。
