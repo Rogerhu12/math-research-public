@@ -437,3 +437,8 @@
 - 4114 canonicalfa9a41ba02ba51d4fe92b7dbb2be5761eb7b5c91，22427B/644换行，SHA256 423005eb9567c667ca12a782e91c23019a942d4fa93df8cbffde1911320cdb91。根先全文读原499行df175并手核双首一变换、Rα/Rβ/Rz、正乘、全32模块/δ/唯一Sδ；新§6与§1全读，静态字节核§2–5/§7后完全未变，数学0。
 - 新增支持核准确4063原23–24及非邻最高P15/H10全误差，ΔJ完整二次与J3正号；Dsep实际判别式差、S2的完整z²det公式与b≤3/权≤8、κ后≤14、三真实K边行列式有限差均核。无Jop/β/B/H∞/未知norm付款，无原失败输入重做。
 - 4113实际push5d71c1331cb248b1fb777b187f42e9036eab20d2；19:56:42.602457真pull/read f586825a8da84ef6c28615c9a4ae392204f91535，两README未变。整Φ0后继两trace-value头及全迹纯稿已根全文手核，仅引用字面待改；新311 Norm/全η字段source92f826...已收静读，input待齐，均未登记或执行。
+
+2026-12-01 04:04 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4115 canonicalbeafd81fa116074175a26b351f53c325230c3d64，12273B/395换行，SHA256 a2be3483157d146a3ac26d143ed3c963832a5da3f1d7fb308df35f48c860f5e1。根全文395行手审：从真实FA/FC/M展开两个产品、Er/Qg与Vret/ET、Zret/Eflat、全球ordinary1、(10)全GC反式及所有恢复差；由实际D=GBτ独立列举C3三圈并重展S3/AD/A2/A3，原N双迹逐项核Tred与全部mean费用，数学0。
+- 初稿4b236仅316行来源号误写(3)，根定点读a5be§2(9)后要求字面更正；canonical全文静态替换核相等，数学内容未变。旧q0/general-trace几何不重登记，l=p商的z逆未迁全图；全K/A²/原P/N/无穷远和尺度保。
+- 4114实际push c78e6bc9662b1ecb4cef8230cc1a1b4c6037e394；2026-11-30T20:00:28.677765+00:00真pull/read 2347cb2b66926f07be543d66f32a69e0c65585e4，两README未变。新311 source92f826...2045行根全文静审Norm/adj/实际20RAW、全部字段/双120、phi/模型/actualDEN、原重数差幂与closed积/Norm接回均过；inputb3a1...903行继续全文读，尚未新FIRST。
