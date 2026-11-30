@@ -98,5 +98,31 @@
     "renderer": "VTK 9.5.2; explicit scalar lookup table; offscreen EGL",
     "source_animation_sha256": "2f8c283598b70cd3ebb1bec9cf618e3894636d8ea65e9aeeb7dbd7c8ab0e53b3",
     "verification": "Losslessly decoded all 17 published float32 frames; both endpoint STL arrays matched bitwise before re-rendering. No physical source, time, geometry, or held frame changed."
+  },
+  "display_refresh": {
+    "renderer_source_commit": "1446401f3b004c5c4c452a135a4e044112f57da1",
+    "renderer_sha256": "3a3b077f6250e7db0430b85927fdea602109d5a6234ab522b5622ef116ff0d3e",
+    "viewer_template_sha256": "4685cf93b5a76898aade87d343fadf4f20e89076838b864b00e2f3274a73c1df",
+    "refresh_script_sha256": "5d9867dbbe8c95d74e7705f4fd13b8a7855d3fa13d4d6e176dc450861f5a000d",
+    "camera_sha256": "6eb577768b72df151bbb97a426cc877f93ba855dc2aa05f0234b5681521a6d56",
+    "camera": {
+      "azimuth_degrees": 95,
+      "elevation_degrees": 48,
+      "orthographic_half_height": 2.8,
+      "focal_point": [
+        0.25,
+        0.4,
+        0.0
+      ],
+      "viewport": "Square PNG panels; HTML preserves this field of view along the shorter canvas axis"
+    },
+    "previous_animation_sha256": "2f8c283598b70cd3ebb1bec9cf618e3894636d8ea65e9aeeb7dbd7c8ab0e53b3",
+    "previous_render_report_sha256": "87ddcbe36e291822fb965d7d85aee11dba23b84a13809b2d113d99cfd3a20543",
+    "unchanged_position_payload_sha256": "b6880f6268576b8fc6ce2aef713194f58de4257bc792cfe9ceb6669657d4cefd",
+    "STL_files_byte_identical": {
+      "t0.stl": "aad620eb6b019f8455b9441e6684700120faedcf880cdb6d51bcce603f8cc75a",
+      "t1.stl": "7c512d821d99dbdc9a4845d87d2c7da439999d6accfa053d156fa1ee74d15dc2"
+    },
+    "verification": "All original actual time samples, faces, material edges and held labels are byte identical. Only lighting, camera and viewer presentation changed. Both STL endpoint arrays also matched bitwise before re-rendering."
   }
 }

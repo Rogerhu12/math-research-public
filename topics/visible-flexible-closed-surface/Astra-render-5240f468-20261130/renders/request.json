@@ -1,7 +1,7 @@
 {
-  "request": 5,
+  "request": 6,
   "targets": [
     "verify"
   ],
-  "purpose": "Open the actual published self-contained animation completely offline and exercise its controls"
+  "purpose": "Verify both actual published families again with the common camera, fully visible H and identical original geometry payloads"
 }

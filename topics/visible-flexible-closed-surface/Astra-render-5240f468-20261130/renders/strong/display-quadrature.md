@@ -4,7 +4,7 @@
 
 ## 来源和计算
 
-科学源提交为 `9325f0563c7193430c038175ebf45067763282dd`，原 run 为 [46337706569，job 141581772703](https://github.com/Rogerhu12/math-research-public/actions/runs/46337706569/job/141581772703)。本支 M15 准确口哈希为 `f674e6be`，其原盘证书为 `125e3c7f079214e83f942da4d657ef2db1c30b3c5e56cdc58d62ad8e9cb2b7f4`。R332 在归一径向变量证明 $|W'|<3.723$，该支用自己的盘数据核过同一界。[R332](../../../results/R332-r329-complete-infinite-filled-disks-physical-reach.md) · [有理界检查程序](../../../scripts/3f95_strong_prufer_reach.py) · [R338 显示求积实现](../../../scripts/3f95_r338_closed_meshes.py)
+科学源提交为 `9325f0563c7193430c038175ebf45067763282dd`，原 run 为 [46337706569，job 141581772703](https://github.com/Rogerhu12/math-research-public/actions/runs/46337706569/job/141581772703)。本支 M15 口登记文件哈希为 `f674e6be`，其原盘证书为 `125e3c7f079214e83f942da4d657ef2db1c30b3c5e56cdc58d62ad8e9cb2b7f4`。R332 在归一径向变量证明 $|W'|<3.723$，该支用自己的盘数据核过同一界。[R332](../../../results/R332-r329-complete-infinite-filled-disks-physical-reach.md) · [有理界检查程序](../../../scripts/3f95_strong_prufer_reach.py) · [R338 显示求积实现](../../../scripts/3f95_r338_closed_meshes.py)
 
 通过 `fine_height_grid()` 从 46 层 Prüfer 周期源和原背景函数重生 60,033 个递增 binary64 半径 $r_i$，范围从 0.885226706456569 到 1.35。其小端 Float64 原始字节 SHA-256 为 `7cfb47a39d8243901dc760f75c7fab91d1b315f216ff51352f79afdc8c7b3223`。对这些显示半径按精确二进制有理数计算，得
 
