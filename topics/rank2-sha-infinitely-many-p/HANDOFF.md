@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32执行恢复、旧scratch再失；两库重新blob:none/单main/depth1024/cone+sparse-index，12:34:04及12:35:05原生pull成功，随后继续发表前补拉。当前/dev/shm/rank2-public-worktree-20261130-1232及/dev/shm/rank2-private-worktree-20261130-1232。执行可用即CLI写入推送，不再用故障期API writer；后续不截浅历史。历史失败与API读点在前H，不冒充pull。
 
-API读取（非pull）：公开 8d6bf84b235979a641f184f564912b0eac519471；私库 a5de99731ad2525bd38f6f1473d9abc41805785d；2026-11-30 14:02:50 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 49ae6c45250c07d38f58a6a20ae6681286f494a0；私库 1cf002bcfda2f7fa6846dc332451b2ffae241b4d；2026-11-30 14:11:02 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 14:02:49 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 14:11:00 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
@@ -45,7 +45,7 @@ API读取（非pull）：公开 8d6bf84b235979a641f184f564912b0eac519471；私�
 
 [匹配最后两素的真双读数](results/R1084-matched-last-primes-and-two-complete-finite-field-readings.md)ordinary bad给正strict X且Sha Tate像本原，和真P独立；旧r=max(d+−2,d−−1)偶，保X_m/P_m到(2,1)。固定浅U_h、a=rh<m，冻结其全部MW p^m除点仍能挪X的p^a自然translation；两last q同旧Frob、真实core线X−b_qP有v(b_q−b_q′)=a。两固定惰性ℓ在每个全环类域均全裂，故原完整D_R D_q点的双有限域读数det恰p^a。未匹配整K[R]，所有深余项保留。
 
-待审物理log159214及finite-faithful obstruction636274修订；后者新局部边界min(B,j,m)≤d′将封高j造strict顶，不能拿一阶网格冒作高深供给。
+[匹配素的同一物理log](results/R1084-matched-last-primes-and-one-physical-logarithm.md)固定q₀及旧R/U_h，任意深L可完全匹配全部旧MW p^L除点、E[p^L]和实际p关系根，却令真core斜率从0变为精确p^a；完整压缩点λW分别0 modp^m和精确a+d<m。−I的自然/平凡作用付关系根相容，双p位真全裂。条件bad下原全导数log零谓词不在该旧域塔连续；无已有连续性定理，未得矛盾。待审finite-faithful 3de27b，含min(B,j,m)≤d′，封高j造strict顶。
 
 ## 旧门与执行
 

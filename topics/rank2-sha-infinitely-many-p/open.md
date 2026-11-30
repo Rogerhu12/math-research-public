@@ -229,3 +229,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：匹配最后两素后的完整原 Heegner 双有限域读数（2026-11-30）
 
 普通坏假设给本原非 MW 严格类 X。保 X_m 与 P_m 选旧导子 R 至 signed 维数 (2,1)，在固定浅全纤维域 U_h 的全部 MW 除点字段上，可令最后 q、q′ 的真实 Frobenius 完全匹配，而 core 线 X_m−b_qP_m 的斜率差精确有 p^a 阶，a=rh<m。两固定惰性测试素在全部相关环类域全裂，所以两完整原导数点的双有限域读数行列式精确有阶 a。这里仅匹配浅旧全纤维数据，未抹去高导数余项或得到主矛盾。 [完整证明](results/R1084-matched-last-primes-and-two-complete-finite-field-readings.md)。
+
+### R1084：任意深旧除点匹配下，同一物理 p-log 仍分离（2026-11-30）
+
+在原 ordinary bad 假设下，固定浅旧域 U_h、旧素批 R 和最后素 q₀，对任意深 L 可使新 q′ 在全部旧 MW 的 p^L 除点、E[p^L] 与实际关系根上有相同 Frobenius，同时 core 斜率差精确有阶 a=rh。原全部 Artin 纤维经整数 binomial 压缩后，同一 Q_p 的物理 log 分别为 0 mod p^m 和精确阶 a+d<m。因此其零谓词不可能在这条旧域塔上连续；尚无这种连续性输入，不能把条件分离本身当成主矛盾。 [完整证明](results/R1084-matched-last-primes-and-one-physical-logarithm.md)。
