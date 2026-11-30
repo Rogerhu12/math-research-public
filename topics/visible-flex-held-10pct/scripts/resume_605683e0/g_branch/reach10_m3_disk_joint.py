@@ -79,15 +79,15 @@ def main(args):
     execute(record,files,field,Disk,events,source,parent,linear)
 
 
-def execute(record,files,field,Disk,events,source,parent,linear):
+def execute(record,files,field,Disk,events,source,parent,linear,*,portable=None,predictor=None):
     """Run and archive the original 97-boundary system on this supplied physical design."""
     src_command=record['command']
     flags=['amplitude','warp-reference','modes','angular','audit-angular','nodes','max-nodes','tol','bc-tol','physical-bc-tol']
     original=resource.previous.load_module
     with np.load(files['raw-restart'],allow_pickle=False) as a:scales=a['pscale'].copy()
     def load(name,path):
-        obj=original(name,path)
-        if Path(path).name!='portable_prefix_continue.py':return obj
+        if Path(path).name!='portable_prefix_continue.py':return original(name,path)
+        obj=original(name,portable if portable is not None else path)
         obtain=obj.module
         def physical(label,file):
             p=obtain(label,file)
@@ -96,8 +96,13 @@ def execute(record,files,field,Disk,events,source,parent,linear):
             return p
         obj.module=physical
         old=obj.solve_bvp
+        first_call=True
         def solve(*args,**kwargs):
+            nonlocal first_call
             import f6curve_domain_newton as domain
+            if first_call and predictor is not None:
+                args=predictor(args,kwargs)
+            first_call=False
             _,undo=accepted_steps.install(domain,field,scales,{str(parent):dn.hashfile(parent),str(linear):dn.hashfile(linear)})
             try:return old(*args,**kwargs)
             finally:undo()

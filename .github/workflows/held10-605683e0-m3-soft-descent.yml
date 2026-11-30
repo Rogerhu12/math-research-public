@@ -1,0 +1,119 @@
+name: Held10 original 65/64 full shoulder after a true physical residual descent correction
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-m3-soft-descent.yml
+concurrency:
+  group: held10-605683e0-m3-soft-descent
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 3112316ddada10964f2242e5a24df08bde1c14d3
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore numerical runtime and check project rules
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/resume-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import os, json, subprocess
+          from pathlib import Path
+          p = Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          revs = {r["revision"] for r in json.loads(p.read_bytes())["files"]}
+          for rev in sorted(revs | {os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--depth=1","--filter=blob:none","--no-tags","origin",rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/rules-worktree" HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules-worktree" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/rules-worktree" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules-worktree" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules-worktree" rev-parse HEAD > "$RUNNER_TEMP/pure3-rule-heads.txt"
+      - name: Retrieve the two full predecessor archives directly by immutable ID
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+            for(const [id,run,folder] of [[15378532983,46421195237,'actual-prefix'],[15378757611,46421195237,'actual-disk'],[15381836189,46426246336,'initializer'],[15392611120,46426246336,'last-state'],[15381047443,46426246336,'affine']]){
+              const key={...context.repo,artifact_id:id};
+              const {data:meta}=await github.rest.actions.getArtifact(key);
+              if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
+              const {data}=await github.rest.actions.downloadArtifact({...key,archive_format:'zip'});
+              const bytes=Buffer.from(data),sha=crypto.createHash('sha256').update(bytes).digest('hex');
+              if(meta.digest!=='sha256:'+sha)throw Error('Different original ZIP');
+              const up=path.join(process.env.RUNNER_TEMP,folder),zip=up+'.zip';
+              fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
+              console.log(id,run,sha);
+            }
+      - name: Recover the original fixed-profile prefix source
+        run: |
+          s="$TOPIC/scripts"
+          b="$RUNNER_TEMP/pure3-source"
+          mkdir "$b"
+          python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo "$GITHUB_WORKSPACE" --dest "$b/recovered-source"
+          python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$b/recovered-source" --dest "$b/runtime-source"
+          python "$s/resume_m3/multistage_flat_profile.py" --source-topic "$b/runtime-source/bundle/topics/visible-flexible-closed-surface" --dest "$b/multistage-source"
+      - name: Correct the observed uncompensated defect on the new Gauss mesh then solve the original full problem
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),rl=require('node:readline');
+            const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'m3-soft-descent'),rules=path.join(tmp,'rules-worktree');
+            const heads=path.join(tmp,'pure3-rule-heads.txt');
+            const client=new(require(path.join(tmp,'resume-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
+            const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/g_branch/reach10_m3_soft_residual_resume.py');
+            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--initial',path.join(tmp,'initializer'),'--checkpoint',path.join(tmp,'last-state'),'--affine',path.join(tmp,'affine'),'--joint',path.join(tmp,'actual-prefix'),'--disk',path.join(tmp,'actual-disk'),'--physics',path.join(tmp,'pure3-source'),'--work',work],{env,detached:true,stdio:['ignore','pipe','inherit']});
+            const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
+            let ruleError=false;
+            const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});
+              if(git('pull','--rebase','origin','main').status||git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md').status){ruleError=true;try{process.kill(-child.pid,'SIGTERM')}catch{};return;}
+              fs.appendFileSync(heads,git('rev-parse','HEAD').stdout);
+            };
+            const timer=setInterval(check,3000000);
+            try{
+              for await(const line of rl.createInterface({input:child.stdout,crlfDelay:Infinity})){
+                console.log(line);let e;try{e=JSON.parse(line)}catch{continue}
+                if(e.event!=='scientific_packet')continue;
+                const parts=path.relative(work,e.folder).split(path.sep);
+                if(parts.length!==2||parts[0]!=='events'||!fs.statSync(e.folder).isDirectory())throw Error('Invalid scientific stage folder');
+                fs.copyFileSync(heads,path.join(e.folder,'rules-read-heads.txt'));
+                const files=fs.readdirSync(e.folder).map(x=>path.join(e.folder,x)),name=['held10-m3-soft-descent',parts[1],context.runId,process.env.GITHUB_RUN_ATTEMPT].join('-');
+                try{await client.uploadArtifact(name,files,e.folder,{retentionDays:7,compressionLevel:0})}
+                catch(err){await client.uploadArtifact(name+'-retry',files,e.folder,{retentionDays:7,compressionLevel:0})}
+              }
+              if(await done!==0||ruleError)throw Error('The original full disk and 97-boundary joint return was incomplete');
+            }finally{clearInterval(timer);check();if(child.exitCode===null)try{process.kill(-child.pid,'SIGTERM')}catch{}}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-m3-soft-descent-terminal-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/m3-soft-descent/prefix/run.json
+            ${{ runner.temp }}/m3-soft-descent/prefix/events.jsonl
+            ${{ runner.temp }}/m3-soft-descent/prefix/inner-*.json
+            ${{ runner.temp }}/m3-soft-descent/frozen-profile.json
+            ${{ runner.temp }}/m3-soft-descent/baseline-relative-metric.json
+            ${{ runner.temp }}/m3-soft-descent/events/*/return.json
+            ${{ runner.temp }}/pure3-rule-heads.txt
+          retention-days: 7
