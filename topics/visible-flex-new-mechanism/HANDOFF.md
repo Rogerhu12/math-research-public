@@ -4,8 +4,8 @@
 
 ## 授权、规则和同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-30 08:24:42 UTC / 81445d47b638e965b44d99028df93107175fc4ef**。
-私库最近实际终端 pull 为 **2026-11-30 08:24:42 UTC / 84c98506910ededf98d42e0e58b8d5c6663a3ffc**；QUEUE仍为本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-30 08:34:28 UTC / 0436bd7cda4c059e7c911bbc0ef18423bcc889bc**。
+私库最近实际终端 pull 为 **2026-11-30 08:34:28 UTC / 5e92ffd4dffeaa8e5f08c42683f312e862bcdd6e**；QUEUE仍为本会话进行中。
 已读根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README d0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每次真正部分克隆/pull的全部重试轮均查README；变化只读差异立即执行，至少每小时。每结论真推，非快进立即pull --rebase再推至成功，禁止force。各次读过的实际commit由上述锚点和publisher receipt记录。本地exec仍无可用环境；公开Actions publisher实际CLI，API暂存不计pull。
 
 根12/15：完整证明直接results；没有冻结、逐字审读、双peer、独立重跑、唯一FIRST、多代祖档或永不重算前置。必要科学量可在公开Actions新算并如实计新费。仓库不放可复现整日志/证书，仅源码/参数/run/hash/简明结论；必要小状态可保留。旧整日志清理见632850cd及原note，不新增审查/归档前置。H<10KB/open<30KB/md<100KB/topic<200MB。公式美元定界，根16子代理显式astra/ultra。不得以时限、中间报告或现有输入失败停下。
