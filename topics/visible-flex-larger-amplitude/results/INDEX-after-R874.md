@@ -283,3 +283,5 @@
 - [R1131](results/R1131-the-actual-variable-Gram-periodic-adjoint-and-exact-range-on-the-macroscopic-torus.md): 真宏非圆Γ全变Gram/周期adjoint/exact range与独立位移period；mixed实阈约2.5e−8，未冒线性为闭柔。
 
 - [R1134](results/R1134-an-axially-descending-mount-contracts-every-pair-on-both-nonrigid-endcaps-and-has-whole-metric-error-below-point29.md): 真轴降/非刚帽全任材对弦兼容，厚宏几何/面积已付；同体full算子<.29，径/mixed仍欠。
+
+- [R1135](results/R1135-a-thick-closed-return-between-two-nonrigid-Frenet-bands-with-real-circumferential-reserve-on-both-curved-walls.md): 同厚宏闭torus两整非刚flat带全g/四圈6jet与曲壁真实周长余量；全壁方程/period未解。
