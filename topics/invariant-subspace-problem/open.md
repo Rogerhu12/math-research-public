@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-general-nonzero-n-original-model-3894-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-K16-first-3895-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；n0与D³4全闭、2+2两图原共轭及unit211限制保索引。新[一般n完整原矩阵与首一z源](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：只除已付n/z/R，Nw/ED消λ/h全误差；真PD首一二次保判别式，ND系数uΔ未反u，全部三mean及同m五节点由完整4点矩阵回填。µ/Q/κ/α/β/u零面与全部物理11H/16highest仍保。继续原剩余式，另两组全新输入只按其冻结范围首次。
+1. rankH4余211/1⁴；一般n完整原源、已闭n0/D³4及2+2原共轭保索引。已登记[unit211四重ruling全16位置首次](notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md)：h与新固定K四余子式向量之判别式，先齐备全32列再唯一目标1；全Ξ重数/qR普通返h′，五活动系数图Cramer/六次差商回原。120s/1GiB/135，尚无实测结论；三其它接触层与Q(E)非零保。续全六源/一般n余式。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

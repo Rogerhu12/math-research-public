@@ -1,0 +1,16 @@
+{
+  "stem": "2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542",
+  "invocation": "ISP-8542-20261130-unit211-four-contact-K16-3895-first",
+  "sourceSha256": "f57a1c3f7deb664dafed0344cd6ed2605fc9792ad2ee8d51f1ad45d4b92a9da1",
+  "inputSha256": "9436ce9f6700122803fff99e9c5cd8bae44ad10cad929f71ae79617bea70e8cb",
+  "sourceBlob": "1bc9419bf52524896a3c3fa049b8f8d3543e737b",
+  "inputBlob": "7866797012340a3d4e30c8fec981c189db2e1419",
+  "sourceBytes": 20522,
+  "inputBytes": 14906,
+  "sourceMathematicalRunsBeforeRegistration": 0,
+  "wallLimitSeconds": 120,
+  "addressSpaceLimitBytes": 1073741824,
+  "outerWallLimitSeconds": 135,
+  "sourceScope": "exact original quadruple ruling; full 16-dimensional QQ environment and all 32 columns before one fixed target 1",
+  "payloadsPersisted": false
+}

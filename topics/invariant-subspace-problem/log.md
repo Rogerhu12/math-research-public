@@ -386,3 +386,8 @@
 - 9f140b4d全文核读：三点代数与原权形式，X全部六项及第四点，Nw中的−zdR和ED中的2dαλ逐项保；只用已付n/z/R恢复λ/h，普通差商明确返两个原误差。
 - 原PD展开核得Phi_z=2PD/(nR)，不反常数项/判别式；ND保uΔ η头不除u。三个mean用实际trace(M_b A²)与H反演，完整四点N/P回到同m五项及4m³+Nv，未付零面全部保。
 - 终端再次不可用，沿既有本会话native publisher支线作真实部分pull/规则核对/原生push；更新该workflow逐条返回bounded metadata，供后续已登记首次。模型0数学，不把必要源称空性。
+
+2026-11-30 09:11 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 完整静态核读1bc941与786679；旧a46稿0执行，新版仅时钟前移并把全部computed payload改profile/hash/count，真算法/固定32列/唯一1目标不变，导入定义全部计同一120s，1GiB/外135。
+- 新物理来源a_R^4 O(1)入真实W4，g=a_A²a_Ba_C带完整value germ；全五图Cramer与degree6差商给g_j^6 D原组合，rank降落/无穷远均保。qR=J h′+Xi Qdiff字面普通返，终端须两次完整普通检查。
+- source/input与调用身份先实际原生推main，再唯一执行；资源失败未返尾冻结，已知实现错误依根规独立登记。输出只有状态/次数/秩/项数/SHA，不上传系数；本篇不是四重层已闭结论。
