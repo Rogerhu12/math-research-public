@@ -49,11 +49,13 @@ def main(a):
         raise ValueError('Different true original joint design or final matched smooth disk')
     cmd=prior['command']
     def opt(name):return cmd[cmd.index('--'+name)+1]
-    frozen=prior['frozen_profile'];oldM=24;M=32
+    frozen=prior['frozen_profile'];oldM=24;M=40 if a.fine_input else 32
+    cap_modes,cap_radial=(64,44) if a.fine_input else (48,36)
+    mean_nodes=prior['prefix_audit']['samples_psi']
     if frozen!=accepted['frozen_profile'] or frozen['delta']!=.06906940543198851 or prior['modes']!=oldM:
         raise ValueError('Different frozen metric or complete Fourier input')
     newcfg=work/'frozen-profile.json';dn.dump(newcfg,frozen)
-    target=physical_port(M);linear=work/'regular32-port.json';dn.dump(linear,target)
+    target=physical_port(M);linear=work/f'regular{M}-port.json';dn.dump(linear,target)
     source=a.physics/'multistage-source'
     short=a.physics/'runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py'
     paths={'source-topic':source,'short-bridge':short,'profile':joint/'reach10-m3-profile.json',
@@ -62,6 +64,28 @@ def main(a):
     options=[item for k,v in paths.items() for item in ('--'+k,str(v))]
     for k in ('amplitude','warp-reference','modes','angular','bc-tol','physical-bc-tol'):options+=['--'+k,opt(k)]
     old=make_model(options);chart=chart_record(old)
+    if a.fine_input:
+        if a.fine_disk is None or a.repair:raise ValueError('The next mode level needs the matching previously refined disk')
+        prev=dn.unique(a.fine_input,'run.json').parent;state=dn.unique(a.fine_disk,'state.npz').parent
+        fine=dn.read(prev/'return.json');rec=dn.read(prev/'run.json');dr=dn.read(state/'return.json')
+        if (not fine['finite_fixed_joint_pass'] or fine['frozen_profile']!=frozen or fine['source']['frozen_chart']!=chart
+                or rec['raw_return']['sha256']!='016d3d5a68a78c4432d0b07876d645c22bf53520fc02440f911d443e7a6c0b63'
+                or rec['gauge_q']!=prior['gauge_q'] or rec['core_settings']!=prior['core_settings']
+                or rec['physical_tail_parameters']!=prior['physical_tail_parameters'] or dr['full_height_jet_jacobian_shape']!=[98,32]
+                or dn.hashfile(state/'state.npz')!=dr['state_sha256']
+                or dn.hashfile(prev/rec['tail_seam']['tail_record'])!=dr['packet_sha256']
+                or any(dn.hashfile(prev/k)!=v for k,v in fine['sha256'].items())):
+            raise ValueError('Different previously refined full field or physical problem')
+        oldM=32;oldport=prev/'regular32-port.json';oldwrap=dn.read(oldport)
+        oldwrap['cut']=dict(oldwrap['cut'],_prefix_bridge=frozen['prefix_bridge']);oldwrap['_sha256']=dn.hashfile(oldport)
+        old=type(old)(frozen,oldwrap,rec['gauge_q'],oldM,rec['angular'],True,rec['warp_reference'])
+        restore_chart(old,chart);old.bcweights=np.full(oldM,float(opt('physical-bc-tol'))/float(opt('bc-tol')))
+        joint,disk,prior,receipt,accepted=prev,state,rec,dr,dict(height=dr['height'])
+        cmd=rec['command']
+        print(json.dumps(dict(event='actual_previous_level',G=fine['true_fixed_G'],RMS=fine['rms'],
+            common_mean_nodes=mean_nodes,original_frozen_delta=frozen['delta'],
+            baseline=fine['baseline_sampled_operator'],refined=fine['refined_sampled_operator'],
+            previous_raw=rec['raw_return']['sha256'],previous_disk=dr['state_sha256'])),flush=True)
     with np.load(joint/prior['raw_return']['file'],allow_pickle=False) as z:
         ox,oy,op,ps=[z[k].copy() for k in ('x','y','p','pscale')]
     oldin=old.initial(op).copy();oldcoef=np.asarray(old._core.coefficients)
@@ -71,14 +95,19 @@ def main(a):
     wrapped=dict(target);wrapped['cut']=dict(target['cut'],_prefix_bridge=frozen['prefix_bridge']);wrapped['_sha256']=dn.hashfile(linear)
     new=type(old)(frozen,wrapped,prior['gauge_q'],M,nt,True,prior['warp_reference'])
     restore_chart(new,chart);new.bcweights=np.full(M,old.bcweights[0])
-    p=np.zeros(M);p[1:oldM]=op[1:];p[0]=np.log(old.support_amplitude/new.seed_support_amplitude)
+    p=np.zeros(M);p[1:oldM]=op[1:];p[0]=op[0] if a.fine_input else np.log(old.support_amplitude/new.seed_support_amplitude)
     center=new.initial(p).copy()
     if not np.array_equal(new.pscale[:oldM-1],ps) or not np.array_equal(new._core.coefficients,np.r_[oldcoef,np.zeros(M-oldM)]):
         raise ValueError('The fixed physical support coefficients or control scales differ')
     if (old.flow(op[0]).end!=new.flow(p[0]).end or any(not np.array_equal(l,r) for l,r in
             zip(old.chart(ox,op[0]),new.chart(ox,p[0])))):
         raise ValueError('The actual domain or the literal radial chart changed')
-    x=np.unique(np.r_[ox,(ox[:-1]+ox[1:])/2,chart['chart_breaks']])
+    # A chart join may have only a different last binary digit from an inherited knot.
+    # Keep every inherited coordinate and add a join only if it is genuinely missing.
+    base=np.unique(np.r_[ox,(ox[:-1]+ox[1:])/2])
+    missing=[edge for edge in chart['chart_breaks'] if np.min(abs(base-edge))>1e-12]
+    x=np.sort(np.r_[base,missing])
+    if np.min(np.diff(x))<=0:raise ValueError('Invalid refined coordinate mesh')
     with np.load(joint/'physical.npz',allow_pickle=False) as z:
         pp=PPoly.construct_fast(z['c'].copy(),z['x'].copy(),axis=1,extrapolate=False)
     sx=new.chart(x,p[0])[0];value=pp(sx);where=np.searchsorted(x,ox)
@@ -89,16 +118,17 @@ def main(a):
     if np.any(gap!=0):y+=lift_weight(new.flow(p[0]),sx)[None,:]*gap[:,None]
     if not np.isfinite(y).all():raise ValueError('Nonfinite complete refined initial field')
     height=(-prior['gauge_q']*y[2*M+1:,-1]).tolist()
-    if height[:24]!=prior['raw_return']['candidate_H'] or any(height[24:]):
+    if height[:oldM]!=prior['raw_return']['candidate_H'] or any(height[oldM:]):
         raise ValueError('The refined nodal initializer changed original raw heights')
     resume_info=None
     if getattr(a,'repair',None):
         import reach10_m3_fixed_mesh as mesh
         x,y,p,resume_info=mesh.repair(a.repair,chart,frozen,new.pscale)
     raw=work/'refined-initial.npz';np.savez_compressed(raw,x=x,y=y,p=p,pscale=new.pscale)
-    req=dict(height=height,prior_physical_height=accepted['height'],anchor_joint=15373699727,anchor_cap=15375295329,
+    req=dict(height=height,prior_physical_height=accepted['height'],anchor_joint=15379291058 if a.fine_input else 15373699727,anchor_cap=15378901727 if a.fine_input else 15375295329,
         frozen_profile=frozen,frozen_chart=chart,prior_raw_sha256=prior['raw_return']['sha256'],prior_metric_sha256=METRIC_SHA)
-    Disk=provider(disk/'state.npz',req,events,active_modes=M,disk_modes=48,radial=36,parent_sha=receipt['state_sha256'])
+    Disk=provider(disk/'state.npz',req,events,active_modes=M,disk_modes=cap_modes,radial=cap_radial,parent_sha=receipt['state_sha256'],
+                  parent_shape=(receipt['disk_modes']+1,receipt['disk_radial']),parent_active_modes=oldM)
     if resume_info:
         if a.affine is None:raise ValueError('A recovered inner system requires its original complete affine DN')
         Disk=mesh.restored_disk(Disk,a.affine,events,req)
@@ -110,10 +140,9 @@ def main(a):
     tag=events/'initializer';tag.mkdir();(tag/raw.name).hardlink_to(raw)
     if resume_info:(tag/'mesh-recovery.json').hardlink_to(work/'mesh-recovery.json')
     dn.dump(tag/'return.json',dict(source=req,mesh_recovery=resume_info,initializer_sha256=dn.hashfile(raw),original_knots=len(ox),
-        new_knots=len(x),fixed=True,source_modes=oldM,target_modes=M,angular=nt,full_disk_modes=48,
-        nonlinear_disk_radial=36,physical_parameter_zero='log(q_argument/q_seed)',initializer_accepted=False))
+        new_knots=len(x),fixed=True,source_modes=oldM,target_modes=M,angular=nt,full_disk_modes=cap_modes,
+        nonlinear_disk_radial=cap_radial,physical_parameter_zero='log(q_argument/q_seed)',initializer_accepted=False))
     dn.publish(tag)
-    mean_nodes=prior['prefix_audit']['samples_psi']
     audits=[max(2048,mean_nodes),max(4096,2*mean_nodes)]
     baseline=metric.audit_loaded_model(old,metric.load_physical(joint/'physical.npz'),angular=audits,
         mean_nodes=mean_nodes,batch=6,target=1e-6)
@@ -172,7 +201,7 @@ def main(a):
         true_fixed_G=rawinfo['core_summary']['gauge_current'],raw=rawinfo['sha256'],rms=rawinfo['rms'],seam=seam,
         baseline_sampled_operator=[r['sample_operator_max'] for r in baseline['rows']],
         refined_sampled_operator=[r['sample_operator_max'] for r in result['rows']],
-        full_disk_modes=48,full_disk_radial=36,cap_audit=ans['audit'],all_t=False,closed_surface_certified=False,
+        full_disk_modes=cap_modes,full_disk_radial=cap_radial,cap_audit=ans['audit'],all_t=False,closed_surface_certified=False,
         sha256={v.name:dn.hashfile(v) for v in packet.iterdir()}))
     dn.publish(packet)
     if not ok:raise RuntimeError('The full original fixed-metric finite gates were not met')
@@ -181,6 +210,8 @@ def main(a):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     for key in ('joint','disk','physics','work'):parser.add_argument('--'+key,type=Path,required=True)
+    parser.add_argument('--fine-input',type=Path)
+    parser.add_argument('--fine-disk',type=Path)
     parser.add_argument('--repair',type=Path)
     parser.add_argument('--affine',type=Path)
     main(parser.parse_args())

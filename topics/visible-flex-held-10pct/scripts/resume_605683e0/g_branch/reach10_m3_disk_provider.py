@@ -24,7 +24,7 @@ def physical_port(active_modes=24):
     if not np.allclose([w,wp,wpp],[.04,-14/15,224/9],rtol=3e-15,atol=0):
         raise ValueError('Unexpected physical cut derivatives')
     slopes=list(SLOPES)
-    if active_modes<24 or active_modes>32:raise ValueError('Unsupported active rim dimension')
+    if active_modes<24 or active_modes>40:raise ValueError('Unsupported active rim dimension')
     if active_modes>24:
         from threefold_cap_jacobi import solve
         for m in range(75,3*active_modes+1,3):
@@ -33,7 +33,8 @@ def physical_port(active_modes=24):
     return dict(parameters=read(CONFIG),modes=list(range(3,3*active_modes+1,3)),linearSlope=slopes,
         cut=dict(radius=cap.R,backgroundSlope=w,backgroundSecond=wp,E=1+w*w,Ep=2*w*wp),
         source=dict(metric_sha256=METRIC_SHA,linear_equation="(wH')'=m²w'H/r",
-            full_nonlinear_disk_modes=36 if active_modes==24 else 48,full_nonlinear_disk_radial=30 if active_modes==24 else 36))
+            full_nonlinear_disk_modes=36 if active_modes==24 else 48 if active_modes==32 else 64,
+            full_nonlinear_disk_radial=30 if active_modes==24 else 36 if active_modes==32 else 44))
 
 
 def complete_evaluator(active_modes=24):
@@ -52,12 +53,12 @@ def complete_evaluator(active_modes=24):
     return namespace['evaluate']
 
 
-def provider(parent,source,events,*,active_modes=24,disk_modes=36,radial=30,parent_sha=PARENT_SHA,parent_shape=(37,30)):
+def provider(parent,source,events,*,active_modes=24,disk_modes=36,radial=30,parent_sha=PARENT_SHA,parent_shape=(37,30),parent_active_modes=24):
     if hashfile(parent)!=parent_sha:raise ValueError('Different predecessor disk field')
     with np.load(parent,allow_pickle=False) as z:
         b0=z['b'].copy();h0=z['H'].copy()
         if str(z['metric'].item())!=METRIC_SHA or b0.shape!=parent_shape or h0.shape!=(parent_shape[0],):raise ValueError('Different initial field')
-    if h0[1:25].tolist()!=source.get('prior_physical_height',source['height']) or np.any(h0[25:]):
+    if h0[1:parent_active_modes+1].tolist()!=source.get('prior_physical_height',source['height']) or np.any(h0[parent_active_modes+1:]):
         raise ValueError('Initial disk did not use the original complete height vector')
     evaluate=complete_evaluator(active_modes)
     port=physical_port(active_modes)
