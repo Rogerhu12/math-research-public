@@ -1,4 +1,4 @@
-name: 3f95 actual shortened-arm complete-family geometry assembly
+name: 3f95 actual fixed-target terminal mean physical diagnostic
 on:
   push:
     branches: [main]
@@ -14,7 +14,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 2824240525c909c69daacca4fc25f00557c0800d "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 7a9391efcd647d9a86639541244cd1a60ec8ae9c "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -61,16 +61,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24.22.3"
-      - name: Recover the recorded legacy frozen-target solver and compile the actual successor
-        run: |
-          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
-          git show 5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b:topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_frame.py > "$RUNNER_TEMP/frame5af.py"
-          python -m py_compile "$S/3f95_strong_99958_adaptive_production.py" "$S/3f95_strong_99958_current_geometry.py" "$S/3f95_strong_99958_signed_trial_step.py" "$S/3f95_strong_99958_two_rim_shape.py" "$S/3f95_strong_99958_marked_distances.py" "$S/3f95_strong_99958_directed_meridian.py" "$S/3f95_strong_99958_boundary_energies.py" "$S/3f95_strong_99958_resume_joint.py" "$S/3f95_strong_99958_fixed_chart_step.py" "$S/3f95_strong_99958_schur_exchange.py" "$S/3f95_strong_99958_joint_schur.py" "$S/3f95_strong_99958_replay.py" "$S/3f95_strong_99958_frame.py" "$S/3f95_r262_full_gram_frame.py"
-      - name: Check the new complete-family geometry assembly on the actual runtimes
+      - name: Recover only the original frozen-target solver
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -m py_compile "$S/3f95_strong_reduced_arm_geometry.py" "$S/3f95_strong_reduced_arm_meshes.py" "$S/3f95_strong_99958_whole_history.py"
-          node --check "$S/3f95_strong_reduced_rigid_arms.cjs"
-          python -u "$S/3f95_strong_reduced_arm_geometry.py" --fixture
+          git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
+          python -m py_compile "$S/3f95_strong_terminal_mean_position.py"
+      - name: Measure genuine exterior positions against the original fixed metric
+        run: |
+          set -euo pipefail
+          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
+          python -u "$S/3f95_strong_terminal_mean_position.py" "$RUNNER_TEMP/terminal-mean" \
+            --legacy-source "$RUNNER_TEMP/legacy_curvature.py" --panels 240 --spans 192
