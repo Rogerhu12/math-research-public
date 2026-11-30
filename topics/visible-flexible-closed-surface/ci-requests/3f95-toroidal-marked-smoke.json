@@ -1,0 +1,9 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "workflow_commit": "daec34ff45a44edc4f47be76d779ce449ea1cc15",
+  "source_reference": "immutable GITHUB_SHA of this triggering commit",
+  "fixture_commit": "719eb719",
+  "purpose": "Exercise the actual 175 by 278 physical spline, marked two-rim energy matrix, physical weak derivatives, nested transfer and nonlinear candidate evaluation before the next real torus continuation.",
+  "no_original_field_reconstruction": true,
+  "no_artifacts": true
+}
