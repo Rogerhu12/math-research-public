@@ -1,16 +1,78 @@
 """Install a fully reversible column layout for a fixed set of old scientific tables."""
-import json
+import json,sys,types
 from pathlib import PurePosixPath
+
+def complete_identities(table):
+    columns=table.get("columns")
+    raw=table.get("rows",table.get("reports"))
+    if not isinstance(columns,list) or len(set(columns))!=len(columns) or not isinstance(raw,list):
+        raise ValueError("declared complete identity columns absent")
+    first=[("path","repository_path"),("old_bytes","original_bytes"),
+           ("old_git","original_git_blob"),("old_sha256","original_sha256"),
+           ("new_bytes","columnar_bytes"),("new_git","columnar_git_blob"),
+           ("new_sha256","columnar_sha256")]
+    if len(columns)<9 or any(columns[i] not in names for i,names in enumerate(first)):
+        raise ValueError("whole identity field declarations differ")
+    def column(*names,optional=False):
+        found=[columns.index(n) for n in names if n in columns]
+        if len(found)==1: return found[0]
+        if not found and optional: return None
+        raise ValueError("ambiguous complete identity column")
+    restored=column("restored_sha256","independently_restored_original_sha256")
+    fitted=column("fitted_count",optional=True)
+    intermediate=column("intermediate_count",optional=True)
+    shared=column("shared_exact_scalars",optional=True)
+    named=fitted is not None or intermediate is not None
+    if named and (fitted is None or intermediate is None or shared is None):
+        raise ValueError("complete named member identities absent")
+    nrow=None if named else column("row_count","rows","original_phases")
+    ncol=column("distinct_materialized_columns",optional=True)
+    rows=[];scopes={};pools={}
+    for r in raw:
+        if not isinstance(r,list) or len(r)!=len(columns):
+            raise ValueError("complete identity row length differs")
+        scope={"fitted":r[fitted],"intermediate":r[intermediate]} if named else {"rows":r[nrow]}
+        if any(type(n) is not int or n<0 for n in scope.values()) or not sum(scope.values()):
+            raise ValueError("complete original member counts differ")
+        rows.append(r[:7]+[sum(scope.values()),None if ncol is None else r[ncol],r[restored]])
+        scopes[r[0]]=scope
+        if named:
+            if type(r[shared]) is not int or r[shared]<0:
+                raise ValueError("exact scalar pool identity differs")
+            pools[r[0]]=r[shared]
+    return rows,scopes,pools
+
+def restoring_namespace(repo,head,spec,p):
+    saved={};missing=object()
+    try:
+        for dep in spec.get("decoder_dependencies",[]):
+            name=PurePosixPath(dep["path"]).stem
+            if name!="restore_guide_rows" or name in saved:
+                raise ValueError("only the immutable independent base decoder may be imported")
+            if p.file_at(repo,head,dep["path"])!=dep["git_blob_sha"]:
+                raise ValueError("current immutable base decoder identity differs")
+            module=types.ModuleType(name)
+            module.__file__=dep["path"]
+            exec(compile(p.source(dep),dep["path"],"exec"),module.__dict__)
+            saved[name]=sys.modules.get(name,missing)
+            sys.modules[name]=module
+        decoder=spec["decoder"]
+        namespace={"__name__":"exact_guide_row_restore"}
+        exec(compile(p.source(decoder),decoder["path"],"exec"),namespace)
+        if not callable(namespace.get("restore")):
+            raise ValueError("complete independent restoring function absent")
+        return namespace
+    finally:
+        for name,previous in saved.items():
+            if previous is missing: sys.modules.pop(name,None)
+            else: sys.modules[name]=previous
 
 def install_guide_rows(repo,item,head,when,p):
     spec=item.get("guide_row_columns")
     if spec is None:
         return {}
     table=json.loads(p.source(spec["table"]))
-    rawrows=table.get("rows",table.get("reports"))
-    if not isinstance(rawrows,list) or any(len(r) not in (9,10) for r in rawrows):
-        raise ValueError("unsupported complete identity table")
-    rows=[r if len(r)==10 else r[:8]+[None,r[8]] for r in rawrows]
+    rows,scopes,pools=complete_identities(table)
     if len(rows)!=spec["expected_count"] or sum(r[1]-r[4] for r in rows)!=spec["expected_gross_bytes"]:
         raise ValueError("complete original and columnar table group differs")
     if len({r[0] for r in rows})!=len(rows):
@@ -65,10 +127,7 @@ def install_guide_rows(repo,item,head,when,p):
         if scanned[oid][2]:
             raise ValueError("new current non-Markdown reference requires review: "+path)
     decoder=spec["decoder"]
-    namespace={"__name__":"exact_guide_row_restore"}
-    exec(compile(p.source(decoder),decoder["path"],"exec"),namespace)
-    if not callable(namespace.get("restore")):
-        raise ValueError("complete independent restoring function absent")
+    namespace=restoring_namespace(repo,head,spec,p)
     files={f["path"]:f for f in item.get("files",[])}
     restored=[]
     for r in rows:
@@ -86,13 +145,18 @@ def install_guide_rows(repo,item,head,when,p):
         if data!=before or p.sha(data)!=oldsha or p.gitsha(data)!=oldgit or len(data)!=oldsize:
             raise ValueError("independent exact original-byte restoration failed")
         document=json.loads(after)
-        encoded=document["rows"]
-        if encoded["schema"]!="exact-json-row-columns-v1" or encoded["row_count"]!=phases or (ncolumns is not None and len(encoded["columns"])!=ncolumns):
-            raise ValueError("complete row scope differs")
+        named=path in pools
+        for member,count in scopes[path].items():
+            encoded=document[member]
+            expected_schema="exact-json-named-columns-v2" if named else "exact-json-row-columns-v1"
+            if encoded["schema"]!=expected_schema or encoded["row_count"]!=count or (ncolumns is not None and len(encoded["columns"])!=ncolumns):
+                raise ValueError("complete row scope differs")
+        if named and len(document["fitted"]["shared_scalar_tokens"])!=pools[path]:
+            raise ValueError("complete scalar pool differs")
         restored.append([path,oldgit,oldsha,oldsize,newgit,newsha,newsize,phases])
-    report=dict(schema="complete-scientific-row-columns-actual-restoration-v1",
+    report=dict(schema="complete-scientific-row-columns-actual-restoration-v2",
         actual_pull_head=head,actual_pull_utc=when,baseline=spec["baseline"],identities=spec["table"],
-        decoder=decoder,count=len(restored),original_bytes=sum(r[3] for r in restored),
+        decoder=decoder,decoder_dependencies=spec.get("decoder_dependencies",[]),count=len(restored),original_bytes=sum(r[3] for r in restored),
         columnar_bytes=sum(r[6] for r in restored),complete_original_rows=sum(r[7] for r in restored),
         gross_saved_bytes=spec["expected_gross_bytes"],all_original_bytes_equal_after_independent_python_restore=True,
         restored_identity_rows_sha256=p.sha((json.dumps(restored,separators=(",",":"))+"\n").encode()),
