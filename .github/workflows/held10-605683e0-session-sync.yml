@@ -49,6 +49,8 @@ jobs:
                   'https://github.com/Rogerhu12/'+name+'.git',str(destination))
               paths = ['topics/visible-flex-held-10pct'] if kind == 'public' else []
               git(token,destination,'sparse-checkout','set','--cone','--sparse-index',*paths)
+              # This new disposable clone has no user edits; initialize its sparse index.
+              git(token,destination,'reset','--hard','HEAD')
               before = git(token,destination,'rev-parse','HEAD')
               git(token,destination,'pull','--rebase','--no-stat','origin','main')
               head = git(token,destination,'rev-parse','HEAD')
