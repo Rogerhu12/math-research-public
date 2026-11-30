@@ -224,3 +224,11 @@
 - 四阶二进标记矩阵满足M²−2M+4I，准确保一个平凡支/一条三次角色；只该有限因子rank2，不删除其与邻居/源的高因子coupling。
 - root亲读原定理并逐式纸核；原S₂/S₃比例、whole末门仍开；H完整前态归档，未运行数学程序或重跑旧探针。
 - 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:25:35 UTC读0a9462361eab9b641bfde69aadf94d40e68a4371，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1555 完整CM/cusp主部与原有限商
+
+- 同一物理log/整典型化及monic核有界字符给整u_b=z u_F；ν与参考同运，CM指数2mod3使只simple，原KS/三倍系数准确。
+- 原靶Tate对偶方向无需q^(1/p)，同cusp有限étale迹与原holomorphic格给∞极≤m−1；字面H顶系数只modp为1，保整单位。
+- 全部finite PP的分母rA²度p，余W_poly/V仅负侧原𝔠一维；正侧类已由PP定，whole仍保V/V_M、actualκ_pol和全部末共链。
+- root回读实际格/KS/CM node/cusp来源并纸核全部常数；H前态归档，未跑数学程序或重跑旧窗口，O0–O6全OPEN。
+- 规则：最后真实pull e619e8e3f725bcf6965b49833a6c21804d6da3c5 /15:44:10 UTC（公开rules-sync run46429182677/job141970833306）；2026-11-30 16:31:39 UTC读7c424d9d9be0a6a5419146697c56de76c66f1389，完整compare无两README/本题变化；终端unavailable按根8小文本非force，拒绝即读新HEAD重基，恢复即真实pull。

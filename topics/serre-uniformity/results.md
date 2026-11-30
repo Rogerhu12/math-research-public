@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1555 原 CM/cusp 完整首 p 主部与唯一多项式商（已证明）**：[R1555](results/R1555-original-complete-CM-cusp-first-p-principal-parts-and-polynomial-quotient.md)同一整有界χ的scalar运输给u_b=z u_F、ν_F=−z²ν_b/b²；原good fine节点使三个CM仅simple并锁准确系数，literal H0由T_F(0)=0消。真靶Tate/holomorphic迹给∞极≤m−1，完整proper部的分母rA²次数p。余多项式正侧属V+，负侧只剩原𝔠一维商；whole仍须保V/V_M和原末配对。
+
 - **R1556 原两 CM 角色与完整四元数邻居读数（已证明）**：[R1556](results/R1556-original-two-CM-characters-and-complete-quaternion-neighbor-readout.md)母η²在同K的真导子4λ、level144权一角色锁定；O_K+O_Kj,j²=−2的6(p+1)范数p元给全部p+1像线及i<p唯一整邻居分解。原AI_G全部pi槽保−1/(72r)、mod4/λ角色及β̄′²/β′耦合；仅二进标记投影rank2，不把完整算子降秩，原两指定S行仍待排。
 
 - **R1554 原正端完整 CM Wronskian 及两固定外函数（已证明）**：[R1554](results/R1554-original-full-CM-Wronskian-and-two-fixed-outer-functions.md)同一满六上actual W=C_p·H_p，H_p为导子λ、infinity type2p−1的两真CM theta，全部p倍项由所有cusps极界及指数残类唯一消净。原S₂/S₃精确读取固定(P_j°)^pΦ的p²槽，保r_e^(p²)和真实59940比例；倍二四次支显式给两外函数。R1279旧exact不重复算新，原指定槽非零仍待。
