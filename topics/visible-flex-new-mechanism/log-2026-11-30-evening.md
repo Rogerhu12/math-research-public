@@ -99,3 +99,7 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 ## R935：两个真实49在同标签的完整空间组合
 
 [两个真实Gauss体的共同标签空间组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)H27从同一48仅恢复一次、读H23/H24两真49，逐翼对齐实际帽yaw，保各真lift；用A+w(B̃−A)+V的全部w′/w″/混导构造同一六迹。常幅整Gram四次、变幅和全XYZ均真读两网/独网，全相伙伴导和材料弦同体。仅从A计新空间步，B出处另保；有限尾角机差/条件δE不冒严格资格。
+
+### 2026-11-30：闭体单谐及固定材料生成元
+
+完整证明直接刊results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md：由同g谐波恒等式得到全局物质轴，闭合给对称无迹弱Codazzi，闭体极小曲面矛盾排非恒轴。扩展允许任意点变转速的固定生成元，切轴支的完整直母线被紧致性排除，法轴支同归Codazzi。全部是精确类结论，不授有限误差下界，B/C真实非线性复合与变化非交换率仍继续。无新科学计算。

@@ -50,6 +50,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 后继46505863929已真实返回：old job142155801798新增181工作/843试/935657332982ns，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。wide job142155802369为202工作/848试/1051012759737ns，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用与数组独立，全部新峰/伙伴保留，仍0全门。
 [弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)是另选初Fε、ε1/4096，Dε<2.696、解析幅≥.824；新g仅du²余项。[截面刚性/有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)要求释放截面形状；P38/128Gauss同一位置六迹，binary另测。七源actual main92f264e…，不承接原λ4数组/步数。后继上盖固定/水平层反标仍须完整XYZ消混/径误差。
 
+[闭体单谐/固定物质生成元刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)已证，任意闭定向拓扑；不排非交换变率/非线性复合，也不授有限误差数值隙。
+
 ## 持续工作
 
 尚无合格闭族。全3Gram、两谱、全序两号法球、共同真实初D、同标签两手性δmat及独立δE须属于同一全时实体。有限采样不冒连续结论。每条结论实际push，每次pull全部轮次核README，私QUEUE进行中；完成前持续接下一项。
