@@ -1,0 +1,125 @@
+name: Held10 compact M3 actual full-height 1152-span nonlinear response
+on:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-reach10-m3-dn.yml
+  workflow_dispatch:
+concurrency:
+  group: held10-605683e0-m3-dn
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  nonlinear-tail:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 39cee4dc0a7eeca6def9f2f8279aefddd310e807
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bind newest true compact M3 prefix
+        id: bind
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const items=await github.paginate(github.rest.actions.listWorkflowRunArtifacts,{...context.repo,run_id:46403442768,per_page:100});
+            const rows=items.filter(x=>!x.expired&&/^held10-reach10-m3-stage-\d{3}-finite-accept-46403442768-1(?:-retry)?$/.test(x.name));
+            rows.sort((a,b)=>b.name.localeCompare(a.name));
+            if(!rows.length)throw Error('No genuine complete accepted prefix');
+            core.setOutput('archive',String(rows[0].id));
+            console.log(rows[0].id,rows[0].name,rows[0].digest);
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46403442768'
+          artifact-ids: ${{ steps.bind.outputs.archive }}
+          path: ${{ runner.temp }}/m3-dn-accepted
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46401039531'
+          artifact-ids: '15370360401'
+          path: ${{ runner.temp }}/m3-dn-terminal
+      - name: Recover original finite shooting and native physical kernels
+        run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/m3-dn-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import os,json,subprocess
+          from pathlib import Path
+          p=Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
+          for rev in sorted({r["revision"] for r in json.loads(p.read_bytes())["files"]}|{os.environ["RULES_READ"]}):
+              subprocess.run(["git","fetch","--no-tags","--depth=1","--filter=blob:none","origin",rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/m3-dn-rules" HEAD
+          git -C "$RUNNER_TEMP/m3-dn-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/m3-dn-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/m3-dn-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/m3-dn-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/m3-dn-rules" rev-parse HEAD > "$RUNNER_TEMP/m3-dn-rule-heads.txt"
+          s="$TOPIC/scripts"
+          w="$RUNNER_TEMP/m3-dn-work"
+          mkdir "$w"
+          python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo . --dest "$w/recovered"
+          python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$w/recovered" --dest "$w/sparse"
+          python "$s/resume_m3/install_shared_tail_engines.py" --copy-from "$w/sparse/bundle/topics/visible-flexible-closed-surface" --source-topic "$w/periodic-source" --manifest "$w/shared.json" --export-modules "$w/shared-modules"
+          python "$s/resume_n4_tail/install_periodic_quadrature.py" --source-topic "$w/periodic-source" --manifest "$w/periodic.json"
+          python "$s/resume_m3/install_bounded_chord_tail.py" --copy-from "$w/periodic-source" --source-topic "$w/chord-source" --manifest "$w/chord.json"
+          g++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off -fexcess-precision=standard -frounding-math -DVF_BUILD_MAIN "$s/resume_n4_tail/native_extended/frozen_flow_production.cpp" -o "$w/frozen_flow_batch" -lm
+      - name: Solve and retain every actual full shooting field
+        uses: actions/github-script@v8
+        env:
+          SOURCE_ARTIFACT: ${{ steps.bind.outputs.archive }}
+        with:
+          script: |
+            const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),rl=require('node:readline');
+            const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'m3-dn-work'),rules=path.join(tmp,'m3-dn-rules');
+            const heads=path.join(tmp,'m3-dn-rule-heads.txt');
+            const client=new(require(path.join(tmp,'m3-dn-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
+            const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/g_branch/reach10_m3_native_dn.py');
+            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--archive',path.join(tmp,'m3-dn-accepted'),'--terminal',path.join(tmp,'m3-dn-terminal'),'--work',work],{env,detached:true,stdio:['ignore','pipe','inherit']});
+            const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
+            let ruleError=false;
+            const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});
+              if(git('pull','--rebase','origin','main').status||git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md').status){ruleError=true;try{process.kill(-child.pid,'SIGTERM')}catch{};return;}
+              fs.appendFileSync(heads,git('rev-parse','HEAD').stdout);
+            };
+            const timer=setInterval(check,3000000);
+            try{
+              for await(const line of rl.createInterface({input:child.stdout,crlfDelay:Infinity})){
+                console.log(line);let e;try{e=JSON.parse(line)}catch{continue}
+                if(e.event!=='scientific_packet')continue;
+                if(path.dirname(e.folder)!==path.join(work,'events'))throw Error('Invalid completed field folder');
+                fs.copyFileSync(heads,path.join(e.folder,'rules-read-heads.txt'));
+                const files=fs.readdirSync(e.folder).map(x=>path.join(e.folder,x)),name=['held10-reach10-m3-dn',path.basename(e.folder),context.runId,process.env.GITHUB_RUN_ATTEMPT].join('-');
+                try{await client.uploadArtifact(name,files,e.folder,{retentionDays:7,compressionLevel:0})}
+                catch(err){await client.uploadArtifact(name+'-retry',files,e.folder,{retentionDays:7,compressionLevel:0})}
+              }
+              if(await done!==0||ruleError)throw Error('Original full-height nonlinear return incomplete');
+            }finally{clearInterval(timer);check();if(child.exitCode===null)try{process.kill(-child.pid,'SIGTERM')}catch{}}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-reach10-m3-dn-terminal-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/m3-dn-work/events/return-*/return.json
+            ${{ runner.temp }}/m3-dn-work/actual-binding.json
+            ${{ runner.temp }}/m3-dn-work/worker-trace.jsonl
+            ${{ runner.temp }}/m3-dn-work/native-source/native-manifest.json
+            ${{ runner.temp }}/m3-dn-work/runtime.json
+            ${{ runner.temp }}/m3-dn-rule-heads.txt
+          retention-days: 7
