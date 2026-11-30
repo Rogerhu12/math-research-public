@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原六标记上的两个Dixon槽及有界Hasse原函数（已证明）**：[R1492](results/R1492-original-six-marked-Dixon-slots-and-bounded-Hasse-primitives.md)同一属四盖b³+r⁶=1的六个原标记，H₁(1)=c_S q_N(0)/(48k)、K₄=−6c_phys H₂(1)均保原尺度。e0给唯一G₁=r⁷bS，K₄0等价G₂无六标记p极；所有角色/极界排尽pth补。同一平方恰为物理SS Petri和，端点±Q完整消去；H₂−18H₁²/7在三起点恰零20阶，∞的BᵃH₂/H₁²=−6。两真实原槽的共同非零仍待。
+
 - **原倒数半点包的秩零全球恒等与三深临界（已证明）**：[R1490](results/R1490-original-rank-zero-reciprocal-torsion-packet-and-deep-integer-test.md)四半点的二挠符号配平将倒数v标记包H_b(R)真下降至未扭E₀/K₀自然模。全部坏位/原Z赋值及每p位浅1测量已付；H_f恰浅测量核，E₀秩0/Sha有限给全球H_b(R)=−tH_b(T₃)。参考平面维2，不假τ/c₀非零。原同Z位保v₀、ε_S、g(V)及p/π的完整Frob式；三真奇临界由整数Q_i递推，必要p b_(p²)−b_p−p b_(p²+p−1)≡0 modp²。未证四t在全部大p违反。
 
 - **原四Cartier行的共同短读数与两真分支余式（已证明）**：[R1489](results/R1489-original-four-Cartier-rows-common-coefficient-and-branch-remainders.md)原P2、∞及T1/Tzᵃ四行全化为同一β=[zᵃ](1−z)^(−a)读数；F₋=QC和F₊=z^(−a)(F₋−QC_<a)均低次，后者准确保原2a高截断。它们恰为同一B_geo的两指定余式，未丢QL补。两k槽用有限Vandermonde严证为unit，以g_k无条件消∞行，余下三行保仿射输入和Λ≠0，给包含所有降秩的双向判据。一般三行列式非零仍待。
