@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`0ed84af4ad580a6b91005c383fffd2bdb0985223`（2026-11-30 06:17 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`a7883fe1feae6c0ce926fab809bbcd76c97308b4`（2026-11-30 06:19 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`，认领循环实际pull至`6a42b75`，每次私根无差异；成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`。QUEUE准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，已回收完整归档`../recovered-artifacts/<artifactID>/`。前会话旧host目录在本机不存在，不能冒原路径字节可用。
@@ -41,6 +41,7 @@ q20另一算法入口`held10-605683e0-q20-finer.yml`保原满24H/.01输入：289
 
 - R126当前q20 NPZ=e8d758…与R11完整对象/10字段/原核/65chart真同，连续全角/径metric≤4.6445680702690395e−8；可继承K<8、σ>.349674、R<1.508969、W>.3254827175。固定开放前缀而已；真DN改变前缀必须重新绑定。
 - R127真实24H/Hs/归一/积分给完整材料经线L<.305305。实际全尾满足全部前提时，e=.0025给D<3.023/held>D×.10601479，e=.0105给D<3.039/held>D×.1001917。真完整闭尾、metric/K及新前缀支撑仍未付。
+- R128同NPZ真实843264位置盒已运行；半柱h=3/32给W>.39954818/R<1.58446783。条件e=.0025/.0105的held/D>.12425/.11861；新e=.037窗口仍>.10033，允许缩短活动前缀/换切口而重付实际尾经线、梯度和曲率。源及输出SHA在R128，禁止重做该扫描。新reach要求.03D更严，仍须真正闭场。
 - R108/R115固定帽及相位群可证全E(3)非全等，必须同一闭图；R111/R118插柱与整像距离须先有同场reach。R97–R101/R110/R114固定g精化/全时接口须实际导数/逆界，有限差不是Cauchy证明。
 - R119/R120/R123/R124是不同物理输入；R125必要值约束最终几何，不能拒合法中间小G。
 
