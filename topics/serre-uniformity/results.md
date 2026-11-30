@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原双标记余式与第四Hahn整臂（已证明恒等式）**：[R1468](results/R1468-original-half-Dixon-confluent-remainders-and-fourth-Hahn-arm.md)以同一三参数截和𝒰建立b=N的双节点余式与b=n的简单节点余式，二对角J_b及全部H_s(J_b)逐项闭式，保合流一导。有限Dixon清母恰Ω Z_N；原e位于u=1/9，原O最小缺口的D²链位于1/6，第四行并非这个O导数。简单线把原e送1/12，e0下K₄为原r=1..k−1整臂Σ(3r−1)Z_n(−r(n+r))²乘全已锁单位。整平方圆、Cauchy留数及Newton平方端项准确，三参数任意反向平移有完整末项；不从简单谱、邻格单位或初面单位推短尾非零。
+
 - **原范数圆的短增广关系与增长谱（已证明必要下界）**：[R1466](results/R1466-original-norm-circles-short-augmented-relations-and-spectrum.md)同原𝒜_t=∏_(Nv=t)u_v（±计二）降全实循环J、[J:Q]=p−1，pth根亦降J。圆加法能量≤3(p+1)²及Norm一频轨给均匀Fourier O(p^3/4)，矩形误差O(p^3/4log²p)；仅删O(1)异常圆避对数奇点，原圆均值误差O_d(p^31/32log³p)。增广零的非零整数pth关系须ℓ¹>c_dlogp，U²−1乘积公式保有限/实坏位总高度。每个l|p−1分别迫≫logp条l-primary满阶Norm角色，与R1465忠实谱不交；不保证同一组全满阶、指定两低权或全Zsplit。
 
 - **原单挠因子短关系与忠实Cartan谱（已证明必要下界）**：[R1465](results/R1465-original-torsion-factor-height-gap-and-faithful-Cartan-spectrum.md)同原B_p=Z^p>1的u_v=(A−X(V_v))/(2−X(V_v))均虚单位；一个原ℓ的共轭位逐标签独占，故任意非零整数乘积非根单位。固定7的一个K位Frob及逆元处理给所有非根U∈D高度≥((log7)/2−log2)/8；单挠因子高度有界，真pth关系ℓ¹≥c_dp。子集计数给rank≫p；整数筛子E=∏_(l|m)(1−g^(m/l))、不交支集及2^ω(m)=p^o(1)给≥p^(1−o(1))个忠实Δ角色。f_v同界，不保证指定harmonic角色或全M在Z分裂，不与单位秩臆比。

@@ -36,6 +36,8 @@ R1433–52同原高Norm/六标记/固定混合单位与全部当前公式逐字�
 
 ## O1：原两jet及真实p进位
 
+[R1468](results/R1468-original-half-Dixon-confluent-remainders-and-fourth-Hahn-arm.md)以同一三参数截和𝒰建立b=N的双节点余式与b=n的简单节点余式，二对角J_b及全部H_s(J_b)逐项闭式，保合流一导。有限Dixon清母恰Ω Z_N；原e位于u=1/9，原O最小缺口的D²链位于1/6，第四行并非这个O导数。简单线把原e送1/12，e0下K₄为原r=1..k−1整臂Σ(3r−1)Z_n(−r(n+r))²乘全已锁单位。整平方圆、Cauchy留数及Newton平方端项准确，三参数任意反向平移有完整末项；不从简单谱、邻格单位或初面单位推短尾非零。
+
 [R1464](results/R1464-original-Dixon-infinity-Euler-spectrum-and-reversed-fourth-row.md)用原Dixon u=θ/A^p、D₀u=−1及A/C→−1支的全主部，付Σh_(j−i)π_i/(3(j−i)+1)=(1+3λ∂λ)q_j。负−2→1与正1→−2系数均零，PP严格交换T；[u,T]=3D₀²及PP(D₀²C²)=−TC锁全谱。反序第四行恰4q′_N(0)，所有1+3l为单位，故同零重数，不能当独立新门。
 
 [R1461](results/R1461-original-shifted-kernel-and-marked-logarithmic-unit.md)同一偶窗的L_λ左核p_j=(λ−n)_j(λ+j+1)_(n−j)无基点，K_eh=−a₀C把e0准确改Q(−k)=0。P=∏₀ⁿ(X−a−r)，Π=pol∞((X^p−X)/P²)给Q=a(n!)³Π及完整Pearson常数。导真实核并锁J_−(1)的p槽得[t^p](p*J_−+n!H_+H_−)=−a²β²(n!)³/P(−k)²单位，亦为整Cartier对数行。属四源上的差因子确为(sw)^−p w²/(aβs)；这是标记log输入，尚无到ΣT_j²非零的接口。
