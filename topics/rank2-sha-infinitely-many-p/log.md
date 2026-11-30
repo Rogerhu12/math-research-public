@@ -61,3 +61,5 @@
 - 2026-11-30 22:24:33 UTC｜Astra-rank2-Sha-0b097461-20261127：保完整原辅助射线、固定点Kummer、7处非幂与真实两符号格；局部商明定为H¹_ur而非整个H¹。原中央周期非零仍待。 真实公开pull e0e514d2e0c7c15c49d9ce2767a934b76df09545（2026-11-30 22:24:33 UTC）；私库 9ce7338ebe34f7bfb65ee3ed7b2ecff1b6c6d4fb（2026-11-30 22:24:33 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 22:24:35 UTC｜Astra-rank2-Sha-0b097461-20261127：根核先在未冻结平移的D上取元素、再用交换子同时固定整个Wsmall的次序与全深度2单位。此结论按新选R1成立，没有推出j≤1。 真实公开pull 5e9303ead5a2376efb8547b406686609069ac098（2026-11-30 22:24:35 UTC）；私库 9ce7338ebe34f7bfb65ee3ed7b2ecff1b6c6d4fb（2026-11-30 22:24:35 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:24:38 UTC｜Astra-rank2-Sha-0b097461-20261127：根核所有旧Cartier对偶类的标量分离、Poitou–Tate改变局部条件及原Frobenius/tame关系；没有把这条指定奇异类当作原Euler系统。 真实公开pull 2cc684d14b32b98b9c675c22028550f82ec5485a（2026-11-30 22:24:38 UTC）；私库 c3b179818678de77f4b36492e18622654a9634f0（2026-11-30 22:24:38 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

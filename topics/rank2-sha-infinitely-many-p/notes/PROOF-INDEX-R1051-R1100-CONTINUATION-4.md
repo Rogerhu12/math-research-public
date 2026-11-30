@@ -147,3 +147,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：证同一原Miller辅助射线能指定真权四迹，保全非幂与P本原，并得两符号good Hecke整像与实际未分歧H¹阶。 [完整证明](../results/R1082-weight-four-two-sign-order-and-the-auxiliary-miller-ray.md)。
 
 已证明：每个去一标群给负号有限测试，完整中心交换子保持Wsmall全轨与旧校准；同一新R1使全部原早行整除y³，故j≤n−2。 [完整证明](../results/R1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient.md)。
+
+已证明：完整Miller有限值指定一条全域strict参考伴类的真实奇异留数；其物理权四连接像只在原q非零，并保实际a_q(h1)/p单位。 [完整证明](../results/R1082-singular-transpose-of-the-original-inverse-miller-value.md)。
