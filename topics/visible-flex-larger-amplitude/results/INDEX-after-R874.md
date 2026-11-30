@@ -7,3 +7,5 @@
 - [R1217](R1217-the-static-whole-metric-equation-for-the-ellipse-sphere-its-actual-angular-spread-and-transfer-of-a-fitted-fields-normal-tube-through-every-phase.md)：真实静态三Gram、原站点正floor及同拟合闭体法管的全phase转移；尚无全g解。
 
 - [R1218](R1218-a-gaussian-area-condition-at-the-genuine-round-planar-collar-an-endpoint-correction-for-the-metric-and-an-exact-one-sided-positive-curvature-continuation.md)：全圆领C² Gauss面积条件、度量端点修正与真实单侧正K解；局部不冒整肩。
+
+- [R1219](R1219-two-protected-tangent-planes-give-an-intrinsic-shortcut-on-the-original-low-ellipse-sphere.md)：原低腰/圆领布局全空间也有ε>.34正底，真实改高度/端姿继续。
