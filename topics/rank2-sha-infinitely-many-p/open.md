@@ -608,3 +608,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原完整 indexed 源在任意预定 Cartier 深度确实非零**：给定m≥1可取同原合法q，q+ℓ被p^m整除且真实Tate卷积仅一非零项；全Weil分支和所有实际affine frame的Fourier反演给 C^mΩ 的permutation核恰常数。因此原非恒定I的实际H-quotient微分非零；q可随m变，未证明指定m块或全corrected Picard值非零。 [完整证明](results/R1084-whole-indexed-source-at-prescribed-cartier-depth.md)。
+
+
+**R1082：固定 Artin 残表示母体上的两个真实 CM 标记值精确读原指标**：Π=AI(ψνΞ)、barρΠ=Indν固定D₈，在B_{p,∞}保同p线β=1−1/p、两实际2旗和完整137测试，得r=(φ(1)−φ(t₂))/(φ(1)+φ(t₂))，rbar r=Lg/(√2 L(gχ8))。共同Galois归一使r∈Qζp+1，同一物理p位v(r)=vλ(t_p)；固定E274使分母非零并付参考CW单位，仍须无穷p估值恰一。 [完整证明](results/R1082-moving-artin-mother-two-fixed-cm-marks.md)。

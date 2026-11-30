@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 1f9a3d0188743075daac3d1837ea3ddc2463ffba；私库 8b2cc22b7e3c1bfc0dda72ccd4e316110760d004；2026-11-30 10:08:28 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 10:08:27 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 fcc36769817ba7d2349b6485ad448a2f4f799dd2；私库 9eac9eadf1ad6e259f28b2fc8a3922eaa12e5484；2026-11-30 10:17:03 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 10:17:03 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## E137：原首 Kummer、Miller 与完整角
 
@@ -24,7 +24,7 @@ API读取（非pull）：公开 1f9a3d0188743075daac3d1837ea3ddc2463ffba；私�
 [实际全J](results/R1082-full-localized-proper-jacobian-spectrum.md)总维8、[一次p交](results/R1082-proper-jacobian-exact-middle-congruence.md)及[真纤积](results/R1082-actual-jacobian-fiber-product-socle-kummer.md)：L=T_E×_W T_g、R=Zp×FpZp、ε=(0,p)，原D_m=ε(t/p)e；首Kummer在W_sub等overline(t/p)κ(y0)，商W恒零。**∞p原t恰一次可除仍为终门。**
 [有号Miller](results/R1082-signed-gaussian-miller-original-socle.md)保真j、整H、全G与好ℓ：u=Φℓ(x−barx)∈Q(i),norm1，其真正Tate余值等e(iS,S)的单位倍t/p次幂。函数随ℓ变，固定数Chebotarev无效；下方新条目完整保四点、137垂直项和好素有号交。
 [固定quartic周期](results/R1082-fixed-quartic-full-gaussian-period-cost.md)含全tame，p真β=p/(p+1)²；[完整Gaussian核](results/R1082-complete-gaussian-kernel-mod-p-squared.md)有24barS=Σbarw₊[r]、r=−A/(Bs_p)，B_p=Σbarw₊barA^p B^p/(NB)^p=24(−bars_p)^p barS modp²。同一物理位p-Frob=conj，B_p非零modp²⇒vλt=1；无穷非零未付。
-geometry新6d4a同g′/两固定全CM，fa367整旧新投影/全三shell首carry；arith新74ce的p-ramified母表示/两固定2旗。均根审中，不能视为无穷非零。根审0ffc支撑稿已通过并发表于下。
+geometry新6d4a同g′/两固定全CM、fa367整旧新投影/全三shell首carry及arith新b612有限对数式根审中；arith74ce两固定2旗已付于下。均未给无穷非零。
 
 ## E389：原完整 mixed / Cartier / Picard
 
@@ -48,3 +48,6 @@ central新1881全frame任意固定Cartier次非零、2481 degree-two genus补标
 
 
 [全indexed任定Cartier深度](results/R1084-whole-indexed-source-at-prescribed-cartier-depth.md)：先取ℓ≡(1+p)²,aℓ≡2，再同原q≡−(1+p)²到p^m；Tate q+ℓ系数仅−24q(aℓ/ℓ)Î(ℓ)。全frame Fourier核恰常数，故原C^mΩ_I非零；q可随m，尚非m投影/全Pic。
+
+
+[同母表示两固定CM标](results/R1082-moving-artin-mother-two-fixed-cm-marks.md)：Π=AI(ψνΞ),barρ=Indν固定D₈；B_{p,∞}同p线β=1−1/p，两2旗共向量，137全Kirillov测试保留。r=(φ(1)−φ(t₂))/(φ(1)+φ(t₂))∈Qζp+1，rbar r=Lg/(√2 Lgχ8)，真同位v(r)=vλt。分母由E274固定rank0单位；∞p v(r)=1仍欠。
