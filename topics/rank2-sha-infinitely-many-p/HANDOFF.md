@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 677c80858e45a00749ac9d03102090beb5ea943d；私库 9bd604077572f1cb2011a59f257b9f1f7ff50ba3；2026-11-30 06:07:55 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 32d706e3293fc0428143586acd788f737e25b60d；私库 4c2aa44ef706f4ae9bd8a5c463ce65f100826a86；2026-11-30 06:09:53 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 06:07:50 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 06:09:52 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -28,7 +28,7 @@ API读取（非pull）：公开 677c80858e45a00749ac9d03102090beb5ea943d；私�
 ### 固定序列与严格边界
 [固定Taylor/Hankel](results/R1082-fixed-cm-taylor-hankel-readers.md)：真self-Hecke W线性化；E389用norm2、E137独立norm11。split W=λlogt；inert GH只取中心jet，完整两矩给2×2及退化时3×3 Hankel，scale消去，不越盘。
 [原Mellin增长率](results/R1082-fixed-taylor-original-bdp-mellin.md)：真整B=G0−apG1(t^p)/p+G2(t^p²)/p，DB=cφ f♭；原CH的x⁻¹抵D，全部tame及κ保留。n_j=(p−1)p^j，v(n_j!a_nj)=d(j+1)+常数最终精确，恒零比率∞。d≥3 iff所有j赋值≥3(j+1)，亦迫所有p−1倍n的3(1+vp n)界。
-[固定Hurwitz–Bernoulli](results/R1082-fixed-hurwitz-bernoulli-original-order.md)：固定Gauss–Manin框代数导子给b_n全S整；Clarke真高精度分母在split p给vH_n=−1−vp n，inert全整。因此b_nH_n³全p整 iff原d≥3。若E137仅有限Sha-good p则全序列S整。但真四Hecke退化φ△系数b_n(δⁿ−1)³全S整且非恒定；跨CM/整性/收敛不能单独推出目标。原球向量分母无穷仍未付。
+[固定Hurwitz–Bernoulli](results/R1082-fixed-hurwitz-bernoulli-original-order.md)：固定Gauss–Manin框代数导子给b_n全S整；Clarke真高精度分母在split p给vH_n=−1−vp n，inert全整。因此b_nH_n³全p整 iff原d≥3。若E137仅有限Sha-good p则全序列S整。但真四Hecke退化φ△系数b_n(δⁿ−1)³全S整且非恒定；跨CM/整性/收敛不能单独推出目标。[球向量边界](results/R1082-spherical-fixed-hecke-difference-boundaries.md)证明norm11的h-invariant泛函取v为5/6，原v不在(h−1)的任何smooth有限层像；完整三步trace虽给−8/11v却换CM中心。原primitive在W及δ^iW无有限C(W)线性关系，抛物cusp周期为0付此排除。原球向量分母无穷仍未付。
 
 ### E389通常Selmer与完整原轨
 [奇二阶](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)付p² FS/全部usual条件/R₂ strict lift；[经典−7](results/R1082-classical-minus-seven-split-heegner-single-test.md)付原P1=0、负usual Sel=1、负strict H²≤2，bad⇒整Pq∈X²kerN。p在K split/inert的SS桥皆成立，Elkies∞SS不能代原点非零。
@@ -40,7 +40,7 @@ API读取（非pull）：公开 677c80858e45a00749ac9d03102090beb5ea943d；私�
 
 ## 计算与持续工作
 Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20。Chen固定量已独立付，勿原样跑。v22 run46267290603/job141360000052超时，2255商链306边界B160/306未过终门，勿原样跑。新数学执行前扫全账户jobs；输出不入git。
-根逐篇审后推；三代理只建ref-free blob继续原非零。待根核稿有自对偶边界b274af8、球向量边界9eedaa6、E274实际变换3a2b461及三vertical 5f46af6；未以这些草稿充主目标。当前新研究追原E137二维theta低矩与原允许Brandt整序中的p端伙伴。执行端恢复即两库实际pull/README差异。主目标未完成，继续，不等用户。
+根逐篇审后推；三代理只建ref-free blob继续原非零。待根核稿有自对偶边界b274af8、E274实际变换3a2b461及三vertical 5f46af6；未以这些草稿充主目标。当前新研究追原E137二维theta低矩与原允许Brandt整序中的p端伙伴。执行端恢复即两库实际pull/README差异。主目标未完成，继续，不等用户。
 
 ### R1081新增：全p^a整格及相容
 [原全层](results/R1081-cm137-all-power-integral-second-division.md)：每m=p^a、实际conductor p^(a+1)均P_a∈X²kerN。旧面norm奇层标量、偶split层完整s+s⁻¹均保；strict整格可杀两rows仍primitive，中央−I在full division+旧packet联域付Chebotarev，真正FS保m精度。J=DD°/m整，第二FS同杀。唯一normzero Q_a满足X²Q_a=P_a，原trace递推和唯一性给TrQ_a=−Q_(a−2)。

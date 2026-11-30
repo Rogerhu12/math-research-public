@@ -635,3 +635,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1084：原允许的完整对角Brandt迹无条件恒零，检测支路关闭**：真正极系数α=−b0f有raw特征a_l；整T轨提升的每伙伴p局部根号+、q局部−、389−、∞−，故L(Π,1/2)=0。全Fr/Hecke保global packet，HK逐矩阵元消完整迹，包括广义块。此不消两个指定输入的整Serre配对；不能把单分量/任意额外乘法加入原允许tests。 [完整证明](../results/R1084-full-native-diagonal-brandt-vanishing.md)。
+
+
+**R1082：固定norm11 Hecke差分不能有限层还原原球向量**：绝对收敛h不变泛函在v上为5/6，故v不在(h−1)像；完整三步平均仅给−8/11v并更换所有CM中心。真实primitive的有限δ-shifts与1在C(W)上线性独立，由严格正Gram核和共同cusp抛物周期证明；不能套未有的有限有理q差分模。原低阶非零仍欠。 [完整证明](../results/R1082-spherical-fixed-hecke-difference-boundaries.md)。
