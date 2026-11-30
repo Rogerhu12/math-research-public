@@ -506,3 +506,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：在每个真实unram SS标，用唯一p′torsion lift和完整Hecke迹消去旧Kummer坐标的逐vertex常数，得到同原h1的二位整误差多项式；每个vertex三次齐次项非零，而原g′137(−5q)/p²是完整divF加权和。保原CM全包与实际旧对数和精确零，没有用单点非零替代周期。 [完整证明](results/R1082-pointwise-old-kummer-subtraction-and-the-complete-unramified-cubic-error.md)。
 
 已证明：全X[p²]真实轨corestriction（含非primitive inverse权pλ）给全域二阶类，其归约严格等于完整N_[p]B低矩，保同q精确p²阶及同study第二局部Kummer读取。参考格β_X全域消，物理β_h仅余c_h cup Z^N；每个非零额外good残数必须完全split CM第二分点，全部原标与pushforward保留。 [完整证明](results/R1082-the-actual-second-division-orbit-norm-lift-and-remaining-weight-four-obstruction.md)。
+
+已证明：同一全split transvection源在新圈仅送阶p惯性的真实近邻循环域上，faithful π-Sel和实际character点付顶分量Sha=0及(u−1)w′点性；原正类在每p^h层的限制却精确保留p^(h−1)阶。完整低根系数即剩余usual非点，保真实域交接p和全部精度成本。 [完整证明](results/R1084-the-actual-order-p-neighbor-and-exact-surviving-usual-class.md)。

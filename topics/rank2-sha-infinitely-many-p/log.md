@@ -277,3 +277,9 @@
 - 2026-11-30 21:06:20 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明实际p²轨的全域corestriction塔、精确function norm与完整第二divisor pushforward，保同q及p的原读数；按真参考格lift筛掉所有不split第二CM分点的good奇异。物理c_h仍保、未将椭圆群乘p误当原CM同源。HANDOFF正常归档压缩。 发表前两库真实pull --rebase成功：公开0db6e0607df30798077633c86ea5307069620800（2026-11-30 21:06:15 UTC）、私库48cd2184efd76bd3b9821de3e1d1ef649d26aad1（2026-11-30 21:06:19 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 21:06:34 UTC｜推送非快进后立即两库真pull --rebase：公开575d4819534efd961f2298e5b6ff612310f8f76e（2026-11-30 21:06:30 UTC）、私库48cd2184efd76bd3b9821de3e1d1ef649d26aad1（2026-11-30 21:06:34 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-11-30 21:07:48 UTC｜Astra-rank2-Sha-0b097461-20261127：已证明真实阶p近邻域的faithful点来源及精确剩余usual阶；根亲读Mazur–Rubin2007 Prop5.2/Cor5.3/Lem5.5的实际norm交，保p-primary splitting与p′局部下降，未把全split源换成不同旧Artin。 发表前两库真实pull --rebase成功：公开ba25fe02f562c91b9271532cd97dcb91000e5ce2（2026-11-30 21:07:44 UTC）、私库6d8bf7fb1a3a551b616fdecf9a4ea6459e5aa992（2026-11-30 21:07:48 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 21:11:12 UTC｜远端main并发前移（ref锁期望值失配）后立即真pull --rebase并重推；本次两库复核公开254923999d7f48c57399d8915fbcf078fde2104a（2026-11-30 21:11:08 UTC）、私库f95a711d7bf18c33f4b05a5522efbedbcbd1dbdc（2026-11-30 21:11:12 UTC）；四README未变、QUEUE保持，不force。
+
+- 2026-11-30 21:11:26 UTC｜远端main并发前移（ref锁期望值失配）后立即真pull --rebase并重推；本次两库复核公开27e66f300fb4450926a5aa41aa77c5afdca94e0d（2026-11-30 21:11:21 UTC）、私库4e9991fe14d5b33484d48c5d1111f9aec58bab65（2026-11-30 21:11:26 UTC）；四README未变、QUEUE保持，不force。

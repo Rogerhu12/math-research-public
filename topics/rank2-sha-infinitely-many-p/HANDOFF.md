@@ -11,8 +11,8 @@
 [前9865B完整H逐字归档](HANDOFF-before-actual-second-division-norm-lift-20261130.md)，含全部前档、真实读点、旧来源与未闭门。当前[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；旧open保[前85616B卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。归档不代表解决，不重做已封结论。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 21:06:30 UTC，main 575d4819534efd961f2298e5b6ff612310f8f76e。
-- 私库2026-11-30 21:06:34 UTC，main 48cd2184efd76bd3b9821de3e1d1ef649d26aad1。
+- 公开2026-11-30 21:11:21 UTC，main 27e66f300fb4450926a5aa41aa77c5afdca94e0d。
+- 私库2026-11-30 21:11:26 UTC，main 4e9991fe14d5b33484d48c5d1111f9aec58bab65。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；公开检出本课题，私库只检出根文件、课题README取git对象比较；不再截浅历史。
 执行状态：2026-11-30 20:31 UTC执行端再次离线，20:38:55 UTC恢复；cwd两库和稿件保留。故障期只读API并备份小文本blob/tree，未改API refs；现全部发表恢复终端CLI并补两库真pull，较早故障史保前档。
@@ -42,4 +42,6 @@
 [真split三jet](results/R1084-the-split-ring-class-three-jets-and-the-independent-negative-point.md)Fr_U=s、Fr_E=1的实际P/P′在I³商给∂=(S⁻¹−F⁻¹)f；两split处相加，even总first为(u_rZ,0)。全群惯性Ns k[G]在I³像0，故此源不能lift全群，不是mixed-usual。Darmon3.4/3.10已亲读。
 [全群split transvection](results/R1084-the-full-split-transvection-source-with-prescribed-sha-corestriction.md)r充分裂L、Fr_E=1+N，完整D_r给H¹(U,E[n])，cor=CλZ(λX2·X1−λX1·X2)。sing可恰e1(s−1)相邻两素差，xy后六处非零；零sing项全local零。不能同时冻mixed格并保单位cor。weak-new与intrinsic新商点的完整visible边界保前档，指定非零visible点尚欠。
 
-原SS E389 Cartan bad⇒全FixSum(B)=0但C²(Bf*)≠0，原trace非零/合法反向对应仍欠。O7/E17/E63/R295S/固定有限族/306图1156格全部原门保open链。三线继续原h1全域比较、邻域真实point/usually与全双轴分裂来源；**主目标未完成，不等回复。**
+原SS E389 Cartan bad⇒全FixSum(B)=0但C²(Bf*)≠0，原trace非零/合法反向对应仍欠。O7/E17/E63/R295S/固定有限族/306图1156格全部原门保open链。三线继续原h1全域比较、近邻域的真实点和通常条件与全双轴分裂来源；**主目标未完成，不等回复。**
+
+[真阶p近邻域](results/R1084-the-actual-order-p-neighbor-and-exact-surviving-usual-class.md)：同充分裂r新圈送u=s^(n/p)，C/C′交接恰p。MR真norm交给新faithful π-Sel一维X2，实际character点非零⇒其Sha=0；(u−1)w′真点，但原Y_r在C′精确余阶p^(h−1)。完整低根N_(n/p)^#w′保该usual非点，不能据residual成点宣p² capitulation。
