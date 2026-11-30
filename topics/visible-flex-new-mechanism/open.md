@@ -24,7 +24,7 @@ E的7次真实完整试步已经自然结束，0接受；较大步改善Gram却�
 
 独立线从自己的42到43，[实际43结果](notes/2026-11-30-r937-one-spatial-step-on-the-independent-radial-harmonic-area-branch.md)，官档15358687405；1次84维条带XYZ .025×1/8，W1 .0243348591→.0241358261，五η .623486/.625606/.624593/.979496/.978823。run46384207064仅借主44正径图作新登记提案，保自己的空间系数/已解调和势，用有向路径势及84空间方向继续；两支步数不相加，每个新空间接受重新解真实调和场。
 
-[完整边界路径判据](results/R937-angular-registration-as-a-boundary-path-problem.md)已对固定径叶与Dehn整数给全有向边界路径⇔正Lipschitz角势，并在任意严格放宽η′下保硬领平滑为C²；漂移两极流给全圈正导端射。§4给有限图守恒对偶流与真实两切向的空间代价导。下一步用自然出态重求图、检有号方向并推动实际空间；多最优流时单流负导不保证整图下降。有限网络/求积周长只是模型，连续全圈极值与真周长才是不变量。
+[完整边界路径判据](results/R937-angular-registration-as-a-boundary-path-problem.md)已对固定径叶与Dehn整数给全有向边界路径⇔正Lipschitz角势，并在任意严格放宽η′下保硬领平滑为C²；漂移两极流给全圈正导端射。§4给有限图守恒对偶流与真实两切向的空间代价导。另有[严格一阶双材料框](results/R937-a-first-order-sharp-frozen-frame-for-simultaneous-material-and-spatial-steps.md)，把原g的径移首阶纳入仿射T₁，以导数模和乘积余项付有限Gram债；全域收缩条件给真C²双硬领逆图，复用R935§6原LMI。下一步用自然出态重求图、检有号方向并推动实际空间；多最优流时单流负导不保证整图下降。有限网络/求积周长只是模型，连续全圈极值与真周长才是不变量。
 
 所有候选保原5网/9相位、原真有向曲率/两序球和正确Registered反标；纯登记保每相整像，空间变化仍需整像与reach验证。真41的[部分调和后验](notes/2026-11-30-r937-harmonic-moments-and-partial-flux-enclosures-on-the-41-step-shape.md)仅12/1458根、1446未请求，strict_exclusion=null，不排任何登记或新形，无须重跑旧41补账。独立36及其坏纬/径拟合、旧34与28容量/Thomson结论仅属原物理形，见原notes，不转授当前两支。
 

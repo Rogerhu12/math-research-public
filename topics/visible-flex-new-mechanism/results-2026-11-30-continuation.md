@@ -175,3 +175,7 @@
 ### R937：守恒边流指导真实空间变化
 
 [边界路径正文§4](results/R937-angular-registration-as-a-boundary-path-problem.md)新增完整有限图对偶和空间导数推导，明确多个活动流的方向导与坏路提取范围；后续真实空间候选须重新求解图并通过整壳条件。
+
+### R937：一阶准确的有限双材料框
+
+[完整证明](results/R937-a-first-order-sharp-frozen-frame-for-simultaneous-material-and-spatial-steps.md)给出固定C¹旋转度量在径向位移下的仿射首阶框、严格有限Gram余项，以及周期双硬领图的全域收缩逆；复用R935既有凸门，未声称新形已经满足几何条件。
