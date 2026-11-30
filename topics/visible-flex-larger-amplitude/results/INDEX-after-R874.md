@@ -35,3 +35,5 @@
 - [R1038完整证明](R1038-a-nonlinear-two-row-retraction-on-the-whole-wide-sphere-strictly-decreases-its-worst-full-metric-error.md)：在R1036同一宽球的实际两行与真实周期/均值约束上给非线性局部回缩：从真实off-shell有界右逆经带约束小响应，严格降低一次worst全metric，同时保该小邻域几何。完整周期返回、位置、函数空间及导数损失均留全文；不推出有限大步或可迭代至1e−6。
 
 - [R1043完整证明](R1043-a-physical-four-function-response-controls-the-true-angular-extrema-on-whole-intervals-of-radii.md)：在R1038的实际径区间上，四个真实角函数控制全部四条角临界值分支；完整有限秩trace和H7右逆、实际period/mean条件及空间参数依赖给出。原宽球并非因局部可解即得到全域固定g收敛，仍欠统一迭代余量。
+
+- [R1046完整证明](R1046-a-compact-physical-repair-of-two-metric-rows-and-the-entire-angular-variance.md)：对同一实体给紧支撑物理修正，同时支付真实两metric行及整角方差的四个全局矩约束；真实z六响应、全部返回与衔接留稿。小量局部修正不能代替全域第三行、有限幅度和统一正常管证明。
