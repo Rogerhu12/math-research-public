@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **唯一FIRST实返／ξ0七原值完整普通清算与必要C26** — [2026-11-30-two-pair-xi-zero-seven-first-ordinary-C26-necessary-cover-8542.md](notes/2026-11-30-two-pair-xi-zero-seven-first-ordinary-C26-necessary-cover-8542.md)及[有界元数据](notes/2026-11-30-two-pair-xi-zero-seven-first-actual-8542-metadata.json)：run46344511467/job141603574164/attempt1，3.320171s/0/RSS53960KiB，全7源先成、七实际分母与17原标签完整返。函数域常数gcd的全部未知D分母保为普通目标；只剥旧单位后C26为26次/27项/SHA74056804。准确ε+ξ0及交换ε−y0，另两组合保。未分因子/开字段，未排空整面；3897失败尾不重开。
+
 - **FIRST登记／uα0残C3全部字段与真物理单位** — [r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542-input.md](notes/r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542.py)：新增Nv=-4m³、真detA、真实三支持点NormT、三次disc的原单位付款；固定Sphys保全部β根。全12源及实际分母先成，全部QQ因子/原重数逐一普通base乘回，厚度与最终旧C3替换以有限多项式DAG返还；未付β-gcd或整字段保原重数。9e7d2f97/53529B/SHA185c9991，输入5fd86ad9/15719B/SHA0ae71edf；0预跑，120s/1GiB/135含导入和必要C3输入生成，不重跑旧冻结尾。
 
 - **纯证明／unit211固定K的活动四次矩阵与全部原pencil恢复** — [R150-appendix-unit211-smooth-one-four-fixed-K-activity-quartic-four-by-five-kernel-and-original-position-atlas.md](results/R150-appendix-unit211-smooth-one-four-fixed-K-activity-quartic-four-by-five-kernel-and-original-position-atlas.md)：R_g四行由K^-1(Yg/Xg)实际移位构成，整核准确是XF/YF落原W_q的四次空间；真(1,4)核恰两元，无nil遗漏。五个最大子式与40个三阶图普通伴随回填，实际无基点反向成立；R_gG=P23 R_Gg连接已成四重M(r)，不重跑K16。固定同一e2位置/两中心/相位而非自由Gram；b256b917/11559B/SHAb74f2f27，0程序。

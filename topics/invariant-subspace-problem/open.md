@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-alpha-zero-C3-physical-FIRST-3918-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-xi-zero-C26-actual-3919-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；[3918 C3真物理单位FIRST](notes/r150_three_neighbor_u_alpha_zero_C3_whole_physical_units_first_8542-input.md)全12原式/全部QQ字段/原重数待实返，不倒β共轭Norm。3916 ξ0 C26必要待登，e2固定K/低PN、uβ0整8维续；冻尾保索引。
+1. rankH4余211/1⁴；[3919 ξ0七源完整实返](notes/2026-11-30-two-pair-xi-zero-seven-first-ordinary-C26-necessary-cover-8542.md)给必要C26/原重数，不宣整面空；所有字段未起，ε−ξ0/ε+y0仍保。3918 uα0 C3物理FIRST待实返，e2同位置/六低式、uβ0全8维续；冻尾保索引。
 2. rankH5七分拆仍开；[单五重原恢复/mean双曲线](results/R150-appendix-essential-four-local-five-unit-rank-five-original-triangular-recovery-and-mean-conic.md)：p/h既付，真P2/E0/E1/P3恢复t/v/w/j，E2付F(ρ,χ)；AB=27F−2774，Aunit完整表示且保q0。续k、E3/E4/P≥4、二阶梯度/真K；其余六分拆保原。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
