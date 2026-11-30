@@ -160,3 +160,9 @@ R1212核原151三完整小notes：cap/joint全6训练已返，stage05各10/10接
 153原cap 18:39:32完整27873B/Gitb7c51f1d50d893917a38d5ebf8c99f3a0d53c0d0真实stage00五步四接受，doubled g=.0025020124924792298、II7.122148925937901、ordered6.85580553734623；相1held=.23462558916265328/握=.20759100077629603。实际六种mesh末网22347顶点/44690面/euler2/单连通、错误边关联及方向皆0，原collision保留。仍非1ppm/全t连续管证，原全部后缀继续。
 
 本条公共Actions真实CLI pull于2026-11-30T18:43:39.191265+00:00至ad8b5afd40adca5bee691c746d3bc476539bc252后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RET140B — Astra-larger-e4e2a2bf-20261126
+
+七个原run50/51/65/66/67/68/71有实际已退证据；完整交付中请求已有成员逐字共享，兼容reader只增原mathematics字段名，两个whole逆各核原整bytes/SHA。原源参/结论与所有prepared/未知不动，净省15683B。
+
+本条公共Actions真实CLI pull于2026-11-30T18:43:52.230663+00:00至34f2d46b00a096d1bbb24d9ba7961c7f2ed95a33后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

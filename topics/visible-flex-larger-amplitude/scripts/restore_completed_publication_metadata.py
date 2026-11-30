@@ -152,7 +152,7 @@ def encode_delivery(original, identities, inputs):
 # Resolve this outer representation before applying the prior delivery layout.
 SHARED_DECLARATIONS = "$original_request_summary_fields"
 SHARED_NAMES = {"scientific_budget_source", "scientific_protocol", "direct_input_lineage",
-                "compact_readout", "budget", "family_execution", "fixed_analytic_target"}
+                "compact_readout", "budget", "family_execution", "fixed_analytic_target", "mathematics"}
 
 
 def restore_request_summary(root, sources):
