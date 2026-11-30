@@ -127,3 +127,7 @@
 ### R938 全投影片上的横向伸长和滚动球
 
 [完整证明](results/R938-transverse-stretch-and-two-sided-rolling-balls-on-the-entire-projected-graph.md)：基场全高σmin>1/47；凸水平图的全竖截线曲率界推出整片任意点对的双序、双符号法球界，并给实际六迹六次式及有限高度步的仿射充分约束。自由桥未获该曲率界，整闭壳尚未完成。
+
+### R935 固定宽肩上的两维物质图
+
+[原完整正文§6](results/R935-a-finite-Cartesian-full-step-after-freezing-the-material-chart.md)加入真实height S=H(y)+u、正角图P、全域逆与完整二jet、原g两列上下框和有限Cartesian充分锥。后继使用实际C/D自然末态，尚未产生新接受。
