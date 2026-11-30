@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R151：q120固定平极与完整握持相位族](results/R151-planar-poles-held-q120-phase-family.md)：同一固定新g下全时闭C²嵌入、reach≥5/16、metric<7.582e−7、Hdiam>2.47143、hold/D>.0802168、含反射δE>0；固定log平化仅付有限误差，准确区分新g加密缺口，未称10%或第5条完成。
+
 - [R150：平面凸赤道与reach给完整族未对齐位移](results/R150-convex-equator-reach-and-whole-family-displacement.md)：完整正反向首次到达、凸投影和法向管证明hold≥min{全族reach,末初平面凸赤道Hausdorff}，无需约束外肩水平极值；同R149原160模准确有理法球给hold>.00478175249999993，仍不足10%。
 
 - [R149：同一真微帽的完整三重握持非全等闭族](results/R149-threefold-closed-held-phase-family.md)：全时C²嵌入、reach≥2/7、D<2.85460、Hdiam>2.50514、固定g全域metric<2.979e−7及全部E(3)非全等均已证；五个同严证场网格各<5MB。实际hold/D<.001911，远未达10%，同新g总联解精化继续。
