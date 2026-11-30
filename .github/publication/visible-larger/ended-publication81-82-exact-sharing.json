@@ -1,0 +1,436 @@
+{
+  "schema": "ended-publication-administrative-81-82-complete-byte-sharing-v1",
+  "basis": "2239792b4616c1add3af9f61c0dad245f3ea3bd1",
+  "scope": "Two already-ended administrative retention audits for twelve historical publication receipts. All scientific sources, arrays, reports, actual unknown state, current/prepared inputs and genuine recovery parents remain byte-for-byte unchanged; no scientific computation, regeneration or preflight was performed.",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 64062,
+        "sha256": "c259d22b15f5aa43fb87ca7de439200db3b11d213b5428b916c2d5535cb1acf2",
+        "git_blob_sha": "5e07b6c9b0298f964040a3396baeadce665bcd38"
+      },
+      "new_note": {
+        "role": "Exact reversible sharing of ended publication audit81",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "name": "legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 53816,
+        "sha256": "2dbd8a51afeefd8c3f307f5e50b1f7e0b61d1206fd9fbbdbcf232fd7b9f754be",
+        "git_blob_sha": "bbd5397ac3a71f9e73064b13b44fa57a1d6d8134"
+      },
+      "bytes_saved": 10246,
+      "whole_inverse_to_immediate_original_verified": true,
+      "internal_exact_duplicate_fields": 33,
+      "independent_complete_original_values": 0
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "bytes": 61225,
+        "sha256": "a9292d1d4673275f5f7ec8e02205cce65b7745be3bd1b3d84c05099498089fc3",
+        "git_blob_sha": "b09f4747caf204fee704507caf5d760f24892ca9"
+      },
+      "new_note": {
+        "role": "Exact reversible sharing of ended publication audit82",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "name": "legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "bytes": 38799,
+        "sha256": "f3b470134faa6768d5fa30ae671565167e2fa89d3e3101c0df75fb8659484c58",
+        "git_blob_sha": "8401580f0f85d70cf4b63ee9917913190396e5f3"
+      },
+      "bytes_saved": 22426,
+      "whole_inverse_to_immediate_original_verified": true,
+      "internal_exact_duplicate_fields": 42,
+      "independent_complete_original_values": 17
+    }
+  ],
+  "required_new_helper": {
+    "role": "Exact whole-byte inverse for ended administrative audit sharing",
+    "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+    "name": "completed_administrative_sharing.mjs",
+    "bytes": 2895,
+    "sha256": "408391003861a4c704cf0db983488c82971119ec7d8ea0f96808f70923a93ef9",
+    "git_blob_sha": "96d7078373b8d34752e323ea3f5c411d35cdc9ca"
+  },
+  "reader_update": {
+    "old": {
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_audit_source_fields.mjs",
+      "bytes": 2005,
+      "sha256": "f62b15fbd24c70a416a538e7c72ad45960326e6ccf0ff464ed9f107ddca09fbb",
+      "git_blob_sha": "0c15d36a8c63052022732c66ff59e188c04229b2"
+    },
+    "new": {
+      "role": "Existing original audit source reader preserves exact ended sharing before original historical-field restoration",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_audit_source_fields.mjs",
+      "name": "restore_completed_audit_source_fields.mjs",
+      "bytes": 2138,
+      "sha256": "fa1cd96aa271879ba88cfea756b220707ca8b6a49237baac930783897c1dc228",
+      "git_blob_sha": "4475454b8a53de978126be9e595801ed40590e39"
+    }
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Exact reversible sharing of ended publication audit81",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+      "name": "legacy-four-publication-receipts-retention-81-complete-provenance.json",
+      "bytes": 53816,
+      "sha256": "2dbd8a51afeefd8c3f307f5e50b1f7e0b61d1206fd9fbbdbcf232fd7b9f754be",
+      "git_blob_sha": "bbd5397ac3a71f9e73064b13b44fa57a1d6d8134",
+      "expected_sha": "5e07b6c9b0298f964040a3396baeadce665bcd38"
+    },
+    {
+      "role": "Exact reversible sharing of ended publication audit82",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+      "name": "legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+      "bytes": 38799,
+      "sha256": "f3b470134faa6768d5fa30ae671565167e2fa89d3e3101c0df75fb8659484c58",
+      "git_blob_sha": "8401580f0f85d70cf4b63ee9917913190396e5f3",
+      "expected_sha": "b09f4747caf204fee704507caf5d760f24892ca9"
+    },
+    {
+      "role": "Exact whole-byte inverse for ended administrative audit sharing",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 2895,
+      "sha256": "408391003861a4c704cf0db983488c82971119ec7d8ea0f96808f70923a93ef9",
+      "git_blob_sha": "96d7078373b8d34752e323ea3f5c411d35cdc9ca",
+      "expected_sha": null
+    },
+    {
+      "role": "Existing original audit source reader preserves exact ended sharing before original historical-field restoration",
+      "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_audit_source_fields.mjs",
+      "name": "restore_completed_audit_source_fields.mjs",
+      "bytes": 2138,
+      "sha256": "fa1cd96aa271879ba88cfea756b220707ca8b6a49237baac930783897c1dc228",
+      "git_blob_sha": "4475454b8a53de978126be9e595801ed40590e39",
+      "expected_sha": "0c15d36a8c63052022732c66ff59e188c04229b2"
+    }
+  ],
+  "gross_note_bytes_saved": 32672,
+  "new_helper_bytes": 2895,
+  "existing_reader_growth": 133,
+  "net_topic_bytes_saved_before_H_log": 29644,
+  "independent_unchanged_originals": [
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43302113873-1-interval/recovery-status.json",
+        "bytes": 1994,
+        "git_blob_sha": "e9a2bb301c18c69273b37b31f0822787f629cdcd",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "49624a7fd3bef7c80d54e4a96ad3b36c0905b046d75d53f25de00467ece5b0c0"
+      },
+      "place": [
+        "candidates",
+        0,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43302113873-1-interval/runtime.json",
+        "bytes": 261,
+        "git_blob_sha": "1faf4dcbaf07f75d9afbf4bd63a8313669623c2b",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "843487fd1eed02595143253e21242e17d9e9de72b39420343a0bfa98bc64e373"
+      },
+      "place": [
+        "candidates",
+        0,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43302113873-1-sync/recovery-status.json",
+        "bytes": 155,
+        "git_blob_sha": "584ac0e4818674c81cb0fcee7ce4ca2c77e24fda",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "5f61c58220363b646101393962fa6140ac419d87f639077ce8a07ae8a33f302b"
+      },
+      "place": [
+        "candidates",
+        1,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43302113873-1-sync/runtime.json",
+        "bytes": 260,
+        "git_blob_sha": "78ef854c9c42a0b0da2445fc4a4fa6a7c7a190a3",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "0aeba9929903951eb106f336985d9a5a513eb0326da795a71b1c0a06b6170400"
+      },
+      "place": [
+        "candidates",
+        1,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43303094938-1-sync/recovery-status.json",
+        "bytes": 497,
+        "git_blob_sha": "725ca9094af1d3372245837a3310a5d4e986b769",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "e9f4dc79be3dc3f3e18fd9f1e5c3772686d0e2c6c0f3f637e91f83d3b2b4bd04"
+      },
+      "place": [
+        "candidates",
+        2,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43303094938-1-sync/runtime.json",
+        "bytes": 260,
+        "git_blob_sha": "a9dcd088c79c4276470b2e3fab1da95ed5ad3635",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "1a097dabf8c3fc7d943c185faf6a132383cd35cf9f27456c2c208b4e251a951f"
+      },
+      "place": [
+        "candidates",
+        2,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43303787139-1-interval/recovery-status.json",
+        "bytes": 4926,
+        "git_blob_sha": "5085715ea9b4bb2128856a5139ef09d95e6c9238",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "4eb1f429861686a13aa55895c7509016c507b9f76c27bfad5ca2577626216a7f"
+      },
+      "place": [
+        "candidates",
+        3,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43303787139-1-interval/runtime.json",
+        "bytes": 261,
+        "git_blob_sha": "4435bb72f0aa6ad0224a809feaf34889d1d2b83f",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "30b749326e44456d103bf299b1f988adf5631d61dc98511d0553b9fcc67c7570"
+      },
+      "place": [
+        "candidates",
+        3,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43303787139-1-sync/recovery-status.json",
+        "bytes": 155,
+        "git_blob_sha": "249acff829cbfa4131f27e557ba3255732003ac6",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "cc704f5dbece48c845a786573253394cb50984662679e3a0ba296063ee630d8c"
+      },
+      "place": [
+        "candidates",
+        4,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43303787139-1-sync/runtime.json",
+        "bytes": 260,
+        "git_blob_sha": "3d1615fba7b2efe106d1a38161925dcec776580f",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "4a74bd7d599db342913fc9143b168d5aa10261554dc3e3c3c025daa09697bdaa"
+      },
+      "place": [
+        "candidates",
+        4,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43307481613-1-interval/recovery-status.json",
+        "bytes": 2306,
+        "git_blob_sha": "82499e546c0920d6ee1d3173324229bb2f60babd",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "3ab3c31280fb9f281da5e9251711780135ce881572ad27a5cc50a35fe6bdacc8"
+      },
+      "place": [
+        "candidates",
+        5,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43307481613-1-interval/runtime.json",
+        "bytes": 261,
+        "git_blob_sha": "41dc976e6f113f922f8d10e325fac4ae34d2d40f",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "9a4720d701278f5f27710c80a3acda662d0d1c6774bf637eaa015e65f6996db5"
+      },
+      "place": [
+        "candidates",
+        5,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43307481613-1-strong/recovery-status.json",
+        "bytes": 1270,
+        "git_blob_sha": "ba324fe0e474c8e7df22d686c2f2f7caed43ef6f",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "0bf9979044cbc4f37786b7978201169c9e1d28751a7b2b14a80c14d7ff87695e"
+      },
+      "place": [
+        "candidates",
+        6,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43307481613-1-strong/runtime.json",
+        "bytes": 261,
+        "git_blob_sha": "c2db88c9a86942b1ad63f8a373e9d525b036fedc",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "0f418d242913dad0a577ac8c06430cd0746b2967deb55d25240007b0e1aa68aa"
+      },
+      "place": [
+        "candidates",
+        6,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43307481613-1-sync/recovery-status.json",
+        "bytes": 155,
+        "git_blob_sha": "8d2570050aa199c863aa0f575a8032304803ff61",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "be552df45e6c238897ebe9ce1f4897b1ea8700c831a28a7d8583cebd4a865a17"
+      },
+      "place": [
+        "candidates",
+        7,
+        "original_recovery_status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43307481613-1-sync/runtime.json",
+        "bytes": 260,
+        "git_blob_sha": "128880cd18367d3e8d3712f98bf8bfbcdc6889cf",
+        "restore_commit": "4a8f49da3e144e15cbbb8da433e12fb24f1f67da",
+        "sha256": "6d4f500a9fc64da6daca0ee33dcb34c752e193911eb4dae59eb62e687c809f20"
+      },
+      "place": [
+        "candidates",
+        7,
+        "original_runtime",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/notes/ci-recovery-43302113873-1-strong/recovery-status.json",
+        "bytes": 3650,
+        "git_blob_sha": "fbc39ffbb37c26f4d357001cb316f6e335d6bd0a",
+        "restore_commit": "60321451c058c6a51da58c37ae5ec6f2d1145f74",
+        "sha256": "c6339f7b81bb4fd07dd52ec7bef472156d12fee5686cf5925e32ebde3fd11798"
+      },
+      "place": [
+        "original_strong_context",
+        "status",
+        "value"
+      ],
+      "source_is_complete_json_object": true,
+      "complete_raw_bytes_and_sha256_checked": true,
+      "copied_object_equality_verified": true
+    }
+  ],
+  "original_81_existing_recovery_chain": {
+    "binding_unchanged": true,
+    "original_original_bytes": 84159,
+    "original_original_sha256": "c27fef6aaf5a5aba204555fcbd30531b84d6e0e95938ea2b3d44c959ab2dcffa",
+    "original_original_git": "040fd0e54e6046163d26d0fc079e35d5a4fc5fb6",
+    "description": "The modified existing restore_completed_audit_source_fields.mjs first expands this new exact layer to current81 64062 bytes, then uses its unchanged eight independent original publication/selection documents to reproduce the prior complete84159-byte original."
+  },
+  "operation": "Install only the four whole-text file descriptors through the existing ordinary terminal-git publisher; preserve exact expected_sha guards, normal root H/log and actual pull. Do not retire any additional file.",
+  "not_done": [
+    "No refs changed",
+    "No main or queue mutation",
+    "No scientific code execution",
+    "No fixture, AST, solver or scientific preflight",
+    "No large or binary read",
+    "No artifact splitting or encoding"
+  ]
+}
