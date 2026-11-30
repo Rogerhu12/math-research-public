@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **纯原式推进／全单位4+1真N1线性与EB旧单位头首一三次** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)：同七源恢复后𝓝=[A²/x+(5−g)z]w+K2z²−K0z，完整六系数逐式返回；线性头零普通给J3=49x³−42x²+28x−10，并只在此面付5−g、恢复z。EB最高w³系数(2x−1)/z是旧unit，全部三次可首一；保全部根/其它原条件/尺度与原误差，不把新头当unit，不称空。纯证明0程序。
+
 - **新FIRST登记／三邻h0 C52全部完整QQ因子域及原重数** — [完整输入](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)与[源码](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542.py)：源52934B/SHA38a44790，输入15997B/SHA4b192f3d；数学0次登记。原C52必要输入在同一120s/1GiB预算自含匹配，再全QQ分解保原重数，固定12值顺序与14真单位；每域先实际NUM/DEN/phi普通返回，再有限乘积拼回旧身份。未返回域保原幂，不预记因子数或空性。
 
 - **整面实际排除／唯一2+2两同块零差Xi0与Y0全局ordinary1** — [R150-appendix-essential-four-unit-four-unique-two-pair-entire-two-within-block-zero-differences-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-unique-two-pair-entire-two-within-block-zero-differences-ordinary-exclusion.md)及[实际元数据](notes/2026-11-30-xi-zero-missing-chart-two-entire-curves-first-actual-8542-metadata.json)：run46354995529/job141636927334/1，1.366741332s/0/RSS130272。缺图t2/D的ρ=D/2及4/D²−D/2两整QQ[D]曲线先全7/完整权/17原source；固定gcd次数7→2→0和5→4→0，全部后四仍扫，各0.526739/1.067346实际ordinary1含DEN及参数差商。每曲线原17DAG4447、权4176；参数差商180722/160230节点保分量单位准确作用域。3940真CRT再3929旧开图有限幂及块交换闭整Xi0/Y0，未闭一般双非零差图；未再生C26。
