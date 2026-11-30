@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 bb19f011629bb961b5eab71ecbdcd86b16e6312d；私库 531315cbae69bef6c768dd519475dca447673a6a；2026-11-30 14:59:24 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 14:59:23 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 8d47421cde7681270fd2c3828ec54c4f59b33649；私库 389d0c5a2640e0bc05f8f5d3187e744a92627e04；2026-11-30 15:07:02 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 15:07:01 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原完整中间与新完整非零源
@@ -46,6 +46,6 @@ API读取（非pull）：公开 bb19f011629bb961b5eab71ecbdcd86b16e6312d；私�
 
 [深旧坐标/整MW包匹配](results/R1084-simultaneous-deep-matching-of-whole-cyclic-mordell-weil-packets.md)P-core取t个全unit可逆行，复合U含全p^D坐标；各真M_Ci之和A饱和，res p^eX_b不在A/p^b。冻结全U与A任意深division后X_m仍满V_m，原两last core完整det modp unit、无rh损。R先按max(D,m)选深；M_U额外mixed点未冻、无全源连续性。0f7b用标q_P真局部扩至所有full-support包及其饱和，待核。
 
-[直接finite strict障碍](results/R1084-direct-finite-strict-norm-obstruction-on-faithful-factors.md)真差映射送actualMW generator，nonzero cor modp迫本原，degreep给(p−1)B≤e无base成本。monic整特征线/完整χ商给非例外B≤d′；q全ram norm独立迫min(B,j,m)≤d′，高j无deep strict顶。45cd全augmentation D的Sel_X及whole Sha0、finite分解和最小positive log排j≥2稿已根逐式核，待独立发表；剩一层仍是同一真实faithful log深度，不能造独立供给。
+[直接finite strict障碍](results/R1084-direct-finite-strict-norm-obstruction-on-faithful-factors.md)真差映射送actualMW generator，nonzero cor modp迫本原，degreep给(p−1)B≤e无base成本。monic整特征线/完整χ商给非例外B≤d′；q全ram norm独立迫min(B,j,m)≤d′，高j无deep strict顶。[全增广Sha/finite下降](results/R1084-whole-augmentation-sha-and-finite-strict-selmer-difference.md)D=ker全norm，真Sel_X=core阶p^j、MW=I v及I/I²=Z/p^j，故whole usual ShaD[p∞]0。每finite usual s_B=a v_B+res Z_B；nonzero residual norm迫a unit，strict迫全split local常量。Z_(B−j)真实usual；以最小positive compact log d0取Y′=Y+pP0、d′=d0+1，B>d′+base finite exponent排全部j≥2。j1 strict顶存在恰faithful实际log深度≥B(p−1)，逆向用同v−resP0；仍无独立深顶供给。
 
 三代理只ref-free源，根全审单条推。**主目标未完成，继续，不等回复。**

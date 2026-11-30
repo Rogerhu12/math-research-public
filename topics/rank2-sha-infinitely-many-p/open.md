@@ -293,3 +293,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：同一真实 p² companion 的完整 ramified wild 周期精确有一次 p（2026-11-30）
 
 原整归一给 g_D≡h(mid) mod 整数 p，真实 conductor-two 新型的全部 p 个孩子迹严格为零。四个完整 genus 包遂满足 Gθ=Aθ+p bθ 且 Σbθ=−Aθ 为单位；每个非平凡 wild 角色的 proper ring-class 周期除以 p 后均为同一物理单位，因此精确 v_p=1，原 h 对应周期则为单位。实际球型和 cuspidal 型的 raw 局部积分连同 Ad 及 wild Rankin 因子计算后，normalized β 比恰为一。全球时期与 adjoint 尚须保留，非 genus 的 θν 不允许拆成两项二次扭 L 值，也未成为原 bad 必杀的整和。 [完整证明](results/R1082-exact-companion-wild-period-on-the-ramified627-packet.md)。
+
+### R1084：整个增广簇的 usual Sha 消失与有限严格类的精确下降（2026-11-30）
+
+在同一个实际循环 core 上，完整增广簇 D 的 X-isogeny Selmer 在全部地方逐项等于原 core，点商 I/I² 已占满其阶 p^j，故整个 usual Sha(D/K)[p∞] 为零。由真正的连通核系数序列，每个有限 usual 类精确分解成 a v_B+res Z_B；非零残范数迫 a 为群环单位，strict 迫全部 split p 框为同一个常量，Z 降 j 层后是真正的基域 usual Selmer。取最小正号 compact 局部深度 d0，以 Y′=Y+pP0 构造同一 core，则超过 d0+1 和基域有限余部指数的深度排尽 j≥2。剩余 j=1 的 strict 顶存在，恰等价于同一真实 faithful 对数深度至少 B(p−1)，尚未制造独立的深顶来源。 [完整证明](results/R1084-whole-augmentation-sha-and-finite-strict-selmer-difference.md)。
