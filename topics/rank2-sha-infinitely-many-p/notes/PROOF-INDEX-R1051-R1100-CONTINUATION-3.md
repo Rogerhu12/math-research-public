@@ -212,3 +212,8 @@
 ### R1082：无需辅助素数的全整投影与三个原 primitive 范数壳（2026-11-30）
 
 真实全旗 incoming trace 的目标只有原scalar h，故每个非原块整个格有T³=T modp；平方T(1−T²)直接给p²成本，未对角化余格。D=T²(1−T²)²/p作用固定zonal R₀保原radial并使所有补块∈p²。以真正unique nilpotent反边逐次计数和完整稳定子质量，Theta(T^jF)对应norm乘p^(2j)，误差≥p^(p−1)；原除p读者遂为norm p⁴d,p⁸d,p¹²d的(1,−2,1)全原始壳/p²。各自有限test必须为φ(p⁻²·),φ(p⁻⁴·),φ(p⁻⁶·)。只在完整primitive壳上消掉原old theta常数后，得到全部有号Fermat q_p((y,b))和；指定全和的无穷非零仍待证。 [完整证明](../results/R1082-integral-p-filter-and-three-primitive-shells.md)。
+
+
+### R1082：原完整 Rankin 投影、单位分母与二阶修正（2026-11-30）
+
+两真实∞-cusp Eisenstein节经同一Petersson unfolding给左RC/右乘积比−L_L(p+1)/(√2 L_I(p+2))，Γ完全抵消，2/137原Euler均1。原高f整块rank1与权2 E274的固定全投影付ℓ_f(A_IH_I)为p单位。B=A_L−(E_(p,1,χ)+E_(p,χ,1))/2的全p轴/常数精确同余给[B,H_L]/p²整且每大p全空间非零。真正J-real有理下降及两实际Weyl关系付共轭周期同物理位等valuation，遂v(ℓ_f左/ℓ_f右)=2v(P_L^H/P_I^H)；原目标是指定左投影恰valuation2，不能用未投影修正非零或删Eis均值项替代。 [完整证明](../results/R1082-complete-rankin-reader-and-quadratic-correction.md)。
