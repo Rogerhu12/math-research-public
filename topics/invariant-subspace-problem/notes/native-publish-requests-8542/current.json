@@ -6,7 +6,7 @@
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39待全域；4011整η商≤16/4012真η付；4013/14 e2 HBx0整q0/f0闭；3971尾冻。"
+      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 C39待全域，4011/12整η商/单位，4013/14 HBx0 q/f0闭；10:07另读374ce456c528a1f8b6252057399dd911d3a8aec8规无变；3971尾冻。"
     ]
   ],
   "openLines": [
@@ -17,7 +17,7 @@
   ],
   "indexEntry": "- **完整原普通单位／unit211单HB0且x0的整个总标量f0排除** — [R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)：三个真实mean全二次式及真四列Wronskian给(w,t)普通cover；整个t0内依次付w、恢复z3，再两条完整mean恒等式返1，所有条件逆和nil厚度回原。独立于q0排除，仅准确HBx0支付f，未关闭整个x0或HB。",
   "logLines": [
-    "4014纯稿b1f1743b6e2242862a9e40d7a052d9e249749e1b/7933B/272拆行/SHA256 d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4；root全文手核，完整EA/EC系数从实际D独立重展，0程序。",
+    "4014纯稿b1f1743b6e2242862a9e40d7a052d9e249749e1b/7933B/272拆行/SHA256 d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4；root全文手核，完整EA/EC系数从实际D独立重展，0程序。 前次纯发布因root清单漏抄SHA中间16位被校验挡，未写结论/提交；重取正文逐字同一，现只修完整64位元数据，数学0次。",
     "保同HB→JB/UB与PB旧单位顺序，mixed恢复保四JB误差。完整EA/EC及W=(aEA+E1+cEC)/2全项保3−z/1+b/1+cz零头；真实A楔积经Wronskian贝祖给(r,kA)=(w,t)理想1，只付共同cover。",
     "t0面先由cover付w，W给z3；原EC−16EA=16bw(9−q)及EA+1=c(q−9)[(1−10c)(q+9)−12b]精确合成普通1。w条件逆以1−Cw w=Ct t有限幂差返原，不反q−9或新头。",
     "所以(I,HB,x,f)=1，独立于4013 q0；HBx0的q/f现均可用，HC交换对称，x0整体/HB一般/所有余根厚度仍保。全θ/最高D五值已核待逐条推，新C39全域FIRST源码已全文静审完成但尚未执行，旧尾不变。"
@@ -26,7 +26,11 @@
     {
       "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md",
       "blob": "b1f1743b6e2242862a9e40d7a052d9e249749e1b",
-      "sha256": "d02294435fc06845507bae4abc445a2a32b2dc9220bccce4"
+      "sha256": "d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-4014-pure-publication-checksum-correction-8542.json",
+      "content": "{\n  \"kind\": \"pure-publication-manifest-transcription-correction\",\n  \"failedHelperCommit\": \"bd258eb270e34c73e6068506effaf4df2ead6400\",\n  \"actionsRunId\": 46396941276,\n  \"jobId\": 141773248576,\n  \"actualPullRecords\": [\n    {\n      \"actual_pull\": {\n        \"session\": \"Astra-ISP-8542378f-20261127\",\n        \"kind\": \"actual-actions-publication-git-pull-rebase\",\n        \"before\": \"374ce456c528a1f8b6252057399dd911d3a8aec8\",\n        \"after\": \"374ce456c528a1f8b6252057399dd911d3a8aec8\",\n        \"afterLocalHead\": \"374ce456c528a1f8b6252057399dd911d3a8aec8\",\n        \"utc\": \"2026-11-30T10:07:15.046183+00:00\",\n        \"rules\": {\n          \"README.md\": \"99c5ad8d06e939e6cfbbab1afdeffa5463f15f18\",\n          \"topics/invariant-subspace-problem/README.md\": \"5fbd905291dd044c88d35bd9c07ac0e586ff795a\"\n        },\n        \"rulesUnchanged\": true,\n        \"partialCloneFilter\": \"blob:none\",\n        \"actionsRunId\": \"46396941276\",\n        \"actionsRunAttempt\": \"1\",\n        \"publisherPin\": \"bd258eb270e34c73e6068506effaf4df2ead6400\"\n      }\n    }\n  ],\n  \"immutableProofBlob\": \"b1f1743b6e2242862a9e40d7a052d9e249749e1b\",\n  \"expectedProofBytes\": 7933,\n  \"incorrectManifestSha256\": \"d02294435fc06845507bae4abc445a2a32b2dc9220bccce4\",\n  \"correctSha256\": \"d02294435fc06845507bae4abc445a2a06898c752b89ba2a32b2dc9220bccce4\",\n  \"refetchedProofExactlyMatchesReviewedText\": true,\n  \"mathematicalInvocationCount\": 0,\n  \"failedBeforeProofMutationAndCommit\": true\n}\n"
     }
   ]
 }
