@@ -299,3 +299,7 @@
 ### R940B：释放真实端圆两符号障碍，联合整圈与邻圈改形
 
 [真实端圆排除](results/R940B-the-two-terminal-fold-signs-in-the-accepted-upper-cap.md)限冻结两折弯的数据；[完整环强制第二基本形式](results/R940B-the-second-form-forced-by-a-complete-spatial-latitude.md)给可用横向两迹及sharp曲率条件；[宽.025实返](notes/2026-11-30-r940b-the-broadened-reversal-and-the-retained-metric-defect.md)保真实费用与未过的五网度量。实际32列已释放这些端数据并求全环相容，尚无新返回。
+
+### R935：真实37态后的完整腰部空间变化
+
+[H8真九步](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md)仍未过独立门；[完整同弧长非圆腰与全相宏观理论](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)已用于H9实际续算。同g真实末态恢复，改变全开腰两迹，广相位实际测两向整像。[两次误触旧R937的费用](notes/2026-11-30-r937-two-collateral-shooting-runs-and-their-original-costs.md)独立登记，无虚报为新进展。

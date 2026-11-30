@@ -6,14 +6,14 @@ from r935_solve_the_cross_shoulder_splines_and_opposite_image import grid
 from r935_common_material_witness_and_both_rolling_ball_center_sets import extent
 
 
-def measured(surface,prior,gradient):
+def measured(surface,prior,gradient,*,mesh_type=Mesh):
     kindset=('metric','curvature','ball','macro')
     records={k:prior[k][1] for k in kindset}
     initial=records['metric']['grid'];g=grid(surface.base,initial[1:],initial[0])
     clouds={}
     def cloud(beta):
         beta=float(beta)
-        if beta not in clouds:clouds[beta]=Mesh(surface,g,beta)
+        if beta not in clouds:clouds[beta]=mesh_type(surface,g,beta)
         return clouds[beta]
     def vertex(C,rec):
         if rec['grid']!=initial:raise ValueError('historical points occupy different grids')
@@ -51,7 +51,7 @@ def measured(surface,prior,gradient):
                 dx=2*sign*(dn@d+dv@n)/tau-2*(dv@d)/tau**2+.1*dD*(-2*sign*nd/tau**2+2*dd/tau**3)
             out[name]=dict(source=loc,difference=d.tolist(),squared_clearance=float(-val*tau**2),row=float(val))
         else:
-            beta=np.pi if loc['direction']==0 else 0.;other=cloud(beta)
+            beta=loc.get('comparison_phase',np.pi) if loc['direction']==0 else 0.;other=cloud(beta)
             f=other.faces[loc['target_face']];b=np.asarray(loc['barycentric'])
             d=y[0]-b@other.Y[f,0];ds=np.linalg.norm(d);val=1-ds/(.3*D)
             if gradient and ds>1e-13:

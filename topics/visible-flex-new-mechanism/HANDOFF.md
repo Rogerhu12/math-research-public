@@ -22,11 +22,13 @@
 
 ## 当前真实计算与继续方向
 
-**R935：固定新g800ba02b…，中央真弧长6/5与共享96片turn。** H5真16步已刊，run46408006661/626454500053ns；H6在同链新增12步（累计28），run46412127330/360410498609ns，独立η .921219/κτ2.58617/球−.0477901/宏动.793242，仍未过。官档15375382032/1478020B/SHA9924230a…，见[H6实返](notes/2026-11-30-r935-twelve-meridional-changes-on-the-fixed-retimed-surface.md)。H7从H5独立推进Frenet/GC真Cauchy后9空间步，run46413428504/453666538575ns、η.962823/κτ2.71218/宏动.805372；不并入H6父链，[九步实返](notes/2026-11-30-r935-nine-cartesian-changes-after-the-retimed-cauchy-shooting.md)已刊。共享R937源的旧路径意外触发run46413428346/46413428473，两次已实完不算新成果；H8非阻塞管理步骤读原summary费用，未知不填零，后继独立适配。
+**R935：固定新g800ba02b…，中央真弧长6/5与共享96片turn。** H5真16步run46408006661/626454500053ns；[H6真12步](notes/2026-11-30-r935-twelve-meridional-changes-on-the-fixed-retimed-surface.md) run46412127330/360410498609ns，累计28。H7从H5独立9步run46413428504/453666538575ns、η.962823/κτ2.71218，见[独立分支实返](notes/2026-11-30-r935-nine-cartesian-changes-after-the-retimed-cauchy-shooting.md)，不并本链。共享源误触旧R937两run46413428346/46413428473已读原summary，[新增实费](notes/2026-11-30-r937-two-collateral-shooting-runs-and-their-original-costs.md)分别9017730882/77534674338ns，不算新研究进展，后继用独立适配。
 
-H8 run46414869388/job141834879577已接同g真28态：最多8实际锚×18紧支XYZ两jet列及原场，点上同时配三Gram并裁双主曲率，周边和全壳仍真实检验。两代最坏点进入训练、两新网与47×51/7相独立网、完整两色宏观见证联合行。尚等自然最终返回。后继H9将实际改变整条开腰Cauchy：固定弧长支持函数的10个高次曲率谐波、角原点及37个原场列；不能把旧保圆腰障碍移给新腰，广相差的两向整目标三角距离必须实算，不把β=π代全时最大。
+[H8真九步](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md) run46414869388/job141834879577自然12:37:37完成，189trial/11154新/2028637188994ns，本链累计37。官档15378766146/1609336B/SHAfe08761d…。同独立网η.922296→.923511、κτ2.58746→2.64724反升，球−.0481186→−.0422390，π距.812042→.810010<.948960门。锚点精配三Gram/主曲率没有控制周边，0整壳资格。两代已付最坏点继续真跟踪。
 
-旧65f8 H2自然run46399051279：2空间/36742新/2341725382351ns、η.967401/κτ5.03429/宏动.795995，属已排保开腰类；[自然实返](notes/2026-11-30-r935-two-cauchy-band-changes-on-the-original-long-shoulder.md)已刊，不续。弱Codazzi原核run46404751566已10/10真/6315200ns；旧H4未启动。历史详细成本、假设与实际bad-labels均保留原notes/log，不重算。
+新H9 visible-r935-vary-the-entire-noncircular-waist-on-the-retimed-metric.yml已绑定真实37态，保持同g；[整腰支持与全相宏观](results/R935-varying-the-complete-cylindrical-waist-at-fixed-arclength-and-width.md)完整刊。37原场+10曲率谐波+角原点，真正改变整开腰和上下两完整半壳，全部六接缝同两迹；旧保开腰障碍不能直接移用。奇模保平宽但不保证全壳直径，实际全D和两球序仍测。原π值保留，水平精确支撑/斜支撑选额外相，双向完整三角实际重读并在同真见证上给两色球和目标D；新49×55独立网。新接受数与费用待自然返回。
+
+旧65f8 H2 [真最终记录](notes/2026-11-30-r935-two-cauchy-band-changes-on-the-original-long-shoulder.md)为2空间/2341725382351ns、独立η.967401/κτ5.03429，原开腰类已排不续；弱Codazzi原核10/10真/6315200ns，旧H4未启动。历史bad-labels和计费均保留notes/log，不重算。
 
 **R940B：同一单硬帽、自由下帽固定材料。** 原98类已排；[原S负K球](results/R940B-the-negative-curvature-ball-excludes-every-registration-of-the-initial-S-bend.md)只排原种形任意保H登记η≤1/5000，不排已变形态。S132真run46410896763/1空间+2图/80203991181ns；42参run46412880647真4空间+3图/42464247349ns，η≈.3533且73角K≈−1.1071的遗漏峰已登记。97角/94径公共C²场纠正原有限逆角/导数不完全同场；首run46415845875名字遮盖失败，付22011298795ns，0最终接受，仅未付部分续算。
 
