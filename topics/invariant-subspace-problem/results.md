@@ -48,6 +48,8 @@
 
 ## 新增结论
 
+- **纯证明／一般u0/c0整个原图的常数首一四次乘二次模型** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-c-zero-whole-original-quartic-times-quadratic-recovery.md)：c0给n=3/2,d=−1/2,R=2，Z=(4ND+2PD)/z唯一恢复z0=(β²+2α−36α²−24αβ)/9。真PD/24为首一α4，真−Ew/(12z0)为首一b2；恢复前ND/PD/ED/Nw/c误差逐项保。完整QQ[β]八维环境含全部根及厚度，真四点末行(α+β)/2、同m与12来源/物理单位准确保。f6f2a0fa/8561B/SHAa26b4f86，0数学执行，未称整个c0空。
+
 - **FIRST登记／一般u0/h0完整双参数十二原来源必要纯x覆盖** — [r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_common_mean_head_zero_two_parameter_twelve_source_first_8542.py)：全12真实四点N/P/mean、同m与实际分母先成；PD→d、M0/B0→b及Theta原ND桥核完整；10基+4物理支持只除真已付因子。固定3,5,6,7,8,9,10,11,0,1,2,4的QQ(x)[y]十二标签目标1，清全部实际x分母后以有限普通正乘法DAG返全部12NUM/DEN；只去同S已付纯x因子，所有未知零纤维保。源1bfc3683/30710B/SHA6ab2efd0，输入44dd9029/13365B/SHA57fd3b78，0数学预跑。
 
 - **纯证明／u0/h0整图的真实双参数恢复与全十二原来源** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-common-head-zero-complete-two-parameter-original-model.md)：F=2df−y(y−1)原PD付f，d/n/R/c全部误差显示；Theta=Y²W−2f²q(x+y)=2f²H−(2df+Y)WF返ND，Theta(−1,y)=−2y²(y−1)³付x+1。完整M0给b=cE/(32Rn²U)及误差M0/B0。真三点H/全四点D含(α+β)/2，12原N/P/mean、同Nv=−4m³与实际4物理支持全保。可选p=x+1,t=(y−1)/p两二次源也完整手核。024dea47/9890B/SHA160cd505，0程序、未称h0空。
