@@ -103,3 +103,7 @@ H本次压缩前完整逐字见父a7226bb0df838fe46d2d4add693d7b24cc3c280a，所
 ### 2026-11-30 10:11:02 UTC — R211 原输入联合高费
 
 root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整ω/μ球及Machinπ；独立BigInt筛97..2^20全部与262128大块，93近候选唯一190例外、123大候选全部严格过新阈，原2^34无限尾保留。独立256bit向外根得两费.859975122919372/.276477833994001，总1.151452956913373<1.151452957。仅新阈算术，不重旧科学目标；两README在85b5be3b5ab7badc2a69aa81d6a6c579dff1ff4b无变。
+
+### 2026-11-30 10:12:09 UTC — 保留输入的旧输出预算维护
+
+三旧regular生成摘要224708B只普通移除当前副本；原完整历史/sha/finite false/first-eight未完成状态全部保notes/2026-11-30-three-regular-trial-summaries-history.md。精确搜索并核原对象后，实际仍消费的negative-window证书明确保留；不修改源或输入，不重科学。两README在25aa1aadca305cfba78482a03bfbddfb2a57bc13无变。

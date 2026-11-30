@@ -1,14 +1,14 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:11:02 UTC。
+会话 Astra-exact-e4c2051d-20261130；更新2026-11-30 10:12:09 UTC。
 **未达 README 完成标准；持续真正闭合，不等用户回复，不以阶段报告收尾。**
 [压缩前逐字H及递归历史](https://github.com/Rogerhu12/math-research-public/blob/a7226bb0df838fe46d2d4add693d7b24cc3c280a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧域、数值球、单位、端口、mean、失败/lost/unknown及未付义务；本摘要不撤任何条件。open §1–8及各原proof仍有效。
 
 ## 执行、规则、授权
 
-已部分克隆。公开最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍不可用。根规8允许小文本GitHub接口，最新远端规则检查85b5be3b5ab7badc2a69aa81d6a6c579dff1ff4b，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每1790秒pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变化只读diff立即遵守。拒推即重取head重放循环，不force。
+已部分克隆。公开最后本地pull并核两README为4f1fba1170ef9397485e027a4960d0495e3a1c34；06:10 UTC执行环境断连，09:20复试仍不可用。根规8允许小文本GitHub接口，最新远端规则检查25aa1aadca305cfba78482a03bfbddfb2a57bc13，root/topic blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API不冒充pull；真实CI每1790秒pull并核规则。恢复先保本地R153旧draft，再pull --rebase核diff/消重复。每次pull且至少每小时核两README，变化只读diff立即遵守。拒推即重取head重放循环，不force。
 私库最后本地pull7a07832a48d7e75ace2736e62503a247d5454519；09:20 API核a8d5fc086366f63533dd5b7c566d7ddec64b57f5，根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a无变，QUEUE仍本会话/2026-11-30进行中（原认领55170193ecd37366867d3c54dd0566f38c55d5ff）。10:20前复试执行并核私库。令牌只临时CLI，未落盘。
-旧成功科学目标禁重；只准同字节carrier恢复/只读完整log。只入源/参数/run/SHA，不入可重算输出/artifact/release。topic<200000000B、H<10000B、open<30000B、MD<100000B。9:48完整树199949788B；已普通删4份pilot 676837B和两旧weight摘要119066B，全部原身份/false状态及历史链接保notes两份history，继续核余量。
+旧成功科学目标禁重；只准同字节carrier恢复/只读完整log。只入源/参数/run/SHA，不入可重算输出/artifact/release。topic<200000000B、H<10000B、open<30000B、MD<100000B。9:48完整树199949788B；已普通删4份pilot 676837B和两旧weight摘要119066B，全部原身份/false状态及历史链接保notes两份history，另普通删三旧regular trial摘要224708B，完整历史见notes/2026-11-30-three-regular-trial-summaries-history.md；negative-window实际输入不动，继续核余量。
 
 ## 同一对象与最终验收
 
