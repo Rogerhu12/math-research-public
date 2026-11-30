@@ -384,3 +384,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1084：原点的不同惯性权重、完整 norm 核当地条件及遗漏圈限制（2026-11-30）
 
 同一完整旧P_R的任意非平凡惯性坐标a_i有h_i=v_p(a_i)。若两个标定坐标至少一为单位，真实χ点的ϖ阶恰Σp^h_i+1；原逐圈H_i给非零首项，适用于最低阶p而无φ(n)>r+1限制，faithful真实点秩1。允许遗漏圈时，D=kerNorm的实际x-Kummer像恰e_iH_f+d_iH_tr，e_i=p^(j−h_i)、d_i=p^h_i，由重复block及全当地群阶求出。保护第二真MW方向Q的混合中心为零后，原MS对偶Z给p^kξ_j capitulate⇒p^k a₂∈(a₁)。这只在a₁=0、a₂单位时保全该原循环Sha子群，不宣称任意部分惯性域wholeWC注入。 [完整证明](results/R1084-unequal-inertia-in-the-original-old-character-points.md)。
+
+### R1084：同一原点的两塔低层相同，高层的整个 WC 限制核可精确计算（2026-11-30）
+
+同R的两mixed行选为(1,−1)/(1,0)，两全单位方向a₂=1及1−p^h t在j≤h给完全相同的C_j。对第二塔Y=P−p^h tX、n=p^j，原真MW饱和性和全部faithful点秩给实际图格M_C≅J_k⊕M′，k=max(0,j−h)、J_k={a∈Z_p[G]:aug(a)∈p^k}，嵌入为av+(p^h t/n)aug(a)resX。真实norm为p^kP+nM′；完整H¹(G,M_C)=Z/p^k识别整个WC限制核为< p^h ξ_j >，第一塔核0。两塔复合对各塔是阶p^(j−h)的处处未分歧扩张；原包到共同C_h的迹相同，但嵌复合再norm必须乘该相对次数，差为−p^j tX。 [完整证明](results/R1084-equal-lower-fields-and-the-exact-whole-restriction-kernel.md)。
