@@ -177,3 +177,5 @@
 - [POSSECANT：实际正侧有限差分能量、原selected height与全UP唯一性](results/R150-nonlinear-true-positive-secant-energy-and-selected-height-uniqueness.md)。直接两真实物理角/mean比较，无平均图替代。
 
 - [POSCONTINUATION：原残差段的真实无限维正侧局部族与原cut准入](results/R150-nonlinear-actual-selected-positive-residual-continuation-and-true-cut-admission.md)。统一度/端tame/内点8196阶，g_b≠0故非恒定；未授t=1、负腰或closed family。
+
+- [R151：原正侧残差段直到三个明确低门的真实连续分支](results/R151-positive-residual-continuation-to-three-explicit-low-gates.md)：全t高cut解析/H8193自动准入，去掉全体A³和高导爆炸障碍；要么t=1，要么新低体范数、原terminal A³或真实低cut之一碰界，实际选择仍待。

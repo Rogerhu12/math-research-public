@@ -171,3 +171,5 @@ RULED/FLATRIMS/CAPINVERSE/SMOOTHFINITE/COLLISION完整scope见证明，尚无共
 主联合原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/两regular caps及最终固定metric闭嵌入geometry必须同解完成。持续解实际未付接口，不能以局部族、无穷小、有限共值或阶段报告收尾。
 
 WEIGHTEDDUAL已付真三源KH2.89/KL97.24/Kmean5.261和全腰11921J+.215Fc+.03241B。ENDPOINTTAME真全R端tame；POSSECANT真选定height唯一；PCONT原残差(1−t)局部真正族、真cut8196阶付SCAP3/H8193，g_b≠0故非恒定；t=1仍未付。SECONDORDER仅二阶jet；CONTINUOUSMOMENT/AIRYRADIAL全连续控制和PDORETURN反奇偶抵消均有完整proof，尚未授finite闭族。
+
+R151已将原正侧残差全段的停止原因缩为三个实际低门：893A0+80角导A0+4500mean≤1.10e−5、terminal A³≤9e−10、真实cut γA0≤1e−9/128；全段高cut与高导爆炸已排除。仍须证明三门在t=1前严格保持，及负腰/全闭合。

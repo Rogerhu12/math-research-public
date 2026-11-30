@@ -5,7 +5,7 @@
 
 ## 已读规则和完整历史
 
-公开部分克隆并实际pull到f07e102c8e1b3596c0ebb4ce29c955ea598a3d13；两README相对0ad3c0a3713b95c86c88c76a7a90982a867481ad无变化，已完整读。私库根已读并逐pull核至7a07832a48d7e75ace2736e62503a247d5454519；QUEUE已55170193ecd37366867d3c54dd0566f38c55d5ff改为本会话/2026-11-30进行中。每次pull且至少每小时核两根及topic，变则只读diff。子代理显式gpt-6.2-astra/ultra；终端git单条结论单推、NFF立即pull --rebase再推；不force、不保存令牌。
+公开部分克隆并实际pull到a3a3997f94660957e6450ff2a0a892f248309877；两README相对0ad3c0a3713b95c86c88c76a7a90982a867481ad无变化，已完整读。私库根已读并逐pull核至7a07832a48d7e75ace2736e62503a247d5454519；QUEUE已55170193ecd37366867d3c54dd0566f38c55d5ff改为本会话/2026-11-30进行中。每次pull且至少每小时核两根及topic，变则只读diff。子代理显式gpt-6.2-astra/ultra；终端git单条结论单推、NFF立即pull --rebase再推；不force、不保存令牌。
 前会话完整H/open/log和所有递归历史保在[接手前固定提交](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)。旧球/域/单位/mean/ports/SHA、失败/lost/unknown和每个未付门保持；成功旧目标不重跑，宽界不称奇异。topic接手实核199729910B；上限200000000B，H<10000B/open<30000B/MD<100000B。只入源/参数/run/SHA，不入可重算输出。新笔记见notes/2026-11-30-e4c2-takeover.md。
 
 ## 对象和总验收
@@ -48,3 +48,5 @@ RULED/FLATRIMS body固定metric/held>.1795/body reach≥.10，两moving rims已�
 - NEGSIGNEDDAMP原1/200全summary50621B/SHA238a8515复核；新θ=exp[−.008(1−e^-2x)]用Kr>59.1035吸收完整Airy误差，保旧E7–10。真joint腰<15.85、WPL<7.83、strong cut<1.36、preJ高<.0262 strong/15.50 weak。真实wholehigh/96 Schur仍待。
 
 - POSSECANT真UP两actual场不平均外图，保原selected-height准入；λ>.428、真物理端flux≤−.20Y²+(.007FB+37DB+21DC)²，E_b≤4.68J_b+1.54√wR(37DB+21DC)+微小source项。同全root/source/真端数据唯一，尚非存在/t=1。
+
+- R151：正侧原残差连续分支到t=1或三个明确低门真实碰界；全段高cut解析/H8193及uniform H6已付，旧全体A³/高导爆炸不再是停止理由。实际三门是否保持至1、全负腰/closed仍未付。
