@@ -99,3 +99,5 @@
 - [R993 Two preloaded curvature intervals, both real lower shoulders on a finite bridge, and the full lower rims of one macroscopic thick shell](R993-two-preloaded-curvature-intervals-and-both-real-lower-shoulders-of-one-macroscopic-thick-shell.md)：已证明其正文范围，非全任务完成。
 
 - [R1022 A moving full convex outside, a fixed long axial grip, and both marked shoulders on one macroscopic torus](R1022-a-moving-full-convex-outside-and-two-marked-shoulders-on-one-macroscopic-torus.md)：已证明其正文范围，非全任务完成。
+
+- [R1024 A uniform three-entry metric bound on both complete cardinal cap disks](R1024-three-Gram-entries-on-both-complete-cardinal-cap-disks.md)：已证明其正文范围，非全任务完成。
