@@ -377,3 +377,5 @@
 - [R1177](R1177-two-prescribed-rigid-collars-disagree-at-a-real-parabolic-arc-and-an-exact-spatial-return-crosses-the-sector.md)：真实C²双刚领冲突/短场重排面积floor，另非刚全turn负V半周精确；自由全场仍续。
 
 - [R1182](R1182-uniform-star-support-reduces-the-returning-two-cap-sphere-to-its-true-focal-curvatures.md)：同场全相star支持>.94，整signed tube归结实际全II；mixed与曲率数值结论仍待。
+
+- [R1179](R1179-exact-material-area-the-normalized-two-sided-tube-and-free-spatial-shape-controls-on-the-macroscopic-R1165-sphere.md)：同原g精确材料面积/真握/全管与自由空间小邻域，最终剪切及1ppm未付。
