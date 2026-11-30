@@ -33,11 +33,15 @@ for(const table of Object.values(spec.comparison)){
 const make=C.bindings(K,P,F,fit,raw,fit.actual);
 const x=C.correlatedLevel(K,make,fit,nt,nu,ids,Infinity,1);
 if(!(x.lower>0)||!x.lower_cell||!ids.has(x.lower_cell[0]))throw Error('No genuine interval lower witness');
-const receipt={kind:fit.kind,target:fit.target,reference:fit.reference_archive,
+const tw=require('./3f95_short_toroidal_two_time_witness.cjs');
+// In addition to the real observer's radius choices, keep the exact R369
+// contact radius, which is a valid probe for every annular fit of this family.
+const anyMetric=tw.bounds(K,make(nt,2048),nt,2048,new Set([...ids,611]));
+const receipt={two_times_same_material_vector:anyMetric,kind:fit.kind,target:fit.target,reference:fit.reference_archive,
  field:fit.fitted_archive,coefficient:fit.fitted_coefficient,fitted_packet:sha(fr),spectral_receipt:sha(sr),
  donor:sha(bytes),spectrum_grid:[nt,nu],sampled_radii:[...ids],certified_point:x.lower_cell,
  relative_spectral_error_strictly_above:K.ball(x.lower,x.lower)[0],
- source:sha(read(__filename)),kernels:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram'].map(
+ source:sha(read(__filename)),kernels:['arch_bounds','incoming_bounds','fitted_bounds','correlated_gram','two_time_witness'].map(
   v=>sha(read(require.resolve('./3f95_short_toroidal_'+v+'.cjs'))))};
 const json=JSON.stringify(receipt)+'\n';fs.writeFileSync(out,json,{flag:'wx'});
 console.log(JSON.stringify({stage:'true_fitted_96_point_lower_for_composite_torus',...receipt,receipt:sha(json)}));
