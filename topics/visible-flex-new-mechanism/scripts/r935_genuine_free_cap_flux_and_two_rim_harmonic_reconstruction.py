@@ -78,10 +78,10 @@ def build_radius(S,params):
     return C
 
 
-def free_routes(S,params,profiles,limits):
-    C=build_radius(S,params)
-    fact=radial_certificate(C.r,params['depth'])
-    A=OpenFields(C,params['cells'],params['modes'],params['quadrature_order'],params['quadrature_angles'],0)
+def free_routes(S,params,profiles,limits,C=None,fact=None,A=None):
+    if C is None:C=build_radius(S,params)
+    if fact is None:fact=radial_certificate(C.r,params['depth'])
+    if A is None:A=OpenFields(C,params['cells'],params['modes'],params['quadrature_order'],params['quadrature_angles'],0)
     global_axis=bool(np.all(C.o==0.))
     # Height translations are independent of the origin. A constant angular end change is a common-axis yaw only on the world axis.
     free=A.opt.copy();free[1]=free[1] if global_axis else 0.

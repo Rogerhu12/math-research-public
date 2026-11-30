@@ -53,7 +53,7 @@ class Fields:
             g=np.stack((base,np.full_like(base,1/self.length)),axis=1)
             h=np.stack((bt,np.zeros_like(bt)),axis=1)
             rhs=ay.T@g+ap.T@h
-            coeff=np.linalg.solve((stiff+stiff.T)/2,-rhs);self.coef.append(coeff)
+            coeff=self.weighted_solve(j,stiff,rhs,ay,ap);self.coef.append(coeff)
             gy=g+by@coeff;gp=h+bp@coeff
             def energy(i,k):
                 return np.sum((gy[:,i]*A[:,0,0]+gp[:,i]*A[:,1,0])*gy[:,k]+
@@ -61,6 +61,8 @@ class Fields:
             self.capacity.append(float(energy(1,1)));self.flux.append(float(energy(0,1)))
         if not np.isfinite(self.capacity).all() or min(self.capacity)<=0:raise ArithmeticError('nonpositive discrete capacity')
         self.opt=np.array([(2*np.pi-self.flux[0])/self.capacity[0],-self.flux[1]/self.capacity[1]])
+    def weighted_solve(self,j,stiff,rhs,ay,ap):
+        return np.linalg.solve((stiff+stiff.T)/2,-rhs)
     def geometry(self,y,p):
         r=self.C.r;R=r.values(y,p);ry=r.values(y,p,1);rp=r.values(y,p,0,1)
         D,_,_,m,_=self.C.F.radial_data(y)
