@@ -328,11 +328,12 @@ def run(o):
                 chosen=list(tail.candidate_directions(models,jets,obs,windows,selected="overlay-16-rms22"))
                 if len(chosen)!=1:raise ArithmeticError("Original full physical RMS seed is absent")
                 all_models=models+[latitude];all_jets=jets+[fixed.physical(latitude,x)]
+                policy=next((k for k in ("nine","union") if "-"+k+"-" in saved["choice"]),None)
                 extras=[]
                 if "-sites-" in saved["choice"]:
                     site_module=fixed.load("3f95_r262_ascending_material_hotspots")
-                    extras,_=site_module.directions(fixed,all_models,all_jets,obs+[dense])
-                policy=next((k for k in ("nine","union") if "-"+k+"-" in saved["choice"]),None)
+                    extras,_=site_module.directions(fixed,all_models,all_jets,obs+[dense],
+                                                   common_peak=max(q["gram"] for q in obs+[dense]) if policy=="union" else None)
                 observed_before=obs+[dense]
                 normalized=absolute.normalization(observed_before) if policy else observed_before
                 d,_=lowrank.options((fixed,tail.curvature,opt),all_models,all_jets,normalized,guard,
@@ -382,7 +383,8 @@ def run(o):
             all_models=models+[latitude];all_jets=jets+[dense_jets];all_old=old+[dense]
             extra=[];prefix="latitude16"
             if sites is not None:
-                extra,site_report=sites.directions(fixed,all_models,all_jets,all_old)
+                extra,site_report=sites.directions(fixed,all_models,all_jets,all_old,
+                                                   common_peak=max(q["gram"] for q in all_old) if o.absolute_peak=="union" else None)
                 prefix+="-sites"
                 source.emit("true_marked_physical_covectors",parent=history[-1]["field"],sites=site_report)
             if o.absolute_peak:
