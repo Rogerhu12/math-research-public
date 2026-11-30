@@ -1,0 +1,192 @@
+name: Rank2 actual terminal publication during executor outage
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rank2-sha-terminal-publication.yml"
+      - "topics/rank2-sha-infinitely-many-p/ci/terminal-publication-request.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rank2-sha-terminal-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      RANK2_TERMINAL_TOKEN: ${{ secrets.MR_TOKEN }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - name: Pull both partial repositories and publish each complete proof with native Git
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, datetime, hashlib, json, os, pathlib, re, subprocess, urllib.request
+          TOPIC="topics/rank2-sha-infinitely-many-p"
+          SESSION="Astra-rank2-Sha-0b097461-20261127"
+          REPO="Rogerhu12/math-research-public"
+          DEFAULT_BATCH=[{"id":"weight-four-two-sign-order-and-the-auxiliary-miller-ray","path":"results/R1082-weight-four-two-sign-order-and-the-auxiliary-miller-ray.md","blob":"015bb9c756822bbc174ce78e59dc9a1c34663c69","message":"Control both physical weight-four signs on the original Miller ray","summary":"证同一原Miller辅助射线能指定真权四迹，保全非幂与P本原，并得两符号good Hecke整像与实际未分歧H¹阶。","log":"保完整原辅助射线、固定点Kummer、7处非幂与真实两符号格；局部商明定为H¹_ur而非整个H¹。原中央周期非零仍待。"},{"id":"r1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient","path":"results/R1084-simultaneous-vanishing-of-the-first-earlier-singular-coefficient.md","blob":"536e5fc92e660ac05d5612d99cf51e700a866504","message":"Kill the first earlier singular coefficient by one second-block choice","summary":"每个去一标群给负号有限测试，完整中心交换子保持Wsmall全轨与旧校准；同一新R1使全部原早行整除y³，故j≤n−2。","log":"根核先在未冻结平移的D上取元素、再用交换子同时固定整个Wsmall的次序与全深度2单位。此结论按新选R1成立，没有推出j≤1。"},{"id":"singular-transpose-of-the-original-inverse-miller-value","path":"results/R1082-singular-transpose-of-the-original-inverse-miller-value.md","blob":"89378e69107f79d921b61f32e698bfd1cdf2703b","message":"Transpose the complete finite Miller value into a physical Bockstein","summary":"完整Miller有限值指定一条全域strict参考伴类的真实奇异留数；其物理权四连接像只在原q非零，并保实际a_q(h1)/p单位。","log":"根核所有旧Cartier对偶类的标量分离、Poitou–Tate改变局部条件及原Frobenius/tame关系；没有把这条指定奇异类当作原Euler系统。"},{"id":"original-miller-milnor-symbol-and-the-fixed-mordell-weil-regulator","path":"results/R1082-original-miller-milnor-symbol-and-the-fixed-mordell-weil-regulator.md","blob":"55ec951e6dc320d412d2ff8975a7b566f5f95a2c","message":"Identify the full Miller symbol with a fixed Mordell-Weil regulator","summary":"各预定深度以一素数同时清除全部其他局部杯；原全轨道Milnor符号等于固定有理点调节子，比例是真Weil配对唯一单位。","log":"根亲读Milne ADT I.4 Theorem4.10含全体地方的情形；Sah与实际affine域给全深H²局部注入，不除p域次数。保CH²乘积及Hochschild–Serre符号。"},{"id":"original-miller-leray-class-on-the-weight-four-middle-grade","path":"results/R1082-original-miller-leray-class-on-the-weight-four-middle-grade.md","blob":"7ac014d163f90ae4dae7248d0706244d1e458796","message":"Transport the original geometric Miller class to the physical weight-four middle grade","summary":"全除点推前扭子与原符号给X上的H³，q留数是真Pic⁰/n类；两退化箭与原Iwahori中间商在模p送入原h1、Wp负分量。","log":"根核全轨corestriction、Chow–Künneth投影、真正有限域留数和原(58)的geometric/arithmetic中间商；只得模p比较，原中央周期非零仍待。"}]
+          COMPACT_HANDOFF="# 交接\n\n会话：Astra-rank2-Sha-0b097461-20261127。**主目标未完成，持续研究，不等回复。**\n\n## 目标与执行\n\n固定E/Q、rank≥2，对无穷不同p证明整个通常Sha[p∞]有限；固定有限族可鸽巢。有限p、变曲线、条件桥及局部/残余比较均不算。完整证明逐条独立提交立即推；非FF和ref锁竞争立即真pull --rebase再推，禁止force。两库至少每小时及发表前真pull，四README有变只读差异立即遵守，真实读点记下。根12不加批准门；根16新代理gpt-6.2-astra/ultra/fork:none。根独占refs/H/open/log/index。令牌只CLI临时环境，禁文件、提交、日志与回复。\n\n数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户未完成jobs≤20；不留可重算输出。H<10000B、每MD<100KB、topic<200MB。私库QUEUE已核仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。\n\n[上一完整H逐字归档](HANDOFF-before-actions-terminal-publication-20261130.md)，含全部前档、旧门与真实读点；[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。归档不代表解决，不重做已登记结论。\n\n## 最后成功真实拉取\n\n<!-- RULE_RECEIPTS_BEGIN -->\n等待本次终端真实回执。\n<!-- RULE_RECEIPTS_END -->\n\n本地/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}均为blob:none/单main/depth1024/cone+sparse-index。2026-11-30 22:00 UTC再次观测本地执行端离线，原73153重推已由API核实成功提交593fb048132b7a382e7ddebcca38d2db670c1e72。只读API不称pull。根8故障期用小文本建立本课题Actions终端发表入口，随后每个结论由CI真实两库pull、README比较、commit/push；分别记实际作用域，不冒称本地工作树同步。恢复后补本地pull。根工具稿在scratch，代理新稿另有不可变小文本blob。\n\n## E137：完整周期门仍未付\n\nE137:y²=x³−137²x，rank≥2已证。D4用p≡627mod137^e、χ137(p)=−；proper用p67mod168、χ137(p)=+，再取(5/p)=−。两射线不可混。D4固定K/h/z*的全ell+1标记二阶Σh log²非零仍欠；proper bad⇒B_(p−4)=0及v_p(u1)≥2，所需v_p(u1)=1未付。全短权、−411环、−685p genus、17包、U2和原137完整有号残余和保旧档。\n\n原D137=divF、H=(J−J⁻¹)D′及全Miller轨道均固定。U49/U17真非幂；原q115mod168、χ137(q)=−、q≡−1modp^a保7唯一vertex与固定P*本原。完整Weil转置、全p²轨norm、study strict、额外good残数、原β_h=β_X+c_h cup Z已付。Gaussian对角cup全消，物理off非零即全秩，不能用残余表示同构替具名几何比较。\n\n全Hecke–Miller对应保p(p+1)循环目标及唯一E[p]回边；SS规范微分恢复完整有号质量。CM标的第二同源intersection给原三次收缩全和=g′137/p²。逐标三次项非零不推出该全和非零。\n\n原h1物理整格由Liu/Caruso全忠实及未除Frobenius迹排除模p² Gaussian二扭；在整个Gaussian分点塔上惯性首层全反线性、第二层含完整SL₂主同余核。原中央周期仍未知。新辅助射线/奇异转置/固定点调节子/真正Leray中间商的逐条已推范围见下；模p比较或高阶调节子不冒充u1非零。\n\n## E389：通常条件与原R0行\n\n固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的全usual核Xi平面、全WC核杀n；纯轴与第一chart全付，反向原先选R0完整局部仍欠。\n\n真完整积分轨/原整点格、第一轴norm及全部finite first testers已付。compact v0的整个轨为compact Selmer，只有augmentation倍数是真点。系数E[n]上xyA usual⇒corA=0；B>m不能外推，真反例res(v0)满足yA=0、corA=nX1精确阶p^(B−m)。I/I²系数仅Z/p^min(B,m)。\n\n全split transvection的实际单圈core可指定X1方向，完整新奇异数组仍保；强freeze整个C0 compact orbit给第一轴full usual类及augmentation真点。rank-two Frobenius两伴随位的整局部反射给整类唯一除p^b，新奇异JP仍存。同圈D₂给三行(P,0)、(U,JP)、(0,J⁻¹U)。\n\n真实单/双/三分裂圈的整导数生成整个relaxed群环模。三保护槽精确交替矩阵为[[0,0,y],[0,0,x],[-y,-x,0]]；高mixed usual类与整norm行不消原R0。原完整反向投影=y·unit·e；有限/横截早行有同一ann指数j，仅j≤1才给残余反向usual。原选择必须Wsmall同场，不可追溯替换先前whole-C0 freeze。\n\nrank-two单圈各层全WC核由负分歧D₂类生成，原usual限制单射；部分分歧域全核=旧正usual核⊕新负分歧核。已推593fb048保全精度成本。新transvection单循环两usual方向、小合成域的真norm-kernel格/全Sha0/原p²上层核稿在继续；依赖未推时不称公开已证。单次unequal-depth cap达到域次数本身不矛盾，已排norm-square的局部交换假矛盾。\n\n## 其它未闭输入\n\nE389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open与归档。完整生产门未PASS，再执行须Actions预查任务数并保原输入、脚本/参数/run/哈希。\n\n## 本轮已核并逐条发表\n\n"
+          EXPECTED={
+           "public":{"README.md":"99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",TOPIC+"/README.md":"2f3b3c9264fbba8189f85716e68f768830e921bc"},
+           "private":{"README.md":"1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a",TOPIC+"/README.md":"452d0127a4c3879807d70550d3eafd46c8fac642"}
+          }
+          token=os.environ.get("RANK2_TERMINAL_TOKEN","")
+          if not token: raise RuntimeError("The existing MR_TOKEN secret is unavailable")
+          env=dict(os.environ)
+          env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",
+           GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+token).encode()).decode(),
+           GIT_TERMINAL_PROMPT="0")
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/("rank2-terminal-"+os.environ["GITHUB_RUN_ID"])
+          root.mkdir(parents=True,exist_ok=True)
+          def now(): return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+          def run(args,cwd=None,check=True):
+           p=subprocess.run(args,cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+           if check and p.returncode:
+            safe=(p.stdout+"\n"+p.stderr).replace(token,"[redacted]").replace(env["GIT_CONFIG_VALUE_0"],"[redacted]")
+            print(safe[-16000:],flush=True)
+            raise RuntimeError("Git operation failed: "+str(p.returncode)+" "+args[0])
+           return p
+          def git(kind,*args,check=True): return run(["git","-C",str(root/kind),*args],check=check)
+          for kind,name in [("public","math-research-public"),("private","math-research")]:
+           run(["git","-c","maintenance.auto=false","clone","--filter=blob:none","--sparse","--single-branch","--no-tags","--depth=512","--no-checkout","--branch","main","https://github.com/Rogerhu12/"+name+".git",str(root/kind)])
+           git(kind,"sparse-checkout","init","--cone","--sparse-index")
+           git(kind,"sparse-checkout","set",*([TOPIC] if kind=="public" else []))
+           git(kind,"checkout","--quiet","main")
+           git(kind,"config","user.name",SESSION)
+           git(kind,"config","user.email","math-research-agent@local.invalid")
+           git(kind,"config","maintenance.auto","false")
+           git(kind,"config","gc.auto","0")
+          last={}
+          def pulls():
+           for kind in ("public","private"):
+            git(kind,"pull","--rebase","--no-stat","origin","main")
+            base=git(kind,"rev-parse","FETCH_HEAD").stdout.strip()
+            stamp=now()
+            actual={}
+            for path,wanted in EXPECTED[kind].items():
+             actual[path]=git(kind,"rev-parse",base+":"+path).stdout.strip()
+             if actual[path]!=wanted:
+              print("RANK2_RULE_CHANGE "+json.dumps({"repo":kind,"head":base,"path":path,"old_blob":wanted,"new_blob":actual[path]},ensure_ascii=False),flush=True)
+              if kind=="public":
+               old=git(kind,"cat-file","-p",wanted,check=False)
+               if old.returncode==0:
+                new=git(kind,"show",base+":"+path).stdout
+                import difflib
+                print("".join(difflib.unified_diff(old.stdout.splitlines(True),new.splitlines(True),fromfile="previous/"+path,tofile="current/"+path)),flush=True)
+              raise RuntimeError("Changed author rules require reading and applying their actual difference")
+            last[kind]={"head":base,"utc":stamp,"readme_blobs":actual}
+            print("RANK2_ACTUAL_TERMINAL_PULL "+json.dumps({"repo":kind,**last[kind],"scope":"this Actions partial working tree"},ensure_ascii=False),flush=True)
+           q=git("private","show",last["private"]["head"]+":QUEUE.md").stdout
+           row=[x for x in q.splitlines() if chr(96)+TOPIC+chr(96) in x]
+           if len(row)!=1 or "进行中（"+SESSION+" / 2026-11-27）" not in row[0]:
+            raise RuntimeError("The actual private QUEUE assignment changed")
+           return last
+          pulls()
+          base=root/"public"/TOPIC
+          request=base/"ci"/"terminal-publication-request.json"
+          batch=json.loads(request.read_text())["conclusions"] if request.exists() else DEFAULT_BATCH
+          if not isinstance(batch,list) or not batch: raise RuntimeError("No publication text supplied")
+          def readblob(sha):
+           if not re.fullmatch("[0-9a-f]{40}",sha): raise ValueError("Invalid blob id")
+           req=urllib.request.Request("https://api.github.com/repos/"+REPO+"/git/blobs/"+sha,
+            headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","User-Agent":"rank2-terminal-text-publication"})
+           with urllib.request.urlopen(req,timeout=60) as response: obj=json.load(response)
+           if obj.get("encoding")!="base64": raise ValueError("Unexpected Git text encoding")
+           data=base64.b64decode(obj["content"])
+           if hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=sha:
+            raise ValueError("Git blob identity did not match")
+           if len(data)>=100000 or b"\0" in data: raise ValueError("Expected small UTF-8 proof text")
+           return data.decode("utf-8")
+          def write(path,text):
+           raw=text.encode("utf-8")
+           if len(raw)>=100000 or (path.name=="HANDOFF.md" and len(raw)>=10000): raise ValueError("Markdown size rule")
+           path.parent.mkdir(parents=True,exist_ok=True)
+           path.write_bytes(raw)
+          def append(path,text): write(path,path.read_text().rstrip()+"\n\n"+text.strip()+"\n")
+          def archive_once(path,name):
+           dst=path.parent/name
+           old=path.read_text()
+           if dst.exists() and dst.read_text()!=old: raise ValueError("Archive name already has different text")
+           if not dst.exists(): write(dst,old)
+           return old
+          def receipts():
+           return "\n".join([
+           "公开："+last["public"]["utc"]+"，main "+last["public"]["head"]+"。",
+           "私库："+last["private"]["utc"]+"，main "+last["private"]["head"]+"。",
+           "四README blob："+", ".join([*last["public"]["readme_blobs"].values(),*last["private"]["readme_blobs"].values()])+"。"
+           ])
+          def update_h():
+           h=base/"HANDOFF.md"
+           s=h.read_text()
+           marker="<!-- RULE_RECEIPTS_BEGIN -->\n"+receipts()+"\n<!-- RULE_RECEIPTS_END -->"
+           if "<!-- RULE_RECEIPTS_BEGIN -->" in s:
+            s=re.sub(r"<!-- RULE_RECEIPTS_BEGIN -->[\s\S]*?<!-- RULE_RECEIPTS_END -->",lambda m:marker,s)
+           else:
+            s=s.rstrip()+"\n\n"+marker+"\n"
+           write(h,s)
+          def logline(item,retry=False):
+           text=(now()+"｜"+SESSION+"："+("推送竞争后立即两库真pull --rebase重推。" if retry else item["log"]+" "))
+           text+="真实公开pull "+last["public"]["head"]+"（"+last["public"]["utc"]+"）；私库 "+last["private"]["head"]+"（"+last["private"]["utc"]+"）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。"
+           append(base/"log.md","- "+text)
+          for item in batch:
+           for key in ("id","path","blob","message","summary","log"):
+            if not isinstance(item.get(key),str) or not item[key]: raise ValueError("Missing conclusion field "+key)
+           if not re.fullmatch(r"results/R[0-9]+-[A-Za-z0-9-]+\.md",item["path"]): raise ValueError("Unexpected result path")
+           proof=readblob(item["blob"])
+           pulls()
+           target=base/item["path"]
+           if target.exists():
+            if target.read_text()!=proof: raise ValueError("A different proof already occupies "+item["path"])
+            print("RANK2_ALREADY_PUBLISHED "+json.dumps({"id":item["id"],"head":last["public"]["head"]}),flush=True)
+            continue
+           if git("public","status","--porcelain").stdout.strip(): raise RuntimeError("Unexpected changes before one conclusion")
+           h=base/"HANDOFF.md"
+           if not (base/"HANDOFF-before-actions-terminal-publication-20261130.md").exists():
+            archive_once(h,"HANDOFF-before-actions-terminal-publication-20261130.md")
+            write(h,COMPACT_HANDOFF)
+            append(base/"log.md","- "+now()+"｜"+SESSION+"：本地执行端离线时，依根规矩2/8/13新增.github/workflows/rank2-sha-terminal-publication.yml，专供本课题小文本结论的真实终端pull/rebase/push。API仅建立小文本入口；本次及随后研究结论逐条由公开Actions终端发表。原H逐字正常归档，所有旧门保留。")
+           op=base/"open.md"
+           if len(op.read_bytes())>=28000:
+            name="OPEN-before-terminal-"+item["id"]+"-20261130.md"
+            old=archive_once(op,name)
+            intro=old.split("## 本卷新结论",1)[0].rstrip()
+            write(op,intro+"\n\n[本卷此前完整新增记录]("+name+")，逐字正常分卷；原证明与未闭门不改。\n\n## 本卷新结论\n")
+           for path,heading in [(base/"results.md","# 已证结论"),(base/"notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md","# R1051–R1100 证明续索引")]:
+            if len(path.read_bytes())>=97000:
+             name=path.stem+"-before-"+item["id"]+"-20261130.md"
+             archive_once(path,name)
+             write(path,heading+"\n\n[此前完整记录]("+name+")。正常分卷，保全部相对证明链接。\n")
+           write(target,proof)
+           entry="已证明："+item["summary"]+" [完整证明]("+item["path"]+")。"
+           append(base/"results.md",entry)
+           append(base/"open.md",entry)
+           append(base/"notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md",entry.replace("]("+item["path"]+")","](../"+item["path"]+")"))
+           append(h,"["+item["id"]+"]("+item["path"]+")："+item["summary"])
+           update_h()
+           logline(item)
+           if sum(p.stat().st_size for p in base.rglob("*") if p.is_file())>=200000000:
+            raise ValueError("Topic size limit")
+           git("public","add","--",TOPIC)
+           git("public","commit","-m",item["message"])
+           while True:
+            pushed=git("public","push","--porcelain","origin","HEAD:refs/heads/main",check=False)
+            if pushed.returncode==0:
+             head=git("public","rev-parse","HEAD").stdout.strip()
+             print("RANK2_PUBLICATION "+json.dumps({"id":item["id"],"commit":head,"proof_blob":item["blob"],"read_points":last,"utc":now()},ensure_ascii=False),flush=True)
+             break
+            detail=pushed.stdout+"\n"+pushed.stderr
+            if not any(s in detail for s in ("non-fast-forward","fetch first","cannot lock ref","failed to update ref")):
+             print(detail.replace(token,"[redacted]")[-12000:],flush=True)
+             raise RuntimeError("Native push failed for a reason other than concurrent main movement")
+            pulls()
+            update_h()
+            logline(item,True)
+            git("public","add","--",TOPIC)
+            git("public","commit","--amend","--no-edit")
+          print("RANK2_TERMINAL_BATCH_COMPLETE "+now(),flush=True)
+          
+          PY
