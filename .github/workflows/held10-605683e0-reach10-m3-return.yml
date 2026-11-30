@@ -1,4 +1,4 @@
-name: Read the actual moderate threefold closed-port continuation and full weighted tail Newton
+name: Diagnose the actual frozen M3 refinement coordinates and full original Newton fields
 on:
   push:
     paths:
@@ -29,7 +29,7 @@ jobs:
         with:
           script: |
             const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
-            for(const [id,run,folder] of [[15377906510,46413515527,'actual-joint'],[15378161205,46413515527,'actual-disk'],[15376988753,46405095709,'fullweighted'],[15377367779,46412233675,'fixed-jac']]){
+            for(const [id,run,folder] of [[15374567249,46412233675,'initial'],[15376015905,46412233675,'J1'],[15374187858,46412233675,'P1'],[15374674149,46412233675,'J2'],[15377036337,46412233675,'P2'],[15377367779,46412233675,'J6'],[15377208919,46412233675,'J7']]){
               const key={...context.repo,artifact_id:id};
               const {data:meta}=await github.rest.actions.getArtifact(key);
               if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
@@ -40,22 +40,23 @@ jobs:
               fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
               console.log(id,run,sha);
             }
-      - name: Read complete scientific returns without rerunning the original solvers
-        shell: python
+      - name: Inspect original coordinate bits, repeated physical nodes, and complete parameter vectors
         run: |
-          import gzip, json, os
+          python -m pip install numpy
+          python - <<'PY'
+          import json,os
           from pathlib import Path
-          tmp=Path(os.environ['RUNNER_TEMP'])
-          def find(folder,file='return.json'):
-              return next((tmp/folder).rglob(file))
-          def get(folder,file='return.json'):
-              return json.loads(find(folder,file).read_bytes())
-          cap=get('actual-disk');j=get('actual-joint');p=get('actual-joint','run.json');raw=p['raw_return']
-          assert cap['height']==j['height']
-          print('JOINT-G',json.dumps(dict(G=j['G'],delta=j['frozen_profile']['delta'],RMS=raw['rms'],nodes=raw['nodes'],BC=p['prefix_audit']['physical_bc_max'],metric=p['prefix_audit']['metric_l1'],core=raw['core_summary']['coefficients'][:6],H=j['height'][:6],raw_sha=raw['sha256'],disk_sha=cap['state_sha256'],disk=cap['audit'],outer=p['actual_outer_checks'])))
-          w=get('fullweighted')
-          print('FULL-SCALE',json.dumps({k:v for k,v in w.items() if not isinstance(v,(dict,list))}))
-          q=json.loads(gzip.decompress(find('fullweighted','packet.json.gz').read_bytes()))
-          print('FULL-PACKET',json.dumps({k:q['response'].get(k) for k in ('failed','lastIteration','converged','residual','normalizedResidual','minA','minD')}))
-          step=get('fixed-jac')['complete_original_step']
-          print('FROZEN-STEP',json.dumps({k:v for k,v in step.items() if not isinstance(v,(dict,list))}))
+          import numpy as np
+          tmp=Path(os.environ['RUNNER_TEMP']);init=json.loads(next((tmp/'initial').rglob('return.json')).read_bytes())
+          breaks=np.asarray(init['source']['frozen_chart']['chart_breaks'])
+          for q in ('initial','J1','P1','J2','P2','J6','J7'):
+              directory=tmp/q;p=next(directory.rglob('*.npz'));rec=json.loads(next(directory.rglob('return.json')).read_bytes())
+              with np.load(p) as z:x,y,v=[z[k] for k in ('x','y','p')]
+              dx=np.diff(x);small=np.where(dx<1e-11)[0];worst=int(np.argmin(dx))
+              detail=[dict(i=int(j),x=x[j].hex(),right=x[j+1].hex(),dx=dx[j],
+                           spread=float(np.max(abs(y[:,j+1]-y[:,j]))),near_break=float(np.min(abs(x[j]-breaks)))) for j in small[:14]]
+              print('ACTUAL-MESH',json.dumps(dict(name=q,nodes=len(x),monotone=bool(np.all(dx>0)),zero=int(np.sum(dx==0)),
+                    nearly=len(small),minimum=float(dx[worst]),finite=bool(np.isfinite(y).all() and np.isfinite(v).all()),
+                    actual_height=(-.012*y[65:,-1])[:4].tolist(),p0=v[0],detail=detail,
+                    raw=rec.get('complete_original_step',{}).get('sha256')),allow_nan=False))
+          PY
