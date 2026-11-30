@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T21:57:02.936949+00:00在公共Actions临时partial sparse clone真实git pull --rebase至3bd9af9a45fe007d5bd9bf1ea4e30579298d26e3；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
+root于2026-11-30T21:57:06.100206+00:00在公共Actions临时partial sparse clone真实git pull --rebase至76d3323500885de9c7f6069094371b0e6048f0e1；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18未变、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者a6af41f5实际差异及兄弟定义0fcd0958：删H/δhold，现δmat=max_t min_A max_p|Ft(p)−AF0(p)|≥.2D且δE>0、全reach≥.1D；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull。API快照不冒pull。
 私库QUEUE仍为进行中，原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE；每结论普通CLI推，NFF立即rebase重推。全部科学仅公开Actions；不增fixture/AST/准入，不减任何原预算。先metadata，单件整读<100KB且非binary；题≤200MB，单件<5MB，MD<100KB、H<10KB、open<30KB。原raw留runner，完整源参/run/whole身份不可缺；活输入、真父、prepared、唯一未知原件均保。
 
 完成条件仍为同一个连通闭C²嵌入场、全t强C²、一个固定正定g；D=diam整F0，δmat=max_t min_A∈E(3) max_p|Ft(p)−AF0(p)|≥.2D，材料滑移计入且含反射整体刚体扣除，另δE>0；全t reach≥.1D、全域相对Gram≤1e−6；同g/真实参数/全t实际精化到原solver或机器容差、多相整mesh。作者a6af41f5已删H/δhold；旧比值不改名冒新指标。
@@ -47,3 +47,5 @@ R1191–1215各旧候选的精确/近似、局部/全域、C²/C³、原g/已换
 - **Run156首次完整执行请求。** 同R1221真种子、pooled .11初始target；完整256迭代/12阶段/21网及原线性预算保留，另补真实clock分段节点。三共同设计后冻结一次，完整frozen word和stage input先落continuation再算；后缀同g/源参/下一iteration/damping/artifact。实际source c8679fd6782edf31091678283fa924faa130f31a、run46519269848科学step已进入，首PID/g/数值尚待原返回；同候选phase0 D0用于全部相位有限管比，seed证不移借拟合场。
 
 - **R1223。** 一全周期真材料角使同一预先固定pooled g上的实际旧误差>.292严格降为新全域<.290；16整区间双Schur支付全部三Gram，两端二jet全返。每phase物理像/腰标号不变，D<4.28/全reach>.429/δmat≥1/E3>0保留。非ppm，独立4900B六jet源，不覆盖活跃156。
+
+- **R1224。** 固定椭圆腰且整端位移≤.13迫两颈support Gauss面积≥.192，旧pooled g两颈总|K|<.0053，排exact及固定正reach零误差序列（未量化ppm）。另预选g匹配完整±曲率质量，真闭圆参考D<4.41/管>.49及非圆误差<.307；不等于非圆exact，156共同设计/自由端不被排。

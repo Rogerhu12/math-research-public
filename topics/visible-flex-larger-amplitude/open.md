@@ -50,3 +50,5 @@ R1215原R1193解析/12-6有限场的材料幅度上界及.002窗dense连续极�
 **R1222全C²圆领负K障碍已证。** 固定真实平圆领外立即整圈K<0不可能，不要求有限jet、解析/旋转对称或K消失阶。原梯度proper负度有限cover与圆锥Legendre势用两侧真梯度流取全域校准极限；有限时间非零流位移保−1绕数，不偷用原梯度方向一致收敛。全部非径校准直线在lifted共同sheet交点排除迫局部平行，径点使最终绕数非负，得矛盾。只排exact一般C²；未付C¹,¹ compactness/定量ppm，未排隔着正K或平段后的负区。156三函数共同设计仍可选择允许符号，不减任何原预算。见[完整R1222](results/R1222-a-flat-round-cuff-on-a-C2-surface-cannot-be-followed-immediately-by-a-complete-collar-of-strictly-negative-Gaussian-curvature.md)。
 
 **R1223同一g严格改善已刊。** 真周期材料角fq=S+dW，d=.6∫v(v−μ)、两端d/d′/d″全零，真实Jac> .965。用全部16角区间的上下Schur不等式同时支付qq/qw/ww，旧词真实单点relative>.292、新词全域relative<.290；并非两个上界比较。两整肩之外原图不变，phase物理像及腰材料witness相同，原D<4.28、全phase reach>.429、δmat≥1/E3>0继续成立。完整六jet源码独立，旧g是数学预选，不冒156实际冻结；当前156完整source/所有原预算继续，不能用该新初始化覆盖其后缀。剩误差仍远大于1e−6。
+
+**R1224颈部曲率预算已证。** 保护腰两个major witness与整端≤.13位移，把面积.192的支撑法向迫到两开放颈；旧数学pooled目标的两颈总绝对Gauss质量<.0053，故任意自由三维颈不能exact补齐。固定正reach的真实短测地线chord给均匀极限C¹,¹，再用弱Gauss和面积公式排同g零误差序列，无g_j导数假设且不冒极限全局嵌入；正floor未定量，不能据此声称排1e−6。另一预选目标用sin⁴双脉冲精确匹配原物理颈完整正负质量3.34<A<5.26，具有同目标真闭圆参考D<4.41/reach>.49及宏非圆比较全relative<.307；圆参考商幅0，非圆未exact。活156允许完整三目标先共同设计及实际端运动、无.13窗，因此不被该定理排除；原source/g冻结流程和预算不变。
