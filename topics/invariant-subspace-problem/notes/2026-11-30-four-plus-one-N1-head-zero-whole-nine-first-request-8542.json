@@ -1,0 +1,42 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-four-plus-one-N1-head-zero-whole-nine-3956-first",
+  "source": "r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542.py",
+  "input": "r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md",
+  "sourceBlob": "cb5ba0bee679edbb4f2da0d00bd3f416d7741b97",
+  "sourceBytes": 22137,
+  "sourceSha256": "6d1acc7cabbb8a6e78308f286922692396eca925da1331afa871396773ffd25b",
+  "inputBlob": "054e6a6c1b3a4ebae0c25b7ccec98af504ea037d",
+  "inputBytes": 12068,
+  "inputSha256": "8c7ad814685a3a8c6daca6cd749843eb1483a4161343cfffbd39dd75b5208560",
+  "priorMathematicalInvocations": 0,
+  "rootFullSourceAndInputRead": true,
+  "staticASTPerformed": false,
+  "localExecutionEnvironmentUnavailable": true,
+  "modelProofBlob": "317b6542f9e416f1a94c50f06bdd8cff3832e07b",
+  "scope": "entire rankH5 unit four-plus-one true N1 leading coefficient zero face",
+  "fixedTarget": "1",
+  "coefficientAlgebra": "(QQ[x]/(J3/49))[w]/(true monic EB cubic)",
+  "wholeAlgebraDimension": 9,
+  "originalSourceCount": 15,
+  "originalColumnCount": 135,
+  "allOriginalPhysicalSourcesFormedFirst": true,
+  "allColumnsBeforeTargetScan": true,
+  "allActualQXQWCofactorsOrdinarilyReturned": true,
+  "actualFinalDenominatorsReturned": true,
+  "allowedDenominatorFactors": [
+    "x",
+    "x-1",
+    "2*x-1",
+    "3*x-1",
+    "7*x-4"
+  ],
+  "noWPolynomialNormOrNewHeadInverse": true,
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsDefinitionsOriginalSourcesAndAllReturnsIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}

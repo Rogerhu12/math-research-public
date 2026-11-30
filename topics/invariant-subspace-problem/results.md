@@ -50,6 +50,8 @@
 
 ## 新增结论
 
+- **新FIRST登记／4+1 N1头零完整九维代数与十五原来源固定1** — [输入](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md)、[源码](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542.py)：22137B/SHA6d1acc7c、输入12068B/SHA8c7ad814；root全静读0执行。15真P/N/mean先成，完整J3/49×真EB首一三次，135列逐条在QQ(x)[w]返qx/qw实际余商，再固定QQ目标1；全15原分子/实际den最终普通回乘，仅原五线性单位分母。120s/1GiB/外135，不取w根或norm，不预称空。
+
 - **纯原式推进／4+1真N1线性头零面的整个九维呈示及十五原来源** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-N1-leading-zero-whole-nine-dimensional-original-model.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-N1-leading-zero-whole-nine-dimensional-original-model.md)：λ=κp/u可逆单位运输给同原四重块×单点、全部真实五行与准确P/N/mean尺度；新增E2/E3/PB全展开。Hline0普通恢复z*(x)，完整J3/49与由真EB形成的首一w3保全部根/厚度；五线性分母用原单位及完整三次差商付清，15原值/135列ordinary接口完整。0程序，不称空；新源已全静读待单独FIRST登记。
 
 - **新FIRST登记／unit211 exact-e2原两端四位置与真实双活动判别源** — [完整输入](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542-input.md)、[源码](notes/2026-11-30-unit211-R-zero-infinity-four-position-double-activity-QQ-first-8542.py)：27805B/SHA8c5a6e46；输入13686B/SHA5ed2c570（仅README12修补边界文本修正），0数学。两端全5源先成，固定R∞→R0，整Kη[s,w]带五标签GB不反参数；固定q²S20经真Bezout/adj返九原+Phi。两端共120s/1GiB/外135，已证明完整商K长≤20保证固定充分幂，未预报空性。
