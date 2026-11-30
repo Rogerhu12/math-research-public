@@ -44,16 +44,16 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [C19三步](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md) run46485861287从16至19/0图，官档15411233184；独C10不合并。[随后完整Cartesian零新增](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md) 46493814983，2351966868375ns、官档15419175590；η.12307519、κτ1.04039139、有限半转幅[.52648313,.52882814]，旧.32232不冒δmat。[可加密位置盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)不授收敛。
 C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新增档：共同W(Yβ)+sinβU(Yβ)+(1−cosβ)V(Yβ)作用原上盘及整壳，四阶紧支环境场跨原缝，全六迹来自同一位置。固定原C g，W可改变F0；材料位移/初D的导包含初末两腿。原实际峰/相位邻域、两手性和双序球同解，40/80/120角及8/16/24相分别真实读取；新接受和费用单记，尚无合格闭族。
 
-## R938：原λ4及完整释放U输入
+## R938：原λ4完整U与释放全转区
 
-[共同初相球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给D0<2.682，run46483520697实际624有理比较全正、30559990ns，原19端量复用；足够reach.2682、材料幅.8046。
-[早铰19工作](notes/2026-11-30-r938-nineteen-meridian-steps-and-both-rigid-material-parities.md) run46491812342为25时点/44试/19工作/0全门、514719137704ns，官档15411414290；末材料有限[.24360618,.25871260]，η2.939542497、κτ6.419215013，独.98125 κτ7.946814322。旧真末态与四数组保留。
-[新硬锁符号排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)在rim x=−.25由原正K/定向连续性迫IIpp≥0，而锁完整.78/U转区给IIpp<0，不能精确同g延拓。仅限该硬锁，不给1e−6排除，后继释放整转区。
+[初相完整包围球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)给D0<2.682；46483520697的624有理比较已付30559990ns，不重跑。原g目标reach.2682、材料幅.8046。
+[早铰19工作](notes/2026-11-30-r938-nineteen-meridian-steps-and-both-rigid-material-parities.md) 46491812342为25时点/44试/19工作、514719137704ns，官档15411414290；末有限材料幅约.244–.259、η2.94，独κτ7.9468，真数组保留。
+[硬锁符号排除](results/R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md)仅排原λ4精确同g/C²路径锁整.78或U转区；不排1e−6/释放XYZ，不再尝试已排硬锁。
+[完整U嵌入几何种](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)保解析与finite前提分开；原解析5/32材料幅≥.819、δE>.020，不能由此称全g/reach。全转区/上片释放，只锁两quarter点、下尾点、旧marks。
+[U20真返回](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md) 46499498762为20工作/25试、31563349686ns，官档15415966457、系数047e667b…。binary5/32通过，末双点下界.8329863、两手性样本下界1.011177；η18.0104/独18.1852。工作κτ20.219945在(.4208333333,2.8256223816)，独网漏峰，所有真峰/邻点一起继承。
+实际后继46505863929：old job142155801798/wide142155802369，直接从真U20；原U续原三点，wide仅新turn r11/40/e1/20、换7/32两点和父修正零空间。原F0/g/EPS不改，两支各28sweep/1300秒、三网/全XYZ/所有真峰，费用和步数不合并。
 
-[完整U嵌入](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)从同一初形构造解析quarter的δmat≥.819与δE>.020；凸投影证完整嵌入种，未授同g/reach。实际有限新原函数与后续空间修正须另查。六件释放源只锁两quarter点、下端一点及旧marks；其余上下片/外壁/转区全XYZ可动。
-[U真实20步](notes/2026-11-30-r938-twenty-real-updates-of-the-released-turned-back-sphere.md) run46499498762为20工作/25试/31563349686新ns，官档15415966457，真数组047e667b…。末双点下界.8329863、两手性binary下界1.011177；η18.0104/独18.1852，工作κτ20.219945在(.4208333333,2.8256223816)，独网漏峰。真5/32比较通过，所有实际坏点/邻点进入后继；同g/reach未获。
-
-R938两支多轮源直接接U20官档15415966457/047e667b…：原U保原三点和真修正；宽U新turn半径11/40、入口1/20、7/32两quarter点，父修正投新零空间。两支同原λ4 F0/g、旧EPS不变；各28 sweep/1300秒，三网含全部旧真峰/邻点，完整XYZ/Gram/曲率/球同解，费用/接受数独立。
+完整U结果追加宽入口证明：原λ4初形不变，仅新turn r=11/40、e=1/20；凸投影给解析全闭嵌入，7/32真实两quarter初弦>2.407/末<.781，δmat>.813>.8046，marks+真尾点另证δE>0。实际有限原函数不自动继承该证；新binary7/32与真实六迹/全g/reach另由对应实体读取。
 
 ## 持续工作
 

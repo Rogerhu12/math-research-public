@@ -56,3 +56,51 @@ The marked lower sheet has a two-sided radius-$.2682$ comparison for the analyti
 The [signed boundary obstruction](R938-the-signed-curvature-at-the-earlier-hinge-boundary-of-the-scale-four-reference.md) excludes an exact isometric continuation of the original metric that prescribes this entire lower turning zone. It does not invalidate the ambient embedded family proved here. The fixed-metric search must therefore let this zone, the wall and the upper region move. The two labelled witnesses above and the old marked neighborhoods may remain fixed at their specified time-dependent positions. No uniform $10^{-6}$ first-form obstruction follows from that signed second-form argument.
 
 If the upper-quarter diameter witness is released, strict image noncongruence can instead use the original three identifiable marked circles and a retained positive-tail witness. The three marked neighborhoods stay pointwise unchanged. The marker argument in the [two-hard-motion ambient extension](R938-an-embedded-ambient-extension-of-both-earlier-hinge-hard-motions.md) makes any congruence fix their centers individually. Their horizontal projections are noncollinear and their heights differ, so their affine plane is neither vertical nor horizontal. The only nonidentity orthogonal motion fixing the three centers is reflection in that plane, and it does not preserve their horizontal tangent planes. A congruence must therefore be the identity. The retained positive lower-quarter witness has terminal height below $-1-.5599+.052<-1.5$, whereas the entire initial sphere lies above $-1.00441$. The two images differ. Compactness of the orthogonal group and boundedness of any approximating translations then give strictly positive Hausdorff distance modulo rigid motions. This inference requires that no new piece acquire one of the three distinctive marker singularities; regular finite smooth fields with their stated matching second jets preserve the already used locally Lipschitz condition away from the marks. No quantitative Hausdorff lower bound is claimed after releasing the original diameter witnesses.
+
+## A wider moving entrance on the same initial metric
+
+Only the newly imposed turn is changed here. The original scale-four reference, its old mild profile, the coordinate inverse above, and its induced metric remain fixed. Use
+$$
+r_w=\frac{11}{40},\qquad e_w=\frac1{20},\qquad
+A=-\frac25,\qquad B_w=A+\pi r_w+e_w,
+$$
+and
+$$
+\alpha_w'(u)=r_w^{-1}
+ \{S((u-A)/e_w)-S((u-B_w+e_w)/e_w)\}.
+$$
+The entry is wider, the two ramps remain disjoint, and the total turn is still $\pi$. The original reference profile's smoothing parameter is not set to $e_w$.
+
+The entire first flattening stage stays as above. In the second stage replace $\alpha$ by $\alpha_w$ and integrate the same actual initial speed $\nu$. The global convex-projection embedding proof applies unchanged: $\alpha_w$ is nondecreasing with range $[0,\pi]$, the compact initial transverse rectangle still has $h>-.01$, and the offset $h_*=-.02$ obeys $\nu+h_*b\alpha_w'>0$ for every phase $0\le b\le1$. This constructs a full embedded geometric family from the same initial sphere. The proof uses its actual integrated mathematical centerline, not a discretized substitute.
+
+For a material displacement witness use the same two lower-quarter angles $p=0,\pi$, now at $v_*=7/32$. On the analytic quarter the same integral estimates give
+$$
+c\ge v_*-\frac{v_*^3}{6(.30)^2}>.199,\qquad
+0\le j\le\frac{v_*^2}{2(.30)}<.080.
+$$
+For the stored binary quarter these are new assertions about its own primitives at $7/32$; the old successful $5/32$ comparison is not substituted for them. The coordinate bounds above imply $|u-X|<.0041$ and $|h|<.090$ at the positive point, while the negative point is unchanged. Both lie beyond the new turn's affine ends. The initial chord exceeds
+$$
+2(1.005+.199)-.00001>2.407. \tag{8}
+$$
+
+Symmetry gives zero horizontal integral across the turn when $\nu=1$. The known speed allowance changes the full terminal horizontal position by less than $.00004$. Also
+$$
+0<A+B_w=\frac{11\pi}{40}-\frac34<\frac4{35}.
+$$
+The last inequality follows from $\pi<22/7$. Thus the terminal horizontal difference is less than $.119$. The nonnegative measure $du-r_w\,d\alpha_w$ has total mass $e_w$. Its integral against $\sin\alpha_w$ is between zero and $e_w$, while
+$r_w\int_0^\pi\sin\theta\,d\theta=2r_w$. After the speed allowance the downward center displacement satisfies
+$$
+.5499<J_w<.6001.
+$$
+The terminal vertical difference is therefore less than $.6001+.090+.080<.771$. Since
+$.119^2+.771^2<.781^2$, the terminal chord is less than $.781$. Applying the same all-rigid, two-label bound to (8) gives
+$$
+\delta_{\rm mat}>\frac{2.407-.781}{2}
+=.813>.8046>.3D_0. \tag{9}
+$$
+As before, prescribed witness positions can be retained during a full spatial correction; moving them requires the actual error allowance, and any change of $F_0$ requires a new diameter bound. No hard turning interval is prescribed by this two-point condition.
+
+The original three marked neighborhoods still precede $A$ and stay fixed. A positive lower-tail point with $h=0$ has terminal height below $-1.5499$, whereas the initial sphere lies above $-1.00441$. If that point and the marked neighborhoods are retained and the stated marker-identifiability hypotheses continue to hold, the already proved exclusion of every nonidentity congruence gives $\delta_E>0$ after releasing the upper region. This is a separate image argument; (9) alone would not suffice.
+
+This wider seed does not establish a smaller measured curvature peak, a complete rolling-ball bound, or the fixed metric on the whole surface. Those are new physical questions. In particular the finite cubic-Hermite antiderivative used in the accompanying continuation is one complete $C^2$ position representation, but it is not the exact integral used in the convex-projection proof. Its actual positions and six jets, and those of every added Cartesian field, must be evaluated on that same representation. Neither this embedding theorem nor the lower bound (9) is automatically transferred to a different numerical primitive. The paired actual jobs retain the original scale-four metric and separately measure the original and wider moving-turn descendants.
+

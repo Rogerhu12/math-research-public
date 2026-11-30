@@ -567,3 +567,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 - [B11静止真初g的二次空间启动](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)：完整Gauge/二阶Gram/曲率与法球时间多项式、新有限η材料位移上界及多段接续条件；三件源直接作公共新科学计算。
 
 - [R935六体速度及自由帽终姿](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)：完整六迹、同纬cone、真实材料弦、全部跨群相位反例导和有限四元数原函数；七件科学入口直接接H23/H25的真实49。
+
+- [完整U种子的宽入口证明](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)：同原λ4初形，11/40半径、1/20入口、7/32见证给解析完整嵌入及δmat>.813；真实有限原函数/完整同g/reach不由此认证。
