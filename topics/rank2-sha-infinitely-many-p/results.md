@@ -224,3 +224,6 @@
 
 
 **R1081：原四阶Green配对与完整Gauss相位消去已证明**：原ΘΘ#的整四阶权给K≡−24D₀²S₂² modp^b；完整正Fourier核和q³的真LT补偿保实际整数。平方会损失精度，实正性不证明研究p非整除。 [完整证明](results/R1081-original-fourth-green-pairing.md)。
+
+
+**R1081：秩零伴槽保原二阶矩的全部p幂精度已证明**：保原E与固定B的完整模符号，P_E#P_B=q c_Ec_B[64]Θ_EΘ_B#；混合整数J≡2D_ED_B aug(Θ_B)S₂(E) modp^b，外因全p单位。双Gauss相位消去，q³恢复真有号整数；有限实正表达式的同余不证明J非零modp^b。 [完整证明](results/R1081-rank-zero-companion-native-second-moment.md)。

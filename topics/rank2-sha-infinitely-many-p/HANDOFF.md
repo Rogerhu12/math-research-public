@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21、00:25、00:28实际命令仍不可用，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 e61941af48aafe5747300d0a4a359bd0dc648351；私库 5f4b859dde069b8862d5aebe526a2e9a624e161c；2026-11-30 00:29:23 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 dba431b79062eca0a8c7bd8d911b56811a48229e；私库 c75abde8704e962e90f448d799a871920f1ad064；2026-11-30 00:29:37 UTC；四README blob未变、QUEUE保持。
 
 ## R1080：已封闭的多来源入口
 
@@ -45,3 +45,6 @@ v22 run46267290603/job141360000052于19:15:07 timeout，2255商链/306边界、B
 
 
 [R1081：原四阶Green配对与完整Gauss相位消去](results/R1081-original-fourth-green-pairing.md)：原ΘΘ#的整四阶权给K≡−24D₀²S₂² modp^b；完整正Fourier核和q³的真LT补偿保实际整数。平方会损失精度，实正性不证明研究p非整除。
+
+
+[R1081：秩零伴槽保原二阶矩的全部p幂精度](results/R1081-rank-zero-companion-native-second-moment.md)：保原E与固定B的完整模符号，P_E#P_B=q c_Ec_B[64]Θ_EΘ_B#；混合整数J≡2D_ED_B aug(Θ_B)S₂(E) modp^b，外因全p单位。双Gauss相位消去，q³恢复真有号整数；有限实正表达式的同余不证明J非零modp^b。
