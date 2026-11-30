@@ -6,6 +6,7 @@
  */
 import {readFile,writeFile,mkdir,access} from 'node:fs/promises';
 import path from 'node:path';
+import {historicalFormatBytes} from './restore_ended_format_catalogs.mjs';
 import {createHash} from 'node:crypto';
 const hash=(bytes,algorithm='sha256')=>createHash(algorithm).update(bytes).digest('hex');
 const blob=bytes=>hash(Buffer.concat([Buffer.from('blob '+bytes.length+'\0'),bytes]),'sha1');
@@ -31,7 +32,7 @@ for(let i=2;i<process.argv.length;i+=2){
 if(Object.keys(args).length!==3)throw Error('All three complete path options are required');
 if(args['--source-directory']===args['--output-directory'])
  throw Error('Keep the original whole checkout separate from generated files');
-const manifestBytes=await readFile(args['--manifest']);
+const manifestBytes=await historicalFormatBytes(await readFile(args['--manifest']));
 const manifest=JSON.parse(manifestBytes.toString('utf8'));
 if(manifest.schema!=='complete-historical-note-JSON-lexical-whitespace-format-v1'
     ||!Array.isArray(manifest.complete_file_map))
