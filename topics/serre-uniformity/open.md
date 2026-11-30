@@ -48,6 +48,8 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 ## O1：原两jet及真实p进位
 
+[R1589](results/R1589-original-full-Euler-Bezout-kernel-and-unique-bias-interpolation.md)全Euler核准确为X^(a−1)/(6P₀)·(G(B)A(z)−A(B)G(z))/(B−z)，A=XP；唯一(m,k)缺格及B=z/β1全核。原D在XP全部节点给真正非退化谱逆；μ_r(v)=L(v)F_r(v)，固定r₀/r₁后F_r=F_D^int+(v+31/144)v下乘k/a!。原P3是D=χD_*的全前缀，P2另取v=a…a+N一条加权和，未证一般失配。
+
 [R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
 
 [R1583](results/R1583-original-two-cusp-equivalence-complete-dyadic-law-and-slot-32.md)原三条Tate边的真相位/尺度给整个母下降的双向二进恒等式，两不同嵌入的三次扩张证明充分性；全部f₂ₙ/f₄ₙ及母反取、24(p+3)检验窗均保。f₈为旧尖同一行；f₃₂−448f₂去两尖后为固定非零次数≤8核的完整r₀和，未证明该和普遍非零。

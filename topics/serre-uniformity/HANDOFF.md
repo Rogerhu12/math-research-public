@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已读提交：d75c678a29db0e020711b80574b1f0e16a4fcf87**（2026-11-30 20:17:32 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
+**公开两README已读提交：b942c746e16c95205c8cc7667450399ca19b9a46**（2026-11-30 20:22:12 UTC；非快进后真实pull --rebase，两README完整diff为空已读）。两blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。每次pull立即读差异，至少每小时；下一次须在本次真实pull一小时内。
 
 执行环境：19:09终端恢复但旧clone及临时状态已消失；同路径重新blob:none部分clone、sparse本题/工作流，恢复CLI。root独占main、代理交blob；PAT只CLI临时credential helper、不入文件；拒绝即pull --rebase、查两README再推。数学仅公开Actions，本地仅文本/git/metadata；H<10KB/open<30KB/MD<100KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-slot-32-Euler-boundary.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-full-Euler-Bezout-kernel.md)、[完整open前态](open-archive-2026-11-30-before-CM-static-two-endpoints.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
@@ -22,11 +22,13 @@
 
 R1581以真整T₃同构提升原指定mark，三处Θ全平凡、d处无三惯性，Norm condΘ=R₃²。原负位𝔷侧二次惰、Ξ侧裂，指定S=O度一位Θ(Fr)=ζ₃^(−(ℓ+1)/3)，标记与完整证明见open/原文。
 
-R1578/79的原S₄二角色与W⋊D₄三/六角色，固定三/四次底的导子Norm分别≈R₂²、R₃²。全部Z坏素误差、Dixit及Wu/7⁄64给R_j≫p^(256/103−η)，固定square/cube支已有限；不要求两支持相交，不假设任何p进非零，与logZ=O(p)仍相容。R1574完整二覆盖Brauer互反给ΣvℓZ·bℓ=0 mod2，负奇掩码才迫正奇位；R1572同一PT交替型锁两负支持Selmer，双检测再给rank/Sha结论但不构成矛盾。原所有标签、导子、公式及坏位见open/结果/逐字前态。
+R1572/74/78/79的同Z双Selmer、Brauer掩码及真Hecke角色保open/前态：R₂/R₃各≫p^(256/103−η)，导子Norm≈Rj²、全部Z坏位误差及固定square/cube有限均付；不假支持交集，不假p进非零，仍与logZ=O(p)相容。
 
 R1529–1558的原Z主元、两实二次射线、真Ξ与两CM迹差均沿open/前态保留；Ξ主互反精确抵消，B₁=1不得套非整EDS。全负、无小正位、ρ0、τ0/Pell/c1/调节子及全p进零仍开，四M_d不代全部E。
 
 ### O1：完整正块、原两jet与实际primitive
+
+[R1589](results/R1589-original-full-Euler-Bezout-kernel-and-unique-bias-interpolation.md)全Euler核准确为X^(a−1)/(6P₀)·(G(B)A(z)−A(B)G(z))/(B−z)，A=XP；唯一(m,k)缺格及B=z/β1全核。原D在XP全部节点给真正非退化谱逆；μ_r(v)=L(v)F_r(v)，固定r₀/r₁后F_r=F_D^int+(v+31/144)v下乘k/a!。原P3是D=χD_*的全前缀，P2另取v=a…a+N一条加权和，未证一般失配。
 
 [R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
 
@@ -34,7 +36,7 @@ R1529–1558的原Z主元、两实二次射线、真Ξ与两CM迹差均沿open/�
 
 [R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
 
-R1575/77的两尖先唯一确定原u₁/u₂（p∤7019）；三真CM读数保完整r₀及附加B1。固定四阶母源含D(U)、m₀/m₁和真实首项补，两支八阶矩阵除固定有限坏p可逆；三支源及常项/三次项核准充要，实际偏置失配仍未付。全式见open及原结果。
+R1575/77两尖先唯一决定u₁/u₂（p∤7019）；全r₀/B1与三真CM读数及四阶母源/三支相容均保open/原文，尚无指定偏置失配。
 
 
 R1565–70原三二边/母下降、Gauss全P′、K″非齐次及全部r₀/P2/P3保留。九素四行run46476907465/job142053401048与全部source/hash详open/原文，DONE不扩扫，p71须K″。固定前缀、Bᵖcarry、母端/十二尖和全modp²升不删；全矩满秩不代偏置失配。
@@ -61,4 +63,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1从R1580唯一真线和R1583完整二进式推进：R1587已付固定十Euler逆/真实截尾，R1589完整CD核/谱逆在做，须保原r₀、B1及P2，不把核非零当和非零。global的R1586造actual E-exact参考，另核原FP.10的共同normal与每个p因子；裸reader不得冒称整个Xᵖ项。O2从R1588唯一U₀类继续：R1590真CM模九域与固定矩阵方向待独核，a₀=−1及全部标量零保留。R1578/79下界、Ξ互反抵消不代排除。最后实际pull20:17:32，下次一小时内；O0–O6全OPEN持续。
+O1从R1580唯一真线和R1583完整二进式推进：R1587已付固定十Euler逆/真实截尾，R1589完整CD核/谱逆已付、继续非零χ的全前缀与P2，须保原r₀、B1及P2，不把核非零当和非零。global的R1586造actual E-exact参考，另核原FP.10的共同normal与每个p因子；裸reader不得冒称整个Xᵖ项。O2从R1588唯一U₀类继续：R1590真CM模九域与固定矩阵方向待独核，a₀=−1及全部标量零保留。R1578/79下界、Ξ互反抵消不代排除。最后实际pull20:22:12，下次一小时内；O0–O6全OPEN持续。

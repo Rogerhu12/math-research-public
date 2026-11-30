@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全Euler核的Bézout恒等与指定偏置谱逆**：[R1589](results/R1589-original-full-Euler-Bezout-kernel-and-unique-bias-interpolation.md)全Euler核准确为X^(a−1)/(6P₀)·(G(B)A(z)−A(B)G(z))/(B−z)，A=XP；唯一(m,k)缺格及B=z/β1全核。原D在XP全部节点给真正非退化谱逆；μ_r(v)=L(v)F_r(v)，固定r₀/r₁后F_r=F_D^int+(v+31/144)v下乘k/a!。原P3是D=χD_*的全前缀，P2另取v=a…a+N一条加权和，未证一般失配。
+
 - **原第32槽的有限Euler逆与完整截尾**：[R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
 
 - **原半点单位的显式立方与九次圆分方向**：[R1588](results/R1588-original-fixed-halfpoint-cube-roots-and-marked-ninth-cyclotomic-direction.md)原U₁/U₂给显式整立方根，U₀在D₃深1/2故唯一非零立方线。原Li类变为−zi加a₀U₀；原a₀有三处首位读取，允许零。固定Δ_R类准确为ζ，域为H(μ₉)；交比与真Weil方向独锁−αs=1，所有实际Z位的Frob为(ℓ^f−1)/3。全负k1时同一原zi当地满二维，未排所有支。
