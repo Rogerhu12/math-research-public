@@ -7,6 +7,12 @@
 
 ## 新增结论
 
+- [R424：滚动厚闭腰族的第二次完整同g严格精化](results/R424-rolled-waist-second-complete-refinement.md)（已证明）：真实93a全U<.005079926050907<直接父62de真L>.005160669911386；子自身全时reach/D>.10002467、含反射δmat/D>.05581656、δE>0和三真小STL均完成。仍未1ppm。
+
+- [R423：原有边正曲率肩的另五次连续严格精化](results/R423-five-more-whole-rolled-shoulder-refinements.md)（已证明）：同域/同g/同真实二阶入口108→144→180→216→补偿252→补偿288，每个子全U低于直接父真L，末U<1.011846452e−13；连R419共七次严格下降。后五场自身含边reach≥.405另有原控制差证明。不冒整个闭曲面容差。
+
+- [R422：完整滚动两带真实子场的同g下降、法管及三网格](results/R422-rolled-two-band-complete-metric-and-normal-tube.md)（已证明）：实际62de全U<.014996966<母8f19真L>.03672529；自己全时reach/D>.10002458、含反射δmat/D>.05581611、δE>0。三真ASCII网各<3.90MB，字面整数嵌入核，完整包已交付。
+
 - [R421：真实非轴正曲率肩的完整厚闭族、材料幅与全法管](results/R421-complete-rolled-waist-material-normal-tube.md)（已证明）：使用R419实际108角归档8f1922，原样保留整肩并完成两过渡、旧壁及四静态标记。全部相位reach≥.370、D<3.689813、reach/D>.1002760、含反射δmat/D>.0564326、δE>0；2,130,048实际连续角径胞及整肩自身界。原g仍只有有限误差，继续真实后继。
 
 - [R420：同一原g的第二次全域严格下降及子场自身法管](results/R420-second-cooriented-waist-refinement-and-normal-tube.md)（已证明）：实际8250ef场的整域U<.002383251934463严格小于直接父00e5真L>.002383978704491；全两层2050560角径胞。自身D<3.687451445、reach/D>.10000131、含反射δmat/D>.05068884与δE>0均保持，仍未达1ppm。

@@ -47,7 +47,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 -m venv numerics
-          numerics/bin/python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          numerics/bin/python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 mpmath==1.3.0
           numerics/bin/python -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
           git -C public fetch --filter=blob:none --depth=1 origin "$GITHUB_SHA"
           git -C public show "$GITHUB_SHA":topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py > "$RUNNER_TEMP/3f95_root_complete_waist_material_constrained.py"
@@ -117,7 +117,7 @@ jobs:
         run: |
           set -euo pipefail
           numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_periodic_waist_refine.py --field "$RUNNER_TEMP/3f95-constrained-waist/field.npz" --out "$RUNNER_TEMP/material-refined-parent.npz" --spans 48 --modes 13 --time-degree 5
-          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/3f95-fine-waist" --warm "$RUNNER_TEMP/material-refined-parent.npz" --spans 48 --modes 13 --time-degree 5 --radial 22 --angles 72 --phases 9 --steps 4 --iterations 300 --material-floor .1855 --diameter-search 3.70 --offset-search 1.8 | tee "$RUNNER_TEMP/material-fine.log"
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/3f95-fine-waist" --warm "$RUNNER_TEMP/material-refined-parent.npz" --spans 48 --modes 13 --time-degree 5 --radial 22 --angles 72 --phases 9 --steps 8 --iterations 300 --material-floor .1855 --diameter-search 3.70 --offset-search 1.8 | tee "$RUNNER_TEMP/material-fine.log"
       - name: Independent complete observation of all actually refined fields
         shell: bash
         run: |
@@ -125,13 +125,28 @@ jobs:
           for field in "$RUNNER_TEMP"/3f95-fine-waist/field-[0-9].npz; do
             numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/fine-observer" --spans 48 --modes 13 --time-degree 5 --radial 22 --angles 72 --phases 9 --offset-search 1.8 --observe "$field"
           done
+      - name: A second actual enlargement of space, angle, and time
+        shell: bash
+        run: |
+          set -euo pipefail
+          S=public/topics/visible-flexible-closed-surface/scripts
+          numerics/bin/python -u "$S/3f95_root_periodic_waist_refine.py" --field "$RUNNER_TEMP/3f95-fine-waist/field.npz" --out "$RUNNER_TEMP/material-finest-parent.npz" --spans 96 --modes 17 --time-degree 7
+          numerics/bin/python -u "$S/3f95_root_complete_waist_material_constrained.py" --out "$RUNNER_TEMP/3f95-finest-waist" --warm "$RUNNER_TEMP/material-finest-parent.npz" --spans 96 --modes 17 --time-degree 7 --radial 28 --angles 96 --phases 11 --steps 3 --iterations 360 --material-floor .1855 --diameter-search 3.70 --offset-search 1.8 | tee "$RUNNER_TEMP/material-finest.log"
+      - name: Observe every true field in the second enlarged space
+        shell: bash
+        run: |
+          set -euo pipefail
+          S=public/topics/visible-flexible-closed-surface/scripts
+          for field in "$RUNNER_TEMP"/3f95-finest-waist/field-[0-9].npz; do
+            numerics/bin/python -u "$S/3f95_root_complete_waist_material_constrained.py" --out "$RUNNER_TEMP/finest-observer" --spans 96 --modes 17 --time-degree 7 --radial 28 --angles 96 --phases 11 --offset-search 1.8 --observe "$field"
+          done
       - name: Directed size and marked noncongruence of the actual refined terminal field
         shell: bash
         run: |
           set -euo pipefail
           S=public/topics/visible-flexible-closed-surface/scripts
-          F="$RUNNER_TEMP/3f95-fine-waist/field.npz"
-          numerics/bin/python -u "$S/3f95_strong_waist_complete_field_diameter.py" "$F" --current-run-field "$RUNNER_TEMP/material-fine.log" --radial 2048 --angles 1024 | tee "$RUNNER_TEMP/fine-size.json"
+          F="$RUNNER_TEMP/3f95-finest-waist/field.npz"
+          numerics/bin/python -u "$S/3f95_strong_waist_complete_field_diameter.py" "$F" --current-run-field "$RUNNER_TEMP/material-finest.log" --radial 2048 --angles 1024 | tee "$RUNNER_TEMP/fine-size.json"
           KEY=$(numerics/bin/python -c 'import json,sys; print(json.load(open(sys.argv[1]))["field"])' "$RUNNER_TEMP/fine-size.json")
           numerics/bin/python -u "$S/3f95_strong_waist_complete_field_markers.py" "$F" --expected "$KEY" --cells 4096
       - name: Complete normal tube of this exact larger-space field
@@ -139,7 +154,7 @@ jobs:
         run: |
           set -euo pipefail
           S=public/topics/visible-flexible-closed-surface/scripts
-          F="$RUNNER_TEMP/3f95-fine-waist/field.npz"
+          F="$RUNNER_TEMP/3f95-finest-waist/field.npz"
           KEY=$(numerics/bin/python -c 'import json,sys; print(json.load(open(sys.argv[1]))["field"])' "$RUNNER_TEMP/fine-size.json")
           level=0
           prior=()
