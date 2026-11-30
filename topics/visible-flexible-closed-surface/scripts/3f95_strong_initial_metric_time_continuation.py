@@ -92,7 +92,7 @@ class Residual:
         self.scales=np.stack((1/e,self.op.cross,1/g),axis=-1)
         self.target=np.fft.rfft(gram(self.v,self.w),axis=1)/len(u)
         self.spatial0=u[0]
-        self.weight=self.hot_weights()
+        self.weight=self.hot_weights(data.tensor(t,u-T.ETA0))
 
     def harmonic(self,k):
         # Temporal Fourier at fixed rotating material coordinate v.  The initial
@@ -109,14 +109,11 @@ class Residual:
             val[:,:,2]-=T.dot(w,q)
         return val*self.scales
 
-    def hot_weights(self):
-        peak=0.
-        for h,j in phases(len(self.u),max(1,len(self.u)//60))[:-1]:
-            a,b=times(self.cache,h)
-            d=(gram(self.v+a,self.w+b)-np.roll(gram(self.v,self.w),j,axis=1))*self.scales
-            p=T.spectrum(d[:,:,0],d[:,:,1]/np.sqrt(2),d[:,:,2])
-            peak=np.maximum(peak,p)
-        return np.sqrt(1+9*(peak/max(float(peak.max()),1e-16))**3)
+    def hot_weights(self,end):
+        weights,receipt=load("3f95_short_temporal_peak_weights").phase_peak_weights(
+            self.v,self.w,self.cache,end,phases(len(self.u),1))
+        T.emit("current-position-true-generalized-Gram-spatial-weights",**receipt)
+        return np.sqrt(weights)
 
     def solve(self,bands,iterations,damp):
         scores=[]
