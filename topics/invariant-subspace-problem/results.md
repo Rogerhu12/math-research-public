@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **唯一新数学目标登记／必要C39的全部常数域、原重数与十五原源普通回返** — [完整输入](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542-input.md)；[完整源码](notes/2026-11-30-unit32-tzero-C39-all-fields-full15-first-8542.py)。1627行source/492行input全静审，成功旧输入仅在同一次120秒内构造；全部QQ因子/重数、每域31个原模数返回、固定七源与唯一S^deg(g)，成功后expanded普通基证书/厚度/全积DAG/全部15 RAW。内120秒/1GiB/外135，0预执行，未预报结果。
+
 - **完整原普通单位／unit211单HB0且x0的整个总标量f0排除** — [R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md](results/R150-appendix-unit211-single-B-residual-zero-mean-complete-three-means-original-total-scalar-unit.md)：三个真实mean全二次式及真四列Wronskian给(w,t)普通cover；整个t0内依次付w、恢复z3，再两条完整mean恒等式返1，所有条件逆和nil厚度回原。独立于q0排除，仅准确HBx0支付f，未关闭整个x0或HB。
 
 - **完整原普通排除／unit211单HB0且x0的整个q0面** — [R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md](results/R150-appendix-unit211-single-B-residual-zero-mean-zero-A-C-pairing-original-immersion-and-dual-jet-exclusion.md)：原JB/PB支付p/l/l−p，真实四列Wronskian在q0支付总标量改记t；三原mean完整恢复同一有理G，实际D及双点真jet的四源组合返567/32。仅准确HBx0支付q，保所有位置/余二次厚度，未闭整个HB或x0。

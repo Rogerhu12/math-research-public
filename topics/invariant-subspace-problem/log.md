@@ -341,3 +341,9 @@
 - 保同HB→JB/UB与PB旧单位顺序，mixed恢复保四JB误差。完整EA/EC及W=(aEA+E1+cEC)/2全项保3−z/1+b/1+cz零头；真实A楔积经Wronskian贝祖给(r,kA)=(w,t)理想1，只付共同cover。
 - t0面先由cover付w，W给z3；原EC−16EA=16bw(9−q)及EA+1=c(q−9)[(1−10c)(q+9)−12b]精确合成普通1。w条件逆以1−Cw w=Ct t有限幂差返原，不反q−9或新头。
 - 所以(I,HB,x,f)=1，独立于4013 q0；HBx0的q/f现均可用，HC交换对称，x0整体/HB一般/所有余根厚度仍保。全θ/最高D五值已核待逐条推，新C39全域FIRST源码已全文静审完成但尚未执行，旧尾不变。
+
+2026-11-30 18:19 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4015冻结source ae77ad3e3d3b51c9d41c337bc00f23ff695e03f9/59726B/1627拆行/SHA256 d0d9346e4d2895aef557282c491f8f8a1641f2c2a67a9d04ccecbc3b31fa6f4b；input ac9431ee51190b81ed77a7b07460d9329545a4b8/18509B/492拆行/SHA256 d495b2d1fd72293436c9ed1fc70d5e5cfdcd01334fd73c1332e6773902d19e0e。
+- root完整静审覆盖：旧flint至RAW返回24246字符与已全文读的4009逐字相同，新header及791–1627逐行全文核，492输入全文读；r150独核全部新尾/输入与边界段且准确限定范围。0导入/AST/试跑/因式预探/数学执行。
+- 同预算重建成功C39必要输入后，只一次完整QQ factor；每域15NUM+15DEN+S共31个actual模数cofactor，固定七源全扫/唯一S^deg(g)。成功才expanded sum AiNi+Bφ=S^e，原m完整差幂/累计DAG；整零gcd或余非0保整φ^m，不换目标/幂/源。
+- 唯一invocation ISP-8542-20261130-unit32-tzero-C39-all-fields-4015-first，120秒/1GiB/135含全部imports/定义/输入构造。最终严格Kold·λfac·Fopen·S^(E+e0)与全15实际RAW，保旧e0=0不额外膨胀Kold；结果待实际回执。旧失败尾均冻结，一般3+2/普通ISP未完。
