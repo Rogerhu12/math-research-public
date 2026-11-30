@@ -23,3 +23,19 @@
 该job于2026-11-30 15:31:22 UTC从两仓main完成partial/cone/sparse-index clone及各自literal `git pull --rebase origin main`。public HEAD为`2daa671f07aac7eb3914e290543aaecdba2e4367`，private HEAD为`26eadfb289b3b670c6b041d4719c5da969f7a6d0`。实际检验公根README blob`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`、题README blob`612306433cb794ac70a51af85982b308e990c43a`、私根README blob`1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a`均不变。这是Actions执行器的真实pull，不冒本地CLI恢复或API读取。
 
 首run`46450869552`在私仓懒取对象缺临时认证而失败，未进入数学求解；修复使每个可能取对象的私仓Git命令均从已有MR_TOKEN环境使用临时credential helper。更改课题外`.github/workflows/3f95-root-free-pose.yml`的目的仅为宿主不可用时执行已授权的本课题实际求解和双仓规则同步。初workflow的浅克隆`git show --stat`产生无用巨大历史统计，后续去掉；不影响实际字段身份。
+
+## 三网共同定价后的四个实际后继
+
+后续run`46454703512`、job`141974373142`实际完成四个位置更新，源`4f751ce34136b418e04cbda67d2a48b1b1ebd2da`的SHA-256为`c659f3412a9dfad5b1ef7e97dc7f7968c0c73262656de551c54a8a6f7813974e`，从各fit网生成真实列的定价源SHA为`dee912db60668b1316550f21b48c93edd2228c865244ce6ccfa004e7eeea9858`。参数`--x 12 --y 16 --modes 4 --steps 4 --sites 18 --rounds 24 --fit-indices 0 1 2`，前三网轴依次74×147×20、107×255×34、128×279×41，114个真实提案列。独立第四网为143×303×48。以下数值都乘1e−7：
+
+| 实际控制归档SHA-256 | 三fit最大值 | 第四独立网峰值 |
+| --- | ---: | ---: |
+| 未改R412父 | 9.652509049930471 | 9.652509049930471 |
+| e27d2a84d92397d37b3997c5ff9a313aa65efb604570c39f66484b4f5c49cd6d | 9.556303647951575 | 9.584806637806380 |
+| 83b06d6ed31523ff0cec268e14a6d45bae4e2c0e5474bb9fba543b27ed3f6e61 | 9.538335053617057 | 9.577527285689554 |
+| 599c06ae3f6061fc580b698917e68069968c16b89c2b507bf998ee142468e3ae | 9.525770202698927 | 9.583356788976390 |
+| 1ad706f1bfa7356022114dff5d91483e00793a312da147075257d8f7aee68dd1 | 9.505560053779976 | 9.561501962212634 |
+
+第三次更新在独立网比第二次反弹，末场仍比所有之前场更低。末独立峰在(−.371,−.0004790123456790141,1.5763115672311987)，其有限网K最大8.92893842746、C0控制界1.52257171022e−7。四次真实步长依次1、.7、.25、.7。不能把这组有限网下降当成全域证，也没有由这四步排除R412邻点的原正K分支障碍；下一计算接入真正改变全部正K分支的新物理父，保持原完整g。
+
+该job在15:49:26 UTC实际再次dual partial/sparse clone+literal pull并验证三README原blob，public=`e8ba367667bfaef83a8bb68ff02b60073924592a`、private=`87c2deeee2131a7c45447e3e6fcb388a277ab81c`，三个规则均未改。这里只保存真实身份、源与参数，不提交生成控制归档或全日志。
