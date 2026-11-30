@@ -169,3 +169,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：Liu任意半稳定格与Caruso有限扭全忠实给模p²的未除Frobenius，u=0特化保存迹。Steinberg两斜率1、2排除同模二次扭。Gaussian塔上反线性惯性满，取p次幂和交换子生成完整第二层。 [完整证明](results/R1082-physical-off-direction-and-full-local-congruence.md)。
 
 已证明：从整矩阵核逐项增广，两个范数槽降m全消，真实第一矩固定剩余单位。比较原有限/横截循环模共同核，得同一j；原反向在剩余域通常当且仅当j≤1。 [完整证明](results/R1084-projection-of-the-original-heegner-class-and-the-earlier-local-rows.md)。
+
+已证明：真分解子群上的逐坐标除法保留完整横截面。新惯性算子湮灭全部旧因子，真实二次导数在对应深度成为点。两方向阶的乘积达到 Herbrand 上界，精确确定原 usual 限制。 [完整证明](results/R1084-partial-split-ramification-and-the-exact-protected-usual-kernel.md)。
