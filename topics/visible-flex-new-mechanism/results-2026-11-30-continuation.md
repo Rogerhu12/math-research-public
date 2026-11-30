@@ -263,3 +263,7 @@
 ### R938：同一全盘族的径等距、嵌入与严格宏观
 
 [完整嵌入、精确径Gram和严格宏动](results/R938-an-embedded-half-disk-family-with-strict-macro-and-exact-meridional-gram.md)给C²闭嵌入、真两开领/H、D<4、δhold>6/5与全盘E=1。补长由自由平翼正材料扭转实现，物理形状不变。F/G及reach≥.1D尚未证明。
+
+### R940B：七速度的真实三Gram锥与无除法Gauss加速度
+
+[完整公式](results/R940B-seven-rigid-ring-velocities-and-the-Gaussian-acceleration-system.md)把非平整圈的三Gram表示为3平移/3旋转/1扭钟速度，并用共同位置场的SE3指数积分给C²整姿态。完整Gauss方程对六加速度线性且不除角第二基本形式；有限可行不授全壳。[此前四步](notes/2026-11-30-r940b-four-hoop-updates-and-the-missed-curvature-peak.md)的漏峰据实保留。
