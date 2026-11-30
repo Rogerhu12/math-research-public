@@ -73,3 +73,11 @@ C当前六步态的真实上肩后继已提交：7宽×5幅混合精确参照肩
 [最新717真实返](notes/2026-11-30-r938-eight-coupled-central-and-wing-changes-and-the-new-outer-shoulder-collapse.md) run46434640896/job141903230651：真实反射支、12角系数+3框+702两翼，共8工作0全门、11网对9独立/293714802618ns；官档15385593715/80451B/SHA23bd9f35288c83f367f8787f1f29fcd514389251356083fde70a1d0a8b5c6a2f，翼q9f782719…。独立η10.33784/D4.244918/κτ1107.274/点球100.174/伴球21812.90；外肩(3.1755645161,4.9741883682)minλ.00181158、joint.0781608。原正支整锥run46430899010中央精确但两硬弦超预算的失败已刊；chosen旧筛数字不作新末弦再测。
 
 [非共顶全1.5带](results/R938-a-nonconical-closed-oval-on-the-entire-affine-band-with-reach-point405.md)已证精确三Gram/含边界reach≥.405。[完整嵌入球面与两单位速翼](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)真接两硬开放领、全域E=1、中央三Gram精确/D<4；但该居中姿态整像宏动<.54<.3D，翼F/G与整壳reach未解，不是宏观合格输入。新711实际方案直接接717末态，用4真W/非共顶母线的6系数+3姿和702两翼，保原及新亏秩点，末两硬端全标签真正再读。
+
+## 2026-11-30 14:19:58 UTC｜非径真实两端与C独立大形；H10实际二步
+
+从44分出：[H10真46态](notes/2026-11-30-r935-two-integrable-axis-height-changes-on-the-retimed-waist.md) run46431870778已返2空间/32trial/1451540982678ns，官档15386904182/SHA4edfe518…；独立η.9232804/κτ2.523275/球−.0499295/整像.819774/D3.169442，仍0全门。约.27界仅该批有限样本的单一附加轴，不排全三维。
+
+711入口已提交，6卵形+3姿+702两翼；末384条母线的两真实硬标签与伴球用本态三全壳初相有限D最大值，另记D_used，不沿用旧硬盒hint。 真实717后继以不同母线端角接两硬口，保内外亏秩标签并加最低奇异伸长及邻域有号面积；入口36e960a4/请求759a46e1，公开visible-r938-nonconical-oval-and-both-attached-wings.yml。
+
+独立C倾圈与非圆全域入口本次提交：同C g，从0计步，无B/C父档；27真形、132→264胞同一五次位置/一二导、8整壳复测后同job立即释放全部接口Cartesian场，71×179留出。圆截面本身仅有限起点，原六步C肩回接支分开。 源c09cfcd7/85531022、公开visible-r940c-tilted-latitudes-and-free-spatial-shoulder.yml；全部新科学只在该job，圆截面O(√ε)退化定理不作完成。C原六步肩回接e9690181…已实际推/14:16:20 UTC，4轮规则未变。

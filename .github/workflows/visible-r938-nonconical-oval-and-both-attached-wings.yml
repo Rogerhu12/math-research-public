@@ -1,0 +1,120 @@
+name: R938 full nonconical oval and both attached spatial wings
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-change-the-physical-rulings-and-both-hard-opening-angles-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  nonradial-oval-and-wings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-change-the-physical-rulings-and-both-hard-opening-angles-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py
+            /topics/visible-flex-new-mechanism/scripts/r938_marked_half_disk_mesh_and_the_interior_ball_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_mesh_spatial_steps_with_interior_and_exterior_ball_centers.py
+            /topics/visible-flex-new-mechanism/scripts/r938_embedded_half_disk_overhang_and_51_physical_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_resume_the_half_disk_with_actual_hull_faces_and_local_two_jets.py
+            /topics/visible-flex-new-mechanism/scripts/r938_two_unit_tangent_bridges_through_a_middle_angular_lobe.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_both_middle_lobe_endpoint_moments_on_the_whole_shell.py
+            /topics/visible-flex-new-mechanism/scripts/r938_normalized_middle_curve_and_two_independent_meridian_bending_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_macro_ball_and_registered_middle_curve_steps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_geodesic_acceleration_and_sparse_physical_meridian_columns.py
+            /topics/visible-flex-new-mechanism/scripts/r938_step_all_local_cartesian_two_jets_and_ordered_shell_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r938_place_the_constant_slope_material_sector_on_a_hard_ball_location.py
+            /topics/visible-flex-new-mechanism/scripts/r938_repair_the_turning_sleeve_around_a_hard_ball_anchor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_match_the_enneper_circumference_and_the_flat_band_tangent_plane.py
+            /topics/visible-flex-new-mechanism/scripts/r938_spatial_steps_on_the_repaired_inner_layer_and_admissible_plane.py
+            /topics/visible-flex-new-mechanism/scripts/r938_full_closed_spherical_directrix_and_two_actual_wings.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_both_wings_around_a_whole_witness_cone.py
+            /topics/visible-flex-new-mechanism/scripts/r938_differentiate_the_moving_spherical_curve_and_both_attached_ends.py
+            /topics/visible-flex-new-mechanism/scripts/r938_whole_ruling_caps_and_simultaneous_cone_and_wing_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_nonconical_oval_and_two_implicit_material_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r938_register_the_nonradial_oval_against_the_two_different_hard_angles.py
+            /topics/visible-flex-new-mechanism/scripts/r938_nonradial_complete_spatial_wings_and_the_two_physical_opening_labels.py
+            /topics/visible-flex-new-mechanism/scripts/r938_move_the_nonradial_oval_and_its_whole_sphere_from_the_actual_717_state.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read both completed physical parents and the actual programs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15377537168 > "$RUNNER_TEMP/r938-physical.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15379863810 > "$RUNNER_TEMP/r938-patch.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15380554388 > "$RUNNER_TEMP/r938-closure.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15382959580 > "$RUNNER_TEMP/r938-entire.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15377489901 > "$RUNNER_TEMP/r938-locations.json"
+          gh api repos/${{ github.repository }}/actions/artifacts/15385593715 > "$RUNNER_TEMP/r938-moving.json"
+          python - <<'PY'
+          import os,hashlib,json
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-change-the-physical-rulings-and-both-hard-opening-angles-20261130.json');s=json.loads(p.read_bytes())
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='2397558268d9a2524a32ca41ddca1bc1d256ea9a13bd52d19a370e3349b611c2'
+          for k,v in s['source_sha256'].items():assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+          for src,key in [('r938-physical','parent'),('r938-patch','patch'),('r938-closure','closure'),('r938-entire','cone'),('r938-locations','hard'),('r938-moving','moving')]:
+              a=json.loads((Path(os.environ['RUNNER_TEMP'])/(src+'.json')).read_bytes())
+              assert (a['id'],a['digest'],a['size_in_bytes'],a['workflow_run']['id'],a['workflow_run']['head_sha'])==tuple(s[key+'_'+x] for x in ['artifact','digest','bytes','run','head'])
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46417442255
+          name: r938-geodesic-and-702-spatial-columns-46417442255
+          path: actual-spatial
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46423462719
+          name: r938-actual-witness-patch-and-whole-rotating-sleeve-46423462719
+          path: actual-patch
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46427213018
+          name: r938-repaired-collar-and-admissible-anchor-46427213018
+          path: actual-closure
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46430899010
+          name: r938-entire-spherical-directrix-and-actual-wings-46430899010
+          path: actual-cone
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46434640896
+          name: r938-717-spherical-and-two-wing-steps-46434640896
+          path: actual-moving
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46420725066
+          name: r938-continued-exterior-locations-46420725066
+          path: actual-locations
+      - name: Solve the full nonradial oval and both actual shoulder openings
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_move_the_nonradial_oval_and_its_whole_sphere_from_the_actual_717_state.py' 'topics/visible-flex-new-mechanism/computations/request-r938-change-the-physical-rulings-and-both-hard-opening-angles-20261130.json' actual-spatial/state.json actual-patch/state.json actual-closure/state.json actual-cone/state.json actual-moving/state.json actual-locations/result.json fitted-oval
+      - name: Save qualified domains, posed sectors and measured whole shells
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-moving-nonradial-oval-and-attached-wings-${{ github.run_id }}
+          path: fitted-oval/
+          if-no-files-found: warn
