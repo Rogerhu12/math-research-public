@@ -353,3 +353,6 @@
 - **R935 真40态整环边值后继**：H14从实际H11真40态独立提交：[同真实r的双加权Dirichlet](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)，双口完整真角lift/两容量/λ与共轭误差，新五半径参数和分片有理正定下界；共同Hermite-Fourier空间六迹在两开放接合区恢复原壳，47×59新独立全壳和全半转有限球重读，不借H12真实静帽释放。新接受待返。附近Gram⇒σ1−σ2能量上界，有限Ritz大值不能作不存在证明。 公开visible-r935-weighted-dirichlet-height-angle-and-the-whole-retimed-body.yml，实际新结果待返。
 
 - **R940 最新纯空间返回**：[B三次分布Cartesian变化](notes/R940B-three-distributed-cartesian-steps-and-the-independent-whole-latitude.md)，新独立η.25987191；[C三次逆径变化](notes/R940C-three-inverse-radial-spatial-steps-and-the-positive-sampled-center.md)，κτ1.04026339仍失败。[倾斜圆截面的全圈预算与宏动退化界](results/R940C-tilted-latitude-initializers-and-their-vanishing-macro-limit.md)排除把该受限类作为固定宏动零误差极限，不排一般非圆空间场。
+
+- **R940C 真实上肩和两个开放接口**：C当前六步态的真实上肩后继已提交：7宽×5幅混合精确参照肩，统一ξ=ρ−1.15+1.24−Z的C²空间场贯穿上平带/肩/中央，6个Gauss目标同时放开全部接口并重测跨片球/宏观；67×173独立网与81角整像。另圆截面大形仍独立，只作非圆全域场起点，不固定旋转Cauchy圈。 公开visible-r940c-actual-upper-shoulder-and-full-spatial-release.yml。
+- **R938 全闭非共顶正域与最新实际失败**：[两单位速翼的完整嵌入球面](results/R938-an-embedded-sphere-with-an-exact-nonconical-middle-and-two-unit-speed-wings.md)有全E=1/中央三Gram/D<4但宏动不足；[717八新工作步与外肩新近退化](notes/2026-11-30-r938-eight-coupled-central-and-wing-changes-and-the-new-outer-shoulder-collapse.md)完整记录0全门和真实费用。
