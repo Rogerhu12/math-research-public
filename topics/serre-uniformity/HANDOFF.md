@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：6ef9b1c9c56c57008f769a8dc3615d6fcb3389e0**（2026-11-30 02:08:07 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：0bbb386e1531a504fc3a3d0c4a7b2da61d02c514**（2026-11-30 02:24:07 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-twelve-virtual-rows.md)、[完整open前态](open-archive-2026-11-30-before-twelve-virtual-rows.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-Miller-complete-spectrum.md)、[完整open前态](open-archive-2026-11-30-before-Miller-complete-spectrum.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -24,9 +24,11 @@ R1433只排四M_d同指标c12=0（c0/所有log任意），R1434变化r给r≫p�
 
 ## O1：原两系数
 
-R1194–1432全部原Dixon/Padé/Cartier/双盖/Atiyah/θ及固定十三阶Lamé来源沿本轮逐字前态/open。保q=1+3d、目标q≤4、R1401仅根号界；真实十三阶核的两指定值仍是原左右Dixon谱，不添独立障碍。原有限Riccati/终端Db_(m−1)=b²+4a仍容q≥7；全部pth修正、相位和有界primitive条件保，不能以相邻unit代e/K4。
+R1194–1432与原十三阶Lamé、Pell/Rodrigues的完整尺度、pth修正和失败门，逐字沿[本轮前态](handoff-archive-2026-11-30-before-Miller-complete-spectrum.md)及open归档。目标原q≤4；真实e/K4两指定值不能同零仍待，R1401根号界、相邻unit及全Gram非退化均不代。
 
-[原Miller中段/幂零块](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)从同R1061对称张量付rem_(u^p−w)(h^mP)=h(w)J的全部w唯一性（含二挠）。真实Rodrigues与最高Cartier槽同相位给三binomial块A/B/C、N=S A⁻¹CB⁻¹CA⁻¹C和指定t*/L，φ̄=−wL(I+w³N)⁻¹t*。N确为单k块，t*末1使其循环；原e=2vt^(m−1)Lt*、10ve+δ²K4=96v⁴t^(m−4)LNt*。这两个低配对不能同零仍待，单块或Gram非退化不代此门。
+原[中段札记](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)已付全部w（含二挠）唯一性、三binomial块A/B/C及N=S A⁻¹CB⁻¹CA⁻¹C；φ̄=−wL(I+w³N)⁻¹t*、N单k幂零块、t*循环。原e=2vt^(m−1)Lt*，10ve+δ²K4=96v⁴t^(m−4)LNt*，仍须两低配对。
+
+[R1440](results/R1440-original-Miller-simple-spectrum-and-exact-character-square-root.md)由同一原三挠Miller值付det(zI+M)=π_k(z)，完整Hankel/正交投影与对称核H给M_WH=−HT；真实两个混合Cartier型锁H=−F₁、F₁²=−J、TF₀=F₁³及δ=2a₀t。循环b的原归一锁全部F₂，F₂²的明确Cauchy每个方子式为单位。原两读数准确为〈J1,h〉及〈T⁻¹J1,J³h〉；首外槽非零仍同旧Padé误差来源，不能代两指定低项。继续消费真平方/循环列与D²边界，不用谱简单或有限域Gram代非零。
 
 ## O4：原I/pI与完整周期
 
@@ -48,4 +50,4 @@ R1425在ambient Γ以三点二差−37/98付f=((Q−1)T)(1)的明确单位输入
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788/run46212590954已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1437已推f7102cd08b1a585ad8bd22abb3dfa34dc0466624（两次ref UNKNOWN均立即新头重建）。root续Γ∩imQ及独核新链；global续Ω/fixedP整共链，O1续实际Pell–Rodrigues/binomial传递和两原系数，O2续MT.2/Hasse及十二核导数。主目标全部OPEN。
+R1439已推5a7cc9689f226852010e0943bd317be69738e076。root续Γ∩imQ；global续实际CM/twister与Ω/fixedP整共链；O1续真平方和两低项；O2续无τ互补高权、A/F同特纤维的B=D^p/p与固定Kummer单位角色。后两新输入仍须完整证明；O0–O6全部OPEN。

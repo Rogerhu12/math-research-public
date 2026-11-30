@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-Mordell-torsion-Hilbert.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-30-before-Miller-complete-spectrum.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -47,34 +47,11 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 ## O1：原两jet及真实p进位
 
-[原Miller中段/幂零块](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)从同R1061对称张量付rem_(u^p−w)(h^mP)=h(w)J的全部w唯一性（含二挠）。真实Rodrigues与最高Cartier槽同相位给三binomial块A/B/C、N=S A⁻¹CB⁻¹CA⁻¹C和指定t*/L，φ̄=−wL(I+w³N)⁻¹t*。N确为单k块，t*末1使其循环；原e=2vt^(m−1)Lt*、10ve+δ²K4=96v⁴t^(m−4)LNt*。这两个低配对不能同零仍待，单块或Gram非退化不代此门。
+R1194–1432与原十三阶Lamé、Pell/Rodrigues的完整尺度、pth修正和失败门，逐字沿[本轮前态](handoff-archive-2026-11-30-before-Miller-complete-spectrum.md)及open归档。目标原q≤4；真实e/K4两指定值不能同零仍待，R1401根号界、相邻unit及全Gram非退化均不代。
 
+原[中段札记](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)已付全部w（含二挠）唯一性、三binomial块A/B/C及N=S A⁻¹CB⁻¹CA⁻¹C；φ̄=−wL(I+w³N)⁻¹t*、N单k幂零块、t*循环。原e=2vt^(m−1)Lt*，10ve+δ²K4=96v⁴t^(m−4)LNt*，仍须两低配对。
 
-[原固定十三阶Lamé札记](notes/2026-11-30-original-fixed-thirteen-order-Lame-kernel.md)把同一A=αU^m的q≥7精确读成A∈D⁷S_(p−7),χ；Artin最高项与apolar配对给ker(L⁶D)，等价于(D²−30U)(D²−20U)(D²−12U)(D²−6U)(D²−2U)D³的指定字符核。整个核为D^(p−4)α²与C_hD^(p−7)α²两条，中央值准确是−I₂/2、20c^(p+1)I₂/(120δ³)+I₅/120。全部pth修正与尺度付清后，两个读数仍回到原左右Dixon谱，不是新的独立障碍；有界第一原函数在β0的固定单位与α0零槽另有真归一，但未排q≥7。
-
-[R1432](results/R1432-original-finite-Pade-Riccati-and-terminal-Dixon-Lame-system.md)的原Hankel/Padé全谱Riccati、真实有限尾、全部尺度/阶乘/符号与末端Db_(m−1)=b²+4a逐字沿本轮前态。安全jet≤p−2，不造H_(m+1)；两端首极仍容q≥7。下札记继续真实原输入，非将整谱非零代指定中央槽。
-
-[R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)的原Fermat三盖、全部φ_n三旗、Wr比例δ^(2n)/D^(2n)𝔅_n、两标记阶(j+1)(q−j)和最高p−1阶逐字沿本轮前态。全部pth歧义已按极界付，不以整族尺度代原e/K4同槽非零。
-
-
-[R1428](results/R1428-original-Cartier-polynomial-flags-and-all-Wronskians-nonzero.md)：两原相邻Fourier输出φ、φ−在同一F_*L中的Atiyah块，严格由Miller乘子g±和U_j=kerD^j给实际嵌入；F*U_j的全局差坐标平凡化及adjunction Hom维j，排除抽象分解未对齐导数旗的缺口。Hφ=g+U_(m−1)⊕g−U_(m−1)，共同核换基aU_(m−1)⊕bU_(m−2)；D²Y非零给全p维K=aU_m⊕bU_(m−1)。最长τ段和ℓ=m最后分母槽一起证明全部Wℓ≠0，1≤ℓ≤m。原近顶Π_r∈k[u]≤r及µ3字符给Π0、Π1、Π2/u各为真单位。仍未得q≤4或e/K4非同零；继续消费互补minor/同源原参数。
-
-
-R1194–1385全部Dixon/Hahn/Racah、Fourier/Cartier/Padé、三挠和相对Picard原式/source/run/hash逐字保于[本次完整前态](open-archive-2026-11-29-before-signed-doubling.md)及原文；不重跑旧窗。AT像、g/W末项、两个−p−1槽、两迹O单位与非对角盖、真六盖惯性均保。R1305同一d=ord₀H_p=ord₀q_N=ord₀r_N；相邻单位、几何简单或群不可约不付e/K₄非同零。
-
-R1392原光滑(2,2)apolar矩阵的核维恰2+6d，e/K₄同零 iff≥14，仍须≤8。R1395的原H_k/S带权和保O单位项、Lang真H₊³=Vπ−v；R1398全部三投影降β³−α³=2v，h=p−2−3d下两非平凡f_j的D^(h−1)末值恰−(c*/δ)β^p/α^p且D^h零。全部原尺度/相位在原文及前态，端点低阶不付最高阶。
-
-R1399给d≤⌊(N+1)/3⌋及d≥1时3T≥2N−1；R1401更给floor((3d+1)²/4)≤3(N−d)+1，即9(d+1)²≤2p+3。原最高D阶≥p+1−√(2p+3)，仍须排d≥2。
-
-R1403全实际极型满足(ℓ+1)(2(q−ℓ)_++Σ(j_P−ℓ)_+)≤2(m−ℓ)，每个1≤ℓ≤m，q=1+3d、m=(p−1)/2；两标记越p清列和各大极Vandermonde支付，无近顶W非零假设。故floor((j_P+3)²/4)≤p+1及6(N−d−T)+2≤√(4p+5)−3，含d0。
-
-R1410/1413的完整原式沿[完整前态](open-archive-2026-11-29-before-first-resonant-period.md)及原文：属五倍二盖锁Cartier负号，静态单极2p−1、原D³链和三归一负槽全部付，d≥2仍恰两实际槽共零；六非核三挠的整µ行/双Vélu/固定两j迹全付，Q(4)仅在p2/5mod9必unit、P(4)读数b_p未付unit，不能把第三臂移作Q(0)/Q′(0)。
-
-[R1419](results/R1419-original-moving-Fourier-contiguous-rows-and-third-ramified-arm.md)：原全µ双移行2gσAσ=E₀−(P/aσ^p)J₀，普通共同图µ=V_a/ψ−P；每臂异常图是原属二盖µ=(c/y)^p。真零度p²−2、两端各q、三二挠正支各p−1给完整有限交长p²−3p+1−2q。三行共零只在E_*超奇异的三个二挠负支，长2ord_wG(−a,w)，并不把其µ单根性当w单根。第三臂R度p−2、四个m分歧、µ₃商三临界值和原端点J₀单位均付；仍须d≤1，不能从交长/反向Cartier把低jet非同零读出。
-
-[R1421](results/R1421-original-full-prime-minus-one-theta-equivariance-and-fixed-half-point-phase.md)：同一Φ在完整E[p−1]上的精确Miller平移，半点余类θ₀给DFT；反射p阶极锁Y=−X^(p)、θ_j^(p²)=θ_-j。全部原三挠网格分母unit，Fp²偶基把Φf写成固定反线性移位，原1/4槽给e=−2vL₁及16ve+4δ²K₄=48bL₁+16b²L₄。R1326二挠先行不重记；仍须两有限和非同零，无有限域正性。
-
-[R1422](results/R1422-original-pth-distribution-transverse-tensor-and-genus-two-Cartier-rows.md)：原H的p分布两处清极后[D,A]=2δ，2KΨ(P−T)真实秩2(p−q+1−1_{q奇})。双原F_Q张量的四零图、准确C及完整行空间k[b]≤p给rank p+1；一次Cartier读同一属二纤维的两个真实升点，A/B独立且D^s A=−2^sc²b^p、D^s B=2^sc²，s=p−1−2q。精确高度仍含q=1+3d，不能从行满秩或一般ordinary推出d≤1。
+[R1440](results/R1440-original-Miller-simple-spectrum-and-exact-character-square-root.md)由同一原三挠Miller值付det(zI+M)=π_k(z)，完整Hankel/正交投影与对称核H给M_WH=−HT；真实两个混合Cartier型锁H=−F₁、F₁²=−J、TF₀=F₁³及δ=2a₀t。循环b的原归一锁全部F₂，F₂²的明确Cauchy每个方子式为单位。原两读数准确为〈J1,h〉及〈T⁻¹J1,J³h〉；首外槽非零仍同旧Padé误差来源，不能代两指定低项。继续消费真平方/循环列与D²边界，不用谱简单或有限域Gram代非零。
 
 ## O2：原 Gaussian 全 good-mask 与共同纤维
 
