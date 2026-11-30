@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 17:57:54 UTC",
-  "source": "229009e0e4646e9e48448d43389ebf76f95fb59b",
-  "purpose": "Continue the genuine R416 sphere on the original R407 48-phase metric with physical height and planar coordinates, and test full two-by-two elliptic height Hessians",
-  "reason": "The true transverse coorientation was present, but a signed transverse component alone missed the smaller Hessian eigenvalue in 1524 of 2280 sampled positive-curvature cases on the independently rotated comparison surface. Recheck the actual R416 parent, its target, and all new complete positions."
+  "requested": "2026-11-30 18:15:07 UTC",
+  "source": "2aae1f353e8373086967dfad268a8a5f3900c962",
+  "purpose": "Continue the 17 true fixed-metric nonruled positions by a continuous per-phase convex line and curvature guard, observed at 65 physical phases",
+  "reason": "The 17 actual chosen states had peaks below 60 ppm, whereas their interpolated family reached 344.56 ppm at 13pi/32. Evaluate the material positions and choose the physical coframe step between those phases."
 }
