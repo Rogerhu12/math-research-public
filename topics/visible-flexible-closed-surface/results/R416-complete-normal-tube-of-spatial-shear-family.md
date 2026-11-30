@@ -120,3 +120,21 @@ $$
 | [整翼、两符号曲率与支撑](../scripts/3f95_r262_spatial_wing_complete_geometry.cjs) | `bf4cecbf4ca0164c0a6d634d7273c0428082d057ec26f5bc588b4bc727830fd4` |
 
 [R414 解析六项导数的独立有限观察](../scripts/3f95_r262_spatial_wing_analytic_jets.cjs) 检查 $P,V,U,A,B,C$ 的数值计算；本结论的全域支付由上述连续区间和有理核完成。
+## 6. 原固定度量的完整三分量粗上界
+
+对同一 R414 闭球与固定 $g$，进一步有
+$$
+ \sup |I_{xx}-g_{xx}|<.000123277,\qquad
+ \sup |I_{xy}-g_{xy}|<.000323444,\qquad I_{yy}=g_{yy},
+ \qquad \sup\|g^{-1/2}(I-g)g^{-1/2}\|_{\mathrm{op}}<.000446400 .
+$$
+中央与静壳的误差均为零。这里两个上界是原 R407 材料坐标的绝对分量误差。该一致界大于题目 $10^{-6}$ 容差。
+
+为在相同坐标中重取目标，记 $\mathcal U_l(y)=\int_{-4W}^y U_{l,y}\,dy$，$S_l=p'\mathcal U_l+p^2\partial_a\mathcal U_l$。原 R407 每一相的纵、横切向分别为 $(1-S_l,p\gamma_{l,a})$ 与 $(-pU_{l,y},\gamma_{l,y})$。因此
+$$
+ g_{xx}=\langle(1-S_l)^2+p^2|\gamma_{l,a}|^2\rangle,\qquad
+ g_{xy}=\langle pU_{l,y}S_l\rangle .
+$$
+由原两个边上的闭合和横反射，$\mathcal U,\partial_a\mathcal U,\gamma_a$ 均可从较近端积分。于是 $|\mathcal U|\le4Wa\sup|J|$，$|\partial_a\mathcal U|\le4W(\sup|J|+2u\sup|J_u|)$。对 $\gamma_{l,y}$ 微分，得到
+$|\gamma_{l,a}^Y|\le 4W(|b'_l|+1.001aT^2)$、
+$|\gamma_{l,a}^Z|\le4W(|b'_l|aT+1.001T)$，其中 $|b'_l|\le2a(.000177+u\,5.705\,10^{-8})$。R416 的真实纵切向与横切向已有逐分量界，故分别以此与上述确定目标比较。$\rho^2\ge1$ 给 $\lambda_{\min}(g)\ge1-|g_{xx}-1|-|g_{xy}|$。在每个实际纵片中用对称残差的行和除以该正下界。最大出现在原跨度 5、子片 9。[完整三分量消费者](../scripts/3f95_r262_spatial_wing_whole_gram.cjs) 的 SHA-256 为 `857ecde3a2604ad8af82c19e1fbfc0b9fc8224e939920ce97c1b06ae6f468f7e`，直接运行即先重算第 5 节的整套几何输入，再对全部 192 片付本界。
