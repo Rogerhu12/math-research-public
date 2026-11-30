@@ -1,0 +1,109 @@
+{
+  "schema": "four-completed-archival-workflow-binding-tables-at-their-original-trigger-v1",
+  "basis": "3c63aae11d4105ed1cb6f1df0638f3f252bad939",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-original-action-source-bindings.json",
+        "name": "ret100o-original-action-source-bindings.json",
+        "bytes": 16496,
+        "git_blob_sha": "d472e4d3e7d84d1649f48c65d6f0a82b6deb06fd",
+        "sha256": "1c51a6c4b9af882f45c301f07864009a0dc80b7819c8bed3d39b2c8b0d15c668"
+      },
+      "new_note": {
+        "role": "Ended archival Actions audit with complete initial request and declared job names from original trigger source",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100o-original-action-source-bindings.json",
+        "name": "ret100o-original-action-source-bindings.json",
+        "bytes": 13978,
+        "sha256": "52f001cd1c08068e15e2b03dbc0fc6efd31684a492e5775bb933117a4dab1d0e",
+        "git_blob_sha": "053521a4d6ddb5ac381baf480a8b5e816e7be04e"
+      },
+      "bytes_saved": 2518,
+      "distinct_archival_actions": 19,
+      "verified_fixed_workflow_or_request_files": 19,
+      "verified_literal_job_names": 25
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-original-action-source-bindings.json",
+        "name": "ret100p-original-action-source-bindings.json",
+        "bytes": 26506,
+        "git_blob_sha": "f03045bc15d7f600021163f2804760920a015af6",
+        "sha256": "abfc91e9420c503a73890544df00ea913b2d82291133fcab922e495793d6d100"
+      },
+      "new_note": {
+        "role": "Ended archival Actions audit with complete initial request and declared job names from original trigger source",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100p-original-action-source-bindings.json",
+        "name": "ret100p-original-action-source-bindings.json",
+        "bytes": 21167,
+        "sha256": "5556349c1c78f1de45d8c5da89c02f7dddbda3bc2eb84e6e34f3a227f59c41f4",
+        "git_blob_sha": "15d6806afb97d5553e2320f39f8fadb51deb333e"
+      },
+      "bytes_saved": 5339,
+      "distinct_archival_actions": 27,
+      "verified_fixed_workflow_or_request_files": 54,
+      "verified_literal_job_names": 22
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-official-closed-source-bindings.json",
+        "name": "ret100q-official-closed-source-bindings.json",
+        "bytes": 17487,
+        "git_blob_sha": "3cc779a0401731f6eccad17be9cf05dfda5cffaf",
+        "sha256": "d466b241556848d5924d4e037f2c43e28a2c0208edd07fc8e27ef78d22dd20d5"
+      },
+      "new_note": {
+        "role": "Ended archival Actions audit with complete initial request and declared job names from original trigger source",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100q-official-closed-source-bindings.json",
+        "name": "ret100q-official-closed-source-bindings.json",
+        "bytes": 13273,
+        "sha256": "b49e2211ca7e12d308758a65ec43196b15c8a3e00c9acf53ab1a009dfa260aa6",
+        "git_blob_sha": "da77b26e6df4a8307ae0506f2be3a04f2d3d92f6"
+      },
+      "bytes_saved": 4214,
+      "distinct_archival_actions": 20,
+      "verified_fixed_workflow_or_request_files": 40,
+      "verified_literal_job_names": 23
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-complete-original-workflow-bindings.json",
+        "name": "ret100s-complete-original-workflow-bindings.json",
+        "bytes": 14922,
+        "git_blob_sha": "0721eb89debbe5919147b31c610a34327dabce39",
+        "sha256": "3c4dd6dd5928440b0170eafd5deb838615351d2e298fc8bd6480c4ad086db513"
+      },
+      "new_note": {
+        "role": "Ended archival Actions audit with complete initial request and declared job names from original trigger source",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-complete-original-workflow-bindings.json",
+        "name": "ret100s-complete-original-workflow-bindings.json",
+        "bytes": 11905,
+        "sha256": "32cc359bee9c82e919a97799e19274a989c0ff67206af4d32b844c47cf9002bd",
+        "git_blob_sha": "61859b69f92c45b14d53686235d26d07fdceed62"
+      },
+      "bytes_saved": 3017,
+      "distinct_archival_actions": 15,
+      "verified_fixed_workflow_or_request_files": 30,
+      "verified_literal_job_names": 13
+    }
+  ],
+  "old_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_run_job_catalogs.mjs",
+    "name": "restore_closed_run_job_catalogs.mjs",
+    "bytes": 2533,
+    "git_blob_sha": "4efb822abb2709e8e8bcc68109fd4805abbec8e8",
+    "sha256": "0cc10ee237c203eebc4b7af371912760ec46de905f11a8bace3e4812b6e839be"
+  },
+  "new_reader": {
+    "role": "Restore original archived workflow names and input identities from the declared immutable trigger",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_closed_run_job_catalogs.mjs",
+    "name": "restore_closed_run_job_catalogs.mjs",
+    "bytes": 6839,
+    "sha256": "346b51b90668eced1c0a3c000e6ad6d38f017f31311ceaa9f7db16ad6e93d12c",
+    "git_blob_sha": "4414fc1f9629ea4cc562d2e4f89e1fb3e1f5382a"
+  },
+  "net_topic_if_all": 10782,
+  "scope": "Four completed RET100O/P/Q/S administrative lookbacks at original Actions job and trigger source metadata, not original scientific files, inputs, or first-hand terminal reports. 143 immutable original small request/workflow identity tuples matched the actual source-commit:path tree Git object, whole size and SHA256. 83 recorded literal job titles also matched their exact immutable original YAML declarations. All run/job IDs, states, times, events, failures, cancellations, incomplete observations, nonmatching fields, and restoration parents remain. The entire four former administrative record bodies were recovered independently and compared byte for byte. Previously published source or output bytes were not regenerated or modified.",
+  "source_size_limits": "Every selected historical source file had an independently verified positive whole UTF-8 byte count below 100000. The administrative restorer enforces that recorded input count and only originally bound .json/.yml/.yaml paths. No scientific processing or API replay is needed.",
+  "interface": "Existing originalJobCatalog CLI and exported function semantics are retained. The optional --prior-trigger-table third argument emits the immediate preceding publication table after checking its complete whole hash."
+}

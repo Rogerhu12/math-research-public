@@ -1,0 +1,184 @@
+{
+  "schema": "three-observed-original-failures-documentary-member-path-continuation-v1",
+  "basis": "b942c746e16c95205c8cc7667450399ca19b9a46",
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run128-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "name": "run128-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "git_blob_sha": "3ad3d5109a4f79b5716242b28dc3f236ed901d43",
+        "bytes": 8389,
+        "sha256": "35f97f0802ee0082bcf8998ebb855e7b1133e9db5eaa778587a7228b865a4437"
+      },
+      "new_note": {
+        "role": "Terminal failed calculation, preserving the original independent scientific exit and all administrative source members",
+        "path": "topics/visible-flex-larger-amplitude/computations/run128-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "name": "run128-concave-grip-and-cartesian-closed-torus-delivery.json",
+        "bytes": 7605,
+        "sha256": "e7fa05efae6566d1b6473aadfdfff34b0ffdedaab394a58695955ebc8b8c6c59",
+        "git_blob_sha": "4d0c49a74f2933f0d7d47dd6b5744aafbf046331"
+      },
+      "bytes_saved": 784,
+      "original_scientific_run": "46321068599",
+      "source_commit": "eb072389ea2317712b00db422d63def2e1f55a94",
+      "original_observed_returns": [
+        {
+          "family": "standard-reverse",
+          "actual_returncode": 1,
+          "status": "observed-original-child"
+        },
+        {
+          "family": "enriched-forward",
+          "actual_returncode": 1,
+          "status": "observed-original-child"
+        },
+        {
+          "family": "enriched-reverse",
+          "actual_returncode": 1,
+          "status": "observed-original-child"
+        },
+        {
+          "family": "standard-forward",
+          "actual_returncode": 1,
+          "status": "observed-original-child"
+        }
+      ],
+      "complete_observation": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run128-concave-grip-and-cartesian-closed-torus-official-terminal.json",
+        "bytes": 6352,
+        "git_blob_sha": "1e2a53e5e44e9c1a286cd9ff547c11214b2a1293",
+        "sha256": "87f4b7db70447ff5aa91c6908ceb81f2d093c66a416e8b925330c60327d31da6"
+      },
+      "unchanged_actual_sources": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run128-concave-grip-and-cartesian-closed-torus-request.json",
+          "bytes": 14771,
+          "git_blob_sha": "1cd39a4accf65def513169d22ae159296d8bb05f",
+          "sha256": "55f64f1bf17635c7cb8129881c32263726f54645cbcc59dbb25cc264da8a9ff3"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run128-concave-grip-and-cartesian-closed-torus-parameters.json",
+          "bytes": 2293,
+          "git_blob_sha": "7c24f667bdd971e23b2dfd660dc9e638add56853",
+          "sha256": "1df1d4c65f94cc73ade112c099d4b6a80403290902eb14164dab164db87bafa4"
+        }
+      },
+      "real_members": 19,
+      "fields": [
+        "/complete_new_or_shared_delivery_files"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run90-rotating-gram-physical-moments-delivery.json",
+        "name": "run90-rotating-gram-physical-moments-delivery.json",
+        "git_blob_sha": "a7a44520652ed9cda080fdae6b9184d8792c44c1",
+        "bytes": 7693,
+        "sha256": "8c958467aaba7191d3719d6ca84a1f0f75c96f2f29c220a6d3abe6635bdc1043"
+      },
+      "new_note": {
+        "role": "Terminal failed calculation, preserving the original independent scientific exit and all administrative source members",
+        "path": "topics/visible-flex-larger-amplitude/computations/run90-rotating-gram-physical-moments-delivery.json",
+        "name": "run90-rotating-gram-physical-moments-delivery.json",
+        "bytes": 5536,
+        "sha256": "27d338066d0aa796820fcfe48b2fdd51c3c0cdb6ad0269df56abf7e524c0387a",
+        "git_blob_sha": "f5d7f3f0b77bdd79939dc9d2410bee496531c771"
+      },
+      "bytes_saved": 2157,
+      "original_scientific_run": "46226488319",
+      "source_commit": "2f1a4f4a107fe0c2ca54e05dbca09c2886036e2e",
+      "original_observed_returns": [
+        [
+          2814,
+          1
+        ]
+      ],
+      "complete_observation": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-R872-run90-original-interface-return-and-identities.json",
+        "bytes": 4367,
+        "git_blob_sha": "cf03269522fe25b52cf89ac3ff701dee9e6bca38",
+        "sha256": "cb0039a4f1972ec0633e4e202cc81561cb5f39d71a82c4686db7200a856149c9"
+      },
+      "unchanged_actual_sources": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run90-rotating-gram-physical-moments-request.json",
+          "bytes": 33777,
+          "git_blob_sha": "ec6903571bf84ade09526666c68d818208bf1487",
+          "sha256": "b81c5861c7052f222ddd1cfd837257e84ffb09d24ae54c96452c73867a5dbe44"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run90-rotating-gram-central-parameters.json",
+          "bytes": 7250,
+          "git_blob_sha": "8fa5f79155a2ec34dcb440d558cd349330fd7203",
+          "sha256": "fd85985a3079bf7eb5fcebe4bde0f0fc62b8b3bc175a5465304f7fbc8a7ccdd6"
+        }
+      },
+      "real_members": 38,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ]
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/run93-mixed-type-whole-width-cauchy-delivery.json",
+        "name": "run93-mixed-type-whole-width-cauchy-delivery.json",
+        "git_blob_sha": "0552eb899f375ba52f0bafe0b4e9c88a2ca1b091",
+        "bytes": 7663,
+        "sha256": "8e96cae38593bfb733c92f059bb8f7942fb4066b542603fe54e3ae89c250bc08"
+      },
+      "new_note": {
+        "role": "Terminal failed calculation, preserving the original independent scientific exit and all administrative source members",
+        "path": "topics/visible-flex-larger-amplitude/computations/run93-mixed-type-whole-width-cauchy-delivery.json",
+        "name": "run93-mixed-type-whole-width-cauchy-delivery.json",
+        "bytes": 5442,
+        "sha256": "583d8a18a58bac89ab9a110cc0861365636b29ab8415386f2f432c2ba4d6ffd7",
+        "git_blob_sha": "8dc5fb4beeaa3f818372bbd94768109a0f6417f5"
+      },
+      "bytes_saved": 2221,
+      "original_scientific_run": "46228062696",
+      "source_commit": "914158cac6e8d91afed00e9ec79c80d6e158dac2",
+      "original_observed_returns": [
+        [
+          2727,
+          1
+        ]
+      ],
+      "complete_observation": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-29-run93-original-full-width-transport-terminal-and-returned-scope.json",
+        "bytes": 14427,
+        "git_blob_sha": "184c7c5c5afb138856fd05a94b98ea88e19d5696",
+        "sha256": "21da46042f969aa06569ded0cdfaf1d504e612ea02c288c3c3d2efe771e6f4cd"
+      },
+      "unchanged_actual_sources": {
+        "request": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run93-mixed-type-whole-width-cauchy-request.json",
+          "bytes": 32813,
+          "git_blob_sha": "aa946503af95b116fd0ae373242c611aa3dfdf85",
+          "sha256": "45548026edc052654c569d780585401f79a4bf366661397bd4101e566f680fd4"
+        },
+        "parameters": {
+          "path": "topics/visible-flex-larger-amplitude/computations/run93-mixed-type-full-width-metric-parameters.json",
+          "bytes": 6229,
+          "git_blob_sha": "9572d2e1abbbbe646aef67e2edbc6817b653af3c",
+          "sha256": "784cb0c3280730caee8cfac89d1e30a086fed9fc6a3328a95e57c4d31df5a5e2"
+        }
+      },
+      "real_members": 39,
+      "fields": [
+        "/complete_new_or_shared_delivery_files",
+        "/complete_retained_scientific_inputs"
+      ]
+    }
+  ],
+  "existing_compatible_reader_from_144": {
+    "role": "Preserve the existing original-publication decoder and expand neighboring documentary source pointers",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_completed_publication_metadata.py",
+    "name": "restore_completed_publication_metadata.py",
+    "bytes": 16046,
+    "sha256": "0fb65530cda000c0a5f6e19af666870f1dd710d14d09aa4ae56b26219890ae39",
+    "git_blob_sha": "aeba27ea4ef71c4212ddb9a114376e6a5d87a70b"
+  },
+  "net_topic_if_all": 5162,
+  "scope": "Only independently observed returncode 1 original science, including all four Run128 families. The existing administrative reader expands the same object names to exact previous pointer values. No original primary, child failure, observed output, payload, source, request, scientific parameter or unknown changed."
+}
