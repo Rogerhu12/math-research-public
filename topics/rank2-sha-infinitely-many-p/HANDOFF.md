@@ -15,8 +15,8 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 d47ec64d6dd7daca2268cd4ac565054dccb44553；私库 5ea51f1b41b38e3018e0bf17a72398a1a58a4b0c；2026-11-30 08:02:59 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 08:02:58 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 ca62224a14ddc716c9724e9a185d7796fa2549a0；私库 7b0130fe593a19ce4be56bed537458323d2d1834；2026-11-30 08:06:41 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 08:06:39 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 主攻一：固定E137的同一完整c0
 
@@ -44,7 +44,7 @@ Cnorm≡−h0b_pd0/(p²−1)·[P³g_(3m)−(3m+1)P²g_(2m)+(3m+1)(m+2)P g_m/2] m
 
 [Hasse真q边](results/R1084-tame-hasse-counterterm-actual-edges.md)：L=(E_(p−1)−1)/[p(p−1)]、H=J−2LF0下降；逐父点M0=0时M1=H_I。K_i=L_i−L=κ_i/A真简单SS极点，ΣK_i=−qj(q)、K_i+K_i^∨=−j(q)，ΣI_iK_i/[qj(q)]给原H-torsor AS坐标。原H_I保(j(q)+2K_i)h_f(B_i)。固定G_q=[q^(1−p)T_q(E_(p−1)f)−a_qE_(p−1)f]/[p(p−1)]整cusp，ΣK_i d_i*f=G_q/A；最高极系数−b^(−(p−2))G_q。
 
-[原固定层边迹的可指定单位](results/R1084-prescribed-unit-original-hasse-edge-trace.md)：原f残块在S_(p+1)恰秩一、唯一整lift g_p。证明用SS除子=J0(389p) torus格，p-new残惯性χ+1排原niveau2。BLZ k=p+1全Zp[[a]] m=0族+Breuil LT给真实ρ_g〈χ〉^(−(p−1)/2)与ρ_E modp²惯性迹不同。手证H¹(GL2(Z/p²),sl2)=0，差cocycle在kerρ_E全sl2。保原Frob_E=diag(1+p,−1−p)及K/ray条件仍可指定a_q(g_p)/p任意，故e_f(G_q/A)是原f的非零单位倍。此为真实下层微分；其SS残数反而为0。**尚缺该单位到原完整indexed CM/Pic读数的实际映射，勿宣Sha。**
+[原固定层边迹的可指定单位](results/R1084-prescribed-unit-original-hasse-edge-trace.md)：原f残块在S_(p+1)恰秩一、唯一整lift g_p。证明用SS除子=J0(389p) torus格，p-new残惯性χ+1排原niveau2。BLZ k=p+1全Zp[[a]] m=0族+Breuil LT给真实ρ_g〈χ〉^(−(p−1)/2)与ρ_E modp²惯性迹不同。手证H¹(GL2(Z/p²),sl2)=0，差cocycle在kerρ_E全sl2。保原Frob_E=diag(1+p,−1−p)及K/ray条件仍可指定a_q(g_p)/p任意，故e_f(G_q/A)是原f的非零单位倍。此为真实下层微分；其SS残数反而为0。[真两入射/推后除p](results/R1084-signed-two-edge-push-original-hasse.md)：B=q(q−1)、τ_i=κ_iD_i²f；实际A1=Bu q^(−w/2)(1−q^w)/(pw)，A1+qA0=B q^(−w/2)b m_q。令t=(q+1)/p、v=b/p、ε=(−1)^(w/2)，(A1−A0)/(pBu)=−ε(t²+v²) modp可取单位。因此全P_l^k(τ_i−τ_j)/p为真(e_i−e_j)单位。源τ_i模p张成全置换模，差本身非p除。**尚缺原mixed对数如何实现这次推后除p及完整indexed CM/Pic映射，勿宣Sha。**
 
 ## 封路、执行与继续
 

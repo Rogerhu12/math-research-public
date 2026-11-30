@@ -491,3 +491,6 @@
 
 
 **R1084：保原辅助q条件可使真实固定层Hasse边迹的f分量为单位**：SS残数格经J0(389p) torus排原niveau2，得S_(p+1)残f块秩一整lift g_p；BLZ未缩盘整族及Breuil LT给ρ_g〈χ〉^(−(p−1)/2)与ρ_E modp²真实惯性迹差。H¹(GL2(Z/p²),sl2)=0迫差在原kernel全sl2，故保Frob_E=diag(1+p,−1−p)及K/ray仍能任定a_q(g_p)/p，得到e_f(G_q/A)单位。原完整CM/Pic读数识别及所需研究p集无穷性仍未付。 [完整证明](results/R1084-prescribed-unit-original-hasse-edge-trace.md)。
+
+
+**R1084：原Hasse真边的完整两入射矩阵及首推后除p给指定差向量单位**：保B=q(q−1)，A1=Bu q^(−w/2)(1−q^w)/(pw)、A1+qA0=B q^(−w/2)b m_q；(A1−A0)/(pBu)=−ε(t²+v²) modp，允许q可使其与原G_q分量同为单位。全目标推送的边差/p生成e_i−e_j；源τ_i模p却嵌入完整置换模，边差自身非p除。原mixed物理分母与此目标除法的识别尚缺。 [完整证明](results/R1084-signed-two-edge-push-original-hasse.md)。
