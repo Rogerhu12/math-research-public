@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原四列全部指标的短区间多对数筛界**：[R1594](results/R1594-original-varying-prime-modulus-and-polylogarithmic-short-interval-sieve.md)四固定列的同指标完幂在任意长H区间仅O((log2H)^(500/167+ε))个，对p=3ᵏt−1一致。更一般所有正指标n=t或3ᵏt−1、各自证人p>(log2H)^(500/167+δ)也有同计数界：固定坏位只删常数，真fine6/降层付复合指标，q=p各失一标签并在差积中控制。采用已登记固定进程θ=.667，保所有有限阈值；稀疏不代有限/排空。
+
 - **原完整解析源的高卷积与p次返回**：[R1595](results/R1595-original-complete-analytic-high-source-and-p-power-return.md)原ordinary analytic完整收缩补齐h=p与p+j（1≤j≤m+1）：前者为−8pR_mθᵖλ₁ᵖΓ_(m+1)/5，后者为同T的完整高jet卷积，不能套跨p阶乘消失。2p由实际normal正合消，所有更高h直接从整FP的至多一个p分母截止。CM analytic只保j≡1mod3；static/常数帧/主化/twister/另一接口及whole I/pI仍待。
 
 - **原P2完整尾和与同一权多项式递推**：[R1593](results/R1593-original-P2-full-tail-and-marked-finite-derivative-recurrence.md)原P2的全高尾由W有限导数截断精确折成全部标记S(d_j)的一条和，保β1及两个端项；R1502的Δ₂=−185/8064消去实际χ，得到指定式(4)。同一C=WH的三阶递推和共振边界证明相邻系数不共零，但目标(17C_k+72C_(k−1))/168及全和的失配仍未证。
