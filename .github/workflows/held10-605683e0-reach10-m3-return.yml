@@ -1,4 +1,4 @@
-name: Read the original joint regular-disk M3 seam and full polar return
+name: Read the actual moderate threefold closed-port continuation and full weighted tail Newton
 on:
   push:
     paths:
@@ -29,7 +29,7 @@ jobs:
         with:
           script: |
             const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
-            for(const [id,run,folder] of [[15373699727,46410833304,'actual-joint'],[15375295329,46410833304,'actual-disk'],[15372718174,46406506634,'cold-cut']]){
+            for(const [id,run,folder] of [[15377906510,46413515527,'actual-joint'],[15378161205,46413515527,'actual-disk'],[15376988753,46405095709,'fullweighted'],[15377367779,46412233675,'fixed-jac']]){
               const key={...context.repo,artifact_id:id};
               const {data:meta}=await github.rest.actions.getArtifact(key);
               if(meta.expired||meta.workflow_run.id!==run)throw Error('Wrong predecessor');
@@ -40,18 +40,22 @@ jobs:
               fs.mkdirSync(up);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',up]);fs.unlinkSync(zip);
               console.log(id,run,sha);
             }
-      - name: Read final physical spline, matched full disk, and earlier cold-cut return
+      - name: Read complete scientific returns without rerunning the original solvers
         shell: python
         run: |
           import gzip, json, os
           from pathlib import Path
           tmp=Path(os.environ['RUNNER_TEMP'])
-          p=next((tmp/'actual-joint').rglob('run.json'))
-          full=json.loads(p.read_bytes());z=json.loads((p.parent/'return.json').read_bytes());s=z['seam']
-          print('M3 JOINT',z['G'],z['frozen_profile']['delta'],z['finite_prefix_and_disk_BC_pass'],full['angular'],full['physical_sha256'],
-                full['prefix_audit']['metric_l1'],full['prefix_audit']['physical_bc_max'],full['prefix_audit']['samples_psi'],full['gates'])
-          print('M3 ACTUAL SEAM', {k:v for k,v in s.items() if k!='scope' and k!='tail_jets'})
-          print('M3 DISK',z['cap_audit'],'first four final physical heights',z['height'][:4])
-          f=next((tmp/'actual-disk').rglob('return.json'));print('M3 FIELD',json.loads(f.read_bytes()))
-          g=next((tmp/'cold-cut').rglob('packet.json.gz'));p=json.loads(gzip.decompress(g.read_bytes()))
-          print('M3 COLD CUT',{k:p['response'].get(k) for k in ('failed','lastIteration','converged','residual')},'source G',p['source']['G'])
+          def find(folder,file='return.json'):
+              return next((tmp/folder).rglob(file))
+          def get(folder,file='return.json'):
+              return json.loads(find(folder,file).read_bytes())
+          cap=get('actual-disk');j=get('actual-joint');p=get('actual-joint','run.json');raw=p['raw_return']
+          assert cap['height']==j['height']
+          print('JOINT-G',json.dumps(dict(G=j['G'],delta=j['frozen_profile']['delta'],RMS=raw['rms'],nodes=raw['nodes'],BC=p['prefix_audit']['physical_bc_max'],metric=p['prefix_audit']['metric_l1'],core=raw['core_summary']['coefficients'][:6],H=j['height'][:6],raw_sha=raw['sha256'],disk_sha=cap['state_sha256'],disk=cap['audit'],outer=p['actual_outer_checks'])))
+          w=get('fullweighted')
+          print('FULL-SCALE',json.dumps({k:v for k,v in w.items() if not isinstance(v,(dict,list))}))
+          q=json.loads(gzip.decompress(find('fullweighted','packet.json.gz').read_bytes()))
+          print('FULL-PACKET',json.dumps({k:q['response'].get(k) for k in ('failed','lastIteration','converged','residual','normalizedResidual','minA','minD')}))
+          step=get('fixed-jac')['complete_original_step']
+          print('FROZEN-STEP',json.dumps({k:v for k,v in step.items() if not isinstance(v,(dict,list))}))
