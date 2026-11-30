@@ -1,0 +1,73 @@
+{
+  "identity": "hard-port physical chord and exact geodesic turning diagnostics on the new circumference-protected material",
+  "base_rule": {
+    "degrees": [
+      1,
+      2,
+      2
+    ],
+    "harmonics": 3,
+    "angle_count": 23,
+    "radial_order": 2,
+    "edge_exponents": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "delta": 0.015625,
+    "edge_window": 0.0009765625,
+    "angle_offset": 0,
+    "target_angles": 27,
+    "winding": 0,
+    "physical_area_rule": [
+      4,
+      96,
+      0
+    ],
+    "calibration_window": 0.015625,
+    "strict_physical": {
+      "amplitude_width": "1/100000",
+      "difference_width": "1/100000000",
+      "reference_width": "1/4",
+      "derivative_width": "1/100",
+      "max_depth": 26
+    },
+    "area_windows": []
+  },
+  "circumference_nodes": 96,
+  "minimum_radius": 0.2,
+  "output": "r935-hard-port",
+  "seconds": 1350,
+  "cache_mb": 800,
+  "k": [
+    -0.195,
+    -0.15,
+    -0.08,
+    0,
+    0.08,
+    0.15,
+    0.195
+  ],
+  "checks": [
+    [
+      4,
+      96,
+      0
+    ],
+    [
+      7,
+      143,
+      0.375
+    ]
+  ],
+  "minimum_reach": 0.0705,
+  "eta": 0.000001
+}
