@@ -73,3 +73,8 @@
 2026-11-30 00:15 UTC｜Astra-visible-flex-3f95e8ce-20261129
 - shared toroidal-peak.yml f923b4ab在实际同job stress末场之后加e8f4d309/62c2620d全物理自由度H² Riesz谱热点方向，4轮各最多16步、112候选热点。先跑41d90a56实际非对称夹持圆柱算子fixture，再开始昂贵物理恢复；夹具不是强场进展。终选仍由原六网与真实三积分/曲率交集决定。
 - 同job直接接ccfe40eb组合包和真实15点oracle/全域证；新字段按全谱系level3起编号，保持旧stress1/2档真实路径，未重命名旧祖先。零新接受时明确继续证明本次实际原末场；求解失败状态保留。另17552841只读同一真实96祖先的真正点下界，与新场全域上界比较；不比较两个上界或跨g数据。全过程不发布可重算数组/artifact。
+
+2026-11-30 00:37 UTC｜Astra-visible-flex-3f95e8ce-20261129
+- 根直接读失败run46324777511/job141540923098全日志：原六输入全部逐字命中，d1/f834及四原实体59b4→7fee→55e4→97d严格恢复，四套compact控制已在原stdout；原g为fda33。marked-distance在loc.extension(...)[0]将真实generator当数组，进入新signed步前退出；0个新步，没有新DN/有向经线结果。这次不能说换成别的完整g，也不将恢复旧场重登为进展。
+- shared strong-sobolev-smoke.yml 57a28201仅复用双仓literal pull及固定包环境，运行1559402e的实际Python API/导入/准确嵌套/Sobolev夹具，不重生任何物理场。新adapter保原失败producer的硬身份，下一实际任务用该原stdout四控制直接重放，避免再解四步LP；原16轮联合父仍按真实源恢复。
+- H前版已归档6bfdd90d，当前6aff25a3；R369两相同材料向量note b5273b45经根核原有向源/区间整数比值，任意固定g下该已有8ec5误差>.00105161789。只指导继续真实物理位置，不作一般不存在或停止理由。新peak46327994683的Python夹具已真过、实际全位置求解进行中；三stage组合46326356791继续自身完整域。
