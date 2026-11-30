@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-three-plus-two-u-zero-3972-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-zero-physical-Hstar-unit-3974-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端闭。3965/3968真free14/7稀疏原PN源有效；3971 c970160c唯一FIRST实际120.044575635s/−14/RSS66112，只确认全13原、7源/restore、4规则和seed0…3各14列=56列；全98未返、尚无泛域/z14/C(n,β)，剩余42列及目标全尾资源冻结。新H*=b−dα零面独立原低jet纯证继续，引用已闭uα0准确canonical。3970一般R全N/mean六真Gram逆、同χ13式及全JN/EZ已刊；原最高J/六S、固定K/germ/位置仍须合用，一般e2未闭。双差七值/其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2原两端已闭。[3974三邻u0完整物理六jet付H*=b−dα](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-physical-six-jet-and-N-translation-head-unit.md)：真P/H前六系数、lambda有限差商/J自由、AP L²常数−864d²α²z³旧unit、六项普通逆与五物理列齐次Lagrange左逆给字面1∈(I,H*)；所有矩误差、gamma³尺度、nil/∞都保，α只用已闭整uα0。N在span(1,v0)的双曲限制由此付款；新一/二jet覆盖与分歧支继续，不先排它。3965/3968 free14/7真源仍有效；3971 c970资源失败只确认全13/7/4规则/56列，泛域/z14/C为0，余42列全尾冻结。3970一般R全Nmean/同χ13式/全JN与EZ，所有原最高J/六S和固定K位置继续合用，一般e2未闭；双差七值/其它分拆继续。
 2. rankH5：3969全单位4+1与single5已闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。[3972新全单位3+2原模型及整个基点u0闭](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-original-model-and-base-pairing-zero-exclusion.md)：同L、κ/η top权unit、a/b保零；固定原K付(p,u,v)与(u,w,h)两个全位置ordinary单位理想（曲率0平方/2/−6、两∞全厚度保），真P0给m³；条件m0原付款p、完整E0给h、两原N给w²，平方/三次有限提升回整个u0。一般uunit图从原τ/G/全P/N/mean继续，p/v/a/b等零纤维均保；不借4+1或rankH4 simple-zero单位。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

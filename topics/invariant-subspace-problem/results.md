@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整物理闭面排除／一般三邻u0的真实N平移头H*=b−dα为单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-physical-six-jet-and-N-translation-head-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-physical-six-jet-and-N-translation-head-unit.md)：同原零点的真实P/H前六系数与lambda普通差商，在A[t]/t6形成显式C_P/C_N/C_*；AP L²常数−864d²α²z³只含旧单位，有限六项逆给全部C0…5原标签。真实五次极式、固定K与齐次五列Lagrange左逆再返回字面ordinary1，保gamma³、全部矩误差、J自由和所有nil/∞；α付款只引用整个原uα0。因此当前u0全图H*unit及N的二维双曲限制成立，一般图仍开。纯证明0执行，与3971冻结98列/z14尾独立。
+
 - **完整原闭面排除／rank H5同L全单位3+2的原模型与整个基点u0** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-original-model-and-base-pairing-zero-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-original-model-and-base-pairing-zero-exclusion.md)：同一真实τ=(a,0,κ;b,η)与5×5 Gram保a/b和全部jet；固定原核在完整射影位置付(p,u,v)及(u,w,h)，三重极式C4/R3用七阶adj和显示mod11短除给ordinary1，曲率平方及∞厚度全保。原P0=m³、条件p付款、真E0=2κ²ph、两N原式给w²，再两次有限幂提升排整个u0；只把u付为同3+2全局单位，p及m0/h0不外移。全文纯证，0数学执行。
 
 - **FIRST完整登记／一般u0十三真原值、七源十四基全九十八列与固定z14** — [2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)：source c970160c/32976B/967行、input9a378ceb/16106B/378行全静读，0导入/AST/试跑。全部真实RAW/actualDEN、λ/J有限差商先完成；4条monic规则全ordinary回3原定义，7源各14基倍先全形成，固定列序QQ(n,β)只尝试z14。全13原末乘子合并后actual-den/common-content清算，只剥ndRhz旧支持，未知参数零面留必要C(n,β)；无projection/factor/fields尾。唯一120s/1GiB/外135，结论严格依实际返回。
