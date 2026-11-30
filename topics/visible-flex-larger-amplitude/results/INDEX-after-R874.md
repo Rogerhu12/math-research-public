@@ -357,3 +357,5 @@
 - [R1168](R1168-the-two-transverse-moments-close-on-every-mark-of-the-middle-annulus-and-both-rotating-caps.md) — 同R1152g两中心横矩逐全角真解，整中环/两转帽三Gram行与全径行精确，held>1.83；有限高频费用实付，小准备弯有.87管，宏场全II/reach与其余角行仍欠。
 
 - [R1170](R1170-a-complete-rigid-collar-fixes-the-R1152-shell-and-both-cap-traces-can-be-released-at-tenth-diameter-thickness.md) — 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
+
+- [R1172](R1172-two-entire-nonrigid-caps-with-uniform-cross-cap-room-on-a-thick-closed-sphere.md) — 新一次g的两整非刚帽从平顶延至44°全rim，三Gram全exact、每正相两rim非平且所有异标跨帽弦有实余量；整比较D<9.18/reach≥.94/握>2/held>2.05/δE>0，但真侧站误差>.60。ε/η需先共同固定在存在邻域，不冒任意机器值；全侧/全period及有限非凸输入另付。
