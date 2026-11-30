@@ -1,0 +1,243 @@
+{
+  "schema": "ended-administrative-download-audits38-40-exact-sharing-v1",
+  "basis": "2239792b4616c1add3af9f61c0dad245f3ea3bd1",
+  "depends_on_first_capacity_spec": {
+    "role": "Ready independent ended administrative publication81/82 sharing capacity",
+    "path": ".github/publication/visible-larger/ended-publication81-82-exact-sharing.json",
+    "name": "ended-publication81-82-exact-sharing.json",
+    "bytes": 18138,
+    "sha256": "4ace54bba6c8cd12b8072b2a311d181229b3c57374dc90f6086f8367e9428abf",
+    "git_blob_sha": "d8913887fe3171a2f1ae6c14f631696ff92b6727"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "bytes": 88784,
+        "sha256": "3799a6276dfb0b6bcacee56d527f839f1e06d19e4b004a795bf31df25e62c6da",
+        "git_blob_sha": "18504a759582ff48b19412660aa980b61e28d136"
+      },
+      "new_note": {
+        "role": "Complete reversible metadata sharing of ended actual28 download-receipt audit40",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "name": "legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "bytes": 66477,
+        "sha256": "0ee781ab32d9dc9c3e1b4852e82f018624a99fb9d86f31f70941c1f2bca62997",
+        "git_blob_sha": "173a2748e462430a587158e8a7c66fd7c736732c"
+      },
+      "bytes_saved": 22307
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 55418,
+        "sha256": "1ee15eea3fba553d884937c273de47936a256822daddff7a28eab7513a1ec933",
+        "git_blob_sha": "491f816fbd86a94d0e57e9c0e92af590c48751e4"
+      },
+      "new_note": {
+        "role": "Complete reversible metadata-row sharing of ended download-receipt audit38",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "name": "legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 50348,
+        "sha256": "ff69e1e25baebafcc744e4dc03d9159456d1ef1c4c8dd3b324da45ce1a0f33a7",
+        "git_blob_sha": "ec3cb3e989285c6fcb39b4f2d38e68161c595131"
+      },
+      "bytes_saved": 5070
+    }
+  ],
+  "helper_update": {
+    "old": {
+      "role": "Exact whole-byte inverse for ended administrative audit sharing",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 2895,
+      "sha256": "408391003861a4c704cf0db983488c82971119ec7d8ea0f96808f70923a93ef9",
+      "git_blob_sha": "96d7078373b8d34752e323ea3f5c411d35cdc9ca"
+    },
+    "new": {
+      "role": "Exact administrative inverse supports literal row columns and original immutable source_commit records",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 3575,
+      "sha256": "ef7d5cecf158718d927b5491a8146e1cbb5a0fda932cd25a125ceb445de977e9",
+      "git_blob_sha": "cef256f96578bef7e1bdb34e11132715ba821143"
+    }
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Complete reversible metadata sharing of ended actual28 download-receipt audit40",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+      "name": "legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+      "bytes": 66477,
+      "sha256": "0ee781ab32d9dc9c3e1b4852e82f018624a99fb9d86f31f70941c1f2bca62997",
+      "git_blob_sha": "173a2748e462430a587158e8a7c66fd7c736732c",
+      "expected_sha": "18504a759582ff48b19412660aa980b61e28d136"
+    },
+    {
+      "role": "Complete reversible metadata-row sharing of ended download-receipt audit38",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+      "name": "legacy-artifact-fetch-receipts-retention-38-provenance.json",
+      "bytes": 50348,
+      "sha256": "ff69e1e25baebafcc744e4dc03d9159456d1ef1c4c8dd3b324da45ce1a0f33a7",
+      "git_blob_sha": "ec3cb3e989285c6fcb39b4f2d38e68161c595131",
+      "expected_sha": "491f816fbd86a94d0e57e9c0e92af590c48751e4"
+    },
+    {
+      "role": "Exact administrative inverse supports literal row columns and original immutable source_commit records",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 3575,
+      "sha256": "ef7d5cecf158718d927b5491a8146e1cbb5a0fda932cd25a125ceb445de977e9",
+      "git_blob_sha": "cef256f96578bef7e1bdb34e11132715ba821143",
+      "expected_sha": "96d7078373b8d34752e323ea3f5c411d35cdc9ca"
+    }
+  ],
+  "net_topic_bytes_saved_before_H_log": 26697,
+  "independent_original_requests": [
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/computations/public-mainline-request.json",
+        "source_commit": "1a9f7197de73b81c076383a625256c8e236a6762",
+        "git_blob_sha": "46de9b54828d1533ef80d1708a8d177e5ddf2bcf",
+        "bytes": 987,
+        "sha256": "af9e8b047cd3deb9067abd3057b3a03edb3481e477587d97343b279ac794d1ec"
+      },
+      "copied_place": [
+        "runs",
+        0,
+        "original_request",
+        "complete_original_value"
+      ],
+      "whole_raw_bytes_and_sha256_checked": true,
+      "complete_json_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/computations/public-mainline-request.json",
+        "source_commit": "6d19fb8c81bebd411ec3863129585dfee261032e",
+        "git_blob_sha": "52d1899114d845e83618bcbb9615a445da61a21d",
+        "bytes": 1633,
+        "sha256": "7cd3862c4659fed3135fe8bb43f0e08e65b16020a5a92d45a1b460cf99b1c6cf"
+      },
+      "copied_place": [
+        "runs",
+        1,
+        "original_request",
+        "complete_original_value"
+      ],
+      "whole_raw_bytes_and_sha256_checked": true,
+      "complete_json_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/computations/public-mainline-request.json",
+        "source_commit": "ceb4cd61e1a2211901dfd4c287ec28fe92309e4b",
+        "git_blob_sha": "e1c871f3ae010b0a331bcfb8d101a16591a281a7",
+        "bytes": 1624,
+        "sha256": "f7e0265f425c00c82a7e8c175e44088d4e5c113bb5a235902e8eb6608ebdfe6b"
+      },
+      "copied_place": [
+        "runs",
+        2,
+        "original_request",
+        "complete_original_value"
+      ],
+      "whole_raw_bytes_and_sha256_checked": true,
+      "complete_json_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/computations/public-mainline-request.json",
+        "source_commit": "56e8912844b6d7fafa268a9da8f184d6d055756f",
+        "git_blob_sha": "eec606966a55380ff49c7a18ba04697eb7a071a8",
+        "bytes": 2394,
+        "sha256": "376c6dd18d9abe385372d30993a4e4ab7216b8b9335d292636d67a5689ed7e78"
+      },
+      "copied_place": [
+        "runs",
+        3,
+        "original_request",
+        "complete_original_value"
+      ],
+      "whole_raw_bytes_and_sha256_checked": true,
+      "complete_json_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/computations/public-mainline-request.json",
+        "source_commit": "0beffe5a963015a4063a8c53d4a92fec32205005",
+        "git_blob_sha": "c336a62f15305b82c83981dea40a79140c9c890e",
+        "bytes": 1943,
+        "sha256": "3191dab2653ae2b9ebe8621db4459c6e5c01bb80ed349644c467d7c6dbc134a7"
+      },
+      "copied_place": [
+        "runs",
+        4,
+        "original_request",
+        "complete_original_value"
+      ],
+      "whole_raw_bytes_and_sha256_checked": true,
+      "complete_json_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/computations/public-mainline-request.json",
+        "source_commit": "34abbdf26804307a61fa4d18139c969c1cf9c445",
+        "git_blob_sha": "04a03b4a6343354d01774209af7fdf4f194b7c53",
+        "bytes": 2616,
+        "sha256": "96b8e0bce17e99f30543d7d2a88f2e0c91549d22ef16c30a1f7bafc403359963"
+      },
+      "copied_place": [
+        "runs",
+        5,
+        "original_request",
+        "complete_original_value"
+      ],
+      "whole_raw_bytes_and_sha256_checked": true,
+      "complete_json_object_equality_verified": true
+    },
+    {
+      "record": {
+        "path": "topics/visible-flex-larger-amplitude/computations/public-mainline-request.json",
+        "source_commit": "5c6f45fcac65d96f6b64c8d97f842efcd280f342",
+        "git_blob_sha": "3356ed11c5a8523b4856a7fe7743b58e0adf5807",
+        "bytes": 2158,
+        "sha256": "e4d4a535f34d0060b749a0ce84cfbe3bd49f30d6c609b00a640868a3bc1bcf63"
+      },
+      "copied_place": [
+        "runs",
+        6,
+        "original_request",
+        "complete_original_value"
+      ],
+      "whole_raw_bytes_and_sha256_checked": true,
+      "complete_json_object_equality_verified": true
+    }
+  ],
+  "complete_inverse_checks": {
+    "audit40_whole_bytes": 88784,
+    "audit38_whole_bytes": 55418,
+    "original_publication81_unchanged_inverse": 64062,
+    "original_publication82_unchanged_inverse": 61225,
+    "all_four_exact_full_byte_strings": true,
+    "source_count": 7,
+    "source_total_bytes": 13355
+  },
+  "scope": "These are already ended administrative download/extraction-receipt audit copies. Share seven complete request-object duplicates against independent immutable original request files; store repeated administrative metadata-row key names once. Every field, number, string, complete run/source/path/whole hash and unknown remains in its literal original value or independently verified whole original. No scientific original is modified or retired.",
+  "protected_unmodified": [
+    "retention37 remains exact Gitf5fafa86484119a76e6bdb12c5b7382a6f8f0b87 68987 bytes; no replacement created",
+    "retention36",
+    "RET63 and RET75",
+    "run46/48/49 and oldR48",
+    "all active/prepared sources, true recovery parents, original arrays/reports, unique unknown states"
+  ],
+  "existing_audit38_restore_chain": "Its original_public_audit_sources binding is unchanged after this new exact layer expands. The existing updated restore_completed_audit_source_fields.mjs restores the immediate original55418-byte audit before the previous independent-original reconstruction.",
+  "not_done": [
+    "No main/refs/QUEUE mutations",
+    "No scientific calculation or regeneration",
+    "No fixture/AST/preflight",
+    "No whole file >=100000 bytes or binary fetched",
+    "No receipt arrays/artifacts fetched or split"
+  ],
+  "operation": "Use the existing ordinary terminal-git publisher for only these three complete small-text replacements, preserving all expected_sha guards and normal actual pull/H/log."
+}

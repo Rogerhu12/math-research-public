@@ -1,0 +1,254 @@
+{
+  "schema": "same-four-ended-admin-audits-literal-and-column-sharing-v1",
+  "basis": "2239792b4616c1add3af9f61c0dad245f3ea3bd1",
+  "dependencies": [
+    {
+      "role": "Ready independent ended administrative publication81/82 sharing capacity",
+      "path": ".github/publication/visible-larger/ended-publication81-82-exact-sharing.json",
+      "name": "ended-publication81-82-exact-sharing.json",
+      "bytes": 18138,
+      "sha256": "4ace54bba6c8cd12b8072b2a311d181229b3c57374dc90f6086f8367e9428abf",
+      "git_blob_sha": "d8913887fe3171a2f1ae6c14f631696ff92b6727"
+    },
+    {
+      "role": "Second exact ended administrative capacity, preserving every protected scientific original",
+      "path": ".github/publication/visible-larger/ended-download-audits38-40-exact-sharing.json",
+      "name": "ended-download-audits38-40-exact-sharing.json",
+      "bytes": 11162,
+      "sha256": "3728ae568dfae2351b24c6bfefb47cd46889ce62ca9fd91d4f769fba201a7e94",
+      "git_blob_sha": "6395e1cbcadedc30ea47e1ffccacca1fc9339d25"
+    }
+  ],
+  "rows": [
+    {
+      "old_note": {
+        "role": "Exact reversible sharing of ended publication audit81",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "name": "legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 53816,
+        "sha256": "2dbd8a51afeefd8c3f307f5e50b1f7e0b61d1206fd9fbbdbcf232fd7b9f754be",
+        "git_blob_sha": "bbd5397ac3a71f9e73064b13b44fa57a1d6d8134"
+      },
+      "new_note": {
+        "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "name": "legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 38770,
+        "sha256": "219b7abac7ce22e4c9dc349a3a8a95d5dbc4218520c9588ce1e2924b4100b5b3",
+        "git_blob_sha": "fd9e3fc885493af6e62ad37d004b8cbbad99fe75"
+      },
+      "bytes_saved": 15046,
+      "literal_dictionary_entries": 103,
+      "original_whole": {
+        "path": "computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 64062,
+        "sha256": "c259d22b15f5aa43fb87ca7de439200db3b11d213b5428b916c2d5535cb1acf2",
+        "git_blob_sha": "5e07b6c9b0298f964040a3396baeadce665bcd38",
+        "exact_original_whole_bytes": true
+      }
+    },
+    {
+      "old_note": {
+        "role": "Exact reversible sharing of ended publication audit82",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "name": "legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "bytes": 38799,
+        "sha256": "f3b470134faa6768d5fa30ae671565167e2fa89d3e3101c0df75fb8659484c58",
+        "git_blob_sha": "8401580f0f85d70cf4b63ee9917913190396e5f3"
+      },
+      "new_note": {
+        "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "name": "legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "bytes": 29232,
+        "sha256": "dd7f2eb7ef0ef1520e9e5699045755563096d0414e01373a40b24b4affe1f280",
+        "git_blob_sha": "8f4e0c6482e4f5accaf4b918ce8920bc7bb99e49"
+      },
+      "bytes_saved": 9567,
+      "literal_dictionary_entries": 34,
+      "original_whole": {
+        "path": "computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "bytes": 61225,
+        "sha256": "a9292d1d4673275f5f7ec8e02205cce65b7745be3bd1b3d84c05099498089fc3",
+        "git_blob_sha": "b09f4747caf204fee704507caf5d760f24892ca9",
+        "exact_original_whole_bytes": true
+      }
+    },
+    {
+      "old_note": {
+        "role": "Complete reversible metadata sharing of ended actual28 download-receipt audit40",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "name": "legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "bytes": 66477,
+        "sha256": "0ee781ab32d9dc9c3e1b4852e82f018624a99fb9d86f31f70941c1f2bca62997",
+        "git_blob_sha": "173a2748e462430a587158e8a7c66fd7c736732c"
+      },
+      "new_note": {
+        "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "name": "legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "bytes": 59901,
+        "sha256": "3e4c36abea58aa1e92b9c0fcb1571633a3954eba5e4dbea1736a4411e5587040",
+        "git_blob_sha": "16688bb30ca44fd049c12d7aa64d5001ec9438f9"
+      },
+      "bytes_saved": 6576,
+      "literal_dictionary_entries": 79,
+      "original_whole": {
+        "path": "computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "bytes": 88784,
+        "sha256": "3799a6276dfb0b6bcacee56d527f839f1e06d19e4b004a795bf31df25e62c6da",
+        "git_blob_sha": "18504a759582ff48b19412660aa980b61e28d136",
+        "exact_original_whole_bytes": true
+      }
+    },
+    {
+      "old_note": {
+        "role": "Complete reversible metadata-row sharing of ended download-receipt audit38",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "name": "legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 50348,
+        "sha256": "ff69e1e25baebafcc744e4dc03d9159456d1ef1c4c8dd3b324da45ce1a0f33a7",
+        "git_blob_sha": "ec3cb3e989285c6fcb39b4f2d38e68161c595131"
+      },
+      "new_note": {
+        "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+        "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "name": "legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 41369,
+        "sha256": "3f9645b5e38283ba55160c35fa00c9e6e3b59241f630e2cf85ba030c7e30aa21",
+        "git_blob_sha": "aacf58b613252401778353b3ab2c979c28ca7469"
+      },
+      "bytes_saved": 8979,
+      "literal_dictionary_entries": 73,
+      "original_whole": {
+        "path": "computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 55418,
+        "sha256": "1ee15eea3fba553d884937c273de47936a256822daddff7a28eab7513a1ec933",
+        "git_blob_sha": "491f816fbd86a94d0e57e9c0e92af590c48751e4",
+        "exact_original_whole_bytes": true
+      }
+    }
+  ],
+  "helper_update": {
+    "old": {
+      "role": "Exact administrative inverse supports literal row columns and original immutable source_commit records",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 3575,
+      "sha256": "ef7d5cecf158718d927b5491a8146e1cbb5a0fda932cd25a125ceb445de977e9",
+      "git_blob_sha": "cef256f96578bef7e1bdb34e11132715ba821143"
+    },
+    "new": {
+      "role": "Exact full-original administrative inverse for literal dictionaries, rows and independent originals",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 4272,
+      "sha256": "e1490046d011af82157ce95b94898f256bc4db2390e7511b956d89e6b1f5392d",
+      "git_blob_sha": "5d2d4440a3a9312dc0ee7c06bfaaa2958bbb5fe7"
+    }
+  },
+  "ordinary_cli_files": [
+    {
+      "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+      "name": "legacy-four-publication-receipts-retention-81-complete-provenance.json",
+      "bytes": 38770,
+      "sha256": "219b7abac7ce22e4c9dc349a3a8a95d5dbc4218520c9588ce1e2924b4100b5b3",
+      "git_blob_sha": "fd9e3fc885493af6e62ad37d004b8cbbad99fe75",
+      "expected_sha": "bbd5397ac3a71f9e73064b13b44fa57a1d6d8134"
+    },
+    {
+      "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+      "name": "legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+      "bytes": 29232,
+      "sha256": "dd7f2eb7ef0ef1520e9e5699045755563096d0414e01373a40b24b4affe1f280",
+      "git_blob_sha": "8f4e0c6482e4f5accaf4b918ce8920bc7bb99e49",
+      "expected_sha": "8401580f0f85d70cf4b63ee9917913190396e5f3"
+    },
+    {
+      "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+      "name": "legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+      "bytes": 59901,
+      "sha256": "3e4c36abea58aa1e92b9c0fcb1571633a3954eba5e4dbea1736a4411e5587040",
+      "git_blob_sha": "16688bb30ca44fd049c12d7aa64d5001ec9438f9",
+      "expected_sha": "173a2748e462430a587158e8a7c66fd7c736732c"
+    },
+    {
+      "role": "Exact literal duplicate and metadata-column sharing in the same ended administrative audit",
+      "path": "topics/visible-flex-larger-amplitude/computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+      "name": "legacy-artifact-fetch-receipts-retention-38-provenance.json",
+      "bytes": 41369,
+      "sha256": "3f9645b5e38283ba55160c35fa00c9e6e3b59241f630e2cf85ba030c7e30aa21",
+      "git_blob_sha": "aacf58b613252401778353b3ab2c979c28ca7469",
+      "expected_sha": "ec3cb3e989285c6fcb39b4f2d38e68161c595131"
+    },
+    {
+      "role": "Exact full-original administrative inverse for literal dictionaries, rows and independent originals",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 4272,
+      "sha256": "e1490046d011af82157ce95b94898f256bc4db2390e7511b956d89e6b1f5392d",
+      "git_blob_sha": "5d2d4440a3a9312dc0ee7c06bfaaa2958bbb5fe7",
+      "expected_sha": "cef256f96578bef7e1bdb34e11132715ba821143"
+    }
+  ],
+  "note_bytes_saved": 40168,
+  "helper_growth": 697,
+  "net_topic_bytes_saved_before_H_log": 39471,
+  "combined_net_all_three_before_H_log": 95812,
+  "scope": "Only the same four already-ended administrative audits81,82,40,38 accepted in the first two packages. No new candidate group. This is literal duplicate sharing: repeated identical JSON string values occur once in a visible dictionary; $ad is an integer index into that literal string array. Repeated object field names occur once in visible row schemas. No value is encoded, truncated, summarized, deleted, inferred or recomputed. All four original whole texts were independently read below100000 bytes, and every current field exactly reconstructs the full original byte string.",
+  "reconstruction": {
+    "reader": {
+      "role": "Exact full-original administrative inverse for literal dictionaries, rows and independent originals",
+      "path": "topics/visible-flex-larger-amplitude/scripts/completed_administrative_sharing.mjs",
+      "name": "completed_administrative_sharing.mjs",
+      "bytes": 4272,
+      "sha256": "e1490046d011af82157ce95b94898f256bc4db2390e7511b956d89e6b1f5392d",
+      "git_blob_sha": "5d2d4440a3a9312dc0ee7c06bfaaa2958bbb5fe7"
+    },
+    "order": "Decode literal string references; restore literal row objects and exact in-document duplicate fields; read the already verified independent original request/runtime/status records only by complete commit/path/size/Git/SHA256; verify complete original audit bytes and both whole hashes. Existing restore_completed_audit_source_fields then performs any older unchanged recovery layer.",
+    "full_byte_inverse_checks": [
+      {
+        "path": "computations/legacy-four-publication-receipts-retention-81-complete-provenance.json",
+        "bytes": 64062,
+        "sha256": "c259d22b15f5aa43fb87ca7de439200db3b11d213b5428b916c2d5535cb1acf2",
+        "git_blob_sha": "5e07b6c9b0298f964040a3396baeadce665bcd38",
+        "exact_original_whole_bytes": true
+      },
+      {
+        "path": "computations/legacy-eight-ci-publication-receipts-retention-82-provenance.json",
+        "bytes": 61225,
+        "sha256": "a9292d1d4673275f5f7ec8e02205cce65b7745be3bd1b3d84c05099498089fc3",
+        "git_blob_sha": "b09f4747caf204fee704507caf5d760f24892ca9",
+        "exact_original_whole_bytes": true
+      },
+      {
+        "path": "computations/legacy-actual28-receipts-and-system-metadata-retention-40-provenance.json",
+        "bytes": 88784,
+        "sha256": "3799a6276dfb0b6bcacee56d527f839f1e06d19e4b004a795bf31df25e62c6da",
+        "git_blob_sha": "18504a759582ff48b19412660aa980b61e28d136",
+        "exact_original_whole_bytes": true
+      },
+      {
+        "path": "computations/legacy-artifact-fetch-receipts-retention-38-provenance.json",
+        "bytes": 55418,
+        "sha256": "1ee15eea3fba553d884937c273de47936a256822daddff7a28eab7513a1ec933",
+        "git_blob_sha": "491f816fbd86a94d0e57e9c0e92af590c48751e4",
+        "exact_original_whole_bytes": true
+      }
+    ],
+    "independent_originals": "Same17 complete originals for82 and same7 for40 from prior specs; no additional source required. Those sources remain unchanged.",
+    "same_file_scopes_retained": true
+  },
+  "preserved": "Every actual scientific source, parameter original, array/report, live/prepared input, genuine recovery parent and unique unknown state is unchanged. All protections36/37/46/48/49/oldR48/RET63/75 continue; no retention37 replacement was created.",
+  "not_done": [
+    "No refs/main/QUEUE changes",
+    "No science or scientific evaluation",
+    "No fixture/AST/preflight",
+    "No large or binary API body",
+    "No data splitting or encoding"
+  ],
+  "operation": "Install the five complete small-text replacements through the existing ordinary terminal-git publisher with exact expected_sha guards; normal root actual pull and H/log remain external to this spec."
+}

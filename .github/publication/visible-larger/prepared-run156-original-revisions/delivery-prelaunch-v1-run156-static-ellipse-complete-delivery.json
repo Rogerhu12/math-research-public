@@ -1,0 +1,354 @@
+{
+  "schema": "run156-complete-original-full-scientific-delivery-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "status_at_delivery": "First original full-budget execution requested; no actual PID/frozen target/result presumed",
+  "request": {
+    "role": "Run156 complete original actual-piece full-budget request",
+    "path": "topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-request.json",
+    "name": "run156-static-ellipse-request.json",
+    "bytes": 8403,
+    "sha256": "83f2f63a52e86bb3b6f34c284fbe439d351aa2397c3229336970b37ef49c18ec",
+    "git_blob_sha": "49ce15a497a4179fb0e7305b13a639d052d42b21"
+  },
+  "complete_sources": [
+    {
+      "kind": "r1220-base",
+      "role": "complete R1220 genuinely taller physical seed",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1220_tall_ellipse_static_seed.py",
+      "name": "r1220_tall_ellipse_static_seed.py",
+      "bytes": 9513,
+      "git_blob_sha": "ed226f478dc1b59fec4077a64844c86cae913b6c",
+      "sha256": "be302a070c7363498552eebc9676060fcb1b558b4a01a2d6be4f9ebfef584f01"
+    },
+    {
+      "kind": "r1221-physical",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_equal_perimeter_round_tail_seed.py",
+      "bytes": 5985,
+      "git_blob_sha": "0d850d7432734e2536ad223c0c04d4aabe1c7607",
+      "sha256": "59ee1d0cefc79efc0266be7a88b10d9c15bb9d0f4f50bf93877cc6b7b0a17114",
+      "name": "r1221_equal_perimeter_round_tail_seed.py"
+    },
+    {
+      "kind": "seed",
+      "role": "Run156 complete pooled-reference seed selector and every true clock piece boundary",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_seed.py",
+      "name": "r1221_run156_seed.py",
+      "bytes": 1135,
+      "sha256": "16474c4fd813c68a88d493b07fc77a8b57dba82b73dff80bbcf71c38bec64ccc",
+      "git_blob_sha": "5e3b56fed28df204b1b015f8ca9eddea8c19b994"
+    },
+    {
+      "kind": "model",
+      "role": "Run156 complete original Gram model retaining all inherited nodes plus every actual clock piece",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_gram_model.py",
+      "name": "r1221_static_gram_model.py",
+      "bytes": 18407,
+      "sha256": "ce0418137e43ea4104d91285632e666a905534a17b1bc8daa3110a9e076d4a3a",
+      "git_blob_sha": "a92fb8115cc4db0acfb9b9931d2252e8a0bc5ecd"
+    },
+    {
+      "kind": "geometry",
+      "role": "Run156 whole geometry/profile/meshes with actual original clock boundaries added and all inherited nodes retained",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_static_geometry_reports.py",
+      "name": "r1221_static_geometry_reports.py",
+      "bytes": 17306,
+      "sha256": "ef6f4458ceec4c52b4792d888566ceb752ed090d8e62ccf19eab67ed3a56b53a",
+      "git_blob_sha": "198d91bf384484eb06523890245190e0a9c45ef8"
+    },
+    {
+      "kind": "driver",
+      "role": "Run156 complete original driver; full inherited scientific budget and exact same-target worker continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1221_run156_static_ellipse.py",
+      "name": "r1221_run156_static_ellipse.py",
+      "bytes": 12243,
+      "sha256": "1d6ea36edaf6f831cf709417e77eddd04c4a526f1b126d25be89e617a04bd0e5",
+      "git_blob_sha": "0bb5ad365d57b93575e5d6ad0d1a61d82aabd918"
+    },
+    {
+      "kind": "supervisor",
+      "role": "Run156 complete original supervisor; full inherited scientific budget and exact same-target worker continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/observe_run156_static_ellipse.py",
+      "name": "observe_run156_static_ellipse.py",
+      "bytes": 18230,
+      "sha256": "fc3775f11a7bc4eba0bb9bd040d0b5b9b632aaefea6ccaeb960a1ddc626b531b",
+      "git_blob_sha": "7a468c20c5b59634fbdfcef13e890d8ca4c0650b"
+    },
+    {
+      "kind": "after-upload",
+      "role": "Run156 complete original after-upload; full inherited scientific budget and exact same-target worker continuation",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/run156_after_upload.py",
+      "name": "run156_after_upload.py",
+      "bytes": 4279,
+      "sha256": "f7eca0c7af87f8aa27e46f4ea6b9f6f563dadaf71679e3342b4155d8ab7b5fc3",
+      "git_blob_sha": "dfd061090fa0079106aabe0ddc4d3bd6071fcd23"
+    },
+    {
+      "kind": "workflow",
+      "role": "Run156 complete original workflow; full inherited scientific budget and exact same-target worker continuation",
+      "path": ".github/workflows/visible-larger-run156-static-ellipse.yml",
+      "name": "visible-larger-run156-static-ellipse.yml",
+      "bytes": 5995,
+      "sha256": "d15b4521bc5c75cca3b3054e33229321f81d84223c099272aa859a4c3064562b",
+      "git_blob_sha": "b903d6ffc4cadda9c7680edaaa65a0896176ffda"
+    },
+    {
+      "kind": "parameters",
+      "role": "Run156 complete original parameters including actual clock pieces without reducing any inherited budget",
+      "path": "topics/visible-flex-larger-amplitude/computations/run156-static-ellipse-parameters.json",
+      "name": "run156-static-ellipse-parameters.json",
+      "bytes": 7938,
+      "sha256": "9330ea6184cc010d6b7c4d8cc1d19849c984831be3316d286d35048400125f8c",
+      "git_blob_sha": "0b9c6ea256fea5f1937635f46ec126edfc1b9a25"
+    }
+  ],
+  "complete_original_parameters": {
+    "schema": "run156-original-equal-perimeter-round-tail-full-budget-v1",
+    "run_name": "Run156",
+    "scope": "Independent published R1221 whole physical equal-perimeter round-tail sphere, starting with its explicit pooled E=Ebase+.11*lambda_prime^2 reference. Three full joint-design stages followed by exactly one frozen target and all original fixed/refit stages. Prepared Run155 remains unlaunched and complete.",
+    "stages": [
+      {
+        "id": "design-00",
+        "kind": "design",
+        "angular_order": 4,
+        "radial_intervals": 4,
+        "iterations": 24,
+        "linear_iterations": 512,
+        "linear_tolerance": 1e-10
+      },
+      {
+        "id": "design-01",
+        "kind": "design",
+        "angular_order": 6,
+        "radial_intervals": 6,
+        "iterations": 24,
+        "linear_iterations": 768,
+        "linear_tolerance": 1e-10
+      },
+      {
+        "id": "design-02",
+        "kind": "design",
+        "angular_order": 8,
+        "radial_intervals": 8,
+        "iterations": 32,
+        "linear_iterations": 1024,
+        "linear_tolerance": 1e-10
+      },
+      {
+        "id": "fixed-00",
+        "kind": "fixed",
+        "angular_order": 8,
+        "radial_intervals": 8,
+        "iterations": 12,
+        "linear_iterations": 768,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "fixed-01",
+        "kind": "fixed",
+        "angular_order": 12,
+        "radial_intervals": 12,
+        "iterations": 16,
+        "linear_iterations": 1024,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "fixed-02",
+        "kind": "fixed",
+        "angular_order": 16,
+        "radial_intervals": 16,
+        "iterations": 20,
+        "linear_iterations": 1024,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "fixed-03",
+        "kind": "fixed",
+        "angular_order": 20,
+        "radial_intervals": 20,
+        "iterations": 20,
+        "linear_iterations": 1536,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "fixed-04",
+        "kind": "fixed",
+        "angular_order": 24,
+        "radial_intervals": 24,
+        "iterations": 24,
+        "linear_iterations": 1536,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "fixed-05",
+        "kind": "fixed",
+        "angular_order": 28,
+        "radial_intervals": 28,
+        "iterations": 24,
+        "linear_iterations": 2048,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "refit-00",
+        "kind": "refit",
+        "angular_order": 32,
+        "radial_intervals": 32,
+        "iterations": 16,
+        "linear_iterations": 2048,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "refit-01",
+        "kind": "refit",
+        "angular_order": 40,
+        "radial_intervals": 40,
+        "iterations": 20,
+        "linear_iterations": 2560,
+        "linear_tolerance": 1e-12
+      },
+      {
+        "id": "refit-02",
+        "kind": "refit",
+        "angular_order": 48,
+        "radial_intervals": 48,
+        "iterations": 24,
+        "linear_iterations": 3072,
+        "linear_tolerance": 1e-12
+      }
+    ],
+    "metric_radial_intervals": 16,
+    "initial_damping": 0.001,
+    "line_search_steps": 16,
+    "design_path_goal": 3.04,
+    "design_path_residual_weight": 4,
+    "geometry_angular_nodes": 32,
+    "geometry_radial_nodes": 28,
+    "geometry_cap_rings": 8,
+    "sampled_diameter_limit": 4.94,
+    "minimum_area": 1e-10,
+    "evaluation_chunk_points": 2048,
+    "geometry_report_phases": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "mesh_phases": [
+      0,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.5,
+      0.6666666666666666,
+      0.8333333333333334,
+      1
+    ],
+    "mesh_levels": [
+      {
+        "angular_nodes": 48,
+        "radial_intervals": 24,
+        "cap_rings": 12
+      },
+      {
+        "angular_nodes": 72,
+        "radial_intervals": 36,
+        "cap_rings": 18
+      },
+      {
+        "angular_nodes": 96,
+        "radial_intervals": 48,
+        "cap_rings": 24
+      }
+    ],
+    "worker_soft_seconds": 17400,
+    "publication_interval_seconds": 900,
+    "mandatory_actual_pull_interval_seconds": 3000,
+    "python_version": "3.12.14",
+    "dependencies": [
+      "numpy==2.2.6",
+      "scipy==1.15.3"
+    ],
+    "expected_readmes": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    },
+    "geometry_parameters_frozen_by_source": "r1221_run156_seed.py and published r1221_equal_perimeter_round_tail_seed.py",
+    "source_libraries_and_initial_geometry_unchanged_on_continuation": true,
+    "frozen_metric_rule": "Exactly one freeze after all three design stages. If needed an explicitly recorded positive logarithmic metric bump increases the genuine Schur path length to3.04 before freeze. The frozen original coefficient bytes are then compared after every iteration and every stage. Co-design or scalar repair is never run again.",
+    "continuation_rule": "After a complete original physical iteration, an actual worker may hand off its exact field/metric/next damping/stage iteration and all raw originals to a subsequent worker through an immutable complete artifact. No scientific iteration, stage, doubled node, refinement, or original mesh is removed. Worker handoff is not scientific completion.",
+    "completed_scientific_budget": {
+      "design_stages": 3,
+      "fixed_stages": 6,
+      "refit_stages": 3,
+      "total_physical_iterations": 256,
+      "whole_doubled_reports": 12,
+      "full_actual_meshes": 21
+    },
+    "certification_scope": "All finite metric, target-profile, curvature, normal-pair and topology reports are measurements. Every candidate is checked at all five declared marker phases. They do not assert whole interval metric/reach or PL triangle nonintersection. R1221 seed tube is not transferred to fitted fields.",
+    "no_fixture_ast_preflight_or_reduced_original_budget": true,
+    "angular_metric_endpoint_rule": "Only the last radial basis column for log(sqrt(G/Gbase)) is multiplied by (ACTIVE_END-w)/(ACTIVE_END-FLAT). Thus angular log correction is O(x^4) at the protected flat circular collar. The beta/gamma bases and the Schur path length are unchanged. This removes the proven C2 obstruction from a nonzero linear Gaussian-curvature term; it does not assert existence or convergence.",
+    "metric_profile_nodes": 257,
+    "metric_profile_quadrature_order": 24,
+    "target_profile_diagnostics": "Every original stage reports the separate R1220 one-dimensional sufficient target inequalities on the entire declared grid. This is a finite diagnostic with fixed quadrature, not a preflight, admission test, continuous certificate or alteration of the target. P>=3.04 alone does not imply it.",
+    "sampled_reach_ratio_goal": 0.1,
+    "sampled_geometry_rule": "For each candidate field, compute its own actual phase-zero sampled diameter D0 once. Every declared phase uses that same D0 in the curvature and all-ordered-normal-pair radius comparison r_sample>=.1 D0. The separate D0<=4.94 design guard is sufficient room for the fixed material chord lower bound1. These finite measurements are not continuous proofs and never replace actual initial D with a phase-dependent diameter.",
+    "initial_reference_choice": "Published R1221 explicit pooled metric; its full initial relative operator error is strictly<.33, with the same actual seed D<4.28, allphase reach>.429, material displacement>=1 and positive E3 shape quotient. These geometric proofs do not automatically apply to any fitted correction.",
+    "protected_original_preparation": "All Run155 source/parameters/request/delivery and prelaunch versions remain complete under control eb05d393ff85a5918b2912d407b0a681913d0b07 prepared-run155/. It was never launched. No original running suffix was cancelled or shortened.",
+    "actual_piecewise_clock_nodes": "All inherited training/doubled points are retained, with 8/16 intervals added on every true R1221 clock polynomial piece. Every actual clock boundary is also included in whole geometry, full material meshes, scalar target profiles and the original48-point-per-piece Schur quadrature. No original iteration/node/mesh budget is removed."
+  },
+  "source_dependency_closure": {
+    "r1220-base": [],
+    "r1221-physical": [
+      "r1220-base"
+    ],
+    "seed": [
+      "r1221-physical"
+    ],
+    "model": [
+      "seed"
+    ],
+    "geometry": [
+      "seed",
+      "model"
+    ],
+    "driver": [
+      "seed",
+      "model",
+      "geometry",
+      "parameters"
+    ],
+    "supervisor": [
+      "request",
+      "parameters",
+      "driver"
+    ],
+    "after-upload": [
+      "supervisor",
+      "request",
+      "parameters"
+    ],
+    "workflow": [
+      "request",
+      "parameters",
+      "r1220-base",
+      "r1221-physical",
+      "seed",
+      "model",
+      "geometry",
+      "driver",
+      "supervisor",
+      "after-upload"
+    ]
+  },
+  "rationale": "The published R1221 seed already exactly realizes both full round turning/planar returns and both complete caps. Its independent initial pooled target has full relative operator error<.33; all geometry ratios are proved on the same seed. Use this closer physical initialization for a new full run without changing any active run or claiming unrun preparation executed.",
+  "inherited_original_budget": "All256 physical iterations, all per-stage LSMR budgets, 12 original doubled reports, all5 declared marker phases, 3 actual refit orders and21 whole material meshes are retained. One jointly designed target freezes once. Every subsequent worker receives precisely the unfinished original suffix.",
+  "source_review": "Root read the entire inherited model, geometry, driver, supervisor, after-upload program and workflow. This new source changes only the declared physical seed/reference and run/module identities, the true analytic seed diameter bound4.28, and the explicit complete source closure. The same solver equations, J/JT, physical damping, full continuation and preservation semantics remain. Every true new clock boundary is supplied by the seed. All inherited spatial points are retained;8/16 additional points per real clock piece enter training/doubled evaluation. Geometry, meshes and both path quadratures include every real piece boundary. This addresses the actual new physical source's piece structure, without a fixture or preflight.",
+  "protection": {
+    "run154": "All8 complete originals remain in control69267023a345d1920fcf9ad66a7f73d89ab887fc; layout excluded by R1219; notlaunched.",
+    "run155": "All complete originals and revisions remain in control eb05d393ff85a5918b2912d407b0a681913d0b07 prepared-run155 and prepared-run155-original-revisions; notlaunched; noPID/freeze/result exists."
+  },
+  "output_contract": {
+    "original_raw": "Full immutable actual original worker artifacts with every word/report/mesh",
+    "main_note": "Fixed scalar producer observations plus every complete source/parameter/sourcecommit/run/PID/artifact/whole-object identity",
+    "readme_completion_claimed": false
+  }
+}
