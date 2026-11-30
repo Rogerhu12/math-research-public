@@ -105,7 +105,7 @@ if __name__=="__main__":
             if a.tangent is None:broad_transport.install(a)
             else:predictor(a)
             step(a,disk=broad.DISK,port_provider=partial(disk_port,broad.DISK),profile=PlateauTurns,control=(2.7,2.35),
-                 profile_source=broad.PROFILE,core_builder=broad.install,gap_target=broad.target)
+                 profile_source=broad.PROFILE,core_builder=broad.install,gap_target=broad.target,keep_reference=True)
     except (AttributeError,IndexError,KeyError,TypeError,ImportError):
         import traceback
         traceback.print_exc();sys.exit(22)

@@ -50,7 +50,7 @@ def linear_peak(control,profile=ProtectedTurns,port_provider=port):
         return rhs(curve.end,v)[1]-rp*D*v[1]
     return brentq(end,.48,.56,xtol=2e-12)
 
-def step(a,disk=FIXED_W020,port_provider=port,profile=ProtectedTurns,control=None,profile_source=None,core_builder=None,gap_target=None):
+def step(a,disk=FIXED_W020,port_provider=port,profile=ProtectedTurns,control=None,profile_source=None,core_builder=None,gap_target=None,keep_reference=False):
     control=VARIANTS[a.variant] if control is None else control
     turn_profile.Turns=profile
     if a.restart:
@@ -59,7 +59,7 @@ def step(a,disk=FIXED_W020,port_provider=port,profile=ProtectedTurns,control=Non
             raise ValueError("The restart is not a complete return of this regular-disk metric")
         if profile_source is not None and prev.get("physical_shoulder_sha256")!=digest(profile_source):
             raise ValueError("Different complete material meridian in the precursor")
-        beta=prev["peak"]
+        beta=prev["reference_peak"] if keep_reference and not a.freeze else prev["peak"]
     else:beta=linear_peak(control,profile,port_provider)
     opt=SimpleNamespace(source=a.source,out=a.out,restart=a.restart,freeze=a.freeze,linear_peak=beta,q=a.q,
         modes=a.modes,turn_caps=control,cap_modes=max(24,2*a.modes),radial=max(12,a.modes),tol=a.tol,max_nodes=3600)

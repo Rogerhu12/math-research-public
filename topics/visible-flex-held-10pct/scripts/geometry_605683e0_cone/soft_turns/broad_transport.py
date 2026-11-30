@@ -42,8 +42,10 @@ def direct_parameters(obj,row,par,sc):
 def physical_transfer(cls,port,obj,seed,lam):
     meta,x,y,pold,sc,ss,poly=seed;m=meta["modes"];n=obj.M
     if lam!=meta["protection_homotopy"] or obj.q!=meta["requested_q"]:raise ValueError("Angular transfer changed actual controls")
-    p=direct_parameters(obj,meta,pold,sc);new0=obj.initial(p);newf=obj.flow(p[0]);s=obj.chart(x,p[0])[0]
-    if abs(s-ss).max()>3e-12:raise ValueError("The physical meridian was changed by an angular transfer")
+    p=direct_parameters(obj,meta,pold,sc);new0=obj.initial(p);newf=obj.flow(p[0])
+    source_coordinate=x.copy();x=obj.inverse_chart(ss,p[0]);x[0]=0.;x[-1]=1.;s=obj.chart(x,p[0])[0]
+    if not np.all(np.diff(x)>0) or abs(s-ss).max()>3e-12:
+        raise ValueError("The physical source meridian failed inversion in the new numerical chart")
     oldobj=model(cls,port,meta["requested_q"],m,meta["fixed"],meta["reference_peak"],meta["turn_caps"])
     broad.install(lam,0.,meta["turn_caps"])(oldobj)
     old0=oldobj.initial(pold);oldf=oldobj.flow(pold[0]);ratio=oldobj.q/obj.q
@@ -78,7 +80,7 @@ def physical_transfer(cls,port,obj,seed,lam):
     return x,yy,p,dict(kind="actual_cartesian_angular_transfer",old_modes=m,new_modes=n,lambda_core=lam,mu=mu,
                         angular_field_identity_error=ups,required_finite_projection_change=trunc,actual_angular_field_change=full,
                         reconstructed_mean_height_change=mean_z,common_height_angles=grid,gauss_meridian=3,
-                        physical_mesh_difference=float(abs(s-ss).max()),source=meta["raw_sha256"])
+                        physical_mesh_difference=float(abs(s-ss).max()),normalized_coordinate_change=float(abs(x-source_coordinate).max()),source=meta["raw_sha256"])
 
 def merit(obj,x,y,p):
     h=np.diff(x)
@@ -98,9 +100,12 @@ def secant(cls,port,obj,newseed,older,lam):
     dl=b["protection_homotopy"]-a["protection_homotopy"]
     if dl<=0 or lam<=b["protection_homotopy"]:raise ValueError("Two distinct consecutive homotopy controls required")
     old=model(cls,port,a["requested_q"],n,a["fixed"],a["reference_peak"],a["turn_caps"])
-    sp=old.chart(x,p1[0])[0];sp=np.clip(sp,ss1[0],ss1[-1]);prev=z1(sp)
-    alpha=(lam-b["protection_homotopy"])/dl
     base=direct_parameters(obj,b,p2,sc2);u1=direct_parameters(obj,a,p1,sc1)
+    last_flow=obj.flow(base[0]);prior_flow=old.flow(p1[0]);x=obj.inverse_chart(ss2,base[0]);x[0]=0.;x[-1]=1.
+    if not np.all(np.diff(x)>0) or abs(obj.chart(x,base[0])[0]-ss2).max()>3e-12:
+        raise ValueError("The source physical nodes changed in the target chart")
+    old_s=np.interp(ss2,last_flow.actual_turns.breaks,prior_flow.actual_turns.breaks)
+    prev=z1(np.clip(old_s,ss1[0],ss1[-1]));alpha=(lam-b["protection_homotopy"])/dl
     best=None;attempts=[]
     for fraction in (1.,.65,.35,0.):
         t=min(1.7,alpha)*fraction
