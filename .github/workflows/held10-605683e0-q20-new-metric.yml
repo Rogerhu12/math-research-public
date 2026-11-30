@@ -1,4 +1,4 @@
-name: Held10 actual outer-coupled final field, fixed disk and shared positive-width Cartesian collar
+name: Held10 strictly enclose the complete fixed physical background of the matched microscopic disk
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-actual-final-G5-collar
+  group: held10-605683e0-q20-fixed-microbackground-continuous
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 93eda39582accb4b27b965621dcf536256edd1eb
+  RULES_READ: 23aecb9b48c89c5170038564dac78e4481fc1edb
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -50,70 +50,23 @@ jobs:
           path: ${{ runner.temp }}/template
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15383333829'
-          run-id: 46428897010
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/tail
-      - uses: actions/download-artifact@v4
-        with:
           artifact-ids: '15378311454'
           run-id: 46417969421
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/design
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15384672465'
-          run-id: 46428897010
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/annulus
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15375295329'
-          run-id: 46410833304
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/disk
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15384188770'
-          run-id: 46428897010
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/physical-prefix
-      - name: Develop the whole disk from the actual scalar field and fixed background on two radial and angular grids
+      - name: Certify the true radial normalization and ordinary Hessian of the complete rotational background
         run: |
           python - <<'PY'
-          import os,sys,subprocess,gzip,hashlib,json
-          import numpy as np
+          import os,subprocess,sys
           from pathlib import Path
-          t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"]);g,=(t/"template").rglob("linear-graph.json")
-          p,=(t/"tail").rglob("packet.json.gz");src=t/"new-tail-native/bundle/topics/visible-flexible-closed-surface"
-          actual,=(t/"annulus").rglob("annulus-2.npz");joint,=(t/"physical-prefix").rglob("return.json")
-          digest=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
-          assert digest(actual)=="8e8ffab9998796f174248ac39d3e7fc293152f7f70b103aba6469d8d46f65e7d"
-          assert digest(p)=="69c0eec5206cd7b6dd3e74f3cd0ea30ada4c97f5c0d429cd675e746a6e08982a"
-          report=json.loads(joint.read_text());record=json.loads(gzip.decompress(p.read_bytes()))
-          with np.load(actual) as z:
-              assert np.array_equal(report["final_H"],z["outer_H"])
-              assert np.array_equal(record["request"]["height"],z["inner_H"])
-          assert record["source"]["input_origin"].endswith(digest(actual))
-          out=t/"complete-actual-micro-cap";out.mkdir(parents=True,exist_ok=True)
-          (out/"bound-joint.json").write_text(json.dumps(dict(physical_joint=digest(joint),physical_H=report["final_H"],annular_field=digest(actual),inner_trajectory=digest(p)),indent=2))
-          subprocess.run(["node","--max-old-space-size=2500",d/"threefold_micro_raw_jets.mjs",src,g.parent/"config.json",p,t/"matched-raw","69c0eec5206cd7b6dd3e74f3cd0ea30ada4c97f5c0d429cd675e746a6e08982a"],check=True)
-          raw=t/"matched-raw/all-physical-nodes.json.gz"
-          B=t/"material-background.json.gz"
-          subprocess.run(["node","--max-old-space-size=2500",d/"threefold_micro_background.mjs",t/"new-tail-native/bundle/topics/visible-flexible-closed-surface",g.parent/"config.json",p,B],check=True)
-          subprocess.run([sys.executable,d/"threefold_micro_development.py","--annulus",t/"annulus","--disk",t/"disk","--design",t/"design","--raw",raw,"--background",B,"--out",t/"complete-actual-micro-cap"],check=True)
+          t=Path(os.environ["RUNNER_TEMP"]);d=Path(os.environ["DIR"])
+          f,=(t/"template").rglob("config.json");g,=(t/"design").rglob("microtail-linear-design.json")
+          subprocess.run([sys.executable,d/"threefold_micro_background_proof.py","--source",t/"new-tail-native/bundle/topics/visible-flexible-closed-surface","--config",f,"--design",g,"--out",t/"fixed-microbackground"],check=True)
           PY
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - if: always()
+        uses: actions/upload-artifact@v4
         with:
-          name: held10-outer-joint-threefold-all-cartesian-cap-and-collar-${{ github.run_id }}
-          path: |
-            ${{ runner.temp }}/complete-actual-micro-cap
-            ${{ runner.temp }}/material-background.json.gz
-            ${{ runner.temp }}/matched-raw
-          retention-days: 7
+          name: held10-strict-actual-microbackground-${{ github.run_id }}
+          path: ${{ runner.temp }}/fixed-microbackground/*.json
+          retention-days: 10
