@@ -139,3 +139,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 ### 2026-11-30 10:33:41 UTC — R225 input-admission order repair
 
 根完整读取失败run46400666093/1 job141785996954日志：387176B，确在relay的input-only donor before new scientific imports校验抛错，0个TRUE192_SHARED_FIRST_PREFIX/TERMINAL，未做首格science。逐行多重集完全一致，修复只把原relay准入提前到numpy/flint导入和数组物化之前；workflow仅步骤名称触发新首attempt。原合同/数学目标/原成功donor不动。不绕过guard而按其正式输入契约顺序执行。规则核于e632a82461a1b388fd86577467f6165caadcbb67无变。
+
+### 2026-11-30 10:35:01 UTC — R222
+
+根全审ASQ28/GSW原同一normalizer与strip，特别核Q I M_F Q bandwidth≤192、distance193时Id和一次项准确0、完整二次以后Neumann尾及P_D在全逆之后；真实c<1.013由p'>.9749精确付。新BigInt统一240000000(4D)^5分母独立核所有97:8191，near=[1,1,1,1,34,6,4]全过；120项正Taylor/192bit有向root核18个12位上包逐项与表吻合、全joint<.610102478818。R211两原高输入screen沿用已登记证书不重算。该改善仍未过5.5，也非全PDE/∞Schur。 规则核于c60b3c0efd853fb4156004fa6551b48f3ecb2193，root/topic两blob无变。

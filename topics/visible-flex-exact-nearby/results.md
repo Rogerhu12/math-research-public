@@ -325,3 +325,8 @@
 ### R218 — 首正普通格的真实根源费用定位
 
 [完整证明](results/R218-positive-root-source-localized-to-the-first-ordinary-cell.md)：只读原115987107B正源日志，完整33行/两seam/八band与原R210 whole逐字复核。首ordinary格96/32费用<.00170279014279/.00056647183564，其余31格<.00001062744778/.00000355276583；partial bracket独立。全5418B canonical及54项有理比较通过；只是上界定位，不作真实Schur lower。
+
+
+### R222 — 九个原输入域联合付两自然高带
+
+[完整证明](results/R222-coupled-high-natural-bands-on-nine-original-input-sectors.md)：真实共根normalizer的有限带宽先消两次Neumann路径，原输入九正交域中两自然输出先合费，再对原input平方和；完整wrong-sign/alpha、自然∞及physical leakage保。全high+∞<.610102478818，R209后<7.996596074562仍false。根独立8191以内完整整数筛及18表项精确核验。
