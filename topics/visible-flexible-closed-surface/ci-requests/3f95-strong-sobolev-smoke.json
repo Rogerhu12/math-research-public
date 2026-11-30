@@ -1,11 +1,8 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_reference": "immutable GITHUB_SHA of this triggering commit",
-  "workflow_commit": "cd1fd166a41fbc99c49ad44490edda5a94a84bd0",
-  "source_commit": "281f7d8d",
-  "purpose": "Validate only the new original joint-source acquisition and exact binary control serialization for a future necessary physical regeneration. This does not reconstruct or certify d1/f834 and does not alter the running production job.",
-  "actual_production_run_unchanged": 46331015513,
-  "previous_successful_physical_api_run": 46330823908,
-  "no_field_reconstruction": true,
+  "source_commit": "bc2462007defd39ba2c8863f0803f1a38f6c77ff",
+  "workflow_commit": "7c28e7d52becbf7c39bc6d0d4d43078cf2b9ded9",
+  "purpose": "Exercise the true four-group physical model, frozen .72 background and new full [0,1] clamped displacement, both complete geometry/Gram source assemblies, full two-coordinate chart Jacobian, unchanged 181-angle reference, exterior derivatives and actual NumPy JSON emission.",
+  "production_not_yet_run": true,
   "no_artifacts": true
 }
