@@ -1,0 +1,111 @@
+"""Include both genuinely missed material spans and remove the active numerical 8.61 wall."""
+import argparse
+import importlib.util
+import json
+from pathlib import Path
+import numpy as np
+
+
+def module(n):
+    f=Path(__file__).with_name(n+".py")
+    sp=importlib.util.spec_from_file_location(n,f);m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m)
+    return m
+
+
+guard=module("3f95_r262_ascending_released_curvature_repair")
+fixed,quad,tail=guard.fixed,guard.quad,guard.tail
+PARENT="6f55204efd2861dcb7c51451180789177c45dda4a1f7b9f5c47c788a83e0be23"
+COEF="9ecc7722bec424c75a835a8b8d9ca70854a5078a461754ca2515ebd766aacea7"
+MISSED=(55,56)
+GUARD=8.64
+
+
+def exchange(family,meta,base_x,physical_probes):
+    l,h=MISSED[0]/64,(MISSED[-1]+1)/64
+    t=np.unique(np.r_[np.linspace(l,h,85),np.linspace(.8725,.8745,31),physical_probes,
+                      np.linspace(.7368,.7405,21),.8734899475524476])
+    u=np.unique(np.r_[0.,np.pi/3,(np.arange(1024)+.5)*np.pi/(3*1024),
+                     np.linspace(.468,.508,81),.488366201695793])
+    return guard.physical_grid(family,meta,base_x,t,u)
+
+
+def run(o):
+    path=o.work/"guarded-result.json";doc=json.loads(path.read_bytes());rows=doc["history"];origin=rows[-1]
+    if (doc["base"]!=guard.BASE or origin["field"]!=PARENT or origin["coefficient"]!=COEF or
+        doc["new_steps"]!=0 or doc["replayed_guarded_steps"]!=44 or len(rows)!=45):
+        raise ValueError("The exact complete 6f55 parent was not restored without any further optimization")
+    (o.work/"original-6f55-replay.json").write_bytes(path.read_bytes())
+    src,family=guard.source,fixed.family(o.manifest,None)
+    x,_=guard.load_row(o.work,origin);bp=Path(doc["base_path"])
+    if quad.digest(bp)!=guard.BASE:raise ValueError("Changed fixed 32-span base")
+    with np.load(bp,allow_pickle=False) as z:base_x=z["x"].copy()
+    _,meta,models,_=quad.inspect_source(o.manifest,o.warm,True)
+    if src.digest(base_x)!="3d2731f7418ef866c1a3429dcd56e4c3b8da7c49bea1af7037ab2f997a865587":raise ValueError("Wrong 32-span control coefficients")
+    L=meta["design"][3];quad.set_space(models,(32,16),L)
+    for m in models:m["base"]=fixed.physical(m,base_x)
+    quad.set_space(models,guard.SPACE,L);models+=tail.exterior_models(models)
+    hist=models+[guard.latitude_grid(family,meta,base_x,rows[:13])]
+    before=guard.observed(hist,x);old9=origin["observations"]+origin["tail_observations"]+[origin["dense_latitudes"]]
+    if max(abs(v["gram"]-b["gram"]) for v,b in zip(before,old9,strict=True))>1e-13:raise ArithmeticError("Nine real parent grids changed")
+    extra=exchange(family,meta,base_x,doc["parent_peak_proposals"]["radial_proposals"])
+    models=hist+[extra];before+=guard.observed([extra],x)
+    base_guard=guard.grid(family,meta,base_x)
+    # Include the three actual previously unpaid R379 cells and their neighboring angles.
+    gt=np.unique(np.r_[base_guard["t"],np.arange(16216,16252.5,.5)/16384])
+    gu=np.unique(np.r_[base_guard["u"],np.arange(1248,1345,4)*np.pi/(3*8192),np.linspace(.154,.178,49)])
+    dense_guard=guard.physical_grid(family,meta,base_x,gt,gu)
+    del base_guard
+    guard.CAP=GUARD
+    true_g=fixed.observation(dense_guard,fixed.physical(dense_guard,x))
+    if true_g["violation"] or true_g["K"]>=8.69:raise ArithmeticError(("Actual parent disagrees with its paid physical geometry",true_g))
+    absmod=module("3f95_r262_ascending_absolute_peak");sites=module("3f95_r262_ascending_material_hotspots")
+    low=module("3f95_r262_ascending_guarded_latitude_cone");opt=module("3f95_r262_ascending_material_cone")
+    repaired,_=guard.load_row(o.work,rows[0])
+    released=json.loads((o.released/"additive-receipt.json").read_bytes())
+    full,_=guard.load_row(o.released,released["history"][-1]);relief=repaired-full
+    src.emit("actual_exchanged_ten_grid_origin",field=PARENT,coefficient=COEF,target=origin["target"],base=guard.BASE,
+             peaks=absmod.peaks(before).tolist(),independent=before[-1],guard=true_g,new_training_reserve=GUARD,
+             physical_continuous_budget=8.69,extra_shape=[len(extra["t"]),len(extra["u"])],
+             guard_shape=[len(gt),len(gu)])
+    active=origin
+    for i in range(o.steps):
+        jets=[fixed.physical(m,x) for m in models];gj=fixed.physical(dense_guard,x)
+        windows,_=tail.compact.interior_supports(fixed,hist[:8],jets[:8],before[:8],guard.SPACE[0],end=1)
+        rms=list(tail.candidate_directions(hist[:8],jets[:8],before[:8],windows,selected="overlay-16-rms22"))
+        if len(rms)!=1:raise ArithmeticError("Missing actual physical RMS direction")
+        top=float(absmod.peaks(before).max())
+        extras,audit=sites.directions(fixed,models,jets,before,limit=14,common_peak=top)
+        src.emit("actual_exchanged_ray_columns",field=active["field"],sites=audit)
+        choices=[]
+        for tangent in (False,True):
+            label="exchange10-"+("tangent" if tangent else "affine")
+            d,record=low.options((fixed,tail.curvature,opt),models,jets,absmod.normalization(before),dense_guard,gj,
+                                 GUARD,rms[0][1],guard.controls(),relief,anchored=tangent,extra_seeds=extras)
+            src.emit("actual_exchanged_cone_columns",field=active["field"],method=label,**record)
+            if d is None:continue
+            trial=guard.guarded_trial(models,x,jets,before,dense_guard,gj,d,refine_wall=True,absolute=absmod,policy="union")
+            if trial:choices.append((*trial,label))
+        if not choices:break
+        _,alpha,x,new,gg,label=min(choices,key=lambda c:c[0])
+        num=45+i;name=f"genuine-exchanged-{num:03d}.npz"
+        tail.save_increment(o.work/name,x,meta,dict(field=guard.BASE,coefficient=src.digest(base_x)),True)
+        field=quad.digest(o.work/name)
+        row=dict(step=num,field=field,coefficient=src.digest(x),path=name,parent=active["field"],choice=label,line=alpha,
+                 observations=new[:4],tail_observations=new[4:8],dense_latitudes=new[8],exchange_latitudes=new[9],
+                 guard=gg,base=guard.BASE,target=origin["target"],support_end="1")
+        src.emit("actual_exchanged_true_field",before=absmod.peaks(before).tolist(),after=absmod.peaks(new).tolist(),**row)
+        rows.append(row);active=row;before=new
+    doc.update(history=rows,new_steps=len(rows)-45,accepted=len(rows)-1,exchanged_start=PARENT,
+               prescribed_curvature_cap=GUARD,continuous_curvature_budget=8.69)
+    path.write_text(json.dumps(doc,allow_nan=False,separators=(",",":"))+"\n")
+    src.emit("actual_exchanged_terminal",field=active["field"],coefficient=active["coefficient"],
+             steps=doc["new_steps"],receipt=quad.digest(path))
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    for n in ("manifest","warm","work","released"):p.add_argument("--"+n,required=True,type=Path)
+    p.add_argument("--steps",default=12,type=int)
+    o=p.parse_args()
+    if not 1<=o.steps<=20:raise ValueError("Unexpected number of physical iterations")
+    run(o)
