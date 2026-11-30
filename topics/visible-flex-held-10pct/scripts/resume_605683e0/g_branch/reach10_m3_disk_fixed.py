@@ -171,7 +171,7 @@ def main(a):
             _,undo=accepted_steps.install(domain,field,new.pscale,{str(raw):dn.hashfile(raw),str(newcfg):dn.hashfile(newcfg)})
             restore=None
             try:
-                if low_memory:restore=keep.install(*args,kwargs,field)
+                if low_memory:restore=keep.install(*args,kwargs,field,balanced=a.balanced_qr)
                 return solve0(*args,**kwargs)
             finally:
                 if restore:restore()
@@ -231,4 +231,5 @@ if __name__=='__main__':
     parser.add_argument('--affine',type=Path)
     parser.add_argument('--memory-restart',type=Path)
     parser.add_argument('--terminal',type=Path)
+    parser.add_argument('--balanced-qr',action='store_true')
     main(parser.parse_args())

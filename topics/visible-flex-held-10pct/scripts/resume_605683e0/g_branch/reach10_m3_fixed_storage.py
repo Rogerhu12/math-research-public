@@ -69,7 +69,7 @@ def mapped(fun,block,out):
     return calc
 
 
-def install(fun,bc,x,y,p,opts,field):
+def install(fun,bc,x,y,p,opts,field,balanced=False):
     import f6curve_domain_newton as domain
     emit=lambda **kw:print(json.dumps(kw,allow_nan=False),flush=True)
     # Use a complete short original collocation system including actual full physical BC.
@@ -86,7 +86,11 @@ def install(fun,bc,x,y,p,opts,field):
         raise ValueError('The actual original CSC differs coefficientwise')
     emit(event='full_sample_CSC_identical',states=n,controls=k,rows=bcp.shape[0],original_samples=m,stored=old.nnz)
     original_factor=domain.splu
+    if balanced:
+        import reach10_m3_fixed_qr as qr
+        qr.local(old,n,m,k,original_factor)
     def factor(A):
+        if balanced:return qr.full(A,n,len(x),k,field)
         before=A.nnz;A.eliminate_zeros()
         emit(event='same_original_SuperLU_start',whole_rows=A.shape[0],stored=before,nonzero=A.nnz)
         try:
