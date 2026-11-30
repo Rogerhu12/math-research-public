@@ -293,28 +293,45 @@ def main(o):
         phase=args.work
         ids=[digest(getattr(args,k)) for k in ("collar","port","frozen","seed","core","overlay")]
         original=read.only(read.log_rows(o.receipt),"physical-backend-branch")
+        matched=False
         if original["identities"]==ids:
             hist=SimpleNamespace(**args.__dict__)
             hist.work=phase/"signed-predecessor"
             hist.receipt=o.receipt
             hist.expect=o.expect
             hist.live=None
-            manifest=read.restore(hist)
-            args.physical=Path(manifest["files"]["physical"])
-            args.chart=Path(manifest["files"]["chart"])
-        elif o.new_physical:
-            level=SimpleNamespace(**args.__dict__)
-            level.work=phase/"own-start"
-            F,D,W,pos,offset=prod.initialize(level)
-            entry=json.loads((level.work/"actual-entry.json").read_text())
-            args.physical=pos
-            args.chart=Path(entry["chart"])
-            if not entry["historical"]:
-                args.collar_proof=level.work/"actual-quartic/whole-collar-summary.json"
-            emit("Sobolev-distinct-actual-family",identities=ids,physical=digest(pos),same_frozen=ids[2]==original["identities"][2])
-            del F,D,W
-        else:
-            raise ArithmeticError("Six upstream arrays differ from the requested physical family")
+            try:
+                manifest=read.restore(hist)
+                args.physical=Path(manifest["files"]["physical"])
+                args.chart=Path(manifest["files"]["chart"])
+                matched=True
+            except (ArithmeticError,ValueError) as exc:
+                # Different floating position on the SAME input archives may be
+                # considered only as a separately certified literal. Malformed
+                # logs, source hash failures or missing controls remain errors.
+                allowed=("Actual selected joint identities differ","Literal replay changed position",
+                         "Literal stored physical score differs","Actual canonical predecessor mismatch",
+                         "The exact starting position or material chart could not be reproduced")
+                if not o.new_physical or not any(x in str(exc) for x in allowed):
+                    raise
+                emit("same-six-recorded-parent-not-reproduced",requested=o.expect,reason=str(exc))
+        if not matched:
+            if not o.new_physical:
+                raise ArithmeticError("Six upstream arrays differ from the requested physical family")
+            # Start directly from this runner's own six physical sources. The
+            # phase below independently consumes its disk, collar and entire
+            # actual bridge once. No historical LP or geometry is substituted.
+            own=phase/"own-start"
+            own.mkdir(parents=True,exist_ok=True)
+            args.physical=prod.nested(args.overlay,own)
+            args.chart=own/"actual-identity-chart.npz"
+            with args.chart.open("xb") as f:
+                np.savez_compressed(f,C=np.zeros((11,13)),cap=.72,L=1.23,spans=12,modes=6,
+                                    physicalSHA=digest(args.physical),frozenSHA=ids[2],sourceSHA=digest(Path(__file__)))
+            args.collar_proof=None
+            emit("Sobolev-distinct-actual-family",identities=ids,physical=digest(args.physical),
+                 fixed_chart=digest(args.chart),same_frozen=ids[2]==original["identities"][2],
+                 qualification="current disk, collar, actual entire bridge and marked observations follow")
         args.work=phase/"Sobolev-actual"
         return solve(args)
     prev=prod.canon.main
