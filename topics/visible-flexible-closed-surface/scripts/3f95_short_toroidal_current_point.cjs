@@ -1,7 +1,7 @@
 'use strict';
 // The actual outer solver chooses only the trial radial coordinates.
 // Every lower value is recomputed using the complete physical two-jet field.
-function lower(K,make,packet,nt,nu,suggestions){
+function lower(K,make,packet,nt,nu,suggestions,directional=null){
  const {pt,dec,add,sub,mul,div,scale,sq,ball}=K,zero=pt(0),one=pt(1),L=pt(packet.phys.length);
  const ids=new Set();
  for(const t of suggestions){
@@ -34,6 +34,7 @@ function lower(K,make,packet,nt,nu,suggestions){
   for(let k=0;k<181;k++){
    const j=mids[k],dist=Math.abs((k+.5)/181-(j+.5)/nu)*K.U[1]+2e-14;
    const values=centers[j].map((v,h)=>{
+    if(directional)return directional.meanSample(K,v,nearby(j).map(jj=>slopes[jj][h]),k,j,nu);
     const err=dist*Math.max(...nearby(j).map(jj=>abs(slopes[jj][h])))*(1+1e-12)+1e-15;
     return ball(v[0]-err,v[1]+err);
    });
