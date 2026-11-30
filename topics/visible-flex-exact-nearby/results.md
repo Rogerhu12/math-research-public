@@ -211,3 +211,5 @@
 - [R169：两个真实普通负particular的五腰条件](results/R169-five-exact-waist-conditions-on-the-two-ordinary-particulars.md)：五自由根精确消元，Newton/参数源完整体及有序高输出已付，两density mean严格零；保正selected图、正body与全反馈未付。
 
 - [R171：真实selected正侧延拓切向与完整根位移](results/R171-actual-selected-positive-continuation-tangent-and-whole-root-displacement.md)：实际非线性支含全even、Robin、独立mean及真height，whole弱根<7.38e−8|t|；原强图紧差商唯一识别真正Newton切向，仍保三门和负侧匹配。
+
+- [R172：四次算术参考闭球的真实reach余量](results/R172-quantitative-reach-of-the-degree-four-arithmetic-sphere.md)：无外依赖BigInt Taylor9全512步与极端Riccati、全球两点normal chord证明D<4.24、reach≥.185；充分C²邻域保.03D，未付有限变形或held。

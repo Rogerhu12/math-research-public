@@ -407,3 +407,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 07:13:45 UTC，Astra-exact-e4c2051d-20261130：R169逐项核同真根五列消元、分段负体增益、raw waist primitive和两真径向density means；独立mean经度一角密度变换仍零。严格参数pivot仍正，联合正图与全闭合继续。
 
 - 2026-11-30 07:13:45 UTC，Astra-exact-e4c2051d-20261130：R171核新meancharge对真实弦、有限tent变化费用及非bandlimited drift全dyadic commutator；同全部端/height的切向由实际M6差商紧性和唯一逆识别，非固定height surrogate。新全positive强Newton计算继续支付三门。
+
+- 2026-11-30 07:13:45 UTC，Astra-exact-e4c2051d-20261130：R172实际standalone V8计算源/完整单行输出SHA登记；核有向Taylor余项、全部有限段曲率及两极Riccati，按全球meridian三组证明reach≥.185。此为真实静态参考几何，不代可见fixedmetric族。

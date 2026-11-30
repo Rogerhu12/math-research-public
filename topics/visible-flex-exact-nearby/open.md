@@ -169,4 +169,6 @@ R169已付两普通负particular的五腰零值/双mean0及负body<.000152719，
 
 R171真正全even residual支weak根<7.38e−8|t|并识别非零selected Newton切向；不授t=1。
 
+R172实证d4参考球D<4.24、reach≥.185，给邻域几何余量，实际finite族及held仍待。
+
 最终原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/双regularcaps及README全部定量几何条件须同解。继续实际缺口，不以阶段结果收尾。

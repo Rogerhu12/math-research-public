@@ -5,7 +5,7 @@
 
 ## 已读规则、授权及完整历史
 
-公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查bacc773144dd5be9704c68445b90dcc27892c97b，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
+公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查0431a2da2cf57c1017664fd0393dd2eee1a96637，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
 私库终端根核至7a07832a48d7e75ace2736e62503a247d5454519，06:39 UTC API核e43d24327fac3340f1811c6a63b1a4831275bb51根无变；QUEUE认领提交55170193ecd37366867d3c54dd0566f38c55d5ff，本会话/2026-11-30进行中。子代理显式gpt-6.2-astra/ultra。令牌仅临时CLI，未入文件。
 [接手前全部H/open/log及递归历史](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)与[R152后的完整H](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧球/域/单位/mean/ports/SHA、失败/lost/unknown及未付义务。此摘要不撤任何原条件。旧成功科学目标不重跑；宽界false不称奇异。0756a实数topic199911972B，本次普通提交删4份旧生成JSON共676837B，历史/SHA256/恢复见notes/2026-11-30-four-generated-pilot-summaries-history.md；上限200000000B；H<10000B/open<30000B/MD<100000B，只入源/参数/run/SHA，不入可重算输出。
 
@@ -49,6 +49,8 @@ R157真实有限principal四返恰闭、导数/共变量=1；R160该smooth反射
 R169：两普通负源经R154五自由根付真实五腰零值及两density mean0；combined负body<.000152719，strict parameter direct>.00142415/recovered>.00127919。正selected五根约束/正body/∞腰反馈仍须同解。
 
 R171：真实R159支全even固定且含mean/Robin/selectedheight时，完整weak根位移<7.38e−8|t|；t=0在C_rH^{s<11/2}真可微，导数为同一selected Newton且非零；其根单独负传播WPL<5.779e−7。仍限实际已达分支。
+
+R172：d4/α9/8真实闭C²参考球的512步dyadic Taylor9+极端Riccati全域证D<4.24/reach≥.185，ratio>.0436；仅静态参考及充分C²邻域，≥.05D held仍未付。
 
 ## 继续的联合义务与工作文件
 
