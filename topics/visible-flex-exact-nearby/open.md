@@ -164,6 +164,6 @@ PLANARPHASE/COLLAR/FIXEDMETRIC真平腰与同κ̄内annulus已成；OPENSHAPE只
 
 PCONT真正侧残差(1−t)局部族与cut8196准入已成，g_b严格非零；R151把全段停止原因收至三实际低门：893A0+80角导A0+4500mean≤1.10e−5、端A³≤9e−10、真cutγA0≤1e−9/128，高cut及高导逃逸已排除。仍须证明直到t=1不碰界。PRIMITIVE cellbubble入旧状态球而余L2严格正，两segment桥旧球false保；R156同全4650原Gram新正meancharge给whole>.00488912、joint4.70032并直接付自由根mean；继续根迹及实际残差，不把trial当解。
 
-独立平极闭球：R152给每个已解nonzero阶的真正holonomy均值闭合；完整有限非线性族及其held/reach仍待。一次设计metric与沿族固定metric须区分；原RULED/FLATRIMS/CAPINVERSE/COLLISION尚无共同闭面。
+独立平极闭球：R152给每个已解nonzero阶的真正holonomy均值闭合；R153给静开片全非零算术seed、完整三次商及真实compact径向metric逆构造；仅三阶设计jet，有限非线性族及held/reach仍待。一次设计metric与沿族固定metric须区分；原RULED/FLATRIMS/CAPINVERSE/COLLISION尚无共同闭面。
 
 最终须原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/两regularcaps，以及README全部fixedmetric闭嵌入held/reach同解。继续支付这些实际缺口，不以局部族、形式阶、有限共值或阶段报告收尾。

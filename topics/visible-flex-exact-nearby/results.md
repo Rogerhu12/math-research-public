@@ -187,3 +187,5 @@
 - [R155：完整128列有理试探及96维Schur](results/R155-complete-rational-Cayley-waist-Schur.md)：全541数组及整数Gram核验，S>.00013648315；保同root输入标度、b腰缩放及两个完整扰动门。真实双侧后验和无限反馈仍须另付。
 
 - [R156：正根均值荷及完整源项对偶](results/R156-positive-root-mean-charge-and-whole-source-dual.md)：原4650完整Gram与同mask的新有理计算，q根=.5、whole>.00488912、joint4.70032；完整mean/root/high及原selectedheight保，未授残差零或96腰逆。
+
+- [R153：静开握片的真实三次共振与几何径向控制](results/R153-cubic-resonance-design-with-open-grip-and-geometric-controls.md)：全非零算术seed和实际三次商c₂m²+c₁m+O(1)，连续主/有界additive控制来自真实双极参考面，R152闭合mean；仅三阶设计jet，非有限fixedmetric族。
