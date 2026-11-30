@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原六标记的完整有向权二行与固定非恒定形变列（已证明必要式）**：[R1452](results/R1452-original-signed-six-torsion-and-the-reverse-weight-two-row.md)用原F[6]≅A[6]及三线签σ_L=N_F9/F3(S)，角色ε₀ε_d，构造真满导子6p高包；Rubin/固定K₂给原A包生成，全球同b′_M/b′_F允许零。全部Tate六深度逐层付F6_(p−2;cj)=2σνC_−2/3；低F6_2的非连通差逐因子为pth，完整六位sign/Frob/Γ补真权2反向det。与R1448同尖h=3nν消元成C_−2,C_−4,[2]三类(SX.5)。同特纤维两组签只差共同号，B_F−B_A=κD给(κJ+3κ²S)∧W=0；原三除法四次分解付S的显式非恒定列。W=0、S∥W、κ0及全Z局部split均未排。
+
 - **原第四行的全域相对 Cartier 与实际 Chebyshev 强迫（已证明等价条件）**：[R1451](results/R1451-original-full-Cartier-Wronskian-and-Chebyshev-forcing.md)在同一原三盖以x=V/R³降整个η=R^(−p)𝒲²ω₁到P¹，三极阶≤k,5k,2k−2全<p，∞留数零且x1分歧6；完整相对Cartier=4K₄R′²ω₁′/c*。原迹α=(R²X−24/X)/V、y=Y/Z及4y³−3y=x严格给D₁²h=R^p T_(2k)(x)。实际A′=c_A(1−x²)^N、P♯=∫₁ˣ AA′T_(2k)，全原归一、度<p；P♯在1恰2k阶、在−1为unit。C(P♯²dA)=2K₄dx′/(81c*)，K₄零等价原三极有界primitive存在；该primitive及低线性Cartier共消未被排除，不能用其它同次数测试替代。
 
 - **原第四读数的完整双探针 Wronskian 平方（已证明等价读取）**：[R1450](results/R1450-original-fourth-jet-marked-double-probe-Wronskian-square.md)把R1449同一K₄送回原Y²=X³+4、Z²=X³+16三次商：完整G₁去选定∞+的p极，W♯=G₁F₂,⊥−H⊥在该点全部三支正则且常数零。X^p加权迹精确只取大支，K₄=−s₄(−1/16)^N Res∞+ R^(−p)Tr(X^pW♯²)ω₁/8；分歧一、γ³=−16及原尺度全保。真实两探针整除后给E_M=3(2sE_H′+E_H)/2，P₀=R³E_H，迹平方=(G₁D₁P₀−P₀)²；两安全二项式系数(5)完整等于原留数，不据秩一/邻格单位排零。

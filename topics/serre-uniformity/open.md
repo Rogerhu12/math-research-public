@@ -10,6 +10,8 @@
 
 ## O0：完整一般 p；原规范来源与实际未付门
 
+[R1452](results/R1452-original-signed-six-torsion-and-the-reverse-weight-two-row.md)用原F[6]≅A[6]及三线签σ_L=N_F9/F3(S)，角色ε₀ε_d，构造真满导子6p高包；Rubin/固定K₂给原A包生成，全球同b′_M/b′_F允许零。全部Tate六深度逐层付F6_(p−2;cj)=2σνC_−2/3；低F6_2的非连通差逐因子为pth，完整六位sign/Frob/Γ补真权2反向det。与R1448同尖h=3nν消元成C_−2,C_−4,[2]三类(SX.5)。同特纤维两组签只差共同号，B_F−B_A=κD给(κJ+3κ²S)∧W=0；原三除法四次分解付S的显式非恒定列。W=0、S∥W、κ0及全Z局部split均未排。
+
 [R1448](results/R1448-original-connected-three-preimage-norms-at-the-same-Tate-cusp.md)在同一原Z位以三同源图锁唯一p挠原像Q_c=V_u+D和真实Frey连通二标记c；j(F)t(D)^6给[t(D)]=[2/p]。先在特征零去极再作µ3平均，付非连通M_(p−2;jk)=M_(p−3;jk)=0和完整两行3M_(p−2;cj)=−2H₁+8n[2]、3M_(p−3;cj)=−2H₂−8nH₁+8n²[2]。原权3反向六位临界det已付，权2此证明仍缺号。固定Mordell H₁/H₂由满导子p的Robert指数生成非零，H₂=ρ_p C_−2且ρ_p≠0；同尖h=3nν给实际跨行(QM.5)，所有全球比例/本位零与τ0保留。
 
 [R1445](results/R1445-fixed-rational-CM-quasiperiod-slope-and-Frey-self-reciprocity.md)以固定α核的全部留数及α/αbar交换付有理L_d=cα/(α−αbar)，真CM作用于V=D^(p−2)X给V∘α−αV=Hα^p，从而b₀(A)=L_d、b₀(F)=L_d+κC_A。原L列准确由ζ−L_dt的两个半周期系数读取。同Frey低/高包在每Z位共经同一一维标记商，完整六位迹给self行(C4)；H_A本位零即迫H_F零，κ非零至多一个候选(C5)。二挠分布(C6)完整解释最高κ^(2r)项恒相消；不把固定有理斜率、次数界或候选有限代实际κ排除，τ0/本位零全保。
