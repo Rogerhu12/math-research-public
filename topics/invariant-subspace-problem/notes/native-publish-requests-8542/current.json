@@ -1,32 +1,32 @@
 {
-  "number": 4011,
-  "message": "ISP 4011: bound the entire two-row eta position quotient by sixteen with full nilpotent return",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-eta-position-4011-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-entire-eta-position-4011-8542.md",
+  "number": 4012,
+  "message": "ISP 4012: pay eta using the actual D column and complete common-scale errors",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-true-D-eta-unit-4012-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-true-D-eta-unit-4012-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39全返待常数域；4008η双头零面闭、4011整η位置商≤16；全θ尺度/3971尾保。"
+      "- 外均值5：3969全4+1、3991 p0、4004整HA闭；4010 t0必要C39全返待常数域；4008双头零面闭、4011整η商≤16、4012真D付η；θ/3971尾保。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧有3990三阶unit、3992邻θ尺度、3998全27/六mean/真γD、4000真δsc、4003η头理想、4008整f*零面六行/全E8伴随排除。[4011包含η的整个两行位置商≤16](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md)已把六行证书直接接纯位置环：真G(1,s)=hω(s−ρ)^3、原middle εD全部保，付两头共同理想1；用已执行3988真Δ首一二次与整个Artin局部化，再由mB^16/mD^16 Fitting及31次普通二项返回消掉双nil头块，η为16维底环之像。所有单头零面/ω重数保，非完整critical16。真D列η单位94ba已核待单独推；θ/full27及D高jet两纯稿已交继续核；3971冻结尾不动。单HB/HC真实x0的q0与f0两新普通排除已核待推，x0整体/无活动余根/外部H重根/双差七值及其它分拆继续；未称一般211或ISP完成。"
+      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2两端及4004固定K/e2整HA原闭。三邻u0分歧3990三阶unit、3992邻θ尺度、3998全27/六mean/真γD、4000真δsc、4003头理想、4008整f*0六行闭，4011包含η的整个两行位置商≤16已成（保单头零/全部nil厚度，不称fullcritical16）。[4012真实D列的η普通付款](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)由同一E*、Fi=ai ei p′−ξ和实际γ定义精确给γD′H5−ξγ=Σ(GiD/p′)Fi−ξDγ，保εη后直接给η逆γD′H4/(ξγ)。完整gD与θ共同尺度误差核回H5=γξ/γD′，不漏一阶γ、不倒单头，付款只限真实分歧图；纯有限位置层可据此再局部化η。θ/full27及真D高jet两纯稿待核；3971尾不动。单HB/HC真实x0上q0/f0两普通排除已核待推，x0整体/无活动余根/外部H重根/双差七值及其它分拆继续；普通ISP未完成。"
     ]
   ],
-  "indexEntry": "- **完整有限位置商／三邻u0分歧的整个η两行商至多16维** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md)：新六行/15子式证书在纯位置环付两η头理想1；真首一ω二次给16维底环，完整Fitting与31次普通返回保双头nil厚度并恢复η。没有把单头先设单位，不称整个临界方案16维，θ/邻根/权和尺度仍保。",
+  "indexEntry": "- **真实原普通单位／三邻u0分歧的η由D列和共同尺度付款** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md)：同一真实E*第五polar系数与原γ插值定义给字面普通恒等式，完整保Fi/Dγ/εη误差，显示η逆；与θ/gD/δsc全尺度核对给H5=γξ/γD′。不依赖新增双头结论、不支付单头，准确范围仅真实原分歧图。",
   "logLines": [
-    "4011最终75a0af24fb0758437784573710b05e7e42dc3fce/8997B/286拆行/SHA256 5e62fb71c383edf8555ceb4a7f72d2d53c3d697b288f9a00c48bb866fed817f5；root全文手核，最终仅把旧793来源改为已刊93fe，0数学执行。",
-    "完整齐次G由真gω反帧给G(1,s)=hω(s−ρ)^3；Sym2/Sym5可逆基变换保原middle εD，不加内部α/b。六值入(B,D)后4008全E8/15子式普通证书直接付纯两行环中头理想1。",
-    "3988已返真Δ首一二次只给底A维≤16；本篇再对完整mB^16/mD^16作Fitting分解，双nil块由(头单位式)^31普通清除，余块η一次恢复，故A→整个η位置商满射且dimQQ≤16，保所有重根/单头零面。",
-    "不重算3988 h²非零余式，不续3971旧尾，不声称全critical有限16或全分歧空；全部真实θ/三邻排序/权/共同尺度/27系数继续保。真实D列ηunit与HBx0两纯排除已核待逐条发表。"
+    "4012 final94ba02cc70165e6babed61e2ce43a70b084b1cb6/7249B/249拆行/SHA256 1b330d635829af859999eedae9f5cdeb46eec1c989a661f5d25f663317ea3d0d，root全文逐式手核；final仅修11式显示美元号，0数学程序。",
+    "真实uD=γD′barv5、E*=Σai ei ui、γ为同三邻D行实际二次插值头；γD′H5−ξγ=Σ(Gphys_iD/p′)Fi−ξDγ完整未取商。保H5−ηH4误差即1=γD′H4η/(ξγ)−Qη/(ξγ)，所有分母此前已付。",
+    "完整shape给gD−γw/(2mγD′)=−γw Dγ/(2γmγD′)，全θ共同匹配给L²gD/J−η=ED*−Στi Ei_sc/p′，核回H5=γξ/γD′仅一次γ；未删D自极或把Hj误当十一原H梯度。",
+    "η0普通整厚面因此仅在真实分歧图闭，C5/H5随旧C4/H4也付；不倒两行任一单头，不移至抽象纯位置图。完整位置商据真实来源可再局部化η，θ/27系数/三邻排序/共同尺度继续保，旧冻结尾不变。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-entire-eta-position-quotient-and-sixteen-dimensional-bound.md",
-      "blob": "75a0af24fb0758437784573710b05e7e42dc3fce",
-      "sha256": "5e62fb71c383edf8555ceb4a7f72d2d53c3d697b288f9a00c48bb866fed817f5"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-unit-from-true-D-column-and-common-scale.md",
+      "blob": "94ba02cc70165e6babed61e2ce43a70b084b1cb6",
+      "sha256": "1b330d635829af859999eedae9f5cdeb46eec1c989a661f5d25f663317ea3d0d"
     }
   ]
 }
