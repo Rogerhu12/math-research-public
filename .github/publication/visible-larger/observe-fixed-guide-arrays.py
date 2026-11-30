@@ -1,4 +1,4 @@
-"""Audit current consumers of six completed measurements and seventy historical source-role receipts."""
+"""Audit current references to historical administrative reports in four independently complete scopes."""
 import json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,39 +7,27 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-declarations = [{"path":"control-only/six-completed-125-132-source-identified-measurement-receipts-audit-candidates.json","bytes":4364,"git_blob_sha":"7ad6a08e8d6c282e4fc9a2a8b0c351df4aa702d2","sha256":"23a78393de43c9f92b63f3cd84ad0670b2365f1b58b28b21400e05d6f7b0bf89"},{"path":"control-only/current26-completed-primary-source-role-records-v4-readonly.json","bytes":11630,"git_blob_sha":"d77319fb03b6889f4038011f56684fc70c394aa6","sha256":"26eee4f92cd40261c6f8ac327cf990b7d9dffe91268e961eb883244b5c8e4e4a"},{"path":"control-only/other-completed-primary-source-role-records-post-publication64-v4-readonly.json","bytes":7916,"git_blob_sha":"634663dae882ad5cd224f0a40d41e23f46e5d174","sha256":"8572403447cdbcd63019ebb313a5c62295f08cf2e2c79d50ec10122e3b9b150e"},{"path":"control-only/early-completed-primary-source-role-records-v4-readonly.json","bytes":12006,"git_blob_sha":"dcdab3f3a91b3d6e9b73b80638f9ca2bfcfee24d","sha256":"1457c6e623c725b03bc25b9f6929ae7d8293816e2d2574c0472a9555a5d244fc"}]
-def parts(pointer):
-    if not pointer.startswith("/"):
-        raise ValueError("explicit pointer absent")
-    return [v.replace("~1", "/").replace("~0", "~") for v in pointer[1:].split("/")]
-
-def normalized(table, measurements):
-    for r in table["rows"]:
-        if measurements:
-            yield r[:6] + [[parts(pointer) for pointer in r[6]], r[7]]
-        else:
-            if not r[5] or any(job[1] != "completed" for job in r[5]):
-                raise ValueError("source-role observation has no final official jobs")
-            yield r[:5] + [r[6], [parts(member[0]) for member in r[7]], sum(member[1] for member in r[7])]
-
+declarations = [{"path":"control-only/audit-current-administrative-output-group-1.json","bytes":6913,"git_blob_sha":"39a27252a12dd163182bd758d8e81c4e0cd78f24","sha256":"cfd8f31a1cda4a365a1fe0ed261d651a06011f3489d3ecfe75ed2b85b8d07b1b"},{"path":"control-only/audit-current-administrative-output-group-2.json","bytes":7697,"git_blob_sha":"9bc2f0522a25205c764cbe227bb07785bc094a22","sha256":"402d7559e1fe79f4f3a89fec295f8cde97ca2c18c3730fa3f68c5185bc714b08"},{"path":"control-only/audit-current-administrative-output-group-3.json","bytes":8815,"git_blob_sha":"d8f93437de4e8812b1a2e7fdf47af1d73fc9da88","sha256":"d383d2b8d6d78972ee26442910d28474f917fb68b8be91eb874b8910b545b785"},{"path":"control-only/audit-current-administrative-output-group-4.json","bytes":4829,"git_blob_sha":"074a65813a310f441058042bc6c322e1406fe3ef","sha256":"40f0360df666306fb022141a3503d901744129b260fa8505a4ecf81819cafb44"}]
 groups = []
-for i,(label,n,gain) in enumerate([
-    ("six-run125-and-run132-ended-measurement-receipts", 6, 112233),
-    ("twentysix-current-representations-original-source-role-identities", 26, 41299),
-    ("sixteen-post-publication64-original-source-role-identities", 16, 25120),
-    ("twentyeight-early-ended-original-source-role-identities", 28, 42188),
+for i, (label, count, total) in enumerate([
+    ("complete-current-reference-and-census-outputs",16,305037),
+    ("complete-applied-guards-and-restoration-receipts",19,238448),
+    ("complete-historical-format-and-identity-copies",22,244225),
+    ("complete-other-runtime-bindings-and-diagnostics",12,13488),
 ]):
     original = declarations[i]
     table = json.loads(p.source(original))
-    rows = list(normalized(table, i == 0))
-    if len(rows) != n or table["gross"] != gain:
-        raise ValueError("declared candidate census differs for "+label)
+    rows = table["rows"]
+    if table["scope"] != label or len(rows) != count or sum(r[1] for r in rows) != total:
+        raise ValueError("complete administrative occurrence census differs for "+label)
+    if any(len(r)!=9 or not r[0].startswith(p.TOPIC+"notes/") or r[1]>=100000 for r in rows):
+        raise ValueError("administrative occurrence and identity columns")
     groups.append((label, original, rows))
 targets = [r for _,_,rows in groups for r in rows]
-if len({r[0] for r in targets}) != 76:
-    raise ValueError("overlapping original primary receipts")
-index={"schema":"four-complete-ended-scientific-result-and-role-reference-censuses-v1","scope":"Four independent complete current main reference censuses. Counts refer to original table members. The first group selects measurement receipts; the other three select declared and frozen source identity outputs.","reports":[]}
-for label,job in [("publication63",141579849948),("publication64",141586547133)]:
+if len({r[0] for r in targets})!=69:
+    raise ValueError("overlapping administrative records")
+index={"schema":"four-complete-current-administrative-output-reference-censuses-v1","scope":"Read-only full current main tree reference observations for 69 administrative output paths. A historical run field on a candidate is preserved without assuming it is the generating administrative job. No original data, operational input, producer or science changes.","reports":[]}
+for label,job in [("publication65",141590492702)]:
     q=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=subprocess.PIPE,stderr=subprocess.PIPE)
     if q.returncode==0:
         index[label+"_original_log"]={"bytes":len(q.stdout),"sha256":p.sha(q.stdout)}
@@ -80,11 +68,11 @@ with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
             size,digest,hits=cache[oid]
             selected=[[h[0]-offset]+h[1:] for h in hits if offset<=h[0]<end]
             if selected: references.append([path,mode,oid,size,digest,path.lower().endswith((".md",".markdown")),selected])
-        report=dict(schema="complete-original-result-members-whole-current-reference-audit-v1",scope=name,
+        report=dict(schema="complete-administrative-output-whole-current-reference-audit-v1",scope=name,
             actual_cli_pull=dict(head=head,utc=when,readmes=reads),head=head,tree=p.line(repo,"rev-parse",head+"^{tree}"),
             run=os.environ["GITHUB_RUN_ID"],attempt=os.environ["GITHUB_RUN_ATTEMPT"],complete_current_tree_scan=True,
             tracked_blob_paths=len(current),distinct_verified_blobs=len(cache),original_classification=original,
-            candidate_columns=["path","bytes","git_blob","sha256","actual_original_producer_class_or_run","source_commit_if_observed","complete_named_member_paths","complete_rows"],
+            candidate_columns=["path","bytes","git","sha256","publication_run_if_identified","publication_control_or_original_commit","known_main_creation_commit","original_schema","recorded_run_field_if_present"],
             candidates=rows,reference_columns=["path","mode","git_blob","bytes","sha256","markdown","hits"],
             hit_columns=["literal_index","byte_offset","line","column"],
             literal_index_rule="Five consecutive literals per candidate: full path, topic-relative path, basename, original Git, original SHA256.",
