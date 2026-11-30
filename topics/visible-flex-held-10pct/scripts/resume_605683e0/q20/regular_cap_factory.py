@@ -52,3 +52,4 @@ class RegularDiskMetric:
 
 FIXED_W020=RegularDiskMetric.read(HERE/"regular_cap_w020.json","94004eeae4fa874fbe191d1bfe702656328f95e3254375e1688894580e777f96")
 FIXED_W030=RegularDiskMetric.read(HERE/"regular_cap_w030.json","c756708ab27a099a4c8576b3c1182aa7fbd1775af59e11ffffacdf14b12a9969")
+FIXED_R052_W030=RegularDiskMetric.read(HERE/"regular_cap_r052_w030.json","92ad381ae8802f0460df84259d8bc99b6fc59a2f90546efea0140e4cdd43eed1")
