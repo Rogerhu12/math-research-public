@@ -680,3 +680,6 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 - [一个刚性右帽与左下材料点已阻碍精确平移转弯](results/R938-one-rigid-right-cap-and-the-lower-left-witness-obstruct-the-translating-turn.md)：整平尾Cauchy传播给严格弦/内路矛盾；当前整帽已放开。
 
 - [两种完整转弯在任意材料登记下的Gauss曲率区别](results/R938-gaussian-curvature-distinguishes-both-complete-turns-under-every-material-registration.md)：负曲率质量与曲率水平集内距各排指定两端母像，保留真实空间修形自由。
+
+- [强弯的有限位置修正与曲率面积障碍](results/R938-a-curvature-area-obstruction-to-bounded-corrections-of-the-strongly-turned-sphere.md)：两高帽Morse计数迫负K质量，排指定精确小修类。
+- [释放整中央圈的全环境剪切与独立像径界](results/R938-an-ambient-shear-releasing-the-central-circle-with-a-separate-image-diameter-bound.md)：初g/四幅点保留，空间输入实际越过.180类，完整g/reach仍须解。
