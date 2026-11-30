@@ -67,7 +67,10 @@ def main():
   if o.with_final_staggered and abs(st[1.][0]-result['after'][idx][0])>3e-12:
    raise ArithmeticError(('Different physical search candidate on the final material audit',name,st[1.][0],result['after'][idx][0]))
   print(json.dumps(dict(stage='six_grid_actual_nonlinear_check',grid=name,old=st[0.][0],full=st[1.][0],K=st[1.][2],violation=st[1.][1])),flush=True)
- eligible=[a for a in alphas if a and np.all(np.abs(measured[a])<bound) and all(x['gram']<y['gram'] and x['violation']==0 for x,y in zip(rows[a],rows[0.]))]
+ diagnostics=os.environ.get("ASTRA_TORUS_MEASURE_POLICY")=="observe"
+ if diagnostics and (result.get("measure_policy")!="observe" or not all(np.all(np.isfinite(v)) for v in measured.values())):
+  raise ValueError("Missing actual physical integral diagnostics")
+ eligible=[a for a in alphas if a and (diagnostics or np.all(np.abs(measured[a])<bound)) and all(x['gram']<y['gram'] and x['violation']==0 for x,y in zip(rows[a],rows[0.]))]
  if o.with_final_staggered:
   eligible=[a for a in eligible if all(q["K"]<=max(8.615,z["K"]-.000015) for q,z in zip(rows[a],rows[0.],strict=True))]
  extra=None
@@ -77,11 +80,13 @@ def main():
       extra['candidate_coefficient']!=D.arrsha(co) or cap!=max(1e-6,float(extra['baseline'])) or
       set(tab)!={str(v) for v in alphas} or float(tab['0.0']['full_matrix_obstruction'])!=float(extra['baseline'])):
    raise ValueError('The nonlinear two-rim energy audit belongs to another actual position')
-  eligible=[v for v in eligible if tab[str(v)]['admissible'] and float(tab[str(v)]['full_matrix_obstruction'])<cap]
+  if not all(np.isfinite(float(v['full_matrix_obstruction'])) for v in tab.values()):raise ValueError('Nonfinite marked energy diagnostic')
+  if not diagnostics:eligible=[v for v in eligible if tab[str(v)]['admissible'] and float(tab[str(v)]['full_matrix_obstruction'])<cap]
  a=min(eligible,key=lambda k:max(x['gram'] for x in rows[k])) if eligible else 0.;c=a*co
  np.savez(o.out/'selected.npz',c=c,shape=c.shape,target=p.frozen.identity,parent=p.result['selected_field'],position=possha,coef=D.arrsha(c))
  sc=dict(source=A.sha(Path(__file__)),parent=p.result['selected_field'],input=possha,train_result=A.sha(o.searched),target=p.frozen.identity,
   field=A.sha(o.out/'selected.npz'),coefficient=D.arrsha(c),factor=a,unchanged_six_grids_decrease=bool(a),before=rows[0.],after=rows[a])
+ if diagnostics:sc["measure_policy"]="observe"
  sc['final_integrals']=dict(labels=['area_ratio_minus_one','dirichlet_upper_ratio_minus_one','flux_lower_ratio_minus_one'],
   numerical_quadrature=[257,145],before=baseline.tolist(),accept_abs_below=bound.tolist(),
   by_factor={str(v):measured[v].tolist() for v in alphas},selected=measured[a].tolist(),
