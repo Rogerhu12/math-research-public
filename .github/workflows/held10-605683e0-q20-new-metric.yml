@@ -1,4 +1,4 @@
-name: Held10 real coupled threefold disk, Cartesian physical jets and continuous metric
+name: Held10 construct fixed threefold microtail and calculate its genuine linear response
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-threefold-joint-disk
+  group: held10-605683e0-q20-threefold-physical-connector
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: 162616b5a9519e1e620ac1b9a639b0b1bd2013f5
+  RULES_READ: 92e22ec729c2e17d993f2611356c34f95e14ddc1
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -43,24 +43,24 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15375295329'
-          run-id: 46410833304
+          artifact-ids: '15370539386'
+          run-id: 46403442768
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/disk-event
+          path: ${{ runner.temp }}/micro-template
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15373699727'
-          run-id: 46410833304
+          artifact-ids: '15376191326'
+          run-id: 46413115323
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/joint-event
-      - name: Enclose the full regular scalar polynomial and reconstruct its Cartesian disk
+          path: ${{ runner.temp }}/real-threefold-disk
+      - name: Verify exact two-jets and transfer the true old and new physical ports
         run: |
-          python "$DIR/threefold_joint_cartesian.py" --disk "$RUNNER_TEMP/disk-event" --joint "$RUNNER_TEMP/joint-event" --out "$RUNNER_TEMP/threefold-disk"
+          python "$DIR/threefold_micro_connector.py" --template "$RUNNER_TEMP/micro-template" --disk "$RUNNER_TEMP/real-threefold-disk" --out "$RUNNER_TEMP/microtail"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-genuine-threefold-joint-disk-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/threefold-disk
+          name: held10-true-threefold-microtail-linear-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/microtail
           retention-days: 7
