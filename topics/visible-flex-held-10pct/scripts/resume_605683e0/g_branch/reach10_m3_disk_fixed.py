@@ -40,9 +40,20 @@ def main(a):
     work=a.work.resolve();work.mkdir();events=work/'events';events.mkdir()
     joint=dn.unique(a.joint,'return.json').parent;disk=dn.unique(a.disk,'state.npz').parent
     accepted=dn.read(joint/'return.json');prior=dn.read(joint/'run.json');receipt=dn.read(disk/'return.json')
-    if (accepted['finite_prefix_and_disk_BC_pass'] is not True or accepted['G']!=.0023908762500000004
+    higher=getattr(a,'higher_design',False)
+    source_G=.02450911240284224 if higher else .0023908762500000004
+    source_raw=('7b7b44673bb766c430d7815f00c67d52d8794cc5a494c12776cf6384210cf91b' if higher
+                else 'f10812355f0a6a1c2d522c62545ceb53ce910e25cc6a3dc25e8885eb13ca9b93')
+    # At the higher G the full 24-mode field is an explicitly rejected initializer.
+    # Bind its whole return, including all three failed gates, before lifting it.
+    if higher and (a.fine_input or a.repair or a.memory_restart or
+            dn.hashfile(joint/'return.json')!='d6bf9bc44527a9d1af5580e5478a70c7ccd1814a10e783557fbefc2c86309a10' or
+            receipt['packet_sha256']!='53d824c5f67ae9dc52649bfd44c0178438b415b6e414972ebb7aba6caa7c9d48' or
+            (receipt['disk_modes'],receipt['disk_radial'])!=(64,44)):
+        raise ValueError('Different rejected original high-amplitude field or disk')
+    if (accepted['finite_prefix_and_disk_BC_pass']!=(not higher) or accepted['G']!=source_G
             or any(dn.hashfile(joint/k)!=v for k,v in accepted['sha256'].items())
-            or prior['raw_return']['sha256']!='f10812355f0a6a1c2d522c62545ceb53ce910e25cc6a3dc25e8885eb13ca9b93'
+            or prior['raw_return']['sha256']!=source_raw
             or receipt['metric_sha256']!=METRIC_SHA or receipt['height']!=accepted['height']
             or dn.hashfile(disk/'state.npz')!=receipt['state_sha256']
             or dn.hashfile(joint/prior['tail_seam']['tail_record'])!=receipt['packet_sha256']):
@@ -51,11 +62,14 @@ def main(a):
     def opt(name):return cmd[cmd.index('--'+name)+1]
     frozen=prior['frozen_profile'];oldM=24;M=40 if a.fine_input else 32
     cap_modes,cap_radial=(64,44) if a.fine_input else (48,36)
+    if higher:cap_modes,cap_radial=80,56
     mean_nodes=prior['prefix_audit']['samples_psi']
-    if frozen!=accepted['frozen_profile'] or frozen['delta']!=.06906940543198851 or prior['modes']!=oldM:
+    if frozen!=accepted['frozen_profile'] or frozen['delta']!=(.06912053285976547 if higher else .06906940543198851) or prior['modes']!=oldM:
         raise ValueError('Different frozen metric or complete Fourier input')
     newcfg=work/'frozen-profile.json';dn.dump(newcfg,frozen)
-    target=physical_port(M);linear=work/f'regular{M}-port.json';dn.dump(linear,target)
+    target=physical_port(M)
+    target['source'].update(full_nonlinear_disk_modes=cap_modes,full_nonlinear_disk_radial=cap_radial)
+    linear=work/f'regular{M}-port.json';dn.dump(linear,target)
     source=a.physics/'multistage-source'
     short=a.physics/'runtime-source/bundle/topics/visible-flex-larger-amplitude/computations/root_short_bridge.py'
     paths={'source-topic':source,'short-bridge':short,'profile':joint/'reach10-m3-profile.json',
@@ -104,7 +118,9 @@ def main(a):
         raise ValueError('The actual domain or the literal radial chart changed')
     # A chart join may have only a different last binary digit from an inherited knot.
     # Keep every inherited coordinate and add a join only if it is genuinely missing.
-    base=np.unique(np.r_[ox,(ox[:-1]+ox[1:])/2])
+    # The rejected higher design already has 5236 real adaptive knots with RMS below its original tolerance.
+    # Retain every knot during angular enrichment and let the original adaptive residual select new ones.
+    base=ox.copy() if higher else np.unique(np.r_[ox,(ox[:-1]+ox[1:])/2])
     missing=[edge for edge in chart['chart_breaks'] if np.min(abs(base-edge))>1e-12]
     x=np.sort(np.r_[base,missing])
     if np.min(np.diff(x))<=0:raise ValueError('Invalid refined coordinate mesh')
@@ -127,6 +143,8 @@ def main(a):
     raw=work/'refined-initial.npz';np.savez_compressed(raw,x=x,y=y,p=p,pscale=new.pscale)
     req=dict(height=height,prior_physical_height=accepted['height'],anchor_joint=15379291058 if a.fine_input else 15373699727,anchor_cap=15378901727 if a.fine_input else 15375295329,
         frozen_profile=frozen,frozen_chart=chart,prior_raw_sha256=prior['raw_return']['sha256'],prior_metric_sha256=METRIC_SHA)
+    if higher:
+        req.update(anchor_joint=15390315372,anchor_cap=15390450204,original_finite_pass=False,source_G=source_G)
     Disk=provider(disk/'state.npz',req,events,active_modes=M,disk_modes=cap_modes,radial=cap_radial,parent_sha=receipt['state_sha256'],
                   parent_shape=(receipt['disk_modes']+1,receipt['disk_radial']),parent_active_modes=oldM)
     if resume_info:
@@ -135,8 +153,10 @@ def main(a):
         dn.dump(work/'mesh-recovery.json',resume_info)
         print(json.dumps(dict(event='actual_mesh_recovered',**resume_info)),flush=True)
     low_memory=getattr(a,'memory_restart',None)
-    if low_memory:
+    mapped_storage=bool(low_memory or higher)
+    if mapped_storage:
         import reach10_m3_fixed_storage as keep
+    if low_memory:
         if M!=40 or not a.affine or not a.terminal:raise ValueError('Missing full 40-mode affine center or failure trace')
         actual,Disk=keep.state(low_memory,a.affine,a.terminal,req,Disk,events,(x,y,p,new.pscale),advanced=a.advanced_j)
         x,y,p,scale=actual
@@ -156,7 +176,7 @@ def main(a):
     dn.dump(work/'baseline-relative-metric.json',baseline)
     original=resource.previous.load_module
     def load(name,path):
-        if low_memory and Path(path).name=='streamed_release_prefix_driver.py':
+        if mapped_storage and Path(path).name=='streamed_release_prefix_driver.py':
             obj=original(name,path);obj.split_jac=lambda f,b:keep.mapped(f,b,work)
             return obj
         if Path(path).name!='portable_prefix_continue.py':return original(name,path)
@@ -171,7 +191,7 @@ def main(a):
             _,undo=accepted_steps.install(domain,field,new.pscale,{str(raw):dn.hashfile(raw),str(newcfg):dn.hashfile(newcfg)})
             restore=None
             try:
-                if low_memory:restore=keep.install(*args,kwargs,field,balanced=a.balanced_qr)
+                if mapped_storage:restore=keep.install(*args,kwargs,field,balanced=a.balanced_qr or higher)
                 return solve0(*args,**kwargs)
             finally:
                 if restore:restore()
@@ -209,9 +229,14 @@ def main(a):
         and rec['prefix_audit']['metric_l1']<=1e-6 and rec['prefix_audit']['physical_bc_max']<=gates['physical_bc_tol']
         and seam['nonmean_first_mismatch']<=gates['physical_bc_tol'] and ans['audit']['high_slope']<=gates['physical_bc_tol']
         and ans['audit']['full_Darboux']<=2e-9 and all(row['sample_operator_max']<=1e-6 for row in result['rows']))
+    ok=bool(ok and rawinfo['status']==0 and rawinfo['core_summary']['gauge_current']==source_G
+            and pkt['request']==dict(height=target_H,jacobian=True,audit=True)
+            and np.isfinite(np.asarray(ans['heightJetJacobian'],dtype=float)).all())
     packet=events/'fixed-joint';packet.mkdir()
     for f in (field/'run.json',field/rawinfo['file'],field/'physical.npz',diskpath,newcfg,linear,work/'baseline-relative-metric.json',work/'refined-relative-metric.json'):
         (packet/f.name).hardlink_to(f)
+    if higher:
+        for f in (paths['chart'],paths['core-config']):(packet/f.name).hardlink_to(f)
     dn.dump(packet/'return.json',dict(finite_fixed_joint_pass=bool(ok),frozen_profile=frozen,source=req,
         true_fixed_G=rawinfo['core_summary']['gauge_current'],raw=rawinfo['sha256'],rms=rawinfo['rms'],seam=seam,
         baseline_sampled_operator=[r['sample_operator_max'] for r in baseline['rows']],
@@ -225,6 +250,7 @@ def main(a):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     for key in ('joint','disk','physics','work'):parser.add_argument('--'+key,type=Path,required=True)
+    parser.add_argument('--higher-design',action='store_true',help='Lift the actual rejected 5236-knot higher-G input, retaining its literal physical metric')
     parser.add_argument('--fine-input',type=Path)
     parser.add_argument('--fine-disk',type=Path)
     parser.add_argument('--repair',type=Path)
