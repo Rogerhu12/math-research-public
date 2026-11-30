@@ -24,7 +24,7 @@
 
 [完整西侧短路与东端距离障碍](results/R940-the-western-shortcut-and-the-opposite-hard-port-distance.md)覆盖三条support约束及原已准小ambient类，任意保边二维登记下原g有η>1/5，任意圈不变g仍有η>.13。停止这个已经排除的具体几何类；正几何不能代替等距解，单改旧g经线长度也不足。
 
-[原98实际返回](notes/2026-11-30-r940b-first-tilted-cap-and-free-rim-solve.md)三η约.556、有限几何通过，但固定帽点误差>9.99e−6排此具体类。[同g S弯及完整两肩](results/R940B-equal-length-meridians-on-a-returned-vertical-spine.md)已给真实E=E_g、完整新seed的.1D reach/D<10.72/δhold>3.35/H/严格δE证明；F/G仍未解。132实参首算已提交，去掉可选帽折并释放每个曲肩纬、两平翼/接圈及下姿，空间更新独立验整几何和原三Gram，不把初形连续证转授。
+[原98实际返回](notes/2026-11-30-r940b-first-tilted-cap-and-free-rim-solve.md)三η约.556，但固定帽点误差>9.99e−6排该具体类。[S初形](results/R940B-equal-length-meridians-on-a-returned-vertical-spine.md)有完整正几何及精确E；[S132真实返回](notes/2026-11-30-r940b-physical-return-of-the-equal-meridian-s-bend.md)只有1空间+2登记，三η≈.68仍未过。[整圈G与Cauchy条件](results/R940B-the-hoop-metric-and-the-circular-Cauchy-data-on-the-marked-shell.md)给连续精确G、C²两jet和剩余F/E的速度方程，同时排完整旋转Cauchy的宏观形。新42参接实际末态的真实圈尺度、中心/扭钟及24非平形，四网、两积分阶和全物理共同检验；有限求积不是连续证。
 
 旧R937主44与独立43的[两份最终返回](notes/2026-11-30-r937-last-two-original-fixture-returns.md)分别保原真实谱系及实际登记。原完整帽已被新reach排除，不继续旧world。R937点上两形、路径和原g一阶框等已刊工具可用于新输入，各自的局部/有限范围保持不变。
 
