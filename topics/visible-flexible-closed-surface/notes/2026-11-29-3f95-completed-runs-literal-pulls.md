@@ -447,3 +447,19 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 - private root README 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
 
 两库均真实partial/sparse clone与pull --rebase，公库两README diff通过，私根blob不变。根读取准确私HEAD的QUEUE.md，blob4825faff6c584e471bd39e6e24e4b9b8c804bf41；本题仍Astra-visible-flex-3f95e8ce-20261129 / 2026-11-29进行中。最新小时期限09:06 UTC。
+
+## actual-chart-time32-and-light-fixtures-0823
+
+根直接读原46375402500/job141701632151（701459字符）、46377042175/job141706891455（197404字符）、旧46341709794/job141594667036（944603字符）及两轻夹具终录；核实际partial/sparse clone、字面两仓pull --rebase与三README差异/准确blob门，未将API读取充当git。
+
+| run/job | public UTC / HEAD | private UTC / HEAD |
+|---|---|---|
+| 46381194988 / 141720436747 | 2026-11-30 08:23:17 / 9453329d64d468bdffc44f7a58674d14d27d5df1 | 08:24:13 / 88a47d4624d0e82dbf73b0d837270bd3dc79138b |
+| 46380315331 / 141717572549 | 08:17:06 / e032afe5419d4dc411a59c551af49a789a7bed49 | 08:17:53 / 12bbc767b863de9d75a8f6450606378de0767521 |
+| 46377042175 / 141706891455 | 07:52:29 / d60ac0daac21efc9ac55d0689db64486eca4d59e | 07:53:10 / abae657ad09e0b22360abefb770f5aa06999c276 |
+| 46375402500 / 141701632151 | 07:39:50 / 23529c7a1a19ab78c0a5fb1138ad7f99b0fd796e | 07:40:33 / 392ab347cf6c8a5330d18ac2b9b62fd8ad9e7c13 |
+| 46341709794 / 141594667036 | 02:34:48 / 7bb6829a19dc0a69bb2f34453e132d38cb9f7e60 | 02:35:32 / 3bb47ffc41d85f5e8964592f1d5cd1f4ffaf138d |
+
+每行三规则blob均仍为公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。根逐一读取准确私HEAD的QUEUE：前三行blob4825faff6c584e471bd39e6e24e4b9b8c804bf41，第四95e01020221a67599ce9f4cc46b38d1e1f8c2b4c，第五d324b893fc70c6936316ca49fb86466113ca1a40；本题全部仍本会话/2026-11-29进行中。最新小时期限**09:23 UTC**，旧拉取不倒退期限。root08:16实际本机pwd仍无执行器，按已授权§8小文本API续写；回环境后仍须保稿/rebase/push。
+
+两轻夹具只验证算子：constantXYZ导数差1.734723475976807e−18，严格六jet界包含实际值；radial新完整矩阵与整圈投影两伴随<6.22e−15、插值4.44e−16、端位0。它们未产生新的真实全族结果。
