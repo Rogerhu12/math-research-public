@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-11-30-before-rational-twist-height-count.md)逐字保留全部旧式、来源、运行pins和更早归档链。
+[完整open前态](open-archive-2026-11-30-before-second-bad-prime-and-P3-residues.md)逐字保留全部旧式、来源、运行pins和更早归档链。
 
 O0–O6全OPEN；唯一完成标准仍为课题README的全部无CM E/Q绝对常数，或完整无界反例族。本页不是降低标准。[完整逐字前态](open-archive-2026-11-30-before-fixed-weight-four-source.md)保留全部旧式、结果链接、来源、运行pins及历史链；以下压缩不撤其量词、固定例外、零支或完整整格要求。已登记结论不重做，有限输入不重跑。
 
@@ -52,6 +52,8 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 ## O1：原两jet及真实p进位
 
+[R1601](results/R1601-original-second-bad-prime-and-complete-P3-Jacobi-residues.md)原第二坏p算子精确为−(1+x∂)全圆插值，h_p=−54、h_3p=−27d₀。完整Fermat Cartier给全BXP留数及原P3双向式，首k个奇槽已充分且由不含p邻居的固定有理格和读取；真χ首槽及m₂/m₁=27/32给全偏置必要行(9)。保β1/β^p、P2和全部前缀，单位高槽不代原低槽或失配。
+
 [R1599](results/R1599-original-level-sixteen-harmonic-theta-and-full-Fermat-primitive.md)原完整坏p和降为级16权p的真球谐尖形式，所有p倍槽及秩零分解均付；同X(12)全部尖极阶<p锁唯一Fermat有限原函数。全XP含β1的Bézout核把指定χ下原P3双向化为该整条恒等，保实际r全前缀/P2/整除，未把圆点单位代首槽非零。
 
 [R1596](results/R1596-original-discriminant-two-order-bad-prime-involution-and-endpoint-characters.md)原Nx+2Ny标记精确升至判别式二整阶；真规范左右邻居同时保模4/λ与全部短行。坏p原V_F=D·P_F，P_F在整个范数圆取值为带权对合，平方逐点−Na；R₁的p+1圆点全恰单零。原完整权和的两端分别投到良奇Hecke的自/反自伴角色，T₃²=T₉−9I，三分母轨与角度权不删；指定常数P_F(0)及全P2仍未排零。
@@ -60,9 +62,9 @@ R1490–1526保同两CM实际参考、坏位、所有移位/逆Norm包、原三�
 
 R1589原全Euler/Bézout核与XP全节点谱逆已付，固定前缀准确插值和P2高段均保；所有缺格/端点及31/144偏置见原文/逐字前态，χ≠0的全前缀失配仍开。
 
-[R1587](results/R1587-original-slot-32-finite-Euler-inverses-and-actual-truncation-boundary.md)原第32槽残差的十个Euler逆以无共振递推落同一AH+VθH，A/V次数≤10；真实偏置是H⁻³乘高于k的切割，不得换全和。分部保J=1−[H]≤k/H及全部十槽E，原W_k/P′锁内点输入；仅重写准确残差，未证非零。
+R1587十个无共振Euler逆和真实H⁻³高于k截尾、J/E全部边界保原文/逐字前态；指定第32槽残差尚未证非零。
 
-[R1583](results/R1583-original-two-cusp-equivalence-complete-dyadic-law-and-slot-32.md)原三条Tate边的真相位/尺度给整个母下降的双向二进恒等式，两不同嵌入的三次扩张证明充分性；全部f₂ₙ/f₄ₙ及母反取、24(p+3)检验窗均保。f₈为旧尖同一行；f₃₂−448f₂去两尖后为固定非零次数≤8核的完整r₀和，未证明该和普遍非零。
+R1583完整母下降的双向二进式已付，保三Tate边全部相位、f₂ₙ/f₄ₙ及检验窗；第32槽固定核的真实和未证非零，全文见原文/逐字前态。
 
 [R1580](results/R1580-original-good-Hecke-unique-line-and-fixed-weight-CM-deformation.md)固定h=η⁸(3τ)、S={2,3,∞}的Weston/Rouquier真切向将原全D块的全部奇好Hecke测试空间锁为D_*一维；固定det与split迹分别消标量/ε_K，原SS非p倍极阶给单射。母级9亦一维；真实特别纤维Hecke像、同级去2/3倍及一次θ给充分窗口ℓ≤12(p+2)。保固定有限坏p及实际r₀，未证指定偏置违反。
 

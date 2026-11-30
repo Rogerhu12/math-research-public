@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原第二坏素数与P3完整Jacobi留数判据**：[R1601](results/R1601-original-second-bad-prime-and-complete-P3-Jacobi-residues.md)原第二坏p算子精确为−(1+x∂)全圆插值，h_p=−54、h_3p=−27d₀。完整Fermat Cartier给全BXP留数及原P3双向式，首k个奇槽已充分且由不含p邻居的固定有理格和读取；真χ首槽及m₂/m₁=27/32给全偏置必要行(9)。保β1/β^p、P2和全部前缀，单位高槽不代原低槽或失配。
+
 - **原四标记域全部有理扭的高度计数与指数尾界**：[R1603](results/R1603-original-rational-twist-height-count-and-uniform-prime-tail.md)四个已标记域的每个非CM j有唯一(2,3)权既约短式，带号平方自由D给全部有理扭、H(E)=|D|⁶H_j。同一原分母den(j)=B_n⁶及q≥2p−1给一致Gaussian质量界，故p≥P的全部扭数为C(P)X^(1/6)+O(X^(1/12)(2P−1)^(−P/2))，C(P)≪(2P−1)^(−P)。C(P)>0恰原j存在，未证明其为零；仅原四标记分支。
 
 - **全部完幂的尾部短区间与原j高度计数**：[R1600](results/R1600-original-all-perfect-power-upper-Banach-density-and-marked-j-height.md)ERS固定指数有限性与R1594合并，四EDS全部完幂在依H的有限尾之后有多对数短区间界；先T→∞再M→∞给对所有3ᵏt−1一致的上Banach密度零。原四标记分支的j与|n|单射且h(j)=6ĥ(G)n²+O(1)，故总j计数o(√T)，大指数有多对数界。N_d(H)不声称有效或独立H；稀疏不代有限/排空。
