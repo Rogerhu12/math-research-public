@@ -166,6 +166,6 @@ R151/R159真实(1−t)支/两pin局部族，R178去旧端A3门；R185消末端�
 
 ASQ28原whole1.1994e259/false保；R177unitdisk全收finite77.317404711/whole86.284148259 false，R187/R188换费45.302240630仍false。R188两high+∞<2.633882607；R187任意preJ8.553825，R199真physical≥12/24/40/64费4.451603/4.083652/4.030121/4.028063。R203同一真P97全支撑费4.394308，新fixed-lag正交接收首发；完整mean/positive/nonlocal/∞反馈不混费。
 
-平极R152/R153/R157/R160/R163已付形式/三阶/四周期/主下阶；R167/R173真非线性极帽，R176任意小Hs单incoming真mixed半球/固定metric/mean/C²；R180只在两bank先匹配后消剩余腰mean。R172仅d4静参考reach；R181q与预补k主散射重复，R190真flux给单图|a|=(Φ′)^2，不授多图逆。R192d6/d8真静参考reach/D>.0354/.0449及五独立径向支集已付，非控制逆。R193实际小ε四访gap>.05ε/.02ε；R196三轴向参考reach/D>.0358/.0646/.0473、gainλ⁻²。镜像有限cap在核，非零bank+共同静开片+有限可见振幅仍待。
+平极R152/R153/R157/R160/R163已付形式/三阶/四周期/主下阶；R167/R173真非线性极帽，R176任意小Hs单incoming真mixed半球/固定metric/mean/C²；R180只在两bank先匹配后消剩余腰mean。R172仅d4静参考reach；R181q与预补k主散射重复，R190真flux给单图|a|=(Φ′)^2，不授多图逆。R192d6/d8真静参考reach/D>.0354/.0449及五独立径向支集已付，非控制逆。R193实际小ε四访gap>.05ε/.02ε；R196三轴向参考reach/D>.0358/.0646/.0473、gainλ⁻²。R198真镜像cap/双mean/唯一连续已付，aux incoming与physical分开；非零bank+共同静开片+有限可见振幅仍待。
 
 PLANARPHASE/COLLAR/FIXEDMETRIC仅annulus，OPENSHAPE共值未必0/HOLONOMYBRIDGE仅scalar；RULED/FLATRIMS/CAPINVERSE/COLLISION未有共同闭面。所有ν/选高/第四Robin/Schur/mean/世界frame/period/双cap及最终一次冻结必须同解。held与含反射δE为像集Hausdorff，纯刚体相移δE=0；未达README，持续真正闭合。
