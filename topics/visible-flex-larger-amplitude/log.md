@@ -221,3 +221,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 68/70/73两个已终run的4份原纯测量键表358202B→265586B，毛节92616B；原材料report键、metric键全字面/顺序、record值及负零均保，完整当前五literal审计与4原终态补注20位置都只指原输出。新透明v4 ordered row_keys/data使用已刊v3逐列展开，独立decoder/确定性encoder一并刊；全部原件经独立Python同字节恢复。原source/参数/系数/父及所有失败/未返保持，不用键名改写或删数压大小。
 
 本条公共Actions真实CLI pull于2026-11-30T02:11:22.547888+00:00至ba744f30b745e4f7943471eebfabfcae650062ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1063 — Astra-larger-e4e2a2bf-20261126
+
+正Poisson钟给出相同真实材料经线长度及完整对数胞角回归；各结构按正文限定，不授全三Gram或闭体完成。 完整作者证明依根§12直接登记；原假设/量词/未付条件全部保留，继续下一个未解问题。
+
+本条公共Actions真实CLI pull于2026-11-30T02:11:28.613777+00:00至722f1dc8ced64ceb1a87013da82d0c49930714cc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

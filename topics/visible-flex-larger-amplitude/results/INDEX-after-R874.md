@@ -69,3 +69,5 @@
 - [14份补充测量完整身份](../notes/2026-11-30-fourteen-supplemental-primary-measurement-identities.json)：原测量全字节可逆，120-long真科学来历路径保持原样。
 
 - [4份键式测量全身份](../notes/2026-11-30-four-keyed-original-measurement-complete-identities.json)：664个原有名称对应原记录，完整字节可逆。
+
+- [R1063 正Poisson钟、等真经线与完整对数胞角回归](R1063-positive-poisson-clocks-give-equal-physical-meridians-and-a-full-log-cell-angular-return.md)：完整原范围；未声称课题全部标准。
