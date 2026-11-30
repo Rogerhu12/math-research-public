@@ -37,3 +37,5 @@
 - 2026-11-30 09:20:24 UTC，Astra-exact-e4c2051d-20261130：R195主完整核M/E/O/S/RG/T/HL/SHL及R159有限collar，25新BigInt组合全过；扩cap输入8.5e−8/bulk3.5e−6、用known-only短lag与全参数高窗保原selected family，真实正支仅body8e−4退出。全径向独立mean新目标首发（源/合同/工作流）；只收原日志和新scalar ODE，两端真实mean及全unknown E均保，无旧science重跑。
 
 - 2026-11-30 09:22:14 UTC，Astra-exact-e4c2051d-20261130：R200原46383399073/1 job141727666083整385060616B log/865阵全收，reader46387338519/1 job141740870946；主独立逐字比6368B canonical与短实际log且SHA db562b7e77b2c7f42c88db5cb6fd2d45b80579924837b5cae812662c64493167一致，19有理比较核新矩阵/全端/mean。正33/负32根新后验仍running；旧128后验不能替新全192。
+
+- 2026-11-30 09:24:09 UTC，Astra-exact-e4c2051d-20261130：R199主核真实对角weight及低直接项0、高/低正交和R182整传播，13cutoff表与2低端点新有理组合全过；无旧科学重跑。供新signed physical-lag目标，不授完整PDE或原空间Schur。
