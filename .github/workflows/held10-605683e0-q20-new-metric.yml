@@ -1,4 +1,4 @@
-name: Held10 genuine twofold oscillatory microscopic 1152-span nonlinear continuation from physical q120 heights
+name: Held10 true twofold microscopic 1152-span continuation using the verified physical projection guard
 on:
   push:
     paths:
@@ -85,7 +85,6 @@ jobs:
           python "$s/resume_m3/install_shared_tail_engines.py" --copy-from "$w/sparse/bundle/topics/visible-flexible-closed-surface" --source-topic "$w/periodic-source" --manifest "$w/shared.json" --export-modules "$w/shared-modules"
           python "$s/resume_n4_tail/install_periodic_quadrature.py" --source-topic "$w/periodic-source" --manifest "$w/periodic.json"
           python "$s/resume_m3/install_bounded_chord_tail.py" --copy-from "$w/periodic-source" --source-topic "$w/chord-source" --manifest "$w/chord.json"
-          g++ -std=c++17 -O2 -fno-fast-math -ffp-contract=off -fexcess-precision=standard -frounding-math -DVF_BUILD_MAIN "$s/resume_n4_tail/native_extended/frozen_flow_production.cpp" -o "$w/frozen_flow_batch" -lm
       - name: Solve and retain every actual full shooting field
         uses: actions/github-script@v8
         with:

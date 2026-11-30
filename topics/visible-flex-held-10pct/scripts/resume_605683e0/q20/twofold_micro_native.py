@@ -91,7 +91,15 @@ const physical=scaledMicroTail(base,cfg.microHorizontal,cfg.microVertical,cfg.mi
 physical.parameters={...physical.parameters,constructor:'twofold_fixed_oscillatory_microtail_v1'};""")
     s="import {scaledMicroTail} from "+json.dumps((HERE/'threefold_micro_scale.mjs').as_uri())+";\n"+s
     worker.write_text(s)
-    ext=SCRIPTS/'resume_n4_tail/native_extended';cmd=[sys.executable,ext/'prepare_recovered_native.py','--source-topic',chord,'--dest',ns,
+    assert cfg['projectionFloor']==.01 and cfg['cuspAwareFlow'] is True
+    # The original N4 executable limited its accepted profile constants to .05/.1.
+    # Bind exactly the physical M2 guard in both ABI and manifest; all formulas
+    # continue to read c.floor from the serialized original stage samples.
+    ext=work/'original-twofold-native';shutil.copytree(SCRIPTS/'resume_n4_tail/native_extended',ext)
+    cpp=ext/'frozen_flow_production.cpp';cpp.write_text(once(cpp.read_text(),'!(c.floor==.1||c.floor==.05)','c.floor!=.01'))
+    installer=ext/'prepare_recovered_native.py';installer.write_text(once(installer.read_text(),'projectionFloor=.05','projectionFloor=.01'))
+    subprocess.run(['g++','-std=c++17','-O2','-fno-fast-math','-ffp-contract=off','-fexcess-precision=standard','-frounding-math','-DVF_BUILD_MAIN',cpp,'-o',work/'frozen_flow_batch','-lm'],check=True)
+    cmd=[sys.executable,ext/'prepare_recovered_native.py','--source-topic',chord,'--dest',ns,
          '--native-cli',work/'frozen_flow_batch','--modes','24','--spacing','2','--quadrature','512','--steps','16','--workers','2']
     subprocess.run(cmd,check=True)
     cfg.update(modes=24,spacing=2,quadrature=512,steps=16,microHorizontal=float(h),microVertical=float(g),microParent=CONFIG,
@@ -133,6 +141,7 @@ physical.parameters={...physical.parameters,constructor:'twofold_fixed_oscillato
                 A=response.get('minA'),D=response.get('minD'),blocks=response.get('blocks'),full_DN=ok and definitive,
                 full_H2=H[0],actual_H2=req['height'][0],last_accepted=last,sha256=digest(packet))
             native.dump(folder/'return.json',ret);native.publish(folder);sequence.append(ret)
+            if 'adapter scope mismatch' in str(ret['error']).lower() or 'original point-root rules changed' in str(ret['error']):raise RuntimeError(ret['error'])
             print('ACTUAL-SCALED-M2',json.dumps(ret),flush=True)
             if not ok:
                 if scale-last<max(2**-29,last*.01):break
