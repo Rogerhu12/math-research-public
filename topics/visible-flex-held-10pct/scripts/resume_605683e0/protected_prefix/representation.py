@@ -26,6 +26,7 @@ from steep_joint import disk_port
 from solve import setup,model,digest,write
 from smallcut_c2_representative import SharedJetQuintic,build_mean
 from cartesian_tensor_prefix import CartesianTensor,chart_jets
+from material_phase import FinitePhaseCurve
 
 
 def read_field(source,packet):
@@ -43,7 +44,9 @@ def read_field(source,packet):
     with np.load(packet/"physical.npz",allow_pickle=False) as z:
         s,coeff,H=z["s"],z["coeff"],z["H"]
         if not np.array_equal(z["p"],p):raise ValueError("Different physical parameters")
-    turn_profile.Turns=PlateauTurns
+    class ActualTurns(PlateauTurns):
+        intermediate_angle=float(meta["intermediate_cone_angle"])
+    turn_profile.Turns=ActualTurns
     _,cls=setup(source)
     port,path=disk_port(DISK)
     if digest(path)!=meta["port_file_sha256"]:raise ValueError("Different actual disk port")
@@ -52,6 +55,9 @@ def read_field(source,packet):
     lam=float(meta["protection_homotopy"]);mu=float(meta["true_inlet_lift"])
     install_core(lam,mu,tuple(meta["turn_caps"]))(obj)
     obj.initial(p);flow=obj.flow(p[0])
+    for key,attribute in (("intermediate_cone_length","intermediate_duration"),("final_cone_length","final_duration")):
+        if abs(float(meta[key])-float(getattr(flow.actual_turns,attribute)))>2e-12:
+            raise ValueError("The full steered physical meridian changed: "+key)
     recalled=obj.chart(rawx,p[0])[0]
     if np.max(abs(recalled-s)/np.spacing(np.maximum(1.,abs(s))))>8:
         raise ValueError("The complete original physical chart was not recalled")
@@ -86,8 +92,8 @@ def finite_initial(tensor,obj):
 
 
 class ProtectedTensor:
-    def __init__(self,obj,flow,sol,mu,max_frequency=255,projection_angles=8192):
-        self.obj=obj;self.flow=flow;self.core=obj._core;self.mu=mu
+    def __init__(self,obj,flow,sol,mu,max_frequency=255,projection_angles=8192,material_curve=None):
+        self.obj=obj;self.flow=flow;self.core=obj._core if material_curve is None else material_curve;self.mu=mu
         self.E0=float(chart_jets(flow,np.array([0.]))[0][0])
         if abs(float(chart_jets(flow,np.array([0.]))[2][0]))>1e-14:
             raise ValueError("This construction requires the fixed central chart")
@@ -181,26 +187,34 @@ def main():
     p.add_argument("--projection-angles",type=int,default=8192)
     p.add_argument("--angular",type=int,default=1024)
     p.add_argument("--radial",type=int,default=1025)
+    p.add_argument("--material-phase-knots",type=int,default=0)
     args=p.parse_args();started=time.monotonic();args.out.mkdir(parents=True,exist_ok=False)
     meta,obj,flow,sol,core=read_field(args.source.resolve(),args.packet)
     extra=np.r_[flow.breaks,flow.spline.x*flow.end,.5*flow.prefix_end,.9*flow.prefix_end,.75*flow.end]
     for value in np.unique(extra[(extra>=0)&(extra<=sol.x[-1])]):
         if np.min(abs(sol.x-value))>1e-10:sol.x=np.sort(np.r_[sol.x,value])
     sol.y=sol.sol(sol.x);sol.mean_spline=build_mean(flow,sol,args.angular,8)
-    rep=ProtectedTensor(obj,flow,sol,float(meta["true_inlet_lift"]),args.max_frequency,args.projection_angles)
+    phase=None
+    if args.material_phase_knots:
+        phase=FinitePhaseCurve(obj._core,args.material_phase_knots,
+                               meta["protection_homotopy"]==1.,meta["target_curvature"],meta["material_halfwidth"])
+    rep=ProtectedTensor(obj,flow,sol,float(meta["true_inlet_lift"]),args.max_frequency,args.projection_angles,phase)
+    phase_data={} if phase is None else dict(phase_jets=phase.physical_jets,phase_count=phase.count,
+        phase_exact_arc=phase.arc,phase_curvature=phase.k,phase_halfwidth=phase.S)
     t=rep.base;path=args.out/"protected-tensor.npz"
     np.savez_compressed(path,knots=t.rep.x,jets=t.rep.jets,alpha_jets=rep.alpha.jets,
         core_projection=rep.P,odd=t.odd,even=t.even,chart_E0=rep.E0,chart_Epp=0.,
         chart_warp=flow.warp_e,physical_end=flow.end,primary_q=obj.q,
         radius_jets=np.asarray(flow.profile(t.rep.x))[:,None,:],
         core_original_coefficients=obj._core.original.coefficients,
-        core_original_frequencies=obj._core.original.frequencies)
+        core_original_frequencies=obj._core.original.frequencies,**phase_data)
     write(args.out/"provenance.json",dict(source_metadata=meta,core=core,source_raw_sha256=meta["raw_sha256"],
         source_physical_sha256=meta["quintic_sha256"],source_metadata_sha256=digest(args.packet/"summary.json"),
         tensor_sha256=digest(path),reference_window=[.5,.9],maximum_frequency=args.max_frequency,
         exact_definition="Q+A*(Gamma(u0)-P); shared binary64 endpoint jets interpreted exactly; final Gamma is the fixed exact material curve, not its Fourier truncation.",
         exact_full_inlet=meta["true_inlet_lift"]==1.,exact_circular_window=meta["true_inlet_lift"]==1. and meta["protection_homotopy"]==1.,
-        solver_refinement=False,original_fixed_flag=meta["fixed"]))
+        solver_refinement=False,original_fixed_flag=meta["fixed"],material_phase_knots=args.material_phase_knots,
+        material_phase_definition="Uniform exact material interval [0,pi/2-S] plus exact circular arc if lambda=1; otherwise [0,pi/2]. Stored phase/curvature/curvature-derivative jets define Hermite pieces before all normalization products. Exact quarter-turn endpoints and reflection complete the closed unit-speed curve." if phase else "Original analytic material core"))
     end=t.rep.x[-1];psi=2*np.pi*np.arange(4096)/4096
     values=[x[0] for x in rep.evaluate(np.array([end]),psi)]
     X,Xs,Xss,Xp,Xpp,Xsp=values
@@ -211,7 +225,7 @@ def main():
     result=audit(rep,obj,flow,sol,args.angular,args.radial)
     result.update(scope=__doc__,tensor_sha256=digest(path),cut_sha256=digest(args.out/"cut-cartesian.npz"),
                   center_coefficient_correction=rep.center_correction.tolist(),knots=len(t.rep.x),
-                  lambda_core=meta["protection_homotopy"],reference_strength=meta["true_inlet_lift"],
+                  lambda_core=meta["protection_homotopy"],reference_strength=meta["true_inlet_lift"],material_phase_knots=args.material_phase_knots,
                   seconds=time.monotonic()-started)
     write(args.out/"representation.json",result);print(json.dumps(result),flush=True)
 
