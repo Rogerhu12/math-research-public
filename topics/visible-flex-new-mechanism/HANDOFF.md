@@ -50,11 +50,11 @@ C5及独立C8的原实返/坏峰沿notes；C8旧部分已实读0新增、κτ1.1
 
 原上口/硬盘证明及19个binary端项实核沿results；数学全μ证明不自动授binary中间μ。
 
-[十节点实返](notes/2026-11-30-r938-ten-time-node-changes-and-the-remaining-upper-return-defect.md) run46464552299/job142009558089为138试/10节点更新/0整轨，119218444579ns；官档15398828808/57408B/SHA27a55f98…。两数组base82f219c2…/node7f569ffc…均保。独末η27.00437/κτ2.94735/球2.82683/宏比.33823656；完整硬末平片仅终态过，中点t=.25仍穿.00678227，t=.9625曲率21.09061。
+[十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md) run46469560338/job142027421511为34节点更新/43试/0整轨，139079840347ns；官档15403125923/143345B/SHA1d0434c1…。真base408f763c…/node5838f87e…保留。独末η75.87845/κτ46.93941/球7.39628；曲盘相反中心穿.22339590、外缘弦1.93751>1.488，中点t=.98125 κτ61.61389，宏比.33823656。
 
-[真刚框](results/R938-two-rigid-open-parts-of-the-return-and-the-exact-strip-metric.md)给两开直区真等距与弯带完整误差恒等式，binary不同速度残项不省；[外缘必要与短领](results/R938-the-outer-lower-rim-forces-further-upper-motion-but-a-short-rigid-collar-clears-the-meridian-test.md)证明锁全外缘迫上点z<−.710，排该锁法配−.25；仅1/32短领过所述径的必要门。新源释放外缘/上盘，保两真数组，原10节点+9实中点变19节点，42新热点联合XYZ/姿态/协H、完整曲直及mark下盘所有序球；另18中点。新热点支撑严格止于k3之前，完整硬盘零六迹。四号[法向接片](results/R938-the-whole-lower-return-in-normal-coordinates-at-the-frozen-scale-four-metric.md)只授理想构形，实际整肩/同g/全时reach仍开。
+[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。下一用该真大姿和宽肩/抬外缘，保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。
 
-[全角正宽领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)用真刚框及只在平侧宽x的角层，analytic参考的全三Gram误差O(x⁸)，全相共同正宽可到任意正容差；下盘+整领含自对的两序两号.28均成立。共同连续五阶残量精确不可能只限所述展开；实际finite输入幂次/积分和完整自由肩仍另做。
+[全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已证全三Gram<1e−11、下盘+领含全部自对的两序两号.28。限定共同连续五阶残量精确障碍不排一般C²；实际finite原函数和未接完整肩仍另做。
 
 ## 全域工具与继续动作
 
