@@ -413,3 +413,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081：固定E137双惰性下降和原整格第二除法**：显式2-descent给rank≥2，K−7原P1由GZ/Kolyvagin固定杀。p3mod4且tester t惰K、CMi；真F_t²=−t和完整(t+1)/p迹付FS，normalizer/−I付共同Chebotarev。bad通常Sha给正strict d≥3，旧及混首导零；D°与整J=DD°/p、真实旧面修正A_t付二阶FS，故原p²点P∈X²kerN，无负扭曲Sel维数假设。∞p非消尚未证明。 [完整证明](results/R1081-cm137-double-inert-integral-second-division.md)。
+
+
+**R1082：同一固定CM代数展开的完整Hankel判据**：真self-Hecke线性化给固定a_n；split ST及惰GH周期有限jet分别转原完整两矩/两系数为显式Hankel条件，λ单位尺度消去，惰首项退化由3×3覆盖。GH仅作中心形式系数比较，不在准典范点越半径求值。E137可用其Norm11自环独立重建；跨p非消尚未证明。 [完整证明](results/R1082-fixed-cm-taylor-hankel-readers.md)。
