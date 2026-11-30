@@ -23,6 +23,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("original","design","work"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--annulus",type=Path)
+    p.add_argument("--refined-graph",type=Path,help="Longer raw depth of the same frozen metric, with its checked physical graph")
     p.add_argument("--warm-manifest",type=Path,help="Native manifest of the archived warm response")
     p.add_argument("--warm",type=Path,help="Accepted identical-metric full native response packet")
     a=p.parse_args();work=a.work.resolve();events=work/"events";events.mkdir()
@@ -30,6 +31,15 @@ def main():
     if tuple(map(original.hashfile,(graph,port,cfgfile)))!=(GRAPH,PORT,CONFIG):raise ValueError("Wrong full M3 physical template")
     designfile=original.unique(a.design,"microtail-linear-design.json");d=original.read(designfile)
     assert d["source_old_G_config"]==CONFIG and d["source_old_G_port"]==PORT and d["vertical_over_h_squared"]==.8
+    active_depth=8;active_graph_sha=GRAPH
+    if a.refined_graph:
+        rec=original.read(original.unique(a.refined_graph,"refined-graph.json"))
+        graph=original.unique(a.refined_graph,"linear-graph.json");active_graph_sha=original.hashfile(graph)
+        active_depth=rec["rawDepth"]
+        if not (rec["physical_config"]==CONFIG and rec["source_graph"]==GRAPH and rec["sha256"]==active_graph_sha
+                and rec["fixedModeCount"]==24 and 8<active_depth<=32 and rec["actualStages"]==144*active_depth
+                and rec["trueFar"]==48 and rec["linearSteps"]==original.read(cfgfile)["linearSteps"]):
+            raise ValueError("Different refined physical graph")
     h=d["h"];gamma=d["vertical_over_h_squared"];native=work/"native-source";chord=work/"chord-source"
     physical_cut=d["r_inner"];cut_w=d["scaled_template_cut_w"]
     H=[r["linearized_U_from_actual_interior_H"]*physical_cut*cut_w for r in d["rows"]]
@@ -57,18 +67,34 @@ def main():
         "const physical=scaledMicroTail(createRecalibrationFactory(cfg).assemble(),cfg.microHorizontal,cfg.microVertical, cfg.microParent);")
     # Report sampled scale covariance only as a check; the exact column identity is in the scaled factory.
     code=original.once(code,"event:'ready',parameters:dn.tail.parameters","event:'ready',linearScaleProbe:physical.linearScaleProbe,parameters:dn.tail.parameters")
+    code=original.once(code,"for(let n=0;n<1152;n++)for(const v of test.residuals[n])",
+                       "for(let n=0;n<test.residuals.length;n++)for(const v of test.residuals[n])")
     if a.warm:
         same_grid="""if(process.env.M3_MICRO_WARM){
  const raw=fs.readFileSync(process.env.M3_MICRO_WARM),cp=JSON.parse(zlib.gunzipSync(raw)).response.checkpoint;
  const current={...dn.tail.parameters,nativeBatchManifestSHA256:process.env.M3_MICRO_WARM_MANIFEST,shootingAlgorithm:'bounded-chord-v1',chordMaxCorrections:cfg.chordMaxCorrections,finalStageJacobian:'fresh-original'};
+ const extended=process.env.M3_MICRO_EXTENDED==='yes';
+ if(extended){
+  current.depth=1152;current.physicalDepth=8;current.farPadding=current.linearFar-8;
+ }
  const keys=new Set([...Object.keys(current),...Object.keys(cp.parameters)]);
  const diff=[...keys].filter(k=>k!=='traceFile'&&JSON.stringify(cp.parameters[k])!==JSON.stringify(current[k]));
- if(diff.length||JSON.stringify(cp.rawNode)!==JSON.stringify(dn.tail.rawNode)){
+ const expectedRaw=extended?dn.tail.rawNode.slice(0,9):dn.tail.rawNode;
+ if(diff.length||JSON.stringify(cp.rawNode)!==JSON.stringify(expectedRaw)){
   const details=diff.map(k=>[k,cp.parameters[k],current[k]]);
-  throw Error('Different native physical geometry or arithmetic '+JSON.stringify(details)+' raw-grid equal='+String(JSON.stringify(cp.rawNode)===JSON.stringify(dn.tail.rawNode)));
+  throw Error('Different native physical geometry or arithmetic '+JSON.stringify(details)+' raw-grid equal='+String(JSON.stringify(cp.rawNode)===JSON.stringify(expectedRaw)));
  }
  if(cp.states.length!==1153||!cp.states.every(r=>r.length===2*M&&r.every(Number.isFinite)))throw Error('Missing original stages');
- last={states:cp.states.map(v=>Float64Array.from(v)),jets:{height:cp.cutHeight}};
+ const states=cp.states.map(v=>Float64Array.from(v));
+ if(extended){
+  for(let stage=states.length-1;stage<dn.tail.gains.length;stage++){
+   const node=new Float64Array(2*M),previous=states.at(-1);
+   for(let j=0;j<M;j++){node[j]=previous[j]/dn.tail.gains[stage][j];node[M+j]=node[j]*dn.tail.graphs[stage+1][j];}
+   states.push(node);
+  }
+ }
+ if(states.length!==dn.tail.parameters.depth+1)throw Error('Incomplete physical continuation');
+ last={states,jets:{height:cp.cutHeight}};
  trace({event:'identical_native_grid_direct_restart',packet:process.env.M3_MICRO_WARM_SHA,nodes:cp.states.length});
 }
 if(cfg.initialCheckpoint){"""
@@ -79,7 +105,7 @@ if(cfg.initialCheckpoint){"""
         "--native-cli",work/"frozen_flow_batch","--modes","24","--spacing","3","--quadrature","512",
         "--steps","16","--workers","2"],check=True)
     cfg=original.read(cfgfile)
-    cfg.update(microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
+    cfg.update(depth=active_depth,microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
                maxIterations=12,solveTolerance=min(cfg.get("solveTolerance",2e-10),1e-9),traceFile=str(work/"worker-trace.jsonl"))
     config=work/"runtime.json";original.dump(config,cfg);manifest=native/"native-manifest.json";root=native/"repro/source-root"
     if a.warm:
@@ -95,6 +121,7 @@ if(cfg.initialCheckpoint){"""
             if not hashes(old) or hashes(old)!=hashes(fresh):raise ValueError("Different physical kernel: "+name)
     source=work/"actual-binding.json"
     original.dump(source,dict(template_config=CONFIG,template_port=PORT,template_graph=GRAPH,covariance="mu'=gamma*h^8*mu",
+         active_physical_graph=active_graph_sha,physical_cell_count=active_depth,
          source_true_regular_field=d["actual_regular_field"],fixed_connector=original.hashfile(designfile),
          input_H=H,input_origin=origin,direct_same_grid_seed=warm_sha,
          new_micro_radius=physical_cut,new_cut_w=cut_w,h=h,gamma=gamma,complete_annular_join=False))
@@ -102,17 +129,18 @@ if(cfg.initialCheckpoint){"""
         VISIBLE_FLEX_NATIVE_MANIFEST=str(manifest),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=original.hashfile(manifest),
         VISIBLE_FLEX_NATIVE_RUN_DIR=str(work/"native-fields"),VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
         VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(SCRIPTS/"nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py"),
-        M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=GRAPH,M3_FULL_EVENTS=str(events),M3_FULL_SOURCE=str(source))
+        M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=active_graph_sha,M3_FULL_EVENTS=str(events),M3_FULL_SOURCE=str(source))
+    if a.refined_graph:env["M3_MICRO_EXTENDED"]="yes"
     if a.warm:env.update(M3_MICRO_WARM=str(a.warm.resolve()),M3_MICRO_WARM_SHA=warm_sha,M3_MICRO_WARM_MANIFEST=old_digest)
     for key in ("LD_LIBRARY_PATH","LD_PRELOAD"):env.pop(key,None)
     with subprocess.Popen(["node","--max-old-space-size=9000",native/"scripts/950f-tail-stage-port-v3.mjs",config],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
         ready=json.loads(proc.stdout.readline());c=ready["cut"];par=ready["parameters"]
         assert par["constructor"]=="threefold_microtail_scaled_physical_v1" and par["sourceMetric"]==CONFIG
-        assert par["horizontalScale"]==h and par["verticalOverHorizontalSquared"]==gamma and par["depth"]==1152
+        assert par["horizontalScale"]==h and par["verticalOverHorizontalSquared"]==gamma and par["depth"]==144*active_depth
         assert abs(c["radius"]/physical_cut-1)<5e-13 and abs(c["backgroundSlope"]/cut_w-1)<5e-13
         expected=original.read(port)["linearSlope"]
         shift=max(abs(v*h-e)/max(1,abs(e)) for v,e in zip(ready["linearSlope"],expected,strict=True))
-        assert shift<3e-10,shift
+        if active_depth==8:assert shift<3e-10,shift
         pre=events/"checked-input";pre.mkdir();original.dump(pre/"ready.json",ready);original.dump(pre/"source.json",original.read(source))
         original.publish(pre)
         print(json.dumps(dict(full_physical_cut=c["radius"],new_w=c["backgroundSlope"],normalized_D_comparison=shift,
@@ -132,11 +160,21 @@ if(cfg.initialCheckpoint){"""
                  packet_sha256=original.hashfile(checkpoint),finite_full_DN=False,full_outer_annulus_coupled=False)
         if accepted:
             cp=response["checkpoint"];J=response["heightJetJacobian"]
-            if not(len(J)==1776 and all(map(math.isfinite,J)) and cp["cutHeight"]==H and len(cp["states"])==1153
-                   and all(len(row)==48 and all(map(math.isfinite,row)) for row in cp["states"]) and cp["rawNode"]==list(range(0,1153,144))
+            if not(len(J)==1776 and all(map(math.isfinite,J)) and cp["cutHeight"]==H and len(cp["states"])==144*active_depth+1
+                   and all(len(row)==48 and all(map(math.isfinite,row)) for row in cp["states"]) and cp["rawNode"]==list(range(0,144*active_depth+1,144))
                    and response["residual"]<cfg["solveTolerance"] and max(response["blocks"].values())<cfg["solveTolerance"]
                    and min(response["minA"],response["minD"])>0 and response["audit"]["minD"]>0 and response["audit"]["minLeading"]>0):
                 raise ValueError("Incomplete original scalar, state, domain, DN or audit")
+            ret["active_stages"]=144*active_depth
+            if a.refined_graph and a.warm:
+                old=prior["response"]
+                for key in ("height","slope","second","meanSlopeCorrection","meanSecondCorrection"):
+                    u=original.np.asarray(response["jets"][key]);v=original.np.asarray(old["jets"][key])
+                    ret["depth_difference_"+key]=float(original.np.max(abs(u-v)))
+                oldJ=original.np.asarray(old["heightJetJacobian"]).reshape(74,24)
+                finalJ=original.np.asarray(J).reshape(74,24)
+                ret["max_DN_entry_relative_change"]=float(original.np.max(abs(finalJ-oldJ)/original.np.maximum(1,abs(oldJ))))
+                ret["prior_source_packet"]=warm_sha
             ret["finite_full_DN"]=True;ret["slope"]=response["jets"]["slope"];ret["second"]=response["jets"]["second"]
         original.dump(folder/"return.json",ret);original.publish(folder);print(json.dumps(ret),flush=True)
         proc.stdin.write('{"stop":true}\n');proc.stdin.flush();proc.stdin.close()
