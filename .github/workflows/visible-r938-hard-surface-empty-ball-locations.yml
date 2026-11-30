@@ -1,0 +1,41 @@
+name: R938 outward hard-piece locations of an empty macroscopic ball
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-both-hard-piece-empty-ball-branches-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  active-witness-locations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-both-hard-piece-empty-ball-branches-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r938_four_dimensional_hard_piece_empty_ball_locations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_half_radius_disk_and_the_translated_wider_parallel_wall.py
+      - name: Read the physical input and both location branches
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-both-hard-piece-empty-ball-branches-20261130.json');raw=p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=='f023573de9c721f9a2a167a686c42e19f2b717836835b431617d5f612bc3b293'
+          for k,v in json.loads(raw)['source_sha256'].items():assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v,k
+          PY
+          python 'topics/visible-flex-new-mechanism/scripts/r938_four_dimensional_hard_piece_empty_ball_locations.py' 'topics/visible-flex-new-mechanism/computations/request-r938-both-hard-piece-empty-ball-branches-20261130.json' hard-locations
+      - name: Keep directed exclusions, proposed locations and all unvisited boxes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-hard-empty-ball-locations-${{ github.run_id }}
+          path: hard-locations/
+          if-no-files-found: warn
