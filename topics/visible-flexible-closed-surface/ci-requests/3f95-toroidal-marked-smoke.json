@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "experiment": "R395 actual threefold physical Newton, independent 64 design, 128-span same-target refinement and both whole-field proofs",
-  "scientific_commit": "6f4bce94abc0abb2fa7cc0e23c1c9561458f9443",
-  "workflow": "ef8422b4ef774837bacbdfb5f625b52b50818988",
+  "experiment": "Actual C2-equator fixed metric 64/128/256 and independent 64 design; radial derivative/angle Bernstein whole proofs; full actual 256 geometry",
+  "scientific_commit": "592414e7e1973da023308f43fff7af754b9f5303",
+  "workflow": "420d4493283e5d6930a29d0b1bc09322d0a3abb9",
   "artifacts": false
 }
