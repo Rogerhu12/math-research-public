@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-N1-EB-cubic-3949-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-c-zero-C22-whole-fields-first-3950-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；整Xi0/Y0已ordinary1，全非零差仍开。3948新[h0C52完整常数域FIRST](notes/2026-11-30-three-neighbor-u-common-head-zero-C52-entire-QQ-fields-twelve-original-first-8542-input.md)先登记0执行，全12原值、14真支持、每个完整QQ因子及原重数，必须实际返NUM/DEN/phi再计闭；C52必要已刊[R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-h-zero-twelve-source-necessary-C52-ordinary-cover.md)。c0C22整8维全域静读，e2两端完整新5源及真H七值接。
+1. rankH4余211/1⁴；整Xi0/Y0已闭，全非零差仍开；3948实返h0六域全闭（原重数7,4,18,3,3,1），一般u0仍开。3950[c0C22全部QQ因子域FIRST](notes/r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md)先0次登记，整个alpha4×b2厚度、12原源/96列、同S8固定目标、每域实际NUM/DEN/phi与原重数拼合。真H七值/e2两端新5源及hunit一般u0继续。
 2. rankH5单5已闭，余六分拆；4+1整p0/q0已闭，七源完整恢复x,z,w。3949[真N1线性与EB首一三次](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-original-first-N-linear-source-and-single-mean-monic-cubic.md)给𝓝=[A²/x+(5−g)z]w+K2z²−K0z；线性头零仅推出整J3=49x³−42x²+28x−10及z恢复，所有EB三根和其它原条件保留，未反此头。新整9维15原值静备，另六分拆/跨型全程未冒称完成。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

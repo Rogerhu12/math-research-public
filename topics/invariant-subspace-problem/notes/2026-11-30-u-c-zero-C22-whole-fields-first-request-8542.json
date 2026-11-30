@@ -1,0 +1,41 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-u-c-zero-C22-whole-eight-fields-3950-first",
+  "source": "r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542.py",
+  "input": "r150_three_neighbor_u_c_zero_C22_whole_eight_dimensional_fields_first_8542-input.md",
+  "sourceBlob": "565fa12ac609be4a18a76454174c038469cd6669",
+  "sourceBytes": 64680,
+  "sourceSha256": "fc6af665825109e5a297c9d2062cce7b7ff9bc9e98ce6d6e20d9060d1e0a0ede",
+  "inputBlob": "6bfb5dfb1bc65818a4f92ebdb418b6128a909429",
+  "inputBytes": 14424,
+  "inputSha256": "18d4a68546bbc6f42db32a00be4e100fcc1bb1b984d739703347f25a98a15378",
+  "priorMathematicalInvocations": 0,
+  "rootFullSourceAndInputRead": true,
+  "staticASTPerformed": false,
+  "localExecutionEnvironmentUnavailable": true,
+  "necessaryInput": {
+    "runId": "46354857929",
+    "jobId": "141636480126",
+    "degree": 22,
+    "terms": 23,
+    "sha256": "134438dd2472753fc25a1a96df2e7f1ea48588f51a6b056a6b45ca11713ca817",
+    "onlyGeneratedAsNecessaryInputInsideSingleNewBudget": true
+  },
+  "scope": "entire original u=c=0 face through every C22 constant field and original multiplicity",
+  "coefficientAlgebra": "QQ[beta]/(phi)[alpha,b]/(qalpha,qb), monic quartic times monic quadratic",
+  "fixedAlgebraDimension": 8,
+  "fixedOriginalSources": 12,
+  "fixedOriginalColumns": 96,
+  "fixedPerFieldSupportPower": 8,
+  "entireFactorizationAndOriginalMultiplicities": true,
+  "allActualOriginalDenominatorsAndFactorCofactorsRequired": true,
+  "unknownFactorsRetainOriginalPowers": true,
+  "noNormOrAlphaBPolynomialInverse": true,
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsDefinitionsNecessaryInputAndWholeReturnsIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}
