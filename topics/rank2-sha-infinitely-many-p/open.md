@@ -461,3 +461,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：未平移的原 D4 theta 乘积在两个固定坏处都给零投影（2026-11-30）
 
 原ρ的真实conductor为2508p，故两字面ideal theta及其ℓ-depletion在2只有指数2、137指数0。原f=E137在2指数5、137指数2；把两者写到共同大level不会改变原输入的不变性。各辅助角色上的Petersson端点均由2或137任一处的自伴旧向量平均独立消去，故完整特征零群环中的全部P_j严格为零，p-trace、另一p尖点和Uℓ均保此零。早期AA/AB非零问题在该输入上关闭，两原稿逐字附录；真正固定2/137平移及其全部局部公式另行核验。此诊断不涉及不同的两因子BF参考配对。 [完整证明](results/R1082-untranslated-dihedral-product-is-old-at-two-fixed-places.md)。
+
+### R1082：用一个固定 2/137 平移修正原输入，并重新计算所有 p/ℓ 费用（2026-11-30）
+
+改用唯一H^M=G_L(Mz)G_K(z)、M=8·137²。Dimitrov–Nyssen真实最小三元组在2的(2,2,5)、137的(0,0,2)分别给γ³、γ²；3/11/19/p的(0,1,1)保真newvector，固定局部常数仅排有限p。原p第二尖点明确为κ²η(M)G_L†(Mz)G_K†，κ²=η(M)=−1；完整Mx+y=pn逐项给Tr_p H^M=W^M+U_pH^M=Tr_pW^M。相同原向量的ℓ两个匹配对角与两坐标轴给精确norm式，低augmentation旧投影仅中间−P0^M f₁/aℓ。真(Uℓ²−1)Uℓ再降到固定tame，给原P0^M的四个完整ideal-pair系数总和；其非零和另一个BF整本原问题均仍未解决。 [完整证明](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)。
