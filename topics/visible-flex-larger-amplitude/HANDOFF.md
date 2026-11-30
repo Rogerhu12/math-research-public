@@ -62,10 +62,10 @@ root于2026-11-30T10:44:53.817604+00:00在公共Actions临时partial sparse clon
 
 - **145同g修复后继。** [全部源参/预算](computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json)和新workflow/request普通main触发；仅调用处取原packet[optimization]内容再挂tag，解除重复键，原143全部文件不改。3家原18/9+9/207/21、初g/物理逆/几何与预算不变，无额外准入；实际run/PID及数值待原回报。
 <!--run145-r1152-moving-parallel-callback-repair-cap-and-rim-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json) 双README真pull f0ad11d172a0d5f009683a51eb28964aad7e5f7c
-<!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull bcfd5851f35c4c06024840f357960e66ae431071
 <!--run144-thick-dwell-spatial-spheres-travelling-front-->144 [实测](notes/run144-thick-dwell-spatial-spheres-travelling-front-46402860968-1.json) 双README真pull 7a79b033077854e51c6afc5eba7786b7cc1e6d3c
 <!--run144-thick-dwell-spatial-spheres-distributed-corrugation-->144 [实测](notes/run144-thick-dwell-spatial-spheres-distributed-corrugation-46402860968-1.json) 双README真pull 70f1c7d98418d9679e5c5c060cd721acfb371729
 <!--run144-thick-dwell-spatial-spheres-alternating-twist-->144 [实测](notes/run144-thick-dwell-spatial-spheres-alternating-twist-46402860968-1.json) 双README真pull 20094419565f1a5af53871083a44ce741d4552a5
 <!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 04883edeea89af6c3165a927984a2093fe50e05f
 <!--run145-r1152-moving-parallel-callback-repair-joint-cartesian-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json) 双README真pull 2d8d5e118c44b301a9f9f745aef3ea4964d081e3
 <!--run143-r1152-moving-parallel-thick-spheres-joint-cartesian-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json) 双README真pull 8efd912899ae959cdb17624b8bbe3a3638724957
+<!--run145-r1152-moving-parallel-callback-repair-signed-sheets-->145 [实测](notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json) 双README真pull 0583d49891e2f9360ec540fe2b7b9f71559a0a50
