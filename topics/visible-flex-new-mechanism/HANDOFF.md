@@ -9,9 +9,9 @@
 
 已读根README blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。18:48实际pull发现题README旧ac6f84d…变新54ea719…，run46488219258当次未推；只读差异，在main **bab2749ddce1c77d4c3367fcbec511e38628d294**读引用定义文件。d08fc8360c8fcdb68fb8cccf694f6098922a1074是当次未推rebase HEAD。作者标12-01但已生效，立即遵守。原reach改.1D差异已于77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过。
 
-每次真实部分克隆/pull的**全部重试轮**均查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push；非快进立即pull --rebase再推，循环成功，不force。Actions publisher做真实CLI，API仅暂存，receipt记录全部轮次。私库每轮真实pull并查QUEUE。旧本地exec不可用不反复探测；19:09及19:44工具缓存重置，GitHub成果完整，只恢复文档操作助手，未重跑科学量。
+每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。私库同轮实际pull，QUEUE保持本会话进行中。
 
-根12/15：完整证明直接results，不加冻结/peer/审读/祖档/重跑前置。科学量只在公开Actions算并实记费；仓库只保源码/参数/run/hash/短结论及必要小状态，不放整日志/证书包/Release。根16子代理astra/ultra；美元数学。H<10KB/open<30KB/md<100KB/topic<200MB。当前日志 [晚间续卷](log-2026-11-30-evening.md)，旧log保留；所有旧结论和未解范围见 [open](open.md)、notes/results，不重做或扩大量词。
+根12/15：完整证明直接results，不设冻结/peer/审查/祖档/重跑前置；科学量仅公开Actions实算实记费，仓库只源/参数/run/hash/短结论/必要小状态，不放整日志或Release。H<10KB/open<30KB/md<100KB/topic<200MB，美元数学。当前[晚间日志](log-2026-11-30-evening.md)，原结果及所有未解范围沿[open](open.md)/notes/results，不重做。
 
 ## 当前完成标准
 
@@ -24,10 +24,9 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 固定800ba02b…e89bb、96片turn、中央弧长6/5。H21修复48/H22仍43；[H23独立49](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md)官档15412154533，κτ1.56325；[H24另一49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)官档15421020005，κτ2.01833。两者各1步，原η/球/费用及共点残量见notes/open，不能平均异点误差或合步。[H25](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns，官档15419541074，仍H23真49；大幅试η18.4/κτ>10⁵拒。
 
-[Gauss全腰初领](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)不授完整肩；球扭/端矩/共同六迹/四仿射独立mark条件保留。[两帽独轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)给有限空间跨群全β球和同标签两腿导，δE≤5/4096+3e−15；当前标距区间含零未证正。
-[两圈精确幅与真腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修：原box放不下当前800b凸平腰。真非中心对称腰帽弦/整个真实D可引导位姿，同g/全曲率/reach和δE均仍须同体成立。
+[Gauss局部初领](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)不授整肩；[两帽独轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)的δE≤5/4096+3e−15，严格正仍有前提。[精确两圈/真腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下800b凸腰；原非中心对称材料弦、真实D/全g/reach同体求。
 
-[自由帽终姿的六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)以U′=U[ω]×、a′=Uv直接作用完整翼，无错误的终姿闭合约束；同纬原cone连同XYZ/全相真伙伴导、真实腰帽弦、两手性材料和实际初D同解。七件H26直接接H23→H25真49，有限归一四元数/五次平移六迹实际求值并报告ODE差，二元有理Bernstein排零不代全g；费用新付，独网及全几何仍须真实返回。
+[H26自由终姿六速](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)直接从H23→H25真49，科学46506957051已自然完成，未读回前不写接受数。实际四元数五次六迹/cone/全相真伙伴导/腰帽弦同解，理想率不替真实Gram，硬尾有限实现差另记。
 
 ## R940B：两个真实g与新的静止起步
 
@@ -53,6 +52,8 @@ C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新�
 实际后继46505863929：old job142155801798/wide142155802369，直接从真U20；原U续原三点，wide仅新turn r11/40/e1/20、换7/32两点和父修正零空间。原F0/g/EPS不改，两支各28sweep/1300秒、三网/全XYZ/所有真峰，费用和步数不合并。
 
 完整U结果追加宽入口证明：原λ4初形不变，仅新turn r=11/40、e=1/20；凸投影给解析全闭嵌入，7/32真实两quarter初弦>2.407/末<.781，δmat>.813>.8046，marks+真尾点另证δE>0。实际有限原函数不自动继承该证；新binary7/32与真实六迹/全g/reach另由对应实体读取。
+
+[ε初弯的新固定g](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)明确换输入：ε=1/4096，保同一个gε，初D<2.696，解析材料幅≥.824/独立δE>0；全部原弱g误差只在du²，尚缺全壳同g/reach。[逐标截面刚性与同一有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)排精确刚截面类，四XYZ释放此限制。P38端校准、三段128Gauss的同一位置/六迹，解析误差2π³⁹/39!，binary实际另测。七件22sweep/1150秒直接求全壳，无旧数组/接受数继承；原λ4两U独立。
 
 ## 持续工作
 
