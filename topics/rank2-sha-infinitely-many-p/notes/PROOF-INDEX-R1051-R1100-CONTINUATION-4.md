@@ -185,3 +185,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原完整w可成为U上精确零范数点，M_U=M_K⊕Zp[G]/N_G，完整WC核即原通常平面；两轴compact全部对方旧标冻结在同域成立。 [完整证明](../results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)。
 
 已证明：同一M的每个循环D_i/F使有限Sha的全部既有Smith指数恰升一且不添p块；M/U既有指数升一，全部新p块由原标记数R和可除余秩d精确计数，完整Brauer比p^{(p−1)(d+2)}。 [完整证明](../results/R1084-the-complete-finite-smith-comparison-in-the-same-compositum.md)。
+
+已证明：原完整负959权四图的首个整商等于实际J0(32p³)双端加权完整导子p属轨的Kummer；全旧主除子与模p²系数包含均付，非零精确检测v_p(t_p)=1。 [完整证明](../results/R1082-the-divided-weight-four-graph-on-the-three-edge-jacobian.md)。

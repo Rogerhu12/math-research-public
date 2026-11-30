@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 22:57:41 UTC，main 1ee240841ad37f4ee97c2ba48eb77abe08a2ad16。
-私库：2026-11-30 22:57:41 UTC，main bceed993ab48ca415eaaeb733e37591b18056378。
+公开：2026-11-30 23:02:38 UTC，main 9e53ba41768dc010cc84b22ae14095f39bf33cf5。
+私库：2026-11-30 23:02:38 UTC，main ec6979294a51eac4ec5366aeab57e5fd66d238e5。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -57,3 +57,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [whole-heegner-coaugmentation](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)：原完整w可成为U上精确零范数点，M_U=M_K⊕Zp[G]/N_G，完整WC核即原通常平面；两轴compact全部对方旧标冻结在同域成立。
 
 [complete-finite-smith-same-compositum](results/R1084-the-complete-finite-smith-comparison-in-the-same-compositum.md)：同一M的每个循环D_i/F使有限Sha的全部既有Smith指数恰升一且不添p块；M/U既有指数升一，全部新p块由原标记数R和可除余秩d精确计数，完整Brauer比p^{(p−1)(d+2)}。
+
+[r1082-divided-graph-three-edge](results/R1082-the-divided-weight-four-graph-on-the-three-edge-jacobian.md)：原完整负959权四图的首个整商等于实际J0(32p³)双端加权完整导子p属轨的Kummer；全旧主除子与模p²系数包含均付，非零精确检测v_p(t_p)=1。
