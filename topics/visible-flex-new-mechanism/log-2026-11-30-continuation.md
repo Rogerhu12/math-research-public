@@ -79,3 +79,9 @@ F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394ed
 [完整特定输入证明](results/R938-an-outward-height-independent-strain-on-the-retained-first-bridge.md)直接入results：s=611/640、投影角0的真实正角逆和Enneper半径有向界给λmax(Hxy)≥114112650676050985532953/75557863725914323419136，任意高度的误差≥38554786950136662113817/75557863725914323419136>1/2；角Gram亦≥107691403009057476714073/75557863725914323419136>1。一般rank-one原定理只引用。run46379679789/job141715509663成功，26解析轴点，科学/收读step08:12:43–08:12:53；官档15358575307/6495B/SHAff3e1752d92773d85c24ecb6a92242130844bac591747242f8be71f06a3752d0。
 
 随即以专用零科学run46380326567核原run/head/workflow及证据身份，只普通取消46377748776；08:17:14目标实为cancelled。API专用分支c75ff3c…不冒pull，停止工作经此正常publisher再实际终端推。已保原末态档15358421771/4488083B/SHA9b43963a350aaea1681d29be9ae1be054f1e9e06f3053ca5960e7d6083047f76；接受数/费用未读不预填。固定XY输入结束，转可变水平P的共同投影62与完整Cartesian宏观，不能停在反例。
+
+## 2026-11-30｜R935第一非零中心拟合的缓存键修复
+
+[完整真实故障/费用note](notes/2026-11-30-r935-first-C42-curvature-measure-fit-stopped-at-the-spatial-cache-key.md)：run46377229438/job141707502958于07:57:14失败；正确恢复C42后，原aid=[dtype,shape list,SHA]嵌入Python键而不可hash。0完整proposal回放、0接受，14853新调用/180182070733独占ns，官档15357226598/4437B/SHA8517f230bf63b8f17affeb8e3fbb4197845ab42569d233dcf2a7cbb77ee3c469。原异常status为null真实保留，不冒科学正常结束。
+
+4件修复仅对该完整实身份用原raw规范JSON bytes作缓存键，grid/两target/derivative仍在键中；未料异常记录类型/消息并重抛。所有原g/物理门/前驱不改，重新建真实C42中心所需量如实计新费。E与接下来的整圈Cauchy输入各按真实父态独立。

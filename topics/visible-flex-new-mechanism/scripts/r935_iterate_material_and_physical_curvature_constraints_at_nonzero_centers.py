@@ -2,7 +2,7 @@
 from collections import OrderedDict
 import time
 import numpy as np
-from r885_complete_named_scientific_operands import aid
+from r885_complete_named_scientific_operands import aid,raw
 from r935_direct_public_search_on_the_shared_open_wings import Budget
 from scipy import sparse as sp
 from scipy.sparse.linalg import lsmr
@@ -41,7 +41,7 @@ class Center:
         return Chart(self.base,self.basis,self.rad,self.angle.n,r,p)
 
     def physical(self,i,shape,targets,derivative):
-        key=(i,aid(shape),tuple(targets),bool(derivative))
+        key=(i,raw(aid(shape)),tuple(targets),bool(derivative))
         if key in self.geo_cache:
             self.geo_reuse+=1;self.geo_cache.move_to_end(key);return self.geo_cache[key]
         a,dD,j,v=self.geo[i].read(shape,targets[1],self.rules['raw_contacts'],derivative)

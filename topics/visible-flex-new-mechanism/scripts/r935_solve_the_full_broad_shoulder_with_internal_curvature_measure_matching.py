@@ -183,6 +183,9 @@ def run(cfg,args):
     except (Budget,*FAIL) as exc:
         if pending is not None:commit()
         state['status']=('budget at ' if isinstance(exc,Budget) else 'unresolved ')+str(exc)
+    except Exception as exc:
+        state['status']='failed '+type(exc).__name__+' at '+str(exc)
+        raise
     finally:
         state['costs']=dict(book.work);state['calls']=dict(book.calls);save()
         print('R935_NONLINEAR_FINITE_FINAL',state.get('status'),len(state['accepted']),sum(book.calls.values()),
