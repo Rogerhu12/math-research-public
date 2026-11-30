@@ -17,7 +17,7 @@ R395原固定g有完整U<.018918；R398原g16/64两真实严格后继U<.00355545
 
 原活壁族为R_h Z(s,u−h)，内壁不动。新规则下不再锁原H，允许整个内环/外壁真实XYZ及所有时间模，保留闭C²接缝、全时嵌入和reach；每个新场自己证明几何。先读已有源/真身份和障碍再实际求解，不能重做旧优化冒新步。
 
-分工：short付R395及真后继的材料三点下界、真实再生API；recovery付原g正K环障碍、可用同号旋转肩基准并恢复原R262；strong做完整同号非轴厚腰新物理seed及全时几何。旋转肩在r约1.097后E−f′²变负，不能把硬冻圆口当已证能接非轴的准确解。根继续全XYZ/完整Jacobian实际求解，原半时白化经验可移但不能假称已收敛。
+分工：short付R395及真后继的材料三点下界、真实再生API；recovery付原g正K环障碍、可用同号旋转肩基准并恢复原R262；strong做完整同号非轴厚腰新物理seed及全时几何。旋转肩在r约1.097后E−f′²变负，不能把硬冻圆口当已证能接非轴的准确解。根全六图run46493509239/job142112094783实际2接受，旧内壁也全自由，原g不动。末8c07cd8b第三独立从.01725224→.01614228→.01594380，K2.61577、数值材料下界.20844535；新字段自身连续法管/Gram未付。源76826267/1754fc64，完整记录见[全闭两步](notes/2026-11-30-3f95-root-complete-waist-two-actual-steps.md)。原系数和幅守卫到.01974后第3步24候选几何拒绝，没诊断哪项，不冒不可行；现4e630356用时间Bernstein与全角多项式估计实际场幅、三fit，真实重放两步后再接5请求步。
 
 ## 2. 旧69d分支实际完结（无新材料幅度声明）
 
@@ -30,7 +30,7 @@ R395原固定g有完整U<.018918；R398原g16/64两真实严格后继U<.00355545
 - **独立R416初像g** run46483136997闭结修复2638b8bf/源153e3e26后一真步1d02bc46a8caff2a01e5ac72ca8745aeb4108a9d614845c0c724495e2827601f，第三网12.93898306→12.91346099ppm、Hess8.911032→8.907908、K8.939854。第2次HiGHS Model error，非数学不可行；只有1接受。首次旧结接口失败0接受不删除。
 - 时间白化run46483588076三步d02a3a32→753fb194→30669422ee1cc9c3d89c1ce2c49c81cd789caabb658680cc7f1810fa969840c9，第三网5.59605963→5.39547290→5.22003544ppm。第2/3独立K9.03159526/9.02578007超内部9.025，不称几何全过。CG80正规相对残差.788/1.015/.951，白化未解决收敛。
 
-完整身份/网/失败见[椭圆搜索记录](notes/2026-11-30-3f95-full-elliptic-height-and-initial-metric-search.md)及续解独稿，完结项正在补录。所有仅有限观察的新实体不借母体连续证。
+完整身份/网/失败见[椭圆搜索记录](notes/2026-11-30-3f95-full-elliptic-height-and-initial-metric-search.md)及[CG240两步真身份](notes/2026-11-30-3f95-root-cg240-two-actual-continuation-steps.md)，完结项已补。所有仅有限观察的新实体不借母体连续证。
 
 R416原全G球192片全证K<9.001、支撑>.11163322704、reach≥.1106，完整Gram粗U.000446400。其原g环旋/横剪后继各有自身全法管、有限峰约8.74ppm。新双矩六jet源0ce1dfb41d169b09817eecac85e137f51802db07、SHA cf9a89ccd5cd434b244291da7702241b90491993e672b4f635f609b814865733，初细F约1e−8、E约5.96ppm，先保真结果，不冒新δmat门。
 
@@ -48,7 +48,7 @@ R407 ZIP已交付。R408末34a2三STL各3964284B及3原源在strong-dev，恢复
 
 最新正常Git双pull：2026-11-30 19:22:48 UTC，公38fea0922b436df2e7e98ac0f387d0dcab3f36f1、私bf61768a45f7e06cf0bdaf0686ad1b53bbd8efe6；三README blob均同本页已读新规则，已检查无差异。
 
-持久/workspace/scratch/3f95e8cefdcd；正常clones=/tmp/visible-3f95-clones/{public,private}，/tmp可能重置。18:50:25 UTC宿主仍无可用执行器。根§8此时仅小文本API；计算用Actions/有理V8。§15禁数组/完整证书/mesh入Git、Release、Actions artifact/cache；只源、有限控制、参数、run、SHA。H<10KB、md<100KB、topic<200MB。§16代理规格沿原规，不加独审/审批门。
+持久/workspace/scratch/3f95e8cefdcd；正常clones=/tmp/visible-3f95-clones/{public,private}，/tmp可能重置。宿主19:07恢复，旧工作根未挂载，已重新partial/sparse双clone及正常Git；不把旧断点文件当作已恢复。根§8此时仅小文本API；计算用Actions/有理V8。§15禁数组/完整证书/mesh入Git、Release、Actions artifact/cache；只源、有限控制、参数、run、SHA。H<10KB、md<100KB、topic<200MB。§16代理规格沿原规，不加独审/审批门。
 
 恢复立即两仓partial/sparse clone及literal pull --rebase；Git可用只用正常Git，每推前pull，非FF立刻rebase再推成功，不force。API409立刻重读SHA合并再推。每次pull核3README、变只读差异，至少每小时一次。新workflow预期topic blob须用新值，不绕过变更检测。
 
