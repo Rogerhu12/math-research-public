@@ -533,3 +533,9 @@ R742/R751两个已自然success原科学的launch旁笔记，完整44726/36595B�
 3个已结束原宿主的行政旁本角色表316行，268(role,path,SHA)与保留原主表严格相同，48个差异整项留存。reader完全恢复旧全部字节、Git/SHA，净省39657B。原10/12/15被取消且科学未返的原话/实际入口/ready/原params不变，尤其不把行政复用说成原科学已完成。当前旧blob与保留主表均再核一致。
 
 本条公共Actions真实CLI pull于2026-11-30T12:26:18.978664+00:00至097c63d7c546ddebb08614e6c3a0248c7ab0b8f4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run147-full-finite-geometry-constrained-corrections — Astra-larger-e4e2a2bf-20261126
+
+原146已正式三PID运行，初期原回报均complete且下握边II2.4–5.7，退出未返。147在相同R1152固定g和R1155载体上改实际C²过渡宽度(.50,.50,.75)，真实6jet逐项微分且新feature绑定场身份。每个训练节点的两个±.865法球查最近非自身点覆盖全部有限点对；principal阈值1/.865同入可行步长，内部.90/20倍原几何权提前罚。可行态需保持2e−10相对容差并目标下降；非可行细化起点先严格下降违反量。逐迭代原8步长、所有seed/18训练9冻结9refit/207相21网与LSMR预算不变。settings/fixed_geometry/budget与146精确相同；所有真正全域/时域/机器证书仍欠。
+
+本条公共Actions真实CLI pull于2026-11-30T12:26:22.834876+00:00至72a46fdb19971c0d8ddf708f9bb6c5af74029de2后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
