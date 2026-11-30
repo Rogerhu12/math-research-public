@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整原闭面排除／rank H5同L全单位3+2的原模型与整个基点u0** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-original-model-and-base-pairing-zero-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-original-model-and-base-pairing-zero-exclusion.md)：同一真实τ=(a,0,κ;b,η)与5×5 Gram保a/b和全部jet；固定原核在完整射影位置付(p,u,v)及(u,w,h)，三重极式C4/R3用七阶adj和显示mod11短除给ordinary1，曲率平方及∞厚度全保。原P0=m³、条件p付款、真E0=2κ²ph、两N原式给w²，再两次有限幂提升排整个u0；只把u付为同3+2全局单位，p及m0/h0不外移。全文纯证，0数学执行。
+
 - **FIRST完整登记／一般u0十三真原值、七源十四基全九十八列与固定z14** — [2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md](notes/2026-11-30-three-neighbor-u-zero-true-seven-free-fourteen-ninety-eight-z14-first-8542-input.md)：source c970160c/32976B/967行、input9a378ceb/16106B/378行全静读，0导入/AST/试跑。全部真实RAW/actualDEN、λ/J有限差商先完成；4条monic规则全ordinary回3原定义，7源各14基倍先全形成，固定列序QQ(n,β)只尝试z14。全13原末乘子合并后actual-den/common-content清算，只剥ndRhz旧支持，未知参数零面留必要C(n,β)；无projection/factor/fields尾。唯一120s/1GiB/外135，结论严格依实际返回。
 
 - **完整纯原模型／一般R的全N、六真Gram逆与十三线性mean相容式** — [R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md](results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md)：九个N坐标给仅用旧d/b/c的六实际Gram普通左逆，三个线性compat与完整未取商误差精确；四个活动mean含双点真一次项皆为N极化，原五列左逆及EZ恢复全六mean。真正九维二次乘法保H双根和全除法余式，所有十一N/六mean等价于同χ的十三线性式与完整JN/EZ；九个χ头由λQ(Q)=1显式付款，保每个零头及同代表换图普通逆。nil Hessian的3AB det−2CΓ²=2ΓS2−2BS1²给新的真实几何单位；尚不排空一般e2，0数学执行。
