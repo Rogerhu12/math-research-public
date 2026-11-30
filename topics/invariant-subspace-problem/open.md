@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-rank-five-local-five-units-3904-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-single-zero-difference-seven-values-3905-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；已闭n0/D³4/e4及3901PN/3902Hankel保索引，3899六源尾冻。3903已付uα0整ℓ，b唯一恢复但共轭/Normℓ未付；续同β二次12原源首次、2+2两零差七值及unit211同根位置/完整P/N。
+1. rankH4余211/1⁴；n0/D³4/e4及3902Hankel/3903ℓ保索引，3899尾冻。[2+2ξ0七低原值完整恢复](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-single-zero-neighbor-difference-seven-low-original-values.md)：原零差+Eunit付y，Pw/Ew付J=1+2B；真实A两H平均的TN单位头给唯一ω=Ω，保FQ、LA、两A奇差、B两奇差、完整Nzero七值。所有普通短除/J0/qy/qM误差及B均值反向齐全，全部Ui旧单位返，M三根保。另一零差面真块交换，双非零图不外推；续整uα0十二来源首次、unit211同根三次/完整P/N。
 2. rankH5七种单位长度五分拆仍开；[单五重原均值与对角曲率单位](results/R150-appendix-essential-four-local-five-unit-rank-five-actual-mean-and-diagonal-curvature-units.md)新付：同τ正规化/全mean与最高P1/P2返h0上的p⁴；固定K给(p,q,h)=1，P4/P5/mean在p=h0返单位，四次有限合成保nil。由P0付h/p，支撑0/2/−6/∞整排；一般位置单五重与其余六分拆继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
