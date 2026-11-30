@@ -1,0 +1,61 @@
+name: Inspect the first compact M3 original Newton return
+on:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-reach10-m3-return.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read-original-return:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: topics/visible-flex-held-10pct
+      - name: Read current rules
+        run: |
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 79a7ff04ae92757da510032e0ad48881c385a5db
+          git rev-parse HEAD
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46401039531'
+          artifact-ids: '15369895812'
+          path: ${{ runner.temp }}/actual-return
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46401039531'
+          artifact-ids: '15370360401'
+          path: ${{ runner.temp }}/terminal
+      - name: Read archived solver and physical reports
+        shell: python
+        run: |
+          from pathlib import Path
+          import json, os
+          root=Path(os.environ['RUNNER_TEMP'])
+          for p in sorted((root/'actual-return').rglob('*')):
+              if p.is_file():
+                  print(p.name,p.stat().st_size)
+              if p.name=='solver-stdout.log':
+                  lines=p.read_text(errors='replace').splitlines()
+                  print('\n'.join(s[:900] for s in lines[-55:]))
+              if p.name in ('run.json','return.json'):
+                  z=json.loads(p.read_bytes())
+                  print(p.name, {k:z.get(k) for k in ('status','failure','error','exception','raw_return','details') if k in z})
+              if p.name in ('linear-events.jsonl','linear-solves.jsonl'):
+                  print('\n'.join(s[:1000] for s in p.read_text().splitlines()[-10:]))
+          for p in (root/'terminal').rglob('seed-report.json'):
+              s=json.loads(p.read_bytes())
+              print('seed', {k:s.get(k) for k in ('initial_sha256','physical_delta','alpha','beta','port_sha256')})
+          for p in (root/'terminal').rglob('linear-port.json'):
+              s=json.loads(p.read_bytes())
+              print('native cut', {k:s['cut'][k] for k in ('radius','backgroundSlope','backgroundSecond')}, '24 slopes', s['linearSlope'])
