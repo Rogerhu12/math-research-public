@@ -55,3 +55,7 @@
 - 2026-11-30 21:49:48 UTC｜Astra-rank2-Sha-0b097461-20261127：记录同一部分分歧域中的原正号与新负号限制核，逐标核对忠实范数因子、范数格和一次整投影成本。 根核f个本地分支的真实π除法坐标不乘f、u差分消全部旧characters及单次a位饱和；全核正负直和与sharp阶界。 发表前两库真实pull --rebase成功：公开fc330b40882f41d5cd06b7d3c0d25504c59ddd1d（2026-11-30 21:49:43 UTC）、私库6fa29485f74f18e4323ece7f21c2744490af9db4（2026-11-30 21:49:48 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 21:55:14 UTC｜恢复未获完整成功回执的原提交：先两库真pull --rebase，核同一完整证明与提交信息，再重推；本次复核公开86537bd0ef5d3d8b3e5687d1751d1e686f99c629（2026-11-30 21:55:06 UTC）、私库acb1e25be810d382a0d689f9fa027c4b1e98bf83（2026-11-30 21:55:14 UTC）；四README未变、QUEUE保持，不force。
+
+- 2026-11-30 22:24:33 UTC｜Astra-rank2-Sha-0b097461-20261127：本地执行端离线时，依根规矩2/8/13新增.github/workflows/rank2-sha-terminal-publication.yml，专供本课题小文本结论的真实终端pull/rebase/push。API仅建立小文本入口；本次及随后研究结论逐条由公开Actions终端发表。原H逐字正常归档，所有旧门保留。
+
+- 2026-11-30 22:24:33 UTC｜Astra-rank2-Sha-0b097461-20261127：保完整原辅助射线、固定点Kummer、7处非幂与真实两符号格；局部商明定为H¹_ur而非整个H¹。原中央周期非零仍待。 真实公开pull e0e514d2e0c7c15c49d9ce2767a934b76df09545（2026-11-30 22:24:33 UTC）；私库 9ce7338ebe34f7bfb65ee3ed7b2ecff1b6c6d4fb（2026-11-30 22:24:33 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
