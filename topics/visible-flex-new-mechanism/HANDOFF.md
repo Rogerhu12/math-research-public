@@ -4,8 +4,8 @@
 
 ## 授权、规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-11-30 19:07:38 UTC / efb568a7d1f9f4938577fd7be986c4cce252d9e2**。
-私库最近实际终端 pull 为 **2026-11-30 19:07:39 UTC / 5c2d0c3b23cc1904e9c93b9d15749e1886ffec30**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-11-30 19:11:22 UTC / d8edc16824a0e22f54b6cf1732220e27dae9dc1e**。
+私库最近实际终端 pull 为 **2026-11-30 19:11:23 UTC / 84000714de7d297c50da2a3b60c3729db9f47867**；QUEUE保持本会话进行中。
 
 已读根README blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。18:48的实际CLI pull发现题README变化，publisher run46488219258因此没有push；仅读旧ac6f84d…至新54ea719…的差异，再在main **bab2749ddce1c77d4c3367fcbec511e38628d294**读被引用的 visible-flexible-closed-surface/README 全部定义。作者标12-01但已生效，立即执行；d08fc…是当次本地rebase后未推HEAD，不冒远程提交。此前11-30 reach改.1D的差异已于77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过。
 
