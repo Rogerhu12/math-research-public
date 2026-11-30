@@ -87,3 +87,9 @@
 - root从五行/完整D独立重导(5)全部迹及(6)两D交迹，逐类收N2的d2/j/r²/κp²/w²/wr并核J与−J。手核κ/J组合四系数、两完整EC/EB的无新头消项、Cc/Ac三式、D=12gm³(m−1)d(1−d)H2清算和F2全部项；逐因子相减FP得3m(1−d)G2，d次数≤4。
 - geometry全文434原稿及canonical全部新增/时序段独审，另定点e007(20)–(32)，重算D迹/N2和全部消项降次均无阻断。sigma6实际trace/D/F及P0r²/δν/δν²完整费、κN2=S Nhat2和v/w/u有限回填保。0数学程序/import/AST/pilot，不给未付四次头或Ac逆，不称三条相容独立或整u0闭。
 - 4131实际push6d394d24cd6a3aa38137c4c36b6cd93338c9ab0a，NFF后立即真pull--rebase并第二次成功；最新read1e11d07cbcf47e5c8f3bebffcaafa527e84eb6dc于21:45:41.739210UTC，两README无变。新C40全字段source1ee174 root/geometry全文1647及658复用逐字静审无阻断，但完整input未返，仍0执行。真中心低源canonicalba57全root核后排队；ISP仍开。
+
+2026-12-01 05:58 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4133 canonical ba57e4f965b6b810aa40794d4691112e79aa9319，15915B/405换行，SHA256 06232da68386a6539d0462ab62e71f26f91072a9858c7a4acc2f1d080c23e23e。root已全文逐式手审，定点核f7fc原w0/M1/中心与08eb原实际recurrence；相对8ef214只显示定界与scalar命名，无数学变动。
+- 新ordinary链保C_V/w1/q0↔E2/E3/E4完整方向；真三点V逐(T−B)首一除与全部RV/ζ；t0/k0/每个binomial中心费用，正乘得三行Z2/Z3/Z4，不先反ζ或单行系数。完整Hpos自由2上的norm显示实际伴随，模7两真根实际K0逆给Z2=4/3、norm5，7饱和及两图全cover保证QQ非零。
+- 新位置行权θ²a²/θ²/θ²a⁻²与未取F0的p/q转换误差全保，stable独立三权核同；root手算全部两根/六坐标与四行恢复，0数学程序/import/AST/pilot。此为低中心新必要来源，保Disc/相位/真实P/N/mean及全部nil/∞，未称位置环境空、全权尺度有限或普通ISP完成。
+- 4132已实际push051be2f4f39dd2b5b2795ae309baecfbfc992986；真pull/read fc330b40882f41d5cd06b7d3c0d25504c59ddd1d于21:49:49.852667UTC，两README未变。C40 source1ee/input0cdf已root与geometry完整静审，只待新的唯一FIRST登记，尚0执行；K0旧PID尾冻结。

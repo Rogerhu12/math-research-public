@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／原中心三线性位置行及更低有限核心** — [R150-appendix-unit211-marked-cubic-entire-zero-original-isolating-center-three-linear-position-rows-and-lower-finite-core.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-isolating-center-three-linear-position-rows-and-lower-finite-core.md)。真实中心三来源双向普通等价，三点商/所有平移差回原；全二根norm有非零手算见证，保完整位置厚度及两R图，未判空。
+
 - **unit311／完整N2与两mean的无新头消项、真四次相容** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-complete-N2-two-mean-cancellation-and-quartic-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-one-base-edge-zero-complete-N2-two-mean-cancellation-and-quartic-compatibility.md)。五真行/D双交迹和N(T1)自项全保，F2与FP整式减法降G2；全部普通误差回原，不宣独立或空性。
 
 - **唯一2+2四邻／总和二整面的真二次Gram与七两参原值** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-neighbor-sum-two-quadratic-Gram-and-seven-values.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-neighbor-sum-two-quadratic-Gram-and-seven-values.md)。全部原Pw/Ew/Nw、四H/四PN的普通正反回填；非恒零见证在完整mean/trace曲面上，保全部根与nil，不宣排空。
