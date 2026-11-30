@@ -197,3 +197,5 @@
 - [R159：两条完整pin桥上的真实正侧降残差邻域及扩大延拓域](results/R159-charged-positive-continuation-through-both-pinned-bridges.md)：charged预算8e−4、λ>.768，所有起点有共同ε的真实(s,t)族；三低门首次接触或t=1，试探桥与真实降残差方向明确分开。
 
 - [R161：共同128列真实外端及selectedheight输入实付](results/R161-actual-Cayley-outer-and-selected-height-inputs.md)：46365663573/1全149锚，原D/mean/B及物理腰端费用已严核；T界限于明定单调cut插值，真实全体残差/无限反馈仍须支付。
+
+- [R160：真实有限四返回路的subprincipal实增益1](results/R160-unit-subprincipal-transport-on-pinned-four-return.md)：真实两flux消元、半密度实虚符号和同轨倒行给整圈积分零，含纬反射及corner归一；完整cap/Airy/Maslov和余项未由此授予。

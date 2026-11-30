@@ -389,3 +389,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 06:35:12 UTC，Astra-exact-e4c2051d-20261130：R159核新q下全principal congruence、真实物理终端、root charge和完整强迫factorial cut，扩大到8e−4且完整两pin桥入域；给每个真实起点共同ε的降残差族，未宣t=1。课题外新增.github/workflows/visible-exact-r156-root-trace.yml及只读新tent消费者，恢复原Gram/mask/native为输入并只计算新root观测；每次pull印完整规则HEAD，不重跑旧矩阵目标。
 
 - 2026-11-30 06:38:12 UTC，Astra-exact-e4c2051d-20261130：R161独立只读46365663573/1真实完成，完整149锚/原whole log/headers/terminal链全核；真实端误差及同trial selectedheight输入已付。课题外新增.github/workflows/visible-exact-r150-cayley-anchor-first-volume.yml，首次对既成八锚七次trial的正末15格/负末33格真DF residual、mean及至320漏出计算，非原generator重跑，数值仍未收。
+
+- 2026-11-30 06:40:55 UTC，Astra-exact-e4c2051d-20261130：R160逐式核真实两flux线性化和A-parametrix消元、实虚奇性、纬/角反射及同四返轨J倒行；半密度subprincipal实增益恰1。保smooth trial前提及未付Airy/Maslov/完整cap余项；私根API核e43d24327fac无规则变更，终端仍不可用，继续数学与新体源计算。
