@@ -72,13 +72,21 @@ def main(o):
     ref=corr.exact_references(k,c.bpair(rs),o.reference_frame);ids=np.arange(181)
     probes={Q(.5),*[Q.from_float(float.fromhex(z["t_hex"])) for z in prior["nested_parent"]["directed_point_witnesses"]]}
     probes.update(map(Q,o.parent_probe_t))
-    lower=0.
+    lower=0.;floor=0.;floor_site=None
     for t in sorted(probes):
         if not 0<=t<=1:raise ValueError("A parent material point is outside the domain")
         i=min(int(t*shape[0]),shape[0]-1)
         p=c.physical(c.evaluate_control(raw,t),c.evaluate_control(spl[i],t*shape[0]-i),right,cm,df,phase,nu,t,Q(0),True)
         gt=base.metric_boxes(base.physical(ref,right,t,Q(0)),ids,t,Q(0))
         lower=max(lower,c.relative(p,gt,lower=True))
+        V,U=p[1,0],p[0,1]
+        # For every positive angular chart, I_ss-I_sv^2/I_vv equals exactly
+        # the native |V x U|^2/|U|^2. A relative Gram bound encloses this
+        # Schur complement between (1-eps)e and (1+eps)e.
+        z=F.sub(F.div(I.normsq(I.cross(V,U)),F.mul(I.normsq(U),gt[0])),F.pt(1.))
+        abs_lo=np.maximum(0.,np.maximum(z[0],-z[1]))
+        index=int(np.argmax(abs_lo))
+        if abs_lo[index]>floor:floor=float(abs_lo[index]);floor_site=[float(t).hex(),index]
     goal=math.nextafter(lower,-math.inf);du=F.ivbox(iv.pi/(6*nu))[1]
     if not 0<goal<.1:raise ArithmeticError("Missing physical parent witness")
     stats=dict(leaves=0,boxes=0,failed=0,upper=0.,max_depth=0)
@@ -108,7 +116,8 @@ def main(o):
     result=dict(chart=chart.identity,physical_proof=o.receipt_sha,physical=prior["field"],base=F.sha(o.base),
                 target=target,frame=F.sha(o.frame),reference=F.sha(o.reference_frame),native_manifest=F.sha(o.manifest),
                 source=F.sha(Path(__file__)),chart_kernel=F.sha(Path(maps.__file__)),physical_kernel=F.sha(Path(c.__file__)),
-                old_directed_lower=lower,geometry_by_global_identity_of_image=True,summary=stats,first_failed=first,
+                old_directed_lower=lower,all_angular_charts_schur_floor=floor,floor_site=floor_site,
+                geometry_by_global_identity_of_image=True,summary=stats,first_failed=first,
                 strict=bool(not stats["failed"] and stats["upper"]<lower))
     o.out.write_text(json.dumps(result,allow_nan=False)+"\n")
     print(json.dumps(dict(stage="complete_ascending_angular_chart",**result,receipt=F.sha(o.out))),flush=True)
