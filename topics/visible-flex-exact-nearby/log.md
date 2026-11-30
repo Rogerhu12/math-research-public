@@ -177,3 +177,7 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 普通提交移除十份旧floating/pilot报告共261102B；完整原blob/bytes/SHA/source/原false及limitations列在notes/ten-obsolete-exploratory-reports-history.md。逐路径搜索只见manifest/旧process output/诊断引用，不动候选、原输入、源码、参数或历史；不重算。fresh规则核c91348efd1d3fa7fc1f5d3cb446a6d77635c0aae无变。
 
 审计更正：清单实际含十份而非九份（总字节261102正确）；额外scalar-time-circle-pilot同为旧生成报告，其逐路径搜索与原limitations亦核。误写未来10:54时间已按本次真实clock更正；原历史parent固定c91348e。
+
+### 2026-11-30 10:55:12 UTC — R224
+
+根逐字审24KB证明及R178、SU、RE、R197原contract：六次微分最高未知7导全留primitive漂移/常角principal，其余Fourier AM–GM只付一次H6；1/6 gain与端19/20幂吸收给N一致compactness。新域端两scalar观测及raw/charge输入重验，不外推旧low12。8项BigInt严格门均过；明确high65压缩不含独立mean↔nonmean的2250z项。有限零集初始degree与Hausdorff continuum论证不要求一般raw域DF可逆。真物理终端k1/k2估计只用于极限解去辅助K*门，未伪称有限Galerkin有物理协变。 规则核于cb26b99a594a813edc6366f4cdbd06da7830cf50，root/topic两blob无变。

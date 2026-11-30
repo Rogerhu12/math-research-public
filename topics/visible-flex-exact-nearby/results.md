@@ -355,3 +355,8 @@
 ### R220 — 真实粗糙等距帽的有限Sobolev奇性穿过变型纬圈
 
 [完整证明](results/R220-finite-Sobolev-propagation-through-the-true-parabolic-turn.md)：用三个局部Cartesian高度的真实Darboux方程及Bony原定理，shape H^s、s≥7时真实H^r wavefront在s≤r<2s−2内沿实际特征传播；简单turn上Hamilton向量非零，完整frame/shape microlocal等价已付。仅内域有限正则传播，不给conormal coefficient、边界返回、控制逆或无限腰匹配。
+
+
+### R224 — 同一选定正问题去全体斜率门的连通延拓
+
+[完整证明](results/R224-connected-selected-positive-continuation-without-a-whole-body-slope-gate.md)：原真残差同伦、全even根、两物理端行与同cut选height不变；连通解分支从Qb延拓至t=1或raw A0=8e−7、hybrid cut=8e−8、Z_R=6e−10三门之一。新域重新支付高cut/height、secant下界、R197全部七项输入、六角导紧性和有限degree；独立mean<6.667889e−9且辅助端H1门不退出。整个旧R195支严格在三门内；不宣称全域唯一t图。
