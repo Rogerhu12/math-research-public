@@ -151,3 +151,5 @@
 - [R1053. A whole-angle reduction of the radial cost and an exact annulus carrying part of the same visible inclination](R1053-reducing-the-entire-angular-orbit-cost-and-transferring-inclination-to-one-exact-annulus.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1054. A diagonal through the whole circular shoulder excludes its old end poses; one rotation satisfies every marked cross-shoulder path](R1054-a-full-diagonal-a-markwise-compatible-rotation-and-spatial-three-lobed-shoulder-circles.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1055. A circular cross ratio forces a genuinely noncircular angular slice between the two actual S boundaries](R1055-a-four-point-cross-ratio-forces-a-noncircular-angular-slice-between-the-real-cap-and-center.md)：已证明正文明确范围，非课题全标准完成。
