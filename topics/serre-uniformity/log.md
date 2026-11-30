@@ -22,3 +22,10 @@
 - CM horizontal ram3、full节点ram6、粗3D Cartier及twister拉回12maξ逐项付；两个实际frame接口保同G(b_lift)。Teich[−3]首p符号核，V0只在可逆交叠比较，不冒认整尾frame。
 - D_rad在所有varpi分次单射后由flat性逐p消去，再用raw齐次稠密得源unit界；RN全部含p分母高log项仍超窗。真实level-unit、靶/物理/Ω未被删，继续同原Picard类及Γ∩imQ。R1441已推c85552c1。
 - 本push规则：2026-11-30 02:45:36 UTC预写读取main f01dab825fa66d2e5e51a6592ac0f9b81af5f554；本次依次比较34提交/44文件均无本课题及两README变化。11-30 02:17:04 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1443 全局生成与完整Tate读数
+
+- 根核da8dc7全文；Rubin原作者Remark9.7与§5.1 Th5.1.1、OV完整Robert生成范围、Johnson2005 §3.2 pp30–32及JKPSZ固定K群定理的范围逐项核，完整导子下降不除Euler因子。
+- 原三差包与圆分线全局非零，固定α平滑unit、所有标记/Norm尺度保；每Tate层两个权和同时消4、t和ζ相位，负位圆分线零与跨位同b_s精确。全局生成不代任一指定局部非零，rank3m仅对预先固定m。
+- H前态完整留存并压缩入口；R1442已推15c80a9e。继续Frey自身交替式/固定CM斜率、两原jet及完整Ω，全部OPEN；未作数学运行。
+- 本push规则：2026-11-30 02:57:33 UTC预写读取main 57ef1f40d1146fef6b34385a7041a9077cf61753；本次依次比较39提交/59文件均无本课题及两README变化。11-30 02:17:04 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

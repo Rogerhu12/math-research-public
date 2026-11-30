@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：f01dab825fa66d2e5e51a6592ac0f9b81af5f554**（2026-11-30 02:45:36 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：57ef1f40d1146fef6b34385a7041a9077cf61753**（2026-11-30 02:57:33 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-integral-CM-frame.md)、[完整open前态](open-archive-2026-11-30-before-Miller-complete-spectrum.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-full-Tate-unit.md)、[完整open前态](open-archive-2026-11-30-before-Miller-complete-spectrum.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -18,11 +18,9 @@ R1433只排四M_d同指标c12=0（c0/所有log任意），R1434变化r给r≫p�
 
 [原射影三线/临界迹](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)已付H₂恰为固定A_d的射影3除法域，真实孤立(+++)线为F的Tate μ₃；旋转六尖首项全pth。全部ζ/α尺度、C₄、ι后，明确primitive12的p+1标记迹全相消；不是整个高阶Hilbert源，也不排τ0。
 
-[R1437](results/R1437-original-Mordell-torsion-factor-Hilbert-and-fixed-coefficient.md)原Mordell[p]单因子全p虚；完整六位/临界迹给Σℓ(G_i)D_p(ξ_i)=0，τ′非零才给指定MT.2系数。四固定值非零及一般r未付，a1/τ0/全log0保。
+[R1443](results/R1443-original-full-Tate-unit-and-fixed-ray-generators.md)在固定偶r、充分大p时，以JKPSZ负权类群消失和Rubin完整单位指数证明原A高Norm三点包维二非零、C_(2s)圆分线维一非零；完整Robert生成范围降至2p，四个固定α的平滑因子为单位。真实Tate每b≠0层同时消赋值和ζ相位，连通层给F_ic=−2(2^(2s)−1)N(v0)^(-s)C_(2s)，非连通差为零；所有位共用唯一F=b_s A，b_s允许零。任意预先固定m个偶权得真实rank3m，不把全局生成或固定阈值代指定局部非零/增长权阈值；跨正负位分裂约束及p位Γ归一同时保。
 
-[R1439](results/R1439-original-twelve-preimage-virtual-units-and-complete-critical-reciprocity.md)付同W/Θ十二个低h_t比、挠差包及全部12位号，五型τ·(A)=0；反向τΣB_j*/ξ_j准确读完整G(s)C(2s)，纯半有理核与[2]/π的α^(p+1)Norm保。Kη特征零非零不代Fp指定值；共同零及τ0保。完整公式沿本轮前态。
-
-[R1441](results/R1441-original-high-norm-virtual-units-and-integral-deformation-operator.md)对真实Mordell/A*/F*三标记构造高Norm包。F*在原Z的Tate每b层以次数2(p−1−s)<p−1消赋值，s>(p−1)/2才全p虚；整Teich协变付深a(p+1)，完整六位交替迹给无τ的(N.1)。固定偶r、大p的K_(2r−2)负ω^(1−r)类群消失与Dirichlet一重数给(N.2)，不除任何列。两真同特纤维B=D^p/p之差=κD，κ=ΔH/p、κ≠0 iff τ≠0；B^p=D及B(f^p)=−(Df)^p。r2真差为−4κL_h−3κ²e_h²/(4c_A³)模常数，L_h有原半周期系数式。全部τ0/列零/变化r边界保，(N.1–4)尚未互斥。
+R1437/39的原单挠/十二点包、全六/十二位临界迹及τ/Γ号沿[完整前态](handoff-archive-2026-11-30-before-full-Tate-unit.md)逐字保；Kη特征零非零不代Fp指定值，MT.2和反向完整G(s)C(2s)仍待。R1441的真高Norm包、无τ(N.1)、类群/一重数(N.2)及整算子B=D^p/p、B^p=D、B_F−B_A=κD、r2半周期差(N.3–4)沿同前态保，κ≠0 iff τ≠0；未除任何列或τ。
 
 ## O1：原两系数
 
@@ -54,4 +52,4 @@ R1425在ambient Γ以三点二差−37/98付f=((Q−1)T)(1)的明确单位输入
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788/run46212590954已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1440已推3bf5c1dd、R1441已推c85552c1。root续Γ∩imQ；global续实际CM/twister与Ω/fixedP整共链；O1续真平方和两低项；O2续(N.1–4)的真实高位、固定CM单位生成与同Z读数。新后继不预设局部列或τ为单位；O0–O6全部OPEN。
+R1440/41/42已分别推3bf5c1dd/c85552c1/15c80a9e。root续Γ∩imQ；global续实际CM/twister与Ω/fixedP整共链；O1续真平方和两低项；O2续(N.1–4)和Frey自身交替式、固定CM斜率及同Z完整单位读数。新后继不预设局部列或τ为单位；O0–O6全部OPEN。

@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **同一原分母的全 Tate 首单位与固定射线生成元（已证明必要条件）**：[R1443](results/R1443-original-full-Tate-unit-and-fixed-ray-generators.md)在固定偶r、充分大p时，以JKPSZ负权类群消失和Rubin完整单位指数证明原A高Norm三点包维二非零、C_(2s)圆分线维一非零；完整Robert生成范围降至2p，四个固定α的平滑因子为单位。真实Tate每b≠0层同时消赋值和ζ相位，连通层给F_ic=−2(2^(2s)−1)N(v0)^(-s)C_(2s)，非连通差为零；所有位共用唯一F=b_s A，b_s允许零。任意预先固定m个偶权得真实rank3m，不把全局生成或固定阈值代指定局部非零/增长权阈值；跨正负位分裂约束及p位Γ归一同时保。
+
 - **原 CM 整因子、支持尾/节点框架及源单位 raw 界（已证明）**：[R1442](results/R1442-original-integral-CM-branches-tail-node-line-frame.md)在原full正则环由真CM评价核付u=ε_u D_H的全部p(p−1)条精确Teich线；标准κ1及HS整截断再付−u/D_H=1+δ_u、δ_u∈m^((p−1)e)，仅此源单位的全部node log超出原窗口。实际两CM支V_H=y²−[−3]x²、horizontal ram3/node ram6及零多度twister给e_D=(ηV_H)^(-6maξ)、e_N=x^(-12maξ)、e_D/e_N=(η(v²−[−3]))^(-6maξ)，另一接口仍x^(-12maξ)G(b_lift)²。首p Teich差及node单位保；真实level作用/中心/靶/Ω完整共链仍待，不以affine平均或换frame删它们。
 
 - **同一三标记高范数虚单位及实际整形变算子（已证明必要式）**：[R1441](results/R1441-original-high-norm-virtual-units-and-integral-deformation-operator.md)对真实Mordell/A*/F*三标记构造高Norm包。F*在原Z的Tate每b层以次数2(p−1−s)<p−1消赋值，s>(p−1)/2才全p虚；整Teich协变付深a(p+1)，完整六位交替迹给无τ的(N.1)。固定偶r、大p的K_(2r−2)负ω^(1−r)类群消失与Dirichlet一重数给(N.2)，不除任何列。两真同特纤维B=D^p/p之差=κD，κ=ΔH/p、κ≠0 iff τ≠0；B^p=D及B(f^p)=−(Df)^p。r2真差为−4κL_h−3κ²e_h²/(4c_A³)模常数，L_h有原半周期系数式。全部τ0/列零/变化r边界保，(N.1–4)尚未互斥。
