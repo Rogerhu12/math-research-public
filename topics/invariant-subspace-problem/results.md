@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯原jets／唯一2+2奇异直线的两个N截点与simple-R精确接触** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-singular-line-and-original-simple-polar-root-jets.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-singular-line-and-original-simple-polar-root-jets.md)：blobada06944bb7a2441c3ae2fbffdcc92caebb0b14b，10523B/SHA806d892d，0数学。完整N=2μ(λ+tμ)，pt真H一次头2给双向局部式；实际P二/三阶系数显示普通返回ξ1/υ1单位与曲率J2，精确两branch CRT接触(2,1)/(1,2)。p只保方向理想unit，重根/基点/非直线点与整体空性均未外推。
+
 - **纯原来源／κ真实邻值的T′单位与完整正向Cramer范数** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-quartic-derivative-unit-and-forward-cramer-norm-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-zero-weight-sum-kappa-zero-original-neighbor-quartic-derivative-unit-and-forward-cramer-norm-source.md)：blobddd0debbc82af1080fe957e9a453e741de1ad312，10218B/SHAa3d1e710，0数学。T+ζU=c²直接付ζ；真实两评价行列式给T′普通unit，仅真ζ而非整参数判别式。全部FP/FN六系数、Q误差及两列minor给Rγ的显式普通返回，detN零面已有原模块来源，无需加支持/求N逆或改已执行916b源；C65仍必要。
 
 - **纯全厚度模型／唯一2+2整D³=4常数域与平方零恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-whole-constant-field-and-square-zero-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-D-cube-four-whole-constant-field-and-square-zero-model.md)：冻结blob6f9fe513c5c45500dfe629df420e53294627b355，10517B/SHA26585475；仅添h0时序，0数学。准确σ²身份保整三次域与nil一次；r/d/H未取商误差、X/Y真有限逆及ell±支持、所有权平方/hkz同点相关全保。真ΨN付本面CN(t)，固定t核心≤48 QQ长度仅环境界，D³4未闭。
