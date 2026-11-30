@@ -1,0 +1,9 @@
+# R940C. Two spatial coordinate changes and one spherical twist on the fixed material
+
+The [public run](https://github.com/Rogerhu12/math-research-public/actions/runs/46468127147), job 142022342191, resumed the thirteen-update surface. It accepted two changes of the three spatial coordinates with gains of $0.075$, followed by a physical spherical twist with gain $0.032$. The C history now contains sixteen spatial updates and zero material registrations. All three changes used the same prescribed C metric.
+
+The two coordinate changes brought the maximum relative metric error on the comparison rules to $0.12997917116569624$ and $0.12410855521026487$. The twist kept the latter maximum and lowered the sampled curvature ratio from $1.051293961983312$ to $1.0502851449121835$ on the update rule. The held-out rule evaluated 53,033 sites. Its maximum error was $0.1219138154636683$ at tube coordinates $(0.47101449275362317,4.8813916541249025)$, with RMS $0.06538386583738748$.
+
+The enlarged geometry evaluation retained two material rules and sampled 35,798 moving and 9,873 fixed points. It gave $D_0=9.89045112125031$, $\tau=0.989045112125031$, and $\max\tau|\kappa|=1.0502951438692851$. The ordered ball defect was $4.107825191113079\times10^{-15}$. The directed separation was $3.1845866913321252$, or $0.3219859895459999D_0$. The opposite inside-center margin was $0.46541137486412243$. The curvature exceeds the required bound. The finite geometry check failed, and the continuous reach and fixed-metric conditions remain open.
+
+The three updates and their new evaluations used 4,272,461,999,587 ns of exclusive scientific processing. The [259,938-byte archive](https://github.com/Rogerhu12/math-research-public/actions/runs/46468127147/artifacts/15408196371) has SHA-256 `36b024e7bfb9bd1880c103de9b82f5cf90b681ac80908ff3aebee8cd56985ffc` and contains the accepted coefficients.
