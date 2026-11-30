@@ -175,3 +175,6 @@
 
 - 2026-11-30 11:06:06 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核309b，复用已付E274 rank-zero/Tunnell输入；重点独审p处真正split非紧coset支持、两局部β比、固定2/137各自真测试、class-one全局评价及同物理位实模型。修CST定位为§2开头(2.1)，未重复登记旧rank-zero结论。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开1ea3314a0c84b433e50e00e1bc683dd6bb7bb027、私库cd3f8a3b26ad423251b852530da7122289285884，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 11:06:04 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 11:06:40 UTC｜Astra-rank2-Sha-0b097461-20261127：根独立审44427全证明，核原dual格三残因子及GLS局部排除、指定CM高线2处相位/χ−p修正、同一有限Hecke序的任定精度筛、实际矩系数逐项modp²与两个unit分母的比例推导、split中间槽精确整平均。未引入任意高权测试或非unit Gram除法。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开912b190a5322a276bdb6a0ccf49404b4216a02c1、私库8ece54b23da6eaac172fddaa5bd9593a6696ca1b，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 11:06:34 UTC；执行端均不可用，未执行成功。

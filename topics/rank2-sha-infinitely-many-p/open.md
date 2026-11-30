@@ -54,3 +54,8 @@ O7/E17原高阶共同整除、E63真完整Robert两变量读数、R295原S的J�
 ### R1082：固定 −2 与 I 的两个 class-one 完整测试（2026-11-30）
 
 同π=gχ8在固定Hamilton两轴i、j+k上给I、L=Q(√−2)的完整class-one周期；p≡3 mod8使I_p nonsplit、L_p split，真compact-induction顶点支持使split非紧coset矩阵系数0，实际β_L/β_I=(p+1)/(p−1)为单位。2处不同真compact toric线、137全quadratic Gauss/unipotent测试及各自norm全保；全局单位与主理想valuation消去后，右评价单位、同物理位v(P_L/P_I)=vλt。真实split平均给完整有限对数首项，Reduzzi格两中间槽差/2仅是残余functional，不擅认任意整高格。无穷原一次可除仍待证。 [完整证明](results/R1082-two-class-one-actual-split-nonsplit-packets.md)。
+
+
+### R1082：原低权首项与指定高 CM 线的完整 mod p² 比较（2026-11-30）
+
+真实X=Sym^(p+1)det^−((p+1)/2)(det/p)的整dual格约化为1/W/U三因子；U的FL惯性±3与原±1不同，故固定tame原块仍整rank1，确为θ(ψ₁^(p+2))χ−p，其2处ur−1由χ−p(2)=−1恢复。实际每一frame的矩系数Kτ≡3−2KX modp²，用同一个深全谱二次Hecke筛保全部tame/稳定子/三壳后，标量旧左周期0，得P_Lτ/P_Iτ≡−2P_LX/P_IX modp²。两个右周期单位；split −2测试真e_D E_i=(p+1)(X^pY−XY^p)、L_i(E_i)=2^(p−1)。因此原一次可除精确等价这个指定高比一次可除，尚无其无穷非零。 [完整证明](results/R1082-low-high-complete-period-mod-p-squared.md)。
