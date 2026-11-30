@@ -29,7 +29,7 @@ def step(q):
 def grip_conditioned_data():
     code=inspect.getsource(M.Rule.data)
     edits=[
-        ('wd,xd=self.native(t)[1:]','wd,xd,native_turn=C.native_arrays(self,t)'),
+        ('wd,xd=self.native(t)[1:]','wd,xd,native_turn=native_arrays_fn(self,t)'),
         ('vb,vyb=N.turning(self,t)', '''vb,vxb,vxxb,vyb=native_turn
         ih=self.ordered+np.searchsorted(self.knots,self.seed.H_CENTER)
         vh=vb[:,[ih]]
@@ -51,7 +51,7 @@ def grip_conditioned_data():
     for old,new in edits:
         if code.count(old)!=1:raise ValueError(old)
         code=code.replace(old,new)
-    env=dict(vars(M),C=C)
+    env=dict(vars(M),native_arrays_fn=C.native_arrays)
     exec(compile(textwrap.dedent(code),str(__file__),'exec'),env)
     return env['data']
 
@@ -125,6 +125,14 @@ def signed_observation(seed,c,nt):
     return dict(same=counts[0],opposite=counts[1],min_signed=float(minimum),site=worst,phases=nt)
 
 
+def end_support(seed,c):
+    result=M.endcheck(seed,c)
+    a=result['first'];b=result['second'];delta=a['angle']-b['angle']
+    # The original lower flat face contains this farther physical point (4d7727f2).
+    result['held_support']=(.70960-a['center'][1])*np.sin(delta)-.228056473465*(1-np.cos(delta))+a['center'][2]*np.cos(delta)-b['center'][2]
+    return result
+
+
 def fit(n):
     install()
     seed=M.N.Surface(8).s
@@ -135,16 +143,16 @@ def fit(n):
     def obs(c):return [v.physical(c) for v in grids]
     old=obs(co);h0=hold.physical(co)
     orient=signed_observation(seed,co,13)
-    print(json.dumps(dict(stage='protected_parent',observations=old,independent=h0,positive_metric=orient)),flush=True)
+    print(json.dumps(dict(stage='protected_parent',observations=old,independent=h0,held=end_support(seed,co),positive_metric=orient)),flush=True)
     for i in range(n):
         blocks=[J.price(g,co) for g in grids]
         a=np.concatenate([q[0] for q in blocks]);j=np.concatenate([q[1] for q in blocks]);del blocks
         d=C.W.P.exchange(a,j);del a,j
         qualified=[]
         for scale in (1.,.5,.25,.125,.0625):
-            c=co+scale*d;v=obs(c);supp=M.endcheck(seed,c)
+            c=co+scale*d;v=obs(c);supp=end_support(seed,c)
             print(json.dumps(dict(stage='protected_trial',step=i,scale=scale,obs=v,held=supp['held_support'])),flush=True)
-            if all(z['peak']<p['peak']-1e-13 and z['K']<9.03 and z['G']<2e-12 for z,p in zip(v,old)) and supp['held_support']>.055327:
+            if all(z['peak']<p['peak']-1e-13 and z['K']<9.03 and z['G']<2e-12 for z,p in zip(v,old)) and supp['held_support']>.055288557:
                 qualified.append((max(z['peak'] for z in v),scale,v,c))
         if not qualified:
             break
