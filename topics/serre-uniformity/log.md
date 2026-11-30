@@ -505,3 +505,13 @@
 - 逐纸核v^(−2)、全部根和、两个二次余式及(3)/(4)。C₄同有号四分之一转、ι反三循环使对角/两个primitive12全因子相消；只登记这个明确候选项，未构造的整个Hilbert高项仍待，也未反除τ′。
 - raw Cartier/node札记已推88873df1ec28b988c99b0623652bca6c710ded87。01:07完整课题tree metadata检查12512文件/103484656字节，未截断、所有MD<100KB；数学未执行程序。H/open原态全档，继续真正不同源及原pointed Poincaré/两系数；主目标OPEN。
 - 本push规则：2026-11-30 01:08:56 UTC预写读取main 892de65aa3fa0d310d50cbd61cba4b4bbb29363b；本次依次比较52提交/130文件、1提交/2文件均无本课题及两README变化。11-30 00:54:07 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1437 原 Mordell p挠单因子互反
+
+- root全文独核e2769eec883f1484df280f81648e187eb8f403f9，另核并加入逐单因子正赋值恰p vℓZ；坏位2/3/d比为单位，故W全p虚单位自身已令非p Hilbert项平凡，R1436给第二独立理由。Tp/L交的d分歧证明及六个p位全付。
+- 原μ_e整平均参数的log有限槽、[p]首−T^(p²)、varpi^e/p首1与逆Lagrange纸核；补明先formal Taylor截断后代实际挠点，整个乘积整尾防高log分母回灌。
+- 回读R1267 §3 Steinberg/AS自证，仅用临界部分，重核第二深p+1端点与−e²。原S₃同时移Gi/ξi，ι的倒数及Γ^p反号保；六位和三倍、迹二倍都是单位，不留隐含位。
+- MT.2的n、三个对称和、分母(1+4z)^3+27A³z、3AC₁(3A+2+8z)全部独核；a1/τ0/全log0继续。原三线札记已推057707484ccfa2af1f33e85e49b4f0cad623c152，初次ref UNKNOWN已立即新头重建成功。
+- H/open旧态逐字归档后压已登记入口；继续固定系数在真实SS根的Hasse比较、actual pointed Poincaré首p与原二系数。全文纸证；O0–O6 OPEN。
+- 本push规则：2026-11-30 01:27:49 UTC预写读取main fc143642d8f7fcaff0e2d9826533945ff1c9141c；本次依次比较94提交/87文件、1提交/11文件、1提交/8文件均无本课题及两README变化。11-30 01:27:25 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

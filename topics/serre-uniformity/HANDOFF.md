@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：892de65aa3fa0d310d50cbd61cba4b4bbb29363b**（2026-11-30 01:08:56 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：fc143642d8f7fcaff0e2d9826533945ff1c9141c**（2026-11-30 01:27:49 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-three-line-critical-trace.md)、[完整open前态](open-archive-2026-11-30-before-three-line-critical-trace.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-Mordell-torsion-Hilbert.md)、[完整open前态](open-archive-2026-11-30-before-Mordell-torsion-Hilbert.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -22,13 +22,11 @@ R1435–36的共同W、混合六尖f、全坏位、非零a与真实2^16/3^9耦�
 
 [原射影三线/临界迹札记](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)由四根Σ ε_iα_i（∏ε=1）自足付H₂恰为固定A_d的射影3除法域；切线k_(i,p)在同pW→O位同首−1/(2t_R)，唯一孤立(+++)线正是原F的Tate μ₃。旋转六尖的首项−1/(ζ^(−i)t)、ζ^(−i)t、1均当地pth，无漏2/3常数。实际变分P_i与六标记H_j给Σn_iH_j=3b_j(1−l_i/l_j)，但全ζ/α尺度、C₄和ι投影后，对角与两个primitive12的明确第p+1标记迹全相消；不是整个高阶Hilbert源计算，也不从单交叉非零排τ0或余标量。
 
+[R1437](results/R1437-original-Mordell-torsion-factor-Hilbert-and-fixed-coefficient.md)用固定E₀[p]的真实单挠因子(ξ_i−X(V))/(ξ_j−X(V))，正赋值恰p vℓZ、坏位比为单位，得同原全Z的p虚单位。满Cartan域与L交仅K₀，六个p位同S₃运输。原整Teich参数、有限Taylor/Lagrange与临界AS端点给Σℓ(G_i)D_p(ξ_i)=0，D_p=−2Σ_(h=1)^k X^(3h)[z^(k−h)]P₀^−1，P₀=Σ_(j<k)binom(−1/2,j)z^j/(6j+1)。τ′非零时真实变分迫[z^(k−1)](3A+2+8z)/(P₀((1+4z)^3+27A³z))=0；全ι/Γ迹、a1/τ0/全log0保。来源异于旧A_d[6p]迹，四指定系数非零和一般r仍未付。
+
 ## O1：原两系数
 
-R1194–1422全部旧Dixon/Padé/Cartier、原双盖/Atiyah、六盖及theta/DFT来源沿open和完整前态。R1392余秩2+6d、R1401只根号界；R1407给原零阶全部Atiyah长度，固定E_*普通/SS保。R1410第三类carry/三负槽、R1413原µ行Q(4)unit但P(4)待、R1419三臂交/SS负二挠例外沿全文。R1421全E[p−1]真theta、半点相位Y=−X^p，指定1/4槽未证非同零；R1422[D,A]=2δ、双F_Q行空间k[b]≤p及属二两行独立，s=p−1−2q仍保。
-
-R1428原相邻Cartier核的同g±旗、全W非零及Π0/Π1/Π2/u单位；R1430全φ_n实际三旗、Lamé B_r和两端精确阶、全部尺度及最高p−1阶沿本轮逐字前态。它们未代原e/K4同槽非零。
-
-R1432已付原Hankel/Padé全谱Riccati和真正有限Jacobi尾，全部w/符号/阶乘、最高安全jet及两三挠点首极A_j沿本轮前态。末端Db_(m−1)=b²+4a，不造H_(m+1)；j=q为高阶零，仍容q≥7。固定十三阶及真实中央槽由下札记续付，不把小核维数当非零。
+R1194–1432原Dixon/Padé/Cartier/双盖/Atiyah/三旗/θ及全部规范沿本轮逐字前态与open。保q=1+3d、目标q≤4；旧Wr全非零只付原旗，R1401仅根号界，R1422 s=p−1−2q。R1432真实有限Riccati/终端Db_(m−1)=b²+4a及两端首极仍容q≥7，不造H_(m+1)，不以相邻unit代e/K4。
 
 [原固定十三阶Lamé札记](notes/2026-11-30-original-fixed-thirteen-order-Lame-kernel.md)把同一A=αU^m的q≥7精确读成A∈D⁷S_(p−7),χ；Artin最高项与apolar配对给ker(L⁶D)，等价于(D²−30U)(D²−20U)(D²−12U)(D²−6U)(D²−2U)D³的指定字符核。整个核为D^(p−4)α²与C_hD^(p−7)α²两条，中央值准确是−I₂/2、20c^(p+1)I₂/(120δ³)+I₅/120。全部pth修正与尺度付清后，两个读数仍回到原左右Dixon谱，不是新的独立障碍；有界第一原函数在β0的固定单位与α0零槽另有真归一，但未排q≥7。
 
@@ -54,4 +52,4 @@ R1425原ambient接触核Γ的新f=((Q−1)T)(1)非零：有限Lagrange/三点二
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788/run46212590954已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1419–1436及原Picard/Honda/Lamé札记已root核推。root核新链并续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续实际有限Riccati高阶相容；O2消费同原Z的混合/两纯标量及精确2^16/3^9条件。主目标全部OPEN。
+R1419–1437及原Picard/Honda/Lamé札记已root核推。root核新链并续f在Γ∩imQ的原CM商行比较；global续原P下一p位及Hecke/period理想；O1续实际有限Riccati高阶相容；O2消费同原Z的混合/两纯标量及精确2^16/3^9条件。主目标全部OPEN。

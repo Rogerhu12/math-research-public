@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-three-line-critical-trace.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-30-before-Mordell-torsion-Hilbert.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -22,7 +22,7 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 [R1424](results/R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)的原反圆分χ、导子恰radZ、真实Tate权6vℓZ·N_A(v)、小范数理想全核至9p²/4和liminf logN·loglogp/log²p≥2逐字沿本轮前态。原邻χ/Frob双陪集与AC.6仍按同位物理权读取；p²标量q≥dp⁴/4支及相反N界未付，不从方程数代EDS质量。
 
-[R1426](results/R1426-original-full-adjoint-ray-and-same-generator-local-constraints.md)：四固定参考D=Q(A[p])^sc，导子(p)、唯一p位。DFG仅排固定有限p，strict W Selmer0及flat比较付唯一dual线/locp非零，e_(ε+W)Cl(D)/p0。原C_D满sl₂、导子恰N、p/d局部0；(α_Q)=Q^ẽb^p准确主化，C_Q=Σ_N w_l(α)L_vl，α在p的范数Fermat值给原CM S，真四维(C,S)独立。实际邻C²=−SχI，χ0 iff C0；S0另须C0，允许集1+p(p−1)²仅为局部约束，不作EDS密度。Q|N以有理一致化元读α°，tame关系modp³给Σw_l(α°)[v_l,v_Q]v_l+S Jv_Q=(NQ−1)v_Q/(2p)，整数先除p。固定A的p线商判别式U由Kato归一及(5)Robert/Gras真生成W对偶，保全部位支撑正交；原F代替单杯配恰相消。继续p²标量支上同i的p+1判别式阵列及其真实高度/质量，尚无相反界。
+[R1426](results/R1426-original-full-adjoint-ray-and-same-generator-local-constraints.md)的DFG strict/flat群、原满sl₂伴随C与独立CM S、同α在N/p双读数、C²=−SχI及模p³真实Tate非齐次向量式逐字沿本轮前态。Kato/Robert对偶的实际权/归一全保，F代替单杯积自动相消；p²标量质量与相反原高度界待，不用群大小代素因子质量。
 
 [R1427](results/R1427-original-isogeny-discriminant-array-and-flat-third-digit.md)：原p+1判别式阵列的增广Kummer群秩p，与固定A及旧四维群独立；旧标量盲点仍须同一T排列。新的W(1)类与旧伴随用同一α、不同权重在同N上读取。原c1真t=s+1与Hensel/θ首项、y^p和y^(p+2)的pth图精确给k#=kF−ηkA：p定位属于原flat⊥，且零 iff s≥2 iff R1404全部原循环商/当地位可p除；原η=±保。最小dual Selmer零使原N的奇异权−6vℓZ B_C唯一决定k#。固定A,p的h经Robert实际单位与深类归一，导子指数p+3；原第三位 c3=Σ_(ℓ|N)(6vℓZ/fℓ)Tr(B_C h(Frob_l))，h各值由固定射线主化元和两槽截断读取。尚未证明此和非零，不能从方程/排列数推EDS质量上界。
 
@@ -39,6 +39,8 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 [R1436](results/R1436-original-Tate-parameter-and-splitting-of-the-fixed-mixed-unit-packet.md)在同四M_d、B_p=Z^p的全部原ℓ|Z上，用F[p]≅A_d[p]的prime-to-p局部像使真实Tate序列split；q_T与j都在Qℓ为pth，≤2扩域由Norm下传。共同W盘的精确常数j t^6≡−1728/(2π)^6=1给t当地pth。于是同位c0U0=c12U1=c12U2=−3[3]、cλ*=cμ*=−4[2]；小域Norm注入保。结合R1435和a≠0，固定混合g0,g1,g2在每个原ℓ的全部L位均pth，真rank2 Kummer扩张L(ζp,g_j^(1/p))/Lζp次数p²且全部Z素位split。c0=0额外3∈Qℓ^p及U1/U2全位pth。所用新固定Std⊗κ包与旧变化full-p权积/纯Std包不同；未给违反分裂的原素因子，余标量和一般r仍待。
 
 [原射影三线/临界迹札记](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)由四根Σ ε_iα_i（∏ε=1）自足付H₂恰为固定A_d的射影3除法域；切线k_(i,p)在同pW→O位同首−1/(2t_R)，唯一孤立(+++)线正是原F的Tate μ₃。旋转六尖的首项−1/(ζ^(−i)t)、ζ^(−i)t、1均当地pth，无漏2/3常数。实际变分P_i与六标记H_j给Σn_iH_j=3b_j(1−l_i/l_j)，但全ζ/α尺度、C₄和ι投影后，对角与两个primitive12的明确第p+1标记迹全相消；不是整个高阶Hilbert源计算，也不从单交叉非零排τ0或余标量。
+
+[R1437](results/R1437-original-Mordell-torsion-factor-Hilbert-and-fixed-coefficient.md)用固定E₀[p]的真实单挠因子(ξ_i−X(V))/(ξ_j−X(V))，正赋值恰p vℓZ、坏位比为单位，得同原全Z的p虚单位。满Cartan域与L交仅K₀，六个p位同S₃运输。原整Teich参数、有限Taylor/Lagrange与临界AS端点给Σℓ(G_i)D_p(ξ_i)=0，D_p=−2Σ_(h=1)^k X^(3h)[z^(k−h)]P₀^−1，P₀=Σ_(j<k)binom(−1/2,j)z^j/(6j+1)。τ′非零时真实变分迫[z^(k−1)](3A+2+8z)/(P₀((1+4z)^3+27A³z))=0；全ι/Γ迹、a1/τ0/全log0保。来源异于旧A_d[6p]迹，四指定系数非零和一般r仍未付。
 
 ## O1：原两jet及真实p进位
 

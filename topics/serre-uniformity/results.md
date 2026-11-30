@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原 Mordell p挠单因子的临界全局互反与固定系数条件（已证明）**：[R1437](results/R1437-original-Mordell-torsion-factor-Hilbert-and-fixed-coefficient.md)用固定E₀[p]的真实单挠因子(ξ_i−X(V))/(ξ_j−X(V))，正赋值恰p vℓZ、坏位比为单位，得同原全Z的p虚单位。满Cartan域与L交仅K₀，六个p位同S₃运输。原整Teich参数、有限Taylor/Lagrange与临界AS端点给Σℓ(G_i)D_p(ξ_i)=0，D_p=−2Σ_(h=1)^k X^(3h)[z^(k−h)]P₀^−1，P₀=Σ_(j<k)binom(−1/2,j)z^j/(6j+1)。τ′非零时真实变分迫[z^(k−1)](3A+2+8z)/(P₀((1+4z)^3+27A³z))=0；全ι/Γ迹、a1/τ0/全log0保。来源异于旧A_d[6p]迹，四指定系数非零和一般r仍未付。
+
 - **原射影三除法域、实际 Tate 连通线和完整候选标记迹（已证明；来源札记）**：[原射影三线/临界迹札记](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)由四根Σ ε_iα_i（∏ε=1）自足付H₂恰为固定A_d的射影3除法域；切线k_(i,p)在同pW→O位同首−1/(2t_R)，唯一孤立(+++)线正是原F的Tate μ₃。旋转六尖的首项−1/(ζ^(−i)t)、ζ^(−i)t、1均当地pth，无漏2/3常数。实际变分P_i与六标记H_j给Σn_iH_j=3b_j(1−l_i/l_j)，但全ζ/α尺度、C₄和ι投影后，对角与两个primitive12的明确第p+1标记迹全相消；不是整个高阶Hilbert源计算，也不从单交叉非零排τ0或余标量。
 
 - **规范 Cartier 系数的 raw 高阶稳定性与完整节点留数界（已证明；来源札记）**：[raw Cartier/节点札记](notes/2026-11-30-original-raw-Cartier-coefficient-and-node-residue-bound.md)在原R_full先由finite-flat唯一degree<p代表和Q=0的整个scheme得a♯∈yR_full。跨Weil支γ1/ĉ0共同为κIg，齐次初始形在C=c0不恒零把径向精度提升成a♯/y−κIg∈m^N，N=(p−1)(p²−1)。真实node zw=varpi^t仅需m→(z,w,varpi)，全部整dualizing系数保留；第j项留数阶≥Nj/2−e v_p(j)>Mraw=2(m²+2e0+1)，e0=m(p+1)=e/2。因此这个规范比值不进入原fixed-P的完整下一p窗口；Poincaré off-kernel代表/一般Ω及pλ差仍未被删除。
