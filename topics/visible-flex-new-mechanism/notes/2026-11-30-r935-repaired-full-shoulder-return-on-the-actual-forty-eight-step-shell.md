@@ -1,0 +1,9 @@
+# The repaired full-shoulder run on the actual 48-step shell
+
+Public [run 46482911485](https://github.com/Rogerhu12/math-research-public/actions/runs/46482911485), job 142074724234, used commit `c2d9cb096dd90db056ec2a6692ca0e53804a1c68`. It completed naturally on 2026-11-30 at 19:00:22 UTC. The return records 0 accepted changes, 3 complete two-grid proposals, 10,463 new charged units, and 2,439,640,237,671 ns of exclusive scientific work. The retained physical parent has 48 spatial changes.
+
+The first complete nonplanar shoulder repair reached working relative metric peaks 4.0014968401 and 3.7859024822, with curvature-radius products 8359.131081 and 1626.908202. The complete center-transfer proposal reached metric peaks 18.6886080055 and 17.4015225045 and still larger curvature. The third actual all-angle Gram and curvature response had smaller metric peaks 0.8238094222530334 and 0.8443552640681494. Its curvature-radius products were 2.7589280345248692 and 2.706304854726861, and its signed squared-ball margins were −0.06267993226857356 and −0.06395460745580976. All three proposals failed their existing complete comparisons.
+
+The source reused the previously paid independent read of this same 48-step shell. This repaired job did not measure the revised material displacement after minimizing over both components of the Euclidean group. The earlier unregistered image displacement in its merit remains a historical measurement. The new material quantity is evaluated separately by the next continuation; neither the fixed-metric requirement nor full reach has been met.
+
+The official [artifact 15410019377](https://github.com/Rogerhu12/math-research-public/actions/runs/46482911485/artifacts/15410019377) has 18,909 bytes and SHA-256 `4094131223d6a83849adedef8a98afd0d14d800cce46635def85220dbd17407e`. This zero-update state remains separate from the 43-step circumference branch and the independent H23 Gauss-transport run.
