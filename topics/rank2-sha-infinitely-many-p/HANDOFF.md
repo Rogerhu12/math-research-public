@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异、读点记H。根8仅执行端真故障时许可API小文本备份，API不计pull；根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户；根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前H逐字归档](HANDOFF-before-full-proper-jacobian-spectrum-20261130.md)，保此前完整结论及归档链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
+[此前H逐字归档](HANDOFF-before-primitive-genus-comparison-20261130.md)，保此前完整结论及归档链。同步[open](open.md)、[results](results.md)、[续三索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-3.md)；续二不删除，旧log逐字保于[上一卷](log-before-full-companion-cw-20261130.md)。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 07:01:12 UTC，main d637b87fd661081dc78e33ff925a9f869e068eae。
@@ -15,22 +15,16 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 06:57执行端短暂恢复，旧worktree/scratch已丢失；根重新两库partial clone blob:none/单main/depth1024/cone+sparse-index，checkout后实际pull --rebase成功。07:01:12是两条成功回执的接收UTC；四README原生blob均未变。新目录/dev/shm/rank2-public-worktree-20261130-0657、rank2-private-worktree-20261130-0657；未建旧workspace链接，旧脚本不可假定仍在。随后执行端再次断连，07:01:50真实两pull均报No usable execution environment；仅依根8暂API小文本备份，不计pull，恢复即两库实际补拉并核README。后续pull不截短浅历史；令牌不落文件。
 
-API读取（非pull）：公开 39ef1ed3a98869531cfb2ebef01c9216feba1e89；私库 03cc5b917a664b500f2b1ce84b92a59c190a06a7；2026-11-30 08:38:55 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 08:38:50 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 2e99eceb9265db856b0e66526b509aabe39f9ae8；私库 309fb9e837e75c5e36cd514114fd10d4ce2bb2ff；2026-11-30 08:51:29 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 08:51:28 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
-## 主攻一：固定E137的同一完整c0
+## 主攻一：固定E137的原点整指数
 
-E:y²=x³−137²x，rank≥2已付；旧Taylor/HB、真边/环类norm、球迹与全部封路保于[前H](HANDOFF-before-all-ss-proper-source-20261130.md)，不重做。
-
-[指定CM伴随](results/R1082-canonical-cm-density-one-nonvanishing.md)：相对密度一inert且split K′=−7的p，真实g=θ(ψη)、η=[barψ/ψ]、level Np²有L(g,1)≠0；[同一负扭GZ](results/R1082-distinguished-cm-negative-derivative-heegner.md)付L′(gχ−7,1)≠0和原P=[x−∞]非零，保实际理想(2^5,137²,p²)。[真负整线](results/R1082-integral-negative-heegner-line.md)：固定E959由Elkies非例外Heegner/GZ/Kolyvagin付rank1有限Sha；惯性分离给T_g⊗Zp=∏Zp真幂等，Honda/全部坏位及good unram条件精确匹配E959，负Sel_λ维1、负MW_λ=Zp、通常Sha_λ∞=0。同一P经Fricke在负线；**原P指数未有上界，正分量未解。**
-
-[原整指标](results/R1082-original-cm-companion-integral-index.md)：同Robert/Kato类，平滑20及JLK5.2/Kato15.9.1给真signed minors指数。[完整CW](results/R1082-full-companion-cw-integral-bound.md)保所有原标记/外σ/Cartier，bad s≥4迫Cnorm∈p^s。[primitive杯积](results/R1082-primitive-cup-finite-sha-residual-condition.md)：真实η⁻¹ Kummer lattice=t^pO，J(z)=5i(p+1)c0/f，v(c0)=length_O Mη；该通常Sha的η⁻¹伴随分量有限、O elementary divisors成对；Honda实际finite cocycles给dim Mη[p]=dim Sel_p(E/Q)。故v(c0)≤3足够原Sha[p]=0。
-
-[原全循环商迹](results/R1082-actual-cyclic-quotient-norm-trace.md)：Cnorm=−c0/(p−1)。[物理PF](results/R1082-fixed-jacobi-picard-fuchs-weighted-residue.md)：U=₂F₁(¼,¼;½;λ²/4)、V=λ₂F₁(¾,¾;3/2;λ²/4)，全Frob标量Fθ=b_pω、Fω=−pθ/b_p；p+1个实际marked商恰U首盘全部根，Δ_H=b_pV(λ_H)，D_p(λ_H)=λ_H/ρ_H。[三个原短窗](results/R1082-three-picard-fuchs-ranges-original-trace.md)先付Rσ(0)=σ(4fL(barψ,1)/(h0Ω))=0，再给原Cnorm modp⁴完整三段。
-
-[固定Cayley germ](results/R1082-fixed-marked-cayley-critical-coefficients.md)：Rσ=ε(cσ)^−1R+、z=V/U、G=UR+固定，g_odd=0；ΩJ=h0Ω、B=−π/(2ΩJ)，g_n=(4f/ΩJ)(−fB/(barfΩJ))^n L(barψ^(2n+1),n+1)（n偶），σphase共乘。[同一原函数](results/R1082-one-cayley-primitive-original-trace.md)及[完整补偿消去](results/R1082-three-fixed-critical-values-original-trace.md)：m=p+1，U=A+λ^mB/p，Z=λ(B/(B0A))^(1/m)、W=V/A、I′=G；W/Z≡1 modp至3m，但二阶真实p/64 modp²。Wronskian整性和B_r递推给完整Taylor差∈p，乘P³后全消modp⁴。唯一原量
-Cnorm≡−h0b_pd0/(p²−1)·[P³g_(3m)−(3m+1)P²g_(2m)+(3m+1)(m+2)P g_m/2] modp⁴，P=p/B0。
-保真实b_p,d0和σphase；**仍缺此规定组合的∞p上界**。单项非零/另选读数不够。
+E:y²=x³−137²x，rank≥2已付。全部旧Taylor/HB、真边/环类norm、球迹、PF三窗及封路保于[前H](HANDOFF-before-primitive-genus-comparison-20261130.md)，不重做。
+[指定伴随](results/R1082-canonical-cm-density-one-nonvanishing.md) g=θ(ψη)、η=[barψ/ψ]、level Np²：p≡11 mod56的相对密度一有L(g,1)≠0及[同一负扭](results/R1082-distinguished-cm-negative-derivative-heegner.md) L′(gχ−7,1)≠0，原P=[x−∞]非零。[负整线](results/R1082-integral-negative-heegner-line.md)：固定E959有已证明rank1/有限通常Sha；真实g各系数p位惯性分离、整Hecke幂等/Honda及所有local finite匹配给负MW_λ=Zp、通常Sha_λ∞=0。原P经Fricke落此线。
+[原primitive杯积](results/R1082-primitive-cup-finite-sha-residual-condition.md)给v(c0)=length Mη、真O elementary divisors成对及dim Mη[p]=dim Sel_p(E/Q)；[全CW](results/R1082-full-companion-cw-integral-bound.md)给原bad⇒Cnorm∈p⁴，[真商norm](results/R1082-actual-cyclic-quotient-norm-trace.md) Cnorm=−c0/(p−1)。**同一原Cnorm在∞p估值≤3足够。**
+[固定Cayley三临界值](results/R1082-three-fixed-critical-values-original-trace.md)已付原Cnorm模p⁴的唯一组合，真实p/64坐标补偿整体消去、外σ及b_p,d0均保留；单项非零不足。
+[真实genus比较点](results/R1082-primitive-genus-heegner-comparison.md)：Ono–Skinner Cor3给固定正平方自由d，在2/7/137为局部平方且L(E^d,1)≠0；再筛χd(p)=1仍正密度。k0=−7d，χ=genus(−7,d)，同一J上完整Yχ经middle push=χ(𝔭)Yχ旧，原E959固定Q0本原与真W quotient给Qχ,λ本原。真实Fricke使Qχ全在原−7负线。原P=t_pQχ，GZ同J同极化及全class-number归一精确给 t_p²=L(g,1)/(√d L(gχd,1))；vλ(t_p)就是原P指数且≥1。**上界仍待，比较点本原不替代原点。**
 
 ## 主攻二：E389原mixed读数、真Hasse边与整weight lift
 

@@ -76,3 +76,6 @@
 
 
 **R1082：原proper J的完整一次p旧新交、同一残余Kummer商及原P的一次可除性**：三旧Gram=d(p+1)[[p,0,−1],[0,p,0],[−1,0,p]]；局部不可约性排旧p核，旧格饱和且全orthogonal交恰中间E[p]。完整八维谱把新正交格认作真实指定λ，vv†为p乘整同构，旧middle push与新optimal商模p经同一W quotient，故所有真点Kummer同余。原−7 Heegner点旧投影零，得原Pλ可除p；更深指数仍无上界。 [完整证明](../results/R1082-proper-jacobian-exact-middle-congruence.md)。
+
+
+**R1082：同一原J中的真实genus Heegner本原比较点及精确原点指数比例**：固定正d在2/7/137局部平方且L(E^d,1)≠0由Ono–Skinner Cor3直接给出；k0=−7d的完整genus除子经真实middle push到固定非挠旧Q0，真共同Kummer商使其新像Qχ,λ本原，Fricke付全−7负分量。原P=t_pQχ，GZ同J同极化及未平均class sums消全部h因子，得t_p²=L(g,1)/(√d L(gχd,1))。vλ(t_p)恰原整指数，现仅知≥1。 [完整证明](../results/R1082-primitive-genus-heegner-comparison.md)。
