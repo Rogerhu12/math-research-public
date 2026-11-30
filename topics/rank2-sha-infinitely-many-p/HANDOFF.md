@@ -7,28 +7,29 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算。每完整结论单独提交立即推；根独占refs/H/open/log/index，非FF立即真pull --rebase后重推，禁force。两库发表前且至少每小时真pull，四README有变只读差异立刻遵守、读点记H。根8只在执行端真故障许可API小文本备份，非pull；恢复即原生。根12不增批准门；根16新代理astra/ultra/fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行仅公开Actions≤4CPU/16GB/6h，launch前全账户≤20未完jobs；不提交可重算输出。H<10000B、MD<100KB、topic<200MB。QUEUE仍“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前9823B完整H逐字归档](HANDOFF-before-compact-original-endpoint-20261130.md)，含9933/9709B及此前全部逐字链、原输入与旧门。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
+[此前9780B完整H逐字归档](HANDOFF-before-unaveraged-original-schwartz-traces-20261130.md)，含9823/9933B及此前全部逐字链、原输入与旧门。[open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)同步；早期索引/log/证明不删。未闭旧O7/E17/E63/原S/306/1156等继续列在归档链；已封Taylor/HB/球迹/PF/三临界/Igusa wild迹/奇quartic rank≤1不重做，Arb v22终门未付不原样跑。
 
 最近成功实际pull --rebase：
 - 公开2026-11-30 12:59:55 UTC，main b4edd87c226bab95205f52050fa73d9b0803178a。
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 abc430c5cf7bd75f596710f69628645f55b6ea45；私库 3058b08782204d9c593bdd4f21a00ee9fddc7c46；2026-11-30 17:47:40 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:47:39 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 17a7618e71c598455e72b543ea38c7128afff0f2；私库 5c3a4fd16e10a57fa1b37a5db5a98a2c0ebb19e0；2026-11-30 17:50:28 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:50:27 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
-## E137：分别保持两条原ray
+## E137：保持两条不同原ray
 
-固定E:y²=x³−137²x，rank≥2。proper p³路(137/p)=+1，D4 N1路p≡627 mod137^e故(137/p)=−1；共同p11mod56不消差别。全部proper/Pic/2/7/137/Gauss/Miller/Artin费用与原格在归档链。
+固定E:y²=x³−137²x、rank≥2。proper p³路(137/p)=+1；D4 N1路p≡627 mod137^e故(137/p)=−1。共同p11mod56不合并互斥条件。全部原proper/Pic/2/7/137/Gauss/Miller/Artin格和费用在前档。
 
-**D4原杯。** L=√−627p、K1=√−33，N1真实双诱导/全部CRT/三非原usualSha=0/两整genus单位与周期已付。[两原Kato](results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)通过实际全sum、移动加性log=Zp及PT给本原Z；[原Miller/Norm](results/R1082-actual-miller-functions-and-norms-for-the-study-prime-return.md)保同一Kato/真P和唯一负valuation归一，<a∪z2,P_c>=½a_L(rec b(P))、a∪z1=0。固定study非零仍欠；辅助中心检测不决定study。
-真实2-factorBF/Hilbert环类模型待根审。[未平移源整零](results/R1082-untranslated-dihedral-product-is-old-at-two-fixed-places.md)：原Qtheta在2仅level4、137未分歧，所有端点/P-trace/Uℓ对原f恒0；AA/AB旧稿逐字保于该文，仅为被关闭的字面输入。[真实固定改源](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)：H^M=G_L(Mz)G_K(z)、M=8·137²；DN原假设给2/137真test，所有固定标保留。实际Wp cusp带κ²η(M)、两者皆−1，真Tr_p H^M=W^M+U_pH^M。ℓ四方向norm/Gram及(Uℓ²−1)Uℓ降至固定tame，原P0^M为完整四系数总和；局部非零不代全局。[两独立involution](results/R1082-two-separate-involutions-on-the-corrected-original-endpoint.md)：同时3/11/19/p真primitive twist、单K槽模4与双槽同PS的J反转配对，给原P^M(ν,μ)分别在ν/μ倒置下不变。全central本来0，故一次与混合二次0，仅两原纯轴二格可能；未证任何轴非零。 [完整端点/固定genus1](results/R1082-compact-normalized-original-endpoint-and-the-genus-one-trace.md)：原ℓKirillov三类endpoint费用皆−b，真indexℓ(ℓ+1)全付；固定137 Gauss+全tame trace落S2(32)一维，正Gram给固定C，原判据改为四个真tilde系数且χ137(p)=−1。全部输入cuspidal，未假定moving全局ratio单位。 [原Schwartz整迹](results/R1082-unaveraged-original-ramified-and-two-neighbor-schwartz-traces.md)：s=3/11/19/p真Eichler full trace=两最大序；ℓ真one-active/depleted全迹=−ℓ⁻¹Σν(i/j)1_Hom(Lj,Li)，不含(ℓ+1)分母。全Pic同genus筛及16重已付；固定2/137与原unsquared全局比较待审。
+**D4原杯与真实theta轴。** L=√−627p、K1=√−33；N1双诱导、全部CRT、三非原全usualSha=0、两完整genus单位及周期已付。[两原Kato](results/R1082-two-fixed-kato-systems-and-the-primitive-paired-line.md)以实际全sum/加性log/PT给本原Z；[原Miller](results/R1082-actual-miller-functions-and-norms-for-the-study-prime-return.md)给同一原类<a∪z2,P_c>=½a_L(rec b(P))、a∪z1=0。辅助Heisenberg能检测strict但不决定固定study。真2-factorBF/Hilbert稿仍待根审。
+[未平移源整零](results/R1082-untranslated-dihedral-product-is-old-at-two-fixed-places.md)在2/137双old，AA/AB逐字保为被关闭输入；[真实改源](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)H^M=G_L(Mz)G_K(z)、M=8·137²，DN付2/137原test；κ²=η(M)=−1、真Tr_p=Wp+U_pH，ℓ完整Gram降固定tame。[两独立倒置](results/R1082-two-separate-involutions-on-the-corrected-original-endpoint.md)保全部primitive twist/Euler/depletion，中央0使一次/混合二次0，只剩两原纯轴。[全端点/genus1](results/R1082-compact-normalized-original-endpoint-and-the-genus-one-trace.md)付ℓ index与固定137全Gauss，将cuspidal原系数写为四真tilde系数；非零未付。
+[原整Schwartz迹](results/R1082-unaveraged-original-ramified-and-two-neighbor-schwartz-traces.md)：s=3/11/19/p原Eichler全迹为两最大序，ℓ one-active/depleted全迹=−ℓ⁻¹Σν(i/j)1_Hom(Lj,Li)，无p或ℓ+1分母；全Pic同genus精确16重。[原纯L两周期](results/R1082-the-marked-original-pure-l-axis-and-its-two-integral-periods.md)：真C=UV⁻¹,D=UbarV⁻¹及active反线性标签给同向#；2原γ³的same-sign两块各为非零一半，137真整new translate，CFJ未平方全局seesaw比较固定有理核。P0,L^M=−2⁴/(4·16ℓ)c[g]Θϑ^#Θ1^#，c只固定有限非零值、原Θϑ整unit，故与原bareΘ1生成同理想。**bare二阶非零仍欠。** 固定K轴去研究p及单固定全torus轨稿待审。
 
-**proper p³原总和。** 双支R/O′、M=R²、两middle箭、proper p²极化及137 D†D单位、参考K′√−959与Nek/GZ已付。有限两位界与真RM极化/PT给bad⇒原B_(p−4)=0；[原Betti](results/R1082-fixed-137-cusps-and-the-third-from-top-betti-test.md)非零⇔原全部Heegner首位1，才给目标。全ray四trace三次投影、136原群字、单handle已付。
-[全Weil/两绝对cycle](results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)保原指定路径，eVDχ=ι_pT_p，原门T_p≠0，对面固定2sγ−/p；[全crossing](results/R1082-exact-transverse-intersections-and-two-eisenstein-convolutions.md)保137×4路径、∞补偿、137分歧支及ℓ减项，得原三次P的四项完整卷积。∞p非零未付，变化p块不丢。
-[三真权及整投影](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)：原137 trace保两支，三RC权r0/1/2给96p²H_j=c2/d²+3c1/d+2c0；同一全部Galois/gluing有限商的p′J使原P在整格到p⁴等e_r。L∩wL非middle全消，r1/2各真p-new一条。[中央精确零](results/R1082-central-winding-zero-and-two-separate-p2-contents.md)付d0=0及d1,d2各p²；[原两平方](results/R1082-decorated-central-windings-and-two-original-square-roots.md)付c_r°=(−1)^rC_p modp、真ST 2/p权及u_r²=137^r d_r/c_r°，u_r∈pZp。原门(d2+3d1)/(96p²)非零，不替原系数。
-[互换真固定参数](results/R1082-reciprocal-fixed-parameters-for-the-two-original-half-integral-maps.md)：辅助−3保真2/p权；同一φ_r的l=1/137负D映射给g_(r,137)(D)²=u_r²g_(r,1)(D)²。原D=−3基准整单位，全部−3/−411 proper类、两水平端与137权不丢。删固定4/137²后u_r∈p²等价真全series∈p²；p处r1全杀、r2 U_(p²)=−p²，未给首商非零。 [同一真矩阵首位](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)：实际common整Hecke投影、全部路径g=(a b;pc d)的midρ_r(g)m_r=1+p r(r+1)bc/ad modp²；原−411整包恒定项0、−3基准H_*单位。两原平方合成(d2+3d1)/p²=24C_p(K_*/H_*)² modp。K_*仍未知，不能换单路径或任意切向量。
+**proper p³原完整总和。** 原双支/两middle箭/137 D†D/proper p²极化/PT与Nek/GZ已付；bad⇒原B_(p−4)=0，非零才给目标。[原绝对cycles](results/R1082-two-absolute-cycles-and-the-old-elliptic-torsion-coordinate.md)保指定路径，eVDχ=ι_pT_p，原门T_p≠0；[全crossing](results/R1082-exact-transverse-intersections-and-two-eisenstein-convolutions.md)保137×4路径、∞补偿、分歧支及ℓ减项。
+[三权/整投影](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)以同一全部Galois/gluing商的p′J付原P=e_r到p⁴，r1/2各真p-new线；[中央零](results/R1082-central-winding-zero-and-two-separate-p2-contents.md)付d0=0、d1,d2各p²。[原两平方](results/R1082-decorated-central-windings-and-two-original-square-roots.md)保真Sym/2/p权，c_r°=(−1)^rC_p modp、u_r²=137^r d_r/c_r°。
+[互换真参数](results/R1082-reciprocal-fixed-parameters-for-the-two-original-half-integral-maps.md)在p67mod168、(137/p)=+1用−3辅助，同φ的l1/137负D映射保−3/−411全部proper类、两水平端与137权；原−3基准单位，固定筛后u∈p²⇔真series∈p²。
+[同一真mixed系数](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)：原common整Hecke全部路径g=(a b;pc d)给midρ_r(g)m_r=1+p r(r+1)bc/ad modp²；−411完整加权包恒定0、−3基准H_*单位，(d2+3d1)/p²=24C_p(K_*/H_*)² modp。**K_*非零仍欠**；不以单路径/任意切向量代原包。全短权与原双闭环稿待审，继续固定137相对首差。
 
 ## E389：同一旧非core点的真实下降
 

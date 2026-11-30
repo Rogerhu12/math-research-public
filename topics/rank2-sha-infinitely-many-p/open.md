@@ -481,3 +481,5 @@ R1082：对同一改正源H^M及全部Euler/depletion，证明每个原辅助变
 R1082：原ℓ端点的三种非中央局部值由实际Kirillov与全部flags算出，各价−b，原非平均index ℓ(ℓ+1)消尽；未断言全局ratio单位。固定137全Gauss与全tame trace、正确old Gram落一维S2(32)，把原P0^M换成四个真tilde Fourier系数，保χ137(p)=−1及全部标。限定所有B为cuspidal，原应用满足。 [完整证明](results/R1082-compact-normalized-original-endpoint-and-the-genus-one-trace.md)。
 
 R1082：原纯L轴的真实Schwartz函数有两整恒等式：3/11/19/p full Eichler迹为两最大序之和；ℓ one-active/depleted full Γ0(ℓ²)迹为−ℓ⁻¹Σν(i/j)1_Hom(Lj,Li)。全ℓ+1邻域及rank-one Fourier标签保留，无研究p或ℓ+1分母。全Pic对只同genus幸存，精确16重及两1/2单位因子已付；固定2/137与全局尺度另审。 [完整证明](results/R1082-unaveraged-original-ramified-and-two-neighbor-schwartz-traces.md)。
+
+R1082：原纯L轴以真C=UV⁻¹,D=UbarV⁻¹及active反线性residue给两同向#；保4·16质量、2⁴真实端点、−1/ℓ邻域全迹。原2/137局部测试与CFJ未平方seesaw给P0,L^M=−2⁴/(4·16ℓ)c[g]Θϑ^#Θ1^#，c属固定有限非零尺度。原Θϑ augmentation为unit，故原P0,L与bareΘ1生成同一整理想；bare二阶非零未证。 [完整证明](results/R1082-the-marked-original-pure-l-axis-and-its-two-integral-periods.md)。
