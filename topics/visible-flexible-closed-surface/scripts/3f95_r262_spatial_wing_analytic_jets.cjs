@@ -96,7 +96,11 @@ const J=(v,x=0,xx=0)=>[v,x,xx],add=(a,b)=>a.map((v,i)=>v+b[i]),sub=(a,b)=>a.map(
 function inv(a){const v=1/a[0],d=-a[1]*v*v;return [v,d,-(a[2]*v+2*a[1]*d)*v];}
 const div=(a,b)=>mul(a,inv(b));
 function sqrt(a){const r=Math.sqrt(a[0]),d=a[1]/(2*r);return [r,d,(a[2]-2*d*d)/(2*r)];}
-function sinc(a){/* Taylor remainder on |a|<=.0406 is below 4e-27 through derivative order two for these observations. */ const u=mul(a,a);let q=J(1/39916800);for(const v of [-1/362880,1/5040,-1/120,1/6,-1])q=add(mul(q,u),J(v));return sc(q,-1);}
+function sinc(a){
+ // Eight even powers suffice for binary64 evaluation on |a|<=.0406, including the two longitudinal derivatives.
+ const u=mul(a,a),coeff=[1];for(let j=1;j<=8;j++)coeff.push(-coeff[j-1]/((2*j)*(2*j+1)));
+ let v=J(coeff[8]);for(let j=7;j>=0;j--)v=add(J(coeff[j]),mul(u,v));return v;
+}
 function physicalJets(D,time){
  const {a,p,pp,ppp,G,rho}=D,k=J(T*a,T*p,T*pp),ell=sc(mul(J(a,p,pp),J(p,pp,ppp)),-T*T),row=timed[time],c=row.c,gen0=generators[time],sn=sinc(sc(k,c)),graph=items.map((_,i)=>sqrt(add(J(1),mul(sc(ell,gen0.slope[i]),sc(ell,gen0.slope[i])))));
  const hD=graph.map((v,i)=>div(mul(sc(ell,gen0.slope[i]),sc(ell,gen0.slope[i])),add(v,J(1)))),rhoD=rho.map((v,i)=>div(J(G[0][i],G[1][i],G[2][i]),add(J(1),v))),base=[],bnode=[];
