@@ -293,3 +293,9 @@ R1153在真实R1151原负K材料圈上构造全部相位的真空间闭曲线，
 完整Run143以新R1152真实R=.95平行壳的一次固定初g启动三家全空间场，末帽/lip不硬钉，只固定真开握和零相。11实际science/params和10controls全绑定；旧窄143完整prepared身份只放前身库存，不混为新输入。全18/9+9/207/21、原和double g、全三Gram/二形、所有角度两唇、.10Dmesh和.865第二法球、碰撞/完整mesh及gzip/plain/vertex身份均保原预算。订正后全管/百万分之一/精化均待实际证明，不由零词几何或准备完成推断。
 
 本条公共Actions真实CLI pull于2026-11-30T10:10:01.949274+00:00至735be5e0f282b9c422b814938237eea3eeeccd75后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 three-ended-exact-scientific-stage-copies — Astra-larger-e4e2a2bf-20261126
+
+Run38完整四字段/16阶段、Run40原7阶段与Run41原5阶段在各自完整终态有逐字对应；40原观察尚缺的3处moments/whole_phase_clouds及41的1处按原时点不取，不补造当时结果。保原JSON数字字词、字段顺序和排版，已实际逆恢复三整MD。仅重复块用可读来源/参数描述替代，主件、真正中途独有信息、所有失败/未返、真输入和父不动；净释放162742B。完整逐件身份与生成式c1ca384982506ccc484cfef23d74a5a18efdf5a1。
+
+本条公共Actions真实CLI pull于2026-11-30T10:14:21.284310+00:00至c733a2efedbb226762f6f0c11948adb1dc855f54后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
