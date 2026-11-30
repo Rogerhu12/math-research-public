@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **普通运输／B–C两零均值面及活动交模真实迹逆** — [R150-appendix-unit211-simple-residual-zero-mean-B-C-symmetry-original-units-and-active-intersection-module.md](results/R150-appendix-unit211-simple-residual-zero-mean-B-C-symmetry-original-units-and-active-intersection-module.md)。未规范原G/迹/真实列置换给C整面，准确仅面内mean单位；保HA平方provenance，以原CRT与confluent基显示τq逆。数学0，不删外部H根或无活动图。
+
 - **完整原相邻jet／P14、H9及D分歧的两整分支** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P14-H9-unit-normal-head-and-D-cusp-original-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-P14-H9-unit-normal-head-and-D-cusp-original-model.md)。ED全误差付法向2×2头，差值对Bézout给κjet·Ddet；真实D子式理想精确，分歧面二三jet行列式为旧单位。两面与nil均保，未声称排空。数学0。
 
 - **完整原低次组合／N2与EB的χ二次及非恒零必要曲线** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-actual-Nsecond-Bmean-quadratic-chi-and-nonzero-base-norm-curve.md)。真N2带N(T1)，全部ε/ζ/Δ/f费用返原；固定四维伴随与S分母给普通H，完整有理点及mod7只证非恒零。数学0；保全15与物理开部，未闭一般3+2。
