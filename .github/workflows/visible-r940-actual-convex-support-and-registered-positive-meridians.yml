@@ -1,0 +1,55 @@
+name: R940 actual certified shoulder and positive meridian updates on the original metric
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940_bernstein_certificates_for_the_full_convex_shoulder_support.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_true_parallel_shoulder_and_full_support_variations.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_positive_meridian_clock_on_the_registered_actual_shell.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_actual_convex_support_and_registered_positive_meridian_steps.py'
+      - '.github/workflows/visible-r940-actual-convex-support-and-registered-positive-meridians.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Recover the actual parent map, accepted physical field, and ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/15368790449/zip > "$RUNNER_TEMP/r940-parent.zip"
+          echo "5fa60ac4368c40bc4f305b021dcc116cb810d98023cc1a773a01d08a69508857  $RUNNER_TEMP/r940-parent.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/r940-parent.zip" -d "$RUNNER_TEMP/r940-parent"
+      - name: Fit the same frozen shape metric on the actual three material grids
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940_actual_convex_support_and_registered_positive_meridian_steps.py
+          "$RUNNER_TEMP/r940-parent" "$RUNNER_TEMP/r940-next"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940-actual-convex-shoulder-and-positive-registered-meridian
+          path: ${{ runner.temp }}/r940-next
+          if-no-files-found: warn
+          retention-days: 7
