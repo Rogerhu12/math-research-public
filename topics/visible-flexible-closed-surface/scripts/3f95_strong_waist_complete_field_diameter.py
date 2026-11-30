@@ -69,27 +69,45 @@ def arc_edges(cuts):
     pre=[I(0)]
     for kind in kinds:pre.append(pre[-1]+allp[kind][-1])
     return allp,kinds,pre
+def read_field(path):
+    with np.load(path,allow_pickle=False) as z:
+        c=z['c']
+        if c.ndim!=4 or c.shape[-1]!=3 or c.shape[2]%2!=1 or c.dtype!=np.float64 or not np.isfinite(c).all():
+            raise ValueError('validated finite real Cartesian sine-cosine coefficient array required')
+        d,n,m=c.shape[0]-1,c.shape[1],(c.shape[2]-1)//2
+        if n<6 or m<1 or d<0:raise ValueError('invalid complete periodic space')
+        if any(key in z for key in ('metric','parent','periodic','spans','modes','time_degree','phase_end')):
+            if (str(z['metric'])!='R395-original-angular-mean' or str(z['parent'])!='13b7ec9a-cooriented'
+                    or not bool(z['periodic']) or float(z['phase_end'])!=np.pi/3
+                    or tuple(int(z[v]) for v in ('spans','modes','time_degree'))!=(n,m,d)):
+                raise ValueError('incompatible metric, chart or time-space metadata')
+    return c,n,m,d
+
 def uq(rad,angular,coeff,expected=DIGEST):
-    c=np.load(coeff,allow_pickle=False)['c'].reshape(4,24,19,3)
+    c,spans,modes,degree=read_field(coeff)
     key=hashlib.sha256(np.asarray(c,dtype='<f8').tobytes()).hexdigest()
     if key!=expected or not np.all(np.isfinite(c)):raise ValueError(('field identity',key,expected))
     if angular%4:raise ValueError('use angular count divisible by 4')
     root=S.F.Bound()
     cuts=sorted({Q(i,rad) for i in range(rad+1)}|{Q(1,6),S.d,Q(1,10),Q(1,4),Q(1,2),Q(3,4),Q(21,100),Q(706,1000),Q(906,1000)})
     ap,kinds,pre=arc_edges(cuts);L=pre[-1]
-    a=ang_grid(angular,9);cc=a[3];ss=a[12];er=a[1];et=a[10]
+    maxmode=max(3,modes)
+    native_angles=ang_grid(angular,maxmode)
+    cc=native_angles[3];ss=native_angles[maxmode+3];er=native_angles[1];et=native_angles[maxmode+1]
+    a=native_angles[:modes+1]+native_angles[maxmode+1:maxmode+modes+1]
     controls=angular_controls(time_ctrl(c,False),a)
     # Exact positivity/partition of the periodic cardinal basis; its first
     # derivative is a convex combination of n times adjacent differences.
-    dctl=24*(controls[np.arange(24)]-controls[np.arange(1,25)%24])
+    dctl=spans*(controls[np.arange(spans)]-controls[np.arange(1,spans+1)%spans])
     lips=I(np.max(absmax(dctl),axis=0));bins=1024
     table=[]
     for i in range(bins+1):
-        ids,ww=weights(Q(i,bins),24)
+        ids,ww=weights(Q(i,bins),spans)
         acc=I(np.zeros_like(controls.l[0]))
         for j,w in zip(ids,ww,strict=True):acc=acc+controls[j]*rat(w)
         table.append(acc)
-    mx=0.;charts=[];fac=I(1)-I(81)*(S.D.PI/rat(Q(angular))).square()/2
+    mx=0.;charts=[];fac=I(1)-I(max(4,modes)**2)*(S.D.PI/rat(Q(angular))).square()/2
+    if fac.l<=0:raise ValueError('angular grid too small for this field')
     for j,kind in enumerate(kinds):
         best=0.;arc=ap[kind]
         for ix,(l,h) in enumerate(zip(cuts,cuts[1:])):
@@ -124,15 +142,15 @@ def uq(rad,angular,coeff,expected=DIGEST):
         u=[Q(0),Q(1,3),Q(2,3)];g=S.physical(I(1),*[S.box(*q) for q in root.enclose(Q(1),Q(1))],True,False)
         axis=g[0]+(-1 if not terminal else 1)*3*rat(S.eps)*g[6]
         # At q=0 only the chosen six periodic controls enter.
-        ids,ws=weights(Q(0),24);tc=time_ctrl(c,terminal);xyz=[]
+        ids,ws=weights(Q(0),spans);tc=time_ctrl(c,terminal);xyz=[]
         for h in u:
-            basis=[I(1)]+[trig(h,k) for k in range(1,10)]+[trig(h,k,False) for k in range(1,10)]
+            basis=[I(1)]+[trig(h,k) for k in range(1,modes+1)]+[trig(h,k,False) for k in range(1,modes+1)]
             ca=angular_controls(tc,basis);dv=sum((rat(w)*ca[i,0] for i,w in zip(ids,ws,strict=True)),I(np.zeros(3)))
             xyz.append(stack([axis*trig(h,1)+dv[0],axis*trig(h,1,False)+dv[1],dv[2]]))
         center=sum(xyz,I(np.zeros(3)))/3
         return (sum((sum((d.square() for d in (p-center)),I(0)) for p in xyz),I(0))/3).sqrt()
     t0,t1=trio(c,False),trio(c,True);material=t0-t1;D=I(2)*I(mx)
-    return dict(field=key,radial=rad,angles=angular,charts=charts,D_upper=float(D.h),
+    return dict(field=key,space=[spans,modes,degree],radial=rad,angles=angular,charts=charts,D_upper=float(D.h),
                 material_lower=float(material.l),material_ratio_lower=float((material/D).l),
                 complete_initial=True,complete_normal_tube=False)
 if __name__=='__main__':
@@ -147,12 +165,22 @@ if __name__=='__main__':
             events=[json.loads(t) for t in stream if t.startswith('{')]
         if not events:raise ValueError('missing current producer events')
         last=events[-1];expected=last.get('field','')
-        if last.get('stage')!='complete-six-chart-terminal' or not re.fullmatch('[a-f0-9]{64}',expected):
+        accepted_key={'complete-six-chart-terminal':'accepted-complete-six-chart-step',
+                      'material-constrained-terminal':'accepted-material-constrained-step'}
+        if last.get('stage') not in accepted_key or not re.fullmatch('[a-f0-9]{64}',expected):
             raise ValueError('no genuine terminal record')
+        start_key={'complete-six-chart-terminal':'complete-six-chart-start',
+                   'material-constrained-terminal':'complete-material-constrained-start'}[last['stage']]
+        starts=[i for i,row in enumerate(events) if row.get('stage')==start_key]
+        if not starts:raise ValueError('missing start of the terminal solve')
+        start=events[starts[-1]]
+        steps=[v for v in events[starts[-1]+1:-1] if v.get('stage')==accepted_key[last['stage']]]
+        if (last.get('accepted')!=len(steps) or [v.get('step') for v in steps]!=list(range(1,len(steps)+1))
+                or (steps[-1] if steps else start).get('field')!=expected):
+            raise ValueError('last accepted field and terminal history disagree')
         with np.load(a.field,allow_pickle=False) as archive:
-            if (str(archive['metric'])!='R395-original-angular-mean' or str(archive['parent'])!='13b7ec9a-cooriented'
-                    or not bool(archive['periodic']) or tuple(int(archive[v]) for v in ('spans','modes','time_degree'))!=(24,9,3)):
-                raise ValueError('current field has wrong metric or space')
+            if not {'metric','parent','periodic','spans','modes','time_degree','phase_end'}<=set(archive.files):
+                raise ValueError('current producer archive lacks space metadata')
     out=uq(a.radial,a.angles,a.field,expected)
     out['historical_4c_equal']=out['field']==DIGEST;print(json.dumps(out),flush=True)
     if not(out['D_upper']<3.70 and out['material_ratio_lower']>.05):raise SystemExit(1)
