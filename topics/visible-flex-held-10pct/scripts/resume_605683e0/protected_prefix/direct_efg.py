@@ -91,14 +91,25 @@ class Whole:
         self.meta,self.obj,self.flow,self.sol,self.core=read_field(args.source.resolve(),args.packet)
         if digest(args.tensor)!=json.loads(args.provenance.read_text())["tensor_sha256"]:
             raise ValueError("Different exact whole field")
-        self.rep=self.prefix.rep;self.alpha=self.prefix.amplitude;self.remcache={}
+        polys,rate,acc,self.cap_H0=raw_cap_polynomials(args.tensor,args.capstate,args.basis)
+        # The native cap contains genuine vertical modes beyond the shoulder's
+        # original velocity truncation. Extend the correction space; never drop them.
+        old_even=len(z["even"]);last=max(int(np.max(z["even"])),args.frequency+1,
+                                       max(m for (axis,m),row in polys.items() if axis==2 and any(row)))
+        last+=last%2
+        z["even"]=np.arange(2,last+1,2)
+        added=len(z["even"])-old_even
+        if added:
+            z["jets"]=np.pad(z["jets"],((0,0),(0,added),(0,0)))
+            z["core_projection"]=np.pad(z["core_projection"],(0,added))
+        self.prefix.P=z["core_projection"]
+        self.rep=SharedJetQuintic(z["knots"],z["jets"]);self.alpha=self.prefix.amplitude;self.remcache={}
         self.odd=z["odd"].astype(int);self.even=z["even"].astype(int)
         self.no=len(self.odd);self.iz=2*self.no;self.n=self.rep.jets.shape[1]
         self.end=self.prefix.end;self.lift_start=.7*self.end;self.lift_width=self.end-self.lift_start
         self.lift_poly=np.array([[0,0,0,10,-15,6],
                                 [0,0,0,-4,7,-3],
                                 [0,0,0,.5,-1,.5]],float)
-        polys,rate,acc,self.cap_H0=raw_cap_polynomials(args.tensor,args.capstate,args.basis)
         tags=[(0,int(m))for m in self.odd]+[(1,int(m))for m in self.odd]+[(2,0)]+[(2,int(m))for m in self.even]
         wanted=np.zeros((3,self.n))
         for j,tag in enumerate(tags):

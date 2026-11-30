@@ -1,4 +1,5 @@
 name: Held10 direct Cartesian whole-metric correction
+# Retain all true native-cap high vertical modes in the independent Cartesian space.
 on:
   workflow_dispatch:
   push:
