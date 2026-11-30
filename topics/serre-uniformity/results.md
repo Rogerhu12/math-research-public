@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原相邻偶窗的常行列式和单整长幂零链（已证明）**：[R1444](results/R1444-original-adjacent-even-window-constant-pencil-and-regular-nilpotent.md)对原Fourier奇窗添一边，以全部binomial核h及简单谱权W_j=W_0(−1)^j binom(2k,j)付det(K_e−λJ_e)=a_0^(2k)。两端±1及Schur静态项保真，K_e⁻¹J_e为单长2k幂零块；K_e⁻¹e末的原归一已锁。原e和e=0时K4正是此逆阵头两槽，双零还迫相邻连续Pf_(k−1)、Pf_(k−2)同零；整窗单位/循环仍未排这两个指定小Pf。
+
 - **同一原分母的全 Tate 首单位与固定射线生成元（已证明必要条件）**：[R1443](results/R1443-original-full-Tate-unit-and-fixed-ray-generators.md)在固定偶r、充分大p时，以JKPSZ负权类群消失和Rubin完整单位指数证明原A高Norm三点包维二非零、C_(2s)圆分线维一非零；完整Robert生成范围降至2p，四个固定α的平滑因子为单位。真实Tate每b≠0层同时消赋值和ζ相位，连通层给F_ic=−2(2^(2s)−1)N(v0)^(-s)C_(2s)，非连通差为零；所有位共用唯一F=b_s A，b_s允许零。任意预先固定m个偶权得真实rank3m，不把全局生成或固定阈值代指定局部非零/增长权阈值；跨正负位分裂约束及p位Γ归一同时保。
 
 - **原 CM 整因子、支持尾/节点框架及源单位 raw 界（已证明）**：[R1442](results/R1442-original-integral-CM-branches-tail-node-line-frame.md)在原full正则环由真CM评价核付u=ε_u D_H的全部p(p−1)条精确Teich线；标准κ1及HS整截断再付−u/D_H=1+δ_u、δ_u∈m^((p−1)e)，仅此源单位的全部node log超出原窗口。实际两CM支V_H=y²−[−3]x²、horizontal ram3/node ram6及零多度twister给e_D=(ηV_H)^(-6maξ)、e_N=x^(-12maξ)、e_D/e_N=(η(v²−[−3]))^(-6maξ)，另一接口仍x^(-12maξ)G(b_lift)²。首p Teich差及node单位保；真实level作用/中心/靶/Ω完整共链仍待，不以affine平均或换frame删它们。

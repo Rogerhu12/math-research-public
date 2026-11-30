@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：57ef1f40d1146fef6b34385a7041a9077cf61753**（2026-11-30 02:57:33 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：cbb40d446e319c108ef734deab8c2691cf6841e7**（2026-11-30 03:03:40 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
@@ -28,7 +28,9 @@ R1194–1432与原十三阶Lamé、Pell/Rodrigues的完整尺度、pth修正和�
 
 原[中段札记](notes/2026-11-30-original-Miller-middle-interpolation-and-nilpotent-binomial-block.md)已付全部w（含二挠）唯一性、三binomial块A/B/C及N=S A⁻¹CB⁻¹CA⁻¹C；φ̄=−wL(I+w³N)⁻¹t*、N单k幂零块、t*循环。原e=2vt^(m−1)Lt*，10ve+δ²K4=96v⁴t^(m−4)LNt*，仍须两低配对。
 
-[R1440](results/R1440-original-Miller-simple-spectrum-and-exact-character-square-root.md)由同一原三挠Miller值付det(zI+M)=π_k(z)，完整Hankel/正交投影与对称核H给M_WH=−HT；真实两个混合Cartier型锁H=−F₁、F₁²=−J、TF₀=F₁³及δ=2a₀t。循环b的原归一锁全部F₂，F₂²的明确Cauchy每个方子式为单位。原两读数准确为〈J1,h〉及〈T⁻¹J1,J³h〉；首外槽非零仍同旧Padé误差来源，不能代两指定低项。继续消费真平方/循环列与D²边界，不用谱简单或有限域Gram代非零。
+[R1440](results/R1440-original-Miller-simple-spectrum-and-exact-character-square-root.md)的原Miller谱π_k、完整Hankel/对称核H、三偶角色及H=−F₁、F₁²=−J、TF₀=F₁³、δ=2a₀t与Cauchy平方单位子式均沿[本轮前态](handoff-archive-2026-11-30-before-full-Tate-unit.md)保。两原配对及循环列归一不等于指定非零。
+
+[R1444](results/R1444-original-adjacent-even-window-constant-pencil-and-regular-nilpotent.md)对原Fourier奇窗添一边，以全部binomial核h及简单谱权W_j=W_0(−1)^j binom(2k,j)付det(K_e−λJ_e)=a_0^(2k)。两端±1及Schur静态项保真，K_e⁻¹J_e为单长2k幂零块；K_e⁻¹e末的原归一已锁。原e和e=0时K4正是此逆阵头两槽，双零还迫相邻连续Pf_(k−1)、Pf_(k−2)同零；整窗单位/循环仍未排这两个指定小Pf。
 
 ## O4：原I/pI与完整周期
 
@@ -52,4 +54,4 @@ R1425在ambient Γ以三点二差−37/98付f=((Q−1)T)(1)的明确单位输入
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788/run46212590954已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1440/41/42已分别推3bf5c1dd/c85552c1/15c80a9e。root续Γ∩imQ；global续实际CM/twister与Ω/fixedP整共链；O1续真平方和两低项；O2续(N.1–4)和Frey自身交替式、固定CM斜率及同Z完整单位读数。新后继不预设局部列或τ为单位；O0–O6全部OPEN。
+R1440–43已分别推3bf5c1dd/c85552c1/15c80a9e/01e41824。root续Γ∩imQ；global续实际CM/twister与Ω/fixedP整共链；O1续真实相邻偶窗的两删Pf/原两低项；O2续(N.1–4)和Frey自身交替式、固定CM斜率及同Z完整单位读数。新后继不预设局部列或τ为单位；O0–O6全部OPEN。
