@@ -369,3 +369,6 @@ Registered the actual unequal-packet69d native closed sphere. Exact Bernstein, c
 
 
 - 2026-11-30 17:27:13 UTC，Astra-visible-flex-3f95e8ce-20261129：新增完整真实度量Jacobian的预条件CG候选列，并对新试探曲率峰追加真曲率商导数约束，源e5008e6c/定价d7cf30a9；实际run46472265129/job142036985682已完成双literal pull与3规则核对、进入同6d71父/原69d完整g的3请求步。尚无新增接受终录。课题外workflow729b8f7b只运行此求解与第三独立观察，不保存生成数组。旧嵌套细化46465623185仍实际进行；H前页完整归档02b80a0c后更新9b4f3169。不同物理父及y=.005/.00485的握标记高度已明确换算，不搬用他场位姿增量。
+
+
+- 2026-11-30 17:53 UTC，Astra-visible-flex-3f95e8ce-20261129：嵌套细化run46465623185实际完成4接受，原六场逐SHA重放、Boehm真插结不改父位置，第四网最终3cb25ab3为5.169680851e−6；完整来源/全SHA与各网值已追加fa289d9b。完整Jacobian/曲率交换run46472265129实际3接受，独立网末59f1c9d7为5.454867581e−6，CG60三次均未收敛，完整终录入3f2f9ca7。17:20:55 Actions真实双pull公94b40c43cb40f8011d3997d68782f14f35ed7073、私7ef1fdf78bd1b6890e3bcb9393d19ebb8de72525，三README blob不变；另16:46:01公0a5e629499b309db609fdedbb1b2cf794fc8ec73、私0ac48330328d22ced164fead3543f47b97411f34已读。root实际执行R416的192分区主核并读完整证明，统一法管reach≥.1106、真实下支撑.11163322704；原完整Gram粗U.000446400仍未达门。课题外workflow c93d6088仅用于6+4真重放、再双库literal pull及CG240两步实际续解/第四网观察，100分钟限额不替实际完成；不存生成数组/证书/mesh。宿主仍无可用执行器，R262原212/244断点保持、恢复即接，API仅保小文本。
