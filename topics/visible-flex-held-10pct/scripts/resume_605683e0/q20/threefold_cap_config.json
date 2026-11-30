@@ -1,0 +1,13 @@
+{
+  "construction": "regular-threefold-pole-v1",
+  "radius": 0.3,
+  "slope": 0.04,
+  "meridian": "w=W*x*(15-24*s+10*s^2), x=r/R, s=x^2",
+  "cut_derivatives": [
+    "-7W/R",
+    "56W/R^2"
+  ],
+  "angular_spacing": 3,
+  "center": "smooth Cartesian origin with threefold symmetry",
+  "source_metric_changed_interior": true
+}

@@ -1,4 +1,4 @@
-name: Held10 physical Cartesian Hermite two-jet seam on the actually coupled q120 cap
+name: Held10 smooth threefold physical disk with original G rim two-jet and true G input
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-regular-cap-Hermite
+  group: held10-605683e0-threefold-physical-pole
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: bd4ac14cf2b999cb33ac20e5f03724dfc5638686
+  RULES_READ: a00982506ba72938e1f9696b29a3e8e063f4af5f
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -43,38 +43,24 @@ jobs:
           python "$DIR/new_metric_restore.py"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: '15373271139'
-          run-id: 46407380323
+          artifact-ids: '15372386100'
+          run-id: 46406506634
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/join
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15372366600'
-          run-id: 46406887770
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/cut
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: '15370794055'
-          run-id: 46404846129
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/joint
-      - name: Match the full physical end two-jet on a cap-side annulus and verify the original metric
+          path: ${{ runner.temp }}/m3-measured-input
+      - name: Solve the genuinely new central disk for all measured threefold physical heights and refine
         run: |
           python - <<'PY'
           import os,sys,subprocess
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);p,=(t/'cut').rglob('cut-cartesian.npz');j,=(t/'join').rglob('verified-join.json')
-          subprocess.run([sys.executable,d/'regular_cap_hermite.py','--join',j.parent,'--port',p.parent,'--joint',t/'joint','--out',t/'collar'],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);p,=(t/'m3-measured-input').rglob('linear-growth.json')
+          subprocess.run([sys.executable,d/'threefold_regular_cap.py','--config',d/'threefold_cap_config.json','--request',p,'--out',t/'threefold-cap'],check=True)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-cap120-Hermite-collar-${{ github.run_id }}-${{ github.run_attempt }}
+          name: held10-G-threefold-regular-disk-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/collar
+            ${{ runner.temp }}/threefold-cap
             ${{ runner.temp }}/new-tail-rules.txt
           retention-days: 7
