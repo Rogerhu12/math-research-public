@@ -127,3 +127,5 @@
 - [R1041 All four moving angular critical values are corrected on every radius of the wide nonlinear shell, with one full-interval remainder estimate](R1041-all-four-angular-critical-values-are-corrected-on-every-radius-of-the-wide-shell.md)：已证明其正文范围，非全任务完成。
 
 - [R1042 The shortened cap gap reverses the Cauchy curvature on a genuine elliptic shoulder of R1035](R1042-the-shortened-cap-gap-reverses-the-Cauchy-curvature-on-a-genuine-elliptic-shoulder.md)：已证明其正文范围，非全任务完成。
+
+- [R1044 Both complete caps bend isometrically and the two nonrigid outside lips admit all original unit meridians](R1044-two-exact-bent-caps-and-all-original-unit-meridians-through-the-nonrigid-outside-lips.md)：已证明其正文范围，非全任务完成。
