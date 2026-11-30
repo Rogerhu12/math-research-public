@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯原二三 jet／HBx0 真 K 位置系数上的首一 b 二次与曲率关系** — [R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md](results/R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md)。真实germ支付σA并恢复活动迹/尺度；P2给EP2/L0单位，P3给首一qb，第二三jet保固定K曲率及全部EN/E2/qb误差；33原源在完整二元环境中精确呈示66列，全部原幅度/支撑仍保。没有反未知头/范数，没有执行消元或宣称图空；全文719行根审，数学0次。
+
 - **实际资源边界／全 B 四源 Sy960 FIRST 的 eta16 前缀** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md)，[完整元数据](notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json)。唯一121.614352463s/return1/内120s TimeoutError/RSS428736KiB，实际仅3记录：原两行/omega与21.077704177s eta维16/e0普通返回；全纯支撑积最小多项式中断。最终B、ell、四源、30列、Sy960及普通尾全部未返冻结；未宣称排空或非空，转新P13/H8原输入。
 
 - **新 FIRST 登记／全位置底环、同三根、倒数首一十次和四真来源的固定 Sy^960** — [完整输入](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542-input.md)，[源码](notes/2026-11-30-three-neighbor-u0-ramification-whole-B-reciprocal-ten-four-original-S960-first-8542.py)。全E8/两eta头/同三根全排序、B≤96与自由十次、全四源30列及唯一Sy960，原Ni/Di、真头/真DEN、一般差幂与零底环独立W普通回填齐。旧1683+596行全审后，834行精确diff全审并两文件文本重建一致；当前0数学次，注册后一次120s/1GiB/135。另将4047/4048完整结论置于results，旧notes链接保留指向。

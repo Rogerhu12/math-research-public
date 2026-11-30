@@ -111,3 +111,9 @@
 - stdout1496B SHA404df48a6a418086f722b553a274f770fa4afe5fb42216138f7b09cddbe106c4；stderr3152B SHA4802282079e81556192d28fbc2f154ae9bd20d255b82da3b1b9f77c7e9f8afb9。只有3数学记录，1.278600246s原两行（110矩阵/6rho桥/已成omegaSHA），21.077704177s eta维16/e0MembershipRank0/relations11/DAG2199，未返回最终B。
 - 准确栈1166 localized_product(B6,SUPPORT)→906 minimal_polynomial→872 A.mul→712 nf→525 coeffs触发120s。全纯位置支撑局部化、ell、四原分子/实际分母、30列、Sy960及全部末普通回填均未返，整尾冻结；没有已识别实现错误，不改算法/资源重跑此目标。源68d22/inputbdc169永久保持实际身份。
 - 根核完整回执并作131行范围稿blob851c9e090a7b7eab2fa0bdecec95e61ce4f4d7f4，metadata455801623b460c1891d73821c9e083087e86e672。本条不再数学执行，不据前缀宣称原图排空/非空。后继改真P13/H8、r4²及共同尺度普通输入；独立整J0静态933+728已根全审，随后新FIRST。
+
+2026-11-30 20:56 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4051纯稿blob449f8dc8dc265b7f414399017df9d79946603423，22276B/719行，SHA256 8a87f74b9cc2fd27cf44b0078165abb45f7e87a72e9a0639b104af32672e82db。根全文审，独立核σA原逆、θA/t/f恢复、EG普通差与实际fhat差、DB三节点Hermite余项、真实P2/P3全部系数。
+- 在当前HBx0真K图，DB=(QC−QA)/z−U/UB，真分母z kAB kRC已付。DB=H(T)(T−B)[L1(T−B)+L0]+完整余式，E2*=2PB L0+A0及原A值给纯位置EP2。真实最高三jet准确P3=(3+6hbα)E2*+2(1−b)α³qb+6hεP(L1−2bαL0)+全RΦ差，qb首一且系数纯位置，未反L1。
+- 根以完整cross-polar BN(e,X)=(2b+1)J(X)+bf XB−bφ(X)/2独核式44。真曲率χB=QB''(B)/α、ηB=α/(hF(B))均由固定K/旧差付款；完整第二三jet与qb,N3普通双向且EN/E2及ζ/余式全保。两f头可整零不反；2b−1只在当前图付款给L1−2bαL0。
+- 实际四列/零列与原m,ρ幅度定义全保；16P+11N+CB+4mean+EZ共33源，首一qb的完整b²/b³/b⁴差给66列呈示。未计算秩/未执行/未声称成员或图空；未将反b等原支撑变成范数逆或全局平坦性。当前继续b=−1真mean/trace与同K四位置全部相容。
