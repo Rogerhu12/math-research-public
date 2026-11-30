@@ -5,7 +5,8 @@ import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 
 if (process.argv.length !== 3) throw new Error('Pass one completed source-binding audit path.');
-const audit = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+import {originalJobCatalog} from './restore_closed_run_job_catalogs.mjs';
+const audit = JSON.parse(originalJobCatalog(fs.readFileSync(process.argv[2])));
 const shared = audit.file_bindings;
 if (shared.schema !== 'completed-source-paths-from-original-files-v1') throw new Error('Unexpected source-binding audit.');
 const source = shared.original_source_manifest;

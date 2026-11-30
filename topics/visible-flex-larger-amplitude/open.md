@@ -113,26 +113,8 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 
 ## 8. 同一厚闭场的真正剩余条件
 
-全t reach≥.1D、同一g全relative Gram≤1e−6、固定源参/全t的实际空间频率时间精化至原容差、多时刻整mesh仍未齐。此前本节的全部论证/输入/数值/失败/未知及原历史链逐字保[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/217de8d693821986be38f6e46f7016c4c1b693c1/topics/visible-flex-larger-amplitude/open.md)；§1–7原字保持，全部results/notes/真输入/父原位，不重做登记结论。
+全t reach≥.1D、同一g全relative Gram≤1e−6、固定源参/全t的实际空间频率时间精化至原容差、多时刻整mesh仍未齐。此前本节和全部旧链逐字保[本次前完整open](https://github.com/Rogerhu12/math-research-public/blob/6f4bfc17a5a90dbf9c71e33655594f54a34ea7ac/topics/visible-flex-larger-amplitude/open.md)（29281B、Git `d07366f59d86c01285870aa4cad1696acc3fbeaf`、SHA256 `10f518caef4c9dec22ce17e37c353e6386822719c507c0fb0ee1f532c63ebbd7`）；§1–7原字保持，原results/notes/完整源参/真父/预算/唯一未知原位。所有局部/全域、有限jet/实宽、条件/已证边界继续按原稿，不重做登记结论。
 
-**R1165原g。** µ2e−5全五图几何整reach≥1/D0<9.90/握≥2/held>1.990/E3，原Gram .016–.038。R1179付det=1及整.9938管，剪切未付。R1181 mixed>.31/κ>1.045已排指定词；R1183全period G/M、双帽/turn真实两jet而径差>8%。R1189真实两过零空间环及外回转不代双内盘功能返回、其余径行或整宏管。
+148/150/151均按自己原g执行完整18训练/9冻结/9refit和207相21整网；151实际run46468074047、三PID2751/2767/2772，stage00全五原GN接受且未用新bundle，尚无谱恢复改善结论。148 cap与其它两家初始target SHA差仍未知，150 signed PID未返责任保原note。134/136退出未知与141 source-only未启动不变。
 
-**R1176原有限g。** 原两±Gauss各>1.83；R1180/1182/原149/R1185同η0全.917管成立、.930有真焦点盒，小正η仅存在邻域。R1186真有限帽全.94管而径差>.61；R1188同像全径配准的面积floor>.055t²。1190真扩张面积根/相对流付det，1192再付终±Gauss量，仍有R1194同帽marks捷径eps>.02。R1194换实际肩只付两整±X带及它们全壳距离，不代Y/四角、新全管/面积。
-
-**新输入及原完整计算。** R1191真曲握包整几何比例齐而任固定g误差>.004；不能精积分坏标号。147全18/9/9与207相21网已返实败，低held下界不否真实held；148与150原完整预算/后缀继续，cap与其它148初target字节差仍未知。任何新run独立源/参冻结，不由准备状态冒实际PID或收敛。
-
-旧全部C²/C³、局部/全域、有限jet/实宽、条件/真实收敛界限及所有源/父/准备/唯一未知保前完整open、HANDOFF历史链及各原稿；只续研究导航。
-
-- R1193真正换整个位置/材料场：六包实际partial moments和纵向正流给全g<.0036，但同场任fixed g仍>.0008；全.1D/宏held/闭握/E3解析均付。真实finite代码须独立测同一场，后继放开全部非握与t0位置，固定独立g，不能只修原inlay硬边。
-
-- R1195完整谱/双signed当前最近点几何恢复不是角度挑样：每训练点2×2全Rayleigh圈、完整仿射oracle及可行dual gap，真候选仍刷新全部有限normal点对。151原预算独立package准备中，原148/150不变，任何改善待真实完整返回。
-
-- 151完整新运行使用原R1165固定g/三家/18训练-9冻结-9refit及207相21整网，保全部原trial与预算，完整谱/双signed局部minimax只在原trial全拒后增加真实候选。完整源参/control已刊并触发，准备状态不冒实run/PID，所有改善待原全过程返回。
-
-- R1196四整交叉带/16个正K角germ与小固定δ整.94管不代全g：异带旧路<2.11对新弦>2.35给eps>.23；换实际角/带端姿继续。
-
-- R1198真预弯新g所有材料路short、完整径/mixed/四带/两帽exact及reach≥1.10；当前像整体面积floor>.15，需改完整曲角实体，不能只重标。
-
-- R1200旧指定腰端姿被真空间geodesic厚弦不等式排；新同g完整非刚腰/两动帽/整1.09管仍有帽间路径floor>.36，需改同场实体而非补旧标号。
-
-- R1197/152冻结独立R1193 g，放开整个非握及实际F0；全Chebyshev常数项与C² ambient/样条空间，真实fixed-g/原全stage精化。位置norm进完整有限凸oracle与真候选filter；目标Gauss/面积相对g而非当前F0。尚无新数值，所有整.1D/全g与持续精化仍需实付。
+R1165原g、R1176有限g及R1191–1200的全部解析几何、全径/mixed/面积/两Gauss/帽距与实际数值界，保前完整open和[逐条索引](results/INDEX-after-R874.md)。R1193解析.141管/宏held与当前任fixed-g误差floor>.0008分清；R1197新152固定独立g，放开全非握和F0，包含实际全谱/双signed/位置norm模型。131前五条已刊，152全包尚未刊/未起；新有限节点envelope不冒连续管或全域metric，所有实际结论待完整返回。
