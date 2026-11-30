@@ -326,3 +326,6 @@
 
 
 **R1084：固定二度对应的任意深未分歧层及整holonomy已证明**：对允许p取D=s²−4·2^(pʲ)，CRT令v_pD=1并保389 split/辅助l inert；真β=(s+f√D_K)/2、(β)=𝔯^(pʲ)且野log单位，故[𝔯]exact order pʲ、Γ未分歧指数e≥j。原Z₀的j位由完整最大序类点首矩读取；每个真实2圈的相对角和为同一单位，无1/pʲ。全φ权类和非零仍缺，普通全起点graph迹不能替代。 [完整证明](results/R1084-fixed-degree-two-unramified-depth-and-holonomy.md)。
+
+
+**R1081：E57原包真自反及完整第二物理窗已证明**：3、19的两个j符号抵消、7真δ线给Θ#=Θ=(g+g⁻¹−2)Ξ，原首矩无条件零；bad Θ²∈I⁶遂给原次矩v≥ceil(b/2)，加强此前2b/5界。真2三邻Hecke给第二窗乘子−1+[r]+[r]⁻¹，aug1且保两q轴。3/19传输的20通道全有非零局部系数，16个order20全可存正号，不能只保四个quartic。未证明原次矩非零。 [完整证明](results/R1081-e57-exact-symmetry-and-second-physical-window.md)。

@@ -15,9 +15,9 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 79465827a48d994cc3dab9f5db9757f26d4dbcdf；私库 04ac72d229c679714ca63ee9e2bd70538ee76191；2026-11-30 03:07:50 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 8a242842a5d63d4e6baf50f91751ba859189053c；私库 36ee679eef7d7b8ec261dcd90266b509c34c26d0；2026-11-30 03:09:45 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 03:06:48 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 03:09:19 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
@@ -26,7 +26,7 @@ API读取（非pull）：公开 79465827a48d994cc3dab9f5db9757f26d4dbcdf；私�
 
 ### R1081：固定CM输入
 前H逐字保全部固定E78400v1 rank2/B3136d1 rank0、16中心、全Fay144角/不本原层/混合补偿。A*=−192A8≠0、C₁=C₁⁄₈=q(q+1)A*/8；第二Fay只是Fourier对偶，未给原S₂非零。split定四元2/5/7父点及完整Euler只控Θ²，不能同阶开根。
-[固定E57单3邻](results/R1081-fixed-e57-single-three-neighbour-and-integral-square.md)显式2下降付rank≥2，A=E0^-19 rank1；原3四角只有二次留下，bad Θ²∈I⁶。新真自反二窗待根发表。
+[固定E57单3邻](results/R1081-fixed-e57-single-three-neighbour-and-integral-square.md)显式2下降付rank≥2，A=E0^-19 rank1；原3四角只有二次留下，bad Θ²∈I⁶。[真自反/二窗](results/R1081-e57-exact-symmetry-and-second-physical-window.md)已核：Θ#=Θ=(g+g⁻¹−2)Ξ，首矩无条件零，bad次矩v≥ceil(b/2)。三真2边的第二窗=(-1+[r]+[r]⁻¹)Θ，aug1单位；原两q轴全保。3/19全部20通道均有非零局部系数，其中16个order20正号不能删。仍缺原次矩非零。
 [K19真Heegner四邻](results/R1081-e57-actual-heegner-tetrad-and-complete-split-trace.md)付19形式群非零e≥360及20杀全挠、两个原quartic横向独立、同q全norm为(aq∓2)单位×固定点。
 [双导数/Miller](results/R1081-e57-two-horizontal-derivatives-and-fixed-miller-function.md)付实际L−19环类域Fp[G]²注入/rank≥2pᵇ/本原D₂；K−7与L−19两p塔反演不交。全signed-pair Fₙ在Q√57、Cₙ∈Q√−399非根单位；moving Weil导数角色χ−7，完整零点评价1。仍未接原K−7Θ；tame projector会杀新增非零，不可借同q或新角色替原源。
 
