@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整Φ0／三个真实mean排除整个B梯度和头Σ0与全图Gram恢复** — [R150-appendix-unit211-marked-cubic-entire-zero-entire-B-gradient-sum-head-exclusion-by-three-original-means.md](results/R150-appendix-unit211-marked-cubic-entire-zero-entire-B-gradient-sum-head-exclusion-by-three-original-means.md)。真实归一Gram的三原mean以显示普通链给26624，Σ全图付；只用Σ/Hg/c/d恢复内部q/r/t及实际J位置相容，所有未知消元头与其它原条件保。纯手证明。
+
 - **整Φ0／原B梯度两个仿射头的共同零面排除与真实位置双图** — [R150-appendix-unit211-marked-cubic-entire-zero-B-gradient-two-affine-heads-joint-exclusion-and-actual-position-cover.md](results/R150-appendix-unit211-marked-cubic-entire-zero-B-gradient-two-affine-heads-joint-exclusion-and-actual-position-cover.md)。真实J仿射恢复的两个头准确生成(κ,Σ)模原理想；完整Σ条件逆及矩/N误差给普通常数1080288，保两真实开图与全部其它原源。非单头全局逆；纯手证明。
 
 - **整κjet的K0／W=x²z的全基双首一初始free4与八原值32列** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-K-zero-global-initial-free-four-positive-xW-and-eight-original-sources.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-K-zero-global-initial-free-four-positive-xW-and-eight-original-sources.md)。旧单位坐标正乘产生第二真首一，完整定义差/DE/DF/正反原源及八值差幂保；全n初始四基与32列为真模呈示，实际支持不迁为Norm或全基自由/统一幂，数学0。

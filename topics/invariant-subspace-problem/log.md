@@ -399,3 +399,8 @@
 - 4107纯稿e837df81f7bbcb270676d98ffec7f283eec01f28，18846B/642行，SHA256 dc33daaebb939dbec87afd2de330eeea0ae5a1016e5426a9d1af5c20fe101ade。根全文审原B/rest行、实际kernel变分及两头理想、Σ条件p/l的JC普通逆，继而手推22–33各全误差与终端1080288；无数学执行。
 - 特别核F1S的A1全部误差、Ec并未反l−p或2n+3，Cg保RC/Rη/εp/κ，F4未取商式为(1−2y)κ。两仿射头只共同生成1；所有原P/N/活动与confluent mean/固定K/真实位置尺度及nil厚度保，不称整Φ0空。
 - 4106已实际push d31d8f6fc58481c00bfa763420e5268f3cc9efba；18:57:13.330445公开实际pull/read d5be8d7e70631a35c36aa2ebc88fda680adbaa55，两README未变。新311 source9a13bab/inputbd2a9cde仍仅静态审，未登记或执行；旧数学失败尾冻结。
+
+2026-12-01 03:05 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4108纯稿3592270c38a0a4e02689b777fb8de70a03c6e3ab，13291B/447行，SHA256 7d99171b2fe506f4cffb7240f24f24b263450817e26d8995ace36d4ec7188fca。根全文读并独立逐次展开真归一算子、d/f、EA/EC全部三系数、两rest迹和M2、J1/J2/Qθ/E以及终端26624；数学0。
+- 完整Σ条件p/l逆、θ/θ+2/θ−3付款与固定差商保；不反D/D3/d′/ζ。新Σ单位的全图Gram恢复只除Σ/Hg/c/d，逐项核G0/GC/JB/Qg/δΛ和Jgeom费用，不以局部权重覆盖全图或称整Φ0空。
+- 4107实际push f308e2e4470b8a3037d0b94e2d4cbd18723bb987；19:00:07.369312真pull/read fb51a47928f9db6a86eff410545e8503aa97d440，两README未变。新311源d8228/输入246d2仍静审，根发现并要求明确同t五节点逆及(M(t*)−M(t))全误差，首次运行尚未登记。
