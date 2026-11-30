@@ -137,3 +137,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：全X[p²]真实轨corestriction（含非primitive inverse权pλ）给全域二阶类，其归约严格等于完整N_[p]B低矩，保同q精确p²阶及同study第二局部Kummer读取。参考格β_X全域消，物理β_h仅余c_h cup Z^N；每个非零额外good残数必须完全split CM第二分点，全部原标与pushforward保留。 [完整证明](results/R1082-the-actual-second-division-orbit-norm-lift-and-remaining-weight-four-obstruction.md)。
 
 已证明：同一全split transvection源在新圈仅送阶p惯性的真实近邻循环域上，faithful π-Sel和实际character点付顶分量Sha=0及(u−1)w′点性；原正类在每p^h层的限制却精确保留p^(h−1)阶。完整低根系数即剩余usual非点，保真实域交接p和全部精度成本。 [完整证明](results/R1084-the-actual-order-p-neighbor-and-exact-surviving-usual-class.md)。
+
+已证明：原全split transvection源经cor_U/C0得到真正完整usual类，覆盖每个旧R1子集及每阶faithful父类；真实π_i两次、完整低根反演与WC降m精度证明(s−1)A0成点及A0 usual。它在新增r整local零，norm为单位原X1；没有偷换原顺序或把原α宣为全U usual。 [完整证明](results/R1084-the-complete-first-axis-usual-source-from-a-split-transvection.md)。
