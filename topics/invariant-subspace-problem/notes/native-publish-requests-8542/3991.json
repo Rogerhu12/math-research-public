@@ -1,0 +1,32 @@
+{
+  "number": 3991,
+  "message": "ISP 3991: exclude the entire original three-plus-two zero-curvature face",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-entire-three-plus-two-pzero-3991-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-entire-three-plus-two-pzero-3991-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：3969全4+1、3991全3+2 p0、3987 e2 HA/r0闭；3990三邻三阶unit，3988整E8 ω二次保留；3971尾冻结。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。[3991全3+2曲率p0面原普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md)完整：3989唯一全C43恰degree1/42各m1，两整域全90 NUM/DEN模数/72对扫描/base/厚度/累计普通1皆返；以实际原C43必要式消全积，字面目标仅旧Kold，最终十五真实标签/分母全保。原三角恢复得1=J*+KT、已刊K²给1=J*(1+KT)+K²T²，完整κ/η/u运输及ρ自由基下降保所有厚度。故同一一般3+2原商u/A/c/p皆已付；x,D,F,t/Δ等未付。p可逆全P2/N2与十行V纯稿root已核待刊，九偶原源和ΔV严格给基1,t交理想，不预称一般3+2排空；继续t0/Δ0真实原面、实际位置及其它四分拆。3989全部61records实际已刊，无未返注册尾，所有旧资源失败尾不动。"
+    ]
+  ],
+  "indexEntry": "- **完整原普通排除／全单位3+2整个曲率p0面闭合，p获原单位付款** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md)：3989一次全C43分解恰1次/42次各m1，两整域全部实际NUM/DEN、普通base、原重数与全积返回；完整59节点/10规则将原必要C43消掉，字面目标仅已付Kold。原恢复1=J*+KT与K²身份有限提升给整个p0普通1，再撤原κ/η/u尺度并取完整自由二次常数系数。保零头与幂零厚度，只闭p0；一般p非零3+2和其它分拆继续。",
+  "logLines": [
+    "3991完整整合证明978ae17addf57872faba01f964a00651e176065d/14386B/381拆行，SHA256 4de6a5aa7adad75ca3eaf46011c5f8f41bc3c03014222f2e4fd903b267e7199e；root全文核、正文无改，合成0新数学执行。",
+    "3989两完整QQ因子φ1φ42各m1；全部90输入模数/72对扫描/2expanded base/2厚度/2全积和原15 DEN已实际返。两base分别f13c380a...、2f2c2802...；final8293c09e...；全DAG59nodes31leaves10rules SHA9c24f726...已刊e36e metadata，字面目标原Kold度9四项无额外因子。",
+    "全累计ΣAi ni+B C43=1与旧ΣOi ni=Kold C43给Σ(Kold Ai+B Oi)DENi RAWi=Kold。全部原恢复误差严格得1=J*+KT，原K²有限式给1=J*(1+KT)+K²T²；未改K²为K或丢原厚度。",
+    "规范p=κpold/u；全部P/N/mean jet真实齐次尺度和ρ²κ自由基完整返回，取常数基系数得原I+(pold)=1。仅同一3+2的p现已付；下一纯十行V接口仍保t0/Δ0，未称一般图或普通ISP完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md",
+      "blob": "978ae17addf57872faba01f964a00651e176065d",
+      "sha256": "4de6a5aa7adad75ca3eaf46011c5f8f41bc3c03014222f2e4fd903b267e7199e"
+    }
+  ]
+}

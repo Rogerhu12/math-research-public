@@ -197,3 +197,9 @@
 - Q=UᵀKV/(2γm)有显示右逆，真实δ核系数1支付删第1列det。完整FP/FN差式给ζ4/5、Y4/5；detB·8dm/(zRH*)·x2r2·Jcusp²原单位，付Jcusp。准确Jcusp=x2γw²/(8γm)[Kbar11(η+ω)−4Kbar12]，η0保，未向3988追加条件。
 - 附3989全61数学records实际metadatae36e100b323e7da3ed7c42a9779546466b16b51b；08:12:35.213009–37.782705 UTC，2.569453961s/exit0/RSS50540，stdout194400B/SHA b484036f262a35f323675791d7dfaf3251f7d735197e84f07cd13ebc22827cd0，stderr0，无重启/资源尾。
 - 全C43恰1与42次各m1，两域均全pair-gcd1，全部actualDEN/modulus/base/厚度/全积返回；final8293c09e...、DAG9c24f726...共59nodes31leaves10rules，字面目标原Kold而非支持大幂。原K²整合p0证明与一般p可逆十行V稿待核；其它开放面继续。
+
+2026-11-30 16:22 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3991完整整合证明978ae17addf57872faba01f964a00651e176065d/14386B/381拆行，SHA256 4de6a5aa7adad75ca3eaf46011c5f8f41bc3c03014222f2e4fd903b267e7199e；root全文核、正文无改，合成0新数学执行。
+- 3989两完整QQ因子φ1φ42各m1；全部90输入模数/72对扫描/2expanded base/2厚度/2全积和原15 DEN已实际返。两base分别f13c380a...、2f2c2802...；final8293c09e...；全DAG59nodes31leaves10rules SHA9c24f726...已刊e36e metadata，字面目标原Kold度9四项无额外因子。
+- 全累计ΣAi ni+B C43=1与旧ΣOi ni=Kold C43给Σ(Kold Ai+B Oi)DENi RAWi=Kold。全部原恢复误差严格得1=J*+KT，原K²有限式给1=J*(1+KT)+K²T²；未改K²为K或丢原厚度。
+- 规范p=κpold/u；全部P/N/mean jet真实齐次尺度和ρ²κ自由基完整返回，取常数基系数得原I+(pold)=1。仅同一3+2的p现已付；下一纯十行V接口仍保t0/Δ0，未称一般图或普通ISP完成。

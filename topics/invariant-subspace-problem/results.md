@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整原普通排除／全单位3+2整个曲率p0面闭合，p获原单位付款** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-curvature-zero-C43-all-fields-original-ordinary-exclusion.md)：3989一次全C43分解恰1次/42次各m1，两整域全部实际NUM/DEN、普通base、原重数与全积返回；完整59节点/10规则将原必要C43消掉，字面目标仅已付Kold。原恢复1=J*+KT与K²身份有限提升给整个p0普通1，再撤原κ/η/u尺度并取完整自由二次常数系数。保零头与幂零厚度，只闭p0；一般p非零3+2和其它分拆继续。
+
 - **完整纯原单位付款／三邻u0真实分歧面三阶行列式与线性位置头** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-third-jet-determinant-and-linear-position-unit.md)：完整P/H四五阶含误差配方，五极式满射右逆与真实中心核给删列单位det；精确因式付(x2r3−x3r2)²再付Jcusp，尺度恒等式付Kbar11(η+ω)−4Kbar12。保η0/所有原位置厚度，不外推任意候选两行；0数学执行。附3989全C43两域完整普通1实际metadata，等待原K²整合排除稿。
 
 - **唯一新目标登记／3+2曲率零面C43全部QQ域、九真实V行及原重数普通1** — [完整输入](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first-input.md)；[完整源码](notes/R150-three-plus-two-pzero-C43-all-fields-nine-linear-full-fifteen-ordinary-first.py)。source1789行/input428行全文静审，0预执行；成功旧C43仅在同新预算内构造必要输入，一次全部QQfactor，逐整域保45实际NUM/DEN余商和全36对，唯一普通1目标；必要时固定H^deg(g)几何和，不选D/V根。成功base必须实际清模数，随后全部原重数/累计DAG/原K²层。附3988E8完整实际metadata：整八维ω二次、固定h²非零余式，分歧面未闭。
