@@ -16,7 +16,7 @@ SOURCES={
  "3f95_strong_shortened_continuation":"a5df3a48c95115336abff3e671872957573ee33f63cdb853f42e77a7de202345",
  "3f95_strong_99958_sobolev_continuation":"c0a95ad6ea047c631994ae3978a13f0068307e3fd3646a0976e43f5ba5474cfc",
  "3f95_strong_original_collar_receipt":"eba5dad143e8001383c80f9bd25e1556eca1d1a3142c7d9e70eab6a7fc20307e",
- "3f95_strong_actual_short_arm_model":"98e1920796f0079042f417c6a247f74e5be13f1e96b1db389ffdb5b892b91501",
+ "3f95_strong_actual_short_arm_model":"13ad08d7026a734c846d7fa6261bb1a3d6c75288ad6f5ab205b70c0c1dadf192",
  "3f95_strong_99958_outer_position":"036872aee0f71736fb31b30c85757114b48c62a38dd3e04675101566937cb000",
  "3f95_strong_terminal_horizontal_positions":"4253fda39f878a5bfdd9f9496568f49961676e9209943e6688660e030bf6addf",
  "3f95_strong_99958_reference_transplant":"b6f4cc95315efe083c29f0875aa80d838a4f7f6787da10d732512a3d97d923f1",
@@ -193,10 +193,22 @@ def main(o):
     if digest(inp.collar)==load("3f95_strong_original_collar_receipt").COLLAR and not collar_receipt.is_file():
         load("3f95_strong_original_collar_receipt").restore(o.log,inp.collar,collar_receipt)
     spec,checks,_,_=mount.physical_binding(R,S,oldmeta,files,folder,collar_receipt if collar_receipt.is_file() else None)
+    # The archived 7446 emitted its verified inputs using the previous byte
+    # version of this consumer.  The sole source change applies the already
+    # specified replacement when compiling the proof function.  Authenticate
+    # that exact one-line delta before comparing any historical inputs.
+    inserted="    body=body.replace(old,new)\n"
+    actual_body=Path(mount.__file__).read_text()
+    original_consumer="98e1920796f0079042f417c6a247f74e5be13f1e96b1db389ffdb5b892b91501"
+    if (actual_body.count(inserted)!=1 or
+        hashlib.sha256(actual_body.replace(inserted,"").encode()).hexdigest()!=original_consumer or
+        checks["source"]!=SOURCES["3f95_strong_actual_short_arm_model"]):
+        raise ValueError("The historical mounting verifier differs beyond the one receipt composition repair")
+    historical_checks=dict(checks,source=original_consumer)
     mount.mount(R,spec,checks)
     first_family=R.family_id(S,inp,inp.physical)
     match=(T.first==digest(inp.physical) and T.certs[T.first]["complete_family"]==first_family and
-           T.mount==json.loads(json.dumps(dict(stage="actual-short-arm-complete-material-input",**checks),allow_nan=False)))
+           T.mount==json.loads(json.dumps(dict(stage="actual-short-arm-complete-material-input",**historical_checks),allow_nan=False)))
     out=[];reason=None
     if match:
         try:

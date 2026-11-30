@@ -109,6 +109,7 @@ def mount(R,spec,checks):
     old="report.update(reduced_arm_proof_source=digest(__file__),"
     new="report.update(actual_mounted_input=mount_checks,actual_mount_source=mount_checks['source'],reduced_arm_proof_source=digest(__file__),"
     if body.count(old)!=1:raise ArithmeticError("Changed final short-arm certificate composition")
+    body=body.replace(old,new)
     env=dict(R.__dict__,mount_checks=checks)
     exec(compile(body,R.__file__,"exec"),env)
     R.certify=env["certify"]
