@@ -11,7 +11,7 @@ from r935_static_annulus_physical_shell_and_all_relative_cap_angles import Close
 
 
 def clean(x):
-    if isinstance(x,(np.integer,np.floating)):return x.item()
+    if isinstance(x,(np.integer,np.floating,np.bool_)):return x.item()
     if isinstance(x,np.ndarray):return x.tolist()
     raise TypeError(type(x).__name__)
 

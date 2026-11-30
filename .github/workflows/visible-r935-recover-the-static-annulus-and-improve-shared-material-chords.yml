@@ -1,0 +1,53 @@
+name: R935 recover the static annulus and improve the chords of identical material pairs
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visible-r935-recover-the-static-annulus-and-improve-shared-material-chords.yml','topics/visible-flex-new-mechanism/computations/run-r935-improve-the-retained-static-annulus-with-shared-material-chords.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 64
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-free-rotational-profile-with-two-real-planar-ports-and-full-material-motion.json
+            /topics/visible-flex-new-mechanism/computations/run-r935-improve-the-retained-static-annulus-with-shared-material-chords.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the original numeric dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Download the official retained artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o parent.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15429053695/zip"
+      - name: Record the independent measures on the retained 25-step shape
+        run: |
+          python "$PROJECT/scripts/r935_recover_only_the_missing_independent_observation_on_the_retained_static_annulus.py" --archive parent.zip --config "$PROJECT/computations/run-r935-free-rotational-profile-with-two-real-planar-ports-and-full-material-motion.json" --digest 9c209cc7cb7f03b91e363a4a69b5c504953d95c0005b2644f4d375fcb2583653 --target 2192937abe8a5decdee767f109ad73aae6b213261fc774903b391692544d609e --output recovered
+      - name: Change the retained body with both real chord endpoints and the same frozen metric
+        run: |
+          python "$PROJECT/scripts/r935_repair_the_retained_static_annulus_on_the_same_material_with_two_phase_chords.py" --parent recovered/retained.json --original "$PROJECT/computations/run-r935-free-rotational-profile-with-two-real-planar-ports-and-full-material-motion.json" --config "$PROJECT/computations/run-r935-improve-the-retained-static-annulus-with-shared-material-chords.json" --output refined
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: retained-static-annulus-with-shared-material-chords
+          path: |
+            recovered/
+            refined/
+          retention-days: 7

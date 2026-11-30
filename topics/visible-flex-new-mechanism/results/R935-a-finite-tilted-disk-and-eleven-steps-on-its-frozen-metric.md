@@ -1,0 +1,7 @@
+# R935. A finite tilted disk, 14 co-design steps and 11 steps on its frozen metric
+
+Run 46525451241 selected an actual annulus and changed its three radial metric functions together with its spatial shape in 14 accepted steps. It then froze the descriptor with SHA-256 `2192937abe8a5decdee767f109ad73aae6b213261fc774903b391692544d609e` and accepted 11 further physical changes on that single metric. At freezing the inclination was 1.07574133 and the inner centre was approximately (0.12633161, 0.00571885, 0.31206672).
+
+The final two training observations gave Gram peaks 0.81374997 and 0.83958105, curvature products 33.66985 and 20.67778, signed squared ball margins −0.26565968 and −0.26512188, and material lower estimates 0.28515276 and 0.28205792 times the corresponding sampled diameters. The final independent report failed to serialize because a NumPy Boolean was passed to the previous JSON encoder. The last complete training checkpoint and all three physical meshes were uploaded. The actual elapsed science beyond the last saved ledger is unknown. The new reader restores the frozen descriptor and the last accepted controls and computes only the missing independent observations, with their own expense.
+
+Job 142225131558, commit `42dfa2e8552a966901e74102c44ba1a15399097a`, ended in failure at 22:19:26 UTC on 2026-11-30. Artifact 15429053695 contains 914,151 bytes and has SHA-256 `9c209cc7cb7f03b91e363a4a69b5c504953d95c0005b2644f4d375fcb2583653`. [Official run](https://github.com/Rogerhu12/math-research-public/actions/runs/46525451241)

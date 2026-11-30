@@ -667,3 +667,6 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [B单H真新增1](notes/2026-11-30-r940b11-one-closed-mean-field-update-on-the-second-physical-path.md)后五源接真实两九帧；[全S²共形材料流、面积居中及任意近等距登记定量界](results/R940B11-whole-sphere-material-registration-by-conformal-transport-and-area-centering.md)，全XYZ/全物理继续。
 
 - [B完整材料球坐标比较与首次cos二迹中断](notes/2026-11-30-r940b11-material-sphere-coordinate-check-and-first-cosine-jet-interruption.md)：0新proposal；已付六迹保存，纠错后直接续实算。
+
+- [R935真实25态与11步冻结材料修形](results/R935-a-finite-tilted-disk-and-eleven-steps-on-its-frozen-metric.md)：独网序列化失败与真实保存状态；九源同g续接。
+- [同一对材料标签在多时相的厚曲面弦界](results/R935-the-same-material-chord-at-several-times-on-a-thick-closed-surface.md)：完整reach/内距必要界、两腿与径的联合方向，不替全Gram和球检验。
