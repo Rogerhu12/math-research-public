@@ -1,4 +1,4 @@
-name: 3f95 strong real numerical import and API smoke
+name: 3f95 actual shortened-arm complete-family geometry assembly
 on:
   push:
     branches: [main]
@@ -32,7 +32,7 @@ jobs:
           git diff --exit-code f2baebf2787adcc47a9191031b42c109897729ac HEAD -- README.md "$topic/README.md"
           git rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
           mkdir "$RUNNER_TEMP/strong-closest-frozen"
-          git archive 7be8c99ac634efa257189b8427cb70dc0ea68c2d "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
+          git archive 2824240525c909c69daacca4fc25f00557c0800d "$topic" | tar -xC "$RUNNER_TEMP/strong-closest-frozen"
       - name: Pull private main and check its current rules
         shell: bash
         env:
@@ -41,7 +41,7 @@ jobs:
           set -euo pipefail
           if test -z "$PRIVATE_READ_TOKEN"; then
             echo "MR_TOKEN is unavailable; private literal pull has not occurred."
-            exit 0
+            exit 1
           fi
           credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
           git -c credential.helper="$credential" clone --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research.git "$RUNNER_TEMP/strong-closest-private"
@@ -67,21 +67,10 @@ jobs:
           git show efc44bdf86c736c2e2bda2fa280f9c7bf6d07681:topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py > "$RUNNER_TEMP/legacy_curvature.py"
           git show 5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b:topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_frame.py > "$RUNNER_TEMP/frame5af.py"
           python -m py_compile "$S/3f95_strong_99958_adaptive_production.py" "$S/3f95_strong_99958_current_geometry.py" "$S/3f95_strong_99958_signed_trial_step.py" "$S/3f95_strong_99958_two_rim_shape.py" "$S/3f95_strong_99958_marked_distances.py" "$S/3f95_strong_99958_directed_meridian.py" "$S/3f95_strong_99958_boundary_energies.py" "$S/3f95_strong_99958_resume_joint.py" "$S/3f95_strong_99958_fixed_chart_step.py" "$S/3f95_strong_99958_schur_exchange.py" "$S/3f95_strong_99958_joint_schur.py" "$S/3f95_strong_99958_replay.py" "$S/3f95_strong_99958_frame.py" "$S/3f95_r262_full_gram_frame.py"
-      - name: Exercise actual exterior displacement and exact seed-reference transfer
-        id: outer
-        continue-on-error: true
+      - name: Check the new complete-family geometry assembly on the actual runtimes
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_99958_outer_position.py" --fixture
-      - name: Exercise full marked tangential and normal strain with actual inverse-chart projection
-        id: coupled
-        continue-on-error: true
-        run: |
-          set -euo pipefail
-          S="$RUNNER_TEMP/strong-closest-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_strong_99958_marked_coupled_strain.py" --fixture
-      - name: Require both independent real physical operator fixtures to pass
-        run: |
-          test "${{ steps.outer.outcome }}" = success
-          test "${{ steps.coupled.outcome }}" = success
+          python -m py_compile "$S/3f95_strong_reduced_arm_geometry.py" "$S/3f95_strong_reduced_arm_meshes.py" "$S/3f95_strong_99958_whole_history.py"
+          node --check "$S/3f95_strong_reduced_rigid_arms.cjs"
+          python -u "$S/3f95_strong_reduced_arm_geometry.py" --fixture
