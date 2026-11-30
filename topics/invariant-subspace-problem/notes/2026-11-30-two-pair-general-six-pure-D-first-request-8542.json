@@ -1,0 +1,22 @@
+{
+  "invocation": "ISP-8542-20261130-two-pair-general-six-pure-D-3897-first",
+  "stem": "2026-11-30-unit-four-unique-two-pair-general-six-original-pure-D-cover-first-8542",
+  "sourceBlob": "eeec94dc2cb826ae3f061416e986f70babd530cc",
+  "sourceBytes": 35389,
+  "sourceSha256": "b9a3273a3ac825f386fa808a860e6d80b3ef136f082614a3edff1cacdd2a53f3",
+  "inputBlob": "b57f20de1dcf53fd835ed262c8d2117feb6f6ca0",
+  "inputBytes": 14472,
+  "inputSha256": "ff80d1c49da4a4a2a66a5b1c7ca4c2471ea01f37f7aa61535a0afe642f6600ca",
+  "sourceMathematicalRunsBeforeRegistration": 0,
+  "staticASTTopLevelNodes": 261,
+  "innerWallLimitSeconds": 120,
+  "addressSpaceLimitBytes": 1073741824,
+  "outerWallLimitSeconds": 135,
+  "python": "3.12.14",
+  "pythonFlint": "0.9.0",
+  "target": "all six actual epsilon-plus sources before a fixed QQ(D)[s] return; ordinary pure-D necessary cover or entire unpaid gcd; no factor or field tail",
+  "readRules": {
+    "root": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "topic": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+  }
+}

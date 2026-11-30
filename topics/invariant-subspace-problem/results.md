@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **全新首次预登记／唯一2+2一般图全部六原来源及普通纯D覆盖** — [2026-11-30-unit-four-unique-two-pair-general-six-original-pure-D-cover-first-8542-input.md](notes/2026-11-30-unit-four-unique-two-pair-general-six-original-pure-D-cover-first-8542-input.md)：sourceeeec94/35389B/SHAb9a3273a，inputb57f20/14472B/SHAff80d1c4，AST261且数学0。固定ε+真4权、全G/P/N和15原DAG，全部六值先成；真实n_i逆/Λ两桥与所有旧单位来源保。固定QQ(D)[s]全六Bézout后清实际D分母、全six common、actualden普通返，止于必要纯D或整未付gcd。120s/1GiB/135，不预报空性、无因子/域尾。
+
 - **完整纯证明／原Haar及实际子商对分数Volterra的双向全部有界交织为零** — [R12-appendix-superfactorial-Haar-powers-and-two-way-fractional-Volterra-intertwiner-exclusion.md](results/R12-appendix-superfactorial-Haar-powers-and-two-way-fractional-Volterra-intertwiner-exclusion.md)：d80de11e/10922B/SHA9c78d803，0数学。原权与真实dyadic公式付所有整数幂exp(−cn⁴+O(n))，保解析函数/闭不变子商；复L1密度的Cauchy变换/Poisson跳跃证明零指数矩只能零。Vα^n1及反射伴随给双向全部有界Hom=0，不需拟亲和/紧性。允许相似直和与有界整数根；不排一般外部闭图或完成ISP。
 
 - **全新首次预登记／unit211四重ruling固定K全16位置与32列唯一1** — [2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md](notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md)：source1bc941/20522B/SHAf57a1c3f，input786679/14906B/SHA9436ce9f。固定原K及五系数图Cramer、六次判别式普通DAG；h/D两种子乘完整16基，保Ξ全部根/重数，唯一QQ目标1须字面返Ξ/qR/h/D再返Ξ/h/h′/D。120s/1GiB/135，首次前0数学；原未执行稿只改计时/输出，未知目标不预报。

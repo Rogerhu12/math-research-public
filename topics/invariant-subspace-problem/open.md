@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-Volterra-intertwiner-exclusion-3896-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-two-pair-general-six-first-3897-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；一般n完整原源、已闭n0/D³4及2+2原共轭保索引。已登记[unit211四重ruling全16位置首次](notes/2026-11-30-unit211-one-four-quadruple-ruling-fixed-K-sixteen-dimensional-position-first-8542-input.md)：h与新固定K四余子式向量之判别式，先齐备全32列再唯一目标1；全Ξ重数/qR普通返h′，五活动系数图Cramer/六次差商回原。120s/1GiB/135，尚无实测结论；三其它接触层与Q(E)非零保。续全六源/一般n余式。
+1. rankH4余211/1⁴；一般n原模型/已闭n0与D³4/块共轭保索引；四重K16已实测全32列与两普通1，完整证书随后登记。已登记[唯一2+2全六真实源首次](notes/2026-11-30-unit-four-unique-two-pair-general-six-original-pure-D-cover-first-8542-input.md)：真四权/完整G/P/N、15原DAG/定义、实际ni逆和Λ桥先齐，再固定六序QQ(D)[s]；最终实际D分母及全six common返普通覆盖，未知D头或整gcd保。120s/1GiB/135，只此目标无因子/域尾。续一般n余式及unit211其余接触。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
