@@ -8,9 +8,9 @@ from unit_tangent_rings import TangentRing,correction,phase,primitive
 
 
 class UnitTangentFlow:
-    def __init__(self,obj,N):
-        self.obj=obj;self.f=obj.flow(0.);self.ring=TangentRing(obj.M,N)
-        self.m=obj.M;self.key=None;self.stored=None
+    def __init__(self,obj,N,modes=None):
+        self.obj=obj;self.f=obj.flow(0.);self.m=obj.M if modes is None else int(modes)
+        self.ring=TangentRing(self.m,N);self.key=None;self.stored=None
 
     def core(self,p,derivative=False):
         obj=self.obj;v=np.asarray(p,float).tobytes()
@@ -33,7 +33,7 @@ class UnitTangentFlow:
             H=-r*(P@d["B"][:,2]);slope=-(P@d["U"][:,2])/rp
         if not differentiate:return v,None,(H,slope,None,None) if edge_modes else None
         # Columns combine 2M state coefficients followed by M normalized true core parameters.
-        dg=np.r_[q.sine,zero,chi*cp];dh=np.r_[zero,q.sine,zero]
+        dg=np.r_[q.sine,zero,chi*cp];dh=np.r_[zero,q.sine,np.zeros_like(cp)]
         dc=np.r_[zero,zero,cp]
         T=d["T"];Tg=d["Tg"];Th=d["Th"];C=d["C"]
         Tgg=-T.copy();Tgg[:,2]=0.
@@ -58,7 +58,7 @@ class UnitTangentFlow:
         core,cp=self.core(p,derivative);s=np.asarray(s,float)
         rad,ap,_=self.f.profile(s);ch,dp=correction(s,self.f)
         z=np.empty((2*self.m+1,len(s)))
-        J=np.empty((2*self.m+1,3*self.m,len(s))) if derivative else None
+        J=np.empty((2*self.m+1,2*self.m+self.obj.M,len(s))) if derivative else None
         for i in range(len(s)):
             ans,j,_=self.eval(rad[i],ap[i],ch[i],dp[i],core,cp,Y[:,i],derivative)
             z[:,i]=ans
@@ -71,8 +71,12 @@ class UnitTangentFlow:
         return self.eval(rad[0],ap[0],chi,chip,c,cp,y,derivative,edge_modes)[2]
 
 
-def system(obj,N):
-    ops=UnitTangentFlow(obj,N);m=obj.M;edge_modes=max(32,2*m)
+def system(obj,N,modes=None,anchor=None):
+    ops=UnitTangentFlow(obj,N,modes);m=ops.m;L=obj.M;edge_modes=max(32,2*m)
+    if L<m or (L!=m and anchor is None):raise ValueError("Extra physical core coordinates require their own finite chart")
+    if anchor is not None:
+        Aref,Pref=anchor
+        if Aref.shape!=(L-m,L) or Pref.shape!=(L,):raise ValueError("Malformed physical core chart")
     cap=broad.DISK.solver(edge_modes,max(16,m),input_modes=edge_modes);last=[None,None]
     def disk(H,der):
         key=H.tobytes()
@@ -89,12 +93,15 @@ def system(obj,N):
         s,ds=obj.chart(x,p[0]);v,J=ops.apply(s,Y,p,True);return ds*J[:-1,:2*m],ds*J[:-1,2*m:]
     def bc(ya,yb,p):
         H,S,_,_=ops.boundary(yb,p,edge_modes);r=disk(H,False)
-        return np.r_[ya,(S[:m]-r["slope"][:m])/(np.sqrt(1+broad.DISK.slope**2)*obj.bcweights)]
+        native=np.r_[ya,(S[:m]-r["slope"][:m])/(np.sqrt(1+broad.DISK.slope**2)*obj.bcweights[:m])]
+        return native if anchor is None else np.r_[native,Aref@(p-Pref)]
     def bc_jac(ya,yb,p):
         H,S,Hj,Sj=ops.boundary(yb,p,edge_modes,True);r=disk(H,True)
-        K=(Sj[:m]-np.asarray(r["slope_jacobian"])[:m]@Hj)/(np.sqrt(1+broad.DISK.slope**2)*obj.bcweights[:,None])
+        K=(Sj[:m]-np.asarray(r["slope_jacobian"])[:m]@Hj)/(np.sqrt(1+broad.DISK.slope**2)*obj.bcweights[:m,None])
         A=np.zeros((3*m,2*m));A[:2*m]=np.eye(2*m)
         B=np.zeros_like(A);B[2*m:]=K[:,:2*m]
-        P=np.zeros((3*m,m));P[2*m:]=K[:,2*m:]
+        P=np.zeros((3*m,L));P[2*m:]=K[:,2*m:]
+        if anchor is not None:
+            A=np.vstack((A,np.zeros((L-m,2*m))));B=np.vstack((B,np.zeros((L-m,2*m))));P=np.vstack((P,Aref))
         return A,B,P
     return ops,cap,disk,fun,jac,bc,bc_jac

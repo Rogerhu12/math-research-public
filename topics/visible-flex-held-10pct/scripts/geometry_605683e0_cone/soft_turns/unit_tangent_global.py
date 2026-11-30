@@ -33,11 +33,11 @@ def physical(ops,s,Y,p):
         mean_convergence=float(abs(a-b).max()),second_rate_crosscheck=float(diff))
 
 
-def audit(obj,field,mean,p,N):
-    ops=UnitTangentFlow(obj,N);q=ops.ring;core,_=ops.core(p);ss=field.x
+def audit(obj,field,mean,p,N,modes=None):
+    ops=UnitTangentFlow(obj,N,modes);q=ops.ring;core,_=ops.core(p);ss=field.x
     ss=np.unique(np.r_[ss,(ss[1:]+ss[:-1])/2,np.linspace(0,ss[-1],163)])
     rad,ap,_=ops.f.profile(ss);chi,chip=correction(ss,ops.f);Y=field(ss);D=field(ss,1);Z=mean(ss,1)[0]
-    peak=np.zeros(3);lo=np.zeros(3);at=np.zeros(3);m=obj.M
+    peak=np.zeros(3);lo=np.zeros(3);at=np.zeros(3);m=ops.m
     for i in range(len(ss)):
         g=chi[i]*core+Y[:m,i]@q.sine;ha=Y[m:,i]@q.sine
         T,Tg,Th,B=q.geometry(g,ha)
