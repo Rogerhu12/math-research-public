@@ -1,32 +1,31 @@
 {
-  "number": 3944,
-  "message": "ISP 3944: prove complete endpoint trace finiteness with all Artin thickness",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-e2-complete-trace-finiteness-3944-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-e2-complete-trace-finiteness-3944-8542.md",
+  "number": 3945,
+  "message": "ISP 3945: recover whole unit four plus one from seven original sources in three parameters",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-seven-source-three-parameter-model-3945-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-seven-source-three-parameter-model-3945-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；[3944 e2全trace有限](results/R150-appendix-unit211-original-R-zero-infinity-full-trace-finiteness-and-fixed-scale-entire-length-bound.md)真12最高源三次部无穷远无点，Artin基先分次Nakayama后长≤27×40=1080；全标记规范≤19440，κ恢复仅S模/各基域纤维界。3942 c0实返C22待记；ξ0两曲线待返，h0C52字段/一般4+1续。"
+      "- 外均值5余211/1⁴与rankH5六分拆；[3945一般4+1七源三参](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-seven-original-sources-complete-three-parameter-recovery.md)P0→b、P1/N0/E0/P2/E1/P3逐旧单位头恢复r,v,u3,t,u2,s，完整f误差全保，整κ²p³=zu³不选根；真N1/EB新源续。c0C22待记、ξ0两曲线待返；h0C52字段/e2有限原图续。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；[3944 e2两端全trace有限](results/R150-appendix-unit211-original-R-zero-infinity-full-trace-finiteness-and-fixed-scale-entire-length-bound.md)真12最高源给各残域长度≤27，分次Nakayama保全位置厚度，规范位置/trace QQ≤1080；标签/σ整首一覆盖≤19440，恢复κ后是Q[κ,κ⁻¹]有限模及逐基域纤维界，未排空。c0实返C22、h0C52新字段和ξ0两曲线续，冻尾保索引。"
+      "2. rankH5",
+      "2. rankH5剩余长度五分拆；单5全闭，4+1已付p,q全局单位。[3945七原式完整三参恢复](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-seven-original-sources-complete-three-parameter-recovery.md)P0付b(x)、x−1真unit，P1/N0/E0/P2/E1/P3全误差回r/v/u3/t/u2/s；x,z,w同点，κ²p³=zu³保整个尺度，剩余mean/N/高式/物理rank全部保。N1线性/EB首一三次正在纯证，未称4+1空；其他分拆/冻尾保原索引。"
     ]
   ],
-  "indexEntry": "- **纯证明／e2两端全一般trace有限、Artin厚度及正确尺度基域界** — [R150-appendix-unit211-original-R-zero-infinity-full-trace-finiteness-and-fixed-scale-entire-length-bound.md](results/R150-appendix-unit211-original-R-zero-infinity-full-trace-finiteness-and-fixed-scale-entire-length-bound.md)：原u消整个q活动列却u(KZ)=g(Z)unit，q六系数满射四元活动代数；真12最高P余系数的最高三次Fν³−cν³KZ³迫ν=0。残域三一般原组合给Koszul长≤27；先度7分次Nakayama付84生成元，再局部Nakayama保全部位置厚度，QQ核心≤1080。A首一3、B首一2、σ首一3给全标记规范QQ≤19440；κ恢复是Q[κ,κ⁻¹]上有限模/任意残域纤维≤19440，非有理κ不误称QQ维数。最终1ab6011e/14303B/SHA cfa016ad，0程序，未排空e2。",
+  "indexEntry": "- **纯证明／一般unit4+1的七条真原来源与完整(x,z,w)恢复** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-seven-original-sources-complete-three-parameter-recovery.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-seven-original-sources-complete-three-parameter-recovery.md)：已付p/q后P0给b=2x³/(3x−1)、x−1普通逆；P1、N0、E0保全部f/ε1/εF误差，真P2对t头3κu²A、E1对u2头4κxp、真P3对s头6κuxp均旧unit。完整Pi原系数与无量纲Kcal逐项匹配，六条Gram条目同三参且κ²p³=zu³整关系保。未反a/w/新头、剩余原mean/N/高P及物理位置/rank全部保。原6efda027/13278B/SHA21e32ef2；最终a4ed3a7b仅补数学定界与明确原mean引用，0程序。",
   "logLines": [
-    "3944原de246a全文静读，root核真实u(q)=0/u(KZ)unit、六q系数满射及Fν立方首项论证；原完整12最高系数ordinary尺度消去保，无单根选择。",
-    "最高三次无projective基点使残域完整trace长≤27；先度7的36×180整体满射/Nakayama付有限生成，再局部≤27生成元乘完整Artin位置长度40，不用几何点数代厚度。",
-    "root指出任意非有理固定κ不能称QQ长度，author修为1ab6011e；§1–7逐字不变，§8全部差读：规范QQ≤19440、恢复Q[κ,κ⁻¹]有限模/逐剩余基域纤维界，κ只是原可逆尺度。",
-    "最终1ab6011e/14303B/SHA cfa016ad，全P/N/mean/位置标签/尺度继续保，0数学程序；未运行36×180/旧52列/Hcal/K16。本源只付有限性，实际有限关联是否空由新完整原输入续。"
+    "3945完整七源稿全文读核，root独立展开真P2的pq二次项及f/P1全部误差，核完整E1由Dd/平方/配对来；t和u2两个旧unit头及交叉误差准确。",
+    "root逐项核真P3的ζ³：z1z2=−2p²ζ+pqζ²+(−2ps+q²+pr)ζ³，完整Pi各项和Kcal尺度除κp³一致，头6κuxp；不把N(T1)/P(T1)当jet源。",
+    "P0差b−b*=−f/(3x−1)同时回q，x−1由全局q付款，所有有理分母仅旧units；整κ²p³=zu³保全部尺度根，剩余原位置/mean/N/rank不删。",
+    "原6efda027/13278B/SHA21e32ef2，最终a4ed3a7b仅修末式缺$及第6节原mean引用；0数学执行。新真N1/EB未付原源继续，c0/h0必要覆盖仅另项登记，不扩大成整图闭合。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-original-R-zero-infinity-full-trace-finiteness-and-fixed-scale-entire-length-bound.md",
-      "blob": "1ab6011e35a5fdd534dc7f7fccb0966d4b9549c4",
-      "sha256": "cfa016adaa01e0c1428d8e6e8d35224cc4880108d3d5c76dcb9149987049febd"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-plus-one-rank-five-seven-original-sources-complete-three-parameter-recovery.md",
+      "blob": "a4ed3a7b76cb0accfdb234ecbd1170a56ec3a20c"
     }
   ]
 }
