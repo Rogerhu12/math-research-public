@@ -389,3 +389,6 @@
 
 
 **R1082：原BDP三阶零的固定Hurwitz–Bernoulli分母判据及真实反例**：固定Gauss–Manin框的代数导子保证b_n全S整；Clarke高精度分母使b_nH_n³全p整恰等价原中心阶≥3。相同目标的四个真实Hecke退化组合非恒定且全序列S整，严格排除仅用跨CM、整性和收敛的泛化证明；未证明原球向量分母无穷。 [完整证明](results/R1082-fixed-hurwitz-bernoulli-original-order.md)。
+
+
+**R1081：固定E137的普通支原BDP阶数桥**：双ordinary惯性轴、swap及中央−I替代大像假设，真实单位根Heegner稳定化满足Howard KS。BCK4.4和5.2(17–18)的一侧包含配CHKL通常紧Selmer界，得ord B≥max(s+,s−)−1。与超奇异支合覆全部大split−7 p；有限Sha-good假设迫同一固定b_nH_n³全S整，但原分母无穷尚缺。 [完整证明](results/R1081-cm137-ordinary-original-bdp-order.md)。

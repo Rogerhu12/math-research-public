@@ -218,3 +218,6 @@
 
 - 2026-11-30 05:30:24 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表固定Hurwitz–Bernoulli全分母判据及同目标真实高层反例。根核单一整框上的derivation、共轭两p位、AHR2008 Th3.1分母含p-power指标，以及四条真实Hecke退化而非自由母函数。原母φ不能被φ△替代；无穷非零仍研究。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开8091bca764dc15c45087520a3ac493d299019884、私库5c2ce918b59296c36053147b783b5cfbdfe160ba，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:30:22 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:34:35 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表E137普通支原BDP下界。根读Howard2.1.3/2.2.10/2.3及BCK4.4/5.2、17–18，核CM split Cartan-normalizer、中央极限−I、原α稳定点递推、坏素点及ordinary局部传播。只用一侧KS包含，明确不套BCK5.1的大像主猜想等号；接固定全分母后仍保原∞非零缺口。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开846a606a77096a364305e0aea019a71dd7efd92e、私库0bc56b8fc63bd81a3af6a1c1441c65f7a7ecaefc，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:34:34 UTC；执行端均不可用，未执行成功。
