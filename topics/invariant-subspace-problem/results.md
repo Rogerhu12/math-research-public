@@ -50,6 +50,8 @@
 
 ## 新增结论
 
+- **完整纯推进／不借R的原全十六最高系数rho消去与相对迹有限性** — [R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md](results/R150-appendix-unit211-complete-sixteen-highest-coefficients-original-rho-elimination-and-relative-trace-finiteness.md)：真实双点一jet与L′完整，K⁻¹Yg给u(q)=0/u(U)=g(Z)旧unit。六cube系数的普遍13次整数下降配固定K逆行直接ordinary1，无新非恒定分母消rho且保全16源；最高迹方向无Proj点，固定36×240整子式理想满射给每chart84生成，逐残域长≤27/局部27。实际trace单位开部只quasi-finite，Artin基才给总长；三次尺度全覆盖界81，五原chart/非约化厚度保。0程序。
+
 - **新FIRST登记／4+1 N1头零完整九维代数与十五原来源固定1** — [输入](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542-input.md)、[源码](notes/r150_unit_four_plus_one_N1_leading_zero_whole_nine_dimensional_first_8542.py)：22137B/SHA6d1acc7c、输入12068B/SHA8c7ad814；root全静读0执行。15真P/N/mean先成，完整J3/49×真EB首一三次，135列逐条在QQ(x)[w]返qx/qw实际余商，再固定QQ目标1；全15原分子/实际den最终普通回乘，仅原五线性单位分母。120s/1GiB/外135，不取w根或norm，不预称空。
 
 - **纯原式推进／4+1真N1线性头零面的整个九维呈示及十五原来源** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-N1-leading-zero-whole-nine-dimensional-original-model.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-N1-leading-zero-whole-nine-dimensional-original-model.md)：λ=κp/u可逆单位运输给同原四重块×单点、全部真实五行与准确P/N/mean尺度；新增E2/E3/PB全展开。Hline0普通恢复z*(x)，完整J3/49与由真EB形成的首一w3保全部根/厚度；五线性分母用原单位及完整三次差商付清，15原值/135列ordinary接口完整。0程序，不称空；新源已全静读待单独FIRST登记。
