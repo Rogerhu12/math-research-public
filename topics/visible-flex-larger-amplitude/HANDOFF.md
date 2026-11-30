@@ -86,7 +86,6 @@ root于2026-11-30T12:26:34.129764+00:00在公共Actions临时partial sparse clon
 - **R1168。** 同R1152g两中心横矩逐全角真解，整中环/两转帽三Gram行与全径行精确，held>1.83；有限高频费用实付，小准备弯有.87管，宏场全II/reach与其余角行仍欠。
 
 - **R1170。** 实际R1152同g一整刚collar以真正C²唯一性锁全壳/两帽，非146自由场的1ppm下界；新双端四柱弯释放帽迹，平face全exact/全reach≥.89/held与δE成立，顶点和b=0切点的整周接续仍欠。
-<!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 28ffb4b554c346cd4f29c363e41ef2ed2377e030
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 0e07b726e5b7781ccea3a32d4e21f8a9c280503e
 <!--run146-r1155-neutral-rail-joint-cartesian-->146 [实测](notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json) 双README真pull bbef339eaefeded3429f17157e75e455c292dd37
 
@@ -101,3 +100,4 @@ root于2026-11-30T12:26:34.129764+00:00在公共Actions临时partial sparse clon
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 997ef5e4d27309ab7701393e76e17bb9e81e5dfe
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull c9d4a771038f1137af67ddd10eae19aca199a36b
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull d1ff5d422e7ce86b56b64268bef628a2b84d547f
+<!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 1e7c949665e079fc5b86d248b44f3277042fceb6
