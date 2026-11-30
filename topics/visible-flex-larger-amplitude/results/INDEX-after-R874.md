@@ -361,3 +361,5 @@
 - [R1172](R1172-two-entire-nonrigid-caps-with-uniform-cross-cap-room-on-a-thick-closed-sphere.md) — 新一次g的两整非刚帽从平顶延至44°全rim，三Gram全exact、每正相两rim非平且所有异标跨帽弦有实余量；整比较D<9.18/reach≥.94/握>2/held>2.05/δE>0，但真侧站误差>.60。ε/η需先共同固定在存在邻域，不冒任意机器值；全侧/全period及有限非凸输入另付。
 
 - [R1169](R1169-a-shorter-displacement-clock-and-an-exact-longitudinal-bridge-onto-the-entire-outer-turn.md) — R1165同初g剪钟d=.50以整像证held≥2；真实双cap/整turn经线两jet和shape<.96已付。新精确全纵带实接固定下帽到同一刚外块/上帽并真转.40，两个开接缝完整。原两近刚径l=2.14和另反面端口均有实材路障碍；继续释放另一侧整圆函数，未称全闭三行。
+
+- [R1174](R1174-two-entire-cap-to-cap-flat-sides-close-on-the-R1172-sphere-at-all-phases.md) — 同R1172固定g的前/后两整高平直侧带，真实两运动帽全框/两开collar、全三Gram及两jet同时闭合，正根强C²贯穿0。整闭patch仍嵌入/握>2/held>1.87/δE及跨帽弦成立，但实窄钟主曲率>16、reach≤1/16；必须加宽真实回程并换有限非凸输入，不能继承旧.94管。
