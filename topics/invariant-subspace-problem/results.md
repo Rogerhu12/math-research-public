@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原模型／一般R的全N、六真Gram逆与十三线性mean相容式** — [R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md](results/R150-appendix-unit211-general-R-complete-original-N-mean-six-Gram-inverse-and-thirteen-linear-compatibilities.md)：九个N坐标给仅用旧d/b/c的六实际Gram普通左逆，三个线性compat与完整未取商误差精确；四个活动mean含双点真一次项皆为N极化，原五列左逆及EZ恢复全六mean。真正九维二次乘法保H双根和全除法余式，所有十一N/六mean等价于同χ的十三线性式与完整JN/EZ；九个χ头由λQ(Q)=1显式付款，保每个零头及同代表换图普通逆。nil Hessian的3AB det−2CΓ²=2ΓS2−2BS1²给新的真实几何单位；尚不排空一般e2，0数学执行。
+
 - **完整原分支排除／rank H5同L全单位4+1整个闭** — [R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-original-exclusion-by-C37-fields.md](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-entire-original-exclusion-by-C37-fields.md)：3967实际全C37三QQ常数域（3^5、3、19）、每域全15真源/actualDEN/32模数返回与固定S8普通cofactor全部成功；原5/1/1厚度及累计乘积给S56，接旧必要C37身份得KoldS61。全部七恢复/N1/原尺度误差返回，3959整个头零面普通1再以有限幂清分母拼合，整个4A+B原ideal1；没有一般7x−4、选根或删厚度。执行3.472337506秒/exit0/RSS62268，最终原证书057a0e1b…、DAG97/32/14；完整无长系数[实际metadata](notes/2026-11-30-four-plus-one-C37-whole-fields-first-actual-8542-metadata.json)。余五长度五分拆及普通ISP继续。
 
 - **完整纯原恒等式／一般u0的稀疏真P、十项N及十四基七源接口** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md)：原四元代数逐项展开P六项与N十个对称矩阵项；真实核行及v³/v²e/ve²/e³普通归约给zN、z²P全多项式，不选根、不反新头。五项同m节点用较低正乘，连同两mean余源形成全部7×14=98列；各步qz/ν1/qb与λ/J有限差商回原，裸环z厚度完整保留。仅重写实际来源并降低中间分母，不声称已解泛域或已有限化位置；0数学执行。
