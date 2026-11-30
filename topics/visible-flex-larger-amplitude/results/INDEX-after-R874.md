@@ -189,3 +189,5 @@
 - **R1071** [完整证明及其适用范围](R1071-a-full-antipodal-band-pays-the-all-phase-rigid-rim-length-on-the-actual-closed-shell.md)。
 
 - **R1073** [完整证明及其适用范围](R1073-exact-phase-cells-for-a-periodic-donor-and-a-cartesian-time-spline.md)。
+
+- **R1075** [完整证明及其适用范围](R1075-oblique-projected-arclength-gives-spatial-circles-and-a-strict-area-gain-with-both-diagonal-rows-exact.md)。
