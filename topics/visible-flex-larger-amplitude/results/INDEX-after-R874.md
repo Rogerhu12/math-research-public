@@ -213,3 +213,5 @@
 - **R1086** [完整证明及其适用范围](R1086-an-actual-moving-outer-grip-disk-and-two-scalar-tests-for-the-whole-spatial-return.md)。
 
 - **R1087** [完整证明及其适用范围](R1087-at-fixed-reach-two-near-rigid-elliptic-entrances-with-different-poses-have-a-positive-metric-gap.md)。
+
+- **R1104** [完整有限行程环带与两真实闭端条件](R1104-an-exact-finite-stroke-reflected-annulus-with-a-full-spatial-return-and-two-moving-lateral-circles.md)。

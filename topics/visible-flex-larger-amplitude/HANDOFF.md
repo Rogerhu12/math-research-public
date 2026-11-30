@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T04:07:39.386508+00:00在公共Actions临时partial sparse clone真实git pull --rebase至511149331b6e49f39174730008da2115ae451b3d，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T04:13:14.041412+00:00在公共Actions临时partial sparse clone真实git pull --rebase至9df7d8c54c7b7875e811268ef4ec349e3ff75f60，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -30,7 +30,7 @@ root于2026-11-30T04:07:39.386508+00:00在公共Actions临时partial sparse clon
 
 - **128已终。** run46321068599 failure，四science exit1为整数负幂ValueError，0/60报0/84网；完整原stderr/源/各PID保历史H的原终态。135全原预算独立修复。
 - **132已终。** run46324843741 success，18/9+9/207/21全返及三exit0；末g=.0600639/.0629980/.0614818，三有限半径<.03。其实际rawcoeff与125相同，不预设NPZ同字节；完整源参/终态保历史H。
-- **135实跑。** source0ca5c403d98700b40eeef42a046103faa2b235f3/run46329533400，原四家60报84网。标准正/反及enriched正三家官方success/exit0，合45报63网；全相g=.01024174/.01046794/.01039619，有限半径比=.02752014/.02672759/.02289925均未达。enriched正job141555897590于03:34:15Z终，原科学PID3058；反家141555897702仍原预算，旧wrapper/初PID和整身份保历史H/原run。
+- **135实跑。** source0ca5c403d98700b40eeef42a046103faa2b235f3/run46329533400，原四家60报84网。标准正/反/enriched正三家success且adapter→science PID2613→2637、3427→3451、3058→3082各exit0，合45报63网；全g=.01024174/.01046794/.01039619、有限半径比=.02752014/.02672759/.02289925未达。enriched正03:34:15Z官方终，science3082实际00:33:10.724863–03:34:01.676606Z；更正此前混称3058为science。反家4418→4442/job141555897702两级退出尚无，原预算继续。
 - **134实跑。** sourceac6e6c89e7f44c7d0429468585cc23075aae4859/run46332716721/1，三个job于01:05:09–10Z实起，positive-density/normal-reserve/azimuthal-correction科学PID2735/2568/3156，14/14源实绑。原18训练、9冻结+9同初g refit、207相21网全保；实际有限初quaternion及真clamp/JVP/三Gram/整法弦不套理想定理。131/133仍prepared，旧解析阻碍不跨实际有限输入。
 - **136实跑。** sourcea046a6001617309c6bccd5bc87c12b48ae7e0d81/run46337214243/1于01:50:08Z实起；三科学PID3495/2764/3518，各18/18源实绑。原18训练/9冻结+9同初g refit/207相21网；02:18返18/9/6，终场尚null。真实.10刚袖、自由弦图/正长度根/逆弧长，F0固定；三Gram/II/全法弦原预算继续。
 <!--run134-positive-clamped-mast-spheres-normal-reserve-->134 [实测](notes/run134-positive-clamped-mast-spheres-normal-reserve-46332716721-1.json) 双README真pull b91e17aee1656ff2cfb25f4f43af7462371258ec
