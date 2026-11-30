@@ -1,130 +1,136 @@
-name: Held10 true twofold microscopic 1152-span continuation using the verified physical projection guard
+name: Held10 reuse the literal complete R295 q151 material field for fixed-meridian refinement
 on:
-  push:
-    paths:
-      - .github/workflows/held10-605683e0-q20-new-metric.yml
   workflow_dispatch:
-concurrency:
-  group: held10-605683e0-micro-m2-physical
-  cancel-in-progress: false
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-605683e0-q20-new-metric.yml]
 permissions:
   contents: read
   actions: read
+concurrency:
+  group: held10-q20-r295-q151-literal
+  cancel-in-progress: false
 jobs:
-  nonlinear-tail:
+  full-source:
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 320
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 65db63d810df447ce7191a7811b95f9d8c78a293
+      RULES_READ: 9fb0fc90f2c57f9e15da9b62aa80f459f92fd1e5
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
           filter: blob:none
-          persist-credentials: false
           sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46401640368'
-          artifact-ids: '15371560027'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/template
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46408240999'
-          artifact-ids: '15373097099'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-tensor
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46404846129'
-          artifact-ids: '15370794055'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-joint
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46410973518'
-          artifact-ids: '15375255230'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-basis
-      - name: Recover original finite shooting and native physical kernels
+      - name: Restore numerical dependencies and published source revisions
         run: |
           python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/m3-dn-sdk" @actions/artifact@2.3.2
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/cone-sdk" @actions/artifact@2.3.2
           python - <<'PY'
-          import os,json,subprocess
+          import json, os, subprocess
           from pathlib import Path
-          p=Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json"
-          p2=Path(os.environ["TOPIC"])/"scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json"
-          for rev in sorted({r["revision"] for f in (p,p2) for r in json.loads(f.read_bytes())["files"]}|{os.environ["RULES_READ"]}):
-              subprocess.run(["git","fetch","--no-tags","--depth=1","--filter=blob:none","origin",rev],check=True)
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
           PY
-          git worktree add --detach --no-checkout "$RUNNER_TEMP/m3-dn-rules" HEAD
-          git -C "$RUNNER_TEMP/m3-dn-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/m3-dn-rules" checkout --detach HEAD
-          git -C "$RUNNER_TEMP/m3-dn-rules" pull --rebase origin main
-          git -C "$RUNNER_TEMP/m3-dn-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-          git -C "$RUNNER_TEMP/m3-dn-rules" rev-parse HEAD > "$RUNNER_TEMP/m3-dn-rule-heads.txt"
-          s="$TOPIC/scripts"
-          w="$RUNNER_TEMP/m3-dn-work"
-          mkdir "$w"
-          python "$s/nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py" --repo . --output "$RUNNER_TEMP/m2-factory"
-          python "$s/nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py" --repo . --dest "$w/recovered"
-          python "$s/nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py" --source-recovery "$w/recovered" --dest "$w/sparse"
-          python "$s/resume_m3/install_shared_tail_engines.py" --copy-from "$w/sparse/bundle/topics/visible-flexible-closed-surface" --source-topic "$w/periodic-source" --manifest "$w/shared.json" --export-modules "$w/shared-modules"
-          python "$s/resume_n4_tail/install_periodic_quadrature.py" --source-topic "$w/periodic-source" --manifest "$w/periodic.json"
-          python "$s/resume_m3/install_bounded_chord_tail.py" --copy-from "$w/periodic-source" --source-topic "$w/chord-source" --manifest "$w/chord.json"
-      - name: Solve and retain every actual full shooting field
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Materialize all original physical and prefix sources from pinned manifests
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          for fn in manifests:
+              for row in json.loads(fn.read_text())['files']:
+                  p=dest/row['target']
+                  data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',row['revision']+':'+row['path']])
+                  if len(data)!=row['bytes'] or hashlib.sha256(data).hexdigest()!=row['sha256']:
+                      raise ValueError('Different source for '+row['target'])
+                  if not p.exists():
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      p.write_bytes(data)
+          PY
+          python -m py_compile "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/"*.py
+          echo "6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b  $TOPIC/scripts/geometry_605683e0_cone/reach_tenth_tail.json" | sha256sum -c -
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15387699461'
+          run-id: 46438971886
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/seed
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15389526641'
+          run-id: 46441199519
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/first-freeze
+      - name: Read the preceding physical-break failure
+        run: |
+          find "$RUNNER_TEMP/first-freeze" -name 'failure.json' -print -exec cat {} \;
+      - name: Continue through the actual nonlinear regular disk and upload each complete accepted field
         uses: actions/github-script@v8
         with:
           script: |
-            const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),rl=require('node:readline');
-            const tmp=process.env.RUNNER_TEMP,work=path.join(tmp,'m3-dn-work'),rules=path.join(tmp,'m3-dn-rules');
-            const heads=path.join(tmp,'m3-dn-rule-heads.txt');
-            const client=new(require(path.join(tmp,'m3-dn-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
-            const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/token|secret|password/i.test(k)));
-            const py=path.join(process.env.TOPIC,'scripts/resume_605683e0/q20/twofold_micro_native.py');
-            const child=cp.spawn('timeout',['--kill-after=20s','295m','python','-u',py,'--source',path.join(tmp,'m2-factory/bundle/topics/visible-flexible-closed-surface'),'--template',path.join(tmp,'template'),'--tensor',path.join(tmp,'seed-tensor'),'--joint',path.join(tmp,'seed-joint'),'--basis',path.join(tmp,'seed-basis'),'--work',work],{env,detached:true,stdio:['ignore','pipe','inherit']});
-            const done=new Promise((resolve,reject)=>{child.on('error',reject);child.on('close',resolve)});
-            let ruleError=false;
-            const check=()=>{const git=(...arg)=>cp.spawnSync('git',['-C',rules,...arg],{encoding:'utf8'});
-              if(git('pull','--rebase','origin','main').status||git('diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md').status){ruleError=true;try{process.kill(-child.pid,'SIGTERM')}catch{};return;}
-              fs.appendFileSync(heads,git('rev-parse','HEAD').stdout);
-            };
-            const timer=setInterval(check,3000000);
-            try{
-              for await(const line of rl.createInterface({input:child.stdout,crlfDelay:Infinity})){
-                console.log(line);let e;try{e=JSON.parse(line)}catch{continue}
-                if(e.event!=='scientific_packet')continue;
-                if(path.dirname(e.folder)!==path.join(work,'events'))throw Error('Invalid completed field folder');
-                fs.copyFileSync(heads,path.join(e.folder,'rules-read-heads.txt'));
-                const files=fs.readdirSync(e.folder).map(x=>path.join(e.folder,x)),name=['held10-twofold-actual-microtail',path.basename(e.folder),context.runId,process.env.GITHUB_RUN_ATTEMPT].join('-');
-                try{await client.uploadArtifact(name,files,e.folder,{retentionDays:7,compressionLevel:0})}
-                catch(err){await client.uploadArtifact(name+'-retry',files,e.folder,{retentionDays:7,compressionLevel:0})}
+            const fs=require('node:fs'), path=require('node:path'), {spawn,spawnSync}=require('node:child_process');
+            const temp=process.env.RUNNER_TEMP, work=path.join(temp,'turn-fields'), rules=path.join(temp,'q20-rules');
+            const owner=path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20');
+            const recovery=path.join(temp,'turn-native/bundle/topics/visible-flexible-closed-surface');
+            const client=new (require(path.join(temp,'cone-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const child=spawn('python',['-u',path.join(owner,'regular_lock_large_amplitude.py'),'--source',recovery,'--out',work,'--seed',path.join(temp,'seed')],{stdio:'inherit'});
+            const outcome=new Promise(resolve=>child.once('exit',(code,signal)=>resolve({code,signal})));
+            const seen=new Set();
+            async function upload() {
+              if(!fs.existsSync(work))return;
+              for(const name of fs.readdirSync(work).sort()){
+                const dir=path.join(work,name);
+                if(!/^design-[0-9]+$|^frozen-[0-9]+$/.test(name)||seen.has(name)||!fs.existsSync(path.join(dir,'accepted-ready')))continue;
+                const files=['summary.json','state.npz','physical.npz','response.json','cap-field.npz'].map(f=>path.join(dir,f));
+                await client.uploadArtifact('regular-r295-q151-'+name+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT,files,dir,{retentionDays:14});
+                seen.add(name);
               }
-              if(await done!==0||ruleError)throw Error('Original full-height nonlinear return incomplete');
-            }finally{clearInterval(timer);check();if(child.exitCode===null)try{process.kill(-child.pid,'SIGTERM')}catch{}}
-      - uses: actions/upload-artifact@v4
-        if: always()
+            }
+            let lastCheck=Date.now();
+            while(child.exitCode===null&&child.signalCode===null){
+              await upload();
+              if(Date.now()-lastCheck>50*60*1000){
+                for(const args of [['pull','--rebase','origin','main'],['diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md']]){
+                  const rc=spawnSync('git',['-C',rules,...args],{stdio:'inherit'}).status;
+                  if(rc!==0){child.kill('SIGTERM');throw Error('Repository rules changed during continuation');}
+                }
+                lastCheck=Date.now();
+              }
+              await Promise.race([outcome,new Promise(r=>setTimeout(r,3000))]);
+            }
+            await upload();
+            const result=await outcome;
+            if(result.code!==0)throw Error('Finite two-turn continuation stopped at '+JSON.stringify(result));
+      - if: always()
+        uses: actions/upload-artifact@v4
         with:
-          name: held10-twofold-actual-microtail-terminal-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/m3-dn-work/terminal.json
-            ${{ runner.temp }}/m3-dn-work/events/input
-            ${{ runner.temp }}/m3-dn-work/actual-binding.json
-            ${{ runner.temp }}/m3-dn-work/worker-trace.jsonl
-            ${{ runner.temp }}/m3-dn-work/native-source/native-manifest.json
-            ${{ runner.temp }}/m3-dn-work/runtime.json
-            ${{ runner.temp }}/m3-dn-rule-heads.txt
-          retention-days: 7
+          name: r295-complete-frozen-amplitude-${{ github.run_id }}
+          path: ${{ runner.temp }}/turn-fields
+          retention-days: 14
