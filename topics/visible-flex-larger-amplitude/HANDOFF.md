@@ -41,8 +41,8 @@ root于2026-11-29T23:43:36.981775+00:00在公共Actions临时partial sparse clon
 
 - **128/132。** 128 source eb072389ea2317712b00db422d63def2e1f55a94/run46321068599/1，四job原科学进行，PID/数值待原note；4家3层60报84网。132本条以最终924d0faf完整交付启动三家，各先原预算重建实际F0后固定其真g0；7新科学模块+全部原donor及原18训练/9冻结+9refit/207相21网，独立phase三维修正、全两rim/II/法球/整网均保。实际run/PID随官方补，未返不当合格。131 prepared；133为R1061自由末slab，旧R1058两exact端正K符号冲突未跑。
 <!--run122-curved-dwell-true-metric-triples-short-gc-->122 [实测](notes/run122-curved-dwell-true-metric-triples-short-gc-46287467262-1.json) 双README真pull afeffda278bda0444a0f0244ec97ce2b826f5fd2
-<!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 3636f7578379991aca1f105a06107faaec9bc01d
 <!--run123-strong-end-expanded-affine-annuli-short-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-short-gc-46292713295-1.json) 双README真pull ece6ef0a005176906096e230a65d564b00b7330c
 <!--run128-concave-grip-and-cartesian-closed-torus-standard-forward-->128 [实测](notes/run128-concave-grip-and-cartesian-closed-torus-standard-forward-46321068599-1.json) 双README真pull 328f4ba7a1365c743259695742b4ffd407b3d2be
 <!--run128-concave-grip-and-cartesian-closed-torus-enriched-forward-->128 [实测](notes/run128-concave-grip-and-cartesian-closed-torus-enriched-forward-46321068599-1.json) 双README真pull c8fcd4361c3168ec82076836d1f353d246f26b19
 <!--run123-strong-end-expanded-affine-annuli-long-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-long-gc-46292713295-1.json) 双README真pull 5e6122ef173cd475f5265219c36ccf7b4cbaaff7
+<!--run123-strong-end-expanded-affine-annuli-middle-gc-->123 [实测](notes/run123-strong-end-expanded-affine-annuli-middle-gc-46292713295-1.json) 双README真pull 289379d999319242709f60adfaf6202f6ddf723d
