@@ -30,7 +30,6 @@ H9真run46422122999/job141859674466仍在科学中。[整腰及全相](results/R
 
 H11 [柱半径和共同角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)真推abb6611d…，run46426353242/job141874203378从H8真37独立科学中。ψp=B/ψy=H，径积分E精确而F/G由同一闭合残差控制；周期/两端/共同C²位置六导/整壳实测均保，正余Gram下界依同800b。新接受未返，不混H9。
 
-旧65f8保开腰类已排不续；H2及误触旧R937两运行的真实费用已逐项入notes，不算新成果。
 
 **R940B，同一单硬帽、自由下帽g。** 原98及原S保H任意登记已排各自类，原正宽修复的实际费用与全Gram失败已刊notes；不排不同真实形状。
 
@@ -57,3 +56,5 @@ R938 新短层/法向实返 [run46427213018](notes/2026-11-30-r938-the-matched-s
 R938 首W在原中径m处的[全径母线锥排除](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)已完成到任意法向：左肩长度迫T·e>−.064；同一锥顶C=W+RT、R<4.32，整右硬圆必须落B(C,R−.174999)，其反向点迫相反严格不等式。只排首W/m/全径cone类；不同s*、不同W和非径母线仍开。
 
 R938 [同一测地线在宏观见证点的转向预算](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)已证明：允许三Gram各1e−6时，实际短测地线在见证纬度距W<.034；两端与穿过P的共同转向产生四段互不重叠角损失，内部代价2F(θ/2,h)，仅扣一次.034|u−v|。同一源相/两硬端同时使用；精确g可直接P=W，近等距不假定材料经线是测地线。
+
+H12 [同轴双固定帽的初始布置自由](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)已证：同800b、同yaw，γ(y)/a(y)给完整六迹且G逐纬不变，端值自由而H在每族中仍逐t固定。真实双帽位置/法向与实际D均须重算；新半径必要门取新Z和两内球，不沿用旧GRIP/RSTAR。
