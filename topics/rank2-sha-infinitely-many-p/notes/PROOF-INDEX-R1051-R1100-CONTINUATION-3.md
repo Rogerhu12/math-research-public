@@ -465,3 +465,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1084：同一个双循环域的所有非平凡方向同时具有真实 Heegner core（2026-11-30）
 
 给 F_p² 的每条惯性线安排 L 个素数，L 为任意足够大奇数，每个实际 quotient 导子恰经历 pL 次翻转。每步每个符号最多 p 个真正线性超平面不会覆盖联合 cocycle 读数空间，因而可同时保护 Y_m、深 Frobenius 与真实 p 位分裂，使全部 p+1 个顶点最终为 (1,0)，完全去掉 t<p 限制。每个非平凡角色都使用自己的 primitive 导子 Q_H，得到真实非挠 Heegner 点和 faithful whole p-Sha 消失。完整整群环恒等式 Σ_H N_H=p+N_G 给 pM_U⊂Σ_H M_CH 及同一 compact 包含；没有据此假设和已饱和。P 型的全限制核最多被 p 杀，X 型 p 倍核只落在原指定循环核中。 [完整证明](../results/R1084-simultaneous-heegner-cores-in-every-bicyclic-direction.md)。
+
+### R1084：整个 usual p-primary Sha 真正注入同一个深标记双循环域（2026-11-30）
+
+三个预备惯性块分别读满原 residual Selmer 的两个符号，再先完成 C0 的 P-core 并冻结它的整个 MW 除法域。借助真实 transverse/finite 交零，受约束的最多 p 个仿射失败超平面若平行就重合，因此最后一批标记既能指定原 S/MW 的完整对偶测试，也能保全部 p+1 个深循环 core。对每个实际上层点，局部真范数 p^D red(u)=red(Nu) 与两个 Smith 深度使其读数为零，而每个非零原 Sha[p] 在某一标记仍被检测。因此全 usual Sha(E/K)[p∞]→Sha(E/U_D)[p∞] 注入。D=1 时所有非平凡有理角色已是 faithful 秩一且全 Sha 消失，遂 divisible Sha 真同构、T_U=M_U+res T_K。D>1 的其它部分惯性角色仍未包含。 [完整证明](../results/R1084-whole-usual-sha-injects-into-a-deeply-marked-bicyclic-field.md)。
