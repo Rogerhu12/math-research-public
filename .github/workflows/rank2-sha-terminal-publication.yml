@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 25
     env:
       RANK2_TERMINAL_TOKEN: ${{ secrets.MR_TOKEN }}
+      RANK2_READ_TOKEN: ${{ github.token }}
       PYTHONUNBUFFERED: "1"
     steps:
       - name: Pull both partial repositories and publish each complete proof with native Git
@@ -24,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import base64, datetime, hashlib, json, os, pathlib, re, subprocess, urllib.request
+          import base64, datetime, hashlib, json, os, pathlib, re, subprocess, urllib.request, urllib.error
           TOPIC="topics/rank2-sha-infinitely-many-p"
           SESSION="Astra-rank2-Sha-0b097461-20261127"
           REPO="Rogerhu12/math-research-public"
@@ -93,8 +94,12 @@ jobs:
           def readblob(sha):
            if not re.fullmatch("[0-9a-f]{40}",sha): raise ValueError("Invalid blob id")
            req=urllib.request.Request("https://api.github.com/repos/"+REPO+"/git/blobs/"+sha,
-            headers={"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","User-Agent":"rank2-terminal-text-publication"})
-           with urllib.request.urlopen(req,timeout=60) as response: obj=json.load(response)
+            headers={"Authorization":"Bearer "+os.environ["RANK2_READ_TOKEN"],"Accept":"application/vnd.github+json","User-Agent":"rank2-terminal-text-publication"})
+           try:
+            with urllib.request.urlopen(req,timeout=60) as response: obj=json.load(response)
+           except urllib.error.HTTPError as exc:
+            print("RANK2_PUBLIC_BLOB_HTTP "+json.dumps({"status":exc.code,"remaining":exc.headers.get("X-RateLimit-Remaining"),"body":exc.read(2048).decode("utf-8","replace")}),flush=True)
+            raise
            if obj.get("encoding")!="base64": raise ValueError("Unexpected Git text encoding")
            data=base64.b64decode(obj["content"])
            if hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=sha:
