@@ -4,7 +4,7 @@
 
 标准：连通闭C²、C²连续、全时嵌入；固定有内H且diamH/D≥.2；全像held/D≥.05、含反射δE>0；全时reach/D≥.03；一个完整g全归一Gram含剪切全域全相≤1e−6；固定问题真实精化到容差；多真STL各<5MB。强目标held/D≥.2、δE/D≥.05。D是完整紧初相直径。**强几何多次成立，完整同g容差仍未达。**
 
-旧身份、失败及保护文件见[前H](notes/2026-11-30-3f95-handoff-before-initial-metric-r382.md)与其前链。私QUEUE准确HEADb216188672ddeba48775b8a77ddbc54d9e54b6e1已根读，blob95e01020仍本会话/2026-11-29进行中。
+旧身份、失败及保护文件见[前H](notes/2026-11-30-3f95-handoff-before-initial-metric-r382.md)与其前链。私QUEUE准确HEADb216188672ddeba48775b8a77ddbc54d9e54b6e1已根读，blob4825faff仍本会话/2026-11-29进行中。
 
 ## 1. 实际任务和运行作业
 
