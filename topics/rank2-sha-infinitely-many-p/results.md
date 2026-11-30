@@ -470,3 +470,6 @@
 
 
 **R1084：原Igusa第二矩的真away-Hecke差读取同一Serre单位，完整commuting普通野轨迹却相消**：实际transported x_L=ψx给Q_L=Q^r、raw T_rΘ^mF=a_r r^(−m−1)Θ^mF，故(T_r−a_r)J=−a_r j(r)F0；原modp² Chebotarev可令其系数单位。对原wild γ交换的全部ordinary固定旗，p轨ΣJ=0，仿射标记权也逐轨0。该真非对角作用未提供原CM或完整算术迹非零。 [完整证明](results/R1084-away-hecke-igusa-derivative-and-trace.md)。
+
+
+**R1082：固定Jacobi PF系统在全部真实商上给原c0的精确指定角色留数**：同marked Frobenius的完整晶体矩阵保共同单位b_p，固定超几何U/V满足U(λ_H)=0及Δ_H=b_pV(λ_H)；Newton首盘恰p+1个原marked根，规范解析D_p在各根为λ_H/ρ_H。全原f标记按真实有限Frobeniusσ运输，c0=4h0b_p/(p+1)·ΣRes RσD_p/[λ(4−λ²)U]。原点项与inert共轭ε均保，跨p上界未证。 [完整证明](results/R1082-fixed-jacobi-picard-fuchs-weighted-residue.md)。
