@@ -1,0 +1,34 @@
+{
+  "resolved_axis": {
+    "run": 46335007763,
+    "job": 141573203864,
+    "head": "3a658430c3a34cac8759e9c62c78e4d172ad4492",
+    "artifact": {
+      "id": 15339796883,
+      "bytes": 18152,
+      "sha256": "150cfa57ba46d88dfc8befd2e25a94c81b720e7665e74b44d9095d8a72204845"
+    },
+    "actual_q_sha256": "83b0e5561e372db8fccd579255cf70b3b9b4ecfdf464b4442b2c420a01dce699",
+    "independent_DOP853": {
+      "position_error": 1.3688709305750433e-8,
+      "frame_error": 6.041022793745783e-8
+    },
+    "sampled_ordered_ball_ratio": 0.992656324175849,
+    "sampled_ball_violations": 0,
+    "sampled_maximum_principal_curvature": 8.272462161874966,
+    "continuous_root_certified": false,
+    "whole_surface_qualified": false
+  },
+  "first_full_period_lift": {
+    "run": 46335007733,
+    "job": 141573203801,
+    "artifact": {
+      "id": 15339627804,
+      "bytes": 603,
+      "sha256": "3245e74873340aedf04bb7c856851e92c396ef51f7f0e98f4251957c91848a57"
+    },
+    "stopped": "Before axis-fit/full-shell trials: mixed advanced indexing transposed the material array axes.",
+    "accepted_closed_shell_steps": 0
+  },
+  "continuation": "Use the actual resolved axis for the genuinely infinite angular field and direct Cartesian angle evaluator. Keep all axis fit, radial integration, full-circle Gauss, terminal pose and whole-shell quantities separate; no finite Fourier synthesis of the surface."
+}
