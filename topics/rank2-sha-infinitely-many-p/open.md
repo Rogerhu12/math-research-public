@@ -308,3 +308,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原整塔一阶商的正ordinary点已证明**：T⁻的非例外单位根使Iwasawa H¹无I挠，整Kummer饱和给每层Z_s局部真点；cI=−γ⁻¹Ic与原旗号使Z₀正号，降至特定Q_p^der∈E(Q_p)^∧。−D_bY_b逐层唯一决定该点modp^b，且原规范下m log(Q_p^der)/p≡−α⁻¹W(P) modp。尚未给任何非零位。 [完整证明](results/R1084-positive-ordinary-point-of-full-first-derivative.md)。
+
+
+**R1081：完整混合补偿与Fourier对偶已证明**：联合有限Fourier保全部tame标，给C_t=C_(1/(8bar t))；反射矩恒等在原bad⇒native S₂=0时，迫完整两平移norm-log混合和等于−2(q+1)A*ell(8)²/(8c_Ec_B)，在真Kummer选择为单位。第二Fay三角是同一全数据的symplectic Fourier对偶，P=0碰极恢复A*/8，不能另称独立零。实际混合和的独立零尚缺。 [完整证明](results/R1081-complete-mixed-compensation-and-fourier-dual-fay.md)。

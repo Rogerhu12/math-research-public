@@ -15,7 +15,7 @@
 四README blob依次99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642；读过、未变，QUEUE正确。
 23:48执行端恢复但旧tmpfs已失，23:52两库重新部分克隆（blob:none、单main、depth1024、cone+sparse-index），之后实际pull且CLI发表五条。当前git目录在/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，根math-research-public/math-research为链接；后续pull不重新截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；00:21至01:00多次实际同步命令仍不可用；01:09两库实际pull、01:18及本条发表前重试仍报No usable execution environment，依根8暂API小文本备份，恢复即补真实两pull。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 d17f1475afebfcfa7747fb1bf511ffba83082f25；私库 983f21e1266c84e953e99273cb75a1405083d2c2；2026-11-30 01:32:41 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 c6562d5b9c401cc8b6b6e5ceff91920efe1bbf56；私库 d8ccec128f0228d6722ad3da5c485030dbad4661；2026-11-30 01:35:29 UTC；四README blob未变、QUEUE保持。
 
 ## 已付结论与不能重做的入口
 
@@ -25,7 +25,7 @@ API读取（非pull）：公开 d17f1475afebfcfa7747fb1bf511ffba83082f25；私�
 ### R1081：原CM−7完整二阶
 固定E78400v1 rank2、B=X₀(49)^5 rank0，保全部16中心、√2F与norm-circle。原S0,S1恒0；BH用真实s_rat，坏全Sha⇒所有q,h上Θ∈I³；原S2非零未付。
 [完整Sczech循环](results/R1081-complete-norm-cycle-sczech-parabolic.md)及[Green平方](results/R1081-original-fourth-green-pairing.md)、[rank0混合](results/R1081-rank-zero-companion-native-second-moment.md)已核。现代cocycle取KL–T–W(2.1)整体负号；A*=−192A8≠0固定有理周期，C₁=C₁⁄₈=q(q+1)A*/8。
-[完整Fay三角](results/R1081-complete-fay-triangle-and-mixed-boundary.md)：E分布α/barα、边界A*/8、144个Jacobi角/不本原层及第三边全保。第二边是混合两norm-log；单rank0分量不代原S₂。split-Hecke尖点spike增广与原Θ不符，不当非零。mixed compensation和完整Fourier-dual三角稿已交根核。
+[完整Fay三角](results/R1081-complete-fay-triangle-and-mixed-boundary.md)：E分布α/barα、边界A*/8、144个Jacobi角/不本原层及第三边全保。第二边是混合两norm-log；单rank0分量不代原S₂。split-Hecke尖点spike增广与原Θ不符，不当非零。[完整混合补偿](results/R1081-complete-mixed-compensation-and-fourier-dual-fay.md)已核：原bad迫实际两平移log混合和为明确单位；第二Fay三角由全Fourier对偶且碰极恢复A*/8，不给独立零。
 arithmetic新π_A=AI(ψ_Bχ₋)固定level9800，2处四真角色只两对；负twist对全even-q角中心零，正核原2/7 test vector、q diamond和原I³的整比较。不是母π相同即分量非零。
 
 ### R1082：完整theta头与全几何
@@ -42,7 +42,7 @@ c11,p≡3 mod389给(d/389)=−1，两新属E^D±根数−，不可作非零中�
 [真全域桥](results/R1084-research-prime-wild-ring-class-sha-criterion.md)：K=Q√−p、389split、完整h_K及唯一p′迹，N_p=(a_p−1)，旧≤2惰测试与true cochain/finite-singular给bad⇒D_pX_p∈pE(F_p)，不加p有限条件。
 [完整local W](results/R1084-research-prime-wild-full-logarithmic-test.md)：N P=0与反对称杀首阶，真J逆、different和e=p log格modz²=Fp(HA+z)给完整W。
 [真AS/LT弧](results/R1084-research-prime-wild-physical-as-lt-coordinate.md)：v^p−v=1/√−p唯一反圆分p场，真实CM核d=w+w^p，全部p′理想运输389旗号。2W=[w^(p+1)]Ω−(H+2)[w²]Ω/3，d坐标+(4−H)/3；单弧非零不能代全迹。
-central全塔稿14d70dd与ordinary局部稿394adea已交根全文核：Y=IZ唯一，bad⇒Y∈I²，Z₀是真通常局部正点，W为其第一位。尚未证明Z₀≠0；继续全塔/全父有标树矩。
+原全塔与ordinary点已发表（链接见下），Y=IZ唯一，bad⇒Y∈I²；尚未证明Z₀≠0。central新双完整ideal截面全p^b消相位、真正有标Steinberg一阶jet待根核。
 
 ## 计算与同步
 固定CM Arb run46328398479/job141552352658于00:22:18失败：No strict positive lower bound；源SHA256 23b71e3b54539e1f1e463816fe568d557ab077a8270241cef9ee10d461e39d20。无数值证书不重跑；Chen独立已付固定量。v22 run46267290603/job141360000052已timeout，2255商链306边界B160/306，未过终门禁原样重跑。可重算输出不入git，新launch前扫全账户jobs。
@@ -59,3 +59,6 @@ central全塔稿14d70dd与ordinary局部稿394adea已交根全文核：Y=IZ唯�
 
 
 [R1084原ordinary导数点](results/R1084-positive-ordinary-point-of-full-first-derivative.md)已根全文核：Kummer饱和付整指数，T⁻的I无挠、真c号、Qp下降、每位唯一性及m logQ/p=−α⁻¹W均付。目标可研究Qp非零，不局限首位单位；central已给双完整ideal截面自动消全部相位的新稿待核。
+
+
+R1081 mixed稿已全文审发表；独立核M1/M2全部有限Fourier归一、C₁=C₁⁄₈定绝对标量、反射删点恰两项、M5全支撑及P=0碰极。新π_A两组2角色/真7向量路线仍向实际原首矩非零推进。
