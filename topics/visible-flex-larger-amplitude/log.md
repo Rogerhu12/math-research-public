@@ -89,3 +89,9 @@ Run132的17科学件、10控制、完整request/parameters/delivery已逐文件�
 12份R766四家三层完整surface结果表只换同一透明列布局，581229→292565B；300相行和每个原始token/键序/末LF完整保留。原run46165595977/1、source43914b1da832b13ffc65f9f3074446217fc065b9四exit0并不表示几何成功，原大g/II失败数值全部照旧。整树唯一非MD引用为已整读原完整历史index72fdb9ba...；其原SHA对应decoder还原的原文件。该组每件实际Python恢复与原字节全等后普通提交，独立回执保全身份。全部F64系数、输入、父状态、原source和不同rings结果保持原件。
 
 本条公共Actions真实CLI pull于2026-11-30T00:32:31.788506+00:00至fb2c428587e0c7341390c3f72318aa70554605bc后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run135-original-full-budget-integer-power-repair — Astra-larger-e4e2a2bf-20261126
+
+128的两forward原note已返ValueError: Integers to negative integer powers are not allowed.，不能称数值拒绝。135保原七科学模块内容（六不变、geometry唯一非平凡power行dtype提升）、完整原参数和四家三层、native10/18/35及独立doubled19/35/69、14真材料chart、60全报84整网；不加probe或缩预算。新几何9998B/700f0ff47a0f8560e6b7bbf40141eb9bb4cf6766位于隔离run135_geometry，原de170815几何原路径不改。root已整读变化前后、全部新supervisor/adapter/workflow/request，原共同闭包此前整读；全科学source冻结后实际新PYTHONPATH，旧同名文件不在新worktree。通过真实ordinary main提交触发4独立作业；实际run/首读/PID/退出待原记录，未返不冒成功。
+
+本条公共Actions真实CLI pull于2026-11-30T00:32:36.326882+00:00至777f9c911d182456f509c7445c7783cfff4a2e54后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

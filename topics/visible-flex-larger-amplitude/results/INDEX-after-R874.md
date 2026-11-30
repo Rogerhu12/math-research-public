@@ -25,3 +25,5 @@
 - [12份R771/R774完整可逆列表示](../notes/2026-11-30-twelve-r771-r774-complete-row-column-identities.json)：全部原字节可恢复，实际核验见同日original-byte-restoration-receipt；科学结论不变。
 
 - [12份R766完整可逆列表示](../notes/2026-11-30-twelve-r766-complete-row-column-identities.json)：300原相行及全原始字节可恢复；原失败数值照旧。
+
+- [Run135完整原预算整数幂修复](../computations/run135-concave-grip-and-cartesian-closed-torus-delivery.json)：完整4×3层60报84网；只修底数dtype，原128历史原件保留。

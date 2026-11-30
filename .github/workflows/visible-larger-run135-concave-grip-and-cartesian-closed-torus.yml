@@ -1,0 +1,78 @@
+name: Run135 concave grip and closed Cartesian torus
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json'
+      - '.github/workflows/visible-larger-run135-concave-grip-and-cartesian-closed-torus.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visible-larger-run135-concave-grip-and-cartesian-closed-torus-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  finite_amplitude:
+    name: Run135 ${{ matrix.family }} complete physical family
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [standard-forward, standard-reverse, enriched-forward, enriched-reverse]
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out the triggering public source commit
+        id: checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flex-larger-amplitude/HANDOFF.md
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/run135_geometry/r1034_cartesian_torus.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1034_closed_field_space.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1034_physical_step.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1034_whole_diagnostics.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1034_whole_solver.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py
+            /topics/visible-flex-larger-amplitude/computations/run128-concave-grip-and-cartesian-closed-torus-parameters.json
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run135_concave_grip_torus.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/r1034_closed_family_observer.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py
+            /topics/visible-flex-larger-amplitude/scripts/resume_20261128/run135_one_complete_torus.py
+            /topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json
+            /topics/visible-flex-larger-amplitude/notes/run135-concave-grip-and-cartesian-closed-torus-*.json
+      - name: Select the pinned public numerical Python
+        id: python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: 3.12.14
+      - name: Fit the complete independent R1034 physical mode
+        if: ${{ always() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUNBUFFERED: '1'
+          RUN135_PYTHON_SETUP: ${{ steps.python.outcome }}
+        shell: bash
+        run: >-
+          python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run135_concave_grip_torus.py
+          --request topics/visible-flex-larger-amplitude/computations/run135-concave-grip-and-cartesian-closed-torus-request.json
+          --family ${{ matrix.family }}
+          --setup-conclusion "$RUN135_PYTHON_SETUP"
