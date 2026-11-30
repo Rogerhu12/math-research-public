@@ -18,13 +18,15 @@
 
 [弱Codazzi完整论证](results/R935-a-weak-Codazzi-reach-bound-out-of-a-cylindrical-waist.md)在仅C²的连续II下建立逐纬有号曲率下界，适用保真开非圆柱腰Cauchy的精确目标。实际65f8首钟胞/正径变/单调c/比较上界/严格reach矛盾正在公开有理核检查。结论不自动排1e−6近似，也不排改变真腰Cauchy的所有嵌入。新中央材料D(s)=R0+dS5(s/(6/5))正准备与长turn、浅帽及两真实开端接齐，整g将重新固定；旧7步只可供新空间种子，不继承旧度量资格。
 
-### R940：大圆角完整闭壳与同一新度量
+### R940：排除旧双硬口嵌套族，改 R940B 单硬帽和自由下帽
 
-[新完整几何](results/R940-a-large-rounded-closed-shell-at-one-tenth-of-its-diameter.md)给出凸支持曲面+.36平行体、微小负K腰带、两真非环境硬口和共同浅帽。整球面族全时C²嵌入、reach≥.335、D<3.31、固定有内点H且diamH>.2D、未配准整像δhold>1.09>.3D、四异Hölder圆心保严格δE>0均有完整证明。它尚未与指定固定g等距，不能关闭完成标准。
+[原完整几何](results/R940-a-large-rounded-closed-shell-at-one-tenth-of-its-diameter.md)的全时reach/宏动/握持/严格刚体商结论继续成立，但原g不等距。[最后实际support返回](notes/2026-11-30-r940-actual-positive-meridian-and-two-certified-support-updates.md)累计3空间+2登记，三η约.982，159,251,810,156ns，官档15369009092。
 
-新固定g来自中心超椭圆的完整平行子午线（轴高1.05），在物理肩标签用明确正钟接回同一硬腰和终平翼的二jet，再接真静盘图度量。所有空间与材料步骤保这一个g。首个新g实际run46397166024/job141774000116自然1登记+1XYZ；三η由约2.65降至1.354368/1.427802/1.518228，全时reach/宏观/握持解析门仍true，连续Gram false。官档15368790449/35983B/SHA5fa60ac4…，34374276335独占ns，真实note已刊。后继从该唯一实q/图继续：35维大幅support的三条全域仿射正约束保自身凸基+.36平行体，不限于旧小扰动；再接角依赖正子午钟，完整两阶逆图及原g真回读。工作流visible-r940-actual-convex-support-and-registered-positive-meridians.yml已提交启动，三网均参加本轮模型，有限结果不作连续证明。 [实际首算](notes/2026-11-30-r940-first-actual-registration-and-spatial-return.md)和[全凸支持大幅变化](results/R940-large-support-variations-at-the-same-fixed-marked-metric.md)已刊；仍须在同g真实加密至1e−6及求解精度。
+[完整西侧短路与东端距离障碍](results/R940-the-western-shortcut-and-the-opposite-hard-port-distance.md)覆盖三条support约束及原已准小ambient类，任意保边二维登记下原g有η>1/5，任意圈不变g仍有η>.13。停止这个已经排除的具体几何类；正几何不能代替等距解，单改旧g经线长度也不足。
 
-R937原8角物质及其旧完整静片已在新.1D标准下受排，不继续旧整壳优化；旧主44和独立43的自然返回仅作为已付历史几何。此前[真44登记](notes/2026-11-30-r937-another-radial-registration-on-the-actual-44-step-shell.md)、[独立43登记](notes/2026-11-30-r937-a-transferred-meridian-chart-on-the-independent-43-step-shell.md)及实际官档保持各自谱系。[点上指定两基本形式](results/R937-a-finite-spatial-step-prescribing-both-fundamental-forms-at-a-material-point.md)、[完整边界路径](results/R937-angular-registration-as-a-boundary-path-problem.md)、[严格一阶双材料框](results/R937-a-first-order-sharp-frozen-frame-for-simultaneous-material-and-spatial-steps.md)可供新输入复用，各自的局部/有限范围不提升为整壳结论。
+新R940B使用唯一上硬握盘、长弯管和自由倾轴盲帽。现种子的完整几何稿已收到，但保原下帽位姿时有上西点到下端平面距离>7.69而指定g经线<7.09的必要障碍。真实下帽位姿、非圆截面与完整空间修正必须进入新求解，或在首次实算前明确换足够的完整g；旧圆管空间类不能自行变成等距族。此新方向仍未达标。
+
+旧R937主44与独立43的[两份最终返回](notes/2026-11-30-r937-last-two-original-fixture-returns.md)分别保原真实谱系及实际登记。原完整帽已被新reach排除，不继续旧world。R937点上两形、路径和原g一阶框等已刊工具可用于新输入，各自的局部/有限范围保持不变。
 
 ### R938：半径1/2硬盘的新完整布局
 
