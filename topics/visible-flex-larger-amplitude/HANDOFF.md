@@ -168,8 +168,8 @@ root于2026-11-30T18:06:29.711799+00:00在公共Actions临时partial sparse clon
 <!--run152-r1193-whole-fixed-metric-cap-and-rim-->152 [实测](notes/run152-r1193-whole-fixed-metric-cap-and-rim-46475288499-1.json) 双README真pull fe4f1d4557dd9d05e149d7f91df33c9e7a302159
 
 - **R1205。** R1205新双可展帽同真实闭体：整reach≥.230/D0<2.29/held>.474/闭握≥.476/E3>0，曲率包不反号且H在内在平上帽；原两对角exact，真S¹流消完整mixed后余U_u²与1−(pC′z)²，全误差<.374而实站log比>.149。完整几何不冒全g；指定终帽的flat闭母线障碍由R1210另审，继续自由帽/新g。
-<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull e8e41e1b697ad594a1b238b8409ffaeefd2199de
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull efa0a36e2bb31f8924b5418ad9d2f115c25f7590
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 36ce57639e504688935add3cd181b365858e8dc1
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 2aae1f353e8373086967dfad268a8a5f3900c962
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 15b7952a0c2d59bf07c06a3755698f96db9e99ba
+<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull e29e7d2c1ce4a8ba6e6300a3b1e234d2c48bcdae
