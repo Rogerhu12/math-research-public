@@ -228,3 +228,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：每条真实 wild 轨的首位及固定完整单位参照（2026-11-30）
 
 真实 Kloosterman 纤维在 λ₀=ζ_p+ζ_p⁻¹−2 上有 K_t≡(p−1)−[t]λ₀[r][k] mod λ₀²。原完整 old 周期为零，故每一条单独特征线均满足 P+,t(L)/λ₀≡−t·T_L,3(PZ)，无需先相减两轨。固定域 Q(√−274) 的真实最大嵌入、完整 Picard 和、2/137 局部测试与 Tunnell 非零值，给同一实际特征线的第二完整周期单位。变量局部因子与全球其它物理位保持原样；原 L 首位仍未证非零。 [完整证明](results/R1082-single-wild-orbit-first-digit-and-fixed-complete-unit-reference.md)。
+
+### R1084：全部深旧坐标及独立循环 MW 整包可同时匹配（2026-11-30）
+
+同一真实 P-core 取全单位且可逆的循环方向基，其复合域含全部深 p^D 旧坐标。各循环域的完整 regular MW 格使这些点格之和 A 在复合域中整饱和；任何本原 Tate-Sha 方向的非零有限倍都不能由 A 的点表示。因而冻结全旧坐标及 A 的任意深除点后，仍可改变该方向的全部自然 Galois 平移，原两个最后素的完整双读数行列式可为模 p 单位，去掉浅匹配的 rh 成本。R 需预先按所需深度选择；复合域额外 mixed MW 未被冻结，未获得主矛盾。 [完整证明](results/R1084-simultaneous-deep-matching-of-whole-cyclic-mordell-weil-packets.md)。

@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 4521fd2f1f4af1cfce5f1662ff287b671d0e6958；私库 cf0a5cf91522be6ffe98348f50548afe0fefa209；2026-11-30 14:48:52 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 14:48:46 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 cb0b56995f91589a57c713a38d753943ba622cad；私库 7ce62525112cdc957d16eccbb406da1f81758aa0；2026-11-30 14:49:40 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 14:49:33 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原中间完整周期
@@ -44,6 +44,6 @@ API读取（非pull）：公开 4521fd2f1f4af1cfce5f1662ff287b671d0e6958；私�
 
 [直接finite strict障碍](results/R1084-direct-finite-strict-norm-obstruction-on-faithful-factors.md)真g=σ^{p^{j−1}}−1送实际faithful MW generator，cor modp非零迫本原；degreep B≤floor(e/(p−1))，无eK成本。monic Φ/(T−ζ)整特征线/完整χ/ϖ^t给非例外阶B≤d′。独立全ram q-norm已迫min(B,j,m)≤d′，仅低1≤j≤d′仍可能deep strict，且可全为Newton例外。
 
-[精确次数压缩/整norm/全格](results/R1084-exact-degree-cyclic-compression-integral-norms-and-full-lattices.md)同Q、A≥max(2m−1,(t+1)m)，未约F=R_j+P_nH_j，W_j=[Z^t](nZ/P_n)R_j在真M_Cj整且≡u resY modp^j；TrW_j=pW_{j−1}，v_j=(resY−u⁻¹W_j)/p^j为整通常范数相容顶，去floorlog成本。全T_Cj=Zp[G]v_j⊕resT′。保真MW P时MW为regular⊕base余、整个usual p-Sha限制核0；保primitive Tate-Sha X时MW=augmentation·v_j⊕baseMW、全WC及usual Sha限制核恰〈X_j〉阶p^j。usual顶非strict，主E Sha仍未知。深全部旧坐标+独立P-core MW包fdae稿待核，mixed全MW仍保。
+[精确次数压缩/整norm/全格](results/R1084-exact-degree-cyclic-compression-integral-norms-and-full-lattices.md)同Q、A≥max(2m−1,(t+1)m)，未约F=R_j+P_nH_j，W_j=[Z^t](nZ/P_n)R_j在真M_Cj整且≡u resY modp^j；TrW_j=pW_{j−1}，v_j=(resY−u⁻¹W_j)/p^j为整通常范数相容顶，去floorlog成本。全T_Cj=Zp[G]v_j⊕resT′。保真MW P时MW为regular⊕base余、整个usual p-Sha限制核0；保primitive Tate-Sha X时MW=augmentation·v_j⊕baseMW、全WC及usual Sha限制核恰〈X_j〉阶p^j。usual顶非strict，主E Sha仍未知。[深旧坐标与完整循环MW包匹配](results/R1084-simultaneous-deep-matching-of-whole-cyclic-mordell-weil-packets.md)P-core同Q取t个全unit可逆线性行，复合U含全部深p^D坐标；各M_Ci regular⊕base使其整和A⊂M_U饱和，resX_b乃至p^eX_b均不在A/p^b。GL₂/−I故在冻结全U及A的任意深除点后仍有X_m满V_m平移，无rh损失；两真last core完整det modp unit。R须先按max(D,m)选深，未匹配M_U额外mixed点，也无所需全源连续性。
 
 三代理只ref-free源，根全审单条推。**未达到完成标准，继续，不等回复。**
