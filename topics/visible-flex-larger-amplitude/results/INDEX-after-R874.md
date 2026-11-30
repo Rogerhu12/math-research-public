@@ -255,3 +255,5 @@
 - [R1123](R1123-full-marked-cap-Sturm-tuning-on-a-thick-spherical-core-and-the-nonlinear-flat-rim-constraint.md): 真四段Sturm满位置/帧核及其圆平rim非线性不可积；有强C²差商的范围，不排纯连续族。
 
 - [R1124](R1124-the-noncircular-lip-forces-a-singular-displacement-cost-and-a-prebent-cap-pays-its-true-interface.md): 非圆真唇的非线性奇异位移成本；真实预弯大握端全rim双领三Gram，尚欠完整mixed return。
+
+- [R1122](R1122-the-original-marked-pair-imposes-a-physical-step-and-a-rank-six-quadratic-constraint.md): 原137实际材料pair的必要物理步量、rank6全非线性二次约束和真实Sobolev必要范数。
