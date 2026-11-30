@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T06:15:20.846141+00:00在公共Actions临时partial sparse clone真实git pull --rebase至ed0ae18242f9784b1049ad3e7981953d04794edf，随即核根/本题README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变，不重读。每条结论普通CLI push；NFF立即pull --rebase保上游runner行重铺重推；至少每小时真pull。本地最后成功pull为14:32:24Z至6d8a0141b86a06a6e6514ee1990d7b8f1df2c455；随后多次exec报环境不可用，公共Actions CLI持续。完整环境/规则历史在此前main H，不冒API快照为pull。§16已读bb51f8b60c8c5907662959bc45f62ca9cdb40ed3；子代理gpt-6.2-astra/ultra/fork none。
+root于2026-11-30T06:24:25.284169+00:00在公共Actions临时partial sparse clone真实git pull --rebase至70ce15d8d9c5ed5c71a8b11f70e2d40eb8f757b5；随即核双README Git 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/bff8aea253a9e6a7a4fac28d810ac454c5499fec未变。每结论普通CLI push，NFF即pull --rebase重推，至少每小时真pull。已读§16；子代理gpt-6.2-astra/ultra/fork none。本地exec仍不可用；完整原读取/授权/规则/环境史保本页原历史链接，API快照不冒pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.03D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -16,8 +16,8 @@ root于2026-11-30T06:15:20.846141+00:00在公共Actions临时partial sparse clon
 
 
 
-- **解析。** R1104–R1124完整原结论/实体/参数/限定与更早链保[此前完整H](https://github.com/Rogerhu12/math-research-public/blob/ec20756269f0fe16c802383500699844a6e67a02/topics/visible-flex-larger-amplitude/HANDOFF.md)和原论文。R1116真R=2双帽强几何/area已付欠fullg，R1123圆平floor阻非刚强C²差商，数学支改真空间预弯口；R1112真Bishop V=D。R1119小相整正环/两变型/上肩2.02+wall.76+下肩>.64三Gram，旧固定正杯由R1121锁死。R1124非圆唇奇异速率未排仅连续，新λP+Q/λ整预弯帽/rim/两collar全λ1..2三Gram。R1125从同已定wall付余三个整正环全函数稠密DN/全部jet近接及负段至α=.80，四真角区全λ越χ常值边；同闭场小相D<7.384、reach>.222、握>1.99。两末角函数/三个seam及固定非零相精化/宏幅仍欠；无限平滑无有限损逆，不能把稠密冒可解。继续R1128真实同g匹配，上帽保持自由。
-- **137已终。** 原source08da3184/run46348673087/job141616891703，science2814/exit0，6原方向220轮×13正步无接受（0新几何）；只此范围。原同g/chart精确96→192保留，连续真L=.000326783219393、U=.00589613424764，完整身份/原pull见[终态](notes/2026-11-30-run137-full-gram-newton-official-terminal.json)。R1122原确切材料pair给1ppm必有真实切平方长定向改>.000345/Cartesian切向改>.000165，精确rank6不定二次供后继；非更换g可消，非全空间无解。
+- **解析。** R1104–R1125全论证/实体/参数/限定与更早链保[此前完整H](https://github.com/Rogerhu12/math-research-public/blob/6a74b7c0c4f438312690dd117c5b19c546a867a1/topics/visible-flex-larger-amplitude/HANDOFF.md)和原论文。R1116真R=2双帽强几何/area欠fullg，R1123圆平floor排非刚强C²差商，R1126改真空间帽。R1124新预弯Dλ整帽/rim/两collar全λ1..2三Gram；R1125同wall余三正环稠密DN/全jet近接、四角全λ外返，仍欠整圈/三个seam。R1128两锚/已解袖套位移≤.010时，任意补全含全自由帽即使1ppm亦dH<1.409<.2D0；D0>7.10，须真改world轨迹。实短安装φ=.48使上体真点x>3/旧整像x<1.282，held>1.71，角/混合metric精确；径Gram缺>.90、全reach欠。下Dλ与开握原定，R1130继续全空间修复。
+- **137/138已终。** [137完整原终态](notes/2026-11-30-run137-full-gram-newton-official-terminal.json)保六220轮×13正步/0接受、连续L=.000326783219393/U=.00589613424764及源参/PID/同g图。R1122精确rank6物理步条件未实算六行。[138完整原终态](notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json)及[首实际分歧](notes/2026-11-30-run137-run138-first-actual-production-divergence.json)保真实2774/exit1、A/B全身份及原预算；谱前不同父，0分离/步长/几何，未访问非算法无下降。
 - **保全。** 36拒删维持且37实用原件；46/48/49与旧R48、全部真输入/参数/源/父/唯一状态不退。既有保护和完整表示史保[此前H](https://github.com/Rogerhu12/math-research-public/blob/38673b35f3ae236ba99e2ae36a0b13ac103e152f/topics/visible-flex-larger-amplitude/HANDOFF.md)。依根§15仅退51已完可再生行政输出662918B；每件源/完整固定参数/run/旧Git+SHA与历史入口在[再生表](notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)，18真参数/独有诊断原件保。所有原科学记录与可逆表示原值不改。
 
 
@@ -44,9 +44,9 @@ root于2026-11-30T06:15:20.846141+00:00在公共Actions临时partial sparse clon
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-forward-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-forward-46329533400-1.json) 双README真pull 07f6f6d2a8a19a9e762360dfc676ceab94282fd9
 <!--run137-original-rule-reads--> Run137 46348673087/1 双README实读 2026-11-30T03:42:15Z@65f70c644c116a5869cd6c54b21a12991a214de3 2026-11-30T04:22:24Z@4255fd4a4ba26feb1a841b6aab915d6485ebc73f
 
-- **138已终。** 原984eff5/run46359284378/job141650536700、science2774/exit1，05:49:38Z failure；谱前实重建B族9a75/2d9/758而非原A族97d/fda/f834。0谱分离/步长/新几何，非算法无下降。原整身份/时间/预算/PID与首数组分歧见[终态](notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json)、[首差](notes/2026-11-30-run137-run138-first-actual-production-divergence.json)，不归咎未测CPU库。
+
 <!--run138-original-rule-reads--> Run138 46359284378/1 双README实读 2026-11-30T05:24:02Z@6022794f40233d95f82dd8ed94d8637c21c65c9f
 
-- **139已备。** [完整8件源/请求](computations/run139-exact-parent-spectral-minimax-request.json)，原138两科学核不改。6个needs串行宿主+1行政account，最多1正式优化。各槽实生成原collar；仅acd211匹配者同PID/模块/目录接余5件，6上游及4物理身份全合后续原260min、4+4步、8×24轮、5全网/5整几何、256×500 depth2。优化入场即封后槽，原预算无缩；无fixture/指令强开/跨host科学数组。实际run未返，prepared非恢复成功。
+- **139实跑。** 原sourcef7de30e211a972f0b0b784141b13cc447d4e49f4/run46365051426/1于06:15:28Z起；[完整8件源/请求](computations/run139-exact-parent-spectral-minimax-request.json)保原138两核。6个needs串行宿主+1行政account，最多1正式优化。首collar匹配后原PID/模块/目录续全6上游+4物理身份；原260min、4+4步、8×24轮、5全网/5整几何、256×500 depth2全保，优化入场即封后槽。真实匹配/PID/接受待返。
 <!--run139-original-rule-reads--> Run139 46365051426/1 双README实读 2026-11-30T06:15:53Z@f7de30e211a972f0b0b784141b13cc447d4e49f4 2026-11-30T06:16:50Z@9ae66e97104db7e190d3964a700c5b355977c797 2026-11-30T06:17:55Z@5724d21f4ec8e50dcb28990e403e20e3b1c2b47f
 <!--run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-->135 [实测](notes/run135-concave-grip-and-cartesian-closed-torus-enriched-reverse-46329533400-1.json) 双README真pull 787d9fad7dd738ba4e454aa0374310540e8a4bf7
