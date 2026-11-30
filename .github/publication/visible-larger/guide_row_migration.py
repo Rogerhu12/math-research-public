@@ -1,16 +1,16 @@
 """Install a fully reversible column layout for a fixed set of old scientific tables."""
-import json,sys,types
+import json,re,sys,types
 from pathlib import PurePosixPath
 
-def complete_identities(table):
+def complete_identities(table,baseline):
     columns=table.get("columns")
     raw=table.get("rows",table.get("reports"))
     if not isinstance(columns,list) or len(set(columns))!=len(columns) or not isinstance(raw,list):
         raise ValueError("declared complete identity columns absent")
-    first=[("path","repository_path"),("old_bytes","original_bytes"),
+    first=[("path","repository_path","original_path"),("old_bytes","original_bytes"),
            ("old_git","original_git_blob"),("old_sha256","original_sha256"),
-           ("new_bytes","columnar_bytes"),("new_git","columnar_git_blob"),
-           ("new_sha256","columnar_sha256")]
+           ("new_bytes","columnar_bytes","represented_bytes"),("new_git","columnar_git_blob","represented_git_blob"),
+           ("new_sha256","columnar_sha256","represented_sha256")]
     if len(columns)<9 or any(columns[i] not in names for i,names in enumerate(first)):
         raise ValueError("whole identity field declarations differ")
     def column(*names,optional=False):
@@ -18,29 +18,60 @@ def complete_identities(table):
         if len(found)==1: return found[0]
         if not found and optional: return None
         raise ValueError("ambiguous complete identity column")
-    restored=column("restored_sha256","independently_restored_original_sha256")
+    restored=column("restored_sha256","independently_restored_original_sha256","independent_restored_original_sha256")
+    pointers=column("exact_json_pointers",optional=True)
+    originals={r[0]:r for r in baseline["candidates"]}
     fitted=column("fitted_count",optional=True)
     intermediate=column("intermediate_count",optional=True)
     shared=column("shared_exact_scalars",optional=True)
     named=fitted is not None or intermediate is not None
     if named and (fitted is None or intermediate is None or shared is None):
         raise ValueError("complete named member identities absent")
-    nrow=None if named else column("row_count","rows","original_phases")
+    nrow=None if named or pointers is not None else column("row_count","rows","original_phases")
+    if named and pointers is not None:
+        raise ValueError("named-v2 and recursive-v3 scopes must be distinct")
     ncol=column("distinct_materialized_columns",optional=True)
     rows=[];scopes={};pools={}
     for r in raw:
         if not isinstance(r,list) or len(r)!=len(columns):
             raise ValueError("complete identity row length differs")
-        scope={"fitted":r[fitted],"intermediate":r[intermediate]} if named else {"rows":r[nrow]}
-        if any(type(n) is not int or n<0 for n in scope.values()) or not sum(scope.values()):
-            raise ValueError("complete original member counts differ")
-        rows.append(r[:7]+[sum(scope.values()),None if ncol is None else r[ncol],r[restored]])
+        if pointers is not None:
+            scope=r[pointers]
+            original=originals.get(r[0])
+            if not isinstance(scope,list) or not scope or len(set(scope))!=len(scope) or original is None:
+                raise ValueError("complete recursive named member identities absent")
+            declared=["/" + "/".join(str(k).replace("~","~0").replace("/","~1") for k in v) for v in original[6]]
+            if len(declared)!=len(scope) or set(declared)!=set(scope):
+                raise ValueError("explicit original member pointers differ")
+            if any(not isinstance(v,str) or not v.startswith("/") or re.search(r"~(?![01])",v) for v in scope):
+                raise ValueError("invalid original JSON pointer")
+            count=original[7]
+            if type(count) is not int or count<=0:
+                raise ValueError("complete original recursive row count absent")
+        else:
+            scope={"fitted":r[fitted],"intermediate":r[intermediate]} if named else {"rows":r[nrow]}
+            if any(type(n) is not int or n<0 for n in scope.values()) or not sum(scope.values()):
+                raise ValueError("complete original member counts differ")
+            count=sum(scope.values())
+        rows.append(r[:7]+[count,None if ncol is None else r[ncol],r[restored]])
         scopes[r[0]]=scope
         if named:
             if type(r[shared]) is not int or r[shared]<0:
                 raise ValueError("exact scalar pool identity differs")
             pools[r[0]]=r[shared]
     return rows,scopes,pools
+
+def json_pointer(document,pointer):
+    current=document
+    for part in pointer[1:].split("/"):
+        key=part.replace("~1","/").replace("~0","~")
+        if isinstance(current,dict):
+            current=current[key]
+        elif type(current) is list and re.fullmatch(r"0|[1-9][0-9]*",key):
+            current=current[int(key)]
+        else:
+            raise ValueError("original JSON pointer does not select a member")
+    return current
 
 def restoring_namespace(repo,head,spec,p):
     saved={};missing=object()
@@ -72,7 +103,9 @@ def install_guide_rows(repo,item,head,when,p):
     if spec is None:
         return {}
     table=json.loads(p.source(spec["table"]))
-    rows,scopes,pools=complete_identities(table)
+    baseline=json.loads(p.source(spec["baseline"]))
+    rows,scopes,pools=complete_identities(table,baseline)
+    recursive="exact_json_pointers" in table["columns"]
     if len(rows)!=spec["expected_count"] or sum(r[1]-r[4] for r in rows)!=spec["expected_gross_bytes"]:
         raise ValueError("complete original and columnar table group differs")
     if len({r[0] for r in rows})!=len(rows):
@@ -80,7 +113,6 @@ def install_guide_rows(repo,item,head,when,p):
     receipt=p.path_ok(spec["receipt_path"])
     if not receipt.startswith(p.TOPIC+"notes/") or p.file_at(repo,head,receipt) is not None:
         raise ValueError("new actual restoration receipt differs")
-    baseline=json.loads(p.source(spec["baseline"]))
     if not baseline.get("complete_current_tree_scan") or baseline["head"]!=spec["expected_baseline_head"]:
         raise ValueError("complete reference baseline differs")
     candidates=baseline["candidates"]
@@ -141,20 +173,35 @@ def install_guide_rows(repo,item,head,when,p):
         if [desc["bytes"],desc["git_blob_sha"],desc["sha256"],desc["expected_sha"]]!=[newsize,newgit,newsha,oldgit]:
             raise ValueError("whole replacement identity differs")
         after=p.source(desc)
-        data=namespace["restore"](after)
+        data=namespace["restore"](after,table_paths=scopes[path]) if recursive else namespace["restore"](after)
         if data!=before or p.sha(data)!=oldsha or p.gitsha(data)!=oldgit or len(data)!=oldsize:
             raise ValueError("independent exact original-byte restoration failed")
         document=json.loads(after)
         named=path in pools
-        for member,count in scopes[path].items():
-            encoded=document[member]
-            expected_schema="exact-json-named-columns-v2" if named else "exact-json-row-columns-v1"
-            if encoded["schema"]!=expected_schema or encoded["row_count"]!=count or (ncolumns is not None and len(encoded["columns"])!=ncolumns):
-                raise ValueError("complete row scope differs")
-        if named and len(document["fitted"]["shared_scalar_tokens"])!=pools[path]:
-            raise ValueError("complete scalar pool differs")
+        if recursive:
+            original=json.loads(before)
+            counts=[]
+            for pointer in scopes[path]:
+                original_member=json_pointer(original,pointer)
+                encoded=json_pointer(document,pointer)
+                if type(original_member) is not list or not original_member:
+                    raise ValueError("original named member is not a complete scientific table")
+                count=len(original_member)
+                if encoded["schema"]!="recursive-row-columns-v3" or encoded["count"]!=count:
+                    raise ValueError("complete recursive row scope differs")
+                counts.append(count)
+            if sum(counts)!=phases:
+                raise ValueError("all original recursive rows differ from the complete census")
+        else:
+            for member,count in scopes[path].items():
+                encoded=document[member]
+                expected_schema="exact-json-named-columns-v2" if named else "exact-json-row-columns-v1"
+                if encoded["schema"]!=expected_schema or encoded["row_count"]!=count or (ncolumns is not None and len(encoded["columns"])!=ncolumns):
+                    raise ValueError("complete row scope differs")
+            if named and len(document["fitted"]["shared_scalar_tokens"])!=pools[path]:
+                raise ValueError("complete scalar pool differs")
         restored.append([path,oldgit,oldsha,oldsize,newgit,newsha,newsize,phases])
-    report=dict(schema="complete-scientific-row-columns-actual-restoration-v2",
+    report=dict(schema="complete-scientific-row-columns-actual-restoration-v3" if recursive else "complete-scientific-row-columns-actual-restoration-v2",
         actual_pull_head=head,actual_pull_utc=when,baseline=spec["baseline"],identities=spec["table"],
         decoder=decoder,decoder_dependencies=spec.get("decoder_dependencies",[]),count=len(restored),original_bytes=sum(r[3] for r in restored),
         columnar_bytes=sum(r[6] for r in restored),complete_original_rows=sum(r[7] for r in restored),
