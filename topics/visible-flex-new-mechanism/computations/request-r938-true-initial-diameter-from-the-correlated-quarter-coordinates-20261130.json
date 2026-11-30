@@ -1,0 +1,11 @@
+{
+  "identity": "R938-complete-scale-four-initial-enclosing-sphere-and-fixed-target-radius",
+  "original_public_run": 46452894374,
+  "chosen_scale": 4,
+  "scope": "New exact degree-twelve controls of the sum of the squared horizontal and vertical coordinate bounds for the actual initial quarter. Reuse the already measured initial mild generator bounds. Source and parameter provenance and mathematical full-sphere extension are in R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md.",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r938_bound_the_actual_quarter_turn_in_the_complete_initial_enclosing_sphere.py": "bbe086ed17b96a4d90e9bd171f596e7e295fc9e115f4c71517582e414e82a182"
+  }
+}

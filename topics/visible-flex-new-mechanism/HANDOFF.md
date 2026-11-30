@@ -40,13 +40,13 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 **R938：旧715/半幂/整领限原输入和原类，详open/notes；新λ4的完整初g固定，不跨材料相加。**
 
-[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、D0<2.80、diamH≥1.70、整初像宏距>.895及δE>0；硬片绝对.28球不代自由肩。实际选λ4后全初相g含混合项固定；λ1/2/8/64是不同材料。
+[新完整弯折参考](results/R938-a-complete-marked-reference-sphere-with-a-large-bending-disk-and-one-frozen-metric.md)已证理想全时C²嵌入、D0<2.80（现[共同球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)改进为2.682）、diamH≥1.70、整初像宏距>.895及δE>0；硬片绝对.28球不代自由肩。实际选λ4后全初相g含混合项固定；λ1/2/8/64是不同材料。
 
 原上口/硬盘证明及19个binary端项实核沿results；数学全μ证明不自动授binary中间μ。
 
 [十八次邻时更新](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md) run46476801052/job142053034591为10块/29试/18工作步/0全门，570293873531ns；官档15406681980/207267B/SHA02788bbb…。真base23335548…/nodea2c9b69d…(21,186,3)。末η1.60132/κ×.28=5.55166/球4.60131，U_z−.910784、弦1.12290、两径亏额负、宏比.33823656；真硬盘仍侵.20192928。保.98125和新.505/.575，中时κ×.28=110.79/119.67，.575球32.95。继续真硬姿态/宽肩，.1D0必要门与绝对充分设计尺分开；径钟不计新像。
 
-[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。该姿态仅p0径已通；[对径证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以L−<1.954、初切−e_x迫U−,x<.136，排该姿的>.51；同文实际最短线逐出口证明也排该具体姿的径Gram1e−6，不控近g连接。[全标记对出口界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)以真开发速度/mark方向误差、两端可分配弧和全出口inf给任意姿态必要门，角胞才授全出口下估。两径端向投影共同选择新大姿，再接宽肩/抬外缘。保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。新源保19真父，6刚姿先两径/硬盘有限筛，再186空间/姿态列宽肩及相邻节点/中点共同LSMR；.94375/.98125保留，全部新实体门同体读，选择失败也落真费用。
+[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)对原下盘精确g迫U_z<−.758；实际最短线排旧上口−.25至径Gram1e−6，仅所述数学硬片输入。Q_y(t),b=(.74t,0,−.62t)全相硬片.28球及单p0真长端迹通过；[对径证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以真实pπ及全出口最短线同时排该姿的精确g和1e−6径容差，不排新硬姿或新下盘。[全标记出口界](results/R938-first-exit-length-bounds-for-all-registered-hard-disk-pairs.md)保真开发速度/标记误差、可分两端弧及全出口inf，连续角胞下估才给全出口界。实际finite原函数不继承解析门。初相共同球给D0<2.682、目标.2682；新624有理控制等公开实际返回。继续物理改形和全肩，径钟只改注册。
 
 [全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已证全三Gram<1e−11、下盘+领含全部自对的两序两号.28。限定共同连续五阶残量精确障碍不排一般C²；实际finite原函数和未接完整肩仍另做。
 

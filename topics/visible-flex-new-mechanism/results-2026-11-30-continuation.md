@@ -523,3 +523,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R938：十八个邻时更新与两个中时曲率峰](notes/2026-11-30-r938-eighteen-coupled-steps-and-the-two-midtime-curvature-peaks.md)：原g和真实21节点完整保留；0全门，硬盘侵入及.505/.575坏峰作为后继实际输入。
 
 [R935：首次48独网与有限回放配置](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)：如实记0提案配置失败与新费用，修复后复用真实48已付读数。
+
+[R938：固定初相的完整共同包围球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)：数学 D0<2.682、固定目标.2682；实际binary相关控制单列新公开计算。
