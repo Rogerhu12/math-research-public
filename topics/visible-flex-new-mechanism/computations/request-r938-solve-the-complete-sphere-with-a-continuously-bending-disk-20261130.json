@@ -1,0 +1,58 @@
+{
+  "identity": "R938-one-frozen-metric-on-the-marked-bending-disk-and-its-entire-shoulder-v1",
+  "entry_point": "topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py",
+  "workflow": ".github/workflows/visible-r938-complete-sphere-with-a-continuously-bending-disk.yml",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py": "86f0e1590ead496c8bc46f53eb140318218e45e6ebbdc988f237b36f63b3752e",
+    "topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py": "6f2f12392c3dcacd5b9657958c6b308aa574541ac417f9ad7d519558ac97edb3",
+    "topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py": "2460ce18860349397cc9fceca068132830393f962e8680dc40f91042e4524ec8"
+  },
+  "candidate_reference_scales": [
+    1,
+    2,
+    4,
+    8,
+    64
+  ],
+  "absolute_trial_radius": 0.28,
+  "working_meshes": [
+    {
+      "nr": 4,
+      "na": 20
+    },
+    {
+      "nr": 5,
+      "na": 24
+    }
+  ],
+  "independent_mesh": {
+    "nr": 7,
+    "na": 36
+  },
+  "working_times": [
+    0.3333333333333333,
+    0.6666666666666666,
+    1
+  ],
+  "independent_times": [
+    0,
+    0.16,
+    0.46,
+    0.78,
+    1
+  ],
+  "steps": 8,
+  "trust": 0.075,
+  "regularizer": 0.069,
+  "active_count": 18,
+  "line_search": [
+    1,
+    0.5,
+    0.25,
+    0.125,
+    0.0625
+  ],
+  "scope": "Start a new physical sphere with one continuously bent Euclidean disk and held marks. Compare distinct fixed reference inputs at time zero and retain the first meeting the sampled absolute initial geometry, or an explicitly reported one meeting relative initial geometry. Freeze its complete original metric and reference positions. Each spatial and time resolution is tested against that same initial geometry. The preserved endpoint cap gives a full-image lower macroscopic distance. Finite data alone do not certify reach or continuous isometry. No old spherical-wall state or fixed fractional-collar search is resumed."
+}

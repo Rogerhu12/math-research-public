@@ -1,0 +1,54 @@
+name: R938 complete marked sphere with a continuously bending disk
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-solve-the-complete-sphere-with-a-continuously-bending-disk-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  solve-complete-sphere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-solve-the-complete-sphere-with-a-continuously-bending-disk-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_meshes_and_fixed_reference_grams_for_the_bending_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_joint_cartesian_derivatives_for_the_actual_disk_bend_and_return.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the complete physical inputs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-solve-the-complete-sphere-with-a-continuously-bending-disk-20261130.json')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='54a7ddea149c2bd9fa51db536169f00af1054a1e1104c184fcbf28eb95ae86df'
+          for n,h in json.loads(p.read_bytes())['source_sha256'].items():
+              assert hashlib.sha256(Path(n).read_bytes()).hexdigest()==h,n
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Freeze the chosen complete metric and move the physical shoulder
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r938_solve_the_complete_marked_sphere_at_independent_bend_times.py' 'topics/visible-flex-new-mechanism/computations/request-r938-solve-the-complete-sphere-with-a-continuously-bending-disk-20261130.json' actual-bent-shell
+      - name: Keep the attained full state and separate scientific times
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-complete-marked-bending-sphere-${{ github.run_id }}
+          path: actual-bent-shell/
+          if-no-files-found: warn
