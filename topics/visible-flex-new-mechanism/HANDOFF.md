@@ -30,7 +30,7 @@ H15由45加2至独立47（官档15394865201）；H17三层三径因g−dr²非�
 
 [H18实返](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md) run46456479616/job141980773130自42加1至43、8试、2949796477771ns/13091unit；官档15401340910/21249B/SHA c09b3f9f…。原打印独网仍属42，不能充43。H20直接恢复43的两物理场/帽姿并打印真入选trial，以[实际腰逆曲率演化和三Gram修正](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)构造整中央并C²回肩；固定材料角锚、共框/拟合框两响应都实测，再全XYZ/帽位姿改形。51×63/七相留出、535s末预算；不与H19独立47相加。[边界面积与位移尺](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)沿用完整前提。
 
-R935原半径二jet/双势、边界面积/真实位移尺沿results原全域前提；一般二维径仍开，近C0g不冒连接/曲率或全类排除。
+同名腰演化正文已扩至全肩：在实D≥D0条件下切掉高谐/角锚、中心真积分到帽轴，单位折切保理想G；全肩三Gram两式不除末端b。精确平面纬圈D^{j²}|v_j|守恒及其有限混合误差下界，促用全域非平面XYZ；不作一般嵌入排除。
 
 **R940B：原单帽g，原真实7空间3图。** [共同minimax实返](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md)0新，η.25638951/D10.24277883/κτ.87483327/held3.17603378，完整同g仍开。材料选择run46443231206达120min，部分官档15401810265/1895733B/SHA1ac69617…；旧C8部分档同次只读原summary/NPZ成员，不补零计数或未知费用。新源恢复实存物理/径向场，以真实纬圈平均和平滑径场选固定SPD三Gram，先保两套完整几何和目标Kτ²，再立即在同新g做全XYZ二jet四轮/101×239独网；未实返不登记新料或接受。
 
