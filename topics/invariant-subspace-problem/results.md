@@ -52,6 +52,8 @@
 
 ## 新增结论
 
+- **FIRST完整登记／C37全部QQ常数域、十五原来源、固定S8及原重数普通拼合** — [r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)：source716b5101/55071B/1532行、input693e4321/20095B/472行完整静读0预执行。已成功必要输入21842字符原数学字节不变并纳同一120秒；一次完整QQ分解，每全域先成15 NUM/DEN和真实模数余商，固定源序gcd/S8，EB降头不借泛域5界，allgcd0/余非零分量整保。实际ΣAi ni+Bf=S8后保原m厚度与全积DAG，最终Kold c Fopen S^(5+8Σm)全15actualDEN回原，不新倒x头。唯一120s/1GiB/外135待实际返回。
+
 - **完整纯原消去／unit211一般R的全十六最高系数、平方零极化唯一迹与六几何式** — [R150-appendix-unit211-general-R-complete-sixteen-highest-original-nilpolar-trace-recovery-and-six-geometric-equations.md](results/R150-appendix-unit211-general-R-complete-sixteen-highest-original-nilpolar-trace-recovery-and-six-geometric-equations.md)：同固定K的精确e2位置，实际Hermite与ruling三方向同ker(ev_R)可逆换基；十维三次乘法的普通左逆与全部Y/H余式保H双根。原nilpolar四误差直接付C0/B1/C1/Γ，d,b,c,a_tr,ρ唯一恢复及双向理想全显式，不反a_tr或B2；余六几何式G³倍数逐条准确，全部16最高理想与J全16/六S/四恢复差精确等价。原接触H(R)付款范围、同尺度与(L−L′)J重叠误差完整；一般R原N/mean仍开，0数学执行。
 
 - **完整纯原呈示／u0两个真D值的全基free7、真mean后free14及物理长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)：wt(α,z)=(2,3)时两个实际最高形z²−dα³、α²z互素，全syzygy降最高权证明完整初始理想；第三真实首一q5的两原乘子及三交叠齐全，基1,α,…,α4,z,αz在普遍参数环真自由，任意含幂零基变换保。真qb扩到free14、剩余七原值×14基=98列精确模呈示。显式α²厚度商及含b四元商被z杀，完整Fitting核像给每Artin基旧z后长度≤5L/10L、同m≤30L，不倒新头/范数、不宣称局部化free或整图排空。0数学执行。

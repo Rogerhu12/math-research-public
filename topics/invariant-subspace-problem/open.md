@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-general-nilpolar-six-3966-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-C37-all-fields-first-3967-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭。3965一般u0真free7/14、7余源98列及旧z后纤维≤5/10/同m≤30已刊，新稀疏原NP/全部14元输入静备。[3966一般R全16最高系数的nilpolar迹恢复](results/R150-appendix-unit211-general-R-complete-sixteen-highest-original-nilpolar-trace-recovery-and-six-geometric-equations.md)在真实精确e2图用完整三次左逆/全部除法余式，原平方零polar普通付C0、B1、C1、Γ；唯一恢复d,b,c,a_tr,ρ和全部误差，余六几何S式及J全16标签与原最高理想双向。H双根、a_tr0/未付头、原K/germ/尺度/换图(L−L′)J全部保；原N和活动mean须继续同点回代，不称一般e2已闭。双差七值/其它分拆继续。
-2. rankH5：single5、4+1 q0/p0及3959 Hline0已闭，同图Hline全局unit；3963全15原来源普通返必要C37，所有未知x/重数保，全QQ因子新FIRST静备。[3964真实Gram Schur三头普通覆盖](results/R150-appendix-essential-four-unit-four-plus-one-rank-five-actual-Gram-Schur-three-head-ordinary-cover.md)以旧z主块det2z³作同点合同，块[[ℓG,zjG],[zjG,2z²kG]]；真第4jet补6列detΔ6=(detÛ)²u^-6detK为旧unit，显示完整三乘子付(ℓG,jG,kG)=(1)，不付任一头或detG。jG=kG0条件z†/w†误差也完整，仍未排空；不改3960固定源或重跑。新wholeC37保全部原分子最大z8/actualDEN/模数余商；其它分拆和ISP继续。
+2. rankH5：single5、4+1 q0/p0与3959 Hline0已闭，同图Hline全局unit；3963必要C37全未知x/原重数保。3967[全部QQ因子全15原值固定S8 FIRST](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)源码1532行/55071B、输入472行/20095B全静读，旧成功21842字符数学前缀逐字同且仅为同120秒内新目标必需输入；每域全15 NUM/DEN/模数余商先成，固定0…14与S8，allgcd0或余非零整原分量保。原重数幂差和累计ordinary DAG给最终Kold·c·Fopen·S^(5+8Σm)，不膨胀support/不付7x−4。唯一120s/1GiB/外135待返；3964真实Schur三头保而未添入本源。其它分拆与ISP继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。

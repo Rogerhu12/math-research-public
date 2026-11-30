@@ -109,3 +109,9 @@
 - H(R)只用4f4261§2(13)精确e2图；root取读c43§1真Hermite四基、§7/8原pencil补基。两组三方向为同ker(ev_R)基，无新增单minor；C−C′=(L−L′)J与J可逆平方零换基保全图厚度。
 - 原四nilpolar支付C0/B1/C1/Γ后唯一恢复全迹和ρ，剩余六纯几何S及全J与16最高方程普通双向；原N/mean/固定K实际位置和所有开放条件仍须同点处理，未排空e2。
 - 本地exec故障已定位为默认cwd消失，显式有效cwd恢复；05:56:58公共实际部分clone/pull与05:57:21私库同操作成功，根/题规则未变、QUEUE准确。新wholeC37源/input已交，完整静审后仅一次原预算调用。
+
+2026-11-30 14:04 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3967 source716b510101a05b2673baeaab87d35648fc1484b2/55071B/1532行、input693e4321f60e27658e8d7535446b8021b7287dba/20095B/472行全静读；from flint至旧EOF21842字符精确相同，新tail全部读，无数学/import/AST预执行。
+- 源SHA256 c81c9a880ea7afa6c352f3db335f9fbea86e0385662fea9e4c1f4a4bcd36cda3；inputSHA256 2700486a66c1e5dcaea22fd7f33b2774bfeaabafd9c16a5cd0f43cfe64a4258c。所有原z度(-1×8,5,6,6,6,8,7,7)自含核；一次全QQfactor/每域全15actualNUM/DEN模数余商/固定S8。
+- base ΣAi ni+Bf=S8实际展开后，原m幂差及全积普通DAG保所有模数项；最终Kold c Fopen S^(5+8Σm)，全部15actualDEN回原；不反7x−4、不把allgcd0/余非零的原分量删掉。
+- 注册唯一 ISP-8542-20261130-four-plus-one-C37-all-fields-fifteen-support-eight-3967-first，120s/1GiB/外135，旧成功prefix只作必要输入。3959头零独立证书不重跑；新Schur不暗添第16来源。结果严格按实际返回续，普通ISP未完。
