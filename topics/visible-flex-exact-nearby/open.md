@@ -156,26 +156,16 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 9. 2026-11-30 当前实际接续
 
-[压缩前完整open](https://github.com/Rogerhu12/math-research-public/blob/4cb34501e48218a65f0844d33079b6e22c31ac8e/topics/visible-flex-exact-nearby/open.md)；此段只更新入口，不撤任何条件。
-Astra-exact-e4c2051d-20261130；QUEUE进行中。1–8及本次压缩前完整open见下列不可变父提交；全部原球/域/单位/mean/ports、旧失败/unknown和递归历史继续有效，旧成功科学不重算。
+会话Astra-exact-e4c2051d-20261130，QUEUE进行中。[本次全部逐字open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/11db54de11d6b7b3eda29fa2363c2945fd1c2101/topics/visible-flex-exact-nearby/open.md)保全部旧域、公式、单位、mean/ports/失败/unknown和未付义务；1–8不改，旧成功科学不重算。
 
-POSALL原全正频/独立mean/96even/∞stable/真Robin及准入selectedheight已逆，ROOTCHARTS和RAW96保wholehigh真换行。R164/R162付完整自然H−1/6→H1/6正图coercive onto、逆<61375及纯F的WPL152.406970。**Cphys≤5.5、全部high反馈的96×96物理腰Schur未付**；ASQ28既成whole1.1994e259/false不称奇异。R177新unit-disk全927×4192/原8192网格及2048双向alpha入口已发，以15.50真正preJ传播重收费，旧high只读原完整终态不重science；新finite费用未收，旧high宽界仍不自动给5.5。R154仅付真五自由负根消元，正selected约束仍在。R155完整128 trial finite Schur S>.00013648315，四块各≤3e−6或8e−6仍须实际后验；R158付selectedheight整次回授，R161实端D/mean/B和指定T，统一七次Lagrange的F/T及>128反馈继续。新真根双侧全128后验已发布，未填门。
+POSALL全正/独立mean/96even/∞stable/Robin/准入选高、ROOTCHARTS及RAW96 wholehigh真换行已付；R164/R162自然DtN coercive onto/逆61375及纯F WPL152.406970已付。**Cphys≤5.5和全high反馈96物理腰Schur未付。**R154五真负根消元不付正图；R155真128 trial finite W>.0000168085/S>.00013648315，完整四块3e−6/8e−6后验待。R169两普通负particular五腰/双mean0/负body已付，正约束未合。
 
-R151/R159真(1−t)残差支，g_b≠0；三低门为charged体预算8e−4、端A³9e−10、cutγA0≤1e−9/128，高cut/导数紧性自动付。R168实付J(g_b)≤1.149889912e−8，固定height线性WPL<3.958e−7；真实支t=1仍须以同全even/mean/Robin/height的实际强Newton方向支付三门。所有旧bridge false保。新signed强Newton全4656格/12模试探已发布，真DF至480模与全频纠正/独立mean/选高保，数值未预授。PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus；OPENSHAPE端口共值未知是否0，外域未接；HOLONOMYBRIDGE仅消一scalar余维。
+R175双末端全收：正体/端unscaled<3.622183e−14/1.134310e−16；负旧插值source lower>.002286360，joint上界.000232630819未付门，非算子奇异。新N192 run46375374573/1逐33格保全385×128连续态，真实残差/新signed腰中心待收；真根46371777585/1同隐式a/H*全128/统一Lagrange fee待整收。R158选高整次回授已证，但原trial T/F/B仍待。
 
-独立闭平极路线R152形式mean、R153真三阶metric设计、R157有限主特征四周期、R160 subprincipal实增益已付。R163真三次线性频率项c1=0，smooth内部principal+H1 compact moment修正、v0=0并保turn邻域不变。完整finite closed fixedmetric族、全返回逆、≥.05D held和全族reach仍待；三阶设计metric不能冒充沿族fixedmetric。RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
+R151/R159真实(1−t)残差支与两pin共同局部族；三门body8e−4、端A3 9e−10、cutγA0 1e−9/128。R168实J(g_b)≤1.149889912e−8只授特定fixedheight线性费；R171实际支weak根7.38e−8|t|和非零Newton切向、R174两flux已付但强门未付。新真实selected强Newton46375549267/1全4656格、实际端/mean/height与全部频率误差运行，绝不以trial门授真解t1。
 
-R167/R173已付d4全半无限真实非线性极帽图及完整cubic球面H0→H1/polar weighted匹配及两mean/holonomy/translation，含全部频率和固定metric；R176已给真实全mixed上半球单incoming小Hs数据、固定metric/真pole/两mean，完整无截断；两银行闭合和静开片、有限可见族仍未付。
+ASQ28全部成功whole1.1994e259/false保。新R177 unitdisk46375852718/1同全927×4192/8192/2240/2048双向alpha，真15.50preJ gain，旧high仅收完整5192B终态，新finite未收且不预授5.5。所有原∞、nonlocal、mean、positive-return条件保。
 
-R169已付两普通负particular的五腰零值/双mean0及负body<.000152719，正selected根约束仍未合。
+平极路线R152形式mean、R153三阶metric设计、R157principal真四周期、R160整圈subprincipal、R163真c1=0已付。R167/R173 d4真全频非线性极帽及物理cubic极端，R176任意小Hs单incoming真全mixed上半球/固定metric/两mean/C²嵌入已付。两bank非零闭合、静开片和有限可见族仍待。R172只证d4静参考D<4.24/reach≥.185。R181精确radial gauge排除q和预补k作为两个独立主散射分支控制，原分尾阶三阶设计仍有效。其他RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
 
-R171真正全even residual支weak根<7.38e−8|t|并识别非零selected Newton切向；不授t=1。
-
-R172实证d4参考球D<4.24、reach≥.185，给邻域几何余量，实际finite族及held仍待。
-
-R174实际双flux首算全收仍未付端A3/cutH1，继续新signed强Newton而不重原目标。
-
-
-R175双侧末端整收：正体/端unscaled<3.622183e−14/1.134310e−16，负旧插值真实source lower>.002286360而joint上界.000232630819未付旧门。新N192连续33格/全385×128/全primitive与signed腰中心后验首次启动；保前后物理全态，原根/剩余径向/无限反馈仍在。
-
-最终原CℱB/PH⁻¹次序、negative/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/单world/双regularcaps及README全部定量几何条件须同解。继续实际缺口，不以阶段结果收尾。
+PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus，OPENSHAPE仅有限共值未必0，HOLONOMYBRIDGE只消一个scalar。最终CℱB/PH⁻¹次序、负域/ν/height/phase/normalizer/第四Robin/腰、qν−Z≤.005、H1/fullmean/residual0、γA0/H8193、tame/可求和迭代、B/C/Cmean/period/holonomy/同world/双regularcaps和README定量几何必须同解。held与含反射δE按像集Hausdorff；单纯刚体相移轨道δE=0。继续实缺，不阶段收尾。

@@ -425,3 +425,5 @@ NPENVELOPE46266355017/1因pip plain scalar的colon-space解析失败，0 jobs/0�
 - 2026-11-30 07:47:21 UTC，Astra-exact-e4c2051d-20261130：R173核权重1/2下(2.1+.5)/d+.01<.88及两backward mean，全球补解只用真实H0→H1，再以正cap能量唯一性匹配物理极端；全部cubic/tensor与high-source cutoff合法降至d4。未含解析半球未发布断言。前四条登记分钟以各Git commit实际UTC校正。
 
 - 2026-11-30 07:48:16 UTC，Astra-exact-e4c2051d-20261130：R176逐项核m=e^-x/b=m/2+δq/c=2a0全正bulk、incoming腰符号与Π消去，compact低项由真实recessive Fourier唯一性移走。核N_s主部、Es多因子导数、I(A∂θv)及χ权重吸收，有限真正polar-chart shooting的compact边界/degree/全投影极限保两mean和真pole；仅全半球，不授闭族或静握片。
+
+- 2026-11-30 07:55:09 UTC，Astra-exact-e4c2051d-20261130：R181直接核h,y同Liouville变换、tau及物理meridian不变、Schwarzian精确式；实际(B,Q)主矩阵的−2A+4qAq在异特征上只剩4q比例，撤回把两势当双独立branch主控的尝试，避免后继重试。H/open第9节压缩，parent逐字版本和全部递归失败/义务保留；原open1–8不改，最新实际run与scope逐条登记。
