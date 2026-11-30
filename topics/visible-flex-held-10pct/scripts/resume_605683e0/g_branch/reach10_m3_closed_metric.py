@@ -49,13 +49,14 @@ def fourier_extension(A,theta,degree=320):
     # Bernstein's inequality for trigonometric polynomials, applied twice, and
     # the zero first derivative at a maximum of the signed polynomial.
     r=Q(22*degree,7*theta)**2/2
+    if not 0<=r<1:raise ValueError('Angular grid insufficient for this true Fourier degree')
     factor=float(up(float(1/(1-r))))
     return float(up(factor*np.max(up(abs(A.c)+A.e))))
 
 
 class Grid:
-    def __init__(self,N):
-        self.N=N;cos,sin=trig(N);ix=np.arange(161)[:,None]*np.arange(N)%N
+    def __init__(self,N,degree=160):
+        self.N=N;cos,sin=trig(N);ix=np.arange(degree+1)[:,None]*np.arange(N)%N
         self.cos=2*cos[ix];self.sin=2*sin[ix];self.cos[0]=1
     def evaluate(self,A):
         h,m,k=A.c.shape
@@ -108,24 +109,24 @@ def radius_fit(canon,a,b):
 
 
 def audit(data,grid,canon=None,rim=None):
-    knots=data[0];N=grid.N;peak=np.zeros(3);where=[None]*3
+    knots=data[0];N=grid.N;degree=2*(data[1].shape[1]-1);peak=np.zeros(3);where=[None]*3
     for i,(a,b) in enumerate(zip(knots[:-1],knots[1:])):
         C,U,*_=controls(data,i,False,rim)
         F=grid.evaluate(U);T=grid.evaluate(angular(C,1))
         UU=polynomial_product(F,F);UT=polynomial_product(F,T);TT=polynomial_product(T,T)
         if canon is None:
-            er=fourier_extension(elevate(UU,10)-cap_E(float(a),float(b)),N)
-            et=fourier_extension(cap_rational(TT-rational_coeffs(radius_power(a,b,2,10)),a,b,2),N)
-            off=fourier_extension(cap_rational(UT,a,b,1),N)
+            er=fourier_extension(elevate(UU,10)-cap_E(float(a),float(b)),N,degree)
+            et=fourier_extension(cap_rational(TT-rational_coeffs(radius_power(a,b,2,10)),a,b,2),N,degree)
+            off=fourier_extension(cap_rational(UT,a,b,1),N,degree)
             vals=(er,off,et) # E>=1
         else:
             sig=canon.sigma_error
-            er=up((fourier_extension(UU-Coeff(1),N)+3*sig)/(1-sig)**2)
+            er=up((fourier_extension(UU-Coeff(1),N,degree)+3*sig)/(1-sig)**2)
             vals=np.array([er,0.,0.]);mid=(a+b)/2
             for l,h,ut,tt in zip((a,mid),(mid,b),halves(UT),halves(TT)):
                 lower,fit,gap=radius_fit(canon,l,h)
-                off=up(fourier_extension(ut,N)/((1-sig)*lower))
-                et=up((fourier_extension(tt-fit,N)+gap)/(lower*lower))
+                off=up(fourier_extension(ut,N,degree)/((1-sig)*lower))
+                et=up((fourier_extension(tt-fit,N,degree)+gap)/(lower*lower))
                 vals=np.maximum(vals,[er,off,et])
         for k,v in enumerate(vals):
             if v>peak[k]:peak[k]=v;where[k]=i

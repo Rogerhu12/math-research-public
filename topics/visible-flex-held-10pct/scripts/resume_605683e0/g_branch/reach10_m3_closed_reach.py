@@ -64,6 +64,10 @@ def over_radius(A,a,b,p):
 def controls(data,i,polar,endpoint):
     knots,pos,d1,d2=data;a,b=knots[i:i+2];h=b-a
     P,Q,V,W,S,T=(Coeff(q) for q in (pos[i],pos[i+1],d1[i],d1[i+1],d2[i],d2[i+1]))
+    if isinstance(endpoint,dict):
+        if i==0 and 'left' in endpoint:
+            error=endpoint['left'];P=Coeff(P.c,error[0]);V=Coeff(V.c,error[1]);S=Coeff(S.c,error[2])
+        endpoint=endpoint.get('right')
     if endpoint is not None and i==len(knots)-2:
         Q=Coeff(Q.c,endpoint[0]);W=Coeff(W.c,endpoint[1]);T=Coeff(T.c,endpoint[2])
     C=stack((P,P+V.scale(h/5),P+V.scale(2*h/5)+S.scale(h*h/20),
