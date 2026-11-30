@@ -353,3 +353,5 @@
 - [R1166 — spatial meridian return and central geometric repair](R1166-spatial-meridian-return-with-a-central-stop-repairs-the-diameter-chord-radial-curvature-and-held-witness.md)：held/两旧站/中心经曲率/半壳分离实付，全reach与两角行未付。
 
 - [R1167](R1167-entire-isometric-moving-cap-collars-and-a-forced-transverse-width-in-the-real-prebent-shoulder.md) — 两整角运动帽collar跨真实flat/负K界面，强C²全相等距并接8条2.00长负K出口；深肩若两刚翼夹持，真实材弦给有限宽度障碍，不能只缩条。全2.85道/角隙/共同turn未付。
+
+- [R1168](R1168-the-two-transverse-moments-close-on-every-mark-of-the-middle-annulus-and-both-rotating-caps.md) — 同R1152g两中心横矩逐全角真解，整中环/两转帽三Gram行与全径行精确，held>1.83；有限高频费用实付，小准备弯有.87管，宏场全II/reach与其余角行仍欠。
