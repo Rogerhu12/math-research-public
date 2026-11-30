@@ -429,3 +429,7 @@ Howard 原 finite/singular 分子的精确 endomorphism 恒等式给 Uℓ=Fℓ�
 ### R1082：原136×4全部路径的交数等于两支完整 Eisenstein 卷积（2026-11-30）
 
 在原投影后，一次与常数核项因原前两位为零而消失。真实crossing的C=8c、c=4pl及0<Uv<y给ab=−4lb/y；完整正负方向及全部原角标合成8倍权重。137∤c给a=χ*ε、b=1*χε的A_p卷积；137|c给必须保留的互换B_p。ℓ共同因子只减一次H_(j−1)，全部Hecke分母壳望远为8H_i。故原B_(p−4)非零精确等价于原三次P的四项组合 (u₀+ℓu₂)H₀+(u₁+2ℓu₃)H₁+u₂H₂+u₃H₃ 非零。固定小壳确零；未建立固定有限Hecke投影，也未证明整个组合无穷p非零。 [完整证明](results/R1082-exact-transverse-intersections-and-two-eisenstein-convolutions.md)。
+
+### R1084：原点的不同惯性权重、完整 norm 核当地条件及遗漏圈限制（2026-11-30）
+
+同一完整旧P_R的任意非平凡惯性坐标a_i有h_i=v_p(a_i)。若两个标定坐标至少一为单位，真实χ点的ϖ阶恰Σp^h_i+1；原逐圈H_i给非零首项，适用于最低阶p而无φ(n)>r+1限制，faithful真实点秩1。允许遗漏圈时，D=kerNorm的实际x-Kummer像恰e_iH_f+d_iH_tr，e_i=p^(j−h_i)、d_i=p^h_i，由重复block及全当地群阶求出。保护第二真MW方向Q的混合中心为零后，原MS对偶Z给p^kξ_j capitulate⇒p^k a₂∈(a₁)。这只在a₁=0、a₂单位时保全该原循环Sha子群，不宣称任意部分惯性域wholeWC注入。 [完整证明](results/R1084-unequal-inertia-in-the-original-old-character-points.md)。

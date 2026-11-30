@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 b93290c225a474fb956eaee471a8ff8a5a2eb0b1；私库 589b95a6b79ba37c39d369dc870c8d00e5d55992；2026-11-30 17:04:09 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 17:04:07 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 8785e5eeadb872a5495f822e4f7d9d0f3ec39908；私库 10cb37e3e6f118edc109ad43a7a01923c42e19d2；2026-11-30 17:05:57 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 17:05:51 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：两个原物理源
@@ -47,4 +47,4 @@ API读取（非pull）：公开 b93290c225a474fb956eaee471a8ff8a5a2eb0b1；私�
 **双循环已付。** 同U=(Fp)²各p+1方向真core、非trivfaithfulSha0；深P型wholeusualSha注入U_D（D>1部分惯性未控）。[同一完整B0](results/R1084-one-complete-bicyclic-heegner-point-generates-moving-lattice.md)经共同归一和真base correction给p²kerNorm⊂Zp[G]B0⊂kerNorm；不分角色独立除p。
 
 [原逐circle共单位](results/R1084-individual-full-circle-secondary-heegner-points.md)：在同一完整L=K[R]，真H_i=Σbinom(t_i,2)∏其它t_j·gP_R给h1=−λresX_b、h2=λresP_b、其它0，同一个λ单位。全单位方向的r+1矩及整Vandermonde给此式；H1仅在L中使X成为点Kummer，不是K点。
-根正续审不同惯性及接近P-radical两塔的真MW格/相对norm。原L里X成为点不等于K点；每个有限层/单域非cap范围必须保留。三代理仅ref-free源，根每条完整核后立即推。**持续，不等回复。**
+[不同惯性真公式](results/R1084-unequal-inertia-in-the-original-old-character-points.md)：全部a_i非零、标定a1/a2至少一单位时原χ点ϖ价Σp^h_i+1，含最低阶p，faithful真MW秩1。任意遗漏圈的全D当地像为e_iH_f+d_iH_tr；若p^kξ_j在C消失，必有p^k a2∈(a1)。仅q1遗漏/a2单位时ξ_j全保，不冒称任意C wholeWC注入。近P两塔的真MW格/相对norm续审。原L里X成为点不等于K点；每个有限层/单域非cap范围必须保留。三代理仅ref-free源，根每条完整核后立即推。**持续，不等回复。**
