@@ -113,5 +113,5 @@ root于2026-11-30T14:22:25.949784+00:00在公共Actions临时partial sparse clon
 - **R1184。** R1180刚帽极限沿真正K肩续到z±2.90，原路<5.807而端弦>5.85；固定reach给非量化全g/帽姿正差，不捏造ppm下界。同R1176 g换真有限λ=1+.01t²、上帽纯轴−1.92t²：两完整帽三行exact、其联合法弦半径.94、每对跨帽弦平方缩>20t²；余整侧尚欠。
 
 - **R1186。** 同R1176原g取真实有限λcap=1+.01t²、上端轴压1.92t²，单一五图全角闭场全reach≥.94/D0<9.17/握>2/整held≥1.92/含反射δE>.625。所有纬向行及两整帽全三行精确；真核心径差>.61、mixed有明确式，完整源六jet同刊未执行，未把管证移给浮点评估。
-<!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull d8dff5e31982dcb4ea82d44205ac98f68316c9a5
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 10c00bdd083d6e4ffbf102355c48dce5872bc2bb
+<!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull ab9e78035f1530c9fee300b6697c59903bfb97c3
