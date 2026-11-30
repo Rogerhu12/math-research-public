@@ -39,7 +39,7 @@ def main():
         annfile=original.unique(a.annulus,"annulus-2.npz");assert original.hashfile(annfile)==report["stages"][-1]["field_sha256"]
         with original.np.load(annfile) as state:H=state["inner_H"].tolist()
         origin="Accepted original nonlinear outer annulus on this fixed physical metric: "+original.hashfile(annfile)
-    assert len(H)==24 and 0<H[0]<1e-13 and all(math.isfinite(x) for x in H)
+    assert len(H)==24 and max(map(abs,H))>0 and all(math.isfinite(x) for x in H)
     warm_sha=None
     if a.warm:
         read_physical_packet(a.warm,d,original.hashfile(designfile))

@@ -13,6 +13,7 @@ from threefold_micro_annulus import Annulus,RadialUnits,R,W
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("design","disk","annulus","out"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--matched-packet",type=Path,help="Recomputed physical response at the identical final annular inner H")
     p.add_argument("--packet",type=Path);a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
     dfile,=a.design.rglob("microtail-linear-design.json");d=json.loads(dfile.read_text())
     state,=a.disk.rglob("state.npz");report=json.loads(next(a.annulus.rglob("annulus-return.json")).read_text())
@@ -26,7 +27,16 @@ def main():
         raise ValueError("Need the same inner operator as the accepted annular field")
     with np.load(afile) as f:
         t=f["t"].copy();physical=f["states"].copy();H=f["outer_H"].copy();scaled=bool(f["radial_units"])
-    A=Annulus(d,state,H,a.packet);model=RadialUnits(A) if scaled else A
+    if a.matched_packet is not None:
+        from threefold_micro_binding import read_physical_packet
+        actual=read_physical_packet(a.matched_packet,d,digest(dfile))
+        with np.load(afile) as f:
+            if not np.array_equal(f["inner_H"],actual["request"]["height"]):
+                raise ValueError("A coupled tangent requires the actual same terminal height")
+        if not actual["source"]["input_origin"].endswith(digest(afile)):
+            raise ValueError("The final native response is not from the accepted outer annulus")
+    tangent_packet=a.matched_packet or a.packet
+    A=Annulus(d,state,H,tangent_packet);model=RadialUnits(A) if scaled else A
     y=physical/model.units(t) if scaled else physical.copy()
     n,m=y.shape;assert n==49
     empty=np.empty(0)
@@ -36,6 +46,7 @@ def main():
     def jb(ya,yb,p):return *model.bc_jac(ya,yb),None
     collocate,linear=prepare_sys(n,m,0,fun,bc,jac,jb,t,np.diff(t))
     residual,middle,F,G=collocate(y,empty);edge=bc(y[:,0],y[:,-1],empty)
+    native_bc=float(np.max(abs(edge[24:])))
     J=linear(y,empty,middle,F,G,edge);D=np.zeros((n*m,24))
     D[-49:-25]=np.eye(24)/(R*W)
     X=splu(J).solve(D)
@@ -66,7 +77,8 @@ def main():
              frontier_H3=float(H[0]),slope3=float(slope[1]),slope6=float(slope[2]),mean_perturbation=float(slope[0]),
              D33=float(Js[1,0]),D63=float(Js[2,0]),D36=float(Js[1,1]),D66=float(Js[2,1]),
              micro_H3_per_outer_H3=float(T[0,0]),micro_H3_per_outer_H6=float(T[0,1]),
-             source_nonlinear_DN_at_accepted_inner_H=False if a.packet is None else "tangent at bound packet; verify its actual matched input",
+             source_nonlinear_DN_at_accepted_inner_H=bool(a.matched_packet),native_packet_sha256=digest(tangent_packet) if tangent_packet else None,
+             actual_inner_boundary_residual_in_solver_units=native_bc,
              scope="Derivative of the complete 49-state finite annulus with its identified inner boundary model")
     write(a.out/"return.json",ret);print(json.dumps(ret),flush=True)
 if __name__=="__main__":main()

@@ -17,7 +17,8 @@ class Annulus:
     def __init__(self,design,source_state,physical_H,inner_packet=None,angles=384):
         self.M=24;M=self.M;self.n=angles
         self.connector=Connector(ro=exact_float(design["r_outer"]));self.ri=design["r_inner"];self.wi=design["scaled_template_cut_w"]
-        self.H=np.asarray(physical_H);self.ms=3*np.arange(M+1)
+        self.H=np.asarray(physical_H,dtype=float);self.ms=3*np.arange(M+1)
+        if self.H.shape!=(M,) or not np.isfinite(self.H).all():raise ValueError("Provide all 24 finite nonconstant physical cut heights")
         th=2*np.pi*np.arange(angles)/angles
         self.co=np.cos(np.outer(self.ms,th));self.si=np.sin(np.outer(self.ms,th))
         self.dt=-self.ms[:,None]*self.si;self.dtt=-(self.ms**2)[:,None]*self.co
@@ -34,7 +35,7 @@ class Annulus:
             self.J0=self.ri*np.vstack([J[2*M],J[:M]])
         with np.load(source_state) as z:
             self.b=z["b"].copy();self.old_height=z["H"].copy()
-            assert np.array_equal(self.old_height[1:M+1],self.H)
+            assert np.array_equal(self.old_height[1:M+1],[r["actual_cut_H"] for r in design["rows"]])
 
     def background(self,t):
         r=np.clip(self.ri*np.exp(t),self.ri,R)
@@ -143,11 +144,12 @@ class RadialUnits:
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("design","disk","out"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--height",type=Path,help="JSON array of 24 physical outer heights on this same frozen metric")
     p.add_argument("--packet",type=Path);p.add_argument("--restart",type=Path);p.add_argument("--radial-normalization",action="store_true");a=p.parse_args()
     designfile,=a.design.rglob("microtail-linear-design.json");state,=a.disk.rglob("state.npz");d=json.loads(designfile.read_text())
     d["_connector_sha256"]=digest(designfile)
     assert digest(state)==d["actual_regular_field"]=="dda92f5fe2e040a8b315e19b67edb8f1c06408f13eb6e89a1e15c0b2665df22e"
-    H=[r["actual_cut_H"] for r in d["rows"]]
+    H=json.loads(a.height.read_bytes()) if a.height else [r["actual_cut_H"] for r in d["rows"]]
     ann=Annulus(d,state,H,a.packet);tip=math.log(R/ann.ri);tpl=tuple(p[1] for p in ann.connector.meridian)
     breakpoints=np.log(np.array(tpl)/ann.ri)
     if a.restart:
@@ -158,10 +160,23 @@ def main():
             raise ValueError("The restart is not the accepted field on this fixed metric")
         with np.load(a.restart) as prev:
             t,Y=prev["t"].copy(),prev["states"].copy()
-            if not (float(prev["r_inner"])==ann.ri and np.array_equal(prev["outer_H"],H)
+            old_H=prev["outer_H"].copy()
+            if not (float(prev["r_inner"])==ann.ri and old_H.shape==(ann.M,) and np.isfinite(old_H).all()
                     and Y.shape==(49,len(t)) and np.isfinite(Y).all() and np.all(np.diff(t)>0)
                     and t[0]==0. and t[-1]==tip):
                 raise ValueError("Invalid physical restart coordinates or outer height")
+        if not np.array_equal(old_H,H):
+            tangent=a.restart.parent/"full-DN"/"full-outer-dn.npz"
+            if tangent.is_file():
+                report=json.loads((tangent.parent/"return.json").read_bytes())
+                if report["full_file"]!=digest(tangent) or report["source_annulus"]!=digest(a.restart):
+                    raise ValueError("Different annular predictor tangent")
+                with np.load(tangent) as data:
+                    X=data["all_state_derivatives"]
+                    if X.shape!=(len(t),49,24) or not np.array_equal(data["t"],t):
+                        raise ValueError("Different derivative mesh")
+                    scale=RadialUnits(ann).units(t) if bool(data["radial_units"]) else 1.
+                    Y=Y+(X@(np.asarray(H)-old_H)).T*scale
     else:
         t=np.unique(np.r_[0.,np.linspace(0,tip,161),breakpoints,tip]);Y=ann.initialize(t)
     fixed=RadialUnits(ann) if a.radial_normalization else ann
@@ -178,7 +193,7 @@ def main():
         row=dict(accepted=bool(sol.success),solver_message=sol.message,requested_tolerance=tol,nodes=len(sol.x),
                  iterations=sol.niter,max_rms=float(sol.rms_residuals.max()),field_sha256=digest(f),audit=audit)
         reports.append(row);write(a.out/"annulus-return.json",dict(connector_sha256=digest(designfile),stages=reports,
-                    actual_regular_seed_sha256=digest(state),restart_sha256=prior,native_packet_sha256=digest(a.packet) if a.packet else None,inner_model="true tangent at returned microtail" if a.packet else "native zero-state linear D",
+                    actual_regular_seed_sha256=digest(state),requested_outer_height=list(H),restart_sha256=prior,native_packet_sha256=digest(a.packet) if a.packet else None,inner_model="true tangent at returned microtail" if a.packet else "native zero-state linear D",
                     requires_true_DN_at_final_inner_H=True))
         print(json.dumps({k:v for k,v in row.items() if k!="audit"}|dict(physical=audit["full_unprojected_physical_Darboux_sample"],
               S=audit["min_angular_denominator"],D=audit["min_D"],inner_H3=audit["inner_H"][0],outer_slope3=audit["outer_slope"][1],BC=audit["bc"])),flush=True)
