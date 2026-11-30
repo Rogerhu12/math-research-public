@@ -210,21 +210,61 @@ def main(o):
         cap=Q(float(c["cap"]))
         additional.update(cap*Q(v) for v in np.linspace(0,1,int(c["spans"])+1))
     target=raw.Target(raw.Physical(F,gg,additional,False))
-    # A genuine coarse field for precisely this same g: h24 alone on the two fixed
-    # collars and raised port, with zero local physical increments and identity chart.
+    # Always retain the original h24 witness even when the selected threshold is
+    # the smaller genuine point lower of a later physical/material predecessor.
+    fine_remainder=NEST_BOUNDS
+    NEST_BOUNDS=None
     coarse=copy.copy(F)
     coarse.frozen=coarse.seed
     coarse_state=raw.Physical(coarse,gg,additional,False)
-    coarse_witness=(-1.,None,None)
-    for i in range(o.coarse_samples+1):
-        t=Q(i,o.coarse_samples)
+    h24_witness=(-1.,None,None)
+    locations={Q(i,o.coarse_samples) for i in range(o.coarse_samples+1)}
+    locations.update(Q(float(t)) for t in o.witness_t)
+    if min(locations)<0 or max(locations)>1:
+        raise ValueError("Comparison radial witness outside the bridge")
+    for t in sorted(locations):
         lo,index=exact_point_lower(coarse_state,target,t)
-        if lo>coarse_witness[0]:
-            coarse_witness=lo,str(t),index
-    print(json.dumps(dict(stage="actual-coarse-h24-point-lower",bound=coarse_witness[0],
-                          normalized_t=coarse_witness[1],angle_index=coarse_witness[2],nodes=181,
+        if lo>h24_witness[0]:
+            h24_witness=lo,str(t),index
+    print(json.dumps(dict(stage="actual-coarse-h24-point-lower",bound=h24_witness[0],
+                          normalized_t=h24_witness[1],angle_index=h24_witness[2],nodes=181,
                           h24=ids[3],frozen=ids[2])),flush=True)
     del coarse_state
+    coarse_witness=h24_witness
+    predecessor=None
+    if (o.coarse_physical is None)!=(o.coarse_chart is None):
+        raise ValueError("An actual predecessor requires both its physical and material files")
+    if o.coarse_physical is not None:
+        opt=copy.copy(o)
+        opt.physical=o.coarse_physical
+        opt.chart=o.coarse_chart
+        prior,pids=M.energy.input_field(opt)
+        if pids[:5]!=ids[:5]:
+            raise ValueError("Different actual sources in the predecessor comparison")
+        prior.ids=pids
+        pos=check_map(prior,opt.chart,opt.physical)
+        if pos["squaredFrobeniusUpper"]>=1:
+            raise ArithmeticError("The predecessor chart did not establish a global map")
+        NEST_BOUNDS=nesting.validate(opt.physical,o.coarse_nest_parent,prior.L)
+        sourceframe=gg
+        if o.coarse_angles!=181:
+            cp=framefile(o.work,o.coarse_angles)
+            sourceframe=raw.angular.AngularFrame(prior,o.coarse_angles,json.loads(cp.read_text()))
+        ck=set(additional)|set(M.edges(prior))
+        coarse_state=raw.Physical(prior,sourceframe,ck,True)
+        coarse_map=raw.Chart(prior,opt.chart,sourceframe)
+        coarse_witness=(-1.,None,None)
+        for t in sorted(locations):
+            _,lower,_=bounds(coarse_state,target,coarse_map,t,t,0.)
+            j=int(np.argmax(lower))
+            if lower[j]>coarse_witness[0]:
+                coarse_witness=float(lower[j]),str(t),j
+        predecessor=dict(physical=pids[5],chart=M.energy.canon.digest(opt.chart),frozen=pids[2],
+                         lower=coarse_witness,half_sector_nodes=o.coarse_angles,
+                         exact_nest_jet_error=NEST_BOUNDS,checked_material_map=pos)
+        print(json.dumps(dict(stage="actual-input-marked-predecessor-point-lower",**predecessor)),flush=True)
+        del coarse_state,coarse_map,prior,sourceframe
+    NEST_BOUNDS=fine_remainder
     actual_rows=None
     records=[]
     pending=None
@@ -314,7 +354,9 @@ def main(o):
              exact_nest_jet_error=NEST_BOUNDS,compact_incoming=incoming,current_disk_proof=disk,positive_chart=positive,whole_domain=whole,initial_cells=base,
              threshold=stop,remaining=previous_count,passed_upper=passed_upper,true_point_lower=true_lower,
              rigorous_upper=max(passed_upper,records[-1]["current_upper"]) if whole else None,
-             coarse_h24_point_lower=coarse_witness,strict_whole_descent=success and passed_upper<coarse_witness[0],
+             coarse_h24_point_lower=h24_witness,additional_actual_predecessor=predecessor,
+             strict_h24_descent=whole and max(passed_upper,records[-1]["current_upper"])<h24_witness[0],
+             strict_whole_descent=whole and max(passed_upper,records[-1]["current_upper"])<coarse_witness[0],
              levels=records,bridge_upper_at_most_one_part_per_million=success and passed_upper<=1e-6)
     result=o.work/"correlated-chart-Gram.json"
     result.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
@@ -329,12 +371,17 @@ if __name__=="__main__":
     p.add_argument("--radial",type=int,default=500)
     p.add_argument("--depth",type=int,default=2)
     p.add_argument("--coarse-samples",type=int,default=100)
+    p.add_argument("--coarse-physical",type=Path)
+    p.add_argument("--coarse-chart",type=Path)
+    p.add_argument("--coarse-nest-parent",type=Path)
+    p.add_argument("--coarse-angles",type=int,default=181)
+    p.add_argument("--witness-t",type=float,nargs="*",default=[.005016632016632016,.016416494845360823,.023969620253164556,.027885654885654886,.0871875,.08817671517671517,.3542889812889813])
     p.add_argument("--threshold",type=float)
     p.add_argument("--nest-parent",type=Path,help="Exact 96-span ancestor of a refined 192-span physical tensor")
     p.add_argument("--incoming-sha",help="Bind the actual emitted low-mode entrance for a different backend or field")
     p.add_argument("--moments",action="store_true",help="Integrate the actual signed area and radial Dirichlet/flux responses on the same cells")
     p.add_argument("--pilot-span",type=int)
     args=p.parse_args()
-    if min(args.angles,args.radial,args.coarse_samples)<1 or args.depth<0:
+    if min(args.angles,args.radial,args.coarse_samples,args.coarse_angles)<1 or args.depth<0:
         p.error("Positive proof densities and a nonnegative depth are required")
     main(args)

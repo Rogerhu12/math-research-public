@@ -224,6 +224,11 @@ def solve(o):
             cmd+=["--pilot-span",str(o.gram_pilot)]
         if o.nest_parent is not None:
             cmd+=["--nest-parent",str(o.nest_parent)]
+        if o.compare_initial:
+            pred=o.nest_parent if o.nest192 else o.physical
+            cmd+=["--coarse-physical",str(pred),"--coarse-chart",str(o.chart),"--coarse-angles",str(o.gram_angles)]
+            if o.nest_parent is not None and pred!=o.nest_parent:
+                cmd+=["--coarse-nest-parent",str(o.nest_parent)]
         emit("actual-composed-direct-consumer",physical=digest(selected),frozen=F.ids[2],chart=F.ids[-1],
              whole=o.gram_whole,pilot=o.gram_pilot,method="same-runner actual files")
         del D,F,W,meter
@@ -234,6 +239,8 @@ def solve(o):
 def main(o):
     if o.mode=="manifest":
         data=json.loads(o.manifest.read_text())
+        if o.nest_parent is None and data.get("exact_nest_parent"):
+            o.nest_parent=Path(data["exact_nest_parent"])
         for k in ("collar","port","frozen","seed","core","physical","chart"):
             path=Path(data["files"][k])
             if digest(path)!=data["sha256"][k]:
@@ -242,7 +249,7 @@ def main(o):
     if o.mode!="production":
         return solve(o)
     def dispatched(args):
-        for k in ("fine_steps","gram_whole","gram_pilot","gram_angles","gram_radial","gram_depth","nest192","nest_parent","steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
+        for k in ("compare_initial","fine_steps","gram_whole","gram_pilot","gram_angles","gram_radial","gram_depth","nest192","nest_parent","steps","budget_minutes","active","probes","geometry_attempts","collar_proof","radial_degree",
                   "energy_angles","energy_modes","marker_angles","momenta","mark_limit","minimum_violation"):
             setattr(args,k,getattr(o,k))
         phase=args.work
@@ -302,6 +309,7 @@ if __name__=="__main__":
         pars.add_argument("--nest-parent",type=Path,help="Original 96-span ancestor of an already nested physical field")
         pars.add_argument("--fine-steps",type=int,default=0,help="After 96 spans continue this actual winner at 192 on the same runner")
         pars.add_argument("--gram-whole",action="store_true")
+        pars.add_argument("--compare-initial",action="store_true",help="Compare with a true material point of this physical starting field as well as h24")
         pars.add_argument("--gram-pilot",type=int,help="Run one canonical proof span of the actual terminal position")
         pars.add_argument("--gram-angles",type=int,default=256)
         pars.add_argument("--gram-radial",type=int,default=500)
