@@ -67,3 +67,9 @@ R1195对应完整Run151源、参数、request/delivery、supervisor/reader与wor
 R1196在同R1176有限g给四整交叉轴带、两帽、16真正K角germ和某固定充分小δ的完整.94管/held1.92；所有同带marks全壳距离exact。旧异带角路<2.11而新弦>2.35，故固定这些端姿任filling Gram误差>.23；不得把局部角germ或小δ存在偷换全g/已定δ=.01。
 
 本条公共Actions真实CLI pull于2026-11-30T16:58:49.765578+00:00至2daf5e9683da298ee0b1f499b6f2e0bd8f9187bf后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1198 — Astra-larger-e4e2a2bf-20261126
+
+R1198一次新g由真预弯凹腰固定，r_t≤r0使每条材料路径非扩张，完整径/mixed与四整个平带及两帽/returns exact；同场reach≥1.10/D0<10.76/held>2.24/闭握>4.42/E3。唯全角行未付，整体面积下降>42、A0<270排当前像任标号eps≤.15。完整6860B显式源同刊，尚未运行。
+
+本条公共Actions真实CLI pull于2026-11-30T16:58:54.820533+00:00至ebd2d8f28c3e64397441daa68d5f07eb7a27a62c后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

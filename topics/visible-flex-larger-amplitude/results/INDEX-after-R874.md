@@ -53,3 +53,5 @@
 - **Run151**：原R1165全预算完整谱几何恢复，[完整交付](../computations/run151-r1165-geometry-bundle-complete-delivery.json)；有限模型gap不代连续tube，真实run/结果另记录。
 
 - **[R1196](R1196-four-complete-crossed-axial-panels-positive-curvature-corner-germs-and-an-interpanel-distance-obstruction.md)**：R1196在同R1176有限g给四整交叉轴带、两帽、16真正K角germ和某固定充分小δ的完整.94管/held1.92；所有同带marks全壳距离exact。旧异带角路<2.11而新弦>2.35，故固定这些端姿任filling Gram误差>.23；不得把局部角germ或小δ存在偷换全g/已定δ=.01。
+
+- **[R1198](R1198-a-finitely-precurved-inward-waist-makes-every-material-path-short-on-a-thick-macroscopic-shell-with-four-exact-axial-panels.md)**：R1198一次新g由真预弯凹腰固定，r_t≤r0使每条材料路径非扩张，完整径/mixed与四整个平带及两帽/returns exact；同场reach≥1.10/D0<10.76/held>2.24/闭握>4.42/E3。唯全角行未付，整体面积下降>42、A0<270排当前像任标号eps≤.15。完整6860B显式源同刊，尚未运行。
