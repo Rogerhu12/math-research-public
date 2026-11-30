@@ -78,12 +78,13 @@ jobs:
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
           python -u "$S/3f95_r262_ascending_selected_replay.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --out "$RUNNER_TEMP/crown-selected"
-      - name: Insert both knot levels from the actual eight-span curve and solve in 250 local columns
+      - name: Insert both knot levels and solve using actual compact physical displacements
         shell: bash
         run: |
           set -euo pipefail
           S="$RUNNER_TEMP/ascending-certificate-frozen/topics/visible-flexible-closed-surface/scripts"
-          python -u "$S/3f95_r262_ascending_quadratic_continue.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --direct-nesting --candidate-directions tracked-local --steps 12 --out "$RUNNER_TEMP/direct-local"
+          mode=$(python -c 'import json,sys; m=json.load(open(sys.argv[1])).get("direction_mode","tracked-local"); assert m in ("tracked-local","covered-local"); print(m)' "$RUNNER_TEMP/ascending-nested-request.json")
+          python -u "$S/3f95_r262_ascending_quadratic_continue.py" --manifest "$RUNNER_TEMP/g07fine/manifest.json" --warm "$RUNNER_TEMP/crown-selected/fixed" --direct-nesting --candidate-directions "$mode" --steps 12 --out "$RUNNER_TEMP/direct-local"
       - name: Certify the actual final field on the whole continuous metric and all geometry
         shell: bash
         run: |
@@ -103,7 +104,8 @@ jobs:
           def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
           base=r/"crown-selected/fixed/space8-8-step008.npz"
           initial=out/"direct-8-to-32.npz"
-          if (record["historical_543a"] or record["candidate_directions"]!="tracked-local" or
+          mode=json.loads((r/"ascending-nested-request.json").read_text()).get("direction_mode","tracked-local")
+          if (record["historical_543a"] or record["candidate_directions"]!=mode or
               transfer["nonlinear_ancestors_replayed"]!=0 or sha(base)!=record["initial_8"] or
               sha(initial)!=record["parent"] or record["parent"]!=transfer["nested_32"]):
               raise ValueError("This is not the direct genuine branch from its eight-span parent")
@@ -115,12 +117,21 @@ jobs:
                   not all(q["gram"]<p["gram"] and q["violation"]==0 for q,p in zip(row["observations"],before,strict=True))):
                   raise ValueError("Broken physical archive or four-grid lineage")
               parent=row["field"];before=row["observations"]
+          previous=base;previous_sha=record["initial_8"];previous_coef=transfer["initial_coefficient"]
+          previous_sites=transfer["input_observations"]
+          if mode=="covered-local":
+              if len(record["history"])<2:raise ArithmeticError("No new joint-window physical successor passed the original four observers")
+              first=record["history"][0];previous=out/first["path"];previous_sha=first["field"];previous_coef=first["coefficient"]
+              previous_sites=first["observations"]
+              print(json.dumps(dict(stage="actual_comparison_to_single_window_crown",
+                  origin=previous_sha,coefficient=previous_coef,matches_original_f20f=previous_sha=="f20f08706ce7d3d9a1c6b284d6717d26d8e465122e10cbb06ffd5d06c5fa8553",
+                  final=row["field"],physical_successors=len(record["history"])-1)),flush=True)
           cmd=[sys.executable,"-u",s/"3f95_r262_ascending_child_directed.py","--manifest",r/"g07fine/manifest.json",
                "--field",out/row["path"],"--expected-field",row["field"],"--expected-coefficient",row["coefficient"],
-               "--parent-field",base,"--expected-parent-field",record["initial_8"],
-               "--expected-parent-coefficient",transfer["initial_coefficient"],"--require-parent-decrease",
+               "--parent-field",previous,"--expected-parent-field",previous_sha,
+               "--expected-parent-coefficient",previous_coef,"--require-parent-decrease",
                "--frame",r/"crown-frame-4096.json","--reference-frame",r/"crown-frame-181.json",
                "--angles",4096,"--max-depth",14,"--goal",.048,"--allow-recomputed-child","--out",r/"direct-local-whole.json"]
-          for v in transfer["input_observations"]:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
+          for v in previous_sites:cmd.extend(["--parent-probe-t",v["gram_at"][0]])
           subprocess.run(list(map(str,cmd)),check=True)
           PY
