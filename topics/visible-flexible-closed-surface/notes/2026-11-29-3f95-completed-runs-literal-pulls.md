@@ -679,3 +679,5 @@ Root separately fetched QUEUE at all exact private HEADs. The older blob is d324
 严格双pull均正常退出、三README读取成功：2026-11-30T14:14:48.440604+00:00 public 92828ecca49b19e84f6dc9b45feec0888085147f、private a0f2392b428ac38b8786bbc6485553b7ebabaf8a；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
 
 严格双pull均正常退出、三README读取成功：2026-11-30T14:22:30.975410+00:00 public fd78954b49e5bb6f73269b2ffad3cc0e55fd53c7、private cbd0941f5ffc2836f4ac52b1b380e9ad81653ed4；blob仍['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']，私QUEUE本题仍进行中。此步不含push；任一步失败立即退出。
+
+公开literal pull正常退出且三README实读 2026-11-30T14:31:24.723335+00:00 public 77ca4f583c4fd015859e271f16090368073491ae；私并行已成功literal pull 2026-11-30T14:23:39.574333+00:00 private 67db0b09f62b12479cf830a819755b81fd91e05d；blob ['99c5ad8d06e939e6cfbbab1afdeffa5463f15f18', '612306433cb794ac70a51af85982b308e990c43a', '1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a']。私推非快进仍正常循环；公仓保持正常Git逐条推送。
