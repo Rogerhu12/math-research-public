@@ -1,0 +1,21 @@
+# The opposite meridian of the scale-four shell restricts upper-cap translation
+
+In the [fixed scale-four reference](R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md) let $B_- =(-1,0,-1)$ be the marked lower disk's material point with $u=-1,v=0$. Let $U_-$ be the terminal image of the upper material label $s=.505,p=\pi$. Every exact isometric completion of this reference with the required reach satisfies
+$$
+ (U_-)_x < .136 .
+$$
+The example $Q(t)=R_y(t),\ b(t)=(.74t,0,-.62t)$ in the [positive-meridian construction](R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md) has $(U_-)_x>.51$. It clears the whole opposing hard disks and realizes the other meridian with controlled curvature, but cannot complete the intervening shoulder isometrically with the required reach. The conclusion concerns the registered negative meridian in the full original metric.
+
+Along the negative meridian from $B_-$ to $U_-$ the lower developing coordinate stays to the left of the bend and all three small marks. On the upper shoulder the coordinate is $-(s-a(s)/16)$, where $s-a(s)/16$ increases from a value exceeding $.50$. Throughout any portion where the initial cylindrical transformation can act, the abscissa is below $-.9$. The hard cap and the upper part where marks could have a matching abscissa lie outside the lower material disk carrying those marks. The initial reference equals the unbent surface locally along this whole arc. In a sufficiently small angular neighborhood it is reflection symmetric about $p=\pi$. Hence $g_{sp}=0$, $\partial_sg_{sp}=0$, $\partial_pg_{ss}=0$ there on the meridian. Its Christoffel symbol $\Gamma^p_{ss}$ vanishes, and arc-length parametrization removes $\Gamma^s_{ss}$ as in the positive-meridian proof. Its initial unit spatial tangent from $B_-$ towards the annulus is $-e_x$, including at terminal time since this end is in the unmoved flat part. The registered arc length is less than $1.954$ by the *unbent* estimates in the reference proof: the upper part costs less than $.511$, the two quarters less than $.952$, the vertical middle less than $.486$, and the terminal radial part is $.005$. The first three inequalities are strict. Replacing the positive abscissa by its negative preserves the norms of all unbent velocities, and $\cos(2p)=1$ on both arcs.
+
+The initial whole-image diameter gives a reach radius at least $r=.26094$. For unit-speed length $L$ a geodesic has spatial curvature at most $1/r$. Its initial angle to $+e_x$ is $\pi$. If $L\le r\pi$ its net projection is at most $-r\sin(L/r)\le0$. Otherwise the first $r\pi$ arc projects by at most zero and the remaining arc projects by at most its length. It follows that
+$$
+ (U_-)_x\le -1+\max(0,1.954-.26094\pi)<.136 .
+$$
+The strict estimate uses only $\pi>3.14$. At the stated terminal pose, writing $a=.505-.505^3/48$ and $h=.505^2/4$ gives $(U_-)_x=.74-a\cos 1+h\sin 1>.74-.505(.541)+.063(.84)>.51$. No uniqueness assumption for geodesics is needed. A bound on the three metric components alone does not control their first derivatives. This proof does not transfer the registered-geodesic conclusion to an approximate metric.
+
+More generally write $d=U-B$ for either registered hard meridian, and let $T_0,T_1$ be its physical initial and final unit directions, oriented towards the upper disk. For a chosen constant unit vector $e$ set $f(z)=\arccos z-\sqrt{1-z^2}$. On two disjoint end intervals integrate the two endpoint angle estimates. This gives
+$$
+ e\cdot d+r\{f(e\cdot T_0)+f(e\cdot T_1)\}\le L
+$$
+whenever $L\ge r[\arccos(e\cdot T_0)+\arccos(e\cdot T_1)]$. The latter follows for both meridians here even with $r=.28$: each unbent turn spans horizontal and vertical distances exceeding $.299$, their material lengths exceed $.47$ each by the registered speed bounds, and the top and middle contribute more than $.49$ and $.47$ respectively. For the positive meridian the published sharper lower bound is $1.926$. A required lower reach radius applies in the inequality; $.28$ may be used as an independent design radius. These signed projections let all rigid rotations and all translations vary during the next physical trial. Each test uses its two actual end labels and directions.
