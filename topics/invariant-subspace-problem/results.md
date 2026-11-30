@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原理想识别／三邻u0分歧两η头恰为真实内部线性面** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-head-ideal-and-entire-internal-linear-face.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-eta-head-ideal-and-entire-internal-linear-face.md)：全部原低jet给ΘA−f*TA为已付单位，真实ann行给正向包含；完整g/tg/t²g三角右逆与Lagrange残差，再取真实0/2/4/5系数给反向普通成员。保εD、中间行、三个支持及η误差，准确(Brow,Drow)=(2b+Rα)。开图共同恢复η，整零面保真实span(Bpol,t4,t5)与全部方程；不倒单头，0数学执行。
+
 - **完整纯原覆盖／一般p单位3+2的全部四阶子式三头及P2误差** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-nonzero-curvature-ordinary-schur-cover-and-full-second-highest-error.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-nonzero-curvature-ordinary-schur-cover-and-full-second-highest-error.md)：真实六列Gram带公共u尺度的bordered determinant普通付I4，两次可逆合同把整个理想精确压到三个Schur头。P0/P1的ε及ε²全部显示，得到V=t²中的三个一次头共同覆盖；完整P2准确保真实T1及c(v−p)V，任一单头、t/Δ/未知差均未倒。0数学执行。
 
 - **完整纯原覆盖／3+2整个Δ0的两真实线性头与普通恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-boundary-two-original-heads-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-boundary-two-original-heads-ordinary-cover.md)：保原P0误差f的完整多项式身份给1352c²p²∈(Γ,J,Δ,f)，所以Δ0上两头共同覆盖。Δ准确线性于K/D，分图恢复不删x及其它零纤维，九真实偶源全回填；一般图仅得到t∈I+(Γ,J)，未提前排t0或单头付单位。0数学执行。

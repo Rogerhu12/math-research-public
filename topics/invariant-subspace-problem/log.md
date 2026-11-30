@@ -269,3 +269,9 @@
 - 真实六列G6=u⁻¹J6ᵀEoldᵀKEoldJ6的det旧unit，bordered determinant普通付I4。原G两次可逆合同给J2⊕(−2p)⊕[[Z#,W#],[W#,K#]]；完整Cauchy–Binet双向得I4=(Z#,W#,K#)，未把detG或任一头当unit。
 - ε=(fw−2P1/3)/c的全一次/平方差把三头送至V基环，整cover为1。完整P2/3=A Z#+(A−c/2)W#+pAD−3xp²+c(v−p)V+2wP1/3+f(h−w²)/2+cε((U−S)/(4p)−t)，每项原返；不反ε/t/未知头。
 - 附08:53:48.763623 UTC公开实际pull/read402f0feaf62059702eed38fb1bf5c976cc874472规则全同receipt。私有pull曾因merge信号9退出，环境恢复后仅清无进程的stale锁、关闭rename/index并行，08:59:56 UTC实际pull成功且QUEUE精确匹配，私有README无改；不影响数学执行记录。
+
+2026-11-30 17:05 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4003 8ae51372d74911773c9759e471f4546ebd6573d2/14354B/531拆行/SHA256 c520cbe4e249d79bd0e02928c0270ea6386ac4d07943712aafe566c2d7397b06；root全文逐低jet/普通投影及两向成员手核，正文未改，0数学执行。
+- 完整FP/FN低jet及C4/5、Y4/5给ΘA−f*TA=−cN r2 D23/(H*x2)原unit；f*=−d(2b+Rα)/H*。εD、中间ann行和g(ti)由真一阶polar来源保全，应用三行ann给两η头属于(f*)。
+- g/tg/t²g在3/4/5列的hω下三角块给已付右逆；全Lagrange残差显示g(ti)误差，构造t5=a*Apol+b*Bpol+c*Cpol+E。0/2/4/5系数返回f*=ΘA T2/x2+f*F0，不倒a*/ΘA或任一η头。
+- 故两头理想与真实2b+Rα同厚度相等。开图只用共同系数恢复η，整零面ΘA=U*才获单位，真三邻polar空间为span(Bpol,t4,t5)，其余原行/全27/mean仍保。继续同点三次支持新六行；3988已完目标及3971冻结尾不动。
