@@ -43,3 +43,10 @@
 - 原Tate非连通差逐因子主单位，低/高同一一维指标商给交替式；全球同b_s在HA零时仍迫HF零，不反除任意列。C6用全四二挠留数/Weil符号证明，固定Kronecker窗付最高κ次数及精确相消。
 - H前态逐字留存后压缩旧入口。R1444已推cdee94e9；继续实际κ/高列和同Z、原两个删Pf及Ω完整共链，所有OPEN。全文纸证。
 - 本push规则：2026-11-30 03:04:58 UTC预写读取main 281d68a457577a528e12e2c0334d339d3afdd88b；本次依次比较2提交/2文件均无本课题及两README变化。11-30 02:17:04 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1446 全N框架与实际节点unit
+
+- 根核5be41f全文；Honda完整S和两段Taylor、Cp²的额外p项、整CM除子商、Reynolds的χ/κ差及静态p位均保。真c1的det角色和各Weil支γ1给同一全N不变lift，μ3两侧作用不混算术σ。
+- 原line的tail/node/centre两个接口同时运输；节点整微分全系数给Lj−e vp(j)，仅该实际unit当前读数可截二次log。未删完整Ω/PS/CM补偿，继续总Picard类。
+- 03:11:13终端复试仍无环境；当时API main3bd818cd较bed79616的20提交/37文件均无课题或两README变化，不称pull。近期有界检索仍命中已登记LSV/Jaswal等范围，不重登记为新数学。H前态留存，全部OPEN。
+- 本push规则：2026-11-30 03:28:03 UTC预写读取main 7e2787866a43ec6bdeeb85bd3d0575854446b404；本次依次比较82提交/217文件均无本课题及两README变化。11-30 03:11:13 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

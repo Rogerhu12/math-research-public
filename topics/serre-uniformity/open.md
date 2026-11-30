@@ -93,6 +93,8 @@ R1271–1300的五域/辛模/导子/小类群条件及全部q=p、Tate、dyadic�
 
 ## O4：同一actual格、完整MW与指定CM盘
 
+[R1446](results/R1446-original-normalizer-eigen-CM-frame-and-two-level-terms.md)在原full环以真实Ñ、χ有限平均得V_N=V_H U_N，U_N∈1+m^e且V_N严格χ型；同一Weil c1的det角色给全分支不变量X_N=(varpi^(p−1)V_N/c1)^6，原μ3/γ1各支同搬。实际tail/node两个line接口已写，源raw换基δ=−S+uz^(p−1)S modm^(3e+1)，静态κ_g/χ_g首p及二次项全保。节点res界Lj−e vp(j)使j≥3和m^3e误差超fixedP窗；只付此完整unit的有限输入，Ω/centre/SS总类及E_m/pure区分继续。
+
 [R1442](results/R1442-original-integral-CM-branches-tail-node-line-frame.md)在原full正则环由真CM评价核付u=ε_u D_H的全部p(p−1)条精确Teich线；标准κ1及HS整截断再付−u/D_H=1+δ_u、δ_u∈m^((p−1)e)，仅此源单位的全部node log超出原窗口。实际两CM支V_H=y²−[−3]x²、horizontal ram3/node ram6及零多度twister给e_D=(ηV_H)^(-6maξ)、e_N=x^(-12maξ)、e_D/e_N=(η(v²−[−3]))^(-6maξ)，另一接口仍x^(-12maξ)G(b_lift)²。首p Teich差及node单位保；真实level作用/中心/靶/Ω完整共链仍待，不以affine平均或换frame删它们。
 
 [R1438](results/R1438-original-physical-reference-difference-and-pure-cuspidal-return.md)在遗忘P的真实K_Q以物理t_+核插值/刚化Miller付两个Q-only亚纯系数，物理Weierstrass余式与Honda代表分开。U固定及V_m^U=0使原p e_Vm e_N严格杀两参考差，central次序/e_Z/全部Weil和full-six/κ₄保；零遍及所有极/node主部。完整E_m含PS故不能同消。实际Ω=参考+补偿中纯返回全来自补偿；其全Picard/CM/twister下一p位继续求，不能据Q-only输入反推Ω。

@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：281d68a457577a528e12e2c0334d339d3afdd88b**（2026-11-30 03:04:58 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：7e2787866a43ec6bdeeb85bd3d0575854446b404**（2026-11-30 03:28:03 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54、01:27、02:17、03:11复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-fixed-CM-slope.md)、[完整open前态](open-archive-2026-11-30-before-Miller-complete-spectrum.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-normalizer-CM-frame.md)、[完整open前态](open-archive-2026-11-30-before-Miller-complete-spectrum.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -44,12 +44,12 @@ R1425在ambient Γ以三点二差−37/98付f=((Q−1)T)(1)的明确单位输入
 
 [原首共振/Cartier像固定检验](notes/2026-11-30-original-critical-Cartier-image-probe-method.md)已于run46337147785/job141580001401成功：p59/71/83的(h,f)|Γ均秩2；实际(15T2+47T3,45T2+42T3,40T2+9T3)各在imQ且f=42/50/9。全B→B^p保，两路Cartier逐项一致。仅此三p有限证据；统一Γ∩imQ、whole-MW/I/pI和低digits仍待，旧paired/CM窗未重跑。
 
-[R1438](results/R1438-original-physical-reference-difference-and-pure-cuspidal-return.md)在遗忘P的真实K_Q以物理t_+核插值/刚化Miller付两个Q-only亚纯系数，物理Weierstrass余式与Honda代表分开。U固定及V_m^U=0使原p e_Vm e_N严格杀两参考差，central次序/e_Z/全部Weil和full-six/κ₄保；零遍及所有极/node主部。完整E_m含PS故不能同消。实际Ω=参考+补偿中纯返回全来自补偿；其全Picard/CM/twister下一p位继续求，不能据Q-only输入反推Ω。
+[R1438](results/R1438-original-physical-reference-difference-and-pure-cuspidal-return.md)只付真实Q-only两参考被pure p eVm eN杀；完整E_m含PS，原Ω的pure返回全来自未付补偿。R1442的全部CM整因子/两支、raw source unit界、horizontal ram3/node ram6、粗twister与原两frame、Teich[−3]首p逐字沿[完整前态](handoff-archive-2026-11-30-before-normalizer-CM-frame.md)保；换frame不删centre接口。
 
-[R1442](results/R1442-original-integral-CM-branches-tail-node-line-frame.md)在原full正则环由真CM评价核付u=ε_u D_H的全部p(p−1)条精确Teich线；标准κ1及HS整截断再付−u/D_H=1+δ_u、δ_u∈m^((p−1)e)，仅此源单位的全部node log超出原窗口。实际两CM支V_H=y²−[−3]x²、horizontal ram3/node ram6及零多度twister给e_D=(ηV_H)^(-6maξ)、e_N=x^(-12maξ)、e_D/e_N=(η(v²−[−3]))^(-6maξ)，另一接口仍x^(-12maξ)G(b_lift)²。首p Teich差及node单位保；真实level作用/中心/靶/Ω完整共链仍待，不以affine平均或换frame删它们。
+[R1446](results/R1446-original-normalizer-eigen-CM-frame-and-two-level-terms.md)在原full环以真实Ñ、χ有限平均得V_N=V_H U_N，U_N∈1+m^e且V_N严格χ型；同一Weil c1的det角色给全分支不变量X_N=(varpi^(p−1)V_N/c1)^6，原μ3/γ1各支同搬。实际tail/node两个line接口已写，源raw换基δ=−S+uz^(p−1)S modm^(3e+1)，静态κ_g/χ_g首p及二次项全保。节点res界Lj−e vp(j)使j≥3和m^3e误差超fixedP窗；只付此完整unit的有限输入，Ω/centre/SS总类及E_m/pure区分继续。
 
 ## 其它分支和永久边界
 
 R1179–1332全mask/原Kummer/五域辛模2pg沿open。h3十六域全8788/run46212590954已付；h4仅(1012,43)不称存在。R1375全六点迹非挠；R1377有界关系下界不付所有系数。full47八CM、4513 whole盘、41/47窗已成不重跑。O5 R907 artifact404不得据摘要重造。O6仍须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019边界永久保；JKP/Zhang的错误立方CM排支已撤，不恢复。
 
-R1440–44已分别推3bf5c1dd/c85552c1/15c80a9e/01e41824/cdee94e9。root续Γ∩imQ；global续实际CM/twister与Ω/fixedP整共链；O1续真实相邻偶窗的两删Pf/原两低项；O2续(N.1–4)和Frey自身交替式、固定CM斜率及同Z完整单位读数。新后继不预设局部列或τ为单位；O0–O6全部OPEN。
+R1440–45已分别推3bf5c1dd/c85552c1/15c80a9e/01e41824/cdee94e9/bed79616。root续Γ∩imQ；global续实际CM/twister与Ω/fixedP整共链；O1续真实相邻偶窗的两删Pf/原两低项；O2续(N.1–4)和Frey自身交替式、固定CM斜率及同Z完整单位读数。新后继不预设局部列或τ为单位；O0–O6全部OPEN。
