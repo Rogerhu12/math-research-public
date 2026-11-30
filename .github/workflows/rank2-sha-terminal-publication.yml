@@ -155,13 +155,13 @@ jobs:
             write(h,COMPACT_HANDOFF)
             append(base/"log.md","- "+now()+"｜"+SESSION+"：本地执行端离线时，依根规矩2/8/13新增.github/workflows/rank2-sha-terminal-publication.yml，专供本课题小文本结论的真实终端pull/rebase/push。API仅建立小文本入口；本次及随后研究结论逐条由公开Actions终端发表。原H逐字正常归档，所有旧门保留。")
            if len(h.read_bytes())>=8200:
-           name="HANDOFF-before-terminal-"+item["id"]+"-20261130.md"
-           old=archive_once(h,name)
-           heading="## 本轮已核并逐条发表"
-           if heading not in old: raise RuntimeError("Expected handoff conclusion heading")
-           core=old.split(heading,1)[0].rstrip()
-           write(h,core+"\n\n[此前全部已核结论与读点]("+name+")，本次逐字正常归档，所有主门与证明保持。\n\n"+heading+"\n")
-          op=base/"open.md"
+            name="HANDOFF-before-terminal-"+item["id"]+"-20261130.md"
+            old=archive_once(h,name)
+            heading="## 本轮已核并逐条发表"
+            if heading not in old: raise RuntimeError("Expected handoff conclusion heading")
+            core=old.split(heading,1)[0].rstrip()
+            write(h,core+"\n\n[此前全部已核结论与读点]("+name+")，本次逐字正常归档，所有主门与证明保持。\n\n"+heading+"\n")
+           op=base/"open.md"
            if len(op.read_bytes())>=28000:
             name="OPEN-before-terminal-"+item["id"]+"-20261130.md"
             old=archive_once(op,name)
