@@ -19,10 +19,11 @@ def main():
     ap.add_argument("--turn-caps",nargs=2,type=float,default=[1.5,1.9])
     ap.add_argument("--linear-peak",type=float,default=.5457011374237413)
     ap.add_argument("--source-step",type=Path)
+    ap.add_argument("--regular-pole",action="store_true")
     a=ap.parse_args()
     out=a.out.resolve()
     out.mkdir(parents=True,exist_ok=False)
-    solver=Path(__file__).with_name("solve.py")
+    solver=Path(__file__).with_name("polar_shoulder.py" if a.regular_pole else "solve.py")
     count=0
     def attempt(q,modes,tol,prior,freeze=None):
         nonlocal count

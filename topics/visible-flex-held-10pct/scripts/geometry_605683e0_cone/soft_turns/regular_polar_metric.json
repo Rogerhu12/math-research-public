@@ -1,0 +1,11 @@
+{
+  "name": "convex-regular-polar-cap-v1",
+  "rCut": 0.295,
+  "wCut": 0.06395095586840946,
+  "normalized_radius": "x=r/rCut",
+  "radial_slope": "wCut*(15*x-10*x**3+3*x**5)/8",
+  "metric_rr": "1+w(x)**2",
+  "metric_thetatheta": "r**2",
+  "pole_condition": "smooth regular polar modes proportional to r**m",
+  "cut_second": 0
+}

@@ -65,7 +65,7 @@ def model(cls, port, q, modes, fixed, peak, caps=(1.5,1.9)):
 
 def warm(cls, port, obj, prior):
     meta=json.loads((prior/"summary.json").read_text())
-    if not meta["solver_success"] or meta["config_sha256"] != SOURCE_CONFIG:
+    if not meta["solver_success"] or meta["config_sha256"] != port["parameters"]["full_config_sha256"]:
         raise ValueError("A complete accepted precursor of this radial port is required")
     raw=prior/"state.npz"
     if digest(raw)!=meta["raw_sha256"]:
@@ -110,17 +110,22 @@ def warm(cls, port, obj, prior):
     return x,y,par
 
 
-def run(a):
+def run(a, port_provider=None):
     out=a.out.resolve()
     out.mkdir(parents=True,exist_ok=False)
     adaptive,cls=setup(a.source)
-    port=read_port()
+    if port_provider is None:
+        port=read_port()
+        bound_port_file=HERE/"port.json"
+    else:
+        port,bound_port_file=port_provider()
+    bound_config=port["parameters"]["full_config_sha256"]
     peak=a.linear_peak
     if a.fixed:
         if a.freeze is None:
             raise ValueError("Fixed metric refinement needs the design field that froze its profile")
         frozen=json.loads((a.freeze/"summary.json").read_text())
-        if not frozen["solver_success"] or frozen["config_sha256"] != SOURCE_CONFIG:
+        if not frozen["solver_success"] or frozen["config_sha256"] != bound_config:
             raise ValueError("Different accepted design prefix")
         if list(a.turn_caps)!=list(frozen.get("turn_caps",(1.5,1.9))):
             raise ValueError("Fixed refinement changed a meridian curvature bound")
@@ -163,14 +168,14 @@ def run(a):
     residual=float(max(sol.rms_residuals))
     bc=float(np.max(abs(obj.bc(sol.y[:,0],sol.y[:,-1],sol.p))))
     good=bool(sol.success and residual<=a.tol and bc<=.01*a.tol)
-    summary=dict(solver_success=good,message=sol.message,config_sha256=SOURCE_CONFIG,port_file_sha256=digest(HERE/"port.json"),
+    summary=dict(solver_success=good,message=sol.message,config_sha256=bound_config,port_file_sha256=digest(bound_port_file),
                  turn_caps=list(a.turn_caps),reference_peak=peak,peak=returned_peak,fixed=a.fixed,requested_q=a.q,actual_primary=amp,modes=obj.M,
                  tolerance=a.tol,nodes=len(sol.x),angular=obj.nt,rms=residual,normalized_bc=bc,
                  meridian_length=flow.end,mode_indices=port["modes"][:obj.M],H=H.tolist(),central_support=center.tolist(),
                  axis_support_gap=float(2*center[::2].sum()),rho_sample=[float(rho.min()),float(rho.max())],
                  raw_sha256=digest(raw),quintic_sha256=digest(quintic),parent=None if not a.restart else digest(a.restart/"state.npz"),
                  profile_sha256=digest(HERE/"turn_profile.py"),solver_sha256=digest(__file__),audit=stat,
-                 scope="Finite nonlinear prefix on the specified linear tail port. The full nonlinear tail, final all-phase geometry and fixed-metric closure remain open.")
+                 scope="Finite nonlinear prefix on its specified linear port. Nonlinear closure, final all-phase geometry and fixed-metric closure remain open.")
     write(out/"summary.json",summary)
     print(json.dumps({k:summary[k] for k in ("solver_success","peak","requested_q","actual_primary","modes","nodes","rms","axis_support_gap","rho_sample")}),flush=True)
     if not good:
