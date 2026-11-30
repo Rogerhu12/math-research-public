@@ -1,0 +1,31 @@
+{
+  "number": 4092,
+  "message": "ISP 4092: exclude the entire conditional F-zero face through original cubic and quartic ordinary return",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-unit311-entire-F-zero-4092-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-unit311-entire-F-zero-4092-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4092 unit311整u=v0内F0普通闭；4089三参/两K与真实高jet续。4091Φ零真Z自极/EZ给Z²=k、UB=2m，唯一N/三mean续。4090κ真η/Eκ续同m/K八值；4086纯非邻回填保，旧尾冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "2. rankH5",
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面闭，原一般c/A/p/t/v−p/Γ/χ/J0已付、Δ入I。完整[4059整J0/C57普通排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-Jzero-C57-all-fields-original-multiplicities-ordinary-exclusion.md)及[4058唯一回执](notes/2026-11-30-Jzero-whole-C57-all-fields-FIRST-metadata-8542.json)保全实际DEN/源/重数；各零面的x/y/B/R2专属单位不泛化。一般[M3与三真二次4070](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-general-monic-chi-cubic-three-actual-quadratics-and-low-denominator-base-compatibility.md)用真实B/EB给首一χ3，不反χ+2/V1，完整15×3=45列保七零八偶；裸偶3/保t6只环境与逐纤维界。QN、QB、QE均带完整f/Δ/εζ/E0/N0/P2差，Hnorm与Hmean的非恒零只为必要基曲线，不付det或两曲线独立性。4065旧M4/60列仍正确，完整系数与出处保快照链，不重做；4056共同头仅付理想。新[4075完整输入](notes/r150-unit32-general-monic-cubic-full45-hermite-length-first-input.md)的唯一FIRST已实返：[4076回执/冻结](notes/2026-11-30-general-full45-FIRST-return-and-freeze-8542.md)，run46452388423，120.108132614s/−14/RSS340012KiB，5条记录；实际15原NUM/DEN、Mbar/旧H/di/dV/JM及全部45同源首一列在10.57156s返回。最后checkpoint的Hermite行/酉模返还均0；δ、唯一(S Vbar)^δ、成员判定、纯x与RAW/Quad/原普通尾全未返并冻结。不得改资源/算法/列序/支撑或拆段续跑；一般图仍开，只以真正新原输入/纯证推进。 新[4079全单位3+1+1真十五源与首一六维环境](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-fifteen-source-recovery-and-monic-six-dimensional-environment.md)：保τ=(a,0,κ;b,c)及原三jet/两simple，只反旧κ作10个Gram坐标互逆；P0首一m³、全τE/8首一F²，完整trD²逐项不含s/F。原15理想等价两首一加13余源，真固定K约束在同六生成环境中保；P1/E1/N1−νE0/2三odd线性带全误差，不反行列式/任一Gram头。相对环境非绝对长度、非排空；继续实际全源。 新[4083本311三边普通覆盖及曲率双厚度](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-original-base-edge-ideal-and-curvature-thickness-cover.md)：固定原K/同L给p的真实六次曲率section X²Y²(X−2Y)(X+6Y)，四准确面用原u/v/ell、bracket与Q(S,T)返1664/27、−1152/5等普通常数；0/∞两次平方提升保全。先付(p,u,v,ell)理想，再真P0给p³和三次差幂，普通得1∈(I,u,v,ell)。仅三开图覆盖，u=v0上才付ell；不倒全局单边/三边积，不称311空。 新[4084本311两基边零面原ν付款](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-first-mean-jet-unit.md)：在精确p=u=v=ν0商，真曲率全四面/∞厚度支付q,w,r与旧ell；完整P_A3保T3项、N2保B_N(T0,T2)。原P_A3/E1先给b=−ct³、C0=t²B0，原q付t±1，PB/PC付B0/C0，完整EB/EC/N2/NB恢复c/F/K0并普通给Θ/Q/G。两未知线性头均不倒，显示组合返整数18；原P0的p³和有限三次提升给1∈(I,u,v,ν)。只在u=v0条件商付ν，保全原K/三jet与nil；非整面排空。 新[4087本311条件方差单位及p精确消去](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-variance-unit-and-exact-curvature-elimination.md)：同K两导数比值的差在A2/−6两整个曲率商分别为−93/976、−28625/423792乘(B−C)与原参数单位，付hr−jw。真P_A4保T3/T4全部T0费用，P_A3/N2/E1的完整两矩普通组合在V1=ν²−(bw²+cr²)/2零面付b+c0、w−r/S，再实际恢复B0/C0使hr−jw0，返回1。保p³三次提升给1∈(I,u,v,V1)；完整P1=3νm²、P2=3mV1+3m²d2−9m³/κ遂以真实原组合得p∈I+(u,v)。整个u=v0内才有p0及ell/ν/V1/q/w/r单位，余两个完整A2/−6曲率分量和全mean/高源仍开，不迁一般图或报整面空。 新[4089本311两头单位/三参真恢复/固定K关系](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-three-parameter-recovery-and-fixed-Gram-relations.md)：整w=r原面以N2常数先付同面F，E1/P_A3/P_A4完整组合闭；全图付w−r。令y=ν/w、t=r/w、V=V1/w²，原第三最高恢复b/c，E1/N2恢复B0/C0，原第四最高给2VfH−bctJ全费；Z²=H+J与t²z²的显示普通平方身份闭H0，不把nil零当点零。F可仍零；Λ=κw²/ell²由完整τE/V恢复，六余式为全EB/EC/PB/PC/NB/NC，明确保−2Λy/−2Λyt，不倒1−2y。旧未刊8eb8漏项已在e85c校正，无发表/登记/执行。实际y/t/V和w/ell两尺度恢复全坐标，不取未知根；固定原K的两个完整曲率各给两整数必要关系(961,36673;2821,2491)及(52441,2905;72625,525937)，共同L/参数修正全抵消并回填。六余式/两K关系均同源，非自由三参实现性/整面空性；更高P/N仍保并续。 新[4092本311条件整F零面普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md)：在已付p=u=v0三参原商，保两完整曲率分量；真实EB/EC/NB/NC组合给Ω=3ct−3b−2(t−1)，不倒新头。两原K关系及L/X/Y的实际恢复先给S−3Z−ηz与δ²−z²Dη、t−z²Tη，再原P_A3给三次Pη；完整三误差平方身份给四次Qηρ，保X²误差的36δ²系数。A2/−6分别以真实有理η/ρ在11处保次数短除，七个固定Sylvester列的adj普通返回非零有理常数，不择根、不倒S/ξ+1或未知行列式。全部中间差按原源及旧单位回填，两个曲率CRT保nil，普通得1∈(I,u,v,F)；仅整u=v0条件内付F，不称本311整面或ISP完成。"
+    ]
+  ],
+  "indexEntry": "- **全单位3+1+1／两基边零条件内整个F零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md)。真实原EB/EC/NB/NC、P_A3与两完整曲率K关系给同源三次/四次；两有理特化在11处保次数短除及固定七列adj返回普通常数，全部原误差和相交nil保，得1∈(I,u,v,F)。只在既有条件图付F，数学0。",
+  "logLines": [
+    "4092纯稿144d55cdfb5b639a89f4cceb51ead1a4a097cac9，10501B/393行，SHA256 685fc71287022ed8c8205d5751ffb905718cb858952400e44b1521ac65f2332d，数学0。根全文核384行原稿及唯一9行增补差，独核六源全系数、K归一、全部中间普通误差和模11两条Euclid；无数学执行或FIRST。",
+    "两原N/P组合及正确EB/EC给Ω；两真K关系给X/Y曲率常数，保Z²=H+J与P_A3来源，形成Pη/Qηρ。平方回填显示36δ²(X*²−ρz²)、36ρz²(δ²−z²Dη)及EX乘子三项，没有择根或删除厚面。",
+    "A2/−6的真实有理η/ρ在11处各得一次余式与非零二次值；保三次/四次头，固定七列实际Sylvester阵adj给普通有理常数，回所有原误差并按旧曲率CRT合并。仅得1∈(I,u,v,F)，u=v0内F才付；真实高P/N与其余311图继续，ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md",
+      "blob": "144d55cdfb5b639a89f4cceb51ead1a4a097cac9",
+      "sha256": "685fc71287022ed8c8205d5751ffb905718cb858952400e44b1521ac65f2332d"
+    }
+  ]
+}

@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **全单位3+1+1／两基边零条件内整个F零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-F-zero-ordinary-exclusion.md)。真实原EB/EC/NB/NC、P_A3与两完整曲率K关系给同源三次/四次；两有理特化在11处保次数短除及固定七列adj返回普通常数，全部原误差和相交nil保，得1∈(I,u,v,F)。只在既有条件图付F，数学0。
+
 - **整marked三次零面／真实Z自极与第二矩给Z²=k、UB=2m及完整梯度特化** — [R150-appendix-unit211-marked-cubic-entire-zero-true-Z-self-polar-second-moment-and-B-value-twice-mean.md](results/R150-appendix-unit211-marked-cubic-entire-zero-true-Z-self-polar-second-moment-and-B-value-twice-mean.md)。保σZ物理比例、自极定义误差、全部最高一jet和EZ原返，普通得到新位置/值关系；不选根、不加R/S/Z活动mean，旧梯度按全误差特化，数学0。
 
 - **整κjet／真实邻值加权的η一次普通等价与完整四mean同点参数式** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-neighbor-weighted-eta-recovery-and-full-mean-scalar.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-neighbor-weighted-eta-recovery-and-full-mean-scalar.md)。旧单位头一次恢复η，真实Vandermonde反回三κ行；全四mean之一准确变为显示Eκ，完整矩/非邻/尺度费用回原，另三mean及同m/K节点全保。无新计算、未知头或空性断言。
