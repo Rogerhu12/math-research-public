@@ -25,7 +25,7 @@ def pair(directory):
 class Field(H.HeightField):
     def __init__(self,shoulder,old,yaw,contact,halfchange):
         # The two original overlays were fitted before releasing the pose.
-        W.Field.__init__(self,shoulder,*pair(old),overlays=[pair(yaw),pair(contact)])
+        H.W.Field.__init__(self,shoulder,*pair(old),overlays=[pair(yaw),pair(contact)])
         self.pose_height=halfchange
         self.descriptor=dict(parent=self.descriptor,parent_id=self.physical_id,half_height_change=halfchange,
             position='two-clamped-rims-rigidly-translated-before-complete-band-XYZ',meridian_smoothstep='6q^5-15q^4+10q^3',
