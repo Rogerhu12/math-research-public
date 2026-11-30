@@ -59,7 +59,7 @@ def run(o):
     if span!=344:raise ValueError("Different R358 physical cut")
     npoly=c.exact_radial_tables(native)
     sp,auth=c.complete_spline_tables(o.field,x,shape,o.base)
-    if auth!=prior["additive_position"]:raise ValueError("The exact complete additive position changed")
+    if json.loads(json.dumps(auth))!=prior["additive_position"]:raise ValueError("The exact complete additive position changed")
     nu=8192;frame=c.true_frame(o.frame,nu);centers=c.true_frame(o.frame,nu,True)
     df=F.DirectedDFT(2*nu);phase=df.phase(962,1,2*nu);right=c.base.crown()
     rows=[];points=[];threshold=float(np.nextafter(8.69,-np.inf))
