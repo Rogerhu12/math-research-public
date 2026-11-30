@@ -33,7 +33,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive 1616dd47d8d63a40e18ad80799be7c5e3338df85 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 9c246ab7f5bc78ffa8c13be1aca850c743776317 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -62,6 +62,8 @@ jobs:
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
       - name: Validate the tensor contractions with the original Kronecker map and its adjoint
         run: python -u "$S/3f95_short_waist_tensor_maps.py"
+      - name: Check both true temporal colors, the shifted full Gram and all radial normal equations
+        run: python -u "$S/3f95_short_waist_full_initial_metric_phases.py" --fixture
       - name: Solve the original fixed physical metric on sixteen radial spans
         id: coarse
         run: |
@@ -109,13 +111,6 @@ jobs:
           set -euo pipefail
           python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/angle37/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --spans 64 --degree 55 --sample 93 --angles 240 --steps 12 --out "$RUNNER_TEMP/angle55"
           printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/angle55/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/angle55/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Refine the actual rich angular field in radius at the original frozen reference from ${{ steps.angle55.outputs.field }} at ${{ steps.angle55.outputs.peak }}'
-        if: ${{ always() && steps.angle55.outcome == 'success' }}
-        id: same128
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/angle55/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --spans 128 --degree 55 --sample 155 --angles 240 --steps 18 --out "$RUNNER_TEMP/same128"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/same128/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/same128/actual.json")" >> "$GITHUB_OUTPUT"
       - name: 'Release the mean target on the actual rich 64-span physical position from ${{ steps.angle55.outputs.field }} at ${{ steps.angle55.outputs.peak }}'
         if: ${{ always() && steps.angle55.outcome == 'success' }}
         id: richdesign
@@ -130,53 +125,29 @@ jobs:
           set -euo pipefail
           python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/richdesign/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --spans 128 --degree 61 --sample 153 --angles 250 --steps 18 --out "$RUNNER_TEMP/richchild"
           printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/richchild/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/richchild/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Pay the high-frequency full Gram on ${{ steps.angle55.outputs.field }} at sampled ${{ steps.angle55.outputs.peak }}'
-        if: ${{ always() && steps.angle55.outcome == 'success' }}
+      - name: 'Freeze the actual complete nonaxisymmetric initial metric of ${{ steps.richchild.outputs.field }} and fit three physical time harmonics'
+        id: temporal
+        if: ${{ always() && steps.richchild.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_physical_hot_bands.py" "$RUNNER_TEMP/angle55/field.npz" "$RUNNER_TEMP/waist-design/field.npz" --rad 156 --angles 300
-          python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/angle55/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/gram-angle55.json"
-      - name: 'Pay the high-frequency full Gram on ${{ steps.same128.outputs.field }} at sampled ${{ steps.same128.outputs.peak }}'
-        if: ${{ always() && steps.same128.outcome == 'success' }}
+          python -u "$S/3f95_short_waist_full_initial_metric_phases.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/phase-3" --active 25 --time-order 3 --rad 82 --angles 252 --steps 6
+          printf 'field=%s\npeak=%s\naccepted=%s\n' "$(jq -r .field "$RUNNER_TEMP/phase-3/actual.json")" "$(jq -r '[.final[][0]]|max' "$RUNNER_TEMP/phase-3/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/phase-3/actual.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Expand to seven genuine time harmonics on the same nonaxisymmetric initial metric after ${{ steps.temporal.outputs.accepted }} steps at ${{ steps.temporal.outputs.peak }}'
+        id: temporal7
+        if: ${{ always() && steps.temporal.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_physical_hot_bands.py" "$RUNNER_TEMP/same128/field.npz" "$RUNNER_TEMP/waist-design/field.npz" --rad 156 --angles 300
-          python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/same128/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/gram-same128.json"
-      - name: 'Pay the high-frequency full Gram on ${{ steps.richdesign.outputs.field }} at sampled ${{ steps.richdesign.outputs.peak }}'
+          python -u "$S/3f95_short_waist_full_initial_metric_phases.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/phase-7" --warm "$RUNNER_TEMP/phase-3/field.npz" --active 43 --time-order 7 --rad 107 --angles 288 --steps 8
+          printf 'field=%s\npeak=%s\naccepted=%s\n' "$(jq -r .field "$RUNNER_TEMP/phase-7/actual.json")" "$(jq -r '[.final[][0]]|max' "$RUNNER_TEMP/phase-7/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/phase-7/actual.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Certify the true parent point on the independent original angular-mean metric ${{ steps.richdesign.outputs.field }}'
+        id: point
         if: ${{ always() && steps.richdesign.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_physical_hot_bands.py" "$RUNNER_TEMP/richdesign/field.npz" "$RUNNER_TEMP/richdesign/field.npz" --rad 156 --angles 300
-          python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/richdesign/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/gram-richdesign.json"
-      - name: 'Pay the high-frequency full Gram on ${{ steps.richchild.outputs.field }} at sampled ${{ steps.richchild.outputs.peak }}'
-        if: ${{ always() && steps.richchild.outcome == 'success' }}
+          python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/richdesign/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/true-parent.json"
+          printf 'lower=%s\n' "$(jq -r .lower "$RUNNER_TEMP/true-parent.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Subdivide unpaid original frozen-metric cells against the actual parent point ${{ steps.point.outputs.lower }}'
+        if: ${{ always() && steps.point.outcome == 'success' && steps.richchild.outcome == 'success' }}
         run: |
           set -euo pipefail
-          python -u "$S/3f95_short_waist_physical_hot_bands.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/richdesign/field.npz" --rad 156 --angles 300
-          python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/richchild/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/gram-richchild.json"
-      - name: 'Pay the actual closed reach, displacement and dimensions of ${{ steps.angle55.outputs.field }}'
-        if: ${{ always() && steps.angle55.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          field="$RUNNER_TEMP/angle55/field.npz"; ref="$RUNNER_TEMP/waist-design/field.npz"; last="$RUNNER_TEMP/all-angle55.json"
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$field" --reference "$ref" --rad 2048 --ang 384 --arc 65536 --receipt "$last"
-          for pair in '4096 768' '8192 1536' '16384 3072'; do
-            if jq -e .whole_new_geometry "$last" >/dev/null; then break; fi
-            read -r nr na <<< "$pair"; next="$RUNNER_TEMP/cell-angle55-$nr.json"
-            python -u "$S/3f95_short_waist_child_full_bounds.py" "$field" --reference "$ref" --rad "$nr" --ang "$na" --arc 65536 --continue-from "$last" --receipt "$next"
-            last="$next"
-          done
-          jq -c '{coefficient,reference,bounds,whole_new_geometry,unresolved_batches}' "$last"
-      - name: 'Pay the actual closed reach, displacement and dimensions of ${{ steps.richchild.outputs.field }}'
-        if: ${{ always() && steps.richchild.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          field="$RUNNER_TEMP/richchild/field.npz"; ref="$RUNNER_TEMP/richdesign/field.npz"; last="$RUNNER_TEMP/all-richchild.json"
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$field" --reference "$ref" --rad 2048 --ang 384 --arc 65536 --receipt "$last"
-          for pair in '4096 768' '8192 1536' '16384 3072'; do
-            if jq -e .whole_new_geometry "$last" >/dev/null; then break; fi
-            read -r nr na <<< "$pair"; next="$RUNNER_TEMP/cell-richchild-$nr.json"
-            python -u "$S/3f95_short_waist_child_full_bounds.py" "$field" --reference "$ref" --rad "$nr" --ang "$na" --arc 65536 --continue-from "$last" --receipt "$next"
-            last="$next"
-          done
-          jq -c '{coefficient,reference,bounds,whole_new_geometry,unresolved_batches}' "$last"
+          python -u "$S/3f95_short_waist_adaptive_correlated_rows.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/richdesign/field.npz" --parent-receipt "$RUNNER_TEMP/true-parent.json" --rad 1024 --angles 384 512 768 1024 1536 2048 2048 --arc 65536 --out "$RUNNER_TEMP/tight-actual.json"
