@@ -551,3 +551,5 @@ H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽�
 [R938：经线曲率预算和有限三端矩原函数](results/R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md)：同位置六迹、真实端积分与曲率修正；三Gram/球/全时误差直接读取。
 
 [R940C：单一可加密Cartesian完整材料盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)：原图全域坐标、真开领/极点、同位置六迹及精确二进细化；11件源从实际C19继续改形。
+
+[R935完整Gauss运输新增§§6–8](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)：独立两分支球扭、保六端迹共同Cartesian投影、修订材料配准及四标记/非圆开柱非全等证明；H24十二源接实际修复真48。

@@ -11,7 +11,7 @@
 
 每次真实部分克隆/pull的**全部重试轮**均查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push；非快进立即pull --rebase再推，循环成功，不force。Actions publisher做真实CLI，API仅暂存，receipt记录全部轮次。私库每轮真实pull并查QUEUE。旧本地exec不可用不反复探测；19:09连接切换缓存丢失但GitHub结果完整，仅恢复文档助手，没有重跑科学量。
 
-根12/15：完整证明直接results，不加冻结/peer/审读/祖档/重跑前置。科学量只在公开Actions算并实记费；仓库只保源码/参数/run/hash/短结论及必要小状态，不放整日志/证书包/Release。根16子代理astra/ultra；美元数学。H<10KB/open<30KB/md<100KB/topic<200MB。当前日志 [下午续卷](log-2026-11-30-afternoon.md)，旧log保留；所有旧结论和未解范围见 [open](open.md)、notes/results，不重做或扩大量词。
+根12/15：完整证明直接results，不加冻结/peer/审读/祖档/重跑前置。科学量只在公开Actions算并实记费；仓库只保源码/参数/run/hash/短结论及必要小状态，不放整日志/证书包/Release。根16子代理astra/ultra；美元数学。H<10KB/open<30KB/md<100KB/topic<200MB。当前日志 [晚间续卷](log-2026-11-30-evening.md)，旧log保留；所有旧结论和未解范围见 [open](open.md)、notes/results，不重做或扩大量词。
 
 ## 当前完成标准
 
@@ -25,7 +25,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 固定800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96片turn、中央弧长6/5。H21首次真48独网因缺replay_scales于0提案失败；[原实返](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)保4059unit/1231588183468ns。[修复真返回](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md) run46482911485直接复用已付真48独网，实际自然0/3，保48，10463unit/2439640237671ns；官档15410019377/18909B/SHA40941312…。H23 run46485032592独立从真48做全腰Gauss运输，两支接受数不相加。
 [真43的周长/高度返回](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md) run46480590697为0/8，11555unit/2939659094980ns；官档15412345580。η下降但曲率变坏，保43，新δmat未测。
 
-[完整Gauss/Cauchy构造](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)保已刊解析正宽初领及有限球扭的范围。新H24从修复后真48接全肩Cauchy、独立两支有限球扭、端三矩和共同Cartesian两列原函数；同g、全部物理旧峰及新材料配准δFt−QδF0同时读。整个肩的横Gram、曲率、双序球和δmat仍未过。
+[完整Gauss/Cauchy构造](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)新§§6–8给分支球扭、六端迹共同Cartesian投影和两手性材料幅度；四圆心仿射独立/其他片局部C²,¹时证非圆开腰δE>0。H24十二源实际接修复真48，旧已付同格物理量仅在同实体/全部所需相位覆盖时复用，新δmat、binary证及δFt−QδF0另付真量。两工作网、旧物理峰及末51×63/七相；全肩三Gram、曲率/全序球/材料幅度仍开。
 
 ## R940B：真11、原g与新的固定初相g
 
