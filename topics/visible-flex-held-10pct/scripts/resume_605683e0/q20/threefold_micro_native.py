@@ -1,0 +1,96 @@
+"""Run the original full M3 1152-span nonlinear equations on the fixed scaled microtail."""
+import argparse
+import gzip
+import json
+import math
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+HERE=Path(__file__).resolve().parent
+SCRIPTS=HERE.parents[1]
+sys.path.insert(0,str(HERE.parent/"g_branch"))
+import reach10_m3_native_dn as original
+
+CONFIG="fcee905733016eff919ff6ca42bd3b345aefb2fd547435332ee8ef5b679ddd51"
+PORT="4066bda18fd7e33a996cc7d722f75279ec272f208d45e3b8a03a7310a7ddb0b7"
+GRAPH="add009831fb96c3f388a755eaf3c00f60c3330b3dd5cccf5f5d84b3c6e4944f1"
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    for k in ("original","design","work"):p.add_argument("--"+k,type=Path,required=True)
+    a=p.parse_args();work=a.work.resolve();events=work/"events";events.mkdir()
+    graph=original.unique(a.original,"linear-graph.json");port=graph.parent/"solver-port.json";cfgfile=graph.parent/"config.json"
+    if tuple(map(original.hashfile,(graph,port,cfgfile)))!=(GRAPH,PORT,CONFIG):raise ValueError("Wrong full M3 physical template")
+    designfile=original.unique(a.design,"microtail-linear-design.json");d=original.read(designfile)
+    assert d["source_old_G_config"]==CONFIG and d["source_old_G_port"]==PORT and d["vertical_over_h_squared"]==.8
+    h=d["h"];gamma=d["vertical_over_h_squared"];native=work/"native-source";chord=work/"chord-source"
+    physical_cut=d["r_inner"];cut_w=d["scaled_template_cut_w"]
+    H=[r["linearized_U_from_actual_interior_H"]*physical_cut*cut_w for r in d["rows"]]
+    assert len(H)==24 and 0<H[0]<1e-13 and all(math.isfinite(x) for x in H)
+    original.instrument(chord/"scripts")
+    worker=chord/"scripts/950f-tail-stage-port-v3.mjs"
+    shutil.copy(HERE/"threefold_micro_scale.mjs",worker.parent)
+    code=worker.read_text()
+    code=original.once(code,"const physical=createRecalibrationFactory(cfg).assemble();",
+        "const physical=scaledMicroTail(createRecalibrationFactory(cfg).assemble(),cfg.microHorizontal,cfg.microVertical, cfg.microParent);")
+    # Report sampled scale covariance only as a check; the exact column identity is in the scaled factory.
+    code=original.once(code,"event:'ready',parameters:dn.tail.parameters","event:'ready',linearScaleProbe:physical.linearScaleProbe,parameters:dn.tail.parameters")
+    worker.write_text("import {scaledMicroTail} from './threefold_micro_scale.mjs';\n"+code)
+    ext=SCRIPTS/"resume_n4_tail/native_extended"
+    subprocess.run([sys.executable,ext/"prepare_recovered_native.py","--source-topic",chord,"--dest",native,
+        "--native-cli",work/"frozen_flow_batch","--modes","24","--spacing","3","--quadrature","512",
+        "--steps","16","--workers","2"],check=True)
+    cfg=original.read(cfgfile)
+    cfg.update(microHorizontal=h,microVertical=gamma,microParent=CONFIG,chordMaxCorrections=3,
+               maxIterations=12,solveTolerance=min(cfg.get("solveTolerance",2e-10),1e-9),traceFile=str(work/"worker-trace.jsonl"))
+    config=work/"runtime.json";original.dump(config,cfg);manifest=native/"native-manifest.json";root=native/"repro/source-root"
+    source=work/"actual-binding.json"
+    original.dump(source,dict(template_config=CONFIG,template_port=PORT,template_graph=GRAPH,covariance="mu'=gamma*h^8*mu",
+         source_true_regular_field=d["actual_regular_field"],fixed_connector=original.hashfile(designfile),
+         input_H=H,input_origin="Linear connector propagation of all actual inner height components from r=.003",
+         new_micro_radius=physical_cut,new_cut_w=cut_w,h=h,gamma=gamma,complete_annular_join=False))
+    env=dict(os.environ,VISIBLE_FLEX_SOURCE_ROOT=str(root),CLOSING_TAIL_CACHE=str(root/"topics/large-amplitude-twist-flex/scripts"),
+        VISIBLE_FLEX_NATIVE_MANIFEST=str(manifest),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=original.hashfile(manifest),
+        VISIBLE_FLEX_NATIVE_RUN_DIR=str(work/"native-fields"),VISIBLE_FLEX_SPARSE_PYTHON=sys.executable,
+        VISIBLE_FLEX_SPARSE_LINEAR_HELPER=str(SCRIPTS/"nonlinear_tail/m3_sparse_shooting_deliverable/sparse_shooting_linear.py"),
+        M3_FULL_GRAPH=str(graph),M3_FULL_GRAPH_SHA256=GRAPH,M3_FULL_EVENTS=str(events),M3_FULL_SOURCE=str(source))
+    for key in ("LD_LIBRARY_PATH","LD_PRELOAD"):env.pop(key,None)
+    with subprocess.Popen(["node","--max-old-space-size=9000",native/"scripts/950f-tail-stage-port-v3.mjs",config],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
+        ready=json.loads(proc.stdout.readline());c=ready["cut"];par=ready["parameters"]
+        assert par["constructor"]=="threefold_microtail_scaled_physical_v1" and par["sourceMetric"]==CONFIG
+        assert par["horizontalScale"]==h and par["verticalOverHorizontalSquared"]==gamma and par["depth"]==1152
+        assert abs(c["radius"]/physical_cut-1)<5e-13 and abs(c["backgroundSlope"]/cut_w-1)<5e-13
+        expected=original.read(port)["linearSlope"]
+        shift=max(abs(v*h-e)/max(1,abs(e)) for v,e in zip(ready["linearSlope"],expected,strict=True))
+        assert shift<3e-10,shift
+        pre=events/"checked-input";pre.mkdir();original.dump(pre/"ready.json",ready);original.dump(pre/"source.json",original.read(source))
+        original.publish(pre)
+        print(json.dumps(dict(full_physical_cut=c["radius"],new_w=c["backgroundSlope"],normalized_D_comparison=shift,
+                              probe=ready["linearScaleProbe"],H3=H[0],U3=H[0]/(physical_cut*cut_w))),flush=True)
+        req=dict(height=H,jacobian=True,audit=True);proc.stdin.write(json.dumps(req)+"\n");proc.stdin.flush()
+        while True:
+            response=json.loads(proc.stdout.readline())
+            if response.get("event")!="saved_original_iteration":break
+            original.publish(Path(response["folder"]))
+        folder=events/"full-return";folder.mkdir()
+        packet=dict(config=cfg,request=req,response=response,source=original.read(source))
+        checkpoint=folder/"packet.json.gz";checkpoint.write_bytes(gzip.compress(json.dumps(packet,separators=(",",":"),allow_nan=False).encode(),mtime=0))
+        accepted=response.get("converged") is True
+        ret=dict(accepted=accepted,residual=response.get("residual"),blocks=response.get("blocks"),error=response.get("error"),
+                 min_A=response.get("minA"),min_D=response.get("minD"),audit=response.get("audit"),history=response.get("history"),
+                 packet_sha256=original.hashfile(checkpoint),finite_full_DN=False,full_outer_annulus_coupled=False)
+        if accepted:
+            cp=response["checkpoint"];J=response["heightJetJacobian"]
+            if not(len(J)==1776 and all(map(math.isfinite,J)) and cp["cutHeight"]==H and len(cp["states"])==1153
+                   and all(len(row)==48 and all(map(math.isfinite,row)) for row in cp["states"]) and cp["rawNode"]==list(range(0,1153,144))
+                   and response["residual"]<cfg["solveTolerance"] and max(response["blocks"].values())<cfg["solveTolerance"]
+                   and min(response["minA"],response["minD"])>0 and response["audit"]["minD"]>0 and response["audit"]["minLeading"]>0):
+                raise ValueError("Incomplete original scalar, state, domain, DN or audit")
+            ret["finite_full_DN"]=True;ret["slope"]=response["jets"]["slope"];ret["second"]=response["jets"]["second"]
+        original.dump(folder/"return.json",ret);original.publish(folder);print(json.dumps(ret),flush=True)
+        proc.stdin.write('{"stop":true}\n');proc.stdin.flush();proc.stdin.close()
+        if proc.wait()!=0 or not accepted:raise RuntimeError("Full nonlinear scaled microtail remains open; last state retained")
+if __name__=="__main__":main()
