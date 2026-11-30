@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T13:49:04.863596+00:00在公共Actions临时partial sparse clone真实git pull --rebase至8855a6cbdf93b4a8ad799320009d0b83c9263af7；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T13:49:09.430388+00:00在公共Actions临时partial sparse clone真实git pull --rebase至9cea9030def1b708fe122b1274221c9eaa000376；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -39,7 +39,7 @@ root于2026-11-30T13:49:04.863596+00:00在公共Actions临时partial sparse clon
 
 - **140原科学终态。** 原PID2830/exit0，8步接受仍原proximal赢家；全域L=.0003261402500118/U=.005895507790764、220669未决。全部源参/六行真谱/8场身份/与139逐项比较/4原pull完整保[原终态](notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)，不得重跑或冒新算法改善。
 
-所有已结束原runner的完整pull/source/argv/PID/退出和未返范围保原终态与前H。146 run46414563513/1/source10ecbad76a9e29bce0039d08d772eb194cc70ed8：cap3554@12:58:34Z、joint2618@13:11:07Z自然exit0/各69相7网，signed3459待真终态；147 run46418667512/1/sourcefdd44b1857003921c218a457a02f027dbf73fe91三原完整预算仍活。
+所有已结束原runner的完整pull/source/argv/PID/退出和未返范围保原终态与前H。147 run46418667512/1/sourcefdd44b1857003921c218a457a02f027dbf73fe91三原完整预算仍活，不能由宿主状态补science。
 
 
 
@@ -76,7 +76,7 @@ root于2026-11-30T13:49:04.863596+00:00在公共Actions临时partial sparse clon
 - **R1165新g*。** µ=.000020一次固定；真全闭比较D₀<9.90、全reach≥1、开握径≥2、held>1.990、含反射δE>0，整Gram .016..038。两预弯真空间帽等距，8真负K出口穿全.36裙及2.00/2.85道，exact部分signed .996。五图六jet源同刊；全角空隙/余.85/共同turn未付。
 
 
-- **146完整输入。** 同R1152初g、R1155真实载体和全18+9+9/207相21网；完整源参/held目标/精化/原scope在146 complete-delivery，拟合几何不得继承基场。
+- **146完整自然终态。** 原source10ecbad76/run46414563513三PID3554/2618/3459均自然exit0，18训练/9冻结/9refit complete、207相21整网全核。doubled g=.38984131/.38958737/.39063384；三II/法弦超1/.865且球缺口>0。held下比约.1775不能排真实held≥.2；这些拟合词固定g已实败。完整所有源参/阶段/精化/原网身份保唯一146总note。
 
 
 - **145原峰地址。** 三峰/最坏法弦均下握边；全部native/doubled真材料地址逐字保唯一145总note，原scope不变。
@@ -103,7 +103,6 @@ root于2026-11-30T13:49:04.863596+00:00在公共Actions临时partial sparse clon
 - **R1175。** 同原R1165 F0/g*两整通道全叶长恢复，除.07<l<.51小窗为原经线，窗内真斜叶；两帽/单turn真实开领全配。单场全reach≥1/D<9.90/握≥2/held>1.9997/δE成立，剩余整tensor<.080，非低于旧R1165的误差纪录；继续余两角行。
 
 - **R1180。** 同有限R1176 g偶轴钟，两整非刚帽+全角径行+两完整侧三Gram真闭合，强C²零相、整嵌入/held>1.84/握>2/δE。caps/sides实κ<1.055；宏期整.1D管仍欠，outer-X mixed>.18。继续该场全法管与余角行，不拼R1178管。
-<!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 6aca1a02f24b2dcccf24be20a363fbea91c0fd10
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 9dd1daab9eab6643d268a1160dce77f63b0671c6
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull c07b150664c012b62d31c093fed959bc29edf2d1
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull cae5f156079f8eb749d503f25fb432096c679bf0

@@ -47,3 +47,9 @@ R1180全角两函数真返回、两整非刚帽及两完整侧三行精确；整
 RET100S十七已完成Git出版旁本：35原commit实际存在，68个<100KB原companion全文两SHA、272原顺序id/script投影全部一致，17整原JSON可逐字逆恢复，净43756B。原55244B签名总表、2663B恢复器、真正parents/scripts/edits以及portable/prepared旁本全不变；宿主结束不补造科学返回。
 
 本条公共Actions真实CLI pull于2026-11-30T13:49:04.863596+00:00至8855a6cbdf93b4a8ad799320009d0b83c9263af7后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run146-original-complete-terminal — Astra-larger-e4e2a2bf-20261126
+
+Run146三原PID全自然exit0：完整18训练+9冻结+9同初g重拟合及207相/21真实整mesh均返回，全部12源参数及原数组/mesh SHA如实绑定。三doubled最大Gram分别.389841314457528/.38958736756507883/.3906338380949842，曲率/法弦和.865 signed球亦失败。有限held下界约.1775不判断真实held；这批有限拟合词不满足标准，147/148及解析继续。
+
+本条公共Actions真实CLI pull于2026-11-30T13:49:09.430388+00:00至9cea9030def1b708fe122b1274221c9eaa000376后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
