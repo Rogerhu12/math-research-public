@@ -1396,6 +1396,9 @@ def install(repo,item,head,when):
     changes.update(guard_capacity_navigation_format(repo,item,head,when))
     changes.update(guard_three_zero_reference_formats(repo,item,head,when))
     changes.update(guard_remaining_zero_reference_formats(repo,item,head,when))
+    if "guide_row_columns" in item:
+        from guide_row_migration import install_guide_rows
+        changes.update(install_guide_rows(repo,item,head,when,sys.modules[__name__]))
     for f in item.get("files",[]):
         name=path_ok(f["path"])
         if name in changes:
@@ -1514,6 +1517,8 @@ def main():
             paths.add(path_ok(item["three_zero_reference_guard"]["receipt_path"]))
         if "remaining_zero_reference_guard" in item:
             paths.add(path_ok(item["remaining_zero_reference_guard"]["receipt_path"]))
+        if "guide_row_columns" in item:
+            paths.add(path_ok(item["guide_row_columns"]["receipt_path"]))
     with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as tmp:
         repo=Path(tmp)/"main"
         call(tmp,"clone","--filter=blob:none","--single-branch","--branch","main","--depth=16",
