@@ -22,12 +22,13 @@ def main():
     for k in ("joint","representation","out"):p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--radial-fit",type=int,default=22)
     p.add_argument("--localization",type=int,default=8)
+    p.add_argument("--protection",type=float,default=1.,help="Required actual core homotopy of the supplied field")
     a=p.parse_args();out=a.out.resolve();out.mkdir(exist_ok=True,parents=True)
     d=FIXED_R052_W030;j=one(a.joint,"summary.json");folder=j.parent
     summary=json.loads(j.read_text());cp=folder/"cap-field.npz";response=folder/"response.json";rr=json.loads(response.read_text())
     tensor=one(a.representation,"protected-tensor.npz");prov=json.loads((tensor.parent/"provenance.json").read_text())
-    if not (summary["solver_success"] and summary["true_inlet_lift"]==1. and summary["protection_homotopy"]==1.
-            and prov["exact_full_inlet"] and prov["exact_circular_window"]
+    if not (summary["solver_success"] and summary["true_inlet_lift"]==1. and 0.<=a.protection<=1. and summary["protection_homotopy"]==a.protection
+            and prov["exact_full_inlet"] and prov["exact_circular_window"]==(a.protection==1.)
             and digest(j)==prov["source_metadata_sha256"] and digest(tensor)==prov["tensor_sha256"]
             and digest(cp)==rr["cap_field_sha256"] and digest(response)==summary["cap_response_sha256"]
             and digest(folder/"physical.npz")==summary["quintic_sha256"]==prov["source_physical_sha256"]
@@ -43,7 +44,8 @@ def main():
         high=int(np.max(z["odd"]));radius=float(z["radius_jets"][0,0,-1]);rate=float(z["radius_jets"][1,0,-1])
         if abs(radius-d.radius)>2e-12 or rate>=0:raise ValueError("Different disk radius or physical orientation")
     roll=dict(source_joint=digest(j),source_tensor=digest(tensor),cap_field=digest(cp),cap_metric=d.sha256,
-              frozen=summary["fixed"],intermediate_angle=summary["intermediate_cone_angle"],samples=[])
+              true_inlet=summary["true_inlet_lift"],protection=summary["protection_homotopy"],exact_circular_window=prov["exact_circular_window"],
+              frozen=summary["fixed"],peak=summary["peak"],intermediate_angle=summary["intermediate_cone_angle"],samples=[])
     write(out/"binding.json",roll)
     cert=certificate(cp,out/"height-polynomial-continuous.json",radius=d.radius,slope=d.slope,metric_sha=d.sha256,expected_field=digest(cp))
     print(json.dumps(dict(unjoined_continuous=cert["continuous_developed_metric_operator_error"],minimum_A=cert["minimum_A"],minimum_D=cert["minimum_D"])),flush=True)
