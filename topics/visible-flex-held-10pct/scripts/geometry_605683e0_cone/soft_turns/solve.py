@@ -110,7 +110,7 @@ def warm(cls, port, obj, prior):
     return x,y,par
 
 
-def run(a, port_provider=None):
+def run(a, port_provider=None, boundary_factory=None):
     out=a.out.resolve()
     out.mkdir(parents=True,exist_ok=False)
     adaptive,cls=setup(a.source)
@@ -131,6 +131,8 @@ def run(a, port_provider=None):
             raise ValueError("Fixed refinement changed a meridian curvature bound")
         peak=frozen["peak"]
     obj=model(cls,port,a.q,a.modes,a.fixed,peak,a.turn_caps)
+    if boundary_factory is not None:
+        boundary_factory(obj)
     if a.restart:
         x,y,p=warm(cls,port,obj,a.restart)
     else:
@@ -180,6 +182,7 @@ def run(a, port_provider=None):
     print(json.dumps({k:summary[k] for k in ("solver_success","peak","requested_q","actual_primary","modes","nodes","rms","axis_support_gap","rho_sample")}),flush=True)
     if not good:
         raise RuntimeError("Original finite BVP return missed its requested tolerances")
+    return obj,physical,summary
 
 
 if __name__=="__main__":
