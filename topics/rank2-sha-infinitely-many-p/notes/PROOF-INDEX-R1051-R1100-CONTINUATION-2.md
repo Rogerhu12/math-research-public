@@ -566,3 +566,6 @@ CST保真实导子c、全部有限相位和原CM周期，把双矩等同固定�
 
 
 **R1081：固定E225同CM域同深度参考与原144点完整平移已证明**：χ15、χ45均Hecke conductor90，分别原零Rankin首导与严格非零rank1×rank0；Cremona原精确rank0因子及手算Mellin界已核。B₅全144标为主除子、物理χ5⁻¹，5 Jacobi与3深层完整卷积给∏U15(Z−Ss)^bs=U75(Z)^15，Weil导数为固定非零代数量。匹配实际点P=(−2∛25,5)及E9 rank1、E5625 rank0的Artin分解，regular q完整a_q−2迹皆保。原bad到144译整体的源比较尚缺，不由共用conductor/q或固定高度代替。 [完整证明](../results/R1081-e225-same-field-cubic-companion-and-full-correlation.md)。
+
+
+**R1082：原负七Heegner点的全H_m单p² Miller乘积已证明**：同选环类Fr=σ及E[p²]矩阵[[1,1],[p,1]]，k=F(r^p)中v=a/p²有理，p²除点a/p³给精确carry Vw/p。完整H_m所有斜线的Miller商乘积，以闭点移动除子保整体有理，最终幂等于原p² Tate配对；首导零时恰检测完整Pq的主p点。无m/p/剩余次数除法；仅全q−1线norm会抹该信息。仍须证明此原相对乘积无穷p非单位值。 [完整证明](../results/R1082-classical-minus-seven-complete-miller-p2-product.md)。

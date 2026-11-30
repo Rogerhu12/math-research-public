@@ -173,3 +173,6 @@
 
 - 2026-11-30 03:44:03 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表E225同深度三次参考、全144点主除子和完整平移/Weil非零。根完整审5处Gauss=5、3处sum=3、原点归一常数、Miller90消除与90/Ω尺度、物理χ5逆角色及P的真正下降。直接读CST原文和Cremona原allgens/allbsd blobs、Table Four exact-rank0规范；rank1全用严格Mellin不借浮点。原bad仅O、未控制全平移和的缺口明确保留。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开fc849a609bc00c178f82e97b9f9a23aa6e41de6f、私库3c503014bbd5d4809cba5c78327842608fe9eb24，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 03:43:20 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 03:52:35 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原负七完整H_m轨的单p² Miller读出。根审真实r jointCheb、Ja=pw与F^p−1=pVJ、v有理/p²除点/Weil符号、f_v与g_v leading规范、非逐点k定义而是整div有理、任意有限域闭点移动及prime-to-p下降。此为原完整点精确乘积，未宣称全乘积非零；旧H逐字归档且连回旧链。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开b93782a32a746cd5c3374796da0607ad5bd8904e、私库fb0740591df1beadbf739ae88dceda4b6d0325a0，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 03:51:05 UTC；执行端均不可用，未执行成功。
