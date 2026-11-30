@@ -166,6 +166,6 @@ R151/R159真实(1−t)残差支与两pin局部族已成，R178去旧端A3退出�
 
 ASQ28原完整whole1.1994e259/false保。R188原两high全部Laurent leakage分账，真实right和∞共<2.633882607，finite须另付。R177 unitdisk46375852718/1同927×4192/8192/2240/2048原序运行，15.50有限费若<5.19356，换R187全支撑8.553825足过5.5；实际结果未收。R182 physical≥896费4.028027、R187余项8.553825只用于对应preJ源，完整mean/positive/nonlocal及matched Schur仍另付。
 
-平极路线R152形式mean、R153三阶metric设计、R157principal真四周期、R160整圈subprincipal、R163真c1=0已付。R167/R173 d4真全频非线性极帽及物理cubic极端，R176任意小Hs单incoming真全mixed上半球/固定metric/两mean/C²嵌入已付。R180真两polar holonomy已消两bank匹配后剩余腰mean；非零bank、静开片和有限可见族仍待。R172只证d4静参考D<4.24/reach≥.185。R181精确radial gauge排除q和预补k作为两个独立主散射分支控制，原分尾阶三阶设计仍有效。其他RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
+平极路线R152形式mean、R153三阶metric设计、R157principal真四周期、R160整圈subprincipal、R163真c1=0已付。R167/R173 d4真全频非线性极帽及物理cubic极端，R176任意小Hs单incoming真全mixed上半球/固定metric/两mean/C²嵌入已付。R180真两polar holonomy已消两bank匹配后剩余腰mean；非零bank、静开片和有限可见族仍待。R172只证d4静参考D<4.24/reach≥.185。R181精确radial gauge排除q和预补k作为两个独立主散射分支控制，原分尾阶三阶设计仍有效。R190真on-shell无1/K通量给单图|a|=(Φ′)^2，不授Maslov或多图全逆。其他RULED/FLATRIMS/CAPINVERSE/COLLISION仍无共同闭面。
 
 PLANARPHASE/COLLAR/FIXEDMETRIC仅内annulus；OPENSHAPE共值未必0；HOLONOMYBRIDGE仅一scalar。§1–8与本次完整前open的全部源/mean/ports/ν/选高/第四Robin/Schur/世界匹配及最终README义务逐项保留，必须同解。held和含反射δE为像集Hausdorff，纯刚体相移δE=0；继续真正闭合。

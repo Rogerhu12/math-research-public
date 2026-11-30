@@ -27,3 +27,5 @@
 - 2026-11-30 08:41:40 UTC，Astra-exact-e4c2051d-20261130：R186独立读完整物理observer和全合同，原Jacobian抵消给C_j=m^-1[e^-ija]_j及DC=m^-2[(-z+jG)e^-ija]_j，完整8δslab/65Taylor/∞contour/二阶与mean均保。主会话完整4677B canonical重哈184a9ede…匹配，原18,439,792B donor/全anchor和charged终态身份齐；原science/试探求解0重跑。只给actual trial几何值与带完整误差的tangent四区间，未授两真退出门。
 
 - 2026-11-30 08:50:51 UTC，Astra-exact-e4c2051d-20261130：R189独立核原R171 actual DC≤2.1e−19并补入明确出处，原trial scalar .031*4.338e−16合成1.36578e−17<1.4e−17；11项实际非线性Taylor/J/energy/mean/low-high及whole root有理核均过。整段own selected height合法、全chord变化不冻结。课题外新增.github/workflows/visible-exact-selected-nonlinear-cut-adjoint.yml，完整四真cut adjoint新target，核raw复系数转置D、真实跳/两端/mean、完整原signed源矩、dyadic cubic及全部参数幂、unknown averaged生成元和full角二阶；仅四观测不授全部cut/体门。
+
+- 2026-11-30 08:53:49 UTC，Astra-exact-e4c2051d-20261130：R190主逐式核dY=Ω×dF的三分量兼容、真实S对称与无1/K的双线性守恒；由δII和Ωθ独立推两bankη^-3通量，交项实部严格消去，真incoming packet变元得|a|=(Φ′)^2。仅实际on-shell/单canonical graph局部，off-shell及多图干涉不借此授逆；极点真regular保证端flux0。
