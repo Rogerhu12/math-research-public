@@ -1,7 +1,7 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested": "2026-11-30 15:19:14 UTC",
-  "source": "a9c6d159cb2040170cd30a16b5457124602e99a0",
+  "requested": "2026-11-30 15:29:38 UTC",
+  "source": "494051c6209b1ed63a14250f1f0ffa453d482415",
   "purpose": "Check physical longitudinal Jacobians and solve both remaining Gram components with the original fixed transverse form exact",
-  "reason": "Use true 69d non-reflected closed positions, with the open grip and transverse metric preserved for every trial"
+  "reason": "Third-grid overshoot of the preceding actual nonreflected position requires mixed-strain prices and trial spectral supports"
 }
