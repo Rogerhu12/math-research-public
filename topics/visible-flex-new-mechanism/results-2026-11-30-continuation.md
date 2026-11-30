@@ -597,3 +597,5 @@ C19新峰/伙伴求解：scripts/r940c_continue_the_actual_nineteen_step_body_at
 [weak-g真153的实返](notes/2026-11-30-r938-153-spatial-changes-and-an-independent-curvature-peak-on-the-weak-sphere.md)及[水平剪切、旋层和不含α″的真二导](results/R938-uniform-shear-and-ramp-independent-second-derivatives-on-the-weak-sphere.md)：同真实弱g新三完整族，八源接实际官档15422437212继续。
 
 [B11四段真1+1实返](notes/R940B11-the-real-return-from-four-refinable-spatial-time-sections.md)与[两非交换材料率的完整位置投影](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)：三源接官档15423367684，固定同g*、全部真实物理量。
+
+[真实旧切框中的有限Cartesian曲率锥](results/R935-finite-cartesian-curvature-with-the-measured-tangent-plane.md)：H29五源接H27真实52、允许切向二阶变化、全方向局部充分门及完整两网/独网实测。

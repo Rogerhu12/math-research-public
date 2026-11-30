@@ -1,0 +1,49 @@
+name: R938 read the fixed initial geometry of three completed sphere runs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-read-the-three-paid-initial-shells.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read-paid-fields:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the three saved initial-shell geometry measurements
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15422437212/zip > weak-donor.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15421567111/zip > original-return.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15422021344/zip > wide-return.zip
+          python - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          specs=[('original-return.zip',15421567111,'afbfeae0ae425cc8b6186baeb2f8623b4d7c0adf3639e5e8c775cd67fb38d538'),
+                 ('wide-return.zip',15422021344,'d4fc395b5cc32753f1954ccd8e207cc1182dc016c4729da0472dc9aa8a227ee6'),
+                 ('weak-donor.zip',15422437212,'e4cd0a46379b2f6ecb796e7d1425a91ede59020ba20710bc050ef53f2b195f3f')]
+          def visit(node,path):
+              if isinstance(node,dict):
+                  if node.get('time')==0 and 'curvature' in node and 'balls' in node:
+                      yield path,{k:node.get(k) for k in ('operator','minimum','curvature','balls','D0','finite_geometry','coincidences')}
+                  for k,v in node.items():yield from visit(v,path+'/'+str(k))
+              elif isinstance(node,list):
+                  for i,v in enumerate(node):
+                      if isinstance(v,(dict,list)):yield from visit(v,path+'/'+str(i))
+          for filename,aid,digest in specs:
+              assert hashlib.sha256(Path(filename).read_bytes()).hexdigest()==digest
+              with zipfile.ZipFile(filename) as archive:
+                  result=[]
+                  for name in archive.namelist():
+                      if name.endswith('state.json'):
+                          result.extend(visit(json.loads(archive.read(name)),name))
+              seen=set()
+              for key,record in result:
+                  data=json.dumps(record,sort_keys=True,separators=(',',':'))
+                  if data not in seen:
+                      print('R938_PAID_INITIAL_SHELL',aid,key,data,flush=True);seen.add(data)
+              print('R938_PAID_INITIAL_SHELL_COUNTS',aid,len(result),len(seen),flush=True)
+          PY
