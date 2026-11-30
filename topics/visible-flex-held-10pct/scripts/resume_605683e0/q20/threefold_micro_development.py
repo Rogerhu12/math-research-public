@@ -1,0 +1,129 @@
+"""Develop the complete threefold cap from the actual nonlinear annulus and the finite native microtail."""
+import argparse
+import gzip
+import json
+from pathlib import Path
+from types import SimpleNamespace
+
+import numpy as np
+from scipy.integrate import cumulative_trapezoid
+from scipy.interpolate import BPoly
+
+from regular_cap_darboux import digest,write
+from threefold_micro_annulus import Annulus,R,W
+
+def readz(f):
+    return json.loads(gzip.decompress(f.read_bytes()))
+
+def one(base,name):
+    f,=base.rglob(name)
+    return f
+
+def spectral(x,order):
+    m=1j*np.fft.fftfreq(x.shape[1])*x.shape[1]
+    a=np.fft.ifft(np.fft.fft(x,axis=1)*m**order,axis=1)
+    return a if np.iscomplexobj(x) else a.real
+
+def integ(f,r):
+    if np.iscomplexobj(f):return integ(f.real,r)+1j*integ(f.imag,r)
+    return cumulative_trapezoid(f,x=r,axis=0,initial=0.)
+
+def scalar_fields(src):
+    af=one(src.annulus,"annulus-2.npz");dfile=one(src.design,"microtail-linear-design.json")
+    d=json.loads(dfile.read_text());state=one(src.disk,"state.npz");ann=json.loads((af.parent/"annulus-return.json").read_text())
+    assert digest(af)==ann["stages"][-1]["field_sha256"] and digest(dfile)==ann["connector_sha256"]
+    assert digest(state)==d["actual_regular_field"]
+    with np.load(af) as v:
+        t=v["t"].copy();y=v["states"].copy();H=v["outer_H"].copy()
+    A=Annulus(d,state,H,angles=768);r,w,ratio=A.background(t)
+    ddy=np.column_stack([A.rhs(t[k:k+64],y[:,k:k+64]) for k in range(0,len(t),64)])
+    def jets(r,w,a,y,f):
+        return np.stack([r[:,None]*w[:,None]*y[:24].T,w[:,None]*y[25:].T,
+                         (w/r)[:,None]*(f[25:]+a*y[25:]).T],axis=1),np.stack([w*y[24],(w/r)*(f[24]+a*y[24])],axis=1)
+    outer,mean=jets(r,w,ratio,y,ddy)
+    raw=readz(src.raw);geo=readz(src.background)
+    raw_manifest=json.loads((src.raw.parent/"all-raw-layers.json").read_bytes())
+    if not (raw_manifest["full_file_sha"]==digest(src.raw) and raw_manifest["source_packet"]==geo["source_packet"]
+            and raw_manifest["source_connector"]==digest(dfile)):
+        raise ValueError("Different complete physical raw trajectory or fixed material background")
+    r_native=np.array([v["r"] for v in raw[::-1]])
+    native=np.asarray([[v["H"],v["Hr"],v["Hrr"]] for v in raw[::-1]])
+    m_native=np.asarray([[v["meanR"],v["meanRR"]] for v in raw[::-1]])
+    assert len(raw)==144*geo["raw_depth"]+1 and abs(r_native[-1]/r[0]-1)<2e-13
+    if np.max(abs(native[-1,0]-outer[0,0]))>1e-31:
+        raise ValueError("Different actual annular and microscopic height requests")
+    seam=np.max(abs(native[-1]-outer[0]),axis=1).tolist()
+    r_native[-1]=r[0];native[-1]=outer[0];m_native[-1]=mean[0]
+    lo=geo["contraction_inner_r"];cuff=geo["cuff"]
+    assert 0<cuff<lo<r_native[0]
+    grid=np.r_[0.,lo,r_native,r[1:]]
+    if np.any(np.diff(grid)<=0):raise ValueError("Repeated radius in accepted physical scalar trajectory")
+    h=np.concatenate([np.zeros((2,3,24)),native,outer[1:]]);mm=np.concatenate([np.zeros((2,2)),m_native,mean[1:]])
+    coeff=BPoly.from_derivatives(grid,h);means=BPoly.from_derivatives(grid,mm)
+    return SimpleNamespace(ann=A,annmesh=r,innermesh=r_native,scalar=coeff,mean=means,geo=geo,
+                          af=digest(af),connector=digest(dfile),source_H=H,seam=seam,lo=lo,cuff=cuff)
+
+def develop(c,angles,res,out):
+    data=np.asarray(c.geo["rows"]);z=data[np.argsort(data[:,0],kind="stable")]
+    _,idx=np.unique(z[:,0],return_index=True);z=z[idx]
+    ri=c.ann.ri;wmask=(z[:,0]<ri)&(z[:,0]>c.cuff)
+    # Smooth tail segment endpoints and the accepted stage boundaries are geometrically identical.
+    # Use the true material stream directly at these radii for the metric check.
+    native=z[wmask];native=native[::max(1,4//res)]
+    native=np.vstack([np.array([0.,0.,0.,-1]),np.array([c.cuff,0.,0.,-1]),native])
+    outer=np.unique(np.r_[ri,c.annmesh,np.geomspace(ri,R,650*res),np.linspace(ri,R,450*res),R])
+    t=np.log(outer/ri);_,w,ratio=c.ann.background(t)
+    rad=np.r_[native[:,0],outer];w=np.r_[native[:,1],w];wp=np.r_[native[:,2],w[len(native):]*ratio/outer]
+    if np.any(np.diff(rad)<=0):raise ValueError("Cartesian integration radii are not ordered")
+    zmean=integ(w+c.mean(rad),rad)
+    th=np.arange(angles)*2*np.pi/angles;ms=3*np.arange(1,25)
+    H,Hr,Hrr=(c.scalar(rad,k) for k in range(3))
+    mp=c.mean(rad);mpp=c.mean(rad,1);save=np.unique(np.r_[0,np.searchsorted(rad,c.cuff),np.searchsorted(rad,c.lo),
+      np.linspace(2,len(native)-1,140*res,dtype=int),np.searchsorted(rad,np.linspace(ri,R,200*res)),len(rad)-1]);save=save[(save>=0)&(save<len(rad))]
+    C=np.empty((len(save),angles),complex);Cr=C.copy();Crr=C.copy();Z=C.real.copy();Zr=Z.copy();Zrr=Z.copy()
+    for k in range(0,angles,24):
+        sl=slice(k,k+24);a=th[sl];co=np.cos(ms[:,None]*a);dt=-ms[:,None]*np.sin(ms[:,None]*a)
+        p=mp[:,None]+Hr@co;fr=w[:,None]+p;frr=wp[:,None]+mpp[:,None]+Hrr@co
+        P=(H@dt)/np.where(rad==0,1.,rad)[:,None]
+        E=1+w[:,None]**2;g=-(2*w[:,None]*p+p*p);speed=np.sqrt(1+g)
+        D=1-P*P-fr*fr/E
+        if min(D.min(),speed.min())<=0:raise ValueError("Horizontal development lost its physical positive metric")
+        cov=frr-w[:,None]*wp[:,None]*fr/E
+        phir=-P*np.sqrt(E)*cov/(speed**2*np.sqrt(D));phi=integ(phir,rad)
+        e=np.exp(1j*phi);v=(g/(speed+1))*e+np.expm1(1j*phi)
+        drspeed=(w[:,None]*wp[:,None]-fr*frr)/speed
+        C[:,sl]=integ(v,rad)[save];Cr[:,sl]=v[save];Crr[:,sl]=((drspeed+1j*speed*phir)*e)[save]
+        Z[:,sl]=(zmean[:,None]+H@co)[save];Zr[:,sl]=fr[save];Zrr[:,sl]=frr[save]
+    r=rad[save,None];phase=np.exp(1j*th);rr=np.where(r==0,1.,r)
+    xy=(r+C)*phase;ur=(1+Cr)*phase;ut=(1j*(r+C)+spectral(C,1))*phase
+    urr=Crr*phase;urt=(1j*(1+Cr)+spectral(Cr,1))*phase
+    utt=(-(r+C)+2j*spectral(C,1)+spectral(C,2))*phase
+    stack=lambda u,v:np.stack([u.real,u.imag,v],axis=-1)
+    X=stack(xy,Z);Xr=stack(ur,Zr);Xt=stack(ut,spectral(Z-zmean[save,None],1))
+    Xrr=stack(urr,Zrr);Xrt=stack(urt,spectral(Zr-w[save,None],1));Xtt=stack(utt,spectral(Z-zmean[save,None],2))
+    dot=lambda a,b:np.einsum("ijk,ijk->ij",a,b)
+    v=Xt/rr[:,:,None];n=np.cross(Xr,v);n[0]=[0,0,1];n/=np.linalg.norm(n,axis=2)[:,:,None]
+    g11=dot(Xr,Xr);g12=dot(Xr,v);g22=dot(v,v);E=1+w[save,None]**2
+    e1=g11/E-1;e2=g22-1;ef=g12/np.sqrt(E);err=(abs(e1+e2)+np.hypot(e1-e2,2*ef))/2
+    # Remove exactly parallel base tangent components before taking the normal dot product.
+    Brr=dot(n,Xrr);Brtheta=dot(n,(Xrt-Xt/rr[:,:,None])/rr[:,:,None]);Btt=dot(n,(Xtt+r[:,:,None]*Xr)/rr[:,:,None]**2)
+    det=(g11*g22-g12*g12)[1:];tr=((Brr*g22+Btt*g11-2*Brtheta*g12)[1:])/det;kg=(Brr*Btt-Brtheta**2)[1:]/det
+    K=(abs(tr)+np.sqrt(np.maximum(0,tr*tr-4*kg)))/2
+    f=out/f"complete-disk-{angles}.npz";wedge=angles//3
+    np.savez_compressed(f,r=r.ravel(),theta=th[:wedge],X=X[:,:wedge],rotational_copies=3)
+    if f.stat().st_size>=5_000_000:raise ValueError("Threefold disk mesh exceeds size limit")
+    rim=out/f"actual-rim-{angles}.npz";np.savez_compressed(rim,theta=th,X=X[-1],Xr=Xr[-1],Xt=Xt[-1],Xrr=Xrr[-1],Xrt=Xrt[-1],Xtt=Xtt[-1])
+    return dict(angles=angles,radial_integration=len(rad),actual_exported_rings=len(save),actual_metric=float(err[1:].max()),
+                actual_principal=float(K.max()),horizontal_projection=float(np.min((ur.conj()*ut).imag[1:]/r[1:])),
+                field_sha=digest(f),rim_sha=digest(rim),terminal_perturbative_seam=c.seam,
+                fixed_rotational_subdisk_radius=c.lo,physical_flat_cuff_radius=c.cuff)
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    for k in ("annulus","disk","design","raw","background","out"):p.add_argument("--"+k,type=Path,required=True)
+    a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True);model=scalar_fields(a);rows=[]
+    for n,rad in ((384,1),(768,2)):
+        value=develop(model,n,rad,a.out);rows.append(value);print(json.dumps(value),flush=True)
+        write(a.out/"response.json",dict(annulus=model.af,connector=model.connector,native_raw=digest(a.raw),rows=rows,
+           definition="Shared Cartesian polar radial development from a single C2 scalar height. Perturbative height is exactly zero below the specified terminal connector; its residual is part of this finite approximation."))
+if __name__=="__main__":main()
