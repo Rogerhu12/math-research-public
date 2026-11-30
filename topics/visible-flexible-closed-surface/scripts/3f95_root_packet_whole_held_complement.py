@@ -7,7 +7,7 @@ These finite observers are not a continuous certificate.
 import argparse, hashlib, importlib.util, json, subprocess, sys
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-KERNEL='b08d3408aaadc2fa3a5e809c5639b77d98000782c45fdc0170dbc123f5578a72'
+KERNEL='c1f78499e0d33f08854a34a073cac0e2cd6eb121f64402e5f26717aed785cce7'
 PARENT='6441dafe61526a54dc10207b3de802e13e1b5d3373d1eb3e52812eed05556e1c'
 SEED='eca1ff176f56e52f10cba8515ed50aa27113728a834b3ff4239b44c0c6badcfa'
 ALPHAS=(0.,1.,.7,.5,.35,.25,.16,.10,.06,.035,.02,.01,.005)
@@ -17,7 +17,7 @@ def scientific():
     import numpy as np
     from scipy.interpolate import BSpline
     from scipy.sparse.linalg import lsmr
-    source=HERE/'3f95_root_packet_full_xyz_v4.py'
+    source=HERE/'3f95_root_packet_full_xyz_v5.py'
     if sha(source)!=KERNEL or sha(HERE/'3f95_root_packet_seed.py')!=SEED:
         raise ValueError('literal kernel or physical seed differs')
     spec=importlib.util.spec_from_file_location('actual_packet_kernel',source)
@@ -42,7 +42,7 @@ def make_basis(root,np,nx,ny,m):
 def spline(np,BSpline,t,x):
     q=BSpline(t,np.eye(len(t)-6),5,extrapolate=False)
     return [np.nan_to_num(q(x,nu=j)[:,3:-3]) for j in range(3)]
-def axes(root,np,index):
+def axes(root,np,index,b=None):
     nx,ny,nt=((49,81,18),(65,109,22),(79,137,26))[index]
     hx=.1181174;hy=.0066932;ht=np.arctan2(16,63)
     delta=np.array([-.0017,-.0005,0,.0005,.0017])
@@ -53,9 +53,13 @@ def axes(root,np,index):
           hy+delta/8,-hy+delta/8,.00675,-.00675,.00479,.00521])
     t=np.unique(np.r_[np.pi*(np.arange(nt)+.17*index)/nt,ht+np.r_[-.025,0,.025],
           np.pi/12,7*np.pi/12,0.,np.pi])
+    if b is not None:
+        ux=np.unique(b.tx);uy=np.unique(b.ty)
+        x=np.unique(np.r_[x,(ux[:-1]+ux[1:])/2])
+        y=np.unique(np.r_[y,(uy[:-1]+uy[1:])/2,.005,-.005])
     return x,y,t
 def make_grid(root,np,BSpline,b,parent,index):
-    x,y,t=axes(root,np,index)
+    x,y,t=axes(root,np,index,b)
     old=root.Basis(16,48,6)
     g=root.Grid(old,x,y,t,12)
     with np.load(parent,allow_pickle=False) as q:

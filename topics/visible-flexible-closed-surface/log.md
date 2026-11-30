@@ -326,3 +326,8 @@ Host became unavailable at13:07 after actual137 kills. R399 local commit89b91fc6
 ## 2026-11-30 13:23 UTC — normal Git recovery after host restart
 
 Rebuilt both partial clones with cone sparse indexes and completed literal dual pull at13:16:41 (public356b6f9, privatea3e48b8c), all three README blobs unchanged. Recovered R400 text from unpublished Git object045cdd0; no overwrite of concurrent scientific sources. Preserved literal v3/v4 and full-H prototype source; the latter stopped on an actual scaled-adjoint mismatch before any solver step, now being repaired. Independent span-interior observations disprove claimed full-domain descent for6b152 and8-packet98a/52d; those remain finite-grid trials only.
+
+
+## 2026-11-30 13:37 UTC — R402 two physical shoulder components and corrected curvature adjoint
+
+Registered351 literal controls5f232269 on the identical complete original g. New whole U .08979997549896597 is below actual R399 parent Rayleigh lower .09552416128869494, gap>.00572418578. All9219264 metric and348192 geometry spacetime boxes passed; same entity has r.273, initial D<2.71823014, full held/H and reflection-inclusive quotient bounds. Separately fixed actual non-contiguous-array curvature adjoint bug in frozen v5; full-held physical incrementfa675 accepted on three span-interior grids, still no continuous claim. Archived prior HANDOFF and continued all active fixed problems and original R262 replay.

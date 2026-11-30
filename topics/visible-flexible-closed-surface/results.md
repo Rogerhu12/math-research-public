@@ -7,6 +7,8 @@
 
 ## 新增结论
 
+- [R402：两真实空间方向共同改肩与同初始度量严格下降](results/R402-two-moving-shoulder-directions-and-fixed-initial-metric.md)（已证明）：同原R394完整g、351实际控制；自己全U .08979997550<直接父R399真L .09552416129，差>.00572418578；9219264度量和348192几何盒全付、reach/D>.10043299、held/D>.05512778及真H/含反射δE>.00144。
+
 - [R400：真实角谱扩展后的厚闭族和冻结完整度量的严格下降](results/R400-rich-angular-thick-waist-and-strict-frozen-metric-refinement.md)（已证明）：原32参考e72f同一完整g，实际64/19→37→55得473d，整域U<.000118364075<原真L>.00047493921566，间隔>.00035657514；同场reach/D>.1002770、held/D>.0528329、真H及含反射δE>0。另一796a新g的43e52全几何也过，父子全域区间仍重合，不冒严格下降。
 
 - [R399：保整空间双袖的真实肩精化与全闭正常管](results/R399-physical-shoulders-same-metric-and-complete-normal-tube.md)（已证明）：234个实际物理/角控制、同原R394完整初始g，末全域U .10499927842<直接父真L>.10533；自身reach≥.273、初D<2.71823014、held>.14985、H>.59985、含反射δE>.0064，未达最终容差。
