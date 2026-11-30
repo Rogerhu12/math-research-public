@@ -86,6 +86,8 @@ def main():
     parser.add_argument("--small-cubic",action="store_true",help="Continue the separately computed physical G=.001 cubic field")
     parser.add_argument("--accepted-pair",type=Path,help="The recovered strict G=.001 and G=.012 field directories")
     parser.add_argument("--resume-slow36-terminal",type=Path,help="Strict G=.018477 archive with the full pending G=.020719 pre-J field")
+    parser.add_argument("--resume-mixed64",type=Path,help="Original mixed15 post-Newton M64 complete field")
+    parser.add_argument("--mixed64-port",type=Path,help="Hash-identical archived complete M64 port")
     parser.add_argument("--mixed15-anchor",type=Path,help="First accepted mixed15 complete original solver return")
     parser.add_argument("--mixed15-source-head",help="Exact Git revision of the adopted mixed15 source")
     parser.add_argument("--plain64-restart",type=Path,help="Original unaccepted M64 pre-J14 complete nodal artifact")
@@ -163,12 +165,20 @@ def main():
                                    args.small_cubic,args.mixed15_anchor,args.plain64_restart)):
             parser.error("A slow36 terminal archive requires only --slow36")
         initialG=.018477190624999997
-    mixed=args.mixed15_anchor is not None
-    if mixed:
+    m64=args.resume_mixed64
+    if bool(m64)!=bool(args.mixed64_port):
+        parser.error("The mixed M64 restart requires its complete archived port")
+    if m64 and (not args.slow36 or any((args.accepted_pair, args.resonant_input,args.original_leaf,
+                                        args.small_cubic,args.mixed15_anchor,args.plain64_restart,terminal))):
+        parser.error("The mixed M64 archive is a distinct slow36 profile")
+    mixed=args.mixed15_anchor is not None or bool(m64)
+    if args.mixed15_anchor:
         if (not args.slow36 or args.resonant_input or args.accepted_pair or args.original_leaf or
                 not args.mixed15_source_head):
             raise ValueError("The mixed15 continuation requires its distinct accepted physical anchor")
         initialG=.0002
+    if m64:
+        initialG=.007669671549324115
     resume64=args.plain64_restart is not None
     if resume64:
         if args.slow36 or mixed or args.small_cubic or args.accepted_pair or args.original_leaf or args.resonant_input:
@@ -230,7 +240,7 @@ def main():
         from resume_f9f458c8_g012_pair import accepted_pair
         pair,chart,state["original_accepted_pair"]=accepted_pair(args.accepted_pair,profile,port,repo,work)
         print(json.dumps({"consumed_original_accepted_pair":state["original_accepted_pair"]}),flush=True)
-    if mixed:
+    if args.mixed15_anchor:
         from resume_f9f458c8_mixed15_transport import accepted_anchor,predict
         adopted,chart,mixed_source,state["original_mixed15_anchor"]=accepted_anchor(
             args.mixed15_anchor,profile,port,repo,work,args.mixed15_source_head)
@@ -241,6 +251,11 @@ def main():
         from resume_605683e0.g_branch.restore import restore
         saved_anchor,pending_field,pending_g,chart,state["original_terminal"]=restore(
             "g",terminal,repo,work=work,port=port,profile=profile)
+    if m64:
+        from resume_605683e0.g_branch.mixed64_restart import restore_mixed64
+        port=args.mixed64_port.resolve()
+        initialG,pending_field,chart,state["original_mixed64"]=restore_mixed64(
+            m64,repo,work,port,profile)
     baseline=work/"m24-tail-settings.json"
     factory=scripts/"resume_f9f458c8_gauge/material_support_factory.py"
     prior=None
@@ -262,7 +277,7 @@ def main():
         temp.rename(out)
         if previous.exists():
             shutil.rmtree(previous)
-    for modes in ((64,) if resume64 else (24,48,64)):
+    for modes in ((64,) if resume64 or m64 else (24,48,64)):
         if modes!=24:
             config=read(work/"m24-tail-settings.json")
             config["modes"]=modes
@@ -270,7 +285,9 @@ def main():
                 config["quadrature"]*=2
             baseline=work/f"gauge-M{modes}-tail.json"
             write(baseline,config)
-            if resume64:
+            if m64:
+                port=args.mixed64_port.resolve()
+            elif resume64:
                 # The original physical 64-mode port was saved alongside its chart and fields.
                 port=saved_cold/"linear-port.json"
             else:
@@ -296,7 +313,7 @@ def main():
         older=None
         step=.0004 if args.small_cubic else .002
         if mixed:
-            step=.0001 if modes==24 else min(.002,.35*lam)
+            step=.0005 if m64 else (.0001 if modes==24 else min(.002,.35*lam))
             if modes==24:
                 anchor=adopted
                 strictG,accepted_path=anchor[:2]
@@ -323,7 +340,7 @@ def main():
             keyval={"source-topic":work/"multistage-source","short-bridge":bridge,"profile":profile_path,
                     "chart":chart,"port":port,"core-module":factory,"core-config":config,
                     "amplitude":.012,"warp-reference":.012,"modes":modes,"angular":32*modes,
-                    "audit-angular":16*(3*modes+1),"nodes":401,"max-nodes":6000,"tol":"2e-7",
+                    "audit-angular":16*(3*modes+1),"nodes":401,"max-nodes":12000 if m64 else 6000,"tol":"2e-7",
                     "bc-tol":"1e-7","physical-bc-tol":"2e-9","rhs-block":8}
             options=[y for key,value in keyval.items() for y in ("--"+key,str(value))]
             if pending_field is not None:

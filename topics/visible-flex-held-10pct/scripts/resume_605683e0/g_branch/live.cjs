@@ -7,14 +7,18 @@ const {createInterface} = require("node:readline");
 
 async function main() {
   const temp=process.env.RUNNER_TEMP, repo=process.env.GITHUB_WORKSPACE, kind=process.env.BRANCH_KIND;
-  if (!["g","s36"].includes(kind)) throw Error("Unknown continuation");
+  if (!["g","s36","mixed64"].includes(kind)) throw Error("Unknown continuation");
   const work=path.join(temp,"resume-physics"), save=path.join(temp,"resume-fields");
   const input=path.join(temp,"resume-original"), scripts=path.join(repo,process.env.TOPIC,"scripts");
   const rules=path.join(temp,"rules-worktree");
   const {DefaultArtifactClient}=require(path.join(temp,"resume-sdk/node_modules/@actions/artifact"));
   const client=new DefaultArtifactClient();
   const heads=path.join(temp,"resume-rules-heads.txt");
-  const args = kind==="g"
+  const gauge=kind!=="s36";
+  const args = kind==="mixed64"
+    ? [path.join(scripts,"resume_f9f458c8_gauge_ci.py"),"--slow36","--resume-mixed64",input,
+       "--mixed64-port",path.join(temp,"resume-port","cold-seed","linear-port.json")]
+    : kind==="g"
     ? [path.join(scripts,"resume_f9f458c8_gauge_ci.py"),"--slow36","--resume-slow36-terminal",input]
     : [path.join(scripts,"resume_20261128/design/ci_short_window_bvp.py"),"--case","r111",
        "--prepared-bootstrap","--resume-r111-terminal",input];
@@ -49,7 +53,7 @@ async function main() {
       console.log(line);
       let row;
       try {row=JSON.parse(line);} catch {continue;}
-      const stage=kind==="g"?row.live_accepted:(row.event==="prefix_result"&&row.accepted?row.stage:null);
+      const stage=gauge?row.live_accepted:(row.event==="prefix_result"&&row.accepted?row.stage:null);
       if (!stage) continue;
       if (!/^(prefix|gauge)-[\dA-Za-z.-]+$/.test(stage)) throw Error("Invalid accepted stage name");
       const snapshot=path.join(save,"accepted-"+stage);
