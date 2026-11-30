@@ -30,7 +30,7 @@ H15由45加2至独立47（官档15394865201）；H17三层三径因g−dr²非�
 
 [H18实返](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md) run46456479616/job141980773130自42加1至43、8试、2949796477771ns/13091unit；官档15401340910/21249B/SHA c09b3f9f…。原打印独网仍属42，不能充43。H20直接恢复43的两物理场/帽姿并打印真入选trial，以[实际腰逆曲率演化和三Gram修正](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)构造整中央并C²回肩；固定材料角锚、共框/拟合框两响应都实测，再全XYZ/帽位姿改形。51×63/七相留出、535s末预算；不与H19独立47相加。[边界面积与位移尺](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)沿用完整前提。
 
-[半径二jet与双势](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：d=1−|dr|²>0、k=g−dr²、J须有单位零向，还须真实闭形式/周期/端迹。任意r(p)在整圈非零K带精确不可能；一般二维r仍开，无1e−6排除。§5全局势投影给未混合三Gram谱≤2ρ+ρ²，积分小不冒全域sup。
+R935原半径二jet/双势、边界面积/真实位移尺沿results原全域前提；一般二维径仍开，近C0g不冒连接/曲率或全类排除。
 
 **R940B：原单帽g，原真实7空间3图。** [共同minimax实返](notes/R940B-the-actual-joint-minimax-return-with-no-new-spatial-or-coordinate-step.md)0新，η.25638951/D10.24277883/κτ.87483327/held3.17603378，完整同g仍开。材料选择run46443231206达120min，部分官档15401810265/1895733B/SHA1ac69617…；旧C8部分档同次只读原summary/NPZ成员，不补零计数或未知费用。新源恢复实存物理/径向场，以真实纬圈平均和平滑径场选固定SPD三Gram，先保两套完整几何和目标Kτ²，再立即在同新g做全XYZ二jet四轮/101×239独网；未实返不登记新料或接受。
 
@@ -40,7 +40,9 @@ H15由45加2至独立47（官档15394865201）；H17三层三径因g−dr²非�
 
 [独立面积C10](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md) run46462317286仅由C9增1物理/0图，710707607174ns，官档15399708224/125959B/SHAc14b95cd…。η.1578069106/κτ1.154538932/held比.333010187；不与C13相加。[完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)的连续定理不由有限积分代替，剩余剪切仍开。
 
-C5零步/旧漏峰、平方距全闭方程/反消径/星心法管均沿notes/results原全域前提。独立8空间3图供体后继46441688379达120min，部分官档15398988635/11970B/SHA9c68e057…；未读checkpoint不推断0更新或0费用。
+[全盘双Dirichlet与世界射线图](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)把两球坐标消至同一正算子；J零+真球面积密度给全三Gram，近g下界只对固定R且须能量下界。真δL响应已给后继物理方向；紧支射线微分同胚只在原嵌入已知时保各相嵌入，不授reach/宏观。
+
+C5及独立C8的原实返/坏峰沿notes；C8部分档由B后继字面读取，未落费用保持未知。
 
 **R938：旧输入与新λ4不混淆。** [旧715](notes/2026-11-30-r938-eight-spatial-middle-updates-and-both-hard-opening-turn-budgets.md)是8工作0全门、η5.955828/κτ2509.663/宏比.0376427；原分数幂与整领排除仍限各自类，733未派，不扩成全C²或1e−6。原盒与各完整支系见open/notes。
 
