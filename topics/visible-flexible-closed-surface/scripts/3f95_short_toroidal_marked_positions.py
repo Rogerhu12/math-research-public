@@ -81,6 +81,28 @@ class Marked:
         m=self.matrix(*self.tangents(c))
         return self.mesh.fixed_values(m,self.queries),float(self.signal(m))
 
+    def normal_separation(self,c,factors,radius=.115):
+        # A positive value would exclude the new point from an old surface
+        # of reach at least radius, after an outward point evaluation. Here
+        # all numbers are ordinary true-field samples for later certification.
+        r0=self.factors[0,1][0];a0=self.factors[1,0][1]
+        result={str(a):dict(gap=0.,t=None,u=None) for a in factors}
+        for i in range(0,len(self.t),8):
+            sl=slice(i,i+8)
+            displacement=np.einsum("tk,uik->tui",r0[sl]@c,a0,optimize=True)
+            normal=np.cross(self.U[sl],self.V[sl])
+            normal/=np.linalg.norm(normal,axis=2)[:,:,None]
+            projection=np.einsum("tui,tui->tu",normal,displacement)
+            square=np.einsum("tui,tui->tu",displacement,displacement)
+            for a in factors:
+                gap=2*radius*abs(a*projection)-a*a*square
+                ti,uj=np.unravel_index(np.argmax(gap),gap.shape)
+                if gap[ti,uj]>result[str(a)]["gap"]:
+                    result[str(a)]=dict(gap=float(gap[ti,uj]),t=float(self.t[i+ti]),u=float(self.mesh.u[uj]),
+                        normal_component=float(a*projection[ti,uj]),norm_squared=float(a*a*square[ti,uj]),
+                        old_unit_normal=normal[ti,uj].tolist(),displacement=(a*displacement[ti,uj]).tolist())
+        return result
+
     def directions(self):
         # Integrate all marked rows on the actual full field first. The
         # 22-span, 14-mode subspace is nested in the 176-span physical spline.
