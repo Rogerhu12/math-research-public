@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1562 原正Miller列的实际CM伴随权及非零惰性Hecke补项（已证明）**：[R1562](results/R1562-original-CM-companion-weight-and-nonzero-inert-Hecke-carry.md)同一真θ良ℓ/全部物理子群与g=−2H给weight p+3的F*=η^{2(p+3)}b²rem_XP(gw^p/B)，SS非零。全满六两角色和12尖锁split Tℓ=Aℓ(g3)，inert Tℓ=cℓ Ha_mod η⁸s且任意两inert复合0；真权零函数非p倍极阶证至少一个cℓ≠0。P3仅令F_M=χF*，原P2/两S指定比例仍待排。
+
 - **R1558 原两CM二次角色、同一分母定向及循环四次闭包（已证明）**：[R1558](results/R1558-original-two-CM-quadratic-character-and-oriented-denominator-splitting.md)两真CM半线性比给D=Q√3d上仅一p位分歧的s♭；原z′全裂、共轭负位全惰。真实θ范数−p、D4闭包在Q√−3dp上循环四次无歧，同η₀给T=2c(Mc−Nb)、|T|≪√p Z及全原位符号。主互反sgn(z₀)=−(Z modp)恰由原倍点式满足，全负及全p进零仍开。
 
 - **R1561 原有向三挠Hasse、真实三同源及全标记Cartier–Hecke（已证明）**：[R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真flex Tate形给v^(3N)(h+1)(h−2)P(B)=−g^nD_n，属4盖上σh=h/v与Véluμ=d₀/z*²保全附加CM点。原权p+1好T3=Tr(v^−aF(Bσ))，全函数域与S交换；其一次权转置为无乘子U3。Klein商Λ3 Cartier固定，原S₂/S₃全迹含SS/B1及z0高极、z∞零输入，不推非零。

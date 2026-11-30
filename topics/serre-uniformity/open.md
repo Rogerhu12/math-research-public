@@ -56,6 +56,8 @@ R1501/03/05 两真实𝔡扭参考、坏2/3/d、固定非零L值、惰性p下Rub
 
 ## O1：原两jet及真实p进位
 
+[R1562](results/R1562-original-CM-companion-weight-and-nonzero-inert-Hecke-carry.md)同一真θ良ℓ/全部物理子群与g=−2H给weight p+3的F*=η^{2(p+3)}b²rem_XP(gw^p/B)，SS非零。全满六两角色和12尖锁split Tℓ=Aℓ(g3)，inert Tℓ=cℓ Ha_mod η⁸s且任意两inert复合0；真权零函数非p倍极阶证至少一个cℓ≠0。P3仅令F_M=χF*，原P2/两S指定比例仍待排。
+
 [R1561](results/R1561-original-oriented-three-torsion-Hasse-isogeny-and-full-marked-Hecke.md)真flex Tate形给v^(3N)(h+1)(h−2)P(B)=−g^nD_n，属4盖上σh=h/v与Véluμ=d₀/z*²保全附加CM点。原权p+1好T3=Tr(v^−aF(Bσ))，全函数域与S交换；其一次权转置为无乘子U3。Klein商Λ3 Cartier固定，原S₂/S₃全迹含SS/B1及z0高极、z∞零输入，不推非零。
 
 [R1559](results/R1559-original-full-oriented-three-torsion-lifts-and-elliptic-Miller-Cartier.md)原b/s先降Fp²，物理EF的[p]首−1锁Fr²=[−p]；四半点与三线双向有理对应给每个内SS全部24个L升点在L[p+1]。全部简单极给Φ_j的完整部分分式；真dlog m_P=κ_P+G(P)^pω/γ₀，Cη_j=ΣR_P^p dlog m_P且C³=C，保全SS/B1及原O常数，不称两和非零。
