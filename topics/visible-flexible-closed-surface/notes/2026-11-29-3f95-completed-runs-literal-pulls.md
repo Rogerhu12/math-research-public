@@ -360,3 +360,14 @@ The three rule blobs remain 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa
 Root read the original complete log of run46361052254/job141656059866. The public partial clone and literal `git pull --quiet --rebase origin main` completed at **05:39:48 UTC**, reading **df89e75a2e8a99dad688d8d5c5cdc94012d38382**. Public root/topic README diff against the recorded baseline exited zero. The private partial clone and literal pull completed at **05:40:30 UTC**, reading **88c97963c5498f66f88e1d248b8c84483b9a2012**; its root rule gate passed. The three README blobs remain 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615 / 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a.
 
 Root separately read the topic QUEUE at the exact private HEAD; it remains in progress under the current session, blob d324b893fc70c6936316ca49fb86466113ca1a40. This run completed successfully, including its main full proof and separate wider-curvature probe. Latest fully read actual dual pulls: **05:39:48/05:40:30 UTC**. Next dual literal-pull deadline: **06:39 UTC**.
+
+## 2026-11-30 — completed 7446 and two physical fixtures, original pull logs read
+
+Root read the actual partial-clone/literal-pull commands, public README diff checks and private root rule gates in both completed original logs. All three README blobs remain 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615 / 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a.
+
+| Actual run / job | Public literal pull UTC / HEAD | Private literal pull UTC / HEAD |
+|---|---|---|
+| 46351269392 / 141625119717 | 04:08:09 / 986c361034b0ac07894eab374a8cba9532f7b27c | 04:08:51 / 047195f759d37cc7735cd958e64f7713d41a3220 |
+| 46362992444 / 141662160488 | 05:57:39 / 9191313341b4d3fdcddef1ca5175c2261c3a7ffb | 05:58:30 / 29486dfdb7f2247d052605f79272a40cd627ab43 |
+
+Root separately read this topic's QUEUE entry at both exact private HEADs; it remains in progress under the current session. The earlier QUEUE blob was d324b893fc70c6936316ca49fb86466113ca1a40; the later is 95e01020221a67599ce9f4cc46b38d1e1f8c2b4c, with this topic entry unchanged. Other QUEUE entries were not overwritten. The 7446 main physical search and independent Gram computation completed; its separate mesh step failed on a missing receipt-binding field. Both new light fixtures completed successfully, without a real h12 receiver solve. Latest fully read actual dual pulls: **05:57:39/05:58:30 UTC**. Next dual literal-pull deadline: **06:57 UTC**.
