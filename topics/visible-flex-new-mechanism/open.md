@@ -18,13 +18,13 @@
 
 [H10同一可积高度的精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)及共同轴权谱必要下界已刊。后继须依真实H9末态，用同一标量的两导、真倾斜轴、真实旧坏点和新独立全壳进行空间求解。[H12释放两个静帽的初始位置](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)保持800b和逐t固定H，允许共同轴yaw与相反z移；完整六迹和全部静帽伙伴同时改，旧GRIP/RSTAR常数不可沿用。有限凸行、锚点精配、全时间有限球都不代替空间全域与同g收敛。
 
-### R940B与新R940C：单固定帽、自由下端与完整实际空间变化
+### R940B与新R940C：两固定材料的当前真实空间变化
 
-原双硬口嵌套support类、原98固定帽和原S种形的任意保H登记均按已刊范围排除。B的同g实体已有真位置六迹；run46421225413的2空间步释放两端四折幅，但[新增47×137真实网](notes/R940B-the-new-material-grid-exposes-a-real-curvature-peak.md)在同一实体上发现κτ1.374774887，η.326403。run46424068826为0空间0图、111796249456ns，旧六格的有限几何通过不得继承。
+**R940B：同一单硬帽/自由下端材料。** [真峰修复与三耦合步](notes/R940B-the-actual-whole-ring-curvature-repair-and-three-coupled-updates.md) run46426894514/job141876055618已成功：全圈宽.24/gain.65修复旧4.663峰，κτ1.37477→.86945；再三空间+图步.085/.085/.22，合4空间3图/1721470912236ns。官档15384814333/1973038B/SHA510b9870af577866a6731633cff7ddfd4513836760c8a02aa202073f0eb6ac88。8全网/149邻点η≤.30070201，D10.18818058、κτ.87003808、两序全时有限球−1.2310541e−8、held3.07136049、partner+.18395728。连续reach/度量仍未证；下一大分布Cartesian二阶场直接用此实际态，不再复跑原峰。
 
-新完整空间恢复已实际推c6da54cb…：保该峰及99邻点、新51×149，用真两端迹的C²场恢复几何，再联合正二维径图、紧支环境场、同D宏动支撑及两序全2π球。纯图不能清除原物理坏点。[法圈矢量面积](results/R940B-vector-area-of-the-normal-circles-on-the-fixed-central-sleeve.md)给精确B的整袖绝对Gauss质量<.04；现49/65/89角RMS约.798仍只是实际浮读。不同实体、近等距及未来形状不被这个观察排除。
+**R940C：独立宽帽和收腰固定新g。** [首实返](notes/R940C-first-three-physical-and-three-material-changes-on-the-new-fixed-metric.md) run46430081435/job141887193521：3空间3图/124547156377ns；官档15384133116/13533B/SHA3f1b6f2e968d92c25e9ef62020f13df9e5606a923b409d6488cbafe70dca32cf。49×101 η.492374，D10.19052343、held3.15853242=.309948D，κτ1.12145466、球+.0007575662，仍厚度失败。固定D(t)=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²；精确闭参照宏动0，新g不借B资格。下一倒数径向真实空间场已投：保旧49×101/137峰/上肩(.45,0)→(.35,0)真内球弦，新59×151；同中心支撑、二形矩阵/全部三Gram与本态D/宏动一起测。
 
-**R940C 独立新材料**：[宽帽和收腰的精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)已证整C²闭嵌入、D<10.8/H直径2.26/宏动0；固定D=2.37+.5(1−S7)−.90sin⁴、v=1+sin⁴/20、m²=v²+D′²，中央绝对Gauss质量>9，扩大上自由平带至.53。首公开求解用原B实际位移作物理供体，C独立从0计数，13空间/4正角钟、12真种/4联合步、49×101留出；整新上帽、真实全2π双序球/本态D和宏动各实测。B新峰修复另行，不移用旧几何通过；C新接受/费待自然返。
+[共同星心法向管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)已证明：C²浸入S²若全域h>r、r|κ|<1，径投影为单叶覆盖，平行壳径函数随s严格递增，故嵌入/reach≥r。真实Y=c+(X−c)/u有精确支撑SOC和二形仿射矩阵充分行；有限格仅其标签，不能授连续资格。
 
 ### R938：真实外见证、整平带和两侧完整连接
 
