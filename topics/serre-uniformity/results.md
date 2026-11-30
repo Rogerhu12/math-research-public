@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原Dixon的真实六阶平方及两端原函数（已证明）**：[R1481](results/R1481-original-Dixon-Jacobi-Fuchsian-square-and-endpoint-primitives.md)同一q_s全切点给固定源S及真Jacobi谱λ=(27/2)ΔH；全长平方为H†RH，原N短块保非零rank1末边。三Fuchs指标及真实首共振k已付，不混x方程与λ多项式。e0精确等价两次指定Beta原函数端值J(1)=0，并唯一HT=J_N；K₄保原单位后恰∫(1−x)^aT²。其零再等价有界P_*，没有使用有限域平方和正性。
+
 - **原除法商的整函数恒等与三步全部正跳（已证明）**：[R1480](results/R1480-original-division-polynomial-operator-and-class-three-ramification.md)以全部素于p乘法迹、μ₆权及原T₆规范证明全函数B^(p−1)∂^(p−3)X=K_p=(Φ−1)/p；未只复述固定点值。真h′=H(Q)+H(P)盘的p次系数由K_p(P)=0消去，τ非零的第三跳在V²≠A为2p³+1、V²=A为p³+p+1，原Heis跳及Herbrand运输全保；τ0全split，未排任一完幂分支。
 
 - **原除点四步扩张与奇权的精确当地判据（已证明）**：[R1479](results/R1479-original-divided-point-class-four-extension-and-exact-odd-local-test.md)在同一[p]Q=P上，以s、H(Q)两实分量及三个F_q(Q)−F_q(P)构造真自由类4指数p群，阶p⁸；s、H(Q)+H(P)给类3阶p⁵。p外全未歧，τ非零全惯性；τ0类3在p全split，类4当地恰原H(P)平面。原OR.4两值全零iff类4在p全split；否则当地阶p²、唯一跳2p+1或p+2。函数模I层3/1与Galois对偶5/3严格区分，不据未歧大群存在宣矛盾。

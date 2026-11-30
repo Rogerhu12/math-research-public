@@ -6,6 +6,8 @@
 
 ## 原最低型：准确未付入口
 
+[R1481](results/R1481-original-Dixon-Jacobi-Fuchsian-square-and-endpoint-primitives.md)同一q_s全切点给固定源S及真Jacobi谱λ=(27/2)ΔH；全长平方为H†RH，原N短块保非零rank1末边。三Fuchs指标及真实首共振k已付，不混x方程与λ多项式。e0精确等价两次指定Beta原函数端值J(1)=0，并唯一HT=J_N；K₄保原单位后恰∫(1−x)^aT²。其零再等价有界P_*，没有使用有限域平方和正性。
+
 [R1063](results/R1063-original-Hecke-and-Hodge-graph-annihilator-family.md)已付全Hecke消MW与真辛商，最低两jet单位仍开；[R1058](results/R1058-original-Cartier-resonance-and-complete-lowest-residue-source.md)已付完整全根留数与最多七阶jet，其实际非零仍开。R1045/47的本原与共同零重数不代最低单位；R1057只关闭原X₁指定47深盘，不代full47或一般p。R1018–56全部原尺度、forcing、矩阵、旧来源和精确公式逐字保于[此前open](open-archive-2026-11-27-before-local-QC.md)，不重算已登记项。
 
 ## O0：完整一般 p；原规范来源与实际未付门
