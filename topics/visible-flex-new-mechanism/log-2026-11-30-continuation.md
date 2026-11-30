@@ -414,3 +414,9 @@ The fixed curved-shoulder fold of this finite family gives an error greater than
 R940B原98首算run46407266484/job141808738261已自然4接受（3空间+3图，含2联合），三η .555526/.556042/.556119、采样D9.73775/κτ.970610/π支撑3.09631；68607445440ns，官档15372496673/11887B/SHA304f7e19…。原98有固定帽点误差>9.99e−6，停止此具体类。新同g S弯把两端轴恢复竖直，以严格正的真经线钟使整个中央E=E_g；F/G仍真实非零。全初形C²闭嵌入、reach≥1.13、D<10.72、δhold>3.35、H/严格δE已证。visible-r940b-s-bend-and-fully-released-curved-shoulders.yml提交132实参：去掉optional帽折，整个两肩/两平翼、真两圈/下姿/非圆袖均可动；有限接受重新测全几何，不沿用原seed连续证。
 
 完整三件mapbd1be0c118aa2d193e41f2d857295ce8f8cdd6fd；正文a1cb68e2baf552ab236a5ed90b5ee47262e27cc7给原98固定点反证、完整真正经线图、S几何与全局支撑宏观。初形理论E精确与实际浮点三Gram另记；全位姿后继仍保同一MATERIAL R940B-tilted-blind-cap-mildly-nonflat-fixed-cylinder-v1。
+
+## 2026-11-30｜R938 中圈两真端点矩与完整57参空间
+
+后继visible-r938-middle-half-disk-lobe-and-two-unit-tangent-moments.yml已提交57实参新空间：真实中圈位于21/50活动长度，高点(1.49,0,.405)、共同切(.6e_r−.8e_z)，左右真三维端点矩每trial重新闭合。连续正构造在同一场保两真开领/中间开段及径E=1；具体53角、两段各36胞的公共六jet只按实际误差记录。两网四相同时读E/F/G、全点球/互补球/内球支撑/低谱/整D及中圈对完整对面的π/2距离，不继承246接受或旧早标宏观。浸入、两余Gram、reach和宏动尚须共同达标。
+
+五件map c13f6362f389bb7931efc1995a081893597d40f1；请求SHA d3670a24c8b17b35e10cd293b329200bb256aeb951509a797b1ed56c467698a0。首中圈高瓣二阶角导会使原q=0法曲率很大，15中圈物理变量真实释放它，不能锁该峰；仍以全部实际曲率/原球和新宏观共同回溯。原宏观面母长核尚未发布，已因另有无条件几何构造而不派，科学0。
