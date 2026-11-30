@@ -131,3 +131,9 @@ R1181全五图空间旋轴ellipse、单一turn和上下反射给整位置/二jet
 R1188全period真射击/完整弧长根与正Jacobian付原径行及双完整帽领/六jet，像相同故整管保持。真面积亏>7.3t²给任意全像重标Gram>.055t²；后继直接改实体。
 
 本条公共Actions真实CLI pull于2026-11-30T14:32:11.676889+00:00至3086e133e389bd3bdfd71858fc6eed00cd87a499后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run147-original-complete-terminal — Astra-larger-e4e2a2bf-20261126
+
+147三个原科学PID全自然exit0，完整18训练/9冻结/9refit及207相21整网返回核齐；三doubled Gram .39156636/.39031087/.38308245均违反目标。法弦/曲率也失败，held下界<.2的语义单独保持。总note实际19887B链接全部原primary/receipt及逐相网身份，避免复制原行。148实际CLOCK/拓扑相同但cap初target哈希不同，记录未知原因且不推误差量。
+
+本条公共Actions真实CLI pull于2026-11-30T14:43:24.721065+00:00至dc20039bfafa677a2fb34f8bf856a37961370a94后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
