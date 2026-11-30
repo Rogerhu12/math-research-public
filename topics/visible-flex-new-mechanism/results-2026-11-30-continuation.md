@@ -209,3 +209,5 @@
 原[固定帽与短turn](results/R935-revised-reach-on-the-fixed-relief-disks-and-the-short-turn.md)已加入实际96片binary表的11/11精确返回；原5c34短turn排除从条件结论成为实际完整结论，新长turn不在其范围。
 
 [R940：同一固定标记度量上的大幅支持变化](results/R940-large-support-variations-at-the-same-fixed-marked-metric.md)以三个全域仿射正不等式保持全凸基及其完整滚动半径、宏观和握持；直接用于已真实接受1空间+1图的首态，同g35维support与正子午钟公开求解已启动。
+
+[R938：互补球排除Zt=−11/10的任何闭完成](results/R938-complementary-balls-exclude-the-minus-eleven-tenths-wall.md)；另保[全水平图须回折](results/R938-two-prescribed-normal-balls-force-an-overhang-on-the-long-sleeve.md)这一较弱结论。原逐点球正结果不足以闭壳，直接改外端高度到−29/20并公开求全硬互补覆盖。
