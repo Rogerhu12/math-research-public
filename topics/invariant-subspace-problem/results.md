@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整纯原排除／全单位3+2整个中央半值面与六参数恢复** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-central-half-original-exclusion-and-six-parameter-recovery.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-central-half-original-exclusion-and-six-parameter-recovery.md)：从已付(A,c)cover在准确c0面付p，原P2/E0/N0恢复及N1/E1/EB的全部误差给w0；原PB和4D²−3经线性式12D−11普通返回常数13，因而c=2x−1全图为unit。随后t=U/c保P0/P1完整误差，得到全图六参及两条真实odd齐次行；A、p及2×2 det仍未付款，ρ自由扩张与原尺度完整下降。0数学执行。
+
 - **完整纯原排除／全单位3+2方差与中央半值共同零面** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-variance-central-half-joint-face-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-variance-central-half-joint-face-ordinary-exclusion.md)：真实A3+B3六列det/原K非退化给全部四阶子式的普通单位，准确共同面合同得到I2(J3)。先在j0用原P2/E1/PB1/PB支付j，随后保q²的nil厚度，以原E2的16j⁴普通恒等式返回1。全恢复误差和自由ρ²=κ下降均保；只付(2A,1−2x)单位理想，不单独反任一头；0数学执行。
 
 - **完整纯原几何／三邻u0二jet单位覆盖、准确分歧与全八次位置恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-jet-cover-ramification-and-whole-E8-position-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-two-jet-cover-ramification-and-whole-E8-position-model.md)：原完整P/H前六系数给(x1,x2)=(1)，真实五极式投影分歧理想恰(x1)，其全闭面付x2及实际中心比例/零点自曲率。用同一非邻点原值及真切向jet得到整E8(s)，全部八维étale常数代数保留；原普通判别式身份和平方自由性付双根位置恢复分母，保平方厚度。真实四活动点由同omega切向四次承载，除实际D后保余三根/∞/原权与尺度。没有排分歧面或付全图x1；0数学执行，3971失败尾未触。
