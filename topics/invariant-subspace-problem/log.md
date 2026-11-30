@@ -486,3 +486,9 @@
 - 首次前静修确切两处list快照防旧Sδ规则被后续coord标签污染；再将clear_dag递归改40行显式栈，左→右→父和三类普通返回不变。root核替换函数及原前/后缀逐字相同、input§12前逐字相同；这两项发生于未登记未执行稿，不是旧失败尾换算法。最终无阻断。
 - 唯一invocation ISP-8542-20261130-Kzero-wholeQQn-eight-full32-PID-Sdelta-4123-first；原生publisher先真pull/rebase核root/topic README并推完整main登记，数学pin即该真实主提交；再独立真pull核规则，既有registered-first driver只从该pin取本stem源/input并验SHA。runtime Python3.12.14、python-flint0.9.0、PYTHONPATH=$RUNNER_TEMP/isp-first-deps，环境四线程数1；从源首START含全部import/生成/计算共120s/1GiB、外135s。没有追加目标/较低幂/特化/字段或旧RK计算，未返阶段冻结，结果只按实receipt写。
 - 4122实际push a0f6a1fc4f5571fe1f7b511ed63e96c7c4829d28；2026-11-30T20:47:09.329929+00:00真pull/read a7e891c168d05d267ea8774fe40026b8dff0fd66，两README未变。单边新两参稿审至270并提出单个数学显示定界符修正，尚未登记该结论；真正ISP及其余open支继续。
+
+2026-12-01 04:59 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4124真实4123唯一回执：run46510772204/job142173158783/attempt1；main0f9069ffca70ba07b36ec7f0364e09756d8f9672。2026-11-30T20:53:14.960188—20:55:01.105812，106.145508529s，returncode−6，externalTimeout=false，peakRSS1031964KiB。stderr仅GNU MP Cannot allocate memory(size299024)。无重启。
+- 实际六阶段：START、全8/十RAW0.27968s、全加权/14support2.77884s、全32列6.58072s、row3主元度14在6.68390s、row2主元度20在23.06346s。完整H及两向、δ、Sδ、全部17源ordinary终端未返回，整个该尾冻结；不把已成源/局部主元夸作ordinary排空或有限长度。
+- metadata保实际全部阶段profiles与资源/hash；stdout37385B/SHA96ef2e14ec0c66a2b8977b6e0d43f66a36552065b19e1acd9b022d46d73cd605，stderr45B/SHA969baaa9248b35752bb6dc44262a8204d426d6165cefeda184e944de9697de45，execution1102B/SHA c3de0296235847cacd976529f1f8abb534f016f78d5267d0851d1e7363cd41f4。数学前真pull/read0f9069在20:53:14.707008，两README未变。
+- 独立新311两参canonical e007d9a24923f6bd091dd51e45236dcc842f8c02根全文513行及所有PB/EB/NB、H2/J1/T2、FN四系数、P2全EP/LP/FP、PC/EC/58h、真实φ尺度手核通过，下一独立结论发布；仅第218行单$改$$已逐字核其余同。其它原open工作继续，不停在本失败。

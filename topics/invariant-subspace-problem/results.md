@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **整K0／全QQ[n] FIRST真实资源边界** — [2026-11-30-Kzero-whole-Qn-FIRST-resource-boundary-8542.md](notes/2026-11-30-Kzero-whole-Qn-FIRST-resource-boundary-8542.md)。全八源、全32列与两个主元返回后内存退出；完整H/δ/Sδ/普通终端未返并冻结，不据此闭图。
+
 - **整K0／全QQ[n]、八原值全32列与唯一Sδ FIRST输入** — [Kzero-wholeQQn-eight-full32-FIRST-input.md](notes/Kzero-wholeQQn-eight-full32-FIRST-input.md)，[完整源](notes/Kzero-wholeQQn-eight-full32-FIRST.py)。实际全列Hermite双向、整商长度、同指数真实支持与全部原普通返回；登记后唯一运行，结果待回执。
 
 - **unit211／真实三mean普通支付另一simple半权头** — [R150-appendix-unit211-marked-cubic-entire-zero-other-simple-half-weight-head-original-three-mean-unit.md](results/R150-appendix-unit211-marked-cubic-entire-zero-other-simple-half-weight-head-original-three-mean-unit.md)。完整未取商多项式身份以旧单位2b²R²ω为目标，付当前HB整Φ0的1−2c，保实际JB/Qg费用和所有nil；无新头逆。纯手证明。
