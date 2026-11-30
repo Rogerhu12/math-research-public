@@ -1,32 +1,43 @@
 {
-  "number": 4018,
-  "message": "ISP 4018: pay the full PB square coefficient on equal-v-p Delta-zero and recover seven x sources",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-equal-v-p-PB-head-4018-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-equal-v-p-PB-head-4018-8542.md",
+  "number": 4019,
+  "message": "ISP 4019: register unique entire equal-v-p Delta-zero full fifteen seven-x FIRST",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-equal-v-p-seven-first-4019-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-equal-v-p-seven-first-4019-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4016整t0普通闭/t付/Δ入I；4017–18全v=p/Δ0 H、D−1、χ与PB平方头付，七单x真源待唯一FIRST；一般3+2余图/3971冻尾保。"
+      "- 外均值5：4016整t0普通闭/t付/Δ入I；4017–18全v=p/Δ0 H、D−1、χ及PB平方头付；4019全15/七单x唯一FIRST已登记待返，一般3+2未闭。"
     ]
   ],
   "openLines": [
     [
       "2. rankH5",
-      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991 p0闭/u,A,c,p付；3993十V、4001 Δ两头、4002一般I4保。4016真C39四域/原厚度完整全15RAW返回Kold*S²，整t0普通闭，t付且Δ入原I。4017全v=p/Δ0 H付款及D/K八V恢复后，[4018完整PB平方头与单参数七真源](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md)以511原常数排D1，以原R4/P9固定13阶整数Sylvester、完整mod7短除付χ；真CV=(3/2)(1−D)χ²单位，V−V*=[PB−(3/2)(1−D)(w−χt)(w+χt)]/CV全误差保。自由t²=V*保V*0厚度，全15先形成、8恢复零，剩PB1/N2/NB/NB1/E2/EB/EB1七单x真源。新631行source/376输入已根全文静审、0数学执行，六支持仅x,1−x,c,H,num(D−1),numχ；下一独立登记唯一Sx^deg(g)目标，不反t/V/未知x头。一般3+2/ISP未闭，旧资源尾冻。"
+      "2. rankH5：全单位4+1/single5闭，余3+2、3+1+1、2+2+1、2+1+1+1、1⁵。3991 p0闭/u,A,c,p付；3993十V、4001 Δ两头、4002一般I4保。4016整t0四域/原重数全15普通闭，t付且Δ入I；4017–18全v=p/Δ0 H、D−1、χ及PB平方头普通已付。[4019新完整15/七单x唯一FIRST](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md)冻结1b4efb源码/2e19be输入，根全文读631/376行，0预执行。自由QQ(x)[t]/(t²−V*)上真长度五直积，先全部原P/N/mean，再15奇系数/8恢复零；固定七源[4,7,8,9,12,13,14]全扫完整gcd，仅一次Sx^deg(g)；六支持x,1−x,c,H,num(D−1),numχ，所有actualDEN先付，成功需NUM/Rat/Quad三层全15真实回乘。保V*0幂零，不靠4016删t0，不反未知x头或I4。120s/1GiB/135含全部导入/定义，尚待实际结果，不预报该面空；一般3+2/ISP未闭，旧失败尾冻。"
     ]
   ],
-  "indexEntry": "- **纯普通单位／整个 v=p、Delta=0 的 PB 平方头与七个单 x 原来源** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md)。D−1以511普通常数付款；χ0的原R4/P9经完整mod7/Sylvester证书普通排除；CV=(3/2)(1−D)χ²单位，保准确PB恢复误差及自由t²=V*全厚度。七真源尚未运行，不预报空性。",
+  "indexEntry": "- **唯一新目标登记／整个 v=p、Delta=0 的全十五原值及七个单 x 来源** — [完整输入](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md)；[冻结源码](notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542.py)。两纯前置4017/18先已发表；全部631/376行根静审，保自由t²=V*与真实T1平方，六已付支持、固定七序和唯一Sx^deg(g)；需完整NUM/Rat/Quad十五标签普通回乘。120秒/1GiB/135，登记时0预执行，未预报空性。",
   "logLines": [
-    "4018纯稿5e9235567674d04c6c176b2211ff87e159952ea4/8131B/344拆行/SHA256f68dbdf5f0ddd4e709913d8b960b28b6934292abf4cd45993008b494ea2bc9d8根全文核；literature独核§5全部mod7乘法/余式/短除与13列Sylvester方向，准确审阅范围已记；0数学程序。",
-    "真正PB=(D−1)^3−(3D−2)b/2+(3/2)(1−D)w²；D1整面以B2/F5/L1两普通式返511。χ0保t而不删第一jet，P2/Δ给原R4、PB给P9；mod7次数4/9不降且固定短除互素，固定整数Sylvester adj回原非零常数。",
-    "整个v=p/Δ0上D−1、χ及CV=(3/2)(1−D)χ²为单位；V−V*=[PB−(3/2)(1−D)(w−χt)(w+χt)]/CV，保原P1/N1/P2/Δ低mean误差。自由二次代数含V*0幂零，七剩来源完整为PB1/N2/NB/NB1/E2/EB/EB1。",
-    "下一新FIRST源码1b4efb/631行、输入2e19be/376行已根静读全部，固定六支持/全15/八零/七序/唯一Sx^deg(g)/NUM+Rat+Quad返回；尚未执行且不借t0空删V0。一般3+2/普通ISP仍开，全部旧失败尾保持。"
+    "4019冻结source1b4efb342d3843183158d6f79b77d1e9ffd2d225/21729B/631拆行/SHA256c8bc6b7b3ba9e13ebb2b7c1c7156123edbc79712c90e9fbb690fa5d2944959e0；input2e19be62c150f71aede7594ab053c50fda2f5c1a/12064B/376拆行/SHA256dc9b62725f188f227baee4ce21930930f95e633407b459bf99f3f29a64cf3cfa。",
+    "两前置纯稿4017 main1ac3828480cd132f54b022593f61920999c80608及4018 main1bbadc554d991a7699d1b46e768e05172f2b26c6已实际推。root全文631源码/376输入逐行静读，核原恢复/E0符号/PB全误差、完整自由二次/物理直积/真T1²、固定七源和六支持；数学0导入/AST/预算/试跑。",
+    "全15实际P/N/mean先成，核15奇系数0与八恢复零[0,1,2,3,5,6,10,11]，剩[4,7,8,9,12,13,14]全部扫gcd；唯一Sx^deg(g)若不整除保必要g/余式，不换幂/头/源。成功需全15 NUM、actualDEN、Rat RAW与原Quad RAW完整回乘，保全部V*0厚度。",
+    "唯一invocation ISP-8542-20261130-unit32-equal-v-p-delta-zero-seven-4019-first；内120秒/1GiB/外135含全部数学定义。当前只是登记待返，未称v=p面或一般3+2已空；4016 t付款不作为本输入删纤维假设，旧资源尾均保。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-delta-zero-equal-v-p-entire-PB-leading-square-coefficient-and-single-parameter-sources.md",
-      "blob": "5e9235567674d04c6c176b2211ff87e159952ea4",
-      "sha256": "f68dbdf5f0ddd4e709913d8b960b28b6934292abf4cd45993008b494ea2bc9d8"
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542.py",
+      "blob": "1b4efb342d3843183158d6f79b77d1e9ffd2d225",
+      "sha256": "c8bc6b7b3ba9e13ebb2b7c1c7156123edbc79712c90e9fbb690fa5d2944959e0"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542-input.md",
+      "blob": "2e19be62c150f71aede7594ab053c50fda2f5c1a",
+      "sha256": "dc9b62725f188f227baee4ce21930930f95e633407b459bf99f3f29a64cf3cfa"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "2026-11-30-unit32-equal-v-p-delta-zero-full15-seven-first-8542",
+    "invocation": "ISP-8542-20261130-unit32-equal-v-p-delta-zero-seven-4019-first",
+    "sourceSha256": "c8bc6b7b3ba9e13ebb2b7c1c7156123edbc79712c90e9fbb690fa5d2944959e0",
+    "inputSha256": "dc9b62725f188f227baee4ce21930930f95e633407b459bf99f3f29a64cf3cfa"
+  }
 }
