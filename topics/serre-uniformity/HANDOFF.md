@@ -4,17 +4,19 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：361f3076610eeb88c2c7d9a9a1957c6172909031**（2026-11-30 23:14:00 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本33f64a846d1c5846794d0b83b6a1924df0d7aa0f /23:10:36，run46534166365/job142255587159；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
+**公开两README已检提交：5b040ba15f1bebe98c77bbd2b7fa7a38060c52e5**（2026-11-30 23:21:40 UTC；API固定父头，已读比较中两README及本题无差异）。最近真实pull：公开Actions只读副本33f64a846d1c5846794d0b83b6a1924df0d7aa0f /23:10:36，run46534166365/job142255587159；两README差异空。本地旧副本最后pull仍81a092f…/20:28:03，恢复即合并。
 
-执行环境：原生自20:32不可用，23:03复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108474224字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
+执行环境：原生自20:32不可用，23:18复试同报错；21:28到期pull曾阻断，现以公开Actions真实只读pull补同步，至少小时续触发ci/rule-sync-request.json。原本地R1591未回执且未push，已改由API发布，恢复须核本地未提交状态并合并。根规8的小文本API固定父tree/expected-head非force，竞争即重取头/规则；root独占main。PAT只CLI，数学仅公开Actions。本次topic108474224字节，MD全<100KB；H<10KB/open<30KB/topic<200MB，不写根LOG。
 
-[完整H前态](handoff-archive-2026-11-30-before-central-four-division.md)、[完整open前态](open-archive-2026-11-30-before-central-four-division.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
+[完整H前态](handoff-archive-2026-11-30-before-true-singular-class.md)、[完整open前态](open-archive-2026-11-30-before-true-singular-class.md)逐字保留全部旧公式、来源、运行pins、零支及历史链；以下压缩不撤任何条件。[open](open.md)、[结论索引](results.md)为当前入口。
 
 ## 当前原门
 
 R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、原j的o(√T)计数保原文；依H尾起点未有效化，稀疏不代有限。
 
 ### O0：四固定原点、全分母与零第二位
+
+[R1620](results/R1620-original-Mobius-point-no-second-p-division-and-the-singular-Selmer-row.md)原P_F对所有充分大p均不可被p²整除。若β_p=0，唯一R=P_F/p给同φ的实际η；每个split真位的驯惯性恰3mℓaℓ，mℓ<p，奇异支撑B非空且承载logZ−O(p^(1/3))质量。其余位普通有限，p定位非零恰s3/4；在原E/L为反号类，α_p于全部N零。对全部普通Sel_p(A^DF)有真行Σ_B3mℓaℓ b_(ℓ,z)=0；未付该群的指定局部值，η不属仅p-relaxed门。
 
 [R1619](results/R1619-original-Mobius-companion-point-and-the-fixed-generator-on-the-same-support.md)同一M作用原U给真实P_U∈F^(D_U)，D_U=D_F(x_U−x_A)，二下降γ+α；其负位split由同(ℓ mod4,bℓ)锁。s≥2时本位β_U零恰固定A上[p+1]U≡O modp²。β_p=β_U=0必s≥3且该Wieferich成立，并使Σ_(ℓ≡1(4)或bℓ=1)mℓlogℓ≪p^(1/3)。有bℓ=1时第三类属真实双二次扩域另一字符，不冒充原L上第三类。
 
@@ -26,7 +28,7 @@ R1594/1600同指标及全部正指标的完幂短区间与上Banach密度零、�
 
 [R1615](results/R1615-original-Mobius-twist-Fejer-bounds-on-the-same-denominator.md)原F^(D_F)在负ℓ分裂恰ℓ≡3 mod4。若β_p=0，统一局部高度/Fejér使Σ_(ℓ≡1)mℓlogℓ≪p^(1/3)、每项mℓlogℓ≪p^(3/5)，故同Z的ℓ≡3不同素数数目≫p^(2/5)。同一唯一有理p原像的±分量标签亦至少≫p^(2/5)，零标签总质量≪p^(1/3)。无#N限制；未排全部相容支。
 
-R1614原两Möbius非挠扭点二Kummer同γ，L=Q(√D_AD_F)由同Z奇赋值分歧。原p标记逐处运输PF；p定位非零恰s1/2，E=A^(D_A)在L的两字符张满p有限条件，p-relaxed=ordinary。s≥3保strict α，#N有界另保β；未给原F/K四提升或同模相反类。
+R1614原两Möbius点及完整Selmer运输保持：s1/2时原E/L两字符张满p有限条件；s≥3保strict α。R1620已给β零时同模分母奇异类，尚缺指定对偶，不将它改作仅p-relaxed。
 
 R1613同一α/γ的完整二Selmer与CT已付：两负位均奇、b≠0且各一split时，Sha(F/K)[2∞]=F₂²，CT(α,γ)=½、Sel₄→Sel₂像零。原完幂尚未给相反提升，详逐字前态与原文。
 
@@ -62,4 +64,4 @@ R1485只排四平移j，原B₁=1不能套非整EDS；R1412¼+¾预算满、R141
 
 ## 接续
 
-O1沿R1612的实际V(r)/原P2组合求指定失配，R1609全核、R1593/99全尾及球谐源保留。global沿R1611普通单射，继续原完整收缩/Hecke轨与PP对偶的有源比较；R1608总式及whole V_M/I的高Γ、actual偏置、全部CM/接口/inactive不删。O2沿R1614同Z双扭的真实Selmer条件寻找同模反向类/strict上界，兼保R1613原CT及四提升门；旧稀疏界不代排空。所有原p进零保留。Actions真实pull23:10:36，已读回执及两README空差异。原本地恢复即合并；O0–O6全OPEN持续。
+O1沿R1612的实际V(r)/原P2组合求指定失配，R1609全核、R1593/99全尾及球谐源保留。global沿R1611普通单射，继续原完整收缩/Hecke轨与PP对偶的有源比较；R1608总式及whole V_M/I的高Γ、actual偏置、全部CM/接口/inactive不删。O2沿R1620实际η及全Selmer对偶行求指定局部值，兼用R1619伴随点、R1618四差及R1613原CT/四提升；不以奇异类存在或稀疏界排空。所有原p进零保留。Actions真实pull23:10:36，已读回执及两README空差异。原本地恢复即合并；O0–O6全OPEN持续。
