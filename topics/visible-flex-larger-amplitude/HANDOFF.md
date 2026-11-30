@@ -159,10 +159,10 @@ root于2026-11-30T17:36:36.305843+00:00在公共Actions临时partial sparse clon
 
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 1cda651663f4460115e9db341a220a205d532750
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull c742e4d39079f5880a215c4c385773eb28078fb6
-<!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 4b6a4f9c0e3cb748dabf65d3abde61e083b7c8ba
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 4f5af0403d41484bf531f90fc535aa6fa02bf092
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 17bde73dda94c93c90382055dc1fa60f9c3eabf9
 
 - **R1203。** R1203在原R1199同g证明两完整下正K带强迫返回末切向，允许两帽独立任SE3与整个空间壁仍不能接指定clock180形状；只排exact，无ppm下界。真改下帽clock90/整下半刚移后，下半三Gram和上盘准确，完整C²嵌入/held>.547/握>.616，宏管和上半两行尚欠，只证正tube。
 
 - **R1206。** R1206真有限q=±.30新原g：两全帽三Gram及整角行exact，reach>.295/D0<2.28/held>.535/闭H径≥.56；两端镜像，中相体积证δE>0。全帽材料距条件及两端每经线总长相同仍不消壁mixed>.80；上rim邻正K的定向II反号排硬帽exact连续填充，未量化ppm。4879B六jet源完整，未运行；后继须改原g/约束。
+<!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull ed0c3f0ca6cf114fa9e9afb0467397d91f3f8f0e
