@@ -1,0 +1,91 @@
+name: Held10 q20 actual 16-part shooting on original full height
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-605683e0-q20-finer.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-q20-finer
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: f30ddb59cb5cfe77763158ea39c55dba1b995da0
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore immutable nonlinear source revisions and read both rules
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          p = Path(os.environ['TOPIC'])/'scripts/nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json'
+          revisions = {row['revision'] for row in json.loads(p.read_text())['files']}
+          for rev in sorted(revisions | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          rules="$RUNNER_TEMP/q20-rules"
+          git worktree add --detach --no-checkout "$rules" HEAD
+          git -C "$rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$rules" checkout --detach HEAD
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-finer-rules.txt"
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '15328869956'
+          run-id: 46289401719
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/q20-input
+      - name: Lift all physical states and run three original nonlinear updates
+        timeout-minutes: 45
+        run: |
+          set -euo pipefail
+          python -u "$TOPIC/scripts/resume_605683e0/q20/refine.py" \
+            --repo "$GITHUB_WORKSPACE" --archive "$RUNNER_TEMP/q20-input" \
+            --work "$RUNNER_TEMP/q20-finer" --parts 16 --iterations 3
+      - name: Read final project rules
+        if: always()
+        run: |
+          set -euo pipefail
+          rules="$RUNNER_TEMP/q20-rules"
+          git -C "$rules" pull --rebase origin main
+          git -C "$rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          cat "$rules/README.md" "$rules/$TOPIC/README.md" >/dev/null
+          git -C "$rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-finer-rules.txt"
+      - name: Preserve every actual fine field and original 4-part contraction
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-q20-finer-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 5
+          if-no-files-found: warn
+          path: |
+            ${{ runner.temp }}/q20-finer-rules.txt
+            ${{ runner.temp }}/q20-finer/node-arithmetic.json
+            ${{ runner.temp }}/q20-finer/native-*-config.json
+            ${{ runner.temp }}/q20-finer/transfer.json
+            ${{ runner.temp }}/q20-finer/trials.jsonl
+            ${{ runner.temp }}/q20-finer/iterations.jsonl
+            ${{ runner.temp }}/q20-finer/last-iteration.json.gz
+            ${{ runner.temp }}/q20-finer/fine-response.json.gz
+            ${{ runner.temp }}/q20-finer/fine-summary.json
+            ${{ runner.temp }}/q20-finer/contracted.json
