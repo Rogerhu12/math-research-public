@@ -139,6 +139,11 @@ def proposals(root,b,gs,c,project,seed_n=30,rounds=12):
             q=ray(z,loc,sg)
             add_metric(gi,loc,sg,q[-2:],True)
         init_curvature(gi,24)
+    if 'extra_directions' in globals():
+        for extra in extra_directions(root,b,gs,c,project,weights):
+            if extra.shape!=c.shape or not np.all(np.isfinite(extra)):
+                raise ArithmeticError('invalid complete metric direction')
+            dirs.append(project(extra).ravel())
     if not dirs:return [],{}
     dirs=np.array(dirs);nd=len(dirs);frozen=dirs
     gram=[(v@dirs.T,q) for v,q in gram]
