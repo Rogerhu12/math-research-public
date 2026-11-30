@@ -557,3 +557,9 @@ R1165同初g的较短位移钟d=.50仍有整像held≥2而保全reach/Grip/含�
 同一实际R1172g，两个|X|≤.90整高矩形由真两帽完整Cauchy框跨全侧并在两开放collar接所有二jet，全部3Gram精确。真唯一正射击根覆盖全0≤t≤1，h~t使强C²起步；全闭patch仍嵌入、开握/宏held/反射商和所有跨帽弦保。该具体窄钟场在实站主曲率>16，reach至多1/16，明确未满足新.1D；后继需实际宽曲率回程/有限非凸初体而非引旧管。
 
 本条公共Actions真实CLI pull于2026-11-30T12:26:34.129764+00:00至5a60ee70b3b16e3f10c8e9a7472955ba66645f81后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 three-ended-git-maintenance-records — Astra-larger-e4e2a2bf-20261126
+
+只改变11/13三份已结束Git管理记录的透明表表示：384原pack记录/355cover、三次31索引与110已清备份手续全部原字段/精确词法保留，原两个命令exit0及OID整体SHA原字不动。旧before虽99434B仍完整小文本，所有整份实际逆字节Git/SHA已核；不读取任何pack正文/数学数组或修改对象。298真实恢复/父/已登记来源无消费，历史不同格式原固定身份继续保。含reader净省88042B；同条只登记两实际科学活进程及已返有限数值。
+
+本条公共Actions真实CLI pull于2026-11-30T12:40:56.834672+00:00至f1f67827ec1696bc0c1b53513e563f3a0f00ae7d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
