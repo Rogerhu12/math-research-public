@@ -67,3 +67,5 @@
 - [136完整原预算交付](../computations/run136-rigid-sleeve-chord-mast-spheres-delivery.json)：真实刚袖与自由中央弦图，三家原18/9+9/207/21，固定原初g。
 
 - [14份补充测量完整身份](../notes/2026-11-30-fourteen-supplemental-primary-measurement-identities.json)：原测量全字节可逆，120-long真科学来历路径保持原样。
+
+- [4份键式测量全身份](../notes/2026-11-30-four-keyed-original-measurement-complete-identities.json)：664个原有名称对应原记录，完整字节可逆。

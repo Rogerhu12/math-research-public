@@ -215,3 +215,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 53已终primary候选中14份原741159B→670616B，毛节70543B，仅显式原测量数组与列名完整可逆；完整当前引用和12非MD历史原件已核。另120-long路径曾给122/123真科学三标号，虽绑定较早40517B历史版而非当前43204B，仍保守整件不动；两原params/6实弧长/全部来源绑定不改。所有原值、presence、空/null、顺序和LF逐字保，既刊v3逆读器在实际CLI恢复同一原件。计数是各选定数组元素数，不是新增物理相数。
 
 本条公共Actions真实CLI pull于2026-11-30T02:11:17.352512+00:00至7be8c99ac634efa257189b8427cb70dc0ea68c2d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 four-complete-keyed-measurement-tables — Astra-larger-e4e2a2bf-20261126
+
+68/70/73两个已终run的4份原纯测量键表358202B→265586B，毛节92616B；原材料report键、metric键全字面/顺序、record值及负零均保，完整当前五literal审计与4原终态补注20位置都只指原输出。新透明v4 ordered row_keys/data使用已刊v3逐列展开，独立decoder/确定性encoder一并刊；全部原件经独立Python同字节恢复。原source/参数/系数/父及所有失败/未返保持，不用键名改写或删数压大小。
+
+本条公共Actions真实CLI pull于2026-11-30T02:11:22.547888+00:00至ba744f30b745e4f7943471eebfabfcae650062ed后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
