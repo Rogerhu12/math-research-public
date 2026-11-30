@@ -449,3 +449,6 @@ B径材料/空间选择本次提交：恢复15389730098的真7空间3图体，�
 ### R935两独立物理环与边界面积限制
 
 H18本次接H16实际零新增42：两翼各自共同XYZ/紧支平面场和帽位姿，共用完整同腰与800b固定g。合壳D0、两翼各三Gram、两序跨翼/动静全相球及整三角像同候选重测。[完整构造与边界面积式](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)给C²接缝、固定高真平面步、双体法向与材料二矩必要界、有限边多边形误差和真实位移全二次项；后者用于让局部修补真正移动边界，不授整壳解。H17独立47父继续，谱系不合并。
+
+- [R938：λ4原单径迫使上硬口运动](results/R938-motion-forced-on-the-upper-hard-cap-of-the-scale-four-reference.md)：原径<1.960与末竖差>1.96491给降>.0049；原向/小转角的曲率转向代价加强下界。binary端项公开核待实际返回，严格全时不越出数学原函数范围。
+- [R938：保全部两硬盘球的上盘口运动](results/R938-upper-cap-motions-that-clear-both-whole-hard-disks.md)：无倾降≤.30或倾≤.25降≤.19，全硬对双序/两互补球分离；−t/4还清已知单径预算。整肩同g/reach仍继续求解。

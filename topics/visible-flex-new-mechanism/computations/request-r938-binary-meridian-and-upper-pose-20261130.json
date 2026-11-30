@@ -1,0 +1,11 @@
+{
+  "identity": "R938-upper-pose-necessary-on-the-selected-scale-four-meridian",
+  "original_public_run": 46452894374,
+  "chosen_scale": 4,
+  "scope": "Check the actual stored binary velocity and position data for a single new reference path and both terminals. Do not solve the old stationary-upper sphere again.",
+  "source_sha256": {
+    "topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py": "ed72eecd027dc76124b741fbbe4f886dc79cd1821dd4063af8eb2f4e15f392da",
+    "topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py": "d6f1a70d5c4017bd5bb906dc61c697d704bcc4802101541d879fbc2238200833",
+    "topics/visible-flex-new-mechanism/scripts/r938_verify_the_binary_meridian_that_forces_motion_of_the_upper_cap.py": "08cd8c74cb9090e029b5882404bb774133c96c04e7d338f1bd778df0e617126f"
+  }
+}

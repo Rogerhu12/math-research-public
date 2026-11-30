@@ -1,0 +1,47 @@
+name: R938 verified meridian and required upper-cap motion
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-binary-meridian-and-upper-pose-20261130.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-physical-coefficients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/request-r938-binary-meridian-and-upper-pose-20261130.json
+            /topics/visible-flex-new-mechanism/scripts/r859_material_two_jets_with_variations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_continuously_bent_marked_disk_and_the_complete_reference_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_verify_the_binary_meridian_that_forces_motion_of_the_upper_cap.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify inputs and compare all stored polynomials
+        run: |
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          p=Path('topics/visible-flex-new-mechanism/computations/request-r938-binary-meridian-and-upper-pose-20261130.json')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='cd3f49f0bb1ab8ecc830ab1067a6cd927f8367fa4b74f2c8fc0101645fa87bf4'
+          for n,h in json.loads(p.read_bytes())['source_sha256'].items():
+              assert hashlib.sha256(Path(n).read_bytes()).hexdigest()==h,n
+          PY
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python 'topics/visible-flex-new-mechanism/scripts/r938_verify_the_binary_meridian_that_forces_motion_of_the_upper_cap.py' real-comparison
+      - name: Keep every strict comparison
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r938-upper-pose-meridian-${{ github.run_id }}
+          path: real-comparison/
+          if-no-files-found: warn
