@@ -33,7 +33,7 @@
 
 实际只读run46476123044的8个整壳试步都降低训练η，却全部失宏分离≥.3D；前7又失相反内球余量，第2另超曲率。第8的中心余量已正，但宏3.02639165/D10.29599048，独网宏2.93485680，仍拒。实际有限三Gram重放吻合至6.67e−15。未接受方向没有写入原NPZ，不能当成已保存的新实体。两旧部分账/未落未知费用见 [原部分实返](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)，不补成零。
 
-当前从真7/3和原B固定g另取实际纬圈，构造宽可展袖、变D补偿和真实C²接带；宏支撑、真实直径、反相内球中心的变化直接进入空间方向。原模型和全部材料/物理坏点保留，最终整壳三Gram、两主曲率、全相双序球和宏动重新取自同一候选。不再重复旧稀疏LS。原 [法圈式](results/R940B-a-normal-circle-test-independent-of-the-radial-metric.md)只限指定纬叶精确类，不外推 C⁰近g或换叶族。
+当前从真7/3和原B固定g另取实际纬圈，按[完整可展袖正文](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)构造宽袖、变D补偿和真实C²接带；宏支撑、真实直径、反相内球中心的变化直接进入空间方向。原模型和全部材料/物理坏点保留，最终整壳三Gram、两主曲率、全相双序球和宏动重新取自同一候选。不再重复旧稀疏LS。原 [法圈式](results/R940B-a-normal-circle-test-independent-of-the-radial-metric.md)只限指定纬叶精确类，不外推 C⁰近g或换叶族。
 
 ## 4. R940C：真十三步的完整自由盘与物理修形
 
@@ -87,3 +87,10 @@ R875/R882/R886/R899/R905、R927中央/trim传播、R915原R910高度指标、R92
 全部必要新科学量在公开Actions计算并如实记费；仓库保源码、参数、run/hash、短结论和必要小状态，完整日志/证书包不入库，不上传Release。五次早期Actions外JS算术的来源披露仍有效，正式90/676是独立正式结果。原已付量不重算作为前置，缺失费用不补零。
 
 每条结论实际终端push；非快进立刻pull --rebase再push至成功。至少每小时实际部分克隆/pull；每次pull的全部重试轮检查根/题README，变化只读差异立即执行，已读提交记HANDOFF。私QUEUE保持本会话进行中。H<10KB/open<30KB/md<100KB/topic<200MB。三个子代理均gpt-6.2-astra/ultra且无下级。达到全部标准前持续完成真实数学工作。
+
+
+### 2026-11-30 17:56:45 UTC｜原B完整纬圈的两种空间袖
+
+[真实空间纬圈的可展整袖](results/R940B-rectifying-an-actual-spatial-latitude-on-the-original-tube.md)复用R9而直接取原七步物理纬圈：正曲率donor的真弧钟和q=扭率/曲率给Γ_p=aT、Γ_v=B。原固定D(t)有两种真实输入：固定a袖的纯角误差|a²/D²−1|，或真变尺度袖精确G且余E/F一致误差≤2|e|+|e|²。只在完整正lift区内使用；有限Hermite时全三Gram重取，不授连续Frenet恒等。
+
+全六迹C²端窗、保原两帽/静集/相作用已给。实际支持平面与内球中心的微分包含真δP/δX/δN和新D的δτ，直接针对八个旧试步失宏观的真实拒因。新整壳候选仍须读取两工作/独网、完整球和宏动；未冻结新料，原B g始终不变。
