@@ -653,3 +653,7 @@ H33五源直接接真实65/独立大幅4：统一W的全g、真初D与双O3材�
 [新静环共同选旋转g后冻结](results/R935-a-free-rotational-metric-and-a-statically-tilted-inner-disk-on-a-closed-shell.md)：六真姿/235控制，全体相位几何及新独网；[H32真实0/14](computations/r935-actual-shared-coefficient-three-dimensional-extractions-57-20261130.md)、[H33双支各0/7](computations/r935-actual-joint-material-moment-on-the-two-h30-endpoints-20261130.md)均保原实末，失败不重扫。
 
 [三份已有初相几何的纯读取](notes/2026-11-30-r938-stored-initial-geometry-of-three-completed-sphere-runs.md)：run46514197071，无新科学，已有初网均未失败；连续reach仍须完整覆盖。
+
+[全S²唯一Codazzi算子、单H Gauss方程及完整SO3/位置恢复](results/R940B11-one-mean-curvature-field-on-the-fixed-material-sphere-and-recovery-of-the-full-position.md)；附全闭C² rank-one二型差刚性，精确线性插II不可代非线性真实路径。
+
+[两点/八点锚真实完整零新增](notes/2026-11-30-r940b11-completed-two-site-anchor-and-eight-site-anchor-returns.md)：两套9真帧直接接四件全S² H源，新160网，旧已付proposals不重扫。
