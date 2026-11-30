@@ -55,7 +55,7 @@ def run(o):
     physical=module('non_reflected_physical_base',bp)
     surface=physical.Surface(o.order)
     E = module('elastic_held', HERE / '3f95_root_packet_whole_held_green_v2.py')
-    K = module('signed_unequal_price', HERE / '3f95_root_unequal_unrestricted_pricing.py')
+    K = module('signed_unequal_price', HERE / '3f95_root_unequal_multigrid_pricing.py')
     K.progress = E.W.emit
     # PoseElastic below includes the true relative-shell degree of freedom.
     saved = []
@@ -219,8 +219,9 @@ def run(o):
         g.X,g.Y,g.T=augmented(b.tx,x,0),augmented(b.ty,y,1),root.time_basis(t,b.m)
         return g
 
-    gs=([grid(o.observe_index)] if o.observe_dir else
-        [grid(j) for j in ((0,1) if o.joint_grids else (0,))])
+    fit_indices=(o.fit_indices if o.fit_indices is not None else ((0,1) if o.joint_grids else (0,)))
+    if not len(fit_indices) or min(fit_indices)<0:raise ValueError('invalid actual fit grids')
+    gs=([grid(o.observe_index)] if o.observe_dir else [grid(j) for j in fit_indices])
     if o.observe_dir:
         candidates=[('unchanged-background',np.zeros(b.shape))]
         for path in sorted(o.observe_dir.glob('position-*.npz')):
@@ -252,7 +253,7 @@ def run(o):
         dirs, reports = K.proposals(root, b, gs, c, project, o.sites, o.rounds)
         best = None
         for j, d in enumerate(dirs):
-            for alpha in (1., .7, .5, .25, .125, .0625, .03125):
+            for alpha in (1., .7, .5, .25, .125, .0625, .03125, .015625, .0078125, .00390625, .001953125):
                 z = c + alpha * d
                 if field_bound(z) > o.field_bound or np.any(z[~b.allowed]):
                     continue
@@ -294,6 +295,7 @@ if __name__ == '__main__':
     p.add_argument('--order',type=int,default=12)
     p.add_argument('--chunk',type=int,default=8)
     p.add_argument('--joint-grids',action='store_true')
+    p.add_argument('--fit-indices',type=int,nargs='+')
     p.add_argument('--observe-index',type=int,default=2)
     p.add_argument('--x', type=int, default=24)
     p.add_argument('--y', type=int, default=32)
