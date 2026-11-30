@@ -56,7 +56,7 @@ root新run46376615386/job141705519488已失败：c218两步按真实控制逐SHA
 
 08:47执行曾恢复，根真clone/pull后本地commit5e59aa00推送被非快进拒；立即pull --rebase时fetch被SIGKILL，新卷又失去/tmp。无成功push冒报，文本由本次恢复。当前是depth1+filter blob:none+sparse的轻clone /tmp/visible-3f95-clones/{public,private}；持久root-dev留小量未推文本，生成大物只tmp。三代理各自计算目录，不共main索引。新结论立即git push；非快进literal pull --rebase、核三规则再推至成功。
 
-最新根直接读的双partial/sparse clone+literal pull：**09:04:10 UTC public4646ef43f72d0f350e27b6ee2b87f114e0917407，09:06:49 private765b5fe75eff33465c3039267c92f4e1c9030c1a**。三README与已读准确blob相同，无新差异；准确私QUEUE仍本会话。下次最迟**10:04 UTC**。其它真实HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
+最新根直接读的双partial/sparse clone+literal pull：**09:11:27 UTC publicc9dd614cfdc157cb339d753e0481dd1a43d52674，private3629c98849b44c1ff00adf099b84adebf890ed6a**，根非快进后两仓真rebase。三README原blob不变，精确私QUEUE本题不变。下次最迟**10:11 UTC**。完整已读HEAD在[拉取账](notes/2026-11-29-3f95-completed-runs-literal-pulls.md)。
 
 规则blob公99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题e2318baaa5a03c730200c26500ea2ddea7de7615、私1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull查三README，变则只读差异立即遵；令牌只瞬时命令，不写文件/输出/提交。H<10KB、md<100KB、topic<200MB，不写根LOG。§15再生数组/mesh/证书/Actions输出不存Git/Release/artifact/cache；只源/真实控制/run/SHA。旧误存完整回执已7ac1c25c删，原stdout临时提取。新代理遵§16。
 
