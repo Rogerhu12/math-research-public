@@ -1,0 +1,54 @@
+name: R940B complete physical hoop length and recentered nonplanar rings
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_full_latitude_length_centers_and_physical_second_derivatives.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_normalized_hoops_center_velocity_and_nonplanar_same_material_solve.py'
+      - '.github/workflows/visible-r940b-exact-hoop-center-velocity-and-nonplanar-shapes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Receive the actual accepted S-bend world and its material map
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-parent-s"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15374108720/zip" -o "$p/parent.zip"
+          echo 'd4d957868b3db33a7d65fba0d0d9cb94a7d8a2e9403d26d496515ccec667ad47  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Normalize the true hoops and update their nonplanar shape and center velocity
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_normalized_hoops_center_velocity_and_nonplanar_same_material_solve.py "$RUNNER_TEMP/r940b-parent-s" "$RUNNER_TEMP/r940b-hoops" --run 46410896763 --artifact 15374108720
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-normalized-hoops-and-moving-centers
+          path: ${{ runner.temp }}/r940b-hoops
+          if-no-files-found: warn
+          retention-days: 7

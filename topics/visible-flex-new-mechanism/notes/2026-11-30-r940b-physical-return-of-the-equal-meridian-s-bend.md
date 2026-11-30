@@ -1,0 +1,5 @@
+# R940B. Physical return of the equal-meridian S bend
+
+[The public run](https://github.com/Rogerhu12/math-research-public/actions/runs/46410896763) completed its 132-coordinate solve, job 141821210549, with 80,203,991,181 exclusive scientific nanoseconds. Its 13,428-byte archive is artifact 15374108720, SHA-256 `d4d957868b3db33a7d65fba0d0d9cb94a7d8a2e9403d26d496515ccec667ad47`. The original R940B material was used throughout.
+
+The solve accepted a pure registration at scale $1/4$, followed by a joint spatial and registration step at scale $1/2$. There was one genuine shape change and two registration changes. The three sampled peak relative Gram errors went from 0.929949, 0.921523 and 0.925472 to 0.689828, 0.677504 and 0.677351. The three reported grids all entered the model. The last finite surface had diameter 10.254725, scaled curvature 0.883763 and stationary-frame support difference 3.728882. Both continuous verification fields were false on this updated shape. The initial S-bend's continuous geometry theorem remains attached to its own unmodified physical shape.

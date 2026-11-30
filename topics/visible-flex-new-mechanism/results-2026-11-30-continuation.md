@@ -239,3 +239,7 @@
 ### R935：真实三维端点矩的有限空间变化
 
 [原结果§4](results/R935-a-retimed-waist-and-three-spatial-endpoint-moments.md)给出同时变速度、方向和腰位置时的三矩隐式导数，并对同一个公共位置场微分；有限节点范数不等同连续E等距。[新材料16步](notes/2026-11-30-r935-sixteen-spatial-changes-on-the-retimed-meridian-material.md)仍未达到全门，H6接其真实末态继续。
+
+### R940B：完整纬圈的角向度量与旋转Cauchy限制
+
+[完整证明](results/R940B-the-hoop-metric-and-the-circular-Cauchy-data-on-the-marked-shell.md)给真周长/质心归一后的精确G，C²数据所需的第二导数积分分部式，以及中心与角速度恢复F/E的必要充分方程。R927应用排完整旋转Cauchy的可见形，非圆条件仍开放。实际S末态继续同一固定g的空间求解。
