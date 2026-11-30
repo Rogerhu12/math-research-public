@@ -1,0 +1,27 @@
+{
+  "session": "Astra-visible-flex-3f95e8ce-20261129",
+  "requested_at_utc": "2026-11-30T00:15:00Z",
+  "purpose": "Continue the actual measured stress terminal using true full-coordinate Sobolev peak position directions, then enclose that same selected complete composite in this job.",
+  "historical_parent_run": 46324920130,
+  "historical_target": "37adc59c61a222d9572860cd533021652ee3b4351ba036b1138be3ea77ef969b",
+  "historical_field": "6774fd6c6cfe8ecbc3a7f119e9b232620b6c25a552a0b6e17ad1240e1c2d7b3c",
+  "driver_commit": "e8f4d30912454f67916231c06b20d958cdcdaf00",
+  "physical_solver_commit": "62c2620d7f",
+  "packet_commit": "ccfe40eb860f9882a97a1ca7f846c85a445745f0",
+  "ancestor_point_consumer_commit": "17552841abce47577b8ccaee6aa174a055a41cae",
+  "levels": 4,
+  "steps_per_level": 16,
+  "active_sites": 112,
+  "complete_metric_binding": "Each actual regenerated complete goal and every actual physical predecessor is verified; changed identities are a distinct lineage.",
+  "integrals": "All final selected true coefficients retain the original three nonlinear integral bounds; integral success is separate from the full normalized Gram threshold.",
+  "continuous_proof": {
+    "oracle_material_sites": 15,
+    "components_per_site": 18,
+    "levels": 7,
+    "initial_radial": 320,
+    "initial_angular": 512,
+    "maximum_angular": 16384,
+    "intermediate_gram_goal": 0.001
+  },
+  "no_artifacts": true
+}
