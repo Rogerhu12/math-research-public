@@ -52,6 +52,9 @@ jobs:
           git -C public fetch --filter=blob:none --depth=1 origin "$GITHUB_SHA"
           git -C public show "$GITHUB_SHA":topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py > "$RUNNER_TEMP/3f95_root_complete_waist_material_constrained.py"
           git -C public show "$GITHUB_SHA":topics/visible-flexible-closed-surface/scripts/3f95_root_periodic_waist_refine.py > "$RUNNER_TEMP/3f95_root_periodic_waist_refine.py"
+          for source in 3f95_strong_waist_complete_field_diameter.py 3f95_strong_waist_complete_field_tube.py 3f95_strong_waist_complete_field_markers.py; do
+            git -C public show "$GITHUB_SHA":topics/visible-flexible-closed-surface/scripts/"$source" > "$RUNNER_TEMP/$source"
+          done
           git -C public fetch --filter=blob:none --depth=1 origin 768262676c789c18107242d8684320a98763e001
           git -C public restore --source=768262676c789c18107242d8684320a98763e001 -- topics/visible-flexible-closed-surface/scripts
           sha256sum public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_positions.py public/topics/visible-flexible-closed-surface/scripts/3f95_short_waist_complete_metric_jets.py public/topics/visible-flexible-closed-surface/scripts/3f95_strong_waist_cooriented_full_seed.py
@@ -75,6 +78,7 @@ jobs:
         run: |
           set -euo pipefail
           cp "$RUNNER_TEMP/3f95_root_complete_waist_material_constrained.py" "$RUNNER_TEMP/3f95_root_periodic_waist_refine.py" public/topics/visible-flexible-closed-surface/scripts/
+          cp "$RUNNER_TEMP/3f95_strong_waist_complete_field_"*.py public/topics/visible-flexible-closed-surface/scripts/
           sha256sum public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py
           numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/material-fixture" --warm "$RUNNER_TEMP/3f95-full-waist/field.npz" --fixture
           numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/3f95-constrained-waist" --warm "$RUNNER_TEMP/3f95-full-waist/field.npz" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --steps 8 --iterations 240 --material-floor .1855 --diameter-search 3.70 --offset-search 1.8 | tee "$RUNNER_TEMP/material-coarse.log"
@@ -83,7 +87,7 @@ jobs:
         run: |
           set -euo pipefail
           for field in "$RUNNER_TEMP"/3f95-constrained-waist/field-[0-9].npz; do
-            numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/3f95-constrained-independent" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --observe "$field"
+            numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/3f95-constrained-independent" --spans 24 --modes 9 --time-degree 3 --radial 18 --angles 60 --phases 7 --offset-search 1.8 --observe "$field"
           done
       - name: Refresh both author rules before the larger actual space
         shell: bash
@@ -96,12 +100,12 @@ jobs:
           git -C "$pub" sparse-checkout init --no-cone
           git -C "$pub" sparse-checkout set --no-cone '/README.md' '/topics/visible-flexible-closed-surface/README.md'
           git -C "$pub" checkout main
-          git -C "$pub" pull --quiet --rebase --depth=2 origin main
+          git -C "$pub" pull --quiet --rebase origin main
           git -c credential.helper="$helper" clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git "$priv"
           git -C "$priv" sparse-checkout init --no-cone
           git -C "$priv" sparse-checkout set --no-cone '/README.md'
           git -C "$priv" -c credential.helper="$helper" checkout main
-          git -C "$priv" -c credential.helper="$helper" pull --quiet --rebase --depth=2 origin main
+          git -C "$priv" -c credential.helper="$helper" pull --quiet --rebase origin main
           date -u
           git -C "$pub" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
           git -C "$priv" rev-parse HEAD HEAD:README.md
@@ -121,3 +125,34 @@ jobs:
           for field in "$RUNNER_TEMP"/3f95-fine-waist/field-[0-9].npz; do
             numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_complete_waist_material_constrained.py --out "$RUNNER_TEMP/fine-observer" --spans 48 --modes 13 --time-degree 5 --radial 22 --angles 72 --phases 9 --offset-search 1.8 --observe "$field"
           done
+      - name: Directed size and marked noncongruence of the actual refined terminal field
+        shell: bash
+        run: |
+          set -euo pipefail
+          S=public/topics/visible-flexible-closed-surface/scripts
+          F="$RUNNER_TEMP/3f95-fine-waist/field.npz"
+          numerics/bin/python -u "$S/3f95_strong_waist_complete_field_diameter.py" "$F" --current-run-field "$RUNNER_TEMP/material-fine.log" --radial 2048 --angles 1024 | tee "$RUNNER_TEMP/fine-size.json"
+          KEY=$(numerics/bin/python -c 'import json,sys; print(json.load(open(sys.argv[1]))["field"])' "$RUNNER_TEMP/fine-size.json")
+          numerics/bin/python -u "$S/3f95_strong_waist_complete_field_markers.py" "$F" --expected "$KEY" --cells 4096
+      - name: Complete normal tube of this exact larger-space field
+        shell: bash
+        run: |
+          set -euo pipefail
+          S=public/topics/visible-flexible-closed-surface/scripts
+          F="$RUNNER_TEMP/3f95-fine-waist/field.npz"
+          KEY=$(numerics/bin/python -c 'import json,sys; print(json.load(open(sys.argv[1]))["field"])' "$RUNNER_TEMP/fine-size.json")
+          level=0
+          prior=()
+          for grid in '768 256 16' '1536 512 32' '3072 1024 64' '6144 1536 128' '12288 2048 256'; do
+            read -r radial angles times <<< "$grid"
+            receipt="$RUNNER_TEMP/fine-tube-$level.json"
+            set +e
+            numerics/bin/python -u "$S/3f95_strong_waist_complete_field_tube.py" "$F" --expected "$KEY" --radial "$radial" --angles "$angles" --times "$times" "${prior[@]}" --out "$receipt"
+            code=$?
+            set -e
+            if [ "$code" = 0 ]; then exit 0; fi
+            if [ "$code" != 1 ] || [ ! -s "$receipt" ]; then exit "$code"; fi
+            prior=(--prior "$receipt")
+            level=$((level+1))
+          done
+          exit 1
