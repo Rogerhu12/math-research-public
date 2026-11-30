@@ -34,15 +34,9 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 **R940B：原g，真7空间3图。** [两旧部分账](notes/2026-11-30-R940BC-two-actual-partial-states-and-the-B-material-decision.md)保持原已付/未落未知，未补零。[新联合实返](notes/2026-11-30-R940B-seven-update-joint-spatial-and-radial-material-result.md) run46473206444/job142040303018为0新增、481953109882ns；官档15404732005/1891012B/SHA b0a71d2b…。原.37料提案未定g，独105×241旧g η.2572638551/候选.2591386211、κτ.874833416、D10.242862399、宏3.175628118。保存trial真决策直接读后换构造，旧峰/两完整几何保留；没有同g收敛。
 
-**R940C：固定宽帽/收腰g，当前独立真C13。** [四整母线实步](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md) run46458281734/job141987165828从C9增4空间/0图至13/0，1467087629366ns；官档15399491928/227818B/SHA6b1c4e67…。独127×271 η.1313416707，D9.906506992/κτ1.059902304/held比.327474436，仍未过曲率或同g；保上肩(.5208928571,5.1663580891)等全部原峰。
+**R940C：固定宽帽/收腰g，真C13。** [四整母线实步](notes/R940C-four-full-meridian-updates-and-the-real-thirteen-step-body.md) run46458281734/job141987165828自C9加4空间/0图，1467087629366ns；官档15399491928/227818B/SHA6b1c4e67…。独127×271 η.1313416707、D9.906506992/κτ1.059902304/held比.327474436，保上肩(.5208928571,5.1663580891)及全部旧峰。当前run46468127147以此真父做球面扭曲/全XYZ球联络和正整盘材料图，三轮后139×293/123角。纯图保原物理点法向云/反图峰，物理步重取D/八类全相球/整像，不借换标签藏曲率。
 
-本次直接恢复C13实际四控制和C9原55方向，真球面纬线扭曲/全XYZ球联络方向、整盘正材料图联合；修正全母线图谱负向处的混合Gram初值，三轮后139×293/123角。物理步与纯图分记；图步保同实体点法向云、原材料和逆图峰，重取同D/八类全相球/整像，不能靠换标签藏曲率。
-
-[独立面积C10](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md) run46462317286仅由C9增1物理/0图，710707607174ns，官档15399708224/125959B/SHAc14b95cd…。η.1578069106/κτ1.154538932/held比.333010187；不与C13相加。[完整正角图](results/R940C-prescribed-spherical-area-and-positive-angular-coordinates-on-the-free-disk.md)的连续定理不由有限积分代替，剩余剪切仍开。
-
-[全盘双Dirichlet与世界射线图](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)把两球坐标消至同一正算子；J零+真球面积密度给全三Gram，近g下界只对固定R且须能量下界。整边连续通量比k_b<1控制全盘单射/畸变，结合真球面积密度界控制三Gram；有限节点通量不授连续证书。真δL响应已给后继物理方向；紧支射线微分同胚只在原嵌入已知时保各相嵌入，不授reach/宏观。
-
-C5及独立C8的原实返/坏峰沿notes；C8旧部分已实读0新增、κτ1.17511817，未落费用未知。
+[独立C10面积步](notes/R940C-one-physical-spherical-area-update-on-the-independent-nine-step-body.md)和C8旧部分账按各note，不与13相加。正角图的精确面积定理不由有限积分代替；剩余剪切仍开。[全盘双Dirichlet](results/R940C-the-full-free-disk-Dirichlet-problem-for-the-physical-radius-and-spherical-map.md)的J零+真球面积给三Gram，整边连续通量比给单射/畸变；有限能量/通量不作连续排除或证书。后继沿真13末态，世界射线图只在原嵌入已知时保嵌入，reach/宏动另实测。
 
 **R938：旧715/半幂/整领限原输入和原类，详open/notes；新λ4的完整初g固定，不跨材料相加。**
 
@@ -52,7 +46,7 @@ C5及独立C8的原实返/坏峰沿notes；C8旧部分已实读0新增、κτ1.1
 
 [十九节点实返](notes/2026-11-30-r938-nineteen-time-nodes-and-the-still-deficient-outer-return.md) run46469560338/job142027421511为34节点更新/43试/0整轨，139079840347ns；官档15403125923/143345B/SHA1d0434c1…。真base408f763c…/node5838f87e…保留。独末η75.87845/κτ46.93941/球7.39628；曲盘相反中心穿.22339590、外缘弦1.93751>1.488，中点t=.98125 κτ61.61389，宏比.33823656。
 
-[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。该姿态仅p0径已通；[对径证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以L−<1.954、初切−e_x迫U−,x<.136，排该姿的>.51。两径端向投影共同选择新大姿，再接宽肩/抬外缘。保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。
+[被迫经线与大俯倾上盘](results/R938-the-forced-meridian-and-a-large-inclined-upper-cap-at-scale-four.md)：精确g反射经线迫U_z<−.758；改取实际最短线严格排旧−.25/零内部角相位至径容差1e−6，仅数学硬盘输入。Q_y(t),b=(.74t,0,−.62t)全相两完整硬盘/互补球过.28；终经线可保真长度及两端germ且|κ|<1/.28。该姿态仅p0径已通；[对径证明](results/R938-the-opposite-registered-meridian-restricts-the-upper-cap-translation.md)以L−<1.954、初切−e_x迫U−,x<.136，排该姿的>.51。两径端向投影共同选择新大姿，再接宽肩/抬外缘。保19父两数组及.98125，完整其余角和三Gram仍开。实际finite原函数须重测，不继承解析数值门。新源保19真父，6刚姿先两径/硬盘有限筛，再186空间/姿态列宽肩及相邻节点/中点共同LSMR；.94375/.98125保留，全部新实体门同体读，选择失败也落真费用。
 
 [全角显式领](results/R938-a-uniform-all-angle-collar-and-the-forced-change-of-its-leading-normal-coefficient.md)在analytic宽1/4096已证全三Gram<1e−11、下盘+领含全部自对的两序两号.28。限定共同连续五阶残量精确障碍不排一般C²；实际finite原函数和未接完整肩仍另做。
 
