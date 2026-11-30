@@ -139,3 +139,7 @@
 ### R938 两桥共同投影与实际有限锥
 
 [完整构造](results/R938-one-projection-from-the-hard-Enneper-disk-across-both-buffered-bridges-and-the-cone.md)采用同一高度相关径向投影连接盘、两桥、倾环和短锥。理想ruling已给严格界；实际有限FFT/Hermite有独立全胞程序，完整返回前保留该条件。外肩和全壳曲率、点对、三Gram及宏观仍开放。
+
+### R937 双试场误差的非负积分
+
+[同一正文](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)新增全域常数λ的单一残差平方，严格同时上界Dirichlet和角试场能隙；为直接有向积分提供可用公式，未冒全域数值完成。

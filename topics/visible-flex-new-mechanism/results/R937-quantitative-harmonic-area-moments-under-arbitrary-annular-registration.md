@@ -105,3 +105,18 @@ $$
 In the retained Cartesian dictionary $Z=\sum_\ell b_\ell a_\ell$, the three components of each coefficient gradient are obtained from $2\int{\cal S}_{ij}X_i\,\partial_jb_\ell\,dA_h$. These fields can be clamped on both hard open collars. A negative derivative is a direction for this integral, not a guarantee about the maximum relative Gram error, reach or held-image motion. Actual finite spatial trials retain those separate tests on the original fixed metric.
 
 The source r937_normalized_harmonic_area_moments_and_two_spatial_adjoints.py assembles the current physical stiffness once and reuses its Dirichlet and pinned Neumann factorizations. If it receives the already saved primal and conjugate fields, it normalizes the conjugate to period $2\pi$ and checks their stationarity on that same physical stiffness; an old field from another physical shape is not silently substituted. Its discrete moments use globally bounded sine and cosine radial profiles, so overshoot of a finite-element scalar does not impose an unproved maximum principle. Both adjoints and the Cartesian contractions use the same physical quadrature. The source itself is not a claim that a new spatial trial has run or that a directed moment enclosure has been completed. Those results belong to their actual public scientific run.
+
+
+## A nonnegative integral for both trial errors
+
+Orient the coordinates $(t,\phi)$ from the lower to the upper boundary and in the positive angular direction. Put $\rho=|X_t\times X_\phi|$, $N=(X_t\times X_\phi)/\rho$ and $W_b=b_tX_\phi-b_\phi X_t$. For a continuous piecewise smooth scalar trial $U$ with boundary values $0,1$ in that order, and an angular trial $a$ with period $2\pi$, integration on the annulus gives $\int dU\wedge da=2\pi$. Indeed $da$ is a global closed form, so the boundary integral of $U\,da$ has only the upper circle contribution. Interior edges cancel for conforming trials. Hence every spatially constant $\lambda>0$ gives
+$$
+ G_\lambda=\int\frac{|W_U+\lambda N\times W_a|^2}{\rho}\,dt\,d\phi
+ = E_U+\lambda^2E_a-4\pi\lambda .
+$$
+In fact $W_U\cdot(N\times W_a)/\rho=-(U_t a_\phi-U_\phi a_t)$. With $C_h$ the exact capacity, subtract the two true minimal energies. The remainder is
+$$
+ G_\lambda=(E_U-C_h)+\lambda^2\left(E_a-\frac{(2\pi)^2}{C_h}\right)
+       +\left(\sqrt{C_h}-\lambda\,\frac{2\pi}{\sqrt{C_h}}\right)^2 .
+$$
+Thus an upper enclosure of the single positive integral supplies both gap bounds in the trial-moment test, one directly and the other after division by $\lambda^2$. For exact trial energies the minimizing constants for $G_\lambda$ and $G_\lambda/\lambda^2$ are respectively $2\pi/E_a$ and $E_U/(2\pi)$. Different globally constant positive values can be used for the two bounds. Choosing or rounding a positive rational value from a preliminary computation leaves the identity valid. Assigning different values on different cells would discard the boundary identity used here. When the trial forms are close to scaled conjugates, enclosing the squared residual on each cell avoids cancellation between two large independently enclosed energies. A certified upper bound requires coverage of the entire annulus.
