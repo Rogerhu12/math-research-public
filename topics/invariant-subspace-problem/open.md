@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-four-plus-one-C37-all-fields-first-3967-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-zero-sparse-true-PN-3968-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭。3965一般u0真free7/14、7余源98列及旧z后纤维≤5/10/同m≤30已刊，新稀疏原NP/全部14元输入静备。[3966一般R全16最高系数的nilpolar迹恢复](results/R150-appendix-unit211-general-R-complete-sixteen-highest-original-nilpolar-trace-recovery-and-six-geometric-equations.md)在真实精确e2图用完整三次左逆/全部除法余式，原平方零polar普通付C0、B1、C1、Γ；唯一恢复d,b,c,a_tr,ρ和全部误差，余六几何S式及J全16标签与原最高理想双向。H双根、a_tr0/未付头、原K/germ/尺度/换图(L−L′)J全部保；原N和活动mean须继续同点回代，不称一般e2已闭。双差七值/其它分拆继续。
+1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭。3965一般u0真free7/14、7余源98列及旧z后纤维≤5/10/同m≤30已刊。[3968稀疏真P/N正乘](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-sparse-true-PN-positive-multiples-and-fourteen-seven-source-interface.md)在原四元代数逐项给P六系数/N十矩阵项，真核行仅zN和z²P即多项式；全7源各14基倍保持qz/ν1/qb和λ/J恢复普通来源，未局部化裸环不抹z厚度。下一全QQ(n,β)98列/z14必要覆盖源静备，未运行。3966一般R全16最高系数唯一迹/ρ、六几何式及全J已刊；原N和活动mean完整普通逆在写，未排空一般e2。双差七值/其它分拆继续。
 2. rankH5：single5、4+1 q0/p0与3959 Hline0已闭，同图Hline全局unit；3963必要C37全未知x/原重数保。3967[全部QQ因子全15原值固定S8 FIRST](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)源码1532行/55071B、输入472行/20095B全静读，旧成功21842字符数学前缀逐字同且仅为同120秒内新目标必需输入；每域全15 NUM/DEN/模数余商先成，固定0…14与S8，allgcd0或余非零整原分量保。原重数幂差和累计ordinary DAG给最终Kold·c·Fopen·S^(5+8Σm)，不膨胀support/不付7x−4。唯一120s/1GiB/外135待返；3964真实Schur三头保而未添入本源。其它分拆与ISP继续。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
