@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-11-30 23:15:04 UTC，main 08a7f915fc68b3dbb24f682621ee9be7b92c02bb。
-私库：2026-11-30 23:15:04 UTC，main 702fbb8eb6d746cb50f4977e06a5305e4af0e213。
+公开：2026-11-30 23:15:07 UTC，main 30cee1a5626047ca10c686c949705aa684ddb09d。
+私库：2026-11-30 23:15:07 UTC，main 702fbb8eb6d746cb50f4977e06a5305e4af0e213。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -32,7 +32,7 @@ E137:y²=x³−137²x，rank≥2已证。D4用p≡627mod137^e、χ137(p)=−；p
 
 ## E389：通常条件与原R0行
 
-固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。R0/R1/R真noncore；原两ordered secondary单位固定。U=C_n²,n=p^m的旧usual核Xi平面及精度费用保留。新完整选择在n=p时，对每个预定B可使原e全部R0行在p^B为零，原反向投影多留两层即真C1点；导子依赖B，不是固定旧导子无限升层。
+固定389a1/K√−7，ordinary split nonanomalous/full-image大p。bad usual corank≥4；正Tate-Sha X1/X2、负点Z、正MW P/Q。n=p的新完整选择对每个预定B消原e全部R0行，反向投影多留两层成真点；导子依赖B。兼容初始B保原R0的全部Tq^-，同一U的负usual Sha恰(Fp)^(pr)，各C负群(Fp)^rC；正号|S_U^+|=|S_K^+|p^(pr−2d)。该全负结论不改变基域正号可除余秩。n=p^m的一般旧核及精度界保留。
 
 n=p同一适深导子上，原整个w在旧标降一层成全usual，全部faithful投影及真点饱和再降三层，精确norm校正再降两层，得真实U零范数点。M_U=resM_K⊕Zp[G]/ZpNG，norm=p²M_K；两compact v0/v1全轨同时在对方旧块全零，v_i自身仍不称点。一般系数E[n]上xyA usual⇒corA=0；B>m不能外推，真反例res(v0)满足yA=0、corA=nX1精确阶p^(B−m)。I/I²系数仅Z/p^min(B,m)。
 
@@ -63,3 +63,5 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 [old-common-cassels-tate](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。
 
 [cyclic-signed-smith](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。
+
+[negative-elementary-old](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。

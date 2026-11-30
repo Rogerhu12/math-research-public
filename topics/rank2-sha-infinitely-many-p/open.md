@@ -68,6 +68,8 @@ $$
 
 [全有限商阶](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)已保可除费用d，给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K及I^p Sha(U)=0。[同一基域WC源与完整CT配对](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)将所有混合C识别为同一完美配对L，两pure源交叉秩δ给两层维数d+2g+2δ与2pr−3d−2g−2δ（g=dim S_K[p]）。这些等式仍与bad相容，当前继续同一原U中的实际高阶usual来源及具名部分局部读数，不能仅用抽象Smith存在性。
 
+[各循环符号Smith](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)与[原U全负群](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)进一步给兼容初始first-coefficient/quadratic选择的同一U上Sha(U)[p∞]^−=(Fp)^(pr)，正有限商阶为|S_K^+|p^(pr−2d)。旧R0的全Tq^-冻结是此负号指数结论的实际输入；它未消除基域正号可除部分。
+
 ## 四、仍保留的其它原问题与计算入口
 
 原 E389 supersingular 路线的完整 Cartan 算术读者 $B$ 满足 bad $\Rightarrow\operatorname{FixSum}(B)=0$，而 $C^2(Bf_*)\ne0$。原群环迹、真实 $P(U)$ 包络、全部 horizontal mass 已付；仍欠同一个原算子的 trace 非零或合法算术反向对应。非零作用不能代替 trace。细节及原固定标签都在本次逐字归档和此前链。
@@ -139,3 +141,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。 [完整证明](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)。
 
 已证明：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。 [完整证明](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)。
+
+已证明：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。 [完整证明](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)。

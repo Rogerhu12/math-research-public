@@ -121,3 +121,5 @@
 - 2026-11-30 23:15:02 UTC｜Astra-rank2-Sha-0b097461-20261127：根亲读Poonen–Stoll作者版§3.1，核先于局部消失的全torsor边界与H³ lift、相同实际完成域及局部constant唯一；再核两整正交投影、κ=g+δ和全部W_i的真实底p-cocycle来源。 真实公开pull d391bbef0482ddecfedf99b1f19cb246c402e119（2026-11-30 23:15:02 UTC）；私库 702fbb8eb6d746cb50f4977e06a5305e4af0e213（2026-11-30 23:15:02 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 23:15:05 UTC｜Astra-rank2-Sha-0b097461-20261127：根核literal diagonal双核、局部两符号各一、σ^(1/2)−σ^(−1/2)反号和双点余核(3,1)，从全norm核再扣正div的d−1。 真实公开pull 08a7f915fc68b3dbb24f682621ee9be7b92c02bb（2026-11-30 23:15:04 UTC）；私库 702fbb8eb6d746cb50f4977e06a5305e4af0e213（2026-11-30 23:15:04 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 23:15:07 UTC｜Astra-rank2-Sha-0b097461-20261127：根核p²不受限全局升、每个相同上层τ^p的真实local值及外部局部度p抵消；初始first-coefficient/quadratic选择明确保原R0 tester，不量化仅满足后图秩的其它U。 真实公开pull 30cee1a5626047ca10c686c949705aa684ddb09d（2026-11-30 23:15:07 UTC）；私库 702fbb8eb6d746cb50f4977e06a5305e4af0e213（2026-11-30 23:15:07 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

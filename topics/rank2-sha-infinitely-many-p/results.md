@@ -63,3 +63,5 @@
 已证明：所有真混合C由同一基域WC群L给出且完整CT配对相同；两pure真交叉秩δ精确确定dim(pS_U)[p]=d+2g+2δ和dim S_U[p]=2pr−3d−2g−2δ。 [完整证明](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)。
 
 已证明：每真循环C的负有限群为(Fp)^rC、正p核维rC−d；全U正号质量|S_K^+|p^(pr−2d)，负号质量p^(pr)，整对偶反号费用完整保留。 [完整证明](results/R1084-the-exact-signed-finite-sha-groups-on-all-original-cyclic-branches.md)。
+
+已证明：兼容原初始B选择的同一U，全负usual Sha恰(Fp)^(pr)；原已冻结Tq^-全基消掉两pure跨配对，完整Burnside范数消去p。 [完整证明](results/R1084-the-entire-negative-finite-sha-group-on-the-original-two-block-plane-is-elementary.md)。
