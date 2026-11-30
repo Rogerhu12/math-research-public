@@ -111,7 +111,6 @@ root于2026-11-30T14:32:11.676889+00:00在公共Actions临时partial sparse clon
 - **R1184。** R1180刚帽极限沿真正K肩续到z±2.90，原路<5.807而端弦>5.85；固定reach给非量化全g/帽姿正差，不捏造ppm下界。同R1176 g换真有限λ=1+.01t²、上帽纯轴−1.92t²：两完整帽三行exact、其联合法弦半径.94、每对跨帽弦平方缩>20t²；余整侧尚欠。
 
 - **R1186。** 同R1176原g取真实有限λcap=1+.01t²、上端轴压1.92t²，单一五图全角闭场全reach≥.94/D0<9.17/握>2/整held≥1.92/含反射δE>.625。所有纬向行及两整帽全三行精确；真核心径差>.61、mixed有明确式，完整源六jet同刊未执行，未把管证移给浮点评估。
-<!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull ab9e78035f1530c9fee300b6697c59903bfb97c3
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 0f048910d4d8d880ed2d5b2bf5bcf8ee0455137b
 
 - **R1181。** 同R1165 g真空间ellipse纬圈、双帽/单turn/全二jet闭合，gφφ精确、全gll差<3.6e−5（负V半周exact）；同场held>1.981/握≥2/δE>0。但实mixed>.31、浅钟κ>1.045且D0>9.60，故该词.1D管失败；R1183换真动作，不继承旧短场管。
@@ -119,3 +118,4 @@ root于2026-11-30T14:32:11.676889+00:00在公共Actions临时partial sparse clon
 - **R1188。** R1186每全经线真余长>.93t²，以全角周期根/正Jacobian/材料逆长使径行逐点exact，双帽开领全二jet；像完全相同故同.94管/held1.92。实际面积仍短>7.3t²，任意标号Gram>.055t²；R1190直接换实体，不能靠label成全g。
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull d27f8b52e2c1cca904b6d11e8b84f1645a841b54
 <!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull dc5d3e2713e2284c0769fcdc7a7ae8025f762ed6
+<!--run148-r1165-full-cartesian-joint-cartesian-->148 [实测](notes/run148-r1165-full-cartesian-joint-cartesian-46428978826-1.json) 双README真pull 2986969c885962fdadeda60f49d9b3920178c0f3
