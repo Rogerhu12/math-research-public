@@ -359,3 +359,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：固定属二水平代表全和推广到所有类数已证明**：真Γ=G/Tf保初始未分歧e层，C_b→Γ_(b+e)核大小h/pᵉ；全局无p挠MW模中先消pᵉ，得到完整good代表类和=4ε(h/pᵉ)αᵇΛlocZ₀。以真实类关系βᵢ根域构造相容aux群分裂，并只在共尾大精度合并Kummer/Cheb条件，故usual bad同时杀所有允许D的全和。h/pᵉ可含p，不在有限约化模内除p，不以individual coefficient代全和非零。 [完整证明](results/R1084-all-class-numbers-horizontal-proper-class-trace.md)。
+
+
+**R1081：固定导三源的两本原水平二阶导数与真Miller函数已证明**：完整norm的两独立基点通过Fp[G] socle证明实际MW含两正则模、rank≥2pᵇ，且(g−1)²D₂Y=NY本原。K−7/L−19两环类p域由反演作用真不交。全signed-pair函数给Q√57系数及固定Q√−399非根单位Cₙ；moving Weil导数可非零，但角色χ−7且零点全评价1。未把其他CM域或改变角色后的非零冒充原Θ。 [完整证明](results/R1081-e57-two-horizontal-derivatives-and-fixed-miller-function.md)。
