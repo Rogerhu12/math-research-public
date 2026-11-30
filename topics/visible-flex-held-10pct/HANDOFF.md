@@ -5,7 +5,7 @@
 ## 接手、规则和同步
 
 - 双仓已部分/sparse克隆并实际`pull --rebase origin main`。读公根全部授权/规则、题README、HANDOFF、open、当前log和相关notes；无AGENTS。另读私根/QUEUE及母题D/H/Hausdorff定义。三个子代理均按根§16明确astra/ultra。
-- 公开规则已读提交：`342e64324d42b48a4fde033b53f15755848166ee`（2026-11-30 07:12 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
+- 公开规则已读提交：`d836cef5a41e11f99117e8df5088e2730b6c9ef6`（2026-11-30 07:15 UTC实际pull）；相对初读`0ad3c0a3713b95c86c88c76a7a90982a867481ad`两README无差异。根/题blob仍`99c5ad8d06e939e6cfbbab1afdeffa5463f15f18`/`35d9acd0fe2eb3c1d411383c804ee23dc8b44266`。
 - 私库规则初读`95eea390b88022dda515a35b2fb1d331840a3ac0`；最新实际pull至`185c0233b1b0bff93d926abee2a7cd748d11f24d`（2026-11-30 07:07 UTC实际pull并核），私根无差异。成功认领提交`cdfcbc018a079404d1acba128ae25e9aedbbeaab`；QUEUE仍准确为“进行中（Astra-held10-605683e0-20261130 / 2026-11-30）；在 math-research-public”。
 - 每次pull检查两README差异，至少每小时双仓真pull；每条结论终端commit/push，非快进立即pull --rebase再推至成功，不force。令牌只在命令行。再生大数据不进Git/Release。H<10KB，单MD<100KB。
 - 当前公树`/workspace/scratch/605683e0e161/visible-flex-public`，私树`../private-queue`，07:02 UTC宿主更换后旧本地字节丢失，双仓已重克隆/真pull；按原Actions ID恢复所需完整场到`/tmp/held10-605683e0-artifacts/`，未取回者不得冒路径仍可用。
@@ -54,6 +54,6 @@ mixed15/M64 新诊断：[完整计数](notes/2026-11-30-605683e0-mixed15-m64-mes
 
 ## 当前继续
 
-1. q20原同Cauchy外领已实测4种RK及默认根起点可修，仍未全尾；见[完整回执](notes/2026-11-30-605683e0-q20-full-cut-inward.md)。满24H空间BVP已真接受53/1152段（2592行2.680159108874146e−10），全54×48态SHA f89b074e…；54默认guard失败，[空间回执](notes/2026-11-30-605683e0-q20-spatial-first.md)已登记。新`couple_spatial.py`把53真DN的全部74×24导数、完整短域audit接原完整固定前缀，临时内Robin清楚标识，尚非1152全尾。并行细格幅值延拓已真到.055（artifact15353819032、残差5.544874746472951e−10，全场SHA5e5c10d7…），继续全幅/新切口与真实seam。
+1. 原满幅53/1152场（2592行2.680159108874146e−10、历史SHA f89b074e…）在宿主更换后由原源码恢复，每次真接受立刻远存。新[双真场入口](notes/2026-11-30-605683e0-q20-two-field-continuation.md)随后并行53真DN/原完整前缀联解，以及同一g的满幅53外场+.03全1153内场的48行接口续接。临时附加项到λ=1必须完全消失，再另起原stock核心独立核全部55344行、全DN/audit，未返回前无新通过。原细格幅值延拓已真到.055（15353819032，残差5.544874746472951e−10，完整SHA5e5c10d7…），仍继续。
 2. G/λ接最新完整pre-J，保原BC/RMS/metric、升模/缩步和最终DN/fixed控制流。拿到更高原场则优先续它；字段不存在不冒保留。
 3. 全尾/深领/帽共享Cartesian两jet后冻结最终g/t域，付全域全时几何、metric、精化和网格。未完成不标完成、不以条件窗口或阶段报告收尾。

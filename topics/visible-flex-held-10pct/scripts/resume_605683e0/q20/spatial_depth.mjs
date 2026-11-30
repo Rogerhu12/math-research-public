@@ -102,6 +102,7 @@ export function runSpatial(dn,zero,cfg,H,limit,out,budget,restartFile,restartHas
     const slim={...accepted,cutJets:{meanSlope:jets.meanSlope,minLeading:jets.minLeading,minD:jets.minD}};
     writeEvent(slim);
     active=depth;field=sol.states;
+    if(process.env.Q20_RETURN_AT_ACCEPTED&&active===Number(process.env.Q20_RETURN_AT_ACCEPTED))break;
     increment=Math.min(increment*2,Math.max(cfg.shootingParts,64));
   }
   const status={event:'spatial_depth_return',accepted_depth:active,full_depth:full,scale:1,all_original_far_rows:active===full,

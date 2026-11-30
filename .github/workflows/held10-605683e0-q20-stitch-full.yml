@@ -1,0 +1,282 @@
+name: Held10 q20 rebuild the full-height field and solve two physical branches
+'on':
+  push:
+    branches:
+    - main
+    paths:
+    - .github/workflows/held10-605683e0-q20-stitch-full.yml
+    - topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/stitch_cold.cjs
+  workflow_dispatch:
+    inputs:
+      seed_b64:
+        description: Complete gzip checkpoint from an accepted local spatial depth
+        required: false
+        type: string
+      source_run:
+        description: Run containing the named complete spatial checkpoint artifact
+        required: false
+        type: string
+      source_artifact:
+        description: Artifact ID containing seed.json.gz, for direct Actions restart
+        required: false
+        type: string
+      seed_sha256:
+        description: SHA256 from the original accepted event
+        required: false
+        type: string
+      restart_run:
+        description: Previous complete interface restart_run
+        required: false
+        type: string
+      restart_artifact:
+        description: Previous complete interface restart_artifact
+        required: false
+        type: string
+      restart_sha:
+        description: Previous complete interface restart_sha
+        required: false
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-605683e0-q20-stitch-full
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    if: github.event_name == 'push' || (inputs.source_artifact == '' && inputs.seed_b64 == '')
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: e272eb263c21ed53e2a17788904c6e512cb69fdf
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    outputs:
+      sha: '${{ steps.seed.outputs.sha }}'
+      artifact: '${{ steps.backup.outputs.artifact-id }}'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct
+        fetch-depth: 1
+        persist-credentials: false
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Restore numerical dependencies and published source revisions
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0
+        npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20-sdk" @actions/artifact@2.3.2
+        python - <<'PY'
+        import json, os, subprocess
+        from pathlib import Path
+        scripts=Path(os.environ['TOPIC'])/'scripts'
+        manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                   scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+        for rev in sorted(revs | {os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+        PY
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+        git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+    - name: Recover the original complete accepted and terminal physical fields
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15328869956'
+        run-id: 46289401719
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/q20-input
+    - name: Rebuild each true spatial anchor and exit at the first accepted 53
+      uses: actions/github-script@v8
+      with:
+        script: |-
+          const f=require('node:path').join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20/stitch_cold.cjs');
+          await new Promise((resolve,reject)=>{
+            const p=require('node:child_process').spawn(process.execPath,[f],{stdio:'inherit'});
+            p.on('error',reject);p.on('close',code=>code===0?resolve():reject(new Error('Scientific process exit '+code)));
+          });
+      id: seed
+      timeout-minutes: 45
+    - name: Preserve the complete starter for both branches
+      uses: actions/upload-artifact@v4
+      with:
+        name: held10-cold-53-starter-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/rebuilt-53'
+        retention-days: 7
+        if-no-files-found: error
+      id: backup
+    - name: Read final project rules
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-rules-heads.txt"
+    - name: Back up every finite accepted field and the pending iteration
+      uses: actions/upload-artifact@v4
+      with:
+        name: held10-cold-physical-fields-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/cold36/*.json*
+          ${{ runner.temp }}/cold53/*.json*
+          ${{ runner.temp }}/q20-rules-heads.txt
+        retention-days: 7
+        if-no-files-found: warn
+      if: always()
+  branches:
+    needs: rebuild
+    if: always() && (needs.rebuild.result == 'success' || needs.rebuild.result == 'skipped')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        mode:
+        - prefix
+        - stitch
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: e272eb263c21ed53e2a17788904c6e512cb69fdf
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct
+        fetch-depth: 1
+        persist-credentials: false
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Restore numerical dependencies and published source revisions
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0
+        npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/q20-sdk" @actions/artifact@2.3.2
+        python - <<'PY'
+        import json, os, subprocess
+        from pathlib import Path
+        scripts=Path(os.environ['TOPIC'])/'scripts'
+        manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                   scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+        for rev in sorted(revs | {os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+        PY
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+        git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+    - name: Recover the original complete accepted and terminal physical fields
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15328869956'
+        run-id: 46289401719
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/q20-input
+    - name: Download the full unforced outer field
+      if: needs.rebuild.result == 'success' || inputs.source_artifact != ''
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '${{ needs.rebuild.outputs.artifact || inputs.source_artifact }}'
+        run-id: '${{ inputs.source_run || github.run_id }}'
+        github-token: '${{ github.token }}'
+        merge-multiple: true
+        path: '${{ runner.temp }}/outer-field'
+    - name: Check the full outer field and its SHA
+      env:
+        REBUILT_SHA: '${{ needs.rebuild.outputs.sha }}'
+        EXPECTED_SHA: '${{ inputs.seed_sha256 }}'
+        INLINE_SEED: '${{ inputs.seed_b64 }}'
+        REQUESTED_RUN: '${{ inputs.source_run }}'
+        REQUESTED_ARTIFACT: '${{ inputs.source_artifact }}'
+        RESTART_RUN: '${{ inputs.restart_run }}'
+        RESTART_ART: '${{ inputs.restart_artifact }}'
+        RESTART_SHA: '${{ inputs.restart_sha }}'
+      run: |-
+        python - <<'PY'
+        import base64,hashlib,os,re
+        from pathlib import Path
+        e=os.environ;dest=Path(e['RUNNER_TEMP'])/'outer-field/seed.json.gz'
+        if e['INLINE_SEED']:
+            if e['REQUESTED_RUN'] or e['REQUESTED_ARTIFACT']:raise ValueError('Choose one outer-seed transport')
+            dest.parent.mkdir(exist_ok=True);dest.write_bytes(base64.b64decode(e['INLINE_SEED'],validate=True))
+        if bool(e['REQUESTED_RUN'])!=bool(e['REQUESTED_ARTIFACT']):raise ValueError('Incomplete outer artifact')
+        sha=e['REBUILT_SHA'] or e['EXPECTED_SHA']
+        if not re.fullmatch('[0-9a-f]{64}',sha) or hashlib.sha256(dest.read_bytes()).hexdigest()!=sha:raise ValueError('Different outer field')
+        r=[e[k] for k in ('RESTART_RUN','RESTART_ART','RESTART_SHA')]
+        if any(r) and not(r[0].isdecimal() and r[1].isdecimal() and re.fullmatch('[0-9a-f]{64}',r[2])):raise ValueError('Incomplete interface restart')
+        with open(e['GITHUB_ENV'],'a') as f:f.write('Q20_SPATIAL_SEED='+str(dest)+'\nQ20_SPATIAL_SHA='+sha+'\nQ20_RESTART_SHA='+r[2]+'\n')
+        PY
+    - name: Download the original true .03 full-depth field
+      if: matrix.mode == 'stitch'
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15352749665'
+        run-id: 46366984180
+        github-token: '${{ github.token }}'
+        merge-multiple: true
+        path: '${{ runner.temp }}/stitch-inner'
+    - name: Restore a previous accepted interface level
+      if: matrix.mode == 'stitch' && inputs.restart_artifact != ''
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '${{ inputs.restart_artifact }}'
+        run-id: '${{ inputs.restart_run }}'
+        github-token: '${{ github.token }}'
+        merge-multiple: true
+        path: '${{ runner.temp }}/stitch-restart'
+    - name: Couple the original fixed prefix to its true shortened physical DN
+      uses: actions/github-script@v8
+      with:
+        script: |-
+          const f=require('node:path').join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20/live.cjs');
+          await new Promise((resolve,reject)=>{
+            const p=require('node:child_process').spawn(process.execPath,[f],{stdio:'inherit'});
+            p.on('error',reject);p.on('close',code=>code===0?resolve():reject(new Error('Scientific process exit '+code)));
+          });
+      if: matrix.mode == 'prefix'
+    - name: Continue the single 48-row interface on all original 55344 rows
+      uses: actions/github-script@v8
+      with:
+        script: |-
+          const f=require('node:path').join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20/stitch_live.cjs');
+          await new Promise((resolve,reject)=>{
+            const p=require('node:child_process').spawn(process.execPath,[f],{stdio:'inherit'});
+            p.on('error',reject);p.on('close',code=>code===0?resolve():reject(new Error('Scientific process exit '+code)));
+          });
+      if: matrix.mode == 'stitch'
+    - name: Read final project rules
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD >> "$RUNNER_TEMP/q20-rules-heads.txt"
+    - name: Preserve full scientific returns and the latest complete iterate
+      uses: actions/upload-artifact@v4
+      with:
+        name: held10-q20-two-field-${{ matrix.mode }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/q20-next/actual/
+          ${{ runner.temp }}/q20-next/*.json
+          ${{ runner.temp }}/stitch/*.json*
+          ${{ runner.temp }}/outer-field/seed.json.gz
+          ${{ runner.temp }}/q20-rules-heads.txt
+        retention-days: 7
+        if-no-files-found: warn
+      if: always()
