@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原射影三除法域、实际 Tate 连通线和完整候选标记迹（已证明；来源札记）**：[原射影三线/临界迹札记](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)由四根Σ ε_iα_i（∏ε=1）自足付H₂恰为固定A_d的射影3除法域；切线k_(i,p)在同pW→O位同首−1/(2t_R)，唯一孤立(+++)线正是原F的Tate μ₃。旋转六尖的首项−1/(ζ^(−i)t)、ζ^(−i)t、1均当地pth，无漏2/3常数。实际变分P_i与六标记H_j给Σn_iH_j=3b_j(1−l_i/l_j)，但全ζ/α尺度、C₄和ι投影后，对角与两个primitive12的明确第p+1标记迹全相消；不是整个高阶Hilbert源计算，也不从单交叉非零排τ0或余标量。
+
 - **规范 Cartier 系数的 raw 高阶稳定性与完整节点留数界（已证明；来源札记）**：[raw Cartier/节点札记](notes/2026-11-30-original-raw-Cartier-coefficient-and-node-residue-bound.md)在原R_full先由finite-flat唯一degree<p代表和Q=0的整个scheme得a♯∈yR_full。跨Weil支γ1/ĉ0共同为κIg，齐次初始形在C=c0不恒零把径向精度提升成a♯/y−κIg∈m^N，N=(p−1)(p²−1)。真实node zw=varpi^t仅需m→(z,w,varpi)，全部整dualizing系数保留；第j项留数阶≥Nj/2−e v_p(j)>Mraw=2(m²+2e0+1)，e0=m(p+1)=e/2。因此这个规范比值不进入原fixed-P的完整下一p窗口；Poincaré off-kernel代表/一般Ω及pλ差仍未被删除。
 
 - **原有界七次原函数与固定十三阶Lamé核（已证明；来源札记）**：[原固定十三阶Lamé札记](notes/2026-11-30-original-fixed-thirteen-order-Lame-kernel.md)把同一A=αU^m的q≥7精确读成A∈D⁷S_(p−7),χ；Artin最高项与apolar配对给ker(L⁶D)，等价于(D²−30U)(D²−20U)(D²−12U)(D²−6U)(D²−2U)D³的指定字符核。整个核为D^(p−4)α²与C_hD^(p−7)α²两条，中央值准确是−I₂/2、20c^(p+1)I₂/(120δ³)+I₅/120。全部pth修正与尺度付清后，两个读数仍回到原左右Dixon谱，不是新的独立障碍；有界第一原函数在β0的固定单位与α0零槽另有真归一，但未排q≥7。

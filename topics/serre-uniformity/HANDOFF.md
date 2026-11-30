@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：3ca446f6621bad9c5869f1e756ededc2c8a13b26**（2026-11-30 01:02:12 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：892de65aa3fa0d310d50cbd61cba4b4bbb29363b**（2026-11-30 01:08:56 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-raw-Cartier-node.md)、[完整open前态](open-archive-2026-11-30-before-raw-Cartier-node.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-three-line-critical-trace.md)、[完整open前态](open-archive-2026-11-30-before-three-line-critical-trace.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -18,9 +18,9 @@ R1388–1429全部原混合Frey/细6负号、Heis/Bloch、全商Selmer/Sha、Run
 
 R1433已排四M_d原同指标c12=0，c0/所有对数任意；单根的有限正深2p n最终消失、负质量≥2logZ与David矛盾。R1434对gcd(r,6)=1的变化指标付c12(r,p)=0⇒r≫p√log(2P⁻r)，r≤p²更r²≫p²log(2P⁻Z)；两相位比真单位/Baker实付，p位扣一、无需惰性。全证明沿本轮前态，无r上界。
 
-R1435同W=−Q−πR、S=φhatW的混合f六尖，精确(1−f)^6=16 f³μ²/λ；全坏位及固定Std⊗κ线给a≠0。每原ℓ同位3a[g0]−c[λ*]=4[2]，仅二次换位使pW→O而保L位，原t消给3c_j[U_j]−4c[λ*]=16[2]−9[3]。全部有限对数/标记沿原文。
+R1435–36的共同W、混合六尖f、全坏位、非零a与真实2^16/3^9耦合逐字沿本轮前态。原F[p]prime-to-p像使Tate q_T/j为Qℓpth；jt⁶首1给同tpth，c_jU_j=−3[3]、cλ*=cμ*=−4[2]，Norm2/3/4/24保。由a≠0所有g_j在每原ℓ全部L位pth，固定rank2格给真p² Kummer扩张全Z split。c0零另给3在Qℓpth及U1/U2全位pth；无违反分裂的原素因子，不能用密度排空。
 
-R1436以原F[p]的prime-to-p像使真实Tate序列split，q_T、j在Qℓ为pth。共同t盘j t6首常数恰1，故t当地pth；所有c_j[U_j]=−3[3]、c[λ*]=c[μ*]=−4[2]。消a后g0/g1/g2在每原ℓ的全部L位同时pth；固定rank2格给L(ζp,g_j^(1/p))/Lζp真p²且全Z分裂。c0零更使3在Qℓpth及U1/U2全位pth。保Norm2/3/4/24、零自动读取；不从分裂密度宣布排空。
+[原射影三线/临界迹札记](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)由四根Σ ε_iα_i（∏ε=1）自足付H₂恰为固定A_d的射影3除法域；切线k_(i,p)在同pW→O位同首−1/(2t_R)，唯一孤立(+++)线正是原F的Tate μ₃。旋转六尖的首项−1/(ζ^(−i)t)、ζ^(−i)t、1均当地pth，无漏2/3常数。实际变分P_i与六标记H_j给Σn_iH_j=3b_j(1−l_i/l_j)，但全ζ/α尺度、C₄和ι投影后，对角与两个primitive12的明确第p+1标记迹全相消；不是整个高阶Hilbert源计算，也不从单交叉非零排τ0或余标量。
 
 ## O1：原两系数
 

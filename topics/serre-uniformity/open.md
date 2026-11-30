@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-raw-Cartier-node.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-30-before-three-line-critical-trace.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -20,8 +20,7 @@ R1411连通真细模6p/双CM尖与原S允许Runge但统一小高度未付。R141
 
 R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保同q双CM、A[p]标量及ord G>r^(2−η)，仅环类全split。R1420同指标c1取β=(p+ζ₃)/√−3零纤维，u=(p²−p+1)/3的本原质量≫p²/loglogp；同q双范数/六单位迫q≳p³及两CM射线全split、线/q≫p/(√logp loglogp)。都未给原分母相反质量界；所有坏位/原始扣除在全文，不能用Chebotarev密度替代。
 
-[R1424](results/R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)：在四域同指标原i的modp²首伴随差上取Tr(JC)，得满反圆分χ:G_K→Fp，导子恰N O_K、N=radZ，p/d全为零。每个原分母真实Tate指数6p v_qZ及同一Weil乘子给非零惯性6v_qZ·N_A(v)；真模六迹把全部小范数理想核扩大至9p²/4。原始理想射线注入及自适应停止/小范数尾给liminf logN·loglogp/log²p≥2，也把旧Gaussian R158最小支撑常数1改2；不把四域height搬给Gaussian。对同一标量邻q，χ(Frob)=−4db/λ·N(k)/(N(h)−N(k))准确读CM双陪集，AC.6等于原radZ全部位的物理惯性权×p次剩余指数和，方向/符号/两K位保全。p²仍标量时q≥dp⁴/4且无轨区分，未证明其质量小。新的相反根基界或同一射线取值约束仍待。
-
+[R1424](results/R1424-original-denominator-adjoint-character-and-CM-marking-readouts.md)的原反圆分χ、导子恰radZ、真实Tate权6vℓZ·N_A(v)、小范数理想全核至9p²/4和liminf logN·loglogp/log²p≥2逐字沿本轮前态。原邻χ/Frob双陪集与AC.6仍按同位物理权读取；p²标量q≥dp⁴/4支及相反N界未付，不从方程数代EDS质量。
 
 [R1426](results/R1426-original-full-adjoint-ray-and-same-generator-local-constraints.md)：四固定参考D=Q(A[p])^sc，导子(p)、唯一p位。DFG仅排固定有限p，strict W Selmer0及flat比较付唯一dual线/locp非零，e_(ε+W)Cl(D)/p0。原C_D满sl₂、导子恰N、p/d局部0；(α_Q)=Q^ẽb^p准确主化，C_Q=Σ_N w_l(α)L_vl，α在p的范数Fermat值给原CM S，真四维(C,S)独立。实际邻C²=−SχI，χ0 iff C0；S0另须C0，允许集1+p(p−1)²仅为局部约束，不作EDS密度。Q|N以有理一致化元读α°，tame关系modp³给Σw_l(α°)[v_l,v_Q]v_l+S Jv_Q=(NQ−1)v_Q/(2p)，整数先除p。固定A的p线商判别式U由Kato归一及(5)Robert/Gras真生成W对偶，保全部位支撑正交；原F代替单杯配恰相消。继续p²标量支上同i的p+1判别式阵列及其真实高度/质量，尚无相反界。
 
@@ -38,6 +37,8 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 [R1435](results/R1435-original-mixed-six-isogeny-units-and-same-prime-coupling.md)付共同六同源f、精确16函数桥、全坏位、唯一非零混合a和同位两纯标量2^16/3^9联锁；完整MJ1–9沿本轮前态。c0/c12/三同源c保持独立，a1只迫椭圆二位零；同三根有限对数保逆Frob与ℓ4。
 
 [R1436](results/R1436-original-Tate-parameter-and-splitting-of-the-fixed-mixed-unit-packet.md)在同四M_d、B_p=Z^p的全部原ℓ|Z上，用F[p]≅A_d[p]的prime-to-p局部像使真实Tate序列split；q_T与j都在Qℓ为pth，≤2扩域由Norm下传。共同W盘的精确常数j t^6≡−1728/(2π)^6=1给t当地pth。于是同位c0U0=c12U1=c12U2=−3[3]、cλ*=cμ*=−4[2]；小域Norm注入保。结合R1435和a≠0，固定混合g0,g1,g2在每个原ℓ的全部L位均pth，真rank2 Kummer扩张L(ζp,g_j^(1/p))/Lζp次数p²且全部Z素位split。c0=0额外3∈Qℓ^p及U1/U2全位pth。所用新固定Std⊗κ包与旧变化full-p权积/纯Std包不同；未给违反分裂的原素因子，余标量和一般r仍待。
+
+[原射影三线/临界迹札记](notes/2026-11-30-original-projective-three-torsion-line-and-six-marked-critical-trace.md)由四根Σ ε_iα_i（∏ε=1）自足付H₂恰为固定A_d的射影3除法域；切线k_(i,p)在同pW→O位同首−1/(2t_R)，唯一孤立(+++)线正是原F的Tate μ₃。旋转六尖的首项−1/(ζ^(−i)t)、ζ^(−i)t、1均当地pth，无漏2/3常数。实际变分P_i与六标记H_j给Σn_iH_j=3b_j(1−l_i/l_j)，但全ζ/α尺度、C₄和ι投影后，对角与两个primitive12的明确第p+1标记迹全相消；不是整个高阶Hilbert源计算，也不从单交叉非零排τ0或余标量。
 
 ## O1：原两jet及真实p进位
 
