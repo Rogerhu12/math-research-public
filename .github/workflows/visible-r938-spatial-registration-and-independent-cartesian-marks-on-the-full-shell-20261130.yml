@@ -1,0 +1,77 @@
+name: R938 true pose blend and independent finite Cartesian steps on the same whole shell
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/request-r938-spatial-registration-and-independent-cartesian-marks-on-the-full-shell-20261130.json'
+      - '.github/workflows/visible-r938-spatial-registration-and-independent-cartesian-marks-on-the-full-shell-20261130.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 115
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONINTMAXSTRDIGITS: '0'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/results/R938-pointwise-Gauss-and-two-integral-Codazzi-equations-on-the-measured-ray.md
+            /topics/visible-flex-new-mechanism/results/R938-angular-connection-error-and-the-registered-Cartesian-metric.md
+            /topics/visible-flex-new-mechanism/results/R938-finite-Cartesian-corrections-at-registered-marks-of-the-whole-bridge.md
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/request-r929-immediate-joint-search-on-the-broad-shoulders-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r938-spatial-registration-and-independent-cartesian-marks-on-the-full-shell-20261130.json
+            /.github/workflows/visible-r938-whole-shell-with-two-registered-meridian-fields-20261129.yml
+            /.github/workflows/visible-r938-spatial-registration-and-independent-cartesian-marks-on-the-full-shell-20261130.yml
+            /.github/workflows/visible-r931-bounded-coordinate-whole-shell-descent-20261129.yml
+            /.github/workflows/visible-r931-direct-signed-arch-physical-solve-20261129.yml
+            /topics/visible-flex-new-mechanism/computations/request-r931-direct-signed-arch-physical-solve-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r931-whole-alternating-arches-and-complete-joint-search-schedule-20261129.json
+            /topics/visible-flex-new-mechanism/notes/2026-11-29-r931-direct-whole-bridge-seed-and-minimal-continuation.md
+            /topics/visible-flex-new-mechanism/computations/r893-completed-r884-and-original-r879-active-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r895-complete-R893-finite-material-and-stationary-world-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r893-actual144-entire-static-shell-and-moving-material-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r879-completed-R861-R864-and-R877-true-material-provider-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r879-actual106-whole-positive-clock-original-return-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r857-actual29-complete-native-two-axes-and-whole-position-20261129.json
+            /topics/visible-flex-new-mechanism/computations/request-r931-first-public-ninety-exact-controls-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r931-public-ninety-controls-exact-rational-inputs-20261129.json
+            /topics/visible-flex-new-mechanism/computations/r931-first-public90-complete-exact-certificate-20261129.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the finite shell runtime
+        run: |
+          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0
+      - name: Fetch the small R851 control net and the R858 Fourier source
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r858_receive_the_completed_Enneper_compact.py --request topics/visible-flex-new-mechanism/computations/request-r929-immediate-joint-search-on-the-broad-shoulders-20261129.json
+          PYTHONPATH=topics/visible-flex-new-mechanism/scripts/ python -c 'import json,sys; from r861_read_completed_normal_geodesic_parent import extract_r858; extract_r858(json.load(open(sys.argv[1])))' topics/visible-flex-new-mechanism/computations/request-r929-immediate-joint-search-on-the-broad-shoulders-20261129.json
+      - name: Read selected original coordinates, material radii and the public 90-control result
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r931_direct_registered_world_from_selected_checkpoints.py --request topics/visible-flex-new-mechanism/computations/request-r938-spatial-registration-and-independent-cartesian-marks-on-the-full-shell-20261130.json
+          python topics/visible-flex-new-mechanism/scripts/r931_receive_official_control_table_and_first_public_costs.py --request r931-alternating-arch-whole-state/effective-request.json
+      - name: Measure signed physical steps against both full models and both marked meshes
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r938_spatial_registration_and_independent_mark_corrections_on_the_whole_shell.py --request r931-alternating-arch-whole-state/effective-request.json --config topics/visible-flex-new-mechanism/computations/r931-whole-alternating-arches-and-complete-joint-search-schedule-20261129.json
+      - name: Keep the registered shape, proposals, full-shell measurements and frontier
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r938-transverse-pose-whole-shell-${{ github.run_id }}
+          path: r938-transverse-and-pose-whole/
+          if-no-files-found: warn
+          retention-days: 30
