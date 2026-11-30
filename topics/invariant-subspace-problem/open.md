@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-unit211-true-projection-Hankel-3902-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-u-alpha-zero-linear-head-3903-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -20,7 +20,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 当前依次处理：
 
-1. rankH4余211/1⁴；n0/D³4/e4闭，3900三邻uα0、3901零点PN两图及3899六源冻结边界保索引。[unit211真E投影Hankel](results/R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md)：固定n=K⁻¹(aA²aBaCaZ)；e1保U(R)平方零修正，由α6NormF·Θ=−Λ³m6π²付Θunit；e2原P/N给完整H2核三递推Θ0与二阶子式unit，重根不删。续固定K真实位置和梯度、三邻uα0同m节点、2+2两零差活动节点；Q(E)≠0及跨层厚度仍保。
+1. rankH4余211/1⁴；已闭n0/D³4/e4及3901PN/3902Hankel保索引，3899六源尾冻。[uα0整线性头ℓunit](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-alpha-zero-linear-head-unit-and-whole-recovery.md)：原ℓ0/PD/ND付头零f，再真回F4/H9；显示模7互素短除/13阶伴随返1，全厚度付ℓ。b=−ℓ0/ℓ保同β首一二次，f/共轭ℓ/Normℓ不泛付。下一新整12来源只实际ℓ幂清分母，保未知纯n头；2+2两零差节点及unit211两剩余接触真实位置继续。
 2. rankH5全部七种单位长度五分拆仍开。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 

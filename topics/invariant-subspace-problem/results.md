@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **纯证明／整个uα0原mean一次头为单位及唯一恢复** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-alpha-zero-linear-head-unit-and-whole-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-sum-one-alpha-zero-linear-head-unit-and-whole-recovery.md)：头零原组合付f(d+nt)=4d−B与t0，真实PD/ND/ℓ差商返固定F4/H9；模7显示两次短除终端2，13阶整数Sylvester adj给普通1。整uα0付ℓ，b=−ℓ0/ℓ唯一；仍保同β二次/全部节点，禁将共轭ℓ、Normℓ或中间f泛付。bf4a8344/8569B/SHAd99dbe5a，0程序，不称整图排空。
+
 - **纯证明／unit211真实单位点投影的Hankel接触约束** — [R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md](results/R150-appendix-unit211-one-four-true-unit-point-projection-quartic-Hankel-contact-separation.md)：从完整confluent五列取n=K⁻¹coef(aA²aBaCaZ)，mi=n(i+1)−rni、Θ=det(m(i+j))，含R∞/二元协变。e1保真实ρ²0，整étale三次给α⁶Norm(F)Θ=−Λ³m⁶π²，故Θunit；e2原P/N给完整H2核递推，Θ0且适配2阶子式unit，重根/cusp/全部nil保。仅精确层约束不宣排空/跨层拆分；ed6ce1/15491B/SHA69427063，0数学执行。
 
 - **纯证明／唯一2+2原零点切向差全局单位与完整PN两图** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-node-tangent-difference-unit-and-two-root-original-PN-model.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-zero-node-tangent-difference-unit-and-two-root-original-PN-model.md)：不引用3830局部Ui差；原两块四次幂身份与真Ew/J0给固定7次普通链返旧单位(vAvC)^7，故E=Aξ²−By²真unit、仅(ξ,y)=1。明列完整N四基矩阵，真零点四原理想双向为J0/LP/qy/LN；free2保全部根、ζ0及交换ζ′0，两头同零不删。12次必要式和二列Fitting仅述该子系统；纯稿2f9ea5/16022B/SHAfd8e5840，0执行，六源失败尾不续。
