@@ -135,3 +135,5 @@
 - [R1095 同一经线射击贯穿四guard各自两侧完整斜率过渡](R1095-one-meridian-shoot-crosses-both-complete-slope-transitions-at-each-of-four-physical-guards.md)：同场全轴侧已证；真平接头出射不匹配仍需更改。
 
 - [R1097 Common far-field rotation closes all saturated returns and leaves one mixed row on four slots](R1097-a-common-far-field-rotation-closes-all-saturated-returns-and-leaves-one-mixed-row-on-four-slots.md)：新同实体全期几何与两对角精确，唯一混合行未达。
+
+- [R1098 Four marked boundary traces violate the positive-tolerance covariance bound](R1098-the-four-marked-boundary-traces-of-one-slot-violate-the-positive-tolerance-covariance-bound.md)：同一真实槽四边在1e−6亦不相容；继续新真实边界。
