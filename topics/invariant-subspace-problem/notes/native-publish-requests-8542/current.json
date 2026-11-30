@@ -24,7 +24,7 @@
     "4128新唯一FIRST事前完整登记：source73fd30f5dd07945fdf0a19e12b7a55ad0aacca00 34082B/954换行 SHA256 4e6c71580ab7b772c7b7ce6196f68160e35fa33134ca52504a331cfb957c7416；input1fffc20af52321e50c39cb48918c245433ea635f 27828B/851换行 SHA256 eb36feb23066357626cb4fd31a3f15c9c4799bad23fb1bb75d85e00a7757751f。此前0数学执行/import/AST/pilot；通用755084九段逐字对照仅已披露描述键变更，未复制旧输入/执行循环。",
     "root全文954/851行，geometry全文并回e007完整/e75f §§1–7/6823 §§1–6独审。手核PB/EB两次恢复、PB对B/m−B普通付款、PC/EC的58hm、八差全部N1费、同ξ=wε和真实D/trace/v³v²尺度；完整N2自项与混合项保。规范RAW机器返与未规范物理普通证明分层准确，没有未知头物理逆。",
     "全十五实际值先成；固定七序[2,4,7,8,9,12,14]始终15普通标签，gcd1后仍扫余源。唯一S^deggcd一次，gcd0或余式非零仅未解决；成功才正乘实际系数分母LCM回QQ[m,d]并全15DEN/RAW核，严格只五纯m旧支持剥除。unknown m全零纤维/原m保，非FN/FP替换，不重复132必要界，不续4123冻结PID尾。",
-    "唯一调用ISP-8542-20261130-unit311-one-base-full15-fixed7-Sdeg-4128-first；Python3.12.14/python-flint0.9.0，单START总120s/RLIMIT_AS1GiB/外135s含所有import、输入形成、运算与输出。由已审原生工作流先实际pull/rebase和两README差异检查，再准确主登记和同SHA唯一执行；任何不返回阶段另据实记录，不换算法/资源/目标重跑。4127已push3b618adbf27a55b3158af6dd7a8b3180e1619191，最新原pull/read f159d32c85b4a0256b3a48c044e9bd5761738bf5，两README未变；当前ISP仍开。"
+    "唯一调用ISP-8542-20261130-unit311-one-base-full15-fixed7-Sdeg-4128-first；Python3.12.14/python-flint0.9.0，单START总120s/RLIMIT_AS1GiB/外135s含所有import、输入形成、运算与输出。由已审原生工作流先实际pull/rebase和两README差异检查，再准确主登记和同SHA唯一执行；任何不返回阶段另据实记录，不换算法/资源/目标重跑。4127已push3b618adbf27a55b3158af6dd7a8b3180e1619191，最新原pull/read f159d32c85b4a0256b3a48c044e9bd5761738bf5，两README未变；当前ISP仍开。 首次发布预检run46516609824/job142193797762仅因旧log99824B追加后触100KB失败，尚未commit/push；Python/依赖/数学步骤均skipped、数学0。完整旧log归档后原封重派发布，同源同输入同唯一调用，无数学重跑。预检实际pull/read cfdc7ac0bc692e5b6834752fad38ff0cc618728c，两README未变，全部回执另存。"
   ],
   "files": [
     {
@@ -36,6 +36,10 @@
       "path": "topics/invariant-subspace-problem/notes/r150-311-one-base-edge-zero-two-parameter-full15-fixed7-first-8542-input.md",
       "blob": "1fffc20af52321e50c39cb48918c245433ea635f",
       "sha256": "eb36feb23066357626cb4fd31a3f15c9c4799bad23fb1bb75d85e00a7757751f"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-unit311-full15-fixed7-FIRST-publication-preflight-8542.json",
+      "content": "{\n  \"kind\": \"publication-preflight-failure-before-any-mathematics\",\n  \"number\": 4128,\n  \"runId\": 46516609824,\n  \"jobId\": 142193797762,\n  \"attempt\": 1,\n  \"helperPin\": \"11373945e99a4a434be4ae7cd1bab1d38211403d\",\n  \"errorUTC\": \"2026-11-30T21:25:44.1113908Z\",\n  \"error\": \"RuntimeError: Markdown 100KB\",\n  \"stage\": \"native publication write; before git add/commit/push\",\n  \"lastConfirmedLargestMarkdown\": {\n    \"path\": \"topics/invariant-subspace-problem/log.md\",\n    \"bytes\": 99824,\n    \"mainCommit\": \"3b618adbf27a55b3158af6dd7a8b3180e1619191\"\n  },\n  \"actualPull\": {\n    \"session\": \"Astra-ISP-8542378f-20261127\",\n    \"kind\": \"actual-actions-publication-git-pull-rebase\",\n    \"before\": \"cfdc7ac0bc692e5b6834752fad38ff0cc618728c\",\n    \"after\": \"cfdc7ac0bc692e5b6834752fad38ff0cc618728c\",\n    \"afterLocalHead\": \"cfdc7ac0bc692e5b6834752fad38ff0cc618728c\",\n    \"utc\": \"2026-11-30T21:25:43.342167+00:00\",\n    \"rules\": {\n      \"README.md\": \"99c5ad8d06e939e6cfbbab1afdeffa5463f15f18\",\n      \"topics/invariant-subspace-problem/README.md\": \"5fbd905291dd044c88d35bd9c07ac0e586ff795a\"\n    },\n    \"rulesUnchanged\": true,\n    \"partialCloneFilter\": \"blob:none\",\n    \"actionsRunId\": \"46516609824\",\n    \"actionsRunAttempt\": \"1\",\n    \"publisherPin\": \"11373945e99a4a434be4ae7cd1bab1d38211403d\"\n  },\n  \"mathematicalExecutions\": 0,\n  \"mathSteps\": [\n    {\n      \"name\": \"Python setup\",\n      \"status\": \"skipped\"\n    },\n    {\n      \"name\": \"pinned dependency installation\",\n      \"status\": \"skipped\"\n    },\n    {\n      \"name\": \"published-source first invocation\",\n      \"status\": \"skipped\"\n    },\n    {\n      \"name\": \"mathematical output receipt\",\n      \"status\": \"skipped\"\n    }\n  ],\n  \"fix\": \"archive complete previous log and preserve its last ten dated blocks; source/input/target/order/budget/invocation unchanged\"\n}\n"
     }
   ],
   "firstRun": {
@@ -43,5 +47,6 @@
     "invocation": "ISP-8542-20261130-unit311-one-base-full15-fixed7-Sdeg-4128-first",
     "sourceSha256": "4e6c71580ab7b772c7b7ce6196f68160e35fa33134ca52504a331cfb957c7416",
     "inputSha256": "eb36feb23066357626cb4fd31a3f15c9c4799bad23fb1bb75d85e00a7757751f"
-  }
+  },
+  "archiveLog": "notes/2026-11-30-log-before-unit311-full15-fixed7-FIRST-4128-8542.md"
 }
