@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T11:46:33.385750+00:00在公共Actions临时partial sparse clone真实git pull --rebase至f8c4442b2edf59d4248b7cbf8bf677afa160758f；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T11:46:37.438102+00:00在公共Actions临时partial sparse clone真实git pull --rebase至18f685c6b467f8fcc9379871c819702e795e1dc1；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -39,7 +39,7 @@ root于2026-11-30T11:46:33.385750+00:00在公共Actions临时partial sparse clon
 
 - **140原科学终态。** 原PID2830/exit0，8步接受仍原proximal赢家；全域L=.0003261402500118/U=.005895507790764、220669未决。全部源参/六行真谱/8场身份/与139逐项比较/4原pull完整保[原终态](notes/2026-11-30-run140-six-physical-riesz-rows-and-parabolic-official-terminal.json)，不得重跑或冒新算法改善。
 
-所有已结束原runner的完整规则读取UTC/head保各原终态及[前完整H](https://github.com/Rogerhu12/math-research-public/blob/64ae764bf1613d8018873b1e4089a48e23e26afa/topics/visible-flex-larger-amplitude/HANDOFF.md)的全部历史链；140四次、142三份原读取亦完整保各自终态，活143 marker原位保留。
+所有已结束原runner的完整规则pull UTC/head、原source/argv/PID/科学退出及所有未返范围保各原终态与本次前H全历史链。143/144/145均已自然结束，9枚旧活marker依真原返回移除；146尚为已齐源参的独立后继，未冒科学开跑。
 
 
 
@@ -78,3 +78,5 @@ root于2026-11-30T11:46:33.385750+00:00在公共Actions临时partial sparse clon
 - **R1164。** 原R1160/1162两平移帽实斜材路<6.39、末弦>6.52，整类relative误差>4%。改用R1155真转动帽，两个全角射击分支每条经线原速、全帽6jet返并强C²穿零；新两角行/全reach未付。R1162可复现六jet源同刊，未跑已排的旧端位。
 
 - **R1165新g*。** µ=.000020一次固定；真全闭比较D₀<9.90、全reach≥1、开握径≥2、held>1.990、含反射δE>0，整Gram .016..038。两预弯真空间帽等距，8真负K出口穿全.36裙及2.00/2.85道，exact部分signed .996。五图六jet源同刊；全角空隙/余.85/共同turn未付。
+
+- **R1166。** R1164原两固定x分支各有真实厚度障碍；新3D精确经线回归配中心stop和SO(2)真实横速度转向保全帽/径行，新cap自身付held>1.83，原危险两点距>2、全中心经曲率<.189、半壳真分离。中心双横矩有实统一弧长余量，但全reach与两角行仍欠。

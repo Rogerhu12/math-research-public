@@ -134,3 +134,5 @@ H有内点及diamH、整像Hausdorff保持、含反射Euclidean差和整个闭F0
 **R1156–1162既有完整结论。** 六篇已刊原稿、全部准确量和未付条件逐字保[本次前open](https://github.com/Rogerhu12/math-research-public/blob/cc4d8851b3651e8abdbebd80bd87cf81fe53103a/topics/visible-flex-larger-amplitude/open.md)及其完整源链，不重做；有限jet/局部或频率相关宽带、两个精确行、未量化下降与指定端姿矛盾均不得冒整个同g闭体1ppm。
 
 **R1164。** 原平移两帽所有完整场有实斜材路>4%下界；真正转动两帽已用全角射击使每经线/完整帽6jet回归，新角行和全厚度另付。旧R1162源为可复现中间结果，未启动其已排端位实验。
+
+**R1166。** 新3D中心stop/横速度转向保真帽回归和全部径行，held>1.83、旧两点距>2、全中心经曲率<.189与半壳分离已付；两个中心横矩有严格统一长度余量。全II/全signed reach及两角行须同场求解。

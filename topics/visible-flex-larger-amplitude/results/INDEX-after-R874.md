@@ -349,3 +349,5 @@
 - [R1164 — quantitative cap-pose obstruction and real meridian return](R1164-a-four-percent-obstruction-for-translating-caps-and-two-full-angle-meridian-returns-to-rotating-caps.md)：旧纯平移帽全类>4%，新转动帽经线/六jet真返而角行/全管未付。
 
 - [R1165 — long flat grip and eight exact spatial cap passages on a new thick sphere](R1165-a-long-flat-grip-two-exact-spatial-caps-and-eight-negative-curvature-passages-in-one-thick-sphere.md)：一次g*全reach≥1/held>1.990，两帽与8出口精确；全g未付，完整比较/六jet源保。
+
+- [R1166 — spatial meridian return and central geometric repair](R1166-spatial-meridian-return-with-a-central-stop-repairs-the-diameter-chord-radial-curvature-and-held-witness.md)：held/两旧站/中心经曲率/半壳分离实付，全reach与两角行未付。
