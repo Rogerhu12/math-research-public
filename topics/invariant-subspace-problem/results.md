@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **纯证明／整个 chi=x=0 面由真实 PB/EB 固定七阶伴随普通排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md)。真F4=−(A+1)^3PB、E3=(A+1)^2EB；整系数短除加mod5互素保证固定7×7整数矩阵可逆，伴随回非零常数，完整原误差/厚度下降给1∈(I,chi,x)。仅chi0付x，不改4042 FIRST支持；0数学执行。
+
 - **新 FIRST 登记／整个 chi0 真二变量十五原来源与固定八源普通纯 x 目标** — [R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first-input.md)，[完整源码](notes/R150-unit32-entire-chi-zero-full15-fixed8-true-bivariate-first.py)。完整物理QQ[x,A]分母先支付，七恢复零/八固定扫描、单S^deg、QQ(x)新分母全部清回十五NUM/DEN/RAW/Quad；纯x只剥c。根全文审1009+595行，执行前0次，唯一120s/1GiB/135；实际结果待回。
 
 - **纯证明／HB 单 B 零均值图的完整有序 R/Z 双三次图及真实四位置运输** — [R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md](results/R150-appendix-unit211-single-B-zero-mean-original-R-Z-bicubic-full-ordered-quadratic-atlas-and-four-position-transport.md)。显式Q/L双向普通图、两头单位理想、六次平方环境的四个无提升点和三个全逆图，保全部0/∞及非约化底环；真实K、germ value项、全16P/11N/mean和真C3同点运输。没有排空HB；数学执行0。
