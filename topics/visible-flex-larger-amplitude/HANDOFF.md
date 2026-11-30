@@ -168,7 +168,6 @@ root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clon
 <!--run152-r1193-whole-fixed-metric-cap-and-rim-->152 [实测](notes/run152-r1193-whole-fixed-metric-cap-and-rim-46475288499-1.json) 双README真pull fe4f1d4557dd9d05e149d7f91df33c9e7a302159
 
 - **R1205。** R1205新双可展帽同真实闭体：整reach≥.230/D0<2.29/held>.474/闭握≥.476/E3>0，曲率包不反号且H在内在平上帽；原两对角exact，真S¹流消完整mixed后余U_u²与1−(pC′z)²，全误差<.374而实站log比>.149。完整几何不冒全g；指定终帽的flat闭母线障碍由R1210另审，继续自由帽/新g。
-<!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull efa0a36e2bb31f8924b5418ad9d2f115c25f7590
 
 - **R1210。** R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带上不可exact延拓，允许下帽/整空间壁自由；同任正reach下连误差→0序列亦排。用实际g_j最短路的空间曲率界先取uniform极限，再二差得C¹,¹，不假定g_j导数受控；非量化正floor不冒1ppm。关键帽小开片在握区外，继续释放帽或换真实g。
 
@@ -180,3 +179,4 @@ root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clon
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull be948925d230168619ac946b12a8aab3763bef28
 <!--run153-r1193-whole-fixed-metric-cap-and-rim-->153 [实测](notes/run153-r1193-whole-fixed-metric-cap-and-rim-46484021258-1.json) 双README真pull c9fa14e1b6791fc748b91645f523a3095afdb4e0
 <!--run153-r1193-whole-fixed-metric-joint-cartesian-->153 [实测](notes/run153-r1193-whole-fixed-metric-joint-cartesian-46484021258-1.json) 双README真pull d1dbf3ae5c0766d2e84daffa534152b1194df25a
+<!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull a3224bb4cd028b2f299fbf24cdb5b29868590d84
