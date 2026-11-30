@@ -157,7 +157,7 @@ def integrate(arc,inlet,mode,cap,end,step,nodes):
     chart.terminal=True;chart.direction=-1
     wanted=np.unique(np.r_[0.,end, np.linspace(0,end,nodes+1),
                            np.linspace(0,min(.4,end),max(25,nodes//2)+1),
-                           arc.width if arc.width<end else end])
+                           min(getattr(arc,'width',0.),end)])
     sol=solve_ivp(evo.ode,(0,end),evo.Y0.ravel(),method='DOP853',max_step=step,t_eval=wanted,
                   rtol=1e-9,atol=4e-12,events=[curvature,chart])
     pairs=[(t,y.reshape(n,11)) for t,y in zip(sol.t,sol.y.T)]
