@@ -31,7 +31,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [原真11空间/3图](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md)是两新分支共同父，官档15408949691；旧宏数不是δmat。
 
-六件新源真实恢复全部邻条场，保原B g另走空间系数。另一新分支 **R940B11-once-frozen-true-source-metric-46483652941-and-phase-dependent-closed-sphere-v1** 一次选定真实B11 F0全部诱导三Gram；新增真实周期时间空间场，F0逐点不变，原静帽也可真动，仍保持完整开领。不是原单体相位律改g；R892原量词仍保。[实际run46494160368](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)原g加2空间、新g独支加1，112832352084ns，官档15411849296；末104角η各.23934829145/.62662589142，球缺陷各.013008557/.002832771，均失败。有限材料下界除采样初D约.09787/.09625，不授连续幅度上下界。后继分别从各真末态、真实坏对继续。旧.37未选择提案不转授新分支。
+六件新源真实恢复全部邻条场，保原B g另走空间系数。另一新分支 **R940B11-once-frozen-true-source-metric-46483652941-and-phase-dependent-closed-sphere-v1** 一次选定真实B11 F0全部诱导三Gram；新增真实周期时间空间场，F0逐点不变，原静帽也可真动，仍保持完整开领。不是原单体相位律改g；R892原量词仍保。[实际run46494160368](notes/2026-11-30-r940b-eleven-step-sphere-two-fixed-metrics-and-material-correspondence.md)原g加2空间、新g独支加1，112832352084ns，官档15411849296；末104角η各.23934829145/.62662589142，球缺陷各.013008557/.002832771，均失败。有限材料下界除采样初D约.09787/.09625，不授连续幅度上下界。后继分别从各真末态、真实坏对继续。新三源分别接这两个真末态，作相0恒等的整个闭体单位速弯曲及全XYZ修正；104角真实坏对原标签参与新物理行，末104角×26相。旧.37未选提案不转授新支。
 
 ## R940C：固定宽帽/收腰g，真实19体
 
