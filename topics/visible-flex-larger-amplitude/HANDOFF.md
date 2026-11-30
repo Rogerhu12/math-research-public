@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T11:46:25.573654+00:00在公共Actions临时partial sparse clone真实git pull --rebase至5e5952822c591187e315bacce8376ad9a9752763；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T11:46:29.198941+00:00在公共Actions临时partial sparse clone真实git pull --rebase至40a7ccc38d19ecf99026c9f2b16f05381a087e80；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -74,3 +74,5 @@ root于2026-11-30T11:46:25.573654+00:00在公共Actions临时partial sparse clon
 
 
 - **R1156–1162完整范围。** 上批6稿已实main，全文与有限/全域、C³/C²、单频/极限、两行/三行、实宽/宏幅等每项界限全保各原results及本次前H/open。它们尚无全闭体1ppm证书，未量化小下降不得冒收敛，指定旧端姿障碍不推广自由3D。
+
+- **R1164。** 原R1160/1162两平移帽实斜材路<6.39、末弦>6.52，整类relative误差>4%。改用R1155真转动帽，两个全角射击分支每条经线原速、全帽6jet返并强C²穿零；新两角行/全reach未付。R1162可复现六jet源同刊，未跑已排的旧端位。
