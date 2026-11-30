@@ -1,0 +1,207 @@
+{
+  "schema": "run149-r1180-full-signed-tube-interval-complete-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/visible-flex-larger-amplitude",
+  "status": "Complete sources and original budget ready for a single independent public Git CLI main trigger.",
+  "request": {
+    "role": "request",
+    "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-request.json",
+    "name": "run149-r1180-full-signed-tube-interval-request.json",
+    "bytes": 12344,
+    "sha256": "e100ee9681c8eb805cca08c7134070fd1325154d9f4917bd757d0defedb30347",
+    "git_blob_sha": "15fbaf7fb797cc913aa7ae5aa1c189b2e3fc7d9e"
+  },
+  "exact_executable_scientific_closure": [
+    {
+      "role": "outward_rounded_interval_arithmetic",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1180_run149_interval.py",
+      "name": "r1180_run149_interval.py",
+      "bytes": 4926,
+      "sha256": "deba8d6b4bbc884b37509d290ab07861fcde4c5c20782edfbcd857d050b85cd9",
+      "git_blob_sha": "587adb487e76f4142869dbecc1f55baaa4c4b8e5"
+    },
+    {
+      "role": "interval_primitives",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1180_run149_primitives.py",
+      "name": "r1180_run149_primitives.py",
+      "bytes": 7142,
+      "sha256": "52c3e4849c261ae464476346f96a1e272d3963e78ca3a96fc0375cb9f8b08435",
+      "git_blob_sha": "ce6d8d46500b8797672600eb41cb824d23a4593e"
+    },
+    {
+      "role": "signed_tube_geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1180_run149_geometry.py",
+      "name": "r1180_run149_geometry.py",
+      "bytes": 3909,
+      "sha256": "15f18543374d43ae134e48177958e837857f733de1991e9ad50c034ad6a61222",
+      "git_blob_sha": "d9c5fcf6074578f5181d0c883788328cda4bd8ac"
+    },
+    {
+      "role": "script",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1180_run149_signed_tube_interval.py",
+      "name": "r1180_run149_signed_tube_interval.py",
+      "bytes": 12987,
+      "sha256": "32fa0b7c28186ee27556e26392832b9f8e30c25e90f801a1bdc10e08392ba93d",
+      "git_blob_sha": "a00124c8d6a23e3578be74d7bd820f7a28ac6329"
+    },
+    {
+      "role": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run149-r1180-full-signed-tube-interval-parameters.json",
+      "name": "run149-r1180-full-signed-tube-interval-parameters.json",
+      "bytes": 4136,
+      "sha256": "31e750e9f25c43dd72408f244d75477160ad8faa62998fbdc213403e196c67c5",
+      "git_blob_sha": "fcc409757771ec36df9e918d000b624056df2a16"
+    }
+  ],
+  "exact_common_controls": [
+    {
+      "role": "supervisor",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run149_r1180_full_signed_tube_interval.py",
+      "name": "observe_run149_r1180_full_signed_tube_interval.py",
+      "bytes": 8636,
+      "sha256": "47d4dd6d4f4f87f61d6cd5c7b1d5111389fee63c989c00656a8aa184d85b5424",
+      "git_blob_sha": "14d6be7b5463dbdb5b1489d7d7f62aaf29b80376"
+    },
+    {
+      "role": "original public remote topic tree size, README differences and git primitives",
+      "name": "publish_r734_exact_conclusion.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "bytes": 10589,
+      "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc",
+      "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839"
+    },
+    {
+      "role": "original normal git pull/rebase and checked remote handoff resolution",
+      "name": "publish_r738_exact_gap.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "bytes": 5864,
+      "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1",
+      "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d"
+    },
+    {
+      "role": "complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "name": "run36_bent_disk_actions.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "bytes": 18649,
+      "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01",
+      "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523"
+    },
+    {
+      "role": "Run48 complete independent observer with immediate checked-pull note and handoff publication",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
+      "name": "observe_run48_readme_publications.py",
+      "bytes": 18248,
+      "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3",
+      "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e"
+    },
+    {
+      "role": "Shared finite-conclusions and whole-identities supervisor",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+      "name": "observe_science_output_identities.py",
+      "bytes": 4209,
+      "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf",
+      "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e"
+    },
+    {
+      "role": "Shared labeled tables of necessary finite scientific conclusions",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
+      "name": "finite_conclusion_tables.py",
+      "bytes": 4507,
+      "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4",
+      "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed"
+    },
+    {
+      "role": "One natural finite terminal receipt and nonduplicated original source identities",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
+      "name": "observe_finite_terminal_receipt.py",
+      "bytes": 7246,
+      "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490",
+      "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144"
+    },
+    {
+      "role": "workflow",
+      "path": ".github/workflows/visible-larger-run149-r1180-full-signed-tube-interval.yml",
+      "name": "visible-larger-run149-r1180-full-signed-tube-interval.yml",
+      "bytes": 3565,
+      "sha256": "0b7f8d340c79d0624fb76e775cac3e38d7108c3ec52d20c0500f0f241fce28ca",
+      "git_blob_sha": "151a52bf320340340c4521698deaf8d63c762a61"
+    }
+  ],
+  "original_budget": {
+    "subdivision_stages": [
+      {
+        "name": "full-domain initial interval enclosure",
+        "primitive_cells_per_centimeter": 2,
+        "split_budget": 90000,
+        "wall_budget_seconds": 2400
+      },
+      {
+        "name": "nested interval refinement of all unresolved boxes",
+        "primitive_cells_per_centimeter": 8,
+        "split_budget": 410000,
+        "wall_budget_seconds": 5400
+      },
+      {
+        "name": "final nested full-domain refinement",
+        "primitive_cells_per_centimeter": 32,
+        "split_budget": 1500000,
+        "wall_budget_seconds": 10200
+      }
+    ],
+    "global_split_budget": 2000000,
+    "global_scientific_wall_seconds": 18000,
+    "fifo_batch": 256,
+    "actual_progress_seconds": 45,
+    "source_defined_radii": [
+      0.93,
+      0.917,
+      0.877
+    ],
+    "full_domain": {
+      "phase": "0<=tau=t^2<=1, full compact interval",
+      "waist": "both halves |z|<=2.80; exact half-turn and X reflection",
+      "shoulders": "upper and lower 2.80<=|z|<=3.91; analytic overlap begins at 3.89",
+      "caps": "actual complete two polar graph disks |z|>=3.91, including all flat faces and all rim seams",
+      "rounded_angles": "two signs of horizontal normal n_y, 0<=|n_y|<=1, both X signs by true reflection",
+      "straight_facets": "n_y=0 with whole Y/.08 interval, n_y=+/-1 with whole X/1.04 interval"
+    },
+    "unresolved_ownership": "The same FIFO continues into each stage. Every unresolved goal and box is kept. At a time-limited stage the returned used evaluations and splits specify deterministic ledger replay."
+  },
+  "scientific_scope": "Complete single-process outward-rounded interval subdivision of the R1180 eta=0 field for star support and curvature at all three requested radii.",
+  "semantic_classifications": "positive Loewner + star support over complete domains is sufficient. A strict negative curvature witness at .877 is a true strong reach obstruction; a star support witness alone only rejects this chosen center.",
+  "original_outputs": {
+    "stages": [
+      "stage-0.json",
+      "stage-1.json",
+      "stage-2.json"
+    ],
+    "terminal": "final-tube-certificate.json",
+    "large_raw_output": "none; FIFO ledger is transient and precisely replayable from the inputs, budgets and observed split counts",
+    "wall_timing_reproduction": "for identical FIFO digest at a wall-truncated layer replay the stated actual evaluated-box count and split count at that layer instead of relying on another machine's clock"
+  },
+  "actual": {
+    "status": "awaiting original trigger",
+    "run": null,
+    "attempt": null,
+    "job": null,
+    "science_pid": null,
+    "science_exit": null
+  },
+  "mathematical_inputs": [
+    {
+      "role": "R1176 fixed metric",
+      "path": "topics/visible-flex-larger-amplitude/results/R1176-a-finite-nonconvex-waist-with-more-than-1-83-steradians-of-negative-curvature-two-complete-flexible-caps-and-a-tenth-diameter-normal-tube.md",
+      "bytes": 22772,
+      "git_blob_sha": "ef9ca7e1426f827b6815d7a7d5fd79b449a54c2a",
+      "sha256": "d56bb68b55f41c48329448af75b60decb7b8caeac32b1efe96e75a88325e2d48"
+    },
+    {
+      "role": "R1180 actual full field",
+      "path": "topics/visible-flex-larger-amplitude/results/R1180-one-two-cap-sphere-returns-every-radial-metric-row-and-both-full-flat-sides-under-an-even-axial-bend.md",
+      "bytes": 20044,
+      "git_blob_sha": "37a2f9eb25f94714209daf1406a4706efcd6b00b",
+      "sha256": "555b4b18f4f0f9bafb8dfbab3b1ecca39165e909e4b38dc67e2807d5aec36b0c"
+    }
+  ],
+  "receipt_contract": "Each original stage and the final paper certificate are read by whole-file identity. The one original public Actions receipt retains actual bounds, box addresses, independent six-goal counts, natural process return, and final unresolved-ledger identity. No record of an undecided box is promoted to a proof."
+}

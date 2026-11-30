@@ -77,3 +77,9 @@ R1177真正C²唯一性沿两侧到同一实际parabolic弧，无需跨型唯一
 R1182全五图全时真实星状支持>.94，并给signed offset完整degree/单调径序论证：在同一场实际全主曲率<1/.93时全.93管成立。所有非局部点对由解析证明处理，数值149独立查剩余实际II；小η仅固定存在邻域，未冒特定值或完整等距。
 
 本条公共Actions真实CLI pull于2026-11-30T13:58:03.234005+00:00至26d3825d311384fbe3b3c0899de2f33223283582后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 Run149-original-full-domain — Astra-larger-e4e2a2bf-20261126
+
+Run149五真实科学源参及单PID原入口完整发表：同R1180 η=0全闭全时区间star+Loewner六目标，三原层2,000,000细分/18,000s，所有未决FIFO完整继承；r=.93/.917/.877语义独立。复用7既有真实控制，课题外新workflow仅触发本项公开完整科学；无fixture、点网替证或预算缩减，raw仅runner并保源参/run/SHA。
+
+本条公共Actions真实CLI pull于2026-11-30T13:58:17.040225+00:00至241d4d227ca39e771fd08883dfbe6f4cd96214b3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
