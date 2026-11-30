@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **unit211／原总均值的固定 K 收缩与非零有序 R/Z 位置式** — [R150-appendix-unit211-marked-cubic-entire-zero-original-total-mean-K-trace-contraction-and-nonzero-ordered-RZ-norm-row.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-total-mean-K-trace-contraction-and-nonzero-ordered-RZ-norm-row.md)。完整原极化和总迹普通返回，保全部 HB 与未平方相位误差消去 B/S；明确两项相位范数及模 7 饱和证明给新的纯位置必要行，全部图与幂零保留。
+
 - **四邻总和二／真实自极三次、双幅度与完整二十四值接口** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-primitive-self-polar-cubic-two-amplitudes-and-full-twenty-four-value-interface.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-sum-two-primitive-self-polar-cubic-two-amplitudes-and-full-twenty-four-value-interface.md)。有限与反向图的普通覆盖保全部二次头零面；真实高系数恢复两幅度，24 值加同一物理平方匹配普通双向恢复全部 27 个原系数，完整尺度与 K 边另保。
 
 - **unit211／整个常数相位、全局余根恢复与三条原均值位置配对** — [R150-appendix-unit211-marked-cubic-entire-zero-constant-phase-global-residual-root-recovery-and-three-trace-free-mean-position-pairings.md](results/R150-appendix-unit211-marked-cubic-entire-zero-constant-phase-global-residual-root-recovery-and-three-trace-free-mean-position-pairings.md)。原未平方式识别相位；真实单位付款后保整个 B/S 余根恢复，完整原二次及九系数误差给三条同 K 配对和普通双向返回，保全部相位/幂零/无穷远。
