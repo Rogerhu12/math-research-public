@@ -88,6 +88,13 @@ class Marked:
         knots=np.r_[[0.]*5,np.linspace(0,1,N+1),[1.]*5]
         t=np.array([knots[j+1:j+6].mean() for j in range(len(knots)-6)])[3:-3]
         tr=solve(self.D.base.radial(t,N,0),self.D.base.radial(t,n,0))
+        points=np.unique(np.r_[np.linspace(0,1,45),(np.arange(67)+.347)/67])
+        transfer_residual=[]
+        for a in range(3):
+            coarse=self.D.base.radial(points,n,a)
+            fine=self.D.base.radial(points,N,a)@tr
+            transfer_residual.append(float(np.max(abs(fine-coarse))/max(1.,np.max(abs(coarse)))))
+        if max(transfer_residual)>2e-9:raise ArithmeticError(("The physical two-jet transfer changed",transfer_residual))
         J=np.einsum("fn,qfc->qnc",tr,self.jac[:,:,:nc],optimize=True)
         desc=[(a,3*k) for k in range(m+1) for a in range(3) if k or a!=1]
         family=SimpleNamespace(nw=n,cap=1.,L=self.p.port.length,desc=desc,br=self.D.base)
@@ -112,5 +119,6 @@ class Marked:
           parent=self.p.result["selected_field"],quadrature=self.resolution,modes=list(self.mesh.modes),
           conformal_width=self.mesh.length,full_matrix_positive_obstruction=self.old,
           test_sides=[a["side"] for a in self.queries],held_values=self.start.tolist(),
-          physical_columns=len(out),finite_difference_error=error,band_check=H.norm_fixture)
+          physical_columns=len(out),finite_difference_error=error,band_check=H.norm_fixture,
+          independent_nested_two_jet_transfer=transfer_residual)
         return out
