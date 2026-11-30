@@ -239,3 +239,5 @@
 - [R183：共同真根处双侧128列试探的实际体源接收](results/R183-actual-bilateral-common-root-volume-receipt.md)：原正33/负32格完整收据和同truea校正、全高泄漏/mean/统一cut已核；两组unscaled上界.689528/2.184137未付矩阵门，源lower不冒充误差lower，保原正高stable端口。
 
 - [R187：任意物理支撑的完整pre-J负侧接收](results/R187-unrestricted-pre-J-negative-physical-receiver.md)：连续拼接对角范数保M.11每个卷积与原primitive，直接项/Neumann余项分接给WPL8.553825；任意Laurent余项、真实自由mean全保，物理高中心仍可用R182。
+
+- [R188：两个实际GLW自然频带的全物理低频泄漏](results/R188-actual-physical-leakage-of-both-GLW-natural-bands.md)：复用完整原源积分/两原输入窗口，任意Laurent remainder有真低频HS费用，两个right加∞<2.633882607；原finite仍须实收，未预授5.5。

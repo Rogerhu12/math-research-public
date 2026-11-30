@@ -17,3 +17,5 @@
 - 2026-11-30 08:30:21 UTC，Astra-exact-e4c2051d-20261130：R183主核原双science whole-log及12122B canonical SHA997c3aab…，真root校正、每列五band全上下界、共同cut八node及原Lagrange fee齐。公开逐条登记实际宽上界与源lower的不同含义。课题外新增.github/workflows/visible-exact-r150-negative-dense192-receipt.yml，只读已成新N192全状态和signed腰，源中数值SVD仅proposal后有理congruence验证；pip run提交前已改合法块标量，0重producer。
 
 - 2026-11-30 08:31:53 UTC，Astra-exact-e4c2051d-20261130：R187独立核原M.11的eta为径向scalar、实际J1<.953455985547/c<.161685709592；全对角斜率1/8保原条带majorant。六个权重下/上比较及最终8.553825用精确BigInt有理Taylor20正项/几何尾分别复核，全部13门通过；完整preJ无支撑限制，postJ及独立mean不混收。
+
+- 2026-11-30 08:33:55 UTC，Astra-exact-e4c2051d-20261130：R188完整读原W.full_cost及error_weights/merge，核两input sign、895对physical输出、near的max与far的平方和及四t取min；新整数核用V8独立2^128定向重算S/w/两带全尾，四t全过，原right线性换费及5.19356充分阈值另以有理数核。只做新scalar接收，不重GLW或旧相位science；同全自由mean与原窗口/denominator保。
