@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** f20a3c771c7340ced4de1b7e8541387d3627b9ea（2026-11-30T20:59:18.946458+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4124.json)。
+- **最近实际 pull / 已读规则提交：** ae58cb40136caac5edf2b0cfe22345d2a1d3408c（2026-11-30T21:05:12.095535+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4125.json)。
 - 私库QUEUE本会话进行中；2026-11-30 14:07:32 UTC真实部分clone/pull，根规则未变、状态精确相符；私库来源不入公库。
 - **执行环境：** 无数学运行；4123原生唯一回执已准确归档并冻未返尾。私库20:40:30.890154真pull/read cdfa43f13c98abeffea325d622136f17c984ddb1，README未变、QUEUE精确进行中且clean。公开每次真pull核两README。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-Kzero-FIRST-resource-return-4124-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-unit311-two-parameter-4125-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4124 K0唯一FIRST 106.145508529s/−6/GMP内存；全8/全32与row3/2返，H双向/δ/Sδ/ordinary尾未返冻结。无重启。新311两参e007全文手核待推；整Φ0真实位置/K及独立四邻新原条件续。
+- 外均值5：4125整u0八原源等价八恢复差，真两参/七余源/FN三次FP四次/m+1付款完成；新全nil≤132核心纯审通过待推。K0 PID未返尾冻，无运行；整Φ0实际位置有限新稿待根审。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

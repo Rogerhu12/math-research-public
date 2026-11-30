@@ -492,3 +492,9 @@
 - 实际六阶段：START、全8/十RAW0.27968s、全加权/14support2.77884s、全32列6.58072s、row3主元度14在6.68390s、row2主元度20在23.06346s。完整H及两向、δ、Sδ、全部17源ordinary终端未返回，整个该尾冻结；不把已成源/局部主元夸作ordinary排空或有限长度。
 - metadata保实际全部阶段profiles与资源/hash；stdout37385B/SHA96ef2e14ec0c66a2b8977b6e0d43f66a36552065b19e1acd9b022d46d73cd605，stderr45B/SHA969baaa9248b35752bb6dc44262a8204d426d6165cefeda184e944de9697de45，execution1102B/SHA c3de0296235847cacd976529f1f8abb534f016f78d5267d0851d1e7363cd41f4。数学前真pull/read0f9069在20:53:14.707008，两README未变。
 - 独立新311两参canonical e007d9a24923f6bd091dd51e45236dcc842f8c02根全文513行及所有PB/EB/NB、H2/J1/T2、FN四系数、P2全EP/LP/FP、PC/EC/58h、真实φ尺度手核通过，下一独立结论发布；仅第218行单$改$$已逐字核其余同。其它原open工作继续，不停在本失败。
+
+2026-12-01 05:05 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4125 canonicale007d9a24923f6bd091dd51e45236dcc842f8c02，16261B/513行；相对b2f3仅218行$→$$，root逐字核同其它字节。根全文并独立逐项核PB/EB/NB、B及m−B普通证、S/b正反恢复、H2/J1/T2全部系数和φ/ξ/trace/十五来源尺度，数学0。
+- 完整FN四系数、P2真实曲率/w²/P0/δν费用及EP/LP/FP每项、PC/EC全部SR²和d²系数、58h常数身份及m2 d1/2的非零例均手核相合。八源理想等于八恢复差，不删除七余来源；F/U2/JP及两最高头未倒，不把规范两参数当自由物理实现。
+- 4124实际push 246b570aa042fb8b344c5e751c566dffb156ec84；该次真pull/read f20a3c771c7340ced4de1b7e8541387d3627b9ea，两README未变。K0全QQ[n]唯一PID未返尾保持冻结、无运行或重启。root新纯Sylvester/系数共同unit/Artin有限幂归约给必要规范核心≤132，stable已独立逐常数与nil论证核过，待独立完整稿推送；当前本文原范围不回改。
+- 新七原来源静态包须先从完整十五实际形式形成、核八恢复零；不以FN/FP替代七原值或借K0尾。unit211实际位置有限新稿42f40全文待根审，独立四邻2+2原Σvi2方向继续纯推，普通ISP仍开。
