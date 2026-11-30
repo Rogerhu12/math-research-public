@@ -289,3 +289,5 @@
 - [R1138](R1138-two-full-finite-negative-curvature-passages-from-the-moving-Frenet-face-to-nonrigid-flat-cone-exits.md) 两真Frenet唇各接.21整周负K带及.04非刚平锥，全相三Gram和六jet精确；两条圆滑返回环及锥端全迹匹配待解。
 
 - [R1137](R1137-a-genuine-lateral-stretch-and-a-slower-turning-axis-reduce-the-full-three-row-norm-below-point216-for-the-fixed-R1134-metric.md) 同R1134固定g全相完整算子<.216，整原面积、全帽弦与法管≥.222；新场两真站径误差>.162、mixed=.1144。
+
+- [R1136](R1136-the-actual-fixed-normal-mouth-obstruction-and-the-required-physical-normal-clock.md) 真normal口的Darboux极限排R1135固定q精确解；可变q需λ=b₀/b_t，同初g闭比较保真六jet，1ppm下界与全域三行订正待付。
