@@ -9,6 +9,7 @@ import sys
 
 from resume import (COUPLING, HERE, SCRIPTS, FIXED, TERMINAL, WORKER_HASH, COUPLER_HASH,
                     digest, matching_node_path, once, read, verified, write)
+from metric_384 import import_metric_384
 
 
 def worker_for(source):
@@ -23,7 +24,7 @@ def worker_for(source):
            'const graphs=wholeGraph.graphs.slice(0,depth+1),gains=wholeGraph.gains.slice(0,depth),cells=stages.cells.slice(0,depth).map(c=>{')
     c=once(c,'rawNode:stages.rawNode,parameters:', 'rawNode:stages.rawNode.filter(n=>n<=depth),parameters:')
     c=once(c,'scope:"Finite-M, finite-depth nonlinear boundary response.', 'scope:"Truncated physical domain with the original linear far graph restricted to its temporary inner radius. Finite-M, finite-depth nonlinear boundary response.')
-    (s/'q20-local-coupled-core.mjs').write_text(c)
+    (s/'q20-local-coupled-core.mjs').write_text(import_metric_384(s,c))
     (s/'q20-local-coupled-split.mjs').write_text(once(split.read_text(),"'./78718-tail-tangent-core.mjs'","'./q20-local-coupled-core.mjs'"))
     c=once(native.read_text(),"'./78718-tail-tangent-split.mjs'", "'./q20-local-coupled-split.mjs'")
     start=c.index('if(cfg.initialCheckpoint){');end=c.index('const D=[];',start)

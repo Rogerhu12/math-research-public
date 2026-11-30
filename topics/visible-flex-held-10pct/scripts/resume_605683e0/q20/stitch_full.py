@@ -7,6 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 from resume import COUPLING, HERE, TERMINAL, WORKER_HASH, digest, matching_node_path, once, read, verified, write
+from metric_384 import import_metric_384
 
 def install(s):
     w=s/'78718-prefix-tail-tangent-fourier-worker.mjs';core=s/'78718-tail-tangent-core.mjs';split=s/'78718-tail-tangent-split.mjs'
@@ -25,7 +26,10 @@ def install(s):
     original=text[:text.index(mark)];new=once(original,"'./78718-tail-tangent-split.mjs'","'./q20-stitch-split.mjs'")
     worker=s/'q20-stitch-full.mjs';worker.write_text(new+'\nimport {run} from '+json.dumps((HERE/'stitch_full.mjs').as_uri())+
             ';\nrun(dn,zero,cfg,process.argv[3],process.argv[4],process.argv[5],Number(process.argv[6]),process.argv[7],process.argv[8]);\n')
-    stock=s/'q20-stitch-stock.mjs';stock.write_text(original+'''\nimport assert from 'node:assert/strict';
+    (s/'q20-stock-384-core.mjs').write_text(import_metric_384(s,core.read_text()))
+    (s/'q20-stock-384-split.mjs').write_text(once(split.read_text(),"'./78718-tail-tangent-core.mjs'", "'./q20-stock-384-core.mjs'"))
+    stock_source=once(original,"'./78718-tail-tangent-split.mjs'","'./q20-stock-384-split.mjs'")
+    stock=s/'q20-stitch-stock.mjs';stock.write_text(stock_source+'''\nimport assert from 'node:assert/strict';
 const seed=JSON.parse(zlib.gunzipSync(fs.readFileSync(process.argv[3]))),H=seed.H,states=seed.states;
 assert.equal(H.length,24);assert.equal(states.length,1153);assert.equal(dn.tail.rawNode.length,9);
 const target=Float64Array.from(H,h=>h/zero.radius**4),scales=[Math.max(...target.map(Math.abs))];
