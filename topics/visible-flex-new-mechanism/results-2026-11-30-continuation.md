@@ -330,3 +330,5 @@
 - [R938：首外见证点的整径母线锥对任意法向均不可能](results/R938-the-first-exterior-witness-and-its-normal-rule-out-a-full-radially-generated-cone.md)：限定原m，左肩投影与共同锥顶包完整硬圆矛盾；一般可展带和其他径标不在排除内。
 
 - [R938：宏观见证处同一测地线的共同转向预算](results/R938-the-single-geodesic-turn-at-a-proposed-witness.md)：两端与内部四个不重叠角损失，近g只扣一个.034|u−v|；精确g的原经线给δ=0版本。
+
+- [R938：新短层与新切平面的三完整壳实返](notes/2026-11-30-r938-the-matched-short-layer-and-a-changed-witness-plane-on-three-whole-shells.md)：8新工作0全门，134236672172ns；径向峰移位减小，独立近退化与曲率仍失败，继续真实改形。
