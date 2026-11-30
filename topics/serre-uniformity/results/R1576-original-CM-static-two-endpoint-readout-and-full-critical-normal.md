@@ -2,10 +2,9 @@
 
 日期：2026-11-30。会话 Astra-serre-24b8836b-20261126；global_route / root。已证明所列原静态读数及两个新增 normal 的一次 $p$ 整角；全文纸证，未运行数学程序。
 
-本篇接 R1573，支付另一条原 static 读数。N=m 的实际一次 p 纯核仍为
-两维，但原 CM 静态单位读取 u_m+3v_m/2；这与普通 analytic 的 9/4
-组合不同。证明同时保留原同参考 old/top、全部 Weil/CM 标记和有限
-log 的精度。末式只计算所列 normal block，不替代 FP.10 的完整整
+**范围更正（R1597）。** 本篇原两端 $3/2$ 比只适用于端点近似单位；完整静态单位在一次 $p$ 的 $f_2$ 槽还有非零修正。下文已按 [R1597](R1597-original-complete-CM-static-unit-and-first-p-kernel-correction.md) 同批改正 actual 读数，保留近似等式的准确范围。
+
+本篇接 R1573，支付另一条原 static 读数。N=m 的实际一次 p 纯核仍为两维；完整 CM 静态读数是 $S_{0,\xi}u_m+S_{2,\xi}^{\rm actual}v_m$。证明保留同参考 old/top、全部 Weil/CM 标记和有限 log 精度。末式只计算所列 normal block，不替代 FP.10 的完整整
 Čech 类，不声称 whole-MW 的末配对非零。
 
 ## 1. 同一参考与所需两个 normal
@@ -212,7 +211,7 @@ $$
 F_F 包含其实际 p 位与允许简单极，不取任意 regular 修正。
 一般 SS 的原 reader 仍保 literal pH0 校正。
 
-## 4. 原 static 单位对两纯核的准确比
+## 4. 端点近似的两核比与完整静态单位的更正
 
 以下先在同一 full CM 分支上计算。取 s²=-3，写
 $$
@@ -260,8 +259,7 @@ $$
 在 Z=-mathfrak a 和 Z=0，花括号均为零；后一处恰用
 mathfrak a^m=-1。两个端点值因此均为 -rP 的相应值。
 
-原 static 单位的特殊读数为
-sigma_xi=(1+mathfrak a/Z)^(-3a_xi)。
+R1208.17 的端点近似 static 单位为 $\widetilde\sigma_\xi=(1+\mathfrak a/Z)^{-3a_\xi}$；其原首层窗口合法，扩大至一次 $p$ 的实际 $f_2$ 读取时须保留 R1597 的更正。以下 (1576.16–17) 的 $\sigma_\xi$ 专指这一近似单位。
 对所用 degree<p 的多项式，原无穷有限 residue 直接为
 $$
 \operatorname{Res}_\infty\log(\sigma_\xi)dQ
@@ -284,7 +282,7 @@ $$
 }
 \tag{1576.17}
 $$
-没有反除右侧可能为零的 residue。
+没有反除右侧可能为零的 residue。式 (1576.17) 的主语是端点近似 $\widetilde\sigma_\xi$，不是完整实际静态单位。
 
 尺度可直接检查：P(0)=2^r r!mathfrak a^L。
 在 U=0 点用 Theta=V^p partialU、r<p，得
@@ -298,13 +296,19 @@ S_{0,\xi}:=\operatorname{Res}_\infty
 $$
 到原粗 CM 尾在该点 ramification3，所以粗尾除3；
 若按全部 full 分支计算，则先取原 trace 再除6，结果相同。
-这也与 R1209.35 原 dH_(n+1) 的规范吻合。
+这也与 R1209.35 原 dH_(n+1) 的规范吻合。R1597 证明完整单位对 $f_0$ 没有差项，所以 $S_{0,\xi}$ 不变；对 $f_2$ 的同一 $(U,V)$ 尺度则准确为
+$
+S_{2,\xi}^{\rm actual}:=\operatorname{Res}_\infty\log(\bar\sigma_\xi)\frac4{a_m}f_2\eta
+=\frac32S_{0,\xi}-48a_\xi c_m\mathfrak a^L
+=-48a_\xi(3c_m-2^m)\mathfrak a^L.
+$
+完整单位为 $\bar\sigma_\xi=(1+(A/B)^2/3)^{-6ma_\xi}$；差项及全部高尾、方向与 ramification 详 R1597，仍不除 $S_0$。
 
 ## 5. 同参考的静态 normal 消元及尚未读取的整类
 
-由 (1576.5、17)，该 normal 的 pure 剩余部分对原 static 单位的读数为
+由 (1576.5) 及 R1597 的完整静态两核，该 normal 的 pure 剩余部分的实际读数为
 $$
-p c_M^{-r}\left(u_m+{3\over2}v_m\right)S_{0,\xi}.
+p c_M^{-r}\{u_mS_{0,\xi}+v_mS_{2,\xi}^{\rm actual}\}.
 \tag{1576.19}
 $$
 令 R_(m,xi)^(st,ref) 是同一实际 CM frame 和 Omega_m_ref 的这一
@@ -317,7 +321,7 @@ $$
 +{S_{0,\xi}\over4}
  \{\mathfrak B_{m,\xi}(\Omega)-\widehat\gamma_m L_m^{\rm old}\}\\
 &\qquad
-+{3p\over2}c_M^{-r}S_{0,\xi}
++p c_M^{-r}S_{2,\xi}^{\rm actual}
 \left\{\gamma_m(\mathsf H_{m+2}-11/6)
 -{c_M^r\over m+3}\Gamma_{m+p+1}\right\}.
 \end{aligned}}
@@ -328,8 +332,7 @@ $$
 必须与 FP.10 的所有 transitions、两接口和 twister 一起，先取完整
 Picard 类及原整投影，再除 p。
 
-R1573 已付双 deck 的 SS_RC+CM_analytic。本篇额外支付 (1576.17)
-的真实静态两核组合及 (1576.20) 的 actual old/top 接口。
+R1573 已付双 deck 的 SS_RC+CM_analytic。本篇的 (1576.17) 保留为端点近似恒等式；完整静态两核组合及 (1576.19–20) 的 actual old/top 接口已按 R1597 更正。
 后续代入 R1560 的 actual odd-Hecke F 时，仍只允许同一 M^sat、
 I/pI 和 V_M；不以普通空间的任意 regular 补偿代替 whole-MW。
 
@@ -347,3 +350,6 @@ I/pI 和 V_M；不以普通空间的任意 regular 补偿代替 whole-MW。
   原物理 mu3 与 p 共轭靶生成元运输，本文已明示。
 
 root 独核：新增终端的实际 determinant 指数及非分裂 Cartan 全字符、$N+3<p$ 与 raw 深尾界、$\Delta_2C$ 后才限制分支的顺序、两个端点及 $p+1\equiv1$ 的 residue 因子均已核准。CM 零段另逐读 R1442 CMF.1–3 和原 Honda 靶札记 HT.3、HT.22–25，保留 $p$ 共轭生成元；只在这三个实际 CM 支上使用 $H_F(0)=0$，一般 SS 的 $pH_0$ 不变。原参考首 $p$ 静态数及完整 FP 返回仍保留，未据此判 whole-MW 非零。
+
+
+**2026-11-30 后续根核更正。** 原稿将 R1208.17a 的有限近似扩大到了 $p f_2$ 的更深极窗；R1597 直接回读 R1208.15 的完整单位，独核新增 $+2a_\xi(A/B)^{p+1}$ 及其非零 residue。已改正开头和 (1576.19–20)，原整角/CM 零段/old/top/近似端点式与 $S_0$ 保留。R1584/86/95 未消费此静态 $3/2$ 比，原未知 reference 和全图仍保。

@@ -339,7 +339,7 @@ CM 生搬；该处直接读上述真正 good analytic 单位。
 
 原被除出的 $t^{6a_\xi}$、$C_\xi$、static node unit
 $\sigma_\xi$ 和 vertical twister 仍是原另外的 transition。
-R1576.20 只给其指定 $N=m$ 的一 p block，不能据本篇解析
+R1576.20（其静态两核按 R1597 更正）只给指定 $N=m$ 的一 p block，不能据本篇解析
 计算把剩余 static/p-return 或另一接口设零。
 各 frame 变化若为 coboundary，只在原全部 transition
 总和中相消。
