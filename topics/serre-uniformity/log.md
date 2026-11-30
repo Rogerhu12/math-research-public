@@ -487,3 +487,12 @@
 - 全r≤5的p次常数修正用三个∞及有限二项差分唯一确定；中央h₂/h₅所有外因子、20与C_h的负号保。Lagrange反演回到同一原左右谱，明确不算新独立非零；G₁两端值另核有限Beta部分分式。
 - R1436已推d48fa3f779cefedeaf3b44d529603595e03abfb4；00:54:07 CLI复试仍无环境。H/open完整前态逐字归档再压缩已登记细节，全部原边界保。继续真实Green/Petri输入、原Γ∩imQ及Poincaré/节点；O0–O6 OPEN，全文纸证。
 - 本push规则：2026-11-30 00:56:01 UTC预写读取main c0c696bafc88431468aa1702fd75d328ee433063；本次依次比较51提交/59文件均无本课题及两README变化。11-30 00:54:07 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：规范 Cartier 系数的 raw 与节点精度
+
+- root全文独核410b97a9490187d1179a8e8f61863c16402163d4；实际monic finite-flat代表先付raw整性，Q=0的scheme理想(y)使a♯可除y。全Weil支只取γ1/ĉ0同权比，齐次初始形的稠密开论证付m^(e(p−1))，不把单点值当raw阶。
+- 亲读Edixhoven–Parent 2021作者PDF §2.2.1 pp239–240的full-level blowup/normalization：π=xw、y=vx及e底扩/厚度一。单位换uniformizer不动所用一般t≥1界，没把几何a常数归一带回真实整式。
+- 对整dualizing全部系数逐monomial读a=b留数；Nj/2−e v_p(j)支付所有j及p分母，严格高于Mraw。回读fixed-P原FP.1–11锁e0=m(p+1)=e/2、π0=varpi²和M′；只删除此规范误差，未给原Poincaré/generalΩ同代表。
+- 十三阶Lamé札记已推ee3f64381198e1290fc90201d6c49238a3e8bb87。H/open前态逐字归档再压缩旧已登记细节；继续实际pointed frame、原Γ∩imQ和全Z同型，所有主目标OPEN。全文纸证。
+- 本push规则：2026-11-30 01:02:12 UTC预写读取main 3ca446f6621bad9c5869f1e756ededc2c8a13b26；本次依次比较18提交/26文件均无本课题及两README变化。11-30 00:54:07 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。

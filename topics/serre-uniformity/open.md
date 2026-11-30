@@ -2,7 +2,7 @@
 
 **主要目标仍OPEN。** 完整证明绝对常数C，或给出p→∞完整无CM反例族；有限窗、条件及局部结论均不够。
 
-[完整前态](open-archive-2026-11-30-before-fixed-thirteen-Lame.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
+[完整前态](open-archive-2026-11-30-before-raw-Cartier-node.md)保原公式/source/pins/边界；[HANDOFF](HANDOFF.md)记同步。已登记项不重算。
 
 ## 原最低型：准确未付入口
 
@@ -45,7 +45,7 @@ R1418一般r的β=(r−δζ₃)/√−3非零三挠纤维余质量≫r²，保�
 
 [R1432](results/R1432-original-finite-Pade-Riccati-and-terminal-Dixon-Lame-system.md)的原Hankel/Padé全谱Riccati、真实有限尾、全部尺度/阶乘/符号与末端Db_(m−1)=b²+4a逐字沿本轮前态。安全jet≤p−2，不造H_(m+1)；两端首极仍容q≥7。下札记继续真实原输入，非将整谱非零代指定中央槽。
 
-[R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)：原双旗互补接同一θ/η Fermat三盖，f±解(D²−2U)f=0及三阶谱±v；Wℓ≍φ^(2r)B_r且B_r∈k[U]≤r，所有pth歧义由全极界消掉。两原标记的B_(m−j)阶恰(j+1)(q−j)，0≤j≤q。每个φ_n=Φ(U^n)有完整实际三旗核U_(2m−2n−1)⊕g+U_(n−1)⊕g−U_(n−1)，其三旗Wr𝔅_n同φ_n成几何常比。原K_S在M=F*O(S−O)平坦帧的全部RR基给a_i∈K(U(S)^p,V(S)^p)、a_(2n)=1/(2n)!，相对Cartier精确锁D^(2n)φ_n=δ^(2n)和比例δ^(2n)/D^(2n)𝔅_n。最高p−1阶全部保；原q≥7及e/K4非同零仍待，不把整族归一代指定端值。
+[R1430](results/R1430-original-Fourier-three-flags-and-complementary-Dixon-Lame-determinants.md)的原Fermat三盖、全部φ_n三旗、Wr比例δ^(2n)/D^(2n)𝔅_n、两标记阶(j+1)(q−j)和最高p−1阶逐字沿本轮前态。全部pth歧义已按极界付，不以整族尺度代原e/K4同槽非零。
 
 
 [R1428](results/R1428-original-Cartier-polynomial-flags-and-all-Wronskians-nonzero.md)：两原相邻Fourier输出φ、φ−在同一F_*L中的Atiyah块，严格由Miller乘子g±和U_j=kerD^j给实际嵌入；F*U_j的全局差坐标平凡化及adjunction Hom维j，排除抽象分解未对齐导数旗的缺口。Hφ=g+U_(m−1)⊕g−U_(m−1)，共同核换基aU_(m−1)⊕bU_(m−2)；D²Y非零给全p维K=aU_m⊕bU_(m−1)。最长τ段和ℓ=m最后分母槽一起证明全部Wℓ≠0，1≤ℓ≤m。原近顶Π_r∈k[u]≤r及µ3字符给Π0、Π1、Π2/u各为真单位。仍未得q≤4或e/K4非同零；继续消费互补minor/同源原参数。
@@ -104,6 +104,8 @@ R1271/72/76/77/81–83全二挠/导子/小类群范围不扩大：p≡1(3)的C3�
 R1285五域同一有理扭F真辛F[2p]≅A_d[2p]，Δ_F=−d³B^(2p)、N_F=d²radB；正split分母原范数下界及模2奇偶保，非整j/惰性分母待。R1293/95全p≡1(3)的有效|D₂|≫p/√loglog(3p)，固定域大p只余五域，变化D₂仍开。R1297–99五域奇异常集primes(pg)、F[m]≅A_d[m] iff m|2pg及严格辛逐幂全保，g1待。R1300 h(j)=(2p+O(logp))logB、c0主分母权≤(1+o(1))/p、c₁0后非主ℓ≡χ_Kℓ modp²；B无上界。
 
 ## O4：同一actual格、完整MW与指定CM盘
+
+[raw Cartier/节点札记](notes/2026-11-30-original-raw-Cartier-coefficient-and-node-residue-bound.md)在原R_full先由finite-flat唯一degree<p代表和Q=0的整个scheme得a♯∈yR_full。跨Weil支γ1/ĉ0共同为κIg，齐次初始形在C=c0不恒零把径向精度提升成a♯/y−κIg∈m^N，N=(p−1)(p²−1)。真实node zw=varpi^t仅需m→(z,w,varpi)，全部整dualizing系数保留；第j项留数阶≥Nj/2−e v_p(j)>Mraw=2(m²+2e0+1)，e0=m(p+1)=e/2。因此这个规范比值不进入原fixed-P的完整下一p窗口；Poincaré off-kernel代表/一般Ω及pλ差仍未被删除。
 
 [固定P下一p完整读取](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)：同一P=(p−1)D0的g^p在M′=a+2e₀+1落立方零理想，二项log给全cochain；先取H¹、dE再除p，权交W读模p²。Bp完整整数五项和两精确截断、不同p提升差p·dE[h]均已付。真Zp平均/norm参数给v=−T♯(Q)^(p−1)、vw=p及完整节点形状；原affine u′=ε(c_sψ♯+p d_s(ψ♯)^(p+2))modp²ε，固定旧c时另有p c0ψ♯。两个标量、原Ω/b-map与整个p²曲线及CM/node运输未求，不得删掉；旧RC primitive和regular收缩的两个p亏项已明列。原Γ∩imQ、I/pI共同根和低位仍开。
 

@@ -4,11 +4,11 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：c0c696bafc88431468aa1702fd75d328ee433063**（2026-11-30 00:56:01 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：3ca446f6621bad9c5869f1e756ededc2c8a13b26**（2026-11-30 01:02:12 UTC；终端无环境，compare确认无变化）。最后成功真实pull为 **7a8ab48ce2ddbaa38cd2c842aa87d60a255cfaaf，2026-11-29 17:30:15 UTC**。11-29各小时及11-30 00:02/00:32/00:54复试均无环境；API compare不记作pull。恢复先核本地再真实pull；每pull查两README差异、至少每小时。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
 CLI在serre-live-20261129d，depth1/partial/极小非cone检出。17时盘满后只删自身干净clone，4a0补丁已完整备份并核正文同remote；17:30整课题核同origin。17:42又断连，R1405本地publisher/receipt未知，随后API已发布；恢复保全核该副本，勿盲重跑。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推；API拒绝立即核新头重建，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
-H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-fixed-thirteen-Lame.md)、[完整open前态](open-archive-2026-11-30-before-fixed-thirteen-Lame.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
+H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-raw-Cartier-node.md)、[完整open前态](open-archive-2026-11-30-before-raw-Cartier-node.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
 ## O0：一般域与四固定序列
 
@@ -46,11 +46,9 @@ R1425原ambient接触核Γ的新f=((Q−1)T)(1)非零：有限Lagrange/三点二
 
 [固定P下一p札记](notes/2026-11-29-original-fixed-P-next-p-finite-Picard-reader.md)以真pP二项log、完整整Bp cochain及先dE后除p读原W/p²；M′/节点/frame全部沿逐字前态，原RC取消所亏两p项保。实际source/target由下两Honda札记推进，物理/Ω/节点仍待。
 
-[Honda源](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)及[靶](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)的完整log、radial真实d/群法/norm、非射影周期和尾沿本轮逐字前态。已锁u′=−εψ modεp^(p−1)、j′=1 modp^(p−1)，覆盖d零；κ缩放保a^p/σa，物理B_s与Λ_s按下式运输。
+[Honda源](notes/2026-11-29-original-Honda-first-p-affine-source-and-norm.md)、[靶](notes/2026-11-29-original-Honda-quotient-target-and-Hodge-frame.md)、[KS](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)与[对偶character](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)全部首p公式/相位/尾及主源沿本轮完整前态。保u′=−εψ至εp^(p−1)、Jrad=Id modp²、βΓ=ĉ0至p^(p−1)，physical除真Λ_t，KS靶1+pψ^(p+1)/2及两J_s不删。ordinary φ=V/dual F方向一致；任意lift差−ρ^(p−1)H0，只有raw整/权1/Q下降同时成立才压−λp varpiβ。满framing可换Weil支，不把各ĉ0/γ1当全作用常数。
 
-[物理Hodge/KS札记](notes/2026-11-29-original-physical-Hodge-Honda-KS-link.md)锁Λ²/Λ0²=r0 B′/(B′0 r(B))·Δ_H^-1，b0=B(0)是实际CM提升。GH整体Δ=1−u^(p+1)+u^(2p+2)W[[u^(p+1)]]，原靶物理微分必须乘1+(p/2)ψ^(p+1)，源Δ模p²为1；两真实J_s平方根及常数相位都保。B与Λ不再独立未知，续actual Igusa/Hodge整生成元和Ω/cochain，不任意抬modp根。
-
-[对偶点/character札记](notes/2026-11-30-original-Honda-dual-point-and-bounded-Cartier-character.md)：raw权先付Jrad≡Id modp，再由真实同源log唯一修正锁Jrad=Id modp²；实际R=φP的Γ=Nβ(α)，torsion log+单位差因子迫βΓ=ĉ0 modp^(p−1)。同Weil χ_Q的唯一degree<p代表系数Gauss有限和，c1/varpi^(p+1)=γ1∈W×，derivative=(γ1/ĉ0)varpiβ，物理需除真Λ_t。普通φ=V/dual F与R1200同源靶。有限微分类的任意lift差−ρ^(p−1)H0；只有raw整/权1/Q下降同时成立才压为−λp varpiβ。满framing可换Weil支，原Ω/Poincaré off-kernel单位及节点/低digits未删，续实接口。
+[raw Cartier/节点札记](notes/2026-11-30-original-raw-Cartier-coefficient-and-node-residue-bound.md)在原R_full先由finite-flat唯一degree<p代表和Q=0的整个scheme得a♯∈yR_full。跨Weil支γ1/ĉ0共同为κIg，齐次初始形在C=c0不恒零把径向精度提升成a♯/y−κIg∈m^N，N=(p−1)(p²−1)。真实node zw=varpi^t仅需m→(z,w,varpi)，全部整dualizing系数保留；第j项留数阶≥Nj/2−e v_p(j)>Mraw=2(m²+2e0+1)，e0=m(p+1)=e/2。因此这个规范比值不进入原fixed-P的完整下一p窗口；Poincaré off-kernel代表/一般Ω及pλ差仍未被删除。
 
 ## 其它分支和永久边界
 
