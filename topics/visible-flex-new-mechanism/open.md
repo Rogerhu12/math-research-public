@@ -1,6 +1,6 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** [HANDOFF](HANDOFF.md)记录当前状态与已读规则提交。此前及当前已登记结论、有限计算和失败见 log.md、[当前续日志](log-2026-11-30-continuation.md)、notes、results 索引及[更早问题](open-through-r933-proof-and-four-receivers-20261129.md)；这里保留尚须完成的真实数学任务。
+**进行中，未完成。** [HANDOFF](HANDOFF.md)记录当前状态与已读规则提交。此前及当前已登记结论、有限计算和失败见 log.md、[当前续日志](log-2026-11-30-afternoon.md)、notes、results 索引及[更早问题](open-through-r933-proof-and-four-receivers-20261129.md)；这里保留尚须完成的真实数学任务。
 
 ## 1. 完整闭曲面及同一度量极限
 
@@ -10,17 +10,19 @@
 
 ## 2. 当前直接求解
 
-### R935：同一800b完整腰部、周期闭合和真实硬帽布置
+### R935：两条真实空间链、周期边值与共同二阶场
 
-目标仍为中央真实弧长6/5的800ba02b…材料及共享96片turn。旧65f8保原开腰Cauchy类的弱Codazzi排除已刊，H2已自然返回，H4没有运行；不得续旧已排类或把定性障碍冒1e−6下界。原H5十六/H6十二/[H8九](notes/2026-11-30-r935-nine-local-spatial-changes-and-the-complete-macroscopic-witness.md)是同一37步链，H7独立九步不能加进来。H8独立η.923511、κτ2.64724，原π完整距离.810010低于.948960门，所有资格仍开。
+**R935：同g800ba02b…，中央真弧长6/5、共享96片turn。** H5十六+H6十二+H8九=同链37，H7独立不加。[H9真44态](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md) run46422122999：7新空间/23163新/2784578851291ns，官档15383177660/SHA1b6872cc…。独立η.926334、κτ2.535675、球−.05026345、最好整像.816764/D3.167015，所有全壳门未过。
 
-[H9已自然7新空间步至44态](notes/2026-11-30-r935-seven-released-waist-changes-and-the-whole-image-phase-return.md)，κτ改善而η/滚球/宏动未过；H11 run46426353242独立从真37步求[同一柱半径与全周期角闭合](results/R935-a-cylindrical-radius-and-the-angular-equation-for-an-entire-material-circle.md)。H11仍等自己的自然返回，不重跑父优化、不混接受计数。H11径积分E精确不能替代F/G闭合、两个周期和完整硬端连接。
+H10真可积高度从44已推ebdb1d19…，run46431870778中；共同轴/同一f六导/精确Gram双支/全半转有限球及原坏点、50×57新网。H12双静帽初始pose从同44已真推f5a2450e…/13:53:50 UTC，三轮规则未变；γ(y)/a(y)保逐t固定H，真帽点/法向/D、两内球必要预算及全6迹一起读，不沿用旧GRIP/RSTAR。两者新接受均待返。
 
-[H10同一可积高度的精确Gram带](results/R935-finite-single-axis-Gram-bands-for-one-integrable-height-on-the-retimed-shell.md)及共同轴权谱必要下界已刊。后继须依真实H9末态，用同一标量的两导、真倾斜轴、真实旧坏点和新独立全壳进行空间求解。[H12释放两个静帽的初始位置](results/R935-releasing-the-stationary-grip-positions-on-a-common-rotation-axis.md)保持800b和逐t固定H，允许共同轴yaw与相反z移；完整六迹和全部静帽伙伴同时改，旧GRIP/RSTAR常数不可沿用。有限凸行、锚点精配、全时间有限球都不代替空间全域与同g收敛。
+[H11真40态](notes/2026-11-30-r935-three-coupled-spatial-changes-after-the-cylindrical-coframe-search.md) run46426353242/job141874203378：37+3联合空间、44trial/7706新/2058645024490ns；官档15385144615/2079311B/SHA9f6e4434de3bb85eaa5badd7ea6906c48b6c057679fce9c91cb01d64ece98302。纯柱方向20/20未过，独立η.918258、κτ2.864362、球−.0421266、最大像距.816080/D3.155839，0全门。新[加权调和高与角](results/R935-weighted-harmonic-height-and-angle-for-a-prescribed-physical-radius.md)给同r的整环Dirichlet及两容量闭期、正耦合残量；还须λ=1、真实端角/全6迹。其后继将从40，不能与44混加。
+
+H13从44直接求[有界Gauss二形和共同Cartesian二阶场](results/R935-bounded-Gauss-principal-pairs-and-simultaneous-Cartesian-two-jet-recovery.md)：SO(3)标架、detS=K的完整四次分支、固定g连接下两切量/三协变Hessian在同一周期C²场一起实现；324/864空间系数、47×53新网及实际全壳球/宏观。局部目标不授Codazzi或连续全域。
 
 ### R940B与新R940C：两固定材料的当前真实空间变化
 
-**R940B：同一单硬帽/自由下端材料。** [真峰修复与三耦合步](notes/R940B-the-actual-whole-ring-curvature-repair-and-three-coupled-updates.md) run46426894514/job141876055618已成功：全圈宽.24/gain.65修复旧4.663峰，κτ1.37477→.86945；再三空间+图步.085/.085/.22，合4空间3图/1721470912236ns。官档15384814333/1973038B/SHA510b9870af577866a6731633cff7ddfd4513836760c8a02aa202073f0eb6ac88。8全网/149邻点η≤.30070201，D10.18818058、κτ.87003808、两序全时有限球−1.2310541e−8、held3.07136049、partner+.18395728。连续reach/度量仍未证；下一大分布Cartesian二阶场直接用此实际态，不再复跑原峰。
+**R940B：同一单硬帽/自由下端材料。** [真峰修复与三耦合步](notes/R940B-the-actual-whole-ring-curvature-repair-and-three-coupled-updates.md) run46426894514/job141876055618已成功：全圈宽.24/gain.65修复旧4.663峰，κτ1.37477→.86945；再三空间+图步.085/.085/.22，合4空间3图/1721470912236ns。官档15384814333/1973038B/SHA510b9870af577866a6731633cff7ddfd4513836760c8a02aa202073f0eb6ac88。8全网/149邻点η≤.30070201，D10.18818058、κτ.87003808、两序全时有限球−1.2310541e−8、held3.07136049、partner+.18395728。连续reach/度量仍未证；B新后继同次提交：固定原B、实际4空间3图末态，复用H13局部Gauss核并在整袖周期Cartesian及完整下帽平移中实现，3曲率权×2法圈权；保旧137峰/上肩全径41组，新57×157工作/65×173留出、79角真实体和113角法圈，实际同D的双序球/宏动全部重测，未有新接受。
 
 **R940C：独立宽帽和收腰固定新g。** [首实返](notes/R940C-first-three-physical-and-three-material-changes-on-the-new-fixed-metric.md) run46430081435/job141887193521：3空间3图/124547156377ns；官档15384133116/13533B/SHA3f1b6f2e968d92c25e9ef62020f13df9e5606a923b409d6488cbafe70dca32cf。49×101 η.492374，D10.19052343、held3.15853242=.309948D，κτ1.12145466、球+.0007575662，仍厚度失败。固定D(t)=2.37+.5(1−S7)−.9sin⁴、v=1+sin⁴/20、m²=v²+D′²；精确闭参照宏动0，新g不借B资格。下一倒数径向真实空间场已投：保旧49×101/137峰/上肩(.45,0)→(.35,0)真内球弦，新59×151；同中心支撑、二形矩阵/全部三Gram与本态D/宏动一起测。
 
