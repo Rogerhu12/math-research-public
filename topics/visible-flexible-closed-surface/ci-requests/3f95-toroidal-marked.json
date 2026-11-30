@@ -1,27 +1,30 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "requested_at_utc": "2026-11-30 03:54:09 UTC",
-  "workflow_commit": "7a50fa88ce03831f32356b53aaf64ae8fe7655c5",
-  "scientific_source": "698e07baa6cf46ed1944ac39b8be601d9503d370",
-  "reconstruction_source": "41ece2da3582003af3ae0e95dc9f68c4fe2c63e8",
-  "original_source": "66b39787205ac2f17f7c48d1939b286f95d42bf0",
-  "purpose": "Apply the actual full Cartesian metric Jacobian in all 48650 clamped physical coefficients immediately after the two known stress steps. Authenticate the entire 62ea/f162 or 37adc/6774 chain separately, retain its own fixed target and parent witness, and independently verify every final scaled coefficient on seven material grids, the three physical integrals and both marked rims.",
+  "requested_at_utc": "2026-11-30 07:21:24 UTC",
+  "workflow_commit": "1a8796c0ca2673e1cd70e91ee98ebb33a5f6737b",
+  "scientific_source": "7277b02f9781e4c96c8d9108ad2fe6b97b772206",
+  "reconstruct_b33": "698e07baa6cf46ed1944ac39b8be601d9503d370",
+  "reconstruct_f162": "41ece2da3582003af3ae0e95dc9f68c4fe2c63e8",
+  "reconstruct_original": "66b39787205ac2f17f7c48d1939b286f95d42bf0",
+  "target": "62eabbfcd016381b674b153533fcc02f152a2925734613baa148cad80261edc5",
+  "field": "b33c43c9235996678dcb9ec65edb94814e7c232b6b0075b89bcb52c3a8864b73",
+  "coefficient": "1bf5e8279af0ef9ec1e34cb401e7bdbab9ede93c9d198e50fe9969c9e112e3b8",
+  "parent_point_lower": 0.00065455846287412,
+  "previous_whole_receipt": "01d6e59d612ceb7a6d674f774851fba6bd7cd4eb588155eae6e806d2d207c0ba",
+  "model": "Cumulative actual nonlinear inlet overshoots and normalized derivative regularization on all clamped position coordinates",
   "physical_shape": [
     175,
     278
   ],
-  "lsmr_iterations": [
-    85,
-    115
+  "passes": [
+    95,
+    125,
+    145
   ],
-  "peak_powers": [
-    2,
-    5
-  ],
-  "outer_levels": 4,
+  "new_outer_levels": 3,
   "inner_steps": 16,
-  "actual_operator_fixture_run": 46348934318,
-  "prior_strict_identity_failure_run": 46348769771,
-  "independent_3cb0_cover_unchanged": 46341709794,
+  "separate_3cb0": 46341709794,
+  "measure_policy": "Record all three physical integrals and two-rim marked energy on the actual final coefficient. Seven strict spectral decreases and the true geometric gates remain active.",
+  "actual_comparisons": 221184,
   "no_artifacts": true
 }
