@@ -109,7 +109,7 @@ def solve_phase_nodes(data,old,n,m,J,iterations,ratio=12.,damp=.004):
 
 
 def ray(data,groups,direction,obs):
-    factors=(.015625,.03125,.0625,.125,.25,.5,.75,1.,1.25,1.5)
+    factors=(.0009765625,.001953125,.00390625,.0078125,.015625,.03125,.0625,.125,.25,.5,.75,1.,1.25,1.5)
     tested=[g.scan(direction,(0.,)+factors,need_rows=False)[0] for g in obs]
     candidates=[(max(a[j+1] for a in tested),s) for j,s in enumerate(factors)
                 if all(a[j+1]<a[0]-2e-14 for a in tested)]
@@ -225,7 +225,9 @@ def main(o):
             actual,receipt=ray(data,groups,p,obs)
             T.emit("phase-resolved-full-physical-observation",step=i,branch=name,chosen=actual is not None,**receipt)
             if actual is not None:candidates.append((max(receipt["all_after"]),name,actual,receipt))
-        if not candidates:break
+        if not candidates:
+            T.emit("phase-node-level-retains-the-previous-physical-field",level=i,basis=[n,m,J],position_groups=identities)
+            continue
         _,name,trial,receipt=min(candidates,key=lambda v:v[0])
         sha=C.save_group(o.work/f"phase-increment-{i}.npz",trial)
         groups.append(trial);identities.append(sha)
