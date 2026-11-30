@@ -1,0 +1,1414 @@
+{
+  "identity": "R935-H31-adaptive-metric-and-curvature-on-three-work-grids-from-the-measured-57-operations",
+  "panels": 96,
+  "seconds": 3200,
+  "terminal_reserve": 460,
+  "cache_mb": 580,
+  "interior_knots": [
+    0,
+    0.14,
+    0.25,
+    0.335,
+    0.46,
+    0.58,
+    0.7,
+    0.78,
+    0.85
+  ],
+  "active_per_group": 5,
+  "merit": [
+    2.8,
+    3.1,
+    2.2,
+    3.3,
+    0.45,
+    0.042,
+    0.044,
+    0.4,
+    0.8
+  ],
+  "regularize": 0.055,
+  "minimum_decrease": 1e-8,
+  "seam_limit": 1e-7,
+  "holdout_phases": [
+    0,
+    0.13,
+    0.3,
+    0.46,
+    0.67,
+    0.83,
+    1
+  ],
+  "jacobian_step": 2e-7,
+  "jacobian_tolerance": 0.0004,
+  "extra_rows": {
+    "eta_for_weak_necessary_rows": 0.000001,
+    "compact_tests": [
+      [
+        0.075,
+        0.068,
+        0,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        1.5,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        3.1,
+        1.4
+      ],
+      [
+        0.075,
+        0.068,
+        4.7,
+        1.4
+      ],
+      [
+        0.24,
+        0.19,
+        0,
+        1.8
+      ],
+      [
+        0.24,
+        0.19,
+        3.1,
+        1.8
+      ],
+      [
+        0.36,
+        0.19,
+        1.25,
+        1.65
+      ],
+      [
+        0.36,
+        0.19,
+        4.35,
+        1.65
+      ],
+      [
+        0.62,
+        0.18,
+        0.25,
+        1.7
+      ],
+      [
+        0.62,
+        0.18,
+        2.9,
+        1.7
+      ],
+      [
+        0.7,
+        0.14,
+        1.5,
+        1.8
+      ],
+      [
+        0.7,
+        0.14,
+        4.4,
+        1.8
+      ]
+    ],
+    "inner_center_diameter": true
+  },
+  "actual_parent": {
+    "source_family": "retimed selected source and sixteen complete Cartesian changes",
+    "run": 46408006661,
+    "job": 141811268332,
+    "artifact": 15374067903,
+    "size": 1409711,
+    "sha256": "71e02d31a43e7cbc7edbe5feadc8cb33f1bbefc069af446841b88678a7e0890e",
+    "material": "800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb",
+    "accepts": 16,
+    "trials": 224,
+    "charged": [
+      9703,
+      626454500053
+    ]
+  },
+  "branch_parent": {
+    "kind": "implicit",
+    "run": 46412127330,
+    "job": 141825460591,
+    "artifact": 15375382032,
+    "size": 1478020,
+    "sha256": "9924230a34e9732c6f631484fa095f62d709b312869f5f9d68a8e88f9d094768",
+    "accepts": 12,
+    "charged": [
+      7897,
+      360410498609
+    ]
+  },
+  "local_parent": {
+    "run": 46414869388,
+    "job": 141834879577,
+    "head": "a497f7d3e167cd718fdfb76c64d086fdde74f599",
+    "artifact": 15378766146,
+    "size": 1609336,
+    "sha256": "fe08761ddb345adb5ab2a8f49c26aa0e4cb2de063e53d53d833efaf89289accd",
+    "accepts": 9,
+    "charged": [
+      11154,
+      2028637188994
+    ]
+  },
+  "support_modes": [
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "holdout": [
+    51,
+    63,
+    0.47,
+    0.395
+  ],
+  "signed_step": 3e-7,
+  "signed_tolerance": 0.0008,
+  "admissible_lift": [
+    -0.62,
+    0.85
+  ],
+  "radial_windows": [
+    [
+      0.025,
+      0.56
+    ],
+    [
+      0.065,
+      0.285
+    ],
+    [
+      0.19,
+      0.45
+    ],
+    [
+      0.3,
+      0.58
+    ],
+    [
+      0.45,
+      0.75
+    ],
+    [
+      0.57,
+      0.835
+    ]
+  ],
+  "levels": [
+    {
+      "breaks": [
+        0,
+        0.075,
+        0.14,
+        0.21,
+        0.28,
+        0.34,
+        0.4,
+        0.48,
+        0.56,
+        0.64,
+        0.73,
+        0.8,
+        0.85
+      ],
+      "angles": 12,
+      "grids": [
+        [
+          16,
+          21,
+          0.22,
+          0.44
+        ],
+        [
+          19,
+          25,
+          0.62,
+          0.75
+        ]
+      ],
+      "phases": [
+        0,
+        0.335,
+        0.66,
+        1
+      ],
+      "rounds": 1,
+      "shoulder": {
+        "radial": 33,
+        "outer_radial": 15,
+        "angles": 31,
+        "divide": [
+          0.25,
+          0.66
+        ],
+        "join": [
+          0.09,
+          0.72
+        ],
+        "fold": [
+          0.71,
+          0.818
+        ],
+        "pose_slot": 1,
+        "endpoint_tolerance": 2e-7,
+        "curvature_aim": 0.97,
+        "curvature_weight": 0.43,
+        "endpoint_weight": 0.37,
+        "torsion_weight": 0.2,
+        "angular_weight": 0.42,
+        "cauchy": {
+          "stop": 0.445,
+          "blend": 0.27,
+          "modes": 11,
+          "radial_knots": 33,
+          "chart_minimum": 0.16,
+          "rtol": 2e-8,
+          "atol": 7e-10,
+          "minimum_steps": 19
+        },
+        "twist_rounds": 2,
+        "spherical_profiles": [
+          [
+            1,
+            0,
+            0,
+            0.015,
+            0.78,
+            0
+          ],
+          [
+            -1,
+            0,
+            0,
+            0.04,
+            0.89,
+            0
+          ],
+          [
+            1,
+            0.115,
+            0,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            1,
+            0.115,
+            0.5,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            1,
+            0.115,
+            1,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            1,
+            0.115,
+            1.5,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            0,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            0.5,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            1,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            1.5,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            1,
+            0.185,
+            0.25,
+            0.21,
+            0.77,
+            0.75
+          ],
+          [
+            1,
+            0.185,
+            1.25,
+            0.21,
+            0.77,
+            -0.75
+          ],
+          [
+            -1,
+            0.21,
+            0.75,
+            0.24,
+            0.88,
+            0.75
+          ],
+          [
+            -1,
+            0.21,
+            1.75,
+            0.24,
+            0.88,
+            -0.75
+          ]
+        ],
+        "ridge": 0.05,
+        "amplitude_trust": 0.72,
+        "fold_difference": 0.000003,
+        "direction_difference": 0.00012,
+        "line_search": [
+          1,
+          0.58,
+          0.29,
+          0.12,
+          -0.2
+        ],
+        "peak_weight": 0.44,
+        "moment_mesh": [
+          48,
+          37
+        ],
+        "moment_waist": [
+          0.012,
+          0.073
+        ],
+        "moment_cap": [
+          0.773,
+          0.829
+        ],
+        "moment_prototypes": [
+          0.48,
+          1
+        ],
+        "moment_tolerance": 4e-12,
+        "moment_maximum_debit": 3e-8,
+        "sheet_profiles": [
+          [
+            "towards-waist",
+            0,
+            0,
+            0.12,
+            0.58,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            0,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            0.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            1,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            1.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.055,
+            0.25,
+            0.36,
+            0.79,
+            0.65
+          ],
+          [
+            "towards-waist",
+            0.055,
+            1.25,
+            0.36,
+            0.79,
+            -0.65
+          ],
+          [
+            "towards-cap",
+            0,
+            0,
+            0.12,
+            0.58,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            0,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            0.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            1,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            1.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.055,
+            0.25,
+            0.36,
+            0.79,
+            0.65
+          ],
+          [
+            "towards-cap",
+            0.055,
+            1.25,
+            0.36,
+            0.79,
+            -0.65
+          ]
+        ],
+        "moment_speed_fractions": [
+          1,
+          0.5,
+          0.25,
+          0.125,
+          0.0625
+        ],
+        "polar_integration": {
+          "radial_cells": 13,
+          "angular_order": 12,
+          "relative_cutoff": 1e-12
+        }
+      },
+      "opening_trials": [
+        [
+          4,
+          0.65
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0.4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "repair_variant": 4,
+      "repair_fraction": 0.63,
+      "repair_scales": [],
+      "frame_weights": [],
+      "pose_trust": 0.15,
+      "objectives": [
+        [
+          2.9,
+          3,
+          2.2,
+          3.2,
+          0.5,
+          0.04,
+          0.04,
+          0.4,
+          0.7
+        ],
+        [
+          2.7,
+          3,
+          2.8,
+          4,
+          0.5,
+          0.03,
+          0.03,
+          0.3,
+          0.9
+        ]
+      ],
+      "lp_scales": [
+        0.65,
+        0.27,
+        0.09
+      ],
+      "damping": 0.012,
+      "bulk_trust": 0.095,
+      "fit_iterations": 48
+    },
+    {
+      "breaks": [
+        0,
+        0.05,
+        0.1,
+        0.145,
+        0.19,
+        0.235,
+        0.28,
+        0.325,
+        0.365,
+        0.41,
+        0.455,
+        0.5,
+        0.55,
+        0.59,
+        0.64,
+        0.69,
+        0.74,
+        0.79,
+        0.825,
+        0.85
+      ],
+      "angles": 16,
+      "grids": [
+        [
+          22,
+          29,
+          0.37,
+          0.34
+        ],
+        [
+          27,
+          35,
+          0.67,
+          0.58
+        ]
+      ],
+      "phases": [
+        0,
+        0.245,
+        0.49,
+        0.755,
+        1
+      ],
+      "rounds": 1,
+      "shoulder": {
+        "radial": 51,
+        "outer_radial": 21,
+        "angles": 41,
+        "divide": [
+          0.25,
+          0.66
+        ],
+        "join": [
+          0.04,
+          0.75
+        ],
+        "fold": [
+          0.71,
+          0.818
+        ],
+        "pose_slot": 1,
+        "endpoint_tolerance": 2e-7,
+        "curvature_aim": 0.97,
+        "curvature_weight": 0.63,
+        "endpoint_weight": 0.37,
+        "torsion_weight": 0.2,
+        "angular_weight": 0.42,
+        "cauchy": {
+          "stop": 0.5,
+          "blend": 0.31,
+          "modes": 14,
+          "radial_knots": 42,
+          "chart_minimum": 0.16,
+          "rtol": 2e-8,
+          "atol": 7e-10,
+          "minimum_steps": 19
+        },
+        "twist_rounds": 3,
+        "spherical_profiles": [
+          [
+            1,
+            0,
+            0,
+            0.015,
+            0.78,
+            0
+          ],
+          [
+            -1,
+            0,
+            0,
+            0.04,
+            0.89,
+            0
+          ],
+          [
+            1,
+            0.115,
+            0,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            1,
+            0.115,
+            0.5,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            1,
+            0.115,
+            1,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            1,
+            0.115,
+            1.5,
+            0.14,
+            0.66,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            0,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            0.5,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            1,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            -1,
+            0.21,
+            1.5,
+            0.24,
+            0.89,
+            0
+          ],
+          [
+            1,
+            0.185,
+            0.25,
+            0.21,
+            0.77,
+            0.75
+          ],
+          [
+            1,
+            0.185,
+            1.25,
+            0.21,
+            0.77,
+            -0.75
+          ],
+          [
+            -1,
+            0.21,
+            0.75,
+            0.24,
+            0.88,
+            0.75
+          ],
+          [
+            -1,
+            0.21,
+            1.75,
+            0.24,
+            0.88,
+            -0.75
+          ]
+        ],
+        "ridge": 0.05,
+        "amplitude_trust": 1.1,
+        "fold_difference": 0.000003,
+        "direction_difference": 0.00012,
+        "line_search": [
+          1,
+          0.58,
+          0.29,
+          0.12,
+          -0.2
+        ],
+        "peak_weight": 0.7,
+        "moment_mesh": [
+          64,
+          47
+        ],
+        "moment_waist": [
+          0.012,
+          0.073
+        ],
+        "moment_cap": [
+          0.773,
+          0.829
+        ],
+        "moment_prototypes": [
+          0.48,
+          1
+        ],
+        "moment_tolerance": 4e-12,
+        "moment_maximum_debit": 3e-8,
+        "sheet_profiles": [
+          [
+            "towards-waist",
+            0,
+            0,
+            0.12,
+            0.58,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            0,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            0.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            1,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.07,
+            1.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-waist",
+            0.055,
+            0.25,
+            0.36,
+            0.79,
+            0.65
+          ],
+          [
+            "towards-waist",
+            0.055,
+            1.25,
+            0.36,
+            0.79,
+            -0.65
+          ],
+          [
+            "towards-cap",
+            0,
+            0,
+            0.12,
+            0.58,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            0,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            0.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            1,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.07,
+            1.5,
+            0.16,
+            0.64,
+            0
+          ],
+          [
+            "towards-cap",
+            0.055,
+            0.25,
+            0.36,
+            0.79,
+            0.65
+          ],
+          [
+            "towards-cap",
+            0.055,
+            1.25,
+            0.36,
+            0.79,
+            -0.65
+          ]
+        ],
+        "moment_speed_fractions": [
+          1,
+          0.5,
+          0.25,
+          0.125,
+          0.0625
+        ],
+        "polar_integration": {
+          "radial_cells": 18,
+          "angular_order": 17,
+          "relative_cutoff": 1e-12
+        }
+      },
+      "opening_trials": [
+        [
+          5,
+          0.75
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0.55
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "repair_variant": 4,
+      "repair_fraction": 0.63,
+      "repair_scales": [],
+      "frame_weights": [],
+      "pose_trust": 0.15,
+      "objectives": [
+        [
+          2.9,
+          3,
+          2.2,
+          3.2,
+          0.5,
+          0.04,
+          0.04,
+          0.4,
+          0.7
+        ],
+        [
+          2.7,
+          3,
+          2.8,
+          4,
+          0.5,
+          0.03,
+          0.03,
+          0.3,
+          0.9
+        ]
+      ],
+      "lp_scales": [
+        0.65,
+        0.27,
+        0.09
+      ],
+      "damping": 0.012,
+      "bulk_trust": 0.095,
+      "fit_iterations": 75
+    }
+  ],
+  "uniform_weak_floor": 0.1,
+  "extension_ends": [
+    0.48,
+    0.7
+  ],
+  "waist_parent": {
+    "run": 46422122999,
+    "job": 141859674466,
+    "head": "757c6d0523e730e5918112cd02a180544c761853",
+    "artifact": 15383177660,
+    "size": 1603930,
+    "sha256": "1b6872cc916907d755a1117303df46af590639fe58e923f24c748732de111977",
+    "accepts": 7,
+    "trials": 90,
+    "charged": [
+      23163,
+      2784578851291
+    ]
+  },
+  "gauss_parent": {
+    "run": 46433959078,
+    "job": 141900838164,
+    "head": "dab8fedeb0bc430a1bf8489c7dac6c55e3187f1a",
+    "artifact": 15388346228,
+    "size": 1453869,
+    "sha256": "83f5b691d8149591cf3dfc4d6a494f88ea0ebd4d9e753be5497bdbb7f5129ddd",
+    "charged": [
+      5459,
+      1365610196586
+    ],
+    "accepts": 1,
+    "trials": 21
+  },
+  "separate_cap_run": {
+    "run": 46433080525,
+    "job": 141897707520,
+    "artifact": 15388207058,
+    "size": 1645920,
+    "sha256": "a68f3e635957799fb59351016279564163759cf4162020dda8717b3c62aa7569",
+    "charged": [
+      7826,
+      1926018059888
+    ],
+    "accepts": 3,
+    "trials": 78
+  },
+  "original_empty_spline": [
+    [
+      0,
+      0.075,
+      0.14,
+      0.21,
+      0.28,
+      0.34,
+      0.4,
+      0.48,
+      0.56,
+      0.64,
+      0.73,
+      0.8,
+      0.85
+    ],
+    12
+  ],
+  "synchronized_parent": {
+    "run": 46441688536,
+    "job": 141928138096,
+    "head": "6be0d2aa68521414f903f7a8627075fe2f6a809e",
+    "artifact": 15394865201,
+    "size": 146712,
+    "sha256": "efa64eec05993431179bea07152a2f31ea978503b088474712bddfed5b9c79ce",
+    "accepts": 2,
+    "trials": 43,
+    "charged": [
+      15418,
+      2948589600099
+    ]
+  },
+  "radius_terminal": {
+    "run": 46453473780,
+    "attempt": 2,
+    "job": 141971585247,
+    "head": "e013cbb762ac94aee97c26ff0ceeb2cf5f39854a",
+    "artifact": 15395573763,
+    "size": 1803335,
+    "sha256": "15557cb8c38c2a1b85f5685a12df8445c4d290f817dd31effc470e10c2b79559",
+    "counts": [
+      0,
+      0
+    ],
+    "charged": [
+      5387,
+      1339602906488
+    ]
+  },
+  "include_additional_frame_fit": true,
+  "intervals": [
+    0,
+    0.2,
+    0.35,
+    0.49,
+    0.58,
+    0.73,
+    0.85,
+    1
+  ],
+  "spectral_parent": {
+    "run": 46462617352,
+    "job": 142002647726,
+    "head": "73b943c67247cf81f962951fce972140417899b1",
+    "artifact": 15404345530,
+    "size": 23162,
+    "sha256": "c0bb155aca1ca85294ca48210f00847ff02dc6633469565f766000aaa3fa2dc7",
+    "counts": [
+      1,
+      4
+    ],
+    "charged": [
+      9720,
+      2980433298061
+    ]
+  },
+  "failed_shoulder_evaluation": {
+    "run": 46475341987,
+    "job": 142047865617,
+    "head": "bf63bb8f9706569039f4c7a04c1e9742d7fc9d6d",
+    "artifact": 15407655099,
+    "size": 1804654,
+    "sha256": "af61ffa012e4fc46f7995ac5b38961f621295f9d43f9c672692db4e086180b69",
+    "charged": [
+      4059,
+      1231588183468
+    ],
+    "terminal_error": "KeyError('replay_scales')"
+  },
+  "registered_motion": {
+    "initial_points": 72,
+    "exchanges": 3,
+    "weight_iterations": 18
+  },
+  "starting_family": "spectral shell",
+  "actual_spatial_shot": {
+    "run": 46485032592,
+    "job": 142082173290,
+    "head": "c2bf9da9ecee0182c42e484cd6f17f27917a2620",
+    "artifact": 15412154533,
+    "size": 3398709,
+    "sha256": "eafe0ebec67401a882671f7566abb84ea69eb615197363fa3cebb30f96ede3ac",
+    "counts": [
+      1,
+      3
+    ],
+    "charged": [
+      11471,
+      2953164966769
+    ]
+  },
+  "holdout_title": "independent complete through-shoulder waist shells",
+  "shared_registration_blob": "f204700e0f1d804dabd934514e21cf377ac50b7a",
+  "current_problem_readme": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "axis_reserve": 250,
+  "axis_grids": [
+    [
+      21,
+      27,
+      0.31,
+      0.13
+    ],
+    [
+      25,
+      33,
+      0.61,
+      0.38
+    ],
+    [
+      23,
+      31,
+      0.79,
+      0.55
+    ]
+  ],
+  "axis_hold": [
+    37,
+    43,
+    0.57,
+    0.41
+  ],
+  "axis_hold_phases": [
+    0,
+    0.16,
+    0.375,
+    0.65,
+    0.84,
+    1
+  ],
+  "axis_phases": [
+    0,
+    0.39,
+    0.73,
+    1
+  ],
+  "axis_iterations": 6,
+  "axis_trust": 0.28,
+  "axis_steps": [
+    1,
+    0.46,
+    0.21,
+    0.095,
+    0.04,
+    0.015
+  ],
+  "physical_weights": [
+    4,
+    0.95,
+    0.64,
+    0.45,
+    1.02,
+    0.38
+  ],
+  "bulk_absolute_sum": 0.16,
+  "other_real_gauss": {
+    "run": 46494784416,
+    "job": 142116634366,
+    "head": "c2cea707b6cfc18044c5c0b805ef8b822179b70d",
+    "artifact": 15421020005,
+    "size": 4572254,
+    "sha256": "a8f8db01001e0b40e20d04676906687e747e280c9979395730ad7e457d60f60f",
+    "counts": [
+      1,
+      4
+    ],
+    "charged": [
+      12757,
+      3263573172813
+    ]
+  },
+  "blend_fields": {
+    "cells": [
+      [
+        0.02,
+        0.32
+      ],
+      [
+        0.12,
+        0.55
+      ],
+      [
+        0.23,
+        0.59
+      ],
+      [
+        0.32,
+        0.5
+      ],
+      [
+        0.4,
+        0.7
+      ],
+      [
+        0.53,
+        0.83
+      ],
+      [
+        0.66,
+        0.97
+      ]
+    ],
+    "mode": [
+      0,
+      1,
+      -1,
+      2,
+      -2,
+      3,
+      -3
+    ],
+    "xyz_mode": [
+      0,
+      1,
+      -1,
+      2,
+      -2
+    ]
+  },
+  "blend_ridge": 0.035,
+  "measured_spatial_parent": {
+    "run": 46511175521,
+    "job": 142174583277,
+    "head": "48cff3a29acc562e102684de558b20ce2be7fcf8",
+    "artifact": 15423102728,
+    "size": 1059263,
+    "sha256": "6856f35b09c960520cf453cb98dc95bbc1b083d1148ae93eb2bc501738a7437d",
+    "counts": [
+      3,
+      19
+    ],
+    "paid": [
+      772,
+      201616848263
+    ]
+  },
+  "cone_iterations": 9,
+  "cone_scales": [
+    1,
+    0.65,
+    0.36,
+    0.16,
+    0.07,
+    0.025
+  ],
+  "tangent_cone": {
+    "angles": 8,
+    "tan_theta": 0.32,
+    "projected_tangent_lower": 0.78,
+    "relative_target": 0.44,
+    "curvature_ratio": 1.18,
+    "cuts_per_half": 2,
+    "control_box": 0.15,
+    "blend_unit": 0.2,
+    "xyz_unit": 0.05,
+    "l1_cost": 0.002,
+    "l1_budget": 8,
+    "exchange_rounds": 24,
+    "lp_seconds": 14,
+    "exchange_tolerance": 0.005,
+    "weights": [
+      2.4,
+      2.4,
+      4,
+      3.5,
+      1.65,
+      0.45,
+      0.48,
+      0.22,
+      0.7,
+      0.24
+    ]
+  },
+  "inherited_hold": [
+    [
+      37,
+      43,
+      0.57,
+      0.41
+    ],
+    [
+      0,
+      0.16,
+      0.375,
+      0.65,
+      0.84,
+      1
+    ],
+    {
+      "initial_points": 72,
+      "exchanges": 3,
+      "weight_iterations": 18
+    }
+  ],
+  "current_tangent_parent": {
+    "run": 46514197228,
+    "job": 142185269799,
+    "head": "76495bba708c9f2ad785a57d002a08fb258cfc8a",
+    "artifact": 15424721248,
+    "size": 1054703,
+    "sha256": "ba57db8110162e80a88a51cc39b0505841ce1ff70abfd5bd90ec3875cc150de3",
+    "counts": [
+      5,
+      10
+    ],
+    "paid": [
+      669,
+      217369795194
+    ]
+  },
+  "adaptive_targets": [
+    [
+      0.7,
+      1.035
+    ],
+    [
+      0.85,
+      1.09
+    ],
+    [
+      0.92,
+      1.12
+    ]
+  ],
+  "minimum_model_eta": 0.015
+}
