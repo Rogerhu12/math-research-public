@@ -1,0 +1,32 @@
+{
+  "schema": "closed-ordinary-publication-synchronizations-v1",
+  "basis": "9b21a7db78d4f8ec4a17f383c0c04330cd867519",
+  "existing_reader": {
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_archived_file_identity_tables.mjs",
+    "bytes": 1968,
+    "git_blob_sha": "86c6dbad53acf23193d07bfe65ee450ba3d5b146",
+    "sha256": "879498feace04f39b29e6b5ccf0d269913d3a96805405419b7974732451b5dc9"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r67-r69-publication.json",
+        "name": "2026-11-12-root-r67-r69-publication.json",
+        "bytes": 11665,
+        "git_blob_sha": "9804235914519c1ec4473405351cae5a2779b7c6",
+        "sha256": "a092dd3e0d48cb63f58741b3c6ba266d1df6a4231dcdab8ee75d0d2d71a608f4"
+      },
+      "new_note": {
+        "role": "Closed historical publication pull record with lossless column dictionary",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-12-root-r67-r69-publication.json",
+        "name": "2026-11-12-root-r67-r69-publication.json",
+        "bytes": 5615,
+        "sha256": "a4cc2e9c94505f4a1e1d7efac170fbd9a8a8cc0922b847cd18fcf73b87242b42",
+        "git_blob_sha": "ed0338813b908e8fa3c39d596dfe49ca2a9bb8e8"
+      },
+      "bytes_saved": 6050,
+      "scope": "Only the ended ordinary R67–R69 publication receipt and its fully concluded owned-cache disposition. The 47 distinct original pull heads, all 47 exact UTC strings, review identity per synchronization, operation and Boolean remain reconstructible from the compact table. Original failure, exit, merge, deletion and scope remarks outside this field remain literal. No original Git input, science packet or restore parent is touched."
+    }
+  ],
+  "net_topic_if_all": 6050
+}
