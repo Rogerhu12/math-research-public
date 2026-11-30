@@ -40,7 +40,7 @@ def tables(a):
             for sign in (-1,1):
                 path=a.out/f"rhs-{i}-{sign}.npy"
                 subprocess.run([sys.executable,"-u",__file__,"--source",a.source,"--seed",a.seed,"--out",path,
-                                "--coordinates","local","--axis",str(i),"--delta",repr(sign*1e-8),"--rhs"],check=True)
+                                "--coordinates","local","--axis",str(i),"--delta="+repr(sign*1e-8),"--rhs"],check=True)
                 numbers.append(np.load(path,allow_pickle=False))
             deriv=(numbers[1]-numbers[0])/(2e-8);analytic=A[:,-m+i].toarray().ravel()/scale[i-1]
             gap=float(abs(deriv-analytic).max()/max(1.,float(abs(analytic).max())))
@@ -59,6 +59,11 @@ if __name__=="__main__":
     else:
         a.out.mkdir(parents=True,exist_ok=True)
         for mode in ("original","local"):
+            if mode=="original" and (a.out/"original.json").exists() and (a.out/"original-F.npy").exists():
+                row=json.loads((a.seed/"summary.json").read_text())
+                if json.loads((a.out/"original.json").read_text())["raw"]!=row["raw_sha256"]:
+                    raise ValueError("Different physical root in recovered original Jacobian")
+                continue
             subprocess.run([sys.executable,"-u",__file__,"--source",a.source,"--seed",a.seed,"--out",a.out,"--coordinates",mode],check=True)
         A,B=[np.load(a.out/(n+"-F.npy"),allow_pickle=False) for n in ("original","local")]
         delta=float(abs(A-B).max())

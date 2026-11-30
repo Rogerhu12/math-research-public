@@ -91,6 +91,14 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/initial
+      - name: Recover the completed original physical full Jacobian response
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15381160101
+          run-id: 46424395686
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/rates
       - name: Replay the complete source field and certify the new physical parameter columns by independent differences
         run: |
           owner="$TOPIC/scripts/geometry_605683e0_cone/soft_turns"
