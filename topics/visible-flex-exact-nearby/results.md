@@ -225,3 +225,5 @@
 - [R176：有限Sobolev入射数据的真实全非线性半球](results/R176-full-nonlinear-hemisphere-for-finite-Sobolev-incoming-data.md)：d4全mixed区与真极帽同解；uniform coercive入射边界估计、独立均值及有限shooting degree后去截断，给实际固定metric C²嵌入半球。仍须两银行闭合及最终定量条件。
 
 - [R181：精确径向坐标自由度与主分支控制的重复](results/R181-exact-radial-gauge-and-no-second-principal-branch-control.md)：q/k两势有完整Schwarzian gauge；预补两径向导数的k在异特征主散射仅为4q倍q，不能作第二独立通道。保原分尾阶cubic设计。
+
+- [R178：仅以真实末端曲率值监控的正侧延拓](results/R178-positive-continuation-on-the-actual-terminal-curvature-ball.md)：用真Z A0≤9e−11代旧两分量A3门，raw L2模块、先全图吸收再投影及六阶19/20插值给uniform紧性；保body/cut门、原mean/选高与t1未付。
