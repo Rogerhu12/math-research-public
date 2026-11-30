@@ -206,3 +206,6 @@
 
 - 2026-11-30 05:07:54 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表固定CM Taylor/Hankel两支。根亲读Hopkins–Gross原5.5、12.3、21.6、21.13、23.5、23.7，重核Lagrange系数、p阶数、两个退化分支及split先整除后除p的条件。给E137自己Norm11序列适用说明，未把局部形式读者当∞非消。H逐字归档并压缩已登记完整原轨线。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开97b2abf09ecfd28c159f0c7da737cab9d4efb940、私库2ca28b227cd217fb14afa5cb34717a4999902555，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:07:53 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:11:53 UTC｜Astra-rank2-Sha-0b097461-20261127：R1081：发表真实signed BF低阶源。根逐项读BL2.14/11/3.15、PR8.4及Rubin AWS II3.4、VII1.2/1.6/1.7/1.9、3.4/3.6、2.7/7，修正定理标签并核真实aτ、固定F先M后F、N_n系数单射、finite-colength局部控制、norm-one切片、vertical minor和混极、物理conjugate-row Bockstein。旧错引用草稿未发表；未把固定reader当BF非零。H逐字归档。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开456d8bd128eb8c3bc9c4d6feeee22f5a76e14477、私库358f90eb66c940f7750db73d04f8245349124535，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:11:52 UTC；执行端均不可用，未执行成功。

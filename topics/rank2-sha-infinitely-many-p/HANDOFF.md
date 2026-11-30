@@ -7,7 +7,7 @@
 固定E/Q、rank≥2，对无穷不同p证明通常全Sha[p∞]有限；固定有限族可鸽巢。条件桥、有限p、变曲线不算完成。每条完整结论独立提交立即推；根独占refs/H/open/log/index；非FF立即真实pull --rebase核新规则再推，禁force。两库发表前且至少每小时pull；四README有变只读差异，读点记H。根8只在执行端真故障时许可API小文本备份，API不计pull。根12不加批准门；根16新代理gpt-6.2-astra/ultra、fork:none。令牌仅CLI临时进程，禁落文件。
 数学执行只准公开Actions≤4CPU/16GB/6h、全账户≤20未完jobs，launch前扫全账户。根15不提交可重算输出。H<10000B、MD<100KB、topic<200MB。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-[此前H逐字归档](HANDOFF-before-fixed-cm-hankel-readers-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记结论。
+[此前H逐字归档](HANDOFF-before-actual-signed-bf-order-20261130.md)保全部旧结论和归档链；[open](open.md)、[results](results.md)、[续二索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-2.md)同步。勿重做已登记结论。
 
 最新成功实际pull --rebase：
 - 公开2026-11-30 00:10:03 UTC，main bd3e71950e37601726c599fcda9333932ae2d28e。
@@ -15,16 +15,14 @@
 四README已读blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 23:52两库重新部分克隆blob:none/单main/depth1024/cone+sparse-index。当前目录/dev/shm/rank2-public-worktree-20261129-2352及rank2-private-worktree-20261129-2352，/workspace/scratch/0b097461a16b/math-research-public和math-research为链接。后续pull不重复截短历史。2026-11-30 00:10后执行端再次中断，00:12根实测No usable execution environment；随后每条发表前重试两库真实pull均不可用。依根8暂API备份，恢复立即实际两pull、核README差异。checkpoints有sync/push-retry/register-v2脚本，令牌不落文件。
 
-API读取（非pull）：公开 97b2abf09ecfd28c159f0c7da737cab9d4efb940；私库 2ca28b227cd217fb14afa5cb34717a4999902555；2026-11-30 05:07:54 UTC；四README blob未变、QUEUE保持。
+API读取（非pull）：公开 456d8bd128eb8c3bc9c4d6feeee22f5a76e14477；私库 358f90eb66c940f7750db73d04f8245349124535；2026-11-30 05:11:53 UTC；四README blob未变、QUEUE保持。
 
-最新实际两库pull尝试：2026-11-30 05:07:53 UTC，均因执行端No usable execution environment失败；不计成功pull。
+最新实际两库pull尝试：2026-11-30 05:11:52 UTC，均因执行端No usable execution environment失败；不计成功pull。
 
 ## 已付结论与当前原缺口
 
 ### 通常Selmer原桥（R1080）
-固定E389 rank2。原底已由共同p标记的全CM轨证明零，勿重做非零入口。bad通常全Sha给strict正维d≥3；原首导零、regular二阶奇部零，d≥4给全二阶零，d=3仅一线。同regular q多来源span≤1，不可用独立局部种子代原类。
-[奇二阶原证明](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)保真p² FS、全部usual条件与R₂ strict lift；最后只需一条非零可提升正test。
-[单Frobenius新测试](results/R1082-single-frobenius-point-test-for-two-primitive-coefficients.md)：给定整个原轨P，C₀=NP/p真下降、P°=P−C₀；M=kerN在MW内p饱和且Zp[ζp]自由，b₁=b₂=0⇔P°∈X²M。Fr_r=σ、Jbar rank1 nilpotent、v_pdetJ=1时Nr=pV、上层Fp群型(p,p²)，kerN=E[p]；若b₁=0则Jbar b₂(Fr_r)=P°(r)_p。必须读实际p主点，modp上层Kummer会漏。[经典−7整输入](results/R1082-classical-minus-seven-split-heegner-single-test.md)已付真全split norm、两named horizontal约化、保剩余迹因子的p² FS。R136基层P₁=O，R230负usual Sel=1，H²负≤2仍留d≥3一test；原一/二导皆零时整Pq∈X²kerN。因此单r的实际Pq主p点非零⇒通常全Sha[p∞]=0。d≤2只用rank≥2、usual parity/Cassels，不偷用目标有限。仍缺∞p的完整Pq非零。[全大SS研究p](results/R1082-classical-supersingular-usual-local-conditions.md)：经典TpE源不需ordinary；p在−7 split/inert皆有H⁰=0、usual局部负singular维1，负strict H²≤2。R₂在p取零复形保实际未分歧作用，usual parity/Cassels结论仍成立；Elkies给∞SS p但不给原非零。
+固定E389 rank≥2；原底已由全CM轨证明零。bad通常全Sha给strict正维d≥3；原首导和二阶奇部零，d=3仍一可提升test。[奇二阶](results/R1080-odd-second-regular-split-coefficient-and-strict-lifts.md)付p² FS/全部usual条件/R₂ strict lift。[经典−7整输入](results/R1082-classical-minus-seven-split-heegner-single-test.md)付全split norm、两horizontal/余迹p² FS，P1=O、负usual Sel=1，负strict H²≤2；b1=b2=0⇒整Pq∈X²kerN。单r实际主p点非零可证Sha[p∞]=0；modp上层Kummer会漏。SS研究p在K split/inert皆有同一usual维数/strict零复形桥；rank≥2+usual parity/Cassels用于最后界，不偷用目标有限。Elkies给∞SS p但不给原Pq非零。细式及旧单Frobenius读者见前H和results。
 
 ### R1081：固定CM rank2输入
 CM−7旧16中心/Fay144角、E57二下降/自反Θ、K19四邻双导、E225完整144译与真实Hida/固定点/六次germ均见前H及results；固定reader非零尚未补原全BF源/通常cone返回。E225同原KP分解E5625(rank0)⊕E9(rank1)、两固定nP用六指数给一reader非零，勿重做；中央原O全类为零与144译不受控的区别保留。
@@ -54,3 +52,7 @@ Arb run46328398479/job141552352658于00:22:18失败，无严格正下界；源23
 
 ### R1082新增：固定Taylor/Hankel
 [同一CM展开](results/R1082-fixed-cm-taylor-hankel-readers.md)：真self-Hecke唯一W∘B=rW，∫φ*ω=Σa_nWⁿ固定。split W=λlog(1+t)；惰GH W=λu/(1+u^{p+1}/p)+O(u^{p²})只改中心jet、不越盘求值。完整原两矩转固定a_n的2×2 Hankel；惰首项非unit时另用3×3，未漏退化；scale λ消去。E137用Norm11独立序列，不能混E389。仍缺无穷p违反。
+
+
+### R1081新增：真实signed BF低阶
+[原BF源/混极去除](results/R1081-cm7-supersingular-actual-signed-bf-order.md)：E=A10,k−14，χ′两p位±1、同f根对应物理相反根。BL两真bounded系统全n满足自Col零/交叉反号；两常数row保真。CM norm-one w切片的τ_w满足Rubin有理Hyp，aτ允许依w；res系数N_n单射与有限colength控制付局部cut下降，NF依F但先M后F。PR有限cyclo L≠0付W=0非零minor，水平整除+Weierstrass/normality去混极。真实conjugate-row比较使β_ac=0在全usual S（含Sha）；z在(X,t²)^(s−1)。bad给s≥4⇒原BF0..5全零。尚缺独立低阶非零；固定点reader不能直接代原源。

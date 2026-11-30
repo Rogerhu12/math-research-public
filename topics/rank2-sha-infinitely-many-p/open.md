@@ -416,3 +416,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1082：同一固定CM代数展开的完整Hankel判据**：真self-Hecke线性化给固定a_n；split ST及惰GH周期有限jet分别转原完整两矩/两系数为显式Hankel条件，λ单位尺度消去，惰首项退化由3×3覆盖。GH仅作中心形式系数比较，不在准典范点越半径求值。E137可用其Norm11自环独立重建；跨p非消尚未证明。 [完整证明](results/R1082-fixed-cm-taylor-hankel-readers.md)。
+
+
+**R1081：真实超奇异signed BF的原低阶消失**：CM−7四次属在第二域k−14的实际表示/相反refinement保留；两bounded全ray系统的真实Col恒等、norm-one切片Rubin有理下降及完整局部norm/control付水平整除，PR有限cyclo证非零minor后去混极。真实conjugate-row链映射令usual全Selmer第一anti Bockstein零，源落(X,t²)^(s−1)。坏通常Sha迫s≥4，原BF反圆分0..5系数均零；独立非零仍缺。 [完整证明](results/R1081-cm7-supersingular-actual-signed-bf-order.md)。
