@@ -1,4 +1,4 @@
-"""Record the original completed administrative publication 66 log and actual current main pull."""
+"""Record the original completed administrative publication 67 log and actual current main pull."""
 import json,os,subprocess,tempfile
 from pathlib import Path,PurePosixPath
 import publish as p
@@ -7,8 +7,8 @@ def put(raw):
     r=p.api("git/blobs",post={"content":raw.decode("utf8"),"encoding":"utf-8"})
     if r["sha"]!=p.gitsha(raw): raise ValueError("whole Git identity")
     return dict(bytes=len(raw),git_blob_sha=r["sha"],sha256=p.sha(raw))
-job=141602511834
-out={"schema":"completed-original-administration-publication66-log-v1","publication_run":46344174788,"publication_job":job,"control":"364574cc906c92240482dd0c0ac1f1264fe60009"}
+job=141605692797
+out={"schema":"completed-original-administration-publication67-log-v1","publication_run":46345178249,"publication_job":job,"control":"3a32cf13ca871935ffb1aaf842162abeeda73aa3"}
 with tempfile.TemporaryFile() as buf:
     done=subprocess.run(["gh","api","--allow-escape-sequences","repos/"+p.REPO+"/actions/jobs/"+str(job)+"/logs"],env=dict(os.environ,GH_TOKEN=p.api_token),stdout=buf,stderr=subprocess.PIPE)
     buf.seek(0,2); n=buf.tell(); buf.seek(0)
