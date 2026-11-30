@@ -159,6 +159,6 @@ root于2026-11-30T17:25:59.381223+00:00在公共Actions临时partial sparse clon
 - **R1204。** R1204固定正h=.30 exp(−1e8)、真实闭双开握、全reach≥1/D<7.26/held=3.2；完整有限扭场relative Gram<5.90e−8但任2D同像重标有eps>3e−8下界，故不能冒固定g精化完成。真空间radial geodesic另排指定硬π外迹的准确厚填充；下一步须释放真实外迹/高度，不继续缩h。5895B任意指数六jet源同刊，尚未运行。
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 1cda651663f4460115e9db341a220a205d532750
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull c742e4d39079f5880a215c4c385773eb28078fb6
-<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 6a965aa1d1cbf2a3396449618cb7927c4785d950
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 4b6a4f9c0e3cb748dabf65d3abde61e083b7c8ba
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 4f5af0403d41484bf531f90fc535aa6fa02bf092
+<!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull 17bde73dda94c93c90382055dc1fa60f9c3eabf9
