@@ -32,3 +32,14 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/3f95_root_packet_whole_h
 ```
 
 The exact parent replay uses saved v3 with16/48/6, the actual42c parent,420 iterations and smoothing3e-6; its two accepted fields were already recorded in HANDOFF. Runtime data stay outside Git.
+
+
+## Actual terminal and the subsequent signed spectral solve
+
+The corrected full-held run accepted exactly three new positions: fa675968,5828c048 and9c7daa0b. Their three-grid suprema were4.74789147585e−6,4.65075005242e−6 and4.63511027123e−6. The fourth direction was generated, but no common accepted improvement existed among its actual candidates; no fourth position is claimed.
+
+The new producer `3f95_root_packet_whole_held_green.py` (SHA-256 b0472389ffd43f15efc4f920c95c0e8eec20540f8997661886bb79577fdd41f0) starts from literal9c7daa0b on the same6441 physical base and same exact48-phase complete g. It forms both signed generalized eigenvector supports at true positions, builds positive physical elasticity Green directions on all46180 allowed coefficients, and solves finite spectral exchange problems before re-evaluating the nonlinear positions. The exact spatial mass products use six-point Gaussian integration on each quintic interval. This is a new search direction on the same fixed problem; its finite observations still require separate whole-domain certificates.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/3f95_root_packet_whole_held_green.py --parent /tmp/base6441/position-02.npz --current /tmp/fullheld/position-03.npz --out /tmp/fullheld-green --steps 6
+~~~
