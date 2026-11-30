@@ -12,7 +12,9 @@ const source=path.resolve(sourceArg),out=path.resolve(outputArg);
 const config=JSON.parse(fs.readFileSync(configArg));
 const hash=data=>createHash('sha256').update(data).digest('hex');
 const cfgSHA=hash(fs.readFileSync(configArg));
-if(cfgSHA!=='6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b')throw Error('Different fixed metric');
+const fresh=process.argv[6]==='fresh-low-curvature';
+if(fresh && !(config.curvatureBound===2.65 && config.modes===24 && config.spacing===2 && config.depth===8 && config.linearFar===48 && config.linearSteps===2048 && config.valleyControls.length===160 && config.valleyControls.every(v=>v===0) && config.warpWeightLevels.every(row=>row.every(v=>v===1))))throw Error('Unexpected new screening metric');
+if(!fresh && cfgSHA!=='6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b')throw Error('Different fixed metric');
 const scripts=path.join(source,'scripts'),repro=path.join(source,'repro/source-root');
 process.env.VISIBLE_FLEX_SOURCE_ROOT=repro;
 process.env.CLOSING_TAIL_CACHE=path.join(repro,'topics/large-amplitude-twist-flex/scripts');
@@ -43,7 +45,7 @@ const small={...config,modes:3,linearFar:10,linearSteps:64};
 const stock=shape(buildStableStageGraphs(physical,stages,small));release();
 const compact=shape(stableGraphs({...common,config:small}));
 const smallSHA=hash(JSON.stringify(stock));
-if(JSON.stringify(stock)!==JSON.stringify(compact)||smallSHA!=='c02a2b7dfd96154a54f9f3b206fe9e84edc111bb08b03e3fdfd9d2a4c8e0d1ca')throw Error('Reduced native graph differs');
+if(JSON.stringify(stock)!==JSON.stringify(compact)||(!fresh&&smallSHA!=='c02a2b7dfd96154a54f9f3b206fe9e84edc111bb08b03e3fdfd9d2a4c8e0d1ca'))throw Error('Reduced native graph differs');
 const cp=path.join(out,checkpointName),resume=fs.existsSync(cp)?JSON.parse(gunzipSync(fs.readFileSync(cp))):null;
 if(resume&&resume.cfgSHA!==cfgSHA)throw Error('Changed resume metric');
 const grid=stableGraphs({...common,config,checkpoint,resume});
@@ -53,12 +55,12 @@ const geometry=stages.cells.map(c=>{
 });
 const graphSHA=written('graph.json.gz',gzipSync(JSON.stringify(shape(grid))));
 const geometrySHA=written('geometry.json',JSON.stringify(geometry));
-if(graphSHA!=='e84793443f7cb7a9f53a9da613e09cf825d9b26f40b65453ff9bb1bb73eee2e7'||geometrySHA!=='9180a0b616e7b1555810ccc12e1503c1b92157693de1dac4331740471227068e')throw Error('Full true graph or meridian differs from recorded run');
+if(!fresh && (graphSHA!=='e84793443f7cb7a9f53a9da613e09cf825d9b26f40b65453ff9bb1bb73eee2e7'||geometrySHA!=='9180a0b616e7b1555810ccc12e1503c1b92157693de1dac4331740471227068e'))throw Error('Full true graph or meridian differs from recorded run');
 const [mu,,,r,w,ratio]=geometry[0];
 const D=Array.from(grid.graphs[0],(g,j)=>{const m=config.spacing*(j+1);return m*m/r+Math.sqrt(12)*mu*ratio*g/(r**8*w);});
 const receipt={cut_radius:r,w,physical_stats:physical.stats,config_sha256:cfgSHA,far:config.linearFar,
   steps:config.linearSteps,stages:stages.cells.length,modes:config.modes,D,graph_sha256:graphSHA,
   geometry_sha256:geometrySHA,small_stock_sha256:smallSHA,zero_field_derivative:true};
 const portSHA=written('linear-port.json',JSON.stringify(receipt,null,2)+'\n');
-if(portSHA!=='f81f10af29026da2c5bfe357c4200091f0a4fe9479a658fdf9fd6bc4f5002f60')throw Error('Different recorded physical port');
+if(!fresh && portSHA!=='f81f10af29026da2c5bfe357c4200091f0a4fe9479a658fdf9fd6bc4f5002f60')throw Error('Different recorded physical port');
 console.log(JSON.stringify(receipt));
