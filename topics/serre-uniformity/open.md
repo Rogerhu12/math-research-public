@@ -44,6 +44,8 @@
 
 ## O1：原两jet及真实p进位
 
+[R1461](results/R1461-original-shifted-kernel-and-marked-logarithmic-unit.md)同一偶窗的L_λ左核p_j=(λ−n)_j(λ+j+1)_(n−j)无基点，K_eh=−a₀C把e0准确改Q(−k)=0。P=∏₀ⁿ(X−a−r)，Π=pol∞((X^p−X)/P²)给Q=a(n!)³Π及完整Pearson常数。导真实核并锁J_−(1)的p槽得[t^p](p*J_−+n!H_+H_−)=−a²β²(n!)³/P(−k)²单位，亦为整Cartier对数行。属四源上的差因子确为(sw)^−p w²/(aβs)；这是标记log输入，尚无到ΣT_j²非零的接口。
+
 [R1458](results/R1458-original-genus-four-primitive-block-and-short-coefficient-norm.md)在同一属四覆盖w³=1−q⁶上取实际j_−/j₀=f²/2/j_+，完整Cartier矩阵只有Uq′²、Vq′、U三对交叉，U/V均为已锁单位乘K₄，秩恰0或3。原r5全行与R1451线性迹给kc=40K₄/(81δ²ρ⁵)。同一J_−=t^(3k)(1−t)^aT、degT=a−2，真实两对角递推在j=k断臂且末条件等价e0；K₄=−81c*ρ⁵aβΣT_j²。T端值及三源独立已付，有限域范数可各向同性，仍须排指定平方和零。
 
 [R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)把R1451同一A/P♯拉回x=(u+u⁻¹)/2、t=u²，原Shabat B的H_±/J_±四个规范原函数及常数补偿全部锁定。e0由R1313整行0…4使十个对称Cartier配对中九个全零，只余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。对同一Y=(1−t)^N J_−，支持宽5k−3<p且t1恰m阶，原有限相关c_m+c_(m+1)=(−1)^mβ²，差准确等于−K₄/[81c*ρ⁵aβ(−1)^N]。共同零迫两尾均为同一明确半单位；和非零不代差非零，继续两真实尾。

@@ -4,9 +4,9 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6仍OPEN，未达README标准；继续，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2已读；初始部分clone/pull及全部规程已读，不重算登记结论/窗口。
 
-**公开两README已读提交：54de70de642c6101939e459e090a5622b8343379**（2026-11-30 04:38:09 UTC；真实pull后两README差异为空）。最后成功真实pull为 **54de70de642c6101939e459e090a5622b8343379，2026-11-30 04:38:09 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
+**公开两README已读提交：b98fd7007ad7066904274b53e0a8840484850bf5**（2026-11-30 04:46:04 UTC；真实pull后两README差异为空）。最后成功真实pull为 **b98fd7007ad7066904274b53e0a8840484850bf5，2026-11-30 04:46:04 UTC**。每次pull后查两README差异、至少每小时；历史断线/API读取只记compare，不记pull。两README blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。
 
-CLI现为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone检出。04:15旧环境恢复，R1405旧本地87d944已备份后fetch到4b0d2ac；04:26环境整体更换使旧目录消失，未确认其rebase完成。已重新部分clone并真实pull；R1405及后续数学成果早已在main，未重做。root独占main；终端可用必git，不可用按根规8小文本API。非FF立即rebase重推，绝不force。数学只公开Actions，本地/V8只文本/git/metadata；新代理gpt-6.2-astra/ultra。
+CLI现为/workspace/scratch/24b8836b87e3/serre-live-20261130a，depth1/tree:0/极小非cone。04:26环境更换失去旧副本，04:30重建部分clone并真实pull；旧R1405已发布，旧rebase完成与否未冒称，详log。root独占main，终端可用必git；非FF立即rebase重推、绝不force。数学只公开Actions，本地/V8仅文本/git/metadata；新代理gpt-6.2-astra/ultra。
 
 H<10KB、open<30KB、每MD<100KB、topic<200MB；不存可重算raw/artifact/Release，不写根LOG。[本轮完整H前态](handoff-archive-2026-11-30-before-quadratic-norm-translation.md)、[完整open前态](open-archive-2026-11-30-before-connected-three-preimages.md)沿链保所有公式/source/run/hash/边界；[open](open.md)、[索引](results.md)为入口。下列压缩不撤任何原条件。
 
@@ -28,11 +28,13 @@ R1443原固定偶r高包A/圆分线全球非零、全Robert导子下降和固定
 
 ## O1：原e与K₄不能同零
 
+[R1461](results/R1461-original-shifted-kernel-and-marked-logarithmic-unit.md)同一偶窗的L_λ左核p_j=(λ−n)_j(λ+j+1)_(n−j)无基点，K_eh=−a₀C把e0准确改Q(−k)=0。P=∏₀ⁿ(X−a−r)，Π=pol∞((X^p−X)/P²)给Q=a(n!)³Π及完整Pearson常数。导真实核并锁J_−(1)的p槽得[t^p](p*J_−+n!H_+H_−)=−a²β²(n!)³/P(−k)²单位，亦为整Cartier对数行。属四源上的差因子确为(sw)^−p w²/(aβs)；这是标记log输入，尚无到ΣT_j²非零的接口。
+
 [R1458](results/R1458-original-genus-four-primitive-block-and-short-coefficient-norm.md)在同一属四覆盖w³=1−q⁶上取实际j_−/j₀=f²/2/j_+，完整Cartier矩阵只有Uq′²、Vq′、U三对交叉，U/V均为已锁单位乘K₄，秩恰0或3。原r5全行与R1451线性迹给kc=40K₄/(81δ²ρ⁵)。同一J_−=t^(3k)(1−t)^aT、degT=a−2，真实两对角递推在j=k断臂且末条件等价e0；K₄=−81c*ρ⁵aβΣT_j²。T端值及三源独立已付，有限域范数可各向同性，仍须排指定平方和零。
 
 [R1455](results/R1455-original-Shabat-cross-arm-Gram-and-central-autocorrelation-pair.md)同一H_±/J_±及P♯常数补偿给九个零配对，唯余C(J_−J_+dB)=K₄t′(t′−1)dt′/(81c*ρ⁵)。Y=(1−t)^N J_−的两原有限尾和为(−1)^mβ²、差锁K₄；共同零迫两尾同半单位，非零的和不排此情形。
 
-R1449原首格是二项式短方和27/32；e0的K₄=s₄Res x^(−p)W²dx/y₁由真实第三分支锁定。R1450全三∞支/两探针整除及完整尺度给𝒲=G₁D₁h−h的原平方留数。R1451在x=V/R³把整微分降P¹三极≤k/5k/(2k−2)，相对C给4K₄R′²ω₁′/c*；原三盖4y³−3y=x与α迹付A′=c_A(1−x²)^N、P♯=∫₁ˣAA′T_(2k)。两端准确、C(P♯²dA)=2K₄dx′/(81c*)；三极有界primitive尚未排。
+R1449–1451原首格/全三∞支/两探针及固定尺度给𝒲=G₁D₁h−h的原平方留数。x=V/R³降P¹三极≤k/5k/(2k−2)，完整C像4K₄R′²ω₁′/c*；同一三盖锁A′和P♯=∫₁ˣAA′T_(2k)、两端与C(P♯²dA)=2K₄dx′/(81c*)。准确有界primitive尚未排。
 
 R1440真实三字符/Fourier平方根及R1444相邻偶窗常det、单长幂零、两个删Pf已付；整窗单位、邻格unit、Padé同源Ward及有限域平方和不代原两指定值。原Lamé/Pell/Rodrigues、全部pth carry和失败门沿前态；不重跑已登记窗口。
 
@@ -54,4 +56,4 @@ R1442全部CM整支/Teich线、ram3/6/twister full12ma及R1446真Ñ/χ平均、
 
 O2/O3全部Gaussian mask、五域辛模2pg/carry沿open；h3十六域8788/run46212590954已付，h4仅(1012,43)不称存在。R1375六点迹非挠、R1377只排有界关系；full47八CM/4513 whole盘/41–47窗不重跑。O5 R907 artifact404不据摘要重造；O6须导子无关q<p²/4、εq−1且aq非零。K₂/K₈、3511/1093、p1019与全部未定零支永久保；已撤JKP/Zhang错误立方CM排支不恢复。
 
-R1458已推cf161711；R1460随本提交，各前篇commit见log。root续R1447真实Frob双标量；O1续短T范数/真实Ward；O2续Norm二次权全平移和相同Z；global续低首p矩同原Ω完整收缩。O0–O6全OPEN，继续不等阶段回复。
+R1460已推a46a2d4c；R1461随本提交，各前篇commit见log。root续R1447真实Frob双标量；O1续原短范数及对数行接口；O2续Norm二次权同尖；global续低首p矩同原Ω完整收缩。O0–O6全OPEN，继续不等阶段回复。
