@@ -117,3 +117,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：未deplete第一theta的原三old投影已完全算出：P0=P1=0、P2=P，投影为P(f0−aell f1−f2)/(2aell²)。固定小系数可看到该投影的潜在贡献，但raw非零仍含补谱；标准compact类型U2与ramified quadratic twist重合，不能据此替代全局原f投影。 [完整证明](results/R1082-the-undepleted-first-theta-and-its-three-original-old-coordinates.md)。
 
 已证明：split weak-new的canonical有限转移在整个J[p^B]上精确等于旧两退化之差，Ribet Shimura核与Torti全部前提已付。两真实CM取向给(1−s^±1)w；full-J点来源的secondary仅余真点norm。未假设弱new character提升classical，intrinsic quotient点无有理J-lift时另留边界。 [完整证明](results/R1084-the-canonical-split-weak-new-transfer-on-full-jacobian-classes.md)。
+
+已证明：任意intrinsic新商有理点的原转移WC像精确为−(g|Aold/p^B)∂_q y，旧两退化Gram及prime-to-p Shimura核给真正p整hom。证明保全部点lift核项、符号和除法；full-J点lift时为零，指定非零visible边界与原secondary尚未由同余产生。 [完整证明](results/R1084-the-exact-visible-old-boundary-of-an-intrinsic-new-point.md)。

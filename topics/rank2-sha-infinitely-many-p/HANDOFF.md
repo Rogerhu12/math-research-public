@@ -11,8 +11,8 @@
 [前9711B完整H逐字归档](HANDOFF-before-original-visible-boundary-20261130.md)，保9524/9750/9224/9953/9754/9780B前档及全部原输入、旧门、读点链。当前[open](open.md)、[results](results.md)、[索引续四](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)；open前85616B保[旧卷](notes/OPEN-before-fixed-original-tame-source-20261130.md)。已封输入不重做，归档不代表解决。
 
 最后成功真实pull --rebase：
-- 公开2026-11-30 20:18:54 UTC，main 24d780c37645808fe8adbced57e1604239fbc6d8。
-- 私库2026-11-30 20:19:00 UTC，main 28e2f5740b6789c6e07d8a113e3b5abba7293086。
+- 公开2026-11-30 20:20:41 UTC，main 94b6262afd7c536f828d4afee9853aafd10f78ba。
+- 私库2026-11-30 20:20:46 UTC，main e307d1f1621e96628fd32bb05cd462c675c9c6ac。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 原生工作树/workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/depth1024/cone+sparse-index；旧临时树已消失，恢复后不再截浅历史。
 执行状态：2026-11-30 20:08 UTC执行端短暂换key，20:08:51 UTC恢复；此前/dev/shm工作树消失，cwd脚本和函数存储保留。现已在cwd重建两库部分克隆并补真pull；这次故障未动API refs。全部发表用终端CLI，较早故障史保前档。
@@ -44,3 +44,5 @@
 [未deplete第一theta的三old坐标](results/R1082-the-undepleted-first-theta-and-its-three-original-old-coordinates.md)：A=G*(Mz)W有P0=P1=0、P2=P，原Gram给pr_f A=P(f0−aell f1−f2)/(2aell²)，故固定小指标能读取该投影的潜在贡献；raw固定系数仍含其它Hecke分量。原标准compact型U2也出现于ramified quadratic twist，compact平均不能独立选原f。
 
 [split weak-new真canonical转移](results/R1084-the-canonical-split-weak-new-transfer-on-full-jacobian-classes.md)：Torti给弱new Hecke character而非满深classical lift；Ribet原Shimura核付i⊂D[p^B]，全J上i∨q=e∨(d1,*−d2,*)。真两CM取向分别为(1−s^±1)w，点来源的secondary只余whole point norm，不能制造第二独立标；intrinsic quotient点的边界仍可能非零。
+
+[intrinsic新商点的精确旧边界](results/R1084-the-exact-visible-old-boundary-of-an-intrinsic-new-point.md)：d=p^B，Aold→J→D∨与g=e∨(d1,*−d2,*)给真p整u=g|Aold/d；任意y∈D∨(U)的WC(i∨δ_dy)=−u∂_q y。真cocycle逐项付符号和除d，full-J点lift时边界0；指定非零visible点及其两secondary仍须实际构造。
