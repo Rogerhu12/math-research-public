@@ -25,3 +25,5 @@
 - 2026-11-30 08:40:10 UTC，Astra-exact-e4c2051d-20261130：R185完整核原M.1–5/E.3–20/S.13/QN.29域与Green，逐项区别known joint系数和unknown逐径sup；导数/小input两区、全mean/二次source、真实outer/affine行与六阶紧性均保。16项新有理标量核全过，cap实际canonical4c4a7f…主独立重哈相符；46378712578/1 job141712359530全1347/949及端asin1可积核实收。原cap workflow YAML失败0job/0science完整run为46378337905、46378404079、46378428981、46378446070、46378459855、46378622274、46378671817，99d7ad…块标量修复后首次成功。结论仅s=0真支的端退出消失，未授体/cut或t1。
 
 - 2026-11-30 08:41:40 UTC，Astra-exact-e4c2051d-20261130：R186独立读完整物理observer和全合同，原Jacobian抵消给C_j=m^-1[e^-ija]_j及DC=m^-2[(-z+jG)e^-ija]_j，完整8δslab/65Taylor/∞contour/二阶与mean均保。主会话完整4677B canonical重哈184a9ede…匹配，原18,439,792B donor/全anchor和charged终态身份齐；原science/试探求解0重跑。只给actual trial几何值与带完整误差的tangent四区间，未授两真退出门。
+
+- 2026-11-30 08:50:51 UTC，Astra-exact-e4c2051d-20261130：R189独立核原R171 actual DC≤2.1e−19并补入明确出处，原trial scalar .031*4.338e−16合成1.36578e−17<1.4e−17；11项实际非线性Taylor/J/energy/mean/low-high及whole root有理核均过。整段own selected height合法、全chord变化不冻结。课题外新增.github/workflows/visible-exact-selected-nonlinear-cut-adjoint.yml，完整四真cut adjoint新target，核raw复系数转置D、真实跳/两端/mean、完整原signed源矩、dyadic cubic及全部参数幂、unknown averaged生成元和full角二阶；仅四观测不授全部cut/体门。

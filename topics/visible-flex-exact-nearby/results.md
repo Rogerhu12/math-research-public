@@ -247,3 +247,5 @@
 - [R185：原选定正侧分支不再有末端退出](results/R185-actual-selected-positive-continuation-without-a-terminal-exit.md)：仅s=0，完整宽图/六阶紧性与真实physical Gauss核、已知系数joint/未知逐径范数、全非线性和新实际g_b源合收，真Z<5.69e−10；保body/cut两退出、t1和全闭合未付。
 
 - [R186：实际Newton试探的真物理切口和末端观测](results/R186-actual-signed-physical-cut-and-terminal-observations-of-the-selected-newton-trial.md)：完整原log和全∞Fourier实收，trial γ<6.123536732e−12、Z<2.532988730e−13，给signed前四direction与精确均值/Jacobian；真实切向四区间仍含0，不代非线性支通过。
+
+- [R189：整条真实非线性分支与实际Newton段的比较](results/R189-nonlinear-comparison-with-the-entire-signed-newton-trial-segment.md)：保完整变系数/端mean/Robin及同选高，实际E误差<4.966e−9t、独立mean<3.078e−9t、whole弱root<1.505e−8t；加trial总根位移<1.604e−8t，强门仍待。
