@@ -141,3 +141,5 @@
 - [R1047. A sign obstruction at a real finite lip, a full rectifying outside, and unit meridians to both moving inside lips](R1047-a-flat-wall-ruling-a-signed-finite-lip-and-two-released-complete-cap-annuli.md)：已证明正文明确范围，非课题全标准完成。
 
 - [R1048. Angular Gauss–Codazzi fluxes and a true normal extension of the relocated cap across each elliptic shoulder lip](R1048-angular-Gauss-Codazzi-fluxes-and-the-true-nonlinear-cap-normal-extension.md)：已证明正文明确范围，非课题全标准完成。
+
+- [R1049. One closed field fixes the whole nonround inside and has both angle-containing Gram entries exactly everywhere](R1049-a-complete-embedded-torus-with-both-angular-Gram-entries-exact-and-a-circular-scalar-obstruction.md)：已证明正文明确范围，非课题全标准完成。
