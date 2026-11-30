@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **FIRST登记／uβ0 C27全部QQ常数域、整八维96列与原重数** — [r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md](notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542.py)：旧成功C27必要输入同120秒内自含生成并匹配SHA；完整QQ因子原重数、每整域先成全12NUM/DEN/支持，真首一4×2含所有k/b重根；已返96列的八坐标逐项实际φ商变换，全96固定扫描解同S⁸。成功域真12原式+φ ordinary base，再原重数和全闭积DAG接旧C27；未解因子整重数保。3dc3be1e/61975B/SHA714b834c，输入d099712d/15149B/SHAc157f265，0预跑。
+
 - **真实FIRST／整ε+ξ0与准确交换ε−y0普通排除** — [R150-appendix-essential-four-unit-four-unique-two-pair-plus-xi-zero-and-swapped-minus-y-zero-entire-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-unique-two-pair-plus-xi-zero-and-swapped-minus-y-zero-entire-ordinary-exclusion.md)：run46350226351/job141621808974唯一3.925553174s/0/RSS75632；C26完整QQ单一不可约26、原重数1，整Kφ[s]七序gcd次数5→1→0，后四源零tags保。3.839534真U=ΣAjFj+Bφ已回七actual den，U双次14/10、95项；旧Rold C26普通证与cφ组合给Rold U原17标签ordinary1，4952原DAG/4412权DAG。其余两chart零差/一般两对保，不恢复冻尾。
 
 - **纯证明／exact e2 原R=∞与0两端的四个低次位置输入** — [R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md](results/R150-appendix-unit211-exact-double-ruling-original-R-zero-infinity-four-low-position-equations.md)：R∞准确Z−1，d=t−s以du0=−1/5付；原R0准确Z5，同运K和系数反序，D=s+5t以Du1=1/32付。各端全部g/两中心由两参普通恢复，同整η²−3η+3与实际Fcan给四必要式，总次≤5/4/5/5，清分母回原PN/jet。原活动A²BC、所有支撑/四产品秩四/pencil无基点/物理mean保；不称有限/空，不在外部R添mean。c5377b9f/17818B/SHAec35dc70，0程序。

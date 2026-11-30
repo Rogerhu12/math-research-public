@@ -593,3 +593,9 @@
 - 全QQ只有26次首一不可约φ、原重数1；2.942823全七原源actual den先成，固定七序gcd5→1→0→0→0→0→0，第三LA源付1，全共轭/同s根与零乘子保。
 - 3.839534真U=ΣAjFj+Bφ普通七源actual den/17原tags全回，U(14,10)/95项/SHA4d680bc6，B(43,35)/1215项/SHAe66b96ba；旧Rold C26=cRoldφ给Rold U=Σ(Rold Aj+B Oj/c)Fj，原单位目标。
 - FINAL3.840555余cover常数、4952原DAG/4412权DAG/原重数1全运输；仅整ε+ξ0及准确交换ε−y0闭，另两组合不外推。runner再pull读da02b4f526f236f4601243eb992cf953b9c9b5c6两README不变，完整证/精简metadata随本条即推。
+
+2026-11-30 12:04 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3930新C27全字段源/输入全部静读；已成必要定义从import flint到旧末输出数学正文36673字符逐字完全相同，只同预算必要生成，不另调用/复测旧入口，0数学/AST/import预运行。
+- 完整QQ因子/原重数各保整K[n]/f与真首一k4×b2八维；全12实际NUM/DEN/12支持先成，96旧ordinary列每八坐标actual f余商清回，再固定全96源序求同S⁸。
+- 成功才记真12源+f普通基，所有actual den/首一qk,qb商项全返；按原重数和闭积DAG组合Kold cfac Copen Uacc S^(8+8Σm)，未解字段整保，不变幂/源或选单共轭。
+- 源3dc3be1e/61975B/SHA714b834c，输入d099712d/15149B/SHAc157f265；唯一120s/1GiB/135含依赖/物理定义/旧必要输入，新源发布后由原生runner实际pull查规再执行。仅uβ0，不预报全u0或ISP。

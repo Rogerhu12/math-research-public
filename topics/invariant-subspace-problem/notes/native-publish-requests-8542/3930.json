@@ -1,0 +1,47 @@
+{
+  "number": 3930,
+  "message": "ISP 3930: register complete C27 fields in the whole eight dimensional original algebra",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-beta-zero-C27-whole-fields-FIRST-3930-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-beta-zero-C27-whole-fields-FIRST-3930-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0/3929 ε+ξ0及交换ε−y0闭。[C27整八维字段FIRST](notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md)3930：真4×2全根/12源96列/S⁸、actual φ余商和原重数全返，唯一登记待实测。4+1 q0/u0 h0纯稿、e2两端和另两零差组合续；冻尾保索引。"
+    ]
+  ],
+  "openLines": [
+    [
+      "1. rankH4",
+      "1. rankH4余211/1⁴；[3930 uβ0 C27全字段FIRST](notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md)整4×2/12原源96列同S⁸、全实际φ误差/原重数，待唯一实返。3929 ε+ξ0/交换ε−y0已闭，另两组合保；u0 h0纯线性头与e2两端位置续。3922 uα0/3925共同头已闭，冻尾保索引。"
+    ]
+  ],
+  "indexEntry": "- **FIRST登记／uβ0 C27全部QQ常数域、整八维96列与原重数** — [r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md](notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md)及[完整源码](notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542.py)：旧成功C27必要输入同120秒内自含生成并匹配SHA；完整QQ因子原重数、每整域先成全12NUM/DEN/支持，真首一4×2含所有k/b重根；已返96列的八坐标逐项实际φ商变换，全96固定扫描解同S⁸。成功域真12原式+φ ordinary base，再原重数和全闭积DAG接旧C27；未解因子整重数保。3dc3be1e/61975B/SHA714b834c，输入d099712d/15149B/SHAc157f265，0预跑。",
+  "logLines": [
+    "3930新C27全字段源/输入全部静读；已成必要定义从import flint到旧末输出数学正文36673字符逐字完全相同，只同预算必要生成，不另调用/复测旧入口，0数学/AST/import预运行。",
+    "完整QQ因子/原重数各保整K[n]/f与真首一k4×b2八维；全12实际NUM/DEN/12支持先成，96旧ordinary列每八坐标actual f余商清回，再固定全96源序求同S⁸。",
+    "成功才记真12源+f普通基，所有actual den/首一qk,qb商项全返；按原重数和闭积DAG组合Kold cfac Copen Uacc S^(8+8Σm)，未解字段整保，不变幂/源或选单共轭。",
+    "源3dc3be1e/61975B/SHA714b834c，输入d099712d/15149B/SHAc157f265；唯一120s/1GiB/135含依赖/物理定义/旧必要输入，新源发布后由原生runner实际pull查规再执行。仅uβ0，不预报全u0或ISP。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542.py",
+      "blob": "3dc3be1e7d7560f818a141437020e0a0102d6959",
+      "sha256": "714b834c7e0f30777f66c98d1e62232bb75179abbd4b5311bc82859f102aa198"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md",
+      "blob": "d099712d4ac9796d03d4f360a52232740debd0f7",
+      "sha256": "c157f265ad7ce8c7df9153e13868dc8ac355c4cb9021ed9efb290b156dfb2d8c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-u-beta-zero-C27-whole-eight-fields-first-request-8542.json",
+      "content": "{\n  \"session\": \"Astra-ISP-8542378f-20261127\",\n  \"invocation\": \"ISP-8542-20261130-u-beta-zero-C27-whole-eight-fields-3930-first\",\n  \"source\": \"r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542.py\",\n  \"input\": \"r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md\",\n  \"sourceBlob\": \"3dc3be1e7d7560f818a141437020e0a0102d6959\",\n  \"sourceBytes\": 61975,\n  \"sourceSha256\": \"714b834c7e0f30777f66c98d1e62232bb75179abbd4b5311bc82859f102aa198\",\n  \"inputBlob\": \"d099712d4ac9796d03d4f360a52232740debd0f7\",\n  \"inputBytes\": 15149,\n  \"inputSha256\": \"c157f265ad7ce8c7df9153e13868dc8ac355c4cb9021ed9efb290b156dfb2d8c\",\n  \"priorMathematicalInvocations\": 0,\n  \"rootFullSourceAndInputRead\": true,\n  \"staticASTPerformed\": false,\n  \"localExecutionEnvironmentUnavailable\": true,\n  \"oldNecessaryInputMathematicalBodyExactTextMatch\": true,\n  \"priorSuccessfulNecessaryCover\": {\n    \"degree\": 27,\n    \"terms\": 28,\n    \"sha256\": \"d719851db6c80808bd8a35fef0f8ad3124d335bb5d34516eaaf0693a22c3e4e0\",\n    \"run\": \"46347019127\",\n    \"job\": \"141611583086\"\n  },\n  \"fixedSourceCount\": 12,\n  \"fixedColumnCount\": 96,\n  \"wholeAlgebraDimension\": 8,\n  \"fixedPerFieldSupportPower\": 8,\n  \"wholeQQFields\": true,\n  \"originalFactorMultiplicities\": true,\n  \"actualCoefficientModulusCofactors\": true,\n  \"fieldVariables\": [\n    \"k\",\n    \"b\"\n  ],\n  \"fieldSourceOrder\": \"all 12 sources, each 8 basis multipliers, original order, complete scan\",\n  \"globalOrdinaryTarget\": \"Kold * factorConstant * Copen * Uacc * S^(8+8*sum closed multiplicities)\",\n  \"unknownKOrBOrNormInverses\": false,\n  \"scope\": \"entire original u=beta=0 K4 face only\",\n  \"budget\": {\n    \"innerSeconds\": 120,\n    \"addressSpaceBytes\": 1073741824,\n    \"outerSeconds\": 135,\n    \"importsDefinitionsAndNecessaryCoverReconstructionIncluded\": true\n  },\n  \"coefficientPayloadPersisted\": false\n}\n"
+    }
+  ],
+  "firstRun": {
+    "stem": "r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542",
+    "invocation": "ISP-8542-20261130-u-beta-zero-C27-whole-eight-fields-3930-first",
+    "sourceSha256": "714b834c7e0f30777f66c98d1e62232bb75179abbd4b5311bc82859f102aa198",
+    "inputSha256": "c157f265ad7ce8c7df9153e13868dc8ac355c4cb9021ed9efb290b156dfb2d8c"
+  }
+}

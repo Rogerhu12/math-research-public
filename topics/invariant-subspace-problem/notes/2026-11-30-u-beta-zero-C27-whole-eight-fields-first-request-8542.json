@@ -1,0 +1,46 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "invocation": "ISP-8542-20261130-u-beta-zero-C27-whole-eight-fields-3930-first",
+  "source": "r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542.py",
+  "input": "r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md",
+  "sourceBlob": "3dc3be1e7d7560f818a141437020e0a0102d6959",
+  "sourceBytes": 61975,
+  "sourceSha256": "714b834c7e0f30777f66c98d1e62232bb75179abbd4b5311bc82859f102aa198",
+  "inputBlob": "d099712d4ac9796d03d4f360a52232740debd0f7",
+  "inputBytes": 15149,
+  "inputSha256": "c157f265ad7ce8c7df9153e13868dc8ac355c4cb9021ed9efb290b156dfb2d8c",
+  "priorMathematicalInvocations": 0,
+  "rootFullSourceAndInputRead": true,
+  "staticASTPerformed": false,
+  "localExecutionEnvironmentUnavailable": true,
+  "oldNecessaryInputMathematicalBodyExactTextMatch": true,
+  "priorSuccessfulNecessaryCover": {
+    "degree": 27,
+    "terms": 28,
+    "sha256": "d719851db6c80808bd8a35fef0f8ad3124d335bb5d34516eaaf0693a22c3e4e0",
+    "run": "46347019127",
+    "job": "141611583086"
+  },
+  "fixedSourceCount": 12,
+  "fixedColumnCount": 96,
+  "wholeAlgebraDimension": 8,
+  "fixedPerFieldSupportPower": 8,
+  "wholeQQFields": true,
+  "originalFactorMultiplicities": true,
+  "actualCoefficientModulusCofactors": true,
+  "fieldVariables": [
+    "k",
+    "b"
+  ],
+  "fieldSourceOrder": "all 12 sources, each 8 basis multipliers, original order, complete scan",
+  "globalOrdinaryTarget": "Kold * factorConstant * Copen * Uacc * S^(8+8*sum closed multiplicities)",
+  "unknownKOrBOrNormInverses": false,
+  "scope": "entire original u=beta=0 K4 face only",
+  "budget": {
+    "innerSeconds": 120,
+    "addressSpaceBytes": 1073741824,
+    "outerSeconds": 135,
+    "importsDefinitionsAndNecessaryCoverReconstructionIncluded": true
+  },
+  "coefficientPayloadPersisted": false
+}

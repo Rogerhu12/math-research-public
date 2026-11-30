@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 91fc09c2cb7b095fdc25d9a1f089f4ba26011eb3（2026-11-30T04:03:01.999300+00:00，本题runner真实pull --rebase成功，两README无差异）。
+- **最近实际 pull / 已读规则提交：** e2a12ca6613b75578a4cfdbcbfac2996271cf3c4（2026-11-30T04:04:14.124163+00:00，本题runner真实pull --rebase成功，两README无差异）。
 - 私库QUEUE本会话进行中；2026-11-30 03:41:29 UTC真实部分pull，根规则未变、状态相符；私库来源不入公库。
 - **执行环境：** 03:55 UTC终端失效；Actions原生pull/push续。C26首算03:57:45再pull读da02b4f526f236f4601243eb992cf953b9c9b5c6，两README无差异；恢复即回本地。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-entire-plus-xi-zero-exclusion-3929-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-11-30-HANDOFF-before-beta-zero-C27-whole-fields-FIRST-3930-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0已闭。[3929整ε+ξ0/交换ε−y0闭](results/R150-appendix-essential-four-unit-four-unique-two-pair-plus-xi-zero-and-swapped-minus-y-zero-entire-ordinary-exclusion.md)：唯一C26整域七源gcd5→1→0，真七原式+φ/17标签普通1；另两组合保。4+1 q0/u0 h0纯稿、C27整字段、3928 e2原两端位置续；冻尾保索引。
+- 外均值5余211/1⁴与rankH5六分拆；3920单五重/3922 uα0/3929 ε+ξ0及交换ε−y0闭。[C27整八维字段FIRST](notes/r150_three_neighbor_u_beta_zero_C27_whole_eight_dimensional_fields_first_8542-input.md)3930：真4×2全根/12源96列/S⁸、actual φ余商和原重数全返，唯一登记待实测。4+1 q0/u0 h0纯稿、e2两端和另两零差组合续；冻尾保索引。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
