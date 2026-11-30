@@ -28,7 +28,7 @@ H15→独立47/H17半径零步，H16→独立42零步，原接受及失败的全
 
 [H19实际末态](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md) run46462617352/job142002647726自47加1至48，4试/9720unit/2980433298061ns；官档15404345530/23162B/SHA c0bb155a…。48两工作η.8953826062/.8947674549、κτ2.42163037/2.42245430、球−.05104430/−.05018589；唯一独网仍属47。H21直接恢复真48，从全腰至实际折帽的一整场先实测，再在自身真实切/协H上解全肩非平面响应；两谱峰y=.566111和Gram峰y=.299444保留，末51×63/七相。与H20独立43不相加。
 
-[H18实返](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md) run46456479616/job141980773130自42加1至43、8试、2949796477771ns/13091unit；官档15401340910/21249B/SHA c09b3f9f…。原打印独网仍属42，不能充43。H20直接恢复43的两物理场/帽姿并打印真入选trial，以[实际腰逆曲率演化和三Gram修正](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)构造整中央并C²回肩；固定材料角锚、共框/拟合框两响应都实测，再全XYZ/帽位姿改形。51×63/七相留出、535s末预算；不与H19独立47相加。[边界面积与位移尺](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)沿用完整前提。
+[H20真43实返](notes/2026-11-30-r935-registered-waist-heat-and-spatial-shoulder-return.md) run46468963129/job142025291802为0/6，11801新/2853093810264ns；官档15406627402/1836724B/SHAba434ebb…。独η.93882649/κτ2.488987/球−.0494554/D3.1295652/宏.8126027。H22直接恢复此43两场/帽姿，以真实六迹支撑矩、自由高度和周长单根构造全新两翼；有理平方界保拟合径结点全角正钟，首谐真注册，两网及末36×43/七相全壳实检。与独立48分开。
 
 [全肩支持演化](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)保完整中心/真帽及不除b的三Gram响应；平面纬圈守恒只限原类。[非平面h,z周长根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)给全六迹构造，整周/端迹仍须满足。
 
