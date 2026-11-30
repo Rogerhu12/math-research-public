@@ -100,6 +100,6 @@ root于2026-11-30T13:11:36.434705+00:00在公共Actions临时partial sparse clon
 
 - **R1178。** 同R1176有限g，真积分放开上帽平移；同一整闭场的完整负Y侧（全高/横宽2.08）与两整非刚帽及两开重叠三Gram全exact。该场全reach≥.935、D<9.17、握>2、held>2.01、δE>0；正Y真站仍误差>.60，继续同场正侧/其余曲肩全角。
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull 6b0ad71776b9d5bbbbc596a62358f9a04e8dba53
-<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 903d0f1b04531b6e8744df3a55a146bb2c947651
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull c354c1d1450c0efdae21eb27c9365e209fc651ab
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull 5fde5d29fc259aa3697fff766f60174e276dc27f
+<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull 3280bb5539cc49cd60b1355540efd92366fc2ac7
