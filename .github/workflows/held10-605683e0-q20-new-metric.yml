@@ -1,4 +1,4 @@
-name: Held10 exact shared two-jet Cartesian caps on certified full prefix tensors
+name: Held10 closed Cartesian representative meshes under five megabytes
 on:
   push:
     branches: [main]
@@ -8,12 +8,12 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: held10-605683e0-q20-tensor-cap
+  group: held10-605683e0-q20-closed-mesh
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   DIR: topics/visible-flex-held-10pct/scripts/resume_605683e0/q20
-  RULES_READ: dc93840463889c81529267a79ed07b2cc3fae05d
+  RULES_READ: 58e9a165e597df7cef928ff93292fc18c090d1f5
   PYTHONUNBUFFERED: '1'
   PYTHONDONTWRITEBYTECODE: '1'
   OPENBLAS_NUM_THREADS: '1'
@@ -28,15 +28,11 @@ jobs:
           - variant: q120
             joint: '15370794055'
             tensor: '15372314318'
-            disk: '15372186842'
-            expected_tensor: 'e55a88b0'
-            expected_disk: 'a02fd2a318892b172981d2d0609a7d590e3b422d04c9565e4b4499c98045572b'
+            basis: '15375255230'
           - variant: q145
             joint: '15370719165'
             tensor: '15374012368'
-            disk: '15372256679'
-            expected_tensor: '06aa59a8'
-            expected_disk: 'a23fdcefc6fdfff95a4cb554190394d760865848a4910e995e5f95814dde55f0'
+            basis: '15373849428'
     runs-on: ubuntu-24.04
     timeout-minutes: 59
     steps:
@@ -73,35 +69,23 @@ jobs:
           path: ${{ runner.temp }}/tensor
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: ${{ matrix.disk }}
-          run-id: 46407159278
+          artifact-ids: ${{ matrix.basis }}
+          run-id: 46410973518
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/disk
-      - name: Define the finite whole Cartesian disk with algebraically exact source rim jets
-        env:
-          TENSOR_PREFIX: ${{ matrix.expected_tensor }}
-          EXPECTED_DISK: ${{ matrix.expected_disk }}
+          path: ${{ runner.temp }}/basis
+      - name: Sample the certified regular disk, its exact common rim and the complete lifted shoulder
         run: |
           python - <<'PY'
-          import os,sys,json,hashlib,subprocess
+          import os,sys,subprocess
           from pathlib import Path
-          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR']);g,=(t/'tensor').rglob('tensor.npz');x,=(t/'disk').rglob('disk-cartesian.npz')
-          cap=t/'joint/cap-field.npz';p=json.loads((g.parent/'provenance.json').read_text());j=json.loads((t/'joint/summary.json').read_text())
-          def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
-          assert p['raw_sha256']==j['raw_sha256'] and p['physical_sha256']==j['quintic_sha256']
-          assert sha(g).startswith(os.environ['TENSOR_PREFIX']) and sha(x)==os.environ['EXPECTED_DISK']
-          (t/'matched-tensor.npz').symlink_to(g)
-          subprocess.run([sys.executable,d/'regular_tensor_cap.py','--tensor',g,'--capstate',cap,'--disk',x,'--out',t/'polynomial'],check=True)
+          t=Path(os.environ['RUNNER_TEMP']);d=Path(os.environ['DIR'])
+          tensor,=(t/'tensor').rglob('tensor.npz');basis,=(t/'basis').rglob('cartesian-cap-basis.npz')
+          subprocess.run([sys.executable,d/'regular_closed_mesh.py','--tensor',tensor,'--capstate',t/'joint/cap-field.npz','--basis',basis,'--case','${{ matrix.variant }}','--out',t/'mesh'],check=True)
           PY
-      - name: Certify the exact continuous disk, original physical metric, curvature and same-component chords
-        run: |
-          python "$DIR/regular_tensor_certificate.py" --tensor "$RUNNER_TEMP/matched-tensor.npz" --capstate "$RUNNER_TEMP/joint/cap-field.npz" --base "$RUNNER_TEMP/polynomial/cartesian-cap-basis.npz" --out "$RUNNER_TEMP/polynomial"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: held10-exact-tensor-cap-${{ matrix.variant }}-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/polynomial
-            ${{ runner.temp }}/new-tail-rules.txt
+          name: held10-closed-static-mesh-${{ matrix.variant }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/mesh
           retention-days: 7
