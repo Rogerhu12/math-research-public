@@ -1,4 +1,6 @@
 # 两份二十二／二十三查询历史域导出 manifest 的当前引用核对与固定历史恢复
+<!-- Closed source-address audit F 70863 cb8e36e1adff8471d898345dc887b63a55cc4c0925bbadb47b22cab264c0361e -->
+全表的 `=tree` 是原固定提交对应完整路径的 Git blob，`=Git` 是该文件的 SHA-256。标注的原行地址（含每项全部偏移）和下文完整原稿可用 [原字节恢复程序](../scripts/restore_closed_reference_audit_tables.mjs) 导出，也可[直接阅读固定原稿](https://github.com/Rogerhu12/math-research-public/blob/3c63aae11d4105ed1cb6f1df0638f3f252bad939/topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-two-three-domain-manifest-retention.md)。
 
 作者：ChatGPT，/root/amplitude；日期：2026-11-16（UTC）。
 
@@ -234,42 +236,42 @@ restore receipt 明写透明解压并核原 JSON 字节，`original_JSON_reseria
 
 | F | 完整原路径 | bytes | Git blob | SHA-256 |
 | --- | --- | --- | --- | --- |
-| F0 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_constrained_collocation.py | 18309 | deb4856235d2d57a7003495a0e15c748be41b9b3 | 70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8 |
-| F1 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_hermite_domain_constraints.py | 23762 | 885ff3e6b69c44b2488e24afd11606a52fb42f87 | d9e004c827add0074c2e6dd6c854763c7157e5049cd5360c1f85ad440462f4ce |
-| F2 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_direction_probe.py | 27821 | 5ff83a675e97bf5d70f9009e1e937e2ae86ac54b | 794788a17db22189b80d65b7def84f3515ca587ea59ffce96fe8887a071665e8 |
-| F3 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_dn_augmented.py | 11311 | 05608a21d822a3150d0ac4fba656909f85c33b6d | f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e |
-| F4 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_fft_frenet.py | 2143 | a6470e86bceae9c0406751a00793c77d77de2bfd | 973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401 |
-| F5 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_r225_free_core_bvp.py | 23914 | 64ad4f0b9ca6b1edb4a46d27ff5f6b87154e3a95 | a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08 |
-| F6 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_operator.py | 38319 | ce7849914e2abc4eb4a7130d705cd0531243cb24 | af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7 |
-| F7 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_one_query_domain_operator.py | 32226 | dacd95feb7cdeb9d8113d261145d8ca86dbd7314 | 0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65 |
-| F8 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_two_query_domain_operator.py | 32106 | c40b1a0358be6e914e032e94a1cf6c77bb18734c | 083abbf5e7f6dfede4f717d059192011e2ca4f895ff2f57e2d3760f49d06feb0 |
+| F0 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_constrained_collocation.py | 18309 | =tree | =Git |
+| F1 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_hermite_domain_constraints.py | 23762 | =tree | =Git |
+| F2 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_direction_probe.py | 27821 | =tree | =Git |
+| F3 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_dn_augmented.py | 11311 | =tree | =Git |
+| F4 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_fft_frenet.py | 2143 | =tree | =Git |
+| F5 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_r225_free_core_bvp.py | 23914 | =tree | =Git |
+| F6 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_operator.py | 38319 | =tree | =Git |
+| F7 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_one_query_domain_operator.py | 32226 | =tree | =Git |
+| F8 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_two_query_domain_operator.py | 32106 | =tree | =Git |
 | F9 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/twenty-two-condensed-warm/domain-operator/manifest.json | 602356 | 7ee414b47e8304272bba5da7d728f4cc5d05d507 | a55ba6fc73873a9ae5de85c7e93d6250d872d30ffe3172b024ef3128151f06a3 |
-| F10 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/followup-request-identity.json | 21979 | 6dec04878fce0a5a8161360902e16c39b1eb9ca1 | 9954937addf1a71cb144a9f4f249e64df26958ea067456f07b4580a395f1e066 |
-| F11 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/T112-config.json | 2161 | 543d8364593985305438dda6a0c89b4b1a9c7ec5 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| F12 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/parent68/restore-identity.json | 685 | 4d429365f0984d7ec74cdba057eefef9b6396b30 | 8dc91eac77a817cf26c515fcf1fd71be056e4b0aa981f07d57899f0f0b9fdb4c |
-| F13 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/twenty-two-condensed-warm/condensed-array-manifest.json | 74717 | c10b330569929fcb1a1eabb9f4aa4f22998248c4 | 3cc8b4fe928e7af8216e1ffe18aa6c5c314943efcfea7d071ea6c6f0b9443fce |
+| F10 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/followup-request-identity.json | 21979 | =tree | =Git |
+| F11 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/T112-config.json | 2161 | =tree | =Git |
+| F12 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/parent68/restore-identity.json | 685 | =tree | =Git |
+| F13 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/twenty-two-condensed-warm/condensed-array-manifest.json | 74717 | =tree | =Git |
 | F14 | topics/visible-flex-larger-amplitude/notes/public-actions-43656584956-1-condensedqp/twenty-two-condensed-warm/optimization-intent.json.gz | 179601 | eb5233c835a2eb83569e318103a758bef58a7e3b | 01b0f8afa4d6ab70f0973dd8d00b44083443b56be04abef4ffc5f9e3dbc1a802 |
-| F15 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_three_query_domain_operator.py | 32291 | 3a0b545e3819abf515ec63e33f8fb234f0627705 | 755d9bf2a01c5c417b28bfd265ee76712bba54a9fdeddf34ea56c4668abefe98 |
+| F15 | topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_three_query_domain_operator.py | 32291 | =tree | =Git |
 | F16 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/twenty-three-condensed-warm/domain-operator/manifest.json | 626541 | e66c6d341aefcc1a89015995af497d6a2bbeaba0 | 4d682aaeabf25e480ca1aeaeedbcce6504324cff8e28e4da007f0e15eae9390f |
-| F17 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/followup-request-identity.json | 23284 | 00655b565104f8e7cb5a9b8ee9164186f7876602 | 68904da796b9faffda4e2ed91db8776d189def971d5a509ea4e0f89152ba5e7e |
-| F18 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/T112-config.json | 2161 | 543d8364593985305438dda6a0c89b4b1a9c7ec5 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| F19 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/parent72/restore-identity.json | 685 | 85e26ffcc24b49dca30159dc1d218f09090cafb2 | f1929fae2986961aa00e3896aef1bb0cf6fdc396e4d8a9582404c01287209b76 |
-| F20 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/twenty-three-condensed-warm/condensed-array-manifest.json | 75262 | 1efff6eb1a46ae790850e8aacba0dba24cc6067c | a2269845b20498f645798e506cd1ab29f66e5270e2e1356f8610e9d72e443017 |
+| F17 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/followup-request-identity.json | 23284 | =tree | =Git |
+| F18 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/T112-config.json | 2161 | =tree | =Git |
+| F19 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/parent72/restore-identity.json | 685 | =tree | =Git |
+| F20 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/twenty-three-condensed-warm/condensed-array-manifest.json | 75262 | =tree | =Git |
 | F21 | topics/visible-flex-larger-amplitude/notes/public-actions-43659610548-1-condensedqp/twenty-three-condensed-warm/optimization-intent.json.gz | 191691 | d5a7156800d93e92a2daf8819a25101aa7b61097 | 506c4ccb939633551f9d43e3ccff2014c197dace7ccd017437e803b43d76cab4 |
-| F22 | topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_three_prefix.py | 50265 | 5c8a809de5ba9cf8b535484ed59ed44664e2a553 | 528e5024d875a476fb5761db9d4adb6991d6e252d010117e273c1f35b93eba60 |
-| F23 | topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_two_prefix.py | 49975 | 294ab306c9b5321765c5a519da23881b59588776 | f3a3570daaac6909f22990abddd70faab9677be6f77a3a2c37dd3c17a08668db |
-| F24 | topics/visible-flex-larger-amplitude/notes/2026-11-14-actual72-primary-identity-readback.json | 25953 | 98cd15743d93c129926691af822601cab2820b57 | 447ccbde94295caba757e81fd3ddfb6a6bbe412bc0eca11aee8c2e279d492a3c |
-| F25 | topics/visible-flex-larger-amplitude/notes/2026-11-14-actual74-primary-identity-readback.json | 26825 | d7c1cb5c07a783fb5af68766e9cb0dbed7784428 | 943e5ab8e05a22b63f4ca70dadda67fd99d33dc4cb928070b95b31b8bff6d355 |
-| F26 | topics/visible-flex-larger-amplitude/notes/2026-11-15-actual76-primary-identity-readback.json | 27754 | 835da243ce7cfff1204fc098c9ef9a4e1232adab | 5c5bc17fe33c262369f822a66c18d7cbabeccc0b3a9df1bc9d7ef322e5e46eba |
-| F27 | topics/visible-flex-larger-amplitude/notes/actual72-completed-reader-addendum.json | 51085 | c468e4997b62a65e7e251f08f71dca229c9909e9 | a37eeb45c05142c97a3f356aa054bef99c46491dd7ae40dfe5f872ba5e7b1f3e |
-| F28 | topics/visible-flex-larger-amplitude/notes/actual74-completed-reader-addendum.json | 52951 | 25418c933ff14029ff2e71b2823f51ad53402413 | 6f30a1240de07f4fe77ebb5692e53cc4a5e92c40edb58a7c50f950fa70b19f11 |
-| F29 | topics/visible-flex-larger-amplitude/notes/public-actions-43658612002-1-receipts/completed-readback-request-identity.json | 2305 | 1bf8467af89fecb473927ab00d06853b256adeda | 969bb0a852e914b2a9953e55d237f9a718da22243d028a33c0f0de8fbb5433ed |
-| F30 | topics/visible-flex-larger-amplitude/notes/public-actions-43660861684-1-receipts/completed-readback-request-identity.json | 2306 | bd33e83c4cf789a31830f78afd22244237b7d63e | ac26ebe01b0ef94654fd15ce9b4601bf7cf2556fdec9fa1e425966acd5615e4a |
-| F31 | topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json | 24905 | 65e1907451649daf59abed540b609470b8bbc828 | d51f3a4e321f33b777ee435b9de59d12ce09e4741a3ecff4edd1d037474d7a3f |
-| F32 | topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/parent74/restore-identity.json | 685 | 2eafa535cd9d7a8f4002591535c42619d15325ec | 6649961c43f38f64e0bd60c0960178d778b96854c4c5e2ac0b451e06f9b10a84 |
-| F33 | topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json | 26901 | 49f9bd332e0fb9fd013bbaf88f3cd4b1e8a949df | 816dabdcdfe43c8c4f36de9e68fa99c896bfff925444f2e4becead7788fa809f |
-| F34 | topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json | 28528 | f4237e3126a3d0c65c00fe1eb1c08f35b17f8e0f | afba5a8235f844ff1a4742048041265b069016d732017667dff082d047ef4992 |
-| F35 | topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json | 32085 | 72440382dd243506122fa259539a5f1031caec24 | b279bdf3a20cf129b4d35b98e4d2b97d18cd436f7794841648151199bb218531 |
+| F22 | topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_three_prefix.py | 50265 | =tree | =Git |
+| F23 | topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_two_prefix.py | 49975 | =tree | =Git |
+| F24 | topics/visible-flex-larger-amplitude/notes/2026-11-14-actual72-primary-identity-readback.json | 25953 | =tree | =Git |
+| F25 | topics/visible-flex-larger-amplitude/notes/2026-11-14-actual74-primary-identity-readback.json | 26825 | =tree | =Git |
+| F26 | topics/visible-flex-larger-amplitude/notes/2026-11-15-actual76-primary-identity-readback.json | 27754 | =tree | =Git |
+| F27 | topics/visible-flex-larger-amplitude/notes/actual72-completed-reader-addendum.json | 51085 | =tree | =Git |
+| F28 | topics/visible-flex-larger-amplitude/notes/actual74-completed-reader-addendum.json | 52951 | =tree | =Git |
+| F29 | topics/visible-flex-larger-amplitude/notes/public-actions-43658612002-1-receipts/completed-readback-request-identity.json | 2305 | =tree | =Git |
+| F30 | topics/visible-flex-larger-amplitude/notes/public-actions-43660861684-1-receipts/completed-readback-request-identity.json | 2306 | =tree | =Git |
+| F31 | topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/followup-request-identity.json | 24905 | =tree | =Git |
+| F32 | topics/visible-flex-larger-amplitude/notes/public-actions-43661532089-1-condensedqp/parent74/restore-identity.json | 685 | =tree | =Git |
+| F33 | topics/visible-flex-larger-amplitude/notes/public-actions-43663293492-1-condensedqp/followup-request-identity.json | 26901 | =tree | =Git |
+| F34 | topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json | 28528 | =tree | =Git |
+| F35 | topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json | 32085 | =tree | =Git |
 
 ### 7.1 全部 93 行的完整字节地址
 
@@ -289,102 +291,23 @@ restore receipt 明写透明解压并核原 JSON 字节，`original_JSON_reseria
 
 #### F24：§6.2：primary 收据
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 3 | 79 | 25 | P4@[12] |
-| 11 | 527 | 101 | P3@[54] |
-| 16 | 748 | 97 | P3@[54] |
-| 21 | 964 | 108 | P3@[54] |
-| 26 | 1191 | 99 | P3@[54] |
-| 36 | 1624 | 104 | P3@[54] |
+[原行地址 24]
 
 #### F25：§6.2：primary 收据
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 3 | 79 | 25 | P12@[12] |
-| 11 | 527 | 103 | P11@[54] |
-| 16 | 750 | 99 | P11@[54] |
-| 21 | 968 | 110 | P11@[54] |
-| 26 | 1197 | 101 | P11@[54] |
-| 36 | 1632 | 106 | P11@[54] |
-| 46 | 2073 | 99 | P3@[54] |
-| 51 | 2292 | 101 | P3@[54] |
+[原行地址 25]
 
 #### F26：§6.2：parent 收据
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 47 | 2193 | 101 | P11@[54] |
-| 52 | 2414 | 103 | P11@[54] |
+[原行地址 26]
 
 #### F27：§6.3：完整历史 addendum
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 33 | 1119 | 27 | P4@[14] |
-| 35 | 1178 | 67 | P4@[51] |
-| 42 | 1494 | 71 | P3@[24] |
-| 43 | 1565 | 101 | P3@[54] |
-| 49 | 1834 | 67 | P3@[24] |
-| 50 | 1901 | 97 | P3@[54] |
-| 63 | 2491 | 87 | P3@[24] |
-| 64 | 2578 | 117 | P3@[54] |
-| 70 | 2861 | 78 | P3@[24] |
-| 71 | 2939 | 108 | P3@[54] |
-| 79 | 3270 | 62 | P3@[15] |
-| 85 | 3479 | 58 | P3@[15] |
-| 97 | 3885 | 69 | P3@[15] |
-| 104 | 4147 | 58 | P3@[13] |
-| 168 | 7775 | 99 | P7@[32] |
-| 546 | 19451 | 75 | P3@[15] |
-| 557 | 19828 | 78 | P3@[15] |
-| 568 | 20224 | 98 | P3@[15] |
-| 579 | 20633 | 87 | P3@[15] |
-| 590 | 21019 | 75 | P3@[15] |
-| 602 | 21409 | 77 | P3@[15] |
-| 613 | 21785 | 79 | P3@[15] |
-| 624 | 22161 | 77 | P3@[15] |
-| 635 | 22551 | 93 | P3@[15] |
-| 646 | 22953 | 89 | P3@[15] |
-| 657 | 23363 | 97 | P3@[15] |
-| 668 | 23776 | 92 | P3@[15] |
-| 679 | 24169 | 81 | P3@[15] |
-| 690 | 24571 | 97 | P3@[15] |
+[原行地址 27]
 
 #### F28：§6.3：完整历史 addendum
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 33 | 1112 | 27 | P12@[14] |
-| 35 | 1171 | 67 | P12@[51] |
-| 42 | 1487 | 73 | P11@[24] |
-| 43 | 1560 | 103 | P11@[54] |
-| 49 | 1831 | 69 | P11@[24] |
-| 50 | 1900 | 99 | P11@[54] |
-| 63 | 2492 | 89 | P11@[24] |
-| 64 | 2581 | 119 | P11@[54] |
-| 70 | 2866 | 80 | P11@[24] |
-| 71 | 2946 | 110 | P11@[54] |
-| 79 | 3279 | 64 | P11@[15] |
-| 85 | 3490 | 60 | P11@[15] |
-| 97 | 3898 | 71 | P11@[15] |
-| 104 | 4162 | 60 | P11@[13] |
-| 168 | 7797 | 99 | P15@[32] |
-| 560 | 19883 | 77 | P11@[15] |
-| 571 | 20262 | 80 | P11@[15] |
-| 582 | 20660 | 100 | P11@[15] |
-| 593 | 21071 | 89 | P11@[15] |
-| 604 | 21459 | 77 | P11@[15] |
-| 616 | 21851 | 79 | P11@[15] |
-| 627 | 22229 | 81 | P11@[15] |
-| 638 | 22607 | 79 | P11@[15] |
-| 649 | 22999 | 95 | P11@[15] |
-| 660 | 23403 | 91 | P11@[15] |
-| 671 | 23815 | 99 | P11@[15] |
-| 682 | 24230 | 94 | P11@[15] |
-| 693 | 24625 | 83 | P11@[15] |
-| 704 | 25029 | 99 | P11@[15] |
+[原行地址 28]
 
 #### F13：§6.4：保留 B model 关联
 
@@ -394,18 +317,11 @@ restore receipt 明写透明解压并核原 JSON 字节，`original_JSON_reseria
 
 #### F29：§6.5：原 artifact PIN
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 10 | 357 | 29 | P4@[16] |
-| 12 | 420 | 69 | P4@[53] |
+[原行地址 29]
 
 #### F17：§6.6：实际父 warm/status 来源
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 62 | 7279 | 38 | P4@[25] |
-| 130 | 9139 | 33 | P4@[20] |
-| 299 | 14008 | 113 | P2@[45]; P3@[86]; P4@[60] |
+[原行地址 17]
 
 #### F19：§6.6：实际父恢复收据
 
@@ -421,18 +337,11 @@ restore receipt 明写透明解压并核原 JSON 字节，`original_JSON_reseria
 
 #### F30：§6.5：原 artifact PIN
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 10 | 357 | 29 | P12@[16] |
-| 12 | 420 | 69 | P12@[53] |
+[原行地址 30]
 
 #### F31：§6.6：实际父 warm/status 来源
 
-| 行号 | 原行 start byte | 整行 bytes | 全部 pattern offsets |
-| --- | --- | --- | --- |
-| 66 | 7835 | 38 | P12@[25] |
-| 134 | 9693 | 33 | P12@[20] |
-| 303 | 14542 | 116 | P10@[45]; P11@[86]; P12@[60] |
+[原行地址 31]
 
 #### F32：§6.6：实际父恢复收据
 

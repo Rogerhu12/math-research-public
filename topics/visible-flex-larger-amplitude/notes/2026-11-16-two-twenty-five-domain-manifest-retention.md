@@ -1,4 +1,6 @@
 # 两份旧 twenty-five domain manifest 的固定历史保留与当前引用审计
+<!-- Closed source-address audit J 60252 8a9be28f27e47a6207560f72aa0039668b8b48fb928a9a55d35449e8594b545d -->
+全表的 `=tree` 是原固定提交对应完整路径的 Git blob，`=Git` 是该文件的 SHA-256。标注的原行地址（含每项全部偏移）和下文完整原稿可用 [原字节恢复程序](../scripts/restore_closed_reference_audit_tables.mjs) 导出，也可[直接阅读固定原稿](https://github.com/Rogerhu12/math-research-public/blob/3c63aae11d4105ed1cb6f1df0638f3f252bad939/topics/visible-flex-larger-amplitude/notes/2026-11-16-two-twenty-five-domain-manifest-retention.md)。
 
 作者：ChatGPT（AI），2026-11-16。本文是作者对实际行政读回及固定源码的解释，不是原 Actions 输出的副本，也不产生新的科学结果。
 
@@ -161,41 +163,41 @@ observer源码55–88行只接受既有out/resume/parent-status与SHA参数；29
 
 | 索引 | 固定文件 | 字节 | Git blob | SHA-256 |
 | --- | --- | --- | --- | --- |
-| 0 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_constrained_collocation.py> | 18309 | `deb4856235d2d57a7003495a0e15c748be41b9b3` | `70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`
-| 1 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_hermite_domain_constraints.py> | 23762 | `885ff3e6b69c44b2488e24afd11606a52fb42f87` | `d9e004c827add0074c2e6dd6c854763c7157e5049cd5360c1f85ad440462f4ce`
-| 2 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_direction_probe.py> | 27821 | `5ff83a675e97bf5d70f9009e1e937e2ae86ac54b` | `794788a17db22189b80d65b7def84f3515ca587ea59ffce96fe8887a071665e8`
-| 3 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_dn_augmented.py> | 11311 | `05608a21d822a3150d0ac4fba656909f85c33b6d` | `f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e`
-| 4 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_fft_frenet.py> | 2143 | `a6470e86bceae9c0406751a00793c77d77de2bfd` | `973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401`
-| 5 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_r225_free_core_bvp.py> | 23914 | `64ad4f0b9ca6b1edb4a46d27ff5f6b87154e3a95` | `a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08`
-| 6 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_operator.py> | 38319 | `ce7849914e2abc4eb4a7130d705cd0531243cb24` | `af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7`
-| 7 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_domain_operator.py> | 32451 | `6703e3d796fd840bbe3a3dbd17434c31b61ff424` | `06933e9341664d63b5a9eaeb00998daa1be7b1c1d143a60f1ae2ef05efa9db36`
-| 8 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_five_query_domain_operator.py> | 32768 | `aa1c59fdac1d3013659cbda6fd8e71439e2983d6` | `55fe72b1bad9cf3ee26b1d29a1a6cefb7f0f62f2570d7703bb8f3dfcd01b2260`
+| 0 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_constrained_collocation.py> | 18309 | `=tree` | `=Git`
+| 1 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_hermite_domain_constraints.py> | 23762 | `=tree` | `=Git`
+| 2 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_direction_probe.py> | 27821 | `=tree` | `=Git`
+| 3 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_dn_augmented.py> | 11311 | `=tree` | `=Git`
+| 4 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_fft_frenet.py> | 2143 | `=tree` | `=Git`
+| 5 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_r225_free_core_bvp.py> | 23914 | `=tree` | `=Git`
+| 6 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_full_angle_domain_operator.py> | 38319 | `=tree` | `=Git`
+| 7 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_four_query_domain_operator.py> | 32451 | `=tree` | `=Git`
+| 8 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/geometry_20261114_twenty_five_query_domain_operator.py> | 32768 | `=tree` | `=Git`
 | 9 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json> | 677716 | `5e54f7f937457cd9af5c2688f0d52fa2a09b8083` | `1dd5816e8a5cbfc7246f74762a55ba66f3d9272fd3827e7f25b8ddc2b4ec7325`
-| 10 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json> | 32085 | `72440382dd243506122fa259539a5f1031caec24` | `b279bdf3a20cf129b4d35b98e4d2b97d18cd436f7794841648151199bb218531`
-| 11 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/T112-config.json> | 2161 | `543d8364593985305438dda6a0c89b4b1a9c7ec5` | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
-| 12 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/parent84/restore-identity.json> | 685 | `06825d0590a89cba26b94aef021032b20929e92f` | `12a07397cecc9c0eeed4155182bff04e639472d8275a4066823459cad3060a43`
-| 13 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json> | 76466 | `0116b1a07b75a2b003c2b011922d2bb5769145e8` | `e04832095474dbf5f8b48f01c9a46201a1c65a1bc240b8ae4d6625afc0b47518`
+| 10 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json> | 32085 | `=tree` | `=Git`
+| 11 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/T112-config.json> | 2161 | `=tree` | `=Git`
+| 12 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/parent84/restore-identity.json> | 685 | `=tree` | `=Git`
+| 13 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json> | 76466 | `=tree` | `=Git`
 | 14 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/optimization-intent.json.gz> | 245056 | `e8c98964a080f12f57618e3bed852e3795f0b884` | `63cf1a3dc61d281690b5c89ff0e80fbf19886965d4b6018ecd7895bae4432ca8`
 | 15 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json> | 677709 | `cd24190405993fe0e56d8ad646a3fb950a2a9146` | `8aad16ba1743195c8b299f9dba8891e3c5af370a8d38022aea2d9792d4786f74`
-| 16 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json> | 28528 | `f4237e3126a3d0c65c00fe1eb1c08f35b17f8e0f` | `afba5a8235f844ff1a4742048041265b069016d732017667dff082d047ef4992`
-| 17 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/T112-config.json> | 2161 | `543d8364593985305438dda6a0c89b4b1a9c7ec5` | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
-| 18 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json> | 685 | `79d0f9438336345e9bdf45428f7a2d113b7d7f5c` | `5b2a4399c4ef9c8e7245c5e67379de2d2228a8454627623252c3b3b9a137cef5`
-| 19 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json> | 76467 | `38236eb0455cf5b8dddd3b04bdb05abb4b37cd03` | `c5e99caf425be7935dbaffd7f1edde20142a0cc1fcdddbd8c2a0ba83eedf8751`
+| 16 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/followup-request-identity.json> | 28528 | `=tree` | `=Git`
+| 17 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/T112-config.json> | 2161 | `=tree` | `=Git`
+| 18 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/parent79/restore-identity.json> | 685 | `=tree` | `=Git`
+| 19 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json> | 76467 | `=tree` | `=Git`
 | 20 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/optimization-intent.json.gz> | 229574 | `2225d8fe16f1c24556bb48c9cd742707a5ea781b` | `c302e9a4240fdae1c9aed0adda9cbcb7c6df0cfbd651e78551a72465bd87ad88`
-| 21 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_five_prefix.py> | 50404 | `3fcaf3fd72d99bc2ba677625db6f76f4c8f57a79` | `9239b31016fde72f55961bc33e36dd014d8cf051df8aaca1fb3f475f8494e8cb`
-| 22 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/root_20261115_read_actual89_complete_receipt_bytes.py> | 33475 | `8806f70125b98fba38106b24f9d504ef8d5d3505` | `568a2f4f9e05ea99b9bebb287983d0c010207bc8e0143532b21cbb6f2e40ccc5`
-| 23 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-completed-reader-primary-byte-crosswalk.json> | 50124 | `89918b9f14827ce6fdeb767b05db973789ea618c` | `e354c6699a4c450f75121ca5a0a8c9e78eb6736e0686c865bd7d40b29d7ee240`
-| 24 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-completed-reader-root-static.json> | 1380 | `dd4d187bfde02fc164a25d2eaefaeb41efc1cfe2` | `8d4b8b0df68be857967dfdc4baadc2e3e2af1b695b0d79e3fa0106dc84af1c4f`
-| 25 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-primary-identity-readback.json> | 28544 | `ee2f259650b96df9b288d04c8b412eae4fd5908a` | `f13487e8888d64f9fee769ebbb05965bd9626d86f1ab50edd5051a07c4441481`
+| 21 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/root_20261114_read_completed_twenty_five_prefix.py> | 50404 | `=tree` | `=Git`
+| 22 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/computations/root_20261115_read_actual89_complete_receipt_bytes.py> | 33475 | `=tree` | `=Git`
+| 23 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-completed-reader-primary-byte-crosswalk.json> | 50124 | `=tree` | `=Git`
+| 24 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-completed-reader-root-static.json> | 1380 | `=tree` | `=Git`
+| 25 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual84-primary-identity-readback.json> | 28544 | `=tree` | `=Git`
 | 26 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual86-complete-reader-literal-scope.json> | 157495 | `0371d2c2214654af8481472b9b98bacc1e7e0f6a` | `5b29f37f4a8c45508b75183a81087d9fbe3da4ce6c32f630a38aef8116698714`
-| 27 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual86-primary-identity-readback.json> | 34862 | `6a51f8c6fdecbdf4db97e36248113d38a6651a32` | `3e51322b494581a7e95cf59dde125cbff2d73ff349fce3a45f7956507fa59bd0`
-| 28 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668049680-1-receipts/completed-readback-request-identity.json> | 2499 | `15cd9cb1c0e7aaa191ffff426ec5efff8d5893ac` | `0a1eec3e6e8b167134191d179e0db09b2365c012b1a4e67bf2cc677a7eb6af1e`
-| 29 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671332524-1-receipts/completed-readback-request-identity.json> | 2485 | `aa1b47fcb2dc6fc73294142c69c9e50549edf7cf` | `a918af3bd75a000ebdb9aa12b59e0dbe011f493c1f7daabaea16f07ff67a60d6`
-| 30 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json> | 32099 | `49032d5b7d1f10463ad5bf1d9ca4bc55bdf51efb` | `26e828589423cf91040e972c535aff7bba96fe7576ebbe9eb148a6ced2c874f5`
-| 31 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/parent86/restore-identity.json> | 685 | `a29d9272a59999263cc37ce2c9a9020c3ef59364` | `6e0a7980212a214ceac8c7a80148646e87e7352db8dfd6da0457a000cc229254`
-| 32 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43674854261-1-condensedqp/followup-request-identity.json> | 39230 | `ff7e5871300ebfea3902f3545a735d8235c4daa0` | `81c457b58c777b6678badfd1043d0c1a542563cb92c472fdf019aaa0e98563c8`
-| 33 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/read_actual86_complete_receipt_bytes.py> | 24988 | `8a51251b4e4b34381c99a538347afd98ea2a84e7` | `fdde76ef768f1236b0a2993604ef7fd62cf9fc671c8c4f27ae15a615967a6829`
-| 34 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/read_actual89_primary_bytes.py> | 9494 | `637f7d2d77b3714a6ed588cf637aa53e5b648181` | `2bfad303c3e86c9b47748b1f6bd3ece059b5ac79fbc523862ba60e7d57e776a8`
+| 27 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual86-primary-identity-readback.json> | 34862 | `=tree` | `=Git`
+| 28 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43668049680-1-receipts/completed-readback-request-identity.json> | 2499 | `=tree` | `=Git`
+| 29 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671332524-1-receipts/completed-readback-request-identity.json> | 2485 | `=tree` | `=Git`
+| 30 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json> | 32099 | `=tree` | `=Git`
+| 31 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43671882961-1-condensedqp/parent86/restore-identity.json> | 685 | `=tree` | `=Git`
+| 32 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/public-actions-43674854261-1-condensedqp/followup-request-identity.json> | 39230 | `=tree` | `=Git`
+| 33 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/read_actual86_complete_receipt_bytes.py> | 24988 | `=tree` | `=Git`
+| 34 | <https://github.com/Rogerhu12/math-research-public/blob/71bdd520ca5427e2b619020d94560f6534f5fcfc/topics/visible-flex-larger-amplitude/notes/read_actual89_primary_bytes.py> | 9494 | `=tree` | `=Git`
 
 18组完整位置摘要：
 
@@ -237,21 +239,15 @@ observer源码55–88行只接受既有out/resume/parent-status与SHA参数；29
 
 ### file 23：notes/2026-11-15-actual84-completed-reader-primary-byte-crosswalk.json
 
-```json
-[[52,1487,93,[[3,[45]]]],[56,1614,100,[[3,[52]]]],[60,1748,103,[[3,[55]]]],[64,1885,89,[[3,[45]]]],[68,2008,96,[[3,[52]]]],[72,2138,99,[[3,[55]]]],[88,2645,109,[[3,[45]]]],[92,2788,116,[[3,[52]]]],[96,2938,100,[[3,[45]]]],[100,3072,107,[[3,[52]]]],[104,3213,110,[[3,[55]]]],[112,3474,97,[[3,[49]]]],[1123,41417,72,[[3,[24]]]],[1124,41489,102,[[3,[54]]]],[1131,41824,68,[[3,[24]]]],[1132,41892,98,[[3,[54]]]],[1147,42613,88,[[3,[24]]]],[1148,42701,118,[[3,[54]]]],[1155,43051,79,[[3,[24]]]],[1156,43130,109,[[3,[54]]]],[1296,48098,119,[[3,[64]]]],[1301,48336,128,[[3,[64]]]],[1306,48582,112,[[3,[64]]]],[1311,48814,108,[[3,[64]]]]]
-```
+[原行地址 23]
 
 ### file 24：notes/2026-11-15-actual84-completed-reader-root-static.json
 
-```json
-[[26,945,27,[[11,[14]]]],[28,1004,67,[[11,[51]]]]]
-```
+[原行地址 24]
 
 ### file 25：notes/2026-11-15-actual84-primary-identity-readback.json
 
-```json
-[[3,79,25,[[11,[12]]]],[12,652,102,[[3,[54]]]],[17,874,98,[[3,[54]]]],[22,1091,109,[[3,[54]]]],[27,1319,100,[[3,[54]]]],[37,1753,105,[[3,[54]]]]]
-```
+[原行地址 25]
 
 ### file 26：notes/2026-11-15-actual86-complete-reader-literal-scope.json
 
@@ -261,9 +257,7 @@ observer源码55–88行只接受既有out/resume/parent-status与SHA参数；29
 
 ### file 27：notes/2026-11-15-actual86-primary-identity-readback.json
 
-```json
-[[16,705,59,[[3,[15]]]],[21,884,63,[[3,[15]]]],[27,1144,66,[[3,[15]]]],[32,1329,70,[[3,[15]]]],[48,1949,61,[[3,[15]]]],[240,9870,25,[[4,[12]]]]]
-```
+[原行地址 27]
 
 ### file 19：notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/condensed-array-manifest.json
 
@@ -273,15 +267,11 @@ observer源码55–88行只接受既有out/resume/parent-status与SHA参数；29
 
 ### file 28：notes/public-actions-43668049680-1-receipts/completed-readback-request-identity.json
 
-```json
-[[10,357,29,[[11,[16]]]],[12,420,69,[[11,[53]]]]]
-```
+[原行地址 28]
 
 ### file 10：notes/public-actions-43668743515-1-condensedqp/followup-request-identity.json
 
-```json
-[[70,8490,38,[[11,[25]]]],[140,10371,33,[[11,[20]]]],[394,18628,115,[[3,[86]],[10,[45]],[11,[60]]]]]
-```
+[原行地址 10]
 
 ### file 12：notes/public-actions-43668743515-1-condensedqp/parent84/restore-identity.json
 
@@ -297,15 +287,11 @@ observer源码55–88行只接受既有out/resume/parent-status与SHA参数；29
 
 ### file 29：notes/public-actions-43671332524-1-receipts/completed-readback-request-identity.json
 
-```json
-[[10,357,29,[[4,[16]]]],[12,420,69,[[4,[53]]]]]
-```
+[原行地址 29]
 
 ### file 30：notes/public-actions-43671882961-1-condensedqp/followup-request-identity.json
 
-```json
-[[74,8985,38,[[4,[25]]]],[144,10863,33,[[4,[20]]]],[366,17765,115,[[2,[45]],[3,[86]],[4,[60]]]],[395,19304,46,[[4,[33]]]]]
-```
+[原行地址 30]
 
 ### file 31：notes/public-actions-43671882961-1-condensedqp/parent86/restore-identity.json
 
@@ -321,15 +307,11 @@ observer源码55–88行只接受既有out/resume/parent-status与SHA参数；29
 
 ### file 33：notes/read_actual86_complete_receipt_bytes.py
 
-```json
-[[24,1061,36,[[3,[8]]]],[25,1097,65,[[4,[27]]]],[26,1162,64,[[4,[48]]]]]
-```
+[原行地址 33]
 
 ### file 34：notes/read_actual89_primary_bytes.py
 
-```json
-[[32,2151,72,[[3,[26]]]],[33,2223,81,[[3,[30]]]]]
-```
+[原行地址 34]
 
 ## 7. 本次实际literal与generic表
 
