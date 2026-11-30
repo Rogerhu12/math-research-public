@@ -7,39 +7,22 @@ from regular_large_phase import profile,SOFT
 from regular_cap_darboux import METRIC,digest,write
 sys.path.insert(0,str(SOFT))
 import solve
+import regular_joint
 from regular_joint import solve_step
 
-def literal_physical_warm(cls,port,obj,prior):
-    meta=json.loads((prior/'summary.json').read_text())
-    raw=prior/'state.npz'
-    if not (meta['solver_success'] and digest(raw)==meta['raw_sha256'] and
-            meta['config_sha256']==port['parameters']['full_config_sha256']):
-        raise ValueError("Unverified complete parent geometry")
-    m=meta['modes']
-    assert obj.fixed and obj.M>=m and obj.q==meta['requested_q'] and obj.cfg['delta']==meta['peak']
-    old=solve.model(cls,port,meta['requested_q'],m,meta['fixed'],meta['reference_peak'],meta['turn_caps'])
-    with np.load(raw,allow_pickle=False) as z:
-        x,yy,prev,sc=z['x'],z['y'],z['p'],z['pscale']
-    par=np.zeros(obj.M);par[0]=math.log(meta['actual_primary']/obj.seed_support_amplitude)
-    if np.array_equal(sc[:m-1],obj.pscale[:m-1]):
-        par[1:m]=prev[1:m]
-    else:
-        par[1:m]=prev[1:m]*sc[:m-1]/obj.pscale[:m-1]
-    oldf=old.flow(prev[0]);nf=obj.flow(par[0])
-    os=old.chart(x,prev[0])[0];ns=obj.chart(x,par[0])[0]
-    delta=float(np.max(abs(ns-os)))
-    e0=oldf.geo(os,16)['e'];e1=nf.geo(ns,16)['e']
-    angle=float(np.max(abs(e0-e1)))
-    if delta>5e-15 or angle>5e-15 or nf.cfg['delta']!=oldf.cfg['delta']:
-        raise ValueError(f"Different fixed physical mesh: arclength {delta}, material angle {angle}")
-    # Both objects use the very same material angle and q, so zero-extension
-    # of each native Fourier component is the exact physical representation.
-    y=np.zeros((obj.n,len(x)));y[:m+1]=yy[:m+1]
-    y[obj.M+1:obj.M+m+1]=yy[m+1:2*m+1];y[obj.iz:obj.iz+m]=yy[2*m+1:]
-    assert (obj.M!=m or np.array_equal(y,yy)) and np.isfinite(y).all()
-    print('LITERAL-FROZEN',json.dumps(dict(nodes=len(x),source_M=m,target_M=obj.M,
-        arclength=delta,material_angle=angle,peak=nf.cfg['delta'],source=digest(raw))),flush=True)
-    return x,y,par
+def install_parent_disk(parent):
+    response=json.loads((parent/'response.json').read_text())
+    physical=parent/'physical.npz';disk=parent/'cap-field.npz'
+    if digest(disk)!=response['cap_field_sha256'] or digest(physical)!=json.loads((parent/'summary.json').read_text())['quintic_sha256']:
+        raise ValueError('Different archived regular disk or physical end')
+    with np.load(disk) as d,np.load(physical) as p:
+        if d['cut'].item()!=digest(physical) or d['metric'].item()!=METRIC or max(abs(p['H']-d['H'][1:1+len(p['H'])]))>5e-14:
+            raise ValueError('Archived nonlinear cap differs from its actual physical terminal height')
+    class WarmDisk(regular_joint.RegularCapDN):
+        def __init__(self,*args,**kwargs):
+            super().__init__(*args,**kwargs);self.initialize(disk)
+            print('WHOLE-DISK-WARM',digest(disk),self.b.shape,self.H[1],flush=True)
+    return WarmDisk
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
@@ -49,11 +32,13 @@ def main():
     assert meta['solver_success'] and not meta['fixed'] and meta['cap_metric_sha256']==METRIC and meta['modes']==14
     assert meta['axis_support_gap']>.30 and .1500<=meta['requested_q']<.16
     assert digest(src/'state.npz')==meta['raw_sha256'] and digest(src/'physical.npz')==meta['quintic_sha256']
-    solve.warm=literal_physical_warm;rows=[]
+    base_disk=regular_joint.RegularCapDN;rows=[]
     for level,deg,nrad,tol in ((14,48,24,2e-7),(16,48,24,1.5e-7),(18,56,28,1e-7),(20,64,32,8e-8)):
         dest=w/f'frozen-{level:03d}'
         o=SimpleNamespace(source=a.source,out=dest,freeze=a.seed,restart=src,
             modes=level,cap_modes=deg,radial=nrad,tol=tol,max_nodes=2200)
+        regular_joint.RegularCapDN=base_disk
+        regular_joint.RegularCapDN=install_parent_disk(src)
         try:solve_step(o)
         except (RuntimeError,ValueError,FloatingPointError,np.linalg.LinAlgError) as err:
             print('TRUE-FROZEN-FAILURE',repr(err),flush=True);dest.mkdir(exist_ok=True);write(dest/'failure.json',dict(source=digest(src/'state.npz'),exception=repr(err)))

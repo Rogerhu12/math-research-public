@@ -1,75 +1,126 @@
-name: Held10 fixed twofold seven-cycle full physical transfer and nonlinear turn
+name: Held10 transport the complete accepted shoulder and nonlinear cap into the frozen physical chart
 on:
-  push:
-    paths:
-      - .github/workflows/held10-605683e0-q20-new-metric.yml
   workflow_dispatch:
-concurrency:
-  group: held10-fixed-twofold-cycles
-  cancel-in-progress: false
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-605683e0-q20-new-metric.yml]
 permissions:
   contents: read
   actions: read
+concurrency:
+  group: held10-q20-r295-q151-disk-transport
+  cancel-in-progress: false
 jobs:
-  nonlinear-tail:
+  full-source:
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 320
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: f2035c782606a2726c05a71a3536fa876fe6732d
+      RULES_READ: f2eede0572291ce5628a01cce8fc9bd54bb685a3
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
           filter: blob:none
-          persist-credentials: false
           sparse-checkout: topics/visible-flex-held-10pct
+          fetch-depth: 1
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46401640368'
-          artifact-ids: '15371560027'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/template
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46408240999'
-          artifact-ids: '15373097099'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-tensor
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46404846129'
-          artifact-ids: '15370794055'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-joint
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: '46410973518'
-          artifact-ids: '15375255230'
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/seed-basis
-      - name: Check rules and continue the physical all-mode map
+      - name: Restore numerical dependencies and published source revisions
         run: |
           python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-          git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
-          git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-          git fetch --no-tags --depth=1 --filter=blob:none origin main
-          git diff --exit-code HEAD FETCH_HEAD -- README.md "$TOPIC/README.md"
-          q="$TOPIC/scripts/resume_605683e0/q20"
-          python -u "$q/twofold_micro_floquet.py" --template "$RUNNER_TEMP/template" --tensor "$RUNNER_TEMP/seed-tensor" --joint "$RUNNER_TEMP/seed-joint" --basis "$RUNNER_TEMP/seed-basis" --out "$RUNNER_TEMP/full-annulus"
-      - uses: actions/upload-artifact@v4
-        if: always()
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/cone-sdk" @actions/artifact@2.3.2
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          revs={r['revision'] for m in manifests for r in json.loads(m.read_text())['files']}
+          for rev in sorted(revs | {os.environ['RULES_READ']}):
+              subprocess.run(['git','fetch','--depth=1','--filter=blob:none','--no-tags','origin',rev],check=True)
+          PY
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/q20-rules" HEAD
+          git -C "$RUNNER_TEMP/q20-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/q20-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/q20-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/q20-rules" rev-parse HEAD > "$RUNNER_TEMP/q20-rules-heads.txt"
+      - name: Materialize all original physical and prefix sources from pinned manifests
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          scripts=Path(os.environ['TOPIC'])/'scripts'
+          dest=Path(os.environ['RUNNER_TEMP'])/'turn-native'
+          manifests=[scripts/'prefix_recovery_manifest.json',scripts/'smallcut_manifest_patch.json',
+                     scripts/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+          for fn in manifests:
+              for row in json.loads(fn.read_text())['files']:
+                  p=dest/row['target']
+                  data=p.read_bytes() if p.exists() else subprocess.check_output(['git','show',row['revision']+':'+row['path']])
+                  if len(data)!=row['bytes'] or hashlib.sha256(data).hexdigest()!=row['sha256']:
+                      raise ValueError('Different source for '+row['target'])
+                  if not p.exists():
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      p.write_bytes(data)
+          PY
+          python -m py_compile "$TOPIC/scripts/geometry_605683e0_cone/soft_turns/"*.py
+          echo "6d838a020a439d130010569986af80a980550bc4781219ede80044fecc94fa9b  $TOPIC/scripts/geometry_605683e0_cone/reach_tenth_tail.json" | sha256sum -c -
+      - uses: actions/download-artifact@v4
         with:
-          name: twofold-full-jacobi-${{ github.run_id }}
-          path: ${{ runner.temp }}/full-annulus
+          artifact-ids: '15387699461'
+          run-id: 46438971886
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/seed
+      - name: Continue through the actual nonlinear regular disk and upload each complete accepted field
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'), path=require('node:path'), {spawn,spawnSync}=require('node:child_process');
+            const temp=process.env.RUNNER_TEMP, work=path.join(temp,'turn-fields'), rules=path.join(temp,'q20-rules');
+            const owner=path.join(process.env.GITHUB_WORKSPACE,process.env.TOPIC,'scripts/resume_605683e0/q20');
+            const recovery=path.join(temp,'turn-native/bundle/topics/visible-flexible-closed-surface');
+            const client=new (require(path.join(temp,'cone-sdk/node_modules/@actions/artifact')).DefaultArtifactClient)();
+            const child=spawn('python',['-u',path.join(owner,'regular_lock_large_amplitude.py'),'--source',recovery,'--out',work,'--seed',path.join(temp,'seed')],{stdio:'inherit'});
+            const outcome=new Promise(resolve=>child.once('exit',(code,signal)=>resolve({code,signal})));
+            const seen=new Set();
+            async function upload() {
+              if(!fs.existsSync(work))return;
+              for(const name of fs.readdirSync(work).sort()){
+                const dir=path.join(work,name);
+                if(!/^design-[0-9]+$|^frozen-[0-9]+$/.test(name)||seen.has(name)||!fs.existsSync(path.join(dir,'accepted-ready')))continue;
+                const files=['summary.json','state.npz','physical.npz','response.json','cap-field.npz'].map(f=>path.join(dir,f));
+                await client.uploadArtifact('regular-r295-q151-'+name+'-'+process.env.GITHUB_RUN_ID+'-'+process.env.GITHUB_RUN_ATTEMPT,files,dir,{retentionDays:14});
+                seen.add(name);
+              }
+            }
+            let lastCheck=Date.now();
+            while(child.exitCode===null&&child.signalCode===null){
+              await upload();
+              if(Date.now()-lastCheck>50*60*1000){
+                for(const args of [['pull','--rebase','origin','main'],['diff','--exit-code',process.env.RULES_READ,'HEAD','--','README.md',process.env.TOPIC+'/README.md']]){
+                  const rc=spawnSync('git',['-C',rules,...args],{stdio:'inherit'}).status;
+                  if(rc!==0){child.kill('SIGTERM');throw Error('Repository rules changed during continuation');}
+                }
+                lastCheck=Date.now();
+              }
+              await Promise.race([outcome,new Promise(r=>setTimeout(r,3000))]);
+            }
+            await upload();
+            const result=await outcome;
+            if(result.code!==0)throw Error('Finite two-turn continuation stopped at '+JSON.stringify(result));
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r295-complete-frozen-amplitude-${{ github.run_id }}
+          path: ${{ runner.temp }}/turn-fields
           retention-days: 14
