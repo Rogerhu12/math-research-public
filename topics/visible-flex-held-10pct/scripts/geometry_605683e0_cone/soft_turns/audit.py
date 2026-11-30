@@ -160,7 +160,8 @@ def audit(a):
               sampled_cut_height_gradient_max=float(np.max(np.sqrt(np.maximum(0,1-cut_normal[:,2]**2)))),
               support_gap=meta["axis_support_gap"],metric_l1=meta["audit"]["metric_l1"],cut_signed_H1=H[0],cut_signed_Hr1=Hr[0],
               native_physical_bc=meta["audit"]["physical_bc_max"],
-              scope="Same-field angular and meridian samples including recalled mean height. Finite prefix with linear port; closed-tail, continuous metric, seam and reach verification remain open.")
+              terminal_kind=meta.get("terminal_kind","linear-DN"),
+              scope="Same-field angular and meridian samples including recalled mean height. Global metric, seam, fixed holding and reach require separate evidence.")
     write(out/"geometry.json",rows)
     print(json.dumps(rows),flush=True)
 
