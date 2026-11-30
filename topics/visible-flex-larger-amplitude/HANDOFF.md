@@ -110,6 +110,6 @@ root于2026-11-30T15:11:22.186106+00:00在公共Actions临时partial sparse clon
 - **R1190。** 同R1176 g真Uλ+Vλ+H_v=.98实体、两完整λcap=.01帽，面积窄端<A0−3.8t²/宽端>125>A0、严格增根；整全相.94管/握>2/held1.92/δE>0。相对端帽Moser付同一材料det=1，余两个伸缩/剪切仍欠。全area/六jet/有限flow三源已刊未执行，数值残差不得冒exact。
 
 - **R1192。** R1190原终负Gauss量<1.34而原g为(1.83,1.972)，纯重标不能趋零（无ppm下界）。真实固定有限高频轴势+原面积根在全相.94管/帽/握/held/逐点det下，终负量可跨[1.34,2.06]并取原值，正量由GB同配。全时曲率分布/全trace-free metric仍未付；未指定数值m。
-<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull cf866288a86e1a157174ca437119f160780d56e6
 <!--run150-r1165-temporal-block-cap-and-rim-->150 [实测](notes/run150-r1165-temporal-block-cap-and-rim-46444205787-1.json) 双README真pull 503573f818ed186cd0b3898b3f50a3def7cea09a
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 85fe8283e9bc0fe03a7464a353a37d8de394c745
+<!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull c946f5bc279f0400523005aa98857469c55fcdb9
