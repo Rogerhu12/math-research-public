@@ -1,31 +1,35 @@
 {
-  "number": 4043,
-  "message": "ISP 4043: exclude the entire x-zero face inside chi-zero by true PB and EB",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-chi0-x0-ordinary-exclusion-4043-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-chi0-x0-ordinary-exclusion-4043-8542.md",
+  "number": 4044,
+  "message": "ISP 4044: record the entire chi-zero full15 first and actual ordinary C54 cover",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-chi0-C54-first-result-4044-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-chi0-C54-first-result-4044-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4043整χ0x0纯闭；4042实返C54待单刊，前读805dca10897439a932080afd839427b94bcabf79；4041 HB有序RZ/四位置；4039整Γ0闭；旧尾冻。"
+      "- 外均值5：4044整χ0真15/8实际C54覆盖；4043 χ0x0纯闭，前读805dca10897439a932080afd839427b94bcabf79；4041 HB有序RZ四位置；4039整Γ0闭；旧尾冻。"
     ]
   ],
   "openLines": [
     [
       "2. rankH5",
-      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0整面闭，原p/t/v−p/Γ单位、Δ入I。4040整χ0两参数恢复已刊；4042唯一run46415364858/job141836560303/1实际1.768506792s/exit0/RSS45552，15记录全成，固定8gcdA度7,0,0,0,0,0,0,0，单S^0=1；真15 NUM/DEN/RAW/Quad回D80，只剥c26得完整C54必要覆盖，尚未factor/字段，完整结果另刊。现[4043整个χ=x=0真PB/EB七阶常数伴随排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md)给1∈(I,χ,x)，仅χ0原图的x单位新增；低坐标c−1/p4A/v2A/J−(A+1)，真−(A+1)^3PB=F4与(A+1)^2EB=E3，固定mod5两短除/7×7 adj返普通常数。未改4042原支持/源码，χ0全C54各因子原重数仍待新输入处理，一般3+2开放；旧冻结尾不动。"
+      "2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0整面闭，原p/t/v−p/Γ单位、Δ入I。4040整χ0两参数恢复、4043整χ0x0纯闭已刊。现[4044整χ0真二变量全15/固定8 FIRST的完整C54普通覆盖](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md)实际run46415364858/job141836560303/1，1.768506792s/exit0/RSS45552/stderr0，15记录全成。全15先成、7零/固定8 gcdA度7,0,0,0,0,0,0,0；单S^0=1，实际15 NUM/DEN/RAW/Quad回D80(69terms)，只剥c26得C54(43terms)，certdbb2c50ee820e458baa7c34ac4a29ec3395d21743fce160fe0ee2f9d73b4c64e。全普通恢复/尺度下降给C54∈(I,χ)，仅PB/PB1乘子非零。未factor/字段，未知x零纤维和原重数全保；4043 x单位未追改该FIRST。整C54各因子原重数的新输入在准备，χ0及一般3+2仍开放；无本次失败尾，所有旧冻结尾不动。"
     ]
   ],
-  "indexEntry": "- **纯证明／整个 chi=x=0 面由真实 PB/EB 固定七阶伴随普通排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md)。真F4=−(A+1)^3PB、E3=(A+1)^2EB；整系数短除加mod5互素保证固定7×7整数矩阵可逆，伴随回非零常数，完整原误差/厚度下降给1∈(I,chi,x)。仅chi0付x，不改4042 FIRST支持；0数学执行。",
+  "indexEntry": "- **实际 FIRST／整个 chi0 真二变量十五来源的普通 C54 必要覆盖** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md)。run46415364858/job141836560303/1，1.768506792s/exit0；15记录全成，固定8 gcdA度7,0,0,0,0,0,0,0，单S^0=1；全部NUM/实际二变量DEN/RAW/Quad回D80，只剥c26得完整C54。仅必要普通覆盖，未factor/字段或排空chi0；全部metadata已存。",
   "logLines": [
-    "4043根全文审32e67a2abae35591eaad32ab2c2318d8209da8fd，7149B/309行，SHA256 fc1d4bf3db86bbc11bd87a65733e54d8d8f094daea0888fd4e6952b228e5b091。独立核χ=x=0全低坐标、W/Z/E/V、D−1/3D−2及真PB/EB比例，保P0/K/D/E0/N0/奇恢复全部原差。",
-    "真F4=24A4+81A3+63A²+15A+1、E3=12A³+19A²−2A−1，12F4−(24A+43)E3=−G2，G2=13A²−290A−55；mod5的E3−(4A+3)G2=3A+4与G2−(A+2)(3A+4)=2逐项手核。固定7×7矩阵列E3..A³E3,F4..A²F4全核，adj e0返非零QQ常数。",
-    "全部有限原差/自由rho和t二次系数下降给1∈(I,χ,x)，仅整χ0付x；未反Γ、未删T1²、不选根，也不迁x到一般图。纯手数学执行0，未改4042任何字节/目标/支持。4042实际成功所得C54必要覆盖将以完整metadata及普通身份单独刊，尚未宣称整个χ0排空。"
+    "4044记录4042唯一实际run46415364858/job141836560303/attempt1，注册main805dca10897439a932080afd839427b94bcabf79；数学前12:06:25.364116真实pull读同提交，两README无差。实际12:06:25.557099–12:06:27.325814，1.7685067919999966s/exit0/RSS45552，stdout87837B hashf640590cb4b5cabe5bcde96f5d2dec2e6e38ee775f7c5631e6263bc088ea01c8，stderr0，15记录全成。",
+    "真实QQ[x,A]先成15原Quad/实际DEN，7恢复零，全8固定扫描gcdA度7,0,0,0,0,0,0,0，后六源未提前停。唯一S^0=1，全部15普通标签在QQ[x,A]/实际DEN/RAW/完整Quad回D80，degree80/69terms hash797a5d70eaab492acef5ea67cf445828862274b910766f20800bc7056c6b6fae。",
+    "纯x只按原c执行26次gcd/exact，K26/27terms hashba1273d09386a8f74f2fc3978c39bfe07192220fc51e650ba0615bd7d08a94ee，完整C54/43terms hashe3cabdcda179c57e52ffad9af6405d903446d00c31099f18a3f0f42ad4be5109。仅PB/PB1乘子非零，真RAW度(75,13)/(72,12)，原恢复及自由尺度下降给C54∈(I,χ)；不由泛域1宣原空。",
+    "完整metadata blobb13822afcf00ad4fde924f49c22397786b6339a6，证书dbb2c50ee820e458baa7c34ac4a29ec3395d21743fce160fe0ee2f9d73b4c64e。无本次失败尾；未因式/字段，未知零纤维与原重数完整保留。4043另刊x单位未更改本次固定输入；整C54后继新固定计划准备中。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-x-zero-true-PB-EB-seven-constant-adjugate-exclusion.md",
-      "blob": "32e67a2abae35591eaad32ab2c2318d8209da8fd",
-      "sha256": "fc1d4bf3db86bbc11bd87a65733e54d8d8f094daea0888fd4e6952b228e5b091"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-two-rank-five-entire-chi-zero-real-bivariate-full-fifteen-fixed-eight-first-ordinary-C54-cover.md",
+      "blob": "d8f225928d1ecea9ee35b5398673113c88edb856"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-11-30-chi0-whole-bivariate-fixed8-FIRST-metadata-8542.json",
+      "blob": "b13822afcf00ad4fde924f49c22397786b6339a6"
     }
   ]
 }
