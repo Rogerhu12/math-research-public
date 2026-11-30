@@ -1,8 +1,9 @@
 {
   "session": "Astra-visible-flex-3f95e8ce-20261129",
-  "source_commit": "bc2462007defd39ba2c8863f0803f1a38f6c77ff",
-  "workflow_commit": "7c28e7d52becbf7c39bc6d0d4d43078cf2b9ded9",
-  "purpose": "Exercise the true four-group physical model, frozen .72 background and new full [0,1] clamped displacement, both complete geometry/Gram source assemblies, full two-coordinate chart Jacobian, unchanged 181-angle reference, exterior derivatives and actual NumPy JSON emission.",
+  "source_commit": "9325f0563c7193430c038175ebf45067763282dd",
+  "workflow_commit": "370202d1172618ae57b4dc6271a642436d8b4fc6",
+  "purpose": "Run the corrected real four-group geometry/Gram fixture, full marked Jacobian, frozen reference and all signed-integral knot partitions; preceding actual failure exposed interval rounding function name shadowing.",
+  "previous_actual_fixture_run": 46337017952,
   "production_not_yet_run": true,
   "no_artifacts": true
 }
