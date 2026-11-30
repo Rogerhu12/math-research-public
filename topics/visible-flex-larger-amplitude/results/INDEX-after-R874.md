@@ -119,3 +119,5 @@
 - [R1034 A closed torus with a concave circular grip, one moving exposed mark and two free Cartesian shoulders](R1034-a-concave-circular-grip-and-one-exposed-mark-on-a-complete-cartesian-torus.md)：已证明其正文范围，非全任务完成。
 
 - [R1035 A longer axial shoulder and a shorter planar section separate both caps from every prescribed island](R1035-longer-axial-shoulders-and-shorter-sections-separate-all-locked-islands-from-both-caps.md)：已证明其正文范围，非全任务完成。
+
+- [R1039 The prescribed ends of the R1035 shoulders force the whole terminal image past the held-distance threshold](R1039-true-rim-data-and-normal-rotation-force-held-distance-on-arbitrary-free-shoulders.md)：已证明其正文范围，非全任务完成。
