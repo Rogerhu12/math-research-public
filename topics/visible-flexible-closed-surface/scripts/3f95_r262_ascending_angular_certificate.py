@@ -44,6 +44,24 @@ def centered(w,m,ref,t0,t1,ds,du):
     return float(np.max(np.minimum(row,ray)))
 
 
+def circumference_floor(center,cell,target,nu):
+    """Enclose the true mean speed and its induced lower bound for all angular re-markings."""
+    U=center[0,1];Ubox=cell[0,1];Uu=cell[0,2]
+    v=I.iroot(I.normsq(U));vbox=I.iroot(I.normsq(Ubox))
+    if np.min(vbox[0])<=0:raise ArithmeticError("Unresolved angular speed in circumference quadrature")
+    dv=F.div(I.dot(Ubox,Uu),vbox)
+    # At symmetric offsets around the center, the linear part has zero mean.
+    # If dv remains in [a,b], |mean(v)-v(mid)| <= h*(b-a)/4,
+    # where h is the angular halfwidth. All sums use outward rounding.
+    half=F.ivbox(iv.pi/(6*nu))[1]
+    width=F.hi(dv[1]-dv[0])
+    error=F.hi(F.hi(half*width)*.25)
+    mean=F.div(corr.directed_sum(F,base.grow(v,error)),F.pt(float(nu)))
+    residual=F.sub(F.div(I.square(mean),target[1]),F.pt(1.))
+    lb=float(max(0.,float(residual[0]),float(-residual[1])))
+    return lb,[float(v) for v in mean],float(np.max(error))
+
+
 def main(o):
     print(json.dumps(dict(stage="nonzero_true_angular_chart_fixture",**maps.fixture(c))),flush=True)
     if F.sha(o.physical_receipt)!=o.receipt_sha:raise ValueError("Different literal physical proof")
@@ -73,13 +91,18 @@ def main(o):
     ref=corr.exact_references(k,c.bpair(rs),o.reference_frame);ids=np.arange(181)
     probes={Q(.5),*[Q.from_float(float.fromhex(z["t_hex"])) for z in prior["nested_parent"]["directed_point_witnesses"]]}
     probes.update(map(Q,o.parent_probe_t))
-    lower=0.;floor=0.;floor_site=None
+    lower=0.;floor=0.;floor_site=None;ring=0.;ring_site=None;ring_width=0.
     for t in sorted(probes):
         if not 0<=t<=1:raise ValueError("A parent material point is outside the domain")
         i=min(int(t*shape[0]),shape[0]-1)
         p=c.physical(c.evaluate_control(raw,t),c.evaluate_control(spl[i],t*shape[0]-i),right,cm,df,phase,nu,t,Q(0),True)
         gt=base.metric_boxes(base.physical(ref,right,t,Q(0)),ids,t,Q(0))
         lower=max(lower,c.relative(p,gt,lower=True))
+        if o.measure_circumference:
+            box=c.physical(c.evaluate_control(raw,t),c.evaluate_control(spl[i],t*shape[0]-i),right,wf,df,phase,nu,t,Q(0))
+            radius,mean,err=circumference_floor(p,box,gt,nu)
+            ring_width=max(ring_width,err)
+            if radius>ring:ring,ring_site=radius,dict(t_hex=float(t).hex(),mean_speed=mean)
         V,U=p[1,0],p[0,1]
         # For every positive angular chart, I_ss-I_sv^2/I_vv equals exactly
         # the native |V x U|^2/|U|^2. A relative Gram bound encloses this
@@ -90,6 +113,10 @@ def main(o):
         if abs_lo[index]>floor:floor=float(abs_lo[index]);floor_site=[float(t).hex(),index]
     print(json.dumps(dict(stage="directed_all_angular_maps_schur_floor",physical=prior["field"],base=F.sha(o.base),
                           target=target,lower=floor,site=floor_site,parent_point_lower=lower)),flush=True)
+    if o.measure_circumference:
+        print(json.dumps(dict(stage="directed_all_angular_maps_circumference_floor",physical=prior["field"],
+                              target=target,lower=ring,site=ring_site,largest_cell_mean_error=ring_width,
+                              sampled_latitude_count=len(probes),angular_cells=nu)),flush=True)
     if o.points_only:
         result=dict(stage="angular_chart_points_only",physical=prior["field"],base=F.sha(o.base),target=target,
                     physical_proof=o.receipt_sha,chart=chart.identity,parent_point_lower=lower,
@@ -139,4 +166,5 @@ if __name__=="__main__":
         p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--chart-sha",required=True);p.add_argument("--receipt-sha",required=True)
     p.add_argument("--max-depth",type=int,default=14);p.add_argument("--parent-probe-t",type=float,action="append",default=[])
+    p.add_argument("--measure-circumference",action="store_true")
     p.add_argument("--points-only",action="store_true");main(p.parse_args())
