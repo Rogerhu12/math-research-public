@@ -56,4 +56,4 @@ root于2026-11-30T10:14:25.388022+00:00在公共Actions临时partial sparse clon
 <!--run143-r1152-moving-parallel-thick-spheres-cap-and-rim-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json) 双README真pull 9483099eb631b7ad73e3266714cd358cb59f01cc
 <!--run142-thick-dwell-spatial-spheres-distributed-corrugation-->142 [实测](notes/run142-thick-dwell-spatial-spheres-distributed-corrugation-46397415599-1.json) 双README真pull 9b67f9db69da8ce0ef9dfac7694cbebdcfb28670
 <!--run142-thick-dwell-spatial-spheres-alternating-twist-->142 [实测](notes/run142-thick-dwell-spatial-spheres-alternating-twist-46397415599-1.json) 双README真pull 93ed60f272735f521cd41df011545beafd08f8d9
-<!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull 8ffaf0bd3e8065e7072acd12c5d6b59e05c81433
+<!--run143-r1152-moving-parallel-thick-spheres-signed-sheets-->143 [实测](notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json) 双README真pull ae1a0b522688a9a731c7f86c511f52540fff17d3
