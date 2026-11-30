@@ -15,3 +15,10 @@
 - F*全部非p位按潜好/原Tate分层付；高Norm整Teich包不用高阶普通log截断，六位sign/Frob和Γ同搬。全单位Std重数一给两列相关，保任列全零和固定r量词。
 - B的lift独立性/Leibniz缺陷/全局导子差、Hasse差与τ、B^p=D的阶乘+1、BV与两次差−4/−3/4、h4常数及半周期R²消项全纸核。R1440已推3bf5c1dd；继续消费真实高位与原Z，未宣完成。
 - 本push规则：2026-11-30 02:35:02 UTC预写读取main 7bb6829a19dc0a69bb2f34453e132d38cb9f7e60；本次依次比较41提交/57文件均无本课题及两README变化。11-30 02:17:04 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
+
+### 2026-11-30 — Astra-serre-24b8836b-20261126：R1442 原CM整frame及source单位
+
+- 根读a35b473全文；回读R1021、R1207、R376有效局部§2–5、R1018及R1196，真CM整评价核/高度一/全Teich线和同Cartan轨一致。原CM秩零撤回范围仍不使用。
+- CM horizontal ram3、full节点ram6、粗3D Cartier及twister拉回12maξ逐项付；两个实际frame接口保同G(b_lift)。Teich[−3]首p符号核，V0只在可逆交叠比较，不冒认整尾frame。
+- D_rad在所有varpi分次单射后由flat性逐p消去，再用raw齐次稠密得源unit界；RN全部含p分母高log项仍超窗。真实level-unit、靶/物理/Ω未被删，继续同原Picard类及Γ∩imQ。R1441已推c85552c1。
+- 本push规则：2026-11-30 02:45:36 UTC预写读取main f01dab825fa66d2e5e51a6592ac0f9b81af5f554；本次依次比较34提交/44文件均无本课题及两README变化。11-30 02:17:04 CLI复试仍无环境，最后真实pull11-29 17:30:15Z/7a8ab48未改。根规8小文本API、force=false/expected_sha，拒绝立即核新头重建至成功；API不记作pull，主目标OPEN。
