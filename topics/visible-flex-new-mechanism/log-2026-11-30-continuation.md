@@ -252,3 +252,8 @@ The new exclusive scientific duration was **9,974,407 ns**. The official artifac
 
 This positive necessary check coexists with the [complete two-interior-ball diameter obstruction](../results/R938-two-interior-balls-exclude-the-lowered-three-quarters-disk-layout.md). The two opposite-side balls checked here and the two same-interior balls used there impose different requirements. No complete 51-direction run for the lowered radius-three-quarters layout was started. The next full input changes the hard disk to radius one half, the rim to 1.37, the upper plane to −1.30, and the equatorial added depth to 1/32.
 
+## 2026-11-30｜R938 半径1/2新硬布局与51真实方向
+
+新完整输入已提交：硬Enneper盘半径1/2、rim1.37、Zt=−1.30、S=.4、静赤道加深1/32、活动真长度15/4；g身份R938-half-radius-disk-and-new-wider-wall-with-three-halves-middle-v1。完整results证明全部硬片互补球、硬内球并直径<3.68、真实回折种子及其与硬内球并D<4，活动|K|<4.7。visible-r938-half-disk-overhang-with-both-center-budgets.yml运行51真空间方向、两网四相，每trial同g三Gram/整曲率/两序球/互补球/初态全D及内球–内球、内球–全顶点直径和整像宏动；无旧q继承，尚无返回，不把硬片正结论当整壳reach。
+
+源码/请求六件完整map Git blob e18dad12c0b86de885ce91def5b57c309470de73；请求SHA256 4484bf03cbdb25c72a3cc2c857db0dba925ea5b647ffec0427321b69ed923050。每次实际调用、两网试步与独占时间由工作流原生计数；未返回不预报接受或费用。正文13dd9af2b2a5f51c5889d528e69a0c29ab084917。

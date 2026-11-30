@@ -34,7 +34,7 @@ R937原8角物质及其旧完整静片已在新.1D标准下受排，不继续旧
 
 下移到Zt=−29/20的R=.75布局虽有[实际全硬互补盒通过](notes/2026-11-30-r938-opposed-hard-center-cover-and-the-interior-diameter-exclusion.md)，仍被[同内侧两球直径](results/R938-two-interior-balls-exclude-the-lowered-three-quarters-disk-layout.md)排除：D>4.1与静肩D<4.05矛盾，完整证明涵盖两种全局有界侧方向。两份3.25/3.75旧51空间包均未运行，科学0。[下移布局的硬片与种子正结论](results/R938-complementary-centers-and-a-diameter-budget-for-the-lower-wall.md)只保自身范围。
 
-现改硬Enneper盘半径1/2、rim1.37、上平端−1.30、静平行半径.4、赤道加深1/32，固定新活动材料长度15/4。新硬片两种球预算和显式回折种子/D<4正文、51空间方向已收到，直接部署。同一g的整闭壳三Gram、两号曲率、两序滚球及互补球、所有内球与全表面直径、未配准宏动仍须实际空间求解和连续证明。旧首桥角G等正结论只属旧开桥，不拼接成新全壳。
+现改硬Enneper盘半径1/2、rim1.37、上平端−1.30、静平行半径.4、赤道加深1/32，固定新活动材料长度15/4。[新硬片、内球预算与完整回折种子](results/R938-the-half-radius-disk-a-wider-wall-and-both-interior-ball-budgets.md)已刊：全部硬内球并直径<3.68，种子与硬内球并D<4，活动|K|<4.7。visible-r938-half-disk-overhang-with-both-center-budgets.yml已提交启动，两材料网四相、51真空间方向，不继承旧布局的q。同一g的整闭壳三Gram、两号曲率、两序滚球及互补球、所有内球与全表面直径、未配准宏动仍须实际空间求解和连续证明。旧首桥角G等正结论只属旧开桥，不拼接成新全壳。
 
 ### 其他已启动与保留输入
 
