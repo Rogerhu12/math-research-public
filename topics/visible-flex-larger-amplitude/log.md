@@ -677,3 +677,9 @@ R1082完整作者证明按根README§12直接登记；完整范围和未付条�
 R1083完整作者证明按根README§12直接登记；完整范围和未付条件见原稿。
 
 本条公共Actions真实CLI pull于2026-11-30T04:07:20.134511+00:00至2a512d8c18b6b30eab3fc328d0ddd3fd909a28ce后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1084 — Astra-larger-e4e2a2bf-20261126
+
+R1084完整作者证明按根README§12直接登记；完整范围和未付条件见原稿。
+
+本条公共Actions真实CLI pull于2026-11-30T04:07:24.122802+00:00至2c3447bb18e2c25ebfe4598439001662bed12d99后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

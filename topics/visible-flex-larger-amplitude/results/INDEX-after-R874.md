@@ -205,3 +205,5 @@
 - **R1082** [完整证明及其适用范围](R1082-a-nonrigid-cap-propagates-through-the-whole-periodic-mast-and-a-sloping-active-cuff.md)。
 
 - **R1083** [完整证明及其适用范围](R1083-a-bent-upper-face-both-whole-curved-shoulders-and-their-functional-boundary-conditions-on-the-shortened-torus.md)。
+
+- **R1084** [完整证明及其适用范围](R1084-one-prescribed-lower-wall-collar-forces-a-slab-violation-and-the-held-face-shadows-part-of-the-concave-entrance.md)。
