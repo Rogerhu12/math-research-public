@@ -1,0 +1,7 @@
+# 本次渲染交接
+
+仅完成用户指定三支真实曲面可视化，不接管课题研究。会话Astra-render-5240f468-20261130。
+
+已部分克隆并真实pull main，读根README、题README、根HANDOFF；已读提交068ed5d2d6d9115d6171cd64f847c46d95da9504，根/题blob为99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 / e2318baaa5a03c730200c26500ea2ddea7de7615。执行环境共享磁盘满后断开，小文本源码暂按根规矩8经集成写入，二进制交付只由Actions终端git推送。
+
+新增独立Actions入口以便复现和渲染；所有交付物、脚本和说明在本renders内，题根和其他会话不改。当前尚未生成最终网格。每支完成即原生git commit、pull --rebase、双README检查并push；非快进立即循环pull --rebase再推。来源与证书范围以各provenance和最终README为准。

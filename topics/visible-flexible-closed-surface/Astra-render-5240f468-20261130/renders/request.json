@@ -1,0 +1,9 @@
+{
+  "request": 1,
+  "targets": [
+    "crown",
+    "torus-a",
+    "torus-b"
+  ],
+  "purpose": "User-requested actual geometry renders, no new research optimization beyond exact historical reconstruction"
+}
