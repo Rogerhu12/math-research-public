@@ -1,0 +1,63 @@
+name: 3f95 actual non-reflected full XYZ and shell pose
+on:
+  push:
+    paths:
+      - '.github/workflows/3f95-root-free-pose.yml'
+      - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-free-pose-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      MR_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+      - name: Partial sparse clones and actual dual pull with current rule checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research-public.git public
+          git -C public sparse-checkout init --cone --sparse-index
+          git -C public sparse-checkout set topics/visible-flexible-closed-surface/scripts
+          git -C public checkout main
+          git -C public pull --rebase origin main
+          git -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
+          git -C private sparse-checkout init --cone --sparse-index
+          git -C private sparse-checkout set
+          git -C private checkout main
+          git -C private -c credential.helper='!f() { printf "username=x-access-token\npassword=%s\n" "$MR_TOKEN"; }; f' pull --rebase origin main
+          test "$(git -C public rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git -C public rev-parse HEAD:topics/visible-flexible-closed-surface/README.md)" = 612306433cb794ac70a51af85982b308e990c43a
+          test "$(git -C private rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+          date -u
+          git -C public rev-parse HEAD
+          git -C private rev-parse HEAD
+          git -C public show --stat --oneline HEAD
+      - name: Fixed numerical runtime and actual input identities
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv numerics
+          numerics/bin/python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          numerics/bin/python -c 'import sys,numpy,scipy; print(sys.version,numpy.__version__,scipy.__version__)'
+          cd public
+          git fetch --filter=blob:none --depth=1 origin ff1b3050c0e1a7b7072cdcfb07beb8b64aa5a0f6
+          git show ff1b3050c0e1a7b7072cdcfb07beb8b64aa5a0f6:topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_nonreflected_position.py > topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_nonreflected_position.py
+          git show ff1b3050c0e1a7b7072cdcfb07beb8b64aa5a0f6:topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_transverse_jets.py > topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_transverse_jets.py
+          sha256sum topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_nonreflected_position.py topics/visible-flexible-closed-surface/scripts/3f95_short_unequal_transverse_jets.py
+          ../numerics/bin/python -m py_compile topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py
+      - name: Two genuine Cartesian and relative-shell updates
+        shell: bash
+        run: |
+          set -euo pipefail
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py --out "$RUNNER_TEMP/3f95-free-pose" --x 12 --y 16 --modes 4 --steps 2 --sites 10 --rounds 6 --joint-grids
+      - name: Third full-span observation of every actually accepted field
+        shell: bash
+        run: |
+          set -euo pipefail
+          numerics/bin/python -u public/topics/visible-flexible-closed-surface/scripts/3f95_root_unequal_free_grip_pose.py --out "$RUNNER_TEMP/3f95-free-pose-observer" --observe-dir "$RUNNER_TEMP/3f95-free-pose" --observe-index 2 --x 12 --y 16 --modes 4
