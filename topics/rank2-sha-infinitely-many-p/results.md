@@ -461,3 +461,6 @@
 
 
 **R1082：原标记参数生成Gaussian conductor-p环类域且全范数恰为−p**：b_H=Δ_H²在M/K次数(p+1)/2，全CM及唯一p位作用精确；division polynomial在三个2-torsion点的递归给N(b_H)=−p。potential-good模型上translation恒等式付所有ℓ≠p处单位，故J_H=b_H^((p+1)/2)/p是全局单位，J_H−1是实际uniformizer。并未得到原完整c0的上界。 [完整证明](results/R1082-marked-ring-class-norm-unit.md)。
+
+
+**R1082：原完整Cnorm在p⁴精度恰为三个普通球Hecke迹的指定组合**：全原f标记weight1 F与固定四阶标记h给Σ_H S_Hδ_H^n=p h0^(−pn)T_p(Fh^n)(E)。真实e_H−1∈ρ²令(J^p−1)∈p m，二阶binomial与全ramified trace精确保模p⁴，仅需n=p,p²+2p,2p²+3p三项。各归一p幂及Weil分量全保，尚缺同一组合的无穷p上界。 [完整证明](results/R1082-three-spherical-hecke-original-trace.md)。

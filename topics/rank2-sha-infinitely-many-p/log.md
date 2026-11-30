@@ -28,3 +28,6 @@
 
 - 2026-11-30 07:16:15 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原marked Jacobi ringclass norm/unit。根核µ4 quotient与{H,iH}行动、用局部valuation证明全域生成、division polynomial递归符号和全norm−p、m偶数配对，以及ℓ=2也适用的potential-good竖除子消去。J_H−1首系数由上一条A3精确继承；未把global norm转作指定p位原L值的上界。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开dedb2c3743a8cc0d7f32063148b37426a9e8eb31、私库3f9b465e530dbfcca9a381b707243ab034db22d8，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 07:16:10 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 07:16:54 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表原三项ordinary spherical Hecke公式。根核原全marked Miller norm、Vélu拉回微分、h0^(−pn)权因子、全p+1商与Weil分量；逐步核−δ^p/p=e^p/ρ、principal binomial的三系数、p^-pj及全trace把p³m送p⁴。未把single term单位或global ringclass norm误作原组合估值上界。 07:01两库实际pull成功后执行端再次中断，随后两库真实pull均报No usable execution environment；依根8用API小文本备份；API读点公开41dde75100a7a1292aafb03945f25d9974e9c04f、私库7b1d07f54de786d34f8f80d05b039ea82199273c，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开d637b87fd661081dc78e33ff925a9f869e068eae（2026-11-30 07:01:12 UTC）、私库e005a848210358d5e5275a67e97e729ef05cf341（2026-11-30 07:01:12 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 07:16:53 UTC；执行端均不可用，未执行成功。
