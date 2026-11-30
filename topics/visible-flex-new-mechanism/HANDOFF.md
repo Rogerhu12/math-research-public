@@ -22,22 +22,20 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 ## R935：固定800b，H23/H24独立与H26真实53
 
-同800ba02b…e89bb、96片turn、中央弧长6/5。旧H21/H22来源、费用/拒因在open，不重做。
-H23/H24为同48各自独立49（官档15412154533/15421020005），H25为0/6仍H23真49；完整note沿open，不能合步/平均异点误差。
-H26真53父官档15420469364，全部费用/失败范围沿open原note。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)已[真8/122至61](notes/2026-11-30-r935-eight-spatial-updates-from-the-measured-gauss-normal-and-tangent-phase.md)：run46512167374/官档15424541033，独η.2608024/κτ2.77759/球−.04138573/有限材料比.08401417。另两工作大幅修复比.3072/.3091但κτ25.60/15.62被拒，供独立真大幅修形锚，不与61合计。
-Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。[双O3有限宏幅凸门](results/R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md)对全部旋转/反射舍非负平方、两4×4PSD并随真实初D；六源H30读H28官档15424541033，真61与实际被拒高幅体分支并行；每手性独权、同一相、真实D、两网全物理/末独网有理PSD，接受史各自保留。坏幅锚只供坐标。全同g/reach/材料幅仍开。
+同800ba02b…e89bb、96片turn、中央弧长6/5。H23/H24从同48独立各49，H25零增；H26真53官档15420469364。旧费用/拒因沿open，不重做、不合异支。
+[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)已[真8/122至61](notes/2026-11-30-r935-eight-spatial-updates-from-the-measured-gauss-normal-and-tangent-phase.md)：run46512167374/官档15424541033，独η.2608024/κτ2.77759/球−.04138573/有限材料比.08401417。另两工作大幅修复比.3072/.3091但κτ25.60/15.62被拒，供独立真大幅修形锚，不与61合计。
+Gauss初领/独轴/体速度与两帽弦范围沿open原结果；原box不含当前凸腰，理想ODE不替有限六迹。[双O3有限宏幅凸门](results/R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md)对全部旋转/反射舍非负平方、两4×4PSD并随真实初D；六源H30读H28官档15424541033，真61与实际被拒高幅体分支并行；每手性独权、同一相、真实D、两网全物理/末独网有理PSD，接受史各自保留。坏幅锚只供坐标。全同g/reach/材料幅仍开。
 
 [H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)以真52（官档15423102728）为父，全部初始失败沿原note；H24只供方向，H26真53另支。[有限曲率锥](results/R935-finite-cartesian-curvature-with-the-measured-tangent-plane.md)已[真5/10至57](notes/2026-11-30-r935-five-finite-cartesian-curvature-steps-on-the-registered-shell.md)：run46514197228/官档15424721248，独η.44114524/κτ1.169427/球−.00556237/有限材料比.11190587。工作η触设定.44目标，下一收紧，非数学地板；57与61各续。
 
 ## R940B：真初g的首个空间弧及原两g支
 
-旧原B/真F0 g*两相移支分别加2/1，官档15411849296；整壳弯曲run46499257699零新增，原104角侵球对保留，细节在[B/C返回](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)。
-静止g*首步run46506474077/官档15421001792为独立1空间0图，完整费用/范围沿open原note；当前真后继如下。
+旧原B/真F0 g*相移支各+2/+1，官档15411849296；整壳弯曲零增、104角侵球对沿open。静止g*首步官档15421001792为独立1空间0图。
 [二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)已给有限η位移界，固定段数不能宏幅收敛；[四段真1+1](notes/R940B11-the-real-return-from-four-refinable-spatial-time-sections.md)run46511613293/官档15423367684：新1空间0图，136角η.00669604，有限材料比.000808。后继[两非交换材料率](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)三源[真实零新增](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)run46514037929/官档15425130058；两有限厚度过的未接受支η.01863/.07439、材料下.04226/.08127可各自修形，原1+1不加步，g*独立。
 
 ## R940C：固定C的完整19体
 
-[C19](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md)官档15411233184，后继46493814983零新增，官档15419175590。[全时XYZ后继](notes/R940C19-the-full-time-dependent-spatial-fit-and-the-new-ordered-shoulder-contact.md)run46507589884真0增，官档15420279029；末120角η.12370186、κτ1.039393，upper(.5945946,3.1826952)→(.6216216,同角)负球6.536e−6，五源已[真加2至C21](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：run46512837023，官档15424335788；136角η.123608276/κτ1.064076/球侵3.602e−5，有限材料比.05235779。旧D两真实标签已恢复并随位移更新；[全ambient有限变形](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)三源接C21真q，正ℓ的timelike lift全R3可逆，三网含136新坏点及旧D对、152新独网；真实双端/全六迹重测。材料有限下界.5209114，采样D9.879不能覆盖或替代旧已知9.88855端点。
+C19官档15411233184；两个零增后继/全部旧有序肩峰沿open，五源已[真加2至C21](notes/R940C-two-physical-shoulder-updates-and-the-new-136-angle-curvature-peak.md)：run46512837023，官档15424335788；136角η.123608276/κτ1.064076/球侵3.602e−5，有限材料比.05235779。旧D两真实标签已恢复并随位移更新；[全ambient有限变形](results/R940C-smooth-ambient-deformations-with-an-exact-three-component-metric-update.md)三源接C21真q，正ℓ的timelike lift全R3可逆，三网含136新坏点及旧D对、152新独网；真实双端/全六迹重测。有限D不代连续D，旧已知端点必须保留。
 [完整位置盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)的精确细化不授收敛，真实时空场已允许上盘/全XYZ和δF0。独C10不合步。
 
 ## R938：原λ4两U、弱初g和完整新输入
@@ -45,7 +43,7 @@ Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE
 [原初球](results/R938-a-common-enclosing-ball-for-the-complete-initial-scale-four-sphere.md)D0<2.682/τ=.2682，624旧比较已付。原λ4硬锁符号排除仅原整转区精确类，非1e−6；[完整U种](results/R938-a-complete-turned-back-bending-sphere-with-a-large-labelled-amplitude.md)原/宽解析幅≥.819/>.813，finite原函数另核。
 U20官档15415966457后，原181/宽202两实返及费用沿open。最新[可动见证/有界框实返](notes/2026-11-30-r938-mobile-quarter-pairs-and-two-bounded-frame-returns.md)run46512945954：原新增170/809/966381142887ns、官档15424722166，末独η1.011859/κτ5.856573/球3.351306；宽182/878/728265503964ns、官档15424681431，末独η.815792/κτ3.856583/球1.931933。各真峰/数组全保，0全门，不重做旧原输入。
 [弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)另选ε1/4096，D<2.696/τ=.2696，解析幅≥.824。真153/612 run46509300350/官档15422437212独η1.720237/κτ25.999562，费用完整note已刊；原λ4谱系不迁移。
-[嵌套/弧反标](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)和[层剪切/真实旋层](results/R938-uniform-shear-and-ramp-independent-second-derivatives-on-the-weak-sphere.md)给完整嵌入种、真材料两点、独立δE及明确剩余Gram；反标后marks会动，不继承母族marked metric。三层全XYZ现run46513846010接真153，含旧坏点/共同见证/尖端自由；P38位置六迹及binary误差各自实读。
+[嵌套/弧反标](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)和[层剪切/真实旋层](results/R938-uniform-shear-and-ramp-independent-second-derivatives-on-the-weak-sphere.md)给完整嵌入种、真材料两点、独立δE及明确剩余Gram；反标后marks会动，不继承母族marked metric。三层run46513846010真选shear/旧q倍率0后[121/952实返](notes/2026-11-30-r938-121-real-spatial-updates-of-the-weak-reference-horizontal-layers.md)，官档15425197472/1363506890987ns，末独η.775969/κτ1.74711/球2.20472，中途t.67 κτ9.182831，0全门。8件后继接真q：闭凸下环与法高释放两个已证完整种、15新XYZ列和全部旧列，旧坏点/共同见证保留，节点与真实更坏中时交替修。两新证明沿结果索引；同弱g不变。
 
 
 单谐/固定生成元、固定单Cartesian材料坐标的精确刚性及定性正隙已刊[结果索引](results-2026-11-30-continuation.md)；无1e−6数值，未排当前非交换/高谐波/全XYZ。
