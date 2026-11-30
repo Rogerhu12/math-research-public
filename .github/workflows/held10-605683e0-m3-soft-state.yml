@@ -1,0 +1,70 @@
+name: Read the actual higher-G shoulder Newton records and preserve the last continuation state
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/held10-605683e0-m3-soft-state.yml
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+      - name: Pull the current rules and check the actual two blobs
+        run: |
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 79a7ff04ae92757da510032e0ad48881c385a5db
+      - uses: actions/github-script@v8
+        with:
+          script: |
+            const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+            const run=46426246336, rows=[];
+            for(const id of [15387095002,15387062580,15386114353,15387956637,15388952688]){
+              const input={...context.repo,artifact_id:id};const {data:meta}=await github.rest.actions.getArtifact(input);
+              if(meta.expired||meta.workflow_run.id!==run)throw Error('Different original shoulder run');
+              const {data}=await github.rest.actions.downloadArtifact({...input,archive_format:'zip'}),bytes=Buffer.from(data),sha=crypto.createHash('sha256').update(bytes).digest('hex');
+              if(meta.digest!=='sha256:'+sha)throw Error('Archive digest mismatch');
+              const dir=path.join(process.env.RUNNER_TEMP,'shape-'+id),zip=dir+'.zip';
+              fs.mkdirSync(dir);fs.writeFileSync(zip,bytes);cp.execFileSync('unzip',['-qo',zip,'-d',dir]);fs.unlinkSync(zip);
+              const p=JSON.parse(fs.readFileSync(path.join(dir,'return.json'))),row=p.complete_original_step,f=path.join(dir,row.file);
+              if(crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex')!==row.sha256)throw Error('Original state checksum mismatch');
+              const code=[
+                'import ast, json, struct, sys, zipfile',
+                'def read(z, key):',
+                '    with z.open(key+".npy") as a:',
+                '        assert a.read(6)==b"\\x93NUMPY"',
+                '        major,minor=struct.unpack("BB",a.read(2)); fmt="<H" if major==1 else "<I"',
+                '        size=struct.unpack(fmt,a.read(struct.calcsize(fmt)))[0]; d=ast.literal_eval(a.read(size).decode("latin1"))',
+                '        return d, a.read() if key in ("x","p") else b""',
+                'with zipfile.ZipFile(sys.argv[1]) as z:',
+                '    fields={k:read(z,k) for k in ("x","y","p")}',
+                '    xh,x=fields["x"]; ph,p=fields["p"]; yh,_=fields["y"]',
+                '    assert xh["descr"]==ph["descr"]=="<f8" and yh["shape"]==(73,xh["shape"][0]) and ph["shape"]==(24,)',
+                '    pp=struct.unpack("<"+"d"*24,p); xx=struct.unpack("<"+"d"*xh["shape"][0],x)',
+                '    print(json.dumps(dict(nodes=len(xx),p0=pp[0],min_dx=min(b-a for a,b in zip(xx,xx[1:])),largest_auxiliary=max(map(abs,pp[1:])))))'
+              ].join('\n');
+              const numeric=JSON.parse(cp.execFileSync('python',['-c',code,f],{encoding:'utf8'}));
+              const summary=Object.fromEntries(Object.entries(row).filter(([k,v])=>v===null||['string','number','boolean'].includes(typeof v)));
+              rows.push({id,run,zip_sha256:sha,...summary,...numeric});
+              console.log('Actual numerical checkpoint',JSON.stringify(rows.at(-1)));
+              fs.rmSync(dir,{recursive:true});
+
+            }
+            fs.writeFileSync('checkpoint-returns.json',JSON.stringify(rows,null,2)+'\n');
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-shoulder-nodal-return-summaries
+          path: checkpoint-returns.json
+          if-no-files-found: error
