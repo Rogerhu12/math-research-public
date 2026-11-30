@@ -46,6 +46,8 @@
 
 ## 新增结论
 
+- **全原同源模型／一般 n≠0 三邻矩阵与首一 D 节点二次** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-nonzero-weight-sum-full-original-matrix-and-monic-quadratic-source.md)：9f140b4d/13473B/SHA8cf33b04，0数学。完整X六项/真实第四点，原Nw与ED线性恢复λ/h且给普通误差；Phi_z=2PD/(nR)真首一，ND保uΔ头。全部三mean从trace-H准确返行平方，同m五节点及4m³关系全保；原µ/Q/κ/α/β/u/判别式零面未删，必要模型不替代11H/16highest或原位置。
+
 - **完整原同构／唯一2+2两conic图与固定正图的合法覆盖** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-two-charts-original-block-conjugacy-and-fixed-chart-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-two-pair-half-two-charts-original-block-conjugacy-and-fixed-chart-cover.md)：d50e1ba5/6272B/SHA70b107e1，0数学。活动块/g同换使hatG=−ΠhatGΠ⁻¹、原15误差/定义与M三次符号全返；两ε图同D/s，六源有符号置换。完整局部单位返回可用(v−−v+)^(2r−1)普通拼全，未返参数面不被同构升级。仅明确r取正整数。
 
 - **整面排空／三邻完整K4的整个n=1−d=0及一般Δ两单位** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-zero-weight-sum-exclusion-and-global-delta-units.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-entire-zero-weight-sum-exclusion-and-global-delta-units.md)：3bd7dd63/8488B/SHA53719a09，0新数学。四已闭面范围/μ规范逐项核；完整QκL=n(fW+2μκQ)+(μκ/2)ED+2μND−2FPD，两个完整面逆与Q0普通合成保全部厚度返1。一般原商中n、Δ、Rμ−2f现在付为unit；一般μ/Q/κ/f各零头不删，三邻全图仍开。
