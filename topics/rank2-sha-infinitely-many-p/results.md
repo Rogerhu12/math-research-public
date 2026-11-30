@@ -240,3 +240,7 @@ eω/g 使原标准系数无分歧整，故 bad 给整 p 精度；远端真 cyclo
 ### R1082：原 p³ 全整双支代数与完整周期的本原对偶（2026-11-30）
 
 实际平移对应 N 在饱和 old 商模 p 上给长 p−1 的单 Jordan 链，完整 new 格由完美计数对偶同样成为单变量整代数 R 的自由秩一模。两条 Eisenstein 物理支的整闭包沿 O′/p 按 N 坐标粘合，导子恰为 pO′²。固定 L₀ 的完整单位周期非零于 socle，因此生成整个 R 对偶；原 L 周期比遂是一个整元素 H_L，其一次系数模 p 恰为原 far 首格除以固定单位。该系数仍待非零或 bad 强迫消失的真正全局比较，未以局部代数代主结论。 [完整证明](results/R1082-integral-two-branch-algebra-and-primitive-complete-period-dual.md)。
+
+### R1082：同一真实 p² companion 的完整 ramified wild 周期精确有一次 p（2026-11-30）
+
+原整归一给 g_D≡h(mid) mod 整数 p，真实 conductor-two 新型的全部 p 个孩子迹严格为零。四个完整 genus 包遂满足 Gθ=Aθ+p bθ 且 Σbθ=−Aθ 为单位；每个非平凡 wild 角色的 proper ring-class 周期除以 p 后均为同一物理单位，因此精确 v_p=1，原 h 对应周期则为单位。实际球型和 cuspidal 型的 raw 局部积分连同 Ad 及 wild Rankin 因子计算后，normalized β 比恰为一。全球时期与 adjoint 尚须保留，非 genus 的 θν 不允许拆成两项二次扭 L 值，也未成为原 bad 必杀的整和。 [完整证明](results/R1082-exact-companion-wild-period-on-the-ramified627-packet.md)。

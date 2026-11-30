@@ -14,8 +14,8 @@
 - 私库2026-11-30 12:59:53 UTC，main 12c72233da6b9f8ca414d65faafaee7ff0bea3bd。
 已读四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、2f3b3c9264fbba8189f85716e68f768830e921bc、1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a、452d0127a4c3879807d70550d3eafd46c8fac642。
 12:32恢复时重建两库blob:none/单main/depth1024/cone+sparse-index；现/dev/shm/rank2-{public,private}-worktree-20261130-1232，之后不截浅历史。
-API读取（非pull）：公开 038d7f1452279e211c61363f0a2e2811a6107687；私库 5d1e6e1213a9f299ea2dff4dbedd98c26a2ebd13；2026-11-30 14:58:12 UTC；四README blob未变、QUEUE保持。
-最新实际两库pull尝试：2026-11-30 14:58:06 UTC，均因执行端No usable execution environment失败；不计成功pull。
+API读取（非pull）：公开 bb19f011629bb961b5eab71ecbdcd86b16e6312d；私库 531315cbae69bef6c768dd519475dca447673a6a；2026-11-30 14:59:24 UTC；四README blob未变、QUEUE保持。
+最新实际两库pull尝试：2026-11-30 14:59:23 UTC，均因执行端No usable execution environment失败；不计成功pull。
 执行状态：13:07环境再次不可用；按根8仅API小文本备份。原生已推3d4ba65d、2db621e2；恢复即两库真实pull核README并转CLI，API不计pull。
 
 ## E137：原完整中间与新完整非零源
@@ -26,7 +26,7 @@ API读取（非pull）：公开 038d7f1452279e211c61363f0a2e2811a6107687；私�
 
 [627原h完整种数单位](results/R1082-norm627-complete-original-genus-period-is-a-p-unit.md)新CRT p≡627 mod2^a7^c137^e、χ_d(p)+及p1mod3，使627p原三地平方且(p/137)=−；不能搬旧11-at137+。L=Q√−627p，θ33原全Pic P33经两三素Monsky满秩/BT2-converse和完整实际2/137/ram球测试非零；固定有理未除Gauss归一整数O(√p logp)<p，故大p原位unit。3/11双稳定线符号还需χ33(x)，未成为原bad读数。
 
-[四全genus/真wild单位](results/R1082-four-complete-genus-packets-and-actual-wild-group-ring-units.md)在其更窄p1mod11·19子列，θ33/θ57及各乘θ−4全Pic同位unit，p×3真ram边四符号给完整Hadamard det±16∏Pθ及Gram4(p+1)‖h‖²均unit。conductor-p类核U=Fp、h_L<p给Hall截面；全p二端孩子trace=−h源，Mθ∈Zp[U]增广unit，全部wild特化unit。原无此genus的Witt必要式未变。49fca真正p² companion的所有wild period恰1p、局部β比1已根全文核，待独立登记。新D4子列与四genus窄子列不混，原d须真CRT。
+[四全genus/真wild单位](results/R1082-four-complete-genus-packets-and-actual-wild-group-ring-units.md)在其更窄p1mod11·19子列，θ33/θ57及各乘θ−4全Pic同位unit，p×3真ram边四符号给完整Hadamard det±16∏Pθ及Gram4(p+1)‖h‖²均unit。conductor-p类核U=Fp、h_L<p给Hall截面；全p二端孩子trace=−h源，Mθ∈Zp[U]增广unit，全部wild特化unit。原无此genus的Witt必要式未变。[原companion真wild周期](results/R1082-exact-companion-wild-period-on-the-ramified627-packet.md)原g_D≡h(mid) mod整数p，真实p²-new的全p孩子trace严格0；故每θ的全系数Gθ=Aθ+p bθ，Σbθ=−Aθ unit。全部非平凡ν的原proper period/p≡−Aθ modζp−1，精确v_p=1，h对应unit。raw I_h=(p+1)/(2p²)、I_g=1/(2(p−1))，连Ad及wild Rankin后normalized β比恰1；全球时期/Ad保留，θν非genus不拆两二次L。原bad仍未控制此有权整和。新D4子列与四genus窄子列不混，原d须真CRT。
 
 ## E137：负二真实远端与完整p³整代数
 
