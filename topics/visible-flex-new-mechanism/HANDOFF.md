@@ -27,6 +27,8 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 [完整Gauss/Cauchy构造](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)新§§6–8给分支球扭、六端迹共同Cartesian投影和两手性材料幅度；四圆心仿射独立/其他片局部C²,¹时证非圆开腰δE>0。H24十二源实际接修复真48，旧已付同格物理量仅在同实体/全部所需相位覆盖时复用，新δmat、binary证及δFt−QδF0另付真量。两工作网、旧物理峰及末51×63/七相；全肩三Gram、曲率/全序球/材料幅度仍开。
 
+[H25两独立帽轴](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)七件直接接真49，开放两帽倾/三平移和两翼XYZ；同一个双手性配准报材料滑移。其未标像δE≤5/4096+3e−15，标距变化只证严格正，不冒宏观像幅。跨群全β二阶谐法球仍只有限空间点。
+
 ## R940B：真11、原g与新的固定初相g
 
 [原真11空间/3图](notes/2026-11-30-r940b-two-overlapping-latitude-updates-on-the-real-nine-step-body.md)是两新分支共同父，官档15408949691；旧宏数不是δmat。
