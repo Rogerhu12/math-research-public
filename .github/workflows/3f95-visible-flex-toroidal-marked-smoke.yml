@@ -14,7 +14,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 230
+    timeout-minutes: 320
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -33,7 +33,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive 3afc4698365364b299d321c250e111ff9f98cfdb "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive dc5546b19eefc9495e2cb787cc64b22c71245d2d "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -86,3 +86,18 @@ jobs:
       - name: 'Record the final true fixed-metric field ${{ steps.fine.outputs.field }} at sampled peak ${{ steps.fine.outputs.peak }}'
         run: |
           for level in 16 32 64; do jq -c '{source,roots,eps,coeff,accepted,start:.seed.peak,last:.final.peak,K:.final.K,comparison}' "$RUNNER_TEMP/r395-$level/actual.json"; done
+      - name: Compare the two complete physical waist positions with signed whole-domain bounds
+        id: cover
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/r395-16/field.npz" --rad 2048 --ang 384 --arc 65536 --receipt "$RUNNER_TEMP/actual16-proof.json"
+          jq -ec 'select(.complete_domain and .physical_cells>12000000 and .bounds[5]>=0)' "$RUNNER_TEMP/actual16-proof.json" > /dev/null
+          printf 'upper=%s\ngeometry=%s\n' "$(jq -r '.bounds[5]' "$RUNNER_TEMP/actual16-proof.json")" "$(jq -r .whole_new_geometry "$RUNNER_TEMP/actual16-proof.json")" >> "$GITHUB_OUTPUT"
+      - name: 'Additional independent angular-mean metric design after the original whole bound ${{ steps.cover.outputs.upper }}'
+        if: ${{ always() && steps.fine.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          python -u "$S/3f95_short_waist_outer_metric_design.py" --spans 32 --degree 16 --sample 42 --angles 90 --warm "$RUNNER_TEMP/r395-32/field.npz" --steps 24 --out "$RUNNER_TEMP/waist-design"
+          if test -f "$RUNNER_TEMP/waist-design/field.npz"; then
+            python -u "$S/3f95_short_waist_outer_metric_design.py" --spans 64 --degree 19 --sample 66 --angles 108 --warm "$RUNNER_TEMP/waist-design/field.npz" --freeze "$RUNNER_TEMP/waist-design/field.npz" --steps 20 --out "$RUNNER_TEMP/waist-new-fixed"
+          fi
