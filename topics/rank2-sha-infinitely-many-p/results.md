@@ -401,3 +401,6 @@
 
 
 **R1084：原完整Pic导数到真正coherent Frobenius迹**：在所列ordinary研究p条件下保实际q线、全部proper classes及389方向；coset不依赖性和全FS不要求类群扩张分裂，p|h不除h。BP/Waterhouse/SGA5给O(−2D)所有正Frobenius层的允许整迹必要消失。极项仅−p、−1，排掉1−p捷径；未宣任何允许迹非零。 [完整证明](results/R1084-complete-ordinary-pic-coherent-trace.md)。
+
+
+**R1084：完整标记ray传递及可提升Artin测试边界**：原全Hecke链和Hodge闭路权通过ray→Pic等重纤维传递，无类数分母；研究target可SS，maximal i保真实unit index。全adelic反伴随weight1乘积的实际整trace-lift全部E-old推送零，不扩称任意H不变量；短degree原d21支被q分裂排除。 [完整证明](results/R1084-marked-ray-transport-and-artin-boundaries.md)。

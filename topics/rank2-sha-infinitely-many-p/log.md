@@ -230,3 +230,6 @@
 
 - 2026-11-30 05:47:46 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表完整ordinary Pic导数/coherent迹。根读BP3.5/3.17、Waterhouse4.5和SGA5 III6.12，核full cosets、全q norm、未分裂类群、p|h、全Weil框与真实sheaf multiplier；把exact analytic order2改为仅所需≥2。O(−2D)去谱例外仍保holomorphic trace，非零留待原输入。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开3997b60cbdcdc1cfc13da5486f2701a2f2269e58、私库7aa5b9b6fd2a4baf8bceee9d293789caf53d4778，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 05:47:45 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 05:50:03 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表ray传递及Artin/短degree严界。根核含重复degree的整ray modulus、原Hodge scalar、p|h纤维、BP target SS范围及maximal i unit index；实读HK section5/Remark5.3，纠正原稿不存在的Th1.1标签，保全Weil/adelic分量及真实integral trace-lift限定。未给允许非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开f07e102c8e1b3596c0ebb4ce29c955ea598a3d13、私库79221500fc98ad8601ee3be1c750175057bc5245，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 05:50:02 UTC；执行端均不可用，未执行成功。
