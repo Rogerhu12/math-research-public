@@ -39,12 +39,10 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 [整壳弯曲零步](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md) 46499257699两支0新增、122623845705ns，保原侵球对，无连续材料上界。
 [静止g*的二次空间起步](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)从同真F0、同g*零动族作全壳U/V，真实Gauge/二阶Gram/四次整时比较。引用R1073，有限η新界表明固定N二次段不能宏幅收敛；三源仅作启动，后继需增加真时间段或非多项式框。原两g历史不合并。
 
-## R940C：固定宽帽/收腰g，完整真实19体
+## R940C：固定宽帽收腰g与完整真19体
 
-[C19实返](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md) run46485861287从16加3空间至19/0图，1657888395091ns；官档15411233184。独η.120276487699633、κτ1.04039139128837、D9.88854786774；独C10不相加，新δmat未测。
-[单一Cartesian盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)保原材料/真极点/开领及五次样条精确细化。后继科学run46493814983直接从真19做稀疏XYZ与Schur空间/材料步，δFt−QδF0、两手性和全序球同体，末157×331/96角×16相。有限能量/通量不授连续同g/reach。
-
-[B/C真实零新增与材料比较](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)：B run46499257699两g支皆0增、122623845705ns；C run46493814983保19、2351966868375ns。C独η.12307519、κτ1.04039139、有限O(3)半转幅[.52648313,.52882814]，下界/采样D=.05324170；旧.32232不是δmat。B原104角侵球对保留，无连续时空上界。
+[C19三步](notes/2026-11-30-r940c-three-real-spatial-steps-on-the-complete-free-disk.md) run46485861287从16至19/0图，官档15411233184；独C10不合并。[随后完整Cartesian零新增](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md) 46493814983，2351966868375ns、官档15419175590；η.12307519、κτ1.04039139、有限半转幅[.52648313,.52882814]，旧.32232不冒δmat。[可加密位置盘](results/R940C-a-single-refinable-Cartesian-position-field-on-the-complete-free-disk.md)不授收敛。
+C19真正时变XYZ三件直接恢复19个真空间改形与run46493814983零新增档：共同W(Yβ)+sinβU(Yβ)+(1−cosβ)V(Yβ)作用原上盘及整壳，四阶紧支环境场跨原缝，全六迹来自同一位置。固定原C g，W可改变F0；材料位移/初D的导包含初末两腿。原实际峰/相位邻域、两手性和双序球同解，40/80/120角及8/16/24相分别真实读取；新接受和费用单记，尚无合格闭族。
 
 ## R938：原λ4及完整释放U输入
 
