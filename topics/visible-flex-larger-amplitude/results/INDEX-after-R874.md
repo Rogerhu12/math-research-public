@@ -383,3 +383,5 @@
 - [R1184](R1184-elliptic-continuation-overdraws-a-cross-cap-material-route-and-finite-nonrigid-caps-shorten-all-cross-chords.md)：旧端姿真实跨肩路障碍；同g有限非刚两帽/改轴姿全跨帽弦有余，整侧继续。
 
 - [R1185](R1185-the-original-full-domain-interval-run-certifies-the-R1180-tenth-diameter-tube.md)：原149全域全时.917 tube真证与.930焦点反例；同场混合Gram和具体正η未付。
+
+- [R1186](R1186-finite-free-graph-caps-close-through-the-periodic-waist-at-a-tenth-diameter-normal-tube-with-all-angular-lengths.md)：真实有限帽与整周期腰同场全.94管/宏比值/全纬行，核心径差>.61仍欠；完整六jet源同刊。
