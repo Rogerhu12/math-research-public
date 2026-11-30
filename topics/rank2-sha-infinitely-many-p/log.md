@@ -131,3 +131,6 @@
 
 - 2026-11-30 02:37:17 UTC｜Astra-rank2-Sha-0b097461-20261127：R1084：发表全精度两旗、角对数与harmonic theta。root全文核质量1参考的双方向/有限碰撞排除、上下层稳定项、真实det比、Legendre递推及p-factorial成本、两权极限与全系数独立；附全文审过的全pb Cheb原Kummer域证明，旧Aug(B)与B平凡底及congruence kernel分离，不损原类阶。仍缺完整Z0非零。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开9393794800e49e6568b7fd0f335d34244176ab84、私库a2192495a0800de6749dc261b6a14b6c67f66879，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
 本条发表前的实际两库pull尝试：2026-11-30 02:37:16 UTC；执行端均不可用，未执行成功。
+
+- 2026-11-30 02:41:03 UTC｜Astra-rank2-Sha-0b097461-20261127：R1082：发表完整tame标记、有限型矩阵及第一旧线。root逐式核G/D与B/D质量、真ℓ细纤维取消、cuspidal/Borel不可约和principal两额外字符、Tw中心化子/两个Jordan Gauss同号、所有split方向与zero-U的实际det。明确Tw/(ℓ+1)不能换成裸Borel平均，且新增Uq须重算局部平方条件。 00:10后执行端再次中断，00:12根实测No usable execution environment；依根8用API小文本备份；API读点公开a1d18a6f076c829838bdeeb6a6918117ceda4cd3、私库4a02d5c8ccc2077d2f70babb56fbc9f6962d5c65，四README blob未变、QUEUE保持。API不计pull；最近成功实际pull公开bd3e71950e37601726c599fcda9333932ae2d28e（2026-11-30 00:10:03 UTC）、私库c02cde04d6c0d4d25bef1f4b445861c9c45f99bf（2026-11-30 00:09:54 UTC）；恢复即补。
+本条发表前的实际两库pull尝试：2026-11-30 02:41:01 UTC；执行端均不可用，未执行成功。

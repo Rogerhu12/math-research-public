@@ -302,3 +302,6 @@
 
 
 **R1084：双实际旗的全精度harmonic theta比较已证明**：真Hecke参考质量1，保φ_b−α⁻¹φ_b−1与每父真相位，λ(L)/λ(1)为实际ramified Artin角。A_k递推和Q*负p-adic值的真实正有理逼近给单权n+3/2、n=p²ʳ或2p²ʳ−1的全部modpᵇ系数内在，首系数=4εαᵇλ(1)Λ(locℓZ0)。全b实际Kummer域/共同−I分离保证杀各旧父仍保原类完整阶。没有独立全系数非零。 [完整证明](results/R1084-paired-flags-all-precision-and-harmonic-theta.md)。
+
+
+**R1082：完整tame型标记核已证明**：同曲线Weil分量乘法与整型自扭S实现原χd/43返回；gK₁(ℓ²)g⁻¹到D的真实ℓ纤维与第一旧线全保。惯性型得Tw(α)/(ℓ+1)·ℓ⁻ʰTℓ，split型得全部邻线的Tw−U平均二次权；仅非平凡Jordan有Tw，两个迹±2a贡献同号。zero-U mixed要求det=389r逐ℓ为平方，正号c可r=389⁻¹(d)，整体Frr²互逆标量消。未证全返回和非零。 [完整证明](results/R1082-full-tame-local-types-and-marked-return-kernels.md)。
