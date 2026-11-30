@@ -151,3 +151,81 @@ The circumference operation and its $C^2$ justification are already in [R921](R9
 For a particular current $Z$, the uniform version of (7)–(8), the true boundary conditions, and (11) are concrete sufficient tests. A finite set of cone rows proves only that finite set. Newly shifted material grids, additional angular and radial points, curvature peaks, ordered normal-ball pairs, and the whole-image displacement must be evaluated on the same resulting $X$. A certified full-angle enclosure can replace an angular grid where available. Neither finite cone feasibility nor a lower sampled objective proves the topic's all-time completion criteria.
 
 The current broad-shoulder target is retained throughout this operation. R935's actual accepted sequence, its free ungripped waist, and its independently measured failures remain those recorded in the associated run notes. This lemma adds a simultaneous metric correction option; it does not turn those failures into a qualified family.
+
+
+## 5. A true angular clock allows metric rows at moving raw angles
+
+This observation applies to a genuine single angular map, including a finite positive clock. It does not replace two different maps in a blend by an invented common inverse.
+
+Let $\widetilde X_q(s,\theta)$ be the raw physical field, possibly after actual circumferential dilation, and let
+
+$$
+p=P_q(s,\theta),\qquad P_q(s,\theta+2\pi)=P_q(s,\theta)+2\pi,
+\qquad P_{q,\theta}>0 .
+$$
+
+Here $q$ denotes spatial controls. Define the actual material field
+$Y_q(s,p)=\widetilde X_q(s,\Theta_q(s,p))$ using the genuine inverse. At the corresponding material point $p=P_q(s,\theta)$, the two $g$-orthonormal image columns are exactly
+
+$$
+U={\widetilde X_s-b\,\widetilde X_\theta\over m},
+\qquad
+V={\widetilde X_\theta\over D P_\theta},
+\qquad
+b={P_s+c\over P_\theta}.                                    \tag{12}
+$$
+
+Indeed $\Theta_p=1/P_\theta$ and $\Theta_s=-P_s/P_\theta$; subtracting $cY_p$ from $Y_s$ gives (12). In particular all three relative Grams are the entries of
+
+$$
+\mathcal H_q(s,\theta)=
+\begin{pmatrix}U\cdot U&U\cdot V\\U\cdot V&V\cdot V\end{pmatrix}.
+$$
+
+Because the fixed target $m,D,c$ does not depend on angle, for every $s$ and $q$ one has the exact equality
+
+$$
+\sup_p\|g^{-1/2}(Y_q^*e-g)g^{-1/2}\|
+=\sup_\theta\|\mathcal H_q(s,\theta)-I\|,                       \tag{13}
+$$
+
+where the left expression is read in the same $g$-orthonormal frame. Thus a full-angle constraint can be imposed at raw angles. The raw angle labels are held fixed while the corresponding material sample points move with $q$.
+
+For a variation at fixed $(s,\theta)$, the fixed target has zero variation and
+
+$$
+\delta b={\delta P_s\over P_\theta}
+          -{P_s+c\over P_\theta^2}\delta P_\theta,
+$$
+
+$$
+\delta U={\delta\widetilde X_s-b\,\delta\widetilde X_\theta
+                       -(\delta b)\widetilde X_\theta\over m},
+$$
+
+$$
+\delta V={\delta\widetilde X_\theta
+              -(\delta P_\theta/P_\theta)\widetilde X_\theta
+               \over D P_\theta}.                           \tag{14}
+$$
+
+Consequently
+
+$$
+\delta\mathcal H_{11}=2U\cdot\delta U,\quad
+\delta\mathcal H_{12}=V\cdot\delta U+U\cdot\delta V,\quad
+\delta\mathcal H_{22}=2V\cdot\delta V.                          \tag{15}
+$$
+
+These formulas differentiate the actual clock and physical field. They require no inverse-clock derivative for the fitting rows. They must not be labelled as the derivatives at fixed material angle. When that latter derivative is required, the chain rule gives instead
+
+$$
+\delta\widehat{\mathcal H}(s,p)
+=\delta\mathcal H(s,\Theta)
+ -{\delta P(s,\Theta)\over P_\theta(s,\Theta)}
+                  \mathcal H_\theta(s,\Theta).               \tag{16}
+$$
+
+Equations (13)–(15) supply a different, legitimate full-angle constraint parametrization. They do not justify omitting the second term from (16). Likewise, the norm maximum can have multiple maximizers; no differentiability of a supremum is being assumed.
+
+At finite resolution, a fixed raw-angle fitting grid and a fixed material-angle checking grid are different grids. The latter must still use the actual inverse, and full coverage or refinement remains necessary. The same point distinction applies to curvature rows: curvature of a raw physical field may be evaluated at a moving material point, but all quantities must belong to that actual field. A transition that blends independently registered physical fields is evaluated with its full two fields and their derivatives. Only where a single positive clock defines the whole field may (12) be used directly.

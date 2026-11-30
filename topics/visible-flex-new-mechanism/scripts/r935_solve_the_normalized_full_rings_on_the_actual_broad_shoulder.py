@@ -179,7 +179,7 @@ def run(cfg,first,second,last):
                 if not np.isfinite(fd).all() or max(fd)>cfg['jac_tol']:
                     print('full raw Cartesian signed check failed',fd,flush=True);break
                 mode=candidates(S,gr,ds,bas,active['physical'],lv)
-                raw=[];offers=[]
+                raw_offers=[];offers=[]
                 for j,(v,_info) in enumerate(mode):
                     for frac in lv['spatial_fractions']:
                         q=frac*v;W=Surface(S,bas,q)
@@ -188,9 +188,9 @@ def run(cfg,first,second,last):
                             gg,rr=observe(W,nets[:2],ph);ok=assess(active,rr)
                             st['trials'].append(dict(k=k,method=meta['method'],direction=j,fraction=frac,eligible=ok,**compact(rr)))
                             if ok:offers.append((score(rr),W,gg,rr,meta,exact))
-                            raw.append((score(rr),W,meta))
+                            raw_offers.append((score(rr),W,meta))
                         except FAIL as ex:st['trials'].append(dict(k=k,direction=j,fraction=frac,error=str(ex)))
-                for _,W,meta in sorted(raw,key=lambda v:v[0])[:lv['reproject_shapes']]:
+                for _,W,meta in sorted(raw_offers,key=lambda v:v[0])[:lv['reproject_shapes']]:
                     settings=dict(lv['fit'],exact_flat=exact)
                     try:tab=make_projection(W,settings)
                     except FAIL as ex:
