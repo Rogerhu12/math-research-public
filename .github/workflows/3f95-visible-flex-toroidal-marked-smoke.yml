@@ -1,4 +1,4 @@
-name: 3f95 R395 thick marked waist fixed metric continuation
+name: 3f95 exact transverse metric on the complete fixed 69d inlay
 on:
   push:
     branches: [main]
@@ -14,7 +14,7 @@ jobs:
   port:
     if: github.repository == 'Rogerhu12/math-research-public'
     runs-on: ubuntu-latest
-    timeout-minutes: 320
+    timeout-minutes: 40
     env:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -33,7 +33,7 @@ jobs:
           test "$(git rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
           test "$(git rev-parse "HEAD:$topic/README.md")" = 612306433cb794ac70a51af85982b308e990c43a
           mkdir "$RUNNER_TEMP/r395"
-          git archive 8f8b860e7158eb6816fb7bb905f89090819f41d4 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
+          git archive 982023d083df68dbab0f4ee6bf74f2286dba1c13 "$topic/scripts" | tar -xC "$RUNNER_TEMP/r395"
           echo "S=$RUNNER_TEMP/r395/$topic/scripts" >> "$GITHUB_ENV"
       - name: Pull private main and check its current rules
         shell: bash
@@ -60,110 +60,9 @@ jobs:
           python-version: "3.12.14"
       - name: Install the recorded host package versions
         run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
-      - name: Validate the tensor contractions with the original Kronecker map and its adjoint
-        run: python -u "$S/3f95_short_waist_tensor_maps.py"
-      - name: Independently differentiate the true moving geometric frame and weighted position Jacobian
-        run: python -u "$S/3f95_short_waist_moving_frame_fixture.py"
-      - name: Solve the original fixed physical metric on sixteen radial spans
-        id: coarse
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_outer_rotating_solve.py" --spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out "$RUNNER_TEMP/r395-16"
-          sha256sum "$RUNNER_TEMP/r395-16/field.npz"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .coeff "$RUNNER_TEMP/r395-16/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/r395-16/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Refine the actual sixteen-span field ${{ steps.coarse.outputs.field }} with sampled peak ${{ steps.coarse.outputs.peak }}'
-        id: medium
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_outer_rotating_solve.py" --spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm "$RUNNER_TEMP/r395-16/field.npz" --out "$RUNNER_TEMP/r395-32"
-          sha256sum "$RUNNER_TEMP/r395-32/field.npz"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .coeff "$RUNNER_TEMP/r395-32/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/r395-32/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: Design the independent symmetric angular-mean metric with the actual fixed amplitude
-        id: designed
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_outer_metric_design.py" --spans 32 --degree 16 --sample 42 --angles 90 --warm "$RUNNER_TEMP/r395-32/field.npz" --steps 24 --out "$RUNNER_TEMP/waist-design"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/waist-design/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/waist-design/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Freeze the actual complete material target of ${{ steps.designed.outputs.field }} and refine on 64 spans'
-        id: frozen64
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_outer_metric_design.py" --spans 64 --degree 19 --sample 66 --angles 108 --warm "$RUNNER_TEMP/waist-design/field.npz" --freeze "$RUNNER_TEMP/waist-design/field.npz" --steps 20 --out "$RUNNER_TEMP/waist-new-fixed"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/waist-new-fixed/actual.json")" "$(jq -r .final.peak "$RUNNER_TEMP/waist-new-fixed/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Price the true original angular field on four grids including the exact equator from ${{ steps.frozen64.outputs.field }} at ${{ steps.frozen64.outputs.peak }}'
-        if: ${{ always() && steps.frozen64.outcome == 'success' }}
-        id: parentpeak
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_spectral_strain_positions.py" --warm "$RUNNER_TEMP/waist-new-fixed/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --spans 64 --degree 19 --sample 74 --angles 108 --steps 8 --sites 9 --out "$RUNNER_TEMP/parentpeak"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/parentpeak/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/parentpeak/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Add the observed missing 21st and higher physical angular modes from ${{ steps.parentpeak.outputs.field }} at ${{ steps.parentpeak.outputs.peak }}'
-        if: ${{ always() && steps.parentpeak.outcome == 'success' }}
-        id: angle37
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/parentpeak/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --spans 64 --degree 37 --sample 86 --angles 168 --steps 14 --out "$RUNNER_TEMP/angle37"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/angle37/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/angle37/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Expand only the true angular band to 55 at the same radius space and fixed target from ${{ steps.angle37.outputs.field }} at ${{ steps.angle37.outputs.peak }}'
-        if: ${{ always() && steps.angle37.outcome == 'success' }}
-        id: angle55
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/angle37/field.npz" --reference "$RUNNER_TEMP/waist-design/field.npz" --spans 64 --degree 55 --sample 93 --angles 240 --steps 12 --out "$RUNNER_TEMP/angle55"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/angle55/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/angle55/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Release the mean target on the actual rich 64-span physical position from ${{ steps.angle55.outputs.field }} at ${{ steps.angle55.outputs.peak }}'
-        if: ${{ always() && steps.angle55.outcome == 'success' }}
-        id: richdesign
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/angle55/field.npz" --spans 64 --degree 55 --sample 91 --angles 224 --steps 18 --out "$RUNNER_TEMP/richdesign"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/richdesign/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/richdesign/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Freeze the actual rich reference and solve a genuinely nested 128-span successor from ${{ steps.richdesign.outputs.field }} at ${{ steps.richdesign.outputs.peak }}'
-        if: ${{ always() && steps.richdesign.outcome == 'success' }}
-        id: richchild
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_direct_metric_newton.py" --equator-c2 --seam-observer --warm "$RUNNER_TEMP/richdesign/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --spans 128 --degree 61 --sample 153 --angles 250 --steps 18 --out "$RUNNER_TEMP/richchild"
-          printf 'field=%s\npeak=%s\n' "$(jq -r .field "$RUNNER_TEMP/richchild/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/richchild/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: Solve the actual parent in its moving normal and two tangent directions
-        id: moving1
-        if: ${{ always() && steps.richchild.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_moving_frame_positions.py" "$RUNNER_TEMP/richchild/field.npz" "$RUNNER_TEMP/richdesign/field.npz" "$RUNNER_TEMP/frame1" --modes 10 --rad 119 --angles 264 --steps 14
-          jq -e --arg p "${{ steps.richchild.outputs.field }}" --arg g "${{ steps.richdesign.outputs.field }}" '.parent==$p and .reference==$g' "$RUNNER_TEMP/frame1/actual.json"
-          printf 'field=%s\npeak=%s\nsteps=%s\n' "$(jq -r .field "$RUNNER_TEMP/frame1/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/frame1/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/frame1/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Price the true quadratic positive strain on ${{ steps.moving1.outputs.field }} after ${{ steps.moving1.outputs.steps }} accepted steps at ${{ steps.moving1.outputs.peak }}'
-        id: moving2
-        if: ${{ always() && steps.moving1.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_moving_frame_quadratic.py" "$RUNNER_TEMP/frame1/field.npz" "$RUNNER_TEMP/richdesign/field.npz" "$RUNNER_TEMP/frame2" --modes 16 --rad 151 --angles 288 --steps 16
-          jq -e --arg p "${{ steps.moving1.outputs.field }}" --arg g "${{ steps.richdesign.outputs.field }}" '.parent==$p and .reference==$g' "$RUNNER_TEMP/frame2/actual.json"
-          printf 'field=%s\npeak=%s\nsteps=%s\n' "$(jq -r .field "$RUNNER_TEMP/frame2/actual.json")" "$(jq -r '[.final[].peak]|max' "$RUNNER_TEMP/frame2/actual.json")" "$(jq -r .accepted "$RUNNER_TEMP/frame2/actual.json")" >> "$GITHUB_OUTPUT"
-      - name: 'Check the selected new static-position field ${{ steps.moving2.outputs.field }} against its initial frozen-metric parent'
-        id: compare
-        if: ${{ always() && steps.moving2.outcome == 'success' && steps.moving2.outputs.field != steps.richchild.outputs.field }}
-        run: |
-          set -euo pipefail
-          python -u "$S/3f95_short_waist_correlated_radial.py" "$RUNNER_TEMP/richchild/field.npz" --reference "$RUNNER_TEMP/richdesign/field.npz" --rad 2048 --angles 512 --arc 65536 --receipt "$RUNNER_TEMP/fixed-direct-parent.json"
-          opts=(--stop-at-lower)
-          if jq -e '[.final[].peak]|max<=0.000001' "$RUNNER_TEMP/frame2/actual.json" >/dev/null; then opts+=(--goal 0.00000099999999999); fi
-          python -u "$S/3f95_short_waist_adaptive_correlated_rows.py" "${opts[@]}" "$RUNNER_TEMP/frame2/field.npz" "$RUNNER_TEMP/richdesign/field.npz" --parent "$RUNNER_TEMP/richchild/field.npz" --parent-receipt "$RUNNER_TEMP/fixed-direct-parent.json" --rad 1024 --arc 65536 --out "$RUNNER_TEMP/tight-direct-successor.json"
-      - name: 'Prove the independently selected fixed-target successor geometry at the true field ${{ steps.moving2.outputs.field }}'
-        id: trustgeom
-        if: ${{ always() && steps.moving2.outcome == 'success' && steps.moving2.outputs.field != steps.richchild.outputs.field }}
-        run: |
-          set -euo pipefail
-          out="$RUNNER_TEMP/trustgeom-base.json"
-          args=(--reference "$RUNNER_TEMP/richdesign/field.npz")
-          python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/frame2/field.npz" "${args[@]}" --rad 2048 --ang 384 --arc 65536 --receipt "$out"
-          for pair in '4096 768' '8192 1536' '16384 3072' '32768 4096'; do
-            if jq -e .whole_new_geometry "$out" >/dev/null; then break; fi
-            read -r nr na <<< "$pair"
-            next="$RUNNER_TEMP/trustgeom-$nr.json"
-            python -u "$S/3f95_short_waist_child_full_bounds.py" "$RUNNER_TEMP/frame2/field.npz" "${args[@]}" --rad "$nr" --ang "$na" --arc 65536 --continue-from "$out" --receipt "$next"
-            out="$next"
-          done
-          jq -c '{coefficient,reference,bounds,whole_new_geometry,unresolved_batches,whole_initial_metric_upper,temporal_family}' "$out"
-          echo "whole=$(jq -r .whole_new_geometry "$out")" >> "$GITHUB_OUTPUT"
+      - name: Prove the exact moment and closing-root inequalities
+        run: node "$S/3f95_short_unequal_exact_transverse.cjs"
+      - name: Check measured analytic six-jets and the fixed open grip against two quadratures
+        run: python -u "$S/3f95_short_unequal_transverse_jets.py" --fixture
+      - name: Compare the actual original and exact transverse positions on the unchanged material metric
+        run: python -u "$S/3f95_short_unequal_transverse_jets.py" --sample 35 71 32
