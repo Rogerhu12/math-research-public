@@ -103,3 +103,7 @@
 ## R935：固定真实角 lift 的有向内部距离
 
 [原校准论文](results/R935-calibrated-interior-geodesics-and-finite-spatial-chord-constraints.md)只追加两段：指定材料角 α0 与积分角分离，用终纬弧补价；同纬点对用闭角1形式及离带价，未假定纬圈是测地线。实际源码89e6e05…对所存有限材料多项式的连续解释给有向有理界，物理端点另测。
+
+## R937：固定双硬开领的全二维叶族
+
+[完整证明](results/R937-global-material-foliations-fixing-both-hard-open-collars.md)。R937新的全二维材料图完整构造：仅自由环带解双端常值调和问题，由经典无临界点定理和Hopf得到穿越场；原∂y缓冲、正时间密度及两端角lift修正给全局正diffeo，在两整个硬开领恒等。无需假定双端单位eikonal可解。完整物理二阶链保留Q项；新相族必须Q_{−β}XΦSβ，逐相整闭像与原族相同，但三Gram须按新图重测。纯重登记不算新空间形状；新g若设计须另立完整身份。 标准调和无临界点引用Adamowicz–Veronelli (2022) Lemma2.9，DOI10.1007/s00526-021-02109-z；具体双领恢复和R937相位共轭在本文逐步证明。
