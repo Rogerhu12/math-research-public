@@ -57,3 +57,7 @@
 ## R938：双序网格界转移到真实光滑全族
 
 [完整条件证明](results/R938-conditional-transfer-of-swept-mesh-bounds-to-a-closed-surface-with-reach.md)先用真实reach和三角方差得到单侧ε，再用最近投影同伦/degree得到全闭面的反侧界。圆缝的插值误差b给两有界分量真面→对应PL的ε_b=max(ε,3b)。有真实材料插值h和存储顶点误差σ时，正序上界U_+加2σ+ε_b+ε，反序上界U_-加2σ+ε_b+h，全held取二者max，不依赖高度或静补旋转对称。另保原有高度时更尖单序转移、真实顶点两序下界和整D上下界。真实reach、材料与网格前提均须另证，当前坏Gram候选不满足自动转授。
+
+## R935：同固定宽肩的径向运输与有序周长匹配
+
+[完整五场构造](results/R935-radial-transport-of-normalized-physical-latitudes-in-one-material.md)给正径钟、角移与XYZ平移的真实六迹、固定材料三Gram导和共动曲率。径向运输保整域角Gram误差上确界；真质心版本在实际尺度Λ=1时只是原世界像的登记。相应周长有序匹配不假定存在，有限单峰isotonic最优误差、正钟样条拟合和实际三网检验分开。短同侧材料弧的法向投影约束只在真实长度/曲率前提下定位曲率，数值求积不冒严格证。当前g SHA5c34…保持固定，下一实算绑定自然完整Jac返回。
