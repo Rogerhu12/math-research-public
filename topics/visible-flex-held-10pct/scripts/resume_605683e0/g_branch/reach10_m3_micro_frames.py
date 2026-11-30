@@ -64,8 +64,10 @@ def frames(output,cap_folder,prefix,collar,O,T,cap_return):
         r=v['r'].copy();wedge=v['X'].copy()
         if int(v['rotational_copies'])!=3 or wedge.shape!=(len(r),256,3):
             raise ValueError('Incomplete physical threefold disk material mesh')
-    R=collar[0][-1];left=collar[0][0]
-    valid=np.flatnonzero((r>rho)&(r<left))
+    left=collar[0][0]
+    safe_flat=4.99e-8
+    if rho!=5e-8:raise ValueError('Unexpected nominal microcap radius')
+    valid=np.flatnonzero((r>safe_flat)&(r<left))
     idx=valid[np.unique(np.linspace(0,len(valid)-1,95,dtype=int))]
     if len(idx)<10 or np.min(np.diff(r[idx]))<=0:raise ValueError('Missing physical internal cap rings')
     whole=np.concatenate([rotate(wedge[idx],2*np.pi*j/3) for j in range(3)],axis=1)
@@ -73,6 +75,7 @@ def frames(output,cap_folder,prefix,collar,O,T,cap_return):
     pre=coefficients(prefix,np.linspace(0.,prefix[0][-1],137))
     col=coefficients(collar,collar[0][-2::-1])
     flat_r=rho*np.unique(np.r_[1/32,1/16,1/8,1/4,np.linspace(1/3-1/16,1/3+1/16,13),1/2,3/4,1.])
+    flat_r[-1]=safe_flat
     flath=np.stack((np.cos(theta),np.sin(theta),np.zeros(N)),axis=-1)@O.T
     flat=flat_r[:,None,None]*flath[None]+T
     sign=np.array([1.,1.,-1.]);pole=T.copy()
@@ -91,7 +94,8 @@ def frames(output,cap_folder,prefix,collar,O,T,cap_return):
         # The first flat rings lie nearest the lower pole, and the last
         # ones nearest the upper pole; the middle nonflat rings are unmarked.
         nflat=len(flat_r)*N;low=np.arange(1,nflat+1);up=np.arange(len(base)-1-nflat,len(base)-1)
-        held=np.r_[0,low,up,len(base)-1].astype(np.int64)
+        nheld=int(np.count_nonzero(flat_r<=rho/2))*N
+        held=np.r_[0,low[:nheld],up[-nheld:],len(base)-1].astype(np.int64)
         dz=np.zeros(len(base));dz[np.r_[0,low]]=mark(base[np.r_[0,low],:2],-1,rho)
         dz[np.r_[up,len(base)-1]]=mark(base[np.r_[up,len(base)-1],:2],1,rho)
         if np.max(dz)<=0:raise ValueError('The actual material triangulation omitted the markers')
@@ -101,14 +105,14 @@ def frames(output,cap_folder,prefix,collar,O,T,cap_return):
         lowest=min(lowest,float(np.min(upper[1:,:,2])))
         path=output/f'phase-{stage}.npz'
         np.savez_compressed(path,base_vertices=base,marker_vertical_offset=dz,triangles=topology,
-            held_vertex_indices=held,t=t,flat_patch_radius=rho,marker_epsilon=2.**-17,
+            held_vertex_indices=held,t=t,flat_patch_radius=safe_flat,marker_epsilon=2.**-17,
             marker_radii=rho/16,pole_rest_heights=[-T[2],T[2]])
         if path.stat().st_size>=5_000_000:raise ValueError('Phase mesh exceeds the project single-file limit')
         support=[float(base[:,0].max()),float(-base[:,0].min())]
         rows.append(dict(t=t,file=path.name,sha256=dn.hashfile(path),vertices=len(base),faces=len(topology),
             held_vertices=len(held),held_diameter_lower_at_poles=2*abs(T[2]),max_marker_z=float(dz.max()),
             support_samples=support,maximum_sample_origin_radius=float(np.linalg.norm(base,axis=1).max())))
-    return dict(meshes=rows,Euler=2,actual_material_patch_radius=rho/2,
+    return dict(meshes=rows,Euler=2,actual_material_patch_radius=rho/2,guaranteed_flat_radius=safe_flat,
         flat_vertices_identical=True,sampled_upper_off_equator_height_lower=lowest,
         vertex_definition='base_vertices + marker_vertical_offset times the vertical unit vector',
         background_phase='Rotate_z(pi*t) times X(s,theta-pi*t), all t; exact identity on both fixed planar disks',
