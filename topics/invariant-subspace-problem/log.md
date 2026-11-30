@@ -153,3 +153,9 @@
 - 原Tpos由t/c付、r=Tpos/q。qW=b²−Bpos=z²W*/(c²T²)+z²(1+b)δc；全W−W*差显示。真实E47减A47δf=(1−b)²α²T/(3z)·e2，e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r；所有倍率均已有原unit来源，保真实fhat−f=−c²EG/2。
 - b*=Jb/2−Bpos+(Hb−1/2)Ω/2；2(b−b*)=e2−2qW−qb，精确(qb,qW,e2)=(b−b*,b*²−Bpos,b*²−Hb b*+Jb)。不除Hb/Jb/判别式，不挑二次根，a0及一切nil厚度全保；本稿不依赖4055负权付款。
 - 全部16P+11N+CB+4mean+EZ共33原源在b*普通代换，θA/c/a/t/fhat和EG全差保留，原幅度FPB及m定义、每个旧物理unit位置像、真实K/Sym5/无穷远全部双向运输。位置是否有限/空仍未决；后继真N3位置行与Dmean边模型独立核续，全冻结尾不动。
+
+2026-11-30 21:26 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4058 NEW whole-C57 sourceec710bf2dca93e13d8111550f9abc0478d28dc59，68408B/1742行，SHA256 3b61c731536153f1aa25d1bbfd55f347b8b7c6b76f1d657a855ab18e0bbedf7c；input2722a221d63bc9578b6d31337959f55408af2ccc，21464B/748行，SHA256 14fad194dc089a9e3641e6fb0a9576e7a3b3a5af0d78fb13a72da7e0da0a387b。根新1–27/937–1742全读，旧24–931与新28–935文本逐字核相同且旧全文已审，完整input748行已读。
+- 4052成功必要输入在本次同一绝对预算再生：C57 SHA265e0f9bbbd25b59b6ef56ac871729dc4f71bafc9ace3af82911bb1f09ef087a、Dclear64/Kpaid7/oldExponent0及全十五真源普通证书；旧第932关闹钟不复制。只有一次全QQ分解，全部因子/原m按次数和全系数字符串定序，未预知因子、未预分解、未选根。
+- 每域先真实15NUM+15DEN+S的31个QQ[x,D]模数cofactor、再固定8序全扫；FS0也先全8后原S=φq/e1，非零支持仅一次S^deg(gD)。每个成功base实际展开全部15标签、真实DEN/RAW/完整Quad；原m差幂与全积以有限ordinary DAG保，最后结合旧证书返Kpaid7 Fopen S^(E+0)，不把旧unit擅变S幂、不借新x付款。
+- invocation ISP-8542-20261130-Jzero-whole-C57-all-fields-4058-first；120s/1GiB/外135含导入/输入/全字段/原回返与输出，source/input交后未改，0数学执行/import/AST/pilot。登记后真实pull/recheck两README与固定字节再唯一派一次；当前未宣新字段/整J0闭，若任何未返只按真实边界冻结，不重开旧Sy960尾。

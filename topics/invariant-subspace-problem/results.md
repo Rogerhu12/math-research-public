@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **新 FIRST 登记／整 J0 的 C57 全 QQ 因子、真分母及原重数** — [完整输入](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first-input.md)，[源码](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first.py)。源1742行/输入748行根静态全审，旧必要前缀逐字同且仍计入唯一120s/1GiB/135；一次全因式、每域31模数返回/全8/唯一目标，真NUM/DEN/RAW/Quad base后原m与全积有限ordinary DAG。准备阶段数学0，不预宣字段或整J0闭。
+
 - **完整普通恢复／HB 零均值真二三 jet 与 mean 给全位置 b 线性式** — [R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)。原W、qb与精确二jet e2固定相减得2(b−b*)，只除原单位，无新头；完整理想等式保所有厚度。全33原源、真实fhat/EG、幅度、支撑及ordered RZ/∞按普通差商双向运输；数学0，删除b二次变量而未宣称位置有限或空。
 
 - **完整普通覆盖／两个真实 B 行消平方坐标及共同三次头排除** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md)。原PB/PB1/EB保ε/ζ，得R0/R1及两真实D³头；完整共同头面由原Delta线性式和两二次式，不反其δ头生成两五次，模5固定10列adj常数回原，证明(2χ+1,3A−xc)=(1)。数学0，只付头理想、未付单头或一般J0。

@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-HB-position-linear-4057-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-11-30-open-before-Jzero-whole-C57-FIRST-4058-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -21,7 +21,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 当前依次处理：
 
 1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0有Λ/α/(2b±1)/(1+b)/标记S，4037 A/C四位置、4041有序RZ真K与4055负单位权排除沿用。新[4057真实二三jet+mean的全位置权重线性恢复](results/R150-appendix-unit211-single-B-zero-mean-original-second-third-jets-and-mean-global-position-weight-linear-recovery.md)：Tpos由原t/c付，r=T/q；W→qW=b²−Bpos，Bpos=1+z²[2r−l(3−z)]/r²；真EN*/E2*/scalar/Φ余式与fhat差返e2=3b²+(2−Hb)b−(Hb−1/2)Ω，Ω=(z+2)/l+z(z+3)/r。字面2(b−b*)=e2−2qW−qb，b*=Jb/2−Bpos+(Hb−1/2)Ω/2，无Hb/未知头逆；(qb,qW,e2)=(b−b*,FW,FP)保厚度。真权重/θA/fhat/EG及完整33原源沿有限差商双向替代，保原amplitude/支撑像/全部∞运输；不把纯位置必要式称有限或空，HBx0仍开，真N3位置行核续。三邻u0分歧4054真P13/H8/Ω续93b3真Dmean/Nw旧dgD²头/边两参；4050仅eta16，其纯支撑/ell/四源/30/Sy960/普通尾冻结，3971/3988尾不动。
-2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0/χ0闭，p/t/v−p/Γ/χ原付、Δ入I。4053整J0首算0.214356407s/全15真源8gcd给Dclear64=Kpaid7·C57普通必要覆盖，未知全因子/原m仍保；新全C57源ec710bf2/input2722a221尚静态根审未登记执行，全部实际分母/31cofactor/8扫描/唯一S^deg及原m必须全回。新[4056真PB/PB1/EB两行消V和共同头整面排除](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-two-actual-B-rows-square-coordinate-elimination-and-common-cubic-heads-ordinary-cover.md)：保ε/ζ全原误差，R0、R1−(p−A)R0真D³头4c(2χ+1)、4c(3A−xc)，不反J0。共同头原恢复χ−1/2,p=A=xc/3及L=4(3−4x)D+x(34x−29)，原F2/G3二次不反δ普通组合为两五次；全模5短除/固定10列adj非零常数给(2χ+1,3A−xc)=(1)。只付头理想，不付任一单头/J0一般；χ首一四次仅J0开图纸推。4047x单位仅J0面，所有冻结尾不动。
+2. rankH5余3+2、3+1+1、2+2+1、2+1+1+1、1⁵；single5/4+1及3+2 p0/t0/v=p/Γ0/χ0闭，p/t/v−p/Γ/χ原付、Δ入I。4053原J0首算仅C57必要覆盖；现[4058整个C57全部字段、实际分母与原重数NEW FIRST](notes/R150-unit32-entire-Jzero-whole-C57-all-fields-actual-den-original-multiplicities-first-input.md)已登记，sourceec710bf2/68408B/1742行，input2722a221/21464B/748行，根全新段+旧成功字节前缀及完整input审完。唯一120s/1GiB/外135含旧必要15源输入再生和全部新数学；旧932关闹钟不复制，0预执行/import/AST/预因式。一次完整QQ分解，所有原m，每域先全15真NUM/DEN/S的31cofactor、固定全8，再唯一S^deg(gD)或FS0的原S=φq/e1；全expanded ordinary base、实际RAW/Quad、原m有限幂差、全积和Kpaid7 Fopen S^E普通回。x零与未知D头全部保留，当前未宣任何新字段闭。4056两真B头原覆盖(2χ+1,3A−xc)=(1)只付理想，J0一般仍待本次实返；χ首一四次仅J0开图纯推，所有冻结尾不动。
 3. V≠0内均值ess4/5/6及原Jacobian真正幂来源仍开，低秩V不能代y/H/V共同支撑。整个V0的matched Bell零及I0准确幂指数3已付，完整退化层/平方非成员/七次来源保结果与快照；不外推全Jacobian同幂，不重跑degree9。
 
 全部 ess$T_3\le3$ 已给 matched Bell 零；原 $W_\pm$ 上确有 Cat3 真临界点，不能把 Cat3 整层判空。Bell 非零只可能在 V≠0 且 ess4/5/6。原两原子开集的例外和有限32全参数模型仍按原范围，不能先删 $D=0$ 或合流。
