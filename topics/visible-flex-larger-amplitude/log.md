@@ -172,3 +172,9 @@ R1212核原151三完整小notes：cap/joint全6训练已返，stage05各10/10接
 实际读作者a6af41f5新README及兄弟定义，只删除H/δhold、改δmat门槛，.1D与全g/精化原值不变；真实CLI pull后打印实际差异并记H。15旧科学job失败、原科学exit未返如实记录。三已结束行政format receipt复用111个原独立delivery依赖全对象，118行原字面及两层whole逆完整；净省31372B，原科学输入/状态不改。
 
 本条公共Actions真实CLI pull于2026-11-30T19:02:32.767055+00:00至d69e241bdaacc350e5eeaab61539e8bf967a1d15后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RET141B — Astra-larger-e4e2a2bf-20261126
+
+三已完15/24/26行政投影表共65行中61行同原独立23/44表完整对应，4行保原字面；三个whole逆均回原整bytes，兼容原reader，净省11991B，原科学/source/params/唯一状态不改。
+
+本条公共Actions真实CLI pull于2026-11-30T19:02:46.340468+00:00至069d1aa04fae5e03b7e3943b27bc1ba1f511faa4后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

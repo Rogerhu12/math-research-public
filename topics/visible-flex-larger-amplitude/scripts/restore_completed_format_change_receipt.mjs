@@ -55,6 +55,36 @@ function expandDeliverySources() {
 }
 expandDeliverySources();
 
+
+function expandSourceProjectionTails() {
+  const shared = source.shared_publication_request_columns;
+  if (!shared) return;
+  if (shared.format !== 'historical-publication-request-columns-v1') throw new Error('Unknown request declaration schema');
+  const manifests = shared.sources.map(({commit,path,bytes,git_blob_sha,sha256}) => {
+    const id = git('rev-parse',commit+':'+path).toString().trim();
+    if (id !== git_blob_sha || bytes < 1 || bytes >= 100000 || Number(git('cat-file','-s',id)) !== bytes)
+      throw new Error('Unexpected original publication manifest');
+    const raw = git('cat-file','blob',id);
+    if (raw.length !== bytes || digest('sha256',raw) !== sha256) throw new Error('Incomplete publication manifest');
+    return JSON.parse(raw).rows;
+  });
+  source.ordered_receipt_rows = source.ordered_receipt_rows.map(row => {
+    if (row.length !== 4 || !Array.isArray(row[3])) return row;
+    const [file,index] = row[3];
+    const donor = manifests[file]?.[index];
+    if (!donor) throw new Error('Missing request declaration');
+    const req = donor[12].request;
+    return [row[0],row[1],donor[9],donor[10],row[2],req.path,req.bytes,req.git_blob_sha,req.sha256];
+  });
+  delete source.shared_publication_request_columns;
+  const data = Buffer.from(JSON.stringify(document)+'\n');
+  const id = digest('sha1',Buffer.concat([Buffer.from('blob '+data.length+'\0'),data]));
+  const previous = shared.previous;
+  if (data.length !== previous.bytes || id !== previous.git_blob_sha || digest('sha256',data) !== previous.sha256)
+    throw new Error('Complete previous source-projection receipt failed its historical identities');
+}
+expandSourceProjectionTails();
+
 function directory(commit, expected) {
   const tree = git('rev-parse', commit + ':' + source.directory).toString().trim();
   if (tree !== expected) throw new Error('Unexpected historical directory');
