@@ -1,35 +1,32 @@
 {
-  "number": 4050,
-  "message": "ISP 4050: record S960 FIRST eta prefix and freeze the timed-out support tail",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-S960-resource-boundary-4050-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-S960-resource-boundary-4050-8542.md",
+  "number": 4051,
+  "message": "ISP 4051: true B second and third jets give a monic weight quadratic with original curvature",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-HB-true-B23-monic-b-4051-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-HB-true-B23-monic-b-4051-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4050全B/Sy960首次120s资源界，实返eta16而支撑/四源/30列/目标尾冻；前读d1f7bea25cde3dd5d40800aedbc6661d411d1576；整χ0闭，J0首算/B3与新P13H8续。"
+      "- 外均值5：4051 HB真B2/B3首一b二次+真K曲率/全33源66列纯呈示；4050 Sy960尾冻，前读d1f7bea25cde3dd5d40800aedbc6661d411d1576；整χ0闭，J0首算与新P13H8续。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0已有Λ/α/(2b±1)单位/标记S，4037真C3恢复A/C四位置、4041有序RZ二次图及同K运输、4045正半权原mean/trace排除；整HBx0仍开，真B二/三jet同点首一b二次纯稿根审续。三邻u0孤立零点分歧[4050全B四源Sy960 FIRST实际边界](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md)及[完整回执](notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json)：run46422036019/job141859377610，唯一121.614352463s/return1/内120s TimeoutError/RSS428736KiB，仅3记录；1.278600246s原两行/omega、21.077704177s整个eta维16/e0实际返/relations11。line1166全纯支撑积→906最小多项式→872下一幂/NF时限到，最终B/ell/四源/30列/唯一Sy960/普通回返全未返且冻结。无已识别实现错误，不换资源或局部化算法重试；现转真P13/H8含r4²/共同尺度的新纯输入。3971/3988旧目标及其余冻结尾不动。"
+      "1. rankH4 unit211余cross/nil与QE非零；光滑(1,4)原e3/e4闭，e2原R0/∞、HA整面、HB/HC交闭。HB且τgB0已有Λ/α/(2b±1)/标记S，4037 A/C四位置与4041有序RZ真K运输沿用。新增[4051真B二三jet、首一权重二次和完整位置来源模型](results/R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md)：真germ支付σA，θA=−czl/σA、t=cTpos、f=c²zTpos/2并保真实fhat−f=−c²EG/2；真DB=H(T)(T−B)[L1(T−B)+L0]+全Hermite余式，P2给纯位置EP2及L0单位。P3给qb=b²−(1/2+3lhL0/α²)b+3lhL1/(2α³)，与第二三jet的真K曲率N3普通双向，保EN/E2/qb全误差；只付L1−2bαL0，L1/各f头不反。全16P+11N+CB+4mean+EZ=33源按同qb普通呈示66列，尚未消元；保amplitude/实际尺度与原支撑，未倒b范数/未称局部化平坦或HBx0空。三邻u0分歧4050 actual只有eta16，纯支撑/ell/四源/30/Sy960/普通尾全冻；转新真P13/H8含r4²与共同尺度，不重开3971/3988及4049尾。"
     ]
   ],
-  "indexEntry": "- **实际资源边界／全 B 四源 Sy960 FIRST 的 eta16 前缀** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md)，[完整元数据](notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json)。唯一121.614352463s/return1/内120s TimeoutError/RSS428736KiB，实际仅3记录：原两行/omega与21.077704177s eta维16/e0普通返回；全纯支撑积最小多项式中断。最终B、ell、四源、30列、Sy960及普通尾全部未返冻结；未宣称排空或非空，转新P13/H8原输入。",
+  "indexEntry": "- **纯原二三 jet／HBx0 真 K 位置系数上的首一 b 二次与曲率关系** — [R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md](results/R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md)。真实germ支付σA并恢复活动迹/尺度；P2给EP2/L0单位，P3给首一qb，第二三jet保固定K曲率及全部EN/E2/qb误差；33原源在完整二元环境中精确呈示66列，全部原幅度/支撑仍保。没有反未知头/范数，没有执行消元或宣称图空；全文719行根审，数学0次。",
   "logLines": [
-    "4050登记4049实际运行：主d1f7bea25cde3dd5d40800aedbc6661d411d1576，run46422036019/job141859377610/attempt1。前实际pull12:47:57.193578读取同主，两README不变。唯一数学12:47:57.474113–12:49:59.088615，121.614352463s/return1/TimeoutError absolute120/外超时false/RSS428736KiB，无重启；Actions成功只是回执返回。",
-    "stdout1496B SHA404df48a6a418086f722b553a274f770fa4afe5fb42216138f7b09cddbe106c4；stderr3152B SHA4802282079e81556192d28fbc2f154ae9bd20d255b82da3b1b9f77c7e9f8afb9。只有3数学记录，1.278600246s原两行（110矩阵/6rho桥/已成omegaSHA），21.077704177s eta维16/e0MembershipRank0/relations11/DAG2199，未返回最终B。",
-    "准确栈1166 localized_product(B6,SUPPORT)→906 minimal_polynomial→872 A.mul→712 nf→525 coeffs触发120s。全纯位置支撑局部化、ell、四原分子/实际分母、30列、Sy960及全部末普通回填均未返，整尾冻结；没有已识别实现错误，不改算法/资源重跑此目标。源68d22/inputbdc169永久保持实际身份。",
-    "根核完整回执并作131行范围稿blob851c9e090a7b7eab2fa0bdecec95e61ce4f4d7f4，metadata455801623b460c1891d73821c9e083087e86e672。本条不再数学执行，不据前缀宣称原图排空/非空。后继改真P13/H8、r4²及共同尺度普通输入；独立整J0静态933+728已根全审，随后新FIRST。"
+    "4051纯稿blob449f8dc8dc265b7f414399017df9d79946603423，22276B/719行，SHA256 8a87f74b9cc2fd27cf44b0078165abb45f7e87a72e9a0639b104af32672e82db。根全文审，独立核σA原逆、θA/t/f恢复、EG普通差与实际fhat差、DB三节点Hermite余项、真实P2/P3全部系数。",
+    "在当前HBx0真K图，DB=(QC−QA)/z−U/UB，真分母z kAB kRC已付。DB=H(T)(T−B)[L1(T−B)+L0]+完整余式，E2*=2PB L0+A0及原A值给纯位置EP2。真实最高三jet准确P3=(3+6hbα)E2*+2(1−b)α³qb+6hεP(L1−2bαL0)+全RΦ差，qb首一且系数纯位置，未反L1。",
+    "根以完整cross-polar BN(e,X)=(2b+1)J(X)+bf XB−bφ(X)/2独核式44。真曲率χB=QB''(B)/α、ηB=α/(hF(B))均由固定K/旧差付款；完整第二三jet与qb,N3普通双向且EN/E2及ζ/余式全保。两f头可整零不反；2b−1只在当前图付款给L1−2bαL0。",
+    "实际四列/零列与原m,ρ幅度定义全保；16P+11N+CB+4mean+EZ共33源，首一qb的完整b²/b³/b⁴差给66列呈示。未计算秩/未执行/未声称成员或图空；未将反b等原支撑变成范数逆或全局平坦性。当前继续b=−1真mean/trace与同K四位置全部相容。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-whole-B-S960-first-eta-prefix-resource-boundary.md",
-      "blob": "851c9e090a7b7eab2fa0bdecec95e61ce4f4d7f4"
-    },
-    {
-      "path": "topics/invariant-subspace-problem/notes/2026-11-30-whole-B-four-S960-FIRST-resource-boundary-metadata-8542.json",
-      "blob": "455801623b460c1891d73821c9e083087e86e672"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-unit211-single-B-zero-mean-true-second-third-jets-monic-weight-quadratic-and-complete-position-source-model.md",
+      "blob": "449f8dc8dc265b7f414399017df9d79946603423",
+      "sha256": "8a87f74b9cc2fd27cf44b0078165abb45f7e87a72e9a0639b104af32672e82db"
     }
   ]
 }
