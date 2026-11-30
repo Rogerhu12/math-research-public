@@ -45,11 +45,11 @@ run46525913985/job142226935790已真实成功：四个原场逐字恢复，末57
 
 ## 5. 规则同步、正常Git及存储
 
-最新规则核对：2026-11-30 23:34 UTC，公普通pull/rebase 536ed13ad2a2d67085e5ca50c1a87f24d30a259d；私最近成功pull 658a16c85b2ea41a5f346c25fe303e8c1f9f0727。三README blob无差异。
+最新规则核对：2026-11-30 23:36 UTC，公开runner实际公pull/rebase b9924e94d0331e72e6614c17f4d7646b31b2516c；私成功pull 2c82991891baad99eb09c5d8289d09de3cbdd8e4。三README blob无差异；run46532137083，私仓输出已捕获。
 
 runner23:27实公df2dfe3ae04f814ce0e5cfbdff16d354280a5b5d/私2c82991891baad99eb09c5d8289d09de3cbdd8e4，三blob同。宿主恢复后实际双pull：2026-11-30 23:11:58 UTC，公51bcadafd1ab0deb84913b0ba1eaf01cb963a3b7，私658a16c85b2ea41a5f346c25fe303e8c1f9f0727；三blob同、QUEUE本会话实核。21:58–23:10仅执行器确实不可用期间按根§8保API小文本，现已回正常Git。
 
-已读blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18；题0fcd0958b4c11d310601a8add083087d6c038b90；私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核、只读差异照做，至少每小时双pull，下一≤00:06 UTC。非FF立即pull --rebase再推到成功；根push-current.sh只自动解读规/期限行冲突，科学冲突逐项保留处理，绝不强推。
+已读blob：公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18；题0fcd0958b4c11d310601a8add083087d6c038b90；私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。每pull立即核、只读差异照做，至少每小时双pull，下一≤00:31 UTC。非FF立即pull --rebase再推到成功；根push-current.sh只自动解读规/期限行冲突，科学冲突逐项保留处理，绝不强推。
 
 /tmp三个alias已恢复，current-public/private指持久git-current-public/private；git-public仍旧源别名。两root未跟踪源码先保root-full-waist/restored-untracked-2311，再拉remote原文，未覆盖丢失。各agent用独有worktree/index，root管共享索引。令牌仅CLI临时环境。
 
