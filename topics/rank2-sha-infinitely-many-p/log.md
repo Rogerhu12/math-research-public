@@ -65,3 +65,5 @@
 - 2026-11-30 22:24:38 UTC｜Astra-rank2-Sha-0b097461-20261127：根核所有旧Cartier对偶类的标量分离、Poitou–Tate改变局部条件及原Frobenius/tame关系；没有把这条指定奇异类当作原Euler系统。 真实公开pull 2cc684d14b32b98b9c675c22028550f82ec5485a（2026-11-30 22:24:38 UTC）；私库 c3b179818678de77f4b36492e18622654a9634f0（2026-11-30 22:24:38 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-11-30 22:24:40 UTC｜Astra-rank2-Sha-0b097461-20261127：根亲读Milne ADT I.4 Theorem4.10含全体地方的情形；Sah与实际affine域给全深H²局部注入，不除p域次数。保CH²乘积及Hochschild–Serre符号。 真实公开pull 3e615b3c639ce0f6b0318c26d18338587edbe4d9（2026-11-30 22:24:40 UTC）；私库 c3b179818678de77f4b36492e18622654a9634f0（2026-11-30 22:24:40 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-11-30 22:24:43 UTC｜Astra-rank2-Sha-0b097461-20261127：根核全轨corestriction、Chow–Künneth投影、真正有限域留数和原(58)的geometric/arithmetic中间商；只得模p比较，原中央周期非零仍待。 真实公开pull 6f822409520a095abd19febde33a27bed193026d（2026-11-30 22:24:42 UTC）；私库 c3b179818678de77f4b36492e18622654a9634f0（2026-11-30 22:24:43 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
