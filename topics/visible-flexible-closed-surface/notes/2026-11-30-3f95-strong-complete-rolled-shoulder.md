@@ -1,0 +1,13 @@
+# A closed six-chart input with the R395 rolled shoulder
+
+The target is the original complete R395 metric. The upper shoulder carries the physical 108-mode field `8f1922a2cd9526e599822677a83f1127a10264f355a454e85ec058b9da371e42` over the entire radial interval $[1.02,1.068]$. That field has 96 radial pieces. The closed input uses the six-chart material domain and material phase of the previous cooriented waist seed (13b). Its seed source SHA-256 is `9e45ccf3b447146807bb409ecd793eda05a5e7385b8d4145257610f38270aa7f`.
+
+On the upper side reverse the rolled field's vertical coordinate, add the original upper flat height, and conjugate its azimuth by the material phase: evaluate at $u-h$ and rotate the result about the vertical axis by $h$. On the lower side use the vertical reflection. Each transition extends the difference from the previous flat position by a Cartesian quintic Hermite polynomial in the original cylindrical radius. At the shoulder end use the complete difference in position and its first two radial derivatives. At the other end impose zero on those three derivatives. The two cutoff radii are $.48$ and $1.44$. Use the original material radius also on the curved continuation charts. Angular and mixed derivatives differentiate that same position. The Hölder bumps stay in their original material coordinates. Both waist equators retain their original material motion.
+
+A direct call to `Outer(path).six(j,t,u,h,mark=True)` in `3f95_strong_waist_complete_rolled_shoulder.py` gives the position and five derivatives on chart $j$. Recreate the shoulder with the following command, using one BLAS thread.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/3f95_r262_waist_rolled_continuation.py --modes 108 --samples 480 --max-step .0004 --end 1.068 --radial-cells 96 --archive /tmp/rolled-fields
+```
+
+In the original run the maximum Cartesian finite-difference discrepancy was $4.79\,10^{-9}$. The common arclength jets at the six seams agreed within $8\,10^{-16}$. An independent observation on 176 radial samples plus staggered points, 192 angular samples and seven phases gave a relative Gram peak $.03844285963941185$, absolute principal curvature at most $2.682554813988636$, toroidal support above $.40558981101512237$, offset diagnostic below $.05947522091904669$, cylindrical radius above $.4310743235162793$, and twice the largest point norm $3.687575405867111$. These observations locate the cost of the two transition annuli. The complete-field curvature, reach, diameter and Gram require a continuous enclosure. The shoulder itself has separate continuous metric bounds. None of the six-chart figures is taken from 4c449691 or the R418 field.
