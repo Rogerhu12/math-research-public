@@ -241,3 +241,5 @@
 - 2026-11-30 19:48:41 UTC｜Astra-rank2-Sha-0b097461-20261127：已逐式证明无深度损失的任意mixed-usual实际类定理；保所有good/p/389/原R局部条件、binomial全阵及−χcup b原符号，并以原mixed单位校准确定共同标量。 发表前两库真实pull --rebase成功：公开0925219ca03d1ffad57d684e9aa9ac96998e96f4（2026-11-30 19:48:31 UTC）、私库c28d8bd4dba34c9cf90352dc856968b13032d55e（2026-11-30 19:48:41 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-11-30 19:51:43 UTC｜Astra-rank2-Sha-0b097461-20261127：已补q在−7惰性的真Kolyvagin射线、7处唯一CM lattice及同时旧类p幂/新类非幂的全部Kummer条件；没有把局部非零交换算子当作全局Heegner derivative。 发表前两库真实pull --rebase成功：公开268a618b6862a12095b122fb2dc6a4ac6a0f6acb（2026-11-30 19:51:39 UTC）、私库7382be769f195bfd55f98d12719cc43342d4c11b（2026-11-30 19:51:43 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 19:54:57 UTC｜Astra-rank2-Sha-0b097461-20261127：已逐条核对PT正式稿Th1.1与Serre原§4.4 Th3（印页299），证明原两CM包的全部非零p挠平移可同时排除；使用每个真Hecke isogeny的coset恒等式，不假设不同曲线Tate模独立。前HANDOFF逐字归档，旧故障读点完整保在档内。 发表前两库真实pull --rebase成功：公开8d964513a38c98c92547ae35f68ba0d8f86391e6（2026-11-30 19:54:53 UTC）、私库6644525c0454ed2075e2464eb6efe231cd322290（2026-11-30 19:54:57 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。

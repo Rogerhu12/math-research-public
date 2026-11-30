@@ -79,3 +79,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 无系数损失的原mixed-usual约束：对任意实际A∈H¹(U,E[n])且xyA全usual，完整Shapiro低jet、原R0/R1 tame关系及带号三cup测试直接给cor A=0，两有序secondary为原pair的一个共同标量。无需深系数、点lift或coaug假设；p−1阶首局部carry尚不等于全局非零。 [完整证明](../results/R1084-lossless-low-jets-of-every-original-mixed-usual-class.md)。
 
 已证明：同一完整Gaussian类可放在q115mod168、q≡−1 modp^b的真正E137/−7 Kolyvagin素数；7处唯一共同vertex补全。通过7/2估值独立性同时杀有限旧类的局部测试而保持新非幂，得任意长独立有限族；移动奇异支撑和未付Heegner比较仍明列。 [完整证明](../results/R1082-the-same-complete-gaussian-class-at-true-kolyvagin-primes.md)。
+
+已证明：固定大study p后，可在原任意正密度辅助Chebotarev集合中排掉全部非零X[p]平移的两完整CM包碰撞：PT有限exemplary含所有异常graph，真ram理想给T685/T5，有限char0交点逐coset有非CM腿，Serre开像使其SS例外密度零。保完整p²标签及J的真实Frobenius作用。 [完整证明](../results/R1082-excluding-every-nonzero-p-torsion-translate-of-the-original-cm-packets.md)。
