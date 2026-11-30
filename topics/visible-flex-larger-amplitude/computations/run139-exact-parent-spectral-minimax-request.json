@@ -1,0 +1,346 @@
+{
+  "schema": "actual-run139-exact-signed-parent-full-grid-spectral-exchange-v1",
+  "topic": "visible-flex-larger-amplitude",
+  "entry": {
+    "role": "same canonical physical parent reconstruction in the worker and single full spectral solve",
+    "path": "topics/visible-flex-larger-amplitude/scripts/run139_full_grid_minimax.py",
+    "name": "run139_full_grid_minimax.py",
+    "bytes": 21392,
+    "sha256": "fa099132b3e433ef2c7d6e042eb5cbfb032afd58c8237c72d4573c2a9e2fcc67",
+    "git_blob_sha": "d497eafc2f486a3dd986dcbf6014844c10c18d36"
+  },
+  "script_tree": {
+    "commit": "9325f0563c7193430c038175ebf45067763282dd",
+    "path": "topics/visible-flexible-closed-surface/scripts",
+    "git_tree": "9913765ce56fa87f3b46e5a2535f49bd28db9b3f"
+  },
+  "direct_or_terminal_entries_in_that_tree": [
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_sobolev_continuation.py",
+      "bytes": 24626,
+      "git_blob_sha": "3781a6b0ea5d138285a0072db86f72a8fa6636bc",
+      "sha256": "c0a95ad6ea047c631994ae3978a13f0068307e3fd3646a0976e43f5ba5474cfc"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_d1_controls.py",
+      "bytes": 9834,
+      "git_blob_sha": "4c94e6c74ffb818c0fd565a8f5af12b27f99b2f3",
+      "sha256": "fd507910ec0bd9f360a04804e04073772547ca07c8333a8fa9aab18bf98d922e"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_whole_manifest.py",
+      "bytes": 4987,
+      "git_blob_sha": "16b757d4f35e146c59b18d62b35a83a48dd58a33",
+      "sha256": "177d9c9ad375f5ff9e9ec611a31e72ee7efa865ce02caf794ff8fef1eedfb7ea"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_correlated_gram.py",
+      "bytes": 22398,
+      "git_blob_sha": "c62829f2ab0da3948b9669d74a9cef8386f357c0",
+      "sha256": "12eedc32209413986abf6c356fb138e88a5f282f703e204519fa432cc4945aba"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_fixed_chart_step.py",
+      "bytes": 20202,
+      "git_blob_sha": "02ddbdf40769aca0d974ea2d920408b56ce71e0f",
+      "sha256": "75d451ddd3819a32e9b40f6d9ceca14dccd50613af28de583134f0642f8a5d89"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_sobolev_exchange.py",
+      "bytes": 9439,
+      "git_blob_sha": "3d43857f265d28d3bd3c9a80b7ffb5f5d535bb3c",
+      "sha256": "d73536eca14d37fc568f3fd13a71840427b1598a6875babb66af00386b9a455d"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_full_group.py",
+      "bytes": 10186,
+      "git_blob_sha": "d2e86debe4b4b319f64de854fc5e711706064c34",
+      "sha256": "9126b160b7447fd5faf2d3ef86f1daa8bcaf2c2dbbe2595c35aaec5a5930b9bb"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_exact_nesting.py",
+      "bytes": 8724,
+      "git_blob_sha": "f4af0e1793a837f20b68dd0fda00aa8ad416ce86",
+      "sha256": "c35533aa8917ce24414d268525794907c5d6b7cfec2b4eecd132e3a5b50222c1"
+    },
+    {
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_adaptive_production.py",
+      "bytes": 14071,
+      "git_blob_sha": "5c1795d88147cd9b01af63734ac1d762bc833d15",
+      "sha256": "3e980352eee64acb1c9905911fa0e29b431b6353112465d40e2b9e2b7170c1e6"
+    }
+  ],
+  "historical_files": {
+    "legacy": {
+      "commit": "efc44bdf86c736c2e2bda2fa280f9c7bf6d07681",
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_short_curvature_bridge.py",
+      "bytes": 14974,
+      "git_blob_sha": "6406bc97239870ae3454aba590e06db1e45003e8",
+      "sha256": "093ecd5ba0940da0de752dfc02dfacc11d22bdea7d1cf739ad201ec97c8a29e9"
+    },
+    "frame": {
+      "commit": "5af3e872febdb09ffb46b7f09d2ad3fe2a5ce09b",
+      "path": "topics/visible-flexible-closed-surface/scripts/3f95_strong_99958_frame.py",
+      "bytes": 11659,
+      "git_blob_sha": "d6b50b5ab5d391f5efffebe8dffff592ab2096b4",
+      "sha256": "1d74ef521f06309fb344a3e2668174d1c3c79829f9e1fe030b3d0cda4d092416"
+    }
+  },
+  "predecessor_job": 141540923098,
+  "predecessor_log_source": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/141540923098/logs",
+  "expected_parent_physical_sha256": "97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad",
+  "expected_frozen_target_sha256": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
+  "expected_initial_chart_sha256": "f8343af37d7f06d93abc1cd79de263a1a2ba47d225f155ae220bb6f9d6974c23",
+  "positional_arguments": [
+    "immutable script_tree path",
+    "runner-local fresh work directory"
+  ],
+  "file_arguments": {
+    "--legacy-source": "historical_files.legacy",
+    "--frame-source": "historical_files.frame",
+    "--receipt": "predecessor_job original log bytes on runner"
+  },
+  "production_arguments": [
+    "--coarse-steps",
+    "4",
+    "--fine-steps",
+    "4",
+    "--exchange-rounds",
+    "8",
+    "--ray-rounds",
+    "24",
+    "--initial-strips",
+    "20",
+    "--exchange-strips",
+    "8",
+    "--exchange-added",
+    "38",
+    "--prox-strength",
+    ".6",
+    "3",
+    "15",
+    "60",
+    "--smoothing",
+    ".02",
+    "--budget-minutes",
+    "260",
+    "--geometry-attempts",
+    "5",
+    "--active",
+    "240",
+    "--gram-angles",
+    "256",
+    "--gram-radial",
+    "500",
+    "--gram-depth",
+    "2"
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "node": "24.22.3",
+    "ubuntu": "ubuntu-latest",
+    "jobs": 1,
+    "job_timeout_minutes": 360
+  },
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "instructions": {
+    "last_read_commit": "76e81f493a3d1e8cc080e8b6a94db86f87937e9d",
+    "readme_blobs": {
+      "README.md": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "topics/visible-flex-larger-amplitude/README.md": "bff8aea253a9e6a7a4fac28d810ac454c5499fec"
+    },
+    "pull_interval_seconds": 2400,
+    "handoff": {
+      "path": "topics/visible-flex-larger-amplitude/HANDOFF.md",
+      "marker": "<!--run139-original-rule-reads-->",
+      "record": "One line with all observed UTC@full main commit entries for the original run. Ordinary git commit/push to main. Every non-fast-forward immediately rereads public main with git pull --rebase and reapplies only this marker to the new upstream HANDOFF.",
+      "rule_change": "Publish the actual README diff, stop the original science process group on change and record that root must review the new rules."
+    }
+  },
+  "terminal": {
+    "selected": "run139-selected-actual-manifest.json",
+    "continuous_gram": "continuous-whole-Gram/correlated-chart-Gram.json",
+    "native_job_events": [
+      "Run139-original-production-native-runtime",
+      "Run139-original-first-collar-return",
+      "Run139-exact-parent-recovered-on-this-worker",
+      "Run139-original-optimizer-entered",
+      "Run139-reconstructed-original-material-parent",
+      "Run139-actual-minimax-parent",
+      "Run139-whole-grid-convex-separation",
+      "Run139-continuous-all-real-nonlinear-Rayleigh-exchange",
+      "Run139-new-actual-entire-geometry",
+      "Run139-true-accepted-position",
+      "Run139-actual-result",
+      "Run139-production-terminal"
+    ],
+    "public_repository_return": "Root publishes the original source and parameters, actual run and job identifiers, original SHA-256 values and the short scientific conclusion. Reproducible arrays, geometry and interval evidence stay on the runner and in its original job log."
+  },
+  "control_only": [
+    {
+      "role": "public host, actual signed predecessor and rules-read tracking",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run139_public_actions_host.py",
+      "name": "run139_public_actions_host.py",
+      "bytes": 13487,
+      "sha256": "930c5e2ef28ef38bc8326065be92ab7bd5f65720b88d8c5468b7a6aec1e91950",
+      "git_blob_sha": "031feb8c5fd7b8485db2b8e995dd1c7f8967b5c2"
+    },
+    {
+      "role": "serial host recovery, public optimizer-step accounting and same-process handover",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run139_same_worker_handover.py",
+      "name": "run139_same_worker_handover.py",
+      "bytes": 6642,
+      "sha256": "e7b710e6666f5248dd57279031a6a1d4eb0ed14cbc12767eed011a4dca83fbca",
+      "git_blob_sha": "8943171e54e0fd6d76c247906937970f08475b1f"
+    },
+    {
+      "role": "same-worker hosted scientific job, same process and files from recovery through final proof",
+      "path": ".github/workflows/visible-larger-run139-same-worker.yml",
+      "name": "visible-larger-run139-same-worker.yml",
+      "bytes": 4374,
+      "sha256": "24960a149d90b1744c17685ab77f375996898d387d505b747d736507a74cb4a9",
+      "git_blob_sha": "043fa841b23d71edf7fc5a921064e71a06463a37"
+    },
+    {
+      "role": "original main source trigger and strictly serial conditional host allocation",
+      "path": ".github/workflows/visible-larger-run139-exact-parent-spectral-minimax.yml",
+      "name": "visible-larger-run139-exact-parent-spectral-minimax.yml",
+      "bytes": 2682,
+      "sha256": "c91963fe6a5db80e93f36f7185be31e78697245e1853575e9d9fd166b53a4c85",
+      "git_blob_sha": "eeec56c55378b969dd22fd46c5b3b35afd2e2d7c"
+    }
+  ],
+  "scientific_modules": [
+    {
+      "role": "whole real signed Rayleigh polynomial minimax on all original nodes",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run138_continuous_ray.py",
+      "name": "run138_continuous_ray.py",
+      "bytes": 6606,
+      "sha256": "80e5a1e2394f89f7ebf5a2dcce2143997718d29e7712c9e3cdeb32960e1c4171",
+      "git_blob_sha": "60fb3b109394d7ca407a2bc4147660fa3807513a"
+    },
+    {
+      "role": "both signs all-node convex spectral separation on actual shared position coefficients",
+      "path": "topics/visible-flex-larger-amplitude/scripts/run138_spectral_exchange.py",
+      "name": "run138_spectral_exchange.py",
+      "bytes": 8381,
+      "sha256": "34345f0b67e52bb68d8cab62662b90a658e2e241a1a933837b3e5d0895c13793",
+      "git_blob_sha": "dbd5e55479a51d2b673631ef15a8b3dcfc56c5ce"
+    }
+  ],
+  "same_actual_start": {
+    "original_run": 46348673087,
+    "original_job": 141616891703,
+    "original_source": "08da3184f0dbbeab30044e039dd610e0d2f056dc",
+    "original_stage_observation": {
+      "bytes": 32932,
+      "git_blob_sha": "679614857202eee3721ea127ff499627a668fbf3",
+      "sha256": "b11d7ed3a0de9bd40dc9e764811724be3bd02efceff4b99a71de96ce1d19e847"
+    },
+    "original_coarse_full_group_physical_sha256": "7901ae16a7b63d52c26d195f2170e2e0ce113fb12e4c5fbaf6a4f5f5945941ff",
+    "unmodified_zero_update_fine_physical_sha256": "76851d722b4bd997ba3567241f13cbeb03b5ffb18877500c75570a443c7a14b0",
+    "frozen_metric": "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
+    "chart": "f8343af37d7f06d93abc1cd79de263a1a2ba47d225f155ae220bb6f9d6974c23",
+    "background": "97d2d135fcd4318f8d0cdaa267ccd8e274b5d06d258370eaee653b74947eb6ad",
+    "physical_parent_reconstruction": "The unchanged original d1 controls consume job 141540923098 within the formal run. The full zero group file, fixed background, metric and material chart are compared at the first actual physical stage. Subsequent accepted positions have their own whole-geometry proof and exact 96→192 radial insertion; no old array hash is substituted for a file."
+  },
+  "physical_solver": {
+    "common_grid": [
+      699,
+      1447
+    ],
+    "additional_original_grid_counts": [
+      [
+        96,
+        [
+          1011453,
+          29464,
+          44928,
+          279271,
+          10
+        ]
+      ],
+      [
+        192,
+        [
+          1011453,
+          29464,
+          44928,
+          557095,
+          10
+        ]
+      ]
+    ],
+    "objective": "Minimize the maximum of the true common-grid peak divided by its previous value and the all-grid peak divided by its previous value. Scan both signed eigenvalues on all original grids in every separation. Upper tangent at the current varied world derivatives uses the true quadratic term; the opposite side of the model is the negative linear Gram. Final lines use the true positive and negative eigenvalues, never the affine model alone.",
+    "ray": "All real scalar multiples. One genuine positive Rayleigh quadratic bounds the improving interval; use exact-form quadratic intersections and vertices for a finite signed-support envelope minimum, and full-grid separation to report measured upper and floating lower bounds. A failed direction or finite support budget is not a proof that arbitrary fields cannot improve.",
+    "free_coefficients": "One actual Cartesian clamped full-length spline/harmonic coefficient tensor. Coarse 96 spans, free frequencies 20 then 40; fine 192 spans / 80 modes through the original exact insertion. Physical signed tests, original whole geometry, original all-grid saved-position check and original continuous whole-Gram proof are all applied."
+  },
+  "predecessor_log_identity": {
+    "bytes": 110120,
+    "sha256": "7373daca773eae2d7af67bb1d274c991c160d55114b3093d404c7b999d413f79"
+  },
+  "host_allocation": {
+    "maximum": 6,
+    "max_simultaneous": 1,
+    "continuation": "Native needs chain admits a successor only after the preceding worker explicitly returned a measured different historical parent. A scientific failure or successful optimization terminates allocation. The official independently named Optimize the exact recovered Run137 parent step is counted again for the whole run and attempt.",
+    "first_existing_production": "3f95_strong_material_collar.py --angular-primitive --levels 6144 --out WORK/k617-level6144.json; full 256 quintic spans, 2048 RK4 steps. The exact NPZ is reused unchanged from WORK by the original canonical producer.",
+    "expected_first_collar_sha256": "acd211cb7d54fd40a1237e1271481f502db052852b727b30f79ac382c28052fd",
+    "expected_six_inputs": [
+      "acd211cb7d54fd40a1237e1271481f502db052852b727b30f79ac382c28052fd",
+      "648b98fba148a52242d23a42d2fd5179c25f5287e8e35c45e3f282e130bfea65",
+      "fda33efc09ee618d99e9f6aecde3289344d720e0d015d1bb0288bbd50f9b7bb7",
+      "34ed75bd1bc650377de8a2d646637a17e6217adc627c74fd03cf5ae4b8cfc859",
+      "aee81199e32c4442791e49fbbb3d5e8c45e53207b92d700b00973a5d8bf61e7b",
+      "4fc52b2f4a92dedddfa19cf98fc9f67673baa91afab3e67875cf4967aebb31e7"
+    ],
+    "six_order": [
+      "collar",
+      "port",
+      "frozen",
+      "seed",
+      "core",
+      "overlay"
+    ],
+    "same_process": "One live scientific PID loads the canonical original in this worker, emits its signed material identities, waits for the named physical optimization step and resumes there with its in-memory module patches and original arrays intact. No raw scientific artifacts or inter-worker parent transfers.",
+    "runtime": "Each participating host logs actual Python/NumPy/BLAS library, reported native CPU, full first-collar record and elapsed time. No CPU instruction set is forced. Matching source alone does not qualify a historical field. Each host has 360 minutes; the eligible process has the original 260-minute production clock.",
+    "prior_failed_run": {
+      "run": 46359284378,
+      "job": 141650536700,
+      "source": "984eff5e0a4812fd23eb23845e96b55032a305db",
+      "terminal": {
+        "role": "complete independent original Run138 official terminal",
+        "path": "topics/visible-flex-larger-amplitude/notes/2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json",
+        "name": "2026-11-30-run138-full-grid-spectral-minimax-official-terminal.json",
+        "bytes": 3666,
+        "sha256": "53880eb8e525c1f95bb3bfec1b2802875781b6e506f42769312ceec3606afeda",
+        "git_blob_sha": "f158cee0f5e740374d23d3405fc0e3684bea3f80"
+      },
+      "original_log": {
+        "bytes": 89809,
+        "sha256": "392d1af9b7a29c81383d57c24ebdd2bb5e588045415bd5ead995870937413c50",
+        "git_blob_sha": "17a23e05bd5088150cd1c9b2d222fc7ca9ed8e0f",
+        "lines": 490
+      }
+    },
+    "predecessor_native_receipt": {
+      "git_blob_sha": "8813d01ec6d898aa1adb7f6ba1631364fcba39e1",
+      "bytes": 12130,
+      "sha256": "842526e0cd2de2a68e4376f9ecb26ba90c980b0770fedd6ac955049fb74069a1"
+    },
+    "two_run_array_comparison": {
+      "git_blob_sha": "8793b6bb33109d6de98c3434014158d30a47827e",
+      "bytes": 17799,
+      "sha256": "5fb1f6af997f61cac86e3187d2370b198ecee228902f89d210dc4b0a50e0d350"
+    }
+  }
+}

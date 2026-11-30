@@ -1,0 +1,81 @@
+name: Run139 exact marked parent and full-grid spectral minimax
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-larger-amplitude/computations/run139-exact-parent-spectral-minimax-request.json
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: visible-larger-run139-exact-parent
+  cancel-in-progress: false
+jobs:
+  host1:
+    name: Allocation 1
+    if: github.repository == 'Rogerhu12/math-research-public'
+    uses: ./.github/workflows/visible-larger-run139-same-worker.yml
+    with:
+      slot: 1
+    secrets:
+      main_token: ${{ secrets.MR_TOKEN }}
+  host2:
+    name: Allocation 2
+    needs: host1
+    if: needs.host1.result == 'success' && needs.host1.outputs.different_parent == 'true'
+    uses: ./.github/workflows/visible-larger-run139-same-worker.yml
+    with:
+      slot: 2
+    secrets:
+      main_token: ${{ secrets.MR_TOKEN }}
+  host3:
+    name: Allocation 3
+    needs: host2
+    if: needs.host2.result == 'success' && needs.host2.outputs.different_parent == 'true'
+    uses: ./.github/workflows/visible-larger-run139-same-worker.yml
+    with:
+      slot: 3
+    secrets:
+      main_token: ${{ secrets.MR_TOKEN }}
+  host4:
+    name: Allocation 4
+    needs: host3
+    if: needs.host3.result == 'success' && needs.host3.outputs.different_parent == 'true'
+    uses: ./.github/workflows/visible-larger-run139-same-worker.yml
+    with:
+      slot: 4
+    secrets:
+      main_token: ${{ secrets.MR_TOKEN }}
+  host5:
+    name: Allocation 5
+    needs: host4
+    if: needs.host4.result == 'success' && needs.host4.outputs.different_parent == 'true'
+    uses: ./.github/workflows/visible-larger-run139-same-worker.yml
+    with:
+      slot: 5
+    secrets:
+      main_token: ${{ secrets.MR_TOKEN }}
+  host6:
+    name: Allocation 6
+    needs: host5
+    if: needs.host5.result == 'success' && needs.host5.outputs.different_parent == 'true'
+    uses: ./.github/workflows/visible-larger-run139-same-worker.yml
+    with:
+      slot: 6
+    secrets:
+      main_token: ${{ secrets.MR_TOKEN }}
+  account:
+    if: always()
+    needs: [host1, host2, host3, host4, host5, host6]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: topics/visible-flex-larger-amplitude/scripts/run139_same_worker_handover.py
+      - name: Account for the single real optimizer and all actual parent dispositions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 topics/visible-flex-larger-amplitude/scripts/run139_same_worker_handover.py account
