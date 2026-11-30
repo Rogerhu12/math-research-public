@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **R1553 原相邻分母比的二阶射影 Frobenius 检测及两固定有理类（已证明）**：[R1553](results/R1553-original-adjacent-denominator-ratio-and-two-CM-projective-Frobenius-readouts.md)同一原Q_adj=Ψ_m+/Ψ_m−的2/3/d尺度全定，在每个正ℓ|Z其幂剩余为F^(2S_M)，准确检测M的modp²标量；负位自动可除。两真CM迹差非零且(tM−tA)(tM+tA)=p²(dB²−3b²)，给深度/大小界；ρ≠0时固定Q±之指数乘积=−4(tM−tA)/(3p²)。无小正位、ρ0及等深抵消均保，未排原完幂。
+
 - **R1552 原强迫两行的固定权四源与完整短 p² 卷积（已证明）**：[R1552](results/R1552-original-fixed-weight-four-source-and-full-pre-p-squared-convolution.md)原全标记S_j准确化为同一固定Φ=(E4/s)∫η²的pi槽，actual W=η^(4p)w/b^p在全部满六cusps整且θW=C_pE4/s。两真二元theta格使0<h<p²的全部p倍A_h为整数零，消尽整个读数窗中未定积分槽；固定theta相位、B1端和绝对Frob根保。仍须排S₂≠0且14985S₃=30914S₂。
 
 - **R1546 原纯 normal 的完整非 CM SS 首 p 主部（已证明，末门仍开）**：[R1546](results/R1546-original-pure-normal-supersingular-first-p-principal-parts.md)同一pure格的全部normal逐层先界极，再由N=p−2无纯像及N=p−1/p比例2/1锁T₁的SS二阶/简单极；两物理系数保实际B_s、L_s、θ_s及字面H(B_s(0))/p。正kA、全部Weil/六标记、whole只改V_M与I/pI保，CM/cusp/regular/最后配对未付。
