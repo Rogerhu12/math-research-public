@@ -99,5 +99,5 @@ root于2026-11-30T12:41:02.501727+00:00在公共Actions临时partial sparse clon
 <!--run146-r1155-neutral-rail-cap-and-rim-->146 [实测](notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json) 双README真pull 4de8e90d710d0f885ad1ba7759ed4f30c7dd91a4
 <!--run147-r1155-finite-geometry-signed-sheets-->147 [实测](notes/run147-r1155-finite-geometry-signed-sheets-46418667512-1.json) 双README真pull d295382ff16533d7b1ffe088b40871e00616d779
 <!--run146-r1155-neutral-rail-signed-sheets-->146 [实测](notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json) 双README真pull b0a33965d74234e683f9529ed92ef82d14e6fca7
-<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull efddf32c03952d88acf936bd57c732e5542a6a36
 <!--run147-r1155-finite-geometry-joint-cartesian-->147 [实测](notes/run147-r1155-finite-geometry-joint-cartesian-46418667512-1.json) 双README真pull 3644dfa440f74267993415a7e95c8c1ca1b3b410
+<!--run147-r1155-finite-geometry-cap-and-rim-->147 [实测](notes/run147-r1155-finite-geometry-cap-and-rim-46418667512-1.json) 双README真pull f610fdbaabdc4d92ebdaa76fd718fb776536f1ef
