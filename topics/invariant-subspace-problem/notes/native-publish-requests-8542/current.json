@@ -1,31 +1,43 @@
 {
-  "number": 3965,
-  "message": "ISP 3965: prove full base free seven and fourteen original environments with localized length",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-u-zero-free-seven-fourteen-3965-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-u-zero-free-seven-fourteen-3965-8542.md",
+  "number": 3967,
+  "message": "ISP 3967: register all C37 whole fields fifteen original sources support eight first",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-four-plus-one-C37-all-fields-first-3967-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-four-plus-one-C37-all-fields-first-3967-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2原两端闭，3959 Hline0闭，3963 C37全因子FIRST静备，3964真Schur三头已刊。[3965 u0真free7/14](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)全基syzygy/98原列，旧z后长度≤5/10及同m≤30，0程序；一般R nilpolar新纯稿静核。"
+      "- 外均值5余211/1⁴与rankH5六分拆；3961 e2两端、3959 Hline0闭；3963 C37→[3967全因子FIRST](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)全15/固定S8/全部原重数已登记待返，120s/1GiB。3964Schur、3965u0free14、3966一般R全16迹恢复已刊；新原NP/mean继续。"
     ]
   ],
   "openLines": [
     [
-      "1. rankH4",
-      "1. rankH4余211/1⁴；h0/c0、Xi0/Y0、3961 e2固定原R0/∞整面已闭，一般R另做同K新输入。3962 u0首一α5/20元后，[3965真D全基free7/14与局部长度](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)给(qz,ν1)真实最高权(z²−dα³,α²z)，普遍UFD全syzygy降次/完整初始交叠，真二源q5规则付全基free7，任意非约化基变换保；真qb后free14、七余源全98列精确原模呈示。显式α²双重商/含b四元商仅系数模split，稳定核像给旧z后固定纤维核心≤5/10、同m≤30，不称free5/10或环直积。完整恢复误差/actualunits/所有头零保；新原低式与14元源静备，一般R全16P nilpolar新稿静核，双差七值仍开。"
+      "2. rankH5",
+      "2. rankH5：single5、4+1 q0/p0与3959 Hline0已闭，同图Hline全局unit；3963必要C37全未知x/原重数保。3967[全部QQ因子全15原值固定S8 FIRST](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)源码1532行/55071B、输入472行/20095B全静读，旧成功21842字符数学前缀逐字同且仅为同120秒内新目标必需输入；每域全15 NUM/DEN/模数余商先成，固定0…14与S8，allgcd0或余非零整原分量保。原重数幂差和累计ordinary DAG给最终Kold·c·Fopen·S^(5+8Σm)，不膨胀support/不付7x−4。唯一120s/1GiB/外135待返；3964真实Schur三头保而未添入本源。其它分拆与ISP继续。"
     ]
   ],
-  "indexEntry": "- **完整纯原呈示／u0两个真D值的全基free7、真mean后free14及物理长度界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md)：wt(α,z)=(2,3)时两个实际最高形z²−dα³、α²z互素，全syzygy降最高权证明完整初始理想；第三真实首一q5的两原乘子及三交叠齐全，基1,α,…,α4,z,αz在普遍参数环真自由，任意含幂零基变换保。真qb扩到free14、剩余七原值×14基=98列精确模呈示。显式α²厚度商及含b四元商被z杀，完整Fitting核像给每Artin基旧z后长度≤5L/10L、同m≤30L，不倒新头/范数、不宣称局部化free或整图排空。0数学执行。",
+  "indexEntry": "- **FIRST完整登记／C37全部QQ常数域、十五原来源、固定S8及原重数普通拼合** — [r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md](notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md)：source716b5101/55071B/1532行、input693e4321/20095B/472行完整静读0预执行。已成功必要输入21842字符原数学字节不变并纳同一120秒；一次完整QQ分解，每全域先成15 NUM/DEN和真实模数余商，固定源序gcd/S8，EB降头不借泛域5界，allgcd0/余非零分量整保。实际ΣAi ni+Bf=S8后保原m厚度与全积DAG，最终Kold c Fopen S^(5+8Σm)全15actualDEN回原，不新倒x头。唯一120s/1GiB/外135待实际返回。",
   "logLines": [
-    "3965原稿46d9b884/16762B/480行全文静读，root手核最高权syzygy、真q5两源与完整三交叠、全基free7/14、两厚度商及Fitting长度；final612f7536仅澄清(32)理想与(37)恢复后环，0执行。",
-    "普遍A=QQ[n,β,1/(ndR)]的UFD只用于先证全部初始syzygy，得到真实首一标准基后任意含nil参数环基变换保持free7；不把泛域长度外推成平坦。",
-    "真qb扩free14，七完整余源98列保全部原普通余商，q5商回两真D来源；Nw/ED恢复误差与同m关系/完整H和最高式均另保，不用节点值代替。",
-    "α²双重商及含b四元商仅系数模split，未称环直积分量；z稳定核像给固定纤维核心≤5/10、同m≤30，非free5/10/全基finite。全部未付头及物理unit实际像保，一般u0/ISP仍开。"
+    "3967 source716b510101a05b2673baeaab87d35648fc1484b2/55071B/1532行、input693e4321f60e27658e8d7535446b8021b7287dba/20095B/472行全静读；from flint至旧EOF21842字符精确相同，新tail全部读，无数学/import/AST预执行。",
+    "源SHA256 c81c9a880ea7afa6c352f3db335f9fbea86e0385662fea9e4c1f4a4bcd36cda3；inputSHA256 2700486a66c1e5dcaea22fd7f33b2774bfeaabafd9c16a5cd0f43cfe64a4258c。所有原z度(-1×8,5,6,6,6,8,7,7)自含核；一次全QQfactor/每域全15actualNUM/DEN模数余商/固定S8。",
+    "base ΣAi ni+Bf=S8实际展开后，原m幂差及全积普通DAG保所有模数项；最终Kold c Fopen S^(5+8Σm)，全部15actualDEN回原；不反7x−4、不把allgcd0/余非零的原分量删掉。",
+    "注册唯一 ISP-8542-20261130-four-plus-one-C37-all-fields-fifteen-support-eight-3967-first，120s/1GiB/外135，旧成功prefix只作必要输入。3959头零独立证书不重跑；新Schur不暗添第16来源。结果严格按实际返回续，普通ISP未完。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-full-base-free-seven-fourteen-and-original-localized-length.md",
-      "blob": "612f753612a7216d4391a73f1ac54c8740b22d98"
+      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542.py",
+      "blob": "716b510101a05b2673baeaab87d35648fc1484b2",
+      "sha256": "c81c9a880ea7afa6c352f3db335f9fbea86e0385662fea9e4c1f4a4bcd36cda3"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542-input.md",
+      "blob": "693e4321f60e27658e8d7535446b8021b7287dba",
+      "sha256": "2700486a66c1e5dcaea22fd7f33b2774bfeaabafd9c16a5cd0f43cfe64a4258c"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "r150_unit_four_plus_one_C37_all_fields_fifteen_sources_fixed_support_eight_first_8542",
+    "invocation": "ISP-8542-20261130-four-plus-one-C37-all-fields-fifteen-support-eight-3967-first",
+    "sourceSha256": "c81c9a880ea7afa6c352f3db335f9fbea86e0385662fea9e4c1f4a4bcd36cda3",
+    "inputSha256": "2700486a66c1e5dcaea22fd7f33b2774bfeaabafd9c16a5cd0f43cfe64a4258c"
+  }
 }
