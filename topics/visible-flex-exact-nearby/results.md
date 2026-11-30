@@ -199,3 +199,5 @@
 - [R161：共同128列真实外端及selectedheight输入实付](results/R161-actual-Cayley-outer-and-selected-height-inputs.md)：46365663573/1全149锚，原D/mean/B及物理腰端费用已严核；T界限于明定单调cut插值，真实全体残差/无限反馈仍须支付。
 
 - [R160：真实有限四返回路的subprincipal实增益1](results/R160-unit-subprincipal-transport-on-pinned-four-return.md)：真实两flux消元、半密度实虚符号和同轨倒行给整圈积分零，含纬反射及corner归一；完整cap/Airy/Maslov和余项未由此授予。
+
+- [R164：全无限分数阶能量根迹与正侧DtN](results/R164-complete-fractional-energy-root-traces-and-positive-DtN.md)：真dyadic collar保输运/全mean，odd H1/6与even H−1/6迹、原selected图全射及coercivity已证；未授腰Schur或非线性闭合。

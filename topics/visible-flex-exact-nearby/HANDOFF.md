@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话Astra-exact-e4c2051d-20261130；更新2026-11-30 06:49:32 UTC。
+会话Astra-exact-e4c2051d-20261130；更新2026-11-30 07:06:22 UTC。
 **未达README完成标准；继续真正闭合，不等用户回复。**
 
 ## 已读规则、授权及完整历史
 
-公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查c68c9ae5e37e949d62a93109dee4a5ef4c8add32，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
+公开已部分克隆；最近成功终端pull及两README检查4f1fba1170ef9397485e027a4960d0495e3a1c34。2026-11-30约06:10 UTC执行环境断连；依根规矩8改小文本GitHub接口，最新远端规则检查672d1c153a94f2f26d19e4f125ea669e0aa98600，两README blob仍99c5ad8d06e939e6cfbbab1afdeffa5463f15f18/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，无差异。API检查不冒充本地pull；环境恢复先保本地未推R153、pull --rebase并核diff，消除重复再推。每次pull且至少每小时核规则，变则只读diff立刻遵守，非快进立即重取/重放循环，不force。
 私库终端根核至7a07832a48d7e75ace2736e62503a247d5454519，06:39 UTC API核e43d24327fac3340f1811c6a63b1a4831275bb51根无变；QUEUE认领提交55170193ecd37366867d3c54dd0566f38c55d5ff，本会话/2026-11-30进行中。子代理显式gpt-6.2-astra/ultra。令牌仅临时CLI，未入文件。
 [接手前全部H/open/log及递归历史](https://github.com/Rogerhu12/math-research-public/tree/0ad3c0a3713b95c86c88c76a7a90982a867481ad/topics/visible-flex-exact-nearby)与[R152后的完整H](https://github.com/Rogerhu12/math-research-public/blob/4a20656dbf607f701cb545f44ed784051455af57/topics/visible-flex-exact-nearby/HANDOFF.md)保全部旧球/域/单位/mean/ports/SHA、失败/lost/unknown及未付义务。此摘要不撤任何原条件。旧成功科学目标不重跑；宽界false不称奇异。接手topic199729910B，上限200000000B；H<10000B/open<30000B/MD<100000B，只入源/参数/run/SHA，不入可重算输出。
 
@@ -29,19 +29,16 @@ R151/R159：新charged域893A0+80角导A0+4500mean≤8e−4、端A3≤9e−10、
 
 R158：真全even cut含mean≤2e18F+2.5e10B，原selectedheight整次回授≤.22e9·2^-31223222(T+2e18F+2.5e10B)，不再留未知纠正cut门；T仍须同trial实付，原height→腰8.4e−7只计一次。
 
+R164：全无限真root u H1/6≤498E+.088F、v H−1/6≤253E+.0029F；高j≥97各168E/171E。原selected图自然H−1/6→H1/6全射/coercive，逆<128160；同真实端/mean/height的energy完成，不是腰Schur。
+
 ## 实际输入、已成与待成接收
 
-TC46254962745/1原7724已全收，TC96BLOCK只排除旧预算。
-ASQ25-FIX46259882161/1全4/4；ASQ25TIGHT三source joint Θ/recovered误差.000153534/.000298970、strict真投影.00142558/.00128068、两mean各.000037836，非96逆。
-ASQ28新46269908633/1三目标全收，5192B SHA5ac93d5d0b4c808f586cae098b48ad8eff9e3a1cb56c44ce4e50dbb574d009ff；全right1.19939778668e259，below5.5=false，高bands34.18969/12.34783、∞.015。旧失败/unknown保，不可选重跑；若改输入/证明须新目标。
-FIVENEG46272639401/1 job141376746709全log已取35156047B SHA7d124b14104cd3b53e99cdc375eef57bf9741679175e3b97647bf8896678059d；R154全3073格、193×5终端与∞误差已验；真PN最小奇异>.6707159、全N>.6708411、det>0，K=QN(PN)⁻¹<.072028，∥Q−KP∥<1.002591，b腰∈(.73524916,.73524954)。正selected根约束仍须同解，非自由删行。
-CAYLEY46280968498/1 job141402811425全log134785385B SHA00c4068ff226a8995d83f4bc13f34541e488887ab8ecb53966ae6366450ab114；R155全部541组/103630848B共同proposal全收并有理核；W最小奇异>.0000168085、S>.00013648315，bS>.00010034912；四块各≤8e−6可保有效finite Schur，但该实际误差尚未付。96even/32真v−M1/3u、四cross/mean/全正负/根区间保；finite proposal不授真DF/Robin/selectedheight/全high或原96 Schur。旧CPU/Box两失败仍0 complete proposal。R161新cap46365663573/1 job141670654540已真success：149整锚，D<3.786e−13/mean<1.453e−17/B<1.012e−12/物理腰端<3.281e−14；选定单调cut七次插值T<9.960383，其完整F仍待。
-PRIMITIVE46278338016/1及audit46281118771/1全4656 signed矩/修正/双链已收；actual97b8432e4bfc81e07ed1ceabbfd07ea86e20d1e2332f5de32b72459ce9141f3f。cellbubble A1<1.859821e−9/A3<5.487866e−8/端0，余L2∈(1.372586e−10,8.435839e−8)；第一mode signed积分严格负，g_b≠0。两全segment桥旧球失败保，非exact。
-NATIVE14 donor46278486505/1及audit46279841657/1全收；本会话原positive13 native/MATRIX4650/mask均整SHA恢复，全部bytes/身份见原H与R154–R156，只恢复原输入、不重算science。
-
-root-tent46367403479/1在新数学前拒原JSONL重编码SHA（0 trace），现改逐原gzip组保原bytes并复核whole；原mask/Gram/native身份不改。修复首算及新4656×4650实际J(g_b)目标并行发布，数值待收。
-
-新双侧anchor-volume已发：正末15格、负末33格全部128列，八原锚七次trial，真family/mean及>128至320泄漏逐格有向后验；数值未收，不先填门。
+[本次压缩前完整H](https://github.com/Rogerhu12/math-research-public/blob/672d1c153a94f2f26d19e4f125ea669e0aa98600/topics/visible-flex-exact-nearby/HANDOFF.md)保全部逐字receipt、SHA、失败及未付义务。
+TC46254962745/1、ASQ25-FIX46259882161/1已全收；全部旧false/unknown及原域保前页。ASQ28新46269908633/1三目标全收，whole1.1994e259、below5.5=false，高bands34.18969/12.34783、∞.015；不称奇异，禁止旧目标重跑。
+R154/FIVENEG46272639401/1全3073格/193×5 signed终端及∞误差已核：PN>.6707159、K<.072028、∥Q−KP∥<1.002591，b腰∈(.73524916,.73524954)；原正selected约束仍在。R155/CAYLEY46280968498/1全541数组/103630848B：W>.0000168085、S>.00013648315、bS>.00010034912；四块各≤8e−6的有效误差仍未付，96even/32真v−M1/3u、四cross、mean、∞反馈均保。全部整log SHA及有理核见两proof。
+R161 cap46365663573/1实收149整锚：D<3.786e−13/mean<1.453e−17/B<1.012e−12/物理腰端<3.281e−14。T<9.960383仅指定单调cut七次插值，统一Lagrange另付。新双侧anchor-volume正末15格/负末33格的全128列、mean/至320泄漏后验正在收；真根双侧后验继续。
+PRIMITIVE46278338016/1及audit46281118771/1全4656矩/修正/双链已收，actual97b8432e4bfc81e07ed1ceabbfd07ea86e20d1e2332f5de32b72459ce9141f3f；cellbubble A1<1.859821e−9/A3<5.487866e−8/端0，余L2∈(1.372586e−10,8.435839e−8)，g_b≠0，两旧segment桥false保。全部native/Gram/mask整SHA按原文件恢复，不重旧science。
+root-tent46367403479/1因JSON整数键重编码拒输入（0 trace）；保原gzip bytes修复后新46369130859/1已成功，实际charged source46369130852/1亦成功；完整新界逐条审入，不把特定g_b费挪给128列。
 
 ## 独立有限模板路线
 
