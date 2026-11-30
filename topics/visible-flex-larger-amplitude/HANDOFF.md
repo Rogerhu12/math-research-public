@@ -147,8 +147,8 @@ root于2026-11-30T17:13:23.811042+00:00在公共Actions临时partial sparse clon
 - **R1198。** R1198一次新g由真预弯凹腰固定，r_t≤r0使每条材料路径非扩张，完整径/mixed与四整个平带及两帽/returns exact；同场reach≥1.10/D0<10.76/held>2.24/闭握>4.42/E3。唯全角行未付，整体面积下降>42、A0<270排当前像任标号eps≤.15。完整6860B显式源同刊，尚未运行。
 
 - **R1200。** R1200用真空间geodesic曲率弦不等式排R1198原指定quarter端姿的R=.92厚填充，非仅平面障碍。另同g新闭short场有真实非刚全腰圈和两弯曲完整帽、全混合收缩与小固定δ整1.09管/held>2.32/握>2.8/E3；帽间真实路线少>2.2使当前像任保marks重标eps>.36，整g未付。
-<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull f3e76988f02b915fb4002043331979a6e71bd398
 <!--run151-r1165-geometry-bundle-signed-sheets-->151 [实测](notes/run151-r1165-geometry-bundle-signed-sheets-46468074047-1.json) 双README真pull 82c31b89d7b5c9602c90171a5b1b20fc096d4a93
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull cbd584865bd0d31db94a59ce77b7e58c53b56041
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull 85502aa060da74eb3483d7dfbc76c5d5c175a221
 <!--run148-r1165-full-cartesian-signed-sheets-->148 [实测](notes/run148-r1165-full-cartesian-signed-sheets-46428978826-1.json) 双README真pull 919f035937c73cc38baccced3ffdd57cf387dc4f
+<!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull 8af62bdd42a489b7974f781f58a471e840d9dec2
