@@ -24,7 +24,7 @@ $\delta_{\rm mat}=\max_t\min_{A\in E(3)}\max_{p\in M}|F_t(p)-AF_0(p)|$，E(3)含
 
 同800ba02b…e89bb、96片turn、中央弧长6/5。旧H21/H22来源、费用/拒因在open，不重做。
 H23/H24为同48各自独立49（官档15412154533/15421020005），H25为0/6仍H23真49；完整note沿open，不能合步/平均异点误差。
-[H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051真4/40，官档15420469364；费用/完整hash见note。独η.738491/κτ1.613903/球−.0600161/有限材料比.129347，全幅约.40因κτ>32拒；δE条件沿note。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)十源接此真53：法向相r=B+iC、闭环spin/向量期/真端债独列；宽S5肩只借被拒大幅试的两帽SE3，重建全肩，字面开尾二jet同体另测。H27由两个真49同点六迹另成体。
+[H26真53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md) run46506957051真4/40，官档15420469364；费用/完整hash见note。独η.738491/κτ1.613903/球−.0600161/有限材料比.129347，全幅约.40因κτ>32拒；δE条件沿note。[H28逆Gauss切相](results/R935-recovering-the-tangent-phase-of-a-prescribed-Gauss-map.md)已[真8/122至61](notes/2026-11-30-r935-eight-spatial-updates-from-the-measured-gauss-normal-and-tangent-phase.md)：run46512167374/官档15424541033，独η.2608024/κτ2.77759/球−.04138573/有限材料比.08401417。另两工作大幅修复比.3072/.3091但κτ25.60/15.62被拒，供独立真大幅修形锚，不与61合计。
 Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE不替有限六迹。[两圈/真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)已修原box装不下当前凸腰。[双O3有限宏幅凸门](results/R935-finite-material-displacement-constraints-for-both-rigid-motion-components.md)对全部旋转/反射舍非负平方、两4×4PSD并随真实初D；坏幅锚只供坐标。全同g/reach/材料幅仍开。
 
 [H27共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[实返真52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：run46511175521，3/19、772unit/201616848263ns，官档15423102728。独η.65045994/κτ1.569396/球−.06348672，有限材料/采样D=.10790278；.46物理步η.5788但κτ25.76而拒。H24只供方向，H26真53另支。[有限曲率锥](results/R935-finite-cartesian-curvature-with-the-measured-tangent-plane.md)五源接此真52；旧框角锥/仿射新g下界、全方向2×2锥与真坏点，18轮完整物理重分离，slack不冒资格。
@@ -32,7 +32,7 @@ Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE
 ## R940B：真初g的首个空间弧及原两g支
 
 旧原B/真F0 g*两相移支分别加2/1，官档15411849296；整壳弯曲run46499257699零新增，原104角侵球对保留，细节在[B/C返回](notes/2026-11-30-r940b-whole-body-bends-and-r940c19-material-label-comparison.md)。
-[静止g*首步](notes/2026-11-30-r940b-first-nonconstant-quadratic-path-from-the-stationary-metric.md) run46506474077为独立1空间0图，官档15421001792；费用/hash见note。整时浮点η.00418056、κτ.875195、球3.14e−15，有限材料比仅.000329879。
+静止g*首步run46506474077/官档15421001792为独立1空间0图，完整费用/范围沿open原note；当前真后继如下。
 [二次空间场](results/R940B-a-quadratic-spatial-departure-from-the-stationary-B11-metric.md)已给有限η位移界，固定段数不能宏幅收敛；[四段真1+1](notes/R940B11-the-real-return-from-four-refinable-spatial-time-sections.md)run46511613293/官档15423367684：新1空间0图，136角η.00669604，有限材料比.000808。后继[两非交换材料率](results/R940B-two-noncommuting-material-frame-rates-and-one-physical-position-at-every-time.md)三源[真实零新增](notes/R940B11-the-two-noncommuting-frame-rates-on-the-real-four-section-motion.md)run46514037929/官档15425130058；两有限厚度过的未接受支η.01863/.07439、材料下.04226/.08127可各自修形，原1+1不加步，g*独立。
 
 ## R940C：固定C的完整19体
@@ -49,10 +49,8 @@ Gauss初领/两帽独轴/自由体速度完整范围沿open原结果；理想ODE
 [两U多轮实际返回](notes/2026-11-30-r938-two-multisweep-returns-on-the-original-and-wider-turned-back-spheres.md)46505863929：原181/843，官档15421567111；末工作η.58177、独η.817197/κτ14.82674。宽202/848，官档15422021344；独η.935653/κτ2.49909，全观测κτ2.593768(t=.67)。原/宽费用数组独立，仍0全门。六源分别接真181/202，加局部Gauss/三协变Hessian、真坏点两半径邻域，释放见证共同运动和尾点；2训练/1试验/1新独网，原g不变。
 [弱初gε](results/R938-a-weak-initial-bend-with-one-direction-of-strain-on-the-complete-turned-back-sphere.md)是另选初Fε、ε1/4096，Dε<2.696、解析幅≥.824；新g仅du²余项。[截面刚性/有限原函数](results/R938-rigid-labelled-cross-sections-and-the-polynomial-velocity-on-the-weakly-bent-sphere.md)要求释放截面形状；P38/128Gauss同一位置六迹，binary另测。[弱g真153](notes/2026-11-30-r938-153-spatial-changes-and-an-independent-curvature-peak-on-the-weak-sphere.md)run46509300350/官档15422437212，153/612、466784648034ns，独η1.720237/κτ25.999562，0全门。[层剪切与二导](results/R938-uniform-shear-and-ramp-independent-second-derivatives-on-the-weak-sphere.md)八源接真153，nested/shear/真实旋层三种加donor修正/全XYZ；原λ4谱系独立。[嵌套转层/水平弧反标](results/R938-nested-turning-curves-preserve-the-entire-upper-cap-and-the-lower-material-witness.md)解析全嵌入、上盖exact、材料幅≥.824及独立δE；反标族marks会动，不能继承母族marks处exact metric，剩混/径误差由完整XYZ消。
 
-[闭体单谐/固定物质生成元刚性](results/R940B-one-temporal-Fourier-harmonic-on-a-closed-isometric-surface.md)已证任意闭定向拓扑；追加五整面、reach≥cD和宏幅固定时的定性Gram正隙，无1e−6数值，不排非交换变率/非线性复合。
-
-[固定一个全局材料坐标的刚性/定性正隙](results/R938-a-closed-isometric-path-preserving-one-labelled-cartesian-coordinate-is-rigid.md)已证；无1e−6定量，完整XYZ继续。
+单谐/固定生成元、固定单Cartesian材料坐标的精确刚性及定性正隙已刊[结果索引](results-2026-11-30-continuation.md)；无1e−6数值，未排当前非交换/高谐波/全XYZ。
 
 ## 持续工作
 
-尚无合格闭族。全3Gram、两谱、全序两号法球、共同真实初D、同标签两手性δmat及独立δE须属于同一全时实体。有限采样不冒连续结论。每条结论实际push，每次pull全部轮次核README，私QUEUE进行中；完成前持续接下一项。
+尚无合格闭族；全3Gram/两谱/全序两号球/真实初D/两手性材料幅/独立δE须同一全时实体，有限样本非连续证明。继续逐结论CLI推送及每pull规则检查，QUEUE进行中。
