@@ -224,3 +224,6 @@
 - [R938 同g光滑高瓣与完整曲面位移](results/R938-a-smooth-angular-lobe-with-a-full-surface-displacement-test.md)：五组完整嵌入种子/D<4；真实源与整对面6/5距离的有向检验，reach和等距另须解决。
 
 - [R940B 单固定握盘、自由倾轴盲帽与长弯袖](results/R940B-a-tilted-moving-blind-cap-and-a-one-tenth-reach-sleeve.md)：新闭种子的全时.1D reach/宏动/H/刚体商正证明，原圆管及固定两圈的误差障碍另列；98真实自由参数保持新g继续解。
+
+- [R935 新真弧长径向g与三维端点矩](results/R935-a-retimed-waist-and-three-spatial-endpoint-moments.md)：全材料接齐、归一单位切场正定三矩及共同C²有限空间表，余F/G和全物理条件继续解。
+- [R935 固定向量Laplacian及有限容差曲率测度](results/R935-the-fixed-vector-Laplacian-and-a-finite-tolerance-curvature-measure.md)：精确必要范数锥、真实切向分量及η误差的弱积分界，计算行仍为有限量。

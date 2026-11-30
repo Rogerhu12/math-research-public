@@ -50,24 +50,25 @@ def grid(F,row,level):
     return SimpleNamespace(y=y,p=p,id=[level,n,k,j,offset],order=4)
 
 
-def merit(rows,weights):
-    z=np.array([max(0.,r[0]) for r in (rows['peak'][k] for k in KINDS)])
+def merit(rows,weights,kinds=KINDS):
+    z=np.array([max(0.,r[0]) for r in (rows['peak'][k] for k in kinds)])
     return float(np.dot(weights,z)+.08*np.dot(weights,z*z))
 
 
 def row_summary(rows):
-    return dict(eta=rows['peak']['metric'][0],curvature_ratio=1+rows['peak']['curvature'][0],
+    extra={k:rows['peak'][k][0] for k in ('laplace','tangent','weak') if k in rows['peak']}
+    return dict(**extra,eta=rows['peak']['metric'][0],curvature_ratio=1+rows['peak']['curvature'][0],
                 squared_ball_margin=-rows['peak']['ball'][0]*(.1*rows['D'])**2,
                 pi_separation=rows['peak']['macro'][1]['distance'],D=rows['D'],seam=rows['seam'],
                 collisions=rows['duplicates'])
 
 
-def solve_step(rows,n,weights,radius,regularize):
+def solve_step(rows,n,weights,radius,regularize,kinds=KINDS):
     # Five epigraphs keep every signed row. L1 controls favor smooth, small actual displacements.
-    m=len(KINDS);obj=np.r_[np.zeros(n),weights,np.full(n,regularize/n)]
+    m=len(kinds);obj=np.r_[np.zeros(n),weights,np.full(n,regularize/n)]
     matrix=np.zeros((len(rows)+2*n,2*n+m));rhs=np.zeros(len(matrix))
     for i,(key,value,grad) in enumerate(rows):
-        matrix[i,:n]=grad;matrix[i,n+KINDS.index(key)]=-1.;rhs[i]=-value
+        matrix[i,:n]=grad;matrix[i,n+kinds.index(key)]=-1.;rhs[i]=-value
     for k in range(n):
         i=len(rows)+2*k
         matrix[i,k]=1.;matrix[i+1,k]=-1.;matrix[i:i+2,n+m+k]=-1.
@@ -79,22 +80,28 @@ def solve_step(rows,n,weights,radius,regularize):
     return lp.x[:n],meta
 
 
-def run(cfg,archive,out):
+def run(cfg,archive,out,*,inherited=None,evaluator=evaluate,kinds=KINDS,initial_probe=None):
     out.mkdir(parents=True,exist_ok=True);book=PublicRun(cfg['seconds'],cfg['cache_mb'])
-    F=Material(book,cfg['panels']);prior,intrinsic=original(archive,F,cfg)
+    F=Material(book,cfg['panels']);B=WholeBasis(cfg['interior_knots'])
+    if F.tag()[1]!=cfg['material_sha256']:raise ValueError('unexpected frozen material identity')
+    if inherited is None:
+        prior,intrinsic=original(archive,F,cfg);q=np.zeros(B.count)
+    else:
+        prior,intrinsic,q=inherited(archive,F,B,cfg)
     rules=dict(active_per_group=cfg['active_per_group'],diameter_upper=float(Fraction(intrinsic['ten_over_rootK_upper'])))
-    B=WholeBasis(cfg['interior_knots']);q=np.zeros(B.count);S=SpatialSurface(F,B,q)
+    rules.update(cfg.get('extra_rows',{}))
+    S=SpatialSurface(F,B,q)
     # Initial(F,old,0).orbit returns F.orbit literally. The original waist shift times zero is zero.
     # This independent direct branch needs its new grids and Cartesian derivatives, not old G43 archives.
     state=dict(material=F.tag(),descriptor=F.desc,prior=prior,intrinsic=intrinsic,
-               controls=B.description,q=q.tolist(),steps=[],operators=[],accepted=[],checks=[],
+               controls=B.description,initial_q=q.tolist(),initial_scene=sha(raw(S.tag())),q=q.tolist(),steps=[],operators=[],accepted=[],checks=[],
                whole_qualification=False,continuous_geometry_certified=False)
     def save():
         state['calls']=dict(book.calls);state['costs']=dict(book.work);put(out/'summary.json',state)
     final_limit=book.limit;book.limit-=cfg['terminal_reserve']
     def one(X,g,ph,deriv):
         return book.unit('actual complete finite shell and active Cartesian rows' if deriv else 'actual complete finite shell without derivatives',
-                         [X.tag(),g.id,list(ph),rules],lambda:evaluate(X,g,ph,rules,derivatives=deriv))
+                         [X.tag(),g.id,list(ph),rules],lambda:evaluator(X,g,ph,rules,derivatives=deriv))
     def report_hold():
         g=grid(F,cfg['holdout'],'independent');ph=np.pi*np.asarray(cfg['holdout_phases'])
         row,_=one(S,g,ph,False);snapshots=[]
@@ -107,12 +114,20 @@ def run(cfg,archive,out):
         return g
     save()
     try:
+        if initial_probe is not None:
+            sg=grid(F,cfg['levels'][0]['grids'][0],'jacobian')
+            checks=book.unit('two independent signed checks of the integral and fixed-Laplacian derivatives',
+                             [S.tag(),sg.id,rules,cfg['jacobian_step']],lambda:initial_probe(S,cfg,sg))
+            state['initial_derivative_checks']=checks;save()
+            print('FIXED_METRIC_VECTOR_AND_WEAK_FD',checks,flush=True)
+            if max(v['maximum'] for c in checks for v in c['groups'].values())>cfg['jacobian_tolerance']:
+                raise ArithmeticError('complete vector-Laplacian or integral derivative verification failed')
         for level,group in enumerate(cfg['levels']):
             train=[grid(F,x,level) for x in group['grids']];ph=np.pi*np.asarray(group['phases'])
             for it in range(group['iterations']):
                 values=[one(S,g,ph,True) for g in train]
                 base=[x[0] for x in values];allrows=[v for x in values for v in x[1]]
-                score0=[merit(x,cfg['merit']) for x in base]
+                score0=[merit(x,cfg['merit'],kinds) for x in base]
                 event=dict(level=level,it=it,q=q.tolist(),active=len(allrows),base=base,directions=[])
                 state['operators'].append(event);save()
                 print('ACTUAL_DIRECT_SPATIAL_CENTER',level,it,[row_summary(x) for x in base],flush=True)
@@ -120,7 +135,7 @@ def run(cfg,archive,out):
                 for number,weights in enumerate(group['objectives']):
                     d,info=book.unit('bounded whole-bridge spline LP with five physical epigraphs',
                         [S.tag(),[g.id for g in train],list(ph),weights,group['trust'],cfg['regularize']],
-                        lambda:solve_step(allrows,B.count,weights,group['trust'],cfg['regularize']))
+                        lambda:solve_step(allrows,B.count,weights,group['trust'],cfg['regularize'],kinds))
                     event['directions'].append(dict(index=number,lp=info,step=None if d is None else d.tolist()));save()
                     if d is None or np.max(abs(d))<1e-12:continue
                     # Fixed-label Cartesian jet replay on an interior and a hard sample; includes both phase signs.
@@ -136,7 +151,7 @@ def run(cfg,archive,out):
                         trial=SpatialSurface(F,B,q+factor*d)
                         try:
                             actual=[one(trial,g,ph,False)[0] for g in train]
-                            scores=[merit(x,cfg['merit']) for x in actual]
+                            scores=[merit(x,cfg['merit'],kinds) for x in actual]
                             ok=(all(x['duplicates']==0 and x['seam']<cfg['seam_limit'] and all(v==2 for v in x['topology']) for x in actual)
                                 and all(s<t-cfg['minimum_decrease'] for s,t in zip(scores,score0,strict=True)))
                             item=dict(level=level,it=it,method=number,factor=factor,actual=[row_summary(x) for x in actual],

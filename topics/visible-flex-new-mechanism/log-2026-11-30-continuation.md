@@ -355,3 +355,9 @@ On the finer mesh the curvature maximum was at $(s,\phi)=(3.640625,7\pi/4)$. The
 R940B的完整新种子已证全时闭C²嵌入、reach≥1.13、D<11.25、H径2.26、δhold>3.42及严格δE；同一近柱但非平g身份R940B-tilted-blind-cap-mildly-nonflat-fixed-cylinder-v1。原圆管内短路使η>1/2，保原两管圈还受>7.67对<7.09端距约束，正文明确只为起点障碍。新98真参数首算visible-r940b-actual-free-blind-cap-and-deformable-rims.yml已提交：独立下帽6刚位姿、两接圈30真物理场、非圆全袖30场及两正登记30场/脊线2项，只有上握盘钳住；三材料网/13相/真曲率两序球/整D/π支撑逐次重测。大幅真实新形不沿用原seed连续证，未返回不预报接受。旧R937主44/独立43只保历史。
 
 完整源码三件map bd16029206fcacf28c8a10db21cb3b120d677b37，数学最终blob 6e6a7d5110f3ef7f013377e91a93e69671bcfe92。原短路与端距只排实际原圆管/原两圈固定类；没有把这个seed说成近等距。
+
+## 2026-11-30｜R935 新完整真弧长g、三维端点矩与全壳真实求解
+
+H5新完整材料已提交：中央D(s)=R0+dS5(s/(6/5))、真正钟/共享96片turn两jet及浅帽，源/参数冻结为新ID。三维单位切场的三个端点矩有完整局部正定根构造，实际径角表给共同C²空间曲面与真实六迹；两横Gram和全reach仍需解。visible-r935-retimed-waist-and-three-endpoint-moments.yml从H3真实七步只取空间q，新g接受从0计；两训练网/新留出、三Gram/κ/两序球/初态D/π整像和固定Laplacian、有限η曲率测度行一并重算，64新材料有理胞纳真实独占计费。
+
+子代理最终八件map d35a6944b6cf5b0ee189bcde067563d5852352d7，根在实际entry 775d58de8cdd743da86aed19f038dc4018b2e54f 把64新材料分数胞包进已有PublicRun独占账，数学/参数未改。原map f1c305…的import裸逗号在发布前修正，未运行，不计虚构科学。附完整固定Laplacian/有限η测度证明dc6253b18f56a120fa35b0bca1614e8b10e6a4c5。所有实接受/失败/独立网/新g descriptor由新公开run输出，未返回不预报数值。
