@@ -44,7 +44,7 @@ jobs:
           mkdir "$RUNNER_TEMP/toroidal-true-frozen"
           git archive 41ece2da3582003af3ae0e95dc9f68c4fe2c63e8 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-true-frozen"
           mkdir "$RUNNER_TEMP/toroidal-seven-frozen"
-          git archive 73fd80430a1617ea46a9e258acf244d61382a8b6 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-seven-frozen"
+          git archive 6db3072e7d14b8c7fea6f8dd0ab50155378ab0c0 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-seven-frozen"
           mkdir "$RUNNER_TEMP/toroidal-original"
           git archive 66b39787205ac2f17f7c48d1939b286f95d42bf0 "$topic" | tar -xC "$RUNNER_TEMP/toroidal-original"
       - name: Pull private main and check its current rules
