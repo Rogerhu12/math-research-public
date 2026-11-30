@@ -1,4 +1,5 @@
-Actual restart after run46526769290/job142229755154.
-The six-chart physical differential fixture passed: 24 metric functionals, maximum 9.60968271103424e-11; 24 curvature functionals, maximum 2.371518847184978e-10.
-Failure was git add of a new bounded summary outside the sparse checkout cone, before the shoulder producer.
-Use explicit git add --sparse. Mathematical sources unchanged.
+Continue after actual run46527284071/job142231549820.
+The actual 128-span producer accepted 18 steps: e9b72297513cfec2e04028d79495dca6d7f9905689cb616eeea977bc42ebe0de; this is a fresh physical parent, not registered93a.
+Fix wrapper argparse allow_abbrev=False so downstream --parent remains a file path. Run nine actual parser-routing checks before producing fields.
+Then continue the complete physical curvature-coupled 48/13/5 and 96/17/7 problems, observing every actually accepted field independently.
+2026-11-30 22:49 UTC
