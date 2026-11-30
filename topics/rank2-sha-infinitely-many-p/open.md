@@ -87,3 +87,5 @@ R1082（已证明）：在原Φ同一晶体框，两个真实结构CM点的w±=(
 R1082（已证明）：原Y²=−685p、Y′²=−5p碰撞给Z=YY′/p整、j²≡97 mod128及|j|<59，只有±15/±49；−2在p分裂排±15，只余Gaussian Z=±49±32i。每轨奇split处唯一、p两标、2共同公寓长8含8个定向32段；真type-II/137权使两轨同加，完整对角绝对值3136。该raw单位尚非h1投影。 [完整证明](results/R1082-the-full-two-packet-gaussian-diagonal.md)。
 
 R1084（已证明）：原Q=UsUtZ/n与纯轴g=yv1的完整C0 t-bottom同单位X2标，故P=(Q−cg)/y是同U真点，NsP=−cn g/y、xP=nZ/y²。n∈y^(p−1)使其底s-fixed并唯一下降K；usual时全Sha平面、R1点gauges及真unit pairing只留Xi，两个标均由真mixed点供应，可再除。否则留下实际R0/R1奇异WC类；不认作Sha。 [完整证明](results/R1084-the-original-mixed-two-axis-division-and-fixed-bottom.md)。
+
+R1082（已证明）：同一ell可同时inert K/Lp/L0且保两节点所有旧标在degree-p^b商split；p′Frobenius lift平方在F(μp^b)上的radical子域恒等，不必固定E[p]。下一圆分p层核central，而固定全部radicands的a≠1 cyclotomic元对旧Kummer核作用a，排其共同central商；故独立令ell=−1+p^b modp^(b+1)。17新radical的总ram独立亦保。 [完整证明](results/R1082-common-original-auxiliary-frobenius-and-exact-depth.md)。

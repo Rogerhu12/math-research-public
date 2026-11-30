@@ -17,7 +17,7 @@
 原生工作树/dev/shm/rank2-{public,private}-worktree-20261130-1757，blob:none/单main/depth1024/cone+sparse-index，不再截浅。
 执行状态：18:36原division/CM结论b62465ccaafc414815bbcc2f897f5b9dde5bfe44已真推；之后exec-server transport disconnected且45s恢复超时，18:45重试No usable execution environment。此后不能执行新pull，研究继续并按根8保存小文本。
 最近失败pull尝试：2026-11-30 18:48:49 UTC，两库均No usable execution environment，不计成功pull。首次API ref更新报错后回读确认未写入且main前移，已立即尝试上述pull；后续沿新main作非force小文本提交。
-本次API只读快照（**非pull**）：公开05b9f2c86d9a6060b18e5c913b5caa09c244f9ce、私库7f4ede201ad4d4d89acb8911577ff7c79c5053ac，2026-11-30 19:01:30 UTC；四README未变，QUEUE保持。恢复后立即补两库pull/README差异。
+本次API只读快照（**非pull**）：公开4b0cb40071cba3db46dc028f30ee9a12e364c761、私库1a1daeec4de4df5346b9d585ec0404178aa08258，2026-11-30 19:05:40 UTC；四README未变，QUEUE保持。恢复后立即补两库pull/README差异。
 
 ## E137：同一原完整系数非零
 
@@ -27,7 +27,7 @@
 [真改源](results/R1082-fixed-dyadic-and137-translation-in-the-original-theta-product.md)H^M=G_L(Mz)G_K(z)、M=8·137²；未平移2/137 old源恒零已关。两倒置杀常数/一次/混合二次，只剩原纯轴。[纯L未平方比较](results/R1082-the-marked-original-pure-l-axis-and-its-two-integral-periods.md)付4·16全proper重数、2⁴端与−1/ell全邻域、真137测试；原bare二格仍欠。
 [固定原K包](results/R1082-the-original-split-trace-and-one-fixed-unweighted-k-packet.md)保19/p全s−1 Fourier、2/137真标，四proper类杀两类余两类同Artin，bare=2Σ全部ell+1个h_K(z_*g_u)[rec u]，K/h/z_*固定且h_K(z_*)=0。
 [原反射](results/R1082-unramified-usual-descent-and-the-fixed-row-reflection.md)：未分歧usual下降真由Néron/formal norm满；2/3Artin自动0，余旧标不丢；j0²−2的137/2真符号皆+，u↦d/u，整居中原二阶Σh log²。
-[固定tame读取](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)：只选一次p0，G*=θ_K(φ0′)，原order-p^b商且ell同时inert K/Lp/L0；全部137Gauss/tame迹给C*aellP0*=χ137(ell)(F̃ell³−F̃ell) modp，P1*=0、P2*=−ellP0*。companion固定unit。**仍欠原Θ完整二阶非零。** 17全off-apartment companion非零及全局µ-character Bockstein稿继续；不从companion代bare。
+[固定tame读取](results/R1082-one-fixed-tame-node-and-the-original-two-fourier-coefficients.md)：只选一次p0，G*=θ_K(φ0′)，原order-p^b商且ell同时inert K/Lp/L0；全部137Gauss/tame迹给C*aellP0*=χ137(ell)(F̃ell³−F̃ell) modp，P1*=0、P2*=−ellP0*。companion固定unit。[共同aux精确层](results/R1082-common-original-auxiliary-frobenius-and-exact-depth.md)另付下一圆分层与旧Kummer disjoint，能令v_p(ell+1)=b且全旧标split；不改前述quotient证明。**仍欠原Θ完整二阶非零。** 17全off-apartment companion非零及全局µ-character Bockstein稿继续；不从companion代bare。
 
 **proper原相对首差。** bad⇒B_(p−4)=0；[原三权](results/R1082-integral-fixed-weight-components-before-division-by-p2.md)真d0=0,d1/d2各p²、u_r²=137^r d_r/c_r°，c_r°=(−1)^rCp。[共同K_*](results/R1082-one-physical-mixed-matrix-coefficient-for-both-original-squares.md)保同φ的l1/137、D−3全包，H_*unit、−411恒定0，真全部路径mid=1+p r(r+1)bc/ad，(d2+3d1)/p²=24Cp(K*/H*)²。
 [全短权](results/R1082-the-common-mod-p2-representation-in-all-original-short-weights.md)1≤r≤p−2仍同K_*，reciprocal归一GQ modp²同构；Dickson²首格消。[两三边CM环](results/R1082-two-original-length-three-cm-cycles-at137.md)保−411六类、137全型/2/p取向/质量；Tunnell a411=4，两半同unit；K*≠0恰S+/S−≢1 modp²。T3/7仍同差。
