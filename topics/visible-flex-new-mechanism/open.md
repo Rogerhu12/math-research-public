@@ -28,6 +28,8 @@ H16本次提交：仅接真42/15387458588，以容量根实际移两帽，先对
 
 **R940C：固定宽帽/收腰g，当前首选为独立倾圈链。** [最新5空间0图](notes/R940C-the-controlled-meridian-and-three-further-noncircular-spatial-steps.md) run46443983025/job141936285289在原1步非圆体上加完整母线控制/末端水平.45及3全域场（.105/.022/.049），新增4步/79129453412ns；官档15391666075/62654B/SHA7bbc7f6a…。末83×199独立η.15651422（峰tube .5548780488/4.278880768），全部旧/工作网η≤.15651802；89角实体D9.967035793/held3.319686611=.33306659D/κτ.96545963/双序全yaw有限球4.44e−16/partner+.57039137。有限几何均过，连续reach及同g精度未成。上肩真曲率峰(.525,0)κ.96865272。[平方距全闭方程](results/R940C-squared-distance-on-the-whole-fixed-sphere-and-convex-thickness-constraints.md)已补：引原R352/R356，非零Gauss–Codazzi缺陷、S²平坦秩3连接/曲率1球面q给全局真重建；固定g上的凸b>r/双主曲率门结合星心定理才授reach。近解沿真相容整圈重建的角导误有积分界；C5原实体框不自动为原g相容圈，实际b²与实体支持分记。
 
+C5固定g实际后继：仅恢复官档15391666075的五次真空间变动，平方距标量与真实球向场分别释放，六jet都从同一有限位置式微分。固定g的b²、Darboux残差与实体支持分记；联合/纯径/纯球向候选各保全部旧峰、整像及全yaw双序球，97×227新网独立观察。尚未取得运行结果，不算新增接受或同g收敛。
+
 原独立1步run46441058353的η.08679更小但κτ3.64596/球+.06127失败；首binary端点故障另记419527652ns。完整[双主曲率控制](results/R940C-both-principal-curvatures-of-a-tilted-circle-family.md)与[星心法管](results/R940-a-common-star-center-for-the-entire-two-sided-normal-tube.md)都须其全域条件。原8空间3图供体链与本5步链不混：run46437125506的η.406397/κτ1.035187、两真峰已刊，双峰后继run46441688379仍待返。[精确参照](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)reach≥1.08/D<10.8且宏动0，不代此5步形。
 
 **R938：半径1/2真盘、rim1.37/Zt−1.30/S=.4、15/4固定g。** 全相内部宏观见证已排；外域run46420725066保1187必要可行盒/43828未访。原R=.75两布局、首W原m径cone和前三旧法向整平带的排除各限原类。717实返已刊，8工作0全门；不再以旧筛数字当末态弦长。
