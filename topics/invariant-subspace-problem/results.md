@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **全单位311／整个节点线性退化面普通排除与真实三参数恢复** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-node-linear-degeneracy-exclusion-and-three-parameter-recovery.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-entire-node-linear-degeneracy-exclusion-and-three-parameter-recovery.md)。五行det−4tΘ；整Θ0由Cramer、两原N二次及E1完整差商返1750/243，保二次共轭和厚度。只在u=v0支付Θ，以原adj恢复同(B,C,t)数据，全K/N3仍保，数学0。
+
 - **全单位311／真实第三N、两K低次相容与两完整双头cover** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-third-N-node-and-fixed-K-low-degree-compatibility.md)。完整σ/T0误差返回第三N；同实际f上真两K给二次与首一三次，普通降次不反未知头；PB一次恢复f及两个整双头排除均保厚度，未闭整体，数学0。
 
 - **整κjet／精确β54最高系数、整48次异常及原核心270纤维界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md)。完整普通norm余式与五根全部最高项给通用系数；仅指定头开图使用首一β54，结合旧z双重商得逐Artin纤维≤270，保整头厚度、K=L0与全部八值。非自由/无条件有限或排空，数学0。
