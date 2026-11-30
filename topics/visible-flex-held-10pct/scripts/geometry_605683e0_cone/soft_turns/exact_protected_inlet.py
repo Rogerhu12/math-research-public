@@ -40,11 +40,12 @@ def make_lift(obj,level):
     mods["parameter_jacobian"].install(lifted,window=window)
     obj.__class__=lifted
 
-def adapter(lam,level,controls):
+def adapter(lam,level,controls,inlet_transform=None):
     attach=stats_adapter(lam,controls)
     def install(obj):
         attach(obj)
-        make_lift(obj,level)
+        if inlet_transform is not None:inlet_transform(obj)
+        if level>0:make_lift(obj,level)
         original=obj.physical_core_statistics
         def stats():
             flow=obj.fixed_flow if obj.fixed else obj._flow
