@@ -37,3 +37,5 @@
 已证明：全同源图的算术HS集中、完整迹矩收缩及无零theta Wronskian，给真正codim2 étale Abel–Jacobi权5/2系数模性；方法注明Du，所需特例逐项重证。 [完整证明](results/R1082-isogeny-diagonal-and-unconditional-etale-abel-jacobi-modularity.md)。
 
 已证明：判别式−7完整属权在原32p权四分量得到实际向量系数模性；唯一7处因子a7(h1)²−56²为p单位，原good Hecke保全部非本原向量。 [完整证明](results/R1082-genus-weighted-abel-jacobi-coefficients-at-the-original-level.md)。
+
+已证明：同一物理h1与四水平根给严格4t_p²=u1²：完整负959图一次p可除等价原充分判据；无需负扭复高度或L′非零。无限p的第一次非零仍欠。 [完整证明](results/R1082-the-divided-negative-heegner-graph-and-the-original-central-period.md)。
