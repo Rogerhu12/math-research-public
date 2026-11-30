@@ -45,6 +45,8 @@ def experiment(a):
     df=float(abs(rest-first).max());dj=float(abs(J.data-Jold.data).max()/max(1.,abs(Jold.data).max()))
     if max(e)>3e-10 or df>1e-9 or dj>2e-8:
         raise ValueError("The old full physical return did not reproduce on the new true chart: "+repr([e,df,dj]))
+    baseline=dict(seed=r["raw_sha256"],chosen=choice,all_candidates=candidates,zero_recovery_xyz=e,zero_recovery_F=df,zero_recovery_J=dj)
+    write(a.out/"actual-zero-localized-chart.json",baseline);print(json.dumps({"verified_short_zero":baseline}),flush=True)
     lu=splu(J);rows={};directions={}
     for name in ("old_lam","local_lam","local_gap"):
         ds=[]
@@ -53,7 +55,7 @@ def experiment(a):
             for sign in (-1,1):
                 path=a.out/f"{name}-{h}-{sign}.npy"
                 subprocess.run([sys.executable,"-u",__file__,"--source",a.source,"--seed",a.seed,"--out",path,
-                    "--sample",name,"--delta",repr(sign*h),"--width",repr(S),"--transition",repr(b)],check=True)
+                    "--sample",name,"--delta="+repr(sign*h),"--width",repr(S),"--transition",repr(b)],check=True)
                 vals.append(np.load(path,allow_pickle=False))
             rhs=(vals[1]-vals[0])/(2*h);v=lu.solve(-rhs)
             if abs(J@v+rhs).max()>1e-6*max(1.,abs(rhs).max()):raise ValueError("The native complete tangent residual did not vanish")
