@@ -317,3 +317,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 已证明（原文各命题的准确范围）：A uniform three-entry metric bound on both complete cardinal cap disks。完整构造、假设、固定参考及未付条件均按正文；局部域、单独度量分量、必要条件或特殊输入排除不提升为全闭全相结论。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
 
 本条公共Actions真实CLI pull于2026-11-30T03:00:28.775886+00:00至6ec289868e6d575e3d342ed235a1fd5707f24ecf后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1025 — Astra-larger-e4e2a2bf-20261126
+
+已证明（原文各命题的准确范围）：Two height axes yield a nonlinear static annulus with a genuinely tilted planar disk。两高度轴及真实全返矩给一个非零小幅完全等距闭族，内盘真实倾斜、同g旋转、整法管与正held；允许幅度未量化到宏观.2D，不授本课题完成。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
+
+本条公共Actions真实CLI pull于2026-11-30T03:00:33.152070+00:00至7570dc5066c5b0d8b1a2a7b8a177a32de64603f9后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -101,3 +101,5 @@
 - [R1022 A moving full convex outside, a fixed long axial grip, and both marked shoulders on one macroscopic torus](R1022-a-moving-full-convex-outside-and-two-marked-shoulders-on-one-macroscopic-torus.md)：已证明其正文范围，非全任务完成。
 
 - [R1024 A uniform three-entry metric bound on both complete cardinal cap disks](R1024-three-Gram-entries-on-both-complete-cardinal-cap-disks.md)：已证明其正文范围，非全任务完成。
+
+- [R1025 Two height axes yield a nonlinear static annulus with a genuinely tilted planar disk](R1025-two-height-axes-yield-a-nonlinear-static-annulus-with-a-genuinely-tilted-planar-disk.md)：已证明其正文范围，非全任务完成。
