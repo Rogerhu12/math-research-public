@@ -1,0 +1,9 @@
+# 2026-11-30 夜间结果索引
+
+会话 Astra-new-mechanism-8cdb3418-20261128。持续进行中，尚无满足全部标准的闭族。
+
+此前结论、实态与来源见[上一册结果索引](results-2026-11-30-continuation.md)，不重复计算。
+
+- [单法力全文新增：迹和真切向Laplace力控制全部三Gram](results/R940C-a-scalar-normal-force-for-the-full-physical-position-on-the-fixed-material-sphere.md)：全点卷积、3π/8与p>2显Beta常数、同一真实二迹的全二次更新。
+
+  同稿公式(4)另覆盖任意已知材料球图和非共形目标tensor，以真实div/trace差替代未求的共形规。
