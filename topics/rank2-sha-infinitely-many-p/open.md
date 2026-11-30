@@ -590,3 +590,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1084：原Hasse算子对Cartier前驱的实际返回与真二维可逆性**：原Lpn=Ln使C((L^p−L)ζ)=0；各真K_i满足C(K_iζ)=K_iζ，逐箭得Cℛq(Vη)=ℛqη。ℛq(Vf)的真实极≤3，投到已证整个〈f,Vf〉窗后矩阵[[c,bq],[0,c]]，det=c²单位；没有从holomorphic矩阵擅推有极输入，也未付款原完整Pic读数。 [完整证明](results/R1084-actual-hasse-cartier-predecessor-return.md)。
+
+
+**R1084：原第二修正微分的指定Cartier方向确实非零**：Ω=dH+2h dL与真箭给TqΩf=−2cf；Dlog的SS残12使CΩη的双极为−2αdt/t²。原f的全double主部非零且为指定m本征，故固定层e_mCΩf=a f+b₀Vf、b₀≠0，e_mC²Ωf=b₀ f。此具体非零尚未转成原完整indexed Pic值。 [完整证明](results/R1084-native-second-differential-corrected-cartier-nonzero.md)。
