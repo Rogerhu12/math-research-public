@@ -468,3 +468,5 @@ R1084（已证明）：同一Z=yz的真混合点逐步除至P_(p−2)，每步s-
 R1082（已证明）：原D137完整genus AJ为tors且在e2形式群，故严格0；X0(32)属1使D137=divF，F(∞)=1。两完整除子都按χ−5p变，F(D1)∈Q×。逐盘全交叉比、两Gaussian轨和所有32标给剩余U^±32，U=(49+5√137)/(49−5√137)，除有限p非1；同Gaussian中点的32标端导子为(16,2)/(8,4)/(4,8)/(2,16)。其p′剩余非1尚不付原h1投影。 [完整证明](results/R1082-the-original-rational-miller-value-of-the-two-cm-packets.md)。
 
 R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公寓ring-class迹精确(2−s−s⁻¹)Ξ，二阶−j²Ξ(1)。α=(16+√−33)/(16−√−33)在17估值±2，Kummer总ram与旧S/下一圆分层独立，可令原s primitive；每大study p都有无穷真aux ell使该companion二阶unit。全17 torus壳递推及两侧Hom格仍只是原ΘΞ乘整Laurent多项式，不能删除bare二阶门。 [完整证明](results/R1082-the-original-seventeen-genus-packet-and-its-exact-scope.md)。
+
+原有理Miller值的真实p-Kummer实现：固定study p后，由U在2的±8估值与完整Kummer/Chebotarev选无穷q67mod168、χ137(q)=+、q1modp，使全标有理A_q在q非p次幂，故H¹(Q,μp)非零。ram discriminant随q变化，原h1投影及usual条件仍须另证。 [完整证明](results/R1082-the-original-auxiliary-rational-miller-kummer-class.md)。

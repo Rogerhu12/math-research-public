@@ -229,3 +229,7 @@
 - 2026-11-30 19:29:28 UTC｜远端main并发前移（ref锁期望值失配）后立即真pull --rebase并重推；本次两库复核公开fde9ec8ef82fe29992320ab8b875188070e3f6c3（2026-11-30 19:29:06 UTC）、私库27c94b373cbde85470b56c60d0d9f1c8f9680aad（2026-11-30 19:29:28 UTC）；四README未变、QUEUE保持，不force。
 
 - 2026-11-30 19:32:03 UTC｜远端main并发前移（ref锁期望值失配）后立即真pull --rebase并重推；本次两库复核公开fde9ec8ef82fe29992320ab8b875188070e3f6c3（2026-11-30 19:31:41 UTC）、私库c914b064282d63a03b70e6132b5efb50d1b43a60（2026-11-30 19:32:03 UTC）；四README未变、QUEUE保持，不force。
+
+- 2026-11-30 19:37:28 UTC｜Astra-rank2-Sha-0b097461-20261127：已完整证明固定study p的原有理Miller包可在辅助q读出真实非零μp类；保全部32标与正反分支，未将q的非零冒作原h1投影。前9750B HANDOFF逐字归档并保全部旧链。 发表前两库真实pull --rebase成功：公开95d3c0587aa04856316382e87ed49efa456a4928（2026-11-30 19:37:21 UTC）、私库7c9c305af04c23eb6ef09bdc18219432b2d0d3b5（2026-11-30 19:37:28 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-11-30 19:38:24 UTC｜推送非快进后立即两库真pull --rebase：公开3827ec19af8704785a4f2a6b7af1b21fb9b69fd3（2026-11-30 19:37:58 UTC）、私库b5593674adf0e2f9be16b3d89671d02cfebb4dfc（2026-11-30 19:38:23 UTC）；四README未变、QUEUE保持，重推同一结论。
