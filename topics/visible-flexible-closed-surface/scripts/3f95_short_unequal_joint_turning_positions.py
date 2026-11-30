@@ -33,12 +33,14 @@ class Rule(X.Rule):
         _,wd,xd=self.native(t)
         c=np.einsum('hilt,t->hil',self.coefficient,time(t))
         d,a=c*SCALE[:,None,None]   # physical position and dimensionless turn amplitudes
-        def term(mat,i,y):
-            return (self.rder[i]@mat)@y.T
+        def term(mat,i,y,even=False):
+            b=self.rder[i]
+            if even:b=b*np.sign(self.x)[:,None]
+            return (b@mat)@y.T
         w,wx,wxx,wy=tuple(h+term(d,i,self.yder[j]) for h,(i,j) in zip(wd,((0,1),(1,1),(2,1),(0,2))))
         xx,Xx,Xxx=tuple(h+term(d,i,self.yder[0][self.ordered:]) for i,h in enumerate(xd))
         vb,vyb=N.turning(self,t)
-        v=vb+term(a,0,self.turn);vx=term(a,1,self.turn);vxx=term(a,2,self.turn);vy=vyb+term(a,0,self.turn_y)
+        v=vb+term(a,0,self.turn,True);vx=term(a,1,self.turn,True);vxx=term(a,2,self.turn,True);vy=vyb+term(a,0,self.turn_y,True)
         z=g[0]-w*w;L=np.sqrt(1+z);Lm=z/(1+L)
         Lx=(g[1]/2-w*wx)/L;Lxx=(g[2]/2-wx*wx-w*wxx-Lx**2)/L;Ly=(g[3]/2-w*wy)/L
         k=self.ordered;amp=self.a;active=amp>0;bet=np.full(amp.shape,self.seed.THETA)
@@ -126,14 +128,15 @@ def jac_site(R,t,indices,field):
         dv=bd*r[j,ii,jj][:,None,:,:]+b*rx[j,ii,jj][:,None,:,:]
         du=b*ry[j,ii,jj][:,None,:,:]
         scaled=SCALE[j]
+        if j==1:scaled=scaled*np.sign(R.x[ii])[:,None,None]
         rows.append(np.stack((2*np.einsum('sc,silc->sil',V,dv),
                               np.einsum('sc,silc->sil',V,du)+np.einsum('sc,silc->sil',U,dv),
-                              2*np.einsum('sc,silc->sil',U,du)),axis=1)*scaled)
+                              2*np.einsum('sc,silc->sil',U,du)),axis=1)*(scaled[:,None] if np.ndim(scaled) else scaled))
     return np.stack(rows,axis=2)[:,:,:,:,:,None]*time(t)
 
 
 def fixture():
-    s=N.Surface(12).s;xx=np.array([.129,.163,.219,.252,.297,.339,.361]);yy=np.array([.0027,.00485,.0096,.0194,.02649,.03391])
+    s=N.Surface(12).s;xx=np.array([-.361,-.252,-.163,.129,.163,.219,.252,.297,.339,.361]);yy=np.array([.0027,.00485,.0096,.0194,.02649,.03391])
     R=Rule(s,xx,yy,12);gg=R.target();t=.76
     c=np.zeros(SHAPE);c[0,3,1,0]=.43;c[1,4,2,1]=-.37
     R.coefficient=c;field,beta=R.phase(t,gg)
