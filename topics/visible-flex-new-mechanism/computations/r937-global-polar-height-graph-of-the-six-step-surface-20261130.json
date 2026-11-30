@@ -1,0 +1,14 @@
+{
+  "angles": 32,
+  "lambda": [
+    "1/32",
+    "1/16",
+    "1/8",
+    "1/4",
+    "1/2"
+  ],
+  "depth": 9,
+  "max_cells": 42000,
+  "seconds": 540,
+  "scope": "The actual broader six-step surface. A single projection parameter must cover every radial-angular cell to prove its entire moving-side graph and immersion. Missing cells remain unresolved. The other inputs to the whole-shell embedding theorem, the all-time reach, and the fixed Gram are separate."
+}
