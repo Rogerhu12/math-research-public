@@ -16,6 +16,7 @@ SESSION="Astra-ISP-8542378f-20261127"
 EXPECTED={"README.md":"99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",TOPIC+"README.md":"5fbd905291dd044c88d35bd9c07ac0e586ff795a"}
 spec_text=SPEC_PATH.read_text()
 spec=json.loads(spec_text)
+PULLS=[]
 def emit(x):print(json.dumps(x,ensure_ascii=False,separators=(",",":")),flush=True)
 def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def git(args,check=True):
@@ -35,7 +36,7 @@ def pull():
    emit({"changed_rules":p,"old":sha,"new":actual[p],"commit":after,"diff":txt(["diff",sha,actual[p],"--"])})
    raise SystemExit(41)
  rec={"session":SESSION,"kind":"actual-actions-publication-git-pull-rebase","before":before,"after":after,"afterLocalHead":txt(["rev-parse","HEAD"]),"utc":now(),"rules":actual,"rulesUnchanged":True,"partialCloneFilter":txt(["config","--get","remote.origin.partialclonefilter"]),"actionsRunId":os.environ["GITHUB_RUN_ID"],"actionsRunAttempt":os.environ["GITHUB_RUN_ATTEMPT"],"publisherPin":os.environ["ISP_PIN"]}
- emit({"actual_pull":rec});return rec
+ PULLS.append(rec);emit({"actual_pull":rec});return rec
 def valid(path):
  p=Path(path)
  if p.is_absolute() or ".." in p.parts or not path.startswith(TOPIC):raise RuntimeError("outside authorized topic publication")
@@ -51,7 +52,7 @@ def replace_line(s,prefix,new,label):
  if len(hits)!=1:raise RuntimeError("nonunique line "+label)
  rows[hits[0]]=new;return "\n".join(rows)+"\n"
 def h_rules(h,rec):
- line="- **最近实际 pull / 已读规则提交：** "+rec["after"]+"（"+rec["utc"]+"，本题runner真实pull --rebase成功，两README无差异）。"
+ line="- **最近实际 pull / 已读规则提交：** "+rec["after"]+"（"+rec["utc"]+"，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/"+str(spec["number"])+".json)。"
  return re.sub(r"^- \*\*最近实际 pull / 已读规则提交：\*\*[^\n]*$",lambda m:line,h,flags=re.M)
 def blob(sha,expected=None):
  if not re.fullmatch("[0-9a-f]{40}",sha):raise RuntimeError("bad immutable blob id")
@@ -95,7 +96,7 @@ if len(body["H"].encode())>=10000:raise RuntimeError("HANDOFF 10KB")
 for f in spec.get("files",[]):files.append((f["path"],f["content"] if "content" in f else blob(f["blob"],f.get("sha256"))))
 for key,name in {"H":"HANDOFF.md","O":"open.md","I":"results.md","L":"log.md"}.items():files.append((TOPIC+name,body[key]))
 receipt_path=TOPIC+"notes/native-runner-pulls-8542/"+str(spec["number"])+".json"
-files.append((receipt_path,json.dumps(rec,ensure_ascii=False,indent=2)+"\n"))
+files.append((receipt_path,json.dumps({"session":SESSION,"pulls":PULLS},ensure_ascii=False,indent=2)+"\n"))
 files.append((TOPIC+"notes/native-publish-requests-8542/"+str(spec["number"])+".json",spec_text))
 for path,content in files:write(path,content)
 changed=[p for p,c in files]
@@ -117,6 +118,6 @@ while True:
  h=h_rules((REPO/TOPIC/"HANDOFF.md").read_text(),rec)
  if len(h.encode())>=10000:raise RuntimeError("HANDOFF 10KB after rebase")
  write(TOPIC+"HANDOFF.md",h)
- write(receipt_path,json.dumps(rec,ensure_ascii=False,indent=2)+"\n")
+ write(receipt_path,json.dumps({"session":SESSION,"pulls":PULLS},ensure_ascii=False,indent=2)+"\n")
  git(["add","--sparse","--",TOPIC+"HANDOFF.md",receipt_path])
  git(["-c","user.name="+SESSION,"-c","user.email=ai-assisted@users.noreply.github.com","commit","--amend","--no-edit"])
