@@ -215,3 +215,9 @@
 - 完整P2原差式保P1/f，完整N2逐N(T1)、BN(T0,T2)和τT0DT2核出全部w/U/S二次项。N1=2(Ht+pAw)、E1=2[Lt+(2px−A)w]，只以已付pA恢复χ及w，pAE1−(2px−A)N1=2Δt；不倒Δ/t/χ。
 - 九偶原源P2/PB/PB1/N2/NB/NB1/E2/EB/EB1均Ai+BiV，原T1=−2pε保持；B[t]/(t²−V)完整自由基给I∩B=(九源,ΔV)，ΔV由t乘真实一次源返回。
 - 所有P0/E0/N0/P1及w替换有限差商、全部原κ/η/u尺度与ρ自由基常数项逐一保留。只是完整原接口，未给一般3+2普通1；继续新整个t0与Δ0，原失败尾不动。
+
+2026-11-30 16:38 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 3994完整实际整合稿39ce0812844788543b0e8ad3237d693618ca79ad/9120B/237拆行/SHA256 d1edb31603a3c704468c468dd21d29fa3a47e8aba61a673785c7a8820b1a30cd；root全文及全部3988实际record/普通桥手核，正文未改，0新数学执行。
+- 唯一3988 FIRST run46379249578/job141714113684/1，08:09:34.589929–35.856601 UTC，1.266541154s/exit0/RSS47428；5数学records全返，stdout8632B/SHA a561468649beae8b7f2bbee703389f5aa991e5d09e5b1ef7b75cf800f373e612，stderr0/无重启，actual metadata9a17eb46已刊。
+- 全部110真矩阵/8普通ρ-E桥/7K8逆/13原DEN已返。整E8唯一degree8块，首一ω二次SHA cb86b66c908238975136430b6db18e2c8f8cbcd21ca3a7963c86b8128dcf6508；固定h²非零余式SHA a41aec55e0cb3848556a4ad96bcc60f9674a881dce644dffd8f4188fbe9d5b5a，closed0/ordinaryBlockReturns0。
+- 两次完整CRT和9节点全DAG保留全部块/厚度。秩16仅必要(s,ω)位置代数，不推出全critical有限，不消η、不挑二次根，不追加h幂或旧98列目标；以3990/3992及新完整27真系数继续。

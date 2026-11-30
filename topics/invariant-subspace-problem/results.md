@@ -54,6 +54,8 @@
 
 ## 新增结论
 
+- **完整实际返回／三邻u0分歧整E8上的首一位置二次与全部保留块** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-E8-two-row-first-entire-monic-position-quadratic.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-E8-two-row-first-entire-monic-position-quadratic.md)：3988唯一FIRST用完整原两行、110矩阵零式、8ρ/E普通桥、7常数逆、13真实分母及全CRT，返回整个degree8常数块上的首一ω二次。指定h²的16项余式非零，闭块为0；完整K8[ω]/δ是自由秩16必要位置环境，η/原尺度/全部critical条件未删，不宣称原图有限或空。运行所有目标已返回，无本次冻结尾；整合0新数学执行。
+
 - **完整纯原接口／3+2全部二阶P/N与九偶源加ΔV的精确交理想** — [R150-appendix-essential-four-unit-three-plus-two-rank-five-nonzero-curvature-full-second-jets-and-ten-linear-square-coordinate-sources.md](results/R150-appendix-essential-four-unit-three-plus-two-rank-five-nonzero-curvature-full-second-jets-and-ten-linear-square-coordinate-sources.md)：在3991已付p的同一原图，完整N(T1)和所有二阶交叉项逐项保留；只除旧pA恢复w，九偶源对V=t²各一次，真实E1只给Δt。自由二次基1,t证明交理想恰九源加ΔV，完整变量差商与ρ常数系数返回原15源；t/Δ/x及所有新头仍不倒，未称该图空。0数学执行。
 
 - **完整纯原恢复／三邻u0分歧三点位置后的一个邻值参数与共同尺度** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-one-neighbor-parameter-and-full-original-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-ramification-one-neighbor-parameter-and-full-original-scale.md)：真实极式三系数与原三矩给ai ei p′(vi)=ξ及全误差；θ邻值差图上显示普通单位证书付J/L，再恢复全部vi、权和实际γi′。不可省的L²=Cphys J保同一个E*而非任意倍；vi−1/n/d/R整像与全部位置根/幂零保留。反向精确限三矩/邻值/E*接口，其余完整原P/H/mean仍须施加。0数学执行。
