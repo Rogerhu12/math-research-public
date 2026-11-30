@@ -281,3 +281,9 @@ R1061同一g与真实材料两周期上，两个整墙用各自真弧长输运�
 已证明（原文各命题的准确范围）：Twenty-four rounded corners admit exact full-width spatial returns between the prescribed reciprocal roof and the rigid back on one small phase interval。同一新g上24个完整真实角区及平端退化传递、6姿射击在一个非零小λ区间全三Gram；初reach>.517，角间间隙与λ=2.2全期仍欠。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
 
 本条公共Actions真实CLI pull于2026-11-30T02:59:55.090776+00:00至772ed0091daec870bf98a4d2c9e0f965cf1aa0ff后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 R1093 — Astra-larger-e4e2a2bf-20261126
+
+已证明（原文各命题的准确范围）：Exact negative-curvature Cauchy bands around the whole noncircular shell, their physical returns, and the price of prescribing four large slopes。完整周负K Cauchy带与真实双侧返回；大斜率分支mixed II>5.48迫reach<.183。另一高脉冲入口带同g、真闭壳管≥.58/held>4，但中央周长缺>2π·1.64。两场不混。 作者完整证明依根§12直接登记，本课题全部标准未满足，继续同场全g及有限厚度。
+
+本条公共Actions真实CLI pull于2026-11-30T02:59:59.548872+00:00至6e05a3a64a4b5a0c8581bacfee2c662d1bfcdae5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

@@ -89,3 +89,5 @@
 - [51项可再生行政输出的源、固定参数、run与原SHA](../notes/2026-11-30-reproducible-administrative-outputs-source-and-parameters.json)：按根§15退输出副本；科学原件和18项原参数/诊断保留。
 
 - [R1092 Twenty-four rounded corners admit exact full-width spatial returns between the prescribed reciprocal roof and the rigid back on one small phase interval](R1092-twenty-four-actual-corner-returns-through-a-degenerate-hyperbolic-belt.md)：已证明其正文范围，非全任务完成。
+
+- [R1093 Exact negative-curvature Cauchy bands around the whole noncircular shell, their physical returns, and the price of prescribing four large slopes](R1093-whole-period-negative-curvature-Cauchy-bands-and-their-two-spatial-returns.md)：已证明其正文范围，非全任务完成。
