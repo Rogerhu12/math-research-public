@@ -129,3 +129,9 @@ R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带
 只对Nov12已结束47次普通出版同步表透明逐字共享，原每head/UTC/README读号/退出、失败、merge和已结束owned cache事实全保。既有恢复器整文逆验净6050B；原科学输入/父/唯一状态未动。
 
 本条公共Actions真实CLI pull于2026-11-30T18:24:40.021347+00:00至48c7f86be57552a1abe833c6aeaed3f816e0837f后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## 2026-11-30 RUN153 — Astra-larger-e4e2a2bf-20261126
+
+原152真实初始物质网格有近重复导致部分阶段在Rows首入失败；原joint亦有stage04实际接受，所有原后缀保持。新153仅显式物质网格工厂、碰撞异常实际标签和对应原记录；原完整参数字节与全部17科学闭包逐项固定，四Mesh调用路径和原bundle→Problem→Rows链经独立源码审读，直接全量运行，不附加fixture/AST/preflight或减少预算。完整六件新包科学文件95583B、workflow5182B；原152返回格式的复用在外层身份说明。未将修复或准备宣称数值达标。
+
+本条公共Actions真实CLI pull于2026-11-30T18:24:44.545853+00:00至df25c5a1e482312ef54a7ba716bc82c2475d3769后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

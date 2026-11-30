@@ -1,0 +1,655 @@
+{
+  "schema": "run153-r1193-full-budget-material-mesh-repair-delivery-v1",
+  "repository": "Rogerhu12/math-research-public",
+  "topic": "topics/visible-flex-larger-amplitude",
+  "status": "Complete source prepared; no numerical run or success yet inferred.",
+  "request": {
+    "role": "Run153 complete full-budget scientific request",
+    "path": "topics/visible-flex-larger-amplitude/computations/run153-r1193-whole-fixed-metric-request.json",
+    "name": "run153-r1193-whole-fixed-metric-request.json",
+    "bytes": 37702,
+    "sha256": "024fdaa279183c6aa521e68ac75a18b74df127cf68a1e84b70e102237a513bc8",
+    "git_blob_sha": "dcada8192caa3b777d572f9506349ded7d2833ba"
+  },
+  "exact_executable_scientific_closure": [
+    {
+      "role": "analytic_jet_and_ellipse_support",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1148_curvature_reserve_capped_mount.py",
+      "name": "r1148_curvature_reserve_capped_mount.py",
+      "bytes": 7752,
+      "sha256": "e4ac28a6d76b4830b31f635de58216166cf5df84c735346aa26421a52bf67f15",
+      "git_blob_sha": "b0ec76f7122cfa030d22d1f1cc09ca4436a99fcc"
+    },
+    {
+      "role": "fixed_independent_packet_native",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1193_axial_packet_native.py",
+      "name": "r1193_axial_packet_native.py",
+      "bytes": 10441,
+      "sha256": "5fefb84628a663259d8d4b1e7d460c76428b18d4e4ca5838dd6033854fd981eb",
+      "git_blob_sha": "4ea2a6ff8841b4217417e48f5861058e365782c8"
+    },
+    {
+      "role": "complete_original_packet_sphere",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1193_balanced_packet_sphere.py",
+      "name": "r1193_balanced_packet_sphere.py",
+      "bytes": 8271,
+      "sha256": "f2940db4ae3be53243ebfa153050845c7717f047e64041f410f09a91d7e18859",
+      "git_blob_sha": "03201101f0de3dd719b7c08d88c6515dd8d37a17"
+    },
+    {
+      "role": "actual_physical_material_inverse",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1193_physical_material_and_bulk_export.py",
+      "name": "r1193_physical_material_and_bulk_export.py",
+      "bytes": 8712,
+      "sha256": "f281f06ca2bed5880cffcda4e58d849832d16f506a0d1a2afba90d98ee5032e9",
+      "git_blob_sha": "d2c61c3409ccb06922c8a9d90bce0341d56aa73d"
+    },
+    {
+      "role": "one whole fixed-metric sparse Cartesian world",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_sparse_cartesian_world.py",
+      "name": "r1193_sparse_cartesian_world.py",
+      "bytes": 20557,
+      "sha256": "a1e554039191cf33846f3b288f8e7f30b5be114033dcbfc5ce972059bef21e23",
+      "git_blob_sha": "0a8ad5f72b5107309c6f8027eb0999e6a59fdf2d"
+    },
+    {
+      "role": "complete sparse physical residual and exact temporal blocks",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_sparse_physical_inverse.py",
+      "name": "r1193_sparse_physical_inverse.py",
+      "bytes": 14341,
+      "sha256": "5ade7c1cbfd83b9948d22a017295991918b71329f81588e714b9614dfb8758a5",
+      "git_blob_sha": "909a8f5a41d8e996d01eee824c4ffb0e9bce76cd"
+    },
+    {
+      "role": "complete finite spectral ball and position minimax restoration",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_geometry_bundle_inverse.py",
+      "name": "r1193_geometry_bundle_inverse.py",
+      "bytes": 20325,
+      "sha256": "c68d484e6ff034eba3998d86e92ddeb54517f99fd63b219e82edd430bbb7c89d",
+      "git_blob_sha": "ec8e8ff5996613098f79820a2b06b8d5db5f63b0"
+    },
+    {
+      "role": "independent target and actual corrected whole-image geometry",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_cartesian_measurements.py",
+      "name": "r1193_cartesian_measurements.py",
+      "bytes": 14884,
+      "sha256": "992900e7c3d0894d700bfa07a0be15cf34563b9203a6144512683f613e09a43f",
+      "git_blob_sha": "aec6361da9e85178c8dbf7c3640562c57cf617bb"
+    },
+    {
+      "role": "original_principal_jet_partials",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_physical_rows.py",
+      "name": "r1036_wide_physical_rows.py",
+      "bytes": 7066,
+      "sha256": "e7fc18c4a36ebd38e138b1268b8aae4b53ffab67e9c074242d1d67623f10d227",
+      "git_blob_sha": "ee3a33b80f95af7713990aa860b2069e6230105d"
+    },
+    {
+      "role": "original_quotient_and_normal_balls",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1036_wide_whole_sphere_terminal.py",
+      "name": "r1036_wide_whole_sphere_terminal.py",
+      "bytes": 18585,
+      "sha256": "60add03e7db092d1953a1f3232c9f0f899a9064d8671161941195f55f27184d4",
+      "git_blob_sha": "61819934c446199b1b860879e44c3454a800c148"
+    },
+    {
+      "role": "whole_initial_pl_distance",
+      "name": "r1165_whole_initial_pl_distance.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1165_whole_initial_pl_distance.py",
+      "bytes": 2415,
+      "git_blob_sha": "2e7810e10fd212e76f00d5b801330aba2a8a26a4",
+      "sha256": "4c00305ef4f79929864d0a3380645f216796cf56bd0d5b7f834872a4059fd05c"
+    },
+    {
+      "role": "original_closed_mesh_terminal",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_terminal.py",
+      "name": "closed_body_mesh_terminal.py",
+      "bytes": 16874,
+      "sha256": "fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197",
+      "git_blob_sha": "e86f09bfd360b67abfe8075f0a1b6bf0dace7279"
+    },
+    {
+      "role": "original_full_pairs_and_contacts",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/closed_body_mesh_geometry.py",
+      "name": "closed_body_mesh_geometry.py",
+      "bytes": 8315,
+      "sha256": "eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050",
+      "git_blob_sha": "23ce25eeb6c3ca89667537152fe59c59a5c2d1a1"
+    },
+    {
+      "role": "parameters",
+      "path": "topics/visible-flex-larger-amplitude/computations/run152-r1193-whole-fixed-metric-parameters.json",
+      "name": "run152-r1193-whole-fixed-metric-parameters.json",
+      "bytes": 19568,
+      "sha256": "f4a5f2502ed42e346354f1d7a2e0c471546bb1f78c7987bcd0d8b9b0459289ad",
+      "git_blob_sha": "207bd7644666a4dd99edb8b244e58ef64fe95ecd"
+    },
+    {
+      "role": "complete original scientific schedule with explicit roundoff mesh dependency",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_run153_whole_fixed_metric.py",
+      "name": "r1193_run153_whole_fixed_metric.py",
+      "bytes": 2177,
+      "sha256": "e97340bb9e52ea502f565667e0a1c3ee47c78f7d9cb55c287552f1f6b1cd9b71",
+      "git_blob_sha": "7ec08b7a4291b0375d9811ea0e9103bc789d0e58"
+    },
+    {
+      "role": "complete three-family fixed-target and free-initial driver",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_run152_whole_fixed_metric.py",
+      "name": "r1193_run152_whole_fixed_metric.py",
+      "bytes": 10799,
+      "sha256": "30b0c2dfa899640416dd6f01e3be422a50a36435084bbe80d3747be6f571558d",
+      "git_blob_sha": "5526a6fa6af6ddab836d6734ea86e662ceff88f2"
+    },
+    {
+      "role": "unique material mesh before whole geometry queries",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_roundoff_material_mesh.py",
+      "name": "r1193_roundoff_material_mesh.py",
+      "bytes": 10514,
+      "sha256": "a8b26b048b96b3a2030fb6b8b208e9e85ec3e86c5907de4a7a1143dad18eedbb",
+      "git_blob_sha": "2cb53a7ba75f40768364f0b54443cfbebde7521a"
+    }
+  ],
+  "exact_common_controls": [
+    {
+      "role": "Run153 full original scientific observer and actual mesh-generation records",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run153_r1193_whole_fixed_metric.py",
+      "name": "observe_run153_r1193_whole_fixed_metric.py",
+      "bytes": 16749,
+      "sha256": "fd23de129324867a9eabc1912ca9a487d6b3a5db8580a2ecf4753c031359966c",
+      "git_blob_sha": "e993bb2e2014ba88e4f90b2fc00cd634bd083cd0"
+    },
+    {
+      "role": "complete independent metric actual-image and minimax receipt",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_run152_whole_fixed_metric_receipt.py",
+      "name": "r1193_run152_whole_fixed_metric_receipt.py",
+      "bytes": 12975,
+      "sha256": "d8db873dc91836af7669f724ebd88fedc84310db6d754b486e4af5b2b798164d",
+      "git_blob_sha": "74bdbb74969580dae85e4fb3d849e9eb110c9453"
+    },
+    {
+      "role": "original public remote topic tree size, README differences and git primitives",
+      "name": "publish_r734_exact_conclusion.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r734_exact_conclusion.py",
+      "bytes": 10589,
+      "sha256": "a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc",
+      "git_blob_sha": "c07d8a51f944dbacddabd127522d673174498839"
+    },
+    {
+      "role": "original normal git pull/rebase and checked remote handoff resolution",
+      "name": "publish_r738_exact_gap.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r738_exact_gap.py",
+      "bytes": 5864,
+      "sha256": "6e5ef1c015a924a947ae999c6572ca6dbf4ee840207b4d3c53fa4f98fc0b62d1",
+      "git_blob_sha": "71cc2b583ac194b302be055d389f55cc9d0e393d"
+    },
+    {
+      "role": "complete Run36 public scientific supervisor, immutable inputs, live scalar and terminal return",
+      "name": "run36_bent_disk_actions.py",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/run36_bent_disk_actions.py",
+      "bytes": 18649,
+      "sha256": "600a301532ef905527ff2651771cd135e82d9d4f9a4be5d548fcbe63e512db01",
+      "git_blob_sha": "67d3e096ab4a6417860d8aa1a413984002bc4523"
+    },
+    {
+      "role": "Run48 complete independent observer with immediate checked-pull note and handoff publication",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_run48_readme_publications.py",
+      "name": "observe_run48_readme_publications.py",
+      "bytes": 18248,
+      "sha256": "747f42206a5d8540229869f5b3e5855fe24416eddaf688fa2c0096d2288a10c3",
+      "git_blob_sha": "856eebd00bb1905274bf02996fd71ca3a183f62e"
+    },
+    {
+      "role": "Shared finite-conclusions and whole-identities supervisor",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_science_output_identities.py",
+      "name": "observe_science_output_identities.py",
+      "bytes": 4209,
+      "sha256": "28a158c5fac354a3f3f814f933fcdf9638e1fb9ffa793bdceeef1d5bf19f8eaf",
+      "git_blob_sha": "607936d6bc642ff149dbf1610a28181e138b3f1e"
+    },
+    {
+      "role": "Shared labeled tables of necessary finite scientific conclusions",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/finite_conclusion_tables.py",
+      "name": "finite_conclusion_tables.py",
+      "bytes": 4507,
+      "sha256": "348828d2e463c4422cfcfcf1f7adf58e3e21cf40134082110195c5576e498fd4",
+      "git_blob_sha": "3e152ea441d6462bf194b86b07d2ee5effdc8aed"
+    },
+    {
+      "role": "One natural finite terminal receipt and nonduplicated original source identities",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_finite_terminal_receipt.py",
+      "name": "observe_finite_terminal_receipt.py",
+      "bytes": 7246,
+      "sha256": "cd877f2af8f4a0a07709b7dd77c0380d2a62b6d5c9ab9c3f6bff1deb43a54490",
+      "git_blob_sha": "3f057c2a3f148d0407eca8ff22196007ead0f144"
+    },
+    {
+      "role": "Run153 complete original three-family public workflow",
+      "path": ".github/workflows/visible-larger-run153-r1193-whole-fixed-metric.yml",
+      "name": "visible-larger-run153-r1193-whole-fixed-metric.yml",
+      "bytes": 5182,
+      "sha256": "b15771068f76a029eca6d503ceec56375a621910b7f54ec48d1f7ba830215f64",
+      "git_blob_sha": "465a1e037c284d91685389608295eb3e702cb18c"
+    }
+  ],
+  "original_budget": {
+    "independent_families": 3,
+    "stages_per_family": 6,
+    "four_nested_orders": true,
+    "unchanged_word_replays_per_family": 3,
+    "terminal_ordered_phases_per_family": 69,
+    "terminal_full_meshes_per_family": 7,
+    "native_and_doubled": "all stages, frozen checks, refits and terminal phases independently evaluated; seven doubled whole meshes per family",
+    "fixed_target_refits_per_family": 3,
+    "initial_positions_may_move": true,
+    "families": 3,
+    "training_stages": 18,
+    "frozen_levels": 9,
+    "independent_unchanged_frozen_evaluations": 9,
+    "fixed_original_physical_refits": 9,
+    "terminal_phases_total": 207,
+    "terminal_whole_meshes_total": 21,
+    "complete_settings_exact_source": {
+      "path": "topics/visible-flex-larger-amplitude/computations/run152-r1193-whole-fixed-metric-parameters.json",
+      "git_blob_sha": "207bd7644666a4dd99edb8b244e58ef64fe95ecd",
+      "json_pointer": "/settings"
+    },
+    "levels": [
+      {
+        "order": 2,
+        "time_degree": 1,
+        "training_phases": 5,
+        "training_radial": 15,
+        "training_angular": 32,
+        "iterations": 5,
+        "krylov": 128,
+        "position_trust": 0.00025,
+        "damping": 0.002,
+        "validation_phases": 11,
+        "validation_radial": 21,
+        "validation_angular": 36,
+        "world_radial": 13,
+        "world_angular": 24,
+        "preconditioner_tile": 1024,
+        "linear_atol": 1e-10,
+        "linear_btol": 1e-10,
+        "geometry_bundle_iterations": 48,
+        "geometry_dual_iterations": 2048,
+        "geometry_dual_tolerance": 1e-11,
+        "geometry_bundle_tolerance": 1e-9,
+        "geometry_target_margin": 0.0001,
+        "geometry_proximal_factor": 4,
+        "geometry_proximal_multipliers": [
+          1,
+          16,
+          256
+        ],
+        "regularization": 1e-8
+      },
+      {
+        "order": 3,
+        "time_degree": 2,
+        "training_phases": 7,
+        "training_radial": 20,
+        "training_angular": 40,
+        "iterations": 6,
+        "krylov": 192,
+        "position_trust": 0.00025,
+        "damping": 0.001,
+        "validation_phases": 17,
+        "validation_radial": 25,
+        "validation_angular": 48,
+        "world_radial": 17,
+        "world_angular": 28,
+        "preconditioner_tile": 1024,
+        "linear_atol": 1e-10,
+        "linear_btol": 1e-10,
+        "geometry_bundle_iterations": 48,
+        "geometry_dual_iterations": 2048,
+        "geometry_dual_tolerance": 1e-11,
+        "geometry_bundle_tolerance": 1e-9,
+        "geometry_target_margin": 0.0001,
+        "geometry_proximal_factor": 4,
+        "geometry_proximal_multipliers": [
+          1,
+          16,
+          256
+        ],
+        "regularization": 3e-9
+      },
+      {
+        "order": 4,
+        "time_degree": 3,
+        "training_phases": 9,
+        "training_radial": 25,
+        "training_angular": 54,
+        "iterations": 8,
+        "krylov": 256,
+        "position_trust": 0.0002,
+        "damping": 0.0005,
+        "validation_phases": 33,
+        "validation_radial": 33,
+        "validation_angular": 64,
+        "world_radial": 21,
+        "world_angular": 32,
+        "preconditioner_tile": 1024,
+        "linear_atol": 1e-10,
+        "linear_btol": 1e-10,
+        "geometry_bundle_iterations": 48,
+        "geometry_dual_iterations": 2048,
+        "geometry_dual_tolerance": 1e-11,
+        "geometry_bundle_tolerance": 1e-9,
+        "geometry_target_margin": 0.0001,
+        "geometry_proximal_factor": 4,
+        "geometry_proximal_multipliers": [
+          1,
+          16,
+          256
+        ],
+        "regularization": 1e-9
+      },
+      {
+        "order": 5,
+        "time_degree": 4,
+        "training_phases": 11,
+        "training_radial": 32,
+        "training_angular": 72,
+        "iterations": 10,
+        "krylov": 256,
+        "position_trust": 0.00015,
+        "damping": 0.0002,
+        "validation_phases": 65,
+        "validation_radial": 45,
+        "validation_angular": 80,
+        "world_radial": 25,
+        "world_angular": 40,
+        "preconditioner_tile": 1024,
+        "linear_atol": 1e-10,
+        "linear_btol": 1e-10,
+        "geometry_bundle_iterations": 48,
+        "geometry_dual_iterations": 2048,
+        "geometry_dual_tolerance": 1e-11,
+        "geometry_bundle_tolerance": 1e-9,
+        "geometry_target_margin": 0.0001,
+        "geometry_proximal_factor": 4,
+        "geometry_proximal_multipliers": [
+          1,
+          16,
+          256
+        ],
+        "regularization": 3e-10
+      }
+    ],
+    "fixed": [
+      {
+        "order": 5,
+        "time_degree": 4,
+        "training_phases": 13,
+        "training_radial": 33,
+        "training_angular": 80,
+        "iterations": 6,
+        "krylov": 256,
+        "position_trust": 0.0001,
+        "damping": 0.00005,
+        "validation_phases": 17,
+        "validation_radial": 49,
+        "validation_angular": 88,
+        "world_radial": 25,
+        "world_angular": 40,
+        "preconditioner_tile": 1024,
+        "linear_atol": 1e-12,
+        "linear_btol": 1e-12,
+        "geometry_bundle_iterations": 48,
+        "geometry_dual_iterations": 2048,
+        "geometry_dual_tolerance": 1e-11,
+        "geometry_bundle_tolerance": 1e-9,
+        "geometry_target_margin": 0.0001,
+        "geometry_proximal_factor": 4,
+        "geometry_proximal_multipliers": [
+          1,
+          16,
+          256
+        ],
+        "regularization": 1e-11
+      },
+      {
+        "order": 6,
+        "time_degree": 5,
+        "training_phases": 15,
+        "training_radial": 43,
+        "training_angular": 96,
+        "iterations": 8,
+        "krylov": 320,
+        "position_trust": 0.00008,
+        "damping": 0.00001,
+        "validation_phases": 33,
+        "validation_radial": 65,
+        "validation_angular": 104,
+        "world_radial": 29,
+        "world_angular": 48,
+        "preconditioner_tile": 1024,
+        "linear_atol": 1e-12,
+        "linear_btol": 1e-12,
+        "geometry_bundle_iterations": 48,
+        "geometry_dual_iterations": 2048,
+        "geometry_dual_tolerance": 1e-11,
+        "geometry_bundle_tolerance": 1e-9,
+        "geometry_target_margin": 0.0001,
+        "geometry_proximal_factor": 4,
+        "geometry_proximal_multipliers": [
+          1,
+          16,
+          256
+        ],
+        "regularization": 1e-12
+      },
+      {
+        "order": 7,
+        "time_degree": 6,
+        "training_phases": 17,
+        "training_radial": 55,
+        "training_angular": 120,
+        "iterations": 10,
+        "krylov": 384,
+        "position_trust": 0.00005,
+        "damping": 0.000001,
+        "validation_phases": 65,
+        "validation_radial": 81,
+        "validation_angular": 128,
+        "world_radial": 35,
+        "world_angular": 56,
+        "preconditioner_tile": 1024,
+        "linear_atol": 1e-12,
+        "linear_btol": 1e-12,
+        "geometry_bundle_iterations": 48,
+        "geometry_dual_iterations": 2048,
+        "geometry_dual_tolerance": 1e-11,
+        "geometry_bundle_tolerance": 1e-9,
+        "geometry_target_margin": 0.0001,
+        "geometry_proximal_factor": 4,
+        "geometry_proximal_multipliers": [
+          1,
+          16,
+          256
+        ],
+        "regularization": 1e-14
+      }
+    ],
+    "terminal": {
+      "regular_phase_count": 65,
+      "additional_phase_fractions": [
+        0.1,
+        0.3,
+        0.7,
+        0.9
+      ],
+      "mesh_phase_fractions": [
+        0,
+        0.125,
+        0.25,
+        0.5,
+        0.75,
+        0.875,
+        1
+      ],
+      "radial": 73,
+      "angular": 96
+    },
+    "coarse_seeds": [
+      114803,
+      114839,
+      114889
+    ]
+  },
+  "scope": "Reuse all unchanged original152 scientific modules and exact original parameter file; all three families and complete suffixes execute normally.",
+  "science_change": {
+    "source": {
+      "role": "unique material mesh before whole geometry queries",
+      "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_roundoff_material_mesh.py",
+      "name": "r1193_roundoff_material_mesh.py",
+      "bytes": 10514,
+      "sha256": "a8b26b048b96b3a2030fb6b8b208e9e85ec3e86c5907de4a7a1143dad18eedbb",
+      "git_blob_sha": "2cb53a7ba75f40768364f0b54443cfbebde7521a"
+    },
+    "epsilon_factor": 64,
+    "scalar_rule": "Before triangulation, periodic scalar samples and Cartesian x/y/meridian samples use deterministic64*epsilon*max(1,coordinate scale) unions; original named scalar knots take priority.",
+    "cartesian_rule": "Before all faces are formed, exact Cartesian aliases and direct, nontransitive roundoff neighbours are represented once. Rim/named grid-mark-pole/uniform ring priorities are0/1/2. Distinct retained rim neighbours are not approximately merged. Exact identical xy rows retain the original np.unique behavior and any repeated rim index is reported.",
+    "angular_rule": "All side rows use one common scalar-union angle array; no boundary chord-length filter deletes additional angles.",
+    "whole_checks": "Every actual current spatial vertex and every signed nearest-distinct ball query retain the unchanged original guards; exception-only reporting identifies a genuinely distinct nearest index.",
+    "all_guards_and_settings_unchanged": true,
+    "original_parameters_bytes_shared": true,
+    "target_identity_scope": "The continuous prescribed target and fixed_geometry bytes are identical to152. The finite witness-grid digest can change because the sampling mesh is repaired; this does not redefine g.",
+    "result_scope": "Prepared source is not numerical evidence. Actual source freezing, PID, complete outcomes and full mesh facts must return from this run."
+  },
+  "fixed_geometry": {
+    "input": [
+      {
+        "role": "fixed_independent_packet_native",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1193_axial_packet_native.py",
+        "name": "r1193_axial_packet_native.py",
+        "bytes": 10441,
+        "sha256": "5fefb84628a663259d8d4b1e7d460c76428b18d4e4ca5838dd6033854fd981eb",
+        "git_blob_sha": "4ea2a6ff8841b4217417e48f5861058e365782c8"
+      },
+      {
+        "role": "complete_original_packet_sphere",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1193_balanced_packet_sphere.py",
+        "name": "r1193_balanced_packet_sphere.py",
+        "bytes": 8271,
+        "sha256": "f2940db4ae3be53243ebfa153050845c7717f047e64041f410f09a91d7e18859",
+        "git_blob_sha": "03201101f0de3dd719b7c08d88c6515dd8d37a17"
+      },
+      {
+        "role": "actual_physical_material_inverse",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261129/r1193_physical_material_and_bulk_export.py",
+        "name": "r1193_physical_material_and_bulk_export.py",
+        "bytes": 8712,
+        "sha256": "f281f06ca2bed5880cffcda4e58d849832d16f506a0d1a2afba90d98ee5032e9",
+        "git_blob_sha": "d2c61c3409ccb06922c8a9d90bce0341d56aa73d"
+      }
+    ],
+    "target": "One prescribed R1193 metric. Top Cartesian g=(1,0,(1+a(x)^2*r(y)/2)^2); side and floor use their fixed original forms. Never reset to a corrected F0.",
+    "finite_base": {
+      "native_subdiv": 12,
+      "native_flow_steps": 6,
+      "scope": "A single frozen finite RK/Hermite position with its own actual derivatives; analytical continuum bounds are not imported."
+    },
+    "initial_positions_may_move": true,
+    "phase_interval": [
+      0,
+      1
+    ],
+    "time_basis": "Chebyshev(2t-1) including degree0 and nonzero values at t=0",
+    "whole_correction": "Ambient Fourier word on every chart, plus C2 top tensor B-splines with all fixed pulse/taper breaks, multiplied by the true closed grip mask.",
+    "grip": {
+      "chart": "top",
+      "x": [
+        -0.13999,
+        0.13999
+      ],
+      "y": [
+        -0.1539,
+        -0.1536
+      ],
+      "closed": true
+    },
+    "required_reach_ratio": 0.1,
+    "required_held_ratio": 0.2,
+    "required_grip_ratio": 0.2,
+    "design_diameter_upper": 1.4,
+    "design_radius": 0.14,
+    "finite_position_envelope": 0.002,
+    "whole_ratios": "Every replay uses its own actual corrected t=0 whole image and diameter.",
+    "scope": "No finite sample, position envelope, prescribed analytic baseline, or prepared source supplies a continuum certificate."
+  },
+  "sparse_physical_solver": {
+    "spatial_matrix": "Exact CSR six-jet derivatives of every declared ambient and local feature; no coefficient or node truncation.",
+    "temporal_blocks": "Full actual group and combined pair-row column squares, then full per-column temporal principal blocks.",
+    "damping": "Physical coefficients, through augmented [J S; damping S].",
+    "position_envelope": "All current training nodes at all phases including zero. Full current norm filter and full convex norm oracle in the geometry bundle.",
+    "geometry_restoration": {
+      "geometry_bundle_iterations": 48,
+      "geometry_dual_iterations": 2048,
+      "geometry_dual_tolerance": 1e-11,
+      "geometry_bundle_tolerance": 1e-9,
+      "geometry_target_margin": 0.0001,
+      "geometry_proximal_factor": 4,
+      "geometry_proximal_multipliers": [
+        1,
+        16,
+        256
+      ],
+      "model": "Every training material/time 2-by-2 symmetric shape matrix with its full affine variation, and both current nearest distinct signed normal-ball rows.",
+      "zero_row": true,
+      "restoration_center": "Zero physical increment while the true finite geometry is infeasible; otherwise the original Gauss-Newton increment.",
+      "dual": "Finite simplex Frank-Wolfe with actual full-model primal and feasible dual values; only the complete affine oracle decides the recorded gap.",
+      "true_filter": "Run every original Gauss-Newton line factor first. Only after all are rejected, try each declared minimax direction with the same original position trust and eight original line factors; each candidate is reevaluated by the original complete finite geometry queries.",
+      "scope": "A current finite local model and its numerical gap. Nearest-ball derivatives do not cover all switching pairs; the real trial queries do. No continuum tube or convergence is inferred.",
+      "source": {
+        "role": "complete finite spectral ball and position minimax restoration",
+        "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261130/r1193_geometry_bundle_inverse.py",
+        "name": "r1193_geometry_bundle_inverse.py",
+        "bytes": 20325,
+        "sha256": "c68d484e6ff034eba3998d86e92ddeb54517f99fd63b219e82edd430bbb7c89d",
+        "git_blob_sha": "ec8e8ff5996613098f79820a2b06b8d5db5f63b0"
+      }
+    },
+    "fixed_target": "Independent target Gram and target Gaussian curvature; actual F0 may change with coefficients and never becomes the reference."
+  },
+  "mathematical_inputs": [
+    {
+      "path": "topics/visible-flex-larger-amplitude/results/R1193-an-axially-compensated-six-packet-sphere-at-finite-angle-with-whole-error-below-point0036.md",
+      "bytes": 12294,
+      "git_blob_sha": "92fa3521cb48aacade2995fee51a59811e759692",
+      "sha256": "a12da364821968c460c0368c110ada0be9d04672ff72701a524af941ae5f8169"
+    },
+    {
+      "role": "proof of full finite spectral geometry model and primal-dual restoration",
+      "path": "topics/visible-flex-larger-amplitude/results/R1195-full-finite-spectral-geometry-and-primal-dual-restoration-of-rejected-Cartesian-steps.md",
+      "name": "R1195-full-finite-spectral-geometry-and-primal-dual-restoration-of-rejected-Cartesian-steps.md",
+      "bytes": 14383,
+      "sha256": "d19e2d320d760fc541aa4cc4f554b696311f6f86a6ea7db367f73d5659a06c87",
+      "git_blob_sha": "f8f3b4b88ef2e1f1901ba8c8dd73216f2cae47fb"
+    }
+  ],
+  "actual": {
+    "status": "awaiting actual public triggering source",
+    "run": null,
+    "attempt": null,
+    "source_commit": null,
+    "science_exit": null
+  },
+  "original_rules": {
+    "root": {
+      "bytes": 10649,
+      "git_blob": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+      "sha256": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444"
+    },
+    "topic": {
+      "bytes": 2802,
+      "git_blob": "9800ba3be6e2f7d45518aa8b46b385e759be8e53",
+      "sha256": "03103037acd3f9b90750be108629a6369ef130265839c51644ce4b5f9e54d446",
+      "adopted_commit": "f6dc4bfb0030c53b4450fd2dc01eb3d42aab4395",
+      "required_reach_ratio": 0.1
+    }
+  }
+}

@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-11-30T18:24:40.021347+00:00在公共Actions临时partial sparse clone真实git pull --rebase至48c7f86be57552a1abe833c6aeaed3f816e0837f；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
+root于2026-11-30T18:24:44.545853+00:00在公共Actions临时partial sparse clone真实git pull --rebase至df25c5a1e482312ef54a7ba716bc82c2475d3769；随即核根README Git99c5ad8d06e939e6cfbbab1afdeffa5463f15f18及本题Git9800ba3be6e2f7d45518aa8b46b385e759be8e53未变，执行作者f6dc4bfb的全相reach≥.1D。每结论普通CLI推、NFF即时rebase重推，至少每小时真实pull。§16模型保持。本地exec仍不可用；API快照不冒真实pull。
 私库QUEUE进行中e8b9eb054e26b3614e5a1b080c87b4ad35e74a47。root独占refs/QUEUE，每结论普通推，NFF即时rebase或终端失效freshHEAD整合重推直到成功；禁force/冒pull/令牌入件。仅公开Actions科学，不增fixture/AST/准入、不缩原预算。先metadata，禁整读≥100KB/binary；题≤200MB，单件<5MB，MD<100KB，H<10KB，open<30KB。根§15raw留runner、保完整源参/run/整身份；活输入/父/唯一状态不退。
 完成：闭连通C²嵌入、全t强C²、一个固定g；D=diam整F0，固定有内点握径≥.2D，整像无对齐held≥.2D，含反射δE>0，所有t reach≥.1D，全relative metric算子≤1e−6；同g/参/全t真空间频率时间精化至机器/原容差、多时刻整mesh，再提高三比值。
 
@@ -24,7 +24,7 @@ root于2026-11-30T18:24:40.021347+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1191/1193新g。** 1191整几何比例齐而任fixed g误差>.004。1193六相包真纵流消mixed主项，解析整reach≥.141/D0<1.365/held>.28/闭握>.2799/E3，全operator<.0036而本标号任fixed g>.0008。三完整finite源已刊，六jet来自同RK/Hermite位置、独立g非I0；不得将解析管冒finite场证书。152放开全非握和F0的完整新包已普通刊入触发，真实run另记。
+- **R1191/1193新g。** 两解析场及全g正底按原稿/前H；R1193整.141管/D0<1.365/held>.28/闭握>.2799/E3不移借给152/153有限场。
 
 - **R1195/151实际运行。** source2daf5e9683da298ee0b1f499b6f2e0bd8f9187bf/run46468074047，PID2751/2767/2772。cap17:24:51原note中stage03全6接受（前三实际bundle）、doubled g=.012415290442263138/II1.0126616217232347；stage04全8接受其中5bundle，g=.011389341895280361/II1.0426688347344204仍败。该完整note48643B/Gita25ba05be1379a8c13f7b029087e253475f6a047；只是训练阶段实改善，原全18/9/9及207相21网继续。
 
@@ -148,7 +148,7 @@ root于2026-11-30T18:24:40.021347+00:00在公共Actions临时partial sparse clon
 
 
 
-- **R1197/152。** 独立R1193 g=(1,0,(1+a²r/2)²)，放开全非握和F0且g全t固定。source0485ee0a95a0535ea769ea09f1db8a30a7a82fb9/run46475288499；cap PID3050@17:37:28Z、signed2983@17:37:25Z，joint未返。cap17:49:09完整原note28280B/Gitc99388801f4163f29a7ef1ffae8305c823de8a64中前三种子均训练Rows首入因distinct training vertices collided失败、0迭代/0接受；双倍测g=.0025477393304192443/II6.855630449732237，另测侧角π/2近重复非已定位训练撞点。原18/9/9继续；153另修网格不放宽guard/预算。节点.002不冒全C0/tube。
+- **R1197/152。** R1193独立g=(1,0,(1+a²r/2)²)，全非握与F0自由而g全t固定。source0485ee0a95a0535ea769ea09f1db8a30a7a82fb9/run46475288499；cap/joint/signed真PID3050/2826/2983。cap前三及joint前四训练首入collision，后测π/2近重复非已定位训练对。joint18:02:41原39294B/Gitc7879ed15630fd938ae554815fe3e1e2e7628ebe另见stage04 iter1真实bundle16接受，g=.002544646475792116/II6.984815892359198；不是全stage或全管证书，原18/9/9继续。
 
 
 
@@ -175,3 +175,5 @@ root于2026-11-30T18:24:40.021347+00:00在公共Actions临时partial sparse clon
 <!--run151-r1165-geometry-bundle-joint-cartesian-->151 [实测](notes/run151-r1165-geometry-bundle-joint-cartesian-46468074047-1.json) 双README真pull d7518c998204523a6fb8ea852ace3000009ba24e
 <!--run148-r1165-full-cartesian-cap-and-rim-->148 [实测](notes/run148-r1165-full-cartesian-cap-and-rim-46428978826-1.json) 双README真pull d76dad7fc02c412fb9704fb02c474ba724800b8d
 <!--run151-r1165-geometry-bundle-cap-and-rim-->151 [实测](notes/run151-r1165-geometry-bundle-cap-and-rim-46468074047-1.json) 双README真pull e5e74b8f74a0c84719864f332651fa97376b26c9
+
+- **153完整新运行入口。** 六新文件全刊触发，真实run/PID须看原note；17项完整科学闭包直接复用152的19568B原参数，g/几何/种子/全18训练9冻结9refit/207相21网及线性预算逐值不变。只在三角化前统一64eps尺度物质别名，所有不同保留侧角/共rim和原collision/全signed pair守卫仍在；报实际mesh历史整身份与真实碰撞两标签。准备和采样修复不冒数值或连续管。

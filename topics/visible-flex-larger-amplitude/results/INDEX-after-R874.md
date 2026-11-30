@@ -77,3 +77,5 @@
 - [R1205](R1205-two-moving-developable-disks-a-macroscopic-grip-rotation-and-a-periodic-orthogonal-coordinate-flow-on-the-whole-thick-sphere.md)：双完整可展盘、厚闭体及宏握旋转；两原对角/真S¹消mixed，但同g余两行有实站正底，继续修全场。
 
 - [R1210](R1210-the-flat-periodic-belt-of-the-initial-R1205-metric-excludes-every-positive-time-hard-upper-cap-even-as-a-bounded-reach-zero-error-limit.md)：原平闭柱排每个正相指定上帽的exact及统一正reach下误差→0；仅给非量化正底，握外帽可释放。
+
+- Run153：同R1193固定g/全部原152参数和预算，修三角化前物质舍入别名；完整源/请求/交付为run153-r1193-whole-fixed-metric，科学成败由真实run/PID原返回判。

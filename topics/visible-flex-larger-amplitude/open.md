@@ -18,7 +18,7 @@
 
 - 151 run46468074047/source2daf5e9683da298ee0b1f499b6f2e0bd8f9187bf，PID2751/2767/2772。R1195的完整Rayleigh谱、双signed当前最近点局部凸minimax保所有原GN候选和实际fresh几何接收。cap原17:24:51记录显示stage03六步全接受，首三bundle；stage04八步全接受其中五bundle，doubled g=.011389341895280361/II1.0426688347344204仍失败。全部18训练/9冻结/9refit及207相21整网不减；不能将一次训练改善冒全g或全管。
 
-- 152 run46475288499/source0485ee0a95a0535ea769ea09f1db8a30a7a82fb9，完整11源参/control已实际刊入。cap真PID3050@17:37:28Z、signed2983@17:37:25Z，joint未返。cap原17:49:09记录前三种子均因distinct training vertices collided在Rows初构造失败，0迭代/0接受，原完整后缀继续。后测side(u=.5125)两个π/2角仅差约4e−15；这是网格问题线索，不冒实际训练碰撞对。153拟仅修采样合并，保所有碰撞/全点对/拓扑检查、同R1193固定g和原18/9/9、207相21网、128–384 Krylov/refit。全非握/F0含时间常数项、ambient词和嵌套C²样条仍放开；节点.002及解析.141都不冒新场连续管。
+- 152 run46475288499/source0485ee0a95a0535ea769ea09f1db8a30a7a82fb9，cap/joint/signed真PID3050/2826/2983。cap前三及joint前四初始Rows collision；joint18:02:41原39294B记录在stage04 iter1真正接受bundle16，g=.002544646475792116、II6.984815892359198、position departure4.68749537276137e−6；完整该阶段尚未返，不能称152整个零迭代。三家原18/9/9及207相21网继续，原原件保留；153另修物质采样，原source和正在跑的后缀不变。
 
 各当前原note及其完整source/params/request/delivery是状态依据。原科学raw的大JSON/npz/mesh只按whole身份登记、不整读或拆读；小原记录的已返回、未返回和不同source不能互补。
 
@@ -49,3 +49,5 @@ R1208对R1206原g/闭H给任意C²精确等距浸入的全像held<.160≤.080D�
 R1205新双可展帽同真实闭体：整reach≥.230/D0<2.29/held>.474/闭握≥.476/E3>0，曲率包不反号且H在内在平上帽；原两对角exact，真S¹流消完整mixed后余U_u²与1−(pC′z)²，全误差<.374而实站log比>.149。完整几何不冒全g；指定终帽的flat闭母线障碍由R1210另审，继续自由帽/新g。 详见[完整R1205](results/R1205-two-moving-developable-disks-a-macroscopic-grip-rotation-and-a-periodic-orthogonal-coordinate-flow-on-the-whole-thick-sphere.md)；下一步必须真正改变空间返回或硬帽条件，不继续当前同一实站有底的标号场。
 
 R1210对R1205原g证明每个固定t>0的指定上帽在真实初始平周期带上不可exact延拓，允许下帽/整空间壁自由；同任正reach下连误差→0序列亦排。用实际g_j最短路的空间曲率界先取uniform极限，再二差得C¹,¹，不假定g_j导数受控；非量化正floor不冒1ppm。关键帽小开片在握区外，继续释放帽或换真实g。 详见[完整R1210](results/R1210-the-flat-periodic-belt-of-the-initial-R1205-metric-excludes-every-positive-time-hard-upper-cap-even-as-a-bounded-reach-zero-error-limit.md)。保全部R1205正面几何与固定残差；不将这个特定hard-cap障碍外推为总题不可能。
+
+153 六件完整新源/control包：`computations/run153-r1193-whole-fixed-metric-request.json`和`run153-r1193-whole-fixed-metric-complete-delivery.json`绑定17项完整科学源。原152完整参数19568B/Git207bd7644666a4dd99edb8b244e58ef64fe95ecd原样共享，全部fixed_geometry/settings/三家预算不变；显式Mesh factory修原scalar及三角化前二维舍入重复，命名节点优先且不同保留rim/侧角不按短弦删。原所有Rows/法球/空间目标/幅值检查与完整native/doubled/refit终端均复用；异常只补真实非self最近pair。原内层152返回格式公开复用，外层153真source/run/PID及实际构造whole SHA区分。待实际全量返回，再按真实瓶颈继续；原148/150/151/152仍按各自完整后缀执行。
