@@ -1,0 +1,825 @@
+{
+  "schema": "seventeen-completed-source-publication-step-projection-copies-v1",
+  "basis": "903d0f1b04531b6e8744df3a55a146bb2c947651",
+  "reader": {
+    "role": "restore completed source-publication queue projections",
+    "path": "topics/visible-flex-larger-amplitude/scripts/restore_ret100s_publication_queue_rows.mjs",
+    "name": "restore_ret100s_publication_queue_rows.mjs",
+    "bytes": 1392,
+    "sha256": "dfba2c8666dc3cd014a85a91a436d767d8323725b1c3f7f3d4297d7feb03c895",
+    "git_blob_sha": "f5b66309f9717e8977c2235ae93ddeeb46994b2e"
+  },
+  "rows": [
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run01-original-source-publications.json",
+        "name": "ret100s-run01-original-source-publications.json",
+        "bytes": 12186,
+        "sha256": "31e1d068be7139e3cc188e71f1e4e7a7f8e3d97e4a38c0d0c78f24f7953c5e9c",
+        "git_blob_sha": "fc8c3def0531e62c51b919f70d540655368a45f0"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run01-original-source-publications.json",
+        "name": "ret100s-run01-original-source-publications.json",
+        "bytes": 3296,
+        "sha256": "857d32ee0fd55e86234cafa8205c7f5762d444be1ebb9f1d7a28f44e98f4185d",
+        "git_blob_sha": "18e5d8bbb2c893f06a050b778c2622c8f7e596a7"
+      },
+      "verified_source_projections": [
+        [
+          "49de46d75801dc143197e913edf46c2b49551c96",
+          "c0a3d9bba2de697fddc945c9608bc2f03f96d1b1",
+          4
+        ],
+        [
+          "49de46d75801dc143197e913edf46c2b49551c96",
+          "8b9dc8c78433990e734130033efd0fa74f5bea04",
+          3
+        ],
+        [
+          "49de46d75801dc143197e913edf46c2b49551c96",
+          "e9b45940f995f9760e8c47de352a36abce9d8fa7",
+          49
+        ]
+      ],
+      "bytes_saved": 8890,
+      "original_note_inverse_sha256": "31e1d068be7139e3cc188e71f1e4e7a7f8e3d97e4a38c0d0c78f24f7953c5e9c",
+      "full_lexical_inverse_report_bytes": 12186
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run02-original-source-publications.json",
+        "name": "ret100s-run02-original-source-publications.json",
+        "bytes": 11053,
+        "sha256": "07ac4078cd62af0b03ffad09f275e3356e9308a2a80dca5dc762c3e61a9ee05e",
+        "git_blob_sha": "6678723907141dd23012346ecf15e3244324ae2c"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run02-original-source-publications.json",
+        "name": "ret100s-run02-original-source-publications.json",
+        "bytes": 7348,
+        "sha256": "2c453ffc36e6c71488e894f48fd4a0f7389bb1d7d0b3c832d9b55c260cbb7aac",
+        "git_blob_sha": "06c3a44f9ec776b5115684e74edbf1b63ebe7f11"
+      },
+      "verified_source_projections": [
+        [
+          "2621cf90d188d31100b7734a35693ea9727ddac6",
+          "98e0756ddc5594eb3d29358880be4a0c809039c7",
+          3
+        ],
+        [
+          "2621cf90d188d31100b7734a35693ea9727ddac6",
+          "b37870d70ba22ddf5ecd1d31a515249eb39b8ccb",
+          2
+        ],
+        [
+          "97d24ef0fc5b4f3ad6fb738f97e9b9cc6e60c153",
+          "ed41f3181944354c834314b3f82d2d2eea721cec",
+          6
+        ],
+        [
+          "01b98351b40385675c5cf85bdd4ea28637055a24",
+          "69fa761f394d99465266c939f2988e990c20fc43",
+          12
+        ]
+      ],
+      "bytes_saved": 3705,
+      "original_note_inverse_sha256": "07ac4078cd62af0b03ffad09f275e3356e9308a2a80dca5dc762c3e61a9ee05e",
+      "full_lexical_inverse_report_bytes": 11053
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run03b-original-source-publications.json",
+        "name": "ret100s-run03b-original-source-publications.json",
+        "bytes": 5854,
+        "sha256": "995b1e2f90be36d80676ff6570206fd4e79d46f880f8b67104bfe8f6c3a981fe",
+        "git_blob_sha": "01be7af17c6103f92cf4ac047ce4996083dc4adb"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run03b-original-source-publications.json",
+        "name": "ret100s-run03b-original-source-publications.json",
+        "bytes": 3271,
+        "sha256": "9a28ceda2cb8e76205d3e585fad3d800fbd315a6172f066f7530c916dcdc3ae5",
+        "git_blob_sha": "1753716e1aadbd93be92f2e9be8ae52375e321c0"
+      },
+      "verified_source_projections": [
+        [
+          "75f6d0adc1e7f2ee6da455453e53c9e3e5fcda49",
+          "605c8031620da36e26b00fde08bada1e1612d2a9",
+          2
+        ],
+        [
+          "75f6d0adc1e7f2ee6da455453e53c9e3e5fcda49",
+          "4c4926b469fcbe3c144cba9933a4ac263e02f743",
+          5
+        ],
+        [
+          "a4e081b9509fd211644ea227ba87403ca7ea1275",
+          "0a9a13e8a69ef4b7fb488b3d27e582b6e4220de0",
+          9
+        ]
+      ],
+      "bytes_saved": 2583,
+      "original_note_inverse_sha256": "995b1e2f90be36d80676ff6570206fd4e79d46f880f8b67104bfe8f6c3a981fe",
+      "full_lexical_inverse_report_bytes": 5854
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-06-original-source-publications.json",
+        "name": "ret100s-run04-06-original-source-publications.json",
+        "bytes": 1850,
+        "sha256": "ff63986c33a0216314db7189301db3f5cefefc2bd6db953c1223592b77b8d7ff",
+        "git_blob_sha": "51d1c33c10c300cb57689becc8e963dbc72b3668"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-06-original-source-publications.json",
+        "name": "ret100s-run04-06-original-source-publications.json",
+        "bytes": 1592,
+        "sha256": "76d20d57a2e0a700390d2ea821f18e6770c7d6ef55a1687606c0934e8086dae2",
+        "git_blob_sha": "81705146c0a88f93a93e15299b1f99f49b720938"
+      },
+      "verified_source_projections": [
+        [
+          "02e4d60c5bff539a645301b6e5f888904db5d9ea",
+          "40e0b145cc5d78dc3dd6b657cb34b8e11c4f8896",
+          2
+        ]
+      ],
+      "bytes_saved": 258,
+      "original_note_inverse_sha256": "ff63986c33a0216314db7189301db3f5cefefc2bd6db953c1223592b77b8d7ff",
+      "full_lexical_inverse_report_bytes": 1850
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-original-source-publications.json",
+        "name": "ret100s-run04-original-source-publications.json",
+        "bytes": 5444,
+        "sha256": "6952a5d7ea350bbc587a6046230361c1c4330d138a1edea8389d2cba70a79f4c",
+        "git_blob_sha": "fcf427c2a51a2e9fc8c3b2d84b5e382be1b994e5"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run04-original-source-publications.json",
+        "name": "ret100s-run04-original-source-publications.json",
+        "bytes": 2211,
+        "sha256": "3261d26468d3fd462efbb451a998481d138f7ba6fa67ecf7b1f5b3b21b839f90",
+        "git_blob_sha": "4b158ae7ef6d1bee528a1ba1578bd4b8e0696e4d"
+      },
+      "verified_source_projections": [
+        [
+          "fe16e9225d78d2a67182c5a48fae8e649abfbf9c",
+          "d2e316a313909dcc3ed019d923f2f5be9fb8ed43",
+          17
+        ],
+        [
+          "fe16e9225d78d2a67182c5a48fae8e649abfbf9c",
+          "9078ccf8b62ace1570d9c88456bb790a45c3e7fe",
+          2
+        ]
+      ],
+      "bytes_saved": 3233,
+      "original_note_inverse_sha256": "6952a5d7ea350bbc587a6046230361c1c4330d138a1edea8389d2cba70a79f4c",
+      "full_lexical_inverse_report_bytes": 5444
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run05-original-source-publications.json",
+        "name": "ret100s-run05-original-source-publications.json",
+        "bytes": 19090,
+        "sha256": "5238a6577f36ddc50de4c06026f548de5abd096876191b90c4e4a36f8b9be45e",
+        "git_blob_sha": "f322c487d6772e5e2778b12d8bbb3b3bf08628b7"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run05-original-source-publications.json",
+        "name": "ret100s-run05-original-source-publications.json",
+        "bytes": 9759,
+        "sha256": "71183f621c4c4e348e99f7e992bfa8d0f279bd80c10f1cc88b276aa915925e0b",
+        "git_blob_sha": "c02a48729ccdc4094bc1e59b2aa5b0faad032d89"
+      },
+      "verified_source_projections": [
+        [
+          "a93699427718235cb07d70c8f0971e5981dbfbe1",
+          "deb74309185e739e09bc75fbaf68978f16c3c1ff",
+          9
+        ],
+        [
+          "a93699427718235cb07d70c8f0971e5981dbfbe1",
+          "eaaa54fe8edc20e122e7baa1885ef5e085b8d041",
+          5
+        ],
+        [
+          "a93699427718235cb07d70c8f0971e5981dbfbe1",
+          "99f69b8b4e715d17b1bf864c1f27ddafae476505",
+          2
+        ],
+        [
+          "4b892504f20ea409eea9159f558887d4db3a247d",
+          "8e8b69b12e9250c1cd855c41adc590133539e076",
+          9
+        ],
+        [
+          "4b892504f20ea409eea9159f558887d4db3a247d",
+          "52ce40fa1713ab9e71b6566df2dfe6afcd5e3b49",
+          2
+        ],
+        [
+          "30e589214abe6fe485eabc26ff2028d52d109e5c",
+          "ded984f7df7abeea314e7e6efdc881d13e6b4aba",
+          2
+        ],
+        [
+          "a3da90d7987144772dbaa0aa2357cf975a61f117",
+          "63f26dd9ebb78b28688d8c64697e28b45f961cdc",
+          10
+        ],
+        [
+          "a3da90d7987144772dbaa0aa2357cf975a61f117",
+          "df219d3214ba89537452f09a2c5e5b3463c6525b",
+          2
+        ],
+        [
+          "3b0d7cdf05d7fada1a5c4a81ec7fd13c3bcd25e9",
+          "fc013216a5cb17a7cb07f250839a3b81989bf6ed",
+          10
+        ],
+        [
+          "3b0d7cdf05d7fada1a5c4a81ec7fd13c3bcd25e9",
+          "8afd4b046bacf4d952f0e43441e83de37b4dfec1",
+          2
+        ]
+      ],
+      "bytes_saved": 9331,
+      "original_note_inverse_sha256": "5238a6577f36ddc50de4c06026f548de5abd096876191b90c4e4a36f8b9be45e",
+      "full_lexical_inverse_report_bytes": 19090
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run06-original-source-publications.json",
+        "name": "ret100s-run06-original-source-publications.json",
+        "bytes": 7238,
+        "sha256": "c3765942b16a4437dce687c9e2120770657a6a46ab223409094e3cd97f644530",
+        "git_blob_sha": "ce865fbcf72b7cbaa0ffd80f1bc8722d312b4799"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run06-original-source-publications.json",
+        "name": "ret100s-run06-original-source-publications.json",
+        "bytes": 4760,
+        "sha256": "cf27e082c002477d610a6758553b41fe54b5c8b20eaaa44ea48e4a30e6538ce2",
+        "git_blob_sha": "5608913c122bea93e391a51a4889b553d0ddabd1"
+      },
+      "verified_source_projections": [
+        [
+          "6452508d6135797cf27f15af6df7cc6f0bb17013",
+          "797c6631aaee610bda6c964bbb45c66c73181dc3",
+          7
+        ],
+        [
+          "d8e94b825e6d908d14d4879f3f9d1ce960e3f954",
+          "3c79b9f36661dcb6314e103549481c2f44c0aeb9",
+          4
+        ],
+        [
+          "d8e94b825e6d908d14d4879f3f9d1ce960e3f954",
+          "a8fa71d3664cf18ca23a46c2167acb835f48ba6a",
+          2
+        ],
+        [
+          "d8e94b825e6d908d14d4879f3f9d1ce960e3f954",
+          "7667b2d33cb583e8a7ba24ebdca5c675b3f0eb1f",
+          1
+        ]
+      ],
+      "bytes_saved": 2478,
+      "original_note_inverse_sha256": "c3765942b16a4437dce687c9e2120770657a6a46ab223409094e3cd97f644530",
+      "full_lexical_inverse_report_bytes": 7238
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run07-original-source-publications.json",
+        "name": "ret100s-run07-original-source-publications.json",
+        "bytes": 2860,
+        "sha256": "cd25ed74c8fb7fbabe2cc8e4ca772c33a3dec56be9258ef9966c4d6e806e8630",
+        "git_blob_sha": "680ba9d2f5ddb78804ae0f67587ff2526f4890a3"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run07-original-source-publications.json",
+        "name": "ret100s-run07-original-source-publications.json",
+        "bytes": 1904,
+        "sha256": "6196f1c6415f1d95da945226e6da48bfb280ce19454e1da1dad9c62d58170b54",
+        "git_blob_sha": "3f2bcd233fe3008167deff9ffaf26b276b504818"
+      },
+      "verified_source_projections": [
+        [
+          "e9f24b8d18967ceece19d12e52667fad6c88eb8d",
+          "a857f91330bd5a695a773ab066f3077f9d93ec5c",
+          1
+        ],
+        [
+          "e9f24b8d18967ceece19d12e52667fad6c88eb8d",
+          "0e5d31eb021cfa60ba3cf9e8a443f411e1996f11",
+          5
+        ]
+      ],
+      "bytes_saved": 956,
+      "original_note_inverse_sha256": "cd25ed74c8fb7fbabe2cc8e4ca772c33a3dec56be9258ef9966c4d6e806e8630",
+      "full_lexical_inverse_report_bytes": 2860
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run08-original-source-publications.json",
+        "name": "ret100s-run08-original-source-publications.json",
+        "bytes": 17502,
+        "sha256": "a08a6d8f23d0abeea7e443fe40c48e0dec78fff7f0b0160d155ac86a947430c5",
+        "git_blob_sha": "def01491d13b82e8a6ad0b7038c51ad287a383ea"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run08-original-source-publications.json",
+        "name": "ret100s-run08-original-source-publications.json",
+        "bytes": 13283,
+        "sha256": "c0373c7d699674d1a484a416fd75b7cfeb9b5e8a2517ca2023792c3ba189706c",
+        "git_blob_sha": "cecc081bebeb219b5118300f3f34242379b6d0bd"
+      },
+      "verified_source_projections": [
+        [
+          "612d82679c59a11778e4218e36c23b348609a52f",
+          "bc402efc2d8c1fc2ba49b78fb5e3e10121428afe",
+          2
+        ],
+        [
+          "612d82679c59a11778e4218e36c23b348609a52f",
+          "4008bc36c40d78a807efbec777b0e16ab3f043fc",
+          2
+        ],
+        [
+          "612d82679c59a11778e4218e36c23b348609a52f",
+          "97aa64b770a5583e68894decc900f023230f040f",
+          2
+        ],
+        [
+          "a369d48b7724246e1b8a0e868ebc32b90e720372",
+          "ca3008ebd5cb61dbef67eb9591fc46fcb1a9ebc1",
+          2
+        ],
+        [
+          "73215fb2696fb6e921bdc8bb8ec7d559a43d0eb1",
+          "2b56c81b3c356ad6d6e4d208d419c0dfd9061c7a",
+          3
+        ],
+        [
+          "73215fb2696fb6e921bdc8bb8ec7d559a43d0eb1",
+          "3eb5fc7d1ae716c5ed96444cb38b6d296b024046",
+          3
+        ],
+        [
+          "291adcd2b2f4de1dac4c7118dbce69b471dc5813",
+          "2484b654fbbd37a6a0c333844420cd4cd370c5f7",
+          2
+        ],
+        [
+          "291adcd2b2f4de1dac4c7118dbce69b471dc5813",
+          "f356a474c8750ca01b050ca8b14a3723544654c2",
+          4
+        ],
+        [
+          "f73d7ab9311f92b9da34596e5317a3a66cca730c",
+          "3831f735258198f98b20c4e70c3c30f7ff8cf2e5",
+          2
+        ],
+        [
+          "f73d7ab9311f92b9da34596e5317a3a66cca730c",
+          "2de90dbe318458acf878ec1ea2647ab06904ad5d",
+          2
+        ]
+      ],
+      "bytes_saved": 4219,
+      "original_note_inverse_sha256": "a08a6d8f23d0abeea7e443fe40c48e0dec78fff7f0b0160d155ac86a947430c5",
+      "full_lexical_inverse_report_bytes": 17502
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run09-original-source-publications.json",
+        "name": "ret100s-run09-original-source-publications.json",
+        "bytes": 19113,
+        "sha256": "173a75ac78f52c153c31f959a355d0db0b5c0062a4a795ae3fd02beb08eb0e1a",
+        "git_blob_sha": "30ee62de986b433376437103d27e892a39b0d0cc"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run09-original-source-publications.json",
+        "name": "ret100s-run09-original-source-publications.json",
+        "bytes": 13611,
+        "sha256": "f73aceb23a68e1f2ce998c6e5b7be6d7030729ed7fb85fc27b34eb4cdae9dba8",
+        "git_blob_sha": "9dae747ead4921a86d431842982bf499a35f0377"
+      },
+      "verified_source_projections": [
+        [
+          "958632ebb7d24f7c8875ec5a357dbb7f706ad797",
+          "ccdf0fbf38aef4eaad17a833c42467c5ce4484c5",
+          2
+        ],
+        [
+          "958632ebb7d24f7c8875ec5a357dbb7f706ad797",
+          "71807e55fb0a35295b59cd7c46cc1ade09195d1b",
+          2
+        ],
+        [
+          "958632ebb7d24f7c8875ec5a357dbb7f706ad797",
+          "984b2934d046e4ef31d2417caf080fc8987ff6af",
+          2
+        ],
+        [
+          "852bfb85ddec216322ee9ff490ebcb24b24cc029",
+          "dc7d14df250de76c11446a322b0a094bf5348c51",
+          4
+        ],
+        [
+          "852bfb85ddec216322ee9ff490ebcb24b24cc029",
+          "425955481af622818aceab428667a226f174e7d8",
+          1
+        ],
+        [
+          "ee9a62c059eeab4456936ebf47f0e8e0d67a5d81",
+          "69aca194267940f9a61c9822ae6662d9332b04f4",
+          3
+        ],
+        [
+          "ee9a62c059eeab4456936ebf47f0e8e0d67a5d81",
+          "e737034916a2d51e1c5e51d9a068082789a6dc30",
+          1
+        ],
+        [
+          "2fa7f0238f1d5b3015e5897223076eb278d87834",
+          "aa5d8b6f8df0fe266076e6f97a95f5236834b585",
+          1
+        ],
+        [
+          "aa685bb4003b3ecbaf42cf74b872ec0b4d83c704",
+          "c5bf65476ff323743541adb42e20d31e477be39c",
+          6
+        ],
+        [
+          "aa685bb4003b3ecbaf42cf74b872ec0b4d83c704",
+          "793393297563ba853452b103b6b492efcf966575",
+          2
+        ],
+        [
+          "52c6161142b64f955b6ade2e83257ede4f810a01",
+          "979888b6ec71b7bc53a5eb473c9aca92d2a52399",
+          7
+        ],
+        [
+          "52c6161142b64f955b6ade2e83257ede4f810a01",
+          "42a5600229d918ba16d6b83a0935a70544dc75b7",
+          1
+        ]
+      ],
+      "bytes_saved": 5502,
+      "original_note_inverse_sha256": "173a75ac78f52c153c31f959a355d0db0b5c0062a4a795ae3fd02beb08eb0e1a",
+      "full_lexical_inverse_report_bytes": 19113
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run10-original-source-publications.json",
+        "name": "ret100s-run10-original-source-publications.json",
+        "bytes": 3240,
+        "sha256": "d8df8fc3370bdb4420dc1086a25c99b2ed5ea889f8ff9ceaefb8d4452304f8ce",
+        "git_blob_sha": "d575823fedd12b3e17004750e23b8fd7b0a35503"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run10-original-source-publications.json",
+        "name": "ret100s-run10-original-source-publications.json",
+        "bytes": 2701,
+        "sha256": "b6e430a0a9a421eb36127974afe68466492be828d48efdac2d2cb38fabacf75a",
+        "git_blob_sha": "54bb9421242ecd4d425ef6f94d787995059c9f3a"
+      },
+      "verified_source_projections": [
+        [
+          "629b5d965d072cad7c405576ce89c7cd2054750c",
+          "9ff6a4417bf86c034b879abf9a72c84129b38b0f",
+          3
+        ],
+        [
+          "629b5d965d072cad7c405576ce89c7cd2054750c",
+          "4b943c8e19c4a8fec48b7299e6288851b3cbeeca",
+          1
+        ]
+      ],
+      "bytes_saved": 539,
+      "original_note_inverse_sha256": "d8df8fc3370bdb4420dc1086a25c99b2ed5ea889f8ff9ceaefb8d4452304f8ce",
+      "full_lexical_inverse_report_bytes": 3240
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run11-original-source-publications.json",
+        "name": "ret100s-run11-original-source-publications.json",
+        "bytes": 4027,
+        "sha256": "e3fc0d32c12debdf8c1e6e5e4d7318db793e7548edf76c74969444692e96c013",
+        "git_blob_sha": "fdb35dd0ea16ceac2b85a1f4c320867bc5a69e92"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run11-original-source-publications.json",
+        "name": "ret100s-run11-original-source-publications.json",
+        "bytes": 3473,
+        "sha256": "708e9fa92d9dbf713759c50cb7c87f0c18a07b8f82f4e988dd6b22a0f5e5ffe5",
+        "git_blob_sha": "e66898163ada37c80e53cf8da0d6de13609acf1c"
+      },
+      "verified_source_projections": [
+        [
+          "8b6c340e6640bb240dedf708f8b9ad52649eadbd",
+          "acae58ca775ca3f3933fe1933f65c39f2f20da0f",
+          2
+        ],
+        [
+          "8b6c340e6640bb240dedf708f8b9ad52649eadbd",
+          "b5d327bf7b2b7a753cea469f89251a1e4e59d8b1",
+          2
+        ]
+      ],
+      "bytes_saved": 554,
+      "original_note_inverse_sha256": "e3fc0d32c12debdf8c1e6e5e4d7318db793e7548edf76c74969444692e96c013",
+      "full_lexical_inverse_report_bytes": 4027
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run12-14-original-source-publications.json",
+        "name": "ret100s-run12-14-original-source-publications.json",
+        "bytes": 3069,
+        "sha256": "8ac3ab9e3322335fb5a333a163a09ee40a0b5244bc4f6a2dfeb4d160cffd8d8f",
+        "git_blob_sha": "e26b023c3acf114db2b522abe280e9ef68453e49"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run12-14-original-source-publications.json",
+        "name": "ret100s-run12-14-original-source-publications.json",
+        "bytes": 2549,
+        "sha256": "0936731509a5a944cd66e0bd9253fc348a9e03339a38b35d72fcf666bdbf3e37",
+        "git_blob_sha": "4303b2e583ecb08795b68a00d92b810035404856"
+      },
+      "verified_source_projections": [
+        [
+          "0a5df987582f42adf0d2ffd17b5b063cf8f7f78d",
+          "e10fce334aea173097ee2d79726f49dd2c7d3109",
+          2
+        ],
+        [
+          "0a5df987582f42adf0d2ffd17b5b063cf8f7f78d",
+          "3111a25616f1e28b1f1e0d521c1dae036acdc68d",
+          2
+        ]
+      ],
+      "bytes_saved": 520,
+      "original_note_inverse_sha256": "8ac3ab9e3322335fb5a333a163a09ee40a0b5244bc4f6a2dfeb4d160cffd8d8f",
+      "full_lexical_inverse_report_bytes": 3069
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-14-original-source-publications.json",
+        "name": "ret100s-run13-14-original-source-publications.json",
+        "bytes": 5173,
+        "sha256": "92e073480e8a01f1908520773c659e6d3e034546ea2858e4ddfd75ed2b89bf9d",
+        "git_blob_sha": "e6cfd7f2827b30e5ae948311f66308144c88497a"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-14-original-source-publications.json",
+        "name": "ret100s-run13-14-original-source-publications.json",
+        "bytes": 4037,
+        "sha256": "443ad0d8b20c7d9e5e445cb35d1cd81b99f3d212150eade3bf09e0562431f3e6",
+        "git_blob_sha": "b030dad42840a82044e2bdcbc563cc361e794396"
+      },
+      "verified_source_projections": [
+        [
+          "ae8d223e3ed43c4efb33a07b4619328d1808d734",
+          "eb2bbf6f58586134ddb65bf3d76a6916e11d7b82",
+          1
+        ],
+        [
+          "ae8d223e3ed43c4efb33a07b4619328d1808d734",
+          "1995f5497ef2aff4d76a400e7e58c2712f90613c",
+          1
+        ],
+        [
+          "ae8d223e3ed43c4efb33a07b4619328d1808d734",
+          "0eb8d6958cc21353d7ef9cf86829f9b9026448ff",
+          1
+        ],
+        [
+          "ae8d223e3ed43c4efb33a07b4619328d1808d734",
+          "6af94cd255bfed411215bd025cc3420abe6a532c",
+          1
+        ],
+        [
+          "ae8d223e3ed43c4efb33a07b4619328d1808d734",
+          "ab513f3b5d96af225bf5668ca9c4158e6fc25f29",
+          3
+        ]
+      ],
+      "bytes_saved": 1136,
+      "original_note_inverse_sha256": "92e073480e8a01f1908520773c659e6d3e034546ea2858e4ddfd75ed2b89bf9d",
+      "full_lexical_inverse_report_bytes": 5173
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-original-source-publications.json",
+        "name": "ret100s-run13-original-source-publications.json",
+        "bytes": 3810,
+        "sha256": "6ebb67bfb1b7d8ca8ca77e94bfd045144be02e7990051d3fc1db43f89115c175",
+        "git_blob_sha": "89590d6c87d6d8d156a8ad979b295061d66c79f8"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run13-original-source-publications.json",
+        "name": "ret100s-run13-original-source-publications.json",
+        "bytes": 2914,
+        "sha256": "470f5282f812525a660c61075c2472ed620db3829e571bf9d5e215266b1cd843",
+        "git_blob_sha": "973056e2c85464a032b737c8490cad48b74d1573"
+      },
+      "verified_source_projections": [
+        [
+          "4c9ce37e5dad6260895fd5ed0d758286a341ed52",
+          "9cdad312adcd7fa824776ccc40799f75bd907bdf",
+          1
+        ],
+        [
+          "4c9ce37e5dad6260895fd5ed0d758286a341ed52",
+          "806959f863a0df261f5d61a7b1deb7d246ca122b",
+          1
+        ],
+        [
+          "4c9ce37e5dad6260895fd5ed0d758286a341ed52",
+          "ca72881fd243d1622b79502bab248991ea65029f",
+          3
+        ]
+      ],
+      "bytes_saved": 896,
+      "original_note_inverse_sha256": "6ebb67bfb1b7d8ca8ca77e94bfd045144be02e7990051d3fc1db43f89115c175",
+      "full_lexical_inverse_report_bytes": 3810
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run14-original-source-publications.json",
+        "name": "ret100s-run14-original-source-publications.json",
+        "bytes": 1924,
+        "sha256": "2266303930083790904058930b87acf335bd1f1b11ac83bcf5c71724238cceba",
+        "git_blob_sha": "cfe1426094ba9aa7f1946bfba4049f324bbfcb7d"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run14-original-source-publications.json",
+        "name": "ret100s-run14-original-source-publications.json",
+        "bytes": 1849,
+        "sha256": "4fe273ab9fa11f6f50b976550bd064377380c1f79a77afd9dd4df05721d47d5f",
+        "git_blob_sha": "61e89e00ac42028eee0bc0447ac743694a3a3a11"
+      },
+      "verified_source_projections": [
+        [
+          "56836394a32512035b38aec85ed4db7872a07fba",
+          "2fa3b79e89f954fc90f71c93dc4873e2f28cd5e1",
+          1
+        ]
+      ],
+      "bytes_saved": 75,
+      "original_note_inverse_sha256": "2266303930083790904058930b87acf335bd1f1b11ac83bcf5c71724238cceba",
+      "full_lexical_inverse_report_bytes": 1924
+    },
+    {
+      "old_note": {
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run15-original-source-publications.json",
+        "name": "ret100s-run15-original-source-publications.json",
+        "bytes": 2757,
+        "sha256": "95a67ae800eda95c72d62988d81c13284b336233bfa9f960cff948e9f7afb2ed",
+        "git_blob_sha": "0bfd89d97b010bc062456bfe96a5653e061fe597"
+      },
+      "new_note": {
+        "role": "source-publication record with exact original step projection",
+        "path": "topics/visible-flex-larger-amplitude/computations/ret100s-run15-original-source-publications.json",
+        "name": "ret100s-run15-original-source-publications.json",
+        "bytes": 2484,
+        "sha256": "aab2f5e3e3fd669955d3c86a63f63a98ef38533f0f2617a3d67ecf63accad623",
+        "git_blob_sha": "c2c2f51ce331fd6e9e9cbbe59b6c0aee46f84082"
+      },
+      "verified_source_projections": [
+        [
+          "beb91b49356b21e7881f49c8d95ca5e30b3784ba",
+          "b1fc4c85be0c77a6266de04d2d1648bfdf17b68d",
+          1
+        ],
+        [
+          "beb91b49356b21e7881f49c8d95ca5e30b3784ba",
+          "2cc50ee7228c4b9977d052bcc37eee211f199851",
+          1
+        ]
+      ],
+      "bytes_saved": 273,
+      "original_note_inverse_sha256": "95a67ae800eda95c72d62988d81c13284b336233bfa9f960cff948e9f7afb2ed",
+      "full_lexical_inverse_report_bytes": 2757
+    }
+  ],
+  "net_topic_if_all": 43756,
+  "verified_whole_companion_projections": 68,
+  "verified_ordered_step_pairs": 272,
+  "original_publication_commits_checked": 35,
+  "original_archival_workflows": {
+    "10": [
+      45972294636,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "11": [
+      46000835895,
+      1,
+      "completed",
+      "failure"
+    ],
+    "12": [
+      46011377225,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "13": [
+      46028002241,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "14": [
+      46028184571,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "15": [
+      46031953783,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "09": [
+      45943410994,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "01": [
+      45762076394,
+      1,
+      "completed",
+      "success"
+    ],
+    "02": [
+      45800076687,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "03b": [
+      45820592817,
+      1,
+      "completed",
+      "success"
+    ],
+    "04": [
+      45857104277,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "05": [
+      45870334713,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "06": [
+      45904402595,
+      1,
+      "completed",
+      "success"
+    ],
+    "07": [
+      45909290354,
+      1,
+      "completed",
+      "cancelled"
+    ],
+    "08": [
+      45929088658,
+      1,
+      "completed",
+      "cancelled"
+    ]
+  },
+  "scope": "Seventeen administrative history records for already published source commits. For each changed list the immutable whole companion of less than 100000 bytes was independently read, its byte count and two digests checked, and its original ordered step id/script projection equaled the entire embedded list. All current whole scientific inputs, incomplete state, ready requests and source archives remain untouched. RET100S source restoration reads only its signed edit groups and source parents; its unmodified primary register signs all seventeen complete original administrative files. The separate portable/prepared publications remain unchanged. An original completed or cancelled host does not imply any unrecorded scientific return."
+}
