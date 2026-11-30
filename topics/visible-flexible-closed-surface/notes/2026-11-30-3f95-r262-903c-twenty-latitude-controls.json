@@ -2,10 +2,10 @@
   "scheme": "ascending-latitude-displacement-controls-v1",
   "source_tree": "770da5b2f6961fbf2c6507ce100208adce567c29",
   "sources": {
-    "guarded_solver": "f06604602745ffd772e6d217a2efff9eaaccaa2f9763914d3e0fc0196d940104",
-    "physical_basis": "7d5503e93d24729a67fec3436d4f5de948259494cfecf6227cc5d29af607be92",
-    "material_cone": "f3e096b52582f84eed05cbb3ade95b5f4e6bfee203d6479049b615b411913344",
-    "tail_directions": "6066d872b6184f6eaa2574cd49fae2d1439646a7627412570b6dc929c52a1d8a"
+    "3f95_r262_ascending_released_curvature_repair.py": "9a3a7b920d385355c0becaf3c63c4248d7cfc7035eadb6edea0b9968a6f1a8fb",
+    "3f95_r262_ascending_guarded_latitude_cone.py": "367d9fc25eaa375a9078c16acdd94c3b7a029bc749bf62d08b520a95ad78a23a",
+    "3f95_r262_ascending_material_cone.py": "cda4103910d9603021e366d85103120a47b358fe4bbb5b03048290d4639b3161",
+    "3f95_r262_ascending_tail_continue.py": "6066d872b6184f6eaa2574cd49fae2d1439646a7627412570b6dc929c52a1d8a"
   },
   "base": "c4b3713f461de59034b6744fb7197f5af6de70c003b0f6a045341896adf3a36d",
   "target": "a1b9686566539dd1d595ff96608057b969af516f55af9f0efa0e5b16e7da36e0",
@@ -1360,5 +1360,11 @@
   ],
   "whole_certificate": "0938770ea81ff22f0ee7744157859c4676cb865dd022720bb2c29870faf6e14c",
   "first_eight_reference_sha256": "755f35498211dd1d991bd9281b87aad64848b5fede6a9c9ddd5a190ba1b205e8",
-  "geometry_remaining": 3
+  "geometry_remaining": 3,
+  "first_eight_sources": {
+    "guarded_solver": "f06604602745ffd772e6d217a2efff9eaaccaa2f9763914d3e0fc0196d940104",
+    "physical_basis": "7d5503e93d24729a67fec3436d4f5de948259494cfecf6227cc5d29af607be92",
+    "material_cone": "f3e096b52582f84eed05cbb3ade95b5f4e6bfee203d6479049b615b411913344",
+    "tail_directions": "6066d872b6184f6eaa2574cd49fae2d1439646a7627412570b6dc929c52a1d8a"
+  }
 }
