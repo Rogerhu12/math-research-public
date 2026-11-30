@@ -91,9 +91,17 @@ def main(a):
     expected={"collar":g["collar"],"port":g["corrected_disk_port"],"frozen":g["frozen_reference"],
               "seed":image["seed"],"core":image["core"],"physical":image["physical"],"chart":image["chart"]}
     if image["background"]:expected["background"]=image["background"]
+    background_parent=False
+    if a.registered_97d and paths.get("background") is not None:
+        # A full-bridge successor carries that exact compact position as its
+        # immutable third spline group; its own active fourth group is separate.
+        if digest(paths["background"])!=expected["physical"]:
+            raise ValueError("The selected full family does not contain the registered compact 97d parent")
+        paths["physical"]=paths.pop("background")
+        background_parent=True
     if set(paths)!=set(expected) or any(digest(paths[k])!=v for k,v in expected.items()):
         raise ValueError("The labelled shortened physical family and actual source archives differ")
-    ancestor=Path(meta["exact_nest_parent"]) if meta.get("exact_nest_parent") else None
+    ancestor=Path(meta["exact_nest_parent"]) if meta.get("exact_nest_parent") and not background_parent else None
     if (digest(ancestor) if ancestor else None)!=image["exact_nest_parent"]:raise ValueError("Different exact nesting ancestor")
     F=S.actual_field(SimpleNamespace(**paths))
     S.nest.validate(paths["physical"],ancestor,F.L)
