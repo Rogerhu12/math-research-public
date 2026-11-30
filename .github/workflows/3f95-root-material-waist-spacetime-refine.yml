@@ -2,7 +2,6 @@ name: 3f95 actual material-constrained coarse and refined spacetime waist
 on:
   push:
     paths:
-      - '.github/workflows/3f95-root-material-waist-spacetime-refine.yml'
       - 'topics/visible-flexible-closed-surface/ci-queue/3f95-root-material-waist-spacetime-refine-trigger.txt'
   workflow_dispatch:
 permissions:
@@ -27,11 +26,11 @@ jobs:
           git -C public sparse-checkout set topics/visible-flexible-closed-surface/scripts
           git -C public checkout main
           git -C public -c merge.stat=false pull --rebase origin main
-          git -c credential.helper="$helper" clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private
-          git -C private -c credential.helper="$helper" sparse-checkout init --cone --sparse-index
-          git -C private -c credential.helper="$helper" sparse-checkout set
-          git -C private -c credential.helper="$helper" checkout main
-          git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main
+          git -c credential.helper="$helper" clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git private >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C private -c credential.helper="$helper" sparse-checkout init --cone --sparse-index >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C private -c credential.helper="$helper" sparse-checkout set >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C private -c credential.helper="$helper" checkout main >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C private -c credential.helper="$helper" -c merge.stat=false pull --rebase origin main >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
           date -u
           git -C public rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
           git -C private rev-parse HEAD HEAD:README.md
@@ -101,11 +100,11 @@ jobs:
           git -C "$pub" sparse-checkout set --no-cone '/README.md' '/topics/visible-flexible-closed-surface/README.md'
           git -C "$pub" checkout main
           git -C "$pub" pull --quiet --rebase origin main
-          git -c credential.helper="$helper" clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git "$priv"
-          git -C "$priv" sparse-checkout init --no-cone
-          git -C "$priv" sparse-checkout set --no-cone '/README.md'
-          git -C "$priv" -c credential.helper="$helper" checkout main
-          git -C "$priv" -c credential.helper="$helper" pull --quiet --rebase origin main
+          git -c credential.helper="$helper" clone --filter=blob:none --depth=1 --single-branch --branch main --no-checkout https://github.com/Rogerhu12/math-research.git "$priv" >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C "$priv" sparse-checkout init --no-cone >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C "$priv" sparse-checkout set --no-cone '/README.md' >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C "$priv" -c credential.helper="$helper" checkout main >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
+          git -C "$priv" -c credential.helper="$helper" pull --quiet --rebase origin main >> "$RUNNER_TEMP/private-git-transfer.log" 2>&1
           date -u
           git -C "$pub" rev-parse HEAD HEAD:README.md HEAD:topics/visible-flexible-closed-surface/README.md
           git -C "$priv" rev-parse HEAD HEAD:README.md
