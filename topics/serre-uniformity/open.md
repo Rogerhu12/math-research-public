@@ -22,6 +22,8 @@ R1063全Hecke消MW/真辛商不代最低两jet单位；R1058全根留数/七阶j
 
 ## O0：原一般p、固定四点与全局门
 
+[R1518](results/R1518-original-three-preimage-Frobenius-and-mixed-unit-traces.md)原Ψ_p/Ψ_π交换给同Xi全函数桥；三原像有限半对数和实际MJ.6尺度锁D(a_i)=aC r_iℓ(G_i)，a≠0沿旧单根高度。原乘积与MT.1恰为同三次代数的Tr(wD)=Tr(wΛD)=0；a≠1时(x+2A)D为常数，D0iff固定单位型全p对数零且迫τ0。真实τ非零时可读原a，全部a1/τ0/调节子零保留，未证四点互斥。
+
 [R1515](results/R1515-original-conjugate-half-norm-reciprocity-and-fixed-unit-regulators.md)两个共轭逆Norm包各下降H₂上p外未歧角色；与原真单位U_i在四p位同符号相乘，主互反无τ假设给ρ₁{Φ(S)+KΛ+M/t²}=ρ₂{Φ(S)^p+KΛ+M/t²}。ρ₁≠ρ₂时原行迫τ0，联Xi(A)得无未知第二位的短式；相等非零及两者全零另保，未证四点排空。
 
 [R1514](results/R1514-original-square-Frobenius-coordinate-and-elliptic-second-digit.md)原[-p]在Z/p²仿射开集给真正Xi=(X∘[-p]−X^(p²))/p；3p²整截只一共振，由同六挠点校准。全函数B/Frob下降压为C Xi=−2WY^(p²)−H(X)^p+原常数X^(p²)，Fp点又有短D(J)式。原τ0准确等价D₁+2L₁=Xi(A)，联原两反迹行得不除斜率的乘积条件；未证四指定点统一互斥。

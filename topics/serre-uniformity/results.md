@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **三原像实际Frobenius与全退化混合单位的两个迹（已证明必要式）**：[R1518](results/R1518-original-three-preimage-Frobenius-and-mixed-unit-traces.md)原Ψ_p/Ψ_π交换给同Xi全函数桥；三原像有限半对数和实际MJ.6尺度锁D(a_i)=aC r_iℓ(G_i)，a≠0沿旧单根高度。原乘积与MT.1恰为同三次代数的Tr(wD)=Tr(wΛD)=0；a≠1时(x+2A)D为常数，D0iff固定单位型全p对数零且迫τ0。真实τ非零时可读原a，全部a1/τ0/调节子零保留，未证四点互斥。
+
 - **完整正Cartier的有符号普通矩与实际Miller极（已证明等价式）**：[R1517](results/R1517-original-complete-positive-Cartier-signed-moments-and-physical-Miller-poles.md)两原Gaussian行化为T_A/P在B0的指定短槽，保B1真端和共振尾。全P3等价连续带及全有限étale正/反Frob普通矩，额外B0另保；与同actual μ/E_a/Z_can的SS消极严格双向。Q真极阶只有3ap+1或3ap−2，后一首系数−1/(16A₁²)unit；所有P2/固定前缀/Λ≠0仍须同立，未据等价重写称排空。
 
 - **共轭半点逆Norm与固定单位的无τ主互反式（已证明必要式）**：[R1515](results/R1515-original-conjugate-half-norm-reciprocity-and-fixed-unit-regulators.md)两个共轭逆Norm包各下降H₂上p外未歧角色；与原真单位U_i在四p位同符号相乘，主互反无τ假设给ρ₁{Φ(S)+KΛ+M/t²}=ρ₂{Φ(S)^p+KΛ+M/t²}。ρ₁≠ρ₂时原行迫τ0，联Xi(A)得无未知第二位的短式；相等非零及两者全零另保，未证四点排空。

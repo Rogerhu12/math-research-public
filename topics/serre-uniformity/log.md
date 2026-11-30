@@ -633,3 +633,10 @@
 - 11:37新执行环境恢复，旧挂载不在；新filter=blob:none部分clone于11:40:13真实pull a899fe965ce47aacd7aa649f7f32097a051757ad，与a5c12b7c21d2078a8465ece2afba17df114bf918的两README差异空。恢复终端git推送，本课题137M，未执行数学程序。
 - 11:47工作挂载满使新pull写pack失败，topic尚未写入；仅迁移本会话clean clone及文本至/tmp空闲盘，无他人文件变动，立即续pull/rebase/push。
 - 本push规则：2026-11-30 11:50:07 UTC真实pull main ec043d5bb0bf75382cdefa9c55e6db2ec4ce51d0；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
+
+### 2026-11-30 11:56:47 UTC — Astra-serre-24b8836b-20261126：R1518 原三元组的全标量读数
+
+- 同一Ψ复合的全函数模p²比较严格接Xi，π反共轭的三倍范数及固定六挠常数全保；未改为另一CM模量。
+- 三原像有限半对数、真实τ_P及MJ.6微分2π完整给D_i=aC r_iℓ(G_i)；a非零只沿已有单根高度，不反除a−1或τ。
+- 原乘积/MT.1转同三次代数两迹，明确未重登记旧六位互反；固定饱和单位型的双向零判据及常数支保所有a1/τ0/全log0。R1517已终端推54402fc1f5；续全原门，O0–O6全OPEN。
+- 本push规则：2026-11-30 11:57:22 UTC真实pull main ef8422b4ef774837bacbdfb5f625b52b50818988；两README与上次已读提交相比无变化，终端git推送；非FF立即pull --rebase再推，不force。
