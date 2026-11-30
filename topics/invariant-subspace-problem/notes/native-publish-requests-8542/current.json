@@ -1,36 +1,31 @@
 {
-  "number": 4096,
-  "message": "ISP 4096: prove a genuinely new nonzero kappa parameter cover with full ordinary adjugate return",
-  "archiveH": "notes/2026-11-30-HANDOFF-before-kappa-new-mean-nonzero-cover-4096-8542.md",
-  "archiveOpen": "notes/2026-11-30-open-before-kappa-new-mean-nonzero-cover-4096-8542.md",
+  "number": 4097,
+  "message": "ISP 4097: identify the exact beta54 head and preserve the full exceptional thickness and original fiber bound",
+  "archiveH": "notes/2026-11-30-HANDOFF-before-kappa-exact-head-exception-fiber-4097-8542.md",
+  "archiveOpen": "notes/2026-11-30-open-before-kappa-exact-head-exception-fiber-4097-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4096新Eκ/旧D源给非零Rκ(n,β)，n2度54、普遍≤60，17列普通返；整曲线/八值续。4095Φ零Y真四基/两零值厚面闭，续N/三mean。4094 unit311高jet与F单位/N3续。α0旧闭勿重开；所有旧尾冻。"
+      "- 外均值5：4097新Rκ精确β54头，整Z∞48异常/头开原核心纤维≤270；c整u0旧付已核，K=L0须保原八值续。4095Φ零Y四基续N/mean；unit311新N3/两K低式及双头cover待刊，4094全高jet保。旧尾冻。"
     ]
   ],
   "openLines": [
     [
       "1. rankH4",
-      "1. rankH4：原unit211的cross/nil、QE非零与e1继续；e3/e4、e2的R0/∞、整HA、HB/HC交已闭。4064/4068只分别在HB/HC支付xB/xC；旧Res分解及BC CRT给真实τq在活动交模的逆，不付整个Res或删外部H根。一般HB的固定K两jet/mean、marked三次及位置模型4071–4073保全部尺度与nil，整Φ非零/双根及HB、HC均非零的原支继续。整Φ0链4077、4082、4085、4088、4091、4095已成：w0/M1/H(z)与真实剪切诸头按原证付款，不付n0或泛移x0的q/f/Λ等单位；唯一原N、J的Y²aB aS²除子、JA/JC及三个实际mean均保，EZ仍是原零点第二矩。4091给真实Z²=k、UB=2m及3DN(gB)=DP(gB)，全FP/EZ/Euler费保。最新[4095两个真零值厚面与实际零行](results/R150-appendix-unit211-marked-cubic-entire-zero-two-zero-value-thick-face-exclusions-and-actual-zero-row-generator.md)以完整FP″和固定平方回升闭UC0/UA0，三原矩付y/v及其差、dual η；Y确为原四维生成元，保真实A²和K-Wronskian。继续同N/三个活动及confluent mean/固定K相容，不称Φ0空或有限，不添R/S活动mean。四约化点加孤立零点的三邻u0方向：旧α0整面已由2ff0933d、run46345462013的完整三重C3证书关闭，17:33κ/α0设想去重撤除、未建源/登记/执行。4060–4063真ED/Nw、边/幅度、Jp/Cp/V及P13恢复保；4067–4069给D分歧的原jet/两K二次与16环境。4080整D闭并强制κ在整个余图：4078唯一FIRST实返9.585545571s/0、全16列/rank16/字面1，但机器只在已施UD0的命名非邻商。其未取商尾由[4086纯有限回填](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-first-nonneighbor-finite-original-correction.md)补t、JP/JN及全部矩/尺度误差；不冒称机器核过JP/JN，不改旧字节或重跑。4074真κ三边Fi/ED/PD/ND普通等价与4081真P13/H8、三K边共同尺度保，不倒个别点差/δ归一。4090新Kη以旧头4ndC恢复实际η，并给完整trace mean的Eκ；实际Ha/Xa、非邻t、λ/ED/矩与C_a付款费用全保。最新[4093八个真参数值/全部K边/物理同m](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-eight-original-parameter-values-and-physical-common-scale-matching.md)用有限正差商补两mean和五同m节点，六行反向保PD/ND；固定AD边恢复γ并保五K匹配与同mphys立方差，不自由选根、不反未知支持norm。下一只从这些新原叶推进共同相容。3971自由14/98列只返56列、其42列/z14/纯(n,β)尾，3988旧h²尾、4050/S960的支撑/ell/四源/30列/普通尾全部冻结，不能换算法/参数/资源续跑。三邻其它原图、unit211其它原支与所有旧费用/闭面/失败身份均保本次完整快照；未列不等于关闭。 新[4096新Eκ的非零二参数必要曲线](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md)：仅以4090新Eκ和旧qz/ν1正乘，Sκ=Σe_j(2nK)^(4−j)Z0^j、固定17系数列adj给Rκ=USκ+VP5及完整zRκ原返回；从未倒K，K0/所有参数厚度保。纯手n2全五简单首根、两种z阶及真实Eκ最高项165888/8192a⁴(16a+3)²证明Rκ非零，特化β54、普遍≤60。普通δ/λ/矩/非邻/γ费全部接原；只得真必要曲线，整曲线/垂直分量/余八值及真实K仍开，3971冻结纯(n,β)尾未补报或执行。"
-    ],
-    [
-      "2. rankH5",
-      "2. rankH5：余3+2、3+1+1、2+2+1、2+1+1+1、1⁵继续；single5/4+1已闭。3+2的u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面已闭，真Δ入I；条件x/y/B/R2等单位不泛化。4070真首一χ3、QN/QB/QE全原误差保，只给相对45环境；Hnorm/Hmean非恒零不付独立性或det。4075唯一全45 FIRST已[4076冻结](notes/2026-11-30-general-full45-FIRST-return-and-freeze-8542.md)：run46452388423、120.108132614s/−14、RSS340012KiB；15实际NUM/DEN及45列已返，Hermite行/酉模返还0；δ、(S Vbar)^δ、成员判定、纯x与原普通尾均未返，不重跑。全单位311保τ=(a,0,κ;b,c)，a可零。4079全十五来源/六维相对环境保；4083普通付(I,u,v,ell)并保真实曲率0/∞平方厚度。仅u=v0中，4084付ν，4087付V1且以P1/P2真实组合精确消p；q/w/r/ell等只此条件付款。4089再付w−r/H，三参y,t,V恢复全坐标及Λ，完整EB/EC保−2Λy/−2Λyt；未刊8eb8漏项已更正，不能沿用。两整个A2/−6曲率的真实K关系、共同L/参数差保，无自由三参实现性结论。4092已普通闭整个条件F0，保原六源/两K与P3/Q4、模11保次数七列adj及nil；F仅在u=v0内为单位。最新[4094真公共因子/完整13P9N与高jet](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-two-base-edges-zero-physical-common-factor-and-complete-higher-jet-recovery.md)由Q(A)=L(A)T0普通除线性因子，原右逆保实际quartic五列基；新增N_A3及头det−3κ²V1²的PA5/NA4恢复T3两坐标。含T0和actual→σ(p,u,v0)两类全部有限差商保，所有更高固定系数仍只来自有限原13P/9N，不把曲线自由化。续N3/F单位后同三参相容、真固定K/全mean与其它两个基边图；整个311及ISP未闭。各精确来源、付款、全部nil/∞、历史结论与失败身份保本次完整快照。"
+      "1. rankH4：原unit211的cross/nil、QE非零与e1继续；e3/e4、e2的R0/∞、整HA、HB/HC交已闭。4064/4068只分别在HB/HC支付xB/xC；旧Res分解及BC CRT给真实τq在活动交模的逆，不付整个Res或删外部H根。一般HB的固定K两jet/mean、marked三次及位置模型4071–4073保全部尺度与nil，整Φ非零/双根及HB、HC均非零的原支继续。整Φ0链4077、4082、4085、4088、4091、4095已成：w0/M1/H(z)与真实剪切诸头按原证付款，不付n0或泛移x0的q/f/Λ等单位；唯一原N、J的Y²aB aS²除子、JA/JC及三个实际mean均保，EZ仍是原零点第二矩。4091给真实Z²=k、UB=2m及3DN(gB)=DP(gB)，全FP/EZ/Euler费保。最新[4095两个真零值厚面与实际零行](results/R150-appendix-unit211-marked-cubic-entire-zero-two-zero-value-thick-face-exclusions-and-actual-zero-row-generator.md)以完整FP″和固定平方回升闭UC0/UA0，三原矩付y/v及其差、dual η；Y确为原四维生成元，保真实A²和K-Wronskian。继续同N/三个活动及confluent mean/固定K相容，不称Φ0空或有限，不添R/S活动mean。四约化点加孤立零点的三邻u0方向：旧α0整面已由2ff0933d、run46345462013的完整三重C3证书关闭，17:33κ/α0设想去重撤除、未建源/登记/执行。4060–4063真ED/Nw、边/幅度、Jp/Cp/V及P13恢复保；4067–4069给D分歧的原jet/两K二次与16环境。4080整D闭并强制κ在整个余图：4078唯一FIRST实返9.585545571s/0、全16列/rank16/字面1，但机器只在已施UD0的命名非邻商。其未取商尾由[4086纯有限回填](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-D-first-nonneighbor-finite-original-correction.md)补t、JP/JN及全部矩/尺度误差；不冒称机器核过JP/JN，不改旧字节或重跑。4074真κ三边Fi/ED/PD/ND普通等价与4081真P13/H8、三K边共同尺度保，不倒个别点差/δ归一。4090新Kη以旧头4ndC恢复实际η，并给完整trace mean的Eκ；实际Ha/Xa、非邻t、λ/ED/矩与C_a付款费用全保。最新[4093八个真参数值/全部K边/物理同m](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-entire-kappa-eight-original-parameter-values-and-physical-common-scale-matching.md)用有限正差商补两mean和五同m节点，六行反向保PD/ND；固定AD边恢复γ并保五K匹配与同mphys立方差，不自由选根、不反未知支持norm。下一只从这些新原叶推进共同相容。3971自由14/98列只返56列、其42列/z14/纯(n,β)尾，3988旧h²尾、4050/S960的支撑/ell/四源/30列/普通尾全部冻结，不能换算法/参数/资源续跑。三邻其它原图、unit211其它原支与所有旧费用/闭面/失败身份均保本次完整快照；未列不等于关闭。 新[4096新Eκ的非零二参数必要曲线](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md)：仅以4090新Eκ和旧qz/ν1正乘，Sκ=Σe_j(2nK)^(4−j)Z0^j、固定17系数列adj给Rκ=USκ+VP5及完整zRκ原返回；从未倒K，K0/所有参数厚度保。纯手n2全五简单首根、两种z阶及真实Eκ最高项165888/8192a⁴(16a+3)²证明Rκ非零，特化β54、普遍≤60。普通δ/λ/矩/非邻/γ费全部接原；只得真必要曲线，整曲线/垂直分量/余八值及真实K仍开，3971冻结纯(n,β)尾未补报或执行。 新[4097精确β54头/整个48异常/270纤维界](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md)：同Rκ的通用β次数准确54，首系数=2^127·3^4 d12 n138 R28 c6 H∞8 A∞4 T∞2；H∞=8n4−16n3+32n2−30n+9、A∞=1−3d²、T∞=18d4−12d²+d+2。全二/三次norm普通短除保未知头/重数；整u0的c已由旧1cef式1/12/14付款，故未付整头Z∞=H∞8A∞4T∞2准确48次，不做平方自由化。仅Z∞开图有β首一54，再旧D自由7/真实z双重商给固定n的(α,β,z)原核心≤270，非自由270/无条件有限。Z∞闭面保整48常数厚度及β/八值。K=L0时Sκ字面0，norm不足检验，原Eκ/两mean与同m/K全保并续，未排空。"
     ]
   ],
-  "indexEntry": "- **整κjet／新全mean的非零二参数必要曲线与完整普通伴随** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md)。新Eκ仅与旧D两源正乘，固定17列保K0/所有厚度并返回真原乘子；全五形式首根纯手证明n2特化β54、普遍≤60，所有原费用保留。必要曲线非排空，不恢复任何冻结算尾，数学0。",
+  "indexEntry": "- **整κjet／精确β54最高系数、整48次异常及原核心270纤维界** — [R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md)。完整普通norm余式与五根全部最高项给通用系数；仅指定头开图使用首一β54，结合旧z双重商得逐Artin纤维≤270，保整头厚度、K=L0与全部八值。非自由/无条件有限或排空，数学0。",
   "logLines": [
-    "4096纯稿15fc31e3a71b8ae443d8a6644c519fe3cfa0e75d，18868B/633行，SHA256 1b111eb7e40598d922120de989f7d6324359398cca514717de8beeaee752bbdf，数学0。根全文核633行，独手推C5/G正乘、17列adj、全部n2五根/两种z阶与Eκ最高系数、54/60次数和原标签。",
-    "新叶严格为4090 Kη/Eκ；以旧P5首一环境定义Sκ与固定17系数阵，zRκ的Eκ/qz/ν1乘子全部显示且K从未取逆。n2两L2根给Eκ头165888β8，三g3根给8192a⁴(16a+3)²β6，64g3短除终端−189支付非零；乘完整五值才得54次，没有选单物理根或程序试算。",
-    "原n/z/R、Nw/ED、真PD/ND与新全mean全部ordinary回填，非邻t、矩/λ/γ和实际旧分母费用保。只证明非零必要曲线，整曲线、可能垂直分量、剩余八值和真实同m/K继续；3971及3988/4049旧尾未恢复，ISP未完成。",
-    "为使open回到便于接手的大小，先完整归档当前全部条目，再压缩rankH4/H5重复叙述；本次快照保每条旧来源/付款/失败身份。明确保4092条件F单位、4078机器仅非邻商及4086纯回填、旧α0整闭；省略不算关闭，冻结范围不变。"
+    "4097纯稿81f935e0ec566ff1d625bc7203e8ceef67308f4f，16176B/531行，SHA256 00bb1832927df5e3322de57aae7a1309afdfd850dca7b14d8d38319a967ffa09，数学0。根全文核531行，独立手推两类通用Eκ头、全部norm普通余商、首系数幂/常数及Artin长度回返，未执行矩阵或任何试算。",
+    "通用54头=2^127·3^4 d12 n138 R28 c6 H∞8A∞4T∞2。根另全文核旧1cef19ff7d8891fd8bb9c78266afd9bebe8907d2的(1)(12)(14)，确认c在整u0付款、非β0局部外推；准确未知头48次全厚度保，H∞/A∞/T∞任何单因子都不泛付。",
+    "只在Z∞开图给β首一54，旧两D源自由7及被z杀的真实双重商通过Fitting像给固定参数Artin纤维≤270，非自由270或全物理长度。K=L0使正乘Sκ失去Eκ检验效力，原八值、同m/K及48次异常仍续；旧3971/3988/4049尾冻结，ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-new-mean-nonzero-parameter-cover-and-ordinary-adjugate.md",
-      "blob": "15fc31e3a71b8ae443d8a6644c519fe3cfa0e75d",
-      "sha256": "1b111eb7e40598d922120de989f7d6324359398cca514717de8beeaee752bbdf"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-three-neighbor-u-zero-kappa-parameter-cover-exact-beta54-head-entire-48-exception-and-270-fiber-bound.md",
+      "blob": "81f935e0ec566ff1d625bc7203e8ceef67308f4f",
+      "sha256": "00bb1832927df5e3322de57aae7a1309afdfd850dca7b14d8d38319a967ffa09"
     }
   ]
 }
