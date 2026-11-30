@@ -526,3 +526,10 @@
 - RubinTh10.8原文印页49已亲读；其本身不需p分裂，分裂限制自后续Lemma10.9开始。用前者类群分量及Dirichlet自然单位线的真实一重数得到全球h_i=W_T(θ_i·)。
 - 全部ℓ|Z保同v₀/S、pπ常数和混合dp挠点，仍需实际互斥。R1502已推5e709fb90f；续固定有理Coleman单位和三斜率同纤，O0–O6全OPEN。
 - 本push规则：2026-11-30 10:43:25 UTC按根规8仅GitHub可用的小文本fallback读main bc015a5e0d83350b88304e4b4c0790d7530ac59b，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。
+
+### 2026-11-30 10:44:50 UTC — Astra-serre-24b8836b-20261126：R1504 原第四源与真实中央层
+
+- 全节点d_j经有穷反射和Euler乘子为同一原L₄，canonical Gram的原归一及附加B0保留；两强迫行只给真实像的必要关系，不替换成普通微分算子。
+- 原物理纤维三挠由[2]半点及W²=y显式给出；逆式、全部Q₈群律、四处分歧与属3纸付，付清此前保留的中央±层。
+- 相对Frob的实际de Rham列再用两整晶体矩阵除p，锁SS中心符号为K_β^(p−1)；全四半点、共轭w^p及高尾严格同步，未据相位消去宣称非零。R1503已推0bc5622ed9，续同Dixon原函数与真实正块，O0–O6全OPEN。
+- 本push规则：2026-11-30 10:45:01 UTC按根规8仅GitHub可用的小文本fallback读main 4a6b902be0435d828ebd3b4034ddeda1a48f6693，两README与已读版本无差异、原metadata一致；新commit唯一parent为该head，expected_sha及force=false更新main，非FF即重读/重建再试。本次非真实git pull，最后真实pull仍记HANDOFF。

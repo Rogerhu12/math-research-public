@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原第四源、实际有向三挠与SS相位（已证明）**：[R1504](results/R1504-original-fourth-source-directed-three-torsion-and-supersingular-phase.md)原S_j准确等于同L₄的Euler衍生canonical Gram；失败迫G(T_A,F)≠0和15984G(T_A,θF)=2137G(T_A,F)，仍须真正槽像判据。实际[2]半点给物理三挠(x_H,Y_H)=(3t²/y,W)、W²=y，中央盖Q₈/属3全付。整晶体两Frob列锁y^((p²−1)/2)=K_β^(p−1)，在全部四半点与真w^p重标逐点消相位；两项高尾/附加B0全保，不用Gram正性。
+
 - **固定半点twist的非零L值与全球原包恒等（已证明）**：[R1503](results/R1503-fixed-half-point-twists-nonzero-central-values-and-global-reciprocal-packets.md)真twist导子2𝔡及原E₁*有限和给L(ψ̄_i,1)/Ω_i=−ε̄(b₀)r_iC_T/(4f)∈K₀×，非零由二处赋值纸证。RubinTh10.8在惰性p仍适用，充分大p的自然类群分量消失；真实D_i单位格一重数和浅层锁全球h_i(b)=W_T(θ_i b)。每个ℓ|Z的FR4与自然行共用v₀/S，保原p/π和全挠包；尚未排这些实际全球式同立。
 
 - **全标记Frobenius源的两条强迫行（已证明）**：[R1502](results/R1502-original-Hermite-affine-remainder-and-full-marked-Frobenius-forcing.md)把既有R1425/1447的Λ0排除在新T₀坐标校准为低Padé差−185/8064；新d_j零带读全部原w^p节点及附加s1，给ΛS₂=A₁u₂Δ₂≠0、14985S₃=30914S₂。S₂0可排，否则唯一Λ还须满足S₂T₀+A₁u₂Δ₂T₁=0；这些指定Frobenius行一般不相容仍待，未只凭低差或方程数下结论。

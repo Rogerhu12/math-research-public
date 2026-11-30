@@ -48,6 +48,8 @@ R1479–80已付真类3/4除点扩张、全部原分歧角色与高跳，τ0的�
 
 ## O1：原两jet及真实p进位
 
+[R1504](results/R1504-original-fourth-source-directed-three-torsion-and-supersingular-phase.md)原S_j准确等于同L₄的Euler衍生canonical Gram；失败迫G(T_A,F)≠0和15984G(T_A,θF)=2137G(T_A,F)，仍须真正槽像判据。实际[2]半点给物理三挠(x_H,Y_H)=(3t²/y,W)、W²=y，中央盖Q₈/属3全付。整晶体两Frob列锁y^((p²−1)/2)=K_β^(p−1)，在全部四半点与真w^p重标逐点消相位；两项高尾/附加B0全保，不用Gram正性。
+
 [R1502](results/R1502-original-Hermite-affine-remainder-and-full-marked-Frobenius-forcing.md)把既有R1425/1447的Λ0排除在新T₀坐标校准为低Padé差−185/8064；新d_j零带读全部原w^p节点及附加s1，给ΛS₂=A₁u₂Δ₂≠0、14985S₃=30914S₂。S₂0可排，否则唯一Λ还须满足S₂T₀+A₁u₂Δ₂T₁=0；这些指定Frobenius行一般不相容仍待，未只凭低差或方程数下结论。
 
 [R1500](results/R1500-original-positive-Miller-primitive-full-marked-Hermite-and-middle-Jacobi-slot.md)原P2恰正Miller臂dJ=M_BdF_Q²的有界整原函数，J=F_Q²E、degE≤a−1；P3保全部SS及附加−Q的w^p。全k低槽+N+1节点以真d_k单位唯一插值，显式m_Λ保V_p0。完整P2/P3遂等价两个指定N维余式成合法非零比例，非仅四子行；V_p恰同PC中槽/有限半差，截半和未称unit。
