@@ -1,5 +1,4 @@
-Continue after actual run46527284071/job142231549820.
-The actual 128-span producer accepted 18 steps: e9b72297513cfec2e04028d79495dca6d7f9905689cb616eeea977bc42ebe0de; this is a fresh physical parent, not registered93a.
-Fix wrapper argparse allow_abbrev=False so downstream --parent remains a file path. Run nine actual parser-routing checks before producing fields.
-Then continue the complete physical curvature-coupled 48/13/5 and 96/17/7 problems, observing every actually accepted field independently.
-2026-11-30 22:49 UTC
+Restart after run46530223540/job142241864260 found eager import of the solver cache before the parser-only fixture.
+Import the physical contact solver after actual parent-kind parsing. The same parser function is exercised in nine exact argument-order cases before any field reconstruction.
+Continue the same actual 48/13/5 and 96/17/7 complete physical curvature problems and all independent field observations. No historical field or certificate is inherited by a fresh reproduction.
+Actual restart request 2026-11-30 22:46 UTC.
