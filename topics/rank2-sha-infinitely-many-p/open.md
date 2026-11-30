@@ -434,3 +434,6 @@ R1078§§57–60已确定原整杯的Pic/范数理想类、原β/π一动机返�
 
 
 **R1081：E137全p幂Heegner层的两次整除和真实相容**：在m=p^a精度保全部旧Artin、mixed faces及真finite–singular；严格正整格rank≥3提供primitive双row测试。坏通常Sha迫每个实际P_a∈X²kerN；唯一零迹除法点Q_a由原迹递推自动满足TrQ_a=−Q_a−2。尚无原点无穷p非零。 [完整证明](results/R1081-cm137-all-power-integral-second-division.md)。
+
+
+**R1082：原反圆分Mellin与所有实际层的Honda整系数精确等价**：真实ρ与LT π的相位经全tame迹抵消，所有primitive字符的同Gauss比较给A=CHv_even=CHv_odd且CH单位。原阶≥j恰等价每层P_n∈X^(j−1)kerTr；点塔系数的归一与Col±分开。接全p^a原global整除可直接得坏通常Sha⇒原三阶零，未证∞非零。 [完整证明](results/R1082-original-honda-mellin-all-layer-equivalence.md)。
