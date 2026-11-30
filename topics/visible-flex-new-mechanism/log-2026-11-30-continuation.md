@@ -31,3 +31,9 @@
 C42原summary只读取回604829B/SHAca63a062e71fab158c18c08714a1fc1023d600ec92fd157ee9c1f3ad92dceacf，374867新调用/3569577530944独占ns；16负二变分试4eligible、24真割线试9eligible，保留割线尺度.5/.18。[同名实际note](notes/2026-11-30-r935-two-physical-secant-steps-on-the-fixed-broad-shoulder.md)补足费用，没有重跑。
 
 F八件绑定真实C42末scene cf0af7e09dd0c70cf5e38930ea2fe2ce47fe4211cf05394edd92796abfaa3e60，从官档15354982132恢复；它与D40的E独立。新非零中心有限目标框/三Gram迭代、真实物理曲率/双序球/直径和弱Gauss密度共同选向，紧支非恒径窗和全角模式的权重固定，双材料导包括b′及Jac变分。符号式和用途见[研究note](notes/2026-11-30-r935-the-curvature-measure-in-the-two-actual-material-coordinates.md)。完整旧物理云、独立3网/全相和宏观门继续实测，原g不换，接受与内部拟合分别记。
+
+## 2026-11-30｜R937目标残差后验与真41独支42
+
+完整证明直接补入[原调和矩论文](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)：两势各自的伴随/共边通量给真矩下界，保带号a(P,p)项，不把离散stationarity当精确；一般C²权的混合二阶余项完整。采用真turn周期和原有理端点定义conforming P1，真实41五件有向核分片积面积/正Hodge平方/源与通量平方/带号交项；RT0两外边界角流0，全部三角面积相符且零未决才可能严格，局部或浮点无排除。原target_cover的area_lower是∫mD、不含2π，R因子已据原定义核对。
+
+[独立实际返回](notes/2026-11-30-r937-one-independent-cartesian-step-from-two-harmonic-area-moments.md)：run46373934862从真41保1XYZ→42/0图更新，不与主43相加；两原物质纬η仍1.041071/1.040525。官档15356213173/54110B/SHA09f04ac7624f1763b35a56384678b47a7f4e88c32c54d8feff71583a84b99d59。科学step17分28秒墙钟，逐算子CPU未记，未重跑补账。

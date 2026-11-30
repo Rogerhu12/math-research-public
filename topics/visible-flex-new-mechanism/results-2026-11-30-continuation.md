@@ -147,3 +147,7 @@
 ### R938 两桥共同投影下的跨片法球
 
 [完整比较公式](results/R938-ordered-normal-balls-along-common-projected-chords-of-the-two-bridges.md)给凸投影整盘上任意跨片点对的实际C²路径、四种有号球积分、端点相关的L01充分界和真高度变分。有限右圈凸性另核；公式未自动授全点对通过。
+
+## R937：调和矩的目标残差后验
+
+[原调和矩完整论文](results/R937-quantitative-harmonic-area-moments-under-arbitrary-annular-registration.md)新增一般C²径向权的双势残差后验：真实伴随带号交项、周期H(div)共边通量、源/通量残差与混合二阶余项；具体P1采用精确turn周期。新公开Actions仅在真实41形状上作有向三角积分，尚无严格排除或完成声明。
