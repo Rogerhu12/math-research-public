@@ -3,6 +3,7 @@ import gc
 import hashlib
 from pathlib import Path
 from collections import Counter
+import resource
 
 import numpy as np
 from scipy.sparse import csr_matrix, vstack
@@ -40,9 +41,16 @@ def improves(old, new):
             or new[1] < old[1] - max(1e-18, old[1]*1e-8))
 
 
-def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, previous_zero=None, retained_step=None, mask_events=None):
+def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, previous_zero=None, retained_step=None, mask_events=None, physical_stage=None, physical_radius=2., separate_trial=None):
     if not np.isfinite(ceiling) or ceiling <= 0:
         raise ValueError('positive finite paired metric ceiling is required')
+
+    compact = __import__('importlib').import_module('3f95_r262_bounded_contact_csr') if mask_events is not None else None
+    def resource_event(stage, **fields):
+        if compact is not None:
+            C.R.emit(stage,peak_rss_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,**fields)
+
+    stage = __import__('importlib').import_module('3f95_r262_near_physical_stage') if physical_stage else None
 
     soft_labels = ['all-positive-squared-mean'] if mean_module is not None else sorted(SOFT)
     C.R.emit('actual-near-metric-discovery-policy',source=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
@@ -112,11 +120,11 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
             smallest = margin if smallest is None else min(smallest, margin)
         return smallest
 
-    def model(contacts, newton, scale, material, grad, inverse, full_mean):
+    def model(contacts, newton, scale, material, grad, inverse, full_mean,old,retained,exchange):
         s = contacts.gs[0].s
         entries, soft, labels = [], [], []
         def add(row, bias, factor, kind, is_soft=False):
-            entries.append((row*factor, bias*factor))
+            entries.append((row, bias*factor, factor))
             soft.append(float(is_soft))
             labels.append(kind)
         for row,bias in contacts.metric.values():
@@ -137,20 +145,83 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
             1./s.material_floor, 'material')
         if not any(soft):
             return None
-        jac = vstack([row for row,_ in entries],format='csr')
-        bank = pricing.BANK.ImplicitGreen(C,inverse,jac,contacts.c,scale,1.,nmetric)
+        if compact is None:
+            jac = vstack([row * factor for row, _, factor in entries], format='csr')
+        else:
+            jac = compact.assemble([(row, factor) for row, _, factor in entries], contacts.c.size)
+            resource_event('near-metric-complete-sparse-rows', rows=jac.shape[0], columns=jac.shape[1], nnz=jac.nnz)
+        if stage and physical_stage[0]=='produce':
+            stage.produce(Path(physical_stage[1]),C,contacts,jac,newton,scale,inverse,
+                          [bias for _,bias,_ in entries],soft,nmetric,old,retained,
+                          mean_module.grid_signature(contacts.gs),ceiling,exchange)
+            raise SystemExit(0)
+        bank = pricing.BANK.ImplicitGreen(C,inverse,jac,contacts.c,scale,1.,nmetric,
+                                          batch=8 if compact else 24, compact=compact)
         lp = pricing.GreenLP(bank, np.asarray(jac@newton.ravel()).ravel(), np.array(soft),
-                             -np.array([bias for _,bias in entries]))
+                             -np.array([bias for _,bias,_ in entries]))
         counts = dict(Counter(labels))
         C.R.emit('actual-near-metric-discovery-row-domains',paired_metric_ceiling=ceiling,
                  row_counts=counts,soft_kinds=soft_labels,all_signed_columns=2*len(soft))
         return lp, jac, bank
+
+    def trial_line(gs,c,s,d,retained,old,radius,exchange,full_mean):
+        best=None
+        cuts=[]
+        near_miss=None
+        for exponent in range(8):
+            alpha = 2.**(-exponent)
+            cand = c+alpha*d
+            rows = [g.evaluate(cand) for g in gs]
+            mm = s.material(cand)
+            new = objective(rows)
+            peak = max(r['peak'] for r in rows)
+            keep = retained_margin(gs,cand,retained)
+            paired = peak <= ceiling
+            hard = (physical_geometry(s,rows,mm) and
+                    mm['material_lower'] >= s.material_floor+s.material_headroom and
+                    all(r['minimum_area']>1e-4 and r['normal_pose_max_debt']<=1e-8 for r in rows) and
+                    (keep is None or keep>=0))
+            accepted = bool(hard and paired and improves(old,new) and
+                            (full_mean is None or new[1]<old[1]-max(1e-18,old[1]*1e-8)))
+            C.R.emit('actual-near-metric-discovery-trial',exchange=exchange,radius=radius,
+                     alpha=alpha,old_branch=old,branch=new,paired_peaks=[r['peak'] for r in rows],
+                     paired_budget=ceiling,all_physical_guards=bool(hard),material=mm['material_lower'],
+                     max_abs_K=max(r['K'] for r in rows),worst_pose=max(r['normal_pose_max_debt'] for r in rows),
+                     retained_ray_margin=keep,new_initial_positive_points=[r['coorientation_positive_material_points'] for r in rows],
+                     accepted=accepted)
+            if accepted:
+                score=restore.components(s,rows,mm)
+                score.update(paired_metric_ceiling=ceiling,branch_max=new[0],
+                             positive_branch_mean_square=new[1],search_mode=('positive-branch-mean-discovery'
+                              if full_mean is not None else 'near-metric-discovery'))
+                record=(new,cand,rows,mm,score,alpha,radius,exchange)
+                if best is None or new<best[0]:
+                    best=record
+                break
+            if mask_events is not None and hard and paired and new[0]<=old[0] and new[1]>=old[1]:
+                # A rejected, physically feasible step exposed a change in the actual mask.
+                # Pick the smallest overshoot of the complete mean.
+                if near_miss is None or new[1]<near_miss[0]:
+                    near_miss=(new[1],cand)
+            if exponent==0:
+                cuts.append((max(peak/ceiling-1.,0.)+new[0],cand))
+        return best,cuts,near_miss
 
     def direction(C, gs, obs, c, reg, hot, iterations, fixture_inverse=None):
         s = gs[0].s
         old = objective([x[0] for x in obs])
         if max(x[0]['peak'] for x in obs)>ceiling:
             raise ValueError('parent is outside the hard paired metric budget')
+        if stage and physical_stage[0]=='observe':
+            folder=Path(physical_stage[1])
+            d,retained=stage.physical_candidate(folder,C,gs,c,old,ceiling,
+                          mean_module.grid_signature(gs),physical_radius)
+            exchange=stage.header(folder)['exchange']
+            candidate,_,miss=trial_line(gs,c,s,d,retained,old,physical_radius,exchange,True)
+            C.R.emit('staged-physical-line-observed',field=C.R.sha(c),direction=C.R.sha(d),
+                     radius=physical_radius,selected=candidate is not None,
+                     near_miss=C.R.sha(miss[1]) if miss is not None else None)
+            return candidate
         if fixture_inverse is None:
             newton = C.S.solve_direction(gs,obs,c,reg,hot,iterations)
             scale = 1/np.sqrt(sum(g._diagonal for g in gs)/len(gs)+reg**2)
@@ -177,13 +248,23 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
                 report=mean_module.fd(C,gs,c,full_mean)
                 C.R.emit('actual-parent-all-positive-debt-differential',field=C.R.sha(c),**report)
                 gs[0].positive_mean_fixture_done=True
+        resource_event('near-metric-complete-derivative-ready', retained=len(retained))
         refresh(contacts,c,retained,old[0])
+        resource_event('near-metric-complete-refreshed-contacts', walls=len(contacts.walls), metric=len(contacts.metric))
+        if separate_trial:
+            path,fraction=Path(separate_trial[0]),float(separate_trial[1])
+            if not 0<fraction<=1:raise ValueError('trial fraction')
+            with np.load(path,allow_pickle=False) as z:
+                d=z['direction'].reshape(c.shape)
+                if str(z['base'])!=C.R.sha(c) or str(z['direction_sha'])!=C.R.sha(d) or str(z['grid_sha'])!=mean_module.grid_signature(gs):
+                    raise ValueError('foreign physical separation point')
+            mask_events.separate(C,contacts,c+fraction*d)
         old_margin = retained_margin(gs,c,retained)
         if old_margin is not None and old_margin < -1e-9:
             raise ArithmeticError(('parent violates a retained initial principal',old_margin))
         best = None
         for exchange in range(3):
-            inputs = model(contacts,newton,scale,material,grad,inverse,full_mean)
+            inputs = model(contacts,newton,scale,material,grad,inverse,full_mean,old,retained,exchange+int(separate_trial is not None))
             if inputs is None:
                 return best
             lp,jac,bank = inputs
@@ -211,43 +292,12 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
                     continue
                 if full_mean is not None:
                     mean_module.stage_direction(C,contacts,c,d,retained,old,radius,exchange)
-                for exponent in range(8):
-                    alpha = 2.**(-exponent)
-                    cand = c+alpha*d
-                    rows = [g.evaluate(cand) for g in gs]
-                    mm = s.material(cand)
-                    new = objective(rows)
-                    peak = max(r['peak'] for r in rows)
-                    keep = retained_margin(gs,cand,retained)
-                    paired = peak <= ceiling
-                    hard = (physical_geometry(s,rows,mm) and
-                            mm['material_lower'] >= s.material_floor+s.material_headroom and
-                            all(r['minimum_area']>1e-4 and r['normal_pose_max_debt']<=1e-8 for r in rows) and
-                            (keep is None or keep>=0))
-                    accepted = bool(hard and paired and improves(old,new) and
-                                    (full_mean is None or new[1]<old[1]-max(1e-18,old[1]*1e-8)))
-                    C.R.emit('actual-near-metric-discovery-trial',exchange=exchange,radius=radius,
-                             alpha=alpha,old_branch=old,branch=new,paired_peaks=[r['peak'] for r in rows],
-                             paired_budget=ceiling,all_physical_guards=bool(hard),material=mm['material_lower'],
-                             max_abs_K=max(r['K'] for r in rows),worst_pose=max(r['normal_pose_max_debt'] for r in rows),
-                             retained_ray_margin=keep,new_initial_positive_points=[r['coorientation_positive_material_points'] for r in rows],
-                             accepted=accepted)
-                    if accepted:
-                        score=restore.components(s,rows,mm)
-                        score.update(paired_metric_ceiling=ceiling,branch_max=new[0],
-                                     positive_branch_mean_square=new[1],search_mode=('positive-branch-mean-discovery'
-                                      if full_mean is not None else 'near-metric-discovery'))
-                        record=(new,cand,rows,mm,score,alpha,radius,exchange)
-                        if best is None or new<best[0]:
-                            best=record
-                        break
-                    if mask_events is not None and hard and paired and new[0]<=old[0] and new[1]>=old[1]:
-                        # A rejected, physically feasible step exposed a change in the actual mask.
-                        # Pick the smallest overshoot of the complete mean.
-                        if near_miss is None or new[1]<near_miss[0]:
-                            near_miss=(new[1],cand)
-                    if exponent==0:
-                        cuts.append((max(peak/ceiling-1.,0.)+new[0],cand))
+                candidate,cut,miss=trial_line(gs,c,s,d,retained,old,radius,exchange,full_mean)
+                cuts.extend(cut)
+                if candidate is not None:
+                    best=candidate
+                if miss is not None and (near_miss is None or miss[0]<near_miss[0]):
+                    near_miss=miss
                 if best is not None:
                     stored.update(retained)
                     return best

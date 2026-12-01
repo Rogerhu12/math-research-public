@@ -30,6 +30,9 @@ def main():
     parser.add_argument('--near-metric-discovery',type=float,metavar='EPSILON')
     parser.add_argument('--positive-branch-mean',action='store_true')
     parser.add_argument('--branch-mask-exchange',action='store_true')
+    parser.add_argument('--near-physical-stage',nargs=2,metavar=('produce-or-observe','FOLDER'))
+    parser.add_argument('--near-physical-radius',type=float,default=2.)
+    parser.add_argument('--near-physical-separate',nargs=2,metavar=('PRICED_DIRECTION','ALPHA'))
     parser.add_argument('--branch-mask-probe',nargs=2,metavar=('DIRECTION','FRACTION'))
     parser.add_argument('--positive-branch-probe',action='store_true')
     parser.add_argument('--previous-retained-field',type=Path)
@@ -41,6 +44,10 @@ def main():
     parser.add_argument('--discover-own-coorientation',action='store_true')
     parser.add_argument('--release-initial-curvature',action='store_true')
     options,rest=parser.parse_known_args()
+    if options.near_physical_stage and (not options.branch_mask_exchange or options.near_physical_stage[0] not in ('produce','observe')):
+        raise ValueError('staged near-metric pricing requires complete branch-mask pricing')
+    if options.near_physical_separate and (not options.near_physical_stage or options.near_physical_stage[0]!='produce'):
+        raise ValueError('a separated trial belongs to a new physical packet')
     sys.argv=[sys.argv[0],*rest]
     discovery=load('3f95_r262_discover_common_metric') if options.discover_common_fixture or options.discover_common_metric else None
     if options.discover_common_fixture and not require_fixture:
@@ -95,7 +102,8 @@ def main():
                 run_direction=near.install(C,value,column_pricing,runtime['physical_geometry'],options.near_metric_discovery,
                     load('3f95_r262_positive_branch_mean') if options.positive_branch_mean else None,
                     options.previous_retained_field,options.retained_step,
-                    load('3f95_r262_branch_mask_events') if options.branch_mask_exchange else None)
+                    load('3f95_r262_branch_mask_events') if options.branch_mask_exchange else None,
+                    options.near_physical_stage,options.near_physical_radius,options.near_physical_separate)
                 if options.positive_branch_probe:
                     value.main=lambda installed:load('3f95_r262_positive_branch_mean').probe(installed,near)
                 if options.branch_mask_probe:

@@ -4,12 +4,12 @@ import numpy as np
 
 class ImplicitGreen:
     """W H^-1 W^T with the original per-column normalization."""
-    def __init__(self, C, context, jac, field, scale, unit, metric_rows, batch=24):
+    def __init__(self, C, context, jac, field, scale, unit, metric_rows, batch=24, compact=None):
         diagonal=np.broadcast_to(scale[...,None],field.shape).ravel()
         if (context.shape!=field.shape or context.field!=C.B.sha(field) or
                 not np.array_equal(context.scale,diagonal)):
             raise ValueError('implicit pricing and the complete inverse have different fields or scalings')
-        self.white=jac.multiply(diagonal).tocsr()
+        self.white=jac.multiply(diagonal).tocsr() if compact is None else compact.whiten(jac,diagonal)
         self.inverse=context.inverse
         n=self.white.shape[0]
         self.shape=(n,n)
