@@ -1,0 +1,1976 @@
+{
+  "schema": "visible-larger-session-checkpoint220-v1",
+  "session": "Astra-larger-e4e2a2bf-20261126",
+  "recorded_utc": "2026-12-01T18:24:00Z",
+  "previous_checkpoint": {
+    "role": "Durable exact continuation before ordinary219; actual lost-runner evidence and reviewed complete final sources",
+    "path": ".github/publication/visible-larger/session-checkpoint219.json",
+    "name": "session-checkpoint219.json",
+    "bytes": 40339,
+    "sha256": "14c6f10301946e0c7914ecfb67736e01ef1aaa7c0c0c52be9ccda13d8160bb6c",
+    "git_blob_sha": "a5aa157c1b65f18e0fd4180794cb3f8566a9ce83",
+    "control_commit": "fe343f82ef81a2f9137a6d3809cfa76f2816f7f8"
+  },
+  "latest_root_actual_local_pull": {
+    "actual_pull_utc": "2026-12-01T18:17:09.704357+00:00",
+    "head": "1aac51dd9bb0084a977baa240375d8e270588dd8",
+    "repo": "/dev/shm/visible-larger-e4e2a2bf-public220",
+    "before": "e67a9ba35210e3e2501ecc3fa70d672f54ce5f89",
+    "readmes_unchanged": true,
+    "readme_git_blobs": {
+      "root": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topic": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+    }
+  },
+  "rules": {
+    "root_readme": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topic_readme": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+    "hourly_actual_pull_required": true,
+    "private_queue_actual_commit": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47",
+    "science_only_public_actions": true,
+    "root_owns_refs": true,
+    "whole_small_texts_only": true,
+    "topic_max_bytes": 200000000,
+    "H_max_exclusive": 10000,
+    "open_max_exclusive": 30000,
+    "all_scientific_budgets_and_true_parents_preserved": true,
+    "completion": "One connected closed strongC2 movie, fixed SPDg, whole-point/all-t relativeGram<=1e-6; material E3 quotient>=.2diamF0, nonzero image quotient, all reach>=.1diamF0; actual same-input refinement to original numerical floor and multiple whole meshes."
+  },
+  "private_queue_actual": "e8b9eb054e26b3614e5a1b080c87b4ad35e74a47",
+  "topic_complete": false,
+  "pending220": {
+    "batch": {
+      "role": "Four separate ordinary CLI items: NAV220 and complete independently reviewed R1292 R1293 R1294",
+      "path": ".github/publication/visible-larger/batch.json",
+      "name": "batch.json",
+      "bytes": 85882,
+      "sha256": "8b22dec27542ba4345e96bee6f623609aecc138bb72fbc71a6fec1b40c3582cc",
+      "git_blob_sha": "7121362474a73b31945f07303c22cf76aad1480b"
+    },
+    "items": [
+      {
+        "id": "NAV220",
+        "files": []
+      },
+      {
+        "id": "R1292",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md",
+            "bytes": 26752,
+            "git_blob_sha": "bce4d9b5ffde16ff1f14280b540f30598e6adf0b",
+            "sha256": "8ac72c0548bc24d0a95af034ccc2f8e99ac31c25e1c29f99033e6dfe0bcb5b99",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1293",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1293-a-controlled-planar-insertion-and-a-nonrigid-closed-family-in-the-ten-wave-metric-envelope.md",
+            "bytes": 25799,
+            "git_blob_sha": "29d98b246b1d382c372f4f72fb4c6cf233a0fb9e",
+            "sha256": "dd666cce83dd32afd5a6d6325892b412996056e3ada4da56f255f257f16d498e",
+            "expected_sha": null
+          }
+        ]
+      },
+      {
+        "id": "R1294",
+        "files": [
+          {
+            "path": "topics/visible-flex-larger-amplitude/results/R1294-a-finite-positive-window-contraction-with-global-signed-normal-injectivity.md",
+            "bytes": 26310,
+            "git_blob_sha": "3fe3cf60860a29430d3b07fb9f878608b04295e2",
+            "sha256": "88229af66fd10db0a5e3b389fb07215330b9a34ab6baf65e48cf9792cf7826ff",
+            "expected_sha": null
+          }
+        ]
+      }
+    ],
+    "metadata_planned_only": [
+      {
+        "id": "NAV220",
+        "delta": -42931,
+        "planned_topic": 199867719,
+        "H": 8390,
+        "open": 10054,
+        "log": 1578
+      },
+      {
+        "id": "R1292",
+        "delta": 28269,
+        "planned_topic": 199895988,
+        "H": 8685,
+        "open": 10547,
+        "log": 2034
+      },
+      {
+        "id": "R1293",
+        "delta": 27255,
+        "planned_topic": 199923243,
+        "H": 8929,
+        "open": 11055,
+        "log": 2516
+      },
+      {
+        "id": "R1294",
+        "delta": 27874,
+        "planned_topic": 199951117,
+        "H": 9185,
+        "open": 11631,
+        "log": 3014
+      }
+    ],
+    "last_observed_main": "f887cfd13f4384058b90587a7e6ca09482e30fc9",
+    "navigation_historical_head": "a2b58d9726170876460b8897db9b00e5a1f5490e",
+    "all_original_live_html_rows_preserved": true
+  },
+  "actual219": {
+    "run": 46707187416,
+    "job": 142856439415,
+    "whole_log": {
+      "bytes": 62198,
+      "sha256": "a53a1a5e2246bdbbc70644c7e306838233d3af7b6d94c62c19e256f65a866533",
+      "whole_original_text_retrieved": true,
+      "root_whole_read_in_two_outputs": true
+    },
+    "actual": [
+      {
+        "event": "published",
+        "item": "NAV219",
+        "source": "99ae4402df1d741aaae198ab185cc3ba5dd1f116",
+        "parent": "89b1fa932c5e35f765c4188b2c3a4c6c7f8d5810",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T17:47:55.892798+00:00",
+        "topic_before": 199813595,
+        "topic_after": 199813590,
+        "run": "46707187416",
+        "log_utc": "2026-12-01T17:48:00.1183247Z"
+      },
+      {
+        "event": "published",
+        "item": "ADMIN165",
+        "source": "3d7c6d8267eb38764f2658dc20238c0598672e27",
+        "parent": "44cf7526adbadea6dd15a35544503587c0c26b28",
+        "attempt": 67,
+        "pull_utc": "2026-12-01T17:52:20.615156+00:00",
+        "topic_before": 199814264,
+        "topic_after": 199815576,
+        "run": "46707187416",
+        "log_utc": "2026-12-01T17:52:25.2636409Z"
+      },
+      {
+        "event": "published",
+        "item": "R1289",
+        "source": "0027675ae05efe0c8efbef33beedff04ed82ae13",
+        "parent": "b130bd5dd50a72c6b042bbc77817bffbaafe0822",
+        "attempt": 2,
+        "pull_utc": "2026-12-01T17:52:31.810405+00:00",
+        "topic_before": 199815576,
+        "topic_after": 199833600,
+        "run": "46707187416",
+        "log_utc": "2026-12-01T17:52:36.2902128Z"
+      },
+      {
+        "event": "published",
+        "item": "R1290",
+        "source": "d3481c3ccf0868a2d14f91d14c6cbd5c52c3d3ef",
+        "parent": "0027675ae05efe0c8efbef33beedff04ed82ae13",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T17:52:36.835251+00:00",
+        "topic_before": 199833600,
+        "topic_after": 199845368,
+        "run": "46707187416",
+        "log_utc": "2026-12-01T17:52:41.1316421Z"
+      },
+      {
+        "event": "published",
+        "item": "R1291",
+        "source": "f543c08184a85ebb43ed252f833fa5faa36a55c4",
+        "parent": "d3481c3ccf0868a2d14f91d14c6cbd5c52c3d3ef",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T17:52:41.724240+00:00",
+        "topic_before": 199845368,
+        "topic_after": 199862129,
+        "run": "46707187416",
+        "log_utc": "2026-12-01T17:52:46.1430398Z"
+      },
+      {
+        "event": "published",
+        "item": "ACTUAL218",
+        "source": "02ce2b5b2201464e13d8e193efe22b87093fc911",
+        "parent": "f543c08184a85ebb43ed252f833fa5faa36a55c4",
+        "attempt": 1,
+        "pull_utc": "2026-12-01T17:52:46.694356+00:00",
+        "topic_before": 199862129,
+        "topic_after": 199879446,
+        "run": "46707187416",
+        "log_utc": "2026-12-01T17:52:51.1145376Z"
+      }
+    ],
+    "nff": [
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "310395098e53cae80bd17ab81ad9a10990f8914c",
+        "attempt": 1,
+        "log_utc": "2026-12-01T17:48:05.5003444Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "7cc12500cdcb8e350b17282de48e9caf4147e2aa",
+        "attempt": 2,
+        "log_utc": "2026-12-01T17:48:08.7213707Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "213633e347ffbc97ee6a7714e450a00087025522",
+        "attempt": 3,
+        "log_utc": "2026-12-01T17:48:14.1651026Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "adef032da32082be96f8230415f1655f8476c7b2",
+        "attempt": 4,
+        "log_utc": "2026-12-01T17:48:19.4226387Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "5c3ecb929328ece4348b13033e8e490b2bc16381",
+        "attempt": 5,
+        "log_utc": "2026-12-01T17:48:22.6126844Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "0a3dd88b5b148fbeff8d95b39270bde35a2fd3e6",
+        "attempt": 6,
+        "log_utc": "2026-12-01T17:48:27.7986507Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "647ba505a949d51689d266fb1d34fdb463a674ad",
+        "attempt": 7,
+        "log_utc": "2026-12-01T17:48:31.4719715Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "4607d859a751fea5c6326dc2c16ac8cfb1c43f6a",
+        "attempt": 8,
+        "log_utc": "2026-12-01T17:48:34.4787492Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "a18dacb353887d431a4484075417875696cbcf10",
+        "attempt": 9,
+        "log_utc": "2026-12-01T17:48:39.8472568Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "591dfba949c05569eba543eaf1f0ab4f2fc82a77",
+        "attempt": 10,
+        "log_utc": "2026-12-01T17:48:45.1219706Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "fdf1c30603b98c57f7ef10c68ab96903aa037c33",
+        "attempt": 11,
+        "log_utc": "2026-12-01T17:48:48.1826149Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "846db4f27cbacba877c5f23306cbaa11f1aa6543",
+        "attempt": 12,
+        "log_utc": "2026-12-01T17:48:51.3728828Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "84e48140c4c587d145940426e4d0578bc192c16b",
+        "attempt": 13,
+        "log_utc": "2026-12-01T17:48:54.4583266Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "570e040bcef2da48b49dbdd4305d14521f3d5a52",
+        "attempt": 14,
+        "log_utc": "2026-12-01T17:48:57.9909220Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "a1afd44d24553979554ec589ccb815efcb28fa03",
+        "attempt": 15,
+        "log_utc": "2026-12-01T17:49:01.1924233Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "d90f66a0de420ff3e8d3ac76f23fe45622dbd789",
+        "attempt": 16,
+        "log_utc": "2026-12-01T17:49:04.2805499Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "55b079182581428e185c39360519d1f92047f690",
+        "attempt": 17,
+        "log_utc": "2026-12-01T17:49:07.7171866Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "cebb9975412fcdb6fa76d50ef35874583521a4c0",
+        "attempt": 18,
+        "log_utc": "2026-12-01T17:49:12.8814111Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "9ce689658b8e0b0eba0a08912fc0a16f56b3c157",
+        "attempt": 19,
+        "log_utc": "2026-12-01T17:49:15.9534600Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "8c416da8c8d1e0b1360024aeb20d4d5925dc900b",
+        "attempt": 20,
+        "log_utc": "2026-12-01T17:49:18.9975225Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "776fa0190028881aaee6bb5dc188ffcf5fc8a563",
+        "attempt": 21,
+        "log_utc": "2026-12-01T17:49:22.1384409Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "7299eae1e397b74a83b784116282ee9077a5d68b",
+        "attempt": 22,
+        "log_utc": "2026-12-01T17:49:25.2343099Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "072e34a8440cf3777cf3836a22bbf4724d9ab833",
+        "attempt": 23,
+        "log_utc": "2026-12-01T17:49:28.3034953Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "08e8a0d2bbd88e3dbd75559e41146dd2391130f9",
+        "attempt": 24,
+        "log_utc": "2026-12-01T17:49:31.4383831Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "63495ed93b501dccce1d4c8ab57c2d7f857ff37f",
+        "attempt": 25,
+        "log_utc": "2026-12-01T17:49:34.6388595Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "8e8c8b4c056a7c7449fe8bb6e5c10024ce0fff30",
+        "attempt": 26,
+        "log_utc": "2026-12-01T17:49:37.7909457Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "4fbe7df20e09cc040ace09e7e2dede86a382fd5d",
+        "attempt": 27,
+        "log_utc": "2026-12-01T17:49:40.8136686Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "463d725c01f6fda7e3c35d6358e19bc051bbb99c",
+        "attempt": 28,
+        "log_utc": "2026-12-01T17:49:46.0875668Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "e76a9a82a68497978981016bf2a2b1d9f207f827",
+        "attempt": 29,
+        "log_utc": "2026-12-01T17:49:49.2323559Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "91bc455474337303997aef3c9526c24b3aec17aa",
+        "attempt": 30,
+        "log_utc": "2026-12-01T17:49:54.7320064Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "1f5c482e8750433408ecc1f7a7458a5a90439f37",
+        "attempt": 31,
+        "log_utc": "2026-12-01T17:49:58.1047976Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "47e20a25490052d9e8113040b02a96b8fa07a5f4",
+        "attempt": 32,
+        "log_utc": "2026-12-01T17:50:01.1490609Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "f7bfa8c6dcd16cd9894ba05587e71f71404e0c70",
+        "attempt": 33,
+        "log_utc": "2026-12-01T17:50:06.4715278Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "086dceebcde1d9f3ffd82c5162ef0d14d8a74116",
+        "attempt": 34,
+        "log_utc": "2026-12-01T17:50:09.7326810Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "3a93b068bc30b3301f4d1164181617048d57d7e2",
+        "attempt": 35,
+        "log_utc": "2026-12-01T17:50:12.6329270Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "455a9c76c2472c18f0d37f5ca43e1595dec221fd",
+        "attempt": 36,
+        "log_utc": "2026-12-01T17:50:15.5447092Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "dd9045e9180f7e92ee3f6e8912dfe972d40d7710",
+        "attempt": 37,
+        "log_utc": "2026-12-01T17:50:18.4055800Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "ae77fd49459830873739018dcbf562a55c8eb77a",
+        "attempt": 38,
+        "log_utc": "2026-12-01T17:50:21.6558161Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "cc7fe72e426282b79a54083d751e01134ca7d40c",
+        "attempt": 39,
+        "log_utc": "2026-12-01T17:50:26.9302793Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "65039f7336503cd3a4737ab4c0bbe78c79ae259c",
+        "attempt": 40,
+        "log_utc": "2026-12-01T17:50:32.5467265Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "d03e42e5598ea81a98b485bda676a3b9811db1f2",
+        "attempt": 41,
+        "log_utc": "2026-12-01T17:50:35.8646018Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "903444df31c49220e267f539dbc105b5f1a9bedc",
+        "attempt": 42,
+        "log_utc": "2026-12-01T17:50:41.9558196Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "0f3391de689e83b3aaf453402f3c91e69a44bdcb",
+        "attempt": 43,
+        "log_utc": "2026-12-01T17:50:45.2630985Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "3b89a509e9920a4b27667c96e53e52f4861b30cd",
+        "attempt": 44,
+        "log_utc": "2026-12-01T17:50:48.4602236Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "f967e7f3c211af9582e093eef1854fd1ec6d52e0",
+        "attempt": 45,
+        "log_utc": "2026-12-01T17:50:53.9213327Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "d38187d9bec691cf856cd3ea8210d043fc73382e",
+        "attempt": 46,
+        "log_utc": "2026-12-01T17:50:57.0584128Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "840c25845e42c98ca4f57663bdae5e830ab26c60",
+        "attempt": 47,
+        "log_utc": "2026-12-01T17:51:02.3467763Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "ddc5e02f2c9e33843481570f07ebdd8892ac6a8d",
+        "attempt": 48,
+        "log_utc": "2026-12-01T17:51:05.7802861Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "40e503b01c30a9ed267747166db765c6c0ce31d6",
+        "attempt": 49,
+        "log_utc": "2026-12-01T17:51:09.0740171Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "dccc0e8a18c8f438bc1181d0c35102202467c18a",
+        "attempt": 50,
+        "log_utc": "2026-12-01T17:51:14.4115082Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "c39e753e93917a8abfa7698ccd4d784c96928ce1",
+        "attempt": 51,
+        "log_utc": "2026-12-01T17:51:19.6864950Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "7b2ff03d83cbe99f8365c39b0275138500c523cc",
+        "attempt": 52,
+        "log_utc": "2026-12-01T17:51:25.0185229Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "27d52f95f3d05a03db12e10c7282c83d3d5e3cef",
+        "attempt": 53,
+        "log_utc": "2026-12-01T17:51:28.2284204Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "7c037ded9e22b612629960a2453b0d90403a6a69",
+        "attempt": 54,
+        "log_utc": "2026-12-01T17:51:31.3927017Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "23c1e818be447cd479c9614dccbde8d8b98077fa",
+        "attempt": 55,
+        "log_utc": "2026-12-01T17:51:34.1426419Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "98826ee21fed39b3386d142baf753e4c55c84139",
+        "attempt": 56,
+        "log_utc": "2026-12-01T17:51:37.2403315Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "7fd21a9d90fea0dce202fc66244c0d59b6b5fd09",
+        "attempt": 57,
+        "log_utc": "2026-12-01T17:51:40.2091128Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "1b4d141259424c88e4b5373e03edd93cd38723eb",
+        "attempt": 58,
+        "log_utc": "2026-12-01T17:51:45.1542917Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "116ec52e44950af7d745c280f7697702a23b5291",
+        "attempt": 59,
+        "log_utc": "2026-12-01T17:51:50.4525492Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "f4b02731103e3c65b36ffd4fb105e02e8309102f",
+        "attempt": 60,
+        "log_utc": "2026-12-01T17:51:55.8871440Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "eadc5670c36a26e4b9258cc44e797bbf69d9355d",
+        "attempt": 61,
+        "log_utc": "2026-12-01T17:51:59.0442727Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "4fb284c00725f044ec70db76dd2e1f5cb29a2ba5",
+        "attempt": 62,
+        "log_utc": "2026-12-01T17:52:02.3907191Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "56bd48e61c687d14043f4212a113a231af73fcf2",
+        "attempt": 63,
+        "log_utc": "2026-12-01T17:52:05.6274343Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "312294fec26f63c2ac3af5a57655b319c9b10842",
+        "attempt": 64,
+        "log_utc": "2026-12-01T17:52:08.9910340Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "d5b59949114c7a8455f3257b34a4d0db12239c27",
+        "attempt": 65,
+        "log_utc": "2026-12-01T17:52:14.4445694Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "ADMIN165",
+        "candidate": "0636247cef6a2d48c2b3d4da6de2e688d24d021a",
+        "attempt": 66,
+        "log_utc": "2026-12-01T17:52:19.5113491Z"
+      },
+      {
+        "event": "non_fast_forward",
+        "item": "R1289",
+        "candidate": "e2a5ac8474f6a3a4fc1c291fddd7ab4e4f08c856",
+        "attempt": 1,
+        "log_utc": "2026-12-01T17:52:30.7961312Z"
+      }
+    ],
+    "pulls": [
+      {
+        "item": "NAV219",
+        "attempt": 1,
+        "head": "89b1fa932c5e35f765c4188b2c3a4c6c7f8d5810",
+        "utc": "2026-12-01T17:47:55.892798+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 1,
+        "head": "99ae4402df1d741aaae198ab185cc3ba5dd1f116",
+        "utc": "2026-12-01T17:48:00.675916+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 2,
+        "head": "f327a1b8c9faf500ac8225381dc93642ba55e055",
+        "utc": "2026-12-01T17:48:06.738617+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 3,
+        "head": "e49dd014b3e6b483ce9f77d538159f57437ced73",
+        "utc": "2026-12-01T17:48:10.025378+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 4,
+        "head": "1636d335631fbb5e07f902928649e849219f225b",
+        "utc": "2026-12-01T17:48:15.414286+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 5,
+        "head": "21057515dbe28dff8e76aef20795c252baf60079",
+        "utc": "2026-12-01T17:48:20.671018+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 6,
+        "head": "c9cba9df60d97b391e2b905523a96c9249d87c76",
+        "utc": "2026-12-01T17:48:23.849398+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 7,
+        "head": "0439c9f9b43f02956e41075a19be0ab3547665c9",
+        "utc": "2026-12-01T17:48:29.041869+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 8,
+        "head": "bccb96ab65aed14bd9f073c67c24ea304c66bbed",
+        "utc": "2026-12-01T17:48:32.511452+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 9,
+        "head": "12492daaff8d4dc75fbefdc84a579630a96a3c88",
+        "utc": "2026-12-01T17:48:35.729684+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 10,
+        "head": "56ca13d3d9c7523aaa6b44354e1045d0f36db69b",
+        "utc": "2026-12-01T17:48:41.129800+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 11,
+        "head": "d5c5f01c93b243701d9bc05fa29b1d3eee81cc25",
+        "utc": "2026-12-01T17:48:46.310759+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 12,
+        "head": "50455605dd1245a5ac28ebb1791dde3b5bc42987",
+        "utc": "2026-12-01T17:48:49.442327+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 13,
+        "head": "4e8ec4522fdd8ec4819a3aeab5fecc8b58c7a01c",
+        "utc": "2026-12-01T17:48:52.728913+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 14,
+        "head": "25a02518799b068056a2ca4fa3bac063ee83fc07",
+        "utc": "2026-12-01T17:48:55.970852+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 15,
+        "head": "a44d9258650dbad358df36b3ae3c03da33f86ad8",
+        "utc": "2026-12-01T17:48:59.278409+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 16,
+        "head": "0bd9524cb9ea6bb5cf31cf4609a64b16edf5d515",
+        "utc": "2026-12-01T17:49:02.462328+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 17,
+        "head": "3d672939cac248337bf0d045b60151712757b077",
+        "utc": "2026-12-01T17:49:05.529663+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 18,
+        "head": "96dea5054291178ed0b19d6fec72f0b4da68f61c",
+        "utc": "2026-12-01T17:49:08.951423+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 19,
+        "head": "ba58d712ba408cf4b7619b0735c78ccd2533342e",
+        "utc": "2026-12-01T17:49:14.156078+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 20,
+        "head": "e0298c02a0f4faf99ccff16b1bec861121ff155d",
+        "utc": "2026-12-01T17:49:17.122572+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 21,
+        "head": "8558012470fc59e457e89f9b42f77ffa8fc86f1a",
+        "utc": "2026-12-01T17:49:20.259180+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 22,
+        "head": "6055125ff6af92ffee6a6bc07fabe18451153385",
+        "utc": "2026-12-01T17:49:23.412960+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 23,
+        "head": "1fe05ec4e9d93f5fc0fe1627356e4820cf37cdba",
+        "utc": "2026-12-01T17:49:26.457023+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 24,
+        "head": "d2fdc772ec1603789823a9f0a68031745fe9e5bf",
+        "utc": "2026-12-01T17:49:29.571624+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 25,
+        "head": "e1aba418afbcbbbc55df060640675b4cadef7803",
+        "utc": "2026-12-01T17:49:32.739080+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 26,
+        "head": "3d04e5994d5e30e1c4109485106a05874f9c25da",
+        "utc": "2026-12-01T17:49:35.842296+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 27,
+        "head": "2b4330208d1823d06e45b69eca1e2f40429ede84",
+        "utc": "2026-12-01T17:49:39.065597+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 28,
+        "head": "c467aee769060d7d3cdef64f538fb12bb706c1de",
+        "utc": "2026-12-01T17:49:42.012809+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 29,
+        "head": "c52f58e39ff5630c6eb66c03a076234ff3be1607",
+        "utc": "2026-12-01T17:49:47.380960+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 30,
+        "head": "1fdd11e9493a66edd0b407bcd43b135e26ad1c8c",
+        "utc": "2026-12-01T17:49:50.676623+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 31,
+        "head": "d8e70877d809609a9ce92e57b0a4510c7a905533",
+        "utc": "2026-12-01T17:49:56.183278+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 32,
+        "head": "40db0eebda54238974defc64dd3de99a53e47380",
+        "utc": "2026-12-01T17:49:59.405302+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 33,
+        "head": "dd2ff395e22b1b80e88f091f5a4622ea005197b1",
+        "utc": "2026-12-01T17:50:02.418532+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 34,
+        "head": "c42a71752d0ef246e1481764dfce68a0ca1bb90f",
+        "utc": "2026-12-01T17:50:07.804419+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 35,
+        "head": "c9d494cea370a2188d1df8adfc5b43632eefefaa",
+        "utc": "2026-12-01T17:50:10.704280+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 36,
+        "head": "fc479dcd07d7ad8c291cb5e52de80cf484aed586",
+        "utc": "2026-12-01T17:50:13.677794+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 37,
+        "head": "088754fa6c802663eb224bd7f4dbd7fc9d3248c0",
+        "utc": "2026-12-01T17:50:16.524045+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 38,
+        "head": "6095e6fc0005e125feb794833c45206b73e6dee8",
+        "utc": "2026-12-01T17:50:19.727881+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 39,
+        "head": "6ef0ed0ca6383334bf604d6a4697ee2c6d0d6ea9",
+        "utc": "2026-12-01T17:50:22.978640+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 40,
+        "head": "9e16cac105d6fdf827746ad32e971e974fb38c52",
+        "utc": "2026-12-01T17:50:28.215361+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 41,
+        "head": "764ff378c14de9638478b31285cb76895e3b0882",
+        "utc": "2026-12-01T17:50:33.911146+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 42,
+        "head": "8b74fb8994b8a7fed76a6ff3b8f409b8ef79734e",
+        "utc": "2026-12-01T17:50:37.096154+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 43,
+        "head": "503689789e38c9c2f392c3dc13c7a1daf558ce73",
+        "utc": "2026-12-01T17:50:43.250840+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 44,
+        "head": "faf1158e55d68098e0f247cc1a81f4fa652d8fb8",
+        "utc": "2026-12-01T17:50:46.551015+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 45,
+        "head": "bd0056c18ec08e7f7462614176c93d6f2c76d3c6",
+        "utc": "2026-12-01T17:50:49.719676+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 46,
+        "head": "9818c53cce236ac685adcde19a30a64441762948",
+        "utc": "2026-12-01T17:50:55.239162+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 47,
+        "head": "57ef92f62d854f318bbb1644c257a2221cc99d10",
+        "utc": "2026-12-01T17:50:58.329052+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 48,
+        "head": "bbae07661d9280aa2529c333b1c0c26519df218f",
+        "utc": "2026-12-01T17:51:03.704117+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 49,
+        "head": "979cac13b208e3b83b2566111fb0d3f3097859df",
+        "utc": "2026-12-01T17:51:07.007228+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 50,
+        "head": "f7cd12360f94345daaeed26fdc7041065b78beef",
+        "utc": "2026-12-01T17:51:10.363731+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 51,
+        "head": "360d2d3dd63acbc7b74bd55a5e5ca530218f6604",
+        "utc": "2026-12-01T17:51:15.734658+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 52,
+        "head": "38aa4fbdb2f1130b5343e1b22975bcd77c304b0b",
+        "utc": "2026-12-01T17:51:20.995406+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 53,
+        "head": "6d1917c73f69c2915cf74f0005efec1ab40a0589",
+        "utc": "2026-12-01T17:51:26.246109+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 54,
+        "head": "b5fdda3bd1a63fd1d86d15b944cbd776028bce0f",
+        "utc": "2026-12-01T17:51:29.440392+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 55,
+        "head": "45d4d83566750ddd675c3ad19a7f0a4b4df59554",
+        "utc": "2026-12-01T17:51:32.385155+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 56,
+        "head": "dddca719b1e82b0fc21be231f9447f4256af41e4",
+        "utc": "2026-12-01T17:51:35.132066+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 57,
+        "head": "13aed4e28e08ffbf885618245a47d8f1f673e699",
+        "utc": "2026-12-01T17:51:38.346629+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 58,
+        "head": "fb20efc3c2e7c610c80ec00cd33a4d7a39e0c97b",
+        "utc": "2026-12-01T17:51:41.219872+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 59,
+        "head": "21dd275da3c069542647ed3c5f5f11c015a42b84",
+        "utc": "2026-12-01T17:51:46.476845+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 60,
+        "head": "3353d1141d38c2ce8dfa763a96885dda6d1702fa",
+        "utc": "2026-12-01T17:51:51.604980+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 61,
+        "head": "9ed524ff8eb25473feabe680c48c79afd6345534",
+        "utc": "2026-12-01T17:51:57.173816+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 62,
+        "head": "66df338fe68da248102445aed952478f5ec45e7c",
+        "utc": "2026-12-01T17:52:00.455570+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 63,
+        "head": "9040ff00e9a5e11a75886f8b16bca0425b358872",
+        "utc": "2026-12-01T17:52:03.648123+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 64,
+        "head": "b4217c81277d52fe42bc34903da0973af43f73c1",
+        "utc": "2026-12-01T17:52:06.977732+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 65,
+        "head": "a4556dfcfc7e6c8dbe1f5ceb2bb2656844d46996",
+        "utc": "2026-12-01T17:52:10.297993+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 66,
+        "head": "e13b52994b661246c9923082a01d3ab3501029dd",
+        "utc": "2026-12-01T17:52:15.509568+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ADMIN165",
+        "attempt": 67,
+        "head": "44cf7526adbadea6dd15a35544503587c0c26b28",
+        "utc": "2026-12-01T17:52:20.615156+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "R1289",
+        "attempt": 1,
+        "head": "3d7c6d8267eb38764f2658dc20238c0598672e27",
+        "utc": "2026-12-01T17:52:25.904562+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "R1289",
+        "attempt": 2,
+        "head": "b130bd5dd50a72c6b042bbc77817bffbaafe0822",
+        "utc": "2026-12-01T17:52:31.810405+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "R1290",
+        "attempt": 1,
+        "head": "0027675ae05efe0c8efbef33beedff04ed82ae13",
+        "utc": "2026-12-01T17:52:36.835251+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "R1291",
+        "attempt": 1,
+        "head": "d3481c3ccf0868a2d14f91d14c6cbd5c52c3d3ef",
+        "utc": "2026-12-01T17:52:41.724240+00:00",
+        "both_actual_READMEs_unchanged": true
+      },
+      {
+        "item": "ACTUAL218",
+        "attempt": 1,
+        "head": "f543c08184a85ebb43ed252f833fa5faa36a55c4",
+        "utc": "2026-12-01T17:52:46.694356+00:00",
+        "both_actual_READMEs_unchanged": true
+      }
+    ]
+  },
+  "actual_run165_first_launch": {
+    "run": 46708501803,
+    "job": 142861190773,
+    "bytes": 21999,
+    "sha256": "c8f8cad3b2d4d60144a42f1a26428a445dbff020e71fef2e2e4e26434b09be2c",
+    "whole_read": true,
+    "dispatch": {
+      "attempted_utc": "2026-12-01T17:54:27.286039+00:00",
+      "actual_intent_artifact": {
+        "id": 15520511815,
+        "node_id": "MDg6QXJ0aWZhY3QxNTUyMDUxMTgxNQ==",
+        "name": "run165-first-launch-intent-46708501803",
+        "size_in_bytes": 1745,
+        "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15520511815",
+        "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15520511815/zip",
+        "expired": false,
+        "digest": "sha256:89b8c5337b3030651fea32870fb01e4b918ae1142bd5c617f64ed9cf82bd94f9",
+        "created_at": "2026-12-01T17:54:22Z",
+        "updated_at": "2026-12-01T17:54:22Z",
+        "expires_at": "2027-03-01T17:54:04Z",
+        "workflow_run": {
+          "id": 46708501803,
+          "repository_id": 1457408986,
+          "head_repository_id": 1457408986,
+          "head_branch": "visible-larger-run165-launch",
+          "head_sha": "1d8a1827c1adc115c38872eccbfed241b5681564"
+        }
+      },
+      "inputs": {
+        "admin_source_commit": "3d7c6d8267eb38764f2658dc20238c0598672e27",
+        "parent_attempt": "1",
+        "parent_phase": "",
+        "parent_run": "",
+        "phase": "design",
+        "root_run": "",
+        "source_commit": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b"
+      },
+      "actual_live_control_ref": "visible-larger-run165-control",
+      "actual_main_at_dispatch": "dc1789eacdbb645b51bd41460b9c7b3d0594c87c",
+      "actual_launcher_run": "46708501803",
+      "science_started_claimed": false,
+      "returned_utc": "2026-12-01T17:54:28.997765+00:00",
+      "actual_cli_command": [
+        "gh",
+        "workflow",
+        "run",
+        "visible-larger-run165-closed-laurent-sections.yml",
+        "--repo",
+        "Rogerhu12/math-research-public",
+        "--ref",
+        "visible-larger-run165-control",
+        "--json"
+      ],
+      "returncode": 0,
+      "actual_stdout": "https://github.com/Rogerhu12/math-research-public/actions/runs/46708577809\n",
+      "actual_stderr": "",
+      "dispatch_accepted": true,
+      "actual_returned_run_urls": [
+        "https://github.com/Rogerhu12/math-research-public/actions/runs/46708577809"
+      ],
+      "interpretation": "CLI acceptance and any actually returned run URL are retained. No child PID or completed scientific result is invented."
+    }
+  },
+  "run165": {
+    "actual_S": {
+      "commit": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+      "tree": "2feda4b6676cc5a50d8f22846bf762a9ee91ec85",
+      "parent": "7769446520e0bcbc78f8c67e8dbe757dd1452140",
+      "all_eleven_metadata_match": true,
+      "source_delivery": "b7bf2570b14df0fbfc2c1d6657e990fdda9dff3c",
+      "actual_publication_run": 46702678863
+    },
+    "actual_A": {
+      "commit": "3d7c6d8267eb38764f2658dc20238c0598672e27",
+      "tree": "cd1e5d7651c36d180192587ec158295fe5a97222",
+      "parents": [
+        {
+          "sha": "44cf7526adbadea6dd15a35544503587c0c26b28",
+          "url": "https://api.github.com/repos/Rogerhu12/math-research-public/git/commits/44cf7526adbadea6dd15a35544503587c0c26b28",
+          "html_url": "https://github.com/Rogerhu12/math-research-public/commit/44cf7526adbadea6dd15a35544503587c0c26b28"
+        }
+      ],
+      "files": [
+        {
+          "path": ".github/administrative/visible-larger-run165/run165_topic_metadata_census.py",
+          "git_blob_sha": "2be97fc4eae54c558149654401e635a294a664c0",
+          "bytes": 11970
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165_admin.py",
+          "git_blob_sha": "d9023203fcfdf22145b21b899e8b20304f7bc474",
+          "bytes": 21289
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165_producer.py",
+          "git_blob_sha": "f45a14dddfdf1492803f78215bf86dd4fd9b40ff",
+          "bytes": 21296
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165_after_upload.py",
+          "git_blob_sha": "9ae99bd5608dcbe41ac2ee4b5929616269748ef9",
+          "bytes": 27539
+        },
+        {
+          "path": ".github/workflows/visible-larger-run165-closed-laurent-sections.yml",
+          "git_blob_sha": "ce61f8eed37aa5cb09f7ab3b5faed467cf473501",
+          "bytes": 18223
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165_first_launch.py",
+          "git_blob_sha": "f587a638a5b6ab1384d1dd87d7ea7d6183b86a91",
+          "bytes": 20352
+        },
+        {
+          "path": ".github/workflows/visible-larger-run165-first-launch.yml",
+          "git_blob_sha": "c22167c668a869e182687100e04a4b4287a77af6",
+          "bytes": 3623
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165-administration.md",
+          "git_blob_sha": "9c960cd0a7b4e91f3e747e502d1465715688d313",
+          "bytes": 6889
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165-admin-config.json",
+          "git_blob_sha": "fa6398af358c4f568fc3e874be5f4f8341833e42",
+          "bytes": 3690
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165-packet-manifest.json",
+          "git_blob_sha": "434aa053cd4b911da8cbc8061aa8fa6ded8c7d5d",
+          "bytes": 9104
+        },
+        {
+          "path": ".github/administrative/visible-larger-run165/run165-first-launch-request.json",
+          "git_blob_sha": "a67fe56ff9fe18cff0f41582e888233b53b77b49",
+          "bytes": 1504
+        }
+      ],
+      "actual_main_commit_message": "infra(visible-larger): publish independent Run165 executor bound to actual scientific source\n\nVisible-Larger-Payload: 11032aff60566b6ba8d1901eb0afc41d3be9468703ab7795ec581d33e51393f8"
+    },
+    "first_launch": {
+      "source": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+      "admin": "3d7c6d8267eb38764f2658dc20238c0598672e27",
+      "control_ref": "visible-larger-run165-control",
+      "launch_ref": "visible-larger-run165-launch",
+      "launch_commit": "1d8a1827c1adc115c38872eccbfed241b5681564",
+      "launch_tree": "15ce02e7dd547f74b24d97fb1e5871f9ba8849e0",
+      "active_request": {
+        "role": "Root's sole original complete Run165 launch request, bound to actual S and actual A",
+        "path": ".github/administrative/visible-larger-run165/run165-first-launch-request.json",
+        "name": "run165-first-launch-request.json",
+        "bytes": 1785,
+        "sha256": "cccd070efd8f5681120dec2d984e4175732b2dfc39cb2b8d2249c1b3ee1603f9",
+        "git_blob_sha": "c546ef4b458fa5b9190c4d9b619dedce2ddf75c8"
+      },
+      "created": {
+        "branch": "visible-larger-run165-launch"
+      },
+      "actual_scientific_run": null
+    },
+    "sole_science": 46708577809,
+    "main_request_inactive": true,
+    "first_launch_must_not_repeat": true,
+    "whole_producer": {
+      "path": "notes/run165-closed-laurent-sections-46708577809.json",
+      "bytes": 29256,
+      "git_blob_sha": "f2bdf344c4e42e23dd549a3a913c2751b340d012",
+      "sha256": "b76c4a4af5cfe9f5bb4fa2d0cfd1874593c7a2e65aba85b709a33fb4338cc22e",
+      "root_whole_read": true
+    },
+    "actual_children": [
+      {
+        "task": "seed-00",
+        "pid": 3013,
+        "started_utc": "2026-12-01T17:55:25.543457+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-01",
+        "pid": 4430,
+        "started_utc": "2026-12-01T17:56:07.421369+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-02",
+        "pid": 3655,
+        "started_utc": "2026-12-01T17:55:41.142110+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-03",
+        "pid": 3664,
+        "started_utc": "2026-12-01T17:55:45.909683+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-04",
+        "pid": 3165,
+        "started_utc": "2026-12-01T17:55:26.277272+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-05",
+        "pid": 8300,
+        "started_utc": "2026-12-01T17:57:50.879546+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-06",
+        "pid": 3237,
+        "started_utc": "2026-12-01T17:55:30.045306+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-07",
+        "pid": 3890,
+        "started_utc": "2026-12-01T17:55:46.139680+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-08",
+        "pid": 5714,
+        "started_utc": "2026-12-01T17:56:19.146001+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-09",
+        "pid": 5474,
+        "started_utc": "2026-12-01T17:56:18.532152+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-10",
+        "pid": 6462,
+        "started_utc": "2026-12-01T17:56:41.461158+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      },
+      {
+        "task": "seed-11",
+        "pid": 4572,
+        "started_utc": "2026-12-01T17:56:00.541701+00:00",
+        "returncode": null,
+        "original_report": null,
+        "original_stream": null
+      }
+    ]
+  },
+  "run159": {
+    "root": 46596944893,
+    "actual_child": 46707259254,
+    "observed_utc": "2026-12-01T17:52:05.387317+00:00",
+    "whole_producer": {
+      "path": "notes/run159-free-caps-46596944893.json",
+      "bytes": 28835,
+      "git_blob_sha": "ae1c84c063fb8390a6d5ca0d0bae914d3e5b9656",
+      "sha256": "269744c710158b48c98488d14130ec309e4cc01bf3c7d15a9bf6a9ccde1340c3",
+      "root_whole_read": true
+    },
+    "actual_coordinator": {
+      "actual_control_artifact": {
+        "attempt": "1",
+        "digest": "sha256:3c463437543a026c4180c5e5a193a1a9bfcdc40454b5a0de2e3d18d886338960",
+        "id": 15518122288,
+        "name": "run159-control-46596944893-46643373209-1",
+        "root_run": "46596944893",
+        "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+        "workflow_run": "46643373209"
+      },
+      "actual_dispatched": true,
+      "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+      "dispatch_receipt": {
+        "actual_dispatched_utc": "2026-12-01T17:47:33.707169+00:00",
+        "actual_response_body": {
+          "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46707259254",
+          "run_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/46707259254",
+          "workflow_run_id": 46707259254
+        },
+        "child_started_claimed": false,
+        "http_status": 200,
+        "payload": {
+          "inputs": {
+            "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+            "parent_attempt": "1",
+            "parent_phase": "design",
+            "parent_run": "46643373209",
+            "phase": "design",
+            "root_run": "46596944893",
+            "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb"
+          },
+          "ref": "visible-larger-run159-control"
+        },
+        "returned_workflow_run_id": 46707259254,
+        "topic_completion_claimed": false
+      },
+      "parent_attempt": "1",
+      "parent_phase": "design",
+      "parent_run": "46643222034",
+      "phase": "design",
+      "root_run": "46596944893",
+      "seed": 0,
+      "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "task": "coordinator",
+      "topic_completion_claimed": false,
+      "workflow_attempt": "1",
+      "workflow_run": "46643373209"
+    },
+    "scientific_completed_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "seed05": {
+      "actual_uploaded_artifact": null,
+      "admin_source_commit": "fe6afcfe18e6db362f2c8a18f69064d9e00a2439",
+      "complete_original_worker_history": {
+        "bytes": 27617,
+        "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/administrative/worker-history.json",
+        "sha256": "e8e750de234b29106ba012c7047d59f4aaab2be49b58761d372631d83309d0d7"
+      },
+      "current_worker": {
+        "dependency_pid": 3219,
+        "dependency_returncode": 0,
+        "last_actual_child": {
+          "command": [
+            "/opt/hostedtoolcache/Python/3.12.14/x64/bin/python",
+            "-u",
+            "topics/visible-flex-larger-amplitude/scripts/run159_free_caps/run159_free_cap_solver.py",
+            "design",
+            "--seed",
+            "5",
+            "--out",
+            "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-05"
+          ],
+          "original_console": "administrative/child-46707259254-1-001.log",
+          "pid": 3260,
+          "returncode": null,
+          "started_utc": "2026-12-01T17:48:47.948945+00:00"
+        },
+        "returned_utc": null,
+        "scientific_task_complete": null,
+        "soft_handoff": null,
+        "started_utc": "2026-12-01T17:48:00.501507+00:00",
+        "supervisor_pid": 2555
+      },
+      "expected_artifact_name": "run159-full-46596944893-seed-05-46707259254-1",
+      "parent_attempt": "1",
+      "parent_phase": "design",
+      "parent_run": "46643373209",
+      "phase": "design",
+      "root_run": "46596944893",
+      "scientific_progress": {
+        "complete": false,
+        "last_original_report": {
+          "actual_original_report": {
+            "bytes": 222,
+            "path": "/home/runner/work/math-research-public/math-research-public/scientific/run159-output/scientific/seed-05/D3/worker_status.json",
+            "sha256": "dd4f9d09e47a3af3d302de83d095eda5a0d5bf940bab82fb540bf6fb113f0709"
+          },
+          "completed_steps": 96,
+          "declared_steps": 160,
+          "frozen_metric_hash": null,
+          "manifest_hash": "3879ccc4d0321ec2c25ec78ca83d3ced0a955e6db58f690b0823177ddb397e86",
+          "stage": "D3",
+          "status": "CONTINUE_SAME_STAGE"
+        },
+        "whole_original_complete": null
+      },
+      "seed": 5,
+      "source_commit": "bab735a6d7d488932ee7488bfeceec4d433ee1fb",
+      "task": "seed-05",
+      "topic_completion_claimed": false,
+      "workflow_attempt": "1",
+      "workflow_run": "46707259254"
+    },
+    "no_freeze_or_F3_observed": true,
+    "run161_inactive": true
+  },
+  "run163": {
+    "original": {
+      "check": {
+        "endpoint": "check-runs/142627816135",
+        "actual_utc": "2026-12-01T17:42:56.376311+00:00",
+        "bytes": 3100,
+        "sha256": "bd7e3adfbc4dfcf912439d5650aaf2d55839f9cd4e4ab8847b99c3a02933b935",
+        "whole_metadata": {
+          "id": 142627816135,
+          "name": "worker (0)",
+          "node_id": "CR_kwDOVt5L2s8AAAAhNUfCxw",
+          "head_sha": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+          "external_id": "8a9448e2-0818-5315-8ef8-c5048d7521c9",
+          "url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/142627816135",
+          "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643287633/job/142627816135",
+          "details_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643287633/job/142627816135",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-01T12:09:48Z",
+          "completed_at": "2026-12-01T15:33:31Z",
+          "output": {
+            "title": null,
+            "summary": null,
+            "text": null,
+            "annotations_count": 1,
+            "annotations_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/142627816135/annotations"
+          },
+          "check_suite": {
+            "id": 126149786522
+          },
+          "app": {
+            "id": 15368,
+            "client_id": "Iv1.05c79e9ad1f6bdfa",
+            "slug": "github-actions",
+            "node_id": "MDM6QXBwMTUzNjg=",
+            "owner": {
+              "login": "github",
+              "id": 9919,
+              "node_id": "MDEyOk9yZ2FuaXphdGlvbjk5MTk=",
+              "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/github",
+              "html_url": "https://github.com/github",
+              "followers_url": "https://api.github.com/users/github/followers",
+              "following_url": "https://api.github.com/users/github/following{/other_user}",
+              "gists_url": "https://api.github.com/users/github/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/github/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/github/subscriptions",
+              "organizations_url": "https://api.github.com/users/github/orgs",
+              "repos_url": "https://api.github.com/users/github/repos",
+              "events_url": "https://api.github.com/users/github/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/github/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "name": "GitHub Actions",
+            "description": "Automate your workflow from idea to production",
+            "external_url": "https://help.github.com/en/actions",
+            "html_url": "https://github.com/apps/github-actions",
+            "created_at": "2018-07-30T09:30:17Z",
+            "updated_at": "2026-06-18T16:17:48Z",
+            "permissions": {
+              "actions": "write",
+              "administration": "read",
+              "artifact_metadata": "write",
+              "attestations": "write",
+              "checks": "write",
+              "code_quality": "write",
+              "contents": "write",
+              "copilot_requests": "write",
+              "deployments": "write",
+              "discussions": "write",
+              "drives": "write",
+              "issues": "write",
+              "merge_queues": "write",
+              "metadata": "read",
+              "models": "read",
+              "packages": "write",
+              "pages": "write",
+              "pull_requests": "write",
+              "repository_hooks": "write",
+              "repository_projects": "write",
+              "security_events": "write",
+              "statuses": "write",
+              "vulnerability_alerts": "read"
+            },
+            "events": [
+              "branch_protection_rule",
+              "check_run",
+              "check_suite",
+              "create",
+              "delete",
+              "deployment",
+              "deployment_status",
+              "discussion",
+              "discussion_comment",
+              "fork",
+              "gollum",
+              "issues",
+              "issue_comment",
+              "label",
+              "merge_group",
+              "milestone",
+              "page_build",
+              "public",
+              "pull_request",
+              "pull_request_review",
+              "pull_request_review_comment",
+              "push",
+              "registry_package",
+              "release",
+              "repository",
+              "repository_dispatch",
+              "status",
+              "watch",
+              "workflow_dispatch",
+              "workflow_run"
+            ]
+          },
+          "pull_requests": []
+        }
+      },
+      "annotations": {
+        "endpoint": "check-runs/142627816135/annotations?per_page=100",
+        "actual_utc": "2026-12-01T17:43:00.184988+00:00",
+        "bytes": 467,
+        "sha256": "3b80b72ecca3ea4f2a3dd92cdb7cc40b369edef6533a1198de99bd40c37eaefe",
+        "whole_metadata": [
+          {
+            "path": ".github",
+            "blob_href": "https://github.com/Rogerhu12/math-research-public/blob/a3010f44b1cf3d61b83774b1273dd241142edb03/.github",
+            "start_line": 1,
+            "start_column": null,
+            "end_line": 1,
+            "end_column": null,
+            "annotation_level": "failure",
+            "title": "",
+            "message": "The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.",
+            "raw_details": ""
+          }
+        ]
+      },
+      "actual_scientific_exit_unknown": true,
+      "whole_raw_missing": true,
+      "original_run": 46643287633,
+      "original_failed_job": 142627816135,
+      "eleven_original_designs_complete": true,
+      "coordinator_job": 142822813876,
+      "coordinator_no_dispatch": true,
+      "control_artifact": {
+        "id": 15515051505,
+        "bytes": 6364,
+        "sha256": "cfc6f29512010ccd37653b943f4b841b2879e0e30426652094925972908f7611"
+      },
+      "dispatch_artifact": {
+        "id": 15515151403,
+        "bytes": 8673,
+        "sha256": "e160646efe6a2a890c8478657caffcb2c9ecd95ae9317c78a2989ef4a14e55bc"
+      },
+      "recovery_started": false
+    },
+    "actual_hosted_runner_loss": {
+      "check": {
+        "endpoint": "check-runs/142627816135",
+        "actual_utc": "2026-12-01T17:42:56.376311+00:00",
+        "bytes": 3100,
+        "sha256": "bd7e3adfbc4dfcf912439d5650aaf2d55839f9cd4e4ab8847b99c3a02933b935",
+        "whole_metadata": {
+          "id": 142627816135,
+          "name": "worker (0)",
+          "node_id": "CR_kwDOVt5L2s8AAAAhNUfCxw",
+          "head_sha": "a3010f44b1cf3d61b83774b1273dd241142edb03",
+          "external_id": "8a9448e2-0818-5315-8ef8-c5048d7521c9",
+          "url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/142627816135",
+          "html_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643287633/job/142627816135",
+          "details_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46643287633/job/142627816135",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-01T12:09:48Z",
+          "completed_at": "2026-12-01T15:33:31Z",
+          "output": {
+            "title": null,
+            "summary": null,
+            "text": null,
+            "annotations_count": 1,
+            "annotations_url": "https://api.github.com/repos/Rogerhu12/math-research-public/check-runs/142627816135/annotations"
+          },
+          "check_suite": {
+            "id": 126149786522
+          },
+          "app": {
+            "id": 15368,
+            "client_id": "Iv1.05c79e9ad1f6bdfa",
+            "slug": "github-actions",
+            "node_id": "MDM6QXBwMTUzNjg=",
+            "owner": {
+              "login": "github",
+              "id": 9919,
+              "node_id": "MDEyOk9yZ2FuaXphdGlvbjk5MTk=",
+              "avatar_url": "https://avatars.githubusercontent.com/u/9919?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/github",
+              "html_url": "https://github.com/github",
+              "followers_url": "https://api.github.com/users/github/followers",
+              "following_url": "https://api.github.com/users/github/following{/other_user}",
+              "gists_url": "https://api.github.com/users/github/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/github/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/github/subscriptions",
+              "organizations_url": "https://api.github.com/users/github/orgs",
+              "repos_url": "https://api.github.com/users/github/repos",
+              "events_url": "https://api.github.com/users/github/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/github/received_events",
+              "type": "Organization",
+              "user_view_type": "public",
+              "site_admin": false
+            },
+            "name": "GitHub Actions",
+            "description": "Automate your workflow from idea to production",
+            "external_url": "https://help.github.com/en/actions",
+            "html_url": "https://github.com/apps/github-actions",
+            "created_at": "2018-07-30T09:30:17Z",
+            "updated_at": "2026-06-18T16:17:48Z",
+            "permissions": {
+              "actions": "write",
+              "administration": "read",
+              "artifact_metadata": "write",
+              "attestations": "write",
+              "checks": "write",
+              "code_quality": "write",
+              "contents": "write",
+              "copilot_requests": "write",
+              "deployments": "write",
+              "discussions": "write",
+              "drives": "write",
+              "issues": "write",
+              "merge_queues": "write",
+              "metadata": "read",
+              "models": "read",
+              "packages": "write",
+              "pages": "write",
+              "pull_requests": "write",
+              "repository_hooks": "write",
+              "repository_projects": "write",
+              "security_events": "write",
+              "statuses": "write",
+              "vulnerability_alerts": "read"
+            },
+            "events": [
+              "branch_protection_rule",
+              "check_run",
+              "check_suite",
+              "create",
+              "delete",
+              "deployment",
+              "deployment_status",
+              "discussion",
+              "discussion_comment",
+              "fork",
+              "gollum",
+              "issues",
+              "issue_comment",
+              "label",
+              "merge_group",
+              "milestone",
+              "page_build",
+              "public",
+              "pull_request",
+              "pull_request_review",
+              "pull_request_review_comment",
+              "push",
+              "registry_package",
+              "release",
+              "repository",
+              "repository_dispatch",
+              "status",
+              "watch",
+              "workflow_dispatch",
+              "workflow_run"
+            ]
+          },
+          "pull_requests": []
+        }
+      },
+      "annotations": {
+        "endpoint": "check-runs/142627816135/annotations?per_page=100",
+        "actual_utc": "2026-12-01T17:43:00.184988+00:00",
+        "bytes": 467,
+        "sha256": "3b80b72ecca3ea4f2a3dd92cdb7cc40b369edef6533a1198de99bd40c37eaefe",
+        "whole_metadata": [
+          {
+            "path": ".github",
+            "blob_href": "https://github.com/Rogerhu12/math-research-public/blob/a3010f44b1cf3d61b83774b1273dd241142edb03/.github",
+            "start_line": 1,
+            "start_column": null,
+            "end_line": 1,
+            "end_column": null,
+            "annotation_level": "failure",
+            "title": "",
+            "message": "The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.",
+            "raw_details": ""
+          }
+        ]
+      },
+      "actual_scientific_exit_unknown": true,
+      "whole_raw_missing": true
+    },
+    "recovery_scope": "Only absent seed00 full original input D1-D3 rebuild after confirmed hosted-runner loss; no 96/160 checkpoint claimed. Eleven completed original raw tasks protected. Independent A2 external administrative workflow under full static review, not yet dispatched. Original science/producers unchanged except A2 administrative common NFF ordering minimal fix."
+  },
+  "mathematics": [
+    {
+      "n": 1292,
+      "file": {
+        "path": "topics/visible-flex-larger-amplitude/results/R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md",
+        "bytes": 26752,
+        "git_blob_sha": "bce4d9b5ffde16ff1f14280b540f30598e6adf0b",
+        "sha256": "8ac72c0548bc24d0a95af034ccc2f8e99ac31c25e1c29f99033e6dfe0bcb5b99",
+        "expected_sha": null
+      },
+      "review": {
+        "complete": true,
+        "source": "bce4d9b5ffde16ff1f14280b540f30598e6adf0b",
+        "scope": "Full fixed-metric finite ruled annulus and two actual shoulders; entire self-contained analytic-Wiener construction, period and local signed tube checked. Whole torus macro closure unpaid.",
+        "independent_reviewer": "math_resume"
+      }
+    },
+    {
+      "n": 1293,
+      "file": {
+        "path": "topics/visible-flex-larger-amplitude/results/R1293-a-controlled-planar-insertion-and-a-nonrigid-closed-family-in-the-ten-wave-metric-envelope.md",
+        "bytes": 25799,
+        "git_blob_sha": "29d98b246b1d382c372f4f72fb4c6cf233a0fb9e",
+        "sha256": "dd666cce83dd32afd5a6d6325892b412996056e3ada4da56f255f257f16d498e",
+        "expected_sha": null
+      },
+      "review": {
+        "complete": true,
+        "source": "29d98b246b1d382c372f4f72fb4c6cf233a0fb9e",
+        "scope": "Whole controlled graph patch, exact exterior return, full normal-chord bound, fixed prior donor theorem graft, common-metric closed small family, and finite full E(3) image stabilizer checked; macro material motion explicitly unpaid.",
+        "whole_change_read": "Only notation in disk normal changed to rotation part of rigid pose; all other complete bytes matched."
+      }
+    },
+    {
+      "n": 1294,
+      "file": {
+        "path": "topics/visible-flex-larger-amplitude/results/R1294-a-finite-positive-window-contraction-with-global-signed-normal-injectivity.md",
+        "bytes": 26310,
+        "git_blob_sha": "3fe3cf60860a29430d3b07fb9f878608b04295e2",
+        "sha256": "88229af66fd10db0a5e3b389fb07215330b9a34ab6baf65e48cf9792cf7826ff",
+        "expected_sha": null
+      },
+      "review": {
+        "complete": true,
+        "source": "3fe3cf60860a29430d3b07fb9f878608b04295e2",
+        "scope": "Fixed true longitudinal weight and label primitives, spherical stadium/contact/perimeter, analytic convexification and exact perimeter restore, all-angle signed injectivity, uniform real positive shoulders checked. Full torus return and final four marks unpaid.",
+        "independent_reviewer": "capacity_finish"
+      }
+    }
+  ],
+  "ongoing_math": {
+    "math_resume": "Whole positive shoulder Robin/Wentzell at actual flat rim, full-width inverse and nonlinear/world returns. Weighted cap reaches actual outer marks only as comparison; longitudinal common-g gap remains.",
+    "capacity_finish": "Full negative shoulder common-g and transverse return, complementary to math_resume.",
+    "exact_cap_closure": "Prepare original Run163 single missing00 isolated recovery, then resume wide-collar macro closure."
+  },
+  "next": [
+    "Verify actual220 separate ordinary commits from eligible whole original job log.",
+    "Complete original Run163 A2 administrative full source review, independent ordinary publication and sole exact-A2 control dispatch; never rerun eleven completed inputs.",
+    "Read cached complete latest Run160/164 producers before upgrading their scientific status.",
+    "Keep full original budgets/true parents and continue until all README conditions actually hold."
+  ]
+}
