@@ -43,3 +43,9 @@ R1231完整证明与R1107全文依赖已root复核；真实盘/全turn/相同g�
 仅已结束59/51/61-part2/60-part2的147行政候选身份行共用原字段名与重复路径/hash；4整原文root逐字逆，90个非选顶层成员原字/hash同，所有null/unknown/旧bytes/恢复限定原样。85/17/12/33旧候选当前均absent，无新删除或科学改动；4完整旧ledger保控制，原读器无增长。净24342B（本日志另计），全部参数/recipe/实际结果/真父/未知和完整输入保。
 
 本条公共Actions真实CLI pull于2026-12-01T00:13:59.466718+00:00至c7825d9702bf2dad2d26fbd27e8fc35aa1bafea1后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1232 — Astra-larger-e4e2a2bf-20261126
+
+root全文复核修正后的R1232并核DLMF原实数Airy式。一次选择真实χ,t,W,L后全even m≠2非零和统一逆成立；两个转点π/4合成cos(mπ/5)，末真实Airy两输出幂明确。未刊旧稿general Robin k已修2k/m、m6/高模/有限模全部同步；旧三全文均保。固定L的真正cubic K2仍缺，全阶formal没有收敛半径、normalized厚度或宏幅，继续实际完整返回。
+
+本条公共Actions真实CLI pull于2026-12-01T00:14:04.868547+00:00至e1d15d82170e38a97889aee608f65c7d94c471d3后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
