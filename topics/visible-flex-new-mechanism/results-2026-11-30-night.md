@@ -178,3 +178,5 @@
 
 - [R938：同一全XYZ凸步保两种端幅](results/R938-a-common-convex-step-preserving-complete-endpoint-image-and-material-bounds.md)：整材料叶与两手旋转胞的充分凸约束共用实际空间控制。
   另以完整方向宽度网给终全径上界，无需统一球心。
+
+- [R940C：真三标与有限内禀等距群](results/R940C-an-exact-reference-with-a-broad-cap-and-a-constricted-sleeve.md)：精确同g连续族的正材料位移必使某时整像不全等；未给近似阈值。
