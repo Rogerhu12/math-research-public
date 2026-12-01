@@ -1,0 +1,12 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-new-R1745-three-readers",
+  "p_min": 47,
+  "p_max": 1100,
+  "cm_x": {
+    "19": 8,
+    "43": 80,
+    "67": 440,
+    "163": 53360
+  },
+  "purpose": "New simultaneous zeros of all three R1745 normalized readers on H(s)=0, s^p=1-s. Not a rerun of old Gauss/whole probes. Finite evidence only."
+}

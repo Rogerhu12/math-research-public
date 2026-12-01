@@ -389,3 +389,11 @@
 - 形状楔多项式的非零不代完整J⁰/p与G★在指定根的总和非零；实际浅whole仍先合并并保第三端。1741已推c31b50e4；O2正推真正三CM差的Hecke迹/Cartier接口。
 - H前态逐字存handoff-archive-2026-12-01-before-node-Frobenius-reader.md并实质压缩。最近实际pull11:41:09两README不变，下一12:20≤12:41:09；无数学程序，O0–O6全OPEN。
 
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：新三Cartier指定共同零探针请求
+
+- O2去重确认原R1514/1482/1496及已登记Gauss/whole探针没有检查R1745新闭式三差在全部Legendre transposition SS点上的共同零。本请求只测此新条件：H(s)=0、s^p=1−s、M_i=q_iM55，保完整端点和N_i的负号。
+- 新脚本scripts/three_cartier_readers.py使用纯Python整Fp²运算，s²−s+B=0，另保s=1/2；参数47≤p≤1100且p≡11mod12，同时记录四固定j=−(12x_d)^3的实际三值。实际源码固定到GITHUB_SHA，输出脚本/参数/结果SHA256；结果仅作有限证据。
+- 课题外新增.github/workflows/serre-three-cartier-readers.yml，仅为本题公开Actions数学计算，read-only权限、部分克隆、无外部包；未在本地运行数学。只保存脚本/参数，运行输出不另入库或Release。
+- R1742真实Hecke/ST/Cartier来源稿正在完成，R1745已给完整闭式；此探针用于检验后续普遍非零方向，不把有限支持当证明。最近pull11:41:09，下一12:20≤12:41:09。
+

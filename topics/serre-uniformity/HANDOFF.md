@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：fee63942de266cbb2d409ee676377a6bc969171d**（2026-12-01 12:02:47 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：dd25a1204f60c32011a92b40b4fa8b1abd88555f**（2026-12-01 12:13:50 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12不设冻结/独审/机械复核前置，完整证明直接登记；具体数学疑点照查。新代理显式gpt-6.2-astra/ultra。根规17环境中断不停止，根规8允许仅API可用时固定父头小文本提交。topic要求未公认来源须库内完整证明，不能只标预印本便直接采用。
 
@@ -47,5 +47,7 @@ whole必须先总合再在I内/p；Ny+δD全行同一Fp数字，D0须Ny0。1718 
 四固定d不代全部非CM；密度零不代有限；B₁1不套非整EDS。旧反扭秩零与JKP/Zhang立方排支撤回。[CM记号](notes/2026-12-01-CM-residue-and-algebraic-conjugation-notation.md)保剩余/代数共轭区别。
 
 全部原探针DONE：R1565九素、自然/新扭迹、p1019、PL至743、全Cartier/full47/4513whole/41–47窗；run/job/source/hash在前态链，不重跑。Euler/Bernoulli/调节子/Wieferich、p1019/K₂/K₈/3511/1093、h3/h4量词保。O5 R907 artifact404不按摘要重造，O6导子无关小素门开。
+
+新R1745三Cartier共同零探针已请求：scripts/three_cartier_readers.py、ci/three-cartier-readers-request.json，47≤p≤1100且p≡11mod12，待run/实际日志；非旧Gauss/whole重跑，只作有限证据。
 
 root独占main，非快进按最新头/规则立即续推；1680重复撤出。1742留O2、1743留global，1744后继续原门。下一真实pull12:20≤12:41:09；所有结论完成即单推，O0–O6全OPEN，持续研究。

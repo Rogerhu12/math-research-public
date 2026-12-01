@@ -1,0 +1,29 @@
+name: Serre new three Cartier readers
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-three-cartier-readers.yml"
+      - "topics/serre-uniformity/scripts/three_cartier_readers.py"
+      - "topics/serre-uniformity/ci/three-cartier-readers-request.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-three-cartier-readers
+  cancel-in-progress: false
+jobs:
+  exact-readers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Partial clone of exact source and new finite-field probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_CARTIER_ROOT="$RUNNER_TEMP/serre-three-cartier"
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout --branch main https://github.com/Rogerhu12/math-research-public.git "$SERRE_CARTIER_ROOT"
+          git -C "$SERRE_CARTIER_ROOT" sparse-checkout set --no-cone '/topics/serre-uniformity/scripts/three_cartier_readers.py' '/topics/serre-uniformity/ci/three-cartier-readers-request.json'
+          git -C "$SERRE_CARTIER_ROOT" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_CARTIER_ROOT" checkout --detach --quiet "$GITHUB_SHA"
+          python3 "$SERRE_CARTIER_ROOT/topics/serre-uniformity/scripts/three_cartier_readers.py" --params "$SERRE_CARTIER_ROOT/topics/serre-uniformity/ci/three-cartier-readers-request.json" --source-commit "$GITHUB_SHA"
