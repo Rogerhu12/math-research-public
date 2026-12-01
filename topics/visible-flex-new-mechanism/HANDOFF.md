@@ -27,7 +27,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H65真椭圆7](results/R935-actual-seven-step-elliptic-material-and-the-corrected-cubic.md) 46595882378/15460944699，原10104543002ns/新48605393174ns。温和椭圆g c673ba98…中体严格reach/D>.1，真两网二阶~1e−9/三阶~1e−14尚非连续有向零。固定g实7后η.198849、严格材.153940、wholeD2.304083，κ/球未过。新输入接此全态，高阶兼容与抬幅继续；旧−159.86错误系数不得引用。
 
-[H67纬线实返](results/R935-actual-threefold-closed-latitude-and-the-independent-twofold-bearing-load.md) 46592240352：m3真1形2纬，η.172755/严格材.230374/κτ1.08385/球−.316845，261545299265ns，G纯场1.55e−15。m2旧实角误套新clock门中断；五件595c2096直接读原账，原h全XYZ保持，仅非线性修正用独立γh；不重算m3。
+[H67真纬线续返](results/R935-actual-three-whole-latitude-paths-on-the-recovered-twofold-material.md) m2 46596762293/15463080746，原2470737453ns/新700754866016ns；角负真3形2纬，η.271226/严格材.287745/wholeD1.979413、κτ1.06402/球−.254754。非线性±各0形1纬，η.125425/.154094、严格材.207024/.209402；G纯场近机器但E/F未过。m3旧1形2纬及261545299265ns仍独立，直接收完整各态。
 
 [H68三实12](results/R935-actual-three-nonlinear-unit-latitude-continuations-on-their-own-material-spheres.md) 46596502805：m2/m3/new3各12，η.332097/.422736/.165874；严格材比.240720/.201743/.133168，κτ1.0371/1.0591/1.0097、球均失守。new3 g4f0ad941…/d−.42，整G恒等；两圆中体矩有向非零，new3未证像差。三全q/官档/各费见note；m2/new3两真态分别继续自由纬姿。
 
