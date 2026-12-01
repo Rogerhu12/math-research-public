@@ -104,53 +104,11 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 
 新增普通研究素数入口：[p完全拆KI的完整usual判据](results/R1082-a-split-ordinary-study-prime-and-the-complete-heegner-derivative-at-a-double-inert-ring-prime.md)仍保χ137(p)=−、双惰q、全136/两32与同q参考单位；真实整群环等式2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j恢复原球，二阶仍是单位×目标导数。[两p位四种真实普通方向](results/R1082-either-ordinary-orientation-at-each-split-study-place-preserves-the-complete-two-star-toric-test.md)已将原全群环周期精确乘单位，二阶可无损回原球；指定全球系数非零仍待。
 
+[此前完整未闭门与新结论](OPEN-before-api-exact-gaussian-katz-every-tame-depth-20261201.md)，逐字正常分卷，保留全部证明和旧档链。
+
 ## 本卷新结论
 
+当前指定非零仍欠：原E137完整Wγ/同源GKS specialization，或Gaussian cyclo整商Jq的首角及原K型比较。两真实辅助Katz在所有a≥1皆X·unit，whole Gaussian域三条usual Sha及relative核已付；辅助消失不计固定rank2完成。E219/K−23新增固定rank≥2点证与E73真三class参考，3下降原差仍欠。
 
-已证明：双惰q使F=√7在q分裂，完整raw trace在特征零O[C]恰等于所有(q+1)²个isotropic q-neighbor之和，全Fourier指标/零角/非本原范数不删。真实双端像核标满足d(y)=d(a)−d(b)，两Hilbert球Satake(1,−1)分别零行列迹；HY rational scalar−1抵原outer−，故二阶精确−Σd(a)d(b)B(g_a,g_b)，无q+1除法并保原137/两32。给原指定全局读数，未证其非零。 [完整证明](results/R1082-the-complete-two-star-trace-at-a-ring-prime-inert-in-both-cm-fields.md)。
 
-已证明：更正原完整Katz比较的精确固定实质量：对primitive toric测试β_v=v/(v−χK(v))²，乘完整Pic两质量(v−χK(v))²后恰v。惰素5必须保6邻，故Uq实因子5/q（旧15/(2q)纠正）、Ur固定5；所有估值、中心矩和垂直范数式保持，Ur/augUq=q[q]²固定改正全约。新增HT原文Th5.1(5.6a)支持同母imprimitive测试，全文含零范数项处理。 [完整证明](results/R1082-the-second-angular-coefficient-of-a-single-quartic-katz-measure-on-the-original-split-ray.md)。
-
-已证明：KS固定CM母E−7²及真实tame/单位轨道上，原boundary权准确为g(t,s)=1/(tσs)，(3)-smoothing=72；整多项式σ(t)s(NtNs)^((p−1)p^(b−1)−1)读全角模pb，零阶EK partial Fourier逐项含p^(2b)真分母。modp恰取Fp²×²的特征(t,s)↦ts^p，Cartier或其它shell非零不迫该槽。原HT母另可经显式整Fourier系数改写为固定有限个真(2,1)critical输入，任意b无精度损失，原同q全加权非零仍欠。 [完整证明](results/R1082-the-complete-two-coordinate-eisenstein-kronecker-test-at-the-split-ring-prime.md)。
-
-已证明：双惰原两star的任一整diagonal-invariant零行列矩阵只有matching/off两轨，差必含N=q+1。固定(X,y)=(1,6)、Norm37处完整相关SY=−d(∏(1−αζ^j)^j)/2，C=−1/36；37上(0,1)/(1,1)赋值给全m Kummer独立，保持old参考/ray可使SY单位，故diagonal局值估值恰a。恢复完整Flicker–Rallis Euler后N费用仍在，不能用于原模pa非零。 [完整证明](results/R1082-the-exact-depth-of-a-diagonal-period-on-the-two-marked-inert-stars.md)。
-
-已证明：同原identity/上θνΛ/136与两32上，双端真实标d(y)=A−B、d(X)=A+B−d(t)，零行列迹给K角二阶=−Gaussian角二阶，无N除法或换global值。Gaussian full W_Z保qO的hN_C，完整系数Fκ,Z≡∂⁻¹F2,Z⁻¹^[p] modpe；原有限test随共轭保留。κ=0的两个H Euler乘积形式上降为Gaussian E1/E7/E137/E959四因子，但不套惰p上的ordinary Katz特化，所需原二阶仍待非零。 [完整证明](results/R1082-moving-the-full-second-angular-coefficient-from-the-heegner-plane-to-the-gaussian-plane.md)。
-
-已证明：同一完整2·137·q模数HT母同时给无角色参考Kq,1与原γ行Kq,γ；四137 Euler monomial全部保留且E137为整群环单位，双惰q真实质量q而非延用split公式。sameq的完整参考首矩为单位，故中心二矩估值恰c_p≥0；whole usual坏条件迫γ二矩估值≥a+c_p，于是实际两属陪集各自估值c_p并同余至a+c_p。整低critical替换逐fiber沿用，未推出两陪集之差非零。 [完整证明](results/R1082-the-two-genus-rows-of-one-quartic-katz-measure-at-the-doubly-inert-ring-prime.md)。
-
-已证明：原固定c=685标架上BDP的完整π/Γ/周期幂与HT(5.6a)逐embedding抵消；Serre张量2/7次isogeny保整微分和Igusa单位，各剩余有限因子为固定p单位。除固定有限坏p，vK0=vB0，即c_p=0，无需假定固定log本原。双惰sameq参考完整二矩已modp为单位，坏条件下两真实137陪集皆单位且modpa同余；目标差仍未非零。 [完整证明](results/R1082-the-quartic-katz-calibration-is-a-unit-multiple-of-the-actual-fixed-elliptic-square.md)。
-
-已证明：显式λ((b))=bχ−4(b_l)、导l²，ξ=λᵘNH/K在H所有有限位未分歧且ξ|F=εH/F；Poisson与尾界严格证L_H(1/2,ξ)=|L(θλ,1)|²非零。上α=(νΛ)NK取η=αξ匹配真四元表示；同一个nrd X=q的有理四平方元把双q邻同时送回原GU+分支，全2/7/137/p/∞组件一起运输，保原角与identity。没有声称特定marked值非零或援用未刊Hida本原性。 [完整证明](results/R1082-a-conductor-28-splitting-character-for-the-definite-unitary-model-of-the-complete-two-neighbor-test.md)。
-
-已证明：H类数一将真Chan范数一theta积分化为保全137投影的紧平均；同一X与Smith框下每份实际digit向量Φ_D在q⁻¹单位壳为完整加性Fourier变换，整且本原。紧模型为−(q+1)D/√q，原球Jacquet值为(q+1)/q，归一后逐全部z≠0精确W_D(a(qβNz))=−|Nz|^(1/2)Φ_D(z)，包含球内N/q项；双处亏损恰抵消，原全局marked值仍待。 [完整证明](results/R1082-the-compact-norm-one-theta-integral-and-the-normalized-whittaker-scale-of-both-inert-neighbor-transforms.md)。
-
-已证明：移动Gaussian有限cuspidal type任一整格的约化是绝不可约Aug(k[P¹])/k1；Hall分量Nakayama给O[Y]/((Y^m−1)/((Y−ε)(Y−ε⁻¹)))。真Cartan原始向量r和对偶λ满足λ(r)=m/((1−ε)(1−ε⁻¹))，投影分母估值M−2/φ(p^a)，约化真读全circle数位与两端差。Nelson任意Eichler水平的经典Shimizu核经两侧独立实际整平移生成r⊗λ；改概率尺度时仍保q(q+1)，未声称全局CM评值本原。 [完整证明](results/R1082-the-exact-integral-cartan-projector-in-the-moving-gaussian-cuspidal-type.md)。
-
-已证明：真实compact三线范数J=(q+1)/q³，含全部Ad/ζ后βtri=1/(q+1)²；两本原Cartan配对各为cη(q−1)/(q+1)。保原raw trace q(q+1)与Gaussian新向量真实Whittaker/Rankin范数后，相对平方=[q(q+1)/((q−1)cη)]²，估值4/φ(p^a)（单局部幅度2/φ），无隐藏额外moving Ad因子；其余全局137、∞相位与原γ周期仍待。 [完整证明](results/R1082-the-squared-moving-prime-comparison-for-two-old-spheres-and-two-primitive-cartan-tests.md)。
-
-已证明：真实level32q²模形式整同余fη≡f+q^(κ−1)Vq²f，把midpoint newvector映到原两端s0−s∞；绝不可约约化证同一实际curve上饱和。完整T迹除h(1−ε)(1−ε⁻¹)给本原r_g，其约化是全digit旧球和的共同单位倍，保所有136/双32及每父Artin原点。PT已付sameq参考使每个η的原max-CM值单位，未除T迹估值恰2/φ；target值modp非零恰原导数非零，不从平方取相位。 [完整证明](results/R1082-the-primitive-moving-gaussian-form-on-the-maximal-cartan-cm-packets.md)。
-
-已证明：新增p完全拆KI且χ137(p)=−的正密度射线，q仍双惰、pa∥q+1。分清全ring field无全局p扭、degree-pa residue非anomalous及任意unram Hall field的CM étale torsion提升；全136/双32/Hall后的log/p整格与usual桥保持。split normalizer及联合Kummer重付，同q参考W′单位。完整去p算子(1−T/u)为群环单位，精确消去得2c_j b_j^κ A_j=(p−uε_j Z⁻¹)P_j，原二阶为−(p+u)(p−u)WγW′/(4cγc0bγ^κb0^κ)。两p位可整交换单权端；目标全局非零仍欠。 [完整证明](results/R1082-a-split-ordinary-study-prime-and-the-complete-heegner-derivative-at-a-double-inert-ring-prime.md)。
-
-已证明：在新全split研究p射线上，原完整双星每角恰N²乘同一Ω-toric周期，保所有137/双32与零角。两p位的正反Borel普通向量v0−p^((κ−1)/2)U_v⁻¹π(t_v^±1)v0作用于原全群环，精确乘E_v(Z)=1−p^((κ−1)/2)U_v⁻¹Ω_Z(t_v)^±1；其增广模p为1或1±u⁻¹，四组合全为单位。原0/1角项零，二阶只乘增广单位，两平面角都适用；跨CM型Katz和目标非零未因此得到。 [完整证明](results/R1082-either-ordinary-orientation-at-each-split-study-place-preserves-the-complete-two-star-toric-test.md)。
-
-已证明：以HT真正各层ray测度及原Euler/Artin平移定义允许137零坐标的整Dq，逐stratum保全部轴。实际136²剪切f_t=χ(u(u+tv))的平均Euler=(1−t1)(137t2−1)/136、增广单位；原参考Katz二矩单位因此使同表无权和单位，固定一对可用于无限p。χ(tt′)加权和恰原γ二矩。双St对称测试另有真实分子3584=2⁹·7；未以St轨非零替代指定γ线。 [完整证明](results/R1082-a-primitive-double-steinberg-component-at-the-two-fixed-primes-over-137.md)。
-
-已证明：逐真137剪切施原χ投影恰−χ(a)χ(uv)/136，双投影只给原目标的单位倍；未投影仍含真实order68角色，Jacobi系数p单位。保持原外tame标、用Gaussian-only规范代表时，四单位地方型迫θ=θ′、ordθ|4，只得y²=x³−137^e x四类；odd e完整2同源下降给秩≤1，e1点(−4,22)非挠，唯一可rank≥2者仍原e2。另同时改变两侧属扭是新source，未被该局部分类排除。 [完整证明](results/R1082-the-elliptic-components-of-the-137-shear-tests.md)。
-
-已证明：原双惰q及完全split研究p下，交换后的critical Gaussian型HT边界逐真实η分解为L(πd,η,1)L(πd,ηχ−7,1)，level=32·137^(0或2)·q^(0或2)给根号比−1，d=1/137与平凡η全覆盖。因此完整整Katz阵列恰零；原K型noncritical测度并未同一化，ordinary reduction也不能把不同CM场的椭圆平方等源。 [完整证明](results/R1082-the-critical-gaussian-katz-row-vanishes-at-every-angle-after-the-plane-swap.md)。
-
-已证明：同一split研究p、双惰q可另施Gaussian p处完全split并同时检测E7/E959两实际点，保原K环digit与E1 relaxed参考。原Robert smoothing(11)恰−132单位；native rank1有限–奇异及PT迫真正critical Katz首矩估价bD=sD−tD≥0，独立q和深度。保全部tame p商后Yager–Coleman真整同构无1/p^a损失；a>max sD时至多bD个完整order层消失，足够深共同中央角非零。 [完整证明](results/R1082-two-simultaneous-gaussian-katz-first-moments-on-the-complete-double-inert-circle.md)。
-
-已证明：对E7/E959原未缩放点格，共轭把两connected局部指数同一为t。strict-w/relaxed-v通常变体由PT恰有p^(2t)阶，独立证明Γ控制与无coinvariants；Castella已发表4.3.1（不套§5 conductor-exact假设）给同一noncritical Katz值估价2t。AH真实Coleman值估价s+t，故s=t；a>max t时两完整critical阵列均X·unit，每个非平凡η精确一uniformizer，仍未给固定E137角。 [完整证明](results/R1082-exact-primitivity-of-both-gaussian-first-moments-on-the-double-inert-ray.md)。
-
-已证明：同一q每非平凡η的真weight2 primitive Cartan微分模λ恰原全neighbor digit和；去p的Coleman恒等在真实Jacobian给(p+1−εj ap)log/p≡固定单位×Wj。参考W′单位迫每个真max-K Heegner点非挠，W32与q normalizer双负给有理正向；普适GZ及原q根号给L′(gη,1)L(gηχ−7,1)非零。原136目标点同模λ读Wγ，仍欠非零。 [完整证明](results/R1082-a-nontorsion-weight-two-cartan-heegner-point-in-every-nontrivial-gaussian-component-on-the-same-ring-prime.md)。
-
-已证明：同q任意m=p^a的Gaussian L/I全usual结论：E1点格恰(Zp[G]/N)^2，E7/E959点格全从I来，三个曲线的整个Sha(L)[p∞]均零。E1用真实每阶Cartan点给rank下界、全球WC capitulation注入q处m²范数核给上界及整coaugmentation格，再杀全部不变Sha；秩一两曲以基点在q的双primitive Kummer坐标及PT得Sel_p不变，Jordan块排除增长。仅辅助域结论，固定E137尚未完成。 [完整证明](results/R1082-the-entire-gaussian-ring-field-of-the-companion-prime-and-its-three-usual-sha-groups.md)。
-
-已证明：真critical Gaussian F1,q的角增广Euler恰1+q^-1(1+W)^−b，b=log(q²)/log(1+p)，v b=a−1；固定E1基值单位使每角cyclotomic Weierstrass次数恰p^(a−1)。a=1时完整R中F1=(W−(W*/p)N)·unit，W*=(1+p)^−1/2−1；同一个正规一次因子整除原137行，故F137=F1·Jq整且Jq(1,0)=0。每非trivial角Jq(η,0)为两真cyclo导数比，参考unit；原首角矩仍欠。 [完整证明](results/R1082-an-integral-cyclotomic-quotient-on-the-full-tame-gaussian-circle-of-order-p.md)。
-
-已证明：固定E219有显式P=(−144,−1980)、Q=(8833/16,−762047/64)，完整二下降连同两2挠像独立，rank≥2。K−23类数3且2/3/73split；E73真Tunnell计数16/12给中心值≠0，E1679在Elkies已证Heegner非exceptional范围，中心导数≠0。因此E73在K的完整三class最大CM负迹非挠，提供固定reference；原E219导数未证。 [完整证明](results/R1082-two-independent-points-on-E219-and-its-fixed-rank-one-companion.md)。
-
-已证明：真Gaussian (2,1,1)三tuple λ0=ψ137uη, λ1=v, λ2=uvη整分成E137、E1、E7η²、E959η²；p-distinguished和各finite signs逐核。后两真relative norm核用global trace点商及q处残曲线检测使整个usual Sel零，整Tate轴无需角色分母；两moving q-Tamagawa各O/π，全部三aux usual Sel严格零，中央值皆非零。Castella已接受Theorem B适用每η；指定原GKS类非零仍欠，未以局部成本或形式直和代替。 [完整证明](results/R1082-a-gaussian-diagonal-triple-with-the-fixed-rank-two-summand-and-zero-auxiliary-usual-selmer-groups.md)。
+已证明：同q两Gaussian辅助真usual Sel(A)=Sel(A′)=0使locétale:H¹global(T)→H¹local(T)整同构，唯一q贡献H²global=O/π。JLK已发表等变整主猜想的原Robert determinant，保全tame p群并derived specialization，给真实cη恰πH¹；AH同格Coleman得每η critical值恰一π。故所有a≥1（包括p∥q+1）两完整阵列皆X·unit，与同q cyclo整商兼容，无原点log深度限制。 [完整证明](results/R1082-exact-gaussian-katz-valuation-at-every-positive-tame-depth.md)。
