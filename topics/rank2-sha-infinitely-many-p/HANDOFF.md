@@ -32,7 +32,7 @@
 
 普通谱只损固定c_p。split两single-rays真S²差在全部Fourier指标零增广，首阶Y u Uq²Gq；Gq保136/两32的固定层完整角加权neighbor和，原根倍数单位。inert q取inverse reference使上θνΛ固定，全raw trace去q+1分母，两p-Cartier及固定模给同一有限Fourier读数。one-sided目标Petersson/Katz的7/137/q质量和两删q Euler已付，γ增广是固定非零单位log；Gaussian原linear共同Cκ已付双向固定p估值界：固定f₂两测试、2/5/7/137真向量、star后各自ordinary根与∞因子全部核清；split首矩回返费用独立q/深度，不声称Cκ单位或单位部收敛。
 
-完整inert角壳已逐标识别为F=Q√7上同一Hilbert基变Π的邻居评价；H=F(i) torus的真实质量q²−1、2/7/137标记、∞协变及两个完整L因子已付。局部Gauss为qZ^(−d(u))−hN；canonical u=1首阶0，固定u=4+s可Kummer定单位首阶。局部值不能替代原global投影。新H′=F√−137真实换轴时纯p角全灭；加四次χ=ωNorm，原许可q射线可令每个primitive p^j的换基系数估值=e/φ(p^j)，奇1≤e≤p−2；对应实际Π周期及全角收缩尚欠。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。
+完整inert角壳已逐标识别为F=Q√7上同一Hilbert基变Π的邻居评价；H=F(i) torus的真实质量q²−1、2/7/137标记、∞协变及两个完整L因子已付。局部Gauss为qZ^(−d(u))−hN；canonical u=1首阶0，固定u=4+s可Kummer定单位首阶。局部值不能替代原global投影。新H′=F√−137真实换轴时纯p角全灭；加四次χ=ωNorm，原许可q射线可令每个primitive p^j的换基系数估值=e/φ(p^j)，奇1≤e≤p−2；该q四次角已用I′精确q导C4角色、K′真实p环类角色全局化；固定窄射类筛保joint，八次CM完整L根数+。对应原标记Π周期及全角收缩尚欠。level32四分之一W trace整核f⊗f无需D；原奇CMpacket与其odd-Hecke fixed locus在ordinary special fibre仍分离。
 
 固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
@@ -51,3 +51,5 @@ E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图11
 [fixed-two-test-gaussian-linear-calibration](results/R1082-a-fixed-two-test-calibration-of-the-gaussian-linear-comparison-on-the-minus-seven-ray.md)：Gaussian原linear共同Cκ有与q和深度无关的双向估值界，全部固定测试/∞/p归一已付。全[Δ]不除m；指定Gq真实CM投影非零仍欠。 正文60b5c5af714d92276df84221de630f8ee9940dae；执行端不可用期间依根8/17以Contents小文本发表。
 
 [primitive-quartic-fourier-second-torus](results/R1082-a-primitive-quartic-fourier-coefficient-after-changing-the-torus-of-the-original-inert-shell.md)：第二torus真实换轴的纯p角全灭，四次×p角有精确e/φ(p^j)估值并可joint选q；实际Π周期及原全角收缩仍欠。 正文77c3ec99fec9e06f34db7bc2ad7b40f32c862e62；执行端不可用期间依根8/17以Contents小文本发表。
+
+[quartic-exact-conductor-global-toric-root](results/R1082-a-quartic-ring-character-with-exactly-the-moving-conductor-and-the-complete-toric-root-number.md)：固定窄射类筛与原Gaussian/Kummer兼容，I′真q导C4和K′真p环类给同一局部角；所有∞/finite及八次CM完整L根数+，原标记周期未证非零。 正文4ae703d289642b7364f99935ce867af169bae118；执行端不可用期间依根8/17以Contents小文本发表。
