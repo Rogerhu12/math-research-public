@@ -371,3 +371,12 @@
 - 整j的每个p位Kummer核/像均精确，ι3不压成唯一位；非整j只取p^b虚单位，除子未必主不抽全局根。所有最大性只在原分点塔，无额外Hilbert类域断言。
 - 11:41:09真实pull已读完整日志、两README不变，回执94593ce0849e08cc8f71811a3e3ed895bf10674f；下一12:20且≤12:41:09。H前态逐字存handoff-archive-2026-12-01-before-all-Tate-depths.md；继续原实际单位/类群、1741物理whole及固定B三carry，无数学程序，O0–O6全OPEN。
 
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1741 原反向商高槽与实际两whole的无参考读数
+
+- [R1741](results/R1741-original-opposite-quotient-high-slots-and-reference-free-two-CM-readers.md)给原SS平滑Cauchy和的R_c/P及三尖完整有理式，再由真实反向ordinary商sψ=[μ]t^p+pη读取原v₂/H、literal两H差/p和Eisenstein差，消去1739任意参考。保精确P₀后模p³准备使所有H₁及z²返回抵消，L_z=L₀−(Λ/[μ])zt+pΛ̄μ⁻²zEη。真实η第p+3j槽等−μ²W_j/(3jΛ̄B₀²)；Pearson、Jacobi自伴及反射SS立方阶界证明首非零j₀≤k−2。原正CM的E₊恰X一阶，故高形状次数准确k−1−j₀≥1，与公共导数的k−1次不同；已用真实输入。完整两whole式(10)仍保J⁰整和/p、所有G★及同一公共δ，两导零和第三源均留；多项式不成比例不代指定共同根失配。
+- 原反向穿孔节点只在整p²计算后局部化；η的真实simple pole、两literal H之差整除p以及高零Eisenstein项全保。精确CM行到P_z的p³准备付掉未知参考，不能先除p再丢整行。
+- 全k−1槽不能零由degree-p Pearson边界证明；加强到j≤k−2用同Jacobi Green原函数、P反射及SS立方提升，使各β/(1−β)阶同时除7k−2和4k(3k−1)，界≤8，p47另得≤2。故非零确进入有X因子的真正CM列。
+- 真正CM高形状和共同导数次数不同是原多项式事实，尚不排指定w₀取值后比例；两端J⁰/G★/same δ全留，继续原楔。R1740已推57f5c7eb173025b681edcc789a3853d06c36c89b。
+- 最近真实pull11:41:09两README不变，下一12:20且≤12:41:09。H前态逐字存handoff-archive-2026-12-01-before-opposite-high-slots.md；无数学程序，O0–O6全OPEN。
+

@@ -48,6 +48,8 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
+[R1741](results/R1741-original-opposite-quotient-high-slots-and-reference-free-two-CM-readers.md)给原SS平滑Cauchy和的R_c/P及三尖完整有理式，再由真实反向ordinary商sψ=[μ]t^p+pη读取原v₂/H、literal两H差/p和Eisenstein差，消去1739任意参考。保精确P₀后模p³准备使所有H₁及z²返回抵消，L_z=L₀−(Λ/[μ])zt+pΛ̄μ⁻²zEη。真实η第p+3j槽等−μ²W_j/(3jΛ̄B₀²)；Pearson、Jacobi自伴及反射SS立方阶界证明首非零j₀≤k−2。原正CM的E₊恰X一阶，故高形状次数准确k−1−j₀≥1，与公共导数的k−1次不同；已用真实输入。完整两whole式(10)仍保J⁰整和/p、所有G★及同一公共δ，两导零和第三源均留；多项式不成比例不代指定共同根失配。
+
 [R1739](results/R1739-original-all-node-smoothing-and-calibrated-Cauchy-trace-for-the-two-whole-readers.md)给原Γ全部q²交点的真实首位：普通/尖为零，SS为μ/(D_s h_s)^(p+1)，完整V₄整帧和平滑厚度保真。全RR节点评价核仅kW，唯一相容式ΣC(z)/d_z=0；未减参考的总和3μ/(κ_E²δ_L)非零只是固定偏置。以真实conductor-p的完整P₀锁源Q全行，反图差是唯一Cauchy和w=Σ(n_i−n_i°)k_i，且ord_Qw≥p−1。源s_z∈p使实际准备之差至modp³可读，(8)将真节点权传到1699两whole首p；保G★、三CM、高尾、同一δ_H及D零支。尚未排指定N_y属于公共D线。
 
 [R1738](results/R1738-original-rational-torsion-Fourier-slot-and-two-endpoint-linear-reader.md)将1736两实际有理点和锁到μ_(p+1)的第k槽：原χ(U)θ=u^(−k)，e=−q[u^k]P；完整第四Bell保一个上尾和2k、4k两折回端。S=(1+s)J²与T=S²通过次数低于共振的唯一线性逆精确相接，所有常数和整二项式保留。接回旧R1455同一Shabat母和R1313真实五层时，d₀1的I_-⁴准确贡献4δ²K₄/q，与左端K₄完全抵消；d₀≥2两者皆零。剩e0支的实际一臂h₁=(R/η)Σ_(j=k)^(a−1)[u^j]P为明确单位，未排K₄零，不把同一障碍绕回自身当新排除；继续原Γ的modp²/whole。

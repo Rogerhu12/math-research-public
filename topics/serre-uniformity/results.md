@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原反向商越p高槽与真实正CM非标量首位**：[R1741](results/R1741-original-opposite-quotient-high-slots-and-reference-free-two-CM-readers.md)给原SS平滑Cauchy和的R_c/P及三尖完整有理式，再由真实反向ordinary商sψ=[μ]t^p+pη读取原v₂/H、literal两H差/p和Eisenstein差，消去1739任意参考。保精确P₀后模p³准备使所有H₁及z²返回抵消，L_z=L₀−(Λ/[μ])zt+pΛ̄μ⁻²zEη。真实η第p+3j槽等−μ²W_j/(3jΛ̄B₀²)；Pearson、Jacobi自伴及反射SS立方阶界证明首非零j₀≤k−2。原正CM的E₊恰X一阶，故高形状次数准确k−1−j₀≥1，与公共导数的k−1次不同；已用真实输入。完整两whole式(10)仍保J⁰整和/p、所有G★及同一公共δ，两导零和第三源均留；多项式不成比例不代指定共同根失配。
+
 - **原本位间隙、全部Tate深度与最大未歧分点商**：[R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；其它本位类型暂保结构假设，未借新预印本分类。指数三时完整标量逐个固定三p位；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
 
 - **原全部节点首位与校准两whole的Cauchy读数**：[R1739](results/R1739-original-all-node-smoothing-and-calibrated-Cauchy-trace-for-the-two-whole-readers.md)给原Γ全部q²交点的真实首位：普通/尖为零，SS为μ/(D_s h_s)^(p+1)，完整V₄整帧和平滑厚度保真。全RR节点评价核仅kW，唯一相容式ΣC(z)/d_z=0；未减参考的总和3μ/(κ_E²δ_L)非零只是固定偏置。以真实conductor-p的完整P₀锁源Q全行，反图差是唯一Cauchy和w=Σ(n_i−n_i°)k_i，且ord_Qw≥p−1。源s_z∈p使实际准备之差至modp³可读，(8)将真节点权传到1699两whole首p；保G★、三CM、高尾、同一δ_H及D零支。尚未排指定N_y属于公共D线。
