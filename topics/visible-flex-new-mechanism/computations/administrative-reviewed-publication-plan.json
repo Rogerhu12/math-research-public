@@ -1,0 +1,124 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-late-evening.md",
+  "conclusions": [
+    {
+      "key": "r938-two-genuine-whole-time-rigid-cores-and-the-actual-transition-collars",
+      "message": "Move two genuine rigid material cores and repair their collars from the actual zero-joint parent",
+      "map": {
+        "topics/visible-flex-new-mechanism/scripts/r938_carry_two_full_physical_triangles_rigidly_through_the_strong_sphere_motion.py": "ab5fc999e8f5f8faaf07b813f39ee3149dad6ba4",
+        "topics/visible-flex-new-mechanism/scripts/r938_projected_real_curvature_and_contact_steps_for_carried_material_triangles.py": "18d9ad5a0d319dfa0f657765d963fce633de1179",
+        "topics/visible-flex-new-mechanism/scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py": "55d11bf876fc3ac5c8d773e19f6ac3c5b9d6c894",
+        "topics/visible-flex-new-mechanism/computations/request-r938-two-full-time-rigid-triangles-and-the-transition-collars-after-the-joint-zero-return-20261201.json": "10a9eaebecff4c806b32c25c4f9774da65361c88",
+        ".github/workflows/visible-r938-rigid-triangle-cores-and-their-real-transition-collars.yml": "9b2d6f1844017b0fa8abe8080cbb2f5f1a16d1ea"
+      },
+      "title": "强初g真0后的两真实全时刚芯及过渡领入口",
+      "hLabel": "h0真7后共选真0",
+      "h": "[强真0后两刚芯入口](scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py) 接46738996163/15537467124真0，原q/g/629445832811ns及严两幅保原note。新候选真实F0自诱g，两个严格unit-window芯以固定初三角刚姿全时搬运；实际两端先测、改初端后重验面积/芯，领/近远两序球全读。新结果待真返。",
+      "open": "- [强真0后两刚芯](scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py)：五源5ba2b65e接官15537467124真实0/110/22；每候选用真F0的唯一g，全时两芯proper刚姿/零二形，严格unit窗口与非退化初三角每次实改重验。全部sixjet、两GL双序近弦/远伙伴、宽端真实逆像与整初凸包/两幅仍完整测试；新源未有科学返回。",
+      "log": "finalfive 5ba2b65e9ce481f0fe4492d5142c8e818ac22fce由finite_angle_restore完成唯一全文与所需依赖审查；root已读完整最终cfg非旧hash表字段及WF、查全部112绑定路径确实checkout，真joint15537467124/210295B/e1b588dc…/629445832811ns和physical.21新pair准确。旧空curvature_at_ends已改为新两物理端真正量测后baseline；两饱和中心、非零三角面积与Jac及锁标window守卫由每次初形变化后重验。每trial冻结proper刚姿，传播真初/当前全六jet，广义谱导含−λδG0；GL4与GL8、两个物理顺序的U/F/B完整保留。独宽端native tips用实际逆像和真误差回扣，整初凸包D及两O3材料锁独立重证。旧25+1maps和真7/原fee完整保，不以新表示hash作物理进展。当前只是新完整计算入口，未宣称全时g或厚度已达。",
+      "index": "- [强初g两刚芯及真实过渡领](scripts/r938_change_the_compact_initial_shape_and_the_transition_collars_after_the_zero_joint_step.py)：真0父的完整后继，严格芯守卫及每候选实际g/两端/全伙伴。"
+    },
+    {
+      "key": "r935-original-double-octic-missing-harmonics-and-three-true-reference-initial-rays",
+      "message": "Continue the three certified mixed rays from their own exact reference endpoints and test missing harmonics",
+      "map": {
+        "scripts/r935_missing_regular_harmonics_at_the_certified_double_octic.py": {
+          "blob": "8405abd28c85d5e00d3d83f151522f685b7acf22",
+          "bytes": 5996,
+          "sha256": "ce03179ebb2d3de7779e965f6827e6273e4e8b4e376a9bc5f369c4d9e81e8f42"
+        },
+        "scripts/r935_load_each_certified_mixed_ray_from_its_own_metric_initial_octic.py": {
+          "blob": "8c11dad6a2504b72a4874083125113426a119bf9",
+          "bytes": 13294,
+          "sha256": "f6a0bfcfa30fab67ef31d10bbcded877193148b3cb80bebc98847457dd93a880"
+        },
+        "computations/run-r935-three-actual-mixed-rays-on-their-own-initial-metrics-and-the-remaining-octic-harmonics.json": {
+          "blob": "fefb4c8541713e65d612268438a579176796971e",
+          "bytes": 2857,
+          "sha256": "1234a11025abc7f76a75a81ea7a3e3514c32e2d62d9b066a06e67c4172df84e1"
+        },
+        ".github/workflows/visible-r935-three-actual-mixed-rays-on-their-own-initial-metrics-and-the-remaining-octic-harmonics.yml": {
+          "blob": "43ca4df6b83a84d86e24f075eb78ed1371aff9a8",
+          "bytes": 3428,
+          "sha256": "e87292f20373f1c096370c8bf06b7e4238bd4a65b908e1315cf9675aeea6f158"
+        },
+        "results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md": {
+          "blob": "3107a3512232a0cb8fa553f275663c0485d295a8",
+          "bytes": 7385,
+          "sha256": "8b68fae6c4ecbc5f72eadf20f8b6775b4bee6f18a8b48634f8b6ec1b3fad9e85"
+        }
+      },
+      "title": "H113原八次缺失谐模及三条真射线的参考初端续作",
+      "hLabel": "H106完整四阶",
+      "h": "[H106完整四阶](results/R935-three-mixed-fourth-order-bendings-near-the-certified-octic-double-resonance.md) 邻近母线保3/13并去有限共振，三不同g有全W1–4及短载像差，非有限等距族。[H113](results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md) 接真三根各自g，以真X为F0消初端误差，补原octic缺逆并增载。H109厚界不迁；H108/H112及H100/H101仍续真返。",
+      "open": "- [H113真三射线/原缺逆](results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md)：各自真实根框的binary中心/q/g，完整物理F0=X而仅动另一腿，旧六polarized二阶场复用，0.003至.75六载各接上级三/四阶真场。整初D由中心对称四次最大界，实际binary第三体矩导有向积分给短载像证。另job在原精确矩形补K3/K4所需height-even逆，12旧even不重证；数值中点不冒精确Taylor核。",
+      "log": "五件914ecfae6abd585e270cc6d5815d6ab7cceb54d7由root完整独审，含两新脚本、cfg/WF/完整说明，三关键Data/regular inverse/GeometryEnd接口逐一核。以实际15537688429/199890B/7e4c4050…/1591161247252ns和其三异号框为来源，三个真负/正根分别冻结binaryg，没有.08/−.24比较种冒名。Geometry初侧所有V/P清零、native0移动侧无常数，故物理F0真X诱导同g；新载仅改p1/p2负载及t³/t⁴高阶修形。全初D=2max|X|的中心对称四次式、actual truncated harmonic3体矩导的k2/4/3角积分与中心化零项已独立推核；所有严格值待公开新job，有限标签time hull明确浮数。原mean W2记录已含(sigma,sigma,1)，由Mixed.quartics直接产生，故x^j组合正确，不暗假定sigma=1。缺逆只补新迫使height-even channels；pole正则解在稍大零自由ellipse解析，既有逆排所有该正则核的论证完整。四任务独立记费，不重跑原static选择或12已证逆。",
+      "index": "- [H113各自真参考初端与原八次缺失谐模](results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md)：真三射线、小至大载、同g保F0及有向短载像证的新入口。"
+    },
+    {
+      "key": "r940b1-positive-spatial-matrix-paths-on-the-two-actual-rational-endpoint-bodies",
+      "message": "Fit positive spatial matrix paths on both actual B1 endpoint bodies against the original metric",
+      "map": {
+        "scripts/r940b_positive_physical_matrix_paths_from_the_two_measured_rational_endpoint_shapes.py": {
+          "blob": "75e285175f509a20d26b0998a49aba89df750c74",
+          "bytes": 3576
+        },
+        "scripts/r940b_fit_real_time_dependent_spatial_stretches_on_both_returned_B1_images_at_the_fixed_material.py": {
+          "blob": "7d9a62d1dc71fe588602df813ed2aef0bc7d1c8a",
+          "bytes": 11651
+        },
+        ".github/workflows/visible-r940b-positive-physical-tensor-paths-on-the-two-returned-endpoint-surfaces.yml": {
+          "blob": "be1af64c5f5d1790bf5c585fb88b1a4e94670de1",
+          "bytes": 12773
+        }
+      },
+      "title": "B1两实际端体的正定空间矩阵全时间后继",
+      "open": "- [B1正定空间矩阵路](scripts/r940b_fit_real_time_dependent_spatial_stretches_on_both_returned_B1_images_at_the_fixed_material.py)：接15541932464的best和独宽完整系数，五真时点SPD矩阵以quintic连成实空间场，原同g全切向Gram/双κ/两序球四网重读；两端正有理控制精确乘积误差扣后重证wholeD/两幅。joint_improvement只对比父原三网与新四网，不当共同域严格改善。",
+      "log": "三件4375ec5d8d7d9cc7297c440a0a452bba75b9bcb7已由terminal_bvp_restore唯一全文+依赖审查通过；root全文读最终WF13官档、原g链及最新自然真父15541932464/387437B/02b4cce3…对应run46739532659，新任务不重跑该旧3237758771524ns。空间正定矩阵直接改真实XYZ，Loewner切、Sylvester正性、五结点quintic路径保持所有真实材料标签；两端有理控PA的真实值与浮乘误差完整扣除再证材/像/fullD。四网真实测量和旧独宽分别保留；改进字段的父三网与新四网范围显式区分，不用它声称同观测域的严格下降。没有本次科学数值返回。",
+      "index": "- [B1两实际实体上的正定空间矩阵路径](scripts/r940b_fit_real_time_dependent_spatial_stretches_on_both_returned_B1_images_at_the_fixed_material.py)：原g、实际四网和两端精确误差回扣。"
+    },
+    {
+      "key": "r938-one-actual-joint-rolling-change-and-fourteen-retained-maps",
+      "message": "Record one actual joint change of the fourteen-map rolling sphere",
+      "map": {
+        "notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md": "20fdb76326bd238916929085e0e65ce931b40145"
+      },
+      "title": "整转真11后真1联合改形与十四个完整图",
+      "hLabel": "整转Fourier真11",
+      "h": "[整转十四图真1](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md) 46739492763/15539578467，新2529241724339ns、1/90/15，map26b1b789。η.78385552@.93/κ*.06 3.174874/球3.039230；末移0、D≤.6、严材>.20472/像>.07363。原11和九矩/各费保，继续真十四图。",
+      "open": "- [整转真1联合改形](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md)：46739492763/15539578467，新2529241724339ns、1/90/15，真旧增益加3新图共14，q26b1b789。η.78385552、κτ3.174874、球3.039230仍未过；末移严格0、完整D≤.6与两幅保。原90拒与本次90试不同，接完整14图不回放旧拒。",
+      "log": "root已独读note全文、原job142972394748在21:18:26.229的最终JSON和官方artifact：run46739492763/head01fb77ae3755fb95549b655f9f3e8a811cb1cbc6，官15539578467/95953B/sha2563c7d961136ba0034cae0e6b15043ba064f415d4f227656d1e7410f3c0b87bc25。新2529241724339ns与旧真11费2423467085094、九矩费2112901398682分别保。1/90/15，新增3图使11→14，完整maps26b1b7895e1014ecb7453261a1fd88ff30c2b9dae5bd8bae940d15dfadc9117c。三峰前后真实下降但仍未达；Gram最坏时从.846改为.93。旧90拒账不是此次90试，终端严格移0、D上3/5及原严材/像精确分数真实保留。",
+      "index": "- [整转十四图的真1联合改形](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md)：1/90/15、完整两幅保留、全g与厚仍未达。"
+    },
+    {
+      "key": "r938-five-actual-cubic-changes-with-zero-new-partner-graph-bound",
+      "message": "Record five actual cubic updates and distinguish the zero graph bound from the positive whole-image certificate",
+      "map": {
+        "notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md": "7a15a02aa2e90dd6f48ea97444b3096d525df3ff"
+      },
+      "title": "Cubic真五形与新伙伴图零下界和当前闭链像证",
+      "hLabel": "Cubic真18试0/拼接再真4",
+      "h": "[Cubic真5/拼接再真4](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md) Cubic46738910024/15540306941，新2152103354203ns、5/42/9；η1.023091/κ*.097 1.766620/球1.812723。新图下0，当前890面零边闭链仍严材>.3D且像正。拼接真4的q89f651e2/官15533959764/2228119746621ns/898面另保，各真体续。",
+      "open": "- [Cubic真五形](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md)：46738910024/15540306941，新2152103354203ns、5/42/9，q02cb0e79、outer4c3f2ab6。η1.023091/κ*.097 1.766620/球1.812723、λmin.31790455。新伙伴图给0下界，而当前890面/459标零边闭链另给严像正和材>.3D，不可把图0说成实际像同。浮time谱仍有限标签；接真5。",
+      "log": "root已全文读7a15a02、5个真实接受行及原job142970300697的21:09:14.078最终完整JSON，核官15540306941/780201B/ef91433e…/head18a22f7bd6bcdc631fa8864bc5212aa9606fbd6c。新2152103354203ns与旧18拒2030460217484ns独立。新q02cb0e79303f9bc525b20dcdecf572b99717219e4712967beeae642f25cb473b、outer4c3f2ab673163795738d93cc2abdcb03e0f3db084adbdaf7f55021063ec17688、gain.0098；5/42/9。当前两浮时间companion相同[.31789842572557636,2.023398907158153]，全有限标签 covered但未含observer rounding，不当连续材料严证。新graph_lower/ratio都是0；当前890三角/459材标、oriented_edge_residual0全链重新给正像界，材strict及D上431093894299819/448600744132608保；不是借旧906/898面状态。κ半径是.097，.095为旧空间核半径，不互换。",
+      "index": "- [Cubic真五改形与两种独立像下界](notes/2026-12-01-r938-five-physical-updates-with-a-zero-unlabelled-partner-graph-bound.md)：新图零下界、当前闭链仍正，全部g/厚未同时通过。"
+    },
+    {
+      "key": "r940b-seven-real-material-dyads-and-smooth-optimal-positive-stretching",
+      "message": "Prove seven-material-direction dual certificates and smooth whole-time near-optimal physical stretches",
+      "map": {
+        "results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md": "dec917e675ca478ef7052cce655fdc53fdd4600d"
+      },
+      "title": "闭面最优物理伸张的七材料方向证书与光滑全时选择",
+      "open": "- [七真实切向与全时伸张](results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md)：闭面方向覆盖使无预设SPD箱的绝对Gram最优自动正定，≤7真切向dyad精确对偶、近消元核范数扣、dense样本极限及指定端点的光滑近优时间矩阵路均已证明。保端共同缩放可保两端幅；全时reach须真源法球+σmin²/σmax。只管给定源的统一空间矩阵，不排一般变形。",
+      "log": "完整证明dec917由root唯一全文审查通过，未执行科学数值。已对照H87全域可逐点尺度的angular anisotropy/conformal realization、B11旧仿射段/cubic时间矩与R938有限Loewner cuts，未重写其结论。新增固定g绝对Gram量：闭面height极点保证每个空间线方向真出现在材料切丛，scalar试探<1使全对称最优自动SPD并紧；六维凸活跃集给≤7真材料有符号dyad消元精确最优下界。非精确消元用核范数真误差扣，dense细化收敛，time最优连续；有限邻域的光滑正分片凸合可钉任意SPD端，逼近全时最佳上确界。法球半径在A下按σmin²/σmax下降的全弦证明完整。对当前B1两端用共同scale才继承相对D两幅，任意端stretch须重证；没有把该类最优写成一般全题完成。",
+      "index": "- [七材料dyad的全域最优物理伸张](results/R940B-seven-material-directions-for-the-optimal-physical-stretch-and-a-smooth-whole-time-choice.md)：全域严格对偶与光滑钉端近优路径；属于指定源的仿射物理类。"
+    }
+  ]
+}
