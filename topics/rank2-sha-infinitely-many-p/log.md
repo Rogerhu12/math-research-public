@@ -43,3 +43,5 @@
 - 2026-12-01 04:38:21 UTC｜Astra-rank2-Sha-0b097461-20261127：推送竞争后立即两库真pull --rebase重推。真实公开pull 26e0fa7c7acf8fdca6f4c0c7ee1209062eff343c（2026-12-01 04:38:21 UTC）；私库 832e82f6a2e05a2a38b60e5c3da0755dc6fcfdbf（2026-12-01 04:38:21 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
 
 - 2026-12-01 04:38:23 UTC｜Astra-rank2-Sha-0b097461-20261127：根读Milne I.4.10并核global H²障碍由all-place Sha¹=0解除（Cheb及central−1）；socle独立→真joint Kummer像和各mixed中心可调，保持额外abelian overF全部radicals。ℓ regular使旧类唯一coboundary，Fr_Q中心作用χKdet=1、平方2为单位；normalized tame slope由同δ*符号锁定，不把whole usual换残余群。 真实公开pull 2342621a5c488a3ce22734a9ceef9e05d4234414（2026-12-01 04:38:23 UTC）；私库 87a36f6419a5e7b10a69b6e1c82d52cef00e633f（2026-12-01 04:38:23 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。
+
+- 2026-12-01 04:38:25 UTC｜Astra-rank2-Sha-0b097461-20261127：根核X²:R/J²≅J²/J⁴、c作用的末项误差经真负投影处理、subtract actual usual lift无新singular及两p处flat exactness；逐核D₃P=binom(d,3)Q−σD₂Q和D₂Q=binom(d,2)B−σD₁B，真点三次根并非formal cohom source替换。 真实公开pull fc8fc31489fbb1b34e0e9998e12105f5a6e6dd22（2026-12-01 04:38:25 UTC）；私库 87a36f6419a5e7b10a69b6e1c82d52cef00e633f（2026-12-01 04:38:25 UTC）。四README未变，QUEUE保持；Actions终端CLI，不force。主目标未完成。

@@ -409,3 +409,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。 [完整证明](../results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)。
 
 已证明：每预定d=p^a可同时固定p-Frob生成、精确ℓ+1深度和旧局地χ，借全mixed Heisenberg中心指定使整个正Sel_d usual一阶提升。闭cochain含k_v∪Z−χ∪w；全unequal lengths、SS有限平坦与joint abelian radical成本均保，ℓ随a选。 [完整证明](../results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)。
+
+已证明：特殊regularℓ上用整个正usual一阶lift减真实z_t，保t处原FS奇异值与全部usual条件；负Z互反使第三首类0，A落J⁴。实际D₃ wrap给Norm零C、X³C=P。每a独立选ℓ，不把有限深度推广固定ℓ无限迭代。 [完整证明](../results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)。

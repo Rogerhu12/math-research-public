@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 04:38:23 UTC，main 2342621a5c488a3ce22734a9ceef9e05d4234414。
-私库：2026-12-01 04:38:23 UTC，main 87a36f6419a5e7b10a69b6e1c82d52cef00e633f。
+公开：2026-12-01 04:38:25 UTC，main fc8fc31489fbb1b34e0e9998e12105f5a6e6dd22。
+私库：2026-12-01 04:38:25 UTC，main 87a36f6419a5e7b10a69b6e1c82d52cef00e633f。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -28,7 +28,7 @@
 
 [最大CM Hilbert桥](results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)、[全Frob同源类](results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md)及真canonical unramified label均付实际完整class和双旗。非零原ΣγdU给usual Sha=0，但零阶计数与generic微分不替代首迹。[固定权整norm](results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md)在同weight p²−1上给N(T)/p≡−wΣγdU；norm估价1仍待。
 
-当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待；rank1参考、非零L、局地unit均不能冒充原读数。
+当前已审新输入及逐条推送见下：全有界Hall的AO非挠/高度、原点模移动p独立、固定B7的深maximal供者、秩一E959完整参考供者、同表示两7读数的双Waldspurger比。各自仍保完整原属，均不宣首迹非零。固定K=−959的regular inert ℓ任意深圈已逐行核过：研究p Frob生成、aℓ为单位、ℓ处H¹=0、p处整正规基保持usual；先用普通三辅助类再一次cohomological除法，原moment任意非零即usual Sha有限。[全primitive Fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)有至多s_p坏层及真实Coleman p+z^-2；[原矩二次恢复](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)从同τ的1/j7双读数和reference平方给p^{2e}Wγ²，e≤s_p，无独立平方根号。完整迹非零仍待。[整二阶矩](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)在每regularℓ的bad下给J³及真X²根；另[全positive一阶usual处方](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)经真实mixed Heisenberg中心选新ℓ，使[真三次差分](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)有X³C=P。每次仅预定有限a；原7读数与这些随ℓ类的实际非零仍欠。
 
 ## E389：原bad下同一通常整群
 
@@ -46,14 +46,8 @@ E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负�
 
 [此前全部已核结论与读点](HANDOFF-before-terminal-regular-ring-full-primitive-fourier-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
+[此前全部已核结论与读点](HANDOFF-before-terminal-regular-prescribed-cubic-integral-difference-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
 ## 本轮已核并逐条发表
 
-[regular-ring-full-primitive-fourier](results/R1082-full-primitive-fourier-periods-and-the-original-regular-ring-moment.md)：固定K的正常基与Newton多边形使参考full Fourier最多s_p个坏层，其余层本原值估价≤s_p；同weight κ_N真实Gaussian form逐点经Coleman因子p+z^-2读两属。全部非平凡周期无1/m返原moment，保原ℓ+1质量与两flag。
-
-[auxiliary-hecke-prime-full-reference](results/R1082-full-rank-one-genus-references-on-powers-of-a-prescribed-auxiliary-hecke-prime.md)：固定weight2 F在辅助ℓ≡−1 modp的primitive norm系数严格化为完整Frob幂迹；Serre统一homothety与真实Kummer/Chebotarev共同给正密p及任意深ℓ同余，D_{p^k}≡A(ℓ)非零。所得E959全HK参考非p倍；此ℓ在移动K分裂，不冒regular惰标或原属非零。
-
-[quadratic-full-original-moment-from-local-seven-tests](results/R1082-a-quadratic-reconstruction-of-the-original-moment-from-the-two-local-tests-at7.md)：B=∏坏层Φ_{p^i}只去≤s_p层，(BP)^2 mod(Z^m−1)的二阶binomial读数为p^{2e}W_γ²。真实全primitive Fourier核接同一τ的1/j7对偶乘积比及reference平方，无独立±选择、无净1/m；至多2s_p固定损失。该完整迹非零仍待。
-
-[regular-ring-complete-second-binomial-moment](results/R1082-the-complete-second-binomial-moment-on-the-regular-inert-ring-class-ray.md)：bad下原regular层y_t对每普通t均零，J²首负类由其正child和正tester互反杀掉；原A落J³，全部0/1/2 binomial矩在E(L)被d除。精确wrap给Norm零真点B、X²B=P；无三普通类零或盲迭代假设。
-
-[regular-ring-whole-positive-first-order-usual-lifts](results/R1082-a-regular-ring-prime-with-the-full-first-order-usual-selmer-lifting-property.md)：每预定d=p^a可同时固定p-Frob生成、精确ℓ+1深度和旧局地χ，借全mixed Heisenberg中心指定使整个正Sel_d usual一阶提升。闭cochain含k_v∪Z−χ∪w；全unequal lengths、SS有限平坦与joint abelian radical成本均保，ℓ随a选。
+[regular-prescribed-cubic-integral-difference](results/R1082-a-cubic-integral-difference-on-the-original-complete-genus-packet-at-the-prescribed-regular-primes.md)：特殊regularℓ上用整个正usual一阶lift减真实z_t，保t处原FS奇异值与全部usual条件；负Z互反使第三首类0，A落J⁴。实际D₃ wrap给Norm零C、X³C=P。每a独立选ℓ，不把有限深度推广固定ℓ无限迭代。
