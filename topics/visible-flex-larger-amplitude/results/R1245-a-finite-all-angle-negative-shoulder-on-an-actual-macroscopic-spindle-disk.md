@@ -2,7 +2,7 @@
 
 2026-12-01 UTC. **Proved in the scope stated below.** This is an analytic construction; no scientific program or numerical experiment was executed.
 
-The complete spindle disk from R1243 is now continued through a smooth change of Gaussian curvature and through a finite negative-curvature annulus. The new annulus is an actual spatial immersion, with its original position and frame, its entire angular period and all seam second jets. On it the operator norm of the shape operator is strictly below $4.22$. One fixed symmetry meridian completes its required negative return, and the annulus has negative Gauss mass greater than $.14$.
+The complete spindle disk from R1243 is now continued through a smooth change of Gaussian curvature and through a finite negative-curvature annulus. The disk together with its new annulus is an actual smooth embedding, with its original position and frame, its entire angular period and all seam second jets. On it the operator norm of the shape operator is strictly below $4.22$. One fixed symmetry meridian completes its required negative return, and the annulus has negative Gauss mass greater than $.14$.
 
 The other symmetry meridian and the entire outgoing function $M(q)$ have not returned. There is no closed cap or closed surface assertion here. In particular, a bound on the shape operator of this disk and shoulder is not a certificate for the two-sided reach of a future closed completion.
 
@@ -47,7 +47,7 @@ $$
  .011<T_*<.014,\qquad K=-k^2.
  \tag{5}
 $$
-The whole construction has one metric $ds^2+r(s)^2dq^2$. The parameter $\delta$ is chosen once. It is not sent to zero during a time family or a mesh refinement.
+The whole construction is an embedded disk with one metric $ds^2+r(s)^2dq^2$. The parameter $\delta$ is chosen once. It is not sent to zero during a time family or a mesh refinement.
 
 At the outer endpoint,
 $$
@@ -460,7 +460,114 @@ $$
 $$
 The three second derivatives are precisely (9). These identities prove the whole three-Gram assertion and all seam two-jet assertions for this disk and annulus. Flatness of the transition function at its endpoints yields smooth seams, as explained in Section 4. The old pole is unchanged.
 
-The proof here claims an actual smooth immersion of this larger disk. It does not promote its focal-radius lower bound $1/4.22$ to a global normal-product certificate or assert that a future return cannot intersect the old disk. Such pairwise and closing requirements remain to be proved for the complete closed candidate.
+### 7.1 A closed convex reference with an actual tube
+
+We next prove that this entire larger disk is embedded. This uses a closed reference solely to define a globally single-valued nearest projection; it does not complete the new metric.
+
+Continue the original spindle (2)--(3), without changing its parameters, to polar radii at least $1.13$. To make a whole closed reference surface, first retain the full surface of revolution
+$$
+ (a\cos v\cos\chi,\ a\cos v\sin\chi,\ I_a(v)),
+ \qquad |v|\le1.13,\quad \chi\in\mathbb R/(2\pi\mathbb Z).
+ \tag{42}
+$$
+The disk of polar radius $1.13$ in (3) is a subset of this true world belt. The different notation $\chi$ is deliberate: on the disk $\chi=\phi/a$. No angular covering is substituted for the disk.
+
+On this belt the two principal magnitudes are positive and below $2.8$. For the larger one, use monotonicity in $|v|$, $\sin(1.13)>.90$, $\cos(1.13)>.426$ and $e_a(1.13)<.8$, to obtain
+$$
+ \frac{e_a(1.13)}{a\cos(1.13)}
+ <\frac{.8}{.68(.426)}<2.8.
+$$
+The other principal magnitude is at most $a$.
+
+Take the inward parallel belt at distance $b_*=1/10$. Its meridian is
+$$
+ r_i(v)=a\cos v-b_*e_a(v),\qquad
+ z_i(v)=I_a(v)-b_*a\sin v.
+ \tag{43}
+$$
+It is smooth and strictly convex. Indeed both principal multipliers $1-b_*\kappa$ are positive. Also
+$$
+ r_i(v)>.68(.426)-.1>0\quad(|v|\le1.13).
+$$
+Close this inner belt convexly above and below, preserving it on an open neighborhood of the stated closed belt. Here is an explicit method of choosing such a smooth extension. On the upper meridian first continue (43) a little. Its tangent makes an angle $\vartheta_0\in(0,\pi/2)$ from the upward vertical toward the inward radial direction. On an additional arclength interval shorter than one quarter of its remaining radius, prescribe nonnegative smooth curvature: it equals the continued original curvature near its first endpoint, is flat and zero near its last endpoint, and has integral exactly $\pi/2-\vartheta_0$. To construct it, cut off the original curvature on a sufficiently short first part and add a nonnegative smooth bump of the required remaining integral. The first integral is made smaller than the required angle by shortening that part. At the last endpoint the tangent is horizontal inward and the radius is still positive. Continue by a straight horizontal segment to the axis. Rotation gives a planar central disk with a smooth center, and all junctions are smooth. Reflect this construction below the equator. The nonnegative meridian curvature gives a closed convex body $K_i$ with smooth boundary.
+
+Let the reference surface be
+$$
+ \Sigma_{\rm ref}=\partial(K_i+b_*\overline B).
+ \tag{44}
+$$
+It is smooth and it agrees exactly with (42) on the whole protected belt. Its signed normal product is injective for $|t|<b_*$. One can see this directly: those signed levels are the boundaries of $K_i+(b_*+t)\overline B$. At a point of a positive parallel body the nearest point in the convex core is unique. Thus two representations, either at the same offset or at different offsets, would have the same distance to $K_i$, the same core foot, and the same smooth core normal. They therefore agree. The normal derivative is regular there, since the principal curvatures of a positive parallel body are $\kappa_i/(1+b_*\kappa_i)\le1/b_*$. This proves
+$$
+ \operatorname{reach}(\Sigma_{\rm ref})\ge .1.
+ \tag{45}
+$$
+No diameter estimate for this auxiliary closed reference is needed or asserted.
+
+### 7.2 A normal graph on the whole original disk and shoulder
+
+Write $w=s-R$ on the new shoulder, so
+$$
+ 0\le w\le W_*=\delta+T_*<.01401.
+$$
+Use $F_{\rm ref}(R+w,q)$ and its actual frame on the continued spindle as the comparison. The two positions and frames agree at $w=0$. The radial equations in (41), (7), and the bound $2.8$ for the reference give
+$$
+ \begin{gathered}
+ |X-X_{\rm ref}|,\ |T-T_{\rm ref}|,\ |N-N_{\rm ref}|
+ \le(4.22+2.8)w<.1,\\
+ |F-F_{\rm ref}|
+ \le\frac{4.22+2.8}{2}w^2<.0007.
+ \end{gathered}
+ \tag{46}
+$$
+These estimates compare the entire angular functions at the same material label. In particular the globally defined nearest projection $\pi$ to (44) exists at every new point.
+
+Put $p_0=F_{\rm ref}(R+w,q)$ and $p_1=\pi F(R+w,q)$. Then $|p_1-p_0|<.0014$. Their intrinsic reference distance is below $.00142$. To check this without a global-coordinate assumption, project the straight chord from $p_0$ to $p_1$ onto $\Sigma_{\rm ref}$. Every point of that chord has distance at most half the chord length from the reference. By (45), the derivative of its nearest projection has norm at most
+$$
+ \frac1{1-.0014/(2(.1))}.
+$$
+The projected path therefore has length less than
+$$
+ \frac{.0014}{1-.007}<.00142.
+ \tag{47}
+$$
+This path stays in the protected belt: to leave it from a point with $|v|\le R+W_*<1.11401$ would require intrinsic length at least $1.13-1.11401>.0159$. On the belt $|dv|$ is bounded by intrinsic arclength. The path cannot change the local angular branch either. The original disk lies far from the cut of the world azimuth, and the change of that azimuth along (47) is at most the path length divided by $.68(.426)$.
+
+Consequently $p_1$ has the genuine spherical polar coordinates $(\sigma,\psi)$ of (3), in the same branch as $p_0$. On the new shoulder these satisfy $\sigma>1.098$ and $\sigma<1.116$. The reference derivatives of $X_{\rm ref},T_{\rm ref}$ along a unit direction there have norm below $3.5$: their normal parts are bounded by $2.8$ and their intrinsic connection coefficient is $|\cot\sigma|<.52$. The corresponding derivative of $N_{\rm ref}$ is below $2.8$. Combining (46) and (47), the actual new frame and the reference frame at its projected point differ by less than $.105$ in each vector.
+
+Write $F=p_1+hN_{\rm ref}(p_1)$, with $|h|<.0007$. On tangent vectors,
+$$
+ D\pi=(I+hS_{\rm ref})^{-1}P_{\rm ref},
+ \qquad
+ \|(I+hS_{\rm ref})^{-1}-I\|<.002.
+ \tag{48}
+$$
+Here $P_{\rm ref}$ is orthogonal projection to the reference tangent plane; the inverse is a positive definite operator because $|h|\|S_{\rm ref}\|<.00196$. Therefore
+$$
+ \sigma_s>.99,\qquad
+ \psi_q>.99\,\frac{r}{\sin\sigma}>0.
+ \tag{49}
+$$
+For example the first inequality follows from
+$X_{\rm ref}\cdot X>1-.105^2/2$ and (48), and the second from the analogous inequality for $T$.
+
+The coordinate Jacobian of $\pi F$ is positive as well. Its sign is that of
+$$
+ \det((I+hS_{\rm ref})^{-1})\,
+ N_{\rm ref}(p_1)\cdot N,
+$$
+and both factors are positive by the same bounds. This supplies the joint two-dimensional information that separate tangent estimates alone would not supply.
+
+At $s=R$ the projected map is exactly $(\sigma,\psi)=(R,q)$. For each fixed $s$ the angular map $q\mapsto\psi(s,q)$ has positive derivative and degree one, so it is a circle diffeomorphism. Fix a reference angle $\psi$ and let $q(s,\psi)$ be its unique inverse. Then
+$$
+ \frac{d}{ds}\sigma(s,q(s,\psi))
+ =\frac{\det D(\sigma,\psi)}{\psi_q}>0.
+ \tag{50}
+$$
+Thus along each fixed reference angle the projected shoulder runs exactly once from $\sigma=R$ to its outer radial graph. It is globally one-to-one and has no intersection with the unchanged disk $\sigma<R$. The old pole belongs to that unchanged disk, so there is no missing polar-chart point in this argument.
+
+Since $\pi F$ is one-to-one, $F$ is one-to-one. Together with (41) and compactness this proves that the complete original disk and the finite new shoulder form a smooth embedded disk.
+
+This argument certifies embedding of this disk only. It does not promote its focal-radius lower bound $1/4.22$ to a normal-product bound, does not attach a closed complement with the same metric, and does not bound the reach of any such future closed completion.
 
 ## 8. What is now fixed, and what remains to close
 
