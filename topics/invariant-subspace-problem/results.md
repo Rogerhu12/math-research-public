@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4332. 已证明：整Xi第一节点矩零八父普通排除及全局q=1−Z单位。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-first-moment-zero-eight-ordinary-exclusion-and-global-q-unit.md)。
+
 - **4331. 已证明：整Xi D(q)三次首尾普通共同单位和两首一三次图。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-q-open-cubic-end-coefficients-ordinary-unit-cover-and-two-monic-charts.md)。
 
 - **4330. 已证明：整Xi非零普通纯两权结式R≤102与纯权像维≤1。** [全文](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-ordinary-two-weight-resultant-and-one-dimensional-pure-weight-locus.md)。

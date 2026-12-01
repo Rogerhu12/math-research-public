@@ -1,0 +1,239 @@
+{
+  "schema": "R150-unit311-first-moment-zero-eight-FIRST-complete-return-v1",
+  "session": "Astra-ISP-8542378f-20261127",
+  "publication": 4332,
+  "repository": "Rogerhu12/math-research-public",
+  "branch": "isp-8542-unit311-first-moment-zero-eight-ordinary-first-20261201",
+  "helper_commit": "125fb782a384070aecbf989c90bcf6af65b2ff08",
+  "run_id": 46765318450,
+  "job_id": 143064374264,
+  "run_attempt": 1,
+  "job_conclusion": "success",
+  "source_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46765318450",
+  "observed_rows": [
+    {
+      "launcher": {
+        "bytes": 15515,
+        "sha256": "5925b4ac847c987672b476536e4f83188088edb2ddd5b99cfb92c73849076a80"
+      },
+      "main": "75478b51b6f7a854b6aafa1ff7df0350c616fecf",
+      "packages": {
+        "singular": "1:4.3.2-p10+ds-1.1build1",
+        "singular-ui": "1:4.3.2-p10+ds-1.1build1"
+      },
+      "phase": "REGISTERED_PULL_AND_READ_COMPLETE",
+      "pull_completed_utc": "2026-12-01T22:59:35.495227+00:00",
+      "pull_started_utc": "2026-12-01T22:59:34.631605+00:00",
+      "readmes": [
+        {
+          "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "bytes": 11330,
+          "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "path": "README.md",
+          "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+          "tracked_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "utc": "2026-12-01T22:59:35.498551+00:00"
+        },
+        {
+          "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+          "bytes": 5097,
+          "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+          "path": "topics/invariant-subspace-problem/README.md",
+          "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+          "tracked_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+          "utc": "2026-12-01T22:59:35.500262+00:00"
+        }
+      ],
+      "registered": {
+        "engine": {
+          "blob": "df4fb0bbe475660b3e2f74b1ffc09383cc683182",
+          "bytes": 16856,
+          "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-8542.sing",
+          "sha256": "48df2fb4ffb2ae7e51e7614ef35cb7c92c3ce8b02ede03b79c76b0bbfba6a2b5"
+        },
+        "entry": {
+          "blob": "2eeacddb85821df7bbb893c6e0924d57ff1f54ef",
+          "bytes": 4557,
+          "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-entry-8542.py",
+          "sha256": "663fb22109341bef7b0f4f29bb169e0603fa2f666adfa1395eeb04122cce166d"
+        },
+        "input": {
+          "blob": "5daaf2325f00e763a36c7a05c4eb95dc45017321",
+          "bytes": 1564,
+          "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-input-8542.json",
+          "sha256": "2c4e2c411af6321c24640e97b431320e8b591fee7f7ea050dee1cabf9f35fd9c"
+        },
+        "proof": {
+          "blob": "4422db15f881928876ba8d90e248f2e7ccf9d274",
+          "bytes": 10234,
+          "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md",
+          "sha256": "f97ac909bce21bc35b7d83668fd3c8ccb0a41bd076d3d5c7d02e61d26485187b"
+        }
+      },
+      "utc": "2026-12-01T22:59:35.540851+00:00"
+    },
+    {
+      "phase": "SINGLE_REGISTERED_PROCESS_RECEIPT",
+      "receipt": {
+        "diagnostics": [],
+        "end_utc": "2026-12-01T22:59:35.863959+00:00",
+        "launcher": {
+          "bytes": 15515,
+          "sha256": "5925b4ac847c987672b476536e4f83188088edb2ddd5b99cfb92c73849076a80"
+        },
+        "main": "75478b51b6f7a854b6aafa1ff7df0350c616fecf",
+        "maximum_RSS_KiB": 19248,
+        "observed_protocol": [
+          "PHASE TRUE_EIGHT_OVER_FIRST_MOMENT_ZERO_QUADRATIC checks=47",
+          "NUMERATOR_DEGREES 6,15,16,13,14,9,10,9 supportDegree=16",
+          "PHASE ALL_EIGHT_ORDINARY_SUPPORT_RETURNS checks=146",
+          "FINITE_BASE resDegree=30 pureDegree=12 rankBound=24 purePayExponent=8",
+          "PHASE ACTUAL_FINITE_PURE_BASE_AND_TWO_ORDINARY_LIFTS checks=167",
+          "STANDARD_BASIS rows=2 ordinaryDimension=2",
+          "PHASE VERIFIED_FINITE_STANDARD_BASIS checks=185",
+          "ALL_FINITE_EDGES count=25 supportExponent=24 pureExponent=8",
+          "PHASE EVERY_FIXED_POWER_EDGE_RETURNED_TO_EIGHT_PARENTS checks=214",
+          "CERTIFICATE_HASH_AND_BYTES",
+          "TERMINAL MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG checks=214"
+        ],
+        "outer_killed": false,
+        "packages": {
+          "singular": "1:4.3.2-p10+ds-1.1build1",
+          "singular-ui": "1:4.3.2-p10+ds-1.1build1"
+        },
+        "payload_policy": "certificate only in runner /tmp, no artifact or repository upload",
+        "pid": 3119,
+        "process_attempt": 1,
+        "readmes": [
+          {
+            "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "bytes": 11330,
+            "expected_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "path": "README.md",
+            "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2",
+            "tracked_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "utc": "2026-12-01T22:59:35.498551+00:00"
+          },
+          {
+            "blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+            "bytes": 5097,
+            "expected_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+            "path": "topics/invariant-subspace-problem/README.md",
+            "sha256": "a370c40af66c11c21d46c967f57ce3f4526a40720aaa541a7018317c9d0ef8ed",
+            "tracked_blob": "5fbd905291dd044c88d35bd9c07ac0e586ff795a",
+            "utc": "2026-12-01T22:59:35.500262+00:00"
+          }
+        ],
+        "registered": {
+          "engine": {
+            "blob": "df4fb0bbe475660b3e2f74b1ffc09383cc683182",
+            "bytes": 16856,
+            "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-8542.sing",
+            "sha256": "48df2fb4ffb2ae7e51e7614ef35cb7c92c3ce8b02ede03b79c76b0bbfba6a2b5"
+          },
+          "entry": {
+            "blob": "2eeacddb85821df7bbb893c6e0924d57ff1f54ef",
+            "bytes": 4557,
+            "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-entry-8542.py",
+            "sha256": "663fb22109341bef7b0f4f29bb169e0603fa2f666adfa1395eeb04122cce166d"
+          },
+          "input": {
+            "blob": "5daaf2325f00e763a36c7a05c4eb95dc45017321",
+            "bytes": 1564,
+            "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-input-8542.json",
+            "sha256": "2c4e2c411af6321c24640e97b431320e8b591fee7f7ea050dee1cabf9f35fd9c"
+          },
+          "proof": {
+            "blob": "4422db15f881928876ba8d90e248f2e7ccf9d274",
+            "bytes": 10234,
+            "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-first-moment-zero-eight-ordinary-input-proof-8542.md",
+            "sha256": "f97ac909bce21bc35b7d83668fd3c8ccb0a41bd076d3d5c7d02e61d26485187b"
+          }
+        },
+        "rejection": null,
+        "returncode": 0,
+        "schema": "R150-first-moment-zero-eight-one-child-receipt-v1",
+        "start_utc": "2026-12-01T22:59:35.540953+00:00",
+        "stderr_excerpt": "",
+        "stdin_bytes": 1564,
+        "stdin_close_succeeded": true,
+        "stdin_error": null,
+        "stdin_write_returned": 1564,
+        "stream_cap": 65536,
+        "stream_cap_exceeded": false,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 1178,
+            "sha256": "d88837238506c97e020e0d72c4e8ce86585b3c01eb630c8c5cb93a2cafb95451"
+          }
+        },
+        "system_seconds": 0.01987,
+        "terminal": {
+          "basis_rows": 2,
+          "certificate_bytes": 2070254,
+          "certificate_sha256": "5165401f33b7d1b5632f7a3f9a2e04a1613374be64ace91ecc7deff87ad205ea",
+          "checks": 214,
+          "degrees": [
+            6,
+            15,
+            16,
+            13,
+            14,
+            9,
+            10,
+            9
+          ],
+          "eliminant_degree": 30,
+          "finite_rank_bound": 24,
+          "fixed_edges": 25,
+          "ordinary_dimension": 2,
+          "outcome": "MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG",
+          "phases": [
+            {
+              "checks": 47,
+              "phase": "TRUE_EIGHT_OVER_FIRST_MOMENT_ZERO_QUADRATIC"
+            },
+            {
+              "checks": 146,
+              "phase": "ALL_EIGHT_ORDINARY_SUPPORT_RETURNS"
+            },
+            {
+              "checks": 167,
+              "phase": "ACTUAL_FINITE_PURE_BASE_AND_TWO_ORDINARY_LIFTS"
+            },
+            {
+              "checks": 185,
+              "phase": "VERIFIED_FINITE_STANDARD_BASIS"
+            },
+            {
+              "checks": 214,
+              "phase": "EVERY_FIXED_POWER_EDGE_RETURNED_TO_EIGHT_PARENTS"
+            }
+          ],
+          "pure_payment_exponent": 8,
+          "stripped_pure_degree": 12,
+          "support_degree": 16,
+          "support_exponent": 24
+        },
+        "user_seconds": 0.30157999999999996,
+        "wall_seconds": 0.32302082100000007
+      },
+      "utc": "2026-12-01T22:59:35.866629+00:00"
+    }
+  ],
+  "interpretation": {
+    "ordinary_quotient_dimension": 2,
+    "zero_quotient_claim": false,
+    "actual_parent_target": "S0^8*S^24",
+    "ordinary_original_parent_count": 8,
+    "support_power": 24,
+    "common_pure_payment_exponent": 8,
+    "exact_terminal": "MEMBER_FULL_EIGHT_ORDINARY_PARENT_DAG",
+    "certificate_saved": "runner /tmp only; no repository payload",
+    "complete_success_do_not_replay": true
+  }
+}
