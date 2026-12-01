@@ -71,6 +71,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R935 H88整中面](results/R935-diameter-and-rolling-balls-of-the-entire-projective-elliptic-middle.md)：新P(z)有理profile，D²为两真实高度和长横轴对跖的二维最大。原始法分子S2δ²−h给Babs≤2/N max{1/A,|S2−x0|/(Ax0+C)}，所有方位/交换原序/曲率极限一并涵盖。有向差商无δ或极点半径逆；完整覆盖即使未达阈值也给真界，不能转授加载F0。
 
+- H88 [新非偶g与两真腿](scripts/r935_freeze_a_projective_meridian_and_continue_both_actual_elliptic_spatial_legs.py)：复用H73真[4,5,2]的全XYZ与H80真ground括号，新增4正有理Klein参数/全两奇偶forcing后选一次静态g。独立20个odd频道不阻物理；真首/二阶余项、17负载三网/whole初D/两O3/法球及具名材整时间都读，尚无合格族。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

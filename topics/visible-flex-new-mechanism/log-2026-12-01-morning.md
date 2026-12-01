@@ -539,3 +539,14 @@ e7e860b8f825db8738b54608ed396a8f4f1d8006保0b1719全文，仅新增Dirichlet ene
 真实外法未归一化为(2u1/a,2u2/bh,−P'/c)，dot弦为P(w)−P(z)−P'(z)δ−h。除真实弦平方后x=h/δ²≥x0；分式(S2−x)/(Ax+C)单调，半线绝对值只需端x0与∞两值，δ0不同方位与极点弦分别包含。矩形覆盖含两原序、两号及所有方向曲率极限。U=PV的两正规差商公式直接展开核过，无δ逆或极点0/0。
 
 任完整finite partition均给whole reach lower及whole D upper，结合此前Klein×affine粗界只取更好者。运行仅已选唯一middle后付一次14501胞；不先证middle才允许加载计算。此为新静态中面结论，加载初端D与全时Gram/reach必须按各自实际位置另读。
+
+
+## 2026-12-01 — H88真正非偶新g的两谱sector、两完整空间腿和一次整中面求解
+
+<!-- reviewed-publication-key: r935-actual-non-even-projective-metric-two-parities-and-whole-middle -->
+
+最终9件8b1a0d727e35ce4a7cbb1b7fa7da640e5919f67b全部根读：两paper先各自发表，本条发布7源码/参数/WF。旧fabe54未启动，不重复计算。真H73官15469404867/SHA2ad3d5d…保4/5/2物理系数，仅将相同scalar Cartesian dictionary转入新材输入；旧polar fields与旧F0不伪装为新g。新half参数1/128,1/64,1/24,1/12，每一新欧氏forcing先除j²，在旧labels两个parity分解求解，独立高degree45重读第三/第五work后选唯一g，非将旧高阶解直接projective变换。
+
+角速6迹在旧sphereframe解析运输，实际first及second切余项都回执；新整middle有理两高度14501胞按完整partition给上下界及未决，无先验门。物理一腿约定5阶polar，另一从两阶后放XYZ；初metric descriptor冻结，同一两腿、原负载、全time controls被重新测量。最终33×69新网及17相，完整loaded初D与两O3端证、以其D/10的两号ordered球/κ另实读；有限材料whole-time Bernstein明确不作全空间证。
+
+独立odd谱job只恢复H80官15483931235真实ground/918351665804ns及已完成20 even结果，20个new harmonics含3，以Dirichlet初值与负势增长锥读有向两energy counts；未证频道保失败，各parity范数限定不混。150min两个fail-fast false job和独占分费；source全部sparse纳入，接真正输出后继续。
