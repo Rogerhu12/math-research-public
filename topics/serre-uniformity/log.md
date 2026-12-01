@@ -109,3 +109,10 @@
 - [R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。
 - O1 §§1–3、global全文独审，root主源及完整证明终核。WXX标新预印本输入；BH小圆半径1/(10log2D)，PL及FE使圆上统一界成立，Cauchy多出的log吸于ε；完整BSD保全部坏素/Tamagawa及周期，绝非只用p部分推实大小。
 - 真P_A整本原而非旧p本原给秩一全生成元；另一个E_F的β只在Sha[p]=0后识别为同一有理点的Kummer。Fr_i²⁴−1杀A[p]后才因子化为[p]Θ_i，正向g幂和1/2同步原标记，p²群阶及全部loc零均保。R1714单推baa7b22d482a954558e5f9bbd6caf3f793c4fd37。O0–O6全OPEN，无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1715 浅同余真整饱和及全h行
+
+- [R1715](results/R1715-original-ramified-period-lattice-and-all-shallow-whole-Bockstein-rows.md)在vη=vS_p=1的原活跃因子，H=z^h+pU为Eisenstein，真实Iχ=z^jR，M_sat=R(Y,−X)及全部h个整whole基可显式读取。含t=l=1的顶行在P3和固定有限例外外Abel非恒零，但不排指定根。首p总行Nχ=F_</p−[ŪF̄_>]_<h保真正乘法进位；全h项须Nχ+δDχ=0且δ为同一原Fp数字。Iχ=0及Dχ=0支保留；h1且Dχ非零时该因子单独总能配δ，需其它真实失配。
+- global/O2全文独审，global另核顶行Abel非恒零扩展，root全文/原R1268–69、R1651/R1683线性和R1672有限证书终核。h1边界明确，原Fp共同数字不放宽为截断多项式乘子。
+- H/open逐字前态归档守限；I活跃与否、j的实际period来源、h全基、原Frobenius系数误差和一次−pU进位保留。t=l=1顶行不再借删H_v取得；P3及固定证书有限例外不可略。R1712已单推2ed1ea3bd41775711b0fe084b2bc333b11f7893a。1718继续任意t的真socle；O0–O6全OPEN，无数学程序。

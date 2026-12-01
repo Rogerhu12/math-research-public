@@ -1,10 +1,10 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-12-01-before-Frey-primitivity.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；正文压缩不撤任何量词、例外、零支或整格条件。
+[完整open前态](open-archive-2026-12-01-before-ramified-period-lattice.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
-## 实际角数与相邻位的新增约束
+## 原全局点与实际局部输入
 
 [R1712](results/R1712-original-CM-rank-one-regulator-and-one-global-Kummer-scalar.md)采用明确标注的新预印本WXX2611.29641v1秩一全BSD；BH经小圆/函数方程/Cauchy给L′≪D^(3/8+ε)，故Sha·C·Reg≪D^(7/8+ε)。固定A二次点Northcott只在秩一给Reg正下界，D_F≤p^(16/7−δ)时排Sha[p]；同一β_F=aκ(W_F)，全部i|Z共用a并满足真实Θ_i=(Fr_i²⁴−1)/[p]的有向有限域式。反向P_A真生成元给r²Sha_A C_A≪D_A^(7/8+ε)，故D_A≤r^(16/7−δ)迫解析秩≥2。所有高秩和全定位零支保留。
 
@@ -12,50 +12,21 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1710](results/R1710-original-Frey-Mobius-point-full-integral-primitivity-and-geometric-division-covers.md)在原四固定d、独立充分大r,p和混合分母号下，正向P_F在F^(D_F)(Q)完整MW格整本原且有理挠为零。大素除点的三次值/Hessian及Tate中点高度先限至固定小素；真X_A(6)泛截面在二次盖的Shioda自配对恰12，十二个奇分歧点迫任何奇除点配对≥12，排所有几何一次分支。各小素除法盖均在属一基底分歧，Faltings付有限专化；原奇重分母排2除。逐ℓ^n Kummer阶恰ℓ^n，仅ℓ=p沿原φ运输到A。未排完幂或付β_F的指定局部非零。
 
-[R1709](results/R1709-original-reverse-Mobius-point-integral-primitivity-for-all-prime-indices.md)在原四固定d、全部各自充分大r,p及混合分母号下，反向P_A在变动二扭的完整有理MW格整本原，不假秩一。真实Hessian恰±rG并给2hat h(P_A)=r²hat h(G)+O_d(1)；大素一次/三次除点的立方传递及固定小素Lattès三盖Faltings先迫整除指数n|rad(Z)²。奇重分母给(3p/2−2)Σ_odd m_i logi≤(2r²hat h(G)+O)/n²+O；若n>1，某i|n的原G约化阶r迫n≥(√r−1)²，与前式矛盾。故n=1，无r/p窗；另一扭的β_F指定局部值仍待。
+R1709 已付反向P_A对所有独立充分大r,p整本原且有理挠零。真Hessian恰±rG，2hat h(P_A)=r²hat h(G)+O；大/小素除点先迫n|radZ²，再由原G约化阶r使n≥r/2，奇重分母高度矛盾排n>1。无r/p窗，另一扭β_F指定局部仍待。
 
-[R1707](results/R1707-original-CM-central-value-squarefree-twist-lower-bound-and-Prym-saturation-window.md)同一β_F≠0在中心L≠0时经完整CM秩零BSD和交替Sha配对给p²|#Sha，全Tamagawa乘积保留。固定5/7的统一挠界、真实极小实周期及BH本原扭估计给D≳p^(16/7−δ)，另有有效Dlog(2D)≳p²。与1704奇切触预算合并，在r²hat h(G)/p²≤(16/7−δ)logp的增长窗，原同扭四方向pⁿ像为(Z/pⁿ)⁴，或同一L中心为零。负根数、全中心零及窗外均保，四方向不冒充β_F。
+R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与本位首层、精确实高度和两项分开的质量预算，完整定义及限制均见原文和逐字前态。r=p的空筛、普通p偶深、s0和全部loc零不删。R1707的中心非零增长界已由1712续分秩一；更高秩支仍留。
 
-R1704 已付同一四Prym方向各hat h(T_S)=r²hat h(G_d)/4+O_d(1)及等长正交。实际p饱和失败才给无剩余p挠分母预算和奇切触预算，两式不可相加；r=p时第一项空，普通p偶深不消费。完整定义、固定S、局部权与全部条件见[原文](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)及逐字前态。
+## 原最低型和完整整格
 
-R1703 付实际s=v_p(c)>0的首格比−m_S/(3θ²)与形式商注入，单上位两个、全上位四个Smith指数⌊(s−1)/2⌋；s=1,2给原β及四维非零，s≥3保β模p零且首非零层⌊(s−1)/2⌋+1，s0未覆盖。[原文](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)及前态保普通CM同域étale挠的必要证明。
-
-R1702 对每个固定C、r≤Cp，由原D奇极的Faltings与固定E₀有界次数/高度的Northcott，付同扭四方向全部p^n像(Z/p^n)^4。真Q₈中心和split共轭不可略；无界r/p不外推，整个MW秩不宣称四。[原文](results/R1702-original-bounded-index-ratio-and-four-Kummer-directions-on-one-CM-twist.md)及前态保完整量词。
-
-R1700 的原六次盖、八个真三拐点及共同∞二挠构造同一E₀^(D)(H₃)点包。每i|Z用真24次未歧域，六非环面标签ḡ=v̄²给locβ_F=(1/2)φι∂g，Chebyshev指数(i²⁴−1)/p准确保p²群阶。全部指定局部值仍可零；见[原文](results/R1700-original-sixfold-cover-flex-Prym-and-fixed-field-detection-of-the-Mobius-class.md)及前态。
-
-R1696/97在四固定d、独立充分大r,p及混合号原输入下，已分别以真实Hessian/formal深度和固定高度矛盾证P_F、P_A不可p除，同一L两相反字符给普通类维≥2，尚无矛盾。R1692同向两层类群零和原局部单位商、R1693全部CM常数项已由1698/99/1701接入；完整整格及首p/浅/零支见逐字前态。R1695原同指标全负不可除已由R1696扩至所列独立指标混合号；R1694真三平移整、一次角与3进active行均沿完整前态保留。旧β_F零必要式在所列范围已消费，不再重复其零支；四固定域外仍须独立处理。
-
-R1688 原角数H在合条件q|b、p²|q−1的真Miller配对及−6u_q𝒱读数已付，但未保证此位存在，负号/浅/标量/上L杀值保留，详[原文](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)及前态。
-
-## 原最低型的完整整格门
+[R1715](results/R1715-original-ramified-period-lattice-and-all-shallow-whole-Bockstein-rows.md)在vη=vS_p=1的原活跃因子，H=z^h+pU为Eisenstein，真实Iχ=z^jR，M_sat=R(Y,−X)及全部h个整whole基可显式读取。含t=l=1的顶行在P3和固定有限例外外Abel非恒零，但不排指定根。首p总行Nχ=F_</p−[ŪF̄_>]_<h保真正乘法进位；全h项须Nχ+δDχ=0且δ为同一原Fp数字。Iχ=0及Dχ=0支保留；h1且Dχ非零时该因子单独总能配δ，需其它真实失配。
 
 [R1714](results/R1714-original-minimal-deformation-ring-and-exact-CM-congruence-ideal.md)逐付CDT强可容许/全局假设及原2/3/p有限型，双向保full H₆图和真实one-p Lie槽，再以同good迹元组及p进闭性得R_min,τ≅A_χ整同构。本位W[[B]]真切线恰整BK线，ε_K全局项由h_K=1消；余切双对偶遂为1713全挠群。原A_χ=W[q]/f，f′(0)W=ηW，故ηW=S_pW，p|η⇔G_new=0⇔G_d=0。此为原深度的等式，仍不把指定L_y当任意本原元。
 
 [R1713](results/R1713-original-weight-two-torsion-Selmer-group-and-full-isogeny-derivative.md)在同一真实权二比值、固定Weston例外外，付H_f¹(K,V)=H_f¹(K,T)=0及全部挠Selmer群W/(S_p)；各p^j层长度min(j,v_pS_p)。原同余W/(η)沿实际全局类嵌入，余长v_pS_p−v_pη，未预设反向R=T。所有2/3未歧条件、真实本原商与未取赋值Tsuji比均保；v_pS_p本身≤(1/6+o(1))p。S_p又恰为原Q₋全部p+1核枝的χ(C)加权Vélu判别式导数，权2(p−1)，不是指定L_y深轴非零。
 
-[R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
+R1708 从原g,w实际双数与Savitt强可除族付t=v_pη≤v_pS_p；S_p保全p进位。真角Hecke L(1)非零和全复界/整数范数付显式线性深度上界。又G_sG_new=−4G_lG_d，两个高零槽等价；全部相位/基准/Tsuji整箭头详原文及前态。
 
-R1685实际Zp整下降和Fp公共数字、R1687真高权CM首p、R1689有向二层ray前驱已完成；全Hecke、companion/G★与wild除p顺序、浅/两导零/Weston例外均沿前态和原文保留。高权迹相容不替代1705的真实权二型。
-
-R1706 用原z(v)积分保 F₀=fA+t^(5k−1)E 的异常进位块及Wilson常数，将真G_d写成安全有限代数内指定系数，未证恒非零。[全文](results/R1706-original-Hurwitz-two-digit-carry-and-finite-deep-coordinate.md)及逐字前态保全部系数、尾界与导数等式。
-
-R1705 在固定Weston例外外，由真实权二Ribet格、DS/CEGM另一有限轴及五平滑全局互反付 p|η⇒G_d=0（t1亦可）。深分离原楔积因而是u_d/u◦_d，分母单位，指定分子、浅/两导零支仍待。[全文](results/R1705-original-weight-two-CM-congruence-and-deep-Hurwitz-vanishing.md)及前态保真实型和原whole/p顺序。
-
-R1701 七平滑实际ray类的全Mackey有限域符号无1/f，允许p|f；同ρ和全部G★给H(x)∈pO及原两行。精确Hilbert配对尺度付G_l单位，仅为泛函校准，指定H/p非零仍待。[全文](results/R1701-original-fixed-seven-division-Kummer-symbols-and-exact-local-leading-pairing.md)及前态保根单位/符号。
-
-R1698 原LT/CEGM轴及先Norm后log给G_sU_s+6G_dU_d，G_s单位且G_d保零。指定商为(u_d−6G_du_s/G_s)/(u◦_d−6G_du◦_s/G_s)，分母单位，完整非OK正弦积/整格见[全文](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)及前态；不以浅单位代指定分子。
-
-[R1699](results/R1699-original-integral-odd-short-window-and-whole-CM-Artin-row.md)从同一半平移b↔s得到正/负奇多项式tV+Vrev、V+tVrev；t+1在q₆阶3且首单位，用整复合逆和二项式平移在模p²完整恢复两分子，仅需奇槽≤9m+4、9m−4。转置得到完整CM核的真实整ρ，不减companion或逐项/p；原总向量L_y=K(x₊J_CM L◦+x₋Σρ_NL_N)−p(x₊G★₊+x₋G★₋)L◦在共同根属pAλ，/p坐标恰负原两行，与R1692同一向量。其本位全局单位商非零仍待；浅支与两导零保留。
-
-[R1683](results/R1683-original-high-Hodge-Frobenius-error-and-two-whole-first-digit-tests.md)保实际c=B₁^(p+1)首p，对全部G★同时合高槽cH_j和有极低槽V_j/(pc)，得G★(S)^p−G★(S^p)=−λ_cR₀(S^p)/2；critical和完整上尾不删。对Fp首中心，剩余算术行是A★((σ−1)ZΩ)。两真饱和输入在l0<t、c_hbar0可同单位规范为Fp首中心；原R1233未饱和偶轨则已由实际α、原有理积分证明此行自动成立，不能筛根。该轨只余两行公共数字的行列式（两导零须两N零）；一般饱和高period/Z系数不作下降。
-
-[R1678](results/R1678-original-global-Fermat-primitive-and-actual-cuspidal-Fourier-adjoint.md)把原ZΩ搬到全Fermat的sZ，证明actual Θphys−ΘH=p(d_Te)^(2p)Θ_R(sZ) modp²；12d_T⁴、底/纤维微分分开，全SS首p极留companion。差在全部fine尖为cusp，前p−1实际Fourier差/p准确恢复Z，故A★(Z)=Σω_jh_j为指定有源行。除p先在整个P对偶付清再限制I；完整Hecke companion差、参考变化、两whole消导组合及G★保留。可恢复不代指定行非零。
-
-[R1679](results/R1679-original-unquotiented-Abel-digit-and-single-rational-Hensel-scalar.md)在原I/pI未取商前核−3wF′与+3wF′准确相消，保literal β_src，得N=C̄_*⁻¹F([w₀])/p=N_T−b_src w₀D。一个原有理下一数字存在恰N^p−ND^(p−1)=0于Sym^p(I/pI)，所有whole共用同一Fp数字；D零仍须N零。双真输入给纯次与行列式混合槽，相关/一导零/两导零支全保；此iff仅到模p²I，未得实际障碍非零。
-
-原实际I=(x₀,y)，I/pI不嵌ambient R/p。真正要证z₁不在其它行与pI生成之和，须同时保λ≠0的全部盘、低digits、inactive/socle以及所有Hecke偶j；R1608已付同actual F的全CM/twister/centre/SS总共链读取；R1636已将全部低next-p列用同一actual分子和高Γ完整读取；这些有限输入在wholeΩ上的指定障碍非零仍待。两个base/de Rham列可读不代非包含。R1423 pureβ/R1438单Q的消去不能扩到piecewise完整E_m/PS。
-
+R1698–1701的真LT两轴、原整全局单位线、七平滑有限域符号、所有Mackey与实际L_y及两行，连同R1705/06的深Hurwitz条件/异常进位块沿原文和逐字前态完整保留。指定u_d非零尚未付。先whole合计、I内除p、wild除层再范数；不以导子、G_s/G_l单位、特征零S_p非零或高系数零条件替代该输入。
 
 ## 当前原门
 
