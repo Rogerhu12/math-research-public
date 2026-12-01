@@ -1,8 +1,8 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:58:29 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 17:09:32 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
-[截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/7cd10ee11bb7954b6271eefc482b7e0e16ca6a77/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
+[截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/1ea90b7b8fd3204e18d4bc25afb9a7fafd0b0e7e/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
@@ -22,18 +22,15 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 ## 本轮已证接续
 
-此前实际已登记条目以results.md为准（跳号不表示完成）；截至本链接的每项完整证明、参数/球、失败/lost/unknown、API/CLI恢复及全部未付义务均保上方不可变H与递归历史。R266/R292仍以其完整终端另行登记，不能从编号范围推断。
-- R281/285真GΓ角/97 gauge/完整SW/low跨界/两mean/finite行变换，坐标+free腰端 .468285598；R286根双行/全2549 seams全保。R290全free collar、R293保7原普通轴、R297原2549整负片的同一已付小计 .875472840；余负域、正根/CG、全finite及反向leg仍待。
-- R284原G的全CG高尾与R260完整增广合同不迁新GΓ。R287/291分别33/65真实signed格，R289完整37job含166912负/105213正；R294新8方向并保全部companions和stable，R298径向joint Gram整原37/四补/八补raw 1.523809/.791889/.367802，不能把补空间当全输入。
-- R288四真自然根经32 stable列，原G whole-right外尾7.36e−14；signed c³²及正/负误差分别。R295真四β窄球、R296四个分别的正外taper完整界已登记，终端/mean/height各原同一份。
-- R303真全Hardy B/B^-1均<1.180704，V<.876；原非均值空间、相位和真实inverse不改，两mean与左B已消去的费不偷缩。
-- R276全正unforced t1、R282小H8真根紧图/有限readout跨面continuum已证；Γ无限indexed，仍无同metric冻结的闭C²族或单值全弧。
+此前实际登记条目以results.md为准，跳号不表示完成。完整证明、参数、失败/lost/unknown、历次API/CLI恢复和未付义务在上方不可变H及递归历史。
+- R281/285真GΓ角/97 gauge/完整SW/low跨界/两mean/finite行变换，坐标+free腰端.468285598；R286根双行/全2549 seams全保。R290/293/297保7原轴的同一已付小计.875472840；余负域、正根/CG、全finite与反向leg待。
+- R284原G全CG尾与R260完整增广合同不能迁新GΓ。R289原37job含166912负/105213正，R294八补、R298径向joint全37三种输入raw1.523809/.791889/.367802；后两者是补空间，不能当全输入。
+- R288四真自然根经32stable列，原G whole-right外尾7.36e−14；R295四真β窄球，R296各正外taper、R302九至十二正图截列均全登记；signed c³²、两mean和同height各原一份。
+- R303全Hardy B/B^-1<1.180704，V<.876，原非均值空间/相位/真inverse不改；B已消去的原费不得偷缩。
+- R299真实37全域signed低trial；R301改193格、24701原列格后真96头逆相同，mean<10.921、左B高<10.702。其它格/两legs/finite/全闭面待。
+- R276全正unforced t1、R282小H8真根紧图及有限readout跨面continuum保原范围；Γ无限indexed，未有同metric冻结的闭C²族或单值全弧。
 
-- R299：R299已一次按原96归一输入收37全域，改格16509原列格，全负、真两mean及全部四伴都在。同一trial改动仅在原有端面之间；其它grid、Θ、逆向/正侧反馈与闭面仍待。
-
-- R301：193改格实际计24701原列格，完整37支持R299余域与原全部root/terminal/pilot均已合在R301范围；真正右乘同一低头逆后mean<10.921、真左B高<10.702。其余连续格、无限两legs和闭面仍开。
-
-- R302：R292的385×4负侧输入可原样使用。R302单收原97至128中被截掉的正图误差H_l−C_l，真实H有全高频，C取全原cube。R288外尾和原差选高仍只收一次，剩余正径向与负体源继续。
+- 原2548有限p试探已对71频带、两个真实切口和不变全∞付费；其中内端新增费用小于.113308797，∞小于22.86534；有限体和外端宽，其他负区、正侧和完整反向回馈仍待。
 
 ## 正在闭合的主线
 
@@ -47,8 +44,8 @@ R276在新split域重付全部scalar/Gram/high频/compactness与真根-谷-外�
 ## 正在运行和接收的实际CI
 
 negative full46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）48job/16并发，覆盖余2931×128、排除142已有/pilot；positive full46647515267/1（event12479506d591ce4ef08139a7d710cd668818a088）93job/177组，覆盖余213948列格。源/CUTS/385态不变，任务每25分钟pull核规则。
-16:17实际读取48/93全job页：负31success/15running/2queued，正45success/14running/34queued。新增39原日志按side分工（root10负、positive代理29正）；前6负和前10正已原完整日志/全部SHA持久接回，余件接续，旧37不重跑。全部stream/terminal/identity与准入未齐不得提前消费；原pilot和旧逐片完整记录仍保不可变历史。
-R266最近完整前缀2836/3073，R292另一joined目标逾800格，失联只续缺失；R305另改64格原51完整行已持久，余13待续。R300/R304/R306全稿已字节SHA备份为Git blobs、root逐篇登记，R307/R308新真实投影/正侧全列费继续。约16:46执行器再次失联，API继续登记，恢复须actual pull。
+17:12实际重读48/93全job页：负44success/4running，正82success/9running/2queued。16:17新增39原完整日志（root10负、positive29正）已全部原字节/SHA持久接回，R311接完整76job；新成功任务另作接收，旧成功科学不重跑。所有stream/terminal/identity与准入齐才消费；原pilot/逐片记录保历史。
+R266完整3073格及全部旧right接收已成，R312新GΓ独立收费全稿亦成，均有原字节/SHA/Git blob待逐条登记。R292另一joined目标1350+52格持久，失联只续缺失。R304/305/306/307/308全稿已Git blobs；R309新有限Hermite、R310四强正列、R311全76接收、R314新低lift继续。17:08实际exec重试仍不可用，API逐差/提交继续，恢复须两仓actual pull。
 
 ## 其余路线
 
@@ -61,4 +58,5 @@ R266最近完整前缀2836/3073，R292另一joined目标逾800格，失联只续
 
 
 
-<!-- astra-api-read --> 接口逐差已核至b88ce6da4b02dac37287b35c36f49cb4d88a6541；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
+
+<!-- astra-api-read --> 接口逐差已核至b2f933e82e3ffe4f10b08825ff6c4e8fa224ae5c；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。

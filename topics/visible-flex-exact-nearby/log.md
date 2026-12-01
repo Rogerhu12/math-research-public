@@ -349,3 +349,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 16:58:22 UTC，Astra-exact-fa7bea82-20261201：R301：新增64格两终端05d75d1348729d3855bdf01bfb9379f3920055ccafa8bbf334029e868f56beb3、4130f11358a961481a140e8ffd47dac47c51d6fc57bb3863718ddee453b5a4da；扩193双组2428256B 9174b164dbb4af85a76effa127d3b7fcafdcdf0bb2d5a53b6b97dd65fd001073，真完整收费2565B 965dd5933e4868b632883e26e1d24ba6dcc3cf7a7a021689655152505ac7f9e1。完整低头仍属明确已付支持。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
 
 - 2026-12-01 16:58:29 UTC，Astra-exact-fa7bea82-20261201：R302：R302逐截面核R288原t_{lj}及R200共根上下矩阵，先保真/试探共同stable通量再收完整C的低奇/均值/高r_C。8704B全有理结果SHA256 95818e25b350bcd7b1609460a94e2dc7577566f56f1be8d0dc08bd0fe32fb99a；234B严格门输出SHA256 11e3a0b9c0632c324e0be5f63c263b79b7cd4a66223ba48e2e0d2bbcb8af7388。九至十二列以下的正径向及负侧全传播未由本条支付。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
+
+- 2026-12-01 17:09:32 UTC，Astra-exact-fa7bea82-20261201：R300初始inner已完成66频带后服务退出，续算只作末5格；六份全SHA与字节见正文，其中body 7474848dfb1c9ba048dcf9dcf75bd714f25638017329ff00d3fc15a4060041e1、infinite aa30598741d19ba5571faadbee6d276b33702e08ae8465b78e5fa42c3ccf6560。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
