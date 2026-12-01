@@ -1,0 +1,40 @@
+{
+  "number": 4202,
+  "message": "isp: derive actual p-zero polarization-zero N3 and weighted mean with whole nonreduced finite weight core (4202)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-actual-polarization-zero-finite-weight-core-4202-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-actual-polarization-zero-finite-weight-core-4202-8542.md",
+  "hLines": [
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 无数学运行。4194唯一全成0.063878679s/0，27低/七原gcd8/S16成员/全返；4190/4184/4170同，成功不播/旧尾冻。私库05:57:34真pull/read0bfe1194ec3d3e0cf0470de74902e5366d81e98c，规则未变/QUEUE准确；本地05:41:36仍不可用，API/runner持续。"
+    ],
+    [
+      "- 外均值5",
+      "- 外均值5：4202 p0/q开χraw0由真N3/总mean付Q2曲线参数化、dP单位及保nil纯权核≤20；七原值/实际高源仍开，不计物理位置尺度。4195 Fm闭，a/A/q/J/F−m仅p0付。4201 strictsum2整JΦ含两厚面闭，原四列共同unit/4×11左逆，续秩4全P/H。4200 m0/X0整ell0闭，kB/Gram及pure-A≤124/真N4平方保，续真高源；4175闭/4171冻。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4195整个p0新增F−m单位，a/A/q/J付款保。**",
+      "**4202 p0/q开图的实际极化零面给保nil纯权核≤20，整面仍开。** [真N3/总mean与完整参数恢复](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md)定义χraw=BN(T0,ε)/(κδ)，不与四邻Gram三头混同。完整15项N、真实A2/-6 germ及六低误差给n3=Gq0Γχ+E3；总mean保各odd项，新增两行普通等于Xiχ与Aw−2V。Hessian显示dP普通逆；正确chiJ单份S2因式给Q2=2t²−5mt+5m²−5m+2，m−2和H(z)以原Q2源付款，z=(t−2)/(m−2)全普通双向，所有支持逐项旧单位见证。W=64TS²H³M²J1²(Aw−2V)度≤20且模13 z2值3，仅证非零；完整QQ[z]/W保所有根/重数和Fitting支持，七原even/高P/N/实际K均继续。δ新1的真实可逆ε运输恢复trace与Gram，≤20只明列纯权/Gram核、不计实际位置和自由尺度；0数学执行，未因式/gcd/成员。4195整Fm闭、a/A/q/J/F−m只p0付款，4194全成功七原S16/4190全成功A0及其精确源/回执保归档，成功不播；本篇不依4195。"
+    ],
+    [
+      "**4184/4185整个p0 q开图J零面闭/J现单位：**",
+      "**4184/4185整个p0 q开图J零面已闭，J单位来源保留。** [七真源原1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-seven-source-ordinary-exclusion-and-head-unit.md)完整六低/N2/P2恢复、整φ=4m²+m+2及七raw QQ[m,F]全原返回；唯一run46575238405/job142395958600 0.214445107s/0、gcd1/F4成员。源ad16ddb/输入e7b516/62831B RAM哈希及全部原费用保[小回执](notes/2026-12-01-unit311-pzero-qopen-Jzero-seven-FIRST-complete-return-8542.json)与本次完整快照，成功不播。F=J0/J可用，只p0，不称一般311闭。"
+    ]
+  ],
+  "indexEntry": "- **311曲率零实际极化零面的真N3/总mean与保重数纯权核≤20** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md)。完整Frobenius N/真实germ与全低源给χraw和高三阶；Hessian付dP，正确Q2二次曲线普通参数化并逐项付支持，非零W≤20保全根/nil。只给明列权与Gram必要核，七原even/全部物理高源继续，0数学执行。",
+  "logLines": [
+    "4202刊literature完整841稿：canonical f768df8699a7b2970941c095368968fdd27702d1，25179B/841/SHAa13bd499c7624a54fa54a15243031a9eb2b3ed2f99298951402fed56998073ee；只修旧Fm状态一句，数学同原1fdaa05。root此前全文手推完整15项N、Hessian dP（保V）、实际germ N3/总mean全部低误差、单S2的chiJ因式/Q2与全参数/支持、W≤20非零见证及真实δ坐标/Gram恢复。无程序/import/AST/pilot/FIRST/gcd/因式/秩或成员测试，旧失败尾不续。",
+    "p0/q开χraw0整命名面：dP逆由4V²dP+3bcVL=P0(...)给；原N3保χ/ek/ew/RN，weighted mean保D(Bβ+2χβ)，普通两行Xiχ/Aw−2V。chi*J=已付支持乘Q2，Q2=2t²−5mt+5m²−5m+2；m−2/H(z)完整Q2差给双向z=(t−2)/(m−2)，M/T/S/J1/U等支持逐项旧unit，绝不只取几何根。W=64TS²H³M²J1²(Aw−2V)degree≤20，模13 z2余3只证非零；完整W全部重数/Fitting留，七原值各自/实际K/高P/N仍须原返回。",
+    "必要≤20只权及δ新1的实际ε运输/Gram trace核心；不计自由物理尺度/位置，不称χ0/p0为空。不使用4195 F−m逆。形成时未成稿的漏1/2候选已撤回，正文§12明示且从未执行/登记；本稿只正确单S2链。后继是具有完整原父乘子与全部九行的新输入，尚未交源登记，当前无数学运行。",
+    "4201实推041c8399163c4b1e93a02eb568f607d68fc4f80a于05:45:52.864271；此前实际pull/read7b8db193212a65152645df0cf973232561e49ac2于05:45:49.642309，两README未变；run46585322964/job142429673829，topic195019738B/H9690/open29534。私库新只读实际pull05:57:34.912530/read0bfe1194ec3d3e0cf0470de74902e5366d81e98c，规则未变/QUEUE准确，run46586759737/job142434434000。课题外仅私库readpull helper更新时间作每小时真实拉取，不改main/QUEUE。续原rank4 P/H、m0X0真四五阶与p0χ0九原新输入；普通ISP未完成。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md",
+      "blob": "f768df8699a7b2970941c095368968fdd27702d1",
+      "sha256": "a13bd499c7624a54fa54a15243031a9eb2b3ed2f99298951402fed56998073ee"
+    }
+  ]
+}

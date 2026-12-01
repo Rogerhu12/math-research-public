@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **311曲率零实际极化零面的真N3/总mean与保重数纯权核≤20** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-actual-polarization-zero-third-N-weighted-mean-and-finite-weight-core.md)。完整Frobenius N/真实germ与全低源给χraw和高三阶；Hessian付dP，正确Q2二次曲线普通参数化并逐项付支持，非零W≤20保全根/nil。只给明列权与Gram必要核，七原even/全部物理高源继续，0数学执行。
+
 - **唯一2+2总和二的平方列退化整面已普通排空，原四列共同付款** — [R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-four-reduced-points-unique-two-pair-sum-two-entire-square-column-degeneration-full-P-odd-coordinate-ordinary-exclusion.md)。完整P保实际γw³，两次首一有限变换的三奇系数返c0/E0，显示s#与半权常数链给1∈J+(e)，原e²有限提升给1∈J。两厚CRT/Jcrit全部关闭；原I得到完整4×11左逆/最大子式共同unit，不付单minor、不称原I空，0数学执行。
 
 - **整个m0平方零面的simple交边零面已普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-entire-simple-cross-edge-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-first-mean-square-zero-entire-simple-cross-edge-zero-ordinary-exclusion.md)。真实Gram付y，五条原P/mean保完整Ai+XBi和低恢复；显示正乘链至两个r二次/283r+622/−1242216，无未知头逆。1∈(I,mraw,νraw²,ellraw)，仅此范围付ell；0数学执行，其余原高源继续。
