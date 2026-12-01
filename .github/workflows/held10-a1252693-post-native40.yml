@@ -1,0 +1,168 @@
+name: Held10 post-native actual M40 frozen metric
+'on':
+  workflow_run:
+    workflows: ['Held10 resume actual M40 macro04 native response']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      science_ref:
+        type: string
+        required: false
+        description: Original checked-out scientific commit when resuming
+      resume_run:
+        type: string
+        required: false
+        description: Previous M40 feedback run with scientific progress
+      resume_artifact:
+        type: string
+        required: false
+        description: Exact previously paid M40 feedback archive ID
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: held10-post-native40-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  actual40:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 46698928632 && github.event.workflow_run.head_sha == 'f611ef3f025389503b50b4dff8f919c3624eaaa9') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: ${{ inputs.science_ref || github.sha }}
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Read and compare the actual rules and signed scientific sources
+      run: |
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        mkdir -p "$RUNNER_TEMP/science"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/science/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'SOURCE'
+        import json,os,subprocess
+        from pathlib import Path
+        p=Path(os.environ['TOPIC'])/'scripts/resume_a1252693'
+        wanted={'twofold/e459_high_feedback.py':'9fe43c49af55ceead8d9404b6c48f8e16d17b879',
+                'twofold/e459_angular_shoulder.py':'e9088091f93eda449c433a28ecfe709064dbedff',
+                'geometry/annulus_angular_response.py':'8ec7e8d44d6fce0a8301a13ec668ac453babd1f1',
+                'geometry/annulus_node_nullspace.py':'e41f30d579b5161fbbf0224c9c4b18c3b5b3e621',
+                'tail/q151_outer_implicit_dn.py':'fe892552d6efbea2aa7c17050035eaa143da41be',
+                'twofold/physical_port.py':'6884b9b55b0f1edefefc848df8130bee14a0b775',
+                'twofold/shoulder_rim.py':'606af329e455ae39cbd7dfafef186ca0f6e3e3da',
+                'twofold/shoulder_dn_jac.py':'270ae040c6dbcbaac84b0ffc08a52ab2ad87c676'}
+        for name,source in wanted.items():
+            if subprocess.check_output(['git','hash-object',str(p/name)],text=True).strip()!=source:raise ValueError(name)
+        subprocess.run(['python','-m','py_compile',*map(str,[p/name for name in wanted])],check=True)
+        (Path(os.environ['RUNNER_TEMP'])/'science/source-blobs.json').write_text(json.dumps(wanted,indent=2)+'\n')
+        SOURCE
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15513287994'
+        run-id: '46691416631'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/angular
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15511730626'
+        run-id: '46691416631'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/graphs
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-angular-macro04-native40-46698928632
+        run-id: '46698928632'
+        github-token: ${{ github.token }}
+        path: ${{ runner.temp }}/paid
+    - uses: actions/download-artifact@v4
+      if: ${{ github.event_name == 'workflow_dispatch' && inputs.resume_run && inputs.resume_artifact }}
+      with:
+        artifact-ids: ${{ inputs.resume_artifact }}
+        run-id: ${{ inputs.resume_run }}
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/previous
+    - name: Rebind the actual paid 40-mode field and continue the whole physical shoulder
+      env:
+        RESUME_RUN: ${{ inputs.resume_run }}
+        RESUME_ARTIFACT: ${{ inputs.resume_artifact }}
+      run: |
+        python -u "$TOPIC/scripts/resume_a1252693/twofold/restore_sources.py" --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/native-shoulder"
+        python - <<'CONTINUE'
+        import hashlib,json,os,shutil,subprocess,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']);a=r/'angular';pa=r/'paid';out=r/'science';w=Path(os.environ['TOPIC'])/'scripts/resume_a1252693/twofold'
+        def sha(p):
+            with p.open('rb') as h:return hashlib.file_digest(h,'sha256').hexdigest()
+        def read(p):return json.loads(p.read_text())
+        sel=read(a/'m40/selected.json')
+        h=a/sel['field'];seed=a/sel['packet'];port=r/'graphs/m40/linear-port.json'
+        assert all(sha(a/k)==v for k,v in read(a/'m40-sha256.json').items())
+        assert sel['label']=='free-001' and sel['metric']=='7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c'
+        assert sha(h)==sel['field_sha256']=='c7df7481f883057121bf8d25b1c221a987a66aee4cd46aba7c715cb1b855a825'
+        assert sha(seed/'state.npz')==sel['raw_sha256']=='5bb50b7efc509e83ffc5540e9f98049f858d7cee8754180bb13ec6d16745a1ae'
+        assert sha(seed/'physical.npz')==sel['physical_sha256']=='fd9bd02e9cd351403c91d29cbf2f71191b8056a8641fcbb9d533c148d5536e71'
+        assert sha(port)=='04e67e77e137f5dd428719f25f38764913af65b6c61f242eb86c9d0322f1415f' and sha(port.with_name('graph.json.gz'))=='fcfb394beb95dcd82f341fe6692b3f01ddd0fff0df3ec2294f34b4c87ad11234'
+        native=pa/'actual-native';required=('binding.json','jets/boundary.npz','jets/return.json','verified/verified-state.npz','verified/history.json','original-wire/final.input','original-wire/final.output')
+        missing=[k for k in required if not (native/k).is_file()]
+        if missing:
+            (out/'upstream-incomplete.json').write_text(json.dumps({'missing':missing,'run':46698928632,'field':sha(h)},indent=2)+'\n')
+            print('Native archive lacks a complete true endpoint',missing,flush=True)
+            raise SystemExit(0)
+        use=bool(os.environ.get('RESUME_RUN'));assert use==bool(os.environ.get('RESUME_ARTIFACT'))
+        if use:
+            pr=r/'previous';manifest=read(pr/'manifest.json')
+            assert all(sha(pr/k)==v for k,v in manifest.items())
+            if not (pr/'calculation/input.json').is_file():raise ValueError('No signed post-native generation in prior artifact')
+            shutil.copytree(pr/'calculation',out/'calculation')
+        args=['timeout','--signal=TERM','--kill-after=15s','52m',sys.executable,'-u',w/'e459_high_feedback.py',
+              '--ring',h.parent,'--seed',seed,'--native',native,'--port',port,
+              '--source',r/'native-shoulder/bundle/topics/visible-flexible-closed-surface','--out',out/'calculation',
+              '--scratch',r/'factors','--fractions','.0625,.25,1','--shoulder-tol','2e-8','--finite-tol','2e-9']
+        subprocess.run(args,check=True)
+        CONTINUE
+    - name: Refresh public rules and bind all paid outputs
+      if: always()
+      run: |
+        mkdir -p "$RUNNER_TEMP/science"
+        if test -d "$RUNNER_TEMP/rules"; then
+          git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/science/rules-read-heads.txt"
+        fi
+        python - <<'MANIFEST'
+        import hashlib,json,os
+        from pathlib import Path
+        out=Path(os.environ['RUNNER_TEMP'])/'science'
+        def sha(p):
+            with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+        hashes={str(p.relative_to(out)):sha(p) for p in out.rglob('*') if p.is_file()}
+        (out/'manifest.json').write_text(json.dumps(hashes,indent=2)+'\n')
+        MANIFEST
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-post-native40-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/science
+        if-no-files-found: error
+        retention-days: 90
