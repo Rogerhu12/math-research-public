@@ -90,7 +90,7 @@ root于2026-12-01T08:53:42.868665+00:00在公共Actions临时partial sparse clon
 
 <!--run158-original-report-read--> Run158实际原audit 46603395507已在真实公共job log逐字读合格小原报告，身份见[原件receipt](notes/run158-original-reports-46603395507/original-retrieval-receipt.json)；仅身份入git，未重算或凭job绿灯判达标。
 
-<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull b0d0a2daaeaf007c5d077bfb20c18fbf459f2b16
+<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 988a80a702562d0c09851d9200fbccccddaddb96
 
 - **R1257。** 双高度族以实际(x,φ)图穿全V临界线，真两翼反射、全2jet和共正宽全相嵌入；独立七变量一阶系统给非共轴真实解析输入。两固定g尚未焊，U第二临界、全闭tube与宏商继续。
 
