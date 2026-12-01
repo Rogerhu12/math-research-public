@@ -1,0 +1,143 @@
+{
+  "run": 46718637047,
+  "background_run": 46713691421,
+  "geometry": "K48, M14, nr40 u128, bilateral radius=.1D, width=.05D, full lobe",
+  "verified_SHA256": {
+    "source_held48.json": "88c707fce37595063b9b9cd9ff33264d895df8acf4f6c26f6d847fdb32c52ca0",
+    "source.json": "a467fef9e3fdf7b83ee9350ca5b67aefdf52cbf7219f4ff73b456c97135bdacf",
+    "held_transverse.json": "cfb9231367c4b8a765c895a2adac34e022d2555b781f7b40caf77eaf26ec710f"
+  },
+  "units": {
+    "energy": "N mm",
+    "probe_step": "mm, maximum at quadrature positions",
+    "physical_direction_curvature": "N/mm"
+  },
+  "comparison": {
+    "uDiff": 3.836930773104541e-13,
+    "sDiff": 2.9641003193581206e-15,
+    "cDiff": 3.552713678800501e-14,
+    "sensor": 3.330669073875464e-16,
+    "odd": 1.7905676941154525e-12,
+    "hRel": 0.00005518866440223924,
+    "minStep": 0.38464679015518755,
+    "maxStep": 15.943678628484548,
+    "phys": 0
+  },
+  "finite_nonzero_energy_delta_count": 48,
+  "all_sampled_finite_deltas_positive": true,
+  "states": [
+    {
+      "probe_K": 12,
+      "phase_deg": 45,
+      "U_Nmm": 89.6530889388554,
+      "source_solver_success": true,
+      "source_projected_grad_inf": 0.0000025280833172418837,
+      "projected_spectrum": {
+        "all": {
+          "dofs": 251,
+          "constraintRank": 2,
+          "whiteMin": 0.06326387542397538,
+          "whiteMax": 5.2069174158570455,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 1.811345746644856e-7
+        },
+        "symmetryBreaking": {
+          "dofs": 186,
+          "constraintRank": 0,
+          "whiteMin": 0.3110172191435182,
+          "whiteMax": 3.178821653730761,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 1.4926230448369023e-13
+        }
+      },
+      "lowest_preconditioned_symmetrybreaking_direction_physical_H_N_per_mm": 465.0206317603158
+    },
+    {
+      "probe_K": 12,
+      "phase_deg": 90,
+      "U_Nmm": 159.64051576247724,
+      "source_solver_success": false,
+      "source_projected_grad_inf": 0.000009129131268469497,
+      "projected_spectrum": {
+        "all": {
+          "dofs": 251,
+          "constraintRank": 2,
+          "whiteMin": 0.019446723225306807,
+          "whiteMax": 10.13191796897214,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 8.099050982205997e-7
+        },
+        "symmetryBreaking": {
+          "dofs": 186,
+          "constraintRank": 0,
+          "whiteMin": 0.20139436652016665,
+          "whiteMax": 4.851851201328411,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 2.1697691283834687e-13
+        }
+      },
+      "lowest_preconditioned_symmetrybreaking_direction_physical_H_N_per_mm": 401.9586280901677
+    },
+    {
+      "probe_K": 16,
+      "phase_deg": 45,
+      "U_Nmm": 89.6530889388554,
+      "source_solver_success": true,
+      "source_projected_grad_inf": 0.0000025280833172418837,
+      "projected_spectrum": {
+        "all": {
+          "dofs": 335,
+          "constraintRank": 2,
+          "whiteMin": 0.044630282975339046,
+          "whiteMax": 5.98585447132354,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 2.2514532208679425e-7
+        },
+        "symmetryBreaking": {
+          "dofs": 248,
+          "constraintRank": 0,
+          "whiteMin": 0.2354448249766622,
+          "whiteMax": 4.15751456330957,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 1.6621204275689e-13
+        }
+      },
+      "lowest_preconditioned_symmetrybreaking_direction_physical_H_N_per_mm": 364.5874241375545
+    },
+    {
+      "probe_K": 16,
+      "phase_deg": 90,
+      "U_Nmm": 159.64051576247724,
+      "source_solver_success": false,
+      "source_projected_grad_inf": 0.000009129131268469497,
+      "projected_spectrum": {
+        "all": {
+          "dofs": 335,
+          "constraintRank": 2,
+          "whiteMin": 0.013341216987894571,
+          "whiteMax": 12.133658877439569,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 0.00000136336243419799
+        },
+        "symmetryBreaking": {
+          "dofs": 248,
+          "constraintRank": 0,
+          "whiteMin": 0.13945218731788633,
+          "whiteMax": 6.850749306905234,
+          "negative": 0,
+          "nearZero": 0,
+          "maxWhitenedProjectedGradient": 2.2492303736044917e-13
+        }
+      },
+      "lowest_preconditioned_symmetrybreaking_direction_physical_H_N_per_mm": 307.70045054725966
+    }
+  ],
+  "scope": "Prescribed nominal angle and affine equatorial S/C controls fixed, extra Cartesian probe degrees m<=3 and amplitude only; no free or continuous stability conclusion. 90 deg high-order source reached iteration limit."
+}
