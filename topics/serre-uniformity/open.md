@@ -1,6 +1,6 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-12-01-before-independent-prime-index-Hessian-descent.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；正文压缩不撤任何量词、例外、零支或整格条件。
+[完整open前态](open-archive-2026-12-01-before-fixed-seven-symbols.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；正文压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
@@ -12,15 +12,13 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1696](results/R1696-independent-prime-index-Frey-twist-nondivisibility-for-all-denominator-signs.md)对四固定d的独立充分大r,p及裸B_r=|Z|^p>1，在R1336同一真六/模p标记上无条件证P_F不可有理p除、β_F为非零普通类；分母正负可混合、无r/p或#N限制。根差判别式比使两Möbius值均为有理立方，全部好位、N与固定2/3/d的ψ₂比较把立方性传给假定除点。若全部角中点，一个1≤b≤10的共同复角选择与有限位同规范高度迫hhat(2bV)≥c h(j)−O(1)，抵触O_d(r²/p²)。真active位的Hessian点深m_i d_i，又与固定[r]G深p m_i矛盾。正一位Kummer值仅需未分歧，允许非零；尚无普通群消失定理。
 
-[R1695](results/R1695-original-Hessian-point-and-fixed-Mordell-formal-depth-exclude-zero-Frey-Kummer-class.md)在R1686–94原四固定域、同指标、全负及p≡11 mod12等全部原假设下，无条件排β_F=0，不限s或#N。真除点的全部有限赋值使f(x(V))=w³∈Q×³；二元Hessian恒等式把它送到固定M_d的有理点。真active i处新点形式深度m_i d_i，0<d_i<p；固定完整秩一基与G在i约化恰阶p，却迫它是[p]G整数倍、深度≥p m_i，矛盾。由R1614，s≥3时原同L上现在有两条独立严格类；这些类的存在仍不矛盾。O0及全部E目标未闭，独立指标/混合号另审。
-
-本节旧β_F零必要式在R1695所列范围内已消费为反证，不再以该零支作为待解门；其余原假设和更广分支仍须独立处理。
-
-[R1694](results/R1694-original-integral-halfpoint-translates-linear-angle-product-and-forced-active-prime.md)逐三实际二挠平移证U+E_j、V+E_j在q∤6d整，排掉Tate中点纵坐标相消；全部有限位给y(U)²b³/(y(V)²b_V³)=∏i i^(6m_i d_i)。一次角L=∏i i^(2m_i d_i)/B_*使H_N=H_*L^(2p)完全消真实邻位，p首位深2s−3且等于J首位；在3处原active行Σm_i d_i(4p−3d_i)log₃(−i)/3^(2k)=−1，故无条件迫同一真active位不全深及其三进交换子非零。两旧Möbius单位列实际重合，已明排其虚假独立性。
+R1695原同指标全负不可除已由R1696扩至所列独立指标混合号；R1694真三平移整、一次角与3进active行均沿完整前态保留。旧β_F零必要式在所列范围已消费，不再重复其零支；四固定域外仍须独立处理。
 
 [R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
 
 ## 原最低型的完整整格门
+
+[R1701](results/R1701-original-fixed-seven-division-Kummer-symbols-and-exact-local-leading-pairing.md)固定α=2+√−3的七平滑，原θ=ω/λ射线类由V_j=(x(P_j)³−a₇)⁻¹直接给出。真实corestriction/Mackey把每个惰ℓ的原C_ℓ写为Δ₂/〈Fr〉的加权有限域幂符号，仅除|Δ₁|，允许p|f而无1/f。原整奇窗ρ聚成M_ℓ，保全部G★得同一H(x)∈pO及H/(pCℓ₀)=−x·N。另在实际LT坐标以截对数及Steinberg顶层锁定深轴尺度−s₀A/(νσ₀(d_p)^p)，故[z^(4p−4)]℘为单位。此单位只校准原泛函；指定H(x)/p非零仍待。
 
 [R1698](results/R1698-original-ray-wedge-local-conductor-and-two-equianharmonic-Hurwitz-coordinates.md)在原固定权四晶体型中逐CEGM轴确定本位导子恰a=(p+1)/3。原p点经严格整Lubin–Tate坐标U^(p²−1)=p，先取整范数再取log，固定五平滑的全局单位线精确为G_s·ε₁t+6G_d·ε₀t^(a−1)，G_s=[z^(3p−5)]℘为单位，G_d=[z^(p²−3p)]℘保零支。非OK格的商判别式恒等由完整正弦积直接证明，未误用理想范数。原指定两行的负值为(u_d−6G_d u_s/G_s)/(u◦_d−6G_d u◦_s/G_s)，分母单位；仍须证实际加权分子非零，不能用导子或浅系数单位代替。
 
