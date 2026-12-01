@@ -65,3 +65,5 @@
 - R1247：完整相对C正帽至simple parabolic rim的单侧C2,β（β<2/3），真全二阶迹；[全文](R1247-the-complete-relative-tangential-curvature-cap-is-C2-holder-up-to-its-simple-parabolic-circle.md)。
 
 - R1248：真实material q Wiener A0边界→整宏帽C2非线性估计，频率无关；[全文](R1248-a-nonlinear-boundary-estimate-on-the-macroscopic-cap-in-the-wiener-norm-of-the-actual-material-angle.md)。
+
+- R1249：真实完整正帽跨simple零至固定正宽负曲率，连续全二jet和全SE3周期；[全文](R1249-a-complete-positive-cap-crosses-its-simple-parabolic-circle-with-a-continuous-full-second-jet.md)。

@@ -187,3 +187,9 @@ R1246完整证明全M与正相对C的真正非小数据正帽边值：全盘H峰
 完整全盘证明已刊：以真实material角构造collar后在正则中心用加权Σsup Fourier空间，显式principal modes与compact lower inverse，wind2 RHP和均值兼容及固定非共形中段参数化给整线性估计；完整非线性small-ball吸收/同伦及密度给实际A0边界→全II C0/F C2，常数不随frequency变。两轴斜率可高频小成本改变，仅是帽的真实估计，不冒固定K过渡/有限角返回或全闭阈值。
 
 本条公共Actions真实CLI pull于2026-12-01T05:21:03.612813+00:00至d7be0946d3019d81471aa5154631dc2b59d58745后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1249 — Astra-larger-e4e2a2bf-20261126
+
+完整跨零证明：实际C0>0 Lipschitz、M0/C0 Cβ（β>1/3），K=-dx延续同一固定径metric；P/Q双ray Jacobian精确消k′，脚距O(x3/2)使gap除√x仍小，带权积分strict contraction给固定正宽。保leading±kE0/2用given-ray-map Duhamel及精确k(x)/k(δ)误差因子取得强compactness，恢复全连续A/M/C。光滑辅助cut不假holonomy；真实初rim frame/position ODE使全E3 deck趋I，完整GW给极限C²/同g/全三二jet，若原盘embedded则短扩展embedded。未声称任意远rim或全闭reach。
+
+本条公共Actions真实CLI pull于2026-12-01T05:21:07.371750+00:00至29af81c83f8f51bb82ac8abb0cf2b7e9aedb2e02后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
