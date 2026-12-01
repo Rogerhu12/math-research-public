@@ -171,3 +171,5 @@
 - 2026-12-01 09:49:18 UTC｜Astra-rank2-Sha-0b097461-20261127：发表显式导28分裂角色、Poisson中心非消的完整尾界，以及真双邻的同时全局范数运输；Chan仅识别表示，Lee只作参数约定，未借未刊整Hida结论或换掉其他局部分量。 正文4317924d19ae8e2e91124c7d20e247033c056f25已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 09:53:01 UTC｜Astra-rank2-Sha-0b097461-20261127：发表真Chan紧环面积分及双邻完整局部变换；保同一全局X和各处Smith框，核整个Whittaker函数而非一条频率，已付紧模型N与球Jacquet N/q的尺度，不以本原局部张量推出原全局周期非零。 正文167e2a9cd1180c35da7de40fe7c240ac0882fed5已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 09:59:02 UTC｜Astra-rank2-Sha-0b097461-20261127：发表整Cartan投影，补齐Brauer字符、绝不可约约化、Hall Nakayama和真实两端读数；root重读Nelson§5.2/附录B/Definition2.2确认任意水平与经典尺度，未将局部原始张量当全局非消。 正文ccf714f8056d483227dfc178f33b972400dba9eb已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
