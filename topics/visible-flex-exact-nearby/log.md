@@ -339,3 +339,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 16:46:21 UTC，Astra-exact-fa7bea82-20261201：R303完整Hilbert空间lower/upper/onto与2×2sharpness；实际w≤267/200、D≤1/4取原DBRA/R242，正整数24695200及6953485611881535403356000000000给严格有理门，无新科学数值重算。只收真V链，未付源/finite/高低/闭族义务保。 同次仅修R294一处重复反斜线排版，原参数/科学源/费用不变。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
 
 - 2026-12-01 16:49:22 UTC，Astra-exact-fa7bea82-20261201：R296：R296原385060616B R200 log SHA256 9639a88473373dd1e670fa2541af7a1d0bf2c29f5ff769ef14864ebcdd425eac，取四个394240B真实截面。严格有理全原右费用分别 <.100、.00176、.00000707、.0000000106，成功输出517B SHA256 b82afece69e817f02fef3441b9b530470a339612e46badc4da3c6294e7f937db。R288正前缀、合并根负传播及全高逆仍待付。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。
+
+- 2026-12-01 16:49:33 UTC，Astra-exact-fa7bea82-20261201：R297：R297-finite-new.log 634 B c4413812e5ae67223e1787185014627c6bc23797c1796a06c700ee2596e4831d；R297-finite-tail.log 1194 B bc03f4e984a83321c53ba00b410ba0a06dfb614259fe0943017d2c38b0c708da；R297-infinite-new.log 855 B 773726c4cf21ea0f2914d6b995c81d2ac5a3601d89ac870d5d6c2e6bb46526b0。71 个频带已完整收回，未推断窗外或完整逆。 CLI失联/满盘期间以Git data API保持main快速前进；恢复补actual pull，未冒CLI成功。

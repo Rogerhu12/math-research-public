@@ -1,6 +1,6 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:49:22 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 16:49:33 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/0015bba81514bcc5366223016d3ad8ca74ada83f/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
@@ -47,6 +47,8 @@ R228–286及全部合同/参数/球、失败/lost/unknown和未付义务保上�
 
 - R296：可在1216、1248、1280、1312四个截面任选一套完整正外域费用。四列共用截面，保两本征原函数和两独立均值，较早正前缀、合并根负传播和闭曲面匹配继续。
 
+- R297：完整负根片 2549 的普通本地、非局部与均值费用已在 R293 七轴补空间合并。下一物理片 2548 至腰的外域、独立正侧根和完整增广有限反向回馈仍待。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
@@ -68,4 +70,5 @@ R266最近完整前缀2836/3073，R292另一joined目标逾800格，失联只续
 继续open真正剩余任务。最终所有ν/height/phase/normalizer/第四Robin/腰/Γ/position period/frame/两regular cap必须同解，只有README全部完成才收尾。
 
 
-<!-- astra-api-read --> 接口逐差已核至6d86a52f5d4fb8d98d516185d132a1b13e756275；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
+
+<!-- astra-api-read --> 接口逐差已核至31154773f499fdcfb85da19e4ca209797bd19127；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
