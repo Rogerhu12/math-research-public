@@ -1,0 +1,145 @@
+{
+  "identity": "R935-H64-exact-all-width-cubic-and-an-actual-joint-conjugation-and-spatial-solve",
+  "grids": [
+    [
+      15,
+      34,
+      0.167
+    ],
+    [
+      20,
+      43,
+      0.635
+    ],
+    [
+      35,
+      72,
+      0.407
+    ]
+  ],
+  "loads": [
+    0,
+    0.24,
+    0.52,
+    0.79,
+    1
+  ],
+  "held_loads": [
+    0,
+    0.09,
+    0.187,
+    0.284,
+    0.397,
+    0.48,
+    0.591,
+    0.68,
+    0.798,
+    0.887,
+    1
+  ],
+  "cuts": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "escape_angles": [
+    0.125,
+    0.16666666666666666,
+    0.25,
+    0.3333333333333333,
+    0.375,
+    0.45,
+    0.5
+  ],
+  "angle_trust": 0.35,
+  "load_trust": 0.16,
+  "trust": 0.205,
+  "levels": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "iterations": 15,
+  "scales": [
+    1,
+    0.55,
+    0.26,
+    0.11,
+    0.05
+  ],
+  "seconds": 2800,
+  "reserve": 130,
+  "goal_fraction": 0.3,
+  "macro_margin": 0.004,
+  "active": 20,
+  "peak_weight": 0.73,
+  "curvature_weight": 5,
+  "ball_weight": 7,
+  "ball_margin": 0.0001,
+  "knee": 0.95,
+  "amplitude_weight": 11,
+  "ridge": 0.014,
+  "rounds": 21,
+  "diameter_cells": [
+    21,
+    47
+  ],
+  "support": [
+    56,
+    89,
+    12
+  ],
+  "proof": {
+    "base_bins": 12,
+    "certified_widths": [
+      "2",
+      "3",
+      "4"
+    ],
+    "depths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "compact_depth": 10
+  },
+  "ground": {
+    "artifact": 15454436986,
+    "sha256": "4786a6b166bd3a5c1910b36d1d91fa55e561a6be0e0a2f3cccbf67ad378336af"
+  },
+  "unity": {
+    "artifact": 15456410108,
+    "sha256": "09837910de94737b9639dc23f8bf3f2d51205c482ba1a3df0c13decb4fe4dff2"
+  },
+  "parents": {
+    "2": {
+      "run": 46584931066,
+      "artifact": 15456472218,
+      "sha256": "00b4a51c52e8865c28b522b63fad607be06ae5e19d5a7e53bc09503515adb8bc",
+      "frozen_metric": "74adb7f48c9fd3f8dae90b84bdceef10213c20bd1a3b96c546312950b471c960"
+    },
+    "3": {
+      "run": 46584931066,
+      "artifact": 15455934858,
+      "sha256": "a4eb6135e1b92475a4aae5685b9bd56e36cb6e4372da6735e958d99919ede6fa",
+      "frozen_metric": "063747c740347fdffde663c64f99d1e499bde27e6426c5acd3f425d6ff000d5d"
+    }
+  }
+}

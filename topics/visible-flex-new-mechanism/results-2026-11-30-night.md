@@ -222,3 +222,5 @@
 - [静态经线宽度的全三阶响应与最新父的完整续形](results/R935-selecting-a-meridian-width-from-the-full-cubic-response-of-a-closed-bending-mode.md)：地态不重调，度量先静选；全母D精确、全双球及非圆端幅单独验证。
 
 - [实际整转30的严格材料与像幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md)：同真实q与D0<.600，真连续位置δmat≥.2152456、δE>.0842509，全g/reach仍未成。
+
+- [全阶水平bearing与全宽三次响应](results/R935-a-linear-horizontal-bearing-equation-and-the-cubic-over-all-meridian-widths.md)：正反标全极显式族、精确秩一g余项与纯水平三次恒零；全宽严格符号方法及真实整端D/材料角联合延拓。
