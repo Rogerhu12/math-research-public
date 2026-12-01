@@ -157,3 +157,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 原global C的whole faithful通常群已在同一CF的每个C-complement D上真cap，whole dual norm_D=0，不只是socle或某阶。下一实门：在这些相同D中至少一个给独立构造的非零whole dual norm，需保原C、全Hall、usual各place，不把别的mixed A_J域或terminal C_x源拼入。[完整证明](results/R1082-the-entire-original-faithful-group-capitulates-on-every-complement-of-the-same-fixed-inert-circle.md)。
 
 同一深塔的真实上层Hall点已得更强下降，任何更早原零角给高层旧深度至少一阶下降；glued实际点与单一faithful点之间的地方费用已区分。仍须把terminal C_x、原C0经真实F比较后的源接到298的C0-complement，不能以local unit或terminal点rank替代原usual类。[完整证明](results/R1082-earlier-zero-hall-components-lower-the-actual-higher-mixed-depths-and-price-the-glued-point.md)。
+
+deep terminal的glued local额外损失b已证0，真高槽B的pointification阈值eh−m_h已精确且有actual P_h差分。此B底是新t的横截β，非原usual x；有限层后半的非零Div源也未声称transport F后幸存。继续原C0所有complement中actual donor门，不能仅以任意高新横截point槽替代。[完整证明](results/R1082-the-true-divided-deep-derivative-fixes-the-glued-finite-reading-and-the-exact-pointification-threshold.md)。
