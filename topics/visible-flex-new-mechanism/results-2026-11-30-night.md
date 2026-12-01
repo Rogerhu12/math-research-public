@@ -204,3 +204,5 @@
 - [R938：螺旋二jet真186](notes/2026-12-01-r938-186-helical-keyframe-changes-and-the-remaining-ordered-contact.md)：全η1.249123、κτ1.930641，整时接触仍失败，继续实际时间胞修正。
 
 - [闭四次球的高角模与完整三重弯曲](results/R935-the-higher-angular-ground-modes-of-a-closed-quartic-and-its-threefold-bending.md)：唯一有序静态校准、全极0/6场和第三体矩像见证；H62为独立固定g的新全空间延拓。
+
+- [H59实际连续地态参数与全初reach](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md)：唯一精确根有理隔离，完整初reach≥.201，全局二阶弯曲在该根适用。

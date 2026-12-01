@@ -31,7 +31,7 @@ f2ee及旧八丘全部q/费用/未解沿open登记保留；[7df5外带](results/
 
 [H58真实新g](computations/r935-a-second-frozen-meridian-and-two-full-load-paths-actual-20261201.md) b883ce5a，run46579146403/档15453713670/133600309298ns；cubic−.40412→−.27193未零，两支各12后η2468.7/14553.2及κτ397/191严重失败，初.201球11495胞待定。旧a295不混。
 
-H59五件54d4140c/WF修b89e6e4c有理隔离唯一横截b*，若在[2/11,1/4]则偶m4可逆、完整W2存在，全初球在真参数区间另证；不复跑旧b#，不授有限宏幅族。
+[H59真连续根](computations/r935-the-true-twofold-ground-isolation-and-whole-quartic-reach-actual-20261201.md) run46580293290/档15454436986/8125883758ns，24严格符号给唯一横截b*的正宽有理区间，且b*−b#严格正。整个参数区间初reach≥.201/D2，79胞40叶0pending；偶m4全逆与完整W2存在因而在此真b*无条件适用。真实短路径g差O(t³)，宏幅及有限精度仍开。
 
 H60八件a2f7a8f1接H57两真12支，整极W2直接九列与双腿角共轭；初改真A，逐候选用其有限D，末有全空间D上包/两手性/更保守半径独读。同a295 g及两独立费用，全部全时g/reach/宏幅仍开。[双腿与整极式](results/R935-two-conjugate-legs-of-a-quartic-bending-and-its-unprojected-polar-correction.md)。
 
