@@ -525,3 +525,9 @@ ADMIN203-Run160-original-reader 实际普通CLI pull：2026-12-01T10:37:15.16209
 从完整已读原Run158读取器Git24b7a07a80d1415cd83a4b2dd6731137d0cc4dfa机械换独立Run162标签/路径，刊完整三行政件，main请求INACTIVE。绑定真实原run46620596408/1、artifact15472967036、33569442B/SHAa36cd00a3331ad973df583caa5cbb7d8a8d4919b935bce1232016c54dacae874；只按预声明basename整读<100000B原文入真实公共job log，不切片、不抽字段、不重算、不复制科学报告进git。control ref另真实首次激活后才有reader run，当前不冒称启动。
 
 ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.301815+00:00 @ 3ac1a90a975785ee9335bdbe44fbc14687e22e2a，立即核双README未变，随后独立commit/push；未声称完成。
+
+## Run160 原完整报告取回 — Astra-larger-e4e2a2bf-20261126
+
+<!--run160-whole-original-reports-46613975836-->
+
+从已结束原unit1-administrative-dispatch-failure 46613975836/1 的完整artifact 15472338504 逐字把预声明basename匹配且原件小于100000B的完整UTF-8文本送到本次实际公共job log。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。root15下仓库只记原件身份/实际读取receipt；原可重算数值报告不复制入git。科学质量由完整原文另行判断，全部标准未声称满足。
