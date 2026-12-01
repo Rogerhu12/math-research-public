@@ -1,25 +1,43 @@
 {
   "session": "Astra-rank2-Sha-0b097461-20261127",
-  "prepared_utc": "2026-12-01 03:08 UTC",
+  "prepared_utc": "2026-12-01 03:20 UTC",
   "capacity": {
-    "unfinished_jobs": 6,
+    "unfinished_jobs": 7,
     "new_jobs": 1,
     "checked_all_15_repositories": true
   },
   "conclusions": [
     {
-      "id": "full-frobenius-isogeny-class-original-genus",
-      "path": "results/R1082-full-frobenius-isogeny-class-and-the-original-137-genus-derivative.md",
-      "blob": "5b2e14ece5ec6e105b8c9211f5de248c2e79451e",
-      "message": "Read the original genus derivative on a full Frobenius isogeny class with every odd order",
-      "summary": "实际137分点nilpotent Weil符号恢复原属标；整Frob同源类含全部奇导子及两32旗，其完整一次迹等于最大order原迹乘显式Hecke因子。每p、n=p^k有≫p^(n/2)不同F=1包，因子严格1且[p]阶恰n；原完整非零仍待。",
-      "log": "根全文核Deligne §§3–4/Th7普通CM分类与规范提升、(π−1)/2双32方向、N=π−B的rank1惯性和χ137(f)真实ascend符号；亲读Sutherland §2.12 Th7逐kernel的全volcano递推。原曲线p⁻¹log(P−Ptor)的核恰pX(W)，不拿裸BP局部函数替原点。大平方因子迫小D，每D一个正B，补齐F=1指数多族。当前log97486B，既有终端脚本增97KB逐字分卷以遵守根体积规矩；API只改工作流和小请求，正文仍终端真pull/commit/push。",
-      "handoff_replace": [
-        {
-          "old": "两本地库在 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none、单main、cone+sparse-index，depth128/1024。共享盘满时用同一公开terminal-publication工作流真clone/pull/commit/push；API仅小请求及状态核查，不冒称pull。run46556553925六篇、46557618125八篇成功；46559782118推前六后H大小中止，46559956392于02:18:29补最后p²辛平面026ae605。02:27两本地真pull均恢复成功，四README未变。不同稿全保留，只清逐字同可重建副本。",
-          "new": "两本地库在 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private}，blob:none/单main/cone+sparse-index，depth128/1024。执行端恢复时02:39已逐推84篇至ec0ec981，随后再次离线；原公开终端run46565603785于03:03:37逐推完整Hilbert判据、二阶整差、第三惯性界，最后eb067a84。此前各run及失败后成功重推全保旧档。API仅小请求及状态核查，不冒称pull；正文仍真实终端两库pull并逐条commit/push。只清逐字同可重建副本，所有不同稿保留。"
-        }
-      ]
+      "id": "canonical-unramified-logarithmic-label",
+      "path": "results/R1082-a-canonical-arbitrarily-deep-unramified-anticyclotomic-label-on-the-moving-frobenius-packets.md",
+      "blob": "4cb3c3269082137a8d458c7436026116b206eeb4",
+      "message": "Construct arbitrarily deep canonical unramified anticyclotomic labels on the original moving packets",
+      "summary": "每p及k有≫p^(p^k/2)原137属最大CM域，χlog(a)=L(α)/m modZp是真完整类群特征，χlog(pβ)=2L₀(2B)/p^k阶恰p^k。ring-class整扩张给反圆分塔前e≥k层处处未分歧及指定非零d_K；未给椭圆首迹非零。",
+      "log": "根核正B唯一K、非Teich余类计数、两根unit部互逆和误差p^(p^k−1−k)，全ideal代表/幂/符号独立。完整split local ratio exact sequence的torsion-free quotient及Hilbert交深度自证；亲读BHW §§2–3，明定原文为ramified p=3类比。固定全Hall与其它p-primary因子始终保留。"
+    },
+    {
+      "id": "classical-gaussian-integral-toric-first-digit",
+      "path": "results/R1082-one-classical-gaussian-eigenform-reads-the-complete-logarithmic-hilbert-derivative-mod-p-squared.md",
+      "blob": "5b7a2c01a474916e88e3d16fb053b302fdc8dbf3",
+      "message": "Identify the original logarithmic Hilbert derivative with one classical Gaussian toric period modulo p squared",
+      "summary": "真unramified algebraic Λ_w与单一level32 Gaussian新形式f₂w给完整toric period P_w∈pO，P_w/p modp=Σγ d_K U_+；原双旗donor为4b倍。全部class、Hasse-one transported frame与主ideal尺度相消均保留；估值一仍待。",
+      "log": "根核w=(p²−1)p^e的真正algebraic Hecke字符、ψ奇次方保持导子32及trivial nebentype、每个Gaussian generator的modp² inverse q系数；亲读BP integral Th3.17(ii)/预印Th3.22(ii)与torsion精确零关系。两次flat q-exp principle及Hasse幂p整除付全CM点。补i(β)unit时connected prime为bar(pβ)的逆Artin校准；引作者PDF。"
+    },
+    {
+      "id": "split-dyadic-two-selftwist-source-classification",
+      "path": "results/R1082-the-split-dyadic-conductor-and-both-gaussian-quadratic-twists.md",
+      "blob": "dfb52c6962b95b85a604069fd8afec36b878fbdb",
+      "message": "Classify both dyadic selftwist readings on the fixed original elliptic quotient",
+      "summary": "固定−959与X0(32)，只改2处导子/实际循环32旗、取γ或γχ−4：深a≥3全fiber整消；a≤2全部16旗由真实Q(i)自同构还原，生存Hall读数只差Gaussian单位和augmentation1的整群环单位。没有新独立原q源。",
+      "log": "根全文核split tree端深、两个X0(16)双fiber和两X0(8)四fiber，补逐左右端遍历而不假deck交换。亲读Tian Prop2.1/2.2及B不normalize全adelic U0警告，固定Q(i)几何分量；核H4q=Hq(i)、完整二元Hall fiber、e/k符号、1−(−1)^e c以及1+σ^t单位。原T的全球非挠/高度输入继续，未用局部新解代原全局商。"
+    },
+    {
+      "id": "fixed-weight-complete-gaussian-toric-norm",
+      "path": "results/R1082-a-fixed-weight-gaussian-toric-norm-for-every-unramified-depth.md",
+      "blob": "b855cd6f56cba50aaf88183b3a49779aa1d38f5a",
+      "message": "Read the same full genus moment from a fixed-weight complete Eisenstein toric norm",
+      "summary": "固定p只用weight p²−1、level32的一张真新形式，全部e和移动K共用；Eisenstein v=(1+p)^(1/p^e)的所有p^e embeddings给完整未分歧twist periods，N(T)/p modp=−w M_K。故原首迹非零恰当整norm估值1，bad迫p²；此估值未证。",
+      "log": "根核Zp连续binomial幂而非越半径exp、主ideal公式与primitive全循环字符、所有embeddings固定unram CM值、p∈π²和原genus基项0。Eisenstein normπ=p，全部共轭norm的剩余为(−wM)^p^e=−wM，因原全Hall moment经Frob平移零阶消去落Fp；不假扩张Galois、不称其它global coefficient places同估价。"
     }
   ]
 }
