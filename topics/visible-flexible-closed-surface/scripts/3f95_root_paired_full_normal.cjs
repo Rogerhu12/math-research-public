@@ -199,10 +199,18 @@ function make(grids,P,options={}){
 function solve(op,options={}){
  const tolerance=options.tolerance??1e-8,maxIterations=options.maxIterations??240;
  if(!(tolerance>0&&tolerance<1e-4&&maxIterations>=1))throw Error('invalid full-normal tolerance');
- const n=op.unknowns,x=new Float64Array(n),b=op.project(op.rhs),bn=norm(b);
- let r=Float64Array.from(b),z=op.precondition(r),p=Float64Array.from(z),rz=dot(r,z),iterations=0,reason='iteration-limit';
+ const n=op.unknowns,x=options.initialDirection?Float64Array.from(options.initialDirection):new Float64Array(n),b=op.project(op.rhs),bn=norm(b);
+ if(x.length!==n||!x.every(Number.isFinite))throw Error('invalid complete warm direction');
+ const warmEquality=Math.max(0,...op.equalities.map(q=>Math.abs(dot(q,x))/Math.max(norm(q)*norm(x),1e-300)));
+ if(warmEquality>tolerance)throw Error('warm direction violates an original material equality');
+ let r;
+ if(options.initialDirection){const a=op.project(op.normalDense?op.normalDense(x):op.normal(x));r=Float64Array.from(b,(v,i)=>v-a[i]);}
+ else r=Float64Array.from(b);
+ const initialRelative=norm(r)/Math.max(bn,1e-300);
+ let z=op.precondition(r),p=Float64Array.from(z),rz=dot(r,z),iterations=0,reason='iteration-limit';
  const history=[bn?norm(r)/bn:0];let minPAP=Infinity,maxPAP=-Infinity;
  if(bn===0)reason='zero-projected-right-hand-side';
+ else if(initialRelative<=tolerance)reason='initial-actual-residual-reached';
  else for(let k=0;k<maxIterations;k++){
   const Ap=op.project(op.normal(p)),pap=dot(p,Ap);
   minPAP=Math.min(minPAP,pap);maxPAP=Math.max(maxPAP,pap);
@@ -221,6 +229,8 @@ function solve(op,options={}){
  const jd=op.apply(x),predicted=Float64Array.from(op.residual,(v,i)=>v+jd[i]);
  return {direction:x,report:{...op.metadata,method:op.metadata.moving_initial_denominator?'complete-moving-initial-Gram-PCG':'complete-fixed-metric-Gram-PCG',
   unknowns:n,iterations,requested_tolerance:tolerance,projected_stationarity:stationarity,
+  warm_start:!!options.initialDirection,warm_source_field:options.initialField??null,
+  initial_projected_stationarity:initialRelative,
   original_dense_stationarity_checked:!!op.normalDense,min_observed_pNp:Number.isFinite(minPAP)?minPAP:null,
   max_observed_pNp:Number.isFinite(maxPAP)?maxPAP:null,
   original_material_equalities_relative:equality,termination:reason,
