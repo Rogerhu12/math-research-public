@@ -12,7 +12,7 @@
 
 ## 执行与恢复
 
-19:19:56公开、19:20:46私库已在 /dev/shm/rank2-native-20261201-1918 完成blob:none/main/cone sparse克隆及真pull，四README未变，QUEUE正确；随后执行端又消失，19:53:10重试仍不可用。264中断补录及全部旧恢复细节保[完整交接](HANDOFF-before-recovery-receipt-20261201-1927.md)，无原生commit/push回执不冒称已推。API19:26恢复后按根8/17逐条小文本发表。19:56:43刷新全部15自有仓库、75状态及17个run完整jobs，42未完，零错误/漏页；未新增CI。持续恢复原生拉取与发表。
+最后成功真实pull仍为19:19:56公开、19:20:46私库（下列读点），其后执行端消失。20:09、20:16再试均无环境；20:19:00已再次提交两库完整partial-clone/pull --rebase命令，但执行端在启动前拒绝 No usable execution environment，未完成本小时真pull。20:20后四README仅API复核未变，QUEUE正确，不冒充终端拉取。完整旧恢复保[HANDOFF-before-hourly-retry-20261201-2020.md](HANDOFF-before-hourly-retry-20261201-2020.md)。19:56:43已覆盖15自有仓库、75状态、17run全部jobs：42未完、零错误/漏页，未新增CI。继续恢复重试，并依根8/17小文本例外逐条发表。
 
 ## 最后成功真实拉取
 
