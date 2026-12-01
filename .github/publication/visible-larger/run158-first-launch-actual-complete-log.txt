@@ -1,0 +1,230 @@
+﻿2026-12-01T06:07:22.9163687Z Current runner version: '2.338.2'
+2026-12-01T06:07:22.9184866Z ##[group]Runner Image Provisioner
+2026-12-01T06:07:22.9185662Z Hosted Compute Agent
+2026-12-01T06:07:22.9186372Z Version: 20261111.635
+2026-12-01T06:07:22.9187024Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T06:07:22.9187640Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T06:07:22.9188200Z Worker ID: {79c34d67-7ed7-4cb1-b413-517f17da8166}
+2026-12-01T06:07:22.9188885Z Region: westus3
+2026-12-01T06:07:22.9189350Z Cloud: Azure
+2026-12-01T06:07:22.9189824Z ##[endgroup]
+2026-12-01T06:07:22.9190996Z ##[group]Operating System
+2026-12-01T06:07:22.9191517Z Ubuntu
+2026-12-01T06:07:22.9192437Z 26.04.1
+2026-12-01T06:07:22.9192881Z LTS
+2026-12-01T06:07:22.9193304Z ##[endgroup]
+2026-12-01T06:07:22.9193825Z ##[group]Runner Image
+2026-12-01T06:07:22.9194329Z Image: ubuntu-26.04
+2026-12-01T06:07:22.9194913Z Version: 20261122.9.1
+2026-12-01T06:07:22.9195949Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T06:07:22.9197536Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T06:07:22.9198339Z ##[endgroup]
+2026-12-01T06:07:22.9199429Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T06:07:22.9201062Z Actions: write
+2026-12-01T06:07:22.9201673Z Contents: read
+2026-12-01T06:07:22.9202151Z Metadata: read
+2026-12-01T06:07:22.9202608Z ##[endgroup]
+2026-12-01T06:07:22.9204754Z Secret source: Actions
+2026-12-01T06:07:22.9205535Z Cache mode: write
+2026-12-01T06:07:22.9206605Z Prepare workflow directory
+2026-12-01T06:07:22.9639621Z Prepare all required actions
+2026-12-01T06:07:22.9696982Z Getting action download info
+2026-12-01T06:07:23.3928314Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-01T06:07:23.4729695Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-01T06:07:23.6718402Z Complete job name: launch
+2026-12-01T06:07:23.7435425Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-01T06:07:23.7437095Z with:
+2026-12-01T06:07:23.7437748Z   ref: ec0d1d3596bfd0b19df258d4d3bc382447ae624f
+2026-12-01T06:07:23.7438604Z   fetch-depth: 1
+2026-12-01T06:07:23.7439226Z   filter: blob:none
+2026-12-01T06:07:23.7439862Z   persist-credentials: false
+2026-12-01T06:07:23.7440553Z   sparse-checkout-cone-mode: false
+2026-12-01T06:07:23.7442785Z   sparse-checkout: /.github/administrative/visible-larger-run158/run158_first_launch.py
+/.github/administrative/visible-larger-run158/run158-first-launch-request.json
+/.github/workflows/visible-larger-run158-first-launch.yml
+2026-12-01T06:07:23.7445305Z   repository: Rogerhu12/math-research-public
+2026-12-01T06:07:23.7450983Z   token: ***
+2026-12-01T06:07:23.7451650Z   ssh-strict: true
+2026-12-01T06:07:23.7452269Z   ssh-user: git
+2026-12-01T06:07:23.7452759Z   clean: true
+2026-12-01T06:07:23.7453188Z   fetch-tags: false
+2026-12-01T06:07:23.7453669Z   show-progress: true
+2026-12-01T06:07:23.7454100Z   lfs: false
+2026-12-01T06:07:23.7454482Z   submodules: false
+2026-12-01T06:07:23.7454901Z   set-safe-directory: true
+2026-12-01T06:07:23.7455357Z   allow-unsafe-pr-checkout: false
+2026-12-01T06:07:23.7456385Z env:
+2026-12-01T06:07:23.7459454Z   GH_TOKEN: ***
+2026-12-01T06:07:23.7459881Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-01T06:07:23.7460337Z ##[endgroup]
+2026-12-01T06:07:23.9980185Z Syncing repository: Rogerhu12/math-research-public
+2026-12-01T06:07:23.9982617Z ##[group]Getting Git version info
+2026-12-01T06:07:23.9983398Z Working directory is '/home/runner/work/math-research-public/math-research-public'
+2026-12-01T06:07:23.9984852Z [command]/usr/bin/git version
+2026-12-01T06:07:24.0020394Z git version 2.56.1
+2026-12-01T06:07:24.0047383Z ##[endgroup]
+2026-12-01T06:07:24.0062878Z Temporarily overriding HOME='/home/runner/work/_temp/ed5535e7-7566-472c-b7e3-587ebd4e8768' before making global git config changes
+2026-12-01T06:07:24.0065496Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T06:07:24.0068955Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/math-research-public/math-research-public
+2026-12-01T06:07:24.0180198Z Deleting the contents of '/home/runner/work/math-research-public/math-research-public'
+2026-12-01T06:07:24.0192113Z ##[group]Initializing the repository
+2026-12-01T06:07:24.0195446Z [command]/usr/bin/git init /home/runner/work/math-research-public/math-research-public
+2026-12-01T06:07:24.0301017Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T06:07:24.0302246Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T06:07:24.0303071Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T06:07:24.0303723Z hint: call:
+2026-12-01T06:07:24.0304082Z hint:
+2026-12-01T06:07:24.0304577Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T06:07:24.0305197Z hint:
+2026-12-01T06:07:24.0305770Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T06:07:24.0307265Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T06:07:24.0308325Z hint:
+2026-12-01T06:07:24.0308926Z hint: 	git branch -m <name>
+2026-12-01T06:07:24.0309597Z hint:
+2026-12-01T06:07:24.0310540Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T06:07:24.0312190Z Initialized empty Git repository in /home/runner/work/math-research-public/math-research-public/.git/
+2026-12-01T06:07:24.0319588Z [command]/usr/bin/git remote add origin https://github.com/Rogerhu12/math-research-public
+2026-12-01T06:07:24.0375248Z ##[endgroup]
+2026-12-01T06:07:24.0376339Z ##[group]Disabling automatic garbage collection
+2026-12-01T06:07:24.0387020Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T06:07:24.0421986Z ##[endgroup]
+2026-12-01T06:07:24.0423013Z ##[group]Setting up auth
+2026-12-01T06:07:24.0428431Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T06:07:24.0472510Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T06:07:24.0890424Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T06:07:24.0920016Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T06:07:24.1196465Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T06:07:24.1226946Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T06:07:24.1469319Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T06:07:24.1505536Z ##[endgroup]
+2026-12-01T06:07:24.1506847Z ##[group]Fetching the repository
+2026-12-01T06:07:24.1514646Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin ec0d1d3596bfd0b19df258d4d3bc382447ae624f
+2026-12-01T06:07:25.1021430Z From https://github.com/Rogerhu12/math-research-public
+2026-12-01T06:07:25.1023483Z  * branch            ec0d1d3596bfd0b19df258d4d3bc382447ae624f -> FETCH_HEAD
+2026-12-01T06:07:25.1027581Z ##[endgroup]
+2026-12-01T06:07:25.1028853Z ##[group]Determining the checkout info
+2026-12-01T06:07:25.1029927Z ##[endgroup]
+2026-12-01T06:07:25.1030889Z ##[group]Setting up sparse checkout
+2026-12-01T06:07:25.1033456Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-01T06:07:25.1066551Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-01T06:07:25.1088723Z .git/info/sparse-checkout
+2026-12-01T06:07:25.1097294Z ##[endgroup]
+2026-12-01T06:07:25.1098909Z ##[group]Checking out the ref
+2026-12-01T06:07:25.1101206Z [command]/usr/bin/git checkout --progress --force ec0d1d3596bfd0b19df258d4d3bc382447ae624f
+2026-12-01T06:07:25.5605974Z Note: switching to 'ec0d1d3596bfd0b19df258d4d3bc382447ae624f'.
+2026-12-01T06:07:25.5606624Z 
+2026-12-01T06:07:25.5607187Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-01T06:07:25.5608023Z changes and commit them, and you can discard any commits you make in this
+2026-12-01T06:07:25.5617016Z state without impacting any branches by switching back to a branch.
+2026-12-01T06:07:25.5617644Z 
+2026-12-01T06:07:25.5618236Z If you want to create a new branch to retain commits you create, you may
+2026-12-01T06:07:25.5618909Z do so (now or later) by using -c with the switch command. Example:
+2026-12-01T06:07:25.5619247Z 
+2026-12-01T06:07:25.5619399Z   git switch -c <new-branch-name>
+2026-12-01T06:07:25.5619654Z 
+2026-12-01T06:07:25.5619890Z Or undo this operation with:
+2026-12-01T06:07:25.5620153Z 
+2026-12-01T06:07:25.5620276Z   git switch -
+2026-12-01T06:07:25.5620444Z 
+2026-12-01T06:07:25.5620697Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-01T06:07:25.5621093Z 
+2026-12-01T06:07:25.5621496Z HEAD is now at ec0d1d3 Start the complete original Run158 twelve-branch design from verified immutable inputs
+2026-12-01T06:07:25.5628657Z ##[endgroup]
+2026-12-01T06:07:25.5674422Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T06:07:25.5697259Z ec0d1d3596bfd0b19df258d4d3bc382447ae624f
+2026-12-01T06:07:25.5708410Z ##[group]Removing auth
+2026-12-01T06:07:25.5709887Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T06:07:25.5738536Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T06:07:25.6115424Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T06:07:25.6141324Z http.https://github.com/.extraheader
+2026-12-01T06:07:25.6147179Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T06:07:25.6176820Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T06:07:25.6534454Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T06:07:25.6562588Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T06:07:25.6920627Z ##[endgroup]
+2026-12-01T06:07:25.7123673Z ##[group]Run python3 .github/administrative/visible-larger-run158/run158_first_launch.py prepare --request .github/administrative/visible-larger-run158/run158-first-launch-request.json --out run158-first-launch
+2026-12-01T06:07:25.7124906Z [36;1mpython3 .github/administrative/visible-larger-run158/run158_first_launch.py prepare --request .github/administrative/visible-larger-run158/run158-first-launch-request.json --out run158-first-launch[0m
+2026-12-01T06:07:25.7158367Z shell: /usr/bin/bash -e {0}
+2026-12-01T06:07:25.7158593Z env:
+2026-12-01T06:07:25.7160649Z   GH_TOKEN: ***
+2026-12-01T06:07:25.7160858Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-01T06:07:25.7161097Z ##[endgroup]
+2026-12-01T06:07:35.1576308Z {"event": "complete_original_first_launch_prepared", "intent_sha256": "fde746ab71b0a3fdfac345e74b67ec3eec78c48d8dac6b174a10b9516fff5a03", "actual_main": "35c9554220819b8c0ccce372abff05b48d20b669", "science_executed": false}
+2026-12-01T06:07:35.1810711Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-01T06:07:35.1811040Z with:
+2026-12-01T06:07:35.1811239Z   name: run158-first-launch-intent-46588007737
+2026-12-01T06:07:35.1811516Z   path: run158-first-launch/first-launch-intent.json
+2026-12-01T06:07:35.1811921Z   if-no-files-found: error
+2026-12-01T06:07:35.1812119Z   retention-days: 90
+2026-12-01T06:07:35.1812305Z   compression-level: 6
+2026-12-01T06:07:35.1812487Z   overwrite: false
+2026-12-01T06:07:35.1812670Z   include-hidden-files: false
+2026-12-01T06:07:35.1812869Z env:
+2026-12-01T06:07:35.1814838Z   GH_TOKEN: ***
+2026-12-01T06:07:35.1815041Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-01T06:07:35.1815257Z ##[endgroup]
+2026-12-01T06:07:35.3212953Z (node:2617) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T06:07:35.3213651Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T06:07:35.3251261Z With the provided path, there will be 1 file uploaded
+2026-12-01T06:07:35.3267156Z Artifact name is valid!
+2026-12-01T06:07:35.3267387Z Root directory input is valid!
+2026-12-01T06:07:35.6729260Z Beginning upload of artifact content to blob storage
+2026-12-01T06:07:35.6896414Z (node:2617) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T06:07:35.8952411Z Uploaded bytes 1225
+2026-12-01T06:07:35.9538608Z Finished uploading artifact content to blob storage!
+2026-12-01T06:07:35.9539729Z SHA256 digest of uploaded artifact zip is 4f77265c843c8e628754e5d49f71611c210a505ec800da03ee8d8f85d57c2490
+2026-12-01T06:07:35.9543733Z Finalizing artifact upload
+2026-12-01T06:07:36.3107423Z Artifact run158-first-launch-intent-46588007737.zip successfully finalized. Artifact ID 15458361101
+2026-12-01T06:07:36.3108417Z Artifact run158-first-launch-intent-46588007737 has been successfully uploaded! Final size is 1225 bytes. Artifact ID is 15458361101
+2026-12-01T06:07:36.3109207Z Artifact download URL: https://github.com/Rogerhu12/math-research-public/actions/runs/46588007737/artifacts/15458361101
+2026-12-01T06:07:36.3249553Z ##[group]Run python3 .github/administrative/visible-larger-run158/run158_first_launch.py dispatch --request .github/administrative/visible-larger-run158/run158-first-launch-request.json --out run158-first-launch
+2026-12-01T06:07:36.3250701Z [36;1mpython3 .github/administrative/visible-larger-run158/run158_first_launch.py dispatch --request .github/administrative/visible-larger-run158/run158-first-launch-request.json --out run158-first-launch[0m
+2026-12-01T06:07:36.3279557Z shell: /usr/bin/bash -e {0}
+2026-12-01T06:07:36.3279780Z env:
+2026-12-01T06:07:36.3281921Z   GH_TOKEN: ***
+2026-12-01T06:07:36.3282132Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-01T06:07:36.3282521Z   RUN158_PREPARED_INTENT_SHA256: fde746ab71b0a3fdfac345e74b67ec3eec78c48d8dac6b174a10b9516fff5a03
+2026-12-01T06:07:36.3282925Z   RUN158_LAUNCH_INTENT_ARTIFACT_ID: 15458361101
+2026-12-01T06:07:36.3283170Z ##[endgroup]
+2026-12-01T06:07:40.1426215Z {"attempted_utc": "2026-12-01T06:07:38.546120+00:00", "actual_intent_artifact": {"id": 15458361101, "node_id": "MDg6QXJ0aWZhY3QxNTQ1ODM2MTEwMQ==", "name": "run158-first-launch-intent-46588007737", "size_in_bytes": 1225, "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15458361101", "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15458361101/zip", "expired": false, "digest": "sha256:4f77265c843c8e628754e5d49f71611c210a505ec800da03ee8d8f85d57c2490", "created_at": "2026-12-01T06:07:36Z", "updated_at": "2026-12-01T06:07:36Z", "expires_at": "2027-03-01T06:07:19Z", "workflow_run": {"id": 46588007737, "repository_id": 1457408986, "head_repository_id": 1457408986, "head_branch": "visible-larger-run158-launch", "head_sha": "ec0d1d3596bfd0b19df258d4d3bc382447ae624f"}}, "inputs": {"admin_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575", "parent_attempt": "1", "parent_phase": "", "parent_run": "", "phase": "design", "root_run": "", "source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575"}, "actual_live_control_ref": "visible-larger-run158-control", "actual_main_at_dispatch": "35c9554220819b8c0ccce372abff05b48d20b669", "actual_launcher_run": "46588007737", "science_started_claimed": false, "returned_utc": "2026-12-01T06:07:40.141510+00:00", "actual_cli_command": ["gh", "workflow", "run", "visible-larger-run158-spindle-cores.yml", "--repo", "Rogerhu12/math-research-public", "--ref", "visible-larger-run158-control", "--json"], "returncode": 0, "actual_stdout": "https://github.com/Rogerhu12/math-research-public/actions/runs/46588052099\n", "actual_stderr": "", "dispatch_accepted": true, "actual_returned_run_urls": ["https://github.com/Rogerhu12/math-research-public/actions/runs/46588052099"], "interpretation": "CLI acceptance and any actually returned run URL are retained. No child PID or completed scientific result is invented."}
+2026-12-01T06:07:40.1554192Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-01T06:07:40.1554527Z with:
+2026-12-01T06:07:40.1554737Z   name: run158-first-launch-receipt-46588007737-1
+2026-12-01T06:07:40.1555016Z   path: run158-first-launch/
+2026-12-01T06:07:40.1555227Z   if-no-files-found: warn
+2026-12-01T06:07:40.1555434Z   retention-days: 90
+2026-12-01T06:07:40.1555620Z   compression-level: 6
+2026-12-01T06:07:40.1555808Z   overwrite: false
+2026-12-01T06:07:40.1555993Z   include-hidden-files: false
+2026-12-01T06:07:40.1556395Z env:
+2026-12-01T06:07:40.1558324Z   GH_TOKEN: ***
+2026-12-01T06:07:40.1558533Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-01T06:07:40.1558757Z ##[endgroup]
+2026-12-01T06:07:40.2920198Z (node:2789) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T06:07:40.2920906Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T06:07:40.2986451Z With the provided path, there will be 5 files uploaded
+2026-12-01T06:07:40.2987103Z Artifact name is valid!
+2026-12-01T06:07:40.2987402Z Root directory input is valid!
+2026-12-01T06:07:40.6489268Z Beginning upload of artifact content to blob storage
+2026-12-01T06:07:40.6701363Z (node:2789) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T06:07:40.8673631Z Uploaded bytes 6084
+2026-12-01T06:07:40.9283541Z Finished uploading artifact content to blob storage!
+2026-12-01T06:07:40.9284284Z SHA256 digest of uploaded artifact zip is 13e3c33251ca0077f084a80f2bf35c097781cc3d60505a57394856772fb4a54a
+2026-12-01T06:07:40.9285810Z Finalizing artifact upload
+2026-12-01T06:07:41.3169692Z Artifact run158-first-launch-receipt-46588007737-1.zip successfully finalized. Artifact ID 15458815085
+2026-12-01T06:07:41.3177308Z Artifact run158-first-launch-receipt-46588007737-1 has been successfully uploaded! Final size is 6084 bytes. Artifact ID is 15458815085
+2026-12-01T06:07:41.3178655Z Artifact download URL: https://github.com/Rogerhu12/math-research-public/actions/runs/46588007737/artifacts/15458815085
+2026-12-01T06:07:41.3343367Z Post job cleanup.
+2026-12-01T06:07:41.4026897Z [command]/usr/bin/git version
+2026-12-01T06:07:41.4093661Z git version 2.56.1
+2026-12-01T06:07:41.4124390Z Temporarily overriding HOME='/home/runner/work/_temp/f324cea1-3b86-4459-9d38-8d3ccd6fdc8d' before making global git config changes
+2026-12-01T06:07:41.4125408Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T06:07:41.4129127Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/math-research-public/math-research-public
+2026-12-01T06:07:41.4164434Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T06:07:41.4198572Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T06:07:41.4647660Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T06:07:41.4692888Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T06:07:41.5111102Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T06:07:41.5147701Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T06:07:41.5637470Z Cleaning up orphan processes
+2026-12-01T06:07:41.6013817Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
