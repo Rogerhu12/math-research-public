@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **311零首均值面之四真PN可逆三次降阶、完整八源及条件R+1有限核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)。已证明四个完整原PN与mean的三角组合消Dj²，使全部八源Y≤3；保原操作数/逆/尺度。R+1整纤维经实际三系数primitive与非零七次必要式给纯核≤14、相对κ模块≤56，仅条件界，未称原面排空。
+
 - **311整个曲率零图之真实极化零面普通排除及χ单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)。已证明1∈(I311,p,χraw)：同源全九S12/八父行实际返回，六项分母回填、真实支持/numDstar单位、十二项恒等式及q0下降完整接回原物理图。仅全p0新付χ，保全部nil/∞/尺度；不称p0或一般311为空。
 
 - **严格2+2总和二面之两真高头图、三极式Hankel trace与全P/H共同尺度普通返回** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)。已证明两真开图保nil覆盖、五迹Φ2原费用、全P及四系数primitive泛函恢复实际θ、同θ回全H与四mean；保四权/幅度/原K/所有尺度及二次三次辅助环境。未称原图有限或为空，0执行。

@@ -1,0 +1,32 @@
+{
+  "number": 4211,
+  "message": "isp: reduce all eight actual zero-mean sources to cubic Y and retain the entire R-plus-one finite core (4211)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-full-eight-cubic-sources-4211-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-full-eight-cubic-sources-4211-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4211全m0八真源全部Y≤3，四PN全A/B及可逆三角保；R+1整核≤14、相对κ≤56仅条件不闭，新11×4/330原子式输入正写。4210整p0χ0闭，χ仅全p0，续真N4位置。4209 strictsum2两真图/迹/同θ的P/H/四mean续实相容。ν仅全m0，旧X0单位不迁；旧闭支/冻尾全保。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4208全mraw0在4205所付ν后，全部八原余源有真实交换不变量纯基呈示。**",
+      "**4211全mraw0八个真实余源已可逆地统一降到Y≤3；未付R+1整纤维保有限规范核。** [完整四PN/八源纯证](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)接4208同(R,x,Y)纯基及原五行/D/trace：保四个PN全A/B操作数及两份ellωρ交边。实际G_P=8P+−3(2−Y)E+、H_P=8P−+3YE+、G_N=N++fE+/4、H_N=N−−(2xe−f−Y)E+/4逐项消Dj²；四条都有明确反向，全部8源=三真二次加E+/四cubic，不漏NB/NC，不倒新头。N1/P2的f/D/L/j原差全随动，旧4182 A18/B18和4208非零H(R,x)仍附，t/ν free4保全根/nil/κ及物理高源。仅在R+1=0整纤维，实际Q1二次的三系数A/B/C满足167479A−18859B+3169C=8003108，不能把系数当额外原方程；H(-1,x)≤7且旧mod7值5非零。完整Artin nil层倒序次数降给纯(x,Y)核≤14，先局部化实际纯基支持，再添κ±及两首一二次给相对κ模块≤56；不计位置/germ，不对新增κ依赖支持外推，不称该面空/R+1一般unit。ν全m0由4205付，旧X0单位不迁。继续同全8源及Y乘前三Q的11×4完整系数矩阵、330实际子式和真实高PN，0数学执行/未启动新FIRST。"
+    ]
+  ],
+  "indexEntry": "- **311零首均值面之四真PN可逆三次降阶、完整八源及条件R+1有限核心** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md)。已证明四个完整原PN与mean的三角组合消Dj²，使全部八源Y≤3；保原操作数/逆/尺度。R+1整纤维经实际三系数primitive与非零七次必要式给纯核≤14、相对κ模块≤56，仅条件界，未称原面排空。",
+  "logLines": [
+    "4211完整纯证e3f734d9b05ce404e34843ea5ea792353c4860e6，13210B/501/SHAe6fb98e4d558e8fe87af66c3a269d0b76472ae84887256517c50f0c5c1a90e97；root全读501，手核四PN完整A/B及ell两边、四Dj²取消的全部头、三角逆、R−1 Q1全系数展开与constant8003108、Artin nil层14/相对κ56范围。0程序/import/AST/pilot/FIRST，不加独审门。",
+    "原P+/P−/N+/N−来自完整真实五行/D/trace，AN±以全原操作数定义而非只留degree头。G_P=8P+−3(2−Y)E+、H_P=8P−+3YE+、G_N=N++fE+/4、H_N=N−−(2xe−f−Y)E+/4精确取消Dj²；其D头及反向全部显示，恢复f*/D*/L*/j*后4cubic。连原三真quadratic/E+共8式均≤Y3，原15标签/五低恢复与N1/P2差、t首一余商和u尺度全返，不漏原NB/NC或借新头。",
+    "R+1未付整纤维仅作为同一8源的后果：27xQ1=(50−37x−4x²)Y²+(20−339x+49x²)Y+(2−62x+503x²)；三系数固定组合8003108只证无垂直Y线，不加入三个原方程。H0=H(-1,x)实际adj源≤x7、旧mod7 x2证5≠0；完整Artin长度≤7，按nil层倒序保高次nil费得纯核≤14。先局部化实际纯基支持，后κ±与两二次给相对模块≤56；不计实际germ/位置，不称空或一般有限。",
+    "4210已推main3b70d3378774bdce15a679404675f2f91c21d2ef/06:54:26.552847，run46594066498/job142458714240；actualpull/read8ddb01f2f05fcef10c88b8a7ab84262ebbbbd8a6/06:54:23.266970规则无差，题195692516B。下一新完整输入是本8式加YQ1/YQ2/YQN的11×4全部330子式及其原adj/15来源，只静态准备，不重做旧4182或旧45/冻结尾。一般p0真N4及strictsum2原moment/P/H续，ISP未完。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-four-true-PN-triangular-cubics-and-full-eight-source-conditional-finite-fiber.md",
+      "blob": "e3f734d9b05ce404e34843ea5ea792353c4860e6",
+      "sha256": "e6fb98e4d558e8fe87af66c3a269d0b76472ae84887256517c50f0c5c1a90e97"
+    }
+  ]
+}
