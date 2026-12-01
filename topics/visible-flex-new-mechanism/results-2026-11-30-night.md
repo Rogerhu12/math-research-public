@@ -49,3 +49,5 @@
 - [旋转材料微分的整球真位置与全连续误差](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)：C² Hodge恢复、常数1的一二导核界、全Gram/曲率/两号法球充分条件、单纬curl定量障碍。
 
 - [正交真平盘的完整厚闭族与双极障碍](results/R935-a-thick-rounded-sphere-with-perpendicular-planar-material-disks.md)：全reach/大材料幅/正像差已证；新同g未成，零种η>.6，首轮35大空间实体继续。
+
+- [正纬钟与真实26新增空间更新](results/R935-an-angular-registration-and-twenty-six-spatial-changes-on-the-retained-rounded-profile.md)：同f2ee独立至36，仍有真实纬长亏和曲率/球缺口，不与斜中段46合步。

@@ -22,7 +22,7 @@
 - [独立帽轴和材料滑移](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)与[两帽圈刚体商](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)：旧(2.1r,1.1r,.6r)盒放不下当前800b腰；只用实际同材弦/两O3，真实D和全reach另求。旧H/宏值不冒新δmat，环带像固定时δE可能仅小标幅。
 - [自由终姿六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)和[两真实Gauss体组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)：真有限原函数与端矩/材料反图同读，不能用理想率代实际Gram，完整两翼帽缝和旧坏对仍保。
 
-新f2ee圆弧材料与旧800b分开；H37真10后的斜中段46/正纬钟支各自续，G不随修形重置。H40双环已测窗口无反转，仅说明该测试未排材料。
+新f2ee圆弧材料与旧800b分开；H37真10后的斜中段46与正纬钟36各自续，后者1纯钟+26空间、独η.990521/κτ13.4563，真实纬长仍亏−.8029473；G不随修形重置。H40双环已测窗口无反转，仅说明该测试未排材料。
 
 [新H41正交硬盘完整厚族](results/R935-a-thick-rounded-sphere-with-perpendicular-planar-material-disks.md)已同时给全reach≥.30、D0<2.669、δmat>.3D0和δE>0，完整共同g仍未得。新双极必要式迫零种η>.6及明确邻域η>51/1301；继续大空间改形，不能只优化旧小邻域。7源首轮35真大形/9极路/全XYZ，原粗D与支持差不做人为硬限制。选定后的同g必须固定，当前原g/f2ee不混，所有修后几何另证。
 
