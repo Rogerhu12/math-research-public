@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-09:20:48原生仍无可用执行环境；09:25全账户扫描已枚举至少21未完jobs（run计数同期变动），未追加CI。最近真实两库pull在下节。小时拉取受执行端与容量双阻，按根8/17依Contents仅发表小文本，API不冒充pull/rebase；每条正文与H/open/results/log/index都独立写回main，四README API哈希及QUEUE持续复核。环境或容量恢复即补真双pull与终端推送；不停止数学工作。
+09:42:54原生仍无可用执行环境；09:45:12全账户扫描26未完jobs、无读取错误，未追加CI。最近真实两库pull在下节。小时拉取受执行端与容量双阻，按根8/17依Contents仅发表小文本，API不冒充pull/rebase；每条正文与H/open/results/log/index都独立写回main，四README API哈希及QUEUE持续复核。环境或容量恢复即补真双pull与终端推送；不停止数学工作。
 
 ## 最后成功真实拉取
 
@@ -36,7 +36,7 @@
 
 固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。原split另有单一H四次Katz全角精确式B0Kq=K0UqAq²，Uq=(5/q)乘真实Fricke/Artin单位（固定惰5质量已勘正，旧15/(2q)不再用）；原γ父属零及两删q Euler消净范数项。另原split壳真Gaussian共轭J=(3i+j)/4的四次角首项−2d7²可joint取单位，完整两新轴及其他所有角仍保，未付全角收缩。usual bad迫Aq∈X²O[C]，故B0Kq模(pa,X³)零。另已证真实固定K0≠0；raw周期、A⊗OF及2/7次isogeny全核，中心二矩归一后与原首矩平方同余pa，费用c_p=vK0−vB0固定。垂直变量另给精确pa倍范数余项；固定Pr的μ=0已核，可先局部化选平方根再回整格，完整恢复所有原角系数模pa，但不提供所需q非零。KS母原边界g=1/(tσs)，modp精确(1,p) Mellin槽；任意b可整有限Fourier换真低critical(2,1)输入，该全q槽非零仍欠。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
 
-新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。指定原Wγ/此完整读数非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。
+新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。同一完整HT母的参考及γ两行已核，参考中心二矩估值c_p≥0；坏条件下真实两属陪集均此估值并相等至a+c_p。指定原Wγ/两陪集之差非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。
 
 ## E389 与其他原门
 
@@ -44,8 +44,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-same-identity-gaussian-second-angle-transfer-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-two-genus-rows-same-quartic-mother-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[same-identity-gaussian-second-angle-transfer](results/R1082-moving-the-full-second-angular-coefficient-from-the-heegner-plane-to-the-gaussian-plane.md)：原identity二阶可无损换到Gaussian角（恰负号）；全系数输入=∂⁻¹F2,η⁻¹^[p] modpe，137/两32不换。四Gaussian Euler只作参数因子化，SS全局非零仍欠。 正文46eaf91b61c6586d57488105413bd0a26cda142f；执行端不可用期间依根8/17以Contents小文本发表。
+[two-genus-rows-same-quartic-mother](results/R1082-the-two-genus-rows-of-one-quartic-katz-measure-at-the-doubly-inert-ring-prime.md)：同一HT母的参考/γ两行已全模数比较：参考二矩估值c_p≥0，坏条件下两真实属陪集均该估值且mod(p^(a+c_p))相等；原差仍欠非零。 正文e859010640118d0605779d37ffae0f87ed31c9ed；执行端不可用期间依根8/17以Contents小文本发表。
