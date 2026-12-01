@@ -38,7 +38,7 @@
 
 新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。同一完整HT母的参考及γ两行已核，c_p=0给参考中心二矩单位；坏条件下真实两属陪集均为单位且同余modpa。指定原Wγ/两陪集之差非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。导28固定ξ的中心L已严格非零，同一有理nrd=q元可把双邻全标记送回GU+；该表示存在性不代原值非零。双q真Weil变换已逐所有z对归一Whittaker：紧模型N与Jacquet N/q恰抵消；原全局marked评值仍欠。移动Gaussian Cartan线已定整格，cη=m/((1−ε)(1−ε⁻¹))；原始对偶读真newvector两端digit差，经典Shimizu像保qN尺度；同双球相对两Cartan的moving平方估值4/φ(p^a)，单幅度2/φ，全局137/∞相位未擅消。真实curve的新旧同余已给每个η本原Cartan形式在max-CM参考包值单位；全目标包modp值恰原导数，仍欠非零。
 
-新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。原完整双星的四种p普通方向已全局核为Hσ=E1E2H，Ei整群环单位且二阶只乘增广单位；同Ω/原137双32及两primitive L不变。跨CM型Katz和目标非零仍未付。
+新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。原完整双星的四种p普通方向已全局核为Hσ=E1E2H，Ei整群环单位且二阶只乘增广单位；同Ω/原137双32及两primitive L不变。跨CM型Katz和目标非零仍未付。Gaussian p处可另完全split；同q联合检测E7/E959实际点，完整critical单阵列的首矩各有固定估值sD−tD≥0，tame p商不可提前丢弃。
 
 ## E389 与其他原门
 
@@ -46,8 +46,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-critical-gaussian-katz-row-identically-zero-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-two-actual-gaussian-katz-first-moments-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[critical-gaussian-katz-row-identically-zero](results/R1082-the-critical-gaussian-katz-row-vanishes-at-every-angle-after-the-plane-swap.md)：交换后的critical Gaussian型在两genus所有真实角均被根号迫零，不能代原K型noncritical阵列；须真实normal derivative或另一个原类输入。 正文3e2969e39135b09cfb9a4cd2c9f6580d33ee2233；执行端不可用期间依根8/17以Contents小文本发表。
+[two-actual-gaussian-katz-first-moments](results/R1082-two-simultaneous-gaussian-katz-first-moments-on-the-complete-double-inert-circle.md)：同q两Gaussian实际critical首矩赋值sD−tD固定；保完整tame p商及原Robert −132，native FS与PT无q分母。深度足够给E7/E959共同非零角；原E137未闭。 正文fdb9964b82df6342fc2170910ac800fec31d98c3；执行端不可用期间依根8/17以Contents小文本发表。
