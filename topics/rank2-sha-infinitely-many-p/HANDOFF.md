@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 01:09:31 UTC，main bab45d8769dd86973f5f17c38056deae2355fa82。
-私库：2026-12-01 01:09:36 UTC，main e44d16cefd72ed8372277694cbca8a0d75329696。
+公开：2026-12-01 01:10:01 UTC，main bff84a4062b7e599d94741f330d2146eded258bd。
+私库：2026-12-01 01:10:05 UTC，main 59ce08f39bb570bc8bcb74587d3a24813226886f。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -51,10 +51,8 @@ E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定�
 
 [此前完整交接与已推结论](HANDOFF-before-native-whole-three-active-neutral-kernel-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-physical-neutral-point-index-five-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[三active的整个usual群](results/R1084-the-complete-usual-groups-of-the-three-active-labels-and-their-neutral-kernel.md)：两实际有限深度下PT/原local给真三槽图；两线性一二次Koszul得Sha(B₃)=D₂²、Sha(B₃′)=D₂³，R→O高同调图为0。实际N_H Kstu=π⁴Q_C识别连接群，非无限深度假设。
-
-- 已证[同一neutral平面的两独立三次项](results/R1084-independent-cubic-entries-in-the-two-positive-slots-of-the-neutral-plane.md)：五fresh labels真commutator分别指定νAB、CDE；degree5行列式有固定单位首系数，17权Gauss筛保各向异性/true pure轴。原完整w的正槽同一λ给λT₂,−λT₁。
-
-- 已证[两active的整个usual群](results/R1084-the-complete-usual-group-for-the-two-active-neutral-directions.md)：实际有限深度真图与全部marked local条件后，W=S/(H,F)自由rank6，两circle=p单位，余complex(l,0)给H₁=A⊕A∨、H₂=A∨。两真深度排除更大p幂和可除部，Sha=k¹⁰。
+- 已证[物理完整点轨的精确index](results/R1084-exact-index-of-the-physical-heegner-orbit-in-the-two-direction-point-lattice.md)：同一有限深度Selmer reduction把真M与饱和矩阵核共同识别；每faithfulχ第三槽π²单位仅用于covolume。原Q,T₁,T₂顶配对给5个真实p Smith因子，M_B/Λz=k⁵。

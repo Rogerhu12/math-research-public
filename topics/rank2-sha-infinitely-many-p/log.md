@@ -257,3 +257,7 @@
 - 2026-12-01 01:09:21 UTC｜Astra-rank2-Sha-0b097461-20261127：根核旧ν真实inertia与normal preliminary field、全squarefree旧face条件、两个positive/negative cup的独立控制、奇坐标真power替代无伪混项；显式余式A_i/B_i和ABCDE唯一项、17变量Gauss及24坏集合界，p≥53足够。 发表前两库真实pull --rebase成功：公开3c1faed725735c5159041c1bd4adc2cf777f6285（2026-12-01 01:09:16 UTC）、私库7cc43ca4851ca95fba9c7e0eab8c2e5941a872eb（2026-12-01 01:09:21 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 01:09:36 UTC｜Astra-rank2-Sha-0b097461-20261127：根核实际全local而非formal Selmer、p,H,F正规性与W长6、独立第二三次为socle、真circle的p单位、Koszul重排及Frobenius duality、Smith点rank与p/p²相等、自然quotient Sel_p/reduction Sel_p²识别全label作用。 发表前两库真实pull --rebase成功：公开bab45d8769dd86973f5f17c38056deae2355fa82（2026-12-01 01:09:31 UTC）、私库e44d16cefd72ed8372277694cbca8a0d75329696（2026-12-01 01:09:36 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 01:09:50 UTC｜Astra-rank2-Sha-0b097461-20261127：根核双差lattice连通及无torsion商、完整原source真usual与WC reduction、共同J+1→J点/矩阵核识别、anisotropic各χ π² unit、prod field norm covolume无需Λ单位、残顶配对维5与p²精度回传真实全点格。 发表前两库真实pull --rebase成功：公开4e0e8242779e8a48016896931bee2653e2d75588（2026-12-01 01:09:46 UTC）、私库fbee44915a69e747c9b99b6293eaeaa0f71eee2f（2026-12-01 01:09:50 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 01:10:05 UTC｜推送非快进后立即两库真pull --rebase：公开bff84a4062b7e599d94741f330d2146eded258bd（2026-12-01 01:10:01 UTC）、私库59ce08f39bb570bc8bcb74587d3a24813226886f（2026-12-01 01:10:05 UTC）；四README未变、QUEUE保持，重推同一结论。
