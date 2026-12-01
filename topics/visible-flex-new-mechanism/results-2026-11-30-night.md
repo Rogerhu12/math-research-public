@@ -492,3 +492,5 @@
 - R940B [三材料轴同时精确匹配真首二空间导](results/R940B-three-material-rotation-axes-for-prescribed-first-and-second-spatial-bendings.md)：全6维显逆与统一全材gauge，剩四闭式明确。
 
 - R938 [共同双极点有限位置类的闭面精确刚性](results/R938-rigidity-of-the-eight-control-helical-position-with-a-common-temporal-double-pole.md)：实正长除化双谐，明确保留材变clock与更高谐波出口。
+
+- R935 [材变正分母下的完整自由双分子](results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md)§3–4：修掉固定高次障碍，真实首二阶与全部旧残量可动，严格端含H。

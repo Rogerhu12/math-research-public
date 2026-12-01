@@ -47,3 +47,39 @@ $$
 The entire numerator changes by $h t^{m+1}LdA+h t^{m+1}(1-t)LdB$. Its Bernstein controls are affine in the Cartesian coefficients without linearizing the finite position. One least-squares system uses both conjugate legs, all time cells, both tangent rows and the same physical coefficient arrays. It also uses the original curvature, contact, material-displacement and diameter rows, and measures their finite values after each proposed change. Both positions at the external load-one endpoints can move. The first $m$ Taylor coefficients are retained exactly by the chosen powers. When changing the order in a later iteration the saved position supplies the next Taylor expansion.
 
 The two-unit-axis comparison starts from the common static middle and uses its own material endpoint convention. The free Cayley fit retains the archived two-leg endpoints as its starting field. Both methods share one restoration of the same frozen descriptor and actual polar fields on the three new grids. Their accepted positions, physical diameters and costs are recorded separately. Curvature, reach, the required material motion and the Hausdorff distinction are assessed for each candidate with its own initial image.
+
+## 3. A position with a positive material-dependent time denominator
+
+A fixed finite polynomial path of spatial positions can only give a common metric at every time in an interval if all positive-order coefficient fields have zero material derivative. Indeed the highest nonzero material coefficient contributes its positive semidefinite square alone at the leading time power. Descending in degree gives the assertion. The polynomial parent remains a usable finite trial. A preliminary spatial correction on each of its two real legs uses
+
+$$
+H(n)=\frac{3+n_z}{4},\qquad h=1-3H(n)t(1-t),\qquad Y=B(t,n)+Z(t,n)/h.
+$$
+
+Here $B$ is the complete archived position, $Z$ has free Cartesian coefficients, and $1/2\le H\le1$ gives $h\ge1/4$ throughout $0\le t\le1$. This single expression has smooth spatial derivatives across both poles. At either temporal endpoint $h=1$ and all of its material derivatives vanish. Hence the entire endpoint maps and their two-jets agree with those of $B+Z$ at the corresponding endpoint. Each updated numerator starts in order $m+1$ and retains the selected $m$ physical Taylor coefficients. For the next rotation calculation the true coefficients of $h^{-1}$ satisfy $b_0=1$, $b_{-1}=0$, $b_j=3H(b_{j-1}-b_{j-2})$. Multiplication of their full material two-jets with the actual numerator coefficients reconstructs the successive positions entering section 1.
+
+Let $d$ denote material differentiation and $k=1+|u|^2$. If $N_B=kL(dB-Q(u)dX)$, the complete coframe numerator and its positive denominator are
+
+$$
+\mathcal N=h^2N_B+k(h LdZ-(Ldh)\otimes Z),\qquad \mathcal D=k h^2\ge 1/16 .
+$$
+
+For fixed $u$ each time-cell Bernstein coefficient of $\mathcal N$ is affine in all Cartesian fields of $Z$. Both their position and tangent enter through the $dh$ term. A protected finite proposal uses $t^{m+1}A+t^{m+1}(1-t)B_1$ as numerator changes, retains the actual $Z$ after each accepted change, and divides its material two-jets before calculating curvature and ordered normal balls. The Bernstein control ratios in section 2 apply with the complete $\mathcal D$. On a label with a nonpositive denominator control the absolute numerator bound is multiplied by 16. In this particular representation the endpoint routines may sum the two independently stored coefficient lists after exact conversion. A possible material dependence of the time denominator is therefore present in the actual intermediate positions and vanishes identically at both endpoints.
+
+## 4. Independent complete numerators on the frozen metric
+
+The preceding restricted trial has a further exact obstruction. If its fixed $B$ and adjustable $Z$ have time degree at most seven, division by the quadratic $h$ leaves the sixth and seventh polynomial coefficients of $Y$ unchanged. Exact Gram equality on an open interval extends by clearing the denominator to real time. Since $h$ has no real zero, each material derivative is bounded on that real line. Each positive-degree polynomial coefficient of that derivative must therefore vanish. In particular a nonconstant archived spatial coefficient at degree seven or six rules out exact equality in that restricted family. Preserving a nonzero binary low-order Gram error also prevents it being removed by a higher-order correction.
+
+For the primary search retain $X$ as the fixed middle and take
+$$
+Y(t,n)=X(n)+\frac{A(t,n)+H(n)B(t,n)}{1+H(n)f(t)},\qquad f(t)=-3t+3t^2 .
+$$
+Both numerators are true Cartesian fields with independent controls at every positive power from one through nine; their constants vanish. This gives an exact starting representation of each archived degree-seven displacement $P$ by setting $A=P$, $B=fP$. It also permits deleting every high numerator coefficient including the two new degree-eight and degree-nine contributions. For example, retaining only coefficients one and two gives an entire real-time bounded position with exactly the same middle. The solver compares this bounded proposal with the actual finite parent, retains its coordinates independently, and also changes the first and second spatial rates in the free branch. It can change the third and fifth order residuals. A separate proposal intentionally protects the first five archived Taylor coefficients for a finite test. Exact equality in either finite dictionary still requires all its metric, global position and physical constraints.
+
+For $d$ in a material direction the correction to $h^2dY$ at fixed $X$ is
+$$
+h\,dA-f(dH)\otimes A+hH\,dB+(dH)\otimes B .
+$$
+The last coefficient is one since $h-Hf=1$. Thus each fixed rotation numerator supplies exact affine coframe rows in both complete XYZ numerators, including both position terms. The real first and second material derivatives of the whole field are obtained from the product and quotient rules for that same position. With numerator degree nine and the rotation vector of degree $m$, a common all-time polynomial degree $2m+11$ suffices for the full coframe numerator and its positive denominator. This count includes $h$ times both spatial derivatives and the two value terms. The denominator is still $(1+|u|^2)h^2\ge1/16$.
+
+At load one the two endpoints on the two conjugate legs are evaluated from $X+A(1)+HB(1)$. In the direct full-diameter calculation the two separately archived lists are summed after exact binary-to-rational conversion. The interval enclosure then multiplies the second displacement by $(3+n_z)/4$ on the actual latitude cell. The same position is used for all marked witnesses. An endpoint with a spatially varying $H$ is never identified with a single sum of the old Cartesian coefficients.

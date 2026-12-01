@@ -91,6 +91,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938共同双极精确排除](results/R938-rigidity-of-the-eight-control-helical-position-with-a-common-temporal-double-pole.md)：P(s,p)/(1+s²)²任有限空间分子含八控制/独立三次，若非零宽时间段精确全g，长除和实正最高平方去掉所有非平移高商，余项半角至多二谐，故任闭面/有限拼接链仅刚体。无1e−6gap；原有限档/费用保留，后继真逐材正钟与独立XYZ释放此限制。
 
+- [H89完整自由双分子](results/R935-a-free-finite-Cayley-rotation-from-the-actual-projective-spatial-Taylor-fields.md)§3–4：旧B7+Z7/h2仍固定非平移t7/t6，精确全g被排。主支改Y=X+(A+HB)/h，A/B各1…9次独立且允许首二阶/所有旧残量变；A=P、B=−3t(1−t)P真保起父。完整coframe包含h dA−f dH⊗A+hH dB+dH⊗B；kh²≥1/16，degree2m+11，真端X+A1+HB1独立包。保护首5只有限提案，全g/厚/两幅仍开。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
