@@ -269,3 +269,14 @@ Hardy在两个半区给∫u²/S≤2||u||||u′||，h0≤||A0||∞²+supB0；Youn
 最终driver先保两真实空间支/全D/两O3/held谱曲率球，再作该选定新材L²严格数，不让数值谱任务丢实体。公开cfg恢复官15498889077真6/6和971468407252ns旧静态谱表、官15482456797三原真2/2/3及613678669210ns位移层，旧d全reserved不重跑；新两crossings/最小目标5e−8/29与45degree独立，备用导差和完整误差如实存。当前source就绪，未把队列视作新的科学返回。
 
 根另实读所依赖905c69…的114bit整数Box四则/向外取整，以及003922…ordinary Taylor engine完整递推和尾majorant；新L²基本矩阵的初值(u,u′/k)两列、射影端点区间分式变换、orientation符号更新一致。尾收敛界只在major<leading且r>step成立；未定会缩步或如实返回false。
+
+
+## 2026-12-01 — 真Cubic8接完整混合支持/有号H与可动内扇的共同XYZ
+
+<!-- reviewed-publication-key: r938-the-actual-eight-update-cubic-body-with-joint-inner-depth-mixed-volume-and-signed-curvature -->
+
+根完整读原五科学核2db2/150f/d7a2/3137/7245和新e4ec全核，a5ff相对7245差异、cfg1e621/WF537e全部核。整数支持面的真凸包双向边与面积向量闭合校验给实际模板，源点位置误差用inradius同心收缩为真源凸包体积下界；整数面法混合支持用完整终包向外算。非线性有号总H和13固定材函数矩的Cartesian梯度包含真法向变分及原参考面积权；两格Gauss只是浮cubature，没有虚构1e−6稳定阈值。
+
+新内扇六cube面每胞两三角，全部432正锥覆盖单位球，每锥同一个真实终端伙伴；source/partner都由同一proof.values整层给向外位置，不由sample点代证。1296仿射行将Box导系数与正/负步分拆为安全support下界；depth逐候选重新证，max(0,(depth−443/5000)/2)才增未标像。单独为支撑点加7个实际局部空间列，和原8最坏材点/全外部partners同在真实XYZ；非单独量测运行。
+
+恢复Cubic8官575672B/SHA11aa1de…、q4c991d…、1930715205113ns、原8/48/10及所有14/19/24/6层和138端输入；直接从同g、同τ.097、同physical clock接。真实最坏κ时间.6750247665241869及其余旧峰在新times，全部真实空间控制与有限材全时Bernstein浮读并存。深度步只作提议且最终全谱/曲率/球/真D与两O3材料幅再读；36访1800秒后全部状态/独占费官方保存，不授连续全族。

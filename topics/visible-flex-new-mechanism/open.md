@@ -78,6 +78,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R935 H92同侧新材](results/R935-a-regular-secondary-meridian-inverse-for-the-fifth-work-and-the-physical-endpoint-fields.md)：只读H84已付谱表，按实耦合R/λ+B选择全新d和原C3符号分支；完整径向矩⟨u,f⟩=−K/λ+⟨u,G/(2ρ)⟩后在ker m拟合全部三应变。实际新g两XYZ腿及全W2/W3导界先完成保存，随后对所选binary材/明示(b,d)盒作真L² Sturm计数；采样第五变号不授跨pole或primary连续根。
 
+- R938 [真8的可动内扇/混合支持](scripts/r938_restore_both_whole_helical_endpoint_supports_and_move_the_cartesian_shape_by_the_mixed_volume_gradient.py)：八源d962接官15501626483真实全态；6×6六cube面432锥/1296行逐真源/伙伴区间位置包深度，超初443/5000才正δE。与全空间末1–2段、13有号材H矩和两端混合体积同求；两谱/κ/双序球及严材幅逐候选重读。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
