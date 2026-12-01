@@ -74,3 +74,5 @@ root于2026-12-01T17:52:46.694356+00:00在公共Actions临时partial sparse clon
 - **R1290。** 十波实际负K单支特征在123L/10内离开；不排折返换支，不付glancing全逆/核/共同g。[证明](results/R1290-uniform-finite-escape-of-each-real-negative-curvature-branch-of-the-ten-wave-tube.md)。
 
 - **R1291。** 只改一次初截圈，真两平环/全部6jet/三world矩、全reach≥.317及初g<1.87e−5已付；比较场终纵Gram>1.8，非共同g。[证明](results/R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md)。
+
+<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull dc1789eacdbb645b51bd41460b9c7b3d0594c87c
