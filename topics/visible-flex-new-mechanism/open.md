@@ -85,6 +85,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938近g弱H矩](results/R938-weak-signed-mean-curvature-moments-detect-material-scale-motion-near-a-fixed-sphere-metric.md)：两C²端首形式只C⁰趋同一C¹球面g、主曲率统一界、同固定材dAg的一个全局±号H差弱趋0，则O3材料位移趋0。法场等度连续/Jacobian饱和/弱Codazzi保全球结论，故某有限稠密矩字典检测宏幅；m,c,η*未数值化，不授1e−6。
 
+- [R940B双谐闭面刚性](results/R940B-rigidity-of-closed-isometric-surfaces-with-two-temporal-Fourier-harmonics.md)：实际空间coframe共同时间Fourier阶≤2且精确全g，任属闭浸入族仅proper刚体。全域四元数lift跨零阶/二阶，C¹正则层直线叶不能终止，最末无迹Codazzi差由非极小开集延拓为0。此排除只限精确小类，没有1e−6数值下界；H89放真正第三谐/材变正时间分母继续，不重复旧双轴相容性。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

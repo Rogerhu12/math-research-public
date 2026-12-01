@@ -486,3 +486,5 @@
 - R935 [非偶射影母的精确Jacobi与三Gram转移](results/R935-a-non-even-projective-meridian-with-the-same-jacobi-calibration.md)：同真root、旧even与新odd范围分清，附未加L全厚与非中央像见证。
 
 - R940B [多谐coframe的局部轴分解与四闭合式](results/R940B-finite-temporal-Fourier-coframes-and-their-material-rotation-axes.md)：全局正向条件与相应真实六迹恢复源。
+
+- R940B [任闭C²曲面的双时间频率精确等距刚性](results/R940B-rigidity-of-closed-isometric-surfaces-with-two-temporal-Fourier-harmonics.md)：全域degree-drop与C¹轴延拓已处理，精确类排除而非数值误差界。

@@ -622,3 +622,16 @@ N=h L(dY−dX)−2u×E−2u×(u×E)，h1+|u|²，控制同degree升阶。若全�
 弱位置方程Δ_h Z=2HN用系数密度C0、法/面积强和H弱过限。固定C1 metric内椭圆正则给W2,p各finite p，实际normal Lipschitz和弱frame flat identity给有界弱II/Codazzi。两极限H同号后δII无迹Codazzi，isothermal W2,p坐标内CR分布消连接项，全纯二次差在S²为0，再弱Gauss-Weingarten给单一刚体；若原H异号先反射X，故完整O3。
 
 任dense scalar字典若无有限检测则取η1/j、前j矩差1/j和位移≥a构造上述反例，compactness矛盾。固定初面积dAg及同材标是命题前提；当前有限13个低模/两quad只能提案，没有特定m/c/η*或1e−6 gap声明。后继复用已经实算的真6jet求积与完整XYZ梯度，不另重付旧14步。
+
+
+## 2026-12-01 — 任闭连通C²曲面双时间频率精确等距族仅为刚体
+
+<!-- reviewed-publication-key: r940b-exact-two-frequency-isometric-motion-of-any-closed-surface-is-rigid -->
+
+完整418989bb61f6149f5186b970cac57343aca2e0d7经finite作者、root、fixed、terminal分别逐式核读；root/fixed另全文核0214前置局部降阶和全域lift。Gram的2m null线与2m−1行消除给真m旋转因子（若过度降阶则输出degree≤k<m矛盾）；唯一proper相对架的从1 lift在2π符号(−1)^m随连通材恒定，所以最大二阶仅2/0。固定三个半角值插值给全域C1 w,v，h=|w|²/2−1；h=±1不假定可选连续轴。
+
+−1<h<1层分解da=Γ×a、db=Γ×b+dh(a−hb)/(1−h²)。n≠±b时(R_t n−n)的二谐跨a⊥、一谐a投影非零，故三维差span；沿dh=0方向两轴导为0。dh≠0层真闭合使level像为直线。C1(h,v)邻条给X=A(h)+vB(h)且固定A′(c),B′(c)，从1≤|∇h|(|A′|+|v||B′|)排除有限端dh→0；靠n=±b边时db秩≤1与点wise dh≠0时无迹可逆矩阵秩2矛盾。紧像有界且v是固有弧长，不能有限端截止，故此非normal正则层为空；没有使用C1 Sard。
+
+剩非平行正则层外轴常、内轴±n为极小associate；critical层两轴导零，平行/反平行内部及其稠密边界用全局lift和连续II处理。全处H_t=H_0，H_0≠0开集上II同；闭Euclidean浸入不可能处处极小。连续无迹弱Codazzi差在C1正g的W2,p等温图内为分布全纯，任属由非空开集唯一延拓归零。弱Gauss-Weingarten给单一proper刚体；非定向取双覆再下降。定理不要求空间C3。
+
+此处只封闭精确共同双谐类；不给1e−6近似gap，也不把当前finite投影当矛盾。旧双轴真实父/系数/费用保留；H89新增真第三谐与材料依赖正有理时间分母，两支同一真实父但独立全XYZ、全时分子和各自真实六迹继续。无合格柔性闭族。
