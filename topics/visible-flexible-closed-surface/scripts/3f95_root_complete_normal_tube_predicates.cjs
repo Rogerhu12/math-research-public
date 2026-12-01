@@ -84,6 +84,11 @@ if(require.main===module){
   const results=input.boxes.map(b=>assess(b.six.map(v=>v.map(decode)),options));
   console.log(JSON.stringify({stage:'directed-actual-six-jet-normal-tube-predicates',
     source:crypto.createHash('sha256').update(fs.readFileSync(__filename)).digest('hex'),
-    boxes:results,all_supplied_boxes_pass:results.every(r=>r.local_geometry_pass),
+    input_sha256:crypto.createHash('sha256').update(fs.readFileSync(process.argv[2])).digest('hex'),
+    supplied_boxes:results.length,
+    failed_counts:Object.fromEntries(['actual_first_form_positive','normal_defined','axis_excluded',
+      'curvature_pass','support_pass','offset_pass','radial_pass'].map(k=>
+        [k,results.reduce((n,r)=>n+(r[k]?0:1),0)])),
+    all_supplied_boxes_pass:results.every(r=>r.local_geometry_pass),
     complete_coverage_asserted:false},(_,x)=>typeof x==='bigint'?String(x):x));
 }
