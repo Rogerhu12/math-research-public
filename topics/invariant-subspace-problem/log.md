@@ -243,3 +243,9 @@
 - 原Kinv对完整Crem逐列独核所需4行/A45；单项差商的r2/r3/r4全部15项与固定5/3/5组合16系数全手核。四阶det4、原十列10逆序/六主元积−2，固定十阶det6mod7；f*=Ke2仅非恒零形式见证，非物理解/新支持。
 - 同4155真实C、十b共同单位和全ΔC/Ei/m/Eprim给精确adj普通尾，未倒未知minor。齐次十次在f5=1及初等对称代入非零，支撑差局部化不杀多项式，故只支撑像维≤4；全∞同步K/Sym5、nil、其它H/P/mean/尺度保。不宣独立/有限/物理商自由/空性。
 - 4157真push49ecd9c7b8702dc0e3bd6e1ed3dd809c58e17f72于12-01 00:17:06.814771，真pull/read6321dad515e3316d60c40feea66725df17c94b7d于00:17:03.555897，两README未变。下一实际trace/九元、全Ψ0P2恢复、unit211完整N/rest均纯推中，不重开冻FIRST；私库真实pull缺口如H。
+
+2026-12-01 08:21 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4159 canonical14757a2836ca3a1ffef313f05a24838fd00d5061，10332B/410换行，SHA25633004d0e8f113f0aff3276e11189e6372d09f643b0a2e840689b9b2e8585719d。root全410，geometry全a22/aa6cb独审；canonical仅澄清允许m纤维nil的15B文字变化，数学不改，0程序/import/AST/pilot。
+- HB−HC=η(1+2eL)、θ²−1及ieta恢复全字面；θ1星值全部真五行/D含nu/q核准，C行r0=0使完整PC/EC无D。2gm²EC=hE5六次与8gm4PC=P8精确比例、全模5系数和4短除终常数3全手核，固定13列adj给原EC/PC ordinary1。
+- BC同时交换η/δ/θ符号，真实nu/q不变；θ±1单位证与θ²−1普通产品拼合保全nil。全部L/η/旧星支持差和D(θ−1)、D(θ−1)^2费用、4150全恢复/trace/D/v尺度均保。只付共同头ideal1，不倒单头、不依赖eta0或δ逆、不宣整Ψ/311空性。
+- 4158已真push2d9f7f71a3d853d563edb48835d2c0fb4ca84a47于12-01 00:19:08.742310，真pull/read444f080f1e11082036a4b713ca3bfc44d1607dba于00:19:05.342098，两README无差异。完整Ψ-P2/D与其余ξ相容、unit211原N/rest和四邻点迹free九元续；未登记新FIRST，私库真pull缺口如H。

@@ -56,6 +56,8 @@
 
 ## 新增结论
 
+- **311等基边另一奇因子／两个simple-mean的D头共同零面排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-two-simple-mean-D-heads-common-zero-original-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-equal-base-edges-other-odd-factor-two-simple-mean-D-heads-common-zero-original-exclusion.md)。真实C行的完整P/mean给5次与8次普通常数证，带全恢复误差及真实交换/幂零拼合；只付两张头开覆盖，不付单头或整图空性。
+
 - **四约化单位点与孤立零点／非零十次支撑位置子式** — [R150-appendix-essential-four-unit-four-reduced-points-original-H-four-means-nonzero-degree-ten-support-minor.md](results/R150-appendix-essential-four-unit-four-reduced-points-original-H-four-means-nonzero-degree-ten-support-minor.md)。固定原K、原11×10的同一十行子式手算值6模7，故非恒零；全原普通伴随返回含定义误差，实际支撑像维≤4，未宣有限或空。
 
 - **unit211整marked三次零面／真实rest乘法与首一36位置比值** — [R150-appendix-unit211-marked-cubic-entire-zero-original-rest-multiplication-regular-trace-and-monic-thirty-six-position-ratio.md](results/R150-appendix-unit211-marked-cubic-entire-zero-original-rest-multiplication-regular-trace-and-monic-thirty-six-position-ratio.md)。完整原P、真实双点+C乘法交换及regular trace退化给整个相位范数的普通返回；h/Z满足固定首一36式，保原幂零与尺度，不宣整图空性。
