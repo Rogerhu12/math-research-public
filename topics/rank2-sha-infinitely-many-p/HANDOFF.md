@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-two-slot-fixed-inert-negative-head-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-inert-whole-two-slot-capitulation-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[全两槽惯性圈的每个负头真点化](results/R1082-every-negative-head-on-a-two-slot-fixed-inert-circle-capitulates-in-a-single-regular-degree-p-field.md)：任b_x可在单个pure regular degree-p域cap；有限合成杀whole辅助Sha。两处惯性独立处方和实际二槽插值/不变系数给头本身，非仅socle。只适用原C全2槽或289最小圈；同χ的残余norm仍与x正交，主目标未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[原C全部前两槽真点化](results/R1082-the-entire-two-slot-group-on-the-original-fixed-inert-circle-capitulates-including-when-every-finite-block-is-long.md)：保global C，Q非零时四阶实际系数，Q=0时真二维网格恒等式后作形式抛物线代换、取首t′项，得到不变实际二槽点。有限pure regular合成杀S_C[z²]，含全部块≥4情形；更高原头及同域非正交norm仍未闭。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
