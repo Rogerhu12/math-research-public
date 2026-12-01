@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1806](results/R1806-original-five-complementary-Hilbert-angles-and-unit-common-lift-slope.md)同一W_c/W₁的五个互补权k=p+1−j（j2..6）有明确非零参考浅槽；原全域虚单位在唯一p位的临界Hilbert配对迫各AH整差O_k=0，不需该角色类群消失。完整Appell与双标架给参考常数并保真实kp/e+k返回。实支两相邻互补斜率满足β f′_{p−2}−c f′_{p−1}=1，故H★=βO_{p−2}−cO_{p−1}唯一锁同一算术位；E₂+2cH★和O₁−(1−ρ)H★为纯函数。不是旧纵坐标自配的重复；只给新必要条件，未以单位斜率推四整数值非零。
+
 [R1805](results/R1805-original-full-nonordinary-lattice-and-second-Hasse-residues-for-the-canonical-corrections.md)三个实际权二/p−1/2p系统的分裂素迹比较，先由3处原型付全局不可约，再用两条相反的ordinary线迫D_p真分裂；强Serre同表示降至权二、导子|18，与X₀(18)属零冲突，排全部源的ordinary支撑。一次p对应镜像往返在整核各取p，故全pure恰ker C_{p²}。canonical两J已由真实第二Hasse f₂的全SS/三CM留数2Res(f₂d(T/A))直接确定，无高Fourier未知；原六列无需投CM块。fixed-P与Γ可代同一F[T]，正p补、非主I、全G★/critical/upper仍在，指定总行非零尚开。
 
 原Gaussian反序行确等17β²/800单位，但真实T₂平移同时交换P_O/P_T并有−(y/x)^p/β补项；搬展开中心后canonical log拉回仍是P_T。完整Robert整数权/二商/Weil根运输给两原低角色的(7A+9BZ)/(2κ)、(31A+33BZ+31CZ²)/(8κ)，原整多项式零时这些也自动零。因此裸q⁻¹单位不提供原D的新独立非零条件；该尝试已完整结束，不再只凭反序关系重做。[完整纸证与边界](notes/2026-12-01-gaussian-reversal-unit-and-two-torsion-primitive-boundary.md)。
