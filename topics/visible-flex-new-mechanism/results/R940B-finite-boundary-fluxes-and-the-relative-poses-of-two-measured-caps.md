@@ -200,3 +200,41 @@ $$
  \|g^{-1/2}(dX^\top dX-g)g^{-1/2}\|_{\rm op}\le 2\zeta+\zeta^2 .
 $$
 For reverse radial integration one uses the absolute integral along the reversed segment. A directed supremum and integration error estimate would be needed to apply this continuous bound to a numerical field. Periodic interpolants, discrete derivatives and a numerical solve can instead supply candidate positions through the construction in §5. Normal-ball, diameter, aligned material displacement and genuine image noncongruence continue to refer to the same full physical family.
+
+### The total turn and two-sided moment test for a prescribed tangent path
+
+The [measured meridian curvature budget](R938-the-measured-meridian-curvature-budget-and-a-finite-three-moment-position-primitive.md) already gives the upper bound on space curvature by its decomposition into geodesic and normal curvature. For a prescribed spatial tangent path this gives a useful clock and a convex restriction on its endpoint displacement. On a single meridian put $k(u)=|T_u(u,p)|$ and suppress $p$. The pointwise bounds of §6 imply
+$$
+ \int_{s_0}^{s_1}|A|\,ds\ \le\ \int_{u_0}^{u_1}k(u)\,du
+ \ \le\ \int_{s_0}^{s_1}\sqrt{A^2+(a/\tau)^2}\,ds .
+$$
+They apply between any two specified matching labels. Conversely, if $k>0$ on this compact segment and the total lies strictly between the two bounds, a positive $C^1$ clock meets the *two scalar rate inequalities*. Let $h_-=|A|$, $h_+=\sqrt{A^2+(a/\tau)^2}$, and take the unique constant $\lambda\in(0,1)$ for which $\int [h_-+\lambda(h_+-h_-)]=\int k$. Define $W(u)=\int_{u_0}^u k(v)\,dv$. Then
+$$
+ u(s)=W^{-1}\left(\int_{s_0}^s [h_-+\lambda(h_+-h_-)]\,d\xi\right).
+$$
+The integrand is positive because $a,\tau>0$. Its continuity suffices for a $C^1$ increasing clock. In general the clock must still match the actual two cap traces, spatial displacement and the transverse compatibility equation. Prescribed end collars can be kept by solving on the free interior and matching their traces there. Equality or zeros of $k$ require the original rate inequalities without division.
+
+For a segment with constant nonzero geodesic-curvature magnitude $\kappa=|A|/a$ and positive $k$, the bounds on the physical speed in tangent-path coordinates become
+$$
+ l(u)=\frac{k(u)}{\sqrt{\kappa^2+\tau^{-2}}}
+ \ \le\ w(u)\ \le\
+ h(u)=\frac{k(u)}{\kappa}.
+$$
+The total physical length $L=\int a\,ds$ and displacement $d$ between the true cap endpoints must be attained by the *same* $w$. On any prescribed open collar first subtract the known contribution to the four moments. For the remaining interval set $f(u)=(1,T(u,p))\in\mathbb R^4$ and $m=(L,d)$ after that subtraction. More generally allow continuous $0<l\le h$, including a common fixed collar value. The complete condition for a measurable density with $l\le w\le h$ and $\int wf=m$ is
+$$
+ \left|\xi\cdot\left(m-\int \tfrac12(l+h)f\right)\right|
+ \le\int \tfrac12(h-l)|\xi\cdot f|\qquad\text{for every }\xi\in\mathbb R^4.
+$$
+Indeed the box $0\le v\le1$ is weak-star compact in $L^\infty$. Its image under $v\mapsto\int[l+(h-l)v]f$ is compact and convex. Its centered support function is the integral on the right, attained by choosing the appropriate endpoint on each sign of $\xi\cdot f$. Separation proves the assertion, including lower-dimensional moment ranges.
+
+In the relative interior there is a constructive smooth-density version. Let $V$ be the linear span of the essential values of $(h-l)f$. On $V$, minimize
+$$
+ \int (h-l)\log(1+\exp(\xi\cdot f))-\xi\cdot\left(m-\int lf\right).
+$$
+Its Hessian is positive definite there because the logistic derivative is everywhere positive and each nonzero direction in $V$ sees a nonzero squared evaluation on a set of positive $(h-l)\,du$ measure. The relative-interior assumption gives a positive ball about $m$ in the affine moment range. The support function of that ball and $\log(1+e^t)\ge\max(0,t)$ give coercivity on $V$. The unique minimum yields the density
+$$
+ w=l+(h-l)\frac{\exp(\xi\cdot f)}{1+\exp(\xi\cdot f)} .
+$$
+For $V=\{0\}$ the fixed moment must equal $\int lf$ and $w=l$ suffices. The constructed density is strictly between the bounds where they differ and has the regularity of $l,h,T$ in $u$. Where $h=l$ on an end neighborhood the prescribed density is untouched. Smooth parameter dependence across bearings or time requires a persistent span with a nonsingular restricted Hessian and the stated regular input. Boundary points of the closed moment range can require saturated speeds.
+
+When $\kappa$ varies and its positive minimum and maximum on the target segment are $\kappa_-$ and $\kappa_+$, a necessary outer box uses $l=k/\sqrt{\kappa_+^2+\tau^{-2}}$ and $h=k/\kappa_-$. A sufficient inner box for the two rate inequalities alone uses $l=k/\sqrt{\kappa_-^2+\tau^{-2}}$ and $h=k/\kappa_+$, provided $l\le h$. Indeed for each actual label the required lower density decreases with its $\kappa$, and the required upper density also decreases with $\kappa$. For a positive admissible inner-box density, its cumulative length in $u$ and the target cumulative length in $s$ determine the same increasing clock as in §4. If $\kappa_-=0$ the outer box supplies no finite upper endpoint through this argument. One may still use the full un-divided rate condition or subdivide at known matching labels. A positive box test supplies no transverse metric or rolling-ball certificate. A negative numerical test without a directed separating functional and integration errors supplies no exclusion.

@@ -420,3 +420,5 @@
 - R935 [真实六次7/5两支](results/R935-both-actual-spatial-branches-after-the-sextic-endpoint-restoration.md)及[斜首速全位置](results/R935-oblique-first-velocities-on-the-retained-elliptic-sextic.md)：保同g实父与完整两角场。
 
 - R938 [双端有限修形与球面宽分布整像界](results/R938-finite-shape-steps-preserving-separation-of-entire-images.md)：共用实际空间步、两O3无姿态统计及全支持积分。
+
+- R940B [总转角逆钟和有上限正速度四矩](results/R940B-finite-boundary-fluxes-and-the-relative-poses-of-two-measured-caps.md)：完整矩范围、relint构造及变曲率限定。
