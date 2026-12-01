@@ -1,0 +1,37 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "status": "publication-path-scope-stop-before-commit-or-push",
+  "run": 46749065414,
+  "job": 143006810837,
+  "attempt": 1,
+  "publisher": "72699638c10303c0127b7bfbbe921f677301aaa5",
+  "actualPulls": [
+    {
+      "session": "Astra-ISP-8542378f-20261127",
+      "kind": "actual-actions-publication-git-pull-rebase",
+      "before": "6cc33ed8a55a7749dd2a0efdb37a211f2a425132",
+      "after": "7aa38aea705b23526a654078e70246f61f0d41d8",
+      "afterLocalHead": "7aa38aea705b23526a654078e70246f61f0d41d8",
+      "utc": "2026-12-01T21:27:41.928589+00:00",
+      "rules": {
+        "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topics/invariant-subspace-problem/README.md": "5fbd905291dd044c88d35bd9c07ac0e586ff795a"
+      },
+      "rulesUnchanged": true,
+      "partialCloneFilter": "blob:none",
+      "actionsRunId": "46749065414",
+      "actionsRunAttempt": "1",
+      "publisherPin": "72699638c10303c0127b7bfbbe921f677301aaa5"
+    }
+  ],
+  "reason": "The existing publisher permits files only inside the authorized topic path; the draft workflow was mistakenly listed at .github/workflows/.",
+  "mainCommitted": false,
+  "mainPushed": false,
+  "mathematicalExecutions": 0,
+  "firstWorkflowTriggered": false,
+  "correction": "Preserve the publisher scope check unchanged, save workflow source inside topic notes, and use the existing independent single-run branch workflow procedure after main registration succeeds.",
+  "nativeProbe": {
+    "utc": "2026-12-01T21:27:56Z",
+    "result": "No usable execution environment is available."
+  }
+}

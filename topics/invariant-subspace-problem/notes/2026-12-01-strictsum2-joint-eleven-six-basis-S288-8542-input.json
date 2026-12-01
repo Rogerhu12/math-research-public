@@ -1,0 +1,106 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "ai": "AI-assisted GPT-6 Astra Pro",
+  "parameters": {
+    "version": "strictsum2-joint-six-basis-eleven-sources-all-thickness-S288-v1",
+    "rawOrder": [
+      "M012",
+      "M013",
+      "M023",
+      "M123",
+      "NK",
+      "NQ",
+      "P4",
+      "mean0",
+      "mean1",
+      "mean2",
+      "mean3"
+    ],
+    "power": 288,
+    "seconds": 900,
+    "memoryBytes": 6442450944,
+    "outerSeconds": 960,
+    "initialBase": "4246 six by six Sylvester monic R; four coefficient-head Bezout modulo R yields monic Phi; no AH-only GB",
+    "variablesDescendingLex": [
+      "T",
+      "Z",
+      "Y",
+      "nu",
+      "w"
+    ],
+    "modelOrder": [
+      "qT-only-for-ordered-pair",
+      "qZ",
+      "qY",
+      "Phi",
+      "R"
+    ],
+    "basis": [
+      "1",
+      "Y",
+      "Y^2",
+      "Z",
+      "Y*Z",
+      "Y^2*Z"
+    ],
+    "columnCount": 66,
+    "target": "actual S^288",
+    "fullResidualBound": 288,
+    "primitiveFrames": [
+      "M0(w)",
+      "Minfinity(sigma); 4246(23)-(25),(43)-(44) ordinary sigma unit before overlap"
+    ],
+    "eta1": "neither inverted nor imposed; all nonzero nilpotent layers included",
+    "termination": "all eleven rows, all 66 columns, full w/nu closure, every quotient S edge and one ordinary power or exact nonmember; no fallback"
+  },
+  "proofPins": {
+    "framesAndPreparation": "970a697d9ae38526a8b846e7793d620ea2894b2f",
+    "projective48": "50ac4c2c0aa2778eecbfdc6286973666e66e127e",
+    "moments": "399731b5d7db3d8fcbaeb73ae96d57689e991d59",
+    "fourK": "74ffa8f0790dc3e94021f552ab2a7d62a4de7994",
+    "threeCRT": "56ce4894c98636b47a41fae5108bdb80539223eb",
+    "actualP4": "349f34be307ad5dd758e139b3ca1a5461f1470b5",
+    "joint": "37d651d8137895ae827e9a5de52ffc2d5bd0ea37",
+    "linearHead": "ea68cd15edb61884620fe1b311abc8e22024ecea",
+    "rawScale": "a02e6861c63883f962f72029da60f17d1b73de73"
+  },
+  "ordinaryRecipes": {
+    "fourAH": "4275 (28)-(36): d1^-3 Cauchy-Binet of actual four Hankel minors and three column-definition telescopes; 4246(23)-(25) pays d1, w, sigma",
+    "NK": "4279 (40)-(44): NK=L*EK; (rho*-nu) EK=N_*(Tg)-B(Tg), six actual moments and recurrence errors",
+    "NQ": "4279 (38)-(39): NQ=Delta*(L*A*Delta^2)^2*EQ; EQ=C1^2*eQ-(C1*xi+C0)*(C1*xi-C0-S*C1)",
+    "qY": "4291 (10)-(12) and 4279(19)-(21),(35)-(37),(45)-(49): Dg^3 times physical rest cubic coefficient differences; qY(Yb) from three actual roots and xi*",
+    "qT": "4291 section 4: divide qY(T)-qY(Y) by T-Y; coefficients transported from the full pair (Yc,Yd), use both elementary symmetric differences",
+    "qZ": "4291(12)-(14): Dtheta^2 Etheta/6 + (2/3)(Sflat-Dtheta*Sigma) Z + (Pflat-Dtheta^2*Pi)/2; adjugate and theta errors included",
+    "P4": "4287(20)-(30); Fscale then Fact then Ftheta via eps_t and eps_J; subtract qtheta*Qdiv and keep single eta0+eta1*x before positive unordered descent",
+    "mean": "4291(1)-(9),(15)-(19),(23)-(25): actual E_l -> weighted traces; all G,Gamma,U,a, self and scale differences; reverse Lagrange returns a_j*gact'(U_j) E_j",
+    "support": "Every named denominator uses a physical inverse, direct or transported; 4291(25) returns S^288 to ordinary 1 only on membership; no arbitrary resultant inverse",
+    "remaining": "full P/H, four K, FbarZ among all 28, full three CRT, joint raw scales (4291 section 7) remain at same point"
+  },
+  "source": {
+    "blob": "648da50961f82135674d48bdbc8501e9adf5fec7",
+    "sha256": "8ec9a06b58ae2f3fb1a13269c3cb5373e1ab9f4b538efa5c4330bac9a3ec676b",
+    "bytes": 22421,
+    "newlines": 568
+  },
+  "transport": {
+    "stdinRequired": true,
+    "exactBytes": true,
+    "registeredState": "static only; root registers single branch and sole FIRST",
+    "branch": "isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "noProbe": true
+  },
+  "payload": {
+    "stdoutMaximumBytes": 65536,
+    "certificate": "in RAM; only ordered SHA-256 and return summaries leave child; no coefficient artifacts"
+  },
+  "state": {
+    "executions": 0,
+    "imports": 0,
+    "ast": 0,
+    "pilots": 0
+  }
+}

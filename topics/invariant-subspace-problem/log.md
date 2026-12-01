@@ -142,3 +142,9 @@
 - 4296完整稿cdcfe4b1620cb53d467562d0867700f9c5c26a02，7901B/207，SHA31d51ef1…；c半准确P0给4P0/m³=2bU²(U−3)−k²(k−3)，k=2−W。U=3的W=2及W=−1两端分别有16x²−89x+30、16x²−9x−3普通父。
 - 两端各用完整实际weighted mean；模5 x=4及模11 x=5只证有理余项非零，以两不可约二次的显式常数范数Bézout得原1。k²(k−3)全厚度将两个原身份拼回整U=3面，不把k²降到k。
 - 付U−3后，由原P0的乘积单位逐因子付W−2/W+1；b=k²(k−3)/(2U²(U−3))恢复差2P0/[m³U²(U−3)]完整保。交换给另一半图；单半剩余全P/N/mean/BC/尺度/onceδ仍须同点，正准备真正新两变量完整输入，0数学执行。
+
+2026-12-02 05:29 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4297固定完整新joint FIRST：source648da50961f82135674d48bdbc8501e9adf5fec7（22421B/568，SHA8ec9a06b…）、JSON00ad29161b767085272ce6c0973cad367a3764ee（4147B/106，SHA33489b81…）、定义2ae2752568909bbb39684526e161497cdb75371c（13759B/101）、launcher42664808ba5c2a99aa94c9cdaa9bf11c5a9f6bf0（17479B/397）均完整读并保存；尚未数学执行/import/AST/pilot。
+- 四AH+真NK/NQ+原P4唯一余式+四实际mean全部11行和66列先成再解。4246 R/Φ有实际四AH cofactor，两个新首一Y/Z及辅助T普通余商保；18degR≤1458载体共同w/ν闭合后才核商≤288，每个商基的真实S边与唯一S288全普通DAG返回，失败冻结全部未到尾。
+- 唯一branch isp-8542-strictsum2-joint-eleven-six-basis-s288-first-20261201，Python3.12.14/flint0.9.0，确切4147B JSON由只读stdin一次消费；单900s/6GiB/外960含构造/全部验证/闭合/支持/最终hash，两流各64KiB，系数只RAM。source启动前真实partial clone/pull main和两README差异门，run_attempt1，自动GITHUB_TOKEN不入数学子进程。
+- 首运输run46749065414/job143006810837在21:27:41实际pull/read7aa38aea…、两README不变后，被原topic目录写入检查阻止工作流路径，未commit/push/数学执行。保持目录检查原样，工作流源保存notes，实际运行仍使用独立唯一分支；本机21:27:56无可用环境，GitHub续行。main登记推成后才启动数学；旧AH6及所有成功/冻尾不播。
