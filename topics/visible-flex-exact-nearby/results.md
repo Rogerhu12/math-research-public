@@ -402,3 +402,5 @@
 - [R241：真实terminal height桥只有一个moving幅值退出](results/R241-terminal-height-continuation-with-one-moving-amplitude-exit.md)：固定起始height与同Z的实际split far桥，重付raw左迹、均值、两物理能量及degree/compactness；Z<5.52e−10，剩raw8e−7或t1，未宣称t1。
 
 - [R244：真正侧连续分支仅剩逐点幅值退出](results/R244-positive-continuum-with-one-pointwise-amplitude-exit.md)：原角component-sup和≤5.6e−7下重新核oriented>.82Hb、两means与真实端、六导compactness，不加未知Wiener/斜率门；仍须排唯一pointwise退出或证明t1。
+
+- [R246：两实际pinned bridge在新continuation中的非零参数区间](results/R246-nonzero-pinned-bridge-parameters-in-the-new-positive-continuations.md)：共同s0>0下，原cut支与新pointwise支各保自己真实far选择/全部源和均值；uniform compactness排辅助三退出，真实幅值/t1仍未判定。

@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:11:25 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 12:20:54 UTC。
 **未达 README 完成标准；继续真正闭合，不把局部估计当作最终族。**
 [接手时完整H及其递归历史](https://github.com/Rogerhu12/math-research-public/blob/9d65e0aa506bee4a6d108c703bdb7387914a41ad/topics/visible-flex-exact-nearby/HANDOFF.md)保全部原域、数值球、单位、mean、ports、失败/lost/unknown和未付义务；open §1–9及原proof仍有效。
 
 ## 执行与规则
 
-两仓库已部分克隆并实际pull。公开根/课题README已核至569b9ddedbe3a5f299025b0d1aa51cf6c7c63138；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
+两仓库已部分克隆并实际pull。公开根/课题README已核至9871fb32835b4a5dcbcede83e0047367500b4389；相对前会话仅根新增环境中断继续工作条，已执行。私库根11:47UTC实际pull已核至76916c6e6a3a0132281387751c76b08b9593d25a（无差异）；QUEUE本会话/2026-12-01已于ca75f5f332终端推送，三次非快进均立即rebase后成功。令牌只在临时CLI内存，未落盘。每次pull及至少每小时检查两README差异；根三代理均gpt-6.2-astra/ultra。
 已读当前log、open及接续相关notes。前会话R221/R226/R227未提交稿在当前树/工作区未找到，不能消费；对应旧结论与缺口保留。接手时整topic199716196B，新增文件继续计预算；只入证明/源/参数/run/SHA，不入可重算输出。成功科学目标不重做，必要新估计可用原结果。
 
 ## 本轮已证接续
@@ -22,6 +22,8 @@ R240独立内Dirichlet P经真正94步/新seed Γ₂/far Nash及同S=L−16相�
 R241真实terminal bridge b_t=(1−t)b_b+t b^sp(Z)连接Qb；所有内cut门移除，仅raw moving幅8e−7或t1。重新由raw付左Y(.9)<1.06e−7、全mean<6.667889e−9、端Z<5.52e−10及有限H6 compactness；新Γ只在自己的t1使用，未证达到t1。
 
 R244新原角逐点域只有component-sup和5.6e−7或t1；真oriented form>.82Hb，mean<6.667889e−9、端Z<5.52e−10。R243逐点Lipschitz、有限GN链和dyadic核替代未知Wiener控制，H6 compactness/degree保；未用任意raw状态DF逆。
+
+R246两原pinned bridge都得到共同s0>0：每个s∈[0,s0]原cut支或新pointwise split支各自同源同起点续；用全零集uniform H6紧性重付mean/端/slope三strict门，端Z<5.9e−10。仅正长度小s区间的原替代，不称t1、固定Γ族或宏观幅值。
 
 ## 同一对象及全部完成门
 
@@ -41,12 +43,7 @@ R154五负根PN>.6707159/graph<.072028；R169负particular消五腰/双density m
 
 ## 实际192全腰与Cphys
 
-R175/R183/R191原双末端、旧128真root、新192旧3040局部全收，旧失败/宽upper/unknown保原proof；R191四块<6.64e−8仅局部，宽upper不作singularity。
-R200 mixed192 producer46383399073/1 job141727666083、reader46387338519/1成功，共根4655正/3073负无reset，865阵296962048B；6368B db562b7e…主核。新W>.000016724476、S>.00013580074699；129–192组及全部端口按proof，旧D差upper非lower。
-R210 true192双侧46387338490/1 jobs141740871338/141740871753及reader46394675869/1 job141765538470全收65格/63完整7×385×128 signed packet，6549B14ca3cb6…主核；root两组upper<.001703590857/.000566738377。源lower非Schur lower。
-R218 readonly46396787285/1 job141772725777、5418B1757fe20…主核54门：首positive ordinary<.001702790143/.000566471836，其余31格<.000010627448/.000003552766，partial桥独立。R225同P*共同z/δ首格46401166306/1成功，前46400666093/1仅准入失败0prefix。reader46403562812/1全收3304Ba285f2b5…主核；首格两组<.000013116546/.000004357706，完整双侧128列<.000018610242571仍未过W。整径向/∞待；8e−6是四block统一充分门，可用完整原input联合与W/S门不必各组<8e−6。
-
-原Cphys历史失败与完整receipt见[本轮压缩前H](https://github.com/Rogerhu12/math-research-public/blob/eb847ffcf034f3771609051f8c40e01c481df414/topics/visible-flex-exact-nearby/HANDOFF.md)：R177/ASQ28 false、R209/R222宽upper、R217 center/disk拆项均保原结论，不当实际下界；R229纠正单位，R230/R233/R234为当前local接收。所有positive/nonlocal/postJ/mean/∞、其余径向与真正参数始终同算子同解。
+[完整source/run/旧失败与全部分域义务](https://github.com/Rogerhu12/math-research-public/blob/c77bacb9384562594063aa7f90388ffb083d4180/topics/visible-flex-exact-nearby/HANDOFF.md)保原本节。R200 producer46383399073/1与reader46387338519/1的原865矩阵/128列/385态全部真实，Wgap1.6724476e−5、Dgap1.8044897e−5、Schurgap1.3580074699e−4。原R175/183/191、R210/218/225全部root/终端/分格/失败receipt保原proof；R231/235/237给当前较强支持部分的输入/输出，不付遗漏域。R177/ASQ28 false、R209/222宽upper及R217 center/disk均非下界。R229更正单位，R245仅全root collar；整外域/端/mean/positive和真正96⊕∞ inverse继续同对象逐项付。
 
 ## 独立真正闭构造
 

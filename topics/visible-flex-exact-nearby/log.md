@@ -229,3 +229,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 12:06:00 UTC，Astra-exact-fa7bea82-20261201：R241全审新直接scalar shooting、投影仅用于远端选择扩张、固定height的初始degree、R189已知trial与真独立height比较。R224/R197全部充分输入及R232/R216两rung重付，7项有理/平方门通过（实际terminal组合5.51555260153e−10<5.52e−10）。所有finite/genuine界区分、无旧Γ混同；新域内cut已消，仅幅值/t1待。两README核55938e5784272e390d3e74b353530feafd883e8a无变。
 
 - 2026-12-01 12:11:25 UTC，Astra-exact-fa7bea82-20261201：R244全审点值乘子/完整zero-row drift、真角共轭、R197充分输入。独立核有限GN链的Hölder指数、真实Lipschitz周期dyadic核及Λ^-1平方可和、Galerkin签名test、端六阶分离和strong限；8项精确coercivity/phase/mean门全过。没有使用任意raw DF逆、旧moving低模界或未知导数。两README核569b9ddedbe3a5f299025b0d1aa51cf6c7c63138无变。
+
+- 2026-12-01 12:20:54 UTC，Astra-exact-fa7bea82-20261201：R246全审T_s有限源/原三pins、t0 oriented唯一性和实际光滑有限differential；R159真factorial collar全s/t费用与.000204原prefactor重核，只有足够大N取极限。统一小s的三个strict门由s→0/N→∞全零集紧性及各自真height连续性推出，保旧cut/新terminal两Γ分离。H旧腰全记录以c77bacb938不可变引用压缩。

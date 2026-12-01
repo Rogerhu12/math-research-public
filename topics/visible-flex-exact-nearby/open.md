@@ -160,10 +160,10 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 10. 2026-12-01 当前真正剩余任务
 
-会话Astra-exact-fa7bea82-20261201，私库QUEUE已认领并推送。R231真实root共同位置令原65根区+terminal+选高raw<1.515826e−5、同128逆相对<.477684。R235从每原anchor连续压零付完整positive外段，原128输入相对联合<.487697；216319个positive prefix列×格和negative根区之外仍待。原正/负端、独立means、真实高出/两ordered feedback均不可省。负域本地3040..3072与四个CI分片互不重复，只有完整有向source/receipt才可消费。
+会话Astra-exact-fa7bea82-20261201，私库QUEUE已认领并推送。R231真root共同位置付65根区+terminal+选高raw<1.515826e−5、同128逆相对<.477684；R235真anchor后连续压零付375425 positive外段列格，联合相对<.487697。216319 prefix列格与negative余域继续：negative pilot run46635743898/1及48job余域46639875865/1，positive四pilot46642429524/1和本地3列格，全部同原切分无重复；只有完整source/端点chain/terminal才消费。R237有限signed lift已付原高输出，不给完整高匹配。两独立means、96⊕∞两ordered反馈与真正全矩阵仍待。
 
-R229：raw Cphys≤5.5是充分门；R209/222已含原右因子，禁止再乘.1。若用已归一原输入费用，完整物理高作用须<.559。R234现已完整支付全∞local raw<.024980293058/right<.002050779001，R233另付finite postJ两行raw<.003877/right<.000318265及∞独立mean。R234已包含R233 local∞，不能重复相加；∞postJ首行、其余ordinary径向源、接缝/端/positive及两cross仍需同归一求和。旧宽upper不是不可能或奇异的证据。
+R229保正确units：raw Cphys≤5.5充分，已归一完整物理高作用须<.559，不能再乘.1。R233/234/245合并完整root collar全部local、finite/infinite nonlocal、独立mean，raw<.064190005188/right<.005269734601；旧分项不再重复加。R239给真实外域两ray成对wave四项transport符号取消，旧wide upper不授小性。其余外域whole local/nonlocal/mean、两真实端/接缝、positive及反向leg仍须同归一付；旧宽upper非singularity或不可能证据。
 
-R232重验R224新解域上的两阶真实能量及终端H3/2，Z_R<5.34e−10，terminal退出已排除；raw moving A0=8e−7与hybrid cut=8e−8、或到t=1仍待。旧R214/R219数值不能外推新解域。真实中截面重选Γ的路线正在证明，未先当作旧同解或完整参数闭合。
+R240已在新独立内截面seed上核94步、actual Γ₂、Nash与full-long返回：新b^sp(Z)真实存在且H23 L2列≤2^-31223222；不认旧Γ。R241用b_t桥删内cut门，R243完整逐点Lipschitz引理让R244再改为唯一原角component-sup和5.6e−7退出或t1，mean/端和H6 compactness重付。R246供两个原pinned bridge共同s0>0，每个s保自己的实际构造。继续排这唯一幅值退出，或另证t1；旧R214/R219数值不得外推新解域。
 
-R176/R198 aux半球、R201 Fix(UR)、R212有限腰、R215 reference全线性逆与R220内域正则均不替实际非零全边界逆。最终同一M/g/C²连续精确嵌入族、同ν*/Γ*/η/metric一次冻结、全部frame/period/两cap、真静开H、像集held≥.05D、含反射δE>0、reach≥.03D须同解；只有全README标准完成才收尾。
+R176/R198 aux半球、R201 Fix(UR)、R212有限腰、R215 reference全线性逆与R220内域正则仍不替实际非零全边界逆。最终同一M/g/C²连续精确嵌入族、同ν*/Γ*/η/metric一次冻结、全部frame/period/两cap、真静开H、像集held≥.05D、含反射δE>0、reach≥.03D须同解；只有全README标准完成才收尾。
