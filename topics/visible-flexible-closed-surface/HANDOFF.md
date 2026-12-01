@@ -42,7 +42,7 @@ run46540081865/job142276170632的另一完整g04b6e22d5f6adc4ced49b4ea78287a853d
 
 ## 5. 规则、实际pull与执行纪律
 
-最新规则核对：2026-12-01 02:15 UTC，公普通pull/rebase e4adc938b3ced64a92984d8455dfd93d80fe5aa7；私最近成功pull b9cd6c4c475192ca92b82c6765be00872614f2cb。三README blob无差异。
+最新规则核对：2026-12-01 02:17 UTC，公普通pull/rebase c101c4fca0d4e2d7f967d73ed055c0795803b549；私最近成功pull b9cd6c4c475192ca92b82c6765be00872614f2cb。三README blob无差异。
 
 根00:56:07公pull9ddf8932485f4d58ea2632851c019514b364beee、00:56:31私pulld97f7df07813ff7b4bc95342ca7c30a9ff234cbf；每次均核全部三README及自己的QUEUE仍进行中。已读blob公根99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题0fcd0958b4c11d310601a8add083087d6c038b90、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a。历史00:35/00:58云双pull完整身份在前H，后续不覆盖。每次pull立即读差异照做，至少每小时双pull，下一≤03:07 UTC；非FF立即普通pull --rebase循环推到成功，绝不force。
 
