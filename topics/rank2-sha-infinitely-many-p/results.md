@@ -9,3 +9,5 @@
 已证明：真满导子j轴Hall点的每个degree-p商可用固定整群环∏(t−s^a)及cyclotomic unit逐轴除z，得到P_C/z^(j−1)的实际点与全Euler族，whole usual Sha(A_C)=J⊕J上界改进为length J≤w_C=r_C−j+1。新标至少e−w低枝w′≤w；同sign则严格降阶，交替可稳定。两轴真Kummer恒等给全局首项b_c=Σ_(i=1)^ρc^iv_i、无常数，ρ≤w+1；稳定阶v1有非零新sing。未宣称所有稳定轨道可排。 [完整证明](results/R1082-integral-removal-of-the-conductor-factors-in-the-complete-hall-system.md)。
 
 已证明：固定j标全部满方向首项b_c=(c₂⋯c_j)P(c₂,…,c_j)，P为总次数≤w<p−2的真H_n值多项式；p^(j−1)W=ΣB_c中逐项整除p^(j−2)后作Kummer，故至少(p−1)^(j−2)(p−1−w)方向取最小阶。稳定加标时c⁻¹权抽取v1、同时字面消Σc a_c b_c，得到其旧系数z²真lift且新sing非零。若父群有独立同号z²-test，commutator+通常PT即强制某子w下降，允许任意维旧反号群；平衡群是否供给该test仍欠。 [完整证明](results/R1082-the-global-leading-polynomial-and-the-inactive-endpoint-lift.md)。
+
+已证明：在含所有合法新素和低阶满方向、保持Selmer总维数D的真Heegner树取最小w_*。端点z²插值迫每个最小结点同号可lift群仅真实point line；CT给a−1≤b，任一低子反号再给b≤a−1。故a=b+1且socle配对完美，U∩zS=0推出整个usual Sha(A_C)=(O/z)^(D−1)，w_*≥(D−1)/2；所有后续合法低枝稳定如此。两符号可都非零，未据此排原bad。 [完整证明](results/R1082-the-least-excess-and-the-perfect-residual-pairing-on-the-original-norm-kernel.md)。
