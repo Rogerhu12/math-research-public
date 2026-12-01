@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-critical-double-layer-4223-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-whole-Dzero-two-head-4224-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -40,7 +40,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** [全原十五源/整重数ordinary1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[完整小回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保五因子/原幂/24列/16标签、全部费用与RAM身份；4170唯一33.091377805s/0成功永不播。等边所有内部子面/旧必要核皆历史，内部m/g/h/e/L等单头不得迁一般图。全部准确执行和冻结元数据保本次完整快照。
 
-**一般不等311继续：** [三minor/六原低源及九一次D输入](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)原以u/v/Δ为条件，现在由4136/4175覆盖整个剩余原图。W=bcuvΔ²的三minor共同覆盖含P0费，六原低源普通等于(P0,εB,εC,Rη,Rk,δxΨ)；全部trace/D/F同动，九余源准确κ^e Oi=Ai+𝒟Bi，𝒟=κδx²。自由二次E=C[δx]/(δx²−𝒟/κ)中J15=Jeven E+(δxΨ)，交C保(九行,𝒟Ψ)，𝒟0保δx²0而非δx0。仍须真实高源/K/位置与全余条件，不能从九行或旧freeF界称有限/空。未刊“Ψ+五D头共同单位”已被u1/v2/b=c1/2/m=F3/2/ell4反例否定并撤回；此反例非物理解，不能删除真实even源。一般mraw/p及其它未闭面继续，所有旧失败尾仍按完整快照冻结。
+**4224一般不等311的整𝒟=κδx²=0层已付原m/p，并有真P2两头覆盖和完整高PN偶奇桥；该层仍开。** [完整768行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md)接原[三minor/六低源/九一次𝒟](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-distinct-nonzero-base-edges-three-minor-cover-six-low-source-recovery-and-nine-affine-original-rows.md)。u/v/Δ旧单位，真实Rη/Rk给q²/ν²的𝒟及全平方费，接4188/4205原证得1∈I+(𝒟,p)、1∈I+(𝒟,m)；仅本层付m/p/z，不迁其它图单位。真P2保−9mκp²+3Qodd，完整Qodd费返𝒟/Rη/Rk；H=uv−2V+2mL、A=H−L²、B=VH，字面普通1∈I+(𝒟,A,B)。两图分别恢复实际ell/F并让D/d/trace全部随动，非纯基Bezout，不把A/B/V/L单独付全局。偶块明确局部eA基，T1=−2pε保；mean偏差4κp²ε²及全N2/E2已返。原查询Q=Y+ωε的完整P16/N11给十六Hi−δxOi原源及全部κHiHj−𝒟OiOj，不把Hi²换Hi或δx²换δx。原九余式、δxΨ、全部simple/mean/K/位置条件同点保。旧“Ψ+五D头单位”反例撤回仍有效；本篇不依赖4214/4220程序或冻尾，继续两头后的全部高源，未称有限/空。
 
 **4176一般311的首均值/曲率共同零面已普通排除。** [完整32F²原终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)给1∈(I311,mraw,p)，仅付共同理想：mraw0中p、p0中mraw；不付单头全图逆。原全部even/odd/射影/κE2−4b(PB−PC)=32F²及finite替换/∞/nil费用保正文与本次完整open快照，独立于4170成功且不重播。两整面及一般311仍按各自原源继续。
 

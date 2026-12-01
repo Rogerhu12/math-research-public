@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **311整交差平方零层：原m/p单位、P2两头覆盖与完整高PN偶奇桥** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-cross-square-original-m-p-units-two-head-P2-cover-and-even-odd-high-source-bridge.md)。完整768行纯证，原六低费+4188/4205证书给整𝒟0上的m/p；真P2两个头普通1及实际ell/F恢复。保非零T1、偶块mean偏差、完整N2/E2和原P16/N11的十六行/所有HiHj厚度。未称纯基有限、整图空或把nil取根；0执行。
+
 - **严格总和二互补分量：整临界二重层、三真实K查询及非零保留位置普通来源** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-whole-critical-double-layer-three-actual-K-queries-and-nonzero-position-source.md)。完整921行纯证，原P3只给T30²并保Djet²；固定四列/七步正乘伪除/四阶adj覆盖未付H与全降头。实际同K变帧的mod7全表给det4，必要式非零；原Nw/mean首一/全PN/曲线/尺度同点联立，未称独立、有限或空。0执行。
 
 - **整个p0的真实N5、同K R6/S9及非恒等零纯权普通来源** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-N5-two-physical-position-rows-and-nonzero-pure-weight-ordinary-source.md)。完整896行纯证，N5交项/原P与N父费保；固定15阶齐次伴随、两A的实际mod7见证与两θ普通拼合给非零Hwt(m,t)。所有降头/∞/nil、4218唯一YC及全部同点余源保，不称独立余维、有限或原图空；0执行，4215冻结尾不重开。

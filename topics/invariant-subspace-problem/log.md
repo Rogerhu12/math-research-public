@@ -76,3 +76,9 @@
 - 同一xb三查询Fb/Db/Hb²分别返原P1/Δρ/T30²，sb由旧AΛ恢复，tb保平方与原P3耦合。固定Db,TDb,T²Db,Hb²四列，七步H正乘伪除及adj(C)e0给detC普通源；H=K44、所有降头/非约化层不反。root手核Sym5(M3)全六列、所需K'查询列、实际三点K/κ/ρ/s/t、全原P2/P3、四余式/4×4行列式及H7倍率，mod7det4。只证保留基u,v,xc,xd,w非零，未证与既有位置/mean独立或原图有限/空。
 - 4219 Djet开图及整临界原三jet均保；原Nw一次、三mean首一QX、全35行、实际4K(W,W)自项/二次Gram费及全公共尺度继续同点。未付ℓ1/最高头不迁单位，不拆A+XB，不把Tb平方或Djet平方取根。geometry续整个互补分量不反Djet的实际b列P1…5依序恢复；general Dcal0全原m/p及两头稿待续核，p0真N6/N7高源继续，无旧运行重放。
 - 4222实际mainbfff88801e968aa3dec399f21941adc54aaa8e3e/08:47:52.481083，真pull/readd230907e5d253ebc90060734d10cc4e951b81852/08:47:48.338387，两个README不变，题196833050B。私库08:17:04真read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准；新0857只读真实pull已发helper4df0e1752dbab39ef299a5c71b1141efdac50f13待回执。普通ISP完成标准未达，继续open。
+
+2026-12-01 17:03 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4224 canonical221bc7ba591aa206e6add3cd81f4ec57f793e388，22871B/768/SHA9815cd1c6354663237875248109c2787c25b731e2cfe72bcfed4ca0f99725158。root全文读de279原764行，最终仅明确偶块局部eA=(1;0;0)、τeA=a和全局单位eA+eB+eC，精确差之外数学字节同；0数学程序/import/AST/FIRST。实际六低差返q²/ν²，4188整p=q0及4205整m=ν²0原证普通平方复合付本𝒟0的p/m，全部nil与父inverse费保。
+- root手核完整Qodd差、M恢复、纯moment恒等式与两头ordinary1；真P2头A=H−L²、B=VH共同覆盖而非单头单位/纯基Bezout，原F/ell恢复令D/d/trace随动。独立从原BN(T0,T2)+N(T1)全展开核N2，从原Casimir核E2与4κp²ε² mean差，T1=-2pε未删；m/p单位不迁p0或m0内部其它单位。literature仅(17)到(20)局部显示收项核，如正文注明。
+- 原完整查询Q=Y+ωε在固定K/实际五列上给P16/N11字面偶奇桥；root核D−D0全交项、Λ0P−3A_QN的奇平方抵消、十六原Hi−δxOi与所有κHiHj−𝒟OiOj。只保理想平方零，不取Hi或δx的约化；全部九低余源、δxΨ、全mean/simple/高PN/原位置仍保。继续两头后的实际高源相容；4220/4215及其它失败尾、已闭支和成功程序一律未重开。
+- 4223已推main80e132178a01ed65b3102f8d32f9ee5de2d22c0d/08:57:47.689251，真pull/read2c475e500f17260f8eda2ba9bf38118e2560f1ea/08:57:42.946791，两README未变，题196899805B。私库run46611602547/job142517971965真pull08:56:38.723936→08:56:40.516965，reade6870fb913a160a50d4a19401df68c1d6023ca4d，根ed9da未变、QUEUE准确/clean/main，未写私库main。p0真N6/N7完整稿及strictsum2实际b列恢复继续，普通ISP未完成。
