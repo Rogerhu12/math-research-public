@@ -75,3 +75,5 @@ R1295已给同一R1291 G、整内标条带v∈[-π/4,1]的固定宽有限真实�
 Run99仅原自然rc0的50081B派生观察退件，原18阶段9complete/9数值失败及末端不足保；完整53源/控制+request、全参和原/现整件历史链已核。122已知输入版本无目标命中；[全恢复说明](notes/2026-12-01-run99-run128-completed-report-retirement.md)。Run159十二设计真完，原g唯一freeze后实际refine46722581554；Run160原unit9真续，164/165全部未完。
 
 Run128只退四个已知自然rc1的原观察，各保同一整数负幂ValueError/0报告/0mesh，不冒成功或未知退出。122完整输入中唯一Run135历史run-ID修复引用已根和独立整读，0目标报告输入；完整原S/19源控制+request/参数与原失败全保，共用整件读器和说明核上一实际提交，不重复计字节。
+
+R1296完整固定正肩[π−.02,5π/4+d]跨实际v=π外标：归一化径势方程的全nearstate tame逆、flat seam真实C²、SU(2)半周单值控制及径势消平移给精确q闭；全±.316法管，外标距²≤2.8²−8τ（小τ>0）。不冒1.46终态或横向闭torus；接着两正肩/两mixed的同一实际world焊接与宏幅。[全证](results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)。

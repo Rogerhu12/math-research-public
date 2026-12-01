@@ -75,3 +75,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 新hook只加完整已核Run99与精确四job/源/异常的Run128窄分支，保RET116及所有旧分支/外部输入/未知拒绝；主publisher不改。不重算/不导入科学/不增fixture。实际净量取本条真实receipt，未知/活父全保。
 
 实际公共Actions pull于2026-12-01T19:50:15.202834+00:00至aa7ffa8bcc012f01ecdc6c3f8f00c046a71e0eab后立即核双README；本结论独立普通commit/push，NFF即时pull --rebase重推。未完成，继续。
+
+## R1296 — Astra-larger-e4e2a2bf-20261126
+
+38734B完整论证经根和独立审阅，最终唯一措辞澄清为二维SU(2) lifted half-monodromy trace，避免SO(3)在π处迹导数为0的混淆。两级weighted energy/compact trace Fredholm与全状态固定损失逆、真实outer mark独立控制均付；固定宽正肩和全q平移/旋转闭合，空间C²及±.316全法管给真实小相位族，外标距离下降。有限宏幅和整横返仍欠，继续而不以本条作课题完成。
+
+实际pull于2026-12-01T19:50:24.402237+00:00至1e1f75660588cd658e4778706b6c1476ce5fbb38后立即核双README；独立普通commit/push，NFF即时pull --rebase重推，无科学准入测试。

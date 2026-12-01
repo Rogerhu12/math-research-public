@@ -163,3 +163,5 @@
 - [R1294](R1294-a-finite-positive-window-contraction-with-global-signed-normal-injectivity.md)：同一G正窗有限收缩、真实标对<2.015和整个±.317法管注入；双正K肩同相宽付，完整横返/四目标标仍欠。
 
 - [R1295](R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)：同一R1291 G、内标整条带[-π/4,1]固定宽非线性等距族及全q SE3/±.30法管；仅统一小相位，完整横返与宏幅仍未付。
+
+- [R1296](R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)：同一G固定整正肩越实际外标，真q SE3、全±.316法管、距²≤2.8²−8τ；仅小τ，横返/宏幅仍欠。

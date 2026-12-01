@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T19:50:15.202834+00:00在公共Actions临时partial sparse clone真实git pull --rebase至aa7ffa8bcc012f01ecdc6c3f8f00c046a71e0eab；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T19:50:24.402237+00:00在公共Actions临时partial sparse clone真实git pull --rebase至1e1f75660588cd658e4778706b6c1476ce5fbb38；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE e8b9eb05进行中；root独占refs。科学仅公共Actions，原预算/父件不减，不增fixture/AST或准入门。先metadata；<100KB非binary整读；题≤200MB、MD<100KB、H<10KB、open<30KB。根15只退已完可复算输出，保完整源参/独立输入/实际run/whole身份；活父/prepared/未知保护。
 
@@ -80,3 +80,5 @@ root于2026-12-01T19:50:15.202834+00:00在公共Actions临时partial sparse clon
 - **最新发布。** 220–222实际main/全件身份已核；223真46725503500两普通提交：RET116 2ea4d180…、R1295 62b3e6db…。116直接净29530B，历史whole件/失败保；220–223全log仍待metadata整读。
 
 - **R1295。** 同一G内标整条带[-π/4,1]固定宽精确族、全q SE3及±.30法管已付；相位仍小，完整横返/宏幅未付。[证明](results/R1295-a-fixed-width-isometric-continuation-through-the-whole-inner-marked-strip-of-the-ten-wave-input.md)。
+
+- **R1296。** 同一G正肩整宽越实际外标，精确族/真q回归、±.316法管及外标距²≤2.8²−8τ；仅小τ，宏幅/横返未付。[证明](results/R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)。
