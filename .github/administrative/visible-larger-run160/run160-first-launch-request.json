@@ -1,0 +1,40 @@
+{
+  "schema": "run160-root-bound-first-launch-request-v1",
+  "authorize": "START_THE_COMPLETE_ORIGINAL_RUN160",
+  "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "admin_control_ref": "visible-larger-run160-control",
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "packet_manifest": {
+    "path": ".github/administrative/visible-larger-run160/run160-administrative-manifest.json",
+    "bytes": 6429,
+    "git_blob_sha": "5324bd868edae68dd5496d2e145ee9d54f743657",
+    "sha256": "0a875fc666f2751fe314ccfe177717b2c1cfb403bb3e134833dfff30e0e6be0f"
+  },
+  "launcher_source_sha256": "acfd88b0241e0032776b4873b27372160933e146b4757b0e292251d4c0ef6295",
+  "parent_receipt": {
+    "schema": "run160-actual-uploaded-parent-v1",
+    "kind": "original_refine",
+    "source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "admin_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "original_root_run": 46588052099,
+    "run_id": 46596424172,
+    "run_attempt": 1,
+    "artifact_id": 15465091214,
+    "artifact_name": "run158-full-46588052099-refine-46596424172-1",
+    "archive_bytes": 25521166,
+    "archive_sha256": "108e230124839614ec478ac5004dba14aba850320c0fc6883d58708554fb6b41"
+  },
+  "scope": "Root's sole first dispatch of the already published unchanged six certificate scientific files and ten administrative files. The bootstrap reads complete small input identities and actual parent metadata only. The unchanged original executor owns full archive restoration and scientific completion checks.",
+  "expected_original_dispatch_inputs": {
+    "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "root_run": "",
+    "unit": "0",
+    "activation": "BOUND_ACTUAL_PARENT",
+    "parent_receipt_json": "{\"admin_source_commit\":\"e60877cbff16c65cc24cad2903319a8ec06de575\",\"archive_bytes\":25521166,\"archive_sha256\":\"108e230124839614ec478ac5004dba14aba850320c0fc6883d58708554fb6b41\",\"artifact_id\":15465091214,\"artifact_name\":\"run158-full-46588052099-refine-46596424172-1\",\"kind\":\"original_refine\",\"original_root_run\":46588052099,\"original_source_commit\":\"e60877cbff16c65cc24cad2903319a8ec06de575\",\"run_attempt\":1,\"run_id\":46596424172,\"schema\":\"run160-actual-uploaded-parent-v1\",\"source_commit\":\"e60877cbff16c65cc24cad2903319a8ec06de575\"}"
+  },
+  "execution_claim": "Prepared administrative request only. No child PID, start, successful certificate or numerical result is invented."
+}
