@@ -53,3 +53,5 @@ Run157实际A2恢复已启动：bootstrap46583006111 success，恢复46583030452
 Run157全原父恢复46583030452已success；实际control artifact15455324443含1367原member及控制记录，refine46583103916已05:28:12运行原科学budget。当前不编造freeze g或数值，继续原全精化/audit与独立Run158实际宏spindle输入。
 
 Run158完整新输入已按原预算发布：两exact spindle核与全Hermite肩，12个完整设计分支、一次共同度量冻结、三级完整细化和全原审计。所有phase/material clock/整世界二jet真实进入原几何；原预算、全点对及真实整mesh保持。随后只填真实已发布S/A派发首次design。Run157继续自己的原冻结/细化，不移植其state/g；连续Gram/全tube/机器floor等未付项按原要求继续。
+
+R1252已把R1025真实双尾donor接到同一含宏spindle核的厚闭面，外open collar全部jets固定、整相位精确g及完整normal product已付。物理缩尺→小正坡→固定输入真实非零设计的次序不要求统一IFT半径，D<2.44/reach≥.327，四固定标记与真内盘倾角给每个正相位δE>0。宏核在此族逐点静止且δmat≤2ε，故仍须全局材料clock或新的真宏关节输入；小族本身不满足本题幅度标准，继续。

@@ -71,3 +71,5 @@
 - R1250：实际embedded rim自动付全quarter E3 holonomy/闭C² immersion；[全文](R1250-a-real-embedded-rim-pays-the-complete-order-four-euclidean-holonomy.md)。
 
 - R1251：两真实spindle核的合同a有限性与δE判据；[全文](R1251-two-spindle-disks-bound-the-number-of-material-parameters-giving-the-same-closed-image.md)。
+
+| R1252 | [含真实宏 spindle 核的厚闭面上的小等距族](results/R1252-a-true-small-isometric-branch-on-a-thick-closed-sphere-containing-the-macro-spindle-disk.md) | 实际固定外collar移植、同g、D<2.44/reach≥.327、δE>0；宏核静止，宏幅未付 |

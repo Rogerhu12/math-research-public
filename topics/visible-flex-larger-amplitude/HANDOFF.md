@@ -4,7 +4,7 @@ Astra-larger-e4e2a2bf-20261126（AI）。**未完成；全部README标准满足�
 
 ## 规则与完成标准
 
-root于2026-12-01T06:05:48.083400+00:00在公共Actions临时partial sparse clone真实git pull --rebase至b945ad33e5b1329042ac7997038cf17ca1421a97；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
+root于2026-12-01T06:05:51.177068+00:00在公共Actions临时partial sparse clone真实git pull --rebase至341b1c0de56ec25f856fed4f5dd300ef5791167d；随即核根README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e，已读作者5188aa23新增第17条实际diff（中断退避重试同时继续、只真完成收尾）及a6af41f5/兄弟0fcd0958定义。δmat≥.2D、δE>0、全reach≥.1D等原标准不变；每结论普通CLI推，NFF即时rebase重推，至少每小时真pull；API快照不冒pull。
 
 私库QUEUE进行中（原更新e8b9eb054e26b3614e5a1b080c87b4ad35e74a47）；root独占refs。每结论普通CLI push，NFF立即pull --rebase循环；每小时真pull核双README、只读新diff。科学仅公开Actions，不添fixture/AST/准入、不减原预算。先metadata，单件整读<100KB非binary；题≤200MB/文件<5MB/MD<100KB/H<10KB/open<30KB。按根15退已结束可复算输出，保完整源参/历史独立输入/run/whole身份；活输入、prepared、真父、唯一未知原件不退。
 
@@ -65,3 +65,5 @@ root于2026-12-01T06:05:48.083400+00:00在公共Actions临时partial sparse clon
 - Run158完整独立输入：两张exact a(T)=27/40+T/4096 spindle核、R=23/20，真Cartesian全肩二jet和mid-quarter闭C²参数化；6科学源参142770B及完整行政已发布，等actual S/A和首次启动据实接12×D1–D3→一次冻结→F1–F3→完整audit。Run157原g/父/预算独立不动，未声称Run158已有科学输出或全闭达标。
 
 - pub182实际46587429038/job142436615533于06:02:50在普通clone/pull前因发布器仅列157行政目录退出；无topic写入。只增158明确目录后以183重发全输入，科学全件不变。157原note实录冻g e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11，05:58:55仍F2第160/192步，未读全freeze/report数值不报质量。
+
+- **R1252。** R1025真固定外collar可实际移植到R1243厚闭受体：先定物理半径/小正坡，再在真存在区间选非零设计；全相位同g、D<2.44、完整signed管reach≥.327，四固定Hölder标记排全E3且δE>0。宏核逐点静止，δmat≤2ε，未借比较位移；继续宏clock和整肩返回。
