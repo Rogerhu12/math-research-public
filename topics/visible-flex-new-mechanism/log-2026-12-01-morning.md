@@ -679,3 +679,12 @@ f960548c68874f8e5264a24e368bd31118316693全文root与terminal分别手核。x=a�
 σ=t+t(1−t)a，sup|a|<1为全段正钟；Z真实新增同一aV及其两导，clock variation为t(1−t)f(Ys+V)，旧真实GL伙伴和六迹及160次清分母全部须使用新Z。身份钟时任何V都不改变原空间轨迹；端map及空间二jet保持，物理结点一/二时间导平坦时不同边V可C2接合。内部时与总max幅重新量，真自由端XYZ另付幅误差。
 
 附纯Killing刚轨单类的精确/近似限制根核：body frame α=dXᵀK/|K|不随钟变，精确rank-one平方相等给α+|K|dσ=±α，时间连续及初dσ0迫+，α0也dσ0；非零K的零像至多直线，浸入前像无内点，连续延全材。K全体不消时，Gram误差η给|w−α|≤(1+sqrt2)sqrtη（a>sqrtη支用sign连续及≤3η平方），所以δmat≤(1+sqrt2)sqrtη diam_g max|K|/min|K|。只限此单刚轨变钟，不是一般C2家族上界。新七源含真实自由XYZ和非刚父，不停在该封闭小类。
+
+
+## 2026-12-01 — 真实二次材钟两反解时刻的整材必要恒等
+
+<!-- reviewed-publication-key: r938-companion-time-identities-for-the-actual-quadratic-material-clock -->
+
+3ca4c756fb2b4a7ce40c7af4a74d23b8b396d3bd全文root核。exact实Gram清分母延到全实t；两标签弦≤dg使长除后的所有正次t商为共同平移。扣后W=X∞+R3(s)/(1+s²)²；a≠0和a0内部的导极限给X∞同g，稠密延全材但不授嵌入/reach。
+
+同s两实根c_i=t_i(1−t_i)满足和2s/a−(1+a)/a²、积s(s−1)/a²。两Gram相减再代回得 Tᵀb=|b|²((1+a)/(2a)−s)dlog|a|，TᵀT=g+s(s−1)|b|²(dlog|a|)²。对正则level用两次乘积求导给b⊥切/曲率，a²乘第二式跨正则0令b0；均是精确类必要式，没有近似误差界。新实际源同步放独立高商取消及不同材变proper rational XYZ，旧钟/有限费保留，不停在排除。
