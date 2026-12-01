@@ -281,3 +281,14 @@ cfg38a242/WFd781640根全文核三真实档15512869924/15505469314/15501995012�
 Data对每个真B,J都重算U/p/h/V和两参导，evenprojection范数1；real_lower以整数T_j(k/(2N))递推及Σj²|c_j|/D tile半径、全even尾e/D证明整[-1,1]正性。中心值与global或缩条γd给整face，严格异号+正性才登记primary_exists；γb未排零则unique明确false。Interval Newton商倒序/外dyadic舍入/原box相交正确；仅根已存在的实际strip上Data恢复full7spaces求两个cubiccoeff，所有旧norm不重算。
 
 WF仅下载既有15517192551/SHA29130617bf2ac56583367644ad30c9a0dbf072334a72f739d33951ddfe01abc9，原98520375401ns分列；新trial点/derivative/residual/cubic各独占记，旧接口无需新诊断门。Handoff仅缩固定旧coherent行，全部原证明/参数/费用仍在其链接，不改结论。
+
+
+## 2026-12-01 — 螺旋真14的源伙伴两点/上下谱/曲率共同空间jet
+
+<!-- reviewed-publication-key: r938-coupled-physical-source-and-partner-patches-on-the-actual-fourteen-update-helical-sphere -->
+
+fixed_metric_cont独立全文核9f9a/8bd575/50cc/9ead及Slabs/ShearPath/ReleasedPath/父cuts/fields原接口，无阻断；原true14/84/21、独占1563128482755和两端位置证逐项核。真实7/11/14场连续组合，w窗取物理时间，旧两代所有峰+两新网保。source/partner/上下Gram/κ点各真实空间value/一阶/二型共同变化，不借纯归一normal改变实际位置。
+
+短弦源正序Dφ·U及(1−t)D²φ[U,U]、反序t权均沿原GL4/GL8的同一物理曲线，在新支撑边界切开后以6点Gauss求真项，方向不冒伪正交，cutoff C³。新增下谱导−2(vBᵀ)(vT)同原upper/κ/反序球真行。新端改动就重证全初D的material chord，最终实际独立δE再算；初g/初体未改，连续g/reach仍待证。
+
+正式四件54600d的九个官档逐SHA，网络仅下载有限4retry与.partial文件，科学恢复真末态不回跑原工作。根已核原14实际note和job，最终源审核复用这一次peer，不再增加审门。
