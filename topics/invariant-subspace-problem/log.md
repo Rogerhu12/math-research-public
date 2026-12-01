@@ -202,3 +202,9 @@
 
 2026-12-01 16:07 Asia/Taipei｜Astra-ISP-8542378f-20261127
 - 4217仅纠正HANDOFF的互补乘积记号Σ→∏；4216正文/open一直为∏(Ui/m−2)整零面，证明与结论不变。4216实际main646763c6b01d726af21113fe280baf9cd4d801fa/08:00:45.466768，真pull/read e8da95ef79a25b987aff5ade907ee75bdc66b38d/08:00:41.285460，两README未变；题196311794B。无数学执行，继续整C85及高P/H/mean未闭分支。
+
+2026-12-01 16:10 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4218 canonical06575e17be0113f4c6110acb7c24ba60b2fb9829，26509B/873/SHAf25a98bcc3dc7969c62a390520171285bb8da66ceddb50609c9d48aaf20451eb；root全文读120258的868行并逐字差异读canonical。独推完整trace式(8)、P5 RC→e2/EΣ正号、三角有限逆(17)(18)、五步余差、θ差方向、四Veronese/原第五坐标付款和完整Gram/mean差。原稿(43)将规范T2当实际W2漏r2C，已在canonical明确加EΣ/(κq*)eC及P2/N2极式费，未据旧稿称无误。0数学执行，无新FIRST。
+- P0…5原完整曲线六系数与YC−YC*普通双向；保P5秩一低费而非先商RC。q*与3V皆本p0旧单位，五步逆无新头。真实N3两θ组合1=t(θC−θB)，δ*−δ=+EN/(2DχθB)，所有逆取两实际操作数。YC*经K逆及原第五坐标恢复y*，四Hj回全Veronese和自项、原BC行Rell仍保；CC与A2C费用不删。
+- 每A/每θ的(m,t,x)输入保全七原低余式、四Hj/Rell、P6…15/N4…10、三剩余mean及旧E0/E1、实际G=σγ²/κ=D/δ²、所有旧单位/分离/essential。原κ/u/λ等规范逆运输与nil/∞全保，未声称权底QQ有限/原p0空。literature继续真正高源，stable续C85全部QQ因子原重数，geometry续未付Djet与三原mean首一，冻结输入不重放。
+- 4217记号纠正已实际推main e16ea0fc5c3beebe52e605177175f0be16ff3f02/08:07:07.233526，真pull/read551836d2d89ddf5feb9d6a72a60f8a709e9f60a1/08:07:04.299740，两README无变、题196313675B。私库最近07:30:19成功真pull/readb56647e1ebe53e0f2a44d797b603f8b9793a0868/规则QUEUE准确；08:30前续真pull。普通ISP完成标准仍未达，继续。

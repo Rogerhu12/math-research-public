@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **整个p0的真实P0–P5双向反演、唯一第二活动列和三参数完整相容输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md)。完整873行纯证明，保P5的RC/EΣ和二阶C分量费，固定五步有限反演接两θ原N3，四Veronese/BC/全七低源/剩余高P/N/五mean与物理尺度同点保；含两A、simple∞及全nil，不称权底有限或原图空。4215冻结尾不使用。
+
 - **严格总和二的互补四分量普通CRT、真实P前两jet与两位置相对恢复** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-four-component-CRT-and-two-true-P-jets-position-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-four-component-CRT-and-two-true-P-jets-position-recovery.md)。只实际Θ头付款，未付共轭整零面保四CRT/全nil；每分量保v整二次及全qt/原恢复费，P1/旧unit头P2和两个primitive四次给Artin保留底上≤32，含整v≤64且仍保xc/xd/w。全31/原尺度同点正反，未称整面闭或全位置有限。
 
 - **整个p0的七真实余源QQ(t)[m]固定输入及唯一120秒边界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-full-seven-QQt-m-fixed-support-power-and-pure-t-ordinary-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-full-seven-QQt-m-fixed-support-power-and-pure-t-ordinary-first-input.md)和[完整执行回执](notes/2026-12-01-unit311-entire-pzero-full-seven-FIRST-timeout-8542.json)。4215唯一120.059748824s/−14，完整15真值/八低零/84核/全NUM-DEN返，仅首PB扫描gcd_m23。PC起后六扫描、七最终整除、固定目标、Cclear和ordinary尾全未返冻结；无纯t/成员/有限结论，改接独立真实P0…5位置输入。
