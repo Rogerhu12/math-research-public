@@ -4,9 +4,9 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：ff3659b8b420c1376df4642dc29f42ce21251936（2026-12-01 21:56:24 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：c7896b440f91f99e33f489d33d9326ca4f263ded（2026-12-01 22:00:55 UTC）**。最新固定父头两规则及本次编辑文件空差异；根§12/16/17及§8照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
-最近真实 pull **21:30:53 UTC，150117c6f13098c134bc760a371e1855c9f9708a**。主run46749677053/job143008977677及22.04备用46749677119/job143008978002同秒完成，两份完整日志已读；相对4a97c19f两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2130.md)；13325blobs/114126593B，无超限MD。**下一实际≤22:30:53，约22:00提前请求**。
+最近真实 pull **21:30:53 UTC，150117c6f13098c134bc760a371e1855c9f9708a**。主run46749677053/job143008977677及22.04备用46749677119/job143008978002同秒完成，两份完整日志已读；相对4a97c19f两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2130.md)；13325blobs/114126593B，无超限MD。**下一实际≤22:30:53；2026-12-01 22:00:54 UTC已请求202612012201双路，待实际日志**。
 
 本地20:44:59曾部分clone/pull至af656b31、两README空差异/树干净/无AGENTS；[记录](notes/2026-12-01-native-pull-recovery-2044.md)。现环境再unavailable，API/纸推继续。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。macos46737313684已取消steps:null未计实际pull。旧20:14–16完整三回执和限流恢复保前态。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
