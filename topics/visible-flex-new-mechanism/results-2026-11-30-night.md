@@ -318,3 +318,5 @@
 - [B0实际末态的两势正向回收](scripts/r940b_fit_the_returned_whole_sphere_through_its_spatial_screw_quotient_and_two_material_potentials.py)：同一真实位置的外螺旋投影与全球材料势。
 
 - [真39的完整末端与非线性晚弧后继](computations/request-r938-change-the-whole-terminal-of-the-39-update-nonlinear-helical-sphere-20261201.json)：真实晚时XYZ与整端径/双幅同场重算。
+
+- [H71真实一端符号与第四空间阶](results/R935-one-strict-elliptic-cubic-sign-and-the-measured-fourth-spatial-order.md)：参数零点未闭，真四阶大残量直接给下一修正。
