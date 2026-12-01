@@ -19,7 +19,7 @@ def backup_final(wire,out):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--root',type=Path,required=True);ap.add_argument('--steps',type=int,choices=(32,64),required=True)
+    ap.add_argument('--root',type=Path,required=True);ap.add_argument('--steps',type=int,choices=(32,64,128),required=True)
     a=ap.parse_args();r=a.root.resolve();lev=a.steps
     d=r/'design';base=r/'base';joint=r/'joint'
     ring=joint/'ring-target-002';field=ring/'field-008.npz';geo=ring/'geometry-008.json';history=ring/'history.json'
@@ -51,8 +51,8 @@ def main():
     parent=r/'step-science';parent.mkdir(exist_ok=True);folder=parent/f'steps-{lev}';folder.mkdir(exist_ok=True)
     if lev==32:n0,p0,j0,w0=stage16/'portable-native',prior16,stage16/'independent-cut/boundary.npz',stage16/'portable-wire/004.output'
     else:
-        low=parent/'steps-32';before=read(low/'complete.json')
-        assert before['steps']==32 and before['field']==FIELD and before['metric']==METRIC
+        low=parent/f'steps-{lev//2}';before=read(low/'complete.json')
+        assert before['steps']==lev//2 and before['field']==FIELD and before['metric']==METRIC
         for k,v in before['manifest'].items():assert digest(low/k)==v
         n0,p0,j0,w0=low/'portable-native',low/'root',low/'independent-cut/boundary.npz',low/'final-wire/004.output'
     work=r/f'steps-{lev}-working';work.mkdir(exist_ok=True);N=work/'native';wire=work/'wire';rt=folder/'root'
@@ -67,7 +67,7 @@ def main():
     packed=folder/'portable-native'
     for n in ('binding.json','runtime.json','ready.json','initial-export.json','native/native-manifest.json'):
         dest=packed/n;dest.parent.mkdir(exist_ok=True,parents=True);shutil.copyfile(N/n,dest)
-    extra=['--coarsest-root',prior16] if lev==64 else []
+    extra=['--coarsest-root',prior16 if lev==64 else parent/'steps-32/root'] if lev>=64 else []
     try:
         py('q151_step_refine.py','--work',N,'--prior-work',n0,'--prior-root',p0,'--prior-boundary',j0,'--prior-output',w0,
            '--out',rt,'--wire',wire,'--workers',4,'--span',18,*extra)
@@ -80,7 +80,7 @@ def main():
     py('q151_core_circle_readback.py','--work',N,'--root',rt,'--cut-jets',j/'jets.json','--collar',collar,'--out',circles)
     hull=folder/'continuous.json'
     py('q151_core_hull.py','--work',N,'--circles',circles,'--collar',collar,'--geometry',geo,'--template-certificate',cert,'--out',hull)
-    same=['--compare',(parent/'steps-32' if lev==64 else old16)/'repaired-first-span.json']
+    same=['--compare',(parent/f'steps-{lev//2}' if lev>=64 else old16)/'repaired-first-span.json']
     seam=folder/'repaired-first-span.json'
     py('q151_splice_first_span.py','--field',field,'--geometry',geo,'--deep-frame',hull,'--circles',circles,
        '--cut-jets',j/'jets.json','--work',N,'--out',seam,*same)
@@ -88,13 +88,18 @@ def main():
         lcir,lhull,lcut,lbind,lcollar=old16,old16/'continuous.json',j0,canon/'registered-eight/binding.json',canon/'canonical8'
         compare_prior=[]
     else:
-        low=parent/'steps-32';lcir,lhull,lcut,lbind,lcollar=low/'circles',low/'continuous.json',j0,n0/'binding.json',low/'canonical'
-        compare_prior=['--predecessor',low/'16-to-32-entire-height.json']
+        low=parent/f'steps-{lev//2}';lcir,lhull,lcut,lbind,lcollar=low/'circles',low/'continuous.json',j0,n0/'binding.json',low/'canonical'
+        compare_prior=['--predecessor',low/f'{lev//4}-to-{lev//2}-entire-height.json']
     difference=folder/f'{lev//2}-to-{lev}-entire-height.json'
     py('q151_step_circle_difference.py','--lower-circles',lcir,'--upper-circles',circles,
        '--lower-deep',lhull,'--upper-deep',hull,'--lower-cut',lcut,'--upper-cut',cut/'boundary.npz',
        '--lower-binding',lbind,'--upper-binding',packed/'binding.json','--lower-collar',lcollar,'--upper-collar',collar,
        '--out',difference,*compare_prior)
+    if lev==128:
+        ordered=[stage16,parent/'steps-32',parent/'steps-64',folder]
+        py('q151_cut_refine_channels.py','--boundaries',*[u/'independent-cut/boundary.npz' for u in ordered],
+           '--jets',*[u/'jets/jets.json' for u in ordered],'--out',folder/'all-cut-channels.json')
+        py('q151_cut_step_sensitivity.py','--work',N,'--levels',parent/'steps-64',folder,'--out',folder/'cut-step-sensitivity')
     rules(r)
     files={str(p.relative_to(folder)):digest(p) for p in folder.rglob('*') if p.is_file() and p.name!='complete.json'}
     result=dict(steps=lev,field=FIELD,metric=METRIC,source_state=read(rt/'return.json')['root'],manifest=files,

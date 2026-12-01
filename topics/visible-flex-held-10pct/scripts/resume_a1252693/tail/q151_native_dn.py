@@ -124,7 +124,7 @@ def main():
     parser.add_argument('--workers',type=int,default=2)
     parser.add_argument('--angular-port',type=Path,help='Source-checked zero-height graph at the requested order and fixed depth')
     parser.add_argument('--angular-modes',type=int,choices=(32,40,42,44,48),default=32)
-    parser.add_argument('--nonlinear-steps',type=int,choices=(16,32,64),default=16,help='Actual original RK steps per represented profile before cusp subdivision')
+    parser.add_argument('--nonlinear-steps',type=int,choices=(16,32,64,128),default=16,help='Actual original RK steps per represented profile before cusp subdivision')
     for name in ('step-reference-work','step-reference-root','step-reference-boundary'):
         parser.add_argument('--'+name,type=Path)
     parser.add_argument('--same-order-radial',action='store_true',help='Bind a nested M32 same-metric radial refinement with the original full-H and genuine preceding native cut')

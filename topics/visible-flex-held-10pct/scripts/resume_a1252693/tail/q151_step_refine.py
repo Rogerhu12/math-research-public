@@ -25,7 +25,7 @@ def bind_refinement(args,source,modes,depth):
     prior=read(old/'binding.json');cfg=read(old/'runtime.json');rec=read(cut.with_name('return.json'))
     unchanged={k:v for k,v in prior.items() if k!='nonlinear_integration_refinement'}
     assert unchanged==source and depth==cfg['depth'] and modes==cfg['modes']
-    n=cfg['steps'];assert args.nonlinear_steps==2*n and n in (16,32)
+    n=cfg['steps'];assert args.nonlinear_steps==2*n and n in (16,32,64)
     assert cfg['linearSteps']==2048 and cfg['quadrature']==512 and cfg['spacing']==2
     assert rec['verified'] and (rec.get('verified_nonlinear_deep') or 'audit' in rec)
     assert rec['field']==source['annulus_sha256'] and rec['metric']==source['annulus_geometry']
@@ -125,7 +125,7 @@ def main():
     for key in ('work','prior-work','prior-root','prior-boundary','prior-output','out','wire'):
         ag.add_argument('--'+key,type=Path,required=True)
     ag.add_argument('--resume-state',type=Path)
-    ag.add_argument('--coarsest-root',type=Path,help='On the 64-step grid, compare the authenticated 16- and 32-step roots using the same actual 64-step residual')
+    ag.add_argument('--coarsest-root',type=Path,help='Compare the two immediately coarser authenticated roots in this exact fine-grid residual')
     ag.add_argument('--workers',type=int,default=4);ag.add_argument('--span',type=int,default=18)
     a=ag.parse_args();assert 1<=a.workers<=4 and a.span>0
     out=a.out.resolve();out.mkdir(parents=True,exist_ok=False)
@@ -144,18 +144,18 @@ def main():
     save_json(out/'step-grids.json',dict(original_first_fine_input=init,binding=file_sha(w/'binding.json'),
               field=bound['annulus_sha256'],metric=bound['annulus_geometry'],refinement=check,**reported))
     if a.coarsest_root:
-        assert before['steps']==32 and cfg['steps']==64
+        assert before['steps'] in (32,64) and cfg['steps']==2*before['steps']
         earlier=read(ow/'binding.json')['nonlinear_integration_refinement']
-        assert earlier['original_RK_steps']==16 and earlier['preceding_root']==file_sha(a.coarsest_root/'verified-state.npz')
+        assert 2*earlier['original_RK_steps']==before['steps'] and earlier['preceding_root']==file_sha(a.coarsest_root/'verified-state.npz')
         with np.load(a.coarsest_root/'verified-state.npz') as z:
             baseline=z['states'].copy()
         assert baseline.shape==Y.shape and np.isfinite(baseline).all()
         e16=b.run(baseline,False);e32=b.run(Y,False)
         assert min(e16['A'],e16['D'],e32['A'],e32['D'])>0
-        save_json(out/'same-64-residual.json',dict(fixed_field=bound['annulus_sha256'],fixed_metric=bound['annulus_geometry'],
-                  steps=[16,32],reference_RK_steps=64,both_original_full_F_values=[public_row(e16),public_row(e32)],
+        save_json(out/f"same-{cfg['steps']}-residual.json",dict(fixed_field=bound['annulus_sha256'],fixed_metric=bound['annulus_geometry'],
+                  steps=[earlier['original_RK_steps'],before['steps']],reference_RK_steps=cfg['steps'],both_original_full_F_values=[public_row(e16),public_row(e32)],
                   decreases=e32['norm']<e16['norm']))
-        print('SAME 64-STEP PHYSICAL EQUATION ON BOTH COARSER ROOTS',read(out/'same-64-residual.json'),flush=True)
+        print(f"SAME {cfg['steps']}-STEP PHYSICAL EQUATION ON BOTH COARSER ROOTS",read(out/f"same-{cfg['steps']}-residual.json"),flush=True)
     if a.resume_state:
         side=read(a.resume_state.with_suffix('.json'));assert side['binding']==file_sha(w/'binding.json') and side['state']==file_sha(a.resume_state)
         with np.load(a.resume_state) as z:Y=z['states'].copy()

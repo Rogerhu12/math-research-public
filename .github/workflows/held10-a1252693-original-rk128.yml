@@ -1,0 +1,160 @@
+name: Held10 original RK128 on the paid original RK64 physical root
+'on':
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-original-rk128.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-original-rk128-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  original-refinement:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/design
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15371560027'
+        run-id: '46401640368'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/template
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15504422526'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/base
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15513542776'
+        run-id: '46686173152'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/feedback
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15517271140'
+        run-id: '46696279690'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/canonical16
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15518065886'
+        run-id: '46702668848'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid32
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15519463248'
+        run-id: '46702668848'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid64
+    - name: Restore hash-bound physical sources and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'RESTORE'
+        import json,os,subprocess
+        from pathlib import Path
+        s=Path(os.environ['TOPIC'])/'scripts'; w=Path(os.environ['RUNNER_TEMP'])/'source-work';w.mkdir()
+        ms=[s/'nonlinear_tail/m3_coupled_seed_deliverable/m3_source_recovery_manifest.json',s/'nonlinear_tail/adaptive_coupled_seed_deliverable/sources_manifest.json']
+        revisions={x['revision'] for p in ms for x in json.loads(p.read_text())['files']}
+        for rev in sorted(revisions|{os.environ['RULES_READ']}):
+            subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',rev],check=True)
+        commands=[
+         ['nonlinear_tail/adaptive_coupled_seed_deliverable/recover_sources.py','--repo','.','--output',str(w.parent/'factory')],
+         ['nonlinear_tail/m3_coupled_seed_deliverable/recover_m3_source.py','--repo','.','--dest',str(w/'recovered')],
+         ['nonlinear_tail/m3_sparse_shooting_deliverable/make_sparse_source.py','--source-recovery',str(w/'recovered'),'--dest',str(w/'sparse')],
+         ['resume_m3/install_shared_tail_engines.py','--copy-from',str(w/'sparse/bundle/topics/visible-flexible-closed-surface'),'--source-topic',str(w/'periodic-source'),'--manifest',str(w/'shared.json'),'--export-modules',str(w/'shared-modules')],
+         ['resume_n4_tail/install_periodic_quadrature.py','--source-topic',str(w/'periodic-source'),'--manifest',str(w/'periodic.json')],
+         ['resume_m3/install_bounded_chord_tail.py','--copy-from',str(w/'periodic-source'),'--source-topic',str(w/'chord-source'),'--manifest',str(w/'chord.json')]]
+        for name,*args in commands:subprocess.run(['python',str(s/name),*args],check=True)
+        RESTORE
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Read both complete accepted artifacts and diagnose the three already returned cut matrices
+      run: |
+        python - <<'PAID'
+        import hashlib,json,os,shutil,subprocess,sys
+        from pathlib import Path
+        r=Path(os.environ['RUNNER_TEMP']); dest=r/'step-science';dest.mkdir()
+        expected={32:('fce7e0e5efdd0938e5885f1498704d30ff69c1a7d3244aad6abb3472e09f20d3','178bb78b4297d9821da4c7267b20212535865ca3183d8ea9e1151c96b7fff9d4','435845de348fc3a08af066548d665565354a6e3088051e99068e3b68107accc8','7df1d89436a4e72a1f97be03dd209c8f220b445b4b336cce13553378360d94ab'),64:('e7efa2e6d4582509bfc4100f86134fee2df3aca34b89f627da9c5cbe22e40040','95e0dfa0f4511fd92af8920388ba34d8d35cb8ef5c706fbd0077a08e6b09376a','4026cb0532ad9095f8d218e585628fd6bd7c04ad3da144c933d6c4286914fbc8','74f2f8044549a782738c2345e922d69f443347dda870c289e7ce96dca49f5f1c')}
+        def sha(p):
+            with p.open('rb') as h:return hashlib.file_digest(h,'sha256').hexdigest()
+        for n,sha_set in expected.items():
+            candidates=[p for p in (r/f'paid{n}').rglob('complete.json') if json.loads(p.read_text()).get('steps')==n]
+            assert len(candidates)==1
+            src=candidates[0].parent.resolve();rec=json.loads(candidates[0].read_text())
+            for name,token in rec['manifest'].items():
+                f=(src/name).resolve();assert f.is_relative_to(src) and sha(f)==token
+            assert (sha(src/'root/verified-state.npz'),sha(src/'final-wire/004.input'),sha(src/'final-wire/004.output'),sha(src/'independent-cut/boundary.npz'))==sha_set
+            d=dest/f'steps-{n}';shutil.move(str(src),str(d))
+        cuts=sorted(p for p in (r/'feedback').rglob('boundary.npz') if p.parent.name=='independent-cut' and sha(p)=='5b630d9bde632b177d8cc97fcfce75d579aa73a8a1e6231b11f94e534ada533e' and (p.parent.parent/'jets/jets.json').is_file())
+        assert cuts, 'Missing the signed original 16-step actual cut'
+        old=cuts[0].parent.parent
+        stage=Path(os.environ['TOPIC'])/'scripts/resume_a1252693/tail/q151_cut_refine_channels.py'
+        subprocess.run([sys.executable,'-u',str(stage),'--boundaries',str(cuts[0]),str(dest/'steps-32/independent-cut/boundary.npz'),str(dest/'steps-64/independent-cut/boundary.npz'),
+                        '--jets',str(old/'jets/jets.json'),str(dest/'steps-32/jets/jets.json'),str(dest/'steps-64/jets/jets.json'),'--out',str(dest/'paid-three-channels.json')],check=True)
+        PAID
+    - name: Solve only the 128-step original nonlinear equations from the accepted 64-step root and full tangent
+      run: python -u "$TOPIC/scripts/resume_a1252693/tail/q151_step_stages.py" --root "$RUNNER_TEMP" --steps 128
+    - name: Refresh the two rules before preserving this level
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-original-rk128-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |
+          ${{ runner.temp }}/step-science/steps-128
+          ${{ runner.temp }}/step-science/paid-three-channels.json
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: warn
