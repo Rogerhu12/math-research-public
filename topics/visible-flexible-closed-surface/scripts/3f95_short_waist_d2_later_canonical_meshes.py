@@ -1,4 +1,4 @@
-"""Write and integer-check the e7c42f or 6ad9 complete position meshes."""
+"""Write and integer-check the 6ad9, e7c42f or 93c5 complete position meshes."""
 from argparse import ArgumentParser
 from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
@@ -19,15 +19,22 @@ def main():
     parser=ArgumentParser()
     parser.add_argument('field_root',type=Path)
     parser.add_argument('out',type=Path)
-    parser.add_argument('field',choices=('6ad9','e7c42f'))
+    parser.add_argument('field',choices=('6ad9','e7c42f','93c5'))
     args=parser.parse_args()
     ids,names=BASE,NAMES
-    if args.field=='e7c42f':
+    if args.field in ('e7c42f','93c5'):
         desc=json.loads((args.field_root/'cubic-knots-rim.json').read_text())
         if not desc['inner_equator_free'] or desc['continued_from']!='06cfaff2b4b9ab92cc126ab493b2e04b14272cc6d4162ac81976be8a8b243e78':
             raise ValueError('wrong free-rim replacement')
         ids=BASE+(CHILD,)
         names=NAMES+('cubic-knots-rim',)
+    if args.field=='93c5':
+        sixth=json.loads((args.field_root/'angular17-radial56.json').read_text())
+        if (not sixth['inner_equator_free'] or sixth['previous']!=CHILD
+                or sixth['ancestors']!=list(ids[3:]) or sixth['material']!=BASE[2]):
+            raise ValueError('different sixth position group')
+        ids+=('93c5bd81d6bdeef00d20fa51393ddeea207dc27853909b4b16d7bcd99f85766e',)
+        names+=('angular17-radial56',)
     path=Path(__file__).with_name('3f95_short_waist_d2_marked_meridian_meshes.py')
     spec=spec_from_file_location('canonical_mesh',path)
     mesh=module_from_spec(spec)

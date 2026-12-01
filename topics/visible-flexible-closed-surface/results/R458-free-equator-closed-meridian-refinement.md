@@ -81,3 +81,19 @@ node scripts/3f95_short_waist_d2_streamed_6ad9_tube.cjs INPUT 6ad9-before-stream
 python scripts/3f95_short_waist_d2_later_canonical_meshes.py INPUT meshes-6ad9 6ad9
 python scripts/3f95_short_waist_d2_later_canonical_meshes.py INPUT meshes-e7c42f e7c42f
 ```
+
+## Complete normal tube for the new 93c5 physical position
+
+The closed six-increment position 93c5 uses the same first five physical groups as e7c42f. The additional 2,915 coefficients have SHA-256 `93c5bd81d6bdeef00d20fa51393ddeea207dc27853909b4b16d7bcd99f85766e`. Its whole-domain upper is 0.08403000000000001, strictly below the actual e7c42f point lower 0.08410781402047975. Its complete Gram receipt is `36b690c3031735f92812dc3a26b72d07d76d4c45095b2d05a877bcf063e1f04f`. A witnessed value exceeds 0.08332485118323027. [Complete spectral proof and physical replay](../notes/2026-12-01-3f95-93c5-seventh-closed-meridian-decrease.md)
+
+Applying the same signed normal-coordinate tests to all six increments independently certifies reach at least 0.3833 at every phase. The 8,192- and 16,384-angular levels left 50,231 and 378 cells, respectively. Their 1,512 dyadic children at 32,768 angular intervals were all paid. The cumulative mass is exactly (217476891287506927172765898210474459136/(16384·2^{112})=W). The lowest four margins exceed 5.69340087e−8 for curvature, 2.48681233e−7 for transversality, 0.04274486811 for radial distance and 0.41070247959 for the degree ray. The complete tube receipt is `db7855078a57c6e3895adb7fd631af954d00b32e552080c2e10bdf6955790a33`.
+
+The initial diameter of this actual position is below 3.831524375079434. Its reach ratio exceeds 0.10003851 and its full material displacement ratio exceeds 0.05037159. Its four image marks are transverse, with minimum vertical transversality above 0.1171746244351. The endpoint chord joining centers 2 and 3 changes by more than 0.1389955450044. Thus the endpoint images are incongruent.
+
+| Phase | Bytes | Signed volume | STL SHA-256 |
+|---|---:|---:|---|
+| 0 π | 3744350 | 15.716650879 | `24a7c209b05840470fe7e7255e05f02634a0c552dcf4ebcaf6f34bbd76cf0730` |
+| 1/4 π | 3741568 | 15.716649936 | `57f43425efbded40d70c6a9bc64e12bcc74569be30c95cbe39ad7f4430e11b53` |
+| 1/2 π | 3750886 | 15.716700265 | `ee5e1b0ea4c5c39ab1abb11162b01f02c153366ce98ff00b7976a2405fe1ff05` |
+
+The three separately distributed meshes each have 6,120 vertices, 18,360 edges, 12,240 triangles and Euler characteristic zero. Exact integer tests on the decimal vertices give positive facet transversality and one positive regular-ray hit. The combined receipt is `f7c6929dd4ecb77c86c40621a59bea6787d7c65f00ba1ef870081395c50bf0ba`. Reproduce the three frames using the same mesh CLI with final argument `93c5`.
