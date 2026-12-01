@@ -67,3 +67,5 @@ root于2026-12-01T06:05:51.177068+00:00在公共Actions临时partial sparse clon
 - pub182实际46587429038/job142436615533于06:02:50在普通clone/pull前因发布器仅列157行政目录退出；无topic写入。只增158明确目录后以183重发全输入，科学全件不变。157原note实录冻g e6c1c23a79d9a8b1bec8636ebec39c7c26f0e5df6f3c0049eed1920c95158f11，05:58:55仍F2第160/192步，未读全freeze/report数值不报质量。
 
 - **R1252。** R1025真固定外collar可实际移植到R1243厚闭受体：先定物理半径/小正坡，再在真存在区间选非零设计；全相位同g、D<2.44、完整signed管reach≥.327，四固定Hölder标记排全E3且δE>0。宏核逐点静止，δmat≤2ε，未借比较位移；继续宏clock和整肩返回。
+
+<!--run158-spindle-cores-->157 [original full budget](notes/run158-spindle-cores-46588052099.json) actual dual-README pull f392887b24cc363fad12a521fb9dfddf7dbd2e32
