@@ -454,3 +454,5 @@
 - [R269：同一真实waist与严格负区上的free首两符号](results/R269-exact-free-first-amplitudes-on-the-true-waist-and-strict-domain.md)：由同锚全tuple的o(n^-1)及两相Cesàro分离，唯一恢复真实leading/first振幅；严格域保留−pS交叉、完整均值与单侧seam导数。
 
 - [R270：加宽内谷后的真实全正区continuation](results/R270-full-positive-continuation-on-the-widened-valley-domain.md)：新域谷内pointwise 1e−5、独立nonmean L²门6.5e−7，全scalar/Gram/high65/紧性自证；L²<2.237e−7，排全部r≥21/64，只余根部接触或t1。
+
+- [R271：真实terminal有符号shear和free腰输入](results/R271-signed-terminal-shear-and-exact-free-waist-inputs.md)：2449闭频带含无限尾得|tA−1|<.008119002、|tB/tA|<.032955845；证明真实V实性与tA保偶根，给腰差完整三项身份，低轴有符号修正未丢。
