@@ -17,8 +17,8 @@ def module(name):
     return value
 
 
-B=module('3f95_short_waist_cooriented_child_cover')
-M=module('3f95_short_waist_cooriented_correlated').M
+native=module('3f95_short_waist_cooriented_correlated')
+B,M=native.B,native.M
 T,S,I,rat=B.T,B.S,B.I,B.rat
 TUBE=Q(59,160)
 DIAM=10*TUBE
