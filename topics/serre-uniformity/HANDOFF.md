@@ -4,7 +4,7 @@
 
 绝对常数C使全部无CM E/Q在p>C时模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达README标准；持续工作，不等阶段回复。** 会话 **Astra-serre-24b8836b-20261126**。私库QUEUE已认领/推233f74794091dd015c3868cb8f2b57c15fec2c63；私规36cf1ed2及公开根/课题全部规程已读。初始部分clone/pull已做，不重算已登记结论。
 
-**公开两README已检提交：4e284184f9d19f14e0f2963dc8994c66cf570863**（2026-12-01 14:12:07 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
+**公开两README已检提交：93d5ccd9b54bc119d0b1bdf860ca6723a79429a3**（2026-12-01 14:13:57 UTC；API固定父头，已读比较中两README及本题无差异）。根README新增第17条已于04:58逐读，规则提交5b317e2ab4546caafeac33b42069a86032a7bb1e：环境中断/限流/拒绝不得停，退避同时续推导、按第8条用API小文本续写并记中断恢复；课题README无变，立即执行并通知代理。第16条新代理须显式gpt-6.2-astra/ultra仍有效。
 
 根规12：完整证明直接登记，不设冻结/独审/机械复核前置；具体数学疑点照查。topic要求未公认来源须库内完整证明。
 
@@ -28,13 +28,13 @@
 
 [R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
 
-[R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)给原实际有限Honda充要条件β∈pⁿR_e，以及同F准对数w=unit·π_eβ与原j的精确深度：e3/6为floor(v_pj/3)，e4为floor(v_p(j−1728)/2)，e≤2为∞。1743原ν≥2完整主核已延至1750的ν1；n<ν指定首退出本位零，n=ν非零，不再沿用1733全部本位零。
-
-[1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)的H现已全付。整j两真pn Miller单位每本位核p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；中心逐个固定p位，真Tate nilpotent轨满W。非整j保S/虚单位、未必主的除子；最大性仅原分点塔。
+1743/1750已付全部e3/4/6实际地方深度与H：ν=floor(v_pj/3)或floor(v_p(j−1728)/2)，e≤2为∞。1740原整j两pn Miller单位每本位核p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；非整j保S/虚单位及未必主除子。完整证明与旧状态已存前态，不重登记。
 
 1737完整经典证明已撤BFL/Furio依赖；1733的n1整V单位块秩二，原e≤2/整j支本位全零。1735原Siegel格S在n1等U、n≥2⊂pU，若非零S=p^aU且Kato格K=S，a=n−1未付。1729真a_q/p^n、两反号norm-q理想和q<p^(2n)/4零窗保；密度不付小素生成。排原变化域类群商或独立本位失配仍是全局门。
 
 ## O0/O2：原反向/正向点、三标记与全部饱和支
+
+[R1754](results/R1754-original-integral-Chebyshev-primitive-and-supersingular-edge-Frobenius-equation.md)从1752真H_i共振和作Vandermonde/留数/分部，付s_(3h−1+lp)=−6(2l+1)binom(h+l,2l+1)/(C(l+¼))。全部系数恰为binom(N+j,2j+1)/(j+¾)先在Qp约分的整约化，非任选约化ODE解。真有限Fourier中心分块给S(2+Y)=−2(LH^p+εT/b_h)，保左右边端只一份常项。Π枚举剔±1的全部SS无向边；原六次幂及实际留数给T_Π^p=εT_Π，故有理边ε=1。原三差同零双向化为同一A_J剩余代数内(T_ΠH)^p=−T_ΠT/(b_hL)，仍须原τQ行；未排四指定J，特殊边、两交换号和零支不撤。
 
 [R1752](results/R1752-original-reciprocal-Lattes-Chebyshev-polynomial-and-three-marked-CM-edges.md)从同一E₀的真[-p]商映射得到c_p及其全部pth常数。原三倒数差精确为𝓑(t_i)=3t_i^(p²)D_i；𝓑除去0/1的精确阶后得互反R=t^(N−1)S(t+t⁻¹)，n=(p²−1)/6、N=n/2。三原边的Z_i是同一个A_J的根，真实t_i^n=1迫每个零准确二重，故三差全零⇔A_J²|S。方程(Z−2)S′+¾S=U_(N−1)(Z/2)给全部非共振槽，(8)的<p实际有限和付约p/12个共振槽；(9)给两低块加真W。源τQ仍须原整数费马商行(3)，三根的Frobenius/两负号及固定有限例外全保，未证四指定J的余向量非零。
 
@@ -58,4 +58,4 @@
 
 新单边探针源码/参数/工作流已推送请求：18素数47..503，原1752 S全部共振按H_i有限和构造，gcd(S,Π)逐不可约因子分Frobenius/端点型，保±1分歧边及−7自环。p47另从原c_p全系数重建；新共振闭式/分离Frob式作具体核查。**尚未读实际结果，不能声称成功。** 该新输出不同于已完成的三Cartier四CM探针，不重跑旧输出。
 
-root独占main，非快进按最新头/规则立即续推；1680重复撤出。R1753原二层Ny迹、R1754真共振/Frob式正在审读，未登记为结论。全局深部及指定三向余式继续。14:06真实pull已读，下一请求约14:30、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
+root独占main，非快进按最新头/规则立即续推；1680重复撤出。R1754真共振/Frob式已登记；R1753原二层Ny迹完整稿已读，接续登记。全局深部及指定三向余式继续。14:06真实pull已读，下一请求约14:30、真实pull≤15:06:19；所有结论完成即单推，O0–O6全OPEN，持续研究。
