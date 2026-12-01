@@ -4,7 +4,7 @@ import numpy as np
 
 class ImplicitGreen:
     """W H^-1 W^T with the original per-column normalization."""
-    def __init__(self, C, context, jac, field, scale, unit, metric_rows, batch=24, compact=None):
+    def __init__(self, C, context, jac, field, scale, unit, metric_rows, batch=24, compact=None, saved_normalizer=None):
         diagonal=np.broadcast_to(scale[...,None],field.shape).ravel()
         if (context.shape!=field.shape or context.field!=C.B.sha(field) or
                 not np.array_equal(context.scale,diagonal)):
@@ -14,13 +14,18 @@ class ImplicitGreen:
         n=self.white.shape[0]
         self.shape=(n,n)
         self.batch=batch
-        norm_squared=np.empty(n)
-        for a in range(0,n,batch):
-            block=self.white[a:a+batch]
-            solutions=self.inverse(block.T.toarray())
-            norm_squared[a:a+block.shape[0]]=np.asarray(block.multiply(solutions.T).sum(axis=1)).ravel()
-        lengths=np.sqrt(np.maximum(norm_squared,1e-22))
-        self.normalizer=unit/np.median(lengths[:metric_rows])/lengths
+        if saved_normalizer is None:
+            norm_squared=np.empty(n)
+            for a in range(0,n,batch):
+                block=self.white[a:a+batch]
+                solutions=self.inverse(block.T.toarray())
+                norm_squared[a:a+block.shape[0]]=np.asarray(block.multiply(solutions.T).sum(axis=1)).ravel()
+            lengths=np.sqrt(np.maximum(norm_squared,1e-22))
+            self.normalizer=unit/np.median(lengths[:metric_rows])/lengths
+        else:
+            self.normalizer=np.asarray(saved_normalizer,dtype=float)
+            if self.normalizer.shape!=(n,) or np.any(self.normalizer<=0) or not np.isfinite(self.normalizer).all():
+                raise ValueError('invalid saved Green column scales')
         self.unit=unit
         self.cached={}
 

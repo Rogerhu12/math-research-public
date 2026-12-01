@@ -219,10 +219,15 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
             raise ValueError('parent is outside the hard paired metric budget')
         if stage and physical_stage[0]=='observe':
             folder=Path(physical_stage[1])
+            checked=gs[0].__dict__.setdefault('observed_staged_physical_lines',set())
+            key=(C.R.sha(c),stage.digest(folder/'manifest.json'),float(physical_radius))
+            if key in checked:
+                return None
             d,retained=stage.physical_candidate(folder,C,gs,c,old,ceiling,
                           mean_module.grid_signature(gs),physical_radius)
             exchange=stage.header(folder)['exchange']
             candidate,_,miss=trial_line(gs,c,s,d,retained,old,physical_radius,exchange,True)
+            checked.add(key)
             C.R.emit('staged-physical-line-observed',field=C.R.sha(c),direction=C.R.sha(d),
                      radius=physical_radius,selected=candidate is not None,
                      near_miss=C.R.sha(miss[1]) if miss is not None else None)
@@ -256,8 +261,8 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
         resource_event('near-metric-complete-derivative-ready', retained=len(retained))
         refresh(contacts,c,retained,old[0])
         resource_event('near-metric-complete-refreshed-contacts', walls=len(contacts.walls), metric=len(contacts.metric))
-        if separate_trial:
-            path,fraction=Path(separate_trial[0]),float(separate_trial[1])
+        for tested_path,tested_fraction in (separate_trial or []):
+            path,fraction=Path(tested_path),float(tested_fraction)
             if not 0<fraction<=1:raise ValueError('trial fraction')
             with np.load(path,allow_pickle=False) as z:
                 d=z['direction'].reshape(c.shape)
@@ -269,7 +274,7 @@ def install(C, restore, pricing, physical_geometry, ceiling, mean_module=None, p
             raise ArithmeticError(('parent violates a retained initial principal',old_margin))
         best = None
         for exchange in range(3):
-            inputs = model(contacts,newton,scale,material,grad,inverse,full_mean,old,retained,exchange+int(separate_trial is not None))
+            inputs = model(contacts,newton,scale,material,grad,inverse,full_mean,old,retained,exchange+len(separate_trial or []))
             if inputs is None:
                 return best
             lp,jac,bank = inputs

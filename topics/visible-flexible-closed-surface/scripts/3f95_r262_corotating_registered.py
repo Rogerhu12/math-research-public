@@ -33,7 +33,7 @@ def main():
     parser.add_argument('--near-physical-stage',nargs=2,metavar=('produce-or-observe','FOLDER'))
     parser.add_argument('--bridge-from-field',type=Path)
     parser.add_argument('--near-physical-radius',type=float,default=2.)
-    parser.add_argument('--near-physical-separate',nargs=2,metavar=('PRICED_DIRECTION','ALPHA'))
+    parser.add_argument('--near-physical-separate',action='append',nargs=2,metavar=('PRICED_DIRECTION','ALPHA'))
     parser.add_argument('--branch-mask-probe',nargs=2,metavar=('DIRECTION','FRACTION'))
     parser.add_argument('--positive-branch-probe',action='store_true')
     parser.add_argument('--previous-retained-field',type=Path)

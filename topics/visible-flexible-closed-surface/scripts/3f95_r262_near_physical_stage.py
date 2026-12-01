@@ -111,8 +111,27 @@ def price(folder,radius):
     diagonal=np.broadcast_to(scale[...,None],c.shape).ravel()
     ctx=SimpleNamespace(shape=c.shape,scale=diagonal,field=sha(c),inverse=factor)
     jac=csr_matrix((get('data'),get('indices'),get('indptr')),shape=m['matrix'],copy=False)
+    # Every radius on this packet uses the same complete scaled Jacobian and
+    # inverse. Reuse only the fully evaluated and hashed diagonal norms.
+    identity=digest(folder/'manifest.json')
+    record=folder/'column-norms.json'
+    npy=folder/'column-norms.npy'
+    cached=None
+    if record.exists():
+        meta=json.loads(record.read_bytes())
+        if meta['packet']!=identity or meta['sha256']!=digest(npy):
+            raise ValueError('changed column scales or physical packet')
+        cached=np.load(npy,allow_pickle=False)
     bank=green.BANK.ImplicitGreen(SimpleNamespace(B=SimpleNamespace(sha=sha)),ctx,jac,c,
-                                  scale,1.,m['nmetric'],batch=8,compact=sparse)
+                                  scale,1.,m['nmetric'],batch=8,compact=sparse,saved_normalizer=cached)
+    if cached is None:
+        tmp=npy.with_suffix('.partial')
+        with tmp.open('wb') as f:
+            np.save(f,bank.normalizer,allow_pickle=False)
+        tmp.replace(npy)
+        write_json(record,dict(packet=identity,sha256=digest(npy)))
+    print(json.dumps(dict(stage='authenticated-complete-column-scales',packet=identity,
+                          reused=cached is not None,rows=jac.shape[0],sha256=digest(npy))),flush=True)
     newton=get('newton')
     lp=green.GreenLP(bank,jac@newton.ravel(),get('epigraph'),get('rhs'))
     proposal,report=lp.solve(radius)
@@ -146,7 +165,8 @@ def physical_candidate(folder,C,gs,c,old,ceiling,signature,radius):
         raise ValueError('foreign physical domain, budget, field, grids or objective')
     with np.load(folder/f'priced-{radius:g}.npz',allow_pickle=False) as z:
         d=z['direction']
-        if (str(z['base'])!=m['field'] or str(z['packet'])!=digest(folder/'manifest.json') or
+        if (str(z['base'])!=m['field'] or str(z['grid_sha'])!=signature or
+               str(z['packet'])!=digest(folder/'manifest.json') or
                str(z['direction_sha'])!=sha(d) or d.shape!=c.shape or float(z['radius'])!=radius or
                not np.array_equal(z['retained'],array(folder,m,'retained'))):
             raise ValueError('foreign priced physical direction')
