@@ -127,6 +127,7 @@ def main():
     parser.add_argument('--nonlinear-steps',type=int,choices=(16,32,64),default=16,help='Actual original RK steps per represented profile before cusp subdivision')
     for name in ('step-reference-work','step-reference-root','step-reference-boundary'):
         parser.add_argument('--'+name,type=Path)
+    parser.add_argument('--same-order-radial',action='store_true',help='Bind a nested M32 same-metric radial refinement with the original full-H and genuine preceding native cut')
     parser.add_argument('--physical-depth',type=int,default=8,help='Explicit native depth at this same angular order and fixed physical metric')
     parser.add_argument('--depth-reference-port',type=Path,help='Genuine same-order native port at the separately recorded shorter depth')
     parser.add_argument('--depth-reference-field',type=Path,help='Its original field with identical material rim, radial scale and continuous metric')
@@ -151,7 +152,10 @@ def main():
     chain=[]
     if not cfg['depth']<=args.physical_depth<=32:raise ValueError('Invalid requested physical depth')
     deeper=args.physical_depth>cfg['depth']
-    validate_field=deeper or args.angular_modes>32
+    if args.same_order_radial:
+        assert not deeper and args.angular_modes==32 and args.angular_reference_binding and args.angular_anchor_field and args.angular_anchor_boundary
+        assert not args.angular_germ_reference_field and not args.angular_prefix_port and not args.fixed_u_depth_boundary
+    validate_field=deeper or args.angular_modes>32 or args.same_order_radial
     assert bool(args.fixed_u_depth_root)==bool(args.fixed_u_depth_boundary)
     if args.fixed_u_depth_boundary:assert deeper and not args.angular_germ_reference_field
     if args.angular_germ_reference_field:assert args.angular_modes>32 and not deeper

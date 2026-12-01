@@ -13,15 +13,32 @@ from run_angular_refinement import BASE,BASE_FIELD,CASES,TAIL,digest,read,rules,
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,required=True)
     p.add_argument('--branch',choices=CASES,required=True);p.add_argument('--modes',type=int,choices=(40,42,48),required=True)
+    p.add_argument('--accepted-ring',type=Path,help='Re-evaluate the native map of a separately accepted full ring even if its newly requested shoulder has not returned')
+    p.add_argument('--native-anchor-field',type=Path,help='Named same-metric physical field for a returned lower-dimensional native anchor')
+    p.add_argument('--native-anchor-cut',type=Path,help='Its complete independently recomputed nonlinear boundary.npz')
     a=p.parse_args();r=a.root.resolve();m=a.modes;g=CASES[a.branch][0];path=r/('angular-'+a.branch);stage=path/f'm{m}'
     out=r/'actual-native';out.mkdir();selected=stage/'selected.json'
-    if not selected.exists():
+    if a.accepted_ring:
+        ring=a.accepted_ring.resolve();fresh=read(ring/'final.json');field=ring/fresh['field']
+        assert fresh in read(ring/'history.json') and fresh['accepted'] and fresh['metric']==g and fresh['modes']==m and fresh['original_node_mid_boundary_residual']<3e-9
+        assert fresh['field_sha256']==digest(field)
+        sel=dict(field_sha256=fresh['field_sha256'],metric=g)
+    elif not selected.exists():
         write(out/'status.json',dict(physical_metric=g,modes=m,root_verified=False,reason='No bound annulus and shoulder pair at this angular order'))
         return
-    sel=read(selected);field=path/sel['field'];ring=field.parent
+    else:
+        sel=read(selected);field=path/sel['field'];ring=field.parent
     h=read(ring/'final.json');assert h['metric']==sel['metric']==g and sel['field_sha256']==digest(field) and h['modes']==m
     orig=r/'design/replay/field-021.npz';assert digest(orig)==BASE_FIELD
     original_anchor=r/'complete-deep/jets09341/boundary.npz';ref=r/'complete-deep/native09341/binding.json'
+    assert bool(a.native_anchor_field)==bool(a.native_anchor_cut)
+    anchor_field=a.native_anchor_field or orig;anchor_cut=a.native_anchor_cut or original_anchor
+    if a.native_anchor_field:
+        ar=read(anchor_cut.with_name('return.json'))
+        assert ar['verified'] and ar['metric']==g and ar['field']==digest(anchor_field) and ar['boundary_sha256']==digest(anchor_cut)
+        assert h['anchor_field_sha256']==digest(anchor_field) and h['native_boundary_sha256']==digest(anchor_cut)
+        with np.load(anchor_field) as af,np.load(anchor_cut) as ac:
+            am=len(ac['U']);assert 1<=am<=m and ac['J'].shape==(am+1,am) and np.array_equal(ac['U'],af['y'][:am,0])
     cfg=r/'template';port=r/'graphs'/f'm{m}'/'linear-port.json'
     prefixes=[r/'design/port32/linear-port.json',*[r/'graphs'/f'm{o}'/'linear-port.json' for o in (40,42) if o<m]]
     cmd=[sys.executable,'-u'];work=r/'native-hi';root=out/'verified';wire=r/'wires';wire.mkdir()
@@ -29,7 +46,7 @@ def main():
     args=['--work',work,'--chord',r/'source-work/chord-source','--factory',r/'factory/bundle/topics/visible-flexible-closed-surface',
           '--template',cfg,'--annulus',field,'--history',ring/'history.json','--geometry',ring/h['geometry'],
           '--angular-port',port,'--angular-modes',m,'--angular-reference-binding',ref,'--angular-field-angles',h['angles'],
-          '--angular-anchor-field',orig,'--angular-anchor-boundary',original_anchor,'--workers',3,'--export-input-only']
+          '--angular-anchor-field',anchor_field,'--angular-anchor-boundary',anchor_cut,'--workers',3,'--export-input-only']
     for z in prefixes:args+=['--angular-prefix-port',z]
     if g!=BASE:args+=['--angular-germ-reference-field',orig]
     assert call('q151_native_dn.py',args)==0

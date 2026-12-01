@@ -93,6 +93,8 @@ def main():
     for k in ('work','prior-work','prior-root','prior-output','prior-boundary','out','wire'):
         p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--resume-state',type=Path,help='An accepted state and .json sidecar from this exact new factory binding')
+    p.add_argument('--prior-angular-status',type=Path,help='Original run_angular_native status at this same order and fixed metric')
+    p.add_argument('--expected-angular-output',help='Published original final F/J output SHA-256 for that high-order run')
     p.add_argument('--iterations',type=int,default=20)
     p.add_argument('--workers',type=int,default=4)
     p.add_argument('--span',type=int,default=24)
@@ -103,10 +105,45 @@ def main():
     working=wire/'trials';working.mkdir(exist_ok=False)
     assert 1<=args.workers<=32 and 1<=args.span<=1152 and args.iterations>0
     current=read(w/'binding.json');previous=read(ow/'binding.json')
-    checked=current['affine_validation']
     digest_current=file_sha(w/'binding.json')
-    assert checked['schema']=='q151-complete-affine-annulus-v1'
-    assert checked['anchor_native_boundary']==file_sha(args.prior_boundary) and checked['anchor_native_binding']==file_sha(ow/'binding.json')
+    high=args.prior_angular_status is not None
+    if high:
+        if not args.expected_angular_output or len(args.expected_angular_output)!=64:
+            raise ValueError('The original high-order final output SHA is required')
+        checked=current['angular_validation'];oldcheck=previous['angular_validation'];m=current['angular_modes']
+        assert m==previous['angular_modes'] and m in (40,42,44,48)
+        assert checked['schema']==oldcheck['schema']=='q151-angular-fixed-metric-v1'
+        assert checked['actual_order']==oldcheck['actual_order']==checked['annular_anchor_modes']==m
+        assert checked['model_at_annular_acceptance']=='full affine response at named nonlinear anchor'
+        assert current['annulus_geometry']==previous['annulus_geometry']
+        for key in ('verified_prefixes','actual_native_target_port_sha256','unchanged_log_end','same_native_h_hex',
+                    'analytic_cut','analytic_h','analytic_slope_twojet','base_metric','actual_coefficients_hex'):
+            assert checked.get(key)==oldcheck.get(key),key
+        assert checked['annular_endpoint_sha256']==file_sha(args.prior_boundary)
+        assert checked['annular_anchor_field_sha256']==previous['annulus_sha256']
+        assert checked['actual_inner_U_sha256']==hashlib.sha256(np.asarray(current['normalized_U'],'<f8').tobytes()).hexdigest()
+        oldstatus=read(args.prior_angular_status)
+        assert oldstatus['root_verified'] and oldstatus['new_outer_dn_verified']
+        assert oldstatus['physical_metric']==previous['annulus_geometry'] and oldstatus['modes']==m
+        assert oldstatus['annulus']==previous['annulus_sha256'] and oldstatus['actual_native_boundary']==file_sha(args.prior_boundary)
+        assert oldstatus['original_output']==args.expected_angular_output
+        op=args.prior_angular_status.parent/'outer';oread=read(op/'outer-dn.json')
+        assert oread['verified_nonlinear_deep'] and oread['source_field']==oldstatus['annulus']
+        assert oread['endpoint_source']==oldstatus['actual_native_boundary'] and oread['metric']==oldstatus['physical_metric']
+        assert oread['J_shape']==[3*m+2,m] and oread['packet']==oldstatus['outer_packet']==file_sha(op/'outer-dn.npz')
+    elif current.get('angular_validation',{}).get('same_order_radial'):
+        assert args.expected_angular_output is None
+        checked=current['angular_validation'];rr=checked['same_order_radial']
+        assert checked['schema']=='q151-angular-fixed-metric-v1' and checked['actual_order']==checked['annular_anchor_modes']==32
+        assert current['annulus_geometry']==previous['annulus_geometry'] and current['angular_modes']==previous['angular_modes']==32
+        assert rr['reference_binding']==file_sha(ow/'binding.json') and rr['prior_field']==previous['annulus_sha256']
+        assert rr['prior_cut']==file_sha(args.prior_boundary)==checked['annular_endpoint_sha256']
+        assert rr['fixed_H_sha256']==checked['actual_outer_H_sha256'] and rr['original_nodes']<rr['current_nodes']
+    else:
+        assert args.expected_angular_output is None
+        checked=current['affine_validation']
+        assert checked['schema']=='q151-complete-affine-annulus-v1'
+        assert checked['anchor_native_boundary']==file_sha(args.prior_boundary) and checked['anchor_native_binding']==file_sha(ow/'binding.json')
     previous_cut=read(args.prior_boundary.with_name('return.json'))
     assert previous_cut['verified'] and previous_cut['boundary_sha256']==file_sha(args.prior_boundary)
     assert previous_cut['field']==previous['annulus_sha256'] and previous_cut['metric']==previous['annulus_geometry']
@@ -141,7 +178,7 @@ def main():
         first_old=None
         prior_exe=w/'batch'
 
-    assert b.n==source_batch.n==1152 and b.m==source_batch.m==32 and b.zero==source_batch.zero
+    assert b.n==source_batch.n==1152 and b.m==source_batch.m==(m if high else 32) and b.zero==source_batch.zero
     assert b.off==source_batch.off and np.array_equal(b.ratio,source_batch.ratio)
     new_static=geometry_signature(b)
     if complete_prior:assert new_static==geometry_signature(source_batch)
@@ -152,12 +189,30 @@ def main():
         T=z['state_tangent'].copy();old_token=z['input_fingerprint'].item()
         assert z['columns'].item()=='cut_height_divided_by_working_radius_fourth_power' and float(z['computational_radius'])==b.zero
     last=read(old/'history.json')[-1]
-    native=read(args.prior_output.with_suffix(args.prior_output.suffix+'.parallel.json'))
-    assert native['success'] and native['with_jacobian'] and native['parent_returncode']==0
-    assert native['complete_output']['sha256']==last['output_sha256']==file_sha(args.prior_output)
-    assert native['native_cli']['sha256']==file_sha(prior_exe)
     prior_input,prior_token=wire_signature(source_batch,Y0)
-    assert prior_input==native['original_input']['sha256'] and prior_token==old_token==last['input_fingerprint']
+    side=args.prior_output.with_suffix(args.prior_output.suffix+'.parallel.json')
+    if high:
+        archived=args.prior_output.with_suffix('.input')
+        assert archived.is_file() and oldstatus['original_input']==file_sha(archived)==prior_input
+        assert oldstatus['original_output']==last['output_sha256']==file_sha(args.prior_output)
+        assert oldstatus['fresh_blocks']==last['blocks']==previous_cut['root_blocks']
+        assert oldstatus['actual_inner_min_A']==last['A']==previous_cut['min_A']
+        assert oldstatus['actual_inner_min_D']==last['D']==previous_cut['min_D']
+        assert previous_cut.get('verified_nonlinear_deep') or 'audit' in previous_cut
+        assert previous_cut['J_shape']==[3*m+2,m]
+        manifest=(ow/'native-manifest.json') if (ow/'native-manifest.json').is_file() else ow/'native/native-manifest.json'
+        om,nm=read(manifest),read(w/'native/native-manifest.json')
+        assert om['fixed_scope']==nm['fixed_scope'] and om['fixed_scope']['M']==m
+        for key in ('executable','cpp','header','parallel_wrapper'):
+            assert om['native_files'][key]['sha256']==nm['native_files'][key]['sha256'],key
+        assert om['native_files']['executable']['sha256']==file_sha(prior_exe)
+        if not side.exists():side=args.prior_output.with_suffix('.parallel.json')
+    if side.is_file() or not high:
+        native=read(side)
+        assert native['success'] and native['with_jacobian'] and native['parent_returncode']==0
+        assert native['complete_output']['sha256']==last['output_sha256']==file_sha(args.prior_output)
+        assert native['native_cli']['sha256']==file_sha(prior_exe) and native['original_input']['sha256']==prior_input
+    assert prior_token==old_token==last['input_fingerprint']
     archived_input=args.prior_output.with_suffix('.input')
     if archived_input.exists():assert file_sha(archived_input)==prior_input
     assert last['fresh_jacobian'] and max(last['blocks'].values())<1e-9
@@ -176,7 +231,10 @@ def main():
               all_static_geometry_sha256=new_static,source_graph_used=file_sha(w/'graph.json'),prior_mode='complete original first and final inputs' if complete_prior else 'actual portable final input/output rebuilt under new authenticated static stages',first_authentic_new_input=first_new,
               first_authentic_old_input=first_old,prior_state=file_sha(old/'verified-state.npz'),prior_FJ=last['output_sha256'],
               prior_tangent=file_sha(old/'node-tangents.npz'),prior_tangent_backward_error=tbw,
-              maximum_cut_coordinate_step=float(np.max(abs(dq))),prior_source_token=prior_token))
+              maximum_cut_coordinate_step=float(np.max(abs(dq))),prior_source_token=prior_token,
+              high_status_sha256=file_sha(args.prior_angular_status) if high else None,
+              authenticated_prior_outer_packet=oldstatus['outer_packet'] if high else None,
+              prior_original_parallel_sidecar=file_sha(side) if side.is_file() else None))
     del T,Y0,source_batch,ev0
     if args.resume_state:
         old_accept=read(args.resume_state.with_suffix('.json'))

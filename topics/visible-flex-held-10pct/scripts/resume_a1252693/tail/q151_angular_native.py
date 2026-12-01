@@ -81,7 +81,8 @@ def check_field(args,ds,saved,geom,port,field_sha,graph_chain):
         raise ValueError('High angular order requires the lower-order physical binding and the actual field angular quadrature')
     ref=read(args.angular_reference_binding)
     H=ds['Hphysical'];M=len(H);t=ds['x'];y=ds['y'].T;v=ds['dy'].T;na=args.angular_field_angles
-    assert M==port['modes']==args.angular_modes==saved['modes'] and M in ORDERS and (M>32 or args.physical_depth>8)
+    radial=getattr(args,'same_order_radial',False)
+    assert M==port['modes']==args.angular_modes==saved['modes'] and M in ORDERS and (M>32 or args.physical_depth>8 or radial)
     assert na>6*M and saved.get('angles',na)==na
     assert saved['field_sha256']==field_sha and saved['accepted'] and saved['radial_nodes']==len(t)
     assert y.shape==v.shape==(len(t),2*M+1) and all(np.isfinite(a).all() for a in (t,y,v,H))
@@ -106,6 +107,13 @@ def check_field(args,ds,saved,geom,port,field_sha,graph_chain):
     if args.physical_depth>8:
         from q151_depth_graph_chain import check_depth_reference
         depth_info=check_depth_reference(args,ref,ds,port,metric)
+    elif radial:
+        assert M==32==ref['angular_modes'] and args.physical_depth==8 and not graph_chain
+        assert field_port.resolve()==args.angular_port.resolve() and digest(field_port)==PORT32
+        assert ref['actual_graph']==port['graph_sha256'] and ref['graph']==port['verified_prefix_graph_sha256']
+        assert ref['template']==port['config_sha256'] and ref['annulus_geometry']==metric
+        assert args.angular_anchor_field is not None and args.angular_anchor_boundary is not None
+        assert ref['annulus_sha256']==digest(args.angular_anchor_field)
     else:
         assert ref['actual_graph'] in [p['graph_sha256'] for p in graph_chain if p['modes']>=32]
         assert ref['template']==port['config_sha256'] and ref['graph']==port['verified_prefix_graph_sha256']
@@ -158,6 +166,16 @@ def check_field(args,ds,saved,geom,port,field_sha,graph_chain):
                 assert metric_key(cells)==BASE and (ar['metric']==BASE or metric_key(specification(cells,az['coefficients']))==ar['metric'])
             assert az['x'][0]==t[0] and az['x'][-1]==t[-1]
             checked_rim_dimensions(az,af,ref)
+            if radial:
+                assert coeff is not None and word_bytes(az['coefficients'])==word_bytes(coeff)
+                assert word_bytes(az['Hphysical'])==word_bytes(H) and az['geometry'].item()==metric
+                oldx=az['x'];indices=np.searchsorted(t,oldx)
+                assert len(oldx)<len(t) and np.all(indices<len(t)) and word_bytes(t[indices])==word_bytes(oldx)
+                assert word_bytes(az['y'][:M,0])==word_bytes(ref['normalized_U'])
+                radial_info=dict(reference_binding=digest(args.angular_reference_binding),original_nodes=len(oldx),current_nodes=len(t),
+                                 prior_field=digest(af),prior_cut=digest(anchor),fixed_H_sha256=hashlib.sha256(word_bytes(H)).hexdigest(),
+                                 old_radial_words_sha256=hashlib.sha256(word_bytes(oldx)).hexdigest(),
+                                 new_radial_words_sha256=hashlib.sha256(word_bytes(t)).hexdigest())
             U,P,J=[z[key].copy() for key in ('U','P','J')]
             am=len(U);assert 0<am<=M and ar['J_shape']==[3*am+2,am]
             assert U.shape==(am,) and P.shape==(am+1,) and J.shape==(am+1,am) and all(np.isfinite(q).all() for q in (U,P,J))
@@ -181,6 +199,7 @@ def check_field(args,ds,saved,geom,port,field_sha,graph_chain):
                 annular_anchor_field_sha256=digest(args.angular_anchor_field) if anchor else None,unchanged_log_end=str(cc[-1][1]),
                 analytic_cut='(1/100000)*exp(-B)',analytic_h='ri/R',analytic_slope_twojet='(AA*ri,0,0)',
                 same_native_h_hex=float(h).hex(),cut_relative_difference_upper=math.nextafter(float(er),math.inf))
+    if radial:record['same_order_radial']=radial_info
     if germ_reference:record['same_germ_reference']=germ_reference
     if depth_info:record['same_order_depth_comparison']=depth_info
     if coeff is not None:record.update(base_metric=BASE,actual_coefficients_hex=[float(x).hex() for x in coeff])
