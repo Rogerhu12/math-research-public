@@ -6,9 +6,11 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 ## O6：全部非CM的首整退出
 
-[R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1暂只付首退出满W；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。
+[R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
 
-[R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；e3/4/6且ν≥2由R1743也已独证H；ν=1的完整结构仍待，不借新预印本分类。指数三时完整标量逐个固定三p位；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
+[R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1完整主核现由R1750补齐；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。
+
+[R1740](results/R1740-original-all-local-Cartan-types-Tate-depths-and-maximal-unramified-division-quotient.md)在实际本位H=H₀K_ν、指数ι=1/3的明确条件下，给原全塔最大处处未歧且全部p位全裂商W_b=(Z/p^b)²，b=min(n,ν−n,min_Tate{v_p(−v_qj)−n})。e≤2由1737经典证明无条件付H，允许全部非整j；e3/4/6且ν≥2由R1743也已独证H；ν=1完整结构已由R1750补齐，不借新预印本分类。原全N范围的指数三时完整标量逐个固定三p位；一般剩余指数ιg由1750给实际p位数ιloc/ιg，；全部Tate上位的实际nilpotent轨张满W。整j两真pn Miller单位的每个本位核恰p^(n−d)E_n、像(Z/p^(n−d))²，d=min(n,ν−n)；n1是整个V单位块的单射/零两端。非整j保真实虚单位与未必主的除子，b0时商确为零，不宣类群矛盾。
 
 [R1737](results/R1737-original-full-Cartan-depth-Miller-units-and-maximal-projective-split-quotient.md)保同一原最大Cartan深度n：原首退出W与真实局部Cartan满主单位逐层给G=π_n⁻¹N_n，真本位代数C′只在modp^n对齐；分解群D_n=1+p^nC′的闭正规包恰D_nK₂ₙ。故原分点塔中最大p全劈商精确为W_n=(Z/p^n)²，且降到同层射影M_n、包含M₂ₙ；Cl(M_n)/〈p位〉满射W_n，两实际反射域各有Z/p^n类群商，其中一个是真Q(j(E/C))的cyclic p^n同源域。完整m=p^n四个Miller函数根给同商两独立真全局单位，在原唯一p位为m次幂；不降范数至L₁，不将塔内最大性扩大为全部Hilbert类域，仍缺排原类群商或独立本位非零。
 
@@ -20,7 +22,7 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [R1724](results/R1724-original-first-integral-Cartan-exit-and-projective-class-group.md)以原非CM表示的最大整Cartan层n构造非零首退出c∈H¹(Q,W)，W为原射影Δ=D_(p+1)的忠实二维反Cartan模；主轴截取的乘法误差为p^(2n)。二次好超奇异范围内，Volkov真未分歧自扭与1+p^n整对齐给c在G_p为零。q≠p的真实Tate惯性恰(m_q/p^n)t_q·pr_WN_q，支撑精确为v_p(m_q)=n。故原Cl_𝔪(M)/p满射W，p唯一素完全分裂；无支撑时p²|h_M且两反射域各p|h_F，签名分别(2,(p−1)/2)、(0,(p+1)/2)。普通W商零则n=min v_p(−v_qj)。p≡1 mod12覆盖所有原非CM异常曲线；e3/4/6的p行保留。实际全局单位须满足所有原局部行和为零，尚未排该商或证明单位失配。
 
-实际所需是排原变化M的W类群商，或在(1724.25)同一Artin方向证明原单位失配。p位e3/4/6保留；actual同源商域和a_q/p^n读数已由1729付清，不以Chebotarev密度代小素数上界。
+实际所需是排原变化M的W类群商，或在(1724.25)同一Artin方向证明原单位失配。p位e3/4/6完整结构已由1743/1750付清；actual同源商域和a_q/p^n读数已由1729付清，不以Chebotarev密度代小素数上界。
 
 ## 原全局点与实际局部输入
 

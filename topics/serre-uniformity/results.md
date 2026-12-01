@@ -1,6 +1,8 @@
 # 结论索引
 
-- **原有限Honda的精确Cartan深度及字面j整除**：[R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1暂只付首退出满W；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。
+- **有限Honda一阶Baer和、全部地方主核及实际全球指数**：[R1750](results/R1750-original-finite-Honda-Baer-variation-and-depth-one-Cartan-kernel.md)在原有限Honda截断证明三重Baer和𝔈β+𝔈β′−𝔈₀=𝔈β+β′，真CM反号自同构使原一阶Galois差的C投影逐元素为零；故保留CM的两个主单位方向，与真首退出W合成完整K₁。联合1743/1737，所有原tame潜好SS类型均有H=H₀Kν，ν由原j给出。对全部非CM、p>37、剩余像⊂Nns，不预设全N，实际全球指数ιg=1或3、ιg|ιloc，G=π_n⁻¹Γ_n，p位恰ιloc/ιg。原塔最大全未歧且全部p位全裂商仍为W_b，b=min(n,ν−n,min_Tate(tq−n))；b0确为平凡商，非整j不换真单位，不推广整个Hilbert类域，O6仍OPEN。
+
+- **原有限Honda的精确Cartan深度及字面j整除**：[R1743](results/R1743-original-finite-Honda-Cartan-depth-and-exact-j-divisibility.md)在原e=3,4,6潜好SS曲线的实际有限Honda系统逐层证明：modpⁿ像进非裂正规化子⇔β∈pⁿR_e，二次商必须未歧（分歧e3/6无本征，e4反对角行列式被p除）。保同一个F的准对数比较强迫w=unit·π_eβ，递推在v(u)>1/(p+1)给v(w)=v(u)；故真实地方深度ν=floor(v_pj/3)或floor(v_p(j−1728)/2)。ν≥2时真CM模p^ν、首退出W及p次幂补全C给H=H₀Kν，独证1740的H。ν1完整主核后由R1750补齐；原全局n≤ν，n<ν本位零、n=ν指定类非零。原b0平凡商及O6全局矛盾仍保未付。
 
 - **真同源对数形状、两物理端及有限Abel转置**：[R1747](results/R1747-original-isogeny-shape-logarithmic-differential-and-two-marked-Abel-inputs.md)将原η高形状精确写成R/P，且R dX/(XP)=dlog M_SS，所有真实SS留数cβ∈Fp×。原正端−bR确在pure格（不自动在whole）；真负D_*R/P至少ceil(N/3)裸简单极非零、绝对Cartier全式已付，但乘实际Igusa坏权后所有内极逐点消，只余S_R=[u^(a−1)](1−u)^a D_*(1−u)R(1−u)，允许零。全r的Euler–Bézout伴随保两自由槽/P2/P3。两实际Abel形状共用正则W=(1−X)F R/P₀作有限分部，原完整N式(7)保整J⁰先总合/p、所有G★、公共Hensel数字与两导零支；仍未证指定根处非零。
 
