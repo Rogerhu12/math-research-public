@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-pzero-global-monic2-4245-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-high-PN-and-half-mass-4293-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -38,9 +38,9 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 2. rankH5：single5/4+1已闭；一般3+2、3+1+1、2+2+1、2+1+1+1及1⁵仍开。所有压缩前原来源、条件单位、旧成功/失败和准确开放边界保[4175完整open快照](notes/2026-12-01-open-before-entire-equal-base-exclusion-4175-8542.md)及其归档链，省略不关闭、已登记不重做。**一般3+2：** u0/A0/c0/p0/t0/v=p/Γ0/χ0/J0整面已闭，原Δ入I，x/y/B/R2等条件单位不迁全图。4075 run46452388423/job141966098642唯一120.108132614s/−14/RSS340012，15NUM/DEN及全45列已返、Hermite返回0；δ/(S Vbar)^δ/成员/纯x/原普通尾全冻结，不换算法/资源/同义输入续跑。
 
-**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** [全原十五源/整重数ordinary1](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[完整小回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保五因子/原幂/24列/16标签、全部费用与RAM身份；4170唯一33.091377805s/0成功永不播。等边所有内部子面/旧必要核皆历史，内部m/g/h/e/L等单头不得迁一般图。全部准确执行和冻结元数据保本次完整快照。
+**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付。** 全原十五源、三整因子重数、33原父/支持/尺度普通1及4170旧成功/4171冻尾的准确来源与范围保本次完整快照和原[完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)；不迁未闭一般311、不重做。
 
-**4290一般311整个𝒟0的Xi零面共同M_B=M_C0层已普通排除，整个J_X得到两头共同单位覆盖。** [完整普通排除](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-actual-three-means-S32-ordinary-exclusion-and-two-head-cover.md)把固定五源S32的六父DAG按真实P/N/mean/profile/原V定义返回，保K²及完整PK/onceδ交项、w900正清和六旧支持的有限几何和，给1∈I+(𝒟,Xi,M_B,M_C)。故仅在同原J_X范围有u_B M_B+u_C M_C=1；单M不全局倒置，其它Xi/𝒟面不迁。唯一run46737835154/job142966454929，61.287051462s/0/RSS104156、6082检查、全160列/32实际S边/原六父返回；[准确回执](notes/2026-12-01-common-M-S32-FIRST-complete-return-8542.json)，临时66238013B证书只留hash，成功永不播。4282位置3600/4284权64与联合230400及旧共同M0必要核转已闭层历史，不再作计算目标。原m/γ/κ及λ忠实二次自由物理层、全部15Gram/PN/五mean/最后Z/onceδ保；当前继续真实M_B开图及B/C交换的余高源，尚未排空整个J_X或一般311。
+**4293一般311整Xi的真实M_B开图已有四列完整高P/N非零普通必要式；整个图仍开。** 4290整J_M=I+(𝒟,Xi,M_B,M_C)普通排空；整J_X仅付(M_B,M_C)共同cover，单M不全付。唯一S32成功/全部160列与32边/原尺度和支持回返保4290及回执，成功永不播。[真实四列高P/N](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md)给两个15/10次式同一真实首一五次trace因子，全部25×25 Sylvester的21阶子式普通返回全P16/N11，保全部重数；固定全21子式平方和在裸四列参数非恒零。模3同原K有理专化秩23只证非恒零，不证明模其余旧源独立、空性或可反某一头。M_B图付实际J_A(x)/κ恢复，M_C图按真实交换；原第五列仍保BC/self/Veronese和全15Gram/五mean/一次δ/尺度/最后Z，不把L=0假列当物理列。
 
 **4176一般311的首均值/曲率共同零面已普通排除。** [完整32F²原终端](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)给1∈(I311,mraw,p)，仅付共同理想：mraw0中p、p0中mraw；不付单头全图逆。原全部even/odd/射影/κE2−4b(PB−PC)=32F²及finite替换/∞/nil费用保正文与本次完整open快照，独立于4170成功且不重播。两整面及一般311仍按各自原源继续。
 

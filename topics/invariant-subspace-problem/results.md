@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4293. 已证明：真实M_B开图四列的完整15/10次P/N共同五次trace因子与全部21阶子式普通必要式；同原K有理专化证裸参数非恒零，未证模其余源独立或空性。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-second-Gram-open-four-physical-columns-degree-five-common-trace-divisor-and-nonzero-high-PN-obstruction.md) 原普通父和全部nil/物理尺度费用保；一般Hilbert ISP未完成。
+
 - **4292. 已证明：严格总和二原P4唯一线性头的实际共轭给b块双因子与c/d互素三次分支。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-query-conjugation-P4-linear-head-cubic-and-double-factor.md)中准确η1=0满足(y+4)(3y−4)²(243y³−468y²+624y−64)=0，全部nil与普通原父误差保；η1开图唯一恢复query并给selected必要≤144。非零nil的η1整局部因子仍由4291≤288模型处理；不以共轭点冒充物理点，不宣称空性。
 
 - **4291. 已证明：严格总和二的四条实际mean与四trace普通等价，全部11源进入同一自由秩6模型及66相对列。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-four-actual-means-trace-equivalence-and-joint-rank-six-model.md)保真实P4、EQ/EK、AH与所有模型/支持/均值误差，真c/d交换固定分式双向返回原父；selected(w,ν,Y,Z)必要长度≤288。两primitive含σ=0已付，全部原尺度/28-FbarZ/nil保；没有单位证书或空性结论。
