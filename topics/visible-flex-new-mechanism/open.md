@@ -106,6 +106,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H105平方留数](results/R935-a-square-residue-and-one-regular-meridian-correction-for-the-full-thirteenth-response.md)：原T0 border Au=γe，真mode13余应力γT；Schläfli互易与实际LS旋转给γFtrue=(27/4)l²J+γ[Freg+(27/4)l(lE+Hr−HM)]。J/E/Hr/HM皆正则一维积分；整13项严格q⁴、两反射轴共用。新核仅3/8/13并恢复旧各节点reg；不宣γ=0能解受迫或J已有符号。
 
+- [拼接真4](notes/2026-12-01-r938-four-updates-of-the-joined-helical-and-cubic-sphere.md)：新4/22/2144369956488ns，η1.034703→.961483、κτ1.815961→1.769120、球1.912309→1.733144；新906面456标整链给像>.00968、材>.2977>.3D上。λmin反降至.3099315，仍非完整解；继续真正峰与两网，不拼取Cubic9别支指标。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
