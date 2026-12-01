@@ -1,0 +1,46 @@
+{
+  "actual_pull_utc": "2026-12-01T06:20:59.272211+00:00",
+  "actual_pull_returncode": 0,
+  "actual_pull_stdout": "Updating 560d3da..3bcabd8\nFast-forward\n topics/visible-flex-larger-amplitude/HANDOFF.md    |  4 +--\n .../notes/run157-curved-caps-46570754223.json      |  2 +-\n .../notes/run158-spindle-cores-46588052099.json    |  2 +-\n topics/visible-flexible-closed-surface/HANDOFF.md  |  4 +--\n ...12-01-3f95-r447-complete-run-46589360338-001.md | 20 +++++++++++\n ...12-01-3f95-r447-complete-run-46589360338-002.md | 26 ++++++++++++++\n ...12-01-3f95-r447-complete-run-46589360338-003.md | 20 +++++++++++\n ...12-01-3f95-r447-complete-run-46589360338-004.md | 26 ++++++++++++++\n ...12-01-3f95-r447-complete-run-46589360338-005.md | 20 +++++++++++\n ...12-01-3f95-r447-complete-run-46589360338-006.md | 26 ++++++++++++++\n ...riable-curvature-exact-moving-marked-annulus.md | 41 ++++++++++++++++++++++\n ...hort_waist_d2_material_chart_diffeomorphism.cjs | 41 ++++++++++++++++++++++\n 12 files changed, 226 insertions(+), 6 deletions(-)\n create mode 100644 topics/visible-flexible-closed-surface/notes/2026-12-01-3f95-r447-complete-run-46589360338-001.md\n create mode 100644 topics/visible-flexible-closed-surface/notes/2026-12-01-3f95-r447-complete-run-46589360338-002.md\n create mode 100644 topics/visible-flexible-closed-surface/notes/2026-12-01-3f95-r447-complete-run-46589360338-003.md\n create mode 100644 topics/visible-flexible-closed-surface/notes/2026-12-01-3f95-r447-complete-run-46589360338-004.md\n create mode 100644 topics/visible-flexible-closed-surface/notes/2026-12-01-3f95-r447-complete-run-46589360338-005.md\n create mode 100644 topics/visible-flexible-closed-surface/notes/2026-12-01-3f95-r447-complete-run-46589360338-006.md\n create mode 100644 topics/visible-flexible-closed-surface/results/R449-positive-variable-curvature-exact-moving-marked-annulus.md\n create mode 100644 topics/visible-flexible-closed-surface/scripts/3f95_short_waist_d2_material_chart_diffeomorphism.cjs\n",
+  "actual_pull_stderr": "From https://github.com/Rogerhu12/math-research-public\n * branch            main       -> FETCH_HEAD\n   560d3da..3bcabd8  main       -> origin/main\nUpdating files: 100% (1/1)\nUpdating files: 100% (1/1), done.\n",
+  "immediate_rule_checks": [
+    {
+      "ref": "origin/main",
+      "head": "3bcabd8eacfe079d1069b169d38ffc23a49aa18b",
+      "readmes": [
+        {
+          "path": "README.md",
+          "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/README.md",
+          "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "ref": "HEAD",
+      "head": "3bcabd8eacfe079d1069b169d38ffc23a49aa18b",
+      "readmes": [
+        {
+          "path": "README.md",
+          "expected": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "actual": "7995ed481ede27c17bd5bc67b80604612403a328",
+          "unchanged": true
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/README.md",
+          "expected": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "actual": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+          "unchanged": true
+        }
+      ]
+    }
+  ],
+  "repo": "/tmp/visible-larger-e4e2a2bf-20261201-public",
+  "scientific_execution": false
+}
