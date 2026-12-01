@@ -310,3 +310,5 @@
 - [B0双材料坐标实际零接受](notes/2026-12-01-r940b0-actual-two-coordinate-spatial-frame-return.md)：原选体未变，完整新试史及独占费用保本档。
 
 - [三次螺旋路径实际六次改变](notes/2026-12-01-r938-six-four-frame-changes-of-the-cubic-helical-motion.md)：真实原网度量峰下降，连续资格仍未成立。
+
+- [全三次时间胞的有限Cartesian双谱条件](results/R938-finite-cartesian-changes-controlling-both-gram-eigenvalues-on-an-entire-cubic-time-cell.md)：四控制共同变化，精确二次内锥护整时间。
