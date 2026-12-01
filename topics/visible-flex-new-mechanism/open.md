@@ -94,6 +94,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B可积分极§6](results/R940B-integrable-material-differentials-with-distinct-moving-time-poles.md)：C_j剔本层后E·T=E·C+iā dρ/(2ρ)；同整纬/带上先投去实profile列，再3×3Hermitian球面世俗求整null线与幅。单活动极精确等距会使闭正则纬切向全在一条实线，故必零；横截多极不受此排除，完整互馈仍须实解。
 
+- [R938保弦任意正面积](results/R938-prescribing-the-entire-area-by-an-affine-physical-change-fixing-a-material-chord.md)：真标弦为轴，(z,v)→(z+d·v,λKv)，K∈SL2；J=λ√(λ²n∥²+|K^-T(n⊥−dn∥)|²)严格从0到∞，任正总面积唯一λ。初K=I/d=0令λ0=1，真初D/弦幅保；两shear与3个SL2方向仍自由，真实g/厚/整像另求。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

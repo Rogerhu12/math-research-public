@@ -572,3 +572,12 @@ U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连
 根完整读43aac4新增§6，确认ea61原§1–5逐字prefix保存。自层regular向量(−iL+iLbar/2)dρ/ρ与E·E=0、E·Ebar=1给真(10)；Hilbert最小二乘ā=i U*CE/(U*U)且残量(I−Π_U)CE，整带实profile列V推广与deficient-rank正交投影无假唯一系数。M=C*(I−Π_V)C的单位null最小化等于实球最大nᵀAn−2v·n，phase由恢复幅抵消；旧层相互方程变化，不宣单步全残量单调。
 
 孤立活动极的完整正则level是圆；simple方程令dX(T)垂直ReE/ImE，只能沿固定实线且浸入非零，与闭圆坐标极值矛盾。C²标量2→1的Sard+连续性延伸到所有level；常ρ仅平移。其他pole在该level上皆常时同理，但横截pole有复regular切向，故不排除多极构造，也没有1e−6数值隙。下一真实B1父0b0d源才使用此构造，不改变已运行0973。
+
+
+## 2026-12-01 — 保一条真材料弦的任意正总面积与剩余五个空间方向
+
+<!-- reviewed-publication-key: r938-arbitrary-positive-total-area-by-a-physical-affine-map-fixing-one-material-chord -->
+
+根完整独立核85019ec单弦全范围正构造。实际两标始终非重合，时间紧性给弦长正下界及C²正交框；全空间仿射矩阵det=λ²、cofactor真范得J。任法向两平方项不同为0，故对λ严格增；λ→0一致趋0、∞正单调发散，连续正目标唯一C²根。K=I/d=0的点wise λ与λ²夹界给根在R和sqrtR之间，R可大于或小于1。
+
+轴线逐点固定保其真实标签弦证，初λ=1保整F0及D0。旧已证reach可按σmin²/σmax传递，无旧厚界就实际当前接触。剩余两shear与SL2三方向的隐导只用正分母∫∂λJ；全XYZ联合变化还要付真实法向/面积/轴变化，已通知源作者。任正有限求积同有唯一离散根但各规则根不同；实际cubic仅终端控制校正及传给邻控制不冒全时面积恒定。
