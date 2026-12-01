@@ -1,0 +1,114 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r940c-continue-both-actual-spatial-alternatives-with-moving-rims-and-two-marked-packets",
+      "message": "R940C: restore both actual nonrigid alternatives and jointly move spatial rims and material packets",
+      "map": {
+        "scripts/r940c_distances_between_three_moving_spatial_marker_rims.py": {
+          "blob": "8a09f5007423ed44cff3dc918e9421d9be135876",
+          "bytes": 7953
+        },
+        "scripts/r940c_restore_both_ends_and_native_contacts_of_a_returned_periodic_cartesian_family.py": {
+          "blob": "fa58f4bb6e230d5bf185b0e66dd1741b7e381791",
+          "bytes": 7649
+        },
+        "scripts/r940c_move_a_measured_material_packet_and_the_unlabelled_marker_rims_on_the_same_spatial_candidate.py": {
+          "blob": "5a2c63695b9a1cc098126bf66a77c89b603ddc86",
+          "bytes": 9536
+        },
+        "scripts/r940c_continue_the_complete_periodic_physical_family_with_subdivided_marker_curves_and_two_material_packets.py": {
+          "blob": "b9968aed01ed272ae8e649d0717042b4f1860b3f",
+          "bytes": 11185
+        },
+        ".github/workflows/visible-r940c-floating-marker-rims-and-full-spatial-recovery-on-the-two-returned-branches.yml": {
+          "blob": "89baed5fb812ba4f1cc3b5047ce4d50cce3b7d77",
+          "bytes": 3910
+        }
+      },
+      "title": "C180两个真实未接受体的全XYZ/三圈/双材包后继",
+      "open": "- R940C五源4d5683接15514996276真85/47：independent=null跳过，各自180XYZ/native bend/旧时刻三Gram/κ/有序伙伴逐原位恢复；同一实体上自由三圈与两标包及两O3共求。每候选重算真实F0、两材时端和全D上界，三圈高N独立读，非移植原刚参照精度。",
+      "log": "根此前已全文核三圈8a09，不重做其已刊证明。terminal_bvp_cont此次全文核fa58f4bb/5a2c6369/b9968aed及原Rule.coords/shift/target、AxialBend/MaterialXYZ、pooled/diameter_upper；saved跳过真实independent=None，从wide_actual/image_actual分别读取完整field/index/NPZ spatial_array，仅同索引合角色。原C25和两C180各原相的全部metric/κ/有序球对进入同一native bend+180XYZ，native角减2πj/k与原shift口径一致。\n\n材料包初端和当前端均用同raw[ix]真实label，反支撑也含两个活动端。每trial重算自身F0 pooled径、原真径弦及随q解析全D上式，三个实网两O3与三圈高N独包同时读；regularity/whole-material舍入仍明记float未证。根全文核新增89baed WF，原15491630297/6cffb9…与新15514996276/000587…官方ZIP完整SHA核，parentrun46668094973和fee正确；pip已block标量，未套H89错误。两候选均未接受，下一run从它们的实际完整空间场各自继续，非从刚体精度或滑动加tiny-shape拼装出发。"
+    },
+    {
+      "key": "r938-a-global-ambient-shear-prescribes-the-real-second-form-and-both-ordered-contacts",
+      "message": "R938: prescribe the real source curvature with one globally invertible physical shear",
+      "map": {
+        "results/R938-a-global-physical-shear-prescribes-the-second-form-and-both-ordered-contacts.md": "430f68b16689b767a147954818569d4d919213ea"
+      },
+      "title": "全空间可逆二次剪切的任意二型与正反接触",
+      "openArchive": {
+        "start": "- [B0法相位真1]",
+        "end": "- [R938真projective slab]",
+        "path": "open-progress-through-the-octic-returns-and-first-whole-time-gram-bounds-20261201.md",
+        "title": "原进展：首个octic实际返回与完整时间Gram输入",
+        "introduction": "以下为 open.md 中从B0法相位真1到首个R938真projective slab之前的逐字原记录。全部原材料/参数、成本、限定证明和未解范围保留；新记录从各自真实返回继续，不重新运行已付结论。",
+        "replacement": "B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram后继的逐条原文已[完整移存](open-progress-through-the-octic-returns-and-first-whole-time-gram-bounds-20261201.md)。原g/q、各费用、全部限定证明与未闭量词保留；以下接实际新后态。"
+      },
+      "open": "- [真全空间二次剪切](results/R938-a-global-physical-shear-prescribes-the-second-form-and-both-ordered-contacts.md)：Ev=0给Ψ=x+vφ(E(x−c))全幅显式逆/体积1，源φ=dφ=0使g不动、II精确加(n·v)BHBᵀ，可任意clip两主曲率；正反伙伴两式分别重读。只有已有全normal-ballτ且真全导界M/K，才得reach≥1/[M²(M/τ+K)]，不由单点降κ冒全厚。",
+      "log": "根新完整证明430f68：旧已刊材料two-jet与原双短弦传播直接引用，不重做其结论。新全空间Ψ=x+vφ(E(x−c))、Ev0，反变换x−vφ、detJ1、J^-T=I−qvᵀ全部精确。φ0=dφ0=0给真源位置/两切/法/g不动，II加(n·v)BHBᵀ；n·v非零恰使B=TEᵀ可逆，所以有限H直接实现任意对称II*和双κclip，v允许真实dyadic偏法。\n\n任意伙伴d′=d+vβ，源法分子n·d+(n·v)β；反序新法分子−[m·d+(m·v)(β−dφ(u)·u)]/|m−Eᵀdφ(m·v)|，不能对调源标签后还用旧normal。仅两cutoff真芯内dφ·u=2β，rank1指定uHu可消源法弦，其他所有伙伴再量。若同一原嵌入已有全两侧normal-ballτ，全Ψ/逆Jac≤M及Hess≤K，则Taylor+全逆Lipschitz给新半径1/[M²(M/τ+K)]；通过两个最近点的平方距离反证直接证reach，无新增外部引理。剪切M=(√(4+A²)+A)/2精确来自nilpotent2平面奇异值，K=|v|‖E‖²sup‖Hessφ‖。\n\n时间严格内窗保同一真两端/D/既有终材及像证；C²连续全族的嵌入性由全ambient逆继承。全厚需要原τ和真导界，当前rolling坏父不可借用；实际GL8分片degree11是浮伴随，非连续有向证。此次纯解析证明不冒科学数值运行或费用。"
+    },
+    {
+      "key": "r935-five-actual-positive-inner-stretch-returns-and-their-whole-diameter-bounds",
+      "message": "R935: record five complete positive-stretch returns and their real historical observations",
+      "map": {
+        "results/R935-five-returned-positive-stretch-centerline-trajectories-on-the-projective-material.md": "3b8bff04ae3891c2ab945ca11a851492cdc76f62"
+      },
+      "title": "H94五真返回0/9/0/6/5与原坏点的保存范围",
+      "hLabel": "H89真七支/H90真三支",
+      "h": "[H89七支/H94五支](results/R935-five-returned-positive-stretch-centerline-trajectories-on-the-projective-material.md) 同g889aa8ff…；H89官15512206494真1/1/4/4/0/2/0、shared15511801626真费保原note。H94官15512869924真0/9/0/6/5，新1662932036411ns；9的η1.34176/严材.249924/wholeκ1.79760/球负，5保首像矩仍失败。原H90三态/费保，H98接真9/5全部旧点；中体reach不迁新壳。",
+      "open": "- [H94五真返回](results/R935-five-returned-positive-stretch-centerline-trajectories-on-the-projective-material.md)：官15512869924/1662932036411ns，同889aa8ff固定g，0/9/0/6/5分别；真9严材.249924/wholeκ1.797599/球−.613267，保像5严材.227195/wholeκ2.651357。原旧11011/31峰各label/load原位记录已存，stdout只有新网极值，不凭此宣旧点降到这些值。接真9/5实体剪切与真实有限步。",
+      "log": "根全文核3b8bff note及job142801135447实际五条ACTUAL_POSITIVE_STRETCH_CENTER/末fee：run46691854931/head2cba8b458f3ee9fe69057238cf420a1d65f37835；同固定g889aa8ffd227a88426a19bd92392f78805174b23ffba02fbb721aba369df2f0b。五独立新接受0/9/0/6/5，不把它们叠作一父。真9η1.3417593710857303/样κ1.5911286699138079/样材.2823621134532598，真整D上12332482419157/4398046511104、有向材比3082188080636/12332482419157；wholeκ1.7975989096202103/球−.6132667956615514。保像5唯一个first-image保留flag=True，wholeκ2.6513571953342385/球−.611205245665961、有向材3528078324305/15528874811746，其余四未获此flag。\n\n全五实际完结后末fee1662932036411ns，不用末分枝print1662931979919替closing。官15512869924/665014B/SHA0b39753a2f06959945e87c4fc4cae40da76a852a559839f794cbbe00f9f172a3正式17:01:54上传，run17:01:58success。原H90三支727836944678ns及中体474343872812ns另账。旧坏点各自labels/load的二谱/双κ/四符号球保存summary，终stdout未逐点打印，不把新网峰冒原11011点修复值。"
+    },
+    {
+      "key": "r935-the-actual-thirteenth-eigenmode-is-a-uniform-near-kernel-with-independent-spatial-amplitude",
+      "message": "R935: bound the true thirteenth-mode metric derivative and derive coupled finite spatial directions",
+      "map": {
+        "results/R935-a-uniformly-small-metric-derivative-from-the-thirteenth-mode-and-its-coupled-finite-spatial-correction.md": "3b8f724b0b397da647e29ce79e5510562c3cdc12"
+      },
+      "title": "H97真13模全域一阶8.9e−7与两独立实体幅",
+      "open": "- [H97真近核](results/R935-a-uniformly-small-metric-derivative-from-the-thirteenth-mode-and-its-coupled-finite-spatial-correction.md)：原octic真even index1单位L2模构造完整XYZ，δG=δF=0、δE=2λρu cos(13p)/169；全极光滑，真整盒E/ρ/u粗有理界给相对一阶op<8.9e−7。有限s²Gram仍大，新增t·s和s²全XYZ二阶响应/独立真幅钟，原高场/已付W20不删，不把微分阈值当有限族达标。",
+      "log": "根全文核3b8f724b。真实Z=u cos(kp)e_r−u sin(kp)e_φ/k+H cos(kp)e_z，H=−[ρu′+(k²−1)ρ′u]/k²；逐式算角导给F/G线性严格0，H′与真H_k u=λu给E=2λρu cos/k²。L X与L^-T Z的交叉积不变，物理z就是高度故真g^{zz}≤1。两极用ζ=s exp(ip)、u=s^{k+1}A写出横向ζ^{k+1}/S·barζ^{k−1}及竖向Reζ^k，正规解A analytic确保真全极，而非删掉极帽。\n\n原已证整盒λ<23e−6，真实U及其导的有理粗界给ρ″/ρ<3.14、||u′||²<528，偶/半区积分和极端零迹给||u||∞<4.8；原P系数的x4≤x3界给ρ<.68，于是2·23e−6·.68·4.8/169<8.9e−7。这是单位whole-L2幅的真一阶量，完整有限Gram另有s²正项和真拟合残差，绝不宣达标。\n\n新实体Y+tV+sZ+t²W20+tsW11+s²W02保持原已付W20。混合8/10/12/14/16/18和纯0/2/24/26/28频来自3/13与水平tracefree权±2，全三strain一起拟合。固定时T0+sT1+s²T2给Gram4次/平方能量8次/导7次，实根只给浮提案，选统一三次clock后再读同场双腿；各旧高场/饱和本体保留。该纯解析新证无新数值费，后续待H95真实全末态绑定。"
+    },
+    {
+      "key": "r938-both-actual-material-and-unlabelled-motion-bounds-on-the-three-change-cubic-shell",
+      "message": "R938: prove both motion bounds on the same returned three-change cubic shell",
+      "map": {
+        "results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md": "8630740000ff87207d79ce568b50185ae2822445"
+      },
+      "title": "同一Cubic真3的严材料幅和整像正缺口",
+      "hLabel": "cubic又真23/双材钟真3",
+      "h": "[cubic真3/双钟原3](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic46696736525/15514922143，接23后真3/216/36，新806800850700ns、q0779dd1e…；η1.025300/κτ1.767164/球1.860762。467真标/906有向闭面给δE> .0098，严材>.3D同实体成立；g/厚仍开。原23/独立双钟3及各费保原note，两支不混。",
+      "open": "- [Cubic真3同场两严幅](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md)：q0779dd1e…，906整数有向面/467真标/边和0，真源及伙伴误差全扣，终点凸深对初443/5000给δE> .0098；同两真材标弦给δmat>.3D。此前旧内fan单独为0，新面链完成；η1.025300/κτ1.767164/球1.860762仍败，继续同一真实体。",
+      "log": "根全文读863074完整应用证明并逐项核job142818709861的R938_CUBIC_UNPAIRED_BOUND：true controls0779dd1e88756fe57aef3fcf53dca35000cc715bcc541aab2f94b6364d43cbdc。真两材弦下10617193557229121/36028797018963968，整初D上431093894299819/448600744132608，runtime material_proved true；该弦差/2对全部平移/两O3成立。\n\n新真源(1,−1,−.176470588235294,.647058823529412)，467真标/906面/整数有向边差0，每面正，2^-38格点面距284803023460713563144153464830152/2624865057684987366709703065408927，分别扣源18707031022799/288230376151711744和伙伴6106773705039/72057594037927936，真终深81975661321507295338636939822310123069341366645803/756565842924028453928037633412664216741886388338688。原初整深≤443/5000，整像Hausdorff商距离下为两深差/2，即9339954774023983950383003438717545916256395399372027/945707303655035567410047041765830270927357985423360000>.0098。support函数与真表面点各付一次h，故两O3全覆盖；既有movingfacet定理直接应用，不把Qhull当证。原fan afterdisplacement=0不删，新的certified chain给正。全g/厚未闭，不凭两幅收尾。"
+    },
+    {
+      "key": "r938-three-real-cubic-shape-changes-on-the-facet-and-two-area-rules",
+      "message": "R938: record three real cubic updates with the exact cost and both finite area rules",
+      "map": {
+        "notes/2026-12-01-r938-three-changes-of-the-cubic-helical-motion-on-the-facet-and-area-rules.md": "88979c2a1fe9067b654205147f9101e6863ed1bd"
+      },
+      "title": "Cubic真23后真3的精确费用与两面积实读",
+      "open": "- [Cubic真3原账](notes/2026-12-01-r938-three-changes-of-the-cubic-helical-motion-on-the-facet-and-area-rules.md)：46696736525/15514922143，3保/216试/36访，新806800850700ns。两有限面积只升.562571/.555966，对原.662019/.650898仍短；原全时float谱.315266到2.025300只管已标材迹，不作全表面证。下一全time隐λ和6参P接此末3。",
+      "log": "根全文核88979note及actualjob142818709861/源00af1c28fb4c4399b96777be87aa693fca3c1ef2：new3/cursor36/trials216/total_exclusive_ns806800850700。末η1.0252996584412317@1、κτ1.7671643912645616@.2698326969044278、ball1.8607622064478406@.7979530595138264、minλ.3152663388505346@.9574756833395314，0样重合。两个finite面积从.5614847728659944/.5549668525819239升.5625706067741965/.5559663934857885，而initialtargets .6620193316589427/.6508984535422055；均明确continuous_enclosure=false。\n\n末两signed mean curvature integral differences −.5198166915732774/+ .0026408895287586276，原13个material moments与两global signs各保。finite材迹全时float谱endpoint .3152663388505346/2.025299658441233，不冒真整面界。官15514922143/673287B/SHA0e86471580dc55b7c7cf03cabc97763d415a9ec4614538d22c9c67d78163c4b4在17:10:17正式上传；真正同场两幅见前一完整证明，现从真实末3接全时面积/6参metric空间，不重跑23或3。"
+    },
+    {
+      "key": "r938-two-actual-updates-on-the-independent-material-time-denominators",
+      "message": "R938: retain two real updates on the independent material-clock shell and its separate costs",
+      "map": {
+        "notes/2026-12-01-r938-two-spatial-changes-at-the-upper-and-lower-temporal-gram-witnesses.md": "fdaa91de94fa828e8b1ca5f5b2ddd0e2a88965bd"
+      },
+      "title": "独立双材钟接真3后真2的两全时谱坏点",
+      "hLabel": "cubic真3/双钟原3",
+      "h": "[cubic真3/双钟真2](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic15514922143接23真3/806800850700ns，q0779dd1e…；η1.025300/κτ1.767164/球1.860762，467标/906面证δE>.0098及材>.3D同体。独立[双钟2](notes/2026-12-01-r938-two-spatial-changes-at-the-upper-and-lower-temporal-gram-witnesses.md)15516740434接3真2/87/1724908893252ns，η.987237/κτ1.780858/球1.746244，严材保而像0。原各父/费保notes，分别续真全场。",
+      "open": "- [双材钟真2](notes/2026-12-01-r938-two-spatial-changes-at-the-upper-and-lower-temporal-gram-witnesses.md)：46691928131/15516740434，接3后2保87试、新1724908893252ns，clock2f8a2d6a…/XYZ0bb73e61…；η.987236884/κτ1.780857666/球1.746244028，严材>.3D而像0。球峰geometric .65860468对应physical .65947649，各时钟区别保留；从这组实际两数组接续。",
+      "log": "根全文核fdaa91note和job142801387456两次真实retained/末RESULT：源bcc9ccdb1533bc0dbaa02886fb95e198e544a1dc，true2/trials87/new1724908893252ns；clock2f8a2d6a5318eb01ddcef81621e236cb0d5854cacd0fc7d6cbd0f732d8164a4c、XYZ0bb73e619e1d67dc897719e17b6ba749210f93f53c17bcf45b35879040aa1b6a。第二末η.9872368842861063@geo.9574756833395314/κτ1.7808576655837682@.6750247665241869/ball1.7462440282962148@geo.6586046818487112、physical.6594764857443329/minλ.3235191321138901；不混几何和真实时间。\n\n末严材1302128926805521/4503599627370496、整初D431093894299819/448600744132608、material_proved true，但本独立有理支image_lower0/image_proved false；不移植Cubic真3的新像证。完整上/下时间交换记录在官档，没凭stdout补未印上界。官15516740434/173424B/SHA50a2950f8433f63c525e7ebfa56530245135e1b4579590b6831fcf62d974ec0d在17:10:27上传，前真3原费/两denominator/参考g保原档。"
+    }
+  ]
+}
