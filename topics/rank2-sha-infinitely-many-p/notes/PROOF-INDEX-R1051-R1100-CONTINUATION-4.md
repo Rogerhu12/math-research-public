@@ -19,3 +19,5 @@
 已证明：原固定c=685标架上BDP的完整π/Γ/周期幂与HT(5.6a)逐embedding抵消；Serre张量2/7次isogeny保整微分和Igusa单位，各剩余有限因子为固定p单位。除固定有限坏p，vK0=vB0，即c_p=0，无需假定固定log本原。双惰sameq参考完整二矩已modp为单位，坏条件下两真实137陪集皆单位且modpa同余；目标差仍未非零。 [完整证明](../results/R1082-the-quartic-katz-calibration-is-a-unit-multiple-of-the-actual-fixed-elliptic-square.md)。
 
 已证明：显式λ((b))=bχ−4(b_l)、导l²，ξ=λᵘNH/K在H所有有限位未分歧且ξ|F=εH/F；Poisson与尾界严格证L_H(1/2,ξ)=|L(θλ,1)|²非零。上α=(νΛ)NK取η=αξ匹配真四元表示；同一个nrd X=q的有理四平方元把双q邻同时送回原GU+分支，全2/7/137/p/∞组件一起运输，保原角与identity。没有声称特定marked值非零或援用未刊Hida本原性。 [完整证明](../results/R1082-a-conductor-28-splitting-character-for-the-definite-unitary-model-of-the-complete-two-neighbor-test.md)。
+
+已证明：H类数一将真Chan范数一theta积分化为保全137投影的紧平均；同一X与Smith框下每份实际digit向量Φ_D在q⁻¹单位壳为完整加性Fourier变换，整且本原。紧模型为−(q+1)D/√q，原球Jacquet值为(q+1)/q，归一后逐全部z≠0精确W_D(a(qβNz))=−|Nz|^(1/2)Φ_D(z)，包含球内N/q项；双处亏损恰抵消，原全局marked值仍待。 [完整证明](../results/R1082-the-compact-norm-one-theta-integral-and-the-normalized-whittaker-scale-of-both-inert-neighbor-transforms.md)。
