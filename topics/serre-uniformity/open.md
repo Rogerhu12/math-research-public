@@ -1,5 +1,7 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1783](results/R1783-original-bad-Gaussian-Honda-exit-and-two-minimal-non-CM-companions.md)对Gaussian D=pD₀的原最高mark，允许p|g_D。两好CM权h₋=(p−1)/2、h₊=(p+3)/2与原W同剩余标记；真Honda跳b=(p−1)h₋及CEGM两AH深度锁首退于负权有限线，ν>M才兼入正线。DFG空Σ最小变形给s>M必有原N(A_D₀)、权h₋+1的另一非CM新型同余；ν>M再迫正权同余。原惯性含2、精确导子/格/反射全保；不假定这些同余不存在。
+
 [R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
 
 R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；Γ±系数张满、函数域各单位。共同根在I_s内迫真乘法rank≤d₊,s；全G★/共同δ给modp²的U₊y_s−U₋x_s及双Smith/Bockstein条件。非恒等不排指定根，正p补/其它活跃因子同δ保全文。
@@ -10,21 +12,21 @@ R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_
 
 R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
 
-[本次完整前态](open-archive-2026-12-01-before-primitive-adjoint-square.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-bad-Gaussian-companions.md)逐字保全部旧摘要、条件、零支及归档链。
 
-R1776以真Honda的Dwork全radical和同Norm η两真槽，补完hex r1。变化Gaussian/hex全部好坏惰p∤g_D时指定mark最高恰s_T、整j迫同源，好坏失败素积仍同除g_D；字面β/Teich未歧系数、全多p位与p|g_D/非整浅Tate保留在全文及前态。
+R1775/76真Honda原W首退跳q−eδ−p与Dwork全部根式、同Norm η两槽给好坏惰p∤g_D最高恰s_T，整j同源。hex r1曾留的浅槽已付；β/Teich/多p位和p|g_D/非整浅Tate保全文/前态。
 
-R1775实际有限Honda图格与完整余向量ghost给真q²点计数、原W首退域及唯一跳q−eδ−p；s_T>ν迫其radical为同η平面。Gaussian和hex r2已由相反单位跳排，hex r1在本篇仅迫浅a′槽非零，1776再处理两真坐标。全部标记/多p位/非整s与p|g_D见全文及前态。
+R1771/72原bad-p全射线矩、单辅助素消Clχ与局部整标记已付；hex指数三及不可反除含p范数次数保持，参见1775/76加强后的最高层。
 
-R1774真二邻D/反向D†付原E₂的Λ/R非零Smith单位；literal H₁^{2p}清极后真整核Θ的反迹modp²为零，两Γ3母迹由−1/(2j)完整反演。真实V(16/z)三次迹保所有2/β幂，不推period J平坦/类型整分；全正p补/G★与Ny保留，未读部分由1777并入原C±。
+R1773/74原二邻/E₂非零Smith单位及Λ2g/Rg整核已付；r_M=n,d₊2真whole杀D后≥g−3。literal H₁^{2p}、全三次迹及两Γ3反演保全文；不推period平坦或类型整分，1777/80续付C±。
 
-R1773原权二计2-spherical n、special n+1，E₂整核Λ2g/Rg。r_M=n时真whole核g，d₊2再杀D≥g−3条真整提升；Ny、正p补及原I内/p仍保，未从ambient类型冒认period活跃。
+原Ny、G★、正p补及I内整体/p仍未排；环境special不能直接冒作period活跃。
 
-R1771/72的Gaussian/hex bad-p全ray高槽、真实整塔/局部mark、单辅助素消Clχ及最高min(s_T,ν)均在原全文；hex指数三/多个p位/可能p除范数次数全保。1775/76已加强最高层，1778另覆盖p|g_D；旧浅3/4/5窗不再当终点。
+R1769原全ψ_D轨B_D真非零，固定分母后内容g_D控制变化四/六扭同参数例外积；bad扩展及全部零支见1771/72/75/76。
 
 R1770原CM完整广义块rank2h+1≤n、h≤g−1，因2-special的Fr₂²比4不等CM标量，完整Γ3忘2计数为g+(g−1)。整个R不能是单一CM DVR；真实r_M=n,d₊2的e′whole仍给≥g−3个D核测试，Ny/Smith正p补保留，全文及前态保全部公式。
 
-R1769真实全ψ_D导子轨B_D由角格与3+4cos+cos2正性证明非零；固定分母后C′B_D/radD整，内容g_D控制good惰例外素积，界Gaussian R^1.5logR或hex D₁^4/3D₂^5/3logR。不同p可有不同F，非逐p胜旧Sturm、非绝对界；bad扩展见1771/72/75/76，所有原相位及零支在全文/前态。
+g_D界Gaussian R^1.5log、hex D₁^4/3D₂^5/3log；不同p允许不同F，不给绝对常数，完整尺度及定义保R1769。
 
 R1768原负period核对任意固定D几何除子（含重根）满评价，充分大界依赖D；辅助19四槽Bezout已排r_M=n,d₊1，d₊0本来为空。共同除子长D迫r_M−d₊≤n−1−D；不外推D~p、不排y0，其余真实Ny与共同δ仍开。完整证明与条件在全文/本次前态。
 

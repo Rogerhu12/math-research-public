@@ -1,5 +1,7 @@
 # 结论索引
 
+- **坏Gaussian首退的两个晶体伴随权与原水平非CM同余**：[R1783](results/R1783-original-bad-Gaussian-Honda-exit-and-two-minimal-non-CM-companions.md)对Gaussian D=pD₀的原最高mark，允许p|g_D。两好CM权h₋=(p−1)/2、h₊=(p+3)/2与原W同剩余标记；真Honda跳b=(p−1)h₋及CEGM两AH深度锁首退于负权有限线，ν>M才兼入正线。DFG空Σ最小变形给s>M必有原N(A_D₀)、权h₋+1的另一非CM新型同余；ν>M再迫正权同余。原惯性含2、精确导子/格/反射全保；不假定这些同余不存在。
+
 - **原三倍精度严格类及primitive伴随平方整除**：[R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
 
 - **原special两Abel乘子单射与双层Smith必要条件**：[R1780](results/R1780-original-Steinberg-Abel-multipliers-and-two-integral-Smith-tests.md)在原E₂整商R_s=R/ER与B_s完美对偶，Fr₂²给(q²)_s t_s²=9。两唯一全盘Abel缺线的真尖系数与special递推相差−96、−384，故两臂首Abel各单射，Γ±系数各张满R_s/p、函数域上各可逆。共同根经I_s内循环商满射迫实际Γ₋乘法秩≤d₊,s，满活跃d₊2须全3阶子式零；非恒等性不排指定根。全G★/共同δ由同一C±恢复后给I_s/p²内U₊y_s−U₋x_s=0及两Smith/Bockstein条件，正p补/其它活跃因子同δ全保。

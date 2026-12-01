@@ -4,25 +4,25 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：4d5c5beb3846db1f53d1badd0ad86c10da3c307e**（2026-12-01 19:23:26 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：7536a26e0d3a9ecbd8338da1ea81fcf7aaa39cb3**（2026-12-01 19:27:41 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **18:54:48至56b95c3bd1989349f3b7f86a690c35db1058c21a**；主46718514642/job142897160292与备用46718514443/job142897159845（18:54:40至c20fe9ae）完整日志分别读。两README相对9040ed9e空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1854.md)。13258blobs/113282567B无超限MD；距前次37分25秒，下一实际≤19:54:48；19:21请求Astra-serre-24b8836b-20261126-202612011921已发，尚未算实际pull。
 
 原生16:40 partial clone后失联，17:44恢复中executor再次变更；[记录](notes/2026-12-01-native-recovery-interruption-1744.md)。19:17只读pwd仍无可用环境，旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-rule-request-1921.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-bad-Gaussian-companions.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局真单位与最高整层
 
 R1765–1767固定九CM及二扭的原完整η/导子、指定mark最高Tate层已付；四大域全层仅(163,181)，整j既有小导子界补齐，固定参考不冒全部四/六扭。R21只列定全球标记；非整s1/变化高类数域及d2本原轨、BK/平移首系、全部量词保原全文与前态。
 
-R1769变化Gaussian/hex的全ψ轨B_D=原L值非零，固定分母后C′B_D/radD整，内容g_D的真单位/类群及好坏扩展1771/72已付。bad-p真B_D/p高槽、hex指数三/多个p位/可能含p的ray范数、整Teich积与单辅助素证明均保，绝不反除范数次数。全部异常素积同除g_D，界R^1.5logR或D₁^4/3D₂^5/3logR；最高层的ν限制已由1775/76消去，p|g_D/非整浅Tate仍开。
+R1769/71/72原全ψ轨B_D非零，C′B_D/radD整及内容g_D控制好坏惰失败素积。bad B_D/p高槽、hex指数三/多p位/可能p除范数、整Teich和单辅助素全部付；不反除范数次数。界R^1.5log或D₁^4/3D₂^5/3log，原精确式/量词保前态与全文。
 
 R1770原CM广义块rank2h+1≤n,h≤g−1，真两Γ3计数排全R单CM DVR；r_M=n,d₊2的whole仍≥g−3条D核，原period活跃与Ny/正p补未付。
 
 R1773/74真权二计球形n、special n+1，E₂整核Λ2g/Rg；实际两邻迹与全SS配对付E₂非零Smith单位，不推period J平坦或类型整分。r_M=n,d₊2杀D后≥g−3真整核whole；literal H₁^{2p}清极与两Γ3母迹、全部β/2幂、正p补及G★保全文。
 
-R1775/76实际有限Honda q²点给原W首退域与跳q−eδ−p；Dwork全radical和同Norm η两非p真槽补完hex r1。变化Gaussian/hex好坏惰p∤g_D最高恰s_T，整j迫同源。字面β幂/Teich未歧系数、hex多p位、所有原mark和不同F量词保全文；p|g_D/非整浅Tate仍需继续。
+R1775/76真Honda q²点/首退跳q−eδ−p及Dwork全radical、同Norm η两槽付全部好坏惰p∤g_D的最高恰s_T，整j同源。原β/Teich/多p位/每个mark保全文；p|g_D及非整浅Tate仍开。
 
 R1777真E₂整核补全部2^v u Fourier槽，d(r)/χ₂/ζ₆/p倍真零全保；两整三角恢复C±给J=−dζ pr_sp υ(Γ₊yP−Γ₋x₀)。companion首p并入同分子，whole仍I内/p再加全G★，不假类型整分。
 
@@ -34,7 +34,9 @@ R1780原E₂整商/完美对偶及真尖差−96/−384付两Abel首层单射；
 
 [R1782](results/R1782-original-triple-precision-anti-Cartan-class-and-primitive-adjoint-Selmer.md)对好惰p及最高标记M，先消Cartan至min(2M,s)，原W读到三倍精度给阶恰p^t的p严格类，t=min(2M,s−M)。DFG primitive定理的二次限制/原整格/全部Tamagawa与原CM周期逐项核清，整个伴随Selmer长度恰vp(g_D)，故p^t|g_D；整j各p^{2n}共同整除g_D，联合界Gaussian R^{3/4}√log、hex D₁^{2/3}D₂^{5/6}√log。v=1只留M=s或s−1；仅t=vp(g_D)>0时全群循环且p严格。bad-p及s=M不套本次正长度论证。
 
-新47/59/83 special三行minor探针已触发、待真实输出；global原Gaussian D留1779；bad Gaussian1783源已交待核，系数域1784/hex1785由O2续推；O1原P¹端点1786在推。下一自由号1787。
+[R1783](results/R1783-original-bad-Gaussian-Honda-exit-and-two-minimal-non-CM-companions.md)对Gaussian D=pD₀的原最高mark，允许p|g_D。两好CM权h₋=(p−1)/2、h₊=(p+3)/2与原W同剩余标记；真Honda跳b=(p−1)h₋及CEGM两AH深度锁首退于负权有限线，ν>M才兼入正线。DFG空Σ最小变形给s>M必有原N(A_D₀)、权h₋+1的另一非CM新型同余；ν>M再迫正权同余。原惯性含2、精确导子/格/反射全保；不假定这些同余不存在。
+
+新47/59/83探针run46725783977 queued；规则双runner46725359869/46725359724待实际pull。global Gaussian D留1779；1784/85/86原稿已交核，1787留O1下一真实根。下一自由号1788。
 
 ## O1/O4：真实whole、负超平面和下一位
 
@@ -58,7 +60,7 @@ O1新推导中：C=I/yPR≅R/(yPR:x₀)的Smith一次p槽恰控制哪些模p纯�
 
 ## O0/O2：原三标记和指定点
 
-1763原全SS Cartier矩/θ与Vélu及四CM十二二商首位已付；constant-one E_(p−1)零升不等Jacobian挠升，D_i/τQ同零保。1764两高χ同参miss趋∞不排指定t，非Qp靶只未歧延拓。1752/54三Fricke原共零⇔H^p=−T/(bL)仍须τQ；所有标记、二十四次幂、ε1与共振槽保。1748高重根末导单位不排原点，1742仅长度二挠升，单β/实际S端点及调节子全盲支保留。1726/28原反向Hurwitz格奇饱和/二主商已付，1731正向六flex真非挠与反向原像区别；旧量词完整在前态及全文。
+1763/64真全SS矩/Vélu和固定高χ满窗已付；constant-one E_(p−1)零升不等Jacobian挠升，D_i/τQ同零保。1752/54原三Fricke共零等价H^p=−T/(bL)，全标记/24次幂/共振保留，不排指定根。1748高末导、1742长度二及1726/28/31正反Hurwitz的原量词、调节子全盲支保前态/全文。
 
 ## 已完成有限输入，不重跑
 
