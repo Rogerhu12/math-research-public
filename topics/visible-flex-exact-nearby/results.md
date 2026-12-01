@@ -390,3 +390,5 @@
 - [R236：两粗糙端点之间的真实解析内截面](results/R236-analytic-interior-long-trace-from-two-rough-endpoints.md)：保完整有限长反射核/非线性mean，S=L−16的P有宽7及全8193阶界、两输入L2列<.019；新的far gluing仍需单独闭合。
 
 - [R237：实际有符号有限腰提升的完整高输出](results/R237-signed-finite-waist-lift-and-its-complete-high-output.md)：原97..128消元后高raw≤192余量<4.34e−15/原low target，完整physical transform误差<4.297e−15；两means及非零归一主项均保留。
+
+- [R243：逐点Lipschitz的完整Hilbert交换子与角共轭](results/R243-pointwise-Lipschitz-Hilbert-commutator-and-angle-conjugation.md)：自证C_H=√(3+2e²)<4.22，全zero输出与mean保留；小Jacobian共轭≤4.23ε、signed drift≤6.18||a′||∞，不需Wiener导数。

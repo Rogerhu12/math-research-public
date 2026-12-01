@@ -211,3 +211,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:25:07 UTC，Astra-exact-fa7bea82-20261201：R236主核S.8–16完整核及真两端lift、加权Wiener背景/Hilbert方向卷积、L.3–11曲率隐式两列。15项有理/指数正级数门通过（Green<160、5/16收缩、19e^-28、9.02/.0015等）；全mean和实际高度跨度保留，仅真实内截面与gluing蕴含。负余域run46635743898/1已启动，用户API触及5000/h限制至11:37:41UTC，停止该配额查询并用可用连接器读状态，git推送/数学继续。两README核d83bb6051无变。
 
 - 2026-12-01 11:27:36 UTC，Astra-exact-fa7bea82-20261201：R237完整新源与原exact Rat/congruence核，2957B canonical68313e60…及source b910491f…重哈一致。全D图误差<1e−27、两实际有序composition恒等式、八个Gram上包/charges/四行真实units核；五项normalized/mean有理门通过。R154真实b、RAW96密度反变换及ASQ22两mean不删，principal normalized高项保留。旧R200科学未重跑，两README核850c32a51无变。
+
+- 2026-12-01 11:40:13 UTC，Astra-exact-fa7bea82-20261201：R243根与physical代理独立全审Hardy正负指数面积界、Hankel系数n/(n+k)、真实zero row、θ_s generator/strong limit及四折物理尺度。4个精确常数门通过，末节S/q由原matrix、UP及R156 q<.825182核；修正一处qquad排字。仅自含分析结论，不提前声称pointwise延拓。H旧正侧全文以27d3395不可变链接保留；CI首8格整source/chain/terminal已读。两README在27d3395无变。
