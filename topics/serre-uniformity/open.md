@@ -1,12 +1,14 @@
 # Serre 一致性：尚未完成的原问题
 
+[R1780](results/R1780-original-Steinberg-Abel-multipliers-and-two-integral-Smith-tests.md)在原E₂整商R_s=R/ER与B_s完美对偶，Fr₂²给(q²)_s t_s²=9。两唯一全盘Abel缺线的真尖系数与special递推相差−96、−384，故两臂首Abel各单射，Γ±系数各张满R_s/p、函数域上各可逆。共同根经I_s内循环商满射迫实际Γ₋乘法秩≤d₊,s，满活跃d₊2须全3阶子式零；非恒等性不排指定根。全G★/共同δ由同一C±恢复后给I_s/p²内U₊y_s−U₋x_s=0及两Smith/Bockstein条件，正p补/其它活跃因子同δ全保。
+
 [R1781](results/R1781-original-square-CM-modular-degree-and-ray-trace-content.md)将1778真自扭半和置原整新型商，给阶恰p^{2n}类；ARS在p∤N把同余指数等同椭圆参数化次数。完整Rankin展开、原全ψ²轨与Manin/同源p单位逐因子给vp(deg)=vp(g_D)+Σ_{q|R}vp(q−εK(q))，2/3补因子保留且p>37为单位。故好惰标记满足2n≤右侧，p∥g_D迫某原q|R且q≥2p−1。不同F的全部p^{2n}积同除g_D E_D，联合界Gaussian R^{5/4}log、hex D₁^{7/6}D₂^{4/3}log；p|D不套ARS，非整j及一般例外仍开。
 
 R1778真p^{2n} Baer/Cartan差和类数一给整j分裂迹两倍同余，含p|Dg_D；原三新型同N，复合惰奇槽全保，Sturm给p^{2n}≤4√B及R²∏(1+1/q)≫p^{4n}。排R=pR₀、R₀≤p^{1−η}的大p支，全部平方整除真隔离c_A；大R/非整j仍开。
 
 R1777真整E₂核补齐全部2^v u Fourier槽，保d(r)/χ₂/ζ₆及p倍真零；两单位三角恢复给全C±及J=−dζ pr_sp(υ(Γ₊yP−Γ₋x₀))。companion首p并入原分子，whole仍I内/p再加全G★；真实Ny未证非零。
 
-[本次完整前态](open-archive-2026-12-01-before-CM-modular-degree-square.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-Steinberg-Abel-Smith.md)逐字保全部旧摘要、条件、零支及归档链。
 
 R1776以真Honda的Dwork全radical和同Norm η两真槽，补完hex r1。变化Gaussian/hex全部好坏惰p∤g_D时指定mark最高恰s_T、整j迫同源，好坏失败素积仍同除g_D；字面β/Teich未歧系数、全多p位与p|g_D/非整浅Tate保留在全文及前态。
 
@@ -24,7 +26,7 @@ R1769真实全ψ_D导子轨B_D由角格与3+4cos+cos2正性证明非零；固定
 
 R1768原负period核对任意固定D几何除子（含重根）满评价，充分大界依赖D；辅助19四槽Bezout已排r_M=n,d₊1，d₊0本来为空。共同除子长D迫r_M−d₊≤n−1−D；不外推D~p、不排y0，其余真实Ny与共同δ仍开。完整证明与条件在全文/本次前态。
 
-R1765–1767固定CM及二扭的完整导子、真η类群反射与指定mark最高Tate层已付，固定参考不当全部四/六扭。四大域全层留(163,181)，整j该例外仅由既有导子界消去；d2保π⁵本原轨、BK e₂*=u/2、固定Gaussian/hex真平移首系。非整s1、变化高类数域及全部旧量词在本次前态和全文，未撤。
+R1765–1767固定CM/二扭的真实η、指定mark最高Tate层及四大域仅(163,181)的完整条件保全文与前态；固定参考不冒四/六扭全部，非整s1/变化高类数域仍开。
 
 [本次完整前态](open-archive-2026-12-01-before-joint-CM-fibres.md)逐字保全部旧内容和归档链；这里只缩短重复归档入口，未撤任何量词或零支。
 
@@ -38,7 +40,7 @@ R1762真I整对偶给r_M/d₋及Gauss双投影核，Ann I0且x₀∈pI的实际�
 
 [R1759](results/R1759-original-finite-good-Hecke-negative-numerator-and-whole-bordered-determinant.md)在v_pη≥2及固定权四Weston有限例外外，以真级36权3p+1的ℓ≤24p+12、j≤18p+6及a_p=0/a_ℓ₀=1唯一恢复C_ray modp²，不假整Hecke饱和；原Ny为全G★/whole增广det/(−pΔ)。指定末行非零、t1非齐次及浅第三端仍开。
 
-R1758已由真实7链及p+1下降行消未知p²低升，付每内SS双Hermite、B1值及a₁归一，唯一恢复整个正CM分子modp²，所需jet≤3p+2。负端/G★/第三端与指定Ny非零仍独立；全量词、例外binomial及原式见结果全文和本次前态。
+R1758真实7链/p+1下降、SS双Hermite/B1/a₁付整个正分子modp²；负端/G★/第三端和指定Ny仍独立，完整式及binomial例外保全文与前态。
 
 R1757的真正新增B1正则读数及参考𝒫(0)恰p³已付；1758进一步付整个正端。旧k节点只恢复P3，不计独立障碍；参考p³不得外推仅modp²的whole，全文与前态保原式。
 
