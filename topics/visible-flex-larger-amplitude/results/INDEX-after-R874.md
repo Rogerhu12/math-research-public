@@ -117,3 +117,5 @@
 - [R1272：固定原g的自由整纵圈、真实轴向量与双侧等距条带](R1272-a-freely-steered-closed-longitude-and-a-two-sided-isometric-strip-on-the-moderate-tube.md)。
 
 - [R1273 — A thick torsion-signed helix torus and complete negative-bank scattering](R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md) — 实际b=1/4、ρ=.345闭厚管，两个K零口非特征、整个负区双向same-g散射。真实闭纵圈输入与全signed product稳定已付；宏比较只两Gram行精确，qq与全正区/闭横period仍欠。
+
+- [R1274 — The complete buffered positive cylinder has an exact nonlinear two-bank graph](R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md) — 实际固定g、trim10⁻⁴的整正区，已证AA*/A*A真实Dirichlet逆、闭半阶Cauchy空间、非线性全宽两口图与穷尽。true-fold正侧光滑及与负回传/两桥/SE3交点仍欠。

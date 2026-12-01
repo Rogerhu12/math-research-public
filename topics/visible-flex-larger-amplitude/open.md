@@ -57,3 +57,7 @@ Run156原12stage/256步完成，九同冻g阶段零接受、末.0823316604652752
 ## R1273：A thick torsion-signed helix torus and complete negative-bank scattering
 
 [完整证明](results/R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md)。实际新中心γ=(1+¼cos2q)e_r+¼sin2q e_z，ρ=.345；中心reach>.70、tube初D=3.19、reach≥.345。τ全负及总turn给两个真fold非特征、无trapped负特征；flattened全宽双曲same-g散射、真实闭q银行和小邻域normal product已付。比较电影有δmat≥1.1825/δE≥.0125且两Gram行精确，但qq仍欠，不能把比较幅度/厚度赋给未构造的全same-g面。继续真实正区、两fold及完整横period。
+
+## R1274：The complete buffered positive cylinder has an exact nonlinear two-bank graph
+
+[完整证明](results/R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md)。R1273实际固定g的正区trim10⁻⁴、宽π−2·10⁻⁴；真实解析AA*/A*A零延拓无核，右逆跨全宽；允许输入无限维已实际构造，半阶trace闭Cauchy空间及非线性Qb=N(Pb)小邻域穷尽已付。尚不能取trim→0：正侧到真实fold的退化边界问题、与负区输出/两桥的全函数交点及真实横SE3 period继续。

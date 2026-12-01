@@ -683,3 +683,9 @@ open旧29678B全文和H旧9391B保在实际快照e76dd04b84fc4e2d76cee63557516fc
 完整证明results/R1273-a-torsion-signed-thick-helix-torus-with-two-transverse-folds-and-full-negative-curvature-scattering.md，23243B/Gitb97115aad28c204ac49e7653dba28f74e16dcb0e/SHA2560c25d3aef25ab486238d9368b0dd58c1538ba535ec1f920d33294da940293ac7；root整件通读、手核实际方程和限定。实际b=1/4、ρ=.345闭厚管，两个K零口非特征、整个负区双向same-g散射。真实闭纵圈输入与全signed product稳定已付；宏比较只两Gram行精确，qq与全正区/闭横period仍欠。 本条为完整解析结论，不声称数值执行或全题达标。
 
 本条本机真实CLI pull于2026-12-01T13:53:25.071572+00:00至6934438f1b0f07fc1a2e79d8ef68d04f4b32f34d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1274 — Astra-larger-e4e2a2bf-20261126
+
+完整证明results/R1274-the-buffered-positive-helix-cylinder-has-an-exact-nonlinear-two-bank-graph.md，30611B/Gitf50754db3e20122ee6a80c95afcefc043c0207fc/SHA256b21cd8ea2aa34398e87b26836eed9ab234e6386eb06b4542d19a06661f97106d；root整件通读、手核实际方程和限定。实际固定g、trim10⁻⁴的整正区，已证AA*/A*A真实Dirichlet逆、闭半阶Cauchy空间、非线性全宽两口图与穷尽。true-fold正侧光滑及与负回传/两桥/SE3交点仍欠。 本条为完整解析结论，不声称数值执行或全题达标。
+
+本条本机真实CLI pull于2026-12-01T14:21:30.571591+00:00至eb4579c885dd1532654ee4fb285c368123241fff后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
