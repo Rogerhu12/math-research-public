@@ -302,3 +302,5 @@
 - [实际非线性螺旋39与三个真末点峰](notes/2026-12-01-r938-thirty-nine-updates-of-the-nonlinear-helical-time-arcs.md)：完整两系数数组与原新账分列。
 
 - [健康椭圆材的真三阶兼容参数与两个实际四阶时间族](results/R935-the-true-elliptic-threefold-cubic-and-two-fourth-order-spatial-continuations.md)：原同材全态、全极高阶场与严格参数区分执行。
+
+- [从真实45起的全监测Gram峰值下降](computations/request-r938-reduce-the-worst-gram-error-of-the-45-change-translating-sphere-20261201.json)：真实两端及两幅保持。
