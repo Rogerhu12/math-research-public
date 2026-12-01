@@ -102,11 +102,73 @@ def build(folder, stop=None, panel_dir=None, verify_original=False):
                           packet=packet, sha256=stage.digest(path))), flush=True)
 
 
+def inherit_panels(original, original_panels, expanded, expanded_panels):
+    """Transfer only complete RHS batches whose metric and complete inverse are identical."""
+    import shutil
+
+    stage = importlib.import_module('3f95_r262_near_physical_stage')
+    old, new = stage.header(original), stage.header(expanded)
+    old_id = stage.digest(original / 'manifest.json')
+    new_id = stage.digest(expanded / 'manifest.json')
+    n, columns = old['matrix']
+    if (new.get('entering_phase_guide', {}).get('original_packet') != old_id
+            or new['matrix'][0] <= n or new['matrix'][1] != columns
+            or old['field'] != new['field'] or old['shape'] != new['shape']
+            or old['identity'] != new['identity'] or old['grid'] != new['grid']
+            or old['nmetric'] != new['nmetric'] or old['nb'] != new['nb']
+            or old['lower'] != new['lower']):
+        raise ValueError('packets do not identify the same original physical inverse and rows')
+    for key in ('order', 'cross', 'edge_rows', 'factor_i', 'factor_b', 'scale', 'c'):
+        if old['hashes'][key] != new['hashes'][key]:
+            raise ValueError('changed original inverse factor or scaling '+key)
+        stage.array(original, old, key)
+        stage.array(expanded, new, key)
+    for key in ('data', 'indices', 'indptr', 'rhs', 'epigraph'):
+        a = stage.array(original, old, key)
+        b = stage.array(expanded, new, key)
+        if a.dtype != b.dtype or a.ndim != 1 or b.ndim != 1 or a.size >= b.size:
+            raise ValueError('unexpected physical array size or type '+key)
+        for start in range(0, a.size, 65536):
+            end = min(a.size, start + 65536)
+            if a[start:end].tobytes() != b[start:end].tobytes():
+                raise ValueError('original physical array prefix changed '+key)
+    copied = 0
+    expanded_panels.mkdir(parents=True, exist_ok=True)
+    for first in range(0, n - PANEL + 1, PANEL):
+        end = first + PANEL
+        record = original_panels / f'{first}.json'
+        if not record.is_file():
+            continue
+        source = original_panels / f'{first}.npy'
+        info = json.loads(record.read_bytes())
+        if info['packet'] != old_id or info['end'] != end or info['file'] != stage.digest(source):
+            raise ValueError('invalid original physical diagonal panel')
+        dest = expanded_panels / source.name
+        binding = expanded_panels / record.name
+        if binding.exists():
+            previous = json.loads(binding.read_bytes())
+            if (previous['packet'] != new_id or previous['end'] != end
+                    or previous['file'] != info['file'] or stage.digest(dest) != info['file']):
+                raise ValueError('inconsistent augmented diagonal panel')
+        else:
+            temp = dest.with_suffix('.partial')
+            shutil.copyfile(source, temp)
+            temp.replace(dest)
+            stage.write_json(binding, dict(packet=new_id, end=end, file=info['file'], original_packet=old_id))
+        copied += PANEL
+    print(json.dumps(dict(stage='verified-original-diagonal-prefix-on-augmented-packet',
+                          original_packet=old_id, augmented_packet=new_id, original_rows=n,
+                          augmented_rows=new['matrix'][0], copied_rows=copied)), flush=True)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('folder', type=Path)
     parser.add_argument('--stop-after-panel-containing', type=int)
     parser.add_argument('--panel-dir', type=Path)
     parser.add_argument('--verify-original', action='store_true')
+    parser.add_argument('--inherit-complete-panels', nargs=2, type=Path, metavar=('ORIGINAL_PACKET','ORIGINAL_PANELS'))
     args = parser.parse_args()
+    if args.inherit_complete_panels:
+        inherit_panels(*args.inherit_complete_panels, args.folder, args.panel_dir or args.folder/'column-scale-panels')
     build(args.folder, args.stop_after_panel_containing, args.panel_dir, args.verify_original)
