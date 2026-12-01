@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原正向点的全整数本原性**：[R1710](results/R1710-original-Frey-Mobius-point-full-integral-primitivity-and-geometric-division-covers.md)在原四固定d、独立充分大r,p和混合分母号下，正向P_F在F^(D_F)(Q)完整MW格整本原且有理挠为零。大素除点的三次值/Hessian及Tate中点高度先限至固定小素；真X_A(6)泛截面在二次盖的Shioda自配对恰12，十二个奇分歧点迫任何奇除点配对≥12，排所有几何一次分支。各小素除法盖均在属一基底分歧，Faltings付有限专化；原奇重分母排2除。逐ℓ^n Kummer阶恰ℓ^n，仅ℓ=p沿原φ运输到A。未排完幂或付β_F的指定局部非零。
+
 - **真实权二整同余深度、原点和及镜像比例**：[R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
 
 - **反向Möbius点在全部独立素指标下整本原**：[R1709](results/R1709-original-reverse-Mobius-point-integral-primitivity-for-all-prime-indices.md)在原四固定d、全部各自充分大r,p及混合分母号下，反向P_A在变动二扭的完整有理MW格整本原，不假秩一。真实Hessian恰±rG并给2hat h(P_A)=r²hat h(G)+O_d(1)；大素一次/三次除点的立方传递及固定小素Lattès三盖Faltings先迫整除指数n|rad(Z)²。奇重分母给(3p/2−2)Σ_odd m_i logi≤(2r²hat h(G)+O)/n²+O；若n>1，某i|n的原G约化阶r迫n≥(√r−1)²，与前式矛盾。故n=1，无r/p窗；另一扭的β_F指定局部值仍待。

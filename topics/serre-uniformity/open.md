@@ -1,26 +1,28 @@
 # Serre 一致性：尚未完成的原问题
 
-[完整open前态](open-archive-2026-12-01-before-CM-central-value.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；正文压缩不撤任何量词、例外、零支或整格条件。
+[完整open前态](open-archive-2026-12-01-before-Frey-primitivity.md)逐字保留全部旧公式、来源、运行pins、已付结论、未付门和更早归档链；正文压缩不撤任何量词、例外、零支或整格条件。
 
 O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常数，或完整无界反例族。有限输入不重跑。
 
 ## 实际角数与相邻位的新增约束
 
+[R1710](results/R1710-original-Frey-Mobius-point-full-integral-primitivity-and-geometric-division-covers.md)在原四固定d、独立充分大r,p和混合分母号下，正向P_F在F^(D_F)(Q)完整MW格整本原且有理挠为零。大素除点的三次值/Hessian及Tate中点高度先限至固定小素；真X_A(6)泛截面在二次盖的Shioda自配对恰12，十二个奇分歧点迫任何奇除点配对≥12，排所有几何一次分支。各小素除法盖均在属一基底分歧，Faltings付有限专化；原奇重分母排2除。逐ℓ^n Kummer阶恰ℓ^n，仅ℓ=p沿原φ运输到A。未排完幂或付β_F的指定局部非零。
+
 [R1709](results/R1709-original-reverse-Mobius-point-integral-primitivity-for-all-prime-indices.md)在原四固定d、全部各自充分大r,p及混合分母号下，反向P_A在变动二扭的完整有理MW格整本原，不假秩一。真实Hessian恰±rG并给2hat h(P_A)=r²hat h(G)+O_d(1)；大素一次/三次除点的立方传递及固定小素Lattès三盖Faltings先迫整除指数n|rad(Z)²。奇重分母给(3p/2−2)Σ_odd m_i logi≤(2r²hat h(G)+O)/n²+O；若n>1，某i|n的原G约化阶r迫n≥(√r−1)²，与前式矛盾。故n=1，无r/p窗；另一扭的β_F指定局部值仍待。
 
 [R1707](results/R1707-original-CM-central-value-squarefree-twist-lower-bound-and-Prym-saturation-window.md)同一β_F≠0在中心L≠0时经完整CM秩零BSD和交替Sha配对给p²|#Sha，全Tamagawa乘积保留。固定5/7的统一挠界、真实极小实周期及BH本原扭估计给D≳p^(16/7−δ)，另有有效Dlog(2D)≳p²。与1704奇切触预算合并，在r²hat h(G)/p²≤(16/7−δ)logp的增长窗，原同扭四方向pⁿ像为(Z/pⁿ)⁴，或同一L中心为零。负根数、全中心零及窗外均保，四方向不冒充β_F。
 
-[R1704](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)原t_S=X(T_S)³恰在C₃陪集三尖各有六阶极；显式(x−x(C₃))⁶消极使h(t_S)=9h(x(Q−B))+O_d(1)，经真十二同源得各hat h(T_S)=r²hat h(G_d)/4+O_d(1)，四条线等长正交。若同扭点格p饱和失败，Q₈迫四点皆真p除。无剩余p挠的原分母集合B满足pΣ_Bm_i logi≤r²hat h(G)/p²+O_d(1)；其它真奇切触或无挠位的完整重数满足Σ_Js_q logq+e_p logp同上界。两预算不相加，r=p时B全空；普通p偶深不偷消费，未预设任一左边足大。
+R1704 已付同一四Prym方向各hat h(T_S)=r²hat h(G_d)/4+O_d(1)及等长正交。实际p饱和失败才给无剩余p挠分母预算和奇切触预算，两式不可相加；r=p时第一项空，普通p偶深不消费。完整定义、固定S、局部权与全部条件见[原文](results/R1704-original-common-flex-height-and-effective-denominator-and-tangency-budgets.md)及逐字前态。
 
-[R1703](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)在原好本位s=v_p(c)>0、无r/p限制时，log_F U=−θz+O(z³)，log_E₀(T_S−T₂)=m_S z/(3θ)+O(z³)，实际首格比−m_S/(3θ²)。令b_s=⌊(s−1)/2⌋；用真二次反迹及split CM的原域étale挠唯一提升，证形式有限商单射。单上位两斜率独立给两个Smith指数b_s，全上位Q₈与共轭给四个，故pⁿ定位像分别(Z/p^max(n−b_s,0))²及⁴。s=1,2直接给原β非零与四维包；s≥3保β模p为零、首次四维在n=b_s+1。s=0未覆盖，尚无相反Selmer界。
+R1703 付实际s=v_p(c)>0的首格比−m_S/(3θ²)与形式商注入，单上位两个、全上位四个Smith指数⌊(s−1)/2⌋；s=1,2给原β及四维非零，s≥3保β模p零且首非零层⌊(s−1)/2⌋+1，s0未覆盖。[原文](results/R1703-original-Mobius-local-digit-and-integral-localization-of-four-flex-directions.md)及前态保普通CM同域étale挠的必要证明。
 
-[R1702](results/R1702-original-bounded-index-ratio-and-four-Kummer-directions-on-one-CM-twist.md)对任定C及r≤Cp的原四域完幂输入，R1700同一E₀^(D)(H₃)上的每个P_S都不可p除，八标签及CM倍的Kummer像精确维4。原X_A(6)内点D有三阶极，每固定平方类的分歧双盖属≥2，Faltings给有限原指标；若除点存在，固定E₀上有界次数/高度的Northcott迫D仅有限平方类。Q₈中心−1及split时复共轭交换两CM因子，将一个非零类强为同格四维，Smith形给全部pⁿ层(Z/pⁿ)⁴。常数可依d,C；无界r/p及原β指定局部值仍另待，不以四维下界当矛盾。
+R1702 对每个固定C、r≤Cp，由原D奇极的Faltings与固定E₀有界次数/高度的Northcott，付同扭四方向全部p^n像(Z/p^n)^4。真Q₈中心和split共轭不可略；无界r/p不外推，整个MW秩不宣称四。[原文](results/R1702-original-bounded-index-ratio-and-four-Kummer-directions-on-one-CM-twist.md)及前态保完整量词。
 
-[R1700](results/R1700-original-sixfold-cover-flex-Prym-and-fixed-field-detection-of-the-Mobius-class.md)对原F的六次覆盖v⁶=f_F(x)，用八个真三挠拐点构造Φ_S=((s−x)/v²,L_S/v³)，扣除共同∞像二挠后得原始二维Prym的固定有理同源类。实际P_S仍在同一E₀^(D)(H₃)扭，Q₈作用与真环面位给精确K秩2。每个原i|Z，在未分歧24次域六个非环面标签满足ḡ_S=v̄_i²，原loc β_F=(1/2)φι∂g_S；C_S=g+g⁻¹=2+4(w/(s−x_U))³在固定H₃中。P_((i²⁴−1)/p)(C̄_S)=2恰判该原局部类为零，含p²整除余域群阶。允许全部局部值零，尚无全局矛盾。
+R1700 的原六次盖、八个真三拐点及共同∞二挠构造同一E₀^(D)(H₃)点包。每i|Z用真24次未歧域，六非环面标签ḡ=v̄²给locβ_F=(1/2)φι∂g，Chebyshev指数(i²⁴−1)/p准确保p²群阶。全部指定局部值仍可零；见[原文](results/R1700-original-sixfold-cover-flex-Prym-and-fixed-field-detection-of-the-Mobius-class.md)及前态。
 
 R1696/97在四固定d、独立充分大r,p及混合号原输入下，已分别以真实Hessian/formal深度和固定高度矛盾证P_F、P_A不可p除，同一L两相反字符给普通类维≥2，尚无矛盾。R1692同向两层类群零和原局部单位商、R1693全部CM常数项已由1698/99/1701接入；完整整格及首p/浅/零支见逐字前态。R1695原同指标全负不可除已由R1696扩至所列独立指标混合号；R1694真三平移整、一次角与3进active行均沿完整前态保留。旧β_F零必要式在所列范围已消费，不再重复其零支；四固定域外仍须独立处理。
 
-[R1688](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)由同一U=pV的完整局部高度给有理乘法式，定义实际角数H；H与|Z|独立、pN全裂的无歧p扩张不自成矛盾。在真实合条件q|b且p²|q−1处，以规范Miller根和剩余CM同构得H^((q−1)/p)=e_p(T,[(Π−1)/p]T)^−2；标量支须q≥(p²−1)²。若同处Z为p次幂、Π非标量，同一个Q的真实留一加权和恰−6u_q𝒱≠0，即使旧h_i全零。未保证这种深正一位存在；负一/浅位/标量及上L杀读数均保。
+R1688 原角数H在合条件q|b、p²|q−1的真Miller配对及−6u_q𝒱读数已付，但未保证此位存在，负号/浅/标量/上L杀值保留，详[原文](results/R1688-original-rational-angle-radical-and-CM-neighbour-self-pairing.md)及前态。
 
 ## 原最低型的完整整格门
 

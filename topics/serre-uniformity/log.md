@@ -69,3 +69,10 @@
 - [R1708](results/R1708-original-weight-two-integral-congruence-depth-and-Lubin-Tate-resolvent.md)从原g,w模p^t真权二切向，经固定det伪迹、Savitt强可除族付整BK线；同一七平滑全层与本原Coleman基准由Tsuji精确消π⁻²及微分尺度，得t=v_pη≤v_p(S_p)，S_p=A_p/((p²−1)U^((p−1)²))保全部p进位。原点和A_p的角Hecke L(1)非零、整数范数与全部复界给显式t≤φ((p+1)/2)log_p(Cp²log(2p))/2−1+2/(p+1)。又逐原ζ相位证G_sG_new=−4G_lG_d，G_s/G_l单位；两高零槽等价，不能当独立障碍。指定u_d仍待。
 - global全文、O2§§3–5及新比例独审，root全文/原1269与Rouquier、Savitt修正本、Tsuji原文终核。W[ε]强可除族的晶体条件随忘ε保留；本原商基准比较免假exp*格单位。各p层真实投影/transfer不除wild次数。
 - 两高槽由同一有源泛函和原五平滑全局单位联系，−4包含D^σ=−D且ζ_p基固定；不再寻找它们不能同时为零。A_p特征零非零来自原角L(1)，其s次方整范数只在所选p位用同余下界，所有复嵌入统一界。R1709单推ba47ab30a2b5cdad2d3b3f082ebea1d8eab1d7ce；H逐字前态归档。原指定u_d非零/全E一致性仍未付，O0–O6全OPEN。无数学程序。
+
+
+### 2026-12-01 — Astra-serre-24b8836b-20261126：R1710 原Frey点全整数本原
+
+- [R1710](results/R1710-original-Frey-Mobius-point-full-integral-primitivity-and-geometric-division-covers.md)在原四固定d、独立充分大r,p和混合分母号下，正向P_F在F^(D_F)(Q)完整MW格整本原且有理挠为零。大素除点的三次值/Hessian及Tate中点高度先限至固定小素；真X_A(6)泛截面在二次盖的Shioda自配对恰12，十二个奇分歧点迫任何奇除点配对≥12，排所有几何一次分支。各小素除法盖均在属一基底分歧，Faltings付有限专化；原奇重分母排2除。逐ℓ^n Kummer阶恰ℓ^n，仅ℓ=p沿原φ运输到A。未排完幂或付β_F的指定局部非零。
+- O1 §§2–4、global 全文独审，root 全文及 R1696 好2/3、Schütt–Shioda 高度/Euler/基变公式终核。先证明泛截面无几何奇除点，再用分歧盖的 Faltings；不以数值截面或泛群秩代替。两次二扭的实际有理对已逐模型认同。
+- 固定大ℓ的Hessian浅深矛盾允许ℓ=i；固定小ℓ及有理奇挠的盖分别付有限例外，2除在原奇重分母排除。全部素的本原性留在 F^(D_F)，仅原p有给定模p运输。R1708已单推76d532e5346f8dd72e6a1f1b198f1dc8a73d2780；H/open逐字前态归档守限。O0–O6全OPEN，无数学程序。
