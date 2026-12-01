@@ -314,3 +314,5 @@
 - [全三次时间胞的有限Cartesian双谱条件](results/R938-finite-cartesian-changes-controlling-both-gram-eigenvalues-on-an-entire-cubic-time-cell.md)：四控制共同变化，精确二次内锥护整时间。
 
 - [B1实际稳定新选与大帽三步](notes/2026-12-01-r940b1-actual-two-cap-material-shear-and-physical-return.md)：两支各自真实返回，四标条件像差与连续缺口分明。
+
+- [B0实际末态的两势正向回收](scripts/r940b_fit_the_returned_whole_sphere_through_its_spatial_screw_quotient_and_two_material_potentials.py)：同一真实位置的外螺旋投影与全球材料势。
