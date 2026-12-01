@@ -110,6 +110,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H101两真端双轴第五work反号](notes/2026-12-01-r935-opposite-fifth-works-on-both-signed-axes-of-the-earlier-ground-graph.md)：左15545983879/13285919788837ns双负，右15547480620/13160488856561ns双正；各初reach≥.101033D，whole graph无pole和简单根仍需证。
 
+- [H101全图与剩余补频](results/R935-continuing-each-actual-principal-fifth-work-between-the-earlier-ground-faces.md)：graph/even/odd三任务；全γ13<0/正简单cubic根/实际管b′，未过maxdepth3则未决，已付10第五节点不重算。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
