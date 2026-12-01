@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **原全母的高度二身份与两真实标记的三个短槽**：[R1641](results/R1641-original-height-two-logarithm-and-complete-marked-mother-polynomial.md)原母D_*=2W(1−B)，W为同物理p² log的完整Cartier块，附加点与Frob全付。两真实CM标记由实际四混合项的三个短槽(10)读取；(4a)只需真3p整数分子，固定3的carry不删。Fermat商分部恢复全部内点PL_w，混合投影虽只含w(1),w(1/2)，不代全母低秩。安全Taylor窗与全r₀/两偏置行保留，指定失配仍开。
+
 - **原坏p中心值与同一挠轨高权单位的精确比较**：[R1640](results/R1640-original-ramified-central-value-and-the-same-torsion-orbit.md)s3同一p挠轨的二次加权Dlog和给坏模型真中心值的整收敛式(4)，满导子pf、ρ微分/实周期及同Pg归一全保。首层L_*≡−(ϖ^((p²−1)/2)/√−p)L_g，单位由真挠点固定、平方≡−1；故原B的同一Robert真单位可直接读坏p中心值。中心单位才给Sel=0/实际非pth；中心零或正赋值支仍保，未靠复高L非零排除。
 
 - **原深度三唯一分歧跳与同挠域的高权Robert单位**：[R1639](results/R1639-original-depth-three-ramification-and-the-high-weight-Robert-unit.md)s3用圆分二扭A_g=A_*^(−p)保同D，原V角色为χ_g^a、a=(p²+1)/2。实际反号点深度1/2给原Kummer唯一上下跳a；同一Teich参数把Artin精确读作Γη(a⁻¹D_a)。满导子Robert真单位读非零高权代数L_g，阶乘先在特征零真消。L_g为p单位才迫原c=t=0/w*=+1及实际B非pth残值；Sel非零或w*=−1迫L_g正赋值，未排正赋值支。
