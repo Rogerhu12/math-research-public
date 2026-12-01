@@ -472,3 +472,5 @@
 - R938 [双动全像的混合体积距离证](results/R938-a-mixed-volume-test-for-two-complete-images-with-simultaneous-endpoint-motion.md)：真内体积与全外支持给O(3)不变严格下界，并兼容两端实际移动。
 
 - R940B [曲率面积Hamiltonian与全相位闭合](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md)：光滑材片穿K=0的正则流及真实等距旋转候选。
+
+- R938 [真7螺旋的两幅严格证](results/R938-both-displacement-inequalities-for-the-attained-seven-update-nonlinear-helical-sphere.md)：真弦半差≥.3D与全刚配Hausdorff≥1/524288，度量和厚度继续开。

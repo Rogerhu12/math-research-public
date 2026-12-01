@@ -98,6 +98,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B 曲率面积流](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md)：保原§1–6逐字，§7在原C²面的光滑紧支片以F=K²h、ιVdA=2h dK+K dh穿越规则K=0并保K dA；有限阶零集给精确可除形式。N=n∘φ、角速度W=N×Nt+FN使R dX切向闭合，剩全球法向2×2相位闭合。离散拟合曲率不冒充原K，正厚/宏观真实空间仍需构造。
 
+- [R938 螺旋真7两幅](results/R938-both-displacement-inequalities-for-the-attained-seven-update-nonlinear-helical-sphere.md)：46638419678真7/13/60、新1999076211526ns；有向真实弦半差≥10584669401058973/2^55≥.3D上。有限初像离理想reach=.101面≤3771/2^53，3条完整真终像接触对的法球带八顶点范数平方严格<104/125给未标记δE≥1/524288。只传C0距离，不传初像reach；η/厚仍败，接下来允许终像改变并重证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
