@@ -1,32 +1,32 @@
 {
-  "number": 4209,
-  "message": "isp: prove strict sum-two actual two-chart Hankel trace and full P/H common-scale return (4209)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-two-true-polar-charts-4209-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-two-true-polar-charts-4209-8542.md",
+  "number": 4210,
+  "message": "isp: exclude the entire original curvature-zero polarization-zero face and pay chi only on p-zero (4210)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-entire-pzero-chi-zero-exclusion-4210-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-entire-pzero-chi-zero-exclusion-4210-8542.md",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4209 strictsum2真D(H4)/D(H3E1)，三极式迹Φ2、全P/θ及同θ的H/四mean普通返，保实际尺度/全部nil，续原相容。4208全m0八源纯基三二次/H/A18/B18与free4只必要；ν全m0，旧X0单位不迁。4207 χ0九原S12/八父行全返，普通下降汇合续。4201整JΦ闭；既有闭支/冻尾全保。"
+      "- 外均值5：4210整p0/χraw0普通排除，χ仅全p0付；真N4位置续，未称p0闭。4208全m0八源纯基三二次/H/A18/B18与free4只必要，ν全m0、旧X0单位不迁。4209 strictsum2真D(H4)/D(H3E1)，Φ2、全P与同θ的H/四mean保全尺度/nil，续实相容。4201整JΦ闭；旧闭支/冻尾全保。"
     ]
   ],
   "openLines": [
     [
-      "**4204原strictsum2的两个高极式头共同付款，低度面已整体排除。**",
-      "**4209原strictsum2有两真高头图、三实际极式迹相容及全P/H共同尺度返回。** [完整1099行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)从4204原费用得1∈I+(H4,H3E1)，保真D(H4)与D(H3E1)；第二图不设H4=0，保h4/e3全部nil。Hankel H0/Hv/He来自同四实际atoms，detH0=∏ci·Vandermonde²全旧单位，μ6/g/矩逆差完整。五迹给Φ2=AB(C²−2E)−ACD+20B³，未取商值288ab B³ εwt/(Δhw²)；A/B只由实际尺度付款。全P改写e h²+(4/A)e v²−(C/B)e hv+(C²/(4B)−4B/A)h²v+θk³，十三次原式保16B e3+(AC²−16B²)h4²。实际K逆给Σbjkj=1，四次有限立方明确ΣWj[k³]j=1（j0/3/6/9），不倒k3；θrec=−W(Pgeom)与Prem双向返全P。真实四权/相对Γ的全部恢复费及两根y保；同一θ给ζ³=αyθrec，λ⁴H及Δm(R°)²、全部四mean/原尺度逐项返回，不改固定K为自由Gram。只新精确接口，不称位置有限/方程独立/原I空；4201整JΦ已闭，不重开。0数学执行，续同三极式原H/P/mean实际相容。"
+      "**4207同源九原S12及八父行已完整返回，原χraw0闭合汇合中。**",
+      "**4210整个原p0/χraw0面已普通排除，仅在整个p0图新付χ。** [完整原闭合](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)证明1∈(I311,p,χraw)，χraw=BN(T0,ε)/(κδ)为真实未除二极化。4207 run46592651867/job142454028752同源全九S12及八父行返，51核/gcd1/证635181B/SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc；固定目标不改，后七目标乘子0仍全部原行核。八父分母实际整除S0^6，以六项几何和回普通乘子；S_old=S0 numDstar的每因子/真实P2及κδ²付款全保，十二项固定身份回1。4202两实际A的CRT、真N3/全mean/恢复及支持inverse实际父式逐项保；4188 q0旧证下降全p0，B/C∞及nil/真实尺度不丢。Gram乘σ时χ乘σ、合法ε新坐标下χ不变。首次4206空stdin0.064064946s/1无数学返回永保，4207只补stdin同字节首次有参数数学1.567829664s/0，累计1.631894610s；成功不播。停止χraw0后继，继续χ开图真N4与实际位置；未称整个p0、311或ISP完成。"
     ]
   ],
-  "indexEntry": "- **严格2+2总和二面之两真高头图、三极式Hankel trace与全P/H共同尺度普通返回** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md)。已证明两真开图保nil覆盖、五迹Φ2原费用、全P及四系数primitive泛函恢复实际θ、同θ回全H与四mean；保四权/幅度/原K/所有尺度及二次三次辅助环境。未称原图有限或为空，0执行。",
+  "indexEntry": "- **311整个曲率零图之真实极化零面普通排除及χ单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md)。已证明1∈(I311,p,χraw)：同源全九S12/八父行实际返回，六项分母回填、真实支持/numDstar单位、十二项恒等式及q0下降完整接回原物理图。仅全p0新付χ，保全部nil/∞/尺度；不称p0或一般311为空。",
   "logLines": [
-    "4209完整纯证canonical ad4ad53217a36f157112f35da4d6da1f128ea969，33730B/1099/SHA531141ce65abb02f9b56c07167c8b6e76405a7e63e64f3006038098167719330。root全读1099并手推两真cover、未取半权trace/Φ2系数、Q三项/全P尺度、四次有限cube W见证、反向权/Γ以及同θ的H/mean。geometry作者自核，stable/lit仅局核trace/k³尾，不冒整篇独审；无数学执行/导入/AST/pilot/FIRST，也不增审查门。",
-    "由4204原P11费用T11及(H3,H4)普通1，有限立方给1∈I+(H4,H3E1)。第一图λ=H4,ε=E3，第二图λ=H3,ε=E1，后者保h4/e2/e3。三Hankel来自同四ci单位/真实点，detH0按真Γ/Vandermonde付款，六span与μ6/g全部误差保。X=xMv四值(-1,-1,1,1)、Y=yMe四实际值，原trace余576ab εwt/(Δhw²)给Φ2=AB(C²−2E)−ACD+20B³=288ab B³ εwt/(Δhw²)，原定义/逆差全返。",
-    "全P经实际αQ λ²ε改写三极式及θ=γw³/(αQ λ²ε)，保全部半权/rawq/R/截断和E4/E5；第13式16B e3+(AC²−16B²)h4²。K^-1给k四系数primitive，显式W0/W3/W6/W9四cube身份恢复θrec和Prem双向全系数，不付k3。四权/Γ真实回填、同根矩阵/配对原费保；真实y二次、ζ三次只辅助不冒整个物理商自由。相同θ接λ4 Hpol，Δm(R°)²只一次，完整NG线性/二次差及四mean全二次交项保。",
-    "4208已推mainaac13c4a4efc67f3f98481ea87e476e4e830dd6c于06:46:54.384527，run46593075069/job142455435000；actualpull/read705c6c85a38517c7018c0ee6ebd966104c07c85d于06:46:50.657104/root7995/topic5fbd不变。题195551759B/H9794/open29548。本文不称位置有限/方程独立/整原图空，不重开已闭JΦ或数学冻尾；续同三极式真实H/P/mean兼容，全m0八源及一般p0高N并行，ISP未完。"
+    "4210整原p0/χraw0普通闭合正文canonical 03416df27746baeb03ce999e26dbb28aa8c796fc，12124B/363/SHA28d2ef25d81337fcbaf82e56f21955b5b8b77399b21e8f2d33bed3f1a48e89a8；原作者c846ab8e50adce311eaca0aaef3173117414d162仅两处display分隔符加$，数学不变。root全读363并手核普通分母回填、numDstar实际付款、12几何和、q0下降和χ尺度，未重播程序。",
+    "完整回执61b4f1db2e2cb90075146091a68de90d7ceb3919：4207 run46592651867/job142454028752，全九raw度12/5/15/17/13/15/8/9/11、分母0/6/15/17/13/15/8/9/11，gcd1；S_old度27，唯一S12度324，51核/solverDiv21/sourceRemainder27，两terminal flags true。原后七Vi0仍九行全部构造、整除和父回核；W12=K12(κE2+bEB+cEC−4Γ)明确回八父。635181B系数只RAM，SHA1fdffa19d05e61ef7e0a79fe82c0f3dfa5b088d44c0537689e042920971753cc。",
+    "八父每实际分母dj|S0^6：乘已付e0^6 ajQj与(1−S0e0)六项几何和，保完整4202/4206各操作数及原P/N/mean/逆误差。Dstar=nD/dD的nD只从实际Dphys=κδ²及原P2付；eS由全旧支持/该nD父式组成，1=eS^12·T_orig+(1−S_old eS)Σ0..11(S_old eS)^j。4188完整p=q0证清所有q分母后返全p0的1∈(I,p,χraw)，两A CRT/∞/nil/germ/尺度全保；χ只p0单位，不外推。",
+    "首次4206空stdinexit1/stdout0准确保607055回执；只修启动器传同source/JSON，第二进程首次有参数数学1.567829664s，累计1.631894610s<120，不称唯一进程、不更改数学目标或算法。4209已推main7cc649e09ce7ce1234ab3234a49e4dffa9240478/06:48:44.124774，run46593323555/job142456249118，actualpull/read56b1b98b59777a87593f6420514871094133339c/06:48:41.136334规则无差。停止χ0已闭后继，续一般p0真N4/位置、全m0八真cubic及strictsum2原P/H/mean；ISP未完。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-two-true-high-polar-charts-Hankel-trace-and-common-P-H-scale.md",
-      "blob": "ad4ad53217a36f157112f35da4d6da1f128ea969",
-      "sha256": "531141ce65abb02f9b56c07167c8b6e76405a7e63e64f3006038098167719330"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-actual-polarization-zero-ordinary-exclusion.md",
+      "blob": "03416df27746baeb03ce999e26dbb28aa8c796fc",
+      "sha256": "28d2ef25d81337fcbaf82e56f21955b5b8b77399b21e8f2d33bed3f1a48e89a8"
     }
   ]
 }
