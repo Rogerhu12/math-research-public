@@ -65,7 +65,7 @@ Hodge强sup/全有限R矩证明已刊，弱积分不授全域。新四元数全�
 
 五源map8bdc8a9从真76保原18非线性/全XYZ，加24内部+8帽空间列，实际(Xs−vXp)/H与带符号真binormal联合三Gram/两谱/两球，独立两帽姿可动，两材tip也释放而真下≥.2821；全部原峰/中相同体查、整体余费扣I/O。旧固定轴圆筒+轴相η>1.6仅排该类。
 
-[闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)Xs=vT±HB、周期CK给正宽全角精确g非平面环带及双号.094点法球，非整壳reach。全径/帽/跨远片仍开；全纬平面或plateau保单一Euclidean螺运动皆刚性，真径向非平面XYZ仍可。正K帽相对框：强g四真球角<.009/.103，两原轴tip跨真零K带<.0021；各帽刚姿自由，近g须真连接，不微分C0。
+[闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)Xs=vT±HB、周期CK给正宽全角精确g非平面环带及双号.094点法球，非整壳reach。全径/帽/跨远片仍开；全纬平面或plateau保单一Euclidean螺运动皆刚性，真径向非平面XYZ仍可。两原g若Y*g≥.98g、真reach≥.1D0且任真弦缩≥.58，则独立δE强>.003/螺旋>.0001；现有限体未达前提。正K帽相对框：强g四真球角<.009/.103，两原轴tip跨真零K带<.0021；各帽刚姿自由，近g须真连接，不微分C0。
 
 ## 持续工作
 
