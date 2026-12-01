@@ -57,6 +57,8 @@ C真实后继十件e999d723052da665b4ffae14bbf862e949068cfb，严格接原465588
 
 H58新静态轮廓八件b388e1ed32c69fc2a8f0391a3d98dca4e6b14985：U(v)三次Bernstein的四正控制[b,b+(1−b)c1,b+(1−b)c2,1]，36静态组合各真实m2校准和m4带符号反演，唯同负谱计数/gap>.015区间的cubic变号可作选形线索，非连续根证明。完整[二阶选择定理](results/R935-which-second-order-fields-can-change-the-twofold-cubic-obstruction.md)说明无正则偶m4核时cubic不随二阶选择变化。coarse/fine/last三层选择后冻结真binary控制构造全球及同g，初D=2、.201有理全球新算；旧H56只给一次新cubic参考及warm端数。两实际时间支的全XYZ/三网/极点/全时有限标签Gram与κ/双球/两O3材幅实际检查。选择失败和精化丢支均逐次保存实际费用和试形；无合格选形则如实结束该日程，继续换输入。宏幅仍开。
 
+H59[唯一连续四次校准与全球二阶弯曲](results/R935-a-unique-twofold-calibration-and-a-second-order-bending-of-the-whole-quartic.md)：Wronskian给(a/ρ)′<0，参数变分令所有ground零点沿c严格下穿，故唯一且横截。真b*若在[2/11,1/4]，左段均值零Poincaré与右ρ″<0使偶m4恰一负谱且无核；极盘解析相容解、切断源和极点正则全逆重建光滑W2。五件54d4140cd3bce8094efdd92190e2c901249d8c07用MP只提案有理A，准确Robin修复及除S，随后全[0,1]正Bernstein测试隔离连续b*并在整个b区间重做初.201球。原binary b#只作中心数，不复跑旧校准；同g*实际三阶应力/有限幅/全时reach继续开。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

@@ -1,0 +1,25 @@
+{
+  "identity": "H59 exact continuum root (quartic), global second-order bending and whole initial reach",
+  "original_binary_material": "a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1",
+  "original_run": 46574327854,
+  "original_artifact_sha256": "5f96576fca108b244e45060ff84901c16ff585194b0ac6915c8679cfd5ad421e",
+  "frozen_binary_b": "3646183607762869/18014398509481984",
+  "collocation_degrees": [
+    20,
+    38,
+    62
+  ],
+  "digits": 120,
+  "coefficient_bits": 238,
+  "max_boxes": 2800,
+  "original_center_offsets": [
+    12,
+    28,
+    40,
+    48
+  ],
+  "target_bits": 54,
+  "max_refinements": 38,
+  "tau": "201/1000",
+  "cover_budget": 4000
+}
