@@ -370,3 +370,5 @@
 ### R225 — 共同根/参数首正格真实改进与双侧完整重费
 
 [完整证明](results/R225-actual-common-parameter-first-positive-source-and-root-unions.md)：首正ordinary同P*两组费用<.000013116545716/.000004357705710；原正33+负32格完整同128列联合<.000018610242571，仍高于R200门。原source、所有partial桥和端接口均留；最大共同根位置角点是当前证书主项，lambda二次小，不当真实根误差下界。
+
+- [R228：原128腰逆吸收两完整根区及同解选高](results/R228-root-unions-preconditioned-by-the-actual-waist-centre.md)：实际部分响应相对误差<.586091，有限96 Schur>2.99515e−5；其余径向与∞仍待。
