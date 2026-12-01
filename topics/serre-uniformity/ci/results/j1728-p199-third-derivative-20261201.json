@@ -1,0 +1,29 @@
+{
+  "source": {
+    "params_sha256": "a95f5086fc52544f150b3bf232b9945ffefee1f7bf8bf69b5113cc14dde671cb",
+    "request_id": "Astra-serre-24b8836b-20261126-j1728-p199-third-derivative-20261201",
+    "source_commit": "a67fe788c1de8e71c91ae8e0c2a31fdc26e8a970",
+    "source_sha256": "414b8e038970443b531b4019a9ce71ce32f37c44f03efa66781eb64d711d8dcb"
+  },
+  "run_id": 46677697647,
+  "job_id": 142750040461,
+  "actual_utc": "2026-12-01 15:26:52 UTC",
+  "row": {
+    "S4": 122,
+    "S4_sigma_check": 122,
+    "T_candidate": 140,
+    "bernoulli_conditions_tested": false,
+    "beta": 197,
+    "delta3_G_p_minus_9": 135,
+    "delta_G_p_minus_5": 0,
+    "delta_G_p_minus_9": 74,
+    "p": 199,
+    "quartic_descent": "t^p=t"
+  },
+  "summary": {
+    "bernoulli_conditions_tested": false,
+    "completed": true,
+    "count": 1,
+    "result_sha256": "2799a710bf9134793170fb51c8238bcad1f43c78cf5f09c540630fb1dec76261"
+  }
+}
