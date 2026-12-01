@@ -327,3 +327,12 @@ F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωx
 根真读canonical008b9609d321ba38aa50a37af378d6c17d0d8792，最终0e6dd02e67c8b5c0413fcc36fb59c4ebc29903c7包含其逐字原prefix，只追加全协方差末节。独立验Q=(CCᵀ)^1/2与任SPD P的缺陷恒等式无需对易；P=Q+εI时≤3ε，紧椭球最大值与共同P上确界相等。λ≥max(0,λmaxB)不定trust region包括λ=0内点与最大正特征hard case，不套旧PSD边界公式。
 
 在[εI,(M+ε)I]算子δ网中，trace平方误差≤3(ε+δ)²/ε，网6维独立于所有XYZ列数。根指出M是选择的上界而非受另一上界限制，最终只修为可取M=√Vx max√Vy，已核真实blob。已有九维协方差slice/secular原结果不重证，新共同SPD实现全九列而不锁δC=0。两端同变时L_P一般四次不使用二次公式；稀疏试P不冒严格网证。
+
+
+## 2026-12-01 — 全域正面积图、固定材料点和同一切向框架
+
+<!-- reviewed-publication-key: r938-whole-sphere-positive-area-coordinates-with-fixed-material-points-and-frames -->
+
+根完整独立核97b1面积推导，最终dd487015f37859288fa52fc9a4057bd171235a88仅合并u定义行并添加一般C²仅保证C¹面积密度的范围。沿旋转积分的零均值原函数Lu=q，两正零商使k跨极光滑；Z和角度严格增给真全球逆，隐角导S/Sbar>0，原实际位置的ambient Jacobian非零可得全六迹。
+
+标点b_j(t)=At(p_j)及面积1的L_j=DA_t sqrt(a)(h_t^-1g)^1/2 DA0^-1可用互不交Hamiltonian支撑保持完整轨迹和一阶迹：B=(nabla_t L)L^-1 trace0故−JB对称，位置/导唯一性给精确锁标。标点双方谱同a；全域谱积a²给精确op误差max(U−1,1−a²/U)。近似正S的实密度比按文末恒等式付出，不把有限根/拟合当严格全g。光滑精确图只对所述光滑全族；真多项式输入给光滑图但C²实际父仍逐完整位置两jet/密度误差重读。

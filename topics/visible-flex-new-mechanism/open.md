@@ -90,6 +90,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B1全协方差椭球](results/R940B11-minimum-spatial-cost-for-a-labelled-displacement-at-fixed-cross-covariance.md)末节：固定初端m−L_P=tr((P−Q)P⁻¹(P−Q))≥0，故max m=sup_{P>0}max真实不定二次L_P；六SPD参量释放全部九协方差列，δ网误差≤3(ε+δ)²/ε。有限P仅给提议/下界，全XYZ物理代价/两手性/真实D仍重读。
 
+- [R938全域正面积图](results/R938-a-smooth-whole-sphere-area-coordinate-with-prescribed-material-points-and-tangent-frames.md)：显式Z(z)/正k(z)/旋转原函数u给球两极均光滑的Aρ；Hamiltonian流可沿全时锁任有限标点及所需SL2框架。真实λ−λ+=a(t)²，全域U=suplambda+遂控制三Gram；总面积/余伸仍须XYZ改形，C²父用正多项式图和实际密度缺陷，不偷换光滑性。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
