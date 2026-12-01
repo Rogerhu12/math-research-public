@@ -32,7 +32,7 @@ class Run(native.Run):
                 if self.compact_edge:args.append('--compact-edge')
                 if self.discover_common:
                     args[:]=[p for p in args if p not in ('--coorientation','--component-coorientation')]
-                    args.append('--discover-common-fixture')
+                    args.extend(('--basis-rotation-rate','1.5','--discover-common-fixture'))
         result=super().execute(label,args,report=False)
         if label=='actual-full-physical-contact-fixture':
             records=[]
