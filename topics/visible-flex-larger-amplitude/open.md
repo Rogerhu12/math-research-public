@@ -89,3 +89,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## Run158 原完整结果与 Run162 具体恢复
 
 原F1–3同g holdout maxGram为.5617630077607281、.5617615545927508、.5617568647688169；原frozen/细化完整原文已读，12D3通过0，机器floor未立。原audit全部A1三组33时点及A2 F3的65时点已完成；随后负stride NumPy view进Torch时报错，17全normal-pair网格和五实际全mesh未完成。Run162按完整原失败父修最小layout并继续原完整后缀，原源/g/字不改且新adapter身份另记；159与R1257新输入继续。详[完整实际证据](notes/2026-12-01-run158-original-refinement-failure-and-audit-stride-error.md)。
+
+## Run160 实际首启
+
+原父15465091214已真实绑定，bootstrap46608298579实际CLI派发unit0/root46608349857，PID3401于08:36:25开始原完整连续证书；没有证书结论。详[首启记录](notes/2026-12-01-run160-actual-first-certificate-launch.md)。继续原预算/实际全raw续算，同时换输入和推进真正闭合；已知原158大Gram误差仍失败。

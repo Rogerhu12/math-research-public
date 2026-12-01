@@ -385,3 +385,9 @@ R762原run 46161216634/1/job141028730635完整原预算自然结束、全题要�
 按根15退Run135已结束可再生整报告4件，gross 178106B；完整源参、真实输入链、原终态与结论保持，完整current/original历史恢复manifest/reader保留。本条新recipe 45943B及实际receipt/导航均扣净数；不重复计此前退件。不科学重跑，不新增数值准入，不碰未返/活父。
 
 本条公共Actions真实CLI pull于2026-12-01T08:39:48.336424+00:00至c4a6150f39e411fed06b3885f4f530872a33412a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## Run160-actual-first-complete-certificate-launch — Astra-larger-e4e2a2bf-20261126
+
+完整实际bootstrap日志与现行小note整读，登记真实CLI、实际root/unit0/PID及已知未返范围。pub194已真实逐项推完；125/132/135净数扣完整recipe及实际receipt为325877B，导航另扣，旧收益不重复。只折旧H导航到完整不可变原文，保全部当前runner marker与科学正文。
+
+本条公共Actions真实CLI pull于2026-12-01T08:53:34.149345+00:00至6b2b0251d19a056743ee11cce24fb6cee6b858c5后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
