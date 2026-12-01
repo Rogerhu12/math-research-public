@@ -438,3 +438,5 @@
 - R940B [密切圆柱的可积三维修形](results/R940B-changing-one-principal-curvature-over-an-osculating-cylinder-of-the-moving-shell.md)：真实偏柱应变、全径窗和可选全局反图界。
 
 - R938 [全像外球、法向正链与共同空间SOCP](results/R938-whole-image-circumradii-from-an-oriented-normal-chain-and-joint-spatial-changes.md)：四点源下界、全方向外包及不依旧坏球的整像改形。
+
+- R940B1 [正速度实际零接受与空间曲率代价](notes/R940B1-positive-meridian-speeds-on-the-two-measured-cap-trajectories.md)：原稳、新大、旧大各实体及三条独立费用来源。
