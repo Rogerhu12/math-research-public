@@ -136,3 +136,12 @@ fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/tempor
 根全文核020f329note和实际job142818768990/源693bac0b0911dad048aa73c256e9687210f78d67：PRIMARY_ZERO_ENERGY_FACES [0,0] False，lower/upper b脸各63条、深5。印出的同一高d叶两半positive_half_steps[16,17]，连接lower区间[−2240474083474215918567235899/2596148429267413814265248164610048,8441451147280289909734945195/10384593717069655257060992658440192]及upper区间[−14998151182849377407856363271/20769187434139310514121985316880384,19808543778821623346721492405/20769187434139310514121985316880384]都跨0。
 
 因此正传成功不能推全脸符号，更不能当primary根不存在；有条件零点横截结论仍保。新primary费70873124170ns，官15514439330/16285B/SHA1cb7ae33c2ea5e07c7ad17040de0c370e15efa67d82cefb75dd1d2c80a3aa991；H92源817954852940ns及独立H95实体费分列。不重复已付两脸同样诊断，利用后返真实m3增广逆换相关primary函数及新残差输入。
+
+
+## 2026-12-01 — H96两套十真整盒逆成立而三阶系数仍跨零
+
+<!-- reviewed-publication-key: r935-ten-actual-whole-octic-analytic-inverses-and-unresolved-cubic-signs -->
+
+根全文核d73473note及job142833874765实际全部OCTIC_CUBIC_OPERATOR：第一schedule N48五次True、第二N70五次True；四子盒的N=None复用前已证norm，不是再做20次新逆。全盒/四子盒signed mean及traceless cubic系数都有负和正端；实际first范围约±6.977e9/±1.792e9，second约±1.939e10/±3.750e9，子traceless仍约±1.875e9，仅包络不授根或第五符号。
+
+新整盒m3 normalized增广逆已真闭，可供新γ(b,d)与相关rhs在更合适输入上使用；已付十逆不再校验成前置。原H92官15508651380和817954852940ns只恢复，其13/index1谱未重新求解。实际源1e4ed03136f8d98d9a3a499c847a063e8111482f，末98520375401ns，官15517192551/6205B/SHA29130617bf2ac56583367644ad30c9a0dbf072334a72f739d33951ddfe01abc9于17:17:16上传、17:17:19success。octic未决不能借quartic H85新全相负号，实际实体H95/H97继续。

@@ -112,6 +112,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H95真实两面](results/R935-the-two-returned-primary-ground-face-enclosures-on-the-octic-rectangle.md)：46696754262/15514439330，新70873124170ns，63+63记录/深5，实际signs[0,0]/continuous_unique false。两正半解传输成功而匹配斜率相减未分0，既无全脸符号也未证整primary支；接已付H96增广逆的相关γ函数，形体实算另行继续。
 
+- [H96十真逆](results/R935-ten-analytic-inverse-bounds-on-the-octic-rectangle-and-the-returned-cubic-enclosures.md)：46700914710/15517192551，新98520375401ns；n48和70两schedule各m3增广及k2/4/6/8五核全整盒证成，四子盒只复用原五norm。c0/c2实区间仍跨0，未获simple roots；真primary相关γ/响应从已付norm继续，旧k13不复算。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
