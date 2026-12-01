@@ -1,0 +1,14 @@
+'use strict';
+// Co-rotating R451 annulus and independently registered marked physical disks.
+const fs=require('fs'),path=require('path'),vm=require('vm'),crypto=require('crypto');
+const src=fs.readFileSync(path.join(__dirname,'3f95_strong_waist_positive_variable_collar.cjs'),'utf8');
+if(crypto.createHash('sha256').update(src).digest('hex')!=='0e7199bfe2bb18a1131042f5558a0a2263f894d96c18d8beff5974fae242fbac')throw Error('changed R449 input');
+const extra= "\nfunction localDisk(p){let k=0,grad=0;for(const c of p.cells){const q=c.box;if(q.u.c[0][0]>.039)continue;\nconst beta=q.beta0.c[0],bd=div(q.beta0.c[1],q.rho.c[0]),den=add(one,sq(beta)),dr=sub(one,sq(r)),v=hull(zero,div(dr,add(r,sqrt(add(sq(r),mul(den,dr)))))),j=add(r,mul(v,sub(den,bd)));\ngrad=Math.max(grad,div(sqrt(den),j)[1]);k=Math.max(k,div(mul(den,p.lam),j)[1]);}return {k,grad};}\n\nfunction reciprocalCuff(n=1024){\n const a=rat(31,10000),b=rat(99,10000),k=rat(118,1000),l=rat(39,1000),m=add(k,l);\n const span=sub(div(one,a),div(one,b));let upper=0,lower=0,accel=0,dx=0;\n for(let i=0;i<n;i++){\n  const d=add(a,mul(sub(b,a),hull(rat(i,n),rat(i+1,n))));\n  let t=div(sub(div(one,a),div(one,d)),span);t=[Math.max(0,t[0]),Math.min(1,t[1])];\n  const t1=div(one,mul(span,sq(d))),t2=div(mul(pt(-2),t1),d);\n  const y=sub(one,t),s=mul(mul(sq(t),t),add(pt(10),mul(t,add(pt(-15),mul(pt(6),t))))),w=sub(one,s);\n  const sp=mul(pt(30),mul(sq(t),sq(y))),spp=mul(pt(60),mul(t,mul(y,sub(one,mul(pt(2),t)))));\n  const dw=mul(sp,t1),ddw=pt(abs(add(mul(spp,sq(t1)),mul(sp,t2))));\n  const A=add(k,mul(d,mul(l,m))),diff=mul(A,d),pos=mul(rat(1,2),mul(diff,d)),w2=mul(dw,pos);\n  const c=div(mul(k,l),pt(2)),a1=add(c,add(div(sq(l),pt(3)),div(sq(k),pt(6)))),b1=add(c,add(div(sq(k),pt(3)),div(sq(l),pt(6))));\n  const V=mul(mul(sq(d),d),add(mul(w,a1),mul(s,b1))),cross=mul(pt(2),mul(V,dw));\n  upper=Math.max(upper,add(cross,sq(w2))[1]);\n  lower=Math.max(lower,add(cross,mul(mul(s,w),sq(diff)))[1]);\n  accel=Math.max(accel,add(k,add(mul(pt(2),mul(dw,diff)),mul(pos,pt(Math.max(ddw[1],div(dw,d)[1])))))[1]);\n  dx=Math.max(dx,add(mul(w,diff),w2)[1]);\n }\n if(upper>=8e-7||lower>=6.5e-7||accel>=.80||dx>=.003)throw Error('annulus bounds '+JSON.stringify({upper,lower,accel,dx}));\n return {n,upper,lower,cartesian_acceleration:accel,projection_derivative_increment:dx};\n}\n";
+const lib=vm.runInNewContext(src+extra+';({prepareSoft,localDisk,reciprocalCuff,certificate})',{require,module:{exports:{}},__dirname});
+function run(){
+ const native=lib.certificate(),a=lib.localDisk(lib.prepareSoft(512)),b=lib.reciprocalCuff();
+ if(a.grad>=1.10||a.k>=.039||native.geometry.K>=.118)throw Error('flat-disk derivative estimate changed');
+ return {static_disk:a,all_phases:b,receiver:'co-rotation through h with four material disk frame matches',bare_upper:.118,radii:['.0031','.0099']};
+}
+module.exports={run};
+if(require.main===module)console.log(JSON.stringify(run()));
