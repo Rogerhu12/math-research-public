@@ -56,8 +56,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-hall-full-usual-norm-kernel-bound-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-norm-label-integral-local-descent-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-hall-full-usual-norm-kernel-bound](results/R1082-the-complete-original-hall-orbit-bounds-the-full-usual-group-of-the-prime-degree-norm-kernel.md)：真范数核A=ker Res_Lq/K E→E的全Hall系统给O秩一、whole usual ShaA=J⊕J，length J≤r<e/2，因此p ShaA=0。原Sha(E/Lq)有X^(r+1)Θ=0、NΘ=pΘ；原r=0仍缺。 正文267d67e860887d95429ab0fa9236664213d4203c；执行端不可用期间依根8/17以Contents小文本发表。
+[norm-label-integral-local-descent](results/R1082-integral-study-prime-local-descent-and-signed-duality-on-the-faithful-norm-label.md)：p处真实filtered Kummer等式经整正规基/无H0证明，可合法插值二阶slope；−Tr(w/(pz))在socle非零。有限whole Sha上CT′对称且c反号，正socle⊂zS。 正文8868453811b957f745e954113b090532baf1eb02；执行端不可用期间依根8/17以Contents小文本发表。
