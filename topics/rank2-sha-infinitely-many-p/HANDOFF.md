@@ -14,7 +14,7 @@
 
 根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，17:24:29重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:59:32全账户逐run补全全部jobs页后已知57未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，17:43:35重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:59:32全账户逐run补全全部jobs页后已知57未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-mixed-faithful-local-ct-detector-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-study-primary-finite-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-mixed-faithful-local-ct-detector](results/R1082-a-primitive-faithful-selmer-class-computes-the-negative-norm-obstruction-by-one-local-cassels-tate-term.md)：负δ_DZ在所有mixed层至top均π本原：实际faithful本原compact类作dual，真CT仅t处χ·T_v对负Z一unit项；present时就是原Hall本原点。原div类的不同Kummer方图仍入核。 正文5372fd520105371ce3ef501bafc39fcca227af9a；执行端不可用期间依根8/17以Contents小文本发表。
+[original-specified-split-study-primary-finite](results/R1082-the-faithful-short-split-circle-factor-has-finite-usual-tate-shafarevich-group-at-the-study-prime.md)：指定原短split L的忠实A_L在同一研究p有whole usual Sha[p∞]有限，含超奇异；CH抽象7.3、完整原character点及所有研究位unramified norm真实Kummer已逐项付。原E的Sha另待。 正文c45ec601502cbf492d5fcc4dfad1bb637572eec2；执行端不可用期间依根8/17以Contents小文本发表。
