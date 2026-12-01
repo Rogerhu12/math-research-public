@@ -2,10 +2,10 @@
 
 For each fixed radius and fixed unit Rayleigh vector, write $a_i$ for its value at angular node $i$ and $D_i=a_{i-1}-2a_i+a_{i+1}$. On the rescaled interval $0\le t\le1$, the four-node Lagrange interpolant is
 
-$
+$$
  L(t)=(1-t)a_i+t a_{i+1}-{t(1-t)\over6}
            [(2-t)D_i+(1+t)D_{i+1}].
-$
+$$
 
 Consequently $L''(t)=(1-t)D_i+tD_{i+1}$. Evaluate the matrix version of $L$ at $t=0,1/4,1/2,3/4,1$ with outward rounding. On each of the four subintervals the upper bound is its larger endpoint maximum eigenvalue plus $\max(0,\lambda_{\max}(-D_i),\lambda_{\max}(-D_{i+1}))/128$. This follows by subtracting the endpoint chord and integrating the lower bound on the second derivative for a fixed Rayleigh vector. The global fourth-order interpolation remainder is the existing directed bound for the difference between the true finite Fourier polynomial and $L$. The result also takes the minimum with the previous complete bound. At a reflected angular index the off-diagonal entry changes sign before the matrix second difference is formed.
 
@@ -22,3 +22,5 @@ The independent source is `scripts/3f95_short_waist_d2_local_angular_cubic.cjs` 
 | 5 | 0.555 | 80 | 0.00146740668782302 | 0.0014374134038914476 |
 
 Reproduce these five comparisons with `node "$S/3f95_short_waist_d2_local_angular_cubic.cjs" "$F"`. To apply the bound to an identified temporal vertex, preload this file with `R395_SUBCELL_ANGLE=1` before the existing compact temporal vertex consumer. Its source belongs to the new leaf provenance. The five comparisons establish scores only on their stated cells of the 6de7 field. The full three-time 9b4b conclusion still requires the unpaid cells of its own remaining two vertices.
+
+On the first cell, recomputing the signed comparison itself with budget 0.0778 gave 0.07814610088505532 by the previous method and 0.07732879507560968 by the new method. This cell therefore satisfies the stricter budget 0.0778. The full-field conclusion still requires the other cells.
