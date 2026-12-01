@@ -131,4 +131,4 @@ function robust(P,regular,c0,count) {
  return {history,c:Array.from(c)};
 }
 
-module.exports={robust,merit,choose,riesz,direction};
+module.exports={robust,merit,choose,riesz,direction,fastScore,fields};
