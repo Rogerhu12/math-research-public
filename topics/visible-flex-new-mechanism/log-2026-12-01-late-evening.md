@@ -672,3 +672,10 @@ root全文核3a91c038及两个原job143018276581/143018276894全部八个REOPENE
 <!-- reviewed-publication-key: r938-rigidity-of-finite-polynomial-arcs-with-one-positive-transverse-scale -->
 
 97925ab2由root唯一全文数学审及两个实际实现关键函数核。选真非零横切定h=λ²的有理延拓；清分母的所有真切向恒等在整个实轴成立，ker dz的正g迫h>0，于是每个轴向导多项式全实有界而恒定。各横投影秩1/2均给复多项式b_p，b_p bar b_p同P且b_p(s*)=1的谱因子有限；材料连通及系数连续迫公共b，再积分只得刚移。rank切换、极点及时间无需可微均覆盖。真world为四Bernstein控，AllTimeArea弦轴/anchor在一整个轨道固定、正标量含任意隐根，确实在适用类。额外C1系数紧/正scale uniform limit才推幅度趋零；未声称任意近似或提高degree均不行。已与普通无scale多项式、H87及Fourier≤2旧结论区分。
+
+
+## 2026-12-01 — 精确等距厚环带同时过两幅度但尚待闭帽
+
+<!-- reviewed-publication-key: r938-exact-isometric-rounded-ellipse-annulus-with-two-amplitudes-and-reach -->
+
+eea71a8d由root唯一全文数学审。真实support曲线H_s=(1−s+sr)+scH_E、rho≥r保证嵌入及joint光滑弧长逆，perimeter固定2π，乘[-1/4,1/4]给精确原g。整平面内外r滚球和nearest唯一性完整，再用Cartesian积到含边界环带全reach≥r。反射quarterarc保两个真材标签，垂直弦减给全O3材下；另用横直径增加对所有刚体给Hausdorff像下；全D√17/2、4≤L≤21/5与有理π/根号粗界已足严格两门槛。与R885固定ellipse滑移、R834其他材料环带及R1221静ellipse颈部区分，这是改变真实截面的宏观像变化。两边界真实帽仍缺，不迁其D/reach到未知闭曲面，不称本题完成；需要cap内距至少覆盖新横弦并满足C2接缝。

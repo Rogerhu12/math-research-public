@@ -114,6 +114,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [有限弧+单横伸张刚性](results/R938-rigidity-of-polynomial-arcs-with-one-positive-transverse-area-stretch.md)：任连通二维材料、任正λ(s)，各固定轴有限多项式弧若全g精确，必仅刚移。覆盖实际Cubic全时面积根及各段换轴；没有1e−6数值隙，增长次数/时段仍不被排。后继须真换材料依赖时间表示。
 
+- [真等距厚环带](results/R938-an-exact-isometric-rounded-ellipse-annulus-with-both-amplitudes-and-uniform-reach.md)：等周圆到r=1/4圆盘加归一扁椭圆，逐时真实弧长反演，整带固定du²+dy²；全D=√17/2、严格材>.3D、独像正、reach≥1/4>.1D全时成立。仍有两边界，封帽须同g/二jet并重测全闭D，未作完成。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
