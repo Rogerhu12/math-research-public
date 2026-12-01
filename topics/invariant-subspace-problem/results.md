@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **四邻真实活动Gram的三minor单位与三位置头共同覆盖** — [R150-appendix-essential-four-unit-four-reduced-points-active-Gram-third-minor-unit-and-marked-infinity-three-quadratic-position-head-cover.md](results/R150-appendix-essential-four-unit-four-reduced-points-active-Gram-third-minor-unit-and-marked-infinity-three-quadratic-position-head-cover.md)。完整原P/H八节点、真实六帧与五次正乘，普通I+I3(G)=1；Jacobi两向准确I3(G)=(fK⁻¹f,fK⁻¹t,tK⁻¹t)。一般四权/四Ui/m图，保全部nil与定义费用，不反单头，不付位置有限/空。
+
 - **一般unit311首均值与曲率共同零面普通排除** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-joint-first-mean-and-curvature-zero-ordinary-exclusion.md)。保完整低/高原源、全射影三jet及真实D/trace，有限误差下降将κE2−4b(PB−PC)=32F²返为1∈(I,mraw,p)。只付共同头；mraw0中的p和p0中的mraw有条件逆，整个两单面仍开。
 
 - **整个unit311等基边面普通排除；一般基边差u−v成为原单位** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)及[实际唯一完整回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)。run46560598931/job142346774008，33.091377805s/0；整R66的五因子全原幂、两完整24列域、UR/U8/actualDEN与全15+u−v普通回返给1∈I15+(u−v)。只关闭等边，整个不等311及ISP仍开，成功源不重播。

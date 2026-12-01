@@ -7,11 +7,11 @@
 - **规矩8/15/16：** 只保源/定义/run/SHA；旧编码仅runner临时历史输入。[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根README新规16已读fb3965f7d7edc9f2757f0f427bd47f255ceb9d4d/99c5ad8，今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** e233e5607daab69bb095d2cd13c5ad9bed5bdb29（2026-12-01T03:06:22.587842+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4176.json)。
+- **最近实际 pull / 已读规则提交：** 01530502f2267f101c8a3525d9cc8c79ae25d476（2026-12-01T03:18:06.039990+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4177.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 无数学运行；4170成功与4171中止均永不重派。本地不可用，连接仓库/runner正常；原4170全日志/hash/引用核准，正式原回返已审。私库02:21:03真pull/readff217ff74b4b8ba8dc7819542e61687fea50e05c，规则/QUEUE准确；每次pull核规则。
+- **执行环境：** 无数学运行；4170成功及4171中止均永不重派。本地不可用，仓库/runner正常；私库03:16:14真pull/read713fa8da784c97a24c0efeecba2a3e10628d306e，规则/QUEUE准确，每次pull核规则。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
-- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-unit311-joint-mean-curvature-4176-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
+- 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-four-neighbor-Gram-three-head-cover-4177-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
 **优先更正：** [旧compact E1错链](notes/2026-11-28-unit211-dual-germ-compact-mean-definition-correction-and-dependency-quarantine-8542.md)撤回及逐页标记保；W原链/十三单位、Haar/R271独立。新[三篇已刊ρ0负号更正](results/R150-appendix-essential-four-unit-four-reduced-points-zero-degree-four-unique-half-rho-zero-recovery-sign-correction.md)：3745/3755/3785同步修订；完整L0/L2误差保，J6/外围零边结论不变，六式按正确R恢复，0执行。
 **尺度范围：** R150长度只计明列比值/Gram；独立U0另添U0³=−P0。W/b0≤23088添尺度≤69264；h=k/Δ0旧2394/7182包络现已整体排空，不计未列矩阵轨道。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4176一般311的(mraw,p)共同面普通闭，两头共同单位；单头全图未付。4175整个等基边闭，全一般u/v/Δ可逆，4173六低源/九一次D接余图；新m0/p0各继续。4174严格sum2 P16↔14+2，位置有限未证。4171全448后−6尾仍冻。
+- 外均值5：4177四邻I+I3(G)=1且I3(G)=(χ0,χ1,χ2)，只付三头共同覆盖；位置/实际C仍开。4176一般311(mraw,p)共同面闭，4175等基边闭，全u/v/Δ可逆，4173六低源/九D接余图；m0/p0续。4174严格sum2 P16↔14+2。4171全448后−6尾冻。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

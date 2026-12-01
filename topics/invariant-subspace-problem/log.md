@@ -349,3 +349,9 @@
 - 旧等边m0的1∈(I,mraw,u−v)完整证书付共同面Δ，4136付全u/v并同Gram u1；P0带未取m/p商费用恢复v=−1/c=b。完整N1保bcℓ交项，bκq的四原源式及κ²s=2aF−4N0、全射影(p,q,s)旧证付当前面a/F；原P1/E1给q/w/r/ν0，完整P2而非省略T1二阶项给S=F+bℓ/2。
 - 最终五真实行/D矩阵/d及同F全核：κE2=8F²+b(4b−1)，PB−PC=(4b−1)/4−6F²/b，字面组合32F²给共同原J中的1。§8五阶段全部trace/D/F随动，实际旧新逆及32(F−Fσ)(F+Fσ)费用正回；不选曲率点、不倒b−1/4，不借单边w/p或等边内部单位。
 - 4175已03:01:21.724792推b63864d1c6b2345cdf933b3d1eecba4aa33472db，run46565418715/job142362987751；真实pull/read71d7fab7a19275b4c4cbedfd9b3da09a99a8cef0于03:01:17.731496，两README无差异。新(mraw,p)只给共同覆盖，不能拆成全图单头；m0真mean/N1余源及p0物理几何继续。四邻真实I3(G)三位置头稿正独审；所有成功源不重播、旧失败尾不重开。
+
+2026-12-01 11:18 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4177刊四邻真实Gram三minor与三位置头共同覆盖，final5f2f4c38afc8291dad4571dfba3e0a6f8490bdbe，19588B/512换行/SHAcfafaa02e7e26195aae6395751dd4c4fe965d1c70cb122a4de89045b7e5f6a1e。root/geometry全文独审；旧7239fd87的两行文字修正已经逐字差核，公式1–42不变：普遍六矩阵只置前四活动对角零，补列e4自项任意。0数学执行/FIRST。
+- 原P/H全部27系数给八真实节点，完整Schur三子式与DP/DN差恢复Ui−Wi；a分母来源最大4、另一实际行最大1，a5 det𝒦返原八节点/I3(G)。三条边五次正乘与P(g1)^5保a0/nil，旧Ui/det𝒦逆仅按原支付。六帧末2×2逆块的Jacobi及bordered determinant两向给准确I3(G)=(χ0,χ1,χ2)。三头共同cover不作任一单头逆，原mean/C/位置相容续。
+- 4176已03:06:25.748876推287329a0e85dd94c1d6aef56341dc5932f4d23ef，run46566043618/job142365120294；真pull/reade233e5607daab69bb095d2cd13c5ad9bed5bdb29于03:06:22.587842，两README无差异。私库03:16:14真pull/read713fa8da784c97a24c0efeecba2a3e10628d306e、README与本题QUEUE准确；复用仅contents:read的helper ce6a840a/run46567252485/job142369216502，不改main/QUEUE、不用用户PAT。
+- 未刊m0草稿2a8249的X1收项错误已在全文审查抓出：真实BP2=3z/2，旧F3/Q2/四生成依赖段全部停用，不刊不跑。新9ad22ec以P2一次恢复F和完整ν首一三次替换，正独审；p0/L0新普通排除链及同C完整第二列亦继续。所有成功不重播、旧失败尾冻结，普通ISP仍开。
