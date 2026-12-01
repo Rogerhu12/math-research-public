@@ -471,3 +471,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：同q两single-ray的真S²差在所有n零增广；逐向量两digits差−d(Nt)去path scale，全部端点交数消去得S²(h+−h−)=Y u Uq²Gq，Gq=(1/8)Σd(Nt)Θ(Mt)在固定层。固定原根系数uα³/(α−β)单位；crossed toric输出含原torsion parent而零，仍保全局归一缺口。 [完整证明](../results/R1082-the-two-conjugate-split-rays-give-one-fixed-level-angular-form-through-the-entire-first-order.md)。
 
 已证明：S±在X0(32)为[±i]，原奇导子CM双2格斜率±a/d mod4，marked end order恰O4c；H4c=Hc(i)。完整D′=D(1−e)给D′2(1+c)[i]x=2[i]D2(1−c)x。奇Hecke保持dyadic conductor，原packet与twisted fixed locus在char0及split-p ordinary reduction均不交。 [完整证明](../results/R1082-the-marked-conductor-four-correspondence-on-the-complete-genus-packet.md)。
+
+已证明：固定p/e先以primitive Hida theta线Q(W,T)支付c=v(c_p)，完整2-compact平均48不拆重根。raw q-trace后两p-Cartier在固定权/层有限模给统一U_p大阶乘；故同一有限指标真读Q(x)=q²n完整有标角和。固定Z相位及zero-angle第二壳的q+1整除均保；只证普通Fourier coordinate，外部Petersson/CM因子仍保。 [完整证明](../results/R1082-a-fixed-finite-fourier-functional-on-the-inverse-reference-angular-shells.md)。
