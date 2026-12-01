@@ -104,7 +104,10 @@ def audit(geom, state, nt=256, order=4):
                         if key not in hits or (val > hits[key]['value'] if large else val < hits[key]['value']):
                             hits[key] = dict(value=val, face=face, chart=chart, side=side,
                                              q=float(q[ir]), materialAngleDeg=float(u[iu]*180/np.pi))
-    return dict(UmNmm=float(energy[0]), UbNmm=float(energy[1]), UNmm=float(sum(energy)),
+    result = dict(UmNmm=float(energy[0]), UbNmm=float(energy[1]), UNmm=float(sum(energy)),
                 hotspots=hits, minAreaRatio=area_min, angles=nt, gaussOrder=order,
                 shoulderSpans=len(breaks)-1, shoulderRings=len(shoulder[0]), capRings=len(cap[0]),
-                capFullyHeld=True,oneSidedClampTraces=edge_faces)
+                capFullyHeld=True)
+    if edges is not None:
+        result['oneSidedClampTraces']=edge_faces
+    return result
