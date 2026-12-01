@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-small-pencil-entire-top-socle-cap-and-usual-norm-span-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-density-one-original-conjugate-weight-one-central-value-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[另一小p² pencil的整个top-socle cap/norm](results/R1082-every-maximal-block-socle-capitulates-and-is-spanned-by-genuine-mixed-usual-norms-on-one-small-pencil.md)：Q_b+aC₁+a^bV₁的W含全部2r+1不同幂，所有complements杀z^(b−1)S_A，mixed真usual dual norms张成同群；其外head有真实pairing检测。b=2时whole common kernel与whole mixed norm span皆恰S_A^+；与C₁=0的312 pencil严格区分。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+[指定权一中心值密度一非零](results/R1082-the-distinguished-weight-one-central-twist-on-the-original-conjugate-residual-character-is-nonzero-at-density-one-of-the-inert-primes.md)：含原2/137标记的L(barψΘ,1)密度一非零；BT+primary ray平均后只传Galois非零性。原ω^p真整矩阵与全j估价baseline给d_p≤(1/4+o)φ(p+1)，liminf d_p/p=0。仍可d≥4；不当作Sha有限。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
