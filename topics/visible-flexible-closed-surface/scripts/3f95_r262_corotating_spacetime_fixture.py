@@ -15,6 +15,50 @@ def world_coefficients(c,t,h):
     return w@q.T
 
 
+
+def nested_actual(C,space,c):
+    import sys
+    from pathlib import Path
+    shoulder=Path(sys.argv[sys.argv.index('--shoulder')+1])
+    parent=Path(sys.argv[sys.argv.index('--parent')+1])
+    B=C.B; history=[];mark_signal=[]
+    def table(s,coef,j,x,u,h):
+        w=world_coefficients(coef,s.time([h])[0],h)
+        radial=s.factors(j,np.asarray([x]))
+        raw=s.parent.six(j,[x],np.asarray([u]),h)
+        six=np.stack(raw,axis=-2).reshape(6,3).copy()
+        for k,(a,b) in enumerate(B.JET):
+            A=B.angular(np.array([u]),s.modes,b)
+            six[k]+=np.einsum('r,k,rkc->c',radial[a][0],A[0],w,optimize=True)
+        return six
+    for j in (1,4):
+        for h in (0.,.37*space.time_endpoint,space.time_endpoint):
+            point=space.points(c,j,[1/12],np.array([0.]),h)[0,0]
+            base=space.parent.six(j,[1/12],np.array([0.]),h)[0][0,0]
+            mark_signal.append(float(np.linalg.norm(point-base)))
+    for nr,k,degree in ((24,5,3),(48,7,4)):
+        fine=type(space)(shoulder,parent,nr,k,degree)
+        new,transfer=C.R.P.prolong(c,nr,k,degree)
+        if fine.identity()!=space.identity():raise ValueError('different corotating physical basis identity')
+        samples=[];witness=0.
+        for j in range(6):
+            x=.163+.0931*j;u=.097+.726*j
+            for h in (0.,.263*space.time_endpoint,.719*space.time_endpoint,space.time_endpoint):
+                a=table(space,c,j,x,u,h);b=table(fine,new,j,x,u,h)
+                samples.append(float(np.max(abs(a-b))))
+        for j in range(6):
+            x=.163+.0931*j;u=.097+.726*j;h=.719*space.time_endpoint
+            radial=fine.factors(j,np.array([x]))[0][0,1::2]
+            witness=max(witness,float(np.max(abs(radial*fine.time([h])[0,-1]
+                                                  *np.cos(k*(u-1.5*h))))))
+        if max(samples)>3e-11 or witness<1e-5 or min(mark_signal)<=1e-10:
+            raise ArithmeticError(('nested co-rotating transfer or lost active column',samples,witness,mark_signal))
+        history.append(dict(shape=list(new.shape),maximum_complete_sixjet_difference=max(samples),
+            exact_whole_C0_transfer_upper=transfer['C0_transfer_error_upper'],
+            new_time_angular_and_radial_column_response=witness,sites=len(samples)))
+        space,c=fine,new
+    return dict(transfers=history,physical_marker_neighborhood_correction_norms=mark_signal)
+
 def run(C,normal,g,c):
     s=g.s;B=C.B
     rng=np.random.default_rng(202612010537)
@@ -70,4 +114,4 @@ def run(C,normal,g,c):
         six_jet_covector_rows=rows,tangent_adjoint_dot_error=adjoint,metric_true_FD=metric,
         all_O3_FD=ograd,optimization_material_FD=mgrad,
         normal_independent_matvec=hessian,direct_solve_relative_residual=inv,
-        forced_material_KKT=kkt,all_meridians_all_angles_all_XYZ=True,certified_continuous=False)
+        forced_material_KKT=kkt,nested_actual=nested_actual(C,s,c),all_meridians_all_angles_all_XYZ=True,certified_continuous=False)
