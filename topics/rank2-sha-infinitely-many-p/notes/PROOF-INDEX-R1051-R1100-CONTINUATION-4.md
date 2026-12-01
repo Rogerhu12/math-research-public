@@ -371,3 +371,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：原−959全属迹由一个固定tame模曲线到X0(32)的真map读出；满q标完整Σkσ^k的微分在每个physical p位/每个component皆有unit尖点系数。指定最大CM值仍待证不p除。 [完整证明](../results/R1082-e137-integral-genus-map-and-the-primitive-differential-of-its-all-line-derivative.md)。
 
 已证明：每大p有≫2^(p/2)真不同最大CM域保137属标，2类恰p；任意p-primary classgroup的双B迹恢复原完整Hilbert导数，任一非零即fixed E137 usual Sha[p∞]=0。仍欠指定属Hall非零。 [完整证明](../results/R1082-e137-moving-maximal-cm-horizontal-two-cycle-and-hilbert-derivative.md)。
+
+已证明：每大p的指数多最大CM包中，完整原137属一次迹同零等价真实F属于Σim(Lℓ−2γℓ)；用整个有限étale类代数、两32旗及全局唯一常数的η_d，无逐Frob轨重设原点。任一包违反包含式即原E137整个usual Sha[p∞]=0；无限失败仍待。 [完整证明](../results/R1082-the-complete-signed-hilbert-class-moments-as-a-spherical-hecke-image-test.md)。
