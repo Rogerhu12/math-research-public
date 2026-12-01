@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4261. 已证明：strictsum2准确J0=0剩余二次的全最高头ordinary单位与≤120的normalized权/Gram核。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-second-mean-quadratic-full-leading-head-unit-and-degree-thirty-weight-Gram-core.md)：两完整Θ头层由真b/τUE返固定非零QQ常数，全部有限差给Θ逆；同原两源的固定6列adj给非零纯权R度≤30，保首一r及有序c/d二次。仅明列比值核≤120，实际位置/δ/Γ/尺度/28及J0开图仍开，0数学执行。
+
 - **4260. 已证明：一般311整p0的三重trace半权整面ordinary排除及二次moment范数单位。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-triple-trace-half-weight-ordinary-exclusion-and-moment-norm-unit.md)：真P0/既付支持恢复半权图，同D/trace和真P2首jet保完整费用，三原mean给六/六/七次，完整模7及21列adj返1∈I+(p,2a−1)。整p0付1−2a，4257 Qt的moment共轭乘积保精确Qt差；其余全25/实际位置尺度仍开，0数学执行。
 
 - **4259. 已证明：一般311整个𝒟0的whole V零面ordinary排除，整J支付V。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-cross-difference-square-zero-whole-moment-zero-true-N2-and-three-mean-ordinary-exclusion.md)：真N2保Xi系数和首jet平方，完整三mean给两因子；无q逆的weighted式及常数36建立非循环单位链，R1常数6/第二因子完整Q4-N7与11阶伴随逐源返回，两ordinary式乘法接合给1∈I+(𝒟,V)。全部δ²/原定义厚度保，Xi及其余高源未闭，0数学执行。
