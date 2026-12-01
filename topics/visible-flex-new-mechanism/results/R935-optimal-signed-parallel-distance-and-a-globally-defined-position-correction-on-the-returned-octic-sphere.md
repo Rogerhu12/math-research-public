@@ -42,3 +42,22 @@ The original two quintic clocks give a joint \(C^2\) time path across their comm
 To evaluate the complete material differential use the oriented geodesic frame at \(n\) and at each \(O_j^\pm n\). The transfer matrix from the original frame to the rotated point has entries \(Q_{ab}=(O_j^\pm u_a)\cdot u'_b\). In geodesic normal coordinates, composition with the sphere isometry sends the first derivatives by \(Q\) and the covariant Hessian by \(Q(\nabla^2Y)Q^\top\); the straight radial geodesics and the connection are preserved. Accordingly only the two derivatives of the same seven original position evaluations are needed. Multiplication, cross product and the positive inverse square root give both actual derivatives of \(N\). This uses no numerical differentiation of an estimated normal. For any shift, recomputing the Gram tensor, principal curvatures, and both orders of the signed ball about \(Z\) uses precisely these position derivatives.
 
 At the two endpoints an interval enclosure for the seven original positions suffices even for the new normal correction. Rotate the true material label by rational matrices from \(\tan(h/2)\), enclose its height and longitude in the original radial-Fourier representation, and use interval products for \(J\). In the normalization take the positive square root of the sum of interval *squares* and \(\epsilon^2\). If the longitude cannot be separated from a pole, bounding all its nonconstant trigonometric modes by \([-1,1]\) remains valid. Thus the actual registered endpoints can be used for both handednesses through the original Davenport certificate. Distinct endpoint offsets may give a nonzero unregistered image difference by a strict diameter separation; a preserved Jacobi moment is a separate possible witness when its hypotheses still hold. All resulting lower bounds concern the same new endpoints. Finite material observations leave the global metric, reach and amplitude criteria to be established on their original domains.
+
+## A common six-jet formula on the two separately frozen materials
+
+The [four projective paths](R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) have different initial data from the three octic paths. Each parent supplies its own complete position \(Y\), metric, load and two native legs. All seven Cartesian values of an affine change \(AY\) use the same spatially constant matrix \(A\) at a given load. The cross product identity gives \(J[AY]=\operatorname{cof}(A)J[Y]\) even when \(A\) is singular. On each leg set
+\[
+Z(t,n)=Y_{\rm live}(t,n)+(A(t)-I)Y(t,n)
+  + s(t)\frac{v(t,n)}{\sqrt{\epsilon^2+|v(t,n)|^2}},
+\qquad v=\operatorname{cof}(A)J[Y].
+\]
+Here \(Y_{\rm live}\) starts from \(Y\); its five Cartesian numerator fields can then change independently of the affine and transverse parameters. Both \(A-I\) and \(s\) have zero constant term. Therefore the two legs retain their common middle, and the original time clocks make the composite path \(C^2\) across it. Each native leg has its own symmetric matrices and signed offsets. On a branch retaining a proved initial image moment every additional field vanishes through first order in the native load. Other branches admit first-order changes.
+
+With \(N=v/\sqrt{\epsilon^2+|v|^2}\), a variation of the precorrection gives
+\[
+\delta N=(\epsilon^2+|v|^2)^{-1/2}(I-NN^\top)\,\delta v,\qquad
+\delta v=D\operatorname{cof}(A)[\delta A]J[Y].
+\]
+Each cofactor derivative differentiates two actual rows in the defining cross products. The sphere jets of these expressions give the full two-jet of the parameter variation, including derivatives of the regularized normalization. The independent postcorrection contributes its true spatial position jets directly.
+
+For the whole initial diameter, an interval cover of \(Y_{\rm live}+(A-I)Y\) gains \(2|s(1)|\) by the triangle inequality. For each registered endpoint label use the actual seven-position expression before taking either handedness. A rigorous terminal chord lower bound \(L\) exceeding the initial diameter upper bound \(D\) independently gives \(\delta_E\ge (L-D)/2>0\) by Hausdorff stability of diameter. Each original curvature label and each signed sphere partner is retained at its original load, together with both orientations of each edge. The original floating time-cell controls identify additional material labels; the corrected traces at those labels are finite-load observations. No continuous-in-time constraint follows from these reads.

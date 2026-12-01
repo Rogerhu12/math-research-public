@@ -428,3 +428,14 @@ C²两参考同g的必要Gauss用同Gram-Schmidt C¹frame之相同Levi-Civita连
 根全文核原61557b及job142833939938；只将首句run/job改可点链接得1ae1dd8c96eaa8cd74451ec0bb18b513377dc8dc，科学字节其余不动。run46700935655/heada8191b0e34f4299c115c91079e5280356d22d6c0，15访90试0新接受、原39maps存，新2713304567092ns，官15522670085/90982B/SHA0553f31aa1bd9b9202b49afa62f813dd3c4cec78761ab84bb49a476ba2b38404。empty新maps SHA4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945。
 
 新observerη.7849501689735018@.781、两λ=.21504983102649824/1.261737057932633；κτ3.3285771180015042@.767，ball3.115546748038922@.748与真短伙伴坐标在note，initial/final相同。旧5κ3.177等属旧观察，不能说0收却shape恶化。初D3/5及原material/image长分数在actual保；没有连续g/reach结论，下一从同body全体P与XYZ继续。
+
+
+## 2026-12-01 — H100两固定g七实末的cof(A)六旋与全XYZ
+
+<!-- reviewed-publication-key: r935-seven-actual-crossed-clock-trajectories-with-signed-global-transverse-and-full-cartesian-corrections -->
+
+finite_angle_ultra完整独核8件653bc231和原native_charts/H88 projective transport/OcticWorld/Shape/endpoint/anchor/schema：两g完整3+4末态分别恢复；双腿R=diag(−1,−1,1)把x/y正反旋互换，prepare conjugate Q和符号与实际六球点/两jet一致。cof(A)以及六对称矩导、regularized normalized位形导均同一六迹；old两序±/两向κ/fiveGram标签在原actual load回读。
+
+根比ec18a64与原7134a847：全部原prefix不改，只增§3完整公式，独立Ylive后置XYZ与原六点Y精确分清；δN=den⁻¹(I−NNᵀ)δv和cof行叉导正确。端D对Ylive+(A−I)Y作原整域，再加2|s|；两O3端七点真interval+误差，末真弦L>初D时δE≥(L−D)/2另证，不将首像Jacobi门借到无原证的分枝。
+
+根全文核最终cfg1073757/WF85104：octic15515433977与original15498889077/donor15482456797；projective15517824048与original15501995012，各原SHA/各g/原accepted和prep分列。源summary/recovery一起恢复，旧closing原值本次只读输出；新两job fee独立，无旧谱或旧crossed-clock重算。
