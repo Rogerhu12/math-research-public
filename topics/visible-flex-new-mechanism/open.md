@@ -128,6 +128,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [H117十六实态/八原初端地板](notes/2026-12-01-r935-sixteen-two-group-fits-and-eight-rigorous-inherited-initial-strain-floors.md)：保留H112旧物理初端时，八个初strain严格正下界阻止收敛；exact reset八支初g零，但余全时η>.4且严材均<.3D。自由初端0下证非精确同g，0耦合更新不等于无端点变化。
 
+- [H118真同g/载/时域加密](notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md)：18路54级全部实返；ray2/.003三次各真2，held误差6.669943e−7→1.333657e−7→2.289844e−8，严材12330753309/9052897921166仍小。三初三矩导数正给全部18路短时独像；六宏载严材>.3D但g/厚败。有限材料浮Bernstein非全材料证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

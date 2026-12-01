@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:35:49 UTC / 21df22f8183d42b92624b8355fa59a9e19e6d155**。
-私库最近实际终端 pull 为 **2026-12-01 23:35:49 UTC / db28593697249960a2e4634004008abd7640d54f**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 23:35:54 UTC / 3cace5914635f3e5f634e7a96629b7d5cb89c199**。
+私库最近实际终端 pull 为 **2026-12-01 23:35:54 UTC / b90563975d72c1073a4a5896676deb457c26f7b8**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -34,6 +34,8 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 [H87两材各真2](results/R935-two-returned-time-dependent-spatial-transformations.md) 官15507050808/15507181133；严材.27569689/.19333495，g/厚败；两完整q/各独费保note，不迁材/幅。
 
 [H93proj真37/34/29/20](results/R935-four-returned-crossed-clock-trajectories-on-the-non-even-projective-sphere.md) g889aa8ff/15517824048；原q/费与H98后态保note，g/厚败；H100接四真父，末print3653700038652待closing。
+
+[H118同载真加密](notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md) 18路54级实返，ray2/.003同g/时域三次各真2：6.67e−7→1.33e−7→2.29e−8；严格材约.00136D，有限材料浮time界。六宏载保>.3D而g/厚败，H121全域包及真实macro修正继续。
 
 ## R940B：两个原支分别续算
 
