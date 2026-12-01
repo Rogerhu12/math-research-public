@@ -26,17 +26,17 @@ function contacts(grids,obs,cfg,settings){
  for(let h=0;h<grids[0].time[0].length;h++)for(let r=0;r<2*cfg.nr+1;r++)for(let m=0;m<2*cfg.mu+1;m++)for(let j=0;j<3;j++){
  const f=r*(2*cfg.mu+1)+m;wt[(h*n+f)*3+j]=1/(1+settings.smooth*(Math.ceil(r/2)**2+.35*Math.ceil(m/2)**2)**2);}
  const eq=equalities(grids[0],wt),out=[];
+ function append(a,b){const v=Float64Array.from(a,(z,i)=>z*wt[i]);
+  for(const q of eq){const x=P.vdot(a,q.primal);for(let i=0;i<N;i++)v[i]-=x*q.primal[i];}
+  const norm=P.vdot(a,v);if(norm>=1e-15)out.push({a,v,inv:1/norm,b,l:0});}
  for(const isK of [false,true]){
  const list=grids.flatMap((g,i)=>(isK?obs[i].cur:obs[i].met).map(it=>[g,it])).sort((a,b)=>b[1].val-a[1].val);
  const top=list[0][1].val;
  const target=top-(isK?settings.dk:settings.dp),window=isK?.8:.18;
  for(const [g,it] of list){if(it.val<top-window||out.length>520)break;
- const a=P.row(g,it,isK),v=Float64Array.from(a,(z,i)=>z*wt[i]);
- for(const q of eq){const x=P.vdot(a,q.primal);for(let i=0;i<N;i++)v[i]-=x*q.primal[i];}
- const norm=P.vdot(a,v);
- if(norm<1e-15)continue;
- out.push({a,v,inv:1/norm,b:target-it.val,l:0});}
+ append(P.row(g,it,isK),target-it.val);}
  }
+ for(const row of settings.extra||[])append(row.a,row.b);
  return out;
 }
 function direction(rows){
@@ -62,16 +62,17 @@ function run(cfg={},parent){
   const fit=grids.slice(0,2),obs=fit.map(g=>P.scan(g,true));
   const peak=Math.max(...obs.map(q=>q.peak)),K=Math.max(...obs.map(q=>q.K));
   let won=false;
+  const extra=o.extraContacts?o.extraContacts(fit,obs):null;
   const configs=o.contacts||[[.035,.09,.11],[.015,.12,.2],[.012,.045,.03],[.004,.015,.65],
                             [.008,.001,.2],[.0002,.06,.07]];
-  for(const [dp,dk,smooth] of configs){const rows=contacts(fit,obs,o,{dp,dk,smooth}),d=direction(rows);
+  for(const [dp,dk,smooth] of configs){const rows=contacts(fit,obs,o,{dp,dk,smooth,extra:extra&&extra.rows}),d=direction(rows);
    const act=fit.map(g=>P.actions(g,d.z));for(const a of [1,.65,.40,.25,.15,.08,.04,.018,.008]){
     for(let j=0;j<2;j++)P.move(fit[j],act[j],a);
     const z=fit.map(g=>P.scan(g,false));
     if(Math.max(...z.map(s=>s.peak))<peak*(1-2e-7)&&Math.max(...z.map(s=>s.K))<K-1e-6&&
-        z.every(s=>s.material>.1*s.maxRadius+.0001&&s.minArea>.004)){
+        z.every((s,i)=>s.minArea>.004&&(o.diameterTest?o.diameterTest(fit[i],s):s.material>.1*s.maxRadius+.0001))&&(!extra||extra.accept(fit,z))){
      for(let j=0;j<all.length;j++)all[j]+=a*d.z[j];P.move(grids[2],P.actions(grids[2],d.z),a);
-     hist.push({step,a,settings:[dp,dk,smooth],active:rows.length,violation:d.violation,
+     hist.push({step,a,settings:[dp,dk,smooth],active:rows.length,violation:d.violation,shape:extra?extra.summary:null,
        fit:z.map(P.brief),independent:P.brief(P.scan(grids[2],false))});won=true;break;}
     for(let j=0;j<2;j++)P.move(fit[j],act[j],-a);
    }if(won)break;
