@@ -1,0 +1,73 @@
+name: R262 native factor recovery fixture
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/3f95-r262-native-factor-resume-fixture.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-factor:
+    if: github.repository == 'Rogerhu12/math-research-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Pull both rule sets
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          topic=topics/visible-flexible-closed-surface
+          publicdir="$RUNNER_TEMP/public-rules"
+          privatedir="$RUNNER_TEMP/private-rules"
+          credential='!f() { printf "username=x-access-token\npassword=%s\n" "$PRIVATE_READ_TOKEN"; }; f'
+          test -n "$PRIVATE_READ_TOKEN"
+          env -u PRIVATE_READ_TOKEN git clone --quiet --depth=2 --filter=blob:none --sparse --single-branch -b main "https://github.com/$GITHUB_REPOSITORY.git" "$publicdir"
+          git -c credential.helper= -c credential.helper="$credential" clone --quiet --depth=2 --filter=blob:none --sparse --single-branch -b main https://github.com/Rogerhu12/math-research.git "$privatedir" > /dev/null 2>&1
+          env -u PRIVATE_READ_TOKEN git -C "$publicdir" sparse-checkout set --no-cone /README.md "/$topic/README.md"
+          git -C "$privatedir" -c credential.helper= -c credential.helper="$credential" sparse-checkout set --no-cone /README.md /QUEUE.md >/dev/null 2>&1
+          pull_rules() {
+            env -u PRIVATE_READ_TOKEN git -C "$publicdir" pull --quiet --rebase origin main
+            git -C "$privatedir" -c credential.helper= -c credential.helper="$credential" pull --quiet --rebase origin main >/dev/null 2>&1
+            date -u
+            git -C "$publicdir" rev-parse HEAD HEAD:README.md "HEAD:$topic/README.md"
+            git -C "$privatedir" rev-parse HEAD HEAD:README.md
+            test "$(git -C "$publicdir" rev-parse HEAD:README.md)" = 99c5ad8d06e939e6cfbbab1afdeffa5463f15f18
+            test "$(git -C "$publicdir" rev-parse "HEAD:$topic/README.md")" = 0fcd0958b4c11d310601a8add083087d6c038b90
+            test "$(git -C "$privatedir" rev-parse HEAD:README.md)" = 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a
+            grep -q 3f95e8ce "$privatedir/QUEUE.md"
+          }
+          pull_rules
+      - uses: actions/checkout@v4
+        with:
+          ref: 835f12382522a9e1dfabef94a50fa666713d75a2
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flexible-closed-surface/scripts/r262_historical_recovery/
+            /topics/visible-flexible-closed-surface/scripts/3f95_r262_native_band_journal.py
+            /topics/visible-flexible-closed-surface/scripts/3f95_r262_paged_original_lapack.py
+            /topics/visible-flexible-closed-surface/scripts/2ecf-m12-h2-inplace-direct-lm.py
+            /topics/visible-flexible-closed-surface/scripts/2ecf-m12-complete-gram-assembly-only.py
+            /topics/visible-flexible-closed-surface/scripts/6a65-cartesian-complete-radial-normal.py
+            /topics/visible-flexible-closed-surface/scripts/6a65-m12-complete-gram-normal-preconditioner.py
+            /topics/visible-flexible-closed-surface/scripts/3f95_r262_external_training.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - run: python -m pip install --quiet numpy==2.3.5 scipy==1.17.0
+      - name: Check original, detached and restored physical bands
+        run: |
+          set -euo pipefail
+          d=topics/visible-flexible-closed-surface/scripts/r262_historical_recovery
+          python "$d/use_direct_journal_io.py" --fixture
+          python "$d/lean_native_assembly_fixture.py"
+          python "$d/native_factor_resume_fixture.py"
