@@ -116,8 +116,8 @@ function schur(a,b,d){
  const tr=add(a,d),diff=sub(a,d),root=sqrtUp(ua(um(abs(diff),abs(diff)),um(4,um(abs(b),abs(b)))));
  return up(.5*ua(abs(tr),root));
 }
-function create(field,physical,chart,angles,steps){
- const ch=normalized(field),ref=R.table(ch[2].knots.at(-1),steps),
+function create(field,physical,chart,angles,steps,correlated=false,pointwise=false){
+ const ch=normalized(field),ref=R.table(ch[2].knots.at(-1),steps,correlated,pointwise),
    gqq=Math.max(...ref.cells.map(rows=>rows.reduce((v,z)=>Math.max(v,abs(R.asNumber(z.gqq))),0))),
    T=grid(angles);const spans=ch.map(z=>z.rows.slice(1).map((r,i)=>{
        const a=z.knots[i],b=z.knots[i+1],h=sub(c(b),c(a));return {a,b,h,p:physicalControls(z.rows[i],r,h)};
@@ -256,7 +256,7 @@ function proof(field,physical,chart,options){
  return {angles,steps,goal,history,allowance,total_mass_2m112:String(total),complete:!rows.length,
    full_upper:rows.length?null:Math.max(up(.000000598751),ua(goal,allowance.extra)),remaining_rows:rows};
 }
-module.exports={create,mvt,markAllowance,proof,pointWitness,geometry:{physicalControls,native,graph,height,groupsSpectra,intervalDiv,sq,Vdot}};
+module.exports={create,mvt,markAllowance,proof,pointWitness,geometry:{physicalControls,native,graph,height,groupsSpectra,groupCoefficients,rawRows,intervalDiv,sq,Vdot}};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),
     native=require('./3f95_short_waist_d2_whole_meridian_mark_fit.cjs');

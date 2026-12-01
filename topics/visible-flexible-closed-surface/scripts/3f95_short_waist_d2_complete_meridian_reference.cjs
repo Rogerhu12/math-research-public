@@ -69,7 +69,7 @@ function metric(j,x,early,P,average){
  const w=sqrt(e),wt=div(times(outer?1:-1,er),w),gt=times(outer?2:-2,gr);
  return {w,wt,g,gt,gqq:div(sub(times(2,grr),div(mul(gt,wt),w)),sqr(w))};
 }
-function table(end,steps=2048,correlated=false){
+function table(end,steps=2048,correlated=false,pointwise=false){
  if(!(end>.5&&end<=.56&&Number.isSafeInteger(steps)&&steps>=64))throw Error('unsupported meridian domain or panel count');
  const result=[[],[],[]];let q=zero,P=one,B=one,fl=zero;
  for(const [j,l,r,first] of [[3,zero,sub(one,d),false],[3,sub(one,d),one,true],
@@ -100,10 +100,10 @@ function table(end,steps=2048,correlated=false){
        if(increment[0]>increment[1])throw Error('disjoint arclength enclosures');
      }
      const qn=add(q,increment);
-     result[j-3].push({x,h,a,q,qn,...m});q=qn;a=b;
+     result[j-3].push({x,h,a,q,qn,...m,...(pointwise?{first,PS,BS}:{})});q=qn;a=b;
    }
  }
- return {cells:result,Q:q,correlated};
+ return {cells:result,Q:q,correlated,pointwise};
 }
 function asNumber(a){
  const b=new DataView(new ArrayBuffer(8));
@@ -125,6 +125,9 @@ function lookup(tab,j,t0,t1) {
     high=add(right.q,mul([dr[0]>0n?dr[0]:0n,dr[1]>0n?dr[1]:0n],right.w))[1];
    qr=[low>qr[0]?low:qr[0],high<qr[1]?high:qr[1]];
    if(qr[0]>qr[1])throw Error('empty cumulative arclength interval');
+ }
+ if(tab.pointwise&&t0===t1&&m===a){
+   ({w,wt,g,gt,gqq}=metric(j,l,f.first,f.PS,f.BS));
  }
  return Object.fromEntries(Object.entries({q:qr,Q:tab.Q,w,wt,g,gt,gqq}).map(([k,v])=>[k,asNumber(v)]));
 }
