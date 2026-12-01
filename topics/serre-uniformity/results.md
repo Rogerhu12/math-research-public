@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原第一角的新四样本限制**：新χ1-only DONE：run46764075072/job143059975135/sourcef66a433e，22:52:29–41。71/179/191/227的已知奇3/5原lift第一角31/82/77/178全非零，负号同排；全terminal/K(1)/±1及71/179原AH三槽比较通过。167和191另一扭根未算，不称全部额外根全排。[回执/hash](notes/2026-12-01-r1803-first-angle-outcome.md)，不重跑。
+
 - **原整权2p Hecke原函数、CM theta及第四坏槽**：[R1804](results/R1804-original-integral-weight-two-p-Hecke-primitive-and-fourth-bad-slot-on-the-CM-residual-block.md)原全六覆盖的V₄商及纯mod2三循环同时保两臂，排通常导数的唯一常数核，故整权2p原函数在完整pure格上真与N·C_N^ret等变；原CM线准确是同标记F_{2p}。在CM剩余整个广义块，分裂素特征限制至G_{Q(ζ6)}，ordinary未歧商与两个非平凡惯性角色冲突。B=C_{p²}有B̄²=B̄，整投影3B²−2B³给canonical Z°=−C_{p⁴}H⁰/p的全部真槽。代回固定P、Γ及whole时保正p补/全G★；块外保φ(T)，六列投影后的秩未假定，指定总值非零尚开。
 
 - **原第一角Dwork全消、六角返回与真实乘法提升**：[R1803](results/R1803-original-first-angle-Dwork-cancellation-sixfold-return-and-exact-multiplication-lift.md)第一奇角的A与δB完整合并后只余原整Dwork对数高前缀；经同一二同源返回R1795的F₆并保Lucas两个截断端。真实[−p]的Ξ_C在全部有限点（含分歧点）正则，全无穷主部给唯一J/K短表；六挠参考锁κ_p，非例外只需模p²的短Cartier窗。实际c的原τ与同一算术位均保，t系数为1不等于两个自由参数。旧RC.6/半点单位为同一约束，不重复当新global源；没有证明四指定点全p非零。
