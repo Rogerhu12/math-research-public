@@ -10,54 +10,21 @@
 
 题README54ea7190110fd3437ef032ea4d51363d401ac264自18:48实际pull起执行，定义读于main bab2749ddce1c77d4c3367fcbec511e38628d294。下列原H、macro/held/grip/partner仅为历史，不是新δmat；新入口须同标签双手性配准，δE另证。
 
-## 2. R935：同一 800b 材料的真49、真48及真43
+## 2. R935：保留真实材料、空间末态与未闭合的全域条件
 
-固定材料 800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb、96 片 turn 和中央真弧长 6/5。两翼空间场及两个静帽位姿各自独立，完整腰、g 和相作用共用。分支接受数不能相加。
+原固定材料800ba02b033bfbff951208eb99f47e5c8c5e250292fad1b28f4d6ddecd1e89bb，96片turn/中央真弧长6/5；H23真49、H24修复48→独49、H26独53、两Gauss场真52及后来的H30低65/高4、H31真66/H32真57分别保留，不能合步。所有已付网、原峰、参数、费用和接受/拒绝证据沿原notes，不重做；最新分支由HANDOFF定位。
 
-[H19一步](notes/2026-11-30-r935-full-spatial-Hessian-blocks-and-boundary-area-actual-return.md)、[H21首次48独网](notes/2026-11-30-r935-first-48-operation-independent-shell-and-finite-replay-configuration.md)：48分支的完整旧来源见这些实返；H21首次独网在0提案处失败，修复版复用已付物理量，仍48。原谱峰y=.566111及Gram峰y=.299444保留，H24直接从修复48继续。
+仍须同时解决的数学内容：
 
-[H18一步](notes/2026-11-30-r935-independent-upper-and-lower-spatial-corrections-on-the-42-step-shell.md)、[H20真实腰演化](notes/2026-11-30-r935-registered-waist-heat-and-spatial-shoulder-return.md)：43分支独立保留；H20/H22均零接受，当前真实周长/非平面高度返回仍43，不与49或48相加。原费用和各真实实体保留在这些note。
+- [完整腰至折帽](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)及[真实腰Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)：正宽精确g初领/球扭端矩只局部成立，完整肩横Gram、三端矩、两jet、非线性余项及全域曲率/球仍同体求。
+- [高度/周长单根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)与[半径二jet](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：G已保的分支仍欠E/F、周期闭形式、两翼速度/端迹。r(p)排除只限整圈非零K带，一般r(s,p)/XYZ开放。
+- [独立翼与边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：真实Gauss/Codazzi/材料矩、全部端迹、新初D仍须一个完整场；单块不授存在，.15不是上限。
+- [独立帽轴和材料滑移](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)与[两帽圈刚体商](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)：旧(2.1r,1.1r,.6r)盒放不下当前800b腰；只用实际同材弦/两O3，真实D和全reach另求。旧H/宏值不冒新δmat，环带像固定时δE可能仅小标幅。
+- [自由终姿六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)和[两真实Gauss体组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)：真有限原函数与端矩/材料反图同读，不能用理想率代实际Gram，完整两翼帽缝和旧坏对仍保。
 
-仍须解决的数学内容：
+新f2ee圆弧材料与旧800b分开；H37真10后的斜中段46/正纬钟支各自续，G不随修形重置。H40双环已测窗口无反转，仅说明该测试未排材料。
 
-- [完整腰至折帽](results/R935-an-inverse-curvature-evolution-of-the-real-waist-and-a-three-dimensional-metric-correction.md)：已证范围限真实D≥D0/正支持及折帽二jet；继续全域非平面场，三Gram端债和非线性余项同体消除。
-- [高度/周长单根](results/R935-a-free-height-and-horizontal-support-with-one-circumference-root.md)：已保G；E/F、两翼速率、角移和两端二jet仍同体求，结点正性不授结点间。
-- [半径二jet/全环重建](results/R935-the-two-jet-of-a-physical-cylindrical-radius-and-global-height-directions.md)：固定g−dr²、Hess/K零向、闭形式周期、端迹及谱盒仍须同r满足。r(p)排除仅整圈非零K带，一般r(s,p)/XYZ开放。
-- [独立翼/边界面积](results/R935-independent-spatial-annuli-and-compact-planar-corrections-at-fixed-heights.md)、[两谱块](results/R935-two-affine-spectral-tests-for-the-fixed-metric-and-spatial-hessian.md)：仍缺全Gauss/Codazzi/材料矩/端点/新D，单块不授完整解。旧坏根不重试，.15非上限。
-
-[H23原腰Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md)已给同原非圆腰的正宽精确g初领、d^(5/2)修正、有限球扭保spin/面积与三个端矩。初领不授完整肩；真实横Gram、端债、两谱/全球及材料配准仍须同体解决。H23原真实48→49及原峰见返回note，H24从修复48独立。
-
-新的真实候选必须在完整两翼、静帽和接缝上读取三Gram、两主曲率、双序两号全相球及整像位移；旧物理峰、全腰材料锚和真实帽位姿都保留。没有该分支的合格闭族。
-
-### 原43/48实际零增保留
-
-[真43周长/空间高度](notes/2026-11-30-r935-actual-circumference-and-nonplanar-height-return.md)：H22实0/8，官档15412345580；[真48修复](notes/2026-11-30-r935-repaired-full-shoulder-return-on-the-actual-forty-eight-step-shell.md)：H21实0/3，官档15410019377。两支原峰/全费及限定失败范围见notes，不重做；已付独网复用，新增材料量按实际后继，不能跨支相加。
-
-### 修复后真48的完整Cauchy/空间/材料后继
-
-H24的 [Gauss运输](results/R935-registered-equatorial-Gauss-transport-from-the-whole-waist-to-the-folded-cap.md) §§6–8保局部Cauchy、球扭端矩、共同Cartesian两列、材料双手性和四仿射独立marker中心的前提；实际从修复48独支接续，已付同实体网复用，全部新物理与配准实记费。
-
-[H24独立球扭真实49](notes/2026-11-30-r935-actual-finite-spherical-twist-and-matched-material-return.md)：实返、费用和限定范围已登记，不重做；最新实体见HANDOFF，各未解条件继续同体求。
-
-### 全腰Gauss运输的真实49
-
-[H23真实第49步](notes/2026-11-30-r935-actual-equatorial-gauss-transport-and-folded-shoulder-return.md) run46485032592从真实48只选scale1至49，1/3、11471unit/2953164966769ns，官档15412154533。独η.77442333、κτ1.56325384、球−.07182818，缝2.28e−13；曲率/球失败。旧宏值不是δmat，H24从修复48独立。
-
-### 真49的两独立帽轴与材料滑移
-
-[两独立帽轴与同一活动环带](results/R935-two-independently-placed-cap-axes-and-material-sliding-on-a-fixed-annulus.md)以Fβ=Y(y,p+β)和两真实帽轴取同标签共同O(3)配准；两翼XYZ/三Gram均属同800b实体。有限空间跨群两序±法球的二阶谐式给全时下界/实反例，未授空间覆盖。环带像固定，δE≤5/4096+3e−15；标距变化仅条件地证正，非宏观像变。
-
-### 两帽圈精确刚体商与真大幅靶
-
-[两圈精确幅度与真实腰帽弦](results/R935-the-exact-material-half-turn-discrepancy-of-two-parallel-cap-circles.md)保精确两圈O(3)式，但原(2.1r,1.1r,.6r)盒**放不下当前800b凸平腰**：腰diam≥2WAIST，当前r=.305，盒上界更小，不能称本材料可行靶。追加实际γ(p)/γ(p+π)与一帽同标签弦：m=(γ0+γ1)/2、d=(γ0−γ1)/2、q=c−m、w=d−v，δmat≥||q+w|−|q−w||/2，含完整位置导；无需腰中心对称，真实D/同g/全reach另求。
-
-[H25六候选真实返回](notes/2026-11-30-r935-six-actual-independent-cap-trials-on-the-forty-ninth-shell.md) 46500863283为0/6、608unit/117757835682ns，仍H23真49。独材料下界/采样D=.10479856；大幅全步η18.4/κτ>10⁵而拒。官档15419541074；标距区间含零、全时空同g/reach/幅度与δE仍开。
-
-[自由帽终姿六体速度](results/R935-six-body-velocities-on-a-registered-annulus-with-free-cap-poses.md)H26从H23→H25真49，U′=U[ω]×/a′=Uv，终姿自由；同纬cone/XYZ/全相真伙伴导/腰帽弦/真实D同解。有限四元数五次原函数的实际六迹、ODE差和binary排零新付，不能用理想率替真实Gram；全几何待返。
-
-[H26自由终姿的真实53](notes/2026-11-30-r935-actual-four-free-terminal-frame-steps-and-full-registered-shell.md)：实返、费用和限定范围已登记，不重做；最新实体见HANDOFF，各未解条件继续同体求。
-
-[两个真实Gauss体的共同标签组合](results/R935-two-registered-equatorial-Gauss-shots-and-a-complete-spatial-field.md)已[真实3/19至52](notes/2026-11-30-r935-three-updates-from-two-registered-gauss-fields.md)：独η.65045994、κτ1.569396、球−.06348672，有限材料比.10790278。大物理步Gram改善但曲率25.76而拒，继续真实法向/二导约束；H24只供方向，H26真53独立。
+[新H41正交硬盘完整厚族](results/R935-a-thick-rounded-sphere-with-perpendicular-planar-material-disks.md)已同时给全reach≥.30、D0<2.669、δmat>.3D0和δE>0，完整共同g仍未得。新双极必要式迫零种η>.6及明确邻域η>51/1301；继续大空间改形，不能只优化旧小邻域。7源首轮35真大形/9极路/全XYZ，原粗D与支持差不做人为硬限制。选定后的同g必须固定，当前原g/f2ee不混，所有修后几何另证。
 
 ## 3. R940B：固定初g的两个真实全时路径
 

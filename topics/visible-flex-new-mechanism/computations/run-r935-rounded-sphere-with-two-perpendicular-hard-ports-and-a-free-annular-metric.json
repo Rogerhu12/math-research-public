@@ -1,0 +1,121 @@
+{
+  "identity": "R935-H41-actual-perpendicular-flat-ports-and-the-whole-free-annular-metric",
+  "geometry_version": "a9dc38f8876a4b76ea01f13edd8b7781c5b02571",
+  "radial_controls": 11,
+  "angular_harmonics": 4,
+  "metric_angles": 89,
+  "training": [
+    [
+      19,
+      37,
+      0.281
+    ],
+    [
+      25,
+      47,
+      0.637
+    ]
+  ],
+  "validation": [
+    53,
+    85,
+    0.419
+  ],
+  "training_phases": [
+    0,
+    0.433,
+    1.18
+  ],
+  "validation_phases": [
+    0,
+    0.211,
+    0.693,
+    1.274,
+    2.307,
+    3.141592653589793,
+    4.329,
+    5.457
+  ],
+  "desired_relative_tolerance": 0.000001,
+  "cut_rows": 13,
+  "trust": 0.085,
+  "step_one_norm": 24,
+  "ridge": 0.11,
+  "scales": [
+    1,
+    0.65,
+    0.36,
+    0.18,
+    0.08,
+    0.03,
+    0.012,
+    0.004,
+    0.001
+  ],
+  "finite_ball_floor": 2e-9,
+  "design_steps": 14,
+  "fixed_steps": 22,
+  "seconds": 3570,
+  "reserve": 90,
+  "output_grid": [
+    73,
+    113
+  ],
+  "input_scope": "new zero body has analytic whole geometry and a two-pole metric obstruction; large actual Cartesian alternatives admit finite geometry debt for repair and retain the independently proven zero geometry. Numerical training uses the sampled diameter; the conservative global upper bound and analytic fixed-port displacement stay separately recorded. Actual independent all-phase node pairs and both full hard disks are evaluated.",
+  "pole_quadrature_degrees": [
+    4,
+    7,
+    12
+  ],
+  "wide_shapes": [
+    [
+      0.68,
+      0.83,
+      0,
+      0
+    ],
+    [
+      0.84,
+      1.04,
+      0.26,
+      0.09
+    ],
+    [
+      0.98,
+      0.73,
+      -0.22,
+      -0.14
+    ],
+    [
+      0.74,
+      1.12,
+      0.32,
+      -0.12
+    ]
+  ],
+  "wide_folds": [
+    [
+      0.52,
+      -0.26,
+      0.49
+    ],
+    [
+      0.81,
+      -0.08,
+      -0.37
+    ],
+    [
+      0.64,
+      0.18,
+      0.56
+    ]
+  ],
+  "wide_scales": [
+    0.25,
+    0.53,
+    0.8,
+    1,
+    1.22
+  ],
+  "fitting_ridge": 0.00005
+}

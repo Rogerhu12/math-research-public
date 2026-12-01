@@ -47,3 +47,5 @@
 - [固定圆弧度量的双环真实无反转](results/R935-no-reversal-in-the-two-tested-material-annuli-of-the-rounded-profile.md)：两极三细化层已测窗口未排f2ee，保留完整来源与有限模型范围。
 
 - [旋转材料微分的整球真位置与全连续误差](results/R940B-the-exact-part-of-a-rotated-material-differential-and-its-whole-sphere-error.md)：C² Hodge恢复、常数1的一二导核界、全Gram/曲率/两号法球充分条件、单纬curl定量障碍。
+
+- [正交真平盘的完整厚闭族与双极障碍](results/R935-a-thick-rounded-sphere-with-perpendicular-planar-material-disks.md)：全reach/大材料幅/正像差已证；新同g未成，零种η>.6，首轮35大空间实体继续。
