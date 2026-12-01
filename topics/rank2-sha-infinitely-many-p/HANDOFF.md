@@ -10,17 +10,15 @@
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保全部证明和未闭门。[此前完整交接](HANDOFF-before-api-hilbert-base-change-angular-shell-20261201.md)逐字保旧读点、所有前沿及全部档链；不重做已登记结论。
 
-## 执行端中断、恢复与发表
+## 执行与恢复
 
-根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
-
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，19:04:59重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。18:56:57全账户逐run补全全部jobs页后已知41未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+19:19:56公开、19:20:46私库已在新执行端 /dev/shm/rank2-native-20261201-1918 完成blob:none/main/cone sparse克隆及真pull，四README未变，QUEUE正确。旧环境、全部中断与旧读点保[完整交接](HANDOFF-before-recovery-receipt-20261201-1927.md)。19:10 API限额中断264的open/index/log；原生维护补写前执行端再次消失，挂起patch任务已终止，未有原生commit/push回执。19:26:57确认远端H未改；API恢复后逐字补齐缺失记录。18:56:57全账户完整jobs检查41未完，未新增CI。本地只做文本/Git维护；持续恢复原生拉取与逐条发表。
 
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 07:16:39 UTC，main c08eacca1420d611d03ddd94eb1f797dbc37491f。
-私库：2026-12-01 07:15:38 UTC，main 32e02fd47f42ae2c18afb15eeca11b4d398c46bd。
+公开：2026-12-01 19:19:56 UTC，main 842f3a11e429a6147397b0c46e28bd7ad974edfc。
+私库：2026-12-01 19:20:46 UTC，main 9e4e4fb63258b7ce81f38e716244491f36f59585。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
