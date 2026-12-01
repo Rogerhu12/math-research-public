@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4318. 已证明：整个严格p0图的真实第三查询单w八次、三个rest因子原行与完整规范96/固定τ288界。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-third-query-univariate-octic-three-rest-rows-and-96.md)新全图j/k3支持和a1=0使原四点余式成立；只复用既核自由gcd=1，全部新三行来自真实六rest矩，不迁原小图AH或七父成员。
+
 - **4317. 已证明：整个严格p0原图三Gram polar共同单位、j普通可逆及准确a1=0。** [完整新范围证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-unconditional-Gram-polar-unit-and-exact-first-translation-zero.md)独立重建所有旧自由恒等式所需的真实Gram/节点/mean输入，十支撑正清后评价既有S15；不重播、不从小图成员直接外推。原D(a1)现闭，全p0余相容仍开。
 
 - **4316. 已证明：整Xi面第一simple矩零分支的普通二次头单位及纯72、有序144全厚有限核心。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-first-simple-moment-whole-P2-weighted-ordinary-finite-core-72-and-ordered-144.md)真实P2/完整weighted给二三次和非零五阶结式，降头用真实有理点与有限差排除；不附加N自项、不反未来共轭norm、未宣整个分支空。
