@@ -1,0 +1,54 @@
+{
+  "number": 4337,
+  "message": "ISP register whole Xi two cubic charts eight original parents complete ordinary module FIRST input",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4337整Xi双三次/八真父完整QQ[t]输入六件已根全文静读登记，待唯一FIRST；指定变量首一除全降次，全部8×3d列和rho+b/物理头幂全保。strict Gram≤12/实际位置余式、一般311 p0原33候选静修续；单N全尾冻，ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4336原unit311",
+      "**4337原unit311整Xi两首一三次/八真父完整QQ[t]输入已登记待唯一FIRST；无本次终端。** [六件固定输入及普通回原](notes/2026-12-01-unit311-whole-Xi-two-cubic-charts-eight-ordinary-input-proof-8542.md)和[完整数学模型](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-two-monic-charts-eight-true-parents-global-three-by-three-norm-and-complete-module-targets.md)保原C、两节点P/N/mean六、全weighted，三阶norm精确除c3^16回原11列；各图全部8×3d列/两结构商、QQ[t]Euclid及所有原列反返，唯一S^(rho+b)完整二进制DAG，真实头幂双图全回。d≤102/基≤306；先按v再z显式最高系数首一长除，每步严格降次，QQ[t]亦逐最高t项除。根六件全文静读，engine b06dd426…29153B、JSON c38d618e…1959B；固定Noble/同PID900s与6GiB/外960/合流64KiB、12全阶段，0运行/import/AST/pilot。先main实推再唯一触发，证书仅/tmp/hash。[两降头闭面1224/1152](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-whole-Xi-both-endpoint-zero-loci-have-finite-thick-pure-weight-algebras.md)保全厚、未付单头全图逆；q已全图真逆。单N[实际失败](notes/2026-12-01-unit311-single-N-qX-nine-module-FIRST-canonical-order-failure-8542.json)及全部675列/模/目标后尾仍冻。P16/N11/五mean/Gram/onceδ/scale全部同点，p0/m0独立。"
+    ]
+  ],
+  "logLines": [
+    "4337全新整Xi两图八真父六件根全文逐字读/hash锁：engine b06dd426…/29153B/651/SHA97a5dd60…；entry1108805a…/5262B/90/SHAb7258758…；JSONc38d618e…/1959B/82/SHA07601295…；proof3328b4c1…/19059B/353/SHA45e7860b…；outer98ec8bfc…/18010B/335/SHAd0b8a486…；workflow6f2693f3…/2413B/52/SHA9666b87e…；0数学执行。",
+    "原全Xi C/两节点P/N/mean六/全weighted八行保有序首一U、完整D的odd−2z、正反物理来源；3×3norm与三替列/三结构商及原c3^16三个精确整除/乘回给R≤102。两个图分别纯头正剥、最小eta、两首一、全部8×3d原倍；不使用单N面或其未返回尾。",
+    "v除和z除均逐指定坐标最高系数严格降次并核有界余；本次每图实际8×3d≤2448列都先形成，之后QQ[t]全部Euclid/DAG/原列反返，rho+b唯一目标及每二进制边。倒图全局V与C整商付h0=k0+(2+E)N0，正图h3=k3+(1+E)N3，两图均完整才有联合终端。",
+    "先主线登记成功再唯一建isp-8542-unit311-whole-xi-two-cubics-eight-ordinary-first-20261201；固定Noble Singular4.3.2-p10+ds-1.1build1/Python3.12.14，入口计时在数学前、同PID900s/6GiB、原1959B stdin一次close、外960/64KiB。12阶段/两图全部原列与目标/物理头幂/stat/SHA全核，任何诊断拒收；证书仅/tmp，旧成功和单N/全部冻结尾不播。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-whole-Xi-two-cubic-charts-eight-ordinary-8542.sing",
+      "blob": "b06dd4264fe30a251a5e9262fafd5603e1bf73ae",
+      "sha256": "97a5dd60d9ecbcadabf1c3cb2af6b52db9fc3eef87cdcca25865e2f18c214173"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-whole-Xi-two-cubic-charts-eight-entry-8542.py",
+      "blob": "1108805a39d5f83d3b92b94820d976c11d32e80e",
+      "sha256": "b725875846bcb0a6ac2633b64a2bd37523ab17470130b6f6bcd59dff74720b4c"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-whole-Xi-two-cubic-charts-eight-input-8542.json",
+      "blob": "c38d618e2cb3332183db273bba77c39fff0973d3",
+      "sha256": "07601295db7dd5302a08e1c529e262dec8f5cd4ce509890efab2cb0ae71dfa86"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-whole-Xi-two-cubic-charts-eight-ordinary-input-proof-8542.md",
+      "blob": "3328b4c197d4be790b29b32be2e7a04c1e1de820",
+      "sha256": "45e7860b68c4d744c077393d46ff4ac25d7982cdc651ad8d1e0bd8fe22c5c6b1"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-whole-Xi-two-cubic-charts-eight-outer-8542.py",
+      "blob": "98ec8bfc99a9982f2002a37f3456d787623b0176",
+      "sha256": "d0b8a4862b60655cefc6c8f4e53ed1e857e00c009a3b540aa6c5fade216ef567"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-unit311-whole-Xi-two-cubic-charts-eight-workflow-8542.yml",
+      "blob": "6f2693f3874eb1862cba9d5a61a9142371a09a17",
+      "sha256": "9666b87e1096b5d7bfb730b30a13dc6d508432509355e55d36e5f0349c67a709"
+    }
+  ]
+}

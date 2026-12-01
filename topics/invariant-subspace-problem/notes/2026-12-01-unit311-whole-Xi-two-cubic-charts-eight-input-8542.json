@@ -1,0 +1,82 @@
+{
+  "schema": "R150-whole-Xi-two-cubics-eight-module-v1",
+  "chart": "D(1-Z) in I+(Dcal,Xi)",
+  "variables": [
+    "z=Z",
+    "o=omega",
+    "Q=sigma-2",
+    "U^2-sigma*U+pi=0",
+    "t=o-eta_j*z",
+    "v=c3*Q or v=-(c1+c2*Q+c3*Q^2)"
+  ],
+  "rows": [
+    "whole_Xi_P2_cubic",
+    "P_constant",
+    "P_linear",
+    "N_constant",
+    "N_linear",
+    "E_constant",
+    "E_linear",
+    "whole_five_weighted"
+  ],
+  "ordered_row_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "support": [
+    "4z",
+    "1-z",
+    "omega",
+    "P",
+    "sQ+2omega",
+    "q*sigma^2-4u",
+    "K*T",
+    "u*dN*(2b-1)*(2c-1)"
+  ],
+  "ordered_support_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "target": "both_S_j^(rho_j+b_j)_with_explicit_global_endpoint_powers",
+  "platform": {
+    "ubuntu": "24.04",
+    "architecture": "amd64",
+    "package": "singular",
+    "version": "1:4.3.2-p10+ds-1.1build1"
+  },
+  "budget": {
+    "seconds": 900,
+    "address_space_bytes": 6442450944,
+    "outer_seconds": 960
+  },
+  "engine_blob": "b06dd4264fe30a251a5e9262fafd5603e1bf73ae",
+  "engine_sha256": "97a5dd60d9ecbcadabf1c3cb2af6b52db9fc3eef87cdcca25865e2f18c214173",
+  "entry_blob": "1108805a39d5f83d3b92b94820d976c11d32e80e",
+  "entry_sha256": "b725875846bcb0a6ac2633b64a2bd37523ab17470130b6f6bcd59dff74720b4c",
+  "parents": {
+    "even_profile": "50eea3e6063ea276eaeda99f5ddf0fa5c8ca678f",
+    "full_gram": "09459053b7a9176420d1ded73afd159bcf72b6c9",
+    "two_half_units": "3befb7e4ebbba156ca22147c1138b3a63b82a515",
+    "whole_Xi_resultant": "bfc7e99d496d41b0ce18d6114d6e1502b7150758",
+    "whole_Xi_endpoint_cover": "d47dfb17f24e70c1b719ea3eb5f794d080649f75",
+    "whole_Xi_eight_parent_module": "f939fd8a9d19d53a7737e94a4355de8ccd4ac195"
+  },
+  "certificate": "/tmp/R150-whole-Xi-two-cubics-all-eight-original-module-DAG.txt",
+  "basis": "per_chart_all_8_times_3d_position_first_QQ[t]_Hermite",
+  "chart_order": [
+    0,
+    1
+  ]
+}
