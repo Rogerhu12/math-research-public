@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+[本次完整前态](open-archive-2026-12-01-before-general-SS-moments.md)保旧1758/1755长摘要与全部原条件。
+
+[R1763](results/R1763-original-supersingular-Cartier-Kronecker-moments-and-four-marked-CM-Hasse-digits.md)在任一原好SS整模型以P=−D^(p−2)x/β及整η=(ω−dP̂)/p锁真实θ；q3的唯一simple极排q2常数，得到θ^p=−βG_(p−1)及全q≤p−2的实际Cartier–Kronecker矩。归一Vélu严格运输β′=degφ·β、θ′=degφ·θ−Σx(T)。四个固定A_d的θ=U_d为非零有理常数，三个二商为2U_d−e_i；全周期E2*及原三次性证明它们均非零。除固定有限集，原4+12模型的G_(p−1)皆单位、constant-one E_(p−1)赋值恰1，非任意Hasse多项式的首位。原三个D_i与各自真实扭提升的θ给带尺度仿射等式；未把E_(p−1)零提升等同Jacobian挠提升，三个实际D_i同零及τQ0仍未排。
+
 [本轮完整前态](open-archive-2026-12-01-before-Gaussian-three-slots.md)逐字保1740/1743长摘要及全部旧内容。
 
 [本次完整前态](open-archive-2026-12-01-before-second-period-and-full-positive-edges.md)逐字保旧全部内容；1731与1737长摘要移至此处，全部原量词/零支仍有效。
@@ -16,13 +20,13 @@ O0–O6全OPEN；唯一完成标准为课题README对全部无CM E/Q的绝对常
 
 [负端有限化前态](open-archive-2026-12-01-before-finite-negative-Hecke.md)逐字保旧1757长摘要及全部前文。
 
-[R1758](results/R1758-original-all-supersingular-Hermite-rows-and-unique-positive-CM-numerator.md)沿每个真实内SS节点的7同源链，以互素核逐项交换把原特征零T_p=0运输到同一已付Gauss对应。保未知p²低升，在n_i=2p−i−2的p+1行中逐项消去；n=2p与整体先除p的n=2p−1两真行，准确强迫剩余H在每个P根有双零。结合1757的B1值，degH≤2k−1只余(1−B)P²；原a₁=1杀最后B(1−B)P³标量，遂唯一恢复整个真实C_K modp²，包括旧节点未定的正则部。全部抽取只到t^(3p+2)，不输入高权其它Fourier槽；七核、微分、full-six及两异常binom均保。可直接代原whole正臂，但负臂/G★/第三端和指定Ny楔非零仍待支付。
+R1758已由真实7链及p+1下降行消未知p²低升，付每内SS双Hermite、B1值及a₁归一，唯一恢复整个正CM分子modp²，所需jet≤3p+2。负端/G★/第三端与指定Ny非零仍独立；全量词、例外binomial及原式见结果全文和本次前态。
 
 [全正则前态](open-archive-2026-12-01-before-all-CM-regular-slots.md)逐字保旧1753长摘要及本轮前文。
 
 R1757的真正新增B1正则读数及参考𝒫(0)恰p³已付；1758进一步付整个正端。旧k节点只恢复P3，不计独立障碍；参考p³不得外推仅modp²的whole，全文与前态保原式。
 
-[R1755](results/R1755-original-second-layer-period-parameter-global-Cartier-and-whole-transpose.md)将1753真τ₂的辅助准备消去，实际低窗τ₂/c=E(pF/(tG))。在真反向环带控制全部Gauss负位后，相对Cartier逐普通/SS/t0/b0/三Tate尖给Eη/W=c₀−μR/(3P₀²P)；原Norm锁c₀=−μe_tr/3。因此τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3))模p²，所有高p倍槽均由已定R/P和物理首位决定。两整J的差/p经(8)转置，(9)准确回原Ny、G★及共同δ；先whole合并再I内/p，第三端及两导零支不撤。消除了辅助参数，不以全域留数单位、非恒R/P或第二层迹断指定失配。
+R1755以反向环带、全域Cartier和Norm付原τ₂/[μ]=Ξ(W(1−p(e_tr+R/(P₀²P))/3)) modp²及两J整转置；先whole合计再I内/p，G★/第三端/共同δ保持，非恒R/P不排指定失配。
 
 R1753真循环p²层、完整Dwork末带、P2/P3及原whole回读已付；1755消去其辅助周期。完整公式和零支见原文与本轮前态，不以第二层迹或非恒形状断指定Ny非零。
 
