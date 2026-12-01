@@ -14,7 +14,7 @@
 
 根17于04:59真pull后已读执行；[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)保两库blob:none/main/cone sparse和全部回执。旧clean仓仍/workspace/scratch/0b097461a16b/rank2-work-20261130-2008；盘满后/tmp副本已消失。旧未推138同文已在main；恢复应隔离最新main checkout，保旧对象不重复重放。
 
-10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，16:08:58重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:06:35全账户补全两大run的93/48个jobs页后已知83未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
+10:11:51原生短暂恢复，仅核旧两库clean；隔离目录建立前transport断开，16:37:42重试仍无执行端，未有新成功pull，旧/tmp副本已不存在。16:06:35全账户补全两大run的93/48个jobs页后已知83未完jobs，未追加CI。根8/17允许Contents小文本，各条同步记录、四README和QUEUE；API不冒充pull。持续重试恢复真双pull，同时推进数学。
 
 ## 最后成功真实拉取
 
@@ -30,7 +30,7 @@
 
 ordinary ray p split KI、χ137=−：原ST测度A(−1)=Y，A²=C·两native Katz；A′0≠0或vY=1足够，后者等价原δ₂^(p−1)f(i)恰一位p。单marked Hida族J²=单位×原单Katz×B_k，真实St mod3/Tunnell411已证固定B1≠0，无穷p导数仍欠。移动A1 analytic rank1、whole usual有限、原GKS cc log与W=p MC不能跨tensor代原固定E；饱和B_p之dim Sha=d−2e仍待aux消失。[完整普通/角档](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，[原两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)。
 
-SS p≡3mod8原F=θψ^p：完整St/137p³真读−[T²]L⁺；原137p²全部Fricke端点差恢复L⁻ mod(p,T^(p+1))。2U≡4c_p⁺(E137)/p²−原Shintani平方；原正/负二阶unit或指定非平方仍欠。更强所有充分大惰p，原两变量unit ω₂^p支整方阵及JLK在特殊化前给det=unit·l_p(z)，SS Cartier/Wilson将l_p modp认成权一usual有限Kummer行，故v_p c_p⁺≥整个通常Sel_p维数；恰2⇒原whole Sha[p∞]=0。原始Coleman值包含p Euler。完整137除点给固定R∈Q(X)、H=R′/2R及E1椭圆log，单固定F第p−1系数modp=c_p⁺/p²；无穷非零待。[整临界值约束](results/R1082-one-highest-critical-value-bounds-the-whole-residual-selmer-group-at-a-supersingular-gaussian-prime.md)。
+SS p≡3mod8原F=θψ^p：完整St/137p³真读−[T²]L⁺；原137p²全部Fricke端点差恢复L⁻ mod(p,T^(p+1))。2U≡4c_p⁺(E137)/p²−原Shintani平方；原正/负二阶unit或指定非平方仍欠。更强所有充分大惰p，原两变量unit ω₂^p支整方阵及JLK在特殊化前给det=unit·l_p(z)，SS Cartier/Wilson将l_p modp认成权一usual有限Kummer行，故v_p c_p⁺≥整个通常Sel_p维数；恰2⇒原whole Sha[p∞]=0。原始Coleman值包含p Euler。完整137除点给固定R∈Q(X)、H=R′/2R及E1椭圆log，单固定F第p−1系数modp=c_p⁺/p²；无穷非零待。[整临界值约束](results/R1082-one-highest-critical-value-bounds-the-whole-residual-selmer-group-at-a-supersingular-gaussian-prime.md)。 原全137单极平移和modp零阶≤2p；首除p加法误差的t^(3−p)系数为固定ΣγY_b单位，但其极部权未接原ω₂^p原点值。
 
 原Hall首r_q偶且<e/2，忠实范数核O秩1、whole Sha=J⊕J。j标真整除z^(j−1)，全mixed多项式和signed CT给控制w。指定原usual类x可达真H_n=kx；y=x时用actual κ_z²T socle，w加≤1；同x至多一mixed slope真二阶升，终w≤r_q+(d−4)/2<3e/4，d−2≤r_q。d=2、w=0均未证。[真末点](results/R1082-carrying-each-prescribed-original-class-to-an-actual-one-dimensional-final-hall-vertex.md)。同一组d−1私标全遗漏面C_i实现原正usual基；完整D的负β每私标sing、首q strict，原whole usual注入D；U/D=(Cp)^(d−1)处处不歧且所有标记全裂，DC_i/D联合无交并逐一分裂原基类。
 
@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-strong-inert-full-lattice-zero-budget-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-supersingular-single-pole-divided-error-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-strong-inert-full-lattice-zero-budget](results/R1082-the-integral-strong-inert-lattice-the-complete-mixed-norm-and-a-uniform-zero-budget.md)：同一strong t完整整格及whole mixed norm已定，原全层零Hall角累计≤w独立深度。顶层G采用真finite条件，缺MW辅助Sha只证全可除，原目标仍欠。 正文18e2c2a097ff0c528058a15762b639573a2ce71e；执行端不可用期间依根8/17以Contents小文本发表。
+[original-supersingular-single-pole-divided-error](results/R1082-a-single-pole-lift-and-a-nonzero-coefficient-of-the-first-divided-addition-error-on-the-complete-137-packet.md)：完整原137单极平移和modp零阶≤2p；首除p加法误差有固定非零t^(3−p)系数、几乎所有惰p为unit。该polar权尚未接原ω₂^p临界商。 正文b43db2f04d1af4a263518399b96deb32f5ffcf17；执行端不可用期间依根8/17以Contents小文本发表。
