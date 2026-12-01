@@ -1,0 +1,7 @@
+# A whole-body unit-speed contraction on the second B11 trajectory
+
+The public run [46582365525](https://github.com/Rogerhu12/math-research-public/actions/runs/46582365525) completed at 05:27:22 UTC on 2026-12-01, job 142419815916, source `97a3f848df17ebe7818af854df3ab3c597e094f4`. The input was the second trajectory returned by run 46573662390, which had already accepted one physical update. The contraction and its periodic Cartesian restorations produced **zero accepted updates**. The stable incoming trajectory remains available with its original count.
+
+Across the measured rules and times the exploratory body had relative three-component metric error 1.0223397245203518, maximum absolute principal curvature times the sampled radius 42.49616638844261, and positive squared rolling-ball deficit 1.050109006306417. Its finite labelled motion lower bound divided by the sampled initial diameter was 0.34815881055387343. The diameter is a sampled lower bound on the continuous diameter. The exploratory seed therefore has a large measured material displacement, severe curvature and contact violations, and no continuous displacement or reach certificate.
+
+This run recorded 319790910288 exclusive scientific nanoseconds. Artifact 15455129760 has 18909 bytes and SHA-256 `e119e745c26dcf2fd691014174aab09fa7fde62f0c0ad097514f0075f254dc3f`. The corresponding 1, 0 and 0 counts are respectively the preceding accepted physical update, restorations retained on the exploratory seed, and newly accepted physical updates. No material change was selected.
