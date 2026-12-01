@@ -54,8 +54,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-hall-first-surviving-usual-class-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-many-original-hall-circles-one-prime-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-hall-first-surviving-usual-class](results/R1082-the-first-surviving-original-hall-binomial-is-positive-usual-and-strict-at-q.md)：原Hall首存D_(r+1)唯一降非零正usual类，r偶且<半阶；同q两固定±点读满有限面，实际transverse cocycle经PT被迫strict q。尚欠r=0。 正文3d9f87faab7e6eaf720e39cb4f6c2873bf83ea41；执行端不可用期间依根8/17以Contents小文本发表。
+[many-original-hall-circles-one-prime](results/R1082-many-complete-original-heegner-circles-at-one-study-prime.md)：无穷p各有≥p^δ个原Hall真p次场及长残轨；共域所有跨轨关系仅在基域positive usual socle，独立性仍待。 正文735d506f3d500417902cacc4419ea298ffa7aa9f；执行端不可用期间依根8/17以Contents小文本发表。
