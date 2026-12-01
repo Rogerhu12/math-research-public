@@ -149,3 +149,5 @@ true point-only转移把同域压回原degree p² plane，且所有projective方
 对企图先用regular J split原Div ξ再作inverse-z的路线，所缺原t₀条件已精确为整个primitive regular point array T_J(t₀)=0。只知y_J strict不够；须真正构造满足全array条件的同J，或改用原mixed plane中真实点数组为零的新输入。[完整证明](results/R1082-the-exact-original-inert-place-gate-for-a-divided-elliptic-donor-from-an-actual-regular-circle.md)。
 
 同原p² plane已有真正nondivisible all-edge-cap测试类∂_U X，且是原base点的actual divided point norm产生；全edge真dual cor必须annihilate它。欲闭门需同一A_U上的不正交真实norm，不能把U/D的X norm改成D/K的X norm。[完整证明](results/R1082-a-strict-base-point-is-a-genuine-norm-down-every-edge-of-one-fixed-two-circle-plane.md)。
+
+纯无穷补方向已有实际全p-slot residual norm，填上此前只mixed方向的空缺。后续inverse-z须沿原A_C真正ordinary old isogeny提升这个pure transverse full generator；fullpermutation及positive parity已证，不代表任意更深old lift。[完整证明](results/R1082-a-single-positive-transverse-line-reaches-the-full-permutation-norm-on-the-pure-small-pencil-field.md)。
