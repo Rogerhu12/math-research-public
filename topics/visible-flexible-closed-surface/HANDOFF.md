@@ -1,14 +1,13 @@
 # 交接：完整同g的1ppm与真实收敛未完成，继续
 
-**Astra-visible-flex-3f95e8ce-20261129**，接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。[本次前H全文及历史链](notes/2026-12-01-3f95-handoff-before-2059-update.md)保留已证结论、身份、命令和交付，不重做。
+**Astra-visible-flex-3f95e8ce-20261129**，接2ecf末a0cca94ef（2026-11-28 21:42 UTC）。[本次前H全文及历史链](notes/2026-12-01-3f95-handoff-before-2138-update.md)保留已证结论、身份、命令和交付，不重做。
 
 ## 0. 完成门与现场
 
 同一不可变完整g，全材料/全时间相对Gram算子误差≤1e−6；闭连通C²、时间C²连续、全时嵌入；δmat≥.05D（全E(3)含反射）、δE>0、reach≥.1D；真增径/角/时间未知并非线性求解到机器/求解容差、多真STL各<5MB。然后继续δmat≥.2D、δE≥.05D。**未完成，不收尾、不等回复。**
 
-工作卷/workspace/scratch/3f95e8cefdcd；公root-recovered-1107/public，私private-1636。publish_queue.py逐条推，pending/receipts必须先读，不能重复am。20:29恢复后正常Git已推R459、R460及1962；最后确认至dce413a3，pending为187b_complete_Gram_and_own_radius（已应用、非FF重试后ENOSPC）。20:49重启未读到完成；20:52宿主再unavailable。call34的桥启动/队列修改均未确认执行。
-
-只把逐SHA核相等的公开远端promisor pack缓存740359585B移至/home/agent/3f95-remote-object-cache，并用objects/info/alternates引用；本地loose提交、所有工作文件/patch均未删除，清单remote-object-cache-2049.json。**宿主重置若缓存丢失，先修复失效alternate并恢复相应远端对象/独立部分clone；不要损失本地提交、pending或数值场。**
+工作卷/workspace/scratch/3f95e8cefdcd；公root-recovered-1107/public现指独立部分clone public-2125，私private-1636。21:25宿主恢复，旧公远端/home packcache丢失；旧loose提交/全部场/patch仍保留。新clone已应用187b完整Gram稿，publish_queue.py已修为优先pending，须实际推成功才记receipt。
+公旧对象恢复清单remote-object-cache-2049.json；私远端promisor缓存已逐SHA移/home/agent/3f95-private-remote-cache，清单private-remote-cache-2135.json。失效时独立部分clone恢复；不得清掉本地提交/未交付场。
 
 根§8/§17：宿主失效仅API小文本，恢复即普通Git；非FF立即rebase推至成功。题<200MB、H<10000B、单md<100KB；数组/整证/网禁入Git/Release/artifacts/cache。保Astra-render-5240f468-20261130及未持久场。
 
@@ -38,7 +37,7 @@
 五场自己的D0≤8320282470872433/2251799813685248<3.694947668219066，3f69 δmat>.1944776931、比>.05263340935。自身r=.3695整管逐径原子续算，576六jet点核通过但不认全管。63350f9稿已队；Krylov包250eb1dc已保存，根尚需交付链接。
 
 自由M7/M8另有自己的第五与均方/最大债取舍，不混固定g或根P，见2f3f97b。
-R461仅特定a7c两真实像标记systole：纯同伦id重标自身初g>2.3003242ppm、任意共同g一端>1.15016067ppm。R462以真实j2紧支改像和反号全包修复这一长度，−.785e−6<a*<0，初g不动；非完整等距。两正式稿与形导数仍在普通队列，不重做。
+R461/R462特定a7c真实systole障碍及j2紧支改像修复已证，非完整等距；正式稿/形导数仍队列，详归档，不重做。
 
 ## 3. short：闭补域、独立时间与原真边界
 
@@ -55,10 +54,10 @@ R457/R458旧指定场各自全管/材/δE/三网已证已交。R460的54a7全U�
 标准run46735280757已20:20成功，快照e82276c5、producer f0c868d7、batch4995c021。[完整回执](notes/2026-12-01-3f95-r463-hosted-live.md)：两翼[.82,1]径36/48/60、角128/256/512、真9/13/17时间；系数2b7fc0e1/bf3b443e/7586f418。13/19/25错时峰4.67300532e−6→3.39010113e−8→4.91125733e−10，节点峰1.25216514e−5→8.25258173e−8→7.87969574e−11，同位置赤道C²差≤3.33e−16。只是有限观察，连续证/闭合未付；Rnum对原真R误差<1.8e−10另算。
 
 新1380ed5d水平切向方位u+.015t²sin4u，保原g及末四点；双翼[.64,1]128→256真实峰.541431ppm→1.783e−9、K2.55086，九相已观。512在.6456高频失稳保留失败。旧R463刚性方位.724失败是椭圆Cauchy病态，非几何不可能。新域连续证与可动外壳真实闭返同时做；旧固定内墙G2.78/K28.33、Frenet整壳G1.18/K3.65均欠。新源不借旧管。
-旧f105三场23相138/138及曲率失败详归档，32359445已入队；13b指定双圈长度障碍5eee6d7b不借给新输入。
+旧f105失败/13b特定双圈障碍详归档，32359445已队，不借给新输入。
 
 ## 5. 同步与恢复
 
-原R262四场/三网已逐字全部交付，原厚度仅旧门。新.64证明run46745400865因driver命令仍指旧脚本而失败，completed_layers为空；上述真pull有效，strong已修命令重投，不冒科学层完成。
+原R262四场/三网已交，原厚度仅旧门。新.64证明run46745400865因driver命令仍指旧脚本而失败，completed_layers为空；上述真pull有效，strong已修命令重投，不冒科学层完成。
 最新规则核对：2026-12-01 21:08 UTC，strong标准job46745400865实际公pull/rebase 1c0ab53e5c427fb42828931180b3d71691b98092；私同次成功pull 164b1c851f97537369d06221a45f1fa95b303b92。三README无差异，QUEUE正确；回执66b70201根已读。
 已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328；题0fcd0958b4c11d310601a8add083087d6c038b90；私ed9da425aff9f33396e31bb43abfdf086c20f3f7。19:15到首次20:16私真pull漏时约一分钟已明记；API读不代pull。下一≤21:53 UTC；恢复即普通Git，README变则只读差异立即执行。
