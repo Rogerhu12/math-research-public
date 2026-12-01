@@ -72,6 +72,8 @@ def meshes(xs,ys,original,output,position_transform=None,solid="R445",name="R445
                 xyz=np.stack([np.cos(th)*xx-np.sin(th)*yy,np.sin(th)*xx+np.cos(th)*yy,zz],axis=1)
                 if opposed:xyz=-xyz
                 if position_transform is not None:xyz=position_transform(j,v,opposed,xyz)
+                if c.shape[-1]==4:
+                    xyz[:,2]+=(-1 if opposed else 1)*(cos@c[:41,3])
                 if chart in (1,4):
                     r=1+.12*float(v);total=np.zeros(len(u))
                     sites=[(0,1),(2*np.pi/3,2),(4*np.pi/3,3)] if chart==1 else [(0,4)]
