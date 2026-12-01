@@ -465,3 +465,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：splitℓ真product系数a_j=uω a_{j−1}+Pj，Sℓ²读u²(ω−1)²a0+u(ω−2)P1+P2，fixed a0项在first jet全消。P1/P2逐向量等唯一一/二步非返回ℓ-neighbors的固定范数n有限genus和；首边rank1 functional、全部2/137/p及高权标仍保。裸全reverse quadric角和=d(y+/y−)−d(n)，未代带终点权。 [完整证明](../results/R1082-two-quaternary-neighbor-sums-of-fixed-norm-in-the-actual-ordinary-fourier-expression.md)。
 
 已证明：inertℓ取ref Z⁻¹使高θνΛ固定。原End(O+ℓOs)经真距离2球，even含v0的frame给ℓ²；binary尺度−ℓ⁻1及low完整norm修与两(ℓ+1)裸质量合成−raw Tr_{ℓ²/1}，无ℓ+1分母。两coset壳中Fourier项首digit在固定有界指标按完整circle乘积rational而零；余原完整angular neighbor，不宣其非零。 [完整证明](../results/R1082-the-inverse-reference-angle-and-the-complete-trace-to-the-fixed-upper-theta-form.md)。
+
+已证明：完整q²+1邻居保真标与F(qx)=sF(x)；三类向量所见邻数分别q+1、1、q²+1，故每个指标均有(Tq^O−q)Θ=s⁻1Tq²Θ。split/inert两源真实s和det分别保留；在固定上theta处给单位，但不与加权首边或移动primitive投影交换。 [完整证明](../results/R1082-the-full-nonsplit-quaternary-neighbor-operator-at-every-fourier-index.md)。

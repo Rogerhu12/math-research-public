@@ -8,7 +8,7 @@
 
 数学执行只用公开Actions≤4CPU/16GB/6h，启动前全账户unfinished jobs≤20。本地仅文本/Git/文件维护。H<10000B、每MD<100KB、topic<200MB；逐字正常分卷，不以归档当解决。私库QUEUE保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
 
-本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。06:19 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46587290186已逐推125–127，最后0e066504bf028e5c29fca2582541b1da88369dcc（06:02:38）；至124的真实逐推回执均在旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
+本地两库 /workspace/scratch/0b097461a16b/rank2-work-20261130-2008/{public,private} 为blob:none/单main/cone+sparse-index，depth128/1024。06:19 UTC只读探测仍无执行端；GitHub接口正常。公开终端run46591271950已逐推129–131，最后28df9dbedb8bf217ef264f9e6b3baaf0ee632e88（06:33:40）；128的API小文本回执及此前真实终端逐推回执均保旧档。正文由公开终端真实两库pull、四README比对、QUEUE核验、逐条commit/push；API小控制请求不冒称pull。恢复时补本地pull；不删不同稿或Git对象。
 
 [open](open.md)、[results](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)保所有证明链接和未闭门。本次全文归档链接在本节后，逐字保全部前档链，不重做已登记结论。
 
@@ -16,12 +16,13 @@
 
 ## API 中断记录及终端恢复
 
-2026-12-01 06:10/06:16全账户21任务，本地执行端06:19仍不可用。依根8/17以Contents小文本接口发表128，证明6076d580d59acb038a215a6a42125d5fef1826f1及完整H/log/open/results/index均已写入main；保留并发提交，未冒称API为pull/rebase。06:35重新全账户核查15个未完成任务，恢复公开Actions真实两库pull、四README比对及逐条commit/push；下列回执记录本次真实恢复。
+2026-12-01 06:10/06:16全账户21任务，本地执行端06:19仍不可用。依根8/17以Contents小文本接口发表128，证明6076d580d59acb038a215a6a42125d5fef1826f1及完整H/log/open/results/index均已写入main；保留并发提交，未冒称API为pull/rebase。06:32:25重新全账户核查15个未完成任务，恢复公开Actions真实两库pull、四README比对及逐条commit/push；下列回执记录本次真实恢复。
+
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 06:33:38 UTC，main f2fb450e6e8cafad622a368ae7275c7ab172dfe4。
-私库：2026-12-01 06:33:38 UTC，main 2b2d9554a0e8344df30dc2a4d90f1f0a11c2895d。
+公开：2026-12-01 06:39:38 UTC，main 3ba8075142e058b34cf30c8a0b9bd1688e132795。
+私库：2026-12-01 06:39:38 UTC，main 606bc5bd76f89d966eac90662c1782435ffe52a2。
 四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -49,14 +50,12 @@
 
 E389 SS完整FixSum/同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open和原证明；生产门未PASS。本次压缩前全文保全部曾读提交、旧前沿与档链，主目标未完成。
 
-[此前全部已核结论与读点](HANDOFF-before-api-integral-fixed-level-hecke-trace-kernel-20261201.md)，全文原样保留旧前沿、全部读点和档链。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-quarter-translation-fixed-cm-trace-kernel-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-split-ordinary-fourier-two-fixed-norm-neighbor-sums-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-inverse-reference-fixed-upper-complete-integral-trace-20261130.md)，本次逐字正常归档，所有主门与证明保持。
+
+[此前全部已核结论与读点](HANDOFF-before-terminal-full-quaternary-neighbor-relation-every-fourier-index-20261130.md)，本次逐字正常归档，所有主门与证明保持。
 
 ## 本轮已核并逐条发表
 
-[inverse-reference-fixed-upper-complete-integral-trace](results/R1082-the-inverse-reference-angle-and-the-complete-trace-to-the-fixed-upper-theta-form.md)：inertℓ取ref Z⁻¹使高θνΛ固定。原End(O+ℓOs)经真距离2球，even含v0的frame给ℓ²；binary尺度−ℓ⁻1及low完整norm修与两(ℓ+1)裸质量合成−raw Tr_{ℓ²/1}，无ℓ+1分母。两coset壳中Fourier项首digit在固定有界指标按完整circle乘积rational而零；余原完整angular neighbor，不宣其非零。
+[full-quaternary-neighbor-relation-every-fourier-index](results/R1082-the-full-nonsplit-quaternary-neighbor-operator-at-every-fourier-index.md)：完整q²+1邻居保真标与F(qx)=sF(x)；三类向量所见邻数分别q+1、1、q²+1，故每个指标均有(Tq^O−q)Θ=s⁻1Tq²Θ。split/inert两源真实s和det分别保留；在固定上theta处给单位，但不与加权首边或移动primitive投影交换。
