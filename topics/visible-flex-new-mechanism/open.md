@@ -78,6 +78,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R940B 一般材料旋窗](results/R940B-a-positive-scalar-integrating-factor-for-a-prescribed-rotation-on-the-closed-material-sphere.md#6-smooth-material-windows-for-finite-normal-rotations)：在既有R935双分支实际开带实例之上，任意材窗w的有限旋框精确增连接F(q)dw、增signed Gauss面积−F′dq∧dw；逐次旋转取各当时N。有限两势的切curl能与常相无关，完整最小平方=切余能+λmin法矩，避免漏掉Poisson拟合余。
 
+- [R938 cubic真14](notes/2026-12-01-r938-fourteen-cartesian-updates-of-the-cubic-helical-sphere-with-whole-image-support-planes.md)：46634474433自然成功，14/44/262，新2081108113934ns；两网全时η1.003964、κτ1.781041@.820927、球1.765262@1，最小谱.320815。真两标10496558976667413/36028797018963968≥.3D0上，两O3均付。整像严下0，384方向已包区+96700未包真叶保留，接全像外球空间联改，不把失败姿势覆盖重画成新结果。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
