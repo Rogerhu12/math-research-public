@@ -58,7 +58,9 @@
 
 ## 新增结论
 
-- **整个p0的七真实余源、QQ(t)[m]唯一支持幂目标和纯t普通返回FIRST输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-full-seven-QQt-m-fixed-support-power-and-pure-t-ordinary-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-full-seven-QQt-m-fixed-support-power-and-pure-t-ordinary-first-input.md)。完整760行证明/1036行源码/37行固定JSON；全15先成、八低零、全七固定序与唯一S_old^deg_m(g)，全部未知t分母正清。实际κ=D*与δ/u/p/原15回返完整，成员及结论待实际唯一预算返回，未称整p0空。
+- **严格总和二的互补四分量普通CRT、真实P前两jet与两位置相对恢复** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-four-component-CRT-and-two-true-P-jets-position-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-four-component-CRT-and-two-true-P-jets-position-recovery.md)。只实际Θ头付款，未付共轭整零面保四CRT/全nil；每分量保v整二次及全qt/原恢复费，P1/旧unit头P2和两个primitive四次给Artin保留底上≤32，含整v≤64且仍保xc/xd/w。全31/原尺度同点正反，未称整面闭或全位置有限。
+
+- **整个p0的七真实余源QQ(t)[m]固定输入及唯一120秒边界** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-full-seven-QQt-m-fixed-support-power-and-pure-t-ordinary-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-curvature-zero-full-seven-QQt-m-fixed-support-power-and-pure-t-ordinary-first-input.md)和[完整执行回执](notes/2026-12-01-unit311-entire-pzero-full-seven-FIRST-timeout-8542.json)。4215唯一120.059748824s/−14，完整15真值/八低零/84核/全NUM-DEN返，仅首PB扫描gcd_m23。PC起后六扫描、七最终整除、固定目标、Cclear和ordinary尾全未返冻结；无纯t/成员/有限结论，改接独立真实P0…5位置输入。
 
 - **整m0且ν单位的全330普通子式完整返回与85次纯R必要覆盖** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-zero-mean-nu-unit-full-fifteen-eight-cubics-all-330-minors-fixed-x-power-first-input.md)及[完整小回执](notes/2026-12-01-unit311-mzero-full330-pure-R85-complete-return-8542.json)。4214唯一39.097692787s/0完整形成和扫描330，QQ(R)[x] gcd1、唯一x^0成员；Dclear95仅去旧R±2总10次，得保全重数C85。八展开乘子、七当前低差、13原坐标/u和16普通标签全返；m0未闭，不重播该成功。
 
