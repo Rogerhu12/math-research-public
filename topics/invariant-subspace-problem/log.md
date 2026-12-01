@@ -239,3 +239,9 @@
 - 42个Segre变量的完整三次源/85次Macaulay只作有限定义，h=det(CCᵀ)由QQ Gram保证h(1)≠0；adj普通乘子与实际BN非零向量返回h=I+δ项、h²∈J，全厚保。没有大矩阵执行或新有限支撑空性断言。
 - 自身publisher修回原唯一workflow路径；误触发的重复纯文本4250 run46664739424长期queued、4251 run46667967330 pending，临时仅本发布并发组cancel-in-progress替换两未执行元数据run，原证明/hash不变。无数学重播；每次actual pull规则号写H，NFF立即rebase。
 - 4250于14:26:25真推efc89da732662c2438589ebffcb60deb8cddcaf8，四次actual pull、两次NFF即时rebase后第三推成功，最后read576036642f96c77d94f8ab805959ea662aff8329；全部数学步骤跳过。私库14:24:27真pull/read54125a9e…，根/QUEUE准确/clean，未写私库main。
+
+2026-12-01 23:27 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4252完整809行登记；原807全文加一句同4248明列坐标/固定τ、不计未列矩阵轨道的范围澄清，(1)–(61)不改。原四低H给a1²K⊂J，不先倒a1。
+- 真i节点P/H在K给F多项式普通逆，完整三矩/六边/self/Ev及四mean给C、D两权二次，Bézout常数1863返1∈K，再正乘原a1²。全部平方/立方/δDδd/实际尺度费用明列，0新数学执行。
+- 整a1开图闭，平方nil保；同4248的a1=0纤维≤17496经主平方零正合列给全厚固定τ纤维≤34992。J内F未付，全28/56/原K/余mean同点继续，不把有限必要核当物理解或整图空。
+- 4251于14:55:31真推8ad5adfa0a7014335b38749dcca66919657d6aef，read3c82e6c479a9b360b50c64948f1fa7647e1a4691，两README不变。14:53仅取消两个未执行metadata run，jobs均无steps；未来非取消串行已恢复c3d77718…，0数学。私库15:00:57真pull/read0d72be54…，规则/QUEUE/clean准确，小回执附。
