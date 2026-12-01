@@ -65,5 +65,5 @@ ef48更细Q3 J9.50966705137e−13，第二候选未确认生成。新[多时间N
 
 旧03bc/五旧工作流终态及原R262恢复交付详归档；不再记原网欠债或旧任务运行。
 
-最新规则核对：2026-12-01 20:40 UTC，根普通Git实际公pull/rebase 4ba6f7e9e53909c40e3075773f605823d2041ca8；私2026-12-01 20:32 UTC成功pull 0df4bc55f1ea90bfb6fc19158446f3667dab3c74。三README无差异，本题QUEUE仍本会话进行中。
+最新规则核对：2026-12-01 20:40 UTC，根普通Git实际公pull/rebase 1ea0fe46e4c0d41f9730603d8ec8d77b6126ebaf；私2026-12-01 20:32 UTC成功pull 0df4bc55f1ea90bfb6fc19158446f3667dab3c74。三README无差异，本题QUEUE仍本会话进行中。
 已读blob：公根7995ed481ede27c17bd5bc67b80604612403a328；题0fcd0958b4c11d310601a8add083087d6c038b90；私ed9da425aff9f33396e31bb43abfdf086c20f3f7。宿主失效使上一私19:15到首次20:16真pull超过一小时约一分钟，明确保留漏时，不以API读取代pull。下一≤21:22 UTC；恢复立即普通Git，三README变则只读差异立即执行。
