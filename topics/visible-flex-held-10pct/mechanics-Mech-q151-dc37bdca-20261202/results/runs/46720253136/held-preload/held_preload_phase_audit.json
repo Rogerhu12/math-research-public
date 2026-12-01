@@ -1,0 +1,162 @@
+{
+  "geometry": "Original SHA-verified q151/M20. Natural shape A, 150 mm, h=.6 mm, E=1300 MPa, nu=.38.",
+  "prescribed_state": "X0+S(t)(F_alpha-X0), t=(s_end+cap_arc-s-0.1D)/(width*D), clipped. Original shoulder coordinates and exact first and second mask product rules.",
+  "energy": "Full original natural metric and curvature. Both shoulders evaluated by reflection. Both pole-centered balls and caps are exactly stationary. Report describes a prescribed preload, without minimizing its energy.",
+  "hotspot_convention": "Both face maxima are included for every phase and width. Coordinates are current upper-hemisphere laboratory mm; lower z-reflection also attains them. Curvature uses n dot X_ij; minus sign in face strain selects outer.",
+  "diameter_model": 2.9799655449999998,
+  "cap_arc_length": 0.29534181457895264,
+  "height_conversion_mm_per_model": 60.88067725470119,
+  "cutoff_s_model": 1.9135555458144013,
+  "mask_free_below_s_model": {
+    "0.025": 1.8390564071894016,
+    "0.05": 1.7645572685644013,
+    "0.1": 1.6155589913144013
+  },
+  "levels": [
+    {
+      "angle_nodes": 256,
+      "gauss_order": 2,
+      "source_intervals": 855,
+      "integration_intervals": 859,
+      "quadrature_rows": 1718,
+      "additional_zero_weight_radial_rows": 860
+    },
+    {
+      "angle_nodes": 512,
+      "gauss_order": 4,
+      "source_intervals": 855,
+      "integration_intervals": 859,
+      "quadrature_rows": 3436,
+      "additional_zero_weight_radial_rows": 860
+    }
+  ],
+  "coarse_fine_differences": {
+    "membrane_J": {
+      "max_absolute": 6.583586106834183e-12,
+      "max_relative_over_nonzero": 6.42017457597e-10,
+      "phase_at_max_absolute": 90,
+      "width_at_max_absolute": 0.025
+    },
+    "bending_J": {
+      "max_absolute": 1.4594987718385966e-09,
+      "max_relative_over_nonzero": 8.504883351421645e-09,
+      "phase_at_max_absolute": 90,
+      "width_at_max_absolute": 0.1
+    },
+    "total_J": {
+      "max_absolute": 1.4595701869346556e-09,
+      "max_relative_over_nonzero": 8.419177753399374e-09,
+      "phase_at_max_absolute": 90,
+      "width_at_max_absolute": 0.1
+    },
+    "max_abs_principal_strain": {
+      "max_absolute": 8.951344025717733e-06,
+      "max_relative_over_nonzero": 0.0009209796948040943,
+      "phase_at_max_absolute": 80,
+      "width_at_max_absolute": 0.025
+    },
+    "max_von_Mises_MPa": {
+      "max_absolute": 0.010538985941266787,
+      "max_relative_over_nonzero": 0.0012707698438022982,
+      "phase_at_max_absolute": 55,
+      "width_at_max_absolute": 0.025
+    }
+  },
+  "summary_by_width": [
+    {
+      "width_over_D": 0.025,
+      "at_90_deg": {
+        "membrane_J": 0.010254528173541907,
+        "bending_J": 0.21769852434100095,
+        "total_J": 0.22795305251454287,
+        "max_abs_principal_strain": 0.03640321506667195,
+        "max_von_Mises_MPa": 48.537569471819694,
+        "min_area_ratio": 0.9997201182958769
+      },
+      "sampled_peak_over_19_phases": {
+        "total_J": {
+          "value": 0.22795305251454287,
+          "phase_deg": 90
+        },
+        "max_abs_principal_strain": {
+          "value": 0.03640321506667195,
+          "phase_deg": 90
+        },
+        "max_von_Mises_MPa": {
+          "value": 48.537569471819694,
+          "phase_deg": 90
+        }
+      }
+    },
+    {
+      "width_over_D": 0.05,
+      "at_90_deg": {
+        "membrane_J": 0.003134662079602026,
+        "bending_J": 0.17883912885782688,
+        "total_J": 0.18197379093742894,
+        "max_abs_principal_strain": 0.011226564553521667,
+        "max_von_Mises_MPa": 15.357117070960872,
+        "min_area_ratio": 0.9997419378000227
+      },
+      "sampled_peak_over_19_phases": {
+        "total_J": {
+          "value": 0.18197379093742894,
+          "phase_deg": 90
+        },
+        "max_abs_principal_strain": {
+          "value": 0.011226564553521667,
+          "phase_deg": 90
+        },
+        "max_von_Mises_MPa": {
+          "value": 15.357117070960872,
+          "phase_deg": 90
+        }
+      }
+    },
+    {
+      "width_over_D": 0.1,
+      "at_90_deg": {
+        "membrane_J": 0.0017554099380180433,
+        "bending_J": 0.17160714750951078,
+        "total_J": 0.17336255744752882,
+        "max_abs_principal_strain": 0.00944039660248278,
+        "max_von_Mises_MPa": 15.357117070960872,
+        "min_area_ratio": 0.9997665994564101
+      },
+      "sampled_peak_over_19_phases": {
+        "total_J": {
+          "value": 0.17336255744752882,
+          "phase_deg": 90
+        },
+        "max_abs_principal_strain": {
+          "value": 0.009563676733466956,
+          "phase_deg": 80
+        },
+        "max_von_Mises_MPa": {
+          "value": 15.357117070960872,
+          "phase_deg": 90
+        }
+      }
+    }
+  ],
+  "ells": "Original shoulder material s agrees with physical arclength h(s) to published 2.3e-16 relative.",
+  "exact_integer_shift_crosscheck_max_abs_by_jet": {
+    "60": [
+      7.460698725481052e-14,
+      3.258907033121261e-12,
+      9.592326932761353e-14,
+      1.3574474877486864e-10,
+      2.992051051364797e-12,
+      2.2026824808563106e-13
+    ],
+    "90": [
+      1.3677947663381929e-13,
+      2.336020266113792e-12,
+      1.0658141036401503e-13,
+      9.733724937177612e-11,
+      3.4292568784621835e-12,
+      2.7000623958883807e-13
+    ]
+  },
+  "scope": "Numerical quadrature and sampled maxima. All source knots and mask-join boundaries included in maxima. Branch stability and released equilibria are separate quantities."
+}

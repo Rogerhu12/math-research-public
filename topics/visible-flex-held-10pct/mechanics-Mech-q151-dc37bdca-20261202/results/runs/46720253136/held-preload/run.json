@@ -1,0 +1,10 @@
+{
+  "run_id": "46720253136",
+  "job": "held-preload",
+  "source_sha": "56b95c3bd1989349f3b7f86a690c35db1058c21a",
+  "hashes": {
+    "held_preload_phase_sweep.csv": "47292b8215263e3fad99293d141b26c3bbf2a2dbb6f6116986693d82c65a8c64",
+    "held_preload_phase_audit.json": "87d5bf576e19d34d9fc361285e9c037f261abfad68aac8b219007d4d0e0c8eec"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
