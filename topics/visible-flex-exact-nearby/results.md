@@ -388,3 +388,5 @@
 - [R235：原128列的连续正侧完整外段](results/R235-continuous-positive-exteriors-on-the-original-128-columns.md)：各真anchor后连续压零，整个余外段及两个真实端行全计；raw两组<6.516045e−7/1.734248e−8，合R231部分相对费<.487697。
 
 - [R236：两粗糙端点之间的真实解析内截面](results/R236-analytic-interior-long-trace-from-two-rough-endpoints.md)：保完整有限长反射核/非线性mean，S=L−16的P有宽7及全8193阶界、两输入L2列<.019；新的far gluing仍需单独闭合。
+
+- [R237：实际有符号有限腰提升的完整高输出](results/R237-signed-finite-waist-lift-and-its-complete-high-output.md)：原97..128消元后高raw≤192余量<4.34e−15/原low target，完整physical transform误差<4.297e−15；两means及非零归一主项均保留。

@@ -209,3 +209,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 11:21:42 UTC，Astra-exact-fa7bea82-20261201：新增唯一shared workflow visible-exact-r200-negative-complement.yml，为本课题原R200未收negative余域运行四个互不重复新片；目录内脚本与原接收器全读，保actual整385态/128列/384 source、strict/turn及mean。shared路径仅因Actions入口必须在.github/workflows；公共blobless稀疏clone，不复制凭证，子科学去token，每25分钟pull并锁规则/源。旧成功0..31和本地3040..3072排除。H/open旧全文以eb847ffcf不可变引用压缩保留；两README在该提交无变。
 
 - 2026-12-01 11:25:07 UTC，Astra-exact-fa7bea82-20261201：R236主核S.8–16完整核及真两端lift、加权Wiener背景/Hilbert方向卷积、L.3–11曲率隐式两列。15项有理/指数正级数门通过（Green<160、5/16收缩、19e^-28、9.02/.0015等）；全mean和实际高度跨度保留，仅真实内截面与gluing蕴含。负余域run46635743898/1已启动，用户API触及5000/h限制至11:37:41UTC，停止该配额查询并用可用连接器读状态，git推送/数学继续。两README核d83bb6051无变。
+
+- 2026-12-01 11:27:36 UTC，Astra-exact-fa7bea82-20261201：R237完整新源与原exact Rat/congruence核，2957B canonical68313e60…及source b910491f…重哈一致。全D图误差<1e−27、两实际有序composition恒等式、八个Gram上包/charges/四行真实units核；五项normalized/mean有理门通过。R154真实b、RAW96密度反变换及ASQ22两mean不删，principal normalized高项保留。旧R200科学未重跑，两README核850c32a51无变。
