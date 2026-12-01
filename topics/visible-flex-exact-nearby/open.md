@@ -167,3 +167,7 @@ R177原finite77.317/whole86.284及ASQ28 false保；R199/R203真physical下cut/�
 独立路线R176/R198真完整半球/镜像aux/极端双mean/唯一连续，aux输入不是prescribed physical bank。R201 range Fix(UR)，R180两bank先匹配后消腰mean；R192/R196静参考、R193/204小ε八访gap、R208三参数同解腰16行已付。R212已解任意固定有限腰块及双中性四轨，但ε_N/逆不一致，不能取N→∞。R215全reference线性腰/静窗右逆已主核：原H1径向moment+非共振standing+静窗完整H^P插值；不授非零背景inverse。R220/221/227真粗糙传播/symbol/八点稿待主审。R205双握窗held仅条件于宏观闭模板，静D/reach不能转授。
 
 R154/R169负particular、R164/R162全natural DtN、R179全高选高列及R194定性turn增益均不替主门。原R152/153/157/160/163形式及R181控制重复等保旧proof。最终ν*/Γ*/η/metric仅一次冻结，全部frame/period/两cap/真静开H/像集held/含反射δE/reach必须同一族；纯相移+刚体δE=0，持续真正闭合。
+
+## 10. 2026-12-01 接续修正
+
+R228两完整root unions+原terminal+R179选高的同单位部分误差已可吸收：相对原128逆<.586091，有限96 Schur>2.99515e−5。其余径向/∞仍待。R229区分raw供给与已右归一高作用：ASQ16的raw Cphys≤5.5仍是充分门；R209/222含原g_k、10.611及完整右因子，其界不得再乘.1。用这些原输入费用直接闭高逆须完整物理总费<.559，且仍保所有独立源/mean/positive/两cross。
