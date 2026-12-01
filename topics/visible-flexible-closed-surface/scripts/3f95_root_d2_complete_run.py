@@ -83,8 +83,10 @@ class Run(P.Run):
                 *guards,'--material-floor',.1926,'--material-headroom',.00003,
                 '--diameter-search',3.85,'--curvature-search',2.5968]
         if self.restore_feasibility:
-            common+=['--feasibility-restoration','--diameter-search',3.835,
-                     '--curvature-search',2.6075,'--material-floor',.19185]
+            for key,value in (('diameter-search',3.835),('curvature-search',2.6075),
+                              ('material-floor',.19185)):
+                common[common.index('--'+key)+1]=value
+            common.append('--feasibility-restoration')
         solve='3f95_root_registered_family_spacetime.py'
         fixture=fields/'physical-fixture'
         self.execute('actual-full-physical-contact-fixture',command(solve,*common,
