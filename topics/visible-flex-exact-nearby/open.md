@@ -160,18 +160,10 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 
 ## 10. 2026-12-01 当前真正剩余任务
 
-会话Astra-exact-fa7bea82-20261201，私库QUEUE已认领并推送。R231真root共同位置付65根区+terminal+选高raw<1.515826e−5、同128逆相对<.477684；R235真anchor后连续压零付375425 positive外段列格，联合相对<.487697。216319 prefix列格与negative余域继续：negative pilot run46635743898/1及48job余域46639875865/1，positive四pilot46642429524/1和本地3列格，全部同原切分无重复；只有完整source/端点chain/terminal才消费。R237有限signed lift已付原高输出，不给完整高匹配。两独立means、96⊕∞两ordered反馈与真正全矩阵仍待。
+[本节至R252完整实际接续/CI身份](https://github.com/Rogerhu12/math-research-public/blob/8f5c9494091d5879acb2c97f3619a21ac3f1bde3/topics/visible-flex-exact-nearby/open.md)保留；§1–9和原失败/参数域仍有效。
 
-R229保正确units：raw Cphys≤5.5充分，已归一完整物理高作用须<.559，不能再乘.1。R233/234/245合并完整root collar全部local、finite/infinite nonlocal、独立mean，raw<.064190005188/right<.005269734601；旧分项不再重复加。R239给真实外域两ray成对wave四项transport符号取消，旧wide upper不授小性。其余外域whole local/nonlocal/mean、两真实端/接缝、positive及反向leg仍须同归一付；旧宽upper非singularity或不可能证据。
+1. R231/235根与taper已付；R242 normalized低提举trial.00551、支持部分.222，root chart逆.160，left B后finite→high.171950；R238新46负格加.000503729，每真mean加.000861266。两full grids只收完整terminal后消费。两feedback legs/全部mean及96⊕∞ Schur仍须付。
+2. R252 high coordinate费.042294，完整右归一physical门b<.957706（raw9.62充分）。R245仅[rc,r*] ordinary collar.005269734601；67格[ra,rc]、整个[0,ra]、cut/seam/腰端与CG coupled正反馈继续。R247恒等式不等于整供给过门。
+3. R240新far Γ₂和同S接回已付；R241只raw8e−7或t1，R244只原角pointwise5.6e−7或t1；R246两bridge共同s0>0。必须排所有空间退出达到t1，不把外/内局部过门作全域完成。
+4. 最终ν*/Γ*/η/metric一次冻结，Robin/scalar/phase/normalizer/高腰/位置period/frame/两regular cap必须同解，再交README全部C²精确闭族/握窗/held/δE/reach门。
 
-R240已在新独立内截面seed上核94步、actual Γ₂、Nash与full-long返回：新b^sp(Z)真实存在且H23 L2列≤2^-31223222；不认旧Γ。R241用b_t桥删内cut门，R243完整逐点Lipschitz引理让R244再改为唯一原角component-sup和5.6e−7退出或t1，mean/端和H6 compactness重付。R246供两个原pinned bridge共同s0>0，每个s保自己的实际构造。继续排这唯一幅值退出，或另证t1；旧R214/R219数值不得外推新解域。
-
-R176/R198 aux半球、R201 Fix(UR)、R212有限腰、R215 reference全线性逆与R220内域正则仍不替实际非零全边界逆。最终同一M/g/C²连续精确嵌入族、同ν*/Γ*/η/metric一次冻结、全部frame/period/两cap、真静开H、像集held≥.05D、含反射δE>0、reach≥.03D须同解；只有全README标准完成才收尾。
-
-R247已给全外域常输入旋转和两端真差的解析恒等式；真λ/Z/mean/physical derivatives全部保留。只得输入factor<1.018及Airy差多一阶，整源、ra跳、腰端与67格[ra,rc]仍需实付，不以此消Cphys。
-
-Positive prefixes 四pilot全收后，余213948列格新full-grid为93径向job/177列组；精确不重2371已有列格与旧root/taper，完整terminal前只记执行不记结论。
-
-R242 已把同一128真解提到normalized low targets：trial全误差.00551，已付部分.222；root输入chart真逆.160，left B后已付finite→high.171950。完整Schur仍等未付sources及反向high腿，不能将低头可逆当作全逆。
-
-R252已将完整high coordinate费压至.042294；完整右归一physical门改为b<.957706（raw9.62充分），不再沿用.559作唯一预算。所有physical项、反向腿及finite Schur仍须同解实付。

@@ -239,3 +239,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 12:36:08 UTC，Astra-exact-fa7bea82-20261201：R242主核整signed低目标、非带限U_H/B、原PO.12同sign Hardy定义、独立含Hankel正Gram Schur与无限行尾、true三角input chart和完整四行Schur顺序。3源码与823/313/1054B原全receipt逐一SHA，18项独立有理scalar门通过，未重旧DFT/Gram/science。原ABFP1–2/BFP16给w∞<1.335已查；left B与两个反馈腿不省。两README12479506d591ce4ef08139a7d710cd668818a088无差异。
 
 - 2026-12-01 12:41:31 UTC，Astra-exact-fa7bea82-20261201：R252整原IL/ASQ10.6/10.8/12/16及ABFP1–2/BFP16、原全β区间主核。新源码SHA与639B全receipt吻合；固定输出Parseval在取系数前使用，真输入P未交换，99/190相关Gram及full α′head/tail完整保留；9项独立exact有理/平方gate通过。四窗口合并.042294、physical预算.957706只是完整门。私库12:40实际pull1175a542878f3fb97f69011a313d4f043a25cb51根README无变、QUEUE仍本会话；公库README4c7e011d7624b7788948f33d46125ba91f727849无变。
+
+- 2026-12-01 12:50:25 UTC，Astra-exact-fa7bea82-20261201：R238完整46格source/ledger proof已核；补6本地整128×3源、真实cut/相邻全state与径向连续，860B aggregate及10数值门。3008..3040只有3008/3039/3040是archived cut，其余为同worker实际dyadic态，正文改准、数值原样；空/被杀单元不消费。补R247/242/252索引；H旧域以不可变8f5c9494保留。两README该提交无变。

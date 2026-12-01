@@ -404,3 +404,11 @@
 - [R244：真正侧连续分支仅剩逐点幅值退出](results/R244-positive-continuum-with-one-pointwise-amplitude-exit.md)：原角component-sup和≤5.6e−7下重新核oriented>.82Hb、两means与真实端、六导compactness，不加未知Wiener/斜率门；仍须排唯一pointwise退出或证明t1。
 
 - [R246：两实际pinned bridge在新continuation中的非零参数区间](results/R246-nonzero-pinned-bridge-parameters-in-the-new-positive-continuations.md)：共同s0>0下，原cut支与新pointwise支各保自己真实far选择/全部源和均值；uniform compactness排辅助三退出，真实幅值/t1仍未判定。
+
+- [R247：全外域常输入旋转与真有限光学深度Airy差](results/R247-constant-input-rotation-and-finite-depth-Airy-error-on-the-full-exterior.md)：两参考/两符号/真实λ与root剪切保留；新source与两端差精确，整物理数值尚待。
+
+- [R242：真实normalized低目标提举及全输入chart](results/R242-normalized-low-waist-lift-and-true-full-input-chart.md)：全∞trial误差.00551、支持部分.222、root chart逆.160；left B后已付finite→high.171950，完整Schur仍保所有余项。
+
+- [R252：整个高频coordinate作用及放宽的物理门](results/R252-complete-high-coordinate-action-and-enlarged-physical-gate.md)：真P97/Parseval/99与190相关Gram全计，coordinate<.042294，完整右归一physical充分门<.957706；未称physical过门。
+
+- [R238：46个完整128列连续负侧残差格](results/R238-forty-six-full-column-continuous-negative-residual-cells.md)：真原cut和完整内部dyadic trial连续，R242同input归一新增.000503729、每真mean.000861266，未收域仍待。
