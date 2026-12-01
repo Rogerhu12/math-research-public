@@ -25,15 +25,15 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 H59–H63原真根/固定g/全中体厚度、各支原q与费用沿[原账](open-progress-through-the-selected-widths-and-two-actual-energy-returns-20261201.md)直接恢复；其限定Taylor排除、初/中体reach不迁给新输入或整个族。
 
-[H64真全宽/角](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) run46587227926：b*纯水平系数0、截距<0<斜率，768胞唯一正宽根；中体自身D厚度失败。真三支0/2/1形、1/0/1角仍不合格，负支严格材比.285943为后继宏幅父；完整三官档/新费及独网全保note。
-
-[H66真实非线性](computations/r935-the-finite-nonlinear-horizontal-bearing-and-three-spatial-returns-20261201.md) run46587761421，三支真3/4/8，均选blend−.38且去自身W2；η.125562/.157366/.178988、严格材.153627/.166320/.164522，曲率与球未过。两档15458426002/15458091802及66108217345/50666920535ns保note；标量隐根残差~1e−16不替全C²误差。下一真正整纬长度修正仍须全g/厚/幅。
+[H64原角/宽](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) 46587227926全三支/唯一正三次宽与所有费用保note；负支2更新、材下比.285943是宏父，均未成。[H66非线性](computations/r935-the-finite-nonlinear-horizontal-bearing-and-three-spatial-returns-20261201.md) 46587761421真3/4/8，blend−.38、去W2；η.125562/.157366/.178988及全部原费/严格两幅保note，隐根残差不替全C²界。
 
 [H65真中断/修复](results/R935-actual-elliptic-threefold-calibration-and-the-corrected-stress.md) 46591874517真b3/4,6,8谱已过；选形后F未导入中断，三次gg项又错2倍，旧−159.86不作物理响应。五件7c62ea75原checkpoint恢复，只重算改正stress/未存径字段与新后续，两原网有记录的静种不重算，旧fee原样从summary读。
 
 [H67真面积排除](results/R935-actual-initial-area-exclusion-at-the-cubic-compatible-twofold-width.md) 46592137124/15460225553/1704861ns：64有理胞严格反向，任意初h≥(1−2e−6)g均排除含唯一三次宽精确圆中体的该分支。其他中形/首速及一般C²仍开。
 
-H67空间六件2638730d保持原z高，整圈改水平原函数使G精确，有限根号阶另付G尾；保真H64负2/.30365角与H66三父分列，实全E/F/曲率/球/两手另读。径角二阶support加所有非线性整域位移界，未授初D或全族达标。
+H67空间2638730d保持真z、修改整纬水平原函数，G连续精确，所有E/F/曲率/双球仍需。真负2父与H66父各自恢复；whole初D另有向。
+
+[H68真三维纬场](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)七件a7524e53：两类极正则Rodrigues轴、完整有限Fourier原函数，所有有限角G解析精确，无旧clock/slope门；全E/F/全reach独立。m2承H64真负2，m3承H67真1形2纬；另选非零六重中体后冻结新g。每径场第一/二/三载荷自由，原首速/三次障碍仅指定子类。三支各记拟合损失/原父/新费/有向初D两手及真实两腿全六迹，不授合格族。
 
 ## R940B：两个原支分别续算
 

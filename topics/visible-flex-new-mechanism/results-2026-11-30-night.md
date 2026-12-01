@@ -250,3 +250,5 @@
 - [真实椭圆三重校准及其应力系数修正](results/R935-actual-elliptic-threefold-calibration-and-the-corrected-stress.md)：原根/谱有效，旧cubic数因普通二导系数错2撤销；恢复原付费静种及未完成的空间继续。
 
 - [Prove material-amplitude time refinement and the complete relative-rotation edge test](results/R938-material-amplitude-forces-time-refinement-in-Cartesian-keyframe-paths.md)：完整已证明范围见正文，仍继续整闭族求形。
+
+- [两极正则的完整四次曲面单位切向量场](results/R935-two-polar-regular-unit-tangent-fields-on-an-entire-quartic-sphere.md)：有限大角闭圈与精确周向Gram、自由首速、完整极二jet和独立六重中体。
