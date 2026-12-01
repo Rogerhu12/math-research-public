@@ -336,3 +336,12 @@ finite_angle_ultra已将此新作用接尚未触发的同一C宏观输入：另�
 保持open<30KB：将从R938真projective slab到H94五真返回之前的连续旧正文逐字搬到open-progress-through-the-actual-curvature-shears-and-fourth-projective-return-20261201.md，原区段字节完整保存，归档不关闭任何正向问题。H94以后实际新返回留主open，Handoff只替换C一行且保原完整引用链。
 
 行政批22（46709878792/job142866104302）在18:01:24初始化待归档路径时因plan漏path停止，publications=[]，没有实际pull/push或科学。补完整path/title/introduction，生成正文与已暂存22d53d的原区段逐字相同后接回；原科学和新源均不重跑。
+
+
+## 2026-12-01 — C实85_3/47_3的两差60权和原180XYZ全实体
+
+<!-- reviewed-publication-key: r940c-two-actual-spatial-differences-and-integrable-material-weight-proposals-on-the-returned-macro-bodies -->
+
+terminal_bvp_cont已经全文核原六核1de005、single根a01995/fit7a9a增量，再核新rank2核7495bd及终fit4777ac增量；原MaterialXYZ/Rule/UnitSpeedBend接口也已读。true6jets原两宏形独立恢复，四tetra仿射权与10quadratic权partition1故inherited parent准确重现；每个全真实bend变体/每组common time权只组合真实Cartesian，无材料滑动。点态rank1四次与rank2ellipse/Procrustes两O2均回同实体全30或60权，秩弱处原自由XYZ继续。
+
+根全文核最后唯一新增WFf4de08：三官档15491630297、15514996276、最新15519317701各有全SHA/各独立路径，entry真实parent-run46702058799/parent-artifact15519317701/parent-digest0daee957...；不从旧85/47重启。所有旧九网/工作和留出伙伴及新增107+相角同q独立复读；初D全界与采样radius各有范围，未宣finite圈gap已成rigid-unlabelled证。真正新科学run从此完整末态作一次前向选择，不设新diagnostic或待祖证门。
