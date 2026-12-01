@@ -353,3 +353,14 @@ N=n∘φ_t，自治Hamiltonian F沿流守恒，R_t=[N×Nt+FN]×R给∂t连接=dF
 对h长短路U=(Q−P)/h，二次P的U新=DP(P)U+h·半H[U,U]；前矩新=DP(P)前矩+半H[U,U]，后矩在Q同式。代码逐条一致，两个原求积阶各保其有限误差身份，不声称求积误差为0。6迹product规则给同一位置的一、二阶导，当前法曲率/有序法球/三Gram从新位置重算。
 
 36访/1600s、100min公开job；初端所有时间窗精确为0，末端只有中心1窗口精确为1，故原全初D可复用而不会把非单位窗误当1。每候选强制实际三目标不退、指定族有进及严格材幅；未标记像差不作保守接受门，结束时真实改末端即重新free-normal证，可记未知继续修厚。
+
+
+## 2026-12-01 — H86四真父的全空间共形与非共形两腿及完整新D
+
+<!-- reviewed-publication-key: r935-four-real-bicycle-bodies-with-two-moving-ambient-conformal-and-shear-legs -->
+
+最终七件93ba6b3a89f48201452f5f1cc355fbd684078812完整逐源读。terminal_bvp_cont独核原七件，再独核最新MappedCells与原Bilinear/diameter协议。paper0a3dcda…中的共形弦公式、法向导数、两κ转换及cutoff全局逆证均逐式验；特殊共形系数u=a+2b·x+c|x|²需要ac=|b|²，不把凸松弛当实现。源和伙伴必须共用整形核心，否则重算全几何。δD相关约束d_ab|H|≤10sqrt(u0a u0b)等价||(d_ab H/5,u0a−u0b)||≤u0a+u0b，取全部初弦才得真实D条件；有限子集只是候选。
+
+C² cut χ在r≤29/20为1、r≥18/5为0，sup r²|χ′|=15/(8K)与|w|<9/50使秩一雅可比正且proper；三次循环三角剪切可逐个逆。每腿t²(q_i+4(1−t²)q_c)共30参数保持会合点及一阶load变化，固定各自既有g为目标，原嵌入若成立才由环境微分同胚继承；全厚仍重证。native第二腿先环境变换后整腿刚姿由O(3)吸收，未错误交换两个非线性图。
+
+最新directed504d0f…对48×112原材胞，先旧Bilinear径界包相邻两个角，再加完整旧Fourier角二导Δφ²/8，随后整个盒过真实非线性图；原direction cover每slab恰nφ次position、j归零且末格回0，maxk0使外层不再加旧Fourier误差。新的支持直径上与120径区间全局Lip上取min，零初端直接保原D。两O3加权下和真弦逐标签有向传播；最后独立27×63材格×12load按0.1新全D重算，两有限拟合格无全域资格。四branch分别读H77/H83真实原件和已付费总账，3500s新探索、90min公开job。
