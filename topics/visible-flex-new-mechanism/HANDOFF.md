@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 04:11:46 UTC / e8d7df2fa013ef8b688b9cf8fde3629513c427da**。
-私库最近实际终端 pull 为 **2026-12-01 04:13:46 UTC / f5d430cb07c9e2e2ba0b0f589813a97b4e0b9683**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 04:13:48 UTC / 37fe2edddeebbbcb4eafaf7934b9e001b2987abe**。
+私库最近实际终端 pull 为 **2026-12-01 04:13:51 UTC / aa6d9e1366eb023aed8f7acca8e5f8b79ea505c6**；QUEUE保持本会话进行中。
 
 已读根README blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a**。18:48实际pull发现题README旧ac6f84d…变新54ea719…，run46488219258当次未推；只读差异，在main **bab2749ddce1c77d4c3367fcbec511e38628d294**读引用定义文件。作者标12-01但已生效，立即遵守。原reach改.1D差异已于77e5230b9bbdc5a429c745cc8a02a1b07b6c9776读过。
 
