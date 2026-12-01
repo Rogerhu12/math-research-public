@@ -42,6 +42,8 @@ R1700–1704的原四维Prym包、同一β_F的有向分母位、固定r/p窗与
 
 ## 原最低型和完整整格
 
+[R1734](results/R1734-original-global-Hecke-divisor-single-CM-trace-and-marked-Psi-primitive.md)将原真实p对应下降至Fermat两曲线，截面双次数(q,q)、每个靶除子线性等价qQ；原微分迹为零。归一纤维函数的次首系数𝔞满足Tα=−d𝔞，且𝔞仅在真实反向CM除子有极。单Q的完整J以RR去极及明确留数r_J校正为df_J+r_J(1+pe_p/B₀)α，迹模p²恰J，全部积分的p倍指数尾另付；whole先总合再于I内/p。真正特纤维给𝔞̄=μ′⁻¹e_p𝒯和同一奇Ψ原函数，另一两真实CM标记准确读回原e、K₄，最高Z^p保留；未证指定共同根失配或两短系数非零。
+
 [R1732](results/R1732-original-integral-affine-quotient-pencil-and-three-CM-trace-of-the-complete-first-digit.md)证明实际P_z全部非首系数至mod p³为仿射，L_z=[L₀(1−zΞ)]_<q modp²。原字面Hasse测试在全部同源商的迹为d(0)−pℓ_r(d)/B₀，故完整r的P2及全P3同在此族读取，保一个χ、全部SS及β=1；d₂差非零不代其余行。1699两真实整J用同一L_z/L₀读取，完整G★只在原有理点集降次。有限负部Π_J给∂_zΣΠ_J=J modp²，Newton有限log另锁全部积分常项；原whole总合后于I内/p才是N_y。单CM的明确余数Σc_i[τ^i]F²/(i+1)仍待，不能删另两CM或宣称指定失配。
 
 [R1730](results/R1730-original-moving-isogeny-trace-coordinate-on-the-saturated-Abel-disk.md)把同一原源盘的全部移动p商锁为完整F(v³)−zvG(v³)=0；P_z=V^(p+1)+pL_z是实际整族。全p次幂和S_p/p²=zE(z³)整，原w_tr=−(S_p/p²)³/3给Z_p单位盘自同构，首位C_tr=−B₀³/[A₁⁶]·{1+3p(U+6V₁)/B₀}。完整边缘留数付全部高分母尾，原整M常项及NormG锁真K⁶。原whole的Möbius周期准确变成L̄_z^m−L̄₀^m的同一r系数；P2/P3两自由槽照留。换盘后的首位是N_y+(δ_tr+u_ℓw₀−e_trw₀)D，于I/pI全体同用一个Fp数字；D=0仍须N_y=0，未付指定失配。
