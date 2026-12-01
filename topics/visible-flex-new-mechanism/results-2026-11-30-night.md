@@ -87,3 +87,5 @@
 - [周期Hermite的真两jet与空间时间邻域](results/R940C-periodic-Hermite-corrections-and-the-size-of-their-spatial-and-temporal-neighborhood.md)：六jet严格独立、全导数范数界及固定F0可选核，实际F0与固定g身份分明。
 
 - [闭性隔离原螺运动plateau](results/R938-closure-isolates-the-original-screw-motion-on-the-helical-plateau.md)：完整两参数闭性Jac，任轴/螺距的等变C²路径仅刚置；真正径向非平面场继续开放。
+
+- [四个自由真圆角与两个相邻材料tip](results/R938-four-moving-round-corners-and-the-two-adjoining-material-tips.md)：整个正K角位置/切向界及跨真实零K接缝的tip界，帽的世界刚姿保持自由。

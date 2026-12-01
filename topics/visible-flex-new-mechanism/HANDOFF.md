@@ -11,7 +11,7 @@
 
 每次实际部分克隆/pull的全部重试轮检查根/题README，变化只读差异立即执行；至少每小时。每结论实际CLI push，非快进循环pull --rebase/push，不force；API仅暂存，Actions publisher保真实CLI receipt。私库同轮实际pull，QUEUE保持本会话进行中。
 
-根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算实记费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[晚间日志](log-2026-11-30-evening.md)、open/notes/results保原未解，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算实记费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-early.md)、open/notes/results保原未解，不重做。
 
 ## 当前完成标准
 
@@ -21,7 +21,7 @@ D=diam F0(M)，δmat=max_t min_{Q∈O(3),a} max_p |Ft(p)−QF0(p)−a|，含反�
 
 ## R935：原度量实态保留，续同f2ee真36
 
-800ba02b…e89bb H23–H33：H30低65/高4，H31真66、H32真57及限定排除沿open/notes，不合支不重做。2192937a真47、2b9680a真44同保。
+800ba02b…e89bb H23–H33、2192937a真47、2b9680a真44的全部真实q/费/限定排除沿open/notes，不合支不重做。
 
 f2ee9b72cff68b4abdc81d1d14c60533897102b656416689d239a4ed55a194a1：H37真10官档15432857310为两支共同父。H38真46/run46535775857/官档15435631438/1128514296563ns，独η30.89399/κτ19.42803/球−.29570133；H39真36/run46537030250/官档15436112025/1390234152452ns，1纯钟+26空间，独η.990521/κτ13.45628/球−.25398917，纬长平方残差−.8029473。完整源/峰/费沿夜间索引。
 
@@ -67,7 +67,7 @@ run46540549682/官档15436367946/记录618782205412ns，5/3候选各0；首动�
 
 五源map8bdc8a9从真76保原18非线性/全XYZ，加24内部+8帽空间列，实际(Xs−vXp)/H与带符号真binormal联合三Gram/两谱/两球，独立两帽姿可动，两材tip也释放而真下≥.2821；全部原峰/中相同体查、整体余费扣I/O。旧固定轴圆筒+轴相η>1.6仅排该类。
 
-[闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)Xs=vT±HB、周期CK给正宽全角精确g非平面环带及双号.094点法球，非整壳reach。全径/帽/跨远片仍开；全纬平面或plateau保单一Euclidean螺运动皆刚性，真径向非平面XYZ仍可。正K帽相对框双积分及真实近g连接界保各帽自由刚姿，C0误差不能微分。
+[闭测地纬圈一阶演化](results/R938-closed-geodesic-latitudes-evolving-on-the-actual-helical-metric.md)Xs=vT±HB、周期CK给正宽全角精确g非平面环带及双号.094点法球，非整壳reach。全径/帽/跨远片仍开；全纬平面或plateau保单一Euclidean螺运动皆刚性，真径向非平面XYZ仍可。正K帽相对框：强g四真球角<.009/.103，两原轴tip跨真零K带<.0021；各帽刚姿自由，近g须真连接，不微分C0。
 
 ## 持续工作
 
