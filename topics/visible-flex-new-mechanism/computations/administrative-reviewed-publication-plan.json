@@ -1,0 +1,37 @@
+{
+  "session": "Astra-new-mechanism-8cdb3418-20261128",
+  "readme_blobs": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-new-mechanism/README.md": "54ea7190110fd3437ef032ea4d51363d401ac264"
+  },
+  "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+  "log_path": "log-2026-12-01-evening.md",
+  "conclusions": [
+    {
+      "key": "r938-the-actual-two-physical-shared-junction-changes",
+      "message": "R938: record two actual shared helical junction changes with the original whole-path accounting",
+      "map": {
+        "notes/2026-12-01-r938-two-changes-of-one-shared-helical-junction-and-its-neighbouring-physical-arcs.md": "84750beb256fa9a0dbdef22d70b60a31bd354feb"
+      },
+      "title": "共享螺旋节点真2及两邻接实体弧",
+      "hLabel": "cubic真3/双钟真2",
+      "h": "[cubic真3/共享真2](results/R938-positive-unlabelled-and-material-amplitudes-of-the-three-change-cubic-helical-sphere.md) cubic15514922143真3/806800850700ns、η1.0253/κτ1.7672/球1.8608，467标906面严像>.0098、材>.3D。面积首读15518450025已付两网、0试维度错，bd747复用q/rows；全时未算。共享15522352612真2/57试/1905362307846ns，η.986836/κτ1.775462/球1.740149，node18真动、严材保/像0；旧双钟2/1724908893252及全祖先q费保notes。",
+      "open": "- [共享节点真2](notes/2026-12-01-r938-two-changes-of-one-shared-helical-junction-and-its-neighbouring-physical-arcs.md)：46706373282/15522352612；2/57、1905362307846ns，q9b48f10d。node18共享偶slot真动最大.00256040579；η.9868364693、κτ1.7754623002、球1.7401491083。两端固定严材>.3D、像0；cursor待官history，不由stdout猜。",
+      "log": "根全文核84750beb及实际job142853523530/run46706373282/headbe2fae506bde01d4541d53256bf5c709bb8f23f0；官15522352612/191230B/SHA9cc74fc2e33a3cb48915f42e5251584119dd0a096d355c0cea17e020ca9db0bc。新closing1905362307846ns、旧双钟1724908893252ns分列；2接受/57试，stdout未给cursor，留官方history读取。\n\n新q9b48f10da81535eb4681d0386efd5844173e34f6756960e5b283fdea077a8427。真实共享node18偶槽非零max.0025604057910841014，非只改独立边内峰；η.9872368843→.9868364693，κτ1.7808576656→1.7754623002，双序球1.7462440283→1.7401491083，λmin .3244177449。两真端固定保δmat≥1302128926805521/4503599627370496、D≤431093894299819/448600744132608、像0；厚度/同g仍失败，继续改变相邻真实空间弧。"
+    },
+    {
+      "key": "r938-two-actual-helical-trajectories-with-a-free-shared-terminal-position-and-renewed-full-endpoint-bounds",
+      "message": "R938: graft the two actual shared junction changes to the true cubic endpoint and renew both whole endpoint bounds",
+      "map": {
+        "scripts/r938_whole_cartesian_grafting_of_the_returned_shared_helical_junctions_and_cubic_endpoint.py": "dd3a5e7114c7097b90b2d473cfb0f4de9f449c4e",
+        "scripts/r938_renewing_the_two_macro_bounds_and_chord_axis_area_as_the_joint_helical_endpoint_moves.py": "f1905b4fab71c0cd2b33726cf7853e5c37a96283",
+        "scripts/r938_fit_a_shared_terminal_frame_and_adjacent_arcs_from_two_actual_helical_trajectories.py": "e8a0bb37ff7bb108747279ad7101f3f931f05e32",
+        "computations/request-r938-two-complete-helical-trajectories-with-a-movable-terminal-frame-and-renewed-facet-support-20261201.json": "dadb34e36978829a9eda72a3e95701039c1eb277",
+        ".github/workflows/visible-r938-complete-helical-graft-and-free-physical-terminal-frame.yml": "e0f9327436eb2a833104d481c16369c1b1c8453b"
+      },
+      "title": "两真实螺旋轨迹的空间接合、自由末端及整幅重包",
+      "open": "- Proper五源0ee61e接15522352612真2及cubic15514922143真3：同原F0/g经实际函数核，β混两真实空间六迹及短弦矩；末端XYZ、共享节点/相邻弧可动。每变端重包467标/906面全初D、两O3/整像，双面积网读同q；有限时多项式只给所列材料标签。",
+      "log": "finite_angle_ultra完整交叉核三核心（含后加真实β及双面积observer）；根核最终d148→0ee61e仅入口父实际回执和visit读取差，另外两核心dd3a5e7114/f1905b4fab不变，完整核cfgdadb34/WFe0f932。新入口e8a0bb37读取真实2/57/1905362307846ns，history长度只验证1..32并从实际各trial计数精确验证接受2与试57；不编造stdout未给cursor，执行时记录真实history长度。\n\n原共享2和cubic3由同初F0与g的实际函数/哈希核对，β为真时间标量，完整位置(1−β)Y+βZ且六迹及两短弦矩同样组合后再计算候选Gram/κ/两序球；不混度量。终端XYZ及实际相邻弧全开，β原首0/末1；同一q的两面积规则在首读/每接受观测，λ定义仍用rule0。每个新末端在当前467材料点/906完整整数面链重包material两手性、全初径和全不标号像，不能继承旧末端幅。新cfg确绑15522352612真q9b48/真实SHA及cubic15514922143；旧6档只恢复，所有新候选与新endpoint包计本次费。当前有限材料标签的有理全时Gram严格陈述为有限标签，未授全材料reach/完成。"
+    }
+  ]
+}
