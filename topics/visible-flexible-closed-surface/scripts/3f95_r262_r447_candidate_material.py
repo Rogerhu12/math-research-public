@@ -21,7 +21,7 @@ R=module('3f95_r262_frozen_waist_metric_rank')
 Box=W.Box
 
 
-def run(native,candidate):
+def run(native,candidate,*,selected=None):
     F='8ac9e49a0b6ce3a146817e7a418dd76bacf3f397897d4b31f7d9825e51a65e4a'
     nsha=sha256(native.read_bytes()).hexdigest()
     if nsha!='ad723dcf526ca963ad34e5c0d4090e916e42d93f0922e2bdd4dc40d4446d13e0':
@@ -30,16 +30,23 @@ def run(native,candidate):
         c=z['c']
         if sha256(c.tobytes()).hexdigest()!=F:raise ValueError('foreign equator')
         n0=len(z['ks']);equator=W.half_controls(c.reshape(int(z['spans'])+1,1+2*n0,3),int(z['spans']),3)
-    with np.load(candidate,allow_pickle=False) as z:
-        c=z['c'];span=int(z['spans']);m=int(z['modes'])
-        if (float(z['basis_rotation_rate'])!=1. or float(z['phase_end'])!=np.pi/3 or
-            str(z['fixed_target_refinement'].item())!='false' or
-            c.shape[1:]!=(span,2*m+1,3) or not np.isfinite(c).all()):
-            raise ValueError('different registered correction field')
-        child=sha256(np.ascontiguousarray(c,dtype='<f8').tobytes()).hexdigest()
-        if 'parent_physical' not in z or str(z['parent_physical'].item())!='0d57aa078722ddc8b0f5c5e89859d3dfbf16a02efdbdd091d932ac515743f0ad':
-            raise ValueError('different complete native geometry')
-        exact=np.vectorize(lambda v:Q(float(v)),otypes=[object])(c)
+    if selected is None:
+        with np.load(candidate,allow_pickle=False) as z:
+            c=z['c'];span=int(z['spans']);m=int(z['modes'])
+            if (float(z['basis_rotation_rate'])!=1. or float(z['phase_end'])!=np.pi/3 or
+                str(z['fixed_target_refinement'].item())!='false' or
+                c.shape[1:]!=(span,2*m+1,3) or not np.isfinite(c).all()):
+                raise ValueError('different registered correction field')
+            child=sha256(np.ascontiguousarray(c,dtype='<f8').tobytes()).hexdigest()
+            if 'parent_physical' not in z or str(z['parent_physical'].item())!='0d57aa078722ddc8b0f5c5e89859d3dfbf16a02efdbdd091d932ac515743f0ad':
+                raise ValueError('different complete native geometry')
+            exact=np.vectorize(lambda v:Q(float(v)),otypes=[object])(c)
+    else:
+        exact=selected.controls
+        if selected.rate!=1 or exact.dtype!=object or any(not isinstance(v,Q) for v in exact.flat):
+            raise ValueError('expected an exact prevalidated fixed family')
+        m=(exact.shape[2]-1)//2
+        child=selected.original.definition['full_c_sha256']
     # q=0 and q=1 are the same periodic material point. The six
     # canonical B5 weights there are the exact Eulerian numerators /120.
     radial=sum(w*exact[:,j] for j,w in enumerate([1,26,66,26,1,0]))/120
