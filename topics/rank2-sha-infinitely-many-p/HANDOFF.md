@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-inert-cap-with-whole-regular-injection-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-fixed-inert-all-complement-point-readings-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-fixed-inert-cap-with-whole-regular-injection](results/R1082-preserving-the-old-faithful-group-and-splitting-a-specified-class-after-adjoining-the-fixed-inert-circle.md)：同一固定J/C：可在pure regular L上保整个旧Sha(A_J)单射，却令任指定正类在CL真cap；处方来自t₀真实惯性二槽，full dual finite norm已付。仍缺同一C层所需负dual norm。 正文2965f96292bbd000f7d8fbbb5a90f66eac7affb2；执行端不可用期间依根8/17以Contents小文本发表。
+[original-fixed-inert-all-complement-point-readings](results/R1082-the-same-inert-derivative-is-represented-by-an-integral-point-on-every-complementary-cyclic-graph.md)：同一物理Y的显式Q_a给v_t在CJ全部p个互补图的实际点读数，无须bad。固定t全H张成后，一个F的每个C互补D均杀A_C全z-socle；dual cor只能落z_C^∨倍。 正文675ccfeb7b717dd7198c949c403a817caf85a87c；执行端不可用期间依根8/17以Contents小文本发表。
