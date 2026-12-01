@@ -1,0 +1,158 @@
+{
+  "identity": "R935-H63-a-new-frozen-quartic-width-from-its-complete-cubic-and-the-actual-signed-paths",
+  "polar_degree": 78,
+  "grids": [
+    [
+      14,
+      36,
+      0.369
+    ],
+    [
+      21,
+      40,
+      0.711
+    ],
+    [
+      34,
+      70,
+      0.263
+    ]
+  ],
+  "train_loads": [
+    0,
+    0.26,
+    0.57,
+    0.82,
+    1
+  ],
+  "held_loads": [
+    0,
+    0.076,
+    0.177,
+    0.309,
+    0.416,
+    0.519,
+    0.626,
+    0.739,
+    0.863,
+    0.938,
+    1
+  ],
+  "cuts": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "goal_fraction": 0.3,
+  "macro_margin": 0.002,
+  "active": 18,
+  "peak_weight": 0.68,
+  "curvature_weight": 5,
+  "ball_weight": 6,
+  "ball_margin": 0.00009,
+  "knee": 0.95,
+  "amplitude_weight": 10,
+  "ridge": 0.013,
+  "trust": 0.21,
+  "rounds": 19,
+  "diameter_cells": [
+    20,
+    48
+  ],
+  "seconds": 2600,
+  "reserve": 110,
+  "finalists": 5,
+  "iterations": 17,
+  "levels": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "steps": [
+    1,
+    0.62,
+    0.32,
+    0.15,
+    0.07,
+    0.031
+  ],
+  "parents": {
+    "2": {
+      "metric": "a295233b00b077b2452360af9d3b7779dda9e91d8a12aef3ddca1c567e3412a1",
+      "run": 46580547962,
+      "artifact": 15455330583,
+      "sha256": "d22088d14488b214a6c8419134470fd5cc1292236c3351fe5ab1084e76bd389c"
+    },
+    "3": {
+      "metric": "e122d4843cd0b77b04ca55e38f424fb77ca1f7aa12bff4e0f1dcc7de7479049e",
+      "run": 46582505188,
+      "artifact": 15456035464,
+      "sha256": "5cd71ce42dbee6ac48a630244058d07a4948d39e933de8bc16e5635b5f98a04a"
+    }
+  },
+  "true_twofold_bracket": [
+    "466711501793725039/2305843009213693952",
+    "933423003587450333/4611686018427387904"
+  ],
+  "gap_cells": 128,
+  "widths": [
+    0.62,
+    0.81,
+    0.93,
+    1.08,
+    1.21,
+    1.36,
+    1.5,
+    1.68,
+    1.91,
+    2.2,
+    2.58
+  ],
+  "design_interval": [
+    0.15,
+    4.5
+  ],
+  "initial_loads": [
+    0.7,
+    1,
+    1.16
+  ],
+  "cubic_check": 349,
+  "design_loads": [
+    0,
+    0.47,
+    0.74,
+    1
+  ],
+  "initial_radius_fractions": [
+    "1/10",
+    "21/200",
+    "23/200",
+    "13/100",
+    "3/20"
+  ],
+  "cover_budget": 3000,
+  "cubic_preference": 0.65,
+  "per_branch": 5,
+  "load_trust": 0.14,
+  "latest_twofold": {
+    "run": 46583000896,
+    "artifact": 15456435301,
+    "sha256": "05f463544e16685ba0c26fe5d796363b48ff04b21b78533408481f165904a2cf"
+  }
+}
