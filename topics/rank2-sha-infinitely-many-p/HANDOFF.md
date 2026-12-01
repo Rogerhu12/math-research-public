@@ -36,7 +36,7 @@
 
 固定d=5,685的完整genus Yd及quarter导4d校准均非挠，全部原32标和共同Gaussian Cκ的固定p费用已付，详细条件在[完整旧交接](HANDOFF-before-api-primitive-gaussian-max-cartan-cm-reference-20261201.md)。原split四次Katz式B0Kq=K0UqAq²、Uq真实5/q乘原相位（旧15/(2q)已纠正），bad迫Aq∈X²。固定K0≠0且原BDP/HT两标架完整抵消给vK0−vB0=0；垂直变量可先局部化再降整格恢复全Aq，未给非零。KS原g=1/(tσs)取modp(1,p)槽，任意深可整换低critical(2,1)；共轭J=(3i+j)/4局部−2d7²单位也未付全角收缩。**指定原CM投影/首矩非零仍是主门。** 含137全轴的真实136²剪切表已给无权二矩单位，原γ是同表χ(tt′)槽；有限pair非零尚未回该槽。逐剪切真γ投影仅原槽单位倍，且ord68成分不消；原外标的四Gaussian规范曲线中odd e秩≤1，只有原e2可rank≥2。
 
-新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。同一完整HT母的参考及γ两行已核，c_p=0给参考中心二矩单位；坏条件下真实两属陪集均为单位且同余modpa。指定原Wγ/两陪集之差非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。导28固定ξ的中心L已严格非零，同一有理nrd=q元可把双邻全标记送回GU+；该表示存在性不代原值非零。双q真Weil变换已逐所有z对归一Whittaker：紧模型N与Jacquet N/q恰抵消；原全局marked评值仍欠。移动Gaussian Cartan线已定整格，cη=m/((1−ε)(1−ε⁻¹))；原始对偶读真newvector两端digit差，经典Shimizu像保qN尺度；同双球相对两Cartan的moving平方估值4/φ(p^a)，单幅度2/φ，全局137/∞相位未擅消。真实curve的新旧同余已给每个η本原Cartan形式在max-CM参考包值单位；全目标包modp值恰原导数，仍欠非零。
+新双惰q射线：q惰K/I、pa∥q+1、F=Q√7在qsplit。native FS=F_q·finite（两±1）给whole usual bad⇒完整κq=0；原log/p首矩非零足够。E1 relaxed β与E7负点联合sameq，PT使参考W′单位，完整Coleman二阶=固定单位·WγW′。两star真raw trace角K=A−B/Gauss=A+B−const，全行列迹0使两原二阶仅差负号，保136/双32和Hall不增N分母。实际HT两genus行、c_p=0参考二矩单位均已付，bad下两真实陪集同为单位且同余modpa，指定差Wγ仍欠。diagonal两轨恰多损N=q+1，Norm37可恰损a，不可切Euler消掉。导28ξ中心L≠0和GU+全标传输已付，不能代指定全局评值。双q Weil与归一Whittaker所有z精确匹配；moving Gaussian Cartan整cη=m/((1−ε)(1−ε⁻¹))，primitive newvector端digit差与经典Shimizu尺度qN均保。同双sphere对两Cartan的平方比较估值4/φ，单幅度2/φ；全局137/∞相位未消。完整式与每原始格见[全双惰证明档](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)。
 
 新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。原完整双星的四种p普通方向已全局核为Hσ=E1E2H，Ei整群环单位且二阶只乘增广单位；同Ω/原137双32及两primitive L不变。跨CM型Katz和目标非零仍未付。Gaussian p处可另完全split；同q联合检测E7/E959实际点，完整critical单阵列首矩的固定估值sD−tD已证为0：unbalanced usual Selmer阶p^(2t)，同一整MC及原Coleman给s=t。a>max t时两阵列各X·unit；tame p商不可提前丢弃。每非trivial Gaussianη的实际weight2 Cartan max-K点由原W′单位迫非挠，双normalizer号给有理正向，GZ给L′gη·Lgηχ−7≠0；原136目标点仍读Wγ。
 
@@ -46,8 +46,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-weight-two-cartan-actual-heegner-nontorsion-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-whole-gaussian-ring-field-three-usual-sha-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[weight-two-cartan-actual-heegner-nontorsion](results/R1082-a-nontorsion-weight-two-cartan-heegner-point-in-every-nontrivial-gaussian-component-on-the-same-ring-prime.md)：每非trivial Gaussianη的实际weight2 Cartan点已非挠：原整digit同余+完整Coleman单位给真Jaclog，双normalizer号使点有理正向，GZ给L′gη·Lgηχ−7≠0。136目标仍只等价Wγ。 正文1f52f840b958729cc11607ab64f81e4221bd6512；执行端不可用期间依根8/17以Contents小文本发表。
+[whole-gaussian-ring-field-three-usual-sha](results/R1082-the-entire-gaussian-ring-field-of-the-companion-prime-and-its-three-usual-sha-groups.md)：同Gaussian L/I=m，真实Cartan点+WC/q范数核精确给E1点格(R/N)^2且全usual Sha=0；E7/E959由同q两基点+PT/Jordan点格不增长、全Sha=0。辅助域结论不计主完成。 正文c837fa5adf58f590384c0ce5e8a78ceaf9b4f9b3；执行端不可用期间依根8/17以Contents小文本发表。
