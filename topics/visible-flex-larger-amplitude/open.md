@@ -169,3 +169,7 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 ## Run163：完整双period三维实际输入，立即接原全预算执行
 
 [完整科学合同](computations/run163-periodic-torus-joint-frozen-metric.md)、[参数](computations/run163-periodic-torus-parameters.json)及[完整请求](computations/run163-periodic-torus-request.json)已登记；实际有限位置与π单位heading的共同C² Hermite通过四个真实S变换闭合，三空间分量都放开，仅八材料位置用cardinal投影固定。每个checkpoint携同一knots/P/d/dd/heading/a/k二进制原表；十二D1–3设计后只选一次、冻完整19200初始词与其真Gram，F1–3保持同一个g。原outer96/128/160/160/192/224、Krylov64/96/128/160/192/224、所有holdout/33+33+33+65+17及五整mesh不减。对实际有限初始面用全有理控制包络与八标签给D0上界/材料下界；解析R1267的reach和δE不自动继承。尚未科学启动，不以源码准备冒成功。接独立公共行政首次启动并继续整体非平bank/全连续共同g与管证书。
+
+## Run159：真实缺回执已备完整原父恢复桥
+
+seed01 science rc0，原raw15478290571/941462B/SHA256 9bb659ab8ec02fa2c9f36db5d0aebfeb83b705ed5e940ad60730263c8a3548aa；立即GET404发生在控制回执写入前。三完整行政件发布为独立A2，原S/A1与九worker继续。旧wave结束后其原派发进入exclusive恢复桥：完整核十二ZIP及worker-result、原completion/stop flags，上传真新control再仅派剩余阶段。无raw或不明POST不重新fresh设计；人工首派仅原coordinator完成且实际清单排除既有/模糊successor时。继续等待原完整结果，161仍INACTIVE。

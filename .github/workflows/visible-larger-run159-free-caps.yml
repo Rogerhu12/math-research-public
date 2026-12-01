@@ -1,7 +1,7 @@
-# JSON syntax is a YAML subset; complete original Run159 scientific budget and immutable dependencies.
+# Complete original Run159 science with a first-wave administrative receipt bridge.
 {
   "name": "Run159 complete free-cap static input and genuine marked-portal motion",
-  "run-name": "${{ format('Run159 {0} original {1}', inputs.phase, inputs.root_run || github.run_id) }}",
+  "run-name": "${{ format('Run159 {0} original {1}, actual parent {2}', inputs.phase, inputs.root_run || github.run_id, inputs.parent_run) }}",
   "on": {
     "workflow_dispatch": {
       "inputs": {
@@ -132,14 +132,14 @@
           "name": "Read the actual preceding control-map artifact",
           "id": "control",
           "if": "${{ inputs.parent_run != '' }}",
-          "uses": "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
-          "with": {
-            "name": "${{ format('run159-control-{0}-{1}-{2}', inputs.root_run, inputs.parent_run, inputs.parent_attempt) }}",
-            "path": "control-parent",
-            "github-token": "${{ github.token }}",
-            "repository": "${{ github.repository }}",
-            "run-id": "${{ inputs.parent_run }}"
-          }
+          "working-directory": "scientific",
+          "env": {
+            "RUN159_PARENT_RUN": "${{ inputs.parent_run }}",
+            "RUN159_PARENT_ATTEMPT": "${{ inputs.parent_attempt }}",
+            "RUN159_PARENT_PHASE": "${{ inputs.parent_phase }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run159/run159_after_upload.py fetch-control --out ../control-parent",
+          "shell": "bash"
         },
         {
           "name": "Restore complete actual original parents",
@@ -219,11 +219,12 @@
             "compression-level": 0
           }
         }
-      ]
+      ],
+      "if": "${{ inputs.admin_source_commit == github.sha && inputs.admin_source_commit != 'bab735a6d7d488932ee7488bfeceec4d433ee1fb' && inputs.source_commit == 'bab735a6d7d488932ee7488bfeceec4d433ee1fb' && inputs.root_run == '46596944893' && inputs.parent_run != '' }}"
     },
     "coordinate": {
       "needs": "worker",
-      "if": "${{ always() }}",
+      "if": "${{ always() && inputs.admin_source_commit == github.sha && inputs.admin_source_commit != 'bab735a6d7d488932ee7488bfeceec4d433ee1fb' && inputs.source_commit == 'bab735a6d7d488932ee7488bfeceec4d433ee1fb' && inputs.root_run == '46596944893' && inputs.parent_run != '' }}",
       "runs-on": "ubuntu-latest",
       "timeout-minutes": 60,
       "env": {
@@ -277,24 +278,21 @@
           "name": "Read the actual preceding control-map artifact",
           "id": "control",
           "if": "${{ inputs.parent_run != '' }}",
-          "uses": "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
-          "with": {
-            "name": "${{ format('run159-control-{0}-{1}-{2}', inputs.root_run, inputs.parent_run, inputs.parent_attempt) }}",
-            "path": "control-parent",
-            "github-token": "${{ github.token }}",
-            "repository": "${{ github.repository }}",
-            "run-id": "${{ inputs.parent_run }}"
-          }
+          "working-directory": "scientific",
+          "env": {
+            "RUN159_PARENT_RUN": "${{ inputs.parent_run }}",
+            "RUN159_PARENT_ATTEMPT": "${{ inputs.parent_attempt }}",
+            "RUN159_PARENT_PHASE": "${{ inputs.parent_phase }}"
+          },
+          "run": "python ../administrative/.github/administrative/visible-larger-run159/run159_after_upload.py fetch-control --out ../control-parent",
+          "shell": "bash"
         },
         {
           "name": "Download all actual current-wave receipts",
           "id": "receipts",
-          "uses": "actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093",
-          "with": {
-            "pattern": "${{ format('run159-receipt-{0}-*-{1}-{2}', env.RUN159_ROOT_RUN, github.run_id, github.run_attempt) }}",
-            "path": "receipts",
-            "merge-multiple": false
-          }
+          "working-directory": "scientific",
+          "run": "python ../administrative/.github/administrative/visible-larger-run159/run159_after_upload.py fetch-receipts --out ../receipts",
+          "shell": "bash"
         },
         {
           "name": "Resolve the complete original successor without changing its input",
@@ -330,6 +328,118 @@
           },
           "shell": "bash",
           "run": "python ../administrative/.github/administrative/visible-larger-run159/run159_after_upload.py dispatch-wave --request topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json --config ../administrative/.github/administrative/visible-larger-run159/run159-admin-config.json --out run159-coordinate"
+        },
+        {
+          "name": "Retain actual coordinator diagnostics and dispatch response",
+          "if": "${{ always() && steps.administrative.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run159-administrative-outcome-{0}-{1}-{2}', env.RUN159_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run159-coordinate/",
+            "if-no-files-found": "warn",
+            "compression-level": 6,
+            "retention-days": 90
+          }
+        }
+      ]
+    },
+    "recover_original": {
+      "name": "Reconstruct all twelve authentic original parents and continue once",
+      "if": "${{ inputs.admin_source_commit == 'bab735a6d7d488932ee7488bfeceec4d433ee1fb' && inputs.source_commit == 'bab735a6d7d488932ee7488bfeceec4d433ee1fb' && inputs.root_run == '46596944893' && inputs.parent_run == '46596944893' && inputs.parent_attempt == '1' && inputs.parent_phase == 'design' && (inputs.phase == 'design' || inputs.phase == 'refine') }}",
+      "runs-on": "ubuntu-latest",
+      "timeout-minutes": 90,
+      "env": {
+        "GITHUB_TOKEN": "${{ github.token }}",
+        "RUN159_ADMIN_WORKFLOW_FILE": "${{ github.workspace }}/administrative/.github/workflows/visible-larger-run159-free-caps.yml",
+        "RUN159_ADMIN_CONFIG_FILE": "${{ github.workspace }}/administrative/.github/administrative/visible-larger-run159/run159-admin-config.json",
+        "RUN159_PARENT_RUN": "${{ inputs.parent_run }}",
+        "RUN159_PARENT_ATTEMPT": "${{ inputs.parent_attempt }}",
+        "RUN159_PARENT_PHASE": "${{ inputs.parent_phase }}",
+        "RUN159_SEED": "0",
+        "RUN159_OUTPUT": "${{ github.workspace }}/scientific/run159-coordinate",
+        "RUN159_PHASE": "design",
+        "RUN159_ADMIN_SOURCE_COMMIT": "${{ github.sha }}",
+        "RUN159_INCOMING_ADMIN": "${{ inputs.admin_source_commit }}"
+      },
+      "steps": [
+        {
+          "name": "Check out the immutable complete scientific input",
+          "id": "scientific",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ inputs.source_commit }}",
+            "path": "scientific",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/README.md\n/topics/visible-flex-larger-amplitude/README.md\n/topics/visible-flex-larger-amplitude/HANDOFF.md\n/topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json\n/topics/visible-flex-larger-amplitude/computations/run159-free-cap-parameters.json\n/topics/visible-flex-larger-amplitude/computations/run159-free-cap-joint-frozen-metric.md\n/topics/visible-flex-larger-amplitude/scripts/run159_free_caps/\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py\n/topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_audit.py"
+          }
+        },
+        {
+          "name": "Check out the separately identified administrative executor",
+          "id": "administrative",
+          "uses": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "with": {
+            "ref": "${{ github.sha }}",
+            "path": "administrative",
+            "fetch-depth": 1,
+            "filter": "blob:none",
+            "persist-credentials": false,
+            "sparse-checkout-cone-mode": false,
+            "sparse-checkout": "/.github/administrative/visible-larger-run159/\n/.github/workflows/visible-larger-run159-free-caps.yml"
+          }
+        },
+        {
+          "name": "Select the exact original Python runtime",
+          "id": "python",
+          "uses": "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "with": {
+            "python-version": "3.12.14"
+          }
+        },
+        {
+          "name": "Read every original archive and preserve the original scientific completion flags",
+          "id": "coordinate",
+          "working-directory": "scientific",
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run159/run159_initial_receipt_recovery.py --request topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json --config ../administrative/.github/administrative/visible-larger-run159/run159-admin-config.json --out run159-coordinate"
+        },
+        {
+          "name": "Upload the full actual control map before dispatch",
+          "id": "new_control",
+          "if": "${{ always() && steps.coordinate.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run159-control-{0}-{1}-{2}', env.RUN159_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run159-coordinate/",
+            "if-no-files-found": "error",
+            "retention-days": 90,
+            "compression-level": 6
+          }
+        },
+        {
+          "name": "Dispatch the unchanged remaining phase or full successor",
+          "if": "${{ steps.new_control.outcome == 'success' && steps.new_control.outputs.artifact-id != '' }}",
+          "working-directory": "scientific",
+          "env": {
+            "RUN159_CONTROL_ARTIFACT_ID": "${{ steps.new_control.outputs.artifact-id }}",
+            "RUN159_CONTROL_ARTIFACT_DIGEST": "${{ steps.new_control.outputs.artifact-digest }}"
+          },
+          "shell": "bash",
+          "run": "python ../administrative/.github/administrative/visible-larger-run159/run159_after_upload.py dispatch-wave --request topics/visible-flex-larger-amplitude/computations/run159-free-cap-request.json --config ../administrative/.github/administrative/visible-larger-run159/run159-admin-config.json --out run159-coordinate"
+        },
+        {
+          "name": "Retain actual coordinator diagnostics and dispatch response",
+          "if": "${{ always() && steps.administrative.outcome == 'success' }}",
+          "uses": "actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "with": {
+            "name": "${{ format('run159-administrative-outcome-{0}-{1}-{2}', env.RUN159_ROOT_RUN, github.run_id, github.run_attempt) }}",
+            "path": "scientific/run159-coordinate/",
+            "if-no-files-found": "warn",
+            "compression-level": 6,
+            "retention-days": 90
+          }
         }
       ]
     }
