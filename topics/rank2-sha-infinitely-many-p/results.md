@@ -315,3 +315,5 @@
 已证明：真实单素ℓ theta ordinary模在A=Λ[Δ]上free：fine Δ-cover双H¹消失、cyclic Jordan与trace给整augmentation，Gram和残比−1排ℓ-new。实际q1Δ(v)=1使theta线及商free。BD在固定权1给分离T，商charpoly Q(T)整送theta线，aug Q(t)=固定c_p≠0；原aug0首矩只损v_p(c_p)，不替e_ord或原非零。 [完整证明](results/R1082-an-integral-ordinary-theta-line-operator-with-a-fixed-first-moment-cost-at-the-split-regular-ring-prime.md)。
 
 已证明：固定p/精度/高权后Sℓ=Uℓ²−ε(ℓ)ℓ^{k−2}在bottom ℓ-new真零，整image rank≤2d。全two-jet matrix平方保任意mixed B，image size≤|O/p^b|^{6d}，故固定J给Sℓ²e_ord=T_p^JSℓ²。目标Sℓ≡−2单位；真实系数仍含ℓ⁴p^Jn/ℓ²p^Jn动指标，不能直接fixed-ideal Chebotarev。 [完整证明](results/R1082-a-uniform-finite-ordinary-projection-for-the-first-angular-coefficient-at-the-split-regular-prime.md)。
+
+已证明：原inertℓ四元theta局部φ=1_{a=0,b≠0}Z^{d(b)/2}；全部ℓ²+1真SL2框给全R和hN或ℓZ^{-d/2}+Z^{d/2}。mod(p^a,X²)恰为2(φZ−φ1)。完整circle incidence残kernel仅constant，U平均证首digit脱旧像；非平凡角Smith有ℓ²单位项及恰一ζ−1。保原137/2/p标；无global非零推断。 [完整证明](results/R1082-the-first-angular-coefficient-on-the-full-hermitian-line-circle-incidence-module.md)。
