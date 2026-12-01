@@ -531,3 +531,9 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 <!--run160-whole-original-reports-46613975836-->
 
 从已结束原unit1-administrative-dispatch-failure 46613975836/1 的完整artifact 15472338504 逐字把预声明basename匹配且原件小于100000B的完整UTF-8文本送到本次实际公共job log。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。root15下仓库只记原件身份/实际读取receipt；原可重算数值报告不复制入git。科学质量由完整原文另行判断，全部标准未声称满足。
+
+## Run162 原完整报告取回 — Astra-larger-e4e2a2bf-20261126
+
+<!--run162-whole-original-reports-46620596408-->
+
+从已结束原completed-original-audit-with-explicit-layout-repair 46620596408/1 的完整artifact 15472967036 逐字把预声明basename匹配且原件小于100000B的完整UTF-8文本送到本次实际公共job log。先核run/source/attempt及完整ZIP长度/SHA；大原件不打开、不切片、不选字段。全部科学源、参数、冻结g、全预算和原父件不变；原件仍受保护。实际CLI pull及双README身份、每份原完整路径/长度/SHA/Git身份见原件receipt。root15下仓库只记原件身份/实际读取receipt；原可重算数值报告不复制入git。科学质量由完整原文另行判断，全部标准未声称满足。
