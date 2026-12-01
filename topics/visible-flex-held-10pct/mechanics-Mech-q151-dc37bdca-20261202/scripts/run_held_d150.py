@@ -75,7 +75,8 @@ def mapped_record(shell, state, normalized, c):
     from q151_ritz import forms, T
     row = normalized.copy()
     for key in ('maxDispMm','equatorR2','controlRadialSinMm','controlRadialCosMm'):
-        row[key] *= c
+        if key in row:
+            row[key] *= c
     for key in ('amplitudeReactionN','observableMultiplierN','positiveAmplitudeMultiplierN'):
         if row.get(key) is not None:
             row[key] /= c
@@ -83,6 +84,7 @@ def mapped_record(shell, state, normalized, c):
     # midsurface strain is unchanged; physical curvature strain is kappa/c.
     phase, amp, _ = shell.phase_fields(state[0])
     y = shell.g.y0 + phase + state[1]*amp + shell.basis.apply(state[2:])
+    row['maxDistanceToNaturalMaterialMm'] = float(c*np.max(np.linalg.norm(y[0]-shell.yN[0],axis=-1)))
     a, b, _, _ = forms(y)
     eps = [(v-w)/2 for v,w in zip(a, shell.a)]
     kap = [v-w for v,w in zip(b, shell.b)]
