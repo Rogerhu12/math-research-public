@@ -48,8 +48,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-elliptic-first-lifting-complete-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-transverse-elliptic-full-norm-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-elliptic-first-lifting-complete](results/R1082-the-complete-first-order-lifting-pairing-on-the-elliptic-selmer-group-over-a-least-depth-circle.md)：原最浅J上整个通常椭圆Selmer的一阶提升配对已算全：唯一可能非零项为满块对原负二槽头的F_χ；非零时恰秩2。只判真正二槽提升，不冒充高阶norm。 正文89c99db5e85c5924ee21f7e8954f3b9732b04b18；执行端不可用期间依根8/17以Contents小文本发表。
+[original-transverse-elliptic-full-norm](results/R1082-the-full-transverse-norm-of-the-original-elliptic-selmer-group-at-the-marked-inert-prime.md)：同一J、t且除父深后保满p−1槽时，整个横截椭圆Selmer=R⊕(R/z²)^(d−2)，实际cor=kv_t；普通cor=ku。所有负Sha类有共同严格有限代表。短t精度不足时不援此满块。 正文3e9953935bece0d41fa53f8046996462fd47c364；执行端不可用期间依根8/17以Contents小文本发表。
