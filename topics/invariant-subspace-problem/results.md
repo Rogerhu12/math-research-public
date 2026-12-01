@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4267. 已证明：整p0的4z−3零面ordinary排除，整个(f,z)模型与七个真实pure条件完整双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-entire-curvature-zero-three-quarter-moment-ordinary-exclusion-and-symmetric-seven-source-two-parameter-recovery.md)：两原mean给线性/三次并以固定正整数返1；新付k后八低恢复全部权/Gram/odd，完整同D迹与七pure保整二次、nil、尺度和原全25/27。未称有限或原图空，0数学执行。
+
 - **4265. 已证明：strictsum2准确J0=0的整一次头付款、三个完整原pure源与首一十四次比值核。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-linear-unit-three-pure-original-sources-and-monic-fourteen-weight-core.md)：真实ell1/ell0/ρell全图付逆，A线性恢复；从同D十个trace纠正剩余mean，完整R16/D14/N34与Q/U/E/S普通双向，明列normalized核≤28、加η/δ≤84。原P/28/K/位置/尺度和J0开图保；未执行错误草稿停用，0数学执行。
 
 - **4266. 已证明：整Xi零面的ell两头恢复与七个真实pure源，同一三变量底和有序二次全部普通双向。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-whole-ell-two-head-recovery-and-seven-actual-pure-weight-sources.md)：用旧pi/Z覆盖接Xi/P2/N2，完整六profile费返回同D/F；两节点P/N/mean全六pure与保odd方向的WX给全部七原行，N4仅H4²，旧pi消Z及全部新评价逆费保。未付单头、未称Artin/空性，0数学执行。
