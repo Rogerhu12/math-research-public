@@ -50,8 +50,8 @@ E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-whole-mw-norms-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-original-specified-split-entire-wc-kernel-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[original-specified-split-whole-mw-norms](results/R1082-the-original-mordell-weil-norm-line-on-every-graph-of-a-short-split-circle.md)：同一指定short regular L真实faithful rank1；保持旧首q的非点代表需实际−P/p胶。每图whole point norm恰z^d J_a⊕(pM_K+Z_pP_*)，nonpoint时同一正P可范、负Z不可范，整个WC核p杀。 正文c40615fc2abd4876db7f68ea268d5f10fabe667b；执行端不可用期间依根8/17以Contents小文本发表。
+[original-specified-split-entire-wc-kernel](results/R1082-the-entire-relative-weil-chatelet-kernel-on-the-specified-split-pencil.md)：固定short L对任意原ξ的真实C，whole WC cap(CL)=cap(C)+cap(L)且全usual；同线无额外类、独立两线恰二者。旧完整split fibers正好检测CL→L的whole点norm；图方向局地norm满。 正文f4076f31062df7b46985b6eaa43f27164ee654c0；执行端不可用期间依根8/17以Contents小文本发表。
