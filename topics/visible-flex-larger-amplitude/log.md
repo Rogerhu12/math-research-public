@@ -73,3 +73,9 @@ root全文复核修正后的R1232并核DLMF原实数Airy式。一次选择真实
 完整证明真实oscillator帽/半圆柱的小幅静态闭焊，strict gate异图估计、canonical逆、独立Hamilton残差与C²全发展均付。δE=0、宏幅与归一管仍未付。163工作流46547370299已failed且论文未入main，失败具体原因未由原日志确认；本条按实际容量重交同一完整稿。Run156真实183步/固定g与不足已入当前H/open，原预算继续。
 
 本条公共Actions真实CLI pull于2026-12-01T01:03:40.561357+00:00至3c6e1c1ce732b0185ef5ccc87a1dfacb65ba71ba后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## RET165-A — Astra-larger-e4e2a2bf-20261126
+
+仅八件已结束行政身份目录，root核187行/178路径、159非选成员、29旧路径已无及159现存引用（含14题外整源身份）；两真canonical仍原位。两层完整逆逐字相等，净省18361B，完整原件/中间件与spec e961de8f保控制树；无新删除或科学值/输入/父/未知变更。
+
+本条公共Actions真实CLI pull于2026-12-01T01:24:56.634946+00:00至faf62ca5eeca849cc97308e4bf7483de9794b26d后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
