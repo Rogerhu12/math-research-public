@@ -106,10 +106,20 @@ jobs:
           curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15444785667/zip" -o "$p/parent.zip"
           echo '710fda37a580735d3b7d8934829f3988149192ec4f12b08aa41d9e77b3370622  parent.zip' | (cd "$p" && sha256sum -c -)
           unzip -q "$p/parent.zip" -d "$p"
-      - name: Move each true full-time donor through two measured energy-preserving Galerkin rotations
+      - name: Restore the completed first branch and the exact second physical donor from the actual partial return
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-original-first-completed-energy-orbit"
+          mkdir -p "$p"
+          curl --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15447934258/zip" -o "$p/parent.zip"
+          echo '1ec8c4dd120e8ed4d8d78aed73cf4551911524d54dace03e1487974492fe7f33  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Continue the unfinished second branch on the original weighted gradient design
         timeout-minutes: 265
         run: >-
-          python topics/visible-flex-new-mechanism/scripts/r940b_continue_each_physical_quaternion_return_by_a_global_energy_preserving_angular_velocity.py "$RUNNER_TEMP/r940b-eleven-update-source" "$RUNNER_TEMP/r940b-closed-registered-mean" "$RUNNER_TEMP/r940b-accepted-positive-frames" "$RUNNER_TEMP/r940b-current-joint-endpoints" "$RUNNER_TEMP/r940b-current-spin-positions" "$RUNNER_TEMP/r940b-current-green-positions" "$RUNNER_TEMP/r940b-homogeneous-quaternion-positions" "$RUNNER_TEMP/r940b-unitary-cayley-arcs"
+          python topics/visible-flex-new-mechanism/scripts/r940b_continue_each_physical_quaternion_return_by_a_global_energy_preserving_angular_velocity.py "$RUNNER_TEMP/r940b-eleven-update-source" "$RUNNER_TEMP/r940b-closed-registered-mean" "$RUNNER_TEMP/r940b-accepted-positive-frames" "$RUNNER_TEMP/r940b-current-joint-endpoints" "$RUNNER_TEMP/r940b-current-spin-positions" "$RUNNER_TEMP/r940b-current-green-positions" "$RUNNER_TEMP/r940b-homogeneous-quaternion-positions" "$RUNNER_TEMP/r940b-unitary-cayley-arcs" --partial "$RUNNER_TEMP/r940b-original-first-completed-energy-orbit"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:

@@ -35,7 +35,7 @@ def source(path,name):
     a=next(path.rglob(name));return a,json.loads(a.with_name('summary.json').read_text())
 
 
-def main(donor,mean,positive,joint,rotation,green,previous,out):
+def main(donor,mean,positive,joint,rotation,green,previous,out,partial=None):
     out.mkdir(parents=True,exist_ok=True);store={}
     st=dict(source_run=46551835164,fixed_metric=ID,branches=[],complete=False,whole_reach_verified=False,
             continuous_material_metric_verified=False,material_amplitude_verified=False)
@@ -54,22 +54,45 @@ def main(donor,mean,positive,joint,rotation,green,previous,out):
         with np.load(p,allow_pickle=False) as a:
             d={k:a[k] for k in a.files if k.startswith(('origin_','frame_','accepted_')) or k in (
               'ambient_centres','ambient_widths','coordinate_origin','scale','fit_indices','retained_136_indices')}
-        for k in ('ambient_centres','ambient_widths','coordinate_origin','scale','fit_indices','retained_136_indices'):store[k]=d[k]
+        common=('ambient_centres','ambient_widths','coordinate_origin','scale','fit_indices','retained_136_indices')
+        for k in common:store[k]=d[k]
+        earlier=None
+        if partial is not None:
+            qpath,earlier=source(partial,'two-unitary-exact-position-arcs.npz')
+            if (earlier['complete'] or earlier['source_run']!=46551835164 or earlier['fixed_metric']!=ID
+                or earlier['error']!='ArithmeticError: ill-conditioned measured exact-gradient space'
+                or len(earlier['branches'])!=1 or earlier['branches'][0]['index']!=0
+                or earlier['branches'][0]['new_spatial']!=0 or len(earlier['branches'][0]['full'])!=7
+                or 'held_out' not in earlier['branches'][0] or earlier['exclusive_scientific_ns']!=2886603261346):
+                raise ValueError('the stored result is not the completed first orbit and unfinished second factorization')
+            with np.load(qpath,allow_pickle=False) as saved:
+                for k in common:
+                    if not np.array_equal(saved[k],d[k]):raise ValueError('the original physical fields differ: '+k)
+                for i,rule in enumerate(parent['branches']):
+                    original=d[f'accepted_{i}'] if rule['new_spatial'] else d[f'origin_{i}']
+                    if not np.array_equal(saved[f'origin_{i}'],original) or not np.array_equal(saved[f'frame_{i}'],d[f'frame_{i}']):
+                        raise ValueError('mismatched physical quaternion parent branch '+str(i))
+                store.update({k:saved[k] for k in saved.files})
+            st['branches']=list(earlier['branches'])
+            st.update(inherited_completed_branch=0,continued_partial_run=46561892234,
+                      earlier_exclusive_scientific_ns=earlier['exclusive_scientific_ns'])
+            save()
 
         @measured('B11_remaining_finite_energy_preserving_time_orbits_and_selected_true_geometry')
         def solve():
             f=Fields();world,_=actual(donor);grids=[Samples(world,f,*r[:3]) for r in RULES];extra=Samples(world,f,151,288,.263)
-            D=max(parent['sampled_D'],phase_zero_diameter(extra))
+            D=float(earlier['sampled_D']) if earlier is not None else max(parent['sampled_D'],phase_zero_diameter(extra))
             st.update(sampled_D=D,original_material_partners=parent['original_material_partners'])
             quadrature=MomentProjection(world,d);independent=MomentProjection(world,d,15,47)
             for i,prior in enumerate(parent['branches']):
+                if earlier is not None and i==0:continue
                 nodes=d[f'accepted_{i}'] if prior['new_spatial'] else d[f'origin_{i}'];frame=d[f'frame_{i}']
                 if np.any(nodes[0]) or np.any(frame[0]):raise ValueError('changed material phase-zero state')
                 store[f'origin_{i}']=nodes;store[f'frame_{i}']=frame
                 m=ExactPositions(quadrature,nodes,frame);store[f'lift_{i}']=m.lift;store[f'from0_{i}']=m.from0;store[f'fromq_{i}']=m.fromq
                 controls=m.controls();energy=TrueEnergy(m);zero_generator=Rotor(np.zeros((3*m.m,3*m.m)))
                 zero=Motion(m,zero_generator,zero_generator,0.);b=dict(index=i,measured_scalar_dimension=m.m,whitening_error=m.mean_error,
-                    candidates=[],full=[],new_spatial=0,new_material=0);st['branches'].append(b)
+                    candidates=[],full=[],new_spatial=0,new_material=0,weighted_gradient_factorization=m.gradient_factorization);st['branches'].append(b)
                 cp176=old['branches'][i]['protected_fine']
                 contacts=[carried(grids[0],old['original_material_partners']),[],[],cp176['raw']+cp176['registered']]
                 last=None
@@ -198,4 +221,5 @@ def main(donor,mean,positive,joint,rotation,green,previous,out):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     for k in ('donor','mean','positive','joint','rotation','green','previous','out'):p.add_argument(k,type=Path)
-    a=p.parse_args();main(a.donor,a.mean,a.positive,a.joint,a.rotation,a.green,a.previous,a.out)
+    p.add_argument('--partial',type=Path)
+    a=p.parse_args();main(a.donor,a.mean,a.positive,a.joint,a.rotation,a.green,a.previous,a.out,a.partial)
