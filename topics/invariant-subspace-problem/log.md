@@ -208,3 +208,9 @@
 - P0…5原完整曲线六系数与YC−YC*普通双向；保P5秩一低费而非先商RC。q*与3V皆本p0旧单位，五步逆无新头。真实N3两θ组合1=t(θC−θB)，δ*−δ=+EN/(2DχθB)，所有逆取两实际操作数。YC*经K逆及原第五坐标恢复y*，四Hj回全Veronese和自项、原BC行Rell仍保；CC与A2C费用不删。
 - 每A/每θ的(m,t,x)输入保全七原低余式、四Hj/Rell、P6…15/N4…10、三剩余mean及旧E0/E1、实际G=σγ²/κ=D/δ²、所有旧单位/分离/essential。原κ/u/λ等规范逆运输与nil/∞全保，未声称权底QQ有限/原p0空。literature继续真正高源，stable续C85全部QQ因子原重数，geometry续未付Djet与三原mean首一，冻结输入不重放。
 - 4217记号纠正已实际推main e16ea0fc5c3beebe52e605177175f0be16ff3f02/08:07:07.233526，真pull/read551836d2d89ddf5feb9d6a72a60f8a709e9f60a1/08:07:04.299740，两README无变、题196313675B。私库最近07:30:19成功真pull/readb56647e1ebe53e0f2a44d797b603f8b9793a0868/规则QUEUE准确；08:30前续真pull。普通ISP完成标准仍未达，继续。
+
+2026-12-01 16:21 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4219 canonicalca3968fb298c350ef870089f2fcc5f08dbbf859b，20986B/935/SHAb99e728ea48d9a89e2768a96a0bd4088da393e21d491d396f965b5c093dd7025。root全文读935并独推未商Ev三矩/三次Taylor、Djet=DP²_U(ei,V1)、4Djet²判别式、c3/c2/c1的1/3/5次实际分母、相邻四RNC差、完整Gram/mean自项、star头共同组合、N_H与N自项及无头逆正乘；0程序/import/AST/FIRST。父4216数学b390及最终445257的保留底范围均明确，不借旧冻门。
+- 完整P3/P4/P5用同2Djet只在所声明开图恢复，Ev费用逐阶保。W=K^-1(X,c1,c2,c3,ρ,1)，Gflat=G0+2XH；真实self差4K(W,W)由四RNC全二次回返。三个rest原mean按固定k的1/(4ai s gk²)、−aj/(2ai s²gk gj)组合成完整QX，s=2ab及gj仅本图旧unit，不付μ或单mean头。Nw=ell0+ell1X的norm式完整保ell0=ell1=0；原P/H/四mean及四RNC同X共35行，不能拆系数或取另根。
+- 初始monic X²后的物理商不称自由；相对Artin位置4×2×2=16，整v另纳32仍保xc/xd/w。判别式零用Djet²0与原三条2Djet c，不置Djet0；公共rho_sc³=χ*及实际γω保。Djet20次仅给(46)/(34)替换的保守正乘，后续短除另计实际幂。geometry继续临界层/高H相容，literature继续4218三参数真N5，stable完整C85新源静读完成待proof，原ISP未达完成标准。
+- 4218实际main54659d4281cdb95966526eac021c45a64c4b38f5/08:10:23.524044；一次拒推立即真pull --rebase读a0bf6e13d95290b6954bfd5a736df256df6088c1/08:10:21.688995，两README未变，题196388554B。私库run46605494063/job142497102148，真pull08:16:59.835263→08:17:04.254331/read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b；根ed9da未变、目标QUEUE exact/clean/main全准，未写私库main或其它条目。

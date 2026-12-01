@@ -6,7 +6,7 @@
 
 **普通复可分无限维 Hilbert ISP 未完成。** 完成标准仍只有全体有界算子的非平凡闭不变子空间存在定理，或一个完整反例；排除某个候选、完成子问题或有限维计算都不收尾。
 
-此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-unit311-pzero-unique-YC-P5-4218-8542.md)；省略不算关闭。
+此前全部原条目、来源、失败范围与开放接口保[本次完整快照](notes/2026-12-01-open-before-strictsum2-Djet-P5-mean-Nw-4219-8542.md)；省略不算关闭。
 
 ## 1. R150：完整非 rank-one Bell 非零问题
 
@@ -28,7 +28,7 @@ rank$H=4$ 的非单位局部块长度5、4、3已排；长度2单零的三种单
 
 **四邻严格唯一2+2总和二：** 两块各半权与ΣUi−4m=0专属，完整27原系数/K/尺度/primitive、ρ0三篇更正及L*0/∞/nil全部保。[4174正乘14值加两mixed](results/R150-appendix-essential-four-unit-four-reduced-points-marked-infinity-same-C-P16-positive-pseudodivision-fourteen-pure-values-and-two-mixed-rows.md)不删self/block；4179真第二N列/DM1260左逆、[4181全H四mean](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complete-H-and-four-means-without-auxiliary-C-and-actual-scale-recovery.md)保Hrem11/真实尺度1/四mean共16源及原P/两mixed/raw定义，kerW只split projective。旧源/费用/冻尾保完整快照，幅度三次去重4148；原图未闭。
 
-**4216原strictsum2的未付互补乘积零面有真四CRT、整二次权曲线和实际P1/P2位置恢复；全相容仍开。** [完整551行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-four-component-CRT-and-two-true-P-jets-position-recovery.md)沿[4213偶四次/真实矩/同二次全31](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-even-quartic-true-moments-and-full-P-H-mean-in-one-quadratic.md)：原31个a+tb与Nw非零普通norm保，不能拆系数或称独立/有限。ΘU=DL+JL−4+tDLJL只由实际∏Ui付款，共轭未付；CU=(DL+JL−4)²−4DLJL的整零理想等于∏(Ui/m−2)，全qt/原恢复费保。六对普通comaximal身份给真四分量CRT，全部nil保，不付各fi。选Li=u、同块−u/另块±v，v²=(u−1)²+2，t*=2/[(2u−3)(2u−1)]无额外块号；四Ui/m明确恢复，其余三complement只本分量付款。完整P1三实际K比给ρb恢复，完整P2含qt费用且选中s_i项消，二次头12ai ab旧单位；保整ρ根/判别式零。K逆row4给κ4−ρ κ的全部系数unit，两个primitive四次经固定评价图保全nil与∞支撑。每个Artin保留底u,v,xc,xd,w上两位置/ρ长度≤32，另纳整v则≤64且仍保xc,xd,w，不是全QQ有限或整面空。全部P/H/四mean/实际尺度同点正反，旧JΦ与所有冻尾不重开。续其余真高P及H/mean，Djet尚未付。
+**4219原strictsum2互补各分量的Djet开图有真P3–5恢复、三mean首一二次与同点Nw相容；临界层仍开。** [完整935行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)接4216未付互补∏(Ui/m−2)零面的真四CRT；原Θ只沿∏Ui付款，共轭不付，整v²=(u−1)²+2和原half/qt/fi/尺度费保。未商Ev三矩为1、2+2Ev/r²、4+6Ev/r²；Pjhat=Pj+3Ev·τVj/r²。Djet=Aρ+B/2=DP²_U(ei,V1)，三个2Djet线性头依次恢复κ3/κ、κ2/κ、κ1/κ，只在明示开图使用。剩X=κ0/κ使真实W=K^-1(X,c1,c2,c3,ρ,1)及Gflat=G0+2XH；四RNC条件回同一点，4K(W,W)自项及所有mean二次差保。三个rest mean头Ej(H)=ai(1−2ai)Γj(Γj−2μ)有显式旧单位组合，得到完整首一QX=X²+aX+b。原Nw=ell0+ell1X，未付ell1；(ell0+ell1X)[ell0−ell1(X+a)]+ell1²QX=ell0²−aell0ell1+bell1²保零头厚面，未称右端非零。全27P/H、四mean、四曲线共35行只取同一aF+XbF，不拆系数；实际公共三次/γω保。相对Artin保留底u,v,xc,xd,w的位置≤16，整v另纳则≤32且仍保xc/xd/w，非全图有限。4Djet²=Δρ+4A P2hat，Δρ0整层须保Djet²0和三条2Djet c源，不能设Djet0。旧JΦ和冻尾不重开；续同点临界层/其余高H与mean。
 
 **已关闭JΦ不再研究。** 4187/4189/4193/4196/4198的两厚CRT、真高源、位置/尺度核及全部费用保正文和本次完整快照；4201整排除不依这些历史核，界不迁原四列秩4，成功不播/旧尾不续。
 

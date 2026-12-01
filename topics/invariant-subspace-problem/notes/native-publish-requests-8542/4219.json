@@ -1,0 +1,36 @@
+{
+  "number": 4219,
+  "message": "isp: derive true P3-P5 and joint mean monic position equation on the complement chart (4219)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-strictsum2-Djet-P5-mean-Nw-4219-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-strictsum2-Djet-P5-mean-Nw-4219-8542.md",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4214整m0全原返C85仅必要，续全字段/原8。4218 p0真P0…5唯一第二列与(m,t,x)全相容输入；全七/高P/N/mean/尺度保，4215失败尾冻。4219 strictsum2互补真四CRT各面Djet开图：真P3–5恢复、三mean首一X²、同点Nw一次及全35同行；位置16/含v32只相对xc/xd/w保留底，Δρ0保Djet²0，不称空。旧闭支/冻尾保。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 4214全330唯一39.097692787s/0全原16返C85，成功不播；新全C85静态源码/证明准备，未执行。4215全p0七唯一120.059748824s/−14，仅84低核/首PB gcd23；[回执](notes/2026-12-01-unit311-entire-pzero-full-seven-FIRST-timeout-8542.json)，PC起/目标/Cclear/ordinary尾冻。终端失效API+Actions续；私库08:17:04真read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b/规则QUEUE准。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4216原strictsum2的未付互补乘积零面有真四CRT、整二次权曲线和实际P1/P2位置恢复；全相容仍开。**",
+      "**4219原strictsum2互补各分量的Djet开图有真P3–5恢复、三mean首一二次与同点Nw相容；临界层仍开。** [完整935行纯证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)接4216未付互补∏(Ui/m−2)零面的真四CRT；原Θ只沿∏Ui付款，共轭不付，整v²=(u−1)²+2和原half/qt/fi/尺度费保。未商Ev三矩为1、2+2Ev/r²、4+6Ev/r²；Pjhat=Pj+3Ev·τVj/r²。Djet=Aρ+B/2=DP²_U(ei,V1)，三个2Djet线性头依次恢复κ3/κ、κ2/κ、κ1/κ，只在明示开图使用。剩X=κ0/κ使真实W=K^-1(X,c1,c2,c3,ρ,1)及Gflat=G0+2XH；四RNC条件回同一点，4K(W,W)自项及所有mean二次差保。三个rest mean头Ej(H)=ai(1−2ai)Γj(Γj−2μ)有显式旧单位组合，得到完整首一QX=X²+aX+b。原Nw=ell0+ell1X，未付ell1；(ell0+ell1X)[ell0−ell1(X+a)]+ell1²QX=ell0²−aell0ell1+bell1²保零头厚面，未称右端非零。全27P/H、四mean、四曲线共35行只取同一aF+XbF，不拆系数；实际公共三次/γω保。相对Artin保留底u,v,xc,xd,w的位置≤16，整v另纳则≤32且仍保xc/xd/w，非全图有限。4Djet²=Δρ+4A P2hat，Δρ0整层须保Djet²0和三条2Djet c源，不能设Djet0。旧JΦ和冻尾不重开；续同点临界层/其余高H与mean。"
+    ]
+  ],
+  "indexEntry": "- **严格总和二互补分量的P3–P5、三原mean共同首一二次与同点Nw** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)。完整935行纯证，未商Ev费用、查询恢复、四RNC/自项/全mean差及35同点余行保；首一X²和未付头Nw一次给无头逆普通相容。位置16/含v32仅相对Artin保留底；Δρ0保Djet²0，未称临界层或原图空。",
+  "logLines": [
+    "4219 canonicalca3968fb298c350ef870089f2fcc5f08dbbf859b，20986B/935/SHAb99e728ea48d9a89e2768a96a0bd4088da393e21d491d396f965b5c093dd7025。root全文读935并独推未商Ev三矩/三次Taylor、Djet=DP²_U(ei,V1)、4Djet²判别式、c3/c2/c1的1/3/5次实际分母、相邻四RNC差、完整Gram/mean自项、star头共同组合、N_H与N自项及无头逆正乘；0程序/import/AST/FIRST。父4216数学b390及最终445257的保留底范围均明确，不借旧冻门。",
+    "完整P3/P4/P5用同2Djet只在所声明开图恢复，Ev费用逐阶保。W=K^-1(X,c1,c2,c3,ρ,1)，Gflat=G0+2XH；真实self差4K(W,W)由四RNC全二次回返。三个rest原mean按固定k的1/(4ai s gk²)、−aj/(2ai s²gk gj)组合成完整QX，s=2ab及gj仅本图旧unit，不付μ或单mean头。Nw=ell0+ell1X的norm式完整保ell0=ell1=0；原P/H/四mean及四RNC同X共35行，不能拆系数或取另根。",
+    "初始monic X²后的物理商不称自由；相对Artin位置4×2×2=16，整v另纳32仍保xc/xd/w。判别式零用Djet²0与原三条2Djet c，不置Djet0；公共rho_sc³=χ*及实际γω保。Djet20次仅给(46)/(34)替换的保守正乘，后续短除另计实际幂。geometry继续临界层/高H相容，literature继续4218三参数真N5，stable完整C85新源静读完成待proof，原ISP未达完成标准。",
+    "4218实际main54659d4281cdb95966526eac021c45a64c4b38f5/08:10:23.524044；一次拒推立即真pull --rebase读a0bf6e13d95290b6954bfd5a736df256df6088c1/08:10:21.688995，两README未变，题196388554B。私库run46605494063/job142497102148，真pull08:16:59.835263→08:17:04.254331/read460bbfc8ceaf2fc9bb12673ae06b5e5c5e9ec33b；根ed9da未变、目标QUEUE exact/clean/main全准，未写私库main或其它条目。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md",
+      "blob": "ca3968fb298c350ef870089f2fcc5f08dbbf859b",
+      "sha256": "b99e728ea48d9a89e2768a96a0bd4088da393e21d491d396f965b5c093dd7025"
+    }
+  ]
+}

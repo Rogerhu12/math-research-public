@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **严格总和二互补分量的P3–P5、三原mean共同首一二次与同点Nw** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-P3-P5-three-mean-monic-quadratic-and-same-point-Nw.md)。完整935行纯证，未商Ev费用、查询恢复、四RNC/自项/全mean差及35同点余行保；首一X²和未付头Nw一次给无头逆普通相容。位置16/含v32仅相对Artin保留底；Δρ0保Djet²0，未称临界层或原图空。
+
 - **整个p0的真实P0–P5双向反演、唯一第二活动列和三参数完整相容输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md)。完整873行纯证明，保P5的RC/EΣ和二阶C分量费，固定五步有限反演接两θ原N3，四Veronese/BC/全七低源/剩余高P/N/五mean与物理尺度同点保；含两A、simple∞及全nil，不称权底有限或原图空。4215冻结尾不使用。
 
 - **严格总和二的互补四分量普通CRT、真实P前两jet与两位置相对恢复** — [R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-four-component-CRT-and-two-true-P-jets-position-recovery.md](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-complement-four-component-CRT-and-two-true-P-jets-position-recovery.md)。只实际Θ头付款，未付共轭整零面保四CRT/全nil；每分量保v整二次及全qt/原恢复费，P1/旧unit头P2和两个primitive四次给Artin保留底上≤32，含整v≤64且仍保xc/xd/w。全31/原尺度同点正反，未称整面闭或全位置有限。
