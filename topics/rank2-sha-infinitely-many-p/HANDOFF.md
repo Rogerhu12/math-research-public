@@ -40,6 +40,8 @@
 
 新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。原完整双星的四种p普通方向已全局核为Hσ=E1E2H，Ei整群环单位且二阶只乘增广单位；同Ω/原137双32及两primitive L不变。跨CM型Katz和目标非零仍未付。Gaussian p处可另完全split；同q联合检测E7/E959实际点，完整critical单阵列首矩的固定估值sD−tD已证为0：unbalanced usual Selmer阶p^(2t)，同一整MC及原Coleman给s=t。a>max t时两阵列各X·unit；tame p商不可提前丢弃。每非trivial Gaussianη的实际weight2 Cartan max-K点由原W′单位迫非挠，双normalizer号给有理正向，GZ给L′gη·Lgηχ−7≠0；原136目标点仍读Wγ。同Gaussian圈a=1的真cyclo参考F1=(W−(W*/p)N)unit，原137行可整除为F1·Jq、Jq aug0；每非trivial角给两真实导数比，尚欠其首角与原Wγ的比较/非零。
 
+Gaussian三tuple已整拆原E137与E1、E7η²、E959η²；后两真实relative trace核全usual Sel=0，两q Tamagawa各一格，三aux中心值非零。Castella判据对每η可用，原GKS specialization非零仍欠。
+
 ## E219：较小原扭曲地方
 
 E219:y²=x³−219²x有两真独立有理点，rank≥2。K−23类数3，2/3/73split；E73最大3-class CM负迹已由固定L(E73,1)≠0与L′(E1679,1)≠0付真非挠参考。将3扭曲放在原两descending边；具体完整signed算子及原差的非零继续核。
@@ -50,8 +52,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-e219-two-points-fixed-minus23-reference-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-actual-gaussian-triple-zero-auxiliary-usual-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[e219-two-points-fixed-minus23-reference](results/R1082-two-independent-points-on-E219-and-its-fixed-rank-one-companion.md)：新增固定rank≥2曲线E219，两显式点经完整2下降独立；K−23下E73最大3-class CM迹由Tunnell16/12及Elkies1679真Heegner非零证明非挠，原E219目标仍欠。 正文e7ee7d03e3bce32252043f59aafa7995c8f60e68；执行端不可用期间依根8/17以Contents小文本发表。
+[actual-gaussian-triple-zero-auxiliary-usual](results/R1082-a-gaussian-diagonal-triple-with-the-fixed-rank-two-summand-and-zero-auxiliary-usual-selmer-groups.md)：真Gaussian triple整分为原E137与三aux；后者全usual Sel=0，moving两q各一Tamagawa格，三个真central值已非零。每η均可用Castella rank2判据，但原GKS指定specialization仍待非零。 正文a4284a9158baf17a8dff1d370d32f1c7826aab62；执行端不可用期间依根8/17以Contents小文本发表。
