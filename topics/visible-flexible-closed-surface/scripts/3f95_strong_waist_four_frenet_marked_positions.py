@@ -75,6 +75,10 @@ class Family:
         self.identity=dict(outer=coeff,outer_archive=S.sha(archive) if archive else None,
                            registered_exterior=coeff in registered or coeff=='13b7ec9a',
                            math_source=S.sha(__file__),metric=self.original.metric_id,
+                           exterior_seed_source=S.sha(P.X.C.__file__),space_source=S.sha(P.__file__),
+                           exterior_xyz_source=S.sha(P.X.__file__),basis_source=S.sha(P.X.A.__file__),
+                           reference_source=S.sha(P.X.J.__file__),arc_source=S.sha(P.X.J.Eq.__file__),
+                           roll_source=S.sha(M.R.__file__),geometry_source=S.sha(S.__file__),
                            original_rolled=S.sha(M.__file__),frenet_theorem='6f815d69d2da8a9e1668acd5075895902e820f77',
                            local_radius=['31/10000','99/10000'],total_vertical_chord_change='33/16000000')
         self.physical=S.identity(self.identity)
