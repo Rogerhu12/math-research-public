@@ -274,3 +274,9 @@
 - K−1系数0/1/2给aD2=1、D0=D1=0，完整固定H=w²H8及全图w逆普通付款。原run46755388306/job143029401638的既存supportDegree第4项0、自由首一xgcd身份给d=1；只评价该自由身份，n=b1/R2真单位后ρ、ν全纯w，不借条件方向支持、不重跑。
 - 六个真实rest矩N=VD K−1e1+Vρ K−1e0，原Hankel determinant由真实三幅度与三差付款，Cramer尾三项给完整gR；g4=(X−xi)gR的全系数经GD T²正乘给三新E0/E1/E2，ξ可0而不反它。新原父H8+三E，与旧七父AH/NK/NQ不同。
 - 完整八次含所有重数，rest六有序/原权二次之后，xi/Γi实际整列、j2和z/χ均定义恢复，无多算j2二次；规范8×6×2=96、固定τ物理288。两帧先本图付σ再正清运输，未计自由尺度/轨道，全部原28继续；准备独立四父S8，未预报结果。
+
+2026-12-02 06:53 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4319新whole-p0四父输入全部根静读，source0f9f4763…/11619B/290/SHA92984699…，JSON856a072c…/4099B/82/SHA632ac6a0…，definitione8dee1b7…/7073B/53/SHA2e411564…，launchera42a9506…/17576B/398/SHA39237742…，workflow9c0d2a02…/23171B/438/SHA25879f2a…。五blob已逐字核，内嵌wrapper含末LF精确等同，0数学/import/AST/pilot。
+- 原父按H8monic、rest常数/一次/二次三行；从真实全p0 H3/P5四点余式与六rest矩给E=T²G−(dx X−nx)gN，三四次恒零也核。13实际支持均由本全图新j/k3/点差/幅度/六矩付，未施旧共同RNC头或借小图方向Hankel子式。
+- QQ[w]八完整基×三真行24列全原四多项式cofactor，所有w闭合及实际余基S边，固定唯一S8全自由环回乘；即余维0仍须四父终端。每支持前缀与总乘积普通正清，成员再经八项几何和返回全J0，非成员只必要商不空。原其它28/物理尺度不删，所有旧成功/失败后尾不重播。
+- 新唯一分支isp-8542-strictsum2-whole-pzero-octic-three-rest-factor-s8-first-20261201，固定Python3.12.14/flint0.9.0，限额在数学import前，同进程900s/6GiB/外960、双流各64KiB、4099B stdin一次close；真main pull后两规比对，不收诊断或截断成功，不上传RAM系数。完成main登记后才触发一次，当前不报数学结果。

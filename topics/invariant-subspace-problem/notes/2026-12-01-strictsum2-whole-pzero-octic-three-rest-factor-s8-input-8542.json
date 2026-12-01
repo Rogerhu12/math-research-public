@@ -1,0 +1,82 @@
+{
+  "session": "Astra-ISP-8542378f-20261127",
+  "ai": "AI-assisted GPT-6 Astra Pro",
+  "parameters": {
+    "version": "whole-p-zero-actual-third-query-octic-three-rest-factor-rows-S8-v1",
+    "rawOrder": [
+      "H8monic",
+      "rest-constant",
+      "rest-linear",
+      "rest-quadratic"
+    ],
+    "relativeColumns": 24,
+    "carrierDimension": 8,
+    "power": 8,
+    "target": "whole p=0 rest-factor canonical S^8",
+    "seconds": 900,
+    "memoryBytes": 6442450944,
+    "outerSeconds": 960,
+    "field": "QQ[w] with full octic; only original w^2 removed when manufacturing H8; no division by any physical support in the carrier",
+    "supportOrder": [
+      "w",
+      "bw",
+      "k3",
+      "R2",
+      "VD",
+      "GD",
+      "rest-Hankel-T",
+      "xi-denominator",
+      "actual-i-k",
+      "actual-i-rest-gap",
+      "three-rest-discriminant",
+      "four-position-discriminant",
+      "four-k-values"
+    ],
+    "algorithm": "Form all three genuine free coefficient rows of T^2 G-(dx X-nx)gRestNum and the full H8 before any quotient work. Use 24 columns, all w edges, all actual S edges and signed four-polynomial ordinary free terminal. No Hankel direction minors or EQ source.",
+    "scope": "the entire strict sum-two p=0 normalized physical model; actual H3/P5 requires newly established whole-p0 j and k3 units; the previous common-head target is different"
+  },
+  "proofPins": {
+    "unconditionalOctic": "beb20b623cf636c9ecfa68316d6012b2c6ac3163",
+    "pureFrameOctic": "ca38b408780b88d1c2150f8601476ae7113c3b58",
+    "wholePolar": "9f61705456ad82546418179a8383e220b6dea5bb",
+    "wholeK3": "9ac1ec61c1b81717d69adbaf0f5c5fcea0865e92",
+    "wholeFirstQuery": "45113692fc7ca137c9c7f78bb2a308bba785ef94",
+    "restPencilAndRawScale": "a02e6861c63883f962f72029da60f17d1b73de73",
+    "monicAnd28": "34b024c86cb373e0cbcdb7ea25cc081ae8c879b3",
+    "actualThirdQuery": "a56fa8f4bc463491185bfe721d441c932c3670dd",
+    "freeGcdCode": "33dbe684d79d57186353616c8a275507b216afd8"
+  },
+  "ordinaryRecipes": {
+    "octic": "whole p0 H3/P5 and paid j give four physical position roots of h2-L h3-Hstar k. Monic division by (f k-h4)/(2k3) and actual Vandermonde give aD2=1, D0=D1=0. H/w^2 returns through whole-p0 paid w. Free Euclid aaQ0+bbQ1=1; n-f=aaD0+bbD1; R2-D2=(f-n)Q2. Preserve all recovered rho and primitive frame definition errors.",
+    "rest": "N=VD n_rho contains all six actual rest moments. T=det Hankel(N0..4) paid by three weights and three point differences. Cramer H r=-T(N3,N4,N5). dx=T GD, nx=GD r2-T G3 corresponds to true i. G/GD=(X-xi)gRest by four true jets, with all actual chart inverses. E0,E1,E2 are the three complete remaining coefficient rows times GD T^2. Keep both zero high coefficient identities and all four true parent labels.",
+    "support": "Each of thirteen listed factors has a whole-p0 witness from the physical quartic, true rest cubic, nodes, true Gi/k Gamma, original K and raw supports. Check every prefix quotient and final realprod=hm*quotient+S. No support inversion in free ring. On membership substitute paid Ssharp and eight-term geometric sum to return 1 to actual p0.",
+    "extent": "Only this full p=0 strict-complement chart. Preserve the other original P/H/four means, all K, original 28 remainders, physical eta^3=chi and tau. An ordinary nonmembership does not prove a physical point."
+  },
+  "source": {
+    "blob": "0f9f4763a950ef475c4f482776904a6f4a909c82",
+    "sha256": "9298469934d9bab5ac747fa205ff6d449d77a4ea954181e61effa550e9f0b94f",
+    "bytes": 11619,
+    "newlines": 290
+  },
+  "transport": {
+    "branch": "isp-8542-strictsum2-whole-pzero-octic-three-rest-factor-s8-first-20261201",
+    "stdinRequired": true,
+    "exactBytes": true
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "pythonFlint": "0.9.0",
+    "noProbe": true
+  },
+  "payload": {
+    "stdoutMaximumBytes": 65536,
+    "coefficients": "RAM exact four signed polynomials and verified free equality hashes, no coefficient payload artifact"
+  },
+  "state": {
+    "registered": false,
+    "mathematics": 0,
+    "imports": 0,
+    "ast": 0,
+    "pilot": 0
+  }
+}
