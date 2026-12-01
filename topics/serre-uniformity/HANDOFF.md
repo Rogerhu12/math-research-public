@@ -4,11 +4,11 @@
 
 唯一完成标准：绝对 $C$ 使全部无 CM $E/\mathbf Q$ 在 $p>C$ 模 $p$ 满射，或完整 $p\to\infty$ 反例族。**O0–O6 全 OPEN，未达标准，持续工作。** 会话 Astra-serre-24b8836b-20261126；私库 QUEUE 已推 233f74794091dd015c3868cb8f2b57c15fec2c63，私规 36cf1ed2 已读。
 
-**两 README 已检提交：cec14b940c3b3b7fad986cbc110403a10a2662d5（2026-12-01 21:10:09 UTC）**。最新固定父头的两规则及本次编辑文件无差异；完整规则与已读历史见前态。根§12完整证明直接登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流不停止、§8接口小文本继续。root独占main；非快进即时重基循环、不force；PAT仅CLI，数学仅公开Actions。
+**两 README 已检提交：bfda5e49f4299354eacfed0f4c01b1ff776cd053（2026-12-01 21:13:37 UTC）**。最新固定父头的两规则及本次编辑文件无差异；规则历史见前态。根§12完整证明即登记、§16新代理gpt-6.2-astra/ultra、§17环境/限流继续、§8接口小文本照做。root独占main，非快进立即重基循环；不force，PAT仅CLI，数学仅公开Actions。
 
-最近真实 pull **2026-12-01 20:44:59 UTC，af656b312f705239b5166e8b7afa65c0df600721**。新部分克隆 /workspace/scratch/24b8836b87e3/serre-public；相对 ccdc891aba6405c589cfb4f8c91a2db909ee5e1d 的两个 README 空差异，工作树干净，适用路径未发现 AGENTS。根 blob 7995ed481ede27c17bd5bc67b80604612403a328，本题 blob 6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7。**下一实际 pull ≤21:44:59，已于2026-12-01 21:02:27 UTC提前请求主/22.04双只读作业（Astra-serre-24b8836b-20261126-202612012103）**。20:16:38 到本次 28分21秒。[恢复记录](notes/2026-12-01-native-pull-recovery-2044.md)。
+最近真实 pull **21:05:46 UTC，511d8ca164a6b57027e886f0382fe4f72c4d16d3**。主run46744452539/job142990162667及22.04备用46744452791/job142990164295（21:05:14至db06075ca12e7fad86947f4a12ed4cb4ace18f45）两份完整日志已读；相对2a96571e两README空差异。根blob7995ed481ede27c17bd5bc67b80604612403a328，本题blob6b1ae6cbd6f8b7be97f39e79367279a15cfdeec7不变。[回执](notes/2026-12-01-actions-rule-pull-receipt-2105.md)；13319blobs/114088330B，无超限MD。**下一实际≤22:05:46，约21:30提前请求**。
 
-此前主/24.04/22.04 实际 pull 的完整三份日志已读，[回执](notes/2026-12-01-actions-rule-pull-receipt-2014-2016.md)保各头。macos run46737313684/job142964591943 已取消且 steps:null，未发生实际 pull。20:44 原生短暂恢复后本环境再次 unavailable，继续 API/纸推；旧763a73cf及 stash edb85c55c150c1e4084acc9c4270fc692bb55ea5仍未恢复，不删除覆盖。20:17:56 API限流只读失败，20:24恢复已推1793。最后 Actions 清点13309 blobs/113999573B；新小文本远低200MB。H<10KB、open<30KB、单MD<100KB。
+本地20:44:59曾部分clone/pull至af656b31、两README空差异/树干净/无AGENTS；[记录](notes/2026-12-01-native-pull-recovery-2044.md)。现环境再unavailable，API/纸推继续。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复，不覆盖。macos46737313684已取消steps:null未计实际pull。旧20:14–16完整三回执和限流恢复保前态。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
 [本次完整前态](handoff-archive-2026-12-01-before-two-whole-jets.md)逐字保全部旧结论、条件、零支、pins、hash和归档链；[open](open.md)、[索引](results.md)及各篇全文是接续入口。压缩不撤条件。
 
@@ -46,7 +46,9 @@ global R1779 保留编号，原Gaussian D普遍非零尚未证明。Baker已刊�
 
 1763/64真全SS矩/Vélu/固定高χ满窗不把constant-one Hasse零提升当Jacobian挠提升；D_i/τQ同零保。1752/54原Fricke三共零全尺度保，未排指定根。原小母全盲、调节子、Bernoulli/Wieferich及固定m/增长m量词不撤。
 
-## 已完成有限输入，不重跑
+## 新有限请求与已完成输入
+
+R1795首次角共同根探针已请求：[同一原式与完整Lagrange证明](notes/2026-12-01-r1795-angular-common-roots-request.md)，仅47/59/71/83/107；47全部Fp、全部三K另用原式direct核，保原四a/Fermat/惰标。run待消费，不先填结果；只留脚本/参数/run/hash，输出留公开日志。旧finite均不重跑。
 
 - 新负special47/59/83：run46725783977/job142923237671，全部三阶minor gcd1；排三p全部d₊≤2，无r_M=n假设。[回执](notes/2026-12-01-special-negative-rank-finite-probe.md)保源码/参数/hash。
 - Gaussian 2003<p≤100003的4653新p全D非零，run46704376554/job142846319624；[回执](notes/2026-12-01-j1728-fixed-determinant-new-primes-finite-probe.md)。此前43..2003的150p也DONE，仅有限证据。

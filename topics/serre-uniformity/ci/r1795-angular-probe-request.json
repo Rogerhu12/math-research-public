@@ -1,0 +1,22 @@
+{
+  "request_id": "Astra-serre-24b8836b-20261126-r1795-angular-20261201",
+  "primes": [
+    47,
+    59,
+    71,
+    83,
+    107
+  ],
+  "direct_primes": [
+    47
+  ],
+  "source_result": "R1795-original-Mordell-division-virtual-units-and-simultaneous-angular-residue-obstructions",
+  "fixed_original_a": {
+    "19": 8,
+    "43": 80,
+    "67": 440,
+    "163": 53360
+  },
+  "scope": "New angular common-root input only. Full F_p roots and fixed integer a; direct R1795 (6) for all a at p=47.",
+  "storage": "Keep script, parameters, run ID and hashes; reproducible output stays in public Actions logs and is not committed."
+}

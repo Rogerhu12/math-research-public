@@ -1,0 +1,61 @@
+name: Serre R1795 actual angular common roots
+"on":
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/serre-r1795-angular-common-roots.yml"
+      - "topics/serre-uniformity/ci/r1795-angular-probe-request.json"
+      - "topics/serre-uniformity/probes/r1795_angular_common_roots.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: serre-r1795-angular-common-roots
+  cancel-in-progress: false
+jobs:
+  actual-angular-probe:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - name: Pin source and compute the new five-prime inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          SERRE_ANGULAR_DIR="$RUNNER_TEMP/serre-r1795-angular"
+          export SERRE_ANGULAR_DIR
+          git -c maintenance.auto=false clone --filter=blob:none --sparse --depth=1 --no-checkout https://github.com/Rogerhu12/math-research-public.git "$SERRE_ANGULAR_DIR"
+          git -C "$SERRE_ANGULAR_DIR" sparse-checkout set --no-cone '/topics/serre-uniformity/probes/r1795_angular_common_roots.py' '/topics/serre-uniformity/ci/r1795-angular-probe-request.json'
+          git -C "$SERRE_ANGULAR_DIR" fetch --filter=blob:none --depth=1 --quiet origin "$GITHUB_SHA"
+          git -C "$SERRE_ANGULAR_DIR" checkout --detach --quiet "$GITHUB_SHA"
+          cd "$SERRE_ANGULAR_DIR"
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, pathlib, subprocess, sys
+          root = pathlib.Path(".")
+          script = root / "topics/serre-uniformity/probes/r1795_angular_common_roots.py"
+          request_path = root / "topics/serre-uniformity/ci/r1795-angular-probe-request.json"
+          request = json.loads(request_path.read_text())
+          identity = {
+              "kind": "serre_r1795_source", "head": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+              "run_id": os.environ["GITHUB_RUN_ID"], "job": os.environ["GITHUB_JOB"],
+              "script_sha256": hashlib.sha256(script.read_bytes()).hexdigest(),
+              "request_sha256": hashlib.sha256(request_path.read_bytes()).hexdigest(),
+              "request": request
+          }
+          assert identity["head"] == os.environ["GITHUB_SHA"]
+          print("SERRE_R1795_SOURCE " + json.dumps(identity, sort_keys=True), flush=True)
+          args = [sys.executable, "-u", str(script), "--primes", *map(str, request["primes"]),
+                  "--direct-primes", *map(str, request["direct_primes"])]
+          process = subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+          sys.stdout.write(process.stdout.decode())
+          sys.stdout.flush()
+          outcome = {
+              "kind": "serre_r1795_outcome", "exit_code": process.returncode,
+              "output_sha256": hashlib.sha256(process.stdout).hexdigest(),
+              "output_bytes": len(process.stdout),
+              "utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
+              "run_id": os.environ["GITHUB_RUN_ID"], "head": identity["head"]
+          }
+          print("SERRE_R1795_OUTCOME " + json.dumps(outcome, sort_keys=True), flush=True)
+          if process.returncode:
+              raise SystemExit(process.returncode)
+          PY
