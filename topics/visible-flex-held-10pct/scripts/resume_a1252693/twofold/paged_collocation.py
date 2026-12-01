@@ -101,18 +101,26 @@ class BlockRows:
         return result
 
 
-def install(root, record, parent_sha, tolerance):
+def install(root, record, parent_sha, tolerance, *, one_factor_at_a_time=False):
     import f6curve_domain_newton as domain
     old_prepare, old_factor, old_newton = _bvp.prepare_sys, domain.splu, _bvp.solve_newton
     root = Path(root)
     root.mkdir(exist_ok=True, parents=True)
+    previous_temp = None
 
     def prepare(n, m, k, fun, bc, fun_jac, bc_jac, x, h):
         def residual(y, p):
             return _bvp.collocation_fun(fun, y, p, x, h)
 
         def jac(y, p, y_middle, f, f_middle, bc0):
+            nonlocal previous_temp
+            if previous_temp is not None:
+                # The domain Newton driver requests a fresh matrix only after its
+                # previous factor has completed every directional and merit solve.
+                previous_temp.cleanup()
             block = BlockRows(n, m, k, root)
+            if one_factor_at_a_time:
+                previous_temp = block.temp
             block.build(x, h, y, p, y_middle, fun_jac, bc_jac)
             return block
 
@@ -151,5 +159,7 @@ def install(root, record, parent_sha, tolerance):
 
     def restore():
         _bvp.prepare_sys, domain.splu, _bvp.solve_newton = old_prepare, old_factor, old_newton
+        if previous_temp is not None:
+            previous_temp.cleanup()
 
     return restore
