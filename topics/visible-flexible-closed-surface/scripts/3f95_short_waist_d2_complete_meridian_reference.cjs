@@ -69,7 +69,7 @@ function metric(j,x,early,P,average){
  const w=sqrt(e),wt=div(times(outer?1:-1,er),w),gt=times(outer?2:-2,gr);
  return {w,wt,g,gt,gqq:div(sub(times(2,grr),div(mul(gt,wt),w)),sqr(w))};
 }
-function table(end,steps=2048){
+function table(end,steps=2048,correlated=false){
  if(!(end>.5&&end<=.56&&Number.isSafeInteger(steps)&&steps>=64))throw Error('unsupported meridian domain or panel count');
  const result=[[],[],[]];let q=zero,P=one,B=one,fl=zero;
  for(const [j,l,r,first] of [[3,zero,sub(one,d),false],[3,sub(one,d),one,true],
@@ -78,6 +78,7 @@ function table(end,steps=2048){
    for(let i=1;i<=steps;i++){
      const b=add(l,mul(F(i,steps),sub(r,l))),x=hull(a,b),h=sub(b,a);
      let PS=P,BS=B;
+     const oldP=P,oldB=B;
      if(j===5){
        const ar=parts(x,first).A,fr=parts(b,first).F,lambda=div(fl,fr);
        if(ar[0]<0n||h[0]<=0n||lambda[1]>=S)throw Error('uncertified Volterra panel');
@@ -88,11 +89,21 @@ function table(end,steps=2048){
        B=add(mul(lambda,B),mul(sub(one,lambda),hull(P,next)));
        P=next;fl=fr;
      }
-     const m=metric(j,x,first,PS,BS),qn=add(q,mul(h,m.w));
-     result[j-3].push({x,h,q,qn,...m});q=qn;a=b;
+     const m=metric(j,x,first,PS,BS);let increment=mul(h,m.w);
+     if(correlated){
+       const wa=metric(j,a,first,oldP,oldB).w,wb=metric(j,b,first,P,B).w;
+       // The linear term in w' integrates to zero in the trapezoidal
+       // error. The derivative oscillation gives h^2 * osc(w') / 8.
+       const rr=div(mul(sqr(h),[0n,m.wt[1]-m.wt[0]]),F(8)),trap=mul(div(h,F(2)),add(wa,wb)),
+          lo=trap[0]-rr[1],hi=trap[1]+rr[1];
+       increment=[increment[0]>lo?increment[0]:lo,increment[1]<hi?increment[1]:hi];
+       if(increment[0]>increment[1])throw Error('disjoint arclength enclosures');
+     }
+     const qn=add(q,increment);
+     result[j-3].push({x,h,a,q,qn,...m});q=qn;a=b;
    }
  }
- return {cells:result,Q:q};
+ return {cells:result,Q:q,correlated};
 }
 function asNumber(a){
  const b=new DataView(new ArrayBuffer(8));
@@ -107,7 +118,15 @@ function lookup(tab,j,t0,t1) {
     if(cells[m].x[1]<q[0])lo=m+1;else hi=m;} return lo;}
  const a=edge(l);let f=cells[a];const base=f.q,end0=f.qn;let qn=end0,w=f.w,wt=f.wt,g=f.g,gt=f.gt,gqq=f.gqq,m=a;
  while(m+1<cells.length&&cells[m+1].x[0]<=r[1]){f=cells[++m];qn=f.qn;w=trim(w,f.w);wt=trim(wt,f.wt);g=trim(g,f.g);gt=trim(gt,f.gt);gqq=trim(gqq,f.gqq);}
- return Object.fromEntries(Object.entries({q:hull(base,qn),Q:tab.Q,w,wt,g,gt,gqq}).map(([k,v])=>[k,asNumber(v)]));
+ let qr=hull(base,qn);
+ if(tab.correlated){
+   const left=cells[a],right=cells[m],dl=sub(l,left.a),dr=sub(r,right.a);
+   const low=add(left.q,mul([dl[0]>0n?dl[0]:0n,dl[1]>0n?dl[1]:0n],left.w))[0],
+    high=add(right.q,mul([dr[0]>0n?dr[0]:0n,dr[1]>0n?dr[1]:0n],right.w))[1];
+   qr=[low>qr[0]?low:qr[0],high<qr[1]?high:qr[1]];
+   if(qr[0]>qr[1])throw Error('empty cumulative arclength interval');
+ }
+ return Object.fromEntries(Object.entries({q:qr,Q:tab.Q,w,wt,g,gt,gqq}).map(([k,v])=>[k,asNumber(v)]));
 }
 module.exports={table,lookup,asNumber};
 if(require.main===module){const a=table(.5564285714285715,Number(process.argv[2]||2048));
