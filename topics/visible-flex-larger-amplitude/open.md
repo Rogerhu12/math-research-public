@@ -85,3 +85,5 @@ Run94仅已自然返回的派生报告依根15退役；完整原源/参数/失�
 Run142仅已自然返回的派生报告依根15退役；完整原源/参数/失败结论与whole原/现Git恢复均保，活父及未知不动。[完整恢复说明](notes/2026-12-01-run84-run94-run142-completed-report-retirement.md)。
 
 R1297：两实际rim trace共同接触平面与移动ruling足点，归一Darboux全近态weighted Fredholm/真tame逆，三真实观察独立；同一固定材料域、C²位置/三Gram、真q SE3与全±.316法管，小相位外标距离下降。没有用截断傅里叶替代函数条件，完整mixed及横返/宏幅仍欠。 [全证](results/R1297-joining-two-fixed-positive-shoulders-through-a-whole-flat-band-with-moving-rulings.md)。
+
+R1298：真实高度方程的全状态散度微分、整mixed symmetric-positive黏性L²解、正端真实Dirichlet与负端无额外边值，完整normal/angular prolongation和固定损失全graded逆已证明。由一整函数正端数据得到同一G整走廊高度；当前只为developing immersion，角返回/实际world焊接不是本条结论。 [全证](results/R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md)。

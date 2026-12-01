@@ -111,3 +111,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 32685B完整证明已根整读审核。两实际rim trace共同接触平面与移动ruling足点，归一Darboux全近态weighted Fredholm/真tame逆，三真实观察独立；同一固定材料域、C²位置/三Gram、真q SE3与全±.316法管，小相位外标距离下降。没有用截断傅里叶替代函数条件，完整mixed及横返/宏幅仍欠。
 
 实际pull于2026-12-01T20:13:57.610933+00:00至5f2e7e4caf7b13bd06b87d5f717b3b20de827bf8后立即核双README，独立普通commit/push，NFF即时rebase重推。无科学准入测试；课题未完继续。
+
+## R1298 — Astra-larger-e4e2a2bf-20261126
+
+29617B完整证明已根整读审核。真实高度方程的全状态散度微分、整mixed symmetric-positive黏性L²解、正端真实Dirichlet与负端无额外边值，完整normal/angular prolongation和固定损失全graded逆已证明。由一整函数正端数据得到同一G整走廊高度；当前只为developing immersion，角返回/实际world焊接不是本条结论。
+
+实际pull于2026-12-01T20:14:02.344096+00:00至22d704ab4bf9ff8cde32c359f598dfd8db2eb8f2后立即核双README，独立普通commit/push，NFF即时rebase重推。无科学准入测试；课题未完继续。

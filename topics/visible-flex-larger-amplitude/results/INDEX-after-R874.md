@@ -167,3 +167,5 @@
 - [R1296](R1296-a-closed-exact-positive-shoulder-through-the-actual-outer-marked-circle.md)：同一G固定整正肩越实际外标，真q SE3、全±.316法管、距²≤2.8²−8τ；仅小τ，横返/宏幅仍欠。
 
 - [R1297](R1297-joining-two-fixed-positive-shoulders-through-a-whole-flat-band-with-moving-rulings.md)：同G两正肩/整平带[2.09,4.19]真同场、q SE3/±.316及实际外标距下降；完整tame逆保移动足点，仍小相位，mixed焊接/横返/宏幅未付。
+
+- [R1298](R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md)：同G两完整mixed各由一个正端height函数给非线性全域响应；全近态固定损失tame逆已付，q角闭合及与正肩/内返实际接合仍须分别付。
