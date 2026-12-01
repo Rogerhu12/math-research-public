@@ -1,5 +1,7 @@
 # 结论索引
 
+- **真whole两槽原函数与同号Lucas高尾**：[R1794](results/R1794-original-whole-lift-two-surviving-jets-and-doubled-Lucas-upper-tail.md)原r_M=n,d₊2的非零有理首根上，真实whole平移使物理Z全部非临界读数只余末五槽中的两槽，保固定critical、正p补及参考同步。固定负高带有L=A=A′=0且U≠0的真输入；同一完整G★的首次Lucas回返和upper同号，给G≤d+(9/4)K̄c̄_H𝒫_d−2K̄C_high w₀^(2k)U。左侧实际low仍可能补偿，未排指定根。
+
 - **同一Frey曲线的合模标记与完整Mordell完幂指数界**：[R1793](results/R1793-original-composite-Frey-marking-and-maximal-Mordell-denominator-power.md)在原四Mordell列定义完整指数m_u=gcd v_ℓB_u，同一F_r的所有大素幂标记可CRT合并。保留H_p>δlogm的真实射线商，核指数≥m^{3/8}；固定域的Zaman本原二次型界与大H格计数筛去全部scalar条件，再用无序素理想乘积/复格比较得log rad B_r≫log²m_r/log(2+logm_r)。故任意指标u、r=P⁺(u)有m_u≪_d r²loglog(3r)/log²(3r)。ERS小素有限性使全常数不宣有效；不将不同F合模，m=p,r=p仍未排。
 
 - **原三CM弱Cartier全前驱及完整whole低位的必要极阶**：[R1792](results/R1792-original-negative-period-weak-Cartier-preimages-and-necessary-whole-pole-order.md)原正到负A_C在指定三CM有极的n+1维弱空间满射，唯一核由真Jacobi两端槽给定；L、Abel、导数和完整高尾U均有同标度显式前驱。Gauss负轴平坦性与Q[y,z,…]/(yz−1)有限证书给全几何y≠0统一接触界。r_M=n,d₊2若真共同下一位存在，含正p补/物理Z/临界的完整low任一延拓、在该限定空间的每个前驱皆有三点极≥3(k−C)。未给实际low更小上界，未据必要界排根。
