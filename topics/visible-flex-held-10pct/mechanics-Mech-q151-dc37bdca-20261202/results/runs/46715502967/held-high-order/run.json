@@ -1,0 +1,17 @@
+{
+  "run_id": "46715502967",
+  "job": "held-high-order",
+  "source_sha": "aea054046006848468fbb1e70c2246b5cb61cb1f",
+  "hashes": {
+    "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe.json": "6a982fb356eae0553b3fd930fe46873767d81a493142e5b0e8081c45f02da4b3",
+    "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-90.npz": "936305a483c4a202f69b9414789f5758b2c7befd82e9c49feb55e2865be70714",
+    "heldPathPositive-extra-s56-u160-k64-m16-w0.05-centralEven-fullLobe.json": "9711793be74f1af6e285a2ac3c7150a50a7c7b0982fbd4dd3ea94d8facd0dea1",
+    "held_G2.json": "4f54aba4c1d262ed730390d5718f50496484b7cafa431fe00b6ba91053a991d1",
+    "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-0.npz": "219b3ee919c0d46031d5c9050e97028990ce5f48b3ef587a1ae3c36e8ef4e10c",
+    "heldPathPositive-extra-s40-u128-k48-m14-w0.05-centralEven-fullLobe-forward-45.npz": "23d03696be92ca927296a6b94e4f1d15c108e99485c41607bb92e1df8adc2bc8",
+    "held_G4.json": "6bdfe90ce63f354f6d329dc5d39cf244d1e424b6195acaae827fb5463d20408a",
+    "heldPathPositive-extra-s56-u160-k64-m16-w0.05-centralEven-fullLobe-forward-45.npz": "efae5257f1bdd209da40875f110f8a036feb98b2b9a8fafa6ad3b487d61e5aa2",
+    "heldPathPositive-extra-s56-u160-k64-m16-w0.05-centralEven-fullLobe-forward-90.npz": "58a28c64931aff288a021685b5856222a79a877fdc06e244e08b06f0396bc655"
+  },
+  "note": "Inspect optimizer convergence and completed case records; job completion is not convergence."
+}
