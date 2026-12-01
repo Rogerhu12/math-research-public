@@ -15,7 +15,7 @@ const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
 const mul=(v,t)=>v.map(x=>x*t);
 const sub=(a,b)=>a.map((x,i)=>x-b[i]);
 const cross=(u,v)=>u.map((_,i)=>u[(i+1)%3]*v[(i+2)%3]-u[(i+2)%3]*v[(i+1)%3]);
-function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative) {
+function run(field,controls,NX,NU,ANG,R,M,STEPS,existing,faceMargin,analyticDerivative,previous=null) {
  const rows=[],targ=[];
  
 for(const [j,n,end] of [[3,NX,1],[4,Math.ceil(NX/4),1],[5,NX,.5564285714285715]]){
@@ -37,7 +37,7 @@ function spl(x) {const t=Math.abs(x);if(t<=1)return[2/3-t*t+t**3/2,-2*x+1.5*x*t,
 for(const r of rows){const br=[];for(let i=0;i<nr;i++){const [b,bs,bss]=spl(R*r.q/Q-(i+2));if(b||bs||bss)br.push([i,b,bs*R/Q,bss*(R/Q)**2]);}
  for(let k=0;k<NU;k++){const u=2*Math.PI*(k+ANG)/NU,x=r.q/Q,phi=mapper.evaluate(x,u),d=phi[0],a=phi[1],XX=d[1],XY=d[2]*Q,YX=a[1]/Q,YY=a[2],den=XX*YY-YX*XY,f=fOf(d[0]*Q),iv=[YY/den,-XY/(den*f),-YX/den,XX/(den*f)];
  const az=[];for(let ax=0;ax<3;ax++)for(let m=(ax===1?1:0);m<=M;m++){const c=Math.cos(m*u),s=Math.sin(m*u),v=ax===1?s:c,du=ax===1?m*c:-m*s;az.push([ax,v,du,-m*m*v]);}
- const S={j:r.j,t:r.t,q:r.q,u,iv,br,az};sites.push(S);base.push(r.X[k]);}}
+ const S={j:r.j,t:r.t,q:r.q,u,iv,br,az};sites.push(S);if(previous){const old=positionSix(r.q,u,Q,previous.radial_spans,previous.angular_order,previous.coefficients).flat();base.push(r.X[k].map((v,id)=>v+old[id]));}else base.push(r.X[k]);}}
 function delta(c){return sites.map(s=>{const x=new Float64Array(18);for(let [i,b,h,g] of s.br)for(let z=0;z<nc;z++){const a=c[i*nc+z];if(a===0)continue;const [n,ca,cp,cpp]=s.az[z];x[n]+=a*b*ca;x[3+n]+=a*h*ca;x[6+n]+=a*b*cp;x[9+n]+=a*g*ca;x[12+n]+=a*h*cp;x[15+n]+=a*b*cpp;}return x;});}
 function ev(X,D,al,cuts,Kcap=1/.3833){let G=0,K=0,Dm=0,flat=-1e50,at=[],gcomp=[0,0,0],bins=new Map();
  for(let i=0;i<X.length;i++){const s=sites[i],xt=X[i],y=D?xt.map((v,j)=>v+al*D[i][j]):xt;
