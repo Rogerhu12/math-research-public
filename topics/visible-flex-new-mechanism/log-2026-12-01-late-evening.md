@@ -188,3 +188,14 @@ finite_angle_ultra唯一完整核四件及Graft/short/906面必要接口通过�
 根唯一完整核两新核和Plan精确小差，另核graded Fourier078d59af的component/cartesian/dfield及旧Fifth。Plan只增末参数channels=None与合法模式子集，旧调用逐字原全模式；fixed从缓存逐份核H80/H85/H96/H99/H101 on.push.paths只本身WF/唯一request，公共script仅sparse-checkout出现，因此不触发旧科学。
 
 新W仅k8/U仅k13给true最高模式forcing，圆柱Xi=S·high+low、Nu=S·high−low及h的全部极权与数学Hr/HM一致；weighted_mean有理m_n与尾m0e，平方ell用有向square保依赖。原5成功键加6奇逆，共11（非尝试行数）；严格T0与原B,D/σ/profile/source/closingfee保证同场。原五reg解出q0,q2,q3,q4、两个奇差交，旧ell/q²和homogeneous/q²与新值交，再把同q⁴项复用两轴；全相下界按已证H104同号1/异号3。暂未获得新的符号或零点，配置待三自然官方回执。
+
+
+## 2026-12-01 — H106真3/13双Jacobi首场与混合三阶五次方程
+
+<!-- reviewed-publication-key: r935-two-genuine-jacobi-modes-and-the-mixed-cubic-quintic-equation -->
+
+根全文独核d3f9d48c，并独立重推各应力归一/角权/消式/静态收缩。真实V经L^-T、Darboux旋转经L/detL，物理cofactor两模共1/detL，而原各k meridian report因子不同，必须分别撤去后才是同一梯度。二阶12偶通道集合2/4/6/8/10/12/14/16/18/24/26/28正确；四速度与两个P的角权仅容许三模平方项及DRe(q²w³vbar)，D与σ独立。
+
+Dq²wv非零时相锁v=rx exp(3iα)，真四投影等价P=P′=0；五次多项式系数逐项核，B=0、纯模、Dq²=0与0<s<σ²分别保留。真双根由两旧同radius/T0 bordered逆的受控域转移以及二维有理C、加权最大范数自映射+严格收缩给，不能借原正λ13盒。末polar stress公式各S幂/交叉系数与sincos²积分核正确。此仅四核投影条件；文中明确还须剩余三阶harmonic范围才有W3，α的偶然四次自由不授物理全阶旋转对称，未宣新双根或有限族已存在。
+
+发前新增§4为3c40bde2，原d3f9全文前缀完全不改。根先独立给充分准则并由作者复核写入，根再只读增量：a0>0,a2<0、s0=−a0/a2∈(0,σ²)、[0,s0]上b,c>0与D≠0时，P关于x严格凸/统一coercive；m(s)=minP凹，m(0)>0而m(s0)<0，唯一零的B(x*)=m′<0、Jac=B Pxx<0，x*号反D。b,c仿射只需端点有向符号，实际新double材料尚未证这些值。
