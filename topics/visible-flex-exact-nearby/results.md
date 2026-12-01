@@ -528,3 +528,5 @@
 - [真实高自然投影下的完整密度余项与低普通输入泄漏](results/R307-high-natural-projection-of-the-true-density-error-and-low-ordinary-inputs.md)：在真正高自然投影上把R293密度差压至3.2e−7；真角条带排清普通k≤945804对该高尾的泄漏。R306的631轴只需另收490个，128/256/490个新排序原普通轴后整2548∞费用低于.062537/.031670/.018912。
 
 - [Receive the 32 complete physical positive graph corrections on four natural inputs](results/R308-all-32-physical-positive-graph-errors-and-four-natural-right-directions.md)：R288的32个真实正图列各自到R235切全收，原四自然方向joint<99.671；保97:100后全余28项joint<.011549、每mean<.005917。
+
+- [The genuine negative root subtraction on every original high input](results/R266-propagated-physical-root-subtraction-on-the-complete-old-high-input.md)：原R229旧Ḡ/T1024全右链上，四真Ai列有符号负传播全3073格并R258自然≥101尾；完整−P_FhG真左高<.036665751、raw<.096400503、各mean<.008728361、归一反向低投影<.084446841。

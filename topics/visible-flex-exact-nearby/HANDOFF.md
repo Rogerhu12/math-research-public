@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 17:12:34 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 17:16:16 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至该提交完整H](https://github.com/Rogerhu12/math-research-public/blob/1ea90b7b8fd3204e18d4bc25afb9a7fafd0b0e7e/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至5ae8acdeab47d01e07a9fafd72f946c4974eac9d（每次CLI推前均已实际pull--rebase）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至5ae8acdeab47d01e07a9fafd72f946c4974eac9d（每次CLI推前均已实际pull--rebase）；私库16:21 actual pull/read-diff已核至b347f4f3141cc6590e4e1587043d0ab546562876，无变；17:14接口再读a1a5ec13e38c309b75d71896daedd8881a164f21的README同blob ed9da425aff9f33396e31bb43abfdf086c20f3f7、QUEUE认领仍在（不冒实际pull）；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53至14:50所有失联/满盘/旧GPR停止和原SHA恢复细账保上方不可变H。旧过期GPR没有完整认证，.217843只diagnostic；notes/astra-fa7bea82-physical-stopped-carrier-recovery.md全范围/源/日志继续有效，现沿真实输运估计推进。
 两克隆启用sparse-index以缩小索引；公开pack现持久.git目录并depth512恢复；私仓已换持久shallow/sparse clone（原14:22克隆保math-research-before-shallow-1505），新源Python禁pyc；已公开重复草稿移至workspace/research-drafts-archived保原文，正式proof和代码均在库。工作输入在workspace的waist-input、positive-input、physical-input；代码只在本topic/notes/astra-fa7bea82-{waist,positive,physical}-*，正式结论在results/R*.md；可重算载体均不入库。
@@ -42,11 +42,13 @@ geometry43584188751/26仅在同η0 wholecore+caps C0≤1e−4、|δν|≤1e−5�
 
 - 此前R288未付的正侧全部径向源和两端已按原stable/Robin完成；全量宽上界属有限秩，负c³²/其余自然方向/原高度一次和全腰逆保留。
 
+- R266完整269根窗+2804严格格，8192点四真kernel接全128危险旧k。仅付−P_FhG，R292 joined含其负项时不重收；R281的T97/GΓ归一另由R312处理。两腿其它root/body/正反馈、完整闭面仍待。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
 R276在新split域重付全部scalar/Gram/high频/compactness与真根-谷-外门，已到同一正侧unforced t1；R282接真实根参数。旧R151/159/224/244/268各自scope保历史，不把新存在性当固定Γ的闭C²族或单值图。
-完整CG、连续残差费用、自然有限秩border与Gevrey尾逐条登记；未登记输出不能提前闭门。R258真signed低根已登记；R266原四列负传播、原输入尾和全物理匹配继续。
+完整CG、连续残差费用、自然有限秩border与Gevrey尾逐条登记；未登记输出不能提前闭门。R258真signed低根已登记；R266原四列负传播3073格与旧全右尾完整登记。R312新GΓ另单收；全物理匹配、R292 signed joined继续。
 
 物理全域分段必须保留：ra=.2381968742994，rc=.2383930596021344；R245只[rc,r*]，中间67格[ra,rc]未付；外域[0,ra]整free源/非局部/mean、ra真cut跳、2549原seam及腰端各付。根完整差=e_PC⁺−P_FhG+hΔ；CG selected正平方→负WPL是独立耦合，不能只收negative ordinary。
 新的P_FhG费用主要集中natural97..99；可作为有符号有限秩列及完整原R后的行进入border，不能简单把normalized输入前三频删掉，natural Ai→stable转换亦不能偷同于R200 stable32。
@@ -55,7 +57,7 @@ R276在新split域重付全部scalar/Gram/high频/compactness与真根-谷-外�
 
 negative full46639875865/1（event0639cf560d47834e54e9c3f6bfe5107896f09d78）48job/16并发，覆盖余2931×128、排除142已有/pilot；positive full46647515267/1（event12479506d591ce4ef08139a7d710cd668818a088）93job/177组，覆盖余213948列格。源/CUTS/385态不变，任务每25分钟pull核规则。
 17:09实际重读48/93全job页：负44success/4running，正82success/9running/2queued。16:17新增39原完整日志（root10负、positive29正）已全部原字节/SHA持久接回，R311接完整76job；新成功任务另作接收，旧成功科学不重跑。所有stream/terminal/identity与准入齐才消费；原pilot/逐片记录保历史。
-R266完整3073格及全部旧right接收已成，R312新GΓ独立收费全稿亦成，均有原字节/SHA/Git blob待逐条登记。R292另一joined目标1350+52格持久，失联只续缺失。R304/305/306/307/308全稿已Git blobs；R309新有限Hermite、R310四强正列、R311全76接收、R314新低lift继续。17:08实际exec重试仍不可用，API逐差/提交继续，恢复须两仓actual pull。
+R266完整3073格及全部旧right接收已单独登记，R312新GΓ独立收费全稿已SHA备份待随即登记。R292另一joined目标1350+52格持久，失联只续缺失。R300/304/305/306/307/308均已独立提交完整证明/源/参数；R309新有限Hermite、R310四强正列、R311全76接收、R314新低lift继续。17:12实际exec重试仍不可用，API逐差/提交继续，恢复须两仓actual pull。
 
 ## 其余路线
 
@@ -74,4 +76,5 @@ R266完整3073格及全部旧right接收已成，R312新GΓ独立收费全稿亦
 
 
 
-<!-- astra-api-read --> 接口逐差已核至8f2bf995c8554f3d4194642daac7b4a7e2dc0369；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
+
+<!-- astra-api-read --> 接口逐差已核至fc48a5fb4cbae90f4ad8ca930871540906b20fc3；两README/本题无并发修改。最后实际CLI读点保上文，离线期间不冒pull。
