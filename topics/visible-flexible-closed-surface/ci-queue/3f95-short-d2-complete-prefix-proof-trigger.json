@@ -1,7 +1,10 @@
 {
-  "mode": "R445 literal field and two earlier finite ancestors; three checked STL frames",
-  "source": "36394c6f63b77d90e0baf1a702139fd9b841430f",
-  "workflow": "5df85c154564b27be803da3adeb2c6df38eed4b4",
-  "previous_cover": 46581764259,
-  "expected_field": "f6d0bf19c409a461fbdebc2b199744a053acc02fa35ea12fde07ae835733e19d"
+  "stage": "exact-f6d0-hermite-physical-coorientation",
+  "science": "69bce937b6d1eb523fef50c67b87e124be1e9c56",
+  "workflow": "d447796c6af3e81dc1877ee50097f492721b8884",
+  "parent": "f6d0bf19c409a461fbdebc2b199744a053acc02fa35ea12fde07ae835733e19d",
+  "prior_gram_cover_repeated": false,
+  "old_ascii_facet_check": true,
+  "requested_new_nonlinear_steps": 8,
+  "own_point_and_complete_cover": true
 }
