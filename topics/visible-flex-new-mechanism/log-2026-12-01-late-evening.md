@@ -567,3 +567,10 @@ finalfive 5ba2b65e9ce481f0fe4492d5142c8e818ac22fce由finite_angle_restore完成�
 <!-- reviewed-publication-key: r940b1-positive-spatial-matrix-paths-on-the-two-actual-rational-endpoint-bodies -->
 
 三件4375ec5d8d7d9cc7297c440a0a452bba75b9bcb7已由terminal_bvp_restore唯一全文+依赖审查通过；root全文读最终WF13官档、原g链及最新自然真父15541932464/387437B/02b4cce3…对应run46739532659，新任务不重跑该旧3237758771524ns。空间正定矩阵直接改真实XYZ，Loewner切、Sylvester正性、五结点quintic路径保持所有真实材料标签；两端有理控PA的真实值与浮乘误差完整扣除再证材/像/fullD。四网真实测量和旧独宽分别保留；改进字段的父三网与新四网范围显式区分，不用它声称同观测域的严格下降。没有本次科学数值返回。
+
+
+## 2026-12-01 — 整转真11后真1联合改形与十四个完整图
+
+<!-- reviewed-publication-key: r938-one-actual-joint-rolling-change-and-fourteen-retained-maps -->
+
+root已独读note全文、原job142972394748在21:18:26.229的最终JSON和官方artifact：run46739492763/head01fb77ae3755fb95549b655f9f3e8a811cb1cbc6，官15539578467/95953B/sha2563c7d961136ba0034cae0e6b15043ba064f415d4f227656d1e7410f3c0b87bc25。新2529241724339ns与旧真11费2423467085094、九矩费2112901398682分别保。1/90/15，新增3图使11→14，完整maps26b1b7895e1014ecb7453261a1fd88ff30c2b9dae5bd8bae940d15dfadc9117c。三峰前后真实下降但仍未达；Gram最坏时从.846改为.93。旧90拒账不是此次90试，终端严格移0、D上3/5及原严材/像精确分数真实保留。

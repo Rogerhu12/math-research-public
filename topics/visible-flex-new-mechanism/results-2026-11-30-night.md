@@ -574,3 +574,5 @@
 - [H113各自真参考初端与原八次缺失谐模](results/R935-three-separate-reference-endpoints-for-the-actual-mixed-octic-rays.md)：真三射线、小至大载、同g保F0及有向短载像证的新入口。
 
 - [B1两实际实体上的正定空间矩阵路径](scripts/r940b_fit_real_time_dependent_spatial_stretches_on_both_returned_B1_images_at_the_fixed_material.py)：原g、实际四网和两端精确误差回扣。
+
+- [整转十四图的真1联合改形](notes/2026-12-01-r938-one-joint-change-of-the-fourteen-map-rolling-sphere.md)：1/90/15、完整两幅保留、全g与厚仍未达。
