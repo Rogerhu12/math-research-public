@@ -504,3 +504,10 @@ triangles为空、patch_strength0，positive_width_initial_patch_selected/physic
 <!-- reviewed-publication-key: r940b1-exact-initial-rational-all-time-metric-and-reach-certificates -->
 
 完整证明直接写results，未开展新科学数值计算。finite_angle_ultra已作唯一独立全文审查原65bcdb；root在最终7bf1bb9仅落实三条明确改正：h⁴属于平方测试、严格裕量有限终止明确假设全时嵌入、稠密性用Y减整个当前父模型。无需第二次完整门禁。近对所有四方向图和远对全ordered charts保留，对每个真实时间统一测试；法球推injectivity和reach、全初直径有界且可细分，长弦对fullO(3)材/未标记像分别给下界。固定初控、空间复制所有时控、齐次(wP,w)升阶精确保父和g0。有限终止只在真实严格裕量存在时成立，预算失败为未决，不宣称已构造合格有限等距族。
+
+
+## 2026-12-01 — H106精确双模母线上三个严格混合一阶射线
+
+<!-- reviewed-publication-key: r935-three-strictly-certified-projected-rays-at-the-exact-double-root -->
+
+原run46736333906/head45d6e0f62120b3f1c20c37bb383cc519c7781bf0，selectjob142961103274成功；官15537688429（199890B，sha2567e4c40500ad2e77038cda38aa2c75a5340d6fcee0eeb1f0dfa114a5f2126fa78），新1591161247252ns。root已读全文note、原literal的三轮strict_double_meridian_root/positive_ground真、12even逆proved、实际七系数和三个B非零/resultant异号区间，并核官方artifact；此前代码全文已审不重复。三真根各s>0且在角幅允许内，不是同一个g上的三个运动。P=P_x=0与反射给选定3/13四投影零；尚不能据此断言所有未选odd可逆或全三阶解存在。正根全局极小用已发更宽判据，负根仍是合法投影驻点。没有迁入H109不同极井面的reach=.298。
