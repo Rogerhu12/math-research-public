@@ -16,7 +16,7 @@ class Metric:
         self.coeff=T.Coeff(path,arc)
         C.exact_at(self.coeff.arc)
         ks=self.coeff.ks
-        self.n=2*max(4,max(ks))+7
+        self.n=2*max(4,int(max(ks)))+7
         self.table=C.table(self.n,ks)
         self.cos=C.trig(self.n,3,True);self.sin=C.trig(self.n,3,False)
         with np.load(path,allow_pickle=False) as z:
@@ -41,12 +41,12 @@ class Metric:
         Gpp=2*C.mean(S.norm2(M)-S.dot(A,D))
         K=(Ep*Gp/E+Gp.square()/G-2*Gpp)/(4*E*G)
         W=1-Gp.square()/(4*E*G)
-        return W,K,Gp
+        return W,K,Gp,G
 
     def certify(self,upper,rad,depth):
         edges=sorted({Q(i,rad) for i in range(rad+1)}|{S.d,Q(1,10),Q(1,4),Q(1,2),Q(3,4)})
         rows=list(zip(edges,edges[1:]))
-        history=[];paid=Q(0);lower=None;negative=None;certified=[]
+        history=[];paid=Q(0);lower=None;negative=None;rotational_curvature=0.
         for level in range(depth+1):
             unpaid=[]
             for early in (True,False):
@@ -54,8 +54,8 @@ class Metric:
                 for k in range(0,len(batch),8):
                     sub=batch[k:k+8]
                     mid=[((a+b)/2,(a+b)/2) for a,b in sub]
-                    wc,kc,gpc=self.evaluate(upper,mid)
-                    wi,ki,gpi=self.evaluate(upper,sub)
+                    wc,kc,gpc,gc=self.evaluate(upper,mid)
+                    wi,ki,gpi,gg=self.evaluate(upper,sub)
                     # F=G^1/2, s=meridian arclength. For W=1-F_s^2,
                     # W_v=G_v*K. This uses the full material target.
                     h=S.rows([C.rat((b-a)/2) for a,b in sub])
@@ -68,7 +68,9 @@ class Metric:
                             paid+=b-a
                         elif lo>0:
                             paid+=b-a;lower=lo if lower is None else min(lower,lo)
-                            certified.append((a,b,lo))
+                            root=I(lo,hi).sqrt();f=gg[i,0].sqrt()
+                            bound=max(float((root/f).h),float((ki[i,0]*f/root).h))
+                            rotational_curvature=max(rotational_curvature,bound)
                         else:
                             if kc.l[i,0]>0 and wc.h[i,0]<0 and negative is None:
                                 negative=dict(v=str(mid[i][0]),K=[float(kc.l[i,0]),float(kc.h[i,0])],W=[float(wc.l[i,0]),float(wc.h[i,0])])
@@ -78,7 +80,7 @@ class Metric:
             if not unpaid or negative is not None:break
             rows=[(a,c) for l,h in unpaid for a,c in ((l,(l+h)/2),((l+h)/2,h))]
         return dict(upper_sheet=upper,whole=not unpaid,positive_curvature_with_negative_discriminant=negative,
-                    lower_W_on_covered_positive_K=lower,history=history)
+                    lower_W_on_covered_positive_K=lower,absolute_rotational_principal_curvature_on_those_rows=rotational_curvature,history=history)
 
 def main():
     p=argparse.ArgumentParser()
