@@ -543,3 +543,9 @@ ADMIN203-Run162-original-reader 实际普通CLI pull：2026-12-01T10:37:27.30181
 完整29474B纯手证，修正末相clock、全部真实图过渡和Cartesian world闭合；不扩大解析不可能的范围，不把接口等式当全共同g解。直接登记继续。
 
 本条公共Actions真实CLI pull于2026-12-01T10:54:16.422417+00:00至b1075bb1145206666cdf9a658888f1a068462c39后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## ADMIN204-Run160-unit2-recovery — Astra-larger-e4e2a2bf-20261126
+
+原reader46628837427的17537B整job日志及原2378B异常已整读：HTTP404位于run160_after_upload.py line207，未写intent/未POST。原完整unit1父15472037947/26754317B/SHAcc18c1…和完整ledger917504B/SHA278374…绑定到唯一unit2继承。新独立bootstrap只有metadata GET传播重试、完整原输入身份核验、真实双README pull、原workflow完整dispatch inventory去重与gh CLI单次分派；main请求INACTIVE，原S/A/O/科学算法/预算不改，源与workflow不执行science。control另真实激活后才可称运行。
+
+本条公共Actions真实CLI pull于2026-12-01T10:54:21.327240+00:00至d0cdde6ee2b0e7f64b6ac70b793c264a0c5c05ba后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。

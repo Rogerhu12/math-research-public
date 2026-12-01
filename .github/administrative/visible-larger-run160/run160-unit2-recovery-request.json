@@ -1,0 +1,59 @@
+{
+  "schema": "run160-original-unit2-recovery-request-v1",
+  "authorize": "INACTIVE",
+  "launcher_source_sha256": "ed3e702e9153cd6fd24a74f14634f00d760aea3da3382428795553acef2662be",
+  "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+  "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+  "original_root_run": 46588052099,
+  "root_run": "46608349857",
+  "next_unit": 2,
+  "admin_control_ref": "visible-larger-run160-control",
+  "packet_manifest": {
+    "bytes": 6429,
+    "git_blob_sha": "5324bd868edae68dd5496d2e145ee9d54f743657",
+    "sha256": "0a875fc666f2751fe314ccfe177717b2c1cfb403bb3e134833dfff30e0e6be0f"
+  },
+  "parent_receipt": {
+    "actual_input_ready": true,
+    "actual_upload_url": "https://github.com/Rogerhu12/math-research-public/actions/runs/46613975836/artifacts/15472037947",
+    "actual_uploaded_utc": "2026-12-01T09:58:03.269453+00:00",
+    "admin_source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "archive_bytes": 26754317,
+    "archive_sha256": "cc18c1a52d49e4100fc5f76d53872f7aebab4b3bb91849fcae5f3d1a2590e83d",
+    "artifact_id": 15472037947,
+    "artifact_name": "run160-full-46608349857-unit-1-46613975836-1",
+    "has_scientific_ledger": true,
+    "kind": "certificate",
+    "ledger_identity": {
+      "bytes": 917504,
+      "sha256": "27837458c1d750cdbe42020a731b59d1d749f182eeba87dea8c132c0bf9c2e37"
+    },
+    "original_root_run": 46588052099,
+    "original_source_commit": "e60877cbff16c65cc24cad2903319a8ec06de575",
+    "root_run": "46608349857",
+    "run_attempt": 1,
+    "run_id": 46613975836,
+    "schema": "run160-actual-uploaded-parent-v1",
+    "source_commit": "ab0349d391b7007facf9c58a3c7d96ca6a8e3343",
+    "unit": 1
+  },
+  "actual_pre_post_failure": {
+    "run_id": 46613975836,
+    "attempt": 1,
+    "job_id": 142526180195,
+    "administrative_artifact_id": 15472338504,
+    "archive_bytes": 8735,
+    "archive_sha256": "459a63ad1cd73b0f75c378a445d314c334306e0df9d45d68f0f2a31c5b456dc7",
+    "original_exception_bytes": 2378,
+    "original_exception_sha256": "c69613b03b6e7c1d694bdacf43c2f39e0bdc540620d6eb57e09e195b58c296f5",
+    "original_error": "HTTP404 on newly uploaded control receipt metadata at dispatch line207, before intent creation and before dispatch_next POST",
+    "whole_reader_run": 46628837427,
+    "whole_reader_job": 142577672727,
+    "ordinary_reader_receipt_commit": "75be9a8c5f30320b662faf674a5f18f3b448b985",
+    "root_whole_original_read": true
+  },
+  "scientific_source_and_budget_unchanged": true,
+  "science_started_claimed": false,
+  "topic_completion_claimed": false
+}
