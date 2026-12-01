@@ -370,3 +370,5 @@
 - R935 [真实轴向六次消元及中体必要厚度](results/R935-the-eighth-degree-selection-equation-on-the-elliptic-cubic-curve.md)：新完整证明；有限八次与一般相位的限制保留。
 
 - R940B11 [同材弦区间与两奇偶分散材料载荷](results/R940B11-material-chord-intervals-and-distributed-loads-on-the-initial-metric.md)：完整必要界及有限样本严格幅证结构。
+
+- R938 [共材五十向三百试零保留](notes/2026-12-01-r938-fifty-registered-and-physical-directions-from-the-unchanged-three-change-sphere.md)：真实两份费用、原实体和独立严格障碍保留。
