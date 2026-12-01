@@ -14,7 +14,7 @@
 
 根17在04:59真实pull后已读并执行；此前两库真pull/逐条终端发表的全回执保留[完整执行档](HANDOFF-before-api-complete-two-coordinate-ek-low-critical-test-20261201.md)。本地完整保留旧/workspace/scratch/0b097461a16b/rank2-work-20261130-2008，盘满后复制至/tmp/rank2-work-20261201-0708；两库仍blob:none/单main/cone+sparse-index。未推138对象需保留，但其同文已在main，恢复时从最新main隔离checkout避免重复重放。
 
-10:01:31原生仍无可用执行环境；10:01:48全账户扫描23未完jobs、无读取错误，未追加CI。最近真实两库pull在下节。小时拉取受执行端与容量双阻，按根8/17依Contents仅发表小文本，API不冒充pull/rebase；每条正文与H/open/results/log/index都独立写回main，四README API哈希及QUEUE持续复核。环境或容量恢复即补真双pull与终端推送；不停止数学工作。
+10:11:51原生短暂恢复，仅核旧两库clean且占648MB、workspace满而/tmp可用；建立隔离目录前transport断开，10:16:04又无执行端，尚无新成功pull。10:01:48全账户23未完jobs，未追加CI。最近真实两库pull在下节。小时拉取受执行端与容量双阻，按根8/17依Contents仅发表小文本，API不冒充pull/rebase；每条正文与H/open/results/log/index都独立写回main，四README API哈希及QUEUE持续复核。环境或容量恢复即补真双pull与终端推送；不停止数学工作。
 
 ## 最后成功真实拉取
 
@@ -34,9 +34,11 @@
 
 旧inert/H′四次角、全2/7/137/∞局部测试、单固定l嵌入及level32四分之一整核均已付，但原Π周期/指定identity仍欠；[完整此前证明链](HANDOFF-before-api-true-two-neighbor-whittaker-scale-20261201.md)逐字保全部条件与档链，不重做。
 
-固定d=5,685完整genus Yd均c+非挠（6/816原32标）；quarter adelic等式给全导子4d的2[i]Yd，12/1632标全保且c−。两种校准本地log皆非零，可保持原上νΛ/α_H并将下根变号；下νχ5仍cuspidal。真实5处test及共同标量已由两测试校准付固定p费用；非零校准不替原137首矩。原split另有单一H四次Katz全角精确式B0Kq=K0UqAq²，Uq=(5/q)乘真实Fricke/Artin单位（固定惰5质量已勘正，旧15/(2q)不再用）；原γ父属零及两删q Euler消净范数项。另原split壳真Gaussian共轭J=(3i+j)/4的四次角首项−2d7²可joint取单位，完整两新轴及其他所有角仍保，未付全角收缩。usual bad迫Aq∈X²O[C]，故B0Kq模(pa,X³)零。另已证真实固定K0≠0；raw周期、A⊗OF及2/7次isogeny全核，中心二矩归一后与原首矩平方同余pa，费用c_p=vK0−vB0现已核为0（除固定有限坏p）：原BDP/HT完整Γ与π幂及两CM标架逐项抵消。垂直变量另给精确pa倍范数余项；固定Pr的μ=0已核，可先局部化选平方根再回整格，完整恢复所有原角系数模pa，但不提供所需q非零。KS母原边界g=1/(tσs)，modp精确(1,p) Mellin槽；任意b可整有限Fourier换真低critical(2,1)输入，该全q槽非零仍欠。**主门仍是指定完整Gq的真实CM投影/原首矩非零**，不以generic、局部、变角色值或平方替代。
+固定d=5,685的完整genus Yd及quarter导4d校准均非挠，全部原32标和共同Gaussian Cκ的固定p费用已付，详细条件在[完整旧交接](HANDOFF-before-api-primitive-gaussian-max-cartan-cm-reference-20261201.md)。原split四次Katz式B0Kq=K0UqAq²、Uq真实5/q乘原相位（旧15/(2q)已纠正），bad迫Aq∈X²。固定K0≠0且原BDP/HT两标架完整抵消给vK0−vB0=0；垂直变量可先局部化再降整格恢复全Aq，未给非零。KS原g=1/(tσs)取modp(1,p)槽，任意深可整换低critical(2,1)；共轭J=(3i+j)/4局部−2d7²单位也未付全角收缩。**指定原CM投影/首矩非零仍是主门。**
 
 新双惰q射线：q在K、I皆惰，pa∥q+1，F=Q√7在q分裂。这里用真Kolyvagin类，局部H¹非零；原生有限–奇异公式sing=F_q finite给两向±1，已证whole usual bad迫完整κq=0，故原log/p首矩非零足够。E1 rank0 relaxed β与E7负点联合选sameq，PT已迫原参考log/p导数W′为单位；完整Coleman二阶为固定单位×WγW′，保原a及全136/两32。完整双端raw trace已证：d(y)=d(a)−d(b)，原二阶=−Σd(a)d(b)B(g_a,g_b)，全行列Hecke迹0，无新增q+1分母。同一完整HT母的参考及γ两行已核，c_p=0给参考中心二矩单位；坏条件下真实两属陪集均为单位且同余modpa。指定原Wγ/两陪集之差非零仍欠。整diagonal两轨贡献必额外q+1；Norm37点可证明恰损a，不能靠切Euler消除，须读原非diagonal。原identity已无损转置K角→Gaussian角（负号）；full Gaussian输入系数为∂⁻¹F2,η⁻¹^[p] modpe，原137/两32不改，SS实际全局值仍欠。导28固定ξ的中心L已严格非零，同一有理nrd=q元可把双邻全标记送回GU+；该表示存在性不代原值非零。双q真Weil变换已逐所有z对归一Whittaker：紧模型N与Jacquet N/q恰抵消；原全局marked评值仍欠。移动Gaussian Cartan线已定整格，cη=m/((1−ε)(1−ε⁻¹))；原始对偶读真newvector两端digit差，经典Shimizu像保qN尺度；同双球相对两Cartan的moving平方估值4/φ(p^a)，单幅度2/φ，全局137/∞相位未擅消。真实curve的新旧同余已给每个η本原Cartan形式在max-CM参考包值单位；全目标包modp值恰原导数，仍欠非零。
+
+新增普通射线：p完全拆KI、χ137(p)=−，q仍双惰且pa∥q+1；split normalizer与全usual、sameq参考W′单位已重新核。全CM étale提升保每标log/p整性，先Hall及136迹再回degree-pa非anomalous域。完整去p单位1−T/u消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶为单位×WγW′。F的两p位可独立整换一权端，但原全局值及跨CM型比较未因此非零。
 
 ## E389 与其他原门
 
@@ -44,8 +46,8 @@ E389/K−7 ordinary split nonanomalous/full-image大p：两active whole usual A�
 
 E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
 
-[此前完整交接与已推结论](HANDOFF-before-api-primitive-gaussian-max-cartan-cm-reference-20261201.md)，逐字正常归档并保全部旧读点与档链。
+[此前完整交接与已推结论](HANDOFF-before-api-split-ordinary-study-double-inert-q-20261201.md)，逐字正常归档并保全部旧读点与档链。
 
 ## 本轮已核并逐条发表
 
-[primitive-gaussian-max-cartan-cm-reference](results/R1082-the-primitive-moving-gaussian-form-on-the-maximal-cartan-cm-packets.md)：每个η的真实本原Cartan模形式在原max-CM参考包值为单位；在全137/双32目标包的modp值恰读原导数。未除T迹估值2/φ；目标非零仍欠。 正文2653050f6c93d9f3870898c1465604bf0ecc3af6；执行端不可用期间依根8/17以Contents小文本发表。
+[split-ordinary-study-double-inert-q](results/R1082-a-split-ordinary-study-prime-and-the-complete-heegner-derivative-at-a-double-inert-ring-prime.md)：新p完全拆KI、χ137(p)=−射线已重付全usual及sameq本原参考；全群环真去p单位消去后2c_jb_j^κA_j=(p−uε_jZ⁻¹)P_j，原二阶仍单位×WγW′，两p位单端可整交换。 正文614549e041d590a4b5b95570d51c376d73a5e676；执行端不可用期间依根8/17以Contents小文本发表。
