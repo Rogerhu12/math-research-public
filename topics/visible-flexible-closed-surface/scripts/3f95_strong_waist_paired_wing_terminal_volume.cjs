@@ -1,7 +1,7 @@
 'use strict';
 const I=require('./3f95_strong_waist_paired_wing_volume_intervals.cjs'),A=require('./3f95_strong_waist_paired_wing_volume_angular.cjs');
 const {p,q,a,s,m,k,d,n,pi,sq,rt,pow}=I,zero=p(0),one=p(1),width=q(14,25);
-function smoothRange(co,x,order){
+function smoothRange(co,x,order=0){
  const mid=(x[0]+x[1])/2,dx=s(x,p(mid));
  let out=zero,fac=1;
  const terms=[];
