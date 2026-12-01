@@ -4,13 +4,13 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：a5f09525d220ad998069f73bd3d8491eb93480ec**（2026-12-01 18:28:58 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：2700013405b149d7ea552cf475fc95ea7273eab4**（2026-12-01 18:31:53 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
 最近真实pull **18:17:15至2da55d228fa74ac3e2c96b9af1d0d8f7b8ee87c5**；主46712929525/job142877079957与备用46712929613/job142877080930均同秒成功。完整实际日志分别读，两README相对e67a9ba3空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1817.md)。13242blobs/113013324B无超限MD；距前次23分7秒，下一实际≤19:17:15，约18:45提前请求。
 
 原生16:40在/dev/shm成功新partial clone后失联，无checkout/pull；17:44只读恢复时该目录也已消失，mkdir再遇executor key变更，后续clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-Honda-first-exit-jumps.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-Dwork-two-coordinate-completion.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局真单位与最高整层
 
@@ -20,17 +20,17 @@ R1769变化Gaussian平方自由/hex无立方D的完整ψ轨B_D等同原L值并�
 
 R1770原CM完整广义块rank2h+1≤n、h≤g−1：2-special的Fr₂²比4与CM标量不相容，满六双组件同步计忘2的两Γ3角得g+(g−1)=n。故整个R不能是单一CM DVR；r_M=n,d₊2时e′whole有至少g−3条D核测试，仍保Ny及所有Smith正p补。
 
-R1771 Gaussian bad-p的真同域整塔、f_D=p f_g及B_D/p=c_(e/2)读数已付，χ轴a=e/2+2、a′=e/2+2p用整幂等二项积证非p次幂。p∤g_D时mark最高min{s_T,⌊v_p(j−1728)/2⌋}，好坏失败素同除g_D；本篇不把bad整j非CM存在算失败，Sturm窗口只留v_p(j−1728)=3，后继更强排除待真Honda证明。
-
-R1772 hex bad-p保指数三/多个p位/可能含p的ray范数，真B_D/p高槽d=(1−r/3)e锁χ的a=d+2及pa。单辅助素以真实本位分歧分开Hilbert/Kummer/圆分交域，完整范数同余不反除次数，消Clχ再反射ad⁰。p∤g_D给最高min{s_T,⌊v_pj/3⌋}及同g_D好坏失败素积；bad整j存在本身未排，Sturm仅留4/5。
+R1771/72同一完整η的bad-p高矩已付：Gaussian a=e/2+2，hex a=(1−r/3)e+2、a′=pa模e；坏模型经真正好辅助、完整CRT保相位，整Teich/二项幂保尾而不在挠点代log。hex原C可指标三、多p位，范数次数可含p，单辅助素证明从未反除它，反射回原ad⁰。先前最高min{s_T,ν}及Sturm浅3/4/5窗口由1775/76进一步消去ν限制；旧边界在原论文不重写。
 
 R1773原权二V_m⊗ν真H¹计2-spherical n、special n+1。E₂=5−Tr(Fr₂²)为even整迹极限，special0、spherical9−a₂²≠0、CM9；整核Λ2g/Rg。r_M=n时真实J/whole整核g，d₊2且杀D仍≥g−3整E₂零输入，正p补及Ny保持。
 
 R1774真D/反向D†满足2DD†=5−2^{−(v−2)}TrFr₂²，SS完美Hermitian与D单射给D†满，Λ/R非零Smith全单位，不推J平坦或整类型直分。真E₂Ω=0经literal H₁^{2p}清极得modp²的D†Θ0；同companion源以−1/(2j)、j≤m<p定两Γ3母迹，真V(16/z)三次迹保全部β/2幂及框。Z迹零、正p补、G★和Ny仍开。
 
-[R1775](results/R1775-original-ramified-CM-first-exit-Honda-point-fields-and-incompatible-jumps.md)在原bad-p mark上假s_T>ν，实际W首退离p未歧；Clχ0及无V除子槽迫其Kummer radical恰为同一Euler单位平面。实际有限Honda图格经Conrad添末零ghost给精确x^q=px、y^q−py=p(β/p^ν)π^{1−t}x^p；q²真点计数与根间距锁同一Galois域，首差纯W，唯一上跳q−eδ−p。与真单位跳p(p+1)−j不符，排Gaussian及hex r=2的s_T>ν，故这两类最高层恰s_T、整j迫同源，同g_D也控制其bad整数j异常。hex r=1暂迫较浅a′槽非零，该槽及p|g_D仍保。
+R1775真有限Honda图格经Conrad添末零ghost给x^q=px、y^q−py=p(β/p^ν)π^{1−t}x^p，q²点计数锁原W首退域，唯一上跳q−eδ−p。s_T>ν时真radical为同η平面；与单位跳比较已排Gaussian/hex r2，r1浅槽交给1776两坐标。
 
-R1776六角r1两Kummer坐标全文已收到，根核真Dwork收敛及1743.8同一单π幂；1777留O1迹零部分，尚未登记更强排除。下一自由号1778。
+[R1776](results/R1776-original-Dwork-Kummer-radical-and-hexagonal-two-coordinate-incompatibility.md)把1775同一真Honda域写成Y^q−Y=R_x，以Artin–Hasse整乘积自证Dwork开半径；两次分裂给实际p根，其指数深度j_H=eδ+2p，两独立α穷尽原p²扩张的Kummer radical。回读1743.8的字面β=απ^m及同一Teich参数，根式代表恰exp(cϖ^{a′})且c未歧；hex r1满Norm η在a′、a两真槽中c_a单位，系数差若首槽消就整移e，第二非p槽不能为p次幂，排剩余s_T>ν。故变化Gaussian/hex全部好坏惰p∤g_D时给定mark最高恰s_T，整j迫同源；不同F的全部该异常素积仍同除g_D、无bad radD损失。p|g_D与非整最浅Tate支仍开，不给绝对界。
+
+R1777原二处偶Fourier槽与Ny转置由O1继续；O2接全部变化扭中p|g_D和非整Tate浅支，global继续原Gaussian D非零。下一自由号1778。
 
 ## O1/O4：真实whole、负超平面和下一位
 

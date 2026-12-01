@@ -1,8 +1,10 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-Honda-first-exit-jumps.md)逐字保全部旧摘要、条件、零支及归档链。
+[本次完整前态](open-archive-2026-12-01-before-Dwork-two-coordinate-completion.md)逐字保全部旧摘要、条件、零支及归档链。
 
-[R1775](results/R1775-original-ramified-CM-first-exit-Honda-point-fields-and-incompatible-jumps.md)在原bad-p mark上假s_T>ν，实际W首退离p未歧；Clχ0及无V除子槽迫其Kummer radical恰为同一Euler单位平面。实际有限Honda图格经Conrad添末零ghost给精确x^q=px、y^q−py=p(β/p^ν)π^{1−t}x^p；q²真点计数与根间距锁同一Galois域，首差纯W，唯一上跳q−eδ−p。与真单位跳p(p+1)−j不符，排Gaussian及hex r=2的s_T>ν，故这两类最高层恰s_T、整j迫同源，同g_D也控制其bad整数j异常。hex r=1暂迫较浅a′槽非零，该槽及p|g_D仍保。
+[R1776](results/R1776-original-Dwork-Kummer-radical-and-hexagonal-two-coordinate-incompatibility.md)把1775同一真Honda域写成Y^q−Y=R_x，以Artin–Hasse整乘积自证Dwork开半径；两次分裂给实际p根，其指数深度j_H=eδ+2p，两独立α穷尽原p²扩张的Kummer radical。回读1743.8的字面β=απ^m及同一Teich参数，根式代表恰exp(cϖ^{a′})且c未歧；hex r1满Norm η在a′、a两真槽中c_a单位，系数差若首槽消就整移e，第二非p槽不能为p次幂，排剩余s_T>ν。故变化Gaussian/hex全部好坏惰p∤g_D时给定mark最高恰s_T，整j迫同源；不同F的全部该异常素积仍同除g_D、无bad radD损失。p|g_D与非整最浅Tate支仍开，不给绝对界。
+
+R1775实际有限Honda图格与完整余向量ghost给真q²点计数、原W首退域及唯一跳q−eδ−p；s_T>ν迫其radical为同η平面。Gaussian和hex r2已由相反单位跳排，hex r1在本篇仅迫浅a′槽非零，1776再处理两真坐标。全部标记/多p位/非整s与p|g_D见全文及前态。
 
 [R1774](results/R1774-original-integral-two-neighbor-image-and-level-three-first-p-primitive.md)以原三有标记二邻居D_v及真反向D†给2DD†=5−2^{−(v−2)}Tr(Fr₂²)。全SS评价在两Γ3角及原图槽均同构，标准Fp²模型的完美Hermitian与D模p单射迫D†满，故原E₂的Λ/R全部非零Smith为单位；不推任意period J平坦或整类型直分。对真实整E₂Ω=0，乘literal H₁^{2p}清原SS极后在modp²得D†Θ=0；同一companion源准确给两Γ3母迹的−1/(2j) Fourier反演，j≤m<p，无p次母歧义。两臂真V(16/z)三次迹保β/2幂和全部框；剩余Z迹零部分、正p补、G★与原Ny仍须付。
 
@@ -14,7 +16,7 @@ R1771 Gaussian bad-p的真同域整塔、f_D=p f_g及B_D/p=c_(e/2)读数已付�
 
 R1770原CM完整广义块rank2h+1≤n、h≤g−1，因2-special的Fr₂²比4不等CM标量，完整Γ3忘2计数为g+(g−1)。整个R不能是单一CM DVR；真实r_M=n,d₊2的e′whole仍给≥g−3个D核测试，Ny/Smith正p补保留，全文及前态保全部公式。
 
-[R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
+R1769真实全ψ_D导子轨B_D由角格与3+4cos+cos2正性证明非零；固定分母后C′B_D/radD整，内容g_D控制good惰例外素积，界Gaussian R^1.5logR或hex D₁^4/3D₂^5/3logR。不同p可有不同F，非逐p胜旧Sturm、非绝对界；bad扩展见1771/72/75/76，所有原相位及零支在全文/前态。
 
 R1768原负period核对任意固定D几何除子（含重根）满评价，充分大界依赖D；辅助19四槽Bezout已排r_M=n,d₊1，d₊0本来为空。共同除子长D迫r_M−d₊≤n−1−D；不外推D~p、不排y0，其余真实Ny与共同δ仍开。完整证明与条件在全文/本次前态。
 
