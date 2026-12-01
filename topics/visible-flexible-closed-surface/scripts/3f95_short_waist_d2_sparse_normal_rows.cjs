@@ -40,12 +40,26 @@ function sampledGrid(n,ids){
 function gate(x){
  const b=T.shapeGate(x,'tube');if(b.k<=0)b.k=Math.max(b.k,Rotate.bound(x));return b;
 }
-function setup(field,physical,panels,rows){
+function setup(field,physical,panels,rows,stream=false){
  const needed=new Set(rows.map(r=>r[0]+'/'+r[1])),ranges=[3,4,5].map(j=>{
     const local=rows.filter(r=>r[0]===j);
     return local.length?[Math.min(...local.map(r=>r[2])),Math.max(...local.map(r=>r[3]))]:null;
  });
- const ref=Reference.table(field.charts[2].knots.at(-1),panels,true,'whole-cell');
+ const intervals=[3,4,5].map(j=>{
+   const rowsOfChart=rows.filter(row=>row[0]===j).map(row=>[row[2],row[3]]).sort((a,b)=>a[0]-b[0]);
+   const merged=[];
+   for(const row of rowsOfChart){
+      const prev=merged.at(-1);
+      if(prev&&row[0]<=prev[1])prev[1]=Math.max(prev[1],row[1]);else merged.push(row);
+   }
+   return merged;
+ });
+ function retain(j,x){
+   const box=Reference.asNumber(x),rs=intervals[j-3];let l=0,r=rs.length;
+   while(l<r){const m=(l+r)>>1;if(rs[m][1]<box[0])l=m+1;else r=m;}
+   return l<rs.length&&rs[l][0]<=box[1];
+ }
+ const ref=Reference.table(field.charts[2].knots.at(-1),panels,true,'whole-cell',stream?retain:null);
  ref.cells=ref.cells.map((ss,j)=>ranges[j]?ss.filter(s=>{
    const t=Reference.asNumber(s.x);return t[0]<=ranges[j][1]&&t[1]>=ranges[j][0];
  }):[]);

@@ -24,9 +24,9 @@ function mass(rows,n) {
  return amount;
 }
 function step(o,state,report,tile=64,rowBudget=Infinity,science=tube){
- const last=state.history.at(-1),doubled=last.angles!==16384||state.history.filter(h=>h.angles===16384).length!==1;
+ const last=state.history.at(-1),doubled=state.alwaysDouble===true||last.angles!==16384||state.history.filter(h=>h.angles===16384).length!==1;
  const n=last.angles*(doubled?2:1),total=o.spans.flat().reduce((a,s)=>a+units(s.b)-units(s.a),0n);
- const repeat=n===16384&&!o.ref.correlated,rows=state.rows,queue=state.progress,next=queue?.next??[];
+ const repeat=state.alwaysDouble!==true&&n===16384&&!o.ref.correlated,rows=state.rows,queue=state.progress,next=queue?.next??[];
  const start=queue?.cursor??0, stop=Math.min(rows.length,start+rowBudget);
  if(!Number.isInteger(tile)||tile<1||tile>256)throw Error('angular tile size');
  let paid=BigInt(last.paid_numerator)*(doubled?2n:1n),count=0,badCount=0;
