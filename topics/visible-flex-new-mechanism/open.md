@@ -131,6 +131,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H88真267胞中体与7/4加载](results/R935-returned-reach-of-the-non-even-elliptic-middle-and-both-loaded-projective-families.md)：官15501995012，g889aa8ff…；直接中体reach/D>.10327185，旧逐图粗下界约.0862。两加载η.423622/.233306，严材.215766/.187960，真Dτκ1.09902/1.14966/球负；static厚度不迁加载。原谱20、旧H73及7/4分账，末打印474343761233不是final；H89/H90直接校官档并印精确终费。
 
+- H89 [真7/4唯一恢复入口](scripts/r935_and_r940b_continue_two_quaternion_families_on_one_restored_projective_sphere.py)：18件f376图固定15501995012/g889aa8ff…，3对真球图只构一次。主完整A/B自由1…9与有界/纬旋种、两/三材轴+原生moving-pole独立位置分别继续，原首5保护只并列有限支；真实整D/两O3、自由首速像证条件/全时有限材量均重算，不能将static reach迁终端。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
