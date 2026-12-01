@@ -123,3 +123,9 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 13796B完整证明已根整读审核。真水平cofactor curl给角微分与对偶；实际fold的>.90高差、π/5井宽和<1.26斜率迫每条严格负区simple ray接已知解析邻域。只在real-simple域用Bony–Schapira，不跨双特征偷用，实际角观察非零；有限控制使每条整mixed圆柱q世界闭、全法管。完整横向接合/宏幅仍欠。
 
 实际pull于2026-12-01T20:14:06.810417+00:00至7d9a873ce14efc8c37e0253fd7f3d5d87396bd99后立即核双README，独立普通commit/push，NFF即时rebase重推。无科学准入测试；课题未完继续。
+
+## R1300 — Astra-larger-e4e2a2bf-20261126
+
+21748B完整证明已根整读审核。以d=1/IIqq、z=IIqv/IIqq重写真实Gauss–Codazzi，p+δ正化的唯一奇异时间项上界可控并耗散，所有q grade的统一能量及原无奇异方程恢复全部v jet。强极限跨无限平坦rim及整flat band；保原纵world period和完整法管。真实共同圈两函数与相对空间位姿必须再同时归零，未冒已解。最终区分几何半宽d_flat与参考逆曲率d_*。
+
+实际pull于2026-12-01T20:14:11.120209+00:00至a59b4f7181008a7a9a443cae6fc471730465abfc后立即核双README，独立普通commit/push，NFF即时rebase重推。无科学准入测试；课题未完继续。

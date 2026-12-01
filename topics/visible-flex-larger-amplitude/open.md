@@ -89,3 +89,5 @@ R1297：两实际rim trace共同接触平面与移动ruling足点，归一Darbou
 R1298：真实高度方程的全状态散度微分、整mixed symmetric-positive黏性L²解、正端真实Dirichlet与负端无额外边值，完整normal/angular prolongation和固定损失全graded逆已证明。由一整函数正端数据得到同一G整走廊高度；当前只为developing immersion，角返回/实际world焊接不是本条结论。 [全证](results/R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md)。
 
 R1299：真水平cofactor curl给角微分与对偶；实际fold的>.90高差、π/5井宽和<1.26斜率迫每条严格负区simple ray接已知解析邻域。只在real-simple域用Bony–Schapira，不跨双特征偷用，实际角观察非零；有限控制使每条整mixed圆柱q世界闭、全法管。完整横向接合/宏幅仍欠。 [全证](results/R1299-the-actual-world-angle-is-controllable-on-both-complete-mixed-corridors.md)。
+
+R1300：以d=1/IIqq、z=IIqv/IIqq重写真实Gauss–Codazzi，p+δ正化的唯一奇异时间项上界可控并耗散，所有q grade的统一能量及原无奇异方程恢复全部v jet。强极限跨无限平坦rim及整flat band；保原纵world period和完整法管。真实共同圈两函数与相对空间位姿必须再同时归零，未冒已解。最终区分几何半宽d_flat与参考逆曲率d_*。 [全证](results/R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md)。

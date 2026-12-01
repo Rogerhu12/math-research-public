@@ -171,3 +171,5 @@
 - [R1298](R1298-nonlinear-boundary-response-through-both-complete-mixed-type-corridors.md)：同G两完整mixed各由一个正端height函数给非线性全域响应；全近态固定损失tame逆已付，q角闭合及与正肩/内返实际接合仍须分别付。
 
 - [R1299](R1299-the-actual-world-angle-is-controllable-on-both-complete-mixed-corridors.md)：两整mixed真world半角可控，半周平方消旋转/平移给各自真q闭与±.316；参考real-simple特征解析传播付独立性，不在double fold冒用。仍小相位/未整横返。
+
+- [R1300](R1300-smooth-inward-transport-from-both-mixed-corridors-to-one-common-flat-circle.md)：两mixed负端真实Cauchy数据各过全内肩/无限flat过渡至同一材料圈，真q/±.316保；共圈两形状函数及相对frame/point是剩余全返回条件。d_flat与1/L_*已分清。
