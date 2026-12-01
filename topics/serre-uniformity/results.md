@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **自然负参考的实际CM标量与完整pure坏后检测**：[R1664](results/R1664-original-actual-negative-Hasse-carry-and-complete-bad-prime-weight-four-readout.md)以真实整Bol差pX/36和两端全留数，确定自然负参考U_p/p的CM标量为−ξ⁻¹e_H(T)。接回同一actualΩ的Y首p和全SS双极，得到整条坏后级数ξ⁻¹j_b(KΩ−e_H−Z_T/A)；KΩ为真实∞槽，Z_T保所有θ_t^(p+1)。前m个实际坏槽共同检测纯格剩余类，原格内换lift不变。高权H₁²的全补偿另给KΩ−ℓ_H及(𝒥T−Z_T)/A，未从裸权四单射跳到高权或指定I/pI行。
+
 - **全部原Robert导数的Pfaffian与原Frey Selmer准确维数**：[R1663](results/R1663-all-Robert-derivatives-as-Pfaffian-squares-and-the-marked-Frey-Selmer-rank.md)在原秩一支以唯一规范单素类构成实际交替矩阵A，证明所有满导子Robert类的完整Pfaffian公式及其本位平方。最小阶残差由同一辅助q的下一阶真实递推消除，全部零分支覆盖。对原S=split支撑，b=−Ar给Sel_p(F*)=Fpη⊕kerA且dim=1+corankA；全部秩由原S偶子集的K_C,p非零检验。偶满端K_S=c^|S|det(A)η，奇C且B⊂C⊂S全域K_C=0。固定S的行列式仍可零，未证明原候选不存在。
 
 - **字面权四参考的全部坏槽与反向真实CM线**：[R1662](results/R1662-original-weight-four-meromorphic-references-complete-divided-Hecke-law-and-CM-line.md)在同一字面Hasse整提升上证明所有正权四参考的整个U_p展开被p²整除；原负pure参考的U_p/p只余真实CM线，任意换lift可改变其标量。完整高度二Cartier保所有A根与附加1，普通点一阶亦由同一car输入读取；两次整除中的ghost、σ及反射尺度全付。尚未把字面参考代成actualΩ，原首p和SS极部必须接回；P2/P3零支独立保留。

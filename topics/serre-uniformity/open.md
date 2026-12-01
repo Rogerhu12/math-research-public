@@ -67,6 +67,8 @@ R1614–19原两Möbius点、全部s分支、二进与p塔交域、原四挠差/
 
 ### O1：完整正块、原两jet与实际primitive
 
+[R1664](results/R1664-original-actual-negative-Hasse-carry-and-complete-bad-prime-weight-four-readout.md)以真实整Bol差pX/36和两端全留数，确定自然负参考U_p/p的CM标量为−ξ⁻¹e_H(T)。接回同一actualΩ的Y首p和全SS双极，得到整条坏后级数ξ⁻¹j_b(KΩ−e_H−Z_T/A)；KΩ为真实∞槽，Z_T保所有θ_t^(p+1)。前m个实际坏槽共同检测纯格剩余类，原格内换lift不变。高权H₁²的全补偿另给KΩ−ℓ_H及(𝒥T−Z_T)/A，未从裸权四单射跳到高权或指定I/pI行。
+
 [反射端点勘误](notes/2026-12-01-reflected-M-endpoints-correction.md)：R1655/57的M=[Hr]≤a满足M(0)=1；P3在附加1给M(1)=χw(1)^p，可为零。两文高度界及弱核偏置的证明不依赖误写的M(1)=1；其它旧M规范保留。
 
 [R1662](results/R1662-original-weight-four-meromorphic-references-complete-divided-Hecke-law-and-CM-line.md)在同一字面Hasse整提升上证明所有正权四参考的整个U_p展开被p²整除；原负pure参考的U_p/p只余真实CM线，任意换lift可改变其标量。完整高度二Cartier保所有A根与附加1，普通点一阶亦由同一car输入读取；两次整除中的ghost、σ及反射尺度全付。尚未把字面参考代成actualΩ，原首p和SS极部必须接回；P2/P3零支独立保留。
