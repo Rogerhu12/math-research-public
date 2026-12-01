@@ -154,20 +154,16 @@ GSI：真[0,cPW]两行H⁻¹源→归一腰<3.828、L²双行→真P97高腰<.01
 ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；两wrong-sign<.000053、全>2240→927尾<6.4e−6、全差dJ<.00243。完整4192×927有限矩阵与原2048双向系数/8192别名公式已证，原k上G_k不改；两纯proof按原SHA恢复，昂贵三target入口尚未发布，任何新numeric gate未授。 完整同对象、全mean/ports及README最终义务不变，继续研究。
 
 
-## 9. 2026-11-30 当前实际接续
+## 9. 前会话完整接续记录
 
-会话Astra-exact-e4c2051d-20261130，QUEUE进行中。[压缩前完整open及递归历史](https://github.com/Rogerhu12/math-research-public/blob/6d9b7d1de3748b030898c303f3c2eb38bb1b178d/topics/visible-flex-exact-nearby/open.md)保全部域/常数/单位/mean/ports/失败/unknown；§1–8原文不动，旧成功科学禁重。
+[截至2026-11-30的全部接续、失败、unknown与递归历史](https://github.com/Rogerhu12/math-research-public/blob/eb847ffcf034f3771609051f8c40e01c481df414/topics/visible-flex-exact-nearby/open.md)保原§9全文与更早历史；§1–8未改，成功科学目标不重做。原R195仅body退出、R224新三门、R200/210/218/225与R177/209/211/217/222的原费用及限制均保在该不可变记录和results中。R221/R226/R227未提交稿尚未找到，不能消费。
 
-主门仍为Cphys≤5.5、完整96⊕∞物理腰Schur、真正正侧延拓及全同解匹配。R200整192共根新W>.000016724476/S>.00013580074699；R210全65根格两group upper<.001703590857/.000566738377，R218定位首positive ordinary。R225同P*真角点全收首正格<.000013116546/.000004357706，双侧65格whole128<.000018610242571仍未过W；其余全径向/∞不免，8e−6只统一充分门。R191四块小仅旧3040局部，所有宽upper非singularity。
+## 10. 2026-12-01 当前真正剩余任务
 
-R195保同94步/Nash/height，hybrid cut<7.82e−8与Z<5.70e−10自动付，仅body893A0+80A0φ+4500mean≤.0008退出。R189实际误差/mean，R202真四cut，R197全rmean<6.667889e−9，R207全角raw dr-L² cap<5.17e−8已付。R213真15窗高尾+R214低1–12+mean严格排除整[19/8,11/4]body contact，L<.000698210；中央<.000555021。R216真实k1–3Robin分数通量已付；R219实收整[37/16,R]全L<.000742427，真实外端一并排除，退出只能r<37/16。R223有向secant主核；R224新连通延拓三门raw A0=8e−7、hybrid cut=8e−8、Z_R=6e−10，旧R195支严格在内。新域已重验R197全部输入，未转用R214；component不是唯一t图。
+会话Astra-exact-fa7bea82-20261201，私库QUEUE已认领并推送。R231真实root共同位置令原65根区+terminal+选高raw<1.515826e−5、同128逆相对<.477684。R235从每原anchor连续压零付完整positive外段，原128输入相对联合<.487697；216319个positive prefix列×格和negative根区之外仍待。原正/负端、独立means、真实高出/两ordered feedback均不可省。负域本地3040..3072与四个CI分片互不重复，只有完整有向source/receipt才可消费。
 
-R177原finite77.317/whole86.284及ASQ28 false保；R199/R203真physical下cut/全支费用已付。R209整sparse原input finite<7.386493595744，R211两high+∞1.151452957、R222九原input联收到.610102478818，合R209<7.996596074562仍false。R217 signed全收finite10.443158778289/合R22211.053261257107仍false；center<.000034279391、disk<.973811186329，继续分拆真实不确定输入；R226更强physical diagonal稿待主审。所有independent mean、positive/nonlocal/postJ/∞、ordinary forcing仍同原单位。
+R229：raw Cphys≤5.5是充分门；R209/222已含原右因子，禁止再乘.1。若用已归一原输入费用，完整物理高作用须<.559。R234现已完整支付全∞local raw<.024980293058/right<.002050779001，R233另付finite postJ两行raw<.003877/right<.000318265及∞独立mean。R234已包含R233 local∞，不能重复相加；∞postJ首行、其余ordinary径向源、接缝/端/positive及两cross仍需同归一求和。旧宽upper不是不可能或奇异的证据。
 
-独立路线R176/R198真完整半球/镜像aux/极端双mean/唯一连续，aux输入不是prescribed physical bank。R201 range Fix(UR)，R180两bank先匹配后消腰mean；R192/R196静参考、R193/204小ε八访gap、R208三参数同解腰16行已付。R212已解任意固定有限腰块及双中性四轨，但ε_N/逆不一致，不能取N→∞。R215全reference线性腰/静窗右逆已主核：原H1径向moment+非共振standing+静窗完整H^P插值；不授非零背景inverse。R220/221/227真粗糙传播/symbol/八点稿待主审。R205双握窗held仅条件于宏观闭模板，静D/reach不能转授。
+R232重验R224新解域上的两阶真实能量及终端H3/2，Z_R<5.34e−10，terminal退出已排除；raw moving A0=8e−7与hybrid cut=8e−8、或到t=1仍待。旧R214/R219数值不能外推新解域。真实中截面重选Γ的路线正在证明，未先当作旧同解或完整参数闭合。
 
-R154/R169负particular、R164/R162全natural DtN、R179全高选高列及R194定性turn增益均不替主门。原R152/153/157/160/163形式及R181控制重复等保旧proof。最终ν*/Γ*/η/metric仅一次冻结，全部frame/period/两cap/真静开H/像集held/含反射δE/reach必须同一族；纯相移+刚体δE=0，持续真正闭合。
-
-## 10. 2026-12-01 接续修正
-
-R228两完整root unions+原terminal+R179选高的同单位部分误差已可吸收：相对原128逆<.586091，有限96 Schur>2.99515e−5。其余径向/∞仍待。R229区分raw供给与已右归一高作用：ASQ16的raw Cphys≤5.5仍是充分门；R209/222含原g_k、10.611及完整右因子，其界不得再乘.1。用这些原输入费用直接闭高逆须完整物理总费<.559，且仍保所有独立源/mean/positive/两cross。
+R176/R198 aux半球、R201 Fix(UR)、R212有限腰、R215 reference全线性逆与R220内域正则均不替实际非零全边界逆。最终同一M/g/C²连续精确嵌入族、同ν*/Γ*/η/metric一次冻结、全部frame/period/两cap、真静开H、像集held≥.05D、含反射δE>0、reach≥.03D须同解；只有全README标准完成才收尾。
