@@ -508,3 +508,5 @@
 - [R296. 四个真实自然方向在共同截面后的正侧联合误差](results/R296-joint-physical-positive-exterior-on-four-actual-natural-directions.md)：将R288四个真稳定输入各自的32个有符号系数先合并，经过同一R200截面后接连续锥形延拓。截面1312至外端的联合原右费用低于1.06×10⁻⁸，真Robin和标量端残差均为零。
 
 - [R297. 在原七轴补空间接收整个真实负根片 2549](results/R297-complete-free-volume-on-the-rest-of-the-true-negative-root-piece.md)：真实 2549 负根片中根窄窗以外的整段，完整自由试解体源结合两次 J、独立偶均值与全频尾归一代价小于 0.236353927；与原七轴补空间既证项共小于 0.875472840。
+
+- [R298. Joint radial source Grams on the complete physical grid mask](results/R298-joint-radial-source-Grams-on-the-complete-physical-grid-mask.md)：37组全832正径向格/105213列格先接5带，再在真L上收有符号二次型。合原负源整raw/各mean<1.523809/1.164615，留四方向补<.791889/.606292，留八补<.367802/.281520。
