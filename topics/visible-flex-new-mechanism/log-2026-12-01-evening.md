@@ -67,3 +67,12 @@ fixed_metric_cont独立全文核1d4adf四源和dyadic_frame/changed_table/tempor
 任意伙伴d′=d+vβ，源法分子n·d+(n·v)β；反序新法分子−[m·d+(m·v)(β−dφ(u)·u)]/|m−Eᵀdφ(m·v)|，不能对调源标签后还用旧normal。仅两cutoff真芯内dφ·u=2β，rank1指定uHu可消源法弦，其他所有伙伴再量。若同一原嵌入已有全两侧normal-ballτ，全Ψ/逆Jac≤M及Hess≤K，则Taylor+全逆Lipschitz给新半径1/[M²(M/τ+K)]；通过两个最近点的平方距离反证直接证reach，无新增外部引理。剪切M=(√(4+A²)+A)/2精确来自nilpotent2平面奇异值，K=|v|‖E‖²sup‖Hessφ‖。
 
 时间严格内窗保同一真两端/D/既有终材及像证；C²连续全族的嵌入性由全ambient逆继承。全厚需要原τ和真导界，当前rolling坏父不可借用；实际GL8分片degree11是浮伴随，非连续有向证。此次纯解析证明不冒科学数值运行或费用。
+
+
+## 2026-12-01 — H94五真返回0/9/0/6/5与原坏点的保存范围
+
+<!-- reviewed-publication-key: r935-five-actual-positive-inner-stretch-returns-and-their-whole-diameter-bounds -->
+
+根全文核3b8bff note及job142801135447实际五条ACTUAL_POSITIVE_STRETCH_CENTER/末fee：run46691854931/head2cba8b458f3ee9fe69057238cf420a1d65f37835；同固定g889aa8ffd227a88426a19bd92392f78805174b23ffba02fbb721aba369df2f0b。五独立新接受0/9/0/6/5，不把它们叠作一父。真9η1.3417593710857303/样κ1.5911286699138079/样材.2823621134532598，真整D上12332482419157/4398046511104、有向材比3082188080636/12332482419157；wholeκ1.7975989096202103/球−.6132667956615514。保像5唯一个first-image保留flag=True，wholeκ2.6513571953342385/球−.611205245665961、有向材3528078324305/15528874811746，其余四未获此flag。
+
+全五实际完结后末fee1662932036411ns，不用末分枝print1662931979919替closing。官15512869924/665014B/SHA0b39753a2f06959945e87c4fc4cae40da76a852a559839f794cbbe00f9f172a3正式17:01:54上传，run17:01:58success。原H90三支727836944678ns及中体474343872812ns另账。旧坏点各自labels/load的二谱/双κ/四符号球保存summary，终stdout未逐点打印，不把新网峰冒原11011点修复值。

@@ -98,6 +98,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [真全空间二次剪切](results/R938-a-global-physical-shear-prescribes-the-second-form-and-both-ordered-contacts.md)：Ev=0给Ψ=x+vφ(E(x−c))全幅显式逆/体积1，源φ=dφ=0使g不动、II精确加(n·v)BHBᵀ，可任意clip两主曲率；正反伙伴两式分别重读。只有已有全normal-ballτ且真全导界M/K，才得reach≥1/[M²(M/τ+K)]，不由单点降κ冒全厚。
 
+- [H94五真返回](results/R935-five-returned-positive-stretch-centerline-trajectories-on-the-projective-material.md)：官15512869924/1662932036411ns，同889aa8ff固定g，0/9/0/6/5分别；真9严材.249924/wholeκ1.797599/球−.613267，保像5严材.227195/wholeκ2.651357。原旧11011/31峰各label/load原位记录已存，stdout只有新网极值，不凭此宣旧点降到这些值。接真9/5实体剪切与真实有限步。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

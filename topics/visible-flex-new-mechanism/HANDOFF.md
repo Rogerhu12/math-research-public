@@ -4,8 +4,8 @@
 
 ## 授权、规则和真正同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:20:45 UTC / 65df08741ec6f103e4acfc47c39c726ab1d4394d**。
-私库最近实际终端 pull 为 **2026-12-01 17:20:45 UTC / befc1989786e2ef6ca4ca987f5ef1bb0091835d8**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-01 17:20:49 UTC / 0ae0f5b045d452828f39f4dcd31cbd36df8d59ac**。
+私库最近实际终端 pull 为 **2026-12-01 17:20:49 UTC / e98eda153a582bb06bae6b688f3e7538e60cb4c2**；QUEUE保持本会话进行中。
 
 已读根README blob **7995ed481ede27c17bd5bc67b80604612403a328**、题README **54ea7190110fd3437ef032ea4d51363d401ac264**、私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。题新定义实际读于main **bab2749ddce1c77d4c3367fcbec511e38628d294**，reach改.1D读于**77e5230b9bbdc5a429c745cc8a02a1b07b6c9776**。根§17/私§16的规则差异实际读于**0985f5d9134c628e085a1f50d5219e66463203c3 / defe5ea1bb3dfc655289b30277d0965995f8fb29**；全部立即生效。
 
@@ -33,7 +33,7 @@ H64角/宽、H66非线性各支全q/费和指定障碍沿[原账](open-progress-
 
 [H87两材各真2](results/R935-two-returned-time-dependent-spatial-transformations.md) 46679357325，m2/0真2/144、new3/1真2/156，官15507050808/15507181133，新17742925807/90005814344ns；严材.27569689/.19333495、wholeκ1.079869/1.068524及球负。原H86四完整q/g/独立费用保原note；真实新两父各继续，不迁材/幅。
 
-[H89真七支/H90真三支](results/R935-seven-returned-rational-positions-on-the-projective-material.md) 同g889aa8ff…；H89官15512206494真1/1/4/4/0/2/0，完整原父1/2、宽圈4样材.36328而严材.20510，未成；末print2745663601053ns非closing，共享官15511801626原账接读。H90官15505469314真0/9/4及κ31/11011保原note，H94接9/4；H93接1/2及真宽圈4。原中体reach>.10327D不迁加载。
+[H89七支/H94五支](results/R935-five-returned-positive-stretch-centerline-trajectories-on-the-projective-material.md) 同g889aa8ff…；H89官15512206494真1/1/4/4/0/2/0、shared15511801626真费保原note。H94官15512869924真0/9/0/6/5，新1662932036411ns；9的η1.34176/严材.249924/wholeκ1.79760/球负，5保首像矩仍失败。原H90三态/费保，H98接真9/5全部旧点；中体reach不迁新壳。
 
 ## R940B：两个原支分别续算
 
