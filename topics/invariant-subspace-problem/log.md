@@ -244,3 +244,9 @@
 - D(a1)原H0..3准确得n=j=Li=Ji=0；真正N极化及self给Ni、Nb、Cib。H5−(ρ+b1)H4连P4/P5给a1 f4 Jb=χk3[(ρ+b1)k3−2k2]，Jc/Jd由两真实行和付，所有k3 nil缺陷保。
 - 保全五次query的H=T_FF+T_GGib+Tχχ，六次头a_i a_b j2 f4/2真单位，H6双向恢复块内真实边，余四H变U_nF/χ+V_n，六交叉仅必要。高j4/j5仍可能含χ，未假设retained纯系数。
 - 四mean及全P、真实K/Gram/尺度和FbarZ独立保，完整普通误差含NΔD、平方与self。准确k3=0时四d=2F,e=8F²,DU_i=0是此稿后果，将接新的真实Gram矛盾，不预报整个p0空。
+
+2026-12-02 06:47 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4314完整f9644d50…/10393B/230/SHA0a626210…，0数学运行。原P0/三moment给W=(t−sU)/(s−qU)和P=s²−qt单位，实际两有序点不删q0；nC0仅恢复C=f，B−f=X(UL−J)/P保全部原费用、不倒X。
+- 真实Xi三次G、P2五次F及weighted−(bEB+cEC)/2四次H全写，最后Tl相消，完整−2Z方向迹平方与onceδ费用保。清4z及其平方到QQ[z,ω,U]，8阶Sylvester三后列含θ，四系数由adjugate首列一并普通返原三父。
+- z2/ω−16模5：三次g的商五次p余U(3U+1)，g两根值非零，R0非零；ω0原G/F共U0，而z3/ω0三真根H均非零，R3不含该因素。仅固定多项式非零，不宣真实支持局部化后互素。
+- 每实际纯权素点X0归双N手证有限；X≠0的q非零三次头qX，q0二次头−2sX旧单位，U代数。故全单nC0各纯权分量trdeg≤1，全部nil仍保普通源而不从维数预称空。B/C交换保Xi及Dcal已付平方倍率，另一单N同论。

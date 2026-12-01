@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4314. 已证明：单真实N自项零面的三条原节点多项式、四个普通双变量投影及整纯权维数≤1。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-single-N-simple-self-zero-three-original-node-polynomials-and-bivariate-weight-curve.md)保q/X降头和所有once-odd来源；两个模素数手证只判固定有理结式非零，未用作物理解或无公因子声明。全物理面仍开。
+
 - **4313. 已证明：严格p0全图第一查询(a1,k3)普通覆盖，D(a1)上全十一H的真实单Gram比值压缩。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-first-query-cover-and-actual-high-H-single-Gram-ratio.md)先原四点插值，再原H0..5付精确行和缺陷；真实H6单位头恢复G_ib，H7..10四式双向保χ与全部原来源，不假定高query独立于χ。
 
 - **4312. 已证明：严格p0四原RNC头的任意联合幂厚度由前j2十二元模型完整恢复，Artin12/固定τ36。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-four-original-heads-thick-physical-query-recovery-and-12-36.md)用真qB和三个实际jet付残值，再有限二项式与原正分母给j2,z；全原28及H^N全部单项双向，不能将厚层误作准确头零。
