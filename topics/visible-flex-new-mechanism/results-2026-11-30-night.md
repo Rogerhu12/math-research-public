@@ -228,3 +228,5 @@
 - [完整非线性水平实体与真实欧氏余项](results/R935-a-finite-horizontal-bending-and-its-full-euclidean-remainder-on-the-closed-quartic.md)：b#兼容余项、全极隐标、整clock与两jet误差、保原W2去重及真端D/两手幅。
 
 - [Large material rotations on the complete B sphere and the best single labelled chord](results/R940B11-large-material-rotations-of-the-complete-sphere-and-the-best-single-labelled-chord.md)：B11完整材料球atlas逐肩/盘接口两jet及双极可逆已证；任SO3材料旋动的最佳单弦下界恰等于同p·q两体弦长范围差之半，有限星座必须同一个真实旋转、双方O3共同配准。材料拉回改变g，像/reach单独不变；实际XYZ修正后全g/球重测，不称大标记移动已解完整任务。
+
+- [Whole marked ambient translations, unit-speed chord contraction and the area-reach diameter bound](results/R940B11-an-ambient-motion-carrying-labelled-positions-and-preserving-their-spatial-two-jets.md)：全局三fibre剪切精确携带有限真实标点且保持其完整空间二jet；固定轴避两类全时弦方向、初高度异，三层显逆det1，有限宽重叠时仅失插值不失全局可逆。另以Pythagorean速度和单调轴的全R³图使真实末弦收缩、轴线弧长不变，Gram改动只有真实混合项；全球g/κ/球仍需修。完整A≥2πreach·D由内缩连通球心、每投影面积和表面积公式得到，初reach≥.1D时真面积上界可归一材料幅，不能用采样量。
