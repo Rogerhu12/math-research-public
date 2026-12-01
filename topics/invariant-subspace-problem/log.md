@@ -238,3 +238,9 @@
 - 原三jet条件E1,E2,E3保持源：V1、V2/实际j2²−Jwt、P4/P5与j3。准确H商j2=y0；H^N只能说各E∈H，任意总次数N乘积才回零，未删除非零nil。
 - 逐支撑1−bb#=e有限几何付款；u=Jwt/y0²−1，字面PN²−1−U=U^N DN以及真j2+yN单位给j2=yN。再代原λ★行恢复z，各有限差、原χ、FbarZ和真实28约束/支撑全回返。
 - 原首一rest六元×权二次生成同一Artin代数，局部化只是该有限Artin代数商；恢复不添j2/z根，len≤12lenT、固定τ物理≤36lenT，对每N保。完整反向还施四头H^N全部总次数N单项，不宣全p0已空。
+
+2026-12-02 06:47 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4313纯手稿45113692…/8722B/136/SHA87b9aab8…全文静读，0执行。全p0实际四点Lagrange、h四次头−2k3及K−1给1=a1u0+k3v0；任意k3^N层a1有限普通逆，未借空共同头逆。
+- D(a1)原H0..3准确得n=j=Li=Ji=0；真正N极化及self给Ni、Nb、Cib。H5−(ρ+b1)H4连P4/P5给a1 f4 Jb=χk3[(ρ+b1)k3−2k2]，Jc/Jd由两真实行和付，所有k3 nil缺陷保。
+- 保全五次query的H=T_FF+T_GGib+Tχχ，六次头a_i a_b j2 f4/2真单位，H6双向恢复块内真实边，余四H变U_nF/χ+V_n，六交叉仅必要。高j4/j5仍可能含χ，未假设retained纯系数。
+- 四mean及全P、真实K/Gram/尺度和FbarZ独立保，完整普通误差含NΔD、平方与self。准确k3=0时四d=2F,e=8F²,DU_i=0是此稿后果，将接新的真实Gram矛盾，不预报整个p0空。

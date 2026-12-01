@@ -1,0 +1,30 @@
+{
+  "number": 4313,
+  "message": "ISP prove the whole first-query cover and actual eleven-H Gram compression on the translation open",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4313strict全p0真四点firstjet给(a1,k3)=1；D(a1)原H0..10双向压到真实块内边恢复与四行F/χ，k3 nil保准确行和缺陷。4311五开135/4312厚12保，整图仍开。4310双N八父待FIRST、4306全Xi五图/两半单位保；原311 p0原33接口未完续；ISP未解。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4312四邻严格sum2",
+      "**4313四邻严格sum2整个p0已有第一查询普通两头cover；D(a1)的完整十一H已压成真实Gram恢复和四条同点一次行。** [完整原式证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-first-query-cover-and-actual-high-H-single-Gram-ratio.md)用h−b1k+2k3g4=a1T3的真四点插值及K−1第4坐标付(a1,k3)=1。D(a1)逐原H0..3得n=j=L_i=J_i=0，H4/H5连真P4/P5给J_b=χk3[(ρ+b1)k3−2k2]/(a1f4)，其他J由两行和恢复；k3非零nil两项费用全保。完整H=T_F F+T_G G_ib+Tχχ，真六次头g6=a_i a_b j2f4/2可逆，H6恢复实际G_ib，H7..10给四行U_n(F/χ)+V_n及六个必要交叉；不反任一U_n。全部正反回原11H、全P/四mean/四K/FbarZ，系数含实际j4/j5时不能冒作retained纯底。五开135/四原头厚12及一般Artin24/72保原文，余相容仍开。"
+    ]
+  ],
+  "indexEntry": "- **4313. 已证明：严格p0全图第一查询(a1,k3)普通覆盖，D(a1)上全十一H的真实单Gram比值压缩。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-first-query-cover-and-actual-high-H-single-Gram-ratio.md)先原四点插值，再原H0..5付精确行和缺陷；真实H6单位头恢复G_ib，H7..10四式双向保χ与全部原来源，不假定高query独立于χ。",
+  "logLines": [
+    "4313纯手稿45113692…/8722B/136/SHA87b9aab8…全文静读，0执行。全p0实际四点Lagrange、h四次头−2k3及K−1给1=a1u0+k3v0；任意k3^N层a1有限普通逆，未借空共同头逆。",
+    "D(a1)原H0..3准确得n=j=Li=Ji=0；真正N极化及self给Ni、Nb、Cib。H5−(ρ+b1)H4连P4/P5给a1 f4 Jb=χk3[(ρ+b1)k3−2k2]，Jc/Jd由两真实行和付，所有k3 nil缺陷保。",
+    "保全五次query的H=T_FF+T_GGib+Tχχ，六次头a_i a_b j2 f4/2真单位，H6双向恢复块内真实边，余四H变U_nF/χ+V_n，六交叉仅必要。高j4/j5仍可能含χ，未假设retained纯系数。",
+    "四mean及全P、真实K/Gram/尺度和FbarZ独立保，完整普通误差含NΔD、平方与self。准确k3=0时四d=2F,e=8F²,DU_i=0是此稿后果，将接新的真实Gram矛盾，不预报整个p0空。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-first-query-cover-and-actual-high-H-single-Gram-ratio.md",
+      "blob": "45113692fc7ca137c9c7f78bb2a308bba785ef94",
+      "sha256": "87b9aab879f9a7b1e512046e398dcf4d1794e42e7b0ab0c8452d094ad9360ed3"
+    }
+  ]
+}

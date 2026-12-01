@@ -60,6 +60,8 @@
 
 ## 新增结论
 
+- **4313. 已证明：严格p0全图第一查询(a1,k3)普通覆盖，D(a1)上全十一H的真实单Gram比值压缩。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-first-query-cover-and-actual-high-H-single-Gram-ratio.md)先原四点插值，再原H0..5付精确行和缺陷；真实H6单位头恢复G_ib，H7..10四式双向保χ与全部原来源，不假定高query独立于χ。
+
 - **4312. 已证明：严格p0四原RNC头的任意联合幂厚度由前j2十二元模型完整恢复，Artin12/固定τ36。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-four-original-heads-thick-physical-query-recovery-and-12-36.md)用真qB和三个实际jet付残值，再有限二项式与原正分母给j2,z；全原28及H^N全部单项双向，不能将厚层误作准确头零。
 
 - **4311. 已证明：严格p0剩余大图的五个固定真头开图和完整135系数相容，给实际局部闭浸入。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-p-zero-five-pivot-opens-and-135-ordinary-coefficient-equations.md)以真实虚二次Plücker及四头闭商相反列付λ★，不取消可能零因子；原Q/24剩余行及所有真实支持双向恢复，含全nil与两帧。未宣大图空。
