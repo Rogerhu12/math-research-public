@@ -4,13 +4,13 @@
 
 唯一完成标准：绝对C使全部无CM E/Q在p>C模p满射，或p→∞完整反例族。**O0–O6全OPEN，未达标准，持续研究不等阶段回复。** 会话Astra-serre-24b8836b-20261126；私库QUEUE已推233f74794091dd015c3868cb8f2b57c15fec2c63，私规36cf1ed2及公开全部规则已读，初始部分clone/pull已做。
 
-**公开两README已检提交：1aac51dd9bb0084a977baa240375d8e270588dd8**（2026-12-01 18:17:02 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
+**公开两README已检提交：723425048717cbec97058d60e433ec1de0d81566**（2026-12-01 18:23:50 UTC；API固定父头，已读比较中两README及本题无差异）。根第17条在5b317e2a、04:58逐读：环境/限流/拒绝不停止，退避时纸推、依第8条API小文本。第12条完整结论直接登记，不设冻结/独审/机械测试门；第16条新代理须显式gpt-6.2-astra/ultra。未公认来源须库内完整证明。root独占main，每条结论单推，非快进即读最新规则差异、按固定父头重基再推，绝不force。
 
-最近真实pull **17:54:08至33f7b3037ec87e4efad8a46f30efbe0273ea27b9**；主46708491021/job142861148656于17:54:06至2cd240a0，备用46708491356/job142861150380于17:54:08，完整实际日志分别读，两README相对92c23cb1均空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1754.md)。13231blobs/112815131B无超限MD；距前次31分44秒，下一实际≤18:54:08；18:17主/备用已请求，基线e67a9ba35210e3e2501ecc3fa70d672f54ce5f89，每个实际run日志须分别消费。
+最近真实pull **18:17:15至2da55d228fa74ac3e2c96b9af1d0d8f7b8ee87c5**；主46712929525/job142877079957与备用46712929613/job142877080930均同秒成功。完整实际日志分别读，两README相对e67a9ba3空差异。[双回执](notes/2026-12-01-actions-rule-pull-receipt-1817.md)。13242blobs/113013324B无超限MD；距前次23分7秒，下一实际≤19:17:15，约18:45提前请求。
 
 原生16:40在/dev/shm成功新partial clone后失联，无checkout/pull；17:44只读恢复时该目录也已消失，mkdir再遇executor key变更，后续clone未执行即unavailable。[最新记录](notes/2026-12-01-native-recovery-interruption-1744.md)。旧763a73cf及stash edb85c55c150c1e4084acc9c4270fc692bb55ea5未恢复。PAT仅CLI；数学程序仅公开Actions。H<10KB/open<30KB/单MD<100KB/topic<200MB。
 
-[本次完整前态](handoff-archive-2026-12-01-before-weight-two-Steinberg-kernel.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
+[本次完整前态](handoff-archive-2026-12-01-before-two-neighbor-first-p-trace.md)逐字保留所有旧摘要、规则历史、精确pins/hash及归档链；[open](open.md)、[索引](results.md)、各结果全文为入口。压缩不撤条件与零支。
 
 ## 全局真单位与最高整层
 
@@ -20,13 +20,15 @@ R1769变化Gaussian平方自由/hex无立方D的完整ψ轨B_D等同原L值并�
 
 R1770原CM完整广义块rank2h+1≤n、h≤g−1：2-special的Fr₂²比4与CM标量不相容，满六双组件同步计忘2的两Γ3角得g+(g−1)=n。故整个R不能是单一CM DVR；r_M=n,d₊2时e′whole有至少g−3条D核测试，仍保Ny及所有Smith正p补。
 
-[R1771](results/R1771-original-ramified-Gaussian-full-ray-moment-and-exact-marked-depth.md)对Gaussian平方自由D所含p，取实际二扭后好参照A_g，使整ρ_D=ρ_g[γ_g]^(−εe/4)且所有线性/射影塔同域；真f_D=p f_g。完整CRT轨给B_D/p的首槽c_(e/2)，原χ高读数在a=e/2+2、a′=e/2+2p。整幂等二项幂保全部尾，p∤a证真非p次幂，Rubin与反射消同一原类群。p∤g_D时指定mark最高恰min{s_T,⌊v_p(j−1728)/2⌋}，good/bad失败素合积仍整除g_D。bad整j非CM存在不直接算失败；真Sturm给p^ν≤4√B，若p²>4√B只余v_p(j−1728)=3，深支与p|g_D保留。
+R1771 Gaussian bad-p的真同域整塔、f_D=p f_g及B_D/p=c_(e/2)读数已付，χ轴a=e/2+2、a′=e/2+2p用整幂等二项积证非p次幂。p∤g_D时mark最高min{s_T,⌊v_p(j−1728)/2⌋}，好坏失败素同除g_D；本篇不把bad整j非CM存在算失败，Sturm窗口只留v_p(j−1728)=3，后继更强排除待真Honda证明。
 
-[R1772](results/R1772-original-ramified-hexagonal-ray-norm-and-one-prime-class-group-detection.md)对六角无立方D的坏惰p，保原C的指数三及多个p位。完整射线范数不除其可能含p的次数，B_D/p真读d=(1−r/3)(p²−1)槽，两χ轴a=d+2及pa模e；整幂等二项积证p∤g_D时实η非p次幂。单辅助素把原χ类群、Kummer W及圆分三扩张逐一分开，以完整范数同余和主理想关系消同一Clχ，再反射回原ad⁰。给定mark最高恰min{s_T,⌊v_pj/3⌋}，好坏失败素合积同整除g_D；坏整数j存在本身不算失败。Sturm窗口p²>4√B仅留真v_pj=4或5，浅支与p|g_D未排。
+R1772 hex bad-p保指数三/多个p位/可能含p的ray范数，真B_D/p高槽d=(1−r/3)e锁χ的a=d+2及pa。单辅助素以真实本位分歧分开Hilbert/Kummer/圆分交域，完整范数同余不反除次数，消Clχ再反射ad⁰。p∤g_D给最高min{s_T,⌊v_pj/3⌋}及同g_D好坏失败素积；bad整j存在本身未排，Sturm仅留4/5。
 
 [R1773](results/R1773-original-weight-two-spherical-multiplicity-and-integral-Steinberg-kernel.md)直接在原权二V_m⊗ν局部系统计真重数：三个惯性不变维(d+2)/2、(d−1)/3、0，原2-spherical为n、special为n+1。原even整迹极限E₂=5−Tr(Fr₂²)在special为0、spherical为9−a₂²≠0、CM为9；整核Λ秩2g、R秩g且饱和。r_M=n时真乘子格J的E₂整核恰g，d₊2再杀原D仍至少g−3个有E₂Ω=0整whole提升的方向。正投影允许非零p项，Ny、G★和原I内整体/p均保；不由ambient类型冒认period活跃。
 
-R1774预留O1真D†模p²约束与Smith，R1775预留O2首退Honda/Kummer分歧；未交付的排除不提前登记。下一自由号1776。
+[R1774](results/R1774-original-integral-two-neighbor-image-and-level-three-first-p-primitive.md)以原三有标记二邻居D_v及真反向D†给2DD†=5−2^{−(v−2)}Tr(Fr₂²)。全SS评价在两Γ3角及原图槽均同构，标准Fp²模型的完美Hermitian与D模p单射迫D†满，故原E₂的Λ/R全部非零Smith为单位；不推任意period J平坦或整类型直分。对真实整E₂Ω=0，乘literal H₁^{2p}清原SS极后在modp²得D†Θ=0；同一companion源准确给两Γ3母迹的−1/(2j) Fourier反演，j≤m<p，无p次母歧义。两臂真V(16/z)三次迹保β/2幂和全部框；剩余Z迹零部分、正p补、G★与原Ny仍须付。
+
+R1775真Honda首退/单位分歧全文已收到，根待读完；1776预留O2两Kummer坐标，1777预留O1迹零部分。下一自由号1778，尚未交付不提前登记。
 
 ## O1/O4：真实whole、负超平面和下一位
 
