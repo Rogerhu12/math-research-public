@@ -40,7 +40,7 @@ root于2026-12-01T14:55:08.911733+00:00在本机临时partial sparse clone真实
 
 - **Run163。** S ec15f4cf…/A a3010f44…，bootstrap46643241615唯一首派46643287633。13:20整读producer：12真科学分支，11在D2、05在D1，尚无冻g/F3；所有初有限词、原outer/Krylov/审计/五整mesh预算原样。main首启INACTIVE，不重派。[原合同](computations/run163-periodic-torus-joint-frozen-metric.md)。
 
-<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull f713cd7765262f49c4e8b5c6ee64593dcf0c38d3
+<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 320d1e603e994372a1c825e5e1be45d0485c8c91
 
 ## 实际发布与容量
 
