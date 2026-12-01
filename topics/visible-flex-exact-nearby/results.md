@@ -436,3 +436,5 @@
 - [R260：完整受约束腰方程的真实自然有限秩扩大](results/R260-natural-finite-rank-columns-in-the-full-constrained-waist-square.md)：97:99自然列在全原右图之后精确提取，保q_F p约束及双反馈；量化高逆与有限border仍待。
 
 - [R261：真实CG正反馈的Gevrey权能量与全自然远尾](results/R261-gevrey-weighted-genuine-positive-return-and-full-natural-tail.md)：保原高图/非带根J/Robin/CG/height/means；natural quarter≥2^49即M≥2^51，joint<1e−98。
+
+- [R263：真实自然频标16383以上的完整正反馈尾](results/R263-plateau-weighted-positive-return-above-natural-label-16383.md)：M0=6144、σ=.45全跨块平台权；2516真闭格及非带J全计，natural j≥16384全原右输入joint<3e−14。
