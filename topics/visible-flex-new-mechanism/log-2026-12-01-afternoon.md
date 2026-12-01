@@ -502,3 +502,12 @@ finite_angle_ultra独立全文交叉核44bb4e六件与Observed/Recharted/TimeBan
 finite_angle_ultra独立全文核cdaf992五件及原data/half/position/sample/ReceivedField，确认真切母G³/Gram母G⁶、分子≤60及同阶正Bernstein权行；λmax和−λmin的凸性给两侧上界，整数sqrt外包，真实子胞端/中点给attained下界。12 split用尽仍保存live dyadic胞、upper与target_width_met，未闭不宣已闭。
 
 源明确仅冻结原binary六迹及精确LIFT的代数companion具有有向时间界；真实积分位置/材料全域余差未证。physical_rows回同一block.position六迹与七个真Bernstein列，双实特征向量一阶导、旧B7端弦、所有已见物理κ与双序球分别重读。完整三次返回实际父官15505762017恢复；两整网和旧峰/partner/新边及amplitude均按当前实体。
+
+
+## 2026-12-01 — 全空间可逆projective slab与两序短弦恒等式
+
+<!-- reviewed-publication-key: r938-a-global-projective-spatial-slab-with-exact-ordered-short-contact-identities -->
+
+根完整核431ae60论文全部恒等式。H在[1,2]导1−S5、H−zH′从0单调到1.5，两者奇延拓；s,s−zs′≥1/4及z/s严格满射，逐纤维逆给全C²diffeo，最后对称B的行和<1保证整个time线性正。真实core D²Φ(v,v′)切向故II仅除L，异端弦为s_pJ_pd/s_q，两序分别读自己的法向/J。
+
+U、F、G短弦商式及f的一阶、两个confluent二阶差商逐项核；H连接分段后三点Gauss仅对实多项式恒等，旧两浮求积误差仍原付。实际全空间导数随横向可增，不声称uniform全空间bi-Lipschitz；reach转移仅取实际有界曲面与比较弦。修厚时旧薄端像分离可能丢，必须真终端重证。
