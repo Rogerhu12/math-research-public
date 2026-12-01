@@ -123,6 +123,12 @@ def science(source,out):
         print(json.dumps({'stage':'finite-position-point',**results[-1]}),flush=True)
     if field!=CHILD:raise ValueError('wrong final finite field')
     frames=meshes(xs,ys,C.P.packet(band,Parent.BAND),out/'meshes')
+    verifier=load('3f95_short_waist_mesh_embedding')
+    for frame in frames:
+        embedded=verifier.verify(out/'meshes'/frame['file'])
+        if embedded['sha256']!=frame['sha256']:raise RuntimeError('mesh changed during integer check')
+        frame['exact_embedding']=embedded
+        print(json.dumps({'stage':'R445-integer-facet-embedding',**embedded}),flush=True)
     record=dict(field=field,retained=Parent.BAND,whole_upper=BOUND,point_witnesses=results,meshes=frames)
     (out/'mesh-check.json').write_text(json.dumps(record,indent=2)+'\n')
     print(json.dumps({'stage':'three-emitted-and-reparsed-physical-meshes',**record}),flush=True)
