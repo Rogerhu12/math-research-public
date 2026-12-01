@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4282. 已证明：Xi0共同second-Gram头零层的原first-jet平方给非零Δ(A)，deg≤300，绝对QQ纯位置核心≤3600。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-first-jet-discriminant-A-degree-300-and-constant-position-core-3600.md)保两次首一短除、全部Sylvester列差和整数Disc费用；原K的A1模3全四根给Disc1。先全重数A-Artin再两点4×3及纯位置支持；纯权/mixed支持/高PN/mean与原尺度仍完整外保，不称原图空，0数学执行。
+
 - **4281. 公式更正：4276第二整列P-series必须使用迹坐标Z₂=κQ_A,2。** [完整更正](results/R150-appendix-entire-curvature-zero-9240-core-P-series-trace-coordinate-kappa-correction.md)撤回原漏κ等式，核正确4218/4225父稿、一次项及全部乘积误差；直接修订4276。正确输入仍在同有限环内，故9240计数保留。误式未入任何已执行数学程序；旧成功/冻结不重播。
 
 - **4280. 已证明：Xi0两second-Gram头共同零面，真实曲率四次的两最低系数给普通1，有序两点/κ/odd的Artin纤维长度≤12。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-curvature-coefficient-unit-and-ordered-two-point-length-twelve.md)显式FK/GK与816身份不反新头；同五评价图先4再3，BC/first-Gram唯一返κ/δ，全部Gram/PN/mean/尺度和nil保。只限原共同零面，未排空，0数学执行。
