@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 from scipy.interpolate import CubicHermiteSpline
 
-from affine_macro_model import BASE,metric_key,specification,install_background
+from affine_macro_model import BASE,SUPPORT,metric_key,specification,install_background
 from annulus_lobatto import Annulus,Q,R,W,fl,SOURCES,digest,assemble,restrict_or_lift,physical,interpolated,polynomials,values
 from annulus_steer import curv
 from annulus_node_nullspace import correction
@@ -13,6 +13,41 @@ from annulus_node_nullspace import correction
 def read(path):return json.loads(path.read_text())
 def write(path,row):path.write_text(json.dumps(row,indent=2,allow_nan=False)+'\n')
 def accepted(path):return next(v for v in read(path.parent/'history.json') if v.get('accepted') and v['field_sha256']==digest(path))
+
+
+def refined_knots(model,t,sub,spacing,start):
+    """Preserve every input x knot and add physical subdivisions and true support switches."""
+    if sub==1 and spacing==0:return t
+    radial=np.asarray(model.background(t)[0]).copy();radial[-1]=R
+    assert np.all(np.diff(radial)>0) and 0<start<R
+    fixed=sorted({float(v) for _,l,u in SUPPORT for v in (l,u)}|{start,R})
+    pieces=[]
+    for i,(l,u) in enumerate(zip(t[:-1],t[1:])):
+        extra=[l+(u-l)*j/sub for j in range(sub)]
+        if spacing and radial[i+1]>start:
+            lo=max(start,radial[i]);hi=radial[i+1]
+            cuts=[lo]+[v for v in fixed if lo<v<hi]+[hi]
+            for a,b in zip(cuts,cuts[1:]):
+                count=max(1,int(np.ceil((b-a)/spacing)))
+                for j in range(count+1):
+                    rr=a+(b-a)*j/count
+                    if radial[i]<rr<radial[i+1]:
+                        x=np.log(rr/model.ri)
+                        if l<x<u:extra.append(float(x))
+        # Keep an original endpoint on collisions at the x rounding scale. An exact
+        # rational physical support endpoint can differ from this by a few ulps;
+        # the continuous audit splits again at its exact declared input radius.
+        tol=8*max(np.spacing(float(u)),np.spacing(float(l)))
+        kept=[l]
+        for value in sorted(extra):
+            if value-kept[-1]>tol and u-value>tol:kept.append(value)
+        pieces.extend(kept)
+    knots=np.r_[pieces,t[-1]]
+    assert np.all(np.diff(knots)>0) and np.array_equal(knots[np.searchsorted(knots,t)],t)
+    if spacing:
+        r=np.asarray(model.background(knots)[0]).copy();r[-1]=R
+        assert np.max(np.minimum(np.diff(r),np.maximum(r[1:]-start,0)))<=spacing*(1+1e-11)
+    return knots
 
 
 def main():
@@ -31,6 +66,8 @@ def main():
     p.add_argument('--step',type=float,default=.25);p.add_argument('--min-step',type=float,default=1/65536)
     p.add_argument('--tol',type=float,default=3e-9);p.add_argument('--iterations',type=int,default=13)
     p.add_argument('--max-attempts',type=int,default=120);p.add_argument('--sub',type=int,default=1)
+    p.add_argument('--macro-spacing',type=float,default=0.,help='Maximum added radial spacing in physical units; zero preserves the existing mesh')
+    p.add_argument('--macro-start',type=float,default=.018,help='Refine physical radii beyond this point, splitting at every fixed macro support')
     p.add_argument('--full-dn',action='store_true',help='Differentiate with respect to every independent outer height, including every low mode')
     p.add_argument('--dn-batch',type=int,default=16);p.add_argument('--audit-newton',action='store_true')
     a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
@@ -109,9 +146,10 @@ def main():
     md=make(a.angles);ck=make(max(2*a.angles,512));t=f['x']
     assert t[0]==0 and t[-1]==grid[1]
     y=restrict_or_lift(f['y'].T,m);v=restrict_or_lift(f['dy'].T,m)
-    if a.sub>1:
+    assert a.macro_spacing>=0 and np.isfinite(a.macro_spacing)
+    if a.sub>1 or a.macro_spacing:
         interp=CubicHermiteSpline(t,y,v)
-        t=np.r_[(t[:-1,None]+np.diff(t)[:,None]*np.arange(a.sub)/a.sub).ravel(),t[-1]];y,v=interp(t),interp(t,1)
+        t=refined_knots(md,t,a.sub,a.macro_spacing,a.macro_start);y,v=interp(t),interp(t,1)
     x=np.c_[y,v];base,domain=assemble(md,t,x,1.);assert np.isfinite(base).all() and domain>0
     # R_tau(X)=F(X)-(1-tau)F(X0), with unchanged g and prescribed current trace.
     # Only tau=1 is counted as an accepted unmodified physical annulus.
@@ -159,7 +197,7 @@ def main():
     trace_sha=digest(a.rim_vector) if a.rim_vector else digest(a.rim_shoulder/'summary.json') if a.rim_shoulder else metric_key(rim_source)
     status=dict(accepted=True,field=dest.name,field_sha256=digest(dest),geometry=gg.name,geometry_file_sha256=digest(gg),metric=key,fixed_full_geometry=key,
                 base_field_sha256=str(f['base_field'].item()) if 'base_field' in f else src,source_sha256=SOURCES,port_sha256=digest(a.port),frequency_port_modes=len(port['D']),
-                source_field_sha256=src,physical_depth=a.physical_depth,stage_count=port['stages'],physical_graph_sha256=port['graph_sha256'],original_annular_metric=BASE,target_sha256=trace_sha,rim=rim_source,represented_frequencies=list(range(2,2*m+1,2)),modes=m,angles=a.angles,radial_nodes=len(t),R=R,W=W,scale=float(f['scale']),fraction=1.,original_node_mid_boundary_residual=float(max(abs(res))),
+                source_field_sha256=src,added_macro_maximum_step=a.macro_spacing,added_macro_start=a.macro_start,physical_depth=a.physical_depth,stage_count=port['stages'],physical_graph_sha256=port['graph_sha256'],original_annular_metric=BASE,target_sha256=trace_sha,rim=rim_source,represented_frequencies=list(range(2,2*m+1,2)),modes=m,angles=a.angles,radial_nodes=len(t),R=R,W=W,scale=float(f['scale']),fraction=1.,original_node_mid_boundary_residual=float(max(abs(res))),
                 target_height_hex=list(map(float.hex,map(float,H))),coefficients_hex=list(map(float.hex,map(float,c))),native_model=near,native_boundary_sha256=digest(a.boundary) if a.boundary else None,
                 anchor_field_sha256=digest(a.native_anchor_field or a.field) if a.boundary else None,nonlinear_deep_at_this_field=False,homotopy_points=successes,checks=checks,minS=float(np.min(S)),sampled_local_principal=float(np.max(K)))
     write(a.out/'history.json',[status]);write(a.out/'final.json',status)

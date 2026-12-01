@@ -403,3 +403,5 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 - [R166：同一.4实际有限环的PSD框曲率界](results/R166-macro04-actual-curvature-psd-frame.md)：保rr协变误差严格零，对已返Cartan/曲率包用精确有理PSD证明所有实际主曲率<3.349469；不重算场，圆参考框范围明确，metric/真实深框/整面及精化仍欠。
 
 - [R167：固定.4末圈的连续标量接缝与真实Frenet均值](results/R167-macro04-continuous-scalar-rim.md)：原五次/积分P及字面U分别计算，精确全角上确界和验证复球积分给坡缝严格正下界.00084807474257388518；全角正支、零模与二阶不互换。单物理圈结论，完整Cartesian接合仍欠。
+
+- [R168：固定.4粗宏环的连续全角余差下界](results/R168-macro04-true-radial-residual.md)：精确Bernstein/Parseval给宏带权绝对Darboux积分>5.41298841742e−6，保留角模已贡献>5.41298836823e−6，主要在原679–681跨度；绝对Cartan证法仅加密包络不能过门，实际度量仍可有符号抵消。立即接同g原径向重求。

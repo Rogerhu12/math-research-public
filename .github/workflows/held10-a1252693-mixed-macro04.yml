@@ -1,0 +1,225 @@
+name: Held10 macro04 free mixed-rim replay
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-a1252693-mixed-macro04.yml']
+  workflow_dispatch: null
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-macro04-mixed-${{ github.run_id }}
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: ce522799c9b9f58ac9b9ea1c1310de3e89204166
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  ring:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    outputs:
+      fields: ${{ steps.readout.outputs.fields }}
+      any_field: ${{ steps.readout.outputs.any_field }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Read and compare the actual rules and signed scientific sources
+      run: |
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        mkdir -p "$RUNNER_TEMP/science"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/science/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'SOURCE'
+        import json,os,subprocess
+        from pathlib import Path
+        p=Path(os.environ['TOPIC'])/'scripts/resume_a1252693'
+        wanted={'geometry/annulus_mixed_rim.py':'3f0e0daf14610ec9e5b01196e77c546e12b7897b',
+                'twofold/e459_mixed_shoulder.py':'21ac79bea0628a87d5affc2e3b9a5b13f9a9faea',
+                'twofold/e459_mixed_return.py':'778a16df68a175a073dc5abd713ad346dc2c85d9',
+                'twofold/physical_port.py':'6884b9b55b0f1edefefc848df8130bee14a0b775',
+                'twofold/shoulder_rim.py':'606af329e455ae39cbd7dfafef186ca0f6e3e3da',
+                'twofold/shoulder_dn_jac.py':'270ae040c6dbcbaac84b0ffc08a52ab2ad87c676'}
+        for name,source in wanted.items():
+            if subprocess.check_output(['git','hash-object',str(p/name)],text=True).strip()!=source:raise ValueError(name)
+        subprocess.run(['python','-m','py_compile',*map(str,[p/name for name in wanted])],check=True)
+        (Path(os.environ['RUNNER_TEMP'])/'science/source-blobs.json').write_text(json.dumps(wanted,indent=2)+'\n')
+        SOURCE
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15513542776'
+        run-id: '46686173152'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/feedback
+    - name: Solve the coupled physical rim rows with all modal heights free
+      run: |
+        timeout --signal=TERM --kill-after=15s 43m python -u "$TOPIC/scripts/resume_a1252693/twofold/e459_mixed_return.py" \
+          --operation ring --joint "$RUNNER_TEMP/joint" --feedback "$RUNNER_TEMP/feedback" \
+          --fractions '.01,.04,.125,.4,1' --out "$RUNNER_TEMP/science"
+    - name: Expose every completed original annulus even after a later solver exit
+      id: readout
+      if: always()
+      run: |
+        python - <<'PAID'
+        import hashlib,json,os
+        from pathlib import Path
+        ring=Path(os.environ['RUNNER_TEMP'])/'science/rings'
+        p=ring/'history.json'; rows=json.loads(p.read_text()) if p.is_file() else []
+        indices=[]
+        for i,r in enumerate(rows):
+            f=ring/r['field']
+            with f.open('rb') as h:d=hashlib.file_digest(h,'sha256').hexdigest()
+            if not (r['accepted'] and r['field_sha256']==d and r['original_Dirichlet_rows_at_actual_H']<3e-10 and r['mixed_physical_rows']<3e-10):raise ArithmeticError(r)
+            indices.append(i)
+        with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+            print('fields='+json.dumps(indices if indices else [-1]),file=f)
+            print('any_field='+str(bool(indices)).lower(),file=f)
+        print('PAID_MIXED_FRACTIONS',[(r['fraction'],r['field_sha256']) for r in rows],flush=True)
+        PAID
+    - name: Refresh public rules and bind all paid outputs
+      if: always()
+      run: |
+        mkdir -p "$RUNNER_TEMP/science"
+        if test -d "$RUNNER_TEMP/rules"; then
+          git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/science/rules-read-heads.txt"
+        fi
+        python - <<'MANIFEST'
+        import hashlib,json,os
+        from pathlib import Path
+        out=Path(os.environ['RUNNER_TEMP'])/'science'
+        def sha(p):
+            with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+        hashes={str(p.relative_to(out)):sha(p) for p in out.rglob('*') if p.is_file()}
+        (out/'manifest.json').write_text(json.dumps(hashes,indent=2)+'\n')
+        MANIFEST
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-macro04-mixed-ring-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/science
+        if-no-files-found: error
+        retention-days: 90
+  shoulder:
+    needs: ring
+    if: ${{ always() && needs.ring.outputs.any_field == 'true' }}
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        field: ${{ fromJSON(needs.ring.outputs.fields) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Read and compare the actual rules and signed scientific sources
+      run: |
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        mkdir -p "$RUNNER_TEMP/science"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/science/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        python - <<'SOURCE'
+        import json,os,subprocess
+        from pathlib import Path
+        p=Path(os.environ['TOPIC'])/'scripts/resume_a1252693'
+        wanted={'geometry/annulus_mixed_rim.py':'3f0e0daf14610ec9e5b01196e77c546e12b7897b',
+                'twofold/e459_mixed_shoulder.py':'21ac79bea0628a87d5affc2e3b9a5b13f9a9faea',
+                'twofold/e459_mixed_return.py':'778a16df68a175a073dc5abd713ad346dc2c85d9',
+                'twofold/physical_port.py':'6884b9b55b0f1edefefc848df8130bee14a0b775',
+                'twofold/shoulder_rim.py':'606af329e455ae39cbd7dfafef186ca0f6e3e3da',
+                'twofold/shoulder_dn_jac.py':'270ae040c6dbcbaac84b0ffc08a52ab2ad87c676'}
+        for name,source in wanted.items():
+            if subprocess.check_output(['git','hash-object',str(p/name)],text=True).strip()!=source:raise ValueError(name)
+        subprocess.run(['python','-m','py_compile',*map(str,[p/name for name in wanted])],check=True)
+        (Path(os.environ['RUNNER_TEMP'])/'science/source-blobs.json').write_text(json.dumps(wanted,indent=2)+'\n')
+        SOURCE
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15507745739'
+        run-id: '46669413676'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/joint
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15513542776'
+        run-id: '46686173152'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/feedback
+    - uses: actions/download-artifact@v4
+      with:
+        name: held10-macro04-mixed-ring-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/returned-rings
+    - name: Restore the original physical shoulder and re-enter its complete equations at the free height
+      env:
+        FIELD_INDEX: ${{ matrix.field }}
+      run: |
+        python -u "$TOPIC/scripts/resume_a1252693/twofold/restore_sources.py" --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/native-shoulder"
+        timeout --signal=TERM --kill-after=15s 43m python -u "$TOPIC/scripts/resume_a1252693/twofold/e459_mixed_return.py" \
+          --operation shoulder --joint "$RUNNER_TEMP/joint" --feedback "$RUNNER_TEMP/feedback" \
+          --rings "$RUNNER_TEMP/returned-rings/rings" --index "$FIELD_INDEX" \
+          --source "$RUNNER_TEMP/native-shoulder/bundle/topics/visible-flexible-closed-surface" \
+          --out "$RUNNER_TEMP/science" --factors "$RUNNER_TEMP/scientific-factors"
+    - name: Refresh public rules and bind all paid outputs
+      if: always()
+      run: |
+        mkdir -p "$RUNNER_TEMP/science"
+        if test -d "$RUNNER_TEMP/rules"; then
+          git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/science/rules-read-heads.txt"
+        fi
+        python - <<'MANIFEST'
+        import hashlib,json,os
+        from pathlib import Path
+        out=Path(os.environ['RUNNER_TEMP'])/'science'
+        def sha(p):
+            with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+        hashes={str(p.relative_to(out)):sha(p) for p in out.rglob('*') if p.is_file()}
+        (out/'manifest.json').write_text(json.dumps(hashes,indent=2)+'\n')
+        MANIFEST
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-macro04-mixed-shoulder-${{ matrix.field }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/science
+        if-no-files-found: error
+        retention-days: 90

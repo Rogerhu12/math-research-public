@@ -124,6 +124,9 @@ def main():
     parser.add_argument('--workers',type=int,default=2)
     parser.add_argument('--angular-port',type=Path,help='Source-checked zero-height graph at the requested order and fixed depth')
     parser.add_argument('--angular-modes',type=int,choices=(32,40,42,44,48),default=32)
+    parser.add_argument('--nonlinear-steps',type=int,choices=(16,32,64),default=16,help='Actual original RK steps per represented profile before cusp subdivision')
+    for name in ('step-reference-work','step-reference-root','step-reference-boundary'):
+        parser.add_argument('--'+name,type=Path)
     parser.add_argument('--physical-depth',type=int,default=8,help='Explicit native depth at this same angular order and fixed physical metric')
     parser.add_argument('--depth-reference-port',type=Path,help='Genuine same-order native port at the separately recorded shorter depth')
     parser.add_argument('--depth-reference-field',type=Path,help='Its original field with identical material rim, radial scale and continuous metric')
@@ -203,6 +206,11 @@ def main():
     if angular_info:source['angular_validation']=angular_info
     if args.angular_port:source.update(angular_modes=M,actual_graph=digest(graph_file),accepted_geometry=digest(args.geometry) if args.geometry else None)
     if args.depth_port or deeper:source.update(physical_depth=depth,stage_count=stage_count,depth_graph_sha256=port['graph_sha256'])
+    if args.nonlinear_steps!=16:
+        from q151_step_refine import bind_refinement
+        source['nonlinear_integration_refinement']=bind_refinement(args,source,M,depth)
+    elif any((args.step_reference_work,args.step_reference_root,args.step_reference_boundary)):
+        raise ValueError('A step refinement requires a genuinely larger original RK grid')
     native.dump(work/'binding.json',source)
     packed=json.loads(gzip.decompress(graph_file.read_bytes()));graph=work/'graph.json'
     native.dump(graph,{k:[np.frombuffer(base64.b64decode(row),dtype='<f8').tolist() for row in packed[k]] for k in ['graphs','gains']})
@@ -226,8 +234,9 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
     cpp=ext/'frozen_flow_production.cpp';cpp.write_text(once(cpp.read_text(),'!(c.floor==.1||c.floor==.05)','c.floor!=.01'))
     prep=ext/'prepare_recovered_native.py';prep.write_text(once(prep.read_text(),'projectionFloor=.05','projectionFloor=.01'))
     exe=work/'batch';subprocess.run(['g++','-std=c++17','-O2','-fno-fast-math','-ffp-contract=off','-fexcess-precision=standard','-frounding-math','-DVF_BUILD_MAIN',cpp,'-o',exe,'-lm'],check=True)
-    ns=work/'native';subprocess.run([sys.executable,prep,'--source-topic',chord,'--dest',ns,'--native-cli',exe,'--modes',str(M),'--spacing','2','--quadrature','512','--steps','16','--workers',str(args.workers)],check=True)
-    cfg.update(modes=M,spacing=2,quadrature=512,steps=16,physicalSlopeFactor=float(1.1*h),microParent=CONFIG,solveTolerance=1e-9,chordMaxCorrections=3,maxIterations=12,traceFile=str(work/'trace.jsonl'))
+    ns=work/'native';subprocess.run([sys.executable,prep,'--source-topic',chord,'--dest',ns,'--native-cli',exe,'--modes',str(M),'--spacing','2','--quadrature','512','--steps',str(args.nonlinear_steps),'--workers',str(args.workers)],check=True)
+    cfg.update(modes=M,spacing=2,quadrature=512,steps=args.nonlinear_steps,physicalSlopeFactor=float(1.1*h),microParent=CONFIG,solveTolerance=1e-9,chordMaxCorrections=3,maxIterations=12,traceFile=str(work/'trace.jsonl'))
+    if args.nonlinear_steps!=16:cfg['auditSteps']=max(args.nonlinear_steps,cfg.get('auditSteps',0))
     run=work/'runtime.json';native.dump(run,cfg);manifest=ns/'native-manifest.json';root=ns/'repro/source-root'
     env=dict(os.environ,VISIBLE_FLEX_SOURCE_ROOT=str(root),CLOSING_TAIL_CACHE=str(root/'topics/large-amplitude-twist-flex/scripts'),
              VISIBLE_FLEX_NATIVE_MANIFEST=str(manifest),VISIBLE_FLEX_NATIVE_MANIFEST_SHA256=digest(manifest),VISIBLE_FLEX_NATIVE_RUN_DIR=str(work/'native-fields'),
@@ -236,6 +245,9 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
     for k in ('LD_LIBRARY_PATH','LD_PRELOAD'):env.pop(k,None)
     with subprocess.Popen(['node','--max-old-space-size=3800',ns/'scripts/950f-tail-stage-port-v3.mjs',run],env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True,start_new_session=args.export_input_only) as proc:
         ready=json.loads(proc.stdout.readline());native.dump(work/'ready.json',ready)
+        if args.nonlinear_steps!=16:
+            assert ready['cut']==native.read(args.step_reference_work/'ready.json')['cut']
+            assert native.read(manifest)['fixed_scope']['steps']==cfg['steps']==args.nonlinear_steps
         assert ready['parameters']['depth']==stage_count and ready['parameters']['physicalDepth']==depth
         if validate_field:
             from fractions import Fraction as Q
