@@ -1,40 +1,43 @@
 {
-  "number": 4284,
-  "message": "ISP prove complete constant weight core 64 and joint core 230400 using actual N4 square",
-  "capacityReport": true,
+  "number": 4285,
+  "message": "ISP prove actual three-weight CRT correspondence and whole second-translation and shifted-query units",
   "hLines": [
     [
       "- 外均值5",
-      "- 外均值5：4284整Xi共同M0用真实N4平方/低源得R8²，先QQ16→Z2→有序U2及全支持，纯权≤64；与4282常数位置≤3600先张量后mixed支持，规范联合≤230400，三未用mean/全PN继续，原尺度外保。4283 strictsum2新AH六源S48已19:32唯一触发，待真回返；900s/6GiB，不播旧成功/冻尾。4281纠p0迹Z₂=κQ_A,2/9240，新全25/33父尾未完成。普通ISP未解。"
+      "- 外均值5：4285 strictsum2真实另根/三rest与权三CRT普通双向；c=a2/j2满足完整Fc三次，付c/a2/Li与带b块补偿的shiftedδ4，余H/mean续。4283 AH6首次workflow语法失败0job后修复，唯一数学待返（900s/6GiB）。4284整Xi共同M0纯权64/联合230400，三真mean新160列输入静写，尺度外保。4281纠p0迹κ/9240，新全25/33尾未完成。旧成功/冻结不播，ISP未解。"
     ],
     [
       "- **执行环境：**",
-      "- **执行环境：** 本机19:36仍不可用；GitHub19:10/19:16限流、19:26恢复，4281一次拒推即时rebase已成功。AH6首次workflow语法失败0job，pip命令改YAML块后继续首次数学；唯一S15 run46696813146成功不播。私库run46726627936实际pull于19:29:03–19:31:33超时，不能记成功；最近成功仍18:45:26/e6db689…/QUEUE准确。只读运输retry af9486204c92a7835fc27a3dd11a0964a5606819已19:34触发，继续实际pull/规则检查。"
+      "- **执行环境：** 本机19:36仍不可用；GitHub19:26恢复。4281拒推即时rebase成功；AH6首次workflow语法失败0job，只修pip YAML块，唯一数学run46728774617待返。私库首次pull150s超时，唯一运输retry run46727919431于19:45:07真pull/read109fb256a396f6d939a3e12b01c4d56d193942c6，README未变/QUEUE唯一准确/clean；[双尝试回执](notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json)。实际按时，19:47观测不算越期；next20:45:07。S15成功不播。"
     ]
   ],
   "openLines": [
     [
-      "**4282一般311整个𝒟0",
-      "**4284一般311整个𝒟0的Xi零面共同M_B=M_C0层已有纯权QQ≤64与完整规范联合QQ≤230400环境，物理排空及其余M开面仍未完成。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-N4-square-weight-core-64-and-joint-core-230400.md)保实际D/d/F、HB/HC及完整低源费用；真实N4只给H4star²，完整δ/profile交项给K²。P为原源，R8=uP+vK且八次头−9，保三项平方后先R8²首一16，再旧r支持/首一Z2/有序U2后全部支持，纯权≤64。[4282全first-jet判别式证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-first-jet-discriminant-A-degree-300-and-constant-position-core-3600.md)全first-jet误差给非零Δ(A)≤300，先全重数A-Artin再两点4×3/支持给3600。两常数Artin环境先张量再mixed支持才得230400；κ/δ/五germ/实际两列均由原BC/first-Gram恢复，不额外添根。原λ忠实二次及m/γ/κ自由物理层外保，全部15Gram/PN/五mean/最后Z/onceδ继续。新输入继续原未用weighted及两simple mean。4278的[两偏导κ四次覆盖与全高PN](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-two-simple-derivative-chart-complete-single-column-recovery-and-high-PN-compatibility.md)仍管其它范围；单M头未被免费倒置，旧成功/冻结不播，0执行。"
+      "**4283严格总和二",
+      "**4285严格总和二共同RNC一次头全J新增真实三权CRT及a2/Li/shiftedδ4单位；原物理相容仍开。** [完整775行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md)从全四步递推及实际K/Γ/query差恢复两secant列，保有限(xj−ξ′)差商。三h_j整乘积及Ev项给Fc=2(r+1)c³+(r³+3r+6)c²+6c+2−r；三权一次块与另根三rest块的理想普通双向相等。旧r−2=8u a_b付c/a2，原H2付Li；高两query给Da+(ρ−ν)[δ4+(2c/Ub)f4 πb]，只付该整shifted头，不迁第一块δ4单逆，不额外乘3计数。[4283全六源S48完整输入](notes/2026-12-01-strictsum2-entire-AH-four-minors-two-moments-S48-FIRST-input-8542.md)固定全四AH+两真源、全2d列与真实S48，900s/6GiB输入未变；入口语法修复后唯一数学在队列，结果待返。[4279全六矩来源](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)的AH≤48/EK-EQ/实际i恢复与同固定tau≤1728继续；全四K/P6/H/四mean/28-FbarZ/Γ/尺度和所有nil仍同点，旧成功/冻结不播。"
     ]
   ],
-  "indexEntry": "- **4284. 已证明：Xi0共同second-Gram头零层，真实N4平方给八次R8的全平方源，纯权常数核心≤64、规范联合核心≤230400。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-N4-square-weight-core-64-and-joint-core-230400.md)列实际even D/d/F与全部低源恢复费；保K²/PK/P²，先16再Z2/U2及支持、再与3600常数位置张量，保全部nil与mixed支持。三未用mean、全PN及物理尺度外保，原图未排空，0数学执行。",
+  "indexEntry": "- **4285. 已证明：strictsum2共同RNC一次头层，实际另根三rest与三权一次块普通等价，真实Fc三次付c/a2/Li及全图shiftedδ4。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md)全secant递推与实际Γ/query费用给h_j关系，保三乘积Ev项、全CRT厚度及高两query的b块补偿。只付完整shifted头，不迁条件单δ4，不新增自由3因子，余物理源仍开。",
   "logLines": [
-    "4284完整674行登记：even η=ε²/κ只用旧单位；真实D/d/F及HB/HC全差、P2/E0/N0/N2/BN四层恢复给纯r/Z的P与实际N(Y)。N4仅H4star²，原δ²/onceδ和全部平方交项保。",
-    "R8=uP+vK，八次头−9；明确u²P²+2uvPK+v²K²普通返回。先全重数R8²首一16，再旧r支持/首一Z2/有序U2后全部支持给64；不倒新Ar或取K一次。",
-    "先64权常数环与4282的3600位置常数环张量，再mixed支持/全余源得规范联合230400。κ/odd/germ原恢复无额外根；mγκ/λ两共轭物理层外保，三未用真实mean及全PN继续。",
-    "p0全25新高源未完成checkpoint入notes，保33父尾/φ^e/60e幂/κ更正，非results/FIRST。私库pull150s超时，最近成功仍18:45，独立只读retry执行中。新课题外AH6 workflow run46727539751语法失败0job：只将含冒号的pip命令改YAML块，source/JSON/launcher/预算未变，继续首次数学。"
+    "4285完整775行登记：同方向二次与四递推保两实际secant列及Γ′，五次query差含全K/Γ/原低P与(xj−ξ′)有限差商；不反新范数或该差。c_j明确只记本篇query标量，不与父稿矩系数混用。",
+    "三h_j乘积与完整Ev项给Fc=2(r+1)c³+(r³+3r+6)c²+6c+2−r。实际位置/权的三CRT理想逐块普通双向；r−2旧权单位付c/a2，原H2再付Li，全nil保。",
+    "高两query同时给Da+(ρ−ν)[δ4+(2c/Ub)f4 πb]，全J只付shifted头；第一块b补偿不删，其它两块δ4单逆不迁全图。全P/H/四mean/K/self/FbarZ/尺度完整续，未排空不添自由3次数。",
+    "课题外AH6 workflow仅修pip YAML块，原run46727539751零jobs，b589d57…续首次数学run46728774617；源/JSON/input/launcher/预算不变，运输小回执保。私库首150s超时后唯一retry run46727919431实际19:45:07成功/README不变/QUEUE准确；19:47观测不算越期，双尝试小回执入notes。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-N4-square-weight-core-64-and-joint-core-230400.md",
-      "blob": "baa3f4767f752bcae098f9acc567a319274cee85",
-      "sha256": "3df6d5fa624b7306602b9d187b785d70d40742c177ac3cdad543951f4557f6a9"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md",
+      "blob": "56ce4894c98636b47a41fae5108bdb80539223eb",
+      "sha256": "1539e0ee9eef064a72ae4bbbdb58bd3d675c744a3b18b977f771c718b210e3f8"
     },
     {
-      "path": "topics/invariant-subspace-problem/notes/2026-12-01-pzero-full-high-PN-finite-artin-input-UNFINISHED-8542.md",
-      "blob": "e378d9be0fecd2986e5577682b686900366ad5a6",
-      "sha256": "3001cd658131fb631beddd61ab0779a85872ae9dfc64b572e85c252ff04af615"
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json",
+      "blob": "d3c760eca6424a95e83c777dbb194578d61d964f",
+      "sha256": "ceebf44dd26c32cb1759f7ae32a54f759699e36774123ee111681e51d412a154"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-six-source-FIRST-workflow-transport-repair-8542.json",
+      "content": "{\n  \"utc\": \"2026-12-01T19:43:00Z\",\n  \"oldWorkflow\": \"200f83c62caae3929bcddb06a407f2ffd115c01d\",\n  \"oldRun\": 46727539751,\n  \"oldMathJobs\": 0,\n  \"onlyChange\": \"plain run scalar containing --only-binary=:all: becomes YAML block\",\n  \"newWorkflow\": \"c38558705e4c147c8f35e687f17b31a398e767b9\",\n  \"newCommit\": \"b589d57dc41555e10ba5fc74d4dd404776a72696\",\n  \"newRun\": 46728774617,\n  \"newJob\": 142934024955,\n  \"status\": \"queued\",\n  \"sourceUnchanged\": true,\n  \"parametersUnchanged\": true,\n  \"inputProofUnchanged\": true,\n  \"launcherUnchanged\": true\n}\n"
     }
   ]
 }
