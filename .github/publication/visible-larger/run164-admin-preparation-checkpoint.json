@@ -234,32 +234,32 @@
       "git_blob_sha": "a9682df293cbb0b225edf08a89268a8a43488420"
     },
     {
-      "role": "Run164 complete independent configuration; actual S pending ordinary publication",
+      "role": "Run164 final independent administration configuration bound to actual scientific S",
       "path": ".github/administrative/visible-larger-run164/run164-admin-config.json",
       "name": "run164-admin-config.json",
-      "bytes": 4110,
-      "sha256": "70bb5f098d1d91956cee4318421462b6884a335886ba51d59476753bf9624742",
-      "git_blob_sha": "0039be9b43489d2785ab783f8057d6adc1dba0b6"
+      "bytes": 4513,
+      "sha256": "f50f6e175eca74f9d9a838c57b5ea8562abbb80dac25ff1d41ef76482eb40cda",
+      "git_blob_sha": "6c76a4bb0d98dbb7a55c5b7b79b8750e93c8c81b"
     },
     {
-      "role": "Run164 complete nine-science eleven-administration manifest; actual S pending",
+      "role": "Run164 final complete packet manifest bound to actual scientific S",
       "path": ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
       "name": "run164-packet-manifest.json",
-      "bytes": 12599,
-      "sha256": "90bcd7f2c01ba4d83b168d85416ee8f4f48e675bbf96bbecf22439bae0e747a9",
-      "git_blob_sha": "38747bfc8e2fd6c52bac7cbdb0fbd468c5d9fc65"
+      "bytes": 12811,
+      "sha256": "8badbd931b443a78f339ef9d6c67f9ccbd88f04d0b35422be6fe47395bbd4b86",
+      "git_blob_sha": "4c3756b56564fc27e1ba2fec8b0177aa5ab30b73"
     },
     {
-      "role": "Run164 complete INACTIVE first-launch request; no actual S/A invented",
+      "role": "Run164 final main-INACTIVE first-launch request with actual scientific S",
       "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
       "name": "run164-first-launch-request.json",
-      "bytes": 1592,
-      "sha256": "1220d33af612d59d343397919b48104954657c283399ab92d7b898c9687b543a",
-      "git_blob_sha": "15354acf37da870774121f0cac30db4243cd83aa"
+      "bytes": 1588,
+      "sha256": "a917a2d5c775ad2c652a9a6d86d374ccfb425ebc17a4d1fe7f8371dd04fede91",
+      "git_blob_sha": "34a3444392fa21eebf78ac0081872612e367d0a4"
     }
   ],
-  "current_scientific_source_commit": null,
-  "status": "COMPLETE_TEXT_PENDING_ACTUAL_S_BINDING",
+  "current_scientific_source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+  "status": "COMPLETE_FINAL_TEXT_BOUND_TO_ACTUAL_S_MAIN_REQUEST_INACTIVE",
   "identity_inventory": {
     "science_files": 9,
     "new_science": 7,
@@ -273,5 +273,73 @@
   "budget_changed": false,
   "old_state_reused_or_relabeled": false,
   "refs_modified": false,
-  "science_started": false
+  "science_started": false,
+  "final_S_binding": {
+    "scientific_source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+    "actual_scientific_publication": {
+      "actual_main_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+      "root_reported_actual_pull_utc": "2026-12-01T14:55:08.911733Z",
+      "root_reported_ordinary_cli_returned_utc": "2026-12-01T14:55:16Z",
+      "actual_returncode": 0,
+      "run_id": null,
+      "job_id": null,
+      "source": "Root observed complete ordinary CLI publication213; no scientific run or PID claimed.",
+      "whole_fixed_paths_verified": [
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_r1277_baseline.py",
+          "bytes": 4634,
+          "git_blob_sha": "b7ec3c6185e39cd45328855922cc63f01f5655e0"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_geometry.py",
+          "bytes": 5734,
+          "git_blob_sha": "628f9f68135f650e7bd96c19273af7780818542c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_solver.py",
+          "bytes": 16545,
+          "git_blob_sha": "6ab6ce5a4d83646bc525c3f5a0b5682a16b7d7f9"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/run164_rank_one_torus/run164_torus_audit.py",
+          "bytes": 27428,
+          "git_blob_sha": "11f5b0c3fe902826756852679c768d5702e61021"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-joint-frozen-metric.md",
+          "bytes": 13763,
+          "git_blob_sha": "5a08ecbe6cbf33017e4d165b9e3a553803bc6346"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-parameters.json",
+          "bytes": 13550,
+          "git_blob_sha": "d104e3a6278efdd867805858b559a02e7c13921c"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_geometry.py",
+          "bytes": 23003,
+          "git_blob_sha": "9d7d7bff8232d145894ab5a0aeab41b636b95a54"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/scripts/run158_spindle_cores/run158_spindle_solver.py",
+          "bytes": 23548,
+          "git_blob_sha": "7a54ccdbe9ccae269e7a718439dcc8aea6daad9a"
+        },
+        {
+          "path": "topics/visible-flex-larger-amplitude/computations/run164-rank-one-torus-request.json",
+          "bytes": 22546,
+          "git_blob_sha": "f962dcafc92ec63512fa9d39e3ab8abca8f75668"
+        }
+      ]
+    },
+    "files_changed_only": [
+      ".github/administrative/visible-larger-run164/run164-admin-config.json",
+      ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
+      ".github/administrative/visible-larger-run164/run164-first-launch-request.json"
+    ],
+    "eight_complete_code_and_protocol_files_unchanged": true,
+    "independent_administrative_A_not_yet_assigned": true,
+    "main_authorize": "DO_NOT_START",
+    "scientific_execution": false
+  }
 }

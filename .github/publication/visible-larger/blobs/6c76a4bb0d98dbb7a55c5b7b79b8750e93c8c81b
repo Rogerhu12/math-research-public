@@ -1,0 +1,67 @@
+{
+  "schema": "run164-reviewed-administration-v1",
+  "session_name": "Astra-larger-Run164-20261201",
+  "approved_readmes": {
+    "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "topics/visible-flex-larger-amplitude/README.md": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e"
+  },
+  "publication_interval_seconds": 3000,
+  "publication_retry_seconds": 60,
+  "max_rule_pull_age_seconds": 3600,
+  "worker_soft_seconds": 17400,
+  "dependencies": [
+    "numpy==1.26.4",
+    "scipy==1.13.1",
+    "torch==2.5.1+cpu",
+    "matplotlib==3.9.2",
+    "mpmath==1.3.0",
+    "--extra-index-url",
+    "https://download.pytorch.org/whl/cpu"
+  ],
+  "rule_changes": "Store only actual README differences; retain every original checkpoint; root must read the actual differences and explicitly update the administrative binding before further execution.",
+  "source_separation": "All scientific sources and original parameters stay in the immutable topic checkout. This administrative checkout and its actual workflow SHA must equal the independently declared immutable administrative commit.",
+  "completion_scope": "A time limit only hands the unchanged remaining budget to an actual artifact-backed continuation. This administration cannot claim topic completion.",
+  "publication_scope": "Full actual pull histories, worker histories, raw scientific arrays and entire original parent files remain in complete public artifacts. The topic note keeps current task identities and immutable actual parent pointers.",
+  "actual_reviewed_rule17": {
+    "author_commit": "5188aa23db85b265905638ba215f7a70c3be79d2",
+    "previous": "99c5ad8d06e939e6cfbbab1afdeffa5463f15f18",
+    "current": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "scope": "Only new rule17: environmental interruptions require backoff/retry and concurrent continued research; preserve full inputs and record interruptions/recovery in HANDOFF. Scientific source and budget remain unchanged.",
+    "difference_read_before_utc": "2026-12-01 11:28:23 UTC"
+  },
+  "scientific_namespace": "Only the nine complete Run164 originals (seven new files plus two pinned Run158 Python source dependencies) and this run's own actual complete parents. Earlier Run159/160/163 states are never inputs or relabeled Run164.",
+  "actual_read_retry": {
+    "only": "GET metadata, actual immutable artifact ZIP and complete Git tree metadata",
+    "delays_seconds": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      60
+    ],
+    "post_retry": false,
+    "missing_current_receipt": "Recover the exact whole actual raw artifact and original worker-result; if still unknown preserve administrative gap and do not dispatch."
+  },
+  "raw_size_policy": "All original ZIP, NPZ, checkpoint and mesh bytes are retained at their actual sizes. No 5 MB or other raw-artifact size threshold changes scientific acceptance, sample grids or budgets.",
+  "prepare_scope": "Complete independent administrative source preparation, bound to actual ordinary-published scientific S. The main first-launch request remains INACTIVE; actual independent administrative A is assigned only after separate ordinary publication. No scientific run, PID or result is invented.",
+  "original_scientific_source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+  "original_scientific_publication": {
+    "status": "ACTUAL_ORDINARY_CLI_SCIENTIFIC_PUBLICATION_COMPLETE",
+    "actual_main_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
+    "run_id": null,
+    "job_id": null,
+    "source": "Root observed publication213 completing by ordinary CLI; all nine scientific paths and Git/byte identities were independently verified at this fixed actual S. No scientific process has been launched by this preparation.",
+    "independent_administrative_commit": "Assigned only after separate ordinary publication; not the scientific source identity.",
+    "actual_root_observed_pull_utc": "2026-12-01T14:55:08.911733Z",
+    "actual_root_observed_cli_returned_utc": "2026-12-01T14:55:16Z",
+    "actual_returncode": 0
+  },
+  "template_administration": {
+    "run": 163,
+    "delivery_git_blob_sha": "7ac1f61155463290a8a4aadfcab531c303d32824",
+    "delivery_bytes": 12702,
+    "delivery_sha256": "ce6b047a887733185762fc8ca17878d69d8aadb7e181de3596dbef5ce401bf25",
+    "scope": "Whole prior administrative source was read; original driver budget/completion/parent supervision is unchanged except the independent namespace. Run164 scientific state keys are determined only by the original Run164 producers."
+  }
+}

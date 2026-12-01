@@ -2,8 +2,8 @@
   "schema": "run164-independent-complete-administrative-delivery-v1",
   "prepared_utc": "2026-12-01 14:33:14 UTC",
   "repository": "Rogerhu12/math-research-public",
-  "status": "COMPLETE_ELEVEN_TEXTS_MAIN_INACTIVE_ACTUAL_S_PENDING",
-  "original_scientific_source_commit": null,
+  "status": "FINAL_COMPLETE_ADMIN_BOUND_TO_ACTUAL_S_MAIN_REQUEST_INACTIVE",
+  "original_scientific_source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
   "files": [
     {
       "role": "Run164 complete independent administrative source",
@@ -70,32 +70,32 @@
       "git_blob_sha": "a9682df293cbb0b225edf08a89268a8a43488420"
     },
     {
-      "role": "Run164 complete independent configuration; actual S pending ordinary publication",
+      "role": "Run164 final independent administration configuration bound to actual scientific S",
       "path": ".github/administrative/visible-larger-run164/run164-admin-config.json",
       "name": "run164-admin-config.json",
-      "bytes": 4110,
-      "sha256": "70bb5f098d1d91956cee4318421462b6884a335886ba51d59476753bf9624742",
-      "git_blob_sha": "0039be9b43489d2785ab783f8057d6adc1dba0b6"
+      "bytes": 4513,
+      "sha256": "f50f6e175eca74f9d9a838c57b5ea8562abbb80dac25ff1d41ef76482eb40cda",
+      "git_blob_sha": "6c76a4bb0d98dbb7a55c5b7b79b8750e93c8c81b"
     },
     {
-      "role": "Run164 complete nine-science eleven-administration manifest; actual S pending",
+      "role": "Run164 final complete packet manifest bound to actual scientific S",
       "path": ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
       "name": "run164-packet-manifest.json",
-      "bytes": 12599,
-      "sha256": "90bcd7f2c01ba4d83b168d85416ee8f4f48e675bbf96bbecf22439bae0e747a9",
-      "git_blob_sha": "38747bfc8e2fd6c52bac7cbdb0fbd468c5d9fc65"
+      "bytes": 12811,
+      "sha256": "8badbd931b443a78f339ef9d6c67f9ccbd88f04d0b35422be6fe47395bbd4b86",
+      "git_blob_sha": "4c3756b56564fc27e1ba2fec8b0177aa5ab30b73"
     },
     {
-      "role": "Run164 complete INACTIVE first-launch request; no actual S/A invented",
+      "role": "Run164 final main-INACTIVE first-launch request with actual scientific S",
       "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
       "name": "run164-first-launch-request.json",
-      "bytes": 1592,
-      "sha256": "1220d33af612d59d343397919b48104954657c283399ab92d7b898c9687b543a",
-      "git_blob_sha": "15354acf37da870774121f0cac30db4243cd83aa"
+      "bytes": 1588,
+      "sha256": "a917a2d5c775ad2c652a9a6d86d374ccfb425ebc17a4d1fe7f8371dd04fede91",
+      "git_blob_sha": "34a3444392fa21eebf78ac0081872612e367d0a4"
     }
   ],
   "administrative_file_count": 11,
-  "administrative_whole_bytes": 153576,
+  "administrative_whole_bytes": 154187,
   "scientific_files": [
     {
       "name": "baseline",
@@ -168,28 +168,28 @@
     "sha256": "f6d7ee19e17c500cec02dee23ff4d38aa7b3206d3d0ae4c5ee7c74a09c154483"
   },
   "packet_manifest": {
-    "role": "Run164 complete nine-science eleven-administration manifest; actual S pending",
+    "role": "Run164 final complete packet manifest bound to actual scientific S",
     "path": ".github/administrative/visible-larger-run164/run164-packet-manifest.json",
     "name": "run164-packet-manifest.json",
-    "bytes": 12599,
-    "sha256": "90bcd7f2c01ba4d83b168d85416ee8f4f48e675bbf96bbecf22439bae0e747a9",
-    "git_blob_sha": "38747bfc8e2fd6c52bac7cbdb0fbd468c5d9fc65"
+    "bytes": 12811,
+    "sha256": "8badbd931b443a78f339ef9d6c67f9ccbd88f04d0b35422be6fe47395bbd4b86",
+    "git_blob_sha": "4c3756b56564fc27e1ba2fec8b0177aa5ab30b73"
   },
   "inactive_main_request": {
-    "role": "Run164 complete INACTIVE first-launch request; no actual S/A invented",
+    "role": "Run164 final main-INACTIVE first-launch request with actual scientific S",
     "path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
     "name": "run164-first-launch-request.json",
-    "bytes": 1592,
-    "sha256": "1220d33af612d59d343397919b48104954657c283399ab92d7b898c9687b543a",
-    "git_blob_sha": "15354acf37da870774121f0cac30db4243cd83aa"
+    "bytes": 1588,
+    "sha256": "a917a2d5c775ad2c652a9a6d86d374ccfb425ebc17a4d1fe7f8371dd04fede91",
+    "git_blob_sha": "34a3444392fa21eebf78ac0081872612e367d0a4"
   },
   "source_review_checkpoint": {
-    "role": "Run164 complete original source-review and identity checkpoint",
+    "role": "Run164 complete final source review and actual S binding checkpoint",
     "path": ".github/publication/visible-larger/run164-admin-preparation-checkpoint.json",
     "name": "run164-admin-preparation-checkpoint.json",
-    "bytes": 13165,
-    "sha256": "f2679e9877f98b8ef56013b2e1155a6b491e243685350dc8ef5044416318301d",
-    "git_blob_sha": "51400cd75bd534b615c301833ff088a30d688ff0"
+    "bytes": 16328,
+    "sha256": "f42b6da0c897eabce513e5100f48ed10d2a07ed57b98e2eb1220a6e82702ea38",
+    "git_blob_sha": "fc97b511cb932dfe7c321963dcc97a175e587f19"
   },
   "ordinary_cli_publication": {
     "root_exclusively_owns_refs": true,
@@ -199,19 +199,19 @@
       ".github/workflows/visible-larger-run164-first-launch.yml"
     ],
     "required_scope": "Publish all eleven complete final files by ordinary CLI. Science remains the exact nine original members; seven new164 files and two immutable158 source dependencies.",
-    "pending_actual_S": "Root supplies the actual ordinary-published scientific commit. Only config, manifest, INACTIVE request and this delivery need identity refresh; the eight already-bound code/protocol files stay whole and unchanged.",
     "main_first_launch_request_remains": "INACTIVE / DO_NOT_START",
-    "administrative_A": "Actual independently published A; not guessed and not equal to S by assumption."
+    "administrative_A": "Actual independently published A; not guessed and not equal to S by assumption.",
+    "actual_S_binding": "Actual scientific S 3c82e6c479a9b360b50c64948f1fa7647e1a4691 is now bound in config/manifest/INACTIVE request. Their complete refreshed identities are in this final delivery; all eight code/protocol identities are unchanged."
   },
   "actual_launch": {
-    "source_commit": null,
+    "source_commit": "3c82e6c479a9b360b50c64948f1fa7647e1a4691",
     "control_ref": "visible-larger-run164-control",
     "launch_ref": "visible-larger-run164-launch",
     "workflow": ".github/workflows/visible-larger-run164-rank-one-torus.yml",
     "bootstrap_workflow": ".github/workflows/visible-larger-run164-first-launch.yml",
     "request_path": ".github/administrative/visible-larger-run164/run164-first-launch-request.json",
     "root_activation_edits": [
-      "Bind real published S into final config/manifest/request before the A publication.",
+      "Scientific S is already bound to its actual ordinary publication. Publish these complete eleven administration files independently to obtain actual A.",
       "After that independent publication set admin_source_commit to actual A only in the dedicated launch-ref request; preserve its final manifest/launcher whole identities.",
       "Set authorize START_THE_COMPLETE_ORIGINAL_RUN164 only in that dedicated active copy; main remains INACTIVE.",
       "Point separate new control ref at A and ordinary-push only the single active request change on the separate new launch ref. Preserve all other runs/control refs."
