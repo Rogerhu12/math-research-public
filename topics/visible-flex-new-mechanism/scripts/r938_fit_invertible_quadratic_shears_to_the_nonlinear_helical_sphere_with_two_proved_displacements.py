@@ -32,7 +32,7 @@ from r938_quadratic_transverse_ambient_shears_of_the_attained_seven_update_helic
 
 def main():
     parser=argparse.ArgumentParser()
-    for name in ('request','seven','parent','prior15','prior20','grid','endpoint','out'):parser.add_argument(name,type=Path)
+    for name in ('request','aborted','seven','parent','prior15','prior20','grid','endpoint','out'):parser.add_argument(name,type=Path)
     a=parser.parse_args();cfg=json.loads(a.request.read_bytes());a.out.mkdir(exist_ok=True,parents=True)
     donor,old20=receiver(a.prior20,cfg['prior20']);donor15,old15=receive15(a.prior15,cfg['prior15'],donor,old20)
     donor2,old2=receive_two(a.parent,cfg['parent'],cfg['prior15'],cfg['prior20'])
@@ -59,6 +59,20 @@ def main():
         or seven['free_normal_comparisons'][-1]['lower']!=cfg['seven_delta_E']
         or seven['initial_companion']['position_upper']!=cfg['initial_error']):
         raise ValueError('different seven-update shape, clock, registered pair, companion or unregistered image comparison')
+    pin=cfg['recovered_setup']
+    if a.aborted.stat().st_size!=pin['bytes'] or hashlib.sha256(a.aborted.read_bytes()).hexdigest()!=pin['sha256']:
+        raise ValueError('wrong official saved setup archive')
+    with zipfile.ZipFile(a.aborted) as z:
+        names=[n for n in z.namelist() if Path(n).name=='state.json']
+        if len(names)!=1:raise ValueError('one aborted state required')
+        raw_saved=z.read(names[0]);saved=json.loads(raw_saved)
+    if (saved['identity']!=pin['identity'] or saved['seven']!=cfg['seven'] or saved['inherited_seven_sha256']!=digest(old7)
+        or saved['working_retained'] or saved['trials'] or saved['cursor'] or saved['transformations'] or saved['reports']
+        or 'unhashable' not in saved['status'] or sum(saved['cost_ns'].values())!=saved['total_exclusive_ns']):
+        raise ValueError('different original unhashable-centre failure or paid scientific state')
+    prior_setup=dict(status=saved['status'],previous_exclusive_ns=saved['total_exclusive_ns'],old_cost_ns=saved['cost_ns'],
+                     archived_state_sha256=hashlib.sha256(raw_saved).hexdigest())
+    print('R938_PRIOR_SHEAR_SETUP',json.dumps(prior_setup),flush=True)
     stamp=time.perf_counter_ns();admin=0;fees={};stack=[]
     geomnodes=np.asarray(donor['time_nodes']);nodes=np.asarray(donor['node_coefficients']);flow=np.asarray(donor['nonlinear_time_controls'])
     if tuple(grid['time_nodes'])!=tuple(geomnodes) or digest(nodes)!=donor['node_sha256'] or digest(flow)!=donor['edge_sha256']:
@@ -82,7 +96,7 @@ def main():
         costs=dict(fees);costs['remaining_numerical_control']=max(0,time.perf_counter_ns()-stamp-admin-sum(costs.values()))
         def write():
             code=hashlib.sha256(json.dumps(changes,sort_keys=True,separators=(',',':')).encode()).hexdigest()
-            rec=dict(identity=cfg['identity'],seven=cfg['seven'],prior_two=cfg['parent'],prior15=cfg['prior15'],prior20=cfg['prior20'],
+            rec=dict(identity=cfg['identity'],seven=cfg['seven'],failed_setup_receipt=prior_setup,prior_two=cfg['parent'],prior15=cfg['prior15'],prior20=cfg['prior20'],
                      inherited_seven_sha256=digest(old7),transformations=changes,transformations_sha256=code,
                      initial_metric=seven['initial_metric'],physical_clock=seven['physical_clock'],radius=tau,grids=cfg['grids'],
                      working_retained=accepted,trials=trials,cursor=len(history),history=history,reports=reports,
@@ -91,7 +105,7 @@ def main():
             tmp=a.out/'state.tmp';tmp.write_text(json.dumps(rec,allow_nan=False)+'\n');os.replace(tmp,a.out/'state.json');return rec
         return io(write)
     try:
-        hot=set(map(tuple,donor['localized_cartesian_jet_centers']))|set(map(tuple,donor15['fresh_centers']))|set(map(tuple,donor2['fresh_centers']))|set(centers)
+        hot=set(map(tuple,donor['localized_cartesian_jet_centers']))|set(map(tuple,donor15['fresh_centers']))|set(map(tuple,donor2['fresh_centers']))|set(map(tuple,centers))
         hot.update(map(tuple,pair['material_pair']));hot.update(map(tuple,strict['material_pair']))
         for row in rows15:
             hot.update(tuple(label) for label in (row['gram_peak'][0],row['minimum'][0],row['curvature'][1],*row['balls'][1:3]))

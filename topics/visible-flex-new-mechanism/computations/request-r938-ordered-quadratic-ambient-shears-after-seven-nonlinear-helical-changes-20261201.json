@@ -1,5 +1,5 @@
 {
-  "identity": "R938-ordered-invertible-ambient-quadratic-shears-after-seven-helical-updates-and-two-proved-displacement-bounds-v1",
+  "identity": "R938-ordered-invertible-ambient-quadratic-shears-after-seven-helical-updates-and-two-proved-displacement-bounds-v1-same-seven-return-and-original-setup-account",
   "initial_reference": {
     "length": ".78",
     "radius": ".105",
@@ -186,7 +186,7 @@
     "topics/visible-flex-new-mechanism/scripts/r938_releasing_the_actual_terminal_spatial_field_of_the_nonlinear_helical_two.py": "09344b32e0a5112c7cf8dd66325f306819fb36fe519e137ce37d7873d3e989d8",
     "topics/visible-flex-new-mechanism/scripts/r938_free_the_terminal_gram_and_ordered_contact_of_the_actual_two_change_nonlinear_helix.py": "3a31c665a06c1aa09c3f04897530d74df18fd011a2d27dfd12c9afc66658aa53",
     "topics/visible-flex-new-mechanism/scripts/r938_quadratic_transverse_ambient_shears_of_the_attained_seven_update_helical_field.py": "f9af7b0e5591e770dc0e0dd49063d8390f5f404bfef1bf8a31613994ffcde383",
-    "topics/visible-flex-new-mechanism/scripts/r938_fit_invertible_quadratic_shears_to_the_nonlinear_helical_sphere_with_two_proved_displacements.py": "1ca2a058007b7b0be17b335cbbc821170b63a05b98858d2fc401b5dfe4b01fb3"
+    "topics/visible-flex-new-mechanism/scripts/r938_fit_invertible_quadratic_shears_to_the_nonlinear_helical_sphere_with_two_proved_displacements.py": "2575b3ea28496fd6c9b7c5d6433b8fb79002ea8427c766de48dce1ae849f9f20"
   },
   "prior20": {
     "run": 46607350778,
@@ -318,5 +318,14 @@
     2,
     1,
     0
-  ]
+  ],
+  "recovered_setup": {
+    "identity": "R938-ordered-invertible-ambient-quadratic-shears-after-seven-helical-updates-and-two-proved-displacement-bounds-v1",
+    "run": 46664414481,
+    "job": 142702310026,
+    "head": "334086624d558fb62e064780ae4f40d2ae06dbc6",
+    "artifact": 15497791268,
+    "bytes": 3158,
+    "sha256": "9f9cff72cb887c445c9cbc6e5ea3cd1158385d9fe446bc4170f25d3bb28608b0"
+  }
 }

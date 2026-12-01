@@ -54,3 +54,12 @@ a107d9c1c2ee2d2e0837d35e36f52e9fc88b22dd全文与原job142702947738完整log核�
 <!-- reviewed-publication-key: r938-the-list-valued-centre-failure-before-any-quadratic-shear-trial -->
 
 1ba1e9561576cec70badad2bced544a7e3f5b704全文与job142702310026原log核：main334086624d558fb62e064780ae4f40d2ae06dbc6、14:24:16 UTC行94 TypeError unhashable list。官15497791268/3158B/SHA9f9cff72cb887c445c9cbc6e5ea3cd1158385d9fe446bc4170f25d3bb28608b0。失败发生实际两网/候选方向前，保存原七态、严格材料/像比较及零游标。setup独占费在state保存但未log印出，不能填0或猜数；恢复入口校真档后另打印原成本，实际新算另计。
+
+
+## 2026-12-01 — 从真实失败setup接回同一完整螺旋剪切
+
+<!-- reviewed-publication-key: r938-resume-the-actual-empty-shear-trial-from-its-recorded-setup -->
+
+3件8dda7f559f5f261b161d7628a2055deea799f389根逐差核：入口1e19f8e5d3b0d9abbcef228bf3dec37b7cb680ae把唯一set(centers)改set(map(tuple,centers))，增aborted参数读官档size/SHA、唯一state.json、旧identity/父7/q、全部空候选与成本sum；先打印R938_PRIOR_SHEAR_SETUP并在新state保failed_setup_receipt，再启动新独占费。未重新执行任何曾有候选方向（原真0）。
+
+cfg8dd375cf1c02e372eb997a90a0e502c359a64c43仅identity后缀/入口SHA/官方失败pin改变，完整原g/参数/祖档/36访与1600秒真实预算保留。WF5a3a89e1ee3ca79722ae69c784a06ed3bbe1e795相应更新cfg SHA、下载唯一15497791268并传aborted zip；其余原source逐SHA验证与原完整位置计算继续。此是已授权错误修复，不把校恢复/空候选称成功科学结果。

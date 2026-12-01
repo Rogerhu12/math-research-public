@@ -107,6 +107,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [R938剪切首试前异常](notes/2026-12-01-r938-a-list-valued-material-centre-stopped-the-quadratic-helical-shear-before-its-first-trial.md)：46664414481/job142702310026 line94 set(centers)遇JSON list，0候选/0保，非几何排除。官15497791268保实际setup成本但原log未印；最小修从该真档读原费并tuple化，再从原真7继续。
 
+- R938 [真剪切恢复入口](scripts/r938_fit_invertible_quadratic_shears_to_the_nonlinear_helical_sphere_with_two_proved_displacements.py)：3件8dda图只修set(tuple centres)及官3158B失败态/原费恢复；校0trial/0cursor/0变形/原q与费和，旧7与所有真实父不重选。新实体、全部空间导/两序短材积分/真两幅沿原入口继续。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。

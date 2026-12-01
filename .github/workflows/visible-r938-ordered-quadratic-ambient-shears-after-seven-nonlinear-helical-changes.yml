@@ -114,7 +114,7 @@ jobs:
           import ast,hashlib,json
           from pathlib import Path
           req=Path('topics/visible-flex-new-mechanism/computations/request-r938-ordered-quadratic-ambient-shears-after-seven-nonlinear-helical-changes-20261201.json')
-          assert hashlib.sha256(req.read_bytes()).hexdigest()=='6ad4296c74dd72ce106224eab0b7b1f599ea21a7dbb924097e33027fced62938'
+          assert hashlib.sha256(req.read_bytes()).hexdigest()=='35a2e7c099b57db5420ef36976637b942662e388179c10cc68a649d1266968b4'
           for name,digest in json.loads(req.read_bytes())['source_sha256'].items():
               raw=Path(name).read_bytes()
               assert hashlib.sha256(raw).hexdigest()==digest,name
@@ -126,6 +126,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api repos/${{ github.repository }}/actions/artifacts/15479800662/zip > helical-interior-two.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/15497791268/zip > helical-aborted-setup.zip
           gh api repos/${{ github.repository }}/actions/artifacts/15486282053/zip > nonlinear-seven.zip
           gh api repos/${{ github.repository }}/actions/artifacts/15472902432/zip > true-interior-15.zip
           gh api repos/${{ github.repository }}/actions/artifacts/15469450905/zip > true-terminal-20.zip
@@ -133,7 +134,7 @@ jobs:
           gh api repos/${{ github.repository }}/actions/artifacts/15442339593/zip > helical-endpoint-138.zip
       - name: Fit the whole closed sphere
         run: |
-          python 'topics/visible-flex-new-mechanism/scripts/r938_fit_invertible_quadratic_shears_to_the_nonlinear_helical_sphere_with_two_proved_displacements.py' 'topics/visible-flex-new-mechanism/computations/request-r938-ordered-quadratic-ambient-shears-after-seven-nonlinear-helical-changes-20261201.json' nonlinear-seven.zip helical-interior-two.zip true-interior-15.zip true-terminal-20.zip helical-contact-parent.zip helical-endpoint-138.zip r938-quadratic-helical-seven
+          python 'topics/visible-flex-new-mechanism/scripts/r938_fit_invertible_quadratic_shears_to_the_nonlinear_helical_sphere_with_two_proved_displacements.py' 'topics/visible-flex-new-mechanism/computations/request-r938-ordered-quadratic-ambient-shears-after-seven-nonlinear-helical-changes-20261201.json' helical-aborted-setup.zip nonlinear-seven.zip helical-interior-two.zip true-interior-15.zip true-terminal-20.zip helical-contact-parent.zip helical-endpoint-138.zip r938-quadratic-helical-seven
       - name: Retain the actual spatial coefficients, source labels and exclusive costs
         if: always()
         uses: actions/upload-artifact@v4
