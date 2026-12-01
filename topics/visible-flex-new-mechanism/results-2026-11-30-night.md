@@ -107,3 +107,5 @@
 - [全自由帽下两条旧tip弦的限制](results/R938-free-closed-geodesic-latitudes-separate-the-two-mobile-strong-tips.md)：exact强g与reach下两个旧pair均不足以见证目标幅；全材料位移继续求解。
 
 - [两有限Green旋转的真实零返回](notes/2026-12-01-r940b-two-finite-green-rotation-fields-on-the-true-positive-frame-motions.md)：真实两支完整位置保留，齐次四元数在各实际时段继续。
+
+- [保留环带的三十次闭纬空间更新](computations/r935-h42-thirty-spatial-updates-on-the-retained-tangent-integrated-annulus-20261201.md)：同f2ee本支达66空间+1登记，全部连续条件仍未达到。
