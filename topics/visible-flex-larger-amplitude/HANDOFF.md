@@ -69,7 +69,7 @@ root于2026-12-01T19:50:24.402237+00:00在公共Actions临时partial sparse clon
 
 - **R1291。** 只改一次初截圈，真两平环/全部6jet/三world矩、全reach≥.317及初g<1.87e−5已付；比较场终纵Gram>1.8，非共同g。[证明](results/R1291-two-ruled-annuli-in-the-ten-wave-metric-envelope.md)。
 
-<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull f2aed2c958d54758e3d05fe09220872824e50478
+<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull 5975b53acef851681d40c3c657d8fa7d0f075568
 
 - **R1292。** 同一R1291 G的有限真实rule环及双负K正宽肩、全q SE3/全部seam jet已付；小非零相位整法管付。完整横返/闭torus/宏幅仍欠。[证明](results/R1292-finite-isometric-motion-of-the-closed-ruled-annulus-and-its-two-negative-curvature-shoulders.md)。
 
