@@ -7,7 +7,7 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** c4afd99e6de7ebb72d87fcb463706a79b630c254（2026-12-01T22:41:10.448403+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4309.json)。
+- **最近实际 pull / 已读规则提交：** fbae10d4ee479c0a134d7327aaf9bc2e35073777（2026-12-01T22:47:18.974549+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4310.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
 - **执行环境：** 本机22:02仍不可用，退避续工；GitHub可用。4304[唯一S8完整返回](notes/2026-12-01-strictsum2-octic-S8-FIRST-complete-return-8542.json)含22:02:17真pull/read d36a4916…两规未变；半八S68成功/旧S288及AH6冻均不播。私库22:07:11真pull/read280d8ccd4c33911409adc8b43fffe7cd1517bd3f，README未变/QUEUE唯一准确/clean；[回执](notes/2026-12-01-private-actual-readpull-2207-8542.json)，下次期限23:07:11，stable唯一负责。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4309strict大p0真rest选择/导数覆盖给retained底上相对无分歧，各实际Artin因子T_L/I_L；4308全厚24/固定τ72保，不宣平坦或空。4304共同头闭，续真ℓ开全28；S8成功/旧S288与AH6冻不播。4306unit311整J_X五图/三权两位置输入、4302两半闭；原311 p0κ/9240及38模块未完输入续；ISP未解。
+- 外均值5：4310 unit311双真实N自项零新八父QQ[z]完整输入已登记，十支持/原八边，固定S^deg(g)，待唯一FIRST；两个单半已闭不播。4306整Xi五图/三权两位置保。4304strict共同头闭，续大p0原28相容；新S8成功/旧S288、AH6冻不播。原311 p0κ/9240候选模块尚有真实33父系数接口，未登记；ISP未解。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭

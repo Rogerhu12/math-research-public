@@ -1,0 +1,75 @@
+{
+  "schema": "R150-double-N-self-eight-onevar-v1",
+  "chart": "I+(Dcal,Xi,n_B,n_C)",
+  "variables": [
+    "z=Z",
+    "U^2-sigma*U+pi=0"
+  ],
+  "rows": [
+    "G_P2",
+    "P_constant",
+    "P_linear",
+    "N_constant",
+    "N_linear",
+    "E_constant",
+    "E_linear",
+    "weighted"
+  ],
+  "ordered_row_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "support": [
+    "z",
+    "1+5z",
+    "1-z",
+    "omega",
+    "1-f",
+    "pi",
+    "disc",
+    "detm",
+    "T",
+    "mass_pair"
+  ],
+  "ordered_support_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "target": "S_to_degree_of_full_original_gcd",
+  "platform": {
+    "ubuntu": "24.04",
+    "architecture": "amd64",
+    "package": "singular",
+    "version": "1:4.3.2-p10+ds-1.1build1"
+  },
+  "budget": {
+    "seconds": 900,
+    "address_space_bytes": 6442450944,
+    "outer_seconds": 960
+  },
+  "engine_blob": "ce9a05e6d94c62a66b06dff0364a3818b1810f6f",
+  "engine_sha256": "a5b4e0db704a4c40132ec510acf32b72ef483b544973c84203fd60e26dbb7b6a",
+  "entry_blob": "5558bfe4c199f4f1e541408277af773cba029517",
+  "entry_sha256": "1a6438571e6f446da250073d40ed40a2375ed1c8927ff12158a8a36caafd66b2",
+  "parents": {
+    "even_profile": "50eea3e6063ea276eaeda99f5ddf0fa5c8ca678f",
+    "full_gram": "09459053b7a9176420d1ded73afd159bcf72b6c9",
+    "two_half_units": "3befb7e4ebbba156ca22147c1138b3a63b82a515",
+    "two_half_receipt": "633402ad207c1d737b15642f62a0cb5b30ed0f6b"
+  },
+  "certificate": "/tmp/R150-double-N-self-eight-onevar-ordinary-certificate.txt"
+}
