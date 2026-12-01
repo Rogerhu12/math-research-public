@@ -141,6 +141,7 @@ class Family:
         knots=np.r_[np.zeros(5),np.linspace(0,L,self.spans+1),np.full(5,L)]
         self.spl=BSpline(knots,np.eye(self.spans+5)[:,3:-3],5)
         self.original=self.base.original;self.m=self.base.m;self.rb=self.base.rb
+        self.flat,self.rf,self.bs,self.width=self.m.flat,self.m.rf,self.m.bs,self.m.width
         self.identity=dict(parent=self.base.physical,metric=self.original.metric_id,source=F.C.sha(__file__),
                            archive=F.C.sha(archive),geometry='entire original equator, original moving inner returns and marked Frenet branch')
         self.physical=F.C.H.S.identity(self.identity)
