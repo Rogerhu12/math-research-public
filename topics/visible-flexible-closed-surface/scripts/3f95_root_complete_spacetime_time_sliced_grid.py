@@ -49,6 +49,44 @@ def existing_cache_or_map(array,name):
     return S.mapped(array,name)
 
 
+class LiteralParentFrames:
+    """Recompute the unchanged parent with the original chart/vector arguments."""
+    def __init__(self, grid):
+        self.s, self.blocks, self.u = grid.s, grid.blocks, grid.u
+        self.h = grid.h.copy()
+        self.shape = (*grid.point_shape, 6, 3)
+        self.ndim, self.dtype = 5, np.dtype(float)
+        self.cached_index, self.cached_frame = None, None
+
+    def frame(self, ih):
+        ih = int(ih)
+        if ih < 0:
+            ih += len(self.h)
+        if ih != self.cached_index:
+            self.cached_frame = np.concatenate([
+                np.stack(self.s.parent.six(j,x,self.u,self.h[ih]),axis=-2)
+                for j,x in self.blocks])
+            self.cached_index = ih
+        return self.cached_frame
+
+    def __getitem__(self, key):
+        key = key if isinstance(key,tuple) else (key,)
+        first, rest = key[0], key[1:]
+        if isinstance(first,(int,np.integer)):
+            return self.frame(first)[rest] if rest else self.frame(first)
+        if first is Ellipsis:
+            return np.asarray(self)[key]
+        indices = np.arange(len(self.h))[first]
+        result = np.stack([self.frame(i) for i in np.atleast_1d(indices)])
+        return result[(slice(None),*rest)] if rest else result
+
+    def __array__(self, dtype=None, copy=None):
+        result = np.stack([self.frame(i) for i in range(len(self.h))])
+        if dtype is not None:
+            result = result.astype(dtype,copy=False)
+        return result
+
+
 class Grid(S.OriginalGrid):
     def __init__(self,s,radial,angles,phases,offset,label):
         global counter
@@ -78,21 +116,24 @@ class Grid(S.OriginalGrid):
         self.kg = S.mapped(np.concatenate(kg),self.prefix('kg'))
         self.point_shape = (len(self.h),len(self.labels),len(self.u))
         self.npoints = int(np.prod(self.point_shape))
-        path = S.CACHE/(self.prefix('base')+'.new.npy')
-        base = np.lib.format.open_memmap(path,mode='w+',dtype=float,
-                                       shape=(*self.point_shape,6,3))
-        start = 0
-        for j,x in self.blocks:
-            for ih,h in enumerate(self.h):
-                base[ih,start:start+len(x)] = np.stack(s.parent.six(j,x,self.u,h),axis=-2)
-                base.flush()
-                discard(base)
-            start += len(x)
-        base.flush()
-        destination = S.CACHE/(self.prefix('base')+'.npy')
-        os.replace(path,destination)
-        del base
-        self.base = np.load(destination,mmap_mode='r',allow_pickle=False)
+        if os.environ.get('VISIBLE_COMPLETE_RECOMPUTE_BASE') == '1':
+            self.base = LiteralParentFrames(self)
+        else:
+            path = S.CACHE/(self.prefix('base')+'.new.npy')
+            base = np.lib.format.open_memmap(path,mode='w+',dtype=float,
+                                           shape=(*self.point_shape,6,3))
+            start = 0
+            for j,x in self.blocks:
+                for ih,h in enumerate(self.h):
+                    base[ih,start:start+len(x)] = np.stack(s.parent.six(j,x,self.u,h),axis=-2)
+                    base.flush()
+                    discard(base)
+                start += len(x)
+            base.flush()
+            destination = S.CACHE/(self.prefix('base')+'.npy')
+            os.replace(path,destination)
+            del base
+            self.base = np.load(destination,mmap_mode='r',allow_pickle=False)
         E,F,G = self.metric[...,0,0],self.metric[...,0,1],self.metric[...,1,1]
         self.l = 1/np.sqrt(E)
         self.m = 1/np.sqrt(G-F*F/E)
@@ -102,6 +143,7 @@ class Grid(S.OriginalGrid):
                axes=list(self.point_shape),points=self.npoints,
                gaussian_range=[float(self.kg.min()),float(self.kg.max())],
                spatial_points_removed=False,time_slices_removed=False,
+               parent_base_recomputed=isinstance(self.base,LiteralParentFrames),
                max_rss_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
         discard(self.base,self.metric,self.gamma,self.kg)
 
@@ -109,13 +151,13 @@ class Grid(S.OriginalGrid):
         return 'time-sliced-%d-%s'%(self.number,name)
 
     @contextmanager
-    def slice(self,ih):
+    def slice(self,ih,need_base=True):
         original = self.h,self.T,self.base,self.point_shape
         try:
             self.h = original[0][ih:ih+1]
             self.T = original[1][ih:ih+1]
-            self.base = original[2][ih:ih+1]
-            self.point_shape = self.base.shape[:3]
+            self.base = original[2][ih:ih+1] if need_base else None
+            self.point_shape = (1,*original[3][1:])
             yield
         finally:
             self.h,self.T,self.base,self.point_shape = original
@@ -168,7 +210,7 @@ class Grid(S.OriginalGrid):
     def tangent(self,c,v,u):
         out = np.empty((*self.point_shape,3))
         for ih in range(len(self.h)):
-            with self.slice(ih):
+            with self.slice(ih,need_base=False):
                 out[ih:ih+1] = S.OriginalGrid.tangent(self,c,v[ih:ih+1],u[ih:ih+1])
         discard(v,u)
         return out
@@ -176,7 +218,7 @@ class Grid(S.OriginalGrid):
     def tangent_adjoint(self,y,v,u):
         out = np.zeros(self.s.shape)
         for ih in range(len(self.h)):
-            with self.slice(ih):
+            with self.slice(ih,need_base=False):
                 out += S.OriginalGrid.tangent_adjoint(self,y[ih:ih+1],v[ih:ih+1],u[ih:ih+1])
         discard(v,u)
         return out
