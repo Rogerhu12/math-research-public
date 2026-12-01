@@ -15,8 +15,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:57:28 UTC，main 3e0b9efdb5968d3862b01fba8744a86f55808f42。
-私库：2026-12-01 00:57:33 UTC，main 4609528ee4b9d0d0fe523104b9ab0928ef96678b。
+公开：2026-12-01 01:08:34 UTC，main e665d1139e2b1abe43da0e5f752a5aed2f152107。
+私库：2026-12-01 01:08:38 UTC，main 0fa2dbfa79a4fb981536791f38c62d8624bd40f0。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -47,18 +47,10 @@
 
 E389 SS Cartan完整FixSum/同一原算子trace，O7/E17、E63、R295S、固定有限族/负二、306图1156格等见open与旧档。完整生产门未PASS。所有数学执行须先核全账户jobs，再保原输入、脚本、参数、run及哈希。
 
-[此前全部已核结论与读点](HANDOFF-before-terminal-fixed-level-sharp-angular-weight-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-four-label-anisotropic-hessian-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-four-label-bicyclic-norm-obstruction-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前全部已核结论与读点](HANDOFF-before-terminal-primitive-neutral-norm-obstruction-20261130.md)，本次逐字正常归档，所有主门与证明保持。
-
-[此前完整交接与已推结论](HANDOFF-before-native-whole-original-double-norm-sha-20261130.md)，逐字正常归档；主目标仍未完成。
-
-[此前完整交接与已推结论](HANDOFF-before-native-explicit-neutral-marked-dual-20261130.md)，逐字正常归档；主目标仍未完成。
+[此前完整交接、已推结论及全部旧归档链](HANDOFF-before-native-four-marked-differences-20261201.md)，逐字正常归档；主目标仍未完成。
 
 ## 本轮已核并逐条发表
 
 - 已证[原标记中的显式norm对偶](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)：ω∈I^(2p−5)付ωQ=0、ωT=N；b全旧严格且supp真Z对偶diagonal，经quotient给usual η。若η来自usual B则真实下层WC与Z的全local和非零违reciprocity，故CT(δZ,η)≠0；仅I b是N上usual。
+
+- 已证[同一norm对偶的四个原差分](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)：(Q,T)完全交给W+res S与Re₁仅交顶socle；I b的四独立usual坐标符号+,+,−,−。冻结完整原轨后仍可真实Chebotarev指定，尚需第二来源的全局互反。

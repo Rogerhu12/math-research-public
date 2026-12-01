@@ -103,3 +103,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：同一原两轴T0的whole usual Sha[p∞]=k²，index-p格T0†为k⁴；全β-kernel恰原Xi₁/Xi₂/Z三维，像一维非零。旧各处真Kummer与φ=0逐项相同，非平坦系数全图保持。 [完整证明](results/R1084-the-whole-usual-sha-of-the-two-original-double-norm-lattices.md)。
 
 已证明：原neutral图选ωQ=0、ωT=N_G后b=ωe1全旧mark严格零、supp singular恰对Z的diagonal；经B[p]→A∨[p]给真负usual η，I³η=0且CT(δZ,η)非零。 [完整证明](results/R1084-explicit-marked-dual-for-the-neutral-plane-norm-obstruction.md)。
+
+已证明：同一完整W与res S固定后，(W+res S)∩Re₁=kN_Ge₁；显式norm tester的两一次及两二次差给四个独立全旧严格usual坐标，可在真split transvection素处逐一指定。 [完整证明](results/R1084-four-marked-differences-on-the-neutral-plane-norm-tester.md)。

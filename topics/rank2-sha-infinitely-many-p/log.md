@@ -243,3 +243,9 @@
 - 2026-12-01 00:57:19 UTC｜推送非快进后立即两库真pull --rebase：公开0970c13a601227d94415ddc5fa0f5426eb5df1c2（2026-12-01 00:57:14 UTC）、私库ea70722945f162a1678f6a5f5b40a09f9f1ac4b3（2026-12-01 00:57:19 UTC）；四README未变、QUEUE保持，重推同一结论。
 
 - 2026-12-01 00:57:33 UTC｜Astra-rank2-Sha-0b097461-20261127：根核apolar四维对偶、真实剩余cochain及所有旧branches的augmentation长度p、unreduced supplementaries的constant dual frame、quotientB[p]/E[p]=A∨[p]；检测η用真实global WC差，old局部kernel被p杀配Z严格为0、unram norm满射，完整reciprocity无缺项；有限负CT的adjunction识别真指定dual。 发表前两库真实pull --rebase成功：公开3e0b9efdb5968d3862b01fba8744a86f55808f42（2026-12-01 00:57:28 UTC）、私库4609528ee4b9d0d0fe523104b9ab0928ef96678b（2026-12-01 00:57:33 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 01:08:10 UTC｜Astra-rank2-Sha-0b097461-20261127：根核同一原w的三次项、(2,3)完全交顶配对、W+res S交及Rω的1,2,2,1维数；实际solvable restriction/Sah、SL₂同型半单像和transvection coinvariant给四原标读数。完整H逐字归档后合并重复归档索引，无结论丢失。 发表前两库真实pull --rebase成功：公开a44164c4a715aa441df10d913c1c48f3ad3958fb（2026-12-01 01:08:03 UTC）、私库45fe32046095e8c446e4b23045ed32494493eb97（2026-12-01 01:08:10 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 01:08:25 UTC｜推送非快进后立即两库真pull --rebase：公开d6ae24f53ed3a3f7f24eca5fee79ccb9238e056e（2026-12-01 01:08:20 UTC）、私库d78a12010b3e8e395a28cda9fd4ddb96478d9095（2026-12-01 01:08:25 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 01:08:38 UTC｜推送非快进后立即两库真pull --rebase：公开e665d1139e2b1abe43da0e5f752a5aed2f152107（2026-12-01 01:08:34 UTC）、私库0fa2dbfa79a4fb981536791f38c62d8624bd40f0（2026-12-01 01:08:38 UTC）；四README未变、QUEUE保持，重推同一结论。
