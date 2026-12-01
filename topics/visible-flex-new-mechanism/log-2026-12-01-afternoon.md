@@ -318,3 +318,12 @@ F的整闭纬积分由非零有向面积迫ωz=0，逐点F迫vxy=0；E余(vz+ωx
 根完整独立核cfdbb0锁标正文；最终285acba90e8fd7c72399779acd0a9bfb10fd8515/9603B仅将“两条弦无需标量方程”改为一条弦k=2无约束、两条四独点弦有两实方程，原其余全部字节一致。三点归一核Kj的两角近点bump缩放给−1/i实块独立；远端Re(bq)=0使两个余核之比实值全纯而实常，非isothermic自由片清末余核。Bishop螺旋管若曲率线等温则A(s,θ)可分离，常Fourier项1迫两Bishop曲率常值，与非零扭率矛盾。
 
 外部原始理论归于Bohle–Peters–Pinkall arXiv math/0411479v3 §2及附录Proposition19/Theorem20（根真读全文相关段），标曲面Teich cotangent简单极/维数由Antonakoudis原刊§2核。未把经典变分和IFT说成本课题新定理；新用法是指定真实材见证与自身法向XYZ同时动。仍须真实父为所述光滑/适用正则输入，局部条件不能冒C²所有父自动成立；有限大步/标量度量和全厚未解。
+
+
+## 2026-12-01 — 六共同正矩阵参量给全协方差空间椭球的精确幅极值
+
+<!-- reviewed-publication-key: r940b1-the-whole-cross-covariance-spatial-ellipsoid-via-six-positive-matrix-entries -->
+
+根真读canonical008b9609d321ba38aa50a37af378d6c17d0d8792，最终0e6dd02e67c8b5c0413fcc36fb59c4ebc29903c7包含其逐字原prefix，只追加全协方差末节。独立验Q=(CCᵀ)^1/2与任SPD P的缺陷恒等式无需对易；P=Q+εI时≤3ε，紧椭球最大值与共同P上确界相等。λ≥max(0,λmaxB)不定trust region包括λ=0内点与最大正特征hard case，不套旧PSD边界公式。
+
+在[εI,(M+ε)I]算子δ网中，trace平方误差≤3(ε+δ)²/ε，网6维独立于所有XYZ列数。根指出M是选择的上界而非受另一上界限制，最终只修为可取M=√Vx max√Vy，已核真实blob。已有九维协方差slice/secular原结果不重证，新共同SPD实现全九列而不锁δC=0。两端同变时L_P一般四次不使用二次公式；稀疏试P不冒严格网证。

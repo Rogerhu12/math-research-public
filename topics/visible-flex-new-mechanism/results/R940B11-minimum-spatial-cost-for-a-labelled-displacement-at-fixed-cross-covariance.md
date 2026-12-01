@@ -40,3 +40,38 @@ $$
     |M(\xi)-M(\xi')|\le R\|D\|_{\rm cost\to W}|\xi-\xi'| .
 $$
 An $\epsilon$-net of this hemisphere therefore estimates the exact finite-model maximum with additive error at most $R\|D\|_{\rm cost\to W}\epsilon$, in addition to controlled arithmetic. This is an upper bound for the chosen weighted finite-model objective only. The labelled supremum on the complete surface requires its own coverage argument for an upper bound. Finite spatial proposals may instead transfer selected covariance increments from another measured trajectory, always using matched material labels and the actual shifted covariance.
+
+## Free endpoint cross covariance on the same spatial cost ellipsoid
+
+Keep the $w_i$ from one of the measured sets of material labels, with $w_i\geq0$ and $\sum w_i=1$. The initial positions are fixed. Subtract the weighted centroids from both sets of positions and from each displacement column. Write $x_i\in\mathbb R^3$ for the centered initial points and $y_i(c)=y_i^0+J_ic$ for the centered terminal positions. The coefficients can belong to any finite spatial trajectory with these endpoint evaluations. This section applies with a positive definite spatial cost matrix $H$ on the space of retained coefficients. If the original cost is semidefinite, its kernel must be treated separately or an explicitly different coercive cost must be declared.
+
+Set $C(c)=\sum_i w_ix_i y_i(c)^T$, $V_x=\sum_iw_i|x_i|^2$ and $V_y(c)=\sum_iw_i|y_i(c)|^2$. Eliminating the translation and applying the singular value decomposition gives the squared least mean discrepancy over all of $O(3)$,
+$$
+m(c)=V_x+V_y(c)-2\|C(c)\|_*.
+$$
+For every proper or improper rigid alignment, the maximum over all material labels is at least $\sqrt{m(c)}$. More weights may be tried independently. A small value on these weights gives no upper bound for the whole material maximum.
+
+For any positive definite $3$ by $3$ matrix $P$ form the quadratic polynomial
+$$
+L_P(c)=V_x+V_y(c)-\operatorname{tr}P-\operatorname{tr}\big(C(c)^TP^{-1}C(c)\big).
+$$
+With $Q(c)=(C(c)C(c)^T)^{1/2}$ the exact defect is
+$$
+m(c)-L_P(c)=\operatorname{tr}\big((P-Q(c))P^{-1}(P-Q(c))\big)\geq0. \tag{1}
+$$
+Indeed the last summand on expansion is $\operatorname{tr}(P^{-1}Q^2)$ and the two middle traces both equal $-\operatorname{tr}Q$. No commutation is needed. If $Q$ is invertible then $P=Q$ attains equality. In every case $P=Q+\epsilon I$ gives a defect at most $3\epsilon$, by diagonalizing $Q$.
+
+Fix any coefficient center $c_b$ and radius $r$, and denote its closed $H$ ellipsoid by $E_r$. Then
+$$
+\max_{c\in E_r}m(c)=\sup_{P\succ0}\ \max_{c\in E_r} L_P(c). \tag{2}
+$$
+The upper bound follows pointwise from (1). The left maximum exists by compactness. At a maximizer choose its $Q+\epsilon I$ and then let $\epsilon$ decrease to zero to obtain the opposite inequality. Thus all nine cross-covariance directions are released. The inner maximum only uses the quadratic maximization in the earlier section, with a possibly indefinite Hessian. More explicitly, in cost coordinates $u=H^{1/2}(c-c_b)$ write $L_P=l+2b^Tu+u^TBu$. A vector $u$ maximizes it on $|u|\le r$ when
+$$
+(\lambda I-B)u=b,\qquad \lambda I-B\succeq0,\qquad
+\lambda\ge0,\qquad \lambda(|u|^2-r^2)=0. \tag{3}
+$$
+Sufficiency follows by subtracting the two quadratics at $u$ and any competitor $v$. For existence, diagonalize $B$ and decrease $\lambda$ from infinity towards $\max(0,\lambda_{\max}(B))$. The norm of $(\lambda I-B)^{-1}b$ is continuous there and nondecreasing as $\lambda$ decreases. If it reaches $r$, take that solution. Otherwise $b$ is orthogonal to the singular top eigenspace when the endpoint matrix is singular. Take the minimum-norm endpoint solution, augmenting in its kernel to reach $r$ if the endpoint multiplier is strictly positive. At zero multiplier either the interior solution or a permissible nullspace augmentation suffices. Radius zero is direct. This includes a vanishing linear term and the fully negative definite case. The left side of (2) is nondecreasing with $r$, which also gives the infimum cost required for a proposed weighted amplitude. A fixed finite search of $P$ supplies attained directions and lower bounds for that maximum.
+
+There is a uniform finite-dimensional approximation statement. Let $M$ bound $\|Q(c)\|_{\mathrm{op}}$ on the ellipsoid. For example, by Cauchy–Schwarz one can take $M=\sqrt{V_x}\max_{E_r}\sqrt{V_y}$, where the latter can be bounded from the fixed centered coefficient matrices. Take an operator norm net of mesh $\delta<\epsilon$ in the compact spectral box $\epsilon I\preceq P\preceq(M+\epsilon)I$. For every $c$ one of its net points satisfies $\|P-Q(c)\|_{\mathrm{op}}\le\epsilon+\delta$. Since all net points are in the box, (1) is at most $3(\epsilon+\delta)^2/\epsilon$. Maximizing their individual (3) therefore brackets (2) within that error. The dimensions for this certificate are the six entries of a common matrix, independently of the number of spatial columns or material labels. When only a few covariance matrices from actual candidates are used, they are not asserted to be such a net.
+
+For a constructive update the terminal positions, all material witnesses and their covariance are reevaluated after applying the finite coefficients to the same physical field. One may successively take $P=Q(c)+\epsilon I$ and solve (3), or use covariances from separate wide spatial proposals. The positive regularization has units of squared length and is recorded. An improved packet value or an increased lower bound for material motion alone provides no curvature, rolling-ball, or unlabelled image conclusion. If the initial endpoint also varies affinely then $C(c)$ is generally quadratic, in which case (1) remains true but $L_P(c)$ is generally quartic; (3) does not apply to that setting.
