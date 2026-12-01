@@ -76,6 +76,8 @@ B1完整双帽后三件5a1b1c81：原Gaussian46587462699/job142436732204在save�
 
 [A quantitative whole-eigenspace test separating material displacement from image congruence](results/R938-a-quantitative-spectral-test-separating-material-displacement-from-congruence-of-whole-images.md)：同g两完整厚嵌入若Hausdorff近，经最近投影给真双Lipschitz材料对应；各完整Laplace重特征空间的弱能量残差和外谱隙控制O(m)块，球平均L²→sup保所有材料关系。对所有未排块姿的材料对cover求同一刚体上包B，则实际端材下>ε+B能证δE>ε。谱隙本身不够，须真g的谱/梯度/球面积全证及全部对称候选，当前各分支没有这些数值背书。
 
+[R938整个隐式材料上的三Gram、双曲率与两序近球](results/R938-whole-material-strain-curvature-and-ordered-normal-balls-on-an-implicit-sphere.md)：F=0、c=cof(DX)∇F，H=Σc_jD²X_j−det(DX)D²F，不需ambient DX可逆；限制ν⊥的trace/cofactor两数给四个矩阵PSD恰等价全部相对Gram及±曲率。跨cube图两近材料点的真实直段积分用F(q)=F(p)消去一阶法项，球差精确化为|c||U|²±2τI，原h²只在证真恒等后消去，倒序另算。有限材料点level残差detJ[F(q)−F(p)]/h²必须保，不能把邻界浮误差丢掉。完整proof与全XYZ导、短距显式界已得；同coherent新状态真正空间步应用，不重放旧形诊断。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
