@@ -4,7 +4,7 @@
 
 ## 规则、已读版本与实际接手
 
-- 最新实际公开 pull/规则检查：**3b4ab732c76724b15914e229df4fa21c8b5bea08**，2026-12-01 12:59:06 UTC；根/题 README 差异为空。
+- 最新实际公开 pull/规则检查：**8306e0adadd19b0bd9e055294ad2c4ac208cb313**，2026-12-01 13:02:58 UTC；根/题 README 差异为空。
 
 - 公开仓库已真实 `clone --filter=blob:none --no-checkout`、sparse checkout 本题并 `pull --rebase origin main`，已读提交 **6cbf3e00cc78b6273a0515f5ed1598fb516ebadb**。根 README、题 README、母题定义、H/open、全部当前 log 及相关 R140–R151/notes 已读。读后的 010fcfbd2→6cbf3e00c 双 README diff 为空。
 - 私库亦真实部分克隆，只检出 README/QUEUE 并实际 pull；已读根版本 **30a9688279**，本题 QUEUE 状态已改为“进行中（Astra-held10-a1252693-20261201 / 2026-12-01）；在 math-research-public”，普通推送成功 **2a2759d7fa07fd3732d772d3e4357be995708499**。并发非快进每次 pull --rebase、检查根规则后重推，未强推。私库于12:55:52 UTC再次真实pull至 **f11a2724b39ec88ef0decd1fc06f5e5b3d45e727**，根/题README均无差异、QUEUE认领核同。

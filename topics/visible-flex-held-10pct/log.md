@@ -323,3 +323,8 @@ GitHub REST workflow_dispatch明确返回403 `Resource not accessible by persona
 ## 2026-12-01 12:58:50 UTC — R158：真实q151整体非同余的显式数量下界
 
 根独立审读并复算原855×96连续体矩通量，范围[.4646970686520754,.8877218969308166]，连同两帽保守界得未标记体Txx−Tyy>.45。准确四标记体矩和reach管域给全E(3)下δE>4e−72，见[R158](results/R158-q151-quantitative-image-gap.md)；生成回执不入Git。新g肩尾联解仍继续。三分支真复演run46650904162、source109cc726efe88c8c3040631761997a8641471aa6已进入队列。
+
+
+## 2026-12-01 13:02:31 UTC — 保存同端二jet的积分速度表示及实际双级核验
+
+[完整公式及原件](notes/2026-12-01-q151-integrated-velocity-representation.md)给带中点原生速度的逐跨五次表示，准确保两端全部Cartesian二jet。原M32的22057×1792实测降至8.12328e−12；同M20对照未改善，明确保留。新有限肩内点不同，不继承旧连续证书；仍需新g完整联解。源码、原输入及所有SHA已固定，生成NPZ不入Git。
