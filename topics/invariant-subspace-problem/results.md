@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4287. 已证明：strictsum2共同RNC头的实际第二query与原P4给完整一条二次余式、普通位置范数及整b-CRT的权一次恢复。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-actual-second-query-P4-position-norm-and-same-block-linear-weight-recovery.md)显式付T及三实际位置支持；不反Σ、不拆η0/η1、不迁其它CRT块。高query/P6短写法保Γik−2与j−jK全部费用，全原余源/尺度/两primitive/nil保，未宣排空。
+
 - **4285. 已证明：strictsum2共同RNC一次头层，实际另根三rest与三权一次块普通等价，真实Fc三次付c/a2/Li及全图shiftedδ4。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md)全secant递推与实际Γ/query费用给h_j关系，保三乘积Ev项、全CRT厚度及高两query的b块补偿。只付完整shifted头，不迁条件单δ4，不新增自由3因子，余物理源仍开。
 
 - **4284. 已证明：Xi0共同second-Gram头零层，真实N4平方给八次R8的全平方源，纯权常数核心≤64、规范联合核心≤230400。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-N4-square-weight-core-64-and-joint-core-230400.md)列实际even D/d/F与全部低源恢复费；保K²/PK/P²，先16再Z2/U2及支持、再与3600常数位置张量，保全部nil与mixed支持。三未用mean、全PN及物理尺度外保，原图未排空，0数学执行。

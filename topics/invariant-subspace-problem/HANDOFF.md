@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 97d04a4559cc18b9d25497b94ec35fdc6d85814d（2026-12-01T20:18:50.313297+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4286.json)。
+- **最近实际 pull / 已读规则提交：** 6476f3cd6d4e5b51e4e96c0ce41ff849feb2b87f（2026-12-01T20:22:10.378494+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4287.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 本机19:50:49仍不可用；GitHub19:26恢复。公库19:50:42/55真实pull/read fb446e3c038c2ddd370cdfe1dfb2980d83c67f09，两README未变；新发布仍真pull。AH6唯一数学run46728774617初始化失败，[准确回执](notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-receipt-8542.json)。私库run46727919431于19:45:07真pull/read109fb256a396f6d939a3e12b01c4d56d193942c6，README未变/QUEUE准确/clean；[运输回执](notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json)。next20:45:07。
+- **执行环境：** 本机20:06:48仍不可用；GitHub可用。AH6 run46728774617初始化失败，[准确回执](notes/2026-12-01-strictsum2-entire-AH-six-source-S48-FIRST-initialization-failure-receipt-8542.json)。每次新发布真pull并检查两README，读号见本H与各回执。私库run46727919431于19:45:07真pull/read109fb256a396f6d939a3e12b01c4d56d193942c6，README未变/QUEUE准确/clean；[运输回执](notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json)。next20:45:07，20:20–25单触发。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4285 strictsum2真实三rest/权三CRT及c/a2/Li/shiftedδ4单位保。4286记AH6唯一run46728774617初始化fmpz JSON失败，0.057066s/1/0源，未进入全六RAW及全部数学尾，原FIRST不播；续新实际P4/余mean。4284整Xi共同M0纯权64/联合230400，五真源S32完整新输入待登记。4281纠p0迹κ/9240，全25/33尾仍未完成；八模块小清单保notes。旧成功/冻结不播，ISP未解。
+- 外均值5：4287 strictsum2实际第二query/P4给完整一条二次余式与普通位置norm；同b整CRT的Ub纯位置一次恢复及三支持付，Σ不逆、其它块保。4285全三CRT/a2/Li/shifted头保。4286 AH6唯一0.057066s/1/0源初始化失败，原FIRST不播，续真余mean/K。4284整Xi共同M0纯权64/联合230400，五真源S32最终输入静备。4281 p0迹κ已纠，全25/33新尾未完。ISP未解。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
