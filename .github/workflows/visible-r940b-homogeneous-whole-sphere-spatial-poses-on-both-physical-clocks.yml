@@ -1,0 +1,190 @@
+name: R940B0 finite homogeneous local poses on both measured physical clocks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_full_homogeneous_quaternion_pose_controls_on_both_physical_clocks.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_true_two_jet_and_finite_step_polynomials_for_homogeneous_spatial_poses.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_solve_shared_material_loads_and_actual_curvature_on_homogeneous_pose_steps.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_restore_the_two_measured_physical_pose_clocks_before_homogeneous_spatial_updates.py'
+      - 'topics/visible-flex-new-mechanism/scripts/r940b_continue_with_homogeneous_local_rotations_and_finite_polynomial_steps_of_the_full_position.py'
+      - '.github/workflows/visible-r940b-homogeneous-whole-sphere-spatial-poses-on-both-physical-clocks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  large-rounded-shell:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 290
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the numerical geometry runtime
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Read the eleven-update material-labeled sphere including all actual neighboring-strip motions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-eleven-update-source"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15408949691/zip" -o "$p/parent.zip"
+          echo 'ced85b5d51149d72493c26f6213aee6e4389381300bfb34d2dad396eb2fb389e  parent.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/parent.zip" -d "$p"
+      - name: Receive the completed first energy orbit from its original scientific partial state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-first-original-energy-orbit"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15447934258/zip" -o "$p/body.zip"
+          echo '1ec8c4dd120e8ed4d8d78aed73cf4551911524d54dace03e1487974492fe7f33  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the real multi-time result for that first branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-first-multitime-body"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15454068681/zip" -o "$p/body.zip"
+          echo '59b25d917c78692cff717555fb0a291d8c015dfc994fccd9f5d08d2bb9364ba0  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the completed large-swing state including its true 3D coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-first-large-donor"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15459006910/zip" -o "$p/body.zip"
+          echo '20ff3f03cce29e4f6ee73a5568145ef926c5ce5d6e0c8be6d142f8163f6d0f18  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the actual completed material-bending and full spatial return
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-returned-bend"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15461992088/zip" -o "$p/body.zip"
+          echo 'a4c7606a2748cc30edcaab91f56e8f44cf1983eb9bbd6884254b61be24b6838e  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Read the returned two-coordinate positions and all actual physical increments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-two-material-source"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15465441095/zip" -o "$p/body.zip"
+          echo '8704bbbe1fd6795bcce80fb1976dde4d5c1979d228e6b3e34e6fa25518c60e13  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the completed B0 two-potential return and its measured physical extrema
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-screw-recovery"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15465964731/zip" -o "$p/body.zip"
+          echo '5de83ce2ed4f19223379cec54e71fb906b675293025d487ff3a4c58f2d27c0ab  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the actual overlapping chart field and its stable and large labeled trajectories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-overlapping-charts"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15469478734/zip" -o "$p/body.zip"
+          echo '6fea84f51f6e676c585a3a6f12c733e328b8ac21114dab589c6f2459ef13276f  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the completed polynomial position fields and their newly measured curvature maximum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-received-poly"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15474300206/zip" -o "$p/body.zip"
+          echo '9e220795fb364fe68d5f3d4f80a970e1a9e8858b87a542fd3381853cac2f6f38  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the actual selected and wide distributed-chord positions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-chord-fields"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15479822638/zip" -o "$p/body.zip"
+          echo 'e786ce3c29b24346ad13c0517e2e6dbe6b0a31837ccc5bc993218a178305605e  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive the measured osculating cylinder return and both complete candidate trajectories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-fermi-fields"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15488504518/zip" -o "$p/body.zip"
+          echo '62765c2ad5f471bfe5795342363404e9b6a1b52cd5b29cf630acca5ec1150325  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Receive both measured normal-phase positions including the actual accepted physical step and the separate wide trials
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-normal-phase-position"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15503297546/zip" -o "$p/body.zip"
+          echo 'b201db26481e8205914fed67bb49059ff0f1a1641020958e329f183d9b886c31  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Restore the actual free and wide local-pose records and their last fitted coefficients
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-returned-local-dq"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15511442020/zip" -o "$p/body.zip"
+          echo 'f2180bc4461adc9a271cc6754220f9ecdbf266294bbb2158e44a34ead3e3aadc  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Read the completed two-clock decision and its two actual stored trajectories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/r940b-received-two-clock-poses"
+          mkdir -p "$p"
+          curl --retry 5 --retry-all-errors --fail --location --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15521325252/zip" -o "$p/body.zip"
+          echo 'e6698d57db5495784cdea4bac2f91d1a0a263e439256038637a6959413e89b47  body.zip' | (cd "$p" && sha256sum -c -)
+          unzip -q "$p/body.zip" -d "$p"
+      - name: Fit homogeneous local rotations, translations, and the independent Cartesian field with finite polynomial steps
+        timeout-minutes: 265
+        run: >-
+          python topics/visible-flex-new-mechanism/scripts/r940b_continue_with_homogeneous_local_rotations_and_finite_polynomial_steps_of_the_full_position.py
+          "$RUNNER_TEMP/r940b-eleven-update-source" "$RUNNER_TEMP/r940b-first-original-energy-orbit" "$RUNNER_TEMP/r940b-first-multitime-body"
+          "$RUNNER_TEMP/r940b-first-large-donor" "$RUNNER_TEMP/r940b-returned-bend" "$RUNNER_TEMP/r940b-two-material-source" "$RUNNER_TEMP/r940b-screw-recovery" "$RUNNER_TEMP/r940b-overlapping-charts" "$RUNNER_TEMP/r940b-received-poly" "$RUNNER_TEMP/r940b-chord-fields" "$RUNNER_TEMP/r940b-fermi-fields" "$RUNNER_TEMP/r940b-normal-phase-position" "$RUNNER_TEMP/r940b-returned-local-dq" "$RUNNER_TEMP/r940b-received-two-clock-poses" 46699630824 "$RUNNER_TEMP/r940b-homogeneous-spatial-poses"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r940b-homogeneous-whole-spatial-poses-and-finite-two-clock-steps
+          path: ${{ runner.temp }}/r940b-homogeneous-spatial-poses
+          if-no-files-found: warn
+          retention-days: 7

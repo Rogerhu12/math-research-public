@@ -390,3 +390,12 @@ cfg e14aeca明确failed identity/run46704298369/job142846030949/626318B/SHAad0f6
 根全文核a187be及job142829202468实际finalJSON：run46699630824/head63e3d1f740165661425487a54fdfcbf07b52b10e，new_physical0/new_material0/accepted null；exclusive2989991486361，官15521325252/317936B/SHAe6698d57db5495784cdea4bac2f91d1a0a263e439256038637a6959413e89b47。retained η.0506159634571175、κτ1.3272543454859824、ball−1.7494766929062652e−13、材/sampleD .008232333009021875。
 
 m1_free_.03 η.05061468396045643但κτ1.3274094071473825，实际不选；m0_transport1_1.0是另外完整宽场，η141.89296653469438/κτ40688913.01935578/ball1.0501170301784077/样材.6426967456404704。不能借大材比成为小误差体，也不把sampleD当wholeD。原局部pose已付1993177785312ns等各源在新输入只读，不重算。
+
+
+## 2026-12-01 — B0实际双钟后齐次全旋移/180XYZ六源
+
+<!-- reviewed-publication-key: r940b-homogeneous-physical-poses-on-both-clocks-of-the-actual-two-returned-fields -->
+
+fixed_metric_cont先前已全文核原五科学源406547：c940902/d6ab083/11760db/569178b/8c3dd8与必要原接口，root将最终eff36逐blob比较五项全同，无新增科学核审核门。齐次quaternion每骨两真实钟带3imag+4dual，全body同180XYZ；N3/B2位置与六material迹、有限lambda上的Gram/主κ/双序球多项式候选同一实体，浮root只提案，全部old点/phase/两O3和真.413/中间clockFD有限验证仍执行。
+
+根全文核唯一新增WF9c10e1：十四实际官档按STATES原依赖顺序分别解zip/全SHA，最后15521325252/e6698d57…接真的46699630824；retained与独立large分支各完整q可恢复，原所有费只读、新scientific fee独立记录。新run仅从这次实际末态继续，不重原双钟或任何早期pose候选。
