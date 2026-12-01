@@ -321,3 +321,5 @@ R1082（已证明）：原fixed genus η0(t17)=1、a17(E137)=2，全16个离公�
 已证明：整个M_N的真两边际T⊂F满足pF⊂T，kernel Sha(B)→Sha(N)=F_loc/T，usual精确为所有原split branch点p除；不变边际usual像0。全norm参数d_N∈[0,2]使每mixed C的真whole cap维数h_C=1−d_N+r_C、1+d_N≤r_C≤3。 [完整证明](../results/R1084-the-two-partial-norms-on-the-entire-neutral-field-point-lattice.md)。
 
 已证明：同一四标签加强选择同时使Ps/Pt通过全部对面旧标每个split branch的p除测试；Q各向异性与两三次独立同构造保留，δ(Ps,Pt)是真ordinary阶p类，推到δ_NZ且保两实际CT值。 [完整证明](../results/R1084-two-cyclic-norm-witnesses-simultaneously-in-every-marked-local-point-norm.md)。
+
+已证明：每个mixed C的两真负strict类都同像i_*S₂，预推到B的映射各是S₂同构；两pure原full WC前像也存在。若j_N是S₂核维，则d_N+j_N≤2且1+d_N+j_N≤r_C≤3。 [完整证明](../results/R1084-the-common-image-of-the-negative-strict-pairs-from-all-mixed-neutral-subfields.md)。
