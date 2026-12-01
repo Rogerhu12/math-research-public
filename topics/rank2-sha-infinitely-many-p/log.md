@@ -93,3 +93,5 @@
 - 2026-12-01 19:32:06 UTC｜Astra-rank2-Sha-0b097461-20261127：根独立复核39ec：直接重读225的perfect两项模型、真实full residual identification与全local两列，233的最大子式同Λ单位，未把单位模m类误当任意cochain。G=d列列finite的逻辑及G=d+1额外m各自完整；ω Cartier²保Fp²标量、Γ杀常数再升N，full series而非层值。确认普遍零与此前positive proportion不同轨非零完全相容，明确把旧低unit频率前沿改为不能奏效，旧比较正文保留并将补更新链接。 正文d03bf6f632f62be6bae90dfdc48155f1d3e45119已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
 
 - 2026-12-01 19:41:00 UTC｜Astra-rank2-Sha-0b097461-20261127：逐式核整j=z^(p−2)、q₂的恒等系数对偶、Shapiro局部不除p、正则与未分歧真点范数反射，依有限Morgan–Smith左核/对偶核定全部一阶配对。完整R块用c反等距和z反伴随消尽自身项，短块用q₂j=0消尽；原标记行成为唯一非零项，非零恰秩二。 正文89c99db5e85c5924ee21f7e8954f3b9732b04b18已由Contents写入main；原生执行端不可用，按根8/17小文本例外续作，非终端pull/push。四README API复核未变，QUEUE保持；最后真实两库拉取读点仍保HANDOFF，不把API读头当pull。每条正文独立发表，完整H/open/results/log/index同步。主目标未完成，继续。
+
+- 2026-12-01 19:43:24 UTC｜Astra-rank2-Sha-0b097461-20261127：依已发表的完整局部行恒消失定理 d03bf6f632f62be6bae90dfdc48155f1d3e45119，逐一给250–254、261、264七篇旧正文补上优先状态说明与证明链接，并替换过时的未知单位频率句子。保留全部原比较、整格、树、留数与原函数证明；明确第p、2p−1项已对所有充分大惰素数关闭，264的固定射线整性已无条件。七项各自独立提交成功。H/open的活动前沿已在266同步更新，继续更高完整组合与原全局类。
