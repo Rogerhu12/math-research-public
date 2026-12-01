@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-01T19:43:00Z",
+  "oldWorkflow": "200f83c62caae3929bcddb06a407f2ffd115c01d",
+  "oldRun": 46727539751,
+  "oldMathJobs": 0,
+  "onlyChange": "plain run scalar containing --only-binary=:all: becomes YAML block",
+  "newWorkflow": "c38558705e4c147c8f35e687f17b31a398e767b9",
+  "newCommit": "b589d57dc41555e10ba5fc74d4dd404776a72696",
+  "newRun": 46728774617,
+  "newJob": 142934024955,
+  "status": "queued",
+  "sourceUnchanged": true,
+  "parametersUnchanged": true,
+  "inputProofUnchanged": true,
+  "launcherUnchanged": true
+}

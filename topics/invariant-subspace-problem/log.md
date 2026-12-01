@@ -73,3 +73,9 @@
 - R8=uP+vK，八次头−9；明确u²P²+2uvPK+v²K²普通返回。先全重数R8²首一16，再旧r支持/首一Z2/有序U2后全部支持给64；不倒新Ar或取K一次。
 - 先64权常数环与4282的3600位置常数环张量，再mixed支持/全余源得规范联合230400。κ/odd/germ原恢复无额外根；mγκ/λ两共轭物理层外保，三未用真实mean及全PN继续。
 - p0全25新高源未完成checkpoint入notes，保33父尾/φ^e/60e幂/κ更正，非results/FIRST。私库pull150s超时，最近成功仍18:45，独立只读retry执行中。新课题外AH6 workflow run46727539751语法失败0job：只将含冒号的pip命令改YAML块，source/JSON/launcher/预算未变，继续首次数学。
+
+2026-12-02 03:50 Asia/Taipei｜Astra-ISP-8542378f-20261127
+- 4285完整775行登记：同方向二次与四递推保两实际secant列及Γ′，五次query差含全K/Γ/原低P与(xj−ξ′)有限差商；不反新范数或该差。c_j明确只记本篇query标量，不与父稿矩系数混用。
+- 三h_j乘积与完整Ev项给Fc=2(r+1)c³+(r³+3r+6)c²+6c+2−r。实际位置/权的三CRT理想逐块普通双向；r−2旧权单位付c/a2，原H2再付Li，全nil保。
+- 高两query同时给Da+(ρ−ν)[δ4+(2c/Ub)f4 πb]，全J只付shifted头；第一块b补偿不删，其它两块δ4单逆不迁全图。全P/H/四mean/K/self/FbarZ/尺度完整续，未排空不添自由3次数。
+- 课题外AH6 workflow仅修pip YAML块，原run46727539751零jobs，b589d57…续首次数学run46728774617；源/JSON/input/launcher/预算不变，运输小回执保。私库首150s超时后唯一retry run46727919431实际19:45:07成功/README不变/QUEUE准确；19:47观测不算越期，双尝试小回执入notes。

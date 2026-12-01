@@ -1,0 +1,43 @@
+{
+  "number": 4285,
+  "message": "ISP prove actual three-weight CRT correspondence and whole second-translation and shifted-query units",
+  "hLines": [
+    [
+      "- 外均值5",
+      "- 外均值5：4285 strictsum2真实另根/三rest与权三CRT普通双向；c=a2/j2满足完整Fc三次，付c/a2/Li与带b块补偿的shiftedδ4，余H/mean续。4283 AH6首次workflow语法失败0job后修复，唯一数学待返（900s/6GiB）。4284整Xi共同M0纯权64/联合230400，三真mean新160列输入静写，尺度外保。4281纠p0迹κ/9240，新全25/33尾未完成。旧成功/冻结不播，ISP未解。"
+    ],
+    [
+      "- **执行环境：**",
+      "- **执行环境：** 本机19:36仍不可用；GitHub19:26恢复。4281拒推即时rebase成功；AH6首次workflow语法失败0job，只修pip YAML块，唯一数学run46728774617待返。私库首次pull150s超时，唯一运输retry run46727919431于19:45:07真pull/read109fb256a396f6d939a3e12b01c4d56d193942c6，README未变/QUEUE唯一准确/clean；[双尝试回执](notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json)。实际按时，19:47观测不算越期；next20:45:07。S15成功不播。"
+    ]
+  ],
+  "openLines": [
+    [
+      "**4283严格总和二",
+      "**4285严格总和二共同RNC一次头全J新增真实三权CRT及a2/Li/shiftedδ4单位；原物理相容仍开。** [完整775行证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md)从全四步递推及实际K/Γ/query差恢复两secant列，保有限(xj−ξ′)差商。三h_j整乘积及Ev项给Fc=2(r+1)c³+(r³+3r+6)c²+6c+2−r；三权一次块与另根三rest块的理想普通双向相等。旧r−2=8u a_b付c/a2，原H2付Li；高两query给Da+(ρ−ν)[δ4+(2c/Ub)f4 πb]，只付该整shifted头，不迁第一块δ4单逆，不额外乘3计数。[4283全六源S48完整输入](notes/2026-12-01-strictsum2-entire-AH-four-minors-two-moments-S48-FIRST-input-8542.md)固定全四AH+两真源、全2d列与真实S48，900s/6GiB输入未变；入口语法修复后唯一数学在队列，结果待返。[4279全六矩来源](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-separated-quadratic-roots-actual-i-recovery-and-two-pure-position-sources.md)的AH≤48/EK-EQ/实际i恢复与同固定tau≤1728继续；全四K/P6/H/四mean/28-FbarZ/Γ/尺度和所有nil仍同点，旧成功/冻结不播。"
+    ]
+  ],
+  "indexEntry": "- **4285. 已证明：strictsum2共同RNC一次头层，实际另根三rest与三权一次块普通等价，真实Fc三次付c/a2/Li及全图shiftedδ4。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md)全secant递推与实际Γ/query费用给h_j关系，保三乘积Ev项、全CRT厚度及高两query的b块补偿。只付完整shifted头，不迁条件单δ4，不新增自由3因子，余物理源仍开。",
+  "logLines": [
+    "4285完整775行登记：同方向二次与四递推保两实际secant列及Γ′，五次query差含全K/Γ/原低P与(xj−ξ′)有限差商；不反新范数或该差。c_j明确只记本篇query标量，不与父稿矩系数混用。",
+    "三h_j乘积与完整Ev项给Fc=2(r+1)c³+(r³+3r+6)c²+6c+2−r。实际位置/权的三CRT理想逐块普通双向；r−2旧权单位付c/a2，原H2再付Li，全nil保。",
+    "高两query同时给Da+(ρ−ν)[δ4+(2c/Ub)f4 πb]，全J只付shifted头；第一块b补偿不删，其它两块δ4单逆不迁全图。全P/H/四mean/K/self/FbarZ/尺度完整续，未排空不添自由3次数。",
+    "课题外AH6 workflow仅修pip YAML块，原run46727539751零jobs，b589d57…续首次数学run46728774617；源/JSON/input/launcher/预算不变，运输小回执保。私库首150s超时后唯一retry run46727919431实际19:45:07成功/README不变/QUEUE准确；19:47观测不算越期，双尝试小回执入notes。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md",
+      "blob": "56ce4894c98636b47a41fae5108bdb80539223eb",
+      "sha256": "1539e0ee9eef064a72ae4bbbdb58bd3d675c744a3b18b977f771c718b210e3f8"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json",
+      "blob": "d3c760eca6424a95e83c777dbb194578d61d964f",
+      "sha256": "ceebf44dd26c32cb1759f7ae32a54f759699e36774123ee111681e51d412a154"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/2026-12-01-strictsum2-entire-AH-six-source-FIRST-workflow-transport-repair-8542.json",
+      "content": "{\n  \"utc\": \"2026-12-01T19:43:00Z\",\n  \"oldWorkflow\": \"200f83c62caae3929bcddb06a407f2ffd115c01d\",\n  \"oldRun\": 46727539751,\n  \"oldMathJobs\": 0,\n  \"onlyChange\": \"plain run scalar containing --only-binary=:all: becomes YAML block\",\n  \"newWorkflow\": \"c38558705e4c147c8f35e687f17b31a398e767b9\",\n  \"newCommit\": \"b589d57dc41555e10ba5fc74d4dd404776a72696\",\n  \"newRun\": 46728774617,\n  \"newJob\": 142934024955,\n  \"status\": \"queued\",\n  \"sourceUnchanged\": true,\n  \"parametersUnchanged\": true,\n  \"inputProofUnchanged\": true,\n  \"launcherUnchanged\": true\n}\n"
+    }
+  ]
+}

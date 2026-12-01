@@ -58,6 +58,8 @@
 
 ## 新增结论
 
+- **4285. 已证明：strictsum2共同RNC一次头层，实际另根三rest与三权一次块普通等价，真实Fc三次付c/a2/Li及全图shiftedδ4。** [完整证明](results/R150-appendix-essential-four-unit-four-reduced-points-strict-two-pair-sum-two-common-RNC-head-three-weight-CRT-second-translation-unit-and-high-query-shift.md)全secant递推与实际Γ/query费用给h_j关系，保三乘积Ev项、全CRT厚度及高两query的b块补偿。只付完整shifted头，不迁条件单δ4，不新增自由3因子，余物理源仍开。
+
 - **4284. 已证明：Xi0共同second-Gram头零层，真实N4平方给八次R8的全平方源，纯权常数核心≤64、规范联合核心≤230400。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-N4-square-weight-core-64-and-joint-core-230400.md)列实际even D/d/F与全部低源恢复费；保K²/PK/P²，先16再Z2/U2及支持、再与3600常数位置张量，保全部nil与mixed支持。三未用mean、全PN及物理尺度外保，原图未排空，0数学执行。
 
 - **4282. 已证明：Xi0共同second-Gram头零层的原first-jet平方给非零Δ(A)，deg≤300，绝对QQ纯位置核心≤3600。** [完整证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-Xi-zero-common-second-Gram-head-zero-first-jet-discriminant-A-degree-300-and-constant-position-core-3600.md)保两次首一短除、全部Sylvester列差和整数Disc费用；原K的A1模3全四根给Disc1。先全重数A-Artin再两点4×3及纯位置支持；纯权/mixed支持/高PN/mean与原尺度仍完整外保，不称原图空，0数学执行。

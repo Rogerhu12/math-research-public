@@ -1,0 +1,51 @@
+{
+  "kind": "PRIVATE_READPULL_SAFE_RECEIPT",
+  "topic": "invariant-subspace-problem",
+  "mathExecuted": false,
+  "mainOrQueueWritten": false,
+  "userPATUsed": false,
+  "priorActualReadUTC": "2026-12-01T18:45:26.973589+00:00",
+  "scheduledDeadlineUTC": "2026-12-01T19:45:26+00:00",
+  "firstTransportAttempt": {
+    "runId": 46726627936,
+    "jobId": 142926305643,
+    "helperCommit": "3b74ba824b81f5b5dfc0b47c27c805bfab592959",
+    "cloneHead": "cb6f2fd12d12b8e460b15c3bf2e407276d677a47",
+    "pullStartUTC": "2026-12-01T19:29:03.724676+00:00",
+    "endUTC": "2026-12-01T19:31:33.836566+00:00",
+    "operation": "actual-pull-ff-only-main",
+    "errorType": "TimeoutExpired",
+    "timeoutSeconds": 150,
+    "processGroupKilled": true,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actualPullSucceeded": false
+  },
+  "transportRepair": {
+    "onlyChange": "disable git gc.auto and maintenance.auto in CLI; retain same partial clone and sparse index",
+    "concurrentRetry": false
+  },
+  "actualSuccess": {
+    "runId": 46727919431,
+    "jobId": 142930957870,
+    "runAttempt": 1,
+    "helperCommit": "af9486204c92a7835fc27a3dd11a0964a5606819",
+    "workflowBlob": "e82f923b2a106105ed345bf934d3f1b07b247d46",
+    "tree": "b058754bdfc02cd484531b90f0d2df5e17e9be8a",
+    "pullStartUTC": "2026-12-01T19:45:07.286265+00:00",
+    "pullEndUTC": "2026-12-01T19:45:07.659836+00:00",
+    "readUTC": "2026-12-01T19:45:07.661951+00:00",
+    "readHead": "109fb256a396f6d939a3e12b01c4d56d193942c6",
+    "readmeBlob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+    "readmeUnchanged": true,
+    "queueBlob": "30e8d04f57806e2eaf30fc5f6c79c365e4e9b592",
+    "targetQueueRowUnique": true,
+    "targetQueueStatusExact": true,
+    "branch": "main",
+    "clean": true,
+    "sparseIndexBytes": 1133,
+    "pullReturncode": 0,
+    "completedBeforeDeadline": true,
+    "observationUTC": "2026-12-01T19:47:02+00:00"
+  },
+  "privateContentIncluded": false
+}

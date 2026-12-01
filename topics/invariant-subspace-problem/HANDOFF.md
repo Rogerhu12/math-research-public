@@ -7,9 +7,9 @@
 - **规矩8/15/16/17：** 只保源/定义/run/SHA；[历史定位](notes/2026-11-28-historical-input-provenance-8542.json)。根新17已读93371ab/7995ed4：环境中断退避同时续推/可用提交，不能停；[完整差异](notes/2026-12-01-root-rule17-diff-read-8542.json)。今后新派显式gpt-6.2-astra/ultra。
 
 - **普通复可分无限维 Hilbert ISP 未完成。** 只以全体有界算子定理或完整反例收尾；子题/时间/输入不足均不停止，按open换输入继续。
-- **最近实际 pull / 已读规则提交：** 9682c16fce8ceae6607e60ae50ea75b19e5ec4e7（2026-12-01T19:46:50.351324+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4284.json)。
+- **最近实际 pull / 已读规则提交：** fb446e3c038c2ddd370cdfe1dfb2980d83c67f09（2026-12-01T19:50:55.134401+00:00，本题runner真实pull --rebase，两README无差异）；全部已读提交见[本次pull记录](notes/native-runner-pulls-8542/4285.json)。
 - 私库QUEUE：本会话进行中，最新真实pull与只读检查记下一行；私库内容不入公库。
-- **执行环境：** 本机19:36仍不可用；GitHub19:10/19:16限流、19:26恢复，4281一次拒推即时rebase已成功。AH6首次workflow语法失败0job，pip命令改YAML块后继续首次数学；唯一S15 run46696813146成功不播。私库run46726627936实际pull于19:29:03–19:31:33超时，不能记成功；最近成功仍18:45:26/e6db689…/QUEUE准确。只读运输retry af9486204c92a7835fc27a3dd11a0964a5606819已19:34触发，继续实际pull/规则检查。
+- **执行环境：** 本机19:36仍不可用；GitHub19:26恢复。4281拒推即时rebase成功；AH6首次workflow语法失败0job，只修pip YAML块，唯一数学run46728774617待返。私库首次pull150s超时，唯一运输retry run46727919431于19:45:07真pull/read109fb256a396f6d939a3e12b01c4d56d193942c6，README未变/QUEUE唯一准确/clean；[双尝试回执](notes/2026-12-01-private-actual-readpull-1920-transport-retry-8542.json)。实际按时，19:47观测不算越期；next20:45:07。S15成功不播。
 - H<10KB、MD<100KB、open尽量<30KB、题<200MB；只保源/定义/run/SHA/小回执，禁系数数据及编码分片；旧缓存移除，课题外workflow记本题log，不写根LOG。
 - 所有被压缩的精确结论/来源/失败身份保[最新完整H](notes/2026-12-01-HANDOFF-before-pzero-global-monic2-4245-8542.md)、[open](open.md)、[结果索引](results.md)及归档链；省略不算关闭，已登记不重做。
 
@@ -19,7 +19,7 @@
 ## R150 总图与当前一般支
 
 - 原W31/W127、Γ120、权7–11已付；权12–15、完整Bell自然幂、4212来源/高度和算子桥开。essT3≤3及全V0 matched Bell零已付，V0指数3不作全Jacobian幂；W±有Cat3真临界点。
-- 外均值5：4284整Xi共同M0用真实N4平方/低源得R8²，先QQ16→Z2→有序U2及全支持，纯权≤64；与4282常数位置≤3600先张量后mixed支持，规范联合≤230400，三未用mean/全PN继续，原尺度外保。4283 strictsum2新AH六源S48已19:32唯一触发，待真回返；900s/6GiB，不播旧成功/冻尾。4281纠p0迹Z₂=κQ_A,2/9240，新全25/33父尾未完成。普通ISP未解。
+- 外均值5：4285 strictsum2真实另根/三rest与权三CRT普通双向；c=a2/j2满足完整Fc三次，付c/a2/Li与带b块补偿的shiftedδ4，余H/mean续。4283 AH6首次workflow语法失败0job后修复，唯一数学待返（900s/6GiB）。4284整Xi共同M0纯权64/联合230400，三真mean新160列输入静写，尺度外保。4281纠p0迹κ/9240，新全25/33尾未完成。旧成功/冻结不播，ISP未解。
 - unit211只续非零孤立mean、p1、q≠0,±1、u=b+cq≠0,1、P0≠0；全部原零/相等相反配对、零mean/P0及u1已闭，不再用共同缩放。
 
 ### L0 已全闭
