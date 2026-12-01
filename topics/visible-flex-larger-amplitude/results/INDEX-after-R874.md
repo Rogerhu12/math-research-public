@@ -75,3 +75,5 @@
 | R1252 | [含真实宏 spindle 核的厚闭面上的小等距族](results/R1252-a-true-small-isometric-branch-on-a-thick-closed-sphere-containing-the-macro-spindle-disk.md) | 实际固定外collar移植、同g、D<2.44/reach≥.327、δE>0；宏核静止，宏幅未付 |
 
 | R1253 | [实际Run158核支持与三变量连续证书](results/R1253-exact-spindle-core-support-and-a-three-variable-continuous-certificate-for-the-frozen-Run158-world.md) | 两核全t支持>.61872；真实全肩条件付reach .26及宏标，实际符号覆盖/精化仍待 |
+
+- [R1254：固定有限物理oscillator带、真实转角和跨全部接段signed normal product](R1254-a-finite-physical-oscillator-band-with-a-real-turn-bounded-curvature-and-one-signed-normal-product.md)；非圆宏返回和全闭共同g未付。

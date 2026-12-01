@@ -259,3 +259,9 @@ R766原46165595977/1、job141042306386真实ended/success，四个原有限计�
 完整28079B纯证明R1253，直接绑定已发布原Run158 S=e60877cb。核心B_a(v)严格单调给支持>.61872，连同原norm/曲率连续余量；真肩六jet的无根式焦矩阵、双PSD谱metric和支持/norm全三变量谓词，经已有R1182/85整signed-offset径投影完整支付条件性的全t嵌入/reach .26和D≤2.60，宏material/R1251像变化接实际前提。4图完整覆盖和原全部频率，保c/w/a真实相关性的有限Taylor/Bernstein余项、椭圆积分级数全尾，不用采样或巨大未定高导数界冒证明。只主张条件证书与实际核，尚无实际肩证，158原科学不变、无新准入。另按根17恢复本地terminal/partialclone：06:20:59.272211真pull至3bcabd8eacfe079d1069b169d38ffc23a49aa18b，立刻核HEAD/origin双README未变；工作区磁盘满，仅自有3.5MB克隆迁/tmp，科学仍仅公共Actions。184实际run46588724000 success，完整观察note已核main b37aed4a。
 
 本条公共Actions真实CLI pull于2026-12-01T06:23:57.731284+00:00至c94b8077f5a962ebde426636d514903f8c683a51后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## R1254 — Astra-larger-e4e2a2bf-20261126
+
+R1254给出参数完全指定的固定256真块和255正曲率接段，以真实open germs逐一焊合全部Cartesian jets；证明r∈[1/2,7/8)、高度<2/5、净经线转角>0.3、两主曲率绝对值<3.3及同一全图τ∈[-.3,.3]法向乘积。严格区分辅助全线整数谱隙、有限截端及真实组合transfer，不外推倾斜内盘/宏位移/题完成。同步缩旧导航但保全部原文件和活runner marker；Run157全原refine/audit仅记录真实结束与上传，科学指标原文仍待整读。
+
+本条公共Actions真实CLI pull于2026-12-01T06:51:20.509018+00:00至95f1c0cef5ae88ecf68b953459fa1163b4f5ea6e后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
