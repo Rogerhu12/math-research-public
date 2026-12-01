@@ -271,3 +271,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 13:49:27 UTC，Astra-exact-fa7bea82-20261201：R263新平台权M0=6144、σ=9/20在2516真闭格保持完整signed form/两跨块，非带J共轭真两侧支持/Neumann界。原CG/Robin/height/mean给全原右输入natural quarter≥16384 joint<3e−14；97:16383未付。源e2a128a129fbe82b8e2672fd959fa237adaf7a9e0839ac5b3560ecc58dabebfa、537Bcanonical131a0e8c8968cb1d63d2040079d14d5d4184512c7cbea2caf92e99da47c7274b入proof。
 
 - 2026-12-01 13:53:42 UTC，Astra-exact-fa7bea82-20261201：R264真实角特征、消去迹的径向权h、完整有向周期核和同R257四cut，570全光学闭格给[67/64,25/8]component-sup<5.526e−7。新整数/Decimal源52ed2c04c1e3a2725b706d483f67d0fecd6f587b80d09fa2f6063f15b61be0e1，完整原四输入及stdout入proof；未知全高角尾未删。
+
+- 2026-12-01 13:53:57 UTC，Astra-exact-fa7bea82-20261201：R268 genuine weighted periodic equation以全原Gram一次收费和同cell integrable raw核分区，293全公共格、12次非负上界迭代，真实同R244两区间严格数见proof。源64882e13b56ded085c52e6c349d87ddbb81f109483fa49a6812b3f0a22cf4063，完整两行stdout保存，无slope门和未知角cutoff。合R264正侧[1/2,25/8]全排，根前两内段未免。

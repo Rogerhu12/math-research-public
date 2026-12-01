@@ -1,12 +1,12 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:53:42 UTC。
+会话 Astra-exact-fa7bea82-20261201；更新 2026-12-01 13:53:57 UTC。
 **未达README完成标准；继续真正闭合，不能把局部界或有限块当最终族。**
 [截至R251完整H](https://github.com/Rogerhu12/math-research-public/blob/15748d2bdf6fc9a85d8460daf3ad7f6322998d37/topics/visible-flex-exact-nearby/HANDOFF.md)及其递归不可变历史保全部旧合同、参数、数值球、失败/lost/unknown和未付义务；open§1–9和所有proof继续有效。
 
 ## 执行规则与当前载体
 
-两仓已blobless部分克隆并实际pull。公开根/课题README已核至e30d723b5a0f7da2cf6d009bd155f6a828f6e50c；此处在推前以实际origin/main覆核更新。私库根13:39UTC已pull/read-diff至0ea2f2b5546c6812837aa266a239eac798caaa8b，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
+两仓已blobless部分克隆并实际pull。公开根/课题README已核至b8dbe31d6db4d2842506e9353eb4eb5623506624；此处在推前以实际origin/main覆核更新。私库根13:39UTC已pull/read-diff至0ea2f2b5546c6812837aa266a239eac798caaa8b，无变；QUEUE仍“进行中（Astra-exact-fa7bea82-20261201 / 2026-12-01）”，原认领ca75f5f332。每次pull及至少每小时核两README，有变只读差异并立即照做。令牌只在临时CLI内存。根三代理gpt-6.2-astra/ultra。
 每条完成结论单独commit/push，非快进立刻rebase循环；只入证明/源/参数/run/SHA，不入可重算输出，topic<200MB，MD<100KB，H<10KB。根README12不要求额外审批或独立复跑；不得把检查流程变成停工。成功科学目标不重新登记/重算。R221/226/227前会话未提交稿未找到，不能消费。
 11:53/13:00/13:31环境重连后workspace保留、旧PTY和/tmp失效，CLI重建继续。13:09共享盘满时保留原提交并abort未完rebase，重试推R250成功；完整385060616B原log已无损gzip保存，anchors逐SHA搬至/tmp，重启可从原包纯解码恢复。9份可重算summary按notes/2026-12-01-nine-generated-summaries-history.md退回已有Git历史，完整proof/过程/失败保留。
 GPR过期私有载体的旧advance/nominal重建误被当作恢复，现均SIGINT停止；没有完整认证GPR，暂算.217843仅diagnostic不得消费。完整执行范围/源/日志SHA在notes/astra-fa7bea82-physical-stopped-carrier-recovery.md。新物理端研究改用真实输运导数不等式及现存原记录，不复跑旧GPR。
@@ -53,10 +53,12 @@ R228–251（当前正式编号中的各已登记项）及全部失败/未付范
 
 - R264同R244全点值[67/64,25/8]<5.526e−7；精确四cut回转、两端全Hardy/mean/ordinary源齐付。
 
+- R268同R244 [21/64,49/128]<4.473e−7、[1/2,67/64]<4.595e−7，合R264排全[1/2,25/8]；其余两内段继续。
+
 ## 正在闭合的主线
 
 POSALL全正频/两mean/96even/∞stable/真Robin/同height、4650 Gram及ROOTCHARTS/RAW96已成。R154五负根、R169负particular、R164/R162 DtN onto/逆61375、R179齐次height返回均保；它们不免真正96⊕∞物理Schur与非线性同解匹配。
-旧R151/159 body支的L=893A0+80A0φ+4500mean≤.0008只余r<37/16退出；R224旧raw/hybrid由R232排端。旧值不外推R244新域。新R248/251外段、R254真内窗、R257四cut无slope重付、R259真根flux草稿逐条接续；完成证明即登记，不停在局部报告。
+旧R151/159 body支的L=893A0+80A0φ+4500mean≤.0008只余r<37/16退出；R224旧raw/hybrid由R232排端。旧值不外推R244新域。R262根点及共同小邻域、R268 [21/64,49/128]与全[1/2,25/8]已排pointwise contact；仍余两内段，变域continuation须重付本身scalar/energy/compactness，不能挪旧域结论。
 完整CG、连续残差费用、自然有限秩border与Gevrey尾逐条登记；未登记输出不能提前闭门。R258真signed低根、R266负传播、原输入尾和全物理匹配继续。
 
 物理全域分段必须保留：ra=.2381968742994，rc=.2383930596021344；R245只[rc,r*]，中间67格[ra,rc]未付；外域[0,ra]整free源/非局部/mean、ra真cut跳、2549原seam及腰端各付。根完整差=e_PC⁺−P_FhG+hΔ；CG selected正平方→负WPL是独立耦合，不能只收negative ordinary。

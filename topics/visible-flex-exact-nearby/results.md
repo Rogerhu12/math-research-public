@@ -440,3 +440,5 @@
 - [R263：真实自然频标16383以上的完整正反馈尾](results/R263-plateau-weighted-positive-return-above-natural-label-16383.md)：M0=6144、σ=.45全跨块平台权；2516真闭格及非带J全计，natural j≥16384全原右输入joint<3e−14。
 
 - [R264：真实周期核给67/64至外端全点值界](results/R264-periodic-true-cap-kernel-and-pointwise-exterior-from-67-over-64.md)：同R244解[67/64,25/8]全点值<5.526e−7；同R257四cut、两真角、双端Hardy及完整mean保留。
+
+- [R268：真实Gram收费周期核与半径1/2起的全正侧点值界](results/R268-charged-periodic-kernel-and-full-positive-exterior-from-one-half.md)：同R244解[21/64,49/128]<4.473e−7，[1/2,67/64]<4.595e−7；合R264覆盖[1/2,25/8]，全Gram仅用一次。
