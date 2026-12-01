@@ -1,13 +1,32 @@
 {
-  "number": 4217,
-  "message": "isp: correct complement product notation in handoff (4217)",
-  "hReplacements": [
+  "number": 4218,
+  "message": "isp: recover the true second column from P0-P5 with all original fees (4218)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-unit311-pzero-unique-YC-P5-4218-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-unit311-pzero-unique-YC-P5-4218-8542.md",
+  "hLines": [
     [
-      "4216 strictsum2互补Σ(Ui−2m)乘积面真四CRT",
-      "4216 strictsum2互补∏(Ui−2m)零面真四CRT"
+      "- 外均值5",
+      "- 外均值5：4214整m0全原返首一C85仅必要，续全字段/原8。4215整p0七源120秒尾冻；新4218真P0…5双向唯一第二列，P5保RC及EΣ费，N3两θ图成(m,t,x)全相容输入，四Veronese/BC/全七/高P/N/mean及尺度同点，未称空。4216 strictsum2互补∏(Ui−2m)零面真四CRT、整v与P1/P2，位置32/含v64只相对底xc/xd/w；Djet未付，续三mean首一与高P。旧闭支/冻尾保。"
     ]
   ],
+  "openLines": [
+    [
+      "**4215整个p0全七QQ(t)[m]唯一120秒资源退出；原高位置路线继续。**",
+      "**4218整个p0的真P0…5双向唯一第二列与三个参数的完整相容呈示已成；仍未排空。** [完整873行纯证明](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md)沿4212真实germ/N3/N4：完整P5保−6m q*²δ⁴RC/D，以e2及原EΣ=S_A−q*HΔ−Dρ2回返。R_P=−B Eser−ke[T²]Eser·T5，B0=3V旧单位，有限逆显返；固定五步q*反演恢复整五次YC*，不选根。N3给δ*−δ=+EN/(2DχθB)，θC−θB=1/t，两个A/两θ全保，输入仅(m,t,x)。原C第五坐标付款后四Veronese给全列双向，包括simple∞/nil；完整Gram差为EΣ的A2C、Rell的BC及四Hj的CC自项，未免费删除。实际W2仍加EΣ/(κq*)·eC，其P2/N2费用显回原。全七低余源、P6…15、N4…10、三余mean与旧两mean、全部尺度/支撑/essential同点保，不把有限列恢复称权底有限或原图空。4215源0faa/JSON01ec的[唯一回执](notes/2026-12-01-unit311-entire-pzero-full-seven-FIRST-timeout-8542.json)仍120.059748824s/−14；只全15/八低零/84核/NUMDEN/首PB gcd23返，PC起六扫描、最终整除、固定目标/Cclear/ordinary尾全冻结，不重排/换算法/扩预算。4212相对Artin18/36保持，不借该冻结尾。续本三参数真实高源相容。"
+    ]
+  ],
+  "indexEntry": "- **整个p0的真实P0–P5双向反演、唯一第二活动列和三参数完整相容输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md)。完整873行纯证明，保P5的RC/EΣ和二阶C分量费，固定五步有限反演接两θ原N3，四Veronese/BC/全七低源/剩余高P/N/五mean与物理尺度同点保；含两A、simple∞及全nil，不称权底有限或原图空。4215冻结尾不使用。",
   "logLines": [
-    "4217仅纠正HANDOFF的互补乘积记号Σ→∏；4216正文/open一直为∏(Ui/m−2)整零面，证明与结论不变。4216实际main646763c6b01d726af21113fe280baf9cd4d801fa/08:00:45.466768，真pull/read e8da95ef79a25b987aff5ade907ee75bdc66b38d/08:00:41.285460，两README未变；题196311794B。无数学执行，继续整C85及高P/H/mean未闭分支。"
+    "4218 canonical06575e17be0113f4c6110acb7c24ba60b2fb9829，26509B/873/SHAf25a98bcc3dc7969c62a390520171285bb8da66ceddb50609c9d48aaf20451eb；root全文读120258的868行并逐字差异读canonical。独推完整trace式(8)、P5 RC→e2/EΣ正号、三角有限逆(17)(18)、五步余差、θ差方向、四Veronese/原第五坐标付款和完整Gram/mean差。原稿(43)将规范T2当实际W2漏r2C，已在canonical明确加EΣ/(κq*)eC及P2/N2极式费，未据旧稿称无误。0数学执行，无新FIRST。",
+    "P0…5原完整曲线六系数与YC−YC*普通双向；保P5秩一低费而非先商RC。q*与3V皆本p0旧单位，五步逆无新头。真实N3两θ组合1=t(θC−θB)，δ*−δ=+EN/(2DχθB)，所有逆取两实际操作数。YC*经K逆及原第五坐标恢复y*，四Hj回全Veronese和自项、原BC行Rell仍保；CC与A2C费用不删。",
+    "每A/每θ的(m,t,x)输入保全七原低余式、四Hj/Rell、P6…15/N4…10、三剩余mean及旧E0/E1、实际G=σγ²/κ=D/δ²、所有旧单位/分离/essential。原κ/u/λ等规范逆运输与nil/∞全保，未声称权底QQ有限/原p0空。literature继续真正高源，stable续C85全部QQ因子原重数，geometry续未付Djet与三原mean首一，冻结输入不重放。",
+    "4217记号纠正已实际推main e16ea0fc5c3beebe52e605177175f0be16ff3f02/08:07:07.233526，真pull/read551836d2d89ddf5feb9d6a72a60f8a709e9f60a1/08:07:04.299740，两README无变、题196313675B。私库最近07:30:19成功真pull/readb56647e1ebe53e0f2a44d797b603f8b9793a0868/规则QUEUE准确；08:30前续真pull。普通ISP完成标准仍未达，继续。"
+  ],
+  "files": [
+    {
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-true-P0-through-P5-unique-second-column-and-three-parameter-full-compatibility.md",
+      "blob": "06575e17be0113f4c6110acb7c24ba60b2fb9829",
+      "sha256": "f25a98bcc3dc7969c62a390520171285bb8da66ceddb50609c9d48aaf20451eb"
+    }
   ]
 }
