@@ -25,7 +25,7 @@ def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def contact_direction(C, grids, obs, c, D, r, retained, ceiling, inverse, CFG):
+def contact_direction(C, grids, obs, c, D, r, retained, ceiling, inverse, CFG, period_basis):
     from scipy.sparse import csr_matrix, vstack
     s = grids[0].s
     # Reuse the actual normal producer's weight rule, and verify its scaling.
@@ -71,9 +71,30 @@ def contact_direction(C, grids, obs, c, D, r, retained, ceiling, inverse, CFG):
                 entries.append(-C.coefficient_row(g,at,cov))
                 bounds.append(value-floor)
     A = vstack(entries,format="csr")
+    bounds = np.asarray(bounds)
+    original_rows = len(bounds)
+    fraction = CFG.period_target_fraction
+    fraction_report = None
+    extra_descent_rows = 0
+    if CFG.period_contact_fraction_module:
+        chooser = module(CFG.period_contact_fraction_module)
+        fraction,fraction_report = chooser.choose_fraction(D,r,period_basis,A,bounds,
+            C.R.sha(c),safety=CFG.period_fraction_safety)
+        if fraction is None:
+            fraction_report.update(stage="original-contact-period-fraction",
+                contact_kernel_source=digest(CFG.period_contact_module))
+            return None,fraction_report
+        # This is the same extra full-period descent row used by the LP.
+        # It is separately counted and removes none of the original contacts.
+        A = vstack((A,csr_matrix((2*r@D).reshape(1,-1))),format="csr")
+        bounds = np.r_[bounds,-fraction*float(np.linalg.norm(period_basis.T@r)**2)]
+        extra_descent_rows = 1
     kernel = module(CFG.period_contact_module)
     direction,report = kernel.constrained_step(inverse,normal,rhs.ravel(),D,r,A,
-        np.asarray(bounds),C.R.sha(c),cutoff=CFG.period_riesz_cutoff)
+        bounds,C.R.sha(c),cutoff=CFG.period_riesz_cutoff,fraction=fraction)
+    report.update(submitted_geometric_contact_rows=original_rows,
+        extra_true_period_descent_rows=extra_descent_rows,
+        period_fraction_feasibility=fraction_report)
     report.update(metric_contact_rows=metric_count,current_curvature_rows=curvature_count,
                   original_retained_rays=len(retained),material_rows=1,
                   contact_kernel_source=digest(CFG.period_contact_module))
@@ -194,10 +215,11 @@ def run(C, mean, near, physical_geometry, ceiling, retained_step, start_path):
     keep = eigen > CFG.period_riesz_cutoff*eigen[-1]
     projected = U[:,keep]@(U[:,keep].T@r)
     multiplier = U[:,keep]@((U[:,keep].T@r)/eigen[keep])
-    d = -(V.T@multiplier).reshape(c.shape)
+    fraction = CFG.period_target_fraction
+    d = -fraction*(V.T@multiplier).reshape(c.shape)
     contact_report = None
     if CFG.period_contact_module:
-        d,contact_report = contact_direction(C,grids,obs,c,D,r,retained,ceiling,inverse,CFG)
+        d,contact_report = contact_direction(C,grids,obs,c,D,r,retained,ceiling,inverse,CFG,U[:,keep])
         contact_path = o.out/"period-contact-KKT.json"
         contact_path.write_text(json.dumps(contact_report,indent=2,allow_nan=False)+"\n")
         R.emit("actual-period-preserving-contact-KKT",**contact_report)
@@ -205,9 +227,11 @@ def run(C, mean, near, physical_geometry, ceiling, retained_step, start_path):
             R.emit("actual-period-full-normal-terminal",accepted=False,parent=R.sha(c),
                 reason=contact_report["status"],whole_continuous_proof=False)
             return
+    if contact_report:
+        fraction = contact_report["requested_period_fraction"]
     linear = D@d.ravel()
-    error = float(np.linalg.norm(U[:,keep].T@(linear+r))/
-        max(np.linalg.norm(U[:,keep].T@r),1e-300))
+    error = float(np.linalg.norm(U[:,keep].T@(linear+fraction*r))/
+        max(fraction*np.linalg.norm(U[:,keep].T@r),1e-300))
     if error > 5e-7 or float(2*r@linear) >= 0:
         raise ArithmeticError(("physical retained period projection unresolved",error))
     rays = np.array([[ig,*at,sign,*pq,floor] for ig,at,sign,pq,floor in retained.values()])
@@ -222,7 +246,8 @@ def run(C, mean, near, physical_geometry, ceiling, retained_step, start_path):
         full_normal_method=inverse.method,unknowns=c.size,points=sum(g.npoints for g in grids),
         grid=sig,retained_rays=len(retained),gram_symmetry=asymmetry,eigenvalues=eigen.tolist(),
         kept_rank=int(sum(keep)),projection_error=error,direction_norm=float(np.linalg.norm(d)),
-        true_derivative=float(2*r@linear),projected_derivative=-2*float(projected@projected),
+        true_derivative=float(2*r@linear),projected_derivative=-2*fraction*float(projected@projected),
+        requested_period_fraction=fraction,
         original_period_objective=J,predicted_period_objective=float((r+linear)@(r+linear)),
         trials=[],accepted=False,source=digest(__file__),
         step_model="full-normal-period-preserving-contacts" if CFG.period_contact_module else "minimum-full-normal-period-step",
@@ -283,6 +308,9 @@ def main():
     p.add_argument("--period-native-factory",type=Path,required=True)
     p.add_argument("--period-native-inputs",type=Path,nargs="+",required=True)
     p.add_argument("--period-contact-module",type=Path)
+    p.add_argument("--period-contact-fraction-module",type=Path)
+    p.add_argument("--period-target-fraction",type=float,default=1.)
+    p.add_argument("--period-fraction-safety",type=float,default=.9)
     p.add_argument("--period-checkpoint",type=Path)
     p.add_argument("--period-shift-rate",type=float,required=True)
     p.add_argument("--period-riesz-cutoff",type=float,default=1e-12)
@@ -293,6 +321,11 @@ def main():
     CFG,rest = p.parse_known_args()
     if not 0<CFG.period_riesz_cutoff<1 or CFG.metric_regularization<=0:
         raise ValueError("positive normal regularization and spectral cutoff required")
+    if not 0<CFG.period_target_fraction<=1 or not 0<CFG.period_fraction_safety<=1:
+        raise ValueError("invalid explicit retained period fraction")
+    if CFG.period_contact_fraction_module and (
+            not CFG.period_contact_module or CFG.period_target_fraction!=1.):
+        raise ValueError("the fraction LP requires the contact kernel and selects its own fraction")
     if not all(0<a<=1 for a in CFG.period_scales):
         raise ValueError("invalid trial fractions")
     if "--continuous-grid-bridge-start" not in rest:
