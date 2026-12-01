@@ -77,3 +77,5 @@ root于2026-12-01T07:14:16.368730+00:00在公共Actions临时partial sparse clon
 <!--run157-original-report-read--> Run157实际原audit 46591744290已整取合格小原报告，逐字路径/身份见[原件receipt](notes/run157-original-reports-46591744290/original-retrieval-receipt.json)；未重算、未凭job绿灯判达标。
 
 - Run159完整独立输入已发布，尚待实际首启：六新文件加三逐字旧Python依赖，完整九件闭包；两帽/整回程自由，s=.090开始可调先于.100基形弯曲，保真平面标记接环。真实五点含反射下界比较同初像连续D上界；12原D→一次冻g→原F1–3及全audit预算不减。详[完整合同](computations/run159-free-cap-joint-frozen-metric.md)；执行身份后记，不把prepared当达标。
+
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull b0d26bd5fba2586c9aa8a3831ac2ef005c5647be
