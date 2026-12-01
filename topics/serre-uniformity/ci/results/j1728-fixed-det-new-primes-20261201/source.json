@@ -1,0 +1,22 @@
+{
+  "columns": [
+    "p",
+    "beta",
+    "g_k_plus_2",
+    "g_k_plus_3",
+    "D1",
+    "D2",
+    "determinant",
+    "D1_and_D2_both_zero"
+  ],
+  "cpp_sha256": "fd3cbafd625abfa069e5205a3ef5017c46d0a2f2da30bf958d33e21aed03748b",
+  "github_job": "new-primes-only",
+  "github_run_id": "46704376554",
+  "params_sha256": "b370d60de2132125fed08de569e9b4aa55a19c809eab855cc8ab4548c25629b8",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "python_flint_version": "0.8.0",
+  "request_id": "Astra-serre-24b8836b-20261126-Gaussian-fixed-det-new-primes-20261201",
+  "scope": "Necessary counterexample search for the original fixed D=40 G_(p-3) delta G_(p-9)+21 G_(p-7) delta G_(p-5). Only new primes p=3 mod4 with 2003<p<=100003. Stop at first zero and independently verify by original wp recurrence. No p<=2003 repetition; no Bernoulli computation or all-p conclusion.",
+  "source_commit": "156f986a0214248d43392a290021ec77fb681c96",
+  "source_sha256": "f66dcd4b516d3c1c0343444f1f31af1308dd24660a1d993d32b110387cbcb155"
+}

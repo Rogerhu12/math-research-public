@@ -1,0 +1,73 @@
+{
+  "confirmations": [
+    {
+      "fields": [
+        "p",
+        "G_p_minus_3",
+        "G_p_minus_7",
+        "D1",
+        "D2",
+        "determinant"
+      ],
+      "method": "Original wp/partial_b wp quadratic recurrences; no reciprocal-series input.",
+      "p": 2011,
+      "values": [
+        2011,
+        718,
+        1494,
+        1854,
+        2,
+        353
+      ]
+    }
+  ],
+  "elapsed_seconds": 42.527,
+  "failure": null,
+  "first_p": 2011,
+  "first_verified_zero": null,
+  "last_p": 100003,
+  "pages": [
+    {
+      "bytes": 233,
+      "file": "page-001.json",
+      "first_p": 2011,
+      "last_p": 2011,
+      "page": 1,
+      "row_count": 1,
+      "sha256": "d3a2deb16e841b77ebda4bb655dee6c54cbe192b0bddebf6ea4cccb9e24dddf8"
+    },
+    {
+      "bytes": 69165,
+      "file": "page-002.json",
+      "first_p": 2027,
+      "last_p": 34127,
+      "page": 2,
+      "row_count": 1675,
+      "sha256": "fec7c954800a3a65141fe9353679d4be590dabe1138d4ef0dad2a5db9ce5d95d"
+    },
+    {
+      "bytes": 69171,
+      "file": "page-003.json",
+      "first_p": 34147,
+      "last_p": 67631,
+      "page": 3,
+      "row_count": 1545,
+      "sha256": "dcd3a68c06f7704de319979ec7af18e425275c6da86473ff4cd72769d972e105"
+    },
+    {
+      "bytes": 64898,
+      "file": "page-004.json",
+      "first_p": 67651,
+      "last_p": 100003,
+      "page": 4,
+      "row_count": 1432,
+      "sha256": "35b41f3001ab0ad6d0fd86ec0ed8667f0c89d5e33b8d34e6a0a44d670ee7b8c3"
+    }
+  ],
+  "processed_count": 4653,
+  "raw_rows_encoding": "concatenated compact JSON row arrays, each followed by LF",
+  "raw_rows_sha256": "83aec0bf8c7b655c30bf2ee08d91e7b9939513cd9201c6c4e509fe6f9908b0ef",
+  "request_id": "Astra-serre-24b8836b-20261126-Gaussian-fixed-det-new-primes-20261201",
+  "scope": "Only the fixed determinant on new primes. Nonzero finite output does not prove all-p nonvanishing; no Bernoulli or whole-root test.",
+  "stop_reason": "range_completed"
+}
