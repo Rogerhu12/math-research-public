@@ -632,3 +632,5 @@
 - [两非凸芯保形的凸替代刚性](results/R938-convex-replacement-rigidity-when-all-nonconvex-cap-pieces-move-rigidly.md)：真实核心须有形变。
 
 - [原初全闭面积形式与双等距领](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md)：各向异性为仍未解实体任务。
+
+- [双次级核的无pole六阶充分条件](results/R935-two-secondary-angular-crossings-force-a-sixth-order-mixed-bending.md)。

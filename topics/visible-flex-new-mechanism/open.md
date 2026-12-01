@@ -82,6 +82,8 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [全闭原面积元且两领同g](results/R938-a-macroscopic-turning-layer-restores-the-original-area-form-on-the-whole-oval-sphere.md)：同原F0真实近竖层加长、两非全等负K芯各自等面积；总帽面积调平后显式相对散度流使全M逐点dA_s=dA0，带/双正K领原g精确保。全时reach>9/40与两幅保；剩Λ/Λ⁻¹，trace余未达ε²/(1+ε)。
 
+- [两次模cubic非零的六阶充分条件](results/R935-two-secondary-angular-crossings-force-a-sixth-order-mixed-bending.md)：四模seed上两实际pairing非零时，次模pole余项−3c_L(j²−1)a_j²同号，保3/13取λ_k=tε、λ_l=−(1−t)ε，开段无pole且端异号，真第五work零后W5/W6存在。严格条件式，不是已找完整六阶输入。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
