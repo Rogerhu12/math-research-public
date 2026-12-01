@@ -1,40 +1,60 @@
 {
-  "number": 4183,
-  "message": "isp: recover full p-zero q-open low sources and exact N2 linear mean condition (4183)",
-  "archiveH": "notes/2026-12-01-HANDOFF-before-pzero-qopen-affine-recovery-4183-8542.md",
-  "archiveOpen": "notes/2026-12-01-open-before-pzero-qopen-affine-recovery-4183-8542.md",
+  "number": 4184,
+  "message": "isp: register entire p-zero q-open N2-head-zero quadratic field and unique full seven-source F4 first (4184)",
+  "archiveH": "notes/2026-12-01-HANDOFF-before-pzero-qopen-Jzero-seven-FIRST-4184-8542.md",
+  "archiveOpen": "notes/2026-12-01-open-before-pzero-qopen-Jzero-seven-FIRST-4184-8542.md",
   "hLines": [
     [
       "- **执行环境：**",
-      "- **执行环境：** 无数学运行；4170成功及4171中止均永不重派。04:00:53本地仍不可用，仓库/runner正常；私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确，每次pull核规则。"
+      "- **执行环境：** 4184全新J零七源F4唯一FIRST登记待runner，120s/1GiB/外135；未预执行。4170成功/4171中止绝不重派。本地不可用；私库04:02:53真pull/reada2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，规则/QUEUE准确。"
     ],
     [
       "- 外均值5",
-      "- 外均值5：4183 p0 q开图六低源仿射恢复、真N2一次F/P2仿射F,D；J头整面/七余源/物理A2,−6续。4180 p=q0首Gram行0仍非物理jet0。4182 m0非零R(t,c)必要/八源ν厚度续，4178首一ν3保。4181严格sum2全H/四mean无C，实际幅度/全P/两mixed及位置开；4177三头共同cover。4175等边闭/u,v,Δ付；4171尾冻。"
+      "- 外均值5：4184 p0 q开图J零完整φ2/F单元/真七源输入，唯一FIRST目标F4待实际；4183完整仿射恢复与全部原费用保。pq0实际高源仍开。4182 m0非零R(t,c)必要/八源ν厚度续，4178首一ν3保。4181严格sum2全H/四mean无C，实际幅度/全P/两mixed及位置开；4177三头共同cover。4175等边闭/u,v,Δ付；4171尾冻。"
     ]
   ],
   "openReplacements": [
     [
-      "**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付：** [整Ψ唯一全域返回与基边差普通单位](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)保τ=(a,0,κ;b,c)，a可0，全部原15 P/N/mean、真实K/位置/germ/trace/D/高源，证明1∈I15+(u−v)。4136已全一般付u/v，4154在整个等边付δ=w−r并用Ψ=rδ(δΨ)+ΨSJ回原理想；本次只将这些完整同面证书接回，绝不把等边m/g/h/e/L等单头迁一般图。4170唯一main466d980b88e0cecb94897a7e9f733821ffd21eca，run46560598931/job142346774008/attempt1，33.091377805s/0/RSS794096KiB/stderr0。实际R66=cfac φ1^4 φ2^15 φ3^22 φ4 φ5，因子度1/1/1/5/20；前三支持整面正乘，后两完整常数域各24列/24扫描后唯一S³，全部原重数和nil保。全432模数、8域逆Bezout、两expanded base、UF²S^47→UR→U8/actualDEN→两首一/ξ误差→六低源15矩阵→真v尺度和原u−v→16项清分母target988308→全部实际旧unit有限费，最终给原普通1。2014连续块98946568B/SHAf91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7吻合END/FINAL；全部591539容器/991843表达式引用核验0错误。[完整有界回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保精确source/input/run/SHA及25阶段，原大payload不入库，未重执行。由完整1=AI+(u−v)eΔ，全一般311的Δ=u−v已付；整个等边及其η0、δ0、各旧必要核都不再开放、不重播任何成功源。原理论≤228/912仅作历史，不作为待算目标。",
-      "**4175整个311等基边面已普通排除，一般u/v/Δ三单位已付：** [完整原十五源与整重数返回](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-entire-equal-base-edge-Psi-all-fields-original-multiplicities-ordinary-exclusion-and-global-base-difference-unit.md)和[完整回执](notes/2026-12-01-unit311-entire-equal-base-Psi-FIRST-complete-return-8542.json)保所有来源、尺度及旧单位费用。4170唯一run46560598931/job142346774008，33.091377805s/0/RSS794096KiB，整R66五因子原幂4/15/22/1/1、整域全24列、UF²S47至16实际原标签给1∈I15+(u−v)。2014块98946568B/SHAf91a2ae94440ac646f03fa35787b8de8ef5286b7d390f424e1567ff22b6910b7与END/FINAL一致，全部DAG引用核验0错误；payload不入库，成功永不重播。整个等边和其η0/δ0/旧必要核已闭，原≤228/912只是历史。完整较长元数据保本次open快照；等边m/g/h/e/L等单头仍不得迁一般图。"
+      "**4180一般p0上的中点均值头闭与准确交差理想：** [全部原z费用、完整P2及首Gram行](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)证明1∈(I,praw,2mraw−u−v)，只在p0付款L；用4176的条件m、全u/v/Δ和正确W=2V(m²−2V)+2mz(3V−2m²)+2(m−z)P0同时付V。原P0/L恢复b=c1/2/a0，P1返q，旧全射影(p,q,s)=1保∞/nil；半权整个simple平面P恒零，故完整P2=(3/2)tκs返普通1，未预删T1二阶项。全z身份Vκq−bc(t−1)Lδ/(2m)=P1/3−P0(w+cδ/m)+z[Vw+ct(2m−t)δ/(2m)]给I+(p,q)=I+(p,δ)，δ=r−tw；两个单头并未付款。在p=q0，完整E1−wE0+2Vw的全部q/δ/z费用再付w/r/ν0与整个T1 Gram行0。只指五个支撑列的Gram配对，曲线外相应坐标和高P/N仍可非零，不称物理首jet向量0或整p0空。有限差/原逆/同D/d/F/原u尺度全回；后续真实位置两类及高源继续。",
+      "**4180整个p0的中点头与交差：** [完整原费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-midpoint-mean-head-exclusion-cross-ideal-and-first-Gram-row.md)付V、L=2m−t−1，并证I+(p,q)=I+(p,δ)，δ=r−tw；p=q0时w/r/ν0，首Gram行0只指支撑配对，不是物理jet0。完整P2/T1²、p/q/s全射影cover、D/d/F和原尺度费用保正文/快照；整个p0与pq0仍续实际高源。"
+    ],
+    [
+      "**4183整个p0且q非零图的真实仿射线与N2一次式：** [三低源全系数、六低源双向及P2全二阶费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)只在旧m/V/L/u/v/Δ及本命名q开图工作，4180付δ=r−tw而非全图逆。完整E0/N0/N1给B=F+B●Y、C=F+C●Y、ell=ell●Y，Y=1−mF/V；cδg=N1−2wN0−ηE0/2与ctL等三系数全返。P1/E1再恢复κq=q*δ、w=βδ，六低源普通双向为P0加五恢复差。原D/d/F全随动，完整N2两项准确为D(J0−JF)，D=κδ²在本图付，J/J0不反；完整P2为κP2−3Dβ²P0=A_P(F)+D dP，A_P一次、dP纯权，所有未付头及七余源保。p回填保s−s*=−2ap/κ，完整旧逆/原u权返回。已刊物理曲率公式应用于q开图，实际∞/有限双厚度由q单位付后仅余A=2/−6，CRT差8；两simple/真实germ/幅度/全部高源仍开，不称有限/空。",
+      "**4183整个p0且q开图：** [六低源仿射恢复与完整N2](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)仅以已付δ恢复B/C/ell同Y=1−mF/V仿射线，P1/E1再给κq=q*δ、w=βδ，六低源普通双向。完整N2=D(J0−JF)，P2保κP2−3Dβ²P0=A_P(F)+D dP；J等单头未付，七余源/全部高源仍保。p回填s差−2ap/κ、原D/trace/尺度和∞曲率导数−ω(1+6ω−24ω²)均保正文；实际A仅余2/−6，仍不称位置有限/空。"
     ],
     [
       "\n3. V≠0内均值ess4/5/6",
-      "\n**4183整个p0且q非零图的真实仿射线与N2一次式：** [三低源全系数、六低源双向及P2全二阶费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)只在旧m/V/L/u/v/Δ及本命名q开图工作，4180付δ=r−tw而非全图逆。完整E0/N0/N1给B=F+B●Y、C=F+C●Y、ell=ell●Y，Y=1−mF/V；cδg=N1−2wN0−ηE0/2与ctL等三系数全返。P1/E1再恢复κq=q*δ、w=βδ，六低源普通双向为P0加五恢复差。原D/d/F全随动，完整N2两项准确为D(J0−JF)，D=κδ²在本图付，J/J0不反；完整P2为κP2−3Dβ²P0=A_P(F)+D dP，A_P一次、dP纯权，所有未付头及七余源保。p回填保s−s*=−2ap/κ，完整旧逆/原u权返回。已刊物理曲率公式应用于q开图，实际∞/有限双厚度由q单位付后仅余A=2/−6，CRT差8；两simple/真实germ/幅度/全部高源仍开，不称有限/空。\n\n3. V≠0内均值ess4/5/6"
+      "\n**4184整个p0 q开图的N2一次头J0输入已成，唯一新FIRST登记：** [二次参数域、真七余源及全部普通费用](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-quadratic-field-and-seven-original-univariate-input.md)用完整J0−(V/m)J=q*²(m²−V)/m付V=m²，再原P0/mean给t2m²及b/c/a；全J=−Lφ/(4m²s²)、φ=4m²+m+2，原六次为L²φ且L旧付，不丢厚度。真P2给D=−2m(t−1)²F和F旧单位。全部七PB/PC/NB/NC/κE2/EB/EC落完整QQ[m]/φ的F一变量，尚未判空。源ad16ddb/完整proof69deb/输入e7b516见notes同stem；先全七未约QQ[m,F]和11低恒等，再固定七次gcd、全七整除与目标F4，所有系数逆φ费及最后literal原标签cofactor全RAM/hash，0预试。唯一调用登记后执行，120s/1GiB/外135；未返尾按实际记录，绝不借该输入称一般p0闭。\n\n3. V≠0内均值ess4/5/6"
     ]
   ],
-  "indexEntry": "- **整个p0且q开图的三原低源仿射线、六源普通恢复与完整N2一次F式** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md)。全E0/N0/N1给实际B/C/ell同仿射线，P1/E1两差普通双向；全N2保两项与D费用，P2保3Dβ²P0。原D/d/F、p和尺度全部返回，J/dP不反，七余源和实际A2/−6高系数继续，不称有限或空。",
+  "indexEntry": "- **p0且q开图的整个N2一次头零面：真实二次参数域与完整七原源一变量输入** — [R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-quadratic-field-and-seven-original-univariate-input.md](results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-quadratic-field-and-seven-original-univariate-input.md)。完整N2/P0/mean普通给V=m²、t2m²及J=−Lφ/(4m²(t−1)²)，φ=4m²+m+2；真P2付D=−2m(t−1)²F与F单位。全部七原行和未约化φ/尺度费用保，新唯一F4计算事前登记，未预判空性。",
   "logLines": [
-    "4183刊root新p0 q-open纯稿，canonical3059c924480e37d53948674d68b7824ea7d46cdb，16565B/562换行/SHA25621fcc96d0823ff17deca7bd8f77cb71134df49c05b8c6285da17783c24a88d5f。root/geometry分别全文手核；原d12ceb只修(51)由−8ω²为−24ω²（f∞实际导数），q付款所需ω因子不变，未刊错字。最终create/fetch逐字同。仅文本元数据SHA计算，0研究数学程序/import/AST/pilot/FIRST。",
-    "完整BN给cδg=N1−2wN0−ηE0/2，保bc ell/2交项；E0/N0/g三角系数ctL、b给B/C/ell同Y=1−mF/V仿射线。P1/E1保P0w/V、cδΔC和wE0费用，六低源普通双向成P0加五恢复差。仅旧整p0付m/V/L和本q开图δ逆，不把六条低源冒充这些单位来源。实际D/d/trace/所有原高源保。",
-    "完整N2的BN(T0,T2)与N(T1)分别展开，ctq*/2及两−mαq*抵消后为D(J0−JF)，只除本图旧D=κδ²，不反J/J0。P2 Hessian/Euler保准确+3Dβ²P0，余为一次A_P(F)+D dP；七剩余原源全留。p三角回填m差κp、d2差−ap、s差−2ap/κ，五恢复有限差/旧逆与原u权全返。实际曲率q开图含∞厚度普通转A2/−6两CRT，位置/germ/幅度及高源仍开。",
-    "4182首推NFF即pull --rebase/read a5b4ac91bd85b4395e1bcbfeb2adaead482c9097于03:50:04.435489，两规则无差异；第二推098bbffd7f18f0b40793af804ad55ab11c2a13cc于03:50:06.728422成功，run46571360204/job142383037145。本地04:00:53不可用未算pull；私库原只读helper实际04:02:51.732032→04:02:53.457594 pull/read a2bb352a9efa1eb18a7e3055e6b0e0b1a1982ad4，README无差异/QUEUE状态准确/clean，run46572888052/job142388080199，主线和QUEUE未写。继续J0整头与七真余源、pq0实际高源、m0八even及严格sum2位置；ISP未完成。"
+    "4184刊完整J零纯输入proof69deb8400e297cad88dd1c23b2880201d74cdf21，13969B/474/SHA2564ca28749b309bcfcd58460ebb8bbb6c5144ef269fac25360376479efa7e2d297；root/geometry全手核。完整N2付V=m²，原P0/mean恢复t2m²及真实权，J准确−Lφ/(4m²s²)，原Φ6=L²φ且L旧unit，保整面厚度。原B/C/ell与D/d全动，P2保β²P0给D=−2ms²F/F普通单位；不选φ一个共轭，不计κ/位置总长。",
+    "唯一源ad16ddb469600f875eadf326ba51706811f7bf49，12191B/408/SHA256896164b6d3bf409503ec048ed53b2701b35a822355de37482646b43d2ac83588；输入e7b516b8283ea3d06de5f03d13b5173472e92b0a，5691B/130/SHA2567d805f79167ee21bf63aaaf67ddbd5a7677456994cde4cb0ff139361cbfa12e2。全源码root/geometry静核，完整旧§7逐项含NC、N2两项和E2；0程序/import/AST/pilot。源码只标准库Fraction，flint不导入。",
+    "事前固定ISP-8542-20261201-unit311-pzero-qopen-Jzero-seven-full-original-F4-first，Python3.12.14，单PID120s/1GiB/外135。全七先在QQ[m,F]形成，11真低恒等和em/es全φ商随后；全七顺序egcd、全七整除、唯一目标F4全商余，系数逆1−uv=feeφ和gcd/target未约化ordinary cofactor全RAM证书及SHA。无系数载荷入库/Release；只有完整返回才接旧F单位判断整J零，不把非成员当原解，未返尾记录冻结。",
+    "4183实际pull/readfeaf73adf6d724cd1a154d4b90698e827a4ed7df于04:05:40.502665，两README无差异；首推816d259b746c1fd49909a9dff6d4ad85c26bc534于04:05:43.805474成功，run46573233587/job142389226725。三条其它原方向新稿已收：m0/X0纯t与参数面、pq0全低/高恢复、strictsum2新闭头真实六点，逐条单独登记，继续原相容。无任何旧成功重播或旧冻结尾续跑，ISP未完成。"
   ],
   "files": [
     {
-      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-three-source-affine-line-six-source-recovery-and-complete-N2-linear-mean.md",
-      "blob": "3059c924480e37d53948674d68b7824ea7d46cdb",
-      "sha256": "21fcc96d0823ff17deca7bd8f77cb71134df49c05b8c6285da17783c24a88d5f"
+      "path": "topics/invariant-subspace-problem/results/R150-appendix-essential-four-unit-three-plus-one-plus-one-rank-five-curvature-zero-nonzero-first-cross-entire-N2-head-zero-quadratic-field-and-seven-original-univariate-input.md",
+      "blob": "69deb8400e297cad88dd1c23b2880201d74cdf21",
+      "sha256": "4ca28749b309bcfcd58460ebb8bbb6c5144ef269fac25360376479efa7e2d297"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-pzero-qopen-Jzero-seven-original-F4-first-8542.py",
+      "blob": "ad16ddb469600f875eadf326ba51706811f7bf49",
+      "sha256": "896164b6d3bf409503ec048ed53b2701b35a822355de37482646b43d2ac83588"
+    },
+    {
+      "path": "topics/invariant-subspace-problem/notes/r150-unit311-pzero-qopen-Jzero-seven-original-F4-first-8542-input.md",
+      "blob": "e7b516b8283ea3d06de5f03d13b5173472e92b0a",
+      "sha256": "7d805f79167ee21bf63aaaf67ddbd5a7677456994cde4cb0ff139361cbfa12e2"
     }
-  ]
+  ],
+  "firstRun": {
+    "stem": "r150-unit311-pzero-qopen-Jzero-seven-original-F4-first-8542",
+    "invocation": "ISP-8542-20261201-unit311-pzero-qopen-Jzero-seven-full-original-F4-first",
+    "sourceSha256": "896164b6d3bf409503ec048ed53b2701b35a822355de37482646b43d2ac83588",
+    "inputSha256": "7d805f79167ee21bf63aaaf67ddbd5a7677456994cde4cb0ff139361cbfa12e2"
+  }
 }
