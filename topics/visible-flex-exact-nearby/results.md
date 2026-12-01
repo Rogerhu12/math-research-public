@@ -434,3 +434,5 @@
 - [R256：新增64个负侧全列连续残差格](results/R256-sixty-four-further-full-column-negative-residual-cells.md)：13弱根格与51strict格、各128列；同lift加.002217854，已付归一.232070及leftB .179861。
 
 - [R260：完整受约束腰方程的真实自然有限秩扩大](results/R260-natural-finite-rank-columns-in-the-full-constrained-waist-square.md)：97:99自然列在全原右图之后精确提取，保q_F p约束及双反馈；量化高逆与有限border仍待。
+
+- [R261：真实CG正反馈的Gevrey权能量与全自然远尾](results/R261-gevrey-weighted-genuine-positive-return-and-full-natural-tail.md)：保原高图/非带根J/Robin/CG/height/means；natural quarter≥2^49即M≥2^51，joint<1e−98。
