@@ -339,3 +339,5 @@
 已证明：原one-sided target含trivial旧标：PSL-index norm B=2Γ(k)/(√7·4^kπ^k)·(7/8)((137−1)/(137+1))(q/(q+1))L_K^(137q)(1,δ)。KatzΨ=δN付factorial/π及两p Euler；两删q因子aug皆1+q⁻1，完整群推前不除m。fixed γ椭圆单位线log非零，目标norm成本固定；Gaussian全局归一另欠。 [完整证明](results/R1082-the-actual-one-sided-petersson-norm-and-the-two-omitted-katz-euler-factors.md)。
 
 已证明：d=5,685的Tian图各一棵树给analytic/rational rank1；35/4795完整Monsky矩阵核0，BT rank0二逆给L(1)≠0。CST精确GZ保同水平32旗、全部6/816点及deg f，故Y5,Y685非挠且同c+、各本地log非零。原上νΛ、下νχ5真cuspidal给两genus校准；5处test与common scalar尚须付。 [完整证明](results/R1082-two-nonzero-fixed-genus-periods-with-the-original-upper-theta-character.md)。
+
+已证明：原完整inert角壳逐项是F=Q√7上Π=JL(BCθνΛ)同一表示的邻居评价；t↔z=−s/bar t及χI similitude、2/7/137全部标记已付。H=F(i) torus给精确(ℓ²−1)全和及两全L因子；局部Gauss为ℓZ^(−d(u))−hN，u=1首阶零，固定u=4+s的独立Kummer可定单位首阶，仍不等原global投影非零。 [完整证明](results/R1082-the-hilbert-base-change-representation-and-the-torus-of-the-complete-inert-angular-shell.md)。
