@@ -152,11 +152,11 @@ Run159独立后处理三件已完整发布：对唯一实际F3保全部原9源�
 
 ## R1267 — 固定B=1/256全几何管与实际conformal reduction，µ未解
 
-新固定B=1/256整曲线四quarter centered误差<.05，全部短中远normal chord付center reach≥.445，真整tube D0<1.975/reach≥.215/八标δmat>.4999/δE>0；R1262模数径调在新h>.534、Cr>.639上重付，µ仍欠，无数值执行。 [完整手证](results/R1267-a-moderate-fixed-parameter-gives-a-complete-thick-tube-and-the-same-conformal-reduction.md)。继续实际全三维共同g方程。
+[R1267完整手证](results/R1267-a-moderate-fixed-parameter-gives-a-complete-thick-tube-and-the-same-conformal-reduction.md)已付固定B=1/256解析tube：D0<1.975、全reach≥.215、δmat>.4999、δE>0；conformal reduction的µ仍欠。此证书不自动转给Run163有限表，继续真实全三维共同g。
 
 ## R1268 — 两横行精确的任意平面截圈定量近刚性；真实空间截圈继续
 
-全平面材料截圈且两横向Gram精确时，真正全自由中心/截圈/角钟在1ppm纵误差及reach下，单一E3对齐全材料误差<5800η；B=1/256版<6600η。涵盖非凸/平直段与反射，不排真空间截圈或两行仍误差类。 [完整手证](results/R1268-planar-material-sections-with-two-exact-rows-are-quantitatively-rigid-at-one-part-per-million.md)。继续实际全三维共同g方程。
+[R1268完整手证](results/R1268-planar-material-sections-with-two-exact-rows-are-quantitatively-rigid-at-one-part-per-million.md)已排两横行精确的全平面类：1ppm/reach下全材料刚像误差<5800η（中等B版6600η）；非平或两行近似类仍开放，继续真空间whole bank。
 
 ## ACTUAL205 — original unit2 resumed; new whole torus input continues
 

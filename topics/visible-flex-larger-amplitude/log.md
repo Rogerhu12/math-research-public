@@ -611,3 +611,9 @@ Run163为全新完整物理输入：固定B=1/256、ρ=.23，整torus两period�
 实际缺口为seed01原完整raw已finalize后的metadata GET404，原job142468334879未写控制回执；不是科学重做理由。三完整行政文件62221B，完整delivery3724B/Git9494987dd8106091e4ecc407dc650b5dafa7ff3b/SHA256 7919c03101232472cd285e5ab3d769a7ddc764408be4d67d80207a516b20b278，root全文读完。实际新commit为A2，后续单独fast-forward专有control；旧原十二分支不取消/重跑。只在实际旧wave完成后恢复全十二原raw、原worker-result和实际942B完成件，A1与新A2分别登记；缺/歧义禁止fresh science。后续GET有界重读且POST不盲重试。仅登记完整行政输入，尚未实际恢复或派桥。
 
 本条公共Actions真实CLI pull于2026-12-01T12:05:14.183827+00:00至eaa0f5fd560bff8ffa04913de57ea8a6f89a752a后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
+
+## NAV208 — Astra-larger-e4e2a2bf-20261126
+
+导航只压已付的R1261/1266/1267/1268入口，原证明/源参/父件和本次前完整HANDOFF均保；207实际S ec15f4cfd2cfd82484cd9eb3f7cb9cb1effb633e，完整原job log21481B/SHA256 daa290ec2a77897b9aa8f70a555d10a3d62fa021564e75633c7de0644bea3263已整读。两次非快进后均立即真pull/rebase、核双README，第三次push成功；最新实际root pull 2026-12-01T11:32:04.834363+00:00至a182349b7d0f57f42a68d45b40f91b43baafea46。本次不重复已付结论或科学。 上次208实际run46640034244/job142616466220在首项install因把普通证明导航误写成runner-marker删除而失败，尚无main commit；完整log21157B/SHA256 de0d7dd0bd3c3bc504f3a3967d5067146fd351f7b8bfd993d1ead4982248222c整读。仅改成普通精确文本替换，未放宽publisher检查。该run真实pull于11:56:55.450801至40e5670173b8a267b083efe9a322376fc868c4ef、双README未变。
+
+本条公共Actions真实CLI pull于2026-12-01T12:05:18.597754+00:00至fe6afcfe18e6db362f2c8a18f69064d9e00a2439后核双README未变，独立commit/push；NFF立即pull --rebase保上游后重推。全部标准未满足，继续。
