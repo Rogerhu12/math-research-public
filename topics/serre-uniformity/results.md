@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原CM广义Hecke块与忘2的精确维数界**：[R1770](results/R1770-original-CM-Hecke-block-and-the-exact-spherical-dimension-at-two.md)回原最高one-p格及真实split-Hecke：CM完整广义块rank=2h+1，在2处只能spherical，因原CM Fr₂²为标量而2-special的特征值比4/1或1/4，p>3不相容。满六两个Weil组件同步计数后，忘2所得两Γ3角色为η⁸M_(p−5)、η¹⁶M_(p−9)，维g和g−1。因此2h+1≤n=2g−1、h≤g−1，排整个R为单一CM DVR。r_M=n,d₊2时真实e′whole内至少g−2个纯负剩余、杀原D后至少g−3；不将环境special包直接当whole，Ny及所有Smith正p补仍保。
+
 - **变化四/六次扭的完整导子轨和同参数例外素积**：[R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
 
 - **原负period超平面及任意固定长度除子分离**：[R1768](results/R1768-original-negative-period-hyperplane-and-uniform-jet-separation.md)对原pure负period核K₋=ker([X^k]F^-1/2G^-5/2R)证明每个固定长度D的非零几何除子（含重根）均满评价，充分大界依赖D。四固定槽以辅助19手算Bezout证书已排单点，因此原r_M=n,d₊=1整whole分支无非零共同根；d₊0因原y_P∉pR本已空，不另记新排。一般若h=r_M−d₊，共同除子长D迫h≤n−1−D。∞负实支的对数端点与超任意幂平坦否定特征零有限Hankel秩，P¹紧性付对全部除子的同一有限窗。未排y0，未将D固定外推D~p，其余支的真Ny与共同δ仍须付。

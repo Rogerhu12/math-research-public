@@ -1,6 +1,8 @@
 # Serre 一致性：尚未完成的原问题
 
-[本次完整前态](open-archive-2026-12-01-before-varying-twist-prime-product.md)逐字保旧长摘要、全部原条件及归档链。
+[本次完整前态](open-archive-2026-12-01-before-exact-CM-Hecke-bound.md)逐字保所有旧摘要、原条件和归档链。
+
+[R1770](results/R1770-original-CM-Hecke-block-and-the-exact-spherical-dimension-at-two.md)回原最高one-p格及真实split-Hecke：CM完整广义块rank=2h+1，在2处只能spherical，因原CM Fr₂²为标量而2-special的特征值比4/1或1/4，p>3不相容。满六两个Weil组件同步计数后，忘2所得两Γ3角色为η⁸M_(p−5)、η¹⁶M_(p−9)，维g和g−1。因此2h+1≤n=2g−1、h≤g−1，排整个R为单一CM DVR。r_M=n,d₊2时真实e′whole内至少g−2个纯负剩余、杀原D后至少g−3；不将环境special包直接当whole，Ny及所有Smith正p补仍保。
 
 [R1769](results/R1769-varying-quartic-sextic-CM-full-ray-trace-and-product-of-exceptional-primes.md)对规范Gaussian平方自由D、hex无立方D，以真实完整ψ_D导子轨取B_D=Σx(Q)=f²Ω⁻²L_f(ψ̄_D²,2)。平移格角和与3+4cos+cos2正性自证边界值非零；同原Robert η的二阶首槽在p∤6D时检测指定χ。统一固定分母后C′B_D/radD∈O_K，其整基内容g_D非零；所有good惰p>37的实际类群/整层失败者共同整除g_D，包括不同F的整j非CM标记。素积界为R^1.5logR或D₁^4/3D₂^5/3logR，非逐p改进旧Sturm，更非绝对一致界；p|D在本篇保留。
 
@@ -58,9 +60,9 @@ R1735原Siegel格在n1等整U、n≥2⊂pU；若非零为p^aU且Kato格同S，a=
 
 R1752原[-p]商映射、reciprocal Lattès与同一A_J付三真Fricke差的全部pth常数/实际共振槽。三差共零⇔A_J²|S，并有完整端点有限和及W；还须τQ原整数费马商行。三根Frob、两负号、固定有限例外和四d量词保留；完整式见全文/前态，不由指定零的二重性排除它。
 
-[R1749](results/R1749-original-unit-44-pivot-and-two-complete-beta-rows-at-the-four-marked-CM-points.md)在四原CM标记证明44主元κ−b^k为单位：κ=16^k/4、κ³=1/4且(b^k)³=b，原s≠1/2。故44精确锁真实U_n=C_n(1+Σ₀ⁿbinom(2j,j)b^j)/2，余下对称及反对称行完全由(8)的端点Beta矩给出，保实际值而非可任选周期。原Q强行以1748同一F_H接回：全域(1−4B)^mG^p=D_BF_H+C_eL_e/64，G仅在1/4、−2有m、p−2阶极且∞零，原两盘长p截log主部唯一给G。三差加τQ0与(5)(8)(10)(11)双向等价，费马商零支、所有有限补及原四d量词均保；未证指定值不同时零。
+R1749四原CM的真44主元为单位，锁实际Beta首因子；余两矩仍须真对称/反对称行。Q与1748原F_H接回，保全域有理恒等、两盘log主部、费马商零支及四d量词，未证指定值非共零。全部式子见全文/前态。
 
-[R1748](results/R1748-original-rational-j-osculating-Frobenius-obstruction-and-physical-fourth-jet.md)在同一属四C:w³=2z(1−z⁴)取实际平方Frobenius差，原三carry同零等价于真密切行列式K的前三jet零。八面体×μ₃下降给F=K/D∈Fp(J)，唯一J1极阶(p²−2p−3)/2、∞零，全部主部由原J1分支S_A和截log锁定。真Q行F_H满足6J(J−1)F_H′+(5J−2)F_H=−1/144；原τQ0给−864(J−1)F_H=3q_p(xP_d)。原共同零的重数为三或四：费马商零时F⁽⁴⁾=−5/(864²J³(J−1)²)非零。两段长度<p有限和精确给F_H；J0、J1正则分支均保，不以极阶、末系数或四阶非零排共同零。
+R1748同一属四C的真Frobenius差下三carry0等价前三jet0；八面体×μ₃下降仅给原指定有理F。τQ仍是原费马商行；共同零重数3/4而第四阶单位，不由此排根。J0/J1正则支及两长<p有限和全保，完整式见全文/前态。
 
 [R1746](results/R1746-original-Hermitian-tangent-norm-and-exact-three-CM-second-digits.md)将真Hermitian曲线X^(p+1)+Y^(p+1)=1的一条切线主除子取范数推到原属四商，不乘覆盖度；全部尖极挠和约化为零，故整和也零。完整p重簇配对及两次合法分部给实际等式τ(T_i)/ℓ_i−τ(T₅₅)/ℓ₅₅=−B(s)/F₅₅(s)·(M_i(s)/q_i(s)−M₅₅(s))^p，消去此前公共Hodge单位。另Fr²简单点的位移只因同一差微分在原点零而消；s=1/2保整p+1团与j=p残项，未删分支。单行τ和实际CM抬升仍不自由更换，三差零支未排。
 
