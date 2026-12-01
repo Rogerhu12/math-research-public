@@ -173,3 +173,11 @@
 - 2026-12-01 00:06:29 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐式复核完整四维旗标整格、H_B的p指数、全模形式Hecke系数对偶、同层微分中的p/6项、特殊纤维分量函数度及固定有限jet界；原始Sahu v1 Theorem1.1/(1.2)和Jordan–Ribet–Scholl§2.2两分量模型已核。发表完整J[p]上的短Hecke展开，保留S改变端旗及垂直/无穷项的未付限制。 发表前两库真实pull --rebase成功：公开f4523224c1782f3fdcf2b9b2e0e1191dd1a904eb（2026-12-01 00:06:18 UTC）、私库e411fe229829b6affbcdb134e531715fe4eceb7a（2026-12-01 00:06:29 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
 
 - 2026-12-01 00:06:44 UTC｜推送非快进后立即两库真pull --rebase：公开a14c5b0f1275fd4274fcfe04df762d5c30e7dd66（2026-12-01 00:06:40 UTC）、私库d7f21ed41f203436e8810ff38c9a2f5c421cb311（2026-12-01 00:06:44 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:10:27 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整复核共同old strict freeze、两chart distinct targets及neutral-only faces兼容、完整Σ[i]_g Frobenius坐标、pure old/new faithful投影、Fourier点饱和精度，另逐式复核例外cyclic Smith商的p指数和ν∧λ连接映射。分别保留全部D还未返回点的缺口，未采用已撤回的三层Jordan矛盾。 本地首次发表前pull因共享磁盘已满写index失败，未作提交；仅把本会话public/.git/objects逐文件字节核验后迁至/dev/shm/rank2-0b097461-20261201/public-objects并原位符号链接，保留全部1140个对象文件共692514583字节，不碰其他工作。 发表前两库真实pull --rebase成功：公开a5e32e164fe1b10ba81308b1628ac526b826ea42（2026-12-01 00:10:15 UTC）、私库1b66692b2e8cd6f3270ac2b044805280de79a131（2026-12-01 00:10:27 UTC）；四README blob未变，QUEUE保持，原生CLI推送。主目标未完成，继续研究。
+
+- 2026-12-01 00:10:43 UTC｜推送非快进后立即两库真pull --rebase：公开f5a987e014f41621fe89f82f90027327b3f8199d（2026-12-01 00:10:37 UTC）、私库34af46400d72ce6b624ce7e8c13a252079556fdc（2026-12-01 00:10:43 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:11:05 UTC｜推送非快进后立即两库真pull --rebase：公开1d6384d8a99ddbc92f73363a795c7cbd2d086027（2026-12-01 00:10:55 UTC）、私库c5847a5de16fba81d6ed681b30803699ff977616（2026-12-01 00:11:05 UTC）；四README未变、QUEUE保持，重推同一结论。
+
+- 2026-12-01 00:11:20 UTC｜推送非快进后立即两库真pull --rebase：公开d04feeb34bf91ae8936f423dd19dbe28fedf47ee（2026-12-01 00:11:16 UTC）、私库42ed14e572598790697e6e4c6cf7b615d87c2400（2026-12-01 00:11:20 UTC）；四README未变、QUEUE保持，重推同一结论。

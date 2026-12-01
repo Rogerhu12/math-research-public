@@ -13,8 +13,8 @@
 ## 最后成功真实拉取
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 00:06:40 UTC，main a14c5b0f1275fd4274fcfe04df762d5c30e7dd66。
-私库：2026-12-01 00:06:44 UTC，main d7f21ed41f203436e8810ff38c9a2f5c421cb311。
+公开：2026-12-01 00:11:16 UTC，main d04feeb34bf91ae8936f423dd19dbe28fedf47ee。
+私库：2026-12-01 00:11:20 UTC，main 42ed14e572598790697e6e4c6cf7b615d87c2400。
 四README blob：99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, 2f3b3c9264fbba8189f85716e68f768830e921bc, 1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a, 452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
@@ -62,8 +62,8 @@ E389 SS Cartan完整FixSum与同一原算子trace门；O7/E17、E63、R295S、�
 
 [此前完整交接与已推结论](HANDOFF-before-native-one-original-genus-half-20261130.md)，逐字正常归档；主目标仍未完成。
 
+[此前完整交接与已推结论](HANDOFF-before-native-special-plane-pencil-20261130.md)，逐字正常归档；主目标仍未完成。
+
 ## 本轮已核并逐条发表
 
-- 已证[原同判别式半属](results/R1082-one-original-genus-half-and-its-frobenius.md)：同一−959最大阶两半属在真正Jacobian投影后给4YDη的明确整除子代表；旧无权D点非挠给本原Λ0，e(Sa,Fr a)=Λ0^(−χD(q)H′)。另选q使全水平标逐个SS且Fq²有理；真T3A=2B+C3保两条导3下行，e(Sa,c3)=Λ0^(2H′)。没有无限p分子非零宣称。
-
-- 已证[完整三边像的短好Hecke](results/R1082-short-good-hecke-on-the-full-three-edge-image.md)：eS在整个J[p]上等于n≤Cp的T_nS线性组合，保留权二/权四整粘合。三次同层微分消唯一分母p；残余E₂(pz)由固定X₀(32)分量上的微分及固定有理函数jet界控制。只给模p算子等式，S改变端旗及全部高度项仍需照实计入。
+- 已证[同一原Heegner源的特殊平面束](results/R1084-the-original-heegner-orbit-on-the-special-plane-pencil.md)：有限共同freeze及两套相容chart给p−1个平面中的原系数真点；p−2个generic平面为饱和coaugmentation，例外平面odd轨指数恰p。例外全WC核恰单条正Xi，整点norm=p²M_K+pZ；其连接映射明算为ν∧λ，未把全D原系数称点。

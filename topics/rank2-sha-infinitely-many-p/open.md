@@ -171,3 +171,5 @@ O7/E17 原高阶共同整除、E63 真 Robert 两变量读数、R295 原 $S$ 的
 已证明：同一−959最大阶两半属在真正Jacobian投影后给4YDη的明确整除子代表；旧无权D点非挠给本原Λ0，e(Sa,Fr a)=Λ0^(−χD(q)H′)。另选q使全水平标逐个SS且Fq²有理；真T3A=2B+C3保两条导3下行，e(Sa,c3)=Λ0^(2H′)。没有无限p分子非零宣称。 [完整证明](results/R1082-one-original-genus-half-and-its-frobenius.md)。
 
 已证明：充分大研究p有固定C，使eS在整个J₀(32p³)[p]上由n≤Cp、(n,2p)=1的T_nS实现。四维系数格保留整粘合，同层模微分与固定分量有限jet界给完整好Hecke代数的线性长度界；没有属值非零推论。 [完整证明](results/R1082-short-good-hecke-on-the-full-three-edge-image.md)。
+
+已证明：在加强的同一三标签选择上，所有p−1个特殊平面的原完整Heegner系数均返回实际norm-zero点；generic轨饱和、全WC核两Xi及norm=p²M_K，唯一exceptional轨指数p、全WC核一Xi及norm=p²M_K+pZ。整连接映射为中性方向的外积。 [完整证明](results/R1084-the-original-heegner-orbit-on-the-special-plane-pencil.md)。
