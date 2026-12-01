@@ -493,3 +493,12 @@ finite_angle_ultra独立全文交叉核44bb4e六件与Observed/Recharted/TimeBan
 根已完整核b5c9f859实际位置六迹、157e8e160整D/两手性、f7447a593全时多项式κ/球、原入口与cce147002真Gram能量。最终入口34dd91仅把两父绑定真正class_name all coefficients from actual parent且两index俱全，即实际2/6；完整系数全部放开，第三新crossed种子独立。不是拿同官protected0或小幅子种代整父。
 
 最终恢复a54256、cfgb704、WFe01逐项读；load_report I/O不入科学时钟，cont费用表和总费一致、原g/donor/原fee逐级绑定，读取H91真保存closing与原restore prep并以ARCHIVED_OCTIC_ORIGINAL_FEE公开。原H84官15498889077/971468407252ns与donor15482456797/613678669210ns保独立。双真分母正、全部商法六迹、曲率20m和两序弦同场；Gauss2(n+md)+1针对load半区而不是物理S5时间。源只有有限材料时间界，未授全空间reach或宏幅。
+
+
+## 2026-12-01 — 真双钟3后继：两谱全时伴随与达到的真时刻
+
+<!-- reviewed-publication-key: r938-attained-two-sided-whole-time-metric-witnesses-on-the-three-returned-clocked-shapes -->
+
+finite_angle_ultra独立全文核cdaf992五件及原data/half/position/sample/ReceivedField，确认真切母G³/Gram母G⁶、分子≤60及同阶正Bernstein权行；λmax和−λmin的凸性给两侧上界，整数sqrt外包，真实子胞端/中点给attained下界。12 split用尽仍保存live dyadic胞、upper与target_width_met，未闭不宣已闭。
+
+源明确仅冻结原binary六迹及精确LIFT的代数companion具有有向时间界；真实积分位置/材料全域余差未证。physical_rows回同一block.position六迹与七个真Bernstein列，双实特征向量一阶导、旧B7端弦、所有已见物理κ与双序球分别重读。完整三次返回实际父官15505762017恢复；两整网和旧峰/partner/新边及amplitude均按当前实体。

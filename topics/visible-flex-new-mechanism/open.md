@@ -126,6 +126,8 @@ H67面积/纬圈初源、B1 Gaussian/双帽初源、101/反向partial/22/B0真�
 
 - [H93真八次父双钟](results/R935-two-transverse-material-clocks-and-a-genuine-volume-moment-of-a-closed-elliptical-shell.md)：真H91完整自由2/6各续，另独立新crossed种子；正分母1/4与1，全1…9次五XYZ族。固定clock真Gram多项式能量按每个load半区精确Gauss次数，whole-time κ/球仅有限材伴随，整面/真像余量仍开。
 
+- R938真双钟3后继：同15505762017全clock/XYZ，在每个固定材标的binary六迹伴随以60次正Bernstein母给λmax−1与1−λmin双侧全时上包；真实dyadic端/中点给达到值。未闭胞与剩余上界保档，达到时刻送回真实全六迹、全部XYZ/钟同改；不是整面连续证。
+
 ## 6. 其他保留的正向子问题与排除范围
 
 R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
