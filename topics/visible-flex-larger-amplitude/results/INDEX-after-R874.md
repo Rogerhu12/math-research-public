@@ -37,3 +37,5 @@
 - [R1232](R1232-a-single-physical-cap-with-a-uniform-even-mode-weld-inverse-and-one-remaining-amplitude-equation.md) — 同一真帽全偶频参考逆与正确2k/m银行；固定L仍余一个真实幅度方程。
 
 - [R1234：已证完整小幅静态闭焊；非宏幅/δE完成](R1234-a-whole-small-static-cap-to-cap-weld-from-a-physical-oscillator-a-flat-half-cylinder-and-a-nonlinear-midpoint-boundary.md)。
+
+- [R1235：真平端口与固定g的闭像变形；宏幅仍开放](R1235-an-inward-flat-end-on-the-oscillator-cap-gives-a-genuine-shape-change-for-one-closed-rotational-weld.md)。

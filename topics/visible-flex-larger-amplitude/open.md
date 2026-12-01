@@ -8,13 +8,13 @@
 
 ## 两条完整求解线继续
 
-Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；00:50实际note已183步，三design完成后唯一冻g 8909573a；fixed-00至04全部完成但零接受，doubled误差约.082、采样法弦半径.055–.062远低于.1D；fixed-05已至i10，原budget/exit仍未终。12stage共256步及全LSMR、训练+doubled、真实clock补点、五phase、21整网全保；三design后唯一freeze，按完整word/g/source/下一stage+iteration+damping和artifact续接，75非完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json；未来行政优化不替换活source。
+Run156原source c8679fd6782edf31091678283fa924faa130f31a、run46519269848/job142203280356；01:20实际note已213步，三design后固定g 8909573a，六fixed与首refit全部完成且零接受，误差约.082；stage10下步1，原budget/exit仍未终。12stage共256步及全LSMR、训练+doubled、真实clock补点、五phase、21整网全保；按完整word/g/source/下一stage+iteration+damping和artifact续接，75非完成。入口computations/run156-static-ellipse-{request,complete-delivery,parameters}.json；未来行政优化不替换活source。
 
 Run157整world坐标联立帽源与audit已形成，完整契约/runner准备，未启动。保固定1/1024幅窗、12完整design seeds、唯一freeze及F1–F3全空间/角/时间预算；实际固定材料q+πT/2网格必须反解各行clock，离散normal-pair最小值不冒全reach。R1228闭比较族D<3.693/reach≥.4025/δmat>.817/δE>0只有band共同g，拟合帽须自己付全三Gram、真pole/seams、全t与整闭管。
 
 ## 静态闭焊与宏幅
 
-R1234另选一个实际oscillator帽，已证明完整小幅静态非轴闭嵌入：真pole、strict gate、正末零口和半圆柱非线性边界均闭，材料平移同g但δE=0。R1235新平端口稿正核全单尾加权逆及真标盘；即使小幅δE>0，也须继续同一最终输入的宏幅与厚度，不能借R1228比较场的指标。R1230厚参考仅无穷小，R1231原g付二阶，R1232原Airy输入全偶模及全阶formal仍非收敛；各适用范围和独立输入均保原论文。
+R1234真实oscillator帽给完整小幅静态非轴闭焊。R1235已证内平端口、全加权逆/零模与不可混淆标盘，固定g闭movie有δE>0及真δmat≥4f|σ|；宏幅和归一管尚不由该文给出。R1236另一个真实有限半径输入的小支整管/直径证明已核、全文待刊，宏幅仍继续。R1230/31/32的原独立输入和限定结论保原论文。
 
 R1229真曲极帽响应仍须全collar、另一bank与均值匹配；R1217真正平圆接口静态化约并行。R1218/19/22/24与R1227只排各限定输入，不外推总题。宏幅方向可改真实负段、保持全谱与mouth条件，再求有限返回；不把非零导数或非定量IFT半径当.2D。
 
